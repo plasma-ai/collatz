@@ -12,8 +12,8 @@ exclude: |
   (?x)
   ^\.fractal/
   |(^|/)\.(tex|html|arxiv|convert)/
-  |^collatz/library/(?P<slug>[^/]+)/(?P=slug)[^/]*\.md$
-  |^collatz/library/garcia_tal_1999_dossier/official\.md$
+  |^library/(?P<slug>[^/]+)/(?P=slug)[^/]*\.md$
+  |^library/garcia_tal_1999_dossier/official\.md$
   |(^|/)evidence/(.+/)?assets/
   |(^|/)evidence/(.+/)?verify/.*(?<!\.md)$
   |^lean/(?!README\.md$|scripts/(audit_selftest|gate|selftest_digest)\.sh$)
@@ -70,7 +70,7 @@ repos:
         # escapes into nonsense; the generated claim views repeat the theory
         # statements verbatim and must regenerate to an empty diff; station
         # prompts and literal recipe tables are deployment inputs
-        exclude: ^(collatz/(library/|research/|theory/|lemmas\.md|standing\.md)|campaign/stations/)
+        exclude: ^(math/(research/|theory/|lemmas\.md|standing\.md)|library/|campaign/stations/)
         additional_dependencies:
           - mdformat-gfm
           - mdformat-gfm-alerts

@@ -1,0 +1,11 @@
+--- a/math/theory/g0_cycles/L2_cycle_equation_admissibility/evidence/main.py
++++ b/math/theory/g0_cycles/L2_cycle_equation_admissibility/evidence/main.py
+@@ -75,7 +75,7 @@
+     """rho as the explicit position sum: sum_i 3^(k-i) 2^(q_i)."""
+     positions = [i for i, v in enumerate(word) if v]
+     k = len(positions)
+-    return sum(3 ** (k - i) * 2 ** positions[i - 1]
++    return sum(3 ** (k - i) * 2 ** (positions[i - 1] + 1)
+                for i in range(1, k + 1))
+ 
+ 

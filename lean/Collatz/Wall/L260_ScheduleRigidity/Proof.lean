@@ -12,8 +12,8 @@ import Collatz.Wall.L260_ScheduleRigidity.Census
 # L260: schedule rigidity, the supercritical sign theorem, and the defect floor
 
 Formalizes claim L260 (card:
-`collatz/theory/wall/wallb/d1/L260_schedule_rigidity/`; ledger row:
-`collatz/lemmas.md`).
+`math/theory/wall/wallb/d1/L260_schedule_rigidity/`; ledger row:
+`math/lemmas.md`).
 
 Setting: the c-signed q-analog shortcut map `T_{q,c}(x) = (qx+c)/2`
 on odd `x`, `x/2` on even `x`, over `ℤ` (the row's T-normalization
@@ -52,8 +52,8 @@ are FENCED at `p ≤ 12` (q = 3) / `p ≤ 8` (q ∈ {5,9}) exactly as on
 the page; no G2'-kill and no cycle-free claim is made or implied.
 
 Claim record: the card lives at
-`collatz/theory/wall/wallb/d1/L260_schedule_rigidity/` (statement, _proof.md,
-and `evidence/main.py`); the ledger row is `collatz/lemmas.md` row
+`math/theory/wall/wallb/d1/L260_schedule_rigidity/` (statement, _proof.md,
+and `evidence/main.py`); the ledger row is `math/lemmas.md` row
 L260.  The packaged decl is `Collatz.L260.claim` (23 conjuncts, one
 per named part in `Statement.lean`); its axioms are exactly
 {propext, Classical.choice, Quot.sound} (enforced by the universal

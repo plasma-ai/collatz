@@ -14,7 +14,7 @@ anchored-floor replay;
 the CF ladder of log2 3 in exact integer-power form; rung-0/rung-1
 anchors; the 14-cell Theorem-Z kill table (four kernel-certified
 cells, ten derived by the cell statement's monotonicities); the
-sign-asymmetry datum. Wiki claim: collatz/theory/wall/wallb/d1/L261_cf_ladder.
+sign-asymmetry datum. Wiki claim: math/theory/wall/wallb/d1/L261_cf_ladder.
 
 Method, per pin: the PROSE statement is transcribed into Lean
 first, then proved FROM the delivered theorem (a bare
@@ -34,7 +34,7 @@ import Collatz.Wall.L261_CfLadderFloors.Proof
 /-! # Fidelity: L261, the CF ladder
 
 Statement-fidelity pins for claim L261 (wiki claim
-collatz/theory/wall/wallb/d1/L261_cf_ladder). -/
+math/theory/wall/wallb/d1/L261_cf_ladder). -/
 
 -- kernel-evaluation headroom for the 1054-letter profile literal
 -- (same settings as the proof leaves)

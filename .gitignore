@@ -2,7 +2,7 @@
 
 # Scratch directory
 /tmp/
-/collatz/tmp/
+/math/tmp/
 
 # Editor config
 .vscode/
@@ -77,8 +77,10 @@ coverage.xml
 cover/
 # "cover" can be mathematical vocabulary in the corpus;
 # the coverage-tool pattern above must not swallow math evidence dirs
-!collatz/**/cover/
-!collatz/**/cover/**
+!math/**/cover/
+!math/**/cover/**
+!library/**/cover/
+!library/**/cover/**
 
 # Translations
 *.mo

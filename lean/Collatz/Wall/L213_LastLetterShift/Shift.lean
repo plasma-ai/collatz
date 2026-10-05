@@ -5,8 +5,8 @@ and their floors, and Theorem S+ (Direction A of C2'b).
 
 PROVENANCE + SCOPE (the shift engine of the L213 claim surface).
 Part of the kernel surface of the card
-collatz/theory/wall/chains/L213_last_letter_shift (status: proved; depends on
-collatz/theory/wall/chains/L212_chain_structure_theorem, whose tower this
+math/theory/wall/chains/L213_last_letter_shift (status: proved; depends on
+math/theory/wall/chains/L212_chain_structure_theorem, whose tower this
 module consumes), whose claim triple lives beside this module
 (Statement/Proof/Fidelity, `Collatz.L213.statement` /
 `Collatz.L213.claim`; the census leaf is Census.lean). The card's
@@ -25,7 +25,7 @@ This module carries:
   eps = -1), `delta_pow_pos` (Delta = 2*3^(r-1), eps = +1), and
   `delta_pow_pos_mul` (any multiple of the full period, eps = +1;
   stated on the card as part of Lemma R of
-  collatz/theory/wall/chains/L245_direction_b_closure_r5 -- carried here with
+  math/theory/wall/chains/L245_direction_b_closure_r5 -- carried here with
   the L213 instantiation package it belongs to);
 * the class objects `rhoSetE` / `RealizedClass` / `muE` and the
   membership forms of Theorem S.1/S.2 (`rhoSetE_shift_up` /
@@ -35,8 +35,8 @@ This module carries:
   last letter, not named as a decl in the card text) and the blocked
   layer: `rho_mod_three`, `rho_split_last`, `geom_prefix_mass`,
   `blocked_floor_basic` (S.3), `blocked_floor_sharp` (the sharpened
-  floor of collatz/theory/wall/chains/L216_direction_b_confinement, Theorem W
-  frame of collatz/theory/wall/chains/L245_direction_b_closure_r5 -- cross-card
+  floor of math/theory/wall/chains/L216_direction_b_confinement, Theorem W
+  frame of math/theory/wall/chains/L245_direction_b_closure_r5 -- cross-card
   provenance disclosed);
 * Theorem S+ `directionA` with its bound `mem_plus_bound`: on every
   realized (r, E, +1) class, `mu_-(r, E + 3^(r-1)) <= mu_+(r, E)`.

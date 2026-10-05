@@ -2,7 +2,7 @@
 Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Statement.lean --
 the statement of claim L172 (rational genfun periodicity).
 
-Wiki claim: collatz/theory/g2_divergence/gf/L172_rational_genfun_periodicity.
+Wiki claim: math/theory/g2_divergence/gf/L172_rational_genfun_periodicity.
 Statement field: fix an odd integer a >= 3, an odd integer k, and a
 normalization sigma in {0, 1}; define the parity-driven affine map U
 on Z by U(x) = (a x + k) / 2^sigma for x odd and U(x) = x / 2 for x

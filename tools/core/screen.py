@@ -27,7 +27,7 @@ import tempfile
 from pathlib import Path
 
 import tools.core.files
-from tools.constants import LEDGER_FILE, MATH_DIR, STANDING_FILE
+from tools.constants import LEDGER_FILE, LIBRARY_DIR, MATH_DIR, STANDING_FILE
 
 __all__ = [
     'Admission',
@@ -403,11 +403,13 @@ def run_screen(
         # wiki lint per touched root, reflint, and display-gate always; the
         # pytest runs on tools/, tests/, or root Python configuration changes;
         # pre-commit runs on any touch its configuration covers (outside
-        # collatz/, and under lean/ only the lean/scripts/ shell scripts); a
+        # math/, and under lean/ only the lean/scripts/ shell scripts); a
         # lean/ touch is flagged — the Lean build, audit, and self-test stamp
         # checks are too heavy to run per-merge and never silently certified.
         roots = {MATH_DIR}
         for _, p in changed:
+            if p.startswith(f'{LIBRARY_DIR}/'):
+                roots.add(LIBRARY_DIR)
             if p.startswith('wiki/'):
                 roots.add('wiki')
             if p.startswith('campaign/guides/'):

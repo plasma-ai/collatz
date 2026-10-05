@@ -9,15 +9,15 @@ standing, allowed scope, unresolved findings, and essential evidence. Refresh
 permitted messages and child status; handle eligible late returns under the
 intake procedure, account for useful residual work and relevant descendants,
 and settle known owned writers before final checks. Compose accepted late
-returns with their qualifications intact and repeat WORK's affected checks.
+returns with their qualifications intact and repeat the main step's affected checks.
 Substantial unfinished composition remains an exact obligation with a named
 authorized next owner, including the parent/operator for returns after the
 final seat; delivery is not a new research project.
 
 Reconcile affected authored maps within the commission's write scope:
-`collatz/research/frontiers.md`,
-`collatz/research/verification_obligations.md`, and
-`collatz/library/reading_routes.md`. Refer out-of-scope changes to the named
+`math/research/frontiers.md`,
+`math/research/verification_obligations.md`, and
+`library/reading_routes.md`. Refer out-of-scope changes to the named
 parent/operator. Regenerate affected views, the ledger before the mathematics
 wiki after claim changes, and run the evidence the changes touch on the final
 candidate. Late changes invalidate affected checks.

@@ -2,7 +2,7 @@
 Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Constants.lean
 -- closed arithmetic constants for claim L715.
 
-Wiki claim: collatz/theory/g2_divergence/L715_explicit_positive_density_log_time.
+Wiki claim: math/theory/g2_divergence/L715_explicit_positive_density_log_time.
 The fixed rational coefficient c and natural threshold X0 are named by
 `densityConstant` and `cutoff`. The Section8/ConstantsBridge.lean equations
 connect these arithmetic recipes to the adapted source proof.

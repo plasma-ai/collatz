@@ -101,18 +101,18 @@ An independent reviewer auditing a claim statement reads `Collatz/Core.lean`
 (and its `Core/` leaves), the claim's `Statement.lean`, its `Fidelity.lean` pins
 when present, and the manifest pretty-print — never a proof file.
 
-Layout: one area directory per `collatz/theory/` area (CamelCase of the stem),
-one claim folder per lean-bearing wiki claim
-(`Collatz/<Area>/L<id>_<CamelSlug>/` with `Statement.lean`, `Proof.lean` when
-proved, `Fidelity.lean` when the claim carries statement-correspondence pins —
-kernel-checked pins of the correspondence between the Lean statement and the
-card's prose, which the statement-fidelity audit reads; the audit's own product
-is the record under the card's `evidence/verify/`, and the file's presence
-warrants neither an audit nor a tier (statement-only shells and fragment
-landings may never carry one) — extra leaves free). Two disclosed exceptions to
-that layout: `Wall/L261_CfLadderFloors/` is the one claim folder whose name is
-not the CamelCase of its card slug (`theory/wall/wallb/d1/L261_cf_ladder`); the
-card's standing prose and `wiki/lean_wall_layout.md` name the folder.
+Layout: one area directory per `math/theory/` area (CamelCase of the stem), one
+claim folder per lean-bearing wiki claim (`Collatz/<Area>/L<id>_<CamelSlug>/`
+with `Statement.lean`, `Proof.lean` when proved, `Fidelity.lean` when the claim
+carries statement-correspondence pins — kernel-checked pins of the
+correspondence between the Lean statement and the card's prose, which the
+statement-fidelity audit reads; the audit's own product is the record under the
+card's `evidence/verify/`, and the file's presence warrants neither an audit nor
+a tier (statement-only shells and fragment landings may never carry one) — extra
+leaves free). Two disclosed exceptions to that layout:
+`Wall/L261_CfLadderFloors/` is the one claim folder whose name is not the
+CamelCase of its card slug (`theory/wall/wallb/d1/L261_cf_ladder`); the card's
+standing prose and `wiki/lean_wall_layout.md` name the folder.
 `SpinePotential/L527_G1TowerKill/Proof.lean` holds auxiliary kernel-proved
 content for the open claim L527 — no `claim`, as its header says — and is
 imported by L315's `Proof.lean` and L601's `Minimal.lean`; as everywhere, the
@@ -174,7 +174,7 @@ every admitted axiom in the corpus the same way, so a result without a claim row
 is still visible; a kernel-only corpus writes `"compiler": []` in every row and
 at top level. The `declarations` array is the cross-check surface the repo-level
 reference linter (`collatz reflint`) joins against claim frontmatter (`lean:`
-fields, tiers) in `collatz/theory/`; reflint also gates each row's `depends`
+fields, tiers) in `math/theory/`; reflint also gates each row's `depends`
 against the claim page's `depends_on` disclosure and joins each row's `compiler`
 list to the card's `assumes: compiler` in both directions.
 

@@ -80,11 +80,11 @@ when no children are permitted; the station does not require a fleet.
   The answer arrives in this node's inbox and is read at the next PREPARE.
   No interactive prompt is answered in a headless run, so never wait on one.
 - **Sessions.** PREPARE and the closing Astra steps share one Codex session
-  within an iteration; WORK runs in its own fresh Astra thread
+  within an iteration; the main step runs in its own fresh Astra thread
   (`detached: true`) and hands its result to the closing steps through the
   checkpoint rewrite and the artifacts. The closing steps resume PREPARE's
-  session, which predates WORK, so they re-read the checkpoint and the artifacts
-  WORK changed and reconsider any assumption carried from PREPARE. The pinned
+  session, which predates the main step, so they re-read the checkpoint and the artifacts
+  the main step changed and reconsider any assumption carried from PREPARE. The pinned
   Claude steps share one Claude session (the model is set per step). Each agent
   reads the other's actual artifacts, never its conversation. Sessions reset at
   every iteration; the checkpoint carries the frontier.
@@ -95,11 +95,11 @@ when no children are permitted; the station does not require a fleet.
   intake, and the next move. PREPARE reads it first; the last owner step of
   the iteration rewrites it, carrying the reading forward so a later iteration
   re-reads a source only to go deeper or for a changed use.
-- **Notes.** PREPARE writes `$NODE_DIR/tmp/prepare.md` for WORK's fresh thread.
+- **Notes.** PREPARE writes `$NODE_DIR/tmp/prepare.md` for the main step's fresh thread.
   PLAN and CHALLENGE write only their notes, `$NODE_DIR/tmp/plan.md` and
   `$NODE_DIR/tmp/challenge.md`, plus any private scratch they need under
   `$NODE_DIR/tmp/`; canonical artifacts are edited only by the author steps.
-  ATTACK writes `$NODE_DIR/tmp/attack.md` beside its artifacts. Every note opens
+  ADVANCE writes `$NODE_DIR/tmp/advance.md` beside its artifacts. Every note opens
   with the iteration reference, the question, the input identity, artifact
   paths, the reading taken (what was read and how deeply: statement, proof,
   section, or whole), and complete or partial status. A reader checks that
@@ -115,7 +115,7 @@ when no children are permitted; the station does not require a fleet.
   under `wiki/anatomy.md`. Commissions, budgets, logs, queues, and recovery
   notes stay in `$NODE_DIR/tmp/`, `$MEMORY_DIR`, or outside the repository.
 - **Children.** Delegate only within the commission and the ceilings, with
-  disjoint ownership and resources reserved for intake. WORK names the
+  disjoint ownership and resources reserved for intake. The main step names the
   children the work needs; MANAGE commissions, launches, censuses, supervises,
   and writes their dispositions; INTEGRATE takes in only settled, committed
   returns, never while re-arming the child. One-iteration children, one idea

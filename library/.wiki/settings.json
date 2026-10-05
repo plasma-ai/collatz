@@ -1,0 +1,38 @@
+{
+  "naming": {
+    "validate": [
+      "ascii",
+      "identifier"
+    ],
+    "allow": ".",
+    "deny": "",
+    "pattern": null,
+    "min_length": null,
+    "max_length": null,
+    "leading_digits": true,
+    "reserved": []
+  },
+  "exclude": {
+    "patterns": [
+      "**/evidence/util",
+      "**/evidence/output",
+      "**/evidence/assets",
+      "**/__pycache__",
+      "**/evidence/aggregate_output",
+      "**/evidence/**/output",
+      "**/evidence/**/assets",
+      "**/evidence/**/util",
+      "*/*_[12][0-9][0-9][0-9]_*.md",
+      "*/*_[12][0-9][0-9][0-9].md",
+      "garcia_tal_1999_dossier/official.md",
+      "khinchin_continued_fractions/khinchin_continued_fractions.md",
+      "bingham_goldie_teugels_regular_variation/bingham_goldie_teugels_regular_variation_preview.md",
+      "**/.convert/**"
+    ]
+  },
+  "links": {
+    "external": [
+      "../math"
+    ]
+  }
+}

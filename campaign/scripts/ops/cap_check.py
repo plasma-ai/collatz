@@ -8,7 +8,7 @@ Arming: never arm when  S + M + E + R_close > C, where
   S       the campaign spend so far (recorded actuals, armed caps of active
           runs, the probe rows; all estimates),
   M       the new run's --max-cost,
-  E       the exposure beyond the cap: k x r x T, with r the largest WORK
+  E       the exposure beyond the cap: k x r x T, with r the largest main-step
           rate the ledger has recorded for the station in USD per minute (the
           captain's starting estimate until one is observed), T the
           substantive step ceiling in minutes (work_timeout; 360 at the
@@ -41,7 +41,7 @@ p.add_argument("--cap", type=float, required=True)
 p.add_argument("--spent", type=float, required=True)
 p.add_argument("--max-cost", type=float, required=True)
 p.add_argument("--rate", type=float, required=True,
-               help="the largest WORK rate the ledger has recorded for the station, USD per minute")
+               help="the largest main-step rate the ledger has recorded for the station, USD per minute")
 p.add_argument("--ceiling-min", type=float, default=360.0)
 p.add_argument("--concurrent", type=int, default=1,
                help="every Codex node of this campaign that can be running after the arming, active roots and their children included")

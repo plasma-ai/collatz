@@ -2,7 +2,7 @@
 Collatz/Wall/L244_FirstLetterDichotomy/Fidelity.lean --
 statement-fidelity suite for claim L244 (first-letter dichotomy).
 
-Wiki statement (collatz/theory/wall/wallb/d1/L244_first_letter_dichotomy):
+Wiki statement (math/theory/wall/wallb/d1/L244_first_letter_dichotomy):
 "for odd v and odd q >= 3, EXACTLY ONE of v_2(qv + 1), v_2(qv - 1)
 equals 1, where 'exactly one' is the explicit disjunction (A and
 not B) or (B and not A). Companion OWNER form: for c in {+1, -1},

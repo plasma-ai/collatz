@@ -16,6 +16,8 @@ import sys
 
 import pytest
 
+from tools.constants import MATH_DIR
+
 from ._helpers import run_git, write_page
 
 __all__ = [
@@ -74,13 +76,13 @@ if [ -e "$stop" ]; then
 fi
 code=$(cat "$control/command_exit")
 if [ "$code" = 2 ]; then
-    echo "Error: 1 file under collatz/ is a Git LFS pointer, not its bytes" >&2
+    echo "Error: 1 file under math/ is a Git LFS pointer, not its bytes" >&2
     exit 2
 fi
 echo '{"record": "header"}' >"$report"
-echo "[PASS] collatz/theory/wall/L1_first/evidence/main.py  0.1 s" >&2
+echo "[PASS] math/theory/wall/L1_first/evidence/main.py  0.1 s" >&2
 if [ "$code" = 1 ]; then
-    echo "[FAIL] collatz/theory/wall/L2_second/evidence/main.py  exit 1: bad input"
+    echo "[FAIL] math/theory/wall/L2_second/evidence/main.py  exit 1: bad input"
     echo "SUMMARY_FAILED"
 else
     echo "SUMMARY_PASSED" >&2
@@ -130,7 +132,7 @@ def clone(tmp_path: pathlib.Path) -> pathlib.Path:
     """Build a committed clone on ``main`` beside a campaign folder."""
     root = tmp_path / 'clone'
     write_page(root / '.gitignore', '.venv', 'tmp/')
-    write_page(root / 'collatz' / '_index.md', '# collatz')
+    write_page(root / 'math' / '_index.md', f'# {MATH_DIR}')
     run_git(root, 'init', '-q', '-b', 'main')
     run_git(root, 'add', '-A')
     run_git(root, 'commit', '-qm', 'seed')

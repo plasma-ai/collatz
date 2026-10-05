@@ -1,7 +1,7 @@
 /-
 Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean -- the
 proof of claim L172, following the wiki proof page
-(collatz/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md).
+(math/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md).
 
 Route notes (statements exact; two documented route simplifications
 against the page's step order):

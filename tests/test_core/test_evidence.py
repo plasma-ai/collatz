@@ -15,6 +15,7 @@ import signal
 
 import pytest
 
+from tools.constants import MATH_DIR
 from tools.core.evidence import (
     EntryPoint,
     Gap,
@@ -46,9 +47,9 @@ __all__ = [
 ]
 
 #: the owners of the fixture programs, in path order
-_OWNER_A = 'collatz/theory/wall/L1_first'
-_OWNER_B = 'collatz/theory/wall/L2_second'
-_OWNER_C = 'collatz/theory/wall/L3_third'
+_OWNER_A = 'math/theory/wall/L1_first'
+_OWNER_B = 'math/theory/wall/L2_second'
+_OWNER_C = 'math/theory/wall/L3_third'
 
 #: fixture program bodies
 _PASS = ('import sys', 'sys.exit(0)')
@@ -63,7 +64,7 @@ def repository(tmp_path: pathlib.Path) -> pathlib.Path:
     """Build a committed checkout with a mathematics root and ignored scratch."""
     root = tmp_path / 'repo'
     write_page(root / '.gitignore', 'tmp/', '**/evidence/**/output')
-    write_page(root / 'collatz' / '_index.md', '# collatz')
+    write_page(root / 'math' / '_index.md', f'# {MATH_DIR}')
     run_git(root, 'init', '-q', '-b', 'main')
     run_git(root, 'add', '-A')
     run_git(root, 'commit', '-qm', 'seed')
@@ -100,7 +101,7 @@ def test_discovery_enrolls_entry_points_and_reports_gaps(
     # a shell leg enrolled by declaration, and a program outside evidence/
     third = repository / _OWNER_C / 'evidence'
     _program(third / 'verify' / 'leg_c' / 'run_all.sh', '# evidence: entry', 'exit 0')
-    _program(repository / 'collatz' / 'library' / 'paper' / 'scan.py', 'pass')
+    _program(repository / 'library' / 'paper' / 'scan.py', 'pass')
     entries, gaps = discover_evidence(repository)
     # every main.py outside the excluded folders, plus the declared shell leg
     assert [(entry.path, entry.kind, entry.owner) for entry in entries] == [
@@ -112,7 +113,7 @@ def test_discovery_enrolls_entry_points_and_reports_gaps(
     ]
     # the regions no entry point covers, with the programs in each
     assert gaps == [
-        Gap('collatz/library/paper', ('collatz/library/paper/scan.py',)),
+        Gap('library/paper', ('library/paper/scan.py',)),
         Gap(
             f'{_OWNER_A}/evidence/probe2',
             (f'{_OWNER_A}/evidence/probe2/run.sh',),
@@ -131,7 +132,7 @@ def test_discovery_enrolls_entry_points_and_reports_gaps(
     assert [entry.path for entry in selected] == [entry.path for entry in entries[:4]]
     assert selected_gaps == gaps[1:3]
     with pytest.raises(ValueError, match='matches no entry point'):
-        discover_evidence(repository, select=('collatz/theory/wall/L1',))
+        discover_evidence(repository, select=('math/theory/wall/L1',))
     with pytest.raises(ValueError, match="'nowhere'"):
         discover_evidence(repository, select=(_OWNER_A, 'nowhere'))
 
@@ -140,9 +141,9 @@ def test_discovery_requires_a_math_root_inside_a_checkout(
     tmp_path: pathlib.Path,
 ) -> None:
     """Test that a missing mathematics root or checkout is an error, not a quiet empty run."""
-    with pytest.raises(FileNotFoundError, match='No collatz/ root'):
+    with pytest.raises(FileNotFoundError, match='No math/ root'):
         discover_evidence(tmp_path)
-    (tmp_path / 'collatz').mkdir()
+    (tmp_path / 'math').mkdir()
     with pytest.raises(RuntimeError, match='not a git repository'):
         discover_evidence(tmp_path)
 
@@ -286,7 +287,7 @@ def test_run_reports_every_state_in_both_modes(repository: pathlib.Path) -> None
     _program(
         repository / _OWNER_C / 'evidence' / 'main.py', '# evidence: manual', *_PASS
     )
-    others = repository / 'collatz' / 'research' / 'g0'
+    others = repository / 'math' / 'research' / 'g0'
     _program(
         others / 'historical' / 'evidence' / 'main.py',
         '# evidence: historical 2026-03-01',
@@ -359,7 +360,7 @@ def test_run_reports_every_state_in_both_modes(repository: pathlib.Path) -> None
         ((), (), False, False),
         # a failure anywhere
         (('PASS', 'FAIL'), (), False, True),
-        (('PASS',), ('?? collatz/stray.txt',), False, True),
+        (('PASS',), ('?? math/stray.txt',), False, True),
     ],
     ids=['pass', 'pass+skip', 'pass+stop', 'skip', 'empty', 'fail', 'tree'],
 )
@@ -616,7 +617,7 @@ def test_tree_changes_fail_the_run_only_in_a_clean_checkout(
     _program(
         repository / _OWNER_A / 'evidence' / 'main.py',
         'import pathlib',
-        "pathlib.Path('collatz/stray.txt').write_text('stray', encoding='utf-8')",
+        "pathlib.Path('math/stray.txt').write_text('stray', encoding='utf-8')",
     )
     entries, gaps = discover_evidence(repository)
     # the untracked program leaves the tree dirty at the start: no comparison
@@ -625,12 +626,12 @@ def test_tree_changes_fail_the_run_only_in_a_clean_checkout(
     assert run.tree_changed == ()
     assert run.passed
     # a clean checkout is compared, and the stray file fails the run
-    (repository / 'collatz' / 'stray.txt').unlink()
+    (repository / 'math' / 'stray.txt').unlink()
     run_git(repository, 'add', '-A')
     run_git(repository, 'commit', '-qm', 'programs')
     run = run_evidence(repository, entries, gaps, jobs=1)
     assert run.tree_checked is True
-    assert run.tree_changed == ('?? collatz/stray.txt',)
+    assert run.tree_changed == ('?? math/stray.txt',)
     assert run.failed
     assert not run.passed
     assert run.head_moved is False
@@ -693,9 +694,9 @@ def test_report_records_the_run_and_refuses_published_paths(
             entries,
             gaps,
             jobs=1,
-            report=repository / 'collatz' / 'report.jsonl',
+            report=repository / 'math' / 'report.jsonl',
         )
-    assert not (repository / 'collatz' / 'report.jsonl').exists()
+    assert not (repository / 'math' / 'report.jsonl').exists()
     for report in (repository / 'tmp' / 'runs' / 'r.jsonl', tmp_path / 'outside.jsonl'):
         run = run_evidence(repository, entries, gaps, jobs=1, report=report)
         assert run.report == report

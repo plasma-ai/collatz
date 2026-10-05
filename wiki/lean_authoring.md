@@ -58,17 +58,17 @@ accepted kernel corpus.
 
 Transient drafts can stay in ignored scratch. A useful, reusable exploratory
 `.lean` sketch may instead be retained with its research topic, for example in
-`collatz/research/<topic>/evidence/assets/sketch.lean`, outside the accepted
-import closure. Mark it exploratory and explain its target, unproved premises,
-and unfinished steps. It may import the accepted library; no accepted kernel
-module imports the sketch. Committing reusable incomplete mathematics does not
-assert a proof or raise a tier.
+`math/research/<topic>/evidence/assets/sketch.lean`, outside the accepted import
+closure. Mark it exploratory and explain its target, unproved premises, and
+unfinished steps. It may import the accepted library; no accepted kernel module
+imports the sketch. Committing reusable incomplete mathematics does not assert a
+proof or raise a tier.
 
 Run such a sketch from `lean/` with the pinned environment, substituting its
 actual path relative to that directory for the example path:
 
 ```sh
-lake env lean -DautoImplicit=false ../collatz/research/topic/evidence/assets/sketch.lean
+lake env lean -DautoImplicit=false ../math/research/topic/evidence/assets/sketch.lean
 ```
 
 The explicit option matches the library's binder discipline. This is a source

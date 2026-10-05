@@ -32,7 +32,7 @@ When both ends are recorded and their relationship can be justified, preserve
 that relationship as a labeled edge. A useful connection should be
 understandable from the corpus without a conversation or execution log.
 
-A proposed chain belongs in `collatz/research/`, linked to the claims it would
+A proposed chain belongs in `math/research/`, linked to the claims it would
 connect. Explain the intended conclusion, established inputs, provisional
 assumptions, and missing steps; use whatever organization makes those
 distinctions clear. Sustained attacks keep an editable proof sketch under
@@ -137,8 +137,10 @@ the missing implication instead of presenting it as an established edge.
   across lines — the corpus does this widely — but the target may not.
 
 - **Wikilinks resolve within one wiki root only.** A reference from `wiki/` to
-  `collatz/` is a plain path, and the reference linter checks any inline
-  markdown link on disk; naming a corpus path in backticks is the quiet form.
+  `math/` is a plain path, and the reference linter checks any inline markdown
+  link on disk; naming a corpus path in backticks is the quiet form. Cross-root
+  links between the math wiki and the library use the wiki tool's external
+  links, as `[[../library/...]]` and `[[../math/...]]`.
 
 ## The dependency-row duty
 
@@ -199,11 +201,10 @@ reader to look for grounding that is not there.
 
 Acquisition follows the same rule from the other side: identify the mathematical
 use a new holding serves and link it to the relevant corpus material. The source
-holding and extraction policy is owned by `collatz/library/_index.md`;
-provenance-grade citations (page, display, equation number) are read against the
-PDF's own page image. A holding that defeats page-image reading is recorded as
-blocked with the conflict named, never worked around with a companion the tree
-does not hold.
+holding and extraction policy is owned by `library/_index.md`; provenance-grade
+citations (page, display, equation number) are read against the PDF's own page
+image. A holding that defeats page-image reading is recorded as blocked with the
+conflict named, never worked around with a companion the tree does not hold.
 
 ## Fences
 
@@ -213,17 +214,18 @@ does not hold.
   mathematical content in any of these is a separate mathematical edit, with its
   own justification and applicable verification checks.
 - `_proof.md`/`_refutation.md` mathematical content, `evidence/`,
-  `collatz/lemmas.md`, `collatz/standing.md`, and the generated link rows above
-  `***` are out of bounds.
+  `math/lemmas.md`, `math/standing.md`, and the generated link rows above `***`
+  are out of bounds.
 - One lint gotcha to save a cycle: a fenced block or a **code span that wraps
   across lines inside a list item** makes the *next* bullet lint as a "Wrapped
   list marker". Keep code spans on one line inside a list, or leave a blank line
   before the following item.
-- After a batch: `collatz ledger` with empty `collatz/lemmas.md` and
-  `collatz/standing.md` diffs, `wiki update --path collatz` and
-  `wiki lint --path collatz` until silent, and the reference linter clean where
-  the repository has one. `wiki update` rewrites `updated:` on every file it
-  touches — that is the tool's own write, not a fence break.
+- After a batch: `collatz ledger` with empty `math/lemmas.md` and
+  `math/standing.md` diffs, `wiki update --path math` and
+  `wiki lint --path math`, then the same pair for `--path library`, until
+  silent, and the reference linter clean where the repository has one.
+  `wiki update` rewrites `updated:` on every file it touches — that is the
+  tool's own write, not a fence break.
 
 ## Optional navigation diagnostics
 
@@ -270,17 +272,17 @@ downstream consumer) into the labeled edge that prose justifies.
 
 These examples show the forms described above when a concrete model would help:
 
-- `collatz/theory/g0_cycles/L80_primitive_part_effectivity/_index.md` — a
+- `math/theory/g0_cycles/L80_primitive_part_effectivity/_index.md` — a
   **Dependency roles.** paragraph carrying five inputs with per-clause roles,
   plus a consistency-only literature edge that says so.
-- `collatz/theory/g0_cycles/L371_t_equals_f/_index.md` — an edge routed through
-  the claim that imports the source rather than at the source directly.
-- `collatz/library/hercher_2023_no_mcycles_91/_index.md` and
-  `collatz/library/laurent_2008_two_logs_interpolation_ii/_index.md` — source
-  cards whose hooks are labeled edges, including an unheld reference-only card
-  labeled as such.
-- `collatz/theory/spine_potential/L315_reaching_one_iff_kills/_index.md` —
-  roadmap and door prose at the shape the currency test expects.
+- `math/theory/g0_cycles/L371_t_equals_f/_index.md` — an edge routed through the
+  claim that imports the source rather than at the source directly.
+- `library/hercher_2023_no_mcycles_91/_index.md` and
+  `library/laurent_2008_two_logs_interpolation_ii/_index.md` — source cards
+  whose hooks are labeled edges, including an unheld reference-only card labeled
+  as such.
+- `math/theory/spine_potential/L315_reaching_one_iff_kills/_index.md` — roadmap
+  and door prose at the shape the currency test expects.
 
 ## Collatz-specific
 

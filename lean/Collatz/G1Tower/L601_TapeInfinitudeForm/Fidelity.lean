@@ -151,7 +151,7 @@ example : WordH1 (fun _ => true) := by
 predicate, so it is vacuously true on any word whose pd positions are
 eventually absent — the deliberate reading on every Boolean stream, distinct
 from a recurrence-presupposing reading (the durable source at
-`collatz/research/g1_tower/tape_infinitude_form_l601/leads/pdfree_vacuity_stratum/`,
+`math/research/g1_tower/tape_infinitude_form_l601/leads/pdfree_vacuity_stratum/`,
 kernel-pinned in
 `PdFreeStratum.lean`, exhibits a continuum-sized pd-free stratum inside the
 DIV*–H1 hypothesis class; `VacuityFamily.lean` pins it concretely via the

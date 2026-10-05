@@ -28,8 +28,8 @@ __all__ = [
 #: the pre-commit configuration whose top-level filters decide hook coverage
 _PRECOMMIT_CONFIG = '.pre-commit-config.yaml'
 
-#: the mathematics wiki's library of held sources, one folder per source
-_LIBRARY_ROOT = pathlib.Path('collatz/library')
+#: the library of held sources beside the mathematics wiki, one folder per source
+_LIBRARY_ROOT = pathlib.Path('library')
 
 
 def repository_files(root: pathlib.Path) -> list[pathlib.Path]:
@@ -128,7 +128,7 @@ def is_library_canonical(root: pathlib.Path, path: pathlib.Path) -> bool:
     """Return whether ``path`` is the converter's canonical beside a held PDF.
 
     A ``.md`` directly inside one library source folder
-    (``collatz/library/<folder>/<stem>.md``) whose sibling ``<stem>.pdf``
+    (``library/<folder>/<stem>.md``) whose sibling ``<stem>.pdf``
     exists is the paper's own words in full, not a corpus page, so a
     read-only check over pages leaves it out: no check reads it as a
     page, and none may demand edits to the paper's text.

@@ -3,7 +3,7 @@ Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Fidelity.lean --
 statement-fidelity suite for claim L172 (rational genfun
 periodicity).
 
-Wiki statement (collatz/theory/g2_divergence/gf/L172_rational_genfun_periodicity):
+Wiki statement (math/theory/g2_divergence/gf/L172_rational_genfun_periodicity):
 the setting's named-map conventions, Lemma A, C1 (exact
 biconditional, both faces), C2 (dichotomy and divergence signature),
 C3 (Bell-Lagarias sec.-7 resolution at the displayed members

@@ -1,0 +1,49 @@
+---
+name: bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields
+desc: |
+  Jean Bourgain, Alexey A. Glibichuk, and Sergei V. Konyagin, *Estimates for
+  the number of sums and products and for exponential sums in fields of prime
+  order*, J. London Math. Soc. (2) 73 (2006) 380-398 (doi
+  10.1112/S0024610706022721). No file held: the journal version is not open
+  access and no arXiv or author-page copy exists (the copies floating on
+  academia.edu/ResearchGate are not legitimate open-access sources). The
+  primary text: a sum-product theorem in F_p and the derived
+  exponential-sum...
+tags: []
+sources: []
+created: 2026-07-25T02:24:57Z
+updated: 2026-10-05T06:03:24Z
+---
+
+# bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields
+
+[[_index|..]]
+
+***
+
+## Source
+
+No source file is held. The citation and access limitations are recorded below.
+
+## Digest and reading status
+
+Jean Bourgain, Alexey A. Glibichuk, and Sergei V. Konyagin,
+*Estimates for the number of sums and products and for exponential
+sums in fields of prime order*, J. London Math. Soc. (2) 73 (2006)
+380-398 (doi 10.1112/S0024610706022721). No file held: the journal
+version is not open access and no arXiv or author-page copy exists (the
+copies floating on academia.edu/ResearchGate are not legitimate
+open-access sources). The primary text: a sum-product theorem in F_p
+and the derived exponential-sum bounds over subgroups of order at
+least p^delta. Its proof is held in full via the Kowalski survey
+above, on the same prospective g0 wall
+([[../math/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84's
+incomplete-window localization]],
+[[../math/theory/g0_cycles/L85_two_shift_normal_form/_index|L85's corner-vs-box
+coordinates]]).
+
+Read status: unread — no file held and no statement consumed. The one
+corpus citation is L568's import-triviality frontier, which lists the
+paper among complete-sum subgroup bodies ruled dead below `D^{3/4}`;
+any future read runs against the Kowalski survey above, which carries
+the proof.

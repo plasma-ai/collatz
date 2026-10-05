@@ -2,7 +2,7 @@
 Collatz/ModelsComputation/L17_TagSystemEquivalence/Statement.lean --
 the statement of claim L17 (tag system equivalence), whole statement.
 
-Wiki claim: collatz/theory/models_computation/L17_tag_system_equivalence.
+Wiki claim: math/theory/models_computation/L17_tag_system_equivalence.
 De Mol's 2-tag system D (P(a) = bc, P(b) = a, P(c) = aaa) run from a^n
 computes the shortcut map T segment-by-segment -- exact word
 inventories, n steps per even segment, n+1 per odd, halt word "a" --

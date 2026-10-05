@@ -151,12 +151,12 @@ def test_library_canonicals_are_markdown_beside_a_held_pdf(
     """Test a canonical is markdown at a held PDF's stem inside a library folder."""
     # a library source folder holding its PDF, the canonical, and a result
     # page; a theory page beside a PDF of its own stem
-    source = tmp_path / 'collatz' / 'library' / 'author_2001_slug'
+    source = tmp_path / 'library' / 'author_2001_slug'
     canonical = write_page(source / 'author_2001_slug.md', '# The paper')
     (source / 'author_2001_slug.pdf').write_text('stub', encoding='utf-8')
     page = write_page(source / 'theorem_1.md', '# Theorem 1')
-    theory = write_page(tmp_path / 'collatz' / 'theory' / 'notes.md', '# Notes')
-    (tmp_path / 'collatz' / 'theory' / 'notes.pdf').write_text('stub', encoding='utf-8')
+    theory = write_page(tmp_path / 'math' / 'theory' / 'notes.md', '# Notes')
+    (tmp_path / 'math' / 'theory' / 'notes.pdf').write_text('stub', encoding='utf-8')
     assert is_library_canonical(tmp_path, canonical) is True
     assert is_library_canonical(tmp_path, page) is False
     assert is_library_canonical(tmp_path, theory) is False
@@ -167,14 +167,14 @@ def test_library_canonical_slots_are_fenced_from_the_wiki_and_nothing_else() -> 
 
     ``wiki update`` adopts a bare ``.md`` as a page and writes front
     matter into it, so the slot beside every held PDF
-    (``collatz/library/<folder>/<stem>.md``) must match an
+    (``library/<folder>/<stem>.md``) must match an
     ``exclude.patterns`` glob of the mathematics wiki -- a PDF whose slug
     carries no year needs its own line -- while no page at that depth
     without a sibling PDF may match one, or the fence would hide it.
     """
     # compile the mathematics wiki's fence as the wiki tool does
     root = pathlib.Path(__file__).resolve().parents[2]
-    wiki_root = root / 'collatz'
+    wiki_root = root / 'math'
     settings = json.loads(
         (wiki_root / '.wiki' / 'settings.json').read_text(encoding='utf-8')
     )

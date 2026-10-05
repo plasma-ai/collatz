@@ -12,7 +12,7 @@ does not determine the role or grant authority.
 Supply one literal `commission` string through a private TOML values file (see
 [station inputs](../README.md) and
 [commissioning](../../guides/commissioning.md)). The template's one default is
-`work_timeout = "6h"`, the ceiling on WORK, INTEGRATE, and RESOLVE; adjust it
+`work_timeout = "6h"`, the ceiling on ATTACK, INTEGRATE, and RESOLVE; adjust it
 under the commission, for example with `--set 'work_timeout="4h"'`. Name the
 combined target, its scope, contributor interfaces and obligations, reachable
 inputs, actual authority and resources, and completion condition.
@@ -23,16 +23,16 @@ inputs, actual authority and resources, and completion condition.
 | --- | --- | --- | --- | --- | --- |
 | `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
 | `steps/01-PLAN.md` | Fable max, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
-| `steps/02-WORK.md` | Astra, fresh thread | work_timeout | core | always | |
+| `steps/02-ATTACK.md` | Astra, fresh thread | work_timeout | core | always | |
 | `steps/03-MANAGE.md` | Astra, node session | node | core | always | |
 | `steps/04-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/04-INTEGRATE.md` |
 | `steps/05-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission names a consequential concern on a load-bearing result worth another perspective | `--exclude=steps/05-CHALLENGE.md` |
 | `steps/06-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is kept for that concern | `--exclude=steps/06-RESOLVE.md` |
 | `steps/07-COMMIT.md` | Astra, node session | node | core | always | |
 
-PREPARE, WORK, MANAGE, and COMMIT are core. Keep CHALLENGE and RESOLVE together
-or exclude both. WORK owns PLAN's advice, early intake, the mathematical work
-and its interpretation; MANAGE follows WORK at the node ceiling and owns the
+PREPARE, ATTACK, MANAGE, and COMMIT are core. Keep CHALLENGE and RESOLVE together
+or exclude both. ATTACK owns PLAN's advice, early intake, the mathematical work
+and its interpretation; MANAGE follows ATTACK at the node ceiling and owns the
 children's commissions, launch, census, supervision, and dispositions, and
 answers contributors' questions; INTEGRATE owns eligible later returns, so
 advice or intake alone does not require RESOLVE. INTEGRATE selects only returns
@@ -70,7 +70,7 @@ reads the checkpoint and takes early settled returns; its only lever is
   paid turn. Several candidate moves are cheaper as one exploration child each.
 - **Price:** one Fable max step at the node ceiling every iteration.
 
-**`steps/02-WORK.md`**
+**`steps/02-ATTACK.md`**
 
 Core, no flag. Price: one Astra step at the work ceiling every iteration.
 Levers: `--set 'work_timeout="..."'` and `--effort=high` for a bounded child.
@@ -105,7 +105,7 @@ and censuses nothing; the grant, not the step, is the lever.
 
 - **Buys:** adjudication of CHALLENGE's findings and the repair they call for.
 - **Keep when:** CHALLENGE is kept for that concern
-- **Drop when:** CHALLENGE is dropped; WORK owns the repairs and checks. PLAN
+- **Drop when:** CHALLENGE is dropped; ATTACK owns the repairs and checks. PLAN
   advice or intake alone never needs it.
 - **Price:** one Astra step at the work ceiling every iteration; paired with
   CHALLENGE.
@@ -146,7 +146,7 @@ two children are authorized, and the commission names a consequential concern:
 whether the proposed implication joining their products reaches the combined
 target under compatible hypotheses. PLAN advises on the next work; CHALLENGE
 tests that interface and RESOLVE acts on its findings. Every keep test holds;
-there are no exclusion flags. PREPARE, PLAN, WORK, MANAGE, INTEGRATE,
+there are no exclusion flags. PREPARE, PLAN, ATTACK, MANAGE, INTEGRATE,
 CHALLENGE, RESOLVE, COMMIT; default ceiling sum **28h**
 (2 + 2 + 6 + 2 + 6 + 2 + 6 + 2).
 
@@ -157,7 +157,7 @@ CHALLENGE, RESOLVE, COMMIT; default ceiling sum **28h**
 **Fleet with open strategy and no named concern.** Two children are authorized,
 but the next useful allocation of work across the program's interfaces is
 unclear, so PLAN advises. No consequential concern calls for CHALLENGE.
-PREPARE, PLAN, WORK, MANAGE, INTEGRATE, COMMIT; default ceiling sum **20h**
+PREPARE, PLAN, ATTACK, MANAGE, INTEGRATE, COMMIT; default ceiling sum **20h**
 (2 + 2 + 6 + 2 + 6 + 2).
 
 ```sh
@@ -167,9 +167,9 @@ PREPARE, PLAN, WORK, MANAGE, INTEGRATE, COMMIT; default ceiling sum **20h**
 ```
 
 **Fleet with a settled route.** Two children are authorized, the next useful
-move is clear, and no consequential concern is named. WORK owns the program's
+move is clear, and no consequential concern is named. ATTACK owns the program's
 mathematics and early intake; MANAGE commissions and supervises the children;
-INTEGRATE composes eligible later returns. PREPARE, WORK, MANAGE, INTEGRATE,
+INTEGRATE composes eligible later returns. PREPARE, ATTACK, MANAGE, INTEGRATE,
 COMMIT; default ceiling sum **18h** (2 + 6 + 2 + 6 + 2).
 
 ```sh
@@ -182,13 +182,13 @@ COMMIT; default ceiling sum **18h** (2 + 6 + 2 + 6 + 2).
 **Parallel exploration of several ideas.** The program has several ideas to
 explore at once before it commits to one, and the commission explicitly grants
 one leaf child per idea, with disjoint products and intake resources; the next
-move is clear, and no consequential concern is named. WORK names one idea per
+move is clear, and no consequential concern is named. ATTACK names one idea per
 child; MANAGE launches one child per idea for a single iteration, each with
 `--max-iters=1` and a small `--max-cost`, and disposes each as ended by design,
 account taken, never a re-arm; INTEGRATE takes the accounts and the admiral
-chooses the route. Each child keeps only PREPARE, WORK, and COMMIT, and its
+chooses the route. Each child keeps only PREPARE, the main step, and COMMIT, and its
 acceptance test is a short written account of what the idea gives, its
-evidence, and the next discriminating question, not a landing. PREPARE, WORK,
+evidence, and the next discriminating question, not a landing. PREPARE, ATTACK,
 MANAGE, INTEGRATE, COMMIT; default ceiling sum **18h** (2 + 6 + 2 + 6 + 2). For
 N ideas the grant is `--max-depth=1 --max-children=N --max-descendants=N`, N
 within the two-child maximum above; the flags below grant two:
@@ -206,7 +206,7 @@ and has no pending returns. Which decomposition preserves the combined target
 remains open, so PLAN advises. The named consequential concern is whether a
 proposed shared premise supports both contributions without changing their
 hypotheses. CHALLENGE tests that composition and RESOLVE follows through.
-MANAGE stays as core and answers contributors' questions. PREPARE, PLAN, WORK,
+MANAGE stays as core and answers contributors' questions. PREPARE, PLAN, ATTACK,
 MANAGE, CHALLENGE, RESOLVE, COMMIT; default ceiling sum **22h**
 (2 + 2 + 6 + 2 + 2 + 6 + 2). Program responsibility is the reason for admiral
 here.
@@ -218,7 +218,7 @@ here.
 **Childless interface repair.** The commission assigns repair of the interface
 between supplied program contributions and reconciliation of the combined
 argument and contributor obligations. The next move is clear; there are no
-children, pending returns, or named concern. PREPARE, WORK, MANAGE, COMMIT;
+children, pending returns, or named concern. PREPARE, ATTACK, MANAGE, COMMIT;
 default ceiling sum **12h** (2 + 6 + 2 + 2). An ordinary bounded lemma repair
 belongs with crew; this assignment owns the program's integrated result.
 

@@ -1,7 +1,7 @@
 """Functions for the report-only evidence runner.
 
 An entry point is every ``main.py`` under an ``evidence/`` folder of the
-mathematics root, plus every program there whose leading comment declares
+mathematics root or the library, plus every program there whose leading comment declares
 ``# evidence: entry``, read from the tracked and non-ignored untracked files;
 ``assets/``, ``util/`` and ``output/`` folders and dot-folders between
 ``evidence/`` and the file keep it out. A coverage gap is a program region --
@@ -34,7 +34,7 @@ from collections.abc import Callable
 from typing import IO, Optional
 
 import tools.core.files
-from tools.constants import MATH_DIR
+from tools.constants import LIBRARY_DIR, MATH_DIR
 
 __all__ = [
     'EntryPoint',
@@ -176,7 +176,7 @@ def discover_evidence(
     *,
     select: tuple[str, ...] = (),
 ) -> tuple[list[EntryPoint], list[Gap]]:
-    """Return the entry points and coverage gaps under the mathematics root.
+    """Return the entry points and coverage gaps under the mathematics root and the library.
 
     Both lists are sorted by path. ``select`` restricts them to the given
     repository-relative path prefixes, whole components at a time.
@@ -191,11 +191,14 @@ def discover_evidence(
     root = root.resolve()
     if not (root / MATH_DIR).is_dir():
         raise FileNotFoundError(f'No {MATH_DIR}/ root at {str(root)!r}.')
-    # list the programs Git knows under it, outside dot-folders and caches
+    # list the programs Git knows under it and under the library, outside
+    # dot-folders and caches
     programs = []
     for path in tools.core.files.repository_files(root):
         relative = path.relative_to(root)
-        if relative.parts[0] != MATH_DIR or relative.suffix not in _PROGRAM_SUFFIXES:
+        if relative.parts[0] not in (MATH_DIR, LIBRARY_DIR):
+            continue
+        if relative.suffix not in _PROGRAM_SUFFIXES:
             continue
         if any(_is_hidden(part) for part in relative.parts[:-1]):
             continue
@@ -274,7 +277,7 @@ def run_evidence(
         FileExistsError: If ``stop_file`` exists before the run starts.
         ValueError: If the report path is inside the checkout and not ignored.
         RuntimeError: If the children cannot ``import tools``, or a file under
-            the mathematics root is a Git LFS pointer.
+            the mathematics root or the library is a Git LFS pointer.
 
     """
     # refuse a stop file already present: the run would skip everything
@@ -969,7 +972,7 @@ def _preflight_import(root: pathlib.Path, env: dict[str, str]) -> None:
 
 
 def _preflight_lfs(root: pathlib.Path) -> None:
-    """Check that no Git LFS file under the mathematics root is pointer text.
+    """Check that no Git LFS file under the mathematics root or the library is pointer text.
 
     Raises:
         RuntimeError: If any is, naming the first few, since evidence reading
@@ -977,7 +980,7 @@ def _preflight_lfs(root: pathlib.Path) -> None:
 
     """
     # list the tracked files Git filters through LFS
-    listing = _git('ls-files', '-z', '--', MATH_DIR, cwd=root)
+    listing = _git('ls-files', '-z', '--', MATH_DIR, LIBRARY_DIR, cwd=root)
     attributes = _git(
         'check-attr', '--stdin', '-z', 'filter', cwd=root, input=listing.stdout
     )
@@ -997,7 +1000,7 @@ def _preflight_lfs(root: pathlib.Path) -> None:
         s = 's' if count != 1 else ''
         named = ', '.join(pointers[:3]) + (' ...' if count > 3 else '')
         raise RuntimeError(
-            f'{count} file{s} under {MATH_DIR}/ are Git LFS pointers, not their'
+            f'{count} file{s} under {MATH_DIR}/ or {LIBRARY_DIR}/ are Git LFS pointers, not their'
             f' bytes (run `git lfs install` then `git lfs pull`): {named}'
         )
 

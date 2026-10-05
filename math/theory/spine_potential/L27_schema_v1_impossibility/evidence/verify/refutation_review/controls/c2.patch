@@ -1,0 +1,11 @@
+--- a/math/theory/spine_potential/L27_schema_v1_impossibility/evidence/main.py
++++ b/math/theory/spine_potential/L27_schema_v1_impossibility/evidence/main.py
+@@ -192,7 +192,7 @@
+ checker.check('(D3) all-ones windows forced, endpoint -1 mod 2^{d-L}, d <= 14', ok)
+ checker.check(
+     '(D3) rho_L = 3^L - 2^L symbolic, L <= 60',
+-    all(window_affine([1] * length) == (3**length - 2**length, length) for length in range(1, 61)),
++    all(window_affine([1] * length) == (3**length - 2**length + 1, length) for length in range(1, 61)),
+ )
+ 
+ # leg 4: part (i) pointwise increase + scope leg (every member, every alpha)

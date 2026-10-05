@@ -1,7 +1,7 @@
 /-
 Clause (ii) for L619: the mod-4 minimality residue.
 
-Filed sentence (`collatz/lemmas.md`, claim L619): "(ii, minimality residue)
+Filed sentence (`math/lemmas.md`, claim L619): "(ii, minimality residue)
 a nontrivial T-cycle minimum x > 1 is odd with x == 3 (mod 4): odd x == 1
 (mod 4), x > 1 has T^2(x) = (3x+1)/4 < x; so the class enumeration over
 x == 3 (mod 4) prefixes loses no corner-cell cycle minimum."

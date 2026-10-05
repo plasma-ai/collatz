@@ -1,6 +1,6 @@
 """Implements the claim ledger generator.
 
-``collatz/lemmas.md`` (the ledger) and ``collatz/standing.md`` (the
+``math/lemmas.md`` (the ledger) and ``math/standing.md`` (the
 compact standing table) are generated views: one row per claim, read
 from each claim folder's ``_index.md`` frontmatter in a single scan.
 Sources are hand-written, views are generated, and the gate is
@@ -80,7 +80,7 @@ sources: []
 _STANDING_INTRO = (
     'One row per claim, generated from claim `_index.md` frontmatter.'
     ' The ledger `lemmas.md` carries the exact statements; look up one'
-    " row with `grep '^| L527 |' collatz/lemmas.md`."
+    " row with `grep '^| L527 |' math/lemmas.md`."
     ' Regenerate with `collatz ledger`; hand edits are overwritten.'
 )
 

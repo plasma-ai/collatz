@@ -3,7 +3,7 @@ Collatz/G0Cycles/L2_CycleEquationAdmissibility/Proof.lean -- the
 proof of claim L2 (cycle equation + admissibility).
 
 The argument is the wiki proof page's
-(collatz/theory/g0_cycles/L2_cycle_equation_admissibility/_proof.md): Lemma A
+(math/theory/g0_cycles/L2_cycle_equation_admissibility/_proof.md): Lemma A
 (the orbit formula `2^j x_j = 3^{a_j} x_0 + ρ_j`, division-free) by
 induction on the step count; the cycle equation by closing the loop
 at `j = n`; each consequence a short argument on top. The

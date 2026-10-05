@@ -25,12 +25,12 @@ primitives instead of restating them:
   sign of `a + b*log2(3)` and certified `log2` enclosures.
 - `tools.core.harness` -- the `Checker` pass/fail protocol and the standard
   `evidence/main.py` argument parser (`--quick`).
-- `tools.core.ledger` -- the generator behind `collatz/lemmas.md` and
-  `collatz/standing.md`.
+- `tools.core.ledger` -- the generator behind `math/lemmas.md` and
+  `math/standing.md`.
 - `tools.core.reflint` -- the repository reference linter.
 - `tools.core.display_extinction` -- the display-equality extinction gate behind
   `collatz display-gate` (rational and registered irrational decimal displays
-  under `collatz/`).
+  under `math/` and `library/`).
 - `tools.core.files` -- the working files and prospective tree ids the gate and
   the screen read, as a commit made now would see them.
 - `tools.core.gate` -- the convention-6 gate battery behind `collatz gate`.
@@ -51,7 +51,8 @@ directory. From the repository root:
 ```sh
 uv sync --group test --group lint --group type
 uv run --no-sync pre-commit install
-uv run --no-sync wiki config --path collatz
+uv run --no-sync wiki config --path math
+uv run --no-sync wiki config --path library
 uv run --no-sync wiki config --path wiki
 uv run --no-sync wiki config --path campaign/guides
 uv run --no-sync collatz gate
@@ -66,9 +67,9 @@ repository root so they use that environment.
 ## Usage
 
 Regenerate the generated claim views from claim `_index.md` frontmatter under
-`collatz/theory/`: the ledger (`collatz/lemmas.md`, one row per claim with the
-exact statement) and the compact standing table (`collatz/standing.md`, the same
-rows with a readable name in place of the statement). Library and research pages
+`math/theory/`: the ledger (`math/lemmas.md`, one row per claim with the exact
+statement) and the compact standing table (`math/standing.md`, the same rows
+with a readable name in place of the statement). Library and research pages
 never mint claim rows; research has no mandatory lead/route/door taxonomy:
 
 ```shell
@@ -77,8 +78,8 @@ uv run --no-sync collatz ledger --path . --check   # exit 1 when stale
 ```
 
 The views are regenerated explicitly, never as a side effect of a wiki sweep:
-run `collatz ledger` after any claim edit and before
-`wiki update --path collatz`, and let `--check` catch a stale view at the gate.
+run `collatz ledger` after any claim edit and before `wiki update --path math`,
+and let `--check` catch a stale view at the gate.
 
 Lint every reference surface of the repository:
 
@@ -89,21 +90,21 @@ uv run --no-sync collatz reflint --path .
 The linter checks tracked and non-ignored untracked working files, including new
 destinations of unstaged moves. Ignored scratch is excluded. Six surfaces are
 checked: every relative markdown path reference resolves (including plain
-cross-root links between `collatz/` and `wiki/`); every wikilink under the wiki
-roots (`collatz/`, `wiki/`, `campaign/guides/`) resolves to a page or asset;
-generated files regenerate to an empty diff (the ledger scan's claim-frontmatter
-and claim-shape findings surface here); every `depends_on` id names an existing
-claim; when `lean/` is present, the claim surface and `lean/Manifest.json` name
-each other exactly (tier-2 claims name manifest declarations, manifest
-claim-surface declarations belong to pinned claims whose status matches what was
-declared, and every kernel dependency the manifest records for a claim is
-disclosed in that claim's `depends_on` frontmatter; while `lean/` is absent this
-check is skipped with a note on stderr); and every tracked or non-ignored
-untracked text file is free of machine-local references -- absolute home paths,
-the private temp root, and paths into another checkout's `.fractal/` or
-`.worktrees/` tree -- with those two trees themselves exempt and noted on
-stderr. The two markdown surfaces skip a converter canonical -- the `.md` at a
-held PDF's stem in its `collatz/library/<folder>/`, the paper's own words in
+cross-root links between `math/` and `wiki/`); every wikilink under the wiki
+roots (`math/`, `library/`, `wiki/`, `campaign/guides/`) resolves to a page or
+asset; generated files regenerate to an empty diff (the ledger scan's
+claim-frontmatter and claim-shape findings surface here); every `depends_on` id
+names an existing claim; when `lean/` is present, the claim surface and
+`lean/Manifest.json` name each other exactly (tier-2 claims name manifest
+declarations, manifest claim-surface declarations belong to pinned claims whose
+status matches what was declared, and every kernel dependency the manifest
+records for a claim is disclosed in that claim's `depends_on` frontmatter; while
+`lean/` is absent this check is skipped with a note on stderr); and every
+tracked or non-ignored untracked text file is free of machine-local references
+-- absolute home paths, the private temp root, and paths into another checkout's
+`.fractal/` or `.worktrees/` tree -- with those two trees themselves exempt and
+noted on stderr. The two markdown surfaces skip a converter canonical -- the
+`.md` at a held PDF's stem in its `library/<folder>/`, the paper's own words in
 full and never a page. Findings print as `path:line: message` diagnostics; the
 exit code is the contract (0 clean, 1 findings).
 
@@ -115,19 +116,19 @@ Gate the decimal displays of the math tree:
 uv run --no-sync collatz display-gate --path .
 ```
 
-The gate scans corpus `.md` and `.py` files under `collatz/` and reports
-recognized rational equality displays with their original source lines and exact
-directions. The rational checks use a restricted integer arithmetic grammar;
-registered repaired and irrational sites have separate checks. The registers are
-the module-level tables `REPAIRED_SITES` and `REGISTERED_IRRATIONAL` in
-`tools/core/display_extinction.py`, so registering a site is a tools change
-covered by the tools test suite. Exit 0 means those checks pass and the required
-sites remain present. Exponent expressions and unregistered irrational displays
-are outside that coverage and need separate justification. The scan skips a
-converter canonical -- the `.md` at a held PDF's stem in its
-`collatz/library/<folder>/`, the paper's own words in full and never edited to
-satisfy a check. The scan also skips any path with a dot-directory part, such as
-the converter's record files under `.convert/`.
+The gate scans corpus `.md` and `.py` files under `math/` and `library/` and
+reports recognized rational equality displays with their original source lines
+and exact directions. The rational checks use a restricted integer arithmetic
+grammar; registered repaired and irrational sites have separate checks. The
+registers are the module-level tables `REPAIRED_SITES` and
+`REGISTERED_IRRATIONAL` in `tools/core/display_extinction.py`, so registering a
+site is a tools change covered by the tools test suite. Exit 0 means those
+checks pass and the required sites remain present. Exponent expressions and
+unregistered irrational displays are outside that coverage and need separate
+justification. The scan skips a converter canonical -- the `.md` at a held PDF's
+stem in its `library/<folder>/`, the paper's own words in full and never edited
+to satisfy a check. The scan also skips any path with a dot-directory part, such
+as the converter's record files under `.convert/`.
 
 Install the repo-local git hooks (the pre-push backstop):
 
@@ -139,12 +140,12 @@ The installer writes `.git/hooks/pre-push` to reject pushed tips containing
 runtime records, then hands the pushed refs to `git lfs pre-push`, which uploads
 the objects behind the PDF pointers and fails the push with exit 2 when git-lfs
 is not installed. It permits clean main and contribution branches.
-`.worktrees/`, `tmp/`, and `collatz/tmp/` are rejected whole; `.worktrees/` is
-the directory where the Fractal harness keeps the per-node Git worktrees it
-checks out, hidden from the index by the harness-managed `info/exclude` rather
-than by `.gitignore`. Under `.fractal/` the guard mirrors Fractal's own
-publication law, read from the Fractal 1.3.0 package, so a tracked node seed
-publishes while runtime state cannot:
+`.worktrees/`, `tmp/`, and `math/tmp/` are rejected whole; `.worktrees/` is the
+directory where the Fractal harness keeps the per-node Git worktrees it checks
+out, hidden from the index by the harness-managed `info/exclude` rather than by
+`.gitignore`. Under `.fractal/` the guard mirrors Fractal's own publication law,
+read from the Fractal 1.3.0 package, so a tracked node seed publishes while
+runtime state cannot:
 
 - **Rejected anywhere under `.fractal/`**: every name Fractal's exclude template
   hides (`fractal/_assets/git/exclude`, kept in lockstep with the loop marker
@@ -215,11 +216,11 @@ Run the corpus's executable evidence and report, gating nothing:
 ```shell
 uv run --no-sync collatz evidence --list
 uv run --no-sync collatz evidence --quick --jobs 1
-uv run --no-sync collatz evidence --select collatz/theory/g0_cycles/L1_cycle_bijection
+uv run --no-sync collatz evidence --select math/theory/g0_cycles/L1_cycle_bijection
 ```
 
-`collatz evidence` finds every `main.py` under an `evidence/` folder of
-`collatz/`, plus programs declared `# evidence: entry`, runs each from the
+`collatz evidence` finds every `main.py` under an `evidence/` folder of `math/`
+or `library/`, plus programs declared `# evidence: entry`, runs each from the
 repository root with the same interpreter, prints one line per program under the
 stream convention, and writes a JSON Lines report under ignored `tmp/evidence/`.
 The default run is each program's full declared computation; `--quick` is the
@@ -238,13 +239,13 @@ uv run --no-sync collatz lead-audit
 ```
 
 `collatz lead-audit` finds every lead page -- the `_index.md` of a folder
-directly under a `leads/` folder of `collatz/`, among the tracked and
-non-ignored untracked files -- and prints one line per defect in its
-frontmatter: a missing or unknown `research_state` or `review_status`, a closed
-lead whose `desc` does not begin with `Closed (<outcome>): ` or an unclosed lead
-whose `desc` does, a `last_reviewed` that is not a calendar date `YYYY-MM-DD`, a
-target field (`LEAD_TARGET_FIELDS` in `tools/constants.py`, empty here) missing
-or not a nonempty list of distinct positive integers, a forbidden key
+directly under a `leads/` folder of `math/`, among the tracked and non-ignored
+untracked files -- and prints one line per defect in its frontmatter: a missing
+or unknown `research_state` or `review_status`, a closed lead whose `desc` does
+not begin with `Closed (<outcome>): ` or an unclosed lead whose `desc` does, a
+`last_reviewed` that is not a calendar date `YYYY-MM-DD`, a target field
+(`LEAD_TARGET_FIELDS` in `tools/constants.py`, empty here) missing or not a
+nonempty list of distinct positive integers, a forbidden key
 (`LEAD_FORBIDDEN_KEYS` there), or frontmatter that does not parse. It checks
 keys and vocabulary only, never the prose, and writes nothing. Exit 0 means no
 findings; 1 findings; 2 a command or usage error. No gate leg or hook runs the
@@ -257,11 +258,11 @@ uv run --no-sync collatz license-audit
 ```
 
 `collatz license-audit` finds every library card -- the `_index.md` of a folder
-directly under `collatz/library/` (`LIBRARY_CARD_DEPTH` in `tools/constants.py`,
-1 here), among the tracked and non-ignored untracked files -- and prints one
-line per defect of its `license` key against the third-party files held directly
-in the card folder (`.pdf`, `.ps.gz`, `.html.gz`, `.tar.gz`): held files without
-a `license`, a `license` without a held file, a mapping for one held file or a
+directly under `library/` (`LIBRARY_CARD_DEPTH` in `tools/constants.py`, 1
+here), among the tracked and non-ignored untracked files -- and prints one line
+per defect of its `license` key against the third-party files held directly in
+the card folder (`.pdf`, `.ps.gz`, `.html.gz`, `.tar.gz`): held files without a
+`license`, a `license` without a held file, a mapping for one held file or a
 scalar for several, mapping keys that do not name exactly the held files in byte
 order, a term outside the vocabulary (an SPDX license identifier, an unversioned
 Creative Commons `LicenseRef-CC-*` term, `reserved` or `unstated`), the term of

@@ -3,7 +3,7 @@ Collatz/SpinePotential/L142_SyracuseWedgePrice/Fidelity.lean --
 statement-fidelity suite for claim L142 (Syracuse wedge price + 5x+1
 reversal).
 
-Wiki statement (collatz/theory/spine_potential/L142_syracuse_wedge_price),
+Wiki statement (math/theory/spine_potential/L142_syracuse_wedge_price),
 clauses (i)-(iv). The definition pins fix the span and episode-ledger
 vocabulary against an independent transcription of the prose and
 bridge `IsSpan 3 1` windows to the frozen core's `syracuse` orbits

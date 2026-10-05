@@ -1,7 +1,7 @@
 # L3 clauses (i)–(v): cycle product, approximation, and sign
 
 These modules prove the five clauses of
-[L3's argument](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/_proof.md):
+[L3's argument](../../../../math/theory/g0_cycles/L3_cycle_product_identity/_proof.md):
 the rational telescoping product, positive-cycle inequalities, approximation
 form, convergent window, and negative-cycle sign flip.
 For a shortcut traversal on nonzero integers,
@@ -19,12 +19,12 @@ values and k ≥ 1; (iv) adds its stated window. Clause (v) assumes displayed
 values at most -1 and derives its positive odd count. The construction
 declarations live in plain `namespace Collatz` and are assembled as
 `Collatz.L3.claim : Collatz.L3.statement` in [Proof.lean](Proof.lean).
-The [retained independent fidelity examination and accepted distinct grade](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index.md)
+The [retained independent fidelity examination and accepted distinct grade](../../../../math/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index.md)
 cover the complete frozen five-clause proposition and its prose. This
 author-written correspondence account and the author checks confer no
 independent verification tier. L3 stands at tier 0, kernel-checked and
 author-recorded: the filed
-[non-author promotion decision](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/DECISION.json)
+[non-author promotion decision](../../../../math/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/DECISION.json)
 of 2026-09-14 applied that examination and grade together with the completed
 non-author clean-checkout gate on the Lean subtree of its time, which has
 changed since, so tier 2 waits on a fresh non-author clean-checkout gate and a
@@ -286,7 +286,7 @@ on its inputs. The dependency is fixed by the project's
 [Mathlib lock](../../../lake-manifest.json).
 
 The source proof cites Khinchin's Theorem 19 for the same implication direction.
-Its [source card](../../../../collatz/library/khinchin_continued_fractions/theorem_19.md)
+Its [source card](../../../../library/khinchin_continued_fractions/theorem_19.md)
 records that the statement was checked and the proof was not read. The Lean
 construction uses Mathlib's kernel proof of Legendre, not a proof inferred from
 that source card. It asserts neither the converse of Legendre nor equality
@@ -330,7 +330,7 @@ convergent of `Real.logb 2 3`, while its power comparison is `2 < 3`.
 
 ## Author checks and verification
 
-The [Standing paragraph on L3's page](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/_index.md)
+The [Standing paragraph on L3's page](../../../../math/theory/g0_cycles/L3_cycle_product_identity/_index.md)
 records an earlier independent fresh-context whole-claim verification that
 failed to refute the claim: 5n+1 stress with independent rational atanh
 enclosures and certified convergent windows, an independent e² < 8
@@ -338,7 +338,7 @@ certification, re-derivation of the unreduced direction, the converse guard,
 and the 3n-1 twin. That summary still does not identify the exact reviewed
 inputs or link its primary assessment.
 
-The separate [current fidelity record](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index.md)
+The separate [current fidelity record](../../../../math/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index.md)
 retains the independent examination by the examiner and the accepted distinct
 grade by the separate Claude Fable 5.1 grader, both fresh-context and sealed,
 and both filed on 2026-09-14.
@@ -352,7 +352,7 @@ L3 statement hash does not unfold. The retained driver checks these identities
 and runs the retained finite Python keeper and standalone Lean surface and
 keeper. These checks do not substitute for the adopted revision's non-author
 clean-checkout gate, which the
-[promotion filing](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/_index.md)
+[promotion filing](../../../../math/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/_index.md)
 records together with the decision that warranted tier 2 at the time. The
 correspondence account above remains author-written; the independent fidelity
 finding does not supply the primary report that the earlier verification

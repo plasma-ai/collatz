@@ -1,0 +1,34 @@
+---
+name: theory/wall/wallb/d2_d3/L643_margin_gate_theorem/evidence
+desc: |
+  Machine evidence for L643: at every first mismatch over unit
+  heads < 2^14 (both bump levels) the z-orbit retrace, G1 at every
+  k <= j, G2's governance to the gate with the mod-9 steering law,
+  G3's signs with k* < j, and G4's boundary layer are asserted;
+  plus the pure-orbit box (identity + sign, every odd unit
+  |m| <= 5001, depth 300). Standard library only; exit 0 = green.
+tags: []
+sources: []
+created: 2026-07-30T11:30:29Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# theory/wall/wallb/d2_d3/L643_margin_gate_theorem/evidence
+
+[[theory/wall/wallb/d2_d3/L643_margin_gate_theorem/_index|..]]
+
+[[theory/wall/wallb/d2_d3/L643_margin_gate_theorem/evidence/governance_check.py|governance_check.py]]: ...
+
+[[theory/wall/wallb/d2_d3/L643_margin_gate_theorem/evidence/main.py|main.py]]: ...
+
+***
+
+Run from the repo root:
+
+```sh
+python3 math/theory/wall/wallb/d2_d3/L643_margin_gate_theorem/evidence/main.py
+```
+
+The statement's larger machine cap reproduces with
+`python3 governance_check.py --bits 16 --m-max 20001 --k-steps 400`
+(run from this directory; ~4 min).

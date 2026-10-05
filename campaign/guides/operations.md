@@ -260,7 +260,7 @@ interfaces.
 A retained INTEGRATE provides an in-iteration intake window at `work_timeout`.
 At its start, select only returns already settled and committed; never wait for
 children or re-arm them to obtain a return. If none is eligible, write one
-private checkpoint line and end. A probe can outrun the parent's WORK, so
+private checkpoint line and end. A probe can outrun the parent's main step, so
 same-iteration intake needs the child's whole run, including its commit hook, to
 settle before the INTEGRATE boundary; a return that settles later is taken in at
 the next INTEGRATE boundary or a continuation's PREPARE, and the operator holds
@@ -268,12 +268,13 @@ it explicitly until then. Compose the selected mathematical and product
 interfaces, reconcile assumptions and scope, and rerun affected checks or
 invalidated production execution. A difficult unfinished composition remains
 work to deliver, not an accepted merge. PREPARE may take in already-settled
-committed returns under the same procedure; WORK consumes their consequences. An
-ordinary Git merge of a child's branch imports its `.fractal/<child>/` seed into
-the parent branch unless the merge removes it from the index; on a private node
-branch this is expected and the intake receipt records it, and the public squash
-under [[runtime]] strips it. Returns that arrive after the final owner seat need
-a named parent or operator for subsequent intake and validation.
+committed returns under the same procedure; the main step consumes their
+consequences. An ordinary Git merge of a child's branch imports its
+`.fractal/<child>/` seed into the parent branch unless the merge removes it from
+the index; on a private node branch this is expected and the intake receipt
+records it, and the public squash under [[runtime]] strips it. Returns that
+arrive after the final owner seat need a named parent or operator for subsequent
+intake and validation.
 
 For public adoption from an independent campaign repository, use [[runtime]]'s
 procedure for the current corpus destination, including a descriptive public
@@ -300,16 +301,17 @@ freeze of an agent process.
 
 Resume retains the run budget and iteration count; it credits the paused span to
 run and iteration deadlines. Continuation arms a new run and its cap. A run that
-crosses its cap during WORK ends at the between-steps check after WORK, so the
-iteration's later steps do not run. A bare `--continue` after a budget-ended run
-is refused with the budget message; the continuation names its new cap with
-`--max-cost`. `--continue --max-cost` also retunes the reserve: a reserve at the
-default tenth of the old cap becomes a tenth of the new cap, any other reserve
-carries over unchanged, and the launch commits the configuration change on the
-node branch either way; check the effective reserve after a continuation.
-Reconcile accrued campaign spend, useful partial files, pending directives, and
-input changes before either operation. `--clean` on continuation discards
-uncommitted project files; it is not a routine recovery flag.
+crosses its cap during the main step ends at the between-steps check after the
+main step, so the iteration's later steps do not run. A bare `--continue` after
+a budget-ended run is refused with the budget message; the continuation names
+its new cap with `--max-cost`. `--continue --max-cost` also retunes the reserve:
+a reserve at the default tenth of the old cap becomes a tenth of the new cap,
+any other reserve carries over unchanged, and the launch commits the
+configuration change on the node branch either way; check the effective reserve
+after a continuation. Reconcile accrued campaign spend, useful partial files,
+pending directives, and input changes before either operation. `--clean` on
+continuation discards uncommitted project files; it is not a routine recovery
+flag.
 
 [[captain]] applies these controls to an unattended campaign: the budget-landing
 forms, the explicit cap on every continuation, and the stop and kill rules.

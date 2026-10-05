@@ -4,7 +4,7 @@ import Mathlib
 # The finite core of keyhole ladder rigidity
 
 Kernel core of claim L690 (keyhole ladder rigidity), whose card is
-`collatz/theory/spine_potential/L690_keyhole_ladder_rigidity`.  This is a
+`math/theory/spine_potential/L690_keyhole_ladder_rigidity`.  This is a
 fragment landing in `namespace Collatz.KeyholeRigidity`, not a claim surface:
 it proves the two single-rung results below, while Lemma 1 (the single-rung
 fiber) and Theorem 2 (ladder rigidity) of the filed statement remain

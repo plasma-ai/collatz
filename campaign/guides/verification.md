@@ -165,8 +165,8 @@ The neutral report contract requires the actual dependency standing when a
 verdict is accepted. Explicitly allow that narrow read in the commission:
 identify the commissioning branch, resolve its current revision, and read the
 relevant claim metadata, statements, proof interfaces, and generated ledger at
-that revision, for example `git show LEDGER_REV:collatz/lemmas.md`. Record the
-date of that reading and the dependency finding in the mathematical report; the
+that revision, for example `git show LEDGER_REV:math/lemmas.md`. Record the date
+of that reading and the dependency finding in the mathematical report; the
 revision read stays in the private continuation. The ledger is a view, not the
 complete premise interface; name the exact supporting paths in the commission.
 Do not use the old fork's ledger as though it were current or merge the whole

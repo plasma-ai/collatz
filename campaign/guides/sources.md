@@ -25,20 +25,19 @@ claim from them.
 
 ## Know what sits beside the PDF
 
-A source folder `collatz/library/<folder>/` holds the PDF `<stem>.pdf`, the
-source card `_index.md` and the result pages written in the corpus's own words,
-and, written by the converter, the canonical conversion `<stem>.md` at the PDF's
-stem beside the PDF. The canonical is a plain file, not a wiki page. It is the
-one place the paper's own words are kept in full, and when it disagrees with the
-PDF, the PDF wins. The converter's working directory `.convert/<stem>/` holds
-one rendering per converter: `marker.md` from the PDF's text layer,
-`marker2-ocr.md` from the page images, and, when the folder carries the arXiv
-sidecars `.arxiv/`, `.tex/` and `.html/`, `pandoc-html.md` and `pandoc-tex.md`
-from the arXiv source. Three record files sit with the renderings. `_state.json`
-says which rendering seeded the canonical, how similar each other rendering is
-to it, whether the PDF is a scan, and the stamps of the sidecars it read.
-`_history.jsonl` is the converter's ledger. `_notes.md` is the review record of
-every hand repair.
+A source folder `library/<folder>/` holds the PDF `<stem>.pdf`, the source card
+`_index.md` and the result pages written in the corpus's own words, and, written
+by the converter, the canonical conversion `<stem>.md` at the PDF's stem beside
+the PDF. The canonical is a plain file, not a wiki page. It is the one place the
+paper's own words are kept in full, and when it disagrees with the PDF, the PDF
+wins. The converter's working directory `.convert/<stem>/` holds one rendering
+per converter: `marker.md` from the PDF's text layer, `marker2-ocr.md` from the
+page images, and, when the folder carries the arXiv sidecars `.arxiv/`, `.tex/`
+and `.html/`, `pandoc-html.md` and `pandoc-tex.md` from the arXiv source. Three
+record files sit with the renderings. `_state.json` says which rendering seeded
+the canonical, how similar each other rendering is to it, whether the PDF is a
+scan, and the stamps of the sidecars it read. `_history.jsonl` is the
+converter's ledger. `_notes.md` is the review record of every hand repair.
 
 The folder tells a sidecar-sourced work from a PDF-only one. A work with
 sidecars was seeded from `pandoc-html`, or from `pandoc-tex` when the HTML

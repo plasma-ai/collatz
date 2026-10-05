@@ -64,7 +64,7 @@ every clause, quantifier, domain, and definition of the statement with the named
 Lean declaration and its axiom audit, and states whole or partial coverage.
 Independent grading checks a pinned report against the complete contract and
 records pass or void per claim; the grader is distinct from both author and
-reviewer. These are commissioned products within WORK, not selectable modules.
+reviewer. These are commissioned products within ATTACK, not selectable modules.
 
 Attack the mathematics: counterexamples, missing hypotheses, convention drift,
 invalid composition, unsupported quantifiers, and consequence sentences.

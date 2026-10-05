@@ -3,7 +3,7 @@
 One hook is managed: a ``pre-push`` guard that rejects runtime records
 in the tree of each pushed tip and then hands the same ref list to Git
 LFS, which uploads the objects behind the PDF pointers being pushed.
-``.worktrees/``, ``tmp/``, and ``collatz/tmp/`` are rejected whole; under
+``.worktrees/``, ``tmp/``, and ``math/tmp/`` are rejected whole; under
 ``.fractal/`` the guard mirrors Fractal's own law, rejecting the names its
 exclude template hides (``fractal/_assets/git/exclude``, in lockstep with
 the loop markers in ``fractal/constants.py``) and every estate path
@@ -45,7 +45,7 @@ _PRE_PUSH_HOOK = (
 # estate content outside Fractal's commit pipeline record allowlist.
 runtime_record() {
     case "$1" in
-        .worktrees|.worktrees/*|tmp|tmp/*|collatz/tmp|collatz/tmp/*) return 0 ;;
+        .worktrees|.worktrees/*|tmp|tmp/*|math/tmp|math/tmp/*) return 0 ;;
         .fractal/*) ;;
         *) return 1 ;;
     esac
@@ -106,7 +106,7 @@ do
         *) continue ;;
     esac
     if ! paths=$(git ls-tree -r --name-only "$local_oid" -- \
-        .fractal .worktrees tmp collatz/tmp)
+        .fractal .worktrees tmp math/tmp)
     then
         echo "pre-push hook: cannot inspect pushed tip $local_ref" >&2
         exit 1

@@ -7,6 +7,7 @@ import pathlib
 
 import pytest
 
+from tools.constants import MATH_DIR
 from tools.core.ledger import write_views
 from tools.core.reflint import lint_references
 
@@ -46,18 +47,18 @@ def repo(tmp_path: pathlib.Path) -> pathlib.Path:
         tmp_path / 'wiki' / 'anatomy.md',
         '# anatomy',
         '',
-        'Claims live in [math](../collatz/lemmas.md).',
+        'Claims live in [math](../math/lemmas.md).',
     )
-    write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
+    write_claim(tmp_path / 'math', 'wall', 1, 'first')
     write_page(
-        tmp_path / 'collatz' / 'theory' / 'wall' / 'L1_first' / '_proof.md',
+        tmp_path / 'math' / 'theory' / 'wall' / 'L1_first' / '_proof.md',
         '# proof',
         '',
         'The law is [anatomy](../../../../wiki/anatomy.md); see the',
         '[statement](_index.md) and the [ledger](../../../lemmas.md).',
     )
     # generate the current ledger
-    write_views(tmp_path / 'collatz')
+    write_views(tmp_path / 'math')
     return tmp_path
 
 
@@ -134,7 +135,7 @@ def test_broken_and_absolute_references_are_findings(repo: pathlib.Path) -> None
         'See [missing](no_such_page.md) for nothing.',
         '',
         'See [absolute](/etc/hosts) for leakage.',
-        'See [anchored](../collatz/nope.md#section) for anchors.',
+        'See [anchored](../math/nope.md#section) for anchors.',
     )
     report = lint_references(repo)
     assert report.clean is False
@@ -144,8 +145,7 @@ def test_broken_and_absolute_references_are_findings(repo: pathlib.Path) -> None
     assert "wiki/method.md:3: broken reference 'no_such_page.md'" in report.issues
     assert "wiki/method.md:5: absolute path reference '/etc/hosts'" in report.issues
     assert (
-        "wiki/method.md:6: broken reference '../collatz/nope.md#section'"
-        in report.issues
+        "wiki/method.md:6: broken reference '../math/nope.md#section'" in report.issues
     )
 
 
@@ -217,7 +217,7 @@ def test_wikilink_code_and_placeholder_targets_never_count(
         repo / 'wiki' / 'examples.md',
         '# examples',
         '',
-        'A door row names [[collatz/…/L9_missing/_index]] by placeholder,',
+        'A door row names [[math/…/L9_missing/_index]] by placeholder,',
         'and a recipe names [[<area>/<claim>/_index]] by slot.',
         '',
         '```markdown',
@@ -247,7 +247,7 @@ def test_library_canonicals_are_outside_the_markdown_sweeps(
     # a library source folder: the held PDF, the converter's canonical
     # carrying the paper's LaTeX brackets and a figure link, and a result
     # page with a dangling wikilink
-    source = repo / 'collatz' / 'library' / 'author_2001_slug'
+    source = repo / 'library' / 'author_2001_slug'
     write_page(
         source / 'author_2001_slug.md',
         '# The paper',
@@ -258,7 +258,22 @@ def test_library_canonicals_are_outside_the_markdown_sweeps(
     write_page(source / 'theorem_1.md', '# Theorem 1', '', 'See [[absent]].')
     report = lint_references(repo)
     assert report.issues == (
-        "collatz/library/author_2001_slug/theorem_1.md:3: dangling wikilink 'absent'",
+        "library/author_2001_slug/theorem_1.md:3: dangling wikilink 'absent'",
+    )
+
+
+def test_retained_copies_are_outside_the_wikilink_sweep(repo: pathlib.Path) -> None:
+    """Test a retained copy's dangling wikilinks never count while its record's do."""
+    # a verification record beside two retained copies of the examined pages
+    verify = repo / 'math' / 'theory' / 'wall' / 'L1_first' / 'evidence' / 'verify'
+    write_page(
+        verify / 'assets' / 'subject' / 'page.md', '# Retained', '', 'See [[gone]].'
+    )
+    write_page(verify / 'frozen_subject' / 'page.md', '# Frozen', '', 'See [[gone]].')
+    write_page(verify / 'review.md', '# Review', '', 'See [[absent]].')
+    report = lint_references(repo)
+    assert report.issues == (
+        "math/theory/wall/L1_first/evidence/verify/review.md:3: dangling wikilink 'absent'",
     )
 
 
@@ -296,51 +311,51 @@ def test_generated_views_must_regenerate_to_an_empty_diff(
 ) -> None:
     """Test that a missing or stale view is a finding, by name, until regenerated."""
     # a grown corpus leaves both views stale, each its own finding
-    write_claim(repo / 'collatz', 'wall', 2, 'second')
+    write_claim(repo / 'math', 'wall', 2, 'second')
     report = lint_references(repo)
     assert report.issues == (
-        'collatz/lemmas.md:1: stale generated ledger (run `collatz ledger`)',
-        'collatz/standing.md:1: stale generated standing view (run `collatz ledger`)',
+        'math/lemmas.md:1: stale generated ledger (run `collatz ledger`)',
+        'math/standing.md:1: stale generated standing view (run `collatz ledger`)',
     )
     # a missing ledger is a finding too
-    (repo / 'collatz' / 'lemmas.md').unlink()
+    (repo / 'math' / 'lemmas.md').unlink()
     report = lint_references(repo)
     assert (
-        'collatz/lemmas.md:1: missing generated ledger (run `collatz ledger`)'
+        'math/lemmas.md:1: missing generated ledger (run `collatz ledger`)'
         in report.issues
     )
     # regeneration clears both
-    write_views(repo / 'collatz')
+    write_views(repo / 'math')
     report = lint_references(repo)
     assert report.clean is True, report.issues
     # a hand edit to the standing view alone is its own finding
-    standing = repo / 'collatz' / 'standing.md'
+    standing = repo / 'math' / 'standing.md'
     standing.write_text(
         standing.read_text(encoding='utf-8') + 'hand edit\n', encoding='utf-8'
     )
     report = lint_references(repo)
     assert report.issues == (
-        'collatz/standing.md:1: stale generated standing view (run `collatz ledger`)',
+        'math/standing.md:1: stale generated standing view (run `collatz ledger`)',
     )
     # so is a missing standing view
     standing.unlink()
     report = lint_references(repo)
     assert report.issues == (
-        'collatz/standing.md:1: missing generated standing view (run `collatz ledger`)',
+        'math/standing.md:1: missing generated standing view (run `collatz ledger`)',
     )
-    write_views(repo / 'collatz')
+    write_views(repo / 'math')
     # a malformed claim surfaces as findings instead of a crash
-    write_claim(repo / 'collatz', 'wall', 3, 'broken', status='wrong')
+    write_claim(repo / 'math', 'wall', 3, 'broken', status='wrong')
     report = lint_references(repo)
     assert any(
-        "collatz/theory/wall/L3_broken/_index.md: invalid status 'wrong'" in issue
+        "math/theory/wall/L3_broken/_index.md: invalid status 'wrong'" in issue
         for issue in report.issues
     ), report.issues
 
 
 def test_research_has_no_required_ladder_taxonomy(repo: pathlib.Path) -> None:
     """Research accepts free-form pages and optional topic folders."""
-    research = repo / 'collatz' / 'research' / 'wall' / 'question_l1'
+    research = repo / 'math' / 'research' / 'wall' / 'question_l1'
     write_page(
         research / 'notes.md', '# An unfinished approach', '', 'A useful question.'
     )
@@ -356,13 +371,13 @@ def test_lean_manifest_and_tier_two_claims_name_each_other(
 ) -> None:
     """Test the two-way check between tier-2 claims and the lean manifest."""
     # promote the claim to tier 2 and stand up a lean corpus
-    claim_index = repo / 'collatz' / 'theory' / 'wall' / 'L1_first' / '_index.md'
+    claim_index = repo / 'math' / 'theory' / 'wall' / 'L1_first' / '_index.md'
     content = claim_index.read_text(encoding='utf-8')
     content = content.replace(
         'status: open', 'status: proved\ntier: 2\nlean: Collatz.L1.claim'
     )
     claim_index.write_text(content, encoding='utf-8')
-    write_views(repo / 'collatz')
+    write_views(repo / 'math')
     (repo / 'lean').mkdir()
     # a lean corpus without its manifest is a finding
     report = lint_references(repo)
@@ -463,9 +478,9 @@ def test_manifest_kernel_dependencies_must_be_disclosed(
     """Test that manifest-recorded kernel dependencies appear in depends_on."""
     # two proved claims (plus a third for over-disclosure); L2's kernel
     # proof consumes L1 per the manifest
-    write_claim(tmp_path / 'collatz', 'wall', 3, 'third')
+    write_claim(tmp_path / 'math', 'wall', 3, 'third')
     write_claim(
-        tmp_path / 'collatz',
+        tmp_path / 'math',
         'wall',
         1,
         'first',
@@ -473,7 +488,7 @@ def test_manifest_kernel_dependencies_must_be_disclosed(
         lean='Collatz.L1.claim',
     )
     write_claim(
-        tmp_path / 'collatz',
+        tmp_path / 'math',
         'wall',
         2,
         'second',
@@ -481,7 +496,7 @@ def test_manifest_kernel_dependencies_must_be_disclosed(
         lean='Collatz.L2.claim',
         depends_on=page_deps or None,
     )
-    write_views(tmp_path / 'collatz')
+    write_views(tmp_path / 'math')
     # the manifest records both surfaces and L2's kernel dependencies
     (tmp_path / 'lean').mkdir()
     (tmp_path / 'lean' / 'Manifest.json').write_text(
@@ -591,8 +606,8 @@ def test_manifest_surface_joins_coherently_with_claim_status(
 ) -> None:
     """Test that surfaced claims must exist, pin, and match their status."""
     # build one claim, its current ledger, and the declared manifest surface
-    write_claim(tmp_path / 'collatz', 'wall', 1, 'first', status=status, lean=lean)
-    write_views(tmp_path / 'collatz')
+    write_claim(tmp_path / 'math', 'wall', 1, 'first', status=status, lean=lean)
+    write_views(tmp_path / 'math')
     (tmp_path / 'lean').mkdir()
     names = [f'Collatz.L1.{leaf}' for leaf in declared]
     row = {'id': 'L1', 'compiler': [], 'depends': []}
@@ -692,7 +707,7 @@ def test_manifest_compiler_axioms_and_the_card_key_require_each_other(
     """Test the two-way join between a row's compiler list and assumes: compiler."""
     # one proved tier-2 claim pinned to its manifested claim declaration
     write_claim(
-        tmp_path / 'collatz',
+        tmp_path / 'math',
         'wall',
         1,
         'first',
@@ -701,7 +716,7 @@ def test_manifest_compiler_axioms_and_the_card_key_require_each_other(
         assumes=assumes,
         lean='Collatz.L1.claim',
     )
-    write_views(tmp_path / 'collatz')
+    write_views(tmp_path / 'math')
     rows = [] if row is None else [{'id': 'L1', 'depends': [], **row}]
     write_manifest(tmp_path, ['Collatz.L1.statement', 'Collatz.L1.claim'], *rows)
     # the card and the row agree, or the findings name the card or the manifest
@@ -713,7 +728,7 @@ def test_manifest_compiler_axioms_and_the_card_key_require_each_other(
     elif issue.startswith('lean/'):
         assert report.issues == (issue,)
     else:
-        assert report.issues == (f'collatz/theory/wall/L1_first/_index.md:1: {issue}',)
+        assert report.issues == (f'math/theory/wall/L1_first/_index.md:1: {issue}',)
 
 
 @pytest.mark.parametrize(
@@ -738,7 +753,7 @@ def test_compiler_assumption_is_independent_of_tier_and_status(
     """Test that a keyed card and its compiler axiom lint clean at every tier."""
     # one claim pinned to its own proof declaration, whose row lists the axiom
     write_claim(
-        tmp_path / 'collatz',
+        tmp_path / 'math',
         'wall',
         1,
         'first',
@@ -747,7 +762,7 @@ def test_compiler_assumption_is_independent_of_tier_and_status(
         assumes='compiler',
         lean=f'Collatz.L1.{role}',
     )
-    write_views(tmp_path / 'collatz')
+    write_views(tmp_path / 'math')
     write_manifest(
         tmp_path,
         ['Collatz.L1.statement', f'Collatz.L1.{role}'],
@@ -789,14 +804,14 @@ def test_machine_local_references_are_findings_in_tracked_files(
     node = '.frac' + 'tal/main.example.node/memory/state.md'
     temp = '/priv' + 'ate/tmp/scratch.json'
     write_page(
-        repo / 'collatz' / 'theory' / 'wall' / 'L1_first' / 'notes.md',
+        repo / 'math' / 'theory' / 'wall' / 'L1_first' / 'notes.md',
         '# notes',
         '',
         f'The driver ran from `{home}` reading {node}',
         f'with scratch at {temp}.',
     )
     # unmasked: a code fence hides nothing from this sweep
-    (repo / 'collatz' / 'theory' / 'wall' / 'L1_first' / 'driver.py').write_text(
+    (repo / 'math' / 'theory' / 'wall' / 'L1_first' / 'driver.py').write_text(
         f'WT = "{home}"\n', encoding='utf-8'
     )
     # generic harness mentions never count: no dotted node path, no finding
@@ -827,7 +842,9 @@ def test_unstaged_moves_and_new_pages_are_checked(repo: pathlib.Path) -> None:
     write_page(
         repo / 'campaign' / 'guides' / 'guide.md', '# Guide', '', 'See [[absent]].'
     )
-    (repo / '.gitignore').write_text('tmp/\ncollatz/tmp/\n', encoding='utf-8')
+    # the scratch folders of the repository root and of the mathematics root
+    ignored = '\n'.join(('tmp/', '/'.join((MATH_DIR, 'tmp', '')), ''))
+    (repo / '.gitignore').write_text(ignored, encoding='utf-8')
     write_page(repo / 'tmp' / 'notes.md', '# Scratch', '', '[bad](absent.md)', local)
     report = lint_references(repo)
     assert any('scripts/new.md:3: machine-local home path' in i for i in report.issues)
@@ -867,11 +884,11 @@ def test_revision_anchored_node_paths_are_still_findings(
     """A `<rev>:` anchor cites a corpus path; it never launders a node path."""
     node = '.frac' + 'tal/main.example.verify/REPORT.md'
     write_page(
-        repo / 'collatz' / 'theory' / 'wall' / 'L1_first' / 'report.md',
+        repo / 'math' / 'theory' / 'wall' / 'L1_first' / 'report.md',
         '# report',
         '',
         "Recovered from the tree as it stood on 2026-07-27, where it was the verifier's",
-        'tracked REPORT.md; compare `git show <the tree as it stood on 2026-07-27>:collatz/theory/wall/L1_first/report.md`.',
+        'tracked REPORT.md; compare `git show <the tree as it stood on 2026-07-27>:math/theory/wall/L1_first/report.md`.',
         f'Recovered with `git show <the tree as it stood on 2026-07-27>:{node}`;',
         f'it lived at `{node}` on that date.',
     )
@@ -921,8 +938,8 @@ def test_generic_runtime_roots_are_portable_documentation(repo: pathlib.Path) ->
 
 def test_depends_on_ids_must_name_existing_claims(repo: pathlib.Path) -> None:
     """Test that a depends_on edge naming no existing claim is a finding."""
-    write_claim(repo / 'collatz', 'wall', 2, 'second', depends_on=['L1', 'L999'])
-    write_views(repo / 'collatz')
+    write_claim(repo / 'math', 'wall', 2, 'second', depends_on=['L1', 'L999'])
+    write_views(repo / 'math')
     report = lint_references(repo)
     assert any(
         'depends_on names no existing claim (L999)' in issue for issue in report.issues

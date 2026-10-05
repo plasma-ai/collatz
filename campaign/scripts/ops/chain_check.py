@@ -25,7 +25,7 @@ Refusals (exit 7, one line each):
   max_iters 1 with a positive child grant, or with an optional MANAGE or
     INTEGRATE;
   sync true.
-Warnings (printed, exit 0): PLAN, ATTACK, CHALLENGE or RESOLVE deployed with
+Warnings (printed, exit 0): PLAN, ADVANCE, CHALLENGE or RESOLVE deployed with
 max_iters 1; effort max with max_iters 1.
 
 Usage: chain_check.py <node dir> [--continuation]
@@ -117,7 +117,7 @@ values = record.get("values", {})
 work_timeout = values.get("work_timeout")
 if work_timeout is None:
     # The template default is filled into the record at init; a hand-edited
-    # record without it falls back to what the rendered WORK step carries.
+    # record without it falls back to what the rendered main step carries.
     for name, step in zip(files, deployed):
         if step in work_steps:
             work_timeout = frontmatter(os.path.join(steps_dir, name)).get("timeout")
@@ -158,14 +158,14 @@ if grant:
 if config.get("sync") is True:
     refusals.append("sync is true; a campaign node runs with sync false")
 if max_iters == 1:
-    for step in ("PLAN", "ATTACK", "CHALLENGE", "RESOLVE"):
+    for step in ("PLAN", "ADVANCE", "CHALLENGE", "RESOLVE"):
         if step in kept:
             warnings.append(f"{step} is deployed on a one-iteration node; it pays for itself only when the "
                             "commission names the question it answers")
     if config.get("effort") == "max":
         warnings.append("effort max on a one-iteration node; a bounded child usually takes --effort=high")
 if seconds(work_timeout) is None:
-    refusals.append(f"work_timeout {work_timeout!r} is not a duration (recorded under [values] or in the WORK step)")
+    refusals.append(f"work_timeout {work_timeout!r} is not a duration (recorded under [values] or in the main step)")
 if seconds(step_timeout) is None:
     refusals.append(f"step_timeout {step_timeout!r} in config.json is not a duration")
 

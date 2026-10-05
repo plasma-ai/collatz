@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:29:42Z
-updated: 2026-10-03T03:36:20Z
+updated: 2026-10-05T06:03:31Z
 ---
 
 # wiki
@@ -15,7 +15,7 @@ updated: 2026-10-03T03:36:20Z
 [[anatomy|anatomy]]: The corpus law: repository layout, precise claims,
 free-form research, evidence, verification tiers, generated views, source
 records, and naming, followed by the Collatz-specific area names. Binding for
-every contribution to collatz/, regardless of the tools used.
+every contribution to math/ and library/, regardless of the tools used.
 
 [[approach_vetting|approach_vetting]]: Develop consequential proof routes with
 editable arguments, shared provisional work, and targeted checks. Scope
@@ -57,8 +57,8 @@ in the Wall Lean corpus: what the L175 claim folder carries as shared `namespace
 Collatz` leaves, which parts of L160 those leaves do and do not formalize, and
 the build gotchas of this cluster.
 
-[[math_authoring|math_authoring]]: Mechanics of authoring pages under collatz/
-and wiki/ with the wiki CLI: name normalization, link forms, generated stubs and
+[[math_authoring|math_authoring]]: Mechanics of authoring pages under math/ and
+wiki/ with the wiki CLI: name normalization, link forms, generated stubs and
 views, evidence hygiene, formatting conventions, and the update/lint cycle.
 Complements anatomy.md (the law); this page is the tooling how-to, with the
 Collatz-specific rules in their own section.
@@ -101,4 +101,4 @@ for corpus structure and [[verification]] for what claim tiers warrant; use
 [[approach_vetting]] explains mathematical tests for research proposals,
 [[weaving]] explains honest connections between results and sources, and
 [[tools]] and [[integration_gate]] describe the shared checks. The mathematical
-record itself is the [Collatz corpus](../collatz/_index.md).
+record itself is the [Collatz corpus](../math/_index.md).

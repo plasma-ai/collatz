@@ -2,7 +2,7 @@
 Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Correspondence.lean
 -- author-side clock and count interfaces for claim L715.
 
-Wiki claim: collatz/theory/g2_divergence/L715_explicit_positive_density_log_time.
+Wiki claim: math/theory/g2_divergence/L715_explicit_positive_density_log_time.
 These lemmas relate the bounded witness to the least hitting witness, express
 the strict count on [1, X), and record clock monotonicity and boundary values.
 They supply no independent whole-statement fidelity verdict.

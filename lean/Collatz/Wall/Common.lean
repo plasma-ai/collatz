@@ -6,9 +6,9 @@ completion-congruence bank.
 PROVENANCE + SCOPE (vocabulary landing, no claim surface). This
 module is the shared engine of the wall/chains kernel fragments: the
 conventions block common to the cards
-collatz/theory/wall/chains/L212_chain_structure_theorem,
-collatz/theory/wall/chains/L213_last_letter_shift, and
-collatz/theory/wall/chains/L224_c2b_theorem_r6 (odd INTO-1 chains at q = 3,
+math/theory/wall/chains/L212_chain_structure_theorem,
+math/theory/wall/chains/L213_last_letter_shift, and
+math/theory/wall/chains/L224_c2b_theorem_r6 (odd INTO-1 chains at q = 3,
 full extraction, ORBIT words, `E_i` partial sums, `rho`, the margin
 identity `2^E = 3^r v_0 + c rho`), plus the elementary
 completion-congruence bank (LTE-exact divisibilities) their proofs

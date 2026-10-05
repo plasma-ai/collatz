@@ -6,12 +6,14 @@ parent directories), also check the parent directory for `AGENTS.md`.
 
 ## Overview
 
-Guidance for agents working on the Collatz research corpus. `collatz/` is the
-mathematical wiki: `collatz/theory/` holds precise claims, proofs, refutations,
-and evidence; `collatz/library/` holds source documents, digests, and extracted
-results; `collatz/research/frontiers.md` maps research directions and
-obstructions. `wiki/` extends these instructions with repository conventions and
-context, and `tools/` holds the shared package and its maintained commands.
+Guidance for agents working on the Collatz research corpus. `math/` is the
+mathematical wiki: `math/theory/` holds precise claims, proofs, refutations, and
+evidence, and `math/research/frontiers.md` maps research directions and
+obstructions; `library/`, a second wiki beside it, holds source documents,
+digests, and extracted results, and the two wikis link each other through the
+wiki tool's external links. `wiki/` extends these instructions with repository
+conventions and context, and `tools/` holds the shared package and its
+maintained commands.
 
 ### Read first
 
@@ -57,17 +59,17 @@ pattern lines under "Sidecar members" instead of exact path lines. Under
 records: its state file and ledger (`_state.json`, `_history.jsonl`), its review
 notes (`_notes.md`) and the repair's committed page payloads
 (`_execution/*/pages/*.md`), all plain text; the bulk renderings stay out. The
-managed block that `mdconvert ignore collatz/library` writes into
-`collatz/library/.gitignore` makes that choice and is itself tracked, so a clone
-keeps every canonical's seed and repair record, while `mdconvert diff` against a
-rendering needs a local pass first. The canonical conversions and the tracked
-records land byte-exact, since pre-commit's rewriting hooks skip them, and the
-converter's tree lock (`collatz/library/.mdconvert.lock`) is git-ignored.
-History is not rewritten: the file is re-added as a pointer. Install Git LFS and
-run `git lfs install` once before cloning, so the clone fetches the PDFs. In a
-clone whose PDFs are still pointer text, run `git lfs install` inside the clone
-and then `git lfs pull`; `git lfs pull` alone leaves the PDFs as pointer text
-until the clone has the LFS filters.
+managed block that `mdconvert ignore library` writes into `library/.gitignore`
+makes that choice and is itself tracked, so a clone keeps every canonical's seed
+and repair record, while `mdconvert diff` against a rendering needs a local pass
+first. The canonical conversions and the tracked records land byte-exact, since
+pre-commit's rewriting hooks skip them, and the converter's tree lock
+(`library/.mdconvert.lock`) is git-ignored. History is not rewritten: the file
+is re-added as a pointer. Install Git LFS and run `git lfs install` once before
+cloning, so the clone fetches the PDFs. In a clone whose PDFs are still pointer
+text, run `git lfs install` inside the clone and then `git lfs pull`;
+`git lfs pull` alone leaves the PDFs as pointer text until the clone has the LFS
+filters.
 
 ### Python tooling
 
@@ -83,7 +85,8 @@ editable install. From the repository root:
 ```sh
 uv sync --group test --group lint --group type
 uv run --no-sync pre-commit install
-uv run --no-sync wiki config --path collatz
+uv run --no-sync wiki config --path math
+uv run --no-sync wiki config --path library
 uv run --no-sync wiki config --path wiki
 uv run --no-sync wiki config --path campaign/guides
 ```
@@ -108,17 +111,19 @@ instructions:
 
 ### Checks
 
-The three wiki roots are `collatz/`, `wiki/`, and `campaign/guides/`. After
-changing claims, regenerate the ledger before updating the mathematics wiki:
-`collatz ledger` regenerates the two generated claim views, `collatz/lemmas.md`
-(the ledger) and `collatz/standing.md` (the compact standing table). Look up one
-claim's row with `grep '^| L<id> |' collatz/lemmas.md`; pinned to a revision,
-`git show REV:collatz/lemmas.md | grep '^| L<id> |'`.
+The four wiki roots are `math/`, `library/`, `wiki/`, and `campaign/guides/`.
+After changing claims, regenerate the ledger before updating the mathematics
+wiki: `collatz ledger` regenerates the two generated claim views,
+`math/lemmas.md` (the ledger) and `math/standing.md` (the compact standing
+table). Look up one claim's row with `grep '^| L<id> |' math/lemmas.md`; pinned
+to a revision, `git show REV:math/lemmas.md | grep '^| L<id> |'`.
 
 ```sh
 uv run --no-sync collatz ledger
-uv run --no-sync wiki update --path collatz
-uv run --no-sync wiki lint --path collatz
+uv run --no-sync wiki update --path math
+uv run --no-sync wiki lint --path math
+uv run --no-sync wiki update --path library
+uv run --no-sync wiki lint --path library
 uv run --no-sync wiki update --path wiki
 uv run --no-sync wiki lint --path wiki
 uv run --no-sync wiki update --path campaign/guides
@@ -167,10 +172,10 @@ evidence" states the numbering and citation guarantee.
    verification record identifies its subject by path and date (see convention
    9). A path change must not change a check or the statement it audited. See
    `wiki/evidence.md` "Local executable evidence".
-5. **Generated views.** Never hand-edit `collatz/lemmas.md`,
-   `collatz/standing.md`, `lean/Manifest.json`, or wiki index link rows. Fix
-   their source and regenerate. See `wiki/anatomy.md` "Generated views".
-6. **Gates before commits.** Wiki update and lint must be clean on all three
+5. **Generated views.** Never hand-edit `math/lemmas.md`, `math/standing.md`,
+   `lean/Manifest.json`, or wiki index link rows. Fix their source and
+   regenerate. See `wiki/anatomy.md` "Generated views".
+6. **Gates before commits.** Wiki update and lint must be clean on all four
    roots, and every other leg of the repository battery, including pre-commit,
    must pass. Lean changes require the complete Lean gate: build, axiom audit,
    and self-test stamp validation (`lean/scripts/gate.sh`). Use

@@ -5,7 +5,7 @@ theorem `c2b_le_six`: C2'b at q = 3 for ALL r <= 6, uncapped, both
 directions.
 
 PROVENANCE + SCOPE (vocabulary landing, no claim surface). Kernel
-fragment of the card collatz/theory/wall/chains/L224_c2b_theorem_r6 -- the
+fragment of the card math/theory/wall/chains/L224_c2b_theorem_r6 -- the
 card's assembly layer:
 
 * `directionB_class_4_6` .. `directionB_class_6_13` -- Direction B
@@ -21,10 +21,10 @@ card's assembly layer:
   `mu_{-c}(r, E + 3^(r-1)) = mu_c(r, E)` with partner realization,
   on every realized class with `1 <= r <= 6`, both signs, E
   UNCAPPED. Direction A is the shift theorem (Shift leaf,
-  collatz/theory/wall/chains/L213_last_letter_shift); Direction B assembles
+  math/theory/wall/chains/L213_last_letter_shift); Direction B assembles
   the generic routes (Closures leaf) with the census above. This is
   the card's (A6) assembly; the card's r <= 5 citation of
-  collatz/theory/wall/chains/L245_direction_b_closure_r5 is subsumed -- the
+  math/theory/wall/chains/L245_direction_b_closure_r5 is subsumed -- the
   proof here is r-uniform over r <= 6 and does not consume an
   external r <= 5 result.
 

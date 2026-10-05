@@ -37,8 +37,9 @@ For example, `--set 'commission="A complete authorized assignment"'` supplies a
 TOML string. Values are rendered once as literal data: a supplied string
 containing `{{ braces }}` is not evaluated again.
 
-The one real default is `work_timeout = "6h"`. WORK, INTEGRATE, RESOLVE, crew's
-ATTACK, and librarian's INVENTORY and EXTRACT carry
+The one real default is `work_timeout = "6h"`. The main step (ATTACK in crew,
+surveyor and admiral, EXPLORE in scout, WORK in engineer and shipwright),
+INTEGRATE, RESOLVE, crew's ADVANCE, and librarian's INVENTORY and EXTRACT carry
 `timeout: {{ work_timeout }}` in their frontmatter, so
 `--set 'work_timeout="4h"'` lowers those ceilings together. Other steps use the
 node `step_timeout` preset of 2h or its actual `--step-timeout` override. Steps,
@@ -83,7 +84,7 @@ these guides own the optional workflow. Do not replace the native base through
 config can restore a parent's configuration instead. The Claude settings file
 carries permissions, thinking, memory, and environment and no model or effort;
 the step frontmatter is the only place a Claude model is pinned, Fable on PLAN
-and Opus 5.5 on ATTACK and CHALLENGE.
+and Opus 5.5 on ADVANCE and CHALLENGE.
 
 The shared `NODE.md` charter is supplied on every step, including the fresh
 construction CHALLENGE. Its Reading section names the pages each fresh context
@@ -121,13 +122,13 @@ shared by all seven. Every charter reaches every step, so a step never restates
 these. Admiral, scout, and crew also share byte-identical Reading and Rules
 blocks and the complete PREPARE, MANAGE, INTEGRATE, CHALLENGE, RESOLVE, and
 COMMIT files; the deployment gate checks that equality. Their short role
-Instructions, Completion Requirements, WORK, and PLAN express different product
-defaults without granting different runtime authority. Put conditional
+Instructions, Completion Requirements, the main step, and PLAN express different
+product defaults without granting different runtime authority. Put conditional
 child-commissioning reading in Reading, where the gate inspects its named
 inputs.
 
 Every consumer of a note says only that it reads `$NODE_DIR/tmp/plan.md`,
-`$NODE_DIR/tmp/challenge.md`, or `$NODE_DIR/tmp/attack.md` against its header
+`$NODE_DIR/tmp/challenge.md`, or `$NODE_DIR/tmp/advance.md` against its header
 when the producing step is retained. The header fields (iteration reference,
 question, input identity, artifact paths, reading taken, status) let a reader
 tell an applicable note from a stale one and an excluded producer from a missing
@@ -152,32 +153,34 @@ behind the tests live in [[stations]]. Supported recipes supply values and
 literal exclusions, plus actual resource flags when they grant children; the
 core owns the ordinary product duties.
 
-Admiral, scout, crew, surveyor, shipwright, and engineer keep PREPARE, WORK, and
-COMMIT. Surveyor has no optional modules. Preparation may find no upstream
-change, and private report delivery may need no project commit; those outcomes
-require no artificial work. WORK owns the complete ordinary product: research
-and interpretation, computational contract, construction and promised execution,
-kernel correspondence and final fidelity checks, or examination and report with
-keeper evidence, as appropriate to its station. Supplied specifications,
-correspondence, instruments, or certificates must apply to the actual inputs. A
-sufficient retained certificate is checked without repeating its discovery
-search.
+Admiral, scout, crew, surveyor, shipwright, and engineer keep PREPARE, the main
+step, and COMMIT. Surveyor has no optional modules. Preparation may find no
+upstream change, and private report delivery may need no project commit; those
+outcomes require no artificial work. The main step owns the complete ordinary
+product: research and interpretation, computational contract, construction and
+promised execution, kernel correspondence and final fidelity checks, or
+examination and report with keeper evidence, as appropriate to its station.
+Supplied specifications, correspondence, instruments, or certificates must apply
+to the actual inputs. A sufficient retained certificate is checked without
+repeating its discovery search.
 
 The four stations admiral, scout, engineer, and shipwright have the consecutive
-superset `00-PREPARE`, `01-PLAN`, `02-WORK`, `03-MANAGE`, `04-INTEGRATE`,
-`05-CHALLENGE`, `06-RESOLVE`, `07-COMMIT`. Crew inserts `02-ATTACK` and numbers
-the rest through `08-COMMIT`; surveyor has `00-PREPARE`, `01-WORK`, `02-COMMIT`.
-Librarian has the all-core chain `00-PREPARE`, `01-INVENTORY`, `02-EXTRACT`,
-`03-INTEGRATE`, `04-COMMIT`, with no exclusions or delegation. INVENTORY
-includes permitted acquisition, EXTRACT owns canonical source results, and
-INTEGRATE reconciles their source records and consumers and prepares the checked
-extraction candidate. COMMIT freezes it after final checks and any hook
-rewrites. Each basename has the `.md` extension. Keep CHALLENGE and RESOLVE
-together for a named consequential concern, or exclude both. PLAN advice and
-intake alone do not need RESOLVE; crew's ATTACK may stand without either PLAN or
-RESOLVE. WORK consumes its construction, and INTEGRATE owns the semantic
-composition and affected checks of its selected returns. Bounded probes do not
-change a station's product default or authorize independent review.
+superset `00-PREPARE`, `01-PLAN`, the main step as `02-ATTACK` in admiral,
+`02-EXPLORE` in scout and `02-WORK` in engineer and shipwright, `03-MANAGE`,
+`04-INTEGRATE`, `05-CHALLENGE`, `06-RESOLVE`, `07-COMMIT`. Crew inserts
+`02-ADVANCE`, has its main step as `03-ATTACK`, and numbers the rest through
+`08-COMMIT`; surveyor has `00-PREPARE`, `01-ATTACK`, `02-COMMIT`. Librarian has
+the all-core chain `00-PREPARE`, `01-INVENTORY`, `02-EXTRACT`, `03-INTEGRATE`,
+`04-COMMIT`, with no exclusions or delegation. INVENTORY includes permitted
+acquisition, EXTRACT owns canonical source results, and INTEGRATE reconciles
+their source records and consumers and prepares the checked extraction
+candidate. COMMIT freezes it after final checks and any hook rewrites. Each
+basename has the `.md` extension. Keep CHALLENGE and RESOLVE together for a
+named consequential concern, or exclude both. PLAN advice and intake alone do
+not need RESOLVE; crew's ADVANCE may stand without either PLAN or RESOLVE.
+ATTACK consumes its construction, and INTEGRATE owns the semantic composition
+and affected checks of its selected returns. Bounded probes do not change a
+station's product default or authorize independent review.
 
 In the five mixed stations, MANAGE and INTEGRATE remain whenever children exist,
 are permitted, or returns are pending, and admiral keeps MANAGE as core; MANAGE
@@ -211,17 +214,18 @@ Frontmatter holds only the flat scalars Fractal reads, in the order
 step keeps `requires_approval: false`: the line is valid in every mode and
 matches the package seed. `detached: false` is omitted instead, because omission
 follows the node mode and the station `config.json` already sets it. PLAN adds
-`agent: claude`, `model: claude-fable-5-1`, and `effort: max`; crew ATTACK and
+`agent: claude`, `model: claude-fable-5-1`, and `effort: max`; crew ADVANCE and
 the research CHALLENGE add `agent: claude`, `model: claude-opus-5-5`, and
-`effort: max`; WORK in the five mixed stations and the construction CHALLENGE
-add `detached: true`. Librarian adds `effort: high` to every step without an
-agent, model, or detached override. WORK, INTEGRATE, RESOLVE, crew's ATTACK, and
-librarian's INVENTORY and EXTRACT add `timeout: {{ work_timeout }}`.
+`effort: max`; the main step in the five mixed stations and the construction
+CHALLENGE add `detached: true`. Librarian adds `effort: high` to every step
+without an agent, model, or detached override. The main step, INTEGRATE,
+RESOLVE, crew's ADVANCE, and librarian's INVENTORY and EXTRACT add
+`timeout: {{ work_timeout }}`.
 
 A step's `timeout:` replaces the node `--step-timeout` for that step; the run
 and iteration deadlines still cap it. The other steps keep the node ceiling. At
-the 6h work and 2h node defaults, each PREPARE/WORK/COMMIT core sums to 10h and
-admiral's core with MANAGE to 12h; the full four standard chains sum to 28h,
+the 6h work and 2h node defaults, each PREPARE/main step/COMMIT core sums to 10h
+and admiral's core with MANAGE to 12h; the full four standard chains sum to 28h,
 crew to 34h, and surveyor to 10h. Librarian's three substantive steps and two
 node-ceiling steps sum to 22h. These are possible ceiling sums, not expected
 runtimes or resource grants; [[commissioning]] owns the cost guidance. A ceiling
@@ -234,26 +238,26 @@ Claude steps share the Claude session even when Astra steps run between them
 receives the other's conversation, so each handoff reads the actual changed
 artifacts. A `detached: true` step gets a fresh session and no extra mode text;
 it does not by itself establish scientific independence. The later continuous
-steps resume the session the detached step did not join, so a detached WORK
+steps resume the session the detached step did not join, so a detached main step
 hands its result forward through the checkpoint rewrite and the artifacts, and
-PREPARE hands its intake to WORK through `$NODE_DIR/tmp/prepare.md`. Sessions
-reset at every iteration, so sustained work rides one private checkpoint,
-`$MEMORY_DIR/frontier.md`, with the same header fields as the notes: PREPARE
-reads it first and the last owner step of the iteration rewrites it. Its reading
-line is cumulative, each source read so far with its depth and where the finding
-is recorded, so the next iteration re-reads only to go deeper. Reusable failed
-approaches, a precise obstruction a fresh session would plausibly retry, go to
-the corpus obstruction record; other continuation stays private. Avoid forced
-reorientation or a new method merely because an iteration ended.
+PREPARE hands its intake to the main step through `$NODE_DIR/tmp/prepare.md`.
+Sessions reset at every iteration, so sustained work rides one private
+checkpoint, `$MEMORY_DIR/frontier.md`, with the same header fields as the notes:
+PREPARE reads it first and the last owner step of the iteration rewrites it. Its
+reading line is cumulative, each source read so far with its depth and where the
+finding is recorded, so the next iteration re-reads only to go deeper. Reusable
+failed approaches, a precise obstruction a fresh session would plausibly retry,
+go to the corpus obstruction record; other continuation stays private. Avoid
+forced reorientation or a new method merely because an iteration ended.
 
 A dispatch brief names the question, applicable inputs and conventions, allowed
 writes, expected artifact, consumer, and acceptance test. Results crossing
 contexts need readable on-disk artifacts, not a claim that another session
 remembers them. Sequential work shares the node's worktree and needs no merge
 between authors. Authority follows the current step even when its session
-continues: PLAN and CHALLENGE write only their notes and scratch, ATTACK authors
-the permitted artifacts, and merges and commits stay with the steps that own
-them.
+continues: PLAN and CHALLENGE write only their notes and scratch, ADVANCE
+authors the permitted artifacts, and merges and commits stay with the steps that
+own them.
 
 Containment wins if an output request conflicts with an explicit write fence:
 keep the work inside the allowed surface and report the conflicting path to the

@@ -50,7 +50,7 @@ Use concise prose that a cold worker can act on. Include:
   Name in the write scope every generated row the authored edits produce, by
   path or by the writer that regenerates it, including the `_index.md` link rows
   that `wiki update` rewrites under each root the edits touch and the ledger
-  rows of `collatz/lemmas.md` and `collatz/standing.md` that `collatz ledger`
+  rows of `math/lemmas.md` and `math/standing.md` that `collatz ledger`
   regenerates when a claim card changes. A node reads an unnamed regenerated row
   as a scope breach and stops at it to ask. When the authored edits can land a
   data asset over 1 MB, name in the write scope the `.gitattributes` path line
@@ -118,7 +118,7 @@ each subject file with `git show COMMIT:PATH` and copy into the extraction: the
 `statement:` field with its Conventions and Scope paragraphs; the proof page;
 the evidence tree without `evidence/verify/` and without any evidence-index
 sentence that recounts an earlier review; each premise's `statement:` field and
-its row from `collatz/standing.md` at the pin. Leave out the card's Standing,
+its row from `math/standing.md` at the pin. Leave out the card's Standing,
 Status, History and Roadmap text, its front-matter `status:` and `tier:`, and
 every other page. For a lead page, copy its body and its evidence tree without
 `evidence/verify/`, and leave out its front-matter `status:` or lead metadata
@@ -143,12 +143,14 @@ composing a child reads [[children]] first; this section owns the procedure and
 the flags. The procedure:
 
 1. Choose the station by its product with [[stations]].
-2. Start from PREPARE, WORK, COMMIT in admiral, scout, crew, surveyor,
-   shipwright, and engineer; admiral also keeps MANAGE as core. WORK owns their
-   full ordinary product, including construction, interpretation, required
-   fidelity and execution checks, and reporting. Librarian instead keeps
-   PREPARE, INVENTORY, EXTRACT, INTEGRATE, COMMIT. Surveyor and librarian have
-   no optional modules; librarian also has no delegation.
+2. Start from PREPARE, the main step (ATTACK in crew, surveyor and admiral,
+   EXPLORE in scout, WORK in engineer and shipwright), COMMIT in admiral, scout,
+   crew, surveyor, shipwright, and engineer; admiral also keeps MANAGE as core.
+   The main step owns their full ordinary product, including construction,
+   interpretation, required fidelity and execution checks, and reporting.
+   Librarian instead keeps PREPARE, INVENTORY, EXTRACT, INTEGRATE, COMMIT.
+   Surveyor and librarian have no optional modules; librarian also has no
+   delegation.
 3. For each optional module of that station in the table below, answer its
    keep-when test. Append the module's `--exclude=` flag for every module
    dropped; a kept module needs no flag. The default for every optional module
@@ -159,11 +161,11 @@ the flags. The procedure:
    returns are pending; where MANAGE is optional, MANAGE kept requires INTEGRATE
    kept, and a positive child grant with MANAGE excluded is an error on every
    mixed station.
-4. Set `--set 'work_timeout="..."'` when the 6h default ceiling on WORK,
-   INTEGRATE, RESOLVE, crew's ATTACK, and librarian's INVENTORY and EXTRACT is
-   wrong for the commission. The node `step_timeout` defaults to 2h; the actual
-   `--step-timeout` override bounds the other steps, MANAGE among them: it runs
-   at the node step ceiling, not `work_timeout`.
+4. Set `--set 'work_timeout="..."'` when the 6h default ceiling on the main
+   step, INTEGRATE, RESOLVE, crew's ADVANCE, and librarian's INVENTORY and
+   EXTRACT is wrong for the commission. The node `step_timeout` defaults to 2h;
+   the actual `--step-timeout` override bounds the other steps, MANAGE among
+   them: it runs at the node step ceiling, not `work_timeout`.
 5. For a bounded node, add `--effort=high`; it lowers unpinned Astra steps and
    leaves the pinned Claude steps alone. Every librarian step explicitly pins
    high, so a max or high node effort leaves those steps at high. Keep librarian
@@ -186,7 +188,7 @@ the flags. The procedure:
 | CHALLENGE | scout      | `steps/05-CHALLENGE.md` | the commission names a consequential concern on a load-bearing result worth another perspective | `--exclude=steps/05-CHALLENGE.md` |
 | RESOLVE   | scout      | `steps/06-RESOLVE.md`   | CHALLENGE is kept for that concern                                                              | `--exclude=steps/06-RESOLVE.md`   |
 | PLAN      | crew       | `steps/01-PLAN.md`      | the next useful move is not already clear                                                       | `--exclude=steps/01-PLAN.md`      |
-| ATTACK    | crew       | `steps/02-ATTACK.md`    | an Opus 5.5 construction or derivation could open the route                                     | `--exclude=steps/02-ATTACK.md`    |
+| ADVANCE   | crew       | `steps/02-ADVANCE.md`   | an Opus 5.5 construction or derivation could open the route                                     | `--exclude=steps/02-ADVANCE.md`   |
 | MANAGE    | crew       | `steps/04-MANAGE.md`    | children exist, are permitted by the launch grant, or returns are pending                       | `--exclude=steps/04-MANAGE.md`    |
 | INTEGRATE | crew       | `steps/05-INTEGRATE.md` | children exist, are permitted, or returns are pending                                           | `--exclude=steps/05-INTEGRATE.md` |
 | CHALLENGE | crew       | `steps/06-CHALLENGE.md` | the commission names a consequential concern on a load-bearing result worth another perspective | `--exclude=steps/06-CHALLENGE.md` |
@@ -204,17 +206,17 @@ the flags. The procedure:
 
 The postures behind the tests are in [[stations]]. PLAN is kept when the
 commission leaves the next useful move open and names the question the advice
-must answer; a commission that states the move drops it. Crew's ATTACK needs its
-own construction reason and may stand without PLAN or RESOLVE. CHALLENGE and
+must answer; a commission that states the move drops it. Crew's ADVANCE needs
+its own construction reason and may stand without PLAN or RESOLVE. CHALLENGE and
 RESOLVE form a pair for a named consequential concern on a load-bearing result,
 bought when that result is about to be built upon or contested and excluded
 otherwise, so a node attacks first and keeps its standing truthful in the
-meantime; WORK consumes PLAN's advice and any ATTACK result and performs all
-mandatory product duties when the pair is absent. Engineer's WORK normally
-performs the promised execution. For a preproduction concern, WORK supplies a
-reviewable instrument and bounded checks, and RESOLVE owns the deferred full
-authorized execution once warranted; for an output-dependent concern, WORK
-executes first.
+meantime; the main step consumes PLAN's advice and any ADVANCE result and
+performs all mandatory product duties when the pair is absent. Engineer's WORK
+normally performs the promised execution. For a preproduction concern, WORK
+supplies a reviewable instrument and bounded checks, and RESOLVE owns the
+deferred full authorized execution once warranted; for an output-dependent
+concern, WORK executes first.
 
 [[children]] owns how a parent composes each child's step set for its function.
 The station validator refuses a documented recipe that keeps MANAGE or INTEGRATE
@@ -225,15 +227,15 @@ account of what the idea gives, its evidence, and the next discriminating
 question, and that account is the acceptance test, not a landing. MANAGE
 launches one child per idea for a single iteration (`--max-iters=1`) with a
 small `--max-cost`, disjoint products, and a small cap on their number; each
-such leaf keeps only PREPARE, WORK, and COMMIT and ends by design, so MANAGE's
-disposition for it is ended by design, account taken, never a re-arm; INTEGRATE
-takes the accounts and the parent chooses the route. Stopping a running child is
-discouraged: the child's cap and step timeout already bound it, and a mid-flight
-stop returns nothing. When a parent stops a child within its authority, it
-records the reason and the discarded spend.
+such leaf keeps only PREPARE, the main step, and COMMIT and ends by design, so
+MANAGE's disposition for it is ended by design, account taken, never a re-arm;
+INTEGRATE takes the accounts and the parent chooses the route. Stopping a
+running child is discouraged: the child's cap and step timeout already bound it,
+and a mid-flight stop returns nothing. When a parent stops a child within its
+authority, it records the reason and the discarded spend.
 
-In the mixed stations, MANAGE follows WORK at the node ceiling and owns the
-children's commissions, launch, census, supervision, and dispositions, and
+In the mixed stations, MANAGE follows the main step at the node ceiling and owns
+the children's commissions, launch, census, supervision, and dispositions, and
 INTEGRATE follows MANAGE at the work ceiling and owns composition and affected
 checks of its eligible returns, including invalidated production execution.
 [[operations]] owns INTEGRATE's start-of-step selection, empty-window behavior,
@@ -248,19 +250,19 @@ complete literal exclusion lists and, when needed, actual child resource flags.
 A composition outside those recipes still works because the core owns the
 ordinary duties; check the optional dependencies before deployment. Excluding a
 step does not erase an unresolved finding it raised in an earlier iteration. At
-the 6h work and 2h node defaults, each PREPARE/WORK/COMMIT core sums to 10h, and
-admiral's core with MANAGE to 12h. Full admiral, scout, engineer, and shipwright
-chains sum to 28h, crew to 34h, and surveyor to 10h. Librarian's five-step core
-sums to 22h: INVENTORY, EXTRACT, and INTEGRATE at 6h, and PREPARE and COMMIT at
-2h. These are possible sums, not expected runtimes; run and iteration limits
-still cap every step.
+the 6h work and 2h node defaults, each PREPARE/main step/COMMIT core sums to
+10h, and admiral's core with MANAGE to 12h. Full admiral, scout, engineer, and
+shipwright chains sum to 28h, crew to 34h, and surveyor to 10h. Librarian's
+five-step core sums to 22h: INVENTORY, EXTRACT, and INTEGRATE at 6h, and PREPARE
+and COMMIT at 2h. These are possible sums, not expected runtimes; run and
+iteration limits still cap every step.
 
 ## Librarian fidelity handoff
 
 A librarian commission names the source scope, reachable primary texts and
 existing records, permitted acquisition and any public-release scope, intended
 corpus uses, authored surfaces, and completion condition. Follow the
-[library holding policy](../../collatz/library/_index.md) and
+[library holding policy](../../library/_index.md) and
 [corpus read-status rules](../../wiki/anatomy.md#library-cards). Acquisition is
 part of INVENTORY and stays within that authority. Missing or inaccessible
 primary text is a named limitation; a catalog entry alone does not establish
@@ -353,8 +355,8 @@ requires `claude` on `PATH`. Lint and validation consume the prepared
 environment with `uv run --no-sync`; they never install dependencies or fall
 back to a global `tools` command. The Python package remains `tools`,
 distribution `collatz-tools`, and its console command is `collatz`. The native
-gate checks `collatz/`, `wiki/`, and `campaign/guides/`; station lint and
-validation run it without separate campaign guide checks.
+gate checks `math/`, `library/`, `wiki/`, and `campaign/guides/`; station lint
+and validation run it without separate campaign guide checks.
 
 Invoke the scripts from the actual target worktree. They resolve that Git root,
 clear `VIRTUAL_ENV`, `UV_PROJECT`, `UV_PROJECT_ENVIRONMENT`, `UV_WORKING_DIR`,
@@ -405,19 +407,19 @@ the ordinary gate passes and the claim's statement is unchanged in meaning
 (`wiki/verification.md`).
 
 Inspect every retained step's effective agent, provider, model, effort, context,
-instructions, tools, and configuration. Astra owns WORK, MANAGE, INTEGRATE, and
-RESOLVE from the node preset; PLAN pins Fable (`claude-fable-5-1`) at `max`, and
-crew ATTACK and the research CHALLENGE pin Opus 5.5 (`claude-opus-5-5`) at
-`max`, in their frontmatter, and each pinned step keeps its route when the node
-model or effort is overridden. The pinned Claude steps share one Claude session
-within the iteration, with the model set per step; Astra uses a separate Codex
-session. WORK runs as Astra in a fresh thread in the five mixed stations and
-hands forward through the checkpoint rewrite and the artifacts; shipwright and
-engineer CHALLENGE run as Astra in a fresh thread; the surveyor runs every step
-on the node route. Librarian keeps all five steps in the continuous Codex
-session with explicit high effort; its separate Surveyor fidelity pass uses the
-max node route. Validate the deployed inventory rather than inferring this from
-a station name.
+instructions, tools, and configuration. Astra owns the main step, MANAGE,
+INTEGRATE, and RESOLVE from the node preset; PLAN pins Fable
+(`claude-fable-5-1`) at `max`, and crew ADVANCE and the research CHALLENGE pin
+Opus 5.5 (`claude-opus-5-5`) at `max`, in their frontmatter, and each pinned
+step keeps its route when the node model or effort is overridden. The pinned
+Claude steps share one Claude session within the iteration, with the model set
+per step; Astra uses a separate Codex session. The main step runs as Astra in a
+fresh thread in the five mixed stations and hands forward through the checkpoint
+rewrite and the artifacts; shipwright and engineer CHALLENGE run as Astra in a
+fresh thread; the surveyor runs every step on the node route. Librarian keeps
+all five steps in the continuous Codex session with explicit high effort; its
+separate Surveyor fidelity pass uses the max node route. Validate the deployed
+inventory rather than inferring this from a station name.
 
 Stations use native harness instructions plus the explicit reading named in
 their charters. Check that each agent can read the applicable documents from its
@@ -430,7 +432,7 @@ applicable worktree/user settings; configuring Codex does not configure Claude,
 and the Claude settings file carries no model pin. Follow [[templates]] when
 moving away from a custom base: a resumed session can retain its previous
 instructions. Confirm that both pinned Claude routes, `claude-fable-5-1` at
-`max` on PLAN and `claude-opus-5-5` at `max` on ATTACK and CHALLENGE, are
+`max` on PLAN and `claude-opus-5-5` at `max` on ADVANCE and CHALLENGE, are
 authenticated and served in the actual launch environment, and inspect available
 served-model evidence before attributing work to either model. Successful source
 rendering and Astra startup do not establish Claude availability: the loop's
@@ -474,7 +476,7 @@ the defaults fit:
 fractal node init TASK \
   --template=campaign/stations/crew \
   --values=tmp/commission.toml \
-  --exclude=steps/01-PLAN.md --exclude=steps/02-ATTACK.md \
+  --exclude=steps/01-PLAN.md --exclude=steps/02-ADVANCE.md \
   --exclude=steps/04-MANAGE.md --exclude=steps/05-INTEGRATE.md \
   --exclude=steps/06-CHALLENGE.md --exclude=steps/07-RESOLVE.md \
   --set 'work_timeout="4h"' --effort=high \
@@ -513,7 +515,7 @@ estimates do not enforce a hard in-call billing ceiling.
 Fractal's run total already includes its descendant runs; count their spend
 once. Codex costs are token-price estimates, and an invocation can overshoot the
 remaining cap before its usage settles. Each step draws on the iteration's live
-cost headroom in turn, so the Fable PLAN and Opus 5.5 ATTACK steps spend before
+cost headroom in turn, so the Fable PLAN and Opus 5.5 ADVANCE steps spend before
 the Astra work step; Claude steps stop at a hard per-step cap while Codex spend
 can overshoot. Size `--max-iter-cost` for the whole chain rather than reserving
 a share for Astra. Startup model-acceptance probes run outside the step ledger,

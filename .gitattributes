@@ -54,16 +54,16 @@
 # Converter renderings: review tooling folds them
 
 # Data assets over 1 MB
-collatz/library/mazur_2026_natural_density_log_time/proofatlas_checked_source_ca3dd0d63920.tar.gz filter=lfs diff=lfs merge=lfs -text
-collatz/research/g0_cycles/corner_slice_2e58_l369/doors/full_window/leads/finite_band_depth3/evidence/assets/band20_depth3.json.gz filter=lfs diff=lfs merge=lfs -text
-collatz/research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/clipped_partitions/evidence/assets/clipped_2e54.json filter=lfs diff=lfs merge=lfs -text
-collatz/research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/clipped_partitions/evidence/assets/clipped_2e55.json.gz filter=lfs diff=lfs merge=lfs -text
-collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/assets/case_2e54.tsv.gz filter=lfs diff=lfs merge=lfs -text
-collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/assets/case_2e55.tsv.gz filter=lfs diff=lfs merge=lfs -text
-collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/assets/producer_2e54.json filter=lfs diff=lfs merge=lfs -text
-collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/assets/producer_2e55.json filter=lfs diff=lfs merge=lfs -text
-collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/assets/h55/case_2e55.tsv.gz filter=lfs diff=lfs merge=lfs -text
-collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/assets/h55/valid_pilot_2e55.json filter=lfs diff=lfs merge=lfs -text
-collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/assets/h55/valid_refined_2e55.json filter=lfs diff=lfs merge=lfs -text
-collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/assets/depth2.tsv filter=lfs diff=lfs merge=lfs -text
-collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/assets/parent_ledger/math/lemmas.md.txt filter=lfs diff=lfs merge=lfs -text
+library/mazur_2026_natural_density_log_time/proofatlas_checked_source_ca3dd0d63920.tar.gz filter=lfs diff=lfs merge=lfs -text
+math/research/g0_cycles/corner_slice_2e58_l369/doors/full_window/leads/finite_band_depth3/evidence/assets/band20_depth3.json.gz filter=lfs diff=lfs merge=lfs -text
+math/research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/clipped_partitions/evidence/assets/clipped_2e54.json filter=lfs diff=lfs merge=lfs -text
+math/research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/clipped_partitions/evidence/assets/clipped_2e55.json.gz filter=lfs diff=lfs merge=lfs -text
+math/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/assets/case_2e54.tsv.gz filter=lfs diff=lfs merge=lfs -text
+math/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/assets/case_2e55.tsv.gz filter=lfs diff=lfs merge=lfs -text
+math/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/assets/producer_2e54.json filter=lfs diff=lfs merge=lfs -text
+math/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/assets/producer_2e55.json filter=lfs diff=lfs merge=lfs -text
+math/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/assets/h55/case_2e55.tsv.gz filter=lfs diff=lfs merge=lfs -text
+math/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/assets/h55/valid_pilot_2e55.json filter=lfs diff=lfs merge=lfs -text
+math/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/assets/h55/valid_refined_2e55.json filter=lfs diff=lfs merge=lfs -text
+math/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/assets/depth2.tsv filter=lfs diff=lfs merge=lfs -text
+math/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/assets/parent_ledger/math/lemmas.md.txt filter=lfs diff=lfs merge=lfs -text

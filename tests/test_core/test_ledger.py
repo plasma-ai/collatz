@@ -29,7 +29,7 @@ __all__ = [
 def test_empty_corpus_yields_valid_empty_views(tmp_path: pathlib.Path) -> None:
     """Test that a claimless math tree generates header-only views."""
     # write the views over an empty corpus
-    math_root = tmp_path / 'collatz'
+    math_root = tmp_path / 'math'
     math_root.mkdir()
     assert write_views(math_root) == ['lemmas.md', 'standing.md']
     # the ledger carries frontmatter, the heading, and an empty table
@@ -50,7 +50,7 @@ def test_empty_corpus_yields_valid_empty_views(tmp_path: pathlib.Path) -> None:
 def test_ledger_rows_render_claims_sorted_by_id(tmp_path: pathlib.Path) -> None:
     """Test that claims render one row each, sorted by id, cells escaped."""
     # build a corpus across areas, subgroup homes, and tricky statements
-    math_root = tmp_path / 'collatz'
+    math_root = tmp_path / 'math'
     write_claim(
         math_root,
         'g0_cycles',
@@ -106,7 +106,7 @@ def test_standing_rows_render_names_links_and_shared_cells(
     the two views never disagree about a claim's standing.
     """
     # build claims across the cell variations, a nested home included
-    math_root = tmp_path / 'collatz'
+    math_root = tmp_path / 'math'
     write_claim(
         math_root,
         'wall',
@@ -134,7 +134,7 @@ def test_standing_rows_render_names_links_and_shared_cells(
     assert standing.startswith('---\nname: standing\n')
     assert '\n# standing\n' in standing
     assert 'The ledger `lemmas.md` carries the exact statements' in standing
-    assert "`grep '^| L527 |' collatz/lemmas.md`" in standing
+    assert "`grep '^| L527 |' math/lemmas.md`" in standing
     assert '| id | claim | area | status | tier | lean |' in standing
     # rows sort by id, link readable names, and carry no statements
     rows = [line for line in standing.split('\n') if line.startswith('| L')]
@@ -165,7 +165,7 @@ def test_standing_marks_the_status_cell(
 ) -> None:
     """Test that a stale standing marks its row in both views while absent stays normal."""
     # build one proved claim with the standing under test
-    math_root = tmp_path / 'collatz'
+    math_root = tmp_path / 'math'
     write_claim(
         math_root, 'wall', 1, 'marked', status='proved', standing=standing, tier=0
     )
@@ -222,7 +222,7 @@ def test_assumes_marks_the_lean_cell_at_every_tier_and_status(
 ) -> None:
     """Test that a compiler assumption marks the lean cell in both views."""
     # build one claim pinned to its own proof declaration with the assumption
-    math_root = tmp_path / 'collatz'
+    math_root = tmp_path / 'math'
     write_claim(
         math_root,
         'wall',
@@ -251,7 +251,7 @@ def test_generation_preserves_existing_frontmatter(
     regenerate-and-diff-empty gate flap.
     """
     # write the views, then let a "sweep" stamp one file's frontmatter
-    math_root = tmp_path / 'collatz'
+    math_root = tmp_path / 'math'
     write_claim(math_root, 'wall', 1, 'first')
     write_views(math_root)
     page = math_root / view
@@ -275,7 +275,7 @@ def test_generation_preserves_existing_frontmatter(
 def test_stale_views_names_each_missing_or_stale_view(tmp_path: pathlib.Path) -> None:
     """Test that staleness is reported per view and repaired per view."""
     # current views report nothing stale
-    math_root = tmp_path / 'collatz'
+    math_root = tmp_path / 'math'
     write_claim(math_root, 'wall', 1, 'first')
     write_views(math_root)
     assert stale_views(math_root) == []
@@ -303,7 +303,7 @@ def test_stale_views_names_each_missing_or_stale_view(tmp_path: pathlib.Path) ->
 def test_scan_prunes_evidence_and_library_subtrees(tmp_path: pathlib.Path) -> None:
     """Test that claim-shaped folders under ``evidence/`` and ``library/`` are ignored."""
     # build one real claim with decoys in pruned subtrees
-    math_root = tmp_path / 'collatz'
+    math_root = tmp_path / 'math'
     claim = write_claim(math_root, 'wall', 1, 'real')
     write_claim(claim / 'evidence' / 'util', 'fixtures', 99, 'decoy')
     write_claim(math_root, 'library', 98, 'catalog_decoy')
@@ -317,7 +317,7 @@ def test_scan_prunes_evidence_and_library_subtrees(tmp_path: pathlib.Path) -> No
 def test_scan_rejects_claims_outside_legal_homes(tmp_path: pathlib.Path) -> None:
     """Test that claim-shaped folders inside ladders or claims never mint rows."""
     # a legal claim alone scans into one row
-    math_root = tmp_path / 'collatz'
+    math_root = tmp_path / 'math'
     claim = write_claim(math_root, 'wall', 1, 'real')
     ids = [claim.id for claim in scan_claims(math_root)]
     assert ids == [1]
@@ -345,7 +345,7 @@ def test_scan_rejects_claims_outside_legal_homes(tmp_path: pathlib.Path) -> None
 def test_scan_aggregates_every_frontmatter_problem(tmp_path: pathlib.Path) -> None:
     """Test that one scan reports all malformed claims in a single failure."""
     # build a corpus where every claim is broken differently
-    math_root = tmp_path / 'collatz'
+    math_root = tmp_path / 'math'
     write_claim(math_root, 'wall', 1, 'good')
     write_claim(math_root, 'wall', 2, 'bad_status', status='conjectured')
     write_claim(math_root, 'wall', 3, 'open_with_tier', tier=1)
@@ -409,7 +409,7 @@ def test_assumes_requires_one_value_and_the_own_proof_pin(
 ) -> None:
     """Test that a malformed or unpinned compiler assumption fails the scan by name."""
     # build one proved claim carrying the assumption under test
-    math_root = tmp_path / 'collatz'
+    math_root = tmp_path / 'math'
     write_claim(
         math_root,
         'wall',

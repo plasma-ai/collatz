@@ -3,7 +3,7 @@ Collatz/G0Cycles/L1_CycleBijection/Proof.lean -- the proof of claim
 L1 (cycle bijection).
 
 Proofs follow the wiki proof page's steps (1)-(4)
-(collatz/theory/g0_cycles/L1_cycle_bijection/_proof.md). The prose's only tool
+(math/theory/g0_cycles/L1_cycle_bijection/_proof.md). The prose's only tool
 -- every element of a cycle has exactly one f-preimage inside the
 cycle -- is `IsCycle.injOn` (f restricted to a finite closed
 orbit-transitive set is injective). The prose's walk-the-cycle

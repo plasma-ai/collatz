@@ -4,7 +4,7 @@ requires_approval: false
 
 ## Manage
 
-Read the children WORK named in the checkpoint, with their tasks, products,
+Read the children that WORK named in the checkpoint, with their tasks, products,
 and sketches. For each child the launch grant permits, compose it by
 `campaign/guides/children.md`: the return sentence first, then the station,
 the step set, the flags, and the cap, with the commission written by
@@ -17,7 +17,7 @@ before launch, and launch within the ceilings.
 To explore several ideas at once, launch one child per idea the checkpoint
 names, each for a single iteration with `--max-iters=1` and a small
 `--max-cost`, under a small cap on their number and with disjoint products.
-Commission each as a leaf keeping only PREPARE, WORK, and COMMIT, whose
+Commission each as a leaf keeping only PREPARE, the main step, and COMMIT, whose
 acceptance test is a short written account of what the idea gives, its
 evidence, and the next discriminating question, not a landing. Such a child
 ends by design: its disposition is ended by design, account taken, never a

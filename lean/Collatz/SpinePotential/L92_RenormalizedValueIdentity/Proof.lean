@@ -3,7 +3,7 @@ Collatz/SpinePotential/L92_RenormalizedValueIdentity/Proof.lean --
 proof of claim L92 (renormalized value identity).
 
 Follows the claim's proof page
-(collatz/theory/spine_potential/L92_renormalized_value_identity/_proof):
+(math/theory/spine_potential/L92_renormalized_value_identity/_proof):
 one-block algebra and telescoping for (i)/(i'), band inversion for the
 level-W window, term-by-term reciprocal comparison for the budget
 corollary, `rpow`/`zpow` bridges for the exact-comparison

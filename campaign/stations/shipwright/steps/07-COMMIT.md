@@ -14,9 +14,9 @@ checks; WORK's final fidelity review, build, axiom audit, and manifest alignment
 must cover the candidate actually delivered.
 
 Reconcile affected authored maps within the commission's write scope:
-`collatz/research/frontiers.md`,
-`collatz/research/verification_obligations.md`, and
-`collatz/library/reading_routes.md`. Refer out-of-scope changes to the named
+`math/research/frontiers.md`,
+`math/research/verification_obligations.md`, and
+`library/reading_routes.md`. Refer out-of-scope changes to the named
 parent/operator.
 
 Regenerate affected views, the ledger before the mathematics wiki after a claim

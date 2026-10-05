@@ -1,0 +1,152 @@
+---
+name: tao_2019_almost_all_orbits/evidence/verify/source_statements
+desc: Scoped fidelity PASS for selected Tao source clauses and source-versus-class qualifications, with the exact reviewed pages preserved; no proof, application or tier warrant.
+tags: []
+sources: []
+created: 2026-09-11T00:00:00Z
+updated: 2026-10-05T06:03:24Z
+---
+
+# tao_2019_almost_all_orbits/evidence/verify/source_statements
+
+[[tao_2019_almost_all_orbits/evidence/verify/_index|..]]
+
+***
+
+**Recorded verdict: scoped source-fidelity PASS — refutation-failed.** The
+[original report](assets/REPORT.md.txt) found no concrete transcription defect,
+omitted necessary condition or source-scope upgrade in the commissioned literal
+Tao clauses and source-versus-class qualifications. It verifies no mathematical
+truth, source or consumer proof, class identification, application, transfer,
+dependency standing or tier.
+
+The reviewed subject is the named paths as they stood on 2026-09-11. The
+[original source map](assets/SOURCE_MAP.md.txt) records the clause-level
+findings, fourteen separately labeled consumer excerpts and four-way account of
+rendering, display, contextual reading and assessment. Both are the reviewer's
+documents, findings theirs; both were reduced under convention 9 to their
+subject, independence facts and findings; the reviewer is named by role and
+model, and their subject revision, paths, scope and verdict are unchanged.
+
+## Frozen subject and filing boundary
+
+The reviewed commit is not in this repository's history. The exact pages the
+reviewer read are preserved as plain files under `assets/subject/` at their
+repository-relative paths as of 2026-09-11, with `.txt` appended to the
+Markdown filenames, as reviewed apart from the held PDF's digest, dropped from
+the source card's provenance line. All seven source pages beneath
+`library/tao_2019_almost_all_orbits/` were read in full: `_index.md`,
+`character_sum_scope.md`, `lemma_1_12.md`, `proposition_1_14.md`,
+`proposition_1_17.md`, `remark_1_18.md` and `theorem_1_3.md`. Their assessed
+clauses are narrower than their full contents and are specified by the original
+source map.
+
+The preserved `_index.md` is the reviewed source card before its filing-status
+append. The source statements and selected consumer wording retain their
+original bytes. This wrapper, the new filing link/status paragraph and generated
+navigation or metadata are outside the reviewed pin. Later wording does not
+inherit the review merely by keeping a filename. Earlier author comparisons
+remain historical author records.
+
+The reviewer also read holding-policy lines 970–1013 of
+`library/_index.md` and the repository's operating and policy pages at
+that commit. The source map's input inventory lists the mathematical inputs
+only; the repository guidance pages the reviewer could read are named in prose
+as isolation facts and omitted from the inventory because they are not
+mathematical inputs. The report and source map describe the return the reviewer
+delivered under `keepers/` (frozen inputs, manifest, identity audit, page
+record, twelve page renders and the extraction helper); none of it is tracked in
+this repository. What remains of it are the subject pages and consumer excerpts
+under `assets/subject/` and the held PDF; the renders are reproducible from the
+held PDF with the page-limited commands the report gives.
+
+## Primary and actual exposure
+
+The primary is the
+[held source PDF](../../../tao_2019_almost_all_orbits.pdf) on the
+[source card](../../../_index.md). The reviewer reports
+its title-page arXiv v7 identity dated 16 July 2026. The 2022 journal edition,
+independent journal bibliography and the stated total page count were not checked.
+
+Exactly one-based PDF pages **1–6 and 9–14** were reported independently rendered,
+displayed and read/scanned as full-page context. The reviewer's twelve page
+renders were part of the delivered return and are not kept; the source map
+records each page's rendering, display and reading.
+Same-page text aids were generated but not semantically read; those scratch aids
+are not required to read this record. The original source map preserves each
+actual exposure, rather than treating rendering as assessment.
+
+Full-page context included neighboring definitions, results, examples,
+references, mechanisms and proof text. Page 9 starts with an incomplete prior
+proposition whose earlier hypotheses were not recovered. Page 10 includes the
+visible Lemma 1.12 proof, page 12 Remark 1.18 reasoning, and page 14 Lemma 2.1 and
+its visible proof. These receive no proof or other-result verdict. No other
+primary page or reference was followed according to the reviewer. The selected
+explicit statement/definition closure was reported available without recovering
+those omitted hypotheses or deriving a premise from a proof.
+
+## Consumer intervals and assessment limits
+
+The fourteen excerpts are preserved as plain files under `assets/subject/`,
+each in a directory named for its source path with `.excerpts` appended (so no
+directory carries a Markdown name), with its label as the filename
+(`LABEL.bytes`). Whole consumer identities are provenance, not permission to
+replace the excerpt set with full bodies. The line numbers are the original
+map's locators; the excerpt files carry the exact reviewed text, which starts
+or ends mid-line where the map says so.
+
+| Label | Consumer | Lines | Role |
+| --- | --- | --- | --- |
+| C01E01 | L433 index | 88–109 | Qualification/context only |
+| C01E02 | L433 index | 110–114 | Selected source-facing clauses only |
+| C02E01 | L433 proof | 68–77 | Qualification/context only |
+| C02E02 | L433 proof | 139–147 | Qualification/context only |
+| C03E01 | L434 index | 90–142 | Selected source-facing clauses only |
+| C04E01 | L434 proof | 59–69 | Selected source-facing clauses only |
+| C04E02 | L434 proof | 217–252 | Selected source-facing clauses only |
+| C05E01 | L437 index | 162–171 | Selected source-facing clauses only |
+| C06E01 | L437 proof | 112–122 | Selected source-facing clauses only |
+| C07E01 | L302 index | 22–30 | Qualification/context only |
+| C07E02 | L302 index | 82 | Qualification/context only |
+| C07E03 | L302 index | 141–155 | Qualification/context only |
+| C08E01 | headline_decay_pin | 1–74 | Selected source-facing clauses only |
+| C09E01 | character_sum_import | 1–62 | Selected source-facing clauses only |
+
+C05E01 ends within L437's final permitted line; C01E02 excludes its terminating
+newline. These and the other precise newline/blank-line seams remain unchanged.
+C08E01 and C09E01 equal their file extents but retain their separate excerpt
+labels. The source map gives every full path and narrower clause role.
+No adjoining or omitted text has been filled in.
+
+The verdict leaves Ax4/Ax5, beta-scaling, random-law/class identification,
+C-to-T bridges, T1/T2/T4 model claims, source import and gap discharge,
+restart/inhomogeneous applications and L302 reconstruction unverified. L302's
+source fence, stale marking and historical qualifications retain their standing.
+Sign translation is checked as source labeling, not a reindexing proof; Remark
+1.18's equivalence is a source attribution, not a verified implication or a new
+scale-zero bound. Other source-card hooks and author reading-history assertions
+receive no independent acceptance.
+
+## Independence and unresolved readings
+
+The reviewer reports an eligible separate context without authorship,
+collaboration, prior review or private author/root context, using its own frozen
+inputs and images. It reports no excluded consumer reading, reference following,
+external acquisition or delegation. Those are preserved reviewer assertions,
+not historical isolation facts newly certified at filing.
+
+The original report leaves source proofs, mechanisms and contextual results
+unverified: among them Remark 1.4, Theorem 1.6 and deductions, Proposition 1.9,
+consistency/alternative-law identities, Remark 1.13, Remarks 1.15/1.16 and either
+implication of Remark 1.18. The page-9 continuation is not assessed as a complete
+proposition. Incidental numerical examples were not recomputed. No mathematical
+evidence, Lean result or dependency-tier audit supports this source-only verdict.
+The detailed F01–F10 attacks and exclusions remain in the originals.
+
+The historical `keepers/extract_frozen.py` command in the original report
+required a caller-supplied clone containing the exact reviewed commit, the exact
+manifest and a new destination. Neither the helper nor the manifest is
+retained, and that commit is not in this repository's history; use the
+preserved subject pages and excerpts directly. Original rendering instructions
+likewise confer no fresh assessment; no PDF was parsed, rendered or viewed
+during this retention assembly.

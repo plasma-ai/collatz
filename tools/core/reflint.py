@@ -2,7 +2,7 @@
 
 Six surfaces are checked across the repository: every relative path
 reference in markdown resolves on disk (including the plain relative
-links that cross the ``collatz/`` and ``wiki/`` roots), every wikilink
+links that cross the ``math/`` and ``wiki/`` roots), every wikilink
 under the three wiki roots resolves to a page or asset, the generated
 views (the ledger and the standing table) regenerate to an empty diff,
 every ``depends_on`` id names an existing claim, the claim surface and
@@ -19,7 +19,7 @@ sweep, unmasked and repository-wide. Findings are ``path:line: message``
 diagnostics; advisory notes (a skipped manifest check while ``lean/`` is
 absent, a proof landed ahead of its wiki promotion) travel separately.
 The two markdown surfaces skip a library canonical -- the ``.md`` at a
-held PDF's stem in its ``collatz/library/<folder>/``, the paper's own
+held PDF's stem in its ``library/<folder>/``, the paper's own
 words in full and never a page.
 """
 
@@ -49,6 +49,9 @@ __all__ = [
 
 #: wiki root directories scanned for wikilinks, at the repository root
 _WIKI_ROOTS = WIKI_ROOTS
+#: a retained copy's folder under an evidence tree: the examined text of its
+#: own revision, whose links reflect that revision and are not swept
+_RETAINED_COPY = re.compile(r'(^|/)evidence/(.+/)?(assets|frozen_subject[^/]*)/')
 
 #: inline markdown link (or image), capturing the target
 _LINK_PATTERN = re.compile(r'!?\[[^\]]*\]\(([^()\s]+)(?:\s+"[^"]*")?\)')
@@ -89,7 +92,7 @@ def lint_references(root: PathLike) -> LintReport:
 
     Walks all non-ignored working-tree markdown for relative path references that
     fail to resolve, resolves every wikilink under the wiki roots,
-    regenerates the ledger and the standing view against ``collatz/``
+    regenerates the ledger and the standing view against ``math/``
     to verify an empty diff, checks that every ``depends_on`` id names
     an existing claim, cross-checks the claim surface against
     ``lean/Manifest.json`` in both directions -- skipping that check
@@ -163,7 +166,10 @@ def _lint_wikilinks(root: pathlib.Path) -> list[str]:
     links (evidence scripts, PDFs) carry theirs and resolve as-is.
     Fenced code blocks and inline code spans are masked so example
     links never count, and placeholder targets (carrying ``…`` or
-    ``<``) are doc examples -- skipped, never gated.
+    ``<``) are doc examples -- skipped, never gated. Retained copies under
+    ``evidence/**/assets/`` and ``frozen_subject*/`` folders carry the
+    links of their own revision and are not swept, as ``wiki lint``
+    excludes them.
     """
     # walk every markdown file under the wiki roots present
     issues = []
@@ -173,6 +179,9 @@ def _lint_wikilinks(root: pathlib.Path) -> list[str]:
             continue
         for path in (path for path in markdown if path.is_relative_to(wiki_root)):
             relative = path.relative_to(root).as_posix()
+            # a retained copy's links reflect its own revision, not the tree
+            if _RETAINED_COPY.search(relative):
+                continue
             # scan the masked page whole -- labels wrap across lines
             masked = _mask_code(path.read_text(encoding='utf-8'))
             for match in _WIKILINK_PATTERN.finditer(masked):
@@ -203,7 +212,7 @@ def _lint_generated(root: pathlib.Path) -> list[str]:
     """Check that generated files regenerate to an empty diff.
 
     The generated views are the claim ledger and the standing table:
-    when a ``collatz/`` tree exists, its ``lemmas.md`` and
+    when a ``math/`` tree exists, its ``lemmas.md`` and
     ``standing.md`` must each exist and match regeneration
     byte-for-byte, reported as missing or stale by name;
     claim-frontmatter problems surface here as per-file findings.

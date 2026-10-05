@@ -1,7 +1,7 @@
 /-
 Collatz/G2Divergence/L153_OffsetSumTelescope/Proof.lean -- the proof
 of claim L153, following the wiki proof page
-(collatz/theory/g2_divergence/c1/L153_offset_sum_telescope/_proof.md): (a) is
+(math/theory/g2_divergence/c1/L153_offset_sum_telescope/_proof.md): (a) is
 the termwise identity `(1 − eps·2^{−m}/u) = 3u'/(2^m·u)` telescoped
 (§2); (b) exponentiates the lattice relation and uses parity/unique
 factorization -- no irrationality of `log₂3` is consumed anywhere

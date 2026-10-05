@@ -12,7 +12,7 @@ Native filing preserves the reviewer's mathematical declarations. Explanatory
 comments are corrected here; the exact historical originals remain in the
 claim's evidence/assets/fidelity_v2/independent/ directory. The controlling
 assessment is evidence/verify/fidelity_v2_graded.md, relative to
-collatz/theory/g2_divergence/L715_explicit_positive_density_log_time/.
+math/theory/g2_divergence/L715_explicit_positive_density_log_time/.
 
 Imports the claim's Statement and the independent FidelitySpec transcription.
 No axioms, sorry, native_decide, unsafe, or metaprogramming.

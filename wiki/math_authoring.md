@@ -1,7 +1,7 @@
 ---
 name: math_authoring
 desc: |
-  Mechanics of authoring pages under collatz/ and wiki/ with the wiki CLI:
+  Mechanics of authoring pages under math/ and wiki/ with the wiki CLI:
   name normalization, link forms, generated stubs and views, evidence
   hygiene, formatting conventions, and the update/lint cycle. Complements
   anatomy.md (the law); this page is the tooling how-to, with the
@@ -22,12 +22,11 @@ mechanics when retaining mathematics; they are not a checklist to complete
 before exploring an idea. Shared provisional work and editable arguments follow
 [[anatomy|the research conventions]].
 
-- **Names.** The math wiki's page `name:` is root-relative WITHOUT a `collatz/`
+- **Names.** The math wiki's page `name:` is root-relative WITHOUT a `math/`
   prefix, and an `_index.md` takes its directory path as its name:
   `theory/<area>/L<id>_<slug>` is the claim index,
-  `theory/<area>/L<id>_<slug>/_proof` its proof page.
-  `wiki update --path collatz` rewrites nonconforming names -- write them
-  correctly to keep diffs quiet.
+  `theory/<area>/L<id>_<slug>/_proof` its proof page. `wiki update --path math`
+  rewrites nonconforming names -- write them correctly to keep diffs quiet.
 - **Wikilinks.** A link to an index page uses the explicit `/_index` form:
   `[[theory/<area>/_index|area chapter]]`,
   `[[theory/<area>/L<id>_<slug>/_index|L<id>]]`. A target that names the
@@ -41,13 +40,13 @@ before exploring an idea. Shared provisional work and editable arguments follow
   updated) PLUS the anatomy fields (id, statement, status, tier, lean,
   depends_on, and the optional standing) coexist in one block; `wiki update`
   preserves the anatomy fields and maintains `updated:`.
-- **Generated stubs.** `wiki update --path collatz` creates `_index.md` stubs
-  for new directories (e.g. `evidence/`) with `desc: ...` placeholders and
-  generates the link blocks in every `_index.md`. Fill the stub descs yourself
-  -- lint flags them -- and let the link blocks be regenerated, not hand-edited.
-  This applies equally to claim evidence and subject-organizing folders in
-  research. Reach a particular research approach from a claim through a labeled
-  prose link; do not add a generated child row for a page elsewhere.
+- **Generated stubs.** `wiki update --path math` creates `_index.md` stubs for
+  new directories (e.g. `evidence/`) with `desc: ...` placeholders and generates
+  the link blocks in every `_index.md`. Fill the stub descs yourself -- lint
+  flags them -- and let the link blocks be regenerated, not hand-edited. This
+  applies equally to claim evidence and subject-organizing folders in research.
+  Reach a particular research approach from a claim through a labeled prose
+  link; do not add a generated child row for a page elsewhere.
 - **Index prose lives below the separator.** In any `_index.md` (area, theme, or
   claim), body prose written above or among the generated link rows is silently
   dropped on the next `wiki update` -- put narrative content BELOW the `***`
@@ -67,11 +66,11 @@ before exploring an idea. Shared provisional work and editable arguments follow
   (match the prefix followed by `/`, `]`, `|`, or `)` to catch all link forms),
   then `wiki update` + `wiki lint` until silent.
 - **The claim views are generated -- resolve their merge conflicts by
-  regeneration.** `collatz/lemmas.md` and `collatz/standing.md` are rebuilt from
-  claim frontmatter by `collatz ledger`; hand edits are overwritten. When
-  parallel branches both add claims, a merge may conflict in either file --
-  never hand-merge the rows: resolve the conflict by editing the generated file
-  down to either side, then run `collatz ledger` over the merged filesystem and
+  regeneration.** `math/lemmas.md` and `math/standing.md` are rebuilt from claim
+  frontmatter by `collatz ledger`; hand edits are overwritten. When parallel
+  branches both add claims, a merge may conflict in either file -- never
+  hand-merge the rows: resolve the conflict by editing the generated file down
+  to either side, then run `collatz ledger` over the merged filesystem and
   commit the regenerated file.
 - **Committed conflict markers block `wiki update` -- for everyone.** A merge
   can land literal conflict markers inside a page body (prose markers read as
@@ -84,7 +83,7 @@ before exploring an idea. Shared provisional work and editable arguments follow
   the audited object of record -- fidelity audits match it clause-for-clause, so
   editorial sweeps (clock-words, dates, citations) must not touch it even when
   the offending phrase sits inside one. After any batch edit, run
-  `collatz ledger` and diff `collatz/lemmas.md`: the ledger is generated from
+  `collatz ledger` and diff `math/lemmas.md`: the ledger is generated from
   statements, so an unexpected row change is a statement-field edit to revert.
 - **A set-identity sentence names its quantification.** An equality of sets can
   be true under catalog semantics (an upper bound on every member's read set)
@@ -168,14 +167,14 @@ before exploring an idea. Shared provisional work and editable arguments follow
   filename (`from l434 import ...`), renaming the sibling forces a matching edit
   inside the frozen file.
 - **Stray `__pycache__`.** Running evidence leaves `evidence/__pycache__/`
-  behind; the math wiki's `.wiki/settings.json` exclude patterns cover
-  `**/__pycache__` alongside `util/`, `output/`, and `assets/`, so `wiki update`
-  ignores it while the parent folder still holds pages. Deleting the dirs
-  (`find collatz -name __pycache__ -exec rm -rf {} +`) keeps trees clean but is
-  hygiene, not a required pre-update step. After a source folder is renamed or
-  deleted (`git mv` and `git rm` do not move ignored files), a cache left under
-  the old path keeps the retired folder on disk: the `**/__pycache__` exclusion
-  covers the cache and not the parent, so `wiki update` would mint an
+  behind; the math and library wikis' `.wiki/settings.json` exclude patterns
+  cover `**/__pycache__` alongside `util/`, `output/`, and `assets/`, so
+  `wiki update` ignores it while the parent folder still holds pages. Deleting
+  the dirs (`find math library -name __pycache__ -exec rm -rf {} +`) keeps trees
+  clean but is hygiene, not a required pre-update step. After a source folder is
+  renamed or deleted (`git mv` and `git rm` do not move ignored files), a cache
+  left under the old path keeps the retired folder on disk: the `**/__pycache__`
+  exclusion covers the cache and not the parent, so `wiki update` would mint an
   `_index.md` for it and its `evidence/` plus a subject-index row, and a
   generator that reads the folder tree refuses or miscounts it. In that case
   delete the whole retired folder before `wiki update` or the gate; removing
@@ -210,9 +209,9 @@ before exploring an idea. Shared provisional work and editable arguments follow
   mathematical depth.
 - **Formatting.** Lint rejects indented equation blocks inside list bullets --
   keep formulas inline in bullets, or lift the equation out of the list.
-  Pre-commit excludes `collatz/` (the wiki gates own it), so mdformat never
-  reflows claim pages at commit — and never run bare mdformat over `collatz/`
-  yourself: it backslash-escapes wikilinks; `wiki update` owns the formatting.
+  Pre-commit excludes `math/` (the wiki gates own it), so mdformat never reflows
+  claim pages at commit — and never run bare mdformat over `math/` yourself: it
+  backslash-escapes wikilinks; `wiki update` owns the formatting.
 - **A list line that is wholly one code span reads as blank.** Lint's
   wrap-mangle pass masks code spans before scanning, so a wrapped continuation
   line consisting entirely of one code span masks to whitespace -- which resets
@@ -261,9 +260,9 @@ before exploring an idea. Shared provisional work and editable arguments follow
   the link-row section pure rows; every rerun block, sentinel, and narrative
   goes after the `***` separator.
 - **Cycle.** After adding or renaming pages: `collatz ledger` when claim
-  frontmatter changed, then `wiki update --path collatz`, fix what
-  `wiki lint --path collatz` flags, repeat until lint is silent. Run the same
-  cycle on the wiki root you touched.
+  frontmatter changed, then `wiki update --path math`, fix what
+  `wiki lint --path math` flags, repeat until lint is silent. Run the same cycle
+  on the wiki root you touched.
 
 ## Collatz-specific
 

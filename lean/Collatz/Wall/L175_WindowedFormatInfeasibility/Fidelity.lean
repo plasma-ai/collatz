@@ -3,7 +3,7 @@ Collatz/Wall/L175_WindowedFormatInfeasibility/Fidelity.lean --
 statement-fidelity suite for claim L175 (windowed format
 infeasibility).
 
-Wiki claim: collatz/theory/wall/format/L175_windowed_format_infeasibility.
+Wiki claim: math/theory/wall/format/L175_windowed_format_infeasibility.
 Method: RESTATEMENT
 PINS transcribe the card's clauses and land them on the named parts
 delivered by `claim`; DEFINITION PINS evaluate the potential

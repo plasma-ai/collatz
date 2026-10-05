@@ -29,7 +29,7 @@ Each fresh context first reads, from this worktree, `README.md`,
 `wiki/anatomy.md` ("Library cards", "Claims", "Naming", and "Collatz-specific";
 the rest when the work touches it), `campaign/AGENTS.md`, `wiki/evidence.md` for
 source fidelity and evidence, and the source holding and extraction policy below
-the separator in `collatz/library/_index.md`; root `AGENTS.md` is already loaded
+the separator in `library/_index.md`; root `AGENTS.md` is already loaded
 by the harness. The "Reading" section of `campaign/guides/research.md` governs
 every read beyond this list and the commissioned sources. Read
 `wiki/math_authoring.md` and
@@ -84,7 +84,7 @@ coverage. Report inaccessible or ambiguous material without guessing its text.
   source. An independent report covers only its frozen source, extraction,
   and consumer subjects; internal checks, fingerprints, or an earlier report
   cannot cover later edited bytes.
-- **Homes.** Follow `collatz/library/_index.md` and `wiki/evidence.md` for
+- **Homes.** Follow `library/_index.md` and `wiki/evidence.md` for
   source identity, versioned holdings, attribution, and evidence. Acquisition
   records stay outside the tracked corpus. Durable citations,
   coverage, limitations, and result pages must remain readable from an ordinary

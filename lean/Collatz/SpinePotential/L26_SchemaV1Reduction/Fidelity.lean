@@ -2,7 +2,7 @@
 Collatz/SpinePotential/L26_SchemaV1Reduction/Fidelity.lean --
 statement-fidelity suite for claim L26 (schema v1 reduction).
 
-Wiki statement (collatz/theory/spine_potential/L26_schema_v1_reduction):
+Wiki statement (math/theory/spine_potential/L26_schema_v1_reduction):
 "A schema-v1 certificate consists of: a gauge depth tau >= 0; a table
 gamma of positive rationals on the odd residues mod 2^tau (read gamma
 as constantly 1 when tau = 0); a rational margin q with 0 < q < 1;

@@ -39,8 +39,8 @@ and explain their relationship; do not duplicate the same proof across pages.
 Read mathematical statements, formulas, and proof details against the canonical
 PDF when one exists. Text extraction can lose bars, signs, subscripts, and
 quantifiers. The source version, page number, and result label must refer to the
-same artifact. The [library index](../collatz/library/_index.md) states the
-holding policy for source files and their editions.
+same artifact. The [library index](../library/_index.md) states the holding
+policy for source files and their editions.
 
 Distinguish a published correction, an author's later revision, and a repair
 supplied by the repository. If a source has a gap or incorrect formula, record
@@ -160,16 +160,17 @@ checks. Use the shared `Checker` and `evidence_parser` described in [[tools]]. A
 success banner without successful checks warrants nothing.
 
 `collatz evidence` finds every `main.py` under an `evidence/` folder of the
-mathematics root, plus programs declared `# evidence: entry`, and runs them in
-its reports, which gate nothing; [[tools]] "Evidence command contract" states
-the runner's rules. An entry point may carry one `# evidence:` line among its
-leading comments, after any shebang and before the docstring: `full` for a
-program whose quick mode still exceeds a quick run, `manual` for one that needs
-external supervision or dedicated machine time, `historical <YYYY-MM-DD>` for
-one that read text of that date and is never started, `lean` for one that needs
-the built Lean project, `entry` to enroll a program not named `main.py`, and
-`args <argv>` for documented full-check arguments. Without a line the program
-runs in both modes and needs only the repository environment.
+mathematics root or the library, plus programs declared `# evidence: entry`, and
+runs them in its reports, which gate nothing; [[tools]] "Evidence command
+contract" states the runner's rules. An entry point may carry one `# evidence:`
+line among its leading comments, after any shebang and before the docstring:
+`full` for a program whose quick mode still exceeds a quick run, `manual` for
+one that needs external supervision or dedicated machine time,
+`historical <YYYY-MM-DD>` for one that read text of that date and is never
+started, `lean` for one that needs the built Lean project, `entry` to enroll a
+program not named `main.py`, and `args <argv>` for documented full-check
+arguments. Without a line the program runs in both modes and needs only the
+repository environment.
 
 Checks must test the stated property and have meaningful failure cases. A bound
 or enclosure routine must fail on exhausted limits rather than returning an
@@ -253,7 +254,7 @@ link the checks they rest on. Retention or provisional use of a result does not
 raise its read status, and a consumed statement with no recorded read status is
 an open prior-art debt.
 
-`collatz/research/verification_obligations.md` is the repository's obligation
+`math/research/verification_obligations.md` is the repository's obligation
 register. It can index the dependency relationships above, but must not be their
 only explanation; the owning pages hold the exact target statements and their
 standing.

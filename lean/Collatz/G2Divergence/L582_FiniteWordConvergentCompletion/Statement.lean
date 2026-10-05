@@ -3,7 +3,7 @@ Collatz/G2Divergence/L582_FiniteWordConvergentCompletion/Statement.lean
 -- statement surface for L582 (finite-word convergent completion).
 
 Wiki claim:
-collatz/theory/g2_divergence/div/L582_finite_word_convergent_completion.
+math/theory/g2_divergence/div/L582_finite_word_convergent_completion.
 
 Map and word convention: `TInt 3 1` is the positive shortcut map on
 integers and agrees with `collatzT` on naturals; a `List Bool` records

@@ -11,7 +11,7 @@ records its reason) are not checked. It writes nothing and gates nothing: no
 gate leg, hook, or merge step calls it.
 
 The license audit reads every library card -- the ``_index.md`` of a folder at
-the card depth below the mathematics root's library, among the same files --
+the card depth below ``library/`` at the repository root, among the same files --
 and reports each defect of its ``license`` key against the third-party files
 held directly in the card folder: a scalar term for one held file, a mapping
 from file name to term for several, each term an SPDX license identifier, a
@@ -189,15 +189,15 @@ def audit_library_licenses(
     # collect the files directly in each folder at card depth under the library,
     # outside dot-folders, and the arXiv records one dot-folder below them, each
     # record filed under the name of the PDF it describes
-    depth = 2 + card_depth
+    depth = 1 + card_depth
     files: dict[pathlib.Path, list[str]] = {}
     records: dict[pathlib.Path, dict[str, pathlib.Path]] = {}
     for path in tools.core.files.repository_files(root):
         relative = path.relative_to(root)
         parts = relative.parts
-        if parts[:2] != (MATH_DIR, LIBRARY_DIR):
+        if parts[:1] != (LIBRARY_DIR,):
             continue
-        if any(part.startswith('.') for part in parts[2:depth]):
+        if any(part.startswith('.') for part in parts[1:depth]):
             continue
         if len(parts) == depth + 1:
             files.setdefault(relative.parent, []).append(parts[-1])
@@ -205,10 +205,10 @@ def audit_library_licenses(
             if parts[-1].endswith('.json'):
                 name = relative.with_suffix('.pdf').name
                 records.setdefault(relative.parent.parent, {})[name] = relative
-    # a mathematics root without a library has no cards to audit
+    # a repository without a library has no cards to audit
     findings: list[str] = []
     notes: list[str] = []
-    library = pathlib.Path(MATH_DIR, LIBRARY_DIR)
+    library = pathlib.Path(LIBRARY_DIR)
     if not (root / library).is_dir():
         notes.append(f'{library.as_posix()}/: no such folder, nothing to audit')
     # check each card's license against the files its folder holds

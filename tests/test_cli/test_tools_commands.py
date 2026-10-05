@@ -14,6 +14,7 @@ import tools.core.evidence
 import tools.core.gate
 import tools.core.screen
 from tools.cli.cmd.tools import evidence, gate, screen
+from tools.constants import MATH_DIR
 
 from .._helpers import run_git, write_claim, write_page, write_registered_displays
 from .conftest import run_collatz
@@ -58,18 +59,18 @@ def test_version_flag_reports_the_package_version(tmp_path: pathlib.Path) -> Non
 def test_ledger_command_writes_checks_and_converges(tmp_path: pathlib.Path) -> None:
     """Test the ledger command's write, check, and convergence over both views."""
     # generate over an empty corpus at the repository root, the cwd by default
-    (tmp_path / 'collatz').mkdir()
+    (tmp_path / 'math').mkdir()
     result = run_collatz(tmp_path, 'ledger')
     assert result.returncode == 0, result.stderr
     assert result.stdout == 'Wrote lemmas.md.\nWrote standing.md.\n'
-    assert (tmp_path / 'collatz' / 'lemmas.md').is_file()
-    assert (tmp_path / 'collatz' / 'standing.md').is_file()
+    assert (tmp_path / 'math' / 'lemmas.md').is_file()
+    assert (tmp_path / 'math' / 'standing.md').is_file()
     # fresh views check current
     result = run_collatz(tmp_path, 'ledger', '--check')
     assert result.returncode == 0, result.stderr
     assert result.stdout == 'lemmas.md and standing.md are up to date.\n'
     # growing the corpus makes the check fail with exit 1, naming both views
-    write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
+    write_claim(tmp_path / 'math', 'wall', 1, 'first')
     result = run_collatz(tmp_path, 'ledger', '--check')
     assert result.returncode == 1, (result.stdout, result.stderr)
     assert result.stdout == (
@@ -81,10 +82,10 @@ def test_ledger_command_writes_checks_and_converges(tmp_path: pathlib.Path) -> N
     assert result.stdout == 'Wrote lemmas.md.\nWrote standing.md.\n'
     result = run_collatz(tmp_path, 'ledger', '--path', '.')
     assert result.stdout == 'lemmas.md and standing.md are up to date.\n'
-    content = (tmp_path / 'collatz' / 'lemmas.md').read_text(encoding='utf-8')
+    content = (tmp_path / 'math' / 'lemmas.md').read_text(encoding='utf-8')
     assert '| L1 |' in content
     # a hand edit to one view alone is caught alone and rewritten alone
-    standing = tmp_path / 'collatz' / 'standing.md'
+    standing = tmp_path / 'math' / 'standing.md'
     standing.write_text(
         standing.read_text(encoding='utf-8') + 'hand edit\n', encoding='utf-8'
     )
@@ -251,7 +252,7 @@ def test_evidence_lists_entry_points_declarations_and_gaps(
 ) -> None:
     """Test that --list prints each entry point, its declaration and the gaps, running nothing."""
     root = _evidence_repository(tmp_path)
-    owner = root / 'collatz' / 'theory' / 'wall' / 'L1_first' / 'evidence'
+    owner = root / 'math' / 'theory' / 'wall' / 'L1_first' / 'evidence'
     write_page(
         owner / 'verify' / 'main.py',
         '# evidence: historical 2026-03-01',
@@ -268,13 +269,13 @@ def test_evidence_lists_entry_points_declarations_and_gaps(
     result = run_collatz(root, 'evidence', '--list')
     assert result.returncode == 0, (result.stdout, result.stderr)
     assert result.stdout == (
-        'collatz/theory/wall/L1_first/evidence/main.py  owner\n'
-        'collatz/theory/wall/L1_first/evidence/probe/main.py  probe'
+        'math/theory/wall/L1_first/evidence/main.py  owner\n'
+        'math/theory/wall/L1_first/evidence/probe/main.py  probe'
         '  takes --quick  spawns a worker pool\n'
-        'collatz/theory/wall/L1_first/evidence/verify/main.py  leg'
+        'math/theory/wall/L1_first/evidence/verify/main.py  leg'
         '  declared: historical 2026-03-01\n'
-        'gap: collatz/theory/wall/L1_first/evidence/verify/leg_b'
-        '  collatz/theory/wall/L1_first/evidence/verify/leg_b/check.py\n'
+        'gap: math/theory/wall/L1_first/evidence/verify/leg_b'
+        '  math/theory/wall/L1_first/evidence/verify/leg_b/check.py\n'
     )
     assert result.stderr == (
         'evidence: 3 entry points, 1 program region without a main.py\n'
@@ -285,7 +286,7 @@ def test_evidence_lists_entry_points_declarations_and_gaps(
 def test_evidence_reports_outcomes_with_exit_codes(tmp_path: pathlib.Path) -> None:
     """Test the stream split, the final lines and the exit codes of a run."""
     root = _evidence_repository(tmp_path)
-    manual = root / 'collatz' / 'theory' / 'wall' / 'L2_second' / 'evidence' / 'main.py'
+    manual = root / 'math' / 'theory' / 'wall' / 'L2_second' / 'evidence' / 'main.py'
     write_page(manual, '# evidence: manual', 'import sys', 'sys.exit(1)')
     # a pass beside a declared skip passes, with the skip visible on stderr
     result = run_collatz(root, 'evidence', '--jobs', '1')
@@ -294,9 +295,9 @@ def test_evidence_reports_outcomes_with_exit_codes(tmp_path: pathlib.Path) -> No
     lines = result.stderr.splitlines()
     assert lines[0] == 'Running the full evidence set: 2 entry points ...'
     assert lines[1] == (
-        '[SKIPPED] collatz/theory/wall/L2_second/evidence/main.py  declared manual'
+        '[SKIPPED] math/theory/wall/L2_second/evidence/main.py  declared manual'
     )
-    assert lines[2].startswith('[PASS] collatz/theory/wall/L1_first/evidence/main.py  ')
+    assert lines[2].startswith('[PASS] math/theory/wall/L1_first/evidence/main.py  ')
     assert lines[3] == '[NOTE] working tree  dirty at start, not compared'
     assert lines[4] == (
         'evidence: 2 entry points: 1 passed, 0 failed, 0 stopped, 1 skipped;'
@@ -306,19 +307,19 @@ def test_evidence_reports_outcomes_with_exit_codes(tmp_path: pathlib.Path) -> No
     assert lines[5].endswith('-full.jsonl.')
     assert (root / 'tmp' / 'evidence').is_dir()
     # a failure goes to stdout with the summary and exits 1
-    failing = root / 'collatz' / 'theory' / 'wall' / 'L3_third' / 'evidence' / 'main.py'
+    failing = root / 'math' / 'theory' / 'wall' / 'L3_third' / 'evidence' / 'main.py'
     write_page(failing, 'import sys', "print('bad input')", 'sys.exit(1)')
     result = run_collatz(root, 'evidence', '--quick', '--path', f'{root}')
     assert result.returncode == 1, (result.stdout, result.stderr)
     assert result.stdout == (
-        '[FAIL] collatz/theory/wall/L3_third/evidence/main.py  exit 1: bad input\n'
+        '[FAIL] math/theory/wall/L3_third/evidence/main.py  exit 1: bad input\n'
         'evidence: 3 entry points: 1 passed, 1 failed, 0 stopped, 1 skipped;'
         ' 0 program regions without a main.py (quick run: reduced scope)\n'
     )
     assert 'Evidence run passed.' not in result.stdout
     assert 'Running the quick evidence set: 3 entry points ...' in result.stderr
     # nothing runnable passing is incomplete, not a pass
-    result = run_collatz(root, 'evidence', '--select', 'collatz/theory/wall/L2_second')
+    result = run_collatz(root, 'evidence', '--select', 'math/theory/wall/L2_second')
     assert result.returncode == 1, (result.stdout, result.stderr)
     assert result.stdout == (
         'evidence: 1 entry point: 0 passed, 0 failed, 0 stopped, 1 skipped;'
@@ -333,9 +334,7 @@ def test_evidence_forwards_flags_to_the_runner(
 ) -> None:
     """Test that every option reaches discovery and the runner unchanged."""
     received: dict[str, object] = {}
-    entry = tools.core.evidence.EntryPoint(
-        'collatz/a/evidence/main.py', 'collatz/a', 'owner'
-    )
+    entry = tools.core.evidence.EntryPoint('math/a/evidence/main.py', 'math/a', 'owner')
 
     def discover_evidence(
         root: pathlib.Path, **kwargs: object
@@ -365,9 +364,9 @@ def test_evidence_forwards_flags_to_the_runner(
         '--jobs',
         '2',
         '--select',
-        'collatz/a',
+        'math/a',
         '--select',
-        'collatz/b',
+        'math/b',
         '--stop-file',
         'tmp/STOP',
         '--report',
@@ -378,7 +377,7 @@ def test_evidence_forwards_flags_to_the_runner(
     assert received.pop('on_result') is not None
     assert received == {
         'root': tmp_path.resolve(),
-        'select': ('collatz/a', 'collatz/b'),
+        'select': ('math/a', 'math/b'),
         'entries': [entry],
         'gaps': [],
         'jobs': 2,
@@ -400,7 +399,7 @@ def test_lead_audit_reports_findings_with_exit_codes(tmp_path: pathlib.Path) -> 
     assert result.stderr == 'lead audit: 1 lead page(s), 0 finding(s)\n'
     # a defective page puts its findings and the summary on stdout and exits 1
     write_page(
-        root / 'collatz' / 'research' / 'leads' / 'second' / '_index.md',
+        root / 'math' / 'research' / 'leads' / 'second' / '_index.md',
         '---',
         'status: open',
         'problems: [7]',
@@ -409,11 +408,11 @@ def test_lead_audit_reports_findings_with_exit_codes(tmp_path: pathlib.Path) -> 
     result = run_collatz(tmp_path, 'lead-audit', '--path', f'{root}')
     assert result.returncode == 1, (result.stdout, result.stderr)
     assert result.stdout == (
-        'collatz/research/leads/second/_index.md: missing research_state'
+        'math/research/leads/second/_index.md: missing research_state'
         ' (one of candidate, ready, blocked, deferred, closed)\n'
-        'collatz/research/leads/second/_index.md: missing review_status'
+        'math/research/leads/second/_index.md: missing review_status'
         ' (one of unreviewed, reviewed, needs_update)\n'
-        "collatz/research/leads/second/_index.md: forbidden key 'status'\n"
+        "math/research/leads/second/_index.md: forbidden key 'status'\n"
         'lead audit: 2 lead page(s), 3 finding(s)\n'
     )
     assert result.stderr == ''
@@ -435,7 +434,7 @@ def test_lead_audit_reports_unusable_roots_as_command_errors(
     """Test that a missing root or one outside a checkout exits 2 on stderr."""
     path = tmp_path / 'repo'
     if root == 'not a checkout':
-        write_page(path / 'collatz' / '_index.md', '# collatz')
+        write_page(path / 'math' / '_index.md', f'# {MATH_DIR}')
     result = run_collatz(tmp_path, 'lead-audit', '--path', f'{path}')
     assert result.returncode == 2, (result.stdout, result.stderr)
     assert result.stdout == ''
@@ -455,7 +454,7 @@ def test_license_audit_reports_findings_with_exit_codes(tmp_path: pathlib.Path) 
     )
     # a defective card puts its finding on stdout and exits 1, the notes and the
     # summary staying on stderr
-    second = root / 'collatz' / 'library' / 'second'
+    second = root / 'library' / 'second'
     second.mkdir()
     (second / 'second.pdf').write_bytes(b'')
     (second / 'figure.png').write_bytes(b'')
@@ -463,10 +462,10 @@ def test_license_audit_reports_findings_with_exit_codes(tmp_path: pathlib.Path) 
     result = run_collatz(tmp_path, 'license-audit', '--path', f'{root}')
     assert result.returncode == 1, (result.stdout, result.stderr)
     assert result.stdout == (
-        'collatz/library/second/_index.md: missing license (holds second.pdf)\n'
+        'library/second/_index.md: missing license (holds second.pdf)\n'
     )
     assert result.stderr == (
-        'collatz/library/second/_index.md: unclassified file figure.png\n'
+        'library/second/_index.md: unclassified file figure.png\n'
         'license-audit: 2 cards, 2 held files, 1 findings, 1 notes\n'
     )
 
@@ -487,7 +486,7 @@ def test_license_audit_reports_unusable_roots_as_command_errors(
     """Test that a missing root or one outside a checkout exits 2 on stderr."""
     path = tmp_path / 'repo'
     if root == 'not a checkout':
-        write_page(path / 'collatz' / '_index.md', '# collatz')
+        write_page(path / 'math' / '_index.md', f'# {MATH_DIR}')
     result = run_collatz(tmp_path, 'license-audit', '--path', f'{path}')
     assert result.returncode == 2, (result.stdout, result.stderr)
     assert result.stdout == ''
@@ -500,13 +499,13 @@ def test_reflint_command_reports_findings_with_exit_codes(
 ) -> None:
     """Test that reflint separates findings (stdout, exit 1) from notes (stderr)."""
     # a healthy scratch repository lints clean with the lean skip note
-    write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
+    write_claim(tmp_path / 'math', 'wall', 1, 'first')
     run_collatz(tmp_path, 'ledger')
     write_page(
         tmp_path / 'wiki' / 'anatomy.md',
         '# anatomy',
         '',
-        'The [ledger](../collatz/lemmas.md) is generated.',
+        'The [ledger](../math/lemmas.md) is generated.',
     )
     result = run_collatz(tmp_path, 'reflint')
     assert result.returncode == 0, (result.stdout, result.stderr)
@@ -531,7 +530,7 @@ def test_display_gate_command_reports_hits_and_findings_with_exit_codes(
     # a scratch tree carrying the register and one exact display passes
     write_registered_displays(tmp_path)
     page = write_page(
-        tmp_path / 'collatz' / 'theory' / 'wall' / 'L1_first' / '_index.md',
+        tmp_path / 'math' / 'theory' / 'wall' / 'L1_first' / '_index.md',
         '# L1_first',
         '',
         'The share is 27/64 = 0.421875 of the window.',
@@ -540,7 +539,7 @@ def test_display_gate_command_reports_hits_and_findings_with_exit_codes(
     assert result.returncode == 0, (result.stdout, result.stderr)
     # the stream convention: issues on stdout, notes (hits, summary) on stderr
     assert (
-        'EXACT      collatz/theory/wall/L1_first/_index.md:3  `27/64 = 0.421875`'
+        'EXACT      math/theory/wall/L1_first/_index.md:3  `27/64 = 0.421875`'
         '  exact=27/64\n'
     ) in result.stderr
     assert 'offending: 0; other issues: 0' in result.stderr
@@ -553,7 +552,7 @@ def test_display_gate_command_reports_hits_and_findings_with_exit_codes(
     result = run_collatz(tmp_path, 'display-gate', '--path', f'{tmp_path}')
     assert result.returncode == 1, (result.stdout, result.stderr)
     assert result.stdout.startswith(
-        'ROUND-UP   collatz/theory/wall/L1_first/_index.md:4  `55/128 = 0.4297`'
+        'ROUND-UP   math/theory/wall/L1_first/_index.md:4  `55/128 = 0.4297`'
     )
     assert 'offending: 1; other issues: 0' in result.stderr
     assert 'Display extinction passed.' not in result.stdout
@@ -585,7 +584,7 @@ def test_screen_exclusions_are_optional_and_repeatable(
         '--owner',
         'contributor',
         '--docket',
-        'collatz/research',
+        'math/research',
         '--target',
         'main',
         '--candidate',
@@ -713,7 +712,7 @@ def test_screen_propagates_verdicts_and_exit_codes(
 
 
 @pytest.mark.parametrize('layout', ['clone', 'worktree'])
-@pytest.mark.parametrize('prefix', ['.worktrees', 'tmp', 'collatz/tmp'])
+@pytest.mark.parametrize('prefix', ['.worktrees', 'tmp', 'math/tmp'])
 @pytest.mark.parametrize('record_kind', ['directory', 'file', 'symlink'])
 def test_install_hooks_plants_the_pre_push_backstop(
     tmp_path: pathlib.Path,
@@ -1023,9 +1022,9 @@ def _evidence_repository(tmp_path: pathlib.Path) -> pathlib.Path:
     """Build a committed checkout with one passing owner and ignored scratch."""
     root = tmp_path / 'repo'
     write_page(root / '.gitignore', 'tmp/')
-    write_page(root / 'collatz' / '_index.md', '# collatz')
+    write_page(root / 'math' / '_index.md', f'# {MATH_DIR}')
     write_page(
-        root / 'collatz' / 'theory' / 'wall' / 'L1_first' / 'evidence' / 'main.py',
+        root / 'math' / 'theory' / 'wall' / 'L1_first' / 'evidence' / 'main.py',
         'import sys',
         'sys.exit(0)',
     )
@@ -1038,9 +1037,9 @@ def _evidence_repository(tmp_path: pathlib.Path) -> pathlib.Path:
 def _lead_repository(tmp_path: pathlib.Path) -> pathlib.Path:
     """Build a committed checkout with one valid lead page."""
     root = tmp_path / 'repo'
-    write_page(root / 'collatz' / '_index.md', '# collatz')
+    write_page(root / 'math' / '_index.md', f'# {MATH_DIR}')
     write_page(
-        root / 'collatz' / 'research' / 'leads' / 'first' / '_index.md',
+        root / 'math' / 'research' / 'leads' / 'first' / '_index.md',
         '---',
         'research_state: candidate',
         'review_status: unreviewed',
@@ -1056,8 +1055,8 @@ def _lead_repository(tmp_path: pathlib.Path) -> pathlib.Path:
 def _license_repository(tmp_path: pathlib.Path) -> pathlib.Path:
     """Build a committed checkout with one library card holding a licensed PDF."""
     root = tmp_path / 'repo'
-    write_page(root / 'collatz' / '_index.md', '# collatz')
-    first = root / 'collatz' / 'library' / 'first'
+    write_page(root / 'math' / '_index.md', f'# {MATH_DIR}')
+    first = root / 'library' / 'first'
     first.mkdir(parents=True)
     (first / 'first.pdf').write_bytes(b'')
     write_page(first / '_index.md', '---', 'license: CC-BY-4.0', '---')

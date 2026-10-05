@@ -16,7 +16,7 @@ missing mathematics are explicit. No new plan, alternative route, or criticism
 is owed merely because this step ran.
 
 Write `$NODE_DIR/tmp/plan.md` in terms the scout can act on, bounded to a useful
-decision; WORK owns the decision and the work.
+decision; EXPLORE owns the decision and the work.
 
 If the inquiry is incomplete, give the useful advice obtained in the note
 and name the unchecked inputs and unanswered questions.

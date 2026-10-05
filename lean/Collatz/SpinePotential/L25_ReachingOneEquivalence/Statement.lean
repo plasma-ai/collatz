@@ -3,7 +3,7 @@ Collatz/SpinePotential/L25_ReachingOneEquivalence/Statement.lean --
 the statement of claim L25 (map bridges: reaching 1 is equivalent
 across C, T, Syr, with the certificate-transfer corollary).
 
-Wiki claim: collatz/theory/spine_potential/L25_reaching_one_equivalence.
+Wiki claim: math/theory/spine_potential/L25_reaching_one_equivalence.
 Statement field: with C, T, Syr the three maps and odd(n) the odd
 part (all four are Core vocabulary: `collatzC`, `collatzT`,
 `syracuse`, `oddPart`): for every integer n >= 1 the following are

@@ -1,7 +1,7 @@
 /-
 Collatz/G0Cycles/L375_C1Kernel/Proof.lean -- proof of claim L375.
 
-Wiki claim: collatz/theory/g0_cycles/L375_c1_kernel (see Statement.lean for the
+Wiki claim: math/theory/g0_cycles/L375_c1_kernel (see Statement.lean for the
 statement transcription; the card's _proof.md page carries the prose
 proof this module renders).
 

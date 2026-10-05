@@ -43,9 +43,9 @@ calling `summary()` alone neither prints nor enforces a process verdict.
 
 `collatz ledger [--path <repo root>] [--check]` regenerates the two generated
 views at the math root from claim `_index.md` frontmatter in one scan.
-`collatz/lemmas.md`, the ledger, carries one row per claim with columns id |
+`math/lemmas.md`, the ledger, carries one row per claim with columns id |
 statement | area | status | tier | lean | link, sorted by id.
-`collatz/standing.md`, the compact standing table, carries the same rows with
+`math/standing.md`, the compact standing table, carries the same rows with
 columns id | claim | area | status | tier | lean, where the claim cell links the
 claim's readable name — the folder slug with its id dropped and its underscores
 spaced — to its `_index.md`. Both views render the shared cells identically: a
@@ -53,8 +53,8 @@ spaced — to its `_index.md`. Both views render the shared cells identically: a
 tier cell stays empty while open, the lean cell is the backticked declaration or
 empty, and an `assumes: compiler` mark renders inside the lean cell
 (`` `Collatz.L20.claim` (compiler) ``). The ledger carries the exact statements;
-look one row up with `grep '^| L<id> |' collatz/lemmas.md`. A claim is any
-`L<id>_<slug>` folder holding an `_index.md` under `collatz/theory/` (research,
+look one row up with `grep '^| L<id> |' math/lemmas.md`. A claim is any
+`L<id>_<slug>` folder holding an `_index.md` under `math/theory/` (research,
 library, and evidence subtrees are not claim homes); an empty corpus yields
 valid empty views. Generation preserves each existing file's frontmatter
 byte-for-byte (the wiki sweep owns its stamps) and rewrites only the body, so
@@ -69,7 +69,7 @@ every offending folder.
 Regeneration is explicit, never a side effect of a wiki sweep: `collatz ledger`
 rewrites each stale view and names it (`Wrote standing.md.`),
 `collatz ledger --check` names each stale view without writing (exit 1 when
-either is stale). Run the writer before `wiki update --path collatz` so a claim
+either is stale). Run the writer before `wiki update --path math` so a claim
 edit and its rows land together. The gate's ledger leg, the reference linter,
 and `wiki update --check` report stale generated views without rewriting them.
 
@@ -149,12 +149,13 @@ and a wrapper that schedules it records exit 1 as failures reported and keeps
 going.
 
 - **Entry points.** Every `main.py` under an `evidence/` folder of the
-  mathematics root, plus every program there declared `# evidence: entry`, among
-  the tracked and non-ignored untracked files; an `assets/`, `util/` or
-  `output/` folder or a dot-folder between `evidence/` and the file keeps it
-  out. Each carries a kind -- `owner` (`<owner>/evidence/main.py`), `leg` (below
-  `verify/`) or `probe` (any other) -- that is reported, never used to filter.
-  The owner is the path before the first `evidence/` component.
+  mathematics root or the library, plus every program there declared
+  `# evidence: entry`, among the tracked and non-ignored untracked files; an
+  `assets/`, `util/` or `output/` folder or a dot-folder between `evidence/` and
+  the file keeps it out. Each carries a kind -- `owner`
+  (`<owner>/evidence/main.py`), `leg` (below `verify/`) or `probe` (any other)
+  -- that is reported, never used to filter. The owner is the path before the
+  first `evidence/` component.
 - **Declarations.** The runner reads one optional `# evidence:` line among the
   leading comment lines, after any shebang and before the docstring: `full`
   (runs only in the full run), `manual` (never started; its page states the
@@ -191,10 +192,10 @@ going.
   prepended to `PYTHONPATH` so `import tools` resolves to the checkout being
   run, `PYTHONDONTWRITEBYTECODE=1`, and `PYTHONOPTIMIZE` removed. Two preflights
   fail the command before any program starts: a child must `import tools`, and
-  no file under the mathematics root may be a Git LFS pointer. The third-party
-  packages the programs import form the `evidence` dependency group, a default
-  group that `uv sync --group test --group lint --group type` installs; a
-  failure ending in `ModuleNotFoundError` reads
+  no file under the mathematics root or the library may be a Git LFS pointer.
+  The third-party packages the programs import form the `evidence` dependency
+  group, a default group that `uv sync --group test --group lint --group type`
+  installs; a failure ending in `ModuleNotFoundError` reads
   `missing module X (sync the evidence group)` and is still a FAIL.
 - **Output.** Streams follow the convention above. Each program prints one line
   as it completes -- `[PASS] path  1.2 s`,
@@ -272,15 +273,15 @@ keys and vocabulary under [[research]] "Lead pages".
 ### License audit contract
 
 `collatz license-audit [--path <repo root>]` audits the library cards' `license`
-terms against the third-party files they hold; `collatz/library/_index.md`
-"Holding policy" states what a card records.
+terms against the third-party files they hold; `library/_index.md` "Holding
+policy" states what a card records.
 
 - **Cards.** The `_index.md` exactly `LIBRARY_CARD_DEPTH` folders
-  (`tools/constants.py`, 1 here) below the mathematics root's `library/`
-  (`LIBRARY_DIR` there), outside dot-folders, among the tracked and non-ignored
-  untracked files. The library's own `_index.md` is never one, nor is any index
-  at another depth. A mathematics root without `library/` is a note, not an
-  error.
+  (`tools/constants.py`, 1 here) below the library root `library/` at the
+  repository root (`LIBRARY_DIR` there), outside dot-folders, among the tracked
+  and non-ignored untracked files. The library's own `_index.md` is never one,
+  nor is any index at another depth. A repository without `library/` is a note,
+  not an error.
 - **Held files.** The files directly in the card folder whose names end in
   `.pdf`, `.ps.gz`, `.html.gz` or `.tar.gz` are the third-party files the card
   holds, each carrying a term. Files ending `.json` or `.json.gz` are the
@@ -381,8 +382,8 @@ L531 and L337.
 
 ### Ledger examples
 
-In `collatz/standing.md`, `L24_windowed_descent_schema` reads "windowed descent
-schema". Look one ledger row up with `grep '^| L527 |' collatz/lemmas.md`.
+In `math/standing.md`, `L24_windowed_descent_schema` reads "windowed descent
+schema". Look one ledger row up with `grep '^| L527 |' math/lemmas.md`.
 
 ### Reference linter contract
 
@@ -390,9 +391,9 @@ schema". Look one ledger row up with `grep '^| L527 |' collatz/lemmas.md`.
 findings (`path:line: message` on stdout, advisory notes on stderr):
 
 1. Every relative path reference in the repository's markdown resolves on disk,
-   including plain cross-root links between `collatz/` and `wiki/`. External
-   URLs, anchors, and code-masked text are out of scope; absolute paths are
-   findings. Wikilinks belong to the wikilink sweep.
+   including plain cross-root links between `math/` and `wiki/`. External URLs,
+   anchors, and code-masked text are out of scope; absolute paths are findings.
+   Wikilinks belong to the wikilink sweep.
 2. Every wikilink under the wiki roots (the mathematics, repository guidance,
    and optional integration manual) resolves to a page or asset -- `wiki lint`
    is blind to directory-form targets that never arrive, so this sweep owns
@@ -400,10 +401,10 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
 3. Generated files regenerate to an empty diff: the ledger and the standing
    view, each reported as missing or stale by name. The ledger scan's own
    findings surface here too: malformed claim frontmatter and, inside
-   `collatz/theory/`, claim-shaped folders lacking an `_index.md` or nested
-   under a `leads/`, `routes/`, or `doors/` folder or inside another claim.
-   Research has no required lead/route/door taxonomy; its optional organizing
-   labels do not create claims or verification tiers.
+   `math/theory/`, claim-shaped folders lacking an `_index.md` or nested under a
+   `leads/`, `routes/`, or `doors/` folder or inside another claim. Research has
+   no required lead/route/door taxonomy; its optional organizing labels do not
+   create claims or verification tiers.
 4. Every `depends_on` id in claim frontmatter names an existing claim: an edge
    naming no claim books exposure against nothing and is unreachable by any
    blast-radius sweep.
@@ -458,10 +459,9 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
    sweep is skipped with a note.
 
 Surfaces 1 and 2 skip a converter canonical -- the `.md` at a held PDF's stem in
-its `collatz/library/<folder>/`, the paper's own words in full and never a page
--- and the predicate is `is_library_canonical` in `tools/core/files.py`, so
-widening or narrowing the exemption is a tools change covered by the tools test
-suite.
+its `library/<folder>/`, the paper's own words in full and never a page -- and
+the predicate is `is_library_canonical` in `tools/core/files.py`, so widening or
+narrowing the exemption is a tools change covered by the tools test suite.
 
 **Manifest schema the linter reads** (the contract for `lake exe audit`): either
 a JSON array of fully qualified declaration-name strings, or an object whose
@@ -477,20 +477,20 @@ emitted without claim rows silently skips them.
 ### Display gate contract
 
 `collatz display-gate [--path <repo root>]` scans corpus `.md` and `.py` files
-under `collatz/` and reports recognized rational equality displays with their
-source lines and exact directions. The rational checks use a restricted integer
-arithmetic grammar; registered repaired and irrational sites have separate
-checks. The registers are the module-level tables `REPAIRED_SITES` and
-`REGISTERED_IRRATIONAL` in `tools/core/display_extinction.py`, so registering a
-site is a tools change covered by the tools test suite. Exit 0 means those
-checks pass and the required sites remain present. Exponent expressions and
-unregistered irrational displays are outside that coverage and need separate
-justification. The scan skips a converter canonical -- the `.md` at a held PDF's
-stem in its `collatz/library/<folder>/`, the paper's own words in full and never
-edited to satisfy a check -- and the predicate is `is_library_canonical` in
-`tools/core/files.py`, so the exemption is a tools change covered by the tools
-test suite. The scan also skips any path with a dot-directory part, such as the
-converter's record files under `.convert/`.
+under `math/` and `library/` and reports recognized rational equality displays
+with their source lines and exact directions. The rational checks use a
+restricted integer arithmetic grammar; registered repaired and irrational sites
+have separate checks. The registers are the module-level tables `REPAIRED_SITES`
+and `REGISTERED_IRRATIONAL` in `tools/core/display_extinction.py`, so
+registering a site is a tools change covered by the tools test suite. Exit 0
+means those checks pass and the required sites remain present. Exponent
+expressions and unregistered irrational displays are outside that coverage and
+need separate justification. The scan skips a converter canonical -- the `.md`
+at a held PDF's stem in its `library/<folder>/`, the paper's own words in full
+and never edited to satisfy a check -- and the predicate is
+`is_library_canonical` in `tools/core/files.py`, so the exemption is a tools
+change covered by the tools test suite. The scan also skips any path with a
+dot-directory part, such as the converter's record files under `.convert/`.
 
 ### Gate battery command
 
@@ -515,11 +515,11 @@ non-Git fallback available to read-only reference/display inspection. The native
 gate covers the accepted native closure, compiler-assumed proofs included: the
 audit re-evaluates every compiler axiom on each run under [[compiler_trust]].
 
-The three wiki roots validate page names by the same rules, `ascii` and
+The four wiki roots validate page names by the same rules, `ascii` and
 `identifier` in each root's `.wiki/settings.json` naming block. The mathematics
-root alone allows `.` in a name, because the wiki tool validates a non-Markdown
-page (a held PDF, an evidence program) by its full file name, extension
-included.
+and library roots allow `.` in a name, because the wiki tool validates a
+non-Markdown page (a held PDF, an evidence program) by its full file name,
+extension included.
 
 ### Merge screen contract
 

@@ -33,17 +33,17 @@ under the commission with, for example, `--set 'work_timeout="4h"'`.
 | Step | Runs as | Ceiling | Module | Keep when | Exclude |
 | --- | --- | --- | --- | --- | --- |
 | `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
-| `steps/01-WORK.md` | Astra, node session | work_timeout | core | always | |
+| `steps/01-ATTACK.md` | Astra, node session | work_timeout | core | always | |
 | `steps/02-COMMIT.md` | Astra, node session | node | core | always | |
 
-Every step runs in the same isolated node session within an iteration. WORK
+Every step runs in the same isolated node session within an iteration. ATTACK
 owns attack design, examination, required independent reproduction, the coherent
 report, and exact keeper evidence. There are no optional modules or exclusion
 flags. COMMIT checks and freezes the commissioned delivery, which may be a
 private handoff with no Git commit.
 
 The node ceiling is the preset `step_timeout` of 2h or its `--step-timeout`
-override; it applies to PREPARE and COMMIT. WORK's `work_timeout` replaces it.
+override; it applies to PREPARE and COMMIT. ATTACK's `work_timeout` replaces it.
 At the defaults, the three step ceilings sum to 10h. This is a possible sum,
 not an expected runtime or a requirement to use the allowance; the run and
 iteration deadlines still cap every step.
@@ -74,7 +74,7 @@ Size step and total allowances under the cost guidance in
 
 ## Recipes
 
-**Independent examination or separate grading.** Keep PREPARE, WORK, COMMIT
+**Independent examination or separate grading.** Keep PREPARE, ATTACK, COMMIT
 for each commissioned product above: 10h possible at the default ceilings.
 No selection flags are needed. From the intended campaign checkout, initialize
 Fractal if needed and latch local operation; inspect an existing setup before
@@ -103,7 +103,7 @@ fractal node init TASK \
 ```
 
 For a bounded Astra assignment, the following optional configuration flags lower
-WORK to 4h, PREPARE and COMMIT to 1h each, and effort to high. The possible
+ATTACK to 4h, PREPARE and COMMIT to 1h each, and effort to high. The possible
 ceiling sum becomes 6h with the same three steps:
 
 ```sh

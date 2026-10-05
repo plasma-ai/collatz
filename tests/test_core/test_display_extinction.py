@@ -100,7 +100,7 @@ def test_emphasis_parenthesized_equals_and_false_prefixes() -> None:
 
 def test_fixture_exclusion_is_path_and_content_pinned() -> None:
     """Test that quoted syntax alone never exempts a display."""
-    owner = 'collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/evidence/main.py'
+    owner = 'math/theory/g2_divergence/b1/L148_kl_ladder_rung3/evidence/main.py'
     for _, display in FIXTURE_VECTORS:
         owned = scan_text(owner, f"'{display}'")
         assert len(owned.hits) == 1
@@ -109,7 +109,7 @@ def test_fixture_exclusion_is_path_and_content_pinned() -> None:
         assert elsewhere.hits[0].fixture is False
         assert elsewhere.hits[0].offending is True
     quoted_defect = scan_text(
-        'collatz/theory/g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/main.py',
+        'math/theory/g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/main.py',
         "'273/640 = 0.4266'",
     )
     assert quoted_defect.hits[0].fixture is False
@@ -155,7 +155,7 @@ def test_old_form_fixture_tree_fails_with_correct_directions(
     tmp_path: pathlib.Path,
 ) -> None:
     """Test rational and irrational old forms in a real scratch math tree."""
-    math_root = tmp_path / 'collatz'
+    math_root = tmp_path / 'math'
     math_root.mkdir()
     (math_root / 'old.md').write_text(
         '\n'.join(
@@ -185,9 +185,11 @@ def test_old_form_fixture_tree_fails_with_correct_directions(
 
 def test_library_canonicals_are_outside_the_scan(tmp_path: pathlib.Path) -> None:
     """Test the paper's decimals beside its PDF never count while its pages' do."""
-    # a library source folder: the held PDF, the converter's canonical with
-    # the paper's own rounded display, and a result page repeating it
-    source = tmp_path / 'collatz' / 'library' / 'author_2001_slug'
+    # the corpus root beside a library source folder: the held PDF, the
+    # converter's canonical with the paper's own rounded display, and a result
+    # page repeating it
+    (tmp_path / 'math').mkdir()
+    source = tmp_path / 'library' / 'author_2001_slug'
     source.mkdir(parents=True)
     (source / 'author_2001_slug.pdf').write_text('stub', encoding='utf-8')
     (source / 'author_2001_slug.md').write_text('55/128 = 0.4297\n', encoding='utf-8')
@@ -195,7 +197,7 @@ def test_library_canonicals_are_outside_the_scan(tmp_path: pathlib.Path) -> None
     report = audit_display_extinction(tmp_path, require_registered=False)
     assert report.files_swept == 1
     assert [hit.path for hit in report.offending] == [
-        'collatz/library/author_2001_slug/theorem_1.md'
+        'library/author_2001_slug/theorem_1.md'
     ]
 
 
@@ -203,9 +205,10 @@ def test_dot_directory_files_are_outside_the_scan(tmp_path: pathlib.Path) -> Non
     """Test the converter's records below .convert/ never count while pages do."""
     # a Git checkout, whose enumeration lists the files below a dot directory
     run_git(tmp_path, 'init', '-q')
-    # a library source folder: the converter's repair record quoting the
-    # paper's rounded display, and a result page repeating it
-    source = tmp_path / 'collatz' / 'library' / 'author_2001_slug'
+    # the corpus root beside a library source folder: the converter's repair
+    # record quoting the paper's rounded display, and a result page repeating it
+    (tmp_path / 'math').mkdir()
+    source = tmp_path / 'library' / 'author_2001_slug'
     record = source / '.convert' / 'author_2001_slug'
     record.mkdir(parents=True)
     (record / '_notes.md').write_text('55/128 = 0.4297\n', encoding='utf-8')
@@ -213,13 +216,13 @@ def test_dot_directory_files_are_outside_the_scan(tmp_path: pathlib.Path) -> Non
     report = audit_display_extinction(tmp_path, require_registered=False)
     assert report.files_swept == 1
     assert [hit.path for hit in report.offending] == [
-        'collatz/library/author_2001_slug/theorem_1.md'
+        'library/author_2001_slug/theorem_1.md'
     ]
 
 
 def test_every_registered_site_deletion_fails(tmp_path: pathlib.Path) -> None:
     """Test every path-pinned rational and irrational deletion."""
-    (tmp_path / 'collatz').mkdir()
+    (tmp_path / 'math').mkdir()
     for site in REPAIRED_SITES:
         path = tmp_path / site.path
         path.parent.mkdir(parents=True, exist_ok=True)

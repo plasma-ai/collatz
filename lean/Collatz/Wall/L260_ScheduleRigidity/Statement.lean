@@ -3,7 +3,7 @@ Collatz/Wall/L260_ScheduleRigidity/Statement.lean -- the statement
 of claim L260 (schedule rigidity, the supercritical sign theorem,
 and the defect floor).
 
-Wiki claim: collatz/theory/wall/wallb/d1/L260_schedule_rigidity. The card's
+Wiki claim: math/theory/wall/wallb/d1/L260_schedule_rigidity. The card's
 statement field packages: T1 (the periodic-schedule realizer: the
 affine composite, the rational fixed point with uniqueness, the
 words<->residues bijection legs, the 2-adic determination

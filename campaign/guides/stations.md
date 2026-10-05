@@ -112,21 +112,21 @@ review trigger or claim whole-proof verification.
 
 Astra (Codex, `gpt-6-astra`, `max`) is the main owner in every station. Fable
 (`claude-fable-5-1`) is pinned at `max` on PLAN in all five mixed stations, and
-Opus 5.5 (`claude-opus-5-5`) is pinned at `max` on crew's ATTACK and on the
+Opus 5.5 (`claude-opus-5-5`) is pinned at `max` on crew's ADVANCE and on the
 research CHALLENGE of admiral, scout, and crew; both pins live in step
 frontmatter only. The pinned Claude steps of an iteration share one Claude
 session, separate from Astra's Codex session: the harness passes the model on
 every launch and resumes the session for continuous steps, so a Fable PLAN and
-an Opus 5.5 ATTACK or CHALLENGE share the session with the model switched per
-step. WORK runs as Astra in a fresh thread in the five mixed stations, reading
-PREPARE's handoff note and a short step-specific list, and hands its result to
-the closing steps through the checkpoint rewrite and the artifacts. Shipwright
-and engineer run CHALLENGE as Astra in a fresh thread with a short reading list.
-The surveyor is Astra by default; the whole-node Fable surveyor described in
-[[verification]] is the one sanctioned agent override, and no mixed station
-takes a node `--agent` override. Librarian uses a continuous Codex/Astra session
-with explicit `effort: high` on every step, over the same max node preset. A
-bounded node may lower its unpinned Astra steps with `--effort=high`;
+an Opus 5.5 ADVANCE or CHALLENGE share the session with the model switched per
+step. The main step runs as Astra in a fresh thread in the five mixed stations,
+reading PREPARE's handoff note and a short step-specific list, and hands its
+result to the closing steps through the checkpoint rewrite and the artifacts.
+Shipwright and engineer run CHALLENGE as Astra in a fresh thread with a short
+reading list. The surveyor is Astra by default; the whole-node Fable surveyor
+described in [[verification]] is the one sanctioned agent override, and no mixed
+station takes a node `--agent` override. Librarian uses a continuous Codex/Astra
+session with explicit `effort: high` on every step, over the same max node
+preset. A bounded node may lower its unpinned Astra steps with `--effort=high`;
 librarian's step pins stay high. Its separate focused Surveyor uses Astra at
 max. A parent may commission Fable only for a concrete unresolved dispute in
 that librarian handoff. Confirm the served route before attributing a result to
@@ -140,10 +140,11 @@ keep-when test answered from the commission alone:
 - **PLAN** is kept when the next useful move is not already clear and the
   commission names the question the advice must answer; a stated move drops it,
   and several candidate moves are cheaper as one exploration child each.
-- **ATTACK** is dropped unless an Opus 5.5 construction or derivation could open
-  the route. A kept ATTACK runs every iteration, may improve or replace the
-  decomposition within the commission, and shows the mathematics it added in its
-  handoff. It can stand without PLAN or RESOLVE; WORK owns adoption or repair.
+- **ADVANCE** is dropped unless an Opus 5.5 construction or derivation could
+  open the route. A kept ADVANCE runs every iteration, may improve or replace
+  the decomposition within the commission, and shows the mathematics it added in
+  its handoff. It can stand without PLAN or RESOLVE; ATTACK owns adoption or
+  repair.
 - **CHALLENGE and RESOLVE** are kept together only when the commission names a
   consequential concern on a load-bearing result worth another perspective, or
   both are excluded. CHALLENGE tests that concern; RESOLVE adjudicates it and
@@ -151,35 +152,35 @@ keep-when test answered from the commission alone:
   consequential concern on a load-bearing result, one about to be built upon or
   contested, never routinely on every partial result; until then the node keeps
   its standing truthful and keeps attacking. Ordinary author checks,
-  construction, fidelity, execution, interpretation, and reporting remain in
-  WORK when the pair is absent.
-- **MANAGE** follows WORK at the node ceiling and is kept while children exist,
-  are permitted by the launch grant, or returns are pending; on admiral it is
-  core and always kept. It owns the children's commissions, launch, census,
-  supervision, and dispositions, in the node's own Astra session. [[children]]
-  owns how the parent composes each child, form meeting function. Where MANAGE
-  is optional, MANAGE kept requires INTEGRATE kept, and a positive child grant
-  with MANAGE excluded is an error. To explore several ideas at once, the parent
-  names one idea per child and MANAGE launches one child per idea for a single
-  iteration (`--max-iters=1`), under a small cap and with disjoint products,
-  accepted on a short written account of what the idea gives, its evidence, and
-  the next discriminating question rather than a landing; such children end by
-  design and are never re-armed, and INTEGRATE takes their accounts so the
-  parent can choose the route. Stopping a running child is within the parent's
-  authority but discouraged: the child's cap and step timeout already bound it,
-  and a mid-flight stop returns nothing; a stop is recorded with its reason and
-  the discarded spend.
+  construction, fidelity, execution, interpretation, and reporting remain in the
+  main step when the pair is absent.
+- **MANAGE** follows the main step at the node ceiling and is kept while
+  children exist, are permitted by the launch grant, or returns are pending; on
+  admiral it is core and always kept. It owns the children's commissions,
+  launch, census, supervision, and dispositions, in the node's own Astra
+  session. [[children]] owns how the parent composes each child, form meeting
+  function. Where MANAGE is optional, MANAGE kept requires INTEGRATE kept, and a
+  positive child grant with MANAGE excluded is an error. To explore several
+  ideas at once, the parent names one idea per child and MANAGE launches one
+  child per idea for a single iteration (`--max-iters=1`), under a small cap and
+  with disjoint products, accepted on a short written account of what the idea
+  gives, its evidence, and the next discriminating question rather than a
+  landing; such children end by design and are never re-armed, and INTEGRATE
+  takes their accounts so the parent can choose the route. Stopping a running
+  child is within the parent's authority but discouraged: the child's cap and
+  step timeout already bound it, and a mid-flight stop returns nothing; a stop
+  is recorded with its reason and the discarded spend.
 - **INTEGRATE** follows MANAGE at `work_timeout` and is kept while children
   exist, are permitted, or returns are pending. It owns composition and affected
   checks of eligible returns under [[operations]]; PREPARE may take in
   already-settled committed returns under the same procedure.
 
-Admiral, scout, crew, surveyor, shipwright, and engineer keep PREPARE, WORK, and
-COMMIT; admiral also keeps MANAGE. Surveyor has only those steps: WORK owns
-examination design, the complete commissioned report, and keeper evidence within
-its frozen read set. PLAN advice and ordinary intake alone do not require
-RESOLVE. Independent examination remains a separately justified commission under
-[[verification]].
+Admiral, scout, crew, surveyor, shipwright, and engineer keep PREPARE, the main
+step, and COMMIT; admiral also keeps MANAGE. Surveyor has only those steps:
+ATTACK owns examination design, the complete commissioned report, and keeper
+evidence within its frozen read set. PLAN advice and ordinary intake alone do
+not require RESOLVE. Independent examination remains a separately justified
+commission under [[verification]].
 
 Librarian instead keeps PREPARE, INVENTORY, EXTRACT, INTEGRATE, and COMMIT, with
 no optional modules. Its INTEGRATE owns source integration and candidate

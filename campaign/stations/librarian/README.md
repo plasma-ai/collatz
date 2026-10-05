@@ -15,7 +15,7 @@ scope, expected coverage, parent contact and delivery surface, commit authority,
 and actual resources. Scope questions travel the clarification route in the
 charter's Rules block. The template's only default is `work_timeout = "6h"`.
 Holdings follow the policy in
-[the library index](../../../collatz/library/_index.md).
+[the library index](../../../library/_index.md).
 
 ## Steps
 

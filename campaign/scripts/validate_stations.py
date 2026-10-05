@@ -45,28 +45,39 @@ GUIDANCE_FILES = (
 )
 IMPORT_FILES = ('pyproject.toml', 'uv.lock', 'tools/README.md')
 CHAINS = {
-    'admiral': 'PREPARE PLAN WORK MANAGE INTEGRATE CHALLENGE RESOLVE COMMIT',
-    'crew': 'PREPARE PLAN ATTACK WORK MANAGE INTEGRATE CHALLENGE RESOLVE COMMIT',
-    'scout': 'PREPARE PLAN WORK MANAGE INTEGRATE CHALLENGE RESOLVE COMMIT',
-    'surveyor': 'PREPARE WORK COMMIT',
+    'admiral': 'PREPARE PLAN ATTACK MANAGE INTEGRATE CHALLENGE RESOLVE COMMIT',
+    'crew': 'PREPARE PLAN ADVANCE ATTACK MANAGE INTEGRATE CHALLENGE RESOLVE COMMIT',
+    'scout': 'PREPARE PLAN EXPLORE MANAGE INTEGRATE CHALLENGE RESOLVE COMMIT',
+    'surveyor': 'PREPARE ATTACK COMMIT',
     'shipwright': 'PREPARE PLAN WORK MANAGE INTEGRATE CHALLENGE RESOLVE COMMIT',
     'engineer': 'PREPARE PLAN WORK MANAGE INTEGRATE CHALLENGE RESOLVE COMMIT',
     'librarian': 'PREPARE INVENTORY EXTRACT INTEGRATE COMMIT',
 }
 CORE = {
-    'admiral': {'PREPARE', 'WORK', 'MANAGE', 'COMMIT'},
-    'crew': {'PREPARE', 'WORK', 'COMMIT'},
-    'scout': {'PREPARE', 'WORK', 'COMMIT'},
-    'surveyor': {'PREPARE', 'WORK', 'COMMIT'},
+    'admiral': {'PREPARE', 'ATTACK', 'MANAGE', 'COMMIT'},
+    'crew': {'PREPARE', 'ATTACK', 'COMMIT'},
+    'scout': {'PREPARE', 'EXPLORE', 'COMMIT'},
+    'surveyor': {'PREPARE', 'ATTACK', 'COMMIT'},
     'shipwright': {'PREPARE', 'WORK', 'COMMIT'},
     'engineer': {'PREPARE', 'WORK', 'COMMIT'},
     'librarian': {'PREPARE', 'INVENTORY', 'EXTRACT', 'INTEGRATE', 'COMMIT'},
 }
+# The main step of each station, the step the ops scripts watch by role; the
+# name differs per station.
+MAIN = {
+    'admiral': 'ATTACK',
+    'crew': 'ATTACK',
+    'scout': 'EXPLORE',
+    'surveyor': 'ATTACK',
+    'shipwright': 'WORK',
+    'engineer': 'WORK',
+}
+# The steps at the work_timeout ceiling.
 WORK_STEPS = {
-    'admiral': {'WORK', 'INTEGRATE', 'RESOLVE'},
-    'crew': {'ATTACK', 'WORK', 'INTEGRATE', 'RESOLVE'},
-    'scout': {'WORK', 'INTEGRATE', 'RESOLVE'},
-    'surveyor': {'WORK'},
+    'admiral': {'ATTACK', 'INTEGRATE', 'RESOLVE'},
+    'crew': {'ADVANCE', 'ATTACK', 'INTEGRATE', 'RESOLVE'},
+    'scout': {'EXPLORE', 'INTEGRATE', 'RESOLVE'},
+    'surveyor': {'ATTACK'},
     'shipwright': {'WORK', 'INTEGRATE', 'RESOLVE'},
     'engineer': {'WORK', 'INTEGRATE', 'RESOLVE'},
     'librarian': {'INVENTORY', 'EXTRACT', 'INTEGRATE'},
@@ -449,11 +460,11 @@ def cases_for(station, readme):
     cases.append(Case('node_step_timeout_override', node_options=(('step_timeout', '7m'),)))
     if station == 'crew':
         interactions = {
-            'attack_without_plan_or_resolve': {'PREPARE', 'ATTACK', 'WORK', 'COMMIT'},
-            'challenge_without_plan': {'PREPARE', 'WORK', 'CHALLENGE', 'RESOLVE', 'COMMIT'},
-            'plan_challenge_without_attack': {'PREPARE', 'PLAN', 'WORK', 'CHALLENGE', 'RESOLVE', 'COMMIT'},
-            'integrate_without_manage': {'PREPARE', 'WORK', 'INTEGRATE', 'COMMIT'},
-            'attack_with_manage_and_integrate': {'PREPARE', 'ATTACK', 'WORK', 'MANAGE', 'INTEGRATE', 'COMMIT'},
+            'advance_without_plan_or_resolve': {'PREPARE', 'ADVANCE', 'ATTACK', 'COMMIT'},
+            'challenge_without_plan': {'PREPARE', 'ATTACK', 'CHALLENGE', 'RESOLVE', 'COMMIT'},
+            'plan_challenge_without_advance': {'PREPARE', 'PLAN', 'ATTACK', 'CHALLENGE', 'RESOLVE', 'COMMIT'},
+            'integrate_without_manage': {'PREPARE', 'ATTACK', 'INTEGRATE', 'COMMIT'},
+            'advance_with_manage_and_integrate': {'PREPARE', 'ADVANCE', 'ATTACK', 'MANAGE', 'INTEGRATE', 'COMMIT'},
         }
         for label, kept in interactions.items():
             cut = exclusions_for(station, kept)
@@ -521,17 +532,17 @@ def expected_frontmatter(station, step_name, case):
     if station == 'librarian':
         front['effort'] = 'high'
     pinned = station != 'surveyor' and (
-        step_name == 'PLAN' or (station == 'crew' and step_name == 'ATTACK')
+        step_name == 'PLAN' or (station == 'crew' and step_name == 'ADVANCE')
         or (station in ('admiral', 'crew', 'scout') and step_name == 'CHALLENGE')
     )
     if pinned:
-        # Fable on PLAN, Opus 5.5 on crew ATTACK and the research CHALLENGE, every pin at max.
+        # Fable on PLAN, Opus 5.5 on crew ADVANCE and the research CHALLENGE, every pin at max.
         front.update(agent='claude',
                      model='claude-fable-5-1' if step_name == 'PLAN' else 'claude-opus-5-5',
                      effort='max')
     if station in ('shipwright', 'engineer') and step_name == 'CHALLENGE':
         front['detached'] = 'true'
-    if station in ('admiral', 'scout', 'crew', 'engineer', 'shipwright') and step_name == 'WORK':
+    if station in MAIN and station != 'surveyor' and step_name == MAIN[station]:
         front['detached'] = 'true'
     if step_name in WORK_STEPS[station]:
         front['timeout'] = case.work_timeout

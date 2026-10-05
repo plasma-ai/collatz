@@ -2,7 +2,7 @@
 Collatz/Wall/L212_ChainStructureTheorem/Fidelity.lean --
 statement-fidelity suite for claim L212 (chain-structure theorem).
 
-Wiki statement (collatz/theory/wall/chains/L212_chain_structure_theorem): the
+Wiki statement (math/theory/wall/chains/L212_chain_structure_theorem): the
 charter-family conventions (letter positivity, the margin identity),
 Theorem D (injectivity with the explicit 2-adic peeling inverse),
 Theorem T (the realization tower with value ladder, uniqueness, and

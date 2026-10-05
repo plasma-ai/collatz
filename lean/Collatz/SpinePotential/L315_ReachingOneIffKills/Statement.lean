@@ -2,7 +2,7 @@
 Collatz/SpinePotential/L315_ReachingOneIffKills/Statement.lean -- the
 statement of claim L315 (the reaching-one iff).
 
-Wiki claim: collatz/theory/spine_potential/L315_reaching_one_iff_kills.
+Wiki claim: math/theory/spine_potential/L315_reaching_one_iff_kills.
 Statement field: the charter conjecture is equivalent to the
 conjunction of the three kills -- every positive C-orbit reaches 1
 iff (G0) there is no nontrivial T-cycle, and (G1) no divergent orbit

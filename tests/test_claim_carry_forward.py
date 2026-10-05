@@ -13,6 +13,7 @@ __all__ = [
     'test_unchanged_row_and_card_carry_forward',
     'test_each_meaning_change_ends_carry_forward',
     'test_a_base_without_a_surface_is_checked_in_two_legs',
+    'test_a_card_moved_to_another_root_carries_forward',
 ]
 
 _ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -28,7 +29,7 @@ _CLAIM = 'lean/Collatz/Topic/L5_SampleClaim/Statement.lean'
 _SHARED = 'lean/Collatz/Core.lean'
 _OUTSIDE = 'lean/Collatz/Topic/L6_Other/Statement.lean'
 #: the card, nested two folder levels under theory as the corpus allows
-_CARD = 'collatz/theory/topic/sub/L5_sample_claim/_index.md'
+_CARD = 'math/theory/topic/sub/L5_sample_claim/_index.md'
 _MANIFEST = 'lean/Manifest.json'
 _CLAIM_TEXT = (
     'import Mathlib.Tactic\nimport Collatz.Core\n\n'
@@ -207,3 +208,31 @@ def test_a_base_without_a_surface_is_checked_in_two_legs(
     assert result.returncode == (0 if not expected else 1), (
         result.stdout + result.stderr
     )
+
+
+def test_a_card_moved_to_another_root_carries_forward(repo: pathlib.Path) -> None:
+    """A wiki root rename is a path move: the card is found under either root, and its field still decides."""
+    base = subprocess.run(
+        ['git', 'rev-parse', 'HEAD'],
+        cwd=repo,
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout.strip()
+    moved = 'corpus/theory/topic/sub/L5_sample_claim/_index.md'
+    (repo / 'corpus' / 'theory' / 'topic' / 'sub' / 'L5_sample_claim').mkdir(
+        parents=True
+    )
+    subprocess.run([*_GIT, 'mv', _CARD, moved], cwd=repo, check=True)
+    _commit(repo, 'rename the wiki root')
+    assert check_carry_forward(repo, 'L5', base, 'HEAD') == []
+    _write(
+        repo,
+        moved,
+        _CARD_TEXT.replace(
+            '  k equals three.\n  Nothing more.\n', '  k equals four.\n'
+        ),
+    )
+    _commit(repo, 'change the statement under the new root')
+    reasons = check_carry_forward(repo, 'L5', base, 'HEAD')
+    assert any("card's statement field changed" in r for r in reasons), reasons

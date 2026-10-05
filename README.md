@@ -24,30 +24,31 @@ substantial wasted effort. See the [research conventions](wiki/anatomy.md).
 ## Reading the corpus
 
 Start with [the corpus anatomy](wiki/anatomy.md), the conventions every page
-follows, and the [mathematics index](collatz/_index.md). The
-[research frontiers](collatz/research/frontiers.md) map the three open targets
-of the Lean-proved reduction, the held reductions and obstructions, and the
-routes toward them. The [library](collatz/library/_index.md) files the sources,
-each with its PDF, digest, and extracted results, and its
-[reading routes](collatz/library/reading_routes.md) lead from a mathematical
-question to the relevant papers; [research](collatz/research/_index.md) holds
-free-form working notes, and [theory](collatz/theory/_index.md) holds precise
-claims at every status with their arguments and local evidence. The generated
-[claim ledger](collatz/lemmas.md) lists every claim's exact statement, status,
-and tier, and the [standing table](collatz/standing.md) repeats the rows with a
+follows, and the [mathematics index](math/_index.md). The
+[research frontiers](math/research/frontiers.md) map the three open targets of
+the Lean-proved reduction, the held reductions and obstructions, and the routes
+toward them. The [library](library/_index.md) files the sources, each with its
+PDF, digest, and extracted results, and its
+[reading routes](library/reading_routes.md) lead from a mathematical question to
+the relevant papers; [research](math/research/_index.md) holds free-form working
+notes, and [theory](math/theory/_index.md) holds precise claims at every status
+with their arguments and local evidence. The generated
+[claim ledger](math/lemmas.md) lists every claim's exact statement, status, and
+tier, and the [standing table](math/standing.md) repeats the rows with a
 readable name in place of the statement. The [repository wiki](wiki/_index.md)
 explains how to read, contribute to, and verify the corpus.
 
 ## Layout
 
-- `collatz/` — the corpus, a [plasma-wiki](https://github.com/plasma-ai/wiki)
-  named `collatz`
-  - `library/` — source documents, digests, and individually addressable source
-    results, one folder per source
+- `math/` — the corpus, a [plasma-wiki](https://github.com/plasma-ai/wiki) named
+  `math`
   - `research/` — approaches, experiments, obstructions, and useful
     continuations
   - `theory/` — precise claims at every status, with their proofs, refutations,
     and evidence
+- `library/` — the sources, a second plasma-wiki named `library` beside the
+  corpus: source documents, digests, and individually addressable source
+  results, one folder per source
 - `wiki/` — repository rules and conventions, extending `AGENTS.md`; start with
   [the corpus anatomy](wiki/anatomy.md)
 - `lean/` — the Lean project and its universal axiom audit; start with
@@ -82,7 +83,8 @@ wiki merge drivers, then run the repository gate:
 ```sh
 uv sync --group test --group lint --group type
 uv run --no-sync pre-commit install
-uv run --no-sync wiki config --path collatz
+uv run --no-sync wiki config --path math
+uv run --no-sync wiki config --path library
 uv run --no-sync wiki config --path wiki
 uv run --no-sync wiki config --path campaign/guides
 uv run --no-sync collatz gate

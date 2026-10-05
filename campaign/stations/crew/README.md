@@ -22,20 +22,20 @@ Supply one literal `commission` string through a private TOML values file (see
 | --- | --- | --- | --- | --- | --- |
 | `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
 | `steps/01-PLAN.md` | Fable max, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
-| `steps/02-ATTACK.md` | Opus 5.5 max, Claude session | work_timeout | optional | an Opus 5.5 construction or derivation could open the route | `--exclude=steps/02-ATTACK.md` |
-| `steps/03-WORK.md` | Astra, fresh thread | work_timeout | core | always | |
+| `steps/02-ADVANCE.md` | Opus 5.5 max, Claude session | work_timeout | optional | an Opus 5.5 construction or derivation could open the route | `--exclude=steps/02-ADVANCE.md` |
+| `steps/03-ATTACK.md` | Astra, fresh thread | work_timeout | core | always | |
 | `steps/04-MANAGE.md` | Astra, node session | node | optional | children exist, are permitted by the launch grant, or returns are pending | `--exclude=steps/04-MANAGE.md` |
 | `steps/05-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/05-INTEGRATE.md` |
 | `steps/06-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission names a consequential concern on a load-bearing result worth another perspective | `--exclude=steps/06-CHALLENGE.md` |
 | `steps/07-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is kept for that concern | `--exclude=steps/07-RESOLVE.md` |
 | `steps/08-COMMIT.md` | Astra, node session | node | core | always | |
 
-The core chain is PREPARE, WORK, COMMIT. Answer each optional module's test from
+The core chain is PREPARE, ATTACK, COMMIT. Answer each optional module's test from
 the commission and append its flag when the answer is no. Keep CHALLENGE and
-RESOLVE together or exclude both. PLAN, ATTACK, or intake alone does not require
-RESOLVE: WORK consumes advice, construction, early intake, and unresolved
-findings; INTEGRATE owns its selected returns and affected checks. ATTACK may
-run without PLAN or the review pair. MANAGE follows WORK at the node ceiling
+RESOLVE together or exclude both. PLAN, ADVANCE, or intake alone does not require
+RESOLVE: ATTACK consumes advice, construction, early intake, and unresolved
+findings; INTEGRATE owns its selected returns and affected checks. ADVANCE may
+run without PLAN or the review pair. MANAGE follows ATTACK at the node ceiling
 and owns the children's commissions, launch, census, supervision, and
 dispositions; MANAGE kept requires INTEGRATE kept, and a positive child grant
 with MANAGE excluded is an error. INTEGRATE admits only returns settled and
@@ -72,16 +72,16 @@ reads the checkpoint and takes early settled returns; its only lever is
   paid turn. Several candidate moves are cheaper as one exploration child each.
 - **Price:** one Fable max step at the node ceiling every iteration.
 
-**`steps/02-ATTACK.md`**
+**`steps/02-ADVANCE.md`**
 
-- **Buys:** Opus 5.5's construction or derivation at the frontier, before WORK.
+- **Buys:** Opus 5.5's construction or derivation at the frontier, before ATTACK.
 - **Keep when:** an Opus 5.5 construction or derivation could open the route
-- **Drop when:** a repair, diagnostic, or reading with a clear method; WORK owns
-  it, and a kept ATTACK reworks one sketch every iteration.
+- **Drop when:** a repair, diagnostic, or reading with a clear method; ATTACK owns
+  it, and a kept ADVANCE reworks one sketch every iteration.
 - **Price:** an Opus 5.5 max step at the work ceiling every iteration; the most
   expensive module.
 
-**`steps/03-WORK.md`**
+**`steps/03-ATTACK.md`**
 
 Core, no flag. Price: one Astra step at the work ceiling every iteration.
 Levers: `--set 'work_timeout="..."'` and `--effort=high` for a bounded child.
@@ -89,7 +89,7 @@ Levers: `--set 'work_timeout="..."'` and `--effort=high` for a bounded child.
 **`steps/04-MANAGE.md`**
 
 - **Buys:** the children's commissions, launch, census, and dispositions outside
-  WORK's ceiling.
+  ATTACK's ceiling.
 - **Keep when:** children exist, are permitted by the launch grant, or returns
   are pending
 - **Drop when:** no child is granted; a kept MANAGE then censuses nothing at one
@@ -121,8 +121,8 @@ Levers: `--set 'work_timeout="..."'` and `--effort=high` for a bounded child.
 
 - **Buys:** adjudication of CHALLENGE's findings and the repair they call for.
 - **Keep when:** CHALLENGE is kept for that concern
-- **Drop when:** CHALLENGE is dropped; WORK owns the repairs and checks. PLAN
-  advice, an ATTACK result, or intake alone never needs it.
+- **Drop when:** CHALLENGE is dropped; ATTACK owns the repairs and checks. PLAN
+  advice, an ADVANCE result, or intake alone never needs it.
 - **Price:** one Astra step at the work ceiling every iteration; paired with
   CHALLENGE.
 
@@ -135,7 +135,7 @@ freezes the checked candidate and, when authorized, commits.
 
 The node preset is Codex, `gpt-6-astra`, `max`, continuous, with `sync: false`
 and zero child caps. PLAN pins `claude` / `claude-fable-5-1` / `max`, and
-ATTACK and CHALLENGE pin `claude` / `claude-opus-5-5` / `max`, in step
+ADVANCE and CHALLENGE pin `claude` / `claude-opus-5-5` / `max`, in step
 frontmatter. The pinned Claude steps share the continuous Claude session within
 an iteration: the harness passes the model on every launch and resumes the
 session for continuous steps, so the model switches per step. CHALLENGE is
@@ -159,13 +159,13 @@ the 6h work and 2h node defaults; recalculate when either ceiling changes.
 child owns one. It returns a short written account of what the idea gives, its
 evidence, and the next discriminating question, in one iteration, with a small
 cap the parent sizes and no children. No Fable turn, no Opus 5.5 construction,
-no named concern. PREPARE, WORK, COMMIT: **10h** ceiling sum, bounded by
+no named concern. PREPARE, ATTACK, COMMIT: **10h** ceiling sum, bounded by
 `--max-iters=1` and the cap.
 
 ```sh
 --max-iters=1 \
 --exclude=steps/01-PLAN.md \
---exclude=steps/02-ATTACK.md \
+--exclude=steps/02-ADVANCE.md \
 --exclude=steps/04-MANAGE.md \
 --exclude=steps/05-INTEGRATE.md \
 --exclude=steps/06-CHALLENGE.md \
@@ -173,12 +173,12 @@ no named concern. PREPARE, WORK, COMMIT: **10h** ceiling sum, bounded by
 ```
 
 **Bounded repair.** A specified task with a clear next move, no Opus 5.5 turn,
-and no named concern. WORK repairs and checks the argument or deliverable
-without inventing a sketch for a bounded task. PREPARE, WORK, COMMIT: **10h**.
+and no named concern. ATTACK repairs and checks the argument or deliverable
+without inventing a sketch for a bounded task. PREPARE, ATTACK, COMMIT: **10h**.
 
 ```sh
 --exclude=steps/01-PLAN.md \
---exclude=steps/02-ATTACK.md \
+--exclude=steps/02-ADVANCE.md \
 --exclude=steps/04-MANAGE.md \
 --exclude=steps/05-INTEGRATE.md \
 --exclude=steps/06-CHALLENGE.md \
@@ -187,10 +187,10 @@ without inventing a sketch for a bounded task. PREPARE, WORK, COMMIT: **10h**.
 
 **Open next move.** The next useful link in the attack is unclear; Astra carries
 the work after Fable's advice. No Opus 5.5 construction or additional review
-concern is named. PREPARE, PLAN, WORK, COMMIT: **12h**.
+concern is named. PREPARE, PLAN, ATTACK, COMMIT: **12h**.
 
 ```sh
---exclude=steps/02-ATTACK.md \
+--exclude=steps/02-ADVANCE.md \
 --exclude=steps/04-MANAGE.md \
 --exclude=steps/05-INTEGRATE.md \
 --exclude=steps/06-CHALLENGE.md \
@@ -199,9 +199,9 @@ concern is named. PREPARE, PLAN, WORK, COMMIT: **12h**.
 
 **Opus 5.5 construction with a clear next move.** An Opus 5.5 construction or
 derivation could open the route, and the commission already specifies the useful
-move. WORK adopts, repairs, or replaces the construction and checks the
-resulting argument; no separate review concern is named. PREPARE, ATTACK, WORK,
-COMMIT: **16h**. ATTACK requires neither PLAN nor RESOLVE.
+move. ATTACK adopts, repairs, or replaces the construction and checks the
+resulting argument; no separate review concern is named. PREPARE, ADVANCE, ATTACK,
+COMMIT: **16h**. ADVANCE requires neither PLAN nor RESOLVE.
 
 ```sh
 --exclude=steps/01-PLAN.md \
@@ -212,9 +212,9 @@ COMMIT: **16h**. ATTACK requires neither PLAN nor RESOLVE.
 ```
 
 **Stuck route with an open next move.** Fable advice can identify the next
-useful construction, and an Opus 5.5 derivation could open the route. WORK owns
+useful construction, and an Opus 5.5 derivation could open the route. ATTACK owns
 the construction's follow-through; no separate review concern is named. PREPARE,
-PLAN, ATTACK, WORK, COMMIT: **18h**.
+PLAN, ADVANCE, ATTACK, COMMIT: **18h**.
 
 ```sh
 --exclude=steps/04-MANAGE.md \
@@ -226,14 +226,14 @@ PLAN, ATTACK, WORK, COMMIT: **18h**.
 **Attack with bounded child probes.** The next useful move is clear and the
 commission explicitly grants two disjoint bounded child probes, supervision,
 and intake resources. No Opus 5.5 construction or review concern is named.
-WORK names the probes and composes early returns; MANAGE commissions and
-supervises them; INTEGRATE handles eligible later returns. PREPARE, WORK,
+ATTACK names the probes and composes early returns; MANAGE commissions and
+supervises them; INTEGRATE handles eligible later returns. PREPARE, ATTACK,
 MANAGE, INTEGRATE, COMMIT: **18h**. Set the child ceilings to this actual grant:
 
 ```sh
 --max-depth=1 --max-children=2 --max-descendants=2 \
 --exclude=steps/01-PLAN.md \
---exclude=steps/02-ATTACK.md \
+--exclude=steps/02-ADVANCE.md \
 --exclude=steps/06-CHALLENGE.md \
 --exclude=steps/07-RESOLVE.md
 ```
@@ -241,13 +241,13 @@ MANAGE, INTEGRATE, COMMIT: **18h**. Set the child ceilings to this actual grant:
 **Parallel exploration of several ideas.** The commission names several ideas
 to explore at once before the attack commits to one, and explicitly grants one
 leaf child per idea, with disjoint products and intake resources; the next move
-is clear, and no Opus 5.5 construction or review concern is named. WORK names
+is clear, and no Opus 5.5 construction or review concern is named. ATTACK names
 one idea per child; MANAGE launches one child per idea for a single iteration,
 each with `--max-iters=1` and a small `--max-cost`, and disposes each as ended
 by design, account taken, never a re-arm; INTEGRATE takes the accounts and the
-parent chooses the route. Each child keeps only PREPARE, WORK, and COMMIT, and
+parent chooses the route. Each child keeps only PREPARE, the main step, and COMMIT, and
 its acceptance test is a short written account of what the idea gives, its
-evidence, and the next discriminating question, not a landing. PREPARE, WORK,
+evidence, and the next discriminating question, not a landing. PREPARE, ATTACK,
 MANAGE, INTEGRATE, COMMIT: **18h**. For N ideas the grant is
 `--max-depth=1 --max-children=N --max-descendants=N`, N within the child grant
 the commission states; the flags below grant two:
@@ -255,7 +255,7 @@ the commission states; the flags below grant two:
 ```sh
 --max-depth=1 --max-children=2 --max-descendants=2 \
 --exclude=steps/01-PLAN.md \
---exclude=steps/02-ATTACK.md \
+--exclude=steps/02-ADVANCE.md \
 --exclude=steps/06-CHALLENGE.md \
 --exclude=steps/07-RESOLVE.md
 ```
@@ -265,22 +265,22 @@ grants two disjoint bounded probes, supervision, and intake resources. The next
 useful allocation is unclear, so PLAN advises. It names a consequential
 inference in the combined argument, a load-bearing link the route will build
 on, for internal CHALLENGE and RESOLVE; no Opus 5.5 construction is needed.
-PREPARE, PLAN, WORK, MANAGE, INTEGRATE, CHALLENGE, RESOLVE, COMMIT: **28h**.
+PREPARE, PLAN, ATTACK, MANAGE, INTEGRATE, CHALLENGE, RESOLVE, COMMIT: **28h**.
 
 ```sh
 --max-depth=1 --max-children=2 --max-descendants=2 \
---exclude=steps/02-ATTACK.md
+--exclude=steps/02-ADVANCE.md
 ```
 
 **Named concern in a solo attack.** The next move is clear and the commission
 names a consequential inference or claimed escape from an obstruction,
-load-bearing for the attack, for another perspective. WORK produces the actual
+load-bearing for the attack, for another perspective. ATTACK produces the actual
 argument; CHALLENGE tests that concern and RESOLVE owns the response. PREPARE,
-WORK, CHALLENGE, RESOLVE, COMMIT: **18h**.
+ATTACK, CHALLENGE, RESOLVE, COMMIT: **18h**.
 
 ```sh
 --exclude=steps/01-PLAN.md \
---exclude=steps/02-ATTACK.md \
+--exclude=steps/02-ADVANCE.md \
 --exclude=steps/04-MANAGE.md \
 --exclude=steps/05-INTEGRATE.md
 ```

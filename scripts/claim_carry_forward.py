@@ -75,11 +75,12 @@ def _text_at(root: pathlib.Path, revision: str | None, path: str) -> str | None:
         return None
 
 
-def _tracked_at(root: pathlib.Path, revision: str | None, prefix: str) -> set[str]:
+def _tracked_at(root: pathlib.Path, revision: str | None) -> set[str]:
+    """The paths of the whole tree at ``revision`` (the working tree when ``None``)."""
     if revision is None:
-        out = _git(root, 'ls-files', '--', prefix)
+        out = _git(root, 'ls-files')
     else:
-        out = _git(root, 'ls-tree', '-r', '--name-only', revision, '--', prefix)
+        out = _git(root, 'ls-tree', '-r', '--name-only', revision)
     return {line for line in out.split('\n') if line}
 
 
@@ -103,12 +104,17 @@ def _claim_module(root: pathlib.Path, revision: str | None, claim: str) -> str |
 
 
 def _card_path(root: pathlib.Path, revision: str | None, claim: str) -> str | None:
-    """The claim's card, one or more folder levels under ``collatz/theory/``."""
+    """The claim's card under whatever wiki root the revision uses.
+
+    A root rename is a path move: the card is matched one or more folder
+    levels under any top-level folder's ``theory/``, so a tree from before the
+    move and a tree from after it are read the same way.
+    """
     pattern = re.compile(
-        rf'^collatz/theory/(?:[^/]+/)+{re.escape(claim)}_[^/]+/_index\.md$'
+        rf'^[^/]+/theory/(?:[^/]+/)+{re.escape(claim)}_[^/]+/_index\.md$'
     )
     matches = sorted(
-        p for p in _tracked_at(root, revision, 'collatz/theory') if pattern.match(p)
+        p for p in _tracked_at(root, revision) if pattern.match(p)
     )
     return matches[0] if matches else None
 

@@ -7,6 +7,7 @@ import pathlib
 import subprocess
 from typing import Optional
 
+from tools.constants import MATH_DIR
 from tools.core.display_extinction import REGISTERED_IRRATIONAL, REPAIRED_SITES
 
 __all__ = [
@@ -52,7 +53,7 @@ def write_claim(
     name = f'L{folder_id if folder_id is not None else claim_id}_{slug}'
     home = (
         math_root / 'theory'
-        if math_root.name == 'collatz' and area in _THEORY_AREAS
+        if math_root.name == MATH_DIR and area in _THEORY_AREAS
         else math_root
     )
     folder = home / area / name

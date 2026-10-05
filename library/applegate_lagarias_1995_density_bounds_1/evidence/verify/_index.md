@@ -1,0 +1,19 @@
+---
+name: applegate_lagarias_1995_density_bounds_1/evidence/verify
+desc: Independent source-statement reports and their retained inputs.
+tags: []
+sources: []
+created: 2026-09-11T10:54:45Z
+updated: 2026-10-05T06:03:24Z
+---
+
+# applegate_lagarias_1995_density_bounds_1/evidence/verify
+
+[[applegate_lagarias_1995_density_bounds_1/evidence/_index|..]]
+
+[[applegate_lagarias_1995_density_bounds_1/evidence/verify/theorem_1_2/_index|theorem_1_2/]]: Scoped source-statement review of Applegate-Lagarias I Theorem 1.2,
+with its original report, source map and preserved reviewed pages.
+
+***
+
+These records preserve each examination's selected subject, exact inputs and scope limits.

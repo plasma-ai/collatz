@@ -270,10 +270,10 @@ each in the node's receipt folder.
    step's cost, and the step ceiling (`step_timeout`, and `work_timeout` for the
    substantive steps) is the only hard bound on it; a Claude step takes a hard
    per-step leash. Size the reserve as an absolute figure at least the largest
-   single Codex step expected on the node: the largest WORK rate the ledger has
-   recorded for the station times the parent's estimate of the node's longest
-   substantive step in minutes, and never below the largest single Codex step
-   the ledger has recorded for the node's retained step kinds at its
+   single Codex step expected on the node: the largest main step rate the ledger
+   has recorded for the station times the parent's estimate of the node's
+   longest substantive step in minutes, and never below the largest single Codex
+   step the ledger has recorded for the node's retained step kinds at its
    `work_timeout`. Until the ledger records a rate, the maintainer names the
    starting rate and the largest step with the cap at launch, taken from the
    readiness acceptance's records ([[readiness]] "Bounded live acceptance"), and
@@ -352,10 +352,10 @@ each in the node's receipt folder.
    copy, the Codex configuration after the run and its diff (the one permitted
    difference is the project-trust stanza keyed to the clone root), the node
    branch's commits, the Codex session summary and the products. The ledger row
-   is completed from the run end row. When WORK ends on a node whose product
-   INTEGRATE will change, `watch_work_end.sh` runs `work_capture.sh` once to
-   copy the worktree's status, diff, untracked corpus files and `frontier.md`
-   first.
+   is completed from the run end row. When the main step ends on a node whose
+   product INTEGRATE will change, `watch_main_end.sh` runs `main_capture.sh`
+   once to copy the worktree's status, diff, untracked corpus files and
+   `frontier.md` first.
 
 **Children launched by an admiral.** A child is initialized and started by its
 parent from the parent's worktree, so the parent owns the child's launch
@@ -773,8 +773,8 @@ the campaign's tooling.
 | `liveness_loop.sh`       | The liveness loop until the root and its subtree have ended.                                 |
 | `evidence_pass.sh`       | One daily evidence pass in a fresh worktree of `main`; exit 4 is a second skip in a row.     |
 | `evidence_loop.sh`       | The evidence loop, one pass a day until the root and its subtree have ended.                 |
-| `watch_work_end.sh`      | Poll the activity rows and run `work_capture.sh` once when WORK ends.                        |
-| `work_capture.sh`        | One-shot copy of a worktree's status, diff, untracked corpus files and `frontier.md`.        |
+| `watch_main_end.sh`      | Poll the activity rows and run `main_capture.sh` once when the main step ends.               |
+| `main_capture.sh`        | One-shot copy of a worktree's status, diff, untracked corpus files and `frontier.md`.        |
 | `end_records.sh`         | The run-end records, with the preflight token count for the ledger.                          |
 | `ledger_row.py`          | Append a ledger row and a JSON event before the paid command.                                |
 | `cap_check.py`           | The arming rule, the launch stop and the reserve floor.                                      |

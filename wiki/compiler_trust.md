@@ -168,8 +168,8 @@ same key, and an open card whose `claim` declaration has landed carries the key
 when its row lists compiler axioms. The key is dropped in the change that lands
 a kernel-only proof of the same declaration.
 
-The ledger (`collatz/lemmas.md`) and the standing table (`collatz/standing.md`)
-add no column: the mark renders inside the lean cell,
+The ledger (`math/lemmas.md`) and the standing table (`math/standing.md`) add no
+column: the mark renders inside the lean cell,
 `` `Collatz.L20.claim` (compiler) ``. The status cell keeps `(stale)` and the
 tier cell stays an integer.
 
@@ -222,13 +222,13 @@ carries the disclosure sentence: "The accepted proof assumes the compiler under
 Here a full problem, for the pass, is the conjecture itself, closed when a claim
 stating it flips to proved or refuted. A closure of one of the four named
 sub-problems
-([L526](../collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/_index.md)
-no nontrivial T-cycles,
-[L527](../collatz/theory/spine_potential/L527_g1_tower_kill/_index.md) the g1
-tower kill,
-[L528](../collatz/theory/spine_potential/L528_g2_prime_top_density_kill/_index.md)
+([L526](../math/theory/spine_potential/L526_no_nontrivial_t_cycles/_index.md) no
+nontrivial T-cycles,
+[L527](../math/theory/spine_potential/L527_g1_tower_kill/_index.md) the g1 tower
+kill,
+[L528](../math/theory/spine_potential/L528_g2_prime_top_density_kill/_index.md)
 the g2 prime-top density kill,
-[L529](../collatz/theory/spine_potential/L529_no_divergent_orbit/_index.md) no
+[L529](../math/theory/spine_potential/L529_no_divergent_orbit/_index.md) no
 divergent orbit) on a compiler-assumed claim is disclosed on its card and in the
 register the same way, but its pass waits for the conjecture's closure: until
 then, effort goes to the remaining sub-problems, and the compiler-assumed proof
@@ -239,8 +239,8 @@ the corpus does for its computed results) and, where feasible, under a second
 Lean toolchain version, and the replication is named beside the disclosure. This
 repository has no problem page, so the disclosure sentence goes in the closing
 claim's `**Standing.**` paragraph, and the owed pass is recorded in
-`collatz/research/verification_obligations.md` under its own heading, naming
-each claim it covers. The pass replaces each `native_decide` by a kernel route
+`math/research/verification_obligations.md` under its own heading, naming each
+claim it covers. The pass replaces each `native_decide` by a kernel route
 (`decide +kernel`, accumulator twins, chunked declarations, under
 [[lean_authoring]] Kernel-scale decide) until the claim's row lists no compiler
 axiom. The carry-over holds because the fidelity reviewer here reads
@@ -266,10 +266,10 @@ in the commit that lands it.
 ## A candidate consumer
 
 The first candidate consumer is L369's certified census of 1,042,488,102
-candidates
-([L369](../collatz/theory/g0_cycles/L369_corner_slice_2e58/_index.md), proved at
-tier 0 without a `lean` pin): a `native_decide` rendering of the census
-predicate in `lean/Collatz/`, chunked per declaration as [[lean_authoring]]
-Kernel-scale decide describes, would land as `Collatz.L369.claim` with
-`assumes: compiler` and the compiler sentence on its card. The `(compiler)` mark
-in `collatz/standing.md` lists the claims that carry the assumption.
+candidates ([L369](../math/theory/g0_cycles/L369_corner_slice_2e58/_index.md),
+proved at tier 0 without a `lean` pin): a `native_decide` rendering of the
+census predicate in `lean/Collatz/`, chunked per declaration as
+[[lean_authoring]] Kernel-scale decide describes, would land as
+`Collatz.L369.claim` with `assumes: compiler` and the compiler sentence on its
+card. The `(compiler)` mark in `math/standing.md` lists the claims that carry
+the assumption.

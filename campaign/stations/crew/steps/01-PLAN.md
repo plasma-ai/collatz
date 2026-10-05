@@ -16,7 +16,7 @@ invent an alternative or a criticism to fill the step.
 
 Write the advice in `$NODE_DIR/tmp/plan.md` under its header, in the form the
 question needs, with the mathematics it rests on stated precisely enough for
-the owner to check. ATTACK consumes the advice when retained; WORK owns the
+the owner to check. ADVANCE consumes the advice when retained; ATTACK owns the
 resulting handoff.
 
 If the inquiry is incomplete, give the useful advice obtained in the note

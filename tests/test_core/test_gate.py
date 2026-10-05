@@ -96,10 +96,11 @@ def _lean_project(root: pathlib.Path) -> None:
 
 def _repository(root: pathlib.Path) -> None:
     """Create the required surfaces for a synthetic gate repository."""
-    write_claim(root / 'collatz', 'wall', 1, 'first')
-    write_views(root / 'collatz')
+    write_claim(root / 'math', 'wall', 1, 'first')
+    write_views(root / 'math')
     write_page(root / 'wiki' / '_index.md', '# wiki')
     write_page(root / 'campaign' / 'guides' / '_index.md', '# guides')
+    write_page(root / 'library' / '_index.md', '# library')
     write_page(root / 'tests' / 'test_root.py', 'def test_root():', '    assert True')
     write_page(root / 'tools' / '__init__.py', '"""A fixture package."""')
     write_page(root / 'pyproject.toml', '[tool.pytest.ini_options]')
@@ -178,8 +179,8 @@ def lean_repo(tmp_path: pathlib.Path) -> pathlib.Path:
     """Build a committed checkout with current views and a warm lean/ project."""
     # a current math tree beside a small lean project with its manifest
     root = tmp_path / 'repo'
-    write_claim(root / 'collatz', 'wall', 1, 'first')
-    write_views(root / 'collatz')
+    write_claim(root / 'math', 'wall', 1, 'first')
+    write_views(root / 'math')
     write_page(root / '.gitignore', '.lake/', '*.log')
     _lean_project(root)
     # commit everything trackable
@@ -200,7 +201,8 @@ def test_gate_passes_a_healthy_tree_with_visible_skips(
     legs = run_gate(tmp_path)
     by_name = {leg.name: leg for leg in legs}
     assert by_name['ledger --check'].state == 'PASS'
-    assert by_name['wiki collatz'].state == 'PASS'
+    assert by_name['wiki math'].state == 'PASS'
+    assert by_name['wiki library'].state == 'PASS'
     assert by_name['wiki wiki'].state == 'PASS'
     assert by_name['wiki campaign/guides'].state == 'PASS'
     assert by_name['reflint'].state == 'PASS'
@@ -210,7 +212,7 @@ def test_gate_passes_a_healthy_tree_with_visible_skips(
     assert by_name['lean build+audit+stamp'].state == 'SKIPPED'
     assert not any(leg.failed for leg in legs)
     # the wiki legs ran update --check then lint, per root
-    assert stub_binaries['wiki'] == 6
+    assert stub_binaries['wiki'] == 8
 
 
 def test_wiki_lint_failure_reports_issues_before_advisory_notes(
@@ -295,16 +297,16 @@ def test_gate_fails_on_a_stale_ledger_leg(
     tmp_path: pathlib.Path, stub_binaries: dict[str, int]
 ) -> None:
     """Test that a stale generated view fails its leg, named."""
-    write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
-    write_views(tmp_path / 'collatz')
-    write_claim(tmp_path / 'collatz', 'wall', 2, 'second')  # both views now stale
+    write_claim(tmp_path / 'math', 'wall', 1, 'first')
+    write_views(tmp_path / 'math')
+    write_claim(tmp_path / 'math', 'wall', 2, 'second')  # both views now stale
     legs = run_gate(tmp_path)
     by_name = {leg.name: leg for leg in legs}
     assert by_name['ledger --check'].failed
     assert 'stale: lemmas.md, standing.md' in by_name['ledger --check'].detail
     # a hand-edited standing view alone fails the leg by its name alone
-    write_views(tmp_path / 'collatz')
-    standing = tmp_path / 'collatz' / 'standing.md'
+    write_views(tmp_path / 'math')
+    standing = tmp_path / 'math' / 'standing.md'
     standing.write_text(
         standing.read_text(encoding='utf-8') + 'hand edit\n', encoding='utf-8'
     )
@@ -387,23 +389,24 @@ def test_missing_required_roots_fail_their_legs_by_name(
 ) -> None:
     """Test that an absent corpus or wiki root fails its leg instead of skipping."""
     _repository(tmp_path)
-    shutil.rmtree(tmp_path / 'collatz')
+    shutil.rmtree(tmp_path / 'math')
     shutil.rmtree(tmp_path / 'campaign')
     legs = run_gate(tmp_path, precommit=False, strict=strict)
     by_name = {leg.name: leg for leg in legs}
     assert by_name['ledger --check'].state == 'FAIL'
-    assert by_name['ledger --check'].detail == 'missing required collatz/ root'
-    assert by_name['wiki collatz'].state == 'FAIL'
-    assert by_name['wiki collatz'].detail == 'missing required collatz/ root'
+    assert by_name['ledger --check'].detail == 'missing required math/ root'
+    assert by_name['wiki math'].state == 'FAIL'
+    assert by_name['wiki math'].detail == 'missing required math/ root'
     assert by_name['wiki campaign/guides'].state == 'FAIL'
     assert by_name['wiki campaign/guides'].detail == (
         'missing required campaign/guides/ root'
     )
+    assert by_name['wiki library'].state == 'PASS'
     assert by_name['wiki wiki'].state == 'PASS'
     # a missing input is a failure of the request, never an unavailable tool
     assert not any(leg.unavailable for leg in legs)
-    # only the present root reached the wiki tool
-    assert stub_binaries['wiki'] == 2
+    # only the present roots reached the wiki tool
+    assert stub_binaries['wiki'] == 4
 
 
 def test_lean_legs_skip_by_default_and_never_silently_certify(
@@ -415,8 +418,8 @@ def test_lean_legs_skip_by_default_and_never_silently_certify(
     there is no prospective tree to record, so both flags run the legs and
     neither writes a receipt.
     """
-    write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
-    write_views(tmp_path / 'collatz')
+    write_claim(tmp_path / 'math', 'wall', 1, 'first')
+    write_views(tmp_path / 'math')
     # a requested leg without the launcher fails by name and runs nothing
     legs = run_gate(tmp_path, lean=True)
     by_name = {leg.name: leg for leg in legs}
@@ -473,8 +476,8 @@ def test_untrackable_lean_tree_runs_the_legs_and_states_why(
     """
     # a committed checkout whose entire lean/ project is ignored
     root = tmp_path / 'repo'
-    write_claim(root / 'collatz', 'wall', 1, 'first')
-    write_views(root / 'collatz')
+    write_claim(root / 'math', 'wall', 1, 'first')
+    write_views(root / 'math')
     write_page(root / '.gitignore', 'lean/')
     _lean_project(root)
     run_git(root, 'init', '-q', '-b', 'main')
@@ -516,7 +519,7 @@ def test_precommit_covers_all_existing_working_files(
     subprocess.run(['git', 'init', '-q', str(tmp_path)], check=True)
     write_page(
         tmp_path / '.pre-commit-config.yaml',
-        'exclude: ^collatz/|^lean/(?!scripts/.*\\.sh$)',
+        'exclude: ^math/|^lean/(?!scripts/.*\\.sh$)',
         'repos: []',
     )
     write_page(tmp_path / '.gitignore', 'ignored.py')
@@ -526,9 +529,9 @@ def test_precommit_covers_all_existing_working_files(
     (tmp_path / 'deleted.py').unlink()
     write_page(tmp_path / 'ignored.py', 'pass')
     expected = {'.pre-commit-config.yaml', '.gitignore', 'existing.py'}
-    # the configuration's top-level exclude keeps collatz/ and lean/ apart
+    # the configuration's top-level exclude keeps math/ and lean/ apart
     # from its scripts/ shell scripts away from the hooks
-    write_page(tmp_path / 'collatz' / 'theory' / 'note.md', '# note')
+    write_page(tmp_path / 'math' / 'theory' / 'note.md', '# note')
     write_page(tmp_path / 'lean' / 'Collatz' / 'Basic.lean', '-- lean')
     write_page(tmp_path / 'lean' / 'scripts' / 'README.md', '# scripts')
     write_page(tmp_path / 'lean' / 'scripts' / 'gate.sh', '#!/usr/bin/env bash')
@@ -915,6 +918,7 @@ def test_strict_fails_unavailable_tools_and_keeps_deliberate_skips(
     green = tools.core.gate._run_binary
     write_page(lean_repo / 'wiki' / '_index.md', '# wiki')
     write_page(lean_repo / 'campaign' / 'guides' / '_index.md', '# guides')
+    write_page(lean_repo / 'library' / '_index.md', '# library')
     write_page(lean_repo / '.pre-commit-config.yaml', 'repos: []')
 
     def missing(
@@ -933,7 +937,13 @@ def test_strict_fails_unavailable_tools_and_keeps_deliberate_skips(
     # a missing tool is never a silent pass: a marked skip, or a failure
     for strict in (False, True):
         by_name = {leg.name: leg for leg in run_gate(lean_repo, strict=strict)}
-        for name in ('wiki collatz', 'wiki wiki', 'wiki campaign/guides', 'pre-commit'):
+        for name in (
+            'wiki math',
+            'wiki library',
+            'wiki wiki',
+            'wiki campaign/guides',
+            'pre-commit',
+        ):
             leg = by_name[name]
             assert leg.state == ('FAIL' if strict else 'SKIPPED'), leg
             assert leg.unavailable is True

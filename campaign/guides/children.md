@@ -35,15 +35,15 @@ only a shipwright's commission says yes.
 ## Write the return first
 
 One sentence: "This child returns X to Y, accepted when Z." X is the product, Y
-its reader, Z the acceptance test. No sentence, no child. WORK writes the
-sentence when it names a child; MANAGE composes the child from it.
+its reader, Z the acceptance test. No sentence, no child. The main step writes
+the sentence when it names a child; MANAGE composes the child from it.
 
 ## Child or not
 
 A child costs at least three paid steps, the parent's MANAGE and INTEGRATE time,
-and a reserved share of the cap. Ask first whether WORK can return X in its next
-interval. Commission a child when X needs its own worktree, cap, or iterations,
-or when several X must run at once.
+and a reserved share of the cap. Ask first whether the main step can return X in
+its next interval. Commission a child when X needs its own worktree, cap, or
+iterations, or when several X must run at once.
 
 ## Two shapes
 

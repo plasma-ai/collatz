@@ -2,7 +2,7 @@ path = "campaign/stations/crew"
 commit = "0123456789abcdef0123456789abcdef01234567"
 exclude = [
     "steps/01-PLAN.md",
-    "steps/02-ATTACK.md",
+    "steps/02-ADVANCE.md",
     "steps/06-CHALLENGE.md",
     "steps/07-RESOLVE.md",
 ]

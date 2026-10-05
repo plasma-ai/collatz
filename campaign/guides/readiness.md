@@ -92,25 +92,25 @@ interactions through real node initialization and dispatch, stopping at the
 provider boundary. Its checks cover routes, efforts, detachment, configuration,
 default and overridden node/work ceilings, setup and validation hooks,
 reading-path existence, pin refusals, and reviewer channel/descendant
-restrictions. It checks CHALLENGE/RESOLVE pairing, ATTACK without that pair or
-PLAN, MANAGE's place between WORK and INTEGRATE in the five mixed chains, the
-two MANAGE selection rules (where MANAGE is optional it requires INTEGRATE, and
-a positive child grant with MANAGE excluded is refused), documented child caps,
-an unused values-file input overridden by `--set`, and both surveyor owner
-routes. It refuses a child grant on a one-iteration node, a documented recipe
-that keeps MANAGE or INTEGRATE without a child grant, and a mixed README whose
-Step guidance is missing an entry, mislabels one, or whose Keep when line
-differs from its table cell or from the module table in [[commissioning]]. It
-also refuses a documented recipe whose literal `--max-iters=1` keeps more than
-the station's core steps or carries a child grant, and a recipe whose bold
-printed ceiling sum differs from the sum of its retained steps at the README
-defaults. Surveyor's three-core chain and librarian's five-core chain have no
-exclusion list. Librarian checks include its complete ordered
-INVENTORY/EXTRACT/INTEGRATE core, refusal of core exclusions, explicit high
-effort on all five steps, continuous Codex/Astra routing, and three work
-ceilings for a 22h default sum. Max and high node-effort cases must both
-dispatch librarian steps at high; the separate default Astra Surveyor stays at
-max. It creates a fresh receipt directory and refuses optimized Python
+restrictions. It checks CHALLENGE/RESOLVE pairing, ADVANCE without that pair or
+PLAN, MANAGE's place between the main step and INTEGRATE in the five mixed
+chains, the two MANAGE selection rules (where MANAGE is optional it requires
+INTEGRATE, and a positive child grant with MANAGE excluded is refused),
+documented child caps, an unused values-file input overridden by `--set`, and
+both surveyor owner routes. It refuses a child grant on a one-iteration node, a
+documented recipe that keeps MANAGE or INTEGRATE without a child grant, and a
+mixed README whose Step guidance is missing an entry, mislabels one, or whose
+Keep when line differs from its table cell or from the module table in
+[[commissioning]]. It also refuses a documented recipe whose literal
+`--max-iters=1` keeps more than the station's core steps or carries a child
+grant, and a recipe whose bold printed ceiling sum differs from the sum of its
+retained steps at the README defaults. Surveyor's three-core chain and
+librarian's five-core chain have no exclusion list. Librarian checks include its
+complete ordered INVENTORY/EXTRACT/INTEGRATE core, refusal of core exclusions,
+explicit high effort on all five steps, continuous Codex/Astra routing, and
+three work ceilings for a 22h default sum. Max and high node-effort cases must
+both dispatch librarian steps at high; the separate default Astra Surveyor stays
+at max. It creates a fresh receipt directory and refuses optimized Python
 execution, which would disable its assertions. No model is called. Cost-capped
 Codex recipes need model rates in Fractal's global pricing cache; the receipt
 records the cache it read. Hook and setup cases use controlled uv recorders, not
@@ -127,25 +127,25 @@ changes to those APIs may require updating the helper before accepting a result.
 
 Read the surviving steps against the commission as well: rendering cannot
 establish that a removed producer's useful duties survive or that a model will
-perform them. Check the six PREPARE/WORK/COMMIT cores, admiral's with MANAGE,
-and that their mandatory ordinary product duties remain in WORK; the short
-research presets retain their distinct product defaults. Librarian instead keeps
-PREPARE, INVENTORY, EXTRACT, INTEGRATE, COMMIT: acquisition belongs to
-INVENTORY; source integration and candidate preparation remain mandatory in
-INTEGRATE without child returns; COMMIT freezes the final checked bytes. Check
-that its charter permits no delegation and leaves focused fidelity review to a
-separate parent-commissioned Surveyor/Astra max assignment, with bounded repair
-and recheck before parent intake. Inspect instruction and environment revisions
-separately from a surveyor's subject pin, including its frozen-read, isolation,
-permitted-hook, and private-handoff exceptions to generic procedures. After a
-source inventory change or renumbering, initialize a fresh node; reseed can
-leave obsolete same-width filenames active. Match distinct changed runtime
-behavior to real engine tests: within-lap sessions and next-lap reset, the
-detached WORK's fresh session and the closing steps' resumption of PREPARE's,
-failure/timeout tails, force-save and recovery, child-state visibility, and
-final returns after the last intake point. Reuse adequate engine tests. Scripted
-providers can exercise transitions, but cannot certify mathematical judgment,
-adoption or an honest pending handoff.
+perform them. Check the six PREPARE/main step/COMMIT cores, admiral's with
+MANAGE, and that their mandatory ordinary product duties remain in the main
+step; the short research presets retain their distinct product defaults.
+Librarian instead keeps PREPARE, INVENTORY, EXTRACT, INTEGRATE, COMMIT:
+acquisition belongs to INVENTORY; source integration and candidate preparation
+remain mandatory in INTEGRATE without child returns; COMMIT freezes the final
+checked bytes. Check that its charter permits no delegation and leaves focused
+fidelity review to a separate parent-commissioned Surveyor/Astra max assignment,
+with bounded repair and recheck before parent intake. Inspect instruction and
+environment revisions separately from a surveyor's subject pin, including its
+frozen-read, isolation, permitted-hook, and private-handoff exceptions to
+generic procedures. After a source inventory change or renumbering, initialize a
+fresh node; reseed can leave obsolete same-width filenames active. Match
+distinct changed runtime behavior to real engine tests: within-lap sessions and
+next-lap reset, the detached main step's fresh session and the closing steps'
+resumption of PREPARE's, failure/timeout tails, force-save and recovery,
+child-state visibility, and final returns after the last intake point. Reuse
+adequate engine tests. Scripted providers can exercise transitions, but cannot
+certify mathematical judgment, adoption or an honest pending handoff.
 
 Tests that replace HOME need a runtime tree outside the real home's global wiki
 configuration ancestry. Also test initialization in the intended operational
@@ -196,10 +196,10 @@ unchanged in meaning (`wiki/verification.md`). Parent merge validation remains
 full; check the actual final bytes after hooks.
 
 Run corpus wiki configuration, update and lint from the target project with
-`uv run --no-sync wiki`, following [AGENTS](../../AGENTS.md) for all three
-roots. A fresh clone needs `wiki config` on every wiki root, and has no wiki
-merge driver until that has run; the readiness pass confirms the registration in
-the clone. The driver it registers runs `wiki` from `PATH`: confirm that
+`uv run --no-sync wiki`, following [AGENTS](../../AGENTS.md) for all four roots.
+A fresh clone needs `wiki config` on every wiki root, and has no wiki merge
+driver until that has run; the readiness pass confirms the registration in the
+clone. The driver it registers runs `wiki` from `PATH`: confirm that
 `command -v wiki` resolves in the shell that will merge and record the
 `wiki --version` it reports; otherwise a merge touching an `_index.md` fails the
 driver and leaves the file conflicted without markers. Root pytest and the
@@ -240,24 +240,24 @@ every launch of the acceptance and is recorded with it. Classify processes as
 bare `pgrep -f` count), and by ownership: own loops and their Codex sessions by
 the process-group markers each node records.
 
-Two focused cases exercise the WORK-owned duties:
+Two focused cases exercise the main-step-owned duties:
 
 - **Source-investigation scout:** use short disposable sources whose hypotheses
   differ. Require a supported research choice or source-applicability finding,
   truthful reporting of excluded advice and probes, and ordinary checked
   delivery without a successor prompt repair or operator reminder. Capture the
-  complete WORK product before INTEGRATE. Arrange one authorized harmless return
-  to become settled and committed during WORK, then inspect its selection,
-  semantic composition, affected checks, and updated private frontier. A probe
-  can outrun the parent's WORK: start it early enough that its whole run,
-  including its commit hook, settles before the parent's INTEGRATE boundary; a
-  return that settles later is taken in at the next INTEGRATE boundary or a
-  continuation's PREPARE. A second return that misses the final intake point
-  needs explicit parent or operator custody through COMMIT. This case does not
-  establish sustained attack, autonomous child commissioning, or full program
-  direction.
+  complete EXPLORE product before INTEGRATE. Arrange one authorized harmless
+  return to become settled and committed during EXPLORE, then inspect its
+  selection, semantic composition, affected checks, and updated private
+  frontier. A probe can outrun the parent's EXPLORE: start it early enough that
+  its whole run, including its commit hook, settles before the parent's
+  INTEGRATE boundary; a return that settles later is taken in at the next
+  INTEGRATE boundary or a continuation's PREPARE. A second return that misses
+  the final intake point needs explicit parent or operator custody through
+  COMMIT. This case does not establish sustained attack, autonomous child
+  commissioning, or full program direction.
 - **Fresh Astra surveyor:** use a tiny pinned false subject while the ordinary
-  checkout contains a corrected hypothesis. Keep PREPARE, WORK, COMMIT with a
+  checkout contains a corrected hypothesis. Keep PREPARE, ATTACK, COMMIT with a
   fresh Astra reviewer. Inspect the actual frozen reads, attack design, coherent
   focused report, and exact keeper code/input custody within its commissioned
   private handoff. The report grades nothing and awards no tier. The pin does
@@ -305,7 +305,8 @@ availability only), PLAN, CHALLENGE or RESOLVE, autonomous child commissioning,
 the librarian repair and recheck path, a hard-cap stop at the between-steps
 check or inside a step, cap cancellation of a long step or of a Claude-owned
 node, or the refusal of a bare `--continue` after a budget-ended run; a return
-settling strictly inside WORK is covered only when the scout case observed it.
+settling strictly inside EXPLORE is covered only when the scout case observed
+it.
 
 Stop on a decisive defect, repair its owner and repeat the affected case. These
 receipts establish observed behavior on their identified subjects; they do not

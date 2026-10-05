@@ -8,10 +8,10 @@ needs. See [role selection](../guides/stations.md) and
 
 | Station | Purpose | Core steps | Optional modules |
 | --- | --- | --- | --- |
-| [admiral](admiral/README.md) | Own a combined research decision and its interfaces. | PREPARE, WORK, MANAGE, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
-| [scout](scout/README.md) | Establish a supported research choice, source finding, or precise obstruction. | PREPARE, WORK, COMMIT | PLAN, MANAGE, INTEGRATE, CHALLENGE, RESOLVE |
-| [crew](crew/README.md) | Sustain an argument and improve its editable sketch. | PREPARE, WORK, COMMIT | PLAN, ATTACK, MANAGE, INTEGRATE, CHALLENGE, RESOLVE |
-| [surveyor](surveyor/README.md) | Independently examine a subject or grade a separate report. | PREPARE, WORK, COMMIT | None |
+| [admiral](admiral/README.md) | Own a combined research decision and its interfaces. | PREPARE, ATTACK, MANAGE, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
+| [scout](scout/README.md) | Establish a supported research choice, source finding, or precise obstruction. | PREPARE, EXPLORE, COMMIT | PLAN, MANAGE, INTEGRATE, CHALLENGE, RESOLVE |
+| [crew](crew/README.md) | Sustain an argument and improve its editable sketch. | PREPARE, ATTACK, COMMIT | PLAN, ADVANCE, MANAGE, INTEGRATE, CHALLENGE, RESOLVE |
+| [surveyor](surveyor/README.md) | Independently examine a subject or grade a separate report. | PREPARE, ATTACK, COMMIT | None |
 | [shipwright](shipwright/README.md) | Construct a faithful Lean implementation. | PREPARE, WORK, COMMIT | PLAN, MANAGE, INTEGRATE, CHALLENGE, RESOLVE |
 | [engineer](engineer/README.md) | Build computational instruments or execute exact checks. | PREPARE, WORK, COMMIT | PLAN, MANAGE, INTEGRATE, CHALLENGE, RESOLVE |
 | [librarian](librarian/README.md) | Maintain source holdings and canonical extractions with exact provenance and scoped read status. | PREPARE, INVENTORY, EXTRACT, INTEGRATE, COMMIT | None |
@@ -53,11 +53,11 @@ charter carries a column-zero `pin: {{ pin }}` line that init renders from the
 flag and validates, so a missing or stale pin fails before any spend.
 
 The one template default is `work_timeout = "6h"` in `_template.toml`, the
-ceiling on WORK, INTEGRATE, RESOLVE, crew's ATTACK, and librarian's INVENTORY
+ceiling on the main step (ATTACK in crew, surveyor and admiral, EXPLORE in scout, WORK in engineer and shipwright), INTEGRATE, RESOLVE, crew's ADVANCE, and librarian's INVENTORY
 and EXTRACT. Adjust it under the commission with, for example,
 `--set 'work_timeout="4h"'`. The other steps use the preset node
 `step_timeout = "2h"` or the actual `--step-timeout` override.
-At those defaults, the six PREPARE/WORK/COMMIT cores sum to 10h, and admiral's
+At those defaults, the six PREPARE/main step/COMMIT cores sum to 10h, and admiral's
 core with MANAGE to 12h; the full admiral, scout, engineer, and shipwright
 chains sum to 28h, crew to 34h, and surveyor to 10h. Librarian's five-step
 core sums to 22h: three substantive
@@ -74,15 +74,15 @@ revision, selection, and resolved values in private node state.
 Astra (Codex, `gpt-6-astra`, `max`) is the main owner in every station, and the
 node agent is never overridden in the five mixed stations. Fable
 (`claude-fable-5-1`) is pinned at `max` on PLAN in all five mixed stations, and
-Opus 5.5 (`claude-opus-5-5`) is pinned at `max` on crew's ATTACK and on the
+Opus 5.5 (`claude-opus-5-5`) is pinned at `max` on crew's ADVANCE and on the
 research CHALLENGE of admiral, scout, and crew; both pins live in step
 frontmatter only. The pinned Claude steps of an iteration share one Claude
 session: the harness passes the model on every launch and resumes the session
-for continuous steps, so a Fable PLAN and an Opus 5.5 ATTACK or CHALLENGE share
-the session with the model switched per step. WORK runs as Astra in a fresh
+for continuous steps, so a Fable PLAN and an Opus 5.5 ADVANCE or CHALLENGE share
+the session with the model switched per step. The main step runs as Astra in a fresh
 thread (`detached: true`) in all five mixed stations, reading PREPARE's handoff
 note and a short step-specific list; the closing steps resume PREPARE's session
-and read WORK's checkpoint rewrite and artifacts. Shipwright and engineer also
+and read the main step's checkpoint rewrite and artifacts. Shipwright and engineer also
 run CHALLENGE as Astra in a fresh thread with a short step-specific reading
 list. The surveyor runs every step on the node route. Librarian keeps one
 continuous Codex session within each iteration, with explicit `effort: high` in
@@ -115,11 +115,11 @@ and append `--exclude=steps/NN-NAME.md` for every module dropped.
 
 Exclusions are exact template-relative paths, such as crew's
 `--exclude=steps/06-CHALLENGE.md`, never globs. Do not exclude the whole steps
-directory: the package fallback steps may then seed. WORK owns the complete
+directory: the package fallback steps may then seed. The main step owns the complete
 ordinary product, including its construction, interpretation, checks, and
 reporting; it consumes applicable advice and early intake. Keep CHALLENGE and
 RESOLVE together for a named consequential concern, or exclude both. Crew's
-ATTACK can stand without PLAN or RESOLVE. MANAGE follows WORK at the node
+ADVANCE can stand without PLAN or RESOLVE. MANAGE follows the main step at the node
 ceiling and owns the children's commissions, launch, census, supervision, and
 dispositions; it is core on admiral and optional elsewhere; where optional,
 MANAGE kept requires INTEGRATE kept, and a positive child grant with MANAGE

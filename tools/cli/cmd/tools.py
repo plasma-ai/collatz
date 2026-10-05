@@ -163,7 +163,8 @@ def display_gate(app: typer.Typer) -> typer.Typer:
     ) -> None:
         """Gate rational and registered irrational decimal displays.
 
-        Recursively scans every `.md` and `.py` file under `collatz/`,
+        Recursively scans every `.md` and `.py` file under `math/` and
+        `library/`,
         reports each parsed rational display with its original source
         line and exact direction, and verifies the registered repaired
         and irrational sites. Exit 0 means the rational checks pass and
@@ -347,7 +348,7 @@ def evidence(app: typer.Typer) -> typer.Typer:
         """Run every evidence entry point and report, gating nothing.
 
         Finds every `main.py` under an `evidence/` folder of the
-        mathematics root, plus programs declared `# evidence: entry`,
+        mathematics root or the library, plus programs declared `# evidence: entry`,
         runs each from the repository root with this interpreter, and
         writes a private JSON Lines report under ignored `tmp/evidence/`.
         The default run is each program's full declared computation;
@@ -518,7 +519,7 @@ def license_audit(app: typer.Typer) -> typer.Typer:
         """Audit the library cards' license terms and report, gating nothing.
 
         Finds every library card -- the `_index.md` of a folder at the
-        card depth under the mathematics root's `library/`, among the
+        card depth under `library/` at the repository root, among the
         tracked and non-ignored untracked files -- and prints one line
         per defect of its `license` key against the third-party files
         held directly in the card folder (`.pdf`, `.ps.gz`, `.html.gz`,
@@ -678,7 +679,7 @@ def install_hooks(app: typer.Typer) -> typer.Typer:
         """Install the repo-local git hooks (the pre-push backstop).
 
         Writes `.git/hooks/pre-push` to reject pushed tips containing
-        runtime records: `.worktrees/`, `tmp/`, and `collatz/tmp/`
+        runtime records: `.worktrees/`, `tmp/`, and `math/tmp/`
         whole, and under `.fractal/` the names Fractal's exclude
         template hides plus every estate path outside its commit
         pipeline's record allowlist, so tracked node seeds publish

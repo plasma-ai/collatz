@@ -9,6 +9,7 @@ from typing import Optional
 
 import pytest
 
+from tools.constants import MATH_DIR
 from tools.core.audits import audit_lead_pages, audit_library_licenses
 
 from .._helpers import run_git, write_page
@@ -36,10 +37,10 @@ __all__ = [
 ]
 
 #: the lead page the tests write, repository-relative
-_PAGE = 'collatz/research/leads/first/_index.md'
+_PAGE = 'math/research/leads/first/_index.md'
 
 #: the card the tests write, repository-relative, and the files it holds
-_CARD = 'collatz/library/first/_index.md'
+_CARD = 'library/first/_index.md'
 _PDF = 'first.pdf'
 _TARBALL = 'first.tar.gz'
 _TWO = (_PDF, _TARBALL)
@@ -89,7 +90,7 @@ def repository(tmp_path: pathlib.Path) -> pathlib.Path:
     """Build a committed checkout with a mathematics root and an ignored lead."""
     root = tmp_path / 'repo'
     write_page(root / '.gitignore', 'tmp/', '**/leads/ignored/', '**/library/ignored/')
-    write_page(root / 'collatz' / '_index.md', '# collatz')
+    write_page(root / 'math' / '_index.md', f'# {MATH_DIR}')
     run_git(root, 'init', '-q', '-b', 'main')
     run_git(root, 'add', '-A')
     run_git(root, 'commit', '-qm', 'seed')
@@ -281,11 +282,11 @@ def test_only_direct_lead_indexes_under_the_math_root_are_audited(
     repository: pathlib.Path,
 ) -> None:
     """Test which indexes are lead pages: direct children of a leads folder only."""
-    leads = repository / 'collatz' / 'research' / 'leads'
+    leads = repository / 'math' / 'research' / 'leads'
     # the lead pages: direct children of any leads/ under the mathematics root
     _lead(repository, 'first', *_VALID)
     write_page(
-        repository / 'collatz' / 'theory' / 'area' / 'leads' / 'other' / '_index.md',
+        repository / 'math' / 'theory' / 'area' / 'leads' / 'other' / '_index.md',
         '---',
         *_VALID,
         '---',
@@ -295,7 +296,7 @@ def test_only_direct_lead_indexes_under_the_math_root_are_audited(
     write_page(leads / 'first' / 'deeper' / '_index.md', '# deeper')
     write_page(leads / 'first' / 'evidence' / '_index.md', '# evidence')
     write_page(leads / 'second' / 'notes.md', '# not an index')
-    write_page(repository / 'collatz' / '.hidden' / 'leads' / 'x' / '_index.md', '# x')
+    write_page(repository / 'math' / '.hidden' / 'leads' / 'x' / '_index.md', '# x')
     # a leads folder outside the mathematics root, and an ignored lead
     write_page(repository / 'wiki' / 'leads' / 'x' / '_index.md', '# x')
     write_page(leads / 'ignored' / '_index.md', '# ignored')
@@ -513,7 +514,7 @@ def test_card_frontmatter_defects_end_the_card_checks(
     message: str,
 ) -> None:
     """Test that unreadable frontmatter is one finding and the license is not then checked."""
-    folder = repository / 'collatz' / 'library' / 'first'
+    folder = repository / 'library' / 'first'
     folder.mkdir(parents=True)
     (folder / _PDF).write_bytes(b'')
     write_page(folder / '_index.md', *lines, '', '***')
@@ -642,7 +643,7 @@ def test_arxiv_checks_cover_only_held_pdfs_with_vocabulary_terms(
     repository: pathlib.Path,
 ) -> None:
     """Test which records are checked, and that an unmapped record URL is a finding."""
-    library = repository / 'collatz' / 'library'
+    library = repository / 'library'
     # a term outside the vocabulary is not cross-checked
     _record(
         repository,
@@ -676,9 +677,9 @@ def test_arxiv_checks_cover_only_held_pdfs_with_vocabulary_terms(
     assert audit_library_licenses(repository) == (
         [
             f"{_CARD}: license term 'cc-by-4.0' is not {_TERMS}",
-            'collatz/library/second/_index.md: license keys must name the held files'
+            'library/second/_index.md: license keys must name the held files'
             ' (missing second.pdf)',
-            'collatz/library/third/_index.md: arXiv record for third.pdf names an'
+            'library/third/_index.md: arXiv record for third.pdf names an'
             " unmapped license URL 'http://example.org/terms'",
         ],
         ['license-audit: 3 cards, 4 held files, 3 findings, 0 notes'],
@@ -690,7 +691,7 @@ def test_arxiv_checks_cover_only_held_pdfs_with_vocabulary_terms(
 
 def test_unclassified_files_are_notes(repository: pathlib.Path) -> None:
     """Test that a file directly in the card folder of no known kind is a note, in byte order."""
-    folder = repository / 'collatz' / 'library' / 'first'
+    folder = repository / 'library' / 'first'
     _card(repository, 'first', 'license: MIT', files=(_PDF, 'notes.txt', 'figure.png'))
     # pages, records and the files inside dot-folders carry no term and no note
     write_page(folder / 'theorem_1.md', '# theorem 1')
@@ -710,7 +711,7 @@ def test_unclassified_files_are_notes(repository: pathlib.Path) -> None:
 
 def test_card_depth_selects_the_cards(repository: pathlib.Path) -> None:
     """Test that the card depth picks the indexes audited and the files they hold."""
-    library = repository / 'collatz' / 'library'
+    library = repository / 'library'
     # a card at depth 1 holding a file, with an index at depth 2 holding none
     _card(repository, 'first', 'license: MIT', files=(_PDF,))
     _card(repository, 'first/evidence')
@@ -738,7 +739,7 @@ def test_missing_library_is_a_note(repository: pathlib.Path) -> None:
     assert audit_library_licenses(repository) == (
         [],
         [
-            'collatz/library/: no such folder, nothing to audit',
+            'library/: no such folder, nothing to audit',
             'license-audit: 0 cards, 0 held files, 0 findings, 1 notes',
         ],
     )
@@ -756,9 +757,9 @@ def test_audit_requires_a_math_root_inside_a_checkout(
     """Test that a missing root, mathematics root or checkout is an error, not a quiet pass."""
     with pytest.raises(NotADirectoryError, match='No repository at'):
         audit(tmp_path / 'missing')
-    with pytest.raises(FileNotFoundError, match='No collatz/ root'):
+    with pytest.raises(FileNotFoundError, match='No math/ root'):
         audit(tmp_path)
-    (tmp_path / 'collatz').mkdir()
+    (tmp_path / 'math').mkdir()
     with pytest.raises(RuntimeError, match='not a git repository'):
         audit(tmp_path)
 
@@ -769,7 +770,7 @@ def test_audit_requires_a_math_root_inside_a_checkout(
 def _lead(root: pathlib.Path, name: str, *lines: str) -> pathlib.Path:
     """Write a lead page under the research leads folder from its frontmatter lines."""
     return write_page(
-        root / 'collatz' / 'research' / 'leads' / name / '_index.md',
+        root / 'math' / 'research' / 'leads' / name / '_index.md',
         '---',
         *lines,
         '---',
@@ -789,7 +790,7 @@ def _card(
     The card is named as the wiki names it, so its frontmatter is a mapping
     even when ``lines`` is empty.
     """
-    home = root / 'collatz' / 'library' / folder
+    home = root / 'library' / folder
     home.mkdir(parents=True, exist_ok=True)
     for name in files:
         (home / name).write_bytes(b'')
@@ -810,6 +811,6 @@ def _record(
     if url is not None:
         record['license'] = url
     return write_page(
-        root / 'collatz' / 'library' / folder / '.arxiv' / f'{stem}.json',
+        root / 'library' / folder / '.arxiv' / f'{stem}.json',
         json.dumps(record),
     )

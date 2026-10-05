@@ -17,9 +17,9 @@ qualifications intact. Repeat WORK's affected checks and any invalidated
 production before claiming the resulting scope complete.
 
 Reconcile affected authored maps within the commission's write scope:
-`collatz/research/frontiers.md`,
-`collatz/research/verification_obligations.md`, and
-`collatz/library/reading_routes.md`. Refer out-of-scope changes to the named
+`math/research/frontiers.md`,
+`math/research/verification_obligations.md`, and
+`library/reading_routes.md`. Refer out-of-scope changes to the named
 parent/operator. Regenerate affected views (the ledger before the mathematics
 wiki after claim changes) and run relevant claim evidence on the final
 candidate; the repository gate does not replace the particular computation

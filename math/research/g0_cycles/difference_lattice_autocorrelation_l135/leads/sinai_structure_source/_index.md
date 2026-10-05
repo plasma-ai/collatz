@@ -1,0 +1,100 @@
+---
+name: research/g0_cycles/difference_lattice_autocorrelation_l135/leads/sinai_structure_source
+desc: |-
+  Open lead: a printed source for L135's Part B run-start separation
+  exists in the ergodic line -- Sinai's Structure Theorem realizes
+  each Syracuse valuation word by a SINGLE arithmetic progression,
+  printed as Theorems 5.1(iii) and 5.2 of the held
+  Kontorovich-Lagarias restatement. Run-start separation is the
+  all-ones specialization; identifying the class as -1 mod 2^k is a
+  one-line computation. Verified at source grade, Part B demotes to
+  a citation without content change.
+tags: []
+sources: []
+research_state: ready
+review_status: unreviewed
+created: 2026-07-28T09:00:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/g0_cycles/difference_lattice_autocorrelation_l135/leads/sinai_structure_source
+
+[[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/_index|..]]
+
+***
+
+**Status: open.**
+
+**Where it points.**
+[[theory/g0_cycles/L135_difference_lattice_autocorrelation/_index|L135]]'s
+Part B provenance rider -- the run-start separation (starts of runs
+of length >= k share the single class -1 mod 2^k) has no located
+printed source in the Simons--de Weger or Hercher line; if one is
+found, Part B demotes to a citation without content change -- is
+dischargeable from the ergodic line. Sinai's Structure Theorem
+proves that the set of x in Pi^(eps) realizing a given Syracuse
+valuation word (k_1, ..., k_m) is a SINGLE arithmetic progression
+{6(2^(k_1+...+k_m) p + q_m) + eps_m}, with image
+{6(3^m p + r_m) + delta_m} at the same p. Kontorovich--Lagarias
+restate it, crediting Sinai and Kontorovich--Sinai: their Theorem
+5.1, part (iii), prints the single-AP realizer form
+Sigma^(eps)(o_1, ..., o_k) = {6 * 2^s * m + n_0}, and their Theorem
+5.2 (Iterated Structure Theorem) prints the image AP
+U^(k)(6 * 2^s * m + n_0) = 6(3^k * m + r_k) + delta_k at the same
+m. Run-start separation is the all-drops-equal-1 specialization:
+the single-class realizer per word is the whole content, and
+identifying that class as -1 mod 2^k is a one-line computation.
+
+**What it rests on.** The full citations, tier-0 context: Ya. G.
+Sinai, "Statistical (3x+1) problem", Comm. Pure Appl. Math. 56
+(2003), no. 7, 1016-1028 (the Structure Theorem, secs. 1-2;
+arXiv:math/0201102); A. V. Kontorovich and J. C. Lagarias,
+"Stochastic models for the 3x+1 and 5x+1 problems",
+arXiv:0910.1944, Theorems 5.1-5.2; A. Kontorovich and Ya. G. Sinai,
+"Structure theorem for (d,g,h)-maps", Bull. Braz. Math. Soc. (N.S.)
+33 (2002), no. 2, 213-224. The library holds the restatement:
+[[../library/kontorovich_lagarias_2009_stochastic_models/kontorovich_lagarias_2009_stochastic_models.pdf|the
+held Kontorovich-Lagarias scan prints both theorems in sec. 5.1
+(pp. 28-29), attributing them to Sinai and Kontorovich-Sinai]], on
+[[../library/collatz_stochastic_models|the stochastic-models
+shelf]]; the Sinai and Kontorovich--Sinai primary texts are not
+held. On the corpus side the realizer content is carried at
+warranted grade in Syr convention:
+[[theory/spine_potential/L93_entry_sequence_realizer/_index|L93's Lemma V
+clause (V1) proves every finite valuation word is exactly one
+nonempty odd residue class mod 2^(e(u)+1)]] -- the structure
+theorem's clause (iii) with modulus 2^(e+1) on all odds in place of
+6 * 2^s on Pi split by eps. The lead lands the card's own hunt
+line: [[theory/wall/adelic/L219_halo_law/_index|L219's
+Bernstein--Lagarias attribution points the printed-source hunt at
+the ergodic/conjugacy line rather than the cycle-bound
+literature]], and it is the ergodic-line counterpart of
+[[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|the
+terras_run_start_source sibling, which hunts the same rider through
+the Terras 1976 primary text]] -- either closing closes the rider.
+Convention caution: Sinai and Kontorovich--Lagarias work with the
+accelerated map U (corpus Syr) on Pi = {n : gcd(n, 6) = 1}, while
+Part B is stated for T; a T-run of length >= k is the all-ones
+Syracuse word of length k - 1, so the specialization crosses the
+T <-> Syr dictionary that L135's halo-law provenance paragraph
+already carries.
+
+**What it buys toward G0.** Settling the rider demotes Part B to a
+citation without content change, per the rider's own discharge
+condition -- closing the open Part B roadmap obligation on the
+separation card and hardening the separation-route (spread A)
+derivation of the m-log window ceiling, Part C, behind the ceiling
+triangulation the ascent-control door prices. It also records that
+Part B's separation and L93's realizer clause are two corpus
+instances of one printed theorem in the ergodic line.
+
+**Upgrade condition.** Verify at source grade that the realizer
+class at the all-ones word is -1 mod 2^k: the one-line 2-adic
+computation against the printed n_0 / q_m data, plus the Pi-domain
+reconciliation (at the word (1)^(k-1) the theorem's modulus is
+6 * 2^(k-1) per eps, and the two eps-classes glue by CRT to exactly
+{z == -1 mod 2^k} on Pi). The held Kontorovich--Lagarias scan
+suffices for the printed statement; on success, file the citation
+on L135 and demote Part B. The Sinai primary text is absent from
+library and wants an acquisition row on the stochastic-models
+shelf if the 2003 paper is to be the cited source.

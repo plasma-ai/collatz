@@ -247,7 +247,7 @@ Affine comparisons help locate information a proposed argument discards:
   window is a useful clue, not a proof of transport at every scale.
 
 The
-[recorded corner fixtures](../collatz/research/spine_potential/no_nontrivial_t_cycles_l526/doors/recorded_ideation_kills_corner/_index.md)
+[recorded corner fixtures](../math/research/spine_potential/no_nontrivial_t_cycles_l526/doors/recorded_ideation_kills_corner/_index.md)
 retain those proposals, their arguments, and their stated standing. The
 homogeneous c = 0 family can also diagnose an observable that discards carry
 replenishment. Likewise, an O(1) additive term in a growing orbit may disappear
@@ -276,7 +276,7 @@ exclude the ghost, and applicability must be checked against the actual inputs.
 The bounded-storage coasting witness has density 17/27, runs at most 2, and
 rational center 2,273,747,284/5,077,565. Scaling by the denominator realizes the
 recorded affine 27-cycle of 3n + 5,077,565; see the
-[denominator-fibration discussion](../collatz/research/spine_potential/no_divergent_orbit_l529/leads/denominator_fibration/_index.md)
+[denominator-fibration discussion](../math/research/spine_potential/no_divergent_orbit_l529/leads/denominator_fibration/_index.md)
 and L307's floor-cell calculation. It tests claims that the corresponding word
 or storage constraints alone exclude that schedule. A periodic affine witness is
 not a divergent integer orbit of 3n + 1. To use it against a proposed divergence
@@ -289,7 +289,7 @@ For an interval-cover certificate excluding a lattice of spacing g, if each leaf
 meets at most two g-cells then at least N_occ/2 leaves are needed, where N_occ
 counts occupied cells. This is useful before a costly construction when the
 occupancy and leaf assumptions can actually be established. The
-[corner block-compression record](../collatz/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/block_compression.md)
+[corner block-compression record](../math/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/block_compression.md)
 keeps the important limitation: its >= 2^67.09 interval figure against the
 2^64.44 census ceiling is conditional on an open finite-net transfer. The
 infinite IFS attractor does not by itself supply finite occupancy. Its
@@ -299,7 +299,7 @@ These records do not rule out every cover method or a different compression.
 For a realized contiguous factor V with endpoints y, z, the carry identity is
 S(V) = 2^{A(V)}z - 3^{K(V)}y. A Z-linear combination of such carries reduces to
 endpoint expressions. The
-[carry-collapse record](../collatz/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/carry_collapse.md)
+[carry-collapse record](../math/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/carry_collapse.md)
 uses this to test the stated class of corner instruments claiming new defect
 information from carry bookkeeping alone. Perform the substitution and identify
 what remains: a bound on endpoints may be useful, but the identity alone has not
