@@ -13,13 +13,14 @@
 # start marker; `first block` when there is none since the marker, so a
 # continuation or a new wave starts a new baseline), the process count, the
 # node memory (one footprint line per node under the root's worktree prefix,
-# each process attributed to the node whose `.worktrees/<node>` its arguments
-# or working directory name, through footprints.sh --worktrees, and the tree
-# total over the prefix: the per-node line is the figure the brake's KILL
-# rule compares across nodes, the tree total the figure the share is read
-# against; a resident-set sum would miss memory in the compressor and in
-# swap) and the last five lines of the node's headless.log. Nothing here
-# attaches to the node or answers it.
+# the largest footprint first, each process attributed to the node whose
+# `.worktrees/<node>` its arguments or working directory name, through
+# footprints.sh --worktrees, and the tree total over the prefix: the
+# per-node line is the figure the brake's KILL rule compares across nodes,
+# the tree total the figure the share is read against; a resident-set sum
+# would miss memory in the compressor and in swap) and the last five lines
+# of the node's headless.log. Nothing here attaches to the node or answers
+# it.
 #
 # Usage: liveness.sh <node name> <clone path> <log path>
 NODE=${1:?node name, for example main.top_admiral}
@@ -85,9 +86,11 @@ cd "$CLONE" || exit 2
     WT="$CLONE/.worktrees/$NODE"
     echo "\$ node memory: footprint (top's MEM column, footprints.sh --worktrees) per node under $WT, each process by the worktree in its arguments or its working directory (children's worktrees share the prefix)"
     # One footprint reading with its worktree field: a line per node found
-    # under the prefix, sorted, then the tree total over the prefix.
+    # under the prefix, the largest footprint first (the KILL rule's ranking;
+    # LC_ALL=C keeps the order the same in every locale), then the tree total
+    # over the prefix.
     if bash "$OPS/footprints.sh" --worktrees >"$FOOTPRINTS"; then
-        awk -v wt="$WT" 'index($4, wt) == 1 {node = $4; sub(/.*\/\.worktrees\//, "", node); s[node] += $2; n[node]++} END {for (node in s) printf "node %s: %.2f GiB footprint over %d rows\n", node, s[node] / 1073741824, n[node]}' "$FOOTPRINTS" | sort
+        awk -v wt="$WT" 'index($4, wt) == 1 {node = $4; sub(/.*\/\.worktrees\//, "", node); s[node] += $2; n[node]++} END {for (node in s) printf "node %s: %.2f GiB footprint over %d rows\n", node, s[node] / 1073741824, n[node]}' "$FOOTPRINTS" | LC_ALL=C sort -k3,3gr -k2,2
         awk -v wt="$WT" 'index($4, wt) == 1 {s += $2; n++} END {printf "tree total under the worktree prefix: %.2f GiB footprint over %d rows\n", s / 1073741824, n}' "$FOOTPRINTS"
     else
         echo "node memory: no reading (footprints.sh failed)"

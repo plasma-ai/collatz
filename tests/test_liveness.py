@@ -48,11 +48,12 @@ _SWAP_LINE = (
 )
 _PROCESSES_LINE = 'processes (ps -e | wc -l): 4'
 
-#: the node memory lines: one per node, the root's loop named its worktree in its
-#: arguments and the child's process ran in its worktree, then the tree total
+#: the node memory lines: one per node, the largest footprint first (the child's
+#: process ran in its worktree; the root's loop named its worktree in its
+#: arguments), then the tree total
 _NODE_LINES = [
-    'node main.top_admiral: 2.00 GiB footprint over 1 rows',
     'node main.top_admiral.child: 3.00 GiB footprint over 1 rows',
+    'node main.top_admiral: 2.00 GiB footprint over 1 rows',
     'tree total under the worktree prefix: 5.00 GiB footprint over 2 rows',
 ]
 
@@ -80,12 +81,15 @@ def test_blocks_carry_the_memory_lines_the_swapouts_rise_and_the_node_footprints
         start_new_session=True,
     )
     child = subprocess.Popen(['sleep', '300'], cwd=worktrees / 'main.top_admiral.child')
+    # a process outside every worktree; the test runner itself is not that process,
+    # since it may run inside a node worktree
+    outside = subprocess.Popen(['sleep', '300'], cwd=tmp_path)
     try:
         write_page(
             tmp_path / 'control' / 'top_rows',
             f'{loop.pid} 2048M {user}',
             f'{child.pid} 3G {user}',
-            f'{os.getpid()} 1G {user}',
+            f'{outside.pid} 1G {user}',
         )
         # two loop runs of one block each (the root has ended), then a block by hand
         # inside the second run: 0 then 4,148 then 5,000 pages swapped out
@@ -102,6 +106,8 @@ def test_blocks_carry_the_memory_lines_the_swapouts_rise_and_the_node_footprints
         loop.wait()
         child.kill()
         child.wait()
+        outside.kill()
+        outside.wait()
     text = log.read_text()
     lines = text.splitlines()
     markers = [line for line in lines if line.startswith('==== liveness loop start ')]

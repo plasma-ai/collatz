@@ -624,15 +624,15 @@ to the clone's `main`, and reports each result in the checkpoint report; the
 cards' dated check sentences are refreshed at closeout, not at every landing.
 
 **The memory reading.** A running node's memory is read at every liveness block:
-`liveness.sh` prints each node's footprint (`top`'s MEM column through
-`footprints.sh`, each process attributed to the node whose worktree its
-arguments or working directory name; a resident-set sum would miss memory in the
-compressor and in swap) and the tree total under the root's worktree prefix,
-which the children's worktrees share, and the node's receipt states the peak
-over its blocks as a sampled upper bound, read against the share of the
-machine's memory the maintainer sets aside for the tree at launch. A child
-launch keeps the tree inside that share: the tree's current footprint (the tree
-total the liveness block prints, which `share_check.sh` recomputes for the
+`liveness.sh` prints each node's footprint, the largest first (`top`'s MEM
+column through `footprints.sh`, each process attributed to the node whose
+worktree its arguments or working directory name; a resident-set sum would miss
+memory in the compressor and in swap) and the tree total under the root's
+worktree prefix, which the children's worktrees share, and the node's receipt
+states the peak over its blocks as a sampled upper bound, read against the share
+of the machine's memory the maintainer sets aside for the tree at launch. A
+child launch keeps the tree inside that share: the tree's current footprint (the
+tree total the liveness block prints, which `share_check.sh` recomputes for the
 launching node) plus 4 GiB stays within the share minus 16 GiB, keeping one Lean
 turn free, so a full tree never trips the stop below when a build starts; the
 launching node runs `share_check.sh <share GiB>` from its worktree, with the

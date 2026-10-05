@@ -96,12 +96,15 @@ def test_worktrees_form_names_each_process_worktree(tmp_path: pathlib.Path) -> N
         start_new_session=True,
     )
     by_cwd = subprocess.Popen(['sleep', '300'], cwd=clone / '.worktrees' / 'beta')
+    # a process naming no worktree in its arguments or its working directory; the
+    # test runner itself is not that process, since it may run inside a node worktree
+    by_neither = subprocess.Popen(['sleep', '300'], cwd=tmp_path)
     try:
         write_page(
             tmp_path / 'control' / 'top_rows',
             f'{by_arguments.pid} 1G {user}',
             f'{by_cwd.pid} 2G {user}',
-            f'{os.getpid()} 3G {user}',
+            f'{by_neither.pid} 3G {user}',
         )
         result = run_ops(_FOOTPRINTS, env, '--worktrees')
     finally:
@@ -109,9 +112,11 @@ def test_worktrees_form_names_each_process_worktree(tmp_path: pathlib.Path) -> N
         by_arguments.wait()
         by_cwd.kill()
         by_cwd.wait()
+        by_neither.kill()
+        by_neither.wait()
     assert result.returncode == 0, result.stdout + result.stderr
     assert result.stdout.splitlines() == [
         f'{by_arguments.pid} 1073741824 {user} {clone}/{_WORKTREES}/alpha',
         f'{by_cwd.pid} 2147483648 {user} {clone}/{_WORKTREES}/beta',
-        f'{os.getpid()} 3221225472 {user} -',
+        f'{by_neither.pid} 3221225472 {user} -',
     ]
