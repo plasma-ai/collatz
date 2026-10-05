@@ -45,12 +45,12 @@ arXiv:1712.02307v1 (2017; published Ergodic Theory Dynam. Systems 39 (2019)
 invariant measures, maximum ergodic averages, subactions and the
 Mane-Conze-Guivarc'h lemma, typical periodic optimization. Pays three spine
 fronts at once, all prospective -- named tooling, consumed nowhere yet: the LP
-hook composing [[../math/theory/spine_potential/L142_syracuse_wedge_price/_index|L142's wedge
-price]] with [[../math/theory/spine_potential/L112_germ_channel_lockin/_index|L112's episode
+hook composing [[../wiki/theory/spine_potential/L142_syracuse_wedge_price/_index|L142's wedge
+price]] with [[../wiki/theory/spine_potential/L112_germ_channel_lockin/_index|L112's episode
 budget]], the LP kill probe over Markov measures with drift >= 0 carried by
-[[../math/research/spine_potential/no_divergent_orbit_l529/doors/derandomization_transfer/_index|L529's
+[[../wiki/research/spine_potential/no_divergent_orbit_l529/doors/derandomization_transfer/_index|L529's
 derandomization-transfer door]], and
-[[../math/research/spine_potential/negation_mirror_transfer_l143/doors/component_level_blindness/_index|L143's
+[[../wiki/research/spine_potential/negation_mirror_transfer_l143/doors/component_level_blindness/_index|L143's
 component-level-blindness door, which names a coboundary-style annihilation
 argument as the machinery its component calculus needs -- the
 subaction / Mane-Conze-Guivarc'h toolkit this survey carries]].

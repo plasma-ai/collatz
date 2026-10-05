@@ -69,11 +69,11 @@ neither is verified here.
 Use. The theorem is what lets
 [[morse_hedlund_1940_sturmian_trajectories/theorem_10_1|Theorem 10.1]]'s
 window be quoted for "every word with the same angle":
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma package]]
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma package]]
 and the intercept-absorbing step of
-[[../math/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
+[[../wiki/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
 and
-[[../math/theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]
+[[../wiki/theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]
 use exactly this independence of the intercept. Cautions: R(n) is
 defined on two-sided trajectories, and the corpus's one-sided mechanical
 words are rays of the trajectories T(c, α) (Theorem 6.2, page 20); the

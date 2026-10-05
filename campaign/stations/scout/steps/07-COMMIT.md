@@ -15,8 +15,8 @@ authorized next owner, including the parent/operator for returns after the
 final seat; delivery is not a new research project.
 
 Reconcile affected authored maps within the commission's write scope:
-`math/research/frontiers.md`,
-`math/research/verification_obligations.md`, and
+`wiki/research/frontiers.md`,
+`wiki/research/verification_obligations.md`, and
 `library/reading_routes.md`. Refer out-of-scope changes to the named
 parent/operator. Regenerate affected views, the ledger before the mathematics
 wiki after claim changes, and run the evidence the changes touch on the final

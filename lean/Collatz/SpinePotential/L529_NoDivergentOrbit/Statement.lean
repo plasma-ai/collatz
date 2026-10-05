@@ -3,7 +3,7 @@ Collatz/SpinePotential/L529_NoDivergentOrbit/Statement.lean -- the
 statement of claim L529 (no divergent orbit; the G-div shell). OPEN:
 statement only, no claim.
 
-Wiki claim: math/theory/spine_potential/L529_no_divergent_orbit.
+Wiki claim: wiki/theory/spine_potential/L529_no_divergent_orbit.
 Statement field: no positive T-orbit diverges -- there is no n >= 1
 with T^k(n) -> infinity. [map: T]
 

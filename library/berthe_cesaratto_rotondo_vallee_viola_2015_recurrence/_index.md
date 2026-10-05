@@ -96,7 +96,7 @@ theorems were not read.
 The corpus consumes Proposition 2 in two retained verification records,
 both evidence pages rather than claim rows, and no claim cites the
 paper.
-[[../math/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|L583's
+[[../wiki/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|L583's
 retained verification report]] -- subject 2 of the four-claim batch
 report on the L584 card that L583 remints -- states that "the external
 recurrence formula was checked against" this paper's Proposition 2,
@@ -111,10 +111,10 @@ R_beta(N) = N − 1 + h'' + h' = Lambda exactly on the report's range
 h' <= N <= h'' − 1, and its table entry N = 82, Lambda = 230 at the rung
 (19, 12) is the instance h' = 65, h'' = 84. The whole four-claim batch
 original is preserved, with the same sentence, among the assets of
-[[../math/theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
+[[../wiki/theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
 verification home]]. The L583 card itself imports the recurrence formula
 from
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346's lemma
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346's lemma
 package]] as the Morse–Hedlund recurrence function and does not cite
 this paper, which the reports used as an independent restatement of the
 1940 theorem; the corpus holds no Morse–Hedlund card.

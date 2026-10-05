@@ -56,16 +56,16 @@ not read. The implied constants in the two O-terms depend on the fixed ε and ar
 not made explicit, and the "large prime" threshold is unspecified; the English
 translation's wording was not inspected.
 
-[[../math/research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/_index|L419's
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/_index|L419's
 dlog_avoidance_count lead]] transcribes the abstract's form as the
 "directly consumable count" for coset elements in an interval, records
 that the o(1), p^{o(1)} and large-p threshold are not explicit, and
 fences the statement to prime moduli; its
-[[../math/research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/evidence/_index|evidence]]
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/evidence/_index|evidence]]
 script evaluates the displayed core at prime conductors as a shape, never
 a certified bound. The coset x_0 G and the interval I are the printed
 hypotheses, so the lead's remark that multiplying by g^{-1} turns an
 interval into a progression is not needed to reach the theorem. The
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|L568
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|L568
 copy]] cites the estimate with its exponents "to be recomputed before
 leaning". No claim consumes it.

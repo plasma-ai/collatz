@@ -51,7 +51,7 @@ Schmidt subspace theorem as the tool, and the statement carries no count and
 no bound on q or H(u).
 
 In the corpus
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|the
 band_return_seed_floors route]] lists the theorem as a source and reads each
 block of a realizer on its lingering face as a data point with q = M_i ∈ Z,
 u = 3^{b_i} 2^{−a_i} ∈ Γ = ⟨2, 3⟩ and 0 < ‖qu‖ = C_i/2^{a_i} bounded by the

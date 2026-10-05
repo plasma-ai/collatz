@@ -59,9 +59,9 @@ read there clause by clause on the page image (translated):
 
 A Bemerkung on page 201 notes that (2) gives |q|_p > 1, so f (display
 (1)) converges in Q_p. The consumers' record
-([[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the
+([[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the
 ramp lead]], page-image check at σ = 0;
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]])
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]])
 — δ(p) = 1 for p prime, the measure |L|_p > Λ · H^{−δ(p) − θ − ε} at
 σ = 0 for f(0) = 1 and the f(α_i), and the exponent θ(l, σ, γ) as
 displayed — agrees with the print clause by clause. That the values at
@@ -73,7 +73,7 @@ Values of the window evaluated from (2): Γ(1, 0) = (3 − √5)/2 and
 for Γ(l, 0) is the reciprocal of Rochev's M = l + 1/2 + √(l² + 1/4)
 ([[rochev_2010_q_hypergeometric_measures/theorem_1|the 2010
 arXiv note's Theorem 1]] at d = 1), the identity
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
 uses.
 
 ## Proof and use
@@ -90,9 +90,9 @@ q = 3^c/2^{c+h} on the divergence corridor 3^c > 2^{c+h}, so h(q) = 3^c,
 γ = 1 − (c + h) log 2 / (c log 3): the constant-gap family at l = 1
 (γ = 1 − log 2/log 3 < Γ(1, 0)) and THEOREM R1(b) at l = 2
 (γ < Γ(2, 0) iff h/c > θ*) on
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the
 ramp lead]]; the ℓ = 3 and ℓ = 4 quasi-affine families of
-[[../math/theory/g1_tower/L602_quasi_affine_reach_package/derivation/_index|L602's derivation package]]
+[[../wiki/theory/g1_tower/L602_quasi_affine_reach_package/derivation/_index|L602's derivation package]]
 with the same γ read as a divergence-rate ceiling. Cautions for
 consumers: the hypothesis on the points forbids α_i/α_j ∈ q^Z for
 every integer exponent, zero included, so the points must be distinct;

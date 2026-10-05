@@ -68,11 +68,11 @@ constants c_i are declared effectively or explicitly computable in d and
 the pages read.
 
 In the corpus the
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check
 lead]] records Theorems 2 and 3 as the printed effective complement at n = 2
 to the ineffective Evertse finiteness (at most s + 1 solutions outside
 explicitly height-bounded triples), and
-[[../math/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
+[[../wiki/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
 bounded-type hop-ceiling route]] uses the pair with Theorem 3 for its
 effective slice dichotomy at S = {∞, 2, 3}, where s = 3, d = 1, |D_K| = 1
 and P = 3, so the count is s + 1 = 4 and the constants are absolute.

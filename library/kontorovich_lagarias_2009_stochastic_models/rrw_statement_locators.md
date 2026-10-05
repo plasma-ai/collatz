@@ -255,7 +255,7 @@ independent source fidelity, mathematical proof, or acceptance of an
 application.
 
 This account's intended consumer context is the
-[[../math/research/g2_divergence/b1/bs4_excursion_profile_l192/leads/rrw_extremal_shapes/_index|RRW
+[[../wiki/research/g2_divergence/b1/bs4_excursion_profile_l192/leads/rrw_extremal_shapes/_index|RRW
 extremal-shapes lead's citation paragraph, which records a necessary-only model
 limitation]]. The inspected citation excerpt does not validate the lead, supply
 a deterministic bridge, or establish its mathematical use of these theorems.

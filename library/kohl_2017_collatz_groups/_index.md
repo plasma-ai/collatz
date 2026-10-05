@@ -129,9 +129,9 @@ A, B, C, π_0 and Figure 1.
 
 The corpus consumes the paper on the leads of the L526 cycle front, at
 research standing; no theory claim cites it.
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/_index|L526's signed_schreier_geometry lead]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/_index|L526's signed_schreier_geometry lead]]
 and its
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/orbit_component_theorem|orbit_component_theorem page]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/orbit_component_theorem|orbit_component_theorem page]]
 take the generators a, b, c of G_T, the transitivity equivalence (the
 lead's page calls it Kohl's theorem where the print labels it
 Proposition 1.2 b and Proposition 2.2; the orbit_component_theorem page
@@ -141,22 +141,22 @@ s(n) = ⌊n/2⌋ + 1 is the print's two-case s) and f with rf = Tr off
 correctly that the no-finite-descent assertion for G_T is stated without
 proof; their lift r(x)^{ba} = r(Tx) on 0 mod 6 and their Z-scope
 corollaries are their own.
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|The ambient_class_transposition_sandwich lead]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|The ambient_class_transposition_sandwich lead]]
 pins finite generation to Theorem 3.2 and the six generators to
 Proposition 3.3, CT_{{2}}(Z) = V to Remarks 1.4 and 3.4, the absence of a
 tree structure for two primes to Remark 1.4, and the simplicity of
 CT_{{2,3}}(Z) to Corollary 3.7 of [5] as cited on page 1; all match the
 print.
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/schreier_spectral_measure/_index|schreier_spectral_measure]],
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|gt_tarski_side]],
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|tight_groupoid_localization]],
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction/_index|one_object_reduction]],
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/odometer_full_group_boundary/_index|odometer_full_group_boundary]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/schreier_spectral_measure/_index|schreier_spectral_measure]],
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|gt_tarski_side]],
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|tight_groupoid_localization]],
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction/_index|one_object_reduction]],
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/odometer_full_group_boundary/_index|odometer_full_group_boundary]]
 and
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/germ_groupoid_isotropy/_index|germ_groupoid_isotropy]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/germ_groupoid_isotropy/_index|germ_groupoid_isotropy]]
 use the same three generators, their involution property and the
 negative cycle components through the sibling lead, and
-[[../math/research/wall/foundations/no_affine_linearization_l66/leads/sarithmetic_affine_home/_index|L66's sarithmetic_affine_home lead]]
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/sarithmetic_affine_home/_index|L66's sarithmetic_affine_home lead]]
 names CT_{{2,3}}(Z) as the paradoxical pole of its amenable/paradoxical
 placement. No page's mathematics uses G_C or Proposition 2.1; their only
 corpus use is the fidelity leg of the signed_schreier_geometry lead's

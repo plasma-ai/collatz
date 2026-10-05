@@ -37,10 +37,10 @@ equations. The corpus's teaching reference for the machinery behind
 cycle-length bounds -- held for orientation, consumed nowhere: the
 one consumed measure is Rhin's, with the Baker genre excluded by
 shape on
-[[../math/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 source ledger (two-log Baker-genre bounds are exp-quadratic in
 log B, not the polynomial shape the consumption needs)]], and
-[[../math/theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116's pricing anatomy
+[[../wiki/theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116's pricing anatomy
 proves a better Baker-grade constant cannot close the m-cycle
 window -- the log is structural]].
 

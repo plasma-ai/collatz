@@ -4,7 +4,7 @@ requires_approval: false
 
 ## Commit
 
-Check the delivered package at its paths against `wiki/verification.md` for the
+Check the delivered package at its paths against `docs/verification.md` for the
 commissioned product. Run relevant checks on the final report and keeper bytes,
 distinguishing mathematical findings from mechanical failures. Freeze the
 completed report, exact subject, and keeper evidence at the commissioned

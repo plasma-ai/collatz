@@ -146,7 +146,7 @@ Lagarias (1985 and the annotated bibliography), Levy, Venturini and
 Wirsching's 1996 Habilitationsschrift.
 
 **Hooks.**
-[[../math/research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy/_index|L141's
+[[../wiki/research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy/_index|L141's
 tame_wild_dichotomy lead]] and the shelf line on
 [[collatz_computation|the computation shelf]] are the paper's
 two consumers. The lead reads it as tier-0 context from outside the tree

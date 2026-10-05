@@ -91,7 +91,7 @@ proper-interval hypotheses.
 
 ## Interface to L346
 
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346's Proposition J7]]
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346's Proposition J7]]
 names two-boundary interval coding with \(c\notin\mathbb Z+\alpha\mathbb Z\)
 and cites Kesten's bounded-remainder characterization. The source digest
 records the proposed interval \([1-c,1)\). The following table distinguishes

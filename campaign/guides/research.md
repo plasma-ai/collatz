@@ -13,11 +13,11 @@ updated: 2026-09-05T00:00:00Z
 
 ***
 
-Read [research arguments](../../wiki/research.md) for proof sketches and
-provisional premises, [evidence](../../wiki/evidence.md) for the evidence
-contract, [verification](../../wiki/verification.md) for mathematical standing,
-[corpus anatomy](../../wiki/anatomy.md) for layout and status vocabulary, and
-[approach vetting](../../wiki/approach_vetting.md) for research method. Those
+Read [research arguments](../../docs/research.md) for proof sketches and
+provisional premises, [evidence](../../docs/evidence.md) for the evidence
+contract, [verification](../../docs/verification.md) for mathematical standing,
+[corpus anatomy](../../docs/anatomy.md) for layout and status vocabulary, and
+[approach vetting](../../docs/approach_vetting.md) for research method. Those
 rules apply with any harness. This guide explains their use in station work;
 [[principles]] explains the judgment behind that workflow.
 
@@ -148,7 +148,7 @@ and there is no standing quota of audits or independent cycles. A narrow
 decisive check may be more useful than a broad review.
 
 When an independent tier is sought, the whole
-[verification contract](../../wiki/verification.md) applies. [[verification]]
+[verification contract](../../docs/verification.md) applies. [[verification]]
 explains its Fractal execution. Continuing provisionally remains available when
 an audit is not worth commissioning; the standing must remain truthful.
 

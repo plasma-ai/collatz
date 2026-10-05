@@ -39,9 +39,9 @@ Hochman-Shmerkin-Breuillard-Varju entropy-growth and Fourier-decay methods that
 resolved absolute continuity outside small exceptional sets. Held because the
 Syracuse random variable is a 3-adic self-similar measure of exactly this shape:
 the entropy/Fourier toolkit is the field that solved it, prospectively feeding
-[[../math/research/g2_divergence/zeta/truncated_explicit_formula_l440/doors/middle_range_decay/_index|L440's
+[[../wiki/research/g2_divergence/zeta/truncated_explicit_formula_l440/doors/middle_range_decay/_index|L440's
 middle-range-decay door]] and the character-sum decay that
-[[../math/theory/g2_divergence/b2/L435_tao_axiom_compliance/_index|L435's inhomogeneous
+[[../wiki/theory/g2_divergence/b2/L435_tao_axiom_compliance/_index|L435's inhomogeneous
 offset-word functionals leave open]]. Consumed nowhere yet.
 
 Read status: unread — no theory claim or research note consumes a

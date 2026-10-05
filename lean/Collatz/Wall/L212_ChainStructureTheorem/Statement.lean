@@ -2,7 +2,7 @@
 Collatz/Wall/L212_ChainStructureTheorem/Statement.lean -- the
 statement of claim L212 (chain-structure theorem).
 
-Wiki claim: math/theory/wall/chains/L212_chain_structure_theorem.
+Wiki claim: wiki/theory/wall/chains/L212_chain_structure_theorem.
 Statement field: charter family at q = 3, sign c in {+1, -1}, INTO-1
 odd chains under full extraction, ORBIT words; margin identity
 2^E - 3^r v_0 = c rho. (D) DETERMINATION: for fixed c and r >= 1 the

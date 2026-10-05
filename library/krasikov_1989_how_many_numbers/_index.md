@@ -137,7 +137,7 @@ rule this paper implicitly used (its page 434), and names the page-796
 expectation Krasikov's conjecture; the 2003 paper restates the system as
 its Proposition 2.1, and its card records the x^0.84 bound. Only those
 descendants enter the proof chain, at
-[[../math/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83's asymptotic
+[[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83's asymptotic
 size floor]]; no claim card consumes this paper.
 
 **Hooks.**
@@ -149,7 +149,7 @@ that G(v) is a chain for v ≡ 0 (mod 3), the line before it identifies the
 chain as the doubling orbit, and both papers use the same shortcut map;
 the set form is Wirsching's rendering of a lemma stated about the graph.
 That card consumes no statement of this paper.
-[[../math/research/wall/wallk/mirror_calculus_package_l563/routes/published_rebase_imports/_index|L563's
+[[../wiki/research/wall/wallk/mirror_calculus_package_l563/routes/published_rebase_imports/_index|L563's
 published_rebase_imports route]] (tier-0 research) names "Krasikov's mod-9
 trichotomy" as the published home of its forced peel's letter-forcing law
 and cites display (2.1) of this paper, beside Wirsching's DCDS display

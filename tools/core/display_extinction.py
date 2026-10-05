@@ -81,11 +81,11 @@ _TRUNC_MARKER = re.compile(
 
 FIXTURE_VECTORS = {
     (
-        'math/theory/g2_divergence/b1/L148_kl_ladder_rung3/evidence/main.py',
+        'wiki/theory/g2_divergence/b1/L148_kl_ladder_rung3/evidence/main.py',
         '150/256 = 0.5859',
     ),
     (
-        'math/theory/g2_divergence/b1/L148_kl_ladder_rung3/evidence/main.py',
+        'wiki/theory/g2_divergence/b1/L148_kl_ladder_rung3/evidence/main.py',
         '933/1600 = 0.5831',
     ),
 }
@@ -205,7 +205,7 @@ class IrrationalCertificate:
 # Every rational repair-table site, plus the generated L343 ledger echo.
 REPAIRED_SITES = (
     SiteExpectation(
-        'math/theory/g1_tower/L379_break_rewrite_dissolved/break_ledger.md',
+        'wiki/theory/g1_tower/L379_break_rewrite_dissolved/break_ledger.md',
         '41/24 = 1.70833...',
         '41/24',
         '1.70833',
@@ -213,7 +213,7 @@ REPAIRED_SITES = (
         parsed_display='41/24 = 1.70833...',
     ),
     SiteExpectation(
-        'math/theory/g0_cycles/L232_corner_harmonic_mean_pin/_proof.md',
+        'wiki/theory/g0_cycles/L232_corner_harmonic_mean_pin/_proof.md',
         '7708366599/39367553225 =\n  0.195805...',
         '7708366599/39367553225',
         '0.195805',
@@ -221,21 +221,21 @@ REPAIRED_SITES = (
         parsed_display='7708366599/39367553225 = 0.195805...',
     ),
     SiteExpectation(
-        'math/theory/g0_cycles/L232_corner_harmonic_mean_pin/_proof.md',
+        'wiki/theory/g0_cycles/L232_corner_harmonic_mean_pin/_proof.md',
         '275572872575/7708366599 ≈ 35.75 (35.749839...)',
         '275572872575/7708366599',
         '35.75',
         'ROUND-UP',
     ),
     SiteExpectation(
-        'math/theory/g0_cycles/L232_corner_harmonic_mean_pin/_proof.md',
+        'wiki/theory/g0_cycles/L232_corner_harmonic_mean_pin/_proof.md',
         'Sum 1/x_i = 0.195805... <=',
         '7708366599/39367553225',
         '0.195805',
         'ROUND-DOWN',
     ),
     SiteExpectation(
-        'math/theory/g0_cycles/L232_corner_harmonic_mean_pin/evidence/main.py',
+        'wiki/theory/g0_cycles/L232_corner_harmonic_mean_pin/evidence/main.py',
         '7708366599/39367553225 = 0.195805...',
         '7708366599/39367553225',
         '0.195805',
@@ -243,14 +243,14 @@ REPAIRED_SITES = (
         parsed_display='7708366599/39367553225 = 0.195805...',
     ),
     SiteExpectation(
-        'math/theory/g0_cycles/L232_corner_harmonic_mean_pin/evidence/main.py',
+        'wiki/theory/g0_cycles/L232_corner_harmonic_mean_pin/evidence/main.py',
         '275572872575/7708366599 ≈ 35.75 (35.749839...)',
         '275572872575/7708366599',
         '35.75',
         'ROUND-UP',
     ),
     SiteExpectation(
-        'math/theory/g2_divergence/b1/L104_sharpened_power_floor/_index.md',
+        'wiki/theory/g2_divergence/b1/L104_sharpened_power_floor/_index.md',
         '55/128 = 0.4296875',
         '55/128',
         '0.4296875',
@@ -258,7 +258,7 @@ REPAIRED_SITES = (
         parsed_display='55/128 = 0.4296875',
     ),
     SiteExpectation(
-        'math/research/g2_divergence/b1/sharpened_power_floor_l104/doors/_index.md',
+        'wiki/research/g2_divergence/b1/sharpened_power_floor_l104/doors/_index.md',
         '55/128 = 0.4296875',
         '55/128',
         '0.4296875',
@@ -266,7 +266,7 @@ REPAIRED_SITES = (
         parsed_display='55/128 = 0.4296875',
     ),
     SiteExpectation(
-        'math/research/g2_divergence/b1/sharpened_power_floor_l104/doors/next_rung/_index.md',
+        'wiki/research/g2_divergence/b1/sharpened_power_floor_l104/doors/next_rung/_index.md',
         '55/128 = 0.4296875',
         '55/128',
         '0.4296875',
@@ -275,7 +275,7 @@ REPAIRED_SITES = (
         parsed_display='55/128 = 0.4296875',
     ),
     SiteExpectation(
-        'math/theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index.md',
+        'wiki/theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index.md',
         '273/640 = 0.4265625',
         '273/640',
         '0.4265625',
@@ -283,7 +283,7 @@ REPAIRED_SITES = (
         parsed_display='273/640 = 0.4265625',
     ),
     SiteExpectation(
-        'math/theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_proof.md',
+        'wiki/theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_proof.md',
         '273/640 = 0.4265625',
         '273/640',
         '0.4265625',
@@ -291,7 +291,7 @@ REPAIRED_SITES = (
         parsed_display='273/640 = 0.4265625',
     ),
     SiteExpectation(
-        'math/theory/g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/_index.md',
+        'wiki/theory/g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/_index.md',
         '273/640 = 0.4265625',
         '273/640',
         '0.4265625',
@@ -299,7 +299,7 @@ REPAIRED_SITES = (
         parsed_display='273/640 = 0.4265625',
     ),
     SiteExpectation(
-        'math/research/g2_divergence/b1/predecessor_floor_sharpened_l52/doors/constant_polish/_index.md',
+        'wiki/research/g2_divergence/b1/predecessor_floor_sharpened_l52/doors/constant_polish/_index.md',
         '273/640 = 0.4265625',
         '273/640',
         '0.4265625',
@@ -307,7 +307,7 @@ REPAIRED_SITES = (
         parsed_display='273/640 = 0.4265625',
     ),
     SiteExpectation(
-        'math/theory/g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/main.py',
+        'wiki/theory/g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/main.py',
         '273/640 = 0.4265625',
         '273/640',
         '0.4265625',
@@ -316,7 +316,7 @@ REPAIRED_SITES = (
         parsed_display='273/640 = 0.4265625',
     ),
     SiteExpectation(
-        'math/research/g2_divergence/b1/predecessor_floor_sharpened_l52/doors/finer_class_systems/_index.md',
+        'wiki/research/g2_divergence/b1/predecessor_floor_sharpened_l52/doors/finer_class_systems/_index.md',
         '149/256 =\n0.58203125',
         '149/256',
         '0.58203125',
@@ -324,7 +324,7 @@ REPAIRED_SITES = (
         parsed_display='149/256 = 0.58203125',
     ),
     SiteExpectation(
-        'math/theory/g2_divergence/b1/L54_residue_cutoff_route_nogo/_proof.md',
+        'wiki/theory/g2_divergence/b1/L54_residue_cutoff_route_nogo/_proof.md',
         '162122/500000 = 0.324244',
         '162122/500000',
         '0.324244',
@@ -332,7 +332,7 @@ REPAIRED_SITES = (
         parsed_display='162122/500000 = 0.324244',
     ),
     SiteExpectation(
-        'math/theory/g2_divergence/b1/L54_residue_cutoff_route_nogo/_proof.md',
+        'wiki/theory/g2_divergence/b1/L54_residue_cutoff_route_nogo/_proof.md',
         '174392/500000 = 0.348784',
         '174392/500000',
         '0.348784',
@@ -340,28 +340,28 @@ REPAIRED_SITES = (
         parsed_display='174392/500000 = 0.348784',
     ),
     SiteExpectation(
-        'math/theory/g2_divergence/div/L343_dwell_cap_theorem/_index.md',
+        'wiki/theory/g2_divergence/div/L343_dwell_cap_theorem/_index.md',
         '1385/98 ≈ 14.1327',
         '1385/98',
         '14.1327',
         'ROUND-UP',
     ),
     SiteExpectation(
-        'math/lemmas.md',
+        'wiki/lemmas.md',
         '1385/98 ≈ 14.1327',
         '1385/98',
         '14.1327',
         'ROUND-UP',
     ),
     SiteExpectation(
-        'math/research/models_computation/transducer_dk_rederivation_l67/doors/refute_route_a/_index.md',
+        'wiki/research/models_computation/transducer_dk_rederivation_l67/doors/refute_route_a/_index.md',
         '2477/821 ≈\n   3.02',
         '2477/821',
         '3.02',
         'ROUND-UP',
     ),
     SiteExpectation(
-        'math/research/models_computation/transducer_dk_rederivation_l67/doors/refute_route_a/_index.md',
+        'wiki/research/models_computation/transducer_dk_rederivation_l67/doors/refute_route_a/_index.md',
         '4435/943 = 4.70...',
         '4435/943',
         '4.70',
@@ -369,7 +369,7 @@ REPAIRED_SITES = (
         parsed_display='4435/943 = 4.70...',
     ),
     SiteExpectation(
-        'math/theory/g2_divergence/cyc/L240_one_bit_window_form/evidence/verify/main.py',
+        'wiki/theory/g2_divergence/cyc/L240_one_bit_window_form/evidence/verify/main.py',
         '13*39/256 = 1.98... < 2',
         '13*39/256',
         '1.98',
@@ -380,63 +380,63 @@ REPAIRED_SITES = (
 
 REGISTERED_IRRATIONAL = (
     IrrationalExpectation(
-        'math/theory/g2_divergence/L417_carry_four_gap_reduction/_index.md',
+        'wiki/theory/g2_divergence/L417_carry_four_gap_reduction/_index.md',
         'log2 3 - 3/2 = 0.0849625... bits/step',
         'log3_minus_three_halves',
         '0.0849625',
         'prefix',
     ),
     IrrationalExpectation(
-        'math/theory/g2_divergence/L540_carry_window_trilemma/_index.md',
+        'wiki/theory/g2_divergence/L540_carry_window_trilemma/_index.md',
         'log2(3)-3/2 = 0.0849625... bits/step',
         'log3_minus_three_halves',
         '0.0849625',
         'prefix',
     ),
     IrrationalExpectation(
-        'math/theory/g2_divergence/_index.md',
+        'wiki/theory/g2_divergence/_index.md',
         'log2(3)-3/2 = 0.0849625... bits/step',
         'log3_minus_three_halves',
         '0.0849625',
         'prefix',
     ),
     IrrationalExpectation(
-        'math/theory/g1_tower/L379_break_rewrite_dissolved/_proof.md',
+        'wiki/theory/g1_tower/L379_break_rewrite_dissolved/_proof.md',
         '2 L3 - 3 = 0.16992...',
         'two_log3_minus_three',
         '0.16992',
         'prefix',
     ),
     IrrationalExpectation(
-        'math/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package.md',
+        'wiki/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package.md',
         '2L3 - 3 ≈ 0.16993',
         'two_log3_minus_three',
         '0.16993',
         'approx',
     ),
     IrrationalExpectation(
-        'math/theory/g2_divergence/z/L346_balanced_word_kill/_proof.md',
+        'wiki/theory/g2_divergence/z/L346_balanced_word_kill/_proof.md',
         'log2 5 = 2.3219...',
         'log5',
         '2.3219',
         'prefix',
     ),
     IrrationalExpectation(
-        'math/theory/g2_divergence/z/L346_balanced_word_kill/_proof.md',
+        'wiki/theory/g2_divergence/z/L346_balanced_word_kill/_proof.md',
         'phi - L3 = 0.03307...',
         'phi_minus_log3',
         '0.03307',
         'prefix',
     ),
     IrrationalExpectation(
-        'math/theory/g2_divergence/z/L346_balanced_word_kill/_proof.md',
+        'wiki/theory/g2_divergence/z/L346_balanced_word_kill/_proof.md',
         '1 + L3 - L3^2 ≈ 0.0728564',
         'one_plus_log3_minus_log3_sq',
         '0.0728564',
         'approx',
     ),
     IrrationalExpectation(
-        'math/theory/g2_divergence/z/L346_balanced_word_kill/_proof.md',
+        'wiki/theory/g2_divergence/z/L346_balanced_word_kill/_proof.md',
         'L3 - 1 = 0.58496...',
         'log3_minus_one',
         '0.58496',
@@ -754,7 +754,7 @@ def regression_errors() -> tuple[str, ...]:
     for needle in OUT_OF_SCOPE:
         if scan_text('<fixture>', needle).hits:
             errors.append(f'out-of-scope form unexpectedly parsed: {needle!r}')
-    owner = 'math/theory/g2_divergence/b1/L148_kl_ladder_rung3/evidence/main.py'
+    owner = 'wiki/theory/g2_divergence/b1/L148_kl_ladder_rung3/evidence/main.py'
     for _, label in FIXTURE_VECTORS:
         owner_hits = scan_text(owner, label).hits
         if not owner_hits or not all(hit.fixture for hit in owner_hits):

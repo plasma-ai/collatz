@@ -48,11 +48,11 @@ descends to q_0 p_{-1} - p_0 q_{-1} = 1. The identity is algebraic in the
 elements; once the elements are integers (section 4) it makes every convergent
 irreducible (Theorem 11, page 12).
 
-[[../math/theory/g0_cycles/L75_ray_zsygmondy/_proof|L75's part (iv)]] cites the
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_proof|L75's part (iv)]] cites the
 identity as p_j q_{j-1} - p_{j-1} q_j = (-1)^{j-1} "(classical; Khinchin,
 Continued Fractions, ch. I)" to conclude gcd(p_j, q_j) = 1 for the
 principal convergents of log_2 3; that is (8) with its two terms
-exchanged. [[../math/theory/g0_cycles/L46_records_are_rungs/_proof|L46's
+exchanged. [[../wiki/theory/g0_cycles/L46_records_are_rungs/_proof|L46's
 conventions]] use the same identity as the unimodularity of the basis
 matrix ((p_j, p_{j+1}), (q_j, q_{j+1})), and the recursion (7) as the
 recurrence e_{j+1} = a_{j+1} e_j + e_{j-1} for e_j = q_j theta - p_j,

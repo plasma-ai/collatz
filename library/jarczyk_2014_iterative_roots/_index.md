@@ -37,7 +37,7 @@ non-existence results for iterative roots (fractional iterates) of real
 and complex functions, with historical notes. Reference for whether the
 maps the corpus studies can have square roots under composition. Hook
 prospective — no corpus page poses an iterative-root question yet; the
-natural home would be [[../math/theory/wall/smooth_flow/_index|the smooth-flow
+natural home would be [[../wiki/theory/wall/smooth_flow/_index|the smooth-flow
 family]], whose embedding results subsume roots of all orders where a
 flow exists.
 

@@ -26,16 +26,16 @@ resources with `fractal node time remaining` and `fractal node cost remaining`.
 ## Reading
 
 Each fresh context first reads, from this worktree, `README.md`,
-`wiki/anatomy.md` ("Library cards", "Claims", "Naming", and "Collatz-specific";
-the rest when the work touches it), `campaign/AGENTS.md`, `wiki/evidence.md` for
+`docs/anatomy.md` ("Library cards", "Claims", "Naming", and "Collatz-specific";
+the rest when the work touches it), `campaign/AGENTS.md`, `docs/evidence.md` for
 source fidelity and evidence, and the source holding and extraction policy below
 the separator in `library/_index.md`; root `AGENTS.md` is already loaded
 by the harness. The "Reading" section of `campaign/guides/research.md` governs
 every read beyond this list and the commissioned sources. Read
-`wiki/math_authoring.md` and
-`wiki/weaving.md` before writing corpus pages; `campaign/guides/operations.md`
+`docs/math_authoring.md` and
+`docs/weaving.md` before writing corpus pages; `campaign/guides/operations.md`
 and `campaign/guides/runtime.md` before synchronization, commits, or closeout;
-and `wiki/verification.md` with `campaign/guides/verification.md` before
+and `docs/verification.md` with `campaign/guides/verification.md` before
 preparing the independent-review handoff. Read the commissioned source,
 result, subject-guide, and consumer pages at their actual identities. General
 reading links do not enlarge the assignment into a new research attack.
@@ -84,7 +84,7 @@ coverage. Report inaccessible or ambiguous material without guessing its text.
   source. An independent report covers only its frozen source, extraction,
   and consumer subjects; internal checks, fingerprints, or an earlier report
   cannot cover later edited bytes.
-- **Homes.** Follow `library/_index.md` and `wiki/evidence.md` for
+- **Homes.** Follow `library/_index.md` and `docs/evidence.md` for
   source identity, versioned holdings, attribution, and evidence. Acquisition
   records stay outside the tracked corpus. Durable citations,
   coverage, limitations, and result pages must remain readable from an ordinary

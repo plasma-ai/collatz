@@ -48,7 +48,7 @@ Dumas), journal page 4, citing "[4, Theorem 31]", on the way to the
 rational/transcendental dichotomy of Mahler functions.
 
 The file was fetched for the prior-art bridge of
-[[../math/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]], whose
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]], whose
 rational/transcendental step is cited to Nishioka through Bell–Coons–Rowland's
 Corollary 8 and Adamczewski–Bell–Smertnig. No claim or research page consumes
 this thesis directly, and it is not a citation for the dichotomy itself.

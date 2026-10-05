@@ -80,18 +80,18 @@ the rearrangement of the double sum in (8)) and were read on the page
 images; they are not independently re-derived here. The consumers'
 2-adic size estimates are theirs.
 
-[[../math/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|qdiff_tschakaloff_transposition]]
+[[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|qdiff_tschakaloff_transposition]]
 takes (3), (8), (9) at z = 1 with a variable shift m = ⌊βn⌋ and
 measures Ĩ_n 2-adically;
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/derivation|the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/derivation|the
 ramp lead's derivation]] imports (3)–(10) as its only borrowed
 construction and reproves the place-specific estimates, and its
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/audit|audit]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/audit|audit]]
 records that a tail bound by twice the first summand need not hold
 (q = 9/4) and that the derivation bounds the tail by twice the raw
 leading scale instead — a caution for anyone turning the print's
 asymptotic equivalence (12) into an inequality;
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
 takes (7)–(10) at zero shift as the classical Tschakaloff–Szász Padé
 pair. Cautions: the clearing exponent in (9) is written for the
 Archimedean argument, and a consumer changing the shift or the place

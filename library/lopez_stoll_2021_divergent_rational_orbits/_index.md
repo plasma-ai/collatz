@@ -119,13 +119,13 @@ Example 6") were not read.
 
 The corpus carries the manuscript at manuscript standing and imports
 nothing from it.
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|L528's lopez_stoll_criticality_import route]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|L528's lopez_stoll_criticality_import route]]
 (dead) posed an audit-then-import of Theorem 1, corrected its own
 quotation from a limit to the printed lower limit, read this file, and
 recorded the proof's break at the passage from Φ_R(v) ∉ Q_odd to the
 aperiodicity of Φ(v) through (15) and (16), quoting page 29 and the page-7
 sentence above; both quotations match the print.
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/_index|L528's gap_b_parity_bit_event route]],
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/_index|L528's gap_b_parity_bit_event route]],
 section (T15), refutes with witnesses of its own the displayed auxiliary
 statement it calls "Result 1"; the statement it quotes is the print's
 Result 4 (page 15), the print's Result 1 being the Sturmian-word
@@ -133,7 +133,7 @@ statement on page 12, and the "auxiliary lemma that supplies
 distinctness of the pseudo-orbit terms" is Lemma 24. Its evidence script
 replays Example 1's value −65/27 and Example 2's residues as convention
 fixtures, which agree with pages 5 and 7–8.
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|L528's published_frontier_baseline lead]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|L528's published_frontier_baseline lead]]
 lists Theorem 1 as the unpublished, unaudited row above the published
 lim inf bound, paraphrasing it as "lim h/ℓ exists and = log₃2"; the print
 asserts a lower limit, not the existence of a limit, as the

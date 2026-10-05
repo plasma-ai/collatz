@@ -6,7 +6,7 @@
 # landing does not move the tree under it, its `git status` meets no merge's
 # index lock, no `output/` goes stale between passes and no stop file is
 # needed before a merge. The run gates nothing: exit 1 is recorded as failures
-# reported and the loop keeps going (wiki/tools.md "Evidence command
+# reported and the loop keeps going (docs/tools.md "Evidence command
 # contract").
 #
 # The pass skips itself only while a lean or lake process runs or available
@@ -25,7 +25,7 @@
 # pass with the verdict, the HEAD run and the command's summary line, which
 # the captain reads at each checkpoint; <stamp>-quick.jsonl, the command's
 # report; and <stamp>-quick.log, the pass's steps and the command's streams,
-# filtered. The campaign folder for the log filter is RUN_CAMPAIGN from the
+# filtered. The captain's folder for the log filter is RUN_CAPTAIN from the
 # environment or, when the receipt dir sits under a `receipts/` folder, the
 # folder above it.
 #
@@ -44,8 +44,8 @@ set -uo pipefail
 CLONE=${1:?clone path}
 OUT=${2:?receipt dir}
 OPS=$(cd "$(dirname "$0")" && pwd)
-CAMPAIGN=${RUN_CAMPAIGN:-}
-case "$OUT" in */receipts/*) CAMPAIGN=${CAMPAIGN:-${OUT%%/receipts/*}} ;; esac
+CAPTAIN=${RUN_CAPTAIN:-}
+case "$OUT" in */receipts/*) CAPTAIN=${CAPTAIN:-${OUT%%/receipts/*}} ;; esac
 MIN_FREE_GIB=40
 STAMP=$(date -u +%Y%m%dT%H%M%SZ)
 LOG=$OUT/evidence.log
@@ -148,7 +148,7 @@ remove() {
 pass >>"$PASS_LOG" 2>&1
 STATUS=$?
 remove >>"$PASS_LOG" 2>&1
-python3 "$OPS/filter_log.py" --clone "$CLONE" --campaign "$CAMPAIGN" "$PASS_LOG" >/dev/null
+python3 "$OPS/filter_log.py" --clone "$CLONE" --captain "$CAPTAIN" "$PASS_LOG" >/dev/null
 case "$STATUS" in
     0) record "passed; HEAD $HEAD; $SUMMARY" ;;
     1) record "failures; HEAD $HEAD; $SUMMARY" ;;

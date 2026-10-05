@@ -91,15 +91,15 @@ pp. 242-243. It uses the remainder representation of Theorem 1.1, equations
 following the periodicity result. These pointers do not certify those proofs.
 
 This is the precise coding source sought by
-[[../math/research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|the run-start source lead]].
+[[../wiki/research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|the run-start source lead]].
 A visual search of printed pp. 241-252 did not locate an explicit statement
 identifying the all-ones word with -1 modulo 2^k or stating
 v_2(z + 1) = k as a run-start law. No such specialization is proved here, and
 L135's rider is not discharged by this extraction.
 
 For
-[[../math/theory/wall/wallb/d4_d5/L205_terras_instrument/_index|L205's self-contained word calculus]],
+[[../wiki/theory/wall/wallb/d4_d5/L205_terras_instrument/_index|L205's self-contained word calculus]],
 this is an attribution and convention reference; that claim re-derives its
 inputs. The map definition also pins the attribution used by
-[[../math/theory/wall/drift/L64_zero_state_carry_defect/_index|L64's shortcut-map convention]],
+[[../wiki/theory/wall/drift/L64_zero_state_carry_defect/_index|L64's shortcut-map convention]],
 whose two-sign state claim is not a theorem of this paper.

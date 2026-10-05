@@ -135,7 +135,7 @@ Appendix A lists the Lean declaration for each numbered environment.
 
 The corpus consumes the paper on one route and one lead, at research
 standing.
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|L527's band_return_seed_floors route]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|L527's band_return_seed_floors route]]
 lists Definition 1.2, Lemma 2.1, Theorem 2.3, Proposition 2.5, Lemmas
 2.7–2.8, Theorem 4.1 with Remark 4.2, Theorem 5.3 with Remark 5.4, Lemma
 5.5 and Remark 5.9 as its sources, all by their v2 numbers; its body
@@ -152,7 +152,7 @@ external confirmation that strict positivity is load-bearing, and
 inherits Remark 5.9's ineffectivity. The route's other listed statements
 (Lemma 2.1, Theorem 2.3, Proposition 2.5, Lemmas 2.7–2.8, Lemma 5.5) are
 not used in its body.
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/novelty_pass_mn_family/_index|L527's novelty_pass_mn_family lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/novelty_pass_mn_family/_index|L527's novelty_pass_mn_family lead]]
 cites the paper (without a version) as the one above-κ complexity result
 in print, a proof of superlinear complexity for a boundary word via the
 subspace theorem, and proposes a Stephan-method probe on its own family.

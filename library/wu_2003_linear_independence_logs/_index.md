@@ -36,7 +36,7 @@ with log 7), via integer polynomials of small norm on intervals. Directly
 usable numeric exponents for lower-bounding |a log 2 - b log 3| — the
 quantity that governs how close 2^a can come to 3^b in cycle equations.
 Consumed as a digit-level cross-check by
-[[../math/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 source ledger (p. 902 credits Rhin's 7.616 measure under the same
 height convention; p. 911's 7.6155 asymptotic record is the ledger's
 sharpening bench, with no printed validity threshold)]], which links

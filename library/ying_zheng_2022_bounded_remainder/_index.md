@@ -83,7 +83,7 @@ quotient criterion through type-k tuples; § 5 (pages 12–14) the
 topology. Nothing past Theorem 1.2 is consumed.
 
 The corpus consumes Theorem 1.2 once, on a research route at tier 0.
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
 names it, in the third of its recorded walls, as "the one-sided
 bounded-remainder criterion (… one-sided boundedness of the local
 discrepancy iff a CF-divisibility k | q_{m+2n} holds on a

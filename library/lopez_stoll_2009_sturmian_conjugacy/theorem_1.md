@@ -56,7 +56,7 @@ not read.
 
 The corpus takes the theorem as the printed handle for exact 2-adic seeds
 of an explicit aperiodic word:
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/family_seed_cantor_avoidance/_index|the family_seed_cantor_avoidance lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/family_seed_cantor_avoidance/_index|the family_seed_cantor_avoidance lead]]
 names it, with Corollary 2, as the only such handle in print, and its
 "López–Stoll-type" series for its own word families is the lead's
 extension, not this statement. Cautions for a consumer: the theorem

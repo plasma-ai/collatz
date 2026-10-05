@@ -167,7 +167,7 @@ changed on their account.
 **Hooks.** No theory page consumes a statement of this paper; the
 research pages below use it at their own standing, and this reading
 changed none of them.
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|L527's vw_measure_dividend route]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|L527's vw_measure_dividend route]]
 pins the paper as "SV 2007", the print that states general K and
 general place with the measure included — as printed (K any algebraic
 number field, v any place with |q|_v < 1, the measure (8)); names it as
@@ -186,7 +186,7 @@ coefficient vectors, the shape the route's own derivation-audit answer
 (μ = 1 + θ at finite places) asserts. Whether the route's γ at its
 corridor flagship is this g, and its numerical enclosures, were not
 checked here.
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's tschakaloff_ramp_seed_irrationality lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's tschakaloff_ramp_seed_irrationality lead]]
 lists the paper among its primary trails as held and claims checked;
 cites the
 window constant M̃ = 17 with threshold (√17 + 1)/4, the D = 2
@@ -201,7 +201,7 @@ M < log₂3/(log₂3 − 1) ≈ 2.71, so the lead's condition is the one for
 the window to equal 2, not the one for it to cover log₂3. Its
 "window ladder-only" description of the shelf matches the print's
 points α_t q^p.
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|The cyclotomic_hankel_2adic_window route]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|The cyclotomic_hankel_2adic_window route]]
 lists the paper in its three-print wall with the same D = 2
 specialization (M̃ = 17, threshold (√17 + 1)/4) as terminating on the
 strip's lower boundary — the ramp lead names that boundary

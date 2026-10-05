@@ -45,10 +45,10 @@ from the held PDF's digest, dropped from the source card's provenance line:
 - `library/laurent_2008_two_logs_interpolation_ii/_index.md` (the
   source digest, 89 lines) and `corollary_2.md` (the extraction, 157 lines),
   both read in full;
-- `math/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md`,
+- `wiki/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md`,
   lines 46-69, as `_index.md.lines-46-69.txt`: the assessed note is lines
   46-51 and lines 52-69 are unassessed context;
-- `math/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md`,
+- `wiki/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md`,
   lines 31-43, as `_index.md.lines-31-43.txt`: the assessed note is lines
   31-35 and lines 36-43 are unassessed context.
 

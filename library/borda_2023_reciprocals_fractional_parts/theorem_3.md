@@ -63,7 +63,7 @@ was read for structure only. At the point of the quoted passage the proof has
 assumed N > 4c; the two quoted sentences use only α irrational and N < q_{K+1}.
 
 Use.
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
 quotes the passage verbatim as the published carrier of its cumulative
 burst-energy floor, adding the standing hypotheses "any irrational α,
 any K ≥ 0, q_K ≤ N < q_{K+1}" and citing this file; its two following lines —

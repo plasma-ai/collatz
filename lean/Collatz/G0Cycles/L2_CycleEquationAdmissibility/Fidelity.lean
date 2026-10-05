@@ -3,7 +3,7 @@ Collatz/G0Cycles/L2_CycleEquationAdmissibility/Fidelity.lean --
 statement-fidelity suite for claim L2 (cycle equation +
 admissibility).
 
-Wiki claim: math/theory/g0_cycles/L2_cycle_equation_admissibility. The
+Wiki claim: wiki/theory/g0_cycles/L2_cycle_equation_admissibility. The
 restatement pins transcribe the PROSE forms -- including the prose's
 DIVISION forms x_j = (3^{a_j} x_0 + ρ_j)/2^j and
 x_min = ρ_n/(2^n − 3^k), which the statement renders division-free

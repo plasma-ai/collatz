@@ -59,12 +59,12 @@ the Hardy-Littlewood circle method driven by the Fourier structure of
 digit-restricted sets. The strongest supply-not-packing template for far-band
 counting of digit-constrained survivors at density x^c: the theorem shape wanted
 by three obligations of the g2 front --
-[[../math/research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|L393's
+[[../wiki/research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|L393's
 two-band-residual door, whose obstruction O1 is a far-band supply theorem at any
 exponent c < 1 -- beaten below capacity by supply, not per-block packing]],
-[[../math/research/g2_divergence/ks_mass_closing_composite_l565/doors/up_window_tail/_index|L565's
+[[../wiki/research/g2_divergence/ks_mass_closing_composite_l565/doors/up_window_tail/_index|L565's
 up-window-tail door, which states the two doors want the same theorem]], and
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|L568's
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|L568's
 digit-fiber-count lead, where the periodic core needs an upper bound on a
 digit-restricted fiber count]]. The direction splits: the two doors want the
 hard lower-bound half (supply -- many digit-constrained survivors, the direction

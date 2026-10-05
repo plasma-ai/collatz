@@ -167,7 +167,7 @@ primes q_j chosen beyond W, pairwise S-inequivalent by a q_k-adic argument
 
 The corpus consumes Theorems 2 and 3 as a candidate, and the §5 example and
 Theorem 1 as fences.
-[[../math/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|The
+[[../wiki/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|The
 bounded-type hop-ceiling route]], in its "effective slice dichotomy"
 section, fixes an odd pair (m, m′) and a depth offset d′, reads THEOREM U's
 four-term hop identity as the two-unknown S-unit equation
@@ -177,7 +177,7 @@ per slice either at most four hops (s + 1 with s = 3) or every hop's (d, g)
 under one effective ceiling — flagged there as unprobed, with the
 S-equivalence normalization still to be unwound and no H1 or tending
 content. The
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check
 lead]] read this copy and records three facts from it: the §5 example does
 not contact L611's import, which never quantifies over the group; Theorems 2
 and 3 are the printed effective complement at n = 2 to the ineffective
@@ -187,13 +187,13 @@ reading of L580's sums, with Theorem 1's proof pattern (a vanishing S-unit
 sum from hypothetical solutions, a proper-subsum census, Evertse 1984 face
 by face) named as a novelty contact and page 462's ineffectivity sentence
 confirmed. No theory page cites this print:
-[[../math/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's uniform-count
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's uniform-count
 import row]] records the §5 lower bound as its coefficient-class fence in
 the form carried by Evertse 2004, held on
 [[evertse_2004_multiplicative_group_subspaces/carried_count_bounds|that
 card's carried-count page]] under the name Győry–Stewart–Tijdeman–Evertse,
 and the
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|evertse_primary_pass
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|evertse_primary_pass
 lead]] points to L611 for that attribution. Lemma 1 here is Theorem 1 of
 [[evertse_1984_sums_of_s_units/_index|the Evertse 1984 card]].
 

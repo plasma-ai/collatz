@@ -87,19 +87,19 @@ after Dujella and Pethő and by Legendre's criterion, forcing n < 400. The
 paper's own theorem has no corpus consumer; the corpus uses page 2 as a
 quotation carrier for Matveev's bound.
 
-[[../math/theory/g1_tower/L591_linear_forms_import_row/_index|L591's linear-forms
+[[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591's linear-forms
 import row]] is the consumer: its archimedean source statement A quotes
 Theorem 2 from this copy ("PDF p. 2"), writing D_0 for D and Delta for Λ,
 records that the carrier "literally calls the A_j 'positive integers'" while
 its own application chooses non-integral A_j such as log α, keeps every
 corollary valid under the statement as printed by using integer A_j, and
 cites this copy. Its research copy,
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row/_index|the
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row/_index|the
 linear_forms_import_row route]], carries the same quotation and citation;
-[[../math/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|the
+[[../wiki/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|the
 pillai_source_pass lead]] lists "Matveev (verbatim in arXiv 1707.07229 §2)"
 among the engines with all constants; and
-[[../math/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
+[[../wiki/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
 bounded-type hop-ceiling route]] names the same carrier in its first bridge
 requirement. The other legs of L591 are held on
 [[de_weger_1989_algorithms_diophantine_equations/_index|the de Weger

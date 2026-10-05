@@ -65,7 +65,7 @@ f vanishes, and the height condition ĥ(x_h) = O(−log max_i |x_{hi}|_ν),
 the analog of condition (2) of Theorem 1, which the print calls
 "crucial" (page 78). The conclusion is a finiteness statement, not an
 effective one. In the corpus the theorem is named by
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/_index|the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/_index|the
 perron_orbit_theta_stratum route]], at lead level, as the vanishing
 theorem it takes Adamczewski–Faverjon's condition-(C) supply to rest on,
 stated at an arbitrary place and so needing no transposition to C_2; the

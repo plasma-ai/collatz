@@ -98,34 +98,34 @@ finiteness statement is qualitative and ineffective. Part of the results were
 obtained independently by van der Poorten and Schlickewei (page 225).
 
 The corpus consumes Theorem 1 in its S-unit case only, as published and never
-re-proved. [[../math/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580's
+re-proved. [[../wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580's
 bounded-bank S-unit exclusions]] name it as their conditionality: finitely
 many projective S-unit solutions of x_0 + ... + x_n = 0 with no vanishing
 proper subsum, applied to THEOREM U's four-term hop sum and to the
 endpoint-only bridge sum, with Corollary 1 co-cited by locator only and the
 ineffectivity fence stated;
-[[../math/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_proof|L580's proof page]]
+[[../wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_proof|L580's proof page]]
 carries the quotation and the hypothesis audit and pins the projective
 scaling by the constant coordinate −1. Two rows position against the
 import without consuming it:
-[[../math/theory/g1_tower/L610_two_run_hop_ceiling/_index|L610]] names L580(a) as
+[[../wiki/theory/g1_tower/L610_two_run_hop_ceiling/_index|L610]] names L580(a) as
 qualitative and ineffective by this import, and
-[[../math/theory/g1_tower/L612_low_low_hop_census/_index|L612]] records that the paper
+[[../wiki/theory/g1_tower/L612_low_low_hop_census/_index|L612]] records that the paper
 gives neither a cardinality nor a height bound. On the research side,
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|the
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|the
 evertse_primary_pass lead]] is the verbatim transcription and five-seam import
 audit this card corroborates, and the page that licenses Corollary 1 as a
 bypass of the scaling seam for the gcd-1 hop tuples;
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/sunit_lattice_bank_exclusion/_index|the
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/sunit_lattice_bank_exclusion/_index|the
 S-unit-lattice bank route]] proposes Corollary 1 at a fixed place set for
 mantissas of any size in a finitely generated lattice;
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/smooth_support_exclusion/_index|the
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/smooth_support_exclusion/_index|the
 smooth-support lead]] consumes the import through L580;
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/cycle_lineage_prior_pass/_index|the
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/cycle_lineage_prior_pass/_index|the
 cycle-lineage prior pass]] and
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality/_index|the
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality/_index|the
 coset-minimum duality route]] sweep its reverse citation graph; and
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/_index|the
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/_index|the
 reset-toll ceiling lead]] names it as an external input it has not checked.
 The coefficient-uniform count successors are held on their own cards,
 [[evertse_gyory_1988_weighted_unit_equations/_index|Evertse–Győry

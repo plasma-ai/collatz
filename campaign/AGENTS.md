@@ -2,12 +2,12 @@
 
 These instructions apply to operating or maintaining this repository's optional
 Fractal integration. Read root [AGENTS](../AGENTS.md) and
-[corpus anatomy](../wiki/anatomy.md) for the shared rules. For a launch, read
+[corpus anatomy](../docs/anatomy.md) for the shared rules. For a launch, read
 [commissioning](guides/commissioning.md), [operations](guides/operations.md),
 and [runtime](guides/runtime.md); for an unattended campaign,
 [captain](guides/captain.md). Read [templates](guides/templates.md) when
 changing a station; read the full
-[verification standard](../wiki/verification.md) and its
+[verification standard](../docs/verification.md) and its
 [Fractal adapter](guides/verification.md) when commissioning, conducting, or
 grading an independent audit.
 
@@ -43,7 +43,7 @@ grading an independent audit.
    Shipwright owns faithful kernel construction, including supporting
    generators; Engineer owns computational products and exact execution scope.
 5. **Inspect what will run.** `stations/` owns deployable behavior; root AGENTS
-   and `wiki/` own shared mathematical guidance, and `guides/` owns its Fractal
+   and `docs/` own shared mathematical guidance, and `guides/` owns its Fractal
    procedures. Retain the harness's native instructions. Every charter names its
    role's first-read pages and the pages to open before particular work; the
    fresh construction CHALLENGE reads only the list in its own step, and root
@@ -71,7 +71,7 @@ grading an independent audit.
    warrant is bound to the Lean tree that its dated non-author clean gate
    checked and carries forward over later changes to the Lean build inputs while
    the ordinary gate passes and the claim's statement is unchanged in meaning
-   (`wiki/verification.md`). The parent/operator checks late returns and
+   (`docs/verification.md`). The parent/operator checks late returns and
    remaining obligations after the loop exits; a runtime status or force-save
    does not prove checked delivery. Preserve useful partial work at its honest
    standing; a fresh contributor must not inherit run cleanup.

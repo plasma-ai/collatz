@@ -32,11 +32,11 @@ Prove the implementation lemmas and faithful claim surface. Own the generators,
 retained literals, certificates, prechecks, and evaluator optimization needed by
 the kernel product. Invent better encodings and prove their specifications where
 that makes checking tractable. Generated inputs retain reproducible provenance
-and the properties the proof consumes. Follow `wiki/lean_authoring.md` for the
+and the properties the proof consumes. Follow `docs/lean_authoring.md` for the
 pinned build loop and accepted imports: no `sorry` or custom axiom in accepted
 sources, and no change to frozen Core or the toolchain. A proof that uses
 `native_decide` carries `assumes: compiler` and the compiler sentence on its
-card under `wiki/compiler_trust.md`. Changes to shared foundational definitions
+card under `docs/compiler_trust.md`. Changes to shared foundational definitions
 or pinned dependencies require their own scope and affected checks. Reusable
 unfinished sketches stay outside the accepted import closure with assumptions
 and holes explicit.

@@ -224,7 +224,7 @@ number agree with the print, whose order and constant are at the prime
 ideal, ord_𝔭 and C(n, d, 𝔭), and whose hypotheses (1.2), (1.8), (1.9)
 and Ξ ≠ 0 the hook does not name; its parenthetical read status records
 this card's earlier standing.
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|L528's
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|L528's
 moved_corner_residue_pincer route]] lists the series "Yu I: J. reine
 angew. Math. 502 (1998), II: Acta Arith. 89 (1999), III: Forum Math. 19
 (2007)" as the lineage of the Acta Math. 211 (2013) constant "~(38n)^n"
@@ -240,7 +240,7 @@ printed), and the Yu (1999) card's "refining the 1998 part I" matches
 the page-33 announcement.
 [[yu_1989_linear_forms_padic_logarithms/_index|The Yu (1989)
 card]] names the series as later work than the theorem
-[[../math/theory/g1_tower/L591_linear_forms_import_row/_index|L591]] consumes
+[[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591]] consumes
 through de Weger's tract, as the received date 9 January 1997 and the
 citation of [24] confirm.
 [[gyory_yu_2006_s_unit_decomposable_form_bounds/_index|The

@@ -2,7 +2,7 @@
 Collatz/Wall/L213_LastLetterShift/Statement.lean -- the statement of
 claim L213 (last-letter shift).
 
-Wiki claim: math/theory/wall/chains/L213_last_letter_shift.
+Wiki claim: wiki/theory/wall/chains/L213_last_letter_shift.
 Statement field: conventions as in L212 (charter family at q = 3,
 sign c in {+1, -1}, INTO-1 odd chains under full extraction, ORBIT
 words, margin identity 2^E - 3^r v_0 = c rho; S_c(r, E), mu_c(r, E),

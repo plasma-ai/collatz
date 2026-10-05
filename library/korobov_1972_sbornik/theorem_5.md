@@ -49,7 +49,7 @@ describes the theorem as an asymptotic formula nontrivial for roughly the same
 lower bound on P as Theorem 4.
 
 In the corpus,
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|L528's
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|L528's
 korobov_repetend_reformulation route]] names it as "Thm 5 is the
 block-count version" of its ceiling, at printed strength but without the
 hypotheses α > 16β and 2 < r < α/(8β).

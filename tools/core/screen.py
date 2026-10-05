@@ -1,6 +1,6 @@
 """Implements the integration gate's merge screen.
 
-The runnable carrier of ``wiki/integration_gate.md``: screen a candidate
+The runnable carrier of ``docs/integration_gate.md``: screen a candidate
 branch before it merges. The screen resolves the target, candidate,
 and anchor hashes, rehearses the merge without committing it in a
 scratch worktree, derives the authoritative rehearsed-target delta, and
@@ -35,8 +35,8 @@ __all__ = [
     'run_screen',
 ]
 
-#: shared wiki roots every candidate is admitted to write
-_SHARED_PREFIXES = ('wiki/',)
+#: the shared conventions root every candidate is admitted to write
+_SHARED_PREFIXES = ('docs/',)
 
 #: the generated claim views, screened by C5 and admitted in C1
 _GENERATED_VIEWS = (f'{MATH_DIR}/{LEDGER_FILE}', f'{MATH_DIR}/{STANDING_FILE}')
@@ -403,15 +403,15 @@ def run_screen(
         # wiki lint per touched root, reflint, and display-gate always; the
         # pytest runs on tools/, tests/, or root Python configuration changes;
         # pre-commit runs on any touch its configuration covers (outside
-        # math/, and under lean/ only the lean/scripts/ shell scripts); a
+        # wiki/, and under lean/ only the lean/scripts/ shell scripts); a
         # lean/ touch is flagged — the Lean build, audit, and self-test stamp
         # checks are too heavy to run per-merge and never silently certified.
         roots = {MATH_DIR}
         for _, p in changed:
             if p.startswith(f'{LIBRARY_DIR}/'):
                 roots.add(LIBRARY_DIR)
-            if p.startswith('wiki/'):
-                roots.add('wiki')
+            if p.startswith('docs/'):
+                roots.add('docs')
             if p.startswith('campaign/guides/'):
                 roots.add('campaign/guides')
         c6_fail, c6_flags = [], []

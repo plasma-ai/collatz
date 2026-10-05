@@ -48,18 +48,18 @@ record's text layer. Proposition 7's proof applies
 for odd n the map n ↦ (3n + 1)/2 "just add[s] 1 as rightmost digit".
 
 Use. The route
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|afs_tape_dichotomy]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|afs_tape_dichotomy]]
 takes the corollary as its append-1 law — an anchor run of depth d
 writes the block 1^d on the base-3/2 tape of the orbit value, the +1 of
 the map being the forced middle digit — and verified its word convention
 against it on 20 odd controls; the derivation package of
-[[../math/theory/spine_potential/L606_halving_realizer_correctness/derivation/_index|L606]]
+[[../wiki/theory/spine_potential/L606_halving_realizer_correctness/derivation/_index|L606]]
 and its
-[[../math/theory/spine_potential/L606_halving_realizer_correctness/derivation/derivation|derivation]]
+[[../wiki/theory/spine_potential/L606_halving_realizer_correctness/derivation/derivation|derivation]]
 record the same law as the sign-site convention `[1·w] = 1/2 + r[w]`
 (r = 3/2) of the intended composition, the correctness theorem itself
 using no Collatz dynamics; and the door
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement/_index|unexplored_leads_corner_displacement]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement/_index|unexplored_leads_corner_displacement]]
 gates a leg on the dictionary "odd T-step = append digit 1 in base
 3/2". Orientation, disclosed: the print writes words
 most-significant-first and appends the 1 on the right; the L606 pages

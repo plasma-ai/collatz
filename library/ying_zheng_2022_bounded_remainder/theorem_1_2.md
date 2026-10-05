@@ -57,7 +57,7 @@ read. Note that q_{−1} = 0 is divisible by every k, so m = −1 in (2) asks k 
 q_1, q_3, q_5, … (the odd case).
 
 Use.
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
 names the criterion as (1) ⟺ (2), "one-sided boundedness of the local
 discrepancy iff a CF-divisibility k | q_{m+2n} holds on a
 parity-anchored tail", and records that it fails at the dyadic windows

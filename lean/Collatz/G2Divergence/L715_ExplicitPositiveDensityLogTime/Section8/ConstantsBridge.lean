@@ -2,7 +2,7 @@
 Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/ConstantsBridge.lean
 -- arithmetic/source correspondence for the constants of claim L715.
 
-Wiki claim: math/theory/g2_divergence/L715_explicit_positive_density_log_time.
+Wiki claim: wiki/theory/g2_divergence/L715_explicit_positive_density_log_time.
 The equations identify the adapted source definitions with the native recipes
 for the rational coefficient c and natural threshold X0. Parameters remain
 symbolic until their fixed numerical specialization.

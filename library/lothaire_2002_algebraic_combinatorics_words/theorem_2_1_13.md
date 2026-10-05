@@ -74,12 +74,12 @@ in a different normalization (frequency = ratio of b's to a's, pole
 instead of intercept).
 
 Use.
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma package]]
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma package]]
 states "Sturmian = 1-balanced aperiodic = mechanical with irrational
 alpha (Morse-Hedlund)": exactly (i) ⇔ (ii) ⇔ (iii), Lothaire's
 "balanced" being the corpus's 1-balanced.
-[[../math/theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]] and
-[[../math/theory/g2_divergence/z/L362_zk_fence_sentence/_proof|its proof]] use
+[[../wiki/theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]] and
+[[../wiki/theory/g2_divergence/z/L362_zk_fence_sentence/_proof|its proof]] use
 the direction (iii) ⇒ (i), (ii) for lower mechanical words at every
 intercept, which is Lemma 2.1.14 with Theorem 2.1.5 (see
 [[lothaire_2002_algebraic_combinatorics_words/lemma_2_1_14|the lemma's page]]).

@@ -40,13 +40,13 @@ which the orbit {a^n b^k x} becomes dense for Diophantine-generic x, and
 quantitative dichotomies for invariant measures, via harmonic-analysis and
 entropy methods. All hooks prospective -- the named candidate input, consumed
 nowhere yet. The top bridge of the g1 area:
-[[../math/research/g1_tower/u2_collar_l381/doors/fiber_threading/_index|L381's fiber-threading
+[[../wiki/research/g1_tower/u2_collar_l381/doors/fiber_threading/_index|L381's fiber-threading
 door names exactly this -- "a dynamics input, not an approximation input" -- for
 the orbit-side cap via counting/entropy through LEMMA LOCK]]; also the effective
 frontier of x2-x3 rigidity behind the second expanding direction that
-[[../math/research/wall/foundations/no_affine_linearization_l66/doors/remark2_repair/_index|L66's
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/doors/remark2_repair/_index|L66's
 remark2-repair door specifies]], and the repulsion input of
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
 coset-minimum gate]].
 
 Read status: claims checked — Theorem 1.10 (`a, b` multiplicatively

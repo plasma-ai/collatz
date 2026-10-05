@@ -36,7 +36,7 @@ pp.). Surveys older and newer results locating the frontier between decidable
 and undecidable classes of tag systems (shift number, alphabet size), with
 emphasis on computer experiments on very small tag systems near the boundary.
 Held for the literature search that
-[[../math/research/models_computation/immortal_tag_configurations_l19/doors/novelty_against_the_literature/_index|L19's
+[[../wiki/research/models_computation/immortal_tag_configurations_l19/doors/novelty_against_the_literature/_index|L19's
 novelty-against-the-literature door explicitly charges as unsearched]] — a held
 input to that open door, not yet consumed grounding.
 

@@ -97,9 +97,9 @@ clause; the rest of the held pages was skimmed for orientation.
 
 **Hooks.** The corpus consumes Theorems 1.2.1 and 1.5.6(i) at one place,
 the regular-variation floor of
-[[../math/theory/g2_divergence/L585_regular_variation_capacity_package/_index|L585]]
+[[../wiki/theory/g2_divergence/L585_regular_variation_capacity_package/_index|L585]]
 (clause 2a of its statement and § 1 of
-[[../math/theory/g2_divergence/L585_regular_variation_capacity_package/_proof|its proof]],
+[[../wiki/theory/g2_divergence/L585_regular_variation_capacity_package/_proof|its proof]],
 tier 1): for a weight w(x) = x^{−ρ}L(x) with L positive and slowly
 varying, "Potter's lower bound (BGT Theorem 1.5.6(i)) gives
 L(x) ≥ Cx^{−η} eventually" when ρ < 1, and "the uniform convergence
@@ -107,11 +107,11 @@ theorem for slow variation (BGT Theorem 1.2.1), applied on a compact
 neighborhood of {2, 2/3}" gives the limit ratio F(ρ) = 2^{−ρ} + (3/2)^ρ
 when ρ ≥ 1. L585's verification report and the identical component
 report of
-[[../math/theory/wall/foundations/L586_recorded_transport_pair_form/_index|L586]]
+[[../wiki/theory/wall/foundations/L586_recorded_transport_pair_form/_index|L586]]
 record "The only imported results are BGT Theorems 1.2.1 and 1.5.6(i)"
 and that their statements were checked in this preview; the research
 lead
-[[../math/research/g2_divergence/ks_mass_closing_composite_l416/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail]]
+[[../wiki/research/g2_divergence/ks_mass_closing_composite_l416/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail]]
 carries the same floor as tier-0 maturation. The two statements match
 the print, with two readings the consumers make silently: the lower
 bound is the case y = X of Potter's two-sided bound (i), and both

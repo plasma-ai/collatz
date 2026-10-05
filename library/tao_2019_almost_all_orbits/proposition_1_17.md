@@ -98,10 +98,10 @@ relationship between the two forms, with its scale-zero boundary explicit.
 [Lemma 1.12](lemma_1_12.md) is the recursion for the same finite random
 variables. These are source statements, not new results about a corpus model.
 
-The [[../math/research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index|headline_decay_pin
-lead]] and [[../math/research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index|character_sum_import
+The [[../wiki/research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index|headline_decay_pin
+lead]] and [[../wiki/research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index|character_sum_import
 door]] ask for the frequency range, decay rate and uniformity pinned here.
-[[../math/theory/g2_divergence/b2/L434_tao_consumption_map/_index|L434's T4 row]]
+[[../wiki/theory/g2_divergence/b2/L434_tao_consumption_map/_index|L434's T4 row]]
 records a class random variable and a unit-scaling identity. Those are
 consumer-side objects and claims. Any use of this proposition for them must
 state the object identification and retain the scope of the consumer's own

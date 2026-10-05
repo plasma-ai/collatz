@@ -173,7 +173,7 @@ extraction; this is a limitation on attribution, not a claim that the broader
 wording is false.
 
 The
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/_index|RJ affine-rigidity program]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/_index|RJ affine-rigidity program]]
 cites the rigidity theorem to identify hypotheses its branch-affine balance
 does not supply. This circle result accepts joint multiplier invariance, not
 that balance relation. It does not establish the consumer's proposed AIR+

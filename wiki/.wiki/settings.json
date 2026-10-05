@@ -3,6 +3,30 @@
     "validate": [
       "ascii",
       "identifier"
+    ],
+    "allow": ".",
+    "deny": "",
+    "pattern": null,
+    "min_length": null,
+    "max_length": null,
+    "leading_digits": true,
+    "reserved": []
+  },
+  "exclude": {
+    "patterns": [
+      "**/evidence/util",
+      "**/evidence/output",
+      "**/evidence/assets",
+      "**/__pycache__",
+      "**/evidence/aggregate_output",
+      "**/evidence/**/output",
+      "**/evidence/**/assets",
+      "**/evidence/**/util"
+    ]
+  },
+  "links": {
+    "external": [
+      "../library"
     ]
   }
 }

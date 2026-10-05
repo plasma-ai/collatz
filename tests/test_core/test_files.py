@@ -122,7 +122,7 @@ def test_readable_files_retains_source_checks_without_git(
 ) -> None:
     """Test the explicit read-only fallback excludes runtime and linked content."""
     root = tmp_path / 'plain'
-    source = write_page(root / 'wiki' / 'source.md', '# Source')
+    source = write_page(root / 'docs' / 'source.md', '# Source')
     outside = write_page(tmp_path / 'outside' / 'linked.md', '# Outside')
     write_page(root / 'tmp' / 'run.md', '# Runtime')
     write_page(root / '.hidden' / 'scratch.md', '# Hidden')
@@ -155,8 +155,8 @@ def test_library_canonicals_are_markdown_beside_a_held_pdf(
     canonical = write_page(source / 'author_2001_slug.md', '# The paper')
     (source / 'author_2001_slug.pdf').write_text('stub', encoding='utf-8')
     page = write_page(source / 'theorem_1.md', '# Theorem 1')
-    theory = write_page(tmp_path / 'math' / 'theory' / 'notes.md', '# Notes')
-    (tmp_path / 'math' / 'theory' / 'notes.pdf').write_text('stub', encoding='utf-8')
+    theory = write_page(tmp_path / 'wiki' / 'theory' / 'notes.md', '# Notes')
+    (tmp_path / 'wiki' / 'theory' / 'notes.pdf').write_text('stub', encoding='utf-8')
     assert is_library_canonical(tmp_path, canonical) is True
     assert is_library_canonical(tmp_path, page) is False
     assert is_library_canonical(tmp_path, theory) is False
@@ -174,7 +174,7 @@ def test_library_canonical_slots_are_fenced_from_the_wiki_and_nothing_else() -> 
     """
     # compile the mathematics wiki's fence as the wiki tool does
     root = pathlib.Path(__file__).resolve().parents[2]
-    wiki_root = root / 'math'
+    wiki_root = root / 'wiki'
     settings = json.loads(
         (wiki_root / '.wiki' / 'settings.json').read_text(encoding='utf-8')
     )

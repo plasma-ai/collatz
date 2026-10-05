@@ -18,7 +18,7 @@ Harness-managed `.fractal/` directories contain both committable setup, seed,
 and configuration artifacts and excluded mutable runtime state. Local node
 history and private scratch describe a particular run. Public contributions
 contain knowledge a fresh contributor can use without clearing old assignments
-or recovering private state. [Corpus anatomy](../../wiki/anatomy.md) owns that
+or recovering private state. [Corpus anatomy](../../docs/anatomy.md) owns that
 boundary for the whole repository.
 
 ## Private state and durable work
@@ -52,10 +52,10 @@ Route useful knowledge to its durable home when it is understood:
 
 | Material                                                              | Home                                      |
 | --------------------------------------------------------------------- | ----------------------------------------- |
-| Precise claim, proof, refutation, or independent verification warrant | The owning claim in `math/theory/`.       |
-| Proof route, useful experiment, gap, or failed approach               | Its topic in `math/research/`.            |
+| Precise claim, proof, refutation, or independent verification warrant | The owning claim in `wiki/theory/`.       |
+| Proof route, useful experiment, gap, or failed approach               | Its topic in `wiki/research/`.            |
 | Literature exposition or an individually addressable source result    | `library/`.                               |
-| Harness-independent conventions and reusable tools                    | `wiki/` or `tools/`, according to scope.  |
+| Harness-independent conventions and reusable tools                    | `docs/` or `tools/`, according to scope.  |
 | Reusable Fractal behavior or operating guidance                       | `campaign/stations/` or its owning guide. |
 
 A provisional claim, open route, or precise failed attempt can be valuable. Its
@@ -69,7 +69,7 @@ A verification record preserves the exact subject, reasoning, verdict,
 limitations, relevant independence facts, and accepted grading. Remove routine
 launch and accounting history without erasing that warrant or making an old
 report appear to cover a later repair.
-[Verification](../../wiki/verification.md) owns the record contract.
+[Verification](../../docs/verification.md) owns the record contract.
 
 ## Keep node histories local
 
@@ -175,8 +175,8 @@ Git ancestry does not establish a proof.
 
 ## Integrate a durable contribution
 
-Use the [integration screen](../../wiki/integration_gate.md) against the actual
-target and candidate before merging. Its [CLI contract](../../wiki/tools.md)
+Use the [integration screen](../../docs/integration_gate.md) against the actual
+target and candidate before merging. Its [CLI contract](../../docs/tools.md)
 supplies ownership and ID inputs. For normal Fractal squash integration, add
 `--exclude-prefix .fractal/` explicitly, paired with the merge operation that
 actually restores that path on the target. An exclusion only changes the screen;

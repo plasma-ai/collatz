@@ -396,7 +396,7 @@ appendix remain unread, and there is no independent statement-fidelity or
 application verdict.
 
 The two inspected citation excerpts from
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/two_completion_bank_pinch/_index|L580's two-completion-bank lead]]
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/two_completion_bank_pinch/_index|L580's two-completion-bank lead]]
 identify a later three-log constants and cutoff task.
 One says no constants have been extracted there; the other begins its
 THREE-LOG next step. This account provides the literal source statement and

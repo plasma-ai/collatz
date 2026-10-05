@@ -54,7 +54,7 @@ recomputed here. The recurrence is exact and has no asymptotic constant.
 
 ## Scope, reading coverage and proof pointer
 
-The [[../math/research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index|headline_decay_pin
+The [[../wiki/research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index|headline_decay_pin
 lead]] names this recursion alongside the two analytic propositions. It
 specifies the finite distributions used in
 [Proposition 1.17](proposition_1_17.md) and

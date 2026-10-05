@@ -35,12 +35,12 @@ for algebraic dynamics*, arXiv:1307.2369v1 (2013; published Indag. Math. 25
 between rationality and a natural boundary at the circle of convergence for the
 dynamical zeta functions of compact group automorphisms, with the natural-boundary side
 proved for families of S-integer systems. Raw material for
-[[../math/research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|L180's
+[[../wiki/research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|L180's
 mt1_below_radius_one_criterion door, whose named theorem target is a
 Polya-Carlson/Szego analog below radius 1 -- this paper is the shelf's
 specimen of pushing the dichotomy beyond its classical home]], including that
 door's residual routes (d)/(e) and the algebraization-criteria upgrade path (the
-Borel-Dwork line) on [[../math/theory/g2_divergence/gf/L180_pinning_package/_index|L180's
+Borel-Dwork line) on [[../wiki/theory/g2_divergence/gf/L180_pinning_package/_index|L180's
 pinning package]]. Hook prospective -- no proof consumes a statement of this paper. Shelved
 beside bell_lagarias_2014_genfun_natural_boundaries.pdf.
 

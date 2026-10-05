@@ -80,7 +80,7 @@ card]]'s, and this page records none against the paper for uniqueness and the
 carry condition, which the paper does not state. No proof in either source is
 verified here.
 
-[[../math/theory/g0_cycles/L187_rung_sum_completeness/_proof|L187's proof]]
+[[../wiki/theory/g0_cycles/L187_rung_sum_completeness/_proof|L187's proof]]
 (tier 0) consumes the system for theta = log_2 3 as "every integer
 0 < b < q_{m+1} has a unique representation b = sum_{j=0}^{m} c_j q_j
 with 0 <= c_0 <= a_1 - 1, 0 <= c_j <= a_{j+1} for j >= 1, and
@@ -90,5 +90,5 @@ restricted by (3.33) to digits of index at most m. The identity
 E(b) = b theta - sum_j c_j p_j = sum_j c_j (q_j theta - p_j) and the
 recurrence beta_{j+1} = beta_{j-1} - a_{j+1} beta_j that the proof uses
 next are its own elementary steps, not part of this theorem.
-[[../math/theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_proof|L188's proof]]
+[[../wiki/theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_proof|L188's proof]]
 uses the same digits through L187.

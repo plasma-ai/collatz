@@ -27,10 +27,10 @@ sends even n to n/2 and odd n to (3n+1)/2. The Syracuse map Syr sends an odd
 positive n to (3n+1)/2^v, with v the exact 2-adic valuation of 3n+1.
 Reaching 1 transfers between these conventions; step counts, stopping times,
 cycle lengths, and block counts need explicit translation. The corpus records
-cycle transport in [[../math/theory/g0_cycles/L1_cycle_bijection/_index|L1]] and
+cycle transport in [[../wiki/theory/g0_cycles/L1_cycle_bijection/_index|L1]] and
 parity-word algebra in
-[[../math/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] and
-[[../math/theory/g0_cycles/L6_cycle_algebra_package/_index|L6]]. Preserve the source's
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] and
+[[../wiki/theory/g0_cycles/L6_cycle_algebra_package/_index|L6]]. Preserve the source's
 domain too: positive integers, odd-denominator rationals, and 2-adic integers
 support different conclusions.
 
@@ -62,7 +62,7 @@ These conclusions alone do not exclude a nonempty set of nonconvergent starts.
 A useful next question is whether the remaining starts obey an arithmetic
 restriction, covering relation, or recurrence principle that combines with
 these estimates or reaches the favorable set. Corpus obstructions in
-[[../math/theory/g2_divergence/_index|g2_divergence]] concern their stated input classes,
+[[../wiki/theory/g2_divergence/_index|g2_divergence]] concern their stated input classes,
 not every possible strengthening of probabilistic methods.
 
 **Sufficient sets.**
@@ -92,7 +92,7 @@ ranges. They do not supply uniform exclusion of every cycle shape. Promising
 bridge questions ask whether divisibility, height, or word structure controls
 the growing parameters in these estimates. See
 [[diophantine_s_unit|S-unit methods]] and
-[[../math/theory/g0_cycles/_index|the cycle chapter]] for the respective hypotheses
+[[../wiki/theory/g0_cycles/_index|the cycle chapter]] for the respective hypotheses
 and corpus targets.
 
 **2-adic and symbolic dynamics.**
@@ -118,7 +118,7 @@ an orbit-related series satisfies a genuine functional equation, with the
 necessary coefficient field and regularity; a suggestive resemblance is not
 such an equation. Corpus generating-function claims and convention-sensitive
 [[berg_meinardus_1994_functional_equations/_index|Berg–Meinardus]] attribution are in
-[[../math/theory/g2_divergence/_index|g2_divergence]].
+[[../wiki/theory/g2_divergence/_index|g2_divergence]].
 
 **Inverse trees and algebraic relaxations.**
 [[krasikov_lagarias_2003_bounds_difference_inequalities/_index|Difference
@@ -143,8 +143,8 @@ proved reduction; it cannot by itself quantify over all larger starts.
 [[collatz_computation|Tag systems and rewriting]] offer exact encodings;
 undecidability of a generalized class does not settle the individual Collatz
 instance. Existing certificate exclusions such as
-[[../math/theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167]] and
-[[../math/theory/models_computation/L139_tie_forcing_theorem/_index|L139]] retain their
+[[../wiki/theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167]] and
+[[../wiki/theory/models_computation/L139_tie_forcing_theorem/_index|L139]] retain their
 specified classes, leaving richer invariants and different representations
 available to investigate.
 

@@ -60,7 +60,7 @@ which was not read beyond its headings.
 
 No corpus page uses the continued fraction itself; the corpus cites it
 together with Theorem 1 as the printed handle for exact seeds
-([[../math/research/spine_potential/g1_tower_kill_l527/leads/family_seed_cantor_avoidance/_index|the family_seed_cantor_avoidance lead]]).
+([[../wiki/research/spine_potential/g1_tower_kill_l527/leads/family_seed_cantor_avoidance/_index|the family_seed_cantor_avoidance lead]]).
 A consumer must keep the 2-adic and real readings apart: the same
 expansion is evaluated in Section 4 over the reals through the devil's
 staircase Φ_R and its dual Φ*, where convergence is a separate question.

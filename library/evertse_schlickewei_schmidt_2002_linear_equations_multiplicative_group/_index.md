@@ -42,15 +42,15 @@ page; 33 pp.). For a subgroup Gamma of finite rank r in (K*)^n over a
 field of characteristic 0, the equation a1 x1 + ... + an xn = 1 has at
 most exp((6n)^{3n}(r+1)) nondegenerate solutions in Gamma — the
 uniform finiteness theorem for S-unit equations in n variables.
-[[../math/theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|The nondegeneracy
+[[../wiki/theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|The nondegeneracy
 floor L184 proves in-tree]] is the stated input of
-[[../math/research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|g0's
+[[../wiki/research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|g0's
 two-defect frontier and its genuinely new 4-term S-unit problem, on
 L372's frontier door]], the theorem's n!-floor specialization is
 consumed verbatim at n = p - 1 by
-[[../math/theory/g0_cycles/L238_wedge_census_pin/_index|L238's Lemma-4.5 scoping]],
+[[../wiki/theory/g0_cycles/L238_wedge_census_pin/_index|L238's Lemma-4.5 scoping]],
 and the four-term S-unit word family behind
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/doors/new_arithmetic/_index|the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/new_arithmetic/_index|the
 spine's new-arithmetic door (L526), whose named next stratum --
 the two-defect corner/straddle four-term family -- nothing yet
 prices]].

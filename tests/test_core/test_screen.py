@@ -67,14 +67,14 @@ def repo(tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> pathlib.Pat
     (wiki lint, reflint, display-gate, pytest, pre-commit) are stubbed
     green — the screen's own check logic is the subject under test.
     """
-    write_claim(tmp_path / 'math', 'wall', 1, 'first')
-    write_page(tmp_path / 'wiki' / 'anatomy.md', '# anatomy')
+    write_claim(tmp_path / 'wiki', 'wall', 1, 'first')
+    write_page(tmp_path / 'docs' / 'anatomy.md', '# anatomy')
     write_page(
         tmp_path / '.pre-commit-config.yaml',
-        'exclude: ^math/|^lean/(?!scripts/.*\\.sh$)',
+        'exclude: ^wiki/|^lean/(?!scripts/.*\\.sh$)',
         'repos: []',
     )
-    write_views(tmp_path / 'math')
+    write_views(tmp_path / 'wiki')
     git(tmp_path, 'init', '-q', '-b', 'main')
     git(tmp_path, 'add', '-A')
     git(tmp_path, 'commit', '-qm', 'seed')
@@ -86,9 +86,9 @@ def repo(tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> pathlib.Pat
         if name == 'collatz' and args[0] == 'ledger':
             try:
                 if '--check' in args:
-                    stale = stale_views(cwd / 'math')
+                    stale = stale_views(cwd / 'wiki')
                 else:
-                    write_views(cwd / 'math')
+                    write_views(cwd / 'wiki')
             except ValueError as e:
                 stale = [str(e)]
         return subprocess.CompletedProcess(
@@ -113,17 +113,17 @@ def lane_commit(repo: pathlib.Path, message: str) -> None:
 def test_clean_candidate_passes_every_check(repo: pathlib.Path) -> None:
     """Test that an in-docket candidate with a fresh mint in block passes."""
     git(repo, 'checkout', '-q', 'lane')
-    write_claim(repo / 'math', 'wall', 2, 'second')
-    write_views(repo / 'math')
+    write_claim(repo / 'wiki', 'wall', 2, 'second')
+    write_views(repo / 'wiki')
     lane_commit(repo, 'mint L2')
     result = run_screen(
         repo,
         owner='wall',
-        docket='math/theory/wall',
+        docket='wiki/theory/wall',
         target='main',
         candidate='lane',
         id_block='2:5',
-        custody=('math/theory/wall=wall',),
+        custody=('wiki/theory/wall=wall',),
     )
     assert result.exit_code == 0, result.lines
     assert any('[PASS] C1 scope' in line for line in result.lines)
@@ -136,34 +136,34 @@ def test_out_of_docket_paths_block_and_admissions_waive(
 ) -> None:
     """Test C1 blocking on foreign paths and the recorded-waiver mechanism."""
     git(repo, 'checkout', '-q', 'lane')
-    write_page(repo / 'math' / 'theory' / 'g1_tower' / 'stray.md', '# stray')
+    write_page(repo / 'wiki' / 'theory' / 'g1_tower' / 'stray.md', '# stray')
     lane_commit(repo, 'stray write')
     # unwaived: the foreign path blocks
     result = run_screen(
         repo,
         owner='wall',
-        docket='math/theory/wall',
+        docket='wiki/theory/wall',
         target='main',
         candidate='lane',
-        custody=('math/theory/wall=wall',),
+        custody=('wiki/theory/wall=wall',),
     )
     assert result.exit_code == 1
     assert any(
-        '[BLOCK] C1 scope' in line and 'math/theory/g1_tower/stray.md' in line
+        '[BLOCK] C1 scope' in line and 'wiki/theory/g1_tower/stray.md' in line
         for line in result.lines
     )
     # a recorded admission converts the finding into a WAIVED verdict line
     result = run_screen(
         repo,
         owner='wall',
-        docket='math/theory/wall',
+        docket='wiki/theory/wall',
         target='main',
         candidate='lane',
-        custody=('math/theory/wall=wall',),
+        custody=('wiki/theory/wall=wall',),
         admissions=(
             Admission(
                 check='C1',
-                path='math/theory/g1_tower/stray.md',
+                path='wiki/theory/g1_tower/stray.md',
                 warrant='stray admitted by a recorded ruling',
             ),
         ),
@@ -180,18 +180,18 @@ def test_fresh_mint_outside_block_and_missing_block_fail_safe(
 ) -> None:
     """Test the block-bounds law: out-of-block mints and no-block both block."""
     git(repo, 'checkout', '-q', 'lane')
-    write_claim(repo / 'math', 'wall', 9, 'ninth')
-    write_views(repo / 'math')
+    write_claim(repo / 'wiki', 'wall', 9, 'ninth')
+    write_views(repo / 'wiki')
     lane_commit(repo, 'mint L9')
     # outside the allocated block
     result = run_screen(
         repo,
         owner='wall',
-        docket='math/theory/wall',
+        docket='wiki/theory/wall',
         target='main',
         candidate='lane',
         id_block='2:5',
-        custody=('math/theory/wall=wall',),
+        custody=('wiki/theory/wall=wall',),
     )
     assert result.exit_code == 1
     assert any('outside allocated block 2:5' in line for line in result.lines)
@@ -199,10 +199,10 @@ def test_fresh_mint_outside_block_and_missing_block_fail_safe(
     result = run_screen(
         repo,
         owner='wall',
-        docket='math/theory/wall',
+        docket='wiki/theory/wall',
         target='main',
         candidate='lane',
-        custody=('math/theory/wall=wall',),
+        custody=('wiki/theory/wall=wall',),
     )
     assert result.exit_code == 1
     assert any('UNVERIFIABLE' in line for line in result.lines)
@@ -217,7 +217,7 @@ def test_invalid_id_blocks_fail_before_git(
         run_screen(
             tmp_path,
             owner='wall',
-            docket='math/theory/wall',
+            docket='wiki/theory/wall',
             target='main',
             candidate='lane',
             id_block=id_block,
@@ -240,9 +240,9 @@ def test_malformed_candidate_metadata_blocks_with_a_complete_record(
 ) -> None:
     """Test malformed new and edited claim fields yield BLOCK and cleanup."""
     if added:
-        folder = write_claim(repo / 'math', 'wall', 2, 'second')
+        folder = write_claim(repo / 'wiki', 'wall', 2, 'second')
     else:
-        folder = repo / 'math' / 'theory' / 'wall' / 'L1_first'
+        folder = repo / 'wiki' / 'theory' / 'wall' / 'L1_first'
     index = folder / '_index.md'
     content = index.read_text(encoding='utf-8')
     if field == 'id':
@@ -254,7 +254,7 @@ def test_malformed_candidate_metadata_blocks_with_a_complete_record(
     result = run_screen(
         repo,
         owner='wall',
-        docket='math/theory/wall',
+        docket='wiki/theory/wall',
         target='main',
         candidate='lane',
         id_block='2:5',
@@ -289,7 +289,7 @@ def test_baseline_failures_report_bounded_diagnostics(
     result = run_screen(
         repo,
         owner='wall',
-        docket='math/theory/wall',
+        docket='wiki/theory/wall',
         target='main',
         candidate='lane',
     )
@@ -372,13 +372,13 @@ def test_c6_emits_one_verdict_and_preserves_owed_legs(
 def test_precommit_screens_only_the_paths_its_configuration_covers(
     repo: pathlib.Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    """Test math/ and lean/ stay out of pre-commit except lean/scripts/*.sh."""
+    """Test wiki/ and lean/ stay out of pre-commit except lean/scripts/*.sh."""
     git(repo, 'checkout', '-q', 'lane')
-    write_page(repo / 'math' / 'research' / 'wall' / 'note.md', '# note')
+    write_page(repo / 'wiki' / 'research' / 'wall' / 'note.md', '# note')
     write_page(repo / 'lean' / 'Collatz' / 'Basic.lean', '-- lean')
     write_page(repo / 'lean' / 'scripts' / 'README.md', '# scripts')
     write_page(repo / 'lean' / 'scripts' / 'gate.sh', '#!/usr/bin/env bash')
-    write_page(repo / 'wiki' / 'probe.md', '# probe')
+    write_page(repo / 'docs' / 'probe.md', '# probe')
     lane_commit(repo, 'candidate across the excluded trees')
     original = tools.core.screen._run_tool
     covered = []
@@ -393,12 +393,12 @@ def test_precommit_screens_only_the_paths_its_configuration_covers(
     result = run_screen(
         repo,
         owner='contributor',
-        docket='math/research,lean,wiki',
+        docket='wiki/research,lean,docs',
         target='main',
         candidate='lane',
     )
     assert result.exit_code == 0, result.lines
-    assert set(covered) == {'lean/scripts/gate.sh', 'wiki/probe.md'}
+    assert set(covered) == {'lean/scripts/gate.sh', 'docs/probe.md'}
     assert any('lean/ touched' in line for line in result.lines)
 
 
@@ -408,7 +408,7 @@ def test_c6_enumeration_failure_blocks_without_running_hooks(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     """Test a failed Git inventory becomes C6 BLOCK and never weakens coverage."""
-    write_page(repo / 'wiki' / 'candidate.md', '# Candidate page')
+    write_page(repo / 'docs' / 'candidate.md', '# Candidate page')
     lane_commit(repo, 'candidate page')
     real_git = shutil.which('git')
     assert real_git is not None
@@ -435,7 +435,7 @@ def test_c6_enumeration_failure_blocks_without_running_hooks(
     result = run_screen(
         repo,
         owner='wall',
-        docket='wiki',
+        docket='docs',
         target='main',
         candidate='lane',
     )
@@ -455,14 +455,14 @@ def test_tier_increase_flags_and_refuted_deletion_blocks(
 ) -> None:
     """Test C4 flagging a tier move and C7 blocking refuted-card removal."""
     # land a refuted claim on main first
-    write_claim(repo / 'math', 'wall', 3, 'third', status='refuted')
-    write_views(repo / 'math')
+    write_claim(repo / 'wiki', 'wall', 3, 'third', status='refuted')
+    write_views(repo / 'wiki')
     git(repo, 'add', '-A')
     git(repo, 'commit', '-qm', 'refuted L3')
     git(repo, 'checkout', '-q', 'lane')
     git(repo, 'merge', '-q', 'main')
     # the lane proves L1 at tier 1 and deletes the refuted card
-    index = repo / 'math' / 'theory' / 'wall' / 'L1_first' / '_index.md'
+    index = repo / 'wiki' / 'theory' / 'wall' / 'L1_first' / '_index.md'
     index.write_text(
         index.read_text(encoding='utf-8').replace(
             'status: open', 'status: proved\ntier: 1'
@@ -470,17 +470,17 @@ def test_tier_increase_flags_and_refuted_deletion_blocks(
         encoding='utf-8',
     )
     subprocess.run(
-        ['rm', '-r', str(repo / 'math' / 'theory' / 'wall' / 'L3_third')], check=True
+        ['rm', '-r', str(repo / 'wiki' / 'theory' / 'wall' / 'L3_third')], check=True
     )
-    write_views(repo / 'math')
+    write_views(repo / 'wiki')
     lane_commit(repo, 'tier move and deletion')
     result = run_screen(
         repo,
         owner='wall',
-        docket='math/theory/wall',
+        docket='wiki/theory/wall',
         target='main',
         candidate='lane',
-        custody=('math/theory/wall=wall',),
+        custody=('wiki/theory/wall=wall',),
     )
     assert result.exit_code == 1
     assert any(
@@ -495,19 +495,19 @@ def test_tier_increase_flags_and_refuted_deletion_blocks(
 def test_custody_blocks_a_non_custodian_card_touch(repo: pathlib.Path) -> None:
     """Test C2 blocking a custodial claim edit by another contributor."""
     git(repo, 'checkout', '-q', 'lane')
-    index = repo / 'math' / 'theory' / 'wall' / 'L1_first' / '_index.md'
+    index = repo / 'wiki' / 'theory' / 'wall' / 'L1_first' / '_index.md'
     index.write_text(
         index.read_text(encoding='utf-8') + '\nEdited prose.\n', encoding='utf-8'
     )
-    write_views(repo / 'math')
+    write_views(repo / 'wiki')
     lane_commit(repo, 'custody touch')
     result = run_screen(
         repo,
         owner='g0',
-        docket='math/theory/wall',
+        docket='wiki/theory/wall',
         target='main',
         candidate='lane',
-        custody=('math/theory/wall=g2p',),
+        custody=('wiki/theory/wall=g2p',),
     )
     assert result.exit_code == 1
     assert any('[BLOCK] C2 custody' in line for line in result.lines)
@@ -526,10 +526,10 @@ def test_excluded_prefixes_are_explicit_and_never_admit_other_paths(
     result = run_screen(
         repo,
         owner='wall',
-        docket='math/theory/wall',
+        docket='wiki/theory/wall',
         target='main',
         candidate='lane',
-        custody=('math/theory/wall=wall',),
+        custody=('wiki/theory/wall=wall',),
     )
     assert result.exit_code == 1, result.lines
     assert any('[BLOCK] C1 scope' in line for line in result.lines)
@@ -537,10 +537,10 @@ def test_excluded_prefixes_are_explicit_and_never_admit_other_paths(
     result = run_screen(
         repo,
         owner='wall',
-        docket='math/theory/wall',
+        docket='wiki/theory/wall',
         target='main',
         candidate='lane',
-        custody=('math/theory/wall=wall',),
+        custody=('wiki/theory/wall=wall',),
         exclude_prefix=('.fractal/',),
     )
     assert result.exit_code == 0, result.lines
@@ -550,21 +550,21 @@ def test_excluded_prefixes_are_explicit_and_never_admit_other_paths(
     assert any('[PASS] C1 scope' in line for line in result.lines)
     # a stray beside the estate still blocks: exclusion is per path, not per lane
     git(repo, 'checkout', '-q', 'lane')
-    write_page(repo / 'math' / 'theory' / 'g1_tower' / 'stray.md', '# stray')
+    write_page(repo / 'wiki' / 'theory' / 'g1_tower' / 'stray.md', '# stray')
     write_page(repo / '.fractal-looking' / 'stray.md', '# another stray')
     lane_commit(repo, 'stray beside the estate')
     result = run_screen(
         repo,
         owner='wall',
-        docket='math/theory/wall',
+        docket='wiki/theory/wall',
         target='main',
         candidate='lane',
-        custody=('math/theory/wall=wall',),
+        custody=('wiki/theory/wall=wall',),
         exclude_prefix=('.fractal/',),
     )
     assert result.exit_code == 1
     assert any(
-        '[BLOCK] C1 scope' in line and 'math/theory/g1_tower/stray.md' in line
+        '[BLOCK] C1 scope' in line and 'wiki/theory/g1_tower/stray.md' in line
         for line in result.lines
     )
     assert any(
@@ -576,8 +576,8 @@ def test_excluded_prefixes_are_explicit_and_never_admit_other_paths(
 @pytest.mark.parametrize(
     ('path', 'blocked'),
     [
-        ('math/research/wall/idea.md', False),
-        ('math/theory/wall/L1_first/leads/idea.md', True),
+        ('wiki/research/wall/idea.md', False),
+        ('wiki/theory/wall/L1_first/leads/idea.md', True),
     ],
 )
 def test_research_is_exempt_from_custody_but_theory_approaches_are_not(
@@ -601,12 +601,12 @@ def test_research_is_exempt_from_custody_but_theory_approaches_are_not(
 def test_research_pages_do_not_mint_claim_ids(repo: pathlib.Path) -> None:
     """Test claim-id and tier checks only interpret theory claim pages."""
     git(repo, 'checkout', '-q', 'lane')
-    write_claim(repo / 'math' / 'research', 'wall', 99, 'idea', tier=1)
+    write_claim(repo / 'wiki' / 'research', 'wall', 99, 'idea', tier=1)
     lane_commit(repo, 'research metadata')
     result = run_screen(
         repo,
         owner='contributor',
-        docket='math/research',
+        docket='wiki/research',
         target='main',
         candidate='lane',
     )
@@ -619,15 +619,15 @@ def test_precommit_screens_every_changed_non_deleted_file(
     repo: pathlib.Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     """Test later batches can fail screening and deleted files are omitted."""
-    write_page(repo / 'wiki' / 'deleted.md', '# Delete me')
+    write_page(repo / 'docs' / 'deleted.md', '# Delete me')
     git(repo, 'add', '-A')
     git(repo, 'commit', '-qm', 'old page')
     git(repo, 'checkout', '-q', 'lane')
     git(repo, 'merge', '-q', 'main')
-    (repo / 'wiki' / 'deleted.md').unlink()
+    (repo / 'docs' / 'deleted.md').unlink()
     expected = set()
     for index in range(205):
-        path = f'wiki/page_{index:03d}.md'
+        path = f'docs/page_{index:03d}.md'
         write_page(repo / path, f'# Page {index}')
         expected.add(path)
     lane_commit(repo, 'many pages')
@@ -638,7 +638,7 @@ def test_precommit_screens_every_changed_non_deleted_file(
         if name == 'pre-commit':
             assert args[:2] == ('run', '--files')
             batches.append(args[2:])
-            failed = 'wiki/page_204.md' in args
+            failed = 'docs/page_204.md' in args
         return subprocess.CompletedProcess(
             args=(name, *args),
             returncode=int(failed),
@@ -650,7 +650,7 @@ def test_precommit_screens_every_changed_non_deleted_file(
     result = run_screen(
         repo,
         owner='contributor',
-        docket='wiki',
+        docket='docs',
         target='main',
         candidate='lane',
     )
@@ -671,8 +671,8 @@ def test_precommit_does_not_follow_committed_symlinks(
     external = tmp_path_factory.mktemp('precommit_external')
     target = external / 'target.md'
     target.write_text('external content\n', encoding='utf-8')
-    (repo / 'wiki' / 'linked.md').symlink_to(target)
-    write_page(repo / 'wiki' / 'ordinary.md', '# Ordinary page')
+    (repo / 'docs' / 'linked.md').symlink_to(target)
+    write_page(repo / 'docs' / 'ordinary.md', '# Ordinary page')
     lane_commit(repo, 'add a symlink and an ordinary file')
 
     # run a formatter outside the checkout that writes every supplied file
@@ -704,13 +704,13 @@ def test_precommit_does_not_follow_committed_symlinks(
     result = run_screen(
         repo,
         owner='contributor',
-        docket='wiki',
+        docket='docs',
         target='main',
         candidate='lane',
     )
     assert result.exit_code == 0, result.lines
     assert target.read_text(encoding='utf-8') == 'external content\n'
-    assert observed.read_text(encoding='utf-8').splitlines() == ['wiki/ordinary.md']
+    assert observed.read_text(encoding='utf-8').splitlines() == ['docs/ordinary.md']
 
 
 @pytest.mark.parametrize(
@@ -734,7 +734,7 @@ def test_python_surface_changes_run_the_relocated_suite(
         if failed:
             assert args[2:4] == ('-c', str(cwd / 'pyproject.toml'))
             assert (cwd / 'pyproject.toml').is_file()
-            assert (cwd / 'math').is_dir()
+            assert (cwd / 'wiki').is_dir()
         return subprocess.CompletedProcess(
             args=(name, *args),
             returncode=int(failed),
@@ -914,7 +914,7 @@ def test_screen_uses_each_checkouts_own_ledger_generator(
         'from tools.core.ledger import stale_views, write_views',
         '',
         'def cli():',
-        '    root = Path.cwd() / "math"',
+        '    root = Path.cwd() / "wiki"',
         '    if "--check" in sys.argv:',
         '        stale = stale_views(root)',
         '        if stale:',
@@ -922,10 +922,10 @@ def test_screen_uses_each_checkouts_own_ledger_generator(
         '        raise SystemExit(bool(stale))',
         '    write_views(root)',
     )
-    write_claim(tmp_path / 'math', 'wall', 1, 'first')
+    write_claim(tmp_path / 'wiki', 'wall', 1, 'first')
     result = tools.core.screen._run_tool('collatz', 'ledger', cwd=tmp_path)
     assert result.returncode == 0, (result.stdout, result.stderr)
-    ledger = tmp_path / 'math' / 'lemmas.md'
+    ledger = tmp_path / 'wiki' / 'lemmas.md'
     assert command in ledger.read_text(encoding='utf-8')
     assert tools.core.screen._ledger_check(tmp_path) == ''
     # genuine drift still blocks, independent of the command-label generation

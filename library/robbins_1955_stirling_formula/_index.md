@@ -43,6 +43,6 @@ $e^{11/12}<C<e^{12/13}$ before identifying it with $\sqrt{2\pi}$.
 The full proof is not recorded as independently verified.
 
 The
-[[../math/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/effective_bounds|effective survival argument]]
+[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/effective_bounds|effective survival argument]]
 uses the remainder bounds and $C>5/2$ to bound weighted binomial tails.
 That specialization and its finite certificates are author derivations.

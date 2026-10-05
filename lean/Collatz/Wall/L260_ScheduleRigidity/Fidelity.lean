@@ -10,7 +10,7 @@ Claim pinned here: L260 -- SCHEDULE RIGIDITY: the
 periodic-schedule realizer (T1), the supercritical SIGN theorem
 (T2, q-uniform per T4), the defect floor (T3), and the sigma
 strengthening (S1-S3); censuses fenced at p <= 12 / p <= 8.
-Wiki claim: math/theory/wall/wallb/d1/L260_schedule_rigidity.
+Wiki claim: wiki/theory/wall/wallb/d1/L260_schedule_rigidity.
 
 Method, per pin: each pin restates the PROSE statement in Lean and
 proves it FROM the named theorem (a bare `example := <name>`
@@ -29,7 +29,7 @@ import Collatz.Wall.L260_ScheduleRigidity.Proof
 /-! # Fidelity: L260, schedule rigidity
 
 Statement-fidelity pins for claim L260 (wiki claim
-math/theory/wall/wallb/d1/L260_schedule_rigidity). -/
+wiki/theory/wall/wallb/d1/L260_schedule_rigidity). -/
 
 namespace Collatz.L260
 

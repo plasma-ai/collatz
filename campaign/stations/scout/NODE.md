@@ -27,21 +27,21 @@ resources with `fractal node time remaining` and `fractal node cost remaining`.
 ## Reading
 
 Each fresh context first reads, from this worktree, `README.md`,
-`wiki/anatomy.md` ("Claims", "Research", "Evidence", "Tiers", "Naming", and
+`docs/anatomy.md` ("Claims", "Research", "Evidence", "Tiers", "Naming", and
 "Collatz-specific"; "Library cards" and "Generated views" when the work touches
-them), `wiki/research.md`, `wiki/approach_vetting.md`, `campaign/AGENTS.md`,
+them), `docs/research.md`, `docs/approach_vetting.md`, `campaign/AGENTS.md`,
 and `campaign/guides/research.md`, whose "Reading" section governs every read
 beyond this list; root `AGENTS.md` is already loaded by the harness. Open
-`wiki/math_authoring.md` and
-`wiki/weaving.md` before writing corpus pages; `campaign/guides/operations.md`
+`docs/math_authoring.md` and
+`docs/weaving.md` before writing corpus pages; `campaign/guides/operations.md`
 and `campaign/guides/runtime.md` before intake, merges, commits, or closeout;
-and `wiki/verification.md` with `campaign/guides/verification.md`, in full,
+and `docs/verification.md` with `campaign/guides/verification.md`, in full,
 before commissioning or grading independent review. Open
 `campaign/guides/children.md` before naming, composing, or launching a child,
 then the child station's README and `campaign/guides/commissioning.md` before
 launching it.
 
-Before implementing or running mathematical evidence, read `wiki/evidence.md`.
+Before implementing or running mathematical evidence, read `docs/evidence.md`.
 
 ## Instructions
 
@@ -109,7 +109,7 @@ exploratory Lean only when the commission allows it.
   an invalidated premise, a suspected hole in an author-recorded proof, or a
   large jump in dependent work.
 - **Homes.** Durable mathematics and exact evidence go to their corpus homes
-  under `wiki/anatomy.md`. Commissions, budgets, logs, queues, and recovery
+  under `docs/anatomy.md`. Commissions, budgets, logs, queues, and recovery
   notes stay in `$NODE_DIR/tmp/`, `$MEMORY_DIR`, or outside the repository.
 - **Children.** Delegate only within the commission and the ceilings, with
   disjoint ownership and resources reserved for intake. The main step names the

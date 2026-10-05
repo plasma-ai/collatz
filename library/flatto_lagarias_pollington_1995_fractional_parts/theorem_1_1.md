@@ -65,9 +65,9 @@ read in the text layer) and derives the count from the admissible
 T-expansions; the counting argument (pages 133 onward) was not read.
 
 The corpus consumes the theorem as an instrument class, not as a lemma.
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|The mahler_sparse_decoupling lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|The mahler_sparse_decoupling lead]]
 identifies the size recursion d_{i+1} = ⌈3d_i/2⌉ of
-[[../math/theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|the L34 ghost]]
+[[../wiki/theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|the L34 ghost]]
 with F_{3/2} and prices the transplant: the theorem needs every-step
 confinement (all n ≥ 0 in display (1.4)), while the lead's hypothesis
 confines only at sparse times, and that mismatch is the lead's stated

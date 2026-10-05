@@ -69,13 +69,13 @@ if [ -e "$stop" ]; then
 fi
 code=$(cat "$control/command_exit")
 if [ "$code" = 2 ]; then
-    echo "Error: 1 file under math/ is a Git LFS pointer, not its bytes" >&2
+    echo "Error: 1 file under wiki/ is a Git LFS pointer, not its bytes" >&2
     exit 2
 fi
 echo '{"record": "header"}' >"$report"
-echo "[PASS] math/theory/wall/L1_first/evidence/main.py  0.1 s" >&2
+echo "[PASS] wiki/theory/wall/L1_first/evidence/main.py  0.1 s" >&2
 if [ "$code" = 1 ]; then
-    echo "[FAIL] math/theory/wall/L2_second/evidence/main.py  exit 1: bad input"
+    echo "[FAIL] wiki/theory/wall/L2_second/evidence/main.py  exit 1: bad input"
     echo "SUMMARY_FAILED"
 else
     echo "SUMMARY_PASSED" >&2
@@ -102,10 +102,10 @@ _PASS_LINE = re.compile(r'pass (\d{8}T\d{6}Z) (\w+); (.*)')
 
 @pytest.fixture
 def clone(tmp_path: pathlib.Path) -> pathlib.Path:
-    """Build a committed clone on ``main`` beside a campaign folder."""
+    """Build a committed clone on ``main`` beside a captain's folder."""
     root = tmp_path / 'clone'
     write_page(root / '.gitignore', '.venv', 'tmp/')
-    write_page(root / 'math' / '_index.md', f'# {MATH_DIR}')
+    write_page(root / 'wiki' / '_index.md', f'# {MATH_DIR}')
     run_git(root, 'init', '-q', '-b', 'main')
     run_git(root, 'add', '-A')
     run_git(root, 'commit', '-qm', 'seed')
@@ -161,7 +161,7 @@ def test_pass_runs_the_quick_set_in_a_fresh_worktree_and_records_it(
     host: dict[str, str],
 ) -> None:
     """A pass runs the quick set in a detached worktree of main, then removes it."""
-    out = tmp_path / 'campaign' / 'receipts' / 'evidence'
+    out = tmp_path / 'captain' / 'receipts' / 'evidence'
     write_page(out / 'STOP', '')
     result = run_ops(_EVIDENCE_PASS, host, str(clone), str(out))
     assert result.returncode == 0, result.stdout + result.stderr
@@ -195,7 +195,7 @@ def test_pass_runs_the_quick_set_in_a_fresh_worktree_and_records_it(
     log = (out / f'{stamp}-quick.log').read_text()
     assert 'a stale stop file was removed first' in log
     assert (
-        '$ git worktree add --detach <campaign folder>/receipts/evidence/checkout main'
+        '$ git worktree add --detach <captain folder>/receipts/evidence/checkout main'
         in log
     )
     assert 'Evidence run passed.' in log

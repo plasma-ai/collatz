@@ -40,10 +40,10 @@ Mahler and van der Put expansions. The lane owning which tail functionals of a
 1-Lipschitz Z_2 map see beyond finite level. Hooks prospective -- the criteria
 are named tooling, consumed nowhere yet: the wall's
 exact-Mahler-data / level-blindness face,
-[[../math/theory/wall/foundations/L289_exact_mahler_data/_index|L289's exact Mahler data]] and
-[[../math/theory/wall/foundations/L290_mahler_windows_level_blind/_index|L290's level-blind
+[[../wiki/theory/wall/foundations/L289_exact_mahler_data/_index|L289's exact Mahler data]] and
+[[../wiki/theory/wall/foundations/L290_mahler_windows_level_blind/_index|L290's level-blind
 Mahler windows]], and
-[[../math/research/wall/foundations/exact_mahler_data_l289/doors/transfer_operator_variant/_index|L289's
+[[../wiki/research/wall/foundations/exact_mahler_data_l289/doors/transfer_operator_variant/_index|L289's
 dormant transfer-operator-variant door]].
 
 Read status: unread — no consumer; the measure-preservation and ergodicity criteria are held as prospective tooling (the L289/L290 hooks above and L290's tail-functional-survivors door are reference-only edges consuming nothing), so no consumed statement has been read against the text; an open prior-art debt only if a consumer arrives.

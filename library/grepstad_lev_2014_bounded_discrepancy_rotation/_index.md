@@ -47,15 +47,15 @@ Prospectively, BRS theory may help determine whether address sets have bounded
 rotation discrepancy for $\log_2(3)$; no such application is established here.
 Every hook is prospective
 -- candidate machinery, consumed nowhere yet:
-[[../math/theory/wall/foundations/L44_obstruction_stratification/_index|L44's
+[[../wiki/theory/wall/foundations/L44_obstruction_stratification/_index|L44's
 regime-II kill on the bounded-discrepancy stratum, named open
 in-statement]], the one critical-line slope
-[[../math/theory/wall/wallb/d1/L265_run_ledger/_index|L265's run ledger cannot
+[[../wiki/theory/wall/wallb/d1/L265_run_ledger/_index|L265's run ledger cannot
 price]] with
-[[../math/research/wall/strips/twin_strip_finiteness_l321/doors/missing_floor/_index|its
+[[../wiki/research/wall/strips/twin_strip_finiteness_l321/doors/missing_floor/_index|its
 missing floor, where discrepancy upper bounds are the named absent
 tool]], and
-[[../math/research/g1_tower/u1_residual_collapse_l377/doors/s3_giant_o/_index|L377's
+[[../wiki/research/g1_tower/u1_residual_collapse_l377/doors/s3_giant_o/_index|L377's
 s3-giant-O door, read as an aperiodic-address war rather than a
 constant hunt]].
 

@@ -2,7 +2,7 @@
 Collatz/G0Cycles/L2_CycleEquationAdmissibility/Statement.lean -- the
 statement of claim L2 (cycle equation + admissibility).
 
-Wiki claim: math/theory/g0_cycles/L2_cycle_equation_admissibility.
+Wiki claim: wiki/theory/g0_cycles/L2_cycle_equation_admissibility.
 Statement field: for the shortcut map T(x) = x/2 (x even), (3x+1)/2
 (x odd) on the nonzero integers: a T-cycle traversal x_0, x_1, ...,
 x_n = x_0 of period n >= 1 (not necessarily minimal) with k odd

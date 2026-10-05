@@ -92,7 +92,7 @@ consumed.
 
 The corpus consumes the paper once, on a research route at tier 0, and
 consumes proof steps rather than theorems.
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
 quotes the page-4 count bound verbatim as the "published carrier" of its
 cumulative floor: rearranging, the k-th smallest of ‖nα‖ over n ≤ X is
 at least (k − 1)/(4q_{K+1}), whence its display

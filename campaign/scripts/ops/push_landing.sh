@@ -6,7 +6,7 @@
 # explicit refspec (the clone's push.default is `nothing`, so only this form
 # pushes). Prints the hand step for the working checkout and never runs it.
 #
-# The campaign folder for the log filter is RUN_CAMPAIGN from the environment
+# The captain's folder for the log filter is RUN_CAPTAIN from the environment
 # or, when the receipt dir sits under a `receipts/` folder, the folder above it.
 #
 # Exit status: the logged block's own (0 pushed or nothing to push; 3 not on
@@ -19,8 +19,8 @@
 CLONE=${1:?clone path}
 OUT=${2:?receipt dir}
 OPS=$(cd "$(dirname "$0")" && pwd)
-CAMPAIGN=${RUN_CAMPAIGN:-}
-case "$OUT" in */receipts/*) CAMPAIGN=${CAMPAIGN:-${OUT%%/receipts/*}} ;; esac
+CAPTAIN=${RUN_CAPTAIN:-}
+case "$OUT" in */receipts/*) CAPTAIN=${CAPTAIN:-${OUT%%/receipts/*}} ;; esac
 mkdir -p "$OUT"
 cd "$CLONE" || exit 2
 LOG=$OUT/push.log
@@ -71,6 +71,6 @@ LOG=$OUT/push.log
     exit "$PUSH_EXIT"
 } 2>&1 | tee -a "$LOG"
 STATUS=${PIPESTATUS[0]}
-python3 "$OPS/filter_log.py" --clone "$CLONE" --campaign "$CAMPAIGN" "$LOG"
+python3 "$OPS/filter_log.py" --clone "$CLONE" --captain "$CAPTAIN" "$LOG"
 echo "push_landing exit $STATUS (0 pushed or nothing to push; 3, 4, 5 refused; otherwise the push's own exit)"
 exit "$STATUS"

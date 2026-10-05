@@ -29,7 +29,7 @@ statement/attribution was a fidelity subject. Its statement occupies original
 offsets 2106–2289. Other catalog hooks were not audited.
 
 The only consumer is
-`math/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`.
+`wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`.
 Only original inclusive lines 440–449 at the same revision were read: offsets
 23206–23915. Its prefix at offsets 23206–23802 was the source-attribution
 subject; the remainder was application context. No other consumer lines or

@@ -419,7 +419,7 @@ proof and computational prerequisites have not been verified.
 
 ## Clause-by-clause comparison with the L579 citation
 
-The [pillai_source_pass citation](../../math/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index.md)
+The [pillai_source_pass citation](../../wiki/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index.md)
 names these results as bounds and finished censuses. The comparison here is
 limited to its six-line passage, lines 57–62 as of 2026-09-14.
 The whole consumer and its mathematical argument are not assessed. Each

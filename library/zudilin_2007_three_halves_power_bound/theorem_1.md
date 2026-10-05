@@ -109,11 +109,11 @@ verification, consumer-application verdict or tier promotion.
 
 ## Historical corpus use
 
-The [[../math/theory/g0_cycles/L229_w92_window/obstruction_map|m = 92 obstruction map]]
+The [[../wiki/theory/g0_cycles/L229_w92_window/obstruction_map|m = 92 obstruction map]]
 records the exponential fractional-parts family as dead for \(m\ge2\)
 in its stated setting. Its table excerpt explicitly names and links this paper
 as a historical specimen, qualified as author-checked statement only with
-independent source fidelity pending at the reviewed pin. The [[../math/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index|L529 demand-law discussion]]
+independent source fidelity pending at the reviewed pin. The [[../wiki/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index|L529 demand-law discussion]]
 disclaims improvement of published Habsieger/Zudilin floors.
 
 These references do not establish that either consumer applies Theorem 1's

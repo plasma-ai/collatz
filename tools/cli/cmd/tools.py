@@ -120,19 +120,27 @@ def reflint(app: typer.Typer) -> typer.Typer:
     ) -> None:
         """Lint every reference surface of the repository.
 
-        Checks six surfaces: relative markdown path references resolve
+        Checks seven surfaces: relative markdown path references resolve
         (including plain cross-root links); wikilinks under the wiki
         roots resolve to a page or asset; generated files regenerate
         to an empty diff (the ledger scan's claim-frontmatter findings
         surface here); every `depends_on` id names an existing claim;
         the claim surface and the Lean manifest name each other
         exactly and agree on the compiler assumption (skipped with a
-        note while lean/ is absent); and every tracked or non-ignored
+        note while lean/ is absent); every tracked or non-ignored
         untracked text file is free of machine-local references (home
         paths, the private temp root, paths into another checkout's
         `.fractal/` or `.worktrees/` tree; those two trees are
-        themselves exempt and noted). Scripts should branch on the
-        exit code rather than parse the findings (0 clean, 1 findings).
+        themselves exempt and noted); and every tracked or non-ignored
+        untracked text file outside the retained copies and the records
+        listed in the linter is free of retired conventions paths (the
+        thirteen conventions pages and the `nodes/` folder under the
+        folder they left on 2026-10-05, now the mathematics root, in a
+        plain path, a relative link or a wikilink; the dated note's
+        marker block is skipped, and no `<name>.md` page or `nodes/`
+        folder at the top of that root may take one of the names).
+        Scripts should branch on the exit code rather than parse the
+        findings (0 clean, 1 findings).
         """
         # resolve the repository root
         root = resolve_root(path)
@@ -163,7 +171,7 @@ def display_gate(app: typer.Typer) -> typer.Typer:
     ) -> None:
         """Gate rational and registered irrational decimal displays.
 
-        Recursively scans every `.md` and `.py` file under `math/` and
+        Recursively scans every `.md` and `.py` file under `wiki/` and
         `library/`,
         reports each parsed rational display with its original source
         line and exact direction, and verifies the registered repaired
@@ -603,7 +611,7 @@ def screen(app: typer.Typer) -> typer.Typer:
         """Screen a candidate branch before it merges.
 
         The integration gate's runnable carrier
-        (wiki/integration_gate.md): resolves the hashes, rehearses the
+        (docs/integration_gate.md): resolves the hashes, rehearses the
         merge in a scratch worktree, prints one verdict line per check
         and a final verdict. Exit 0 iff no BLOCK and the baseline
         holds; FLAGs report for a reader's ruling and never block by
@@ -679,12 +687,13 @@ def install_hooks(app: typer.Typer) -> typer.Typer:
         """Install the repo-local git hooks (the pre-push backstop).
 
         Writes `.git/hooks/pre-push` to reject pushed tips containing
-        runtime records: `.worktrees/`, `tmp/`, and `math/tmp/`
+        runtime records: `.worktrees/`, `tmp/`, and `wiki/tmp/`
         whole, and under `.fractal/` the names Fractal's exclude
         template hides plus every estate path outside its commit
-        pipeline's record allowlist, so tracked node seeds publish
-        while runtime state cannot. Clean contribution branches may
-        be pushed. The guard checks each tip's tree, not its history.
+        pipeline's record allowlist (the project's settings file
+        `.fractal/.settings.json` is the one record directly under
+        it), so tracked node seeds publish while runtime state
+        cannot. Clean contribution branches may be pushed. The guard checks each tip's tree, not its history.
         The hook then hands the pushed refs to `git lfs pre-push`,
         which uploads the objects behind the PDF pointers, and fails
         the push with exit 2 when git-lfs is not installed.

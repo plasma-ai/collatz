@@ -45,18 +45,18 @@ the p-adic distance between two integral powers of algebraic numbers --
 the p-adic analog of Laurent's two-logarithm papers, with numerical
 constants roughly twenty times sharper than the prior p-adic record.
 Named verbatim by
-[[../math/research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder/_index|L75's
+[[../wiki/research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder/_index|L75's
 bhv-primitive-ladder door, whose smoothness cap wants exactly this
 paper's 24 p/(log p)^2 quadratic bound at the pair (2, 3)]] --
 candidate machinery for that open door. Theorem 3 and Corollary 1 are
-consumed through [[../math/theory/g1_tower/L591_linear_forms_import_row/_index|L591's
+consumed through [[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591's
 import interface]], which records their statement transcription and
 specialization. Held also as
 the specialized two-variable instrument for
-[[../math/research/g1_tower/break_rewrite_dissolved_l379/doors/break_ledger/_index|g1's
+[[../wiki/research/g1_tower/break_rewrite_dissolved_l379/doors/break_ledger/_index|g1's
 break-ledger door, whose deficit-funding object is a sum of
 v_2(3^{d_i} m_i - 1) terms]] and
-[[../math/research/g1_tower/shared_break_ledger_l428/doors/demand_rate_law/_index|L428's
+[[../wiki/research/g1_tower/shared_break_ledger_l428/doors/demand_rate_law/_index|L428's
 demand-rate-law door, which shares that object across the cycle and
 divergence lanes]] -- two-variable p-adic forms where specialized
 two-log constants beat the held Yu-genre bound

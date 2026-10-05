@@ -14,12 +14,12 @@ import Collatz.Wall.L175_WindowedFormatInfeasibility.GammaFacts
 /-!
 # L175: the successor theorem -- C1 = 0 infeasible at every q ≥ 100663/10^5
 
-Claim card `math/theory/wall/format/L175_windowed_format_infeasibility/`
-(ledger row L175 in `math/lemmas.md`; machine leg the card's
+Claim card `wiki/theory/wall/format/L175_windowed_format_infeasibility/`
+(ledger row L175 in `wiki/lemmas.md`; machine leg the card's
 `evidence/main.py`).  Everything is stated against the (T3R) objects
 of `Windows.lean` (`winTransfer`, `T3RFeasible`, `feasSet`, `gammaW`,
 `gammaZ` -- the format definitions of claim L160,
-`math/theory/wall/format/L160_windowed_format_recomputation/`); the
+`wiki/theory/wall/format/L160_windowed_format_recomputation/`); the
 L160-side facts consumed here are proved in `Certificates.lean` and
 `GammaFacts.lean`.
 
@@ -81,7 +81,7 @@ anywhere.
 
 The packaged theorem is `Collatz.L175.claim`; its statement-level
 defs resolve to the format definitions of `Windows.lean`, no local
-shadowing.  The ledger row (`math/lemmas.md` row L175) records the
+shadowing.  The ledger row (`wiki/lemmas.md` row L175) records the
 claim's current tier.
 -/
 

@@ -189,7 +189,7 @@ pages, and whether it is that copy was not checked.
 
 The corpus consumes the theorem on research pages only, at the ramp
 lead's standing, never as a claim input.
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
 names the paper as the companion contact of its 1989 import and, in its
 measure-strength companion section, transcribes Theorem 1 at D = 1 and
 instantiates it at (s, r, p) = (2, 3, 2): γ = 1 − log 2/log 3, certified
@@ -197,11 +197,11 @@ below Γ(1) by 3^89 < 2^144 and 199² < 5·89², θ ≈ 48.93, a quantitative
 second print for its single-value exclusion; the window and the exponent
 are the print's formulas at these values, and the certificates and the
 decimal are the lead's arithmetic, not redone here. Its
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/literature|literature audit]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/literature|literature audit]]
 records that the paper was located through
 [[vaananen_2009_arithmetic_properties_qseries/_index|Väänänen's 2009 survey]]
 and was, when that audit was written, not fetched.
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
 names it as the D-point p-adic measure under Γ(D, 0) via Stihl's Padé
 approximants and poses its surcharge question — whether the finite-place
 exponent carries the 1989 SATZ's δ(p) = 1 — with the paper treated as
@@ -209,14 +209,14 @@ walled; the print states the exponent as 1 + θ(D, 0, γ) (above), and the
 route's own reading was not redone against it. Its 1 + θ, with
 μ = 1 + θ + ε ≈ 49 at the constant-gap family, is the print's θ(γ, 1) at
 γ = 1 − log 2/log 3.
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|qdifference_window_correction]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|qdifference_window_correction]]
 and
-[[../math/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|qdiff_tschakaloff_transposition]]
+[[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|qdiff_tschakaloff_transposition]]
 cite the same θ ≈ 48.93 instance as a published p-adic golden-window
 print on the theta ladder at (3, 2);
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window]]
 lists the D-point statement in its three-print wall;
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
 records it as prior art for its THEOREM QP and instantiates Theorem 1 at
 D = 1 at q = 128/243, p = 2, whose hypotheses (s, r) = 1, r > 0, |s| > 1,
 2 | s are the print's and whose window γ = 1 − 7/(5 log₂ 3) is the
@@ -224,7 +224,7 @@ print's (2) at these values, certified by 3^4 < 2^9 and 101² > 5·45²
 (its arithmetic); the linear independence of 1 and f(γ_1) over Q it
 draws is the immediate consequence of a positive lower bound for every
 non-zero integer pair, not a separately printed statement; and
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/doors/steady_drift_lift_forcing/_index|steady_drift_lift_forcing]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/steady_drift_lift_forcing/_index|steady_drift_lift_forcing]]
 repeats the prior-art placement. The theorem numbering and printed pages
 the consumers cite are the print's. The consumer sentences carry this
 reading.

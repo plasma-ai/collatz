@@ -69,7 +69,7 @@ S-units from them. The Remark on page 466 replaces "two" by "one" when
 α_1 = α_2 and the solutions (x, y), (y, x) are not distinguished.
 
 In the corpus the
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check
 lead]] names this proof pattern — a vanishing S-unit sum built from
 hypothetical solutions, an exhaustive proper-subsum census, and Evertse 1984
 applied face by face — as a published contact that any novelty language on

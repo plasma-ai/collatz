@@ -37,7 +37,7 @@ study of when a function admits complete complex/analytic iterates
 (a family f^t interpolating the integer iterates). The classical
 starting point for any continuous-iteration approach. Hook
 prospective — the corpus's live continuous-iteration front is
-[[../math/theory/wall/smooth_flow/_index|the smooth-flow family, where L177's
+[[../wiki/theory/wall/smooth_flow/_index|the smooth-flow family, where L177's
 flow-embedding criterion decides real-analytic interpolation for
 the Chamberland extension]], and no page there consumes this paper
 yet.

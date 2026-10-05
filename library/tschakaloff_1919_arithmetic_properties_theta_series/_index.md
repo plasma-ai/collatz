@@ -148,7 +148,7 @@ the two-term relation A Φ(0, a) + B Φ(α, a) = 0, that is irrationality,
 and the article has no Satz beyond I and II.
 
 **Hooks.**
-[[../math/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|L601's qdiff_tschakaloff_transposition lead]]
+[[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|L601's qdiff_tschakaloff_transposition lead]]
 lists the paper as its item T2, carried through Zudilin's attribution
 and recorded there as claims checked here and not consumed by the lead,
 which uses Zudilin's re-proof (its T1); its bibliographic line, Math. Ann. 80 (1919) 62–74, matches
@@ -158,14 +158,14 @@ Bundschuh 1974 alone. Its sentence that Zudilin's approximants are
 Tschakaloff's own is Zudilin's attribution; the print's linear form is
 the one described above, and whether it coincides with Zudilin's
 displays (3)–(10) under a change of parameters was not checked here.
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|L527's qdifference_window_correction lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|L527's qdifference_window_correction lead]]
 transcribes Zudilin's theorem, the window γ < γ_0 with a measure, and
 records the construction as credited by Zudilin to Tschakaloff 1919 and
 Bundschuh 1974 (Satz 2); the print agrees on the window, (13)–(14), and
 on the Archimedean setting with nonzero rational x, and carries no
 measure: Satz I is a bare irrationality statement, and the quantitative
 form is Bundschuh's.
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/cut_criterion_wall/_index|The cut_criterion_wall lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/cut_criterion_wall/_index|The cut_criterion_wall lead]]
 names the pair as the source of the golden window ω < φ to which its
 two-form fence is corrected; the print's window is (14), which is
 ω < φ in the window-correction lead's dictionary. The

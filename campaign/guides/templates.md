@@ -77,7 +77,7 @@ existing node. Keep the resulting node history private under [[runtime]].
 
 Stations retain the installed harness's native instructions. Shared guidance
 lives in root [AGENTS](../../AGENTS.md) and the
-[repository wiki](../../wiki/_index.md); [Campaign AGENTS](../AGENTS.md) and
+[repository guidance](../../docs/_index.md); [Campaign AGENTS](../AGENTS.md) and
 these guides own the optional workflow. Do not replace the native base through
 `model_instructions_file` or duplicate these documents in
 `developer_instructions`. Retain the minimal station agent configs: omitting a

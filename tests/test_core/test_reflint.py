@@ -36,29 +36,33 @@ __all__ = [
     'test_revision_anchored_node_paths_are_still_findings',
     'test_generic_runtime_roots_are_portable_documentation',
     'test_depends_on_ids_must_name_existing_claims',
+    'test_retired_conventions_paths_are_findings_outside_listed_records',
+    'test_swap_note_markers_belong_to_the_verification_guide_alone',
+    'test_reserved_conventions_names_at_the_mathematics_root_are_findings',
+    'test_inline_markdown_links_are_checked_outside_the_wiki_roots',
 ]
 
 
 @pytest.fixture
 def repo(tmp_path: pathlib.Path) -> pathlib.Path:
-    """Build a minimal healthy repository: math and wiki roots, current ledger."""
+    """Build a minimal healthy repository: the mathematics and conventions roots (wiki/ and docs/), current ledger."""
     # build the two wiki roots with a cross-root link each way
     write_page(
-        tmp_path / 'wiki' / 'anatomy.md',
+        tmp_path / 'docs' / 'anatomy.md',
         '# anatomy',
         '',
-        'Claims live in [math](../math/lemmas.md).',
+        'Claims live in [math](../wiki/lemmas.md).',
     )
-    write_claim(tmp_path / 'math', 'wall', 1, 'first')
+    write_claim(tmp_path / 'wiki', 'wall', 1, 'first')
     write_page(
-        tmp_path / 'math' / 'theory' / 'wall' / 'L1_first' / '_proof.md',
+        tmp_path / 'wiki' / 'theory' / 'wall' / 'L1_first' / '_proof.md',
         '# proof',
         '',
-        'The law is [anatomy](../../../../wiki/anatomy.md); see the',
+        'The law is [anatomy](../../../../docs/anatomy.md); see the',
         '[statement](_index.md) and the [ledger](../../../lemmas.md).',
     )
     # generate the current ledger
-    write_views(tmp_path / 'math')
+    write_views(tmp_path / 'wiki')
     return tmp_path
 
 
@@ -117,10 +121,10 @@ def test_reference_checks_remain_available_without_git(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     """Test missing Git preserves read-only findings and names the skipped sweep."""
-    write_page(repo / 'wiki' / 'broken.md', 'See [missing](absent.md).')
+    write_page(repo / 'docs' / 'broken.md', 'See [missing](absent.md).')
     monkeypatch.setenv('PATH', str(repo / 'no-executables'))
     report = lint_references(repo)
-    assert "wiki/broken.md:1: broken reference 'absent.md'" in report.issues
+    assert "docs/broken.md:1: broken reference 'absent.md'" in report.issues
     assert 'git unavailable; machine-local sweep skipped' in report.notes
     assert 'not a git checkout; machine-local sweep skipped' not in report.notes
 
@@ -129,23 +133,23 @@ def test_broken_and_absolute_references_are_findings(repo: pathlib.Path) -> None
     """Test that unresolvable and absolute targets report file:line findings."""
     # add a page with one broken, one absolute, and one anchored-broken link
     write_page(
-        repo / 'wiki' / 'method.md',
+        repo / 'docs' / 'method.md',
         '# method',
         '',
         'See [missing](no_such_page.md) for nothing.',
         '',
         'See [absolute](/etc/hosts) for leakage.',
-        'See [anchored](../math/nope.md#section) for anchors.',
+        'See [anchored](../wiki/nope.md#section) for anchors.',
     )
     report = lint_references(repo)
     assert report.clean is False
     issue_count = len(report.issues)
     assert issue_count == 3, report.issues
     # findings carry the file, line, and offending target
-    assert "wiki/method.md:3: broken reference 'no_such_page.md'" in report.issues
-    assert "wiki/method.md:5: absolute path reference '/etc/hosts'" in report.issues
+    assert "docs/method.md:3: broken reference 'no_such_page.md'" in report.issues
+    assert "docs/method.md:5: absolute path reference '/etc/hosts'" in report.issues
     assert (
-        "wiki/method.md:6: broken reference '../math/nope.md#section'" in report.issues
+        "docs/method.md:6: broken reference '../wiki/nope.md#section'" in report.issues
     )
 
 
@@ -153,7 +157,7 @@ def test_code_blocks_and_external_targets_never_count(repo: pathlib.Path) -> Non
     """Test that fenced blocks, inline code, anchors, and URLs are out of scope."""
     # add a page whose only link-shaped text is exempt
     write_page(
-        repo / 'wiki' / 'examples.md',
+        repo / 'docs' / 'examples.md',
         '# examples',
         '',
         'Visit [the site](https://example.org) or [mail us](mailto:a@b.c).',
@@ -173,13 +177,13 @@ def test_dangling_wikilinks_are_findings(repo: pathlib.Path) -> None:
     """Test that unresolvable wikilink targets report file:line findings."""
     # a sibling page, an asset, and an extensionless artifact for the
     # resolving links to arrive at
-    write_page(repo / 'wiki' / 'notes' / 'sibling.md', '# sibling')
-    (repo / 'wiki' / 'notes' / 'chart.pdf').write_text('stub', encoding='utf-8')
-    (repo / 'wiki' / 'notes' / 'lean-toolchain').write_text('stub', encoding='utf-8')
+    write_page(repo / 'docs' / 'notes' / 'sibling.md', '# sibling')
+    (repo / 'docs' / 'notes' / 'chart.pdf').write_text('stub', encoding='utf-8')
+    (repo / 'docs' / 'notes' / 'lean-toolchain').write_text('stub', encoding='utf-8')
     # one page linking every form: root- and page-relative, labeled
     # (plain and table-escaped pipes), anchored, asset, and dangling
     write_page(
-        repo / 'wiki' / 'notes' / 'method.md',
+        repo / 'docs' / 'notes' / 'method.md',
         '# method',
         '',
         'The law is [[anatomy]]; see [[anatomy#tiers|the tiers]] and',
@@ -200,12 +204,12 @@ def test_dangling_wikilinks_are_findings(repo: pathlib.Path) -> None:
     issue_count = len(report.issues)
     assert issue_count == 3, report.issues
     # findings carry the file, line, and offending target
-    assert "wiki/notes/method.md:14: dangling wikilink 'no_such_page'" in report.issues
+    assert "docs/notes/method.md:14: dangling wikilink 'no_such_page'" in report.issues
     assert (
-        "wiki/notes/method.md:14: dangling wikilink 'notes/gone.pdf'" in report.issues
+        "docs/notes/method.md:14: dangling wikilink 'notes/gone.pdf'" in report.issues
     )
     # an extensionless target naming no page AND no artifact still flags
-    assert "wiki/notes/method.md:11: dangling wikilink 'notes/NOTICE'" in report.issues
+    assert "docs/notes/method.md:11: dangling wikilink 'notes/NOTICE'" in report.issues
 
 
 def test_wikilink_code_and_placeholder_targets_never_count(
@@ -214,10 +218,10 @@ def test_wikilink_code_and_placeholder_targets_never_count(
     """Test that fenced blocks, inline code, and placeholders are out of scope."""
     # add a page whose only wikilink-shaped text is exempt
     write_page(
-        repo / 'wiki' / 'examples.md',
+        repo / 'docs' / 'examples.md',
         '# examples',
         '',
-        'A door row names [[math/…/L9_missing/_index]] by placeholder,',
+        'A door row names [[wiki/…/L9_missing/_index]] by placeholder,',
         'and a recipe names [[<area>/<claim>/_index]] by slot.',
         '',
         '```markdown',
@@ -265,7 +269,7 @@ def test_library_canonicals_are_outside_the_markdown_sweeps(
 def test_retained_copies_are_outside_the_wikilink_sweep(repo: pathlib.Path) -> None:
     """Test a retained copy's dangling wikilinks never count while its record's do."""
     # a verification record beside two retained copies of the examined pages
-    verify = repo / 'math' / 'theory' / 'wall' / 'L1_first' / 'evidence' / 'verify'
+    verify = repo / 'wiki' / 'theory' / 'wall' / 'L1_first' / 'evidence' / 'verify'
     write_page(
         verify / 'assets' / 'subject' / 'page.md', '# Retained', '', 'See [[gone]].'
     )
@@ -273,7 +277,7 @@ def test_retained_copies_are_outside_the_wikilink_sweep(repo: pathlib.Path) -> N
     write_page(verify / 'review.md', '# Review', '', 'See [[absent]].')
     report = lint_references(repo)
     assert report.issues == (
-        "math/theory/wall/L1_first/evidence/verify/review.md:3: dangling wikilink 'absent'",
+        "wiki/theory/wall/L1_first/evidence/verify/review.md:3: dangling wikilink 'absent'",
     )
 
 
@@ -291,7 +295,7 @@ def test_wikilinks_with_bracketed_and_wrapped_labels(
 ) -> None:
     """Mathematical brackets in labels never hide a missing link target."""
     write_page(
-        repo / 'wiki' / 'bracketed.md',
+        repo / 'docs' / 'bracketed.md',
         '# Bracketed labels',
         '',
         f'[[anatomy#tiers{separator}{label}]] and '
@@ -301,8 +305,8 @@ def test_wikilinks_with_bracketed_and_wrapped_labels(
     missing_line = 3 + label.count('\n')
     last_line = 3 + 2 * label.count('\n')
     assert report.issues == (
-        f"wiki/bracketed.md:{missing_line}: dangling wikilink 'missing'",
-        f"wiki/bracketed.md:{last_line}: dangling wikilink 'another_missing'",
+        f"docs/bracketed.md:{missing_line}: dangling wikilink 'missing'",
+        f"docs/bracketed.md:{last_line}: dangling wikilink 'another_missing'",
     )
 
 
@@ -311,51 +315,51 @@ def test_generated_views_must_regenerate_to_an_empty_diff(
 ) -> None:
     """Test that a missing or stale view is a finding, by name, until regenerated."""
     # a grown corpus leaves both views stale, each its own finding
-    write_claim(repo / 'math', 'wall', 2, 'second')
+    write_claim(repo / 'wiki', 'wall', 2, 'second')
     report = lint_references(repo)
     assert report.issues == (
-        'math/lemmas.md:1: stale generated ledger (run `collatz ledger`)',
-        'math/standing.md:1: stale generated standing view (run `collatz ledger`)',
+        'wiki/lemmas.md:1: stale generated ledger (run `collatz ledger`)',
+        'wiki/standing.md:1: stale generated standing view (run `collatz ledger`)',
     )
     # a missing ledger is a finding too
-    (repo / 'math' / 'lemmas.md').unlink()
+    (repo / 'wiki' / 'lemmas.md').unlink()
     report = lint_references(repo)
     assert (
-        'math/lemmas.md:1: missing generated ledger (run `collatz ledger`)'
+        'wiki/lemmas.md:1: missing generated ledger (run `collatz ledger`)'
         in report.issues
     )
     # regeneration clears both
-    write_views(repo / 'math')
+    write_views(repo / 'wiki')
     report = lint_references(repo)
     assert report.clean is True, report.issues
     # a hand edit to the standing view alone is its own finding
-    standing = repo / 'math' / 'standing.md'
+    standing = repo / 'wiki' / 'standing.md'
     standing.write_text(
         standing.read_text(encoding='utf-8') + 'hand edit\n', encoding='utf-8'
     )
     report = lint_references(repo)
     assert report.issues == (
-        'math/standing.md:1: stale generated standing view (run `collatz ledger`)',
+        'wiki/standing.md:1: stale generated standing view (run `collatz ledger`)',
     )
     # so is a missing standing view
     standing.unlink()
     report = lint_references(repo)
     assert report.issues == (
-        'math/standing.md:1: missing generated standing view (run `collatz ledger`)',
+        'wiki/standing.md:1: missing generated standing view (run `collatz ledger`)',
     )
-    write_views(repo / 'math')
+    write_views(repo / 'wiki')
     # a malformed claim surfaces as findings instead of a crash
-    write_claim(repo / 'math', 'wall', 3, 'broken', status='wrong')
+    write_claim(repo / 'wiki', 'wall', 3, 'broken', status='wrong')
     report = lint_references(repo)
     assert any(
-        "math/theory/wall/L3_broken/_index.md: invalid status 'wrong'" in issue
+        "wiki/theory/wall/L3_broken/_index.md: invalid status 'wrong'" in issue
         for issue in report.issues
     ), report.issues
 
 
 def test_research_has_no_required_ladder_taxonomy(repo: pathlib.Path) -> None:
     """Research accepts free-form pages and optional topic folders."""
-    research = repo / 'math' / 'research' / 'wall' / 'question_l1'
+    research = repo / 'wiki' / 'research' / 'wall' / 'question_l1'
     write_page(
         research / 'notes.md', '# An unfinished approach', '', 'A useful question.'
     )
@@ -371,13 +375,13 @@ def test_lean_manifest_and_tier_two_claims_name_each_other(
 ) -> None:
     """Test the two-way check between tier-2 claims and the lean manifest."""
     # promote the claim to tier 2 and stand up a lean corpus
-    claim_index = repo / 'math' / 'theory' / 'wall' / 'L1_first' / '_index.md'
+    claim_index = repo / 'wiki' / 'theory' / 'wall' / 'L1_first' / '_index.md'
     content = claim_index.read_text(encoding='utf-8')
     content = content.replace(
         'status: open', 'status: proved\ntier: 2\nlean: Collatz.L1.claim'
     )
     claim_index.write_text(content, encoding='utf-8')
-    write_views(repo / 'math')
+    write_views(repo / 'wiki')
     (repo / 'lean').mkdir()
     # a lean corpus without its manifest is a finding
     report = lint_references(repo)
@@ -478,9 +482,9 @@ def test_manifest_kernel_dependencies_must_be_disclosed(
     """Test that manifest-recorded kernel dependencies appear in depends_on."""
     # two proved claims (plus a third for over-disclosure); L2's kernel
     # proof consumes L1 per the manifest
-    write_claim(tmp_path / 'math', 'wall', 3, 'third')
+    write_claim(tmp_path / 'wiki', 'wall', 3, 'third')
     write_claim(
-        tmp_path / 'math',
+        tmp_path / 'wiki',
         'wall',
         1,
         'first',
@@ -488,7 +492,7 @@ def test_manifest_kernel_dependencies_must_be_disclosed(
         lean='Collatz.L1.claim',
     )
     write_claim(
-        tmp_path / 'math',
+        tmp_path / 'wiki',
         'wall',
         2,
         'second',
@@ -496,7 +500,7 @@ def test_manifest_kernel_dependencies_must_be_disclosed(
         lean='Collatz.L2.claim',
         depends_on=page_deps or None,
     )
-    write_views(tmp_path / 'math')
+    write_views(tmp_path / 'wiki')
     # the manifest records both surfaces and L2's kernel dependencies
     (tmp_path / 'lean').mkdir()
     (tmp_path / 'lean' / 'Manifest.json').write_text(
@@ -606,8 +610,8 @@ def test_manifest_surface_joins_coherently_with_claim_status(
 ) -> None:
     """Test that surfaced claims must exist, pin, and match their status."""
     # build one claim, its current ledger, and the declared manifest surface
-    write_claim(tmp_path / 'math', 'wall', 1, 'first', status=status, lean=lean)
-    write_views(tmp_path / 'math')
+    write_claim(tmp_path / 'wiki', 'wall', 1, 'first', status=status, lean=lean)
+    write_views(tmp_path / 'wiki')
     (tmp_path / 'lean').mkdir()
     names = [f'Collatz.L1.{leaf}' for leaf in declared]
     row = {'id': 'L1', 'compiler': [], 'depends': []}
@@ -707,7 +711,7 @@ def test_manifest_compiler_axioms_and_the_card_key_require_each_other(
     """Test the two-way join between a row's compiler list and assumes: compiler."""
     # one proved tier-2 claim pinned to its manifested claim declaration
     write_claim(
-        tmp_path / 'math',
+        tmp_path / 'wiki',
         'wall',
         1,
         'first',
@@ -716,7 +720,7 @@ def test_manifest_compiler_axioms_and_the_card_key_require_each_other(
         assumes=assumes,
         lean='Collatz.L1.claim',
     )
-    write_views(tmp_path / 'math')
+    write_views(tmp_path / 'wiki')
     rows = [] if row is None else [{'id': 'L1', 'depends': [], **row}]
     write_manifest(tmp_path, ['Collatz.L1.statement', 'Collatz.L1.claim'], *rows)
     # the card and the row agree, or the findings name the card or the manifest
@@ -728,7 +732,7 @@ def test_manifest_compiler_axioms_and_the_card_key_require_each_other(
     elif issue.startswith('lean/'):
         assert report.issues == (issue,)
     else:
-        assert report.issues == (f'math/theory/wall/L1_first/_index.md:1: {issue}',)
+        assert report.issues == (f'wiki/theory/wall/L1_first/_index.md:1: {issue}',)
 
 
 @pytest.mark.parametrize(
@@ -753,7 +757,7 @@ def test_compiler_assumption_is_independent_of_tier_and_status(
     """Test that a keyed card and its compiler axiom lint clean at every tier."""
     # one claim pinned to its own proof declaration, whose row lists the axiom
     write_claim(
-        tmp_path / 'math',
+        tmp_path / 'wiki',
         'wall',
         1,
         'first',
@@ -762,7 +766,7 @@ def test_compiler_assumption_is_independent_of_tier_and_status(
         assumes='compiler',
         lean=f'Collatz.L1.{role}',
     )
-    write_views(tmp_path / 'math')
+    write_views(tmp_path / 'wiki')
     write_manifest(
         tmp_path,
         ['Collatz.L1.statement', f'Collatz.L1.{role}'],
@@ -804,19 +808,19 @@ def test_machine_local_references_are_findings_in_tracked_files(
     node = '.frac' + 'tal/main.example.node/memory/state.md'
     temp = '/priv' + 'ate/tmp/scratch.json'
     write_page(
-        repo / 'math' / 'theory' / 'wall' / 'L1_first' / 'notes.md',
+        repo / 'wiki' / 'theory' / 'wall' / 'L1_first' / 'notes.md',
         '# notes',
         '',
         f'The driver ran from `{home}` reading {node}',
         f'with scratch at {temp}.',
     )
     # unmasked: a code fence hides nothing from this sweep
-    (repo / 'math' / 'theory' / 'wall' / 'L1_first' / 'driver.py').write_text(
+    (repo / 'wiki' / 'theory' / 'wall' / 'L1_first' / 'driver.py').write_text(
         f'WT = "{home}"\n', encoding='utf-8'
     )
     # generic harness mentions never count: no dotted node path, no finding
     write_page(
-        repo / 'wiki' / 'harness.md',
+        repo / 'docs' / 'harness.md',
         '# harness',
         '',
         'Node estates live across their own directories; the harness',
@@ -834,8 +838,8 @@ def test_machine_local_references_are_findings_in_tracked_files(
 def test_unstaged_moves_and_new_pages_are_checked(repo: pathlib.Path) -> None:
     """New destinations are checked while ignored scratch and deletions are not."""
     _init_git(repo)
-    original = repo / 'wiki' / 'anatomy.md'
-    moved = repo / 'wiki' / 'conventions.md'
+    original = repo / 'docs' / 'anatomy.md'
+    moved = repo / 'docs' / 'conventions.md'
     original.rename(moved)
     local = '/Use' + 'rs/someone/project'
     write_page(repo / 'scripts' / 'new.md', '# Helper', '', f'Read `{local}`.')
@@ -852,7 +856,7 @@ def test_unstaged_moves_and_new_pages_are_checked(repo: pathlib.Path) -> None:
         'campaign/guides/guide.md:3: dangling wikilink' in i for i in report.issues
     )
     assert any(
-        'broken reference' in i and 'wiki/anatomy.md' in i for i in report.issues
+        'broken reference' in i and 'docs/anatomy.md' in i for i in report.issues
     )
     assert not any('tmp/notes.md' in i for i in report.issues)
 
@@ -884,11 +888,11 @@ def test_revision_anchored_node_paths_are_still_findings(
     """A `<rev>:` anchor cites a corpus path; it never launders a node path."""
     node = '.frac' + 'tal/main.example.verify/REPORT.md'
     write_page(
-        repo / 'math' / 'theory' / 'wall' / 'L1_first' / 'report.md',
+        repo / 'wiki' / 'theory' / 'wall' / 'L1_first' / 'report.md',
         '# report',
         '',
         "Recovered from the tree as it stood on 2026-07-27, where it was the verifier's",
-        'tracked REPORT.md; compare `git show <the tree as it stood on 2026-07-27>:math/theory/wall/L1_first/report.md`.',
+        'tracked REPORT.md; compare `git show <the tree as it stood on 2026-07-27>:wiki/theory/wall/L1_first/report.md`.',
         f'Recovered with `git show <the tree as it stood on 2026-07-27>:{node}`;',
         f'it lived at `{node}` on that date.',
     )
@@ -938,10 +942,161 @@ def test_generic_runtime_roots_are_portable_documentation(repo: pathlib.Path) ->
 
 def test_depends_on_ids_must_name_existing_claims(repo: pathlib.Path) -> None:
     """Test that a depends_on edge naming no existing claim is a finding."""
-    write_claim(repo / 'math', 'wall', 2, 'second', depends_on=['L1', 'L999'])
-    write_views(repo / 'math')
+    write_claim(repo / 'wiki', 'wall', 2, 'second', depends_on=['L1', 'L999'])
+    write_views(repo / 'wiki')
     report = lint_references(repo)
     assert any(
         'depends_on names no existing claim (L999)' in issue for issue in report.issues
     ), report.issues
     assert not any('(L1)' in issue for issue in report.issues)
+
+
+def test_retired_conventions_paths_are_findings_outside_listed_records(
+    repo: pathlib.Path,
+) -> None:
+    """Test the swap guard: a retired path counts in a page and a new record, not in kept history."""
+    # the retired paths and the kept names, spelled from parts so the swap's
+    # map and the guard's own sweep leave this file alone
+    retired = 'wiki' + '/anatomy.md'
+    nodes = 'wiki' + '/nodes/verify.md'
+    folder = 'wiki' + '/nodes/'
+    index = 'wiki' + '/_index.md'
+    bare = 'wiki' + '/'
+    climb = '../' + 'wiki' + '/verification'
+    linked = f'../{climb}.md'
+    claim = repo / MATH_DIR / 'theory' / 'wall' / 'L1_first'
+    # a page mentions one in prose, one in a code span, and the retired folder
+    write_page(
+        claim / 'notes.md',
+        '# notes',
+        '',
+        f'The law was {retired} before the swap;',
+        f'the records cite `{retired}` "Tiers" and `{nodes}`.',
+    )
+    # a library page reaches a retired page by a wikilink ending at the stem,
+    # at its label, at its fragment, at its escaped label in a table cell and
+    # with its extension; the mathematics folder behind the same climb is not one
+    write_page(
+        repo / 'library' / 'paper' / 'digest.md',
+        '# digest',
+        '',
+        f'See [[{climb}]] and [[{climb}|the law]] "Tiers"; the frontier',
+        f'is [[../{MATH_DIR}/research/frontiers]].',
+        f'The fragment [[{climb}#Tiers]] and the cell | [[{climb}\\|the law]] |',
+        f'and the page [[{climb}.md]] name it too.',
+    )
+    # a guide reaches one by an inline link; the mathematics index is not one
+    write_page(
+        repo / 'campaign' / 'guides' / 'guide.md',
+        '# guide',
+        '',
+        f'See [the law]({linked}) and [the index](../../{MATH_DIR}/_index.md).',
+    )
+    # a listed record and two retained copies keep the old paths as history;
+    # a record the list does not name is swept like any page
+    listed = 'theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/report.md'
+    verify = claim / 'evidence' / 'verify'
+    write_page(repo / MATH_DIR / listed, '# Report', '', f'Examined `{retired}`.')
+    write_page(verify / 'review.md', '# Review', '', f'Examined `{retired}`.')
+    write_page(verify / 'assets' / 'subject' / 'page.md', f'See `{retired}`.')
+    write_page(verify / 'frozen_subject' / 'page.md', f'See `{retired}`.')
+    # the dated note's block decodes them; the mathematics index and the
+    # bare root are not retired; a URL segment is never in boundary form
+    write_page(
+        repo / 'docs' / 'verification.md',
+        '# verification',
+        '',
+        '<!-- swap note 2026-10-05 -->',
+        f'On 2026-10-05 `{retired}` became `docs/anatomy.md`.',
+        '<!-- end swap note -->',
+        '',
+        f'The index is `{index}` under the bare `{bare}` root;',
+        f'see <https://example.org/{retired}> too.',
+    )
+    write_page(
+        repo / 'lean' / 'Notes.lean',
+        '-- [Wikipedia](https://en.wikipedia.org/wiki/Collatz_conjecture)',
+    )
+    report = lint_references(repo)
+    findings = [i for i in report.issues if 'retired conventions path' in i]
+    guide = 'campaign/guides/guide.md'
+    digest = 'library/paper/digest.md'
+    review = f'{MATH_DIR}/theory/wall/L1_first/evidence/verify/review.md'
+    where = f'{MATH_DIR}/theory/wall/L1_first/notes.md'
+    moved = '(the conventions moved to docs/ on 2026-10-05)'
+    assert findings == [
+        f'{guide}:3: retired conventions path {linked!r} {moved}',
+        f'{digest}:3: retired conventions path {climb!r} {moved}',
+        f'{digest}:3: retired conventions path {climb!r} {moved}',
+        f'{digest}:5: retired conventions path {climb!r} {moved}',
+        f'{digest}:5: retired conventions path {climb!r} {moved}',
+        f"{digest}:6: retired conventions path '{climb}.md' {moved}",
+        f'{review}:3: retired conventions path {retired!r} {moved}',
+        f'{where}:3: retired conventions path {retired!r} {moved}',
+        f'{where}:4: retired conventions path {retired!r} {moved}',
+        f'{where}:4: retired conventions path {folder!r} {moved}',
+    ], findings
+
+
+def test_swap_note_markers_belong_to_the_verification_guide_alone(
+    repo: pathlib.Path,
+) -> None:
+    """Test that a marker outside the guide, or an unpaired one in it, is a finding that hides nothing."""
+    retired = 'wiki' + '/anatomy.md'
+    # another page quotes the markers: both are findings and the path between
+    # them is swept
+    write_page(
+        repo / 'docs' / 'tools.md',
+        '# tools',
+        '',
+        '<!-- swap note 2026-10-05 -->',
+        f'`{retired}`',
+        '<!-- end swap note -->',
+    )
+    # the guide's note lacks its end marker: a finding, and the page is swept whole
+    write_page(
+        repo / 'docs' / 'verification.md',
+        '# verification',
+        '',
+        '<!-- swap note 2026-10-05 -->',
+        f'On 2026-10-05 `{retired}` became `docs/anatomy.md`.',
+    )
+    report = lint_references(repo)
+    findings = [
+        i for i in report.issues if 'marker' in i or 'retired conventions path' in i
+    ]
+    outside = 'swap note marker outside docs/verification.md (the markers belong to the dated note alone)'
+    moved = '(the conventions moved to docs/ on 2026-10-05)'
+    assert findings == [
+        f'docs/tools.md:3: {outside}',
+        f'docs/tools.md:4: retired conventions path {retired!r} {moved}',
+        f'docs/tools.md:5: {outside}',
+        'docs/verification.md: the dated note needs exactly one start marker and one end marker, in order',
+        f'docs/verification.md:4: retired conventions path {retired!r} {moved}',
+    ], findings
+
+
+def test_reserved_conventions_names_at_the_mathematics_root_are_findings(
+    repo: pathlib.Path,
+) -> None:
+    """Test that a mathematics page or folder taking a retired name is a finding."""
+    # the reserved names, spelled from parts (see above)
+    page = 'wiki' + '/verification.md'
+    folder = 'wiki' + '/nodes/'
+    write_page(repo / MATH_DIR / 'verification.md', '# verification')
+    write_page(repo / MATH_DIR / 'nodes' / 'verify.md', '# verify')
+    report = lint_references(repo)
+    reserved = [i for i in report.issues if 'reserved conventions name' in i]
+    taken = 'reserved conventions name at the top of the mathematics wiki'
+    moved = '(the conventions moved to docs/ on 2026-10-05)'
+    assert reserved == [f'{page}: {taken} {moved}', f'{folder}: {taken} {moved}']
+
+
+@pytest.mark.parametrize('name', ['README.md', 'campaign/guides/guide.md'])
+def test_inline_markdown_links_are_checked_outside_the_wiki_roots(
+    repo: pathlib.Path, name: str
+) -> None:
+    """Test that a broken inline link is a finding in the root and campaign pages."""
+    write_page(repo / name, '# page', '', 'See [missing](no_such_page.md).')
+    report = lint_references(repo)
+    assert f"{name}:3: broken reference 'no_such_page.md'" in report.issues

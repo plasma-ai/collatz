@@ -42,12 +42,12 @@ showing that a/b is a best approximation of the second kind of alpha; it was not
 checked here. The number alpha is the real number of Chapter II, represented by
 its finite or infinite continued fraction.
 
-[[../math/theory/g0_cycles/L3_cycle_product_identity/_proof|L3's proof of (iv)]]
+[[../wiki/theory/g0_cycles/L3_cycle_product_identity/_proof|L3's proof of (iv)]]
 cites "Legendre's criterion (classical; e.g. Khinchin, Continued
 Fractions, Theorem 19)" in exactly this form, for alpha = log_2 3 and the
 reduced form of n/k, and uses only this direction (a small error forces
 a convergent). On the research side
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
 quotes Borda's restatement "If ||n alpha|| < 1/(2n), then ... we have
 q_k | n" for q_k <= n < q_{k+1} with the pointer "Khinchin, Continued
 Fractions, p. 30"; that divisibility form is Borda's, and the pointer

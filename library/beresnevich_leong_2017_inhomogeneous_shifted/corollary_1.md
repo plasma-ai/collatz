@@ -50,7 +50,7 @@ that the farther of the two has reciprocal at most 4q_{K+1}. Theorem 1 itself
 rests on the full three distance theorem (Theorem 3) and was not read.
 
 Use.
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
 names the corollary as the shifted-target variant of its cumulative
 burst-energy floor — "Corollary 1 (all constants printed, all irrational
 α) + Cauchy–Schwarz, one log worse" — citing this file; the

@@ -55,7 +55,7 @@ then bounds max(h(x), h(y)) for every S-unit solution of
 computable; no numerical value was located on the pages read.
 
 In the corpus
-[[../math/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
+[[../wiki/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
 bounded-type hop-ceiling route]] reads the theorem, at the fixed odd pair
 (m, m′), depth offset d′ and S = {∞, 2, 3}, as a dichotomy for the slice's
 two-unknown equation m·x + (1 − m′·2^{d′})·y = 1, x = 3^d, y = 2^g: either at

@@ -211,7 +211,7 @@ bibliography card]]'s read-status sentence and the
 paper's read status at primary.
 
 **Hooks.**
-[[../math/research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|L564's
+[[../wiki/research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|L564's
 walk_prior_art_docket lead]] records the paper as the one direct
 prior-art hit for the backward walk W — the deterministic
 minimal-exponent backward walk, its death conjecture and the
@@ -219,7 +219,7 @@ ternary-automaton computability, read from Lagarias's bibliography-1
 annotation and carried at the annotation's hedge — and mints the
 citation obligation that any filing touching the walk system cites
 Banerji 1996;
-[[../math/research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation/_index|L564's
+[[../wiki/research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation/_index|L564's
 walk_survival_reformulation lead]] records the same correction to its
 prior-art record, with both branch formulas of the annotation checked
 against W, and keeps the walk-death question as prior art as a question

@@ -62,18 +62,18 @@ strict concavity of H gives H(x) ≥ ρx exactly for x ≤ r_H, whence (14).
 Not checked here.
 
 In the corpus,
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor/_index|L527's sustainable_class_residue_floor lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor/_index|L527's sustainable_class_residue_floor lead]]
 cites the theorem as the published entropy floor for ones-ratios
 r ≤ r_H ≈ 0.609 on distinct-term windows;
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/deficit_ceiling_reformulation/_index|the deficit_ceiling_reformulation route]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_ceiling_reformulation/_index|the deficit_ceiling_reformulation route]]
 prices its proved zone as disjoint from the divergence window r ≥ log₃ 2
 (note that (12) reaches r ≤ ρ^{-1} = log₃ 2 itself, with an exponent
 (1 − ρr)j that vanishes at that edge, while the LBH form (14) stops at
 r_H);
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]
 reads the proof's harmonic bound ∏(1 + 1/(3m_k)) ≤ j^{1/6} over distinct
 odd terms as the published sibling of its distinct-values telescope; and
-[[../math/research/wall/wallk/backward_walk_duality_certificates_l564/routes/minima_growth_law/_index|L564's minima_growth_law route]]
+[[../wiki/research/wall/wallk/backward_walk_duality_certificates_l564/routes/minima_growth_law/_index|L564's minima_growth_law route]]
 names the same harmonic control as the proved fragment whose drift term
 has no 3-adic analog. Cautions: the hypothesis that the j + 1 terms
 n, …, T^{(j)}(n) are distinct excludes every window through a cycle;

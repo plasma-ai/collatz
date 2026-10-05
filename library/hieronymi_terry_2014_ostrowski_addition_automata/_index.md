@@ -50,15 +50,15 @@ representations become automaton-decidable. All hooks prospective -- the adder
 is candidate tooling, consumed nowhere yet. The automaton substrate for g0's
 zero-bin question -- whether the residual corner word-class is regular at block
 granularity, posed by
-[[../math/research/g0_cycles/w92_window_l229/doors/zero_bin_automaton/_index|L229's
+[[../wiki/research/g0_cycles/w92_window_l229/doors/zero_bin_automaton/_index|L229's
 zero-bin-automaton door]] over corner words that are Sturmian/Ostrowski-shaped
-per [[../math/theory/g0_cycles/L120_achievable_set_parametrization/_index|L120's Sturmian
+per [[../wiki/theory/g0_cycles/L120_achievable_set_parametrization/_index|L120's Sturmian
 rung-word parametrization]] and
-[[../math/theory/g0_cycles/L86_rung_word_octave_law/_index|L86's octave law on characteristic
+[[../wiki/theory/g0_cycles/L86_rung_word_octave_law/_index|L86's octave law on characteristic
 Sturmian words]] -- and for
-[[../math/research/models_computation/congruence_covering_partition_l68/doors/ndk_growth_law/_index|the
+[[../wiki/research/models_computation/congruence_covering_partition_l68/doors/ndk_growth_law/_index|the
 models area's survivor-automaton growth-law door (L68), the program this adder
-is held for]], with [[../math/theory/models_computation/L21_fixed_level_obstruction/_index|its
+is held for]], with [[../wiki/theory/models_computation/L21_fixed_level_obstruction/_index|its
 Beatty dip law (L21), the staircase substrate beneath that program]].
 
 The canonical
@@ -94,7 +94,7 @@ convolution paragraph. These are unresolved reading obligations, not repaired
 definitions or source-proof findings.
 
 The exact citation in
-[[../math/theory/models_computation/L68_congruence_covering_partition/_index|L68's prospective shelf context]]
+[[../wiki/theory/models_computation/L68_congruence_covering_partition/_index|L68's prospective shelf context]]
 (lines 201–205 of the cited page as of 2026-09-12) calls this adder a held input
 for the named door, not grounding consumed by that page. No application or model
 bridge is established here. The other catalog hooks retain their unexamined

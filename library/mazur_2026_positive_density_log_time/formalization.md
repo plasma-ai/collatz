@@ -134,7 +134,7 @@ the native corpus project, not an external source checkout.
 
 ## Native counterpart and checking boundary
 
-[[../math/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]
+[[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]
 records the adapted theorem in
 `lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/`, using the
 repository's pinned toolchain and dependencies. It exposes the ordinary
@@ -178,7 +178,7 @@ to the paper and corrected source remains part of whole-statement fidelity.
 The adaptation retains the necessary source mathematics under one claim and
 organizes it into Basic, Syracuse, Fourier, Renewal, Mixing, Transfer,
 Selection, Counting, Time and Section8 families. The
-[[../math/theory/g2_divergence/L715_explicit_positive_density_log_time/_proof|native proof explanation]]
+[[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_proof|native proof explanation]]
 records the mathematical roles.
 
 The 383 mapped support modules retain a selected subset of the upstream

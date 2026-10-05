@@ -36,7 +36,7 @@ __all__ = [
 #: the environment variables the ops scripts read; a test sets the ones it needs
 OPS_VARIABLES = (
     'RUN_CLONE',
-    'RUN_CAMPAIGN',
+    'RUN_CAPTAIN',
     'RUN_REPO',
     'RUNAWAY_GUARD_LIMIT_GIB',
     'RUNAWAY_GUARD_EXEMPT',

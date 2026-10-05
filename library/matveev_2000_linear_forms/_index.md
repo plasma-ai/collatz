@@ -130,7 +130,7 @@ proved in either source.
 
 **Hooks.** Three kinds of corpus pages name this paper.
 
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/_index|L528's band_escape_entropy_pinch route]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/_index|L528's band_escape_entropy_pinch route]]
 is the one consumer that cites the print by label: link 2 of its chain (II)
 takes from Corollary 2.3 that |A ln 2 + B ln 3| ≥ C_0 max(|A|, |B|)^{−κ} for
 some C_0, κ > 0 and all integers A, B not both zero. The print supports
@@ -140,25 +140,25 @@ meets (2.4)) and B* = max(|A|, |B|), Corollary 2.3 gives
 be taken as C_1(2, 1) ln 2 ln 3 ≈ 5.7·10^8, and the corollary needs only
 Λ ≠ 0, which the route supplies by unique factorization. The route's letter
 κ is a Diophantine exponent, not the print's real/complex flag. Its
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/_index|retained verification record]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/_index|retained verification record]]
 reports the Matveev quotation checked faithful against the primary source;
 this reading agrees.
 
 The second kind consumes the bound in the form printed by the carrier
 [[ddamulira_luca_rakotomalala_2017_matveev_carrier/theorem_2|Ddamulira–Luca–Rakotomalala (2017), Theorem 2]]:
-[[../math/theory/g1_tower/L591_linear_forms_import_row/_index|L591's import row]]
+[[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591's import row]]
 (its archimedean statement (A.1) and corollaries (A.2)–(A.4)), its research
 copy
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row/_index|linear_forms_import_row]],
-[[../math/theory/g1_tower/L595_pd_pair_three_log_exclusion/_index|L595]] and its
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row/_index|linear_forms_import_row]],
+[[../wiki/theory/g1_tower/L595_pd_pair_three_log_exclusion/_index|L595]] and its
 copy
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion]]
 (the n = 3, D = 1 shape through L591's interface C1),
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy]],
-[[../math/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|bounded_type_hop_ceiling]],
-[[../math/research/g1_tower/recycling_funnel_l427/routes/moving_threshold_bridge_height/_index|moving_threshold_bridge_height]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy]],
+[[../wiki/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|bounded_type_hop_ceiling]],
+[[../wiki/research/g1_tower/recycling_funnel_l427/routes/moving_threshold_bridge_height/_index|moving_threshold_bridge_height]]
 and
-[[../math/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|pillai_source_pass]].
+[[../wiki/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|pillai_source_pass]].
 The carrier's Theorem 2 differs from the print in these respects, each a
 fact about two records:
 
@@ -200,11 +200,11 @@ status.
 
 The third kind names the paper as a genre or a shelf neighbour and consumes
 no statement.
-[[../math/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's source ledger]]
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's source ledger]]
 excluded two-logarithm bounds of the Baker genre, naming
 Laurent–Mignotte–Nesterenko and Matveev, as having the shape
 exp(−C (log B)²);
-[[../math/research/g2_divergence/div/twin_dwell_cap_l413/leads/two_log_second_measure/_index|the two_log_second_measure lead]]
+[[../wiki/research/g2_divergence/div/twin_dwell_cap_l413/leads/two_log_second_measure/_index|the two_log_second_measure lead]]
 repeated that description. Against the print, Corollary 2.3 depends on the
 coefficient bound through ln(eB) to the first power, so for A ln 2 + B ln 3
 it is a polynomial lower bound, (e max(|A|, |B|))^{−κ} with κ ≈ 5.7·10^8;

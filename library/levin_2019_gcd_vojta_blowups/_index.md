@@ -227,7 +227,7 @@ comparisons below are between each consumer's description of the paper's
 hypotheses and the print; each difference is recorded as a fact about
 two records and no consumer is changed.
 
-[[../math/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|L372's
+[[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|L372's
 bcz_gcd_upper_bound door]] reads gcd(2^A − 3^K, ρ(w)), with ρ(w) a sum
 of products of powers of 2 and 3, as "the moving-target form of the
 Bugeaud–Corvaja–Zannier / Levin gcd problem", recording that Theorem
@@ -258,9 +258,9 @@ door's "eps * A" up to that constant and the choice of the largest
 coordinate. Whether the staircase sum at bounded run-rank meets these
 hypotheses is the memo the door owes, not decided here.
 
-[[../math/research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/_index|L372's
+[[../wiki/research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/_index|L372's
 demand_set_published_frontier lead]], through its
-[[../math/research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/evidence/p1_gcd_citations|P1
+[[../wiki/research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/evidence/p1_gcd_citations|P1
 citation audit]], names Levin among the "Corvaja–Zannier / Levin / Luca
 / Fuchs" kin and quarantines the row: no statement is transcribed and
 none is used as support until a primary source is opened. Its opened
@@ -270,7 +270,7 @@ Nguyen-Dang, Grieve–Wang and Silverman; the print restates the first
 Grieve–Wang. This card's read opens the print at statement level; the
 lead's quarantine is its own record and stands.
 
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|L526's
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|L526's
 s_unit_ascent_path route]] lists Levin in the "subspace-school
 moving-gcd family (Bugeaud–Corvaja–Zannier, Corvaja–Zannier, Levin;
 conditional completion = Vojta for blowups, Silverman 2005, with Levin's
@@ -287,7 +287,7 @@ boundary, and page 495 quotes the Adleman–Pomerance–Rumely bound as
 recorded above; but no theorem of the paper has a moving target or an
 o(h) hypothesis (that hypothesis is Grieve–Wang's).
 
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/clearance_carry_perimeter_rail/_index|L527's
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/clearance_carry_perimeter_rail/_index|L527's
 clearance_carry_perimeter_rail route]] states its print gap as:
 Bugeaud–Corvaja–Zannier "and its descendants require fixed bases with
 one shared exponent (BCZ), fixed polynomials f, g at a point u varying
@@ -303,7 +303,7 @@ hypothesis. Whether Theorem 1.1
 can be fitted to the route's object is the same fixed-shape question the
 L372 door owes; this digest does not decide it.
 
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|L527's
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|L527's
 band_return_seed_floors route]] names "Levin's generalizations" beside
 the Corvaja–Zannier and Bugeaud–Corvaja–Zannier gcd bounds as adjacent
 print of its multiplier-slot shape, "all ineffective; no effective

@@ -46,14 +46,14 @@ proof is in the
 [[rhin_1987_pade_effective_measures/rhin_1987_pade_effective_measures.pdf|held source]];
 its Padé-approximant construction is not re-proved here.
 
-[[../math/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 source ledger]] records the primary read and corroborating restatements,
 including the height and threshold checks. Wu's Proposition III-1.1 is a
 restatement of this result, not the original source label.
 
 ## Corpus use
 
-[[../math/theory/g1_tower/L328_rhin87_effective_measure/_proof|L328's proof]]
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_proof|L328's proof]]
 derives the corpus's normalized irrationality measure from this published
 input using a certified finite window and exact inequalities. Those
 derivations, constants, and consumer thresholds remain with L328; they

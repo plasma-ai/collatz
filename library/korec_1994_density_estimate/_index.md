@@ -73,7 +73,7 @@ author report of activity.
 
 The [[reading_routes|ensemble-theorem reading route]] uses Korec for
 a descent comparison. The corresponding passage in
-[[../math/theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] explicitly cites
+[[../wiki/theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] explicitly cites
 Korec only as comparison, not as a proof dependency. Its positive-integer
 shortcut map has the same formula; the source's inclusion of zero does not
 affect the asymptotic-density conclusion. Density one allows an exceptional
@@ -81,6 +81,6 @@ set and does not give a pointwise conclusion or prove that every positive
 integer reaches $1$.
 
 For related work on L32's exponent, see the
-[[../math/research/g2_divergence/b2/class_a_statistics_l32/doors/sharper_constants/_index|dormant sharper-constants route]].
-[[../math/theory/g2_divergence/bx/L71_counting_grade_nogo/_index|L71 records a limitation of the class-A counting input grade]].
+[[../wiki/research/g2_divergence/b2/class_a_statistics_l32/doors/sharper_constants/_index|dormant sharper-constants route]].
+[[../wiki/theory/g2_divergence/bx/L71_counting_grade_nogo/_index|L71 records a limitation of the class-A counting input grade]].
 These contextual links are outside the source-statement reading recorded above.

@@ -1199,7 +1199,7 @@ particular mathematical question, or use the subject guides below. Each
 `author_year_slug/` folder contains a source digest with its citation, edition
 or version, relationship to the corpus, and reading status. This page owns the
 source holding and extraction policy; the law it applies is
-[`wiki/anatomy.md` "Library cards"](../wiki/anatomy.md#library-cards).
+[`docs/anatomy.md` "Library cards"](../docs/anatomy.md#library-cards).
 
 ## Holding policy
 
@@ -1259,7 +1259,7 @@ read -- the notice the file prints, quoted as printed; the publisher's or
 repository's record, with its URL and the date it was read; or an archive's own
 license file -- infers nothing beyond it, and claims no redistribution right the
 record does not establish. `collatz license-audit` checks the key against the
-held files and the arXiv records (`wiki/tools.md` "License audit contract").
+held files and the arXiv records (`docs/tools.md` "License audit contract").
 Acquisition logs stay outside the tracked corpus, and digests and extracted
 results remain readable without those private records: a card records what its
 file is, where it was fetched from and what terms it carries, not who obtained
@@ -1272,7 +1272,7 @@ source's label (`theorem_1`, `lemma_2_3`, or a descriptive name for an
 unnumbered result). Each page identifies the statement, its source location by
 page and label, proof pointer, dependencies, and the claims or approaches it
 bears on, the last as hook sentences that say why the target matters
-([`wiki/weaving.md` "Library hooks"](../wiki/weaving.md#library-hooks))
+([`docs/weaving.md` "Library hooks"](../docs/weaving.md#library-hooks))
 rather than bare `L<n>` ids. A result has one canonical page, linked from its
 consumers rather than duplicated. A source page does not inherit a Collatz
 specialization's verification tier.

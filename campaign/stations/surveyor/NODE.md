@@ -31,16 +31,16 @@ pin: {{ pin }}
 First confirm that the operating pages below match the instruction sources
 pinned by the commission; a mismatch is a boundary defect to resolve before
 reading. Each fresh context then reads, from this worktree, `README.md`,
-`wiki/anatomy.md` ("Claims", "Evidence", "Tiers", and "Collatz-specific"; the
-rest when the examination touches it), `wiki/verification.md`,
+`docs/anatomy.md` ("Claims", "Evidence", "Tiers", and "Collatz-specific"; the
+rest when the examination touches it), `docs/verification.md`,
 `campaign/guides/verification.md`, and `campaign/AGENTS.md`; root `AGENTS.md` is
 already loaded by the harness. The "Reading" section of
 `campaign/guides/research.md` states the general rule; for this station the
 commissioned read set is the whole of its second tier, frozen, and there is no
 third. Allowed operating context, opened when the examination requires it:
-`wiki/approach_vetting.md` for scoped obstructions and `wiki/evidence.md` for
+`docs/approach_vetting.md` for scoped obstructions and `docs/evidence.md` for
 source fidelity, and `lean/README.md` with the statement-fidelity section of
-`wiki/lean_authoring.md` for kernel fidelity examinations. These pages are
+`docs/lean_authoring.md` for kernel fidelity examinations. These pages are
 operating rules; they do not widen the commissioned mathematical read set, and
 their links into research pages are not followed.
 
@@ -59,7 +59,7 @@ prior reports remain excluded unless the commission expressly includes them.
 The commission selects one assignment. A focused decision review answers its
 exact question under the stated assumptions and awards no tier. A
 whole-statement tier audit attempts refutation under the complete contract and
-checklist in `wiki/verification.md`. A kernel fidelity examination compares
+checklist in `docs/verification.md`. A kernel fidelity examination compares
 every clause, quantifier, domain, and definition of the statement with the named
 Lean declaration and its axiom audit, and states whole or partial coverage.
 Independent grading checks a pinned report against the complete contract and
@@ -69,7 +69,7 @@ reviewer. These are commissioned products within ATTACK, not selectable modules.
 Attack the mathematics: counterexamples, missing hypotheses, convention drift,
 invalid composition, unsupported quantifiers, and consequence sentences.
 Agreement with the author's output is no warrant. Computational legs follow the
-evidence contract in `wiki/anatomy.md`, with exact inputs and rerun
+evidence contract in `docs/anatomy.md`, with exact inputs and rerun
 instructions. A batch that relies on computation needs a reproduction route
 structurally different from the author's, and a second cycle documents attacks
 disjoint from the first. A purely mathematical examination need not manufacture
@@ -97,7 +97,7 @@ grader.
   material does not stop the examination: disclose it at once through the
   permitted outbound channel and in the report at the point it occurred, what
   was seen and how, and continue; the grader rules its materiality by the
-  content test in `wiki/verification.md`, and a material exposure requires a
+  content test in `docs/verification.md`, and a material exposure requires a
   fresh reviewer. Diagnose a hung or failed job only through its own handle,
   log, or job record, or ask the operator externally; never list, search, or
   kill processes by name or pattern.

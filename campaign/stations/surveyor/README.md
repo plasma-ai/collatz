@@ -18,7 +18,7 @@ surface for the parent to adopt. The commission selects the required product:
 
 These products use the same three steps. An author's checks or a research
 station's internal challenge cannot establish independent verification. Read the
-[verification standard](../../../wiki/verification.md) and its
+[verification standard](../../../docs/verification.md) and its
 [Fractal adapter](../../guides/verification.md) for eligibility, exact subjects,
 source fidelity, grading, and durable evidence.
 

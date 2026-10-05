@@ -2,7 +2,7 @@
 Collatz/SpinePotential/L92_RenormalizedValueIdentity/Fidelity.lean --
 statement-fidelity suite for claim L92 (renormalized value identity).
 
-Wiki statement (math/theory/spine_potential/L92_renormalized_value_identity):
+Wiki statement (wiki/theory/spine_potential/L92_renormalized_value_identity):
 "Let Syr_{a,b}(n) = (an + b)/2^{v(n)} on odd n, a and b odd,
 v(n) = v2(an + b). Along an orbit x_0, x_1, ... write v_j for the
 j-th block valuation, e_p = v_0 + ... + v_{p-1} (e_0 = 0), and

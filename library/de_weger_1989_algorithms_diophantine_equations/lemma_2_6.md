@@ -88,7 +88,7 @@ quoted in Section 2.4, which quotes Gelfond–Baker results without proof;
 the statement, table and remark were read on the page images (PDF pages
 38–39 of the CWI scan). Yu's proof is not verified by this card.
 
-[[../math/theory/g1_tower/L591_linear_forms_import_row/_index|L591]] transcribes
+[[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591]] transcribes
 the statement as its display (B.1)–(B.2) and the table, and specializes
 it to p = 2, L = Q, d = e_𝔭 = f_𝔭 = 1, where p^{f_𝔭} − 1 = 1,
 (2 + 1/(p − 1))^n = 3^n and q is any odd prime, giving its cap (B.3) with

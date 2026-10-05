@@ -40,7 +40,7 @@ formal statement of Rhin's measure: for integers u0, u1, u2 with
 H = max(|u1|, |u2|) >= 2, |u0 + u1 log 2 + u2 log 3| >= H^(-13.3),
 with the H^(-7.616) companion only for H > H0. The primary printed
 source consumed by the corpus's effective irrationality measure claim
-([[../math/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]). Openly hosted
+([[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]). Openly hosted
 by the Université de Lorraine repository
 (docnum.univ-lorraine.fr, record 2000METZ011S via theses.fr).
 

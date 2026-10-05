@@ -1,8 +1,8 @@
 """Implements the repository reference linter.
 
-Six surfaces are checked across the repository: every relative path
+Seven surfaces are checked across the repository: every relative path
 reference in markdown resolves on disk (including the plain relative
-links that cross the ``math/`` and ``wiki/`` roots), every wikilink
+links that cross the ``wiki/`` and ``docs/`` roots), every wikilink
 under the three wiki roots resolves to a page or asset, the generated
 views (the ledger and the standing table) regenerate to an empty diff,
 every ``depends_on`` id names an existing claim, the claim surface and
@@ -15,8 +15,17 @@ card's ``assumes: compiler`` require each other), and every non-ignored
 working-tree text file is free of machine-local references
 (absolute home paths, the private temp root, paths into another
 checkout's ``.fractal/`` or ``.worktrees/`` tree) -- the convention-8
-sweep, unmasked and repository-wide. Findings are ``path:line: message``
-diagnostics; advisory notes (a skipped manifest check while ``lean/`` is
+sweep, unmasked and repository-wide -- and every tracked or non-ignored
+untracked text file outside the retained copies and the filed records
+listed in this module is free of retired conventions paths, the
+thirteen conventions pages and the ``nodes/`` folder named under the
+folder that held them before 2026-10-05 (the mathematics root since)
+in a plain path, a relative link or a wikilink, with no ``<name>.md``
+page and no ``nodes/`` folder at the top of that root taking one of
+the names -- the swap guard, unmasked like the convention-8 sweep.
+Findings are ``path:line: message`` diagnostics (a reserved name is
+reported by its path with no line); advisory notes (a skipped manifest
+check while ``lean/`` is
 absent, a proof landed ahead of its wiki promotion) travel separately.
 The two markdown surfaces skip a library canonical -- the ``.md`` at a
 held PDF's stem in its ``library/<folder>/``, the paper's own
@@ -68,7 +77,7 @@ _SURFACE_PATTERN = re.compile(r'^Collatz\.L(\d+)\.(statement|claim|refutation)$'
 #: the string fields of one manifest compiler-axiom record
 _AXIOM_RECORD_KEYS = ('axiom', 'declaration', 'module')
 
-#: generated views at the math root, each with the noun its findings name
+#: generated views at the mathematics root, each with the noun its findings name
 _GENERATED_VIEWS = ((LEDGER_FILE, 'ledger'), (STANDING_FILE, 'standing view'))
 
 
@@ -92,12 +101,16 @@ def lint_references(root: PathLike) -> LintReport:
 
     Walks all non-ignored working-tree markdown for relative path references that
     fail to resolve, resolves every wikilink under the wiki roots,
-    regenerates the ledger and the standing view against ``math/``
+    regenerates the ledger and the standing view against ``wiki/``
     to verify an empty diff, checks that every ``depends_on`` id names
     an existing claim, cross-checks the claim surface against
     ``lean/Manifest.json`` in both directions -- skipping that check
     with a note while ``lean/`` is absent -- and sweeps every tracked or
-    non-ignored untracked text file for machine-local references.
+    non-ignored untracked text file for machine-local references and,
+    outside the retained copies and the listed filed records, for
+    retired conventions paths (the thirteen pages and the ``nodes/``
+    folder), whose names stay reserved at the top of the mathematics
+    root.
     """
     # normalize the root
     root = pathlib.Path(root).expanduser().resolve()
@@ -114,6 +127,7 @@ def lint_references(root: PathLike) -> LintReport:
     machine_issues, machine_notes = _lint_machine_local(root)
     issues.extend(machine_issues)
     notes.extend(machine_notes)
+    issues.extend(_lint_retired_paths(root))
     # return the assembled report
     return LintReport(issues=tuple(issues), notes=tuple(notes))
 
@@ -212,7 +226,7 @@ def _lint_generated(root: pathlib.Path) -> list[str]:
     """Check that generated files regenerate to an empty diff.
 
     The generated views are the claim ledger and the standing table:
-    when a ``math/`` tree exists, its ``lemmas.md`` and
+    when a ``wiki/`` tree exists, its ``lemmas.md`` and
     ``standing.md`` must each exist and match regeneration
     byte-for-byte, reported as missing or stale by name;
     claim-frontmatter problems surface here as per-file findings.
@@ -521,6 +535,204 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
         ' (private runtime state)'
     )
     return issues, notes
+
+
+#: the folder name the conventions pages left on 2026-10-05, now the
+#: mathematics root (spelled from parts so no retired path sits in this
+#: module's text, under its own sweep or a future rename pass)
+_RETIRED_ROOT = 'wiki'
+
+#: the stems of the thirteen conventions pages retired from under that root
+_RETIRED_PAGES = (
+    'anatomy',
+    'approach_vetting',
+    'compiler_trust',
+    'evidence',
+    'integration_gate',
+    'lean_authoring',
+    'lean_wall_layout',
+    'lean_wall_windows',
+    'math_authoring',
+    'research',
+    'tools',
+    'verification',
+    'weaving',
+)
+
+#: the folders retired from under that root (the node pages went earlier)
+_RETIRED_FOLDERS = ('nodes',)
+
+#: a retired conventions path, in three forms: the old root in boundary form
+#: (not preceded by a path or word character, so URL segments and historical
+#: ``<repo>/``-prefixed paths never match), bare or behind a ``../`` climb,
+#: then a retired page ended by its ``.md`` or a retired folder ended by its
+#: slash; or a wikilink whose extensionless target is a retired page, ending
+#: right after the stem, at its label (escaped in a table cell) or at its
+#: fragment -- a longer target is a folder path of the mathematics root
+_RETIRED_PATTERN = re.compile(
+    r'(?<![A-Za-z0-9_./-])(?P<path>(?:\.\./)*'
+    + re.escape(_RETIRED_ROOT)
+    + r'/(?:(?:'
+    + '|'.join(map(re.escape, _RETIRED_PAGES))
+    + r')\.md(?![A-Za-z0-9_])|(?:'
+    + '|'.join(map(re.escape, _RETIRED_FOLDERS))
+    + r')/))'
+    + r'|\[\[(?P<link>(?:\.\./)*'
+    + re.escape(_RETIRED_ROOT)
+    + r'/(?:'
+    + '|'.join(map(re.escape, _RETIRED_PAGES))
+    + r'))(?=\]\]|\\?\||#)'
+)
+
+#: the filed records that kept a retired path as history at the swap, under
+#: their rule (a path that resolved at the base changed; bare mentions,
+#: quoted commands and the retired node pages' names stayed), listed by path
+#: in the style of the sealed-snapshot exemptions: every other record, a
+#: record filed later among them, is swept
+_RECORDS_KEEPING_RETIRED_PATHS = frozenset(
+    (
+        'wiki/research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope_report.md',
+        'wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/report.md',
+        'wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/report.md',
+        'wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/report.md',
+        'wiki/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope_report.md',
+        'wiki/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/report.md',
+        'wiki/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope_report.md',
+        'wiki/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/report.md',
+        'wiki/theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/corner_rescope_report.md',
+        'wiki/theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/report.md',
+        'wiki/theory/g0_cycles/L576_uniform_area2_exclusion/evidence/verify/report.md',
+        'wiki/theory/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/report.md',
+        'wiki/theory/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/report.md',
+        'wiki/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/surface_attack.py',
+        'wiki/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope_report.md',
+        'wiki/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/report.md',
+        'wiki/theory/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/corner_rescope_report.md',
+        'wiki/theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/_index.md',
+        'wiki/theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/author_node_grade.md',
+        'wiki/theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/pre_repair_report.md',
+        'wiki/theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/read_set_ruling.md',
+        'wiki/theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/report.md',
+        'wiki/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/_index.md',
+        'wiki/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/grade.md',
+        'wiki/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/read_set_ruling.md',
+        'wiki/theory/g2_divergence/L393_exact_factorization/evidence/verify/_index.md',
+        'wiki/theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/audit_record.py',
+        'wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report.md',
+        'wiki/theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/report.txt',
+        'wiki/theory/wall/wallb/d2_d3/L247_shallow_chain_kill/evidence/verify/report.txt',
+        'wiki/theory/wall/wallb/d4_d5/L204_exclusion_ledger/evidence/verify/report.txt',
+        'wiki/theory/wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/report.txt',
+        'wiki/theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_batch_report.md',
+    )
+)
+
+#: the page that carries the dated note, whose markers enclose the mapping
+#: table and the history it decodes; the markers belong to this page alone
+_NOTE_PAGE = 'docs/verification.md'
+_NOTE_START = '<!-- swap note 2026-10-05 -->'
+_NOTE_END = '<!-- end swap note -->'
+
+
+def _lint_retired_paths(root: pathlib.Path) -> list[str]:
+    """Sweep every tracked or non-ignored untracked text file for retired conventions paths.
+
+    On 2026-10-05 the conventions folder became ``docs/`` and the
+    mathematics wiki took its old name, so the thirteen conventions
+    pages' old paths, and the ``nodes/`` folder under the old name,
+    resolve to nothing today and would become false live references the
+    day a mathematics page takes one of the names. Any mention of one is
+    a finding: text the swap missed, or a later edit that quoted the old
+    path. Three forms are swept: the plain boundary-form path, the same
+    path behind a ``../`` climb (an inline link or a code span of a page
+    in another root), and a wikilink whose extensionless target is a
+    retired page, ending at the stem, its label or its fragment -- a
+    folder of the mathematics root behind the same climb is not a page
+    and never matches. The names are reserved as well: a ``<name>.md``
+    page or a ``nodes/`` folder at the top of the mathematics root
+    taking one is a finding before any text is read, reported by its
+    path with no line (``wiki/research/`` is a folder of the root and
+    not a page, so it passes). The sweep is unmasked (records cite pages
+    in code spans) and covers every file the convention-8 sweep does,
+    with the same estate exemption; binary files are sniffed and
+    skipped. Three classes keep the old paths by rule and are not swept:
+    retained copies, the filed records listed in
+    ``_RECORDS_KEEPING_RETIRED_PATHS`` (their history rule at the swap;
+    a record filed later is swept), and the lines between the dated
+    note's markers in ``docs/verification.md``, which hold the mapping
+    table. The markers belong to that page alone, exactly one start and
+    one end in order: a marker in any other file is a finding and hides
+    nothing, and a page whose markers are missing, repeated or out of
+    order is a finding swept whole. The bare root and its index are not
+    retired and never match; a URL segment is never in boundary form.
+    """
+    issues = []
+    # the names stay reserved: a page or folder at the top of the mathematics
+    # root taking one would turn every kept mention into a live reference
+    retired_root = root / _RETIRED_ROOT
+    taken = []
+    for page in _RETIRED_PAGES:
+        if (retired_root / f'{page}.md').is_file():
+            taken.append(f'{page}.md')
+    for folder in _RETIRED_FOLDERS:
+        if (retired_root / folder).is_dir():
+            taken.append(f'{folder}/')
+    for name in taken:
+        issues.append(
+            f'{_RETIRED_ROOT}/{name}: reserved conventions name at the top of the'
+            f' mathematics wiki (the conventions moved to docs/ on 2026-10-05)'
+        )
+    for path in readable_files(root):
+        name = path.relative_to(root).as_posix()
+        if name.startswith(_MACHINE_LOCAL_EXEMPT):
+            continue
+        # retained copies and the listed records keep the old paths as history
+        if _RETAINED_COPY.search(name) or name in _RECORDS_KEEPING_RETIRED_PATHS:
+            continue
+        try:
+            raw = path.read_bytes()
+        except OSError:
+            continue
+        if b'\0' in raw[:8192]:
+            continue  # binary
+        lines = raw.decode('utf-8', errors='replace').split('\n')
+        skipped: set[int] = set()
+        if name == _NOTE_PAGE:
+            # the dated note's block decodes the old paths; skip it whole
+            starts = [
+                number
+                for number, line in enumerate(lines, start=1)
+                if line.strip() == _NOTE_START
+            ]
+            ends = [
+                number
+                for number, line in enumerate(lines, start=1)
+                if line.strip() == _NOTE_END
+            ]
+            if len(starts) == 1 and len(ends) == 1 and starts[0] < ends[0]:
+                skipped = set(range(starts[0], ends[0] + 1))
+            else:
+                issues.append(
+                    f'{name}: the dated note needs exactly one start marker and one end'
+                    f' marker, in order'
+                )
+        for number, line in enumerate(lines, start=1):
+            if number in skipped:
+                continue
+            # a marker in any other file is a finding in its place and hides nothing
+            if name != _NOTE_PAGE and line.strip() in (_NOTE_START, _NOTE_END):
+                issues.append(
+                    f'{name}:{number}: swap note marker outside {_NOTE_PAGE} (the markers'
+                    f' belong to the dated note alone)'
+                )
+                continue
+            for match in _RETIRED_PATTERN.finditer(line):
+                token = match.group('path') or match.group('link')
+                issues.append(
+                    f'{name}:{number}: retired conventions path {token!r}'
+                    f' (the conventions moved to docs/ on 2026-10-05)'
+                )
+    return issues
 
 
 def _manifest_rows(

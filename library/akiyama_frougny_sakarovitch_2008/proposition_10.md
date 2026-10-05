@@ -46,7 +46,7 @@ configuration once per period p^k, and describes the odometer of the system as
 a digit-to-digit right sequential transducer (Figure 3 for 3/2).
 
 In the corpus,
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's
 afs_tape_dichotomy route]] reads the proposition, at p = 3, as "AFS Prop.
 10 reads base-3 residues off the LSD end — the two ends of the tape are the
 two completions"; the first clause matches the print (the length-k suffix

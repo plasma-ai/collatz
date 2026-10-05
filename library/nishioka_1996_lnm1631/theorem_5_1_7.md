@@ -40,7 +40,7 @@ knows of it comes from two carriers, each read on its own card:
   characteristic zero.
 
 Read together, as
-[[../math/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]] reads
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]] reads
 them: a Mahler function over a field of characteristic zero is rational
 or transcendental. The printed hypotheses of Theorem 5.1.7 -- the exact
 class of functional equations, the field, and any exclusions -- are
@@ -53,11 +53,11 @@ unverified here.
 151 with Theorem 5.1.1. The carriers' own proofs are not verified on their cards
 either.
 
-[[../math/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]] (tier
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]] (tier
 0) uses the dichotomy as "the bridge" between the non-rationality of its
 solution H and the transcendence hypothesis of its p-adic value theorem,
 citing Theorem 5.1.7 by number and reading it through the two carriers;
 the card adds no reading of its own to that chain. No other page consumes
 the theorem;
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/tm_code_seed_transcendence/_index|tm_code_seed_transcendence]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/tm_code_seed_transcendence/_index|tm_code_seed_transcendence]]
 records the book as failing at completion for its p-adic purpose.

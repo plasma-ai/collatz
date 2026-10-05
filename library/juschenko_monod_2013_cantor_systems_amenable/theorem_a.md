@@ -56,13 +56,13 @@ paper itself notes (page 1) that the statement fails for the full group of two
 commuting homeomorphisms.
 
 In the corpus,
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/odometer_full_group_boundary/_index|L526's
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/odometer_full_group_boundary/_index|L526's
 odometer_full_group_boundary lead]] cites Theorem A for the amenability
 of the topological full group of the +1 odometer on Z_2 x Z_3, into which
 it places the multiplier-1 rcwa bijections with {2,3}-smooth moduli by an
 argument of its own (minimality of the odometer, clopen pieces, locally
 constant exponent), and
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|the
 gt_tarski_side lead]] cites it as habitat only, since its generators
 scale. Cautions: the theorem needs a single homeomorphism (the paper's
 own remark rules out its Z^2 analog), and the pieces must partition the

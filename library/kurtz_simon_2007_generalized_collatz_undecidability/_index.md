@@ -111,7 +111,7 @@ totality of M is not on the page. The step from M′ to a Collatz function,
 which would give Theorems 1.4 and 1.5, would belong to the empty Section 3.
 
 **Hooks.**
-[[../math/research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/_index|L19's minimal_gap_object lead]]
+[[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/_index|L19's minimal_gap_object lead]]
 lists the paper by DOI among its anchors for Π^0_2-completeness, beside
 Conway's 1972 definition of the generalized family: that is Theorem 1.5,
 which the held copy states in the subscript-only notation Π_2 and does not
@@ -119,26 +119,26 @@ prove. The lead's own definition of a generalized Collatz function, which it
 attributes to Conway, asks for positive-integer values; Definition 1.2 here
 asks for integer values only, a difference between two records that the
 lead's attribution to Conway, not to this paper, keeps outside this card.
-[[../math/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|Its hardness_frontier_register lead]]
+[[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|Its hardness_frontier_register lead]]
 records that Kurtz–Simon's exact branch-form hypotheses are held at
 secondary grade and must be pinned against the primary source before any
 corpus row consumes them; this card pins them to Definition 1.2 of the held
 author's copy, not to the LNCS print, and the lead's sentence stands as
 written.
-[[../math/research/models_computation/immortal_tag_configurations_l19/doors/minimal_programmable_extension/_index|L19's minimal_programmable_extension door]]
+[[../wiki/research/models_computation/immortal_tag_configurations_l19/doors/minimal_programmable_extension/_index|L19's minimal_programmable_extension door]]
 poses its boundary question against the published one, Conway 1972 with
 Kurtz–Simon 2007 for the programmable generalized family and De Mol 2008
 for the tag costume of the instance; the Π^0_2-completeness it names is
 Theorem 1.5.
-[[../math/research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger/_index|L566's complexity_transfer_ledger lead]]
-and [[../math/research/g2_divergence/carry_four_gap_reduction_l417/leads/complexity_transfer_ledger/_index|L417's]]
+[[../wiki/research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger/_index|L566's complexity_transfer_ledger lead]]
+and [[../wiki/research/g2_divergence/carry_four_gap_reduction_l417/leads/complexity_transfer_ledger/_index|L417's]]
 cite it as the strengthened form of Conway's undecidability of the
 generalized halting problem and file it as a stronger-family fence that
 does not descend to the 3n + 1 instance: that is Theorem 1.4 against
 Theorem 1.6 (every input instead of the inputs 2^k), with Theorem 1.5 as
 the classification L566's costume table calls the stronger Kurtz–Simon
 classification, and the print agrees.
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/descriptive_axis_wall/_index|L527's descriptive_axis_wall lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/descriptive_axis_wall/_index|L527's descriptive_axis_wall lead]]
 names Conway 1972 with Kurtz–Simon 2007 as the problem-side Π^0_2 family
 hardness in its located-in-spirit triple, again Theorem 1.5. Every consumer
 cites the paper by name or DOI and none transcribes a statement, so the only

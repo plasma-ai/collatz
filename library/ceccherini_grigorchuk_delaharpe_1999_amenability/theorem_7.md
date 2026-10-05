@@ -75,7 +75,7 @@ extending a G_(A)-invariant mean on A to a mean on X normalized on A.
 Theorems 32 and 35 were not read.
 
 In the corpus,
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|L526's
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|L526's
 tight_groupoid_localization lead]] cites the theorem for the dichotomy
 "invariant mean or paradoxical decomposition, never both, never neither"
 that makes "amenable or paradoxical" well-posed for the Collatz germ

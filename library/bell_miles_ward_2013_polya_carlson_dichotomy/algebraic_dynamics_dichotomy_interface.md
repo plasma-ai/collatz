@@ -352,7 +352,7 @@ There is no numbered general conjecture being silently promoted here.
 ## Object and normalization ledger for the prospective consumer
 
 The
-[[../math/research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|below-radius-one criterion door]]
+[[../wiki/research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|below-radius-one criterion door]]
 poses a rationality-or-boundary criterion for integer power series whose
 one-step coefficient ratios belong to $\{1/2\}\cup(3,4]$ for the stated
 $3x+1$ C-norm, with $R_\infty\in(0,1)$. The comparison here uses only that

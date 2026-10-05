@@ -126,7 +126,7 @@ prime 2. The corpus's CT_{2,3}(Z) is thus CT_{{3}}(Z) in this paper's
 notation.
 
 The corpus consumes the paper on one lead, through the 2017 citation.
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's ambient_class_transposition_sandwich lead]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's ambient_class_transposition_sandwich lead]]
 reads Corollary 3.7, "as cited in Kohl 2017", as making CT_{2,3}(Z)
 simple because 2 ∈ {2, 3}, and reads CT(Z) as countable, simple and not
 finitely generated (Theorem 1.2 (1)–(3), Theorems 2.3 and 3.4); both

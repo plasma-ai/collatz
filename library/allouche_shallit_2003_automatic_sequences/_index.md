@@ -41,7 +41,7 @@ Jean-Paul Allouche and Jeffrey Shallit, *Automatic Sequences: Theory,
 Applications, Generalizations*, Cambridge University Press, 2003
 (587 pp.). Chapter 3 (numeration systems) is the citation base for
 Ostrowski numeration as
-[[../math/theory/g0_cycles/L187_rung_sum_completeness/_index|L187 consumes it: the
+[[../wiki/theory/g0_cycles/L187_rung_sum_completeness/_index|L187 consumes it: the
 unique-digit-expansion and carry rules its rung-sum enumeration
 walks]], alongside the shelf's Ostrowski-automata line
 (Hieronymi-Terry, Hieronymi); the book's breadth (automatic and

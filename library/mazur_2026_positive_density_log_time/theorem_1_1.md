@@ -64,7 +64,7 @@ for exact source pins, theorem correspondence, and check scope.
 
 ## Native counterpart
 
-[[../math/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]
+[[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]
 records the same theorem using `Collatz.collatzC`, with public counting bound
 `Collatz.L715.positive_density` and named statement parts assembled in
 `Collatz.L715.claim`. Its bounded hitting witness is equivalent to the least

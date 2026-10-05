@@ -71,7 +71,7 @@ proof has been checked, and exact journal-page correspondence remains
 unverified. The citation establishes a primary location for this recursion,
 not an originality or historical-priority claim.
 
-The inspected [consumer excerpts in lopez_stoll_barrier.py](../../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py)
+The inspected [consumer excerpts in lopez_stoll_barrier.py](../../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py)
 (the opening module docstring and finite-word `phi` routine) use this
 recursion as a definitional convention in
 L528's gap_b_parity_bit_event evidence. Its $\Phi_R(u)=-\varphi(u)/3^{h(u)}$
@@ -107,7 +107,7 @@ of its minimum via a sharpened counting-function argument; derives an
 improved version of Eliahou's criterion and a lower bound of
 102 225 496 on the length of any nontrivial integer cycle from the
 then-verified range. Held because the Christoffel inequality TP,
-[[../math/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]], is
+[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]], is
 open with no proof recorded, and its roadmap names the owed Lemma-9
 literature pass as binding before any mint-grade consumption of TP.
 

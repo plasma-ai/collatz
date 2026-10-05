@@ -73,12 +73,12 @@ no stronger power of log m than the displayed square root. No result page
 is extracted; the proof of the Theorem (pages 22–25) was not read.
 
 **Hooks.**
-[[../math/research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/evidence/p2_cf_sunit_citations|L372's P2 citation audit]]
+[[../wiki/research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/evidence/p2_cf_sunit_citations|L372's P2 citation audit]]
 cites the paper by DOI in its greatest-prime-factor strand and names the
 held copy on this card, with the Corollary read there on the page image; its
 recorded statement, the effective corollary at fixed n with constants
 depending on a, b and n, agrees with the print, and
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/routes/mixed_exponent_prime_frontier/_index|L526's mixed_exponent_prime_frontier route]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/mixed_exponent_prime_frontier/_index|L526's mixed_exponent_prime_frontier route]]
 lists the Corollary's ((log m)(log log m))^{1/2} bound under Shorey 1980, and
 the power log m under Bugeaud 1998, in the row of its mixed-exponent
 quantifier wall whose gap is exactly the constant's dependence on n; the

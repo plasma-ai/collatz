@@ -55,17 +55,17 @@ n^{cs} = n^{sT} on 1(4), n^{csT} = n^s on 2(6)). None of this was
 checked here.
 
 In the corpus,
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/_index|L526's signed_schreier_geometry lead]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/_index|L526's signed_schreier_geometry lead]]
 and its
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/orbit_component_theorem|orbit_component_theorem page]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/orbit_component_theorem|orbit_component_theorem page]]
 take this equivalence (which the lead's page calls Kohl's theorem)
 together with the maps r, s and f, extend the residue mechanism to a
 bijection between G_T-orbits on Z and undirected T-components, and
 replay the identities by machine; the lead's evidence, not this card,
 checks them.
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|gt_tarski_side]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|gt_tarski_side]]
 and
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/schreier_spectral_measure/_index|schreier_spectral_measure]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/schreier_spectral_measure/_index|schreier_spectral_measure]]
 use the three generators as involutions. Cautions: the print's
 equivalence concerns the orbit of N_0 = {0, 1, 2, …}, with the conjecture
 for positive integers; G_T acts on all of Z, and the statements about

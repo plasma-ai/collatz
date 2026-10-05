@@ -110,12 +110,12 @@ published version was not inspected.
 
 Use. The research consumers cite the paper through its labels: the
 "(A1)/(A2) import" of
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/survivor_qsd_diffusive_repose/_index|survivor_qsd_diffusive_repose]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/survivor_qsd_diffusive_repose/_index|survivor_qsd_diffusive_repose]]
 is the direction (i) ⇒ (iv) with the explicit bound, intended for a
 conditioned walk modulo p once a block-Doeblin lemma (posed there as an
 obligation) supplies (A1) and (A2); the "minorization (A1) and
 survival-comparability (A2)" of
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|deficit_correlation_closure]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|deficit_correlation_closure]]
 are (A1) and (A2) as printed. Cautions: the statements are for a
 continuous-time absorbed Markov process on a general measurable state
 space; the equivalences say nothing about how to verify (A1)–(A2) on a

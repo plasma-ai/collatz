@@ -53,7 +53,7 @@ simplification and Rosenblatt's extension to group actions use
 functional-analytic techniques, while its own proof does not.
 
 In the corpus,
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|L526's
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|L526's
 tight_groupoid_localization lead]] cites the theorem as the statement
 that an invariant mean for the Collatz germ pseudogroup is equivalent to
 the Følner condition, the word-level amenability fence its GGT grave

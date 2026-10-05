@@ -55,8 +55,8 @@ delivered copies, page images, helpers and records as retained were put in the
 past tense, so that they describe the original return. The source map's tables
 name the mathematical inputs and the holding-policy excerpt
 (`library/_index.md` lines 971–1014); the reviewer also read, at that
-commit and in full, `README.md`, `AGENTS.md`, `wiki/anatomy.md`,
-`wiki/verification.md`, `campaign/AGENTS.md` and
+commit and in full, `README.md`, `AGENTS.md`, `docs/anatomy.md`,
+`docs/verification.md`, `campaign/AGENTS.md` and
 `campaign/guides/verification.md`. The report describes the return the reviewer
 delivered (its keeper inputs, reading record, page images and rendering helper);
 that return is not kept, and the subject pages above and the held PDF are what

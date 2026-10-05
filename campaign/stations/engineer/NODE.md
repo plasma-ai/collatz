@@ -26,25 +26,25 @@ resources with `fractal node time remaining` and `fractal node cost remaining`.
 ## Reading
 
 Each fresh context first reads, from this worktree, `README.md`,
-`wiki/anatomy.md` ("Evidence", "Naming", and "Collatz-specific"; the rest when
-the work touches cards or research pages), `campaign/AGENTS.md`, `wiki/tools.md`
+`docs/anatomy.md` ("Evidence", "Naming", and "Collatz-specific"; the rest when
+the work touches cards or research pages), `campaign/AGENTS.md`, `docs/tools.md`
 ("Gate battery contract" and "Collatz-specific"; "Library surface" and "Ledger
 contract" when the product touches them), and `tools/README.md` ("Usage" and
 "Development"); root `AGENTS.md` is already loaded by the harness. The "Reading"
 section of `campaign/guides/research.md` governs every read beyond this list.
-Open `wiki/approach_vetting.md` and the rest of `campaign/guides/research.md`
+Open `docs/approach_vetting.md` and the rest of `campaign/guides/research.md`
 only when the commission asks you to choose or attack a route;
-`wiki/math_authoring.md` and
-`wiki/weaving.md` before writing corpus pages; `wiki/lean_authoring.md` before
+`docs/math_authoring.md` and
+`docs/weaving.md` before writing corpus pages; `docs/lean_authoring.md` before
 touching `lean/`; `campaign/guides/operations.md` and
 `campaign/guides/runtime.md` before intake, merges, commits, or closeout;
 `campaign/guides/children.md` before naming, composing, or launching a child,
 then the child station's README and `campaign/guides/commissioning.md` before
-launching it; and `wiki/verification.md` with `campaign/guides/verification.md`,
+launching it; and `docs/verification.md` with `campaign/guides/verification.md`,
 in full, before commissioning or grading independent review. The fresh
 CHALLENGE context reads only the list in its own step.
 
-Before implementing or running mathematical evidence, read `wiki/evidence.md`.
+Before implementing or running mathematical evidence, read `docs/evidence.md`.
 
 ## Instructions
 
@@ -105,7 +105,7 @@ finite result supports a broader conclusion only through a justified reduction.
   an invalidated premise, a suspected hole in an author-recorded proof, or a
   large jump in dependent work.
 - **Homes.** Durable mathematics and exact evidence go to their corpus homes
-  under `wiki/anatomy.md`. Commissions, budgets, logs, queues, and recovery
+  under `docs/anatomy.md`. Commissions, budgets, logs, queues, and recovery
   notes stay in `$NODE_DIR/tmp/`, `$MEMORY_DIR`, or outside the repository.
 - **Children.** Delegate only within the commission and the ceilings, with
   disjoint ownership and resources reserved for intake. The main step names the

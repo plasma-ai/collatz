@@ -137,7 +137,7 @@ inspected in isolated image crops; no argument from that section was read.
 
 ## Corpus role
 
-The [[../math/research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_realization/_index|existing
+The [[../wiki/research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_realization/_index|existing
 L527 exclusion context]] names this expansion genre. This page supplies the
 precise source conditions behind that citation. Correspondence between the
 consumer's object and the theorem's ambient group, Zariski component, generators

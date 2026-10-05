@@ -2,7 +2,7 @@
 Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Statement.lean
 -- the statement of claim L715 (explicit positive-density logarithmic time).
 
-Wiki claim: math/theory/g2_divergence/L715_explicit_positive_density_log_time.
+Wiki claim: wiki/theory/g2_divergence/L715_explicit_positive_density_log_time.
 Statement field: the explicit rational c and natural X0 are positive; for every
 natural X >= X0, at least c * X positive starts n < X reach 1 under the ordinary
 `collatzC` map within (523/50) * log n steps. The logarithm is natural.

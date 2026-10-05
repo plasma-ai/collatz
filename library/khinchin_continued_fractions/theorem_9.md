@@ -40,9 +40,9 @@ Multiplied by q_k it reads
 [[khinchin_continued_fractions/theorem_13|Theorem 13]] (page 15)
 is the matching lower bound.
 
-[[../math/theory/g0_cycles/L5_real_relaxation_barrier/_proof|L5's Step 2]] cites
+[[../wiki/theory/g0_cycles/L5_real_relaxation_barrier/_proof|L5's Step 2]] cites
 "convergents satisfy |q_j alpha - p_j| < 1/q_{j+1}" from "ch. I", which is
-this theorem. [[../math/theory/g0_cycles/L46_records_are_rungs/_proof|L46]] lists
+this theorem. [[../wiki/theory/g0_cycles/L46_records_are_rungs/_proof|L46]] lists
 the strict decrease of |e_j| = |q_j theta - p_j| among its standard
 facts; the inspected edition prints no separately numbered statement of
 that decrease, which follows from this bound with Theorem 13.

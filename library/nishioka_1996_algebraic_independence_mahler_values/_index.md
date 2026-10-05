@@ -181,7 +181,7 @@ and α satisfy (I)–(IV); the function-side independence is cited to
 Nishioka [10] and Theorem 1 finishes.
 
 **Hooks.**
-[[../math/theory/g1_tower/L696_doubling_ladder_mahler_class/audit|L696's audit]]
+[[../wiki/theory/g1_tower/L696_doubling_ladder_mahler_class/audit|L696's audit]]
 lists the paper in its literature audit, by DOI, as stating "general
 algebraic-independence theorems for Mahler functions and values at
 algebraic points", one of the Archimedean and general reference frames

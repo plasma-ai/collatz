@@ -75,18 +75,18 @@ motivation, not a proof. Section 3 (Lemma 3.1) shows LBH implies the
 excursion bounds from it.
 
 In the corpus,
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/deficit_ceiling_reformulation/_index|L527's deficit_ceiling_reformulation route]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_ceiling_reformulation/_index|L527's deficit_ceiling_reformulation route]]
 restates LBH as the conjectured floor j^{-C} 2^{(1−H(q/j))j} on the least
 integer realizing a length-j prefix with q ones, notes that it implies
 its target Q and hence L527, and fences its proved zone (Theorem 2.6) as
 disjoint from the divergence window; the route's "never cite it as
 progress" applies to the hypothesis as such.
-[[../math/research/wall/wallk/backward_walk_duality_certificates_l564/routes/minima_growth_law/_index|L564's minima_growth_law route]]
+[[../wiki/research/wall/wallk/backward_walk_duality_certificates_l564/routes/minima_growth_law/_index|L564's minima_growth_law route]]
 poses the 3-adic mirror of the same shape and cites this hypothesis as
 the published form of a minima law;
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor/_index|sustainable_class_residue_floor]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor/_index|sustainable_class_residue_floor]]
 places LBH strictly above its proved sandwich; and
-[[../math/theory/spine_potential/L609_lifetime_occupancy_density/_index|L609]]
+[[../wiki/theory/spine_potential/L609_lifetime_occupancy_density/_index|L609]]
 names it as conjectural in its frontier survey. Cautions: the exponent
 uses the ones-ratio of the first j iterates of n itself, not of a
 trajectory tail; the j = q case (n ≡ −1 mod 2^j) is included in

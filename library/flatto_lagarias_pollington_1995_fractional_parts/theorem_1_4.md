@@ -50,13 +50,13 @@ for s = 0, 1/6, 1/3, 1/2 and 2/3, the case s = 0 being Pollington 1978.
 
 The corpus records this theorem as an all-points statement that does not
 transport.
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|The mahler_sparse_decoupling lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|The mahler_sparse_decoupling lead]]
 names it the all-points spread theorem and files it as not transporting
 because its conclusion is archimedean oscillation while the horn needs
 2-adic depth at sparse times;
-[[../math/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index|dual_completion_demand_law]]
+[[../wiki/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index|dual_completion_demand_law]]
 names the 1/3 corridor as a published row its schema does not improve;
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/seed_support_end_to_end_map/_index|seed_support_end_to_end_map]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/seed_support_end_to_end_map/_index|seed_support_end_to_end_map]]
 records that the oscillation results do not transfer to its lacunary
 staircase, whose steps multiply by 9/8 or 27/16 rather than by a fixed
 p/q at every step. Caution: the theorem quantifies over every real ξ > 0

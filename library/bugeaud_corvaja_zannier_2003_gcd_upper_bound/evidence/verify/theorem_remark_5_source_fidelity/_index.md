@@ -31,7 +31,7 @@ identifies that statement at offsets 1894–2074. Other catalog hooks
 and reading-history assertions were not certified.
 
 The only consumer is
-`math/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`.
+`wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`.
 Reading was limited to original inclusive lines 431–439, offsets
 22598–23206, at the same revision. Only its source-attribution prefix, offsets
 22598–23055, was assessed; the remainder supplied application-boundary

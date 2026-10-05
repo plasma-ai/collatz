@@ -55,7 +55,7 @@ restricted systems (interpretations found by SAT), which are not
 reproduced in either version and were not checked here.
 
 In the corpus,
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/_index|L568's yah_termination_certificates route]]
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/_index|L568's yah_termination_certificates route]]
 cites this as "their Theorem 6", the CADE number, and reads it as a
 machine-certified "every nonconvergent trajectory hits {2, 3, 4, 6} mod
 8", adding its own gloss that the statement is free of infinitely-often

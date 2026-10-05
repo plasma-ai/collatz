@@ -38,11 +38,11 @@ the joint spectral radius, transplanting Mane-Conze-Guivarc'h ideas to
 matrix cocycles. The prospective ergodic-optimization frame for
 deciding whether periodic CF-convergent rates exhaust the aperiodic
 sup:
-[[../math/research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|L47's
+[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|L47's
 exact-rate door]] and
-[[../math/theory/models_computation/L492_survival_spectral_gap/_index|L492's
+[[../wiki/theory/models_computation/L492_survival_spectral_gap/_index|L492's
 survival spectral gap]], companion to
-[[../math/theory/models_computation/L495_truncated_spectral_ladder/_index|L495's
+[[../wiki/theory/models_computation/L495_truncated_spectral_ladder/_index|L495's
 truncated spectral ladder]] — held inputs, unconsumed by those
 pages' proofs.
 

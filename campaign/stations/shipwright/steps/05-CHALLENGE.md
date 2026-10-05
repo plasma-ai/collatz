@@ -5,9 +5,9 @@ detached: true
 
 ## Challenge
 
-This is a fresh thread. Read only this step, the charter, `wiki/evidence.md`,
-the Tiers section of `wiki/anatomy.md`, and the statement-fidelity section of
-`wiki/lean_authoring.md`; then the commission, correspondence, and formal
+This is a fresh thread. Read only this step, the charter, `docs/evidence.md`,
+the Tiers section of `docs/anatomy.md`, and the statement-fidelity section of
+`docs/lean_authoring.md`; then the commission, correspondence, and formal
 sources with their consumed definitions and data.
 
 Test the consequential concern named in the commission: an omitted clause, a

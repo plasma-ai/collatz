@@ -64,7 +64,7 @@ J. Number Theory **39** (1991), 225–236, and [KSV] to Koivula, Sankilampi
 and Väänänen, JP J. Algebra Number Theory Appl. **6** (2006), 85–101 (the
 survey prints the second author of [VW1] and [VW2] as "Walliser"; the
 corpus's cards spell the name "Wallisser"). Through these pointers
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/literature|the ramp lead's literature audit]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/literature|the ramp lead's literature audit]]
 located the p-adic Tschakaloff literature behind its candidate proof; the two
 papers the corpus then uses are carded separately at
 [[vaananen_wallisser_1989_tschakaloff_independence/_index|Väänänen–Wallisser (1989)]]
@@ -79,9 +79,9 @@ pointers, notes that all these results assume Q to be "nearly an
 integer" (defined there as a denominator small in absolute value
 against the numerator) and conjectures that the assumption "should not
 be needed".
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|The ramp lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|The ramp lead]]
 and
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|the cyclotomic_hankel_2adic_window route]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|the cyclotomic_hankel_2adic_window route]]
 quote these words as the field's named open problem; they were once
 attributed to an "AMV Remark 3", which the held
 [[amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference/_index|AMV]]

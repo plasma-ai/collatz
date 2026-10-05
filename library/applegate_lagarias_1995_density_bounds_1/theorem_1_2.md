@@ -75,7 +75,7 @@ The explicit threshold $x\ge|a|$ does not by itself supply an effective
 constant. No conclusion about what the unread proof might supply is recorded.
 
 The
-[[../math/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index|tree_search_cycle_root lead proposes this theorem as a general-target predecessor floor]].
+[[../wiki/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index|tree_search_cycle_root lead proposes this theorem as a general-target predecessor floor]].
 The source statement supplies the signed count under the map above. Using it
 as an effective positive-predecessor estimate still requires a justification
 of the signed-to-positive counting bridge for the intended target and of any

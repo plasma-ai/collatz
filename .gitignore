@@ -2,7 +2,7 @@
 
 # Scratch directory
 /tmp/
-/math/tmp/
+/wiki/tmp/
 
 # Editor config
 .vscode/
@@ -77,8 +77,8 @@ coverage.xml
 cover/
 # "cover" can be mathematical vocabulary in the corpus;
 # the coverage-tool pattern above must not swallow math evidence dirs
-!math/**/cover/
-!math/**/cover/**
+!wiki/**/cover/
+!wiki/**/cover/**
 !library/**/cover/
 !library/**/cover/**
 

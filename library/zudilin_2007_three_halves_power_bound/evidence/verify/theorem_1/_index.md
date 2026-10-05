@@ -39,10 +39,10 @@ source card's provenance line:
 - `library/zudilin_2007_three_halves_power_bound/_index.md` (the source
   digest) and `theorem_1.md` (the result page), both read in full, as
   `_index.md.txt` and `theorem_1.md.txt`;
-- `math/theory/g0_cycles/L229_w92_window/obstruction_map.md`, lines 58–60, as
+- `wiki/theory/g0_cycles/L229_w92_window/obstruction_map.md`, lines 58–60, as
   `obstruction_map.md.lines-58-60.txt`: only the line-60 source attribution,
   link and qualifier were assessed;
-- `math/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index.md`,
+- `wiki/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index.md`,
   lines 327–331, as `_index.md.lines-327-331.txt`: only the lines 330–331
   source attribution, link and qualifier were assessed.
 

@@ -28,7 +28,7 @@ coverage. Grading checks the frozen report's independence, fidelity, coverage,
 and verdict-bearing evidence against the complete contract, with pass or void
 per claim.
 
-Check the report against `wiki/verification.md` and its Fractal adapter.
+Check the report against `docs/verification.md` and its Fractal adapter.
 Preserve useful failed attacks, exact defects and witnesses, and explicit
 limitations; supply missing explanations and rerun affected checks within scope.
 Formatting cannot replace missing attacks or unfinished coverage. Retain the

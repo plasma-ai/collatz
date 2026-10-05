@@ -157,7 +157,7 @@ not an extracted theorem about the present consumer's coding.
 
 ## Convention seam at L346
 
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346's J7 setting credits this source with a rotation-word complexity of 2n]].
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346's J7 setting credits this source with a rotation-word complexity of 2n]].
 The compared consumer text is restricted to that page's two-boundary setting
 (lines 47–57) and literature-import passage (lines 130–134) as the page stood
 on 2026-09-10. The table records what those passages specify, without filling

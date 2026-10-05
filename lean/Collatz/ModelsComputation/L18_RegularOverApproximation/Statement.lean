@@ -3,7 +3,7 @@ Collatz/ModelsComputation/L18_RegularOverApproximation/Statement.lean --
 the statement of claim L18 (regular over-approximation), whole
 statement.
 
-Wiki claim: math/theory/models_computation/L18_regular_over_approximation.
+Wiki claim: wiki/theory/models_computation/L18_regular_over_approximation.
 R = a*(bc)* U (bc)*a* U c(bc)*a* contains every encoding a^n and is
 closed under the tag step of De Mol's system D, so every
 configuration reachable from an encoding lies in R; the induced

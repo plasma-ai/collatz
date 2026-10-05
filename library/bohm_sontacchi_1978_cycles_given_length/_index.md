@@ -87,24 +87,24 @@ reaches 1. The authors also record the negative cycles through -1, -5 and
 -17 and propose the conjecture's extension to all integers.
 
 The corpus consumes the criterion as the classical source shape, not as a
-proof: [[../math/theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184's
+proof: [[../wiki/theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184's
 odd-map cycle equation]] names its rearrangement x_0 (2^n - 3^k) = rho_n
 the Böhm–Sontacchi form, and the g0 chapter calls the numerator sum the
 Böhm–Sontacchi numerator rho, as in
-[[../math/theory/g0_cycles/L375_c1_kernel/_index|L375's kernel]] and
-[[../math/theory/g0_cycles/L337_necklace_gcd_package/_index|L337's necklace gcd
-package]]; [[../math/theory/g0_cycles/L372_area1_shell/_index|L372's area-1
+[[../wiki/theory/g0_cycles/L375_c1_kernel/_index|L375's kernel]] and
+[[../wiki/theory/g0_cycles/L337_necklace_gcd_package/_index|L337's necklace gcd
+package]]; [[../wiki/theory/g0_cycles/L372_area1_shell/_index|L372's area-1
 shell]] uses the criterion in its necessary direction only, inline in its
 proof, and calls the pairs (rho(w), D(w)) of its gcd upper-bound door
-Böhm–Sontacchi pairs. [[../math/research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b/_index|The
+Böhm–Sontacchi pairs. [[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b/_index|The
 Lagarias 1990 lead]] records Lagarias's credit of his Theorem 2.1 to this
 note, and the
-[[../math/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior-art
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior-art
 door of L172]] traces the periodic-point formula to it. The sufficiency
 leads
-[[../math/research/spine_potential/reaching_one_iff_kills_l315/leads/anchor_coordinate_sufficiency/_index|anchor_coordinate_sufficiency]]
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/anchor_coordinate_sufficiency/_index|anchor_coordinate_sufficiency]]
 and
-[[../math/research/spine_potential/reaching_one_iff_kills_l315/leads/integrality_floor_sufficiency/_index|integrality_floor_sufficiency]]
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/integrality_floor_sufficiency/_index|integrality_floor_sufficiency]]
 compare their integrality conditions with this criterion and claim no
 novelty for the classical shape.
 

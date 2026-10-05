@@ -3,7 +3,7 @@ Collatz/SpinePotential/L527_G1TowerKill/Statement.lean -- the
 statement of claim L527 (the G1 tower kill). OPEN: statement only, no
 claim.
 
-Wiki claim: math/theory/spine_potential/L527_g1_tower_kill.
+Wiki claim: wiki/theory/spine_potential/L527_g1_tower_kill.
 Statement field: with D3(x) = max_{k >= 0} (3 v2(T^k(x)+1) - 2k) (an
 attained max), a point x is PRESENT-DOMINATED (pd) iff
 D3(x) = 3 v2(x+1) (the defining max is attained at k = 0), and the

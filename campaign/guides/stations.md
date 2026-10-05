@@ -73,7 +73,7 @@ Shipwright also owns supporting generators, exact prechecks, and evaluator
 optimization needed for its kernel product. A theorem, generated certificate,
 and Lean checker can remain one assignment. Split out an Engineer only when
 separable work and scale justify another owner; do not split at the Python/Lean
-boundary. Follow [Lean authoring](../../wiki/lean_authoring.md), including whole
+boundary. Follow [Lean authoring](../../docs/lean_authoring.md), including whole
 versus fragment correspondence, full build, axiom audit, and the separate
 independent fidelity requirement for tier 2.
 

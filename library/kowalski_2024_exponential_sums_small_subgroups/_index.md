@@ -42,11 +42,11 @@ completion threshold where classical methods die. Held as the open
 text of the BGK mechanism (the JLMS original is reference-only
 below): the sum-product school is the nearest cancellation
 technology to g0's named analytic wall on tight rungs --
-[[../math/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84
+[[../wiki/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84
 localizes its route to nontrivial bounds for the incomplete orbit
 sums P_L(c) with L << sqrt(p), below every completion threshold]],
 and
-[[../math/theory/g0_cycles/L85_two_shift_normal_form/_index|L85 gives the wall its
+[[../wiki/theory/g0_cycles/L85_two_shift_normal_form/_index|L85 gives the wall its
 cleanest coordinates: corner-vs-box equidistribution below the
 period scale, with the free coset itinerary to condition on]].
 Prospective, with the fit gap stated: BGK bounds complete sums over

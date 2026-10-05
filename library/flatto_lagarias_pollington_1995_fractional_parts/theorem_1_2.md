@@ -47,7 +47,7 @@ hence is uncountable, for γ = 4/65.
 **Read status: claims checked; proof not verified.** The proof is in
 Section 2 and was not read.
 
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|The mahler_sparse_decoupling lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|The mahler_sparse_decoupling lead]]
 and its evidence index read this as the partial band, and take
 Pollington's 1981 wide band as the published mirror of the lead's
 post-tape universality (weak confinement admits rich realizations). The

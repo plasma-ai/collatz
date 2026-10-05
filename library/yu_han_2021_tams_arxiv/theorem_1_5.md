@@ -64,7 +64,7 @@ H_g(l_{u,v}) = 0 for g(x) = exp(−(−log x)^{27s})) and, for dimension sum bel
 W(l_{u,v}, a), not the distance-set index of this theorem.
 
 In the corpus,
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/_index|L528's
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/_index|L528's
 ladder_slicing_two_base_repulsion lead]] specifies this theorem, "in its
 windowed band-count form", as the import behind its link 6 — "for closed
 ×2,×3-invariant sets with dimension sum s < 1/2, the occupied dyadic

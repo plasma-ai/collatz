@@ -108,9 +108,9 @@ a dual map Φ* whose real expansion converges.
 
 The corpus consumes the paper as prior art and as a printed handle, never
 as a lemma. On the theory side,
-[[../math/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699's prior-art section]]
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699's prior-art section]]
 and
-[[../math/theory/g1_tower/L696_doubling_ladder_mahler_class/_index|L696's standing section]]
+[[../wiki/theory/g1_tower/L696_doubling_ladder_mahler_class/_index|L696's standing section]]
 name it as the nearest art to L696's word-to-seed face — examples
 computed without a proof of the complexity they suggest, the
 aperiodic-word-to-irrational-seed question left open — with
@@ -118,26 +118,26 @@ aperiodic-word-to-irrational-seed question left open — with
 entry 67, as the record that the question is open; that card lists this
 paper as unread at primary, which this card now supplies. On the research
 side,
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/family_seed_cantor_avoidance/_index|the family_seed_cantor_avoidance lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/family_seed_cantor_avoidance/_index|the family_seed_cantor_avoidance lead]]
 cites Theorem 1 and Corollary 2 (pages 144–145) as the only printed
 handle for exact 2-adic seeds of aperiodic words, its own
 "López–Stoll-type" series for other word families being the lead's
 extension, not the paper's;
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary]]
 records it as the nearest print reading the binary digits of Φ-images
 (examples and an open question, no theorem);
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/novelty_pass_mn_family/_index|novelty_pass_mn_family]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/novelty_pass_mn_family/_index|novelty_pass_mn_family]]
 lists it among its sources and names only the same authors' later items
 in its body;
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/sibling_v3_finite_flip_rigidity/_index|sibling_v3_finite_flip_rigidity]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/sibling_v3_finite_flip_rigidity/_index|sibling_v3_finite_flip_rigidity]]
 lists it among the nearest published neighbors of its fiber-counting
 corollary, each off on a named axis; and
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]]
 cites it in its cite-and-distinguish list (empirical digit reading of
 Φ-images, no law). The l528 routes
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|lopez_stoll_criticality_import]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|lopez_stoll_criticality_import]]
 and
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event]]
 name it only as the peer-reviewed machinery behind the 2021 manuscript
 whose Theorem 1 they audit; they consume nothing from this paper.
 

@@ -1,7 +1,7 @@
 /-
 Collatz/Wall/L176_TowerIdentity/Proof.lean -- the proof of claim
 L176, following the wiki proof page
-(math/theory/wall/sign_datum/L176_tower_identity/_proof.md).
+(wiki/theory/wall/sign_datum/L176_tower_identity/_proof.md).
 
 Route notes (statements exact; the proof follows the page):
 

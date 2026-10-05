@@ -37,16 +37,16 @@ and N = (-1/3)2^{d_0} + (-1/9)2^{d_1} + ..., and restates the 3N+1
 conjecture non-iteratively as Z^+ contained in Phi((1/3)Z). The
 integer-side statement of the 2-adic frame the spine states internally
 and unattributed:
-[[../math/theory/spine_potential/L27_schema_v1_impossibility/_index|L27's killer
+[[../wiki/theory/spine_potential/L27_schema_v1_impossibility/_index|L27's killer
 classes -1 mod 2^d are exactly its integer shadows of the 2-adic fixed
 point -1]], and
-[[../math/theory/spine_potential/L112_germ_channel_lockin/_index|L112's germ channels
+[[../wiki/theory/spine_potential/L112_germ_channel_lockin/_index|L112's germ channels
 are v2-depth classes -- 2-adic balls in substance, stated in
 ultrametric vocabulary]]. Frame-grade hooks: neither claim names
 Bernstein. The defining expansion is consumed explicitly through
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|the
 conjugacy dictionary]] and
-[[../math/theory/g1_tower/L601_tape_infinitude_form/_index|L601's published-periodicity
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601's published-periodicity
 interface]], at the reading grade recorded below. See also the distinct
 [[bernstein_lagarias_1996_conjugacy_map/_index|Bernstein–Lagarias
 conjugacy paper]], which L219 credits.

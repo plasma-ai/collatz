@@ -51,7 +51,7 @@ The published proof is in the
 [[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf|held source]];
 it is imported, not re-proved in this repository.
 
-[[../math/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's primary
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's primary
 transcription and seam audit]] records the source it read and the
 independently checked statement transcription. Its primary-source
 nondegeneracy convention resolves a typographical index-set error in a
@@ -61,7 +61,7 @@ verification of the published theorem's proof.
 
 ## Corpus use
 
-[[../math/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] retains
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] retains
 the endpoint-bridge specialization and the distinct Evertse-Gyory
 coefficient-uniform precursor. A consumer must establish its group rank,
 nondegeneracy, and injection into the solution set before using this count.

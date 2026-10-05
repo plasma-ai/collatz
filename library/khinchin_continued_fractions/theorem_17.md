@@ -53,12 +53,12 @@ convergent p_n/q_n of alpha and integers c, d with 0 < d <= q_n and c/d !=
 p_n/q_n,
 |d alpha - c| > |q_n alpha - p_n|, outside the trivial exception.
 
-[[../math/theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_proof|L235's
+[[../wiki/theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_proof|L235's
 Theorem BA]] states |q alpha - p| >= |q_n alpha - p_n| for all integers
 p, q with 1 <= q < q_{n+1}, proves it on the page, and adds "(Khinchin,
 Continued Fractions, Theorem 17 is the textbook statement; the proof is
 included so this page stands alone.)";
-[[../math/research/g2_divergence/cyc/theorem_ba_repaired_pin_l235/doors/attack_theorem_ba_repair/_index|attack_theorem_ba_repair]]
+[[../wiki/research/g2_divergence/cyc/theorem_ba_repaired_pin_l235/doors/attack_theorem_ba_repair/_index|attack_theorem_ba_repair]]
 repeats the pin. The printed Theorem 17 is the range 0 < d <= q_n of
 Theorem BA (strict, with the trivial exception); the range
 q_n < q < q_{n+1} is not in its statement, and reaching it from the book

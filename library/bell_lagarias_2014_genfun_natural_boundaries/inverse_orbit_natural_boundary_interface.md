@@ -238,7 +238,7 @@ The Section 7 open problem and the existing L172 account are not
 re-extracted or re-examined.
 
 The comparison consumer is
-[[../math/research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/_index|L180's forward-indicator dichotomy paragraph]],
+[[../wiki/research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/_index|L180's forward-indicator dichotomy paragraph]],
 whose lines 24–28 describe $\chi_O$ as the indicator series of a divergent
 orbit's value set $O$, assert radius exactly 1, and state a rational versus
 natural-boundary dichotomy. The comparison is limited to that paragraph;

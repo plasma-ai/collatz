@@ -82,7 +82,7 @@ elsewhere in the PDF does not establish statement or proof coverage there.
 
 ## Prospective corpus use
 
-[[../math/research/models_computation/m3_survival_upper_bound_l498/doors/limit_existence/_index|L498's
+[[../wiki/research/models_computation/m3_survival_upper_bound_l498/doors/limit_existence/_index|L498's
 limit-existence door]] supplies prospective motivation: its “natural route”
 paragraph describes a fixed pair of nonnegative matrices and an unresolved
 uniformity upgrade along a particular driving orbit. The source theorem

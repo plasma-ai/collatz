@@ -85,7 +85,7 @@ clause at `f(z) = A/B + (C/D)·f(z^d)`, `b = p^w` (or `r p^w / s`): here
 `d^2 > d`, `d > 1`; `α = b` lies in `K ∩ U \ {0}` since `|b|_p < 1`; and
 `P(α^{d^k}, f(α^{d^k}), u) ≢ 0` in `u` whenever `B(α^{d^k}) C(α^{d^k}) ≠ 0`,
 which Bugeaud-Yao's `B·C·D ≠ 0` along the orbit supplies.
-Author-recorded source use: [[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle §7.3 proposes this Theorem's measure as a transcendence leg for its paperfolding close]]. That consequence and application remain unverified. The [[wang_xu_2006_padic_transcendence_measures_mahler/evidence/verify/page_464_theorem/_index|original scoped FAIL]] concerns the selected source transcription.
+Author-recorded source use: [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle §7.3 proposes this Theorem's measure as a transcendence leg for its paperfolding close]]. That consequence and application remain unverified. The [[wang_xu_2006_padic_transcendence_measures_mahler/evidence/verify/page_464_theorem/_index|original scoped FAIL]] concerns the selected source transcription.
 
 Author-recorded read status: **claims checked**, limited to the setting and
 the Theorem (p. 464) as transcribed above, on the strength of the

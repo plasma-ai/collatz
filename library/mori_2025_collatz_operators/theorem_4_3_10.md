@@ -65,13 +65,13 @@ to show Q e_1 ∈ {0, e_1} for a projection Q in the commutant. Nothing here
 verifies these proofs.
 
 In the corpus,
-[[../math/research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|L66's
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|L66's
 mori_reducing_subspaces lead]] records the theorem as the Cuntz-algebra
 equivalence ("Thm 4.3.10"), which matches the print. The lead does not
 say that this formulation lives on the basis indexed by N_1 ∪ N_2 and uses
 the first-return map P rather than the operators of Section 4.2; the
 "(2,3) Cuntz–Li form" V_± on l^2(Z) written on
-[[../math/research/wall/foundations/no_affine_linearization_l66/leads/covariance_flip_no_go/_index|covariance_flip_no_go]]
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/covariance_flip_no_go/_index|covariance_flip_no_go]]
 and
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/schreier_spectral_measure/_index|schreier_spectral_measure]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/schreier_spectral_measure/_index|schreier_spectral_measure]]
 is the corpus's own construction, not printed in this paper.

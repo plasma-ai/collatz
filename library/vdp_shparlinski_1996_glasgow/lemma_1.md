@@ -56,7 +56,7 @@ pure periodic with minimal period τ ≤ exp((6n log n)^{1/2}) and H_N(A) ≤ ||
 exp(O(τ log L + dτ log τ)).
 
 In the corpus,
-[[../math/research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/parity_holonomic_rationality/_index|L172's
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/parity_holonomic_rationality/_index|L172's
 parity_holonomic_rationality lead]] applies the lemma to the parity series
 π_n(z) = Σ_k (a_k mod 2) z^k, whose coefficients lie in {0, 1}, reading it
 as "a power series whose coefficients come from a finite set and which is
@@ -67,5 +67,5 @@ known", citing [5] and [17]). The lead's label "Theorem 1.2" is Bell and
 Chen's (J. Combin. Theory Ser. A 151 (2017)), not this paper's, and its
 mention of Szegő's 1922 theorem comes from Bell–Chen: the Glasgow paper
 credits Carlson and Pólya and does not cite Szegő 1922. The
-[[../math/research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lane_hardening_pass/_index|lane_hardening_pass
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lane_hardening_pass/_index|lane_hardening_pass
 lead]] consumes the same reading. No claim of record consumes the lemma.

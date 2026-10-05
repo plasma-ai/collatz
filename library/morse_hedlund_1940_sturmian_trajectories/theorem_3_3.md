@@ -66,11 +66,11 @@ and periodic, or rational frequency and skew — periodic to the right of
 the initial cell of the critical chain and to the left of its final
 cell, hence eventually periodic in both directions. In the symbol
 sequence (Theorem 7.1) the same holds block by block.
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/_proof|L346's proof]]
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_proof|L346's proof]]
 imports "An infinite balanced binary word is either ultimately periodic
 or Sturmian (classical classification, Morse–Hedlund / Coven–Hedlund;
 skew words are ultimately periodic)" at tier 0, and
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]] flags
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]] flags
 the same import; for a one-sided word the paper's forms are Theorems
 6.2–6.4 on beams (pages 20–21), and the textbook form is Theorem 2.1.5
 on

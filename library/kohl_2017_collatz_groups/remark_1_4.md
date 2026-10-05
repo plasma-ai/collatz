@@ -62,7 +62,7 @@ simplicity of G_{2,1} gives the isomorphism; the "straightforward
 calculation" and Higman's presentation were not checked here.
 
 In the corpus,
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's ambient_class_transposition_sandwich lead]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's ambient_class_transposition_sandwich lead]]
 pins CT_2(Z) = Thompson's V to these two remarks and the absence of a
 tree structure for the two-prime group CT_{2,3}(Z) to Remark 1.4; it then
 imports the embedding of F_2 in V from Bleak–Salazar-Díaz (their Theorem

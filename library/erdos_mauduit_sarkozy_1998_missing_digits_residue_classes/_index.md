@@ -156,7 +156,7 @@ where Theorem 5 is meant. The references (page 120) are [COQ1]–[COQ3],
 [SAR].
 
 **Hooks.**
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|L568's
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|L568's
 digit_fiber_count_estimate lead]] names the paper, by title, as the
 foundational missing-digit equidistribution result of the literature
 home its fiber count sits in, cites Theorem 1 on page 102 (correct), and

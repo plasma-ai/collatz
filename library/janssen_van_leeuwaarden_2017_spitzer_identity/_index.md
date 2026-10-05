@@ -37,6 +37,6 @@ The [Proposition 2 account](proposition_2.md) records the applicable scope
 and a sign defect in the displayed proof.
 
 The
-[[../math/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival argument]]
+[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival argument]]
 proves its positive-walk specialization directly. This source supplies
 attribution and context, not an unproved application bridge.

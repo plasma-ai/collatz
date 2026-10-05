@@ -72,7 +72,7 @@ integer multiplier); Appendix A names the Lean derivation
 `CZ.pseudoPisot_approx_of_subspace` from the single cited theorem.
 
 In the corpus,
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|L527's band_return_seed_floors route]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|L527's band_return_seed_floors route]]
 imports the theorem in the Remark 4.2 specialization, with q = M_i an
 integer bank, u = 3^{b_i} 2^{−a_i} ∈ Γ and 0 < ‖qu‖ certified by an odd
 carry, and prices the mantissa at |q|^{−1−ϵ} "with no height

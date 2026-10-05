@@ -56,7 +56,7 @@ The [[de_mol_2008_tag_systems_collatz/theorem_2_1|Theorem 2.1 account]]
 records the exact rules, notation translation, displayed endpoints and counts,
 and halt qualification of section 2.1. It supplies the construction provenance
 behind
-[[../math/theory/models_computation/L17_tag_system_equivalence/_index|L17's
+[[../wiki/theory/models_computation/L17_tag_system_equivalence/_index|L17's
 self-contained tag-system bridge]]. L17 cites De Mol as provenance, not as a
 proof dependency. Its exact word inventories, first-arrival assertions and
 composition argument retain their own self-contained warrant.

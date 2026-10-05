@@ -46,7 +46,7 @@ proof: the sentence before the proposition calls it "a direct consequence of
 that is, is finite.
 
 In the corpus,
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's
 afs_tape_dichotomy route]] lists "no real's expansion is eventually
 periodic" among the three facts of its printed base and among its
 "companion receipts", omitting the printed exception 0^ω (the expansion of

@@ -58,12 +58,12 @@ M_n. The lemma does not say that every reducing subspace is a sum of class
 spans, that is, that the commutant consists of the diagonal operators
 constant on classes; the paper characterizes the commutant only under the
 conjecture (Lemma 4.2.5, Theorem 4.2.6). The corpus pages
-[[../math/research/wall/foundations/no_affine_linearization_l66/leads/covariance_flip_no_go/_index|covariance_flip_no_go]],
-[[../math/research/wall/foundations/no_affine_linearization_l66/leads/aadic_duality_orbit_transport/_index|aadic_duality_orbit_transport]],
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction/_index|one_object_reduction]],
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/_index|d1_d3_orbit_partition_enrichment]]
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/covariance_flip_no_go/_index|covariance_flip_no_go]],
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/aadic_duality_orbit_transport/_index|aadic_duality_orbit_transport]],
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction/_index|one_object_reduction]],
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/_index|d1_d3_orbit_partition_enrichment]]
 and
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/banach_tarski_gating_protocol/_index|banach_tarski_gating_protocol]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/banach_tarski_gating_protocol/_index|banach_tarski_gating_protocol]]
 cite the lemma as "the reducing-subspace lattice of the concrete
 representation is the orbit partition"; that identity is their reading and
 needs an argument the paper does not print. The covariance-flip lead also

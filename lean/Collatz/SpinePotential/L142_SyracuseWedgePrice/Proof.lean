@@ -1,7 +1,7 @@
 /-
 Collatz/SpinePotential/L142_SyracuseWedgePrice/Proof.lean -- the
 proof of claim L142, following the wiki proof page
-(math/theory/spine_potential/L142_syracuse_wedge_price/_proof.md): (i) by
+(wiki/theory/spine_potential/L142_syracuse_wedge_price/_proof.md): (i) by
 multiplying the block relations and telescoping (the ℤ-typed form by
 the identical ring argument -- the identity uses no ordering), (ii)
 and (iii-ceiling) through the shared rate engine `c^p·2^e ≤ d^p` with

@@ -143,7 +143,7 @@ entries: [7] is Hecke (1922), [8] Kesten (1966), [13] Ostrowski (1922),
 printed "to appear"), and [15]–[18] Sós.
 
 **Hooks.**
-[[../math/research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|L527's walled kesten_timetable_discrepancy door]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|L527's walled kesten_timetable_discrepancy door]]
 names "Kesten/Dupain-Sos bounded-remainder discrepancy machinery" as the
 route it priced against the deep-horn timetable and cites this card as
 holding the paper as a journal scan, claims checked for Theorems A and B;

@@ -2,7 +2,7 @@
 Collatz/G0Cycles/L619_CornerPrefixBudgetExclusion/Statement.lean
 -- statement surface for L619 (corner-prefix budget exclusion).
 
-Wiki claim: math/theory/g0_cycles/L619_corner_prefix_budget_exclusion.
+Wiki claim: wiki/theory/g0_cycles/L619_corner_prefix_budget_exclusion.
 
 Map convention: `collatzT` is the positive shortcut map.  The rational
 corner threshold is named `cornerThreshold` so that it is never confused

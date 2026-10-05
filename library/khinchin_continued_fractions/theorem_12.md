@@ -39,6 +39,6 @@ of page 13 of the held 1964 Chicago copy (identified on the source
 digest); the printed proof is the descent q_k >= 2 q_{k-2} from the recursion
 (7).
 
-[[../math/theory/g0_cycles/L5_real_relaxation_barrier/_proof|L5's Step 2]] needs
+[[../wiki/theory/g0_cycles/L5_real_relaxation_barrier/_proof|L5's Step 2]] needs
 only q_j -> infinity from "ch. I"; this theorem is the printed source of
 that growth.

@@ -57,9 +57,9 @@ with no text layer; page 212 prints "(Eingegangen am 24. April 1989)".
 Held as
 [vaananen_wallisser_1989_tschakaloff_independence.pdf](vaananen_wallisser_1989_tschakaloff_independence.pdf):
 922,554 bytes. The
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|ramp lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|ramp lead]]
 and its
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/_index|verification]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/_index|verification]]
 read pages 200–201 of a scan and refer its identity to this card; no
 other record pins it. Springer's free first-page preview
 (`https://page-one.springer.com/pdf/preview/10.1007/BF01168299`) carries
@@ -106,7 +106,7 @@ L = h_0 f(0) + Σ_{τ≤σ} Σ_{j≤l} h_{τ,j} f^{(τ)}(α_j) with rational
 integer coefficients not all zero and H = max{|h_0|, |h_{τ,j}|}, every
 ε > 0 has an effectively computable Λ = Λ(q, p, α_1, …, α_l, l, σ, ε)
 with |L|_p > Λ H^{−δ(p)−θ−ε}, where θ = θ(l, σ, γ) is the exponent
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
 transcribes. The consumers' record at σ = 0 (δ(p) = 1 for p prime, the
 same θ and the same measure for f(0) and the f(α_i)) agrees with the
 print, and that the measured values at general σ are f(0) and
@@ -121,33 +121,33 @@ page 199, and T_q(z) = f(qz) is the Tschakaloff series
 
 The corpus imports the SATZ verbatim as a conditional input, never
 re-proved:
-[[../math/theory/g1_tower/L602_quasi_affine_reach_package/_index|L602]]
+[[../wiki/theory/g1_tower/L602_quasi_affine_reach_package/_index|L602]]
 fences every irrationality conclusion of its mechanism as conditional
 on this theorem (its statement names the paper; its corollary
 restates the hypothesis γ < Γ(ℓ, 0) as a divergence-rate ceiling; its
-[[../math/theory/g1_tower/L602_quasi_affine_reach_package/derivation/_index|derivation package]]
+[[../wiki/theory/g1_tower/L602_quasi_affine_reach_package/derivation/_index|derivation package]]
 and
-[[../math/theory/g1_tower/L602_quasi_affine_reach_package/derivation/derivation|derivation]]
+[[../wiki/theory/g1_tower/L602_quasi_affine_reach_package/derivation/derivation|derivation]]
 carry the ℓ = 3 and ℓ = 4 families conditional on it and cite the
 functional equation from page 199);
-[[../math/theory/g1_tower/L603_collapse_no_cancellation/_index|L603]] cites
+[[../wiki/theory/g1_tower/L603_collapse_no_cancellation/_index|L603]] cites
 only the functional equation. On the research side
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
 applies it at (l, σ, p) = (1, 0, 2) for the constant-gap family and at
 (2, 0, 2) for THEOREM R1(b), stating the dependency in full and
 checking hypotheses at the page image;
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
 instantiates the printed exponent θ;
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window]]
 places its ℓ = 2 window beside Rochev's;
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/merged_immune_geography/_index|merged_immune_geography]],
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|qdifference_window_correction]],
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/merged_immune_geography/_index|merged_immune_geography]],
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|qdifference_window_correction]],
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]]
 (why it cannot be reused on geometric exponents),
-[[../math/research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]],
-[[../math/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|qdiff_tschakaloff_transposition]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]],
+[[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|qdiff_tschakaloff_transposition]]
 and
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
 (the ℓ = 1 qualitative case beside the 1991 measure) cite it at the
 ramp lead's standing. The 1991 companion (J. Number Theory 39,
 225–236) is a separate source, carded at

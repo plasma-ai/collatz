@@ -38,7 +38,7 @@ continuous extension U of the 3n+1 function to the real line and states
 a U-trajectory conjecture generalizing the 3n+1 conjecture. Complements
 the semigroup picture: one interpolating map instead of two free
 generators. Hook prospective — the same single-map lane as
-[[../math/theory/wall/smooth_flow/_index|the smooth-flow family]], whose
+[[../wiki/theory/wall/smooth_flow/_index|the smooth-flow family]], whose
 flow-embedding rigidity results are proved for Chamberland's extension
 f_C, not for this U; no page consumes the U-extension yet.
 

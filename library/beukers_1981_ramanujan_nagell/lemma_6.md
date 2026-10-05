@@ -53,7 +53,7 @@ Theorem 3 ("Applying Lemma 6 we find that m ≥ 51 + 2l"), where with the
 upper bounds (13)–(14) it limits the number of solutions.
 
 In the corpus
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|the
 pair_rigidity_saturation route]] names the lemma within "Lemmas 4/6/8: the
 2-adic gap principle and Padé determinant", among the printed costumes of
 its cross-d rigidity engine in a survey-level novelty pass; the label names

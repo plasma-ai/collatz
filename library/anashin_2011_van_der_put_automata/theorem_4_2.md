@@ -215,7 +215,7 @@ stated; no tier or new verdict attaches to this filing/status text.
 
 ## Tracking-dictionary use: an unresolved application
 
-The [[../math/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index|tracking-dictionary
+The [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index|tracking-dictionary
 route invokes the criterion to restrict finite-state forecast instruments]].
 Its dictionary describes the forecast bit from the strict past, and its
 attribution paragraph combines a prefix split for $\Phi$ with the unnamed

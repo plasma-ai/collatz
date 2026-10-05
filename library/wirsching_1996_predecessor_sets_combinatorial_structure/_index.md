@@ -161,7 +161,7 @@ diverges (page 283) and that Lemma 3.7 does not settle it (page 284).
 
 **Consumers and the print.** The consumer that owes the "Wirsching
 DM148" check is
-[[../math/research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|L564's
+[[../wiki/research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|L564's
 walk_prior_art_docket lead]], which describes it as a
 completeness-neighbour check on "small sequences", "the fiber counts"
 and "the feasible-vector residue lemma" and locates the small-sequences
@@ -182,7 +182,7 @@ uniqueness statement is Lemma 3.1. The docket's check is not recorded
 here; the two preceding sentences are the print facts it needs, and its
 disposition stays with the docket.
 
-[[../math/research/wall/wallk/mirror_calculus_package_l563/routes/published_rebase_imports/_index|L563's
+[[../wiki/research/wall/wallk/mirror_calculus_package_l563/routes/published_rebase_imports/_index|L563's
 published_rebase_imports route]] names the "small sequences" section
 with the caveat that the snippet it knows is fiber-uniqueness, not
 monotone pruning; that agrees with the print, where the fiber-uniqueness
@@ -195,7 +195,7 @@ of which this card holds or checks; its counterpart here is (2.13) on
 page 275 and the inner sum of (3.2) on page 278, with the coins 1 and
 2·3^{i−1} of page 274 and the bounds α_i < 2·3^{i−1} of (2.1). The
 class-function property that
-[[../math/research/g2_divergence/c1/odd_children_rotation_l14/leads/wirsching_predecessor_density/_index|L14's
+[[../wiki/research/g2_divergence/c1/odd_children_rotation_l14/leads/wirsching_predecessor_density/_index|L14's
 wirsching_predecessor_density lead]] reads from the 2003 paper and the
 1998 monograph, and that the route locates at the 2003 paper's display
 (1.2), appears here on page 279 for g_a(k, μ), as a consequence of
@@ -209,18 +209,18 @@ page prints the SSDI 0012-365X(94)00243-6, whose check character differs
 from the DOI suffix.
 
 **Hooks.**
-[[../math/research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|L564's
+[[../wiki/research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|L564's
 walk_prior_art_docket lead]] owes the "Wirsching DM148"
 completeness-neighbour check (the small sequences, the fiber counts and
 the feasible-vector residue lemma), having read only the abstract and
 Lagarias's bibliography-1 annotation of the 1998 book;
-[[../math/research/wall/wallk/mirror_calculus_package_l563/routes/published_rebase_imports/_index|L563's
+[[../wiki/research/wall/wallk/mirror_calculus_package_l563/routes/published_rebase_imports/_index|L563's
 published_rebase_imports route]] names the Discrete Math. 148 "small
 sequences" section as one of three completeness-neighbour checks to run
 before L564(2)'s novelty language hardens. Neither page consumes a
 statement of this paper; the print facts their check needs are recorded
 above, and the check's disposition stays with those pages.
-[[../math/research/g2_divergence/c1/odd_children_rotation_l14/leads/wirsching_predecessor_density/_index|L14's
+[[../wiki/research/g2_divergence/c1/odd_children_rotation_l14/leads/wirsching_predecessor_density/_index|L14's
 wirsching_predecessor_density lead]] reads Wirsching's
 predecessor-density program from two other works, the Discrete Contin.
 Dyn. Syst. 9 (2003) paper and the Lecture Notes in Mathematics 1681

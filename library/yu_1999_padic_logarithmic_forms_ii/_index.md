@@ -220,7 +220,7 @@ is page 337's own statement of purpose.
 cites part II with journal, volume, issue, pages and DOI: the running head
 "ACTA ARITHMETICA LXXXIX.4 (1999)" (page 337) and the pages 337–378 agree,
 and the DOI is the publisher's, not printed.
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|L528's
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|L528's
 moved_corner_residue_pincer route]] lists "II: Acta Arith. 89 (1999)" in
 the lineage of Yu's Acta Math. 211 (2013) constant in a theorem-level
 comparison of published constants and consumes nothing of this print;
@@ -229,7 +229,7 @@ not in this print, and the factors of (1.10) that involve n are accounted
 for in the Theorem 1 paragraph.
 [[yu_1989_linear_forms_padic_logarithms/_index|The Yu (1989) card]]
 names the series as later work than the theorem
-[[../math/theory/g1_tower/L591_linear_forms_import_row/_index|L591]] consumes
+[[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591]] consumes
 through de Weger's tract; reference [8] on page 378 is that 1989 paper and
 the received date 16 November 1998 confirms the order.
 [[gyory_yu_2006_s_unit_decomposable_form_bounds/_index|The Győry–Yu

@@ -37,10 +37,10 @@ equations (Abel, Schroder). The map from "interpolate 3x+1 into
 continuous time" to the functional equations that decision actually
 requires. Hook prospective — the corpus already answers its own
 instance:
-[[../math/theory/wall/smooth_flow/L177_flow_embedding_criterion/_index|L177's
+[[../wiki/theory/wall/smooth_flow/L177_flow_embedding_criterion/_index|L177's
 flow-embedding criterion]] decides embeddability for the Chamberland
 extension through the Koenigs-clock coordinates of
-[[../math/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index|L171's
+[[../wiki/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index|L171's
 connection cocycle]] (the Schroder-linearization language this survey
 systematizes), and no page there consumes this survey yet.
 

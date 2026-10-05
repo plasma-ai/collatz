@@ -37,9 +37,9 @@ gcd bound to height lower bounds for rational functions evaluated at
 S-unit points, via the subspace theorem — the moving-target machinery
 in its general form, still ineffective. The companion to the
 Bugeaud-Corvaja-Zannier bound on the same doors:
-[[../math/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|g0's
+[[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|g0's
 two-defect frontier / bcz_gcd_upper_bound door on L372]],
-[[../math/research/g1_tower/break_rewrite_dissolved_l379/doors/break_ledger/_index|g1's
+[[../wiki/research/g1_tower/break_rewrite_dissolved_l379/doors/break_ledger/_index|g1's
 break-ledger door]], and the wall's wild-places obstruction pricing
 (see the [[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|Bugeaud–Corvaja–Zannier
 source]]). These hooks name prospective machinery. L568's

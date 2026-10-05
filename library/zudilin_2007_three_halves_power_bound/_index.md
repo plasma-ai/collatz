@@ -77,13 +77,13 @@ verification, consumer-application verdict or tier promotion.
 
 ## Historical corpus references
 
-The [[../math/theory/g0_cycles/L229_w92_window/obstruction_map|m = 92 obstruction map]]
+The [[../wiki/theory/g0_cycles/L229_w92_window/obstruction_map|m = 92 obstruction map]]
 records the exponential fractional-parts family as dead for `m ≥ 2` in its
 stated setting. Its table row explicitly names and links “Zudilin 2007,
 Theorem 1” as a historical specimen, qualified as author-checked statement
 only with independent source fidelity pending at the reviewed pin.
 
-The [[../math/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index|L529 demand-law discussion]]
+The [[../wiki/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index|L529 demand-law discussion]]
 expressly disclaims improvement of published Habsieger/Zudilin floors.
 These are historical published-row references, not established applications
 of Theorem 1's hypotheses. The obstruction argument, schema and its generic

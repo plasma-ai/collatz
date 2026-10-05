@@ -124,7 +124,7 @@ states that Schanuel's conjecture, Conjecture 9.2, implies (*) when
 p_1, …, p_k are multiplicatively independent, e.g. 2, 3, 5).
 
 The corpus consumes the paper on one research lead.
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/_index|L528's
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/_index|L528's
 ladder_slicing_two_base_repulsion lead]] specifies, as its link 6, "Yu's
 Theorem 1.5 (arXiv:1811.11073, Trans. AMS 2021) in its windowed band-count
 form" for an import that is "not yet minted"; its transcription matches
@@ -139,7 +139,7 @@ names a proof method not checked here; the lead's constant extraction
 lead's link 3 describes the paper's uniform box-dimension-zero statement
 as holding "when the dimensions sum past 1"; the abstract (page 1),
 Theorem 1.6 and Corollary 1.7 (page 3) assume dim_H A_2 + dim_H A_3 < 1.
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection/_index|L568's
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection/_index|L568's
 fiber_itinerary_intersection lead]] names "direct counting in the Han Yu
 style" as a donor genre without a statement. No theory page consumes the
 paper. Its shelf neighbors are

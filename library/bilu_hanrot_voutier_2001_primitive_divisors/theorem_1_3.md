@@ -67,7 +67,7 @@ cyclotomic criterion" (page 7), and was not read.
 With Theorem C for 4 < n ≤ 30 and Theorem 1.4 for n > 30, the theorem
 completes the report's list of Lucas and Lehmer numbers without
 primitive divisors.
-[[../math/theory/g0_cycles/L75_ray_zsygmondy/_proof|L75's proof remark]] relies
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_proof|L75's proof remark]] relies
 on the absence of the pair (3, 2), that is (a, b) = (5, 1), from Tables 1
 and 3 for 2 ≤ m ≤ 30. For pairs of coprime integers α > β ≥ 1, where
 (a, b) = (α + β, (α − β)²) has a ≥ 3 and b a positive square, Table 3

@@ -95,16 +95,16 @@ Section 4 (pages 12–22) proves Theorem 1.2. Nothing is verified here.
 
 The corpus cites the paper on research pages only, as the source of a
 free subgroup of rank two in V, and no claim consumes it.
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's
 ambient_class_transposition_sandwich lead]] writes that the paper proves
 F_2 embeds in V and, with Kohl's identification CT_2(Z) = V, concludes
 that the ambient class-transposition group CT_{2,3}(Z) contains F_2 and
 is non-amenable; it repeats the citation for "the free non-amenable
 object" and lists it in its upgrade condition among the checked citations. The
-[[../math/research/g0_cycles/necklace_gcd_package_l337/leads/perpetuity_quasimorphism_direction/_index|perpetuity_quasimorphism_direction
+[[../wiki/research/g0_cycles/necklace_gcd_package_l337/leads/perpetuity_quasimorphism_direction/_index|perpetuity_quasimorphism_direction
 lead of L337]] quotes the sandwich's "F_2 inside CT_{2,3}(Z), via Bleak and
 Salazar-Diaz", and the
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|gt_tarski_side
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|gt_tarski_side
 lead]] restates the containment without naming the paper. The attribution to
 carry: F_2 = Z * Z is Theorem 1.1 at K_1 = K_2 = Z, since Z is in A, but the
 paper presents the free subgroups of V as a previously observed, obvious

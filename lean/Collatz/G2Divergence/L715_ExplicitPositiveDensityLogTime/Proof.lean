@@ -1,7 +1,7 @@
 /-
 Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Proof.lean
 -- the proof of claim L715, following the wiki proof page
-(math/theory/g2_divergence/L715_explicit_positive_density_log_time/_proof.md).
+(wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_proof.md).
 
 The adapted unit-seed theorem supplies the sharp 523/50 clock bound. Exact
 constant, map and count correspondences transfer it to the corpus statement;

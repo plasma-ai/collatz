@@ -60,7 +60,7 @@ page 31, printed pages 31–32 are PDF pages 38–39 and printed page 102
 is PDF page 109. Its text layer is a February 2022 Acrobat OCR pass over
 the 2012 scan that garbles the displays, so the statements below were
 read on the page images. The same copy is the source
-[[../math/theory/g1_tower/L591_linear_forms_import_row/_index|L591]] reads for its
+[[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591]] reads for its
 import row. The imprint page prints "Copyright © 1989, Stichting Mathematisch
 Centrum, Amsterdam. Printed in the Netherlands"; no license is inferred from it.
 
@@ -100,24 +100,24 @@ on max(p_i) only such that x − y > y/(log y)^c for all x, y ∈ S with
 x > y ≥ 3.
 
 The corpus consumes the lemma through one theory page:
-[[../math/theory/g1_tower/L591_linear_forms_import_row/_index|L591's import row
+[[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591's import row
 transcribes Lemma 2.6 as its section B, the Yu-lineage 2-adic source
 statement (B.1)–(B.2), specializes it to p = 2 over Q as the cap (B.3),
 and consumes it as published at tier 0, single-source]]; its
-[[../math/theory/g1_tower/L591_linear_forms_import_row/evidence/_index|evidence]]
+[[../wiki/theory/g1_tower/L591_linear_forms_import_row/evidence/_index|evidence]]
 checks the row's specializations and interval arithmetic and reads neither
 this copy nor the theorem. The research copy of that row,
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row/_index|the
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row/_index|the
 linear_forms_import_row route]], carries the same section, and
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|the
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|the
 dlog_linear_forms_trichotomy route]] and
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality/_index|the
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality/_index|the
 coset_minimum_duality route]] consume the lemma only through L591's
 interface (I.4). The Tijdeman quotation of page 102 is the per-hop gap
 input read by
-[[../math/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
+[[../wiki/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
 bounded_type_hop_ceiling route]] and
-[[../math/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|the
+[[../wiki/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|the
 pillai_source_pass lead]], which also names Theorems 5.1, 5.5, 6.1 and
 6.2 in its bounds-and-censuses citation. The
 [statement interfaces](sunit_census_statement_interfaces.md) distinguish the
@@ -125,9 +125,9 @@ four labeled statements, their exact domains and the limited scope of their
 printed tables, and compare only that lead's six-line citation. Chapter 3's
 inhomogeneous lattice reduction, also named as transportable machinery,
 remains unread here;
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/cycle_lineage_prior_pass/_index|the
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/cycle_lineage_prior_pass/_index|the
 cycle_lineage_prior_pass lead]] names the same reduction technology, and
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|the
 pair_rigidity_saturation route]] cites Sections 3.9 and 3.11 as the
 pure-form frame. The neighboring cards on the linear-forms shelf are
 [[bugeaud_laurent_1996_padic_distance_powers/_index|Bugeaud–Laurent

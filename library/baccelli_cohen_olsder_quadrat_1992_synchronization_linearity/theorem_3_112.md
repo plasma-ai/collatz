@@ -92,7 +92,7 @@ at every node, and shows d >= rho by a circuit-length argument. Neither
 proof was read past its first lines.
 
 In the corpus, step (1) of Lemma N on
-[[../math/theory/models_computation/L41_trajectory_forcing_kill/_proof|L41's
+[[../wiki/theory/models_computation/L41_trajectory_forcing_kill/_proof|L41's
 proof page]] cites "the max-plus cyclicity theorem for irreducible
 matrices (Synchronization and Linearity, ch. 3)" for the within-component
 normal form: on a strongly connected component C with at least one

@@ -3,7 +3,7 @@ Collatz/G0Cycles/L375_C1Kernel/Fidelity.lean --
 statement-fidelity suite for claim L375 (C1 necklace coprimality and
 the loophole cells).
 
-Wiki claim: math/theory/g0_cycles/L375_c1_kernel. Pin taxonomy:
+Wiki claim: wiki/theory/g0_cycles/L375_c1_kernel. Pin taxonomy:
 
 * Display-form pin: the statement field defines rho by the prefix-sum
   display `rho(w) = SUM_{i<|w|} 3^{|w|-1-i} 2^{E_i}`; `wordRho` is a

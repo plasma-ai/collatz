@@ -148,7 +148,7 @@ has three items.
 
 The corpus consumes the paper on research pages only; it carries no
 standing here.
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|L528's
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|L528's
 korobov_repetend_reformulation route]] is built on identity (4), read
 backward at q = 2 and odd conductors D as "the windowed ⟨2⟩-coset minimum
 … is the first-occurrence position of the corresponding bit-block in the
@@ -161,23 +161,23 @@ editions held: both print γ = 1/(3·10⁶) in Theorems 4 and 5 and the
 exponent 1 − 1/(3·10⁶ r²) at the end of Theorem 4's proof (669 / 674).
 The route also omits Theorem 4's hypotheses α > 12β and 1.5 < r < α/(8β)
 and the coprimality conditions.
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|L527's
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|L527's
 deficit_correlation_closure route]] reads the theorem as effective
 power-saving cancellation for {a · 2^j mod 3^k} in ranges
 N ≥ exp(c (k log 3)^{2/3}), a derived reading consistent with Theorem 4 at
 p = 3, q = 2 (where (7) gives β = 1), not a printed statement.
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|L568's
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|L568's
 prime_power_conductor_frontier lead]] and
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/leads/_index|its
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/_index|its
 leads index]] assign the p = 3, k → ∞, full-index ⟨2⟩ regime to
 "Korobov's (1972; book 1992)" on the authority of Shparlinski's 2016
 survey and price the bounds as equidistribution;
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality/_index|coset_minimum_duality]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality/_index|coset_minimum_duality]]
 files the paper in the "Stoneham/Korobov normality line" and the
 "Korobov/Konyagin–Shparlinski class";
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/_index|center_gate_descent_transfer]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/_index|center_gate_descent_transfer]]
 names "the Korobov equidistribution ceiling"; and
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/_index|L528's
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/_index|L528's
 routes index]] carries the route's row. The consumers set Korobov's
 ceiling against the two-logarithm floor of
 [[bugeaud_laurent_1996_padic_distance_powers/_index|Bugeaud–Laurent (1996)]]

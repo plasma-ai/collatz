@@ -43,7 +43,7 @@ terms contributing 1/2.
 
 The lemma is the paper's engine: the proof of Theorem 2.6 (pages 12–13)
 and the proof of Lemma 3.1 (page 15) both start from it. In the corpus,
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|L528's face_freeze_anchor_form route]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|L528's face_freeze_anchor_form route]]
 names "Eliahou 1993–Rozier Lemma 2.5" as the odd-clock bank-product
 identity nearest to its even-step product. Caution: the product runs
 over the odd terms among the first j terms n, …, T^{(j−1)}(n), including

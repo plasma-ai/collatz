@@ -215,7 +215,7 @@ That referenced text was not inspected. No proof of Lemma 5.1 is verified here.
 ## Consumer notation and remaining correspondence
 
 The
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|moved-corner route borrows this coefficient machinery for its recorded determinant probe]].
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|moved-corner route borrows this coefficient machinery for its recorded determinant probe]].
 Its normalization paragraph describes a rational matrix before clearing
 denominators and a second matrix after row scaling. Its numerical determinant
 identities are the consumer's record, not results checked by this extraction.

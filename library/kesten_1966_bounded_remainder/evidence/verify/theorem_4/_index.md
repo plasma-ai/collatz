@@ -28,7 +28,7 @@ and
 The snapshots are kept with `.txt` appended to each filename; they are the
 reviewed text apart from the held PDF's digest, dropped from the source card's
 provenance line. The held PDF is the one on the source card. The consumer
-`math/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` at the reviewed
+`wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` at the reviewed
 revision was byte-identical to that file as it stood on 2026-09-11T07:28:10Z,
 and on 2026-10-03 the file was still byte-identical to that text. L346 lines
 47–57 are setting context only; within lines 130–140, comparison is limited to

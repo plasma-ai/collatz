@@ -162,7 +162,7 @@ license metadata are not reconstructed from this review.
 ## Corpus correspondence
 
 The
-[[../math/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index|L80 coprime-base-points source-use record]]
+[[../wiki/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index|L80 coprime-base-points source-use record]]
 names Corollary 2 and its constants, records a specialization at
 $(b_1,\alpha_1,b_2,\alpha_2)=(n,2,k,3)$ with $D=1$, and explicitly says this
 input is not consumed on its proof path. Its expression in $n,k$ and $\log 3$
@@ -173,7 +173,7 @@ consumer's uniformity and $\beta_0$ claims nor its primitive-part boundary has
 been evaluated by this extraction.
 
 The
-[[../math/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index|L116 m-aware-margin-bound comparison]]
+[[../wiki/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index|L116 m-aware-margin-bound comparison]]
 provides genre context only. No assertion is made that Laurent literally states
 that consumer's polynomial model. Its model, crossing calculation, residual
 window, and applicability of Laurent remain outside this reading.

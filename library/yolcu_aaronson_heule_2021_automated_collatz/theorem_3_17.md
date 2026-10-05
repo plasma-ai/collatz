@@ -68,15 +68,15 @@ rule application, not only over canonical strings under a fixed strategy
 (arXiv page 17).
 
 In the corpus,
-[[../math/research/models_computation/trajectory_forcing_kill_l41/leads/yah_encoding_boundary/_index|L41's yah_encoding_boundary lead]]
+[[../wiki/research/models_computation/trajectory_forcing_kill_l41/leads/yah_encoding_boundary/_index|L41's yah_encoding_boundary lead]]
 records this equivalence as the reformulation the program searches
 certificates for, and contrasts the mixed-base encoding with the tag
 encoding of L41's kills;
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/termination_certificate_reading/_index|L527's termination_certificate_reading lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/termination_certificate_reading/_index|L527's termination_certificate_reading lead]]
 reads it as a statement stronger than L527 (both horns of the conjecture
 at once), so that a termination certificate for T is a ranking function
 over every string; and
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/_index|L568's yah_termination_certificates route]]
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/_index|L568's yah_termination_certificates route]]
 takes the genre, exact-string rewriting with SAT-searched interpretations,
 as its docking mechanism. Caution: the theorem is about the shortcut map
 T and the designated value 1; a consumer working with the 3n + 1 map C or

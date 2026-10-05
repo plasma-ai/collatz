@@ -86,9 +86,9 @@ law on the entire group. No global TV-to-uniform claim is extracted.
 bound from which the source derives this result in Section 6, as announced
 on page 12. [Remark 1.18](remark_1_18.md) supplies the source-stated
 converse relation. The
-[[../math/research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index|headline_decay_pin
+[[../wiki/research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index|headline_decay_pin
 lead]] invokes this equivalence; the
-[[../math/theory/g2_divergence/b2/L434_tao_consumption_map/_index|L434 consumption map]]
+[[../wiki/theory/g2_divergence/b2/L434_tao_consumption_map/_index|L434 consumption map]]
 must retain its own normalization and object-matching obligations when
 using it.
 

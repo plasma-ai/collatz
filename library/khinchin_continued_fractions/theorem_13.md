@@ -43,7 +43,7 @@ of page 15 and of the restatement on page 20 of the held 1964 Chicago
 copy (identified on the source digest). Multiplied by q_k it reads
 |q_k alpha - p_k| > 1/(q_{k+1} + q_k).
 
-[[../math/theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_proof|L235]]
+[[../wiki/theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_proof|L235]]
 records the same bound, "|q_n alpha - p_n| > 1/(q_n + q_{n+1}) = 1/s_n is
 the pair-sum bound the chaining uses", as a side statement proved on the
 page without citing the book; that page's citation is to
@@ -51,5 +51,5 @@ page without citing the book; that page's citation is to
 [[khinchin_continued_fractions/theorem_9|Theorem 9]] the bound
 gives the strict decrease |q_{k+1} alpha - p_{k+1}| < 1/q_{k+2} <=
 1/(q_{k+1} + q_k) < |q_k alpha - p_k| that
-[[../math/theory/g0_cycles/L46_records_are_rungs/_proof|L46]] lists among its
+[[../wiki/theory/g0_cycles/L46_records_are_rungs/_proof|L46]] lists among its
 standard facts; that inference is this card's, not a printed theorem.

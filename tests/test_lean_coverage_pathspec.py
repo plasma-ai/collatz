@@ -1,4 +1,4 @@
-"""The documentation-excluding pathspec of wiki/verification.md lists exactly the Lean build inputs."""
+"""The documentation-excluding pathspec of docs/verification.md lists exactly the Lean build inputs."""
 
 from __future__ import annotations
 

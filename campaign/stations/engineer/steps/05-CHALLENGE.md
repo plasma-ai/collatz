@@ -6,7 +6,7 @@ detached: true
 ## Challenge
 
 This fresh Astra thread reads only, in this order: this step, the charter,
-`wiki/evidence.md`, `wiki/tools.md`, then the commission,
+`docs/evidence.md`, `docs/tools.md`, then the commission,
 the contract, the implementation, exact inputs, and available results.
 
 Test the commissioned consequential concern against its reviewable subject:

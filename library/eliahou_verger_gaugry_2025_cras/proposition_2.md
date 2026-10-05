@@ -45,13 +45,13 @@ the display n_0 = (1/2)(a_k (3/2)^k + ⋯ + a_1 (3/2) + a_0) =
 a_0 ≡ 2n_0 mod 3 and ⟨n_1⟩ = a_k ⋯ a_1.
 
 Use. The
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/evidence/_index|evidence page]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/evidence/_index|evidence page]]
 of the afs_tape_dichotomy route builds ⟨n⟩ by exactly this recursion
 ("a₀ = 2n mod 3, n₁ = (2n − a₀)/3", its "EVG25 convention") in
 `util/div2_edit_profile.py`, checking the append-1 law of
 [[eliahou_verger_gaugry_2025_cras/corollary_8|Corollary 8]] on
 20 odd controls before use; the route's
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|index]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|index]]
 names the convention without the statement label. The same display
 gives the value identity behind the corpus's `[1·w] = 1/2 + r[w]`
 (r = 3/2): reading n_0 = (3/2) n_1 + a_0/2 at a_0 = 1. Cautions: the

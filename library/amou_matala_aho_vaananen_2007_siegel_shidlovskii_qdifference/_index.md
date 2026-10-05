@@ -293,14 +293,14 @@ f_{jμν} satisfy (Lemma 10.1), with Lemma 10.2 and Remark 10.1
 **Hooks.** No theory page consumes a statement of this paper; the
 research pages below use it at their own standing, and this reading
 changed none of them.
-[[../math/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|L601's qdiff_tschakaloff_transposition lead]]
+[[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|L601's qdiff_tschakaloff_transposition lead]]
 lists the paper as item T5 and debt D2 and places Theorem 5.1 on
 pages 319–320, at any place v of the number field with ‖q‖_v < 1,
 finite or infinite, with Section 5 opening on page 318 and the page-320
 examples including the infinite place and 𝕂 = ℚ, v = p: each of these
 is as printed. The lead leaves hypotheses and window unchecked; both
 are recorded above.
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|L527's qdifference_window_correction lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|L527's qdifference_window_correction lead]]
 retires debt D2 as negative on the strength of sup_δ B(ϱ₀)/A(ϱ₀)
 = 1.0725 at (m, s) = (1, 1), shrinking in m: the formulas are
 (5.2)–(5.4), and the re-evaluation above reproduces the value and the
@@ -311,14 +311,14 @@ page 323, for the closing step of the proof of Theorem 6.1, and the
 sentence about a worse dependence on H is the page-321 comparison of
 Corollary 5.2 with [SV] Theorem 1 for a(z) a product of t < s linear
 factors.
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|The tschakaloff_ramp_seed_irrationality lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|The tschakaloff_ramp_seed_irrationality lead]]
 records the same retrieval delta and two grid maxima, 1.072518517 for
 its "(1,1)" window and 1.024926012 at δ = 359/1000 for its "(1,2)"
 window, on a 999-point grid: both are reproduced above, the second as
 1.024926013 (a last-digit rounding difference) and only with the pair
 read as (s, m) = (1, 2), since (s, m) = (2, 1) gives 1.0417. The lead's
 literature page,
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/literature|literature.md]],
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/literature|literature.md]],
 states the window (5.4) as printed, the place condition |q|_v < 1, the
 value λ = −log₂3 for q = 2^{2a}/3^{2a} at v = 2, and the δ = 1/2,
 s = m = 1 endpoint of about −1.068, all of which agree with the
@@ -327,7 +327,7 @@ page-319 definitions and the arithmetic above; its evidence script
 24ϱ² − 112ϱ − 217 = 0 and A, B at s = m = 1, δ = 1/2, which are the
 printed formulas with denominators cleared. The same lead, in its
 strip-boundary and frontier items, and
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|the cyclotomic_hankel_2adic_window route]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|the cyclotomic_hankel_2adic_window route]]
 once attributed to an "AMV Remark 3" an open problem of removing a
 hypothesis that q be nearly an integer, quoting the words "nearly an
 integer … should not be needed". The held print has no Remark 3: its
@@ -341,9 +341,9 @@ written there in the letter Q, and both consumers now cite that page
 and record that this print has no Remark 3.
 The route's other use, "the window and threshold arithmetic" of the
 paper, is (5.2)–(5.4).
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/countable_family_exclusion_map/_index|The countable_family_exclusion_map route]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/countable_family_exclusion_map/_index|The countable_family_exclusion_map route]]
 and
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_resonant_comb_extension/_index|the tschakaloff_resonant_comb_extension lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_resonant_comb_extension/_index|the tschakaloff_resonant_comb_extension lead]]
 name "the AMV retrieval", 2-adic linear independence of same-q
 Tschakaloff values in distinct "Q^Z-cosets", as the input their J ≥ 2
 wall and quasi-linear stratum wait on, with Matala-aho's 2002 paper as
@@ -363,7 +363,7 @@ Väänänen–Wallisser cards,
 and [[vaananen_wallisser_1991_jnt/_index|1991]], and the
 [[sankilampi_vaananen_2007_heine_series_algebraic_points/_index|Sankilampi–Väänänen (2007)]]
 card, this print's [SV]. Between consumers, not against the print:
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/cut_criterion_wall/_index|the cut_criterion_wall lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/cut_criterion_wall/_index|the cut_criterion_wall lead]]
 still calls the AMV debt unretired (D2/D3) while the correction lead
 retires D2; noted here only.
 

@@ -157,7 +157,7 @@ statement to $(L_k^{\mathrm{NT}})$ or infer a rounding guarantee for its
 $\gamma$ entries.
 
 The historical-table excerpt in
-[[../math/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149 attributes the values through level 9 to Applegate–Lagarias via a later table]].
+[[../wiki/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149 attributes the values through level 9 to Applegate–Lagarias via a later table]].
 Four of its numerical values differ from this primary table:
 
 | $k$ | Table 4.1, printed 1995 | L149's attributed value |

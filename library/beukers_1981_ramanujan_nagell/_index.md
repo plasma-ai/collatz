@@ -123,7 +123,7 @@ not a square, which for odd x with k ≥ 3 is the residue forced by the
 equation itself.
 
 The corpus names the paper in one place and imports nothing from it.
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|The
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|The
 pair_rigidity_saturation route]], in the survey-level novelty pass that
 discharges its literature obligation for congruences 3^n ≡ −a (mod 2^k)
 with small a, records that its cross-d rigidity engine "is printed in three

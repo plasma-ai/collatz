@@ -113,7 +113,7 @@ in the stated parameters and never given numerically.
 
 The corpus consumes Theorem 4 as a fence on how uniform a solution count can
 be, never as an input to a claim.
-[[../math/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's uniform-count
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's uniform-count
 import row]] records it in its novelty embargo through page 3 of the ESS
 primary, held on
 [[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|the
@@ -122,14 +122,14 @@ construction giving Ã(2, r) ≥ exp(c(r/log r)^{1/2}), extended to
 Ã(n, r) ≥ exp(c(n)(r/log r)^{(n−1)/n}): the dependence on the rank cannot
 be removed, which does not touch the coefficient-uniform bound at fixed
 (n, r) that the row imports. The
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check
 lead]] read Theorem 4 in this copy and records the same non-contact verdict as a
 shape constraint on bounds; the
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|evertse_primary_pass
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|evertse_primary_pass
 lead]] names the Erdős–Stewart–Tijdeman line as blocking only
 coefficient-class uniformity claims, not the fixed-group use, and points to
 L611 for the recorded bound; and the
-[[../math/research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate
 door]]'s route note reports superpolynomial-in-s lower-bound families for
 the two-term equation under this lineage, with its primary-source check
 still owed there. Theorem 4 is that printed statement: with S of s primes

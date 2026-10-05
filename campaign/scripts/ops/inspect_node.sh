@@ -19,7 +19,7 @@
 # script exits 6 on a mismatch and the launch is refused until the clone's
 # receipt has been re-minted by validate.sh.
 #
-# The campaign folder for the log filter is RUN_CAMPAIGN from the environment
+# The captain's folder for the log filter is RUN_CAPTAIN from the environment
 # or, when the receipt dir sits under a `receipts/` folder, the folder above it.
 #
 # Usage: inspect_node.sh <node name> <clone path> <receipt dir> <commission toml> [--blind]
@@ -29,8 +29,8 @@ OUT=${3:?receipt dir}
 COMMISSION=${4:?commission toml}
 BLIND=${5:-}
 OPS=$(cd "$(dirname "$0")" && pwd)
-CAMPAIGN=${RUN_CAMPAIGN:-}
-case "$OUT" in */receipts/*) CAMPAIGN=${CAMPAIGN:-${OUT%%/receipts/*}} ;; esac
+CAPTAIN=${RUN_CAPTAIN:-}
+case "$OUT" in */receipts/*) CAPTAIN=${CAPTAIN:-${OUT%%/receipts/*}} ;; esac
 WT=$CLONE/.worktrees/$NODE
 ND=$WT/.fractal/$NODE
 mkdir -p "$OUT"
@@ -119,7 +119,7 @@ cd "$CLONE" || exit 2
     echo "classifier exit $?"
     echo "== end $(date -u)"
 } >"$OUT/inspection.log" 2>&1
-python3 "$OPS/filter_log.py" --clone "$CLONE" --campaign "$CAMPAIGN" "$OUT/inspection.log" "$OUT/codex_config_before.toml" "$OUT/NODE.md" "$OUT/_template.toml"
+python3 "$OPS/filter_log.py" --clone "$CLONE" --captain "$CAPTAIN" "$OUT/inspection.log" "$OUT/codex_config_before.toml" "$OUT/NODE.md" "$OUT/_template.toml"
 cat "$OUT/inspection.log"
 if [ "$RECEIPT_OK" != "0" ]; then
     echo "inspect_node: Lean receipt mismatch in the node worktree; launch refused (exit 6)"

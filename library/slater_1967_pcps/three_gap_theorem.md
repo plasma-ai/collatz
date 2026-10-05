@@ -79,15 +79,15 @@ Use. The corpus's "return times of {nθ + γ} to any interval take at
 most three values, one the sum of the other two, set by the CF data of
 θ and the interval length, uniform in the interval's position, hence
 in γ" on
-[[../math/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/slater_return_times/_index|slater_return_times]]
+[[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/slater_return_times/_index|slater_return_times]]
 and
-[[../math/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/stratum_closure_chain/_index|stratum_closure_chain]]
+[[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/stratum_closure_chain/_index|stratum_closure_chain]]
 is this theorem read through the carrier's density remark (returns to
 an interval of length β at any position are gaps of the sequence
 {kα − γ′} for a shifted intercept) and with the length hypothesis
 dropped; those pages consume it at no strength (tier-0 literature
 context, "connected to (R-b) nowhere").
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma package]]
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma package]]
 uses the shape only, as classical context for its self-contained Lemma
 GS: at most three values for any interval, degenerating to two at the
 special length η_m, which matches the carrier's remark that the largest

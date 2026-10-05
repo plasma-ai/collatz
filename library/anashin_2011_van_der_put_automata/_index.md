@@ -54,22 +54,22 @@ Ultrametric Anal. Appl. 4 (2012) 151-160; 11 pp.). Characterizes when a
 1-Lipschitz map Z_p -> Z_p is the function of a finite automaton, purely in
 terms of its van der Put coefficients. Held as the bundle companion to the 2006
 ergodicity criteria, on the same prospective hooks: the van der Put functional
-language that [[../math/theory/wall/foundations/L289_exact_mahler_data/_index|L289's exact
+language that [[../wiki/theory/wall/foundations/L289_exact_mahler_data/_index|L289's exact
 Mahler data]] and
-[[../math/theory/wall/foundations/L290_mahler_windows_level_blind/_index|L290's level-blind
+[[../wiki/theory/wall/foundations/L290_mahler_windows_level_blind/_index|L290's level-blind
 Mahler windows]] need for tail functionals beyond finite level, and raw material
 for
-[[../math/research/wall/foundations/exact_mahler_data_l289/doors/transfer_operator_variant/_index|L289's
+[[../wiki/research/wall/foundations/exact_mahler_data_l289/doors/transfer_operator_variant/_index|L289's
 dormant transfer-operator-variant door]]. On the models_computation side the
 hooks are likewise prospective, at the sign/state layer's open doors:
-[[../math/research/models_computation/negation_conjugation_transducer_l491/doors/fusion_beyond_boundary_rigs/_index|L491's
+[[../wiki/research/models_computation/negation_conjugation_transducer_l491/doors/fusion_beyond_boundary_rigs/_index|L491's
 program to exercise its sufficient-only fusion principle on automatic-class
 state spaces]] -- the criterion supplies a machine-independent automatic-class
 state notion on the LSB-first 1-Lipschitz transducer terrain that claim owns --
-[[../math/research/models_computation/carry_language_nonregular_l114/doors/nonregular_exact_tools/_index|L114's
+[[../wiki/research/models_computation/carry_language_nonregular_l114/doors/nonregular_exact_tools/_index|L114's
 beyond-regular exact-tools program for coverage laws at depth-growing carry
 budgets]], and
-[[../math/research/models_computation/carry_bounded_atoms_l128/doors/a1_prime_converse/_index|L128's
+[[../wiki/research/models_computation/carry_bounded_atoms_l128/doors/a1_prime_converse/_index|L128's
 A1' converse door, live Nerode classes against binding-endpoint atoms]]. (A
 circulating citation of this title
 under arXiv id 1108.4222 is wrong; 1112.5089 is the correct id.)
@@ -98,7 +98,7 @@ rewrite the author account above, resolve the printed discrepancy, discharge
 the forecast/application obligations or confer a tier. New retention/status
 text lies outside the reviewed pin and receives no new verdict.
 
-The [[../math/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index|tracking-dictionary
+The [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index|tracking-dictionary
 route invokes the criterion to restrict finite-state forecast instruments]],
 alongside an exact prefix split. The source supplies the finite-realization
 criterion; identifying the forecast map, establishing its 1-Lipschitz

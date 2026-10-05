@@ -56,7 +56,7 @@ e_{−m} with e_{−m} ≠ 0 against the MD word shifted by m places and contrad
 only by leading zeros.
 
 In the corpus,
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's
 afs_tape_dichotomy route]] lists "unique finite expansions of integers" as
 the first fact of its printed base and takes the words ⟨n⟩_{3/2} as its
 second tape; the statement is consumed at its printed strength. The

@@ -152,7 +152,7 @@ Theorems 1 and 2 and Corollary 2 were read at statement level for the
 source-dependency account above. This coverage does not extend to their
 proofs, the parallelepiped construction, or the paper's other characterizations.
 
-The [[../math/research/wall/strips/twin_strip_finiteness_l321/doors/missing_floor/_index|L321 missing-floor literature frame]]
+The [[../wiki/research/wall/strips/twin_strip_finiteness_l321/doors/missing_floor/_index|L321 missing-floor literature frame]]
 names this rotation-discrepancy theory as reference-only and prospective.
 The source result supplies a criterion for suitable sets satisfying its own
 conventions. An application to $\log_2(3)$ address sets would still have to

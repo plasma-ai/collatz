@@ -208,11 +208,11 @@ The other carriers the consumers name, Rockett–Szüsz (1992) and Berthé
 (2001), are not held.
 
 **Consumers.**
-[[../math/theory/g0_cycles/L187_rung_sum_completeness/_index|L187]] (tier 0)
+[[../wiki/theory/g0_cycles/L187_rung_sum_completeness/_index|L187]] (tier 0)
 cites the system as its one classical input, naming this paper with
 Rockett–Szüsz and Allouche–Shallit chapter 3 and recording this card's
 reading limit, and its
-[[../math/theory/g0_cycles/L187_rung_sum_completeness/_proof|proof]] states it,
+[[../wiki/theory/g0_cycles/L187_rung_sum_completeness/_proof|proof]] states it,
 "cited, not re-proved", as: every integer 0 < b < q_{m+1} has a unique
 representation b = sum_{j=0}^{m} c_j q_j with 0 <= c_0 <= a_1 - 1,
 0 <= c_j <= a_{j+1} for j >= 1, and c_j = a_{j+1} forcing c_{j-1} = 0.
@@ -229,9 +229,9 @@ the recurrence beta_{j+1} = beta_{j-1} - a_{j+1} beta_j for
 beta_j = |q_j theta - p_j|, are in neither the paper nor Theorem 3.9.1;
 L187's proof derives the recurrence itself and the identity is the
 definition of E(b), as L187 says.
-[[../math/theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_proof|L188's proof]]
+[[../wiki/theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_proof|L188's proof]]
 takes the same digits and recurrence "as on L187". On the research side
-[[../math/research/g0_cycles/area1_shell_l372/doors/unexplored_leads_shell_ascent/_index|unexplored_leads_shell_ascent]]
+[[../wiki/research/g0_cycles/area1_shell_l372/doors/unexplored_leads_shell_ascent/_index|unexplored_leads_shell_ascent]]
 says that classical Ostrowski numeration, in Rockett–Szüsz and Berthé,
 proves the digit-bound shape by positivity induction from a three-term
 recurrence, positivity and a Wronskian, a route this card has not checked

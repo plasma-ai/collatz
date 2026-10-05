@@ -50,7 +50,7 @@ Use concise prose that a cold worker can act on. Include:
   Name in the write scope every generated row the authored edits produce, by
   path or by the writer that regenerates it, including the `_index.md` link rows
   that `wiki update` rewrites under each root the edits touch and the ledger
-  rows of `math/lemmas.md` and `math/standing.md` that `collatz ledger`
+  rows of `wiki/lemmas.md` and `wiki/standing.md` that `collatz ledger`
   regenerates when a claim card changes. A node reads an unnamed regenerated row
   as a scope breach and stops at it to ask. When the authored edits can land a
   data asset over 1 MB, name in the write scope the `.gitattributes` path line
@@ -116,12 +116,12 @@ configuration fields as well.
 
 The commissioner, or a preparer distinct from the reviewer, builds the
 extraction the reviewer will read, at the pinned revision, to the cut the
-neutral standard sets ([assignment item 3](../../wiki/verification.md)). Read
+neutral standard sets ([assignment item 3](../../docs/verification.md)). Read
 each subject file with `git show COMMIT:PATH` and copy into the extraction: the
 `statement:` field with its Conventions and Scope paragraphs; the proof page;
 the evidence tree without `evidence/verify/` and without any evidence-index
 sentence that recounts an earlier review; each premise's `statement:` field and
-its row from `math/standing.md` at the pin. Leave out the card's Standing,
+its row from `wiki/standing.md` at the pin. Leave out the card's Standing,
 Status, History and Roadmap text, its front-matter `status:` and `tier:`, and
 every other page. For a lead page, copy its body and its evidence tree without
 `evidence/verify/`, and leave out its front-matter `status:` or lead metadata
@@ -266,7 +266,7 @@ A librarian commission names the source scope, reachable primary texts and
 existing records, permitted acquisition and any public-release scope, intended
 corpus uses, authored surfaces, and completion condition. Follow the
 [library holding policy](../../library/_index.md) and
-[corpus read-status rules](../../wiki/anatomy.md#library-cards). Acquisition is
+[corpus read-status rules](../../docs/anatomy.md#library-cards). Acquisition is
 part of INVENTORY and stays within that authority. Missing or inaccessible
 primary text is a named limitation; a catalog entry alone does not establish
 held full text. Holding a copy, including a private or purchased copy, adds no
@@ -358,7 +358,7 @@ requires `claude` on `PATH`. Lint and validation consume the prepared
 environment with `uv run --no-sync`; they never install dependencies or fall
 back to a global `tools` command. The Python package remains `tools`,
 distribution `collatz-tools`, and its console command is `collatz`. The native
-gate checks `math/`, `library/`, `wiki/`, and `campaign/guides/`; station lint
+gate checks `wiki/`, `library/`, `docs/`, and `campaign/guides/`; station lint
 and validation run it without separate campaign guide checks.
 
 Invoke the scripts from the actual target worktree. They resolve that Git root,
@@ -407,7 +407,7 @@ validated-tree receipt is a gate convenience and never an acceptance record; a
 tier-2 warrant is bound to the Lean tree that its dated non-author clean gate
 checked and carries forward over later changes to the Lean build inputs while
 the ordinary gate passes and the claim's statement is unchanged in meaning
-(`wiki/verification.md`).
+(`docs/verification.md`).
 
 Inspect every retained step's effective agent, provider, model, effort, context,
 instructions, tools, and configuration. Astra owns the main step, MANAGE,

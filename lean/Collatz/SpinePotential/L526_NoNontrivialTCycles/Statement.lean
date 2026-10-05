@@ -3,7 +3,7 @@ Collatz/SpinePotential/L526_NoNontrivialTCycles/Statement.lean -- the
 statement of claim L526 (no nontrivial T-cycles; the G0 kill). OPEN:
 statement only, no claim.
 
-Wiki claim: math/theory/spine_potential/L526_no_nontrivial_t_cycles.
+Wiki claim: wiki/theory/spine_potential/L526_no_nontrivial_t_cycles.
 Statement field: the only T-cycle in Z_{>=1} is {1, 2} -- every
 positive T-periodic point is 1 or 2. [map: T]
 

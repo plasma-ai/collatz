@@ -147,22 +147,22 @@ all for the Collatz system T.
 
 The corpus consumes the paper at research standing only; no theory
 claim cites it.
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/_index|L568's yah_termination_certificates route]]
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/_index|L568's yah_termination_certificates route]]
 docks its windowed-minimum door bar onto SAT-searched exact-string
 rewriting termination certificates of this genre; its "Theorem 6" is the
 CADE number of the mod-8 statement (arXiv Theorem 4.10), and its
 "unary-negative theorem" is the long version's Theorems 3.8 and 3.10.
-[[../math/research/models_computation/trajectory_forcing_kill_l41/leads/yah_encoding_boundary/_index|L41's yah_encoding_boundary lead]]
+[[../wiki/research/models_computation/trajectory_forcing_kill_l41/leads/yah_encoding_boundary/_index|L41's yah_encoding_boundary lead]]
 records the program from print: the termination equivalence, the
 interpretation classes searched (natural and arctic matrix
 interpretations, of which dimension one is the additive-weight case),
 success on weakened variants (Theorem 4.2) and failure on the full
 conjecture, and the mismatch between the mixed-base encoding and the
 tag encoding that
-[[../math/theory/models_computation/L41_trajectory_forcing_kill/_index|L41]]'s
+[[../wiki/theory/models_computation/L41_trajectory_forcing_kill/_index|L41]]'s
 kills quantify over; the shelf holding it said did not exist is this
 card.
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/termination_certificate_reading/_index|L527's termination_certificate_reading lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/termination_certificate_reading/_index|L527's termination_certificate_reading lead]]
 reads the equivalence as stronger than L527 and reads "their exclusion of
 the matrix-interpretation class of certificates for the Collatz system"
 as a foreign echo of its (ii)-failure ledger; as printed, the exclusion
@@ -170,7 +170,7 @@ as a foreign echo of its (ii)-failure ledger; as printed, the exclusion
 for natural matrix interpretations only, and the authors state that
 nonexistence for their own system T is open. That lead's title for the
 paper is not the printed title of either version.
-[[../math/research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger/certificate_class_strictness|L566's certificate_class_strictness note]]
+[[../wiki/research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger/certificate_class_strictness|L566's certificate_class_strictness note]]
 places its obstruction record against the program through the L41 lead
 and keeps the transport to the mixed-base encoding open.
 

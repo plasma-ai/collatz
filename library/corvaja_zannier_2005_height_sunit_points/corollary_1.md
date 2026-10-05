@@ -190,7 +190,7 @@ limits the definition closure of this account.
 ## Consumer context and proof standing
 
 The citation paragraph in
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index|L568's periodic-conductor lead]]
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index|L568's periodic-conductor lead]]
 identifies Corollary 1's height form as the matching source shape and records
 INCOMPLETE definition closure. That paragraph also identifies the claimed
 absence of exceptional translates for independent pairs as **unverified

@@ -41,11 +41,11 @@ decidable, by reducing to an extension of Presburger arithmetic recognized
 through Ostrowski-automatic sequences, and demonstrates the Pecan prover
 re-deriving classical Sturmian theorems automatically. The decidability layer
 above the Hieronymi-Terry adder, on the same prospective hooks:
-[[../math/research/g0_cycles/w92_window_l229/doors/zero_bin_automaton/_index|L229's corner-word
+[[../wiki/research/g0_cycles/w92_window_l229/doors/zero_bin_automaton/_index|L229's corner-word
 regularity question]] and the models area's survivor-automaton laws
-([[../math/research/models_computation/congruence_covering_partition_l68/doors/ndk_growth_law/_index|L68's
+([[../wiki/research/models_computation/congruence_covering_partition_l68/doors/ndk_growth_law/_index|L68's
 growth-law door, the program this decidability layer is held for]],
-[[../math/theory/models_computation/L21_fixed_level_obstruction/_index|L21's Beatty dip law
+[[../wiki/theory/models_computation/L21_fixed_level_obstruction/_index|L21's Beatty dip law
 beneath it]]) — no page consumes this source.
 
 Read status: **claims checked for Theorem A and its explicit statement definitions

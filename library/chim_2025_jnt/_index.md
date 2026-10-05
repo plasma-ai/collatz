@@ -141,7 +141,7 @@ the five consumers now name by number and page as the statement this
 card checked (f1_endclass_two_log_floor names none). The card records
 each reading against the print.
 
-[[../math/research/wall/adelic/halo_law_l219/leads/chim_wild_prime_cap/_index|L219's
+[[../wiki/research/wall/adelic/halo_law_l219/leads/chim_wild_prime_cap/_index|L219's
 chim_wild_prime_cap lead]] (open, tier-0 lead material) reads the
 paper at the pair (2, 3), from the abstract, as an effective per-prime
 cap v_p(2^A − 3^K) ≤ C(p) log max(A, K) for every wild prime p ≥ 5,
@@ -159,7 +159,7 @@ threshold H is one of two terms depending on p alone, a floor the
 lead's shape does not show. The numerical C(p) and the witness test
 are the lead's owed upgrade and are not carried out here.
 
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/routes/mixed_exponent_prime_frontier/_index|mixed_exponent_prime_frontier]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/mixed_exponent_prime_frontier/_index|mixed_exponent_prime_frontier]]
 names "the Chim 2025 refinement line" beside Bugeaud–Laurent among
 two-variable p-adic caps of the shape C(p) · log A · log K and poses a
 constants audit. Against the print: Theorem 2.1 has no product of two
@@ -171,19 +171,19 @@ product nor the lead's single logarithm was taken from the print, and
 Theorem 2.1's exponents enter only through log b' inside H; what the
 route attributes jointly to Bugeaud–Laurent is a matter for that card.
 
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/_index|center_gate_descent_transfer]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/_index|center_gate_descent_transfer]]
 states Bugeaud–Laurent's Corollary 1 at (p; α_1, α_2) = (3; 2, m) as a
 bound on ν_3(m · 2^s ∓ 1) with a factor B², without defining B, "with
 the sharpening of Chim", which it now describes as H where
 Bugeaud–Laurent have H², "so with this display's B the gain is from B²
 to B, not to log B", the sharpening "stated flatly here";
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier]]
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier]]
 displays the same bound with B = max{log(s/h′(m)) + 0.5, 10.99}.
 Against the print: p = 3 is within Theorem 2.1 (the row C = 4650,
 Z_1 = 3; κ = 1 by (2.1) at e = 1), under (2.2), which requires 3 ∤ m,
 and under multiplicative independence of 2 and m, which excludes m a
 power of 2 (a line
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier]]
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier]]
 handles separately by lifting the exponent). The print's sharpening is
 H in place of H²: a single logarithm of the exponent quantity in place
 of its square. A notation caution about two records: the abstract's B
@@ -197,7 +197,7 @@ prime_power_conductor_frontier says the paper "sharpens B² toward B",
 Theorem 2.1 (page 299) stating H where Bugeaud–Laurent have H², so
 that with the display's B the gain is to the size of B, not to log B.
 
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/f1_endclass_two_log_floor/_index|f1_endclass_two_log_floor]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/f1_endclass_two_log_floor/_index|f1_endclass_two_log_floor]]
 composes the same corollary "with Chim 2025's explicit constants
 claimed as the modern form", records that the sharpening was not
 walked and stays owed, and displays a floor whose exponent carries the

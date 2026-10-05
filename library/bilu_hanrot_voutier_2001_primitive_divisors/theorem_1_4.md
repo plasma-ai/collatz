@@ -50,9 +50,9 @@ settling odd square-free n > 2145 and primes n > 787, and Thue equations
 of high degree for the rest (overview, page 7). It was not read for this
 card, and the published version's numbering was not checked.
 
-[[../math/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] cites this theorem as
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] cites this theorem as
 the n > 30 carrier of its external input [Z], and
-[[../math/theory/g0_cycles/L75_ray_zsygmondy/_proof|its proof's remark]] applies
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_proof|its proof's remark]] applies
 it to the Lucas pair (3, 2), whose u_m = 3^m − 2^m. For coprime integers
 α > β ≥ 1 and m ≥ 2, a primitive divisor in the paper's sense is a prime
 of α^m − β^m dividing no α^j − β^j with 1 ≤ j < m, because
@@ -60,6 +60,6 @@ of α^m − β^m dividing no α^j − β^j with 1 ≤ j < m, because
 calling every pair 1-defective since u_1 = 1. For the general ray case
 (2^{n̂}, 3^{k̂}) L75 consumes the a^m − b^m range form recalled on page 4,
 not this theorem. The
-[[../math/research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder/_index|bhv_primitive_ladder
+[[../wiki/research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder/_index|bhv_primitive_ladder
 door]] records why the theorem cannot reach 2^n − 3^k with gcd(n, k) = 1:
 it quantifies over one index n of a fixed pair.

@@ -64,11 +64,11 @@ SD § 7, carded as Theorem 7.4 on
 
 Use. In the corpus's words: all mechanical words of a fixed irrational
 angle share one factor set, the clause
-[[../math/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
+[[../wiki/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
 and
-[[../math/theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]
+[[../wiki/theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]
 state before their recurrence window, and the complexity n + 1 that
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma package]]
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma package]]
 folds into "Sturmian = 1-balanced aperiodic = mechanical with irrational
 alpha". The textbook form is Proposition 2.1.18(1) of
 [[lothaire_2002_algebraic_combinatorics_words/_index|Lothaire (2002)]].

@@ -101,18 +101,18 @@ log b ≥ 3000 log(eD) (page 128). Sections 3–5 prove the zero estimate,
 the theorem and the corollaries; none is reproduced here.
 
 The corpus consumes Corollary 2.3 at one pair and on research pages only.
-[[../math/research/g2_divergence/div/twin_dwell_cap_l413/leads/two_log_second_measure/_index|L413's
+[[../wiki/research/g2_divergence/div/twin_dwell_cap_l413/leads/two_log_second_measure/_index|L413's
 two_log_second_measure lead]] specializes it at (α_1, α_2) = (2, 3),
 D = 1, log A_1 = 1, log A_2 = log 3, h = max{log b + 3.1, 1000}, reading
 the bound as one constant floor while log b + 3.1 ≤ 1000 and a
 polynomial tail beyond, as a Rhin-independent second cover of the
 j ≥ 4500 leg of
-[[../math/theory/g2_divergence/div/L413_twin_dwell_cap/_index|L413]] that
-[[../math/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] alone
+[[../wiki/theory/g2_divergence/div/L413_twin_dwell_cap/_index|L413]] that
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] alone
 supplies; the
-[[../math/research/g2_divergence/div/twin_dwell_cap_l413/leads/composed_rider_closure/_index|composed_rider_closure]]
+[[../wiki/research/g2_divergence/div/twin_dwell_cap_l413/leads/composed_rider_closure/_index|composed_rider_closure]]
 and
-[[../math/research/g2_divergence/div/twin_dwell_cap_l413/leads/board_supply_hardening/_index|board_supply_hardening]]
+[[../wiki/research/g2_divergence/div/twin_dwell_cap_l413/leads/board_supply_hardening/_index|board_supply_hardening]]
 leads cite the same reading. All three record the bound as tier-0
 literature context, consumed by nothing and, when they were written,
 held nowhere; their recorded upgrade is a certified (2, 3) specialization

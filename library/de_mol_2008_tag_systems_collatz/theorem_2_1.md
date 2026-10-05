@@ -156,12 +156,12 @@ Collatz cycle.
 
 ## Scope of the attribution to L17
 
-[[../math/theory/models_computation/L17_tag_system_equivalence/_index|L17 cites this construction as provenance for its self-contained bridge]].
+[[../wiki/theory/models_computation/L17_tag_system_equivalence/_index|L17 cites this construction as provenance for its self-contained bridge]].
 The source locations above supply the rules, encoding, parity-block endpoints,
 stated counts and reachability target. The theorem itself is a reducibility
 statement with $\mu=3$, $v=2$; it does not state L17's full inventory theorem.
 
-The [[../math/theory/models_computation/L17_tag_system_equivalence/_proof|self-contained L17 proof]]
+The [[../wiki/theory/models_computation/L17_tag_system_equivalence/_proof|self-contained L17 proof]]
 provides its complete per-step word lists, the exclusion of halts and pure
 unary words strictly inside each segment, and hence its first-arrival claims.
 It also provides the exact ordered unary checkpoint list, summed total count,
@@ -218,7 +218,7 @@ $T_G$'s intermediate phases), whose wording by contrast marks the p. 8 counts
 as exact.
 
 **Attribution in L17.** L17's attribution matches this inventory. Remark 1 of
-the [[../math/theory/models_computation/L17_tag_system_equivalence/_proof|L17 proof]]
+the [[../wiki/theory/models_computation/L17_tag_system_equivalence/_proof|L17 proof]]
 credits the paper with the construction, the displays and the printed counts,
 and does not credit it with the correctness of the simulation as L17 uses it:
 the paper's correctness claim is for $C$, its displays compute $C'$, and its

@@ -106,10 +106,10 @@ applies Theorems 3.108–3.109 to B = A^rho. Nothing else in the book was
 read, and no proof is verified.
 
 The corpus consumes the theorem in one place, at proof level.
-[[../math/theory/models_computation/L41_trajectory_forcing_kill/_index|L41]]
+[[../wiki/theory/models_computation/L41_trajectory_forcing_kill/_index|L41]]
 lists the book in its sources as "ch. 3 (max-plus cyclicity theorem)",
 and
-[[../math/theory/models_computation/L41_trajectory_forcing_kill/_proof|its
+[[../wiki/theory/models_computation/L41_trajectory_forcing_kill/_proof|its
 proof]] cites "the max-plus cyclicity theorem for irreducible matrices
 (Synchronization and Linearity, ch. 3)" in step (1) of Lemma N for the
 within-component normal form: for a strongly connected component C with
@@ -142,10 +142,10 @@ with critical cyclicity 1 -- but that block argument is not printed in
 this book. This is a locator-precision finding for L41's citation,
 recorded here and not adjudicated: the mathematics of Lemma N is not
 questioned, only which printed statement covers its rho > 1 blocks.
-[[../math/theory/models_computation/L51_per_residue_affine_impossibility/_index|L51]]
+[[../wiki/theory/models_computation/L51_per_residue_affine_impossibility/_index|L51]]
 consumes the per-residue affine output of Lemma N and cites nothing
 from the book; the
-[[../math/research/models_computation/trajectory_forcing_kill_l41/doors/single_rate_reduction/_index|single_rate_reduction
+[[../wiki/research/models_computation/trajectory_forcing_kill_l41/doors/single_rate_reduction/_index|single_rate_reduction
 door]] records the refuted single-rate version without citing it.
 
 **Read status: claims checked.** The opening of Section 3.7 and

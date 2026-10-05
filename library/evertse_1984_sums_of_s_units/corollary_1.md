@@ -57,12 +57,12 @@ clause by clause on the page image of page 227, and the one-sentence
 derivation from Theorem 1 on page 228 was read but not checked. No bound on
 the number or the size of the tuples is printed.
 
-[[../math/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]]'s
+[[../wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]]'s
 evertse_primary_pass lead licenses the corollary as a bypass of the
 projective-scaling seam: the coordinate −1 gives gcd 1 and (12) holds with
 left side 1, so the corollary applies to the hop tuples directly, without a
 scaling pin.
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/sunit_lattice_bank_exclusion/_index|The
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/sunit_lattice_bank_exclusion/_index|The
 S-unit-lattice bank route]] proposes it at the fixed set S_0 = {2, 3} ∪ S
 for endpoint mantissas of any size in the S-unit lattice. The corollary
 counts tuples, not projective points; the two gcd-1 representatives of a

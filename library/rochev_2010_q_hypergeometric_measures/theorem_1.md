@@ -86,12 +86,12 @@ the forms-to-measure template.
 
 The corpus consumes the note, not the Izvestiya theorem, wherever it
 writes "arXiv:1006.5413":
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
 reads (1.3)–(1.4) as the lane identity θ = (M − 1)/(1 − Mγ) with
 M = 1/Γ(D, 0) against the Väänänen–Wallisser threshold — at d = 1 and
 monomial P, M = S + 1/2 + √(S² + 1/4) is indeed the reciprocal of
 Γ(S, 0) = (2S + 1 − √(1 + 4S²))/(2S) — and
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endgame/_index|measure_extraction_endgame]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endgame/_index|measure_extraction_endgame]]
 takes the integer-forms endgame as its template, citing "§4"; the
 forms are § 4 and the passage to the measure is § 5. Cautions: the
 hypothesis |q_1| > |q_2| places |q| > 1 at the Archimedean place, and

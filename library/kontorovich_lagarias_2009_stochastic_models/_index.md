@@ -80,31 +80,31 @@ branching-process models for 3x+1 orbits side by side with their 5x+1 twins,
 where the same heuristics predict divergence — the canonical negative control
 against arguments that "prove too much". Consumed at lead grade only — tier-0
 context that moves no standing:
-[[../math/research/wall/wallb/d1/bs4_corridor_bar_l225/leads/rrw_band_pricing/_index|L225's
+[[../wiki/research/wall/wallb/d1/bs4_corridor_bar_l225/leads/rrw_band_pricing/_index|L225's
 rrw_band_pricing lead reads eqs. 4.3-4.4's RRW rate function and Theorem 4.2
 against the corridor band]],
-[[../math/research/g2_divergence/b1/bs4_excursion_profile_l192/leads/rrw_extremal_shapes/_index|L192's
+[[../wiki/research/g2_divergence/b1/bs4_excursion_profile_l192/leads/rrw_extremal_shapes/_index|L192's
 rrw_extremal_shapes lead runs Theorems 4.1-4.4's excursion laws and the
 two-segment extremal shape at the p^{5/6} bar]], and
-[[../math/research/g0_cycles/difference_lattice_autocorrelation_l135/leads/sinai_structure_source/_index|L135's
+[[../wiki/research/g0_cycles/difference_lattice_autocorrelation_l135/leads/sinai_structure_source/_index|L135's
 sinai_structure_source lead reads sec. 5.1's Structure Theorem restatement
 (Theorems 5.1-5.2) at the run-start rider]]. Beyond those it is held as the
 literature home of the believed-divergence of 5x+1 that the corpus wields
-pervasively as falsifier discipline: [[../math/theory/g1_tower/_index|the g1 area chapter's
+pervasively as falsifier discipline: [[../wiki/theory/g1_tower/_index|the g1 area chapter's
 graded scope bound rejects on sight any tower proof whose premises hold at the
 5x+1 cousin]],
-[[../math/research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|L180's
+[[../wiki/research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|L180's
 mt1 door attaches the 5x+1 kill test to its residual route (d)]],
-[[../math/theory/g2_divergence/_index|the g2 chapter's Z_5 transport test declares any
+[[../wiki/theory/g2_divergence/_index|the g2 chapter's Z_5 transport test declares any
 mechanism working verbatim over Z_5 dead on arrival]],
-[[../math/theory/wall/foundations/L65_shadow_episode_structure/_index|L65(iii)'s binding
+[[../wiki/theory/wall/foundations/L65_shadow_episode_structure/_index|L65(iii)'s binding
 falsifier constraint]] with
-[[../math/theory/wall/foundations/L94_entry_chaining_rigidity/_index|L94's map-genericity
+[[../wiki/theory/wall/foundations/L94_entry_chaining_rigidity/_index|L94's map-genericity
 control]] on the wall, and
-[[../math/theory/spine_potential/L142_syracuse_wedge_price/_index|L142's lemma-grade 5x+1
+[[../wiki/theory/spine_potential/L142_syracuse_wedge_price/_index|L142's lemma-grade 5x+1
 reversal on the spine]] (the 3n-1 leg is priced separately by L143 and is not
 this paper's subject). Prospective:
-[[../math/research/g0_cycles/m92_free_kills_l374/doors/m94_wide_cells/_index|L374's
+[[../wiki/research/g0_cycles/m92_free_kills_l374/doors/m94_wide_cells/_index|L374's
 m94_wide_cells door asks for return-time mathematics on the residual's orbit
 statistics]] -- prospective use of this paper's toolbox by that approach. Map-convention
 caution (T vs C vs Syr) applies to every quoted constant.

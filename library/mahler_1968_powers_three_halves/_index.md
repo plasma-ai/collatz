@@ -92,7 +92,7 @@ Collatz applications and tiers receive no verdict.
 
 ## Corpus use and limits
 
-The [[../math/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|sparse-decoupling lead's Mahler comparison]]
+The [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|sparse-decoupling lead's Mahler comparison]]
 uses a counting calibration and an integer-part map through later
 sources. The canonical extraction supplies primary statement references
 for that use. It does not establish the lead's integer-seed interpretation,
@@ -100,9 +100,9 @@ ghost identification, or a bridge from those comparisons to Collatz.
 **Import structure only; never export into Mahler's Z-number problem.**
 
 The existing catalog also associates this holding with
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|L528's shallow-hover import-only fence]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|L528's shallow-hover import-only fence]]
 and, prospectively, with
-[[../math/theory/spine_potential/L62_t_gauge_capstone/_index|L62's positional and mixed 2-adic/3-adic design space]].
+[[../wiki/theory/spine_potential/L62_t_gauge_capstone/_index|L62's positional and mixed 2-adic/3-adic design space]].
 Those consumer associations have not been checked against their pages
 here. The earlier source record attributes secondary reading to
 [[flatto_lagarias_pollington_1995_fractional_parts/_index|Flatto–Lagarias–Pollington]]

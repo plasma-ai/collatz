@@ -51,9 +51,9 @@ interpreter, writing the receipts outside the tracked tree:
 
 ```sh
 /path/to/accepted-fractal-python -B campaign/scripts/validate_stations.py \
-  --repo . --check-source --receipt <campaign folder>/receipts/source_check.json
+  --repo . --check-source --receipt <captain folder>/receipts/source_check.json
 /path/to/accepted-fractal-python -B campaign/scripts/validate_stations.py \
-  --repo . --output <campaign folder>/receipts/deploy --runtime-root <campaign folder>/runtime
+  --repo . --output <captain folder>/receipts/deploy --runtime-root <captain folder>/runtime
 ```
 
 [[readiness]] "Deployment and runtime checks" states the passing result. The
@@ -144,7 +144,7 @@ for an unchanged `lean/`.
 
 **Evidence run at the launch tip.** With the clone hydrated, its environment
 synced (the documented sync installs the `evidence` dependency group:
-`wiki/tools.md` "Evidence command contract") and the Lean cache in place, run
+`docs/tools.md` "Evidence command contract") and the Lean cache in place, run
 the complete evidence set once from the clone, the programs declared `lean`
 included, under the Lean rules below, with the stop file and the report outside
 the tracked tree:
@@ -152,15 +152,15 @@ the tracked tree:
 ```sh
 bash campaign/scripts/ops/host_reading.sh lean
 uv run --no-sync collatz evidence --lean --jobs 4 \
-  --stop-file <campaign folder>/receipts/evidence/STOP \
-  --report <campaign folder>/receipts/evidence/<stamp>-full.jsonl
+  --stop-file <captain folder>/receipts/evidence/STOP \
+  --report <captain folder>/receipts/evidence/<stamp>-full.jsonl
 ```
 
 The run gates nothing and blocks no launch by itself: its summary line enters
 the ledger, and the launch checkpoint report gives each FAIL or STOPPED program
 a disposition. Before launch, every FAIL on a claim's evidence is either fixed
 or recorded on the claim's card as `standing: stale` or a lower tier
-(`wiki/anatomy.md` "Claims"), landed on `main` ahead of the launch tip like any
+(`docs/anatomy.md` "Claims"), landed on `main` ahead of the launch tip like any
 other change; raising a standing is the maintainer's alone. A program declared
 `lean` runs only here and in the closeout run ("Records and closeout"), never
 while a node runs.
@@ -213,7 +213,7 @@ MANAGE and writes its commission from the general instructions in `campaign/`
 and the problem-specific leads on the research pages; the mathematics of a route
 lives on its lead page, never in `campaign/`. The captain writes one commission,
 the top admiral's, in the form [[commissioning]] "Write the commission" gives,
-in a private TOML under `<campaign folder>/commissions/` passed by absolute path
+in a private TOML under `<captain folder>/commissions/` passed by absolute path
 to `--values`. Beyond the guide's contents it states the four things the top
 admiral owns across the branches, the Lean bar below, the share of the machine's
 memory set aside for the tree in GiB ("Lean and memory"), the claim-ID range
@@ -327,10 +327,10 @@ each in the node's receipt folder.
    `headless.log`. A missed check is recorded as missed. A liveness check
    observes; it stops nothing. The runaway guard runs beside it: at launch,
    start `runaway_guard.sh <log> <stop file>` in the background, both files
-   under `<campaign folder>/ledger/` (`runaway_guard.log`,
-   `runaway_guard.STOP`); every ten seconds it ends any process of the captain's
-   user over 32 GiB (TERM, then KILL) and logs the pid, footprint and command
-   line, `RUNAWAY_GUARD_EXEMPT` exempting a planned heavy evidence run for its
+   under `<captain folder>/ledger/` (`runaway_guard.log`, `runaway_guard.STOP`);
+   every ten seconds it ends any process of the captain's user over 32 GiB
+   (TERM, then KILL) and logs the pid, footprint and command line,
+   `RUNAWAY_GUARD_EXEMPT` exempting a planned heavy evidence run for its
    duration only; one guard runs at a time (a second start exits 3 while a live
    guard holds the lock beside the log, so a continuation starts none while one
    runs; a lock left by a killed guard is replaced and logged, so an exit 3
@@ -340,7 +340,7 @@ each in the node's receipt folder.
    again; a killed tool call fails inside its node and the node continues;
    touching its stop file at closeout ends it. Beside them, at the first launch
    of a wave, start
-   `evidence_loop.sh <root> <clone> <campaign folder>/receipts/evidence` in the
+   `evidence_loop.sh <root> <clone> <captain folder>/receipts/evidence` in the
    background: once a day it runs the quick evidence set,
    `collatz evidence --quick --jobs 1`, in a fresh detached worktree of the
    clone's `main` under that folder and removes the worktree afterwards, so no
@@ -404,7 +404,7 @@ every admitted child before the root started.
   CHALLENGE and RESOLVE pair, a Surveyor or a shipwright, follows a named need
   on a load-bearing result, never a quota.
 - **The private ledger from the first probe.**
-  `<campaign folder>/ledger/LEDGER.md` and `ledger.jsonl` beside it, one row per
+  `<captain folder>/ledger/LEDGER.md` and `ledger.jsonl` beside it, one row per
   probe and per run, written by `ledger_row.py` before the paid command and
   completed afterwards ([[operations]] "Observation and resources"). The cells:
   UTC, node, tree-wide run id, armed cap and reserve, spent at run end,
@@ -669,12 +669,12 @@ captain's user over 32 GiB ("Each launch" item 6).
 
 **Locations.** Everything the run writes about itself is private and stays
 outside the tracked tree ([[runtime]] "Private state and durable work"): outside
-the clone, in one campaign folder holding `ledger/`, `commissions/` (the top
+the clone, in the captain's folder holding `ledger/`, `commissions/` (the top
 admiral's only) and `receipts/`, with one receipt per node and its capture
 folder, one per merge and push, and a closeout; the runaway guard's log,
 `ledger/runaway_guard.log`, is part of the records. Node runtime stays in the
 clone's `.fractal/` and on the local node branches. Nothing cites a session
-scratch location. The campaign folder never sits under the clone, because
+scratch location. The captain's folder never sits under the clone, because
 `remove_clone.sh` removes the clone whole and the records outlive it; only node
 runtime lives inside the clone.
 
@@ -690,7 +690,7 @@ verdict per behavior; and the retained files. The first occurrence of any
 behavior the readiness acceptance did not establish is recorded verbatim.
 
 **Hygiene.** Hand-captured logs pass through `filter_log.py` before they are
-kept: the clone path becomes `<clone>`, the campaign folder `<campaign folder>`,
+kept: the clone path becomes `<clone>`, the captain's folder `<captain folder>`,
 any other checkout beside the clone `<other worktree>`, the home directory `~`,
 and the committer address and the login account name their placeholders, every
 pattern derived from the arguments and the environment; tool-written JSON is
@@ -698,7 +698,7 @@ kept as written. People appear by role and model only. A receipt is private run
 state, so it may name a subject by its commit; anything that enters the tracked
 tree names it by path and date under the root `AGENTS.md` binding conventions. A
 recursive search for the account name, the home path and the committer address
-over the campaign folder is the closing check of every receipt.
+over the captain's folder is the closing check of every receipt.
 
 **Closeout and post-run intake.** The captain is the closeout and post-run
 intake owner for the root node and for returns that arrive after a parent's last
@@ -729,10 +729,10 @@ then; no `--lean` run starts while any node runs.
 
 **Where things go.** Mathematics, evidence, source records and their generated
 views reach the repository through validated merges, never by hand from the
-campaign folder. Reusable operating guidance discovered by the run goes to
+captain's folder. Reusable operating guidance discovered by the run goes to
 `campaign/guides/` or a station as a proposed change through an ordinary lane,
-mirrored where the surface is shared; wiki conventions go to `wiki/` by the same
-route.
+mirrored where the surface is shared; repository conventions go to `docs/` by
+the same route.
 
 ## Landing
 

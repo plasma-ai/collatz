@@ -83,24 +83,24 @@ an example showing 2^n cannot be replaced by a quantity smaller than n
 (Lemmas 4.1–4.2).
 
 The corpus consumes the introduction only, as a carrier for statements proved
-elsewhere. [[../math/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's
+elsewhere. [[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's
 uniform-count import row]] uses pages 2–3 as the self-citation carrier of the
 ESS count, reconciles the formula with the Annals primary, discloses the (1.3)
 index-set seam (the carrier prints {1, ..., r} where ESS and the row require
 {1, ..., n}), takes its nondegeneracy convention from the primary alone,
 records the Győry–Stewart–Tijdeman–Evertse lower bound as its second novelty
 fence, and names Rémond's sharper bound without importing it;
-[[../math/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/_index|L611's
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/_index|L611's
 evidence]] and
-[[../math/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/_index|its
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/_index|its
 keeper harness]] describe the seam the independent pass found. On the research
 side,
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|the
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|the
 evertse_primary_pass lead]] reads this copy and quotes the ESS count from
 page 2;
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/smooth_support_exclusion/_index|the
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/smooth_support_exclusion/_index|the
 smooth-support lead]] cites the seam in its scope fence; and
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/cycle_lineage_prior_pass/_index|the
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/cycle_lineage_prior_pass/_index|the
 cycle-lineage prior pass]] sweeps the paper as a node of the reverse-citation
 graph. The paper's own Theorem has no corpus consumer. The carried statements
 are extracted on

@@ -49,7 +49,7 @@ hypothesis is necessary: with a^r = b^s the integers a^{rm} have
 L_{0,a,0,b}(n) = 2 for every m.
 
 In the corpus the theorem is transcribed and compared on
-[[../math/research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|L419's
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|L419's
 stewart_two_base_engine lead]], which records the alignment, localization
 and scale obligations that block a direct import into the coset-minimum
 problem; the doubly logarithmic rate is what every citing page prices. No

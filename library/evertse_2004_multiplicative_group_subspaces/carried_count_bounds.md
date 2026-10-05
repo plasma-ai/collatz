@@ -79,7 +79,7 @@ claims-checked against its Annals primary on
 ESS card]]; the Rémond and Győry–Stewart–Tijdeman–Evertse statements are
 carried here only, their primaries not read on this card.
 
-[[../math/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] reconciles
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] reconciles
 the count formula with the Annals primary, takes its nondegeneracy convention
 from the primary because of the (1.3) seam, records the
 Győry–Stewart–Tijdeman–Evertse lower bound as the novelty fence that rules out
@@ -87,7 +87,7 @@ any bound independent of Γ outside finitely many coefficient classes for
 n ≥ 3 (distinct from the Erdős–Stewart–Tijdeman rank lower bound it takes
 from the Annals introduction), and names Rémond's bound without importing it,
 its primary not being held.
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/smooth_support_exclusion/_index|The
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/smooth_support_exclusion/_index|The
 smooth-support lead]] cites the seam in its scope fence.
 
 Cautions for a consumer. The carrier's field is any field of characteristic

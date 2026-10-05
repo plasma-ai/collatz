@@ -144,7 +144,7 @@ infinitely many eigenvalues of modulus one is not compact and so lies in
 no I_{2n+1}.
 
 **Hooks.**
-[[../math/research/wall/foundations/no_affine_linearization_l66/leads/aadic_duality_orbit_transport/_index|L66's aadic_duality_orbit_transport lead]]
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/aadic_duality_orbit_transport/_index|L66's aadic_duality_orbit_transport lead]]
 lists the paper's DOI among its sources and uses the pair index twice in
 its own candidate proofs, both times by the notion rather than by a
 numbered statement. In its centrality paragraph it says that a
@@ -161,7 +161,7 @@ modulus one, so no Schatten-ideal regularization exists either: the
 first clause is the Section 3 definition with (3.2a)–(3.2b), the second
 is the failure of Theorem 4.1's hypothesis P − Q ∈ I_{2n+1}. Both uses
 agree with the print.
-[[../math/theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/report|The L586 verification record]]
+[[../wiki/theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/report|The L586 verification record]]
 re-derives the second step under its Subject A claim A4 (a
 profinite-diagonal Q has periodic support, so the pair is not Fredholm
 and P_+ − Q is not compact) and restates the first under claim A1 (a

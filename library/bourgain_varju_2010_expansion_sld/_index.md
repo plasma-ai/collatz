@@ -38,7 +38,7 @@ Cayley graphs of the reductions mod q form an expander family uniformly over
 arbitrary moduli q. The template for the exact reopen condition g2 names for the
 never-built backward-tree equidistribution tool — a spectral gap uniform in the
 3-adic level with power saving, which
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|L528's
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|L528's
 shallow-hover backlog door records as the joint (2^a x 3^b) transfer-operator
 lead, "literally the named reopen condition"]]. Prospective — the corpus names
 no expansion literature and the lead is dormant, unwalked.

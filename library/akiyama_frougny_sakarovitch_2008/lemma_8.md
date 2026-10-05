@@ -42,7 +42,7 @@ not context-free]], with the classical pumping lemma) and for Proposition 26
 but 0^ω is eventually periodic]]).
 
 In the corpus,
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's
 afs_tape_dichotomy route]] transcribes the lemma faithfully as "uv^k ∈
 L_{3/2} forces q^{(k−1)|v|} to divide π(uv) − π(u)" and reads it, at
 q = 2, as a printed 2-adic valuation obstruction against any sequential

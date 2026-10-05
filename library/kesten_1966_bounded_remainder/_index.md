@@ -56,19 +56,19 @@ attributes sufficiency to earlier work and necessity to the resolution of the
 Erdos-Szusz conjecture; this reading does not audit either proof.
 
 The existing corpus hooks name
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346's balanced-word kill,
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346's balanced-word kill,
 whose Proposition J7 cites the characterization for its intended exclusion
 from the balanced stratum]], and
-[[../math/research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|L527's
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|L527's
 walled Kesten-timetable door, which priced this bounded-remainder machinery
 against the deep-horn timetable and recorded the categorical cofinality-vs-rate
 mismatch]]. Prospectively it is the exact characterization the held Grepstad-Lev
 paper extends to the d-torus, on the same fronts: the wall's bounded-discrepancy
-stratum ([[../math/theory/wall/foundations/L44_obstruction_stratification/_index|L44]]),
-critical line ([[../math/theory/wall/wallb/d1/L265_run_ledger/_index|L265]]), missing floor
-([[../math/research/wall/strips/twin_strip_finiteness_l321/doors/missing_floor/_index|L321's
+stratum ([[../wiki/theory/wall/foundations/L44_obstruction_stratification/_index|L44]]),
+critical line ([[../wiki/theory/wall/wallb/d1/L265_run_ledger/_index|L265]]), missing floor
+([[../wiki/research/wall/strips/twin_strip_finiteness_l321/doors/missing_floor/_index|L321's
 missing-floor door]]), and g1's s3 giant-O front
-([[../math/research/g1_tower/u1_residual_collapse_l377/doors/s3_giant_o/_index|L377's s3-giant-O
+([[../wiki/research/g1_tower/u1_residual_collapse_l377/doors/s3_giant_o/_index|L377's s3-giant-O
 door]]).
 
 For L346, the recorded dictionary uses the interval `[1-c, 1)` and the length

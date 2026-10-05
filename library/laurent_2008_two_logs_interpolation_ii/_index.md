@@ -88,7 +88,7 @@ provides the exact original report, source map and frozen inputs.
 ## Corpus uses and unresolved correspondence
 
 The
-[[../math/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index|L80 coprime-base-points door's Corollary 2 source-use record]]
+[[../wiki/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index|L80 coprime-base-points door's Corollary 2 source-use record]]
 quotes a specialization at $(b_1,\alpha_1,b_2,\alpha_2)=(n,2,k,3)$ with $D=1$,
 using $C_2(10)=252/10$ through $C_2(30)=179/10$, and explicitly records this
 input as unconsumed on its proof path. It calls its specialization literal;
@@ -100,7 +100,7 @@ and sharpens $\theta(g)$ for every $g\geq2$, together with its stated primitive-
 limitation, remain consumer records, not conclusions established here.
 
 The
-[[../math/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index|L116 m-aware-margin-bound door's comparison of two-logarithm technology]]
+[[../wiki/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index|L116 m-aware-margin-bound door's comparison of two-logarithm technology]]
 is genre context only. Its polynomial model, crossing calculation, residual
 window and applicability of Laurent have not been checked; this digest does
 not identify that model as a literal Laurent statement.

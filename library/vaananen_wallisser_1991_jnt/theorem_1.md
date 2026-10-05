@@ -71,13 +71,13 @@ on page 229, and leaves the effectivity and the polynomial dependence
 unchecked as proof-level claims.
 
 The consumers instantiate the D = 1 form on the theta ladder at (3, 2):
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
 at (s, r, p) = (2, 3, 2) with γ = 1 − log 2/log 3 (certified below Γ(1)
 by 3^89 < 2^144 and 199² < 5·89²) and θ ≈ 48.93, and
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
 at q = 128/243 with γ = 1 − 7/(5 log₂ 3) (certified by 3^4 < 2^9 and
 101² > 5·45²), both as prior art beside their own Padé constructions;
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
 names the D-point form beside the 1989 SATZ. Cautions carried by the
 records: the window depends on q only, so one check covers every
 evaluation point; Γ(2) = (5 − √17)/4 lies below the pair's γ, so no

@@ -119,9 +119,9 @@ for each k ≥ 1 the characteristic sequence begins in its length-q_k
 standard prefix to prefix power exactly (q_{k+1} + q_k − 2)/q_k — its
 longest q_k-periodic prefix has length exactly q_{k+1} + q_k − 2, the
 numerator displayed in the Section 4.2 chain.
-[[../math/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583's Lemma P]]
+[[../wiki/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583's Lemma P]]
 and
-[[../math/theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584's Lemma P]]
+[[../wiki/theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584's Lemma P]]
 import this for the word side of their plateau statements: with h, h'
 the denominators of consecutive convergents of the slope β = log_3 2
 (the corpus's rungs (h, q), (h', q') are the convergents h/q, h'/q' of
@@ -132,7 +132,7 @@ L = h + h' − 1; both pages state that no novelty is claimed for the
 word-side repetition and that the identification of the period word with
 the aligned mid-cell profile and the phase and defect translation are
 proved in the corpus, not imported.
-[[../math/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|L583's retained verification report]]
+[[../wiki/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|L583's retained verification report]]
 (subject 2 of the four-claim batch report, whose whole readable copy is
 preserved among L571's verification assets) records the limit exactly:
 the paper supplies the characteristic numerator q_k + q_{k+1} − 2 and no

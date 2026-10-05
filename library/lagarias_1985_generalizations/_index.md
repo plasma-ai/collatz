@@ -106,7 +106,7 @@ possibly" (page 11) the least element n_0(v). No value of k_0 is given;
 the proof sketch rests on the Baker–Feldman lower bound for
 |k log 2 − l log 3| and on the fact that every element of S(v) other than
 n_0(v) exceeds 2^k. Consumer:
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/class_minimum_inversion/_index|the L528 class_minimum_inversion lead's design law]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/class_minimum_inversion/_index|the L528 class_minimum_inversion lead's design law]]
 cites Theorem E as the one published per-class cap that spares the class
 minimum, and pairs it with the observation that a fixed integer is the
 least element of its own prefix class once the modulus exceeds it. The
@@ -129,9 +129,9 @@ Theorem F, the count below x of the trajectory's elements all of whose
 later iterates exceed them (the print's set U_D, on which σ = ∞) by a
 constant times x^{1−η}, η ≈ .05004 (2.32); Theorem F itself (page 12) is
 not checked here. Consumers:
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|the L528 published_frontier_baseline lead's ones-ratio row]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|the L528 published_frontier_baseline lead's ones-ratio row]]
 and
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|the lopez_stoll_criticality_import route's published lower-bound carrier]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|the lopez_stoll_criticality_import route's published lower-bound carrier]]
 transcribe (2.31) as lim inf h/ℓ ≥ log₃2 for a divergent integer
 trajectory, h the number of ones among the first ℓ parity letters. That
 agrees with the print: log₃2 = (log_2 3)^{-1}, and the print's count over
@@ -156,15 +156,15 @@ use the word. The survey attributes the observation to several people,
 Terras and Pomerance among them, and says it had not been stated explicitly
 before. The Third form of the 3x+1 Conjecture reads Q_∞(N^+) ⊆ (1/3)Z,
 indeed ⊆ (1/3)Z − Z. Consumers:
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the L526 padic_depth_wall door's novelty scope]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the L526 padic_depth_wall door's novelty scope]]
 names the 2-adic homeomorphism form of the parity-vector theorem, which is
 Theorem L with its inverse-continuity sentence;
-[[../math/research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b/_index|the L172 lagarias_1990_cor21b lead]]
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b/_index|the L172 lagarias_1990_cor21b lead]]
 reports that the 1990 paper cites this survey for injectivity of the
 parity-sequence map on all of Z_2, which is Theorem L's one-one clause;
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tape_continuant_bridge/_index|the L527 tape_continuant_bridge lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tape_continuant_bridge/_index|the L527 tape_continuant_bridge lead]]
 and
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_a_mod8_branch_criterion/_index|the L528 gap_a_mod8_branch_criterion route]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_a_mod8_branch_criterion/_index|the L528 gap_a_mod8_branch_criterion route]]
 cite the survey in general terms for the parity-vector conjugacy and the
 affine periodic-vector core, which are Theorem B, (2.4)–(2.6) and
 Theorem L. All four agree with the print.
@@ -183,7 +183,7 @@ Conjecture implies the Divergent Trajectories Conjecture. Theorem M (a
 fixed point of the k-th iterate of Q_∞ fixed by no earlier iterate forces
 k to be a power of 2) follows and is unread beyond its statement.
 Consumers:
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/_index|the L528 gap_b_parity_bit_event route's literature coordinates]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/_index|the L528 gap_b_parity_bit_event route's literature coordinates]]
 write the conjecture as Φ^{-1}(Q ∩ Z_2) = Q ∩ Z_2 with Φ the
 Bernstein–Lagarias conjugacy; its inverse, recorded as display (1.5) on
 [[bernstein_lagarias_1996_conjugacy_map/_index|the Bernstein–Lagarias card]]
@@ -193,9 +193,9 @@ inclusion Q_∞(Q_2) ⊆ Q_2 (no rational has an aperiodic parity vector) as
 the open one and says the conjecture's truth excludes all divergent
 trajectories, whereas the print does not separate the two inclusions and
 states the consequence for integer trajectories only.
-[[../math/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|The L172 prior_art_positioning door]]
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|The L172 prior_art_positioning door]]
 names the conjecture as context.
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/_index|The L527 eventually_periodic_tif lead's classical-contact embargo]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/_index|The L527 eventually_periodic_tif lead's classical-contact embargo]]
 cites the survey, with Bernstein (1994) and Bernstein–Lagarias (1996), as
 classical ground for the implication from eventually periodic parity
 vectors to rational 2-adic points and for a sign argument that the

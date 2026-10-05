@@ -129,7 +129,7 @@ vector ω⃗ is at most half of this, and
 theorem.
 
 The corpus consumes the note twice, on research pages, at tier 0.
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
 cites the proof of Theorem 1 as "Rochev's own printed finite-place
 endgame", carrying "the (H_w(L)·H(A))^{−1} factor verbatim", as ground
 (b) of its derivation-audit verdict that a finite-place measure exponent
@@ -138,14 +138,14 @@ says (page 10, first display of § 4), and the inference is the route's:
 the display is the same for every w, Archimedean included, and the
 note's own measure exp(−C_0 m^{2/3}(log H)^{4/3}) is not polynomial in H
 and prints no exponent to compare.
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
 lists the note among the instruments whose hypothesis on q forces
 |q|_∞ ≤ 1 and calls it the companion burn-guard that "fires verbatim at
 w = 2 on h/c > log₂3 − 1 words": at K = Q, w = 2 and q = 3^c/2^{c+h}
 the printed hypothesis |q|_v ≤ 1 for all v ≠ w is 3^c < 2^{c+h}, as the
 lead says, and the lead records that such words fail its DIV*
 condition on
-[[../math/theory/g1_tower/L601_tape_infinitude_form/_index|L601]], so the
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]], so the
 application is vacuous for its kill. No claim consumes the note; the
 Izvestiya and 2010 cards name it as the Rochev paper they are not.
 

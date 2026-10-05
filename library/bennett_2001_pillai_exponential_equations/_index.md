@@ -40,11 +40,11 @@ published constants on the |2^a - 3^b| gap. No page consumes Bennett:
 the corpus's dagger thresholds 80/662 are self-derived from the
 in-tree measures (L376/L328), not from this paper. The honest hooks
 are prospective:
-[[../math/research/g1_tower/break_rewrite_dissolved_l379/doors/break_ledger/_index|the
+[[../wiki/research/g1_tower/break_rewrite_dissolved_l379/doors/break_ledger/_index|the
 break-ledger door's extreme m = 1 corner IS the Catalan equation,
 where the door expects no elementary closure -- exactly this paper's
 subject]], and
-[[../math/theory/g2_divergence/L568_coset_minimum_reduction/_index|L568's S-unit
+[[../wiki/theory/g2_divergence/L568_coset_minimum_reduction/_index|L568's S-unit
 conductor ladder D = |2^A - 3^K|, whose rung sizes are the Pillai
 gaps this paper bounds]].
 

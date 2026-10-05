@@ -55,7 +55,7 @@ retained. Definition closure is attributed to explicit text in the selected
 packet, not to inferred or verified proof steps.
 
 The consumer is
-`math/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index.md`.
+`wiki/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index.md`.
 Only its source-facing note at **reviewed lines 35–45** was assessed. The
 permitted read envelope was lines **34–66**; line 34 and lines 46–66 were
 unchanged context. That envelope is preserved as reviewed under
@@ -69,7 +69,7 @@ The reviewer also read holding-policy lines 970–1013 of
 that revision. The source map names the mathematical inputs and the
 holding-policy excerpt (`library/_index.md` lines 970–1013); the
 reviewer also read, at that revision and in full, `README.md`, `AGENTS.md`,
-`wiki/anatomy.md`, `wiki/verification.md`, `campaign/AGENTS.md` and
+`docs/anatomy.md`, `docs/verification.md`, `campaign/AGENTS.md` and
 `campaign/guides/verification.md`. The report describes the return the reviewer
 delivered (its keeper inputs, page images and helper utilities); that return
 is not kept, and the subject pages above and the held PDF are what remain of

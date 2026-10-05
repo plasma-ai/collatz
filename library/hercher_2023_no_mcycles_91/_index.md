@@ -39,23 +39,23 @@ Simons-de Weger ladder from m <= 75 to m <= 91: sharpened
 continued-fraction and linear-form estimates for the cycle equation's
 2^K - 3^L quantities plus large-scale computation exclude every
 m-cycle with at most 91 local minima. The most-consumed source of the
-g0 area -- [[../math/theory/g0_cycles/L183_hercher_thm21_repair/_index|L183's
+g0 area -- [[../wiki/theory/g0_cycles/L183_hercher_thm21_repair/_index|L183's
 in-tree Theorem 21 repair]],
-[[../math/theory/g0_cycles/L119_hercher_ladder_stall/_index|L119's stall
+[[../wiki/theory/g0_cycles/L119_hercher_ladder_stall/_index|L119's stall
 certificate]],
-[[../math/theory/g0_cycles/L136_q7_ladder_anatomy/_index|L136's ladder anatomy]],
+[[../wiki/theory/g0_cycles/L136_q7_ladder_anatomy/_index|L136's ladder anatomy]],
 the Corollary-5/Lemma-22 chain from
-[[../math/theory/g0_cycles/L227_w92_cor5_population/_index|L227's candidate
+[[../wiki/theory/g0_cycles/L227_w92_cor5_population/_index|L227's candidate
 population]] through
-[[../math/theory/g0_cycles/L230_w92_closing_price/_index|L230's exact closing
+[[../wiki/theory/g0_cycles/L230_w92_closing_price/_index|L230's exact closing
 price]], and
-[[../math/theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4's hardened
+[[../wiki/theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4's hardened
 Corollary-29 rerun]], which needs the exact printed form. On the spine it
-feeds [[../math/theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526's
+feeds [[../wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526's
 corner-window door on band-scale gaps above m = 92]].
 Theorem 23 itself, with Definition 5's local-minimum count, is consumed as
 published at this card's claims-checked standing by
-[[../math/theory/g0_cycles/L717_one_defect_uck_exclusion/_index|L717's one-defect
+[[../wiki/theory/g0_cycles/L717_one_defect_uck_exclusion/_index|L717's one-defect
 family exclusion]], for its actual-hit branch at m <= 91 only; the m >= 92
 branch there uses none of this source.
 

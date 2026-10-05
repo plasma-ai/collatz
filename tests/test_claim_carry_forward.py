@@ -32,7 +32,7 @@ _GIT = ['git', '-c', 'user.name=t', '-c', 'user.email=t@example.invalid']
 _CLAIM = 'lean/Collatz/L5.lean'
 _SHARED = 'lean/Collatz/Shared/Def.lean'
 _OUTSIDE = 'lean/Collatz/Other.lean'
-_CARD = 'math/theory/topic/L5_sample_claim/_index.md'
+_CARD = 'wiki/theory/topic/L5_sample_claim/_index.md'
 _MANIFEST = 'lean/Manifest.json'
 _TOOLCHAIN = 'lean/lean-toolchain'
 _LAKE_MANIFEST = 'lean/lake-manifest.json'
@@ -295,7 +295,7 @@ def test_card_statement_is_read_from_parsed_front_matter(
 def test_a_card_at_any_depth_is_found(tmp_path: pathlib.Path) -> None:
     """A card two folders below the theory root is the claim's card."""
     root = tmp_path / 'repo'
-    card = 'math/theory/topic/subtopic/L5_sample_claim/_index.md'
+    card = 'wiki/theory/topic/subtopic/L5_sample_claim/_index.md'
     _seed(root, _manifest(['propext']), card=card)
     _commit(root, 'base')
     assert check_carry_forward(root, 'L5', 'HEAD', None) == []
@@ -307,7 +307,7 @@ def test_a_card_at_any_depth_is_found(tmp_path: pathlib.Path) -> None:
 
 def test_a_card_is_found_under_a_renamed_wiki_root(repo: pathlib.Path) -> None:
     """A rename of the wiki root between the two trees is a path move: the card is read at each root."""
-    moved = _CARD.replace('math/', 'corpus/', 1)
+    moved = _CARD.replace('wiki/', 'corpus/', 1)
     (repo / moved).parent.mkdir(parents=True)
     subprocess.run([*_GIT, 'mv', _CARD, moved], cwd=repo, check=True)
     assert check_carry_forward(repo, 'L5', 'HEAD', None) == []

@@ -2,7 +2,7 @@
 Collatz/Wall/L213_LastLetterShift/Fidelity.lean --
 statement-fidelity suite for claim L213 (last-letter shift).
 
-Wiki statement (math/theory/wall/chains/L213_last_letter_shift): Lemma L
+Wiki statement (wiki/theory/wall/chains/L213_last_letter_shift): Lemma L
 (the AP characterization of completing exponents with minimal element
 delta_3(r), the simultaneous level transfer, canonicity of the
 shift), Theorem S (the up-shift on chains, injectivity, the unblocked

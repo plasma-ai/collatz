@@ -48,7 +48,7 @@ on page 3: the first two sets are called immediate and the third is a
 computation with RCWA from Theorem 3.2's set C_{72}. Not checked here.
 
 In the corpus,
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's ambient_class_transposition_sandwich lead]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's ambient_class_transposition_sandwich lead]]
 cites the six explicit generators of CT_{2,3}(Z) as one of its four
 source-pinned facts about the ambient group of G_T; the first of the
 six, τ_{0(2),1(2)}, is the generator a of Proposition 2.2 and, in the

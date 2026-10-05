@@ -56,7 +56,7 @@ class transpositions whose moduli have certain odd factors." Not checked
 here.
 
 In the corpus,
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's ambient_class_transposition_sandwich lead]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's ambient_class_transposition_sandwich lead]]
 reads the corollary, through its citation in
 [[kohl_2017_collatz_groups/_index|Kohl (2017)]], as making the
 ambient group CT_{2,3}(Z) of the three-involution Collatz group simple;

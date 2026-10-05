@@ -63,14 +63,14 @@ the introduction names the trivial cycle 1–2–1. Its boundary convention
 requires clarification before an unqualified exclusion is imported.
 
 The paper is named prior art for
-[[../math/theory/g0_cycles/L375_c1_kernel/_index|L375's stated novelty comparison]].
+[[../wiki/theory/g0_cycles/L375_c1_kernel/_index|L375's stated novelty comparison]].
 That comparison calls Knight's result a positive-cycle balanced-necklace
 exclusion at eligible abelianization. The correspondence between that language
 and Knight's fixed-(k, x) high-cycle definition remains unresolved; the source
 reading does not establish a Christoffel equivalence or audit L375's novelty.
 The high-cycle statement is not recorded as a proof dependency. The broader
 literature pass associated with
-[[../math/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411's previously recorded literature obligation]]
+[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411's previously recorded literature obligation]]
 remains open.
 
 The existing limited reading record is unchanged: Lemma 3.3 (the intermediate

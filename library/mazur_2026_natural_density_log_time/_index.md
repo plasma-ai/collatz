@@ -197,25 +197,25 @@ Hooks. The paper strengthens the conclusion of
 [[tao_2019_almost_all_orbits/_index|Tao's almost-bounded-values theorem]]
 from logarithmic to natural density and adds a uniform clock. The corpus
 consumes Tao's theorem statement-grade on
-[[../math/theory/g2_divergence/b2/L437_tao_grade_boundary/_index|L437, whose step (alpha-3)
+[[../wiki/theory/g2_divergence/b2/L437_tao_grade_boundary/_index|L437, whose step (alpha-3)
 needs only the logarithmic-density conclusion and whose convention bridge
 already covers the Syracuse form]], and models Tao's mechanism on
-[[../math/theory/g2_divergence/b2/L433_tao_grade_axioms/_index|L433]] and
-[[../math/theory/g2_divergence/b2/L434_tao_consumption_map/_index|L434]]. L437 cites
+[[../wiki/theory/g2_divergence/b2/L433_tao_grade_axioms/_index|L433]] and
+[[../wiki/theory/g2_divergence/b2/L434_tao_consumption_map/_index|L434]]. L437 cites
 this paper's stronger conclusion as a comparison, without consuming it.
 The nearest open use is
-[[../math/research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|L9's density-zero door]],
+[[../wiki/research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|L9's density-zero door]],
 which cites Theorem 1.1 for natural density zero of the exceptional set of
 every moving threshold. The bad set B remains the constant-threshold case
 outside its reach.
 On the Diophantine side, Proposition 3.2 consumes
 [[rhin_1987_pade_effective_measures/proposition|Rhin's Proposition (page 160, display (7))]]
 in exactly the special case that
-[[../math/theory/g1_tower/L328_rhin87_effective_measure/_index|L328 turns into the explicit measure 1/(360 q^{14.3}) on the distance from log_2 3 to p/q]];
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328 turns into the explicit measure 1/(360 q^{14.3}) on the distance from log_2 3 to p/q]];
 L328's constant would instantiate the paper's existential c as 1/360, a
 comparison the paper does not make. The [[collatz|Collatz guide]]
 and [[reading_routes|reading routes]] place this paper alongside
-Tao's almost-all theorem, and the [[../math/research/frontiers|frontier map]]
+Tao's almost-all theorem, and the [[../wiki/research/frontiers|frontier map]]
 distinguishes its growing-threshold conclusion from the sibling paper's
 positive-density convergence to 1.
 

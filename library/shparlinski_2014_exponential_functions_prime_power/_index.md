@@ -206,7 +206,7 @@ state no separate largeness condition on α; the page-226 convention
 covers them.
 
 **Hooks.**
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|L528's korobov_repetend_reformulation route]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|L528's korobov_repetend_reformulation route]]
 ("What would upgrade this route") cites the paper by journal, volume and
 DOI, records that its full text was closed and no preprint existed when
 the rider was written, places Theorems 1 and 2 on pages 226–227, and
@@ -231,7 +231,7 @@ bounds it does prove, (10) and Theorem 3, concern the number of distinct
 k-bit values of the generator, not T. These are differences between two
 records; the route's reconstruction is unchanged and its link carries
 this card's read status.
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|L568's prime_power_conductor_frontier lead]]
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|L568's prime_power_conductor_frontier lead]]
 (first inventory bullet) records the paper's existence after an earlier
 inventory had found none, and describes Theorems 1 and 2 (pages
 226–227) as upper bounds on the number of m in an interval with a g^m in

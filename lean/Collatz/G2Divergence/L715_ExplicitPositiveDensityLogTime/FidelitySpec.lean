@@ -13,7 +13,7 @@ Native filing preserves the reviewer's definitions and corrects only comments.
 The exact historical file remains in the claim's
 `evidence/assets/fidelity_v2/independent/FidelitySpec.lean`.
 The claim directory is
-`math/theory/g2_divergence/L715_explicit_positive_density_log_time/`.
+`wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/`.
 
 Source of the transcription: the frozen `mathematical-specification.md.txt`
 (letters `A_star, E_star, L_star, T_star, R_star, g, P_star, P, S_star, D1,

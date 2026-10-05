@@ -44,10 +44,10 @@ right-hand side of (9) is unbounded in j, a contradiction. Not checked
 here.
 
 In the corpus,
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor/_index|L527's sustainable_class_residue_floor lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor/_index|L527's sustainable_class_residue_floor lead]]
 records "LBH ⟹ full Collatz via his Lemma 3.1" and reads the proof's
 selection of the trajectory minimum as consuming the tail lawfully; the
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/deficit_ceiling_reformulation/_index|deficit_ceiling_reformulation route]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_ceiling_reformulation/_index|deficit_ceiling_reformulation route]]
 relies on the same implication when it says LBH implies its target and
 hence L527. Cautions: the lemma covers both horns (no divergent
 trajectory and no non-trivial cycle) at once, since it excludes every

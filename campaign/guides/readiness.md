@@ -192,7 +192,7 @@ receipt. The validated-tree receipt is a gate convenience and never an
 acceptance record; a tier-2 warrant is bound to the Lean tree that its dated
 non-author clean gate checked and carries forward over later changes to the Lean
 build inputs while the ordinary gate passes and the claim's statement is
-unchanged in meaning (`wiki/verification.md`). Parent merge validation remains
+unchanged in meaning (`docs/verification.md`). Parent merge validation remains
 full; check the actual final bytes after hooks.
 
 Run corpus wiki configuration, update and lint from the target project with

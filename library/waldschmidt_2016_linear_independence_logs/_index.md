@@ -36,7 +36,7 @@ restates Rhin's bound: for rational integers b0, b1, b2 with
 B = max{|b1|, |b2|} >= 2, |b0 + b1 log 2 + b2 log 3| >= B^(-13.3),
 with 7.616 only for sufficiently large B. An independent restatement
 consumed by
-[[../math/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 source ledger as one of its three agreeing restatements of Rhin's
 Proposition]] (log = ln throughout the notes; the B >= 2 validity
 condition explicit), which links this PDF directly.

@@ -105,23 +105,23 @@ to obtain lower bounds for shortcut-map predecessor counts.
   used for consumer comparisons, with computation attribution and
   qualifications on finite decimals and supremum notation.
 
-[[../math/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83's
+[[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83's
 asymptotic size floor]] consumes Theorem 6.1 and a scale-free translation
 of Theorem 2.2 with Table 2's `k = 11` data. The former retains its
 unspecified target-dependent threshold; the latter retains its
 cycle exclusion and numeric-LP grade. The source's direct Theorem 2.2
 domain does not itself cover every non-cycle target not divisible by
 three. L83's
-[[../math/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof|source-use discussion]]
+[[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof|source-use discussion]]
 describes the application target as `2 mod 3`; neither that target
 construction nor a broader residue-class bridge is verified here.
 
-[[../math/theory/g2_divergence/b1/L148_kl_ladder_rung3/_index|L148]] and
-[[../math/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149]] use Table 2's
+[[../wiki/theory/g2_divergence/b1/L148_kl_ladder_rung3/_index|L148]] and
+[[../wiki/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149]] use Table 2's
 gamma digits as consistency data, not proof dependencies. The canonical
 table page identifies the printed numbers without promoting numerical
 agreement to an exact supremum identity. The
-[[../math/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index|exact-LP certification door]]
+[[../wiki/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index|exact-LP certification door]]
 retains the open obligation to supply exact feasible-point support for
 an effective floor. No such certificate or LP solve accompanies this
 extraction.
@@ -143,9 +143,9 @@ claim has been verified.
 The earlier source record attributed claims-checked coverage of
 Theorem 6.1, the scale-free import of Theorem 2.2 and the Table 2
 `k = 11` constants to
-[[../math/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof|L83's source-use discussion]]
+[[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof|L83's source-use discussion]]
 and the literature-interface audit described in
-[[../math/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83's standing account]].
+[[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83's standing account]].
 That recorded warrant retains its original subject and scope. This page
 claims neither independent coverage of these extracted pages nor a
 resolution of their printed-definition qualifications from that record.

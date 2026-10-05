@@ -97,14 +97,14 @@ one-sided word contains every factor of length n of the trajectory,
 hence of the word.
 
 The corpus consumes exactly this form.
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma package]]
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma package]]
 states it as the classical occurrence input of its Jaw 3: "every factor
 of length n with q_m ≤ n < q_{m+1} occurs in every window of length
 n + q_{m+1} + q_m − 1 of every word with the same angle (Morse-Hedlund
 recurrence function)", the word-independence being Theorem 7.2;
-[[../math/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
+[[../wiki/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
 and
-[[../math/theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]
+[[../wiki/theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]
 absorb their intercept quantifier through the same window, written with
 h_m for q_m, and L583's evidence script `intercept_uniform.py` encodes
 the bound as N + h_{m+2} + h_{m+1} − 1 for a plateau factor of length

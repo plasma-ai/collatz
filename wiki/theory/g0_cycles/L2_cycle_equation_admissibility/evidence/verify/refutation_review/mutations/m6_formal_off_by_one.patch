@@ -1,0 +1,11 @@
+--- a/wiki/theory/g0_cycles/L2_cycle_equation_admissibility/evidence/main.py
++++ b/wiki/theory/g0_cycles/L2_cycle_equation_admissibility/evidence/main.py
+@@ -89,7 +89,7 @@
+         for v in word:
+             y = (3 ** v * y + v) / 2
+         a, rho = word_affine(word)
+-        if y != (3 ** a * x + rho) / 2 ** n:
++        if y != (3 ** a * x + rho + 1) / 2 ** n:
+             checker.check('orbit formula (formal, random words)', False,
+                           detail=f'word {word}, start {x}')
+             return

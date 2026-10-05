@@ -171,7 +171,7 @@ constraints.
 
 The corpus consumes the paper on one research route and attributes to it
 on three theory pages, none of which carries a tier for it.
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's
 afs_tape_dichotomy route]] names the paper its "printed base" for three
 facts — unique finite expansions of integers (Theorem 1), L_{3/2} not
 context-free (Corollary 9), no real's expansion eventually periodic
@@ -183,18 +183,18 @@ behind its doubling machine, and calibrates against the Section 6 Mahler
 passage; it places the ⌈3x/2⌉ integer-part recursion in "AFS §6", where
 the print carries only the parity dichotomy for h_n, the recursion being
 printed in Section 4.4 (Remark 32 and the Odlyzko–Wilf iterates).
-[[../math/theory/spine_potential/L606_halving_realizer_correctness/derivation/_index|L606's
+[[../wiki/theory/spine_potential/L606_halving_realizer_correctness/derivation/_index|L606's
 derivation index]] and its
-[[../math/theory/spine_potential/L606_halving_realizer_correctness/derivation/derivation|derivation]]
+[[../wiki/theory/spine_potential/L606_halving_realizer_correctness/derivation/derivation|derivation]]
 attribute the doubling direction of their halving package to the
 "addition/digit-set-conversion carry pattern" and record that "AFS print
 the odometer's sequentiality" (Sections 3.3 and 3.2.3);
-[[../math/theory/models_computation/_index|the models_computation area]] names the
+[[../wiki/theory/models_computation/_index|the models_computation area]] names the
 "rational-base-dynamics lane (base-3/2 numeration in the
 Akiyama–Frougny–Sakarovitch style)";
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/pisot_collar_skeleton/_index|pisot_collar_skeleton]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pisot_collar_skeleton/_index|pisot_collar_skeleton]]
 and
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/sibling_v3_finite_flip_rigidity/_index|sibling_v3_finite_flip_rigidity]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/sibling_v3_finite_flip_rigidity/_index|sibling_v3_finite_flip_rigidity]]
 name the paper as the ground of rational-base numeration and rigidity.
 Mahler's paper is carded as
 [[mahler_1968_powers_three_halves/_index|Mahler (1968)]];

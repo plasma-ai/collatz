@@ -37,7 +37,7 @@ the semigroup's dynamics replace the arithmetic question with a smooth
 one. The corpus's reference for what survives of 3x+1 rigidity when the
 integers are relaxed away. Hook prospective — no page consumes the
 free-semigroup picture; the corpus's live real-line front is
-[[../math/theory/wall/smooth_flow/_index|the smooth-flow family]], which works on a
+[[../wiki/theory/wall/smooth_flow/_index|the smooth-flow family]], which works on a
 single interpolating extension rather than the two free generators.
 
 Read status: unread — no consumer; the card's summary of the free-semigroup action of T0(x) = x/2 and T1(x) = (3x+1)/2 on the positive reals is not a read of any statement against the text, and no page consumes the free-semigroup picture; proofs not verified.

@@ -38,7 +38,7 @@ power of an algebraic number on the unit circle. Two-variable forms are exactly
 the shape of log 2 / log 3 questions, where specialized constants beat the
 general theory. Prospective, on the same margin-side front as the reference-only
 [[laurent_2008_two_logs_interpolation_ii/_index|Laurent source]]:
-[[../math/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index|L80's
+[[../wiki/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index|L80's
 coprime-base-points door instantiates Laurent's Corollary 2 literally and
 records it consumed nowhere on the proof path]]. L413's
 two_log_second_measure and composed_rider_closure research notes name this

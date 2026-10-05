@@ -4,9 +4,9 @@ B closure routes: `realizedClass_r_le_E`, the r <= 2 route, the
 non-very-high route, and the bar-class route.
 
 PROVENANCE + SCOPE (vocabulary landing, no claim surface). Kernel
-fragment of the card math/theory/wall/chains/L224_c2b_theorem_r6, carrying
+fragment of the card wiki/theory/wall/chains/L224_c2b_theorem_r6, carrying
 the D2/Dbar/Dnvh closure apparatus of
-math/theory/wall/chains/L216_direction_b_confinement (cross-card provenance
+wiki/theory/wall/chains/L216_direction_b_confinement (cross-card provenance
 disclosed) in general-r form:
 
 * `realizedClass_r_le_E` -- realized classes have `r <= E`;

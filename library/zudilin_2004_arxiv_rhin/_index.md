@@ -111,13 +111,13 @@ read beyond their headings.
 
 The corpus consumes only the printed data of section 3.4, as a
 corroboration.
-[[../math/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 source ledger]] records that "Zudilin 2004 (arXiv:math/0404523, Theorem 3
 'after Rhin') lists Rhin's six polynomial exponents 0.552418, 0.704324,
 0.447582, 0.109072, 0.038934, 0.054368 -- digit-for-digit the list
 printed under Proposition III-1.1 in Wu's thesis", with the rescaling
 17x^2 - 102x + 144 = 9(17z^2 - 34z + 16) under x = 3z, and
-[[../math/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] lists the
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] lists the
 essay among its digit-level cross-checks (with
 [[wu_2003_linear_independence_logs/_index|Wu 2003]]) beside the
 restatements in

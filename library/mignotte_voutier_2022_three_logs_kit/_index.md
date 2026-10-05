@@ -49,7 +49,7 @@ characterizations. The selected reading does not establish those comparisons,
 the examples, or the shared code.
 
 The catalog holds the source for
-[[../math/research/g1_tower/recycling_funnel_l427/doors/above_fence_boundary/_index|L427's
+[[../wiki/research/g1_tower/recycling_funnel_l427/doors/above_fence_boundary/_index|L427's
 above-fence-boundary door, which records that an unfenced analog
 of PW-2 -- an inhomogeneous form of the L328 genre, the shape of the
 collar O*L3 - log2(u) -- is nothing the corpus has]]. This catalog hook
@@ -78,7 +78,7 @@ The existing catalog names L427's above_fence_boundary door, L580's
 two_completion_bank_pinch lead, L413's two-log leads, and L591's import row as
 prospective hooks, without a carried application of this source result. Only
 two citation excerpts from
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/two_completion_bank_pinch/_index|L580's lead, whose three-log constants and cutoff remain an open task]]
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/two_completion_bank_pinch/_index|L580's lead, whose three-log constants and cutoff remain an open task]]
 were inspected: one states that no constants have been extracted there, and the
 other begins its THREE-LOG next step. That application task is not discharged
 by extracting the source statement. The other named hooks have not been

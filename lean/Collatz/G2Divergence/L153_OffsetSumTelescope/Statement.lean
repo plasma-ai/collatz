@@ -2,7 +2,7 @@
 Collatz/G2Divergence/L153_OffsetSumTelescope/Statement.lean -- the
 statement of claim L153 (offset sum telescope).
 
-Wiki claim: math/theory/g2_divergence/c1/L153_offset_sum_telescope.
+Wiki claim: wiki/theory/g2_divergence/c1/L153_offset_sum_telescope.
 Statement field, conjuncts (a)-(d): fix a sign eps in {+1, -1}. A
 backward chain of the 3n + eps system is a sequence u_1, ..., u_{L+1}
 (L >= 1) of odd positive integers with u_{i+1} = (2^(m_i) u_i - eps)/3

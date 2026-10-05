@@ -87,17 +87,17 @@ Here $\operatorname{Col}_2$ is the source's name for the shortcut map, not
 an assertion that it is the second iterate at every input. This is a
 source-stated convention comparison; no proof of it is audited here.
 
-[[../math/theory/g2_divergence/b2/L437_tao_grade_boundary/_index|L437 uses the
+[[../wiki/theory/g2_divergence/b2/L437_tao_grade_boundary/_index|L437 uses the
 almost-bounded-values conclusion in its witness clauses]]. Its
-[Step 3 of (alpha-3)](../../math/theory/g2_divergence/b2/L437_tao_grade_boundary/_proof.md)
+[Step 3 of (alpha-3)](../../wiki/theory/g2_divergence/b2/L437_tao_grade_boundary/_proof.md)
 imports this theorem through a convention bridge. The source's map and
 quantifiers are pinned above; L437's model transfer, logarithmic-density
 translation and proof remain separate consumer work. This extraction does
 not replace or independently verify that argument.
 
 The relationship of
-[[../math/theory/g2_divergence/b2/L433_tao_grade_axioms/_index|L433's Ax4/Ax5 interface]]
-and [[../math/theory/g2_divergence/b2/L434_tao_consumption_map/_index|L434's mechanism
+[[../wiki/theory/g2_divergence/b2/L433_tao_grade_axioms/_index|L433's Ax4/Ax5 interface]]
+and [[../wiki/theory/g2_divergence/b2/L434_tao_consumption_map/_index|L434's mechanism
 inventory]] to the source is contextual here: Theorem 1.3 does not assert a
 conclusion for every abstract member of their class. No claim about all
 positive integers or natural density is substituted for its logarithmic
@@ -117,5 +117,5 @@ Theorem 1.3, from Proposition 1.11. This identifies the source's proof route;
 it is not a verification of Proposition 1.11 or of the deduction. The
 proofs, Remark 1.4's threshold reformulation, and any further strengthening
 are outside this extraction. In particular, this statement check does not
-retire [[../math/theory/wall/wallb/d4_d5/L302_tao_mechanism/_index|L302's source fence
+retire [[../wiki/theory/wall/wallb/d4_d5/L302_tao_mechanism/_index|L302's source fence
 or its stale verification]].

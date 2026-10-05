@@ -57,7 +57,7 @@ of $\mathbb Z_3$; that formulation is not extracted here.
 
 ## Consumer scope and reading coverage
 
-The [[../math/research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index|headline_decay_pin
+The [[../wiki/research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index|headline_decay_pin
 lead]] invokes this equivalence to relate characteristic decay to the
 mechanism's fine-scale form. The equivalence is between the stated source
 results for its Syracuse random variables. It does not identify a corpus

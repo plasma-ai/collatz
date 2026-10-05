@@ -69,7 +69,7 @@ Tables 1–2 were read on the page images of report pages 5–6 (PDF pages
 8–9). The theorem is Voutier's, quoted; its proof, the resolution of the
 Thue equations for n ≤ 30, is in [38] and was not read.
 
-[[../math/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] cites "their complete
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] cites "their complete
 defective-pair tables for 2 ≤ m ≤ 30 as corrected by Abouzaid 2006" as
 one carrier of its external input [Z]; for 4 < n ≤ 30, n ≠ 6, the Lucas
 table is this Table 1, Voutier's result reprinted rather than the

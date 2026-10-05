@@ -3,12 +3,14 @@
 One hook is managed: a ``pre-push`` guard that rejects runtime records
 in the tree of each pushed tip and then hands the same ref list to Git
 LFS, which uploads the objects behind the PDF pointers being pushed.
-``.worktrees/``, ``tmp/``, and ``math/tmp/`` are rejected whole; under
+``.worktrees/``, ``tmp/``, and ``wiki/tmp/`` are rejected whole; under
 ``.fractal/`` the guard mirrors Fractal's own law, rejecting the names its
 exclude template hides (``fractal/_assets/git/exclude``, in lockstep with
 the loop markers in ``fractal/constants.py``) and every estate path
 outside its commit pipeline's record allowlist (``fractal/core/commit.py``),
-so a tracked node seed may be published while runtime state may not.
+so a tracked node seed and the project's settings file
+(``.fractal/.settings.json``, the shared project-wiki folder) may be
+published while runtime state may not.
 Clean contribution branches and main may be pushed, even when earlier
 commits contain runtime records. The installer recognizes its own
 marker, replaces Git LFS's own pre-push stub (whose upload the hook
@@ -45,7 +47,7 @@ _PRE_PUSH_HOOK = (
 # estate content outside Fractal's commit pipeline record allowlist.
 runtime_record() {
     case "$1" in
-        .worktrees|.worktrees/*|tmp|tmp/*|math/tmp|math/tmp/*) return 0 ;;
+        .worktrees|.worktrees/*|tmp|tmp/*|wiki/tmp|wiki/tmp/*) return 0 ;;
         .fractal/*) ;;
         *) return 1 ;;
     esac
@@ -66,11 +68,14 @@ runtime_record() {
         */.opencode/*|*/.omp/*|*/skills/.system/*|*/.wiki/cache/*) return 0 ;;
         */.obsidian/*|*/__pycache__/*|*/.venv/*) return 0 ;;
     esac
+    # the project's settings file (the shared project-wiki folder, read
+    # once at init) is the one tracked record directly under .fractal/;
     # fractal/core/commit.py record allowlist: an estate .fractal/<branch>/
     # holds NODE.md, config.json and _template.toml at its root and text
     # records under memory/, plans/, scripts/, skills/ and steps/, where
     # .wiki/ and .gitkeep are the only dot-named entries
     case "$1" in
+        .fractal/.settings.json) return 1 ;;
         .fractal/*/*) ;;
         *) return 0 ;;
     esac
@@ -106,7 +111,7 @@ do
         *) continue ;;
     esac
     if ! paths=$(git ls-tree -r --name-only "$local_oid" -- \
-        .fractal .worktrees tmp math/tmp)
+        .fractal .worktrees tmp wiki/tmp)
     then
         echo "pre-push hook: cannot inspect pushed tip $local_ref" >&2
         exit 1

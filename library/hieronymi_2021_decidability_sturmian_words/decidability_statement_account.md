@@ -182,7 +182,7 @@ is followed or verified here. Incidental display of surrounding introductory
 and preliminary text is not additional statement coverage. This account
 records no independent verification or corpus claim tier.
 
-The existing citation at [[../math/theory/models_computation/L68_congruence_covering_partition/_index|L68's prospective literature hook]]
+The existing citation at [[../wiki/theory/models_computation/L68_congruence_covering_partition/_index|L68's prospective literature hook]]
 identifies this holding as a prospective input, not grounding consumed by that
 page. No implication to a survivor growth law, corner-word regularity or a
 finite automaton for a corpus language is established here. A use of Theorem A

@@ -89,7 +89,7 @@ developed in the companion Lean source. The separate
 [[mazur_2026_positive_density_log_time/formalization|formalization record]]
 describes the selected native source, its proof-script and comment adaptations,
 and what executable checks warrant. The native
-[[../math/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715 claim]]
+[[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715 claim]]
 records Theorem 1.1 and its same-constant 10.48 consequence under the corpus's
 ordinary map. Its tier belongs to that adaptation; the library's read status
 does not become an independent proof verification merely because Lean code is
@@ -97,10 +97,10 @@ available.
 
 **Version 2.1 read (2026-09-22).** The held version 2.1 file was read in full
 against every statement this card, its result pages, the native
-[[../math/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715 claim]]
+[[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715 claim]]
 and its fidelity record attribute to version 2; the statement-by-statement
 table is retained as
-[[../math/theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/mazur_v2_1_comparison|the version 2.1 comparison page]]
+[[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/mazur_v2_1_comparison|the version 2.1 comparison page]]
 beside that record, an author reading that changes no standing. Unchanged:
 Theorem 1.1 (page 1: the ordinary map (1.1), τ(n) with τ(1) = 0, the natural
 logarithm, and at least cX starts 1 ≤ n < X with τ(n) ≤ (523/50) log n for

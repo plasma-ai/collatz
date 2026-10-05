@@ -29,7 +29,7 @@ docs = [
     "sphinx-autodoc-typehints",
     "pydata-sphinx-theme",
 ]
-# the third-party packages the evidence programs under math/ and library/ import; a
+# the third-party packages the evidence programs under wiki/ and library/ import; a
 # default group, so the documented three-group sync installs it too
 evidence = [
     "gmpy2>=2.2,<3",

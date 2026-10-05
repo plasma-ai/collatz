@@ -50,10 +50,10 @@ for G_5 and its non-existence for G_T are asserted without proof or
 reference.
 
 In the corpus,
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/_index|L526's signed_schreier_geometry lead]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/_index|L526's signed_schreier_geometry lead]]
 uses G_5 as its control group and records both assertions with the
 qualification that the G_T assertion is "stated there without proof"; its
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/orbit_component_theorem|orbit_component_theorem page]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/orbit_component_theorem|orbit_component_theorem page]]
 exhibits an explicit five-word descent set {a, b, c_5, c_5 b, a c_5} for
 G_5 (the corpus's own certificate, not printed here) and derives from
 its bound d(n) ≤ 3σ_T(s(n)) + 1 that the G_T assertion transfers back to

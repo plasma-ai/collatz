@@ -37,9 +37,9 @@ open-access sources). The primary text: a sum-product theorem in F_p
 and the derived exponential-sum bounds over subgroups of order at
 least p^delta. Its proof is held in full via the Kowalski survey
 above, on the same prospective g0 wall
-([[../math/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84's
+([[../wiki/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84's
 incomplete-window localization]],
-[[../math/theory/g0_cycles/L85_two_shift_normal_form/_index|L85's corner-vs-box
+[[../wiki/theory/g0_cycles/L85_two_shift_normal_form/_index|L85's corner-vs-box
 coordinates]]).
 
 Read status: unread — no file held and no statement consumed. The one

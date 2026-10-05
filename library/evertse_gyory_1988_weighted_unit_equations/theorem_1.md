@@ -60,14 +60,14 @@ Theorem 4 (page 332), which §3 (from page 335) proves from Lemma 1
 counts: it bounds neither the heights of the solutions nor the location of
 any of them, and C_1 is not computable from the proof for n > 2.
 
-[[../math/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] records the
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] records the
 theorem, in the letters F and G, as the coefficient-uniform qualitative
 precursor of the explicit Evertse–Schlickewei–Schmidt count
 exp((6n)^{3n}(r + 1)) on
 [[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/theorem_1_1|the
 ESS card]], and never substitutes it for that constant; a consumer that needs
 a number uses ESS.
-[[../math/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_proof|L580's proof page]]
+[[../wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_proof|L580's proof page]]
 cites the paper for the weighted formulation of the 1984 finiteness, which
 page 330 attributes to [2], the paper on
 [[evertse_1984_sums_of_s_units/theorem_1|the Evertse 1984 card]].

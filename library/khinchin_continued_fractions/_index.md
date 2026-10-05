@@ -130,16 +130,16 @@ were not read beyond their headings.
 
 The corpus consumes the elementary convergent theory, for theta = log_2 3
 or a general irrational alpha, on five proofs.
-[[../math/theory/g0_cycles/L3_cycle_product_identity/_proof|L3's proof of (iv)]]
+[[../wiki/theory/g0_cycles/L3_cycle_product_identity/_proof|L3's proof of (iv)]]
 applies Legendre's criterion as "Khinchin, Continued Fractions, Theorem
 19", exactly the printed Theorem 19.
-[[../math/theory/g0_cycles/L5_real_relaxation_barrier/_proof|L5's Step 2]] cites
+[[../wiki/theory/g0_cycles/L5_real_relaxation_barrier/_proof|L5's Step 2]] cites
 "ch. I" for |q_j alpha - p_j| < 1/q_{j+1}, the alternation around alpha
 and q_j -> infinity: Theorems 9, 8 and 12 (pages 9 and 13).
-[[../math/theory/g0_cycles/L75_ray_zsygmondy/_proof|L75's part (iv)]] cites
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_proof|L75's part (iv)]] cites
 "ch. I" for p_j q_{j-1} - p_{j-1} q_j = (-1)^{j-1}: Theorem 2 with its
 two terms exchanged.
-[[../math/theory/g0_cycles/L46_records_are_rungs/_proof|L46's conventions]] cite
+[[../wiki/theory/g0_cycles/L46_records_are_rungs/_proof|L46's conventions]] cite
 "sec. 4-6" for the sign pattern of e_j = q_j theta - p_j, the strict
 decrease of |e_j|, the recurrence e_{j+1} = a_{j+1} e_j + e_{j-1} and the
 unimodular basis matrix; in the inspected edition the sign pattern is
@@ -148,25 +148,25 @@ the unimodularity is Theorem 2 (section 2), the strict decrease is not a
 separately numbered statement of sections 1-7 (Theorems 9 and 13 bound
 |e_j| above by 1/q_{j+1} and below by 1/(q_{j+1} + q_j)), and section 6
 contains none of these facts.
-[[../math/theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_proof|L235's
+[[../wiki/theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_proof|L235's
 Theorem BA]] (|q alpha - p| >= |q_n alpha - p_n| for 1 <= q < q_{n+1}),
 proved on the page, adds that "Theorem 17 is the textbook statement"; the
 printed Theorem 17 covers 0 < d <= q_n with strict inequality and the
 trivial exception alpha = a_0 + 1/2, and the range q_n < q < q_{n+1} is
 not part of its statement. On the research side
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
 quotes Borda's divisibility form of Legendre's theorem with "Khinchin,
 Continued Fractions, p. 30", the page on which Theorem 19 begins, and
-[[../math/research/g2_divergence/cyc/theorem_ba_repaired_pin_l235/doors/attack_theorem_ba_repair/_index|attack_theorem_ba_repair]]
+[[../wiki/research/g2_divergence/cyc/theorem_ba_repaired_pin_l235/doors/attack_theorem_ba_repair/_index|attack_theorem_ba_repair]]
 records L235's proof as "the classical argument (Khinchin, Continued
 Fractions, Thm 17) re-derived in full". The name alone appears elsewhere
 for other results: the "Khintchine" singular-number and dimension-one
 statements on
-[[../math/research/g1_tower/shared_break_ledger_l428/leads/quantized_record_improvement/_index|quantized_record_improvement]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/leads/quantized_record_improvement/_index|quantized_record_improvement]]
 and
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/compactified_sag_gauge/_index|compactified_sag_gauge]],
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/compactified_sag_gauge/_index|compactified_sag_gauge]],
 and the "metric Lévy/Khinchin results" of
-[[../math/research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/evidence/p2_cf_sunit_citations|p2_cf_sunit_citations]],
+[[../wiki/research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/evidence/p2_cf_sunit_citations|p2_cf_sunit_citations]],
 cite no statement of this book.
 
 **Read status: claims checked.** Theorems 1, 2 and 4 with the remark and

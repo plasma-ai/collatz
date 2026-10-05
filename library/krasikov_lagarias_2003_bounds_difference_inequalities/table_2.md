@@ -88,17 +88,17 @@ check; no exact vector, LP solve or optimality proof is supplied here.
 
 ## Corpus uses and read status
 
-[[../math/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83]]
+[[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83]]
 uses the `k = 11` lambda and objective data in its conditional
 scale-free floor. Its hypotheses and target-map bridge remain its own
 obligations; the [[krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2|Theorem 2.2 page]]
 distinguishes the direct residue-class domain from broader consumer
-wording. The [[../math/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index|exact-LP certification door]]
+wording. The [[../wiki/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index|exact-LP certification door]]
 remains open: this record identifies its numerical input, without
 certifying that input or closing the door.
 
-[[../math/theory/g2_divergence/b1/L148_kl_ladder_rung3/_index|L148]] and
-[[../math/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149]]
+[[../wiki/theory/g2_divergence/b1/L148_kl_ladder_rung3/_index|L148]] and
+[[../wiki/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149]]
 use the gamma digits as consistency comparisons with their own
 untruncated calculations, not as proof dependencies. The printed source
 values above supply that comparison data only. An identity between a

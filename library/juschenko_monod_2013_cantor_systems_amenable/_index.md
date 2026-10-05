@@ -81,7 +81,7 @@ reproduced here.
 
 The corpus cites the paper on research pages only, as tier-0 literature
 context, and no claim consumes it.
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/odometer_full_group_boundary/_index|L526's
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/odometer_full_group_boundary/_index|L526's
 odometer_full_group_boundary lead]] cites Theorem A as its theorem of
 record and adds its own argument that the +1 map on Z_2 x Z_3 is a
 minimal Cantor odometer and that every multiplier-1 rcwa bijection with
@@ -92,7 +92,7 @@ asks of the check is the paper's definition -- a homeomorphism of the
 Cantor space given piecewise by powers of the odometer on open pieces
 (finitely many open pieces partitioning a compact space are clopen, so
 the lead's clopen wording is the same condition). The
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|gt_tarski_side
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|gt_tarski_side
 lead]] cites the paper as the habitat of the technology for the open
 question of where Kohl's three-involution group sits on the Tarski line,
 restates Corollary B through Matui's simplicity and finite-generation
@@ -100,13 +100,13 @@ results, and records that the theorem does not decide that group, whose
 generators scale; it labels the technique "extensive amenability", a term
 that does not occur in this paper and belongs to the later
 Juschenko–Matte Bon–Monod–de la Salle work the lead cites beside it.
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/banach_tarski_gating_protocol/_index|The
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/banach_tarski_gating_protocol/_index|The
 Banach–Tarski gating protocol]] names the theorem as the habitat argument
 of its admissibility filter and not as a citation for the printed
 generators;
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/_index|the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/_index|the
 L526 leads index]] summarizes both leads; and
-[[../math/research/wall/foundations/no_affine_linearization_l66/leads/aadic_duality_orbit_transport/_index|L66's
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/aadic_duality_orbit_transport/_index|L66's
 aadic_duality_orbit_transport lead]] refers to the odometer lead's
 Juschenko–Monod reading as the amenability half of its capacity fence.
 

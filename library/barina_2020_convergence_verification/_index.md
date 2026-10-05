@@ -94,7 +94,7 @@ links are outside the reviewed pin and receive no new verdict.
 
 ## Consumer scope and the distinct later publication
 
-[[../math/theory/g0_cycles/L46_records_are_rungs/_index|L46's T7 consumes a named finite-convergence hypothesis]]
+[[../wiki/theory/g0_cycles/L46_records_are_rungs/_index|L46's T7 consumes a named finite-convergence hypothesis]]
 $H(V)$ for every positive integer **at most** $V$, under shortcut $T$.
 Its $V=2^{68}$ hypothesis includes an endpoint the source's strict historical
 range omits. The result page names the separate endpoint justification and
@@ -109,14 +109,14 @@ independently verified or rerun. That prior record is preserved as separate
 coverage; neither those pages nor the 2025 source were re-examined for this
 historical extraction.
 
-[[../math/theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4's later-floor provenance paragraph]]
+[[../wiki/theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4's later-floor provenance paragraph]]
 attributes its $2^{71}$ hypothesis to a later published figure while linking
 this historical card. The strict historical statement must be distinguished
 from that later provenance. The card's inherited attribution also associates
 $X_0=2^{71}-1$ with the W92* chain, from
-[[../math/theory/g0_cycles/L227_w92_cor5_population/_index|L227's inherited population hook]]
+[[../wiki/theory/g0_cycles/L227_w92_cor5_population/_index|L227's inherited population hook]]
 through
-[[../math/theory/g0_cycles/L230_w92_closing_price/_index|L230's inherited closing-price hook]],
+[[../wiki/theory/g0_cycles/L230_w92_closing_price/_index|L230's inherited closing-price hook]],
 and names L9 and L83 among floor consumers. Those additional consumer claims
 and their proof chains are not covered by this reading. None acquires a
 $2^{71}$ warrant from the present source or the historical extraction.

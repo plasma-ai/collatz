@@ -90,7 +90,7 @@ count-uniform successors are Evertse–Győry 1988 (Theorem 1, not explicit)
 and [[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/theorem_1_1|Evertse–Schlickewei–Schmidt
 2002]] (explicit).
 
-[[../math/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]] consumes
+[[../wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]] consumes
 exactly this S-unit case over K = Q, with S = {∞, 2, 3} ∪ {p : p | m·m'} for
 its four-term hop sum and the place set of {2, 3, m_0, m_W} for its
 endpoint-only bridge sum; its proof page audits (8) by parity and the strict

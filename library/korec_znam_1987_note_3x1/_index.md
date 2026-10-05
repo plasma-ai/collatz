@@ -103,12 +103,12 @@ estimate]] card, by the same Ivan Korec.
 The corpus uses the statement only as the published sufficiency frontier
 before [[monks_2006_ap_sufficiency/_index|Monks (2006)]], which
 subsumes it: the sufficiency leads
-[[../math/research/spine_potential/reaching_one_iff_kills_l315/leads/anchor_coordinate_sufficiency/_index|anchor_coordinate_sufficiency]],
-[[../math/research/spine_potential/reaching_one_iff_kills_l315/leads/integrality_floor_sufficiency/_index|integrality_floor_sufficiency]]
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/anchor_coordinate_sufficiency/_index|anchor_coordinate_sufficiency]],
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/integrality_floor_sufficiency/_index|integrality_floor_sufficiency]]
 and
-[[../math/research/spine_potential/reaching_one_iff_kills_l315/leads/coset_minimum_descent_sufficiency/_index|coset_minimum_descent_sufficiency]]
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/coset_minimum_descent_sufficiency/_index|coset_minimum_descent_sufficiency]]
 contrast their residue and digit conditions with this orbit-merging
-premise, and the [[../math/research/frontiers|frontier map]] names the note in
+premise, and the [[../wiki/research/frontiers|frontier map]] names the note in
 its earlier record of sufficient sets. No claim consumes it.
 
 The consumers' transcriptions against the print: the anchor lead (its

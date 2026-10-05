@@ -139,41 +139,41 @@ none as a proof dependency.
   [[collatz|the Collatz shelf's density-and-stopping interface]] send
   a reader to Terras and Everett for; the print agrees with that reading
   (descent below the start, natural density one).
-  [[../math/theory/g2_divergence/b1/L9_bad_set_structure/_index|L9's orbit-minimum
+  [[../wiki/theory/g2_divergence/b1/L9_bad_set_structure/_index|L9's orbit-minimum
   bridge]] names it, in its significance paragraph and its Remark 1, as
   natural density zero for the integers with sigma_T = infinity, where L9
   defines sigma_T(n) as the least k ≥ 1 with T^k(n) < n; the print's A(M)
   counts exactly the complement of that set up to M, so the transcription
   agrees, and L9 records it as context rather than a dependency. The
-  [[../math/research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|density_zero_via_tree_bounds
+  [[../wiki/research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|density_zero_via_tree_bounds
   door]] carries the same reading.
-  [[../math/theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] cites
+  [[../wiki/theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] cites
   "density-1 finite stopping time" as a comparison only, and
-  [[../math/theory/g2_divergence/bx/L71_counting_grade_nogo/_index|L71]], L49 and the
+  [[../wiki/theory/g2_divergence/bx/L71_counting_grade_nogo/_index|L71]], L49 and the
   wall index name the "Terras/Everett/Korec" grade of counting input without
   consuming this text.
-  [[../math/research/spine_potential/reaching_one_iff_kills_l315/leads/coset_minimum_descent_sufficiency/_index|L315's
+  [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/coset_minimum_descent_sufficiency/_index|L315's
   coset-minimum lead]] credits the density-one result to Terras "(also
   Everett 1977)": the print proves that density statement but never names or
   defines a stopping time.
 - Theorem 1 with its Corollary is the finite parity-vector bijection that
-  [[../math/theory/g1_tower/L600_post_tape_universality/_index|L600's dictionary]]
+  [[../wiki/theory/g1_tower/L600_post_tape_universality/_index|L600's dictionary]]
   (the map from x mod 2^H to the parities of T^j x for j < H is a bijection
   on Z/2^H),
-  [[../math/theory/g1_tower/L601_tape_infinitude_form/_index|L601's cylinder
+  [[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601's cylinder
   identity]],
-  [[../math/research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/_index|the
+  [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/_index|the
   tape_weld_dichotomy lead's Lemma 0]],
-  [[../math/research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/_index|the
+  [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/_index|the
   whole_history_weld_escape lead's exact geometric law]] and
-  [[../math/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the
+  [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the
   corner window's p-adic depth wall]] (which cites the journal, volume and
   pages as printed) cite as classical "Terras/Everett", and that many
   research pages name as the "Terras/Everett lineage" of parity-vector
   machinery. Theorem 1 supports each of these at the finite level: one
   residue class modulo 2^N per length-N word, every word realized, and the
   affine form of the N-th iterate.
-  [[../math/theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582's
+  [[../wiki/theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582's
   survey debt]] lists this paper among the parity-vector completion
   literature: the paper contains no completion-to-a-power-of-two
   construction, no primitive-root congruence and nothing about a realizer
@@ -182,10 +182,10 @@ none as a proof dependency.
 **Differences between consumers and the print.** Each is a fact about two
 records; no consumer was changed.
 
-1. [[../math/theory/spine_potential/L607_transducer_carry_sustainability/derivation/_index|L607's
+1. [[../wiki/theory/spine_potential/L607_transducer_carry_sustainability/derivation/_index|L607's
    derivation]] and its derivation page credited the odd-density threshold
    log 2/log 3 to "Terras 1976; Everett 1977" (the
-   [[../math/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|afs_tape_dichotomy
+   [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|afs_tape_dichotomy
    route]] credits the same accounting to both papers without naming the
    constant), and now name Everett's printed threshold log 2/log(10/3),
    page 44, display (7), crediting the log 2/log 3 cutoff, the

@@ -59,7 +59,7 @@ applies Lemma 23 to suffixes and Lemma 24 for distinctness. None was
 checked here.
 
 In the corpus,
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/_index|L528's gap_b_parity_bit_event route]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/_index|L528's gap_b_parity_bit_event route]]
 (section T15) quotes this displayed statement under the label "Result 1"
 — the print's Result 1 (page 12) is the Sturmian-word statement about
 Φ_R(1c_α) — and refutes it with explicit witnesses of its own; the
@@ -67,7 +67,7 @@ unnumbered "auxiliary lemma that supplies distinctness of the
 pseudo-orbit terms" in which it locates the same parity/completion
 confusion is Lemma 24 (page 28), whose ζ ∈ Q_odd case assumes that a
 word whose real Φ-sum lies in Q_odd is that number's parity vector;
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|the lopez_stoll_criticality_import route]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|the lopez_stoll_criticality_import route]]
 locates the same defect at the (15)–(16) bridge and identifies that
 lemma as Lemma 24 in its Lemma-24 statement adjudication. This card
 records what the print asserts and does not adjudicate the refutation.

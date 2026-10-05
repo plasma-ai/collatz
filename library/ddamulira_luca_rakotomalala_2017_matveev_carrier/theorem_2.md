@@ -61,7 +61,7 @@ l = 3, L = Q(√5), d_L = 2 and A_1 = log 5, A_2 = log α, A_3 = 2 log 2, which
 are not integers.
 
 In the corpus
-[[../math/theory/g1_tower/L591_linear_forms_import_row/_index|L591's linear-forms
+[[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591's linear-forms
 import row]] quotes this statement as its archimedean source, with D written
 D_0 and Λ written Delta, and derives its corollaries with integer A_j so that
 they hold under the wording as printed; at d_L = 1 the constant becomes

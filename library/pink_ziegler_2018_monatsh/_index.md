@@ -100,9 +100,9 @@ Section 4 onward (Matveev's theorem as Theorem 3, the reduction, the
 algorithm and the example) and all proofs were not read.
 
 The corpus names the paper on one research page, twice.
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|The
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|The
 dlog_linear_forms_trichotomy route]] describes
-[[../math/theory/g1_tower/L591_linear_forms_import_row/_index|L591]]
+[[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591]]
 (C.1)–(C.3) as carrying Bugeaud–Laurent 1996 Theorem 3 as a held
 primary, with Pink–Ziegler's Theorem 2 as a corroborating transcription
 of Corollary 1. It cites preprint display (8)'s log isometry with its

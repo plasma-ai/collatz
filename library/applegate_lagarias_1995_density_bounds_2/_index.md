@@ -57,14 +57,14 @@ with Table 4.1's `.816831` entry or extracting effective constants.
 
 ## Corpus hooks
 
-[[../math/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149's historical-table excerpt attributes the values through level 9 to Applegate–Lagarias using the later Krasikov–Lagarias table]].
+[[../wiki/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149's historical-table excerpt attributes the values through level 9 to Applegate–Lagarias using the later Krasikov–Lagarias table]].
 Table 4.1 supplies the primary historical rows, but its printed digits differ
 from that excerpt at $k=2,5,7,9$. The result page records both digit strings.
 Their discrepancy remains unresolved; an attribution to this source alone
 cannot certify every digit of the later numerical record.
 
 The existing prospective ancestry hook is
-[[../math/theory/g2_divergence/c2/L15_congruence_counting_class/_index|L15's congruence-counting class]],
+[[../wiki/theory/g2_divergence/c2/L15_congruence_counting_class/_index|L15's congruence-counting class]],
 whose raise_the_certified_ladder door concerns Bellman-game certificates.
 This is prospective context: neither that page nor its door names this paper
 in the existing source-card account. L564's four_move_supply_weld lead is

@@ -74,13 +74,13 @@ not read. The published PTRF version was not inspected.
 
 Use. This is the statement the research pages call "the
 Champagnat–Villemonais (A1)/(A2) import":
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/survivor_qsd_diffusive_repose/_index|survivor_qsd_diffusive_repose]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/survivor_qsd_diffusive_repose/_index|survivor_qsd_diffusive_repose]]
 intends to apply it to a conditioned walk modulo p once a
 "block-Doeblin lemma" supplies (A1) and (A2), reading the bound (1.2)
 as uniform convergence to the quasi-stationary distribution at a horizon
 of order (log p)^2; that lemma is posed there as an obligation, not
 established.
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|deficit_correlation_closure]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|deficit_correlation_closure]]
 names (A1) as a minorization and (A2) as survival-comparability. Both
 readings of the labels match the print. Cautions: the paper's time
 parameter is continuous, t ≥ 0, and the consumers' chains are

@@ -53,14 +53,14 @@ this extraction. In particular, the level-count bounds summarized by the
 older card are not a transcription of Theorem 1.2.
 
 The
-[[../math/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index|tree_search_cycle_root research lead proposes a general-target application of this bound]].
+[[../wiki/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index|tree_search_cycle_root research lead proposes a general-target application of this bound]].
 That application still owes the signed-to-positive counting bridge and any
 needed effectivity or recovery of the target-dependent constant. The explicit
 threshold does not settle those questions. Off-cycle re-anchoring and the L83
 rider are not discharged by the extraction.
 
 For related research navigation, see
-[[../math/theory/g2_divergence/b1/_index|the b1 predecessor-pressure program]].
+[[../wiki/theory/g2_divergence/b1/_index|the b1 predecessor-pressure program]].
 This link does not assert an application or transfer of the extracted result.
 
 ## Retained source-statement review

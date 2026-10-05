@@ -139,7 +139,7 @@ are **not verified**. Display (2) was not re-extracted. No independent
 source-fidelity acceptance or claim tier is asserted.
 
 The
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index|periodic conductor order import lead cites this large-prime-factor bound and records its order-bound limitation]].
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index|periodic conductor order import lead cites this large-prime-factor bound and records its order-bound limitation]].
 Any proposed use must instantiate the parameters, satisfy the theorem's
 hypotheses, and address the effective-threshold range. The cited lead's Stewart
 paragraph explicitly says that this does not bound \(\operatorname{ord}_M(2^S)\).

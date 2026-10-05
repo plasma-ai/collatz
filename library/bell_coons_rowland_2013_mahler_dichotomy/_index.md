@@ -44,7 +44,7 @@ algebraic is rational, with the definition (p. 3) allowing polynomial
 coefficients a_0, ..., a_d subject only to a_0 a_d nonzero; the sentence
 introducing it attributes the result to Nishioka, LNM 1631, Theorem 5.1.7.
 Proofs not verified. This corollary is the rational/transcendental bridge
-consumed by [[../math/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]'s
+consumed by [[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]'s
 prior-art note.
 The [[bell_coons_rowland_2013_mahler_dichotomy/theorem_1|Theorem 1 page]]
 records the D-finite rationality statement, attributed by the paper to Bézivin.

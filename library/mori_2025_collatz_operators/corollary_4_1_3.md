@@ -49,7 +49,7 @@ formulations, [[mori_2025_collatz_operators/theorem_4_2_7|Theorem
 4.3.10]].
 
 In the corpus,
-[[../math/research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|L66's
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|L66's
 mori_reducing_subspaces lead]] records exactly this one-directional
 standing ("sufficient for the single-operator one (Cor 4.1.3)"); no other
 page cites the corollary by label.

@@ -51,12 +51,12 @@ with H = max(|u1|, |u2|) >= 2, inequality (7)
 effectively calculable H0 attaching only to the asymptotic companion
 (8) at exponent 7.616 -- confirmed by direct read of the held pages,
 settling exactly the seam
-[[../math/theory/g1_tower/L328_rhin87_effective_measure/_index|L328's provenance
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328's provenance
 chain otherwise consumes only through restatements]].
-[[../math/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|g0's L411
+[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|g0's L411
 declares its UK-2 import unverified against this French original
 (22x slack) -- the read is now possible from this card]];
-[[../math/theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116's two-log exponent
+[[../wiki/theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116's two-log exponent
 constant A = 13.3 is Rhin's measure, carried at printed strength]].
 The held secondary chain remains beside it:
 wu_2000_linear_independence_thesis.pdf (p. 82, Prop. III-1.1),

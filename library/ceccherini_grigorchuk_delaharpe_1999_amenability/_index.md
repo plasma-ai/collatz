@@ -118,7 +118,7 @@ the metric d_R. The remaining chapters were not read.
 
 The corpus cites the paper on one research page, as tier-0 literature
 context, and no claim consumes it.
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|L526's
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|L526's
 tight_groupoid_localization lead]] cites Theorems 7 and 25 as the
 amenability layer of its localization proposal: the Følner condition is
 equivalent to an invariant mean, and the Tarski alternative holds --

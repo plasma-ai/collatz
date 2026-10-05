@@ -40,13 +40,13 @@ regime where t is small compared to p, with applications to the simultaneous
 distribution of two high-degree monomials and to fixed points of the discrete
 logarithm. The nearest published machinery to the board's center gate -- lower
 bounds on small representatives of <2>-cosets -- feeding
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|L568's
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|L568's
 windowed-minimum-bound door, the single missing object of the reduction]],
-[[../math/research/g2_divergence/carry_four_gap_reduction_l566/doors/coset_coherence_inequality/_index|L566's
+[[../wiki/research/g2_divergence/carry_four_gap_reduction_l566/doors/coset_coherence_inequality/_index|L566's
 coset-coherence inequality, the DEEP branch's one residual]],
-[[../math/theory/g2_divergence/L567_deep_funnel_identification/_index|L567's funnel
+[[../wiki/theory/g2_divergence/L567_deep_funnel_identification/_index|L567's funnel
 identification, which makes those the same object]], and
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|the
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|the
 spine's coset-minimum gate, where one increment pays three programs]]. All
 prospective -- no statement is consumed, and the theorems
 here run mod p prime while the rung conductors are S-units |2^A - 3^K|, and the

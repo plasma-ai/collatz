@@ -1,7 +1,7 @@
 /-
 Collatz/Wall/L175_WindowedFormatInfeasibility/GammaFacts.lean -- the
 L160-side gamma/price facts consumed by claim L175 (claim card
-math/theory/wall/format/L160_windowed_format_recomputation): the W1
+wiki/theory/wall/format/L160_windowed_format_recomputation): the W1
 feasible-set upper bound, the conditional `gammaZ` lower bound (under
 the explicit `BddAbove` boundedness hypothesis -- discharged by claim
 L175, not here), the pin-to-pin price fact, the 0.1707/0.1708 upper-endpoint

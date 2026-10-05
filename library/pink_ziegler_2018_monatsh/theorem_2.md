@@ -74,13 +74,13 @@ and the journal version's numbering was not checked.
 
 At p = 2, f = 1, D = 1 the prefactor of (10) is 48/(log 2)⁴ = 207.9406…
 ≈ 207.94, the constant
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|the
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|the
 dlog_linear_forms_trichotomy route]] records as "48/(log 2)⁴ = 207.95"
 "at p = 2 on rationals" from "the agreeing transcriptions in Pink–Ziegler
 ... and the same thesis" (the route's H² is the B² of (10)–(11), and its
 207.95 rounds the constant up by about 0.01); the route calls the paper
 the "corroborating transcription" of the Bugeaud–Laurent leg that
-[[../math/theory/g1_tower/L591_linear_forms_import_row/_index|L591]] carries as
+[[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591]] carries as
 (C.1)–(C.3). L591's (C.1) is Bugeaud–Laurent's Theorem 3, with the least
 exponent g making both α_i principal units in place of p^f − 1, and L591
 notes that "Corollary 1 replaces g by p^f − 1"; this page is the

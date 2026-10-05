@@ -1,9 +1,9 @@
 /-
 Collatz/Wall/L175_WindowedFormatInfeasibility/Windows.lean -- the
 shared windowed level-3 format vocabulary consumed by claim L175
-(claim card math/theory/wall/format/L175_windowed_format_infeasibility) --
+(claim card wiki/theory/wall/format/L175_windowed_format_infeasibility) --
 the format of claim L160 (claim card
-math/theory/wall/format/L160_windowed_format_recomputation): the level-3
+wiki/theory/wall/format/L160_windowed_format_recomputation): the level-3
 tables derived from the shortcut-map preimage conditions, the
 windowed transfer operator and (T3R) feasibility, the cleared-integer
 certificate shapes and their cast bridges, the max-ratio ceiling

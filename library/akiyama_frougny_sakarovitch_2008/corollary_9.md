@@ -44,7 +44,7 @@ as "the set L_{p/q} of all p/q-expansions is not a regular language (not
 even a context-free one)".
 
 In the corpus,
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's
 afs_tape_dichotomy route]] lists "the language L_{3/2} is not
 context-free" among the three facts of its printed base and relies on it
 when it notes that its finite halving machine "does not recognize the

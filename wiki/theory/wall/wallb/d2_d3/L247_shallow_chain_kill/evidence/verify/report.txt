@@ -1,0 +1,359 @@
+# L247 whole-row verification report
+
+## Header block — vehicle and freeze
+
+- **Vehicle**: the independent verifier (a fresh-context verification
+  under `wiki/nodes/verify.md`, the review contract at that pin; its
+  surviving law is `docs/verification.md`), commissioned by the author
+  branch's
+  commissioning manager.
+- **Branch**: the author branch at freeze; **pinned commit**:
+  the one reviewed on 2026-07-27 (not in this repository's
+  history; the reviewed pages are preserved under
+  `../assets/frozen_subject/`).
+- **Frozen artifact read** (committed bytes via `git archive <pin>`, extracted
+  to the verifier's scratch, never a working tree) — the whole claim directory
+  `math/wall/wallb/d2_d3/L247_shallow_chain_kill/`:
+  `_index.md` (card + statement), `_proof.md`, `doors/_index.md`,
+  `doors/margin_events/_index.md`, `doors/finite_u_extension/_index.md`,
+  `evidence/_index.md`, `evidence/main.py`. No `assets/` exists; the
+  committed exhibits regenerate deterministically from `evidence/main.py`.
+- **Also read at the pin** (context for the dependency check; committed
+  bytes): `math/wall/wallb/d2_d3/L246_chain_ledger/_index.md` (statement +
+  standing record), `L246_chain_ledger/evidence/main.py` (the statement's
+  forward cross-validation exhibit lives there), leading lines of
+  `L246_chain_ledger/evidence/verify/*.py` docstrings,
+  `math/wall/wallb/d2_d3/L301_horizon_non_closure/_index.md` (statement +
+  standing record), and the pinned `tools` package (for leg A).
+- **Read live at verdict-filing time**: `wiki/lemmas.md` (the ledger rows
+  L247, L246, L301, L196, L200, L245), `wiki/nodes/verify.md` (the review
+  contract at that pin, whose surviving law is `docs/verification.md`; the
+  charter,
+  whole).
+- **Statement fidelity**: the card's `statement:` block at the pin is
+  byte-identical to the seed's copy (machine-compared, 55/55 lines).
+- **Harness**: the verifier's attack harness, adopted whole at
+  `evidence/verify/` in this claim directory;
+  `bash math/wall/wallb/d2_d3/L247_shallow_chain_kill/evidence/verify/run_all.sh`
+  runs every leg and exits 0 iff all pass. Exact-arithmetic discipline: Python
+  big integers and `fractions.Fraction` only on every verdict path; no float
+  anywhere; `k(x) = floor(log2 x)` computed as `bit_length() - 1`.
+
+## Verdict
+
+**refutation-failed** — scoped to the charge: the whole displayed
+shallow-chain kill and backward construction survived my strongest attacks
+(section d), every committed exhibit reproduces from committed bytes
+(leg A), and a structurally disjoint forward route reproduces the
+phenomenon beyond the committed envelope (leg B). This verdict word is the
+mathematics verdict the seed charges; it does NOT assert that the row's
+dependency check passes — see (e), which under the CURRENT ledger state
+fails outright and is filed in dual reading per the seed's instruction.
+The fenced theory gap F-a stands as fenced (a real, honestly recorded gap
+in the all-(n0, r) existence clause; not a refutation of the statement as
+displayed, which carries the fence in its text).
+
+## (a) The claim in my own words
+
+Work with the shortcut map T (odd x -> (3x+1)/2, even x -> x/2). Give each
+x >= n0 a "window" of length k(x) = bitlen(x) - 1 and let hop(x) be the
+window's endpoint T^{k(x)}(x). A horizon-MARF certificate is a potential
+R(x) = alpha*log2(x) + sum over the five forms u in {x, x+1, x-1, x+3,
+3x+1} of beta_u * nu2(u(x)) + gamma(x mod 2^m) together with delta > 0 and
+n0, such that every hop from every x >= n0 drops R by at least delta.
+
+The row kills the alpha = 0 subclass outright: if a chain of consecutive
+hops x_0 -> x_1 -> ... -> x_r stays >= n0 and BOTH endpoints are == 2 mod
+4, then (because x == 2 mod 4 pins the five 2-adic reads to exactly
+(1, 0, 0, 0, 0)) the per-hop drops telescope to a beta-free quantity:
+r*delta <= gamma(x_0) - gamma(x_r) <= osc(gamma). Since osc(gamma) is a
+finite constant of the candidate, any such chain longer than
+osc(gamma)/delta refutes the candidate. The row then claims such chains
+exist at every (n0, r) — produced by a backward construction (doubling
+steps and odd backsteps (2v-1)/3 with mod-9 steering, a stage bookkeeping
+invariant d that lands hops exactly, a deep/shallow dichotomy with a
+no-3-consecutive-deep lemma, 4^l head bumps, and a z-ladder) — with one
+honestly recorded theory gap (fence F-a: "margin events", where bumped
+paths' deep/shallow itineraries could diverge near a dichotomy boundary;
+never observed). Finally the row imports from other rows: alpha != 0 dies
+by L301's slope rows, and s1 at c = 1 is the only bar-passing schedule
+(L196, L200) — hence its headline: the s1 c = 1 class has no valid member.
+
+## (b) Audit checklist, item by item
+
+Canonical modes (each: verdict, and where I looked):
+
+1. **"almost all" quietly upgraded to "all"** — not found. The one "all"
+   that carries the kill (chains at every (n0, r)) is explicitly fenced in
+   the claim text (bracketed F-a reference) and on the card/proof/door
+   pages ("proved modulo margin events").
+2. **Induction presupposing termination** — none present; no orbit
+   termination is assumed anywhere (chains are finite constructed objects).
+3. **Probabilistic/averaging heuristics as proofs** — none on any
+   load-bearing path. The single heuristic sentence (z-ladder vs margin
+   events) is on the door page, labeled "heuristically", carrying no claim.
+4. **Circular use of a Collatz-equivalent** — none. I checked the
+   citation topology for circularity: L246's statement cites L301 + L247,
+   L301's part (iii) cites L247, L247 cites L301 + L246 — a mutual-import
+   circle ACROSS the cluster. But the fragments L247 actually consumes
+   (L301 parts (i)/(ii) slope rows; L246's shallow form) do not themselves
+   consume L247, so L247's own proof is not circular. The circle lives in
+   the neighbors' consequence clauses only.
+5. **Exceptional sets dropped from density arguments** — no density
+   arguments present.
+6. **2-adic conjugacy misuse** — none; everything is stated and computed
+   on positive integers exactly.
+7. **Finite verification cited as more than base-case coverage** — the
+   committed exhibits (r <= 16) are cited as exhibits; the general
+   existence claim rides the construction-modulo-F-a, not the finite list.
+   Correctly separated on the card ("every quantitative refutation with
+   r <= 16 is unconditional" vs the fenced general clause).
+8. **Relaxed/averaged system standing in for the orbit** — none.
+
+Named patterns:
+
+- **Model-class transport instead of entailment** — n/a in form; the
+  nearest analog (the F-d "new mechanism, not a re-arming" claim) was
+  checked for entailment: the chain ledger spends window COMPOSITION,
+  which the fixed-template LP never exposed; the mechanisms are genuinely
+  distinct. No transport error.
+- **Uniformity from finitely many instances** — the central hazard of
+  this row, and it is handled honestly: the all-(n0, r) clause is asserted
+  with its fence named in the claim text, and F-a states the exact
+  conditional ("l in {0, 1, 2} lands whenever the bumped paths share their
+  deep/shallow itinerary"). No hidden family-parameter constant found.
+  WEAKNESS (wording, not refutation): flat "Such chains exist at every
+  (n0, r)" with fence-by-reference is the statement's weakest phrasing;
+  the checklist's preferred budget form would state the margin-event
+  hypothesis inline. Recommendation only — the fence is carried.
+- **Consequence sentences as claim surfaces** — attacked separately:
+  (i) "The candidate is therefore refuted by ANY such chain with
+  r > osc(gamma)/delta" — correct, elementary consequence of the displayed
+  inequality. (ii) "THEREFORE ... s1 at c = 1 is DEAD" — valid modus
+  ponens GIVEN its premises, but its premises include the F-a-fenced
+  existence clause, L301 (refuted, tier 0), and L196/L200 (tier 0): the
+  sentence's warrant is exactly as conditional as (e) records. The card's
+  own Scope paragraph concedes this ("the headline's reach is conditional
+  on those two verdicts"). Filed to (e); no additional mathematical defect.
+- **Sequence quantifiers carry inventory bounds** — the (n0, r) chain
+  inventory is stated with its realizability hypothesis carried via the
+  named fence; same observation as the uniformity item.
+- **Reproducibility notes are claims** — rerun in full from committed
+  bytes (leg A): the L247 evidence exits 0 with start bitlens 85, 131,
+  199, 445, 1372, 6193, 28836; the r = 12/16 chain starts reproduce the
+  committed sha256 digests; the m = 4 response sum +9/2 datum prints; max
+  consecutive deep run = 2. FINDING (placement, minor): the statement's
+  "forward cross-validation from deterministic 2-mod-4 starts of
+  200/2001/20011 bits" exhibit is committed in the SIBLING row's evidence
+  (`L246_chain_ledger/evidence/main.py`, section E — rerun green by leg
+  A), not anywhere under L247's own directory; a reader of the L247
+  directory alone cannot rerun that sentence. Recommend the lane note the
+  cross-row exhibit placement.
+- **Verdict words spelled in full** — this report carries exactly one,
+  above.
+- **Certified-bracket functions fail loudly** — checked in the author's
+  evidence: `build_chain_ladder` raises on ladder exhaustion; `_steer`
+  asserts its <= 3 bound; the constructor asserts the stage invariant, the
+  drop set {-1, -2}, and the deep-run <= 2 live. No cap artifact is ever
+  returned as certified.
+- **A harness leg with no failing input is decoration** — two minor
+  instances in the author's evidence: the standalone check literally
+  asserting `27 < 32`, and the m-fixed `osc/r` strictly-decreasing check
+  (true for any positive constant over an increasing r list). Both are
+  decorative but each sits beside a substantive companion (the 1826-prefix
+  recursion sweep; the +9/2 datum), so nothing load-bearing rests on them.
+  My legs name their failing inputs in their docstrings.
+
+Also checked: "candidate" in the kill statement means delta-VALID triple
+(the setting sentence defines the certificate by the inequality, and the
+proof page says "delta-valid" explicitly) — read literally without that
+membership condition the displayed inequality would be false for, e.g.,
+osc = 0 and any delta > 0; wording observation only, no ambiguity once the
+setting sentence is read. The exhibits' map-convention sensitivity is
+recorded on the card (T, not charter C); all my legs use T as stated.
+
+## (c) Weakest steps, re-derived in my own words
+
+**c1. The telescoping cancellation (the kill's engine).** With alpha = 0,
+R(x) = sum_u beta_u nu2(u(x)) + gamma(x mod 2^m). For a delta-valid
+candidate and a hop chain x_0, ..., x_r with x_0..x_{r-1} >= n0 (the
+committed chains keep every element >= n0), summing the per-hop inequality
+gives R(x_r) - R(x_0) <= -r*delta. If x == 2 mod 4 then x = 2*odd (nu2 =
+1 exactly), x-1 == 1, x+1 == 3, x+3 == 1 mod 4 are odd, and 3x+1 == 3 mod
+4 is odd: reads are EXACTLY (1, 0, 0, 0, 0) — not merely bounded. Both
+ends equal reads make the beta terms cancel: R(x_0) - R(x_r) =
+gamma(x_0 mod 2^m) - gamma(x_r mod 2^m) <= osc(gamma). Hence r*delta <=
+osc(gamma). Sound; machine-tested hop-by-hop with random rational betas
+and random tables m in {0, 2, 4, 6} on nine forward-harvested chains
+(leg B, checks B1/B4/B5) — the sum is exactly the gamma difference and is
+beta-independent, every budget <= osc.
+
+**c2. The landing coverage (isolated misses + no-3-deep + X4 shifts).**
+Stage bookkeeping: d = bitlen(v) - steps - 1; doubling preserves d
+(bitlen and steps both +1); an odd backstep drops d by exactly 1 or 2
+(since u = (2v-1)/3 forces bitlen(u) in {b-1, b} for b >= 3); landing at
+d = 0 gives k(x) = steps, so the forward T-path of length steps retraces
+the backward path: hop(x) = head exactly. A deep step (drop 2) skips
+exactly one d-level. If the stage reaches d = 1 with a forced deep step it
+jams (skips 0). The 4^l bump shifts the start level by 2l with hop
+preserved; if the bumped walks read the SAME deep/shallow itinerary, three
+jams at l = 0, 1, 2 would put deep steps at three consecutive backstep
+positions of the l = 2 walk (positions where the walks sit at levels 1;
+3, 1; and 5, 3, 1 respectively) — three consecutive deep steps. The
+no-3-deep lemma forbids that, so some l in {0, 1, 2} lands. The lemma
+itself: deep at v means v <= 3*2^(b-2); for UNDOUBLED triples the exact
+recursion 9*u2 = 4v - 5 turns a third deep condition into v <= 27*2^(b-6)
++ 5/4, contradicting v >= 2^(b-1) = 32*2^(b-6) (b >= 6). The proof page
+honestly fences the interleaved-doubling case (O(2^-b) perturbation) into
+F-a. VERIFIER-DERIVED STRENGTHENING (tier-0, author me): writing mu(w) =
+w/2^(bitlen(w)-1) in [1, 2), deep(w) <=> mu(w) <= 3/2, and a backstep
+after a >= 0 doublings maps mu -> (4/3)mu - 4/(3*2^(a+b)); chaining two
+steps, a triple-deep forces mu(v) <= 27/32 + eps with eps < 5/32 for
+b >= 7, against mu(v) >= 1 — so the no-3-deep lemma holds WITH interleaved
+doublings for bitlen >= 7 (larger gaps only shrink eps, so small gaps are
+the adversarial direction), and leg C5's exhaustive search (all v < 2^17,
+all gap pairs <= 5) plus near-boundary probes at 61/200/1000 bits found
+zero triples. This shrinks F-a's effective content to the itinerary-
+divergence conditional only; the constructor's live assertion covers what
+the fence concedes.
+
+**c3. The alpha != 0 disposal (imported).** At c = 1 the two slope rows
+specialize to alpha(L3 - 1) <= 0 (JUMP_X1) and -alpha <= 0 (JUMP_X); with
+L3 > 1 both signs die and alpha = 0 is forced. The two-line closure is
+elementary and correct GIVEN the family responses — but the responses are
+L301's part-(i) closed forms, which live outside this row (tier 0; L301
+itself refuted as stated on dependency grounds, with parts (i)/(ii)
+recorded as having survived independent attack as fragments). This is the
+weakest step because its entire warrant is imported: see (e). NOT
+ATTEMPTED: an independent re-derivation of the L301 family-response
+closed forms (out of assignment scope; re-deriving a neighbor row is burn).
+
+## (d) The strongest attack attempted, and why it failed
+
+**Primary: hunt a triple-deep run with interleaved doublings in the
+margin territory.** This attacks the landing engine at its fenced joint —
+the no-3-deep lemma is proved on the page only for undoubled triples, and
+the whole l in {0, 1, 2} coverage (hence the all-(n0, r) existence
+clause, hence the kill's unbounded-r reach) leans on it. I searched
+exhaustively (every legal v < 2^17, every doubling-gap pair in [0, 5]^2 —
+small gaps being the adversarial direction, see c2) and randomly near the
+dichotomy boundary 3*2^(b-2) at 61/200/1000 bits (600 seeded probes x 16
+gap pairs), where margin events would live. ZERO triples exist in the
+searched space; 1826 undoubled deep-deep prefixes all satisfy the exact
+recursion 9*u2 = 4v - 5 and the 27-vs-32 closing bound (leg C5). It
+failed because the lemma is true with margin: the mantissa recursion
+mu -> (4/3)mu - O(2^-b) leaves 5/32 of slack against perturbations of at
+most 2^(-b+2) (my c2 derivation), so no counterexample exists at
+bitlen >= 7 and the finite remainder is exhausted empty.
+
+**Secondary: break the shallow form on chains the author never saw.**
+Nine chains harvested FORWARD (a route sharing no bug class with the
+backward constructor — different enumeration direction, different hop
+primitive with a hard divisibility check) from seeded 251/1201/6007-bit
+starts, including r = 21 — beyond the committed r <= 16 envelope — each
+tested hop-by-hop against six random rational beta vectors and random
+gamma tables for m in {0, 2, 4, 6}: any surviving beta term, any budget
+exceeding osc(gamma), or any read-vector failure at a 2-mod-4 end would
+have refuted the shallow form. All exact identities held (legs B1-B5);
+six (chain, gamma) pairs exhibited negative budgets — independent
+instances of the "+9/2-type" total kill (that gamma admits no delta at
+all).
+
+**Tertiary: attack the exhibits as reproducibility claims.** Full rerun
+from committed bytes with the PINNED `tools` package forced onto the path
+(leg A): every stated numeric reproduced, including both sha256 digests
+and the +9/2 datum. No mismatch to exploit.
+
+## (e) Dependency check — dual reading (cited rows in flight)
+
+Consumed premises the proof's validity rides on, with live-ledger state
+at verdict-filing time (my worktree's `wiki/lemmas.md`, frozen at the
+commissioning base = the pin):
+
+| Row | Cited for | Live status | Consumed or contextual? |
+| --- | --- | --- | --- |
+| L301 | alpha = 0 forcing (slope rows) | **refuted** (proof-standing), tier 0 | CONSUMED by the statement and the alpha != 0 disposal |
+| L246 | setting; the shallow form r*delta <= osc(gamma) | **refuted** (proof-standing), tier 0 | Setting: definitional (well-defined without L246's unproven parts — I re-derived and re-proved the shallow form in c1 from the displayed setting alone). The NAMED import "(the L246 shallow form)" is nevertheless a statement-text citation of a refuted row. |
+| L196 | c < 1 dies (Farkas closure) | proved, tier 0 | CONSUMED by the headline's "only bar-passing schedule" clause only (card Scope concedes conditionality) |
+| L200 | c > 1 vacuous | proved, tier 0 | Same as L196 |
+
+**Reading 1 — current ledger state**: (e) FAILS outright. Two
+statement-text citations point at rows currently refuted as stated
+(L301, L246), and the headline clause additionally rides two tier-0 rows
+(L196, L200). Under the grading instrument this assignment already applied to
+L246 and L301 (unproved load-bearing premises ground a proof-standing
+refutation of the frozen row, before the stale rule), the same outcome
+would follow for L247's frozen text — that classification belongs to the
+commissioning parent, not to this report's verdict word, per the seed's
+explicit scoping.
+
+**Reading 2 — pending state**: the refutations of L246 and L301 were
+proof-standing, and their own standing records name the exact fragments
+L247 consumes as having SURVIVED independent attack: L301's parts
+(i)/(ii) (family responses + slope forcing alpha = 0) and L246's
+telescope/beta-free shallow form. If the in-flight repair lands those
+fragments as re-minted rows at tier >= 1 (no repaired theorem may reuse
+the old ids), and L196/L200 reach tier >= 1, then every consumed premise
+stands and (e) PASSES; the mathematics this report verified is exactly
+the content that would then carry the row. The commissioning parent
+grades whichever reading holds at grade time.
+
+Note for the lane's repair work: L247's citation of "the L246 shallow
+form" is self-contained here in the sense that the shallow form is
+re-derivable from L247's own displayed setting (c1) — a repaired row
+could inline it and drop the L246 import entirely; the L301 import
+(alpha = 0) cannot be inlined the same way.
+
+## Not attempted (recorded honestly, never silently narrowed)
+
+- Independent re-derivation of L301's family-response closed forms (the
+  content behind the alpha = 0 forcing) — out of assignment; filed as the
+  import it is in (c3)/(e).
+- Independent confirmation that the committed exhibits fail under the
+  charter map C (the card records this from a prior pass; all my legs use
+  T as the statement fixes).
+- Any attempt to CLOSE fence F-a (prove margin events cannot block all
+  l in {0, 1, 2} on every z-ladder rung, or exhibit a blocking ladder) —
+  that is the door's open problem, not this verification's assignment; my c2
+  strengthening narrows it but does not close it.
+
+## Independence section
+
+- **Incoming-message check:** no incoming-message subscriptions were present at the first
+  check, nothing auto-wired, nothing consumed; re-checked empty at
+  verdict filing. No channel subscribed at any point before this verdict.
+- **Inbox arrivals**: no message was received over the verifier's whole
+  life through verdict filing; nothing was opened, replied to, or acted
+  on; no stop instruction arrived.
+- **Four isolation facts** (each read from command output at filing
+  time):
+  1. Worktree committed-clean of foreign edits, no merge commit:
+     `git status` shows only the verifier's own artifacts (plan, memory,
+     attacks, report, scratch); no `MERGE_HEAD`;
+     `git log --merges` from the author branch to HEAD prints nothing.
+  2. Merge-base unmoved: `git merge-base` of HEAD and the author branch =
+     the pin, identical to the first baseline.
+  3. Pin resolves: `git cat-file -e <pin>` exits 0 (checked at
+     every step).
+  4. Artifact from committed bytes: extracted with `git archive <pin>
+     math/wall/wallb/d2_d3/L247_shallow_chain_kill` into the verifier's
+     scratch (`tmp/artifact/`, and leg A re-extracts fresh on every run
+     into `tmp/leg_a_work/`); no working tree was read for the artifact.
+
+## Structural disjointness of the reproduction (named)
+
+Author's route: chains built BACKWARD by a staged doubling/odd-backstep
+constructor with mod-9 steering, X4 bumps and a z-ladder, hop computed by
+streaming k-fold T-iteration, kill datum evaluated at the telescoped
+endpoints of one fixed gamma table. My leg B: chains harvested FORWARD
+from hop orbits of deterministic seeded starts (the backward core never
+touched — a constructor-invariant bug cannot transfer); hop computed
+ONE-SHOT by the affine window identity 2^k hop(x) = 3^o x + C_w with the
+parity word read off shrinking truncated residues and a hard divisibility
+check (A x + B) % 2^k == 0 (an invariant the author's code never
+computes; the streaming fold runs only as a control); the cancellation
+tested hop-by-hop against random rational certificates including m = 6
+(outside the author's m set). Different enumeration direction, different
+generation method, different algorithmic primitive; agreement of the two
+routes on the exact identities is itself citable attack evidence per the
+charter.

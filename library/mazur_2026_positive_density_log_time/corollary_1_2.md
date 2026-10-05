@@ -40,7 +40,7 @@ depends. The public formal declaration is
 [[mazur_2026_positive_density_log_time/formalization|formalization record]].
 
 The native counterpart is `Collatz.L715.positive_density_ten48`, linked from
-[[../math/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]].
+[[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]].
 It is derived by clock monotonicity from the native sharp `523/50` bound and
 uses the identical fixed coefficient and cutoff; it is not a second source
 of density or a stronger theorem.

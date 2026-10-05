@@ -39,7 +39,10 @@ from types import SimpleNamespace
 from unittest.mock import patch
 
 
-GUIDANCE_TREES = ('wiki', 'campaign/guides')
+GUIDANCE_TREES = ('docs', 'campaign/guides')
+#: the project wiki's index and settings and the engine's settings file naming its folder,
+#: which the engine's init reads on the base and the fixture must therefore carry
+PROJECT_WIKI_FILES = ('docs/_index.md', 'docs/.wiki/settings.json', '.fractal/.settings.json')
 GUIDANCE_FILES = (
     'README.md', 'AGENTS.md', 'CLAUDE.md', 'campaign/README.md', 'campaign/AGENTS.md',
 )
@@ -177,6 +180,7 @@ def source_inventory(source):
         paths.update(p for p in (source / relative).rglob('*.md')
                      if not any(part.startswith('.') for part in p.relative_to(source).parts))
     paths.update(source / p for p in GUIDANCE_FILES)
+    paths.update(source / p for p in PROJECT_WIKI_FILES)
     for charter in (source / 'campaign/stations').glob('*/NODE.md'):
         paths.update(source / relative for relative in reading_paths(charter.read_text()))
     helper = source / 'campaign/scripts/validate_stations.py'

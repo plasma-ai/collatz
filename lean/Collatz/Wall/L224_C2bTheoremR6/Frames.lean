@@ -5,15 +5,15 @@ lattice), Lemma R (full-period upward transfer), and Theorem V in
 abstract form with the very-high bound `veryHigh_bound`.
 
 PROVENANCE + SCOPE (vocabulary landing, no claim surface). Kernel
-fragment of the card math/theory/wall/chains/L224_c2b_theorem_r6 (status:
+fragment of the card wiki/theory/wall/chains/L224_c2b_theorem_r6 (status:
 proved, tier 0). The card consumes the general-r frames of
-math/theory/wall/chains/L245_direction_b_closure_r5 (Lemma Q, Lemma R,
+wiki/theory/wall/chains/L245_direction_b_closure_r5 (Lemma Q, Lemma R,
 Theorem V, Theorem W) at r = 6; this module carries those frames'
 kernel forms, which are general-r and are the ONLY forms landed --
 the card's executed r = 6 objects live in the sibling leaves:
 
 * `rho_odd` -- Lemma O of
-  math/theory/wall/chains/L216_direction_b_confinement (rho is odd on every
+  wiki/theory/wall/chains/L216_direction_b_confinement (rho is odd on every
   positive-letter word; cross-card provenance disclosed), consumed by
   Lemma Q;
 * `wE_ge_of_letters` / `rho_le_bar_shift` -- Lemma U and the blocked

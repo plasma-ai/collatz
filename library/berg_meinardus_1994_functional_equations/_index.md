@@ -138,7 +138,7 @@ toward the conjecture.
 **Consumers.** The corpus takes attribution and reformulations from the paper
 and no load-bearing step. Each difference below is a fact about two records,
 and every consumer is left as written.
-[[../math/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172's
+[[../wiki/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172's
 Corollary C3]] calls h_{k,n}(w) = Σ_m T_k^m(n) w^m, for the shortened maps T_k
 with k = ±1, the Berg–Meinardus forward-orbit generating function, and the
 attribution ledger on its proof page credits the paper with the series (13),
@@ -154,7 +154,7 @@ for every seed, so the print asserts convergence for |w| < 2/3 and nothing
 further in the divergent case, which is what Bell–Lagarias's "only assert"
 says.
 
-The [[../math/theory/g2_divergence/_index|g2_divergence chapter]]'s attribution ledger
+The [[../wiki/theory/g2_divergence/_index|g2_divergence chapter]]'s attribution ledger
 says that its F_n is exactly the Berg–Meinardus series h_n, that their
 functional equation is the z-transform of the shift recursion, and that the
 Theorem-4 packaging holds for the shortened map only, its charter-norm version
@@ -177,7 +177,7 @@ preprint [10]; "shortened only" therefore matches the print's hypotheses,
 while the falsity claim and the witness n = 3 are the chapter's statements, at
 its own standing, about an equation the print does not write.
 
-[[../math/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]] names the
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]] names the
 paper as the nearest published art applying Mahler operators to Collatz, with
 a generating function as unknown and no p-adic value statement. The print
 never writes "Mahler": its equations (24), (27) and (29) relate a function's
@@ -186,7 +186,7 @@ genre, and the print's own name for its operator is the Hecke operator of page
 6. The unknowns are the generating functions f_m, g_n, F and the power series
 h of (32), as L699 says, and no p-adic statement appears on the twelve pages.
 
-[[../math/research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/neklyudov_index_twin_audit/_index|L269's
+[[../wiki/research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/neklyudov_index_twin_audit/_index|L269's
 Neklyudov index-twin audit lead]], its desc mirrored on the L269 research
 collection and its leads shelf and in the research leads register, and relayed
 by the L66 atom_count_reference lead, names Berg–Meinardus (1994/95) beside
@@ -198,15 +198,15 @@ of cycles; its only operator is the cube-root mean H_3, and its only
 statements about cycles are the fixed points, the three cycles and the
 generalized conjecture of page 2 and Lemma 3. The 1995 Rostock paper is not
 held, so the second half of "1994/95" is unchecked here. The
-[[../math/research/g2_divergence/zeta/realized_zeta_atomicity_l269/doors/operator_fredholm_promotion/_index|operator_fredholm_promotion
+[[../wiki/research/g2_divergence/zeta/realized_zeta_atomicity_l269/doors/operator_fredholm_promotion/_index|operator_fredholm_promotion
 door]], and
-[[../math/theory/g2_divergence/zeta/L269_realized_zeta_atomicity/_index|L269]]'s card
+[[../wiki/theory/g2_divergence/zeta/L269_realized_zeta_atomicity/_index|L269]]'s card
 pointing to it, close the Berg–Meinardus functional-equation route as a
 re-encoding of the same quantity; that is the door's judgement, and it agrees
 with the print's own framing, which offers Theorems 3 and 5 as equivalent
 versions of the conjecture and nothing toward a proof.
 
-[[../math/research/spine_potential/reaching_one_iff_kills_l315/leads/integrality_floor_sufficiency/_index|integrality_floor_sufficiency]]
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/integrality_floor_sufficiency/_index|integrality_floor_sufficiency]]
 (its item 5) credits the paper with two exact analytic equivalents, one
 through forward generating functions and one through a linear functional
 equation, says the follow-up develops the same frame, and adds that
@@ -217,7 +217,7 @@ preprint [10], also not held: the 1994 print has no Dirichlet series and no
 zeta function, and its own conjectured solution set (39) of (29) is spanned by
 two constants, h_0 and h_1, so the clause cannot be read off this print. Its
 DOI link matches this card.
-[[../math/research/spine_potential/reaching_one_iff_kills_l315/leads/anchor_coordinate_sufficiency/_index|anchor_coordinate_sufficiency]]
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/anchor_coordinate_sufficiency/_index|anchor_coordinate_sufficiency]]
 calls the paper's results functional-equation equivalents and global analytic
 reformulations, which Theorems 3 and 5 are. The research frontiers map and the
 two shelf guides that list the card cite it bibliographically and transcribe

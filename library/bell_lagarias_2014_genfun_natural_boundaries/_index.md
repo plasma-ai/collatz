@@ -59,12 +59,12 @@ series; the forward-indicator comparison below supplies no application
 of these conclusions to a forward orbit.
 
 Consumed directly in the separate Section 7 account:
-[[../math/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172 resolves this
+[[../wiki/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172 resolves this
 paper's section-7 open problem (Corollary C3) and links this PDF as its primary
 source]], with the novelty scan recorded on
-[[../math/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|its
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|its
 prior_art_positioning door]]. Comparison:
-[[../math/research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/_index|L180's
+[[../wiki/research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/_index|L180's
 ap_dichotomy_indicator door]] states a Pólya–Carlson dichotomy at radius exactly
 1 for a forward value-set indicator in its lines 24–28. The
 [inverse-orbit interface](inverse_orbit_natural_boundary_interface.md)

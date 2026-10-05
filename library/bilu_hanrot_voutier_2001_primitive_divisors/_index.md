@@ -104,7 +104,7 @@ equations of very high degree for the remaining n (page 7). None of it is
 reproduced here.
 
 The corpus consumes the paper as the citation backbone of the classical
-external input [Z] of [[../math/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]],
+external input [Z] of [[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]],
 which lists three citable carriers, in this order and pairing: the range
 form n > 6 with its sharpness example 2^6 − 1 = 63 = 7 · 9, which the
 paper prints as Zsigmondy's and Birkhoff–Vandiver's theorem rather than
@@ -115,7 +115,7 @@ quoted Theorem C with Tables 3–4 of Theorem 1.3 and the corrections not
 inspected by this card; and Stewart's P-form P(a^m − b^m) ≥ m + 1 for
 m > 2 (Stewart 2013, display (2)), which absorbs the (2, 1, 6) exception
 exactly.
-[[../math/theory/g0_cycles/L75_ray_zsygmondy/_proof|L75's proof]] uses
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_proof|L75's proof]] uses
 these only in its closing remark: (α, β) = (3, 2) is a Lucas pair with
 u_m = 3^m − 2^m and (α − β)² = 1, so for m ≥ 2 a primitive divisor in the
 paper's sense is a prime of 3^m − 2^m dividing no 3^j − 2^j with j < m.
@@ -131,14 +131,14 @@ or 4^{k+1} = 28, and the remaining entries need m even or divisible by
 for every m ≥ 2, as L75's remark states. The ray argument of L75(i)–(ii)
 consumes the a^m − b^m form directly and never the Lucas-pair machinery.
 The
-[[../math/research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder/_index|bhv_primitive_ladder
+[[../wiki/research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder/_index|bhv_primitive_ladder
 door]] restates the Lucas-pair definition and the n > 30 theorem
 faithfully and walls the transport to the coprime directions, where no
 pair realizes 2^n − 3^k; the
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|korobov_repetend_reformulation
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|korobov_repetend_reformulation
 route]] names the paper only as the genre's sharpest effective member,
 binary recurrences only, in its prime-support-vacuum note; and the
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/valuation_axis_ceiling/_index|valuation_axis_ceiling
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/valuation_axis_ceiling/_index|valuation_axis_ceiling
 lead]] records a Zsigmondy/BHV import in its sweep of kills, rejected
 for the g1 horn because the primes go into the carries, not the banks.
 Neither consumes a statement. The

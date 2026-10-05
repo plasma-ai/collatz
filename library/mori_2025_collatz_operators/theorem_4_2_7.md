@@ -48,13 +48,13 @@ T_2^2 T_1 e_1 = e_1) and that, under the conjecture, every e_n is
 of this is verified here.
 
 In the corpus,
-[[../math/research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|L66's
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|L66's
 mori_reducing_subspaces lead]] records the theorem as the two-operator
 equivalence ("Thm 4.2.7"), which matches the print;
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|tight_groupoid_localization]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|tight_groupoid_localization]]
 reads T_1 and T_2 as the l^2 representation of the odd germ n → 3n + 1
 and the even germ n → n/2 and leaves the equivalence at the lead's grade;
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction/_index|one_object_reduction]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction/_index|one_object_reduction]]
 asks its demand D1 to imply "Mori irreducibility", condition (i) here.
 The condition is on the C*-algebra, that is, on subspaces reducing for
 both T_1 and T_2 at once.

@@ -103,7 +103,7 @@ erratum or source-proof verification is supplied.
 ## Corpus use and limitations
 
 The
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/_index|RJ affine-rigidity program]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/_index|RJ affine-rigidity program]]
 actually cites this rigidity theorem when explaining why its affine-balance law
 does not meet joint multiplier invariance. The primary source's consumed case
 is p=2, q=3 on the circle. Its conclusion does not establish the proposed
@@ -112,9 +112,9 @@ avoidance condition. Both obligations remain open on the consumer page; its
 affine-balance countermodel is not a theorem extracted from Rudolph.
 
 The source card also records prospective analogies with
-[[../math/theory/g1_tower/L428_shared_break_ledger/_index|L428's shared break ledger]]
+[[../wiki/theory/g1_tower/L428_shared_break_ledger/_index|L428's shared break ledger]]
 and
-[[../math/theory/wall/foundations/L66_no_affine_linearization/_index|L66's no-affine-linearization discussion]].
+[[../wiki/theory/wall/foundations/L66_no_affine_linearization/_index|L66's no-affine-linearization discussion]].
 These are prospective context, not applications established by this source
 account. No conclusion about Collatz, affine rigidity, or a corpus claim's
 verification standing follows from this holding or reading record.

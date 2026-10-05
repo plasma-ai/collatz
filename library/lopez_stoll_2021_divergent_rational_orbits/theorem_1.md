@@ -64,7 +64,7 @@ branch.
 
 In the corpus the theorem is carried at manuscript standing and never
 imported.
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|L528's lopez_stoll_criticality_import route]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|L528's lopez_stoll_criticality_import route]]
 (dead) audited the proof and records a break at the bridge from
 Φ_R(v) ∉ Q_odd to the aperiodicity of Φ(v) through displays (15)–(16),
 whose page-7 justification reads "If Φ_R(v) is an irrational number,
@@ -72,11 +72,11 @@ then the inverse limit lim← Φ_R(v) is a 2-adic integer which is
 aperiodic, because the irrational Φ_R(v) does not admit an eventually
 periodic 2-adic expansion"; the route states that the theorem itself is
 not disproved.
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/_index|L528's gap_b_parity_bit_event route]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/_index|L528's gap_b_parity_bit_event route]]
 (section T15) reaches the same verdict through the auxiliary Result 4
 and keeps the strictly-supercritical branch live, with Monks–Yazinski's
 ≥ as the published frontier;
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|the published_frontier_baseline lead]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|the published_frontier_baseline lead]]
 lists the statement as the unpublished row of its ones-ratio inventory.
 Cautions: the print asserts a lower limit, not a limit; the hypothesis
 is a divergent trajectory of a rational 2-adic integer, so nothing is

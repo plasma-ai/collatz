@@ -103,7 +103,7 @@ with Corollary 3; none was read.
 
 The corpus consumes Theorem 1, in the abstract's form, on research pages
 only.
-[[../math/research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/_index|L419's
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/_index|L419's
 dlog_avoidance_count lead]] transcribes it ("displayed statement
 transcribed from the publisher source; exponents no longer provisional")
 as the "directly consumable count", names the inputs from Cilleruelo and
@@ -113,15 +113,15 @@ threshold are not explicit so that no evaluation of the display is a
 certified numerical bound, notes that multiplying a coset g G by g^{-1}
 turns an interval into an arithmetic progression, and fences the display
 against composite moduli; its
-[[../math/research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/evidence/_index|evidence]]
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/evidence/_index|evidence]]
 script evaluates "the displayed core of Garaev's prime-field bound" at
 prime conductors and labels the numeric column the displayed shape,
 never a certified bound. The
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|L568
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|L568
 copy of the lead]] still lists "Garaev and Cilleruelo-Garaev
 subgroup-interval estimates" with "exponents to be recomputed before
 leaning", and
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/leads/effective_density_calibration/_index|effective_density_calibration]]
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/effective_density_calibration/_index|effective_density_calibration]]
 names the lead's counts as mod-p and residue-ring native, not
 prime-power x2,x3 results. No claim consumes the paper. Against the
 print: the lead's display is the abstract's form; the theorem itself is

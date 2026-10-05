@@ -61,16 +61,16 @@ publisher preview (paperback edition, digital printing 2001). Theorem
 not read; nothing is verified here.
 
 Use.
-[[../math/theory/g2_divergence/L585_regular_variation_capacity_package/_index|L585]]
+[[../wiki/theory/g2_divergence/L585_regular_variation_capacity_package/_index|L585]]
 (clause 2a) and
-[[../math/theory/g2_divergence/L585_regular_variation_capacity_package/_proof|its proof]]
+[[../wiki/theory/g2_divergence/L585_regular_variation_capacity_package/_proof|its proof]]
 cite "Potter's lower bound (BGT Theorem 1.5.6(i))" for
 L(x) ≥ Cx^{−η} eventually, with C > 0, when L is positive and slowly
 varying, hence w(x) = x^{−ρ}L(x) ≥ Cx^{−(ρ+η)} and nonsummability for
 ρ + η < 1; the same step stands on
-[[../math/research/g2_divergence/ks_mass_closing_composite_l416/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail]]
+[[../wiki/research/g2_divergence/ks_mass_closing_composite_l416/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail]]
 at tier 0, and the verification reports of L585 and
-[[../math/theory/wall/foundations/L586_recorded_transport_pair_form/_index|L586]]
+[[../wiki/theory/wall/foundations/L586_recorded_transport_pair_form/_index|L586]]
 name the theorem as one of the two imported results. The print states
 (i) as a two-sided bound on ratios; the consumer's "lower direction" is
 its instance y = X: for x ≥ X, ℓ(X)/ℓ(x) ≤ A(x/X)^δ, that is

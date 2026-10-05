@@ -78,20 +78,20 @@ and a footnote recalling Borel's earlier result on integer-coefficient
 series.
 
 The corpus consumes the normalization of page 370:
-[[../math/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof|Step 1
+[[../wiki/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof|Step 1
 of L172's proof of Lemma A]] cites "Fatou 1906" for the statement that a
 power series with integer coefficients that is a rational function equals
 P(z)/Q(z) with P, Q ∈ Z[z] coprime and Q(0) = 1, cited and not
 re-derived, with Everest–van der Poorten–Shparlinski–Ward and van der
 Poorten 1989 as modern references, and applies it to orbit generating
 functions of positive radius of convergence;
-[[../math/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172's
+[[../wiki/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172's
 claim page]] lists the citation as one of the two published inputs of
 its otherwise self-contained proof and records that its Lean kernel route
 does not consume it. The
-[[../math/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior_art_positioning
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior_art_positioning
 door]] and the
-[[../math/research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b/_index|lagarias_1990_cor21b
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b/_index|lagarias_1990_cor21b
 lead]] name the step as the front half of the argument whose novelty the
 door fences.
 

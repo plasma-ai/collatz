@@ -70,24 +70,24 @@ two-base digit-rigidity theorem, effective but doubly logarithmic in the
 value scale.
 
 The corpus holds a transcription and its comparison on
-[[../math/research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|L419's
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|L419's
 stewart_two_base_engine lead]], which states Theorem 1 with its digit
 counts L_{alpha,a,beta,b}(n), records the alignment, localization and
 scale obligations that block a direct import, and runs a finite-scale
 crossover; the
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine/_index|L568
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine/_index|L568
 copy]] refers to it.
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/valuation_axis_ceiling/_index|valuation_axis_ceiling]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/valuation_axis_ceiling/_index|valuation_axis_ceiling]]
 lists the theorem as two-base digit rigidity that does not fire on its
 two-integer shape, and
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]
 states explicitly that it is not consumed there.
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/sparse_bank_stratification/_index|sparse_bank_stratification]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/sparse_bank_stratification/_index|sparse_bank_stratification]]
 restates the theorem in its digit-sum form and prices its doubly
 logarithmic rate as calibration, not a kill;
-[[../math/research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/_index|carry_flatness_instrument]]
+[[../wiki/research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/_index|carry_flatness_instrument]]
 names it as a doubly logarithmic tool against a linear 2-adic demand; and
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality/_index|coset_minimum_duality]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality/_index|coset_minimum_duality]]
 lists it in its literature sweep as one of two published coset-minimum
 floors. The frontier map's conductor-anchored paragraph records the doubly
 logarithmic strength as below the polylogarithmic target. No claim

@@ -64,14 +64,14 @@ construction.
 The corpus does not apply the theorem to any Collatz value: its
 Archimedean hypothesis fails at the ramp lead's q = (3/2)^{2a}, where
 γ = log 2/log 3 > γ_0
-([[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/literature|the
+([[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/literature|the
 ramp lead's literature audit]]), and the corpus pages that consume the
 note transpose its algebra to the 2-adic place with their own size
 estimates. The window γ < γ_0, read as the bound
 log|q_1|/log|q| < (1 + √5)/2, is what
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|qdifference_window_correction]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|qdifference_window_correction]]
 and
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/cut_criterion_wall/_index|cut_criterion_wall]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/cut_criterion_wall/_index|cut_criterion_wall]]
 call the golden window, with Szász's γ < 1/3 as the β = 0 slice.
 Cautions: the theorem is stated at the Archimedean place for rational
 q and z only; the measure is ineffective in b_0(ε); and the exponent

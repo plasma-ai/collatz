@@ -39,13 +39,13 @@ Bugeaud's Strasbourg page, converted from his posted PostScript; 4 pp.). Proves
 gcd(a^n - 1, b^n - 1) < exp(epsilon n) for multiplicatively independent a, b and
 all large n, by the Schmidt subspace theorem — ineffective but of exactly the
 shape the corpus keeps meeting. Feeds
-[[../math/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|g0's two-defect
+[[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|g0's two-defect
 frontier reading of gcd(rho, 2^A - 3^K) as a moving-target gcd bound, on L372's
 bcz_gcd_upper_bound door]],
-[[../math/research/g1_tower/break_rewrite_dissolved_l379/doors/break_ledger/_index|g1's
+[[../wiki/research/g1_tower/break_rewrite_dissolved_l379/doors/break_ledger/_index|g1's
 break-ledger door, where deficit funding is the 2-part of 3-power expressions]],
 and
-[[../math/research/wall/adelic/deep_agreement_rigidity_l221/doors/wild_places_obstruction/_index|the
+[[../wiki/research/wall/adelic/deep_agreement_rigidity_l221/doors/wild_places_obstruction/_index|the
 wall's wild-places obstruction, whose per-word route is a factorization black
 box at corner scale -- nothing computes v_p(Delta) for Delta = 2^p' - 3^q']].
 All three prospective: only L372's door names this machinery.

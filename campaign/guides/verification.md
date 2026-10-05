@@ -18,7 +18,7 @@ prevent substantial wasted work on a credible mathematical route. The
 commissioner makes that research decision under [[research]]; sharing a
 provisional premise, closing a candidate gap, or finishing a run does not
 automatically commission a review. The full
-[neutral verification standard](../../wiki/verification.md) owns reviewer
+[neutral verification standard](../../docs/verification.md) owns reviewer
 eligibility, report requirements, attacks, dependency standing, grading, and
 tiers. This page supplies the Fractal isolation and handoff procedure.
 
@@ -94,7 +94,7 @@ model is not itself independence: isolation and the frozen subject are.
 
 The reviewer reads the frozen extraction the commission supplies, built by the
 commissioner or by a preparer distinct from the reviewer to the cut in the
-[neutral standard](../../wiki/verification.md) (assignment item 3), rather than
+[neutral standard](../../docs/verification.md) (assignment item 3), rather than
 the author's changing working tree; confirm its stated revision against the
 charter's pin line and its paths against the commission. A selected-path
 `git archive` of a card path is not that extraction, since a card file carries
@@ -165,7 +165,7 @@ The neutral report contract requires the actual dependency standing when a
 verdict is accepted. Explicitly allow that narrow read in the commission:
 identify the commissioning branch, resolve its current revision, and read the
 relevant claim metadata, statements, proof interfaces, and generated ledger at
-that revision, for example `git show LEDGER_REV:math/lemmas.md`. Record the date
+that revision, for example `git show LEDGER_REV:wiki/lemmas.md`. Record the date
 of that reading and the dependency finding in the mathematical report; the
 revision read stays in the private continuation. The ledger is a view, not the
 complete premise interface; name the exact supporting paths in the commission.
@@ -188,7 +188,7 @@ exact inputs and rerun instructions for computational checks; a purely
 mathematical examination retains its derivation and attacks. The default is a
 private handoff that the parent files in the claim's durable verification home,
 normally `evidence/verify/`; once filed, the record is maintained under
-[verification](../../wiki/verification.md) (assessment kept, names removed). The
+[verification](../../docs/verification.md) (assessment kept, names removed). The
 reviewer need not expand its read set to run repository-wide gates or perform
 public filing. The report records the subject, independent reasoning, actual
 exposure and isolation facts, attacks, dependencies, and verdict. Raw inbox
@@ -221,24 +221,24 @@ complete an unfinished audit or convert provisional work into a tier.
 ### Preserve the native warrant
 
 Use the whole-claim report and grading contract in
-[verification](../../wiki/verification.md) without shortening it to a station
+[verification](../../docs/verification.md) without shortening it to a station
 checklist. Claim IDs and source theorem labels remain distinct. A focused
 source-fidelity pass records statement coverage and never discharges the
 separate independent review obligation for a completed full source-proof
 reconstruction.
 
 Native Lean claims use the declarations and manifest in
-[Lean authoring](../../wiki/lean_authoring.md). At tier-2 promotion, the tier
-law in [anatomy](../../wiki/anatomy.md#tiers) requires the non-author
+[Lean authoring](../../docs/lean_authoring.md). At tier-2 promotion, the tier
+law in [anatomy](../../docs/anatomy.md#tiers) requires the non-author
 clean-checkout gate, whose command [the Lean README](../../lean/README.md)
 gives, over the adopted committed tree. It complements the independently graded
 whole-statement fidelity report; a successful build supplies neither that report
 nor whole-statement coverage. Retain exact subjects, independent reports,
 inputs, and keeper code under the corpus
-[evidence contract](../../wiki/anatomy.md#evidence). A compiler-assumed proof
+[evidence contract](../../docs/anatomy.md#evidence). A compiler-assumed proof
 passes the same gate: the audit re-evaluates its compiler axioms on every run,
 the card carries `assumes: compiler` under
-[compiler trust](../../wiki/compiler_trust.md), and the acceptance cites the
+[compiler trust](../../docs/compiler_trust.md), and the acceptance cites the
 gate's compiler-axiom report.
 
 ### File a warranted fidelity audit

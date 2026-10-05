@@ -147,7 +147,7 @@ are the print's and are not in the tract. The tract's remark that Yu
 work this print does not contain and is not checked by it.
 
 The corpus consumes Theorem 1 through the tract, at tier 0, on one
-theory page: [[../math/theory/g1_tower/L591_linear_forms_import_row/_index|L591]]
+theory page: [[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591]]
 transcribes the tract's Lemma 2.6 as its section B, displays (B.1)–(B.2)
 with the table, specializes it to p = 2, L = Q as the cap (B.3), makes
 (B.3), with n = 2 or 3, supply the first-power coefficient bound (I.4) of
@@ -158,20 +158,20 @@ bridge in its degenerate-case ledger, and records the tract as "the
 Yu-lineage primary carrier"; it cites no print of Yu, and the print check
 made here adds that the carrier's statement agrees with Theorem 1 as
 printed.
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row/_index|The
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row/_index|The
 linear_forms_import_row route]] carries the same section B;
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy]]
 names "Yu's p-adic linear forms" among its unconditional caps, calls
 "Yu's n-log form (L591 (B.2)–(B.3))" four orders worse than the two-log
 cap at two logarithms, and lists "Yu/de Weger CWI-65 (B.2)–(B.3)" as a
 landed leg, all through L591;
-[[../math/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|pillai_source_pass]]
+[[../wiki/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|pillai_source_pass]]
 records "Yu 1987 (Lemma 2.6 with C_1(2,2) = 768523; Yu 1989 removes the
 independence condition ...)" from the tract's bibliography; and
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/four_currency_exhaustion/_index|four_currency_exhaustion]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/four_currency_exhaustion/_index|four_currency_exhaustion]]
 names "Yu's p-adic logarithms" as a named-place currency without a
 statement.
-[[../math/theory/g2_divergence/cyc/L239_corner_reduction_theorem/_proof|L239's
+[[../wiki/theory/g2_divergence/cyc/L239_corner_reduction_theorem/_proof|L239's
 proof]] records that it uses "no Yu p-adic bounds". On the linear-forms
 shelf,
 [[bugeaud_laurent_1996_padic_distance_powers/_index|Bugeaud–Laurent

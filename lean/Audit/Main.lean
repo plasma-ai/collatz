@@ -13,7 +13,7 @@ silence), imports them into a fresh environment, and checks:
    corpus module, its type is `@Eq Bool e Bool.true` for a `Bool`
    term `e`, and the audit's own compiled evaluation of `e` returns
    `true` -- the shape `native_decide` mints (see
-   `wiki/compiler_trust.md`), re-evaluated on every run and reported
+   `docs/compiler_trust.md`), re-evaluated on every run and reported
    as one NOTE line per declaration whose proof term uses one. Every
    other axiom fails anywhere: `sorryAx`, an axiom of any other
    type, an axiom of this shape whose `e` fails to compile or

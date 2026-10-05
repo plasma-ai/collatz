@@ -339,7 +339,7 @@ that each distance tends to zero, that \(z\in Z_{\mathcal A}\), or that
 ## Source-use and consumer hypothesis ledger
 
 The
-[[../math/research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|L47 exact-rate door's periodic-versus-aperiodic comparison]]
+[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|L47 exact-rate door's periodic-versus-aperiodic comparison]]
 is a prospective use of this structural interface. Its inspected excerpt,
 under “Periodic-vs-aperiodic comparison,” describes rational-slope periodic
 approximants and convergence of Perron data, then says that a comparison

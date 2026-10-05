@@ -100,7 +100,7 @@ omits "unbounded", which v2 adds and its Lemma 5.1 uses as
 lim f(n) = ∞. The acknowledgment (v2 page 3) thanks the referee.
 
 **Hooks.** One research page consumes the proposition.
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/strip_zero_entropy_closure/_index|strip_zero_entropy_closure]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/strip_zero_entropy_closure/_index|strip_zero_entropy_closure]]
 discharges the existence of a uniformly recurrent binary word of factor
 complexity 2^{Θ(√m)} by citation to Cassaigne's Theorem 3 (DLT 2002),
 "seconded (independent method, minimal-subshift form) by

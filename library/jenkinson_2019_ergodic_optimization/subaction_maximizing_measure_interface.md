@@ -18,7 +18,7 @@ Jenkinson's survey supplies a precise interface between invariant-measure
 maximization and a potential corrected by an additive coboundary. Its support
 conclusions concern maximizing invariant probability measures. They do not
 provide the component calculus or sign-annihilation argument requested by
-[[../math/research/spine_potential/negation_mirror_transfer_l143/doors/component_level_blindness/_index|L143's component-level-blindness door]].
+[[../wiki/research/spine_potential/negation_mirror_transfer_l143/doors/component_level_blindness/_index|L143's component-level-blindness door]].
 The comparison below concerns only that door's paragraph beginning “What opening
 it would take,” through the words “and should expect” (lines 41–47); the
 continuation and the rest of the door are not assessed.

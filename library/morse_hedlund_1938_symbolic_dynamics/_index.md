@@ -132,16 +132,16 @@ the sequel's page 2 says it solves) and the bibliography (pages
 
 **Hooks.** All consumers are research pages, and all consume Theorem 7.4
 at μ = 2, p(n) ≥ n + 1 for an aperiodic binary word.
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/mechanism_reach_ceiling/_index|mechanism_reach_ceiling]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/mechanism_reach_ceiling/_index|mechanism_reach_ceiling]]
 uses "Morse-Hedlund gives p_w(K) ≥ K + 1 ≥ 2 for an aperiodic word" as
 the lower edge of its firing window, and its evidence scripts
 `main.py` and `firing_window.py` check the inequality on a Sturmian
 word and its failure on a periodic control;
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/complexity_amplification_floor/_index|complexity_amplification_floor]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/complexity_amplification_floor/_index|complexity_amplification_floor]]
 states the bridge "by Morse–Hedlund, complexity < n+1 at any n forces
 the stream eventually periodic", the contrapositive of Theorem 7.4 in
 its one-sided, eventually-periodic form;
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/collision_firing_boundary/_index|collision_firing_boundary]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/collision_firing_boundary/_index|collision_firing_boundary]]
 names "Morse–Hedlund/rotation-word complexity" as classical contact.
 The sequel's Theorems 3.5–3.7 invoke this theorem for cell-chains
 ([[morse_hedlund_1940_sturmian_trajectories/theorem_3_7|Theorem 3.7 there]]),

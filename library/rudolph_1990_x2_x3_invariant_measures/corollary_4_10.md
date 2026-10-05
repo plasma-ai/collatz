@@ -90,7 +90,7 @@ comparison does not validate a repaired statement, the measurable-inverse
 interpretation or the point-mass argument.
 
 For readers of the
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/_index|RJ consumer]],
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/_index|RJ consumer]],
 this corollary is companion reading about the circle theorem's zero-entropy
 side; no separate consumption of its invertibility conclusion was identified
 on that page. It supplies no affine-balance classification, proof of AIR+,

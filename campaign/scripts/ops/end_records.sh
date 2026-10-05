@@ -8,7 +8,7 @@
 # not zero" cell, and the node's private products. Writes into the receipt
 # folder; hand-captured logs are filtered.
 #
-# The campaign folder for the log filter is RUN_CAMPAIGN from the environment
+# The captain's folder for the log filter is RUN_CAPTAIN from the environment
 # or, when the receipt dir sits under a `receipts/` folder, the folder above it.
 #
 # Usage: end_records.sh <node name> <clone path> <receipt dir> <tree-wide run id>
@@ -17,8 +17,8 @@ CLONE=${2:?clone path}
 OUT=${3:?receipt dir}
 RUN=${4:?tree-wide run id}
 OPS=$(cd "$(dirname "$0")" && pwd)
-CAMPAIGN=${RUN_CAMPAIGN:-}
-case "$OUT" in */receipts/*) CAMPAIGN=${CAMPAIGN:-${OUT%%/receipts/*}} ;; esac
+CAPTAIN=${RUN_CAPTAIN:-}
+case "$OUT" in */receipts/*) CAPTAIN=${CAPTAIN:-${OUT%%/receipts/*}} ;; esac
 WT=$CLONE/.worktrees/$NODE
 ND=$WT/.fractal/$NODE
 mkdir -p "$OUT/products"
@@ -110,5 +110,5 @@ PY
     bash "$OPS/memory_reading.sh"
     echo "== end $(date -u)"
 } >"$OUT/end_records.log" 2>&1
-python3 "$OPS/filter_log.py" --clone "$CLONE" --campaign "$CAMPAIGN" "$OUT/end_records.log" "$OUT/headless.log" "$OUT/codex_config_after.toml" "$OUT/products/frontier.md" "$OUT"/products/tmp/*
+python3 "$OPS/filter_log.py" --clone "$CLONE" --captain "$CAPTAIN" "$OUT/end_records.log" "$OUT/headless.log" "$OUT/codex_config_after.toml" "$OUT/products/frontier.md" "$OUT"/products/tmp/*
 cat "$OUT/end_records.log"

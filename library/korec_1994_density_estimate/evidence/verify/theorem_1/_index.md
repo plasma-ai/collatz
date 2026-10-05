@@ -43,7 +43,7 @@ The snapshots are kept with `.txt` appended to each filename; they are the
 reviewed text apart from the held PDF's digest, dropped from the source card's
 provenance line. The held PDF is the one on the source card. Both consumer files
 at the reviewed revision,
-`math/theory/g2_divergence/b2/L32_class_a_statistics/_index.md` and
+`wiki/theory/g2_divergence/b2/L32_class_a_statistics/_index.md` and
 `library/reading_routes.md`, were byte-identical to their copies as
 they stood on 2026-09-11T07:19:21Z; the text of that date is not retained here.
 

@@ -89,7 +89,7 @@ here. Lemma 5.5 (page 9) applies the theorem to (u_1, u_2) =
 strict positivity coming from the odd integer 3^c − 2^{c−a}3^a.
 
 In the corpus,
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|L527's band_return_seed_floors route]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|L527's band_return_seed_floors route]]
 lists the theorem and remark among its sources and cites the correction
 as external confirmation that strict positivity, discharged in its own
 argument by the oddness of a carry, is load-bearing in this method

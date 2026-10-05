@@ -19,29 +19,30 @@ reductions and obstructions are useful prior knowledge, not restrictions on the
 strategy. Sustained attacks own editable proof sketches. Collaborators may build
 on explicit provisional premises; sharing or reusing a result does not trigger
 an independent audit. Commission review when pivotal uncertainty threatens
-substantial wasted effort. See the [research conventions](wiki/anatomy.md).
+substantial wasted effort. See the [research conventions](docs/anatomy.md).
 
 ## Reading the corpus
 
-Start with [the corpus anatomy](wiki/anatomy.md), the conventions every page
-follows, and the [mathematics index](math/_index.md). The
-[research frontiers](math/research/frontiers.md) map the three open targets of
+Start with [the corpus anatomy](docs/anatomy.md), the conventions every page
+follows, and the [mathematics index](wiki/_index.md). The
+[research frontiers](wiki/research/frontiers.md) map the three open targets of
 the Lean-proved reduction, the held reductions and obstructions, and the routes
 toward them. The [library](library/_index.md) files the sources, each with its
 PDF, digest, and extracted results, and its
 [reading routes](library/reading_routes.md) lead from a mathematical question to
-the relevant papers; [research](math/research/_index.md) holds free-form working
-notes, and [theory](math/theory/_index.md) holds precise claims at every status
+the relevant papers; [research](wiki/research/_index.md) holds free-form working
+notes, and [theory](wiki/theory/_index.md) holds precise claims at every status
 with their arguments and local evidence. The generated
-[claim ledger](math/lemmas.md) lists every claim's exact statement, status, and
-tier, and the [standing table](math/standing.md) repeats the rows with a
-readable name in place of the statement. The [repository wiki](wiki/_index.md)
-explains how to read, contribute to, and verify the corpus.
+[claim ledger](wiki/lemmas.md) lists every claim's exact statement, status, and
+tier, and the [standing table](wiki/standing.md) repeats the rows with a
+readable name in place of the statement. The
+[repository guidance](docs/_index.md) explains how to read, contribute to, and
+verify the corpus.
 
 ## Layout
 
-- `math/` — the corpus, a [plasma-wiki](https://github.com/plasma-ai/wiki) named
-  `math`
+- `wiki/` — the corpus, a [plasma-wiki](https://github.com/plasma-ai/wiki) named
+  `wiki`
   - `research/` — approaches, experiments, obstructions, and useful
     continuations
   - `theory/` — precise claims at every status, with their proofs, refutations,
@@ -49,8 +50,8 @@ explains how to read, contribute to, and verify the corpus.
 - `library/` — the sources, a second plasma-wiki named `library` beside the
   corpus: source documents, digests, and individually addressable source
   results, one folder per source
-- `wiki/` — repository rules and conventions, extending `AGENTS.md`; start with
-  [the corpus anatomy](wiki/anatomy.md)
+- `docs/` — repository rules and conventions, extending `AGENTS.md`; start with
+  [the corpus anatomy](docs/anatomy.md)
 - `lean/` — the Lean project and its universal axiom audit; start with
   [lean/README.md](lean/README.md)
 - `tools/` — the shared Python package (`import tools`), mathematical code,
@@ -83,9 +84,9 @@ wiki merge drivers, then run the repository gate:
 ```sh
 uv sync --group test --group lint --group type
 uv run --no-sync pre-commit install
-uv run --no-sync wiki config --path math
-uv run --no-sync wiki config --path library
 uv run --no-sync wiki config --path wiki
+uv run --no-sync wiki config --path library
+uv run --no-sync wiki config --path docs
 uv run --no-sync wiki config --path campaign/guides
 uv run --no-sync collatz gate
 ```
@@ -94,7 +95,7 @@ The gate checks the repository and never runs mathematical evidence. Verify a
 claim by running its `evidence/main.py`; cached success output warrants nothing.
 `uv run --no-sync collatz evidence --select <owner path>` runs an owner's entry
 points and writes a private report under ignored `tmp/evidence/`; without
-`--select` it runs them all, and it gates nothing. [Evidence](wiki/evidence.md)
+`--select` it runs them all, and it gates nothing. [Evidence](docs/evidence.md)
 "Local executable evidence" states the contract that evidence follows.
 
 Verification tiers describe the scrutiny the retained record supports:
@@ -105,8 +106,8 @@ Verification tiers describe the scrutiny the retained record supports:
 - **1:** independent, fresh-context adversarial verification.
 - **0:** author-recorded.
 
-[The corpus anatomy](wiki/anatomy.md) "Tiers" states the complete warrant for
-each tier and [verification](wiki/verification.md) defines independent
+[The corpus anatomy](docs/anatomy.md) "Tiers" states the complete warrant for
+each tier and [verification](docs/verification.md) defines independent
 verification. [AGENTS.md](AGENTS.md) states the binding conventions, the Python
 tooling and the full check sequence, including the opt-in Lean legs, and
-[tools](wiki/tools.md) "Gate battery contract" states the gate's rules.
+[tools](docs/tools.md) "Gate battery contract" states the gate's rules.

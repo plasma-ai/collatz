@@ -64,7 +64,7 @@ Proposition page]], with its asymptotic companion (8) at exponent 7.616. Theorem
 exceptional approximations by definition; its number 8.616 exceeds that 7.616 by
 one, an arithmetic remark of this card, not a printed equivalence.
 
-[[../math/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 source ledger]] consumes only the printed data: the six exponents, which
 it matches digit for digit against Proposition III-1.1 of
 [[wu_2000_linear_independence_thesis/_index|Wu's thesis]] (the

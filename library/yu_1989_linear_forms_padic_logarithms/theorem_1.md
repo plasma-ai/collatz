@@ -100,7 +100,7 @@ The theorem is the statement that de Weger's tract quotes as Lemma 2.6
 tract's statement and table agree with the print, except that the tract
 states the simplified sufficient condition on W, with log B_0 in both
 cases, in place of (0.4), as recorded on the source digest. In the
-corpus, [[../math/theory/g1_tower/L591_linear_forms_import_row/_index|L591]]
+corpus, [[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591]]
 consumes the tract's statement as its (B.1)–(B.2), with the table, and
 its p = 2, K = Q specialization as the cap (B.3), at tier 0 through the
 [[de_weger_1989_algorithms_diophantine_equations/lemma_2_6|de

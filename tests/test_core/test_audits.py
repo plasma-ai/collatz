@@ -37,7 +37,7 @@ __all__ = [
 ]
 
 #: the lead page the tests write, repository-relative
-_PAGE = 'math/research/leads/first/_index.md'
+_PAGE = 'wiki/research/leads/first/_index.md'
 
 #: the card the tests write, repository-relative, and the files it holds
 _CARD = 'library/first/_index.md'
@@ -90,7 +90,7 @@ def repository(tmp_path: pathlib.Path) -> pathlib.Path:
     """Build a committed checkout with a mathematics root and an ignored lead."""
     root = tmp_path / 'repo'
     write_page(root / '.gitignore', 'tmp/', '**/leads/ignored/', '**/library/ignored/')
-    write_page(root / 'math' / '_index.md', f'# {MATH_DIR}')
+    write_page(root / 'wiki' / '_index.md', f'# {MATH_DIR}')
     run_git(root, 'init', '-q', '-b', 'main')
     run_git(root, 'add', '-A')
     run_git(root, 'commit', '-qm', 'seed')
@@ -282,11 +282,11 @@ def test_only_direct_lead_indexes_under_the_math_root_are_audited(
     repository: pathlib.Path,
 ) -> None:
     """Test which indexes are lead pages: direct children of a leads folder only."""
-    leads = repository / 'math' / 'research' / 'leads'
+    leads = repository / 'wiki' / 'research' / 'leads'
     # the lead pages: direct children of any leads/ under the mathematics root
     _lead(repository, 'first', *_VALID)
     write_page(
-        repository / 'math' / 'theory' / 'area' / 'leads' / 'other' / '_index.md',
+        repository / 'wiki' / 'theory' / 'area' / 'leads' / 'other' / '_index.md',
         '---',
         *_VALID,
         '---',
@@ -296,9 +296,9 @@ def test_only_direct_lead_indexes_under_the_math_root_are_audited(
     write_page(leads / 'first' / 'deeper' / '_index.md', '# deeper')
     write_page(leads / 'first' / 'evidence' / '_index.md', '# evidence')
     write_page(leads / 'second' / 'notes.md', '# not an index')
-    write_page(repository / 'math' / '.hidden' / 'leads' / 'x' / '_index.md', '# x')
+    write_page(repository / 'wiki' / '.hidden' / 'leads' / 'x' / '_index.md', '# x')
     # a leads folder outside the mathematics root, and an ignored lead
-    write_page(repository / 'wiki' / 'leads' / 'x' / '_index.md', '# x')
+    write_page(repository / 'docs' / 'leads' / 'x' / '_index.md', '# x')
     write_page(leads / 'ignored' / '_index.md', '# ignored')
     assert audit_lead_pages(repository, target_fields=('problems',)) == (
         [],
@@ -757,9 +757,9 @@ def test_audit_requires_a_math_root_inside_a_checkout(
     """Test that a missing root, mathematics root or checkout is an error, not a quiet pass."""
     with pytest.raises(NotADirectoryError, match='No repository at'):
         audit(tmp_path / 'missing')
-    with pytest.raises(FileNotFoundError, match='No math/ root'):
+    with pytest.raises(FileNotFoundError, match='No wiki/ root'):
         audit(tmp_path)
-    (tmp_path / 'math').mkdir()
+    (tmp_path / 'wiki').mkdir()
     with pytest.raises(RuntimeError, match='not a git repository'):
         audit(tmp_path)
 
@@ -770,7 +770,7 @@ def test_audit_requires_a_math_root_inside_a_checkout(
 def _lead(root: pathlib.Path, name: str, *lines: str) -> pathlib.Path:
     """Write a lead page under the research leads folder from its frontmatter lines."""
     return write_page(
-        root / 'math' / 'research' / 'leads' / name / '_index.md',
+        root / 'wiki' / 'research' / 'leads' / name / '_index.md',
         '---',
         *lines,
         '---',

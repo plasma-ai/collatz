@@ -41,9 +41,9 @@ of pages 6 and 9 of the held 1964 Chicago copy (identified on the source
 digest); the print derives Theorem 8 "directly from Theorem 4 of the preceding
 section".
 
-[[../math/theory/g0_cycles/L5_real_relaxation_barrier/_proof|L5's Step 2]] uses
+[[../wiki/theory/g0_cycles/L5_real_relaxation_barrier/_proof|L5's Step 2]] uses
 the alternation ("they alternate around alpha") to produce infinitely
 many upper convergents of log_2 3, and
-[[../math/theory/g0_cycles/L46_records_are_rungs/_proof|L46]] fixes from it the
+[[../wiki/theory/g0_cycles/L46_records_are_rungs/_proof|L46]] fixes from it the
 sign pattern e_j = q_j theta - p_j > 0 for even j and e_j < 0 for odd j;
 both cite the book without a theorem number.

@@ -123,7 +123,7 @@ imported here.
 ## Translation to the existing consumer
 
 The inspected portions of
-[lopez_stoll_barrier.py](../../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py)
+[lopez_stoll_barrier.py](../../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py)
 are the opening module docstring and finite-word `phi` routine. They use
 the recursion as a definitional convention.
 The correspondence is:

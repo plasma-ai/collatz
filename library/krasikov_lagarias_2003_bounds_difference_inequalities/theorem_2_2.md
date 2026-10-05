@@ -182,7 +182,7 @@ exact feasible-point certificate.
 
 ## Consumer translation and limits
 
-[[../math/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof|L83's source-use discussion]]
+[[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof|L83's source-use discussion]]
 substitutes `x = 2^y a` and uses (L0) to write a scale-free target bound.
 With the contextual phi reading above, its direct source domain is a
 non-cycle target `a = 2 mod 3`, at `k >= 2`:
@@ -202,7 +202,7 @@ targets, is separately [[krasikov_lagarias_2003_bounds_difference_inequalities/t
 
 The [[krasikov_lagarias_2003_bounds_difference_inequalities/table_2|Table 2 support record]]
 provides the reported `k = 11` numerical data, whose feasibility remains
-numeric-LP grade. The [[../math/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index|exact-LP certification door]]
+numeric-LP grade. The [[../wiki/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index|exact-LP certification door]]
 is a separate open obligation. This extraction constructs no witness,
 solves no LP and establishes no new Collatz application.
 
@@ -225,7 +225,7 @@ and contextual readings are identified separately; a fully reconciled
 program and any general-target bridge remain outside that coverage. No
 source proof, LP feasibility or independently accepted extraction is
 claimed here.
-The older [[../math/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83 standing account]]
+The older [[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83 standing account]]
 records a literature-interface audit of its imported statement and
 constants. That existing record remains about its original import; no
 independent coverage of this new extraction or resolution of the printed

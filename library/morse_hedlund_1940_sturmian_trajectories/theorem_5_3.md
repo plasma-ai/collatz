@@ -87,15 +87,15 @@ pole (page 13), and Theorem 4.1 shows distinct poles mod β give
 distinct series.
 
 Consumers.
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma package]]
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma package]]
 states "Sturmian = 1-balanced aperiodic = mechanical with irrational
 alpha (Morse-Hedlund)": the direction balanced aperiodic ⇒ mechanical
 is this theorem (with Theorem 7.1 to pass from symbol words to
 cell-series), the converse is § 4's statement that T(c, α), T′(c, α)
 are Sturmian with aperiodicity from Theorem 3.2, and the equation with
 complexity n + 1 is Theorem 3.7 for chains.
-[[../math/theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]] and
-[[../math/theory/g2_divergence/z/L362_zk_fence_sentence/_proof|its proof]]
+[[../wiki/theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]] and
+[[../wiki/theory/g2_divergence/z/L362_zk_fence_sentence/_proof|its proof]]
 import "a lower mechanical word of irrational slope is Sturmian —
 aperiodic and 1-balanced — at every intercept (Morse-Hedlund /
 Lothaire)": the "every intercept" clause is § 4's "for every pole c",

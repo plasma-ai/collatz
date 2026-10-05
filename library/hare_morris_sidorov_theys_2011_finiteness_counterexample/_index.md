@@ -69,9 +69,9 @@ results and the proofs are not covered by this read status.
 ## Prospective corpus connections
 
 The existing connections to
-[[../math/theory/models_computation/L494_cf_spectral_family/_index|L494's CF-convergent spectral family]],
-[[../math/research/models_computation/truncated_spectral_ladder_l495/doors/close_the_sup/_index|L495's close-the-sup door]],
-and [[../math/research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|L47's exact-rate door]]
+[[../wiki/theory/models_computation/L494_cf_spectral_family/_index|L494's CF-convergent spectral family]],
+[[../wiki/research/models_computation/truncated_spectral_ladder_l495/doors/close_the_sup/_index|L495's close-the-sup door]],
+and [[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|L47's exact-rate door]]
 are prospective background, not established applications of this matrix family.
 The cited close-the-sup passage leaves a convergence argument for truncated
 Perron roots open; the cited exact-rate passage identifies an effective

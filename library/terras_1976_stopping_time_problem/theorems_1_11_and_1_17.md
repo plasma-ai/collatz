@@ -107,9 +107,9 @@ Corollaries 1.15-1.16 on pp. 245-246; the proof uses a binomial bound and the
 central limit theorem in equations (12)-(14). Those proof ingredients are
 located here, not extracted or verified as additional results.
 
-[[../math/theory/wall/wallb/d4_d5/L205_terras_instrument/_index|L205 cites this density-one conclusion for attribution while re-deriving its own certificate family]].
+[[../wiki/theory/wall/wallb/d4_d5/L205_terras_instrument/_index|L205 cites this density-one conclusion for attribution while re-deriving its own certificate family]].
 This source statement supplies no warrant for that claim's other multipliers,
 its minus-sign map, or its infinite-time never-descend questions. The
-[[../math/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/ccchallenge_pipeline/_index|formalization-pipeline lead]]
+[[../wiki/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/ccchallenge_pipeline/_index|formalization-pipeline lead]]
 cites this paper as navigation; this extraction makes no claim about external
 formalization status or an imported formal artifact.

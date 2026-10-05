@@ -251,9 +251,9 @@ and nothing in this paper refers to it.
 it through the tract.
 [[de_weger_1989_algorithms_diophantine_equations/_index|The de Weger (1989) card]]
 names it as the publication of its Chapter 5, whose Tijdeman quotation
-[[../math/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the bounded_type_hop_ceiling route]]
+[[../wiki/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the bounded_type_hop_ceiling route]]
 and
-[[../math/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|the pillai_source_pass lead]]
+[[../wiki/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|the pillai_source_pass lead]]
 read from the tract, not from this paper; the same theorem of Tijdeman
 is quoted here at the head of Section 4 (page 335). The paper's two
 Diophantine problems sit beside the S-unit shelf's

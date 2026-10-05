@@ -161,7 +161,7 @@ uniformly recurrent (page 176) and implies the same for u' through its
 spacer-block remark, with no labeled statement.
 
 **Hooks.**
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/strip_zero_entropy_closure/_index|L527's
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/strip_zero_entropy_closure/_index|L527's
 strip_zero_entropy_closure route]] names Theorem 3 with the Example
 phi(n) = sqrt n as the citation that could discharge one standing
 obligation of its counterexample class W_F, the uniformly recurrent

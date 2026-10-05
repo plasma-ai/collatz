@@ -39,12 +39,12 @@ since T(m) ≤ 2m for any odd m, so min I_0(j, q) ≥ 2^{j−2q}, and
 2^{j−2q} ∈ I_0(j, q). (The arXiv v4 proof says "any integer m".)
 
 In the corpus,
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|L528's published_frontier_baseline lead]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|L528's published_frontier_baseline lead]]
 lists the lemma as part of the published floor grammar on unrestricted
 parity classes;
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor/_index|L527's sustainable_class_residue_floor lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor/_index|L527's sustainable_class_residue_floor lead]]
 cites it as the exact minimum at r ≤ 1/2; and the evidence of
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|the lopez_stoll_criticality_import route]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|the lopez_stoll_criticality_import route]]
 replicates it exhaustively through j = 14 (its leg F). Cautions: the
 equality is for the finite set I_0(j, q) of integers up to 2^j, and only
 for 2q ≤ j; above r = 1/2 the paper offers Theorem 2.6 and Lemma 6.1.

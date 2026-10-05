@@ -61,7 +61,7 @@ tuples (1, −1, q_k, 1, ..., 1, c + q_k + n − 3) are pairwise S-inequivalent
 by the q_k-adic value of (43).
 
 In the corpus
-[[../math/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's uniform-count
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's uniform-count
 import row]] records this statement, under the name
 Győry–Stewart–Tijdeman–Evertse and in the form carried by Evertse 2004
 (exp(2 r^{1/2}(log r)^{−1/2}) for a rank-r subgroup of (Q^×)^n, infinitely
@@ -73,7 +73,7 @@ solutions (x_1, x_2, 1, ..., 1) lie in U_S × U_S × {1}^{n−2}, of rank
 2(s − 1); under this card's reading r = 2(s − 1), not the print's, the
 constant becomes 2√2 + o(1) in r and the carried form is weaker and
 implied. The
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check
 lead]] records that the example does not contact L611's import, which works
 at one fixed group with the endpoint data in the coefficients, and describes
 the construction's anatomy (a two-term subequation padded with fixed

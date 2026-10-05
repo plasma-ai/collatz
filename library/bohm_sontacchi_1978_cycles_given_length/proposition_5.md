@@ -62,8 +62,8 @@ The criterion reduces the search for integers returning after n steps
 displayed form and, with Proposition 6, bounds them by |x| < 3^n. It does
 not exclude any cycle by itself. The
 corpus proves its own version of the arrangement:
-[[../math/theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184]] reads
-[[../math/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle
+[[../wiki/theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184]] reads
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle
 equation]] in odd-map coordinates and names the rearranged display the
 Böhm–Sontacchi form; the exponent bookkeeping there (positions of the odd
 steps, sign of 2^n - 3^k) must be matched against v_0 < ... < v_m = n

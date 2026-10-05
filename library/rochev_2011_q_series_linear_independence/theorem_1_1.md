@@ -119,15 +119,15 @@ of (1.10), second leg of (1.11) unless (m; s_1, s_2) = (2; 2, 2)),
 m = 2 and s_1 = s_2 = 1, giving α = 5/24, β = 7/54,
 γ = 7/54 + Z(4, 3) + Z(4, 4) and the threshold (7/8)/(2/3 − γ) for
 λ = log H(q)/log |q|_2, on
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window]];
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window]];
 with Remark 1.1's re-encoding P(y) = y^p and the (m, s) sweep of (1.13)
 on
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter]].
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter]].
 At d = 1 the printed C_0 reduces to
 (2/3 + α) λ^{1/2} / (E^{3/2} (log H(q))^{1/2}) with
 E = 2/3 + α − (2/3 − γ) λ, which is the route's displayed constant; the
 (log H)^{3/2} measure is weaker than any polynomial bound, the point
-[[../math/research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
 prices. Cautions for consumers: hypothesis (ii) reads
 α_j ∉ P(0) q^{Z>0} and collapses to α_j ≠ 0 when P(0) = 0; (i) ranges
 over all integer exponents including 0, so the points must be

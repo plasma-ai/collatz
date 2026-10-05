@@ -43,10 +43,10 @@ dictionary for the corpus's cycle and divergence questions -- hook prospective,
 no claim consumes the Hardy-space/hypercyclicity machinery. L269's
 neklyudov_index_twin_audit research note records a page-level read whose
 fresh-context audit remains open. Nearest adjacent fronts:
-[[../math/research/g2_divergence/zeta/realized_zeta_atomicity_l269/doors/operator_fredholm_promotion/_index|L269's
+[[../wiki/research/g2_divergence/zeta/realized_zeta_atomicity_l269/doors/operator_fredholm_promotion/_index|L269's
 operator_fredholm_promotion door prices a transfer operator whose Fredholm
 determinant is the untruncated cycle zeta]], and
-[[../math/theory/wall/foundations/L289_exact_mahler_data/_index|L289 computes the corpus's own
+[[../wiki/theory/wall/foundations/L289_exact_mahler_data/_index|L289 computes the corpus's own
 composition operator on Mahler coefficients over Z_2]] -- a different space with
 no hypercyclicity content; the fit is not verbatim.
 

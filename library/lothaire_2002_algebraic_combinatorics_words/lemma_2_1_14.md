@@ -64,8 +64,8 @@ Use. With Theorem 2.1.5 (balanced and aperiodic ⇒ Sturmian) the lemma
 gives: a lower mechanical word of irrational slope is Sturmian —
 aperiodic and 1-balanced — at every intercept ρ, which is the one
 classical import of
-[[../math/theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]] and
-[[../math/theory/g2_divergence/z/L362_zk_fence_sentence/_proof|its proof]],
+[[../wiki/theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]] and
+[[../wiki/theory/g2_divergence/z/L362_zk_fence_sentence/_proof|its proof]],
 cited there as "Morse-Hedlund / Lothaire" and load-bearing only where
 L362's plus side consumes 1-balance (its aperiodicity is re-proved
 there). It is also the direction (iii) ⇒ (ii) of

@@ -20,7 +20,7 @@ quantifiers, domains, map and arithmetic conventions, constants and parameter
 ranges, boundary cases, hypotheses, definitions, and substantive dependencies.
 Give the proof location and any relevant version or erratum qualifications.
 Write the statement and its proof discussion in the corpus's own words under the
-library-card rule of `wiki/anatomy.md`: a short attributed quotation only where
+library-card rule of `docs/anatomy.md`: a short attributed quotation only where
 the exact wording matters, never a transcribed proof; the source's text lives
 only in the held file and a transcription beside it. Separate the primary
 statement from explanatory notation translations, corpus specializations, and

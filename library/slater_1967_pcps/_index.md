@@ -90,7 +90,7 @@ interval". Section 6.4 credits [50], not this paper, with a
 d-dimensional generalization.
 
 How the corpus states it. The lead
-[[../math/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/slater_return_times/_index|slater_return_times]]
+[[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/slater_return_times/_index|slater_return_times]]
 names "Slater's return-time theorem: for an irrational rotation, the
 return times of {n theta + gamma} to any interval take at most three
 values, one the sum of the other two, determined by the
@@ -98,38 +98,38 @@ continued-fraction data of theta and the interval's LENGTH alone —
 uniformly in the interval's position, and hence in the intercept", with
 the full citation of this paper, as the classical instrument whose
 quantifier matches the (R-b) absolute-F0 clause of
-[[../math/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_b_uniform_intercept_timing/_index|L441's uniform-intercept-timing door]];
+[[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_b_uniform_intercept_timing/_index|L441's uniform-intercept-timing door]];
 it is tier-0 literature context there, consumed by nothing.
-[[../math/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/stratum_closure_chain/_index|stratum_closure_chain]]
+[[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/stratum_closure_chain/_index|stratum_closure_chain]]
 composes the same theorem with L381's SEP as the third link of its
 chain, and the leads index of
-[[../math/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/_index|L441]]
+[[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/_index|L441]]
 repeats the desc. Against the carrier: "any interval" is the survey's
 density remark, and the survey's theorem carries the length hypothesis
 β < 1/2, which the leads do not state; whether Slater's print has that
 hypothesis or the position clause is unverified.
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma package]]
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma package]]
 names "Slater's three-gap return-time theorem gives <= 3 values for any
 interval; the special length eta_m degenerates it to 2" as classical
 context for its self-contained Lemma GS, and
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/_proof|L346's proof]]
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_proof|L346's proof]]
 lists a "Slater-degenerate return structure" among two classical
 imports, while the lemma package calls Lemma GS self-contained; the
 degeneration matches the survey's remark that the largest gap can have
 frequency zero.
-[[../math/research/g1_tower/shared_break_ledger_l428/leads/quantized_record_improvement/_index|quantized_record_improvement]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/leads/quantized_record_improvement/_index|quantized_record_improvement]]
 files "Slater/three-distance" among spacing instruments and names
 "Florek–Slater's exact three-letter renewal law" (the survey cites
 Florek's 1951 note as another proof of the three gap theorem; the joint
 attribution is unverified against either print). The l526 pages
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/merge_renorm_gap_functional/_index|merge_renorm_gap_functional]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/merge_renorm_gap_functional/_index|merge_renorm_gap_functional]]
 (a "Slater-form structure theorem" sought for the carry spectrum),
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/three_gap_rotation_port/_index|three_gap_rotation_port]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/three_gap_rotation_port/_index|three_gap_rotation_port]]
 (no finite-alphabet three-gap or Slater theorem meets the S-adic
 hypotheses; dead),
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement/_index|unexplored_leads_corner_displacement]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement/_index|unexplored_leads_corner_displacement]]
 and
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/routes/carry_spectrum_order_gaps/_index|carry_spectrum_order_gaps]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/carry_spectrum_order_gaps/_index|carry_spectrum_order_gaps]]
 use the name as a genre label only. The leads' "Slater 1967 is held
 nowhere" remains true of the copy; the card now exists.
 

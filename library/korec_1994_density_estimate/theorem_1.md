@@ -90,7 +90,7 @@ Restricting from nonnegative to positive starting integers changes at most
 one starting value, so it leaves the density-one conclusion unchanged. This
 finite-set observation is the convention translation needed for the positive
 integer shortcut map in
-[[../math/theory/g2_divergence/b2/L32_class_a_statistics/_index|L32's comparison with Korec]].
+[[../wiki/theory/g2_divergence/b2/L32_class_a_statistics/_index|L32's comparison with Korec]].
 L32's comparison passage uses the same map formula and explicitly
 does not consume Korec in its proof. The
 [[reading_routes|ensemble-theorem reading route]] can use this statement

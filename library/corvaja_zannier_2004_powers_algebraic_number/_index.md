@@ -104,7 +104,7 @@ was read on the pages inspected.
 
 The corpus lists the Main Theorem as a source on one route and consumes it
 there as a candidate import.
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|The
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|The
 band_return_seed_floors route]] names it in its sources, and on its
 lingering face D_i ≤ log₂ r_i + O(1) reads every block of a realizer as a
 Main-Theorem data point with q = M_i ∈ Z, u = 3^{b_i} 2^{−a_i} in Γ = ⟨2, 3⟩

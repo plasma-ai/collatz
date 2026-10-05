@@ -69,7 +69,7 @@ reach 1.
 
 Printed pp. 241-252 were also visually searched for the run-start
 specialization requested by
-[[../math/research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|L135's source lead]].
+[[../wiki/research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|L135's source lead]].
 No explicit identification of the all-ones word with the residue
 -1 modulo 2^k, or statement of the run-start law v_2(z + 1) = k, was located.
 The extract supplies the general coding statement, not a located printed
@@ -79,30 +79,30 @@ remain separate obligations.
 ## Corpus context
 
 The paper is attributed where
-[[../math/theory/wall/wallb/d4_d5/L205_terras_instrument/_index|L205 rebuilds exactly this
+[[../wiki/theory/wall/wallb/d4_d5/L205_terras_instrument/_index|L205 rebuilds exactly this
 certificate family as the wallb door program's measure instrument, re-deriving
 the density-1 finite-stopping-time statement constructively]] -- the q in {5, 9}
 infinite-time refinement it deliberately does not assert is
-[[../math/research/wall/wallb/d4_d5/terras_instrument_l205/doors/infinite_never_descend/_index|L205's
+[[../wiki/research/wall/wallb/d4_d5/terras_instrument_l205/doors/infinite_never_descend/_index|L205's
 own open infinite_never_descend door]]. The b2 class-A layer formalizes the
 counting-statistics face axiomatically:
-[[../math/theory/g2_divergence/b2/L32_class_a_statistics/_index|L32 derives Terras-type and
+[[../wiki/theory/g2_divergence/b2/L32_class_a_statistics/_index|L32 derives Terras-type and
 Korec-type statistics from its axioms Ax1-Ax3 alone]], citing the classical
 theorems as comparison only -- deliberately weaker constants, nothing consumed
-from this text -- and [[../math/theory/g2_divergence/bx/L71_counting_grade_nogo/_index|L71
+from this text -- and [[../wiki/theory/g2_divergence/bx/L71_counting_grade_nogo/_index|L71
 proves the Terras/Everett/Korec-grade counting inputs, as axiomatized, cannot
 make the bad set null in any density notion]]. Frame-grade and unattributed on
-the spine: [[../math/theory/spine_potential/L93_entry_sequence_realizer/_index|L93's stage-1
+the spine: [[../wiki/theory/spine_potential/L93_entry_sequence_realizer/_index|L93's stage-1
 correspondence -- every valuation word is exactly one odd residue class]] and
-[[../math/theory/spine_potential/L37_vt_transition_structure/_index|L37's transition-class
+[[../wiki/theory/spine_potential/L37_vt_transition_structure/_index|L37's transition-class
 densities tiling the odds]] restate this paper's word/residue machinery in
 valuation-word vocabulary, never naming Terras. The coefficient stopping time is
-housed at [[../math/theory/models_computation/L22_sigma_chi_agreement/_index|L22's sigma-chi
+housed at [[../wiki/theory/models_computation/L22_sigma_chi_agreement/_index|L22's sigma-chi
 agreement claim]]. Prospective:
-[[../math/research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|the
+[[../wiki/research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|the
 terras_run_start_source lead names this primary text the decisive read for
 L135's Part B run-start rider -- the coding theorem at the all-ones word]] and
-[[../math/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/ccchallenge_pipeline/_index|L83's
+[[../wiki/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/ccchallenge_pipeline/_index|L83's
 ccchallenge_pipeline lead cites the held scan in its source row]] -- open
 leads, nothing yet consumed at warranted grade.
 

@@ -73,21 +73,21 @@ max(k, j − ρk) over k. Not checked here; the "simple calculation" behind
 (36) is not printed.
 
 In the corpus,
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/deficit_ceiling_reformulation/_index|L527's deficit_ceiling_reformulation route]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_ceiling_reformulation/_index|L527's deficit_ceiling_reformulation route]]
 lists Lemma 6.1 and display (36) among its sources, reads (36) as the
 2^{-l} mod 3^k floor to which the simplest open stratum reduces, and
 reads the lemma as the minimal-lift dictionary for one-even-letter
 cylinders (the print's n_{j,k} places the single even term at each
 position k, not only the last);
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor/_index|sustainable_class_residue_floor]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor/_index|sustainable_class_residue_floor]]
 cites the floor (32) as the one printed floor strictly inside the
 supercritical regime, "by inverse powers of 2 mod 3^k", and generalizes
 its mechanism to a fixed number t of even letters;
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/pin_deficit_ledger/_index|pin_deficit_ledger]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pin_deficit_ledger/_index|pin_deficit_ledger]]
 names the same mechanism as the t = 1 prior art;
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|L528's published_frontier_baseline lead]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|L528's published_frontier_baseline lead]]
 records the explicit q = j − 1 floor; and
-[[../math/research/wall/wallk/backward_walk_duality_certificates_l564/routes/minima_growth_law/_index|L564's minima_growth_law route]]
+[[../wiki/research/wall/wallk/backward_walk_duality_certificates_l564/routes/minima_growth_law/_index|L564's minima_growth_law route]]
 takes the discrete-logarithm remark as the published name of its
 obstruction at the other prime. Cautions: (35) and (36) are consequences
 of the conjecture LBH, not theorems, and "roughly equivalent" is the

@@ -36,7 +36,7 @@ reviewed text apart from the held PDF's digest, dropped from the provenance
 lines of the source card and the extraction. The held PDF is the one on the
 source card. The subject further comprises only historical consumer lines 1–21
 and 69–79 in
-`math/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py`;
+`wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py`;
 that file at the reviewed revision was byte-identical to its copy as it stood
 on 2026-09-11T06:55:09Z; the text of that date is not retained here.
 Whole-file identity processing does not enlarge those consumer ranges.

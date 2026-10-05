@@ -101,7 +101,7 @@ range-wide convergence is not supplied by this extraction.
 
 ## Conditional-consumer boundary
 
-[[../math/theory/g0_cycles/L46_records_are_rungs/_index|L46's T7 uses an inclusive finite-convergence premise]]
+[[../wiki/theory/g0_cycles/L46_records_are_rungs/_index|L46's T7 uses an inclusive finite-convergence premise]]
 $H(V)$: every positive integer at most $V$ converges to 1 under its shortcut
 map $T$. Its named historical choice $V=2^{68}$ includes the endpoint omitted
 by the inspected source sentence. Using that exact $H(2^{68})$ therefore needs
@@ -116,7 +116,7 @@ Replacing a consumer parameter by $2^{68}-1$ would be a consumer change whose
 numerical consequences are not assessed here. No conclusion about the survival
 of L46's bounds under such a replacement is asserted.
 
-[[../math/theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4's later-floor provenance]]
+[[../wiki/theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4's later-floor provenance]]
 and L46's later $2^{71}$ attribution concern a separate publication. The
 [[barina_2025_improved_verification_limit/_index|separate 2025 source record]]
 retains its own coverage and standing; this page extracts none of its statements

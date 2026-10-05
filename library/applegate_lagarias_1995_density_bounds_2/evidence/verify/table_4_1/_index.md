@@ -31,7 +31,7 @@ and
 The snapshots are kept with `.txt` appended to each filename; they are the
 reviewed text apart from the held PDF's digest, dropped from the source card's
 provenance line. The held PDF is the one on the source card. The consumer
-`math/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` at the reviewed
+`wiki/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` at the reviewed
 revision was byte-identical to that file as it stood on 2026-09-11T12:39:07Z;
 the text of that date is not retained here. Later filing links and this
 wrapper are outside the reviewed pin. No altered mathematics receives fidelity

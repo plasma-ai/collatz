@@ -4,7 +4,7 @@ lemmas.
 
 Core is the corpus's shared vocabulary (see Collatz/Core.lean for the
 freeze discipline). The map conventions are the corpus's binding
-dictionary (`wiki/anatomy.md` names the areas; every claim statement
+dictionary (`docs/anatomy.md` names the areas; every claim statement
 names its map):
 
 * charter map  C(n) = n/2 for even n, 3n+1 for odd n      -- `collatzC`

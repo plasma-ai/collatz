@@ -44,7 +44,7 @@ form in logarithms*, arXiv:2107.00971v2 (2022; 30 pp.). Explicit p-adic
 analog of Baker-type lower bounds (the Yu line of results): bounds the
 p-adic valuation of linear forms in logarithms. The modern explicit tool
 of the Yu line that
-[[../math/research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder/_index|L75's
+[[../wiki/research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder/_index|L75's
 bhv-primitive-ladder door names for its smoothness cap -- effective
 p-adic linear-forms bounds at the pair (2, 3), where the
 p-adic-logarithm bridge condition fails for every p >= 5 and the
@@ -62,7 +62,7 @@ and 5.1, in
 [[palojarvi_seppala_2022_padic_linear_form/lemmas_4_2_5_1|Lemmas 4.2 and 5.1, including their coefficient and normalization definitions]].
 Lemma 4.2 defines the coefficients; Lemma 5.1 displays the determinant.
 The
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|moved-corner route borrows the construction for its recorded negative probe]].
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|moved-corner route borrows the construction for its recorded negative probe]].
 Its normalization paragraph was read, but its evidence and numerical identities
 were not checked. The printed formulas were compared clause by clause with
 page images; the source-to-consumer normalization correspondence and boundary

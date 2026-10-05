@@ -35,7 +35,7 @@ verification is recorded.
 
 The displayed definitions, equations (18)-(22), and Section 7 use the
 shortcut map and strict coefficient prefixes. Their provisional dictionary
-to the [[../math/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival notation]] is:
+to the [[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival notation]] is:
 
 | Source | Here |
 | --- | --- |

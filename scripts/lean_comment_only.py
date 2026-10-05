@@ -1,6 +1,6 @@
 """Check that changed Lean files differ only in their comments.
 
-The coverage rule of ``wiki/verification.md`` treats an edit to a ``.lean`` file
+The coverage rule of ``docs/verification.md`` treats an edit to a ``.lean`` file
 that changes only its comments as mechanical maintenance. This script verifies
 such an edit: it strips the comments from each changed file at two revisions
 (line comments, block comments and doc comments, nested blocks included, each

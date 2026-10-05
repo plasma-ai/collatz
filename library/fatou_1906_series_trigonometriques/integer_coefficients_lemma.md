@@ -61,7 +61,7 @@ verified.** Pages 369–370 (PDF pages 35–36 of the Project Euclid scan)
 were read on the page images; the transcription above follows the print,
 including Fatou's "p = 1" for the non-existence of the prime p.
 
-[[../math/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof|L172's
+[[../wiki/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof|L172's
 proof]] consumes the modern form as its Step 1, cited and not re-derived,
 for a forward-orbit generating function F_n of positive radius of
 convergence, and then reads the integer recurrence with leading

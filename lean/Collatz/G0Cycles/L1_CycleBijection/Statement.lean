@@ -2,7 +2,7 @@
 Collatz/G0Cycles/L1_CycleBijection/Statement.lean -- the statement of
 claim L1 (cycle bijection).
 
-Wiki claim: math/theory/g0_cycles/L1_cycle_bijection.
+Wiki claim: wiki/theory/g0_cycles/L1_cycle_bijection.
 Statement field: maps on the positive integers: charter map
 C(x) = x/2 for x even, 3x + 1 for x odd; shortcut map T(x) = x/2 for
 x even, (3x+1)/2 for x odd. A cycle of a map is a finite nonempty set

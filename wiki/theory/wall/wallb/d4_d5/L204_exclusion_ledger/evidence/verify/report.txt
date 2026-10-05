@@ -1,0 +1,406 @@
+# Verification report — L204 (exclusion ledger + density-0 robustness)
+
+## Header block
+
+- **Verify vehicle**: the independent verifier — a fresh-context
+  verification under the verify charter
+  (`wiki/nodes/verify.md`, the review contract at that pin; its surviving
+  law is `docs/verification.md`), commissioned by the author.
+- **Branch**: the verifier's own branch (this report and the
+  harness live on this branch only; no edit to `math/`, `wiki/`, or
+  `helm/` exists here).
+- **Pinned commit**: the author branch at freeze, reviewed on
+  2026-07-27 (not in this repository's history; the reviewed
+  pages are preserved under `../assets/frozen_subject/`).
+- **Rooted paths read**, all from committed bytes at the pin via
+  `git archive`/`git show`, never a working tree:
+  - `math/wall/wallb/d4_d5/L204_exclusion_ledger/_index.md` (the claim
+    card; statement checked byte-identical to the commissioned copy),
+    `_proof.md`, `doors/_index.md`, `doors/minimal_budget/_index.md`,
+    `evidence/_index.md`, `evidence/main.py`,
+    `evidence/output/ledger_summary.md` — the whole frozen directory
+    (7 files; the seed's mention of `evidence/assets/` inputs matches
+    nothing at the pin — no `assets/` exists; recorded, not charged).
+  - Cited-dependency pages, read for interface fidelity only (cite,
+    never re-prove): `math/g0_cycles/L167_marf_no_decrease_certificate/`
+    `_index.md`, `_proof.md` (the EVEN3X1 definition and the K = 1
+    compound closure), `evidence/util/marf.py` (`even3x1_start`).
+  - `tools/` at the pin (extracted for the verbatim evidence rerun).
+- **Harness**: the verifier's attack harness, adopted whole at
+  `evidence/verify/` in this claim directory, rerun:
+  `bash math/wall/wallb/d4_d5/L204_exclusion_ledger/evidence/verify/run_all.sh`
+  — exit 0 iff all legs pass; currently all legs pass, including the
+  checks that encode the refutation. Exact-arithmetic discipline: ints and
+  `fractions.Fraction` only, no floats in any verdict path; densities
+  checked as exact window-count identities (see `README.txt` beside it).
+
+## VERDICT: refuted-as-stated
+
+The pinned displayed statement contains a false exact clause. Locus: the
+K = 1 compound EVEN3X1 parenthetical in clause (i):
+
+> "At K = 1 the compound EVEN3X1 family ({2z : 3z + 1 = 2^(t+1) w, w
+> odd}, one residue class mod 2^(t+2) per depth, union density
+> 2^-(t_min+1)) has the same AP-layer structure ..."
+
+With the family as displayed (members x = 2z, depth condition
+nu2(3z + 1) = t + 1 — the definition that faithfully matches L167's
+EVEN3X1 at the pin, both in `_proof.md` prose and in
+`evidence/util/marf.py::even3x1_start`), the depth-t slice is one
+residue class **mod 2^(t+3)** of density **2^-(t+3)**, and the union over
+t >= t_min has exact density **2^-(t_min+2)** — both displayed constants
+are wrong by a factor of 2. The displayed figures are exactly the
+statistics of the z-PARAMETER set {z : nu2(3z+1) >= t_min+1}, not of the
+family {2z : ...}; the author's own evidence leg
+(`main.py::even3x1_compound_ok`) enumerates the z-set (its in-code
+comment: "z-set density 2^-(tmin+1) (the committed union figure)"), so
+the committed evidence never tests the displayed clause and could not
+have caught the error. Machine demonstration: harness checks A7a–A7d
+(exact full-window enumeration at K = 1, m in {0, 2, 4}, i.e. t_min in
+{7, 9, 11}) — the slice equals one class mod 2^(t+3), is strictly
+contained in (never equal to) a class mod 2^(t+2), the union density is
+exactly 2^-(t_min+2) and is not 2^-(t_min+1), and the z-set carries the
+displayed figure. `_proof.md` repeats the error explicitly ("one residue
+class mod 2^(t+2) (density 2^-(t+2))").
+
+Blast radius, precisely: the error is confined to the EVEN3X1
+parenthetical and the consequence clause riding on it ("so every clause
+of this row covers the compound K = 1 certificate verbatim" — the
+qualitative coverage survives, the exact constants do not). Nothing else
+in the row consumes the EVEN3X1 numbers: d_total covers only the four
+families; the robustness theorem (ii), corollary (iii), and frontier (iv)
+are numerically independent of it. Every other displayed clause survived
+every attack below. The repair is a two-constant correction (mod 2^(t+3),
+union density 2^-(t_min+2) — equivalently t_min+2 where t_min+1 is
+displayed) plus an evidence leg that enumerates the family rather than
+its parameter set.
+
+Secondary statement-level finding (would not alone refute; filed for the
+repair): clause (ii) quantifies "no MARF R" flatly, while the proof
+covers the four killer families plus the K = 1 compound — i.e. L167's
+kill on U_PRIMARY and scale-independent anchor sets U. L167's own
+statement fences its genericity ("window-length-tuned forms need a
+per-form family augmentation"); L204's page fences it too, but only in
+its Conventions prose ("General finite anchor sets U ride L167's blocks
+note unchanged (the scale-independent case ...)"), not in the displayed
+statement. Read literally over all finite U, (ii) asserts more than the
+page proves: the augmentation families for tuned U are never shown to be
+AP-layered, so the AP-survival argument is not established for them.
+This is the audit checklist's inventory-drift mode (quantifier without
+its inventory fence in the claim text).
+
+## (a) The claim, restated in my own words
+
+Fix the shortcut map T(n) = n/2 (n even), (3n+1)/2 (n odd). For a window
+length K in {1..12} and modulus exponent m in {0, 2, 4}, set
+t_min = K + m + 6. The row claims:
+
+(i) The four killer families of L167, realized as sets of integers,
+stratify by 2-adic depth into single residue classes: the depth-t CLIMB
+set {x : nu2(x+1) = t} is the class 2^t - 1 mod 2^(t+1); its union over
+t >= t_min is {x = -1 mod 2^(t_min)} of density 2^-(t_min); DESC
+mirrors it at {x = 0 mod 2^(t_min)}; JUMP_X1 is 2^K times the CLIMB
+union (density 2^-(K+t_min)); JUMP_X at depth t is 2^(K-1) times a
+single z-class mod 2^(t+2) given by an explicit closed form, its union
+of density 2^-(K+t_min). The four unions are pairwise disjoint (distinct
+exact nu2 values; at K = 1 an explicit congruence separation), so a set
+containing all four costs exactly 2^-(K+m+6)(2 + 2^(1-K)) of density,
+and containing only depths >= T costs exactly 2^(1-T) + 2^(1-(K+T)) —
+positive, vanishing as T grows. A parallel claim prices the K = 1
+compound EVEN3X1 family (this is the refuted parenthetical).
+
+(ii) If an exceptional set E contains no AP-tail (no full tail
+{x = a mod M, x >= x*} of any arithmetic progression), then excusing a
+MARF decrease certificate on E does not save it: every killer layer is
+an AP, an AP minus a no-AP-tail set keeps members above every bound, so
+the realization hypothesis of L167's recession reduction survives and
+the same four inequalities and the same Farkas combination close to the
+same contradiction — no MARF R, delta > 0, n0 are valid off E.
+
+(iii) AP-tails have lower natural density 1/M > 0, and on residue
+classes the logarithmic and Banach densities coincide with the natural
+density; hence any E of density 0 in ANY of the three notions contains
+no AP-tail, and the kill survives all three density-0 relaxations
+(killing door shapes s1a and s2-literal).
+
+(iv) Conversely any escaping E contains an AP-tail (positive lower
+density); breaking only the jump directions from depth T0 costs at least
+2 * 2^-(K+T0); the infimum of escape budgets over strategies is 0
+(deep-tail schedules), never attained; and validity IS achievable at
+positive budget (the Terras family of L205, at budget eps_3(K)), with
+the true minimal budget open in (0, eps_3(K)].
+
+Verdict-structure legs: every object is word/AP-defined, transports to
+the (3, -1) twin under x -> -x with identical densities (sign content:
+none), and the anchor/layer structure is uniform over q in {3, 5, 9}
+(all-ones class = -(q-2)^{-1} mod 2^s; climb log-gain K(L_q - 1) > 0
+exact).
+
+## (b) Audit checklist, item by item
+
+Canonical modes:
+
+1. **"almost all" upgraded to "all"** — no instance. (ii)'s hypothesis
+   is stated exactly (contains no AP-tail); survivor unboundedness is
+   derived, not assumed. PASS.
+2. **Induction presupposing termination** — no orbit induction anywhere.
+   PASS.
+3. **Probabilistic/averaging heuristics as proofs** — none; every
+   density is an exact class computation (harness-confirmed as exact
+   finite-window identities). PASS.
+4. **Circular use of a Collatz-equivalent** — none; the row is kill-only
+   and consumes L167's kill as a cited premise. PASS.
+5. **Exceptional sets dropped from density arguments** — the row's whole
+   subject; E is carried explicitly through (ii)–(iv); the corollary's
+   direction (subset of a density-0 set forces positive-density AP-tail
+   inside it — contradiction) re-derived and correct. PASS.
+6. **2-adic conjugacy misuse** — the anchor classes are statements about
+   integers, verified here by full-residue enumeration with two lifts
+   per class (leg D1); the twin transport is a combinatorial count
+   identity (leg D4). No shift-to-integer transfer. PASS.
+7. **Finite verification cited as more than base coverage** — the grid
+   K in {1..12}, m in {0, 2, 4} is fixed and finite in the statement;
+   ledger constants are closed-form over it. The all-ones-class claim
+   ranges over all s; its proof is one-line 2-adic fixed-point algebra
+   and it survived full characterization at s in {3, 6, 9, 11} for both
+   signs. PASS.
+8. **Relaxed/averaged convergence standing in for the orbit** — N/A
+   (kill-only row). PASS.
+
+Named patterns:
+
+- **Model-class transport instead of entailment** — no classification
+  of extensions by syntactic form; the two dead door shapes are killed
+  by the theorem, not by shape-matching. PASS.
+- **Uniformity from finitely many instances** — every family constant
+  is closed-form in (K, m); "arbitrarily small as T grows" is an exact
+  formula. PASS.
+- **Consequence sentences as claim surfaces** — each attacked
+  separately: "so ... costs exactly d_total" (verified exactly, five
+  templates, leg A); "so every clause of this row covers the compound
+  K = 1 certificate verbatim" (FAILS as stated — rides on the refuted
+  constants; qualitative coverage survives); "hence every E of ...
+  density 0 ... contains no AP-tail" (re-derived, correct); "the kill
+  reasserts verbatim" (correct modulo (e) below). FINDING F1 lives here.
+- **Sequence quantifiers carry inventory bounds in the claim text** —
+  FINDING F2: (ii)'s "no MARF R" carries no U-inventory fence in the
+  statement; the fence exists only in page prose (Conventions) and in
+  L167's genericity scoping. Inventory drift as defined by the
+  checklist.
+- **Reproducibility notes are claims** — the stated rerun line was rerun
+  verbatim from committed bytes (leg E): `main.py --quick` and full both
+  exit 0 (27 and 32 checks), regenerated `ledger_summary.md` matches the
+  committed snapshot byte-for-byte. PASS — but see F1: the EVEN3X1 leg
+  green-lights while testing a different set than the displayed clause,
+  and the module docstring's E_g growth reads `bitlen(x)/8` where the
+  code uses `// 4` (F4, cosmetic).
+- **Verdict words spelled in full** — this report: refuted-as-stated,
+  spelled in full, one verdict. N/A within the row itself.
+- **Certified-bracket functions fail loudly** — no capped bracket
+  routines in the evidence; all sign decisions are exact integer power
+  comparisons. PASS.
+- **A harness leg with no failing input is decoration** — FINDING F1
+  (instance): `even3x1_compound_ok` cannot fail on the displayed
+  clause's content — it enumerates the z-parameter set, whose density
+  really is 2^-(t_min+1); no input makes it catch the family's factor-2
+  misstatement. Every leg in MY harness names its would-fail input in
+  its docstring; A7a–A7d fail precisely if the displayed EVEN3X1
+  constants were right.
+
+## (c) Weakest steps, re-derived
+
+1. **The EVEN3X1 layer arithmetic** (the refuted step). nu2(3z+1) = t+1
+   with w = (3z+1)/2^(t+1) odd pins z to one class mod 2^(t+2): the
+   congruence 3z = -1 mod 2^(t+1) fixes z mod 2^(t+1), and w's parity
+   fixes the next bit. The family member is x = 2z, so
+   x = 2 z_t mod 2^(t+3): one class mod 2^(t+3), density 2^-(t+3);
+   union over t >= t_min = {2z : 3z = -1 mod 2^(t_min+1)} = one class
+   mod 2^(t_min+2), density 2^-(t_min+2). The displayed statement halves
+   both moduli — it prices the parameter z-line, not the member set. By
+   contrast the statement's JUMP_X clause handles the identical dilution
+   correctly (density 2^-(K+t+1) for the 2^(K-1)-dilated z-class), which
+   is how the inconsistency was spotted.
+2. **The robustness quantifier** ((ii)'s load-bearing step). E contains
+   no AP-tail means: for every class {a mod M} and every bound B, some
+   x > B in the class lies outside E — for if the survivors of an AP off
+   E were bounded by B, then the AP's tail past B would sit inside E,
+   an AP-tail. Every killer layer and union is an AP (clause (i)), and
+   L167's P7 recession reduction needs exactly realizations at
+   arbitrarily large scale inside the validity domain: base points and
+   direction realizations at unboundedly many depths. Each fixed depth
+   is an AP, so each keeps unbounded survivors; the increment data along
+   a window is pinned across the union (for x = -1 mod 2^(t_min):
+   T^j(x) = -1 mod 2^(t_min - j), and the U_PRIMARY reads nu2(x),
+   nu2(x-1), nu2(x+3), nu2(3x+1) are constant at members while
+   nu2(x+1) shifts by exactly -1 per step), so the derived inequalities
+   keep their constants and the Farkas weights close as before. Sound —
+   within the U-inventory of F2.
+3. **The (C3)/(C4)-only escape floor** ((iv)). To break a jump
+   inequality's recession direction, E must kill all-but-bounded
+   realizations at all but finitely many depths; killing depth t means
+   containing a tail of that layer's AP (lower density = the layer
+   density, 2^-(K+t+1)); doing so from depth T0 on, in both jump
+   families, gives disjoint AP-tails of summed density
+   2 * 2^-(K+T0) — and lower density is superadditive on disjoint sets,
+   so d_lower(E) >= 2 * 2^-(K+T0). Sound. The no-uniform-floor half is
+   the exact tail-cost formula (verified, legs A6/C6/C7); "never
+   attained" follows since every escaping E contains an AP-tail of some
+   modulus M, hence d_lower >= 1/M > 0.
+
+## (d) Strongest attacks
+
+**The successful attack** (F1): hand re-derivation of every constant in
+clause (i) against its own definitions, cross-checking each family's
+dilution bookkeeping. The four families check out exactly (legs A1–A6,
+five templates, full-window exact counts; leg B to depth 200). The
+EVEN3X1 parenthetical fails: enumeration confirms the factor-2
+misstatement at every m (A7a–A7d), and L167's pinned pages fix the depth
+convention, closing the escape route "the definition, not the constants,
+is the typo" — the definition matches L167 verbatim; the constants are
+what is false. Also closed: the escape "the parenthetical describes
+z-classes" — the parenthetical's grammatical subject is the family
+(= the set of members 2z), the same statement prices every OTHER family
+by member-set density, and `_proof.md` says explicitly "its depth-t
+slice is one residue class mod 2^(t+2) (density 2^-(t+2))", where "its"
+is the compound family's.
+
+**Strongest failed attacks** (the claim survived these):
+
+1. **Quantifier hunt on (ii)**: sought a density-0 E eating realizations
+   without containing an AP-tail. Growing-threshold schedules (the
+   author's E_g and my steeper //3 variant) fail structurally — on each
+   layer they spend budget on the bounded bitlen-prefix and leave the
+   unbounded tail (leg C2/C3, witnesses above 2^399). A density-1/2
+   odious-numbers E (no AP-tail by parity equidistribution) also leaves
+   every layer unbounded survivors (C4/C5) — the hypothesis class is not
+   even a sparsity class, and the theorem's mechanism held on every
+   instance attacked. The general argument re-derived (item (c)2): no
+   gap found within the F2 inventory.
+2. **Exactness attack on the ledger**: every displayed four-family
+   density, the disjointness (all six pairs), d_total, and the deep-tail
+   cost were recomputed as exact finite-window identities by a
+   structurally disjoint route (below) at five templates including both
+   K = 1 (odd JUMP_X) and K >= 2 shapes. All exact. The K = 1
+   CLIMB/JUMP_X separation pin nu2(z_t + 1) = 1 held to t = 200.
+3. **Anchor attack**: full characterization of all 2^s residues (two
+   big lifts each, class-determinacy checked en route) at q in
+   {3, 5, 9}, both signs: the all-ones class is exactly the single
+   predicted residue -(q-2)^{-1} (c = +1) resp. +(q-2)^{-1} (c = -1);
+   twin layer counts match exactly on full periods. No crack.
+4. **Reproducibility attack**: the stated evidence line rerun verbatim
+   from committed bytes, both modes, green; committed snapshot matches
+   regeneration byte-for-byte.
+
+**Structural disjointness of the reproduction leg** (charter
+requirement): the author derives class identities algebraically and sums
+closed forms, spot-replaying members at ~2^186; my leg A decides
+membership pointwise from the defining nu2 property over full dyadic
+windows, generates members parametrically as a third route, and converts
+densities to exact integer count identities (windows a multiple of every
+modulus). Different enumeration direction, different generation method,
+different verdict primitive; a congruence-algebra bug and a pointwise
+nu2-scan bug share no failure mechanism. Exact-count agreement of the
+two routes on all five templates is itself attack evidence.
+
+**NOT ATTEMPTED** (recorded honestly, none silently narrowed):
+L167's kill itself (its (C1)–(C4) derivation, Farkas weights, P7) was
+consumed as cited, per the cite-never-re-prove law — interface fidelity
+was checked (the families, the weights' sign facts, the EVEN3X1
+convention) but the kill was not re-verified; L205's Terras construction
+(the eps_3(K) budget and its validity) was not verified — it enters (e)
+below; the logarithmic/Banach density coincidences were verified at the
+mechanism level (exact block/window counts) and re-derived in prose, not
+formalized; adaptive-schedule extensions (L167 Prop 2) are not part of
+this row and were not examined.
+
+## (e) Dependency check — live ledger at verdict-filing time, dual readings
+
+Read from the live `wiki/lemmas.md` at filing time — both from the
+verifier's isolated tree and, read-only via `git show` (no merge, rows
+only), from the commissioning parent's current tip (of 2026-07-27, a
+merge commit on the author branch, not in this repository's history);
+the two readings AGREE on all three rows: L204 proved/tier 0; L167
+proved/tier 1, not stale; L205 proved/tier 0, not stale.
+
+- **L167** (consumed, load-bearing): the MARF class, the four families,
+  (C1)–(C4), the P7 recession reduction, the Farkas weights and closure,
+  and the K = 1 compound certificate — (ii) and the verdict clauses ride
+  on all of it. Current state: tier 1 → (e) PASSES for L167 now.
+  Dual reading (in flight): if L167 is refuted or demoted before grade
+  time, (e) fails and this row goes stale regardless of this report; if
+  it holds tier >= 1, (e) holds. Note: L204's frontmatter declares
+  `depends_on: []` — the machine-read dependency field does not disclose
+  L167 (or L205) despite the statement consuming them (F3b, filed for
+  the repair; anatomy.md's card contract expects `depends_on` claim
+  ids).
+- **L205** (consumed, load-bearing for one clause): clause
+  (iv)-constructive asserts "valid relaxed certificates off
+  positive-budget sets exist (the Terras certificate family, at budget
+  eps_3(K))" and brackets the open minimal budget in (0, eps_3(K)] —
+  existence and the bracket's right end ride on L205's theorem, not
+  merely its vocabulary. Current state: tier 0 → under the checklist
+  rule ("a tier-0 load-bearing citation fails the claim's audit
+  outright") this clause FAILS (e) at the current state. Dual reading
+  (in flight): if L205 reaches tier >= 1 by grade time, (e) passes for
+  it. Definitional-only reading (for the commissioning chain to
+  classify): eps_3(K) as a QUANTITY is an explicit class density,
+  well-defined without L205's validity theorem — but the clause asserts
+  existence of valid certificates, which is consumption; I file the
+  citation as load-bearing.
+- No other row is consumed. The word/class calculus is vendored and
+  verified in-file at the pin; the L_3 enclosure enters only as
+  L_3 > 1, decided by integer comparison in both the author's and my
+  legs.
+
+## Findings roster
+
+- **F1 (refuting, machine-confirmed)**: EVEN3X1 parenthetical constants
+  false by factor 2 (slice modulus 2^(t+3) not 2^(t+2); union density
+  2^-(t_min+2) not 2^-(t_min+1)); `_proof.md` repeats it; the committed
+  evidence leg tests the z-parameter set instead of the displayed family
+  (tautological w.r.t. the defect). Repair: two constants + one
+  evidence leg enumerating {2z}.
+- **F2 (statement-level overclaim, not machine-refutable)**: (ii)'s "no
+  MARF R" quantifier carries no U-inventory fence in the displayed
+  statement; the proof covers U_PRIMARY/scale-independent U (+ the K = 1
+  compound); window-length-tuned U ride an augmentation never shown
+  AP-layered here. Repair: import L167's genericity fence into the
+  statement (one clause), or extend `_proof.md` to the augmented
+  families.
+- **F3 ((e) exposure)**: (a) L205 tier-0 load-bearing for
+  (iv)-constructive — dual reading filed above; (b) `depends_on: []`
+  fails to disclose L167/L205.
+- **F4 (cosmetic)**: `main.py` module docstring says E_g growth
+  `bitlen(x)/8`; code uses `// 4`.
+- **F5 (seed note, not a claim defect)**: the seed's frozen-artifact
+  block names `evidence/` "with its `assets/` inputs"; no `assets/`
+  exists at the pin.
+
+## Independence section
+
+- **Incoming-message check:** no incoming-message subscriptions were present at the first
+  check and at every check since; nothing was auto-wired, nothing
+  consumed; none was created before this verdict.
+- **Inbox arrivals**: no message was received at any check through
+  verdict filing; nothing was opened, replied to, or acted on; no stop
+  instruction arrived.
+- **Isolation facts** (each read from command output):
+  1. Worktree committed-clean at every check (`git status`: nothing
+     to commit); no `MERGE_HEAD`; `git log --merges` from the author
+     branch to `HEAD` prints nothing — no merge commit on this branch.
+  2. Merge-base against the parent:
+     `git merge-base` of `HEAD` and the author branch = the pin,
+     identical to the first recording — the base never moved. (The
+     parent branch itself has advanced to a tip of 2026-07-27 not in
+     this repository's history; nothing from it was merged; its
+     ledger rows were read read-only for (e) as the seed
+     directs.)
+  3. The pinned commit resolves at every check
+     (`git cat-file -e <pin>`, exit 0).
+  4. The artifact was read exclusively from committed bytes:
+     `git archive <pin> math/wall/wallb/d4_d5/L204_exclusion_ledger`
+     (and `tools`) extracted under the verifier's scratch `tmp/`, plus
+     `git show <pin>:<path>` for the L167 interface pages — never any
+     working tree.
+- **Vehicle**: this pass is an independent verification (named above),
+  not any step of the author's loop.

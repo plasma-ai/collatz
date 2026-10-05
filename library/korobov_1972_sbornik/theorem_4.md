@@ -67,7 +67,7 @@ before (27), Russian 666 / English 672) and runs through Lemma 3's
 Vinogradov-type mean value, was not read beyond those lines and is not verified.
 
 In the corpus,
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|L528's
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|L528's
 korobov_repetend_reformulation route]] records the bound as its ceiling,
 "|Σ_{x<P} e_{p^α}(a q^x)| < 3P^{1−γ/r²}, γ = 1/(3·10⁶), nontrivial only
 from P ≈ e^{M(ln τ)^{2/3}}, M ≤ 165", and the P > τ^ε remark as
@@ -75,12 +75,12 @@ from P ≈ e^{M(ln τ)^{2/3}}, M ≤ 165", and the P > τ^ε remark as
 hypotheses α > 12β, 1.5 < r < α/(8β) and the coprimality conditions are
 not stated there, and the route's "edition caveat" of a γ = 1/(2·10⁶)
 edition matches neither 1972 edition held.
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|L527's
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|L527's
 deficit_correlation_closure route]] reads the theorem at p = 3, q = 2
 (where (7) gives β = 1, since 2² − 1 = 3) as power-saving cancellation for
 {a · 2^j mod 3^k} once N ≥ exp(c (k log 3)^{2/3}); that is a derived
 reading of the bound and the threshold remark, not a printed statement.
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|L568's
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|L568's
 prime_power_conductor_frontier lead]] prices the theorem as
 equidistribution in the p = 3, k → ∞ regime, citing it through
 Shparlinski's 2016 survey.

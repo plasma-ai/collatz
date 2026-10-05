@@ -1,0 +1,494 @@
+---
+name: anatomy
+desc: |
+  The corpus law: repository layout, precise claims, free-form research,
+  evidence, verification tiers, generated views, source records, and
+  naming, followed by the Collatz-specific area names. Binding for every
+  contribution to wiki/ and library/, regardless of the tools used.
+tags: []
+sources: []
+created: 2026-07-23T11:32:25Z
+updated: 2026-09-05T00:00:00Z
+---
+
+# anatomy
+
+***
+
+`wiki/` is one mathematical wiki whose children include:
+
+- `research/` holds approaches, attempts, useful partial results, and dead ends.
+- `theory/` holds precisely stated claims, including open and refuted claims,
+  with their proofs or refutations, evidence, and independent verification.
+
+The library is a second wiki beside it: `library/` holds source digests and
+individual literature results, and the two wikis link each other through the
+wiki tool's external links (`[[../library/...]]` from `wiki/`, `[[../wiki/...]]`
+from `library/`).
+
+The distinction is purpose, not maturity: an open proposition belongs in theory;
+an approach to proving it belongs in research, even if it concerns only that
+claim. A source result has one canonical library page, linked wherever consumed.
+
+`lean/` holds the kernel corpus. `tools/` holds shared Python APIs, maintained
+commands, generators, and required checks; root `tests/` holds its test suite
+and repository-wide checks, outside the mathematical corpus. Root
+`pyproject.toml` owns packaging and check configuration, and tracked `uv.lock`
+pins the local `.venv/`. `docs/` holds repository conventions and method; none
+of its rules requires an agent harness. Optional integration instructions and
+templates have their own home under `campaign/`.
+
+The corpus on `main` and public contribution branches is timeless: it states
+what is known, why, and what remains unresolved. It carries no current
+assignments, active budgets, run logs, checkpoints, or cleanup instructions
+inherited from a previous run. Scratch and operational records belong in ignored
+repository-root `tmp/` or private runtime storage, never in corpus citations.
+Mathematical verification records and useful witnesses are durable evidence, not
+operational logs. A fresh clone must support continuing the mathematics without
+recovering someone's private runtime state.
+
+Understand material before importing it: identify its statement, scope,
+dependencies, and warranted standing, and run available executable checks.
+Reorganization preserves useful mathematical content, evidence, and
+obstructions; a substantive omission needs an explicit mathematical reason.
+Removing duplication or run administration must not erase the only explanation,
+witness, or warrant.
+
+## Claims
+
+A claim is a single, precisely stated mathematical proposition. Every claim gets
+a folder under an area in `wiki/theory/`, at any depth: thematic organizing
+subtrees are encouraged wherever related claims read as a unit. A **claim
+directory** is exactly a directory named `L<id>_<slug>` whose `_index.md`
+carries the matching `id:`. The ledger generator enforces the bijection and
+rejects mismatches or duplicates. An **organizing directory** has a plain name,
+no `id:`, and a description. Claims never nest inside claims. Reorganizing a
+subtree updates its links in the same change.
+
+```
+wiki/theory/<area>/L<id>_<slug>/
+├── _index.md          # required: metadata, statement, standing, roadmap
+├── _proof.md          # proof, when one exists
+├── _refutation.md     # refutation, when one exists
+├── <freely named>.md  # supporting mathematical pages
+└── evidence/
+    ├── main.py        # verification entry point: exit 0 = green
+    ├── util/          # claim-local Python helpers
+    ├── assets/        # exact inputs: fixtures, witnesses, frozen data
+    ├── verify/        # independent reports and runnable verification legs
+    └── output/        # ignored, reproducible run output; never committed
+```
+
+`_index.md` frontmatter carries `id` (an immutable L-number), `statement` (exact
+prose, with its conventions named), `status` (`open`, `proved`, or `refuted`),
+`tier` (0, 1, or 2; absent while open), `lean` (the claim's own Lean
+declaration, when its triple is landed; see Generated views), and `depends_on`
+(claim IDs). Coordinate new IDs with a maintainer before allocating them;
+concurrent work may use disjoint allocated blocks. An allocated ID never changes
+or gets reused, even when its card is no longer in the tree. Neither allocation
+nor verification requires a particular agent role or communication system.
+
+The optional `standing` key takes exactly one sanctioned value, `stale`: a
+refuted or no-longer-warranted premise has invalidated the claim's verification.
+The row no longer warrants its prior verified standing, though qualified
+provisional use remains available. A stale card may carry a fragment-survival
+note, with retained mathematical evidence, showing that it consumes only
+surviving fragments. That analysis is useful but does not lift the mark;
+independent re-verification of the dependent whole does. The claim's body states
+its significance, how to verify it, current standing, and roadmap. A refuted
+statement remains precise, with its reason visible.
+
+The optional `assumes` key takes exactly one sanctioned value, `compiler`: the
+claim's own Lean proof uses `native_decide`, so the axiom audit admits compiler
+axioms for it under [[compiler_trust]] after re-evaluating each one, lists them
+in the claim's row of `lean/Manifest.json`, and the card says so. It requires
+`lean` to name the claim's own `claim` or `refutation` declaration
+(`Collatz.L<n>.claim` or `Collatz.L<n>.refutation`), sits directly before
+`lean`, and is independent of `tier` and of `status`; status-to-role coherence
+stays the reference linter's job. It is dropped in the change that lands a
+kernel-only proof of the same declaration. The reference linter fails a card
+whose manifest row lists compiler axioms without the key, and a card with the
+key whose row lists none; the card's standing paragraph carries the compiler
+sentence under [[compiler_trust]].
+
+`depends_on` declares substantive consumption, neither more nor less: a row owes
+a declared edge exactly when its statement or proof consumes the cited row's
+result — never for prose context, and never in the reverse direction, where the
+cited row realizes this row's construction. The frontmatter graph is therefore
+an index, not a census: a refutation's blast-radius sweep is defined over prose
+citations — the statement and proof sites read — with declared edges as an entry
+point into the sweep, never its boundary. Decorative lineage or context recorded
+in `depends_on` is a defect the same way — it books exposure the cited sites do
+not warrant — so lineage rides labeled links or bare-id prose instead, and a
+blast-radius ruling audits the cited statement and proof sites before assigning
+exposure to any declared edge.
+
+Every claim's body carries a `## Roadmap` section describing its current
+mathematical obligations and linking relevant research. Checkbox items may mark
+held and open obligations; any suggested next steps explain what they would
+establish. Detailed approaches live in research instead of being copied onto
+claim cards. A closed claim with nothing open says so in one line.
+
+Roadmaps are rewritten in place. They do not carry assignments, run dates,
+prices, session references, or wind-down markers. Unresolved mathematical gaps
+and limitations on verification remain visible when work stops; a change of
+plans does not discharge them. When a result discharges a roadmap item or
+changes standing, reconcile the owning page in the same change: check the item,
+rewrite the limitation, and state only the tier warranted by the accepted
+record. A superseding note beside incorrect standing prose is not a repair.
+
+`_proof.md` and `_refutation.md` are reserved for claims — only propositions
+have proofs and refutations. `_proof.md` holds the claim's proof as recorded —
+on a refuted-as-stated row the original argument remains the artifact of record;
+`_refutation.md` identifies what was refuted: the statement, or a supplied
+argument. A counterexample or disproof defeats the statement; an invalid proof
+alone leaves its truth unresolved. Preserve failed-premise analyses with that
+distinction explicit. Proof and refutation records may coexist on one claim. The
+canonical proof is a judgment call; alternates live as supporting pages.
+
+## Research
+
+Research pages are free-form. Their useful content is the idea, its mathematical
+support, the obstruction or gap, and what would resolve it. They need no fixed
+headings, mandatory roadmap, promotion ladder, or harness authorization. Review
+an idea for mathematical value and search existing material before adding it;
+raw brainstorming transcripts and chronological work diaries stay in scratch. If
+an idea is already ruled out, sharpen or extend the existing obstruction instead
+of creating a duplicate page.
+
+**Lead**, **route**, and **door** remain optional descriptions: an observation,
+a developed approach, or a way into a target. Existing folders with those names
+may be retained for navigation. They are not required stages, and a funded or
+unfunded assignment never changes the mathematical category of an approach.
+Existing `open`/`dead`, `open`/`walled`/`dormant`, and `complete` status words
+can remain as compact descriptions; no research page needs that taxonomy.
+Conditionality and convention sensitivity belong in the prose.
+
+A dead end states its obstruction precisely enough to prevent rediscovery and,
+where appropriate, the condition that would justify reopening. Distinguish a
+proved obstruction, linked to its claim, from a tentative judgment. Reopening
+explains how the condition is met; it does not silently weaken or erase the old
+obstruction. Correcting a mistaken obstruction is an explicit, justified change.
+When a claim closes, reconcile research that the result settles while retaining
+independently useful ideas and refutations.
+
+A reformulation states its implication direction: equivalent, stronger, or
+weaker but informative. An unproved bridge remains an open obligation; a
+rephrasing does not acquire the target's warrant. Explain whether the idea
+weakens the problem sufficiently, imports a tool, or changes vocabulary. In the
+last case, name the concrete computation, theorem, or reduction the new wording
+enables. A missing ingredient can itself be useful research when the page says
+what must exist, what it would establish, and how one might construct it.
+
+Every sustained attack maintains an editable **proof sketch**, on its research
+page or a linked page. Scouts may discover routes before a sketch exists. The
+sketch states the precise target and scope, proposed argument, dependencies and
+gaps, and current mathematical standing. Explain how the argument would reach
+the target, including how adjacent steps compose when their conventions or
+hypotheses differ. Prose is the default; no fixed headings, graph format, or
+Lean development is required. Contributors may improve or replace the
+decomposition, and wholly new routes are welcome.
+
+A sketch distinguishes **held links**, **provisional premises**, and **gaps**. A
+held link cites its supporting argument or claim with its actual verification
+standing and scope qualifications. Distinguish an author-recorded proof from an
+assumption still lacking proof. A gap states the missing mathematics and links
+relevant research or an open claim when available. Shared provisional premises
+are normal: state them precisely in an accessible place and expose their use in
+the dependent argument. Contributors and separate lines of work may build on
+them without an audit or repeated per-use disclaimers.
+
+A composition of author-recorded proofs remains author-recorded. An argument
+using an unproved premise establishes at most an implication conditional on that
+premise; verifying the implication does not establish its antecedent. A sketch
+with unresolved gaps does not prove its unconditional target. State what the
+route does establish and what remains unsupported. Update the sketch when a
+premise changes, an argument fills a gap, or a supporting result is refuted or
+becomes stale, preserving valid conditional results and useful obstructions.
+Closing a gap, sharing a result, or drawing a complete sketch does not itself
+change a claim's tier.
+
+An argument using an inventory, witness, exceptional set, or computed data
+provides its construction or a proof of existence and of every property it
+consumes. Preserve exact data needed for computational checks. Merely naming an
+object with desired properties leaves an obligation; a valid nonconstructive
+proof does not require displaying every element. Precise results of independent
+value receive claim pages in theory, linked from the research that uses them;
+speculation itself carries no claim tier.
+
+Topic-specific probes live with the research in `evidence/`, under the evidence
+contract below. A probe checking an obstruction exits successfully when the
+stated obstruction holds. Such probes are run when their mathematical content is
+assessed; their presence does not make every exploration a global gate. Shared
+or reusable maintenance helpers belong in `tools/`.
+
+## Evidence
+
+`main.py` is deterministic, states what it checks, exits nonzero on failure, and
+documents expected runtime. Offer `--quick` when a full run is expensive; the
+default run is the full check. Every asserted clause needs a proof or evidence
+of explicitly stated scope. Each computational check must test the property it
+claims and fail when its specified obligations fail. A clause outside that
+coverage remains unsupported by the check; a finite computation proves a broader
+claim only through a justified reduction. Preserve independent mathematical
+arguments for noncomputational results; do not manufacture code to stand in for
+a proof. Tautological checks warrant nothing.
+
+Every file in `evidence/` has a defined home:
+
+- `util/` contains Python helpers.
+- `assets/` holds exact inputs read by the checker: fixtures, frozen data,
+  witnesses, useful finite coverage, or partial constructions. Inputs are part
+  of the mathematics and open to a verifier's scrutiny, even when generated by
+  an earlier search. Preserve the actual data and its scope, not just a prose
+  description or success summary. A committed input is identified by its path; a
+  checker does not pin it by byte hash unless the pin is on the closed gold list
+  under 'Gold pins' in the
+  [[verification#collatz-specific|verification contract]]. The other values the
+  identity binding convention admits are tool data, the listed expected digests
+  of objects a program recomputes, and an external source's commit where a
+  record relies on that exact content, as that contract lists them; a held paper
+  or upstream archive carries no SHA-256 line on its source card, since Git LFS
+  records the size and SHA-256 of every held PDF and every file over 1 MB in its
+  pointer and a smaller held file is identified by its path. Generated views
+  keep whatever their tooling writes; any other 64-hex digest in the tree is a
+  pin, legal only when the gold list names it and the page that holds it states
+  its reason — a new pin is added to the list in the change that lands it.
+- `output/` contains only disposable files generated by a run. It is ignored and
+  never committed. Captured terminal output and cached success summaries carry
+  no evidentiary weight.
+- `verify/` holds independent assessments and runnable verification legs,
+  governed by [[verification|the independent verification contract]]. It is not
+  a home for commissioning budgets, inbox transcripts, or process logs.
+
+A claim's independent verification legs are alternative derivations or
+constructions made by a fresh-context verifier. Computational legs follow the
+same executable contract as `main.py`: deterministic, with failure reported by a
+nonzero exit. Noncomputational legs retain the mathematical derivation and
+attacks. These are frozen records, not continuously gated checks; the evidence
+command (`collatz evidence`) runs the computational legs in its reports, which
+gate nothing. Re-run relevant computational legs when assessing their content
+and for promotion, re-verification, and removal of a stale mark.
+
+Verification legs are **maintained, never re-derived**: mechanical maintenance
+of paths, filenames, comments, or self-containment is legal and listed on the
+record's index page; the substantive checks are not quietly changed. A changed
+check is a new leg, or the old leg is explicitly retired. Preserve the exact
+audited subject and its attribution. A leg names the paths it audited and the
+date; it carries no commit and no hash list of the files it read, since a
+history reset removes the commit and a hash list breaks under the mechanical
+maintenance this paragraph permits. Every input the leg needs to rerun stays in
+durable assets, or the leg is marked historical, naming the date of the text it
+read. Never relabel a repaired statement as the subject of an earlier audit.
+Wiki-generated `_index.md` cards are tool-owned and exempt from the
+evidence-file layout rule.
+
+Where two or more independent probes carry a claim, use per-probe subdirectories
+under `evidence/`, each following this contract. The top-level `main.py`
+aggregates every probe and fails if any fails. Keep the probes independent and
+their required inputs available.
+
+A gate that reads cached artifacts instead of rerunning the computation it
+vouches for is defective. Re-execute the relevant generators and read their
+outputs; exit 0 over stale summaries certifies nothing. A checker may validate a
+retained mathematical witness instead of repeating its discovery search, but
+must establish the property actually claimed from that witness. If several
+drivers print the same named constant, rerun every affected driver when its
+statement or calculation changes and reconcile contradictory outputs. A
+successful exit code alone does not establish agreement.
+
+## Tiers
+
+Tier is the kind of scrutiny a claim has survived, warranted by this tree alone:
+
+- **2:** the named Lean declaration exists here, passes the axiom audit
+  (`propext`, `Classical.choice`, `Quot.sound`, and the compiler axioms
+  `native_decide` mints, each re-evaluated by the audit and recorded on the card
+  as `assumes: compiler`; no `sorry`, no custom axiom), and faithfully renders
+  the claim's whole statement, confirmed by an independent whole-statement
+  fidelity audit under [[verification|the verification contract]]: a
+  fresh-context review graded by a separate fresh-context grader, each given
+  only its assignment, with the clean-checkout Lean gate run by a non-author at
+  promotion, its report of any compiler axioms cited in the acceptance. The
+  grader asserts the tier; where a separate decision record applies the grader's
+  accepted judgment, that record asserts it — its decider is a non-author
+  distinct from author, reviewer and grader, it cites the grade and the clean
+  gate, and whoever files it supplies no tier assertion. The warrant is bound to
+  the Lean tree that the dated clean gate checked, keyed to the build inputs
+  under `lean/`, and carries forward over later changes to them while the
+  ordinary gate passes and the claim's statement is unchanged in meaning, the
+  carry-forward rule of [[verification]] "Exact subjects and durable evidence";
+  a change to the statement's meaning (its declaration, a definition it reaches,
+  its manifest row over every field both rows carry except `module`, or the
+  card's statement field) ends coverage of the new tree until the claim is
+  re-graded. A later change to the build inputs does not by itself lower the
+  card: the tier field keeps the tier the warrant established, the card names
+  the dated gate, and a change that ends coverage is listed on the card by date
+  with what it touched until a grade or decision for the claim re-binds the
+  warrant. A record's own validity condition governs: when a condition it states
+  ("holds only while", "takes effect only when", "falls if", or a condition on a
+  premise's tier) fails, its assertion is not in force and the card states what
+  its other retained records warrant; only a grader can waive a grader's
+  condition, except where the carry-forward rule governs a later change to the
+  Lean build inputs, or a change touches only Markdown, license texts or
+  attribution records under `lean/`, or only comments in a Lean file. A card
+  promoted under an earlier wording keeps tier 2 only if its records meet the
+  tier law as it stands.
+- **1:** the claim survived independent, fresh-context adversarial verification
+  charged to refute it.
+- **0:** the claim is recorded by its author.
+
+Never assert a tier the tree cannot warrant. Never promote your own work. A Lean
+declaration proving only a fragment is a **partial kernel warrant**: the claim
+keeps its evidence-earned tier and its standing prose explicitly names the
+covered scope. A populated `lean` field is not whole-statement coverage.
+
+A locally rebuilt, kernel-replayed external formal proof whose whole statement a
+graded fresh-context review found faithful counts as documented independent
+acceptance of that external result. It confers no tier on a repository claim
+unless the proof is landed in the accepted Lean closure under the tier law.
+
+Independent review is commissioned only when pivotal mathematical uncertainty
+plainly threatens substantial wasted downstream effort on a credible route to a
+meaningful result. A promising route, candidate gap closure, or reuse makes a
+statement eligible for review; none is an automatic trigger. Shared provisional
+work keeps its explicit dependencies and inherited qualifications without
+creating an audit requirement. Dedicated formalization follows independent
+mathematical verification; Lean may be used earlier when it helps discovery. A
+proof or disproof of the target problem must receive whole-conclusion
+independent scrutiny before it is presented as an accepted solution, and a
+solution resting on a compiler-assumed proof says so where it is presented and
+owes the kernel-only pass under [[compiler_trust]]. Intermediate complete
+arguments may be retained as author-recorded proofs without automatically
+commissioning review. The [[verification|independent verification contract]]
+distinguishes focused reviews for research decisions from whole-statement audits
+that warrant a tier.
+
+## Generated views
+
+`wiki/lemmas.md` (the ledger) is generated from claim frontmatter — hand-written
+sources, generated views; the gate is regenerate-and-diff-empty.
+`wiki/standing.md` is a second generated view of the same frontmatter — the
+compact standing table (readable claim name, area, status, tier, Lean
+declaration) without the statements, regenerated by the same `collatz ledger`
+run. On the Lean side there is no hand-maintained roster: `lake exe audit` walks
+every declaration in the corpus (axiom hygiene has no opt-out and no silence),
+checks the claim surface (`Collatz.L<id>.statement` / `.claim` / `.refutation`),
+and emits `lean/Manifest.json`, committed and freshness-checked. Each manifest
+claim row records `depends` — the kernel dependency check: the ids of the other
+claims whose namespace constants the claim triple's proof closure reaches — and
+the reference linter gates every recorded id against the claim page's
+`depends_on`, so a page always discloses what its kernel proof rides on — and
+`compiler`: the compiler axioms `native_decide` minted in the triple's closure,
+each with its minting declaration and module, which the reference linter joins
+to the card's `assumes: compiler` in both directions. A claim's `lean:` field
+names a fully qualified declaration in that claim's own namespace
+(`Collatz.L<id>.*`) — the cell certifies the claim's own
+statement/claim/refutation triple and never points into another claim's
+namespace or at a declaration outside every claim namespace; a card whose
+statement is kernel-held only by an interior theorem of another claim, or only
+by a disclosed fragment landed outside its own namespace (a vocabulary landing),
+leaves the cell empty and names the holding declarations in its standing prose.
+The reference linter's forward check verifies the pin against the manifest for
+tier-2 claims only — an own-namespace pin on a claim below tier 2 that names no
+surfaced declaration (a partial-warrant pin) is not covered by the forward check
+and rests on source grep — while a claim that surfaces in the manifest has its
+pin gated by the backward check at any tier, which enforces the own-namespace
+rule for surfaced claims; the rule binds unsurfaced pins by the same law even
+though only source grep can check them. Generated files carry whatever their
+tooling writes, including the manifest's statement fingerprints; they are never
+hand-edited and never cited by digest — cite a generated view by name, with the
+date it was read.
+
+## Library cards
+
+The library organizes sources in folders, with a source digest in `_index.md`
+and individual lemma or theorem pages where useful. Preserve original result
+labels in their filenames and headings. The source digest links its result
+pages; a result has one canonical statement and proof discussion, linked from
+its consumers rather than duplicated. A held source file — a downloaded paper or
+an upstream archive — is described on its source card (`_index.md`) by what it
+is, the URL it was fetched from, the retrieval date where known, and the license
+or usage terms observed for it: a `license` frontmatter term per held file, with
+the place the term was read stated in the card's text (`library/_index.md`
+"Holding policy" gives the vocabulary). The card carries no SHA-256 line: Git
+LFS records the size and SHA-256 of every held PDF and every file over 1 MB in
+its pointer, a smaller held file is identified by its path, and result pages and
+consumers link the source card instead of repeating its provenance. A
+bibliography entry or a held PDF does not imply that all of its results have
+been extracted or verified.
+
+Authored library pages are the corpus's own exposition of a source, never a copy
+of it. A result page states the result in the corpus's own words, keeping the
+source's hypotheses, quantifiers and parameter ranges, and gives a proof pointer
+or a sketch written here; it does not transcribe the source's proof. A quotation
+is short, marked as one, attributed to its page, and used only where the exact
+wording matters: a definition, a conjecture as posed, a phrase whose reading is
+disputed. Digests and hook sentences follow the same rule. The held PDF, and a
+transcription kept beside it as a reading aid, are the only files that carry the
+source's text.
+
+Conversion sidecars sit beside the PDF. An arXiv source may carry `.arxiv/` (the
+fetched source at the held version), `.tex/` and `.html/` (its extracted source
+and rendered pages) in its folder, tracked as pulled bytes with binaries in LFS
+and never edited; `.convert/` holds the converter's working output; git tracks
+only its records there (each work's state file, ledger, review notes and repair
+page payloads), through the managed block `mdconvert ignore` writes into the
+library's `.gitignore`, and leaves the renderings to a local pass. What is
+tracked is plain text and, like the canonical `author_year_slug.md` beside it,
+kept out of the library wiki by the exclude patterns in
+`library/.wiki/settings.json` and landed byte-exact: pre-commit's rewriting
+hooks skip the canonical and `.convert/`. The converter writes one canonical
+`author_year_slug.md` beside each PDF: a faithful conversion of the paper, the
+one place the paper's own words are kept in full, distinct from the card and
+result pages written in the corpus's own words. A hand-made transcription
+already at that name is kept as it stands.
+
+Each source digest in `library/` carries a **read status** identifying which
+statements the corpus consumes and at what depth: **unread** means the consumed
+statements have not been checked against the primary text; **claims checked**
+means their hypotheses and statements were read clause by clause; **proof
+partially verified** means the proofs of some of the consumed statements, or
+named parts of them, were checked, with links to those checks and a statement of
+what remains unchecked; **proof verified** means the proofs of the consumed
+statements were checked, with links to those checks. Each source digest records
+the read status of the statements the corpus consumes; a consumed statement with
+no recorded read status is an open prior-art debt. A consumer of a merely
+claims-checked result discloses that limitation where it uses it. A result page
+can refine the source digest's coverage; it must not imply more coverage of its
+source than the record establishes.
+
+## Naming
+
+Use underscores, never dashes. Authored file and folder names carry no commit or
+digest; tool-owned names under `.convert/` are tool data. A record folder is
+named by its role, with ordinals in subject order where one owner holds several
+(`statement_fidelity/`, `statement_fidelity_2/`). Claim IDs are `L<n>`,
+immutable and never reused; claim-shaped names belong only to claim directories
+in theory.
+
+Wikilinks resolve within one wiki root. `research/` and `theory/` share the
+`wiki/` root, and `library/` is its sibling root; links between the two use the
+wiki tool's external form (`[[../library/...]]`, `[[../wiki/...]]`), and other
+cross-root references use relative Markdown links, checked by the reference
+linter. Links woven between claims, literature, and research state why the
+target matters. A claim mentioned as a **bare ID**, with no linked proof-chain
+edge, supplies reading or interpretive context; any substantive consumption must
+still be disclosed in `depends_on` and explained in the proof. Committed content
+never depends on a machine-local path, a private session artifact, or a file
+absent from the repository, and it names a committed file by path and date,
+never by commit or digest.
+
+## Collatz-specific
+
+The rules below are specific to this repository and hold in addition to the
+shared text above; a sentence that differs from the shared text says that it
+governs here.
+
+The mathematical areas include `g0_cycles`, `g1_tower`, `g2_divergence`, `wall`,
+`models_computation`, and `spine_potential`. Before 2026-09-05 the same areas
+lived directly under the mathematics root as `<area>/`, theory and research
+together; a record dated before then names such paths under the root's name of
+its day, `math`, which resolve today under `theory/<area>/` or
+`research/<area>/`, and this sentence stands as the record of that move for
+every page that names such a path.

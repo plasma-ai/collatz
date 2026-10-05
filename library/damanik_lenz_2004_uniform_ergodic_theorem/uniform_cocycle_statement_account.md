@@ -235,7 +235,7 @@ published edition and any changes between editions remain unexamined.
 ## Prospective counting-cocycle use
 
 The “natural route” paragraph of
-[[../math/research/models_computation/m3_survival_upper_bound_l498/doors/limit_existence/_index|L498's
+[[../wiki/research/models_computation/m3_survival_upper_bound_l498/doors/limit_existence/_index|L498's
 limit-existence door]] describes a fixed pair of nonnegative matrices read
 off a two-cell partition and proposes a uniformity argument along a
 particular orbit. This is a prospective motivation for the source account.

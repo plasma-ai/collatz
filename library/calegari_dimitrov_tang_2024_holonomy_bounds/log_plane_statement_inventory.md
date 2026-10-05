@@ -145,7 +145,7 @@ re-check and any proposed consumer implication remain unresolved.
 
 
 **Consumer context.** The holonomy-program bullet in
-[[../math/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 source-sharpening inventory]] (lines 115–121 in the source record) names
 arXiv:2408.15403 as a potential future sharpening source and leaves the
 full-development re-check open. That citation supplies the question for this

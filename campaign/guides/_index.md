@@ -70,6 +70,6 @@ provisional collaboration. [[principles]] gives the judgment behind those
 defaults. Read [[verification]] when commissioning or grading an independent
 audit, and [[templates]] when changing or tailoring a station.
 
-The [repository guidance](../../wiki/_index.md) owns corpus conventions and
+The [repository guidance](../../docs/_index.md) owns corpus conventions and
 scientific standing, independently of Fractal. These guides contain reusable
 procedures, never an active commission, budget, assignment, or run record.

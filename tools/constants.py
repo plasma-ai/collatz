@@ -16,16 +16,16 @@ LEDGER_FILE = 'lemmas.md'
 #: generated claim standing view filename, at the math root
 STANDING_FILE = 'standing.md'
 #: math wiki root directory name, at the repository root
-MATH_DIR = 'math'
+MATH_DIR = 'wiki'
 #: precise claims live in this child of the mathematics wiki
 THEORY_DIR = 'theory'
 #: the library of held sources, a sibling of the mathematics wiki at the repository root
 LIBRARY_DIR = 'library'
 #: the depth of a card's folder below the library (1: ``library/<slug>/_index.md``)
 LIBRARY_CARD_DEPTH = 1
-#: wiki roots checked by the repository gate, the library and the campaign
-#: guidance included
-WIKI_ROOTS = (MATH_DIR, LIBRARY_DIR, 'wiki', 'campaign/guides')
+#: wiki roots checked by the repository gate: the mathematics wiki, the
+#: library, the conventions root docs/ and the campaign guidance
+WIKI_ROOTS = (MATH_DIR, LIBRARY_DIR, 'docs', 'campaign/guides')
 #: lean corpus manifest path, relative to the repository root
 LEAN_MANIFEST = 'lean/Manifest.json'
 

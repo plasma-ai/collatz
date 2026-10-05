@@ -159,30 +159,30 @@ consumed, and only its labels and headings were read.
 
 The corpus consumes the paper on research pages only, as a published
 reformulation that supplies no mechanism.
-[[../math/research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|L66's
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|L66's
 mori_reducing_subspaces lead]] is its home: it states T_1 and T_2, records
 the equivalences of Theorem 4.2.7 and Theorem 4.3.10 and the sufficiency
 of Corollary 4.1.3 at their printed strengths, and reads the range shift
 e_n → e_{3n+1} as the place where the +1 survives. Its siblings
-[[../math/research/wall/foundations/no_affine_linearization_l66/leads/covariance_flip_no_go/_index|covariance_flip_no_go]]
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/covariance_flip_no_go/_index|covariance_flip_no_go]]
 and
-[[../math/research/wall/foundations/no_affine_linearization_l66/leads/aadic_duality_orbit_transport/_index|aadic_duality_orbit_transport]]
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/aadic_duality_orbit_transport/_index|aadic_duality_orbit_transport]]
 cite Lemma 4.2.2 as identifying the reducing-subspace lattice of the
 concrete representation with the orbit partition, a reading qualified in
 the read status below;
-[[../math/research/wall/foundations/no_affine_linearization_l66/leads/atom_count_reference/_index|atom_count_reference]]
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/atom_count_reference/_index|atom_count_reference]]
 names "the cycle stratum of Mori irreducibility". In L526's collection,
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction/_index|one_object_reduction]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction/_index|one_object_reduction]]
 (demand D1 and the D1 → D3 translation),
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/_index|d1_d3_orbit_partition_enrichment]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/_index|d1_d3_orbit_partition_enrichment]]
 and
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/banach_tarski_gating_protocol/_index|banach_tarski_gating_protocol]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/banach_tarski_gating_protocol/_index|banach_tarski_gating_protocol]]
 repeat the Lemma 4.2.2 reading as recorded on the covariance-flip lead;
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|tight_groupoid_localization]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|tight_groupoid_localization]]
 describes T_1 and T_2 as the l^2 representation of the odd germ
 n → 3n + 1 and the even germ n → n/2 in Mori's normalization and leaves
 the irreducibility equivalence "on the Mori card at its own grade"; and
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/schreier_spectral_measure/_index|schreier_spectral_measure]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/schreier_spectral_measure/_index|schreier_spectral_measure]]
 notes that Mori's own operators act on l^2(N) while its Cuntz–Li form
 lives on l^2(Z). No theory page consumes the paper. The nearest shelf
 neighbor is

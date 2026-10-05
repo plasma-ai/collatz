@@ -1,7 +1,7 @@
 /-
 Collatz/Wall/L213_LastLetterShift/Proof.lean -- proof of claim L213
 (last-letter shift), per the card's proof page
-(math/theory/wall/chains/L213_last_letter_shift/_proof.md).
+(wiki/theory/wall/chains/L213_last_letter_shift/_proof.md).
 
 Lemma L(i): sufficiency is the completion-congruence bank
 (Wall/Common's `dvd_two_pow_add_one`); necessity is oddness mod 3

@@ -123,7 +123,7 @@ sources retain the complete ordinary-time estimate of
 
 ## Native arithmetic interface
 
-[[../math/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]
+[[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]
 names the coefficient `Collatz.L715.densityConstant : ℚ` and the threshold
 `Collatz.L715.cutoff : ℕ`. Their
 [Constants.lean](../../lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Constants.lean)

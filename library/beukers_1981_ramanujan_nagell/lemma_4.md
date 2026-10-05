@@ -49,7 +49,7 @@ vanished for both, (G H* − G* H)(δ/w) would vanish, which Lemma 4 forbids;
 the same step recurs on page 406 in the proof of Theorem 5.
 
 In the corpus
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|the
 pair_rigidity_saturation route]] names the lemma within "Lemmas 4/6/8: the
 2-adic gap principle and Padé determinant", among the printed costumes of
 its cross-d rigidity engine in a survey-level novelty pass; the label names

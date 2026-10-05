@@ -17,7 +17,7 @@ These routes organize reading around a mathematical task. The source cards
 record edition and read depth; this page neither verifies their proofs nor
 asserts the proposed Collatz applications. An attack can adopt a bridge as an
 explicit provisional premise, test it, or replace it. Existing corpus targets
-in [[../math/research/frontiers|research frontiers]] provide useful destinations without
+in [[../wiki/research/frontiers|research frontiers]] provide useful destinations without
 restricting the choice of strategy.
 
 ## From an ensemble theorem to arithmetic exceptional sets
@@ -69,7 +69,7 @@ Start with the
 for the strict-prefix language, the shortcut-map convention, and the
 distinction between length and weight counts. Its selected primary HTML
 matches the positive-weight definitions used in the
-[[../math/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival argument]];
+[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival argument]];
 the exact v2.1 PDF comparison remains open. Existence of a positive cyclic
 rotation gives the cycle bound; uniqueness is unnecessary and false in
 general. The empty word must be handled separately when forming a
@@ -89,28 +89,28 @@ The
 [[caravenna_2005_positive_local_limit/theorem_2|Caravenna lattice statement]]
 does accommodate a translated lattice, but its stated additive error does
 not supply the bounded-height estimate needed after tilting. The
-[[../math/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/positive_walk_toolkit|direct ballot and renewal toolkit]]
+[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/positive_walk_toolkit|direct ballot and renewal toolkit]]
 proves that estimate using shifted minima and three independent blocks.
 Its
-[[../math/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/renewal_profiles|renewal law]]
+[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/renewal_profiles|renewal law]]
 identifies the complete excess distribution and both phase profiles.
 The
-[[../math/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/phase_transfer|first-crossing phase transform]]
+[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/phase_transfer|first-crossing phase transform]]
 composes the weight/length dictionary with those profiles, including the
 reversed one-sided convention and the exceptional empty-seed mass.
 
 For explicit constants, the
 [[robbins_1955_stirling_formula/_index|Robbins factorial remainder bounds]]
 feed the
-[[../math/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/effective_bounds|finite-to-infinite coefficient estimate]].
+[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/effective_bounds|finite-to-infinite coefficient estimate]].
 Exact finite checks then yield all-length upper constants, a uniform
 endpoint tail, and boundary mass. The lower binomial argument separately
 gives the rational floor $(193/100)^{k-23}$.
 
 The
-[[../math/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/fluctuations|phase refinement]]
+[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/fluctuations|phase refinement]]
 and
-[[../math/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/arithmetic|affine arithmetic connection]]
+[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/arithmetic|affine arithmetic connection]]
 show what the count preserves and what additional input descent needs.
 They remain author-recorded derivations. Source attribution, a matched
 application, and independent verification are distinct forms of support.

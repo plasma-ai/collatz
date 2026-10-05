@@ -26,7 +26,7 @@ The snapshots are kept with `.txt` appended to each filename; they are the
 reviewed text apart from the held PDF's digest, dropped from the provenance
 lines of the source card and the extraction. The held PDF is the one on the
 source card. The consumer
-`math/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` at
+`wiki/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` at
 the reviewed revision was byte-identical to that file as it stood on
 2026-09-11T08:21:13Z, and on 2026-10-03 the file was still byte-identical to
 that text. The decision belongs to those exact source records and source-facing

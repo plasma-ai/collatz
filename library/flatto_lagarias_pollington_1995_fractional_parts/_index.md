@@ -112,38 +112,38 @@ records Z_{3/2}(s, s + 1/3) = ∅ for s = 0, 1/6, 1/3, 1/2 and 2/3.
 
 The corpus consumes the paper as a method quarry and a calibration, never
 as a lemma. The primary consumer is
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|the mahler_sparse_decoupling lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|the mahler_sparse_decoupling lead]]
 with its
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/evidence/_index|evidence index]],
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/evidence/_index|evidence index]],
 which identifies the size recursion d_{i+1} = ⌈3d_i/2⌉ of
-[[../math/theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|the L34 ghost]]
+[[../wiki/theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|the L34 ghost]]
 with F_{3/2}, reads the decoupling (pages 127–128), Theorem 1.1's count,
 Theorem 1.2's partial band and the (1.2) spread statement, and records
 that (1.2) does not transport (archimedean oscillation, where the horn
 needs 2-adic depth at sparse times) while the method's carry sign-site
 might.
-[[../math/theory/g1_tower/L696_doubling_ladder_mahler_class/_proof|L696's proof]]
+[[../wiki/theory/g1_tower/L696_doubling_ladder_mahler_class/_proof|L696's proof]]
 names that lead's "Mahler" (Z-numbers, this paper) as a different Mahler
 from its own, with no perimeter overlap. Calibration hooks:
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/valuation_axis_ceiling/_index|valuation_axis_ceiling]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/valuation_axis_ceiling/_index|valuation_axis_ceiling]]
 lists Mahler/Flatto–Lagarias–Pollington carry rigidity among the
 all-points rigidity families that consume integrality;
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/reformulation_quarry_census/_index|reformulation_quarry_census]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/reformulation_quarry_census/_index|reformulation_quarry_census]]
 files the ‖(3/2)^n‖ genre as the wrong completion (archimedean bounds);
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
 names the paper's ×(p/q) orbit-gap bounds as the register its Theorem W
 reformulation of P5 lands in;
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/growing_depth_offset_window/_index|growing_depth_offset_window]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/growing_depth_offset_window/_index|growing_depth_offset_window]]
 cites the paper only as one of the bodies that lead lumps into a single
 Mahler-3/2 register, and does not presume that one published statement
 family covers both its G1 door and the g2p door;
-[[../math/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index|dual_completion_demand_law]]
+[[../wiki/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index|dual_completion_demand_law]]
 names the 1/3 corridor (displays (1.1)–(1.2)) as a published row its
 schema does not improve;
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_a_mod8_branch_criterion/_index|gap_a_mod8_branch_criterion]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_a_mod8_branch_criterion/_index|gap_a_mod8_branch_criterion]]
 records that its residual is Z-number shaped but not a Z-number
 condition, so these results do not apply as stated; and
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/seed_support_end_to_end_map/_index|seed_support_end_to_end_map]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/seed_support_end_to_end_map/_index|seed_support_end_to_end_map]]
 cites the oscillation results as not transferring to its lacunary
 staircase. The
 [[mahler_1968_powers_three_halves/_index|Mahler 1968 card]]

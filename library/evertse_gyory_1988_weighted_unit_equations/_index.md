@@ -100,15 +100,15 @@ and Γ any subgroup of C* of finite rank, replacing Lemma 1 by Laurent's
 version.
 
 The corpus consumes Theorem 1 as a qualitative precursor, never as a number.
-[[../math/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's uniform-count
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's uniform-count
 import row]] states it in its own letters F, G (to keep ESS's K, Γ free) as
 the coefficient-uniform bound C_1(n, G), records that it is not explicit for
 n > 2, and never substitutes it for the ESS constant; the row's evidence
 checks its own arithmetic and does not read the copy.
-[[../math/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580's bounded-bank
+[[../wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580's bounded-bank
 S-unit exclusions]] list the paper as the cross-check of the weighted
 formulation, and
-[[../math/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_proof|L580's proof page]]
+[[../wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_proof|L580's proof page]]
 cites it beside the 1984 import for the step that absorbs fixed coefficients:
 page 330's attribution sentence is the printed cross-check, reading the 1984
 finiteness as covering the weighted equation (1), while the formal Lemma 1 on
@@ -116,13 +116,13 @@ page 336 is unweighted, so the weighted finiteness rests on absorbing the
 coefficients into the group or the place set; the paper prints the group version
 on page 342 (proof of Theorem 3), and the consumer takes the place-set version
 itself. On the research side,
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|the
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|the
 evertse_primary_pass lead]] quotes Theorem 1 verbatim from page 331 of the
 copy it read as the first printed count upgrade of the 1984 finiteness;
-[[../math/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
+[[../wiki/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
 bounded-type hop-ceiling route]] names it with ESS 2002 as the count context
 (how many exceptional hops per pair) beside its own size bounds; and
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/cycle_lineage_prior_pass/_index|the
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/cycle_lineage_prior_pass/_index|the
 cycle-lineage prior pass]] sweeps it as a node of the reverse-citation
 graph. The explicit successor is held on
 [[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|the

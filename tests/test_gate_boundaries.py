@@ -23,13 +23,13 @@ __all__ = [
 
 # seed ordinary repository surfaces
 _FIXTURE_CONTENT = {
-    'math/_index.md': '# Mathematics\n',
+    'wiki/_index.md': '# Mathematics\n',
     'library/_index.md': '# Library\n',
-    'wiki/_index.md': '# Conventions\n',
+    'docs/_index.md': '# Conventions\n',
     'tests/test_root.py': 'def test_root():\n    assert 2 + 2 == 4\n',
     'tools/__init__.py': '"""Fixture package."""\n',
     'tools/probe.py': '"""A checked example.\n\n>>> 2 + 2\n4\n"""\n',
-    '.pre-commit-config.yaml': 'exclude: ^math/\nrepos: []\n',
+    '.pre-commit-config.yaml': 'exclude: ^wiki/\nrepos: []\n',
 }
 
 
@@ -130,8 +130,8 @@ def test_gate_collects_root_tests_and_doctests_without_evidence(
     )
     for name in (
         'evidence/test_never_collect.py',
-        'math/theory/fixture/evidence/test_never_collect.py',
-        'math/theory/fixture/evidence/probe.py',
+        'wiki/theory/fixture/evidence/test_never_collect.py',
+        'wiki/theory/fixture/evidence/probe.py',
         'scripts/test_never_collect.py',
     ):
         _write(repository / name, sentinel)
@@ -181,7 +181,7 @@ def test_precommit_covers_all_git_working_files_in_bounded_batches(
     _write(repository / 'ignored.py', '# ignored\n')
     # the mathematics wiki never reaches a hook: the configuration excludes it
     expected = {*_FIXTURE_CONTENT, 'pyproject.toml', '.gitignore', 'tracked.py'}
-    expected.discard('math/_index.md')
+    expected.discard('wiki/_index.md')
     for number in range(205):
         name = f'scripts/helpers/helper_{number:03d}.py'
         _write(repository / name, '# new before staging\n')
@@ -252,7 +252,7 @@ def test_lean_receipt_follows_the_prospective_lean_tree(
     }
     assert launcher_runs == [lean_repository / 'lean']
     # a change outside lean/ and Lake runtime under lean/.lake leave the tree alone
-    _write(lean_repository / 'wiki' / 'notes.md', '# Notes\n')
+    _write(lean_repository / 'docs' / 'notes.md', '# Notes\n')
     _write(lean_repository / 'lean' / '.lake' / 'build' / 'Basic.olean', 'rebuilt\n')
     leg = _lean(run_gate(lean_repository, lean_if_changed=True, precommit=False))
     assert leg.state == 'SKIPPED'

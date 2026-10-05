@@ -36,7 +36,7 @@ of 2026-09-11, with `.txt` appended to the Markdown filenames:
 
 - `library/stewart_2013_divisors_lucas_lehmer/_index.md` (the source
   digest, 87 lines) and `theorem_1.md` (145 lines), both read in full;
-- `math/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`,
+- `wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`,
   lines 455–470, as `_index.md.lines-455-470.txt`: the assessed source-facing
   prefix is lines 455–466 and lines 467–470 are unassessed context.
 
@@ -65,7 +65,7 @@ Display (8) was assessed only for its distinct label, location and bounded
 object; its truth, derivation and separate threshold conclusion are excluded.
 
 The sole consumer is
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index|the
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index|the
 periodic conductor order import lead's qualified Stewart citation]]. At the
 reviewed pin, lines 455–466 are the assessed source-facing prefix. Lines
 467–470, including the completion of the sentence crossing the boundary, are

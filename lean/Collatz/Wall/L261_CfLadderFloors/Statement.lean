@@ -5,7 +5,7 @@ chained defect certificate, the quasi-cycle value cap, the CF
 ladder of log2(3), the per-scale Theorem-Z kills, and the
 sign-asymmetry datum).
 
-Wiki claim: math/theory/wall/wallb/d1/L261_cf_ladder. The card's statement
+Wiki claim: wiki/theory/wall/wallb/d1/L261_cf_ladder. The card's statement
 field packages: THEOREM B (the sign law by formula -- every
 periodic core is -c_w/D with odd denominator dividing D, negative
 exactly on the supercritical side at c = +1 and positive there

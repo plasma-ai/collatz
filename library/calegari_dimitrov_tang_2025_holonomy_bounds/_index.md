@@ -39,13 +39,13 @@ arXiv:2510.04156v1 (2025; 20 pp.). Survey-and-extensions paper on the
 holonomy-bound method behind the authors' recent irrationality results
 (the Apery-limit program), aimed at effective Diophantine approximation.
 Consumed as a named candidate:
-[[../math/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 sources_and_sharpening ledger names this arXiv id in its holonomy
 program row -- examined, excluded for now (no named (mu, kappa, q0)
 for the (ln 2, ln 3) plane), and charged "re-check when the full
 development lands"]]; any effective mu < 14.3 extracted from this
 machinery would propagate through
-[[../math/theory/g1_tower/L328_rhin87_effective_measure/_index|L328's anchored depth
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328's anchored depth
 law]] into the corpus's cycle bounds.
 
 Read status: unread — no theorem of this survey is consumed; the

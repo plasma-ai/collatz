@@ -63,7 +63,7 @@ Theorem 1's completion of the argument uses properties 1° and 2° of T_τ, whic
 involve the least non-negative residue h′ of h_2 − h_1 modulo m′.
 
 In the corpus,
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|L528's
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|L528's
 korobov_repetend_reformulation route]] is built on this identity, stated
 there as "occurrences of a designated digit block in the base-q repetend
 of a/D are identically visits of the ⟨q⟩-walk to a residue window mod D"

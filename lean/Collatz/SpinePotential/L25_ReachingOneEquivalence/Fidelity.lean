@@ -2,7 +2,7 @@
 Collatz/SpinePotential/L25_ReachingOneEquivalence/Fidelity.lean --
 statement-fidelity suite for claim L25 (map bridges).
 
-Wiki statement (math/theory/spine_potential/L25_reaching_one_equivalence):
+Wiki statement (wiki/theory/spine_potential/L25_reaching_one_equivalence):
 "for every integer n >= 1 the following are equivalent: (i) the
 C-orbit of n contains 1; (ii) the T-orbit of n contains 1; (iii) the
 Syr-orbit of odd(n) contains 1. Corollary (certificate transfer): if

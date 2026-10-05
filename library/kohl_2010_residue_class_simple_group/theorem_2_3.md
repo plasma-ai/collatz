@@ -46,7 +46,7 @@ transposition τ_{1(2),0(2n)} has multiplier and divisor n, no finite set
 of generators suffices.
 
 In the corpus,
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's ambient_class_transposition_sandwich lead]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's ambient_class_transposition_sandwich lead]]
 reads "the larger CT(Z)" as countable, simple and not finitely generated,
 the last through this theorem as cited by
 [[kohl_2017_collatz_groups/_index|Kohl (2017)]]; the finite

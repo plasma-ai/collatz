@@ -72,7 +72,7 @@ integers. These two source formulations are retained separately.
 
 ## Corpus use and boundary
 
-[[../math/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index|L171
+[[../wiki/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index|L171
 uses this definition as attribution for its function f_C]]. Its quoted
 formula agrees literally with the second line of the source display, apart
 from naming the function f_C instead of f. Its odd branch $(3n+1)/2$ and

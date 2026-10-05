@@ -114,7 +114,7 @@ through 0 (Definition 1) and characterizes the tori among them
 (Proposition 1). The proofs, and everything after page 81, were not read.
 
 The corpus names the paper on one research page.
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/_index|The
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/_index|The
 perron_orbit_theta_stratum route]] lists "the Masser/Corvaja–Zannier
 vanishing theorems" among the arithmetic legs of Adamczewski–Faverjon's
 lifting theory that are "place-free or algebraic" and, in its lead-level

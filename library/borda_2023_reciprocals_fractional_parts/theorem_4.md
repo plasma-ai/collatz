@@ -55,13 +55,13 @@ read for structure only, and the deduction q_k | n from Legendre's theorem was
 not checked here.
 
 Use.
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
 quotes the step ("If ‖nα‖ < 1/(2n), then … we have q_k | n", citing
 Khinchin p. 30) as its Legendre rigidity: at α = log₂ 3, every block
 depth whose demand falls below ln 2/(2D) is a multiple of the certified
 rung q_k of its window, so sub-Legendre-cheap depths ride the
 progressions q_k Z — the route's R → Z_2 bridge and its
-[[../math/research/g1_tower/shared_break_ledger_l428/leads/quantized_record_improvement/_index|quantized_record_improvement]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/leads/quantized_record_improvement/_index|quantized_record_improvement]]
 lead's rigidity half. Cautions: the step is a proof step, not a
 numbered statement; k is the index with q_k ≤ n < q_{k+1}; the
 inequality is strict, ‖nα‖ < 1/(2n); and the journal pagination differs

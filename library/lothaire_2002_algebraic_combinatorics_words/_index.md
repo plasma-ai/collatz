@@ -178,17 +178,17 @@ theorem: the former is not in chapter 2 at all, the latter is chapter
 2.1.5. The word "skew" does not occur in the chapter.
 
 **Hooks.**
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/_proof|L346's proof]]
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_proof|L346's proof]]
 cites "e.g. Lothaire, Algebraic Combinatorics on Words, ch. 2" as the
 carrier of the classification "an infinite balanced binary word is
 either ultimately periodic or Sturmian ... skew words are ultimately
 periodic": Theorem 2.1.5 read as a dichotomy, with Proposition 2.1.11
 for the rational-slope case; the chapter has no "skew";
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]] names
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]] names
 the same "Morse-Hedlund/Lothaire balanced-word classification" as a
 flagged import.
-[[../math/theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]] and
-[[../math/theory/g2_divergence/z/L362_zk_fence_sentence/_proof|its proof]]
+[[../wiki/theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]] and
+[[../wiki/theory/g2_divergence/z/L362_zk_fence_sentence/_proof|its proof]]
 import "a lower mechanical word of irrational slope is Sturmian:
 aperiodic and 1-balanced, at every intercept (Morse-Hedlund /
 Lothaire)": Lemma 2.1.14 (for lower and upper words and every ρ) with

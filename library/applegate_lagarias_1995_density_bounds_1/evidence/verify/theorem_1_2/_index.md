@@ -41,7 +41,7 @@ reviewed text apart from the held PDF's digest, dropped from the source card's
 provenance line. The held PDF is the one on the source card.
 
 The consumer is
-`math/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index.md`.
+`wiki/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index.md`.
 Its bytes at the reviewed revision were identical to that file as it stood on
 2026-09-11T11:53:54Z; the text of that date is not retained here, and that
 identity does not expand the examination's consumer read set.

@@ -61,17 +61,17 @@ amending either source theorem.
 
 The existing primary-source read and independent literature-interface
 audit are recorded in
-[[../math/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof|L83's source-use discussion in Step 4]]
-and [[../math/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83's standing account]].
+[[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof|L83's source-use discussion in Step 4]]
+and [[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83's standing account]].
 That account describes scrutiny of the imported statement and its
 hypotheses, not a proof of the source theorem. Its original scope is
 retained; it does not independently accept these edited library pages.
 
 ## Corpus use
 
-[[../math/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83]] applies
+[[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83]] applies
 this theorem to a target on a hypothetical bad orbit. Its
-[[../math/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof|proof records
+[[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof|proof records
 the map-convention bridge, target construction and predecessor inclusion]].
 Those consumer arguments have not been audited in this source extraction.
 The separate scale-free import from Theorem 2.2 and its numeric linear-program

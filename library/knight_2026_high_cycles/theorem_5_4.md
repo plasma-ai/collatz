@@ -131,7 +131,7 @@ The inspected definitions do not settle how that boundary is intended in
 the printed high-cycle exclusion. This extraction neither inserts an
 exception into the quotation nor declares the theorem refuted.
 
-[[../math/theory/g0_cycles/L375_c1_kernel/_index|L375's prior-art comparison]]
+[[../wiki/theory/g0_cycles/L375_c1_kernel/_index|L375's prior-art comparison]]
 attributes a “positive-cycle balanced-necklace exclusion at the eligible
 abelianization” to Knight. Matching that description to the source requires
 identifying its objects with the high cycles defined at fixed \((k,x)\),

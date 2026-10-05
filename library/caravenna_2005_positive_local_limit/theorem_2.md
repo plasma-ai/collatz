@@ -33,5 +33,5 @@ $a_n=\sqrt{\beta(1-\beta)n}$. This is a translated lattice of span
 one even when $\beta$ is irrational. At bounded positive heights the
 display's main term is $O(n^{-1/2})$; its stated $o(1)$ error does
 not control that scale. The
-[[../math/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/positive_walk_toolkit|direct toolkit proves the required uniform endpoint bound and renewal expansion]]
+[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/positive_walk_toolkit|direct toolkit proves the required uniform endpoint bound and renewal expansion]]
 without importing a sharper source remainder.

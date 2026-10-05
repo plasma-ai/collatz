@@ -78,7 +78,7 @@ log A_2 = log 3; b = b_1/log 3 + b_2; D⁴ = 1 and log D = 0, so the bound
 reads log|b_1 log 2 − b_2 log 3| ≥ −7200 × 5.114 × log 3 × h with
 h = max{log b + 3.1, 1000}, the third entry being 768. This is the
 reading of
-[[../math/research/g2_divergence/div/twin_dwell_cap_l413/leads/two_log_second_measure/_index|L413's
+[[../wiki/research/g2_divergence/div/twin_dwell_cap_l413/leads/two_log_second_measure/_index|L413's
 two_log_second_measure lead]], which uses it as a constant floor
 exp(−c_0), c_0 ≈ 4.05 × 10⁷, while log b + 3.1 ≤ 1000, and as
 |Λ| ≥ (e^{3.1} b)^{−c} with c ≈ 4.05 × 10⁴ beyond; the lead writes the

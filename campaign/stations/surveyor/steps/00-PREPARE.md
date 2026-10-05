@@ -17,7 +17,7 @@ Inspect your subscription table with
 `fractal radio subs --json --path="$WORKTREE_DIR"`; an empty table supports
 isolation without establishing what was read. Read the extraction the
 commission supplies, built to the cut in the neutral standard
-(`wiki/verification.md`, assignment item 3); confirm its stated revision
+(`docs/verification.md`, assignment item 3); confirm its stated revision
 against the charter's pin line and its paths against the commission, and read
 that extraction for the rest of the examination. A `git archive` of a card
 path is not that extraction. On recovery, check the extraction against the

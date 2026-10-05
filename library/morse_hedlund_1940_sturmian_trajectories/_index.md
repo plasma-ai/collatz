@@ -237,38 +237,38 @@ partial quotients of γ are bounded; the paper does not assert linear
 recurrence for every irrational α.
 
 **Hooks.** Theory:
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma package]]
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma package]]
 imports "Sturmian = 1-balanced aperiodic = mechanical with irrational
 alpha (Morse-Hedlund)" (Theorems 5.3 and 7.1 with § 4, in the slope
 normalization) and, as its classical occurrence input, the recurrence
 window n + q_{m+1} + q_m − 1 for every word of the same angle (Theorem
 10.1 through (11.2), with Theorem 7.2 for the independence of the word);
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/_proof|L346's proof]]
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_proof|L346's proof]]
 cites the classification (a balanced word is ultimately periodic or
 Sturmian; skew words are ultimately periodic) to "Morse–Hedlund /
 Coven–Hedlund" with Lothaire as its "e.g." carrier — here the
 trichotomy of § 3 with Theorems 3.1–3.3 and, for one-sided words,
 Theorems 6.2–6.4, "skew" being this paper's own term (page 8);
-[[../math/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]] flags the
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]] flags the
 same import as a literature import.
-[[../math/theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]] and
-[[../math/theory/g2_divergence/z/L362_zk_fence_sentence/_proof|its proof]] import
+[[../wiki/theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]] and
+[[../wiki/theory/g2_divergence/z/L362_zk_fence_sentence/_proof|its proof]] import
 "a lower mechanical word of irrational slope is Sturmian — aperiodic
 and 1-balanced — at every intercept (Morse-Hedlund / Lothaire)": § 4's
 statement that T(c, α) is Sturmian for every pole c, with aperiodicity
 of the irrational type from § 3 (a periodic series has rational
 frequency); Lothaire's Lemma 2.1.14 is the textbook form.
-[[../math/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
+[[../wiki/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
 and
-[[../math/theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]
+[[../wiki/theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]
 absorb their intercept quantifier through the same window, written
 n + h_{m+1} + h_m − 1 "(Morse-Hedlund recurrence function)"; L583's
 verification report and the original report preserved under
-[[../math/theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's verification home]]
+[[../wiki/theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's verification home]]
 (`assets/original_report.md`) name "the complete classical
 Morse–Hedlund recurrence theorem" as the alternative reading of that
 step. Research:
-[[../math/research/g1_tower/shared_break_ledger_l428/leads/quantized_record_improvement/_index|quantized_record_improvement]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/leads/quantized_record_improvement/_index|quantized_record_improvement]]
 lists "Morse–Hedlund recurrence" among its spacing instruments by name
 only. The research pages that credit Morse–Hedlund with p(n) ≥ n + 1
 for aperiodic words consume the 1938 paper's Theorem 7.4, carded at

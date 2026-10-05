@@ -54,7 +54,7 @@ may number or phrase the statement differently; its abstract lists the free
 group on two generators among the demonstrative subgroups.
 
 In the corpus,
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's
 ambient_class_transposition_sandwich lead]] consumes the instance
 K_1 = K_2 = Z: F_2 = Z * Z embeds in V, hence in CT_{2,3}(Z) through
 Kohl's identification CT_2(Z) = V, so the ambient class-transposition

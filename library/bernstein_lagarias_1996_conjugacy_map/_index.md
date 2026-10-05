@@ -37,18 +37,18 @@ The conjugacy Phi on Z_2 with Phi o S o Phi^{-1} = T (S the 2-adic
 shift, T the shortcut map), studied through its induced permutations
 Phi_n on Z/2^n: cycle structure of order 2^{n-4} for n >= 6, 1-cycle
 counts, and the generalization to ax+b maps. Consumed at attribution
-grade by [[../math/theory/wall/adelic/L219_halo_law/_index|L219's halo law, which
+grade by [[../wiki/theory/wall/adelic/L219_halo_law/_index|L219's halo law, which
 credits the underlying isometry -- parity agreement equals 2-adic
 proximity, T conjugate to the shift -- to Bernstein and Lagarias as
 folklore and packages it as the law itself]];
-[[../math/theory/wall/adelic/L218_adelic_dichotomy_void/_index|L218's proof consumes
+[[../wiki/theory/wall/adelic/L218_adelic_dichotomy_void/_index|L218's proof consumes
 the isometry by name as its 2-adic pinning step]], and L220/L221
 consume it mediated through L219's packaged form. The spine's
 germ/channel frame (L27, L112) states the same 2-adic reading
 unattributed. The defining conjugacy and isometry are also read in the
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|conjugacy
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|conjugacy
 dictionary]] and consumed by
-[[../math/theory/g1_tower/L601_tape_infinitude_form/_index|L601]], with the scope
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]], with the scope
 and reading grade recorded below. Distinguish this source from
 [[bernstein_1994_noniterative_2adic/_index|Bernstein's 1994
 non-iterative formulation]] when citing either result.

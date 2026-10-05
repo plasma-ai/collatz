@@ -1,6 +1,6 @@
 """Check clause (b) of the tier-2 carry-forward rule for one claim between two trees.
 
-The rule of ``wiki/verification.md``: a tier-2 warrant carries forward over a
+The rule of ``docs/verification.md``: a tier-2 warrant carries forward over a
 later change to the Lean build inputs, with no fresh non-author clean gate,
 when on the new tree (a) the ordinary gate passes and (b) the claim's
 statement is unchanged in meaning. This script reports (b) between a base

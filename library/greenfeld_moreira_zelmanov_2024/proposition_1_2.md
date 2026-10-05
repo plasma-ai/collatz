@@ -65,7 +65,7 @@ recurrence at steps µ_n chosen by Lemma 5.1. The journal version was
 not inspected.
 
 Use.
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/strip_zero_entropy_closure/_index|strip_zero_entropy_closure]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/strip_zero_entropy_closure/_index|strip_zero_entropy_closure]]
 cites the proposition "at f = ⌈2^{√n}⌉ (binary since f(1) = 2,
 f ≤ p ≤ nf)" as a second, independent source for a uniformly recurrent
 binary word with log₂ p(n) = Θ(√n), beside Cassaigne's Theorem 3

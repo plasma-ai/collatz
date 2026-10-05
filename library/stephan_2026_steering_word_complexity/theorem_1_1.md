@@ -56,10 +56,10 @@ and every dependency is ineffective. Appendix A records the Lean name
 one cited theorem); the repository was not inspected.
 
 In the corpus,
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/novelty_pass_mn_family/_index|L527's novelty_pass_mn_family lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/novelty_pass_mn_family/_index|L527's novelty_pass_mn_family lead]]
 cites the theorem as the one above-κ complexity result in print, a proof
 for a boundary word via the subspace theorem and not an exclusion, and
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|the band_return_seed_floors route]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|the band_return_seed_floors route]]
 contrasts it with the p_w(K) = O(K² log K) bound it states for the rigid
 members of its own block-band family, whose remainder dynamics is an
 isometry where the steering word's expands. Cautions: the theorem is

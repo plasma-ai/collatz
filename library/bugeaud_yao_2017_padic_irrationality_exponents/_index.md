@@ -43,11 +43,11 @@ b = r p^w / s (r, s coprime, p dividing neither). The proof of Theorem 1.1
 displays the exact Thue-Morse functional equation
 z - (1-z^2)F(z) + (1-z^2)(1-z)F(z^2) = 0, and Theorem 4.1's proof supplies
 the nonzero Hankel subsequence from non-eventual-periodicity. Consumed by
-[[../math/research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/w_tm_witness_kill/_index|w_tm_witness_kill]]
+[[../wiki/research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/w_tm_witness_kill/_index|w_tm_witness_kill]]
 at (p, w, r, s) = (2, 7, 1, 243): F(128/243) transcendental in Q_2, hence
 the W_TM corner word's 2-adic seed is transcendental — one countable
 explicit word, no family conclusion. Also consumed by
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]]
 at the same (2, 7, 1, 243) for G_{0,2} (their (4.6) at (alpha, beta) =
 (0, 2)) through that page's proved affine transfer T_pf = 2G - 1/(1-z):
 the Remark's hypotheses were read against this instance clause by clause

@@ -52,7 +52,7 @@ disjoint from the support of τ, and conjugates by
 induction on the exponents over all p ∈ P. Not checked here.
 
 In the corpus,
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's ambient_class_transposition_sandwich lead]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's ambient_class_transposition_sandwich lead]]
 pins the finite generation of the ambient group CT_{2,3}(Z) to this
 theorem, and its explicit generators to
 [[kohl_2017_collatz_groups/proposition_3_3|Proposition 3.3]].

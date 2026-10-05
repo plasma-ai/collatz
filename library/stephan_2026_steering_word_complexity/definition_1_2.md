@@ -52,7 +52,7 @@ to verify. The rounding convention for half-integers is exercised only at
 n = 1, where (3/2)^1 = 3/2 rounds to m_1 = 2.
 
 In the corpus,
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|L527's band_return_seed_floors route]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|L527's band_return_seed_floors route]]
 lists the definition first among its sources and reads the steering
 word's remainder cocycle as expanding at log(3/2) per step; the print's
 statement of that expansion is Remark 2.13 (page 5), ε_{c+j} − ε_{a+j} =

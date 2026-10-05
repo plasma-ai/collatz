@@ -4,7 +4,7 @@ tower: suffix machinery, `TowerOK`, and `realized_iff_tower`.
 
 PROVENANCE + SCOPE (the Theorem T engine of the L212 claim surface).
 Part of the kernel surface of the card
-math/theory/wall/chains/L212_chain_structure_theorem (status: proved), whose
+wiki/theory/wall/chains/L212_chain_structure_theorem (status: proved), whose
 claim triple lives beside this module (Statement/Proof/Fidelity,
 `Collatz.L212.statement` / `Collatz.L212.claim`). This module renders
 Theorem (T): `realized_iff_tower` -- a positive-letter word is
@@ -23,8 +23,8 @@ decl; the tower is carried in its full explicit form.
 
 Also carried: `c2a` (level 0 of the tower on realized chains, in
 divisibility form) -- consumed by the last-letter parity lemma of
-math/theory/wall/chains/L213_last_letter_shift and the lattice-confinement
-lemma landed with math/theory/wall/chains/L224_c2b_theorem_r6.
+wiki/theory/wall/chains/L213_last_letter_shift and the lattice-confinement
+lemma landed with wiki/theory/wall/chains/L224_c2b_theorem_r6.
 
 Junk values documented (none load-bearing): `TowerOK c 0 e` is
 vacuously true (the empty tower; realization at r = 0 is the chain

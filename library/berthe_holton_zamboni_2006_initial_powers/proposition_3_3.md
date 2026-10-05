@@ -86,9 +86,9 @@ length formulas do not depend on r or m.
 
 The corpus imports the characteristic specialization for the word side
 of
-[[../math/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583's Lemma P]]
+[[../wiki/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583's Lemma P]]
 and
-[[../math/theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584's Lemma P]]:
+[[../wiki/theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584's Lemma P]]:
 with q_k = h and q_{k+1} = h' the denominators of consecutive convergents
 of β = log_3 2, the characteristic sequence c_β — the corpus's canonical
 word W with its first letter removed — agrees with an h-periodic word

@@ -1,7 +1,7 @@
 # The Lean kernel corpus
 
 This directory is one lake project holding every machine-checked statement and
-proof in the corpus. Its law is `wiki/anatomy.md`; this file records the warrant
+proof in the corpus. Its law is `docs/anatomy.md`; this file records the warrant
 model and the operating instructions.
 
 ## Warrant model
@@ -44,7 +44,7 @@ model and the operating instructions.
    it could make a compiler axiom's re-evaluation circular); `Lean.ofReduceBool`
    and `Lean.trustCompiler` originate in Init and stay refused. The claim card
    of a proof with compiler axioms records `assumes: compiler` under
-   `wiki/compiler_trust.md`. Read the summary line: `AUDIT PASS` with a nonzero
+   `docs/compiler_trust.md`. Read the summary line: `AUDIT PASS` with a nonzero
    compiler-axiom count is a pass with a recorded assumption, and each audit run
    re-runs every compiled evaluation, so a large census adds its evaluation time
    to every gate and commit hook. The audit also rejects foreign primitives in
@@ -73,7 +73,7 @@ this project's one small, reviewed executable (`Audit/`, lib `CollatzAudit`),
 which sits atop the compiler's own `collectAxioms`; the kernel guarantee itself
 comes from `lake build`. A compiler-assumed proof also takes as given the Lean
 compiler, interpreter and runtime that evaluated each admitted `e`, and the
-toolchain and Mathlib binaries as distributed; `wiki/compiler_trust.md` lists
+toolchain and Mathlib binaries as distributed; `docs/compiler_trust.md` lists
 them. The math library (`Collatz/`) contains zero metaprogramming.
 
 ## The claim surface
@@ -84,8 +84,8 @@ folder is a view). One disclosed exception: fragment landings — proved cards
 whose kernel scope is narrower than their statements land their disclosed
 fragments outside any claim namespace, with no triple, no manifest claim
 surface, and an empty `lean:` cell on the card, whose standing prose names the
-fragment (the `lean:` rule in `wiki/anatomy.md`). The tree holds four: L224 in
-the Wall area (plain `namespace Collatz`; see `wiki/lean_wall_layout.md`), the
+fragment (the `lean:` rule in `docs/anatomy.md`). The tree holds four: L224 in
+the Wall area (plain `namespace Collatz`; see `docs/lean_wall_layout.md`), the
 L393 and L581 landings in G2Divergence (plain `namespace Collatz`; the L393 card
 describes the shape, and each module but `SharpHeadroom.lean` opens with a
 header stating its covered scope), and L690's `KeyholeRigidityCore.lean` in
@@ -104,7 +104,7 @@ An independent reviewer auditing a claim statement reads `Collatz/Core.lean`
 (and its `Core/` leaves), the claim's `Statement.lean`, its `Fidelity.lean` pins
 when present, and the manifest pretty-print — never a proof file.
 
-Layout: one area directory per `math/theory/` area (CamelCase of the stem), one
+Layout: one area directory per `wiki/theory/` area (CamelCase of the stem), one
 claim folder per lean-bearing wiki claim (`Collatz/<Area>/L<id>_<CamelSlug>/`
 with `Statement.lean`, `Proof.lean` when proved, `Fidelity.lean` when the claim
 carries statement-correspondence pins — kernel-checked pins of the
@@ -115,7 +115,7 @@ a tier (statement-only shells and fragment landings may never carry one) — ext
 leaves free). Two disclosed exceptions to that layout:
 `Wall/L261_CfLadderFloors/` is the one claim folder whose name is not the
 CamelCase of its card slug (`theory/wall/wallb/d1/L261_cf_ladder`); the card's
-standing prose and `wiki/lean_wall_layout.md` name the folder.
+standing prose and `docs/lean_wall_layout.md` name the folder.
 `SpinePotential/L527_G1TowerKill/Proof.lean` holds auxiliary kernel-proved
 content for the open claim L527 — no `claim`, as its header says — and is
 imported by L315's `Proof.lean` and L601's `Minimal.lean`; as everywhere, the
@@ -151,7 +151,7 @@ named-parts statement it renders only the part names and does not move under an
 edit inside a part; `sha256Unfolded` first delta-unfolds every constant in the
 claim's own `Collatz.L<id>` namespace and so is the one that reflects an edit
 inside a named part. A statement is still identified by path and date, never by
-either digest (`wiki/anatomy.md`), and neither digest tracks constants in the
+either digest (`docs/anatomy.md`), and neither digest tracks constants in the
 shared `Collatz` namespace. The `surface` object beside them closes that gap:
 its `sha256` digests a canonical serialization of the statement's definitional
 closure — the walk from the statement's type and value through every corpus
@@ -168,7 +168,7 @@ a fixture adds a probe module and cannot change an existing definition; the
 check's bite was shown on 2026-10-04 by an edit of a reached definition that
 moved the row and a restoration that brought the manifest back byte for byte,
 recorded outside the repository. Clause (b) of the carry-forward rule
-(`wiki/verification.md` "Exact subjects and durable evidence") holds when (1)
+(`docs/verification.md` "Exact subjects and durable evidence") holds when (1)
 the claim's committed row on the new tree, surface included, equals its row on
 the bound tree over every field both rows carry except `module`, (2) `--check`
 passes on the new tree (so the committed row is the live one; `--check` compares
@@ -182,7 +182,7 @@ toolchain bumps is accepted: visible, diffable, reviewable. The top-level
 result without a claim row is still visible; a kernel-only corpus writes
 `"compiler": []` in every row and at top level. The `declarations` array is the
 cross-check surface the repo-level reference linter (`collatz reflint`) joins
-against claim frontmatter (`lean:` fields, tiers) in `math/theory/`; reflint
+against claim frontmatter (`lean:` fields, tiers) in `wiki/theory/`; reflint
 also gates each row's `depends` against the claim page's `depends_on` disclosure
 and joins each row's `compiler` list to the card's `assumes: compiler` in both
 directions.
@@ -225,7 +225,7 @@ the cache. A present sentinel does not prove that the whole cache is current or
 complete; Lake's trace checks detect stale or partial build state. Run
 `lake exe cache get` after pin changes before requesting the gate. If the stamp
 is missing or stale, run `scripts/audit_selftest.sh` and inspect its result. The
-tier law in `wiki/anatomy.md` requires the clean-checkout form, run by a
+tier law in `docs/anatomy.md` requires the clean-checkout form, run by a
 non-author, at every tier-2 promotion; it archives a revision to a temp dir,
 fetches its binary cache, and runs those checks end-to-end against the archived
 tree's own audit and stamp:
@@ -240,7 +240,7 @@ gate's `--lean-if-changed` reads is a gate convenience and never an acceptance
 record; a tier-2 warrant is bound to the Lean tree that its dated non-author
 clean gate checked and carries forward over later changes to the Lean build
 inputs while the ordinary gate passes and the claim's statement is unchanged in
-meaning (`wiki/verification.md`). See [wiki/tools.md](../wiki/tools.md) for the
+meaning (`docs/verification.md`). See [docs/tools.md](../docs/tools.md) for the
 receipt contract.
 
 Toolchain and mathlib pins (`lean-toolchain`, `lakefile.toml`,

@@ -7,7 +7,7 @@
 # run by hand, it captures whatever is on disk at the moment it is called.
 # The capture log goes through `filter_log.py`.
 #
-# The campaign folder for the log filter is RUN_CAMPAIGN from the environment
+# The captain's folder for the log filter is RUN_CAPTAIN from the environment
 # or, when the out dir sits under a `receipts/` folder, the folder above it.
 #
 # Usage: main_capture.sh <node name> <clone path> <out dir>
@@ -15,8 +15,8 @@ NODE=${1:?node name}
 CLONE=${2:?clone path}
 OUT=${3:?out dir}
 OPS=$(cd "$(dirname "$0")" && pwd)
-CAMPAIGN=${RUN_CAMPAIGN:-}
-case "$OUT" in */receipts/*) CAMPAIGN=${CAMPAIGN:-${OUT%%/receipts/*}} ;; esac
+CAPTAIN=${RUN_CAPTAIN:-}
+case "$OUT" in */receipts/*) CAPTAIN=${CAPTAIN:-${OUT%%/receipts/*}} ;; esac
 WT=$CLONE/.worktrees/$NODE
 ND=$WT/.fractal/$NODE
 mkdir -p "$OUT/untracked"
@@ -40,5 +40,5 @@ git -C "$WT" ls-files --others --exclude-standard | grep -v '^\.fractal/' | whil
 done
 cp "$ND/memory/frontier.md" "$OUT/frontier.md" 2>/dev/null
 echo "== end $(date -u)" >>"$OUT/capture.log"
-python3 "$OPS/filter_log.py" --clone "$CLONE" --campaign "$CAMPAIGN" "$OUT/capture.log"
+python3 "$OPS/filter_log.py" --clone "$CLONE" --captain "$CAPTAIN" "$OUT/capture.log"
 echo "captured to $OUT at $(date -u)"

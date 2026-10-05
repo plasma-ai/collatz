@@ -70,10 +70,10 @@ s; the general-n shape exp(c(n)(r/log r)^{(n−1)/n}) is a remark on page 3
 of that later paper, not a statement here.
 
 In the corpus,
-[[../math/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's uniform-count
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's uniform-count
 import row]] records the n = 2 bound and its extension through the ESS
 carrier as the rank-side fence on its coefficient-uniform import, and the
-[[../math/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check
 lead]] read this statement in print and found no contact with an import
 evaluated at one fixed (n, r). Cautions: the bound says nothing about a
 given S such as {2, 3}; it constrains any bound that is uniform in the

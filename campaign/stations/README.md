@@ -33,7 +33,7 @@ commit authority, and useful completion condition. Scope questions travel the
 clarification route in the charter's Rules block; the commission names the
 parent contact. A review commission also specifies its exact frozen subject,
 allowed reads, private output path, review scope, and independence exclusions.
-See the [verification contract](../../wiki/verification.md).
+See the [verification contract](../../docs/verification.md).
 
 Use a multiline literal string for prose:
 
@@ -226,7 +226,7 @@ self-test stamp freshness. The validated-tree receipt is a gate convenience and
 never an acceptance record; a tier-2 warrant is bound to the Lean tree that its
 dated non-author clean gate checked and carries forward over later changes to
 the Lean build inputs while the ordinary gate passes and the claim's statement
-is unchanged in meaning (`wiki/verification.md`). Regenerate affected views with
+is unchanged in meaning (`docs/verification.md`). Regenerate affected views with
 the target's `uv run --no-sync wiki` and run relevant claim evidence before an
 authorized commit; the hook does not run claim evidence.
 

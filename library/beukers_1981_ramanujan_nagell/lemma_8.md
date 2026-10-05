@@ -49,7 +49,7 @@ Corollary 1's n < 435 + 10 log D/log 2 it bounds the second-largest exponent
 by (13) n' < 21 + log D/log 2.
 
 In the corpus
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|the
 pair_rigidity_saturation route]] names the lemma among the printed costumes
 of its cross-d rigidity engine, within the collective label "Lemmas 4/6/8:
 the 2-adic gap principle and Padé determinant", in a survey-level novelty

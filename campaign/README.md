@@ -43,7 +43,7 @@ to integrate a useful result.
 
 The [guides](guides/_index.md) are a reference wiki; the station sources own
 deployed behavior. Shared research guidance lives in root [AGENTS](../AGENTS.md)
-and the [repository wiki](../wiki/_index.md). Stations retain each harness's
+and the [repository guidance](../docs/_index.md). Stations retain each harness's
 native instructions and explicitly direct owners and advisers to the applicable
 repository documents. [Research](guides/research.md) applies the shared method
 to station work.

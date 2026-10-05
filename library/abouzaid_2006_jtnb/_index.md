@@ -140,14 +140,14 @@ survives the corrections. The report's Table 4 is not transcribed on
 that card, so the Lehmer table is not compared here.
 
 The corpus consumes the corrected tables through one theory page.
-[[../math/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] lists, among the
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] lists, among the
 citable carriers of its external input [Z], the Bilu–Hanrot–Voutier
 "complete defective-pair tables for 2 <= m <= 30 as corrected by
 Abouzaid 2006 together with their Theorem 1.4"; the theorem so named is
 Bilu–Hanrot–Voutier's
 ([[bilu_hanrot_voutier_2001_primitive_divisors/theorem_1_4|Theorem
 1.4 on that card]]), and what this paper supplies is the corrected
-small-index tables. [[../math/theory/g0_cycles/L75_ray_zsygmondy/_proof|L75's
+small-index tables. [[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_proof|L75's
 proof]] applies "the corrected BHV/Abouzaid tables" in its closing
 remark to the Lucas pair (α, β) = (3, 2), whose u_m = 3^m − 2^m: in the
 coordinates of the Lucas table this pair is (a, b) = (m, m² − 4q) = (5, 1)
@@ -158,7 +158,7 @@ even; and the n = 6 rows give b = −7, need (−2)^{k+2} = 28 or need
 m ≡ 0 mod 3. With Voutier's list for 4 < n ≤ 30, n ≠ 6, where the BHV
 card records the same absence, and Theorem 1.4 for n > 30, the pair is
 n-defective for no n ≥ 2, as the remark states. The
-[[../math/research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder/_index|bhv_primitive_ladder
+[[../wiki/research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder/_index|bhv_primitive_ladder
 door]] names "Bilu-Hanrot-Voutier 2001 (with Abouzaid 2006's
 corrections)" as the strongest classical primitive-divisor machinery
 and walls its transport to the coprime directions; it consumes no

@@ -48,7 +48,7 @@ and the arXiv version keeps that sentence with the label "Proposition 6" while
 numbering the statement 2.6.
 
 Use. The route
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|afs_tape_dichotomy]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|afs_tape_dichotomy]]
 files the equivalence ("Collatz ⟺ every Collatz word has even-density
 → 1/2") as whole-conjecture currency, to carry its H2-OVERLAP flag if
 ever read as a statement about one of its horns; nothing is derived

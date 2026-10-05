@@ -2,7 +2,7 @@
 Collatz/Wall/L176_TowerIdentity/Fidelity.lean -- statement-fidelity
 suite for claim L176 (tower identity).
 
-Wiki statement (math/theory/wall/sign_datum/L176_tower_identity): the
+Wiki statement (wiki/theory/wall/sign_datum/L176_tower_identity): the
 backward-tree conventions with the channel R(w) and its generation
 recursion, the rho identification, the tower identity (i) with its
 root-normalized pullback (ii), the channel-determines-cuts refutation

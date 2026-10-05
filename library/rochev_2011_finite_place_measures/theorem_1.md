@@ -85,14 +85,14 @@ place w, Archimedean or finite; the note draws no finite-place
 conclusion from it beyond the theorem's measure.
 
 Use.
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
 cites this display as "Rochev's own printed finite-place endgame"
 carrying "the (H_w(L)·H(A))^{−1} factor verbatim", one of three grounds
 for its verdict that finite-place exponents carry the unit surcharge
 δ(p) = 1; the factor is printed as quoted, the verdict is the route's,
 and the note's measure exp(−C_0 m^{2/3}(log H)^{4/3}) supplies no
 exponent to compare with.
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
 reads the hypothesis |q|_v ≤ 1 for all v ≠ w as a wall: at K = Q,
 w = 2, q = 3^c/2^{c+h}, it is 3^c < 2^{c+h}, the lead's
 "h/c > log₂3 − 1", the negation of its DIV* condition. Cautions: the

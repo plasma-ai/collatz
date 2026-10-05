@@ -75,10 +75,10 @@ single matrix carries the sequence of representations, and the
 conference version's future-work section (CADE copy page 15) lists the
 nonexistence of matrix or arctic interpretations for T as open. In the
 corpus,
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/_index|L568's yah_termination_certificates route]]
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/_index|L568's yah_termination_certificates route]]
 names this as "their unary-negative theorem", the creature test in print,
 and
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/termination_certificate_reading/_index|L527's termination_certificate_reading lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/termination_certificate_reading/_index|L527's termination_certificate_reading lead]]
 reads it as the published exclusion of a certificate class; the print's
 scope is the unary system, which that lead's phrase "for the Collatz
 system" does not carry.

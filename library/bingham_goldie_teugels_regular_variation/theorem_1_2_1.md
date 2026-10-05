@@ -56,16 +56,16 @@ in the continuous case and Korevaar et al. (1949) in the measurable
 case; none was verified here.
 
 Use.
-[[../math/theory/g2_divergence/L585_regular_variation_capacity_package/_index|L585]]
+[[../wiki/theory/g2_divergence/L585_regular_variation_capacity_package/_index|L585]]
 (clause 2a) and
-[[../math/theory/g2_divergence/L585_regular_variation_capacity_package/_proof|its proof]]
+[[../wiki/theory/g2_divergence/L585_regular_variation_capacity_package/_proof|its proof]]
 apply the theorem to w(x) = x^{−ρ}L(x) with L positive and slowly
 varying, "on a compact neighborhood of {2, 2/3}", to conclude
 [w(2x) + w(y_x)]/w(x) → 2^{−ρ} + (3/2)^ρ with y_x/x → 2/3; the same
 step stands on
-[[../math/research/g2_divergence/ks_mass_closing_composite_l416/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail]]
+[[../wiki/research/g2_divergence/ks_mass_closing_composite_l416/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail]]
 at tier 0, and the verification reports of L585 and
-[[../math/theory/wall/foundations/L586_recorded_transport_pair_form/_index|L586]]
+[[../wiki/theory/wall/foundations/L586_recorded_transport_pair_form/_index|L586]]
 list the theorem as one of the two imported results. The compact λ-set
 is what makes the ratio with the moving λ_x = y_x/x converge, which is
 the point of citing the UCT rather than (1.2.1). Cautions: the print

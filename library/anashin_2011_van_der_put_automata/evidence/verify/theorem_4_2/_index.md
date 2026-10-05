@@ -44,7 +44,7 @@ receives a new fidelity verdict. A later changed statement does not inherit
 this PASS solely by retaining its filename.
 
 The sole consumer is
-`math/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index.md`.
+`wiki/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index.md`.
 Its bytes at the reviewed revision were identical to that file as it stood on
 2026-09-11T07:04:16Z; the text of that date is not retained here. Only the
 following separate inclusive ranges were read:

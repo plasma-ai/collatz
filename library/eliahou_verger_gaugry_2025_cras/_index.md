@@ -122,9 +122,9 @@ Proposition 21. Nothing past Corollary 8 is consumed.
 The corpus consumes three statements, as coordinates and as a
 reformulation, never as a kill. On the theory side, the derivation
 package of
-[[../math/theory/spine_potential/L606_halving_realizer_correctness/derivation/_index|L606]]
+[[../wiki/theory/spine_potential/L606_halving_realizer_correctness/derivation/_index|L606]]
 and its
-[[../math/theory/spine_potential/L606_halving_realizer_correctness/derivation/derivation|derivation]]
+[[../wiki/theory/spine_potential/L606_halving_realizer_correctness/derivation/derivation|derivation]]
 record Corollary 8 as the sign-site convention of the intended Collatz
 composition — the map's +1 is the forced digit 1 written at the
 least-significant end at each odd node, `[1·w] = 1/2 + r[w]` in their
@@ -133,15 +133,15 @@ correctness theorem itself uses no Collatz dynamics; the print writes
 words most-significant-first and appends the 1 on the right, so their
 "prepended" and the print's "rightmost" are the same digit. On the
 research side
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|afs_tape_dichotomy]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|afs_tape_dichotomy]]
 takes Corollary 8 as its append-1 law (an anchor run of depth d writes
 the block 1^d on the base-3/2 tape), verifies its convention against it
 on 20 odd controls, and files Proposition 6 as whole-conjecture currency
 under its H2-OVERLAP flag; its
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/evidence/_index|evidence page]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/evidence/_index|evidence page]]
 builds ⟨n⟩ by Proposition 2's recursion (a_0 = 2n mod 3,
 n_1 = (2n − a_0)/3) before profiling the halving edits; and the door
-[[../math/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement/_index|unexplored_leads_corner_displacement]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement/_index|unexplored_leads_corner_displacement]]
 gates its anchored-forcing leg on the published dictionary "odd
 T-step = append digit 1 in base 3/2" and lists the dictionary port as a
 citation to verify at probe time. No claim consumes the paper.

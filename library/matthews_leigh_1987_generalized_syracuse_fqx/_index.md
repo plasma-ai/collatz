@@ -159,7 +159,7 @@ puts the residue 0 at s = p while g_n ≡ 1 (mod x), and if p = 1, then
 s = 2^n − 1 is also a period, where (2.22) again puts the residue 0.
 
 **Hooks.**
-[[../math/research/wall/foundations/golden_mean_conjugacy_l30/leads/matthews_cousin_falsifiers/_index|L30's
+[[../wiki/research/wall/foundations/golden_mean_conjugacy_l30/leads/matthews_cousin_falsifiers/_index|L30's
 matthews_cousin_falsifiers lead]] is the paper's one corpus hook. It
 pins the paper, through entry 122 of the shelf's
 [[lagarias_2003_annotated_bibliography_1/_index|Lagarias
@@ -193,9 +193,9 @@ draws from these, is not stated in this note, so the a.e. model rests on
 Theorem 3]] and this note contributes the pointwise counterexample; the
 note proves nothing about the residue distribution of a generic
 trajectory, so the phrase "provably non-generic distribution" in
-[[../math/research/wall/foundations/golden_mean_conjugacy_l30/_index|the L30
+[[../wiki/research/wall/foundations/golden_mean_conjugacy_l30/_index|the L30
 collection]] and its
-[[../math/research/wall/foundations/golden_mean_conjugacy_l30/leads/_index|leads
+[[../wiki/research/wall/foundations/golden_mean_conjugacy_l30/leads/_index|leads
 index]] combines this note's non-existent frequency with
 Matthews–Watts's almost-everywhere equidistribution. The lead's page
 range "Examples 1 and 2, pages 275-278" agrees with the print (Example 1
@@ -208,7 +208,7 @@ read at corpus grade; their statements are now claims checked below,
 their proofs are not verified, and whether that meets the condition is
 the lead's decision. The lead's secondary bridge offers these
 trajectories to
-[[../math/research/wall/foundations/divergence_dichotomy_l29/doors/lambda_meets_z_plus/_index|L29's
+[[../wiki/research/wall/foundations/divergence_dichotomy_l29/doors/lambda_meets_z_plus/_index|L29's
 lambda_meets_z_plus door]] as navigation only; nothing about that door
 was checked. No claim card consumes any statement of this paper. On the
 p-adic dynamics shelf the paper sits beside

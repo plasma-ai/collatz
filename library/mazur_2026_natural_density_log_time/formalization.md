@@ -454,7 +454,7 @@ bridge module that `ND/LogTime/ND13.lean` imports and whose theorems
 Appendix F entries (22) and (23) name; neither of those two theorems is
 retained. No corpus claim adapts or pins the two recorded declarations or
 the theorems named above. The native
-[[../math/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]
+[[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]
 belongs to the sibling positive-density paper and was adapted from that
 paper's release commit `0aef8b0cfaaf6959500063472f2e328c60df8d54`, not from
 this distribution; the two developments do share the Tao precursor

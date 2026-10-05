@@ -150,40 +150,40 @@ idea that LBH may hold with C near 1" (page 22).
 
 The corpus consumes the paper at research standing; the one theory
 mention,
-[[../math/theory/spine_potential/L609_lifetime_occupancy_density/_index|L609]]'s
+[[../wiki/theory/spine_potential/L609_lifetime_occupancy_density/_index|L609]]'s
 survey of the published frontier, names LBH as conjectural and imports
 nothing.
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/deficit_ceiling_reformulation/_index|L527's deficit_ceiling_reformulation route]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_ceiling_reformulation/_index|L527's deficit_ceiling_reformulation route]]
 lists Hypotheses 2.2/2.3, Theorem 2.6, Lemma 6.1 and display (36) as its
 sources, restates LBH as printed, prices the proved zone r ≤ 0.609 of
 Theorem 2.6 as disjoint from its divergence window, reads (36) as the
 2^{-l} mod 3^k floor of the simplest open stratum, and reads Lemma 6.1 as
 the minimal-lift dictionary for one-even-letter words (the print's lemma
 covers the even letter at every position k, not only the last).
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor/_index|L527's sustainable_class_residue_floor lead]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor/_index|L527's sustainable_class_residue_floor lead]]
 cites Theorem 2.6 (the entropy floor for r ≤ r_H on distinct-term
 windows), Lemma 2.4, Lemma 6.1's floor and Lemma 3.1 as the printed
 shelf its fixed-t generalization sits beside, and
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/pin_deficit_ledger/_index|pin_deficit_ledger]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pin_deficit_ledger/_index|pin_deficit_ledger]]
 names Lemma 6.1's mechanism as the t = 1 prior art.
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|L528's published_frontier_baseline lead]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|L528's published_frontier_baseline lead]]
 quotes Section 5's reason (ii) as the one published trace of the
 least-representative stall phenomenon and Lemmas 2.4 and 6.1 as the
 published floor grammar, and
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|the lopez_stoll_criticality_import route]]'s
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|the lopez_stoll_criticality_import route]]'s
 evidence replicates Lemma 2.4 exhaustively through j = 14.
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]
 names Lemma 2.5 as the odd-clock bank-product identity and reads the
 proof of Theorem 2.6 (displays (15)–(18): the harmonic bound
 ∏(1 + 1/(3m_k)) ≤ j^{1/6} over distinct odd terms) as the published
 sibling of its distinct-values telescope.
-[[../math/research/wall/wallk/backward_walk_duality_certificates_l564/routes/minima_growth_law/_index|L564's minima_growth_law route]]
+[[../wiki/research/wall/wallk/backward_walk_duality_certificates_l564/routes/minima_growth_law/_index|L564's minima_growth_law route]]
 poses a 3-adic mirror of Hypothesis 2.3 (minima at the average gap
 within polynomial corrections, with "C ~ 1" as the mirror of Section
 6.2's remark), reads Theorem 2.6's harmonic-product control as the
 fragment that does not transfer, and names Section 6's discrete-log
 remarks as the published form of its obstruction;
-[[../math/research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|its walk_prior_art_docket]]
+[[../wiki/research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|its walk_prior_art_docket]]
 reads the paper at theorem level for its clause-by-clause novelty
 verdicts (the Lower Bound Hypothesis is the minima-law shape at the
 prime 2, the I_0(2q, q)/Lemma 6.1 results the same species at the other
@@ -191,7 +191,7 @@ prime), quotes reason (ii) as the one published trace of the
 least-representative stall phenomenon (an observation on the random
 model, no theorem, no rate), and mints the citation obligation that the
 minima growth law cite LBH as the published shape.
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/novelty_pass_mn_family/_index|novelty_pass_mn_family]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/novelty_pass_mn_family/_index|novelty_pass_mn_family]]
 lists the paper among its sources without citing a statement in its
 body.
 

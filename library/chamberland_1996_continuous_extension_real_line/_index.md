@@ -61,13 +61,13 @@ two attracting cycles on the positive axis (the integer {1, 2} cycle
 and its non-integer companion near {1.1925, 2.1386}). The published
 primary source of the extension the smooth-flow family consumes by
 name:
-[[../math/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index|L171
+[[../wiki/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index|L171
 states f_C's formula self-containedly, machine-verifies
 f_C(n) = T(n), and certifies its connection cocycle non-constant]];
-[[../math/theory/wall/smooth_flow/L177_flow_embedding_criterion/_index|L177
+[[../wiki/theory/wall/smooth_flow/L177_flow_embedding_criterion/_index|L177
 converts that into the non-existence of any interpolating semiflow
 for f_C]];
-[[../math/theory/wall/smooth_flow/L178_stage2_annihilation_test/_index|L178 shows
+[[../wiki/theory/wall/smooth_flow/L178_stage2_annihilation_test/_index|L178 shows
 the modulus is annihilable by slope-faithful deformation]].
 Attribution-grade provenance, not a proof dependency: every f_C fact
 those pages use is re-derived and machine-checked in-tree.

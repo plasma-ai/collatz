@@ -134,32 +134,32 @@ the 2010 note]].
 
 The corpus consumes Theorem 1.1 as a located print, never re-proved,
 always fenced as an unverified import: the route
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window]]
 applies it at K = Q, w = 2, P(y) = y, Q = 1, m = 2, s_1 = s_2 = 1
 (α = 5/24, β = 7/54, γ = 7/54 + Z(4, 3) + Z(4, 4), threshold
 (7/8)/(2/3 − γ)), checks (i)–(ii) for its two points, records the
 measure shape and reproduces Corollary 1.1 and Remark 1.2 as checks of
 its transcription; the lead
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter]]
 measures the (m, s) perimeter of (1.13) from (1.9)–(1.11) and uses
 Remark 1.1's re-encoding and Remark 1.2's scope (P1–P4, P7); the
 derivation package of
-[[../math/theory/g1_tower/L602_quasi_affine_reach_package/derivation/_index|L602]]
+[[../wiki/theory/g1_tower/L602_quasi_affine_reach_package/derivation/_index|L602]]
 names the theorem as the strongest located print on its threshold
 currency (the L602 card itself asserts no irrationality);
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/tape_path_map/_index|tape_path_map]],
-[[../math/research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/tape_path_map/_index|tape_path_map]],
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
 (the (log H)^{3/2} measure shape against the polynomial VW measure) and
 the retrieval census of
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
 cite it at the same standing. The two pages that write
 "arXiv:1006.5413" —
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
 (the M-formula and the lane identity μ = (M − 1)/(1 − Mγ)) and
-[[../math/research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endgame/_index|measure_extraction_endgame]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endgame/_index|measure_extraction_endgame]]
 (the integer-forms endgame) — consume the 2010 note, carded apart, not
 this theorem. The
-[[../math/research/spine_potential/g1_tower_kill_l527/leads/sparse_twist_minimal_fold/_index|sparse_twist_minimal_fold]]
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sparse_twist_minimal_fold/_index|sparse_twist_minimal_fold]]
 lead names "the Rochev-type construction" without consuming a
 statement. Rochev's later note arXiv:1102.2014 — listed on the ramp
 lead among the instruments whose q-hypothesis forces |q|_∞ ≤ 1 and as

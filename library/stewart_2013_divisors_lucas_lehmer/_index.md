@@ -78,16 +78,16 @@ create another extracted result. No proof or cited reference was checked.
 ## Corpus uses and remaining limits
 
 The
-[[../math/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index|periodic conductor order import lead cites the large-factor statement and explains the remaining order-bound gap]].
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index|periodic conductor order import lead cites the large-factor statement and explains the remaining order-bound gap]].
 Its Stewart paragraph is the inspected consumer use. Recording Theorem 1's
 hypotheses does not check them for the lead's proposed parameters or audit its
 argument about orders. The source-to-consumer specialization and threshold
 obligations remain separate from this source reading.
 
 The existing digest also records proposed threshold uses at
-[[../math/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index|L80's coprime-base-points door]]
+[[../wiki/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index|L80's coprime-base-points door]]
 and
-[[../math/research/g0_cycles/area1_shell_l372/doors/level_uniform_certificates/_index|L372's level-uniform certificates door]],
+[[../wiki/research/g0_cycles/area1_shell_l372/doors/level_uniform_certificates/_index|L372's level-uniform certificates door]],
 a restatement at L526's mixed_exponent_prime_frontier route, and a comparison
 with Bugeaud–Corvaja–Zannier gcd bounds on the wild-places side of the wall.
 These other hooks retain their status as existing corpus references; their

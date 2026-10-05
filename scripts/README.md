@@ -8,7 +8,7 @@ repository root with their documented commands.
 - `claim_carry_forward.py L<id> <bound-revision> [<head-revision>]` reports
   clause (b) of the tier-2 carry-forward rule for one claim between a bound
   revision and a head revision (the working tree by default), without Lean
-  (`wiki/verification.md` "Exact subjects and durable evidence"). It compares
+  (`docs/verification.md` "Exact subjects and durable evidence"). It compares
   the claim's row in `lean/Manifest.json` over every field both rows carry
   except `module`, `surface` included, the card's `statement:` field and the
   pins (the toolchain and every dependency revision in the Lake manifest). For a

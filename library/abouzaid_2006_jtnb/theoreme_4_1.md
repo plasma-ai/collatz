@@ -109,7 +109,7 @@ Bilu–Hanrot–Voutier report, whose Table 3 is transcribed on
 [[bilu_hanrot_voutier_2001_primitive_divisors/theorem_1_3|that
 card's Theorem 1.3 page]]; the source digest lists the rows that differ
 and notes that every added Lucas row has b < 0. In the corpus,
-[[../math/theory/g0_cycles/L75_ray_zsygmondy/_proof|L75's proof]] relies, in
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_proof|L75's proof]] relies, in
 its closing remark, on the absence of the Lucas pair (3, 2), that is
 (a, b) = (5, 1) with q = 6, from the corrected tables for 2 ≤ m ≤ 30: the
 Lucas table above has no row with (a, b) = (5, 1), as the digest checks
@@ -120,6 +120,6 @@ correct. The pair (3, 2) is also a Lehmer pair, with
 (a, b) = ((α + β)², (α − β)²) = (25, 1), and the print's remark on pages
 300–301 makes Lucas and Lehmer n-defectiveness coincide for n ≠ 2, so
 the Lehmer table offers a second route to the same absence, not walked
-here. [[../math/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] cites the
+here. [[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] cites the
 tables as one of three carriers of its external input [Z]; no other page
 consumes the theorem.

@@ -3,7 +3,7 @@ Collatz/SpinePotential/L26_SchemaV1Reduction/Proof.lean -- proof of
 claim L26 (schema v1 reduction).
 
 The prose proof is
-math/theory/spine_potential/L26_schema_v1_reduction/_proof.md; the stage
+wiki/theory/spine_potential/L26_schema_v1_reduction/_proof.md; the stage
 comments below name its paragraphs. Route: the block algebra (B1)/(B2),
 the discretized potential Psi with its descent-transfer and positivity
 halves, the (C4) obligation at threshold by cross-multiplication, and

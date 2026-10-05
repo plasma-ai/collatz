@@ -175,11 +175,11 @@ paper, [24]–[26] Yu's Acta Arith. 53 (1989) and Compositio 74 (1990) and
 
 The corpus names the paper on three research pages, at theorem level; no
 theory page cites it, and
-[[../math/theory/g1_tower/L591_linear_forms_import_row/_index|L591]] consumes
+[[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591]] consumes
 the Kummer-conditioned 1989 theorem through de Weger's tract with
 Palojärvi–Seppälä listed only as "the modern Yu-line bench", never
 substituted.
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy]]
 reports, as "tier 0; retrieval, not verification", "Yu's 2007 Main
 Theorem" in rational form through two carriers it names,
 Palojärvi–Seppälä's Theorem A.2 and a Chim thesis Theorem 1.15, with
@@ -216,7 +216,7 @@ main p-adic bound as unread, a status not changed here. The Chim thesis
 is not held and is a different document from
 [[chim_2025_jnt/_index|Chim (2025)]].
 
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/stage_end_coset_factorization/_index|stage_end_coset_factorization]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/stage_end_coset_factorization/_index|stage_end_coset_factorization]]
 writes that for two-block words "the form has three bounded-height
 multiplicands and Yu's Forum Math. 19 (2007) bound is unconditional",
 recording no display, constant or B-convention. Against the print: the
@@ -226,7 +226,7 @@ and independence, while the Main Theorem and Theorems 1–4 all carry
 v_2(Ξ − 1) < 3 C_0(3, 1, 2) h_1 h_2 h_3 log B with 3 C_0(3, 1, 2) =
 1.0318·10^{15} (computed here from the print's formula), B ≥ max(|b_1|,
 |b_2|, |b_3|, 3).
-[[../math/research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]
 lists the series "Yu I: J. reine angew. Math. 502 (1998), II: Acta
 Arith. 89 (1999), III: Forum Math. 19 (2007)" beside Yu's Acta Math. 211
 (2013) constant "~(38n)^n" in a theorem-level comparison of constants

@@ -1,0 +1,71 @@
+---
+name: research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/evidence/verify
+desc: |
+  Verifier-filed, UNGRADED verdict: refuted-as-stated — clause (D)'s
+  advertised tight tuple is impossible under its own Q_t > 0 terrain, and
+  the four advertised pd-chain mutation-control tallies are printed but
+  never asserted. The seed-447 cascade attack was WITHDRAWN. The last-pd
+  dictionary, both hop ledgers, the divergent-orbit wash, the delta_13
+  bound with its SIGN TRAP, the saturation equivalence, the terrain
+  reduction, and pd-chain clauses (i)-(v) survived. No grading iteration
+  ran.
+tags: []
+sources: []
+created: 2026-08-04T23:27:19Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/evidence/verify
+
+[[research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/evidence/_index|..]]
+
+[[research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/evidence/verify/check.py|check.py]]: ...
+
+[[research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/evidence/verify/mutate_author.py|mutate_author.py]]: ...
+
+***
+
+## Verifier-filed record (UNGRADED)
+
+**Standing: verifier-filed, UNGRADED.** An isolated fresh-context
+verifier filed this verdict on 2026-08-01; no grading iteration ran
+on it, so it stands at verifier-filed standing only — never as an
+accepted grade.
+
+**Verdict as filed: refuted-as-stated**, on these surfaces:
+
+1. **Clause (D)'s advertised tight tuple `x_{r_t} = 13, J_t = 1` is
+   impossible under its own `Q_t > 0` terrain**: `x = 13` forces
+   `D_t = v2(14) = 1` and `h_t >= 1`, hence `J_t <= 0` — the
+   exact-sharpness sentence fails, while the `delta_13` lower bound
+   survives under the inherited-(B) target scope.
+2. **The four advertised pd-chain mutation-control tallies are printed
+   but never asserted** (`mut_d -> 0` stays aggregate-green).
+
+The seed-447 cascade attack was expressly **WITHDRAWN**: its target
+fails (B)'s inherited K-adequacy, and eligible cascades have
+`J_t = 0`.
+
+**Surviving, as filed:** (A) the last-pd dictionary; both exact hop
+ledgers in (B); the divergent-orbit wash (C) via L683; (D)'s last-pd
+and exact y-ledger statements; the `delta_13` bound with the
+beta-too-strong SIGN TRAP; the saturation equivalence; the
+positive-demand terrain reduction; and pd-chain clauses (i)–(v). All
+source transcriptions — L577 prefix/attainment/TENDING, L334(DL-2),
+L379 positive hop carry, L683 reciprocal sum — match exactly.
+
+The verifier's instruments are adopted unchanged beside this record:
+`check.py`, the direct pairwise-pd reproduction (integer-only; green
+on the live tree, and it prints the inadmissible-tight-case
+certificate for seed 447), and `mutate_author.py`, the author
+mutation-matrix reproducer. Rerun from the repository root:
+
+```sh
+python3 wiki/research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/evidence/verify/check.py
+for CASE in anchor delta tight boundary; do
+  ! python3 wiki/research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/evidence/verify/check.py \
+    --negative-control "$CASE"
+done
+```
+
+Each negative control exits nonzero.

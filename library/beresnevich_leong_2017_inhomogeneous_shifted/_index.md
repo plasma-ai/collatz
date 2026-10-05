@@ -88,7 +88,7 @@ b > 0, to the reader by partial summation. Nothing past Corollary 1 is
 consumed.
 
 The corpus consumes Corollary 1 once, on a research route at tier 0.
-[[../math/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
 names it as the inhomogeneous variant of its cumulative floor "at any
 fixed shift γ (moving/shifted targets)", citing this file and recording that all
 constants are printed and that the bound holds for all irrational α; the passage
