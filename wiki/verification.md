@@ -221,22 +221,27 @@ cases it contains: a change touching only Markdown, license texts or attribution
 records under `lean/`, which neither the build nor the audit reads, and an edit
 to a `.lean` file that changes only its comments, verified by comparing the file
 with its comments stripped (`scripts/lean_comment_only.py`). Clause (b) is
-checked mechanically. Until the manifest's surface fingerprint lands,
-`scripts/claim_carry_forward.py <L-id> <bound> [<head>]` is the check, and its
-limit is the rule's: it compares the claim's manifest row and the card's
-statement field between the two trees, refuses a toolchain or Mathlib pin change
-(which falls back to the full re-check) and admits a changed module inside the
-claim's import closure only when the change is comment-only, so any code change
-inside the closure ends carry-forward until the fingerprint lands or the claim
-is re-graded. The fingerprint, once recorded in each row's `surface` field by
+checked mechanically: each manifest row's `surface` field, written by
 `lake exe audit --emit` and compared by `--check`, digests the statement's
-definitional closure within the corpus (every definition it reaches, Mathlib's
-boundary recorded by name and type and not expanded), so that `--check` passing
-with the committed manifest and an unchanged card field is clause (b). While the
-history exists, the later changes are listed from the default branch's
-first-parent history with an explicit UTC bound, the record's UTC time when it
-carries one and otherwise `<date>T00:00:00Z`, over the build inputs with the
-pathspec that excludes documentation:
+definitional closure within the corpus (every definition the statement reaches,
+a theorem by its type alone, Mathlib's boundary recorded by name and type and
+not expanded; `lean/Audit/Surface.lean`), so `--check` passing against the
+committed manifest with an unchanged card `statement:` field is clause (b), and
+`scripts/claim_carry_forward.py <L-id> <bound> [<head>]` reports the same
+comparison between two trees without Lean: the claim's row, surface digest
+included, and the card's statement field unchanged, with a toolchain or Mathlib
+pin change refused, since the closure stops at the Mathlib boundary and a pin
+change falls back to the full re-check. A warrant bound before the surface field
+existed has a bound row without a surface, and its addition is no change in
+meaning: the check then runs in two legs, from the bound tree to the first
+first-parent tree whose row carries a surface by the fields both rows share (the
+statement digests, declarations, roles, axioms and dependencies), the card
+field, the pins and the comment-only test of every changed module in the claim's
+import closure, and from that tree to the head by the surface comparison; both
+legs are reported. While the history exists, the later changes are listed from
+the default branch's first-parent history with an explicit UTC bound, the
+record's UTC time when it carries one and otherwise `<date>T00:00:00Z`, over the
+build inputs with the pathspec that excludes documentation:
 `git log --first-parent --since='<bound>' main -- lean ':(exclude,glob)lean/**/*.md' ':(exclude,glob)lean/**/LICENSE*' ':(exclude,glob)lean/**/Attribution/**'`,
 or
 `git diff "$(git rev-list -1 --first-parent --before='<bound>' main)" main -- lean ':(exclude,glob)lean/**/*.md' ':(exclude,glob)lean/**/LICENSE*' ':(exclude,glob)lean/**/Attribution/**'`;

@@ -1,4 +1,4 @@
-"""The interim check of clause (b) of the tier-2 carry-forward rule."""
+"""The check of clause (b) of the tier-2 carry-forward rule between two trees."""
 
 from __future__ import annotations
 
@@ -10,8 +10,9 @@ import sys
 import pytest
 
 __all__ = [
-    'test_unchanged_and_comment_only_trees_carry_forward',
+    'test_unchanged_row_and_card_carry_forward',
     'test_each_meaning_change_ends_carry_forward',
+    'test_a_base_without_a_surface_is_checked_in_two_legs',
 ]
 
 _ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -29,6 +30,15 @@ _OUTSIDE = 'lean/Collatz/Topic/L6_Other/Statement.lean'
 #: the card, nested two folder levels under theory as the corpus allows
 _CARD = 'collatz/theory/topic/sub/L5_sample_claim/_index.md'
 _MANIFEST = 'lean/Manifest.json'
+_CLAIM_TEXT = (
+    'import Mathlib.Tactic\nimport Collatz.Core\n\n'
+    '/-- The statement. -/\ndef Collatz.L5.statement : Prop := Collatz.k = 3\n'
+)
+_CARD_TEXT = (
+    '---\nname: theory/topic/sub/L5_sample_claim\nid: L5\nstatement: |\n'
+    '  k equals three.\n  Nothing more.\nstatus: proved\ntier: 2\n'
+    'lean: Collatz.L5.claim\n---\n\n# theory/topic/sub/L5_sample_claim\n'
+)
 
 
 def _write(root: pathlib.Path, path: str, text: str) -> None:
@@ -37,7 +47,7 @@ def _write(root: pathlib.Path, path: str, text: str) -> None:
     file.write_text(text, encoding='utf-8')
 
 
-def _manifest(axioms: list[str]) -> str:
+def _manifest(axioms: list[str], surface: str | None = 'f00d') -> str:
     row = {
         'id': 'L5',
         'module': _MODULE,
@@ -50,70 +60,72 @@ def _manifest(axioms: list[str]) -> str:
         'depends': [],
         'statement': {'sha256': 'a', 'sha256Unfolded': 'b', 'pretty': 'x'},
     }
+    if surface is not None:
+        row['surface'] = {'sha256': surface, 'constants': 2, 'external': 3}
     return json.dumps({'claims': [row]}, indent=1) + '\n'
 
 
-@pytest.fixture
-def repo(tmp_path: pathlib.Path) -> pathlib.Path:
-    """A committed tree with a claim module, a shared definition it imports, a card and a manifest."""
-    root = tmp_path / 'repo'
+def _commit(root: pathlib.Path, message: str) -> str:
+    subprocess.run([*_GIT, 'add', '-A'], cwd=root, check=True)
+    subprocess.run([*_GIT, 'commit', '-qm', message], cwd=root, check=True)
+    return subprocess.run(
+        ['git', 'rev-parse', 'HEAD'],
+        cwd=root,
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout.strip()
+
+
+def _seed(root: pathlib.Path, manifest: str) -> None:
     root.mkdir()
     subprocess.run([*_GIT, 'init', '-q', '-b', 'main'], cwd=root, check=True)
     _write(root, _SHARED, 'def Collatz.k : Nat := 3 -- the shared constant\n')
     _write(root, _OUTSIDE, 'def Collatz.L6.m : Nat := 4\n')
-    _write(
-        root,
-        _CLAIM,
-        'import Mathlib.Tactic\nimport Collatz.Core\n\n/-- The statement. -/\ndef Collatz.L5.statement : Prop := Collatz.k = 3\n',
-    )
-    _write(
-        root,
-        _CARD,
-        '---\nname: theory/topic/sub/L5_sample_claim\nid: L5\nstatement: |\n  k equals three.\n  Nothing more.\nstatus: proved\ntier: 2\nlean: Collatz.L5.claim\n---\n\n# theory/topic/sub/L5_sample_claim\n',
-    )
-    _write(root, _MANIFEST, _manifest(['propext']))
+    _write(root, _CLAIM, _CLAIM_TEXT)
+    _write(root, _CARD, _CARD_TEXT)
+    _write(root, _MANIFEST, manifest)
     _write(root, 'lean/lean-toolchain', 'leanprover/lean4:v4.32.0-rc1\n')
-    subprocess.run([*_GIT, 'add', '-A'], cwd=root, check=True)
-    subprocess.run([*_GIT, 'commit', '-qm', 'base'], cwd=root, check=True)
+
+
+@pytest.fixture
+def repo(tmp_path: pathlib.Path) -> pathlib.Path:
+    """A committed tree with a claim module, a shared definition, a card and a manifest with a surface digest."""
+    root = tmp_path / 'repo'
+    _seed(root, _manifest(['propext']))
+    _commit(root, 'base')
     return root
 
 
-def test_unchanged_and_comment_only_trees_carry_forward(repo: pathlib.Path) -> None:
-    """No change, a comment-only change in the closure, and a code change outside it all hold."""
-    assert check_carry_forward(repo, 'L5', 'HEAD', None) == []
-    _write(repo, _SHARED, 'def Collatz.k : Nat := 3 -- reworded\n')
-    _write(repo, _OUTSIDE, 'def Collatz.L6.m : Nat := 5\n')
-    _write(
-        repo,
-        _CLAIM,
-        (repo / _CLAIM).read_text().replace('The statement.', 'The claim statement.'),
-    )
-    assert check_carry_forward(repo, 'L5', 'HEAD', None) == []
-    result = subprocess.run(
-        [sys.executable, str(_SCRIPT), 'L5', 'HEAD', '--root', str(repo)],
+def _run(repo: pathlib.Path, *args: str) -> subprocess.CompletedProcess[str]:
+    return subprocess.run(
+        [sys.executable, str(_SCRIPT), 'L5', *args, '--root', str(repo)],
         capture_output=True,
         text=True,
     )
+
+
+def test_unchanged_row_and_card_carry_forward(repo: pathlib.Path) -> None:
+    """An unchanged row and card hold whatever else changed under lean/: the row carries the surface."""
+    assert check_carry_forward(repo, 'L5', 'HEAD', None) == []
+    _write(repo, _SHARED, 'def Collatz.k : Nat := 3 -- reworded\n')
+    _write(repo, _CLAIM, _CLAIM_TEXT.replace('The statement.', 'The claim statement.'))
+    assert check_carry_forward(repo, 'L5', 'HEAD', None) == []
+    result = _run(repo, 'HEAD')
     assert result.returncode == 0, result.stdout + result.stderr
+    assert 'one leg' in result.stdout
     assert 'clause (b) holds' in result.stdout
 
 
 @pytest.mark.parametrize(
     ('path', 'text', 'reason'),
     [
-        (
-            _SHARED,
-            'def Collatz.k : Nat := 4 -- the shared constant\n',
-            'code changed inside the import closure',
-        ),
-        (
-            _CLAIM,
-            'import Mathlib.Tactic\nimport Collatz.Core\n\ndef Collatz.L5.statement : Prop := Collatz.k = 4\n',
-            'code changed inside the import closure',
-        ),
+        (_MANIFEST, _manifest(['propext'], surface='beef'), 'surface digest changed'),
         (
             _CARD,
-            '---\nname: theory/topic/sub/L5_sample_claim\nid: L5\nstatement: |\n  k equals four.\nstatus: proved\ntier: 2\nlean: Collatz.L5.claim\n---\n\n# theory/topic/sub/L5_sample_claim\n',
+            _CARD_TEXT.replace(
+                '  k equals three.\n  Nothing more.\n', '  k equals four.\n'
+            ),
             "card's statement field changed",
         ),
         (
@@ -123,13 +135,7 @@ def test_unchanged_and_comment_only_trees_carry_forward(repo: pathlib.Path) -> N
         ),
         ('lean/lean-toolchain', 'leanprover/lean4:v4.33.0\n', 'pin change'),
     ],
-    ids=[
-        'shared definition',
-        'statement',
-        'card field',
-        'manifest row',
-        'toolchain pin',
-    ],
+    ids=['surface digest', 'card field', 'manifest row', 'toolchain pin'],
 )
 def test_each_meaning_change_ends_carry_forward(
     repo: pathlib.Path, path: str, text: str, reason: str
@@ -138,10 +144,66 @@ def test_each_meaning_change_ends_carry_forward(
     _write(repo, path, text)
     reasons = check_carry_forward(repo, 'L5', 'HEAD', None)
     assert any(reason in r for r in reasons), reasons
-    result = subprocess.run(
-        [sys.executable, str(_SCRIPT), 'L5', 'HEAD', '--root', str(repo)],
-        capture_output=True,
-        text=True,
-    )
+    result = _run(repo, 'HEAD')
     assert result.returncode == 1
     assert 'does not hold' in result.stdout
+
+
+@pytest.mark.parametrize(
+    ('leg1_shared', 'leg1_manifest', 'leg2_surface', 'expected'),
+    [
+        ('def Collatz.k : Nat := 3 -- reworded\n', None, 'f00d', []),
+        (
+            'def Collatz.k : Nat := 4 -- the shared constant\n',
+            None,
+            'f00d',
+            ['leg 1', 'code changed inside the import closure'],
+        ),
+        (
+            None,
+            _manifest(['propext', 'Classical.choice'], surface='f00d'),
+            'f00d',
+            ['leg 1', 'manifest row changed in axioms'],
+        ),
+        (None, None, 'beef', ['leg 2', 'surface digest changed']),
+    ],
+    ids=[
+        'comment-only in leg 1',
+        'code change in leg 1',
+        'axioms in leg 1',
+        'surface in leg 2',
+    ],
+)
+def test_a_base_without_a_surface_is_checked_in_two_legs(
+    tmp_path: pathlib.Path,
+    leg1_shared: str | None,
+    leg1_manifest: str | None,
+    leg2_surface: str,
+    expected: list[str],
+) -> None:
+    """A base row without a surface compares shared fields and the closure to the first surface, then surfaces."""
+    root = tmp_path / 'repo'
+    _seed(root, _manifest(['propext'], surface=None))
+    base = _commit(root, 'bound tree, no surface yet')
+    if leg1_shared is not None:
+        _write(root, _SHARED, leg1_shared)
+    _write(root, _MANIFEST, leg1_manifest or _manifest(['propext'], surface='f00d'))
+    _commit(root, 'the surface is first recorded')
+    row = json.loads((root / _MANIFEST).read_text())
+    row['claims'][0]['surface']['sha256'] = leg2_surface
+    _write(root, _MANIFEST, json.dumps(row, indent=1) + '\n')
+    # a code change outside the closure in leg 2 is not the statement's business
+    _write(root, _OUTSIDE, 'def Collatz.L6.m : Nat := 5\n')
+    _commit(root, 'head')
+    reasons = check_carry_forward(root, 'L5', base, 'HEAD')
+    if not expected:
+        assert reasons == []
+    else:
+        assert reasons, 'a reason was expected'
+        assert all(any(piece in r for r in reasons) for piece in expected), reasons
+    result = _run(root, base, 'HEAD')
+    assert 'leg 1' in result.stdout, result.stdout
+    assert 'leg 2' in result.stdout, result.stdout
+    assert result.returncode == (0 if not expected else 1), (
+        result.stdout + result.stderr
+    )

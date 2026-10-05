@@ -326,20 +326,21 @@ inside them honest.
   `deltaExpand` step of `lean/Audit/Main.lean`). Never cite the legacy field as
   statement-fidelity evidence for a named-parts claim; the Fidelity pins and
   hand-transcription probes remain the actual defense.
-- **Residual fingerprint blind spot (bare shared namespace).** Constants in the
-  bare `Collatz` namespace (shared coordinates, connector decls) are tracked by
-  NO digest: `sha256Unfolded` unfolds the claim's own namespace only, so
-  mutating a shared definition leaves every manifest field byte-identical.
-  Claims consuming bare-namespace constants in their statements are exposed. A
-  fresh build plus `audit --check` verifies the present tree; the blind spot
-  concerns change detection, not a substitute for that verification. The row's
-  `surface` fingerprint, once the audit records it, closes that gap by digesting
-  the statement's whole definitional closure within the corpus (each
-  bare-`Collatz` constant the statement closure reaches), an additive audit
-  change made on its own, never during unrelated mathematical work; until then
-  `scripts/claim_carry_forward.py` admits only comment-only changes inside the
-  claim's import closure ([[verification]] "Exact subjects and durable
-  evidence", the carry-forward rule).
+- **Statement digests and the bare shared namespace.** Constants in the bare
+  `Collatz` namespace (shared coordinates, connector decls) are tracked by
+  neither statement digest: `sha256Unfolded` unfolds the claim's own namespace
+  only, so mutating a shared definition leaves both statement digests
+  byte-identical. The row's `surface` fingerprint closes that gap by digesting
+  the statement's whole definitional closure within the corpus, each
+  bare-`Collatz` constant the statement reaches included, with the Mathlib
+  boundary recorded by name and type, so that a change inside any reached
+  definition moves the row and `audit --check` fails the gate until the manifest
+  is re-emitted and the claim re-graded; `scripts/claim_carry_forward.py`
+  reports the same comparison between two trees without Lean, in two legs when
+  the bound tree's row predates the surface field ([[verification]] "Exact
+  subjects and durable evidence", the carry-forward rule). A fresh build plus
+  `audit --check` verifies the present tree; the digests concern change
+  detection, not a substitute for that verification.
 - **Temporal-custody hazards in staged correspondence prose** — the corpus
   timelessness law applied to statement-correspondence and verification packs,
   as a manual review checklist of four classes: `mutable_generated_digest` (a
@@ -368,12 +369,13 @@ governs here.
   `Collatz/Wall/L261_CfLadderFloors/Cells.lean` holds `wordCP`, `wordCP_spec`,
   and `chkRot1054`.
 - **Bare-namespace constants.** The shared map `collatzT` is a constant of the
-  bare `Collatz` namespace, of the kind the fingerprint blind spot leaves
-  untracked.
+  bare `Collatz` namespace, of the kind the statement digests leave untracked
+  and the `surface` digest covers.
 - **Bare-namespace promotion is a dedicated refactor.** Claim folders declare
   shared vocabulary in the bare `Collatz` namespace — for example L325's
   `TOrbitDiverges_iterate` and `oddSteps_succ` in its `TameWindow.lean` leaf —
   and such names are promoted into `Collatz/Core` only in a dedicated core
   refactor, never as a side edit: Core is frozen (`Collatz/Core.lean`), and
-  bare-namespace definitions that a claim statement reaches sit in the surface
-  the shared-definition fingerprint blind spot leaves untracked.
+  bare-namespace definitions that a claim statement reaches sit in the
+  statement's `surface` digest, which the statement digests alone leave
+  untracked.

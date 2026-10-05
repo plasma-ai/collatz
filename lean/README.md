@@ -165,18 +165,18 @@ a fixture adds a probe module and cannot change an existing definition; the
 check's bite was shown on 2026-10-04 by an edit of a reached definition that
 moved the row and a restoration that brought the manifest back byte for byte,
 recorded outside the repository. `scripts/claim_carry_forward.py` compares a
-claim's row, surface included, and its card's statement field between two trees:
-the mechanical check of the carry-forward rule's clause (b)
-(`wiki/verification.md` "Exact subjects and durable evidence"). Pretty-print
-churn at toolchain bumps is accepted: visible, diffable, reviewable. The
-top-level `compiler` array lists every admitted axiom in the corpus the same
-way, so a result without a claim row is still visible; a kernel-only corpus
-writes `"compiler": []` in every row and at top level. The `declarations` array
-is the cross-check surface the repo-level reference linter (`collatz reflint`)
-joins against claim frontmatter (`lean:` fields, tiers) in `collatz/theory/`;
-reflint also gates each row's `depends` against the claim page's `depends_on`
-disclosure and joins each row's `compiler` list to the card's
-`assumes: compiler` in both directions.
+claim's row, surface included, and its card's statement field between two trees,
+in two legs when the bound tree's row predates the surface field: the mechanical
+check of the carry-forward rule's clause (b) (`wiki/verification.md` "Exact
+subjects and durable evidence"). Pretty-print churn at toolchain bumps is
+accepted: visible, diffable, reviewable. The top-level `compiler` array lists
+every admitted axiom in the corpus the same way, so a result without a claim row
+is still visible; a kernel-only corpus writes `"compiler": []` in every row and
+at top level. The `declarations` array is the cross-check surface the repo-level
+reference linter (`collatz reflint`) joins against claim frontmatter (`lean:`
+fields, tiers) in `collatz/theory/`; reflint also gates each row's `depends`
+against the claim page's `depends_on` disclosure and joins each row's `compiler`
+list to the card's `assumes: compiler` in both directions.
 
 ## Building
 
