@@ -209,8 +209,8 @@ Every keep test then holds, and the full superset's default ceiling sum is
 
 ## Launch notes
 
-The commit hook runs the Lean legs unless a valid validated-tree receipt covers
-the prospective `lean/` tree, so a fresh worktree with no receipt runs them on
+The commit hook runs the Lean leg unless a valid validated-tree receipt covers
+the prospective `lean/` tree, so a fresh worktree with no receipt runs it on
 its first commit even when `lean/` is untouched; on a cold cache
 `lean/scripts/gate.sh` refuses before any build with the `lake exe cache get`
 remedy and never compiles mathlib.

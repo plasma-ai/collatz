@@ -109,5 +109,5 @@ Verification tiers describe the scrutiny the retained record supports:
 [The corpus anatomy](docs/anatomy.md) "Tiers" states the complete warrant for
 each tier and [verification](docs/verification.md) defines independent
 verification. [AGENTS.md](AGENTS.md) states the binding conventions, the Python
-tooling and the full check sequence, including the opt-in Lean legs, and
+tooling and the full check sequence, including the opt-in Lean leg, and
 [tools](docs/tools.md) "Gate battery contract" states the gate's rules.

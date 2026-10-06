@@ -66,7 +66,7 @@ grading an independent audit.
    `--exclude-prefix .fractal/` only with a procedure that restores that runtime
    path. Inspect the resulting content and history, validate the assembled
    destination with a station's `validate.sh` (the full native battery; node
-   commit hooks skip the Lean legs only when a valid receipt covers the
+   commit hooks skip the Lean leg only when a valid receipt covers the
    prospective `lean/` tree), and observe actual completion. The validated-tree
    receipt is a gate convenience and never an acceptance record; a tier-2
    warrant is bound to the Lean tree that its dated non-author clean gate

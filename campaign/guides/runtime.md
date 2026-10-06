@@ -168,7 +168,7 @@ This ordinary Git completion also handles an ancestry-only merge: the current
 `fractal commit` can report no staged change while such a merge remains pending.
 It is not a substitute for the terminal station's authorized normal
 `fractal commit "short lowercase summary"`, whose lint hook runs the commit
-battery once for that commit, with the Lean legs added unless a valid receipt
+battery once for that commit, with the Lean leg added unless a valid receipt
 covers the prospective `lean/` tree. Do not bypass a scope or authority denial
 with ordinary Git, `--ignore-scope`, or `--force`. Inspect what actually arrived
 against the recorded pre-merge revision and compose its mathematical interfaces;

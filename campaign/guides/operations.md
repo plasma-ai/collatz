@@ -45,7 +45,7 @@ enlarge that permission.
    mathematical evidence after the last changes. Invoke the authorized local
    `fractal commit "short lowercase summary"`; its lint hook runs
    `uv run --no-sync collatz gate --path . --lean-if-changed --strict` in the
-   prepared target environment. This commit battery adds the Lean legs unless a
+   prepared target environment. This commit battery adds the Lean leg unless a
    valid receipt covers the prospective `lean/` inputs, so do not duplicate it
    immediately beforehand. Use the station's `test.sh` when validation is needed
    without a commit. Inspect the hook result and any rewrites; resolve failures
