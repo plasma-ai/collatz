@@ -51,21 +51,25 @@ Use concise prose that a cold worker can act on. Include:
   path or by the writer that regenerates it, including the `_index.md` link rows
   that `wiki update` rewrites under each root the edits touch and the ledger
   rows of `wiki/lemmas.md` and `wiki/standing.md` that `collatz ledger`
-  regenerates when a claim card changes. A node reads an unnamed regenerated row
-  as a scope breach and stops at it to ask. When the authored edits can land a
-  data asset over 1 MB, name in the write scope the `.gitattributes` path line
-  that the Git LFS rule in [AGENTS](../../AGENTS.md) requires, and nothing else
-  in that file. A node allocates no claim ID beyond those its commission grants;
-  for another it requests one through the clarification route with the exact
-  statement, its area, and its dependencies and their standing, and files the
-  card only after the allocation reaches its inbox. The granted claim directory
-  then enters the write scope; until then the result stays on its research page.
-  State the node's web and network authority: only the surveyor's bundle and
-  charter disable web search, as the [station contracts](../stations/README.md)
-  record, so on every other station a ban binds through the commission text
-  alone. Publication and external communication require their applicable
-  authority; a template is not a grant. Existing authorization remains valid for
-  its task.
+  regenerates when a claim card changes. Every admiral may bring in a paper the
+  library does not hold ([[sources]] "Bring in a paper as an admiral"), so an
+  admiral's write scope names the paper folders `library/<slug>/` it adds and
+  the generated rows a paper produces, which that section lists; a leaf's write
+  scope names neither, since a leaf asks its admiral for a paper. A node reads
+  an unnamed regenerated row as a scope breach and stops at it to ask. When the
+  authored edits can land a data asset over 1 MB, name in the write scope the
+  `.gitattributes` path line that the Git LFS rule in [AGENTS](../../AGENTS.md)
+  requires, and nothing else in that file. A node allocates no claim ID beyond
+  those its commission grants; for another it requests one through the
+  clarification route with the exact statement, its area, and its dependencies
+  and their standing, and files the card only after the allocation reaches its
+  inbox. The granted claim directory then enters the write scope; until then the
+  result stays on its research page. State the node's web and network authority:
+  only the surveyor's bundle and charter disable web search, as the
+  [station contracts](../stations/README.md) record, so on every other station a
+  ban binds through the commission text alone. Publication and external
+  communication require their applicable authority; a template is not a grant.
+  Existing authorization remains valid for its task.
 - **Inputs and product.** Name reachable files, exact subjects when frozen, the
   expected output, its consumer, and a checkable completion condition. Include
   necessary data and environment requirements. A path in the parent's private
@@ -487,6 +491,13 @@ fractal node init TASK \
   --max-iters=ITERATIONS --timeout=RUN_LIMIT --step-timeout=STEP_LIMIT \
   --max-depth=0 --max-children=0 --max-descendants=0
 ```
+
+No recipe passes `--scope`. A campaign node is unbounded, so the engine's scope
+check at `fractal commit` and at the landing's merge admits every path, an
+admiral's paper folders under `library/` included, and the write scope binds as
+commission prose alone. A launch that set `--scope` would need `library` and
+`wiki` among its roots for an admiral's papers and could admit no
+`.gitattributes` path line, so the campaign sets none.
 
 Use fresh init for a source step inventory change or renumbering: reseed can
 leave obsolete same-width filenames alongside the new chain. Prefer a new node

@@ -65,6 +65,19 @@ interfaces and contributor obligations. Own supervision, intake, unresolved
 questions, and integrated progress. This program responsibility applies even
 when no children are permitted; the station does not require a fleet.
 
+Bring in a paper the library does not hold when the work needs it and the
+commission's write scope names the paper folders and the generated rows, under
+`campaign/guides/sources.md` "Bring in a paper as an admiral": check the library
+at the base first and reuse a paper already there; fetch with the `arxiv` tool;
+convert on the farm with exactly
+`mdconvert convert --remote -y library/<slug>/`, never without `--remote`,
+since a local pass loads the converter's models on this host; then write the
+card and regenerate the views. If `arxiv` reports that another run holds the
+network lock, or `mdconvert` that the output tree is locked, wait a minute and
+rerun; never remove a lock file. Children ask you for a paper through the
+clarification route, and the captain brings requested papers in at wave
+boundaries.
+
 ## Rules
 
 - **Authority.** The commission and the current step decide what you may

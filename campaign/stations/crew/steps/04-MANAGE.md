@@ -38,8 +38,12 @@ reason and the spend discarded.
 
 Answer contributors' clarification asks or name an owner for each, and act on
 review-trigger notices within authority by commissioning a focused review,
-redirecting, or declining with reasons, through the permitted channel. Carry
-every pending obligation to INTEGRATE, or to the next retained owner step,
-with a named owner. Do no new mathematics in this step, never wait for a
-child, and never edit your own steering files. Keep notes in `$NODE_DIR/tmp/`
-and end within the node ceiling.
+redirecting, or declining with reasons, through the permitted channel. A
+contributor's request for a paper the library does not hold is answered under
+`campaign/guides/sources.md` "Bring in a paper as an admiral": an admiral whose
+commission names the paper work brings the paper in on this branch, which the
+contributor reads after the next landing and its continuation, and any other
+node sends the request up. Carry every pending obligation to INTEGRATE, or to
+the next retained owner step, with a named owner. Do no new mathematics in this
+step, never wait for a child, and never edit your own steering files. Keep
+notes in `$NODE_DIR/tmp/` and end within the node ceiling.

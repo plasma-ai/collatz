@@ -39,7 +39,7 @@ to integrate a useful result.
 | Validate a settled configuration before substantial work | [Readiness](guides/readiness.md).                                            |
 | Commission or grade a warranted independent audit        | [Verification](guides/verification.md).                                      |
 | Operate an unattended campaign from a fresh clone        | [Captain](guides/captain.md).                                                |
-| Read a converted paper and its renderings during a run   | [Sources](guides/sources.md).                                                |
+| Read a converted paper, or bring one in as an admiral    | [Sources](guides/sources.md).                                                |
 
 The [guides](guides/_index.md) are a reference wiki; the station sources own
 deployed behavior. Shared research guidance lives in root [AGENTS](../AGENTS.md)

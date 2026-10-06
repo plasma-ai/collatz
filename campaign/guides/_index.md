@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-23T18:40:36Z
+updated: 2026-10-06T12:08:37Z
 ---
 
 # guides
@@ -43,8 +43,8 @@ honest provisional work.
 preserving useful mathematics, exact evidence, and clean durable contributions.
 
 [[sources|sources]]: Read the converted paper beside a library PDF, compare its
-renderings with the read-only conversion commands, and repair a garbled passage
-from the PDF.
+renderings, repair a garbled passage from the PDF, and, as an admiral, bring in
+a paper the library does not hold.
 
 [[stations|stations]]: Choose a research, library, examination, Lean, or
 computational station by its promised result, then compose its chain from core

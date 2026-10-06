@@ -224,10 +224,12 @@ top admiral to carry the Lean bar, the share and both rules down to the
 commissions its children write, so that every commission states whether its node
 may use Lean ([[children]] "The constraint") and the share its launches are
 checked against. It also carries, in one paragraph, the roots the node may write
-under and the tools it may run, and the form each shell command takes so the
-harness runs it without a prompt, because an unattended node cannot answer one.
-Stations come from the charters ([[stations]] "Choose by the work"): MANAGE and
-INTEGRATE are kept on every admiral and excluded on leaves.
+under and the tools it may run, among them for every admiral the paper tools and
+the library rows that [[sources]] "Bring in a paper as an admiral" names, and
+the form each shell command takes so the harness runs it without a prompt,
+because an unattended node cannot answer one. Stations come from the charters
+([[stations]] "Choose by the work"): MANAGE and INTEGRATE are kept on every
+admiral and excluded on leaves.
 
 **Claim-ID coordination.** Before the first launch, read the highest allocated
 ID from the generated ledger and grant the top admiral one open range above it.
@@ -400,6 +402,18 @@ admitted child before the root started.
   at the head of the ledger, before any run row, with the spend already booked
   against the same authorization. Every rule below is arithmetic in that cap.
   Until it is named nothing is armed.
+- **Conversions.** A farm conversion ([[sources]] "Bring in a paper as an
+  admiral") spends GPU time that no engine or harness figure counts and that
+  sits outside the cap: it is counted against the conversion budget the owner
+  sets, named to the captain at launch beside the cap. The captain keeps a best
+  estimate: at each wave boundary, the recipe of [[sources]] "Price a conversion
+  from its record", run with the launch instant as its `since`, summed over the
+  papers converted since launch (the work folders under `library/` on the
+  clone's `main` whose ledgers carry farm lines since then), counting the
+  owner's fallback figure for any paper whose record cannot be priced. The
+  estimate goes in the notes cell of the wave's run end row and in one sentence
+  of the checkpoint report, never in the spent, cumulative or headroom cells,
+  and the captain checks in with the owner when it reaches that budget.
 - **Every step is bought.** A child's cap is sized for the steps it keeps at the
   station's recorded rate, and a parent keeps a step only for what it returns
   that no retained step returns ([[children]]). Spend on verification, the
@@ -624,6 +638,16 @@ the reset it ends with do. At the boundary the captain also runs
 `scripts/claim_carry_forward.py` for every tier-2 claim, from its bound revision
 to the clone's `main`, and reports each result in the checkpoint report; the
 cards' dated check sentences are refreshed at closeout, not at every landing.
+The requested papers come in at the boundary too: for each paper that a node
+asked for and that reached the root inbox, and that no landed branch holds, the
+captain, on the clone's `main` with no node running, fetches and converts it
+under [[sources]] "Bring in a paper as an admiral", writes its card, regenerates
+the views and lands them in one commit once the repository battery,
+`collatz gate --lean-if-changed --strict`, passes on the clone's `main`, before
+the next wave is armed, so that the next wave's forks hold it; a request that no
+paper can satisfy is answered through `fractal radio reply` with the reason. The
+captain then prices the papers converted since launch and updates the conversion
+estimate of "Spend rules".
 
 **The memory reading.** A running node's memory is read at every liveness block:
 `liveness.sh` prints each node's footprint, the largest first (`top`'s MEM

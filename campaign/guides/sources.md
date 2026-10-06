@@ -1,8 +1,9 @@
 ---
 name: sources
 desc: |
-  Read the converted paper beside a library PDF, compare its renderings with
-  the read-only conversion commands, and repair a garbled passage from the PDF.
+  Read the converted paper beside a library PDF, compare its renderings, repair
+  a garbled passage from the PDF, and, as an admiral, bring in a paper the
+  library does not hold.
 tags: []
 sources: []
 created: 2026-09-23T00:00:00Z
@@ -18,10 +19,10 @@ page and theorem number as [corpus anatomy](../../docs/anatomy.md#library-cards)
 prescribes. Beside every PDF the converter keeps a Markdown reading copy, so a
 node can search and read the paper's own words without opening the PDF for every
 sentence. This page says what that copy is, how to read it during a run, which
-conversion commands a node may run, and how to repair a passage that reads
-wrong. The reading copy is an aid and never the citation. [[research]] owns the
-use of primary sources in an attack; this page adds nothing to what a node may
-claim from them.
+tool commands a node may run, how an admiral brings in a paper the library does
+not hold, and how to repair a passage that reads wrong. The reading copy is an
+aid and never the citation. [[research]] owns the use of primary sources in an
+attack; this page adds nothing to what a node may claim from them.
 
 ## Know what sits beside the PDF
 
@@ -73,10 +74,11 @@ renderings that agree against the canonical are evidence for a repair; the PDF
 page is the proof. Whatever the reading copy says, cite the PDF by page and
 theorem number as the corpus does.
 
-## Run only the read-only commands
+## Run the read-only commands
 
-During a run a node uses the conversion tools read-only. The read-only
-`mdconvert` commands are exactly `mdconvert diff [--word] WORK [A] [B]`,
+During a run every node reads with the conversion tools, and only an admiral
+writes with them, under the next section. The read-only `mdconvert` commands are
+exactly `mdconvert diff [--word] WORK [A] [B]`,
 `mdconvert state [--at TIMESTAMP] WORK`, which prints the work's state folded
 from its ledger, `mdconvert check [TREE]` without `--repair`, which checks the
 tree's ledger and hash invariants, and
@@ -84,16 +86,158 @@ tree's ledger and hash invariants, and
 the most divergent ones and lists the failures. The renderings and `_state.json`
 may be read directly. None of the read-only commands takes a lock; only a
 writing command (`convert`, `seed`, `check --repair`, `clean`, `prune`) holds a
-folder lock, so nodes reading a tree at the same time never collide. Everything
-else writes and is never run by a node, for its farm cost and the tree lock:
-`convert`, `seed`, `resolve`, `check --repair`, `clean`, `prune`, `ignore`,
-`track` and `install`.
+folder lock, so nodes reading a tree at the same time never collide. Of the
+writing commands an admiral runs `convert` alone, in the one form the next
+section gives; `seed`, `resolve`, `check --repair`, `repair`, `clean`, `prune`,
+`ignore`, `track` and `install` are the maintainers' and are never run by a
+node.
 
-For `arxiv` the read-only command is `arxiv status --offline`; plain
-`arxiv status` takes the network lock and asks arXiv. `add`, `pull`, `repair`
-and `clone` all write, and the CLI holds one machine-wide network lock while
-arXiv blocks the whole address after a burst, so online arXiv work belongs to
-the pre-run passes and never to a node.
+For `arxiv` the read-only command is `arxiv status --offline`, which reads the
+stamps and the records and takes no lock; plain `arxiv status` asks arXiv, and
+`add`, `pull`, `repair` and `clone` write. Every online command shares one paced
+connection with every other `arxiv` run on the machine, because arXiv blocks the
+whole address after a burst, so a run waits its turn rather than racing; the
+tool's README states the pacing. An admiral runs `add`, `pull` and the online
+`status` during a run under the next section. Every other station, scout, crew,
+surveyor, shipwright and engineer, asks its admiral for a paper through the
+clarification route, naming the arXiv id and the use, and the captain brings
+requested papers in at wave boundaries ([[captain]] "The wave boundary"). If
+`arxiv` reports that another run holds the network lock, wait a minute and
+rerun; never remove the lock file, which the tool holds for its own requests and
+whose removal stops the run holding it. If `mdconvert` reports that the output
+tree is locked, the same.
+
+## Bring in a paper as an admiral
+
+Every admiral may bring in a paper the library does not hold during its normal
+work, when its commission's write scope names the paper folders and the
+generated rows below ([[commissioning]] "Authority and boundaries"); a leaf asks
+its admiral, as the previous section says. The fetch and the farm pass take
+minutes, so check the allowance first. Four rules hold.
+
+1. **Check the library at the base first, and reuse a paper already there.**
+   `arxiv status --offline -r library` and `git ls-files library | grep <slug>`
+   read the worktree's holdings without a lock, and
+   `grep -rl '"id": "<arXiv id>"' library/*/.arxiv/` finds a paper by its
+   record. A paper another node landed after this node forked arrives at the
+   next continuation's PREPARE, and a paper the captain brought in at a wave
+   boundary is on `main` for the next wave. The same paper added on two branches
+   conflicts on every file of its folder at the landing, because the converter's
+   records and the record's fetched date carry run stamps, and the conflict is
+   resolved by taking one side whole, so the check spares the landing that work.
+   Name the slug in the commit summary so a duplicate is recognized at the
+   landing.
+
+2. **Fetch under the slug.** The repository names a source by its folder's slug,
+   `library/<slug>/<slug>.pdf`
+   ([corpus anatomy](../../docs/anatomy.md#library-cards)), and `arxiv add`
+   completes a PDF under its own stem, so the fetch lands the slug directly from
+   an empty marker, run from the worktree root:
+
+   ```sh
+   mkdir -p library/<slug>
+   : > library/<slug>/<slug>.pdf
+   arxiv add <arXiv id> library/<slug>/<slug>.pdf
+   ```
+
+   A file that does not read holds no version, so arXiv's newest version
+   replaces the marker, and the record `.arxiv/<slug>.json` and, when arXiv
+   serves them, the TeX bundle `.tex/<slug>/` and the HTML page `.html/<slug>/`
+   land beside it. Nothing else in the repository changes: the tool's cache and
+   its network lock live under the user's cache directory.
+   `arxiv pull -y <path>` brings a held paper to its newest version when the
+   work needs it, and the record keeps the previous one. `arxiv clone` lands the
+   PDF under the arXiv id's stem and never renames, so it is not a node's
+   command.
+
+3. **Convert on the farm, never on this host.** The one conversion command a
+   node runs is exactly
+
+   ```sh
+   mdconvert convert --remote -y library/<slug>/
+   ```
+
+   from the worktree root, with the paper's own folder as the root. `--remote`
+   runs every heavy converter on the deployed farm while every write stays
+   local; a pass without it loads the converter's models on the host, whose
+   memory is the brake's budget ([[captain]] "The brake"), and the tool does not
+   refuse that, so the flag is the guarantee and `convert` is never run without
+   it. The farm preflight refuses a stale or incomplete farm at exit 2 before
+   any dispatch, so a farm failure ends the command and falls back to nothing;
+   `-y` skips the cost prompt, which a headless node cannot answer. The folder
+   root matters too: a pass rooted at `library/` rewrites every work's
+   `_state.json` in a fresh worktree. The pass writes the canonical `<slug>.md`
+   and `.convert/<slug>/`, whose tracked records are `_state.json` and
+   `_history.jsonl` (`library/.gitignore` already keeps the renderings out), and
+   a `.mdconvert.lock` that exists while the pass runs and is git-ignored. The
+   farm's GPU time sits outside the campaign cap and counts against the
+   conversion budget the owner sets; the next section prices it from the paper's
+   record, and the captain keeps the estimate ([[captain]] "Spend rules").
+
+4. **Write the card, then regenerate the views.** The source card `_index.md`,
+   with its `license` key from the record
+   ([tools](../../docs/tools.md#license-audit-contract)), and the result pages
+   in the corpus's own words are authored like any source's
+   ([corpus anatomy](../../docs/anatomy.md#library-cards)). Then run, from the
+   worktree root, `uv run --no-sync wiki update --path library`, as
+   [AGENTS](../../AGENTS.md) "Checks" says. This writer, not the paper tools,
+   makes the one generated change outside the paper's folder: the card's link
+   row in `library/_index.md`. It is regenerated from the tree, so when two
+   branches adding papers conflict on it at a landing, the writer is rerun on
+   the merged tree and no row is merged by hand; the gate fails on a stale one.
+   Two hand edits outside the folder remain, each only when its case arises: a
+   path line in `.gitattributes` under the Git LFS rule, for a landed file over
+   1 MB that no pattern covers, and an exclude line in
+   `library/.wiki/settings.json` for a canonical whose stem the patterns there
+   do not cover (they cover `author_year_slug.md`), so that the canonical stays
+   out of the library wiki
+   ([corpus anatomy](../../docs/anatomy.md#library-cards)); two branches that
+   both add one keep both lines.
+
+## Price a conversion from its record
+
+A farm pass bills GPU time that no engine or harness figure counts, outside the
+campaign cap and against the conversion budget the owner sets, and the paper's
+own converter ledger prices it. Under `--remote` the seven hosted converters run
+on the farm and bill: `docling`, `glm-ocr`, `marker`, `marker-ocr`, `marker2`,
+`marker2-ocr` and `olm-ocr`. Everything else in a record is local and bills no
+GPU time: `pymupdf`, `markitdown`, `anydoc`, `opendataloader`, `pandoc-html`,
+`pandoc-tex`, `inspector`, and `repair`, a model call priced in USD on its own
+lines and not a conversion. Every hosted converter runs on one GPU class at 0.80
+USD per GPU-hour, the rate the converter's own estimate uses. A container bills
+its whole lifetime: the start, with the image and the model load, which a
+converter's ledger `seconds` leave out, since the clock starts after the models
+load (`olm-ocr`, resumable, is the exception whose `seconds` include its engine
+starts); the job, the `seconds` of each `convert` line, ok or error alike, so a
+retried converter bills each line; and an idle tail of 300 seconds after its
+last job, the farm's setting. Containers are per hosted converter per pass and
+are shared by every work in the pass, so an admiral's one-paper pass pays each
+tail in full. Per paper, the farm seconds are the sum of `seconds` over the
+record's `convert` lines whose converter is one of the seven, the containers are
+the distinct run and converter pairs among them, and
+`usd = (farm seconds + 420 x containers) / 3600 x 0.80`, where the 420 seconds
+per container are the 300-second tail plus a 120-second allowance for the model
+load the record does not hold, the estimate's loose end, worth tens of cents per
+paper. One command prices a record, from the worktree root with `jq` 1.6 or
+later:
+
+```sh
+jq -Rn --arg since 2026-10-06T00:00:00Z '[inputs|fromjson?|select(.event=="convert" and .seconds!=null and .timestamp>=$since and (.converter|IN("docling","glm-ocr","marker","marker-ocr","marker2","marker2-ocr","olm-ocr")))] | (map(.seconds)|add//0) as $run | (map([.run,.converter])|unique|length) as $n | {farm_seconds:$run, containers:$n, usd:((($run+420*$n)/3600*0.80)*100|round/100)}' library/<paper>/.convert/<stem>/_history.jsonl
+```
+
+Set `--arg since` to the launch instant, in UTC in the ledger's own timestamp
+format, so that a re-converted old paper counts only its new lines, or to
+`1970-01-01T00:00:00Z` for a paper's whole record; the path is the paper's
+record, `library/<slug>/.convert/<slug>/_history.jsonl` here. The library's
+`abouzaid_2006_jtnb`, converted in three passes (`marker` twice, `marker2-ocr`
+twice, `glm-ocr` once), prices over its whole record at 376.9 farm seconds, 5
+containers and 0.55 USD, its four `repair` lines excluded; a single pass over a
+paper of ten to twenty pages with the standard lineup comes to about 0.3 to 0.5
+USD, and a scan or a long book says so in its seconds. At each wave boundary the
+captain sums the `usd` field over the papers converted since launch, counts the
+owner's fallback figure for any paper whose record cannot be priced, and checks
+in with the owner when the estimate reaches the conversion budget the owner sets
+([[captain]] "Spend rules").
 
 ## Fix a garbled passage and record it
 
@@ -145,4 +289,7 @@ uv tool install --python 3.13 'plasma-arxiv @ git+https://github.com/plasma-ai/a
 ```
 
 Python 3.11 to 3.13 is the range both accept. No extras are needed for reading:
-`diff`, `status`, `state` and `check` use only the core install.
+`diff`, `status`, `state` and `check` use only the core install. An admiral's
+farm pass needs the converter's `modal` extra and the farm's credentials, which
+the campaign machine carries and the maintainers set up before a run; a node
+never deploys the farm.

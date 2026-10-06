@@ -32,9 +32,13 @@ the combined argument and sustained attacks' sketches.
 When a source or route investigation would decide the next move, inspect the
 precise statements, hypotheses, conventions, and proofs needed for that use.
 Retain exact references and read standing, distinguish an inspected statement
-from a checked proof, and disclose unverified source dependence. Develop the
-connection far enough to show its mathematical effect and choose the probe that
-best resolves the consequential uncertainty.
+from a checked proof, and disclose unverified source dependence. When that
+source is a paper the library does not hold, bring it in under
+`campaign/guides/sources.md` "Bring in a paper as an admiral" within the
+commission's write scope, checking the allowance first because the fetch and
+the farm pass take minutes, and read its canonical. Develop the connection
+far enough to show its mathematical effect and choose the probe that best
+resolves the consequential uncertainty.
 
 When the program needs children the launch grant permits, name each child in
 the checkpoint by its return sentence under `campaign/guides/children.md` and
