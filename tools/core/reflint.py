@@ -493,10 +493,8 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
     it holds and is not a finding. The sweep is unmasked (code spans and
     fences count, since code and recipes carry paths too) and covers ALL
     tracked and non-ignored untracked files; binary files are sniffed and
-    skipped. Ignored scratch stays outside the sweep. A declared sealed
-    snapshot (a byte-exact original whose digest a filed grade names) is
-    exempt and noted. Outside a Git checkout the machine-local sweep is
-    skipped with a note.
+    skipped. Ignored scratch stays outside the sweep. Outside a Git checkout
+    the machine-local sweep is skipped with a note.
     """
     import subprocess
 
@@ -586,9 +584,8 @@ _RETIRED_PATTERN = re.compile(
 
 #: the filed records that kept a retired path as history at the swap, under
 #: their rule (a path that resolved at the base changed; bare mentions,
-#: quoted commands and the retired node pages' names stayed), listed by path
-#: in the style of the sealed-snapshot exemptions: every other record, a
-#: record filed later among them, is swept
+#: quoted commands and the retired node pages' names stayed), listed by path:
+#: every other record, a record filed later among them, is swept
 _RECORDS_KEEPING_RETIRED_PATHS = frozenset(
     (
         'wiki/research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope_report.md',

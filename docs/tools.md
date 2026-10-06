@@ -450,13 +450,8 @@ on findings (`path:line: message` on stdout, advisory notes on stderr):
    `.fractal/` is a placeholder whatever it holds and passes, and a retained
    copy that brackets a real node name records the substitution on its home
    page. The `.fractal/` and `.worktrees/` trees are themselves exempt, with a
-   note on stderr. A declared sealed snapshot, a byte-exact original whose
-   digest a filed grade names, is exempt and noted; its record page states the
-   exemption and the reason, and the declaration is the module-level tuple
-   `_SEALED_SNAPSHOT_EXEMPT` in `tools/core/reflint.py`, so declaring one is a
-   tools change covered by the tools test suite. Private runtime data must not
-   appear in the publication tree. Outside a Git checkout the machine-local
-   sweep is skipped with a note.
+   note on stderr. Private runtime data must not appear in the publication tree.
+   Outside a Git checkout the machine-local sweep is skipped with a note.
 7. Retired conventions paths (the swap guard of 2026-10-05): every tracked or
    non-ignored untracked text file, swept UNMASKED like surface 6, is free of
    the thirteen conventions page names and the `nodes/` folder under `wiki/`,
@@ -480,14 +475,13 @@ its `library/<folder>/`, the paper's own words in full and never a page -- and
 the predicate is `is_library_canonical` in `tools/core/files.py`, so widening or
 narrowing the exemption is a tools change covered by the tools test suite.
 
-**Manifest schema the linter reads** (the contract for `lake exe audit`): either
-a JSON array of fully qualified declaration-name strings, or an object whose
-`declarations` array holds strings or objects carrying a `name` field. Anything
-else is a finding. Claim rows ride the object form's `claims` array (`id`: an
-`L<n>` string, `depends`: a list of `L<n>` strings, `compiler`: a list of
-objects with string fields `axiom`, `declaration`, `module`); a present
-`compiler` value of another shape is the finding
-`compiler must be a list of axiom records`. The kernel-dependency and
+**Manifest schema the linter reads** (the contract for `lake exe audit`): an
+object whose `declarations` array holds fully qualified declaration-name strings
+or objects carrying a `name` field. Anything else is a finding. Claim rows ride
+the manifest's `claims` array (`id`: an `L<n>` string, `depends`: a list of
+`L<n>` strings, `compiler`: a list of objects with string fields `axiom`,
+`declaration`, `module`); a present `compiler` value of another shape is the
+finding `compiler must be a list of axiom records`. The kernel-dependency and
 compiler-assumption checks read only what the manifest records, so a manifest
 emitted without claim rows silently skips them.
 

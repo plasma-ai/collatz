@@ -372,7 +372,7 @@ def test_c6_emits_one_verdict_and_preserves_owed_legs(
 def test_precommit_screens_only_the_paths_its_configuration_covers(
     repo: pathlib.Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    """Test wiki/ and lean/ stay out of pre-commit except lean/scripts/*.sh."""
+    """Test pre-commit screens only the paths the configuration's exclude leaves in."""
     git(repo, 'checkout', '-q', 'lane')
     write_page(repo / 'wiki' / 'research' / 'wall' / 'note.md', '# note')
     write_page(repo / 'lean' / 'Collatz' / 'Basic.lean', '-- lean')

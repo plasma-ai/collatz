@@ -585,7 +585,7 @@ by `lean/scripts/gate.sh` before any Lake command, so an incremental gate
 compiles nothing and a full build stays near the figure the Lean `README.md`
 "Building" gives; a Lean-writing node's commission states that its hook runs the
 capped gate and that the node runs no `lake build` of its own outside
-`scripts/gate.sh`. The free-memory and process-count reading precedes every
+`scripts/gate.sh`. The available-memory and process-count reading precedes every
 build and every paid launch, and its `lean` and `lake` process check is what
 enforces one compile at a time: a compile that would be the second on the
 machine refuses itself. The campaign reading's swap test, no swap-outs during

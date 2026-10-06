@@ -2,8 +2,8 @@
 
 Shared tooling for the Collatz corpus: canonical maps, orbit calculus, the claim
 ledger generator, the reference linter, the display-extinction gate, the gate
-battery, the report-only evidence runner, the merge screen, and the repo-local
-hook installer.
+battery, the report-only evidence runner, the one-off audits, the merge screen,
+and the repo-local hook installer.
 
 The package holds the logic the corpus's machine evidence shares, so every
 claim's `evidence/main.py` states its check against one set of exactly-defined
@@ -36,6 +36,8 @@ primitives instead of restating them:
 - `tools.core.gate` -- the convention-6 gate battery behind `collatz gate`.
 - `tools.core.evidence` -- the report-only evidence runner behind
   `collatz evidence`.
+- `tools.core.audits` -- the report-only lead and license audits behind
+  `collatz lead-audit` and `collatz license-audit`.
 - `tools.core.screen` -- the merge screen behind `collatz screen`.
 - `tools.core.hooks` -- the repo-local git hook installer (the pre-push
   backstop).
@@ -341,4 +343,4 @@ uv run --no-sync pyright
 The `docs` (Sphinx) and `security` (`safety`) dependency groups are template
 blocks carried from the org package template. The repository has no Sphinx
 configuration and runs no `safety` audit, so no install step names them;
-`uv sync` installs no group unless asked.
+`uv sync` installs only the default `evidence` group unless asked.

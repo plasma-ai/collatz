@@ -431,7 +431,7 @@ def test_digest_tracks_only_refusal_inputs(
     source: str,
     invalidates: bool,
 ) -> None:
-    """Hash refusal inputs; gate or helper edits alone need no new refusal stamp."""
+    """Hash refusal inputs; gate or helper edits alone need no new self-test stamp."""
     stamp = (lean_project / 'scripts/selftest.stamp').read_text(encoding='utf-8')
     path = lean_project / source
     _write(path, path.read_text(encoding='utf-8') + '\n')

@@ -172,11 +172,10 @@ def display_gate(app: typer.Typer) -> typer.Typer:
         """Gate rational and registered irrational decimal displays.
 
         Recursively scans every `.md` and `.py` file under `wiki/` and
-        `library/`,
-        reports each parsed rational display with its original source
-        line and exact direction, and verifies the registered repaired
-        and irrational sites. Exit 0 means the rational checks pass and
-        the registered sites remain present; exponent expressions and
+        `library/`, reports each parsed rational display with its original
+        source line and exact direction, and verifies the registered
+        repaired and irrational sites. Exit 0 means the rational checks pass
+        and the registered sites remain present; exponent expressions and
         unregistered irrational displays are outside this coverage.
         """
         # resolve the repository root
