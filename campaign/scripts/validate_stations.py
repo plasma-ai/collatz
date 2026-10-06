@@ -74,6 +74,7 @@ MAIN = {
     'surveyor': 'ATTACK',
     'shipwright': 'WORK',
     'engineer': 'WORK',
+    'librarian': 'EXTRACT',
 }
 # The steps at the work_timeout ceiling.
 WORK_STEPS = {
@@ -546,7 +547,7 @@ def expected_frontmatter(station, step_name, case):
                      effort='max')
     if station in ('shipwright', 'engineer') and step_name == 'CHALLENGE':
         front['detached'] = 'true'
-    if station in MAIN and station != 'surveyor' and step_name == MAIN[station]:
+    if station not in ('surveyor', 'librarian') and step_name == MAIN[station]:
         front['detached'] = 'true'
     if step_name in WORK_STEPS[station]:
         front['timeout'] = case.work_timeout
