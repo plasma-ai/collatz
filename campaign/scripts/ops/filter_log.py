@@ -31,6 +31,7 @@ not checkouts.
 
 Usage: filter_log.py [--clone <path>] [--captain <path>] [--repo <path>] <file> [<file>...]
 """
+
 import os
 import re
 import subprocess
@@ -67,13 +68,16 @@ other_worktree = None
 if clone:
     clone = os.path.abspath(clone.rstrip('/'))
     PATHS.append((clone, '<clone>'))
-    committer = subprocess.run(['git', '-C', clone, 'config', 'user.email'],
-                               capture_output=True, text=True).stdout.strip()
+    committer = subprocess.run(
+        ['git', '-C', clone, 'config', 'user.email'], capture_output=True, text=True
+    ).stdout.strip()
     # Any other checkout beside the clone: the pattern is derived from the
     # clone's parent directory; the clone itself is replaced by the path rules
     # first. Skipped for a clone directly under the home directory.
     if os.path.dirname(clone) != HOME:
-        other_worktree = re.compile(re.escape(os.path.dirname(clone) + '/') + r'[^/\s"\']+')
+        other_worktree = re.compile(
+            re.escape(os.path.dirname(clone) + '/') + r'[^/\s"\']+'
+        )
 if captain:
     PATHS.append((os.path.abspath(captain.rstrip('/')), '<captain folder>'))
 if repo:
@@ -89,14 +93,12 @@ if committer:
 # a whole token, bounded by whitespace, quotes, slashes or punctuation other
 # than the characters that extend a name, so an account name that spells a
 # placeholder's or another word's letters never corrupts it.
-ACCOUNT_TOKEN = re.compile(
-    r'(?<![\w<>~.-])' + re.escape(ACCOUNT) + r'(?![\w<>~.-])'
-)
+ACCOUNT_TOKEN = re.compile(r'(?<![\w<>~.-])' + re.escape(ACCOUNT) + r'(?![\w<>~.-])')
 
 for path in args:
     # A caller may pass an optional product or an unmatched glob; skip it.
     if not os.path.isfile(path):
-        print(f"{path.rsplit('/', 1)[-1]}: not a file, skipped")
+        print(f'{path.rsplit("/", 1)[-1]}: not a file, skipped')
         continue
     with open(path, 'rb') as fh:
         data = fh.read()
@@ -121,4 +123,4 @@ for path in args:
         hits['<account>'] = n
     with open(path, 'wb') as fh:
         fh.write(text.encode('utf-8', errors='surrogateescape'))
-    print(f"{path.rsplit('/', 1)[-1]}: {hits if hits else 'no machine path found'}")
+    print(f'{path.rsplit("/", 1)[-1]}: {hits if hits else "no machine path found"}')

@@ -33,26 +33,39 @@ Usage: cap_check.py --cap C --spent S --max-cost M --rate r [--ceiling-min 360]
                     [--concurrent 1] [--closeout-share 0.10] [--stop-share 0.80]
                     [--largest-step 0] [--expected-min D]
 """
+
 import argparse
 import sys
 
 p = argparse.ArgumentParser()
-p.add_argument("--cap", type=float, required=True)
-p.add_argument("--spent", type=float, required=True)
-p.add_argument("--max-cost", type=float, required=True)
-p.add_argument("--rate", type=float, required=True,
-               help="the largest main-step rate the ledger has recorded for the station, USD per minute")
-p.add_argument("--ceiling-min", type=float, default=360.0)
-p.add_argument("--concurrent", type=int, default=1,
-               help="every Codex node of this campaign that can be running after the arming, active roots and their children included")
-p.add_argument("--closeout-share", type=float, default=0.10)
-p.add_argument("--stop-share", type=float, default=0.80)
-p.add_argument("--largest-step", type=float, default=0.0,
-               help="the largest single Codex step the ledger has recorded for the node's retained step kinds at its work_timeout")
-p.add_argument("--expected-min", type=float, default=None)
+p.add_argument('--cap', type=float, required=True)
+p.add_argument('--spent', type=float, required=True)
+p.add_argument('--max-cost', type=float, required=True)
+p.add_argument(
+    '--rate',
+    type=float,
+    required=True,
+    help='the largest main-step rate the ledger has recorded for the station, USD per minute',
+)
+p.add_argument('--ceiling-min', type=float, default=360.0)
+p.add_argument(
+    '--concurrent',
+    type=int,
+    default=1,
+    help='every Codex node of this campaign that can be running after the arming, active roots and their children included',
+)
+p.add_argument('--closeout-share', type=float, default=0.10)
+p.add_argument('--stop-share', type=float, default=0.80)
+p.add_argument(
+    '--largest-step',
+    type=float,
+    default=0.0,
+    help="the largest single Codex step the ledger has recorded for the node's retained step kinds at its work_timeout",
+)
+p.add_argument('--expected-min', type=float, default=None)
 a = p.parse_args()
 if a.cap <= 0 or a.concurrent < 1 or a.rate <= 0:
-    print("cap and rate must be positive and concurrent at least 1", file=sys.stderr)
+    print('cap and rate must be positive and concurrent at least 1', file=sys.stderr)
     sys.exit(2)
 
 exposure = a.concurrent * a.rate * a.ceiling_min
@@ -61,21 +74,35 @@ total = a.spent + a.max_cost + exposure + r_close
 stop_line = a.stop_share * a.cap
 ok = total <= a.cap and a.spent <= stop_line
 
-print(f"campaign cap C = {a.cap:.2f} (estimates throughout)")
-print(f"spent S = {a.spent:.4f}; launch stop at {a.stop_share:.0%} of C = {stop_line:.2f}: "
-      f"{'under' if a.spent <= stop_line else 'PASSED (arm nothing)'}")
-print(f"exposure E = {a.concurrent} x {a.rate:.3f} USD/min x {a.ceiling_min:.0f} min = {exposure:.2f} "
-      f"(k = every Codex node of the campaign that can be running after this arming)")
-print(f"closeout reserve R_close = {a.closeout_share:.0%} x C = {r_close:.2f}")
-print(f"arming: S + M + E + R_close = {a.spent:.4f} + {a.max_cost:.2f} + {exposure:.2f} + {r_close:.2f} = {total:.2f} "
-      f"{'<=' if total <= a.cap else '>'} {a.cap:.2f}: {'PASS' if total <= a.cap else 'FAIL'}")
+print(f'campaign cap C = {a.cap:.2f} (estimates throughout)')
+print(
+    f'spent S = {a.spent:.4f}; launch stop at {a.stop_share:.0%} of C = {stop_line:.2f}: '
+    f'{"under" if a.spent <= stop_line else "PASSED (arm nothing)"}'
+)
+print(
+    f'exposure E = {a.concurrent} x {a.rate:.3f} USD/min x {a.ceiling_min:.0f} min = {exposure:.2f} '
+    f'(k = every Codex node of the campaign that can be running after this arming)'
+)
+print(f'closeout reserve R_close = {a.closeout_share:.0%} x C = {r_close:.2f}')
+print(
+    f'arming: S + M + E + R_close = {a.spent:.4f} + {a.max_cost:.2f} + {exposure:.2f} + {r_close:.2f} = {total:.2f} '
+    f'{"<=" if total <= a.cap else ">"} {a.cap:.2f}: {"PASS" if total <= a.cap else "FAIL"}'
+)
 floor = a.largest_step
 if a.expected_min is not None:
     floor = max(floor, a.rate * a.expected_min)
-    print(f"reserve floor: max({a.largest_step:.2f}, {a.rate:.3f} x {a.expected_min:.0f} min) = {floor:.2f}")
+    print(
+        f'reserve floor: max({a.largest_step:.2f}, {a.rate:.3f} x {a.expected_min:.0f} min) = {floor:.2f}'
+    )
 else:
-    print(f"reserve floor: {floor:.2f} (the largest recorded Codex step; pass --expected-min for the rate term)")
-print(f"--reserve-budget must be at least {floor:.2f} (absolute), and --max-cost {a.max_cost:.2f} must exceed it "
-      f"by the real work expected: {'ok' if a.max_cost > floor else 'CAP AT OR UNDER THE RESERVE FLOOR'}")
-print(f"hard worst case for this run: max_cost + one Codex step = {a.max_cost:.2f} + {a.rate * a.ceiling_min:.2f} = {a.max_cost + a.rate * a.ceiling_min:.2f}")
+    print(
+        f'reserve floor: {floor:.2f} (the largest recorded Codex step; pass --expected-min for the rate term)'
+    )
+print(
+    f'--reserve-budget must be at least {floor:.2f} (absolute), and --max-cost {a.max_cost:.2f} must exceed it '
+    f'by the real work expected: {"ok" if a.max_cost > floor else "CAP AT OR UNDER THE RESERVE FLOOR"}'
+)
+print(
+    f'hard worst case for this run: max_cost + one Codex step = {a.max_cost:.2f} + {a.rate * a.ceiling_min:.2f} = {a.max_cost + a.rate * a.ceiling_min:.2f}'
+)
 sys.exit(0 if ok else 1)

@@ -9,7 +9,8 @@
 # (campaign/guides/verification.md "Maintain isolation"). Writes the log and
 # the copies into the receipt folder and filters the log. After the
 # `_template.toml` dump it runs `chain_check.py` on the node dir, and a refused
-# chain exits 7 once the log is written.
+# chain exits 7 once the log is written. A `-` for the commission file skips
+# the NODE.md comparison and the log records the skip.
 #
 # The receipt assertion (captain.md "Lean and memory", the stale-receipt
 # fork): the node worktree's inherited `lean/.lake/validated.json` must be a
@@ -22,11 +23,11 @@
 # The captain's folder for the log filter is RUN_CAPTAIN from the environment
 # or, when the receipt dir sits under a `receipts/` folder, the folder above it.
 #
-# Usage: inspect_node.sh <node name> <clone path> <receipt dir> <commission toml> [--blind]
+# Usage: inspect_node.sh <node name> <clone path> <receipt dir> <commission toml | -> [--blind]
 NODE=${1:?node name}
 CLONE=${2:?clone path}
 OUT=${3:?receipt dir}
-COMMISSION=${4:?commission toml}
+COMMISSION=${4:?commission toml, or - to skip the comparison}
 BLIND=${5:-}
 OPS=$(cd "$(dirname "$0")" && pwd)
 CAPTAIN=${RUN_CAPTAIN:-}
@@ -46,14 +47,18 @@ cd "$CLONE" || exit 2
     echo "\$ cat $ND/config.json"
     cat "$ND/config.json"
     echo
-    echo "\$ commission file line count: $(wc -l <"$COMMISSION" | tr -d ' ') lines ($COMMISSION)"
     echo "\$ NODE.md line count: $(wc -l <"$ND/NODE.md" | tr -d ' ')"
-    echo "\$ commission first body line present in NODE.md:"
-    FIRST=$(sed -n '2p' "$COMMISSION")
-    grep -c -F -- "$FIRST" "$ND/NODE.md"
-    echo "\$ commission last body line present in NODE.md:"
-    LAST=$(grep -v "^'''" "$COMMISSION" | grep -v '^\[values\]' | grep -v '^work_timeout' | grep -v '^$' | tail -n 1)
-    grep -c -F -- "$LAST" "$ND/NODE.md"
+    if [ "$COMMISSION" = "-" ]; then
+        echo "commission comparison skipped: no commission file given (-)"
+    else
+        echo "\$ commission file line count: $(wc -l <"$COMMISSION" | tr -d ' ') lines ($COMMISSION)"
+        echo "\$ commission first body line present in NODE.md:"
+        FIRST=$(sed -n '2p' "$COMMISSION")
+        grep -c -F -- "$FIRST" "$ND/NODE.md"
+        echo "\$ commission last body line present in NODE.md:"
+        LAST=$(grep -v "^'''" "$COMMISSION" | grep -v '^\[values\]' | grep -v '^work_timeout' | grep -v '^$' | tail -n 1)
+        grep -c -F -- "$LAST" "$ND/NODE.md"
+    fi
     echo "\$ Clarification bullet in NODE.md (grep -n -- '--subject' and '--priority'):"
     grep -n -e '--subject' -e '--priority' "$ND/NODE.md"
     echo "\$ cat $ND/_template.toml"

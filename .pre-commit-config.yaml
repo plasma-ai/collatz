@@ -44,11 +44,11 @@ repos:
     rev: v0.16.8
     hooks:
       - id: ruff-check
-        exclude: ^(?!(tools|tests)/)
+        exclude: ^(?!(tools|tests|campaign/scripts/ops)/)
         args:
           - --fix
       - id: ruff-format
-        exclude: ^(?!(tools|tests)/)
+        exclude: ^(?!(tools|tests|campaign/scripts/ops)/)
   - repo: https://github.com/scop/pre-commit-shfmt
     rev: v3.13.1-1
     hooks:

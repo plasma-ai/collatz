@@ -38,6 +38,7 @@ Exit codes:
   2  bad arguments, or the projects directory cannot be listed
   3  no project folder for this worktree, or the folder holds no transcript
 """
+
 import argparse
 import collections
 import glob
@@ -49,10 +50,14 @@ import sys
 HOME = os.path.expanduser('~')
 
 parser = argparse.ArgumentParser(add_help=True)
-parser.add_argument("worktree", help="the node worktree path (it need not exist)")
-parser.add_argument("projects", nargs="?", default=os.path.join(HOME, ".claude", "projects"),
-                    help="the harness projects directory (default ~/.claude/projects)")
-parser.add_argument("--json", action="store_true", dest="as_json")
+parser.add_argument('worktree', help='the node worktree path (it need not exist)')
+parser.add_argument(
+    'projects',
+    nargs='?',
+    default=os.path.join(HOME, '.claude', 'projects'),
+    help='the harness projects directory (default ~/.claude/projects)',
+)
+parser.add_argument('--json', action='store_true', dest='as_json')
 args = parser.parse_args()
 
 
@@ -61,7 +66,7 @@ def tilde(path):
     if path == HOME:
         return '~'
     if path.startswith(HOME + os.sep):
-        return '~' + path[len(HOME):]
+        return '~' + path[len(HOME) :]
     return path
 
 
@@ -130,7 +135,7 @@ def read_transcript(path):
             if stamp:
                 assistant_stamps.append(str(stamp))
     return {
-        'session': os.path.basename(path)[:-len('.jsonl')],
+        'session': os.path.basename(path)[: -len('.jsonl')],
         'file': tilde(path),
         'rows': rows,
         'unparsed_rows': unparsed,
@@ -163,7 +168,10 @@ report = {
 }
 
 if not os.path.isdir(args.projects):
-    print("no projects directory at %s" % tilde(os.path.abspath(args.projects)), file=sys.stderr)
+    print(
+        'no projects directory at %s' % tilde(os.path.abspath(args.projects)),
+        file=sys.stderr,
+    )
     sys.exit(2)
 
 # The node directory's .session file names the node's Claude session; it is
@@ -203,50 +211,79 @@ if args.as_json:
     print(json.dumps(report, indent=2, sort_keys=True))
     sys.exit(0 if transcripts else 3)
 
-print("node worktree:  %s%s" % (report['worktree'],
-                                '' if report['worktree_on_disk'] else ' (not on disk)'))
-print("project folder: %s%s" % (report['project_folder'],
-                                '' if os.path.isdir(folder) else ' (no such folder)'))
+print(
+    'node worktree:  %s%s'
+    % (report['worktree'], '' if report['worktree_on_disk'] else ' (not on disk)')
+)
+print(
+    'project folder: %s%s'
+    % (report['project_folder'], '' if os.path.isdir(folder) else ' (no such folder)')
+)
 if report['dot_session']:
-    print("session file:   %s names %s" % (report['dot_session'], report['current_session'] or 'no transcript here'))
+    print(
+        'session file:   %s names %s'
+        % (report['dot_session'], report['current_session'] or 'no transcript here')
+    )
 if not transcripts:
-    print("no transcript for this worktree")
+    print('no transcript for this worktree')
     sys.exit(3)
 
-header = ('session', 'start (UTC)', 'end (UTC)', 'turns', 'sub',
-          'served model (turns)', 'effort (turns)', 'harness')
+header = (
+    'session',
+    'start (UTC)',
+    'end (UTC)',
+    'turns',
+    'sub',
+    'served model (turns)',
+    'effort (turns)',
+    'harness',
+)
 table = [header]
 for entry in transcripts:
-    table.append((
-        entry['session'] + (' *' if entry['current'] else ''),
-        short(entry['start']),
-        short(entry['end']),
-        str(entry['assistant_turns']),
-        str(entry['subagent_turns']),
-        counted(collections.Counter(entry['models'])),
-        counted(collections.Counter(entry['effort'])),
-        ', '.join(entry['cli_versions']) or '-',
-    ))
-table.append((
-    'totals (%d)' % report['totals']['transcripts'], '', '',
-    str(report['totals']['assistant_turns']),
-    str(report['totals']['subagent_turns']),
-    counted(totals_models),
-    counted(totals_effort),
-    '',
-))
+    table.append(
+        (
+            entry['session'] + (' *' if entry['current'] else ''),
+            short(entry['start']),
+            short(entry['end']),
+            str(entry['assistant_turns']),
+            str(entry['subagent_turns']),
+            counted(collections.Counter(entry['models'])),
+            counted(collections.Counter(entry['effort'])),
+            ', '.join(entry['cli_versions']) or '-',
+        )
+    )
+table.append(
+    (
+        'totals (%d)' % report['totals']['transcripts'],
+        '',
+        '',
+        str(report['totals']['assistant_turns']),
+        str(report['totals']['subagent_turns']),
+        counted(totals_models),
+        counted(totals_effort),
+        '',
+    )
+)
 widths = [max(len(row[column]) for row in table) for column in range(len(header))]
 for index, row in enumerate(table):
-    print('  '.join(cell.ljust(widths[column]) for column, cell in enumerate(row)).rstrip())
+    print(
+        '  '.join(
+            cell.ljust(widths[column]) for column, cell in enumerate(row)
+        ).rstrip()
+    )
     if index == 0:
         print('  '.join('-' * width for width in widths))
 if report['current_session']:
     print("* the session the node's .session file names")
 for entry in transcripts:
     if entry['cwd'] and entry['cwd'] != report['worktree']:
-        print("note: session %s records the working directory %s, not the worktree given"
-              % (entry['session'], entry['cwd']))
+        print(
+            'note: session %s records the working directory %s, not the worktree given'
+            % (entry['session'], entry['cwd'])
+        )
     if entry['unparsed_rows']:
-        print("note: session %s has %d rows that are not JSON objects; they were skipped"
-              % (entry['session'], entry['unparsed_rows']))
+        print(
+            'note: session %s has %d rows that are not JSON objects; they were skipped'
+            % (entry['session'], entry['unparsed_rows'])
+        )
 sys.exit(0)

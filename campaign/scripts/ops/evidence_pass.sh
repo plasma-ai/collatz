@@ -46,7 +46,7 @@ OUT=${2:?receipt dir}
 OPS=$(cd "$(dirname "$0")" && pwd)
 CAPTAIN=${RUN_CAPTAIN:-}
 case "$OUT" in */receipts/*) CAPTAIN=${CAPTAIN:-${OUT%%/receipts/*}} ;; esac
-MIN_FREE_GIB=40
+MIN_AVAIL_GIB=40
 STAMP=$(date -u +%Y%m%dT%H%M%SZ)
 LOG=$OUT/evidence.log
 PASS_LOG=$OUT/$STAMP-quick.log
@@ -73,8 +73,8 @@ LAKE_N=$(pgrep -x lake | wc -l | tr -d ' ')
 SKIP=""
 if VALUES=$(bash "$OPS/memory_reading.sh" --values); then
     eval "$VALUES"
-    READING="lean processes $LEAN_N, lake processes $LAKE_N, available $AVAIL_GIB GiB (threshold $MIN_FREE_GIB GiB)"
-    if [ "$LEAN_N" != "0" ] || [ "$LAKE_N" != "0" ] || [ "$AVAIL_GIB" -lt "$MIN_FREE_GIB" ]; then
+    READING="lean processes $LEAN_N, lake processes $LAKE_N, available $AVAIL_GIB GiB (threshold $MIN_AVAIL_GIB GiB)"
+    if [ "$LEAN_N" != "0" ] || [ "$LAKE_N" != "0" ] || [ "$AVAIL_GIB" -lt "$MIN_AVAIL_GIB" ]; then
         SKIP=$READING
     fi
 else

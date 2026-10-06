@@ -30,8 +30,8 @@ set -uo pipefail
 MODE=${1:?launch or lean}
 LOG=${2:-}
 case "$MODE" in
-    launch) MIN_FREE_GIB=40 ;;
-    lean) MIN_FREE_GIB=40 ;;
+    launch) MIN_AVAIL_GIB=40 ;;
+    lean) MIN_AVAIL_GIB=40 ;;
     *)
         echo "usage: host_reading.sh launch|lean [<log>]" >&2
         exit 2
@@ -69,7 +69,7 @@ REPORT=$(
     if [ -n "$UNPARSEABLE" ]; then
         echo "$UNPARSEABLE"
     else
-        echo "available: $AVAIL_GIB GiB of $((MEMSIZE / 1073741824)) GiB (threshold $MIN_FREE_GIB GiB); used by programs $USED_GIB GiB = anonymous $ANON_PAGES - purgeable $PURGEABLE_PAGES + wired $WIRED_PAGES + compressor $COMPRESSOR_PAGES pages x $PAGE_SIZE bytes; free pages $FREE_PAGES = $FREE_GIB GiB"
+        echo "available: $AVAIL_GIB GiB of $((MEMSIZE / 1073741824)) GiB (threshold $MIN_AVAIL_GIB GiB); used by programs $USED_GIB GiB = anonymous $ANON_PAGES - purgeable $PURGEABLE_PAGES + wired $WIRED_PAGES + compressor $COMPRESSOR_PAGES pages x $PAGE_SIZE bytes; free pages $FREE_PAGES = $FREE_GIB GiB"
         echo "hw.memsize: $MEMSIZE"
         echo "swap: $SWAP (used $SWAP_USED_M M; threshold $MAX_SWAP_USED_M M)"
         echo "swapouts: $SWAPOUTS_BEFORE before, $SWAPOUTS_AFTER after, over $SWAP_WINDOW s (threshold: no rise)"
@@ -83,7 +83,7 @@ echo "$REPORT"
 if [ -n "$UNPARSEABLE" ]; then
     FAIL=1
 else
-    if [ "$AVAIL_GIB" -lt "$MIN_FREE_GIB" ]; then
+    if [ "$AVAIL_GIB" -lt "$MIN_AVAIL_GIB" ]; then
         echo "FAIL: available memory under threshold"
         FAIL=1
     fi

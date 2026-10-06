@@ -301,18 +301,24 @@ each in the node's receipt folder.
    each step's frontmatter, `config.json`, `NODE.md` against the commission,
    `_template.toml`, `fractal node diff`, the fork commit, the inherited Lean
    receipt against `HEAD:lean`, `Mathlib.olean`, the LFS pointer count and a
-   copy of `.codex/config.toml` as the accepted pre-start configuration. The
-   inspection runs the chain check (`chain_check.py`) on the deployed chain,
-   which prints each retained step's route and ceiling for the disposition and
-   the ledger row and refuses the launch (exit 7) when the composition breaks a
-   station rule: a missing core step, an unpaired CHALLENGE or RESOLVE, MANAGE
-   or INTEGRATE on a zero grant or absent under a grant, a one-iteration node
-   with a grant, or `sync` on. A receipt mismatch refuses the launch (exit 6),
-   because the node's first hooked commit would then run a full Lean build it
-   was never commissioned to run; re-mint the clone's receipt with `validate.sh`
-   and initialize the node again. Nothing launches with an unresolved scope
-   conflict, an omitted input or a gate that would silently skip commissioned
-   work ([[commissioning]] "Render and launch one leaf").
+   copy of `.codex/config.toml` as the accepted pre-start configuration. Pass
+   `work_timeout` with `--set` whenever the commission bounds it: the engine
+   reads the whole values file as the input table, so a `[values]` table inside
+   it is recorded as an input named `values` and its keys are ignored, and the
+   step would run under the preset's ceiling; then check that the `timeout:`
+   line and the per-step ceiling lines the inspection prints match the exposure
+   the arming check used. The inspection runs the chain check (`chain_check.py`)
+   on the deployed chain, which prints each retained step's route and ceiling
+   for the disposition and the ledger row and refuses the launch (exit 7) when
+   the composition breaks a station rule: a missing core step, an unpaired
+   CHALLENGE or RESOLVE, MANAGE or INTEGRATE on a zero grant or absent under a
+   grant, a one-iteration node with a grant, or `sync` on. A receipt mismatch
+   refuses the launch (exit 6), because the node's first hooked commit would
+   then run a full Lean build it was never commissioned to run; re-mint the
+   clone's receipt with `validate.sh` and initialize the node again. Nothing
+   launches with an unresolved scope conflict, an omitted input or a gate that
+   would silently skip commissioned work ([[commissioning]] "Render and launch
+   one leaf").
 5. **Launch through the clean-environment wrapper.** Run
    `fractal node start <node> --headless` (a continuation adds
    `--continue --max-cost=<cap>`) through `record_cmd.sh`, which strips any
@@ -390,11 +396,12 @@ commission carries, `fractal node diff` before the start and the rule that no
 child writes under `lean/` unless its commission says so. At the next liveness
 block the captain copies each new child's row into the ledger under the root's
 row, marked armed by the parent, and runs `inspect_node.sh` read-only on the
-child's worktree, passing the child's `NODE.md` as the commission file (the two
-commission-presence checks then read trivially); a running child is never
-stopped for the inspection. A child's cap needs no ledger entry before its first
-paid step: the root's cap is the subtree cap, and the arming rule booked every
-admitted child before the root started.
+child's worktree with `-` for the commission file, which skips the commission
+comparison and logs the skip (a parent-launched child has no commission file of
+the captain's); a running child is never stopped for the inspection. A child's
+cap needs no ledger entry before its first paid step: the root's cap is the
+subtree cap, and the arming rule booked every admitted child before the root
+started.
 
 ## Spend rules
 
