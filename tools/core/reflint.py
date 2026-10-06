@@ -42,6 +42,7 @@ import re
 import tools.core.ledger
 from tools.constants import (
     CLAIM_INDEX,
+    DOCS_DIR,
     LEAN_MANIFEST,
     LEDGER_FILE,
     MATH_DIR,
@@ -626,7 +627,7 @@ _RECORDS_KEEPING_RETIRED_PATHS = frozenset(
 
 #: the page that carries the dated note, whose markers enclose the mapping
 #: table and the history it decodes; the markers belong to this page alone
-_NOTE_PAGE = 'docs/verification.md'
+_NOTE_PAGE = f'{DOCS_DIR}/verification.md'
 _NOTE_START = '<!-- swap note 2026-10-05 -->'
 _NOTE_END = '<!-- end swap note -->'
 
@@ -677,7 +678,7 @@ def _lint_retired_paths(root: pathlib.Path) -> list[str]:
     for name in taken:
         issues.append(
             f'{_RETIRED_ROOT}/{name}: reserved conventions name at the top of the'
-            f' mathematics wiki (the conventions moved to docs/ on 2026-10-05)'
+            f' mathematics wiki (the conventions moved to {DOCS_DIR}/ on 2026-10-05)'
         )
     for path in readable_files(root):
         name = path.relative_to(root).as_posix()
@@ -727,7 +728,7 @@ def _lint_retired_paths(root: pathlib.Path) -> list[str]:
                 token = match.group('path') or match.group('link')
                 issues.append(
                     f'{name}:{number}: retired conventions path {token!r}'
-                    f' (the conventions moved to docs/ on 2026-10-05)'
+                    f' (the conventions moved to {DOCS_DIR}/ on 2026-10-05)'
                 )
     return issues
 

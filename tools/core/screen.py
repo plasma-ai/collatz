@@ -27,7 +27,7 @@ import tempfile
 from pathlib import Path
 
 import tools.core.files
-from tools.constants import LEDGER_FILE, LIBRARY_DIR, MATH_DIR, STANDING_FILE
+from tools.constants import DOCS_DIR, LEDGER_FILE, LIBRARY_DIR, MATH_DIR, STANDING_FILE
 
 __all__ = [
     'Admission',
@@ -36,7 +36,7 @@ __all__ = [
 ]
 
 #: the shared conventions root every candidate is admitted to write
-_SHARED_PREFIXES = ('docs/',)
+_SHARED_PREFIXES = (f'{DOCS_DIR}/',)
 
 #: the generated claim views, screened by C5 and admitted in C1
 _GENERATED_VIEWS = (f'{MATH_DIR}/{LEDGER_FILE}', f'{MATH_DIR}/{STANDING_FILE}')
@@ -411,8 +411,8 @@ def run_screen(
         for _, p in changed:
             if p.startswith(f'{LIBRARY_DIR}/'):
                 roots.add(LIBRARY_DIR)
-            if p.startswith('docs/'):
-                roots.add('docs')
+            if p.startswith(f'{DOCS_DIR}/'):
+                roots.add(DOCS_DIR)
             if p.startswith('campaign/guides/'):
                 roots.add('campaign/guides')
         c6_fail, c6_flags = [], []

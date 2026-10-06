@@ -79,7 +79,15 @@ import sys
 import yaml
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from lean_comment_only import change_verdict, changed_pairs, strip_lean_comments
+from lean_comment_only import (
+    _git,
+    _is_top_level,
+    _paths,
+    _text_at,
+    change_verdict,
+    changed_pairs,
+    strip_lean_comments,
+)
 
 __all__ = ['check_carry_forward']
 
@@ -89,41 +97,6 @@ _LAKEFILE = 'lean/lakefile.toml'
 _MANIFEST = 'lean/Manifest.json'
 _IMPORT = re.compile(r'(?:^|\s)(?:public\s+)?(?:meta\s+)?import\s+(?:all\s+)?(\S+)')
 _FRONT_MATTER = re.compile(r'\A---\n(.*?)\n---(?:\n|\Z)', re.S)
-
-
-def _git(root: pathlib.Path, *args: str) -> bytes:
-    return subprocess.run(
-        ['git', *args],
-        cwd=root,
-        capture_output=True,
-        check=True,
-    ).stdout
-
-
-def _is_top_level(root: pathlib.Path) -> bool:
-    """Whether ``root`` is the top level of a git work tree."""
-    if not root.is_dir():
-        return False
-    try:
-        top = _git(root, 'rev-parse', '--show-toplevel').decode('utf-8').strip()
-    except subprocess.CalledProcessError:
-        return False
-    return pathlib.Path(top).resolve() == root
-
-
-def _paths(listing: bytes) -> list[str]:
-    """The paths of a NUL-terminated git listing."""
-    return [entry.decode('utf-8') for entry in listing.split(b'\0') if entry]
-
-
-def _text_at(root: pathlib.Path, revision: str | None, path: str) -> str | None:
-    """The file's text at ``revision`` (the working tree for ``None``); ``None`` when unreadable."""
-    try:
-        if revision is None:
-            return (root / path).read_text(encoding='utf-8')
-        return _git(root, 'show', f'{revision}:{path}').decode('utf-8')
-    except (FileNotFoundError, UnicodeDecodeError, subprocess.CalledProcessError):
-        return None
 
 
 def _tracked_at(root: pathlib.Path, revision: str | None) -> list[str]:

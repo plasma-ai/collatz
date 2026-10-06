@@ -323,12 +323,12 @@ def test_gate_collects_root_tests_and_package_doctests_only(
     """Test root tests and package doctests gate without collecting evidence."""
     # each subprocess must read changed fixture source, not same-second bytecode
     monkeypatch.setenv('PYTHONDONTWRITEBYTECODE', '1')
-    write_page(
+    # the real root configuration drives collection; only the worker count changes
+    shutil.copyfile(
+        pathlib.Path(__file__).resolve().parents[2] / 'pyproject.toml',
         tmp_path / 'pyproject.toml',
-        '[tool.pytest.ini_options]',
-        'testpaths = ["tests", "tools"]',
-        'addopts = "--doctest-modules -n 0"',
     )
+    monkeypatch.setenv('PYTEST_ADDOPTS', '-n 0')
     write_page(tmp_path / 'tools' / '__init__.py', '"""A fixture package."""')
     write_page(
         tmp_path / 'tools' / 'probe.py',
@@ -340,10 +340,15 @@ def test_gate_collects_root_tests_and_package_doctests_only(
     )
     test = tmp_path / 'tests' / 'test_probe.py'
     write_page(test, 'def test_probe():', '    assert True')
-    write_page(
-        tmp_path / 'evidence' / 'test_never_collect.py',
-        'raise RuntimeError("Mathematical evidence must not be collected.")',
-    )
+    for name in (
+        'evidence/test_never_collect.py',
+        'wiki/theory/fixture/evidence/test_never_collect.py',
+        'scripts/test_never_collect.py',
+    ):
+        write_page(
+            tmp_path / name,
+            'raise RuntimeError("Mathematical evidence must not be collected.")',
+        )
     # both intended roots are collected and unrelated programs stay untouched
     legs = run_gate(tmp_path, precommit=False)
     leg = next(leg for leg in legs if leg.name == 'pytest')
