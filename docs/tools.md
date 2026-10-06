@@ -394,10 +394,10 @@ on findings (`path:line: message` on stdout, advisory notes on stderr):
    including plain cross-root links between `wiki/` and `docs/`. External URLs,
    anchors, and code-masked text are out of scope; absolute paths are findings.
    Wikilinks belong to the wikilink sweep.
-2. Every wikilink under the wiki roots (the mathematics, repository guidance,
-   and optional integration manual) resolves to a page or asset -- `wiki lint`
-   is blind to directory-form targets that never arrive, so this sweep owns
-   them; code-masked and placeholder targets never count.
+2. Every wikilink under the four wiki roots (`wiki/`, `library/`, `docs/` and
+   `campaign/guides/`) resolves to a page or asset -- `wiki lint` is blind to
+   directory-form targets that never arrive, so this sweep owns them;
+   code-masked and placeholder targets never count.
 3. Generated files regenerate to an empty diff: the ledger and the standing
    view, each reported as missing or stale by name. The ledger scan's own
    findings surface here too: malformed claim frontmatter and, inside
@@ -459,18 +459,18 @@ on findings (`path:line: message` on stdout, advisory notes on stderr):
    sweep is skipped with a note.
 7. Retired conventions paths (the swap guard of 2026-10-05): every tracked or
    non-ignored untracked text file, swept UNMASKED like surface 6, is free of
-   the thirteen conventions page names and the `nodes/` folder under the folder
-   the conventions left that day, now the mathematics wiki -- in a plain path
-   ending at `.md` (or at the folder's slash), in a relative link that climbs to
-   that folder, and in a wikilink whose target ends at the name, its label or
-   its fragment; a longer target behind the same climb is a folder of the
-   mathematics wiki and passes. The names are reserved as well: a `<name>.md`
-   page or a `nodes/` folder at the top of the mathematics wiki is a finding,
-   reported by its path with no line. Retained copies and the filed records the
-   linter lists by path (the records that kept a retired path as history at the
-   swap, under their resolve-at-the-base rule) are exempt; a record filed later
-   is swept. So are the lines between the dated note's markers in
-   `verification.md` (`<!-- swap note 2026-10-05 -->` and
+   the thirteen conventions page names and the `nodes/` folder under `wiki/`,
+   the folder the conventions left that day (now the mathematics wiki) -- in a
+   plain path ending at `.md` (or at the folder's slash), in a relative link
+   that climbs to that folder, and in a wikilink whose target ends at the name,
+   its label or its fragment; a longer target behind the same climb is a folder
+   of the mathematics wiki and passes. The names are reserved as well: a
+   `<name>.md` page or a `nodes/` folder at the top of the mathematics wiki is a
+   finding, reported by its path with no line. Retained copies and the filed
+   records the linter lists by path (the records that kept a retired path as
+   history at the swap, under their resolve-at-the-base rule) are exempt; a
+   record filed later is swept. So are the lines between the dated note's
+   markers in `verification.md` (`<!-- swap note 2026-10-05 -->` and
    `<!-- end swap note -->`), which hold the mapping table; the markers belong
    to that page alone, exactly one pair, and a marker elsewhere or an unpaired
    one is a finding.

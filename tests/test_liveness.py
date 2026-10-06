@@ -113,15 +113,14 @@ def test_blocks_carry_the_memory_lines_the_swapouts_rise_and_the_node_footprints
     markers = [line for line in lines if line.startswith('==== liveness loop start ')]
     assert len(markers) == 2
     assert all(line.endswith(' node main.top_admiral') for line in markers)
-    assert [line for line in lines if line.startswith('loop: ')] == 2 * [
-        next(line for line in lines if line.startswith('loop: '))
-    ] or all(
+    loop_lines = [line for line in lines if line.startswith('loop: ')]
+    assert len(loop_lines) == 2
+    assert all(
         line.startswith(
             'loop: main.top_admiral is completed and no descendant is active'
         )
         and line.endswith('; last check appended')
-        for line in lines
-        if line.startswith('loop: ')
+        for line in loop_lines
     )
     blocks = _BLOCK_START.split(text)[1:]
     assert len(blocks) == 3

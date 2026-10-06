@@ -214,7 +214,7 @@ def gate(app: typer.Typer) -> typer.Typer:
     path = typer.Option(None, '--path', help=path_help)
     # lean flag
     lean_help = (
-        'Run lean/scripts/gate.sh (build, audit, and refusal stamp) and refresh'
+        'Run lean/scripts/gate.sh (build, audit, and self-test stamp) and refresh'
         ' its validated-tree receipt (mutually exclusive with --lean-if-changed).'
     )
     lean = typer.Option(False, '--lean', help=lean_help)

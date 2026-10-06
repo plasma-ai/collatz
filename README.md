@@ -72,11 +72,11 @@ verify the corpus.
 Reading the corpus requires no build. PDF attachments and data assets over 1 MB
 use Git LFS. Install Git LFS and run `git lfs install` before cloning; in an
 existing clone whose files contain LFS pointer text instead of their bytes, run
-`git lfs install` inside the clone, then `git lfs pull`. Run
-`collatz install-hooks` afterwards: it replaces Git LFS's own pre-push hook with
-the repository's, which performs the LFS upload itself (see
-[AGENTS.md](AGENTS.md)). The tracked `.gitattributes` defines this storage
-policy.
+`git lfs install` inside the clone, then `git lfs pull`. After the environment
+below is set up, run `uv run --no-sync collatz install-hooks` last: it replaces
+Git LFS's own pre-push hook with the repository's, which performs the LFS upload
+itself (see [AGENTS.md](AGENTS.md)). The tracked `.gitattributes` defines this
+storage policy.
 
 From the repository root, set up the repository-local Python environment and the
 wiki merge drivers, then run the repository gate:

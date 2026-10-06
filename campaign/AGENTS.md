@@ -55,12 +55,13 @@ grading an independent audit.
    repository guidance the worker will read.
 6. **Keep runtime private.** Latch local operation before spawning. In
    authorized Fractal work, commit the inspected setup, seed, configuration, and
-   generated wiki scaffold without separate approval, as
-   [runtime](guides/runtime.md) describes; that permission covers nothing else.
-   Do not blanket-ignore `.fractal/`. Keep mutable runtime files excluded and
-   private node history local. Public contributions contain durable work, not
-   commissions, budgets, messages, queues, logs, or recovery notes. Preserve
-   exact mathematical inputs and verification warrants in their corpus homes.
+   generated project-wiki scaffold (under `docs/`, Fractal's wiki folder)
+   without separate approval, as [runtime](guides/runtime.md) describes; that
+   permission covers nothing else. Do not blanket-ignore `.fractal/`. Keep
+   mutable runtime files excluded and private node history local. Public
+   contributions contain durable work, not commissions, budgets, messages,
+   queues, logs, or recovery notes. Preserve exact mathematical inputs and
+   verification warrants in their corpus homes.
 7. **Finish the integration.** Screen the actual candidate and target, using
    `--exclude-prefix .fractal/` only with a procedure that restores that runtime
    path. Inspect the resulting content and history, validate the assembled

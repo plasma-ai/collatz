@@ -345,12 +345,13 @@ each in the node's receipt folder.
    `collatz evidence --quick --jobs 1`, in a fresh detached worktree of the
    clone's `main` under that folder and removes the worktree afterwards, so no
    landing moves the tree under a pass and a merge needs no stop file. A pass
-   skips itself only while a `lean` or `lake` process runs or available memory
-   is under the Lean threshold, and no pass exit stops the loop; the loop ends
-   with the root's subtree, as the liveness loop does. At each checkpoint the
-   captain reads the newest `pass` line of `evidence.log` in that folder and
-   reports new failures, and a second skip in a row, to the maintainer. Touching
-   `STOP` in that folder ends a running pass; the next pass removes it first.
+   skips itself only while a `lean` or `lake` process runs, available memory is
+   under the Lean threshold or the memory reading is unparseable, and no pass
+   exit stops the loop; the loop ends with the root's subtree, as the liveness
+   loop does. At each checkpoint the captain reads the newest `pass` line of
+   `evidence.log` in that folder and reports new failures, and a second skip in
+   a row, to the maintainer. Touching `STOP` in that folder ends a running pass;
+   the next pass removes it first.
 7. **The inbox read.** The captain reads the root node's inbox from the clone
    and answers a clarification request with `fractal radio reply`, never by
    reading inside the node's worktree, which would clear the node's unread flag;
@@ -387,10 +388,11 @@ commission carries, `fractal node diff` before the start and the rule that no
 child writes under `lean/` unless its commission says so. At the next liveness
 block the captain copies each new child's row into the ledger under the root's
 row, marked armed by the parent, and runs `inspect_node.sh` read-only on the
-child's worktree with the commission read from its `NODE.md`; a running child is
-never stopped for the inspection. A child's cap needs no ledger entry before its
-first paid step: the root's cap is the subtree cap, and the arming rule booked
-every admitted child before the root started.
+child's worktree, passing the child's `NODE.md` as the commission file (the two
+commission-presence checks then read trivially); a running child is never
+stopped for the inspection. A child's cap needs no ledger entry before its first
+paid step: the root's cap is the subtree cap, and the arming rule booked every
+admitted child before the root started.
 
 ## Spend rules
 
@@ -678,16 +680,17 @@ scratch location. The captain's folder never sits under the clone, because
 `remove_clone.sh` removes the clone whole and the records outlive it; only node
 runtime lives inside the clone.
 
-**Receipt contract.** Candidate commit and tree; the fork commit; the engine and
-wiki revisions and dirty state at the receipt's start; station and template ref;
-the exact `fractal node init` command with every flag; the commission path and
-line count; node name and branch; tree-wide run ids; the pre-start inspection;
-start and end UTC; the steps that ran with observed agent, model, effort and end
-status (`served_model_reader.py` reads a pinned Claude step's served model from
-the harness transcripts); cost spent and remaining per run; the end reason; the
-observation checklist with a result per line; defects, decisive or not; the
-verdict per behavior; and the retained files. The first occurrence of any
-behavior the readiness acceptance did not establish is recorded verbatim.
+**Receipt contract.** Candidate commit and tree; the fork commit; the engine's
+and the installed wiki package's revisions and dirty state at the receipt's
+start; station and template ref; the exact `fractal node init` command with
+every flag; the commission path and line count; node name and branch; tree-wide
+run ids; the pre-start inspection; start and end UTC; the steps that ran with
+observed agent, model, effort and end status (`served_model_reader.py` reads a
+pinned Claude step's served model from the harness transcripts); cost spent and
+remaining per run; the end reason; the observation checklist with a result per
+line; defects, decisive or not; the verdict per behavior; and the retained
+files. The first occurrence of any behavior the readiness acceptance did not
+establish is recorded verbatim.
 
 **Hygiene.** Hand-captured logs pass through `filter_log.py` before they are
 kept: the clone path becomes `<clone>`, the captain's folder `<captain folder>`,
@@ -759,14 +762,14 @@ the same route.
    `fractal node merge <node> --validate=campaign/stations/<station>/scripts/validate.sh`
    through the clean-environment wrapper, and inspects the squash: only the
    intended corpus files, no private runtime path, no child seed on `main`, the
-   destination's `.fractal/` holding `main` only, the merge-back commit on the
-   node branch, and the clone's receipt naming `HEAD:lean` ([[runtime]]
-   "Integrate a durable contribution"). The harness's message is the generic
-   `merge <node>`; amend the owned, unpushed squash with a descriptive summary
-   after confirming the tree is unchanged, ending at the co-author trailer with
-   no session identifier and no tool footer. The amend retires the node, because
-   the merge recorded the squash it created as the node branch's merge base and
-   the amend replaced that commit.
+   destination's `.fractal/` holding `main` and the tracked `.settings.json`
+   only, the merge-back commit on the node branch, and the clone's receipt
+   naming `HEAD:lean` ([[runtime]] "Integrate a durable contribution"). The
+   harness's message is the generic `merge <node>`; amend the owned, unpushed
+   squash with a descriptive summary after confirming the tree is unchanged,
+   ending at the co-author trailer with no session identifier and no tool
+   footer. The amend retires the node, because the merge recorded the squash it
+   created as the node branch's merge base and the amend replaced that commit.
 
 4. **Push in batches.** Landings reach the remote in batches, not a push per
    landing, at the end of each wave of merges and at least once a day when
@@ -813,31 +816,31 @@ from the environment and derives the rest from the clone it is run from; every
 script that keeps a log prints `date -u` lines. A stale copy elsewhere is not
 the campaign's tooling.
 
-| Script                   | Purpose                                                                                      |
-| ------------------------ | -------------------------------------------------------------------------------------------- |
-| `classify_processes.py`  | The idle test: classify the process table by executable and the loop's subcommand.           |
-| `memory_reading.sh`      | The memory reading: available memory, swap in use and swap-outs, no thresholds.              |
-| `host_reading.sh`        | The host reading at the launch or the Lean thresholds.                                       |
-| `preconditions.sh`       | The per-launch block: classifier, idle list, host reading, identities, `Malloc*` variables.  |
-| `launch_clean.sh`        | Run a command with the `Malloc*` variables removed from its environment.                     |
-| `record_cmd.sh`          | Run one Fractal command from the clone through the wrapper and log it with every flag.       |
-| `inspect_node.sh`        | The pre-start inspection; exit 6 refuses a launch on a Lean receipt mismatch.                |
-| `chain_check.py`         | The pre-start chain check; exit 7 refuses a launch that breaks a station rule.               |
-| `footprints.sh`          | Every process's footprint from `top`'s MEM column; `--worktrees` adds its node worktree.     |
-| `share_check.sh`         | The share check before a child launch; exit 1 refuses when the tree would leave the share.   |
-| `liveness.sh`            | One liveness block for a root and its subtree: each node's footprint and the tree total.     |
-| `liveness_loop.sh`       | The liveness loop until the root and its subtree have ended.                                 |
-| `evidence_pass.sh`       | One daily evidence pass in a fresh worktree of `main`; exit 4 is a second skip in a row.     |
-| `evidence_loop.sh`       | The evidence loop, one pass a day until the root and its subtree have ended.                 |
-| `runaway_guard.sh`       | The runaway guard, one per log: TERM, then KILL, for this user's processes over 32 GiB.      |
-| `watch_main_end.sh`      | Poll the activity rows and run `main_capture.sh` once when the main step ends.               |
-| `main_capture.sh`        | One-shot copy of a worktree's status, diff, untracked corpus files and `frontier.md`.        |
-| `end_records.sh`         | The run-end records, with the preflight token count for the ledger.                          |
-| `ledger_row.py`          | Append a ledger row and a JSON event before the paid command.                                |
-| `cap_check.py`           | The arming rule, the launch stop and the reserve floor.                                      |
-| `run_merge.sh`           | The validated merge and squash inspection; exit 4 on a second compile, 6 on a stale receipt. |
-| `push_landing.sh`        | The batch push; exit 5 when the remote's `main` moved and the transfer applies.              |
-| `filter_log.py`          | Path and name hygiene of a captured log, every pattern derived.                              |
-| `sample_lean_count.sh`   | Sample the Lean process count, the free pages and the available memory while a build runs.   |
-| `served_model_reader.py` | The served model, effort and turn counts of a node's Claude steps from the transcripts.      |
-| `remove_clone.sh`        | Retire the campaign clone when told to, refusing on a dirty tree or unpushed landings.       |
+| Script                   | Purpose                                                                                                     |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------- |
+| `classify_processes.py`  | The idle test: classify the process table by executable and the loop's subcommand.                          |
+| `memory_reading.sh`      | The memory reading: available memory, swap in use and swap-outs, no thresholds.                             |
+| `host_reading.sh`        | The host reading at the launch or the Lean thresholds.                                                      |
+| `preconditions.sh`       | The per-launch block: classifier, idle list, host reading, identities, `Malloc*` variables.                 |
+| `launch_clean.sh`        | Run a command with the `Malloc*` variables removed from its environment.                                    |
+| `record_cmd.sh`          | Run one Fractal command from the clone through the wrapper and log it with every flag.                      |
+| `inspect_node.sh`        | The pre-start inspection; exit 6 refuses a launch on a Lean receipt mismatch.                               |
+| `chain_check.py`         | The pre-start chain check; exit 7 refuses a launch that breaks a station rule.                              |
+| `footprints.sh`          | Every process's footprint from `top`'s MEM column; `--worktrees` adds its node worktree.                    |
+| `share_check.sh`         | The share check before a child launch; exit 1 refuses when the tree would leave the share.                  |
+| `liveness.sh`            | One liveness block for a root and its subtree: each node's footprint and the tree total.                    |
+| `liveness_loop.sh`       | The liveness loop until the root and its subtree have ended.                                                |
+| `evidence_pass.sh`       | One daily evidence pass in a fresh worktree of `main`; exit 4 is a second skip in a row.                    |
+| `evidence_loop.sh`       | The evidence loop, one pass a day until the root and its subtree have ended.                                |
+| `runaway_guard.sh`       | The runaway guard, one per log: TERM, then KILL, for this user's processes over 32 GiB.                     |
+| `watch_main_end.sh`      | Poll the activity rows and run `main_capture.sh` once when the main step ends.                              |
+| `main_capture.sh`        | One-shot copy of a worktree's status, diff, untracked corpus files and `frontier.md`.                       |
+| `end_records.sh`         | The run-end records, with the preflight token count for the ledger.                                         |
+| `ledger_row.py`          | Append a ledger row and a JSON event before the paid command.                                               |
+| `cap_check.py`           | The arming rule, the launch stop and the reserve floor.                                                     |
+| `run_merge.sh`           | The validated merge and squash inspection; exit 4 on a second compile, 6 on a stale receipt.                |
+| `push_landing.sh`        | The batch push; exit 5 when the remote's `main` moved and the transfer applies.                             |
+| `filter_log.py`          | Path and name hygiene of a captured log, every pattern derived.                                             |
+| `sample_lean_count.sh`   | Sample the Lean process count, the free pages, the available memory and the swap in use while a build runs. |
+| `served_model_reader.py` | The served model, effort and turn counts of a node's Claude steps from the transcripts.                     |
+| `remove_clone.sh`        | Retire the campaign clone when told to, refusing on a dirty tree or unpushed landings.                      |

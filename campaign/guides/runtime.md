@@ -30,11 +30,12 @@ their layout and retention policy. Inert examples may explain a contract; they
 must not purport to be live instructions.
 
 During authorized Fractal work, commit the inspected setup, seed, configuration,
-and generated wiki scaffold in the campaign checkout under the organization's
-Fractal exception. Follow the normal baseline and child-configuration commit
-procedure without seeking a separate approval for those artifacts. This does not
-authorize ordinary project commits, initialization for an unrelated task, or
-publication of private node history.
+and generated project-wiki scaffold (under `docs/`, Fractal's wiki folder) in
+the campaign checkout under the organization's Fractal exception. Follow the
+normal baseline and child-configuration commit procedure without seeking a
+separate approval for those artifacts. This does not authorize ordinary project
+commits, initialization for an unrelated task, or publication of private node
+history.
 
 The installed harness initially self-ignores the user node's seed directory. Use
 `fractal track` in the authorized campaign checkout before its baseline commit,
@@ -152,10 +153,10 @@ normal no-op, and does not create a merge commit. For a pending merge:
    ordinary Git will not enforce the node's scope for you. Stage reviewed
    resolutions with `git add -- RESOLVED_PATHS`. Regenerate the affected views,
    run relevant mathematical evidence, and run the station's `validate.sh`
-   (`uv run --no-sync collatz gate --path . --lean --strict` after the two
-   campaign-wiki checks, the full battery) before the merge commit, following
-   [AGENTS](../../AGENTS.md). This special merge-completion operation pays its
-   required checks at PREPARE or INTEGRATE, before later steps resume.
+   (`uv run --no-sync collatz gate --path . --lean --strict`, the full battery)
+   before the merge commit, following [AGENTS](../../AGENTS.md). This special
+   merge-completion operation pays its required checks at PREPARE or INTEGRATE,
+   before later steps resume.
 3. Complete it with `git commit --no-edit`, preserving the prepared merge
    message. Inspect hook output and rewrites, rerun affected checks, and verify
    `git status`, `git log -1`, and the actual merged content and parents. Leave

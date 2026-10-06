@@ -63,7 +63,8 @@ path = os.path.join(ledger_dir, "LEDGER.md")
 if not os.path.exists(path):
     with open(path, "w") as fh:
         fh.write(HEADER)
-text = open(path).read()
+with open(path) as fh:
+    text = fh.read()
 assert text.count(MARKER) == 1, "the ledger needs exactly one end marker"
 head, tail = text.split(MARKER)
 head = head.rstrip("\n") + "\n" + row

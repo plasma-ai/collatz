@@ -265,7 +265,7 @@ def _lean_leg(
             detail=_tail(result),
             unavailable=result.returncode == 127,
         )
-    checked = 'build, audit, and refusal-test stamp checked'
+    checked = 'build, audit, and self-test stamp checked'
 
     # record the validated tree only when there is one and the inputs held still
     if before is None:

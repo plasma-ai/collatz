@@ -11,11 +11,11 @@ TIERS = (0, 1, 2)
 #: optional research organizing folders, never claim homes in theory
 LADDER_DIRS = ('leads', 'routes', 'doors')
 
-#: generated claim ledger filename, at the math root
+#: generated claim ledger filename, at the mathematics root
 LEDGER_FILE = 'lemmas.md'
-#: generated claim standing view filename, at the math root
+#: generated claim standing view filename, at the mathematics root
 STANDING_FILE = 'standing.md'
-#: math wiki root directory name, at the repository root
+#: mathematics wiki root directory name, at the repository root
 MATH_DIR = 'wiki'
 #: precise claims live in this child of the mathematics wiki
 THEORY_DIR = 'theory'

@@ -438,7 +438,7 @@ def test_lean_legs_skip_by_default_and_never_silently_certify(
     by_name = {leg.name: leg for leg in legs}
     assert by_name['lean build+audit+stamp'].state == 'PASS'
     assert by_name['lean build+audit+stamp'].detail == (
-        'build, audit, and refusal-test stamp checked;'
+        'build, audit, and self-test stamp checked;'
         ' not a git checkout; no receipt written'
     )
     assert fake_lake.read_text(encoding='utf-8').splitlines() == [
@@ -450,7 +450,7 @@ def test_lean_legs_skip_by_default_and_never_silently_certify(
     by_name = {leg.name: leg for leg in legs}
     assert by_name['lean build+audit+stamp'].state == 'PASS'
     assert by_name['lean build+audit+stamp'].detail == (
-        'build, audit, and refusal-test stamp checked;'
+        'build, audit, and self-test stamp checked;'
         ' not a git checkout; no receipt written'
     )
     assert (
@@ -488,7 +488,7 @@ def test_untrackable_lean_tree_runs_the_legs_and_states_why(
     leg = _lean(legs)
     assert leg.state == 'PASS', leg
     assert leg.detail.startswith(
-        'build, audit, and refusal-test stamp checked; no prospective lean/ tree ('
+        'build, audit, and self-test stamp checked; no prospective lean/ tree ('
     )
     assert leg.detail.endswith('); no receipt written')
     assert 'prefix lean/ not found' in leg.detail
@@ -651,7 +651,7 @@ def test_lean_if_changed_writes_a_receipt_then_skips_unchanged_inputs(
     leg = _lean(legs)
     assert leg.state == 'PASS', leg
     assert leg.detail == (
-        'build, audit, and refusal-test stamp checked;'
+        'build, audit, and self-test stamp checked;'
         ' receipt written (lean/.lake/validated.json)'
     )
     assert fake_lake.read_text(encoding='utf-8').splitlines() == [

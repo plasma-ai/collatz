@@ -6,7 +6,7 @@
 # reading's window and at most 1 GiB of swap in use, no lean or lake process,
 # fewer than 1,000 processes, fewer than 50 Python interpreters) and
 # lean/README.md "Building" (a Lean build: at least 40 GiB available, the
-# other four the same). Available memory is hw.memsize minus the memory
+# other three the same). Available memory is hw.memsize minus the memory
 # programs use, counted as Activity Monitor counts Memory Used: vm_stat's
 # anonymous pages minus the purgeable ones, plus the wired pages, plus the
 # pages occupied by the compressor, times the page size; the file cache,

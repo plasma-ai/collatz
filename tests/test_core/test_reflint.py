@@ -21,6 +21,7 @@ __all__ = [
     'test_dangling_wikilinks_are_findings',
     'test_wikilink_code_and_placeholder_targets_never_count',
     'test_library_canonicals_are_outside_the_markdown_sweeps',
+    'test_retained_copies_are_outside_the_wikilink_sweep',
     'test_wikilinks_with_bracketed_and_wrapped_labels',
     'test_generated_views_must_regenerate_to_an_empty_diff',
     'test_research_has_no_required_ladder_taxonomy',

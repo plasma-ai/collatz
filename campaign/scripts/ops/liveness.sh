@@ -28,6 +28,7 @@ CLONE=${2:?clone path}
 LOG=${3:?log path}
 OPS=$(cd "$(dirname "$0")" && pwd)
 SCRATCH=$(mktemp -d "${TMPDIR:-/tmp}/liveness.XXXXXX")
+trap 'rm -rf "$SCRATCH"' EXIT
 mkdir -p "$(dirname "$LOG")"
 # The previous block's Swapouts count within this loop run, read before this
 # block is appended: the last `swapouts:` line after the last run start
@@ -104,5 +105,4 @@ cd "$CLONE" || exit 2
     fi
     echo "==== end $(date -u)"
 } >>"$LOG" 2>&1
-rm -rf "$SCRATCH"
 echo "appended to $LOG"

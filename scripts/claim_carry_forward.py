@@ -44,14 +44,14 @@ The check fails safe: a module side that cannot be read (absent at the
 revision, missing from the working tree, or not valid UTF-8) and a module
 using a construct the comment stripper does not follow (a raw string, a
 ``«...»`` identifier, a nested string interpolation or a string whose braces
-hold a quote or ``--``) both count as code changed, and the reason says which. The import closure follows every import
-token of the comment-stripped module text (``import``, ``public import``,
-``meta import``, ``import all``, several on one line), over the whole text
-rather than a delimited header, so a spurious match can only widen the
-closure. Renames are paired (``git diff -M``), so a moved module is found at
-its new path, and a renamed module inside the closure is a reason whatever
-its content, since the module path is a build input. Untracked ``.lean``
-files count as changed in the working tree.
+hold a quote or ``--``) both count as code changed, and the reason says which.
+The import closure follows every import token of the comment-stripped module
+text (``import``, ``public import``, ``meta import``, ``import all``, several on one
+line), over the whole text rather than a delimited header, so a spurious match
+can only widen the closure. Renames are paired (``git diff -M``), so a moved
+module is found at its new path, and a renamed module inside the closure is a
+reason whatever its content, since the module path is a build input. Untracked
+``.lean`` files count as changed in the working tree.
 
 With the ordinary gate passing on the head tree, a clean report means the
 warrant carries forward; any listed reason ends coverage of the new tree,

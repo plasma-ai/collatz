@@ -160,7 +160,7 @@ before exploring an idea. Shared provisional work and editable arguments follow
   invocation -- resolve interpreter arguments with a `shutil.which` resolver.
 - **Frozen checkers are maintained, never re-derived.** A verifier checker
   preserved verbatim under `evidence/verify/` follows the anatomy's verify-leg
-  law: maintained, never re-derived — mechanical maintenance (paths, filenames,
+  law: maintained, never re-derived -- mechanical maintenance (paths, filenames,
   imports) is legal; the checks themselves are never edited. Preserve the exact
   audited subject and the maintenance history under [[verification]]. Keep that
   diff history trivial to audit: when one frozen module imports a sibling by
@@ -209,10 +209,12 @@ before exploring an idea. Shared provisional work and editable arguments follow
   investing in a longer run. A long runtime is not itself evidence of
   mathematical depth.
 - **Formatting.** Lint rejects indented equation blocks inside list bullets --
-  keep formulas inline in bullets, or lift the equation out of the list.
-  Pre-commit excludes `wiki/` (the wiki gates own it), so mdformat never reflows
-  claim pages at commit — and never run bare mdformat over `wiki/` yourself: it
-  backslash-escapes wikilinks; `wiki update` owns the formatting.
+  keep formulas inline in bullets, or lift the equation out of the list. The
+  Markdown formatter's hook excludes the problem pages, `wiki/research/`,
+  `wiki/theory/` and the generated claim views (the wiki gates own them), so
+  mdformat never reflows claim pages at commit -- and never run bare mdformat
+  over `wiki/` yourself: it backslash-escapes wikilinks; `wiki update` owns the
+  formatting.
 - **A list line that is wholly one code span reads as blank.** Lint's
   wrap-mangle pass masks code spans before scanning, so a wrapped continuation
   line consisting entirely of one code span masks to whitespace -- which resets

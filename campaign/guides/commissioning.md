@@ -389,10 +389,9 @@ Python, not the Collatz project's `uv run`; [[readiness]] specifies the checks.
 
 Before a new campaign, run the baseline full battery with
 `bash campaign/stations/STATION/scripts/validate.sh` for any station
-(`uv run --no-sync collatz gate --path . --lean --strict` after the two
-campaign-wiki checks; the seven copies are identical). Inspect failures instead
-of sending each child to rediscover them. A gate that did no required work is
-not a successful baseline.
+(`uv run --no-sync collatz gate --path . --lean --strict`; the seven copies are
+identical). Inspect failures instead of sending each child to rediscover them. A
+gate that did no required work is not a successful baseline.
 
 Lean cache preparation is separate from Python setup. Any validation requiring
 Lean, including an initial commit without a matching validated-tree receipt,

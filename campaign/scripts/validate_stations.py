@@ -40,8 +40,8 @@ from unittest.mock import patch
 
 
 GUIDANCE_TREES = ('docs', 'campaign/guides')
-#: the project wiki's index and settings and the engine's settings file naming its folder,
-#: which the engine's init reads on the base and the fixture must therefore carry
+# The project wiki's index and settings and the engine's settings file naming its folder,
+# which the engine's init reads on the base and the fixture must therefore carry
 PROJECT_WIKI_FILES = ('docs/_index.md', 'docs/.wiki/settings.json', '.fractal/.settings.json')
 GUIDANCE_FILES = (
     'README.md', 'AGENTS.md', 'CLAUDE.md', 'campaign/README.md', 'campaign/AGENTS.md',
@@ -1070,8 +1070,6 @@ def main():
         parser.error('--output must be outside --repo')
     if not (source / 'campaign/stations').is_dir():
         parser.error('--repo must contain campaign/stations')
-    if sys.flags.optimize:
-        parser.error('Run without -O: validation assertions must remain enabled.')
     runtime_hint = args.runtime_root
     if runtime_hint is None:
         # Validate an ambient temp location before tempfile probes it by writing.

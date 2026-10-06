@@ -77,7 +77,7 @@ fi
     echo "\$ child seed on main (expected no line): git ls-tree -r --name-only HEAD | grep '^\\.fractal/main\\.'"
     git ls-tree -r --name-only HEAD | grep '^\.fractal/main\.'
     echo "grep exit $? (1 = none found)"
-    echo "\$ ls -A .fractal/ (expected: main only)"
+    echo "\$ ls -A .fractal/ (expected: .settings.json and main only)"
     ls -A .fractal/
     echo "\$ git status --porcelain --untracked-files=all"
     git status --porcelain --untracked-files=all

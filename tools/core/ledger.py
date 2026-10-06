@@ -107,7 +107,7 @@ class Claim:
     assumes: Optional[str]
     # fully qualified Lean declaration, when formalized
     lean: Optional[str]
-    # claim folder path relative to the math root (posix)
+    # claim folder path relative to the mathematics root (posix)
     path: str
     # depends_on claim ids ('L<n>' strings), empty when absent
     depends_on: tuple[str, ...] = ()
@@ -280,7 +280,7 @@ def generate_views(root: PathLike) -> dict[str, str]:
 
 
 def stale_views(root: PathLike) -> list[str]:
-    """Return the generated views at the math root that are missing or stale.
+    """Return the generated views at the mathematics root that are missing or stale.
 
     A view is stale when its file differs from regeneration
     byte-for-byte; a missing file counts as stale. An empty list means
@@ -303,7 +303,7 @@ def stale_views(root: PathLike) -> list[str]:
 
 
 def write_views(root: PathLike) -> list[str]:
-    """Regenerate the views at the math root; return the names rewritten.
+    """Regenerate the views at the mathematics root; return the names rewritten.
 
     One scan feeds both views. Only a view whose content differs is
     rewritten, so a current file keeps its modification time; an empty
@@ -343,7 +343,7 @@ def _read_claim(
     Returns ``(claim, [])`` on success and ``(None, problems)`` when
     the frontmatter is missing fields or carries invalid values; every
     problem line is prefixed with the index's path relative to the
-    math root.
+    mathematics root.
     """
     # extract the frontmatter block
     text = index.read_text(encoding='utf-8')

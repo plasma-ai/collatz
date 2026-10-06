@@ -168,13 +168,13 @@ def test_library_canonical_slots_are_fenced_from_the_wiki_and_nothing_else() -> 
     ``wiki update`` adopts a bare ``.md`` as a page and writes front
     matter into it, so the slot beside every held PDF
     (``library/<folder>/<stem>.md``) must match an
-    ``exclude.patterns`` glob of the mathematics wiki -- a PDF whose slug
+    ``exclude.patterns`` glob of the library wiki -- a PDF whose slug
     carries no year needs its own line -- while no page at that depth
     without a sibling PDF may match one, or the fence would hide it.
     """
-    # compile the mathematics wiki's fence as the wiki tool does
+    # compile the library wiki's fence as the wiki tool does
     root = pathlib.Path(__file__).resolve().parents[2]
-    wiki_root = root / 'wiki'
+    wiki_root = root / 'library'
     settings = json.loads(
         (wiki_root / '.wiki' / 'settings.json').read_text(encoding='utf-8')
     )
@@ -188,7 +188,7 @@ def test_library_canonical_slots_are_fenced_from_the_wiki_and_nothing_else() -> 
         return any(compiled.match(relative) for compiled in fence)
 
     # every held PDF's canonical slot is fenced
-    library = wiki_root / 'library'
+    library = wiki_root
     unfenced = [
         pdf.with_suffix('.md').relative_to(wiki_root).as_posix()
         for pdf in sorted(library.glob('*/*.pdf'))

@@ -2,7 +2,8 @@
 name: research
 desc: |
   Pursue consequential mathematical progress through editable proof routes,
-  sustained attacks, useful scouting, bounded probes, and honest provisional work.
+  sustained attacks, useful scouting, bounded probes, and honest provisional
+  work.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
