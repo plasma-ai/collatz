@@ -53,8 +53,8 @@ charter carries a column-zero `pin: {{ pin }}` line that init renders from the
 flag and validates, so a missing or stale pin fails before any spend.
 
 The one template default is `work_timeout = "6h"` in `_template.toml`, the
-ceiling on the main step (ATTACK in crew, surveyor and admiral, EXPLORE in scout, WORK in engineer and shipwright), INTEGRATE, RESOLVE, crew's ADVANCE, and librarian's INVENTORY
-and EXTRACT. Adjust it under the commission with, for example,
+ceiling on the main step (ATTACK in crew, surveyor and admiral, EXPLORE in scout, WORK in engineer and shipwright, EXTRACT in librarian), INTEGRATE, RESOLVE, crew's ADVANCE, and librarian's
+INVENTORY. Adjust it under the commission with, for example,
 `--set 'work_timeout="4h"'`. The other steps use the preset node
 `step_timeout = "2h"` or the actual `--step-timeout` override.
 At those defaults, the six PREPARE/main step/COMMIT cores sum to 10h, and admiral's

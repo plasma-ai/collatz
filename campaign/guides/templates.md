@@ -38,9 +38,9 @@ TOML string. Values are rendered once as literal data: a supplied string
 containing `{{ braces }}` is not evaluated again.
 
 The one real default is `work_timeout = "6h"`. The main step (ATTACK in crew,
-surveyor and admiral, EXPLORE in scout, WORK in engineer and shipwright),
-INTEGRATE, RESOLVE, crew's ADVANCE, and librarian's INVENTORY and EXTRACT carry
-`timeout: {{ work_timeout }}` in their frontmatter, so
+surveyor and admiral, EXPLORE in scout, WORK in engineer and shipwright, EXTRACT
+in librarian), INTEGRATE, RESOLVE, crew's ADVANCE, and librarian's INVENTORY
+carry `timeout: {{ work_timeout }}` in their frontmatter, so
 `--set 'work_timeout="4h"'` lowers those ceilings together. Other steps use the
 node `step_timeout` preset of 2h or its actual `--step-timeout` override. Steps,
 scripts, skills, and agent files are rendered before frontmatter validation, so

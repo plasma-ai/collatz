@@ -152,13 +152,13 @@ the flags. The procedure:
 
 1. Choose the station by its product with [[stations]].
 2. Start from PREPARE, the main step (ATTACK in crew, surveyor and admiral,
-   EXPLORE in scout, WORK in engineer and shipwright), COMMIT in admiral, scout,
-   crew, surveyor, shipwright, and engineer; admiral also keeps MANAGE as core.
-   The main step owns their full ordinary product, including construction,
-   interpretation, required fidelity and execution checks, and reporting.
-   Librarian instead keeps PREPARE, INVENTORY, EXTRACT, INTEGRATE, COMMIT.
-   Surveyor and librarian have no optional modules; librarian also has no
-   delegation.
+   EXPLORE in scout, WORK in engineer and shipwright, EXTRACT in librarian),
+   COMMIT in admiral, scout, crew, surveyor, shipwright, and engineer; admiral
+   also keeps MANAGE as core. The main step owns their full ordinary product,
+   including construction, interpretation, required fidelity and execution
+   checks, and reporting. Librarian instead keeps PREPARE, INVENTORY, EXTRACT,
+   INTEGRATE, COMMIT. Surveyor and librarian have no optional modules; librarian
+   also has no delegation.
 3. For each optional module of that station in the table below, answer its
    keep-when test. Append the module's `--exclude=` flag for every module
    dropped; a kept module needs no flag. The default for every optional module
