@@ -72,14 +72,17 @@ at the base first and reuse a paper already there; fetch with the `arxiv` tool;
 convert on the farm with exactly
 `mdconvert convert --remote -y library/<slug>/`, never without `--remote`,
 since a local pass loads the converter's models on this host; then write the
-card and regenerate the views. Run `arxiv` with `-v` and a long timeout: a run
-that prints a waiting line is working and is never killed; a "has made no
-progress for 600 s" stall or an arXiv stop (failing, refusing, a pause) is
-reported through the clarification route and the work goes on without the
-paper. If `mdconvert` reports that the output tree is locked, wait a minute
-and rerun. Never remove a lock file or the `arxiv` cache. Children ask you for
-a paper through the clarification route, and the captain brings requested
-papers in at wave boundaries.
+card and regenerate the views. Run `arxiv` with `-v` after the subcommand
+(`arxiv add -v <id> <path>`) and a long timeout: a run that prints a waiting
+line is working and is never killed; a "has made no progress for 600 s" stall
+or an arXiv stop (failing, refusing, a pause) is reported through the
+clarification route and the work goes on without the paper. A one-paper farm
+pass can take a quarter of an hour or more on cold containers: start it early
+in a step, and rerun a pass cut off at a step's end with the same command in
+the next step. If `mdconvert` reports that the output tree is locked, wait a
+minute and rerun. Never remove a lock file or the `arxiv` cache. Children ask
+you for a paper through the clarification route, and the captain brings
+requested papers in at wave boundaries.
 
 ## Rules
 

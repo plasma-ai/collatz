@@ -35,10 +35,11 @@ Retain exact references and read standing, distinguish an inspected statement
 from a checked proof, and disclose unverified source dependence. When that
 source is a paper the library does not hold, bring it in under
 `campaign/guides/sources.md` "Bring in a paper as an admiral" within the
-commission's write scope, checking the allowance first because the fetch and
-the farm pass take minutes, and read its canonical. Develop the connection
-far enough to show its mathematical effect and choose the probe that best
-resolves the consequential uncertainty.
+commission's write scope, starting the farm pass early in the step because it
+can take a quarter of an hour or more (a pass cut off at the step's end is
+rerun with the same command in the next step), and read its canonical. Develop
+the connection far enough to show its mathematical effect and choose the probe
+that best resolves the consequential uncertainty.
 
 When the program needs children the launch grant permits, name each child in
 the checkpoint by its return sentence under `campaign/guides/children.md` and

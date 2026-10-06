@@ -105,9 +105,10 @@ authorized source acquisition. Every other station, scout, crew, surveyor,
 shipwright and engineer, and a librarian without that grant, asks its admiral
 for a paper through the clarification route, naming the arXiv id and the use,
 and the captain brings requested papers in at wave boundaries ([[captain]] "The
-wave boundary"). Run `add`, `pull -y` and the online `status` with `-v` and a
-command timeout of at least twenty minutes, or in the background with polling; a
-run that prints a waiting line (`waiting for another arxiv run (pid <n>)`,
+wave boundary"). Run `add`, `pull -y` and the online `status` with `-v` after
+the subcommand (`arxiv add -v <id> <path>`) and a command timeout of at least
+twenty minutes, or in the background with polling; a run that prints a waiting
+line (`waiting for another arxiv run (pid <n>)`,
 `waiting <n> s before asking again`) is working, so never kill it and never
 retry around it. The tool's own messages say what to do:
 
@@ -142,8 +143,10 @@ work, when its commission's write scope names the paper folders and the
 generated rows below ([[commissioning]] "Authority and boundaries"); a librarian
 whose commission grants the paper work follows the same four rules, and a leaf,
 or a librarian without that grant, asks its admiral, as the previous section
-says. The fetch and the farm pass take minutes, so check the allowance first.
-Four rules hold.
+says. The fetch takes a minute or two; a one-paper farm pass can take a quarter
+of an hour or more on cold containers, so start it early in a step, and a pass
+cut off at a step's end is rerun with the same command in the next step, since
+the converter finishes the remaining works. Four rules hold.
 
 1. **Check the library at the base first, and reuse a paper already there.**
    `arxiv status --offline -r library` and `git ls-files library | grep <slug>`
@@ -167,7 +170,7 @@ Four rules hold.
    ```sh
    mkdir -p library/<slug>
    : > library/<slug>/<slug>.pdf
-   arxiv add <arXiv id> library/<slug>/<slug>.pdf
+   arxiv add -v <arXiv id> library/<slug>/<slug>.pdf
    ```
 
    A file that does not read holds no version, so arXiv's newest version
