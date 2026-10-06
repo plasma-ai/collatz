@@ -48,8 +48,8 @@ verify the corpus.
   - `theory/` — precise claims at every status, with their proofs, refutations,
     and evidence
 - `library/` — the sources, a second plasma-wiki named `library` beside the
-  corpus: source documents, digests, and individually addressable source
-  results, one folder per source
+  mathematics wiki: source documents, digests, and individually addressable
+  source results, one folder per source
 - `docs/` — repository rules and conventions, extending `AGENTS.md`; start with
   [the corpus anatomy](docs/anatomy.md)
 - `lean/` — the Lean project and its universal axiom audit; start with
