@@ -41,8 +41,8 @@ verify the corpus.
 
 ## Layout
 
-- `wiki/` — the corpus, a [plasma-wiki](https://github.com/plasma-ai/wiki) named
-  `wiki`
+- `wiki/` — the mathematics wiki, a
+  [plasma-wiki](https://github.com/plasma-ai/wiki) named `wiki`
   - `research/` — approaches, experiments, obstructions, and useful
     continuations
   - `theory/` — precise claims at every status, with their proofs, refutations,

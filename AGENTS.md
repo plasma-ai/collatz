@@ -7,7 +7,7 @@ parent directories), also check the parent directory for `AGENTS.md`.
 ## Overview
 
 Guidance for agents working on the Collatz research corpus. `wiki/` is the
-mathematical wiki: `wiki/theory/` holds precise claims, proofs, refutations, and
+mathematics wiki: `wiki/theory/` holds precise claims, proofs, refutations, and
 evidence, and `wiki/research/frontiers.md` maps research directions and
 obstructions; `library/`, a second wiki beside it, holds source documents,
 digests, and extracted results, and the two wikis link each other through the

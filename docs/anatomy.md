@@ -15,7 +15,7 @@ updated: 2026-09-05T00:00:00Z
 
 ***
 
-`wiki/` is one mathematical wiki whose children include:
+`wiki/` is the mathematics wiki, whose children include:
 
 - `research/` holds approaches, attempts, useful partial results, and dead ends.
 - `theory/` holds precisely stated claims, including open and refuted claims,

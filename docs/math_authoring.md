@@ -63,7 +63,7 @@ before exploring an idea. Shared provisional work and editable arguments follow
   `/_index` suffix, in prose, link rows, and `_proof.md` pages, from your own
   branch and from parallel contributions). After a move, rewrite
   `<area>/L<id>_<slug>` -> `<area>/<theme>/L<id>_<slug>` across the mathematics
-  tree (match the prefix followed by `/`, `]`, `|`, or `)` to catch all link
+  wiki (match the prefix followed by `/`, `]`, `|`, or `)` to catch all link
   forms), then `wiki update` + `wiki lint` until silent.
 - **The claim views are generated -- resolve their merge conflicts by
   regeneration.** `wiki/lemmas.md` and `wiki/standing.md` are rebuilt from claim

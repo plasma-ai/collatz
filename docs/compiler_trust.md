@@ -235,12 +235,12 @@ then, effort goes to the remaining sub-problems, and the compiler-assumed proof
 serves as a premise at its tier with the assumption stated. Any compiler-assumed
 claim a breakthrough rests on is also replicated: the same computation is rerun
 in a second, independent implementation (an evidence leg in another language, as
-the corpus does for its computed results) and, where feasible, under a second
-Lean toolchain version, and the replication is named beside the disclosure. This
-repository has no problem page, so the disclosure sentence goes in the closing
-claim's `**Standing.**` paragraph, and the owed pass is recorded in
-`wiki/research/verification_obligations.md` under its own heading, naming each
-claim it covers. The pass replaces each `native_decide` by a kernel route
+the mathematics wiki does for its computed results) and, where feasible, under a
+second Lean toolchain version, and the replication is named beside the
+disclosure. This repository has no problem page, so the disclosure sentence goes
+in the closing claim's `**Standing.**` paragraph, and the owed pass is recorded
+in `wiki/research/verification_obligations.md` under its own heading, naming
+each claim it covers. The pass replaces each `native_decide` by a kernel route
 (`decide +kernel`, accumulator twins, chunked declarations, under
 [[lean_authoring]] Kernel-scale decide) until the claim's row lists no compiler
 axiom. The carry-over holds because the fidelity reviewer here reads

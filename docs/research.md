@@ -17,7 +17,7 @@ updated: 2026-09-17T00:00:00Z
 
 ## Homes and identities
 
-The mathematical wiki's `research/` holds free-form approaches, unpublished
+The mathematics wiki's `research/` holds free-form approaches, unpublished
 arguments, proposed connections, unresolved verification tasks, and attack
 plans. Canonical source results remain in the library. New precise claims of
 independent value belong in theory under [[anatomy]], including open or refuted
@@ -210,9 +210,9 @@ governs here.
 A target identifier is a claim ID `L<n>`, looked up in the generated ledger
 `wiki/lemmas.md`. The current assessment of a target is the standing prose on
 its claim card; `wiki/research/frontiers.md` maps the open directions and
-obstructions across the corpus and is the shared obstruction map, and there are
-no separate method or obstacle folders. Existing `leads/`, `routes/`, and
-`doors/` folders under research topics may be retained for navigation under
+obstructions across the mathematics wiki and is the shared obstruction map, and
+there are no separate method or obstacle folders. Existing `leads/`, `routes/`,
+and `doors/` folders under research topics may be retained for navigation under
 [[anatomy]].
 
 ### Lead metadata

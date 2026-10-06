@@ -122,10 +122,10 @@ Read the carrying statement and its standing before using an obstruction. A
 conditional bound remains conditional, and an author's candidate proof does not
 acquire independent standing by appearing in this guide. Revisiting a rejected
 route should explain the changed hypothesis, added information, construction, or
-correction that matters. Revisiting the corpus's own obstruction is welcome when
-there is a mathematical reason to doubt or sharpen it. A new identity may be
-developed and used provisionally with its status visible; it need not already
-have a carrying claim ID.
+correction that matters. Revisiting the mathematics wiki's own obstruction is
+welcome when there is a mathematical reason to doubt or sharpen it. A new
+identity may be developed and used provisionally with its status visible; it
+need not already have a carrying claim ID.
 
 A theorem holding outside a null or dimension-zero exceptional set does not
 alone exclude a specified countable family: that family may lie entirely in the

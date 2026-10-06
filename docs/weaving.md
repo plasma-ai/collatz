@@ -189,8 +189,8 @@ step to check:
 
 ## Library hooks
 
-A shelf catalog's card names the corpus hooks that consume it, as labeled edges
-rather than bare ids:
+A shelf catalog's card names the mathematics wiki's hooks that consume it, as
+labeled edges rather than bare ids:
 `[[…/L183_hercher_thm21_repair/_index|L183's in-tree Theorem 21 repair]]`, not
 `(L183)`. A run of consuming claims is woven as a range with both ends linked,
 so the chain is navigable from either direction. The claim side links back only
