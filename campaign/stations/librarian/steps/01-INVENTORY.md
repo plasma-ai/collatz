@@ -33,7 +33,10 @@ of the file obtained, the license or usage terms observed and where they were
 read, local holding if allowed, and usable page numbering. Reconcile errata,
 addenda, and alternate versions explicitly rather than combining their claims.
 For a new tracked full text, preserve the source bytes and record attribution
-and edition or version under the library holding policy.
+and edition or version under the library holding policy. An arXiv paper the
+library does not hold is brought in under `campaign/guides/sources.md` "Bring
+in a paper as an admiral" when the commission grants the paper work, and
+asked of the admiral through the clarification route otherwise.
 
 When access is unavailable, record the reachable bibliographic reference, what
 was actually inspected, the access limitation, and the affected extraction or

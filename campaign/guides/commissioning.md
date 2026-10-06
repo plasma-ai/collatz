@@ -54,10 +54,11 @@ Use concise prose that a cold worker can act on. Include:
   regenerates when a claim card changes. Every admiral may bring in a paper the
   library does not hold ([[sources]] "Bring in a paper as an admiral"), so an
   admiral's write scope names the paper folders `library/<slug>/` it adds and
-  the generated rows a paper produces, which that section lists; a leaf's write
-  scope names neither, since a leaf asks its admiral for a paper. A node reads
-  an unnamed regenerated row as a scope breach and stops at it to ask. When the
-  authored edits can land a data asset over 1 MB, name in the write scope the
+  the generated rows a paper produces, which that section lists; a librarian's
+  names them only when its commission grants the paper work, and a leaf's names
+  neither, since a leaf asks its admiral for a paper. A node reads an unnamed
+  regenerated row as a scope breach and stops at it to ask. When the authored
+  edits can land a data asset over 1 MB, name in the write scope the
   `.gitattributes` path line that the Git LFS rule in [AGENTS](../../AGENTS.md)
   requires, and nothing else in that file. A node allocates no claim ID beyond
   those its commission grants; for another it requests one through the

@@ -95,25 +95,55 @@ node.
 For `arxiv` the read-only command is `arxiv status --offline`, which reads the
 stamps and the records and takes no lock; plain `arxiv status` asks arXiv, and
 `add`, `pull`, `repair` and `clone` write. Every online command shares one paced
-connection with every other `arxiv` run on the machine, because arXiv blocks the
-whole address after a burst, so a run waits its turn rather than racing; the
-tool's README states the pacing. An admiral runs `add`, `pull` and the online
-`status` during a run under the next section. Every other station, scout, crew,
-surveyor, shipwright and engineer, asks its admiral for a paper through the
-clarification route, naming the arXiv id and the use, and the captain brings
-requested papers in at wave boundaries ([[captain]] "The wave boundary"). If
-`arxiv` reports that another run holds the network lock, wait a minute and
-rerun; never remove the lock file, which the tool holds for its own requests and
-whose removal stops the run holding it. If `mdconvert` reports that the output
-tree is locked, the same.
+connection with every other `arxiv` run under the same home directory, which
+every campaign node shares, because arXiv blocks the whole address after a
+burst: a run that finds arXiv busy waits by itself, silently, and takes its turn
+(the tool's README states the pacing). An admiral runs `add`, `pull` and the
+online `status` during a run under the next section, and so does a librarian
+whose commission grants the paper work, since its charter's inventory step is
+authorized source acquisition. Every other station, scout, crew, surveyor,
+shipwright and engineer, and a librarian without that grant, asks its admiral
+for a paper through the clarification route, naming the arXiv id and the use,
+and the captain brings requested papers in at wave boundaries ([[captain]] "The
+wave boundary"). Run `add`, `pull -y` and the online `status` with `-v` and a
+command timeout of at least twenty minutes, or in the background with polling; a
+run that prints a waiting line (`waiting for another arxiv run (pid <n>)`,
+`waiting <n> s before asking again`) is working, so never kill it and never
+retry around it. The tool's own messages say what to do:
+
+- `Another arxiv run (pid <n>) holds the network lock ('<path>') and has made no progress for 600 s`,
+  or holds `<slug>.pdf` or `arXiv:<id>` likewise: run `<n>` is stuck. Do not
+  rerun in a loop and never kill another node's process; report it through the
+  clarification route and carry on without the paper.
+- `arXiv is failing every request; stop and wait before retrying.` or
+  `arXiv is refusing every request`: no online `arxiv` command for at least ten
+  minutes; `arXiv asked for a pause with <n> s left`: wait at least that long. A
+  sooner rerun stops at once without asking; carry on with other work.
+- `changed on disk since the census (rerun)` on a `pull` row: rerun the pull. An
+  offline `status` can read a paper another run is installing as half-installed;
+  rerun it after that command ends and never fix the paper by hand. Two nodes
+  adding one id take turns, which is expected.
+
+Never remove the lock file, anything under the cache's `locks/` folder or the
+cache itself while any `arxiv` run is active, and never delete the cache to get
+past a stop, since it holds the pause arXiv asked for. Keep the shared home
+directory and environment: no `HOME`, `XDG_CACHE_HOME`, `ARXIV_BASE_URL`,
+`ARXIV_REQUEST_GAP`, `ARXIV_IMAGE_GAP` or proxy override for `arxiv`, since a
+run elsewhere paces alone and a run on another server shares the stops. Online
+`status` only on the paths just added or pulled; a routine check is
+`arxiv status --offline -r library`, since a whole-library online status is
+hours of shared arXiv time. If `mdconvert` reports that the output tree is
+locked, wait a minute and rerun; never remove its lock file either.
 
 ## Bring in a paper as an admiral
 
 Every admiral may bring in a paper the library does not hold during its normal
 work, when its commission's write scope names the paper folders and the
-generated rows below ([[commissioning]] "Authority and boundaries"); a leaf asks
-its admiral, as the previous section says. The fetch and the farm pass take
-minutes, so check the allowance first. Four rules hold.
+generated rows below ([[commissioning]] "Authority and boundaries"); a librarian
+whose commission grants the paper work follows the same four rules, and a leaf,
+or a librarian without that grant, asks its admiral, as the previous section
+says. The fetch and the farm pass take minutes, so check the allowance first.
+Four rules hold.
 
 1. **Check the library at the base first, and reuse a paper already there.**
    `arxiv status --offline -r library` and `git ls-files library | grep <slug>`
@@ -144,11 +174,10 @@ minutes, so check the allowance first. Four rules hold.
    replaces the marker, and the record `.arxiv/<slug>.json` and, when arXiv
    serves them, the TeX bundle `.tex/<slug>/` and the HTML page `.html/<slug>/`
    land beside it. Nothing else in the repository changes: the tool's cache and
-   its network lock live under the user's cache directory.
-   `arxiv pull -y <path>` brings a held paper to its newest version when the
-   work needs it, and the record keeps the previous one. `arxiv clone` lands the
-   PDF under the arXiv id's stem and never renames, so it is not a node's
-   command.
+   its lock files live under the user's cache directory. `arxiv pull -y <path>`
+   brings a held paper to its newest version when the work needs it, and the
+   record keeps the previous one. `arxiv clone` lands the PDF under the arXiv
+   id's stem and never renames, so it is not a node's command.
 
 3. **Convert on the farm, never on this host.** The one conversion command a
    node runs is exactly
@@ -288,8 +317,10 @@ uv tool install --python 3.13 'plasma-mdconvert @ git+https://github.com/plasma-
 uv tool install --python 3.13 'plasma-arxiv @ git+https://github.com/plasma-ai/arxiv.git@main'
 ```
 
-Python 3.11 to 3.13 is the range both accept. No extras are needed for reading:
-`diff`, `status`, `state` and `check` use only the core install. An admiral's
-farm pass needs the converter's `modal` extra and the farm's credentials, which
-the campaign machine carries and the maintainers set up before a run; a node
-never deploys the farm.
+Python 3.11 to 3.13 is the range both accept. The maintainers upgrade every
+`arxiv` install together, with no `arxiv` run active (`pgrep -fl plasma-arxiv`
+prints nothing), with `uv tool upgrade --reinstall plasma-arxiv`; a node never
+upgrades a tool. No extras are needed for reading: `diff`, `status`, `state` and
+`check` use only the core install. An admiral's farm pass needs the converter's
+`modal` extra and the farm's credentials, which the campaign machine carries and
+the maintainers set up before a run; a node never deploys the farm.
