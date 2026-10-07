@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:55:09Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:06:32Z
 ---
 
 # Proposition 2: the Morse–Hedlund recurrence formula for Sturmian words
@@ -23,14 +23,14 @@ updated: 2026-10-05T06:03:24Z
 
 Setting (Section 2, pages 2–3 of the author copy). For an infinite word
 u over a finite alphabet, L_u(n) is the set of its factors of length n;
-u is Sturmian if |L_u(n)| = n + 1 for each n >= 0. Writing w_u(q, n) for
-the minimal number of symbols u_k with k >= q which have to be inspected
-for discovering the whole set L_u(n) from the index q, the recurrence
-function is R_u(n) := max{w_u(q, n) : q in N}; any factor of length
-R_u(n) of u contains all the factors of length n of u, and R_u(n) is the
-smallest integer with this property. Any Sturmian word is uniformly
-recurrent, and its recurrence function only depends on the slope alpha,
-whence the notation R_alpha(n). For the irrational
+u is Sturmian if |L_u(n)| = n + 1 for each n >= 0. Let w_u(q, n), the
+waiting time, count the letters u_k, k >= q, that must be read before
+every factor of length n has appeared; the recurrence function is
+R_u(n) := max{w_u(q, n) : q in N}. Equivalently, every factor of u of
+length R_u(n) contains every factor of length n, and no shorter length
+has this property. Every Sturmian word is uniformly recurrent, and its
+recurrence function depends only on the slope alpha, whence the
+notation R_alpha(n). For the irrational
 alpha = [m_1, m_2, ..., m_k, ...] the continuant q_k(alpha) is the
 denominator of the rational [m_1, ..., m_k], with q_{−1} = 0, q_0 = 1
 and q_k = m_k q_{k−1} + q_{k−2} for k >= 1. For integers a <= b the paper

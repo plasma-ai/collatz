@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T09:30:58Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:56:50Z
 ---
 
 # Wirsching (1996): on the combinatorial structure of 3N + 1 predecessor sets
@@ -95,10 +95,10 @@ sequences of length μ, and (2.3) bounds |s| ≤ 3^μ − 1 − μ on S_μ. The
 reduction κ: F → S zeroes α_0 and reduces each α_i, i ≥ 1, modulo
 2·3^{i−1}. Lemma 2.1 (page 272): s is admissible with respect to a if
 and only if κ(s) is. Page 274 counts: A_m(a) is the set of admissible
-sequences of absolute value m (2.7), finite; every sequence is recovered
-from its reduction by adding k_0 to α_0 and 2·3^{i−1}k_i to α_i, with
-κ(f(s, k)) = s and |f(s, k)| = |s| + m when the k_i pay m as in (2.8),
-displays (2.8)–(2.9); p_μ(m) of (2.10) is the number of ways to pay m
+sequences of absolute value m (2.7), finite; for a small sequence s and
+a (μ + 1)-tuple k paying m as in (2.8), the sequence f(s, k) that adds
+k_0 to α_0 and 2·3^{i−1}k_i to α_i has κ(f(s, k)) = s and |f(s, k)| =
+|s| + m, display (2.9); p_μ(m) of (2.10) is the number of ways to pay m
 with coins of the μ + 1 values 1, 2·3^0, …, 2·3^{μ−1}, unlimited supply,
 order not counted. With B_{m,μ}(a) the admissible sequences of absolute
 value m and length μ (2.11) and G_μ(a) = S_μ ∩ E(a) the admissible small
@@ -163,17 +163,17 @@ diverges (page 283) and that Lemma 3.7 does not settle it (page 284).
 DM148" check is
 [[../wiki/research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|L564's
 walk_prior_art_docket lead]], which describes it as a
-completeness-neighbour check on "small sequences", "the fiber counts"
-and "the feasible-vector residue lemma" and locates the small-sequences
-section at Section 2, pages 272–277, with Theorem 2.4 on page 276. In
+completeness-neighbour check on "small sequences", the fiber counts
+and the feasible-vector residue lemma and locates the small-sequences
+section at Section 2, pages 272–278, with Theorem 2.4 on page 276. In
 the print, the small
 sequences are (2.1) on page 272; the fiber counts are Lemma 3.1 (page
 279), Corollary 3.2 (page 280) and the convolution (2.13) (page 275);
 the residue lemma is Corollary 1.7 (page 271), with Lemma 2.1 (page 272)
 reducing admissibility to the small reduction. Theorem 2.4 is on page
-276 as the docket says; Section 2 opens on page 272 and closes on page
-278, where Section 3's heading follows its last paragraph, so the
-docket's "272–277" stops one page short. On a statement-level reading of
+276 and Section 2 opens on page 272 and closes on page 278, where
+Section 3's heading follows its last paragraph, both as the docket
+says. On a statement-level reading of
 all twenty-two pages, the paper states nothing about the monotonicity of
 least representatives along backward words, about threshold-pruned
 enumeration, or about pruning of any kind; its completeness statements

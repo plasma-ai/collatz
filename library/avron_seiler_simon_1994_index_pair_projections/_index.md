@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T11:41:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:10:14Z
 ---
 
 # Avron–Seiler–Simon (1994): the index of a pair of projections
@@ -189,9 +189,9 @@ identifications (3.2a)–(3.2b) (page 225), Proposition 3.2 (page 225),
 Theorem 4.1 (page 227), the appendix's definition of a Fredholm operator
 (page 233) and the shift example (page 221), each read clause by clause
 on the page images and compared with the two consumers named above,
-which agree with the print. Theorems 2.1, 2.3, 3.3, 3.4, 4.2, 5.1–5.3
-and 6.1 and the appendix's other statements were read at statement level
-to frame these and are consumed nowhere, so they carry no grade. No
-proof was verified: pages 222–236 print the proofs, and none was
+which agree with the print. Theorems 2.1, 2.3, 3.3, 3.4, 4.2, 5.2, 5.3
+and 6.1, Proposition 5.1 and the appendix's other statements were read at
+statement level to frame these and are consumed nowhere, so they carry no
+grade. No proof was verified: pages 222–236 print the proofs, and none was
 compared with its statement, so no proof grade applies. This card
 extracts no result page.

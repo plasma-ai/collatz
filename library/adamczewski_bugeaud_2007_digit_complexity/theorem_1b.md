@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:54:17Z
 ---
 
 # Theorem 1B: complexity of algebraic Hensel expansions
@@ -39,9 +39,9 @@ Section 6 on printed p. 561 of the
 [published primary text](https://adamczewski.perso.math.cnrs.fr/ComplexityI.pdf).
 The introduction defines complexity as the number of distinct blocks.
 Immediately after Theorem 1B the authors point to Theorem 6 and the arguments
-used to prove Theorem 1. The p-adic proof outline is on pp. 562–563 and uses
-Schlickewei's form of the Subspace Theorem. Those proof dependencies have
-not been independently verified here.
+used to prove Theorem 1. Theorem 6 and its p-adic proof outline are on p. 562;
+the outline uses Schlickewei's form of the Subspace Theorem. Those proof
+dependencies have not been independently verified here.
 
 ## Scope for Collatz
 

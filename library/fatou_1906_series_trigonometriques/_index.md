@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T15:23:06Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:06:59Z
 ---
 
 # Fatou (1906): Séries trigonométriques et séries de Taylor
@@ -59,23 +59,26 @@ coefficients, except the first, by scaling the variable), Fatou states
 in italics that a Taylor series with integer coefficients can represent
 an algebraic function only if its radius of convergence is smaller than
 one, unless it equals a rational fraction all of whose poles are roots of
-unity (page 368), and proves it from the boundedness of integer
-coefficients (pages 368–369). He then determines all rational fractions
-A(z)/B(z) expandable in a power series with integer coefficients and
-radius of convergence one (pages 369–371): with A and B integer
-polynomials without common divisor, AA_1 + BB_1 = N ≠ 0 shows that N/B,
-written ν/(α + βz + ⋯ + λz^q) with (α, β, …, λ, ν) coprime as a set, also
-has an integer expansion (display (7)), and a congruence argument shows
-that a prime dividing α would divide β, γ, …, λ as well; hence α = ±1,
-"B(z) est égal à un facteur constant près à 1 + βz + γz² + ⋯ + λz^q où
-β, γ, …, λ sont des entiers" (page 370). Only then does the radius
-hypothesis enter: λ = ±1, all zeros of B have modulus one, and by
-Kronecker's theorem B is a product of cyclotomic polynomials, so A/B has
-the form (8), P(z)/(1 − z^k)^h, and page 371 concludes that these are the
-only rational fractions with an integer expansion of radius one. The
-page continues with series whose coefficients take finitely many values
-and a footnote recalling Borel's earlier result on integer-coefficient
-series.
+unity (page 368), and shows that such a series of radius one
+representing an algebraic function is a rational fraction, by clearing
+the algebraic equation's leading coefficient to reach a series bounded
+in the unit disc, whose integer coefficients must tend to zero and so
+vanish from some rank on (pages 368–369). He then determines all
+rational fractions A(z)/B(z) expandable in a power series with integer
+coefficients and radius of convergence one (pages 369–371): with A and
+B integer polynomials without common divisor, AA_1 + BB_1 = N ≠ 0 shows
+that N/B, written ν/(α + βz + ⋯ + λz^q) with (α, β, …, λ, ν) coprime as
+a set, also has an integer expansion (display (7)), and a congruence
+argument shows that a prime dividing α would divide β, γ, …, λ as well;
+hence α = ±1, "B(z) est égal à un facteur constant près à:
+1 + βz + γz² + … + λz^q où β, γ, …, λ sont des entiers" (page 370). Only
+then does the radius hypothesis enter: λ = ±1, all zeros of B have
+modulus one, and by Kronecker's theorem B is a product of cyclotomic
+polynomials, so A/B has the form (8), P(z)/(1 − z^k)^h, and page 371
+concludes that these are the only rational fractions with an integer
+expansion of radius one. The page continues with series whose
+coefficients take finitely many values and a footnote recalling Borel's
+earlier result on integer-coefficient series.
 
 The corpus consumes the normalization of page 370:
 [[../wiki/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof|Step 1

@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:18:10Z
 ---
 
 # Berthé–Holton–Zamboni (2006): initial powers of Sturmian sequences
@@ -45,7 +45,7 @@ The inspected copy is the author preprint on Berthé's publication page
 "Initial powers of Sturmian words, Acta Arithmetica 122 (2006), 315–347";
 27 pages with the preprint's own pagination 1–27; pdfTeX file dated 23
 October 2005; the first page carries the title, the 1991 MSC line
-"Primary 37B10; Secondary 37A25, 11J70, 68R15" and NSF grant
+"Primary 37B10; Secondary 37A25,11J70,68R15" and NSF grant
 acknowledgments). Page numbers below refer to this copy. The version of
 record was not inspected — the publisher sells it, the free Polish
 digital library does not carry volume 122, and no arXiv version was
@@ -99,8 +99,8 @@ with a converse that every k realizes the first and every k with
 (page 15) supplies the lengths |τ_0^{a_1} ∘ ··· ∘ τ_{k−1}^{a_k}(i)| = q_k
 and |τ_0^{a_1} ∘ ··· ∘ τ_{k−1}^{a_k}(iī)| = q_k + q_{k−1} =
 2 + Σ_{j=1}^k a_j q_{j−1}, and Corollary 3.5 (page 16) states ice(ω) as
-the limit superior of the maximum of the two expressions. Section 4.2
-(page 17) proves
+the limit superior of the maximum of the two expressions, the first
+without its indicator. Section 4.2 (page 17) proves
 [[berthe_holton_zamboni_2006_initial_powers/theorem_1_2|Theorem 1.2]]:
 for the characteristic sequence, ind*(α) = 1 + ice(ω), by the displayed
 chain ice(ω) = lim sup Σ_{j=1}^{k+1} a_j q_{j−1}/q_k =

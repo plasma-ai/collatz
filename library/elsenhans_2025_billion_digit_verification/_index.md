@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:54:17Z
 ---
 
 # Elsenhans (2025): billion-digit sampled verification
@@ -22,7 +22,7 @@ Andreas-Stephan Elsenhans, *Numerical verification of the Collatz conjecture for
 
 **Read status: claims checked** for the Section 2 affine-block definitions and the Section 3 reported sample table and complexity qualification. Code was read for its representation and purpose, not independently verified or executed. No computational result is newly certified here.
 
-The shortcut map's fixed-length iterate is an affine polynomial on each residue class modulo a power of two. The note composes these polynomials recursively, representing them by integer numerator coefficients and a power-of-two denominator. Fast large-integer arithmetic makes this approach useful when individually stepping through an enormous input would be expensive. The provided implementation uses Magma.
+The k-th iterate of the shortcut map T is an affine polynomial on each residue class modulo 2^k (the Section 2 Fact, page 2). The note composes these polynomials recursively, representing them by integer numerator coefficients and a power-of-two denominator. Fast large-integer arithmetic makes this approach useful when individually stepping through an enormous input would be expensive. The provided implementation uses Magma.
 
 The reported experiment includes 400 examples at one billion decimal places and one example at ten billion decimal places; the latter took approximately fourteen hours on the described single CPU core. All tested examples reached one. These are sampled starting integers. Their digit length must not be confused with exhaustive coverage of every integer below a bound, such as [[barina_2025_improved_verification_limit/_index|Barina's published interval computation]]. The particular random starts and run outputs are not supplied as corpus evidence.
 

@@ -6,7 +6,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:05:11Z
 ---
 
 # bell_bugeaud_coons_2015_mahler_numbers
@@ -32,11 +32,11 @@ Read status: **claims checked** for the introductory definition of a Mahler
 number and Theorem 1.1 on manuscript pp. 1–2; proofs not verified. In this
 setting, take $F(x)\in\mathbb Q[\![x]\!]$ satisfying
 $\sum_{i=0}^{d}a_i(x)F(x^{k^i})=0$, where $k\ge2$ and $d\ge1$ are integers,
-$a_i(x)\in\mathbb Z[x]$, and $a_0(x)a_d(x)\ne0$. Evaluate it at $1/b$, where
-the integer $b\ge2$ has its reciprocal strictly inside the radius of
-convergence. Theorem 1.1 excludes a Liouville value. No quantitative bound
-from Theorem 5.3 or subsequent algebraic-approximation classification is
-extracted here.
+$a_i(x)\in\mathbb Z[x]$, and $a_0(x)a_d(x)\ne0$. Evaluate it at $1/b$ for an
+integer $b\ge2$ with $1/b$ in the radius of convergence of $F(x)$, the paper's
+phrase; $F(1/b)$ is then a Mahler number. Theorem 1.1 excludes a Liouville
+value. No quantitative bound from Theorem 5.3 or subsequent
+algebraic-approximation classification is extracted here.
 
 The mechanism is a restriction on exceptionally good rational approximation
 to a specific class of real numbers. The introductory discussion explicitly

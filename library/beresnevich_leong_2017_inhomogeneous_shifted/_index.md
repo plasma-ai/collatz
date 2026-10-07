@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T18:11:45Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:06:59Z
 ---
 
 # Beresnevich–Leong (2017): sums of reciprocals of {nα − γ}
@@ -57,9 +57,9 @@ because it cannot be bounded in terms of N and α. Page 2 fixes the
 continued fraction α = [a_0; a_1, a_2, …] with convergents p_k/q_k,
 q_{k+1} = a_{k+1} q_k + q_{k−1}, p_{k+1} = a_{k+1} p_k + p_{k−1}
 (k ≥ 0), p_0 = a_0, p_{−1} = 1, q_0 = 1, q_{−1} = 0 (3), and
-q_{k+1} p_k − q_k p_{k+1} = (−1)^{k+1} (4). Theorem 1 (page 2): for
-N ∈ N, α ∈ R \ Q, K = K(N, α) the largest integer with q_K ≤ N, γ ∈ R
-and n′ given by (2),
+q_{k+1} p_k − q_k p_{k+1} = (−1)^{k+1} (k ≥ −1) (4). Theorem 1
+(page 2): for N ∈ N, α ∈ R \ Q, K = K(N, α) the largest integer with
+q_K ≤ N, γ ∈ R and n′ given by (2),
 
     T_N(α, γ) < 4N(log q_K + 1) + 2q_{K+1}(log(N/q_K) + 1)   (5)
 
@@ -90,13 +90,14 @@ consumed.
 The corpus consumes Corollary 1 once, on a research route at tier 0.
 [[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
 names it as the inhomogeneous variant of its cumulative floor "at any
-fixed shift γ (moving/shifted targets)", citing this file and recording that all
-constants are printed and that the bound holds for all irrational α; the passage
-from the reciprocal sum to a lower bound on Σ ‖nα − γ‖ ("+ Cauchy–Schwarz, one
-log worse") is the route's own and is not displayed there. Cautions for that
-use: the corollary excludes the index n* of the closest point, whose term can be
-arbitrarily large, so a consumer summing over all indices must treat that term
-separately; the sum runs over 0 ≤ n ≤ N; and K is defined by q_K ≤ N < q_{K+1}.
+fixed shift γ (moving/shifted targets)", citing its result page and recording
+that all constants are printed and that the bound holds for all irrational α;
+the passage from the reciprocal sum to a lower bound on Σ ‖nα − γ‖
+("+ Cauchy–Schwarz, one log worse") is the route's own and is not displayed
+there. Cautions for that use: the corollary excludes the index n* of the
+closest point, whose term can be arbitrarily large, so a consumer summing over
+all indices must treat that term separately; the sum runs over 0 ≤ n ≤ N; and
+K is defined by q_K ≤ N < q_{K+1}.
 On the shelf the paper sits beside the three distance theorem of
 [[alessandri_berthe_1998_three_distance_theorems/_index|Alessandri–Berthé
 (1998)]] and the homogeneous sums of
@@ -108,7 +109,8 @@ were read clause by clause on the page images of pages 2–3; the
 definitions (1)–(4) of pages 1–2 and the rest of the paper were read in
 the text layer for structure. Corollary 1's proof (page 3) was read on
 the page image and is not verified; Theorem 1's proof (pages 8–11) and
-Theorem 3 were not read.
+Theorem 3 were not read, apart from the estimate (33) on page 8, which
+fixes the logarithm as natural.
 
 ## Extracted result
 

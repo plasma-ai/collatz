@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:59:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:57:26Z
 ---
 
 # Lemma 8: the two-solution gap principle from the unit group of Q(√d)
@@ -38,15 +38,16 @@ A'² − D = 2^{n'}, A² − D = 2^n for some A, A', n, n' and n > n',
 The statement and Lemma 7 were read on the page image of page 399 and the
 proof on pages 399–401: write D = B²d with d square-free, d ≠ 1; factor
 A² − B²d = 2^n in Q(√d) as ((A − B√d)/2)((A + B√d)/2) = 2^{n−2}, so
-((A + B√d)/2) = 𝔞^{n−2} for an ideal 𝔞 dividing 2; the least e with 𝔞^e
-principal gives (9) (A + B√d)/2 = ± ν^r σ^{(n−2)/e} for a unit ν generating
-the units of the required shape and some r ∈ Z, and likewise for A' with r',
-n'; conjugating and dividing yields the inequalities (11)–(12), Lemma 7
-excludes r/(n − 2) = r'/(n' − 2), and the resulting lower bound for
-1/((n − 2)(n' − 2)) together with u = |log|ν̃/ν|| ≥ log D/1.05 gives the
-lemma. The paper applies it on page 402 in the proof of Theorem 3: with
-Corollary 1's n < 435 + 10 log D/log 2 it bounds the second-largest exponent
-by (13) n' < 21 + log D/log 2.
+((A + B√d)/2) = 𝔞^{n−2} for an ideal 𝔞 dividing 2; the least positive e
+for which 𝔞^e has a generator (a + β√d)/2 with B | β gives (9)
+(A + B√d)/2 = ± ν^r σ^{(n−2)/e} for a unit ν generating the units of that
+shape and some r ∈ Z, and likewise for A' with r', n'; conjugating and
+dividing yields the inequalities (11)–(12), Lemma 7 excludes
+r/(n − 2) = r'/(n' − 2), and the gap |r'/(n' − 2) − r/(n − 2)| ≥
+1/((n − 2)(n' − 2)) between distinct fractions, together with
+u = |log|ν̃/ν|| > log D/1.05, gives the lemma. The paper applies it on page
+402 in the proof of Theorem 3: with Corollary 1's n < 435 + 10 log D/log 2
+it bounds the second-largest exponent by (13) n' < 21 + log D/log 2.
 
 In the corpus
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|the

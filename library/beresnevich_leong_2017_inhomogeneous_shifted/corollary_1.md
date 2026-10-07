@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:11:45Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:06:59Z
 ---
 
 # Corollary 1: the shifted nearest-integer reciprocal sum bound
@@ -59,4 +59,6 @@ of the distances is the route's and is not displayed there. Cautions:
 the closest index n* is excluded and its term is unbounded in N and α,
 so a sum over all of 0 ≤ n ≤ N needs that term handled apart; the
 range is 0 ≤ n ≤ N, N + 1 points; K is the continued-fraction index
-with q_K ≤ N < q_{K+1}; and the paper's log carries no stated base.
+with q_K ≤ N < q_{K+1}; and the paper names no base for log, but its
+basic estimate (33) on page 8, Σ_{t=1}^T 1/t ≤ 1 + ∫_1^T dt/t =
+log T + 1, reads log as the natural logarithm.

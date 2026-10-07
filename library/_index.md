@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T10:42:34Z
+updated: 2026-10-07T11:30:36Z
 ---
 
 # library
@@ -55,8 +55,9 @@ whose window the L527 leads compute as too narrow for their 2-adic
 exponent. PDF held; Theorem 5.1 and Corollaries 5.1–5.2 claims checked,
 proofs unread.
 
-[[anashin_2006_ergodic_transformations_padic/_index|anashin_2006_ergodic_transformations_padic/]]: Anashin (2006): explicit criteria for measure preservation and ergodicity of
-1-Lipschitz transformations of Z_p, in Mahler and van der Put coordinates.
+[[anashin_2006_ergodic_transformations_padic/_index|anashin_2006_ergodic_transformations_padic/]]: Anashin (2006): a 1-Lipschitz map of Z_p preserves Haar measure iff it is
+bijective modulo p^k for every k and is ergodic iff it is transitive modulo
+p^k for every k; ergodicity of B-functions on small p-adic spheres.
 
 [[anashin_2011_van_der_put_automata/_index|anashin_2011_van_der_put_automata/]]: Anashin (2011): finiteness criterion for automata in terms of the van der
 Put series of the automaton function -- which 1-Lipschitz maps are
@@ -295,8 +296,10 @@ family's central object.
 [[chamberland_2003_update_survey/_index|chamberland_2003_update_survey/]]: Chamberland (2003): panoramic survey of the 3x+1 problem organized by attack
 surface -- the fastest map from an approach idea to its prior literature.
 
-[[chamberland_2015_averaging_structure/_index|chamberland_2015_averaging_structure/]]: Chamberland (2015): weighted averages over 3x+1 orbits and the
-functional-equation structure behind the contracts-on-average heuristic.
+[[chamberland_2015_averaging_structure/_index|chamberland_2015_averaging_structure/]]: Chamberland (2015): the generating functions of the iterates of the qx+r
+maps are rational with poles at the 2^n-th roots of unity, and their
+residue data at a fixed root other than 1 scale by (q+1)/4 per iterate,
+fixed for q = 3.
 
 [[champagnat_villemonais_2016/_index|champagnat_villemonais_2016/]]: Champagnat-Villemonais (2016): for an absorbed Markov process, Assumption
 (A) - a conditional minorization (A1) P_x(X_{t0} in . | t0 < tau) >= c1 nu
@@ -617,8 +620,10 @@ source obligation; no proof audit claimed.
 held 2017 manuscript, selected transform statements checked. The survival
 specialization is proved separately by a minimum factorization.
 
-[[jarczyk_2014_iterative_roots/_index|jarczyk_2014_iterative_roots/]]: Jarczyk (2014): survey of existence and non-existence of iterative roots
-(fractional iterates) of real and complex functions.
+[[jarczyk_2014_iterative_roots/_index|jarczyk_2014_iterative_roots/]]: Jarczyk (2014): survey of recent results on iterative roots (fractional
+iterates) of continuous self-maps of a real interval: conjugacy of
+piecewise monotonic functions, existence and non-existence of roots,
+stability, and set-valued generalizations, with historical notes.
 
 [[jenkinson_2019_ergodic_optimization/_index|jenkinson_2019_ergodic_optimization/]]: Jenkinson (2019): survey of ergodic optimization -- maximizing measures,
 subactions, and the Mane-Conze-Guivarc'h coboundary lemma.
@@ -688,8 +693,9 @@ CT_{2,3}(Z) (Proposition 3.3); CT_{2}(Z) is Higman's G_{2,1}, Thompson's
 V (Remarks 1.4, 3.4); Remark 2.3 on the control group G_5. Read in the
 author's preprint; journal numbering not verified.
 
-[[konstadinidis_2006_real_3x1/_index|konstadinidis_2006_real_3x1/]]: Konstadinidis (2006): a single continuous extension of the 3n+1 function to
-the real line, with a U-trajectory conjecture generalizing 3n+1.
+[[konstadinidis_2006_real_3x1/_index|konstadinidis_2006_real_3x1/]]: Konstadinidis (2006): a single piecewise linear extension U of the 3n+1
+function to the reals x >= 1, whose only cycles are the integer ones, with
+a U-trajectory conjecture generalizing 3n+1.
 
 [[kontorovich_lagarias_2009_stochastic_models/_index|kontorovich_lagarias_2009_stochastic_models/]]: Kontorovich-Lagarias (2009): stochastic models for the 3x+1 and 5x+1
 problems -- the canonical negative control separating what heuristics
@@ -722,9 +728,10 @@ permutations), 17.60–17.61, 18.47, 18.48 (solved), 21.73, 21.74
 corpus consumes 21.74 with the definitions of 17.57 and 17.59. Claims
 checked for those entries; the front matter read for the citation.
 
-[[kowalski_2024_exponential_sums_small_subgroups/_index|kowalski_2024_exponential_sums_small_subgroups/]]: Kowalski (2024): expository account, with complete proofs, of the
-Bourgain-Glibichuk-Konyagin bounds for exponential sums over very small
-multiplicative subgroups of prime fields.
+[[kowalski_2024_exponential_sums_small_subgroups/_index|kowalski_2024_exponential_sums_small_subgroups/]]: Kowalski (2024): expository account of the proof of the
+Bourgain-Glibichuk-Konyagin bound for exponential sums over very small
+multiplicative subgroups of prime fields, proving a Balog-Szemeredi-Gowers
+version and quoting the Bourgain-Katz-Tao sum-product theorem.
 
 [[kraft_monks_2010_shift_endomorphisms/_index|kraft_monks_2010_shift_endomorphisms/]]: Continuous block maps classify quotient systems conjugate to the shortcut Collatz map.
 
@@ -1072,7 +1079,7 @@ invariant under a finite-index subgroup, and whose unit-cube thickening
 tiles R^3 with no lattice-invariant tiling, real translations allowed: a
 negative resolution of the periodic tiling conjecture in dimension three,
 driven by a Greenfeld-Tao p-adic Sudoku line rule whose arrays can have
-every column nonconstant but never a vertical period. Unrefereed release
+every column nonconstant but then never a vertical period. Unrefereed release
 preprint; claims checked, proofs not verified.
 
 [[ostrowski_1922_hamburg/_index|ostrowski_1922_hamburg/]]: Ostrowski, Bemerkungen zur Theorie der Diophantischen Approximationen,
@@ -1368,7 +1375,7 @@ arXiv v3); Theorem 1.6 gives o(N) sparseness at every point for s < 1.
 arXiv v3 read (v2 has identical text); the TAMS print is unverified.
 
 [[zdun_2014_embedding_problem_iteration/_index|zdun_2014_embedding_problem_iteration/]]: Zdun (2014): survey of embedding a map into a real flow and the
-Abel/Schroder functional equations that decision requires.
+Abel/Schröder functional equations that decision requires.
 
 [[zudilin_2004_arxiv_rhin/_index|zudilin_2004_arxiv_rhin/]]: Zudilin, An essay on irrationality measures of pi and other logarithms,
 arXiv:math/0404523 (v1 29 April 2004, v2 27 May 2004): a survey of the

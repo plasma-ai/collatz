@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:55:59Z
 ---
 
 # adamczewski_bell_2017_mahler_functions/theorem_1_3
@@ -33,7 +33,10 @@ $$
 
 The equation is an identity of formal series, and the analogous identity for
 $\ell$ must concern this very same $F$. No convergence or evaluation point is
-part of this theorem.
+part of this theorem. The print's theorem calls $k$ and $\ell$ two
+multiplicatively independent positive integers; its independence convention
+(p. 1306) is stated for integers larger than 1, and Definition 1.1 takes
+$k\ge2$, which is the range written above.
 
 This can disqualify a proposed nonrational function possessing two exact
 finite Mahler grammars. Distinct functions encoding the same orbit, or equal

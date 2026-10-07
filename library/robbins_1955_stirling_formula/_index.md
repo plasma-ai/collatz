@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-15T07:45:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:15:39Z
 ---
 
 # robbins_1955_stirling_formula
@@ -37,7 +37,8 @@ n!=\sqrt{2\pi}\,n^{n+1/2}e^{-n+d_n},\qquad
 \frac1{12n+1}<d_n<\frac1{12n}.
 $$
 
-The statement and the remainder derivation on pages 26–28 were read
+The print writes the remainder as $r_n$; $d_n$ is the corpus's name for
+it. The statement and the remainder derivation on pages 26–28 were read
 against page images. Page 28 also bounds the normalization constant by
 $e^{11/12}<C<e^{12/13}$ before identifying it with $\sqrt{2\pi}$.
 The full proof is not recorded as independently verified.

@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-09T17:59:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:57:26Z
 ---
 
 # Beukers (1981): the generalized Ramanujan–Nagell equation I
@@ -78,11 +78,12 @@ four, and Theorem 3 classifies the D < 10^{12} with three or four. Theorems
 2–4 depend on Corollary 1 of Theorem 1, n < 435 + 10 log|D|/log 2 for any
 solution, which makes each equation solvable in finitely many steps, and
 Theorem 1 is a lower bound for the approximation of √2 by rationals with
-power-of-two denominators, proved by Siegel's hypergeometric method as
-refined by Baker. Theorem 5 (§7) is an analog for other integers; the
-appendix (§8, pages 408–409) tabulates all odd D with |D| < 1000 and two or
-more solutions (Table I), powers of two and the nearest odd squares
-(Table II), and the binary expansion of √2 (Table III).
+power-of-two denominators, proved by an adaptation of Siegel's
+hypergeometric method, the method Baker refined for ∛2. Theorem 5 (§7)
+is an analog for other integers; the appendix (§8, pages 408–409)
+tabulates all odd D with |D| < 1000 and two or more solutions (Table I),
+powers of two and the nearest odd squares (Table II), and the binary
+expansion of √2 (Table III).
 
 §1 (pages 390–392) sets up the hypergeometric function
 F(a, β, γ, z) = 1 + (aβ/(1·γ)) z + (a(a + 1)β(β + 1)/(1·2·γ(γ + 1))) z² + ...

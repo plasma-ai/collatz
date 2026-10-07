@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:23:06Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:06:59Z
 ---
 
 # Fatou's normalization (pp. 369–370): denominator constant term ±1
@@ -40,8 +40,8 @@ its coefficients divisible by p, and from α a_n ≡ 0,
 α ≡ 0 and a_n ≢ 0 it follows step by step that β ≡ γ ≡ ⋯ ≡ 0 (mod p),
 against the coprimality of (α, β, …, λ, ν). Conclusion, as printed on
 page 370: "Il faut donc que l'on ait p = 1, et par suite α doit être égal
-à l'unité. Autrement dit B(z) est égal à un facteur constant près à
-1 + βz + γz² + ⋯ + λz^q où β, γ, …, λ sont des entiers." (So p = 1 is
+à l'unité. Autrement dit B(z) est égal à un facteur constant près à:
+1 + βz + γz² + … + λz^q où β, γ, …, λ sont des entiers." (So p = 1 is
 forced, hence α equals unity; in other words B(z) equals, up to a
 constant factor, 1 + βz + γz² + ⋯ + λz^q with integers β, γ, …, λ.)
 

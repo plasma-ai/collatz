@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:23:06Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:15:39Z
 ---
 
 # Bilu–Hanrot–Voutier (2001): Lucas and Lehmer primitive divisors
@@ -64,15 +64,15 @@ published version's numbering and tables were not checked against it.
 A Lucas pair is a pair (α, β) of algebraic integers such that α + β and
 αβ are non-zero coprime rational integers and α/β is not a root of unity;
 its Lucas numbers are u_n = (α^n − β^n)/(α − β). A Lehmer pair has
-(α + β)² and αβ non-zero coprime rational integers, and its Lehmer numbers
-ũ_n divide α^n − β^n by α − β for odd n and by α² − β² for even n (page
-3). A prime p is a primitive divisor of u_n if p divides u_n but not
-(α − β)² u_1 ⋯ u_{n−1} (of ũ_n: not (α² − β²)² ũ_1 ⋯ ũ_{n−1}); a pair
-whose n-th number has no primitive divisor is n-defective, and n is
-totally non-defective if no Lucas and no Lehmer pair is n-defective
-(pages 4–5). Two Lucas pairs are equivalent if α_1/α_2 = β_1/β_2 = ±1
-(Lehmer pairs: in {±1, ±√−1}), and equivalent pairs are defective
-together (page 5).
+(α + β)² and αβ non-zero coprime rational integers and α/β not a root of
+unity, and its Lehmer numbers ũ_n divide α^n − β^n by α − β for odd n
+and by α² − β² for even n (page 3). A prime p is a primitive divisor of
+u_n if p divides u_n but not (α − β)² u_1 ⋯ u_{n−1} (of ũ_n: not
+(α² − β²)² ũ_1 ⋯ ũ_{n−1}); a pair whose n-th number has no primitive
+divisor is n-defective, and n is totally non-defective if no Lucas and
+no Lehmer pair is n-defective (pages 4–5). Two Lucas pairs are
+equivalent if α_1/α_2 = β_1/β_2 = ±1 (Lehmer pairs: in {±1, ±√−1}), and
+equivalent pairs are defective together (page 5).
 
 The introduction recalls the classical results, lettering the statements
 that are quoted but not proved in the paper: Zsigmondy [44] proved that

@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:28:16Z
 ---
 
 # levin_2019_gcd_vojta_blowups
@@ -99,9 +99,11 @@ both zero have max{|a|, |b|} ≥ 1, the archimedean term is zero and on
 integers Definition 1.4 returns the ordinary log gcd. Page 497 says
 Theorem 1.1 is Corvaja–Zannier's Theorem 1.5 with G_m^2 replaced by
 G_m^n, n ≥ 2. Section 3 restates it over a number field k with S a
-finite set of places of k that includes the archimedean ones, Γ inside
-G_m^n(O_{k,S}) and f, g over k (Theorem 3.1, page 513), and splits the
-sum over places. Theorem 3.2 (page 513) takes the places outside S: for
+finite set of places of k that includes the archimedean ones and f, g
+over k, for every point of G_m^n(O_{k,S}) off Z (Theorem 3.1, page 513;
+page 513 notes that k and S can be chosen with Γ inside G_m^n(O_{k,S})
+and f, g over k, which makes the two theorems equivalent), and splits
+the sum over places. Theorem 3.2 (page 513) takes the places outside S: for
 coprime f, g in k[x_1, …, x_n], with no hypothesis at the origin, and
 every ε > 0, the sum over v ∉ S of −min{0, log max{|f(u)|_v, |g(u)|_v}}
 is less than ε max_i h(u_i) for all u in G_m^n(O_{k,S}) off finitely
@@ -139,9 +141,10 @@ every ε > 0, log gcd(a^n − 1, b^n − 1) ≤ ε n for all but finitely many
 n. The print writes this bound with ≤ where that card's transcription of
 the original has a strict inequality; the two are equivalent for all but
 finitely many n and the difference is recorded, not resolved. Below it
-the print quotes the Adleman–Pomerance–Rumely lower bound, infinitely
-many n with log gcd(a^n − 1, b^n − 1) above exp(c log n / log log n), as
-showing the bound close to optimal. Theorem 1.3 (page 495) is the
+the print cites the Adleman–Pomerance–Rumely lower bound, for some
+constant c > 0 and all integers a, b > 1 infinitely many positive
+integers n with log gcd(a^n − 1, b^n − 1) above exp(c log n / log log n),
+as showing the bound close to optimal. Theorem 1.3 (page 495) is the
 S-unit-integer version, credited to Corvaja–Zannier and to
 Hernández–Luca: for S = {∞, p_1, …, p_t} and every ε > 0, log gcd(u − 1,
 v − 1) ≤ ε max{log |u|, log |v|} for all but finitely many pairs of
@@ -176,8 +179,8 @@ a torsion-free group, which page 500 identifies with a Laurent
 polynomial ring over Q̄, hence a unique factorization domain. The proof
 of part (b) (pages 528–531) first reduces, along finitely many
 arithmetic progressions, to F, G whose combined roots generate a
-torsion-free group of rank r (page 528); Lemma 5.2 (page 526) then lets
-the sum outside S_0 be replaced by the sum outside a larger S (page
+torsion-free group of rank r (page 528); Lemma 5.2 (pages 526–527) then
+lets the sum outside S_0 be replaced by the sum outside a larger S (page
 529); monomial factors are cleared (harmless for the sum outside S,
 page 529); Theorem 3.2 in G_m^{2r} is applied to the points (u_1^m, …,
 u_r^m, u_1^n, …, u_r^n), and each exceptional translate that holds
@@ -283,7 +286,7 @@ the print: the family label and the Subspace-Theorem method agree with
 the paper, rank-blind fits Theorem 1.1, whose n is fixed before Γ and Z
 are chosen, the Theorem 1.14 clause matches the print's unconditional
 theorem for blowups of toric varieties in general position with the
-boundary, and page 495 quotes the Adleman–Pomerance–Rumely bound as
+boundary, and page 495 cites the Adleman–Pomerance–Rumely bound as
 recorded above; but no theorem of the paper has a moving target or an
 o(h) hypothesis (that hypothesis is Grieve–Wang's).
 
@@ -320,4 +323,4 @@ links the slug without a statement. The "Levin-Wang" almost-unit gcd
 bounds named on L527's unexplored_leads_tower door are a different,
 joint paper, not this one; that door is not a consumer of this card.
 
-Read status: claims checked — Theorem 1.1 (page 494) with Definition 1.4 (page 496) and the place, height and S-integer conventions of Section 2.3 (page 508); Theorems 3.1 and 3.2 (page 513) and Theorem 3.3 (page 518); Theorem 1.11 (page 501) and the coprimality convention of page 500 — the print's equivalent of part (a) is Lemma 5.1 (page 526) and its restatement of part (b) is Theorem 5.3 (page 528), both read at statement level below; Theorem 1.14 (page 503) and Theorem 1.16 (page 505), with the general-position, big-divisor, proximity-function and S-integral-point definitions of pages 503, 506 and 511 read from the text layer; and the restated Theorems 1.2 and 1.3 (page 495) and 1.5 and 1.6 (page 497) — each read clause by clause on the page image with the text layer as a check; Remarks 1.15 (pages 503–504) and 2.5 (page 512) read for the effectivity record. Read at statement level only, from the text layer and not against any consumer: Conjectures 1.12–1.13 (page 502), Theorem 2.1 (page 507), Theorems 2.4 and 2.6 (page 512), Theorems 1.7–1.10 (pages 499–500), Theorems 4.1–4.5 (pages 521–524), Lemmas 5.1–5.2 (page 526) and Theorem 5.3 (page 528). Unread: every proof (Sections 3–5 were skimmed only to name their instruments and page ranges), the rest of Sections 2.1–2.2 (pages 505–507) beyond Theorem 2.1 and the definitions named above, and the references (pages 531–533). The corpus consumes only the name and shape of the gcd theorems — on L372's bcz_gcd_upper_bound door, whose first test, the quantifier gap between the paper's gcd theorem and the staircase-sum statement, remains the read this card owes, and as a named member of the family on L526's s_unit_ascent_path route and L527's clearance_carry_perimeter_rail and band_return_seed_floors routes; L372's demand_set_published_frontier lead keeps its Levin row quarantined; no result page is extracted; proofs not verified.
+Read status: claims checked — Theorem 1.1 (page 494) with Definition 1.4 (page 496) and the place, height and S-integer conventions of Section 2.3 (page 508); Theorems 3.1 and 3.2 (page 513) and Theorem 3.3 (page 518); Theorem 1.11 (page 501) and the coprimality convention of page 500 — the print's equivalent of part (a) is Lemma 5.1 (page 526) and its restatement of part (b) is Theorem 5.3 (page 528), both read at statement level below; Theorem 1.14 (page 503) and Theorem 1.16 (page 505), with the general-position, big-divisor, proximity-function and S-integral-point definitions of pages 503, 506 and 511 read from the text layer; and the restated Theorems 1.2 and 1.3 (page 495) and 1.5 and 1.6 (page 497) — each read clause by clause on the page image with the text layer as a check; Remarks 1.15 (pages 503–504) and 2.5 (page 512) read for the effectivity record. Read at statement level only, from the text layer and not against any consumer: Conjectures 1.12–1.13 (page 502), Theorem 2.1 (page 507), Theorems 2.4 and 2.6 (page 512), Theorems 1.7–1.10 (pages 499–500), Theorems 4.1–4.5 (pages 521–524), Lemma 5.1 (page 526), Lemma 5.2 (pages 526–527) and Theorem 5.3 (page 528). Unread: every proof (Sections 3–5 were skimmed only to name their instruments and page ranges), the rest of Sections 2.1–2.2 (pages 505–507) beyond Theorem 2.1 and the definitions named above, and the references (pages 531–533). The corpus consumes only the name and shape of the gcd theorems — on L372's bcz_gcd_upper_bound door, whose first test, the quantifier gap between the paper's gcd theorem and the staircase-sum statement, remains the read this card owes, and as a named member of the family on L526's s_unit_ascent_path route and L527's clearance_carry_perimeter_rail and band_return_seed_floors routes; L372's demand_set_published_frontier lead keeps its Levin row quarantined; no result page is extracted; proofs not verified.

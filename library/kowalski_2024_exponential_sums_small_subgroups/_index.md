@@ -1,14 +1,15 @@
 ---
 name: kowalski_2024_exponential_sums_small_subgroups
 desc: |
-  Kowalski (2024): expository account, with complete proofs, of the
-  Bourgain-Glibichuk-Konyagin bounds for exponential sums over very small
-  multiplicative subgroups of prime fields.
+  Kowalski (2024): expository account of the proof of the
+  Bourgain-Glibichuk-Konyagin bound for exponential sums over very small
+  multiplicative subgroups of prime fields, proving a Balog-Szemeredi-Gowers
+  version and quoting the Bourgain-Katz-Tao sum-product theorem.
 tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:28:16Z
 ---
 
 # kowalski_2024_exponential_sums_small_subgroups
@@ -33,14 +34,17 @@ copy's retrieval date was not recorded. Held as
 ## Digest and reading status
 
 Emmanuel Kowalski, *Exponential sums over small subgroups, revisited*,
-arXiv:2401.04756v2 (2024; 22 pp.). Expository account, with complete
-proofs and updated references (in particular to Shkredov's work), of
-the Bourgain-Glibichuk-Konyagin theorem: nontrivial cancellation in
+arXiv:2401.04756v2 (2024; 22 pp.). Expository account of the proof of
+the Bourgain-Glibichuk-Konyagin theorem, with updated references (in
+particular to Shkredov's work): nontrivial cancellation in
 exponential sums over multiplicative subgroups of F_p* of order at
 least p^delta, for every fixed delta > 0 -- far below the sqrt(p)
-completion threshold where classical methods die. Held as the open
-text of the BGK mechanism (the JLMS original is reference-only
-below): the sum-product school is the nearest cancellation
+completion threshold where classical methods die. Its introduction
+(page 3) says that it proves a version of the Balog-Szemeredi-Gowers
+theorem and only quotes the Bourgain-Katz-Tao sum-product theorem.
+Held as the arXiv text of the BGK mechanism (the original, J. London
+Math. Soc. 73 (2006), 380-398, is its reference [4] and is not held):
+the sum-product school is the nearest cancellation
 technology to g0's named analytic wall on tight rungs --
 [[../wiki/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84
 localizes its route to nontrivial bounds for the incomplete orbit
@@ -58,4 +62,8 @@ the held account of BGK: L561's long-window lead and L526's order-carrier
 route cite it as mod-p shelf material beside the prime-power question,
 and L568's import-triviality frontier records the complete-sum subgroup
 bodies (BGK, Heath-Brown-Konyagin, Shkredov) dead below `D^{3/4}`;
-neither L84 nor L85 names it. Nothing has been read against the text.
+neither L84 nor L85 names it. Only the introduction (pages 1–3: the
+stamp, the abstract, the statement of Theorem 1.1, the remarks that
+follow it and the list of changes) and the reference list were read,
+for the description above; no statement is consumed or checked clause
+by clause against the text.

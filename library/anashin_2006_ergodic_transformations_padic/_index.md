@@ -1,13 +1,14 @@
 ---
 name: anashin_2006_ergodic_transformations_padic
 desc: |
-  Anashin (2006): explicit criteria for measure preservation and ergodicity of
-  1-Lipschitz transformations of Z_p, in Mahler and van der Put coordinates.
+  Anashin (2006): a 1-Lipschitz map of Z_p preserves Haar measure iff it is
+  bijective modulo p^k for every k and is ergodic iff it is transitive modulo
+  p^k for every k; ergodicity of B-functions on small p-adic spheres.
 tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:10:14Z
 ---
 
 # anashin_2006_ergodic_transformations_padic
@@ -34,11 +35,25 @@ license, every other right reserved.
 
 Vladimir Anashin, *Ergodic transformations in the space of p-adic integers*,
 arXiv:math/0602083v1 (2006; published in p-adic Mathematical Physics, AIP Conf.
-Proc. 826; 22 pp.). Explicit criteria for a 1-Lipschitz map f: Z_p -> Z_p to be
-measure-preserving or ergodic, read off coefficient-by-coefficient from its
-Mahler and van der Put expansions. The lane owning which tail functionals of a
-1-Lipschitz Z_2 map see beyond finite level. Hooks prospective -- the criteria
-are named tooling, consumed nowhere yet: the wall's
+Proc. 826; 22 pp.). Proves that a 1-Lipschitz ("compatible") map f: Z_p -> Z_p
+preserves the normalized Haar measure if and only if it is bijective modulo
+p^k for every k ≥ 1, and is ergodic if and only if it is transitive modulo
+p^k, inducing a single-cycle permutation of Z/p^kZ, for every k ≥ 1; a
+compatible F: Z_p^n -> Z_p^m with n ≥ m preserves measure if and only if it
+is balanced modulo p^k for every k (Theorem 1.2, proved in Sections 2-4).
+Section 5 characterizes the B-functions (Mahler series sum a_i C(x, i) with
+a_i/i! in Z_p, a class containing every polynomial over Z_p) that are ergodic
+on a sphere S_{p^{-r}}(y) of sufficiently small radius: for odd p,
+f(y) ≡ y (mod p^{r+1}) and f'(y) generating the group of units modulo p^2;
+for p = 2, f(y) ≡ y (mod 2^{r+1}), f(y) ≢ y (mod 2^{r+2}) and
+f'(y) ≡ 1 (mod 4) (Theorem 5.7), which settles Khrennikov's perturbed-monomial
+question (Proposition 5.10). The Discussion restates, from the author's
+earlier papers, the p = 2 Mahler-series form of the ergodic compatible maps;
+the paper's own criteria are stated through residue-ring transitivity and
+through f(y) and f'(y), not through Mahler coefficients, and no van der Put
+expansion appears. The lane owning which tail functionals of a 1-Lipschitz
+Z_2 map see beyond finite level. Hooks prospective -- the criteria are named
+tooling, consumed nowhere yet: the wall's
 exact-Mahler-data / level-blindness face,
 [[../wiki/theory/wall/foundations/L289_exact_mahler_data/_index|L289's exact Mahler data]] and
 [[../wiki/theory/wall/foundations/L290_mahler_windows_level_blind/_index|L290's level-blind
@@ -47,3 +62,11 @@ Mahler windows]], and
 dormant transfer-operator-variant door]].
 
 Read status: unread — no consumer; the measure-preservation and ergodicity criteria are held as prospective tooling (the L289/L290 hooks above and L290's tail-functional-survivors door are reference-only edges consuming nothing), so no consumed statement has been read against the text; an open prior-art debt only if a consumer arrives.
+
+Correction (2026-10-07): the desc and digest formerly described the paper as
+giving measure-preservation and ergodicity criteria in Mahler and van der Put
+coordinates; the print's criteria are the residue-ring conditions of Theorem
+1.2 and the f(y), f'(y) conditions of Theorem 5.7, its only Mahler-series
+criterion is restated from the author's earlier work, and no van der Put
+expansion appears, so a page linking this card as Mahler tooling should
+re-read it.

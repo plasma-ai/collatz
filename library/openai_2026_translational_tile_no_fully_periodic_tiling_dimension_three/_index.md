@@ -7,13 +7,13 @@ desc: |
   tiles R^3 with no lattice-invariant tiling, real translations allowed: a
   negative resolution of the periodic tiling conjecture in dimension three,
   driven by a Greenfeld-Tao p-adic Sudoku line rule whose arrays can have
-  every column nonconstant but never a vertical period. Unrefereed release
+  every column nonconstant but then never a vertical period. Unrefereed release
   preprint; claims checked, proofs not verified.
 tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T00:41:07Z
+updated: 2026-10-07T11:18:10Z
 ---
 
 # OpenAI (2026): A translational tile with no fully periodic tiling in dimension three
@@ -51,10 +51,13 @@ were copied on 2026-10-06 from the release at that revision.
 The held copy has 26 letter-size pages, 465,691 bytes. The paper numbers its
 results by section (Theorem 1.1, Proposition 2.4); the converter's canonical
 reading copy beside the PDF numbers them consecutively (Theorem 1, Proposition
-5). This card cites the PDF's labels and pages. The print labels the global
-affine approximation "Lemma 2.2" (page 3) but cites it as "Theorem 2.2" in
-Lemma 2.3 and in the proof of Proposition 2.4 (page 5); the canonical's
-cross-references to it are bare numerals.
+5). This card cites the PDF's labels and pages. The print's cross-references
+call every numbered result "Theorem" whatever its heading: the global affine
+approximation is headed "Lemma 2.2" (page 4) and cited as "Theorem 2.2" in
+Lemma 2.3 and in the proof of Proposition 2.4 (page 5), and Lemma 2.5,
+Corollary 6.3 and Propositions 7.2 and 7.5 are cited as "Theorem 2.5",
+"Theorem 6.3", "Theorem 7.2" and "Theorem 7.5" (pages 3, 19, 21, 23 and 25);
+the canonical's cross-references to them are bare numerals.
 
 Main theorem (Section 1, page 1). For subsets A, F of an abelian group G, the
 tiling equation A (+) F = G means that every element of G has a unique
@@ -63,9 +66,9 @@ tile when such an A exists, and a tiling is fully periodic when A is invariant
 under a subgroup of finite index. In R^3 a bounded measurable set of positive
 measure tiles when its translates partition space up to null sets, and full
 periodicity means invariance of the translation set under a lattice of full
-rank. Theorem 1.1: there is a finite nonempty T in Z^3 such that (1) T tiles
+rank. Theorem 1.1: there is a finite nonempty T in Z^3 such that (i) T tiles
 Z^3 by translations but no translation set A with A (+) T = Z^3 is invariant
-under a finite-index subgroup of Z^3, and (2) T + [0,1]^3 tiles R^3 by
+under a finite-index subgroup of Z^3, and (ii) T + [0,1]^3 tiles R^3 by
 translations up to null sets but no such tiling has a translation set
 invariant under a full-rank lattice. The paper says the result concerns full
 periodicity only: neither connectedness of the tile nor the absence of every
@@ -75,7 +78,7 @@ periodic translation set for this tile. Dimension three is the least possible
 for the lattice statement by Newman (dimension one) and Bhattacharya
 (dimension two), results the paper cites and does not reprove.
 
-The engine (Section 2, pages 3-6), the part two corpus pages ask about. Fix a
+The engine (Section 2, pages 3-7), the part two corpus pages ask about. Fix a
 prime p > 200, N = p^2, the alphabet Sigma = F_p^x of nonzero residues, and the
 column interval I = {0, ..., N-1}. Definition 2.1: a word w: I -> Sigma is
 allowed when there are integers a, b, not both divisible by p, such that
@@ -96,7 +99,7 @@ period. Lemma 2.5 (page 6): the array W(n, m) = f(m), with f(t) the last
 nonzero p-adic digit of t and f(0) = 1, satisfies the line rule and has every
 column nonconstant, so the rule is consistent.
 
-From the rule to a tile (Sections 3-7, pages 6-25, followed for the
+From the rule to a tile (Sections 3-7, pages 7-26, followed for the
 architecture only). Sections 3-5 encode the line rule and column nonconstancy
 as a finite system of simultaneous tiling equations A (+) F_nu = G, one common
 unknown A in G = Z^2 x V for a finite cyclic group V, using channels whose

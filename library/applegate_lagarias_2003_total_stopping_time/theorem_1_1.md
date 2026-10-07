@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:06:32Z
 ---
 
 # Theorem 1.1: infinitely many long convergent trajectories
@@ -15,7 +15,8 @@ updated: 2026-10-05T06:03:24Z
 
 ***
 
-Use `T(n)=n/2` on even positive integers and `T(n)=(3n+1)/2` on odd ones.
+Use the 3x+1 function `T(n)=n/2` for even `n` and `T(n)=(3n+1)/2` for odd
+`n`, defined on all integers; the statements below concern positive `n`.
 For an input that reaches 1, let `sigma_inf(n)` be the least nonnegative
 iteration count reaching 1. Its ones-ratio `rho(n)` is the proportion of odd
 entries in `n,T(n),...,T^(sigma_inf(n)-1)(n)`, excluding the terminal 1.

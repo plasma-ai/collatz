@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:10:14Z
 ---
 
 # evertse_2014_linear_forms_logarithms
@@ -31,9 +31,12 @@ notice, with no publisher edition; the term is unstated.
 
 Jan-Hendrik Evertse, *Linear forms in logarithms* (Chapter 5 of the
 Leiden Diophantine approximation course notes), 2014 edition (20 pp.).
-Textbook development of Baker's lower bounds for |b1 log a1 + ... +
-bn log an|, with explicit versions and applications to Diophantine
-equations. The corpus's teaching reference for the machinery behind
+Textbook development of Baker's lower bounds for a nonzero linear
+form gamma + beta_1 log alpha_1 + ... + beta_m log alpha_m in
+logarithms of algebraic numbers, in particular for
+|alpha_1^{b_1} ... alpha_m^{b_m} - 1| with integer b_i, with explicit
+versions and applications to Diophantine equations. The corpus's
+teaching reference for the machinery behind
 cycle-length bounds -- held for orientation, consumed nowhere: the
 one consumed measure is Rhin's, with the Baker genre excluded by
 shape on

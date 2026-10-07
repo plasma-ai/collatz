@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T06:37:38Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:29:05Z
 ---
 
 # Tschakaloff (1919): arithmetic properties of the series Σ x^ν a^{−ν(ν−1)/2}
@@ -137,12 +137,13 @@ on an Archimedean lower bound.
 
 **Page 74.** A closing remark states that all results and the proof
 remain valid, mutatis mutandis, over an imaginary quadratic field in
-which factorization into primes is unique, "integer" and "rational" then
-meaning the field's integers and elements and "irrational" a number
-outside the field; the field must be imaginary because the impossibility
-of (10) needs every nonzero integer of the field to have absolute value
-at least 1. Complex rational numbers and the field of the third roots of
-unity are the named examples. The paper is dated Sofia, 2 May 1918. No
+which factorization into primes is unique, the print's "ganze" (integer)
+and "rationale" (rational) then meaning the field's integers and
+elements and its "irrationale" (irrational) a number outside the field;
+the field must be imaginary because the impossibility of (10) needs
+every nonzero integer of the field to have absolute value at least 1.
+Complex rational numbers and the field of the third roots of unity are
+the named examples. The paper is dated Sofia, 2 May 1918. No
 linear-independence statement appears anywhere in the article: (7) is
 the two-term relation A Φ(0, a) + B Φ(α, a) = 0, that is irrationality,
 and the article has no Satz beyond I and II.
@@ -151,13 +152,14 @@ and the article has no Satz beyond I and II.
 [[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|L601's qdiff_tschakaloff_transposition lead]]
 lists the paper as its item T2, carried through Zudilin's attribution
 and recorded there as claims checked here and not consumed by the lead,
-which uses Zudilin's re-proof (its T1); its bibliographic line, Math. Ann. 80 (1919) 62–74, matches
-the print (volume LXXX in the page-65 footer, pages 62–74 in the running
-heads, the year on the scan's record sheet), and its debt D1 names
-Bundschuh 1974 alone. Its sentence that Zudilin's approximants are
-Tschakaloff's own is Zudilin's attribution; the print's linear form is
-the one described above, and whether it coincides with Zudilin's
-displays (3)–(10) under a change of parameters was not checked here.
+which uses Zudilin's re-proof (its T1); its bibliographic line,
+Math. Ann. 80 (1919) 62–74, matches the print (volume LXXX in the
+page-65 footer, pages 62–74 in the running heads, the year on the scan's
+record sheet), and its debt D1 names Bundschuh 1974 alone. Its sentence
+that Zudilin's approximants are Tschakaloff's own is Zudilin's
+attribution; the print's linear form is the one described above, and
+whether it coincides with Zudilin's displays (3)–(10) under a change of
+parameters was not checked here.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|L527's qdifference_window_correction lead]]
 transcribes Zudilin's theorem, the window γ < γ_0 with a measure, and
 records the construction as credited by Zudilin to Tschakaloff 1919 and
@@ -178,7 +180,7 @@ extension). The linear-independence results the corpus knows from
 [[vaananen_2009_arithmetic_properties_qseries/_index|Väänänen (2009)]]
 are attributed there to Tschakaloff's 1921 sequel, which is not held.
 This difference between the note's introduction and the print is
-recorded here; the Zudilin card now records that credit as the
+recorded here; the Zudilin card records that credit as the
 introduction's (page 1), the held print proving irrationality alone
 (Satz I and Satz II, page 63), and links this card. Bundschuh's 1974
 sharpening (Portugal. Math. 33) is not held. The series f of

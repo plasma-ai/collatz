@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-14T20:54:21Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:57:54Z
 ---
 
 # schinzel_1967_two_theorems_gelfond/fundamental_logarithm_estimate_interfaces
@@ -252,15 +252,16 @@ single dependence test changes the statement.
 
 ## Source-use and carrier hypothesis matrix
 
-The available comparison text from the [de Weger source card](../de_weger_1989_algorithms_diophantine_equations/_index.md)
-is original lines 69–75, as of 2026-09-14. It mentions §2.4, pp. 29–32, and
-lower bounds quoted without proof with explicit constants, then
-starts the description of Lemma 2.4 (Waldschmidt 1980), ending at “for real and”.
-It contains no Lemma 2.5, no Schinzel attribution, and no statement of that
-lemma. Thus this is a comparison boundary, not a claim that either extracted
-theorem is de Weger's Lemma 2.5 or a verified premise used by that book.
+The [de Weger source card](../de_weger_1989_algorithms_diophantine_equations/_index.md)
+describes the book's §2.4, pp. 29–32, as quoting without proof, with explicit
+constants, Lemma 2.4 (Waldschmidt 1980) for real and complex linear forms,
+Lemma 2.5 (Schinzel 1967) for the two-term p-adic case over quadratic fields
+and Lemma 2.6 (Yu 1987) for the general p-adic case; it extracts Lemma 2.6
+and not Lemma 2.5, so the corpus holds no statement of that lemma. Thus this
+is a comparison boundary, not a claim that either extracted theorem is de
+Weger's Lemma 2.5 or a verified premise used by that book.
 
-| Input or output | Schinzel Theorem 1 | Schinzel Theorem 2 | De Weger Lemma 2.5 in the available excerpt |
+| Input or output | Schinzel Theorem 1 | Schinzel Theorem 2 | De Weger Lemma 2.5 as carded |
 | --- | --- | --- | --- |
 | Object and conclusion | Prime-ideal order of a nonzero difference of two powers; strict upper bound. | Log ordinary modulus of that difference minus a size maximum; strict lower bound in three cases. | Statement unavailable. |
 | Field and embedding | Number field $R$, degree and discriminant; prime ideal of $R$. | Original field $R$ and a field $R_0$ containing the ordinary moduli; keep the complex realization fixed. | Conventions unavailable. |
@@ -270,11 +271,12 @@ theorem is de Weger's Lemma 2.5 or a verified premise used by that book.
 | Dependence | No independence hypothesis in the statement. | Three cases and an excluded case, distinguishing bases from moduli. | Dependence conditions unavailable. |
 | Finite-place condition | At least one base a $\mathfrak p$-adic unit; norm $p^\rho$, $\mu=\nu/(\rho\log p)$, $\varphi=\operatorname{ord}_{\mathfrak p}p$. | No finite-place condition. | Valuation and unit conventions unavailable. |
 | Constants | Exact formula in Theorem 1 above. | Exact three formulas in Theorem 2 above. | Constants unavailable. |
-| Source lineage | Primary statement read directly. | Primary statement read directly. | The requested Schinzel attribution is absent from this excerpt. |
+| Source lineage | Primary statement read directly. | Primary statement read directly. | Attributed to Schinzel (1967) by the book, as carded; statement not extracted. |
 
 A common estimate-family name cannot supply the missing objects, hypotheses,
-normalizations, or formulas on the carrier side. The excerpt's general statement
-about explicit constants does not identify an estimate with either formula above.
+normalizations, or formulas on the carrier side. The card's attribution of
+Lemma 2.5 to Schinzel (1967) does not identify that lemma with either formula
+above.
 
 ## Reading coverage and unresolved source questions
 
@@ -295,8 +297,9 @@ proof material; that exposure is not statement extraction or proof coverage.
 
 The following limitations remain:
 
-- The carrier attribution and statement of de Weger Lemma 2.5 are absent from
-  the inspected excerpt. No source-to-carrier identification is established.
+- The statement of de Weger Lemma 2.5 is not extracted in the corpus; its
+  attribution to Schinzel (1967) is the book's. No source-to-carrier
+  identification is established.
 - The selected text does not separately specify an embedding, define the
   logarithm base, or expand the conventional terms prime-ideal order, unit,
   and multiplicative dependence. The explanatory conventions above make the

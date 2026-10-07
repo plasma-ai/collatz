@@ -6,7 +6,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:05:11Z
 ---
 
 # lagarias_2009_ternary_expansions_powers_2
@@ -63,7 +63,10 @@ for a carry model, rather than a Collatz termination theorem.
 
 **Read status: claims checked.** Section 1.3 definitions and Theorem 1.4,
 preprint page 4, read clause by clause; the adjacent finite-hit definition
-and Theorem 1.5(1) distinguish the sets. Proofs not verified.
+and Theorem 1.5(1) distinguish the sets. Proofs not verified. Correction of
+2026-10-07: the result page states the counted range as printed, n ≤ X in
+display (1.9) and 1 ≤ n ≤ X in the proof's (3.2), in place of a gloss n ≥ 0
+taken from equation (1.2).
 
 ## Extracted result
 

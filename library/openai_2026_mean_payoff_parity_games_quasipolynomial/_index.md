@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T00:41:07Z
+updated: 2026-10-07T11:06:59Z
 ---
 
 # OpenAI (2026): Mean-payoff parity games in quasipolynomial time
@@ -62,18 +62,18 @@ limiting average of the rewards along the play is at least 0; Min's objective
 is the complement. L is the length of a fixed explicit binary encoding.
 Theorem 1.1: a uniform deterministic algorithm returns exactly the vertices
 from which Max can force this conjunction against every Min strategy, in at
-most 2^(C (log_2(L+2))^2) bit operations for an absolute constant C; the
+most 2^(C (log_2(L+2))^2) bit operations for an absolute constant C > 0; the
 number of distinct priorities and the reward magnitudes are unrestricted.
 
 Method. The ordinary mean-payoff solver enters only through Proposition 2.1
-(page 3): the zero-threshold winning set of a total arena with signed binary
-weights is computable deterministically in 2^(O((log_2(L_H+2))^2)) bit
-operations, with one positional Max strategy winning on it and one positional
-Min strategy forcing strictly negative liminf payoff off it, which the paper
-takes from the
+(page 3): the zero-threshold winning set of a finite nonempty total arena with
+signed binary integer weights is computable deterministically in
+2^(O((log_2(L_H+2))^2)) bit operations, with one positional Max strategy
+winning on it and one positional Min strategy forcing strictly negative liminf
+payoff off it, which the paper takes from the
 [[openai_2026_deterministic_quasipolynomial_mean_payoff_games/theorem_1_1|deterministic companion's Theorem 1.1]]
 and its Corollary 7.1, converting vertex rewards to edge weights w(v, u) =
-r(v). Lemma 2.2 (pages 3-4) gives a uniform prefix bound -(N-1)W_H for a
+r(v). Lemma 2.2 (page 4) gives a uniform prefix bound -(N-1)W_H for a
 positional Max strategy on an arena of size N won everywhere. Theorem 3.2 (page
 7) proves determinacy of the conjunction, with a conjunction-winning Max
 strategy of uniform prefix bounds; Theorem 4.1 (page 10) is a bounded-dominion
@@ -94,10 +94,10 @@ the release README warns that unformalized results "could have issues".
 
 **Read status: claims checked** for Theorem 1.1 and the objective of Section 1,
 Proposition 2.1, Lemma 2.2, Theorem 3.2, Theorem 4.1 and Proposition 5.1, read
-clause by clause in the canonical reading copy with labels and pages checked
-against the PDF. The proofs of Proposition 2.1 and Lemma 2.2 were read, not
-verified; Sections 3-5 were followed for the architecture only. No proof is
-verified here, and no Lean was executed.
+clause by clause on the PDF's page images, with their labels and pages. The
+proofs of Proposition 2.1 and Lemma 2.2 were read, not verified; Sections 3-5
+were followed for the architecture only. No proof is verified here, and no
+Lean was executed.
 
 **Bears on.**
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|the DIV/CARRY door's checked synthesis welding omega-regular divergence-language emptiness to an energy-decidable stratum]],

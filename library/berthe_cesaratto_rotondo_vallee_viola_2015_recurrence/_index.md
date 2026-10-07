@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T17:55:09Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:27:38Z
 ---
 
 # Berthé–Cesaratto–Rotondo–Vallée–Viola (2015): Sturmian recurrence
@@ -61,12 +61,15 @@ the L583 and L584 plateau statements.
 
 The paper studies the recurrence function of a random Sturmian word:
 with each Sturmian word of slope alpha it associates sequences of factor
-lengths at a given position relative to the continuants of alpha, draws
-alpha uniformly in [0, 1], and analyzes the distribution of
-R_alpha(n)/n at fixed position (Theorem 1) and for positions tending to
-0 (Theorem 2), with proofs in Section 4 by dynamical analysis of
-continued fractions. Only the classical statement it recalls in Section
-2 is consumed, and only that section is carded.
+lengths n at a given position relative to the continuants of alpha,
+draws alpha uniformly in [0, 1], and gives the expectation and limit
+density of the quotient S(alpha, n) = (R_alpha(n) + 1)/n along such a
+sequence, at a fixed position (Theorem 1, the density for positions
+other than 1/2) and for positions tending to 0 (Theorem 2); Section 4
+sets out the proof strategy through the Perron–Frobenius operator of
+the Gauss map, with one step deferred to an extended version. Only the
+classical statement it recalls in Section 2 is consumed, and only that
+section is carded.
 
 Section 2, "The recurrence function of Sturmian words" (pages 2–3). For
 an infinite word u over a finite alphabet, L_u(n) is its set of factors
@@ -75,8 +78,8 @@ words with p_u(n) = n + 1 for every n >= 0, and Proposition 1 (Morse and
 Hedlund) identifies the binary ones with the mechanical words
 S(alpha, beta) and S̄(alpha, beta), given by floor and ceiling formulas,
 for irrational alpha in ]0, 1[ and beta in [0, 1[. The waiting time
-w_u(q, n) is the least number of symbols u_k with k >= q to inspect to
-discover the whole set L_u(n) from index q; u is uniformly recurrent if
+w_u(q, n) counts the letters u_k, k >= q, that must be read before
+every factor of length n has appeared; u is uniformly recurrent if
 each set {w_u(q, n) : q} is bounded, and the recurrence function is
 R_u(n) := max_q w_u(q, n), so that every factor of length R_u(n)
 contains all the factors of length n and R_u(n) is the least length

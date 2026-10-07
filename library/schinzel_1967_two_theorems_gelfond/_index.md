@@ -6,7 +6,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:57:54Z
 ---
 
 # schinzel_1967_two_theorems_gelfond
@@ -36,4 +36,4 @@ The introduction provides a useful reading map. Section 2 contains the fundament
 
 For Collatz, the direct prospective bridge is a difference such as a power of 2 minus a power of 3, considered either in the real absolute value or at a specified finite prime. A future application must select the correct fundamental theorem and carry all field, height, nonvanishing, dependence, and valuation conventions through the specialization. The paper does not itself identify an orbit invariant, an orbit-uniform valuation bound, or a way to control a growing sum of affine terms. The extracted source statements preserve those distinctions; no such specialization or application is established by their extraction.
 
-The available comparison excerpt of the [de Weger source card](../de_weger_1989_algorithms_diophantine_equations/_index.md), original lines 69–75 as of 2026-09-14, ends within its Lemma 2.4 description. It contains no Lemma 2.5 or Schinzel attribution. The interface page therefore records the carrier-side hypotheses and attribution as unavailable within that excerpt, without identifying either estimate with de Weger’s Lemma 2.5.
+The [de Weger source card](../de_weger_1989_algorithms_diophantine_equations/_index.md) names the book's Lemma 2.5 as Schinzel (1967), quoted without proof for the two-term p-adic case over quadratic fields, and extracts no result page for that lemma. The interface page therefore records the carrier-side hypotheses as unavailable in the corpus, without identifying either estimate with de Weger's Lemma 2.5.

@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-09-09T18:12:46Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:57:54Z
 ---
 
 # Borda (2023): remarks on sums of reciprocals of fractional parts
@@ -58,11 +58,14 @@ The paper studies the Diophantine sums Σ_{n=1}^{N} 1/‖nα‖ and
 Σ_{n=1}^{N} 1/(n‖nα‖) (1), ‖·‖ the distance to the nearest integer,
 removing the constant-factor gap left by Beresnevich–Haynes–Velani.
 Theorem 1 (page 2): for badly approximable α the sums are
-2N log N + O(N) and (log N)² + O(log N). Theorem 2 (page 2): for almost
-every α, with the cutoff ‖nα‖ ≥ c/N in the first sum, the error terms
-are O(N φ(log N)^{1/2}) and O(φ(log N) + log N log log N) whenever
-Σ 1/φ(k) < ∞, and these fail on a set of upper density 1 when the
-series diverges; the footnote sets log x := log max{e, x} in every error
+2N log N + O(N) and (log N)² + O(log N). Theorem 2 (page 2): for c > 0
+and a positive nondecreasing φ on (0, ∞), for almost every α, with the
+cutoff ‖nα‖ ≥ c/N in the first sum, the error terms are
+O(N φ(log N)^{1/2}) and O(φ(log N) + log N log log N) whenever
+Σ 1/φ(k) < ∞, and when the series diverges the sets of N on which the
+sums are at least 2N log N + N φ(log N)^{1/2}, respectively
+(log N)² + φ(log N), have upper asymptotic density 1 for almost every
+α; the footnote sets log x := log max{e, x} in every error
 term. § 2 (page 3) fixes α irrational with continued fraction
 [a_0; a_1, a_2, …], convergents p_k/q_k and s_K = Σ_{k=1}^{K} a_k,
 citing Khinchin's *Continued Fractions* (reference [26]) for the theory.
@@ -86,9 +89,9 @@ a_{K+1} Σ_{1≤j≤N/q_K} 1/j² + O(Σ_{k=1}^{K+1} a_k^{1/2} log a_k +
 (pages 6–7) opens with the Legendre step the corpus quotes: for
 0 ≤ k ≤ K and q_k ≤ n < q_{k+1}, if ‖nα‖ < 1/(2n) then by Legendre's
 theorem [26, p. 30] q_k | n. § 3 (pages 10–12) carries the results to
-fractional parts, to shifts ‖nα + β‖ (Theorems 5–6) and to badly
-approximable vectors (Theorem 7). Nothing beyond the two quoted steps is
-consumed.
+fractional parts (Theorem 5), to shifts ‖nα + β‖ for badly approximable
+α (Theorem 6) and to badly approximable vectors (Theorem 7). Nothing
+beyond the two quoted steps is consumed.
 
 The corpus consumes the paper once, on a research route at tier 0, and
 consumes proof steps rather than theorems.

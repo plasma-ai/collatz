@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:54:17Z
 ---
 
 # Adamczewski–Bugeaud: algebraic digit complexity
@@ -33,8 +33,9 @@ footer "Copyright © 2026 Annals of Mathematics" and names no license
 
 **Read status: claims checked** for Theorem 1B, printed p. 561, and the
 block-complexity definition in the introduction. Theorem 6's statement and
-proof outline were consulted for the proof pointer, but its stammering
-criterion is not extracted here. No proof is verified.
+proof outline (printed p. 562) were consulted for the proof pointer, but its
+combinatorial criterion, Condition (∗)_w, is not extracted here. No proof is
+verified.
 
 The main method turns repetitions in a digit sequence into unusually good
 rational approximants and applies a form of the Subspace Theorem. Section 6

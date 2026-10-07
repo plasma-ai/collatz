@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T11:41:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:57:26Z
 ---
 
 # Erdős–Mauduit–Sárközy (1998): integers with missing digits I, distribution in residue classes
@@ -160,20 +160,18 @@ where Theorem 5 is meant. The references (page 120) are [COQ1]–[COQ3],
 digit_fiber_count_estimate lead]] names the paper, by title, as the
 foundational missing-digit equidistribution result of the literature
 home its fiber count sits in, cites Theorem 1 on page 102 (correct), and
-reads the paper as requiring a coprimality condition against g(g − 1),
-which it calls dead at base-power moduli, a global restricted alphabet
-and a digits → ∞ error term. Checked against the print: Theorem 1's
-condition ((g − 1)g, m) = 1 constrains the modulus m, which is the
-reading the lead's parenthetical gives it, though the lead writes the
-condition as gcd(a, g(g − 1)) = 1 with a letter that on the lead's own
-page denotes a digit-restricted integer, not a modulus; D is one set for
-every digit position, and (2.1) admits no base below 3, so base 2 is
-excluded outright rather than left with one symbol; the error factor
-is exp(−c_3 (log N)/(log m)) under m < exp(c_1 (log N)^{1/2}),
-and log N / log g is within one of the digit count by (2.4), so the
-lead's gloss is fair. The print also carries the hypothesis (2.5) on the
-digit set, which the lead does not mention, and Lemma 6, a residue-class
-upper bound with no coprimality hypothesis; whether either bears on the
+reads the paper as requiring a coprimality condition on the modulus
+against g(g − 1), which it calls dead at base-power moduli, a global
+restricted alphabet in a base g ≥ 3 with (d_2, …, d_t) = 1, base 2
+outside the theorem, and a digits → ∞ error term. Checked against the
+print: Theorem 1's condition ((g − 1)g, m) = 1 constrains the modulus
+m, as the lead writes it; D is one set for every digit position, (2.1)
+admits no base below 3, and the lead's digit condition is (2.5); the
+error factor is exp(−c_3 (log N)/(log m)) under
+m < exp(c_1 (log N)^{1/2}), and log N / log g is within one of the
+digit count by (2.4), so the lead's gloss is fair. The print also
+carries Lemma 6, a residue-class upper bound with no coprimality
+hypothesis, which the lead does not mention; whether it bears on the
 lead's fiber count is not assessed here. The lead carries this card's
 read status. On
 [[number_theory_exponential_sums|the exponential-sums shelf]]
