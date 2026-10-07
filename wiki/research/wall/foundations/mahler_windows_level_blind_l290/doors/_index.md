@@ -6,12 +6,13 @@ desc: |
   Mahler/Fourier lane can still face) and the open
   pair-verification door (the standing demand for an independent
   adversarial verification of L290 together with its data supplier
-  L289; L289's own review put it at tier 1, and surviving the demand
-  warrants tier 1 for L290).
+  L289; L289 stands at tier 0, a fresh review having found two of its
+  gloss sentences false, and surviving the demand would warrant tier 1
+  for L290).
 tags: []
 sources: []
 created: 2026-07-23T21:21:17Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T23:44:34Z
 ---
 
 # research/wall/foundations/mahler_windows_level_blind_l290/doors
@@ -22,8 +23,9 @@ updated: 2026-10-07T21:32:31Z
 together with its data supplier L289. Discharged by a
 fresh-context refutation attempt that re-derives every clause of
 L290 from scratch and re-runs and attacks its evidence. L289
-stands at tier 1 by its own review (2026-09-18); the demand
-stands for L290, at tier 0 (author-recorded).
+stands at tier 0, a fresh review having found two of its gloss
+sentences false; the demand stands for L290, at tier 0
+(author-recorded).
 
 [[research/wall/foundations/mahler_windows_level_blind_l290/doors/tail_functional_survivors/_index|tail_functional_survivors/]]: Open door: the named survivors of the finite-window kill --
 coefficient decay slopes (bounded by residue level via the L289

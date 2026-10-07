@@ -1,0 +1,10 @@
+G1: a finite head forces level >= m (F1)
+  [ok] head of 1_(2^m Z_2) is (-1)^k, k < 2^m; it forces f(0) = 1, f(j) = 0 for 0 < j < 2^m; no level m' < m fits (m <= 10)
+  [ok] no random Q-valued function of level m' < m carries that head (m <= 6, 300 per level)
+G2: no finite head bounds the level from above
+  [ok] 1_(2Z_2) and 1_(2Z_2) + 1_(2^m' - 1 + 2^m' Z_2) share c_0..c_K and the second has level m' (K < 20, 2 <= m' <= 6, 2^m' > K + 1)
+G3: windows of U (F3)
+  [ok] U_(0,m) = [m = 0] for m < 50 (C(0) = 0, so {c_0} is U-stable)
+  [ok] U_(k,3k+1) = 1 for odd k <= 41
+  [ok] U_(k,m) = 0 for m > 3k - 2 at even 2 <= k <= 40
+ALL GRADER CHECKS PASS

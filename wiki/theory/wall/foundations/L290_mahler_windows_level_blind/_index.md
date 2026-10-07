@@ -91,9 +91,9 @@ statement: |
   filtering power [map: C on Z_2; itinerary side Sigma_GM]
 status: proved
 tier: 0
-depends_on: [L289, L29, L30, L31]
+depends_on: [L29, L30, L31]
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T20:08:47Z
+updated: 2026-10-07T23:39:45Z
 ---
 
 # theory/wall/foundations/L290_mahler_windows_level_blind
@@ -187,14 +187,21 @@ arithmetic. Recorded at tier 0 by its author; the
 [[research/wall/foundations/mahler_windows_level_blind_l290/doors/estate_verification/_index|estate_verification
 door]] holds the standing demand for an independent adversarial verification of
 this claim. The door posed the demand for this claim together with its data
-supplier L289; L289's own refutation review, filed on its card, discharges it
-for L289 alone (L289 stands at tier 1), and the demand stands for this claim.
+supplier L289; L289's own refutation review, filed on its card, discharged it
+for L289's statement as it stood on 2026-09-18 alone, and the demand stands for
+this claim. On 2026-10-07 a review of L289's changed statement found its (3)
+sentence "no finite set of Mahler coefficients constrains" the level false and
+L289 fell to tier 0; nothing here rests on that sentence, since this proof uses
+none of L289 and this card reads the (3) gloss only in its true form, that no
+finite set of coefficients determines the level.
 On 2026-10-07 the statement's clause (4c) was corrected from "Fourier
 coefficients of level <= 2^m" to "Fourier coefficients of order dividing 2^m",
 the characters of (2) that factor through Z/2^m, which is all the level-m data
 of [_proof.md](_proof.md) (2) and (4c) supports. On 2026-10-07 the proof's (4a)
 count was corrected: the period-cover bound it gave only places the 1-count
 within 18/5 of 2L/5, and it now splits L = 5k + r to place it within 2.
+On 2026-10-07 L289 was dropped from `depends_on`: the proof cites only L29,
+L30 and L31 and uses none of L289, which stays a prose cross-reference.
 
 ## Roadmap
 

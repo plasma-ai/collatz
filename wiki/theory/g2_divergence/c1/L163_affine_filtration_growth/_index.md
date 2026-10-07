@@ -54,20 +54,23 @@ statement: |
   child-level selector at (13, m' = 2) holds at x1 with equality,
   identically in K: 2^(K+1) 13 = 3 N1 + 2^(K-1) (both sides
   52 2^(K-1)), while at x2 the right side drops by 9 and the cut
-  fails; the pair is a (b)-witness at scale K whenever the
-  remaining sigma_1 bits agree at (x1, x2), a per-K finite margin
-  check -- verified at K = 24 and K = 30; the all-even-K statement
-  (margins never obstruct) is OPEN. Scope: +1 system only; D2's
-  grading (27 -> 9 -> 3, phase bucket dropped at the third level)
-  is the one fixed above -- failing to determine this coarsened D2
-  a fortiori fails for any refinement of it; no claim about coarser
-  gradings; the witness pairs share their x-window (same u,
-  adjacent x). [map: C backward tree; affine filtration]
+  fails; for EVERY even K >= 4 the pair is a (b)-witness -- all 3T
+  sigma_1 bits agree at (x1, x2) and D2 differs at child t = 1
+  (v = 13, m = 3), grandchild branch m' = 2 (the K = 24 and K = 30
+  pairs of (b) are its members). The family fails at K = 2: there
+  x1 = 11, x2 = 10, and the 9N pullback bit of child t = 0 (m = 1)
+  holds at x1 (2^6 5 = 320 <= 338 = 9 34 + 2^5) and fails at x2
+  (320 > 311 = 9 31 + 2^5), so sigma_1 differs. Scope: +1 system
+  only; D2's grading (27 -> 9 -> 3, phase bucket dropped at the
+  third level) is the one fixed above -- failing to determine this
+  coarsened D2 a fortiori fails for any refinement of it; no claim
+  about coarser gradings; the witness pairs share their x-window
+  (same u, adjacent x). [map: C backward tree; affine filtration]
 status: proved
 tier: 0
 depends_on: [L133, L152, L14, L36, L55]
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T22:41:31Z
+updated: 2026-10-07T23:25:17Z
 ---
 
 # theory/g2_divergence/c1/L163_affine_filtration_growth
@@ -78,7 +81,8 @@ updated: 2026-10-07T22:41:31Z
 identity by exact integer algebra; sigma_1's two-generation
 failure by reduction to the first free coordinate plus explicit
 adjacent-x witnesses, with a uniform-in-K child-scale stability
-lemma; and the K-even exact-equality anatomy.
+lemma; and (c) at every even K >= 4 by the exact-equality anatomy
+plus closed-form margins for every sigma_1 bit, failing at K = 2.
 
 [[theory/g2_divergence/c1/L163_affine_filtration_growth/evidence/_index|evidence/]]: Machine evidence for L163: both adjacent-x witness pairs verified
 end-to-end from raw integers (every sigma_1 bit, full D2 with an
@@ -130,18 +134,21 @@ claim is existential, the pairs are explicit, and the evidence recomputes every
 sigma_1 bit and every D2 coordinate of both pairs from raw integers -- but
 nothing here quantifies how OFTEN sigma_1 fails (sweep censuses find the failure
 thin: the deciding bands have phase width about 2^(-m')/v, so box sweeps barely
-see them). Second, (c) is verified at two scales, K = 24 and K = 30, and its
-all-even-K form is explicitly OPEN. The margins do not appear to need L152's
-accumulation machinery: at N1 = 17 2^(K-1) every selector bit holds with margin
-11 2^(K-1) + 2^(K+2-m), so every windowed child has K(v_t) = K - m + 2, and the
-two pullback bits then have margins 2^(K+4-m) - 7 2^(K-1) and
-3 2^(K+2-m) - 18 2^(K-1) -- every margin is at least 3 2^(K-1) in absolute
-value and every positive one at least 9 2^(K-1), above the right-side
-differences (9, 18 or 27 per bit) at every even K >= 4. This elementary
-computation is not part of the claim and carries no standing; see the
+see them). Second, (c) is proved at every even K >= 4 by an elementary
+closed-form computation, not by L152's accumulation machinery: at
+N1 = 17 2^(K-1) every selector bit holds with margin 11 2^(K-1) + 2^(K+2-m), so
+every windowed child has K(v_t) = K - m + 2 at both nodes, and the two pullback
+bits then have margins 2^(K+4-m) - 7 2^(K-1) and 3 2^(K+2-m) - 18 2^(K-1);
+every positive margin is at least 9 2^(K-1), which covers the right-side drops
+(9, 27 or 18 per bit) once K >= 4, and a false bit stays false because N
+decreases. The bound is tight at the bottom: at K = 2 the positive margin
+9 2^(K-1) = 18 is below the drop 27 and the family fails. The machine evidence
+still covers only K = 24 and K = 30; the all-K argument is the hand proof in
+[_proof.md](_proof.md) section 3, recorded at tier 0 like the rest of the
+claim, and the
 [[research/g2_divergence/c1/affine_filtration_growth_l163/doors/all_even_k_uniformity/_index|all_even_k_uniformity]]
-door. Third, what remains open above this claim: the g -> g+1 induction for
-every g (this page is the g = 1 -> 2 case; see the
+door is closed by it. Third, what remains open above this claim: the g -> g+1
+induction for every g (this page is the g = 1 -> 2 case; see the
 [[research/g2_divergence/c1/affine_filtration_growth_l163/doors/g_induction/_index|g_induction]]
 door) and the measured census constancy (the sharpest numerical target the
 program leaves; see the
@@ -153,7 +160,8 @@ algebra, (b) by reduction to the first free coordinate (any
 equal-sigma_1 D2 difference must be a grandchild scale drop, decided
 by an (a)-cut outside sigma_1) plus the explicit pairs -- including a
 proof, uniform in even K, that every child scale K(v_t) is stable
-across the pair -- and (c) by the exact-equality anatomy.
+across the pair -- and (c) by the exact-equality anatomy plus
+closed-form margins for every sigma_1 bit at every even K >= 4.
 `evidence/main.py` verifies both witness pairs end-to-end from raw
 integers (every sigma_1 bit both nodes, full D2 with an
 all-coordinates exactness scan, the decider in child and parent form,
@@ -188,7 +196,12 @@ census-constancy door now attributes its third attack recipe as corpus
 synthesis, not inherited record). No second-route harness is filed: the
 review's legs are census and enumeration echoes of the filed evidence.
 No record of that review (revision, scope, verdict, grade) is retained
-under `evidence/verify/`, so it confers no tier.
+under `evidence/verify/`, so it confers no tier. On 2026-10-07 the statement's
+clause (c) was restated from "the all-even-K statement (margins never obstruct)
+is OPEN" to proved at every even K >= 4 and false at K = 2, because the
+closed-form margin computation that [_proof.md](_proof.md) section 3 had
+carried as a remark already settles every sigma_1 bit at every even K >= 4; it
+is now written in full as the proof of (c), and the claim stays at tier 0.
 
 ## Roadmap
 
@@ -198,9 +211,9 @@ under `evidence/verify/`, so it confers no tier.
 - [ ]
   [[research/g2_divergence/c1/affine_filtration_growth_l163/doors/substitution_presentation/_index|substitution_presentation]]
   -- cuts(g+1) = S(cuts(g)) exactly, kill-first stability test per rung.
-- [ ]
+- [x]
   [[research/g2_divergence/c1/affine_filtration_growth_l163/doors/all_even_k_uniformity/_index|all_even_k_uniformity]]
-  -- the all-even-K form of (c) is explicitly OPEN (window-tail margins).
+  -- closed: (c) holds at every even K >= 4 by the margin computation.
 - [ ]
   [[research/g2_divergence/c1/affine_filtration_growth_l163/doors/g_induction/_index|g_induction]]
   -- the g -> g+1 witness step for every g.
@@ -215,10 +228,7 @@ under `evidence/verify/`, so it confers no tier.
 2. Run the substitution_presentation kill test first (adjacent-x
    transition-stability at generation g+1), then attempt the
    equality-of-families build.
-3. Close all_even_k_uniformity: check the elementary margin
-   computation under Honesty (every margin at least 3 2^(K-1) in
-   absolute value) and, if it stands, settle the all-even-K form of (c).
-4. Attack g_induction's general-g witness step with the part (b)
+3. Attack g_induction's general-g witness step with the part (b)
    machinery (exact-equality pivot cut plus margin control).
 
 ## Research

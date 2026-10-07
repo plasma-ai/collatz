@@ -1,0 +1,34 @@
+Leg A: closed forms (1), (2) for all k
+  [ok] GF of pi_1 equals sum_k (-1)^(k-1) 2^(k-1) T^k (rational identity, all k)
+  [ok] GF of C equals 4T + sum_{k>=2} (-1)^(k-1) 2^(k-3)(5k+4) T^k (rational identity, all k)
+  [ok] iterated differences agree with both closed forms, k <= 300
+  [ok] C-step: v_2(c_k) = k - 3 + v_2(5k+4) for 2 <= k <= 300, and = k - 3 at odd k
+Leg B: cylinder valuation bound (3)
+  [ok] Kummer step m - v_2(i) >= ceil(i/2^(m-1)), 1 <= i < 2^m, m <= 16
+  [ok] Kummer's formula v_2(binom(2^m, i)) = m - v_2(i), m <= 10
+  [ok] bound v_2(c_k) >= ceil((k - 2^m + 1)/2^(m-1)), m <= 6, all r, k <= 400
+      r = 0, m = 1: attained at 199 of k = 0..199, 199 of k = 2^m..200, 200 of k = 0..200
+      r = 0, m = 2: attained at 149 of k = 0..199, 148 of k = 2^m..200, 150 of k = 0..200
+      r = 0, m = 3: attained at 148 of k = 0..199, 145 of k = 2^m..200, 149 of k = 0..200
+      r = 0, m = 4: attained at 148 of k = 0..199, 140 of k = 2^m..200, 148 of k = 0..200
+  [ok] attainment >= 140 in every reading of 'the first 200 coefficients', m <= 4
+Leg C: composition operator (4)
+  [ok] band U_(k,m) = 0 for m > 3k+1 (k <= 30, m < 120)
+  [ok] c(f o C) = U c(f) for f = (-3)^x (infinite expansion), k <= 30
+  [ok] c(f o C) = U c(f) for all eight level-3 cylinders, k <= 30
+      column m = 1: min v_2(U_(k,m)) over 128 <= k <= 256 is 126
+      column m = 2: min v_2(U_(k,m)) over 128 <= k <= 256 is 124
+      column m = 3: min v_2(U_(k,m)) over 128 <= k <= 256 is 123
+      column m = 4: min v_2(U_(k,m)) over 128 <= k <= 256 is 120
+      column m = 5: min v_2(U_(k,m)) over 128 <= k <= 256 is 119
+  [ok] columns decay: min v_2 over 128 <= k <= 256 is >= 8, m <= 5
+  [ok] (4b) g^n(K) = 3^n K + (3^n - 1)/2, K < 20, n < 15
+Leg D: 'no finite window is U-stable'
+  [ok] window {c_0} IS U-stable: U_(0,m) = [m = 0] (C(0) = 0)
+  [ok] for 1 <= W <= 80: U_(k,3k+1) = 1 with k = largest odd <= W, and 3k+1 > W
+Leg E: 'no finite set of Mahler coefficients constrains [the level]'
+      functions matching the head c_k = (-1)^k, k < 2^m: m=1: 16384, m=2: 4096, m=3: 256, m=4: 1
+  [ok] every {0,1}-valued f of level <= 4 with c_k = (-1)^k for k < 2^m has level >= m (m = 1..4)
+  [ok] witness: 1_(2^4 Z_2) has c_k = (-1)^k for k < 16 and level 4
+  [ok] upper side: f = 1_(2Z_2) (level 1) and g = f + 1_(2^m' - 1 + 2^m' Z_2) share c_0..c_K and g has level m', for every 2 <= m' <= 6 with 2^m' > K + 1 (K < 12)
+ALL LEGS PASS

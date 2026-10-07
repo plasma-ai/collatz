@@ -1,0 +1,52 @@
+PASS  Z1 log 2 enclosure contains the known 30-digit value
+   hops generated: 98304 (odd m <= 4095, 1 <= d <= 48); equal-face 3, 3-power face 384; least run-bound slack 0
+PASS  A1 step-by-step T simulation matches the hop description
+PASS  A2 THEOREM U identity (0.1) exact on every generated hop
+PASS  A3 0 < log f and f < 2 (i.e. 0 < 2^g - 1 < 3^d m)
+PASS  A4 binary expansion of 3^d m is exactly (0.3)
+PASS  A5 run count <= floor(log2 m') + 4
+PASS  A6 gcd(m,m') divides 2^g - 1
+PASS  A7 (1.2) max(d,A) < 2d + 2 + log2 max(m,2)
+PASS  A8 (C.3) LTE law on every m = 3^r hop
+PASS  A9 L328 equal-face bound holds on every m = m' hop
+PASS  A10 mutated carry sign rejected on every hop
+PASS  A11 mutated low bit rejected on every hop
+PASS  F1 v2(3^k - 1) = 1 (k odd), 2 + v2(k) (k even), all k < 4000
+PASS  B1 8 log2 - 5 > 0 and both partials positive
+PASS  B2 1/log2 + 1/log3 < e
+PASS  B3 P(t) <= S: 1 + delta <= 11 + log log 2
+PASS  B4 1 + log 8 <= 11 + log log 2
+PASS  B5 1 + lam/log3 <= 3 lam at lam = log2, slope 3 - 1/log3 > 0; log 12 <= 11 + log log 2
+PASS  B6 L328 face <= 20 S: log(360/log2) <= 20(11 + log log 2), 13.3 <= 20
+PASS  B7 K log2 >= 20
+PASS  B8 1 <= lam (A_2 log2 + K) at lam = log2
+PASS  B9 c_M >= e^11 at lam = log2 (lower bracket of c)
+PASS  B10 v = 11 + log lam + log c >= 21 at lam = log2 (lower brackets)
+PASS  B11 21 >= log 4 + 2 log 21
+PASS  B12 fixpoint key step 4c(A+log c)^2 >= c(A + log u0)^2 at samples
+PASS  D1 point step R(gamma lam)/lam < gamma log3, gamma = 9.4e13, all lam in [log2, log 1e100]
+PASS  D2 decreasing piece [c + 14.3 log lam]/lam: c >= 14.3 (1 - log log 2)
+PASS  D3 slope bound U < log 3
+PASS  D4 [mutation] point step at 9.35e13 closes (mutation control: must be False)
+PASS  D5 [mutation] point step at 7.5e13 closes (mutation control: must be False)
+PASS  E1 K / (A_2 log 2) > 1.6e10
+PASS  E2 eps(1) < 1.4e-8 and eps(1e100) < 1.4e-8
+PASS  E3 [mutation] eps(1e100) < 1.3e-8 (mutation control: must be False)
+PASS  E4 log branch: 1 + log 6 >= log(1/log2 + 1/log3) + delta; log2 < log3
+PASS  E5 eps(d) < 1.4e-8 at 142 sampled d (powers of ten and the branch switch)
+PASS  E6 tail (3 log2 + log d)/(K log 6ed) < 1e-12 at d = 1e100, and increasing (3 log2 < 1 + log 6)
+PASS  E7 1.0000001 K <= 2.4e12 log 3 and log 2 + 1e-12 <= 1
+PASS  E8 section 5: 4 - 1/log2 > 2 (max(d,A) < 6d when y <= d), log2(1 + 1/log3) < 1, C(d) > log 3
+PASS  E9 exp(10 - delta) > 21301 and 21300 + 1/log3 < 21301
+PASS  E10 [mutation] exp(10 - delta) > 21302 (mutation control: must be False)
+PASS  E11 100 A_2 <= 22845
+PASS  E12 [mutation] 100 A_2 <= 22844 (mutation control: must be False)
+   lambda grid: 201 conductors from M = 1 to 1e100; sup crossover/lambda = 93617948183562 at M = 10^100
+PASS  C1 envelope crossover < 9.4e13 lambda_M at every grid conductor
+PASS  C2 Psi_0(M) (floored, lower bracket) >= crossover at every grid M
+PASS  C3 sup crossover/lambda on the grid lies in (9.35e13, 9.4e13)
+PASS  C4 [mutation] crossover < 9.35e13 lambda at every grid conductor (mutation control: must be False)
+PASS  C5 at M = 3 the envelope certainly permits a t > 7.5e13 log 3
+PASS  C6 Psi_8 / (certain crossover) < 1 + 1e-11 at the eight conductors
+48/48 checks behave as stated
+RESULT PASS

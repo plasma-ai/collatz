@@ -1,18 +1,16 @@
 ---
 name: theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify
 desc: |
-  The keeper harness of the batch independent review whose
-  adversarial audit adjudicated the pre-repair card refuted-as-stated
-  -- the author drivers certified lower-bound side conditions with an
-  upper enclosure of c_M -- while the two-run ceiling, corrected
-  sign, orbit count, C-to-T bridge, and first-power-log floor
-  survived conditional on repaired L591(A.4)/(C.2)/(C.3); Leg A
-  certifies the side conditions with lower enclosures, and the
-  repaired card consumed those findings.
+  Verification records for L610: the keeper harness of the batch review
+  that adjudicated the pre-repair card refuted-as-stated (an upper
+  enclosure of c_M used for lower-bound side conditions), whose Leg A
+  certifies them with lower enclosures; and refutation_review/, the
+  record of the statement frozen on 2026-10-07 (refutation-failed; PASS,
+  tier 1, conditional on L591 (A.4) and (C.2)).
 tags: []
 sources: []
 created: 2026-07-30T19:22:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T23:42:19Z
 ---
 
 # theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify
@@ -20,6 +18,12 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g1_tower/L610_two_run_hop_ceiling/evidence/_index|..]]
 
 [[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/main.py|main.py]]: ...
+
+[[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/refutation_review/_index|refutation_review/]]: Refutation-charge review of L610 as frozen on 2026-10-07: the reviewer's
+report (refutation-failed, read as conditional on L591 (A.4) and (C.2);
+five non-refuting findings) with its interval leg, and the grade (PASS,
+tier 1 asserted with conditions) with the grader's own leg; reviewer and
+grader are fresh-context sessions of Claude Opus 5.5.
 
 ***
 
@@ -39,3 +43,13 @@ one rather than two charter indices at an odd T value) — each print
 `RESULT FAIL` and exit nonzero. Every decision is an exact `int` or
 `fractions.Fraction` comparison; no floating-point value enters a
 decision.
+
+`refutation_review/` is the record of the refutation-charge review of the
+statement as frozen on 2026-10-07: verdict refutation-failed, read as an
+explicit conditional on L591 (A.4) and (C.2); grade PASS, tier 1 asserted
+for the outright displays and for the rest as implications from those
+clauses as they read on 2026-10-07. Its filing page states the filing
+facts, the exposures with the grade's ruling, and the rerun lines of the
+reviewer's and the grader's legs. The keeper harness above belongs to the
+pass over the pre-repair card and warrants nothing for the repaired
+statement.

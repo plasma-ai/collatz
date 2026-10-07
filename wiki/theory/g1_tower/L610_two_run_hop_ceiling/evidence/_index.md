@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T06:40:00Z
-updated: 2026-10-07T22:40:29Z
+updated: 2026-10-07T23:42:19Z
 ---
 
 # theory/g1_tower/L610_two_run_hop_ceiling/evidence
@@ -24,19 +24,19 @@ updated: 2026-10-07T22:40:29Z
 
 [[theory/g1_tower/L610_two_run_hop_ceiling/evidence/two_run_sweep.py|two_run_sweep.py]]: ...
 
-[[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/_index|verify/]]: The keeper harness of the batch independent review whose
-adversarial audit adjudicated the pre-repair card refuted-as-stated
--- the author drivers certified lower-bound side conditions with an
-upper enclosure of c_M -- while the two-run ceiling, corrected
-sign, orbit count, C-to-T bridge, and first-power-log floor
-survived conditional on repaired L591(A.4)/(C.2)/(C.3); Leg A
-certifies the side conditions with lower enclosures, and the
-repaired card consumed those findings.
+[[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/_index|verify/]]: Verification records for L610: the keeper harness of the batch review
+that adjudicated the pre-repair card refuted-as-stated (an upper
+enclosure of c_M used for lower-bound side conditions), whose Leg A
+certifies them with lower enclosures; and refutation_review/, the
+record of the statement frozen on 2026-10-07 (refutation-failed; PASS,
+tier 1, conditional on L591 (A.4) and (C.2)).
 
 ***
 
 All three drivers use only Python's standard library and exact integers or
-`fractions.Fraction`; no float enters any decision.  The imported theorems
+`fractions.Fraction`; no float enters any decision except `main.py`'s two
+§3(c) refinement checks (finding F3 of the tier-1 record under
+`verify/refutation_review/`).  The imported theorems
 L591(A.4)/(C.2)/(C.3) and L328 are consumed, never verified here.  From this
 directory:
 
@@ -74,6 +74,21 @@ docstring calls it universal: it uses `eps <= 1.4e-8`, which is certified
 only there, and `eps(d)` grows without bound in `log d`. Its
 `fixpoint_v_at_least_21` leg shares the upper-enclosure direction
 (`c1_hi`) and the same narrowed scope.
+
+The tier-1 record under `verify/refutation_review/` confirms further
+defects in these programs, none touching a claim of the statement
+(`report.md`, F2 to F4, confirmed in `grade.md`):
+`resolve_recheck.py`'s `env_step_ln2_times_3_minus_inv_ln3_ge_1` uses
+`1/LN3HI` where a lower bound needs `1/LN3LO`; `main.py`'s
+`realized_hop_control` cannot fail and its
+`mutation_K_over_1000_ceiling_refuted` does not change `K`; `main.py`
+brackets `sqrt 3` above by `266/153`, about 0.38% high, so its printed
+crossovers sit about 0.4% above the tight values; `main.py` and
+`two_run_sweep.py` share the default output path `output/results.json`;
+and `resolve_recheck.py` cites a `RESOLUTION.md` that is not in the tree.
+The exact certification of the §3(c) sub-claim and of the fixpoint side
+conditions on the correct side rests on that record's
+`independent_leg.py`, not on these programs.
 
 Outputs land in `output/` beside each driver (zero evidentiary weight;
 regenerated on every run).

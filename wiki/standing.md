@@ -283,7 +283,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L283 | [degree2 signed block verdict](theory/g0_cycles/L283_degree2_signed_block_verdict/_index.md) | g0_cycles | proved | 0 |  |
 | L284 | [diagonal exact mu](theory/wall/wallk/L284_diagonal_exact_mu/_index.md) | wall | proved | 0 |  |
 | L288 | [m1g reduction legs](theory/wall/wallb/excursion/L288_m1g_reduction_legs/_index.md) | wall | proved | 0 |  |
-| L289 | [exact mahler data](theory/wall/foundations/L289_exact_mahler_data/_index.md) | wall | proved | 1 |  |
+| L289 | [exact mahler data](theory/wall/foundations/L289_exact_mahler_data/_index.md) | wall | proved | 0 |  |
 | L290 | [mahler windows level blind](theory/wall/foundations/L290_mahler_windows_level_blind/_index.md) | wall | proved | 0 |  |
 | L291 | [dip ledger](theory/wall/wallb/d1/L291_dip_ledger/_index.md) | wall | proved | 0 |  |
 | L292 | [three roads](theory/wall/wallb/d1/L292_three_roads/_index.md) | wall | proved | 0 |  |
@@ -460,7 +460,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L607 | [transducer carry sustainability](theory/spine_potential/L607_transducer_carry_sustainability/_index.md) | spine_potential | proved | 0 |  |
 | L608 | [occupancy residue pincer](theory/spine_potential/L608_occupancy_residue_pincer/_index.md) | spine_potential | proved | 0 |  |
 | L609 | [lifetime occupancy density](theory/spine_potential/L609_lifetime_occupancy_density/_index.md) | spine_potential | proved | 0 |  |
-| L610 | [two run hop ceiling](theory/g1_tower/L610_two_run_hop_ceiling/_index.md) | g1_tower | proved | 0 |  |
+| L610 | [two run hop ceiling](theory/g1_tower/L610_two_run_hop_ceiling/_index.md) | g1_tower | proved | 1 |  |
 | L611 | [ess uniform count import row](theory/g1_tower/L611_ess_uniform_count_import_row/_index.md) | g1_tower | proved | 1 |  |
 | L612 | [low low hop census](theory/g1_tower/L612_low_low_hop_census/_index.md) | g1_tower | proved | 0 |  |
 | L613 | [pair uniform census rate](theory/g1_tower/L613_pair_uniform_census_rate/_index.md) | g1_tower | proved | 0 |  |

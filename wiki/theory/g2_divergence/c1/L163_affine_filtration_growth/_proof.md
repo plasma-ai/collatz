@@ -5,11 +5,12 @@ desc: |
   identity by exact integer algebra; sigma_1's two-generation
   failure by reduction to the first free coordinate plus explicit
   adjacent-x witnesses, with a uniform-in-K child-scale stability
-  lemma; and the K-even exact-equality anatomy.
+  lemma; and (c) at every even K >= 4 by the exact-equality anatomy
+  plus closed-form margins for every sigma_1 bit, failing at K = 2.
 tags: []
 sources: []
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T22:41:31Z
+updated: 2026-10-07T23:02:46Z
 ---
 
 # theory/g2_divergence/c1/L163_affine_filtration_growth/_proof
@@ -117,28 +118,68 @@ x1 = 3042268501, x2 = 3042268500 (K = 30, T = 15, kappa = 1, all 45
 bits equal), verifies identically -- it is the K = 30 member of the
 (c)-family. QED (b).
 
-## 3. Proof of (c): the exact-equality anatomy
+## 3. Proof of (c): exact equality and the margins
 
-For even K, N1 = 17 2^(K-1) == 2^K == 1 (mod 3), so x1 = (N1 - 1)/3 is an
-integer; set x2 = x1 - 1. Then 3 N1 = 51 2^(K-1), and the child-level selector
-at (13, m' = 2) with K_v = K - 1 reads 2^(K+1) 13 <= 3N + 2^(K-1). At N1 both
-sides equal 52 2^(K-1): the cut holds with equality, identically in K. At
-N2 = N1 - 3 the right side is smaller by 9, so the cut fails. The pair is
-therefore a (b)-witness at scale K exactly when the remaining sigma_1 bits agree
-at (x1, x2) -- a finite margin check per K, which passes at K = 24 and K = 30
-(machine-verified; these are the two witness pairs of section 2). The all-even-K
-statement -- that the margins never obstruct -- is OPEN as stated. The margins
-do not appear to need the accumulation analysis of
-[[theory/g2_divergence/c1/L152_straggler_nonemptiness/_index|L152]]'s separation
-section: at N1 every selector bit has margin 11 2^(K-1) + 2^(K+2-m) > 0, so
-K(v_t) = K - m + 2 for every windowed child, and the 9N and 6N pullback bits
-then have margins 2^(K+4-m) - 7 2^(K-1) and 3 2^(K+2-m) - 18 2^(K-1); each
-margin has absolute value at least 3 2^(K-1) (the K = 24 minimum 3 2^23 of
-section 2) and each positive one is at least 9 2^(K-1), above every right-side
-difference at every even K >= 4. This computation is a remark, not part of
-the proof of (c) as scoped. See the
-[[research/g2_divergence/c1/affine_filtration_growth_l163/doors/all_even_k_uniformity/_index|all_even_k_uniformity]]
-door. QED (c), as scoped.
+Fix even K >= 4 and u = 5 (eps = 1, so m = 1 + 2t for t = 0, ..., T - 1).
+
+**The pair.** N1 = 17 2^(K-1) == 2^K == 1 (mod 3), so x1 = (N1 - 1)/3 is an
+integer; set x2 = x1 - 1, so N2 = 3 x2 + 1 = N1 - 3. By section 2's
+scale-and-window bullet, K, T = K/2 and kappa = 1 are equal at both nodes, and
+u mod 27 is common. So the windowed children are the same at both nodes,
+t = 0, ..., K/2 - 1 with m = 1, 3, ..., K - 1, and sigma_1(5, x1) =
+sigma_1(5, x2) holds exactly when each of the 3T affine bits agrees.
+
+**Margins.** Write a bit L <= R as its margin M = R - L, so the bit holds iff
+M >= 0. Every right side is c N plus terms that do not involve N once K_v
+agrees at the two nodes (the first bullet below shows it does), with c = 3, 9
+or 6; so passing from N1 to N2 lowers M by exactly 3c = 9, 27 or 18. Put
+P = 2^(K-1), so N1 = 17P, 3 N1 = 51P, 9 N1 = 153P and 6 N1 = 102P.
+
+- Selector bit, 2^(K+2) 5 <= 3N + 2^(K+2-m). At N1 the left side is 40P, so
+  M = 11P + 2^(K+2-m) > 0. At N2 it is M - 9 > 0, since 11P >= 88. So the
+  selector holds at both nodes, and by the bracket recalled in the setting,
+  K(v_t) = K - m + 2 at both nodes for every windowed child. The pullback bits
+  are therefore evaluated with the same K_v = K - m + 2 at both nodes.
+- 9N pullback bit, 2^(K_v+m+2) 5 <= 9N + 2^(K_v+2). With K_v = K - m + 2 the
+  left side is 5 2^(K+4) = 160P and the additive term is 2^(K+4-m), so at N1
+  M = 2^(K+4-m) - 7P. At m = 1 this is 16P - 7P = 9P > 0. At m >= 3 it is at
+  most 4P - 7P = -3P < 0.
+- 6N pullback bit, 3 2^(K_v+m) 5 <= 6N + 3 2^(K_v). The left side is
+  15 2^(K+2) = 120P and the additive term is 3 2^(K+2-m), so at N1
+  M = 3 2^(K+2-m) - 18P. Since m >= 1 this is at most 12P - 18P = -6P < 0.
+
+Every bit therefore has margin at N1 either at least 9P (the selector bits,
+with 11P + 2^(K+2-m) > 9P, and the 9N bit at m = 1) or at most -3P. A bit with
+M >= 9P keeps M - 3c >= 9P - 27 >= 72 - 27 > 0 at N2, since P >= 8 at K >= 4;
+so it holds at both nodes. A bit with M < 0 keeps M - 3c < 0 at N2, since N
+only decreases from x1 to x2; so it fails at both nodes. Hence all 3T bits
+agree, and sigma_1(5, x1) = sigma_1(5, x2).
+
+**D2 differs.** Since K >= 4, the child t = 1 (m = 3, v = 13, fertile) is
+windowed at both nodes, with K_v = K(13) = K - 1 at both by the selector
+margin above. Its grandchild at branch m' = 2 (eps(13) = 2, s = 0) is
+w = (2^2 13 - 1)/3 = 17. The child-level selector at (13, m' = 2) reads
+2^(K+1) 13 <= 3N + 2^(K-1). At N1 both sides equal 52P: the cut holds with
+equality, identically in K, so K(17) = K_v and the grandchild scale drop is 0.
+At N2 the right side is smaller by 9, so the cut fails, K(17) = K_v - 1 and the
+drop is 1. Every other grandchild w of 13 has K(w) at N2 at most its value at
+N1, because N decreases; the grandchild index set is the same at both nodes,
+since T(13) is a function of the common K_v and eps(13). So the sum of the
+drops K(v) - K(w) over the grandchild multiset of t = 1 is strictly larger at
+x2, the two multisets differ, and D2(5, x1) != D2(5, x2). With the equal
+sigma_1 above, (x1, x2) is a (b)-witness at scale K.
+
+**K = 2.** Among even K, both the bound 9P >= 27 and the windowing of child
+t = 1 need K >= 4, and the bound already fails at K = 2. There P = 2, N1 = 34,
+x1 = 11, x2 = 10 and N2 = 31; T = 1 and the only child is t = 0 (m = 1,
+v = 3), with K_v = 3 at both nodes. Its 9N pullback bit 2^6 5 <= 9N + 2^5 has
+margin 9P = 18 at N1 (320 <= 338) and 18 - 27 = -9 at N2 (320 > 311). So
+sigma_1(5, 11) != sigma_1(5, 10), and the pair is not a (b)-witness at K = 2.
+
+The K = 24 and K = 30 members are the two witness pairs of section 2, verified
+end-to-end by the evidence; the closed forms above give the minimum |M| over
+all bits as 3P, at the 9N bit with m = 3 (the K = 24 minimum 3 2^23 of section
+2). QED (c).
 
 ## Remarks
 

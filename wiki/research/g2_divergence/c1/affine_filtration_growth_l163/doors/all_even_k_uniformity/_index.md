@@ -1,16 +1,16 @@
 ---
 name: research/g2_divergence/c1/affine_filtration_growth_l163/doors/all_even_k_uniformity
 desc: |
-  Open door: all-even-K uniformity of the L163(c) witness family --
-  prove the sigma_1 margins never obstruct, so the exact-equality
-  pair (N1 = 17 2^(K-1), N1 - 3) is a (b)-witness at EVERY even K.
-  The head branches are uniform already; the window-tail branches
-  need the accumulation machinery of L152's separation section.
+  Closed door: all-even-K uniformity of the L163(c) witness family.
+  The exact-equality pair (N1 = 17 2^(K-1), N1 - 3) is a (b)-witness
+  at every even K >= 4 and fails at K = 2: closed-form margins for
+  every sigma_1 bit, with no band-accumulation machinery, settle
+  every branch, window tail included; L163(c) now states it.
 tags: []
 sources: []
-status: open
+status: closed
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T20:47:55Z
+updated: 2026-10-07T23:04:58Z
 ---
 
 # research/g2_divergence/c1/affine_filtration_growth_l163/doors/all_even_k_uniformity
@@ -28,29 +28,29 @@ strengthening of L163(b)'s existential statement.
 uniformly in even K: the scale/window agreement (K, T, kappa equal
 across the pair) and child-scale stability (every windowed child's
 K(v_t) equal across the pair, by the three-candidate divisor
-argument). What remains per K is bit-margin control: each sigma_1
+argument). The remaining step is bit-margin control: each sigma_1
 bit is a comparison whose two sides differ across the pair by
 exactly 9, 27, or 18 (by bit type), so a bit can flip only if its
 margin at N1 is below that difference.
 
-**The missing analysis.** For branches with small m the margins are
-of order 2^(K - O(m)) -- far above 27, uniformly. The window-tail
-branches (m near K) have thresholds accumulating toward the band
-edges, and the margin of the pair's phase point
-2^frac = 17/10 against those thresholds needs exactly the
-band-accumulation machinery of
+**The margin analysis.** The margins are explicit at every branch,
+window tail included, and need nothing from
 [[theory/g2_divergence/c1/L152_straggler_nonemptiness/_index|L152]]'s
-separation section (explicit finite list plus tail bands around the
-band limits). Note 17/10 is off-lattice (its reduced form carries
-the primes 5 and 17) and equals none of the u = 5 sigma_1 thresholds;
-L152's off-lattice lemma (Lemma A) says only that those thresholds
-are not lattice points, not how far they sit from 17/10 -- the open
-work is quantitative (margin >= 27 at every tail branch), not
-qualitative.
+separation section. With P = 2^(K-1), at N1 every selector bit has
+margin 11P + 2^(K+2-m) > 0, so every windowed child has
+K(v_t) = K - m + 2 at both nodes; the 9N pullback bit then has margin
+2^(K+4-m) - 7P (9P at m = 1, at most -3P for m >= 3) and the 6N
+pullback bit 3 2^(K+2-m) - 18P (at most -6P). Every positive margin
+is at least 9P >= 27 once K >= 4, and a false bit stays false because
+N decreases from x1 to x2. In phase terms, writing N = r 5 2^K, the
+u = 5 thresholds accumulate at 4/3 (selector), 16/9 (9N bit) and 2
+(6N bit), and the nearest to the pair's phase point 17/10 is the 9N
+threshold 26/15 at m = 3, at distance 1/30 -- the minimum margin 3P.
+The bound is sharp at the bottom: at K = 2 the 9N bit of child t = 0
+has margin 18 < 27 and flips, so the family starts at K = 4. The full
+argument, with the D2 difference at child t = 1, is L163's _proof.md
+section 3.
 
-**Attack angle (unexecuted).**
-Test the family against the steering-rigidity frame of the c2
-barrier program: the pair's phase point is FIXED (17/10) while the
-threshold family varies with m -- a steering argument that the
-accumulation bands avoid any fixed rational by an explicit gap would
-close this door in one stroke.
+The door is closed: L163(c) states the family as a (b)-witness at
+every even K >= 4, proved at the claim's tier 0, so nothing remains
+open here.

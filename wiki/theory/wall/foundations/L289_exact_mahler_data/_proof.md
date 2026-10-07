@@ -5,13 +5,14 @@ desc: |
   extension of u^x and u = -1; (2) from (1) by the multiplication
   rule for x binom(x,k); (3) by summing the finite-difference
   formula into a rational generating function, then strong
-  induction through Kummer's theorem for the valuation bound; (4)
-  by exchanging the finite-difference sum with the Mahler series
-  and reading the band off binom(C(j), m) = 0 for m > C(j).
+  induction through Kummer's theorem for the valuation bound, and
+  a polynomial argument for the level as tail data; (4) by
+  exchanging the finite-difference sum with the Mahler series, the
+  band read off binom(C(j), m) = 0 for m > C(j).
 tags: []
 sources: []
 created: 2026-07-23T21:30:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T23:39:45Z
 ---
 
 # theory/wall/foundations/L289_exact_mahler_data/_proof
@@ -113,6 +114,35 @@ only power of 2 in that range would be 2^m itself), so its odd part
 is >= 3 and 2^(v_2(i)) <= i/3 < 2^m / 3, giving v_2(i) <= m - 2 and
 m - v_2(i) >= 2. The induction closes.
 
+*The level is tail data.* The level of a locally constant
+f : Z_2 -> Q_2 is read as the least m >= 0 with f constant on every
+class mod 2^m; adding a constant does not change it. Tail invariance:
+if locally constant f and g have c_k(f) = c_k(g) for every k > K,
+uniqueness of the Mahler expansion makes P := f - g =
+sum_{k<=K} (c_k(f) - c_k(g)) binom(x,k) a polynomial of degree <= K.
+P is locally constant, so constant on some ball a + 2^n Z_2, which
+contains infinitely many nonnegative integers; hence P - P(a) has
+infinitely many roots, P is constant, and f and g have the same
+level. A finite head can bound the level from below: suppose
+c_k(f) = (-1)^k for 0 <= k < M = 2^m. For j < M the finite expansion
+f(j) = sum_{k<=j} binom(j,k) c_k(f) = (1 - 1)^j gives f(0) = 1 and
+f(j) = 0 for 0 < j < M. If f had level m' < m, it would be constant
+on classes mod 2^m', so f(2^m') = f(0) = 1, contradicting
+0 < 2^m' < M. So this head forces level >= m, and 1_{M Z_2} carries
+it: at r = 0 its generating function is (1+T)^(-1) / (1 - z^M) with
+z = T/(1+T), and z^M = T^M (1+T)^(-M), so its first M coefficients
+are those of 1/(1+T), namely (-1)^k; its level is exactly m, since
+it is 1 at 0 and 0 at 2^(m-1). A finite head never bounds the level
+from above: given locally constant f of level l and any K, take
+L > l with 2^L - 1 > K and g := f + 1_{(2^L - 1) + 2^L Z_2}. The
+added cylinder has r = 2^L - 1, so its generating function carries
+the factor T^r and its coefficients c_0..c_K vanish: c_k(g) = c_k(f)
+for k <= K. And g is constant on classes mod 2^L but not on the class
+of 2^(L-1) - 1 mod 2^(L-1), on which f is constant (as l <= L - 1)
+while the added indicator takes both values; so g has level exactly
+L. Every finite set of coefficients lies in some head c_0..c_K, so no
+finite set of Mahler coefficients determines the level.
+
 *Sharpness (attested, not load-bearing).* The nonzero roots of D:
 D(t) = 0 iff ((1+t)/t)^(2^m) = 1 iff 1 + 1/t = zeta with
 zeta^(2^m) = 1, zeta != 1, i.e. t = 1/(zeta - 1) -- exactly 2^m - 1
@@ -147,7 +177,17 @@ is a nonnegative integer, and binom(n, m) = 0 for integers
 term of U_{k,m} vanishes when m > 3k + 1.
 
 *(4b) Iterates.* Induction on n through the window map K -> 3K + 1:
-g^n(K) = 3^n K + (3^n - 1)/2 by the geometric sum.
+g^n(K) = 3^n K + (3^n - 1)/2 by the geometric sum. Window stability:
+a window c_0..c_W is U-stable when c_0..c_W of f o C depend only on
+c_0..c_W of f. The window {c_0} is: C(0) = 0, so U_{0,m} =
+binom(0, m) = [m = 0] and c_0(f o C) = f(0) = c_0(f). No window with
+W >= 1 is: let k be the largest odd number <= W, so k >= 1 and
+k >= W - 1. In U_{k,3k+1} every term j < k vanishes, since
+C(j) <= 3(k - 1) + 1 < 3k + 1, and the term j = k is
+binom(k,k) binom(3k+1, 3k+1) = 1, so U_{k,3k+1} = 1. As
+3k + 1 > W, the function f = binom(x, 3k+1) has c_0..c_W all zero,
+as the zero function does, while c_k(f o C) = U_{k,3k+1} = 1 and the
+zero function composed with C has c_k = 0.
 
 *(4c) Columns.* x |-> binom(C(x), m) is a composition of continuous
 functions Z_2 -> Z_2 (binomial polynomials are continuous;

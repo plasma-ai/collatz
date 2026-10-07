@@ -7,11 +7,11 @@ desc: |
   tier-1 acceptance, under five conditions), both by fresh-context sessions
   identified by role and model, with the reviewer's leg, eleven planted
   controls, the grader's third-route check and outputs captured at filing;
-  the record L289's tier 1 cites.
+  the record of L289's tier 1 for its 2026-09-18 statement only.
 tags: []
 sources: []
 created: 2026-09-18T21:07:25Z
-updated: 2026-10-03T02:29:25Z
+updated: 2026-10-07T23:39:45Z
 ---
 
 # theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review

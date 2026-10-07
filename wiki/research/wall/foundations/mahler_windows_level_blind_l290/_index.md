@@ -9,11 +9,12 @@ desc: |
   positivity of the integer trace, which nu_7 shows measure-side
   hypotheses cannot supply. The other door holds the demand for an
   independent adversarial verification of L290, posed with its data
-  supplier L289 (tier 1 by its own review); L290 is tier 0 until then.
+  supplier L289 (tier 0: a fresh review found two of its gloss
+  sentences false, since repaired); L290 is tier 0 until then.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-07T23:44:27Z
 ---
 
 # research/wall/foundations/mahler_windows_level_blind_l290
@@ -25,8 +26,9 @@ slopes, full languages, V(s) -- the only direction the
 Mahler/Fourier lane can still face) and the open
 pair-verification door (the standing demand for an independent
 adversarial verification of L290 together with its data supplier
-L289; L289's own review put it at tier 1, and surviving the demand
-warrants tier 1 for L290).
+L289; L289 stands at tier 0, a fresh review having found two of its
+gloss sentences false, and surviving the demand would warrant tier 1
+for L290).
 
 ***
 

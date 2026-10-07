@@ -11,21 +11,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T23:25:17Z
 ---
 
 # research/g2_divergence/c1
 
 [[research/g2_divergence/_index|..]]
 
-[[research/g2_divergence/c1/affine_filtration_growth_l163/_index|affine_filtration_growth_l163/]]: Four open continuations of L163: the g -> g+1 filtration induction for
-every g (the (a)-identity supplies the cuts; the witness step at
+[[research/g2_divergence/c1/affine_filtration_growth_l163/_index|affine_filtration_growth_l163/]]: Three open continuations of L163: the g -> g+1 filtration induction
+for every g (the (a)-identity supplies the cuts; the witness step at
 general g is missing); the self-similar presentation cuts(g+1) =
 S(cuts(g)) under one fixed affine substitution, with a kill-first
-stability test; all-even-K uniformity of the (c) witness family, with
-window-tail margins unproved; and constancy of the measured
-D2-collision census (five sigma_1 states, six events), the sharpest
-kill-or-confirm numerical target.
+stability test; and constancy of the measured D2-collision census
+(five sigma_1 states, six events), the sharpest kill-or-confirm
+numerical target. The all-even-K uniformity of the (c) witness family
+is closed: L163(c) proves it for every even K >= 4.
 
 [[research/g2_divergence/c1/anchored_ray_family_l56/_index|anchored_ray_family_l56/]]: Two continuations of L56. Live: the missing ingredient clause (e)
 states -- depth-uniform, value-pinned (+1-specific) control of
