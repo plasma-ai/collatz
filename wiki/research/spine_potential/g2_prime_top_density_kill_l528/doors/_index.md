@@ -2,9 +2,9 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/doors
 desc: |
   The top-density front's ranked ways in, per the DIV/CARRY
-  working decomposition: the KS-mass composite door, discharged --
-  the DIV face closes on the recorded L683 + L325(e) composition
-  (post_floor_residual) -- then the CARRY four-gap reduction, the
+  working decomposition: the KS-mass composite door, dormant and
+  superseded -- the DIV face closes on the recorded L683 + L325(e)
+  composition (post_floor_residual) -- then the CARRY four-gap reduction, the
   coset-minimum center gate, the zeta splice with its named
   remaining obligations, and the parity and stabilization programs
   on the corner class; beside them two dormant backlogs of

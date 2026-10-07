@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T01:04:56Z
-updated: 2026-08-01T05:50:00Z
+updated: 2026-10-07T21:35:31Z
 ---
 
 # The moving-conductor LCM decay program
@@ -296,7 +296,7 @@ survivors whose `xΔ mod L'` lies outside the interval.) The
 bands `r_2 ≤ r ≤ H` are 64511325376592704550 of the 120287136981023372109
 unconditional bands (0.5363…); against the crossing count at `λ = 2` they are
 47040297832268630569 of 102816109436699298128 (0.4575…) — the deep bands, which
-are exactly the ones N7(vi) records as undecided today.
+are exactly the ones N7(vi) records as undecided.
 
 *Not vacuous:* a hypothetical corner cycle satisfies its own survivor condition
 by construction, so its tail target does land in the interval. This is a
@@ -321,7 +321,8 @@ exactly, `d̄/s̄ = H/K = A/K − 1 = log₂3 − 1 = 0.5849625…`, and the cri
 first holds at `r > (2A−K)/(ρ + d̄ + λ log₂3)` with `ρ` the lcm's bits per
 crossing: the top **56.00%** of bands at `λ = 2` with P2's minimum rate
 `log₂46`, **61.73%** at N7(iv)'s measured 7 bits per crossing, and never less
-than **33.30%** anywhere in the λ range this bar admits. Escape from the
+than **33.30%** anywhere in `λ ≤ 5.0982` (section L's bare cap; **41.46%**
+under its one-bit cap `λ ≤ 3.5937`). Escape from the
 certified band requires `s̄ = mean_ν v₂(x_ν+1) ≥ 3.686763…` (against the
 generic 2) — equivalently `d̄ = mean_ν v₂(3^{s_ν}u_ν − 1) ≥ 2.156618…`
 (against the generic 2). Both generic readings fall inside the band: `s̄ = 2` gives `λ = 2`,
@@ -334,8 +335,8 @@ it.
 *Rung: computational evidence. Not a distribution theorem and not a cycle
 sample.*
 
-Sections C and TT leave one question: where does the tail target
-`t_x(r) = 2^{A−n_r}x − 3^{k_r}x_{n_r} mod L'_r(x)` sit inside
+Section C and the Object's tail-target transport leave one question: where
+does the tail target `t_x(r) = 2^{A−n_r}x − 3^{k_r}x_{n_r} mod L'_r(x)` sit inside
 `[0, L'_r(x))`? Nothing else in this door measures the phase — N8 measures
 fiber multiplicities, N7 measures lcm waste, neither touches it. Measured
 here: the tail target (the obligation's own residue), and beside it the
@@ -445,7 +446,7 @@ correction preserving W, D, X and I verbatim.
 - **Held provisionally (rungs above):** T, W, R, D, X, C, I; the universal
   crossing-collision and rotation-defect identities on the companion pages;
   L620's bounded-depth survival-density currency.
-- **Open, and now the whole program:** for `r ≥ r_2`, how many corner-window
+- **Open, and the whole program:** for `r ≥ r_2`, how many corner-window
   starts `x` have the tail target `t_x(r) = 2^{A−n_r}x − 3^{k_r}x_{n_r}
   mod L'_r(x)` inside `[S_min(a_r,k_r), S_max(a_r,k_r)]`? One interval, one
   modulus that moves with the start, no ensemble average over completions.

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/wallb/d2_d3/shallow_chain_kill_l247
@@ -20,8 +20,8 @@ updated: 2026-09-07T06:00:46Z
 [[research/wall/wallb/d2_d3/_index|..]]
 
 [[research/wall/wallb/d2_d3/shallow_chain_kill_l247/doors/_index|doors/]]: Doors on the shallow-chain kill: the F-a margin-event gap in the
-all-(n0, r) chain-existence clause (open) and the F-b finite-U
-extension remark (dormant, unclaimed).
+all-(n0, r) chain-supply hypothesis H_Fa (open) and the F-b
+finite-U extension remark (dormant, unclaimed).
 
 [[research/wall/wallb/d2_d3/shallow_chain_kill_l247/leads/_index|leads/]]: Leads on L247: durable observations about this claim, one directory
 per lead, each author-recorded.

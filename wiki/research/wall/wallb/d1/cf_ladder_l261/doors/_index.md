@@ -1,11 +1,12 @@
 ---
 name: research/wall/wallb/d1/cf_ladder_l261/doors
 desc: |
-  Doors of L261: the three named surviving faces of G2' after the
-  CF-ladder round — F1 the subcritical sign-asymmetry face, F2 the
-  positive-entropy supercritical bulk, and F3 = G2'-Z, the
-  all-scale kill of slope-1/L3 mechanical words in its refined
-  (R-a) + (R-b) decomposition. All open.
+  Doors of L261: the three named faces of G2' left by the CF-ladder
+  round and one walled route — F1 the subcritical sign-asymmetry face
+  and F2 the positive-entropy supercritical bulk, both open; F3 =
+  G2'-Z, re-scoped to the values form, which L583 carries at every
+  scale and intercept with (R-a) and (R-b) dissolved, open for
+  refinement only; and the walled incompressibility/Kraft route.
 tags: []
 sources: []
 created: 2026-07-24T01:56:00Z
@@ -55,4 +56,6 @@ The three faces are the honest-scope residue of the claim itself:
 the floor machinery reads the supercritical near-periodic terrain
 and nothing else, so what survives is the side it cannot see (F1),
 the structure it cannot price (F2), and the scales it has not
-computed (F3).
+computed (F3, whose values form L583 carries at every scale and
+intercept, leaving refinement only). The fourth door, the
+incompressibility/Kraft ledger route, is walled.

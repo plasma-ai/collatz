@@ -3,15 +3,16 @@ name: research/spine_potential/schema_v2_reduction_l38
 desc: |
   Approaches around L38's schema-v2 reduction: the open firing wall --
   discharge the firing obligation (O1) for a concrete symbol-reading
-  rule and partition, where congruence discharges are killed within the
-  finite-residue fragment (L39), the parametric give-back case closes at
-  L62, and a density route is conditional on L31 -- plus two walled
-  doors, the attempted embedding of schema v1 (two exact witnesses) and
-  the finite-model refutation search (designs kept for re-attack).
+  rule and partition, where congruence discharges of the give-back rule
+  are killed within the finite-residue fragment (L39), as are
+  prefix-density discharges conditionally on L31, and the parametric
+  give-back case closes at L62 -- plus two walled doors, the attempted
+  embedding of schema v1 (two exact witnesses) and the finite-model
+  refutation search (designs kept for re-attack).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:30:47Z
 ---
 
 # research/spine_potential/schema_v2_reduction_l38

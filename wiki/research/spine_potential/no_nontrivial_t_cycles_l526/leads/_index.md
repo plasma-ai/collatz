@@ -448,13 +448,13 @@ ambient class-transposition sandwich is open: it places Kohl's
 group in its ambient CT_{2,3}(Z), records the amenable/paradoxical
 sandwich with parity as the separating piece structure, and states
 the design law both poles enforce. The Banach-Tarski gating
-protocol is open: it orders the six recorded Banach-Tarski links
-into one gated protocol sharing one calibration set, the three
+protocol is open: six recorded links order the Banach-Tarski
+entries into one gated protocol sharing one calibration set, the three
 negative cycle components. The germ groupoid isotropy anchor is
-open: it lands
-L153(d)'s kernel-grade equivalence on the ladder's two hardest
-recorded edges -- the D3 implies-the-kill clause and the Ore
-grave's groupoid reopening condition -- reading the cycle kill as
+open: it lands L153(d)'s kernel-checked equivalence (proved, tier 0)
+on the ladder's two hardest recorded edges -- the D3
+implies-the-kill clause and the Ore grave's groupoid reopening
+condition -- reading the cycle kill as
 trivial non-root isotropy of the +1 germ groupoid, with the three
 -1 relations as the pinned separating dataset. The Tarski-side
 literature lead is open: it poses where G_T itself sits on the

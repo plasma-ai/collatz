@@ -6,13 +6,14 @@ desc: |
   words. Open: whether the one-bit rebound indicator t = [N > s] is
   representable per residue class of the word data, and whether the
   defeat extends to finite-modulus-keyed limit representations of N_p
-  through the L108 denominator-realization engine. Also kept: the
-  executed refutation program and the superseded Pillai-conditional
-  route to the global level-set form.
+  through the L108 denominator-realization engine, which treats the
+  m = 3 rigs only. Also kept: the executed refutation program and the
+  superseded Pillai-conditional route, after which Pillai bears only
+  on the global level-set form.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:24:58Z
 ---
 
 # research/models_computation/affine_annotation_kill_l127

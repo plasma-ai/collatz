@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:21:26Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:36:36Z
 ---
 
 # research/wall/wallb/excursion/excursion_ledger_l297/doors
@@ -25,7 +25,8 @@ evidence leg, not a rerun claim.
 
 ***
 
-One door: m12_exactness, dormant -- the l = 12 value floor is
-filed as an upper bound on a deliberate conservative flag; a
-committed unbounded-budget forward sweep would decide equality.
-Nothing downstream moves on it.
+One door: m12_exactness, dormant -- the l = 12 minimum deep end
+m_obs(12) = 105 is filed as an upper bound on a deliberate
+conservative flag (the value floor m(12) >= t(12) itself is
+certified); a committed unbounded-budget forward sweep would
+decide equality. Nothing downstream moves on it.

@@ -2,8 +2,8 @@
 name: research/wall/wallb/excursion
 desc: |
   The excursion stratum of wallb: INTO-1 chains factored at the anchor
-  -- a backward chain from 1 is an off-anchor excursion then a pure
-  anchor ride, so the diagonal question B_1^+(r) = 2r reduces to
+  -- in orbit order every INTO-1 chain is an off-anchor excursion then
+  a pure anchor ride, so the diagonal question B_1^+(r) = 2r reduces to
   per-length excursion floors X_+(l) >= 2l. The M1-G reduction makes
   this exact, the excursion ledger certifies it window by window, the
   floor law breaks at l = 22 by an exact contracting-ray mechanism, and
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/wallb/excursion
@@ -45,20 +45,20 @@ has plus-side forward-depth 12 -- and notes that nothing downstream
 needs exactness: the twelve empty windows and B_1^+(r) = 2r (r <= 12)
 hold either way.
 
-[[research/wall/wallb/excursion/m1g_reduction_legs_l288/_index|m1g_reduction_legs_l288/]]: Approaches around L288's reduction of all-ones optimality for INTO-1
-chains to the port identity, the cheap-letter tower at -1 mod 3^L,
-and the congruence-relaxation self-loop. The one door asks whether
-the tower and the self-loop have c = -1 mirrors at +1 mod 3^L; probe
-data replays the mirror run exactly at L <= 8, and nothing is
-claimed there.
+[[research/wall/wallb/excursion/m1g_reduction_legs_l288/_index|m1g_reduction_legs_l288/]]: Approaches around L288's reduction legs for all-ones optimality on
+INTO-1 chains: the port identity, the cheap-letter tower at -1 mod
+3^L, and the congruence-relaxation self-loop at -1 mod 3^k. The one
+door asks for their c = -1 mirrors, the tower at +1 mod 3^L and the
+self-loop at +1 mod 3^k; probe data replays the mirror run exactly
+at L <= 8, and nothing is claimed there.
 
-[[research/wall/wallb/excursion/post_break_floor_law_l324/_index|post_break_floor_law_l324/]]: Ways to push L324's excursion-floor census past length l = 28 and
-depth r = 28. One door would decide the l >= 29 cells with a fresh
-census at budget B_cert(32), where the soft continuation yields only
-the ceilings X_+(29..32) <= 54/55/56/58; the other would seed the
-state-deduped level DP at the eleven frontier rungs, both signs,
-r <= 26, after first reproducing the committed r <= 7 rung tables
-exactly. Both are open.
+[[research/wall/wallb/excursion/post_break_floor_law_l324/_index|post_break_floor_law_l324/]]: Ways to carry L324's census and DP further. One door would push the
+excursion floor past length l = 28, deciding the l >= 29 cells with
+a fresh census at budget B_cert(32), where the soft continuation
+yields only the ceilings X_+(29..32) <= 54/55/56/58; the other would
+seed the state-deduped level DP at the eleven frontier rungs, both
+signs, r <= 26, after first reproducing the committed r <= 7 rung
+tables exactly. Both are open.
 
 ***
 

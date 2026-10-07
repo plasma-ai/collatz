@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565
@@ -21,15 +21,15 @@ updated: 2026-09-07T06:00:46Z
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/doors/_index|doors/]]: The composite's honest gaps as doors: the composed write-up
 (G1), the up-window tail past the exact-certificate range (G2),
-the Lemma ST statement import (G3), and the threshold/convention
-pin (G4).
+the missing Lemma ST statement (G3, a mint since the import is
+dead as posed), and the threshold/convention pin (G4).
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/leads/_index|leads/]]: Leads on the KS-mass composite, one directory per idea: the
-volume-register duplication reading of the up-window tail (G2),
-and two readings of the Lemma-ST gap (G3) -- that no ST statement
-is reachable anywhere, and the import verdict decoding the
-displayed constants into Terras's admissible-word count. Tier-0
-by construction.
+volume-register duplication reading of the up-window tail (G2;
+closed, superseded by L416's copy), and two open readings of the
+Lemma-ST gap (G3) -- that no ST statement exists in the corpus,
+and the import verdict decoding the displayed constants into
+Terras's admissible-word count. Tier-0 by construction.
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/_index|routes/]]: Routes on the KS-mass composite's open doors, one directory per
 idea: the ST-free charge financing (the ST/low-chain/high-chain

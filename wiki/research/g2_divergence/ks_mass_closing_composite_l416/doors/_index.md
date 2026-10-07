@@ -47,6 +47,17 @@ does. The live copy of this door is L565's.
 
 The four doors are the claim's gap inventory G1-G4, carried
 exactly as the composition names them; G5 (what the composite does
-not establish) is scope prose on the claim page, not an approach. The
-write-up door is the gate: G3 and G4 close with it, and G2 is the
-one leg that needs new mathematics or new certificates.
+not establish) is scope prose on the claim page, not an approach.
+The original record made the write-up door the gate, with G3 and G4
+closing with it and G2 the one leg needing new mathematics or new
+certificates. The batch fresh-context verification recorded in the
+defect record of
+[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]]
+found each gap a missing warrant instead: G1 a missing entailment
+(no exhaustive allocation of runs to the charged window classes), G2
+an infinite-family gap that no finite extension of the exact range
+closes, G3 a scope gap whose j^4 fallback stays conditional (no filed
+row carries the needed j^-4 count), and G4 a definition gap with an
+exact countermodel at j = 40. The doors' live copies, re-scoped as
+discharges of L565's hypotheses, are under
+[[research/g2_divergence/ks_mass_closing_composite_l565/doors/_index|L565's doors]].

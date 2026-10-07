@@ -6,24 +6,25 @@ desc: |
   sign-asymmetry face (the critical line and unbounded-discrepancy
   words); F2, the positive-entropy supercritical bulk, many defects
   against every fixed profile; and F3 = G2'-Z, the all-scale kill of
-  slope-1/L3 mechanical words, whose values form L583 (author-recorded)
-  now carries, leaving only refinement here. A Kraft/incompressibility
-  route is walled.
+  slope-1/L3 mechanical words, whose sentence form L362 proves and
+  whose values form L583 carries (both author-recorded), leaving only
+  refinement here. A Kraft/incompressibility route is walled.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/wallb/d1/cf_ladder_l261
 
 [[research/wall/wallb/d1/_index|..]]
 
-[[research/wall/wallb/d1/cf_ladder_l261/doors/_index|doors/]]: Doors of L261: the three named surviving faces of G2' after the
-CF-ladder round — F1 the subcritical sign-asymmetry face, F2 the
-positive-entropy supercritical bulk, and F3 = G2'-Z, the
-all-scale kill of slope-1/L3 mechanical words in its refined
-(R-a) + (R-b) decomposition. All open.
+[[research/wall/wallb/d1/cf_ladder_l261/doors/_index|doors/]]: Doors of L261: the three named faces of G2' left by the CF-ladder
+round and one walled route — F1 the subcritical sign-asymmetry face
+and F2 the positive-entropy supercritical bulk, both open; F3 =
+G2'-Z, re-scoped to the values form, which L583 carries at every
+scale and intercept with (R-a) and (R-b) dissolved, open for
+refinement only; and the walled incompressibility/Kraft route.
 
 ***
 

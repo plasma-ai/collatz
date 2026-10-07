@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:29:18Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:27Z
 ---
 
 # research/wall/foundations/shadow_episode_structure_l65/doors
@@ -26,5 +26,5 @@ germ-inventory bound, track the actual entry sequence.
 
 One open door and no walled ones: the claim's proved parts are exact
 bookkeeping with no failed approach worth recording, and everything
-open about the page is concentrated in the entry-tracking problem,
-which the whole deep-arrival cluster treats as its single live door.
+open about the claim is concentrated in the entry-tracking problem,
+which the deep-arrival lane treats as its live door.

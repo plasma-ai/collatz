@@ -4,15 +4,15 @@ desc: |
   Around L194's admission bar on R_A1 = log2 x + (5/24) D3. Open: R_A1
   is not delta-valid -- on tail-loud anchor windows (S3 >= 3t, members
   at x_0 ~ 2^181) the response is positive, as approaching a dominant
-  deep entry raises D3 at 2/3 per step -- its close is a budget on
-  tail-loud approach (L241, L242), not a repair. Walled: the class
-  exit via delta-validity consequences (unsound without that
-  hypothesis) and the s1 bounded-scale class, bar-FAIL as bounded
-  scales freeze at depth.
+  deep entry raises D3 by 2 per step (depth at rate 2/3) -- its close
+  is a budget on tail-loud approach (L241, L242), not a repair.
+  Walled: the class exit via delta-validity consequences (unsound
+  without that hypothesis) and the s1 bounded-scale class, bar-FAIL
+  as bounded scales freeze at depth.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:35:05Z
 ---
 
 # research/wall/wallb/d1/ra1_admission_bar_l194

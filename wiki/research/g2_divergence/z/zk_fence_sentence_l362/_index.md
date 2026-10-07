@@ -5,13 +5,14 @@ desc: |
   deliver: it excludes every slope-1/L3 mechanical word as an orbit tail,
   sign-blind, but gives no per-scale kills with finite windows and
   computable floors. That face routes through L363's budget (M2, proved)
-  and the M1 lemma package proved at L441, still owing a composed
-  statement for the canonical core; the M3 bypass receipt records that
-  the full-family growth clause was bypassed, not solved.
+  and the M1 lemma package, which L441 proves only on its certified
+  ladder at tier 0, still owing a composed statement for the canonical
+  core; the M3 bypass receipt records that the full-family growth clause
+  was bypassed, not solved.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:24:55Z
 ---
 
 # research/g2_divergence/z/zk_fence_sentence_l362

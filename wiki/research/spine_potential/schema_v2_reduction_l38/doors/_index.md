@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:29:42Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:30:47Z
 ---
 
 # research/spine_potential/schema_v2_reduction_l38/doors
@@ -44,5 +44,5 @@ bounded special case.
 Three doors stand on this claim. Two are walled -- the v1 embedding
 (by exact witnesses) and the finite-model refutation battery (by
 search exhaustion, with the two crack candidates absorbed as proof
-repairs) -- and one is open: the firing wall (O1), which is the
-reduction's entire remaining difficulty.
+repairs) -- and one is open: the firing wall (O1), into which the proved
+reduction localizes all of its unbounded arithmetic.

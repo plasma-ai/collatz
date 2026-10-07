@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T08:20:00Z
-updated: 2026-07-31T08:20:00Z
+updated: 2026-10-07T21:29:15Z
 ---
 
 # The recorded Hecke receiver is degenerate under every convention
@@ -15,8 +15,14 @@ updated: 2026-07-31T08:20:00Z
 
 ***
 
-**Ladder label:** Candidate proof (tier 0, author-recorded, awaiting
-independent adversarial audit).
+**Ladder label:** Candidate proof (tier 0, author-recorded). The
+independent verifier's report of 2026-08-01 found Theorems A–C,
+Corollary D, the pointwise thick phase, and the `Z[1/2]`-module
+consequences refutation-failed, and the frozen package around them
+refuted-as-stated; `evidence/verify/README.md` records the verdicts.
+This text inherits neither verdict, and no tier move is asserted.
+L683's tier beside its id was corrected to the ledger's `0` on
+2026-10-07.
 
 **Scope.** The lead's recorded design offers two place sets
 (`S = {∞,2,3}`, and `S = {∞,2}` with the 3-part acting as a Hecke
@@ -167,7 +173,7 @@ and, by Theorem C and `a_k ≤ k`,
 step (an exact identity: the increment is `2^k/3^{a_k+1}`), so
 `s_k ≤ (n/3)·A·exp(A/3)` where `A = Σ_{odd steps} 1/x_k` — a discrete Gronwall
 bound. **On a divergent orbit `A < ∞` by
-[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (`proved | 1`, read
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (`proved | 0`, read
 live), so `s_k` is bounded**, and therefore
 
     m_{S_2}^R(g_k) → 0  and  m_{S_2}^L(g_k) = 3^{-a_k/2} → 0,
@@ -236,7 +242,7 @@ door:
   the recorded reformulation receiver under all four recorded conventions.
 * Theorems A, B, C are elementary and unconditional. Corollary D's
   boundedness step consumes
-  **[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (`proved | 1`)**
+  **[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (`proved | 0`)**
   and nothing else; its "escapes every compact set" phrasing consumes the
   standard S-arithmetic Mahler criterion as a cited interface.
 * Novelty: the general shape of Theorem A (an `S`-arithmetic lattice absorbs

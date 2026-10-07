@@ -10,7 +10,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:36:46Z
 ---
 
 # research/wall/wallb/d4_d5/terras_instrument_l205/leads
@@ -31,7 +31,7 @@ and the infinite-horizon density transfer.
 One lead stands on this claim: the m5 survival supply -- the
 word-level counterpart of the infinite_never_descend door's exact-DP
 candidate, located in the models_computation survival chapter with its
-tier-1 all-k floor, the complementary-count identity against the
+tier-0 all-k floor (L493), the complementary-count identity against the
 host's D_k table, and the two named gaps (the carry boundary
 correction and the infinite-horizon density transfer) that separate
 the chapter's supply from the door's statement.

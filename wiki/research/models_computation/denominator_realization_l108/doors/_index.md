@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:26:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:25:01Z
 ---
 
 # research/models_computation/denominator_realization_l108/doors
@@ -46,8 +46,10 @@ check.
 ***
 
 Three doors stand. The adversarial re-verification program is
-walled: every check is a finite exact computation, and the recorded
-attacks all landed inside the claim's stated scope. The
+walled: every check is a finite exact computation, every check
+against the claim's stated scope passed, and the program's one
+finding (a class met exactly once, at a below-floor point) is the
+past-floor restriction that (iii) carries. The
 boundary-strip characterization and the generalized-word-class
 interface watch are dormant -- the first is a sharpening no consumer
 needs, the second is a re-derivation trigger that fires only if the

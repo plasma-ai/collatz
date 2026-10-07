@@ -2,12 +2,12 @@
 name: research/wall/wallb/d2_d3/shallow_chain_kill_l247/doors
 desc: |
   Doors on the shallow-chain kill: the F-a margin-event gap in the
-  all-(n0, r) chain-existence clause (open) and the F-b finite-U
-  extension remark (dormant, unclaimed).
+  all-(n0, r) chain-supply hypothesis H_Fa (open) and the F-b
+  finite-U extension remark (dormant, unclaimed).
 tags: []
 sources: []
 created: 2026-07-24T02:38:12Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:36:16Z
 ---
 
 # research/wall/wallb/d2_d3/shallow_chain_kill_l247/doors
@@ -32,7 +32,9 @@ exhibit it; the open l = 1 classes are m <= -5 and m > 0.
 ***
 
 The kill's residual faces. The margin-event door is the claim's one
-theory gap (a fence datum: no margin event has ever been observed
-and every committed instance is unconditional); the finite-U door
-records an unclaimed extension remark so the stated U_PRIMARY scope
-is not mistaken for a known boundary.
+theory gap (a fence datum: no margin event has been observed on the
+constructor's own runs, though in-window events exist on the raw
+unit-head state space, and every committed instance is
+unconditional); the finite-U door records an unclaimed extension
+remark so the stated U_PRIMARY scope is not mistaken for a known
+boundary.

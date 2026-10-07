@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-07T13:57:14Z
+updated: 2026-10-07T21:29:31Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads
@@ -129,10 +129,11 @@ The pillar's cross-front instrument shelf. Three orbit-free sufficiency
 conditions (anchor coordinate, coset-minimum descent, integrality floor)
 share one cycle clause in three coordinates, with the family's two
 cross-front welds beside them (the exact-delta partition of K_A's truth
-cell; the K_C/corner_window weld); the keyhole family
-(information ledger, ladder rigidity, intrinsics, shell rendering,
-bare-spine composition, the (LC)/(S) measure-discharge lead) develops
-the residue-reading coordinate; the tape
+cell; the K_C/corner_window weld); the keyhole family develops the
+residue-reading coordinate -- here the information ledger, the
+intrinsics and the (LC)/(S) measure-discharge lead, with ladder
+rigidity, the shell rendering and bare-spine composition carried
+under the L690, L692 and L693/L694 claim cards; the tape
 coordinate spine restates the charter conjecture without an orbit
 quantifier; barrier unification and the conditional-routes market classify
 no-go mechanisms and external bridge inputs by what each would supply and

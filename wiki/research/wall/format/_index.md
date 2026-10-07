@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/format
@@ -24,7 +24,7 @@ certified lower bound on the untruncated level-3 Perron value
 exceeding 0.6102; the lead: a single exact-rational feasible point
 of the K-L level-3 linear program would supply it (modulo L148's
 identity door) and serve L83's exact_lp_certification door and
-L148's gamma_3 identity. Not yet computed.
+one side of L148's conjectured gamma_3 identity. Not yet computed.
 
 ***
 

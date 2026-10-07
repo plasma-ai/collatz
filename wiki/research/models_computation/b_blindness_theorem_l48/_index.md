@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/models_computation/b_blindness_theorem_l48
@@ -29,10 +29,11 @@ audit design).
 run three levels up the amenable toolbox (invariant means,
 characters, twisted spectra), the sign-is-cone-data law with its
 binding naming caution, and the exemption clause re-pointing the
-amenable toolbox at L261's (R-b) -- and the orbit-equivalence
-blindness level: by Dye and Connes-Feldman-Weiss the quarantined
-measured dynamics sits in the unique hyperfinite class, fencing
-every orbit-equivalence-level instrument.
+amenable toolbox at L261's (R-b), since dissolved by L583 -- and the
+orbit-equivalence blindness level: by Dye and Connes-Feldman-Weiss
+the quarantined measured dynamics, passed to its natural extension,
+sits in the unique hyperfinite class, fencing every
+orbit-equivalence-level instrument.
 
 ***
 

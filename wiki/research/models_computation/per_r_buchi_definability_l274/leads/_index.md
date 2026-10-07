@@ -2,10 +2,11 @@
 name: research/models_computation/per_r_buchi_definability_l274/leads
 desc: |
   Leads of L274: the Buchi undefinability complement -- a 2026
-  preprint proving the arbitrary-step transition relation of
-  generalized Collatz maps not definable in Buchi arithmetic, the
-  external negative complement of the per-r positive result and a
-  prior-art fence for the per-r/uniform boundary.
+  preprint billed as proving the arbitrary-step transition relation
+  of generalized Collatz maps not definable in Buchi arithmetic (its
+  exact statement unaudited), the external negative complement of the
+  per-r positive result and a prior-art fence for the per-r/uniform
+  boundary.
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z

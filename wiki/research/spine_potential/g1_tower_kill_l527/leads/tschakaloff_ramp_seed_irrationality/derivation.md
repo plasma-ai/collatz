@@ -6,12 +6,13 @@ desc: |
   single Tschakaloff value, the specialized 2-adic Tschakaloff lemma
   (integer linear forms, exact valuation vs Archimedean height, the
   3^89 < 2^144 certificate), tail transport, and the DIV*-and-H1
-  membership of the family. Author-recorded; survived two independent
-  refutation cycles (evidence/verify/).
+  membership of the family. Author-recorded, tier 0; refutation-failed
+  in the first independent cycle and the blind re-review of 2026-10-02
+  (evidence/verify/). The lemma is a special case of Vaananen-Wallisser.
 tags: []
 sources: []
 created: 2026-07-30T10:25:06Z
-updated: 2026-07-30T10:37:49Z
+updated: 2026-10-07T21:31:06Z
 ---
 
 # Candidate AP-ramp irrationality proof
@@ -307,10 +308,10 @@ using \(3^5<2^8\) and \(3^4<2^8\).
 
 ### Contradiction
 
-If \(T_q(z)=u/v\in\mathbb Q\), with nonzero integers \(u,v\), then
+If \(T_q(z)=x/y\in\mathbb Q\), with integers \(x\) and \(y\neq0\), then
 
 \[
-N_n=uB_n-vA_n=v\widetilde I_n
+N_n=xB_n-yA_n=y\widetilde I_n
 \]
 
 is a nonzero integer for every \(n\). By (7)--(8),
@@ -410,10 +411,22 @@ the horn.
   arguments for four parameter triples and seven \(n\)-values each. All
   28 forms were integral, and all 28 residual valuations agreed exactly
   with (7).
-- The proof is author-recorded tier-0 lead material. It has not received
-  a fresh-context non-author audit and is not a corpus claim.
-- Literature status is unresolved. The fetched Zudilin primary is
-  Archimedean and does not state this 2-adic lemma. Other p-adic
-  q-difference literature may contain a stronger theorem, but no fetched
-  primary was hypothesis-checked here. The argument above is written
-  self-contained so that novelty is not needed for validity.
+- The proof is author-recorded tier-0 lead material and is not a corpus
+  claim. The first independent fresh-context cycle (record dated
+  2026-08-05, subject as of 2026-07-30) and the blind re-review of the
+  lead as it stood on 2026-10-02 (`evidence/verify/rereview.md`, graded
+  in `rereview_grade.md`) returned refutation-failed on §§1–4; neither
+  moved a tier. The second independent cycle under `evidence/verify/`
+  attacked the lead's growing-gap R1/R2 core, not this derivation.
+- The fetched Zudilin primary is Archimedean and does not state this
+  2-adic lemma. The lemma is nevertheless a special case of printed
+  p-adic theorems: Väänänen–Wallisser (1991), Theorem 1 at \(D=1\)
+  (page 226, read on its library card), at the paper's
+  \(q=2^{2a}/3^{2a}=Q^{-1}\) and \(p=2\), has window value
+  \(\gamma=1-\log 2/\log 3<(3-\sqrt5)/2\) and gives
+  \(T_Q(z)\notin\mathbb Q\) for every \(z\in\mathbb Q^\times\); the
+  lead's proof-route section reaches the same conclusion from the
+  Väänänen–Wallisser (1989) SATZ at \(\ell=1\). The argument above is
+  written self-contained, so validity does not rest on those imports.
+  (Corrected 2026-10-07 from "literature status is unresolved"; see
+  `literature.md`.)

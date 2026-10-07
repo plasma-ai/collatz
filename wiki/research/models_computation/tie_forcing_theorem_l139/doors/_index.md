@@ -2,9 +2,10 @@
 name: research/models_computation/tie_forcing_theorem_l139/doors
 desc: |
   Doors of L139: the refute_tie_forcing attack brief (off-grid
-  structural probes and a complete disjunct-enumeration LP search
-  for a strict per-residue-affine survivor, both executed by the
-  independent fresh-context verification; walled) and the
+  structural probes, folded into the claim's evidence grid, and a
+  complete disjunct-enumeration LP search for a strict
+  per-residue-affine survivor, reported empty by an independent
+  review of which no record is retained; walled) and the
   collapse_all_rates strengthening, walled by the machine-checked
   weakness example A(n) = n [3 | n].
 tags: []
@@ -38,8 +39,10 @@ off-grid probe failure.
 
 ***
 
-Both doors are walled: the attack program by the independent
-fresh-context verification's execution of both designs (every probe
-agrees; the LP search is empty at P = 4 and P = 8), the
+Both doors are walled: the attack program by the execution of both
+designs (the off-grid probes sit in the claim's 20-modulus evidence
+grid and every probe agrees; the LP search is reported empty at
+P = 4 and P = 8 by an independent fresh-context review of which this
+repository retains no record, so that leg warrants no tier), the
 strengthening by an explicit counterexample. Neither door conditions
 the theorem, whose proof stands on its own.

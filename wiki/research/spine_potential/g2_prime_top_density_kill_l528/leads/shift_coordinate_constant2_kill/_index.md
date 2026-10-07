@@ -15,7 +15,7 @@ research_state: closed
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-30T22:00:59Z
-updated: 2026-10-07T20:43:12Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill
@@ -34,7 +34,7 @@ constant-2 kill (frozen sections 1-3): REFUTED-AS-STATED on the
 twin-coordinate display alone — the plus-lane core (shift coordinate, renewal, exact
 sustaining set, capital formula, and the theorem excluding
 eventually constant depth 2) survived every refutation attempt.
-No tier is asserted; the lead remains tier 0.
+No tier is asserted; the lead stayed tier 0.
 
 ***
 

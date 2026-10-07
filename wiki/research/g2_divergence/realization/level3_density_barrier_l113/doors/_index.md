@@ -2,15 +2,16 @@
 name: research/g2_divergence/realization/level3_density_barrier_l113/doors
 desc: |
   Doors on L113: two open approaches -- re-emit a +1-native
-  level-3 witness at the corrected root size (>= 10748), upgrading
-  the transport-based +1 half to a second independent modelhood
-  proof; and separate levels 2 and 3 genuinely (a level-3 floor
-  above log2(191/125), or per-schedule lower bounds on rho), the
+  level-3 witness at the corrected root size (>= 10748), giving the
+  transport-based +1 half its first modelhood proof and a second,
+  transport-free proof of the +1 barrier; and separate levels 2 and
+  3 genuinely (a level-3 floor above log2(191/125), or, for
+  stationary witnesses only, per-schedule lower bounds on rho), the
   strict-rise question Remark S leaves open.
 tags: []
 sources: []
 created: 2026-07-23T22:03:06Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:25:25Z
 ---
 
 # research/g2_divergence/realization/level3_density_barrier_l113/doors

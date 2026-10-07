@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:32:23Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:27:55Z
 ---
 
 # research/spine_potential/entry_sequence_realizer_l93/doors
@@ -36,5 +36,5 @@ close each hunt.
 
 ***
 
-The three doors below hold the refutation record, the stage-2
+The three doors above hold the refutation record, the stage-2
 extension, and the open recurrence program.

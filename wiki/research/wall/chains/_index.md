@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/chains
@@ -22,10 +22,12 @@ updated: 2026-09-07T06:00:46Z
 door is the r >= 7 frontier: the finite per-r Direction-B procedure
 (V-table, very-high census, lattice and peel closure) stays cheap to
 run, but the missing piece is a uniform-in-r mechanism. First data:
-the trailing-one ladder mu_-(r+1, E+1) = 3 mu_-(r, E) + 2^E is an
-injection proved at every r whose minima preservation is unproved,
-and the very-high census grows by new top classes only (counts
-2/4/5), its boundedness unproved.
+the trailing-one ladder rho -> 3 rho + 2^E is a realization
+injection (r, E, -1) -> (r+1, E+1, -1) proved at every r; its
+minima preservation mu_-(r+1, E+1) = 3 mu_-(r, E) + 2^E holds on
+the executed censuses but is unproved, and the very-high census
+grows by new top classes only (counts 2/4/5 at r = 4/5/6), its
+boundedness unproved.
 
 [[research/wall/chains/congruence_skeleton_corner_l233/_index|congruence_skeleton_corner_l233/]]: Open questions left by L233's congruence-skeleton closure of the
 blocked corner: whether the class-agnostic cascade closes all
@@ -66,9 +68,10 @@ leaves after minting the pole p_{q,c} = -c/q as a point of Z_2. A
 consuming mechanism must anchor on one of the two poles and draw an
 integral-orbit conclusion that changes under the anchor swap
 without regenerating the letter field. Nothing has passed this bar:
-the two known exhibits (the shell order flip and the anchor-product
-law) are faithful readers of the point's location, adjudicated
-blind at port depth zero.
+both known exhibits are sigma-variant and adjudicated blind -- the
+shell order flip a faithful reader of the point's location, priced
+at port depth zero, and the anchor-product law reading only the
+product of map sign and anchor sign.
 
 ***
 

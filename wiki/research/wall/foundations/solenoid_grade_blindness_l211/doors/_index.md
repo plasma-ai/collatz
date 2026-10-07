@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:51:35Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:27Z
 ---
 
 # research/wall/foundations/solenoid_grade_blindness_l211/doors
@@ -26,7 +26,7 @@ object or mechanism is known.
 ***
 
 One dormant door and nothing else -- the walls here ARE the claim.
-The blindness theorem prices the whole abelian-algebraic category in
-one line, so there is no walled attempt to record separately; the
+The blindness theorem prices every abelian recipient M/Delta(Z[1/6])
+in one line, so there is no walled attempt to record separately; the
 single unpriced direction is the non-abelian home, kept at the same
 honest temperature as L66's twin door.

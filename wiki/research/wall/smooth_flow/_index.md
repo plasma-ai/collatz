@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/smooth_flow
@@ -32,14 +32,18 @@ modulus osc(E_h*) <= 0.000249547, below L171's certified floor, so
 the modulus is annihilable (interpolation decoration, not integer
 data). The one door asks if the infimum of osc(E[f_h]) over the
 slope-faithful family is exactly 0: the exact annihilator's Chebyshev
-truncations have geometrically decaying moduli; missing is a
-continuity lemma for the Koenigs linearizers along the family, or a
-certified rung ladder with bounds -> 0.
+truncations have float-estimated (uncertified) moduli decaying
+geometrically; missing is a continuity lemma for the Koenigs
+linearizers along the family, or a certified rung ladder with
+bounds -> 0.
 
 ***
 
 The smooth_flow family records the analytic-rigidity kill on Chamberland's real
 extension: the Koenigs connection cocycle is non-constant, so the map embeds in
 no multiplier-faithful flow and admits no interpolating semiflow. What survives
-of any smooth-rigidity route is exactly the sign of 2^A - 3^m; the family has no
-live door beyond that fence.
+of any smooth-rigidity route is exactly the sign of 2^A - 3^m. The family keeps
+one open door, L178's continuity-lemma strengthening (that the infimum of the
+connection modulus over the slope-faithful deformation family is exactly 0,
+stated and not claimed), and one dormant door, L171's two-sided enclosure of
+osc(E).

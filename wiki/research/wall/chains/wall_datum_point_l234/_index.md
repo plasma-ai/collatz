@@ -6,13 +6,14 @@ desc: |
   consuming mechanism must anchor on one of the two poles and draw an
   integral-orbit conclusion that changes under the anchor swap
   without regenerating the letter field. Nothing has passed this bar:
-  the two known exhibits (the shell order flip and the anchor-product
-  law) are faithful readers of the point's location, adjudicated
-  blind at port depth zero.
+  both known exhibits are sigma-variant and adjudicated blind -- the
+  shell order flip a faithful reader of the point's location, priced
+  at port depth zero, and the anchor-product law reading only the
+  product of map sign and anchor sign.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:31:22Z
 ---
 
 # research/wall/chains/wall_datum_point_l234

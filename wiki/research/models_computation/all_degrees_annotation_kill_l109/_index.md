@@ -4,15 +4,16 @@ desc: |
   Approaches around L109, which extends the affine annotation kill to
   fixed-modulus polynomial families of every degree. Open: killing
   finite-modulus-keyed limit representations of N_p (an incomparable
-  class, with a recorded recipe via L108 pumping and Lemma E), and
-  enriching the signature with s_p mod M or richer inputs, where no
-  proof is on record. Also kept: the executed adversarial
+  class; a recipe via L108 pumping and Lemma E is recorded, still
+  owing the step that keeps the pumped words in one signature cell).
+  Dormant: enriching the signature with s_p mod M or richer inputs,
+  where no proof is on record. Walled: the adversarial
   re-verification program (certificate re-verification, engine
   re-derivation, existence search).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:25:26Z
 ---
 
 # research/models_computation/all_degrees_annotation_kill_l109

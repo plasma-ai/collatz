@@ -3,8 +3,8 @@ name: research/g2_divergence/ks_mass_closing_composite_l565/doors
 desc: |
   The composite's honest gaps as doors: the composed write-up
   (G1), the up-window tail past the exact-certificate range (G2),
-  the Lemma ST statement import (G3), and the threshold/convention
-  pin (G4).
+  the missing Lemma ST statement (G3, a mint since the import is
+  dead as posed), and the threshold/convention pin (G4).
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
@@ -53,15 +53,20 @@ at any exponent c < 1, or one certificate covering every level.
 The four doors are the claim's gap inventory G1-G4, carried
 exactly as the composition names them; G5 (what the composite does
 not establish) is scope prose on the claim page, not an approach. The
-write-up door is the gate: G4 closes with it, G3 closes by the
-source-statement import rather than at the write-up, and G2 is the
-one leg that needs new mathematics or new certificates.
+write-up door is the gate: G4 closes with it. G3 does not close at
+the write-up: no source statement of Lemma ST is reachable, so the
+import is dead as posed and the door closes only by minting ST --
+stating and proving the per-window dwell charge on the census class
+(the
+[[research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_import_verdict/_index|lemma_st_import_verdict]]
+lead). G2 and G3 are the legs that need new mathematics (G2, or new
+certificates covering every level).
 
 Two further scope-audit gaps -- the domination-residue hypothesis
-wording and the exit-band strip -- are candidates for door status.
-They stay recorded on the scope-audit forensics (the
+wording and the exit-band strip -- were named as candidates for door
+status. Neither the
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/st_free_charge_financing/_index|st_free_charge_financing]]
-route and the
+route nor the
 [[research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_statement_absence/_index|lemma_st_statement_absence]]
-lead) pending their evidence legs; whether they become doors is
-decided when those legs land.
+lead records either gap or an evidence leg for it, so they stand as
+names only, not doors.

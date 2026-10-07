@@ -6,11 +6,11 @@ desc: |
   twin-coordinate display alone — the plus-lane core (shift coordinate, renewal, exact
   sustaining set, capital formula, and the theorem excluding
   eventually constant depth 2) survived every refutation attempt.
-  No tier is asserted; the lead remains tier 0.
+  No tier is asserted; the lead stayed tier 0.
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z
-updated: 2026-08-05T00:00:00Z
+updated: 2026-10-07T21:30:18Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/verification_record
@@ -39,7 +39,7 @@ bullet; nothing else on the card consumes a twin coordinate.
 ## No tier asserted
 
 The pass asserts no tier move; this record makes none either. The lead
-remains tier 0, author-recorded, its per-clause rungs exactly as the card
-states them. The plus-lane core's survival recorded here is one independent
-adversarial cycle — a tier assertion belongs to the lead's own standing under
-the tier rules, never to this record.
+stayed tier 0, author-recorded, its per-clause rungs exactly as the card
+then stated them. The plus-lane core's survival recorded here is one
+independent adversarial cycle — a tier assertion belongs to the lead's own
+standing under the tier rules, never to this record.

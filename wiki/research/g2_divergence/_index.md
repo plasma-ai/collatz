@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/g2_divergence
@@ -200,13 +200,14 @@ inputs, full all-live level-1 realization and the separate
 Perron/exponent problems.
 
 [[research/g2_divergence/ks_mass_closing_composite_l416/_index|ks_mass_closing_composite_l416/]]: Research around L416, the KS-mass closing composite (refuted as
-written on a bookkeeping predicate; its core continues as L565).
-Its gaps G1--G4 are kept as doors: the composed write-up, the
-up-window tail past j = 100000, Lemma ST's scope, and the threshold
-pin. The volume-register reading of the tail (window classes as
-Haar tubes, per-level caps as sub-duplication statements) and the
-plus-side linear-cone occupancy reformulation are recorded with
-their probes, author-recorded at tier 0.
+written on a bookkeeping predicate; its successor L565 was itself
+refuted as stated and carries only a conditional KS-mass cashing
+lemma). Its gaps G1--G4 are kept as doors: the composed write-up,
+the up-window tail past j = 100000, Lemma ST's scope, and the
+threshold pin. The volume-register reading of the tail (window
+classes as Haar tubes, per-level caps as sub-duplication
+statements) and the plus-side linear-cone occupancy reformulation
+are recorded with their evidence, author-recorded at tier 0.
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/_index|ks_mass_closing_composite_l565/]]: Research around L565, the conditional KS-mass cashing lemma: what
 would discharge its five hypotheses. Doors keep gaps G1--G4: composed
@@ -217,30 +218,31 @@ with graved census leg, (DECAY) via carry flatness, within-budget walk
 bound) or reformulate the strip face (plus-side cone occupancy); all
 author-recorded, tier 0.
 
-[[research/g2_divergence/realization/_index|realization/]]: The realization family: barriers to realizing favorable congruence
-data as actual orbits -- the full-window subtree barrier, shunt-ray
-realization, the level-2 and level-3 density barriers, and the joint
-involution showing one negation symmetry acts identically across three
-formalisms. Together they fence what residue-class data can certify
-about the tree of 1; open is a realization mechanism reading more than
-residue classes.
+[[research/g2_divergence/realization/_index|realization/]]: The realization family: synthetic models and exact subsystems that
+bound what congruence-counting data can certify -- the full-window
+subtree barrier, shunt-ray realization, the level-2 and level-3
+density barriers, and the joint involution carrying one negation
+symmetry compatibly across three formalisms. Open on the child
+pages: deeper windows, the (viii)-enriched and value-equality gaps,
+the +1-native level-3 witness and the strict level-2/3 rise.
 
 [[research/g2_divergence/z/_index|z/]]: The z family, the G2'-Z lane: the all-scale continued-fraction (CF)
 lock on divergent schedules and the program for splicing its per-face
 verdicts into a closure of the top-density horn -- critical-line
 residue routing, the ZK fence sentence, the rotation-constant budget,
 and the partial closing theorem killing the canonical mechanical word.
-Open: the full-family leg, the rotation-constant bound, and
-verification of the spliced pieces.
+Open: the full-family leg, rung availability beyond the certified
+ladder, and verification of the spliced pieces.
 
-[[research/g2_divergence/zeta/_index|zeta/]]: The zeta family, the realization zeta function: which positive-sector
-parity words are realized (chi-completeness through the rotation
+[[research/g2_divergence/zeta/_index|zeta/]]: The zeta family, the realization zeta function: which words are
+realized by positive cycles (chi-completeness through the rotation
 identity), the realized-zeta atomicity and determinant identity
 encoding the census, the truncated explicit formula whose only
 sign-consuming term is the atom side's positivity bit, and the
 explicit-formula reduction's window landing. Cycle and realization
-questions as exact 2-adic bookkeeping; open is turning the positivity
-bit into an exclusion.
+questions as exact 2-adic bookkeeping; open are the quantitative
+bounds the exact identities leave, and no recorded route turns the
+positivity bit into an exclusion.
 
 ***
 

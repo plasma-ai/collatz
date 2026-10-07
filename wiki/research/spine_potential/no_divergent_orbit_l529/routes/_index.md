@@ -6,13 +6,16 @@ desc: |
   prosecutes the pd ledger on the tower horn and the DIV KS-mass
   and CARRY coset boards on the bounded-depth horn, and the same
   assembly recombines them; five held links, five gaps, and the
-  DIV/CARRY-to-H2 interface named rather than assumed. Beside it,
-  the three-cell partition reformulation removes the tameness
-  vocabulary from the target's statement.
+  DIV/CARRY-to-H2 interface named rather than assumed, narrowed to
+  a tier-0 face freeze plus a reading choice. Beside it, the
+  three-cell partition reformulation removes the tameness
+  vocabulary from the target's statement, with a deep-entry budget
+  on its bare cells, an occupancy-ceiling ladder on the sub-linear
+  score band, and the residual-region value chart.
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-09-18T01:08:28Z
+updated: 2026-10-07T21:29:16Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes

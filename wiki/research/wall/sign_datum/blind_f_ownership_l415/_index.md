@@ -5,14 +5,15 @@ desc: |
   strength and replaces the smuggling criterion by checkable syntactic
   criteria, author-recorded (tier 0). The one record here is negative:
   six proposals claiming sign consumption on the mu-/V-table terrain
-  (compilers, amortizers, rule escalation, membership kernels,
-  anti-invariants) -- five killed as relabel-equivariant at the
-  claimed consumption point, one parked as an already-closed shape --
-  each with its reopening condition.
+  (the mu compiler, the tropical/Perron amortizer, proof-rule
+  escalation, the membership kernel, sign-split invariant objects,
+  and the complex-conjugation anti-invariant) -- five killed against
+  the certified record or a misquoted premise, one parked as an
+  already-closed shape -- each with its reopening condition.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:39Z
 ---
 
 # research/wall/sign_datum/blind_f_ownership_l415

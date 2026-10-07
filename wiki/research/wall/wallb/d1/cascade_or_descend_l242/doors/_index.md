@@ -25,5 +25,5 @@ nontrivial-cycle orbits.
 ***
 
 The single door is the residual object itself; the density
-band above delta*_B is fenced on the
+band above delta*_B is a separate open door on the
 [[theory/wall/wallb/d1/L241_prepayment_ledger/_index|L241]] side.

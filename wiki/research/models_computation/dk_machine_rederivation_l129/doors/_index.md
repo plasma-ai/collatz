@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:33:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:24:55Z
 ---
 
 # research/models_computation/dk_machine_rederivation_l129/doors
@@ -36,8 +36,12 @@ by re-running, not by authority.
 
 ***
 
-Two doors stand on this claim: the refutation program (walled — every
-designed attack prong is re-authored as a permanent evidence leg and
-re-runs green) and the algebra-free anchoring gap (open — a genuinely
-algebra-independent route past the certified small-k band does not
-exist yet).
+Two doors stand on this claim: the refutation program (walled — the
+trichotomy prong is Step 1 of the proof, and the inventory recount, the
+straddle-and-lift probes, the minimality and stability scans and the
+mutation probes are permanent evidence legs that re-run green; the probes
+sample every 511th class at k = 17, 18 for (3, +1) rather than every
+class, and of the four corruptions the program names only the accept-bit
+flip is among the three mutation legs) and the algebra-free anchoring gap
+(open — no algebra-independent route past the certified small-k band is
+known).

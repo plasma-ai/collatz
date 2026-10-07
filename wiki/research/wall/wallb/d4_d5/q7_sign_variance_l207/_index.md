@@ -6,13 +6,14 @@ desc: |
   every r): reading the letter as a 2-adic point coordinate
   e(v) = v_2(v + c/q), the distance to the map's odd pole, and asking
   whether the dichotomy instantiates a point-fixed truth flip. The flip
-  question graduated to L208, which proves it with the point held fixed;
-  pushing the coordinate reading beyond the flip belongs to the
-  flip-atom rows L255-L258.
+  question graduated to L208, which proves a flip with the point held
+  fixed at p_3 = -1/3 (q = 3); the q = 7 dichotomy moves its pole under
+  the sign swap and does not by itself qualify. Pushing the coordinate
+  reading beyond the flip belongs to the flip-atom rows L255-L258.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:36:36Z
 ---
 
 # research/wall/wallb/d4_d5/q7_sign_variance_l207

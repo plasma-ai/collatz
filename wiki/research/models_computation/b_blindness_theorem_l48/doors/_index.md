@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:43:53Z
-updated: 2026-10-07T20:15:08Z
+updated: 2026-10-07T21:25:03Z
 ---
 
 # research/models_computation/b_blindness_theorem_l48/doors
@@ -32,7 +32,7 @@ claims wearing the b-blind tag.
 
 ***
 
-Two doors, both dormant: **mirror_scope** fences this page's
+Two doors, both dormant: **mirror_scope** fences L48's
 counting-structure blindness from the certificate-level kill on the
 spine side and holds the construction-by-construction audit program;
 **threshold_layer** maps where the additive sign genuinely enters

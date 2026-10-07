@@ -2,8 +2,9 @@
 name: research/wall/value_floors/blindness_boundary_l310
 desc: |
   L310 names the reader classes, reduces coast-cone geometry to the
-  lag sequence, localizes the coast test to a window of width
-  ceil(3M/2) - 1, and leaves anchor-stream functionals open.
+  lag sequence, localizes the coast test under depth cap M to a window
+  of width ceil(3M/2) - 1, and names anchor-stream functionals as the
+  residual hunt space.
   The doors: re-deriving the two consumed column-blindness verdicts
   (coast rows column-invisible in the committed table shape; the small-r
   column covers zero climb debt), which scope the class-C kill, and the
@@ -12,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:34:36Z
 ---
 
 # research/wall/value_floors/blindness_boundary_l310

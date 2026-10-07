@@ -2,7 +2,7 @@
 name: research/spine_potential/garcia_tal_floor_l683
 desc: |
   Consequences drawn from L683, the convergent reciprocal sum along
-  any divergent positive T-orbit. One lead so far: the super-linear
+  any divergent positive T-orbit. One lead: the super-linear
   growth corollary, combining full-orbit reciprocal summability with
   orbit injectivity to show that a divergent orbit's sorted values
   satisfy y_n/n -> infinity (counting function o(X)). A counting
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:28:44Z
 ---
 
 # research/spine_potential/garcia_tal_floor_l683

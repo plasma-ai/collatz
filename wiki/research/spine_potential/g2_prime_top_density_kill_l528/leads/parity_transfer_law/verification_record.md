@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z
-updated: 2026-08-05T00:00:00Z
+updated: 2026-10-07T21:29:15Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/parity_transfer_law/verification_record
@@ -37,7 +37,11 @@ premise-bearing, the live rows read at the pass were L146 and L147 (proved,
 then tier 1), L260 and L261 (proved, then tier 2), and L683 (proved, read
 tier 1 on 2026-08-05), none stale at that revision; L34 is the ghost
 identification target, and L528 is the open target, not a premise. No
-load-bearing citation sat below tier 1 at that revision.
+load-bearing citation sat below tier 1 at that revision. Those tiers are
+the ones read at the pass, not current standing: the ledger as read on
+2026-10-07 carries L146, L147, L260, L261 and L683 as proved at tier 0.
+The verdict is unaffected, since the transfer proof consumes none of
+them.
 
 ## No tier asserted
 

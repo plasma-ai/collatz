@@ -4,15 +4,16 @@ desc: |
   The sigma-variant question left open by the M1-M5 classification of
   the Tao-2019 mechanism: whether the full argument's exceptional-set
   structure -- value barriers, f(N)-thresholds, fine 3-adic offset
-  statistics -- admits a refinement that distinguishes the 3x-1 twin,
-  undecided by mechanism-level blindness. A sigma reader could live in
-  mod-3 value data coupled to nu-parity; any candidate must read
-  order-coupled value data outside the cylinder + v_2 + |n| grammar and
-  survive the affine collapse.
+  statistics -- admits a refinement that distinguishes the 3x-1 twin.
+  Mechanism-level blindness would not decide it, and L302 (stale) does
+  not warrant even that verdict: its M4 leg awaits a joint-invariance
+  bridge. A sigma reader could live in mod-3 value data coupled to
+  nu-parity; any candidate must read order-coupled value data outside
+  the cylinder + v_2 + |n| grammar and survive the affine collapse.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/wallb/d4_d5/tao_mechanism_l302
@@ -23,7 +24,8 @@ updated: 2026-09-05T00:54:50Z
 whether the full argument's exceptional-set structure (value
 barriers, f(N)-thresholds, fine 3-adic offset statistics) admits
 a refinement that distinguishes the twin, which mechanism-level
-blindness does not decide.
+blindness would not decide; L302's own blindness verdict awaits
+its M4 joint-invariance bridge.
 
 ***
 

@@ -4,8 +4,9 @@ desc: |
   Doors of L323: the s5 theory program (the admitted instrument's
   open lane -- descent, validity, connector re-acquisition; first
   act the pre-payment ledger) and the TQ7 intermediate face (the
-  graded staircase of 2-adic classes responding strictly between
-  the two faces; absorption unthreatened a fortiori).
+  graded staircase of 2-adic classes whose response lower bounds lie
+  strictly between the two faces; absorption unthreatened a
+  fortiori).
 tags: []
 sources: []
 created: 2026-07-23T23:50:52Z

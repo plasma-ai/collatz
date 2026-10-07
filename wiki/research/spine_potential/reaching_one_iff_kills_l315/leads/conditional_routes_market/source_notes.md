@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:25:41Z
-updated: 2026-10-07T13:39:38Z
+updated: 2026-10-07T21:33:00Z
 ---
 
 # Source audit for the conditional-routes market
@@ -70,7 +70,9 @@ by the odd unit \(m\) does not change its \(2\)-adic valuation.
 - Held primary:
   `library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf`.
 
-Theorem 1.1: if \(\Gamma\leq (K^\times)^n\) has rank \(r\), the equation
+Theorem 1.1: if \(K\) is an algebraically closed field of characteristic
+\(0\), \(\Gamma\leq (K^\times)^n\) has finite rank \(r\) and the
+coefficients \(a_i\) are nonzero, the equation
 
 \[
  a_1x_1+\cdots+a_nx_n=1,\qquad x\in\Gamma,
@@ -142,8 +144,9 @@ other than \(-1\) and the squares there are constants \(c_a>0\) and
 \(c_a\,x/(\log x)^2\) primes \(p\) with \(x<p<2x\) and \(p\nmid a\) have
 \(\operatorname{ord}_p(a)=p-1\).  The interval is open at both ends and no
 density is claimed.  The remark after the proof (page 8) says that for
-\(a=2\) the constants and the threshold are absolute, through the
-progression \(p\equiv5\pmod 8\) with \(p-1=4rQ\); no value is displayed.
+\(a=2\) the constants are absolute, through the progression
+\(p\equiv5\pmod 8\) with \(p-1=4rQ\), and Proposition 2.2's base-2 clause
+(page 6) gives an absolute threshold for \(x\); no value is displayed.
 The card's read status: claims checked for Theorem 1.1, Theorem 1.2
 (a common zero-free width \(10^{-6}\) for finite-order Hecke
 \(L\)-functions of cyclotomic fields containing the 12th roots of unity),

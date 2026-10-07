@@ -2,17 +2,17 @@
 name: research/wall/adelic
 desc: |
   The adelic family: the wall stated place by place -- the ledger of R =
-  2^N 3^{-K} - 1 spends the places 2 and 3 exactly once per word, the
+  2^N 3^{-K} - 1 spends the places 2 and 3 in full per word, the
   dichotomy theorem with its certified void and the halo law tie 2-adic
   valuation to word agreement, anti-collision at the place 2 makes the
   ultrametric half exact, and deep agreement forces genuine cycles.
   Consequence: irrationality-measure improvements and linear forms in
-  logarithms cannot supply, for the wedge, what the spent places already
-  fix.
+  logarithms gain nothing for per-word exclusion at the wedge, since the
+  frame never needs a lower bound on Lambda; open are the wild places.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/adelic
@@ -30,10 +30,10 @@ outside both walls.
 
 [[research/wall/adelic/anti_collision_place_two_l220/_index|anti_collision_place_two_l220/]]: Counting with L220's anti-collision law (same-stratum word sums
 collide 2-adically exactly as the words do). The one recorded road,
-an L2 proof that no admissible word's residue lands in the
+an L^2 proof that no admissible word's residue lands in the
 integrality window, is walled by Parseval: injectivity pins the
 residue distribution's second moment at the random-injection value,
-so pairwise 2-adic data fixes only the L2 mass, and a
+so pairwise 2-adic data fixes only the L^2 mass, and a
 plus-or-minus-one count difference needs phase data no 2-adic law
 supplies. The (24, 15) census is the measured instance.
 
@@ -44,12 +44,12 @@ four obstructions (places 2 and 3 spent per word, no wild
 word-statistic law, counting far below cancellation technology, the
 sign duty), the sufficient Form C variants, and the g(A)
 bit-position target. Dormant: sharpening the corner slack from
-~26.55 to ~6.53 bits via L239's certified window row.
+~26.55 to ~6.52 bits via L239's certified window row.
 
 [[research/wall/adelic/halo_law_l219/_index|halo_law_l219/]]: L219's halo law reads the 2-adic valuation of the cycle-equation
 discrepancy as a word-agreement length. Open: an analog at a wild
-prime p >= 5 -- run- and block-statistic rules are killed at p = 5
-by a same-cell pair and machine-refuted for every p <= 59, open
+prime p >= 5 -- run-multiset rules are killed at p = 5 by a
+same-cell pair and machine-refuted for every wild p <= 59, open
 beyond. Walled: deciding cycle existence from halo data at any fixed
 depth, as identical depth-s packages can carry opposite cycle truth.
 A lead reads Chim's two-logarithm bound as a per-prime cap
@@ -58,8 +58,11 @@ v_p(2^A - 3^K) <= C(p) log max(A, K).
 ***
 
 The adelic family states the wall place by place: the ledger of R = 2^N 3^{-K} -
-1 spends the places 2 and 3 exactly once per word, the dichotomy theorem and
-halo law tie 2-adic valuation to word agreement, and deep agreement forces
-genuine cycles. The consequence is that irrationality-measure improvements and
-linear forms in logarithms cannot supply, for the wedge, what the spent places
-already fix.
+1 spends the places 2 and 3 in full per word, the dichotomy theorem and halo law
+tie 2-adic valuation to word agreement, and deep agreement forces genuine
+cycles. The consequence is that irrationality-measure improvements and linear
+forms in logarithms gain nothing for per-word exclusion at the wedge, since the
+residue frame never needs a lower bound on Lambda. Ensemble arguments lie
+outside that per-word wall (pairwise 2-adic counting is walled separately, by
+Parseval on L220's door), and the wild places p >= 5 carry the family's open
+doors.

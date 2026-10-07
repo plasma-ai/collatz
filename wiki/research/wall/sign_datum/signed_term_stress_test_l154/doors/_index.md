@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:07:18Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:39Z
 ---
 
 # research/wall/sign_datum/signed_term_stress_test_l154/doors
@@ -26,8 +26,8 @@ input.
 
 ***
 
-One open door: the input families the stress test leaves genuinely
-untested. The universal candidate is refuted -- the cycle-exclusion
+One open door: the input families the stress test leaves standing
+or untested. The universal candidate is refuted -- the cycle-exclusion
 family already reads every channel the term carries -- so what
 remains is typed: the m-aware margin-floor grade, the verified floor
 V, and the windowed-format channel, each recorded as an input family

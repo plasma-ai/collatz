@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-21T05:28:23Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528
@@ -20,21 +20,24 @@ updated: 2026-09-21T05:28:23Z
 [[research/spine_potential/_index|..]]
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/_index|doors/]]: The top-density front's ranked ways in, per the DIV/CARRY
-working decomposition: the KS-mass composite door, discharged --
-the DIV face closes on the recorded L683 + L325(e) composition
-(post_floor_residual) -- then the CARRY four-gap reduction, the
+working decomposition: the KS-mass composite door, dormant and
+superseded -- the DIV face closes on the recorded L683 + L325(e)
+composition (post_floor_residual) -- then the CARRY four-gap reduction, the
 coset-minimum center gate, the zeta splice with its named
 remaining obligations, and the parity and stabilization programs
 on the corner class; beside them two dormant backlogs of
 unexplored approaches and one walled door.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|leads/]]: Leads of L528: forty-eight on the shelf -- forty-four open, four
-dead on record (the E-steady coset-minimum transposition, the H2
-flat/spike split, the Hecke diagonal-path rigidity, the refill
-supply census). The open ground spans coordinate frames and
-dictionaries, band/tape transfer and complexity instruments,
-reformulations and routing laws, conditional riders, and fences,
-censuses, imports, and baselines recorded against re-derivation.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|leads/]]: Leads of L528: forty-eight on the shelf -- forty open and eight
+closed (five refuted: the E-steady coset-minimum transposition, the
+H2 flat/spike split, the Hecke diagonal-path rigidity, the refill
+supply census, the reset-toll ceiling; two resolved: the even-bank
+ledger cap, the shift-coordinate constant-2 kill; one stub folded
+into band_to_digit_transfer). The open ground spans coordinate
+frames and dictionaries, band/tape transfer and complexity
+instruments, reformulations and routing laws, conditional riders,
+and fences, censuses, imports, and baselines recorded against
+re-derivation.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/_index|routes/]]: End-to-end maps and reformulation routes toward the G2' kill (L528):
 the DIV/CARRY face split at the cofinal-tameness clock (the map of

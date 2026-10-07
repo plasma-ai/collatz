@@ -5,14 +5,15 @@ desc: |
   run three levels up the amenable toolbox (invariant means,
   characters, twisted spectra), the sign-is-cone-data law with its
   binding naming caution, and the exemption clause re-pointing the
-  amenable toolbox at L261's (R-b) -- and the orbit-equivalence
-  blindness level: by Dye and Connes-Feldman-Weiss the quarantined
-  measured dynamics sits in the unique hyperfinite class, fencing
-  every orbit-equivalence-level instrument.
+  amenable toolbox at L261's (R-b), since dissolved by L583 -- and the
+  orbit-equivalence blindness level: by Dye and Connes-Feldman-Weiss
+  the quarantined measured dynamics, passed to its natural extension,
+  sits in the unique hyperfinite class, fencing every
+  orbit-equivalence-level instrument.
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:25:03Z
 ---
 
 # research/models_computation/b_blindness_theorem_l48/leads
@@ -46,7 +47,7 @@ carrying the cone-data law with its naming caution, the G0/G2'
 admissibility split, and the two-sign Krasikov-Lagarias LP probe.
 The orbit-equivalence blindness level -- the brick's fourth level
 at citation grade: Dye and Connes-Feldman-Weiss place the
-quarantined measured dynamics in the unique hyperfinite
-orbit-equivalence class, so every instrument factoring through
-measured orbit equivalence is structurally blind, and only cone
-data and pointwise integrality survive.
+quarantined measured dynamics, passed to its natural extension, in
+the unique hyperfinite orbit-equivalence class, so every instrument
+factoring through measured orbit equivalence is structurally blind,
+and only cone data and pointwise integrality survive.

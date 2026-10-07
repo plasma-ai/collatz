@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T08:52:22Z
-updated: 2026-07-31T08:52:22Z
+updated: 2026-10-07T21:35:31Z
 ---
 
 # The degree-two carry-form decision
@@ -159,7 +159,9 @@ the counting constraint \(\sum K_i=K\) *is* the fiber, already spent.)
 > proof.)
 
 > **VERDICT (independent verification, refuted-as-stated — the
-> dimension clause only).** Theorem D's opening dimension formula is
+> dimension clause only; Subject 1 of the five-subject batch report at
+> `evidence/verify/report.md`, on the page as it stood on 2026-07-31).**
+> Theorem D's opening dimension formula is
 > false over the composite modulus: at the in-domain cell
 > \((K,A)=(4,8)\), \(N=\Delta=175\), the space of quadratic
 > coefficients vanishing on the projection is
@@ -171,9 +173,13 @@ the counting constraint \(\sum K_i=K\) *is* the fiber, already spent.)
 > Smith normal form. **The vacuity warning — the clause the corpus
 > actually consumes (the empty-\(Z\) unfalsifiability of witness
 > searches and the pricing rule) — SURVIVED the same pass**, as did
-> the universal collapse (§2), Lemma A, E/E′, Theorem F (§5, "no
-> smuggled premise, no field assumption"), and G/H under the
-> \(K\le A-2\) fence. Verification pending acceptance; no tier is
+> the universal collapse (§2), Lemma A, the three-carry interpolation,
+> Theorem B, Corollary C, the Hamming-slice classification under its
+> \(K\le A-2\) fence, A′, G, H, E/E′ and Theorem F (§5, "no
+> smuggled premise, no field assumption"). The same pass noted that
+> §7's "spends nothing at the sign" holds for homogeneous quadratics
+> and the wall constructions, not for mixed linear-plus-quadratic
+> forms. Verification pending acceptance; no tier is
 > asserted. Secondary note from the same pass: §10's "exact
 > arithmetic" blanket overstates one corner-gap leg computed in
 > 80-digit Decimal (an exact-Fraction certificate covers the same
@@ -309,9 +315,10 @@ interpolation leg would need new (cell-dependent) input.
 ## 7. Sign-site and twin accounting
 
 The affine \(+1\) enters exactly through the carries \(X_i\), which
-vanish for the homogeneous map; quadratic forms are even under the
-twin's sign flip \(S_-=-S_+\), so the class spends nothing at the
-sign. The walls here exclude no words and owe no twin-spend; any
+vanish for the homogeneous map; homogeneous quadratic forms are even
+under the twin's sign flip \(S_-=-S_+\) (mixed linear-plus-quadratic
+forms are not), and the universal-wall and Theorem E constructions are
+sign-blind, so the class's walls spend nothing at the sign. The walls here exclude no words and owe no twin-spend; any
 attempt to use a universal-class congruence as an exclusion is
 twin-transportable and pre-killed (the twin cells \((2,3)\), \((7,11)\)
 are inhabited). Corollary C's no-wrap hypothesis is corner-specific
@@ -363,7 +370,8 @@ elementary and no literature novelty is claimed for it.
 
 ## 10. Evidence
 
-All engines are stdlib-only, exact integer/Fraction arithmetic, and
+All engines are stdlib-only and exact integer/Fraction arithmetic,
+except `main.py`'s corner no-wrap leg in 80-digit Decimal, and
 take an output directory argument; each writes `report.json` and
 prints `checks=<n> failures=0` then `status=pass`.
 

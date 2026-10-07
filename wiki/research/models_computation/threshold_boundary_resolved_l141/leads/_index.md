@@ -6,13 +6,14 @@ desc: |
   schema v1, schema v2) terminating at the same growing-modulus
   frontier, one mechanism under the kills, one discharge interface
   (L24), and the crosswalk that would make kills transport -- and
-  the tame/wild dichotomy -- the (GM) fence matched to Kohl's
-  published tame/wild divide for residue-class-wise affine
-  mappings, the existing toolbox for the surviving regime.
+  the tame/wild dichotomy -- the (GM) fence proposed as matching
+  Kohl's published tame/wild divide for residue-class-wise affine
+  mappings, whose tameness theory is the candidate toolbox for the
+  surviving regime.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T10:40:48Z
+updated: 2026-10-07T21:27:31Z
 ---
 
 # research/models_computation/threshold_boundary_resolved_l141/leads
@@ -45,7 +46,8 @@ four-formalism identification of the (GM) frontier, the shared
 mechanism under the kills, the L24 discharge interface that makes a
 single frontier theorem move four door inventories, and the crosswalk
 upgrade that would make kills transport between the certificate
-languages. The tame/wild dichotomy: the (GM) fence matched to Kohl's
-published tame/wild divide for residue-class-wise affine mappings --
-literature as tier-0 context -- pricing the regime every surviving MS
-boundary must inhabit.
+languages. The tame/wild dichotomy: the (GM) fence proposed as
+matching Kohl's published tame/wild divide for residue-class-wise
+affine mappings -- literature as tier-0 context, a correspondence the
+lead itself may yet kill at the definitions -- pricing the regime
+every surviving MS boundary must inhabit.

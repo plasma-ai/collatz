@@ -7,12 +7,12 @@ desc: |
   reversal, spine certificate mirror), which must carry the affine
   prefix identity and explain the exceptional-point asymmetry; and the
   walled attack surface at the exceptional-class boundary, where a prose
-  clause once fell and the repaired law survived a full independent
-  attack.
+  clause once fell and the repaired law is described as having survived
+  a full independent attack, of which no record is retained.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/models_computation/negation_pairing_law_l70
@@ -21,10 +21,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/models_computation/negation_pairing_law_l70/doors/_index|doors/]]: Doors of L70: the walled refutation program on the
 exceptional-class boundary (the one clause an independent attack
-ever felled, repaired, and the repaired law's survived attack
-surface), and the open program for a joint theorem-grade negation
-statement across the four recorded presentations of the
-conjugation.
+is described as having felled, repaired, and the attack surface
+the repaired law is described as having survived, with no record
+of either attack retained), and the open program for a joint
+theorem-grade negation statement across the four recorded
+presentations of the conjugation.
 
 ***
 

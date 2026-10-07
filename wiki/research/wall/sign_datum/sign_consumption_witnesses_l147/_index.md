@@ -7,12 +7,12 @@ desc: |
   flips S_cyc at q in {3, 5}. Two doors sharpen the witnesses: whether
   the odd-root distinct-chain window holds on the fiber {q : q - 1 a
   2-power}, where the family witness degenerates (open; searches at q
-  in {3, 5, 9, 17} find none), and whether M_{7,-1} has any cycle,
-  witnessing S_cyc's flip at q = 7.
+  in {3, 5, 9, 17} find no violation), and whether M_{7,-1} has any
+  cycle, witnessing S_cyc's flip at q = 7.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:33:02Z
 ---
 
 # research/wall/sign_datum/sign_consumption_witnesses_l147

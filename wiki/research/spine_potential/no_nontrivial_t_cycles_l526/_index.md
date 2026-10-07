@@ -7,12 +7,14 @@ desc: |
   full modulus Delta = 2^A - 3^K or a finite floor raise; other doors
   ask for uniform-in-m arithmetic consuming Delta > 0 beyond the
   proved barrier theorems, record the p >= 5 isometry wall, and hold
-  recorded walls and untested leads; the leads pursue group-theoretic
-  reformulations.
+  recorded walls and untested leads; the leads record the corner
+  checks' measured costs, full-modulus reformulations, residual-cell
+  statistics, and the group-theoretic reading in Kohl's
+  class-transposition group.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:29:16Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526
@@ -46,6 +48,6 @@ These approaches concern [[theory/spine_potential/L526_no_nontrivial_t_cycles/_i
 The claim card owns its precise statement, proof or refutation, evidence, and
 verification standing. This collection retains useful observations, candidate
 constructions, and obstructions; each entry states its own support and limits.
-The area's own research collections sit in
+The cycle front's own research collections sit in
 [[research/g0_cycles/_index|research/g0_cycles]] and its precise claims in the
 [[theory/g0_cycles/_index|g0_cycles theory chapter]].

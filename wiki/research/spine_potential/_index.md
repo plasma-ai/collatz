@@ -6,13 +6,13 @@ desc: |
   symbol-reading gauges (trailing-ones chains, the excursion at 105 mod
   128), the entry-sequence line (germ-channel lock-in, the Syracuse
   wedge price, the negation mirror), the Garcia-Tal floor, and the
-  attack collections for the open kills L526 (cycles), L527 (tower),
-  L528 (top density), and L529 (divergence), jointly equivalent to the
-  conjecture by L315.
+  attack collections for the open kills L526 (cycles), L527 (tower)
+  and L528 (top density), jointly equivalent to the conjecture by L315,
+  and for L529 (divergence), equivalent to L527 and L528 jointly.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-17T20:07:56Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/spine_potential
@@ -55,7 +55,7 @@ identities, fences, censuses, and dead ends; the routes hold the
 ranked sketches.
 
 [[research/spine_potential/garcia_tal_floor_l683/_index|garcia_tal_floor_l683/]]: Consequences drawn from L683, the convergent reciprocal sum along
-any divergent positive T-orbit. One lead so far: the super-linear
+any divergent positive T-orbit. One lead: the super-linear
 growth corollary, combining full-orbit reciprocal summability with
 orbit injectivity to show that a divergent orbit's sorted values
 satisfy y_n/n -> infinity (counting function o(X)). A counting
@@ -94,8 +94,8 @@ tower horn (L527) and the bounded-depth horn (L528) separately; the
 cross-horn map records that chain's held links and five gaps, and the
 three-cell partition restates the target without tameness vocabulary.
 Plus equivalent reformulations (score dichotomy, Bellman and
-record-jump forms, strengthened Garcia-Tal), floors on the divergence
-cells, and dead ends.
+record-jump forms), a strengthened Garcia-Tal occupancy ceiling,
+floors on the divergence cells, and dead ends.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/_index|no_nontrivial_t_cycles_l526/]]: Approaches to excluding nontrivial T-cycles (L526, open). The main
 line works the m = 92 corner cell that the cycle equation and the
@@ -103,8 +103,10 @@ Hercher ladder leave open, seeking an oriented comparison at the
 full modulus Delta = 2^A - 3^K or a finite floor raise; other doors
 ask for uniform-in-m arithmetic consuming Delta > 0 beyond the
 proved barrier theorems, record the p >= 5 isometry wall, and hold
-recorded walls and untested leads; the leads pursue group-theoretic
-reformulations.
+recorded walls and untested leads; the leads record the corner
+checks' measured costs, full-modulus reformulations, residual-cell
+statistics, and the group-theoretic reading in Kohl's
+class-transposition group.
 
 [[research/spine_potential/reaching_one_iff_kills_l315/_index|reaching_one_iff_kills_l315/]]: Approaches to the three-kill decomposition L315: the cycle, tower,
 and top-density fronts as doors into L526, L527, and L528; three
@@ -113,7 +115,7 @@ descent, integrality floor) sharing one cycle clause; keyhole and
 tape-coordinate restatements of the conjecture; and leads that
 classify no-go mechanisms and conditional external inputs. All of it
 is tier-0 research that inherits nothing from the equivalence's
-own standing (kernel-proved, tier 0).
+own standing (kernel-proved, tier 2).
 
 [[research/spine_potential/renormalized_value_identity_l92/_index|renormalized_value_identity_l92/]]: Approaches around L92's renormalized value identity: the dormant
 all-window sharpening (strengthen the prefix-band hypothesis to every
@@ -141,11 +143,12 @@ rediscovery.
 
 [[research/spine_potential/schema_v2_reduction_l38/_index|schema_v2_reduction_l38/]]: Approaches around L38's schema-v2 reduction: the open firing wall --
 discharge the firing obligation (O1) for a concrete symbol-reading
-rule and partition, where congruence discharges are killed within the
-finite-residue fragment (L39), the parametric give-back case closes at
-L62, and a density route is conditional on L31 -- plus two walled
-doors, the attempted embedding of schema v1 (two exact witnesses) and
-the finite-model refutation search (designs kept for re-attack).
+rule and partition, where congruence discharges of the give-back rule
+are killed within the finite-residue fragment (L39), as are
+prefix-density discharges conditionally on L31, and the parametric
+give-back case closes at L62 -- plus two walled doors, the attempted
+embedding of schema v1 (two exact witnesses) and the finite-model
+refutation search (designs kept for re-attack).
 
 [[research/spine_potential/syracuse_wedge_price_l142/_index|syracuse_wedge_price_l142/]]: Approaches around L142's quarter-bit halving deficit: the dormant
 refinement of the 7/4 rate toward the off-base constant log2(10/3),
@@ -169,7 +172,8 @@ finite case analysis (a tight-rung collision forces [-3z]_{2^A} in
 {0,1,2}, mod 16 leaves {0,5,10}, the (4,3) anchor kills 5 and 10),
 so one case-analysis core over N extending KeyholeRigidityCore.lean
 would serve both L692's and L691(iv)'s kernelization behind thin Z_2
-wrappers. Author-recorded; the wrappers and audits remain owed.
+wrappers. Author-recorded; the core itself, its wrappers and the audits
+remain owed.
 
 [[research/spine_potential/vt_transition_structure_l37/_index|vt_transition_structure_l37/]]: Approaches around L37's (v,t)-transition structure, both walled:
 carrying the deterministic spine (ii) to general odd (a,b) Syracuse
@@ -183,6 +187,9 @@ Nothing remains open.
 
 The spine_potential collection holds the potential certificates and the
 impossibility theorems that closed the symbol-reading gauges, the entry-sequence
-line and the Garcia-Tal floor, together with the attack collections for the four
-open kills L526, L527, L528 and L529, jointly equivalent to the conjecture by
-L315. Its live doors are those four kills.
+line and the Garcia-Tal floor, together with the attack collections for the open
+kills L526, L527 and L528, jointly equivalent to the conjecture by L315, and for
+L529, the no-divergence target equivalent to L527 and L528 jointly. Those four
+open targets are its central work; several other collections keep open doors of
+their own (among them L28's joint stopping rule, L39's exit theorem and L93's
+family recurrence), as their rows state.

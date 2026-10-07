@@ -2,15 +2,15 @@
 name: research/g2_divergence/ks_mass_closing_composite_l565/leads
 desc: |
   Leads on the KS-mass composite, one directory per idea: the
-  volume-register duplication reading of the up-window tail (G2),
-  and two readings of the Lemma-ST gap (G3) -- that no ST statement
-  is reachable anywhere, and the import verdict decoding the
-  displayed constants into Terras's admissible-word count. Tier-0
-  by construction.
+  volume-register duplication reading of the up-window tail (G2;
+  closed, superseded by L416's copy), and two open readings of the
+  Lemma-ST gap (G3) -- that no ST statement exists in the corpus,
+  and the import verdict decoding the displayed constants into
+  Terras's admissible-word count. Tier-0 by construction.
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-10-02T20:49:07Z
+updated: 2026-10-07T21:25:45Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/leads
@@ -45,7 +45,8 @@ and settle the provenance fork), not a reading act.
 
 ***
 
-Three leads stand on this claim, all open. The duplication-tail
+Three leads stand on this claim: the duplication-tail reading,
+closed as superseded, and two open Lemma-ST leads. The duplication-tail
 reading of the G2 door: level-j window classes are Haar tubes of
 measure 2^(-j), the KS-mass sum is dwell-charge times tube-volume,
 and the per-level caps of the composite's financing legs read as

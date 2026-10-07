@@ -5,11 +5,12 @@ desc: |
   growth law for B_u(r), the shortest-vector question in the
   realized residue-class complex mod D_r), carrying the recorded
   program: rung-side ray/death analysis, depth extension by
-  state-deduped DP, the residue-only fence, and sign transport.
+  state-deduped DP, the residue-only fence, and the limits of sign
+  transport.
 tags: []
 sources: []
 created: 2026-07-24T00:19:19Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:37:36Z
 ---
 
 # research/wall/wallb/value_law/spine_growth_skeleton_l264/doors

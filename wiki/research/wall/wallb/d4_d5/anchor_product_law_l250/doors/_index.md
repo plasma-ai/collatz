@@ -5,8 +5,9 @@ desc: |
   "c = -1 is special" bookkeeping, killed by clause (iv)) and the
   dormant sign_consumption_adjudication question (whether the
   surviving fixed-anchor flip instantiates the sign-consuming
-  schema -- adjudicated at L253/L254 and L234, staked by neither
-  side here).
+  schema -- adjudicated at L234's (PROD) clause, sign-consuming not
+  established, with L253/L254 as context; staked by neither side
+  here).
 tags: []
 sources: []
 created: 2026-07-24T03:04:11Z
@@ -38,5 +39,6 @@ alone), with the margin-comparison rows L253/L254 as context.
 is walled by clause (iv) of the claim; the deeper question -- whether
 the surviving fixed-anchor flip instantiates the sign-consuming
 schema -- is dormant here by design: the claim records the structural
-observation and leaves the adjudication to L253/L254 and L234's
-open-face statement.
+observation and leaves the adjudication to L234's (PROD) clause,
+which reads the law as sigma-variant and not sign-consuming alone,
+with L253/L254 as context.

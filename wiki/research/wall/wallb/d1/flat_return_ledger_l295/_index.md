@@ -7,12 +7,13 @@ desc: |
   anchors while the value diverges; no committed wall reads it; the
   cumulative re-certification cost is open. The M >= 2 corridor:
   M = 1 dies by 124 < 164, M = 2 is alive by 15376 > 13448 with
-  engineered witnesses at (19, 30), natural batteries funded-empty;
+  engineered witnesses at (19, 30), natural batteries
+  funded-M<=2-empty;
   whether a divergent tail can walk it is open.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:34:53Z
 ---
 
 # research/wall/wallb/d1/flat_return_ledger_l295

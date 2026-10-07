@@ -2,7 +2,7 @@
 name: research/wall/wallb/d1/schedule_cycle_bridge_l307
 desc: |
   The fence L307's bridge leaves open. The subcritical pinch kills the
-  tight ladder's one subcritical cell, (17, 27), O-uniformly
+  tight ladder's one subcritical funded cell, (17, 27), O-uniformly
   (9^O > 8^(O+1) iff O >= 18) but runs the non-tight branch per word
   only over L298's N <= 45 census, so non-tight subcritical funded
   cells beyond the fence stay unenumerated and unkilled. Routes:
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:34:59Z
 ---
 
 # research/wall/wallb/d1/schedule_cycle_bridge_l307

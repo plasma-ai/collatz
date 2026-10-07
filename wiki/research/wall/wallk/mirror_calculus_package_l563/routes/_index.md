@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T09:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:38:00Z
 ---
 
 # research/wall/wallk/mirror_calculus_package_l563/routes
@@ -29,8 +29,10 @@ completeness-neighbor checks remain before novelty hardens.
 
 One route stands on this claim, open: the published re-base of the
 package's classical clauses — the follower-class closed form and the
-end-class congruence re-based on their published theorem-level homes
-(Bernstein's non-iterative 2-adic expansion; the Daudin–Pierre window
-coordinates), concentrating the chapter's novelty weight on the one
-clause the prior-art reading found unpublished. The route stands as a
-researched candidate, author-recorded (tier 0).
+end-class congruence matched to their theorem-level homes (Bernstein's
+non-iterative 2-adic expansion; the Daudin–Pierre window congruence,
+arXiv-only), L564(1)'s local rule and count to Krasikov's and Wirsching's
+displays — concentrating the chapter's novelty weight on the one clause
+the prior-art reading found unpublished. The two citation imports are
+unexecuted; the route stands as a researched candidate, author-recorded
+(tier 0).

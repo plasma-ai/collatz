@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T15:10:00Z
-updated: 2026-10-07T15:43:31Z
+updated: 2026-10-07T21:29:58Z
 ---
 
 # The P6 derivation of the R1 family H1 boundary
@@ -122,10 +122,10 @@ pd for all large `i`, since `5D_i − τ_i = (2c + 2h)i + (2d0 + 2g0 − 3c) →
 content.)
 
 **Case 3c ≤ 2h.** `τ_i` is non-increasing in `i` (strictly decreasing iff
-`3c < 2h`; constant `= A` iff `3c = 2h`). Set `δ* := max(1,
-ceil(max(τ_{m°}, A)/5))` — a constant independent of `i` — actually any
-constant `δ* ≥ max(1, ceil(τ_i/5))` for all `i ≥ m°` works, and since
-`τ_i ≤ τ_{m°}` for `i ≥ m°`, `δ* := max(1, ceil(τ_{m°}/5))` does. Since
+`3c < 2h`; constant `= A` iff `3c = 2h`). Any constant
+`δ* ≥ max(1, ceil(τ_i/5))` for all `i ≥ m°` works, and since
+`τ_i ≤ τ_{m°}` for `i ≥ m°`, set `δ* := max(1, ceil(τ_{m°}/5))` — a
+constant independent of `i`. Since
 `D_i → ∞`, there is `i₃ ≥ m°` with `D_i ≥ δ*` for all `i ≥ i₃`. Then for
 EVERY `i ≥ i₃` the run position `k_i` with `δ(k_i) = max(1, ceil(τ_i/5))
 ≤ δ*` is pd (Proposition 3, its interval nonempty). Take `V := δ*`: for

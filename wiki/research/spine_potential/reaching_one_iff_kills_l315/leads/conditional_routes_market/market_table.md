@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:25:41Z
-updated: 2026-10-07T13:39:38Z
+updated: 2026-10-07T21:33:00Z
 ---
 
 # Conditional-routes market
@@ -17,7 +17,7 @@ updated: 2026-10-07T13:39:38Z
 ***
 
 **Outcome of this table: Partial result (Tier 0, awaiting adversarial
-audit).**  The filing target is the proposed L315 ladder lead
+audit).**  The table belongs to the L315 ladder lead
 `wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/`.
 There are seven hypotheses and eight adjudicated channels because the two
 abc consequences are deliberately separated.  `WORTHLESS-WITH-PROOF` is
@@ -26,8 +26,8 @@ future theorem in the named subject.
 
 | Hypothesis / channel | Exact deliverable supplied | Channel | Verdict | Proof or bridge obligation | Implication direction | Twin behavior | Carrying rows (live tiers) |
 |---|---|---|---|---|---|---|---|
-| 1. Improved irrationality measure for \(\log_2 3\) | A true, effective lower bound for \(|E\log2-k\log3|\), improving the exponent/constant/threshold of EIM\((14.3,360,1)\) | Archimedean window | **WORTHLESS-WITH-PROOF** for a uniform cycle wedge | `market_proofs.md` §1: L5 supplies infinitely many real above-floor witnesses that obey every true such bound; method note (below) on the release's \(\mu(\pi)=2\) preprint | No implication to L315 without an independent integrality/position bridge; parameter improvement only | Twin-blind: \(E,k\) and the real window do not contain the \(+1\) | L5 t0 (barrier), L328 t0 (baseline), L146 t0 (sign-site) |
-| 2. Baker/Rhin-grade Archimedean linear forms | An explicit lower bound for the same nonzero real linear form, possibly with stronger constants than L328 | Archimedean window | **WORTHLESS-WITH-PROOF** for the uniform wedge | `market_proofs.md` §1; the actual finite result \(m\le75\) (the held source's figure) is preserved, not denied | Weaker-than-needed for the uniform kill; useful only after a separate finite-\(m\) or realizability reduction | Twin-blind at the delivered inequality | L5 t0, L328 t0, L146 t0 |
+| 1. Improved irrationality measure for \(\log_2 3\) | A true, effective lower bound for \(|E\log2-k\log3|\), improving the exponent/constant/threshold of EIM\((14.3,360,1)\) | Archimedean window | **WORTHLESS-WITH-PROOF** for a uniform cycle wedge | `market_proofs.md` §1: L5 supplies infinitely many real above-floor witnesses that obey every true such bound; method note (below) on the release's \(\mu(\pi)=2\) preprint | No implication to L315 without an independent integrality/position bridge; parameter improvement only | Twin-blind: \(E,k\) and the real window do not contain the \(+1\) | L5 t0 (barrier), L328 t1 (baseline), L146 t0 (sign-site) |
+| 2. Baker/Rhin-grade Archimedean linear forms | An explicit lower bound for the same nonzero real linear form, possibly with stronger constants than L328 | Archimedean window | **WORTHLESS-WITH-PROOF** for the uniform wedge | `market_proofs.md` §1; the actual finite result \(m\le75\) (the held source's figure) is preserved, not denied | Weaker-than-needed for the uniform kill; useful only after a separate finite-\(m\) or realizability reduction | Twin-blind at the delivered inequality | L5 t0, L328 t1, L146 t0 |
 | 3a. abc, size consequence | Under abc, for \(D=2^E-3^k>0\), \(D\ge (2^E/K_\epsilon)^{1/(1+\epsilon)}/6\) | Archimedean size/window | **WORTHLESS-WITH-PROOF** when only this size corollary is retained | `market_proofs.md` §2: it is another true lower bound on the multiplicative window and is satisfiable on L5's real witnesses | No uniform cycle implication; strictly weaker than the full radical consequence | Twin-blind: \(D\) is the same denominator for the two signs before divisibility by the signed \(\rho\) is imposed | L5 t0, L146 t0; L218 t0 informs only |
 | 3b. abc, radical consequence | Under abc, \(\operatorname{rad}D\ge (2^E/K_\epsilon)^{1/(1+\epsilon)}/6\), equivalently an explicit upper bound on \(D/\operatorname{rad}D\) | Divisor/radical | **LIVE CARRIER** | `bridge_obligations.md` ABC-RAD: convert a large squarefree kernel into a target-conductor order/index or PRUNE gain, then prove anchored DL-POSITION | Exact conditional consequence of abc; weaker-but-informative relative to L315 until both bridge legs are proved | Raw radical datum is twin-blind; only the anchored carry-position bridge can consume \(+1\) | L146 t0; L568 t0 and its `dlog_avoidance_count` lead are prospective, not support |
 | 4. Published Bugeaud--Laurent/Yu-grade \(2\)-adic two-log bound at the zero-run site | For every fixed prefix \(m\), an explicit cap on \(v_2(3^d m-1)\), hence on that one zero run | Additive \(2\)-adic, but height-mediated | **LIVE CARRIER** | Exact probe + `bridge_obligations.md` PADIC-PREFIX: the RHS contains \(\log m\asymp j\), so recorded run caps 152926 and 1157048 are inert until a PREFIX-HEIGHT/offset-elimination bridge is proved | Valid per-prefix theorem and sign-site contact; weaker-than-needed for the offset-uniform law | The \(-1\) is present in \(3^dm-1\); orientation enters when this is identified with the Collatz carry | L146 t0; L413 t0 and L568 t0 inform; `gap_cost_dlog_law` is the exact ladder site |

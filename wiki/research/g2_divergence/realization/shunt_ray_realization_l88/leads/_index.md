@@ -2,7 +2,7 @@
 name: research/g2_divergence/realization/shunt_ray_realization_l88/leads
 desc: |
   The claim's lead folder: observations on the
-  realization program's gap ledger. Currently one open lead -- the
+  realization program's gap ledger. One open lead -- the
   Gibbs dual transport: the rational-multiplier weak-duality
   certificate format the corpus already runs in wall (L563(f)) and
   models_computation (L498), untransported to gap R-b's stationary

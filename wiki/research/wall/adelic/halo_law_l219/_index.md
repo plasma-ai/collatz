@@ -3,8 +3,8 @@ name: research/wall/adelic/halo_law_l219
 desc: |
   L219's halo law reads the 2-adic valuation of the cycle-equation
   discrepancy as a word-agreement length. Open: an analog at a wild
-  prime p >= 5 -- run- and block-statistic rules are killed at p = 5
-  by a same-cell pair and machine-refuted for every p <= 59, open
+  prime p >= 5 -- run-multiset rules are killed at p = 5 by a
+  same-cell pair and machine-refuted for every wild p <= 59, open
   beyond. Walled: deciding cycle existence from halo data at any fixed
   depth, as identical depth-s packages can carry opposite cycle truth.
   A lead reads Chim's two-logarithm bound as a per-prime cap
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:31:40Z
 ---
 
 # research/wall/adelic/halo_law_l219

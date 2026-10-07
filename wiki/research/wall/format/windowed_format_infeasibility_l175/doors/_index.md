@@ -2,12 +2,12 @@
 name: research/wall/format/windowed_format_infeasibility_l175/doors
 desc: |
   Doors of L175: kl_separation (dormant) -- the tree-internal
-  certified K-L separation, blocked on the open identity lemma for
-  the untruncated level-3 Perron value.
+  certified K-L separation, blocked on a certified lower bound on
+  the untruncated level-3 Perron value, terrain owned elsewhere.
 tags: []
 sources: []
 created: 2026-07-23T23:08:07Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:33:08Z
 ---
 
 # research/wall/format/windowed_format_infeasibility_l175/doors

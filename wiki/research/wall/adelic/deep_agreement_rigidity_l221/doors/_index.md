@@ -6,7 +6,7 @@ desc: |
   — the honest map of what any exclusion argument at the corner
   cell must overcome) and the dormant corner-slack sharpening (the
   literature's refined window row drops the certified slack from
-  ~26.55 to ~6.53 bits, its certification standing one area over
+  ~26.55 to ~6.52 bits, its certification standing one area over
   on L239).
 tags: []
 sources: []

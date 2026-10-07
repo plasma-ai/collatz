@@ -6,12 +6,12 @@ desc: |
   sign errors, hidden two-value independence, illicit Archimedean reuse,
   2-adic cancellation, denominator clearing, height-bound coverage,
   asymptotic coefficients, and edge cases -- none fatal. Author-chain
-  only; two independent fresh-context refutation cycles have survived
-  (evidence/verify/).
+  only; the first independent cycle and the blind re-review of
+  2026-10-02 found the derivation refutation-failed (evidence/verify/).
 tags: []
 sources: []
 created: 2026-07-30T10:25:06Z
-updated: 2026-07-30T10:37:49Z
+updated: 2026-10-07T21:31:06Z
 ---
 
 # Refutation-first author-chain audit of the derivation
@@ -166,8 +166,8 @@ valuation-versus-height comparison is needed.
 
 ### Failure of nonzero linear forms
 
-If the 2-adic target were rational, then
-\(N_n=v\widetilde I_n\). The unique-minimum argument proves
+If the 2-adic target were rational, \(x/y\), then
+\(N_n=y\widetilde I_n\). The unique-minimum argument proves
 \(\widetilde I_n\neq0\) for every \(n\), so no determinant or subsequence
 nonvanishing assumption is hidden.
 
@@ -187,20 +187,25 @@ nonvanishing assumption is hidden.
 - Independently coded direct-\(I_n\) seam check (15 forms) and exact finite
   regrouping (4 triples): `evidence/assets/audit_forms.json`.
 
-All three scripts exit nonzero on a failed integrity assertion. Their bounded
-rerun commands are recorded in the run-level summary.
+All three scripts exit nonzero on a failed integrity assertion;
+`evidence/main.py` reruns them.
 
 ## Remaining risks
 
-1. Two independent fresh-context refutation cycles have survived (the
-   records at evidence/verify/); the risk retired to its residue — no
-   kernel lift or fidelity audit has occurred, so the standing rests on
-   those two cycles alone.
-2. Novelty is unresolved: a stronger p-adic theorem may already be in the
-   unfetched q-difference literature.
+1. The first independent fresh-context cycle (record dated 2026-08-05)
+   and the blind re-review of the lead as it stood on 2026-10-02 (records
+   under evidence/verify/) found the derivation refutation-failed; the
+   second independent cycle there attacked the growing-gap R1/R2 core,
+   not this derivation. Neither moved a tier: the standing is tier 0,
+   author-recorded, and no kernel lift or fidelity audit has occurred.
+2. Novelty: the specialized 2-adic lemma is a special case of printed
+   theorems — Väänänen–Wallisser (1991), Theorem 1 at \(D=1\), and the
+   Väänänen–Wallisser (1989) SATZ at \(\ell=1\) (see `literature.md`
+   and the lead's proof-route section) — so no novelty attaches to it.
+   (Corrected 2026-10-07 from "novelty is unresolved".)
 3. The theorem covers eventual AP run schedules only. There is no transfer
    from arbitrary DIV\(*\)-and-H1 words to this family.
 
-The finite mathematical rows cited below are retained under `evidence/assets/`.
+The finite mathematical rows cited above are retained under `evidence/assets/`.
 Their cached assertions carry no independent weight; `evidence/main.py` reruns
 the corresponding probe legs and writes fresh reports into ignored `output/`.

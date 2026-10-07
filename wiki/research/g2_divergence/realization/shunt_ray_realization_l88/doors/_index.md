@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:03:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:25:25Z
 ---
 
 # research/g2_divergence/realization/shunt_ray_realization_l88/doors
@@ -37,6 +37,7 @@ delivered at k = 2 and k = 3; equality is open at every k >= 2.
 Two doors, one per open half of the gap ledger on the claim page: the
 R-d enrichment question (does any level-1 witness survive the local
 cap (viii)?) and the R-b value-equality question (does the best
-stationary witness attain the game value at k >= 2?). The resolved
-halves of the ledger (R-a, R-c) are recorded on the claim page and in
+stationary witness attain the game value at k >= 2?). The settled gaps
+of the ledger (R-a, resolved at k = 2 and k = 3 by root-size
+normalization; R-c, closed) are recorded on the claim page and in
 _proof.md, not as doors.

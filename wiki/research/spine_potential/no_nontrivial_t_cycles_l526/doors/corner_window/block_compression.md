@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-07-31T00:38:52Z
+updated: 2026-10-07T21:35:31Z
 ---
 
 # Block compression and the cover-pricing wall
@@ -23,7 +23,11 @@ updated: 2026-07-31T00:38:52Z
 ***
 
 **Tier: 0 (author-recorded).** Rungs are stated per result below; no
-verification tier is asserted anywhere on this page.
+verification tier is asserted anywhere on this page. The independent
+verification cited under Lemma D's corollary has no report retained in this
+repository (the five-subject batch report under `evidence/verify/` does not
+read this page), so its verdicts stand on this page's record alone; recorded
+2026-10-07.
 
 ## Lemma A (m-block compression) — rung: candidate proof
 
@@ -200,7 +204,7 @@ words displace the minimum). No held predicate prunes the family.
 A mode-5b leaf closes on a depth-\(n\) parity cylinder, which by L118(A) is one
 class mod \(2^n\) — the design text carries one cylinder per node, so a
 cylinder closure kills one shared-prefix class at a time (the per-class
-reading; recorded as the textual one in the resolution pass). A class
+reading, the one the design text supports). A class
 word's prefix must obey \(B_i\le H_0\le(X^*+1)/T\) at every depth (an
 inequality of the same shape as L619's, cited as definitional context —
 the page consumes no L619 clause as a premise). **DEMOTED from a floor to
@@ -212,7 +216,7 @@ refuted-as-stated (the design may close many budget-surviving classes under
 one leaf unless an extendability/equality theorem is supplied, which this
 page does not hold). What stands is the measurement itself, by exact DFS:
 \(P(16)=2835\), \(P(24)=282764\), \(P(32)=34028047\), marginal growth 0.872
-bits/letter rising toward \(H(1/\log_23)=0.951\); extrapolated
+bits/letter rising toward \(H(1/\log_23)=0.950\); extrapolated
 \(P(73)\approx2^{60.8}\), crossing \(2^{64.44}\) at depth 73–77 — the
 window's own scale \(\log_2T=73.25\).
 

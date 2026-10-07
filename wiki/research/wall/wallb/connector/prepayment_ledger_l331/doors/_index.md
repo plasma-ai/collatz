@@ -38,6 +38,8 @@ pre-registered.
 ***
 
 Both doors are program records on the row's third-germ finding:
-the s6 protocol prices the instrument the countdown points at,
-kill-first; the spectrum door holds the structural reason no fixed
-integer shift family can substitute for it.
+the s6 protocol stages the admission of the instrument the countdown
+points at, kill-first; the spectrum door asks how FS's constant
+varies with the shift, and why no fixed integer shift, which FS
+proves blind to residency at the (19, 30) ladder, can substitute
+for it.

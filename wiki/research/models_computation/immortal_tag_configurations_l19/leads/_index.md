@@ -4,14 +4,16 @@ desc: |-
   Leads of L19: the immortality-tradition citation pin -- Hooper
   1966, Kari-Ollinger 2008, and Wang 1963, the three lineages the
   novelty door names, pinned as the attribution baseline and
-  candidate census techniques for its still-unexecuted search -- and
-  the minimal-gap object, the first pass at the
+  candidate census techniques for its still-unexecuted search; the
+  minimal-gap object, the first pass at the
   minimal_programmable_extension door's bar, with the compiler probe,
-  three fences, and the itemized bridge obligation.
+  three fences, and the itemized bridge obligation; the
+  hardness-frontier fence register; and the candidate
+  cycle-finiteness fence on Kourovka 21.74 for Kohl's CT(Z).
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:26:02Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads
@@ -55,7 +57,7 @@ both sides; one completion enterable at orbit grade. Tier 0.
 
 ***
 
-Two leads stand on this claim. The immortality-tradition citation
+Four leads stand on this claim. The immortality-tradition citation
 pin -- the three verified citations (Hooper 1966, Kari-Ollinger 2008,
 Wang 1963) pinning the lineages the novelty_against_the_literature
 door names, carried as the attribution baseline and candidate census
@@ -65,4 +67,10 @@ object -- the first pass at the minimal_programmable_extension
 door's bar (a): the mechanism, the six-axis card with the +1's
 placement on each axis, the itemized bridge obligation, the compiler
 probe green at modulus 6Q, and the three fences, single-completion
-first among them.
+first among them. The hardness-frontier register files dead-end
+verdicts and mapped print absences on the hardness frontier. The
+cycle-finiteness fence is a candidate route to Kourovka 21.74 (b),
+whether an element of Kohl's class-transposition group CT(Z) has only
+finite cycles, by reduction from reversible two-counter machine
+periodicity (Kari-Ollinger 2008, Theorem 3); its two premises are
+unproved. Nothing on the four leads moves any claim's standing.

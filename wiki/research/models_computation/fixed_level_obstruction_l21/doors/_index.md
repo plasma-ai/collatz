@@ -3,9 +3,10 @@ name: research/models_computation/fixed_level_obstruction_l21/doors
 desc: |
   Doors of L21: the walled refutation program against the dip law
   and the count table (non-Beatty dip hunt, append-1 dip hunt,
-  independent table re-derivation), the dormant in-corpus survivor
-  density program, and the dormant cousin survivor contrast
-  tracking what a claim-grade 3-vs-5 multiplier statement needs.
+  independent table re-derivation), the dormant survivor density
+  door (an explicit geometric decay rate is L498's; a ballot-refinement
+  proof remains its own), and the dormant cousin survivor contrast,
+  whose claim-grade 3-vs-5 statement L493 and L492 prove.
 tags: []
 sources: []
 created: 2026-07-23T16:49:26Z

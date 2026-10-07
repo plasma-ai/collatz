@@ -4,16 +4,17 @@ title: The p-adic depth wall at the corner's pivot cell
 desc: |
   The carry target's local structure is exactly the dynamics: mod 2^h
   the carry set decodes to the forward orbit (Terras-Everett), mod
-  3^m to the branching backward orbit. Both are closed — the 2-adic
-  one by a certified deficit >= 9.8e19 bits, the 3-adic one empty by
-  theorem below depth A/6 — and every invertible modulus up to
-  ~1.2e20 is blind. Every local direction is thus dynamics, fenced or
-  walled; the survivor is a global oriented comparison at the full
-  modulus. Tier 0, rungs per result.
+  3^m to the branching backward orbit. The 2-adic one is closed by a
+  certified deficit >= 9.8e19 bits, the 3-adic one empty by theorem
+  below depth A/6 (open above it), and every invertible modulus up to
+  ~1.2e20 is blind. Each listed local direction is thus dynamics,
+  fenced or walled below its threshold; the proposed survivor is a
+  global oriented comparison at the full modulus. Tier 0, rungs per
+  result.
 tags: []
 sources: []
 created: 2026-07-31T14:29:00Z
-updated: 2026-08-01T06:00:00Z
+updated: 2026-10-07T21:35:31Z
 ---
 
 # The p-adic depth wall at the corner's pivot cell
@@ -28,7 +29,8 @@ tier is asserted anywhere on this page.
 **Independent fresh-context verification of the merged page bytes, verdict of
 record (the batch fresh-context verification's report of record, retained at
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|the verification report]],
-in its depth-wall section): REFUTED-AS-STATED at Theorem 5(iii) ONLY.** The
+in its depth-wall section): REFUTED-AS-STATED; the one false formal clause
+is Theorem 5(iii).** The
 least depth at which (ii) pins a corner cycle minimum is **46, not 47**:
 the canonical form is the endpoint pinning
 `3^46 < t_0 < X* < 2·3^46` (window length
@@ -38,17 +40,23 @@ depth-45 witness pair is on the verifier's report, retained at
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|the verification report of record]]
 beside that pass's preserved leg
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/padic_depth_wall/verify_padic_depth_wall.py|verify_padic_depth_wall.py]],
-which prints the pair and re-derives the corrected least depth. Everything else on
-the page survived the stipulated attacks, with the SAFE Theorem-4
-constants pinned as `9.8155e19` / `28.70` (the previously displayed
-`9.8156e19` / `28.71` are not safe lower bounds). The (iii) repair is
-EXECUTED below; the wall's conclusions never leaned
-on the 47. Results 1–2 are the first attack pass's,
+which prints the pair and re-derives the corrected least depth. Theorems
+1–4, 5(i), 5(ii), 5(iv), 6 and 7 survived the stipulated attacks
+(refutation-failed), with the SAFE Theorem-4 constants pinned as
+`9.8155e19` / `28.70` (the previously displayed `9.8156e19` / `28.71` are
+not safe lower bounds). The same verdict also hit the page-wide closure
+prose: Theorem 6 proves saturation only for \(m\le A/6\), so "every
+feasible depth" and "only depths near \(K\) can bite" are not proved for
+\(A/6<m<K\); `sieve_calibration.py` prints `status=pass` unconditionally;
+and an unconditional local-census conclusion would rest on L573 and L619,
+both tier 0. Those passages are re-scoped below (recorded 2026-10-07). The
+(iii) repair is EXECUTED below; the wall's conclusions never leaned on the
+47. Results 1–2 are the first attack pass's,
 re-derived independently at its convergence pass; results 3–6 are that pass's
 own; result 7 and the exact-constant corrections are the resolution pass's. Every
-result is *elementary* — the value is that the whole local instrument family
-at the corner is closed exactly, at the corner's own constants, and that its
-best member is bounded rather than guessed.
+result is *elementary* — the value is that the local instrument family at
+the corner is closed exactly below the thresholds stated, at the corner's own
+constants, and that its best member is bounded rather than guessed.
 
 ## Setting
 
@@ -261,8 +269,8 @@ the floor-raise door does not already own.
 > only \(3^m\) to exceed the window LENGTH, never \(X^*\) absolutely (the
 > independent verification's correction; the odd depth-45 witness pair on the
 > verifier's report shows \(m=45\) does not suffice).
-> **(iv)** But the relation is **saturated at every feasible depth** — see
-> Theorem 6 — so (iii) determines \(x\) from the tail without excluding any
+> **(iv)** But the relation is **saturated at every depth \(m\le A/6\)** —
+> see Theorem 6 — so (iii) determines \(x\) from the tail without excluding any
 > \(x\); it is a reformulation, not a sieve. The decode branches: a residue determines each \(d_i\) only modulo
 > \(2\) (\(2\) has order 2 mod 3), and each 3-adic digit costs a whole exponent
 > choice out of the period \(2\cdot3^{m-1}\); at \(m=46\) that period is
@@ -333,10 +341,12 @@ the modulus is \(3\) and only the mod-3 condition remains. Unrolling
 
 At the corner \(A/6=54319892642403661394\), so every depth up to
 \(5.4\times10^{19}\) — including the pinning depth \(m=46\) of Theorem
-5(iii) — is empty as a sieve. Since \(K>A/6\), only depths near \(K\) itself
-can bite, and there §5a shows evaluation is a backward tree of cost
-\(\approx\binom AK\). The 3-adic direction is therefore closed by theorem at
-every feasible depth, and by cost at the only depth that is not feasible.
+5(iii) — is empty as a sieve. Theorem 6 says nothing for
+\(A/6<m\le K\) (here \(K>A/6\)), and this page proves no bound there; at
+\(m=K\), §5a prices evaluation as a backward tree of cost
+\(\approx\binom AK\), a heuristic price rather than a proved lower bound.
+The 3-adic direction is therefore closed by theorem for \(m\le A/6\) and
+not closed above it.
 
 ## 7. Covering: every invertible modulus below the slack is blind — rung: candidate proof awaiting adversarial audit
 
@@ -390,8 +400,9 @@ locating the census margin is the whole problem.
 
 - \(\bmod\ 2^h\): the forward orbit (Theorem 3); its deficit bounded by Theorem 4.
 - \(\bmod\ 3^m\): the backward orbit tree (Theorem 5); **empty as a sieve at
-  every feasible depth** (Theorem 6, \(m\le A/6\)), and a
-  \(\binom AK\)-cost tree at the only depth that bites (§5a).
+  every depth \(m\le A/6\)** (Theorem 6); depths \(A/6<m\le K\) are not
+  closed here (at \(m=K\), §5a's heuristic price is a
+  \(\binom AK\)-cost tree).
 - \(\bmod\ p\) for odd \(p\mid\Delta\): fenced by L573's fixed-prime conductor
   test — prime-local reads assemble only into full-modulus conclusions.
 - Archimedean-only: fenced by L5.
@@ -422,6 +433,8 @@ The surviving object is a **global** oriented comparison at the full modulus
 between the pivot target's coefficient and the 91-block source push-forward,
 with no absolute values and no p-adic decode. The word "every" is scoped to
 the six directions listed; this is a census, not a classification theorem.
+It is conditional: the \(3^m\) leg is closed only for \(m\le A/6\), and
+the \(\bmod\ p\) leg rests on L573 (proved, tier 0).
 
 ## 9. Design record
 
@@ -486,5 +499,6 @@ at \(s=M-1\); the \((8,5)\), \(M=13\) non-covering control). Terminal line
 `evidence/padic_depth_wall/sieve_calibration.py` carries §5a: the 15 reachable
 analog cells with \(A\le24\), each cell's true cycles by orbit simulation,
 the depth-\(h\) survivor counts at every depth, the depth-\(m\) reachable-set
-sizes against their moduli, and the head/tail synergy test. Its terminal
-line is `status=pass`; re-run it to check these finite observations.
+sizes against their moduli, and the head/tail synergy test. It prints
+`status=pass` unconditionally (it has no aggregate gate), so that line is
+not evidence; re-run it and read the printed counts.

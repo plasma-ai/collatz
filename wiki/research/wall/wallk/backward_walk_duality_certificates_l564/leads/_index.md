@@ -1,19 +1,19 @@
 ---
 name: research/wall/wallk/backward_walk_duality_certificates_l564/leads
 desc: |
-  Leads of L564: the walk-survival reformulation — clause (5)'s
+  Leads of L564: the walk-survival reformulation — the off-stem
   census minimum re-read as the survival record of the
   minimal-exponent backward walk, the residual pointwise gap as
   one orbit question; the F1 off-stem census floor — clause (4)
   along L548's F1 identity, flooring the f=1 end-class object and
-  early positions of L561's coset walk; and the four-move supply
+  early positions of L561's coset walk; the four-move supply
   weld — prior-art rider, L557 any-defect identification, census
   as floor generator, L543-to-L199 re-base, one line to the
-  center gate.
+  center gate; and the theorem-level prior-art docket.
 tags: []
 sources: []
 created: 2026-07-27T14:31:14Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:38:02Z
 ---
 
 # research/wall/wallk/backward_walk_duality_certificates_l564/leads
@@ -59,7 +59,7 @@ single deterministic orbit structure.
 
 ***
 
-L564's three open leads: the census re-read as the survival structure of
+L564's four open leads: the census re-read as the survival structure of
 a single deterministic integer walk, with a runnable check beside it;
 clause (4) transferred along L548's F1 identity — every F1 word is
 off-stem, so the census certificate floors the f=1 end-class object and,
@@ -67,6 +67,9 @@ through it, early positions of L561's coset walk; and the four-move weld
 composing the prior-art rider, the any-defect extension of that transfer
 along L557's telescope, the census re-aimed as a conductor-indexed floor
 generator, and the L543-to-L199 re-base into one supply line pointed at
-the coset-minimum center gate. Everything here is tier-0 lead language,
-never a claim of record; the walk mechanism is classical and cited on its
-lead page, and no novelty is claimed pending a deeper literature pass.
+the coset-minimum center gate; and the theorem-level prior-art docket for
+the census clauses, which finds the walk map and its death question in
+print (Banerji 1996) and still owes the Wirsching DM148 check. Everything
+here is tier-0 lead language, never a claim of record; the walk mechanism
+is classical and cited on its lead page, and no novelty is claimed while
+that check is owed.

@@ -5,12 +5,12 @@ desc: |
   What the candidate proof imports (Zudilin's finite polynomial algebra,
   preserved in assets), why the imported paper's own theorem does not
   cover the ramp value, the p-adic Tschakaloff literature located
-  (Vaananen survey, AMV Acta Arith. 127 window check), and the honest
-  standing: novelty unresolved.
+  (Vaananen survey, AMV Acta Arith. 127 window check), and the standing:
+  the 2-adic lemma is a special case of Vaananen-Wallisser 1991 Theorem 1.
 tags: []
 sources: []
 created: 2026-07-30T10:25:06Z
-updated: 2026-07-30T10:37:49Z
+updated: 2026-10-07T21:31:06Z
 ---
 
 # Novelty and dependency audit
@@ -54,7 +54,7 @@ from the Research Institute for Mathematical Sciences:
 - source URL:
   `https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1665-08.pdf`.
 
-The survey points to p-adic Tschakaloff work, including Väänänen--Walliser,
+The survey points to p-adic Tschakaloff work, including Väänänen--Wallisser,
 *Journal of Number Theory* **39** (1991), 225--236, and to
 Koivula--Sankilampi--Väänänen, *A linear independence measure for the
 values of Tschakaloff function and an application*, *JP Journal of Algebra,
@@ -70,11 +70,10 @@ the ramp lead's D = 1 transcription and the zbMATH review's statement
 on its [[../library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]]
 page, which agree with the print; the proof is unread there, and
 whether the lead's copy is the held file is not checked.
-Cautions carried from the card: the spelling "Walliser" above is the
-card's "Wallisser"; and the statement under Standing below that neither
-the 1991 nor the 2006 primary was hypothesis-checked here stands beside
-the ramp lead's main page, which records the 1991 paper as primary-read
-in full, a reading the card does not check beyond Theorem 1.
+The survey prints the second author's name as "Walliser"; the card
+spells it "Wallisser". The ramp lead's main page records the 1991 paper
+as primary-read in full, a reading the card does not check beyond
+Theorem 1.
 
 The official primary
 
@@ -84,7 +83,10 @@ M. Amou, T. Matala-aho, K. Väänänen,
 DOI `10.4064/aa127-4-2`,
 
 was inspected at the publisher URL
-`https://www.impan.pl/shop/en/publication/transaction/download/product/83675`.
+`https://www.impan.pl/shop/en/publication/transaction/download/product/83675`;
+it is held on its library card,
+[[../library/amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference/_index|Amou–Matala-aho–Väänänen (2007)]],
+whose reading of Theorem 5.1 agrees with the window and values below.
 Its Theorem 5.1 treats values at a place \(v\) with \(|q|_v<1\), subject
 to an explicit window
 \[
@@ -102,9 +104,22 @@ into the candidate proof.
 ## Standing
 
 The search confirms that p-adic Tschakaloff values are an established
-literature, but it does not resolve whether the precise denominator-heavy
-range proved in `derivation.md` is already known.  In particular, neither
-the 1991 nor the 2006 primary was hypothesis-checked here (the 1991
-print is held on its card, claims checked there for Theorem 1; the 2006
-primary is not held).
-Novelty is unresolved.
+literature, and the specialized 2-adic lemma of `derivation.md` is
+already in print.  Väänänen--Wallisser (1991), Theorem 1 (page 226,
+claims checked on its card), at \(D=1\) takes \(q=s/r\) with
+\((s,r)=1\), \(r>0\), \(|s|>1\), \(p\mid s\), the series
+\(f(z)=\sum_{n\ge0}q^{n(n-1)/2}z^n\) and any \(\gamma_1\in\mathbb Q^\times\);
+at \(s=2^{2a}\), \(r=3^{2a}\), \(p=2\) one has \(f=T_Q\) with
+\(Q=(3/2)^{2a}\), and the window value
+\(\gamma=1-\log 2/\log 3\) lies below \(\Gamma(1)=(3-\sqrt5)/2\)
+(certified by \(3^{89}<2^{144}\) and \(199^2<5\cdot 89^2\)), so the
+measure gives \(T_Q(z)\notin\mathbb Q\) for every
+\(z\in\mathbb Q^\times\), the lemma included.  The ramp lead's
+proof-route section reaches the same conclusion from the
+Väänänen--Wallisser (1989) SATZ at \(\ell=1\).  No proof of either
+printed theorem was verified here, and the 2006 primary is not held.
+No novelty attaches to the lemma; the collapse (3) to that single value
+and the DIV\(*\)-and-H1 membership are the lead's own composition, with
+no literature novelty asserted for them.
+This paragraph read "novelty is unresolved" until 2026-10-07, when it
+was corrected from the 1991 Theorem 1 as checked on its card.

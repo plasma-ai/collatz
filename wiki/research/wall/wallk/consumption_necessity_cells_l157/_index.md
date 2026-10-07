@@ -4,7 +4,7 @@ desc: |
   L157's one approach is a kill door: exhibit a sign-blind (B-only)
   refutation of c = +1 positive integrality of the cycle equation
   inside a minus-witness cell ((1, 1), (2, 3), or (7, 11)),
-  contradicting the mirror lemma's consumption-necessity theorem.
+  contradicting the claim's consumption-necessity clause (II).
   Nothing has passed through it; any candidate's expected failure is a
   smuggled oriented-atom read, either fiber-pinning or a mu-invariant
   predicate reading c sign(x), so candidates are first audited against
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:38:02Z
 ---
 
 # research/wall/wallk/consumption_necessity_cells_l157

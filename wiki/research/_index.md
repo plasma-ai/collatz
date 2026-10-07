@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research
@@ -68,9 +68,9 @@ windowed-descent schemas and the impossibility theorems that closed
 symbol-reading gauges (trailing-ones chains, the excursion at 105 mod
 128), the entry-sequence line (germ-channel lock-in, the Syracuse
 wedge price, the negation mirror), the Garcia-Tal floor, and the
-attack collections for the open kills L526 (cycles), L527 (tower),
-L528 (top density), and L529 (divergence), jointly equivalent to the
-conjecture by L315.
+attack collections for the open kills L526 (cycles), L527 (tower)
+and L528 (top density), jointly equivalent to the conjecture by L315,
+and for L529 (divergence), equivalent to L527 and L528 jointly.
 
 [[research/verification_obligations|verification_obligations]]: Mathematical verification, reconstruction, and statement-fidelity
 gaps, with exact target scopes and links to the owning records.
@@ -81,8 +81,8 @@ from its 3n-1 twin, and what a resolving argument must consume of the
 (chains, value_floors), drift floors, the windowed format, 2-adic
 foundations, the sign datum, smooth-flow rigidity, near-critical
 strips, the mixed-scale signed-functional program (wallb), and level-k
-counting engines (wallk). Open: the +1 strip floor, the uniform-in-r
-chain mechanism.
+counting engines (wallk). Open, among each family's own doors: the +1
+strip floor, the uniform-in-r chain mechanism, the adelic wild places.
 
 ***
 

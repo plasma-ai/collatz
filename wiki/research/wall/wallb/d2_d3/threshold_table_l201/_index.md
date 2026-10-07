@@ -3,8 +3,9 @@ name: research/wall/wallb/d2_d3/threshold_table_l201
 desc: |
   Approaches around L201, the anchor-family threshold table: every
   rate c/t(x)^p contradicts MARF schedule-validity on the anchor
-  family, and the anchor face's exact survival boundary is the
-  correction scale Theta(1/x). The door is that sliver, walled:
+  family for every MARF on the kill-cone side E_C >= 0, and the
+  anchor face's exact survival boundary is the correction scale
+  Theta(1/x). The door is that sliver, walled:
   L202 kills it inside the fixed-atom MARF format, and for it to
   matter divergent orbits would also have to be maximally-lingering
   sub-geometric. The lead notes that the G2 endpoint
@@ -12,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:36:51Z
 ---
 
 # research/wall/wallb/d2_d3/threshold_table_l201

@@ -3,16 +3,16 @@ name: research/wall/foundations/solenoid_grade_blindness_l211
 desc: |
   L211 shows that every abelian recipient M/Delta(Z[1/6]) annihilates
   the additive term c rho_k/2^E, so solenoid-grade orbit data are
-  sign-blind and realization-blind; only value-grade inputs can read the
-  sign. The approaches here probe its edges: a dormant non-abelian
-  compactification where the sign term might survive as cohomology, the
-  negation conjugacy extending twin blindness to the nonsingular
-  category, and a twin-odd quasimorphism as a candidate reader of the
-  annihilated coordinate.
+  sign-blind and realization-blind; value-grade integer inputs are the
+  surviving channel it names. The approaches here probe its edges: a
+  dormant non-abelian compactification where the sign term might
+  survive as cohomology, the negation conjugacy extending twin
+  blindness to the nonsingular category, and a twin-odd quasimorphism
+  as a candidate reader of the annihilated coordinate.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:27Z
 ---
 
 # research/wall/foundations/solenoid_grade_blindness_l211

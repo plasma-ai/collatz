@@ -7,12 +7,12 @@ desc: |
   tie-forcing and L69's automata-side coverage structure; an attack
   brief on the (c-finite) kill; walled presentation escapes; and two
   leads: four monovariant-impossibility results meeting at the same (GM)
-  frontier, and Kohl's tame/wild dichotomy for rcwa mappings as the
-  published toolbox there.
+  frontier, and Kohl's tame/wild dichotomy for rcwa mappings, whose
+  tameness theory is a candidate published toolbox there.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/models_computation/threshold_boundary_resolved_l141
@@ -32,9 +32,10 @@ monovariant-impossibility families (MS boundaries, MARF potentials,
 schema v1, schema v2) terminating at the same growing-modulus
 frontier, one mechanism under the kills, one discharge interface
 (L24), and the crosswalk that would make kills transport -- and
-the tame/wild dichotomy -- the (GM) fence matched to Kohl's
-published tame/wild divide for residue-class-wise affine
-mappings, the existing toolbox for the surviving regime.
+the tame/wild dichotomy -- the (GM) fence proposed as matching
+Kohl's published tame/wild divide for residue-class-wise affine
+mappings, whose tameness theory is the candidate toolbox for the
+surviving regime.
 
 ***
 

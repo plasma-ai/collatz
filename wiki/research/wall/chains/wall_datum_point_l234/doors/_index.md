@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:22:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:39Z
 ---
 
 # research/wall/chains/wall_datum_point_l234/doors
@@ -24,6 +24,8 @@ faithful readers of the point's location, adjudicated blind.
 ***
 
 One door, open: pole-choice consumption at fixed integers. The claim
-proves the two known sign-flip exhibits are faithful readers of the
-point's location, not consumers of the pole choice; what would pass
-the bar — and what nothing has — is recorded on the door.
+adjudicates both known sign-flip exhibits blind (sigma-variant, not
+sign-consuming): the shell flip is a faithful reader of the point's
+location, and the anchor-product law reads only the product of map
+sign and anchor sign; what would pass the bar — and what nothing
+has — is recorded on the door.

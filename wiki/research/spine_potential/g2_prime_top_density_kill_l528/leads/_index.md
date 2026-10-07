@@ -1,13 +1,16 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads
 desc: |
-  Leads of L528: forty-eight on the shelf -- forty-four open, four
-  dead on record (the E-steady coset-minimum transposition, the H2
-  flat/spike split, the Hecke diagonal-path rigidity, the refill
-  supply census). The open ground spans coordinate frames and
-  dictionaries, band/tape transfer and complexity instruments,
-  reformulations and routing laws, conditional riders, and fences,
-  censuses, imports, and baselines recorded against re-derivation.
+  Leads of L528: forty-eight on the shelf -- forty open and eight
+  closed (five refuted: the E-steady coset-minimum transposition, the
+  H2 flat/spike split, the Hecke diagonal-path rigidity, the refill
+  supply census, the reset-toll ceiling; two resolved: the even-bank
+  ledger cap, the shift-coordinate constant-2 kill; one stub folded
+  into band_to_digit_transfer). The open ground spans coordinate
+  frames and dictionaries, band/tape transfer and complexity
+  instruments, reformulations and routing laws, conditional riders,
+  and fences, censuses, imports, and baselines recorded against
+  re-derivation.
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
@@ -424,17 +427,19 @@ complement census with owners. Tier 0.
 
 ***
 
-Forty-eight leads stand on this kill: forty-four open and four dead on
-record (the E-steady coset-minimum transposition, the H2 flat/spike
-split, the Hecke diagonal-path rigidity, and the refill supply
-census). The open rows span the coordinate frames and dictionaries
-(the mantissa-center dictionary, the confinement digit ledger, the
-shift coordinate), the band/tape transfer and complexity instruments,
-the equivalence-grade reformulations and routing laws (g2p_rig,
-g2p_rep_routing, IFS finiteness, USS-J0), the conditional
-coefficient-uniform S-unit rider (ess_rider, alive exactly while its
-consumer seam can still resolve anchored), and the fences, censuses,
-imports, and baselines recorded against re-derivation -- among them the
-occupancy-vacuity currency, an informative-failure record, and the
-height-complexity stub folded into band_to_digit_transfer. The ranking
-of the end-to-end sketches is on the collection's routes page.
+Forty-eight leads stand on this kill: forty open and eight closed.
+Five are dead on record (the E-steady coset-minimum transposition, the
+H2 flat/spike split, the Hecke diagonal-path rigidity, the refill
+supply census, and the reset-toll ceiling), two are closed as resolved
+(the even-bank ledger cap and the shift-coordinate constant-2 kill),
+and the height-complexity stub is folded into band_to_digit_transfer.
+The open rows span the coordinate frames and dictionaries (the
+mantissa-center dictionary, the confinement digit ledger), the
+band/tape transfer and complexity instruments, the equivalence-grade
+reformulations and routing laws (g2p_rig, g2p_rep_routing, IFS
+finiteness, USS-J0), the conditional coefficient-uniform S-unit rider
+(ess_rider, alive exactly while its consumer seam can still resolve
+anchored), and the fences, censuses, imports, and baselines recorded
+against re-derivation -- among them the occupancy-vacuity currency, an
+informative-failure record. The ranking of the end-to-end sketches is
+on the collection's routes page.

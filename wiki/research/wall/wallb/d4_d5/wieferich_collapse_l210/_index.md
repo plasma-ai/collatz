@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/wallb/d4_d5/wieferich_collapse_l210
@@ -20,9 +20,9 @@ updated: 2026-09-05T00:54:50Z
 [[research/wall/wallb/d4_d5/_index|..]]
 
 [[research/wall/wallb/d4_d5/wieferich_collapse_l210/doors/_index|doors/]]: Doors of L210: wieferich_power_remainder (open) -- the confined
-gap terrain above the decided cells, q = p^k at r >= 3 and
-k >= 3, closed by L251's stabilization theorem under the standing
-known-primes fence.
+gap terrain above the decided cells, q = p^k at r >= 3 when k = 2
+and at every k >= 3, closed by L251's stabilization theorem under
+the standing known-primes fence.
 
 ***
 

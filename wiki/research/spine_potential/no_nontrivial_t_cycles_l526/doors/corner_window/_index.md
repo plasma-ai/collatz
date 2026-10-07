@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T20:29:40Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window
@@ -70,12 +70,13 @@ moving lcm. Tier 0, rungs per result.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|padic_depth_wall]]: The carry target's local structure is exactly the dynamics: mod 2^h
 the carry set decodes to the forward orbit (Terras-Everett), mod
-3^m to the branching backward orbit. Both are closed — the 2-adic
-one by a certified deficit >= 9.8e19 bits, the 3-adic one empty by
-theorem below depth A/6 — and every invertible modulus up to
-~1.2e20 is blind. Every local direction is thus dynamics, fenced or
-walled; the survivor is a global oriented comparison at the full
-modulus. Tier 0, rungs per result.
+3^m to the branching backward orbit. The 2-adic one is closed by a
+certified deficit >= 9.8e19 bits, the 3-adic one empty by theorem
+below depth A/6 (open above it), and every invertible modulus up to
+~1.2e20 is blind. Each listed local direction is thus dynamics,
+fenced or walled below its threshold; the proposed survivor is a
+global oriented comparison at the full modulus. Tier 0, rungs per
+result.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/relative_phase_wall|relative_phase_wall]]: The closure demand is one residue's membership; the
 translation-invariant family cannot answer it: the carry set

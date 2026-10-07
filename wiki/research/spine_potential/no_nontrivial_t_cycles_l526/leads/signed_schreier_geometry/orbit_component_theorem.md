@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-10-07T07:51:08Z
+updated: 2026-10-07T21:30:14Z
 ---
 
 # Signed Schreier geometry: the orbit/component correspondence
@@ -79,8 +79,8 @@ the residual classes 0, 4 mod 12 descend by c5 b (n -> n/2 + 1 on
 word acts affinely on its class, so the five words {a, b, c5, c5 b, a c5}
 descend every n > 0 with word length at most 2 -- an unconditional
 certificate realizing the finite descent set Kohl asserts for G_5.
-The residue split and the action of each word are machine-checked
-exhaustively on [1, 200000].
+The residue split is machine-checked on one representative of each
+class mod 12, and the descent of every n on [1, 100000].
 
 **Proposition (descent depth against stopping time).** Let d(n) be
 the minimal length of a word in {a, b, c} with n^g < n, and

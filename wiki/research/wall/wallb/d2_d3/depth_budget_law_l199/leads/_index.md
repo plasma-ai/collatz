@@ -2,7 +2,7 @@
 name: research/wall/wallb/d2_d3/depth_budget_law_l199/leads
 desc: |
   Leads on L199: durable observations on the open sporadic face —
-  currently one entry, pointing the sporadic_deep_enders door's
+  one entry, pointing the sporadic_deep_enders door's
   named Krasikov-Lagarias route at the backward-count ladder already
   built in the divergence area and recording the regime and map gaps
   the transfer must close. One directory per idea; each
@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:36:08Z
 ---
 
 # research/wall/wallb/d2_d3/depth_budget_law_l199/leads
@@ -30,8 +30,8 @@ root-comparable) and map (C vs T). Author-recorded lead material.
 
 One lead stands on this claim, open: the kl_ladder_transfer entry
 points the sporadic_deep_enders door's named Krasikov-Lagarias-style
-backward count at the machinery already certified in the divergence
+backward count at the machinery already built in the divergence
 area — the L40/L148/L149 root-uniform rungs and L130's windowed
-booking — and records the two gaps the transfer must close
+booking, all proved at tier 0 (author-recorded) — and records the two gaps the transfer must close
 (fixed-root versus root-comparable regime, charter versus shortcut
 map), with the door's wider-scale census as the calibration probe.

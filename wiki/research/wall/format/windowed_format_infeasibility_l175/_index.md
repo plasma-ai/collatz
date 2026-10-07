@@ -8,11 +8,11 @@ desc: |
   exceeding 0.6102; the lead: a single exact-rational feasible point
   of the K-L level-3 linear program would supply it (modulo L148's
   identity door) and serve L83's exact_lp_certification door and
-  L148's gamma_3 identity. Not yet computed.
+  one side of L148's conjectured gamma_3 identity. Not yet computed.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/format/windowed_format_infeasibility_l175
@@ -20,8 +20,8 @@ updated: 2026-09-07T06:00:46Z
 [[research/wall/format/_index|..]]
 
 [[research/wall/format/windowed_format_infeasibility_l175/doors/_index|doors/]]: Doors of L175: kl_separation (dormant) -- the tree-internal
-certified K-L separation, blocked on the open identity lemma for
-the untruncated level-3 Perron value.
+certified K-L separation, blocked on a certified lower bound on
+the untruncated level-3 Perron value, terrain owned elsewhere.
 
 [[research/wall/format/windowed_format_infeasibility_l175/leads/_index|leads/]]: Leads of L175: the level-3 Perron certificate nexus -- one
 exact-rational feasible point of the Krasikov-Lagarias level-3

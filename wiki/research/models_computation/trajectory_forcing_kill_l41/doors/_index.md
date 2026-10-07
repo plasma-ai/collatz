@@ -4,8 +4,8 @@ desc: |
   Doors of L41: the single-rate reduction refuted by the reducible
   dim-3 witness and walled by Lemma N's per-residue normal form, and
   the open boundary of the five kills -- non-standard matrix shapes,
-  non-rational well-founded targets, and non-per-step certificate
-  methods.
+  well-founded targets not embedding in Q_{>=0}, and non-per-step
+  certificate methods.
 tags: []
 sources: []
 created: 2026-07-23T17:10:29Z
@@ -41,7 +41,8 @@ single-rate assumption.
 
 Two doors stand. The single-rate route to the arctic/tropical kills
 is walled: refuted by the reducible dim-3 witness and repaired by
-Lemma N, with the hostile re-derivation of the repair recorded. The
+Lemma N, with a hostile re-derivation of the repair described on the
+door (no record of it is retained). The
 boundary door is open by design -- it names the certificate families
 the theorem does not reach and the constraints any survivor
 inherits.

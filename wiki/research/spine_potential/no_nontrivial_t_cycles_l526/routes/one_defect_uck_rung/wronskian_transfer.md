@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T11:00:00Z
-updated: 2026-09-07T11:00:00Z
+updated: 2026-10-07T21:30:14Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/wronskian_transfer
@@ -340,5 +340,7 @@ complete candidate proof of the full family target, at author-recorded standing.
 The held inputs and their exact source qualifications are stated there:
 L328 is tier 1; Hercher's Theorem 23 is used as published at claims-checked
 library standing; L587 is open and unused. The proof requires independent
-scrutiny before any higher standing is claimed. There is no new claim ID
-or theory page without a maintainer allocation.
+scrutiny before any higher standing is claimed. The family target is
+carded as
+[[theory/g0_cycles/L717_one_defect_uck_exclusion/_index|L717]] (proved,
+tier 0, author-recorded), whose proof composes these pages.

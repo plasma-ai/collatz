@@ -2,17 +2,18 @@
 name: research/g2_divergence/ks_mass_closing_composite_l416
 desc: |
   Research around L416, the KS-mass closing composite (refuted as
-  written on a bookkeeping predicate; its core continues as L565).
-  Its gaps G1--G4 are kept as doors: the composed write-up, the
-  up-window tail past j = 100000, Lemma ST's scope, and the threshold
-  pin. The volume-register reading of the tail (window classes as
-  Haar tubes, per-level caps as sub-duplication statements) and the
-  plus-side linear-cone occupancy reformulation are recorded with
-  their probes, author-recorded at tier 0.
+  written on a bookkeeping predicate; its successor L565 was itself
+  refuted as stated and carries only a conditional KS-mass cashing
+  lemma). Its gaps G1--G4 are kept as doors: the composed write-up,
+  the up-window tail past j = 100000, Lemma ST's scope, and the
+  threshold pin. The volume-register reading of the tail (window
+  classes as Haar tubes, per-level caps as sub-duplication
+  statements) and the plus-side linear-cone occupancy reformulation
+  are recorded with their evidence, author-recorded at tier 0.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l416
@@ -28,10 +29,11 @@ KS-mass composite and its up-window tail -- the volume-register
 duplication reading of the G2 door. Tier-0 by construction; one
 directory per idea.
 
-[[research/g2_divergence/ks_mass_closing_composite_l416/routes/_index|routes/]]: The claim's route folder: researched, actionable approaches to
-the composite's open doors -- currently the strip-face occupancy
-reformulation derived from the lambda ledger's linear cone.
-Tier-0 by construction; one directory per idea.
+[[research/g2_divergence/ks_mass_closing_composite_l416/routes/_index|routes/]]: The claim's route folder: researched, actionable approaches filed
+under the composite -- currently the strip-face occupancy
+reformulation derived from the lambda ledger's linear cone, which
+works on the strip face rather than on a door G1--G4. Tier-0 by
+construction; one directory per idea.
 
 ***
 
@@ -39,3 +41,5 @@ These approaches concern [[theory/g2_divergence/L416_ks_mass_closing_composite/_
 The claim card owns its precise statement, proof or refutation, evidence, and
 verification standing. This collection retains useful observations, candidate
 constructions, and obstructions; each entry states its own support and limits.
+The doors' live copies, re-scoped to L565's hypotheses, are in
+[[research/g2_divergence/ks_mass_closing_composite_l565/_index|L565's research collection]].

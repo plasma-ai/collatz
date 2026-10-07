@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-23T00:09:29Z
+updated: 2026-10-07T21:31:40Z
 ---
 
 # research/wall/adelic/halo_law_l219/leads
@@ -31,10 +31,10 @@ Tier-0 lead material.
 
 One lead stands on this claim, open: the Chim wild-prime cap -- a
 published two-logarithm bound (Chim 2025) whose (2, 3)
-specialization is an effective per-prime cap v_p(2^A - 3^K) <=
-C(p) log max(A, K) at every wild prime p >= 5, a published
-effective per-prime cap on the wild-prime terrain where this
-claim's open door holds no law and the wall's wild-places frontier
-names nothing that computes v_p(Delta). The lead is a navigation
+specialization the lead reads as an effective per-prime cap
+v_p(2^A - 3^K) <= C(p) log max(A, K) at every wild prime p >= 5,
+the terrain where this claim's open door holds no law and the
+wall's wild-places frontier names nothing that computes
+v_p(Delta). The lead is a navigation
 observation only -- it names a published instrument and its corpus
 windows and asserts nothing about standing.

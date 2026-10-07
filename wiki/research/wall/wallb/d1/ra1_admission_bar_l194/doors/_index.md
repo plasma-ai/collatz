@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:05:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:34:58Z
 ---
 
 # research/wall/wallb/d1/ra1_admission_bar_l194/doors
@@ -44,10 +44,11 @@ prepayment-ledger theory, not this row's claim.
 ***
 
 The three doors are the exhibit's own record read as approaches:
-the tail-loud validity face is the live way in (its closure is
-ledger arithmetic, priced by the sibling ledger rows); the
-first-draft exit route through delta-validity consequences is
-walled — unsound in shape, replaced by the witness-pair exit the
-proof carries; and the s1 bounded-scale class is walled as a
-whole — the negative half of the admission story, naming exactly
-the unbounded-scale +1-shift channel this candidate reads.
+the tail-loud validity face is the live way in (the sibling ledger
+rows L241 and L242 turn it into ledger arithmetic but do not close
+it: neither claims delta-validity); the first-draft exit route
+through delta-validity consequences is walled — unsound in shape,
+replaced by the witness-pair exit the proof carries; and the s1
+bounded-scale class is walled as a whole — the negative half of the
+admission story, naming exactly the unbounded-scale +1-shift channel
+this candidate reads.

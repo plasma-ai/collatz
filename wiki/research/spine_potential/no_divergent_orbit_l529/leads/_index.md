@@ -204,7 +204,7 @@ dual-completion demand law, the expanding-word master, the
 ghost-model strength ladder, L529-eff, the max-plus Bellman form, the
 mersenne shadow at depth 2, the one-gate-three-cell chain, the
 realized score dichotomy, record-jump termination, the strengthened
-GT ceiling, and the three-shell no-go routing law. Dead on record,
+Garcia-Tal ceiling, and the three-shell comparison of scoped obstructions. Dead on record,
 each with its kill and any reopen condition stated on its face: the
 Banach-Tarski mean channel, the cell-(a) import stones, and the
 dissipative skew-product frame.

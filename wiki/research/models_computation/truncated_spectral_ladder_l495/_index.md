@@ -2,17 +2,18 @@
 name: research/models_computation/truncated_spectral_ladder_l495
 desc: |
   Two dormant programs on what the ladder deliberately does not say:
-  identifying sup_E r_E (strictly increasing along every ladder and
-  strictly below the envelope R(p,q); the candidate is the untruncated
-  Perron value, needing a convergence argument for truncated roots or a
-  certified tail bound), and transferring the per-rung m = 3 vs m = 5
+  identifying sup_E r_E (the rung roots increase strictly along every
+  listed ladder and stay strictly below the envelope R(p,q), so the sup
+  lies in (r_20, R(p,q)]; the candidate is the untruncated Perron value,
+  needing a convergence argument for truncated roots or a certified tail
+  bound), and transferring the per-rung m = 3 vs m = 5
   gap from the periodic truncated family to the true aperiodic words,
   where the missing periodic-vs-aperiodic comparison mechanism is the
   one L494 names.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:27:23Z
 ---
 
 # research/models_computation/truncated_spectral_ladder_l495

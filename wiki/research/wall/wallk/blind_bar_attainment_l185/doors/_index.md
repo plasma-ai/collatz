@@ -40,7 +40,7 @@ solvable at q = 3 (every r) and at the instances q = 9, 17 (r = 2),
 and open beyond. The dormant one is a pointer: the class-shift
 question this page leaves open is owned by L186's door and its
 successor rows, and is recorded here only for navigation. No walled
-attempts: the refuted stronger readings of this claim (the
-unquantified floor kill and the frozen floor corollaries) were
-repaired by rescoping the statement itself, and the sound core
-carries no failed approach worth a door of its own.
+attempts: the floor kill is scoped in the statement itself (clause
+(IV): r-only floors die, (r, E)-floors die on bar-attaining classes,
+above-bar floors survive on the others), and the sound core carries
+no failed approach worth a door of its own.

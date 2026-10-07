@@ -6,7 +6,8 @@ desc: |
   D-side convention sanity), the dormant general-(m, b) kill-rig
   program along the negation conjugation family, and the dormant
   mirrored regular over-approximation R' with its structural
-  contrast (D's cycles avoid its invariant; D' cycles inside a*).
+  contrast (D's cycles avoid its invariant; the D' cycle passes
+  through encodings in a*).
 tags: []
 sources: []
 created: 2026-07-23T17:10:51Z

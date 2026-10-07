@@ -1,14 +1,14 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/routes
 desc: |
-  Routes of L527: the anchor-clearance reduction -- H1 restated
-  exactly on the anchor stream L379's THEOREM U governs, with the
-  pd predicate positional and the clearance carrying a one-block
-  recursion, so the rank-1 rate law and the hop identity share one
-  coordinate system -- and the record-financing map, the numbered
-  path from held rows to the kill with its gap narrowed to one
-  induced hop (the first-attainer financing law, split into lower
-  and upper laws).
+  Routes of L527: reformulations, end-to-end maps, candidate lemmas,
+  posed sub-problems and dead routes, one entry each. Two frame the
+  rest: the anchor-clearance reduction -- H1 restated exactly on the
+  anchor stream L379's THEOREM U governs, with the pd predicate
+  positional and the clearance carrying a one-block recursion -- and
+  the record-financing map, the numbered path from held rows to the
+  kill with its gap narrowed to one induced hop (the first-attainer
+  financing law, split into lower and upper laws).
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
@@ -389,20 +389,24 @@ between the print and the ceiling.
 
 ***
 
-The shelf holds a reformulation and a map built on it. The
-anchor-clearance reduction moves the whole H1 quantifier onto the anchor
-stream, which is where the rank-1 door's ledger already lives; it charts
-the transport the cross-horn map on
-[[theory/spine_potential/L529_no_divergent_orbit/_index|L529]] names as its
-first gap, proves no rate law, and leaves the front's ranked door order
-unchanged. The record-financing map reads that reduction to the kill: a
-held prefix through the kernel two-horn assembly, the hop telescope, and
+The shelf holds many entries; two frame the rest, a reformulation and a
+map built on it. The anchor-clearance reduction moves the whole H1
+quantifier onto the anchor stream, which is where the rank-1 door's ledger
+already lives; it charts the transport priced by the first gap of the
+cross-horn map that
+[[theory/spine_potential/L529_no_divergent_orbit/_index|L529]] carries
+([[research/spine_potential/no_divergent_orbit_l529/routes/cross_horn_live_board/_index|cross_horn_live_board]]),
+proves no rate law, and leaves the front's ranked door order unchanged.
+The record-financing map reads that reduction to the kill: a held prefix
+through the kernel two-horn assembly, the hop telescope, and
 the linear record-decay ceiling, with the gap narrowed to one induced
 hop — the first-attainer financing law, split into a lower law (the
 forced payment) and an upper law (the kill) — and two machine-derived
 constraints (state-dependence, globality) fencing every upper-law
 candidate.
 
-The shelf still owes genuinely distinct alternatives — the rank-2
-recycling funnel read as a chain to the fall remains unmapped — and the
-reformulation is aiming material for any of them, never a substitute.
+The rank-2 recycling funnel, read as a chain to the fall, has no map of
+its own here:
+[[research/spine_potential/g1_tower_kill_l527/routes/clearance_rate_path/_index|clearance_rate_path]]
+carries the recycling composition only as a gap. The reformulation is
+aiming material for any such map, never a substitute.

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z
-updated: 2026-08-05T00:00:00Z
+updated: 2026-10-07T21:31:06Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem/verification_record
@@ -52,7 +52,13 @@ with no stale mark, and L600 is load-bearing — its THEOREM 1 supplies
 the post-tape realization used by COROLLARY C, and its tape dictionary
 is part of the setting. The refutation is exactly that consumption, not
 any local mathematical defect; it stands until the L600 row's standing
-changes or the filed package stops consuming it.
+changes or the filed package stops consuming it. The rows above are the
+ledger at the verdict: as of 2026-10-07 L30, L34, L379 and L577 read
+`proved|1`, L600 still reads `proved|0`, and L578 also reads
+`proved|0` (it read tier 1 as of 2026-09-18 and was later lowered for
+want of a retained record of its own); since COROLLARY C consumes
+L578(b)'s ceiling, the same dependency leg run on that date would fail
+on L578 as well as on L600.
 
 No tier is asserted: the lead remains tier 0, author-recorded, and this
 record makes no change to the filed statements.

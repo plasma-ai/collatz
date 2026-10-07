@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-10-02T20:48:14Z
+updated: 2026-10-07T21:29:46Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads
@@ -82,5 +82,5 @@ its artifacts support. Two are open instruments at the full modulus —
 the carry-spectrum successor instrument and the g-deviation jump
 filtration, with the exponential-congruence restatement as the residue
 half's working form; the rest are closed or walled genres kept as
-walling bricks (the four-currency survey exhaustion, the pushforward
-dilation ladder, the theta phase certificate).
+walling bricks (the four-currency and spacing-shelf survey exhaustions,
+the pushforward dilation ladder, the theta phase certificate).

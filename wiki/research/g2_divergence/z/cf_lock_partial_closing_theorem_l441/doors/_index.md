@@ -6,12 +6,12 @@ desc: |
   the certified ladder (open; the CF-growth condition, with the
   measure correction and the budget refinement), and (R-b) the
   uniform-intercept timing lemma (open; the full-family supply,
-  with the engineered 12-cell intercept battery). Together they are
-  the exact price of closing the face in full.
+  with the engineered 12-cell intercept battery). Closing the face
+  in full also needs a multiplicative window demand beyond (R-a).
 tags: []
 sources: []
 created: 2026-07-24T01:08:20Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:26:16Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors
@@ -38,7 +38,15 @@ the full family only with a multiplicative window demand. Open.
 
 The doors carry the partial closing theorem's exact residual: what
 would extend Theorem L beyond the certified ladder (R-a --
-availability, a CF-growth condition on L3), and what would extend
-it from the canonical intercept to the full mechanical family (R-b
--- the timing lemma). Both open; either alone extends the kill,
-both together close the face conditional on nothing else.
+availability, a CF-growth condition on L3), and what would carry
+it from the canonical intercept toward the full mechanical family
+(R-b -- the timing lemma). Both are open. (R-a) alone extends the
+canonical kill past b0 = 23683. (R-b) kills every intercept only on
+windows at least (F0+1) times the bit length (R-a) prices at zero
+defects, so the full family also needs the multiplicative window
+demand that L363's m3_full_family door prices as a recurring growth
+clause or a run form. L583 (tier 0) records both residuals as
+dissolved, not proved, in the values form. (Corrected 2026-10-07:
+this paragraph formerly read the two doors together as closing the
+face conditional on nothing else, and either alone as extending
+the kill.)

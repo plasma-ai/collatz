@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:25:32Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:30:48Z
 ---
 
 # research/wall/adelic/anti_collision_place_two_l220/doors
@@ -28,6 +28,6 @@ census sits on the geometric null.
 ***
 
 The single recorded approach is walled by the theorem's own
-perfection: complete pairwise knowledge fixes the L2 mass exactly
+perfection: complete pairwise knowledge fixes the L^2 mass exactly
 and nothing finer. The fence — what non-pairwise input could still
 do — is stated in the door.

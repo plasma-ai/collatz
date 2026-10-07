@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:29:46Z
 ---
 
 # research/verification_obligations
@@ -279,7 +279,7 @@ candidacy is not an open literature target.
 
 | Product | Existing standing | Missing statement check |
 | --- | --- | --- |
-| L325 | Whole row tier 1 on the refutation review filed under its `evidence/verify/` (it read tier 1 until 2026-09-18, when it was lowered for want of a retained record); Lean triple and claim pin present | Non-author whole-statement comparison with the card and correspondence record |
+| L325 | Whole row tier 1 on the graded refutation review filed under its `evidence/verify/` as of 2026-09-18 (lowered to tier 0 earlier that day for want of a retained record, it returned to tier 1 on that review); Lean triple and claim pin present | Non-author whole-statement comparison with the card and correspondence record |
 | L619 | Whole row tier 0; Lean triple and claim pin present | Non-author whole-statement comparison |
 | L581-PI | Kernel fragment, with no separate claim surface; L581 remains tier 0 | Audit the exact fragment and its scope, without promoting the enclosing row |
 | L393(a)+(b) | Tier-1 fragment and plain-namespace Lean modules; whole row tier 0 | Audit its statement-correspondence record; (c)+(d) are outside the kernel fragment |
@@ -304,9 +304,10 @@ are explained in the frontier map; none is discharged by this inventory.
 ## Independent records that must remain reachable
 
 The following are mathematical warrants and counterexamples. They are retained
-with their actual scope, not treated as run diaries. Frozen commit pins
-identify the bytes an audit read; scripts that read those bytes need equivalent
-committed inputs before any history reset.
+with their actual scope, not treated as run diaries. Each names what its audit
+read by repository path and date; a retained check reads its inputs from the
+tree by path, and a later change to the examined text is disclosed on the
+owning page.
 
 - G0 relative-phase wall: the
   [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/_index|corner verification home]]
@@ -317,9 +318,10 @@ committed inputs before any history reset.
   and keeper legs identify the universal-ladder survivor, `p`-adic least-depth
   correction, theta sign counterexample, and L620 scope failure as of
   2026-07-31T23:52:51Z.
-- L585 and L586: their verification homes retain the independent countersign
-  and its six harness legs for the tree as it stood on
-  2026-07-31T15:42:37Z.
+- L585 and L586: their verification homes retain the independent report on
+  the two subjects frozen on 2026-07-29T15:55:20Z with the verifiers' disjoint
+  legs, and each card's verification record holds the non-author countersign
+  of its tier-1 standing; L585 reads `proved (stale)` since 2026-10-02.
 - Digit-forcing alignment bridge: its
   [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/README|verification README]]
   records the six legs, verdicts, dependency audit, rerun commands, and named

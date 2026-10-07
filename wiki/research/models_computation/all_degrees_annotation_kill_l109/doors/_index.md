@@ -50,7 +50,8 @@ Three doors stand. The adversarial re-verification program is
 walled: every certificate is a finite integer identity and the
 recorded existence search found only the scope carve-outs the
 statement names. The keyed-limit representation kill is OPEN with
-its recipe on record -- it is a different class, not a corollary.
+its recipe on record, one step still owed (keeping the pumped words
+in one signature cell) -- it is a different class, not a corollary.
 The signature-enrichment program is dormant: plausible along the
 same grid for s_p mod M, needing a fresh statement for richer
 inputs.

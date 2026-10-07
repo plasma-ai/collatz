@@ -8,11 +8,11 @@ desc: |
   word-statistic law, counting far below cancellation technology, the
   sign duty), the sufficient Form C variants, and the g(A)
   bit-position target. Dormant: sharpening the corner slack from
-  ~26.55 to ~6.53 bits via L239's certified window row.
+  ~26.55 to ~6.52 bits via L239's certified window row.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/adelic/deep_agreement_rigidity_l221
@@ -24,7 +24,7 @@ the Form C sufficient variants, and the g(A) bit-position target
 — the honest map of what any exclusion argument at the corner
 cell must overcome) and the dormant corner-slack sharpening (the
 literature's refined window row drops the certified slack from
-~26.55 to ~6.53 bits, its certification standing one area over
+~26.55 to ~6.52 bits, its certification standing one area over
 on L239).
 
 ***

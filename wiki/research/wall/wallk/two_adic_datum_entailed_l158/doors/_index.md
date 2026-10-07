@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:35:43Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:38:22Z
 ---
 
 # research/wall/wallk/two_adic_datum_entailed_l158/doors
@@ -29,7 +29,9 @@ inexpressibility cell -- the page's sharpest per-family clause.
 
 ***
 
-Two open doors, both kill routes: one aimed at the page's sharpest
+Two open doors, both kill routes: one aimed at L158's sharpest
 per-family cell (F1 inexpressibility), one at the verdict itself
-(the depth-zero entailment). No walled or dormant approaches are on
-record.
+(the depth-zero entailment). Since V2 is proved by short derivations
+in exponent arithmetic mod 2^k, the second can land only on a weaker
+reading of that fragment than the derivations use, as its page
+records. No walled or dormant approaches are on record.

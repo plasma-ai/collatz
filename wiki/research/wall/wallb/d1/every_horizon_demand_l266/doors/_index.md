@@ -3,7 +3,8 @@ name: research/wall/wallb/d1/every_horizon_demand_l266/doors
 desc: |
   Doors of L266: the dip ledger — the named frequency residual of
   the every-horizon demand (bound the forward Phi-dip profile and
-  event size upgrades to event frequency), open on both sides.
+  event size upgrades to event recurrence, L291's DL2), open on both
+  sides.
 tags: []
 sources: []
 created: 2026-07-24T01:21:12Z

@@ -6,12 +6,12 @@ desc: |
   the open program asks for an exact decidable formalism above regular
   (visibly-pushdown languages, algebraic or holonomic series, weighted
   automata over an exact semiring) carrying level-j first-dip coverage
-  data at carry bounds growing with depth; nothing places W^(C) in any
-  such class yet. Also kept: the executed refutation program.
+  data at carry bounds growing with depth; nothing known places W^(C) in
+  any such class. Also kept: the executed refutation program.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:24:52Z
 ---
 
 # research/models_computation/carry_language_nonregular_l114

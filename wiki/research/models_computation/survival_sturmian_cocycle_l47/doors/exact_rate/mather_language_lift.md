@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-15T01:11:13Z
-updated: 2026-09-15T01:42:58Z
+updated: 2026-10-07T21:28:28Z
 ---
 
 # research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/mather_language_lift
@@ -480,14 +480,15 @@ The following are gaps or provisional premises, not results of this page.
   specified word. No periodic supremum formula or periodic attainment is
   imported here. A direct upper comparison for \(X\) could instead be
   proved by a different argument.
-- **Identification with the actual consumer data.** The consumer excerpt
-  speaks of rational-slope periodic approximants with Perron data converging
-  to an aperiodic rate. Matching that to this page requires the consumer's
-  actual matrices, dimension, product order, normalization, and language,
-  and a proof that the approximants are periodic points of \(X_m\) for the
-  stated \(m\); none of this is in the read set, and Lemma 7's admission
-  condition is the exact hypothesis to check. Convergence of a sequence of
-  periodic values to the rate is not a one-sided bracket.
+- **Identification with the actual consumer data.** The exact-rate door
+  poses a comparison between the Perron data of periodic slope approximants
+  or finite ladder truncations and the boundary-seeded aperiodic rate.
+  Matching that to this page requires the consumer's actual matrices,
+  dimension, product order, normalization, and language, and a proof that
+  the approximants are periodic points of \(X_m\) for the stated \(m\);
+  none of this is in the read set, and Lemma 7's admission condition is the
+  exact hypothesis to check. Convergence of a sequence of periodic values to
+  the rate is not a one-sided bracket.
 - **Quantitative certification.** Theorem A proves convergence of exact
   outer rates. A certified error tolerance requires additional estimates,
   for example a finite-length norm upper bound and a lower bound for

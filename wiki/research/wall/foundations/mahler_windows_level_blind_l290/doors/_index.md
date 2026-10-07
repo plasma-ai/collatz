@@ -6,7 +6,8 @@ desc: |
   Mahler/Fourier lane can still face) and the open
   pair-verification door (the standing demand for an independent
   adversarial verification of L290 together with its data supplier
-  L289, warranting tier 1 for the pair).
+  L289; L289's own review put it at tier 1, and surviving the demand
+  warrants tier 1 for L290).
 tags: []
 sources: []
 created: 2026-07-23T21:21:17Z
@@ -37,4 +38,5 @@ Two open doors, no walled ones -- the walls here ARE the claim.
 The survivors door records what the kill deliberately leaves alive
 (the tail functionals any future Mahler/Fourier attempt must live
 in); the pair-verification door records the standing warrant demand
-for the L289/L290 pair.
+posed for the L289/L290 pair, discharged for L289 by its own review
+(tier 1) and standing for L290 (tier 0).

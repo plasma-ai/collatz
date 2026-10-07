@@ -8,11 +8,11 @@ desc: |
   tape-coordinate restatements of the conjecture; and leads that
   classify no-go mechanisms and conditional external inputs. All of it
   is tier-0 research that inherits nothing from the equivalence's
-  own standing (kernel-proved, tier 0).
+  own standing (kernel-proved, tier 2).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:29:31Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315

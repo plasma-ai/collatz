@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:25:41Z
-updated: 2026-10-07T13:39:38Z
+updated: 2026-10-07T21:33:00Z
 ---
 
 # Priced bridge obligations for the live market rows
@@ -81,9 +81,9 @@ Collatz reduction.
 ## PADIC-PREFIX — target: L568 `gap_cost_dlog_law`
 
 **Input actually supplied.**  For every internal zero run and its exact moving
-prefix \(m\), Bugeaud--Laurent Theorem 3 (or LTE in the dependent case)
-gives the explicit cap (4) in `market_proofs.md` on
-\(j+r=v_2(3^dm-1)\).
+prefix \(m\), Bugeaud--Laurent Theorem 3 gives the explicit cap (4) in
+`market_proofs.md` on \(j+r=v_2(3^dm-1)\), and LTE gives its exact value
+(5) in the dependent case \(m=3^t\).
 
 **Bridge: PREFIX-HEIGHT/OFFSET-ELIMINATION.**  Prove, for prefixes selected
 by the Collatz anchor schedule rather than arbitrary \(2\)-adic prefixes,
@@ -276,7 +276,8 @@ three-variable unit equation; solving only \(x+y=1\) is not enough.  On the
 slice where \(m'/m\) is a power of \(3\) this increment is discharged —
 more strongly than asked (complete solution sets, and emptiness on a
 divergent orbit for both banks \(\le15\)) — by L580's
-`two_completion_bank_pinch` lead; the general \((m,m')\) cell needs
+`two_completion_bank_pinch` lead, at that lead's standing (a tier-0
+candidate proof awaiting adversarial audit); the general \((m,m')\) cell needs
 explicit three-log constants and remains open there.
 
 **Kill.**  If the best explicit height estimate grows faster than the

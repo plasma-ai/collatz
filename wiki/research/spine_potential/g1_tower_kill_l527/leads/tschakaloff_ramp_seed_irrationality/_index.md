@@ -14,7 +14,7 @@ research_state: blocked
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-30T10:25:06Z
-updated: 2026-10-07T20:29:40Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality
@@ -25,15 +25,16 @@ updated: 2026-10-07T20:29:40Z
 sign errors, hidden two-value independence, illicit Archimedean reuse,
 2-adic cancellation, denominator clearing, height-bound coverage,
 asymptotic coefficients, and edge cases -- none fatal. Author-chain
-only; two independent fresh-context refutation cycles have survived
-(evidence/verify/).
+only; the first independent cycle and the blind re-review of
+2026-10-02 found the derivation refutation-failed (evidence/verify/).
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/derivation|derivation]]: The self-contained candidate proof: collapse of the AP-ramp seed to a
 single Tschakaloff value, the specialized 2-adic Tschakaloff lemma
 (integer linear forms, exact valuation vs Archimedean height, the
 3^89 < 2^144 certificate), tail transport, and the DIV*-and-H1
-membership of the family. Author-recorded; survived two independent
-refutation cycles (evidence/verify/).
+membership of the family. Author-recorded, tier 0; refutation-failed
+in the first independent cycle and the blind re-review of 2026-10-02
+(evidence/verify/). The lemma is a special case of Vaananen-Wallisser.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/_index|evidence/]]: Five legs behind the AP-ramp candidate proof and its growing-gap
 extension: the 4096-bit collapse/q-difference/tail-transport battery,
@@ -47,8 +48,8 @@ held on its library card.
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/literature|literature]]: What the candidate proof imports (Zudilin's finite polynomial algebra,
 preserved in assets), why the imported paper's own theorem does not
 cover the ramp value, the p-adic Tschakaloff literature located
-(Vaananen survey, AMV Acta Arith. 127 window check), and the honest
-standing: novelty unresolved.
+(Vaananen survey, AMV Acta Arith. 127 window check), and the standing:
+the 2-adic lemma is a special case of Vaananen-Wallisser 1991 Theorem 1.
 
 ***
 

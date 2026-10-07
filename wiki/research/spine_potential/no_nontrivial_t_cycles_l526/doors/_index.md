@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:29:16Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors
@@ -83,13 +83,17 @@ coverage.
 The corner window offers concrete computations and open transfer questions;
 its interval-cover bounds remain conditional on the stated finite-net transfer.
 The new-arithmetic door examines approaches beyond the recorded, scoped method
-obstructions. The wild-prime door records a remaining gap. These directions
-do not exhaust possible approaches to the cycle target.
+obstructions. The D1-D3 door asks for an orbit-partition enrichment meeting
+D3's four-part exclusion, or the obstruction that none factoring through the
+recorded transport interface can. The wild-prime door records a remaining
+gap. These directions do not exhaust possible approaches to the cycle target.
 
 The front's proved base -- the cycle bijection
 ([[theory/g0_cycles/L1_cycle_bijection/_index|L1]]), the cycle equation
 ([[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]), and
 the C1 kernel packages
-([[theory/g0_cycles/L375_c1_kernel/_index|L375]]) -- holds at tier 0.
+([[theory/g0_cycles/L375_c1_kernel/_index|L375]]) -- holds with L1 and
+L2 at tier 1 and L375 at tier 0. On 2026-10-07 the earlier sentence that the
+whole base holds at tier 0 was corrected to these ledger tiers.
 The unexplored-approach pages retain initial hypotheses and proposed first
 tests, with their present support and limitations.

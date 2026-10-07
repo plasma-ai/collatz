@@ -2,8 +2,8 @@
 name: research/models_computation/transducer_dk_rederivation_l67/doors
 desc: |
   Doors of L67: the dormant program to push the algebra-free
-  anchor past the compose wall to the algebra route's k <= 18
-  horizon (with its recorded dead ends), and the walled refutation
+  anchor past the compose wall to the algebra route's k <= 18/12/12
+  horizons (with its recorded dead ends), and the walled refutation
   program cataloging the attack surface of the isomorphism claim
   (padding closure, shared-error, data rows, oracle coverage).
 tags: []

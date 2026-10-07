@@ -3,15 +3,17 @@ name: research/wall/wallk
 desc: |
   The wallk family: what level-k counting engines and backward censuses
   can read of the sign -- per-sign ancestry-rate equality at every fixed
-  level with exact Perron brackets, the repaired attribution guard, the
-  slack-frontier law and its threshold criterion, blind-bar attainment,
-  the consumption-necessity cells, the OLA-1 face identification,
-  anchored census transport across signs, backward-walk duality and the
-  mirror calculus, and the diagonal exact-mu form.
+  level with exact Perron brackets at k = 2..5, the repaired attribution
+  guard, the slack-frontier law and its threshold criterion, blind-bar
+  attainment, the consumption-necessity cells, the OLA-1 face
+  identification, anchored census transport across signs, backward-walk
+  duality and the mirror calculus, the diagonal exact-mu form, the
+  distinct-chain refinement, the realized class congruence and the
+  pair's 2-adic datum.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-17T16:43:23Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/wallk
@@ -39,8 +41,9 @@ gap being the residual L563 and L564 leave open.
 as the least y whose minimal-exponent backward walk W survives tau
 steps, making the residual pointwise gap an orbit question for W;
 carrying the tau >= 55 certificate via L548's F1 identity to the f=1
-end-class object; a theorem-level prior-art reading; and a
-conjectured growth law min rep >= tau^(-C') (3/2)^tau mirroring
+end-class object; a four-move supply weld aimed at the
+coset-minimum center gate; a theorem-level prior-art reading; and
+a conjectured growth law min rep >= tau^(-C') (3/2)^tau mirroring
 Rozier's Lower Bound Hypothesis, trend-checked through tau = 61.
 None closes the general pointwise gap.
 
@@ -56,7 +59,7 @@ L186's door, resolved at r <= 6 by L224.
 [[research/wall/wallk/consumption_necessity_cells_l157/_index|consumption_necessity_cells_l157/]]: L157's one approach is a kill door: exhibit a sign-blind (B-only)
 refutation of c = +1 positive integrality of the cycle equation
 inside a minus-witness cell ((1, 1), (2, 3), or (7, 11)),
-contradicting the mirror lemma's consumption-necessity theorem.
+contradicting the claim's consumption-necessity clause (II).
 Nothing has passed through it; any candidate's expected failure is a
 smuggled oriented-atom read, either fiber-pinning or a mu-invariant
 predicate reading c sign(x), so candidates are first audited against
@@ -86,8 +89,8 @@ unrecovered, constants unsourced) and the departure chain behind
 clause (e)'s kernel (filed as a self-contained 2-adic lemma); and a
 route re-basing the package's classical clauses on published
 theorems (Bernstein's 2-adic expansion, Daudin–Pierre's window
-congruence, Krasikov/Wirsching counts), leaving L564(2)'s pruning
-completeness the one clause found unpublished.
+congruence, the Krasikov/Wirsching local rule and count), leaving
+L564(2)'s pruning completeness the one clause found unpublished.
 
 [[research/wall/wallk/ola1_face_identification_l223/_index|ola1_face_identification_l223/]]: Residual questions on L223's identification of the per-step
 annotation v_2(v_t + 1) with a 2-adic read of c rho_t against 3^m:
@@ -109,9 +112,9 @@ reach the classes that matter.
 
 [[research/wall/wallk/repaired_attribution_guard_l166/_index|repaired_attribution_guard_l166/]]: The open question on L166's guard theorem is membership: whether any
 concrete engine of interest, in particular the windowed level-3
-engine, satisfies the nu-equivariance clause that puts it in D'_3, a
-hypothesis to establish engine by engine and never inherited from
-the class definition. Two kill routes are recorded: a D'_k member
+engine, meets the nu-equivariance and weight clauses that put it in
+D'_3, a hypothesis to establish engine by engine and never inherited
+from the class definition. Two kill routes are recorded: a D'_k member
 with certified unequal per-sign rates would refute the theorem, and
 the windowed engine provably outside D'_3 would void its
 applicability there.
@@ -119,11 +122,12 @@ applicability there.
 [[research/wall/wallk/slack_frontier_law_l262/_index|slack_frontier_law_l262/]]: L262's open residual: the asymptotic fate of the failure frontier
 sigma_fail(r), hence the signs' widening-vs-collapse dichotomy,
 reduces exactly to the growth of the cheapest INTO-u spines B_u(r)
-over the beater anchor sets (achievers within the computed window
-r <= 7: u = 11, 43 at c = -1, u = 5 at c = +1; beyond it open). The
-beater-entry minimum's per-rung increments are irregular; only the
-floor B_u(r + 1) >= B_u(r) + 1 is proved, and no growth law or
-mechanism is known.
+over the beater anchor sets (frontier achievers within the computed
+window r <= 7: u = 11, 43 at c = -1; u = 85 at r = 1, then u = 5, at
+c = +1; beyond it open). The beater-entry minimum's per-rung
+increments are irregular; only the floor B_u(r + 1) >= B_u(r) + 1 on
+doubly-defined cells is proved, and no growth law or mechanism is
+known.
 
 [[research/wall/wallk/two_adic_datum_entailed_l158/_index|two_adic_datum_entailed_l158/]]: Two kill routes against L158's verdicts on the pair's 2-adic datum.
 One would derive the mod-4/8 dichotomy in a pure word-statistics
@@ -137,7 +141,12 @@ is recorded.
 ***
 
 The wallk family asks what level-k counting engines and backward censuses can
-read of the sign. Per-sign ancestry rates agree at every fixed level with exact
-Perron brackets, and the slack-frontier law, anchored census transport and
-backward-walk duality make the blindness exact; the live door is the
-consumption-necessity cells, where a sign read must first appear.
+read of the sign. Per-sign ancestry rates are equal at every fixed level
+(L182), with exact per-sign Perron brackets at k = 2..5 (L144), and the
+repaired attribution guard (L166) delimits a class of engines forced to be
+sign-blind.
+In the backward census, anchored census transport (L273) carries every
+uncoupled read between the signs, while the slack-frontier law (L262) places
+the sign in the rung price and the beater spines. In the consumption-necessity
+cells (L157) a refutation of c = +1 positive integrality must read an oriented
+atom. Each collection's doors record what stays open.

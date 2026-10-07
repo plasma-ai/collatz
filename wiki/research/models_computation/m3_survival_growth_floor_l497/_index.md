@@ -4,15 +4,17 @@ desc: |
   Approaches around L497's certified lower rates for the never-dipped
   survivor counts, N3(k) >= (19/10)^(k-512) and N5(k) >=
   (99/50)^(k-256), by worst-window column sums over the Sturmian driving
-  word. The live question is pushing the m = 3 rate above 19/10 by
-  longer windows, certified Sturmian frequency weights, or carrying the
-  boundary excess distribution through the chain. Porting the m = 5
+  word. The dormant question is a finite-window certificate above
+  19/10 by longer windows, certified Sturmian frequency weights, or
+  carrying the boundary excess distribution through the chain; the
+  asymptotic rate and the floor (193/100)^(k-23) stand separately at
+  author standing (L47's sharp_survival door). Porting the m = 5
   positive-fraction mechanism to m = 3 is refuted by L498's geometric
   decay of the never-dip fraction.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:26:36Z
 ---
 
 # research/models_computation/m3_survival_growth_floor_l497

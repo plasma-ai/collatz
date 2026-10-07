@@ -26,7 +26,8 @@ records they cite are not linked here.
 
 ***
 
-One door by honest count: this claim is itself a wall record --
-its ways in are audits of the ownership ledger, and the walled
-door above preserves the recorded kills that map where claimed
-sign consumption failed.
+One door, walled: it preserves the recorded kills that map where
+claimed sign consumption failed. The claim's open work -- the
+promotion path for clauses (i)-(ii) and the ruling on L159's
+conditional A0 verdict-table row -- is carried on the claim card's
+roadmap, not as a door here.

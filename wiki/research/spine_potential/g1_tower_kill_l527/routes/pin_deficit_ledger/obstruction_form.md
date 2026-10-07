@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:29:09Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/pin_deficit_ledger/obstruction_form
@@ -36,14 +36,16 @@ during the admissible H1 interval
 \[
 d\in[d_{\rm prev}+1,\lfloor(5d_{\rm prev}+2)/3\rfloor].
 \]
-The target interval occupies between \(2^{-k}\) and \(2^{-(k-1)}\) of the
-complete residue range.  After the block, however, both \(O\) and \(q\) lift
-adaptively by
+The target interval occupies between \(2^{-k}-2^{-\operatorname{bitlen}(M)}\)
+and \(2^{-(k-1)}\) of the complete residue range.  After the block (gap
+\(g=1\), the route's face), however, both \(O\) and \(q\) lift adaptively by
 \[
 O^+=O+d,\qquad N^+=N+d+1,\qquad
 C^+=3^d C+2^N(3^d-2^d).
 \]
-Consequently an eight-hit enemy is a shrinking-target problem for this
+Consequently an eight-hit enemy (a deficit of at least 32 bits at eight
+consecutive anchors, the searches' pre-registered threshold) is a
+shrinking-target problem for this
 **non-stationary exact cocycle**, not eight independent samples and not a
 single fixed-modulus equidistribution problem.
 

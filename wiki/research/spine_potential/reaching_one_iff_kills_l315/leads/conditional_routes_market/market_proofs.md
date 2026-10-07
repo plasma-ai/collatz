@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:25:41Z
-updated: 2026-07-30T05:25:41Z
+updated: 2026-10-07T21:33:00Z
 ---
 
 # Proofs and derivations behind the market
@@ -17,7 +17,7 @@ updated: 2026-07-30T05:25:41Z
 ***
 
 Every new statement here is Tier 0.  The strongest new mathematical claim is
-labeled **Candidate proof**.  Published theorems are quoted in
+labeled **Candidate proof**.  Published theorems are stated in
 `source_notes.md`; corpus claims are cited at their live tiers and not
 re-proved.
 

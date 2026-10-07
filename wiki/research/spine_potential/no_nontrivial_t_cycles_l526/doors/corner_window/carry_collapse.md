@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T06:40:00Z
-updated: 2026-07-31T06:40:00Z
+updated: 2026-10-07T21:35:31Z
 ---
 
 # Carry collapse and the linear-instrument wall
@@ -144,9 +144,11 @@ pricing closes it.
 | 2 | \(3^{96}\) | 0 |
 | 3 | \(3^{144}\) | 0 |
 
-One period is a hit; the candidate \(x_1\) is legal at that depth
-(\(3^{48}\mid2^{30}x_1+1\), with odd \(z_1=208722497\) and preimage
-\(y_1=58750159982064966828031>x_1\)); only the second period decides it.
+One period is a hit; the candidate \(x_1\) is legal for the 3-adic test at
+that depth (\(3^{48}\mid2^{30}x_1+1\), with odd \(z_1=208722497\) and
+preimage \(y_1=58750159982064966828031>x_1\)); within that test only the
+second period decides it. (\(x_1\) is even, so the parity of a cycle minimum
+discards it at once; the exhibit shows the 3-adic test alone.)
 That is trial division, one word at a time — the mechanism's exact
 character.
 
@@ -327,11 +329,12 @@ with equal carry products but distinct start and end products exist
 already at \(q=5\). Conjecture
 (stated as such): window-forced smallness of a scale-matched quadratic
 carry form demands orbit-point product coincidences — orbit data, not
-\(\Delta\) arithmetic. On the congruence side that conjecture is now
-superseded by theorem: the \(S\)-degree-\(\le2\) class is **DECIDED** —
-see
+\(\Delta\) arithmetic. On the congruence side that conjecture is
+superseded by candidate proofs (tier 0): the \(S\)-degree-\(\le2\) class is
+**DECIDED** — see
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/degree_two_carry_forms|the
-degree-two decision page]] — no conditioning granularity yields a
+degree-two decision page]], whose Theorem D dimension clause, unused here,
+was refuted as stated at composite moduli — no conditioning granularity yields a
 mechanism, and the class's entire surviving \(\Delta\)-consumption is
 pivot realizability of the LINEAR closure form (a small-residue
 containment, the linear_form_kernel object). Closure is consumable
@@ -362,7 +365,7 @@ first attack pass's record (exact block data; totals hit the corner cell,
 terminal suffix \((1^{48}0^{30})^2\), minimum R1 margin numerator
 3444377820496411293106, minimum proper-prefix drift numerator
 245875282659861121781 over \(q_{42}\), normalized sums in
-\((1, 25322779/18743296]\)). Verified this iteration by two independent
-engines (chain record); a standalone in-corpus checker for the profile
+\((1, 25322779/18743296]\)). Verified when filed by two independent
+author-side engines; a standalone in-corpus checker for the profile
 invariants is a named evidence debt on the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/_index|full_modulus lead]].

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/wallb/d1
@@ -24,8 +24,9 @@ orbit consistent with the corridor demand would have to live.
 Neither realizability nor emptiness is decided. A literature lead
 reads the band against the Kontorovich-Lagarias repeated-random-walk
 rate function: the model count x^{1 - c g(a) + o(1)} keeps a
-positive exponent throughout the band, so an emptiness proof must
-consume integrality the model lacks.
+positive exponent throughout the band for window constants c below
+about 28.8, so an emptiness proof must consume integrality the
+model lacks.
 
 [[research/wall/wallb/d1/cascade_or_descend_l242/_index|cascade_or_descend_l242/]]: Whether anything realizes the linear checkpoint-depth tower L242
 forces on persistent escape from R_A1-descent: the theorem fixes its
@@ -41,18 +42,18 @@ supercritical near-periodic terrain: F1, the subcritical
 sign-asymmetry face (the critical line and unbounded-discrepancy
 words); F2, the positive-entropy supercritical bulk, many defects
 against every fixed profile; and F3 = G2'-Z, the all-scale kill of
-slope-1/L3 mechanical words, whose values form L583 (author-recorded)
-now carries, leaving only refinement here. A Kraft/incompressibility
-route is walled.
+slope-1/L3 mechanical words, whose sentence form L362 proves and
+whose values form L583 carries (both author-recorded), leaving only
+refinement here. A Kraft/incompressibility route is walled.
 
 [[research/wall/wallb/d1/coast_pin_l294/_index|coast_pin_l294/]]: CP4's residual (III), the coast face L294 leaves open: a divergent
-tail with cofinally many coasts whose maximal-chain odd parts have
-storage D3(y) <= D0. Deep coasting self-defeats (a chain over large
-D3(y) manufactures an exit arrival of depth >= floor(D3(y)/3),
-feeding the score horn), so the surviving face is flat:
-bounded-storage states revisited cofinally as log2 x diverges. (III)
-does not bound chain entry depth; a closure must read something
-else, such as flat-return costs (L295).
+tail with cofinally many coasts whose maximal-chain odd parts
+eventually have storage D3(y) <= D0. Deep coasting self-defeats (a
+chain over large D3(y) manufactures an exit arrival of depth >=
+floor(D3(y)/3), feeding the score horn), so the surviving face is
+flat: bounded-storage states revisited cofinally as log2 x diverges.
+(III) does not bound chain entry depth; a closure must read
+something else, such as flat-return costs (L295).
 
 [[research/wall/wallb/d1/dip_ledger_l291/_index|dip_ledger_l291/]]: The dichotomy L291's dip ledger sets up but does not decide: on a
 divergent tail, either the forward Phi-dip profile Delta(a) is
@@ -76,10 +77,11 @@ lock-in, not density bookkeeping.
 horizon-linear event from one anchor but not how often events
 recur, because re-anchoring at a later pd time a costs the forward
 Phi-dip Delta(a) = log2 Phi(x_a) - log2 min{Phi(x_k) : pd k >= a}.
-Bounding that dip profile along a divergent tail would turn the
-event-size floor into an event-frequency floor; restarts are free at
-forward Phi minima and every dip is transient, but no bound in
-either direction is known.
+Bounding that dip profile along a divergent tail turns the
+event-size floor into event recurrence from every anchor (L291's
+DL2; a counted frequency floor only on depth-capped stretches);
+restarts are free at forward Phi minima and every dip is transient,
+but no bound in either direction is known.
 
 [[research/wall/wallb/d1/flat_return_ledger_l295/_index|flat_return_ledger_l295/]]: Two open faces of L295's segment ledger on a pure-(III) divergent
 tail. The nested quiet cone: every coast is a global certificate
@@ -87,26 +89,31 @@ tail. The nested quiet cone: every coast is a global certificate
 anchors while the value diverges; no committed wall reads it; the
 cumulative re-certification cost is open. The M >= 2 corridor:
 M = 1 dies by 124 < 164, M = 2 is alive by 15376 > 13448 with
-engineered witnesses at (19, 30), natural batteries funded-empty;
+engineered witnesses at (19, 30), natural batteries
+funded-M<=2-empty;
 whether a divergent tail can walk it is open.
 
 [[research/wall/wallb/d1/floor_word_l298/_index|floor_word_l298/]]: What L298's floor word leaves open. Realization: each ramp-tight
 cell carries exactly one admissible word,
-W*(O) = 0 1 (011)^((O-1)/2), yet no examined orbit realizes a funded
-M_seg <= 2 segment, so whether any integral orbit realizes a funded
-floor segment is open either way (a realizer must walk W*(O); an
-exclusion closes the M = 2 corridor). Census: it stops at N <= 45,
-and the counted non-tight words (slack-1 counts 12/13/14/15, affine
-in O; first slack-2 cell 117) are uncharacterized.
+W*(O) = 0 1 (011)^((O-1)/2); five engineered integers realize a
+funded floor segment at the tight cell (19, 30), each walking
+W*(19), while natural batteries realize no funded M_seg <= 2
+segment, so whether a divergent tail can walk the funded M = 2
+corridor is open (its funded tight-cell segments must walk W*(O);
+an exclusion closes the M = 2 corridor). Census: it stops at
+N <= 45, and the counted non-tight words (slack-1 counts
+12/13/14/15, affine in O; the first slack-2 cell (27, 43) counts
+117) are uncharacterized.
 
 [[research/wall/wallb/d1/kernel_replay_mu_census_l193/_index|kernel_replay_mu_census_l193/]]: Two questions beside L193's kernel replay and both-sign mu census
 (r <= 4, E <= 20). Open: C2'b is pair-claimed upstream but checked
-nowhere at r >= 4, since its residue shift 3^(r-1) = 27 exits every
-enumerated exponent range, so the table neither supports nor refutes
-it. Walled: the exact-LP theta battery finds the certified finite-r
-class-value column cannot amortize the descent-certificate climb
-debt (theta = 0 exactly in the recession limit, sign-blind);
-author-recorded (tier 0).
+nowhere in this census at r >= 4, since its residue shift
+3^(r-1) = 27 exits every enumerated exponent range, so the table
+neither supports nor refutes it (L224 proves C2'b at q = 3 for
+r <= 6 separately; r >= 7 open). Walled: the exact-LP theta
+battery finds the certified finite-r class-value column cannot
+amortize the descent-certificate climb debt (theta = 0 exactly in
+the recession limit, sign-blind); author-recorded (tier 0).
 
 [[research/wall/wallb/d1/m3_corridor_l300/_index|m3_corridor_l300/]]: The open face of L300's M = 3 corridor. Above the floor cell (9, 14)
 the corridor is a filled band -- alive at every N in
@@ -115,7 +122,9 @@ certificate raised to O-th powers funds a ramp-admissible cell
 wherever [9N/14, (3N - 6)/4] contains an integer -- so no bounded
 per-segment deficit (the six-unit head tax) can close it. Open: what
 beyond cell arithmetic could price the depth-cap-3 regime, and
-whether any integral orbit realizes an alive cell.
+whether a divergent integral orbit realizes alive cells along its
+tail (single engineered funded segments at the alive cell
+(19, 30) are L295's realized witnesses).
 
 [[research/wall/wallb/d1/manufacture_funnel_l293/_index|manufacture_funnel_l293/]]: The two horns of L293's manufacture funnel, each an open
 realizability question. Coast horn: cofinally many D3 = 0 pd times,
@@ -128,21 +137,22 @@ stretch.
 
 [[research/wall/wallb/d1/prepayment_ledger_l241/_index|prepayment_ledger_l241/]]: Two open faces of L241's prepayment ledger, both stated non-claims.
 The checkpoint-depth tower: an orbit persistently failing
-R_A1-descent must (L242) run its checkpoint depths v_2(x + 1) to
-infinity linearly through the two OL7 channels, and the C-step
-budget holds with slack (1101 <= 9384), so a kill must read arrival
-depth at the expanding germ (e2_8(iii)) and beat delta*_B, the 5/3
-escalation and the 2/3 checkpoint budget. The density band at and
-above delta*_B, where OL3 certifies nothing.
+R_A1-descent at densities bounded below delta*_3 must (L242) run its
+checkpoint depths v_2(x + 1) to infinity linearly, fed on hops with
+all points >= 41 through the two OL7 channels; the C-step budget
+holds with slack on the engineered tail-loud prefix (1101 <= 9384),
+so a kill must read arrival depth at the expanding germ (e2_8(iii))
+and beat delta*_B, the 5/3 escalation and the 2/3 checkpoint budget.
+The density band at and above delta*_B, where OL3 certifies nothing.
 
 [[research/wall/wallb/d1/ra1_admission_bar_l194/_index|ra1_admission_bar_l194/]]: Around L194's admission bar on R_A1 = log2 x + (5/24) D3. Open: R_A1
 is not delta-valid -- on tail-loud anchor windows (S3 >= 3t, members
 at x_0 ~ 2^181) the response is positive, as approaching a dominant
-deep entry raises D3 at 2/3 per step -- its close is a budget on
-tail-loud approach (L241, L242), not a repair. Walled: the class
-exit via delta-validity consequences (unsound without that
-hypothesis) and the s1 bounded-scale class, bar-FAIL as bounded
-scales freeze at depth.
+deep entry raises D3 by 2 per step (depth at rate 2/3) -- its close
+is a budget on tail-loud approach (L241, L242), not a repair.
+Walled: the class exit via delta-validity consequences (unsound
+without that hypothesis) and the s1 bounded-scale class, bar-FAIL
+as bounded scales freeze at depth.
 
 [[research/wall/wallb/d1/recert_quantum_l296/_index|recert_quantum_l296/]]: Two open faces of L296's re-certification quantum. The corridor
 floor cell (17, 27) survives the claim's arithmetic -- funded
@@ -150,8 +160,8 @@ floor cell (17, 27) survives the claim's arithmetic -- funded
 ramp) cannot kill it; L307's kill of it reads orbit integrality,
 which the word does not carry. Ramps at M >= 3: the cone gives
 3M <= 2k at every depth, but the exact deficit is computed here only
-at M = 2; there a bounded deficit cannot close the wide corridor,
-and the per-M gauge lives on L299/L300/L532.
+at M = 2; at M >= 3 a bounded deficit cannot close the wide
+corridor, and the per-M gauge lives on L299/L300/L532.
 
 [[research/wall/wallb/d1/reentry_toll_l322/_index|reentry_toll_l322/]]: The one open question on L322 beyond its periodic-schedule kill and
 re-entry toll: whether a consumption battery of L333's type,
@@ -172,7 +182,7 @@ must control the second-order approach. The run-unbounded residue:
 frequency floor -- pursued by L266, L291, L292, L293.
 
 [[research/wall/wallb/d1/schedule_cycle_bridge_l307/_index|schedule_cycle_bridge_l307/]]: The fence L307's bridge leaves open. The subcritical pinch kills the
-tight ladder's one subcritical cell, (17, 27), O-uniformly
+tight ladder's one subcritical funded cell, (17, 27), O-uniformly
 (9^O > 8^(O+1) iff O >= 18) but runs the non-tight branch per word
 only over L298's N <= 45 census, so non-tight subcritical funded
 cells beyond the fence stay unenumerated and unkilled. Routes:
@@ -182,12 +192,12 @@ slack-s word characterization.
 
 [[research/wall/wallb/d1/schedule_rigidity_l260/_index|schedule_rigidity_l260/]]: What remains of G2' after L260's schedule rigidity. T2 puts every
 supercritical periodic core on the minus sign, T3 caps agreement
-with any fixed periodic profile at logarithmic length, and the H2
+with any fixed supercritical profile at logarithmic length, and the H2
 pinch tolerates O(log N) defect density -- so a G2' killer must read
 the aperiodic bulk of the entropy class (near-supercritical words
 minus all periodic cores) and adaptive, block-varying profiles
 outside T3's hypothesis. Attacks from the cores' side must read the
-sign of c; L261 takes first steps.
+sign of c; L261's profile-uniform floors take first steps on the bulk.
 
 [[research/wall/wallb/d1/three_roads_l292/_index|three_roads_l292/]]: Approaches to the three roads of L292. The trichotomy TR-c forces
 every divergent T-orbit tail onto at least one of the frequency,

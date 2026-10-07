@@ -7,12 +7,12 @@ desc: |
   cross-horn map records that chain's held links and five gaps, and the
   three-cell partition restates the target without tameness vocabulary.
   Plus equivalent reformulations (score dichotomy, Bellman and
-  record-jump forms, strengthened Garcia-Tal), floors on the divergence
-  cells, and dead ends.
+  record-jump forms), a strengthened Garcia-Tal occupancy ceiling,
+  floors on the divergence cells, and dead ends.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529
@@ -37,9 +37,12 @@ two-horn assembly exposes the G1 and G2' obligations, the map
 prosecutes the pd ledger on the tower horn and the DIV KS-mass
 and CARRY coset boards on the bounded-depth horn, and the same
 assembly recombines them; five held links, five gaps, and the
-DIV/CARRY-to-H2 interface named rather than assumed. Beside it,
-the three-cell partition reformulation removes the tameness
-vocabulary from the target's statement.
+DIV/CARRY-to-H2 interface named rather than assumed, narrowed to
+a tier-0 face freeze plus a reading choice. Beside it, the
+three-cell partition reformulation removes the tameness
+vocabulary from the target's statement, with a deep-entry budget
+on its bare cells, an occupancy-ceiling ladder on the sub-linear
+score band, and the residual-region value chart.
 
 ***
 

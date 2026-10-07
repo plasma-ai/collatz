@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:39Z
-updated: 2026-10-07T20:15:08Z
+updated: 2026-10-07T21:34:58Z
 ---
 
 # research/wall/wallb/d1/recert_quantum_l296/doors
@@ -37,4 +37,5 @@ The two open faces of the re-certification quantum: the M >= 3 ramps
 (the cone speaks at every depth, but within this claim the exact
 deficit is computed only at M = 2 — the pricing lives on
 L299/L300/L532's rows) and the corridor floor cell (17, 27), which
-the pair (funded form, ramp) cannot kill.
+the pair (funded form, ramp) cannot kill (L307's integrality pinch,
+which reads more than the word, kills it).

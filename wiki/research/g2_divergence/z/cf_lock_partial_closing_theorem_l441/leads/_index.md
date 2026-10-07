@@ -8,8 +8,8 @@ desc: |
   (R-b) machinery; Slater return times, the F0 clause's
   return-time shape; Ostrowski floor transport, the
   exactly-additive floors as the absolute-F0 source; stratum
-  closure chain, four cost-ordered links closing the stratum at
-  the wall's pricing. One per idea.
+  closure chain, four cost-ordered links toward closing the stratum
+  at the wall's pricing. One per idea.
 tags: []
 sources: []
 created: 2026-07-28T10:21:52Z
@@ -135,11 +135,18 @@ would fix the constant; its recorded upgrade is a candidate F0
 derived from the floors at the certified rungs, tested against the
 same 12-cell battery. The stratum-closure chain lead composes the
 folder outward: four links in strict cost order -- the uncashed m1
-verification condition (zero cost: the verified grade that door owes
-stands recorded on this claim), the (R-a) sweep over L188's 202-term
-ladder (compute), the SEP/Slater absolute-F0 step (the one genuinely
+verification condition (zero cost, but not yet met: the verified grade
+that door owes is not on record, this claim reading tier 0), the (R-a)
+sweep over L188's 202-term ladder (compute), the SEP/Slater
+absolute-F0 step (the one genuinely
 mathematical link, the four timing leads composed into one
 derivation), and the wall-side cash-out at L321's pinch door, whose
 met reopening ask routes the pinch route's surviving width-L3 residue
-into the z lane -- closing the width-L3 stratum at both wall doors
-that price it; its recorded upgrades are the four links in order.
+into the z lane -- toward closing the width-L3 stratum at both wall
+doors that price it; its recorded upgrades are the four links in order.
+Per the (R-b) door's corrected closing clause, link 3 reaches all
+intercepts only on windows at least (F0+1) times the bit length (R-a)
+prices, and the wall-side G2'-Z door records (R-a) and (R-b) as
+dissolved, not proved, in the values form by L583 (tier 0). (Corrected
+2026-10-07: this paragraph formerly read the m1 verified grade as on
+record on this claim.)

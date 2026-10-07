@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:05Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:35:43Z
 ---
 
 # research/wall/wallb/d2_d3/horizon_non_closure_l301/doors
@@ -29,6 +29,6 @@ way are the front's constructive content and its shallow twin.
 
 One door: the sporadic-deep-ender existence front, open. The claim's
 other original fences resolved into theorems and live as prose on the
-claim page (the validity half negative via the chain kill; the
-forced-consequence obligation filed as the chain ledger), so they are
-not doors here.
+claim page (the validity half negative via the chain kill, conditionally
+on the open supply hypothesis H_Fa; the forced-consequence obligation
+filed as the chain ledger), so they are not doors here.

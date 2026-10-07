@@ -2,13 +2,14 @@
 name: research/wall/wallk/slack_frontier_law_l262/doors
 desc: |
   Doors of L262: the open spine-growth residual -- the asymptotic
-  fate of sigma_fail reduces exactly to the growth of the cheapest
-  INTO-u spine tables B_u(r), both signs; the arc's live open
-  question.
+  fate of sigma_fail turns on the growth of the cheapest INTO-u
+  spine tables B_u(r), both signs, exactly so while the frontier law
+  holds (proved for r <= 7; its strict undercut is general only at
+  c = +1); the arc's live open question.
 tags: []
 sources: []
 created: 2026-07-23T23:05:06Z
-updated: 2026-10-07T20:15:08Z
+updated: 2026-10-07T21:38:22Z
 ---
 
 # research/wall/wallk/slack_frontier_law_l262/doors
@@ -26,7 +27,12 @@ widening-vs-collapse is the sign of (spine growth - s). No growth law, no mechan
 ***
 
 One door, open: the spine-growth residual. The frontier law is
-exact in-window and converts the whole widening-vs-collapse
-question between the two signs into the growth of the cheapest
-INTO-u spines; that growth question is the live open problem of
-the census arc.
+exact in-window (pairs r <= 7) and there converts the whole
+widening-vs-collapse question between the two signs into the growth
+of the cheapest INTO-u spines. Beyond the window the conversion
+holds only as far as the law does: by the proof's anchor-adjacent
+split the cheapest defined beater entry bounds the failure frontier
+from below at every depth, while the strict undercut at that entry
+is proved in general at c = +1 and checked only in-window at
+c = -1. That growth question is the live open problem of the census
+arc.

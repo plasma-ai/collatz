@@ -3,10 +3,11 @@ name: research/models_computation/negation_pairing_law_l70/doors
 desc: |
   Doors of L70: the walled refutation program on the
   exceptional-class boundary (the one clause an independent attack
-  ever felled, repaired, and the repaired law's survived attack
-  surface), and the open program for a joint theorem-grade negation
-  statement across the four recorded presentations of the
-  conjugation.
+  is described as having felled, repaired, and the attack surface
+  the repaired law is described as having survived, with no record
+  of either attack retained), and the open program for a joint
+  theorem-grade negation statement across the four recorded
+  presentations of the conjugation.
 tags: []
 sources: []
 created: 2026-07-23T18:05:00Z
@@ -36,7 +37,8 @@ independent re-implementation.
 
 ***
 
-Two doors: the recorded refutation-and-repair program (walled by
-honest judgment: the attack ran, one prose clause fell and was
-repaired, and the repaired law held) and the open joint-statement
-program across the conjugation's presentations.
+Two doors: the refutation-and-repair program the claim card describes
+(walled by honest judgment: the card describes an attack in which one
+prose clause fell and was repaired, and a later attack the repaired
+law held, with no record of either retained) and the open
+joint-statement program across the conjugation's presentations.

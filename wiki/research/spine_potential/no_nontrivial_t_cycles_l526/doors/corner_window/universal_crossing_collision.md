@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T22:45:00Z
-updated: 2026-07-31T23:20:00Z
+updated: 2026-10-07T21:35:31Z
 ---
 
 # The universal crossing-collision law
@@ -79,7 +79,9 @@ to carry it,** `n > (log_2 p − 1)/1.585`.
 ## N3 — conductor floor trade
 
 *Rung: candidate proof, conditional on the window floor.* With every element of a
-hypothesized corner cycle exceeding the tracked floor `t_0` (cited),
+hypothesized corner cycle exceeding the tracked floor `t_0` (the certified
+corner floor of [[theory/g0_cycles/L370_duty_atlas_descent/_index|L370]](3),
+as L619 records it),
 `u_ν > t_0/2^{s_ν}`; and because the word's ones are partitioned by its maximal
 runs, whose lengths are exactly `s_ν = v_2(x_ν+1)`, one has `Σ_ν s_ν = K` and
 therefore, for every `S ≥ 1`,
@@ -194,14 +196,15 @@ crossing — heuristically sufficient across the whole range, but with a margin 
 only **≈ 1.5–1.8 bits per crossing** (`≈ 1.9` on the most favorable constants).
 Two sensitivities, on the record: (a) the margin is consumed by `log_2 r`, so the
 mechanism is tightest at the top of the crossing range — with the measured
-`+2.5` constant the crossover sits at `log_2 r ≈ 68.4`, above the corner's own
-count, but with the crude `O(1) = 0` constant it sits at `≈ 65.9`, *below* it:
+`+2.5` constant the crossover sits at `log_2 r ≈ 68.2`, above the corner's own
+count, but with the crude `O(1) = 0` constant it sits at `≈ 65.7`, *below* it:
 the margin claim rides the measured constant, which the actual-conductor
 populations support with room; (b) the program requires a mean crossing-run
-length `λ ≲ 3.9` (treating `log_2 r ≤ 66.5` as fixed) up to `λ ≲ 5.1` (with the
+length `λ ≲ 3.7` (treating `log_2 r ≤ 66.5` as fixed) up to `λ ≲ 5.1` (with the
 exact coupling `r = K/λ`); the corner's word statistics give `λ ≈ 2`, so it
 holds — but it is a stated hypothesis of the program, not an unexamined
-assumption.
+assumption. (The two crossovers and the 3.7 were corrected on 2026-10-07
+from 68.4, 65.9 and 3.9, which used `log_2 t_0 ≈ 73.4` in place of `73.25`.)
 
 (v) *The crux.* MCLD needs (a) the completion-side multiplicity bound and (b) a
 moment bound `E_x[1/L_r(x)] ≤ Cθ^r` — an upper bound of Mertens strength on the

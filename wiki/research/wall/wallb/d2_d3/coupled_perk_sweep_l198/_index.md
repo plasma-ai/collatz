@@ -5,14 +5,15 @@ desc: |
   family against each traversed K's kill cone (c = 1/2 fails, c = 1
   survives only as satisfiability inside the forced alpha = 0 cone,
   c = 2 admits no coupled instantiation). The one observation here
-  concerns the survival clause's citation: it locates the cone at
-  the refuted L301, while L558 re-derives alpha = 0 on a fixed
-  JUMP_X1 constancy class, so the cone stands and only the pointer
-  is at issue.
+  concerns the survival clause's citation, which located the cone at
+  the refuted L301, while L558 re-derives alpha = 0 from JUMP_X1 on
+  one fixed constancy class with JUMP_X, so the cone stands and only
+  the pointer was at issue; since 2026-10-07 the statement marks
+  L301 refuted and cites L558's part (ii).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:35:27Z
 ---
 
 # research/wall/wallb/d2_d3/coupled_perk_sweep_l198

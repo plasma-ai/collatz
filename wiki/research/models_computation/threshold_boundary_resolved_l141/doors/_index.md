@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:49:24Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:27:31Z
 ---
 
 # research/models_computation/threshold_boundary_resolved_l141/doors
@@ -47,5 +47,5 @@ recorded with what each would have to deliver.
 ***
 
 Three doors: one frontier, one attack surface, one wall. The
-frontier door is the operative output of the claim — (GM) is where
-the MS program lives now.
+frontier door is the operative output of the claim — by the
+necessity statement, (GM) is where every surviving MS boundary lives.

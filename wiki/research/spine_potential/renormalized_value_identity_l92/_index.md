@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/spine_potential/renormalized_value_identity_l92
@@ -24,8 +24,9 @@ dormant all-window sharpening of the linear-growth constants.
 [[research/spine_potential/renormalized_value_identity_l92/leads/_index|leads/]]: Leads of L92: one open observation -- the archimedean-primitive
 uniqueness candidate, a cheap kill-lemma extending the wall's
 pricing to the forward real channel: the renormalized value read
-at infinity is the forward coboundary primitive, exists exactly
-on the divergence window, and is claimed unique among bounded
+at infinity is the forward coboundary primitive, exists only on
+divergent orbits (not on one banded forever, where L92 (ii) forces
+y_p -> infinity), and is claimed unique among bounded
 forward-determined affine-equivariant real coordinates there.
 
 ***

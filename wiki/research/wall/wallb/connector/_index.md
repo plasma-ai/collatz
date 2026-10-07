@@ -3,15 +3,16 @@ name: research/wall/wallb/connector
 desc: |
   The connector stratum of wallb: the two-germ signed order pair s5
   through the admission bar and its pre-payment ledger (s5 taxes
-  corridor entries, never residency), and the anchored theorem chain on
-  orbits read at their Phi-minimal pd points -- the anchored depth law
-  AW (a deep anchor forces a pd-free climb and an escalating repay), the
-  deep-horn ladder law DL (headroom bookkeeping forcing undercut
-  events), and the undercut ledger UC (fed only by deep arrivals).
+  corridor entries, not residency, at the (19, 30) ladder), and the
+  anchored theorem chain on orbits read at their Phi-minimal pd
+  points -- the anchored depth law AW (a deep anchor forces a pd-free
+  climb and an escalating repay), the deep-horn ladder law DL
+  (headroom bookkeeping forcing undercut events), and the undercut
+  ledger UC (fed only by deep arrivals).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/wallb/connector
@@ -31,7 +32,8 @@ fixed family reads the residency index.
 build. Admission settles only non-constancy and absorption, so
 descent, delta-validity, and whether the shift-7 channel reads the
 corridor's realized cells remain open (the first result is L331's
-pre-payment ledger). Between TQ7's two faces, the classes
+pre-payment ledger). Between TQ7's two faces, for
+2(t-1-K)/3 < d < 2(t-1)/3 the classes
 m == -3^{-(t-2)} + 2^d mod 2^{d+1} have response lower bounds
 strictly inside (0, 2K): a graded staircase whose tail slots are
 unpinned, so no full-spectrum statement exists.
@@ -66,5 +68,7 @@ structural.
 The connector stratum carries the two-germ signed order pair s5 through the
 admission bar and its pre-payment ledger, and the anchored theorem chain on
 orbits read at their Phi-minimal pd points: the anchored depth law, the
-deep-horn ladder law and the undercut ledger. Its live question is whether the
-chain's undercut events can be priced against the sign.
+deep-horn ladder law and the undercut ledger. Its live question is the undercut
+ledger's residual: whether a deep-cofinal orbit can fund the pre-repay legs at
+the deep-horn escalation rate forever. Whether s5's graded sign responses price
+against that undercut calculus is a prospective coupling; no lemma links them.

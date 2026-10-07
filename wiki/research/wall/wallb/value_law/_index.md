@@ -3,15 +3,16 @@ name: research/wall/wallb/value_law
 desc: |
   The value_law stratum of wallb: exact laws for the census minima
   mu_c(r, E) of the anchored chain tables -- the margin-Collatz anchor
-  law and three-way decomposition comparison, the mu-equality locus of
-  the trailing-one ladder, letter-residue shift invariance and its
-  V-table period, and the spine-growth skeleton governing the census
-  failure frontier. Open: the equality criterion and the mechanism
-  behind spine-growth increments.
+  law and its three-way comparison, the mu-equality locus of the
+  trailing-one ladder, letter-residue shift invariance and its V-table
+  period, and the spine-growth skeleton governing the census failure
+  frontier. Open: the structure of the equality locus past its proved
+  criterion (a slack-threshold law, eventual periodicity of the tail)
+  and the mechanism behind spine-growth increments.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/wallb/value_law
@@ -35,28 +36,32 @@ model: a family on which one read's verdict varies while the other
 is pinned, and conversely, on the blocked-corner family. Named, with
 no attempt recorded.
 
-[[research/wall/wallb/value_law/mu_equality_locus_l243/_index|mu_equality_locus_l243/]]: Two open questions behind L243's last-step dichotomy: a
-slack-threshold law (equality EQ(r, E) exactly when the cell's slack
-is below the strip width w_c(r), whose measured widths through r = 7
-refute both closed-form extrapolations), and extending the dichotomy
-and EQ-CHAR from period-1 anchor self-loops to period-k anchor
-cycles, with the (5, +1) two-cycle {1, 3} and its block law
-rho'' = 25 rho + 7 2^E as first instance. Neither is a theorem; the
-cycle extension is unattempted.
+[[research/wall/wallb/value_law/mu_equality_locus_l243/_index|mu_equality_locus_l243/]]: Two questions behind L243's last-step dichotomy: a slack-threshold
+law (equality EQ(r, E) exactly when the cell's slack is below a
+frontier slack), which L262 proves as an exact iff on ladder-defined
+cells at r <= 7, both signs, while its measured widths refute both
+closed-form extrapolations, leaving open the frontier slack's fate
+past r = 7; and extending the dichotomy and EQ-CHAR from period-1
+anchor self-loops to period-k anchor cycles, with the (5, +1)
+two-cycle {1, 3} and its block law rho'' = 25 rho + 7 2^E as first
+instance, unattempted.
 
 [[research/wall/wallb/value_law/spine_growth_skeleton_l264/_index|spine_growth_skeleton_l264/]]: L264's named open: what governs the increments of the cheapest
 INTO-u spine budgets B_u(r), equivalently a shortest-vector law for
 the realized residue-class complex mod D_r; the increments wobble in
-{1, 2, 3, 4} with no period at r <= 7. The recorded program:
+{1, 2, 3, 4} with no period visible at r <= 7. The recorded program:
 classify cheap-ray deaths at the frontier rungs, extend the
 increment tables by a state-deduped level DP, keep L288's
-residue-only blindness as a warning only, and run one sign deep via
-L273's transport. No law or mechanism is known.
+residue-only blindness as a warning only, and work both signs, since
+L273's transport does not carry the spine tables. No law or
+mechanism is known.
 
 ***
 
 The value_law stratum gives exact laws for the census minima of the anchored
 chain tables: the margin-Collatz anchor law, the mu-equality locus of the
 trailing-one ladder, letter-residue shift invariance and the spine-growth
-skeleton governing the census failure frontier. Its live doors are the equality
-criterion and the mechanism behind spine-growth increments.
+skeleton governing the census failure frontier. Its open doors are the structure
+of the equality locus past the proved criterion EQ-CHAR (the slack-threshold law
+and the eventual periodicity of the constant-FALSE tail) and the mechanism
+behind spine-growth increments.

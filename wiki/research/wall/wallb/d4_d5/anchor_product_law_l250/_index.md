@@ -7,12 +7,13 @@ desc: |
   (3511^2, 2, -1) emptiness as "c = -1 is special" is walled: the label
   is anchor-relative bookkeeping and s is the invariant. The dormant
   sign_consumption_adjudication door asks whether the surviving
-  fixed-anchor flip instantiates the sign-consuming schema, which rests
-  with L253/L254 and L234.
+  fixed-anchor flip instantiates the sign-consuming schema; L234's
+  (PROD) clause adjudicates it (sigma-variant, sign-consuming not
+  established), with L253/L254 as context.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/wallb/d4_d5/anchor_product_law_l250
@@ -23,8 +24,9 @@ updated: 2026-09-05T00:54:50Z
 "c = -1 is special" bookkeeping, killed by clause (iv)) and the
 dormant sign_consumption_adjudication question (whether the
 surviving fixed-anchor flip instantiates the sign-consuming
-schema -- adjudicated at L253/L254 and L234, staked by neither
-side here).
+schema -- adjudicated at L234's (PROD) clause, sign-consuming not
+established, with L253/L254 as context; staked by neither side
+here).
 
 ***
 

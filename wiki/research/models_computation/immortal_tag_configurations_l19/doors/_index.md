@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:52:38Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:26:02Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/doors
@@ -45,9 +45,10 @@ mutation controls.
 
 Three doors stand. The refutation program is walled -- every attack
 run to ground, including the one that SUCCEEDED against a prose
-justification and forced the repaired two-pattern criterion now in
-the statement. The literature-novelty question is open: nothing in
-the claim depends on its answer, but nobody has looked. The
+justification and forced the repaired two-pattern criterion carried
+in the statement. The literature-novelty question is open: nothing in
+the claim depends on its answer, and the search has not been
+executed (its citations are pinned on a lead). The
 minimal-programmable-extension door is open: the boundary between
 the exact instance and the Conway-programmable family is posed as an
 object, its bar stated on its face, and its first pass recorded on

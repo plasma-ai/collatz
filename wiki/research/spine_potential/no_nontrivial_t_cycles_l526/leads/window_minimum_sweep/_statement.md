@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-29T13:37:02Z
+updated: 2026-10-07T21:30:14Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/window_minimum_sweep/_statement
@@ -28,12 +28,14 @@ in-tree residue statement, or the external floor raise to X*.
 Completing the residue route needs a census of candidate low
 patterns, and the identity
 [[theory/g0_cycles/L575_corner_deviation_gap_fence/_index|L575]](i) says
-what that census is: for odd n at the corner cell,
+what that census is: for odd n in the corner window (where
+n + 1 < 2^74 < 2^A meets L575's valuation hypothesis),
 
     v_2(n Delta - 3^K) = v_2(n + 1),
 
-and v_2(n+1) is exactly the number of leading 1-letters of n's own
-orbit word. **The forced first deviation level of a candidate n is
+and v_2(n+1) is exactly the first deviation level s_1 of n's own
+orbit word: n's word opens with v_2(n+1) - 1 letters 1 before its
+first letter >= 2. **The forced first deviation level of a candidate n is
 read off n's orbit, and the "2-adic decoder" that reconstructs a
 candidate's low pattern is nothing but iterating the Syracuse map on
 n.** The floor-adic decoder is not a new instrument beside the census

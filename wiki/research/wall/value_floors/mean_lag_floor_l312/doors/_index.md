@@ -34,8 +34,8 @@ Open.
 ***
 
 One open door and one dormant. The open door is the half of the
-pincer this page does not prove: an integral upper wall on the
-surviving reader, which by the page's own reduction is a
-segment-pricing question. The dormant door records the deeper-cap
-extension route with its expected constants; nothing downstream
-consumes it.
+pincer L312 does not prove: an integral upper wall on the
+surviving reader, which by L471's reduction is the only route for
+a reader-lane kill and a segment-pricing question. The dormant
+door records the deeper-cap extension route, carried to cap 3 as
+L472; nothing downstream consumes it.

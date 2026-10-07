@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:12:21Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:34:59Z
 ---
 
 # research/wall/wallb/d1/schedule_cycle_bridge_l307/doors
@@ -24,8 +24,8 @@ supercritical-only verdict is fenced on its non-tight branch.
 ***
 
 One door. The bridge's kill has two branches with different scopes:
-the tight ladder is closed O-uniformly (one subcritical cell exists,
-and it dies), but the non-tight branch runs the per-word pinch only
+the tight ladder is closed O-uniformly (one subcritical funded cell
+exists, and it dies), but the non-tight branch runs the per-word pinch only
 over the enumerated census, so beyond the N <= 45 fence the
 supercritical-only verdict is open terrain -- recorded as the
 beyond-fence pinch door.

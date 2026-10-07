@@ -5,14 +5,15 @@ desc: |
   horizon-linear event from one anchor but not how often events
   recur, because re-anchoring at a later pd time a costs the forward
   Phi-dip Delta(a) = log2 Phi(x_a) - log2 min{Phi(x_k) : pd k >= a}.
-  Bounding that dip profile along a divergent tail would turn the
-  event-size floor into an event-frequency floor; restarts are free at
-  forward Phi minima and every dip is transient, but no bound in
-  either direction is known.
+  Bounding that dip profile along a divergent tail turns the
+  event-size floor into event recurrence from every anchor (L291's
+  DL2; a counted frequency floor only on depth-capped stretches);
+  restarts are free at forward Phi minima and every dip is transient,
+  but no bound in either direction is known.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/wallb/d1/every_horizon_demand_l266
@@ -21,7 +22,8 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/wall/wallb/d1/every_horizon_demand_l266/doors/_index|doors/]]: Doors of L266: the dip ledger — the named frequency residual of
 the every-horizon demand (bound the forward Phi-dip profile and
-event size upgrades to event frequency), open on both sides.
+event size upgrades to event recurrence, L291's DL2), open on both
+sides.
 
 ***
 

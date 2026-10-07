@@ -205,7 +205,8 @@ geometric-sumset avoidance bridge that would supply another end-to-end sketch
 if established.
 
 The universal-ladder displacement route does **not yet seed a fifth
-end-to-end map**. Its tier-1 universal-prefix lemma removes the anchor-free
+end-to-end map**. Its universal-prefix lemma (lead evidence that survived
+independent review; no ledger row, so no tier) removes the anchor-free
 shape at every live full corner target, but the remaining one-sided gap is
 positive exactly when \(x\Delta\notin C(A,K)\): without a new transfer it is
 g1's membership demand in ordered coordinates. Nor does the lemma presently

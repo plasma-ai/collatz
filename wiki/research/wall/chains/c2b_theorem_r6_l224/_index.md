@@ -5,14 +5,16 @@ desc: |
   door is the r >= 7 frontier: the finite per-r Direction-B procedure
   (V-table, very-high census, lattice and peel closure) stays cheap to
   run, but the missing piece is a uniform-in-r mechanism. First data:
-  the trailing-one ladder mu_-(r+1, E+1) = 3 mu_-(r, E) + 2^E is an
-  injection proved at every r whose minima preservation is unproved,
-  and the very-high census grows by new top classes only (counts
-  2/4/5), its boundedness unproved.
+  the trailing-one ladder rho -> 3 rho + 2^E is a realization
+  injection (r, E, -1) -> (r+1, E+1, -1) proved at every r; its
+  minima preservation mu_-(r+1, E+1) = 3 mu_-(r, E) + 2^E holds on
+  the executed censuses but is unproved, and the very-high census
+  grows by new top classes only (counts 2/4/5 at r = 4/5/6), its
+  boundedness unproved.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:31:40Z
 ---
 
 # research/wall/chains/c2b_theorem_r6_l224

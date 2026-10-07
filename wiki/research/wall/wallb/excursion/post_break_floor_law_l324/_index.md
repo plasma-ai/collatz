@@ -1,17 +1,17 @@
 ---
 name: research/wall/wallb/excursion/post_break_floor_law_l324
 desc: |
-  Ways to push L324's excursion-floor census past length l = 28 and
-  depth r = 28. One door would decide the l >= 29 cells with a fresh
-  census at budget B_cert(32), where the soft continuation yields only
-  the ceilings X_+(29..32) <= 54/55/56/58; the other would seed the
-  state-deduped level DP at the eleven frontier rungs, both signs,
-  r <= 26, after first reproducing the committed r <= 7 rung tables
-  exactly. Both are open.
+  Ways to carry L324's census and DP further. One door would push the
+  excursion floor past length l = 28, deciding the l >= 29 cells with
+  a fresh census at budget B_cert(32), where the soft continuation
+  yields only the ceilings X_+(29..32) <= 54/55/56/58; the other would
+  seed the state-deduped level DP at the eleven frontier rungs, both
+  signs, r <= 26, after first reproducing the committed r <= 7 rung
+  tables exactly. Both are open.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:37:02Z
 ---
 
 # research/wall/wallb/excursion/post_break_floor_law_l324

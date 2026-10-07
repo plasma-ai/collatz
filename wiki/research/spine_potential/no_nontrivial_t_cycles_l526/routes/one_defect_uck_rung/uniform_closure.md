@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T11:36:01Z
-updated: 2026-09-07T11:36:01Z
+updated: 2026-10-07T21:30:14Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/uniform_closure
@@ -21,6 +21,9 @@ author-recorded, tier 0, and has not received independent verification.
 It consumes L328 at tier 1 and Hercher's published Theorem 23 at the
 library's claims-checked standing. It proves the displayed family
 exclusion on those inputs; it does not prove L526 or exclude general cycles.
+The theorem is carded as
+[[theory/g0_cycles/L717_one_defect_uck_exclusion/_index|L717]] (proved,
+tier 0), which names this page as its canonical closure argument.
 
 ## Statement and inputs
 
@@ -43,10 +46,12 @@ author-recorded arguments. Its external inputs are:
   irrationality measure]], proved at tier 1: for all integers p and q >= 1,
   `|log2(3) - p/q| > 1/(360 q^{143/10})`.
 - [[../library/hercher_2023_no_mcycles_91/_index|Hercher's exclusion of
-  nontrivial positive cycles with at most 91 local minima]], Theorem 23,
-  *Journal of Integer Sequences* 26 (2023), Article 23.3.5, pp. 15-16;
-  Definition 5 specifies the count of local minima. The theorem statement
-  and map/count conventions are checked against the primary text. The
+  nontrivial positive cycles with at most 91 local minima]], Theorem 23
+  (pages 15-16 of the held arXiv v3; published in *Journal of Integer
+  Sequences* 26 (2023), Article 23.3.5, whose pagination is not checked);
+  Definition 5 (page 2) specifies the count of local minima. The theorem
+  statement and map/count conventions are checked against the arXiv v3
+  text. The
   published theorem is consumed as published; this argument does not
   reverify its computation or upgrade the library's claims-checked standing.
   The small-m row inherits its computational verification floor X_0

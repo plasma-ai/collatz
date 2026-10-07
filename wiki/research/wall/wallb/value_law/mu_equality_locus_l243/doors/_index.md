@@ -1,13 +1,14 @@
 ---
 name: research/wall/wallb/value_law/mu_equality_locus_l243/doors
 desc: |
-  Doors of L243: the open slack-threshold law (equality iff slack
-  below the strip width w_c(r)) and the dormant period-k
-  anchor-cycle generalization of the dichotomy.
+  Doors of L243: the slack-threshold law (equality iff slack below
+  the frontier slack, proved at r <= 7 by L262; its fate beyond
+  r = 7 open) and the dormant period-k anchor-cycle generalization
+  of the dichotomy.
 tags: []
 sources: []
 created: 2026-07-23T23:15:58Z
-updated: 2026-10-07T20:15:08Z
+updated: 2026-10-07T21:37:36Z
 ---
 
 # research/wall/wallb/value_law/mu_equality_locus_l243/doors
@@ -27,7 +28,8 @@ shadows. Open: the asymptotic fate of the frontier slack.
 
 ***
 
-Two doors: the slack-threshold law (open; the exact equality
-criterion as a one-inequality slack law) and the anchor-cycle
-generalization (dormant; the period-k extension of the dichotomy
-with the (5, +1) 2-cycle as first instance).
+Two doors: the slack-threshold law (open beyond r = 7; L262 proves
+the exact equality criterion in-window as a one-inequality slack
+law) and the anchor-cycle generalization (dormant; the period-k
+extension of the dichotomy with the (5, +1) 2-cycle as first
+instance).

@@ -5,11 +5,12 @@ desc: |
   whether the full argument's exceptional-set structure (value
   barriers, f(N)-thresholds, fine 3-adic offset statistics) admits
   a refinement that distinguishes the twin, which mechanism-level
-  blindness does not decide.
+  blindness would not decide; L302's own blindness verdict awaits
+  its M4 joint-invariance bridge.
 tags: []
 sources: []
 created: 2026-07-24T03:21:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:36:50Z
 ---
 
 # research/wall/wallb/d4_d5/tao_mechanism_l302/doors
@@ -29,4 +30,6 @@ One door: the honest residue the statement itself names.
 `sigma_variant_refinement/` (open) asks whether the full argument's
 exceptional-set structure admits a sigma-variant refinement -- the
 question routed onward by the mechanism-level verdict and bounded by
-the affine-collapse constraint (L571).
+the affine-collapse constraint (L571). That verdict is itself
+unwarranted: L302 is stale, and its verification record leaves the
+M4 leg awaiting a joint-invariance bridge.

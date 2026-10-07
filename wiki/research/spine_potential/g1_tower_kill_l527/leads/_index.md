@@ -654,5 +654,6 @@ schedules.
 ***
 
 One directory per idea, the claim shape minus doors and proofs; entries
-speak lead language and carry tier 0 by construction. Ranking lives on the
-kill shell's roadmap; this folder is the complete unranked record.
+speak lead language and carry tier 0 by construction. No ranking is kept
+here: the kill shell's ranked ways in are its doors, and this folder is the
+complete unranked record.

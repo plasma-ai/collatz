@@ -6,12 +6,12 @@ desc: |
   Fredholm determinant carries truncation control (dormant: a build stalls
   at the equidistribution of the branch fixed points or imports per-word
   Diophantine input; three revival conditions are recorded), and auditing
-  the published Fredholm-index bound on cycle count, calibrated by the
+  the published operator-index bound on cycle count, calibrated by the
   twin: a sound reading must output at least 3 on 3n-1.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/g2_divergence/zeta/realized_zeta_atomicity_l269
@@ -24,9 +24,9 @@ equidistribution gap and Diophantine-import risk, with three
 named checkable revival conditions).
 
 [[research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/_index|leads/]]: Leads of L269: one open observation -- the audit obligation on
-the published Fredholm-index bound for cycle count
-(Berg-Meinardus; Neklyudov, in-library), with the twin as the
-acceptance test: any sound reading must output at least 3 on
+the published Fredholm-index bound for cycle count (Neklyudov,
+in-library, built on a Berg-Meinardus operator), with the twin as
+the acceptance test: any sound reading must output at least 3 on
 3n-1, and a mechanism blind to the difference is recorded as
 vacuous.
 

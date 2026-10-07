@@ -7,12 +7,13 @@ desc: |
   Neither realizability nor emptiness is decided. A literature lead
   reads the band against the Kontorovich-Lagarias repeated-random-walk
   rate function: the model count x^{1 - c g(a) + o(1)} keeps a
-  positive exponent throughout the band, so an emptiness proof must
-  consume integrality the model lacks.
+  positive exponent throughout the band for window constants c below
+  about 28.8, so an emptiness proof must consume integrality the
+  model lacks.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:34:16Z
 ---
 
 # research/wall/wallb/d1/bs4_corridor_bar_l225

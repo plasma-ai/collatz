@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:00:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:24:35Z
 ---
 
 # research/g2_divergence/kl/kl_count_interlock_l100/doors
@@ -23,7 +23,8 @@ different witness family.
 
 ***
 
-One door stands: the large-C1 grade question, open. It is the exact
-boundary of L100's theorem -- the grade proof is uniform only while the
-Ax2 constant stays small, and the density-amplified witnesses live on
-the other side of that boundary.
+One door stands: the large-C1 grade question, open. It marks the edge
+of L100's proof, not a proved limit of the grade -- the grade proof is
+uniform only while the Ax2 constant stays small, and the
+density-amplified witnesses lie beyond that edge, where the grade is
+neither proved nor refuted.

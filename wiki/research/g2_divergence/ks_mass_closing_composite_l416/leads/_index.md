@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:25:17Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l416/leads
@@ -30,11 +30,17 @@ One lead stands on this claim, open: the duplication-tail reading
 of the G2 door, in which level-j window classes are Haar tubes of
 measure 2^(-j), the KS-mass sum is dwell-charge times tube-volume,
 and the per-level caps of the composite's financing legs read as
-sub-duplication-rate statements for the inverse branching -- with
-the Krasikov-Lagarias difference-inequality method as the
-published engine of that shape. What would sharpen it is its own
-recorded probe: a bounded difference-inequality run at an
-unconditional per-level cap past the exact-certificate range,
-informative either way, since a failure would show the tail softer
-than recorded. The lead is DIV-face only by construction, and the
-composite spends none of it.
+sub-duplication-rate statements for the inverse branching. It
+carries a regular-variation floor (no positive regularly varying
+weight is both summable and uniformly strictly sub-duplicating) and
+a feasibility theorem: a content meeting the level-uniformity clause
+exists, for every lambda at once, iff every finite antichain of the
+beyond-Theta family satisfies the packing bound. The
+Krasikov-Lagarias difference-inequality method is the published
+engine of the duplication shape, but its density exponent counts
+preimages below a height cutoff and does not transfer to the
+level-j tube count by a change of variables. The lead's first
+increment is therefore a density-to-window transfer lemma (an
+augmented recurrence with a bounded-fiber and normalization lemma);
+no difference-inequality probe has been run. The lead is DIV-face
+only by construction, and the composite spends none of it.

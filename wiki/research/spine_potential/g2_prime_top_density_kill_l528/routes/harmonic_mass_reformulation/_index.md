@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T10:25:06Z
-updated: 2026-10-07T21:17:07Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/harmonic_mass_reformulation
@@ -20,10 +20,10 @@ updated: 2026-10-07T21:17:07Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/_index|..]]
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/harmonic_mass_reformulation/derivation|derivation]]: The four-line proof that a divergent tail with distinct selected odd
-points of divergent reciprocal sum places those points in S_B for
-every B with the S_B reciprocal sum divergent -- no estimate of B, no
-uniform stopping time, no H2 input -- plus the synthetic
-lower-mechanical model of the three bookkeeping hypotheses.
+points of divergent reciprocal sum places those points, past a finite
+prefix, in S_B for every B, so every S_B has divergent reciprocal sum
+-- no estimate of B, no uniform stopping time, no H2 input -- plus the
+synthetic lower-mechanical model of the three bookkeeping hypotheses.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/harmonic_mass_reformulation/evidence/_index|evidence/]]: Exit-determining leg for the bridge: 2267 exact dip checks on
 three templates, S_B suffix bookkeeping at B=30/60/100, real-orbit

@@ -8,11 +8,13 @@ desc: |
   wherever [9N/14, (3N - 6)/4] contains an integer -- so no bounded
   per-segment deficit (the six-unit head tax) can close it. Open: what
   beyond cell arithmetic could price the depth-cap-3 regime, and
-  whether any integral orbit realizes an alive cell.
+  whether a divergent integral orbit realizes alive cells along its
+  tail (single engineered funded segments at the alive cell
+  (19, 30) are L295's realized witnesses).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:34:39Z
 ---
 
 # research/wall/wallb/d1/m3_corridor_l300

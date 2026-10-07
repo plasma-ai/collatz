@@ -3,16 +3,17 @@ name: research/wall/foundations/depth2_reentry_forcing_l45
 desc: |
   Forcing depth >= 3 re-entries beyond L45's depth-2 density bound.
   The one recorded door is walled by the claim's own clause (iv): the
-  inhabited witness (10100)^inf (the itinerary of -5, with positive
-  shadows through n = 27) satisfies golden-mean admissibility, the
-  divergence density window, and the depth-2 bound with depth-3 share
-  zero, so no density-shaped hypothesis set can force depth 3. Any
-  successor must consume integrality, positivity, or growth; the door
-  states the reopening condition.
+  inhabited witness (10100)^inf (the itinerary of -5, every finite
+  prefix realized by positive integers, n = 27 following one period)
+  satisfies golden-mean admissibility, the divergence density window,
+  and the depth-2 bound with depth-3 share zero, so no density-shaped
+  hypothesis set can force depth 3. Any successor must consume
+  integrality, positivity, or growth; the door states the reopening
+  condition.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:33:08Z
 ---
 
 # research/wall/foundations/depth2_reentry_forcing_l45

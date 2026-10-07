@@ -3,8 +3,10 @@ name: research/spine_potential/g1_tower_kill_l527/doors
 desc: |
   The tower front's ranked ways in: the break-ledger rate law
   (the area's named missing object -- the divergent-side demand
-  a cascade cannot pay) and the recycling funnel (the composed
-  no-bounded-recycling law with its fiber-threading residual).
+  a cascade cannot pay), the recycling funnel (the composed
+  no-bounded-recycling law with its fiber-threading residual) and
+  2-adic digit forcing of the seed, beside a walled discrepancy
+  door and three dormant backlog doors.
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
@@ -70,7 +72,7 @@ mechanism, its wall answer, and a concrete first test.
 
 The open doors ride the repaired H1 form -- depths TENDING to
 infinity along pd times, the shell's do-not-weaken warning -- so
-every rate and funnel statement below quantifies against the
+every rate and funnel statement here quantifies against the
 tending form, never the merely-unbounded one. Ranked per the g1
 chapter: the rate law is the missing object; the funnel is the
 composed structure behind it; the digit-forcing door carries its

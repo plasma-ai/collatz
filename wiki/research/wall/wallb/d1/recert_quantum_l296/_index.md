@@ -7,12 +7,12 @@ desc: |
   ramp) cannot kill it; L307's kill of it reads orbit integrality,
   which the word does not carry. Ramps at M >= 3: the cone gives
   3M <= 2k at every depth, but the exact deficit is computed here only
-  at M = 2; there a bounded deficit cannot close the wide corridor,
-  and the per-M gauge lives on L299/L300/L532.
+  at M = 2; at M >= 3 a bounded deficit cannot close the wide
+  corridor, and the per-M gauge lives on L299/L300/L532.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:34:58Z
 ---
 
 # research/wall/wallb/d1/recert_quantum_l296

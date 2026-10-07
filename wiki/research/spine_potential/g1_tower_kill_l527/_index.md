@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527
@@ -21,8 +21,10 @@ updated: 2026-09-07T06:00:46Z
 
 [[research/spine_potential/g1_tower_kill_l527/doors/_index|doors/]]: The tower front's ranked ways in: the break-ledger rate law
 (the area's named missing object -- the divergent-side demand
-a cascade cannot pay) and the recycling funnel (the composed
-no-bounded-recycling law with its fiber-threading residual).
+a cascade cannot pay), the recycling funnel (the composed
+no-bounded-recycling law with its fiber-threading residual) and
+2-adic digit forcing of the seed, beside a walled discrepancy
+door and three dormant backlog doors.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/_index|leads/]]: The kill shell's lead folder: durable observations on the tower
 horn, each at its own recorded standing — for example the
@@ -31,14 +33,14 @@ unsatisfiable on positive orbits; their reach is the
 density-deficient regime the corpus already excludes). Tier-0 by
 construction; one directory per idea.
 
-[[research/spine_potential/g1_tower_kill_l527/routes/_index|routes/]]: Routes of L527: the anchor-clearance reduction -- H1 restated
-exactly on the anchor stream L379's THEOREM U governs, with the
-pd predicate positional and the clearance carrying a one-block
-recursion, so the rank-1 rate law and the hop identity share one
-coordinate system -- and the record-financing map, the numbered
-path from held rows to the kill with its gap narrowed to one
-induced hop (the first-attainer financing law, split into lower
-and upper laws).
+[[research/spine_potential/g1_tower_kill_l527/routes/_index|routes/]]: Routes of L527: reformulations, end-to-end maps, candidate lemmas,
+posed sub-problems and dead routes, one entry each. Two frame the
+rest: the anchor-clearance reduction -- H1 restated exactly on the
+anchor stream L379's THEOREM U governs, with the pd predicate
+positional and the clearance carrying a one-block recursion -- and
+the record-financing map, the numbered path from held rows to the
+kill with its gap narrowed to one induced hop (the first-attainer
+financing law, split into lower and upper laws).
 
 ***
 

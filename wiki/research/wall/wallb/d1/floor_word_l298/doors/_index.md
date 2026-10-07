@@ -2,13 +2,14 @@
 name: research/wall/wallb/d1/floor_word_l298/doors
 desc: |
   Doors of L298: the two fences the theorem package leaves open
-  -- whether any integral orbit realizes a funded floor segment,
-  and the census/characterization terrain beyond the N <= 45
-  fence where the counted non-tight words live.
+  -- whether a divergent tail can walk the funded M = 2 corridor
+  (five engineered integers realize single funded floor segments
+  at (19, 30)), and the census/characterization terrain beyond
+  the N <= 45 fence where the counted non-tight words live.
 tags: []
 sources: []
 created: 2026-07-24T01:06:41Z
-updated: 2026-10-07T20:15:08Z
+updated: 2026-10-07T21:34:39Z
 ---
 
 # research/wall/wallb/d1/floor_word_l298/doors
@@ -28,8 +29,10 @@ tight cell (19, 30), while natural batteries contain none.
 ***
 
 Both doors are honest fences of the proved package, not gaps in it:
-the realization door carries the corridor's open exhibit/exclusion
-question at M = 2, now sharpened by uniqueness to a single target
+the realization door carries the corridor's open question at M = 2
+-- whether a divergent tail can walk the funded corridor, single
+funded floor segments at (19, 30) being realized only by L295's
+engineered witnesses -- sharpened by uniqueness to a single target
 word per tight cell; the census door carries the uncomputed terrain
 beyond N = 45 and the uncharacterized structure of the counted
 non-tight words.

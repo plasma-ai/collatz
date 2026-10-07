@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/wallb/connector/theorem_aw_anchored_depth_law_l332
@@ -20,8 +20,8 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/wall/wallb/connector/theorem_aw_anchored_depth_law_l332/doors/_index|doors/]]: Doors of L332: the shallow-horn premium rate (the dichotomy's
 unpriced horn, open) and the engineered deep-anchor terrain
-program (realized batteries stop at d = 3; the Terras word lift
-reaches d in [4, 64], open).
+program (realized batteries stop at d = 3; engineered populations
+at d in [4, 64] by the Terras word lift, open).
 
 ***
 

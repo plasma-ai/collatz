@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-22T04:07:51Z
-updated: 2026-10-07T20:54:52Z
+updated: 2026-10-07T21:29:46Z
 ---
 
 # research/leads
@@ -69,7 +69,8 @@ The shelf folder is
   Open lead: closing the parity-branching piece structure into a group lands in
   Kohl's class-transposition group CT_{2,3}(Z) ...
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|auxiliary_modulus_vacuity]]:
-  Dead: auxiliary-modulus programs against the closure demand are vacuous.
+  Closed (refuted): auxiliary-modulus programs against the closure demand are
+  vacuous.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/banach_tarski_gating_protocol/_index|banach_tarski_gating_protocol]]:
   Open lead: six recorded links order the Banach-Tarski entries into one gated
   protocol -- L269's certified atom counts as D1's acceptance test, L153(d) as
@@ -93,8 +94,8 @@ The shelf folder is
   census, L371's determinant primes, the published m <= 91 frontier) for schema
   uniformity across cells.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/character_one_bit_ceiling/_index|character_one_bit_ceiling]]:
-  Dead: character/symbol arguments cannot close primitive m >= 3 vanishing
-  demands at the full modulus.
+  Closed (refuted): character/symbol arguments cannot close primitive m >= 3
+  vanishing demands at the full modulus.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/completion_fiber_escape_bound/_index|completion_fiber_escape_bound]]:
   An elementary completion-side fiber bound via (4/3)-orbit escape, its literal
   form refuted and its corrected form verified: the boundary-free estimate is
@@ -123,7 +124,7 @@ The shelf folder is
   relation EQUIVALENT to a nontrivial 3n+1 cycle, stated in the domain-retaining
   germ calculus the GGT grave's Ore leg demands back.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ggt_symbolic_instrument_graves/_index|ggt_symbolic_instrument_graves]]:
-  Dead lead: four geometric-group-theory kills with reopening conditions:
+  Closed (refuted): four geometric-group-theory kills with reopening conditions:
   BNS/Sigma finite-place blindness; finite-language statistics on a full shift;
   the faithful but non-contracting BS(1,3) automaton action ...
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|gt_tarski_side]]:
@@ -163,10 +164,11 @@ The shelf folder is
   nontrivial-cycle and divergent-orbit conjectures — is restatable on ANY single
   arithmetic progression {A + Bn} (Kenneth Monks 2006, Proc. AMS 134).
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/no_bounded_term_reduction/_index|no_bounded_term_reduction]]:
-  Dead: no bounded-term reduction of the m-block closure equation exists.
+  Closed (refuted): no bounded-term reduction of the m-block closure equation
+  exists.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/no_conjugation_wall/_index|no_conjugation_wall]]:
-  Dead: the classical vanishing-sum shelf does not transport to (Z/Delta)^x at
-  unknown factorization.
+  Closed (refuted): the classical vanishing-sum shelf does not transport to
+  (Z/Delta)^x at unknown factorization.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/odometer_full_group_boundary/_index|odometer_full_group_boundary]]:
   Open literature lead: Juschenko-Monod (Theorem A) makes topological full
   groups of minimal Cantor systems amenable.
@@ -189,8 +191,8 @@ The shelf folder is
   Open lead: Kohl's generators are involutions, so M = a + b + c is bounded
   self-adjoint on l^2(Z), reduced by every G_T-orbit, and its asymptotic
   spectral data (norm, atoms, spectral type, density of states) threads both
-  recorded fences: each moment is a fenced finite-ball return probability, the
-  limit is an infinite-tail invariant.
+  recorded fences: each moment is a fenced finite-ball return count, the limit
+  is an infinite-tail invariant.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/second_root_factor_bridge/_index|second_root_factor_bridge]]:
   Open lead: the genus-flavored dichotomy "an inequivalent second square root of
   2 mod Delta exposes a factor" has a TRUE computable branch — gcd(s -+ r,
@@ -204,7 +206,7 @@ The shelf folder is
   transitivity, and the section map s bijects its orbits on Z with the
   undirected T-components.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/small_m_exact_cvp_compressions/_index|small_m_exact_cvp_compressions]]:
-  Dead lead: exact CVP via structured classes at small-m compressions.
+  Closed (refuted): exact CVP via structured classes at small-m compressions.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/split_support_three_frame_rung/_index|split_support_three_frame_rung]]:
   Lead (tier 0): on the area-3 split-support stratum the defect is two carry
   monomials with coefficients in {1,5,7}; three shift frames close all 979,308
@@ -218,18 +220,18 @@ The shelf folder is
   of the T/H window, where no single unit shift serves both defect monomials.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/survivor_qsd_diffusive_repose/_index|survivor_qsd_diffusive_repose]]:
   Survivor conditioning IS quasi-stationarity: the tilt centers the
-  log-multiplier at exactly zero, the conditioned mod-p walk is diffusive
-  (Theta((log p)^2)), and the uniform-spectral-gap demand is false-shaped and
-  unnecessary.
+  log-multiplier at exactly zero, the conditioned mod-p walk mixes within
+  `O(log p)` crossings on every computed prime (`10^2` to `10^6`), and the
+  uniform-spectral-gap question is open.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/_index|tail_cap_discrepancy_reduction]]:
   The moving-tail cap bridge (TC) — the localization the tier-1 universal-prefix
   lemma needs on an MCLD residual cell — reduces via the exact split identity to
   a one-sided discrepancy bound inside the band-forced strip.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/three_gap_rotation_port/_index|three_gap_rotation_port]]:
-  Dead: the naive three-distance port of the displacement demand fails on exact
-  data — the ladder's rank increments across one window vary 233 to 1, and its
-  gap alphabet roughly doubles per octave, so no finite interval-exchange model
-  covers any fixed scale.
+  Closed (refuted): the naive three-distance port of the displacement demand
+  fails on exact data — the ladder's rank increments across one window vary 233
+  to 1, and its gap alphabet roughly doubles per octave, so no finite
+  interval-exchange model covers any fixed scale.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|tight_groupoid_localization]]:
   Open literature lead: the GGT grave's Ore leg (d) states its reopening
   condition -- a non-Ore localization retaining the domain calculus and the +1
@@ -238,8 +240,8 @@ The shelf folder is
   Open lead: a q-Lucas-style exact-evaluation program for the (2,3)-deformed
   binomial structure of the closure sum, consuming only the cell relation.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/uniform_baker_davenport_gap/_index|uniform_baker_davenport_gap]]:
-  Dead lead: a uniform Baker–Davenport reduction over the admissible exponential
-  phase family as the missing containment tool.
+  Closed (refuted): a uniform Baker–Davenport reduction over the admissible
+  exponential phase family as the missing containment tool.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/window_minimum_sweep/_index|window_minimum_sweep]]:
   Lead (cost estimate, measured): g1's cheapest known computation is the
   window-restricted minimum sweep ...
@@ -253,8 +255,8 @@ The shelf folder is
   Open lead: an exact oriented successor instrument for the carry spectrum at
   the full modulus.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/four_currency_exhaustion/_index|four_currency_exhaustion]]:
-  Closed lead (survey negative of record): the published shelf at the corner's
-  distinguished point is EMPTY.
+  Closed (refuted): survey negative of record; the published shelf at the
+  corner's distinguished point is EMPTY.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/_index|full_modulus_exponential_congruence]]:
   Open lead: the corner closure demand restated as an m-term two-parameter
   exponential congruence in (Z/Delta)^*, with the cell relation u^K 2^(A-K) = 1.
@@ -263,13 +265,13 @@ The shelf folder is
   2^(A-2) sum 2^(d_m) G^m mod Delta, (d_m) the deviation from the standard word,
   G^K = 2, G^A = 3.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/pushforward_dilation_ladder/_index|pushforward_dilation_ladder]]:
-  Walled lead: the oriented push-forward comparison, and the proof that the
+  Closed (refuted): the oriented push-forward comparison, and the proof that the
   whole dilation/covariance genre is content-blind.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/spacing_shelf_exhaustion/_index|spacing_shelf_exhaustion]]:
-  Closed lead (survey negative of record): the published spacing shelf is EMPTY
-  at the displacement demand.
+  Closed (refuted): survey negative of record; the published spacing shelf is
+  EMPTY at the displacement demand.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta_phase_certificate]]:
-  Closed lead: the discrete-Gaussian theta phase certificate at the (7,5)
+  Closed (refuted): the discrete-Gaussian theta phase certificate at the (7,5)
   exemplar — the genre has no reductive power.
 
 #### Leads of the d1_d3_orbit_partition_enrichment door
@@ -304,11 +306,11 @@ The shelf folder is
   run on the Φ-anchor chain through the dictionary's empty EARLY branch and
   FLOOR-refined wash — (3/2)((5/3)^m − 1)(h_a − 1) ≤ 24H_a + 30m + C_FLOOR ...
 - [[research/spine_potential/g1_tower_kill_l527/leads/anchor_free_zone/_index|anchor_free_zone]]:
-  The anchor free zone (tier 0; both inputs tier-0): every anchor of a positive
-  realized orbit obeys 2^{d_r+O_r} <= 3^{O_r}(M+1), so the 14/41 depth strip,
-  the conductor-floor region, and every effective-irrationality face for log2 3
-  are EMPTY late, each in an O(log M) window; the clearance is capped linearly
-  in O_r.
+  The anchor free zone (tier 0; inputs at tiers 0 and 1): every anchor of a
+  positive realized orbit obeys 2^{d_r+O_r} <= 3^{O_r}(M+1), so the 14/41 depth
+  strip, the conductor-floor region, and every effective-irrationality face for
+  log2 3 are EMPTY late, each in an O(log M) window; the clearance is capped
+  linearly in O_r.
 - [[research/spine_potential/g1_tower_kill_l527/leads/clearance_carry_transport_obstruction/_index|clearance_carry_transport_obstruction]]:
   Obstruction record: the exact lift-aware transport of the canonical carry
   residue across an anchor hop; its zero-tape specialization is exactly THEOREM
@@ -366,10 +368,10 @@ The shelf folder is
   family threading one word's alignment set would falsify it and name G1's
   compulsory char-0 consumption.
 - [[research/spine_potential/g1_tower_kill_l527/leads/gap_financed_subkappa_exclusion/_index|gap_financed_subkappa_exclusion]]:
-  Dead lead, kept for its obstruction: no gap-financed H1 word sits below the
-  kappa complexity slope -- unbounded zero-gaps beside H1's unbounded one-runs
-  force p_w(K) >= 2K exactly (two-sided boundary factors), so the would-be
-  sub-kappa witness class of long-gap constructions is empty and the
+  Closed (refuted): kept for its obstruction; no gap-financed H1 word sits below
+  the kappa complexity slope -- unbounded zero-gaps beside H1's unbounded
+  one-runs force p_w(K) >= 2K exactly (two-sided boundary factors), so the
+  would-be sub-kappa witness class of long-gap constructions is empty and the
   unbounded-gap face of the multi-zero floor question resolves at floor 2, above
   the 19/10 single-zero floor.
 - [[research/spine_potential/g1_tower_kill_l527/leads/growing_depth_offset_window/_index|growing_depth_offset_window]]:
@@ -456,10 +458,11 @@ The shelf folder is
   every threshold V on the zero-prelude family n = 2^{2q}−1 — a depth-D entry
   anchor, every later pd anchor post-tape, at log cost.
 - [[research/spine_potential/g1_tower_kill_l527/leads/post_tape_universality/_index|post_tape_universality]]:
-  Door-facing lead for post-tape universality, minted as L600: every finite word
-  of positional anchor-stream data is realized on a positive integer orbit
-  strictly after tape exhaustion with access payment exactly 0 — no
-  finite-window positional conditioning forces a new inverse-cylinder bit.
+  Door-facing lead for post-tape universality, minted as L600: every finite
+  odd-start parity word, with the window data it determines, is realized on a
+  positive integer orbit strictly after tape exhaustion with access payment
+  exactly 0 — no finite-window positional conditioning forces a new
+  inverse-cylinder bit.
 - [[research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|qdifference_window_correction]]:
   Primary-source transcription behind the q-difference fence: the recorded
   ceiling B/A < 3/2 is only the Szász 1915 (beta = 0) slice of Zudilin ...
@@ -469,18 +472,18 @@ The shelf folder is
   explicit DIV* word meeting every positional corpus law ...
 - [[research/spine_potential/g1_tower_kill_l527/leads/reanchor_realizer_pinch/_index|reanchor_realizer_pinch]]:
   The quantitative re-anchor/realizer pinch: what strong H1 costs on the integer
-  slice, both constants optimal; candidate proofs, tier 0.
+  slice, both constants optimal for their routes; candidate proofs, tier 0.
 - [[research/spine_potential/g1_tower_kill_l527/leads/record_drop_is_free/_index|record_drop_is_free]]:
-  Walled route: "exclude sustained record DROP on a divergent H1 orbit" is dead
-  — the suffix-record score S = 3δ − 2p drops at linear rate c = 5 − 3·log2 3 on
-  EVERY divergent orbit, by the Archimedean growth cap and the LOCK alone, no H1
-  input.
+  Closed (refuted): walled route; "exclude sustained record DROP on a divergent
+  H1 orbit" is dead — the suffix-record score S = 3δ − 2p drops at linear rate c
+  = 5 − 3·log2 3 on EVERY divergent orbit, by the Archimedean growth cap and the
+  LOCK alone, no H1 input.
 - [[research/spine_potential/g1_tower_kill_l527/leads/reformulation_quarry_census/_index|reformulation_quarry_census]]:
   A census, with verdicts, of foreign reformulation candidates for the tower
   kill: what each printed family offers, why it transports or not, and the
   standing empties ...
 - [[research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/_index|rj_affine_rigidity_program]]:
-  Dead as posed: positive-entropy Collatz empirical laws carry only a
+  Closed (refuted): positive-entropy Collatz empirical laws carry only a
   branch-affine split balance, not joint times-2/times-3 invariance ...
 - [[research/spine_potential/g1_tower_kill_l527/leads/rooted_growth_certificate/_index|rooted_growth_certificate]]:
   A rooted-path soundness wrapper for the two-post-tape weld demand: exact
@@ -491,16 +494,16 @@ The shelf folder is
   Open lead: THEOREM E-U (uss_j0_unified_join, candidate) aimed at the
   digit-forcing bridge's open sub-critical region.
 - [[research/spine_potential/g1_tower_kill_l527/leads/signed_presentation_inequality/_index|signed_presentation_inequality]]:
-  Dead lead: the Signed Presentation Inequality (factor complexity vs. K^A x log
-  positional height at the appearance horizon x plus-lift storage) is false as
-  stated (presentation-delay plateau; candidate proof) and inert for L527 even
-  where true (no height ceiling from DIV* cap H1; eventual form); a pincer
-  closes every shape f(H*).
+  Closed (refuted): the Signed Presentation Inequality (factor complexity vs.
+  K^A x log positional height at the appearance horizon x plus-lift storage) is
+  false as stated (presentation-delay plateau; candidate proof) and inert for
+  L527 even where true (no height ceiling from DIV* cap H1; eventual form); a
+  pincer closes every shape f(H*).
 - [[research/spine_potential/g1_tower_kill_l527/leads/single_sided_supply_channel/_index|single_sided_supply_channel]]:
-  Structural narrowing of the rank-1 door's injection (b): L610's bank escape
-  kills its two-sided face from divergence alone (bounded-bank pairs stop, after
-  an explicit count); the sole surviving channel — a low landing from a high
-  source ...
+  Structural narrowing of the rank-1 door's injection (b): L610's bank escape,
+  conditional on repaired L591, kills its two-sided face from divergence alone
+  (bounded-bank pairs stop, after an explicit count); the sole surviving channel
+  — a low landing from a high source ...
 - [[research/spine_potential/g1_tower_kill_l527/leads/sparse_twist_minimal_fold/_index|sparse_twist_minimal_fold]]:
   Lead: the minimal q-Pade vanishing demand of the drift tower's first rung --
   2-adic irrationality of the twisted ramp series F_S for every infinite
@@ -524,9 +527,9 @@ The shelf folder is
   seed realizing a V-sustainable pd-interval of clock length L — any growing G_V
   finitizes (S) with explicit F(B).
 - [[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument]]:
-  Dead-with-obstruction record for the FLOOR branch of the weld dichotomy's
-  surviving shape (f): FLOOR's word law is Archimedean convergence of the
-  Bernstein series whose 2-adic limit IS nu(w) ...
+  Open lead (scoped obstruction record) for the FLOOR branch of the weld
+  dichotomy's surviving shape (f): FLOOR's word law is Archimedean convergence
+  of the Bernstein series whose 2-adic limit IS nu(w) ...
 - [[research/spine_potential/g1_tower_kill_l527/leads/tape_bit_dictionary/_index|tape_bit_dictionary]]:
   The exact tape-bit dictionary: a new inverse-cylinder bit is written exactly
   when the demanded parity disagrees with the read prefix's own orbit parity —
@@ -549,10 +552,10 @@ The shelf folder is
   The rewriting reformulation read against the demand bar: Collatz is published
   as termination of a mixed binary-ternary rewriting system
   (Yolcu-Aaronson-Heule), a termination certificate is exactly a Psi-form
-  supplier with the bar's two clauses fused, and their printed exclusion of the
-  matrix-interpretation class is a foreign echo of the (ii)-failure ledger; the
-  bridge obligation is presenting the residual cell as a rewriting restriction,
-  which is likely not finitely presentable.
+  supplier with the bar's two clauses fused, and their printed exclusion of
+  natural matrix interpretations for Zantema's unary system is a foreign echo of
+  the (ii)-failure ledger; the bridge obligation is presenting the residual cell
+  as a rewriting restriction, which is likely not finitely presentable.
 - [[research/spine_potential/g1_tower_kill_l527/leads/tif_demand_law_reduction/_index|tif_demand_law_reduction]]:
   Lead: TIF* on the DIV*-and-H1 class is exactly the dual-completion demand
   law's epsilon=2 instance (numerator -C_N 3^{-O_N}, offset {0}, one-sided
@@ -586,11 +589,11 @@ The shelf folder is
   -delta(r_J,d_J) = d_J - floor(log2 x-hat_J) and the firing predicates
   coincide, both concluding nu(v) not in Z_{>=0} (TIF*'s need).
 - [[research/spine_potential/g1_tower_kill_l527/leads/w_r_rent_witness/_index|w_r_rent_witness]]:
-  The witness word w_R (runs d_1 = 8, d_{i+1} = ceil(6 d_i/5), gaps g_i = ceil(3
-  d_i/10)) satisfies H1 (tending, non-vacuous), DIV*, THEOREM E at every audited
-  zero, ones-density 0.769 > log_3 2, AND archimedean size-rent v(n) <= log2
-  H_w(n) + 8 simultaneously — killing the reading that positive H1 structural
-  laws composed against size-rent bookkeeping contradict.
+  Closed (refuted): the witness word w_R (runs d_1 = 8, d_{i+1} = ceil(6 d_i/5),
+  gaps g_i = ceil(3 d_i/10)) satisfies H1 (tending, non-vacuous), DIV*, THEOREM
+  E at every audited zero, ones-density 0.769 > log_3 2, AND archimedean
+  size-rent v(n) <= log2 H_w(n) + 8 simultaneously — killing the reading that
+  positive H1 structural laws composed against size-rent bookkeeping contradict.
 - [[research/spine_potential/g1_tower_kill_l527/leads/wedge_interior_height_kill/_index|wedge_interior_height_kill]]:
   The block-height CRITERION's H-convergence form, read through Stolz-Cesaro on
   geometric-type interior schedules, closes THEOREM R2's conjectured wedge-wide
@@ -603,12 +606,12 @@ The shelf folder is
   demand (candidate proof), correcting the non-complete all-anchors-pd block
   grammar; the exact linear deficit demand on that special subgrammar ...
 - [[research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/_index|whole_history_weld_escape]]:
-  The finite escape from the clearance-conditioned wall: whole-history and
-  positive-density grammar conditioning evade the block-support restriction, and
-  the escape is REAL on integers ...
+  The escape from the clearance-conditioned wall: whole-history and
+  positive-density conditioning evade the block-support restriction, and it is
+  real on integers — named seeds carry ...
 - [[research/spine_potential/g1_tower_kill_l527/leads/wide_gap_ratio_corridor/_index|wide_gap_ratio_corridor]]:
-  The geometric wide-gap ratio corridor: an advertised DIV*^H1 blind spot that
-  does not exist.
+  Closed (refuted): the geometric wide-gap ratio corridor: an advertised DIV*^H1
+  blind spot that does not exist ...
 
 #### Leads of the digit_forcing door
 
@@ -650,8 +653,8 @@ its shelf folder is
   Lead: the band-to-digit transfer, the stabilization_bridge door's named
   missing object, at the exact layer: digit extraction, the zero-run/coset weld,
   the lift dichotomy, the interface identity (anchored-floor EQUIVALENT to the
-  kill — no importable engine), the branch and parity criteria (moduli 8 and 2),
-  and the diagonal subclass, first theorem on the datum.
+  kill — no importable engine), the branch and parity criteria (moduli at most
+  16 and 2), and the diagonal subclass, first theorem on the datum.
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]]:
   The pointwise carry non-stabilization principle (NSP), claim-shaped on the
   unit-gap family; a first proved class by a new instrument (THEOREM U's
@@ -695,13 +698,14 @@ its shelf folder is
   recursive family qualitatively IF the consumer seam resolves anchored (bounded
   (m,s)); the five-term rank-two expansion is exact.
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/esteady_coset_minimum/_index|esteady_coset_minimum]]:
-  Dead lead (recorded against re-derivation): transposing the windowed
+  Closed (refuted): recorded against re-derivation; transposing the windowed
   coset-minimum geometry of the center gate to the E-steady anchors dies at the
   one-coset collapse ...
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]]:
-  Lead: the even bank is ledger-decided. Its total is capped by a pure (d,g)
-  quantity in the slope excess R of reset-toll clause (f); divergence is
-  EQUIVALENT to sum 2^{-R_j} = infinity -- the word decides the bank both ways.
+  Closed (resolved): the even bank is ledger-decided. Its total is capped by a
+  pure (d,g) quantity in the slope excess R of reset-toll clause (f), and
+  divergence is EQUIVALENT to sum 2^{-R_j} = infinity -- the word decides the
+  bank both ways.
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_carry_corridor/_index|even_carry_corridor]]:
   On every Div-and-CT germ the U-clock identity U_N 2^N = U_0 3^{O_N} Q_N forces
   the even-carry residual Q to infinity, while the unconditional cap Q_N^2 <=
@@ -726,18 +730,18 @@ its shelf folder is
   collision-free transversal embedding, the window-uniform bound GT(6), and
   exact dyadic summation.
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]]:
-  Lead (Tier 0, author-recorded): the orbit-cardinality counting mechanism
-  replacing the -1 involution.
+  Lead: the orbit-cardinality counting mechanism replacing the -1 involution.
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/h2_flat_spike_split/_index|h2_flat_spike_split]]:
-  Dead lead (probe-design tautology): the flat/spike split of H2 events has no
-  measurable arithmetic content beyond its definition ...
+  Closed (refuted): probe-design tautology; the flat/spike split of H2 events
+  has no measurable arithmetic content beyond its definition ...
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/_index|hecke_diagonal_path_rigidity]]:
-  Dead reformulation lead as recorded, under every convention its text offers:
-  with 3 in S every Borel prefix matrix lies in GL2(Z[1/6]) and the path is
-  constant; any S containing 2 erases the unipotent (+1) coordinate from the
-  left quotient ...
+  Closed (refuted): reformulation lead as recorded, under every convention its
+  text offers: with 3 in S every Borel prefix matrix lies in GL2(Z[1/6]) and the
+  path is constant; any S containing 2 erases the unipotent (+1) coordinate from
+  the left quotient ...
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision/_index|height_complexity_collision]]:
-  Folded into band_to_digit_transfer; this stub preserves the link target.
+  Closed (superseded): folded into band_to_digit_transfer; this stub preserves
+  the link target.
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ifs_finiteness_reformulation/_index|ifs_finiteness_reformulation]]:
   Reformulation lead (equivalent): the canonical-cell kill is equivalent to the
   attractor V of the 2-adic IFS {(8z-4)/9, (16z-8)/27} meeting Z_{>=1} finitely
@@ -746,9 +750,9 @@ its shelf folder is
   The exact block-capacity currency behind KILL-W, probed green: distinct odd
   points in one dyadic block fund strictly less than 1/6 bit ...
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/_index|ladder_slicing_two_base_repulsion]]:
-  Sketch-map: the coset-minimum reduction casts the bounded-depth residual as
-  two-base digit structure of one rational family at S-unit conductors — the
-  grammar of Shmerkin–Wu–Yu slicing, two-base repulsion free of linear-forms
+  Sketch-map: the coset-minimum reduction, if its inventory theorem lands, casts
+  the bounded-depth residual as two-base digit structure at S-unit conductors —
+  the grammar of Shmerkin–Wu–Yu slicing, two-base repulsion free of linear-forms
   input.
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving/_index|ledger_census_power_saving]]:
   Lead: the per-window census upgrades the FORCED convergent ledger from
@@ -793,27 +797,28 @@ its shelf folder is
   Baseline lead: six published-frontier facts divergence-side leads are read
   against.
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/refill_supply_census/_index|refill_supply_census]]:
-  Dead: the finite-prefix genuine-versus-CRT refill diagnostic is impossible in
-  principle — every CRT hop schedule is realized by a genuine positive integer
-  on its whole finite prefix.
+  Closed (refuted): the finite-prefix genuine-versus-CRT refill diagnostic is
+  impossible in principle — every CRT hop schedule is realized by a genuine
+  positive integer on its whole finite prefix.
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity/_index|repetition_length_rigidity]]:
   Repetition-length rigidity on the H2 face (L11(3), effective form): j copies
   of a length-L parity block force 2^{L(j-1)} | x_{k+L} - x_k.
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/_index|reset_toll_ceiling]]:
-  Lead: the reset-toll instrument on the bounded-clearance anchor stream and its
-  ceiling -- the local toll is L577(C) read off the max, its Archimedean form is
-  the honest hop cubed (an identity on the local-demand branch), and the whole
-  instrument reduces to L577(C) summed plus the even-bank slack.
+  Closed (refuted): the reset-toll instrument on the bounded-clearance anchor
+  stream and its ceiling -- the local toll is L577(C) read off the max, its
+  Archimedean form is the honest hop cubed (an identity on the local-demand
+  branch), and the whole instrument reduces to L577(C) summed plus the even-bank
+  slack.
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/rozier_terracol_import/_index|rozier_terracol_import]]:
   Rozier–Terracol's paradoxical windows (arXiv:2502.00948) are subcritical
   windows carry-financed; the bracket verified and independently re-enumerated
   (593 window pairs; 559/593 shallow at BOTH endpoints).
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/_index|shift_coordinate_constant2_kill]]:
-  Lead (Tier 0, author-recorded): the 2-adic shift coordinate u_N = -A_N/P_{N+1}
-  rewrites the parity transfer law as one exact renewal on Z_2; the pure-depth-2
-  sustaining set is the explicit self-similar set 8*3^{-M} + 2K with an exact
-  capital formula; and a THEOREM lands: no all-odd tail is eventually constant
-  depth 2 (-1 in <8> mod 3^v kills the digit window).
+  Closed (resolved): the 2-adic shift coordinate u_N = -A_N/P_{N+1} rewrites the
+  parity transfer law as one exact renewal on Z_2; the pure-depth-2 sustaining
+  set is the explicit self-similar set 8*3^{-M} + 2K with an exact capital
+  formula; and a THEOREM lands: no all-odd tail is eventually constant depth 2
+  (-1 in <8> mod 3^v kills the digit window).
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]:
   P5 on unit-gap depth-{2,3} germs: return system, lift criterion, scoped walls
   and conserved-offset window.
@@ -842,16 +847,16 @@ its shelf folder is
   The cylinder endpoint is always the canonical LOW representative: 0 <= a_N <
   3^{O_N} at every prefix.
 - [[research/spine_potential/no_divergent_orbit_l529/leads/banach_tarski_mean_channel/_index|banach_tarski_mean_channel]]:
-  Dead lead: the Tarski-alternative bridge from paradoxical decompositions to
-  no-divergence is severed unconditionally ...
+  Closed (refuted): the Tarski-alternative bridge from paradoxical
+  decompositions to no-divergence is severed unconditionally ...
 - [[research/spine_potential/no_divergent_orbit_l529/leads/band_crossing_pinch/_index|band_crossing_pinch]]:
   Two-sided pinch on the escape clock: 2.7095 H* - 1 <= N* <= 32 S_inf 2^{H*} +
   lower order — the upper bound is the first exact UPPER instrument on N* —
   resting on the exact word-side crossing law C1-C4 (descents pre-paid by
   ascents).
 - [[research/spine_potential/no_divergent_orbit_l529/leads/cell_a_import_stones/_index|cell_a_import_stones]]:
-  Dead lead: the cell-(a) import stones -- finite-modulus equidistribution is
-  exact and vacuous (dies at the carry crossing) ...
+  Closed (refuted): the cell-(a) import stones -- finite-modulus
+  equidistribution is exact and vacuous (dies at the carry crossing) ...
 - [[research/spine_potential/no_divergent_orbit_l529/leads/chi_finiteness_reformulation/_index|chi_finiteness_reformulation]]:
   Reformulation (equivalent as posed; bridge owed): L529 iff chi(n) < infinity
   for every n >= 1, chi the coefficient stopping time of the Terras
@@ -862,12 +867,12 @@ its shelf folder is
   delta_i (delta -> inf, summable 2^{-delta}, delta = o(i)), Sigma 2^{a_i}
   3^{-(i+1)} is never a negative rational integer.
 - [[research/spine_potential/no_divergent_orbit_l529/leads/denominator_fibration/_index|denominator_fibration]]:
-  Reformulation lead (equivalent-and-wider target): T on Z_2 ∩ Q preserves
+  Reformulation lead (stronger, wider target): T on Z_2 ∩ Q preserves
   denominators, and the denominator-q fiber is exactly the 3n+q family — the
   covariance family is one map's fibration.
 - [[research/spine_potential/no_divergent_orbit_l529/leads/dissipative_skew_product_frame/_index|dissipative_skew_product_frame]]:
-  Dead lead: the measure frame for divergence. The skew product over the
-  shortcut map preserves Haar x e^{-t}dt exactly (kappa = 1) and is totally
+  Closed (superseded): the measure frame for divergence. The skew product over
+  the shortcut map preserves Haar x e^{-t}dt (kappa = 1) and is totally
   dissipative, but it is a re-coordinatization of the drift identity: everything
   its marked-lattice bridge can say is carried by L31/L44/L63/L189 in sharper
   form, its type-III_1 reading belongs to the separate inverse-branch relation,
@@ -890,11 +895,12 @@ its shelf folder is
   non-eventually-periodic anchor word with rho_N -> infinity has V(W) not in
   Z_{>0} ...
 - [[research/spine_potential/no_divergent_orbit_l529/leads/ghost_model_strength_ladder/_index|ghost_model_strength_ladder]]:
-  Open lead: semantic independence testing by the ghost-model method run UP the
-  carrier ladder -- locate the first carrier (axioms, statistics, pd-depth laws,
-  the coset dictionary, T=F) whose statement-shadow admits no divergent abstract
-  model; below it a carrier provably cannot kill L529 alone, above it is where
-  genuine wild-place input enters.
+  Open lead: semantic independence testing by the ghost-model method run on each
+  carrier -- test each carrier's abstract shadow (axioms, statistics, pd-depth
+  laws, the coset dictionary, T=F) for a divergent model; a carrier whose shadow
+  has one cannot kill L529 alone (L34 (c)), while a shadow with no divergent
+  model would itself prove L529, so the method yields negative information about
+  carriers only.
 - [[research/spine_potential/no_divergent_orbit_l529/leads/maxplus_bellman_form/_index|maxplus_bellman_form]]:
   Open reformulation lead, equivalent direction: no divergent orbit iff V =
   max(id, V o T) has a pointwise-finite solution (minimal solution = orbit sup);
@@ -919,8 +925,9 @@ its shelf folder is
 - [[research/spine_potential/no_divergent_orbit_l529/leads/strengthened_gt_ceiling/_index|strengthened_gt_ceiling]]:
   Lead (reformulation): "every divergent trajectory of T has O(log X) odd points
   below X" -- the full occupancy ceiling stated as a foreign-readable
-  strengthening of Garcia-Tal's reciprocal-sum theorem (L683, tier 0), from
-  summability to point counting.
+  strengthening of Garcia-Tal's power-saving count (their window bound (6),
+  behind L683's reciprocal sum, tier 0), from O(X^(1-c) log X) points to O(log
+  X).
 - [[research/spine_potential/no_divergent_orbit_l529/leads/three_shell_no_go_convergence/_index|three_shell_no_go_convergence]]:
   Comparison of scoped obstructions on the L527 and L529 routes: the two weld
   shapes, the CARRY normal form, and finite-window realized-word counting.
@@ -950,8 +957,8 @@ its shelf folder is
   admitted.
 - [[research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|conditional_routes_market]]:
   Tier-0 conditional-routes market: irrationality-measure, Archimedean Baker,
-  abc-size, and published effective x2x3 repulsion channels are killed at their
-  exact interfaces ...
+  abc-size and x2x3 repulsion channels are killed at their interfaces; so, for
+  L568's every-rung ...
 - [[research/spine_potential/reaching_one_iff_kills_l315/leads/coset_minimum_descent_sufficiency/_index|coset_minimum_descent_sufficiency]]:
   Tier-0 sufficiency lead. The orbit-free condition K_cmd asks every integer
   seed z >= 3 for a finite two-rung keyhole reading whose decoded +1 carry
@@ -970,8 +977,8 @@ its shelf folder is
   floor for affine carries modulo 2^p-3^k with geometric persistence of the tape
   seed's binary digits on DIV*.
 - [[research/spine_potential/reaching_one_iff_kills_l315/leads/kc_corner_window_weld/_index|kc_corner_window_weld]]:
-  Cross-front weld, tier 0: K_C, the sufficiency ladder's shared cycle clause (=
-  K_0), restricted to a cell (p,k) IS the corner_window door's
+  Cross-front weld of two predicates: K_C, the sufficiency ladder's shared cycle
+  clause (= K_0), restricted to a cell (p,k) IS the corner_window door's
   no-integral-closure demand there ...
 - [[research/spine_potential/reaching_one_iff_kills_l315/leads/keyhole_coordinate_intrinsics/_index|keyhole_coordinate_intrinsics]]:
   Tier-0 lead: what the tight keyhole coordinate is, intrinsically.
@@ -1042,7 +1049,7 @@ The shelf folder is [[research/g0_cycles/area1_shell_l372/leads/_index|leads/]].
 - [[research/g0_cycles/area1_shell_l372/leads/four_term_window_bridge/_index|four_term_window_bridge]]:
   Open lead: the two-defect corner/straddle residue (this claim's open frontier)
   and the windowed coset-minimum center gate (L568) are two readings of one
-  4-term S-unit family on the shared conductors |2^A - 3^K| ...
+  S-unit divisibility family on the shared conductors |2^A - 3^K| ...
 - [[research/g0_cycles/area1_shell_l372/leads/one_purchase_three_doors/_index|one_purchase_three_doors]]:
   Open lead: composition -- four recorded links (the sibling four-term window
   bridge, L568's rho-coset identification, L184's proper-subsum sign floor
@@ -1069,7 +1076,7 @@ The shelf folder is
   a letter-valid defect cluster on CONSECUTIVE heights coalesces to one carry
   monomial before the Wronskian.
 - [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/semiconvergent_refinement_walled/_index|semiconvergent_refinement_walled]]:
-  Walled lead (tier 0). The consecutive-refinement variant — insert
+  Closed (refuted): the consecutive-refinement variant — insert
   intermediate-fraction depths inside a {1,2}-run ...
 
 ### conditional_cycle_length_floor_l4
@@ -1150,8 +1157,8 @@ its shelf folder is
   word by a SINGLE arithmetic progression, printed as Theorems 5.1(iii) and 5.2
   of the held Kontorovich-Lagarias restatement.
 - [[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|terras_run_start_source]]:
-  Open lead: the Terras coding statement is now pinned to Theorem 1.2 and
-  Corollary 1.3.
+  Open lead: the Terras coding statement is pinned to Theorem 1.2 and Corollary
+  1.3.
 
 ### hercher_ladder_stall_l119
 
@@ -1357,15 +1364,15 @@ its shelf folder is
   Open lead: L580(b)'s endpoint-only bridge identity normalizes to an ESS
   equation of rank at most 2W+1 whose exponent word is recoverable from the
   normalized tuple, so the imported QUALITATIVE finiteness is replaceable by ESS
-  Theorem 1.1's coefficient-uniform COUNT -- an explicit closed form for the
-  number of bounded-bank anchor pairs on any divergent orbit.
+  Theorem 1.1's coefficient-uniform COUNT -- an explicit closed-form bound on
+  the number of bounded-bank anchor pairs on any divergent orbit.
 - [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check]]:
   Lead: the Erdos-Stewart-Tijdeman many-solutions check and the Evertse-1984
   fidelity/novelty redo.
 - [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|evertse_primary_pass]]:
   Report of facts from the Evertse 1984 primary source: Theorem 1 / Corollary 1
-  / Theorem 2 transcribed verbatim with byte provenance, the claim's import
-  audited seam by seam ...
+  / Theorem 2 transcribed from the page images, the claim's import audited seam
+  by seam ...
 - [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/smooth_support_exclusion/_index|smooth_support_exclusion]]:
   Open lead: the smooth-support hop exclusion -- for every finite prime set P, a
   divergent positive T-orbit has finitely many consecutive-anchor hops with both
@@ -1474,27 +1481,27 @@ its shelf folder is
 - [[research/g1_tower/shared_break_ledger_l428/leads/record_margin_separation/_index|record_margin_separation]]:
   The record margin is not free: a schedule obeying every structural law of a
   shortcut-T depth sequence has anchor depths tending to infinity yet fails H1,
-  so this claim's headline equivalence cannot be read off THEOREM U plus the
-  pd-record pullback -- and a twin schedule fails the FORWARD direction under
-  the all-anchors reading.
+  so this claim's original depth-quantified headline could not be read off
+  THEOREM U plus the pd-record pullback -- and a twin schedule fails the FORWARD
+  direction under the all-anchors reading.
 - [[research/g1_tower/shared_break_ledger_l428/leads/refill_occupancy_drift_law/_index|refill_occupancy_drift_law]]:
   Open lead (designed, missing mathematics): a Foster-Lyapunov drift law in the
   coordinates (v2(m+1), funding) -- the named missing object of the refill lane,
   whose refill half is the demand_rate_law door's object on the g = 1 face.
 - [[research/g1_tower/shared_break_ledger_l428/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency]]:
-  Dead lane, recorded so it is never re-walked: the demand rate law is
-  unreachable from schedule-level data.
+  Closed (refuted): a lane recorded so it is never re-walked; the demand rate
+  law is unreachable from schedule-level data.
 - [[research/g1_tower/shared_break_ledger_l428/leads/seam_refill_depth_production/_index|seam_refill_depth_production]]:
   Open lead: refill events and depth-production events are one coincidence
   species read at two loci (2-power moduli), complementary to
   one_purchase_both_horns's 3-power locus -- so one mint on the coincidence
   species pays both shells at once.
 - [[research/g1_tower/shared_break_ledger_l428/leads/tao_decay_instrument/_index|tao_decay_instrument]]:
-  Dead lead: the Fourier-decay import idea dies at the pin's conductors -- with
-  the valuation word FIXED, the offset law is a Dirac mass, worst-case squared
-  Fourier coefficient exactly 1 at every 3^n tested (witness: the all-ones
-  word), while bounded ensembles have collision probability < 1 -- so the
-  average-to-worst-case gap is total.
+  Closed (refuted): the Fourier-decay import idea dies at the pin's conductors
+  -- with the valuation word FIXED, the offset law is a Dirac mass, worst-case
+  squared Fourier coefficient exactly 1 at every 3^n tested (witness: the
+  all-ones word), while bounded ensembles have collision probability < 1 -- so
+  the average-to-worst-case gap is total.
 - [[research/g1_tower/shared_break_ledger_l428/leads/two_completion_pin/_index|two_completion_pin]]:
   Open lead: the two-completion pin L428's prose promises exists unnamed —
   L561's clause (e) identity 2^e M_n(k) = 1 + 3^n t, t = rep_{2^e}(-3^{-n}),
@@ -1502,9 +1509,9 @@ its shelf folder is
   (L548 F1, L557 (b)) and 2-power-modulus representatives of -3^{-n}, the shape
   of L428's demanded target.
 - [[research/g1_tower/shared_break_ledger_l428/leads/uniform_flat_run_law/_index|uniform_flat_run_law]]:
-  Dead lead, killed constructively: no uniform bound on consecutive flat record
-  decrements holds -- an exact seed realizes three zero decrements at its first
-  pd anchors, and a schedule construction completed by a power-of-two tail
+  Closed (refuted): killed constructively; no uniform bound on consecutive flat
+  record decrements holds -- an exact seed realizes three zero decrements at its
+  first pd anchors, and a schedule construction completed by a power-of-two tail
   realizes arbitrarily long flat anchor runs on convergent orbits.
 
 ### tape_infinitude_form_l601
@@ -1589,10 +1596,11 @@ its shelf folder is
   extend the effective leg's coverage from B_div to all of B ...
 - [[research/g2_divergence/b1/asymptotic_size_floor_l83/leads/kl_certificate_nexus/_index|kl_certificate_nexus]]:
   Open lead: the certificate nexus -- one exact-rational feasible point for the
-  Krasikov-Lagarias LP at k = 3 (27 residue classes) settles three debts at
-  once: it discharges part (c)'s provenance flag at the certified-variant grade,
-  supplies the certified lower bound L175's dormant kl_separation door waits on
-  (modulo L148's identity door), and hands that identity a certified anchor.
+  Krasikov-Lagarias LP at k = 3 (9 principal variables, the classes m = 2 mod 3
+  modulo 27) settles three debts at once: it discharges part (c)'s provenance
+  flag at the certified-variant grade, supplies the certified lower bound L175's
+  dormant kl_separation door waits on (modulo L148's identity door), and hands
+  that identity a certified anchor.
 - [[research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index|tree_search_cycle_root]]:
   Open lead: both hypothetical routes of the dormant cycle_root_effective_branch
   door exist in print in a held library PDF.
@@ -1627,12 +1635,12 @@ its shelf folder is
   majorant-Chernoff bounds on heavy-weight leaves count exactly the small-value
   descendants the door's within-window re-aim piece asks to bound.
 - [[research/g2_divergence/b1/bad_set_structure_l9/leads/choice_conservativity_grave/_index|choice_conservativity_grave]]:
-  Dead lead, no reopening condition for the literal form:
+  Closed (refuted): no reopening condition for the literal form;
   choice/forcing/diagonalization cannot construct a divergent integer ...
 - [[research/g2_divergence/b1/bad_set_structure_l9/leads/compact_never_dip_skeleton/_index|compact_never_dip_skeleton]]:
-  Dead lead: compactness of the coefficient-survival cylinders produces a 2-adic
-  itinerary whose periodic cores are the negative-rational twin skeleton, but
-  that b-blind class is not L9's integer threshold set S_V.
+  Closed (refuted): compactness of the coefficient-survival cylinders produces a
+  2-adic itinerary whose periodic cores are the negative-rational twin skeleton,
+  but that b-blind class is not L9's integer threshold set S_V.
 - [[research/g2_divergence/b1/bad_set_structure_l9/leads/erdos_ternary_pretest/_index|erdos_ternary_pretest]]:
   Open lead: the certified Erdos ternary-digit table gains a consumer.
 - [[research/g2_divergence/b1/bad_set_structure_l9/leads/furstenberg_slicing_import/_index|furstenberg_slicing_import]]:
@@ -1654,8 +1662,8 @@ its shelf folder is
   kill-only pre-gate tests -- explicit (x_0, peak, time) triples marking the
   empirical excursion frontier.
 - [[research/g2_divergence/b1/bs4_excursion_profile_l192/leads/rrw_extremal_shapes/_index|rrw_extremal_shapes]]:
-  Open literature lead: the repeated-random-walk model prints theorem-grade
-  described excursion profiles ...
+  Open literature lead: the repeated-random-walk model prints described
+  excursion profiles ...
 
 ### b2/tao_consumption_map_l434
 
@@ -1734,8 +1742,8 @@ its shelf folder is
   group read as the hyperbolic plane ...
 - [[research/g2_divergence/coset_minimum_reduction_l419/leads/division_automaton_quiet_window/_index|division_automaton_quiet_window]]:
   Open lead: the borrow machine B_D -- odd b emits 1 and maps to (b+D)/2, even b
-  emits 0 and maps to b/2 -- IS the claim's digit recurrence, IS the q = 1, s =
-  +D member of the sign separator's own map family, and the windowed
+  emits 0 and maps to b/2 -- IS the claim's digit recurrence, IS the sign
+  separator's map formula extended to q = 1, s = +D, and the windowed
   coset-minimum bound is equivalent to a quiet-window visitation statement for
   it; mod D the carry vanishes, so the object is a section statement, not a
   quotient statement.
@@ -1748,8 +1756,8 @@ its shelf folder is
   e' explains the ladder's observed recurrences as step data and gives family
   closure across step changes, including the first irregular step ...
 - [[research/g2_divergence/coset_minimum_reduction_l419/leads/modulus_averaged_repulsion/_index|modulus_averaged_repulsion]]:
-  Dead lead: repulsion from modulus-averaged or modulus-constructed mechanisms
-  -- Linnik dispersion and large-sieve averages, Graham-Ringrose
+  Closed (refuted): repulsion from modulus-averaged or modulus-constructed
+  mechanisms -- Linnik dispersion and large-sieve averages, Graham-Ringrose
   Omega-constructions, effective x2x3 density -- cannot reach the pointwise
   per-rung object ...
 - [[research/g2_divergence/coset_minimum_reduction_l419/leads/number_wall_certificates/_index|number_wall_certificates]]:
@@ -1757,15 +1765,15 @@ its shelf folder is
   published theorem of exactly this weighted-windowed-repulsion shape, proved by
   number walls ...
 - [[research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|stewart_two_base_engine]]:
-  Open lead: Stewart's effective two-base digit-sum theorem is the only
-  published unconditional repulsion in exactly this arithmetic (one rational
-  cannot be digit-simple in base 2 and base 3 at once, by Baker at the
-  conductor).
+  Open lead: Stewart's effective two-base digit-count theorem is the published
+  unconditional repulsion nearest this arithmetic (a large integer cannot be
+  digit-simple in base 2 and base 3 at once, by Baker's method); carrying it to
+  the ledgers of one rational at the conductor is the open bridge.
 - [[research/g2_divergence/coset_minimum_reduction_l419/leads/window_zone_localization/_index|window_zone_localization]]:
   Open lead: the board's pinned danger witnesses all sit period-deep, far from
   the anchored windows -- the center gate splits into an anchor-local zone
-  controlled unconditionally by size forcing and transport, and a generic-offset
-  zone where the missing repulsion actually lives.
+  controlled unconditionally by size forcing, and a generic-offset zone where
+  the missing repulsion actually lives.
 
 ### coset_minimum_reduction_l568
 
@@ -1791,17 +1799,17 @@ its shelf folder is
   Open lead: g0's L349 antipode law is the corpus's only proved pointwise
   dlog-position law at conductors of shape 2^A - 3^K ...
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/defect_word_supply_classification/_index|defect_word_supply_classification]]:
-  Dead lead (dead at creation, obstruction on its face): the bounded-defect word
-  supply was to be the "supply classification predicting the unplanted minima"
-  the dead planted route's reopening condition asks for.
+  Closed (refuted): dead at creation, obstruction on its face; the
+  bounded-defect word supply was to be the "supply classification predicting the
+  unplanted minima" the dead planted route's reopening condition asks for.
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|digit_fiber_count_estimate]]:
   Open lead: the periodic core's one remaining opening is a CONSTANT-FACTOR
   upper bound on a digit-restricted fiber count, |V_2(q)| <= C*q*2^{-2L}, not an
   order lower bound.
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/division_automaton_quiet_window/_index|division_automaton_quiet_window]]:
   Open lead: the borrow machine B_D -- odd b emits 1 and maps to (b+D)/2, even b
-  emits 0 and maps to b/2 -- IS the claim's digit recurrence, IS the q = 1, s =
-  +D member of the sign separator's own map family, and the windowed
+  emits 0 and maps to b/2 -- IS the claim's digit recurrence, IS the sign
+  separator's map formula extended to q = 1, s = +D, and the windowed
   coset-minimum bound is equivalent to a quiet-window visitation statement for
   it; mod D the carry vanishes, so the object is a section statement, not a
   quotient statement.
@@ -1843,22 +1851,22 @@ its shelf folder is
   exhaustive 2048-thread descending family, 100 threads are keyhole-admissible,
   92 have zero reads at the three designated states, 83 at EVERY visit of their
   actual orbits, with terminating read-free witnesses — so a positive supply
-  theorem cannot be finite-local: L582 (tier 0) realizes every finite parity
-  word by a convergent orbit, hence no finite parity/residue proxy implies
-  divergent residual membership.
+  theorem cannot be finite-local: L582 (tier 0) realizes every finite nonzero
+  parity word by a convergent orbit, hence no finite parity/residue proxy
+  implies divergent residual membership.
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]:
   Open lead: the L326-compatible countermodel family for the
   windowed_minimum_bound door's clause (iii) is wall-visible ...
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/modulus_averaged_repulsion/_index|modulus_averaged_repulsion]]:
-  Dead lead: repulsion from modulus-averaged or modulus-constructed mechanisms
-  -- Linnik dispersion and large-sieve averages, Graham-Ringrose
+  Closed (refuted): repulsion from modulus-averaged or modulus-constructed
+  mechanisms -- Linnik dispersion and large-sieve averages, Graham-Ringrose
   Omega-constructions, effective x2x3 density -- cannot reach the pointwise
   per-rung object ...
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/near_critical_read_supply/_index|near_critical_read_supply]]:
   At near-critical rungs — (2^{v+1} - 1)|2^A - 3^K| < 2^A — the local supply law
   fails: a universal boundary ray reads nowhere, so a supply law needs an
-  orbit-global gate, now sieved: R1-R3 are jointly satisfiable yet carry zero R4
-  mass ...
+  orbit-global gate, sieved here: R1-R3 are jointly satisfiable yet carry zero
+  R4 mass ...
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/number_wall_certificates/_index|number_wall_certificates]]:
   Open lead: the refuted t-adic Littlewood conjecture over F_3 is the one
   published theorem of exactly this weighted-windowed-repulsion shape, proved by
@@ -1902,9 +1910,9 @@ its shelf folder is
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/selection_independent_floors/_index|selection_independent_floors]]:
   Two selection-independent floors beside the budget-reach lemma of
   anchor_transport_inventory: the per-slab supply cap (at most 2|Lambda| offsets
-  per lift-bit slab carry any anchor, for every selection functional; exactly
-  28/1705 per slab at (19,12)) and the covering cardinality/height floors (>=
-  P/W anchors; bounded-exponent families exponentially tall).
+  per lift-bit slab s >= 2 carry any anchor, for every selection functional;
+  exactly 28/1705 per slab 9..60 at (19,12)) and the covering cardinality/height
+  floors (>= P/W anchors; bounded-exponent families exponentially tall).
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/single_seam_composition/_index|single_seam_composition]]:
   Open lead: five recorded candidates together arm most of the windowed-minimum
   door's named terrain -- the transport-recursion opener (L337 N1/N5), per-rung
@@ -1930,10 +1938,10 @@ its shelf folder is
   Open lead: g0 and g2 independently localize their residuals to one object --
   minima/zero-fibers of incomplete <2>-orbit segments below period scale.
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/succinct_witness_form/_index|succinct_witness_form]]:
-  Dead lead (dead by shape): once an exact polynomial-time L568 window/floor
-  family is pinned, a violating offset is NP-verifiable without walking and its
-  count is #P, while the bound is exactly emptiness of that counterexample
-  language.
+  Closed (refuted): dead by shape; once an exact polynomial-time L568
+  window/floor family is pinned, a violating offset is NP-verifiable without
+  walking and its count is #P, while the bound is emptiness of that
+  counterexample language.
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/three_tau_floors/_index|three_tau_floors]]:
   Open lead, two floors on the 3^tau minima: (a) a rate-free fixed-window
   divergence of the minima, a two-line mint whose compatible-lift monotonicity
@@ -1948,9 +1956,9 @@ its shelf folder is
   fiber inside the symmetric side -- with most pairings unwired.
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/window_zone_localization/_index|window_zone_localization]]:
   Open lead: the board's pinned danger witnesses all sit period-deep, far from
-  the anchored windows -- the center gate splits into an anchor-local zone
-  controlled unconditionally by size forcing and transport, and a generic-offset
-  zone where the missing repulsion actually lives.
+  the anchored windows -- the center gate splits into an anchor-local window
+  controlled unconditionally by size forcing, and a generic-offset zone where
+  the missing repulsion actually lives.
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/zero_read_depth_persistence/_index|zero_read_depth_persistence]]:
   Designated rung-scale reads do not accumulate with depth, by a size
   inequality: at conductors with (2^{v+1} - 1) D >= 2^A no height-A state can
@@ -2036,7 +2044,7 @@ its shelf folder is
 - [[research/g2_divergence/div/corridor_entrance_band_package_l536/leads/bracket_engine_weld/_index|bracket_engine_weld]]:
   Open lead: L536's two named promotion obligations -- recompute the n=1200
   exact-rational Collatz-Wielandt brackets from an independently specified
-  cocycle, and prove the asserted "complexity = n+1" factor enumeration ...
+  cocycle, and prove the asserted "complexity == n+1" factor enumeration ...
 
 ### div/corset_pivot_enemy_form_l534
 
@@ -2113,8 +2121,8 @@ its shelf folder is
   Lead (sign audit): at finite-depth late anchors the anchored cost Z asks the
   same 2-adic question on both lanes with opposite targets ...
 - [[research/g2_divergence/div/supercritical_count_escape_l581/leads/christoffel_cell_extremals/_index|christoffel_cell_extremals]]:
-  Dead lead (crude formulation): Cell(V,W,N) was UNDEFINED as posed -- three
-  defensible finite models disagree on the extremum in 144 cells over all
+  Closed (refuted): crude formulation; Cell(V,W,N) was UNDEFINED as posed --
+  three defensible finite models disagree on the extremum in 144 cells over all
   33,554,430 words of length <= 24, and the primary model has non-mechanical
   extrema in 112 cells including all six (V,W) cells at N = 24 (unique,
   non-Christoffel).
@@ -2130,7 +2138,7 @@ its shelf folder is
 
 - [[research/g2_divergence/div/twin_dwell_cap_l413/leads/board_supply_hardening/_index|board_supply_hardening]]:
   Open lead: five links could clear the warrant riders on the supporting results
-  consumed by the G2' reductions.
+  the G2' reductions name.
 - [[research/g2_divergence/div/twin_dwell_cap_l413/leads/composed_rider_closure/_index|composed_rider_closure]]:
   Open lead: the claim's open rider, its settled-but-unwired inventory item, and
   its chain infrastructure close together by composing three candidates:
@@ -2188,7 +2196,7 @@ its shelf folder is
   distinct ...
 - [[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b/_index|lagarias_1990_cor21b]]:
   Open lead: the prior_art_positioning door's citation task, read against the
-  openly served scan of Lagarias, Acta Arith. 56 (1990).
+  held journal scan of Lagarias, Acta Arith. 56 (1990).
 - [[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lane_hardening_pass/_index|lane_hardening_pass]]:
   Open lead: four recorded links compose so one absorption pass hardens the
   whole gf lane.
@@ -2216,12 +2224,12 @@ its shelf folder is
 [[research/g2_divergence/ks_mass_closing_composite_l565/leads/_index|leads/]].
 
 - [[research/g2_divergence/ks_mass_closing_composite_l565/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail]]:
-  Open lead: the up-window tail read in the volume register -- level-j window
-  classes are Haar tubes of measure 2^(-j), the KS-mass sum is dwell-charge
-  times tube-volume, and per-level window caps 2^(theta j), theta < 1, are
-  exactly sub-duplication-rate statements for the inverse branching; the
-  published engine of this shape is the Krasikov-Lagarias difference-inequality
-  method.
+  Closed (superseded): by L416's copy; the up-window tail read in the volume
+  register -- level-j window classes are Haar tubes of measure 2^(-j), the
+  KS-mass sum is dwell-charge times tube-volume, and per-level window caps
+  2^(theta j), theta < 1, are exactly sub-duplication-rate statements for the
+  inverse branching; the published engine of this shape is the Krasikov-Lagarias
+  difference-inequality method.
 - [[research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_import_verdict/_index|lemma_st_import_verdict]]:
   Lead (verdict-shaped): the Lemma-ST statement import fails as posed — no
   reachable statement exists in-repo, in git history, or in the published
@@ -2291,9 +2299,9 @@ its shelf folder is
 [[research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/_index|leads/]].
 
 - [[research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/neklyudov_index_twin_audit/_index|neklyudov_index_twin_audit]]:
-  Open lead: the published Fredholm-index bound on cycle count (Berg-Meinardus;
-  Neklyudov, in-library) sits unaudited -- cycle finiteness is open, so the
-  claim is conditional, non-effective, or gapped.
+  Open lead: the published Fredholm-index bound on cycle count (Neklyudov,
+  in-library, built on a Berg-Meinardus operator) sits unaudited -- cycle
+  finiteness is open, so the claim is conditional, non-effective, or gapped.
 
 ## models_computation: machine models of the iteration
 
@@ -2472,7 +2480,7 @@ its shelf folder is
   self-similar technology for the faithful BS(1,3) automaton action of <x + 1,
   3x> ...
 - [[research/wall/foundations/no_affine_linearization_l66/leads/livsic_direction_grave/_index|livsic_direction_grave]]:
-  Dead lead: classical Livsic rigidity transports periodic data to global
+  Closed (refuted): classical Livsic rigidity transports periodic data to global
   conclusions -- the transpose of the direction the conjecture needs, which L66
   obstructs -- so it is an organizing frame, never an engine.
 - [[research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|mori_reducing_subspaces]]:
@@ -2485,9 +2493,9 @@ its shelf folder is
   candidate direction transverse to shift-time in the category L66 does not
   price.
 - [[research/wall/foundations/no_affine_linearization_l66/leads/sarithmetic_affine_home/_index|sarithmetic_affine_home]]:
-  Open lead: the group generated by the Collatz branches is Aff(Z[1/6]), whose
-  natural home is the horocyclic product of the hyperbolic plane with the 2- and
-  3-adic trees ...
+  Open lead: the Collatz branches compose inside Aff(Z[1/6]), whose natural home
+  is the horocyclic product of the hyperbolic plane with the 2- and 3-adic trees
+  ...
 
 ### foundations/solenoid_grade_blindness_l211
 
@@ -2667,9 +2675,10 @@ its shelf folder is
 - [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|walk_prior_art_docket]]:
   Open lead: the prior-art record for the census clauses, read at theorem level.
 - [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation/_index|walk_survival_reformulation]]:
-  Open lead: the census minimum of clause (5) equals a pure integer quantity —
-  the least y whose minimal-exponent backward walk survives tau steps — because
-  clause (1)'s walk reads each word's letters in reverse.
+  Open lead: the off-stem census minimum (L564's min off-stem column, not clause
+  (5)'s odd minimum) equals a pure integer quantity — the least y whose
+  minimal-exponent backward walk survives tau steps — because clause (1)'s walk
+  reads each word's letters in reverse.
 
 ### wallk/mirror_calculus_package_l563
 
@@ -2683,5 +2692,6 @@ its shelf folder is
   one-step renewal kernel", but nothing accessible defines the chain, a maximal
   depth-two run, or the class names L/X/x/S ...
 - [[research/wall/wallk/mirror_calculus_package_l563/leads/sbc_criterion_reconstruction/_index|sbc_criterion_reconstruction]]:
-  Open lead: the source's SBC refutation ("round-2 Criterion SBC is
-  unsatisfiable on the ledger-compliant family G^k1 F G^k2") cannot be filed ...
+  Open lead: the source's SBC refutation ("round-2's Criterion SBC is
+  unsatisfiable, killed by exact integer certificates on the ledger-compliant
+  family G^k1 F G^k2") cannot be filed ...

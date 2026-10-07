@@ -4,8 +4,9 @@ desc: |
   Doors on L131: one open approach -- extend the chain-native
   derivation to general odd multipliers and match full instance
   tables across the three formalisms (the transport lemma, boundary
-  law, and L106's dictionary/trichotomy are already general-m; the
-  derived tables beyond the m = 5 first-column facts are not).
+  law, and L106's dictionary/trichotomy are already general-m; beyond
+  the two m = 5 facts at l = 1, only L106's unclaimed evidence table
+  at m = 5, l <= 12, j <= 5 exists).
 tags: []
 sources: []
 created: 2026-07-23T21:33:47Z

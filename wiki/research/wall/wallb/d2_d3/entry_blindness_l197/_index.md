@@ -7,11 +7,12 @@ desc: |
   five-family compound pattern of L167's K = 1 case is expected to
   close it (recorded in prose, no committed certificate); and
   adaptive or lookahead repairs of the schedule, which run into
-  L167's adaptive-window wall and its alias theorem.
+  L167's adaptive-window wall (Proposition 2, prose-level, bounded
+  windows k(x) <= K_max).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/wallb/d2_d3/entry_blindness_l197
@@ -21,7 +22,8 @@ updated: 2026-09-05T00:54:50Z
 [[research/wall/wallb/d2_d3/entry_blindness_l197/doors/_index|doors/]]: Doors of L197: the a = 1 mechanization gap (open — the K = 1
 compound pattern closes it in prose, no committed certificate) and
 the adaptive/lookahead repair (walled — L167's adaptive-window
-wall; alias-wall confrontation is any registration's first duty).
+wall, Proposition 2, prose-level and for bounded windows only; any
+registration confronts it first).
 
 ***
 

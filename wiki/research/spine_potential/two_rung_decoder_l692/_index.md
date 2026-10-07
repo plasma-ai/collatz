@@ -7,22 +7,23 @@ desc: |
   {0,1,2}, mod 16 leaves {0,5,10}, the (4,3) anchor kills 5 and 10),
   so one case-analysis core over N extending KeyholeRigidityCore.lean
   would serve both L692's and L691(iv)'s kernelization behind thin Z_2
-  wrappers. Author-recorded; the wrappers and audits remain owed.
+  wrappers. Author-recorded; the core itself, its wrappers and the audits
+  remain owed.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/spine_potential/two_rung_decoder_l692
 
 [[research/spine_potential/_index|..]]
 
-[[research/spine_potential/two_rung_decoder_l692/leads/_index|leads/]]: Leads of L692: the shared decoder kernel target — the single
-extension of KeyholeRigidityCore.lean that both the decoder
-roadmap box and the K_cmd chain's case analysis consume, with the
-tight-rung case split and the kernel-held residue clauses it
-wraps.
+[[research/spine_potential/two_rung_decoder_l692/leads/_index|leads/]]: Leads of L692: the shared decoder kernel target — one unbuilt
+extension of KeyholeRigidityCore.lean, the tight-rung case split over
+the kernel-held residue clauses, that would serve both open kernel
+boxes (L692's decoder, L691's clause (iv)); the K_cmd chain's Lemma D
+is the same case analysis.
 
 ***
 

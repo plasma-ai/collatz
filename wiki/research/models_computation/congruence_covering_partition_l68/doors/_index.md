@@ -37,5 +37,8 @@ cataloged here.
 ***
 
 Two doors: the recorded refutation program (walled by honest
-judgment: the attack ran and the mathematics held) and the open
-growth-law program for |ND_k|min.
+judgment: the two described attacks ran and the P1-P4 mathematics
+held; the (3, -1) piece-inventory clause they recounted was refuted
+as stated by the graded review of 2026-09-18 and repaired, as
+[[theory/models_computation/L68_congruence_covering_partition/_index|L68]]'s
+card records) and the open growth-law program for |ND_k|min.

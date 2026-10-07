@@ -5,13 +5,13 @@ desc: |
   and what they forbid -- the quantified drift floor with its window
   identity, packing cap, and crash-stratum squeeze, the zero-state carry
   defect as the calibration datum the floor does not supply, and the
-  depth-capacity ledger relating span transport to packing consumption.
-  The +1 is consumed in exactly one place, the mirror direction of the
-  floor; open is any floor that reads more of the sign than that.
+  depth-capacity ledger pricing end-of-span depth by exact span
+  transport. The floor reads the sign of the additive constant through
+  its mirror direction: the 3n-1 mirror cannot dip below 1/n_0.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/drift
@@ -29,9 +29,10 @@ entry-chaining stratum (L65, L94).
 
 [[research/wall/drift/quantified_drift_floor_l63/_index|quantified_drift_floor_l63/]]: Sharpening L63's floor. Open: the threshold residual of the
 crash-stratum squeeze -- L111 carries the full super-logarithmic
-exclusion at the liminf threshold -1/(6 log 6); words at or beyond
-it need an input this floor lacks (a value floor, a
-window-discrepancy statement, or an upper bound on D_p). Dormant:
+exclusion strictly below the liminf threshold -1/(6 log 6); words
+above it, or within a bounded offset of the threshold line, need
+an input this floor lacks (a value floor, a window-discrepancy
+statement, or an upper bound on D_p). Dormant:
 the packing cap is tight unconditionally (the orbit of 3 attains
 C(3) = 128/81) and improves to E_p <= (1/3) log(1 + k_p/V) only with
 a verified value floor V as a named conditional input.
@@ -49,6 +50,9 @@ supports no proof chain.
 
 The drift family gives exact prefix-discrepancy floors on positive orbits and
 records what they forbid, with the zero-state carry defect as the calibration
-datum the floor does not supply. The +1 is consumed in exactly one place, the
-mirror direction of the floor; the live door is any floor that reads more of the
-sign than that.
+datum the floor does not supply. The floor reads the sign of the additive
+constant through its mirror direction (L63 (v)): the 3n-1 mirror cannot dip
+below 1/n_0, while the +1 system dips by at most the logarithmic packing budget.
+The open doors are the threshold residual of L63's crash-stratum squeeze and the
+occurrence law on realized spans that would make L134's ledger bind; L63's
+value-floor sharpening and L64's deeper columns are dormant.

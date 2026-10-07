@@ -4,15 +4,16 @@ desc: |
   Past L290's finite-window kill, any Mahler/Fourier foothold on
   divergence must be a tail-functional rigidity statement in the
   quantities the claim does not kill -- coefficient decay slopes
-  (= residue levels, L289), full itinerary languages, and the
-  empirical-limit statistics V(s) -- together with positivity of the
-  integer trace, which nu_7 shows measure-side hypotheses cannot
-  supply. The other door seeks independent adversarial verification
-  of L290 with L289 (tier 1); L290 is tier 0 until then.
+  (residue level m forces slope >= 1/2^(m-1), L289), full itinerary
+  languages, and the empirical-limit statistics V(s) -- together with
+  positivity of the integer trace, which nu_7 shows measure-side
+  hypotheses cannot supply. The other door holds the demand for an
+  independent adversarial verification of L290, posed with its data
+  supplier L289 (tier 1 by its own review); L290 is tier 0 until then.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/foundations/mahler_windows_level_blind_l290
@@ -24,7 +25,8 @@ slopes, full languages, V(s) -- the only direction the
 Mahler/Fourier lane can still face) and the open
 pair-verification door (the standing demand for an independent
 adversarial verification of L290 together with its data supplier
-L289, warranting tier 1 for the pair).
+L289; L289's own review put it at tier 1, and surviving the demand
+warrants tier 1 for L290).
 
 ***
 

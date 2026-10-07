@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z
-updated: 2026-08-05T00:00:00Z
+updated: 2026-10-07T21:29:58Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/verification_record
@@ -37,12 +37,14 @@ L601-consumption and stage-vocabulary findings are reported for the
 owner's pen and do not carry the refutation." The exhibit: `main.py`'s
 usage line named a nonexistent `family_dimension.py`.
 
-Reported, not adjudicated, and still with the author: the
-identification sentence and page desc consume L601's equivalence
-theorem beyond the named residue carrier and call it a "reduction"
-against L601's own "an equivalence, never a reduction" fence — the
-verifier's proposed repair is to extend the carrier list and use L601's
-own language.
+Reported, not adjudicated: the identification sentence and page desc
+consumed L601's equivalence theorem beyond the named residue carrier and
+called it a "reduction" against L601's own "an equivalence, never a
+reduction" fence — the verifier's proposed repair was to extend the
+carrier list and use L601's own language. The lead page as it stands on
+2026-10-07 carries that repair: its desc and identification sentence
+read L601's theorem as an equivalence, and its carrier list names L601's
+prefix-compatible cylinder residues.
 
 ## Subject 4 — the `DIV*` density law, dimension ceiling, THEOREM D
 
@@ -58,8 +60,9 @@ wording gap beside the body's 'provided'."
 
 The wording gap (desc "admissible exactly when `c/l < rho*`" versus the
 body's "provided" transfer direction, with necessity argued only in
-prose) is reported for the author to repair and remains on the page as
-filed.
+prose) was reported for the author to repair; the lead page as it stands
+on 2026-10-07 no longer carries the "exactly when" desc, and THEOREM D
+(i) reads "provided".
 
 ## Subject 5 — THEOREM E, the desert word, and the fidelity seam
 

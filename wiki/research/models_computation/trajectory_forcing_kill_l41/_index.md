@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/models_computation/trajectory_forcing_kill_l41
@@ -22,8 +22,8 @@ updated: 2026-09-05T00:54:50Z
 [[research/models_computation/trajectory_forcing_kill_l41/doors/_index|doors/]]: Doors of L41: the single-rate reduction refuted by the reducible
 dim-3 witness and walled by Lemma N's per-residue normal form, and
 the open boundary of the five kills -- non-standard matrix shapes,
-non-rational well-founded targets, and non-per-step certificate
-methods.
+well-founded targets not embedding in Q_{>=0}, and non-per-step
+certificate methods.
 
 [[research/models_computation/trajectory_forcing_kill_l41/leads/_index|leads/]]: Leads of L41: the YAH encoding boundary -- the published
 Yolcu-Aaronson-Heule automated-termination program that

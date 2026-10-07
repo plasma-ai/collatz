@@ -3,13 +3,13 @@ name: research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors
 desc: |
   Doors on L270: the two open bounds the T-EF decomposition does
   not prove -- the sharp G-collapse at j ~ A + L (equidistribution
-  of the fixed-point family) and any F bound in the A >> L regime
-  (near-critical cell inventory, Diophantine input consumed
-  through L270's interface).
+  of the fixed-point family) and any F bound once near-critical
+  cells activate (Diophantine input on the cell inventory, consumed
+  through L270's interface, where the cell condition binds).
 tags: []
 sources: []
 created: 2026-07-23T23:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:25:56Z
 ---
 
 # research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors
@@ -39,4 +39,7 @@ into an equidistribution theorem with power savings; and
 [[research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors/f_bound_deep_regime/_index|f_bound_deep_regime]]
 (open) -- any bound on the far term when near-critical cells activate, to be
 consumed from a Diophantine lane through L270's interface rather than proved
-here.
+here. That route reaches only the range where the cell condition
+|2^A - 3^k| < 3^k 2^{A-L-1} binds (A - L - 1 negative enough, per L270's
+_proof.md); for A >= L + 1 the condition holds at every k with
+3^k (1 + 2^{A-L-1}) > 2^A and no longer selects convergent cells.

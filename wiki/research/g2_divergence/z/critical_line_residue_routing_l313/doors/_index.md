@@ -62,5 +62,6 @@ corridor residual with this lane's schedule-side contribution, F3's
 residual by pointer to the partial closing theorem's two named
 statements, and the schedule-switching interface whose census
 consequence the corridor endgame consumes. All four open; none is
-in-lane closable without either corridor-side content (F1, F2) or
-the Diophantine residual (F3).
+in-lane closable without either corridor-side content (F1, F2, and
+the switching interface's dwell bound) or the Diophantine residual
+(F3).

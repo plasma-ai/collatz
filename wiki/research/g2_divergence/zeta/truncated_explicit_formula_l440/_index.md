@@ -4,14 +4,14 @@ desc: |
   Approaches to the one range L440's truncated explicit formula leaves
   unproved: the middle range L < j < j*(A, L), where survivor counts are
   measured to track the blind extrapolation 2^{A+L-j} for a few letters
-  past L and then collapse to the cycle-atom count N_d(A). A proved decay
-  rate would need power-saving equidistribution of the branch fixed
-  points x_d(V) mod 2^j for A < j <= A log2 3 and would turn the exact
-  identity into an asymptotic with an effective error term.
+  past L and then collapse to the cycle-atom count N_d(A). Power-saving
+  equidistribution of the branch fixed points x_d(V) mod 2^j at those
+  levels would give a decay rate, which would turn the exact identity
+  into an asymptotic with an effective error term.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:29:46Z
 ---
 
 # research/g2_divergence/zeta/truncated_explicit_formula_l440

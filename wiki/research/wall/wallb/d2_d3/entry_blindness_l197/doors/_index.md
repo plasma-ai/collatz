@@ -4,7 +4,8 @@ desc: |
   Doors of L197: the a = 1 mechanization gap (open — the K = 1
   compound pattern closes it in prose, no committed certificate) and
   the adaptive/lookahead repair (walled — L167's adaptive-window
-  wall; alias-wall confrontation is any registration's first duty).
+  wall, Proposition 2, prose-level and for bounded windows only; any
+  registration confronts it first).
 tags: []
 sources: []
 created: 2026-07-24T03:01:40Z
@@ -30,7 +31,8 @@ must confront that statement first.
 
 ***
 
-The entry-blindness kill is mechanized at a >= 2 exactly; its two
-approach-shaped faces are the a = 1 mechanization (open, prose
-pattern only) and the adaptive/lookahead repair (walled by L167's
-adaptive-window scope).
+The entry-blindness kill is mechanized at the nine cells
+(a, c) in {2, 3, 6} x {1/2, 1, 2} exactly; its two approach-shaped
+faces are the a = 1 mechanization (open, prose pattern only) and the
+adaptive/lookahead repair (walled by L167's Proposition 2, a
+prose-level argument for adaptive windows bounded by a K_max).

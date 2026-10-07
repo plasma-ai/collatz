@@ -6,13 +6,14 @@ desc: |
   the modulus is annihilable (interpolation decoration, not integer
   data). The one door asks if the infimum of osc(E[f_h]) over the
   slope-faithful family is exactly 0: the exact annihilator's Chebyshev
-  truncations have geometrically decaying moduli; missing is a
-  continuity lemma for the Koenigs linearizers along the family, or a
-  certified rung ladder with bounds -> 0.
+  truncations have float-estimated (uncertified) moduli decaying
+  geometrically; missing is a continuity lemma for the Koenigs
+  linearizers along the family, or a certified rung ladder with
+  bounds -> 0.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:33:18Z
 ---
 
 # research/wall/smooth_flow/stage2_annihilation_test_l178

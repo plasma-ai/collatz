@@ -2,15 +2,16 @@
 name: research/wall/wallb/d1/kernel_replay_mu_census_l193/doors
 desc: |
   Doors of L193: the open C2'b fence — pair-claimed upstream,
-  checked nowhere at r >= 4 because its residue shift 27 exits every
-  enumerable exponent range of the census — and the walled
-  theta-probe battery: the certified class-value column cannot
-  amortize the descent-certificate climb debt; verdicts carried at
-  their recorded grade.
+  checked nowhere in this census at r >= 4 because its residue shift
+  27 exits every enumerable exponent range (proved separately for
+  r <= 6 by L224) — and the walled theta-probe battery: the
+  certified class-value column cannot amortize the
+  descent-certificate climb debt; verdicts carried at their recorded
+  grade.
 tags: []
 sources: []
 created: 2026-07-24T02:22:16Z
-updated: 2026-10-07T20:15:08Z
+updated: 2026-10-07T21:34:39Z
 ---
 
 # research/wall/wallb/d1/kernel_replay_mu_census_l193/doors

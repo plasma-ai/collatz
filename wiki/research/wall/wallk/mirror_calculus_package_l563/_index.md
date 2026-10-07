@@ -7,12 +7,12 @@ desc: |
   clause (e)'s kernel (filed as a self-contained 2-adic lemma); and a
   route re-basing the package's classical clauses on published
   theorems (Bernstein's 2-adic expansion, Daudin–Pierre's window
-  congruence, Krasikov/Wirsching counts), leaving L564(2)'s pruning
-  completeness the one clause found unpublished.
+  congruence, the Krasikov/Wirsching local rule and count), leaving
+  L564(2)'s pruning completeness the one clause found unpublished.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:37:52Z
 ---
 
 # research/wall/wallk/mirror_calculus_package_l563

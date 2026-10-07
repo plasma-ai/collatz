@@ -45,16 +45,18 @@ leg (i) is GRAVED by exact horizon/saturation checks at tested levels;
 Four routes stand on this claim, all open. The ST-free charge
 financing route replaces the unsourced "chain factor ~0.66j" by the
 ST-priority / low-chain / high-chain three-way split a gap-weighted
-census forces; its census leg is graved by theorem-grade
-horizon/saturation bricks, and its live target is (DECAY), a
+census forces; its census leg is graved by exact horizon/saturation
+computations at the tested levels (an asymptotic display, not a
+theorem), and its live target is (DECAY), a
 sufficient (not equivalent) condition: the non-dipping cheap window
 count N_j(g) decays like 2^{j - c g} above the capacity crossing.
 The carry-flatness instrument attacks (DECAY) through carry-ensemble
 collision flatness; its uniform 2-adic depth-flatness input is
 refuted as probed, and its live remainder is a weight-tilted
-completion inequality. The within-budget transfer gives an
+completion inequality. The within-budget transfer proposes an
 unconditional class bound for the exit-side census at its j^-4
-target, g-constant, so the weighted leg stays open. The plus-side
+target, not yet written up or checked by a harness; it is
+g-constant, so the weighted leg stays open. The plus-side
 linear-cone occupancy reformulation pinches an in-strip plus-side
 ride into an exact linear value cone, so plus-side in-strip
 finiteness follows from NO-PERSISTENT-DENSITY; this copy predates

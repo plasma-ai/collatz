@@ -5,14 +5,16 @@ desc: |
   measure-relaxed decrease statement can be the sign-reading wall
   object; every registered shape is sigma-blind or bar-failed (the
   exclusion ledger, the Terras and Tao instruments, valuation windows,
-  the Wieferich collapse). Door 5 ran the pair-protocol terrain program
-  (anchor product law, F1-F3 bar verdicts) to the flip-atom face
-  obituary. Only order and positivity structure of the values survives
-  as sign data.
+  the affine collapse; L204 and L249 are refuted as stated, L571
+  carries s4/s4b, L572 is open, L302 and L303 are stale), and only
+  order and positivity structure of the values survives as sign data.
+  Door 5 ran the pair-protocol terrain program (completion criterion,
+  Wieferich collapse, anchor product law, F1-F3 bar verdicts) to the
+  flip-atom face obituary.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:49:57Z
 ---
 
 # research/wall/wallb/d4_d5
@@ -25,8 +27,9 @@ The anchor_relative_labeling door records why reading the
 (3511^2, 2, -1) emptiness as "c = -1 is special" is walled: the label
 is anchor-relative bookkeeping and s is the invariant. The dormant
 sign_consumption_adjudication door asks whether the surviving
-fixed-anchor flip instantiates the sign-consuming schema, which rests
-with L253/L254 and L234.
+fixed-anchor flip instantiates the sign-consuming schema; L234's
+(PROD) clause adjudicates it (sigma-variant, sign-consuming not
+established), with L253/L254 as context.
 
 [[research/wall/wallb/d4_d5/completion_criterion_l206/_index|completion_criterion_l206/]]: The residual gap hunt after the completion criterion: Theorem D leaves
 the gap object g_q(r; c) -- a cell with nonempty INTO-1 inventory and
@@ -39,12 +42,13 @@ Wieferich prime reopens cells.
 
 [[research/wall/wallb/d4_d5/exclusion_ledger_l204/_index|exclusion_ledger_l204/]]: The minimal-budget question the exclusion ledger leaves open: at fixed
 window K, the least density of the exceptional set of a VALID relaxed
-MARF certificate. The ledger's escape floor is positive with infimum 0
-(no uniform floor) and L205's Terras family realizes validity at
-eps_3(K), so the minimum lies in (0, eps_3(K)] and nothing in the
-corpus decides where. The door is untouched by the row's refutation
-(the defect is the compound EVEN3X1 member figure) and routes through
-the successor L572.
+MARF certificate. The ledger's frontier clause -- not the subject of
+the row's refutation (the compound EVEN3X1 member figure), carried as
+a premise in the open successor shell L572 -- makes every escaping
+set's density positive with infimum 0 (no uniform floor); L205's
+Terras family realizes validity at eps_3(K). The least budget is at
+most eps_3(K) and positive if attained, and nothing in the corpus
+decides where. The door routes through L572.
 
 [[research/wall/wallb/d4_d5/f1_bar_verdict_l256/_index|f1_bar_verdict_l256/]]: The residual the f1 bar verdict leaves open: exact block-mechanism
 observables outside the six named classes (or non-intrinsic in a way
@@ -65,12 +69,13 @@ replacement spec.
 
 [[research/wall/wallb/d4_d5/f3_bar_verdict_l257/_index|f3_bar_verdict_l257/]]: The residual the f3 bar verdict leaves open: exact shift-reading
 observables outside the eight named classes, and the beyond-fence
-terrain -- r >= 7 at q = 3 (the C2'b program's own lane; shifted r = 6
-cells computed nowhere) and q != 3. Any survivor must read c from data
-on which c is not determined, since F3-P/M/T/W wall the
-membership-congruence, location, empty-domain, and skeleton readers;
-the verdict is consumption-testing only and inherits the reach of the
-C2'b theorem of record.
+terrain -- r >= 7 at q = 3 (the C2'b program's own lane), the shifted
+r = 6 cells (computed nowhere; the identity there is cited) and
+q != 3. Any survivor must read c from data on which c is not
+determined, since F3-P/M/T/W wall the membership-congruence,
+location, empty-domain, and skeleton readers; the verdict is
+consumption-testing only and inherits the reach of the C2'b theorem
+of record.
 
 [[research/wall/wallb/d4_d5/flip_atom_face_obituary_l258/_index|flip_atom_face_obituary_l258/]]: What remains of pole-choice consumption at fixed integers after the
 twenty named classes fail the admission bar: the replacement_spec door
@@ -104,9 +109,10 @@ attains the bar at every r; the (7, -1) INTO-1 inventory is empty at
 every r): reading the letter as a 2-adic point coordinate
 e(v) = v_2(v + c/q), the distance to the map's odd pole, and asking
 whether the dichotomy instantiates a point-fixed truth flip. The flip
-question graduated to L208, which proves it with the point held fixed;
-pushing the coordinate reading beyond the flip belongs to the
-flip-atom rows L255-L258.
+question graduated to L208, which proves a flip with the point held
+fixed at p_3 = -1/3 (q = 3); the q = 7 dichotomy moves its pole under
+the sign swap and does not by itself qualify. Pushing the coordinate
+reading beyond the flip belongs to the flip-atom rows L255-L258.
 
 [[research/wall/wallb/d4_d5/stabilization_terrain_closure_l251/_index|stabilization_terrain_closure_l251/]]: The two boundaries of the prime-power terrain closure (every cell
 bar-attained or inventory-empty for p non-Wieferich or p in {1093,
@@ -120,11 +126,12 @@ computed decisions.
 [[research/wall/wallb/d4_d5/tao_mechanism_l302/_index|tao_mechanism_l302/]]: The sigma-variant question left open by the M1-M5 classification of
 the Tao-2019 mechanism: whether the full argument's exceptional-set
 structure -- value barriers, f(N)-thresholds, fine 3-adic offset
-statistics -- admits a refinement that distinguishes the 3x-1 twin,
-undecided by mechanism-level blindness. A sigma reader could live in
-mod-3 value data coupled to nu-parity; any candidate must read
-order-coupled value data outside the cylinder + v_2 + |n| grammar and
-survive the affine collapse.
+statistics -- admits a refinement that distinguishes the 3x-1 twin.
+Mechanism-level blindness would not decide it, and L302 (stale) does
+not warrant even that verdict: its M4 leg awaits a joint-invariance
+bridge. A sigma reader could live in mod-3 value data coupled to
+nu-parity; any candidate must read order-coupled value data outside
+the cylinder + v_2 + |n| grammar and survive the affine collapse.
 
 [[research/wall/wallb/d4_d5/terras_instrument_l205/_index|terras_instrument_l205/]]: The refinement the Terras family's K1 kill deliberately leaves
 unasserted: whether the infinite-time never-descend set at q in {5, 9}
@@ -166,6 +173,11 @@ word-only part.
 
 The d4_d5 strata are two closed doors of wallb. Door 4 asked whether a
 measure-relaxed decrease statement can be the sign-reading wall object and found
-every registered shape sigma-blind or bar-failed; door 5 ran the pair-protocol
-terrain program to the flip-atom face obituary. Only the order and positivity
-structure of the values survives as sign data.
+every registered shape sigma-blind or bar-failed; its synthesis is that only the
+order and positivity structure of the values survives as sign data. Those
+verdicts stand on the warrants the theory index records: L204 and L249 are
+refuted as stated, L571 carries s4/s4b, the open shell L572 succeeds L204, and
+L302 and L303 carry stale marks. Door 5 ran the pair-protocol terrain program to
+the flip-atom face obituary. On 2026-10-07 the door-4 list was corrected to name
+the affine collapse, not the door-5 Wieferich collapse, and the order and
+positivity conclusion was scoped to door 4.

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z
-updated: 2026-08-05T00:00:00Z
+updated: 2026-10-07T21:31:06Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/verification_record
@@ -45,7 +45,10 @@ carrier's mathematics; under the commissioned surface-only reading the
 fence, W3, THEOREM Q, and the exclusion-law page are quotation targets,
 not load-bearing premises. The live ledger confirmed the two labels
 carried beside the note had not drifted: L577 `proved|1`, L260
-`proved|2`, no stale marks.
+`proved|2`, no stale marks. That was the ledger at the verdict: as of
+2026-10-07 L577 reads `proved|1` and L260 reads `proved|0`, lowered on
+2026-09-17 when its fidelity audit declined tier 2; the surface-only
+verdict consumed neither row as a premise.
 
 No tier is asserted: this lead remains tier 0, author-recorded. The
 separate post-repair verification pass on this page's EXTREMAL approach

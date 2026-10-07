@@ -3,16 +3,16 @@ name: research/wall/adelic/anti_collision_place_two_l220
 desc: |
   Counting with L220's anti-collision law (same-stratum word sums
   collide 2-adically exactly as the words do). The one recorded road,
-  an L2 proof that no admissible word's residue lands in the
+  an L^2 proof that no admissible word's residue lands in the
   integrality window, is walled by Parseval: injectivity pins the
   residue distribution's second moment at the random-injection value,
-  so pairwise 2-adic data fixes only the L2 mass, and a
+  so pairwise 2-adic data fixes only the L^2 mass, and a
   plus-or-minus-one count difference needs phase data no 2-adic law
   supplies. The (24, 15) census is the measured instance.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:30:48Z
 ---
 
 # research/wall/adelic/anti_collision_place_two_l220

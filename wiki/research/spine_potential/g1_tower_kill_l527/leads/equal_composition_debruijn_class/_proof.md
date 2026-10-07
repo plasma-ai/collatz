@@ -5,7 +5,7 @@ desc: The full candidate-proof derivation (tier 0) that the de-Bruijn-coded gree
 tags: []
 sources: []
 created: 2026-07-31T07:12:25Z
-updated: 2026-07-31T07:12:25Z
+updated: 2026-10-07T21:29:58Z
 ---
 
 # A de-Bruijn-coded greedy-band class satisfying (H)
@@ -342,4 +342,6 @@ The proof must be attacked at these precise seams:
 4. Is a class-uniform onset claimed?  No.  (H\(_\infty\)) has the displayed
    uniform elementary bounds, but no realizer/firing onset is used.
 5. The only imported non-elementary carrier is THEOREM D′; its rung is proved
-   / tier 0, not a ledger tier.
+   / tier 0, not a ledger tier.  The upper bound (5.4), which (H\(_\infty\))
+   does not use, also borrows W★'s two-arc rotation count (at most
+   \(2\ell\) \(m\)-words) from `pd_ladder_and_h1_reach`.
