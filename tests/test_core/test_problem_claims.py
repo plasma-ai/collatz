@@ -15,6 +15,9 @@ __all__ = [
     'test_a_problem_with_consistent_claims_passes',
     'test_each_schema_defect_is_one_finding',
     'test_the_standing_is_derived_from_the_full_claims',
+    'test_named_parts_settle_the_problem_together',
+    'test_accepted_claims_differing_on_one_part_disagree',
+    'test_parts_and_settles_are_checked',
     'test_a_provisional_standing_without_claims_is_debt_until_settled',
     'test_an_accepted_claim_rests_only_on_accepted_pages',
     'test_write_derived_sets_the_two_standing_lines_only',
@@ -61,6 +64,7 @@ def _problem(
     status: str = 'accepted',
     claim: str = 'proved',
     tags: str = '[alpha, beta]',
+    extra: tuple[str, ...] = (),
 ) -> pathlib.Path:
     """Write a problem index page under the fixture's problems tree."""
     return write_page(
@@ -72,6 +76,7 @@ def _problem(
         f'status: {status}',
         f'claim: {claim}',
         f'tags: {tags}',
+        *extra,
         '---',
         '',
         '***',
@@ -272,6 +277,177 @@ def test_the_standing_is_derived_from_the_full_claims(
     findings, _ = lint_problem_claims(tmp_path)
     mismatches = [finding for finding in findings if 'but the claims derive' in finding]
     assert len(mismatches) == (2 if expected != ('open', 'none') else 0), findings
+
+
+def _partial(status: str, claim: str, *settles: str) -> dict[str, object]:
+    """A partial claim's metadata as the derivation reads it."""
+    return {
+        'status': status,
+        'claim': claim,
+        'scope': 'partial',
+        'settles': list(settles),
+    }
+
+
+@pytest.mark.parametrize(
+    ('claims', 'expected'),
+    [
+        # every part settled by accepted claims that agree
+        (
+            [
+                _partial('accepted', 'proved', 'lower'),
+                _partial('accepted', 'proved', 'upper'),
+            ],
+            ('accepted', 'proved'),
+        ),
+        # the settling claims differ, so the problem is solved
+        (
+            [
+                _partial('accepted', 'proved', 'lower'),
+                _partial('accepted', 'disproved', 'upper'),
+            ],
+            ('accepted', 'solved'),
+        ),
+        # one part still rests on a pending claim
+        (
+            [
+                _partial('accepted', 'proved', 'lower'),
+                _partial('claimed', 'proved', 'upper'),
+            ],
+            ('claimed', 'proved'),
+        ),
+        # a part nobody names leaves the problem open
+        ([_partial('accepted', 'proved', 'lower')], ('open', 'none')),
+        # a partial claim naming no part derives nothing
+        (
+            [
+                _partial('accepted', 'proved', 'lower'),
+                {'status': 'accepted', 'claim': 'proved', 'scope': 'partial'},
+            ],
+            ('open', 'none'),
+        ),
+        # a reduction to a finite check settles no part
+        (
+            [
+                _partial('accepted', 'proved', 'lower'),
+                _partial('accepted', 'decidable', 'upper'),
+            ],
+            ('open', 'none'),
+        ),
+        # pending claims that differ on one part contest it
+        (
+            [
+                _partial('accepted', 'proved', 'lower'),
+                _partial('claimed', 'proved', 'upper'),
+                _partial('claimed', 'disproved', 'upper'),
+            ],
+            ('claimed', 'contested'),
+        ),
+        # an accepted full claim settles regardless of the parts
+        (
+            [
+                {'status': 'accepted', 'claim': 'disproved', 'scope': 'full'},
+                _partial('claimed', 'proved', 'lower', 'upper'),
+            ],
+            ('accepted', 'disproved'),
+        ),
+    ],
+    ids=[
+        'all_accepted',
+        'values_differ',
+        'one_pending',
+        'one_unsettled',
+        'no_settles',
+        'decidable_settles_nothing',
+        'pending_part_contested',
+        'full_claim_wins',
+    ],
+)
+def test_named_parts_settle_the_problem_together(
+    claims: list[dict[str, object]], expected: tuple[str, str]
+) -> None:
+    """Partial claims that name the problem's parts settle it together."""
+    assert derive(claims, ('lower', 'upper')) == (expected, None)
+
+
+def test_accepted_claims_differing_on_one_part_disagree() -> None:
+    """Two accepted claims answering one part differently are a named disagreement."""
+    claims = [
+        _partial('accepted', 'proved', 'lower'),
+        _partial('accepted', 'disproved', 'lower'),
+        _partial('accepted', 'proved', 'upper'),
+    ]
+    assert derive(claims, ('lower', 'upper')) == (
+        ('accepted', 'solved'),
+        "accepted claims settling part 'lower' disagree: disproved, proved",
+    )
+
+
+def test_parts_and_settles_are_checked(tmp_path: pathlib.Path) -> None:
+    """Settles belongs to partial claims and names only the problem's parts; parts are short labels."""
+    covers = ('**Covers.** One side of the question.', '', *_BODY)
+    _problem(
+        tmp_path,
+        'alpha/p1',
+        status='accepted',
+        claim='proved',
+        extra=('parts: [lower, upper]',),
+    )
+    _claim(
+        tmp_path,
+        '2026_01_02_claimant.md',
+        'alpha/p1',
+        frontmatter=_replace(_CLAIM, 'scope:', 'scope: partial', 'settles: [lower]'),
+        body=covers,
+    )
+    _claim(
+        tmp_path,
+        '2026_01_03_other.md',
+        'alpha/p1',
+        frontmatter=_replace(
+            _CLAIM, 'scope:', 'scope: partial', 'settles: [upper, middle]'
+        ),
+        body=covers,
+    )
+    _claim(
+        tmp_path,
+        '2026_01_04_third.md',
+        'alpha/p1',
+        frontmatter=_replace(_CLAIM, 'scope:', 'scope: full', 'settles: [upper]'),
+    )
+    _claim(
+        tmp_path,
+        '2026_01_05_fourth.md',
+        'alpha/p1',
+        frontmatter=_replace(
+            _replace(_CLAIM, 'scope:', 'scope: partial', 'settles: [upper]'),
+            'claim:',
+            'claim: decidable',
+        ),
+        body=covers,
+    )
+    _problem(
+        tmp_path,
+        'alpha/p2',
+        status='open',
+        claim='none',
+        extra=('parts: [Lower, lower]',),
+    )
+    _claim(
+        tmp_path,
+        '2026_01_02_claimant.md',
+        'alpha/p2',
+        frontmatter=_replace(_CLAIM, 'scope:', 'scope: partial', 'settles: [lower]'),
+        body=covers,
+    )
+    findings, _ = lint_problem_claims(tmp_path)
+    assert findings == [
+        "wiki/problems/alpha/p1/claims/2026_01_03_other.md: settles names labels outside the problem's parts: middle",
+        'wiki/problems/alpha/p1/claims/2026_01_04_third.md: settles is listed only on a partial claim',
+        "wiki/problems/alpha/p1/claims/2026_01_05_fourth.md: claim 'decidable' is a reduction to a finite check; it settles no part",
+        'wiki/problems/alpha/p2/_index.md: parts must be a nonempty list of distinct short labels (lowercase letters, digits, underscores)',
+        'wiki/problems/alpha/p2/claims/2026_01_02_claimant.md: settles needs the problem page to list its parts',
+    ]
 
 
 def test_a_provisional_standing_without_claims_is_debt_until_settled(

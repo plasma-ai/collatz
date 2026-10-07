@@ -4,7 +4,8 @@ A problem is a folder under the mathematics wiki's ``problems/`` tree whose
 ``_index.md`` carries a ``status``; its claims are the pages of its ``claims/``
 folder, one per claimant's result. The problem's ``status`` and ``claim`` are
 derived from the claims: accepted when an accepted full claim settles it,
-claimed when a pending full claim would, else open. This module is shared by
+claimed when a pending full claim would, else open; a problem that lists its
+``parts`` is also settled part by part. This module is shared by
 the sibling repositories and knows nothing repository-specific: no problem
 numbering, no area list, no site.
 """
@@ -76,6 +77,8 @@ _FENCE = re.compile(r'^ {0,3}(`{3,}|~{3,})')
 _FRONTMATTER_LINE = re.compile(r'^(status|claim):[^\n]*$', flags=re.M)
 #: the keys a problem page must not carry (they belong to its claims)
 _PROBLEM_FORBIDDEN = ('scope', 'evidence', 'links')
+#: a part label, as a problem's ``parts`` and a partial claim's ``settles`` name them
+_PART_LABEL = re.compile(r'[a-z0-9][a-z0-9_]*')
 
 
 def lint_problem_claims(
@@ -115,6 +118,7 @@ def lint_problem_claims(
             findings.append(f'{relative}: {error}')
             continue
         findings.extend(f'{relative}: {issue}' for issue in _problem_issues(metadata))
+        parts = _parts(metadata)
 
         # read the claims beside the problem page
         claims = []
@@ -132,7 +136,7 @@ def lint_problem_claims(
             try:
                 claim = _metadata(page)
                 issues = _claim_issues(
-                    claim, _body(page.read_text(encoding='utf-8')), root
+                    claim, _body(page.read_text(encoding='utf-8')), root, parts
                 )
             except ValueError as error:
                 findings.append(f'{page_relative}: {error}')
@@ -143,7 +147,7 @@ def lint_problem_claims(
 
         # compare the recorded standing with the one the claims derive
         if claims:
-            expected, disagreement = derive(claims)
+            expected, disagreement = derive(claims, parts)
             if disagreement:
                 findings.append(f'{relative}: {disagreement}')
             for key, value in zip(('status', 'claim'), expected):
@@ -166,12 +170,21 @@ def lint_problem_claims(
     return findings, notes
 
 
-def derive(claims: list[dict[str, Any]]) -> tuple[tuple[str, str], Optional[str]]:
+def derive(
+    claims: list[dict[str, Any]], parts: tuple[str, ...] = ()
+) -> tuple[tuple[str, str], Optional[str]]:
     """Return the ``(status, claim)`` the claim pages derive and any disagreement.
 
-    An accepted full claim settles the problem; several must agree. Pending
-    full claims make it claimed, ``contested`` when they disagree. Rejected,
-    withdrawn, partial and conditional claims derive nothing.
+    An accepted full claim settles the problem; several must agree. A problem
+    that lists its ``parts`` is also settled when accepted partial claims name
+    every part under ``settles``, and claimed when accepted and pending partial
+    claims together name every part; its claim is then the settling claims'
+    common value, or ``solved`` when they differ across parts; accepted claims
+    that differ on one part are a disagreement, pending ones make the claim
+    ``contested``. Otherwise pending full claims make it claimed, ``contested``
+    when they disagree. Rejected, withdrawn and conditional claims derive
+    nothing, nor do partial claims that name no part or reduce the problem to
+    a finite check (``decidable``).
     """
     settling = sorted(
         {
@@ -186,6 +199,26 @@ def derive(claims: list[dict[str, Any]]) -> tuple[tuple[str, str], Optional[str]
                 'accepted full claims disagree: ' + ', '.join(settling)
             )
         return ('accepted', settling[0]), None
+    # the parts each accepted or pending partial claim settles, by status
+    settled: dict[str, dict[str, set[str]]] = {'accepted': {}, 'claimed': {}}
+    for c in claims:
+        if c.get('scope') != 'partial' or c.get('status') not in settled:
+            continue
+        labels = c.get('settles')
+        if not isinstance(labels, list) or c.get('claim') in (None, 'decidable'):
+            continue
+        for label in labels:
+            settled[c['status']].setdefault(label, set()).add(c['claim'])
+    if parts and all(part in settled['accepted'] for part in parts):
+        values = sorted(set().union(*(settled['accepted'][part] for part in parts)))
+        claim = values[0] if len(values) == 1 else 'solved'
+        split = [part for part in parts if len(settled['accepted'][part]) > 1]
+        if split:
+            return ('accepted', claim), 'accepted claims settling part ' + ', '.join(
+                f'{part!r} disagree: {", ".join(sorted(settled["accepted"][part]))}'
+                for part in split
+            )
+        return ('accepted', claim), None
     pending = sorted(
         {
             c['claim']
@@ -195,6 +228,17 @@ def derive(claims: list[dict[str, Any]]) -> tuple[tuple[str, str], Optional[str]
     )
     if pending:
         return ('claimed', pending[0] if len(pending) == 1 else 'contested'), None
+    if parts and all(
+        part in settled['accepted'] or part in settled['claimed'] for part in parts
+    ):
+        by_part = [
+            settled['accepted'].get(part, set()) | settled['claimed'].get(part, set())
+            for part in parts
+        ]
+        if any(len(values) > 1 for values in by_part):
+            return ('claimed', 'contested'), None
+        values = sorted(set().union(*by_part))
+        return ('claimed', values[0] if len(values) == 1 else 'solved'), None
     return ('open', 'none'), None
 
 
@@ -220,7 +264,11 @@ def write_derived(root: pathlib.Path, *, select: tuple[str, ...] = ()) -> list[s
                 continue
         if not claims:
             continue
-        (status, claim), _ = derive(claims)
+        try:
+            parts = _parts(_metadata(problem))
+        except ValueError:
+            parts = ()
+        (status, claim), _ = derive(claims, parts)
         text = problem.read_text(encoding='utf-8')
         updated = _with_standing(text, status, claim)
         if updated != text:
@@ -316,14 +364,45 @@ def _problem_issues(metadata: dict[str, Any]) -> list[str]:
         unknown = [tag for tag in tags if tag not in PROBLEM_TAGS]
         if unknown:
             issues.append('tags not in the vocabulary: ' + ', '.join(unknown))
+    # the parts of a multi-part problem, short labels without repeats
+    if 'parts' in metadata and not _valid_parts(metadata['parts']):
+        issues.append(
+            'parts must be a nonempty list of distinct short labels'
+            ' (lowercase letters, digits, underscores)'
+        )
     for key in _PROBLEM_FORBIDDEN:
         if key in metadata:
             issues.append(f'forbidden key {key!r} (a claim page key)')
     return issues
 
 
-def _claim_issues(metadata: dict[str, Any], body: str, root: pathlib.Path) -> list[str]:
-    """Return one issue per defect in a claim page's keys and labeled paragraphs."""
+def _valid_parts(parts: Any) -> bool:
+    """Return whether ``parts`` is a nonempty list of distinct part labels."""
+    return (
+        isinstance(parts, list)
+        and bool(parts)
+        and all(isinstance(part, str) and _PART_LABEL.fullmatch(part) for part in parts)
+        and len(set(parts)) == len(parts)
+    )
+
+
+def _parts(metadata: dict[str, Any]) -> tuple[str, ...]:
+    """Return the problem's part labels when they are valid, else none."""
+    parts = metadata.get('parts')
+    return tuple(parts) if _valid_parts(parts) else ()
+
+
+def _claim_issues(
+    metadata: dict[str, Any],
+    body: str,
+    root: pathlib.Path,
+    parts: tuple[str, ...] = (),
+) -> list[str]:
+    """Return one issue per defect in a claim page's keys and labeled paragraphs.
+
+    ``parts`` are the problem's part labels, which a partial claim's ``settles``
+    may name.
+    """
     issues = []
     vocabularies = (
         ('status', CLAIM_STATUSES),
@@ -340,6 +419,32 @@ def _claim_issues(metadata: dict[str, Any], body: str, root: pathlib.Path) -> li
         issues.append(
             "claim 'decidable' is a reduction to a finite check; scope must be partial"
         )
+
+    # the parts a partial claim settles, labels from the problem's list
+    if 'settles' in metadata:
+        settles = metadata['settles']
+        if metadata.get('scope') != 'partial':
+            issues.append('settles is listed only on a partial claim')
+        if metadata.get('claim') == 'decidable':
+            issues.append(
+                "claim 'decidable' is a reduction to a finite check; it settles no part"
+            )
+        if (
+            not isinstance(settles, list)
+            or not settles
+            or not all(isinstance(label, str) for label in settles)
+            or len(set(settles)) != len(settles)
+        ):
+            issues.append('settles must be a nonempty list of distinct part labels')
+        elif not parts:
+            issues.append('settles needs the problem page to list its parts')
+        else:
+            unknown = [label for label in settles if label not in parts]
+            if unknown:
+                issues.append(
+                    "settles names labels outside the problem's parts: "
+                    + ', '.join(unknown)
+                )
 
     # the acceptance evidence, a list in the fixed order, required when accepted
     evidence = metadata.get('evidence')

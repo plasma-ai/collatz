@@ -476,7 +476,14 @@ the claim pages: `accepted` when an accepted claim of scope `full` settles the
 problem, `claimed` when a pending full claim would settle it, else `open`.
 `claim` names what the settling or pending full claims assert: `none`, `proved`,
 `disproved`, `solved`, `not_provable`, `not_disprovable`, `independent`, or
-`contested` when pending full claims disagree. `tags` lists the problem's tag
+`contested` when pending full claims disagree. A problem with several parts may
+list them as `parts`, short labels; a partial claim then names the parts it
+settles under `settles`, labels from that list. Such a problem is also
+`accepted` when accepted claims settle every part and `claimed` when accepted
+and pending claims together settle every part, its `claim` the settling claims'
+common value or `solved` when they differ across parts; a part counts as settled
+only by claims that answer it, never by a reduction to a finite check, and
+claims that answer one part differently disagree. `tags` lists the problem's tag
 strings exactly as its catalog states them; the repository-specific section
 names the catalog or the closed vocabulary. The problem page never carries a
 hand-set standing: a problem without a claim page keeps a provisional standing,
@@ -486,9 +493,10 @@ fails.
 A claim page carries `status` (`claimed`, `accepted`, `rejected` or
 `withdrawn`), `claim` (the problem values without `none`, plus `decidable`, a
 reduction to a finite check, which is always partial), `scope` (`full`,
-`partial` or `conditional`), `evidence` and `links`. `evidence` lists the kinds
-of acceptance evidence in the fixed order `reviewed`, `refereed`, `formalized`;
-an accepted claim lists at least one, and its prose names who reviewed. `links`
+`partial` or `conditional`), `evidence`, `links` and, on a partial claim of a
+problem that lists its parts, `settles`. `evidence` lists the kinds of
+acceptance evidence in the fixed order `reviewed`, `refereed`, `formalized`; an
+accepted claim lists at least one, and its prose names who reviewed. `links`
 lists every posting of the claimant's result as `{url, kind, date?}`, `url`
 first, `kind` one of `paper`, `preprint`, `formalization`, `code`, `record` or
 `discussion`, pinned to a commit where one exists. The body says what a partial
@@ -501,10 +509,10 @@ Acceptance lives on the claim page: a claim moves from `claimed` to `accepted`
 only with the evidence it lists, and the problem's `status` and `claim` follow
 by derivation. The `problem claims` gate leg checks the keys and their
 vocabularies, the claim names, the evidence order, the shape of `links`, the
-**Covers.** and **Depends on.** paragraphs, the dependency rule and the
-derivation; the `problem-claims` command runs the same check and, with
-`--write`, sets the derived values, both over the problems `--problem` selects
-when it is given.
+**Covers.** and **Depends on.** paragraphs, the dependency rule, the `parts` and
+`settles` labels and the derivation; the `problem-claims` command runs the same
+check and, with `--write`, sets the derived values, both over the problems
+`--problem` selects when it is given.
 
 ## Naming
 

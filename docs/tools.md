@@ -543,17 +543,19 @@ claims": the keys and their vocabularies (`tags` against `PROBLEM_TAGS` in
 evidence list's fixed order and its presence on an accepted claim, each link's
 `url`-first shape and kind, the **Covers.** paragraph of a partial claim, the
 **Depends on.** wikilinks (wiki pages only, each resolving, none unaccepted
-under an accepted claim), and the derivation of the problem's `status` and
-`claim` from its claims. A problem with no claim page keeps its provisional
-standing: the leg counts such problems in its detail and passes; with
-`--settled` each is a finding, the mode a release gate uses once the claim pages
-are written. `collatz problem-claims` runs the same check standalone,
-`collatz problem-claims --write` sets the derived values on every problem that
-has claim pages before checking, and repeatable `--problem <slug>` selections
-scope the write and the check alike. The leg reads frontmatter and the two
-labeled paragraphs only; it assesses no mathematics and awards no standing. The
-shared module `tools.core.problem_claims` is the sibling repositories' common
-code and knows no problem numbering, area list or site.
+under an accepted claim), the optional `parts` list (distinct short labels) and
+each partial claim's `settles` labels (only on partial claims, only labels the
+problem lists), and the derivation of the problem's `status` and `claim` from
+its claims, part by part where parts are listed. A problem with no claim page
+keeps its provisional standing: the leg counts such problems in its detail and
+passes; with `--settled` each is a finding, the mode a release gate uses once
+the claim pages are written. `collatz problem-claims` runs the same check
+standalone, `collatz problem-claims --write` sets the derived values on every
+problem that has claim pages before checking, and repeatable `--problem <slug>`
+selections scope the write and the check alike. The leg reads frontmatter and
+the two labeled paragraphs only; it assesses no mathematics and awards no
+standing. The shared module `tools.core.problem_claims` is the sibling
+repositories' common code and knows no problem numbering, area list or site.
 
 ### Merge screen contract
 

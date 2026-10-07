@@ -9,6 +9,10 @@ tags:
 - collatz_computation
 status: open
 claim: none
+parts:
+- partition
+- finite_cycles
+- no_finite_cycles
 created: 2026-10-07T04:31:28Z
 updated: 2026-10-07T02:27:27Z
 ---
@@ -30,7 +34,9 @@ g ∈ CT(Z) (a) permutes a nontrivial partition of Z into residue classes, (b)
 has only finite cycles, (c) has no finite cycles;
 [[../library/kourovka_2026_notebook_unsolved_problems_group_theory/problem_21_74|the
 problem page quotes it as posed, with the definitions and the caveat that the
-print does not say the partition in (a) is finite]].
+print does not say the partition in (a) is finite]]. The three questions are
+the page's parts `partition`, `finite_cycles` and `no_finite_cycles`, which a
+partial claim names under `settles`.
 
 **Standing.** Open. No claim page is recorded, so the frontmatter carries
 the provisional values `status: open`, `claim: none`. The entry carries no
