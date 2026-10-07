@@ -2,22 +2,47 @@
 name: kari_ollinger_2008_periodicity_immortality_reversible_computing
 title: "Kari–Ollinger (2008): periodicity and immortality in reversible computing"
 desc: |
-  Kari and Ollinger, *Periodicity and immortality in reversible computing*,
-  MFCS 2008, LNCS 5162, 419–430. No file held: HAL record hal-00270815 read
-  2026-10-06, full text not retrievable by script. The abstract claims
-  periodicity and immortality undecidable for reversible counter machines,
-  Turing machines and one-dimensional cellular automata, and a periodic orbit
-  undecidable for moving-tape Turing machines; recorded as claims, unread; the
-  counter-machine theorem must be pinned from the body.
+  Kari and Ollinger, MFCS 2008, LNCS 5162, 419–430, held as the HAL preprint
+  hal-00270815v1 with its appendices (term reserved). For reversible counter
+  machines, immortality (Theorem 1) and pointwise periodicity (Theorem 3)
+  are undecidable with two counters, uniform mortality and uniform
+  periodicity decidable (Theorems 2, 4), a periodic configuration
+  undecidable for complete 3-RCM (Theorem 6); Turing machines and cellular
+  automata follow (Theorems 7–12). Claims checked; proofs not verified.
 tags: []
 sources: []
+license: reserved
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-06T00:00:00Z
+updated: 2026-10-07T01:57:31Z
 ---
 
 # Kari–Ollinger (2008): periodicity and immortality in reversible computing
 
 [[_index|..]]
+
+[[kari_ollinger_2008_periodicity_immortality_reversible_computing/kari_ollinger_2008_periodicity_immortality_reversible_computing.pdf|kari_ollinger_2008_periodicity_immortality_reversible_computing.pdf]]: ...
+
+[[kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_3|theorem_3]]: No algorithm decides whether a given reversible two-counter machine is
+periodic, every configuration of S × N^2 returning to itself. Proved by
+turning a reversible two-counter machine with mortal reverse into a
+complete one that runs it forwards and backwards, periodic iff the given
+machine is mortal, mortality being undecidable (Theorem 1). Page 5; proof
+sketch read, not verified.
+
+[[kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_6|theorem_6]]: No algorithm decides whether a given complete reversible three-counter
+machine has a periodic configuration, nor whether a given, not necessarily
+complete, reversible two-counter machine has one. Proved by running a
+reversible two-counter machine without periodic configurations forwards
+and backwards between two marked states, a third counter counting every
+other direction switch, so a cycle exists iff one marked state reaches the
+other. Pages 5–6; proof sketch read, not verified.
+
+[[kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_8|theorem_8]]: No algorithm decides whether a given complete reversible Turing machine
+(moving-tape model) is periodic; on this compact configuration space
+periodic means uniformly periodic (Lemma 1), the form Belk–Bleak restate as
+their Theorem 2.4. Proved from Theorem 7, undecidability of immortality for
+reversible Turing machines, by a complete machine that runs a given one
+forwards and backwards. Page 9, full proof page 19; read, not verified.
 
 ***
 
@@ -25,62 +50,168 @@ updated: 2026-10-06T00:00:00Z
 
 Jarkko Kari and Nicolas Ollinger, *Periodicity and immortality in reversible
 computing*, in Mathematical Foundations of Computer Science 2008 (MFCS 2008),
-Lecture Notes in Computer Science 5162, Springer, 2008, 419–430. No source
-file is held. The public full-text reference is the HAL record
-[hal-00270815](https://hal.science/hal-00270815), whose metadata and abstract
-were read on 2026-10-06; the file it serves could not be retrieved by script
-on that date, and the Springer chapter is not open access. Nothing is held, so
-the card carries no license key and records no term. Belk–Bleak cite the paper
-as their reference [21] ("Mathematical Foundations of Computer Science (2008),
-419–430, Springer") and restate its Turing-machine periodicity theorem as
-their Theorem 2.4
+Lecture Notes in Computer Science 5162, Springer, 2008, 419–430. The held
+copy is the authors' preprint deposited in HAL as
+[hal-00270815](https://hal.science/hal-00270815v1) (version 1, submitted
+7 April 2008, the deposit's file `mfcs.pdf`), retrieved from the record on
+2026-10-07 and held as
+[kari_ollinger_2008_periodicity_immortality_reversible_computing.pdf](kari_ollinger_2008_periodicity_immortality_reversible_computing.pdf).
+It has 28 PDF pages: the HAL cover sheet, then the paper's pages 1–27 (paper
+page n is PDF page n + 1). Pages 1–12 are the paper as submitted to the
+conference (abstract, introduction, three sections, references); page 13
+opens Appendix A, "Full Proofs", written for the referees, with the full
+proofs of Theorems 1, 4, 7, 8 and 12 (pages 14–21); page 22 is blank, and
+Appendix B (pages 23–27) documents the authors' Gnirut toolkit for
+programming reversible Turing machines. The LNCS chapter is the twelve-page
+version; its numbering was not checked against the preprint, and every
+label and page below is the preprint's. The text layer is good and was used
+to locate statements, which were then read on the page images.
+
+Terms. The cover sheet prints HAL's standard deposit statement and the
+"Autorisation HAL" badge captioned "HAL Authorization", and no license line;
+the record's licence field, read through HAL's metadata interface on
+2026-10-07, names HAL's authorisation
+(`https://about.hal.science/hal-authorisation-v1/`). That is the
+repository's distribution authorisation and not an open license, so the
+term is `reserved`, and no redistribution right is inferred. Belk–Bleak cite
+the paper as their reference [21] and restate its Turing-machine periodicity
+theorem (Theorem 8 here) as their Theorem 2.4
 ([[belk_bleak_2017_undecidability_torsion_brin_thompson_2v/_index|held and
 claims checked there]]).
 
 ## Digest and reading status
 
-The abstract, as read on the HAL record, claims three results, recorded here
-as claims and not as read statements. (1) Periodicity, which the abstract
-glosses as "always eventually returning back to the starting configuration"
-(quoted from the abstract as read on the HAL record, 2026-10-06), is
-undecidable for reversible counter machines, for reversible Turing machines
-and for reversible one-dimensional cellular automata. (2) Immortality, the
-existence of a configuration whose computation never halts, is undecidable
-for the same three classes. (3) Whether a (not necessarily reversible)
-moving-tape Turing machine has a periodic orbit is undecidable. Belk–Bleak's
-restatement of (1) for Turing machines reads it as uniform periodicity
-(some power of the transition bijection is the identity) for complete
-reversible machines; this card does not confirm that the body states it in
-that form, since the body is unread.
+Setting (pages 1–4). Each model is a transformation F of its configuration
+space, possibly partial; configurations where F is undefined are halting. F
+is immortal if some configuration never reaches a halting one, mortal if
+every configuration eventually halts, and uniformly mortal if one time bound
+serves every configuration. Periodicity is defined for complete systems (no
+halting configurations): F is uniformly periodic if F^n is the identity for
+some n ≥ 1, and periodic if every configuration x has some n ≥ 1 with
+F^n(x) = x. On the compact spaces of Turing machines with moving tape and of
+cellular automata, mortality is uniform and periodicity is uniform (Lemma 1,
+page 7; Section 3.3, page 11); for counter machines the notions differ
+(page 2), and Example 1 (page 4) is a complete reversible two-counter
+machine that is periodic but not uniformly periodic.
 
-What must be pinned from the body, for the consumer below. (i) For counter
-machines, whether periodicity is the pointwise property over all of Q × N^k
-(every configuration lies on a finite cycle), the uniform property (one period
-for every configuration, which differs from the pointwise notion on the
-non-compact space N^k), or a property restricted to reachable or well-formed
-configurations. (ii) The machine model: the number of counters, the
-instruction format, and whether the machines are complete (every
-configuration has a successor) and bijective on the configuration space.
-(iii) Whether the proof gives Π^0_2-hardness or only undecidability. (iv) The
-exact form of the immortality theorem for reversible counter machines and
-Turing machines, for the census question on the lead below.
+Counter machines (pages 3–4). A k-counter machine is a triple (S, k, T) with
+a finite state set S and a transition table T ⊆ S × {0, +}^k × Z_k ×
+{−, 0, +} × S; the instruction (s, u, i, φ, t) applies to a configuration
+(s, v), v ∈ N^k, exactly when the zero pattern of v is u, and it moves to
+state t after changing counter i by φ; a decrement is not allowed where u
+reads the counter as zero. The machine is deterministic (a k-DCM) when at
+most one instruction applies to any configuration, so that T defines a
+partial transition function on S × N^k; the reverse machine M^{-1} has the
+reversed instructions, and M is reversible (a k-RCM) when both M and M^{-1}
+are deterministic. Example 1 (page 4): the complete 2-DCM with states l, l',
+r, r' that moves the tokens of the first counter to the second in states l,
+l' and back in states r, r' is reversible (its reverse swaps l with r and l'
+with r'); the introduction (page 2) cites it as periodic without being
+uniformly periodic, while the example's own sentence calls it "locally
+periodic but not periodic", the same two notions under other words. Checked
+here against its table (author-recorded): every configuration lies on a
+finite cycle, the cycle through (l, 0, N) has length 4N + 2, and no period
+bounds them all.
 
-**Read status: unread.** Only the abstract was read, on the HAL record (its
-metadata interface, re-read on 2026-10-07) on
-2026-10-06. No statement of the paper is consumed at claims-checked grade; a
-consumer relying on the counter-machine periodicity theorem is blocked on
-this card until the body is read and (i)–(iv) are recorded here.
+Section 1, reversible counter machines (pages 4–6).
+[[kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_3|Theorem
+3 (page 5): it is undecidable whether a given 2-RCM is periodic]], with
+Theorem 1 (page 4): it is undecidable whether a given 2-RCM is immortal,
+proved by Hooper's undecidability of 2-CM immortality and Morita's
+immortality-preserving conversion of a k-CM into a 2-RCM, or directly
+(Appendix A, page 14) by a four-counter machine that is mortal iff a given
+2-CM halts from its initial configuration (s_0, 0, 0); the remark after
+Theorem 1 forces the constructed 2-RCM to have a mortal reverse. Theorem 2
+(page 4) and Theorem 4 (page 5, full proof page 15): uniform mortality and
+uniform periodicity are decidable for k-CM, by induction on k. Theorem 5
+(page 5, cited to Blondel–Cassaigne–Nichitiu): it is undecidable whether a
+given complete 2-DCM admits a periodic configuration.
+[[kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_6|Theorem
+6 (pages 5–6): it is undecidable whether a given complete 3-RCM admits a
+periodic configuration, and whether a given, not necessarily complete, 2-RCM
+does]]. Conjecture 1 (page 6): the same for complete 2-RCM.
+
+Section 2, reversible Turing machines (pages 6–10), moving-tape model after
+Kůrka: Lemma 1 (page 7), a DTM all of whose configurations are periodic or
+mortal has a uniform bound, so periodic means uniformly periodic and mortal
+means uniformly mortal; Lemma 2, periodicity is the same under the
+moving-head mode; Lemma 3, reversibility is a syntactic check; Lemmas 4–5,
+the reverse of a mortal RTM is mortal and the reverse of a complete RTM is
+complete, so a complete RTM is surjective (pages 7–8). Theorem 7 (page 8;
+full proof pages 16–18), the paper's main result: it is undecidable whether
+a given RTM is immortal, a reversible form of Hooper's construction in which
+the unbounded searches become recursive calls of the simulated counter
+machine from empty counters.
+[[kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_8|Theorem
+8 (page 9; full proof page 19): it is undecidable whether a given complete
+RTM is periodic]]. Theorem 9 (page 10): a periodic configuration is
+undecidable for a given, not necessarily complete, RTM; Theorem 10 (page
+10): and for a given complete DTM; Conjecture 2 (page 10): a complete RTM
+without periodic points exists, and the question is undecidable for complete
+RTM.
+
+Section 3, reversible cellular automata (pages 10–12). Theorem 11 (page 11,
+cited to Kari–Lukkarila): immortality of a reversible one-dimensional CA is
+undecidable. Theorem 12 (page 11; full proof pages 20–21): it is undecidable
+whether a given one-dimensional CA is periodic, by a reversible CA that
+simulates a complete RTM and is periodic iff the machine is; Corollary 1
+(page 12): equicontinuity of a reversible one-dimensional CA is undecidable.
+
+**Read status: claims checked; proofs not verified.** The statements of
+Theorems 1–12, Lemmas 1–5, Corollary 1, Conjectures 1–2 and Example 1 were
+read clause by clause on the page images on 2026-10-07; the proof sketches
+of Theorems 1, 3, 6, 7, 8 and 12 and the appendix proofs of Theorems 1 and 4
+were read as exposition and are not verified; Morita's conversion of counter
+machines and Hooper's theorem, on which Theorems 1, 3 and 6 rest, are cited
+and not held; Appendix B was not read beyond its purpose. The abstract had
+been read through the HAL record's metadata interface on 2026-10-06 and
+2026-10-07 before the file was held.
+
+Answers to the four questions the lead below had put to the body, read from
+the definitions and the proof sketches (the paper states only
+undecidability; the hardness reading is the corpus's own, author-recorded).
+(i) Periodicity is the pointwise property over the whole configuration space
+S × N^k, with N including 0: every configuration returns to itself. It is
+defined for complete machines, and uniform periodicity is a separate notion,
+decidable by Theorem 4 and separated from periodicity by Example 1. Nothing
+restricts it to reachable or well-formed configurations. (ii) Two counters;
+an instruction reads the zero pattern of all counters and changes one
+counter by at most one; the machines of Theorem 3 are deterministic with
+deterministic reverse, and the instances its proof constructs are complete.
+Completeness and determinism of a table and of its reverse are finite checks
+over S × {0, +}^k, since an instruction's applicability depends only on the
+state and the zero pattern (the paper states the Turing-machine form as
+Lemma 3); a complete 2-RCM whose reverse is also complete is a bijection of
+S × N^2. (iii) The proof gives no Π^0_2-hardness. As the sketches and
+Appendix A read, the chain is: a 2-CM halts from (s_0, 0, 0) iff the
+four-counter machine of page 14 is mortal; Morita's conversion preserves
+mortality, two counters suffice, and the reverse can be made mortal; the
+complete 2-RCM of Theorem 3's proof is periodic iff that machine is mortal.
+So the periodic instances are exactly the halting ones, and periodicity of
+complete 2-RCM is Σ^0_1-hard by this proof, while the property itself is
+Π^0_2. (iv) The immortality theorems are Theorem 1 (2-RCM), Theorem 7 (RTM)
+and Theorem 11 (reversible one-dimensional CA, cited), with uniform
+mortality decidable for counter machines (Theorem 2). Theorem 6 also bears
+on the lead's second gap: the complete 3-RCM of its proof simulates a 2-RCM
+without periodic configurations forwards and backwards, switching direction
+at halting configurations and counting the switches on the third counter
+except at two marked states, so that a periodic configuration exists iff the
+second marked state is reachable from the first, a reachability condition;
+as the sketch reads, the constructed machine is complete and reversible but
+not surjective (a configuration entered only by a direction switch that
+incremented the third counter has no predecessor when that counter is
+zero), so it is not a bijection of its configuration space.
 
 **Bears on.**
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The
-ct_cycle_finiteness_fence lead reduces reversible counter-machine
+ct_cycle_finiteness_fence lead proposes to reduce reversible counter-machine
 periodicity to Kourovka 21.74 (b), the question whether an element of Kohl's
-class-transposition group has only finite cycles; the counter-machine
-periodicity theorem is its one pinned premise, and the lead is blocked on this
-card's unread body]].
+class-transposition group has only finite cycles; Theorem 3 is its source
+theorem, pinned here against its gap G1, and Theorem 6 is the source its gap
+G2 lacked, up to the bijectivity its encoding needs]].
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/immortality_tradition_citations/_index|The
 immortality_tradition_citations lead cites this paper as the modern edge of
-the mortality tradition, undecidability of immortality pushed into reversible
-machines and one-dimensional cellular automata, and names it as the technique
-inventory a census extension would consult first]]; that lead's acquisition
-row is this card, held without a file.
+the mortality tradition, undecidability of immortality pushed into
+reversible machines and one-dimensional cellular automata, and names it as
+the technique inventory a census extension would consult first]]; its
+acquisition row for this paper is discharged by the holding.

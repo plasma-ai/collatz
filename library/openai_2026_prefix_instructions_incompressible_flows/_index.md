@@ -31,7 +31,10 @@ preprint, September 27, 2026. Released under the Apache License 2.0 at
 held PDF, `manuscript.pdf` in the release, is retained as
 [openai_2026_prefix_instructions_incompressible_flows.pdf](openai_2026_prefix_instructions_incompressible_flows.pdf),
 and the release's TeX bundle sits beside it as the
-`.tex/openai_2026_prefix_instructions_incompressible_flows/` sidecar.
+`.tex/openai_2026_prefix_instructions_incompressible_flows/` sidecar. The term
+was read in the release's root LICENSE file (Apache License 2.0) on 2026-10-06;
+the PDF prints no license notice; the PDF and the TeX bundle were copied on
+2026-10-06 from the release at that revision.
 
 ```bibtex
 @misc{OAI:Prefix-Instructions-and-Incompressible-Flows-September-27-2026,
@@ -48,9 +51,8 @@ and the release's TeX bundle sits beside it as the
 A release preprint, not refereed; the release's README warns that some
 unformalized results could have issues. The statements below were read on
 the page images of the held PDF (53 pages); page numbers are the print's;
-the converter's reading copy, seeded on the farm after this card was
-drafted, was checked against Theorem 1.1 and Lemmas 2.1 to 2.3 on
-2026-10-07.
+the converter's reading copy was checked against Theorem 1.1 and Lemmas 2.1
+to 2.3 on 2026-10-07.
 
 **Objects (Section 1, pages 1–2).** A stack is an infinite word whose first
 letter is its accessible end. A prefix instruction (s; v, w) ↦ (s′; v′, w′),
@@ -132,7 +134,7 @@ searches: Collatz and Conway occur nowhere, and "undecidable" once, as
 above.
 
 **Bears on.** Background only, through the family's cited statement
-[[openai_2026_finite_instructions_solenoidal_shear_flows/corollary_7|Corollary 7 of the companion]]:
+[[openai_2026_finite_instructions_solenoidal_shear_flows/corollary_4_2|Corollary 4.2 of the companion]]:
 the registers
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|L19's hardness-frontier register]],
 [[../wiki/research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger/_index|L566's complexity-transfer ledger]]

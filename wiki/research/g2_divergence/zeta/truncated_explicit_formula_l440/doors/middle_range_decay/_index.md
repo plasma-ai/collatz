@@ -66,10 +66,11 @@ entropy-rate dimension formula for self-similar measures on the line]]
 exact overlaps allowed) and
 [[../library/openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions/_index|the
 arithmetic classification and non-Pisot singularity of Bernoulli
-convolutions]] (a criterion deciding singular against absolutely
+convolutions]] (a criterion characterizing singular against absolutely
 continuous for every unbiased Bernoulli convolution, by one-sided
-approximation from finite sets of algebraic units; singularity at the
-reciprocals of quartic Salem numbers and of a degree-31 non-Pisot unit).
+approximation from finite sets of algebraic units, not a decision
+procedure; singularity at the reciprocals of quartic Salem numbers and of
+a degree-31 non-Pisot unit).
 Both are claims checked at most, proofs not verified. Neither touches the
 gap: this door needs power savings on the equidistribution of the class
 representatives x_d(V) mod 2^j over the 2^A branch words in the regime

@@ -333,8 +333,9 @@ are recorded-only measurement data.
   not verified). Step 2 as written has one chooser, for which
   energy and parity-energy questions were already polynomial,
   so the stratum stays honestly unrun and unchanged; the
-  preprints would matter for a two-player formulation or for
-  weights of large binary length. No lead opened.
+  preprints would matter only for a two-player formulation,
+  where handling weights of large binary length in
+  quasipolynomial time is what they add. No lead opened.
 
 **What would change this door.** A pushed entry either dies with
 its kill recorded (the sheaf min-cut entry above already

@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "timestamp": "2026-10-07T01:59:12.366826Z",
+  "run": "2026-10-07T01:47:44.910513Z",
+  "mdconvert": "0.0.0",
+  "seed": "marker2-ocr",
+  "seed_sha256": "f4c0c5db4b45e8bacd9976c7d48e8c0a578802b5bc23cff3b85c6612758d111e",
+  "seed_origin": "auto",
+  "protected": null,
+  "scan": false,
+  "ocr": true,
+  "probe": "t3",
+  "source": {
+    "name": "kohl_2011_cycle_structure_products_two_class_transpositions.pdf",
+    "size": 134353,
+    "mtime_ns": 1791337655597543976,
+    "pages": 5,
+    "sha256": "8b5c1532e21baa74e59a86defbf59a6491974340853f33ee0bc3f8c53062e9c3",
+    "invalidated": false
+  },
+  "sidecar": {},
+  "arxiv": null,
+  "outputs": {
+    "anydoc": {
+      "timestamp": "2026-10-07T01:50:29.621417Z",
+      "version": "firecrawl-anydoc==0.1.5",
+      "status": "ok",
+      "seconds": 0.011,
+      "pages": null,
+      "chars": 11404,
+      "sha256": "257391444842f14feef5d2c9d3ee27a54e17546f5d887d5b22b2cbe0838ba785",
+      "notes": null,
+      "similarity": 0.43485342019543977,
+      "tokens": 2071
+    },
+    "glm-ocr": {
+      "timestamp": "2026-10-07T01:56:01.646653Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=dd5de4e93a89bd5f4903bba595015a4c620bb4fd4c104e8fe7ebc99f774a6a30",
+      "status": "ok",
+      "seconds": 28.408,
+      "pages": 5,
+      "chars": 11674,
+      "sha256": "4c940ea2a0002bd9bb5509e65f902954f41bc2c900cb4d1334a590747426dc98",
+      "notes": null,
+      "similarity": 0.4768526989935956,
+      "tokens": 2079
+    },
+    "marker": {
+      "timestamp": "2026-10-07T01:50:29.593764Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1 rendering=2",
+      "status": "ok",
+      "seconds": 70.738,
+      "pages": 5,
+      "chars": 10143,
+      "sha256": "f954599da1fbc8c22cb0b2f6fba97c7598a13241dd85784d9b91787b110d2af4",
+      "notes": null,
+      "similarity": 0.5701431492842536,
+      "tokens": 1665
+    },
+    "marker-ocr": {
+      "timestamp": "2026-10-07T01:59:11.133646Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1 rendering=2",
+      "status": "ok",
+      "seconds": 99.586,
+      "pages": 5,
+      "chars": 10282,
+      "sha256": "bc09a79394e31ee08b1675714a8b2894d5a3c32f9363e3f509ca376832bba6da",
+      "notes": null,
+      "similarity": 0.625638928644449,
+      "tokens": 1642
+    },
+    "marker2-ocr": {
+      "timestamp": "2026-10-07T01:48:52.675405Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=2f2ffb1cb9c4ad427ad4aafef120b77baa2008c532d88ef49980a6c5470cd26a",
+      "status": "ok",
+      "seconds": 36.595,
+      "pages": 5,
+      "chars": 13029,
+      "sha256": "f4c0c5db4b45e8bacd9976c7d48e8c0a578802b5bc23cff3b85c6612758d111e",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 2361
+    },
+    "markitdown": {
+      "timestamp": "2026-10-07T01:59:11.463404Z",
+      "version": "markitdown==0.1.5",
+      "status": "ok",
+      "seconds": 0.311,
+      "pages": null,
+      "chars": 12135,
+      "sha256": "b3ed94b5d758c9b2b22ea27824bb31fb3ad3f6a130e77a2e6f038b77554b7c21",
+      "notes": null,
+      "similarity": 0.13108162444712504,
+      "tokens": 1258
+    },
+    "opendataloader": {
+      "timestamp": "2026-10-07T01:59:12.027473Z",
+      "version": "opendataloader-pdf==2.5.0",
+      "status": "ok",
+      "seconds": 0.549,
+      "pages": null,
+      "chars": 9878,
+      "sha256": "fa293b376f3eb83b52ee1f786e35473776e424b34aa532f06f4730425ebccc9d",
+      "notes": null,
+      "similarity": 0.4759074506474209,
+      "tokens": 1768
+    },
+    "pymupdf": {
+      "timestamp": "2026-10-07T01:59:12.366826Z",
+      "version": "pymupdf4llm==0.3.4 pymupdf==1.28.0",
+      "status": "ok",
+      "seconds": 0.315,
+      "pages": 5,
+      "chars": 12227,
+      "sha256": "ac45691f3ad0c59b1004f11d5d7b49c70f1b30bb6a437de1ca730f4d0e40a5fd",
+      "notes": null,
+      "similarity": 0.31785995279307633,
+      "tokens": 3412
+    }
+  },
+  "executions": {}
+}

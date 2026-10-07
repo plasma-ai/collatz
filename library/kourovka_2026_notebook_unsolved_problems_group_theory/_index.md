@@ -3,17 +3,17 @@ name: kourovka_2026_notebook_unsolved_problems_group_theory
 title: "Kourovka Notebook (2026): unsolved problems in group theory, 21st issue"
 desc: |
   Khukhro and Mazurov (eds.), *Unsolved Problems in Group Theory. The Kourovka
-  Notebook*, No. 21, 2026, held as arXiv:1401.0300v47. Consumed entries, all by
-  S. Kohl: 17.57 (class transpositions, CT(Z)), 17.59 (rcwa permutations),
-  17.60–17.61 (CT_P(Z)), 18.47 (three class transpositions, Collatz case),
-  18.48 (solved), 21.73 (conjugacy in CT(Z)), 21.74 (partitions and finite
-  cycles in CT(Z), open) and 21.75 (solved). Claims checked for those entries;
-  nothing else read.
+  Notebook*, No. 21, 2026, held as arXiv:1401.0300v47. Entries read, all by
+  S. Kohl: 17.57 (class transpositions, CT(Z)), 17.58, 17.59 (rcwa
+  permutations), 17.60–17.61, 18.47, 18.48 (solved), 21.73, 21.74
+  (partitions and finite cycles in CT(Z), open) and 21.75 (solved); the
+  corpus consumes 21.74 with the definitions of 17.57 and 17.59. Claims
+  checked for those entries; the front matter read for the citation.
 tags: []
 sources: []
 license: reserved
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-07T00:41:07Z
+updated: 2026-10-07T01:54:50Z
 ---
 
 # Kourovka Notebook (2026): unsolved problems in group theory, 21st issue
@@ -22,7 +22,8 @@ updated: 2026-10-07T00:41:07Z
 
 [[kourovka_2026_notebook_unsolved_problems_group_theory/kourovka_2026_notebook_unsolved_problems_group_theory.pdf|kourovka_2026_notebook_unsolved_problems_group_theory.pdf]]: ...
 
-[[kourovka_2026_notebook_unsolved_problems_group_theory/problem_21_74|problem_21_74]]: Kohl's problem 21.74 (21st issue, 2026, open in v47): is it algorithmically
+[[kourovka_2026_notebook_unsolved_problems_group_theory/problem_21_74|problem_21_74]]: Kohl's problem 21.74 (21st issue, 2026, open in v47 and unchanged in v48):
+is it algorithmically
 decidable whether a given element of the class-transposition group CT(Z)
 (a) permutes a nontrivial partition of Z into residue classes, (b) has only
 finite cycles, (c) has no finite cycles? Stated with the definitions of
@@ -56,8 +57,10 @@ non-exclusive distribution license, every other right reserved, so the term is
 
 The notebook is a problem collection, not a paper: an entry is a question
 posed by a named contributor, sometimes with a short comment, and a solved
-problem carries a star and a footnote naming the solution. The corpus consumes
-ten entries, all contributed by S. Kohl, from three issues.
+problem carries a star and a footnote naming the solution. This card reads
+ten entries, all contributed by S. Kohl, from three issues; the
+ct_cycle_finiteness_fence lead consumes 21.74 with the definitions of 17.57
+and 17.59 and names 18.47, 18.48 and 21.75, and no page consumes the rest.
 
 **17th issue (2010), page 118.** 17.57 defines, for integers 0 ≤ r < m, the
 residue class r(m) = {r + km : k ∈ Z}, and for disjoint classes r1(m1) and
@@ -122,13 +125,16 @@ entry carries no proof, so no proof grade applies.
 **Bears on.**
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The
 ct_cycle_finiteness_fence lead takes 21.74 (b) and (c) as its target and reads
-the definitions of 17.57 and 17.59 and the groups of 17.60; it is blocked on
-an unread source theorem, not on this card]]. The same lead names 18.47 as the
-three-generator cousin of the two-involution question its route would decide.
-Prospective hooks, consumed by no page yet:
+the definitions of 17.57 and 17.59; it is blocked on an unread source
+theorem, not on this card]]. The same lead names 18.47 as the three-generator
+cousin of the two-involution question its route would decide, and 18.48 and
+21.75 as the solved entries whose solutions were posted on the notebook's
+site, where its prior-art check looks for a comment on 21.74.
+[[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|The
+hardness_frontier_register]] carries, since 2026-10-06, a prospective
+bijective-fence row, its row (iv), that records 21.74 through that lead and
+consumes nothing from this card; it has no row for 21.73 or 18.47. A
+prospective hook, consumed by no page yet:
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's
 ambient_class_transposition_sandwich lead]] places G_T in CT_{2,3}(Z) through
-Kohl's 2010 and 2017 papers directly and cites neither 17.60 nor 17.61; and
-[[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|the
-hardness_frontier_register]] has no row yet for decidability questions about
-permutations, which 21.73, 21.74 and 18.47 would supply.
+Kohl's 2010 and 2017 papers directly and cites neither 17.60 nor 17.61.

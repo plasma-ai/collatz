@@ -128,10 +128,10 @@ its own claim.
   ALL plays IS the max cycle mean -- a one-player problem that
   classical minimum-mean-cycle algorithms already solve in
   polynomial time, so the preprints add nothing to the first
-  test as written; they would matter for a two-player arena
-  (prover-chosen planks or charts against the adversary), for
-  weights of large binary length, or for certified positional
-  strategies. No lead opened.
+  test as written; they would matter only for a two-player arena
+  (prover-chosen planks or charts against the adversary), where
+  handling weights of large binary length in quasipolynomial time
+  is what they add. No lead opened.
 - **Lex/ordinal progress-measure synthesis.** Mech: templates --
   tropical polynomials, lex stacks evading the telescoping
   obstruction, progress measures synthesized by lex-LP or
@@ -150,9 +150,11 @@ its own claim.
   quasipolynomial bit operations (its Corollary 8.1), citing
   the energy progress-measure characterization of minimum
   credits. It bears on the value-iteration step only if the
-  synthesis arena has two players or weights of large binary
-  length; one-player energy feasibility is a shortest-path
-  computation. Fence and first test unchanged; no lead opened.
+  synthesis arena has two players, where handling weights of
+  large binary length in quasipolynomial time is what it adds;
+  one-player energy feasibility is a shortest-path computation,
+  polynomial in the binary input length. Fence and first test
+  unchanged; no lead opened.
 - **Fuel-labeled dependency pairs.** Mech: semantic labeling
   of the string-rewriting encoding by (value mod 2^{B+1},
   mod 3); translate kernel amortization and deep-ladder

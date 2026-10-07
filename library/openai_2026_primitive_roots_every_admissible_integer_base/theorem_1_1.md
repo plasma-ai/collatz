@@ -82,14 +82,17 @@ Role. The corpus consumes this theorem at a = 2 only, as the reservoir A_2
 of primes with primitive root 2 in the GRH-ARTIN row of
 [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|the conditional-routes market under L315]]:
 the row's reservoir premise, which Hooley's theorem supplied only under the
-Riemann hypothesis for the Kummer fields' Dedekind zeta functions, is now
-an unconditional but thin supply (at least c x/(log x)^2 primes per dyadic
-interval, no positive density), as the row's
+Riemann hypothesis for the Kummer fields' Dedekind zeta functions, is a
+thin supply the preprint claims unconditionally (at least c x/(log x)^2
+primes per dyadic interval, no positive density; claims checked, proof not
+verified), as the row's
 [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/bridge_obligations|bridge obligations]]
 record. The theorem counts primes in dyadic intervals and says nothing
 about the prime divisors of a prescribed sequence such as 2^E - 3^k, about
 the order of 2 modulo a composite modulus, or about the position of
-discrete logarithms; the row's three bridges remain open obligations, and
+discrete logarithms; the row's three bridges no longer serve L568's
+every-rung target, for which the market killed the A_2 route on 2026-10-07,
+and
 [[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73's clause (vi)]]
 shows that no rung with E odd and k even has a prime divisor in A_2.
 Consumers disclose the claims-checked, unrefereed standing of this source

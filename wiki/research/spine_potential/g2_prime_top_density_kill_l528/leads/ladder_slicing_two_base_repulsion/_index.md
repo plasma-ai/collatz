@@ -199,10 +199,14 @@ exponent; without exact overlaps the attractor has dimension min{1, s_*}
 (its Corollary 6.3). Link 4 needs the dimension sum s of the rung digit
 sets' ladder limits, and the executed instantiation measured covering
 profiles numerically. Should an alternative aggregation present the digit
-sets as a real self-similar system, the formula computes its Hausdorff
-dimension exactly, exact overlaps included, which is the case to expect at
-S-unit conductors where distinct words can land on one point; that would
-settle which regime (s < 1/27, s < 1/2, s ≥ 1/2) a model falls in. The
+sets as a real self-similar system, the formula computes the dimension of
+each self-similar measure on the digit set exactly, exact overlaps
+included. For the set itself it gives min{1, s_*} only without exact
+overlaps; with them, which is the case to expect at S-unit conductors
+where distinct words can land on one point, the measure formula gives only
+lower bounds, and h_RW is a limit of finite-level entropies with no rate
+of convergence claimed, so finite computation bounds the regime
+(s < 1/27, s < 1/2, s ≥ 1/2) a model falls in rather than settling it. The
 gap: the formula is a dimension identity for real self-similar measures
 with no effective scale bound, so it supplies none of the per-rung
 constants link 6 needs, and the link-4 construction, with its

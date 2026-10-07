@@ -184,9 +184,11 @@ the attractor has dimension min{1, s_*} (its Corollary 6.3). For the
 upgrade condition above, which asks which fibered or self-similar structure
 of the survival class plays the x2-invariant role with L497/L498 supplying
 the dimension data, this is a candidate tool for one step only: once a
-real self-similar model of that structure is written down, its Hausdorff
-dimension is read off an entropy rate even when distinct words define the
-same map, with no separation condition to check. The gap is the lead's
+real self-similar model of that structure is written down, the Hausdorff
+dimension of each self-similar measure on it is read off an entropy rate
+even when distinct words define the same map, with no separation condition
+to check; the set itself gets min{1, s_*} only without exact overlaps, and
+with them the measure formula gives only lower bounds. The gap is the lead's
 own: ND lives in Z_2 and is neither x2- nor x3-invariant, the preprint's
 measures live on the real line, and its formula is a dimension identity
 with no effective scale bound, so it says nothing about the invariance

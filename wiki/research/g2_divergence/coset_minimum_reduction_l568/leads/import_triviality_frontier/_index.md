@@ -95,9 +95,10 @@ statement, with its triviality onset on this ladder's conductors:
    Re(s) > 7/8*, OpenAI Math Release preprint, September 30, 2026, at
    <https://github.com/openai/math> under
    `preprints/The-Quasi-Riemann-Hypothesis-September-30-2026` -- an
-   unrefereed manuscript with no card in this tree; the two statements
-   below were claims checked on its pages 4 and 7 and its proof is not
-   verified.  Theorem 1.1 (page 4) claims that every Dirichlet
+   unrefereed manuscript for which the corpus holds no card and keeps no
+   read record; the two statements below were read, unrecorded, on its
+   pages 4 and 7, and its proof is not verified.  Theorem 1.1 (page 4)
+   claims that every Dirichlet
    `L`-function, `zeta` included, and every finite-order Hecke
    `L`-function over `Q(sqrt(-3))` has no zero in `Re s > 7/8`, the
    principal pole at `s = 1` allowed; the manuscript says this does not
@@ -111,9 +112,9 @@ statement, with its triviality onset on this ladder's conductors:
    prime-modulus quadratic case and which neither it nor this page derives
    for the composite conductors and general characters of the ladder.
    Any such exponent `A >= 2` fails below the deep cut exactly as row 3
-   does -- at `(149,94)`, where `(log D)^2` is already `~ 9.9e3` against a
+   does -- at `(149,94)`, where `(log D)^2` is already `~ 9.7e3` against a
    deep cut of 1223, the printed 32nd power is `~ 1e64` -- and the
-   interval is longer than Burgess's `D^{1/4}` (`~ 7e10` there) even at a
+   interval is longer than Burgess's `D^{1/4}` (`~ 5.1e10` there) even at a
    quarter of the printed exponent (`A = 8`, `~ 1e16`), so at every
    recorded rung the row is weaker than row 2 and sits between rows 2 and
    3 only in the asymptotic order of its hypothesis.  One row added; no

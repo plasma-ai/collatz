@@ -156,7 +156,8 @@ What the market consumes: the \(a=2\) case of Theorem 1.1 as the reservoir
 level, with the limitation disclosed where it is used.  What it does not
 consume: Theorem 1.2, Propositions 2.1 and 2.2, and anything about the
 prime divisors of \(2^E-3^k\), which the paper does not address; the
-parity narrowing of THIN-ARTIN is the corpus's own L73 (vi).
+parity narrowing of THIN-ARTIN, and the row's kill for L568's every-rung
+target (2026-10-07), are the corpus's own L73 (vi).
 
 ## OpenAI release preprint, the irrationality exponent of \(\pi\)
 
@@ -164,10 +165,10 @@ parity narrowing of THIN-ARTIN is the corpus's own L73 (vi).
   preprint, September 24, 2026; unrefereed.
 - Held primary:
   [[../library/openai_2026_irrationality_exponent_of_pi_is_2/_index|the library card]],
-  whose read status governs; its Theorem 1 and the effectiveness sentence
-  after it were read in the reading copy for the note below.
+  whose read status governs; its Theorem 1.1 and the effectiveness
+  sentence after it were read in the reading copy for the note below.
 
-Theorem 1 says that for every real \(\nu>2\) there is an integer
+Theorem 1.1 says that for every real \(\nu>2\) there is an integer
 \(Q(\nu)\) with \(|\pi-p/q|\ge q^{-\nu}\) for all integers \(p\) and
 \(q\ge Q(\nu)\), and the paper states that the argument does not give
 \(Q(\nu)\) effectively.  Nothing in the market consumes it: the row 1

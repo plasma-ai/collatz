@@ -230,7 +230,11 @@ bound (7) this claim imports is unchanged, and the record's attack A1
 says the proof never uses (8)), and on 2026-09-23 the
 excluded-families entry of `sources_and_sharpening.md` was corrected
 to read Matveev's Corollary 2.3 (display (2.6), p. 1219) as a
-polynomial measure excluded by constants, not shape. Promotion to
+polynomial measure excluded by constants, not shape; and on 2026-10-06
+the same page's "Candidate families examined and excluded" list gained
+a non-source entry for the release manuscript on the irrationality
+exponent of pi, outside the statement, the proof and
+`evidence/main.py`, so the record stays in force. Promotion to
 tier 2 would run only through the kernel.
 The known sharpening (an asymptotic exponent 7.6155 with no printed
 validity threshold, expected kill gain to roughly 2^173 if a

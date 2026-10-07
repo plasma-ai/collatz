@@ -2,13 +2,13 @@
 name: openai_2026_incompressible_box_transport_finite_computation
 title: "OpenAI (2026): Incompressible Box Transport and Finite Computation"
 desc: |
-  Theorem 8: positive diagonal determinant-one affine maps between pairwise
+  Theorem 3.4: positive diagonal determinant-one affine maps between pairwise
   disjoint rational boxes in R^3 are the time-one map of a compactly supported
-  solenoidal field; Theorem 9: a three-stack recorder gives every machine and
-  input a compactly supported Navier-Stokes force on R^3, periodic after time
-  one, whose zero-data solution carries the particle at (4, 0, 0) into (-1,
-  2)^3 exactly when the machine halts. No Collatz content. Unrefereed; claims
-  checked, proofs not verified.
+  solenoidal field; Theorem 4.1: a three-stack recorder gives every machine
+  and input a compactly supported Navier-Stokes force on R^3, periodic after
+  time one, whose zero-data solution carries the particle at (4, 0, 0) into
+  (-1, 2)^3 exactly when the machine halts. No Collatz content. Unrefereed;
+  claims checked, proofs not verified.
 tags: []
 sources: []
 license: Apache-2.0
@@ -31,7 +31,10 @@ Release preprint, September 27, 2026. Released under the Apache License 2.0 at
 the held PDF, `manuscript.pdf` in the release, is retained as
 [openai_2026_incompressible_box_transport_finite_computation.pdf](openai_2026_incompressible_box_transport_finite_computation.pdf),
 and the release's TeX bundle sits beside it as the
-`.tex/openai_2026_incompressible_box_transport_finite_computation/` sidecar.
+`.tex/openai_2026_incompressible_box_transport_finite_computation/` sidecar. The
+term was read in the release's root LICENSE file (Apache License 2.0) on
+2026-10-06; the PDF prints no license notice; the PDF and the TeX bundle were
+copied on 2026-10-06 from the release at that revision.
 
 ```bibtex
 @misc{OAI:Incompressible-Box-Transport-and-Finite-Computation-September-27-2026,
@@ -50,41 +53,41 @@ unformalized results could have issues. Statement-grade throughout; the
 paper mentions neither Collatz nor Conway's generalized maps (checked by a
 text search of the canonical), and it states no undecidability corollary.
 
-**Setting (Sections 1.2 and 2, canonical lines 35–121).** Navier–Stokes on
-R^3 or the flat unit torus at a fixed ν > 0 from rest (line 35), with the
-whole-space pressure assumptions stated per theorem. An effective field is a
-finite program evaluating every requested mixed derivative at computably
-supplied arguments to any prescribed rational error, with the bounds used
-in the proof; evaluating the field never first computes the selected
-machine run (line 39). Lemma 1 (line 60): an L^2 divergence-free field and
-an L^2 curl-free field have zero pairing, with no assumption that the
-pressure is in L^2. Lemma 2 (line 64): for a prescribed smooth
-divergence-free U on [0, ∞) × R^3 with U(0) = 0, U ∈ CH^2 ∩ C^1L^2 and
-bounded U, ∇U on each finite interval, the residual
-f = U_t + (U·∇)U − νΔU has the solution (U, 0), unique in each of five
-separately stated comparison classes (from smooth classical with a CH^1
+**Setting (Sections 1.2 and 2, pages 3–6; canonical lines 35–121).**
+Navier–Stokes on R^3 or the flat unit torus at a fixed ν > 0 from rest
+(page 3; line 35), with the whole-space pressure assumptions stated per
+theorem. An effective field is a finite program evaluating every requested
+mixed derivative at computably supplied arguments to any prescribed rational
+error, with the bounds used in the proof; evaluating the field never first
+computes the selected machine run (page 3; line 39). Lemma 2.1 (page 4;
+line 60): an L^2 divergence-free field and an L^2 curl-free field have zero
+pairing, with no assumption that the pressure is in L^2. Lemma 2.2 (page 4;
+line 64): for a prescribed smooth divergence-free U on [0, ∞) × R^3 with
+U(0) = 0, U ∈ CH^2 ∩ C^1L^2 and bounded U, ∇U on each finite interval, the
+residual f = U_t + (U·∇)U − νΔU has the solution (U, 0), unique in each of
+five separately stated comparison classes (from smooth classical with a CH^1
 pressure representative to smooth classical with no pressure condition at
 all) and in the periodic classical class on a flat torus; the pressure
 gradient is unique and the reference material flow is a smooth
-diffeomorphism at every finite time. Lemma 3 (line 99) is the physical
-scaling identity.
+diffeomorphism at every finite time. Lemma 2.3 (page 5; line 99) is the
+physical scaling identity.
 
-**Theorem 8 (Section 3.3, line 183).** Let Q_i = a_i + ∏_j [−h_ij, h_ij]
-and Q′_i = b_i + ∏_j [−k_ij, k_ij], j = 1, 2, 3, be rational solid boxes with
-positive half-widths, each family pairwise disjoint, and let
-s_ij = k_ij / h_ij with ∏_j s_ij = 1. Then an effective compactly supported
-smooth solenoidal field, zero outside the time interval [1/4, 3/4], has
-time-one map a_i + y ↦ b_i + diag(s_i1, s_i2, s_i3) y on a neighborhood of
-each Q_i. The proof expands all source centers by a common factor Λ,
-changes the shapes at the separated centers, parks the boxes one at a time
-along rational polygonal paths that detour around cubes about every
+**Theorem 3.4 (Section 3.3, page 10; line 183).** Let
+Q_i = a_i + ∏_j [−h_ij, h_ij] and Q′_i = b_i + ∏_j [−k_ij, k_ij], j = 1, 2, 3,
+be rational solid boxes with positive half-widths, each family pairwise
+disjoint, and let s_ij = k_ij / h_ij with ∏_j s_ij = 1. Then an effective
+compactly supported smooth solenoidal field, zero outside the time interval
+[1/4, 3/4], has time-one map a_i + y ↦ b_i + diag(s_i1, s_i2, s_i3) y on a
+neighborhood of each Q_i. The proof expands all source centers by a common
+factor Λ, changes the shapes at the separated centers, parks the boxes one at
+a time along rational polygonal paths that detour around cubes about every
 stationary center, delivers them to the scaled targets, and contracts;
-Lemma 5 (line 133) supplies the velocity on neighborhoods of the moving
-boxes (lines 185–191).
+Lemma 3.1 (page 7; line 133) supplies the velocity on neighborhoods of the
+moving boxes (page 10; lines 185–191).
 
-**Theorem 9 (Section 4, line 198).** For every machine and finite input
-there are effective coefficients f_0, f_1 such that f = f_0 + ν f_1 on R^3
-has an explicit zero-data solution (U, 0); force and velocity have one
+**Theorem 4.1 (Section 4, page 11; line 198).** For every machine and finite
+input there are effective coefficients f_0, f_1 such that f = f_0 + ν f_1 on
+R^3 has an explicit zero-data solution (U, 0); force and velocity have one
 compact spatial support and bounded mixed derivatives of every order and
 are one-periodic after t = 1; at the fixed label x_* = (4, 0, 0) the
 material position X(t; x_*) lies in (−1, 2)^3 for some t ≥ 0 if and only if
@@ -97,37 +100,40 @@ of the head; the current cell with a finite right block and a boundary
 marker; the records, newest first); every rule preserves the total prefix
 length, so its affine map in base B = 2|Σ| + 1 has determinant exactly one,
 each rule occurrence gets a distinct record symbol, and one work step costs
-2m + 2 rules for a right block of length m; Theorem 8 is applied to the
+2m + 2 rules for a right block of length m; Theorem 3.4 is applied to the
 resulting full boxes, and a no-premature-visit bound keeps every nonhalt
-branch in {x_1 > 2} throughout the period (lines 200–241).
+branch in {x_1 > 2} throughout the period (pages 11–12; lines 200–241).
 
-**Remainder (Sections 5–15, lines 244–1489; read by heading only).** History
-records and complete symbolic domains, history conventions and branch
-subdivision, affine motion on neighborhoods of boxes, initialization and
-observers (a one-time loader, direct placement, a repeated loading branch),
-compact support and logarithmic clocks giving separate decaying forces,
-persistent marks and guarded history routes, wider guards and alternative
-comparison classes, routing dictated by the observer, evacuation and
-obstacle detours, torus charts and phasewise localization, and clock
-profiles including an input-offset processor imported from a companion. The
-introduction credits Moore's generalized shifts, Bennett's history
+**Remainder (Sections 5–15, pages 13–76; lines 244–1489; read by heading
+only).** History records and complete symbolic domains, history conventions
+and branch subdivision, affine motion on neighborhoods of boxes,
+initialization and observers (a one-time loader, direct placement, a repeated
+loading branch), compact support and logarithmic clocks giving separate
+decaying forces, persistent marks and guarded history routes, wider guards
+and alternative comparison classes, routing dictated by the observer,
+evacuation and obstacle detours, torus charts and phasewise localization, and
+clock profiles including an input-offset processor imported from a companion.
+The introduction credits Moore's generalized shifts, Bennett's history
 recording, and the Euler and Navier–Stokes universality constructions of
 Cardona, Miranda, Peralta-Salas and Presas and of Dyhr, González-Prieto,
 Miranda and Peralta-Salas, and places the present work as the forced,
-fixed-metric, zero-initial-velocity variant (lines 21–31); it does not
-assert a regularity theorem for arbitrary fluid data (line 31) and asserts
-no uniform precision tolerance (line 39).
+fixed-metric, zero-initial-velocity variant (page 2; lines 21–31); it does
+not assert a regularity theorem for arbitrary fluid data (page 2; line 31)
+and asserts no uniform precision tolerance (page 3; line 39).
 
-**Read status: claims checked** for Lemmas 1–3 (Section 2, lines 60–99),
-Theorem 8 (line 183) and Theorem 9 (line 198), read clause by clause in the
-converter's canonical, with the abstract, Section 1 and the proofs of
-Theorems 8 and 9 read as exposition and not verified. Not read: Sections
-5–15 beyond their headings (lines 244–1489). The page images of the held PDF
-were not consulted; locations are canonical line numbers. No proof is
-verified.
+**Read status: claims checked** for Lemmas 2.1–2.3 (Section 2, pages 4–5;
+lines 60–99), Theorem 3.4 (page 10; line 183) and Theorem 4.1 (page 11;
+line 198), read clause by clause in the converter's reading copy, with the
+abstract, Section 1 and the proofs of Theorems 3.4 and 4.1 read as exposition
+and not verified. Not read: Sections 5–15 beyond their headings (pages 13–76;
+lines 244–1489). The paper numbers its results by section; the reading copy
+numbers them consecutively (Lemmas 1–3, Lemma 5, Theorem 8, Theorem 9). The
+labels and statements were read on the page images of the held PDF on
+2026-10-07; locations give the print's page and the reading copy's line. No
+proof is verified.
 
 **Bears on.** Background only, through the family's cited statement
-[[openai_2026_finite_instructions_solenoidal_shear_flows/corollary_7|Corollary 7 of the companion]]:
+[[openai_2026_finite_instructions_solenoidal_shear_flows/corollary_4_2|Corollary 4.2 of the companion]]:
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|L19's hardness-frontier register]],
 [[../wiki/research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger/_index|L566's complexity-transfer ledger]]
 and its

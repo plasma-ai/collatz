@@ -101,9 +101,12 @@ The bound is still exponential at rate `A/2`, far above the `2^64.44` ceiling:
 **Source note (2026-10-06).**
 [[../library/openai_2026_subset_sum_time_2_power_0_49n/_index|An unrefereed release preprint]]
 claims a uniform randomized bounded-error word-RAM algorithm deciding worst-case
-{0,1} Subset Sum in `O(2^(0.49 n))` word operations on every execution (claims
-checked, proofs not verified). So the `2^(n/2)` meet-in-the-middle rate is not
-a lower bound for subset-sum decision in general. It changes nothing on this
+{0,1} Subset Sum in `O(2^(0.49 n))` word operations on every execution, on
+inputs of polynomial bit length (`b <= n^c`, with `b` the largest bit length
+among the target and the `n` integers), on a word RAM with words of about
+`4(n + b)` bits (claims checked, proofs not verified). If the claim holds, the
+`2^(n/2)` meet-in-the-middle rate is not a lower bound for randomized
+subset-sum decision on such inputs. It changes nothing on this
 rung: R5 needs exact oriented successor and predecessor queries at arbitrary
 targets with certified exhaustion, and a Monte Carlo yes/no procedure with no
 witness output supplies neither; the rate `A/2` remains the price of the

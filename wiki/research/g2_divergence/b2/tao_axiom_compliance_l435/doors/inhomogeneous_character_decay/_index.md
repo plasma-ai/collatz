@@ -64,9 +64,10 @@ entropy-rate dimension formula for self-similar measures on the line]]
 exact overlaps allowed) and
 [[../library/openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions/_index|the
 arithmetic classification and non-Pisot singularity of Bernoulli
-convolutions]] (a criterion deciding singular against absolutely
-continuous for every unbiased Bernoulli convolution; singularity at the
-reciprocals of quartic Salem numbers and of a degree-31 non-Pisot unit).
+convolutions]] (a criterion characterizing singular against absolutely
+continuous for every unbiased Bernoulli convolution, not a decision
+procedure; singularity at the reciprocals of quartic Salem numbers and of
+a degree-31 non-Pisot unit).
 Both are claims checked at most, proofs not verified. Neither proves a
 character-sum or Fourier-decay estimate at 3-adically complex frequencies:
 the dimension paper asserts dimension "without an assertion of absolute

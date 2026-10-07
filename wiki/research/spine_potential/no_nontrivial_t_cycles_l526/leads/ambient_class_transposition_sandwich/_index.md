@@ -16,7 +16,7 @@ sources:
   - https://doi.org/10.1007/s00209-009-0497-8
   - https://arxiv.org/abs/0911.0979
 research_state: candidate
-review_status: needs_update
+review_status: unreviewed
 created: 2026-07-27T00:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -200,24 +200,19 @@ the F_2 of Bleak and Salazar-Díaz, a nonamenable subgroup with no
 nonabelian free subgroup (Brin–Squier, as the manuscript recalls). No
 verdict moves: the pole was already non-amenable through F_2, and the
 twin fence prices every invariant of the abstract group type as
-end-blind. One sentence above does change: "the free non-amenable object
-(F_2 inside CT_{2,3}(Z))" is no longer the only nonamenability witness in
-the pole, and a paradoxical-side certificate for G_T on the sibling
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|Tarski-side lead]]
-need not be free. The review status is set to needs_update for that
-reason. Separately, Kohl's Kourovka problem 21.74 -- whether it is
+end-blind. Separately, Kohl's Kourovka problem 21.74 -- whether it is
 decidable, for a given g in CT(Z), that (a) g permutes a nontrivial
 partition of Z into residue classes, (b) g has only finite cycles, or (c)
 g has no finite cycles -- is recorded on its own lead,
-[[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the CT(Z) cycle-finiteness fence]]
-(prospective: that page is being written as this note lands), opened on
-its own merits. The release's manuscript on Hilbert's tenth problem over
-Q, not held here, claims that rational solvability has the Turing degree
-of the halting problem through a Turing reduction from integer
-solvability and states that its argument does not establish many-one
-completeness (its Section 7, read in the release on 2026-10-06), so it
-supplies no undecidable source problem for 21.74 beyond the halting
-problem itself; an undecidability route for 21.74 would still need an
+[[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the CT(Z) cycle-finiteness fence]],
+opened on its own merits. The release's manuscript on Hilbert's tenth
+problem over Q, not held here, claims that rational solvability has the
+Turing degree of the halting problem through a Turing reduction from
+integer solvability and states that its argument does not establish
+many-one completeness (its Section 7, read in the release on
+2026-10-06), so it supplies no undecidable source problem for 21.74
+beyond the halting problem itself; an undecidability route for 21.74
+would still need an
 encoding of machines into products of class transpositions, which
 nothing here provides.
 

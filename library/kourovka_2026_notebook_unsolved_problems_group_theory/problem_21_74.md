@@ -2,7 +2,8 @@
 name: kourovka_2026_notebook_unsolved_problems_group_theory/problem_21_74
 title: "Problem 21.74: decidability of block systems and finite cycles in CT(Z)"
 desc: |
-  Kohl's problem 21.74 (21st issue, 2026, open in v47): is it algorithmically
+  Kohl's problem 21.74 (21st issue, 2026, open in v47 and unchanged in v48):
+  is it algorithmically
   decidable whether a given element of the class-transposition group CT(Z)
   (a) permutes a nontrivial partition of Z into residue classes, (b) has only
   finite cycles, (c) has no finite cycles? Stated with the definitions of
@@ -41,7 +42,8 @@ Problem 21.74 (S. Kohl, page 188), quoted as posed: "Is it algorithmically
 decidable whether a given element g ∈ CT(Z) (a) permutes a nontrivial
 partition of Z into residue classes? (b) has only finite cycles? (c) has no
 finite cycles?" In v47 the entry carries no solved mark, no comment and no
-answer.
+answer, and in the notebook's arXiv version 48, dated 2026-10-06 and read in
+its TeX source on 2026-10-07, the entry is unchanged.
 
 **Finite-partition caveat.** The print does not say that the partition in (a)
 has finitely many classes. Partitions of Z into infinitely many residue
@@ -65,16 +67,22 @@ notebook states none of this.
 **Read status: claims checked; a problem entry, so no proof applies.** The
 entry was read clause by clause on the page image of page 188 of the held
 arXiv v47 and in the TeX source (`21tkt.tex`, lines 14469–14477), and the
-definitions on page 118 (lines 9911–9932). The caveat and the classification
-above are the corpus's own observations, not the source's.
+definitions on page 118 (lines 9911–9932). The caveat, the classification,
+the input convention (an element given as a word in class transpositions) and
+the remark that every element of CT(Z) fixes N_0 setwise are the corpus's own
+observations, not the source's, which says only "a given element g ∈ CT(Z)".
 
 Role in the corpus: the target of
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the
-ct_cycle_finiteness_fence lead, which aims to show (b) and then (c)
-undecidable already inside CT_{2,3}(Z) by reducing from reversible
-counter-machine periodicity through a doubling lemma, and which has no route
-to (a)]]. The lead records that both answers to (b) and (c) occur among
-products of two class transpositions, so (b) is not the torsion problem and
-(c) is not triviality; and that for Collatz's 1932 permutation α, an element
-of CT(Z), question (b) is itself open. Nothing on this page changes the
-standing of any corpus claim.
+ct_cycle_finiteness_fence lead, which aims to show (b) undecidable already
+inside CT_{2,3}(Z) by reducing from reversible counter-machine periodicity
+through a doubling lemma, and (c) only through an unbuilt halting
+construction that as planned lands in CT_{2,3,7}(Z), and which has no route
+to (a)]]. The lead records, on the computed table of
+[[kohl_2011_cycle_structure_products_two_class_transpositions/_index|Kohl's
+held preprint on products of two class transpositions]] and on window
+checks, that both answers to (b) and (c) occur among products
+of two class transpositions, so (b) is not the torsion problem and (c) has
+yes-instances (h, the lead's filler); and that for Collatz's 1932 permutation
+α, an element of CT(Z), question (b) is itself open. Nothing on this page
+changes the standing of any corpus claim.

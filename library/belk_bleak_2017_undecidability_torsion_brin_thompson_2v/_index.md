@@ -133,19 +133,22 @@ Theorems 4.2 and 4.5, Propositions 4.4 and 2.3 and Theorems 6.6–6.8 were read
 as exposition and are not verified. Not read: Section 3 on 2V, numbered
 pattern pairs and the word problem (pages 5–6) beyond the statements it
 supplies to Proposition 4.3; the proofs of Section 5 (pages 9–11); Examples
-4.6 and 6.2 and the figures. Kari–Ollinger's theorem is consumed here only in
-the authors' restatement; the MFCS paper itself is
-[[kari_ollinger_2008_periodicity_immortality_reversible_computing/_index|carded
-without a file and unread beyond its abstract]].
+4.6 and 6.2 and the figures. Kari–Ollinger's theorem is consumed here in the
+authors' restatement; the paper itself is held, and the theorem restated is
+[[kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_8|its
+Theorem 8, periodicity of complete reversible Turing machines, which is
+uniform periodicity on that compact space by its Lemma 1; claims checked]].
 
 **Bears on.**
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The
 ct_cycle_finiteness_fence lead takes Theorem 1.1 as the compact model of its
 route to Kourovka 21.74 (b): on the compact configuration space pointwise
-periodicity is uniform and torsion is the right target, while on Z the lead's
+periodicity is uniform (the corpus's own observation, sketched on the theorem
+page) and torsion is the right target, while on Z the lead's
 target is the pointwise notion, and it records the Section 6 completion as the
-construction its route does not use]]; that lead is blocked on the unread
-Kari–Ollinger body, not on anything here.
+construction its route does not use]]; that lead's own source theorem is
+Kari–Ollinger's counter-machine Theorem 3, held and pinned on its card, not
+anything here.
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/immortality_tradition_citations/_index|The
 immortality_tradition_citations lead names Kari–Ollinger 2008 as the modern
 edge of the mortality tradition; this card is the held consumer of that

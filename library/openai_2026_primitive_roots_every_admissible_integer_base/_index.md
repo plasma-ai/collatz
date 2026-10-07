@@ -40,7 +40,10 @@ the held PDF, `primitive-roots-all-integer-bases.pdf` in the release, is
 retained as
 [openai_2026_primitive_roots_every_admissible_integer_base.pdf](openai_2026_primitive_roots_every_admissible_integer_base.pdf),
 and the release's TeX bundle sits beside it as the
-`.tex/openai_2026_primitive_roots_every_admissible_integer_base/` sidecar.
+`.tex/openai_2026_primitive_roots_every_admissible_integer_base/` sidecar. The
+term was read in the release's root LICENSE file (Apache License 2.0) on
+2026-10-06; the PDF prints no license notice; the PDF and the TeX bundle were
+copied on 2026-10-06 from the release at that revision.
 
 ```bibtex
 @misc{OAI:Primitive-roots-for-every-admissible-integer-base-October-4-2026,
@@ -161,9 +164,12 @@ GRH-ARTIN row of
 [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|the conditional-routes market under L315, whose Artin row assumed Hooley's GRH only to obtain a reservoir of primes with 2 a primitive root]];
 its
 [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/bridge_obligations|bridge obligations]]
-now state the reservoir as this unconditional thin supply and keep the GRH
-clause only for positive density, while the three bridges THIN-ARTIN,
-CRT-ORDER and DL-POSITION stay open. The row's target,
+state the reservoir as a thin supply the preprint claims unconditionally
+(claims checked, proof not verified) and keep the GRH clause only for
+positive density; on 2026-10-07 the market killed that row for L568's
+every-rung target by L73 (vi), since the rungs that target needs have no
+prime divisor with primitive root 2, so the three bridges THIN-ARTIN,
+CRT-ORDER and DL-POSITION no longer serve it. The row's target,
 [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|L568's dlog-avoidance lead, which needs primes of large base-2 order dividing specific conductors 2^E - 3^k]],
 is a prospective hook: a count of primes in dyadic intervals says nothing
 about the prime divisors of a prescribed thin sequence. The corpus's own

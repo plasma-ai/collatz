@@ -6,7 +6,7 @@ desc: |
   homeomorphisms of [0, 1] with finitely many pieces, dyadic breakpoints
   and slopes in 2^Z, is not amenable; argued through Proposition 2.3's
   uniform positive lower bound on the relative S-boundary of every
-  nonempty finite subset for one fixed finite S, with no free subgroup.
+  nonempty finite subset for one fixed finite S, using no free subgroup.
   Unrefereed 2026 release preprint; claims checked, proof not verified.
 tags: []
 sources: []

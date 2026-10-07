@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T00:41:07Z
+updated: 2026-10-07T01:54:50Z
 ---
 
 # OpenAI (2026): Thompson's group F is nonamenable
@@ -26,7 +26,7 @@ updated: 2026-10-07T00:41:07Z
 homeomorphisms of [0, 1] with finitely many pieces, dyadic breakpoints
 and slopes in 2^Z, is not amenable; argued through Proposition 2.3's
 uniform positive lower bound on the relative S-boundary of every
-nonempty finite subset for one fixed finite S, with no free subgroup.
+nonempty finite subset for one fixed finite S, using no free subgroup.
 Unrefereed 2026 release preprint; claims checked, proof not verified.
 
 ***
@@ -38,7 +38,10 @@ September 23, 2026. Released under the Apache License 2.0 at
 `paper.pdf` in the release, is retained as
 [openai_2026_thompsons_group_f_nonamenable.pdf](openai_2026_thompsons_group_f_nonamenable.pdf),
 and the release's TeX bundle sits beside it as the
-`.tex/openai_2026_thompsons_group_f_nonamenable/` sidecar.
+`.tex/openai_2026_thompsons_group_f_nonamenable/` sidecar. The term was read in
+the release's root LICENSE file (Apache License 2.0) on 2026-10-06; the PDF
+prints no license notice; the PDF and the TeX bundle were copied on 2026-10-06
+from the release at that revision.
 
 ```bibtex
 @misc{OAI:Thompsons-group-F-is-nonamenable-September-23-2026,

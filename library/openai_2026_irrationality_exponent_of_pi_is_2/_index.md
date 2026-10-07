@@ -37,7 +37,10 @@ September 24, 2026. Released under the Apache License 2.0 at
 PDF, `paper.pdf` in the release, is retained as
 [openai_2026_irrationality_exponent_of_pi_is_2.pdf](openai_2026_irrationality_exponent_of_pi_is_2.pdf),
 and the release's TeX bundle sits beside it as the
-`.tex/openai_2026_irrationality_exponent_of_pi_is_2/` sidecar.
+`.tex/openai_2026_irrationality_exponent_of_pi_is_2/` sidecar. The term was read
+in the release's root LICENSE file (Apache License 2.0) on 2026-10-06; the PDF
+prints no license notice; the PDF and the TeX bundle were copied on 2026-10-06
+from the release at that revision.
 
 ```bibtex
 @misc{OAI:The-irrationality-exponent-of-pi-is-2-September-24-2026,

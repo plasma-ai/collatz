@@ -21,21 +21,29 @@ shadow fails. Checks, in order:
    configurations (A, x, y) with x + y <= 8 lie on cycles of length 2(x+y)+2,
    and the doubling word for g
    (one class transposition per class modulo 5184, plus nu) agrees with the
-   formula side on the window, partitions the even integers, and has every
-   modulus {2,3}-smooth, with the image moduli carrying the slope factors the
-   lead page records.
+   formula side at one point of every residue class modulo 2 * 5184 = 10368,
+   so that every one of its 5184 factors moves a tested point (nu(n) lies in
+   the support of exactly one factor), partitions the even integers, has
+   every modulus {2,3}-smooth, with the image moduli carrying the slope
+   factors the lead page records, and, iterated as the word itself from the
+   doubled pour configurations 2n and 2n+1, closes with the pour cycle
+   lengths.
 3. Two products of two class transpositions: h = tau_{0(2),1(2)} *
    tau_{1(2),2(6)} has the piecewise form 3n+2 on 0(2), n/3 on 3(6), n-1 on
    1(6) and 5(6), satisfies h(n) + 1 = 3(n + 1) on even n, and closes no
    orbit in the window (the filler lemma's shadow); s = tau_{0(2),1(6)} *
    tau_{1(4),2(6)} closes every orbit in the window with many distinct
    lengths (only finite cycles, unbounded length, as the window sees it).
-4. A three-factor product transcribed from Kohl's 2008 example of a wild
-   element with cycles of every length 1 mod 3: every orbit in the window
-   closes and every such length up to a declared cap occurs.
+4. A three-factor product recalled from Kohl 2008 (J. Symbolic Comput. 43,
+   545-581; recalled as its Example 6.7, a wild element with cycles of every
+   length 1 mod 3; the paper is not held and the transcription is unverified):
+   every orbit in the window closes and every such length up to a declared
+   cap occurs.
 
 Input domain: integer windows symmetric about 0; the full run uses half-width
-3000 (word agreement on half-width 1500), ``--quick`` uses half-width 300.
+3000, with the word agreement on [-5184, 5184), one point of every residue
+class modulo 10368; ``--quick`` uses half-width 300 with the word agreement
+on half-width 150 and the factor coverage of the word not checked.
 Arithmetic model: exact Python integers throughout; there is no floating
 point and no randomness. Dependencies: the standard library and the shared
 ``tools`` package (``Checker``, ``evidence_parser``). Full command, from the
@@ -221,16 +229,57 @@ def check_toy_machine(checker: Checker, half: int, word_half: int) -> None:
     )
     t_word = rcwa.word(word)
     t_formula = rcwa.doubled(g, g_inv)
+    word_window = range(-word_half, word_half)
     checker.check(
-        "the 5185-letter word agrees with 2n -> 2 g(n), 2n+1 -> 2 g^-1(n) + 1 on the window",
-        all(t_word(n) == t_formula(n) for n in range(-word_half, word_half)),
+        "the 5185-letter word agrees with 2n -> 2 g(n), 2n+1 -> 2 g^-1(n) + 1 on the word window",
+        all(t_word(n) == t_formula(n) for n in word_window),
     )
+    # the factor of b_g that moves nu(n): the domain classes all have modulus
+    # 2 m, the image classes are keyed by their own modulus
+    domain = {r1: i for i, (r1, _, _, _) in enumerate(word[1:], start=1)}
+    image: dict[int, dict[int, int]] = {}
+    for i, (_, _, r2, m2) in enumerate(word[1:], start=1):
+        image.setdefault(m2, {})[r2] = i
+    two_m = 2 * toy_machine.MODULUS
+    moved = []
+    for n in word_window:
+        v = n + 1 if n % 2 == 0 else n - 1
+        hits = [domain[v % two_m]] if v % two_m in domain else []
+        hits += [classes[v % m2] for m2, classes in image.items() if v % m2 in classes]
+        moved.append(hits)
     checker.check(
-        "the doubled element has every pour-block cycle doubled (lengths preserved)",
+        "nu(n) lies in the support of exactly one factor of b_g for every n in the word window",
+        all(len(hits) == 1 for hits in moved),
+    )
+    if word_half >= toy_machine.MODULUS:
+        exercised = {hits[0] for hits in moved if len(hits) == 1}
+        checker.check(
+            "every one of the 5184 factors of b_g moves some point of the word window",
+            exercised == set(range(1, len(word))),
+            f"{len(exercised)} of {len(word) - 1} factors exercised",
+        )
+    else:
+        print("  (quick mode: factor coverage of the word not checked)")
+    # iterate the word itself, not the formula side, from doubled pour
+    # configurations; the window holds x + y <= 2, so the cycles have length
+    # at most 6, and the grown configurations reach length 18
+    sampled = list(zip(pour, pour_lengths))[::20]
+    checker.check(
+        "the word, iterated from 2n and 2n+1 for sampled pour configurations, keeps the pour cycle lengths",
         all(
-            rcwa.cycle_length(t_formula, 2 * n, cap=50_000) == length
-            for n, length in zip(pour[: max(1, len(pour) // 20)], pour_lengths)
+            rcwa.cycle_length(t_word, 2 * n, cap=100) == length
+            and rcwa.cycle_length(t_word, 2 * n + 1, cap=100) == length
+            for n, length in sampled
         ),
+    )
+    grown_word = []
+    for x in range(9):
+        for y in range(9 - x):
+            n = toy_machine.POUR_A + toy_machine.STRIDE * ((16**x * 81**y - 1) // 5)
+            grown_word.append(rcwa.cycle_length(t_word, 2 * n, cap=50) == 2 * (x + y) + 2)
+    checker.check(
+        "the word, iterated from 2n for the encoded (A, x, y) with x + y <= 8, has cycles of length 2(x+y)+2",
+        all(grown_word),
     )
 
 
@@ -283,7 +332,7 @@ def check_two_factor_products(checker: Checker, half: int, distinct_floor: int) 
 
 
 def check_kohl_example(checker: Checker, half: int, length_cap: int) -> None:
-    """Section 4: the three-factor example transcribed from Kohl 2008."""
+    """Section 4: the three-factor example recalled from Kohl 2008 (not held)."""
     print("4. three-factor wild example")
     window = range(-half, half)
     e = rcwa.word([(2, 4, 3, 4), (4, 6, 8, 12), (3, 4, 4, 6)])
@@ -304,7 +353,8 @@ def main() -> int:
     """Run every section and return the process exit code."""
     args = evidence_parser(__doc__.splitlines()[0]).parse_args()
     half = 300 if args.quick else 3000
-    word_half = 150 if args.quick else 1500
+    # the full word window is one point per residue class modulo 2 m
+    word_half = 150 if args.quick else toy_machine.MODULUS
     if args.quick:
         print("quick mode: half-width 300 (word agreement 150); the full run is the check")
     checker = Checker()

@@ -65,8 +65,9 @@ this one reaching every scale: *Ordinary two-point correlations of
 multiplicative functions*, OpenAI Math Release preprint, September 24, 2026,
 at <https://github.com/openai/math> under
 `preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026`
--- an unrefereed manuscript with no card in this tree; the statements below
-were claims checked on its pages 3-6 and no proof is verified. Its
+-- an unrefereed manuscript for which the corpus holds no card and keeps no
+read record; the statements below were read, unrecorded, on its pages 3-6,
+and no proof is verified. Its
 Theorem 1.1 (page 3) claims an absolute `c > 0` such that for fixed integers
 `a_1, a_2 >= 1` and `b_1, b_2 >= 0` with `a_1 b_2 - a_2 b_1 != 0`,
 `|sum_{n <= X} lambda(a_1 n + b_1) lambda(a_2 n + b_2)| <= C X / (log X)^c`

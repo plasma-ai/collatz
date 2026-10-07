@@ -121,14 +121,20 @@ not unlock Kourovka 21.74 (Kohl's question whether it is decidable that
 a given element of CT(Z) permutes a nontrivial partition of Z into
 residue classes, has only finite cycles, or has no finite cycle), whose
 natural encodings are register machines, not polynomial equations.
-Second, a caution on what the tame/wild divide decides: products of two
-class transpositions of infinite order with only finite cycles exist,
-beside products with no finite cycle at all (Kohl's own computations,
-recorded on the new lead), and an element of infinite order with only
-finite cycles is wild, since a tame bijection permutes a finite
-partition of Z into residue classes on which a power of it acts
-affinely, hence as a translation or a reflection, and a nonzero
-translation has an infinite cycle. Tameness therefore does not decide
+Second, a caution on what the tame/wild divide decides. Kohl's
+computed table in
+[[../library/kohl_2011_cycle_structure_products_two_class_transpositions/_index|his
+preprint on the cycle structure of products of two class transpositions
+(held; claims checked, the computation not reproduced)]] has products of
+two class transpositions of infinite order with only finite cycles (its
+(1,3,3,4) row), beside products with no finite cycle at all (its (0,3,3,1)
+row); the ct_cycle_finiteness_fence lead's window checks agree with both
+rows but cannot prove that every cycle of such a product is finite; and an
+element of infinite order with only finite cycles is wild, since a tame
+bijection permutes a finite partition of Z into residue classes on
+which a power of it acts affinely, hence as a translation or a
+reflection, and a nonzero translation has an infinite cycle. On Kohl's
+computed row, tameness therefore does not decide
 cycle-finiteness; that question is 21.74(b), and the fence proposed for
 it lives on
 [[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the class-transposition cycle-finiteness fence lead]],

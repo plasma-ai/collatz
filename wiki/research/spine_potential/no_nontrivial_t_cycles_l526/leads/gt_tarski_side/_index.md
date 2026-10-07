@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: unreviewed
 created: 2026-07-28T09:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -98,8 +98,9 @@ certificate facts enter this lead. First, an embedding of F into G_T
 would certify the paradoxical side: amenability passes to subgroups, so
 an embedded copy of F, a group with no nonabelian free subgroup
 (Brin–Squier, as the manuscript recalls), would settle the line without
-any ping-pong. Second, the proof is a certificate shape that needs no
-free subgroup: F carries any separated pair I < J of internal basic
+any ping-pong. Second, its method produces, using no free subgroup, the
+classical certificate of Følner's criterion: F carries any separated pair
+I < J of internal basic
 dyadic intervals affinely onto any other such pair (its Lemma 2.2), and
 averaging a Lipschitz self-map of a Hilbert ball with displacement
 bounded below (Benyamini–Sternfeld) over a would-be Følner set gives, for
@@ -131,12 +132,15 @@ proved by correlated random polygonal partitions. That extends the
 amenable-side toolkit cited above past Z-actions, where Elek–Monod show
 full groups of Z²-actions can be nonamenable, but its elements are still
 piecewise translations; it does not handle the x2/x3 scaling that keeps
-G_T outside that habitat. Consequences for this page: the paradoxical
-side of the upgrade condition now admits a second certificate, an
-embedding of F into G_T or a uniform Følner violation for a fixed finite
-set, each conditional on the Thompson manuscript; the review status is
-set to needs_update because the named machinery has changed; the
-research state, the twin fence and the design-law reading stand.
+G_T outside that habitat. Consequences for this page: an embedding of F
+into G_T would certify the paradoxical side of the upgrade condition if
+the Thompson manuscript holds. A uniform Følner violation for a fixed
+finite set certifies that side unconditionally, by Følner's criterion
+(for a pseudogroup of transformations,
+[[../library/ceccherini_grigorchuk_delaharpe_1999_amenability/theorem_25|Theorem 25 of Ceccherini-Silberstein, Grigorchuk and de la Harpe]]),
+as it always did; the manuscript adds a method for producing one, not a
+new certificate. The research state, the twin fence and the design-law
+reading stand.
 
 **Twin fence carried.** A Tarski side for G_T is an invariant of the
 abstract group type, and the sandwich's twin fence prices every such

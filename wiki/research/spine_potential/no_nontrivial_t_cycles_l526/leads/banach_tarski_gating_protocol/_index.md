@@ -162,12 +162,16 @@ is not available on the Schreier graphs of link (3), which are not
 quasi-transitive.
 [[../library/openai_2026_thompsons_group_f_nonamenable/theorem_1_1|The Thompson manuscript's Theorem 1.1]]
 claims that F is not amenable, by a uniform Følner violation for a fixed
-finite set and with no free subgroup, so the filter's paradoxical outcome
-no longer requires "a ping-pong F_2 inside the group": an embedding of F,
-or any such uniform violation, would do, each conditional on that
-manuscript. The Tarski-side lead records both facts and is marked
-needs_update; the filter's position in the protocol, its end-blindness
-under the twin fence and the order of steps are unchanged.
+finite set and using no free subgroup. If it holds, an embedding of F into
+the group would certify the filter's paradoxical outcome. A uniform Følner
+violation for a fixed finite set certifies that outcome unconditionally,
+by Følner's criterion (for a pseudogroup of transformations,
+[[../library/ceccherini_grigorchuk_delaharpe_1999_amenability/theorem_25|Theorem 25 of Ceccherini-Silberstein, Grigorchuk and de la Harpe]]),
+as it always did, so "a ping-pong F_2 inside the group" was never the
+only certificate; the manuscript adds a method for producing such a
+violation, not a new certificate. The Tarski-side lead records the same;
+the filter's position in the protocol, its end-blindness under the twin
+fence and the order of steps are unchanged.
 
 **(5) One design law, stated in two languages, with one watch
 candidate.** The poles of

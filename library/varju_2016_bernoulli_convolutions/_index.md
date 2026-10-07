@@ -56,9 +56,10 @@ measures* (arXiv:2509.22042v2). That is a later text than the 2016 survey
 held here, which the preprint does not cite; the corpus does not hold the
 2026 survey, and this card has not been read for any conjecture.
 [[openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions/_index|The
-arithmetic-classification preprint]] claims a criterion deciding singular
-against absolutely continuous for every unbiased Bernoulli convolution, by
-one-sided approximation from finite sets of algebraic units, and
+arithmetic-classification preprint]] claims a criterion characterizing
+singular against absolutely continuous for every unbiased Bernoulli
+convolution, by one-sided approximation from finite sets of algebraic
+units (not a decision procedure), and
 singularity at the reciprocals of every quartic Salem number in (1, 2) and
 of one degree-31 non-Pisot unit. Both are claims checked at most, proofs
 not verified. Neither changes this card's read status or the prospective

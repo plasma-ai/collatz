@@ -54,18 +54,27 @@ replacement (Theorem 4.2), makes the construction and a word for f_T effective
 finite order iff the machine is uniformly periodic (Proposition 4.4). The
 undecidability then rests on Theorem 2.4, Kari–Ollinger's theorem that
 uniform periodicity of complete reversible Turing machines is undecidable,
-which the paper cites to MFCS 2008 and does not prove; that paper is carded
-[[kari_ollinger_2008_periodicity_immortality_reversible_computing/_index|without
-a file and unread beyond its abstract]], so the external dependency is
-consumed as the authors restate it. The embedding and the two lemmas were
-read as exposition; nothing was verified here.
+which the paper cites to MFCS 2008 and does not prove; that theorem is
+[[kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_8|Theorem
+8 of the held preprint, stated there for periodicity, which its Lemma 1 makes
+uniform on the compact configuration space; claims checked, proof not
+verified]], so the restatement matches its source. The embedding and the
+two lemmas were read as exposition; nothing was verified here.
 
 Role in the corpus: the compact model for
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the
 ct_cycle_finiteness_fence lead, whose target, Kourovka 21.74 (b), asks the
 pointwise question "every cycle finite" on the non-compact set Z, where
 pointwise and uniform periodicity differ]]. On the compact configuration
-space the two notions coincide, which is why torsion is the right target
-here and not there. The lead consumes this theorem for its shape only; its
+space the two notions coincide, the corpus's own observation (author-recorded;
+the source defines and uses only uniform periodicity): a periodic
+configuration cannot drift, since a symbol changed at a cell that a drifting
+head never revisits gives a configuration whose iterates never return; the
+set of configurations with F^p x = x and zero net head displacement over
+those p steps depends on finitely many cells, so it is clopen; when every
+configuration is periodic these sets cover the compact space, a finite
+subcover gives finitely many periods, and their least common multiple is a
+uniform period. That is why torsion is the right target here and not there.
+The lead consumes this theorem for its shape only; its
 own reduction needs the counter-machine periodicity theorem, which is not in
 this paper.

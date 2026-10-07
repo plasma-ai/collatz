@@ -3,7 +3,8 @@ name: research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_rou
 title: Priced bridge obligations for the live market rows
 desc: |
   Tier-0 bridge obligations for the market's live rows (ABC-RAD,
-  PADIC-PREFIX, GRH-ARTIN, ESS-EFFECTIVE): each names its target ladder,
+  PADIC-PREFIX, ESS-EFFECTIVE) and for the GRH-ARTIN row, killed for
+  L568's every-rung target: each names its target ladder,
   the input the hypothesis actually supplies, the open bridges with their
   sign-sites, a first increment, and the kill condition. Future
   obligations only; they inform and support no current claim.
@@ -133,8 +134,9 @@ constants for base 2 are absolute but displays no value.  Dedekind-zeta
 GRH in Hooley's family is now needed only for the stronger statement that
 \(\mathcal A_2\) has positive relative density among the primes (Artin's
 asymptotic).  None of the three bridges consumes density, so the row's
-premise is the thin unconditional supply.  Ordinary RH alone supplies no
-such statement and contributes nothing on this row.
+premise is the thin supply the preprint claims unconditionally (claims
+checked, proof not verified).  Ordinary RH alone supplies no such
+statement and contributes nothing on this row.
 
 **Bridge 1: THIN-ARTIN.**  Prove that every sufficiently advanced
 wall-relevant conductor, or at least a specified infinite subsequence
@@ -153,8 +155,8 @@ rung: \(|2^{19}-3^{12}|=7153=23\cdot311\), both primes
 cell of the conductor barrenness lead (\(K\) even, \(A\) odd).  When
 \(\gcd(E,k)=1\), as at every convergent rung, \(k\) even forces \(E\) odd,
 so the subsequence THIN-ARTIN names must consist of odd-\(k\) rungs; rungs
-with \(E\) and \(k\) both even are not excluded by (vi), and are not
-coprime.
+with \(E\) and \(k\) both even are not excluded by (vi), but they are not
+coprime, so they are not ladder rungs and the front excludes them.
 
 **Bridge 2: CRT-ORDER.**  For the actual composite conductor \(D\), transfer
 the good prime-factor order into a lower bound on
@@ -172,18 +174,41 @@ window.  The reservoir and CRT statements are twin-blind.
 
 **First increment.**  THIN-ARTIN for one infinite certified subsequence of
 odd-\(k\) rungs, with the factor \(p\mid D\) part of the theorem rather
-than an empirical factorization list.
+than an empirical factorization list; an increment only toward a target
+that needs no \(E\)-odd, \(k\)-even rung, which the Kill below shows
+L568's every-rung target is not.
 
-**Kill.**  The parity narrowing already meets the letter of the old first
-kill clause on the \(E\)-odd, \(k\)-even rungs, whose prime divisors avoid
-\(\mathcal A_2\); that is a narrowing, not a kill, unless the front needs
-those rungs.  The route dies if the front's transfer requires rungs in
-that quadrant, or all rungs, while the bridge can supply only odd-\(k\)
-rungs; or if an infinite admissible subfamily of odd-\(k\) rungs has prime
-divisors avoiding \(\mathcal A_2\).
+**Kill (met for the every-rung target, 2026-10-07).**  The parity
+narrowing is a narrowing, not a kill, only for a target that needs no
+\(E\)-odd, \(k\)-even rung.  This row's target needs them: L568's
+conditional reduction carries its inventory (lift, anchor and the
+2/3-prime identification) across every rung, the `dlog_avoidance_count`
+lead's worked case is the pinned \((19,12)\) rung, and the nine certified
+rungs of the ladder (the `rho_coset_identification` evidence) include
+\((3,2)\), \((19,12)\) and \((149,94)\), all with \(E\) odd and \(k\) even.
+By (vi) no prime divisor of those rungs lies in \(\mathcal A_2\), so
+THIN-ARTIN cannot be met there, and the three bridges cannot discharge
+the target even if all were proved.  The \(\mathcal A_2\) route is
+therefore WORTHLESS-WITH-PROOF for L568's every-rung target; the proof is
+(vi) on those rungs, and it kills the route whatever the preprint's
+standing.  The preprint's supply cannot serve those rungs: every prime
+with primitive root 2 has \((2|p)=-1\), and its base-2 construction runs
+through \(p\equiv5\pmod 8\).  Rungs with \(E\) and \(k\) both even are
+not coprime, so they are not ladder rungs and the front excludes them.
+The remaining open route is a different hypothesis and not a row of this
+market: a bounded-index reservoir serving the \(E\)-odd, \(k\)-even
+rungs (index-2 primes, \(\operatorname{ord}_p(2)=(p-1)/2\), as at 23 and
+311), whose positive density is available only under GRH by Hooley's
+method (the index-2 case has no held source) and for which no
+unconditional supply is held; it would still owe CRT-ORDER and
+DL-POSITION.
 
-**Direction.**  Three open bridges over an unconditional but thin
-reservoir; weaker-than-needed until all are proved.  The reservoir's
+**Direction.**  Killed for L568's every-rung target: the three bridges
+cannot discharge it even if proved, since (vi) bars \(\mathcal A_2\) from
+the ladder's \(E\)-odd, \(k\)-even rungs.  The \(\mathcal A_2\) route
+would serve only a target that needs no such rung, and no page names one;
+the bounded-index variant above is a GRH-conditional hypothesis with two
+bridges still owed.  Neither is a Collatz reduction.  The reservoir's
 source is unrefereed, and a consumer of it discloses that standing.
 
 ## ESS-EFFECTIVE — target: L580's bounded-bank ladder

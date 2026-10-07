@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-07T00:41:10Z
+updated: 2026-10-07T01:58:46Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads
@@ -43,14 +43,14 @@ five are Type-C; L5/L118 stay component-relative. The route the law
 opens then CLOSES: a ray survives every finite-modulus
 approximation of the ghost. Tier 0.
 
-[[research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|conditional_routes_market/]]: Tier-0 conditional-routes market: irrationality-measure,
-Archimedean Baker, abc-size, and published effective x2x3
-repulsion channels are killed at their exact interfaces;
-abc-radical, published p-adic two-log, an Artin prime-order
-reservoir (an unconditional thin supply; GRH only for positive
-density), and effective S-unit counting remain live with named
-bridge obligations. The market is weaker-but-informative, never a
-Collatz reduction.
+[[research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|conditional_routes_market/]]: Tier-0 conditional-routes market: irrationality-measure, Archimedean
+Baker, abc-size and effective x2x3 repulsion channels are killed at
+their exact interfaces, and so, for L568's every-rung target, is the
+Artin reservoir (thin, claimed unconditionally by an unrefereed release
+preprint, claims checked, proofs not verified), barred by L73 (vi) from
+the ladder's E-odd, k-even rungs; abc-radical, p-adic two-log and
+effective S-unit counting stay live with named bridges. Never a Collatz
+reduction.
 
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/coset_minimum_descent_sufficiency/_index|coset_minimum_descent_sufficiency/]]: Tier-0 sufficiency lead.  The orbit-free condition K_cmd asks every
 integer seed z >= 3 for a finite two-rung keyhole reading whose

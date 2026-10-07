@@ -84,10 +84,11 @@ claims, unconditionally, at least c x/(log x)^2 primes p in every large
 open dyadic interval (x, 2x) with ord_p(2) = p - 1 (an unrefereed
 manuscript; claims checked, proof not verified). Every such prime has
 <2> = F_p^*, so -1 lies in <2> and the prime sits on the transport side of
-this fence; the primes with primitive root 2 are a thin subset (a dyadic
-lower bound one logarithm below the prime scale, no density claimed) of
-the density-17/24 set that Hasse's unconditional theorem already
-describes. The preprint adds no density information to the classification
-this lead calibrates and changes nothing here; the conditional-routes
-market under L315 is where its reservoir is consumed. Lead metadata
-unchanged.
+this fence; the primes with primitive root 2 are claimed to number at
+least c x/(log x)^2 per large dyadic interval, a lower bound one
+logarithm below the prime scale, and under GRH they have positive density
+(Hooley), inside the density-17/24 set that Hasse's unconditional theorem
+already describes. The preprint adds no density information to the
+classification this lead calibrates and changes nothing here; the
+conditional-routes market under L315 is where its reservoir is consumed.
+Lead metadata unchanged.

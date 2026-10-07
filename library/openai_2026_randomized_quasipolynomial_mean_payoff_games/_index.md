@@ -31,7 +31,10 @@ preprint, September 25, 2026. Released under the Apache License 2.0 at
 the held PDF, `paper.pdf` in the release, is retained as
 [openai_2026_randomized_quasipolynomial_mean_payoff_games.pdf](openai_2026_randomized_quasipolynomial_mean_payoff_games.pdf),
 and the release's TeX bundle sits beside it as the
-`.tex/openai_2026_randomized_quasipolynomial_mean_payoff_games/` sidecar.
+`.tex/openai_2026_randomized_quasipolynomial_mean_payoff_games/` sidecar. The
+term was read in the release's root LICENSE file (Apache License 2.0) on
+2026-10-06; the PDF prints no license notice; the PDF and the TeX bundle were
+copied on 2026-10-06 from the release at that revision.
 
 ```bibtex
 @misc{OAI:Randomized-quasipolynomial-time-mean-payoff-games-September-25-2026,

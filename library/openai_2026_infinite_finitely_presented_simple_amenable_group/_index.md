@@ -32,6 +32,9 @@ the held PDF, `paper.pdf` in the release, is retained as
 [openai_2026_infinite_finitely_presented_simple_amenable_group.pdf](openai_2026_infinite_finitely_presented_simple_amenable_group.pdf),
 and the release's TeX bundle sits beside it as the
 `.tex/openai_2026_infinite_finitely_presented_simple_amenable_group/` sidecar.
+The term was read in the release's root LICENSE file (Apache License 2.0) on
+2026-10-06; the PDF prints no license notice; the PDF and the TeX bundle were
+copied on 2026-10-06 from the release at that revision.
 
 ```bibtex
 @misc{OAI:An-Infinite-Finitely-Presented-Simple-Amenable-Group-September-23-2026,

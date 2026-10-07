@@ -32,6 +32,9 @@ the held PDF, `manuscript.pdf` in the release, is retained as
 [openai_2026_fixed_particle_test_computation_forced_viscous_flow.pdf](openai_2026_fixed_particle_test_computation_forced_viscous_flow.pdf),
 and the release's TeX bundle sits beside it as the
 `.tex/openai_2026_fixed_particle_test_computation_forced_viscous_flow/` sidecar.
+The term was read in the release's root LICENSE file (Apache License 2.0) on
+2026-10-06; the PDF prints no license notice; the PDF and the TeX bundle were
+copied on 2026-10-06 from the release at that revision.
 
 ```bibtex
 @misc{OAI:A-Fixed-Particle-Test-for-Computation-in-a-Forced-Viscous-Flow-September-27-2026,
@@ -130,7 +133,7 @@ reversible-machine citation that
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/immortality_tradition_citations/_index|the immortality-tradition lead]]
 may take up beside Kari–Ollinger; it does not yet. The family's cited
 statement is
-[[openai_2026_finite_instructions_solenoidal_shear_flows/corollary_7|Corollary 7 of the companion]];
+[[openai_2026_finite_instructions_solenoidal_shear_flows/corollary_4_2|Corollary 4.2 of the companion]];
 the companions are
 [[openai_2026_finite_instructions_solenoidal_shear_flows/_index|Finite Instructions and Solenoidal Shear Flows]],
 [[openai_2026_prefix_instructions_incompressible_flows/_index|Prefix Instructions and Incompressible Flows]]

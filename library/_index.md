@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T00:43:29Z
+updated: 2026-10-07T01:58:43Z
 ---
 
 # library
@@ -630,13 +630,13 @@ groups. Read in arXiv:1204.2132v3; cited as tier-0 literature context on
 L526's odometer full-group boundary and Tarski-side leads, and consumed
 by no claim.
 
-[[kari_ollinger_2008_periodicity_immortality_reversible_computing/_index|kari_ollinger_2008_periodicity_immortality_reversible_computing/]]: Kari and Ollinger, *Periodicity and immortality in reversible computing*,
-MFCS 2008, LNCS 5162, 419–430. No file held: HAL record hal-00270815 read
-2026-10-06, full text not retrievable by script. The abstract claims
-periodicity and immortality undecidable for reversible counter machines,
-Turing machines and one-dimensional cellular automata, and a periodic orbit
-undecidable for moving-tape Turing machines; recorded as claims, unread; the
-counter-machine theorem must be pinned from the body.
+[[kari_ollinger_2008_periodicity_immortality_reversible_computing/_index|kari_ollinger_2008_periodicity_immortality_reversible_computing/]]: Kari and Ollinger, MFCS 2008, LNCS 5162, 419–430, held as the HAL preprint
+hal-00270815v1 with its appendices (term reserved). For reversible counter
+machines, immortality (Theorem 1) and pointwise periodicity (Theorem 3)
+are undecidable with two counters, uniform mortality and uniform
+periodicity decidable (Theorems 2, 4), a periodic configuration
+undecidable for complete 3-RCM (Theorem 6); Turing machines and cellular
+automata follow (Theorems 7–12). Claims checked; proofs not verified.
 
 [[kesten_1966_bounded_remainder/_index|kesten_1966_bounded_remainder/]]: Kesten (1966), Theorem 4: a nonempty proper half-open interval has bounded
 remainder exactly when its length lies in xi Z + Z.
@@ -669,6 +669,14 @@ group, free groups of finite rank and free products of finite groups;
 Corollary 3.7 makes every CT_P(Z), P a set of odd primes with 2 always
 admitted, simple — the simplicity the corpus reads for CT_{2,3}(Z).
 Read in the author's own file; the journal file was not inspected.
+
+[[kohl_2011_cycle_structure_products_two_class_transpositions/_index|kohl_2011_cycle_structure_products_two_class_transpositions/]]: Kohl's five-page preprint (2009, revised 2011 on the author's page), held as
+the author's PDF (term unstated). The 18 intersection types of the four
+residue classes of two class transpositions and, by computation with RCWA
+for moduli at most 6, the 88 cases of order and cycle type among the 2415
+products; among them (0(2),1(6))·(1(4),2(6)), of infinite order with finite
+cycles of every length, and (0(2),1(2))·(1(2),2(6)), with no finite cycle.
+Claims checked; the computations not reproduced.
 
 [[kohl_2017_collatz_groups/_index|kohl_2017_collatz_groups/]]: Kohl (2017): G_T = ⟨τ_{0(2),1(2)}, τ_{1(2),2(4)}, τ_{1(4),2(6)}⟩ acts
 transitively on N_0 if and only if the Collatz conjecture holds
@@ -705,12 +713,12 @@ Sb.) and English translation (Math. USSR-Sb.) held, each statement
 located in both.
 
 [[kourovka_2026_notebook_unsolved_problems_group_theory/_index|kourovka_2026_notebook_unsolved_problems_group_theory/]]: Khukhro and Mazurov (eds.), *Unsolved Problems in Group Theory. The Kourovka
-Notebook*, No. 21, 2026, held as arXiv:1401.0300v47. Consumed entries, all by
-S. Kohl: 17.57 (class transpositions, CT(Z)), 17.59 (rcwa permutations),
-17.60–17.61 (CT_P(Z)), 18.47 (three class transpositions, Collatz case),
-18.48 (solved), 21.73 (conjugacy in CT(Z)), 21.74 (partitions and finite
-cycles in CT(Z), open) and 21.75 (solved). Claims checked for those entries;
-nothing else read.
+Notebook*, No. 21, 2026, held as arXiv:1401.0300v47. Entries read, all by
+S. Kohl: 17.57 (class transpositions, CT(Z)), 17.58, 17.59 (rcwa
+permutations), 17.60–17.61, 18.47, 18.48 (solved), 21.73, 21.74
+(partitions and finite cycles in CT(Z), open) and 21.75 (solved); the
+corpus consumes 21.74 with the definitions of 17.57 and 17.59. Claims
+checked for those entries; the front matter read for the citation.
 
 [[kowalski_2024_exponential_sums_small_subgroups/_index|kowalski_2024_exponential_sums_small_subgroups/]]: Kowalski (2024): expository account, with complete proofs, of the
 Bourgain-Glibichuk-Konyagin bounds for exponential sums over very small
@@ -764,6 +772,22 @@ determinants II*, Acta Arithmetica 133(4) (2008), 325-348
 identity inspected. Corollary 2, its required definitions and the C2 row
 of Table 1 checked against page images; source proofs and corpus
 applications remain unchecked.
+
+[[lehtonen_2008_two_undecidable_variants_collatz_problems/_index|lehtonen_2008_two_undecidable_variants_collatz_problems/]]: Lehtonen, Theoret. Comput. Sci. 407 (2008) 596–600, held as the publisher
+PDF (term reserved). Theorem 6: with recursive sets A_t partitioning the odd
+numbers, "some iterate reaches 1" is undecidable for f(n) = 3n + t on A_t,
+|t| ≤ 9, and n/2 on even n; Theorem 8: a recursive bijection of N for which
+"n lies on a finite cycle" is undecidable, posed after Collatz's 1932
+permutation. Both by a ternary coding of Turing machine computations.
+Claims checked; proofs not verified.
+
+[[lehtonen_2009_undecidable_permutation_natural_numbers/_index|lehtonen_2009_undecidable_permutation_natural_numbers/]]: Lehtonen, RP 2009, LNCS 5797, 120–126, held as a PDF assembled from page
+captures of the publisher's chapter (term reserved). Theorem 1: recursive
+sets A_1, ..., A_5 partitioning N make f(n) = n/2 − 1/2, n/2, n/2 + 1/2,
+2n, 2n + 1 on A_1, ..., A_5 a permutation for which "does n lie on a finite
+cycle" is undecidable, by a binary coding of Turing machine computations
+run upward by f and downward by its inverse; posed after Collatz's 1932
+permutation. Claims checked; proof not verified.
 
 [[levin_2019_gcd_vojta_blowups/_index|levin_2019_gcd_vojta_blowups/]]: Aaron Levin, *Greatest common divisors and Vojta's conjecture for blowups of
 algebraic tori*, Invent. Math. 215 (2019) 493-533 (doi
@@ -909,13 +933,13 @@ estimates, the Bourgain-Varju / Salehi Golsefidy-Varju expansion theorems
 and Kowalski's expository proof of the Bourgain-Glibichuk-Konyagin bounds
 over very small subgroups (the BGK original is reference-only).
 
-[[openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions/_index|openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions/]]: Claims, for every parameter in (0, 1), that the unbiased Bernoulli
-convolution is singular exactly when the parameter is approximated from
-the left at rate 4^(-n) by retained real algebraic units of height one
-(Theorem 2.1); singularity at the reciprocal of every quartic Salem number
-in (1, 2) (Theorem 5.1) and at the reciprocal of a degree-31 non-Pisot
-unit (Theorem 6.1). Unrefereed release preprint; claims checked, proofs
-not verified. Real measures, measure type only, no decay rate.
+[[openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions/_index|openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions/]]: Claims, for every parameter λ in (0, 1), that the unbiased Bernoulli
+convolution is singular exactly when λ is approximated from above (by
+targets r with λ < r ≤ λ + 4^(-n)) by retained real algebraic units of
+height one (Theorem 2.1); singularity at the reciprocal of every quartic
+Salem number in (1, 2) (Theorem 5.1) and at the reciprocal of a degree-31
+non-Pisot unit (Theorem 6.1). Unrefereed release preprint; claims checked,
+proofs unverified. Real measures, measure type only, no decay rate.
 
 [[openai_2026_deterministic_quasipolynomial_mean_payoff_games/_index|openai_2026_deterministic_quasipolynomial_mean_payoff_games/]]: A deterministic algorithm computing the zero-threshold winning set of a
 finite mean-payoff game with signed binary weights in 2^(O((log(L+2))^2))
@@ -932,11 +956,11 @@ overlaps the attractor has dimension min{1, s_*}. Unrefereed release
 preprint; claims checked, proofs not verified. Archimedean, dimension only,
 no absolute continuity and no effective scale bound.
 
-[[openai_2026_finite_instructions_solenoidal_shear_flows/_index|openai_2026_finite_instructions_solenoidal_shear_flows/]]: Theorem 1: at fixed positive computable viscosity on the unit flat three-torus,
-an algorithm turns a one-tape machine M and input w into an effective
-smooth solenoidal mean-zero force, periodic after time one, whose unique
-classical solution from rest carries the particle at (1/8, 3/8, 1/2) into
-{1/2 < x < 1} exactly when M halts on w; Corollary 7: that event is
+[[openai_2026_finite_instructions_solenoidal_shear_flows/_index|openai_2026_finite_instructions_solenoidal_shear_flows/]]: Theorem 1.1: at fixed positive computable viscosity on the unit flat
+three-torus, an algorithm turns a one-tape machine M and input w into an
+effective smooth solenoidal mean-zero force, periodic after time one, whose
+unique classical solution from rest carries the particle at (1/8, 3/8, 1/2)
+into {1/2 < x < 1} exactly when M halts on w; Corollary 4.2: that event is
 undecidable over the compiler's outputs. No Collatz content. Unrefereed;
 claims checked, proofs not verified.
 
@@ -948,13 +972,13 @@ exactly when M halts on w; Corollary 1: that event is undecidable over the
 compiler's outputs. No Collatz content. Unrefereed; claims checked, proofs
 not verified.
 
-[[openai_2026_incompressible_box_transport_finite_computation/_index|openai_2026_incompressible_box_transport_finite_computation/]]: Theorem 8: positive diagonal determinant-one affine maps between pairwise
+[[openai_2026_incompressible_box_transport_finite_computation/_index|openai_2026_incompressible_box_transport_finite_computation/]]: Theorem 3.4: positive diagonal determinant-one affine maps between pairwise
 disjoint rational boxes in R^3 are the time-one map of a compactly supported
-solenoidal field; Theorem 9: a three-stack recorder gives every machine and
-input a compactly supported Navier-Stokes force on R^3, periodic after time
-one, whose zero-data solution carries the particle at (4, 0, 0) into (-1,
-2)^3 exactly when the machine halts. No Collatz content. Unrefereed; claims
-checked, proofs not verified.
+solenoidal field; Theorem 4.1: a three-stack recorder gives every machine
+and input a compactly supported Navier-Stokes force on R^3, periodic after
+time one, whose zero-data solution carries the particle at (4, 0, 0) into
+(-1, 2)^3 exactly when the machine halts. No Collatz content. Unrefereed;
+claims checked, proofs not verified.
 
 [[openai_2026_infinite_finitely_presented_simple_amenable_group/_index|openai_2026_infinite_finitely_presented_simple_amenable_group/]]: OpenAI (2026), unrefereed release preprint: Theorem 1.1, an infinite
 finitely presented simple amenable group exists -- the alternating
@@ -1002,12 +1026,12 @@ L-functions of cyclotomic fields containing the 12th roots of unity
 (Theorem 1.2). No GRH assumed; one input comes from a companion release
 preprint. Claims checked, proofs not verified; no density is claimed.
 
-[[openai_2026_quasi_isometric_recognition_virtually_polycyclic_groups/_index|openai_2026_quasi_isometric_recognition_virtually_polycyclic_groups/]]: Theorem 1: a finitely generated group quasi-isometric to a finitely
+[[openai_2026_quasi_isometric_recognition_virtually_polycyclic_groups/_index|openai_2026_quasi_isometric_recognition_virtually_polycyclic_groups/]]: Theorem 1.1: a finitely generated group quasi-isometric to a finitely
 generated virtually polycyclic group is virtually polycyclic, presented as
-resolving the Eskin-Fisher-Whyte lattice-recognition conjecture; Corollary 2
-restates it for lattices in simply connected solvable Lie groups, with
-the ambient group allowed to change; Theorem 4 is the uniform
-bounded-height estimate behind it. No Collatz content. Unrefereed
+resolving the Eskin-Fisher-Whyte lattice-recognition conjecture;
+Corollary 1.2 restates it for lattices in simply connected solvable Lie
+groups, with the ambient group allowed to change; Theorem 1.4 is the
+uniform bounded-height estimate behind it. No Collatz content. Unrefereed
 release preprint; claims checked, proofs not verified.
 
 [[openai_2026_randomized_quasipolynomial_mean_payoff_games/_index|openai_2026_randomized_quasipolynomial_mean_payoff_games/]]: A randomized algorithm computing the zero-threshold winning set of a finite
@@ -1018,11 +1042,11 @@ strategies or reports failure, giving an always-correct version with the
 same expected bound. Unrefereed release preprint, Lean-catalogued by the
 release, not audited here; claims checked, proofs not verified.
 
-[[openai_2026_single_fold_diophantine_representations/_index|openai_2026_single_fold_diophantine_representations/]]: Theorem 1: every recursively enumerable S in N^n has a polynomial P over Z
-with exactly one auxiliary tuple w in N^m solving P(a, w) = 0 for each a in
-S and none otherwise, every subsidiary variable counted: the single-fold
-conjecture, hence the finite-fold conjecture; Corollary 2: for some m, D no
-algorithm decides solvability in N^m of integer polynomials of degree at
+[[openai_2026_single_fold_diophantine_representations/_index|openai_2026_single_fold_diophantine_representations/]]: Theorem 1.1: every recursively enumerable S in N^n has a polynomial P over
+Z with exactly one auxiliary tuple w in N^m solving P(a, w) = 0 for each a
+in S and none otherwise, every subsidiary variable counted: the single-fold
+conjecture, hence the finite-fold conjecture; Corollary 1.2: for some m, D
+no algorithm decides solvability in N^m of integer polynomials of degree at
 most D under an at-most-one-solution promise. No Collatz content.
 Unrefereed; claims checked, proofs not verified.
 

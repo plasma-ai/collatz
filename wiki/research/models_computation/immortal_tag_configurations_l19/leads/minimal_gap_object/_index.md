@@ -496,7 +496,7 @@ machine's tape into positional expansions of a particle's coordinates
 force for incompressible Navier-Stokes flow on a fixed flat torus or on
 \(\mathbb R^3\), so that a fixed particle enters a fixed open set exactly
 when the machine halts; the cited statement is
-[[../library/openai_2026_finite_instructions_solenoidal_shear_flows/corollary_7|Corollary 7 of the finite-instructions manuscript]],
+[[../library/openai_2026_finite_instructions_solenoidal_shear_flows/corollary_4_2|Corollary 4.2 of the finite-instructions manuscript]],
 the undecidability of that particle event over the compiler's outputs. Read
 against the row: the costume's \(+1\) sits nowhere distinguished, since the
 instance would enter only as one compiled machine's data; the row's finding

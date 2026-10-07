@@ -2,13 +2,13 @@
 name: openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions
 title: "OpenAI (2026): Arithmetic classification and non-Pisot singularity for Bernoulli convolutions"
 desc: |
-  Claims, for every parameter in (0, 1), that the unbiased Bernoulli
-  convolution is singular exactly when the parameter is approximated from
-  the left at rate 4^(-n) by retained real algebraic units of height one
-  (Theorem 2.1); singularity at the reciprocal of every quartic Salem number
-  in (1, 2) (Theorem 5.1) and at the reciprocal of a degree-31 non-Pisot
-  unit (Theorem 6.1). Unrefereed release preprint; claims checked, proofs
-  not verified. Real measures, measure type only, no decay rate.
+  Claims, for every parameter λ in (0, 1), that the unbiased Bernoulli
+  convolution is singular exactly when λ is approximated from above (by
+  targets r with λ < r ≤ λ + 4^(-n)) by retained real algebraic units of
+  height one (Theorem 2.1); singularity at the reciprocal of every quartic
+  Salem number in (1, 2) (Theorem 5.1) and at the reciprocal of a degree-31
+  non-Pisot unit (Theorem 6.1). Unrefereed release preprint; claims checked,
+  proofs unverified. Real measures, measure type only, no decay rate.
 tags: []
 sources: []
 license: Apache-2.0
@@ -33,7 +33,9 @@ the held PDF, `paper.pdf` in the release, is retained as
 [openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions.pdf](openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions.pdf),
 and the release's TeX bundle sits beside it as the
 `.tex/openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions/`
-sidecar.
+sidecar. The term was read in the release's root LICENSE file (Apache License
+2.0) on 2026-10-06; the PDF prints no license notice; the PDF and the TeX bundle
+were copied on 2026-10-06 from the release at that revision.
 
 ```bibtex
 @misc{OAI:Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026,
