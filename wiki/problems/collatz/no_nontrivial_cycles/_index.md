@@ -11,12 +11,17 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-07T02:27:27Z
+updated: 2026-10-07T05:20:50Z
 ---
 
 # No nontrivial cycle of the 3x+1 map
 
 [[problems/collatz/_index|..]]
+
+[[problems/collatz/no_nontrivial_cycles/claims/_index|claims/]]: The results claimed from outside the project about the no-nontrivial-cycles
+problem, one page per claimant's result: the exclusion ladder of Simons,
+Simons and de Weger, and Hercher, every one a partial claim on an open
+problem.
 
 ***
 
@@ -28,15 +33,27 @@ folded clause, the negative-integers cycle conjecture: on the negative
 integers the same map has the three known cycles through −1, −5 and −17, and
 the question is whether these are all.
 
-**Standing.** Open. No claim page is recorded, so the frontmatter carries
-the provisional values `status: open`, `claim: none`. Claim pages for the literature would record the exclusion ladder, each a `partial` claim: Steiner 1977 (no
-nontrivial cycle with one descent block, not held), Simons 2005 (no two-block
-cycle), Simons–de Weger 2010 (bounds for m-cycles) and Hercher 2023 (no
-m-cycle with m ≤ 91), together with lower bounds on the length of a
-hypothetical cycle derived from the exhaustive verification limit; the
-rational cycles of Lagarias 1990 place the problem among the 3x + d maps. A
-nontrivial cycle would refute the conjecture, so this problem is the first of
-the two weak forms the project's reduction separates.
+**Standing.** Open: `status: open`, `claim: none`, derived from three
+accepted partial claims and no full claim. The claim pages record the
+exclusion ladder by the number m of local minima, the descent blocks of a
+cycle: [[problems/collatz/no_nontrivial_cycles/claims/2005_07_01_simons|Simons
+2005 excludes every nontrivial 2-cycle]],
+[[problems/collatz/no_nontrivial_cycles/claims/2005_01_01_simons_de_weger|no
+nontrivial m-cycle with m ≤ 67 exists by Simons and de Weger 2005 as the
+refereed edition is reported, m ≤ 75 in the held 2010 revision, which also
+bounds K, L and the least element beyond]] and
+[[problems/collatz/no_nontrivial_cycles/claims/2022_01_02_hercher|Hercher
+2023 excludes every m-cycle with m ≤ 91, the highest rung the corpus
+holds]]. Without a page: Steiner 1977, the ladder's first rung, is not held;
+Eliahou 1993's cycle-length lower bound is not held, and the held
+Eliahou–Verger-Gaugry 2025 note is a base-3/2 reformulation, not a cycle
+result; Lagarias 1990's rational cycles place the problem among the 3x + d
+maps and settle nothing about the 3x + 1 cycles themselves; the
+negative-integer clause has no held source claiming a result on it; L526
+and the corner-window program are the project's own claim card and leads,
+named under Project claims and leads. A nontrivial cycle would refute the
+conjecture, so this problem is the first of the two weak forms the
+project's reduction separates.
 
 ## Project claims and leads
 

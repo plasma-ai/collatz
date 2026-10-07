@@ -11,12 +11,16 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-07T02:27:27Z
+updated: 2026-10-07T05:20:50Z
 ---
 
 # Mahler's 3/2 problem: do Z-numbers exist?
 
 [[problems/diophantine/_index|..]]
+
+[[problems/diophantine/mahler_three_halves_problem/claims/_index|claims/]]: The results claimed from outside the project about Mahler's 3/2 problem, one
+page per claimant's result: Mahler's own eventual bound (24) on the number
+of Z-numbers, a partial claim on an open problem.
 
 ***
 
@@ -25,12 +29,17 @@ integer n ≥ 0 the fractional part of x (3/2)^n lies in [0, 1/2) (Mahler 1968,
 definition (1), page 313 of the held paper). Mahler's problem asks whether any
 Z-number exists; the expected answer is that none does.
 
-**Standing.** Open. No claim page is recorded, so the frontmatter carries
-the provisional values `status: open`, `claim: none`. What is known, read on
-the held card: Mahler's result (24) bounds the number of Z-numbers in an
-initial interval eventually, with the integer and fractional parts of x
-(3/2)^n following his recurrence (2) under the confinement; a claim page would record it as a `partial` claim. Flatto, Lagarias and Pollington's work on
-the fractional parts of ξ (3/2)^n is held beside it as context.
+**Standing.** Open, `status: open`, `claim: none`: the one claim page is
+partial and derives nothing:
+[[problems/diophantine/mahler_three_halves_problem/claims/1968_05_01_mahler|the
+claim page of Mahler's own result (24), accepted as refereed, which says that
+for every sufficiently large positive integer N at most N^0.7 Z-numbers lie in
+[0, N], a bound on how many there can be that settles neither existence nor
+nonexistence]]. Without a claim page: Flatto, Lagarias and Pollington (1995),
+whose spread bound on the fractional parts of ξ (3/2)^n holds for every ξ and
+is context that settles no instance of the question; and L527's
+mahler_sparse_decoupling lead, a project lead that uses Mahler's recurrence
+(2) as an instrument and makes no claim on the problem.
 
 ## Project claims and leads
 

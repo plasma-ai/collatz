@@ -12,12 +12,17 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-07T02:27:27Z
+updated: 2026-10-07T05:20:50Z
 ---
 
 # The Collatz conjecture (the 3x+1 problem)
 
 [[problems/collatz/_index|..]]
+
+[[problems/collatz/collatz_conjecture/claims/_index|claims/]]: The results claimed from outside the project about the Collatz conjecture,
+one page per claimant's result: the stopping-time and density theorems of
+Terras, Everett, Krasikov, Applegate and Lagarias, Krasikov and Lagarias,
+Tao and Mazur, every one a partial claim on an open problem.
 
 ***
 
@@ -27,18 +32,45 @@ Equivalently, for the shortcut map T(n) = n/2 for even n and (3n + 1)/2 for odd
 n, every positive T-orbit reaches the cycle {1, 2}; the two forms are the same
 problem, since T skips the halving that follows every odd step of C.
 
-**Standing.** Open. No claim page is recorded, so the frontmatter carries
-the provisional values `status: open`, `claim: none`. Claim pages for the literature would record the literature's partial results, each `partial` and `accepted` where
-refereed: Terras 1976 and Everett 1977 (almost every start has a finite
-stopping time), Applegate–Lagarias 1995 and Krasikov–Lagarias 2003 (lower
-bounds on the number of starts below x that reach 1), Tao 2019 (almost all
-orbits attain almost bounded values, in logarithmic density), Mazur 2026
-(positive natural density of starts reaching 1 within (523/50) log n steps,
-the result the project adapted natively as L715), and the cycle exclusions
-recorded on the no-nontrivial-cycles problem; a full-proof claim from outside
-the project enters as `claimed` or `rejected` only where the corpus has read
-it. The conjecture is falsifiable by a single counterexample orbit and is not
-known to be decidable; neither note is a claim.
+**Standing.** Open: `status: open`, `claim: none`, derived from eight claim
+pages, every one `partial`, none settling the problem. Accepted on refereed
+publication:
+[[problems/collatz/collatz_conjecture/claims/1976_01_01_terras|Terras 1976,
+the natural density of starts whose stopping time is at least k exists for
+every k and tends to zero, so almost every start has an iterate below
+itself]];
+[[problems/collatz/collatz_conjecture/claims/1977_07_01_everett|Everett 1977,
+the starts with an iterate below themselves have natural density one]];
+[[problems/collatz/collatz_conjecture/claims/1989_01_01_krasikov|Krasikov
+1989, at least c x^{3/7} starts up to x reach 1]];
+[[problems/collatz/collatz_conjecture/claims/1995_01_01_applegate_lagarias|Applegate–Lagarias
+1995, at least c_a x^{0.81} signed starts of size at most x reach each target
+a not divisible by 3]];
+[[problems/collatz/collatz_conjecture/claims/2002_04_30_krasikov_lagarias|Krasikov–Lagarias
+2003, at least x^{0.84} starts up to x reach each positive target not
+divisible by 3, for all large x]];
+[[problems/collatz/collatz_conjecture/claims/2019_09_08_tao|Tao 2019, almost
+all orbits in logarithmic density fall below any threshold tending to
+infinity]]. Accepted on formalized evidence, the corpus's build and audit of
+the adapted Lean proof:
+[[problems/collatz/collatz_conjecture/claims/2026_09_05_mazur|Mazur 2026, a
+positive natural lower density of starts reach 1 within (523/50) log n
+ordinary steps, the theorem the project adapted natively as L715]]. Claimed,
+an unrefereed preprint whose Lean development the corpus has not built:
+[[problems/collatz/collatz_conjecture/claims/2026_07_21_mazur|Mazur 2026,
+natural density one of starts fall below any threshold tending to infinity
+within C_Coll log N ordinary steps]]. Without a page: the Lagarias surveys
+and the two annotated bibliographies, which claim no result; Kurtz–Simon
+2007 and Lehtonen 2008, hardness fences on generalized families that say
+nothing about the 3x + 1 map itself; Applegate–Lagarias 1995 part I, the
+tree-search method paper whose weaker bound part II supersedes, cited on the
+Applegate–Lagarias page; the project's L315 reduction and the kill shells
+L526, L527, L528 and L529, its own claim cards named below, none settling
+the problem. The cycle exclusions are recorded on the no-nontrivial-cycles
+problem. A full-proof claim from outside the project enters as `claimed` or
+`rejected` only where the corpus has read it. The conjecture is falsifiable
+by a single counterexample orbit and is not known to be decidable; neither
+note is a claim.
 
 ## Project claims and leads
 
