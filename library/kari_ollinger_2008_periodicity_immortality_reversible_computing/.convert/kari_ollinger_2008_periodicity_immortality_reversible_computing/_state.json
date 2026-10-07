@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "timestamp": "2026-10-07T02:09:30.278473Z",
+  "run": "2026-10-07T02:02:52.270412Z",
+  "mdconvert": "0.0.0",
+  "seed": "marker2-ocr",
+  "seed_sha256": "5ce1353af70a71cdae40a2a9ddbe3c950fea00bcb6cbaa256fcb1c32614bca55",
+  "seed_origin": "auto",
+  "protected": null,
+  "scan": false,
+  "ocr": true,
+  "probe": "t3",
+  "source": {
+    "name": "kari_ollinger_2008_periodicity_immortality_reversible_computing.pdf",
+    "size": 287557,
+    "mtime_ns": 1791336700935762393,
+    "pages": 28,
+    "sha256": "b680194d628414eacfb6dec12d81a168c4b765496bb8bcbdc21c3ba2a8be72fa",
+    "invalidated": false
+  },
+  "sidecar": {},
+  "arxiv": null,
+  "outputs": {
+    "anydoc": {
+      "timestamp": "2026-10-07T01:54:01.691945Z",
+      "version": "firecrawl-anydoc==0.1.5",
+      "status": "ok",
+      "seconds": 0.027,
+      "pages": null,
+      "chars": 45870,
+      "sha256": "ff64833987d695750bedddeb67c964ec36ac22a43ac8692e75bf2d85052e984b",
+      "notes": null,
+      "similarity": 0.7519709494003536,
+      "tokens": 10575
+    },
+    "glm-ocr": {
+      "timestamp": "2026-10-07T01:57:00.984154Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=dd5de4e93a89bd5f4903bba595015a4c620bb4fd4c104e8fe7ebc99f774a6a30",
+      "status": "ok",
+      "seconds": 77.967,
+      "pages": 28,
+      "chars": 50616,
+      "sha256": "a1cab3eb903e9d27adc92ebcf67fa7ace597a82fb44a40fff12768ff2a12a397",
+      "notes": null,
+      "similarity": 0.8732766207098855,
+      "tokens": 10178
+    },
+    "marker": {
+      "timestamp": "2026-10-07T01:54:01.562258Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1 rendering=2",
+      "status": "ok",
+      "seconds": 227.593,
+      "pages": 27,
+      "chars": 59383,
+      "sha256": "de03298c05b550b2425c6d02a96961b951fd0e0f8ef53ca85daeb7be348d119a",
+      "notes": null,
+      "similarity": 0.8237848041529023,
+      "tokens": 10918
+    },
+    "marker-ocr": {
+      "timestamp": "2026-10-07T02:09:21.863262Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1 rendering=2",
+      "status": "ok",
+      "seconds": 303.454,
+      "pages": 27,
+      "chars": 61569,
+      "sha256": "d878c56db2b703e93fc98b977c07ca073e89dafcf78f92790dc97fd4c6e8996f",
+      "notes": null,
+      "similarity": 0.8330584742967535,
+      "tokens": 10783
+    },
+    "marker2-ocr": {
+      "timestamp": "2026-10-07T01:50:12.044050Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=2f2ffb1cb9c4ad427ad4aafef120b77baa2008c532d88ef49980a6c5470cd26a",
+      "status": "ok",
+      "seconds": 273.892,
+      "pages": 27,
+      "chars": 52037,
+      "sha256": "5ce1353af70a71cdae40a2a9ddbe3c950fea00bcb6cbaa256fcb1c32614bca55",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 10571
+    },
+    "markitdown": {
+      "timestamp": "2026-10-07T02:09:27.840112Z",
+      "version": "markitdown==0.1.5",
+      "status": "ok",
+      "seconds": 0.729,
+      "pages": null,
+      "chars": 58846,
+      "sha256": "7022ede89e1ace805e4b6a77aefd1ebd0f63f542169b9d4cf6e3ac30a91c6fb3",
+      "notes": null,
+      "similarity": 0.49743062692702983,
+      "tokens": 9796
+    },
+    "opendataloader": {
+      "timestamp": "2026-10-07T02:09:28.888242Z",
+      "version": "opendataloader-pdf==2.5.0",
+      "status": "ok",
+      "seconds": 0.964,
+      "pages": null,
+      "chars": 44973,
+      "sha256": "1dd3439bb3f27a263dc2248486393f9407069b66dc600e84cc05a15574652853",
+      "notes": null,
+      "similarity": 0.7464955577492596,
+      "tokens": 9820
+    },
+    "pymupdf": {
+      "timestamp": "2026-10-07T02:09:30.278473Z",
+      "version": "pymupdf4llm==0.3.4 pymupdf==1.28.0",
+      "status": "ok",
+      "seconds": 1.319,
+      "pages": 28,
+      "chars": 47175,
+      "sha256": "4a5ced31beab6175b76a8f59e1c8d6ffa88628bcf52f94f31e2720fbfc3c80b8",
+      "notes": null,
+      "similarity": 0.7567542213883677,
+      "tokens": 10886
+    }
+  },
+  "executions": {}
+}
