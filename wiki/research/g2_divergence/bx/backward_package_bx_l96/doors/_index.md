@@ -2,13 +2,13 @@
 name: research/g2_divergence/bx/backward_package_bx_l96/doors
 desc: |
   Doors of L96: the dormant threshold-package program -- the
-  BX_R0(eps, K) variant that b >= 5 and unmixed j >= 2 members
-  actually satisfy, plus the open other half of the offset-class
-  mixing question.
+  BX_R0(eps, K) variant that j = 1 members with b >= 5 and j >= 2
+  members with all offsets congruent mod 3^K actually satisfy, plus
+  the open other half of the offset-class mixing question.
 tags: []
 sources: []
 created: 2026-07-23T20:57:40Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:25:09Z
 ---
 
 # research/g2_divergence/bx/backward_package_bx_l96/doors

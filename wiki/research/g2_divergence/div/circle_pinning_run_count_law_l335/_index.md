@@ -8,12 +8,12 @@ desc: |
   of an integer-realizability attack -- the
   effective-irrationality-measure hover cap, blocked on an
   archimedean-2-adic coupling lemma, and the residue miss-rate probe
-  -- survive only as sharpening routes since L343 closed the hover
-  channel.
+  -- survive only as sharpening routes since the tier-0 dwell-cap
+  theorem L343 closed the hover channel.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g2_divergence/div/circle_pinning_run_count_law_l335
@@ -25,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 integer-realizability attack -- the EIM-direct hover cap
 (archimedean-2-adic shape mismatch, waiting on a coupling lemma)
 and the miss-rate probe (demoted to sharpening-only after the
-source registry's dwell-cap theorem closed the hover target).
+tier-0 dwell-cap theorem L343 closed the hover target).
 
 ***
 

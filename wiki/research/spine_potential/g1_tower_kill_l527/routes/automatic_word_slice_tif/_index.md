@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T15:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:57Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif
@@ -41,10 +41,11 @@ read blockwise. It is 2-automatic by a five-state base-2 DFAO,
 exhaustively verified through `2^17` letters; the candidate infinite
 argument (evidence): anchor scores `3d_m − 2^{m+1}` alternate in
 {1, 2}, in-run scores drop by 5, so past a finite initial run exactly
-the odd-m anchors are pd, with depths 6, 22, 86, 342, 5462, … → ∞ —
-H1 in the TENDING form; boundary ones-density `2/3 + O(log N / N) >
-log₃2` gives DIV\* (via `9 > 8`). The word is aperiodic by
-construction; no realizability is asserted anywhere on this page.
+the odd-m anchors are pd, with depths 6, 22, 86, 342, 1366, 5462, … →
+∞ — H1 in the TENDING form; boundary ones-density
+`2/3 + O(log N / N) > log₃2` gives DIV\* (via `9 > 8`). The word is
+aperiodic by construction; no realizability is asserted anywhere on
+this page.
 
 ## The posed sub-problem (the route's rung)
 

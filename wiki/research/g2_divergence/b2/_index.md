@@ -6,12 +6,12 @@ desc: |
   periodic-itinerary rigidity, the ghost-ray divergence, the two-track
   witness, the forced-phase procedure -- and the Tao consumption map,
   axiom compliance, and grade boundary locating what almost-all results
-  consume. Obstruction: the statistical channel is sign-blind, so no
-  purely statistical input bounds B.
+  consume. Obstruction: class-A statistics (Ax1-Ax3) are sign-blind,
+  and no input up to Tao grade (Ax1-Ax5 with Tao's conclusion) bounds B.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g2_divergence/b2
@@ -22,17 +22,18 @@ updated: 2026-09-07T06:00:46Z
 exp(-k/200)) and Korec-type dips (theta = 0.97) for every (2,3) parity
 system from Ax1-Ax3 alone. The walled door spent Ax3's full C2 N^(1/2)
 slack on heavy itinerary words; the proof's own counting kills it
-(o(N) at fixed depth, O(N^0.85) under the depth cap k <= (1/2) log2
-N). The dormant door would sharpen constants toward the binomial rate
-D(11/20 || 1/2) and the Korec exponent log 3 / log 4; no consumer
-needs it.
+(o(N) at fixed depth, O(N^0.85) at the proof's depth k* ~ 0.35 log2 N,
+inside Ax3's depth cap k <= (1/2) log2 N). The dormant door would
+sharpen constants toward the binomial rate D(11/20 || 1/2) and the
+Korec exponent log 3 / log 4; no consumer needs it.
 
 [[research/g2_divergence/b2/forced_phase_procedure_l436/_index|forced_phase_procedure_l436/]]: L436's forced-phase procedure leaves open which mixed-offset Level-M
-systems admit any Ax4 phase (theta, beta). The procedure forces one
-3-adic value per backward-tree point and rules out every phase
-whenever some genuine odd edge has 2q(z) - 1 != 0 with
-v3(2q(z) - 1) <= 0; the j = 2 instances (1, 5) and (1, 7) admit none,
-and conjecturally no mixed-offset system does. The door names three
+systems admit any Ax4 phase (theta, beta). The procedure forces
+theta = beta q with one rational q per backward-tree point of a cycle
+and rules out every phase whenever some genuine odd edge has
+2q(z) - 1 != 0 with v3(2q(z) - 1) <= 0; the j = 2 menus (1, 5), a
+Level-M member, and (1, 7), which fails (Nd), admit none, and
+conjecturally no mixed-offset system does. The door names three
 missing pieces: an infinite-tree escape argument, non-anchor cycles,
 and cycle-free components.
 
@@ -63,11 +64,12 @@ extend Tao's mechanism to mixed-offset Level-M systems.
 [[research/g2_divergence/b2/tao_consumption_map_l434/_index|tao_consumption_map_l434/]]: The two gaps between Ax1-Ax5 and Tao's conclusion left open by L434's
 consumption map: the first-passage/restart implication ([GAP-FP]),
 with no class-level proof, and the character-sum decay import
-([IMPORT-CS]), whose quantifiers and beta != 1 transfer rider are
-unpinned. Two unverified literature leads bear on the import: Tao
-2022's Proposition 1.17, whose decay statement has no digit-block
-condition and would dissolve the rider, and Wegner's constant-offset
-3x+k relation.
+([IMPORT-CS]), whose source quantifiers are pinned at Tao's
+Proposition 1.17 in the held arXiv v7 while the class identification
+and beta transfer remain open. Two literature leads bear on the
+import: that Proposition 1.17 pin, which carries no digit-block
+hypothesis, and Wegner's constant-offset 3x+k relation, reported from
+an unheld preprint and unchecked.
 
 [[research/g2_divergence/b2/tao_grade_boundary_l437/_index|tao_grade_boundary_l437/]]: The remainder of L437's boundary: does the O(1)-slack tight counting
 class admit any divergent member at all? Neither kill lemma covers its
@@ -80,10 +82,11 @@ record for either face.
 [[research/g2_divergence/b2/tminus_cycle_exclusion_kill_l33/_index|tminus_cycle_exclusion_kill_l33/]]: The one recorded attack on L33's Lemma M, and why it is walled:
 hunting a word-count failure at depths or levels beyond the
 machine-checked range (large k, j >= 2 with exotic offset tables,
-offsets colliding mod 2^j). The 2^j count is an induction uniform in k
-and j whose only hypothesis is nondegeneracy (Nd), and the degenerate
-control with offsets colliding mod 4 breaks exactly where (Nd) fails,
-so the hypothesis is sharp rather than slack.
+offset tables failing (Nd)). The 2^j count is an induction uniform in
+k and j whose only hypothesis is nondegeneracy (Nd), and the
+degenerate j = 2 control (offsets b(1) = 1, b(3) = 3, whose odd-branch
+images collide mod 4) breaks exactly where (Nd) fails, so the
+hypothesis is sharp rather than slack.
 
 [[research/g2_divergence/b2/two_track_witness_l49/_index|two_track_witness_l49/]]: What remains of the uniform-O(1) discrepancy boundary after L49: does
 the subclass with |count(w, N) - N 2^(-k)| <= C2 for all N, k, w admit
@@ -98,6 +101,6 @@ impossibility argument.
 
 The b2 family is the statistical stratum of the bad set: orbit statistics, the
 class-A axioms and the Tao consumption map locating what almost-all results
-consume. Its standing obstruction is that the statistical channel is sign-blind,
-so no purely statistical input bounds the bad set; the live work is the grade
-boundary of what such inputs can feed.
+consume. Its standing obstruction is that class-A statistics are sign-blind and
+that no input up to Tao grade, Tao's conclusion included, bounds the bad set;
+the live work is the grade boundary of what such inputs can feed.

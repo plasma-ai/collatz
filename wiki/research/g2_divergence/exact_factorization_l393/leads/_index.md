@@ -4,7 +4,7 @@ desc: |
   The factorization claim's lead folder: durable author-recorded
   observations on its ladder — the two-line clause-(b) derivation from
   L325's transfer identity, the band sub-family of Family-N words
-  unrealizable by divergent orbits, and the conditional S-unit
+  unrealizable by divergent positive orbits, and the conditional S-unit
   checkpoint mechanism whose run-count bridge is missing. Tier-0 by
   construction; one directory per idea.
 tags: []

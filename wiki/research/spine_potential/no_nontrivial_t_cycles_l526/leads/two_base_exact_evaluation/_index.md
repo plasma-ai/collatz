@@ -3,17 +3,17 @@ name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/two_base_exact_
 desc: |
   Open lead: a q-Lucas-style exact-evaluation program for the
   (2,3)-deformed binomial structure of the closure sum, consuming only
-  the cell relation. The channelized congruence law survived exact
-  probing; the scalar and visible-affine instantiations are falsified
-  (47/100 block tests, both exact controls passing). The named
-  obstruction every re-entry must control: the 3^l suffix-count
-  channel.
+  the cell relation. The channelized law (the defining concatenation
+  identity) holds exactly; the scalar instantiation fails 47/100 block
+  tests with both exact controls passing, and the visible-affine one
+  finds no nonidentity stabilizer. The named obstruction every
+  re-entry must control: the 3^l suffix-count channel.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T15:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:39Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/two_base_exact_evaluation
@@ -31,7 +31,10 @@ channel is load-bearing. Exit 0 = green.
 (2,3)-deformed binomial structure may admit a q-Lucas-style EXACT
 evaluation law — a phase ledger evaluated at the point (arg f, never a
 magnitude), consuming only the cell relation, with the twin fibers as
-built-in positive controls.
+built-in positive controls. Corrected 2026-10-07: the 47/100 count is
+the scalar law's alone, the visible-affine instantiation died by
+finding no stabilizer, and the channelized law's survival is that of an
+identity, as `evidence/verdict.md` records.
 
 ## What survived and what died (evidence/, re-run from this location)
 
@@ -41,21 +44,29 @@ separates the idea's layers:
 
 - **Survived:** the CHANNELIZED congruence law — the deformed-binomial
   evaluation decomposed by an explicit suffix-count channel indexed by
-  powers 3^l — passed every exact test run against it.
-- **Falsified:** the scalar instantiation and the visible-affine
-  instantiation (evaluation laws that erase the channel) failed 47 of
-  100 block tests, while both exact positive controls passed — the
-  failure is the instantiations', not the harness's.
+  powers 3^l — had zero failures in the 100 block tests, as it must:
+  it is the defining concatenation identity of the carry fibers, so
+  its survival checks the harness and is no evidence for a reduction.
+- **Falsified:** the two visible instantiations that erase the channel.
+  The scalar one-period block law failed 47 of 100 block tests (11, 12,
+  12, 12 at moduli 13, 139, 101, 431), while both exact controls (the
+  no-3 q-Lucas law and the channelized law) passed — the failure is
+  the instantiation's, not the harness's; and the visible-affine
+  phase-ledger symmetry found no nonidentity affine stabilizer at the
+  toy cells (5,8), (7,11), (3,7), (4,9), the (7,11) twin keeping its 11
+  zero-fiber words.
 
 ## The named obstruction
 
-The 3^l suffix-count channel is load-bearing: any evaluation law that
-projects it away is measurably false at toy scale. A re-entry into this
+The 3^l suffix-count channel is load-bearing: the scalar law that
+projects it away is measurably false at toy scale, first at a = 1,
+k = 2 at every modulus. A re-entry into this
 lead must CONTROL the channel — carry it as explicit state in the
-evaluation law — never erase it. The channelized law's survival is what
-keeps the lead open; its exact general statement (and what it buys at
-the corner cell against the closure demand) is the open question that
-would upgrade this lead.
+evaluation law — never erase it. What keeps the lead open is that the
+kill reaches only the stated visible instantiations: a proved mechanism
+that eliminates or controls the channel dependence (l mod ord_m(3)),
+and what it buys at the corner cell against the closure demand, is the
+open question that would upgrade this lead.
 
 ## Lens, twin, fences
 

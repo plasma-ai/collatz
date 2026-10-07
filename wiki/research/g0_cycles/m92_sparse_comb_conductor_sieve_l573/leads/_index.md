@@ -1,15 +1,19 @@
 ---
 name: research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads
 desc: |
-  Leads of L573: the fixed-conductor class-demand fence -- the x-free
-  identity b_A - S = Delta makes every fixed-divisor closure demand a
-  pure counting question against the admissible completion set, and
-  the counting fails at every depth at the corner; structural
-  omission is the surviving shape.
+  Leads of L573, all obstructions: the corner conductor Delta has no
+  prime in any accessible cyclotomic family; the x-free identity
+  b_A - S = Delta makes every fixed-divisor closure demand a pure
+  counting question against the admissible completion set, which
+  fails at every depth at the corner; and the structural omission
+  lemma posed as that fence's reopening target is closed in both
+  frames (refuted by witness on words, the corner kill itself on
+  points). Surviving shapes: one more prime factor of Delta (none
+  besides p = 17218217 below 1e11) or a demand modulo Delta itself.
 tags: []
 sources: []
 created: 2026-07-30T10:05:00Z
-updated: 2026-09-07T06:05:31Z
+updated: 2026-10-07T21:19:36Z
 ---
 
 # research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads
@@ -50,4 +54,7 @@ the cheap half of the larger-conductor reopening lane;
 fixed_conductor_class_demands shows every fixed-divisor closure demand
 is x-free and reduces to counting that fails at every depth;
 structural_omission_reduction closes the posed omission lemma in both
-frames. The surviving shape is a structural omission proof.
+frames. The surviving shapes are the fence's other reopening
+conditions: one more prime factor of Delta (p = 17218217 is the only
+one below 1e11) or a demand modulo Delta itself, the full integrality
+condition.

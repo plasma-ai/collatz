@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:41:07Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:26:56Z
 ---
 
 # research/g2_divergence/div/entry_crossing_run_ledger_l330/doors
@@ -57,5 +57,6 @@ outside: genuinely multi-step mechanisms (chained pinning).
 
 All four doors are walled or dormant: the ledger's live frontier is
 carried by L325's program doors; these record why transport, LP
-composition, dwell-blind pricing, and drift cannot close the floor
-from the ledger alone.
+composition and dwell-blind pricing cannot close the floor from the
+ledger alone, and where the drift mechanism stopped (capacity order,
+a quantitative stop, not a theorem).

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:34Z
 ---
 
 # research/wall/wallb/d1/recert_quantum_l296/doors/m3_ramps
@@ -26,7 +26,7 @@ maximal 1-runs have length <= 2, the starting coast's cone forces
 3O <= 2N - 3. The same cone speaks at every depth — a depth-M run
 entry at offset k obeys 3M <= 2k — so each M has its own ramp: an
 exact maximal odd count over the cone-legal words with runs <= M, and
-a deficit against FR3's cap 3O(M) <= 2MN/(M+1) obtained the same way
+a deficit against FR3's cap (M + 1)O <= MN obtained the same way
 (DP over the constraint set, extremal word, integer feed-back into
 the funded form).
 

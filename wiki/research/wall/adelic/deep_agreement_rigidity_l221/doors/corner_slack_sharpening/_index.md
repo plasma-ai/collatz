@@ -2,9 +2,9 @@
 name: research/wall/adelic/deep_agreement_rigidity_l221/doors/corner_slack_sharpening
 desc: |
   Sharpening the corner threshold from p' + 27 toward p' + 7: the
-  literature's window refinement (Simons-de Weger Cor. 5) reduces
-  the effective ceiling so the certified slack drops to ~log2 92 ~
-  6.53 bits. The certified re-derivation stands self-contained on
+  literature's Lambda bound (Simons-de Weger Cor. 5) reduces the
+  effective ceiling so the certified slack drops to ~log2 92 ~
+  6.52 bits. The certified re-derivation stands self-contained on
   L239 (the Cor-5 ceiling via the climb product identity, threshold
   p' + 7, slack pinned under log2 92); waking is a citation of that
   certification plus a restatement in this page's both-twins
@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T23:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:59Z
 ---
 
 # research/wall/adelic/deep_agreement_rigidity_l221/doors/corner_slack_sharpening
@@ -24,14 +24,14 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: dormant.** The certified corner threshold is one period
 plus 27 letters, from 2^26 < Lambda(q') x_max(92) < 2^27 at the
-m = 92 window row. The literature holds a sharper window
-(Simons-de Weger, Corollary 5 refinement of the cycle-element
-ceiling, attributed not re-derived): with it the product drops to
-~ 92 Lambda(q') scale and the threshold to about p' + 7 — slack
-~ log2 92 ~ 6.53 bits. Nothing downstream consumes the difference
-(both thresholds are equally unreachable by halo data alone, and
-the forcing direction is already sealed at + 27), which is why the
-door sleeps. Reopening is mechanical, not conceptual: re-derive the
+m = 92 window row. The literature holds a sharper ceiling at this
+cell (Simons-de Weger, Corollary 5, 0 < Lambda < m/x_min, v1.44
+p. 7, read at m = 92 as x_min < 92/Lambda(q'); attributed here, not
+re-derived): with it the product drops to exactly 92 and the
+threshold to p' + 7 — slack log2 92 ~ 6.52 bits. Nothing
+downstream consumes the difference (both thresholds are equally
+unreachable by halo data alone, and the forcing direction is
+already sealed at + 27), which is why the door sleeps. Reopening is mechanical, not conceptual: re-derive the
 refined ceiling in the same exact rational interval arithmetic as
 the main certification and re-run the sandwich. The gate: a
 certified enclosure of the refined x_max with the product pinned

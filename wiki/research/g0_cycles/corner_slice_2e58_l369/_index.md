@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-12T00:09:29Z
+updated: 2026-10-07T21:20:27Z
 ---
 
 # research/g0_cycles/corner_slice_2e58_l369
@@ -183,17 +183,19 @@ order, or the crossing-prefix inequalities needed to exclude a candidate.
 Formalizing it cannot by itself increase L369's exclusion height.
 
 The retained
-[clause-(i) Lean fragment](../../../../lean/Collatz/G0Cycles/L3_CycleProductIdentity/README.md)
+[L3 Lean construction](../../../../lean/Collatz/G0Cycles/L3_CycleProductIdentity/README.md)
 preserves this domain and counting convention for positive-length traversals.
 It proves the rational product over odd positions, with explicit nonzero and
 return hypotheses and a bridge to L2's integer iterates and odd-step count.
 The existing L2 definitions `Collatz.collatzTZ`, `oddStepsZ` and
 `oddPositions` describe integer traversals; L1's positive finite-set cycle
-encoding is not a replacement for the negative part of L3(i). Coverage of
-clause (i) leaves L3's
-positive logarithmic bound (ii), approximation form (iii), convergent
-window (iv), and negative-cycle flip (v) outside that fragment. Author
-fidelity checks and a building fragment do not confer a new tier.
+encoding is not a replacement for the negative part of L3(i). The same
+construction also proves L3's positive logarithmic bound (ii), approximation
+form (iii), convergent window (iv) and negative-cycle flip (v), assembled as
+`Collatz.L3.claim`. L3 stands at tier 0, kernel-checked and author-recorded:
+its tier-2 promotion decision of 2026-09-14 no longer holds, because the Lean
+subtree has changed since. None of the five clauses supplies the candidate
+partition or crossing inequalities above.
 
 ## What an extension still needs
 
@@ -220,7 +222,7 @@ threshold calculation]] simplifies the firing test when
 domain; a deeper finite-cylinder cut must justify its position bound.
 The threshold calculation supplies neither the cylinder census nor an
 empty residual. The repaired whole statement of
-[[theory/g0_cycles/L620_corner_crossing_survival_density/_index|L620 still
-lacks an independent audit]]. A whole-window or m = 92 conclusion also
+[[theory/g0_cycles/L620_corner_crossing_survival_density/_index|L620 has two
+examiner reports with mixed scope findings and no accepted grade]]. A whole-window or m = 92 conclusion also
 needs the explicit window hypotheses; it does not follow from the
 unconditional fixed-cell statement of L369 alone.

@@ -2,7 +2,7 @@
 name: research/g2_divergence/gf/pinning_package_l180/doors
 desc: |
   Doors of L180. Two open doors: the MT1 below-radius-1 criterion
-  (the named theorem target, its five proven constraints, and the
+  (the named theorem target, its proven constraints, and the
   sharpened odd-prime valuation-growth crossing shape with the 5x+1
   kill test) and the Remark-I AP-dichotomy resolution for the
   value-set indicator series.

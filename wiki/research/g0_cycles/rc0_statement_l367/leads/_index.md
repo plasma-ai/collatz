@@ -31,11 +31,12 @@ L271's certified constants. Tier-0 lead.
 One lead stands on this claim, open: the two-sided floor raise. Three
 links compose the full justification of the h_2e74_purchase door:
 the refereed 2025 print of the 2^71 floor (already pinned on L4, L119,
-and L46; still open on the premise's remaining consumers and the shelf
-card), the joint G0-plus-G2' consequences of the single 2^74 - 1
-floor raise (recorded on the doors of both sides, absent from the
-claim cards), and the kernel-decide ladder that hardens the warrant
-root at L271's certified constants. What would sharpen it is the
+L46, L229, L230 and L235; still open on this claim's clause (C1) and on
+the floor-raise door's citation of the 2020 Barina card), the joint
+G0-plus-G2' consequences of the single 2^74 - 1 floor raise (recorded
+on the floor-raise door and on L271's card, absent from this claim's
+card), and the kernel-decide ladder that hardens the warrant root at
+L271's certified constants. What would sharpen it is the
 entry's recorded upgrade path: the provenance re-point (statement
 work), the claim-level record of both sides' consequences, then the
 H(2^32) rung of the kernel ladder.

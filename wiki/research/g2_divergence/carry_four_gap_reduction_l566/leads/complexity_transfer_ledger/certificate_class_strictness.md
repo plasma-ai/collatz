@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T03:48:00Z
-updated: 2026-07-30T04:09:57Z
+updated: 2026-10-07T21:27:39Z
 ---
 
 # Why the corpus certificate classes do not presently yield an equivalence
@@ -76,7 +76,8 @@ but whose completeness implication is entirely open.
 
 ## Sign barrier, with scope kept exact
 
-L146's datum is the additive constant \(c\) attached to a positive weight; L147
+L146's datum is the coupled value \(\delta_F=-c/q\), each of its presentations
+carrying the additive constant \(c\) against a positive weight; L147
 proves that the backward-window schema
 \[
  2^E v_0>q^r

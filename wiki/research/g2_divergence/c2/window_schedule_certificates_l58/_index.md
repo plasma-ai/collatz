@@ -7,12 +7,12 @@ desc: |
   bind (odd-cap at k = 6, 7, 8, both grid edges at k = 9, missing
   trivial baselines, independent eps = -1 searches at k = 8, 9). The
   other exercises the per-class partial-retirement schedules Definition
-  G1 admits but no search has run, the plausible carrier of the gap to
-  Krasikov-Lagarias's 0.84.
+  G1 admits but no search has run, a plausible carrier of the gap to
+  Krasikov-Lagarias's 0.84 alongside the binding caps.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:25:32Z
 ---
 
 # research/g2_divergence/c2/window_schedule_certificates_l58

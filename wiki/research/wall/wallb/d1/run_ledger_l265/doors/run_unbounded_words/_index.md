@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T01:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:14:38Z
 ---
 
 # research/wall/wallb/d1/run_ledger_l265/doors/run_unbounded_words
@@ -22,13 +22,14 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 The second survivor of the kill, and the one this claim prices
-without closing. A divergent tail that is not (alpha, D)-upper-capped
-for any D at some subcritical alpha must carry 1-runs — by RL1,
-germ(-1) arrivals — beyond every fixed depth, cofinally past every
-anchor; RL-defer prices postponement of each reckoning at exchange
-rate 2/3. What is missing is a frequency floor: RL3a produces
-violation events cofinally but says nothing about their density, and
-a per-step manufacture-frequency floor is explicitly not claimed.
+without closing. On a divergent tail of this face the parity word's
+1-runs are not bounded by any fixed cap: by RL1 they are germ(-1)
+arrivals, so past every anchor the word must manufacture arrivals
+beyond every fixed depth; RL-defer prices postponement of each
+reckoning at exchange rate 2/3. What is missing is a frequency floor:
+RL3a produces violation events cofinally but says nothing about their
+density, and a per-step manufacture-frequency floor is explicitly not
+claimed.
 
 This door is the F2 program's opening question. The every-horizon
 demand theorem

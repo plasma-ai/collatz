@@ -13,21 +13,22 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T17:33:52Z
-updated: 2026-07-30T17:33:52Z
+updated: 2026-10-07T21:24:50Z
 ---
 
 # The adjacent-depth analytic window: DE(a)
 
 ***
 
-**Standing: tier 0; one independent fresh-context adversarial verification
-cycle survived.** That independent verification returned
+**Standing: author-recorded, tier 0; candidate proof awaiting adversarial
+audit, conditional on its stated imports; composable at that standing.** A
+fresh-context verification is reported to have returned
 **refutation-failed** for the page's explicitly conditional theorem
 (conditioning on candidate Corollary D but using only L328's denominator
-interface and the page's self-contained S2 proof, the disjoint exact
-reproduction confirmed the displayed inequality chain; the verdict report
-is not retained in this repository). Candidate proof, conditional
-on its stated imports; composable at that standing.
+interface and the page's self-contained S2 proof, its disjoint exact
+reproduction is reported to have confirmed the displayed inequality chain).
+Its report is not retained in this repository, so it warrants no standing
+here.
 
 ## Statement
 

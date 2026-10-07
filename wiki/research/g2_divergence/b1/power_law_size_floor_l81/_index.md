@@ -5,14 +5,15 @@ desc: |
   (x/(3m+1))^(9/40), which any root-uniform predecessor floor lifts
   through the same floor-agnostic mod-3 bridge. The theta_ladder door
   consumes sharper rungs (L104 at 27/64, up to L191 at 41/64); the
-  density_clash door aims at theta -> 1, where a size floor would
-  contradict the zero-density inventory, and is fenced by the covariance
+  density_clash door aims at theta -> 1 (positive lower density of B),
+  which would clash only with a zero-density ceiling on B -- itself
+  open, the gap L9 leaves -- and is fenced by the covariance
   obstruction and the two-track witness, with excursion control the
   named +1-specific candidate input.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:24:40Z
 ---
 
 # research/g2_divergence/b1/power_law_size_floor_l81

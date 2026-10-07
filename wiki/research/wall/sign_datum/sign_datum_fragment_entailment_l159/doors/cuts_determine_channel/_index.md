@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:00Z
 ---
 
 # research/wall/sign_datum/sign_datum_fragment_entailment_l159/doors/cuts_determine_channel
@@ -24,27 +24,28 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.**
 
-**The question.** Conjecture 5.1 asserts filtration EQUALITY between
-the P3 channel mod 2^K and the per-generation affine-cut transition
-data. Equality splits into two inclusions with different fates. The
-channel-determines-cuts inclusion is REFUTED -- equal channel values
-with genuinely different cut ladders exist; the witness and the
-tower-identity machinery live at
+**The question.** The claim's Conjecture 5.1 asserts filtration
+EQUALITY between the P3 channel mod 2^K and the per-generation
+affine-cut transition data. Equality splits into two inclusions
+with different fates. The channel-determines-cuts inclusion is
+REFUTED -- equal channel values with genuinely different cut ladders
+exist; the witness and the tower-identity machinery live at
 [[theory/wall/sign_datum/L176_tower_identity/_index|L176]]. This door records the
 surviving converse: does the full affine-cut transcript of a
 backward chain determine the channel residue c R(w) mod 2^K at the
 conjecture's depth coupling?
 
-**Why the naive refutation fails.** Two committed demonstrations map
-the witness boundary. Selector collapse: pairs that fool the
-selector bits alone (all vacuous) are still separated by the
+**Why the naive refutation fails.** Two boundary demonstrations,
+recorded in prose in L176's proof (section 4) with no computation
+linked, map the witness boundary. Selector collapse: pairs that fool
+the selector bits alone (all vacuous) are still separated by the
 per-generation budget growth -- the cut family's own resources
 suffice. Scale saturation: pairs defeating even the grown budget do
 so only by exiting the root scale entirely, and the window object
 PRUNES at its membership boundary, so such pairs are outside the
 filtration's carrier. A fair witness must live inside the window
 against the full transition state (class + window bits); none is
-known to the searched depth.
+known (the search depth is not recorded).
 
 **The honest form (window-interior).** The corrected conjecture: the
 full cut-family transcript of a WINDOW-INTERIOR chain determines
@@ -56,5 +57,6 @@ on its own carrier -- one language of the tower reading the whole
 integer object -- and would sharpen L176's four-faces verdict into
 an asymmetry theorem (cuts see the channel, the channel provably
 does not see the cuts). A window-interior counterexample would
-finish the independence picture: no face determines any other, and
-a consuming mechanism must be built on the channel itself.
+make the affine-cut face and the channel mutually non-determining
+(faces (iii)/(iv) of L176 stay unidentified conjectures), and a
+consuming mechanism must be built on the channel itself.

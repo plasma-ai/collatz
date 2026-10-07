@@ -2,8 +2,8 @@
 name: research/g2_divergence/b1/b_floor_theta4_l191
 desc: |
   Ways to lift L191's certified bad-set floor exponent 41/64, which any
-  root-uniform predecessor-counting rung raises through the same Step 4'
-  substitution. The congruence-cover ladder's k >= 5 tail is fenced at
+  higher root-uniform predecessor-counting rung lifts through the same
+  Step 4' substitution. The congruence-cover ladder's k >= 5 tail is fenced at
   L149, so the one lead reads Applegate-Lagarias 1995's tree-search
   method (minorant vectors on pruned depth-k trees plus a Chernoff
   bound, no truncation loss) as a rung mechanism outside that fence; its
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:23:23Z
 ---
 
 # research/g2_divergence/b1/b_floor_theta4_l191

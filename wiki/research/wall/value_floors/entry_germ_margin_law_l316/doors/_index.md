@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:32:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/wall/value_floors/entry_germ_margin_law_l316/doors
@@ -20,8 +20,8 @@ pointwise improvement in (d, r) is falsified by an attainer, and
 every germ-blind improvement above the bar by a bar-rider.
 
 [[research/wall/value_floors/entry_germ_margin_law_l316/doors/truncation_bite/_index|truncation_bite/]]: Classifying the class solutions below L316's attainment
-truncation: the two algebraic families (plus root -1, minus root
-the pole) exist at every r; whether they are the ONLY
+truncation: the two algebraic families (plus root -1 at r >= 3,
+minus root the pole) exist at every r; whether they are the ONLY
 sub-threshold class solutions is verified to r = 20 and open in
 general. Dormant -- the truncation itself is exact and proved;
 nothing downstream consumes the excluded region.

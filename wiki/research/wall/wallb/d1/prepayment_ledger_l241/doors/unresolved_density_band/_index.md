@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T00:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:31Z
 ---
 
 # research/wall/wallb/d1/prepayment_ledger_l241/doors/unresolved_density_band
@@ -28,11 +28,12 @@ checkpoint depth satisfies the forced inequality without contradiction.
 That band is the claim's loud non-claim: delta-validity of R_A1 is not
 asserted there, and the What-is-NOT-claimed block carries the fence.
 
-**Shape of the face.** The band is narrow and certified: delta*_41 < 1/L3
-(certificate 123 < 124), so the band's ceiling sits strictly below the density a
-divergent orbit's arithmetic forces — the ledger never contradicts a divergent
-orbit; it localizes what such an orbit must do (fund depth per the forced
-inequality, hence the tower object of the
+**Shape of the face.** The band's subcritical part is narrow and certified:
+delta*_41 < 1/log2(3) (certificate 123 < 124), so the band's floor sits strictly
+below the critical density 1/log2(3) a divergent orbit's arithmetic forces in
+the long run, and the band contains it — the ledger never contradicts a
+divergent orbit; it localizes what such an orbit must do (fund depth per the
+forced inequality, hence the tower object of the
 [[research/wall/wallb/d1/prepayment_ledger_l241/doors/checkpoint_depth_tower/_index|checkpoint_depth_tower]]
 door). Sharpening delta*_B upward (larger floors B, tighter certificates, the
 same one-comparison machinery as the constant ladder) narrows the band but

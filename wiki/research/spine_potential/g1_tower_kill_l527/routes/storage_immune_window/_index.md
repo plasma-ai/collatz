@@ -4,7 +4,7 @@ desc: |
   The storage-immune schedule window is exactly c in (1, log2 3],
   bracketed by two proved lines with exact boundary margins. On it,
   TIF*_min is equivalent to the lacunary two-prime series
-  nu(w)+1 = -Sum 2^{r_i+d_i} 3^{-(d_0+...+d_i)} never landing in
+  nu(w)+1 = -Sum (2^{g_i}-1) 2^{r_i+d_i} 3^{-(d_0+...+d_i)} never landing in
   Z_{>=0}. Integer-ratio schedules are already storage-dead; the
   fixed-Q AP-Tschakaloff transposition is dead (telescope breaks at
   term 4), leaving variable-Q, multi-value, and Mahler methods open.
@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T11:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:18:08Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/storage_immune_window
@@ -22,7 +22,9 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open route (tier 0 throughout, author-recorded). This route
-belongs to g1's valuation species.**
+belongs to g1's valuation species.** The series display below was
+corrected on 2026-10-07 to carry the Mersenne factor `2^{g_i} − 1`;
+without it the display holds only on unit-gap schedules.
 
 ## The window (two proved bracketing lines; exact margins)
 
@@ -41,17 +43,20 @@ there, the window is not an artifact of slack).
 On the window, TIF*_min restricted to these schedules is equivalent to: the
 lacunary two-prime series
 
-> `nu(w) + 1 = − Sum_i 2^{r_i + d_i} 3^{−(d_0 + ... + d_i)}`
+> `nu(w) + 1 = − Sum_i (2^{g_i} − 1) 2^{r_i + d_i} 3^{−(d_0 + ... + d_i)}`
 
-never lands in `Z_{>=0}` (formula verified against
+never lands in `Z_{>=0}`, with `g_i` the gap after block `i`; on unit-gap
+schedules the Mersenne factor is 1 and the display reads
+`− Sum_i 2^{r_i + d_i} 3^{−(d_0 + ... + d_i)}` (formula verified against
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s carry recurrence — the
 independent carry and block-series computations agree modulo `2^{10000}` on
 every tested schedule; tier read live at filing: L601 proved 0).
 
-Discovery inside the window: every INTEGER-ratio geometric schedule
-(`c >= 2`) is already storage-dead — the window forces the floor-perturbed
-NON-INTEGER-BASE genre, where no published theorem applies. The nearest
-proved neighbor is the AP-ramp instrument
+Discovery: every INTEGER-ratio geometric schedule (`c >= 2`) lies outside
+the window and is already storage-dead — the window forces the
+floor-perturbed NON-INTEGER-BASE genre, where no published theorem applies.
+The nearest neighbor with a candidate proof (tier 0) is the AP-ramp
+instrument
 ([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]];
 the comb dichotomy of
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_resonant_comb_extension/_index|tschakaloff_resonant_comb_extension]]

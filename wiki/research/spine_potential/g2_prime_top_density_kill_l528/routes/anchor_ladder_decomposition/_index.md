@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T19:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:07Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/anchor_ladder_decomposition
@@ -130,7 +130,7 @@ contraction, and the battery's discriminating content was step (iii)'s
 denied controls plus the exactness itself.
 
 **Next increment.** The battery is exhausted; the route's sole open
-content is the clock-coupling residual, now stated at its sharpest:
+content is the clock-coupling residual, stated at its sharpest:
 show the per-block prices, summed across the pd ladder at tame
 endpoints, are controlled using H2 — the endpoint-dependent
 supercritical filter across the anchor and tame clocks is the entire

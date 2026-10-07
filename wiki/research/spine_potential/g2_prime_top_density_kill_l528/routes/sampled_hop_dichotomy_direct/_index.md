@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T20:14:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:07Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/sampled_hop_dichotomy_direct
@@ -39,8 +39,8 @@ the 2-adic price of a fresh mantissa — and this map is its consumer.
 
 **The display (unfiled mint; three lines on held rows).** At a pd anchor r
 with clearance charge `Q_r ≤ 5V` (the H2 bridge supplies cofinally many on
-any H2 orbit), exit value `A = 3^d m`, gap `g`, next depth `d'`, next
-mantissa `m'`: L577(C) gives `3d' ≤ 2g + 5V`; the hop identity (L379 read
+any H2 orbit), `A = 3^d m` (the even exit value is `A − 1`), gap `g`,
+next depth `d'`, next mantissa `m'`: L577(C) gives `3d' ≤ 2g + 5V`; the hop identity (L379 read
 through L577(D)) gives `2^{d'+g} m' = A + (2^g − 1) > A` strictly. Hence
 
 ```

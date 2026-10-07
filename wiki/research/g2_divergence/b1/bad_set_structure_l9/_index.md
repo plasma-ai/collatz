@@ -7,12 +7,12 @@ desc: |
   residue-class/scaled-cutoff route and the annealed Kesten tree bound
   are dead. Leads test non-realization instruments (Furstenberg slicing,
   Erdos ternary digits) after choice and compactness arguments failed,
-  and import the Applegate-Lagarias majorant as the missing alien-tree
-  upper bound.
+  and read the Applegate-Lagarias majorant as unprobed machinery for the
+  within-window alien-tree bound, the excursion wall untouched.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:23Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T10:22:44Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:05Z
 ---
 
 # research/g2_divergence/any_defect_pointwise_identity_l557/leads
@@ -33,10 +33,10 @@ One lead stands on this claim, open. The off-stem census weld
 identifies the end class this claim minimizes with the object the
 wallk backward-walk census certifies — same map, same words, same
 carry — observes that every defect word begins with letter 1 and
-so sits off both census stems, and reads the census floor and
-exact minima onto the defect family verbatim, with the F1
-translation into coset-segment coordinates and the honest
-localization of the still-missing repulsion to large window
-offsets. Its recorded upgrade path runs through verification of
+so sits off both census stems, and reads the census floor onto the
+defect family verbatim and the exact off-stem odd minima as floors
+for its odd values, with the F1 translation of the f = 1 slice into
+coset-segment coordinates and the localization of the still-missing
+repulsion to large window offsets. Its recorded upgrade path runs through verification of
 the census row, a corollary card in this family's coordinates,
 and a re-aimed fixed-conductor census.

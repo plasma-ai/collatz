@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:21:47Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/wall/wallb/connector/prepayment_ledger_l331/doors
@@ -17,13 +17,14 @@ updated: 2026-09-05T00:54:50Z
 [[research/wall/wallb/connector/prepayment_ledger_l331/_index|..]]
 
 [[research/wall/wallb/connector/prepayment_ledger_l331/doors/fixed_shift_universality/_index|fixed_shift_universality/]]: Open door: the structure of Theorem FS's constant as the shift
-varies. The constancy is proved for every fixed integer shift by
-one congruence; the spectrum question is which shifts read DEEP
-constants — at the (19, 30) ladder the deep readers in a sweep to
-s = 10^4 are exactly s == 7 mod 16, the 2-adic approximants of
-the core rational a/(4b), and only s = 7 reads 29. Reopen
-condition: a mechanism candidate for an m-reading shift family
-beyond fixed integers; a longer sweep alone is worthless.
+varies. The constancy is proved at the (19, 30) ladder for every
+fixed integer shift by one congruence; the spectrum question is
+which shifts read DEEP constants — at the (19, 30) ladder the
+deep readers in a sweep to s = 10^4 are exactly s == 7 mod 16,
+the 2-adic approximants of the core rational a/(4b), and only
+s = 7 reads 29. Reopen condition: a mechanism candidate for an
+m-reading shift family beyond fixed integers; a longer sweep
+alone is worthless.
 
 [[research/wall/wallb/connector/prepayment_ledger_l331/doors/s6_residency_reader/_index|s6_residency_reader/]]: Open door: the staged admission protocol for a residency-reading
 instrument (an s6) built on the cell-core rational shift menu

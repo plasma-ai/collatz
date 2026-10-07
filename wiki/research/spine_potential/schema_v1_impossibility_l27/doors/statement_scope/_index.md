@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T12:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:35Z
 ---
 
 # research/spine_potential/schema_v1_impossibility_l27/doors/statement_scope
@@ -45,7 +45,7 @@ proof step, not a fragile convention -- but any future restatement of
 L27 that collapses the two parts back into one line reopens this door
 immediately.
 
-**Machine leg.** `evidence/main.py` (scope leg) checks the generalized
+**Machine leg.** L27's `evidence/main.py` (scope leg) checks the generalized
 reading directly: at several rational alphas including alpha < 1 and
 alpha > 1, the alpha-adapted obligation fails at every sampled member of
 the all-ones classes -- shallow members included -- with the gauge

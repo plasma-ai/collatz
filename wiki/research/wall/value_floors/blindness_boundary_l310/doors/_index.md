@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:19:05Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/wall/value_floors/blindness_boundary_l310/doors
@@ -22,9 +22,9 @@ functionals of unbounded horizon (class A), whose coast-cone
 sector is exactly the lag sequence. The gate sequence ran to
 completion -- counting readers died (L311), value readers split
 (L312), and the segment-exchange closure (L471) collapsed
-everything above the lag multiset -- so the hunt space above
-the ledger is closed and the live question moved to L312's
-integral upper wall. Walled.
+everything above the lag multiset at the cap-2 corridor floor
+-- so the hunt space above the ledger is closed and the live
+question moved to L312's integral upper wall. Walled.
 
 [[research/wall/value_floors/blindness_boundary_l310/doors/column_verdict_pricing/_index|column_verdict_pricing/]]: Independent re-derivation of the two consumed column-blindness
 verdicts scoping L310's class-C kill: (1) coast rows are

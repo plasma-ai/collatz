@@ -1,14 +1,14 @@
 ---
 name: research/g2_divergence/cyc/corner_reduction_theorem_l239/doors
 desc: |
-  Doors on L239: the general-m fence-sharpness angle recorded on
+  Doors on L239: the general-m fence-sharpness angle drawn from
   _proof.md Remark 2 (dormant) -- the form-(c) bit-80 fence holds
   exactly for m <= 107 and any generalization must respect the
   boundary.
 tags: []
 sources: []
 created: 2026-07-23T23:27:10Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:26:28Z
 ---
 
 # research/g2_divergence/cyc/corner_reduction_theorem_l239/doors

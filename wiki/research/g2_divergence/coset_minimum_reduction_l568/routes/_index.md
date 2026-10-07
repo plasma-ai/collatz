@@ -2,7 +2,8 @@
 name: research/g2_divergence/coset_minimum_reduction_l568/routes
 desc: |
   Routes on the coset-minimum reduction: researched approaches to
-  the missing windowed lower bound at S-unit conductors.
+  the missing windowed lower bound at S-unit conductors and to the
+  inventory theorem the conditional reduction assumes.
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
@@ -132,5 +133,8 @@ gate awaits the quantified macro-step encoding lemma.
 
 ***
 
-Routes here target the reduction's single missing object — the
-windowed coset-minimum lower bound — through its recorded openers.
+Routes here target the reduction's two missing objects through their
+recorded openers: the windowed coset-minimum lower bound, and the
+inventory theorem L568's conditional reduction assumes (the
+deep-stratum self-lift, full-class inventory and non-lift cover
+routes work on the latter).

@@ -27,7 +27,7 @@ statement: |
   exactly, and no current result bounds the normalized collapse.
 status: open
 created: 2026-07-29T21:45:00Z
-updated: 2026-10-07T20:29:39Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse
@@ -120,8 +120,10 @@ configuration on its cyclic necklace, D_j does not divide rho(w') --
 uniform over every letter-valid site for j >= 7 (the adjacent carries
 coalesce to one binomial defect before the Wronskian; frames T/H
 close it), definition-first checks at j = 3,4,5,6 in both census
-conventions. Discharges bar item 6 at candidate; non-author audit
-outstanding.
+conventions. Discharges bar item 6 at candidate; a non-author
+re-verification reproduced the mathematics and returned
+refuted-as-stated on the exit contract alone (pre-adjudication,
+contract repaired); bar item 7's audit stays open.
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/renewal_reach|renewal_reach]]: Candidate proof (tier 0): on a low-digit run (a_i <= 2) following a
 renewal digit a_{r+1} >= 3, (W2) holds via ONE application of L328

@@ -3,7 +3,7 @@ name: research/wall/wallb/d1/reentry_toll_l322/doors/build_heads_p6
 desc: |
   Open door: the second-germ consumption read (the build-heads P6
   cell). Does a consumption battery of L333's type, extended to
-  sign-reads, type this claim's v_2(x + 7) corridor pricing as a
+  the second germ, type this claim's v_2(x + 7) corridor pricing as a
   legitimate sign-read (CONSUMING) or as blind? The companion
   supercritical-sign cell (P5) was typed CONSUMING on its source
   claims, a verdict never confirmed on this claim (settled with
@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T03:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:34Z
 ---
 
 # research/wall/wallb/d1/reentry_toll_l322/doors/build_heads_p6
@@ -27,7 +27,7 @@ sign-variant under transport: an instrument that prices the corridor
 is reading the sign of the affine constant. The consumption question
 that follows -- recorded here as the build-heads P6 cell -- is
 whether a consumption battery of the type L333 established, extended
-to sign-reads, TYPES this claim's second-germ pricing as a
+to the second germ, TYPES this claim's second-germ pricing as a
 legitimate sign-read.
 
 **Target.** Run the extended consumption battery against the s5
@@ -50,7 +50,7 @@ write it variously COVARIANT-PAIR / CONSUMING / MIXED -- the same
 substance; pick one value and apply it uniformly).
 
 **Program.** A fresh driver per the battery convention: it cites the
-committed battery evidence at its bytes, claims only its own printed
+committed battery evidence by path, claims only its own printed
 checks, and lands the transport-status typing alongside the P6
 verdict rather than leaving it to a later pass.
 

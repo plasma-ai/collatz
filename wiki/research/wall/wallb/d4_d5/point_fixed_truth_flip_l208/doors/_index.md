@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:02:31Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/wall/wallb/d4_d5/point_fixed_truth_flip_l208/doors
@@ -19,7 +19,8 @@ updated: 2026-09-05T00:54:50Z
 [[research/wall/wallb/d4_d5/point_fixed_truth_flip_l208/doors/sign_consuming_label/_index|sign_consuming_label/]]: Dormant door: whether this row's sigma-variant truth-flip with
 forced-orbit consequence takes the sign-consuming label. The
 adjudication is the countersign call of the coordinate
-formalism's owner, not of this row; the row consumes the point
+formalism's owner (L234 sec 6 files this exhibit sign-consuming
+NOT ESTABLISHED), not of this row; the row consumes the point
 coordinate only. The flip-atom rows L255-L258 are the program
 that would price the label either way.
 

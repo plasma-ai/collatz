@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g0_cycles/marf_checker_benchmarks_l179
@@ -24,7 +24,8 @@ nu2_native_termination (open: positive use of the certificate
 language, a tuple-mode prover generalizing the ad-hoc GCD route
 to the shift-and-add algorithm family) and basin_certificates
 (walled by L167 transported to the twin: the class cannot
-express basin descent even where it is true, and a language
+express basin descent, its refusals independent of whether
+descent holds above the audited range [1, 136], and a language
 that could would carry the open conjecture's own strength).
 
 ***

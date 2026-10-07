@@ -1,18 +1,18 @@
 ---
 name: research/g0_cycles/w92_window_l229
 desc: |
-  Emptying the m = 92 corner window below the brute-force floor. Target:
-  the residue statement (M92)/(M92+) -- no admissible corner word
-  realizes a cycle with minimum in the window; closing arguments must
-  use Delta > 0. Dormant reformulation: (M92) as emptiness of a product
-  of per-prime zero-bin and block-constraint automata, hinging on
-  block-granularity regularity of the residual word-class; leads supply
-  its halves, a first test at p = 17218217, and a match with L568's
-  coset-minimum event.
+  Emptying the m = 92 corner window without the brute-force floor raise
+  to X*. Target: the residue statement (M92)/(M92+) -- no admissible
+  corner word realizes a cycle with minimum in the window; closing
+  arguments must use Delta > 0. Dormant reformulation: (M92) as
+  emptiness of a product of per-prime zero-bin and block-constraint
+  automata, hinging on block-granularity regularity of the residual
+  word-class; leads supply its halves, a first test at p = 17218217,
+  and a match with L568's coset-minimum event.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g0_cycles/w92_window_l229
@@ -30,7 +30,7 @@ whether the residual word-class is regular at block granularity.
 deviation-multiset regularity through L120's displacement ball),
 the block residue automaton (the product automaton's residue half
 exists as L59(c) + L531's Lemma T), the zero-bin census layers
-(the door's missing layers now exist in the corpus; first test at
+(the door's missing layers exist in the corpus; first test at
 p = 17218217), the m92 windowed event (one repulsion mechanism
 serves both (M92) and L568's center gate), and the assembly of
 those entries into one finite, gated, per-prime program.

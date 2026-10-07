@@ -4,14 +4,15 @@ desc: |
   Exploration around L183's repair of Hercher's Theorem 21. The one
   door asks whether the printed Theorem 21 statement is true despite
   its unjustified proof step: Theorem 21' gives an incomparable width
-  (tighter at large m2, looser at m2 = 2), so the repair neither
-  proves nor refutes the printed formula, and the question is dormant
-  because every published consumer is covered by Theorem 21' at its
-  own parameters.
+  (tighter at every measured calibration round, looser at m2 = 2), so
+  the repair neither proves nor refutes the printed formula, and the
+  question is dormant because every published consumer is covered by
+  Theorem 21' (Corollary 24 row 3 at its certified 4.6403e18, not the
+  JIS print's 4.68e18).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:19:00Z
 ---
 
 # research/g0_cycles/hercher_thm21_repair_l183

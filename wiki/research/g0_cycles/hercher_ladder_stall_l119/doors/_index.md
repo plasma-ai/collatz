@@ -47,9 +47,12 @@ refinement changes it.
 
 ***
 
-The stall leaves the m >= 92 window open at any fixed floor; these
-doors carry the three routes past it. The formalization door
-hardens what is already proved into a floor-conditional kernel
-theorem; the margin door records why the analytic route is dead;
-the integrality door is the surviving amplifier shape, with the
-sign duty every candidate input must discharge.
+At the floor 2^71 - 1 the ladder stalls at m = 92, and any fixed
+floor leaves every large m open (L119's part E prices each further
+m at a verified floor of bit-length ~0.66 m); these doors carry the
+three routes past it. The formalization door hardens what is
+already proved into a floor-conditional kernel theorem; the margin
+door records why the uniform-in-m margin route is dead (an m-aware
+margin bound is a separate ask, L116's N2 door); the integrality
+door is the surviving amplifier shape, with the sign duty every
+candidate input must discharge.

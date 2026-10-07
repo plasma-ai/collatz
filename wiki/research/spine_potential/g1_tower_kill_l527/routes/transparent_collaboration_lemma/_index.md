@@ -4,15 +4,16 @@ desc: |
   The multi-slot exit-law system scalarizes exactly: per cell, one
   fibered scalar Strassmann instance controls all collaborative
   zeroing, pivot forced into one class mod 2^{(L+D-a_1)-3}.
-  Collaboration is provably transparent (relocates the root, never
-  creates, destroys, splits, or amortizes capacity). Probed at scale,
+  Collaboration is transparent by a five-line candidate proof, tier 0
+  (relocates the root, never creates, destroys, splits, or amortizes
+  capacity). Probed at scale,
   zero violations. Carries the typing-rule obstruction package (no
   resultant eliminant; no global 2-adic position-channel extension).
 tags: []
 sources: []
 status: open
 created: 2026-07-31T16:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:18:08Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/transparent_collaboration_lemma

@@ -6,14 +6,15 @@ desc: |
   the UNIQUE dip forced at the terminal step at depth the rotation's
   one-sided record {c E_n} = delta_n(c-1), interior dips excluded with
   margin > 2. Substrate for the budget-weighted Sturmian cocycle
-  (growth constant proved) and the Z/p omission fiber probe.
-  Companions: avg deviation >= 112.9779 at the corner window,
+  (toy-probed; its growth-constant enclosure failed its bar) and the
+  Z/p omission fiber probe.
+  Companions: avg deviation >= 112.9778 at the corner window,
   Var(d) >= 1/12 - o(1). Lead language.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T13:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:19:09Z
 ---
 
 # research/g0_cycles/t_equals_f_l371/routes/beatty_ballot_rigidity
@@ -74,8 +75,10 @@ stated:
    the one-bit slack); h_E = -1 is forced.
 3. **The record inequality (resonance).** c = theta/(theta - 1) is a
    GL_2(Z) image of theta = log2(3), so their continued fractions share
-   a tail. Three exact facts, machine-verified: the even-step counts of
-   the Delta > 0 cells are exactly the convergent denominators of c
+   a tail. Three exact facts, machine-checked (no evidence script is
+   retained; the certified leg is item (i) of the section below): the
+   even-step counts of the Delta > 0 cells are exactly the convergent
+   denominators of c
    (E_n = q'_{n-1}, checked n = 1..45); the terminal slack is the
    rotation's own record, {c E_n} = delta_n(c-1) exactly (verified at
    the corner to 28 digits); and min_{j<E_n} {cj} = delta_n(c-1) +
@@ -97,9 +100,10 @@ teeth at word level.
   terms, with the corner window's B_A <= 1.5339169160...:
   avg_j d_j >= log_{3/2}(E/B_A) >= 112.977881 -- a strict strengthening
   of the recorded max-form corollary (max >= mean), equivalently the
-  whole word is odd-front-loaded by >= 112.98 time-units per even step
-  ON AVERAGE. Sign-honest: the twin cycle {5,7} saturates its own
-  twin-Jensen with equality.
+  whole word is odd-front-loaded by more than 112.977 time-units per
+  even step ON AVERAGE (not >= 112.98: the bound is 112.97788...).
+  Sign-honest: the twin cycle {5,7} saturates its own twin-Jensen with
+  equality.
 - **Variance floor (anti-concentration)**: for any admissible word,
   Var_j(d_j) >= 1/12 - O(D_E) (D_E the discrepancy of {cj}) -- the
   integer parts cannot cancel the forced fractional-part spread
@@ -138,7 +142,7 @@ contains cell (n-2)'s as its renormalization prefix), and the Z/p
 omission fiber probe (the demanded residue evolves along ballot paths
 by an affine skew product on Z/p driven by the same Sturmian base --
 "reach misses the residue" = non-surjectivity of the ballot-constrained
-path image). Both consumers are now toy-probed on this substrate, exact
+path image). Both consumers have been toy-probed on this substrate, exact
 arithmetic throughout: the CF-block renormalization identity
 (P_n = P_{n-2} P_{n-1}^{a_n} on the standard-word transfer products)
 passed
@@ -186,8 +190,9 @@ monotone certificate;
 [[theory/g0_cycles/L575_corner_deviation_gap_fence/_index|L575]](iii) -- no
 word family proposed (the law constrains ALL candidate words;
 coordinates are complementary to L575's letter-position caps:
-h_1 = s_1 - 2 in [0, 70] under the proved s_1 <= 72 cap -- no
-conflict); the corner_window bar -- score ZERO by construction, not an
+h_1 = s_1 - 2 in [0, 70] under L575's s_1 <= 72 cap, which is proved
+for cycles whose minimum lies in the corner window -- no conflict);
+the corner_window bar -- score ZERO by construction, not an
 instrument, stated per the L573/L574 precedent; christoffel_extremality
 (dead row) -- one-sided best-approximation records only, no
 Christoffel/extremal-word import; q_deformation (dead row) -- no

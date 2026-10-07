@@ -4,12 +4,14 @@ desc: |
   Observations on the shared break ledger, one per directory. Four
   aim at the demand rate law — the two-completion pin, the
   re-anchoring nexus, the cross-break rate mint, and
-  one_purchase_both_horns — beside the carry/refill instruments
-  (cofactor law, refill-occupancy drift, seam-refill depth production,
-  carry handoff, least-representative floors, record-margin
-  separation) and the dead lanes (schedule-level insufficiency,
-  uniform flat-run law, tao-decay instrument). Author-recorded
-  (tier 0).
+  one_purchase_both_horns — beside the carry/refill instruments and
+  designs (cofactor law, refill-occupancy drift, seam-refill depth
+  production, carry handoff, least-representative floors,
+  record-margin separation, prepaid agreement ledger, one injection
+  in two dresses, quantized record improvement) and the dead lanes
+  and bars (schedule-level insufficiency, uniform flat-run law,
+  tao-decay instrument, finite-modulus closure wall).
+  Author-recorded (tier 0).
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
@@ -167,37 +169,38 @@ reading (d, m), never the schedule alone.
 ***
 
 Of this folder's seventeen leads, four aim at the named missing object —
-the two-completion pin, the re-anchoring nexus, the cross-break rate
-mint, and one-purchase-both-horns — and the paragraphs below map that
-object's roads. The two-completion pin records the 3-adic road: the results are
-landed rows, L561's clause (e) is the exact dictionary between their
-power-of-three-conductor coset minima and the 2-power-modulus
-representatives this claim's self-tuning demand names, and one
-conductor-growing proper-segment floor mod 3^n would transport across it
-into the missing rate law — the demand_rate_law door paid from the other
-completion; what would sharpen it to a route is the conversion written as
-one lemma and checked on the realized break census. The re-anchoring nexus
-records the boundary road: the same missing object is filed on both sides
-of the theory/wall/g1_tower boundary un-cross-wired (L521's re-anchored
-deficit-window recurrence, L242's carrier priced afresh at each start,
-L304's exhibit-grade premise d1l5_1), and one re-anchored-window rate law
-minted in this claim's slot discharges all four filings and pays L527's
-break_ledger_rate door; what would sharpen it to a route is the
-cross-wiring recorded as labeled edges. The cross-break rate mint records
-the composition of the nexus with the break-crossing engine: the rate law
-written once in this claim's slot, consuming L521's [d2] price and L380's
-ND rate/atlas as instruments and carrying L351's twin-flow recursion as
-its cross-break transport, so that L527's two needs land as one filing;
-what would sharpen it to a route is the carry-match probe, checking
-whether L379's Mersenne carry 2^v - 1 appears as the shifted carry sum
-S_y(r) - 2^k S_x(r) on L379's realized break census (the all-deep
-witnesses x_0 = 3, 23, 39, 5631), a verified match welding the two
-candidates. One-purchase-both-horns records the synthesis over both: five
-links — the joint family e -> rep_{3^n}(2^{-e}) unifying the break
+the two-completion pin, the re-anchoring nexus, the cross-break rate mint,
+and one-purchase-both-horns — and the rest of this paragraph maps that
+object's roads. The two-completion pin records the 3-adic road: the 3-adic
+results (L548, L557, L561) are landed rows, L561's clause (e) is the exact
+dictionary between their power-of-three-conductor coset minima and the
+2-power-modulus representatives this claim's self-tuning demand names, and
+one conductor-growing proper-segment floor mod 3^n would transport across
+it into the missing rate law — the demand_rate_law door paid from the
+other completion; what would sharpen it to a route is the conversion
+written as one lemma and checked on the realized break census. The
+re-anchoring nexus records the boundary road: the same missing object is
+filed on both sides of the theory/wall/g1_tower boundary un-cross-wired
+(L521's re-anchored deficit-window recurrence, L242's carrier priced
+afresh at each start, L304's exhibit-grade premise d1l5_1), and one
+re-anchored-window rate law minted in this claim's slot discharges all
+four filings (those three and this claim's own demand_rate_law door) and
+pays L527's break_ledger_rate door; what would sharpen it to a route is
+the cross-wiring recorded as labeled edges. The cross-break rate mint
+records the composition of the nexus with the break-crossing engine: the
+rate law written once in this claim's slot, consuming L521's [d2] price
+and L380's ND rate/atlas as instruments and carrying L351's twin-flow
+recursion as its cross-break transport, so that L527's two needs land as
+one filing; what would sharpen it to a route is the carry-match probe,
+checking whether L379's Mersenne carry 2^v - 1 appears as the shifted
+carry sum S_y(r) - 2^k S_x(r) on L379's realized break census (the
+all-deep witnesses x_0 = 3, 23, 39, 5631), a verified match welding the
+two candidates. One-purchase-both-horns records the synthesis over both:
+five links — the joint family e -> rep_{3^n}(2^{-e}) unifying the break
 targets with the kernel minima, L564's certified census as the floor
 generator, the pin as the converter, the rate law minted in this claim's
 slot, L351's twin-flow recursion as the candidate break crossing — chain
-so that one windowed repulsion increment at power-of-three conductors
-pays both horns of L529 with a G0 bonus riding L379's fenced caps; what
-would sharpen it to a route is the joint-family statement machine-checked
-at small conductors and filed as its own claim.
+so that one windowed repulsion increment at power-of-three conductors pays
+both horns of L529 with a G0 bonus riding L379's fenced caps; what would
+sharpen it to a route is the joint-family statement machine-checked at
+small conductors and filed as its own claim.

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:02:57Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:20:56Z
 ---
 
 # research/g0_cycles/q7_ladder_anatomy_l136/doors
@@ -36,7 +36,9 @@ The one lane the no-go does not touch.
 ***
 
 The Part E witness theorem proves the published per-m input family
-cannot exclude any m >= 92 at the published floor, and that its
-escapes are exactly this pair. Each door records one escape with its
-status and cost; the pairing itself (no third escape) is Part D's
-monotone-weakening chain plus the witness construction.
+cannot exclude any m >= 92 at the published floor (X_0 = 695 * 2^60,
+the journal floor L183 attributes; the held arXiv v3 prints
+704 * 2^60), and that its escapes are exactly this pair. Each door
+records one escape with its status and cost; the pairing itself (no
+third escape) is Part D's monotone-weakening chain plus the witness
+construction.

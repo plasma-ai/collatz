@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T18:40:17Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T21:16:46Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes/within_budget_transfer
@@ -29,7 +29,8 @@ claim of record.
 `E_t <= j`, the word probability `2^{-E_t}` equals the uniform-`B_j` frequency
 up to `±1` per word, and the budget edge sits at `t* = j/log2 3 = 0.631 j`.
 On that exact iid frame a supermartingale tilt at the confined walk's drift
-(`I(0) = 0.079319` bits/step, tilt parameter `theta* = 0.43803`) gives the
+(`I(0) = 0.079319` bits/step, tilt parameter `theta* = 0.43803`) gives,
+author-recorded and not yet written up (the first step below), the
 unconditional class bound `N_class(j) <= 2^{0.94996 j + O(log j)}`, the dip
 channel handled by L341(vii). Any positive per-step cost suffices against the
 `j^{-4}` target at large `j`, and `0.94996 < 1` is exponential room.
@@ -47,7 +48,7 @@ Fitted confinement rates measured over ranges beyond `t*` sit in the
 drift-to-floor crossover and understate the asymptotic cost
 (`I(0) + 6.60/K^2`).
 
-**Sign-site.** The tilt is taken around the drift `log2 3 - 1` of the genuine
+**Sign-site.** The tilt is taken around the drift `log2 3 - 2` of the genuine
 valuation cocycle under the uniform 2-adic digit law — input the
 constant-stride ghost (L34, tier 1) lacks; the twin analog is census-layer and not
 fatal for a divergence-financing count.

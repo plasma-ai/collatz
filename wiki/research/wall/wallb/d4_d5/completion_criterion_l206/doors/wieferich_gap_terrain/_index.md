@@ -5,14 +5,14 @@ desc: |
   confinement -- it can live only over Wieferich-type bases
   (w_p >= 2). Decided at the two known 2-Wieferich primes by L210
   (collapse at p, sweep-restored attainment at p^2, no gap
-  exhibited); the remaining prime-power cells close at L251 under
-  the known-primes fence. Open exactly as far as unknown Wieferich
-  primes are.
+  exhibited); the remaining prime-power cells over both close at
+  L251, and the known-primes fence carries the closure to every
+  p < 2^64. Open exactly as far as unknown Wieferich primes are.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T03:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:14:56Z
 ---
 
 # research/wall/wallb/d4_d5/completion_criterion_l206/doors/wieferich_gap_terrain
@@ -37,10 +37,12 @@ one emptiness) -- no gap cell appears. The remaining cells over
 p^k, k >= 2 are closed by
 [[theory/wall/wallb/d4_d5/L251_stabilization_terrain_closure/_index|L251]]'s
 stabilization theorem:
-attain-or-empty at every (p^k, r) for both known primes. Every
-closure inherits the external known-primes fence: no third
-2-Wieferich prime is known (none below 2^64), and that bound is
-consumed as a fence, never as a non-existence theorem.
+attain-or-empty at every (p^k, r) for both known primes. These
+decisions are theorems at 1093 and 3511; their reach beyond those
+two primes rests on the external known-primes fence: no third
+2-Wieferich prime is known (none below 2^64), so the closure covers
+every odd prime power with p < 2^64, and that bound is consumed as
+a fence, never as a non-existence theorem.
 
 **Why the door stays open.** The confinement is a theorem; the
 emptiness of the confined region is not. A new Wieferich prime

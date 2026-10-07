@@ -3,11 +3,13 @@ name: research/g0_cycles/necklace_gcd_package_l337/leads
 desc: |
   Leads of L337: the perpetuity/quasimorphism direction -- the
   Kesten perpetuity at the E[A] = 1 boundary whose twin primitive
-  is -X in law, forcing sign-seeing instruments into bounded
-  cohomology, with the (rho, D) package and its Wronskian as the
-  Collatz analog of the Rademacher/Dedekind reciprocity data --
-  and two literature leads serving that direction's instrument
-  need: Fukuhara symbol reconstruction and Rolli syllable weights.
+  is -X in law, forcing sign-seeing instruments to be
+  cone-sensitive (quasimorphisms, bounded cohomology), with the
+  (rho, D) package and its Wronskian as the Collatz analog of the
+  Rademacher/Dedekind reciprocity data and its direct D-sign
+  Rademacher transfer dead as a bounded coboundary -- and two
+  literature leads serving that direction's instrument need:
+  Fukuhara symbol reconstruction and Rolli syllable weights.
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
@@ -47,8 +49,9 @@ work is rho/cone-dependent weights. Tier-0 context.
 Three leads stand on this claim. The perpetuity/quasimorphism
 direction -- the mechanism-level refutation of every
 stationary/generic instrument at the sign-site, the Rademacher
-precedent, and the reading of the (rho, D) package as reciprocity
-data for a candidate quasimorphism on the word monoid -- files
+precedent, the reading of the (rho, D) package as reciprocity
+data for a candidate quasimorphism on the word monoid, and the
+settled death of the direct D-sign Rademacher transfer -- files
 beside the dead Hecke-Mahler route: the grave's obstruction prices
 the CF-lane consumer, not this instrument category. The other two
 are literature service to that direction. The Fukuhara

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T13:28:23Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:14:38Z
 ---
 
 # research/wall/wallb/d2_d3/chain_ledger_repair_l559/leads/fixed_threshold_r_extension
@@ -24,11 +24,13 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Where it points.** L559 pins each committed exhibit at the minimum of its
-\(r\) validity points, and records that the seven committed chains all stop
-below \(2^{85}\). That inventory bound is a property of the *committed fixture*,
-not of the construction: the constructor's ladder wrapper seeds its chain end at
-a hardcoded \(2^{60}+6\), so every committed exhibit necessarily terminates just
-above \(2^{60}\). Driving the same backward construction from a chain end near
+\(r\) validity points, and records that those seven minima all lie below
+\(2^{85}\). That inventory bound is a property of the *committed fixture*,
+not of the construction: the constructor's ladder wrapper starts its chain-end
+search at a hardcoded \(2^{60}+6\) and steps upward only on failure (the
+committed end \(z=1351079888211148762\), about \(1.17\cdot2^{60}\), is its
+eleventh step), so every committed exhibit terminates just above \(2^{60}\).
+Driving the same backward construction from a chain end near
 \(2^{100}\) produces both-ends-shallow chains immediately, with every horizon
 link verifying.
 
@@ -39,8 +41,11 @@ Two structural facts emerge, and the second is the one worth chasing:
    integer* for every \(r\ge2\), and \(M'_1=2M'_2\) exactly. The reason is
    visible in the constructor: the final doubling is applied only at the last
    backward stage, so \(x_2,\dots,x_r\) stay odd and \(x_r\) is always the one
-   odd predecessor of \(z\), independent of how many further stages are placed
-   above it.
+   odd predecessor of \(z\) that the first stage builds, independent of how many
+   further stages are placed above it — unless a later stage falls back to
+   replacing its head by \(4^{b}\) times itself, which would raise \(x_r\); the
+   committed and probed minima show no such bump at \(x_r\), and the
+   explanation does not show that \(x_r\) is the minimum.
 2. **Therefore length is free.** Because \(M'_r\) does not move with \(r\),
    lengthening a chain sharpens the budget \(\delta\le\operatorname{osc}
    (\gamma)/r\) while the admissible threshold \(n_0\le M'_r\) stays put. Budget

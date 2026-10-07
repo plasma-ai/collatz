@@ -34,8 +34,10 @@ reads Applegate-Lagarias I's minorant-vector tree-search method as a
 counting-rung mechanism outside the format L149's rung-five fence
 measures -- no advanced-term truncation toll anywhere in it -- with a
 printed depth-30 exponent (0.654717, tier-0 float) strictly above the
-corpus's best certified rung (41/64 = 0.640625), consumable by the
-two-line Step 4' this claim's standing prose pre-authorizes for every
-new rung. What would sharpen it is its recorded upgrade: an in-tree
+corpus's best certified rung (41/64 = 0.640625); once re-derived
+exactly, such a rung would be consumed by the two-line Step 4', which
+L81's floor-agnostic bridge (L81 _proof.md, Remark 1) admits for every
+rung with the same quantifiers, as this claim's standing records.
+What would sharpen it is its recorded upgrade: an in-tree
 exact-rational re-derivation of a tree-search rung at the L149
 interface, filed as its own counting claim.

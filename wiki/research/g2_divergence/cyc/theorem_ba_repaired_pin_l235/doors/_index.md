@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:29:51Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:26:52Z
 ---
 
 # research/g2_divergence/cyc/theorem_ba_repaired_pin_l235/doors
@@ -29,6 +29,6 @@ per-block lower bound on k_b can follow from the sum alone.
 
 ***
 
-Two doors, both recorded from the claim's own honesty ledger: the
-attack angle on the load-bearing best-approximation repair, and the
-walled extension past the all-upper hypothesis.
+Two doors, both named on the claim card: the attack angle on the
+load-bearing best-approximation repair, and the walled extension past the
+all-upper hypothesis.

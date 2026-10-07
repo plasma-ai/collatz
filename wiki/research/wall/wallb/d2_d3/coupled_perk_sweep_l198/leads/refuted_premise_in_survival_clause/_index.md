@@ -1,17 +1,17 @@
 ---
 name: research/wall/wallb/d2_d3/coupled_perk_sweep_l198/leads/refuted_premise_in_survival_clause
 desc: |
-  L198's c = 1 survival clause locates its satisfiability inside "the
+  L198's c = 1 survival clause located its satisfiability inside "the
   forced alpha = 0 cone (L301)", and L301 is refuted. The cone itself
   survives — L558 re-derives alpha = 0 on a fixed JUMP_X1 constancy
   class — so the observation is about which row the clause points at,
-  not about whether the cone exists.
+  not about whether the cone exists; the gloss now names L558.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T13:30:00Z
-updated: 2026-10-07T20:07:56Z
+updated: 2026-10-07T21:14:38Z
 ---
 
 # research/wall/wallb/d2_d3/coupled_perk_sweep_l198/leads/refuted_premise_in_survival_clause
@@ -21,10 +21,13 @@ updated: 2026-10-07T20:07:56Z
 ***
 
 **Observation (tier 0; awaiting a filing and standing decision).** L198's
-statement, in its `c = 1` clause, reads: "SURVIVAL holds along the coupled
+statement, in its `c = 1` clause, read: "SURVIVAL holds along the coupled
 sequence inside the forced alpha = 0 cone (L301): the survival side is an
 EXISTENCE (satisfiability) claim, not a validity theorem". The pointed-at row
-L301 is `refuted`. The sibling kill row
+L301 is `refuted`. On 2026-10-07 that gloss was amended on
+[[theory/wall/wallb/d2_d3/L198_coupled_perk_sweep/_index|L198]] to "(L301,
+refuted as stated; the forcing is part (ii) of its successor L558)", and its
+Scope paragraph says the same. The sibling kill row
 [[theory/wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]], whose
 consumption rides `depends_on` edges to the live L558/L559
 re-derivations rather than to L301, carries no `standing:` mark;
@@ -40,7 +43,7 @@ frozen, giving the pure-alpha row `alpha(L3-1) <= 0`, and JUMP_X gives
 carries row-for-row the same inequalities L301 listed
 (`alpha = 0`, `B1 >= 0`, `B0 >= 0`, and the beta pair conditional on
 `B1 = 0`). So the object L198's clause quantifies over still exists and is
-unchanged; what is stale is the citation, not the mathematics.
+unchanged; what was stale was the citation, not the mathematics.
 
 **What would settle it.** Two questions, both for standing custody rather than
 for a prover:
@@ -55,7 +58,8 @@ for a prover:
    question for the maintainers, not this lead's.
 2. If the answer is no, is the citation still worth redirecting to a live row
    that carries the same cone, so that a reader of L198 alone is not sent to a
-   refuted card?
+   refuted card? The 2026-10-07 amendment answers this: the gloss now marks
+   L301 refuted as stated and names L558's part (ii) as the forcing.
 
 **Scope.** This lead asserts nothing about L198's mathematical content, which
 this observation does not touch, and it proposes no `standing:` change: the

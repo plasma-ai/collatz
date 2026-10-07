@@ -8,11 +8,11 @@ desc: |
   below 1 drops the corridor channel from the spray residual (measured
   ~0.876); and push the max-dwell census past j = 4096 to test the
   ~3^{-k} exceedance tail and state the coupling conjecture that
-  closes hover via L335.
+  would close hover via L335.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:28:24Z
 ---
 
 # research/g2_divergence/div/two_sided_cylinder_calculus_l338

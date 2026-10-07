@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:39Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/loop_charge_duality
@@ -34,12 +34,13 @@ strictly decreasing at every odd point. No well-foundedness is demanded
 of `W`, no uniform decrease margin, no codomain restriction beyond the
 reals -- the certificate direction is elementary (sum the decrements
 around a putative loop), and the converse construction needs no ordinal
-machinery (a two-way elementary argument is recorded in the survey
-provenance; a mechanical check verified both directions on finite
-ranges, with forest evidence showing zero violations of the construction
-on `[3, 1e6]`). The codomain-free form matters: the equivalence never
-needed `R`'s completeness, so the search space below is genuinely the
-stated one.
+machinery (a two-way elementary argument, a mechanical check of both
+directions on finite ranges, and forest evidence showing zero
+violations of the construction on `[3, 1e6]` are reported from the
+route's survey; none is retained in the tree, so these facts are
+unverifiable here until the mint below retains them). The
+codomain-free form matters: the equivalence never needed `R`'s
+completeness, so the search space below is genuinely the stated one.
 
 ## Why this re-opens closed-looking ground
 
@@ -50,8 +51,9 @@ certificate families with LOCAL reads, uniform margins, or bounded
 2-adic depth. The duality's quantifier shape -- vanishing margins,
 non-well-founded values, unbounded reads -- is exactly the one shape
 those kills do not reach: L167's own scoping is real-valued and
-margin-uniform. Two measured facts sharpen the surviving search space:
-the linear span of climb-ladder reads is EMPTY (any linear combination
+margin-uniform. A measured fact, reported from the same survey and not
+retained in the tree, sharpens the surviving search space: the linear
+span of climb-ladder reads is EMPTY (any linear combination
 `log2 x + sum c_i f_i` over the ladder's read family is infeasible --
 measured by box realization on 315/320 boxes), so a surviving `W` must
 be NONLINEAR in every such read family -- thresholds, records,
@@ -79,8 +81,8 @@ it lands the route is two open problems -- its standing rests on the
 bridge.
 After the mint, the route's product is the re-opened certificate search
 in the stated quantifier shape, with the six-fence design package
-recorded in the survey provenance as the search's pre-registered kill
-tests.
+reported from the route's survey (not retained in the tree) as the
+search's pre-registered kill tests.
 
 ## Posed sub-problem
 

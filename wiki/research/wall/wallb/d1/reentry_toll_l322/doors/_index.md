@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:04:37Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/wall/wallb/d1/reentry_toll_l322/doors
@@ -18,7 +18,7 @@ updated: 2026-09-07T06:00:46Z
 
 [[research/wall/wallb/d1/reentry_toll_l322/doors/build_heads_p6/_index|build_heads_p6/]]: Open door: the second-germ consumption read (the build-heads P6
 cell). Does a consumption battery of L333's type, extended to
-sign-reads, type this claim's v_2(x + 7) corridor pricing as a
+the second germ, type this claim's v_2(x + 7) corridor pricing as a
 legitimate sign-read (CONSUMING) or as blind? The companion
 supercritical-sign cell (P5) was typed CONSUMING on its source
 claims, a verdict never confirmed on this claim (settled with

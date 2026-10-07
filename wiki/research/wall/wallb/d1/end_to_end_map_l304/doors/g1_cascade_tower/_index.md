@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:41Z
 ---
 
 # research/wall/wallb/d1/end_to_end_map_l304/doors/g1_cascade_tower
@@ -19,9 +19,10 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-The first divergence horn. AF quantifies it wherever the pd
-density dips below 1/L3 — linear depth growth at rate (8/5) L3 eps N
-— but where the liminf density stays at or above 1/L3 the rate clause
+The first divergence horn (L3 = log2 3 throughout, not a claim id).
+AF quantifies it wherever the pd density dips to 1/L3 - eps or
+below — depth growth of (8/5) L3 eps N less an O(log N) correction —
+but where the liminf density stays at or above 1/L3 the rate clause
 is vacuous, and what remains is the deep-top sub-face: checkpoint
 depths diverging at top density. The scoping record (the d1l5_1
 premise, exhibit grade: anchored eps-dip windows on divergent orbits

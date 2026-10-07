@@ -7,12 +7,12 @@ desc: |
   anchor-clearance reduction restating H1 on the clearance, the
   effective irrationality measure for log2(3) and the horizons it
   fences, the recycling and bounded-bank exclusions, and the
-  tape-infinitude form. Open: the divergent-side demand rate law and the
-  recycling funnel's composition.
+  tape-infinitude form. Open, among many doors: the divergent-side
+  demand rate law and the recycling funnel's composition.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g1_tower
@@ -29,13 +29,14 @@ reset branch to recur with logarithmic gap on clearance > V
 stretches.
 
 [[research/g1_tower/arrival_depth_atlas_ii_l305/_index|arrival_depth_atlas_ii_l305/]]: Approaches built on L305's exact run/depth census of deep arrivals:
-whether the census's two unexecuted kill shapes -- the (v, m)
-moving-window pinch and the ch-1 price-gap push -- can now be
-carried out using L328's certified u = 1 kill line (threshold
-2^295), the mantissa ledger's DL-5 repulsion, and the run-ledger
-family L265/L266. The live question is whether they close the
-bounded-mantissa/u = 1 face or only move its fences; nothing here
-asserts a kill.
+whether the atlas's two unexecuted kill shapes -- the (v, m)
+moving-window pinch and the ch-1 price-gap push -- can be carried
+out using L328's u = 1 kill line (threshold 2^295, certified as
+arithmetic under the u = 1 depth-reduction formula, which L328
+does not certify), the mantissa ledger's DL-5 repulsion, and the
+run-ledger family L265/L266. The live question is whether they
+close the bounded-mantissa/u = 1 face or only move its fences;
+nothing here asserts a kill.
 
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/_index|bounded_bank_sunit_exclusion_l580/]]: Approaches around L580's finiteness of low-bank hops and bridges on
 divergent orbits: making the ineffective Evertse import quantitative
@@ -67,14 +68,15 @@ depth-drop bit is walled so it is not re-derived.
 [[research/g1_tower/consecutive_germ_empty_l378/_index|consecutive_germ_empty_l378/]]: Approaches around L378's zero law for consecutive germ returns:
 extending it to deeper thresholds w >= 3 for all mantissas
 (F_W-FIXED-POINT-FREE, a one-variable fixed-point question
-F_w(m) = m, certified empty for m < 2^31 at w in {3, 4} and
-m < 2^20 at w = 5, open beyond), and the walled attempt to extend
-it to long-range germ returns, where per-return Diophantine floors
-bound only a rate (X^{-1/2}) and cannot give emptiness against
-growing words.
+F_w(m) = m, recorded empty in the earlier record for m < 2^31 at
+w in {3, 4} and m < 2^20 at w = 5, re-checked by this tree's
+evidence for m < 2^16, open beyond), and the walled attempt to
+extend it to long-range germ returns, where per-return Diophantine
+floors bound only a rate (X^{-1/2}) and cannot give emptiness
+against growing words.
 
 [[research/g1_tower/recycling_funnel_l427/_index|recycling_funnel_l427/]]: Approaches around L427's reduction of G1's return side to
-fiber-threading: its own gap (leg (b)'s discreteness glue and the
+fiber-threading plus (t1): its own gap (leg (b)'s discreteness glue and the
 hypothesis reconciliation), what survives above the fences, and four
 routes into L427(b)'s sparse-recurrence territory -- depth ceilings
 for bounded-bank hops, the equal-mantissa face, a threshold moving
@@ -119,20 +121,20 @@ verification.
 [[research/g1_tower/theorem_nd_l380/_index|theorem_nd_l380/]]: What stays open around THEOREM ND and the deep-top price atlas: the
 integrality residual (the arrival-mantissa face every atlas mechanism
 bounds but none kills; general-cycle closure on the deep top routes
-through it), the twin per-pair naked rate beyond Dd <= 2 (a corner
-realized at Dd = 3; probably a true wall for any sign-blind closure),
-and an unprobed lead: the twin all-tight equality cell (d, m) = (2, 1)
-is the 3n-1 cycle {5, 7, 10} at which d1's tight-cell corridor
-saturates.
+through it), the twin per-pair naked rate beyond Dd <= 2 (violated
+at Dd = 3 by a recorded witness, so the Dd <= 2 scope is sharp; any
+closure of the corner must consume the twin sign), and an unprobed
+lead: the twin all-tight equality cell (d, m) = (2, 1) is the 3n-1
+cycle {5, 7, 10} at which d1's tight-cell corridor saturates.
 
 [[research/g1_tower/u1_residual_collapse_l377/_index|u1_residual_collapse_l377/]]: What survives the u = 1 residual collapse below any census cutoff,
 and how to kill each survivor: the 178 free census rows at the 2^71
-floor (dwell rigidity at one exact quantized target per row), the
-307 depth-taxed rows (reachability of start anchors of forced depth
-x_0 >= 2^{1+tax}), and returns with O beyond the census cutoff,
-where only the measure envelopes speak and the exponent-2 Dirichlet
-quality is the wall. A dormant door records what the reopened
-collapse route demanded.
+floor below O = 10^12 (dwell rigidity at one exact quantized target
+per row), the 307 depth-taxed rows (reachability of start anchors
+of forced depth d_A > tax, so x_0 >= 2^{1+tax}), and returns with
+O beyond the census cutoff, where only the measure envelopes speak
+and the exponent-2 Dirichlet quality is the wall. A dormant door
+records what the reopened collapse route demanded.
 
 [[research/g1_tower/u2_collar_l381/_index|u2_collar_l381/]]: Closing the u != 1 face the collar leaves open. The fiber-threading
 residual — escape through fresh ratios at their own exceptional
@@ -148,8 +150,9 @@ off-fiber K5 route on the late H1 stream.
 The g1_tower collection attacks the tower horn G1, that no divergent orbit has
 checkpoint depths tending to infinity along pd times: orbits read on the anchor
 stream, the anchor-clearance reduction, the effective irrationality measure for
-log2(3) and the recycling and bounded-bank exclusions. Its live doors are the
-divergent-side demand rate law and the composition of the recycling funnel.
+log2(3) and the recycling and bounded-bank exclusions. Its live doors include
+the divergent-side demand rate law and the composition of the recycling funnel;
+each collection below records its own further open and walled doors.
 
 The attack material for the area's open kill target,
 [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] (the tower kill), lives

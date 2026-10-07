@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:27:12Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:27:26Z
 ---
 
 # research/g2_divergence/div/taut_crash_absorption_l271/doors
@@ -49,5 +49,8 @@ ghost's representation but can never produce c = +1 infeasibility.
 ***
 
 The four doors record the named next-row families mined from the LP
-program's closure, each with its exact margin and honest limitation;
-see the claim index and row_form.md for how they were priced.
+program's closure, each with its honest limitation and, where one was
+computed, its exact margin (the BS-4 cadence door was never priced);
+see [[theory/g2_divergence/div/L271_taut_crash_absorption/_index|L271]]
+and its [[theory/g2_divergence/div/L271_taut_crash_absorption/row_form|row form]]
+for how the others were priced.

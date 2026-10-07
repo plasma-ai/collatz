@@ -4,7 +4,8 @@ desc: |
   Approaches around L581's supercritical-count escape on cofinally
   W-tame divergent tails. The band-form route sharpens the limsup to a
   full limit on the increment band T_{W+1} \ T_W with L326(iii) used
-  once, pending an independent pass. The H2-cap door (the DIV face
+  once; an independent pass beside it found no refuting defect, and
+  it awaits its mint as a claim. The H2-cap door (the DIV face
   without FLOOR) is retired: its object family is empty once L683 and
   L325(e) hold. The leads wall the diagonal-exposure cost species,
   prove the anchored Z-floor plus-only at depth >= 3, and find the
@@ -12,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:27:41Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581

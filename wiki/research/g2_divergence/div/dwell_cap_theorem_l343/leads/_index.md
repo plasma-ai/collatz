@@ -28,7 +28,9 @@ Author-recorded observation about the corpus's own citation structure.
 One lead stands on this claim, open: the corset-chain dependency hub — three
 displayed `div` rows (L533, L547, and, twice over, L534) consume this row's
 clauses (a), (b), and (c) inside their own discharge arguments, so the chain's
-verification cost concentrates here: one independent pass on this row lifts the
-citation cap on all three consumers at once, and no amount of work on the three
-lifts it. The lead is a citation-graph observation only — it names no approach
-to proving the row and asserts nothing about its truth.
+verification cost concentrates here: one independent pass on this row lifts
+L343's citation cap on all three consumers at once, and no amount of work on the
+three lifts it. L534 also consumes L533(a), so it stays capped by L533's own
+standing (tier 0) after such a pass. The lead is a citation-graph observation
+only — it names no approach to proving the row and asserts nothing about its
+truth.

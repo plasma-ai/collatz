@@ -2,9 +2,9 @@
 name: research/g2_divergence/carry_deep_sat_reduction_l396/doors
 desc: |
   The carrier's two owed items as doors: the fresh pass on the
-  forced-structure legs (F1)/(F2) -- three-line arguments that put
-  a fully recorded-tier chain under the SAT half -- and the
-  survivor-class gate with its two fundable slots.
+  forced-structure legs (F1)/(F2) -- (F1) argued on the card, (F2)
+  with no argument in the tree -- and the survivor-class gate with
+  its two fundable slots.
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
@@ -31,8 +31,12 @@ against the class, not against R_S alone.
 ***
 
 Two doors, both cheap relative to the face: the forced-structure
-pass is verification of recorded three-line arguments; the
-survivor gate is statement design over the corrected census. The
-four residual gaps of the CARRY face live on
+pass is a fresh pass on (F1)'s written-out argument and an argument
+for (F2), which has none in the tree; the survivor gate is statement
+design over the census as the source record corrects it (D(6) = 6,
+in the card's open part). The four named obligations of the
+conditional CARRY template live on
 [[research/g2_divergence/carry_four_gap_reduction_l566/doors/_index|L566's
-doors]], not here -- this claim only carries the split they ride.
+doors]], not here -- an exhaustive residual of the face is not
+claimed there, and L566 shares this claim's depth split by classical
+logic and consumes none of its results.

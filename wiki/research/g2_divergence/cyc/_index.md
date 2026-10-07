@@ -2,16 +2,19 @@
 name: research/g2_divergence/cyc
 desc: |
   The cyc family, the cycle face B_cyc of the bad-set split B = B_div
-  union B_cyc: the repaired best-approximation pin (Theorem BA) and the
-  exact firing map for minimal cycle counts, the corner reduction
-  theorem, the corner duties at both signs, and the one-bit window form
-  reducing the Diophantine content of a corner cycle to a single bit. It
-  complements g0_cycles, which owns the cycle equation itself; open is
-  carrying the band-by-band exclusion above the corner.
+  union B_cyc: the repaired best-approximation pin (Theorem BA) and its
+  exact firing map over the number m of cycle minima, the both-signs
+  block duty and the corner reduction theorem at the m = 92 corner
+  cell, and the one-bit window form, which conditionally cuts the
+  corner's analytic slack to a single bit. It complements g0_cycles,
+  which owns the cycle equation itself. Every recorded door is dormant
+  or walled; open is the cycle question itself from m = 92, the least
+  open minima count, on, since none of these results removes a wedge
+  cell.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g2_divergence/cyc
@@ -28,7 +31,7 @@ door records where a hostile reading of the fence would push.
 
 [[research/g2_divergence/cyc/corner_reduction_theorem_l239/_index|corner_reduction_theorem_l239/]]: How L239's corner reduction generalizes beyond m = 92: the form-(c)
 bit-80 fence is sharp at m = 107 (certified 107 < 2^80 Lambda < 108),
-so a reading that runs the reduction at bit 80 for every m fails for
+so a reading that runs form (c) at bit 80 for every m fails for
 108 <= m <= 127, and any general-m family of these reductions must
 carry the fence boundary and the ceil(log2 m) threshold jump at
 powers of two in its statement. One recorded door, dormant; the
@@ -56,14 +59,19 @@ strong best-approximation step (Theorem BA) that repairs the
 per-block chaining can be refuted or weakened to q <= q_n (the gap is
 real, since the chaining applies the inequality at k_b anywhere in
 [q_n, q_{n+1}); dormant), and whether the chaining extends to
-sign-mixed block words (walled: blocks with Lambda_1 ~ -Lambda_2 can
-share the approximation depth while each k_b stays small, so no
-per-block bound follows from the sum).
+sign-mixed block words (walled by prose judgment: blocks with
+Lambda_1 ~ -Lambda_2 can share the approximation depth while each
+k_b stays small, so no per-block bound follows from the sum).
 
 ***
 
 The cyc family treats the cycle face of the bad-set split: the repaired
-best-approximation pin, the corner reduction theorem and the one-bit window form
-reducing a corner cycle's Diophantine content to a single bit. It complements
-g0_cycles, which owns the cycle equation itself; the live door is carrying the
-band-by-band exclusion above the corner.
+best-approximation pin and its firing map, which exclude only the all-upper word
+class; the both-signs block duty and the corner reduction theorem at the m = 92
+corner cell; and the one-bit window form, which, conditional on C2 + C7 + C8 +
+Theorem 21', cuts the corner's analytic slack to a single bit. It complements
+g0_cycles, which owns the cycle equation itself. Every door recorded here is
+dormant or walled. What stays open is the cycle question itself from m = 92,
+the least open minima count, on: the corner cell remains open as L239's
+word-realization statement, and the firing map prices the all-upper word class
+row by row without removing a wedge cell.

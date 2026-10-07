@@ -35,5 +35,5 @@ asserts the crude base is best.
 One open door and one dormant door. The open door is the claim's own
 gap made a program: clause (e) proves the forcing, the door records the
 two-sided characterization of the missing ingredient and the proved
-failures of every cheaper substitute. The dormant door is a refinement
+failures of the cheaper substitutes on record. The dormant door is a refinement
 of the word bound's constants, kept shut until a consumer prices them.

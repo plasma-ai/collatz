@@ -5,13 +5,15 @@ desc: |
   full-period minimum is the constant 4: the mod-9 localization is an
   equality, so a full period's value set is conductor-free and the open
   proper-segment question is where the inverse-cube orbit visits its
-  small values, not which values occur; Konyagin-Shparlinski
-  character-sum bounds confine any conductor-growing floor to short
-  windows. Author-recorded leads; the claim's warrants live in theory.
+  small values, not which values occur; long-window character-sum
+  bounds at q = 3^n (Korobov 1972; the lead cites the
+  Konyagin-Shparlinski tract, not held) confine any conductor-growing
+  floor to short windows. Author-recorded leads; the claim's warrants
+  live in theory.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g2_divergence/coset_segment_dichotomy_l561
@@ -23,9 +25,10 @@ coset modulo 3^n -- the mod-9 localization is an equality, not an
 inclusion, so a full period's value set is completely pinned and
 conductor-free, and what stays open for proper segments is the
 order of visitation, never which values occur; and the
-Konyagin-Shparlinski long-window law, the literature cap on
-where a proper-segment floor can live.  Tier-0 by construction;
-one directory per idea.
+long-window character-sum law at q = 3^n (cited to the
+Konyagin-Shparlinski tract, not held; Korobov 1972 is the held
+source), the literature cap on where a proper-segment floor can
+live.  Tier-0 by construction; one directory per idea.
 
 ***
 

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-13T04:54:26Z
-updated: 2026-09-13T04:54:26Z
+updated: 2026-10-07T21:22:21Z
 ---
 
 # research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/scalability_selection/resolution_bounds
@@ -241,15 +241,19 @@ The construction works for any finite interval. It refutes an inference
 from Haar mass alone, not a property of the actual L620 alpha event.
 
 Likewise Haar measure zero does not imply an empty exceptional set.
-L620's proof-end sentence interpreting zero survival mass as eventual
-killing of every phase is not consumed here; that universal conclusion
-is not in its repaired four-part statement. The finite-band roadmap needs
+The universal Scope gloss once closing L620's proof, which read zero
+survival mass as eventual killing of every phase, is not consumed here.
+The whole-statement examination of 2026-09-12 reports it refuted as
+stated, it is not in the repaired four-part statement, and the proof's
+Scope was rewritten on 2026-09-17 to say that neither Haar statement is
+about every phase. The finite-band roadmap needs
 exact occupied tails and a certified complement. No complexity law or
 larger corner exclusion follows from the model bounds in this note.
 
 ## Band geometry and the cost of imposed residue roots
 
-For height `2^h` and band r define
+For height `2^h` and band r, with L369's certified band edges
+`b_r=floor(T'(1+(2/3)^r))`, define
 
     l_r = max(f,b_(r+1)),   u_r = min(f+2^h,b_r),
     N_(r,h) = floor((u_r+1)/2^(r+1))-floor((l_r+1)/2^(r+1))

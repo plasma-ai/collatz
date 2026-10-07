@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:30Z
 ---
 
 # research/wall/wallb/d1/dip_ledger_l291/doors/dip_dichotomy
@@ -34,9 +34,11 @@ events, dip-interior deferral, deep anchors — not in whether.
 
 The door is the dichotomy itself: neither side is known for any
 divergent orbit, and no claim is filed that either side is
-realizable. Bounding the dip profile (any B, any tail) closes the
-frequency question through DL2c; exhibiting unbounded dips would
-force the mass-or-depth machinery to unbounded scale. The pointwise
+realizable. Bounding the dip profile (any B, any tail) yields DL2's
+explicit event recurrence, and through DL2c a frequency floor on
+stretches where pd depths stay <= C (a capped regime itself open on
+divergent tails); exhibiting unbounded dips would force the
+mass-or-depth machinery to unbounded scale. The pointwise
 form of this split — one exact integer compare per anchor and
 level, with the two dipped refinements in exact integers — is
 [[theory/wall/wallb/d1/L292_three_roads/_index|L292]]'s clean-or-dipped

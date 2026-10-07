@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:41Z
 ---
 
 # research/wall/wallb/d1/end_to_end_map_l304/doors/g0_cycles
@@ -24,8 +24,9 @@ G-div. The potential machinery of this row says nothing about it: on
 a nontrivial cycle Phi is periodic, its minima recur forever, and the
 windowed-descent interface fails at them by construction — so no
 supply of (W, Phi, m) closes the lemma without a separate cycle
-argument. External enumeration floors (verified elsewhere, cited
-never tree-verified) fence the search space from below; raising them
-is procurement, not tree work. What would close this door: a cycle
-impossibility theorem at q = 3 — nothing in this lane approaches
-one.
+argument. External enumeration floors (published computations,
+never verified in this tree) fence the search space from below; the
+cycle chapter [[theory/g0_cycles/_index|G0]] carries the cycle
+question and its machinery, and raising those floors is not work this
+lane does. What would close this door: a cycle impossibility theorem
+at q = 3 — nothing in this lane approaches one.

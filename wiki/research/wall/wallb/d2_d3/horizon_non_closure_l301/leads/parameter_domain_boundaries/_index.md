@@ -5,13 +5,14 @@ desc: |
   groundwork: the JUMP_X1 constancy classes C(eps, v) omit exactly
   0 and 1, so they partition Z \ {0,1} (still covering the whole
   admissible domain t >= 2), and the JUMP_X endpoint-4 formula
-  requires odd t >= 3 (at t = 1 the x-1 endpoint read vanishes).
+  requires odd t >= 3 (at t = 1 the x-1 form vanishes at the
+  endpoint, so its read nu2(0) is undefined).
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T13:05:08Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:14:18Z
 ---
 
 # research/wall/wallb/d2_d3/horizon_non_closure_l301/leads/parameter_domain_boundaries
@@ -47,7 +48,8 @@ Separately, JUMP_X with
 \(z=(2^{t+1}-1)/3\), \(x_0=2z\), has the advertised length-\(t\) word
 \(01 0^{t-2}\), endpoint 4, and increment vector \((1,0,0,0,0)\) only for
 odd \(t\ge3\). At \(t=1\), the start is 2 and the one-step endpoint is 1;
-the \(x-1\) endpoint read is zero and hence outside the MARF read domain.
+the form \(x-1\) vanishes there, so its read \(\nu_2(0)\) is undefined and
+the window lies outside the MARF read domain.
 
 **What it rests on.** The two displayed arguments are self-contained and
 two lines each. Machine corroboration lives in L558's evidence leg: the

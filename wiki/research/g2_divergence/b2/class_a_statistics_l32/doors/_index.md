@@ -2,9 +2,9 @@
 name: research/g2_divergence/b2/class_a_statistics_l32/doors
 desc: |
   Doors of L32: the walled C2-slack allocation attack (spend Ax3's
-  full N^(1/2) budget on heavy words -- dies against the fixed-depth
-  counting and Ax3's own depth restriction) and the dormant
-  sharper-constants program (rate toward D(11/20 || 1/2), dip
+  full N^(1/2) budget on heavy words -- dies against the proof's
+  counting at fixed depth and at its depth k* ~ 0.35 log2 N) and the
+  dormant sharper-constants program (rate toward D(11/20 || 1/2), dip
   exponent toward log 3 / log 4).
 tags: []
 sources: []

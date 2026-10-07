@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g2_divergence/b1
@@ -29,8 +29,8 @@ mechanization, find two of the cycle-root door's three routes in
 Applegate-Lagarias 1995, and compose them into one program.
 
 [[research/g2_divergence/b1/b_floor_theta4_l191/_index|b_floor_theta4_l191/]]: Ways to lift L191's certified bad-set floor exponent 41/64, which any
-root-uniform predecessor-counting rung raises through the same Step 4'
-substitution. The congruence-cover ladder's k >= 5 tail is fenced at
+higher root-uniform predecessor-counting rung lifts through the same
+Step 4' substitution. The congruence-cover ladder's k >= 5 tail is fenced at
 L149, so the one lead reads Applegate-Lagarias 1995's tree-search
 method (minorant vectors on pruned depth-k trees plus a Chernoff
 bound, no truncation loss) as a rung mechanism outside that fence; its
@@ -43,8 +43,8 @@ bound plus a +1-specific excursion-control invariant; the
 residue-class/scaled-cutoff route and the annealed Kesten tree bound
 are dead. Leads test non-realization instruments (Furstenberg slicing,
 Erdos ternary digits) after choice and compactness arguments failed,
-and import the Applegate-Lagarias majorant as the missing alien-tree
-upper bound.
+and read the Applegate-Lagarias majorant as unprobed machinery for the
+within-window alien-tree bound, the excursion wall untouched.
 
 [[research/g2_divergence/b1/bs4_excursion_profile_l192/_index|bs4_excursion_profile_l192/]]: Inputs for running L192's excursion demand -- every divergent Syracuse
 orbit needs max_{j<p} R_j > p^(5/6)/(4.947 x_0) for all p -- against
@@ -60,9 +60,10 @@ necessary only; passing it admits nothing.
 sterility rule, and upper-face counting alone cannot certify a
 predecessor floor above 51/128. The one door tried to reread the
 displayed generating function f as the friendliest placement and
-rebracket a lower pessimal floor; exact certificates refute it and its
-f_min successor recipe, leaving a closed attack. Successor questions
-live at L161 and L173.
+rebracket a lower pessimal floor; the realization lemma and exact
+certificates refute it and its f_min successor recipe, leaving a closed
+attack. The successor claims are L161, refuted as stated, and L173,
+which repackages L161's surviving certificate layer.
 
 [[research/g2_divergence/b1/kl_ladder_rung3_l148/_index|kl_ladder_rung3_l148/]]: Raising L148's k = 3 predecessor floor exponent 149/256. The open door
 keeps the advanced s = 1 term the certificate truncates: the
@@ -78,16 +79,17 @@ door seeks an empirical control exercising Lemma F activations at
 shifts s > 21 of smax = 54, the rung's one stated verification
 limitation. The other weighs a k = 5 rung: mechanical from the k = 4
 template, but certified increments decay x0.366 per rung while the
-truncation gap grows ~x1.7 per level, so the truncated format may have
-a finite supremum -- measure the k = 5 and k = 6 frontiers in floats
-before building.
+certified-vs-gamma_k gap grew 0.0147 -> 0.0292 -> 0.0485 per level, so
+the truncated format may have a finite supremum -- measure the k = 5
+and k = 6 frontiers in floats before building.
 
 [[research/g2_divergence/b1/power_law_size_floor_l81/_index|power_law_size_floor_l81/]]: Strengthening L81's bad-set size floor N_B(x) >= (1/4)
 (x/(3m+1))^(9/40), which any root-uniform predecessor floor lifts
 through the same floor-agnostic mod-3 bridge. The theta_ladder door
 consumes sharper rungs (L104 at 27/64, up to L191 at 41/64); the
-density_clash door aims at theta -> 1, where a size floor would
-contradict the zero-density inventory, and is fenced by the covariance
+density_clash door aims at theta -> 1 (positive lower density of B),
+which would clash only with a zero-density ceiling on B -- itself
+open, the gap L9 leaves -- and is fenced by the covariance
 obstruction and the two-track witness, with excursion control the
 named +1-specific candidate input.
 
@@ -98,13 +100,15 @@ advanced term, and the rationalization margin -- all below the
 untruncated k = 2 supremum ~0.4366. The finer-class-systems door
 removes the structural min-over-lifts loss by tracking classes at
 deeper 3-adic levels; its k = 3 and k = 4 systems became L148 and
-L149; k >= 5 gives diminishing returns.
+L149; the unbuilt k >= 5 systems are projected to give diminishing
+returns.
 
 [[research/g2_divergence/b1/residue_cutoff_route_nogo_l54/_index|residue_cutoff_route_nogo_l54/]]: After L54's no-go against residue-class/scaled-cutoff upper bounds on
 predecessor-tree membership, one door develops the surviving route: a
 within-window bound plus an excursion-control invariant taming the
-~0.40 of membership that escapes the cutoff, necessarily +1-specific
-and relabeling-aware, in L10's drift language. Also open: whether a
+~0.40 of membership that escapes the cutoff, +1-specific (sign-blind
+certificates fail at measured scales) and relabeling-aware, in L10's
+drift language. Also open: whether a
 non-conjugate fake can tune the escape constant, and whether this
 fence, L53's covariance, and L49's two-track witness are faces of one
 missing invariant.
@@ -112,19 +116,20 @@ missing invariant.
 [[research/g2_divergence/b1/root_uniform_predecessor_pressure_l40/_index|root_uniform_predecessor_pressure_l40/]]: Ways past L40's root-uniform predecessor floor at exponent 9/40. One
 door inventories the proof's undercounts (worst-case exponent
 charging, sterile rays and even nodes, single-level counting); its
-class-tracked branch became the ladder rungs L52/L148/L149, and only a
-two-dimensional ray-mass count could still move theta. The
-literature-transfer door would import Krasikov-Lagarias 2003's 0.84
-exponent via Pred_T subset Pred_C at the cost of an ineffective
-threshold and a T-cycle exclusion.
+class-tracked branch became the ladder rungs L52/L148/L149, and of
+its remaining directions only a two-dimensional ray-mass count could
+move theta. The literature-transfer door would import
+Krasikov-Lagarias 2003's 0.84 exponent via Pred_T subset Pred_C at
+the cost of an ineffective threshold (Theorem 6.1) or, at the
+effective level (Theorem 2.2), a T-cycle target exclusion.
 
 [[research/g2_divergence/b1/sharpened_power_floor_l104/_index|sharpened_power_floor_l104/]]: Ways to lift L104's bad-set floor exponent 27/64 further through the
 same floor-agnostic bridge from L81. The one door records what a next
 rung takes: inside the k = 2 class-system architecture only
 ~0.013-0.015 of exponent remains (a float-grade measurement; a rung
 like 55/128 is plausibly certifiable), so a material lift needs a k =
-3 architecture -- which the ladder rungs L148 and L149 later supplied,
-consumed at L190 and L191.
+3 architecture -- which the ladder rung L148 later supplied, with
+L149 at k = 4 above it, consumed at L190 and L191.
 
 ***
 

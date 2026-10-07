@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-17T20:07:56Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g0_cycles
@@ -35,7 +35,8 @@ collapse, whose open residue is depth existence at Cond_3-failing
 levels; the BCZ/subspace gcd-upper-bound recasting; the
 certificate-prime route, impractical by the saturation law; and
 leads reading the two-defect residue and g2_divergence's
-coset-minimum gate as one 4-term S-unit family.
+coset-minimum gate as one 4-term S-unit family, a premise the
+two-defect door records as unsupported.
 
 [[research/g0_cycles/c1_kernel_l375/_index|c1_kernel_l375/]]: L375 is proved and kernel-declared but tier 0 (no independent
 fidelity audit is retained), so this collection holds no open
@@ -59,9 +60,9 @@ also serving L271's basin bounds and an L19 census clause.
 92 corner cell. The one lead derives the residue x == 3 (mod 4) for
 every odd window element of an orbit closing at the cell from clause
 (i) at k = 2 alone, with no minimality hypothesis, so the class
-enumeration over x == 3 (mod 4) prefixes loses no cycle element, not
-only no minimum. Its novelty against the literature is unassessed;
-author-recorded only.
+enumeration over x == 3 (mod 4) prefixes loses no window element of a
+cycle at the cell, not only no minimum. Its novelty against the
+literature is unassessed; author-recorded only.
 
 [[research/g0_cycles/corner_slice_2e58_l369/_index|corner_slice_2e58_l369/]]: Corner-cell exclusion interfaces: L369's candidate partition and
 certificate coverage, L620's conditional firing rule and finite-band
@@ -79,22 +80,25 @@ integers, L5's real relaxation barrier does not apply. No such input
 exists yet.
 
 [[research/g0_cycles/deficit_ledger_trichotomy_l531/_index|deficit_ledger_trichotomy_l531/]]: Feeding L531's survivor trichotomy a real population. One lead pairs
-it with L369's corner-slice census via L120's block-move algebra: its
-single moves are the translate directions, so a band's first-order
-candidates should factor into translate families decided
+it with L369's corner-slice census: a band's first-order candidates
+should factor into two-block translate families decided
 family-at-a-time mod p (empty, everything, or one class mod
-ord_p(2/3)). What would advance it is a worked family kill on one
-certified census band; no kill fraction is assumed; the all-survive
-branch is realized at the banked primes.
+ord_p(2/3)), with L120's block-move algebra as the proposed
+classifier -- not one-to-one, since an L120 single move shifts one
+even step while a translate step moves whole separators. What would
+advance it is a worked family kill on one certified census band; no
+kill fraction is assumed; the all-survive branch is realized at the
+banked primes.
 
 [[research/g0_cycles/degree2_quadratic_alias_verdict_l282/_index|degree2_quadratic_alias_verdict_l282/]]: The one open direction past L282's verdict: its death of degree-2
-certificates holds only relative to the pre-registered recession
-family basis. Making it absolute needs either a completeness theorem
-for the registered rows (every bar-beating degree-2 candidate violates
-some registered family) or a candidate that beats the linear Farkas
-bar on all registered rows yet fails on a realized window, which would
-name the missing family. Dormant until a consumer needs absolute
-death.
+certificates is stated as relative to the pre-registered recession
+family basis, and the door seeks absolute death. Of its two named
+routes, a separating candidate (beating the linear Farkas bar on all
+registered rows yet failing on a realized window) cannot exist once
+L282 holds, and a completeness theorem for the registered rows has a
+role only once the gap is located: L282's proof calls those rows
+necessary rows of the true program. The gap needs restating before
+either route applies. Dormant until a consumer needs absolute death.
 
 [[research/g0_cycles/difference_lattice_autocorrelation_l135/_index|difference_lattice_autocorrelation_l135/]]: Where L135's dictionary stops. Ascent control is the open door: a
 bound log_2 A <= f(m, K), f sublinear in K/m, would collapse the
@@ -116,10 +120,10 @@ per-ray valuations (L76) instead.
 past m = 184 is provably equivalent to killing the m = 92 corner
 window W92*, whose shadow the 184 sector is. Closing the hover branch
 needs a norm floor about 66 bits stronger than the unconditional one
-at the corner; hover content persists only at doubled corners (T = F).
-Extending the certified atlas past m = 112 is compute with named
-hazards (per-rung v-box, >= 256 fractional bits, real-window versus
-integer-live counts).
+at the corner; hover content concentrates at the doubled corners of
+successive continued-fraction generations. Extending the certified
+atlas past m = 112 is compute with named hazards (per-rung v-box,
+>= 256 fractional bits, real-window versus integer-live counts).
 
 [[research/g0_cycles/face_b_idempotent_types_l168/_index|face_b_idempotent_types_l168/]]: What survives of Face-B after L168 refutes its orbit-uniform form. The
 single-orbit version (no nonneg-drift idempotent type realized with
@@ -142,10 +146,11 @@ law, and Theta alone, saturating there.
 [[research/g0_cycles/hercher_thm21_repair_l183/_index|hercher_thm21_repair_l183/]]: Exploration around L183's repair of Hercher's Theorem 21. The one
 door asks whether the printed Theorem 21 statement is true despite
 its unjustified proof step: Theorem 21' gives an incomparable width
-(tighter at large m2, looser at m2 = 2), so the repair neither
-proves nor refutes the printed formula, and the question is dormant
-because every published consumer is covered by Theorem 21' at its
-own parameters.
+(tighter at every measured calibration round, looser at m2 = 2), so
+the repair neither proves nor refutes the printed formula, and the
+question is dormant because every published consumer is covered by
+Theorem 21' (Corollary 24 row 3 at its certified 4.6403e18, not the
+JIS print's 4.68e18).
 
 [[research/g0_cycles/joint_local_blindness_l118/_index|joint_local_blindness_l118/]]: Where a profile constraint on realizable minima can still live after
 L118's blindness verdict: the Archimedean, identity, and
@@ -168,11 +173,12 @@ the same two-binade calculus.
 [[research/g0_cycles/m92_free_kills_l374/_index|m92_free_kills_l374/]]: What L374's kills, ladders, and FIFO instrument leave open. The
 m = 94 wide cells at spine 2 do not close: three k <= 2 residual
 cells (~1.56e21 points) with measured power-law certification tails
-(alpha ~ 0.31); the two known ways through are return-time
-inequalities at m >= 94 or a verified floor at 2^74 - 1 (every
-X*_j(94) < 2^74 - 1, exact). The negative-sector classification is
-measured for k <= 30 but unproved k-uniformly: step-2 states with
-s = 0, u >= 3 at k >= 15 remain unclassified.
+(alpha ~ 0.31, measured at five cells); the two known ways through
+are return-time inequalities at m >= 94 or a verified floor at
+2^74 - 1 (every X*_j(94) < 2^74 - 1, exact). The negative-sector
+closures are measured for k = 3..30 (j = 2, m = 93) but no
+k-uniform classification is proved: step-2 states with s = 0,
+u >= 3 at k >= 15 remain unclassified.
 
 [[research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/_index|m92_sparse_comb_conductor_sieve_l573/]]: Obstructions to extending L573's conductor-sieve kill (prime
 p = 17218217) within the m = 92 corner cell. Delta = 2^A - 3^K has
@@ -202,12 +208,15 @@ conjugates the matrix family at every odd c to the c = +1 family.
 
 [[research/g0_cycles/necklace_gcd_package_l337/_index|necklace_gcd_package_l337/]]: L337's (rho, D) package has one open direction: the fair shortcut
 recursion is a Kesten perpetuity at E[A] = 1 with twin primitive
--X, which pushes sign-seeing instruments into bounded cohomology
-with the ladder Wronskian as reciprocity data; Fukuhara symbols and
-Rolli weights are literature leads for it. The Hecke-Mahler cocycle
-route is dead: its content is a corollary of L363's deviation-block
-machinery, and L261's open legs need rung availability and
-intercept timing, not coefficient size.
+-X, which pushes sign-seeing instruments to cone-sensitive ones
+(quasimorphisms, bounded cohomology) with the ladder Wronskian as
+reciprocity data; its direct D-sign Rademacher transfer is a
+bounded coboundary, and Fukuhara symbols and Rolli weights are
+literature leads for it. The Hecke-Mahler cocycle route is dead:
+its limit constant is a short corollary of L363's deviation-block
+machinery, and it supplies neither the rung availability nor the
+intercept timing once asked of L261's leg G2'-Z, which L583
+carries with those demands dissolved.
 
 [[research/g0_cycles/ostrowski_anchor_dichotomy_l188/_index|ostrowski_anchor_dichotomy_l188/]]: The open Christoffel-cone door uses L188's digit-band confinement as
 coordinates for the residual +1-cycle class: minimality plus a
@@ -247,12 +256,12 @@ Sturmian-indexed family.
 
 [[research/g0_cycles/rc0_statement_l367/_index|rc0_statement_l367/]]: Approaches to the two fronts RC-0 leaves open: closing the unbalanced
 middle -- words on at least 92 blocks between the dead Hercher end (m
-<= 91) and the dead Christoffel end, with no mechanism uniform in m
-known -- and raising the verified floor from 2^71 to 2^74 - 1,
-retiring the R* singleton, the m = 92 clearing threshold, and the
-all-upper subclass through m = 98. A lead composes that floor raise's
-print provenance, its G0 and G2' consequences, and a kernel-decide
-ladder beneath it.
+<= 91, under the 2^71 floor) and the dead Christoffel end, with no
+mechanism uniform in m known -- and raising the verified floor from
+2^71 to 2^74 - 1, retiring the R* singleton, the m = 92 clearing
+threshold, and the all-upper subclass through m = 98. A lead
+composes that floor raise's print provenance, its G0 and G2'
+consequences, and a kernel-decide ladder beneath it.
 
 [[research/g0_cycles/real_relaxation_barrier_l5/_index|real_relaxation_barrier_l5/]]: Work around the real-relaxation barrier: cycle exclusion from the real
 product identity, a floor, and Archimedean bounds cannot be uniform in
@@ -284,8 +293,8 @@ caps belong to L188.
 integer delta-geometric minima towers, collapsing the ceiling m
 delta^m to m log m; by L118 any kill must consume the closure
 congruence. The two inequality shapes closing the residual window a
-total kill leaves: a superlinear floor K > C m log_2 K, C >= 14.3 (N1;
-known m-growing floors are linear), or an m-aware margin bound (N2;
+total kill leaves: a superlinear floor K > ~14.3 m log_2 K (N1; known
+m-growing floors are linear), or an m-aware margin bound (N2;
 polynomial-type linear-forms bounds reproduce the log_2 K term, so
 constants cannot help).
 
@@ -326,22 +335,23 @@ integrality fails in the member realizing the corner word class. A
 general-d falsifier gate follows.
 
 [[research/g0_cycles/uniform_area2_exclusion_l576/_index|uniform_area2_exclusion_l576/]]: Exploratory material around the uniform area-2 exclusion (open
-claim, candidate proof awaiting audit: no two-defect word at
-convergent level j >= 4 has D_j | rho). Leads here ride the claim's
-staircase machinery (exact integer predicates and finite-level scans)
-as generalization candidates, each with its own runnable evidence.
+claim, candidate proof with one filed audit, ungraded: no two-defect
+word at convergent level j >= 4 has D_j | rho). Leads here ride the
+claim's staircase machinery (exact integer predicates and finite-level
+scans) as generalization candidates, each with its own runnable
+evidence.
 None is currently filed: the area_r staircase-cover lead was promoted
 into L372's area_r_usable_depth_collapse door, which keeps its
 research record whole.
 
-[[research/g0_cycles/w92_window_l229/_index|w92_window_l229/]]: Emptying the m = 92 corner window below the brute-force floor. Target:
-the residue statement (M92)/(M92+) -- no admissible corner word
-realizes a cycle with minimum in the window; closing arguments must
-use Delta > 0. Dormant reformulation: (M92) as emptiness of a product
-of per-prime zero-bin and block-constraint automata, hinging on
-block-granularity regularity of the residual word-class; leads supply
-its halves, a first test at p = 17218217, and a match with L568's
-coset-minimum event.
+[[research/g0_cycles/w92_window_l229/_index|w92_window_l229/]]: Emptying the m = 92 corner window without the brute-force floor raise
+to X*. Target: the residue statement (M92)/(M92+) -- no admissible
+corner word realizes a cycle with minimum in the window; closing
+arguments must use Delta > 0. Dormant reformulation: (M92) as
+emptiness of a product of per-prime zero-bin and block-constraint
+automata, hinging on block-granularity regularity of the residual
+word-class; leads supply its halves, a first test at p = 17218217,
+and a match with L568's coset-minimum event.
 
 ***
 

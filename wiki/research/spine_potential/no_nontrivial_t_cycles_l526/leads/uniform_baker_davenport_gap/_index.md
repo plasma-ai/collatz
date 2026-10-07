@@ -14,7 +14,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-31T16:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:39Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/uniform_baker_davenport_gap
@@ -52,8 +52,10 @@ the containment verdict the reduction was meant to deliver. Measured
 exactly at toys: forward cells (3,7), (4,9), (4,11) carry 32/117/327
 nonzero phases and admit a common positive epsilon at 54/54, 52/53,
 52/53 tested convergents; the inhabited twin (7,11) carries the zero
-phase and fails at every q, with exactly one nonpositive phase — the
-zero — while its other 129 phases each pass per-instance. The twin is
+phase and fails at every q, with exactly one phase nonpositive at
+every tested q — the zero — while its other 129 phases each pass at
+some tested q (up to five phases fail together at the smallest,
+q = 306). The twin is
 answered honestly and the phase is genuinely consumed; what fails is
 the logic: the reduction certifies absence only after absence is
 imported.

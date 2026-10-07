@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:20:00Z
-updated: 2026-10-07T20:08:06Z
+updated: 2026-10-07T21:15:07Z
 ---
 
 # research/wall/wallb/value_law/mu_equality_locus_l243/doors/slack_threshold_law
@@ -39,10 +39,13 @@ turning EQ-CHAR's per-cell table comparison into a one-inequality
 law. L262 (proved, tier 0) settles it in-window in a different form:
 on ladder-defined cells, equality holds iff sigma < sigma_fail(r),
 with sigma_fail(r) = min_u[e_u + B_u(r)] - s(r + 1) the cheapest
-beater entry through a non-leaf anchor preimage u, at every
-r <= 7 and both signs. The threshold is not a monotone per-sign
-schedule; sign enters only through the rung price s = v_2(3 + c)
-and the beater spines. What stays open is the fate of
+beater entry through a non-leaf anchor preimage u, the minimum
+restricted to entries landing on ladder-defined cells, at every
+r <= 7 and both signs (the restriction binds: at c = +1, r = 1 the
+unrestricted entry min 5 = e_5 + B_5(1) lands on a parity-undefined
+cell, and the defined frontier is 10 via u = 85). The threshold is
+not a monotone per-sign schedule; sign enters only through the rung
+price s = v_2(3 + c) and the beater spines. What stays open is the fate of
 sigma_fail(r) beyond r = 7, which reduces to the growth of the
 cheapest INTO-u spines (L262's named residual). Any periodicity
 input must be read at the comparison modulus D_{r+1} =

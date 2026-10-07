@@ -45,8 +45,8 @@ grafting, the sub-floor band) is exact. Open.
 ***
 
 The four doors are the claim's open and walled flanks. The three
-open doors are exactly why Hypothesis MI is filed as a hypothesis:
-MI-1 (the pinned-grammar necessity theorem) and the
+open doors mark where Hypothesis MI stays a hypothesis:
+MI-1 (the pinned-grammar necessity target, not a theorem) and the
 affine-refinement case guard the necessity side, and the cover half
 guards sufficiency. The walled door records why the falsifier leg's
 terminal form is permanent: closing it outright is the cycles half

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads
@@ -408,11 +408,11 @@ tight C*-algebra houses Mori's isometries.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/two_base_exact_evaluation/_index|two_base_exact_evaluation/]]: Open lead: a q-Lucas-style exact-evaluation program for the
 (2,3)-deformed binomial structure of the closure sum, consuming only
-the cell relation. The channelized congruence law survived exact
-probing; the scalar and visible-affine instantiations are falsified
-(47/100 block tests, both exact controls passing). The named
-obstruction every re-entry must control: the 3^l suffix-count
-channel.
+the cell relation. The channelized law (the defining concatenation
+identity) holds exactly; the scalar instantiation fails 47/100 block
+tests with both exact controls passing, and the visible-affine one
+finds no nonidentity stabilizer. The named obstruction every
+re-entry must control: the 3^l suffix-count channel.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/uniform_baker_davenport_gap/_index|uniform_baker_davenport_gap/]]: Closed (refuted): a uniform Baker–Davenport reduction over the admissible
 exponential phase family as the missing containment tool. Circular

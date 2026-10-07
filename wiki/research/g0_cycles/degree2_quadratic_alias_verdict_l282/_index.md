@@ -2,17 +2,18 @@
 name: research/g0_cycles/degree2_quadratic_alias_verdict_l282
 desc: |
   The one open direction past L282's verdict: its death of degree-2
-  certificates holds only relative to the pre-registered recession
-  family basis. Making it absolute needs either a completeness theorem
-  for the registered rows (every bar-beating degree-2 candidate violates
-  some registered family) or a candidate that beats the linear Farkas
-  bar on all registered rows yet fails on a realized window, which would
-  name the missing family. Dormant until a consumer needs absolute
-  death.
+  certificates is stated as relative to the pre-registered recession
+  family basis, and the door seeks absolute death. Of its two named
+  routes, a separating candidate (beating the linear Farkas bar on all
+  registered rows yet failing on a realized window) cannot exist once
+  L282 holds, and a completeness theorem for the registered rows has a
+  role only once the gap is located: L282's proof calls those rows
+  necessary rows of the true program. The gap needs restating before
+  either route applies. Dormant until a consumer needs absolute death.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:20:05Z
 ---
 
 # research/g0_cycles/degree2_quadratic_alias_verdict_l282

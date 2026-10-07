@@ -6,7 +6,8 @@ desc: |
   digits with cancellation, which must absorb a +K(L3-1) log-gain on
   all-ones windows) and relaxed_schedules (open: unbounded window
   schedules, vanishing thresholds, measure-relaxed decrease --
-  descent semantics outside the killed quantifier shape).
+  descent semantics outside the killed quantifier shape); a third
+  door, state_gated_jsr, is walled by an exact conjugation witness.
 tags: []
 sources: []
 created: 2026-07-23T17:30:00Z
@@ -48,7 +49,8 @@ change the atoms (richer_observables) or change the descent demand
 (relaxed_schedules). Everything in between -- cutoffs, monotone
 rescalings, lexicographic stacks, adaptive schedules up to a fixed
 K_max, the coercivity conjunction, the 3n-1 twin -- is killed on the
-claim page and its _proof.md. The two escape doors are open: neither
-escape is certified viable, and each page states the obstacle its
-escape must clear; the third door, state_gated_jsr, is walled by an
-exact conjugation witness.
+claim page and its _proof.md, the adaptive schedules (Proposition 2)
+and lexicographic stacks (Annex D) at prose level. The two escape
+doors are open: neither escape is certified viable, and each page
+states the obstacle its escape must clear; the third door,
+state_gated_jsr, is walled by an exact conjugation witness.

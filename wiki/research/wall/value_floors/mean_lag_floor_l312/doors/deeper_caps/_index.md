@@ -2,17 +2,17 @@
 name: research/wall/value_floors/mean_lag_floor_l312/doors/deeper_caps
 desc: |
   Extending the mean-lag floor beyond depth cap 2: the per-cap
-  route consumes the sibling ramp strata (the cap-3 ramp carries
-  a single exceptional cell that must be priced separately), with
-  the expected shape tau_M from the per-cap deficit and a
-  deficit-over-(M+1) toll pattern; cross-cap monotonicity (deeper
-  caps lower the floor) rides on one committed compare. General
-  caps open. Dormant.
+  route consumes the sibling ramp strata and is carried at cap 3
+  to L472 (the cap-3 ramp carries a single exceptional cell that
+  must be priced separately), with the expected shape tau_M from
+  the per-cap deficit and a deficit-over-(M+1) toll pattern;
+  cross-cap monotonicity tau_2 > tau_3 (cap 3 lowers the floor)
+  rides on one committed compare. General caps open. Dormant.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T23:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:31Z
 ---
 
 # research/wall/value_floors/mean_lag_floor_l312/doors/deeper_caps
@@ -26,7 +26,8 @@ floor at depth cap 2, where the committed ramp is 3O <= 2l - 3
 (L296). The extension pattern per cap M is mechanical once the
 per-cap ramp is committed: compose the factor bound with the
 ramp, read off the reader R and the floor tau_M as the ratio of
-the ramp's constant term to its slope in c.
+the composed bound's constant term to its slope in the lag l
+(tau_2 = 3c/(2c - 3) from l(2c - 3) - 3c).
 
 At cap 3 the route is carried to a filed theorem:
 [[theory/wall/value_floors/L472_mean_lag_floor_cap3/_index|L472]]

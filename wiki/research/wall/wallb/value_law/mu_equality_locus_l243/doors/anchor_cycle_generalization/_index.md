@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T23:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:15:07Z
 ---
 
 # research/wall/wallb/value_law/mu_equality_locus_l243/doors/anchor_cycle_generalization
@@ -32,8 +32,10 @@ partitioning realized chains by their exit path through the
 anchor's cycle, a cycle-census recursion in place of LS-REC, and a
 period-k EQ-CHAR comparing the cycle-transport branch against the
 off-cycle branches. The k = 1 case is the claim; the k = 2
-instance's transport law is already verified. What is missing is
-the structure theory: which (q, c) put 1 on a k-cycle for each k,
+instance's transport law is already proved on the claim's proof
+page (author-recorded, tier 0) and machine-checked on every
+in-fence (5, +1) chain. What is missing is the structure theory:
+which (q, c) put 1 on a k-cycle for each k,
 whether the cycle branch is bijective with a rank-shifted chain set
 (the k = 1 bijection uses uniqueness of the loop letter, which has
 no obvious k >= 2 analog), and whether beater exchange survives

@@ -33,9 +33,10 @@ the kernel-verified-floor door, L271's certified-basin-bound provenance,
 and L19's kernel roadmap name the same missing build — a
 verified-reflection kernel-census layer — and the first two name the same
 constants, 2^32 and 2^40: the ladder's first two rungs land exactly on
-the corpus's two recorded basin bounds, so one build hardens this claim's
-floor premise at ladder height, re-grounds L271's V constants at kernel
-grade, and unblocks an L19 census fragment. What would sharpen it is the
-lead's recorded upgrade path: the H(2^32) rung built once to the door's
-acceptance bar, then the constants re-pointed on each consumer's own
-terms.
+the corpus's two recorded basin bounds, so one build gives this claim's
+floor premise a kernel-grade warrant at ladder height (below the 2^71
+premise, so a kernel-conditional variant, never a discharge), re-grounds
+L271's V constants at kernel grade, and unblocks an L19 census fragment.
+What would sharpen it is the lead's recorded upgrade path: the H(2^32)
+rung built once to the door's acceptance bar, then the constants
+re-pointed on each consumer's own terms.

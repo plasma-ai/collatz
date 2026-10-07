@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T22:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:20Z
 ---
 
 # research/wall/foundations/depth2_reentry_forcing_l45/doors/depth3_forcing_cost
@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: walled** (by the claim's own clause (iv) — the brick is a
-theorem on this page).
+theorem on the claim's page).
 
 **The question.** The depth-2 bound (iii) forces a definite share of
 odd steps into the deterministic spine (t >= 2). Does anything force
@@ -47,7 +47,7 @@ only), or growth (a divergent orbit's values leave every bounded set, which the
 witness's periodic realization does not). The two-regime frame of
 [[theory/wall/foundations/L44_obstruction_stratification/_index|L44]] names where such
 non-density inputs would have to act: a depth-3 forcing is a statement about
-which (v,t) letters a divergent orbit can ride, and the letters themselves are
-unconstrained by density — that claim's open
+which (v,t) letters a divergent orbit can ride, and beyond the depth-2 share the
+letters are unconstrained by density (L45 (iv)) — L44's open
 [[research/wall/foundations/obstruction_stratification_l44/doors/regime_ii_kill/_index|regime_ii_kill]]
 door is the live continuation; this one is closed as asked.

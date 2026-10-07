@@ -8,7 +8,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T12:20:00Z
-updated: 2026-10-07T20:07:28Z
+updated: 2026-10-07T21:11:42Z
 ---
 
 # research/spine_potential/schema_v1_reduction_l26/doors/psi_zero_stall
@@ -30,18 +30,23 @@ gmax/gmin escape both the base cases and the descent.
 
 The wall is (C5)'s definition of the base-case bound,
 N** = max(max_c N_c, floor(gmax/gmin) + 1): the second term closes the
-wedge exactly. Above N**, Phi(n) >= n * gmin > gmax forces Psi(n) >= 1
-(the guaranteed-positivity step of the proof), so no stall point survives.
-The brick here is not a separate theorem but the claim's own condition
-(C5); within the descent argument the guard is what shuts the door, and
-a variant whose base cases stop at max_c N_c loses that step. The variant
-is not refuted by it, though: the card's review (Finding 1) shows that
-(C1) and (C2) alone already admit no certificate, so any such variant
-still holds vacuously; the guard is load-bearing for the proof's route,
-not for the truth of the implication.
+wedge exactly. At and above N**, Phi(n) >= n * gmin > gmax forces
+Psi(n) >= 1 (the guaranteed-positivity step of the proof), so no stall
+point survives. The brick here is not a separate theorem but the claim's
+own condition (C5); within the descent argument the guard is what shuts
+the door, and a variant whose base cases stop at max_c N_c loses that
+step. The variant is not refuted by it, though: the card's review
+(Finding 1) shows that (C1) and (C2) alone already admit no certificate,
+so any such variant still holds vacuously; the guard is load-bearing for
+the proof's route, not for the truth of the implication.
 
-**Machine leg.** `evidence/main.py` (stall-guard leg) verifies positivity
-above N** on adversarial gauge grids with extreme spreads, and -- as the
-mutation half -- exhibits concrete stall points (Psi = 0 above every
-obligation threshold) for the weakened bound max_c N_c alone, proving the
-wedge is real and the guard load-bearing.
+**Machine leg.** `evidence/main.py` (stall-guard leg) checks
+Phi(n) > gmax on a band at and above floor(gmax/gmin) + 1 for two
+extreme gauge spreads, and -- as the mutation half -- takes the single
+class (1 mod 16, window [2]) on a tau = 2 gauge of spread 10^6 and
+exhibits odd n = 3 mod 4 above that class's N_c with Psi = 0: once the
+guard is dropped the wedge opens in the arithmetic. The exhibit is a
+single class, not a certificate (by Finding 1 none exists), and the leg
+tests the bound directly rather than the checker's assembly of N**: the
+review's Finding 3 records that a planted mutation dropping the +1 in
+`check_certificate` passes the harness.

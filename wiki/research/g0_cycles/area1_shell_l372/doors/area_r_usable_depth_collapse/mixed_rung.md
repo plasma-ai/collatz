@@ -8,12 +8,14 @@ desc: |
   uniform over every letter-valid site for j >= 7 (the adjacent carries
   coalesce to one binomial defect before the Wronskian; frames T/H
   close it), definition-first checks at j = 3,4,5,6 in both census
-  conventions. Discharges bar item 6 at candidate; non-author audit
-  outstanding.
+  conventions. Discharges bar item 6 at candidate; a non-author
+  re-verification reproduced the mathematics and returned
+  refuted-as-stated on the exit contract alone (pre-adjudication,
+  contract repaired); bar item 7's audit stays open.
 tags: []
 sources: []
 created: 2026-07-30T02:24:28Z
-updated: 2026-07-30T13:12:38Z
+updated: 2026-10-07T21:24:50Z
 ---
 
 # Theorem M21-X: the mixed 2+1 rung (bar item 6)
@@ -21,7 +23,16 @@ updated: 2026-07-30T13:12:38Z
 ***
 
 **Standing: candidate proof, author-recorded (tier 0); the non-author
-audit (bar item 7) is the open act before any tier motion.**
+audit (bar item 7) is the open act before any tier motion.** A batch
+fresh-context non-author re-verification of the dossier as it stood on
+2026-07-30
+([[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope_report|corner_rescope_report]],
+Subject 6) returned **refuted-as-stated**, a pre-adjudication finding
+that moves no tier: the two-family classification, coalescence, wrap
+transport, endpoint bounds, T/H frames, all-\(j\) closure and both census
+conventions were independently reproduced, and the sole deciding defect
+was the exit contract of `per_site_certificate.py`, repaired in section 4.
+The repaired text has had no further audit.
 
 ## Statement
 
@@ -249,7 +260,7 @@ two defect terms coalesce before the Wronskian was applied.
 ## 3. The two normalization frames
 
 The normalization rule is elementary and is proved here rather than
-consumed from candidate L576.  In a monomial of (4), replacing
+consumed from L576 (open).  In a monomial of (4), replacing
 \((a,b)\) by \((a+tp,b-tq)\) does not change its residue modulo \(D\),
 because \(2^p3^{-q}\equiv1\).  A common \(2^\lambda3^\mu\) is a unit
 and may then be removed.

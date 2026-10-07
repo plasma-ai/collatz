@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g0_cycles/marf_no_decrease_certificate_l167
@@ -23,7 +23,8 @@ richer_observables (open: atoms reading unboundedly many 2-adic
 digits with cancellation, which must absorb a +K(L3-1) log-gain on
 all-ones windows) and relaxed_schedules (open: unbounded window
 schedules, vanishing thresholds, measure-relaxed decrease --
-descent semantics outside the killed quantifier shape).
+descent semantics outside the killed quantifier shape); a third
+door, state_gated_jsr, is walled by an exact conjugation witness.
 
 ***
 

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T16:35:11Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/wall/wallb/d2_d3/growth_amortization_l248/leads
@@ -26,8 +26,8 @@ close the corridor.
 [[research/wall/wallb/d2_d3/growth_amortization_l248/leads/plain_bar_subsumption/_index|plain_bar_subsumption/]]: A single-hop plain-bar certificate telescopes, along any chain whose
 intermediate hops stay above n0, into a Reading-A certificate at
 C = 0. So L248's fence-free (A, c in (0,1)) kill IMPLIES the plain
-bar's conclusion, widening it from registered rational c to every
-real c and from m in {0, 2, 4} to every m. Subsumption at statement
+bar's conclusion, widening it from rational c to every real c and
+from m in {0, 2, 4} to every m. Subsumption at statement
 level only: both proofs share the four-family machinery, so this is
 a refutation coupling, not independence.
 

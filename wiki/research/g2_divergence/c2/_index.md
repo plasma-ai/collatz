@@ -7,11 +7,12 @@ desc: |
   barrier, window-schedule certificates, the pin-graft calculus, and the
   negation-transfer isomorphism whose falsifier fixes what fixed-level
   congruence data can never certify about the tree of 1. The
-  missing-ingredient characterization names what must be added.
+  missing-ingredient characterization names, as a hypothesis, what
+  must be added.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g2_divergence/c2
@@ -56,29 +57,31 @@ conjecture.
 [[research/g2_divergence/c2/negation_transfer_isomorphism_l16/_index|negation_transfer_isomorphism_l16/]]: Two open extensions of L16's negation transport. Strengthen the
 co-completeness barrier to a density barrier by proving a
 positive-density lower bound for tree_{-1}(5) or tree_{-1}(17): the
-census suggests about 1/3, while nothing proved exceeds exponent
-6887/10000 (the windowed k = 9 rung, L58). And restate the anchor
+census suggests about 1/3, while no exponent above 6887/10000 (the
+windowed k = 9 rung, L58) is proved in this corpus. And restate the anchor
 axiom via odd-step elements so growth soundness extends to mixed
 moduli 2^j 3^k, where transfer holds but the doubling orbit reaches
 only (0 mod 2^j) x (unit mod 3^k).
 
-[[research/g2_divergence/c2/pin_graft_calculus_l162/_index|pin_graft_calculus_l162/]]: Approaches to the band L162 leaves open: for A in [8, ~894) the
-value-pin (vii''_{2,A}) is satisfiable in-class but no
-certified-exponent witness model is known. The door asks either for a
-certified-exponent R1 model with a class-1 element below the cap
-constant -- a sharper Perron vector, or a certified-cap component
-grafted under the composition law -- or for a proof that the pin must
-cost exponent in the band; either outcome sharpens the
-missing-ingredient characterization.
+[[research/g2_divergence/c2/pin_graft_calculus_l162/_index|pin_graft_calculus_l162/]]: Approaches to the band L162 leaves open: for A in [1, ~894) the
+value-pin (vii''_{2,A}) is satisfiable in-class (the true data of
+tree_{-1}(1)) but no certified-exponent witness model is known. The
+door asks either for a certified-exponent R1 model with a class-1
+element below the cap constant -- a sharper Perron vector, or a
+certified-cap component grafted under the composition law -- or for
+a proof that the pin must cost exponent in the band; either outcome
+sharpens the missing-ingredient characterization.
 
 [[research/g2_divergence/c2/quantified_anchor_barrier_l57/_index|quantified_anchor_barrier_l57/]]: Approaches to what L57 leaves open: whether the co-completeness
 barrier survives value-pinned anchors below the pullback floor
 3^k - 1, where no pullback or union-of-pullbacks countermodel
 exists. The open door asks three questions -- a synthetic
 below-floor model at k >= 2, the dilation band A in [2, 3^k - 1),
-and the k = 1 band A in [2, 8) -- while the walled door records
-that dilating a pullback model to meet a sub-floor threshold is
-refuted by dilation rigidity for every threshold A < 2.
+and a polylog-count witness for the k = 1 band A in [2, 8), which
+lies at or above the k = 1 floor 2 and so has the pullback witness
+-- while the walled door records that dilating a pullback model to
+meet a sub-floor threshold is refuted by dilation rigidity for
+every threshold A < 2.
 
 [[research/g2_divergence/c2/rd_entailment_elimination_l132/_index|rd_entailment_elimination_l132/]]: Approaches to the residual L132 leaves after eliminating the parity
 candidate: the improved class ceiling's per-depth base still exceeds
@@ -95,13 +98,14 @@ certified windowed ladder. One door completes the sweeps whose caps
 bind (odd-cap at k = 6, 7, 8, both grid edges at k = 9, missing
 trivial baselines, independent eps = -1 searches at k = 8, 9). The
 other exercises the per-class partial-retirement schedules Definition
-G1 admits but no search has run, the plausible carrier of the gap to
-Krasikov-Lagarias's 0.84.
+G1 admits but no search has run, a plausible carrier of the gap to
+Krasikov-Lagarias's 0.84 alongside the binding caps.
 
 ***
 
 The c2 family is the congruence-counting barrier line: the level-k
 congruence-counting class with certified growth exponents, the level-4 barrier
 bracket and the negation-transfer isomorphism whose falsifier fixes what
-fixed-level congruence data can never certify about the tree of 1. Its live door
-is the missing-ingredient characterization, which names what must be added.
+fixed-level congruence data can never certify about the tree of 1. The
+missing-ingredient characterization names, as a hypothesis (Hypothesis MI), what
+must be added.

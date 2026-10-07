@@ -4,8 +4,8 @@ desc: |
   Open door: the graded intermediate faces between TQ7's two. For
   2(t-1-K)/3 < d < 2(t-1)/3 the class m == -3^{-(t-2)} + 2^d mod
   2^{d+1} has exhaustion depth exactly d and responds at least
-  3d - 2(t-1-K), strictly inside (0, 2K): the two faces are the
-  endpoints of a graded staircase, and the graded classes
+  3d - 2(t-1-K), a bound strictly inside (0, 2K): the two faces
+  are the endpoints of a graded staircase, and the graded classes
   exponentially outnumber the saturated face. Scope-bound: the
   bound is per-class from the exhaustion slot alone; tail slots
   are unpinned, so no full-spectrum claim exists.
@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:56Z
 ---
 
 # research/wall/wallb/connector/s5_bar_verdict_l323/doors/tq7_intermediate_face

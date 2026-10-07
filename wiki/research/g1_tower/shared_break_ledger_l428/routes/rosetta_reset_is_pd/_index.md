@@ -6,13 +6,14 @@ desc: |
   exactly at hops into pd anchors — the G2' reset chain and the G1
   induced pd skeleton are one renewal process, three meters are one
   account at three index sets, and the spacing law collapses the H2
-  enemy's schedule freedom to one axis. Posed sub-problem: mint the
-  biconditional, join, and spacing law with a fresh-context pass.
+  enemy's schedule freedom to one axis. The biconditional is held as
+  L599(f) and the L305 join as L593's join clause; posed sub-problem:
+  mint the spacing law and the L241 residue with a fresh-context pass.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T20:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:26Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/rosetta_reset_is_pd
@@ -27,8 +28,14 @@ the bounded runner (RERUN.sh; a fresh run ends PASS).
 
 ***
 
-**Status: open (lead; tier-0 throughout — nothing here is a claim of
-record).**
+**Status: open (lead; tier-0 throughout).** Two parts are claims of
+record elsewhere: the biconditional is
+[[theory/g1_tower/L599_record_skeleton_package/_index|L599]](f) and the
+L305 join (the first identity of the join display) is
+[[theory/g1_tower/L593_first_attainer_financing_law/_index|L593]]'s join
+clause, both proved at tier 0; the L241 residue and the spacing law are
+not claims of record. (Disclosed 2026-10-07: the page had posed all
+three as unminted.)
 
 **The dictionary.** On a positive shortcut-T orbit with anchors, depths,
 gaps, and clearances per [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier read live): for consecutive
@@ -53,7 +60,8 @@ G2' horn's enemy returns them below a fixed bar cofinally — the two open
 kills are two quantifier regimes of ONE renewal process, and the two
 shells' reset vocabularies merge without translation loss (the toll
 clauses on [[research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/_index|reset_toll_ceiling]], on the H2-supplied subsequence, are
-statements about genuine reset events).
+statements about genuine reset events; that lead is closed as an
+instrument, its toll clauses surviving).
 
 **The join (one account, three index sets).** For consecutive pd anchors
 `r, r'` with `Q = Q_r > 0`: put `a_0 = ⌈Q/5⌉` and `s = e(r) − a_0`; then
@@ -81,18 +89,22 @@ divergent enemy's way); its kill-use is that any excursion-coupling
 inequality may take the schedule axis as ONE variable, leaving only
 funding/mantissa free.
 
-**What its landing yields.** Discharges record_financing_map entry 6's
-last-argmax-is-pd and pd-reset-propagation items as corollaries of
-L577(B); converts the reset-toll H2 subsequence into genuine reset events;
-hands the excursion-coupling gap a one-variable target.
+**What its landing yields.** The record_financing_map entry-6 items it
+was to discharge (last-argmax-is-pd, pd-reset propagation) are held on
+L599 (e) and (f); what remains is converting the reset-toll H2
+subsequence into genuine reset events and handing the excursion-coupling
+gap a one-variable target.
 
-**Posed sub-problem.** Mint the biconditional + join + spacing law as one
-claim on this ledger (the two-line proof and the index conversion are
-written in `evidence/proof_and_join_audit.md`), with evidence meeting the
-evidence contract (mutation controls exist and fire) and one independent
+**Posed sub-problem.** Mint the spacing law and the L241 residue as a
+claim on this ledger, citing L599(f) and L593's join for the rest (the
+two-line proof and the index conversion are written in
+`evidence/proof_and_join_audit.md`), with evidence meeting the evidence
+contract (mutation controls exist and fire) and one independent
 fresh-context pass.
 
-**Evidence (exact integers; runner `evidence/RERUN.sh`).** Biconditional:
+**Evidence (exact integers; runner `evidence/RERUN.sh` for the
+biconditional and join; `spacing_probe.py` is not in the runner and its
+command line is not recorded).** Biconditional:
 42,352/42,352 positive-clearance hops over 5,003 seeds; controls fire
 (carry-branch non-pd witness at seed 27 anchors 26→30; zero-floor failure
 at seed 259; coefficient mutation `3d' ↦ 2d'` fails). Join: 33,096

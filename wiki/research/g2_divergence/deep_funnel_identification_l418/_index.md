@@ -6,12 +6,15 @@ desc: |
   3^{2k_1}, to L419's S-unit-conductor coset family. Until a
   conductor-transport or index-3 descent claim is filed, the weld only
   names the same residual and is not an identity. L418 itself is
-  refuted as written (its registry predicate is false) and the live
-  work continues under L567; this collection keeps the recorded door.
+  refuted as written (its registry predicate is false, and its
+  one-object identification was refuted as stated in L567's
+  verification); L419 is refuted as written too, with qualified
+  successor L568. The live work continues under L567; this collection
+  keeps the recorded door.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:26:52Z
 ---
 
 # research/g2_divergence/deep_funnel_identification_l418

@@ -8,12 +8,12 @@ desc: |
   3^{O_N} and enemy tails are self-generated with zero free choices.
   Buys adversary removal and the Omega-closure bridge; the
   tail-exclusion stays outside; the sharp constant sits unnamed in
-  L218's proof step (a).
+  L218's proof Step 0(a).
 tags: []
 sources: []
 status: open
 created: 2026-07-31T11:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:16:46Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/atr_double_pin
@@ -62,7 +62,7 @@ terrain).
 
 **Priority line (required at mint):** the sharp constant appears verbatim as
 an unnamed pointed-word intermediate inside
-[[theory/wall/adelic/L218_adelic_dichotomy_void/_index|L218]]'s proof step (a)
+[[theory/wall/adelic/L218_adelic_dichotomy_void/_index|L218]]'s proof Step 0(a)
 (`S_w <= 2^{N−K}(3^K − 2^K)`, the same push-to-top argument; tier read live:
 proved 0). New content is confined to: all-word scope, equality-word
 identification, the optimal-truncation threshold `H(j,r)` (proved optimal via
@@ -82,6 +82,9 @@ kernel-proved `Collatz.L601.cylinder_identity` and `sValue_succ`
 
 ## Evidence the pose stands on (machine-checked, exact arithmetic; all at
 this ladder's tier-0 rung)
+
+The counts below are author-recorded; no harness is retained with this route,
+so they are not re-runnable from the tree.
 
 - Reconstruction of the pin on every seed `M <= 2^20`: 4,194,304 checks, zero
   failures; 821,046 tail letters regenerated from the residue alone; the

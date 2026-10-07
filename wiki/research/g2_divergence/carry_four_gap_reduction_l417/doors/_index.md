@@ -1,10 +1,11 @@
 ---
 name: research/g2_divergence/carry_four_gap_reduction_l417/doors
 desc: |
-  The reduction's four named gaps as doors: the
+  The four gaps L417's refuted reduction named, as doors: the
   Cesaro-to-positive-density upgrade (G1), the saturation chain's
   seam (G2/SEAM), the deep-run spray pricing (price(DRS)), and the
-  coset-coherence inequality that is the DEEP residual.
+  coset-coherence inequality it named as the DEEP residual; plus a
+  door on a complexity-theoretic equivalent of a Collatz fragment.
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
@@ -48,9 +49,18 @@ the source registry. The least-structured of the four named gaps.
 
 ***
 
-The four doors are the reduction's residual gap inventory, carried
-exactly as the composition names them. G1, G2/SEAM, and
-price(DRS) live on the SAT branch; the coset-coherence inequality
-is the whole DEEP branch. Any kill of all four closes kill(CARRY)
-at the composition's recorded standing -- not before the composed
-rows re-earn their grades in this corpus.
+Four of the five doors are the gap inventory L417's composition
+named, carried exactly as it names them: G1, G2/SEAM, and price(DRS)
+on the SAT branch, and the coset-coherence inequality on the DEEP
+branch. The fifth, complexity_equivalent_fragment, is a separate
+door on a complexity-theoretic equivalent of a Collatz fragment.
+L417 is refuted as written, and its four-gap exhaustiveness was
+refuted as stated in L566's verification, so a kill of all four
+closes kill(CARRY) by no theorem in this corpus: under
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s
+conditional template they are named obligations inside the branch
+hypotheses, and the DEEP hypothesis also needs a proved event
+inventory and the L548-to-L568 conductor/subgroup weld. This
+paragraph was corrected on 2026-10-07: it had read the four as an
+exhaustive residual whose kill closes kill(CARRY), with the coset
+inequality as the whole DEEP branch.

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T23:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:18:48Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/transfer_reach_fence
@@ -35,12 +35,13 @@ the live map
 at its entry 4 through the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]
 lead: this page re-coordinatizes that lead's transfer card and fences
-where its G-W1 index can NOT come from. Two independent derivations of
-the fence's conclusion exist (a reach-profile transport and a
-two-completion height-law argument on the corner grammar — the latter
-recorded on
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/corner_complexity_slope_kill/_index|corner_complexity_slope_kill]]'s
-grounding note); convergence strengthens the boundary, and neither is
+where its G-W1 index can NOT come from. The fence's conclusion rests on
+the reach-profile transport below, conditional on its named proof
+obligation; the two-completion height-law route on the corner grammar,
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/corner_complexity_slope_kill/_index|corner_complexity_slope_kill]],
+is consistent with it (its complexity kill reaches only the low-slope
+corner stratum and leaves the positive-entropy bulk untouched by
+construction) but records no derivation of this fence. Nothing here is
 asserted beyond tier 0.
 
 **The prefix form (the positional repair).** For a residual word w and
@@ -113,7 +114,7 @@ computational evidence — the exact profile on the filed {P,Q}
 word (the 291-bit ceiling near K = 320, negative by K = 500) and the
 L567 depth-equality refinement (408 checked collision pairs, no
 violation) are useful negative fixtures. What was and wasn't checked,
-exactly: the review re-ran the gate in all three passes
+exactly: the review re-ran the evidence leg in all three passes
 (`evidence/main.py` exit 0, marker `transfer_reach_fence evidence:
 all decisive markers present`) and audited the page's stated chain
 for internal consistency; the almost-every decoder transport was NOT

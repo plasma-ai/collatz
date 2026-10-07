@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:48:04Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:29Z
 ---
 
 # research/g1_tower/u1_residual_collapse_l377/doors
@@ -44,7 +44,8 @@ unbounded O, and no uniform instrument beats the envelopes.
 
 ***
 
-The three open doors state exactly what survives the collapse below
-any census cutoff; the dormant door preserves the record of the
-reopened route that produced L376 and this claim. The u >= 2 face
-and (t1) are inherited scope, riding L381, not doors here.
+The three open doors state exactly what survives the collapse: the
+free and depth-taxed census rows below the cutoff, and the giant-O
+tail above it. The dormant door preserves the record of the reopened
+route that produced L376 and L377. The u != 1 face and (t1) are
+inherited scope, riding L381, not doors here.

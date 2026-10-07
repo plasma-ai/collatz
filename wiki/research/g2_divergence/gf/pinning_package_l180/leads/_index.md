@@ -3,14 +3,15 @@ name: research/g2_divergence/gf/pinning_package_l180/leads
 desc: |
   Leads of L180: one open observation -- the div-corridor narrowing
   of the Remark-I AP branch: L325's mod-3 lemma plus forward
-  closure kill every AP with 3 not dividing d, and L327's per-block
-  capacity prices the all-odd case, confining survivors to 3 | d
-  with offset prime to 3 (6 | d all-odd). Narrowed, not closed; the
-  door's no-D2-leverage fence stands.
+  closure kill every AP with 3 not dividing d, confining survivors
+  to 3 | d with offset prime to 3 (6 | d when all terms are odd);
+  L327's per-block capacity gives d >= 3 in the all-odd case, which
+  that already implies. Narrowed, not closed; the door's
+  no-D2-leverage fence stands.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:30:09Z
 ---
 
 # research/g2_divergence/gf/pinning_package_l180/leads

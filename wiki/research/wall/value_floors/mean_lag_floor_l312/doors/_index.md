@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:19:05Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/wall/value_floors/mean_lag_floor_l312/doors
@@ -16,12 +16,12 @@ updated: 2026-10-07T21:17:13Z
 [[research/wall/value_floors/mean_lag_floor_l312/_index|..]]
 
 [[research/wall/value_floors/mean_lag_floor_l312/doors/deeper_caps/_index|deeper_caps/]]: Extending the mean-lag floor beyond depth cap 2: the per-cap
-route consumes the sibling ramp strata (the cap-3 ramp carries
-a single exceptional cell that must be priced separately), with
-the expected shape tau_M from the per-cap deficit and a
-deficit-over-(M+1) toll pattern; cross-cap monotonicity (deeper
-caps lower the floor) rides on one committed compare. General
-caps open. Dormant.
+route consumes the sibling ramp strata and is carried at cap 3
+to L472 (the cap-3 ramp carries a single exceptional cell that
+must be priced separately), with the expected shape tau_M from
+the per-cap deficit and a deficit-over-(M+1) toll pattern;
+cross-cap monotonicity tau_2 > tau_3 (cap 3 lowers the floor)
+rides on one committed compare. General caps open. Dormant.
 
 [[research/wall/value_floors/mean_lag_floor_l312/doors/integral_upper_wall/_index|integral_upper_wall/]]: What a kill through the surviving reader still needs: a
 committed wall bounding R_J (or the inter-chain lag mean)

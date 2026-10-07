@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:15:19Z
 ---
 
 # research/wall/wallb/d4_d5/terras_instrument_l205/leads/m5_survival_supply
@@ -52,11 +52,12 @@ non-increasing and >= c5, an explicit positive rational (display
 ~0.17319), for every k >= 1 -- so the limit exists and is >= c5;
 its verifier's deep-k estimates place the limit near 0.176026]].
 [[theory/models_computation/L492_survival_spectral_gap/_index|L492's
-criticality dichotomy -- the m = 5 floor mechanism runs exactly
-because log_5 2 < 1/2, and provably cannot run at m = 3 where
-log_3 2 > 1/2 -- is literally the host's "one port"
-sign(L_q - 2) = sign(q - 4): the same multiplier port under two
-names]].
+criticality dichotomy -- the m = 5 floor mechanism runs on
+log_5 2 < 13/30 < 1/2, and provably cannot run at m = 3 (for weights
+c > 1 because log_3 2 > 1/2, for 0 < c <= 1 because L498's decay
+blocks the certifying gate), with no general "iff" over rigs
+claimed -- reads the same multiplier condition as the host's "one
+port" sign(L_q - 2) = sign(q - 4), since log_q 2 < 1/2 iff q > 4]].
 
 **The two gaps.** The survival chapter's classes are word-level --
 coefficient dip, m^{a_i} versus 2^i -- while the door's set is

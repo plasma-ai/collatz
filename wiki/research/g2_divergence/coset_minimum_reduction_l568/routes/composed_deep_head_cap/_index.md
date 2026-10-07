@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T21:30:00Z
-updated: 2026-10-07T15:41:20Z
+updated: 2026-10-07T21:17:26Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/composed_deep_head_cap
@@ -137,9 +137,10 @@ util/battery_engine/):
 
 The tolerance ruling: a demand-law-free consumer must take the
 uniform log envelope, never per-coset constants (generic-demand
-refutation: 330 of 475 argmin exponents; per-coset constants
-anti-evidenced by the Poisson tail); per-coset forms revive only
-paired with a proved special-family demand law.
+refutation: 330 distinct argmin exponents over the 475 Zone-II heads
+at (27,17); per-coset constants anti-evidenced by the Poisson tail);
+per-coset forms revive only paired with a proved special-family demand
+law.
 
 **The unification -- why the kill test is already designed.**  Every
 recorded deep coexistence is rough-far, so the tolerance IS the

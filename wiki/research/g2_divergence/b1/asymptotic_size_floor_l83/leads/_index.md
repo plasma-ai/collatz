@@ -71,21 +71,23 @@ elsewhere in the tree; what would sharpen it is its recorded
 upgrade, the L137/L282-genre harness run at k = 3 and the feasible
 point committed as an evidence asset under the door. The ccchallenge
 pipeline reads the external mechanization of the Collatz literature
-as the kernel-grade venue where that same certificate would first
-exist without in-tree work, alongside the conditional ladder theorem
+as a kernel-grade venue where that same certificate could exist
+without in-tree work, alongside the conditional ladder theorem
 L119's formalization door wants; what would sharpen it is a landed
 audit artifact re-run under the corpus evidence contract. The
 tree-search precedent reads both hypothetical routes of the dormant
 cycle_root_effective_branch door out of the held Applegate-Lagarias
-1995 tree-search paper -- the effective no-cycle-condition floor of
-its Theorem 1.2 and the off-cycle re-anchoring its p. 417 proof
-executes verbatim; what would sharpen it is its recorded upgrade, the
-exact-rational port of that skeleton into an in-tree claim and the
-substitution into Step 5's B_cyc world. The composed floor program
-reads those siblings together with two leads filed on other cards --
-L191's tree-search fence bypass and L9's alien-tree majorant -- as
-one program serving L81's density_clash door: a certified floor
+1995 tree-search paper -- the no-cycle-condition floor of its
+Theorem 1.2 (a signed count with an existential per-target constant,
+so effectivity and the signed-to-positive bridge are still owed) and
+the off-cycle re-anchoring its p. 417 proof of (2.15) carries out;
+what would sharpen it is its recorded upgrade, the exact-rational
+port of that skeleton into an in-tree claim and the substitution
+into Step 5's B_cyc world. The composed floor program reads those
+siblings together with two leads filed on other cards -- L191's
+tree-search fence bypass and L9's alien-tree majorant -- as one
+program serving L81's density_clash door, aimed at a certified floor
 family at 0.6547-grade exponent covering all of B, with the harness,
 the format, and the coverage each named in a different candidate;
-what would sharpen it is any one link executed and developed into
-a route of its own.
+no link is executed, and what would sharpen it is any one link
+executed and developed into a route of its own.

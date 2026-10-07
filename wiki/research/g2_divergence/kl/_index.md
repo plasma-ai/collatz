@@ -4,15 +4,16 @@ desc: |
   The kl family, the interlock between the S_W witness families and the
   KL counting machinery of density exponents: the KL-Count interlock,
   the routing of the second-attractor question Q(KL) onto named objects,
-  and the transport of KL profiles across formalisms. Its content ties
-  counting statements to witness families. L716 records an author-recorded
-  answer to literal Q(KL) under L715's counting premise; full all-live
-  level-1 realization and the separate Perron/exponent problems remain
-  open.
+  and the transport of genuine KL profiles into the witnesses S_W(m).
+  Its content ties counting statements to witness families. L716 records
+  an author-recorded answer to literal Q(KL) under L715's counting
+  premise. Open: L100's large-C1 grade, L102's covariance-breaking
+  inputs, full all-live level-1 realization and the separate
+  Perron/exponent problems.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T08:04:56Z
+updated: 2026-10-07T21:28:10Z
 ---
 
 # research/g2_divergence/kl
@@ -48,9 +49,10 @@ questions are distinct from positive-density existence.
 
 The kl family is the interlock between the S_W witness families and the KL
 counting machinery of density exponents, tying counting statements to witness
-families. L716 records an author-recorded answer to literal Q(KL) under L715's
-counting premise; the live doors are full all-live level-1 realization and the
-separate Perron and exponent problems.
+families.
 [[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]]
-records the literal second-basin witness at author-recorded standing under
-L715's counting premise.
+records the literal second-basin witness, an author-recorded (tier 0) answer
+to literal Q(KL) under L715's counting premise. The open doors are L100's
+large-C1 grade (the L40-grade floor jointly with bad-set density arbitrarily
+close to 1), L102's covariance-breaking inputs, full all-live level-1
+realization, and the separate level-2 Perron and exponent problems.

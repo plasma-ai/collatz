@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:09:55Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:22:49Z
 ---
 
 # research/g1_tower/theorem_nd_l380/doors
@@ -31,7 +31,7 @@ the 17-cycle's margin.
 ***
 
 The doors of the deep-top pricing claim. Both are open: the twin
-corner is where the naked rate is unproved beyond Dd <= 2 (and
-violated there by the recorded witness in the claim's evidence);
-the integrality residual is the one face every atlas mechanism
-prices but none kills.
+corner is the region beyond Dd <= 2 where the per-pair naked rate
+is not proved, and the recorded witness in the claim's evidence
+violates it at Dd = 3; the integrality residual is the one face
+every atlas mechanism prices but none kills.

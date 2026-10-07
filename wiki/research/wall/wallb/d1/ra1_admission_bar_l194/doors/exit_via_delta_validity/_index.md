@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-24T01:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:31Z
 ---
 
 # research/wall/wallb/d1/ra1_admission_bar_l194/doors/exit_via_delta_validity
@@ -39,4 +39,6 @@ any external consumption; the corrected exit — recorded in
 increment-vector-constancy hypothesis directly, by the same-(K, t)
 witness pair with identical probed increments and different responses,
 which is sound because it needs no validity hypothesis at all: it
-exhibits two equal template inputs with unequal outputs.
+exhibits two equal template inputs with unequal outputs (equal on the
+probed coordinate family, the claim's exhibit grade; the general
+reading is the recession theorem plus JUMP_X1, as the proof states).

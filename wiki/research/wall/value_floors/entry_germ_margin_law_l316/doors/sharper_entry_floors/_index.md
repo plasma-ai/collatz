@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T22:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:31Z
 ---
 
 # research/wall/value_floors/entry_germ_margin_law_l316/doors/sharper_entry_floors
@@ -24,9 +24,9 @@ germ-blind g(r) > bar_3(r) valid on all chains.
 
 **Walled by [[theory/wall/value_floors/L316_entry_germ_margin_law/_index|L316]]
 itself.** Clause (iii) realizes the floor exactly at every cell
-(c, r, d): any g exceeding the premium at a cell is falsified by
+(c, r, d): any g exceeding the floor at a cell is falsified by
 that cell's attainers. Clause (i)'s bar case is realized on the
-climb family v_0 = 2^m - 1 (germ m, so every window of length
+climb family v_0 = 2^m - 1 (c = +1; germ m, so every window of length
 r <= m rides the bar exactly): any germ-blind bound above the bar
 dies there. Entry scale is exactly exhausted -- L316 is the lower
 envelope, and equality is inhabited everywhere.

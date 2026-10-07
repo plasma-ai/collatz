@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/doors
@@ -21,11 +21,11 @@ live ways in are explicit finite computations at the corner
 window and genuinely new arithmetic consuming Delta > 0. Ways in
 on L526's doors.
 
-[[research/spine_potential/reaching_one_iff_kills_l315/doors/top_density_front/_index|top_density_front/]]: Open door (front G2'): the top-density kill carries the
-decomposition's center gate -- the coset-minimum bound -- and
-both face programs (the KS-mass composite on DIV, the four-gap
-reduction on CARRY) have named single objects. Ways in on L528's
-doors.
+[[research/spine_potential/reaching_one_iff_kills_l315/doors/top_density_front/_index|top_density_front/]]: Open door (front G2'): through the working DIV/CARRY decomposition,
+the DIV face is recorded as superseded by the L683 + L325(e) floor,
+the CARRY face carries L566's conditional sufficiency template, and
+the center gate -- the windowed coset-minimum bound -- is still the
+missing object. Ways in on L528's doors.
 
 [[research/spine_potential/reaching_one_iff_kills_l315/doors/tower_front/_index|tower_front/]]: Open door (front G1): the tower kill's residual is composed down
 to one named missing object -- the break-ledger rate law -- with

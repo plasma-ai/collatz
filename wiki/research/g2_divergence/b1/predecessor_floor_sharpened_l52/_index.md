@@ -8,11 +8,12 @@ desc: |
   untruncated k = 2 supremum ~0.4366. The finer-class-systems door
   removes the structural min-over-lifts loss by tracking classes at
   deeper 3-adic levels; its k = 3 and k = 4 systems became L148 and
-  L149; k >= 5 gives diminishing returns.
+  L149; the unbuilt k >= 5 systems are projected to give diminishing
+  returns.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g2_divergence/b1/predecessor_floor_sharpened_l52
@@ -24,7 +25,8 @@ truncation, delta lag, rationalization margin -- certified
 0.421875 vs J = 2 frontier ~0.4261, ceiling ~0.4366) and the
 dormant finer-class-systems route (min-over-lifts is the one
 structural loss; its main branch graduated to the ladder rungs
-L148/L149, with the k >= 5 tail giving diminishing returns).
+L148/L149, with the unbuilt k >= 5 tail projected to give
+diminishing returns).
 
 ***
 

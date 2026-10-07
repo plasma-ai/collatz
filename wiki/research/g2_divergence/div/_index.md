@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g2_divergence/div
@@ -35,13 +35,13 @@ saturation/occupancy route seeks per-run dwell caps of the shape
 of an integer-realizability attack -- the
 effective-irrationality-measure hover cap, blocked on an
 archimedean-2-adic coupling lemma, and the residue miss-rate probe
--- survive only as sharpening routes since L343 closed the hover
-channel.
+-- survive only as sharpening routes since the tier-0 dwell-cap
+theorem L343 closed the hover channel.
 
 [[research/g2_divergence/div/corridor_entrance_band_package_l536/_index|corridor_entrance_band_package_l536/]]: Approaches to the two obligations L536's roadmap sets before any
 promotion: an independent recomputation of the n=1200 exact-rational
 Collatz-Wielandt brackets, and a proof of the asserted
-"complexity = n+1" factor enumeration. The one lead matches them to
+"complexity == n+1" factor enumeration. The one lead matches them to
 the L494/L495 certified bracket engine and L348(c)'s Sturmian
 complexity bound, with one unverified identification -- the
 enumerated factors must be the Sturmian driving skeleton, not the
@@ -54,7 +54,7 @@ alone leaves a divergent j/18 envelope. The one lead reads Tao's
 entropy decrement argument as a published mechanism of that shape,
 with the return-gap pin as the candidate per-entry information cost
 and L31's limit-measure frame as the setting; no Collatz analog of
-its cross-scale transport is known.
+its cross-scale transport is recorded in-tree.
 
 [[research/g2_divergence/div/divclose_equivalence_package_l325/_index|divclose_equivalence_package_l325/]]: Doors of the reciprocal-sum floor program set up by L325's five-way
 equivalence (the floor is proved by L683). The live spray residual
@@ -128,13 +128,14 @@ only constants and prices, never closing the floor, so the door
 waits on a consumer needing sharper constants.
 
 [[research/g2_divergence/div/occupancy_criterion_capacity_l327/_index|occupancy_criterion_capacity_l327/]]: Approaches around L327's occupancy criterion: a summable-density
-bound on the dyadic occupancy V_j closes the floor, while packing or
-sieving at any fixed modulus caps per-block density only at a
-constant. Both doors are walled by it: packing or sieving as sole
-closer, and return-word counting, whose per-gap pins leave 2^{j-cg}
-classes at gap g but sum back to capacity order. What survives is
-non-counting use of the same pins, as contraction across chained
-returns, on L325's chain-pinning door.
+bound on the dyadic occupancy V_j closes the floor on its orbit,
+while packing or sieving at any fixed modulus caps per-block density
+only at a constant. Both doors are walled by it: packing or sieving
+as sole closer, and return-word counting, whose per-gap pins leave
+2^{j-cg} classes at gap g but sum back to capacity order. What
+survives is cross-scale coupling, notably non-counting use of the
+same pins, as contraction across chained returns, on L325's
+chain-pinning door.
 
 [[research/g2_divergence/div/run_count_law_kernel_l348/_index|run_count_law_kernel_l348/]]: Approaches around L348's integer run-count law on windows [P, 2P):
 porting its recorded RunCount.lean stack into the Lean tree,
@@ -157,7 +158,8 @@ driver-distinguishing premises there.
 [[research/g2_divergence/div/supercritical_count_escape_l581/_index|supercritical_count_escape_l581/]]: Approaches around L581's supercritical-count escape on cofinally
 W-tame divergent tails. The band-form route sharpens the limsup to a
 full limit on the increment band T_{W+1} \ T_W with L326(iii) used
-once, pending an independent pass. The H2-cap door (the DIV face
+once; an independent pass beside it found no refuting defect, and
+it awaits its mint as a claim. The H2-cap door (the DIV face
 without FLOOR) is retired: its object family is empty once L683 and
 L325(e) hold. The leads wall the diagonal-exposure cost species,
 prove the anchored Z-floor plus-only at depth >= 3, and find the
@@ -188,7 +190,7 @@ the corridor-injectivity plank, where a certified occupancy exponent
 below 1 drops the corridor channel from the spray residual (measured
 ~0.876); and push the max-dwell census past j = 4096 to test the
 ~3^{-k} exceedance tail and state the coupling conjecture that
-closes hover via L335.
+would close hover via L335.
 
 ***
 

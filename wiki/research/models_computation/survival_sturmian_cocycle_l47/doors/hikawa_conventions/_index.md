@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-15T07:11:15Z
-updated: 2026-09-17T06:25:49Z
+updated: 2026-10-07T21:16:46Z
 ---
 
 # research/models_computation/survival_sturmian_cocycle_l47/doors/hikawa_conventions
@@ -38,9 +38,10 @@ argument already supplies the lower bound of the proposed order. The separate
 
 This is author-recorded collaborative mathematics, with no independent
 verification or tier claim. The [source read record](source_read.md) identifies
-Hikawa's commissioned v2.1 landing page and separates the text inspected from
-the **outstanding PDF/page-image verification**. The derivations below and in
-the transfer page are self-contained and do not depend on an uninspected PDF.
+Hikawa's v2.1 landing page and separates the text inspected from the
+**outstanding PDF/page-image verification**; the library card's read status
+is unread. The derivations below and in the transfer page are self-contained
+and do not depend on an uninspected PDF.
 
 ## Dictionary
 

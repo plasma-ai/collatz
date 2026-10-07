@@ -7,13 +7,13 @@ desc: |
   connector corridor's realized cells are all open. The first
   theory act is the pre-payment ledger (L331): entries
   pre-paid at slope 2 beta_7, residency invisible to every fixed
-  integer shift. The door closes downward if a constancy-restoring
-  representation of s5's class lands.
+  integer shift at the (19, 30) ladder. The door closes downward
+  if a constancy-restoring representation of s5's class lands.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T23:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:56Z
 ---
 
 # research/wall/wallb/connector/s5_bar_verdict_l323/doors/s5_theory
@@ -39,9 +39,11 @@ approach ramps pre-pay the
 shift-7 channel at slope 2 per step into a realized cell, the
 value is funded pointwise by an exact ceiling, and residency depth
 is invisible to s5 — and to every fixed integer shift — by a
-fixed-shift constancy theorem at the cell core. That split (entries
-taxed, residency free) is the sharp form of what "reading the
-corridor" costs a fixed-shift instrument.
+fixed-shift constancy theorem at the cores of the residency ladder,
+proved at the (19, 30) floor cell (the congruence argument is
+cell-generic, but no other cell's ladder is certified). That split
+(entries taxed, residency free) is the sharp form of what "reading
+the corridor" costs a fixed-shift instrument.
 
 **Reopen and close conditions.** The door closes downward (walled)
 if a kill of the standing genre lands on s5's class: a

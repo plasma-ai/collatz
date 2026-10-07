@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:56Z
 ---
 
 # research/wall/wallb/connector/theorem_dl_deep_horn_ladder_l334/doors/deep_anchor_terrain
@@ -25,13 +25,14 @@ updated: 2026-09-05T00:54:50Z
 **The terrain gap, DL-facing.** Every realized K-local anchor in the committed
 batteries has depth d in {2, 3}, and every realized hop has L in [3, 6]: the
 ladder laws' deep regime — where the escalation map d -> ceil((5d - 2)/3)
-iterates, the headroom floor binds at tens of bits, and cascades could chain —
-is supported by the analytic proof alone. Natural convergent-prefix terrain
-cannot supply it (the joint event of a deep entry and Phi-suffix-minimality over
-a window has density roughly 2^{-8d/3}); the Terras parity-word lift (template
-1^d 0 1^{d'} 0, keep-all residue discipline) manufactures d = 4..40 K-local
-anchors cheaply, at and beyond the theorem's own hypothesis floor
-K >= p + d - 1. This is the same engineered-terrain program as the
+iterates, the DL-5 headroom floor turns positive (d >= 17) and rises linearly,
+and cascades could chain — is supported by the analytic proof alone. Natural
+convergent-prefix terrain cannot supply it (the joint event of a deep entry and
+Phi-suffix-minimality over a window has density roughly 2^{-8d/3}); the Terras
+parity-word lift (template 1^d 0 1^{d'} 0, keep-all residue discipline)
+manufactures d = 4..40 K-local anchors cheaply, at and beyond the theorem's own
+hypothesis floor K >= p + d - 1. This is the same engineered-terrain program as
+the
 [[research/wall/wallb/connector/theorem_aw_anchored_depth_law_l332/doors/deep_anchor_terrain/_index|deep_anchor_terrain]]
 door of L332, read at this claim's laws.
 
@@ -50,7 +51,10 @@ continuation-eligible counting, so engineered chains are the only
 route to a populated DL-6 regime, and they are exactly the test
 bench the pre-repay recurrence gap on the undercut ledger
 [[theory/wall/wallb/connector/L336_theorem_uc_undercut_ledger/_index|L336]]
-asks for.
+asks for. The lifted 61-member two-hop family on that ledger (least
+member 2139, anchor depths 2, 3, 5) is a first such chain, realized
+by hop kind: its second repay's climb exits the window, so it is not
+a continuation-eligible chain.
 
 **Binding conditions.** (1) The generator must filter the FULL per-K
 anchor predicate: least members of a residue class are K-dependent —

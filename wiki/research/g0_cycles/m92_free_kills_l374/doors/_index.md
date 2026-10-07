@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:09:39Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:19:36Z
 ---
 
 # research/g0_cycles/m92_free_kills_l374/doors
@@ -31,5 +31,7 @@ closures and a k-uniform theorem for all k.
 
 ***
 
-The two doors are the claim's honest boundaries: what the kills,
-ladders, and instrument measurably do NOT close.
+The two doors are the claim's honest boundaries: the m = 94 wide
+cells, which the kills, ladders, and instrument measurably do NOT
+close, and the negative-sector classification, whose closures are
+measured only through k = 30 and not proved for every k.

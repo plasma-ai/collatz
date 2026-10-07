@@ -44,8 +44,8 @@ is provenance prose only and its tier 0 rests on _proof.md.
 ***
 
 All three doors are open and independent: the port is mechanical
-pipeline work owned by the lean lane; the plank door is where an
-execution pass (the Lemma U proof plus a certified occupancy
-exponent) would drop the corridor channel; the census door is
+pipeline work in the Lean tree; the plank door is where a proof
+of Lemma U plus a certified occupancy exponent below 1 would
+drop the corridor channel; the census door is
 where an exceedance theorem (not more census) would advance the
 hover program.

@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T20:00:00Z
-updated: 2026-07-30T20:00:00Z
+updated: 2026-10-07T21:24:50Z
 ---
 
 # The HR clause as a geometric-gap demand on large continued-fraction digits
@@ -94,12 +94,12 @@ per index. The three reference points:
 | all-1 continued fraction (the absolute floor) | `log_2 phi = 0.6942` |
 | **what clause HR demands** | **1** |
 | almost every real (Lévy's constant, `pi^2/(12 ln 2 * ln 2)`) | `1.7118` |
-| measured for `log_2 3` on the certified prefix (`j = 20, 60, 117`) | `1.6500, 1.6833, 1.5983` |
+| measured for `log_2 3` on the certified prefix (`j = 20, 60, 117`) | `1.6264, 1.6797, 1.5927` |
 
-On the certified range `q_j > 2^(j-2)` holds at every level with a minimum bit
-surplus of 2 (at `j = 8`), so HR is free there **for any positions of the large
-digits whatsoever**; the position demand of (B)-(D) binds only if the growth
-drops toward the all-1 floor.
+On the certified range `q_j > 2^(j-2)` holds at every level with a minimum
+surplus of 3.38 bits (at `j = 8`: `q_8 = 665` against `2^6`), so HR is free
+there **for any positions of the large digits whatsoever**; the position demand
+of (B)-(D) binds only if the growth drops toward the all-1 floor.
 
 Consequently the demand is a **disjunction**, not a run-length bound: HR(j)
 follows from ladder surplus (A') *or* from large-digit position (B)-(D), and
@@ -168,15 +168,16 @@ constant of its kind.
 headroom, and (D) holds in its exact Fibonacci form at all 44 consecutive
 pairs. The ladder-aware allowance is far larger still: comparing the exact
 all-1 ceiling `F_{t+1}q_h + F_t q_{h-1} > 2^{t+2}` with the actual run length
-gives a worst-level margin of `19/3 = 6.333...x` (at `j = 14`, actual run 5,
-allowance 37) and `149.25x` at `j = 117` (actual run 3, allowance 596).
+gives a worst-level margin, measured as (allowance + 1)/(run + 1), of
+`19/3 = 6.333...x` (at `j = 14`, actual run 5, allowance 37) and `149.25x` at
+`j = 117` (actual run 3, allowance 596).
 
 ## (E) The exact dyadic threshold for {1,2}-runs (exact finite computation)
 
-The residue paragraph of the door's `_index.md` states the enemy as "a run
-whose digits average below 3/2 falls behind (G)". The average is not the
-invariant — the normalized continuant is — and the threshold constant is
-**strictly above** average `3/2`:
+The residue paragraph of the door's `_index.md` states the enemy through the
+digit average ("a run whose digits average at most 3/2 falls behind (G)"). The
+average is not the invariant — the normalized continuant is — and the
+threshold constant is **strictly above** average `3/2`:
 
 * the periodic word `(2,2,1,2,1,2,1)`, average `11/7 > 3/2`, has period matrix
   `[[97,41],[71,30]]`, trace 127, determinant −1, and
@@ -302,8 +303,8 @@ that verification pass; the norm bound's own direction stands.)
     # exit 0; controls: --control cert_break, --control k_proxy each exit 1
 
 The `k_proxy` control re-runs the (13,7) classification under the
-continuant-entry proxy (the defect this pass found in the first sweep
-engine) and must fail: `K = 6656 <= 2^13` misclassifies a word whose
+continuant-entry proxy (the defect found in the first sweep engine) and must
+fail: `K = 6656 <= 2^13` misclassifies a word whose
 Perron root `~8357.999` survives.
 
 
@@ -315,7 +316,9 @@ At an active depth `r`, the two clauses have allowances of different orders:
   ceiling is `T_1(r) = max{t : F_{t+1}q_{r+1} + F_t q_r > 2^{t+2}} =
   c_phi*log_2 q_{r+1} + O(1)`;
 * the **(W)/WR** allowance is exponential in the index: the exact rational
-  bound of `demand_set_theorem`'s clause WR gives
+  bound of
+  [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/demand_set|demand_set]]'s
+  clause WR gives
   `T_W(r) >= (N_r/4 - (133/10)l - 2 + 572/25)/(572/25 + 4)` with
   `l = bitlength(q_{r+1})`, and `N_r >= p_{r-1} - 21 >= F_r - 21 >=
   phi^(r-2) - 21`, while `l = O(log_2 q_{r+1})`. In both activation cases

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z
-updated: 2026-08-05T00:00:00Z
+updated: 2026-10-07T21:17:18Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/verification_record
@@ -33,7 +33,8 @@ The deciding surfaces:
   witness transplants the j = 7, r = 52 values `A - V = 484`,
   `q - B = 56` onto j = 8, r = 315; direct full-carry evaluation at the
   printed coordinates instead gives `c' = 143`, `V = 499`, `B = 346`,
-  `A - V = 1038`, `q - B = 319`.
+  `A - V = 1038`, `q - B = 319` (still r + 4 > r + 3, so the corrected
+  row would still break the delta <= 3 step).
 - **Residual arbitrary-width prose.** The frontmatter, observation
   section, and evidence docstring still assert present-tense
   arbitrary-width "verbatim" transport beside the expressly k = 2
@@ -61,6 +62,9 @@ controls).
 
 No standing moves on this record: the width-three statement keeps its
 candidate standing and the walled wider-width witnesses of the Standing
-block keep their standing. The repairs have not been made; until they
-land, the spliced witness row and the arbitrary-width transport prose
-stand refuted as stated above.
+block keep their standing. As read on 2026-10-07, the lead's frontmatter
+and observation section confine the verbatim transport to k = 2, but the
+spliced witness row, the evidence docstring's width-w closure sentence
+and the mixed_rung delegation are unrepaired; until those land, the
+spliced witness row and the arbitrary-width transport prose stand
+refuted as stated above.

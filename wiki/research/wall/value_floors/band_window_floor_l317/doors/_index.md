@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:36:47Z
-updated: 2026-09-18T00:16:18Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/wall/value_floors/band_window_floor_l317/doors
@@ -24,9 +24,9 @@ obligations; the orientation-surrogate leg is discharged by the
 filed anchored depth law (L332, tier 0).
 
 [[research/wall/value_floors/band_window_floor_l317/doors/sharpness_above_b1/_index|sharpness_above_b1/]]: Whether the band floor is attained at widths B >= 2: sharp at
-B = 1 by the root chain; at B >= 2 the populated cells sit
+B = 1 by the root chain; at B = 2..5 the populated cells sit
 strictly above the floor (realized minimum slack datum at B = 5:
-root 934, r = 6, slack 9). Dormant -- a finite question per
+root 9, r = 6, slack 934). Dormant -- a finite question per
 width, unconsumed downstream.
 
 ***

@@ -28,10 +28,15 @@ family-at-a-time — bands instead of points. Tier-0 lead material.
 
 One lead stands on this claim, open: the translate-family band kill —
 Lemma T's survivor trichotomy fed the population it awaits (L369's
-corner-slice census, killed one candidate at a time) through
-the classifier that already exists (L120's block-move algebra, whose
-single moves are exactly the two-block translate directions), so
-whole families decide at once — empty, everything, or one class mod
-ord_p(2/3). The recorded upgrade is a worked family kill on one
-certified census band. The lead is a navigation observation only —
-it names the chain and asserts nothing about standing.
+corner-slice census, killed one candidate at a time) through a
+classification into two-block translate families, so whole families
+decide at once — empty, everything, or one class mod ord_p(2/3). The
+lead proposes L120's block-move algebra as the classifier; the
+dictionary is not one-to-one: an L120 single move transfers one even
+step between letters, while one Lemma T step moves the separators after
+blocks i, ..., j - 1 one letter later, a composite of
+l_i + ... + l_{j-1} single moves whose intermediates leave the m-block
+skeleton when a moved separator exceeds 1. The recorded upgrade is a
+worked family kill on one certified census band. The lead is a
+navigation observation only — it names the chain and asserts nothing
+about standing.

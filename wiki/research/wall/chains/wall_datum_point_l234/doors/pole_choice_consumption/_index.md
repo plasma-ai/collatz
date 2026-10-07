@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:20Z
 ---
 
 # research/wall/chains/wall_datum_point_l234/doors/pole_choice_consumption
@@ -51,8 +51,9 @@ integral consequence.
 **What passing would mean.** A pass would be the first sign-consuming
 argument in the family — the mechanism the point mint localizes
 everything toward: the channel integer R(w) is the word polynomial
-evaluated at the point, so a consumer must read the point through the
-channel at fixed integers. A proof that nothing can pass — that every
-integral-orbit conclusion is invariant under the anchor swap with
-blind inputs held fixed — would close the sign-consumption program on
-this face instead; no such proof is known.
+evaluated at the point's magnitude (R(w) = q^{r-1} P_w(1/q)), so a
+consumer must read the point through the channel at fixed integers.
+A proof that nothing can pass — that every integral-orbit conclusion
+is invariant under the anchor swap with blind inputs held fixed —
+would close the sign-consumption program on this face instead; no
+such proof is known.

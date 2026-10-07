@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428
@@ -27,12 +27,14 @@ what the door is not.
 [[research/g1_tower/shared_break_ledger_l428/leads/_index|leads/]]: Observations on the shared break ledger, one per directory. Four
 aim at the demand rate law — the two-completion pin, the
 re-anchoring nexus, the cross-break rate mint, and
-one_purchase_both_horns — beside the carry/refill instruments
-(cofactor law, refill-occupancy drift, seam-refill depth production,
-carry handoff, least-representative floors, record-margin
-separation) and the dead lanes (schedule-level insufficiency,
-uniform flat-run law, tao-decay instrument). Author-recorded
-(tier 0).
+one_purchase_both_horns — beside the carry/refill instruments and
+designs (cofactor law, refill-occupancy drift, seam-refill depth
+production, carry handoff, least-representative floors,
+record-margin separation, prepaid agreement ledger, one injection
+in two dresses, quantized record improvement) and the dead lanes
+and bars (schedule-level insufficiency, uniform flat-run law,
+tao-decay instrument, finite-modulus closure wall).
+Author-recorded (tier 0).
 
 [[research/g1_tower/shared_break_ledger_l428/routes/_index|routes/]]: Routes to the demand rate law (gap g1 of L527's clearance_rate_path
 map), one per directory: the burned-seed word oracle, the depth-dlog

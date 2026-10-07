@@ -3,12 +3,13 @@ name: research/g2_divergence/bx/backward_tree_floor_l97/doors
 desc: |
   Doors of L97: the open level2_phase_average program -- lift
   gamma above 1/4 from the same axiom subset by phase-averaging the
-  mod-9 doubling 6-cycle with an exact Perron-root certificate;
-  first rungs realized as the level-2/level-3 phase engines.
+  mod-9 doubling 6-cycle with an exact Perron-type certificate, then
+  refine with deeper package levels; first rungs realized as the
+  level-2 and (at BX level 3) level-3 phase engines.
 tags: []
 sources: []
 created: 2026-07-23T21:05:10Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:25:09Z
 ---
 
 # research/g2_divergence/bx/backward_tree_floor_l97/doors
@@ -25,6 +26,6 @@ level-2 and level-3 phase engines (L95 and L103).
 ***
 
 One open door. The engine's worst-case gamma = 1/4 has known headroom
-inside the same axiom subset; the phase-average program holds it, and
-its first realized rungs are the level-2 and level-3 phase engines
-(L95 and L103).
+inside the same axiom subset (L95, gamma > 0.32 at BX level 2), and
+more with deeper package levels (L103 and the windowed L130 at BX
+level 3); the phase-average program holds it.

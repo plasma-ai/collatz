@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T13:12:14Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/spine_potential/syracuse_wedge_price_l142/doors
@@ -34,10 +34,10 @@ strict integer certificate, with no asymptotic step to break.
 off-base constant log2(10/3), or toward log2(3 + 1/m) at value
 floor m, using the per-floor certificate machinery -- every
 draw is one integer comparison. The program: which floors and
-denominators the regime-II LP (the marginal-regime feasibility
-program defined on the claim page) actually needs, and whether
-the quarter-bit gap can be widened where the additive entry
-channel bites.
+denominators the regime-II LP (the open obligation-family search
+the claim page names but does not define) actually needs, and
+whether the quarter-bit gap can be widened where the additive
+entry channel bites.
 
 ***
 

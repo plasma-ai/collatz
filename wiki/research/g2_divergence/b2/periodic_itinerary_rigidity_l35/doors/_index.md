@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:20:58Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:45Z
 ---
 
 # research/g2_divergence/b2/periodic_itinerary_rigidity_l35/doors
@@ -34,7 +34,8 @@ conjecture is right.
 
 ***
 
-Two open doors, both sign-sensitive by design: the divergence frontier
-(Q1) and the density frontier (Q5) inside Level M. Neither has a
-recorded attack that survives; both name exactly which extra input any
-answer must consume.
+Two open doors inside Level M: the divergence frontier (Q1) and the
+density frontier (Q5), the second sign-sensitive by design. Neither has
+a recorded attack that survives; both name the extra input an answer
+must consume (2-adic affine integrality or more for a no to Q1, the
+offset sign for Q5).

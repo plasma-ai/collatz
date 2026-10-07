@@ -6,14 +6,14 @@ desc: |
   sector is exactly the lag sequence. The gate sequence ran to
   completion -- counting readers died (L311), value readers split
   (L312), and the segment-exchange closure (L471) collapsed
-  everything above the lag multiset -- so the hunt space above
-  the ledger is closed and the live question moved to L312's
-  integral upper wall. Walled.
+  everything above the lag multiset at the cap-2 corridor floor
+  -- so the hunt space above the ledger is closed and the live
+  question moved to L312's integral upper wall. Walled.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T23:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:31Z
 ---
 
 # research/wall/value_floors/blindness_boundary_l310/doors/aggregation_residual
@@ -35,7 +35,7 @@ either kill it against the boundary or extract its forced
 content. The sequence ran to completion:
 
 - Counting functionals of the lag stream (nesting depths,
-  tightening counts) die first-class:
+  tightening counts) die at the first gate:
   [[theory/wall/value_floors/L311_cone_nesting_death/_index|L311]].
 - Value functionals of the lag stream split: sup-lag dies at
   certificate level, the mean-lag floor survives with a forced
@@ -45,8 +45,9 @@ content. The sequence ran to completion:
   by segment exchange, and the collapse is total:
   [[theory/wall/value_floors/L471_segment_exchange_ledger_collapse/_index|L471]]
   proves the committed clause system reads nothing across segment
-  seams, so every committed-forced anchor-stream functional
-  factors through the lag multiset, whose forced inventory is
+  seams, so at the cap-2 corridor floor every committed-forced
+  anchor-stream functional factors through the lag multiset,
+  whose forced inventory is
   exactly the anchor count (the case hypothesis) plus the
   mean-lag reader R_J; the multiset's residual freedom (chain
   counts, individual lag values above the corridor floor) is

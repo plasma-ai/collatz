@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-24T01:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:31Z
 ---
 
 # research/wall/wallb/d1/manufacture_funnel_l293/doors/uniform_score_window
@@ -32,9 +32,9 @@ many anchors, turning the funnel into a single local test.
 in a fixed window. The deferral mechanism is the obstruction: a
 pd-free stretch converts future depth into present deferral at
 exchange rate 2/3, and the deferred head can be made arbitrarily
-large relative to any fixed window — the witness family launches a
-depth-300 head across a 100-step pd-free stretch (the identity
-3 dep = 2 g + carried-D3-head, in vivo 900 = 200 + 700). Any
+large relative to any fixed window — the engineered witness launches
+a depth-300 head across a 100-step pd-free stretch (the identity
+3 dep = 2 g + carried-D3-head, on the witness 900 = 200 + 700). Any
 uniform W(M) is beaten by engineering the deferral longer than W.
 
 **What survives the wall.** The MS max-form with per-road windows is

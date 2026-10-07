@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-22T04:44:34Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research
@@ -36,8 +36,8 @@ the anchor stream in depth and mantissa coordinates, the
 anchor-clearance reduction restating H1 on the clearance, the
 effective irrationality measure for log2(3) and the horizons it
 fences, the recycling and bounded-bank exclusions, and the
-tape-infinitude form. Open: the divergent-side demand rate law and the
-recycling funnel's composition.
+tape-infinitude form. Open, among many doors: the divergent-side
+demand rate law and the recycling funnel's composition.
 
 [[research/g2_divergence/_index|g2_divergence/]]: Research on divergence and the floors it forces on the bad set B.
 Families: bad-set skeleton and predecessor floors (b1), the

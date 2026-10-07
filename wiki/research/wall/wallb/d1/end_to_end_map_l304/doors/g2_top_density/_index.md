@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:41Z
 ---
 
 # research/wall/wallb/d1/end_to_end_map_l304/doors/g2_top_density
@@ -19,17 +19,19 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-The second divergence horn, sharpened by the pinch: an orbit
-surviving in H2 runs at density 1/L3 - O(log N / N) with bounded pd
-checkpoint depth — combinatorially rigid statistics. The named wall
-is the reason the horn is genuinely open rather than nearly closed:
-the BL4 word family ((1,1,0)^R, walk 121 -> 182 -> 91 -> 137 -> 206,
-density 2/3 > 1/L3 by 3^2 > 2^3, checkpoint depths <= 2, value
-factor 9/8 per period) has exactly H2's statistics as a word, so any
-argument that only consumes density, depth, and ledger data proves
-too much — it would kill the word family, which exists. A kill must
-therefore read integral germ lock-in: why no integral orbit tail
-realizes the word statistics. The sibling engine rows L260/L261
-(bare ids) attack this face; the localization of
+The second divergence horn, sharpened by the pinch (L3 = log2 3
+throughout, not a claim id): an orbit surviving in H2 runs at density
+at least 1/L3 - O(log N / N) with bounded pd checkpoint depth —
+combinatorially rigid statistics. The named wall is the reason the
+horn is genuinely open rather than nearly closed: the BL4 word family
+((1,1,0)^R, walk 121 -> 182 -> 91 -> 137 -> 206, density 2/3 > 1/L3
+by 3^2 > 2^3, pd-checkpoint depths <= 2 (the raw walk visits depth 3,
+at 103), value factor 9/8 per period) has exactly H2's statistics as
+a word, so any argument that only consumes density, depth, and ledger
+data proves too much — it would kill the word family, which exists. A
+kill must therefore read integral germ lock-in: why no integral orbit
+tail realizes the word statistics. The sibling engine rows L260/L261
+(bare ids) attack this face, and each states that it does not close
+G2'; the localization of
 [[theory/wall/wallb/d1/L242_cascade_or_descend/_index|L242]] keeps the horn
 scoped to densities above the cascade threshold.

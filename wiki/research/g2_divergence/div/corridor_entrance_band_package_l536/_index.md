@@ -4,7 +4,7 @@ desc: |
   Approaches to the two obligations L536's roadmap sets before any
   promotion: an independent recomputation of the n=1200 exact-rational
   Collatz-Wielandt brackets, and a proof of the asserted
-  "complexity = n+1" factor enumeration. The one lead matches them to
+  "complexity == n+1" factor enumeration. The one lead matches them to
   the L494/L495 certified bracket engine and L348(c)'s Sturmian
   complexity bound, with one unverified identification -- the
   enumerated factors must be the Sturmian driving skeleton, not the
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:26:59Z
 ---
 
 # research/g2_divergence/div/corridor_entrance_band_package_l536

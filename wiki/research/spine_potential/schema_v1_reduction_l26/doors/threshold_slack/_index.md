@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T12:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:42Z
 ---
 
 # research/spine_potential/schema_v1_reduction_l26/doors/threshold_slack
@@ -27,10 +27,10 @@ slack at the boundary in either direction -- a violating class member at or
 above N_c, or (as a soundness probe of the threshold derivation) a
 satisfying member strictly below the exact rational bound. Degenerate
 inputs are part of the same approach: margins at the open boundary q = 1,
-zero-length windows (self-defeating, since start = end residue makes the
-coefficient q * g * 2^0 - 3^0 * g < 0 impossible to sign favorably --
-(C4) demands L_c >= 1 anyway), and incomplete partitions slipped past
-(C1).
+zero-length windows (self-defeating: start and end residues coincide, so
+the coefficient is q * g * 2^0 - 3^0 * g = (q - 1) * g < 0, never
+positive -- and the certificate's data demand L_c >= 1 anyway), and
+incomplete partitions slipped past (C1).
 
 The wall is the equivalence recorded in (C4): by (B2)
 and cross-multiplication, the obligation at n is *equivalent* to
@@ -44,7 +44,9 @@ page, so the judgment is prose, not a separate walling theorem.
 **Machine leg.** `evidence/main.py` (threshold-exactness leg) checks both
 directions on a deterministic grid of class/gauge/margin combinations --
 obligation holds at sampled members at and above N_c, fails at every
-member below the exact bound -- and the mutation leg (thresholds lowered
-by one) must and does produce violations. Degenerate-input probes
-(q outside (0,1), incomplete partitions, undetermined windows) are
-rejected by the checker legs.
+member below the exact bound -- and the mutation leg (each threshold
+lowered to the class member just below it) must and does produce
+violations. The checker leg rejects the degenerate inputs q = 1 and
+q = 3/2, a non-positive gauge and an incomplete partition; an
+undetermined window is refused by the checker's window-length test, but
+no leg probes that refusal.

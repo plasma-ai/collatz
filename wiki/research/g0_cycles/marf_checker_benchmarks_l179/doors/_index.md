@@ -6,7 +6,8 @@ desc: |
   language, a tuple-mode prover generalizing the ad-hoc GCD route
   to the shift-and-add algorithm family) and basin_certificates
   (walled by L167 transported to the twin: the class cannot
-  express basin descent even where it is true, and a language
+  express basin descent, its refusals independent of whether
+  descent holds above the audited range [1, 136], and a language
   that could would carry the open conjecture's own strength).
 tags: []
 sources: []

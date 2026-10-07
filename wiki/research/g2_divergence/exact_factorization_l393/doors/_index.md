@@ -28,6 +28,9 @@ pass.
 ***
 
 One way in: the two-band residual is the whole of what clause (d)
-leaves open, and it is shared terrain -- the same bands the KS-mass
-composite finances. The door carries the obstruction inventory,
-led by the Proposition-U screening law.
+leaves open (clause (d) itself conditional on the open L535 weld),
+and it is shared terrain -- the same bands to which that weld
+reduces kill(S), whose closing shape the re-scoped L565 records only
+as a conditional cashing lemma under named financing hypotheses. The
+door carries the obstruction inventory, led by the Proposition-U
+screening law.

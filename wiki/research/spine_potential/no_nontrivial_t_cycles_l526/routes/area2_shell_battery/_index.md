@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-10-07T20:07:24Z
+updated: 2026-10-07T21:12:39Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/area2_shell_battery
@@ -23,12 +23,13 @@ updated: 2026-10-07T20:07:24Z
 **Status: open.**
 
 The exclusion-battery architecture on the two-defect stratum, filed as a
-TEMPLATE route: the uniform-in-level closure of the area-2 stratum itself
-exists as [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]] (open:
+TEMPLATE route: the uniform-in-level closure of the two-unit-defect part
+of the area-2 stratum is posed as
+[[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]] (open:
 its earlier dossier was refuted as stated, Lemma SZ underived; the
 repaired dossier is a candidate proof with one audit filed and
-ungraded), and this route never re-proposes it, never cites it as
-closed. What the
+ungraded; the magnitude-2 single-defect component is not covered),
+and this route never re-proposes it, never cites it as closed. What the
 route carries is the battery that measured clean and the lift it poses.
 Tier-0 throughout; tiers read live from `wiki/lemmas.md`.
 
@@ -75,7 +76,10 @@ Lift the battery onto the straddle residual the two-defect frontier
 names -- the `r = 2` straddle class
 ([[research/spine_potential/no_nontrivial_t_cycles_l526/leads/straddle_class_frontier/_index|straddle-class
 frontier]]: 7,357 residual configurations at `j = 7`, of which 2,514
-straddles resist the one-shift cover) -- battery steps re-derived for
+straddles resist the one-shift cover; the repaired L576 bridge's mixed
+`X2` shift closes all 7,357 per configuration as a candidate proof,
+audit ungraded, so this lift is an independent route to a residual
+already claimed) -- battery steps re-derived for
 straddle geometry (the seam crosses the fold, so the CRT join at step 4
 is the step that changes). First cheap probe: run steps 1-3 verbatim on
 the 2,514 resisting straddles at `j = 7` and tabulate the survivors per

@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:14:38Z
 ---
 
 # research/wall/wallb/d1/three_roads_l292/doors/realizability
@@ -32,11 +32,13 @@ orbit can SUSTAIN any of the three demands.
 Each road ends in a manufacture demand with its own terrain. R1
 forces deep-or-excess events recurring at every size S with explicit
 gaps — the critical-line and run-unbounded terrain surviving L265's
-cap kill. R2 forces unbounded sub-critical mass, the
-cascade-or-descend zone where checkpoint depths are forced to grow
-at linear rate; its deferral mechanism is quantified exactly by the
-ledger identity 3 dep = 2 g + carried-D3-head (L305), and its
-zero-deferral coast mechanism is worked at L293 and onward. R3
+cap kill. R2 forces unbounded sub-critical mass in the
+cascade-or-descend terrain; its deferral mechanism is quantified
+exactly by the ledger identity 3 dep = 2 g + carried-D3-head (L305),
+and its zero-deferral coast mechanism is worked at L293 and onward.
+L293 also fences this road: dip segments are descent windows, any
+cascade connection is interpretive only, and unbounded mass alone
+does not force unbounded arrival storage (the D3 = 0 coast horn). R3
 forces deep arrivals directly — the germ(-1) consumption question of
 the construction lane's spectrum combinatorics. The engineered tower
 realizes all three simultaneously at finite scale (the confrontation
@@ -46,6 +48,6 @@ a single integral orbit.
 
 No walled attempt is recorded here: nothing on this row or its
 upstream chain refutes any road's realizability, and no claim is
-filed that any road is realized (no divergent orbit exists to
+filed that any road is realized (no divergent orbit is known to
 sample). The door is the sharpened residual of the divergence
 question on the F2 face, routed — not answered — by the trichotomy.

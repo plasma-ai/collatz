@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T09:16:32Z
-updated: 2026-07-30T09:16:32Z
+updated: 2026-10-07T21:24:50Z
 ---
 
 # (S1) proved — the explicit Archimedean window for the depth continuant
@@ -240,7 +240,10 @@ With (S1) proved, the reduction note's criterion is a proved lower bound on
 items below. Items 1–3 are discharged inside
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/selector_theorem|selector_theorem]]
 (the height law (H)/(HD), the eleven-family endpoint table driven by the two
-derived ratios, and the finite tie datum (H4)); item 4 is that theorem's
+derived ratios, and the finite tie datum, once hypothesis (H4) and now proved
+level-free on
+[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/h4_level_free|h4_level_free]]);
+item 4 is that theorem's
 stated limitation, sharpened on
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/depth_reach|depth_reach]].
 They are kept here in their original form because they document why the

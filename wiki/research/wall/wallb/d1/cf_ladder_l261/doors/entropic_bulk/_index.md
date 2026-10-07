@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:30Z
 ---
 
 # research/wall/wallb/d1/cf_ladder_l261/doors/entropic_bulk
@@ -27,9 +27,10 @@ that agrees with some fixed supercritical profile except at d
 defects obeys the exact certificate 2^{L-d} <= (D X + c_max)^{d+1},
 so sustained agreement needs exponentially large values. A window
 whose word carries positive entropy against EVERY fixed profile —
-defects at a positive rate however the profile and phase are
-chosen — satisfies the certificate vacuously: the floor sees
-nothing.
+defects at a positive rate delta however the profile and phase
+are chosen — satisfies the certificate once
+log2(D X + c_max) >= (1 - delta)/delta, a bound independent of L:
+the floor sees nothing.
 
 That entropic supercritical bulk is this door. Value growth on the
 supercritical side is exponential in the density excess (the

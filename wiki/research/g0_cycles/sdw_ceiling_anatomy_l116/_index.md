@@ -5,14 +5,14 @@ desc: |
   integer delta-geometric minima towers, collapsing the ceiling m
   delta^m to m log m; by L118 any kill must consume the closure
   congruence. The two inequality shapes closing the residual window a
-  total kill leaves: a superlinear floor K > C m log_2 K, C >= 14.3 (N1;
-  known m-growing floors are linear), or an m-aware margin bound (N2;
+  total kill leaves: a superlinear floor K > ~14.3 m log_2 K (N1; known
+  m-growing floors are linear), or an m-aware margin bound (N2;
   polynomial-type linear-forms bounds reproduce the log_2 K term, so
   constants cannot help).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:21:07Z
 ---
 
 # research/g0_cycles/sdw_ceiling_anatomy_l116

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T17:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:18:08Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/m_transport_lemma
@@ -55,7 +55,8 @@ budget-relative depths cofinally along the tracked continuation.
   v2(x+1) = 29 and excess E = 2; independently replayed (orbit reaches
   1 after 295 shortcut steps; replay maximum E = 2). The complete
   census below 2^24 (8,388,607 odd seeds) has maximum E = 1, and
-  62,843,598 further odd seeds precede the witness — the cap was a
+  54,454,991 further odd seeds lie between 2^24 and the witness
+  (62,843,598 odd seeds above 1 precede it in all) — the cap was a
   finite-census artifact. Any transport statement must price ≥ 2 bits
   of excess and cannot cite the old cap.
 - Cross-class uniformity of next-depth statistics is FALSE, in the

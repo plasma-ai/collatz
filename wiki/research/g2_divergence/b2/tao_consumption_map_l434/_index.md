@@ -4,15 +4,16 @@ desc: |
   The two gaps between Ax1-Ax5 and Tao's conclusion left open by L434's
   consumption map: the first-passage/restart implication ([GAP-FP]),
   with no class-level proof, and the character-sum decay import
-  ([IMPORT-CS]), whose quantifiers and beta != 1 transfer rider are
-  unpinned. Two unverified literature leads bear on the import: Tao
-  2022's Proposition 1.17, whose decay statement has no digit-block
-  condition and would dissolve the rider, and Wegner's constant-offset
-  3x+k relation.
+  ([IMPORT-CS]), whose source quantifiers are pinned at Tao's
+  Proposition 1.17 in the held arXiv v7 while the class identification
+  and beta transfer remain open. Two literature leads bear on the
+  import: that Proposition 1.17 pin, which carries no digit-block
+  hypothesis, and Wegner's constant-offset 3x+k relation, reported from
+  an unheld preprint and unchecked.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g2_divergence/b2/tao_consumption_map_l434
@@ -21,15 +22,16 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g2_divergence/b2/tao_consumption_map_l434/doors/_index|doors/]]: Doors of L434: the two named gaps between Ax1-Ax5 and TaoCC -- the
 open first-passage/restart implication [GAP-FP], and the
-character-sum decay import [IMPORT-CS] with its unpinned
-quantifiers and beta-transfer rider.
+character-sum decay import [IMPORT-CS], whose source quantifiers
+are pinned at Tao's Proposition 1.17 while class adoption and the
+beta transfer remain open.
 
-[[research/g2_divergence/b2/tao_consumption_map_l434/leads/_index|leads/]]: The claim's lead folder: headline decay pin (the [IMPORT-CS]
-pin exists at headline grade in Tao 2022's Proposition 1.17, a
-grade that dissolves the beta != 1 digit-complexity rider) and
-wegner offset transfer (Wegner's 3x+k relation as a printed
-constant-offset discharge of the same rider, with the [GAP-J2b]
-no-print boundary). One directory per idea.
+[[research/g2_divergence/b2/tao_consumption_map_l434/leads/_index|leads/]]: The claim's lead folder: headline decay pin (Tao's Proposition 1.17
+in the held arXiv v7 pins the [IMPORT-CS] source quantifiers with no
+digit-block hypothesis; class identification and the beta transfer
+remain open) and wegner offset transfer (a constant-offset 3x+k
+relation reported from Wegner's unheld preprint, unchecked, with a
+reported no-print boundary for [GAP-J2b]). One directory per idea.
 
 ***
 

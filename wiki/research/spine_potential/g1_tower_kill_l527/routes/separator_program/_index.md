@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T06:10:00Z
-updated: 2026-10-07T20:08:12Z
+updated: 2026-10-07T21:18:08Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/separator_program
@@ -175,8 +175,12 @@ probe record under
   (L577(E) with the canonical witness). All comparisons live in
   disjoint consecutive windows: the pd layer is ONE Z-counter,
   window-reset, sign-tested, nesting depth 1. Exact-integer record:
-  zero exceptions over 2,958,170 + 1,449,720 windows on disjoint seed
-  ranges (evidence/window_normal_form_probe.py).
+  zero exceptions over the retained probe's 1,449,720 windows (seeds
+  3001–6000, 2,000 steps; evidence/window_normal_form_probe.py), of
+  which 1,410,665 lie on the trivial 1 ↔ 2 cycle, where the checks
+  hold automatically, with 3,524 interior anchors in all; a further
+  2,958,170 windows on a disjoint seed range are recorded without a
+  retained probe.
 - **`W_{H1}` is Π⁰₃-complete (candidate).** Hardness via a
   ±1-depth-walk gadget through the normal form (all 9,330 bounded
   gadget tuples machine-verified); consequence: no logic compiling to

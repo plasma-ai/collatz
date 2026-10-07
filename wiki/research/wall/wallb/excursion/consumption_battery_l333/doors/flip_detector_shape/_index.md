@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T01:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:15:38Z
 ---
 
 # research/wall/wallb/excursion/consumption_battery_l333/doors/flip_detector_shape
@@ -26,13 +26,15 @@ read, require truth on one side and a witnessed failure on the
 other (with P4's map-swap variant where the instance carries no
 separate read dial). For THIS shape the confounder hunt is closed:
 the planted cross-fed controls show both detectors can fail on named
-inputs, and the verdicts were adversarially re-derived through
-structurally disjoint routes (closed-form predecessor generation,
-Horner rho evaluation, symbolic affine-residual algebra) agreeing on
-every witness and every control outcome. That closure is bounded by
-the detector's shape, not by the instances: a future battery whose
-flip criterion is shaped differently -- graded sensitivity instead
-of boolean flip, conclusion distance instead of equality, swaps of
-data other than the read's c -- re-opens the question and should run
-the same six instances plus its own planted controls before its
-verdicts are compared to these.
+inputs. The adversarial adjudication described on the claim page
+reproduced the P1-P4 and N1 verdicts and the cleaning-shift table
+with its own machinery in the reviewer legs retained under the
+claim's evidence/verify/ (those legs do not re-run the planted
+controls, and they are a harness without a report, so they confer
+no tier). That closure is bounded by the detector's shape, not by
+the instances: a future battery whose flip criterion is shaped
+differently -- graded sensitivity instead of boolean flip,
+conclusion distance instead of equality, swaps of data other than
+the read's c -- re-opens the question and should run the same six
+instances plus its own planted controls before its verdicts are
+compared to these.

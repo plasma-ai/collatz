@@ -1,15 +1,15 @@
 ---
 name: research/g2_divergence/div/gap_forced_cheapness_floor_l546/leads
 desc: |
-  Leads on the gap-forced cheapness floor: currently the one lead
-  naming the mathematics clause (c) needs before the row can hold
-  tier 1 -- an in-tree derivation of the L341(vi) entrance scale, or
-  a clause (c) restated on clause (d) plus D < 2. Author-recorded
-  (tier 0); one directory per idea.
+  Leads on the gap-forced cheapness floor: one lead naming the
+  mathematics clause (c) needs before the row can hold tier 1 -- an
+  in-tree derivation of the L341(vi) entrance scale, or a clause (c)
+  restated on clause (d) plus D < 2. Author-recorded (tier 0); one
+  directory per idea.
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:26:56Z
 ---
 
 # research/g2_divergence/div/gap_forced_cheapness_floor_l546/leads

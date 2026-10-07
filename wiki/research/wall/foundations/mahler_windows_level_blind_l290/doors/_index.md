@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:21:17Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/wall/foundations/mahler_windows_level_blind_l290/doors
@@ -25,7 +25,7 @@ stands at tier 1 by its own review (2026-09-18); the demand
 stands for L290, at tier 0 (author-recorded).
 
 [[research/wall/foundations/mahler_windows_level_blind_l290/doors/tail_functional_survivors/_index|tail_functional_survivors/]]: Open door: the named survivors of the finite-window kill --
-coefficient decay slopes (= residue levels via the L289
+coefficient decay slopes (bounded by residue level via the L289
 dictionary), full itinerary languages, and the empirical-limit
 statistics V(s). Any Mahler/Fourier foothold on the divergence
 problem must be a TAIL-functional rigidity statement in these

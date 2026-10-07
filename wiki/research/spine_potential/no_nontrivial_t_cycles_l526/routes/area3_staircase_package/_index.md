@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-10-07T20:08:17Z
+updated: 2026-10-07T21:18:48Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/area3_staircase_package
@@ -50,17 +50,20 @@ measured tractability shape:
 
 - **Magnitude-3-times-unit — RETIRED as a cycle obligation.** Walling
   brick: [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]'s
-  claim row — the letters of `s_j` lie in `{1, 2}`, so every single-seam
-  move of magnitude `>= 2` drives a letter to `<= 0`: the whole partition
-  is letter-invalid, hence cycle-vacuous. The "fastest publishable rung"
-  below yields FORMAL-shell ground only, never cycle ground; it stays
+  claim row (L587 is open; the letter count used here is elementary and
+  needs none of its open content) — the letters of `s_j` lie in
+  `{1, 2}`, so every single-seam move of magnitude `>= 2` drives a
+  letter to `<= 0`: the whole partition
+  is letter-invalid, hence cycle-vacuous. Its dossier (posed
+  sub-problem (2) below) yields FORMAL-shell ground only, never cycle
+  ground; it stays
   recorded for its formal content and is not a remaining obligation of
   the area-3 cycle statement. The collapse
   is the area-1 two-monomial object of
   [[theory/g0_cycles/L372_area1_shell/_index|L372]] (tier 0) times the unit 7:
   the H/T/W regimes, rotation/wrap closure, and the
   [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1) tail
-  port verbatim with every constant bumped by at most `log3 7 = 1.78`;
+  port verbatim with every constant bumped by at most `log3 7 < 1.78`;
   the cover-failing small levels are already scanned (`j = 3..7`
   exhaustive, zero valid hits). No new witness family, no new cover case.
   The one arithmetic change to carry: the magnitude-3 defect coefficient

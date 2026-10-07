@@ -2,17 +2,18 @@
 name: research/wall/wallb/d4_d5/wieferich_collapse_l210/doors/wieferich_power_remainder
 desc: |
   Open door: the confined gap terrain above the decided cells --
-  q = p^k (p Wieferich) at r >= 3 and k >= 3, where
-  ord_{p^4}(2) = d p^2 resumes the level lift with base p^2. The
-  closure is L251's stabilization theorem (attain-or-empty at all
-  (p^k, r) at both known primes, the known-primes fence staying);
-  the unfenced statement -- all Wieferich primes, ever -- stays
-  open behind the external search bound.
+  q = p^k (p Wieferich) at r >= 3 when k = 2 and at every r when
+  k >= 3, where ord_{p^4}(2) = d p^2 resumes the level lift with
+  base p^2. The closure is L251's stabilization theorem
+  (attain-or-empty at all (p^k, r) at both known primes, the
+  known-primes fence staying); the unfenced statement -- all
+  Wieferich primes, ever -- stays open behind the external search
+  bound.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T03:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:15:27Z
 ---
 
 # research/wall/wallb/d4_d5/wieferich_collapse_l210/doors/wieferich_power_remainder

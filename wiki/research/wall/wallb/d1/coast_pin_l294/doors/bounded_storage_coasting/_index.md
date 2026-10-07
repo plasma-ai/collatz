@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T01:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:30Z
 ---
 
 # research/wall/wallb/d1/coast_pin_l294/doors/bounded_storage_coasting
@@ -31,12 +31,13 @@ exclusive.
 **Why the face is flat, not deep.** The pin and the mirror make deep
 coasting self-defeating: a chain over an odd part with D3(y) large
 manufactures a first-currency arrival of depth >= floor(D3(y)/3)
-immediately past its exit (CP3), so unbounded chain storage feeds
-exactly the pointwise score horn (II). The engineered families keep
-the other side honest: zones 2^j y buy arbitrary coast LENGTH at zero
-storage and fixed exit depth (CP2), so (III) genuinely does not bound
-the entry depth — deep entries over flat odd parts remain legal, and
-any closure of this door must read something other than entry depth.
+at the first pd time after its exit (CP3), so unbounded chain
+storage feeds exactly the pointwise score horn (II). The engineered
+families keep the other side honest: zones 2^j y buy arbitrary coast
+LENGTH at zero storage and fixed exit depth (CP2), so (III) genuinely
+does not bound the entry depth — deep entries over flat odd parts
+remain legal, and any closure of this door must read something other
+than entry depth.
 
 **What a closure must read.** On this face the orbit cofinally
 revisits D3 <= D0 states with unbounded log2 x. The quantitative

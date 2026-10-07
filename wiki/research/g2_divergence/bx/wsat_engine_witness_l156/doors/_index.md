@@ -6,7 +6,8 @@ desc: |
   machine-witnessed), the open counting-compatible surgery toward
   full-class non-entailment, the open threshold-rung successor spec
   (design complete, unbuilt), and the open exponent-mode
-  breakage-zone probe (properness forces an amortized window).
+  breakage-zone probe (unproved sharp statement: properness forces
+  an amortized window).
 tags: []
 sources: []
 created: 2026-07-23T21:23:21Z

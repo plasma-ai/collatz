@@ -2,9 +2,10 @@
 name: research/g1_tower/bounded_recycling_exclusion_l579/leads
 desc: |
   The claim's lead folder: durable observations serving the
-  bounded-recycling exclusion's standing — currently the
-  primary-source pass on the Pillai line against the sparsity
-  assembly. Tier-0 by construction; one directory per idea.
+  bounded-recycling exclusion's standing — the non-increasing-bank
+  tail exclusion (supply-side length pricing) and the primary-source
+  pass on the Pillai line against the sparsity assembly. Tier-0 by
+  construction; one directory per idea.
 tags: []
 sources: []
 created: 2026-07-29T17:20:00Z

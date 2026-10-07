@@ -5,10 +5,10 @@ desc: |
   filtration (open; equality of cut families under one fixed affine
   substitution -- the exact-cover endgame shape, with its kill test
   and sign discipline), census constancy of the 10-straggler set
-  (open; nonemptiness at every lattice depth plus range constancy --
-  the sharpest kill-or-confirm numerical target), and the h >= 2
-  window levels (dormant; verbatim-structure generalization, no
-  attempt recorded).
+  (open: range constancy, the sharpest kill-or-confirm numerical
+  target; its nonemptiness-at-every-lattice-depth target was later
+  established as L152), and the h >= 2 window levels (dormant; an
+  expected verbatim-structure generalization, no attempt recorded).
 tags: []
 sources: []
 created: 2026-07-23T20:52:12Z

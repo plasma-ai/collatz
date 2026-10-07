@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-24T15:00:00Z
-updated: 2026-10-07T20:07:50Z
+updated: 2026-10-07T21:10:59Z
 ---
 
 # research/wall/wallb/d1/kernel_replay_mu_census_l193/doors/theta_probe_battery
@@ -22,10 +22,12 @@ updated: 2026-10-07T20:07:50Z
 
 ***
 
-**Status: walled** (recorded instrument verdicts, exact-arithmetic
-LP batteries with no-shared-code checkers at their source;
-author-recorded here at tier 0, numbers re-derivable from the
-stated recipes). The question this door closes: can a column of
+**Status: walled** (recorded instrument verdicts from exact-arithmetic
+LP batteries, each reported as re-verified by a no-shared-code
+checker; the batteries, their LP certificates and the checkers are
+not retained in this repository, so every number below is
+author-recorded (tier 0) and re-derivable only from the stated
+recipes). The question this door closes: can a column of
 certified per-class values — this claim's mu census, extended
 through the reindex identity of
 [[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]] to its V-tables —

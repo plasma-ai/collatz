@@ -6,7 +6,8 @@ desc: |
   0.421875 vs J = 2 frontier ~0.4261, ceiling ~0.4366) and the
   dormant finer-class-systems route (min-over-lifts is the one
   structural loss; its main branch graduated to the ladder rungs
-  L148/L149, with the k >= 5 tail giving diminishing returns).
+  L148/L149, with the unbuilt k >= 5 tail projected to give
+  diminishing returns).
 tags: []
 sources: []
 created: 2026-07-23T20:37:38Z
@@ -44,6 +45,6 @@ all mechanical, bounded above by the untruncated k = 2 supremum
 min-over-lifts charges every child its worst mod-9 lift because the
 child's class lives one 3-adic level up; tracking it exactly is the
 ladder, whose built rungs are filed as claims (L148 at k = 3, L149 at
-k = 4) and whose k >= 5 tail gives diminishing certified
-returns. Neither door can be walled by anything on this page: no
+k = 4) and whose unbuilt k >= 5 tail is projected to give
+diminishing certified returns. Neither door can be walled by anything on this page: no
 obstruction theorem exists here, only economics.

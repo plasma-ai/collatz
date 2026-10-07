@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:56:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/wall/wallk/blind_bar_attainment_l185/doors
@@ -24,12 +24,13 @@ work (L224, with L245 the surrounding closure arc); the r >= 7
 residual is owned there, not here.
 
 [[research/wall/wallk/blind_bar_attainment_l185/doors/general_q_attainment/_index|general_q_attainment/]]: Open terrain: at general odd q the bar (q^r - 2^r)/(q - 2) is
-attained by the same mechanism exactly where an explicit
-power-residue condition on 2 at q-power moduli is solvable (proved
-instances q = 9 and q = 17 at r = 2). Where the condition fails, a
-genuine gap between the blind bar and realized chains could
-survive -- the one place a bar-vs-realization separation might
-still live.
+attained exactly where an explicit power-residue condition on 2 at
+q-power moduli is solvable (proved instances q = 9 and q = 17 at
+r = 2), since only all-ones-prefix words reach the bar. Where the
+condition fails the bar is unattained, so a genuine gap between
+the blind bar and realized chains opens wherever length-r chains
+are realized -- the one place a bar-vs-realization separation can
+live.
 
 ***
 

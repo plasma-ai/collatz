@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:20Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/routes/moving_threshold_bridge_height/height_recursion_law
@@ -27,10 +27,14 @@ statement §3 and _proof.md) — see
 wiki/theory/g1_tower/L592_moving_threshold_bridge_height/.
 
 **Standing: author-recorded (tier 0), candidate proof; the `u ≠ 1` face is
-conditional on the id-free linear-forms import draft exactly as the route's
-(1.3) is, the `u = 1` face on L328 (tier read live) alone.** No claim id is
-requested. No novelty assertion of any kind is made (L580's external-novelty
-flag remains blocking).
+conditional on L591's interface C1 (the linear-forms import row) exactly as
+the route's (1.3) is, the `u = 1` face on L328 (tier read live) alone.** The
+claim card L592 owns the standing. No novelty assertion of any kind is made;
+L580's novelty flag is discharged, and L580 claims corpus-internal novelty of
+its assembly only. As of 2026-10-07 this paragraph names the import by its row
+L591, drops a stale "no claim id is requested" and a stale "L580's novelty
+flag remains blocking", and §§3–5 carry the onset and surrogate corrections
+of L592's proof page.
 
 This page extends the route's §§1–7 and repairs its recorded obstruction.
 The route originally recorded, as its exact obstruction, the arrow
@@ -71,7 +75,8 @@ using `E_i >= 0` and the value floor `x_j >= 6` (the same span-form carry cap
 L578(c) uses). Now L578(d) gives `O_i <= tau_i < 90 t_i + 80`; and L578(a)
 (`Q_i <= 5 delta_i`) with the canonical-witness identity
 `Q_i = 3 delta_{i+1} - 2 tau_i` (L578(b) with L578(e)'s canonical choice — the
-same step `pd_pair_three_log_exclusion` (0) takes) and `delta_i < t_i` give
+same step [[theory/g1_tower/L595_pd_pair_three_log_exclusion/_index|L595]]'s
+leg (0) takes) and `delta_i < t_i` give
 
     delta_{i+1} < (1/3)(5 t_i + 2(90 t_i + 80)) = (185 t_i + 160)/3.
 
@@ -112,7 +117,7 @@ This is the route's missing coefficient input — not of (HC)'s polynomial shape
 **Moving-threshold law, minimum-height currency (candidate proof;
 import-conditional on the `u ≠ 1` face).** With
 `C_M = C_A log 3 log 2 max(log M, 0.16)`, `C_A = 24*(7/5)*30^6*3^{9/2}` as
-on the import draft, put
+on the import row (L591), put
 
     K_M(t) = floor( ((2/5) t - C_M (log2(t+1) + 5)) / (9 C_M) ).  (3.2)
 
@@ -145,7 +150,7 @@ the printed arguments are `200·C_M_lower` etc., NOT the transcendental
 elementary bounds (`5/3 < sqrt(3) < 2`, `1 < ln 3 < 2`,
 `2/3 < ln 2 < 1`) certify `2^48 < 200·C_3 + 1 < 2^57`, hence
 `K_3(200·C_3) = 2`, not `3`. The growth law is unaffected; only the
-labeling of the printed arguments is corrected here.
+labeling of the printed arguments differs.
 
 ## 3b. The threshold indexed by the CURRENT clearance
 
@@ -187,8 +192,10 @@ clearance. Its growth is logarithmic, `H_0^M(Q) ~ log_{5/2}(Q/C_M)` — the
 evidence prints `H_0^M(10^3 C_M) = 1`, `H_0^M(10^6 C_M) = 8`,
 `H_0^M(10^{12} C_M) = 22`, `H_0^M(10^{24} C_M) = 52`,
 `H_0^M(10^{48} C_M) = 111`, each with its collision certified at `H = H_0^M` and
-its monotonicity margin checked. It is trivial below
-`Q ≈ 632 C_M ≈ 8*10^{14}`.
+its monotonicity margin checked — values at the same certified lower
+surrogate `C_M_lower` (`> 1.3*10^{12}`, valid for `M >= 3`, the range where
+`u ≠ 1` occurs), not at an actual `C_M`. It is trivial below
+`Q ≈ 632 C_M > 8*10^{14}`.
 
 Both halves of the route's §3 obstruction are therefore repaired: the
 coefficient half by (2.5)/(2.6), the current-to-tail half by (3.4). What
@@ -213,12 +220,12 @@ collision gives `H > K_1(t_-)` with
 
     K_1(t) = floor( ((2/5) t - (133/10) log2(t+1) - 24) / 100 ),
 
-non-trivial from `t ≈ 900`: the evidence prints `K_1(10^3) = 2`,
+non-trivial from `t ≈ 620` (`K_1(619) = 1`): the evidence prints `K_1(10^3) = 2`,
 `K_1(10^4) = 37`, `K_1(10^6) = 3997`, `K_1(10^9) = 3999995`, each with its
 collision certified at `H = K_1`. This face
 carries no Diophantine import beyond L328 and no astronomical constant. (It is
-not new territory: L427(a) already voids the `u = 1` diagonal for G1 purposes,
-and L376 prices it at any distance. It is recorded because it is the same
+not new territory: L427(a), an open claim, reads the `u = 1` diagonal as void
+for G1 purposes, and L376 prices it at any distance. It is recorded because it is the same
 composition with its constant made small, and it shows the composition is not
 an artifact of the astronomical `C_M`.)
 
@@ -252,14 +259,15 @@ an artifact of the astronomical `C_M`.)
   the onset index of the eventually-always statement stays ineffective, because
   H1 supplies no rate at which the clearances grow.
 - `K_M` is astronomical in its onset: non-trivial only from
-  `t ≳ 200 C_M ≈ 2.6*10^{14}`. Nothing on any finite battery
-  reaches it, exactly as with `pd_pair_three_log_exclusion`'s `delta*(M)`
+  `t ≳ 200 C_M > 2.6*10^{14}`. Nothing on any finite battery
+  reaches it, exactly as with L595's `delta*(M)`
   and as L580 consumes Evertse.
 - The statement is about consecutive-pd stretches (the pd substream), so it
   does not subsume L580(b), which is unconditional and covers arbitrary anchor
   pairs. It is the effective refinement on the substream the rank-1 door's
   fragment ledger reads, and it extends
-  `pd_pair_three_log_exclusion` from `W = 1` to all `W`.
+  L595 (the `pd_pair_three_log_exclusion` route's claim) from `W = 1` to
+  all `W`.
 - Every quantifier is the eventually-always TENDING form. H2-overlap check, run
   and recorded: (H-REC)/(H-DROP)/(2.5)/(2.6)/(3.3) contain no H1 implication —
   they hold for any stretch of positive-clearance consecutive-pd windows past

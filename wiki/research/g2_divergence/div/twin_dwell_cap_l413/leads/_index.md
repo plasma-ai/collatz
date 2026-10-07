@@ -52,9 +52,10 @@ leg, the measure the roadmap names. Tier-0 context.
 Three leads stand on this claim, all open. The two-log second
 measure is a literature lead on the single-source Diophantine rider
 of the chain-avoidance lemma's j >= 4500 leg. It reads the leg's
-demand curve as exponential in the convergent index, where the
-two-log linear-forms genre -- excluded from L328's source ledger
-only for the headline polynomial-measure shape -- is of exactly the
+demand curve as exponentially small in q = k + 2, the multiple of
+log2 3 that a window hit at depth k prices, where the two-log
+linear-forms genre -- excluded from L328's source ledger only as a
+supplier of the headline polynomial measure -- is of exactly the
 right shape, and its provenance chain shares nothing with Rhin's.
 What would sharpen it to a route is the recorded upgrade: derive
 the certified (2, 3) specialization of Gouillon's Corollary 2.3

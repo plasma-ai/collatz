@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T04:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:19:09Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/routes/paradox_window_bank_forcing
@@ -25,8 +25,8 @@ updated: 2026-09-05T00:54:50Z
 **Status: open route (tier-0 throughout). Serves gap g2's bounded face
 (L427(b)); independent of gap g1's churning face. External frame:
 Rozier–Terracol, "Paradoxical behavior in Collatz sequences", Discrete
-Mathematics 349 (2026) 115167 (arXiv 2502.00948 v5, fetched and
-hashed).**
+Mathematics 349 (2026) 115167 (arXiv 2502.00948 v5, held as
+[[../library/rozier_terracol_2026_paradoxical_behavior/_index|rozier_terracol_2026_paradoxical_behavior]]).**
 
 ## The mechanism
 
@@ -181,8 +181,9 @@ the archimedean pinch) against Z_2 (the window's valuation word).
 The `+1` enters through the remainder positivity `E_j(n) ≥ 0` that
 DEFINES the paradox direction: on the L34 ghost (`E ≡ 0`) the
 coefficient identity is exact and NO paradoxical window exists —
-the object is born at the sign-site. H2 honesty: everything here is
-per-window finiteness/size, never a TENDING-quantified statement; any
+the object is born at the sign-site. H2 honesty: nothing here consumes
+a TENDING hypothesis — the box is per-window size, and the rate's
+limit holds on every divergent orbit in value currency; any
 consumer aiming at L527's horn must add the demand structure — this
 route supplies the bounded face of the recycling composition, not the
 rate law. Not a clearance-size bar and not an adaptive-congruence bar

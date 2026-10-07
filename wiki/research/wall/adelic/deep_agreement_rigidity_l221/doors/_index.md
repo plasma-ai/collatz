@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:07:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/wall/adelic/deep_agreement_rigidity_l221/doors
@@ -19,9 +19,9 @@ updated: 2026-09-05T00:54:50Z
 [[research/wall/adelic/deep_agreement_rigidity_l221/_index|..]]
 
 [[research/wall/adelic/deep_agreement_rigidity_l221/doors/corner_slack_sharpening/_index|corner_slack_sharpening/]]: Sharpening the corner threshold from p' + 27 toward p' + 7: the
-literature's window refinement (Simons-de Weger Cor. 5) reduces
-the effective ceiling so the certified slack drops to ~log2 92 ~
-6.53 bits. The certified re-derivation stands self-contained on
+literature's Lambda bound (Simons-de Weger Cor. 5) reduces the
+effective ceiling so the certified slack drops to ~log2 92 ~
+6.52 bits. The certified re-derivation stands self-contained on
 L239 (the Cor-5 ceiling via the climb product identity, threshold
 p' + 7, slack pinned under log2 92); waking is a citation of that
 certification plus a restatement in this page's both-twins

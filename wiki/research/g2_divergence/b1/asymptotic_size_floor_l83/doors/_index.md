@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:18:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:05Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/doors
@@ -33,6 +33,7 @@ exact rational entries), upgrading the constant pair
 
 Two doors, both on the effective leg (c) -- the ineffective leg (b)
 and the bridge (a) have no recorded attack surface of their own. The
-exponent-raising route that would close the 27/64-vs-0.84 gap lives
-on L81's theta_ladder door, not here (it targets the certified
-family, with this claim's ladder table as the measuring stick).
+exponent-raising route that would close the gap between the certified
+in-corpus floors (41/64 at L191, the strongest) and 0.84 lives on
+L81's theta_ladder door, not here (it targets the certified family,
+with this claim's ladder table as the measuring stick).

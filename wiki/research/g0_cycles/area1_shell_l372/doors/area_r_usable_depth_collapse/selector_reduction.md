@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T09:16:32Z
-updated: 2026-07-30T09:16:32Z
+updated: 2026-10-07T21:24:50Z
 ---
 
 # Bar item 4 reduced to one size lemma
@@ -134,7 +134,7 @@ the tightest levels are `j = 8, 9` (exactly one depth, `r = 6`).
 |---|---|
 | (S1) residual, 45 `(r,j)` pairs, `j <= 30` | max **0.5 bits** (against `p_30 ≈ 7.7·10^14`) |
 | depth existence, `8 <= j <= 117` | **DECIDED — all levels certified** (exact; see above) |
-| minimal admissible depth, `j = 9..30` | **r = 6**, constant across the range |
+| minimal depth with `Delta > 0`, `j = 9..30` (floating measurement of (*), not the exact (W)) | **r = 6**, constant across the range; under exact (W) depth 6 reaches only `j <= 13` (depth_reach) |
 | `Delta(8,j)` decay | **3.49 bits per level**, `j = 10..30` |
 | `Delta(8,30)` | **11,749.7** — positive; window still ~14,830 seams |
 

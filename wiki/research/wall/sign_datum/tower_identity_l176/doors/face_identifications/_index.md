@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T20:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:36Z
 ---
 
 # research/wall/sign_datum/tower_identity_l176/doors/face_identifications
@@ -28,12 +28,13 @@ four-language test: the affine-cut families and the P3 channel are
 one integer object. Legs (iii) and (iv) are stated as candidate
 identifications only:
 
-- **(iii) valuation ladder.** The v2(n + 1) ladder (the language of
-  L157's tooling) should be a 2-adic FACE datum of the same tower:
-  v2 of the node value against the residue of R, linked through the
-  identity since 2^E N - c R = 3^r v -- the valuation of the left
-  side decomposes against the 2-adic positions of the two tower
-  terms.
+- **(iii) valuation ladder.** The v2(n + 1) ladder (cited as L157
+  context in L176's statement; L157's card, proof and evidence page
+  do not themselves name such a ladder) should be a 2-adic FACE
+  datum of the same tower: v2 of the node value against the residue
+  of R, linked through the identity since 2^E N - c R = 3^r v -- the
+  valuation of the left side decomposes against the 2-adic
+  positions of the two tower terms.
 - **(iv) increment structure.** The level-unbounded
   placement-increment sequence (L148/L149 context) against R's own
   per-generation increment: each generation multiplies the standing

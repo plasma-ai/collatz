@@ -61,4 +61,11 @@ filing that descent as its own claim of record; and the composed
 S-unit floor observation that four recorded links -- census
 transfer, factor-4 comparison, index-3 descent, divisibility
 transport -- chain into the first non-vacuous windowed floor at
-actual members of L568's S-unit conductor family.
+actual members of L568's S-unit conductor family. All three are
+author-recorded tier-0 candidates. The claim's
+[[research/g2_divergence/deep_funnel_identification_l567/routes/exchange_weld/_index|exchange_weld
+route]] records conductor transport from 3^{2k_1} as structurally
+empty off the K = 0 branch and the index-3 descent as priced closed
+(sharp factor 4 plus one padding index when exporting), so that
+route reads the residual the stride-window lead isolates as a
+recorded obstruction rather than an open door.

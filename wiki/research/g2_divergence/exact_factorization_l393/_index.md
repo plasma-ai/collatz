@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g2_divergence/exact_factorization_l393
@@ -26,7 +26,7 @@ obstruction inventory for whoever attacks it.
 [[research/g2_divergence/exact_factorization_l393/leads/_index|leads/]]: The factorization claim's lead folder: durable author-recorded
 observations on its ladder — the two-line clause-(b) derivation from
 L325's transfer identity, the band sub-family of Family-N words
-unrealizable by divergent orbits, and the conditional S-unit
+unrealizable by divergent positive orbits, and the conditional S-unit
 checkpoint mechanism whose run-count bridge is missing. Tier-0 by
 construction; one directory per idea.
 

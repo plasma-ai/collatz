@@ -7,14 +7,15 @@ desc: |-
   bound (> 0.6102) the dormant kl_separation door waits on (modulo
   L148's identity door), certifies the low rung of L83's
   exact_lp_certification door, and anchors L148's gamma_3 identity.
-  Harness genre proven in-tree (L58, L162); L149's fence leaves the
-  untruncated term as the only route past 41/64. Not probed.
+  Harness genre proven in-tree (L58, L162); L149's fence makes the
+  untruncated term the recorded route past the truncated format's
+  plausible ceiling. Not probed.
 tags: []
 sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:20Z
 ---
 
 # research/wall/format/windowed_format_infeasibility_l175/leads/level3_perron_certificate
@@ -49,28 +50,33 @@ Next of L83's roadmap -- and records that a k = 3 certificate
 already gives its effective leg (c) a certified variant beating the
 27/64 of
 [[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104, the
-certified in-corpus bar that variant clears]]. And
+certified in-corpus rung that variant clears]] (it stays below the
+41/64 of L191, the strongest certified in-corpus B-floor). And
 [[research/g2_divergence/b1/kl_ladder_rung3_l148/doors/untruncated_advance/_index|L148's
 untruncated_advance door]] holds the identity conjecture
 "untruncated C-native supremum = K-L gamma_k", whose k = 3 data
 point is that same 0.611262 -- six-decimal agreement, both sides
 floats today, on
 [[theory/g2_divergence/b1/L148_kl_ladder_rung3/_index|L148, the certified
-k = 3 rung whose entire effectivity price is the truncation]]; a
-certified feasible point makes the K-L side of the conjectured
-identity corpus-grade data. One exact certification pays all three
-consumers.
+k = 3 rung whose effectivity price is, in floats, almost all truncation]]; a
+certified feasible point gives the K-L side of the conjectured
+identity a corpus-grade lower bound. One exact certification pays all
+three consumers.
 
 **What it rests on.** The object is finite and the tooling is
-native. The k = 2 system is printed in full in the source's
-appendix, from which the general construction is mechanical (so the
-L83 door records); the source is I. Krasikov and J. C. Lagarias,
+native, with one reconciliation first: the source prints the
+program L_k^NT(lambda) for general k on printed page 4, with index
+conflicts in its auxiliary constraints that the library extraction
+leaves unreconciled (so the L83 door records). Its appendix (printed
+pages 18-20) writes out the k = 2 inequalities and the derived
+program L_2^EL(lambda) of the proof, not the L_k^NT system that
+Table 2 reports. The source is I. Krasikov and J. C. Lagarias,
 "Bounds for the 3x+1 problem using difference inequalities", Acta
-Arith. 109 (2003) 237-258 (arXiv math/0205002) -- tier-0 context,
-held on the analytic shelf
+Arith. 109 (2003) 237-258, whose held copy is the
+arXiv:math/0205002v1 preprint -- tier-0 context, on the analytic shelf
 ([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
-held source whose Table 2 carries the gamma_k ladder and whose
-appendix prints the k = 2 system in full]]). The corpus's
+held source whose Table 2 (printed page 16) carries the untruncated
+gamma_k ladder]]). The corpus's
 exact-rational certificate harnesses are built for exactly this
 format:
 [[theory/g2_divergence/c2/L58_window_schedule_certificates/_index|L58
@@ -82,11 +88,12 @@ re-derives a fresh Perron certificate in exact integer/Fraction
 arithmetic]]. The route matters because the certified ladder is
 fenced:
 [[theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149's pricing
-analysis turns the net certified increment negative around
-k ~ 6-7]] -- the truncated K = 1 format plausibly has a finite
+analysis extrapolates the net certified increment turning negative
+around k ~ 6-7]] -- the truncated K = 1 format plausibly has a finite
 supremum strictly below the untruncated ladder -- so keeping K-L's
-advanced term is the only recorded route past the certified 41/64,
-and this certificate is that route's first finite object. The same
+advanced term is the recorded route past that format's ceiling (a
+truncated k = 5 rung, about +0.02 above 41/64, is recorded but
+fenced), and this certificate is that route's first finite object. The same
 nexus is filed from the consumer's side as
 [[research/g2_divergence/b1/asymptotic_size_floor_l83/leads/kl_certificate_nexus/_index|L83's
 kl_certificate_nexus lead, which names the in-tree LP machinery
@@ -99,7 +106,8 @@ and it moves the record 0.84-shape floor of L83(c) toward the
 certified grade the b1 B-floor chapter trades in --
 [[theory/g2_divergence/b1/L191_b_floor_theta4/_index|L191's closed roadmap
 pre-authorizes lifting the B-floor by the same Step 4' for any
-certified rung above 41/64]], and
+certified rung above 41/64]] (a k = 3 point, below 0.6113, does not
+reach 41/64; only a higher certified rung would), and
 [[research/g2_divergence/b1/power_law_size_floor_l81/doors/theta_ladder/_index|L81's
 theta_ladder door records the exponent-raising route the K-L ladder
 makes concrete]]. Possibility, not standing: no composition is
@@ -115,9 +123,10 @@ float LP proposes, exact arithmetic decides), and the gap
 the rational point must not spend -- committed as an evidence asset
 under L83's exact_lp_certification door and cited by all three
 consumers. Landed, kl_separation wakes as a two-certificate
-corollary (that bound plus this claim's bigint ceiling digit),
+corollary (that bound plus this claim's bigint ceiling digit,
+modulo the identity door as its reading requires),
 L83(c) gains its certified variant, and one side of L148's identity
-conjecture becomes corpus-grade data.
+conjecture gains a corpus-grade lower bound.
 
 **What it does not say.** Nothing here moves standing. The door
 stays dormant until the bound lands, L83's provenance flag stays

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T17:33:52Z
-updated: 2026-07-30T17:33:52Z
+updated: 2026-10-07T21:24:50Z
 ---
 
 # The finite tie datum is level-free; (H4) can be deleted
@@ -39,7 +39,8 @@ and the last-term floor E_tau − 1 − b is strictly larger than 2 p_r.
 
 (ii) The only pattern not covered is m = 2, a_j = 1; there (H4) **fails**
 (not merely escapes the proof) whenever the size leg gives 3A <= q_j − 2,
-because E_tau − 1 − b = 1 − l_{r+1} − p_r < 0 while A + 2 <= tau.
+because E_tau − 1 − b = 1 − l_{r+1} − p_r < 0 (l_{r+1} the last letter of
+s_{r+1}; here tau = q_{r+1} − 1) while A + 2 <= tau.
 
 (iii) **Selector-repair corollary.** The selector's required nonvanishing holds
 in case (ii) anyway: E_tau < b forces u_1 <= u_3 < b, so the u_1 = b branch that

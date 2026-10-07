@@ -55,5 +55,6 @@ theorem L343 took.
 ***
 
 One live route (multi-block pinning, gated on a certified H_ub(D)
-table) and three walls; each wall names the theorem or exact census
-that closes its route.
+table) and three walls; each wall names what closes its route: the
+fence theorem L329(f), the exact 4/9 density census, or the L320
+normalization audit (a scope fact, not a theorem or census).

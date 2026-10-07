@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes
@@ -68,8 +68,8 @@ defect census as the posed experiment. Lead language throughout.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/minus_two_ledger_port/_index|minus_two_ledger_port/]]: Open reformulation route: the Jacobi symbol of -2 against the
 conductor reads the Archimedean sign for A >= 3, so L526 there is
-equivalent to the producer gap H: plus-cell cycle existence never
-yields u^2 + 2v^2 == 0 (mod Delta) with gcd(v, Delta) = 1. One bit,
+equivalent to the producer gap H: plus-cell cycle existence would
+yield u^2 + 2v^2 == 0 (mod Delta) with gcd(v, Delta) = 1. One bit,
 uniform in m. The closure-blindness lemma shapes the bridge: no
 residue-level functional mod Delta can be the producer. Foreign
 tools: x^2 + 2y^2 representations, ring class fields of
@@ -178,7 +178,7 @@ closure demand make 0 < Sigma_r < Delta an outright kill
 (undershoot), no group theory. Toy censuses kill every profile at
 (13,21) and (41,65); universal corner undershoot is FALSE at m = 92
 (a positive 92-block profile has, in every rotation, a grouped term
-exceeding Delta; 92 exact deficit certificates). Survives as a
+exceeding Delta; its 92-certificate record is not retained). Survives as a
 stratifier plus the posed bulk instrument on the m >= 92 strata the
 classifier cannot kill.
 

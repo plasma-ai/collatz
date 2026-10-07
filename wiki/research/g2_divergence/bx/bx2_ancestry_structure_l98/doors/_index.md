@@ -26,8 +26,8 @@ forest to one 3-adic root label. A worst-phase Perron lower bound
 
 ***
 
-One door. The claim itself is settled; what stays open is the existence question
-it frames -- whether any class-A member with the full backward package has a
-divergent point at all -- recorded on
+One door. The claim itself is proved (tier 0); what stays open is the existence
+question it frames -- whether any class-A member with the full backward package
+has a divergent point at all -- recorded on
 [[research/g2_divergence/bx/bx2_ancestry_structure_l98/doors/ghost_forest_repair/_index|ghost_forest_repair]]
 with its floor/ceiling squeeze and closure tool.

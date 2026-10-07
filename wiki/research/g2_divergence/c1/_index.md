@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g2_divergence/c1
@@ -29,21 +29,21 @@ kill-or-confirm numerical target.
 
 [[research/g2_divergence/c1/anchored_ray_family_l56/_index|anchored_ray_family_l56/]]: Two continuations of L56. Live: the missing ingredient clause (e)
 states -- depth-uniform, value-pinned (+1-specific) control of
-unit-anchor membership at depths growing like log x -- with why
-cheaper substitutes fail (modulus closure, class-blind level data,
-coefficient-only mechanisms, classical counting) and the barrier-side
-fence posts. Dormant: sharpening the crude per-depth word bound (base
-(L + d)/2 + 4, exponent d) to true asymptotics for #(A_d cap [1, x]),
-which nothing yet needs.
+unit-anchor membership at depths growing like log x / log log x --
+with why cheaper substitutes fail (modulus closure, class-blind level
+data, coefficient-only mechanisms, classical counting) and the
+barrier-side fence posts. Dormant: sharpening the crude per-depth
+word bound (base floor((d + floor(log_2 x))/2) + 4, exponent d) to
+true asymptotics for #(A_d cap [1, x]), which nothing yet needs.
 
 [[research/g2_divergence/c1/boundary_consumption_transitions_l133/_index|boundary_consumption_transitions_l133/]]: Three continuations of L133's h = 1 transition system. Open: the
 self-similar presentation of the growing affine filtration --
 generation-(g+1) cuts equal to the generation-g cuts composed with one
 fixed affine substitution, an exact-cover endgame shape with a kill
 test and sign discipline -- and constancy of the 10-straggler census
-across ranges (the nonemptiness half is now L152). Dormant: the h >= 2
-window levels, graded mod 3^h, expected to transcribe verbatim but
-never derived or run.
+across ranges (the nonemptiness half was later established as L152).
+Dormant: the h >= 2 window levels, graded mod 3^h, expected to
+transcribe verbatim but never derived or run.
 
 [[research/g2_divergence/c1/child_count_identity_l36/_index|child_count_identity_l36/]]: Two open questions around L36. Can the exact-cover endgame be built on
 the identity's lossless skeleton -- the full-window sub-recursion (r =
@@ -76,10 +76,10 @@ context.
 kills every pure-lattice key, and the standing conjecture is that
 every fixed finite refinement by affine cuts (additive 2^j terms) also
 leaves stragglers at every depth. L152's construction does not
-transfer, because its pivot thresholds are themselves affine cuts; the
-question reduces to a separation statement between filtration
-generations, consumed from the g -> g+1 growth induction on L163's
-doors.
+transfer, because its pivot thresholds are themselves affine cuts; a
+reduction sketch, not established, takes the question to a separation
+statement between filtration generations, consumed from the g -> g+1
+growth induction on L163's doors.
 
 [[research/g2_divergence/c1/word_bound_transport_l107/_index|word_bound_transport_l107/]]: What L107 leaves open: the tight per-depth skeleton ceiling inside the
 R1 class. L107(b) is non-tight by about 2^d; the entailed parity of

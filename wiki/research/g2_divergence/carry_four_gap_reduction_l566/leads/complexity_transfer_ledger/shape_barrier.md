@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T03:48:00Z
-updated: 2026-07-30T04:09:57Z
+updated: 2026-10-07T21:27:39Z
 ---
 
 # The shape barrier: instance-side complexity typings of Pi-1 fragments transfer nothing
@@ -25,7 +25,7 @@ updated: 2026-07-30T04:09:57Z
 [[research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger/evidence/_index|evidence/]]:
 the shape kill executed in exact arithmetic — one typing construction erected
 over four \(\Pi_1\) sentences from three unrelated subject matters at both
-truth values, and over the section window at floors straddling the coset
+truth values, and over the section window at floors straddling each toy coset
 minimum.
 
 ***
@@ -153,8 +153,9 @@ sentences, sound hence consisting of truths; were it complete for all true
 \(\Pi_1\) sentences, the set of true \(\Pi_1\) sentences would be recursively
 enumerable — but that set is co-r.e.-complete (it encodes non-halting), a
 contradiction. For classes that are recursively axiomatized proof systems
-interpreting enough arithmetic, the classical witness is Gödel–Rosser:
-\(\mathrm{Con}(S)\) is a true \(\Pi_1\) sentence with no \(S\)-certificate.
+interpreting enough arithmetic, the classical witness is Gödel's second
+incompleteness theorem: \(\mathrm{Con}(S)\) is a true \(\Pi_1\) sentence with
+no \(S\)-certificate.
 
 So the bridge must be class-level over a *named* family, and that family must
 thread a needle: narrow enough to escape the Gödel fence, wide enough to contain
@@ -162,7 +163,10 @@ the fragment, and — by this ladder's sign discipline — read by a class whose
 soundness proof consumes the \(+D\) section carry, since a grammar factoring
 through the \(b\)-blind layers cannot be complete for a sign-consuming fragment.
 That is also the exact form every known negative result takes: the
-matrix/arctic-interpretation impossibility on the mixed binary–ternary encoding,
+natural-matrix-interpretation impossibility for Zantema's unary rewriting system
+([[../library/yolcu_aaronson_heule_2021_automated_collatz/_index|Yolcu–Aaronson–Heule]]
+Theorems 3.8 and 3.10, arXiv v3 pages 15–16; the authors record the question
+open for their mixed binary–ternary system),
 [[theory/models_computation/L347_automatic_certificate_kills/_index|L347]]'s kill of
 \(\le 4\)-state P1 certificates at every threshold, and the De Mol-encoding
 kills — each a statement about a class over a family, never about one sentence.

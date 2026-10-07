@@ -3,8 +3,8 @@ name: research/spine_potential/no_nontrivial_t_cycles_l526/routes/minus_two_ledg
 desc: |
   Open reformulation route: the Jacobi symbol of -2 against the
   conductor reads the Archimedean sign for A >= 3, so L526 there is
-  equivalent to the producer gap H: plus-cell cycle existence never
-  yields u^2 + 2v^2 == 0 (mod Delta) with gcd(v, Delta) = 1. One bit,
+  equivalent to the producer gap H: plus-cell cycle existence would
+  yield u^2 + 2v^2 == 0 (mod Delta) with gcd(v, Delta) = 1. One bit,
   uniform in m. The closure-blindness lemma shapes the bridge: no
   residue-level functional mod Delta can be the producer. Foreign
   tools: x^2 + 2y^2 representations, ring class fields of
@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T13:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:18:48Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/minus_two_ledger_port
@@ -27,6 +27,10 @@ updated: 2026-09-05T00:54:50Z
 A reformulation route per the corpus law's reformulation-entry contract:
 implication direction and bridge obligation stated below; the route's
 standing rests on the bridge, not the reformulation. Tier-0 throughout.
+Corrected 2026-10-07: target H was stated as "closure never produces
+u, v", which the ledger identity makes vacuously true and which does
+not imply L526; it now reads "closure produces u, v", and the adelic
+restatement names the odd finite places.
 The corner-parity ancestor of this statement lives on
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/quadratic_genus_sign_ledger/_index|the
 quadratic genus sign ledger]]; this entry is the all-parity, one-bit
@@ -48,18 +52,19 @@ and at the corner cell by exact modexp (Delta == 7 mod 8, K == 0 mod 4,
 A == 5 mod 8). Consequence: -2 is a non-square modulo Delta at EVERY
 plus cell, uniformly in m -- the g3 shape. Adelic restatement (the
 completion pair verbatim): by the Hilbert product formula,
-(Delta, -2)_infinity = +1 forces the product of finite-place symbols to
--1 -- the Archimedean sign bit of Delta transported by the (., -2)
-symbol through the 2-adic place onto the odd finite places. This is the
+(Delta, -2)_infinity = +1 and (Delta, -2)_2 = -1 (Delta == 5, 7 mod 8)
+force the product of the odd finite-place symbols to -1 -- the
+Archimedean sign bit of Delta transported by the (., -2) symbol through
+the 2-adic place onto the odd finite places. This is the
 corner_window door's "shared one-bit port" written as a finite-side
 symbol.
 
 ## The equivalence, and its implication direction
 
 **Target H (the producer gap).** Plus-cell cycle existence at (K, A),
-A >= 3, never produces integers u, v with u^2 + 2v^2 == 0 (mod Delta),
-gcd(v, Delta) = 1 -- equivalently, closure never hands over a square
-root of -2 mod Delta, equivalently a primitive ideal above Delta in
+A >= 3, produces integers u, v with u^2 + 2v^2 == 0 (mod Delta),
+gcd(v, Delta) = 1 -- equivalently, closure hands over a square root of
+-2 mod Delta, equivalently a primitive ideal above Delta in
 Z[sqrt(-2)] (h(-8) = 1).
 
 Implication direction: [H] => L526 restricted to A >= 3 (the A = 2 cell
@@ -115,7 +120,7 @@ open problems -- this entry's standing reflects exactly that.
   provable from the rotation identity of the L2 frame): for
   p | Delta, S(rot w) == 3 * 2^{-a_1} S(w) (mod p) -- rotation acts
   multiplicatively mod the conductor. Hence when chi_p(3) = -1 and
-  chi_p(2) = +1 (p == 7 mod 24), character sums over full rotation
+  chi_p(2) = +1 (p == 7 or 17 mod 24), character sums over full rotation
   orbits cancel, and at cells without odd-period words
   sum_w chi_p(S(w)) = 0 IDENTICALLY. Observed exact zeros at
   p = 7, 31, 79, 641, 4759 are structure, not signal: the character sum

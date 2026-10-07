@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes
@@ -23,7 +23,7 @@ updated: 2026-10-07T21:17:13Z
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/plus_side_linear_cone_occupancy/_index|plus_side_linear_cone_occupancy/]]: Open route: an in-strip plus-side ride is pinched into
 an exact linear value cone by the lambda ledger alone, so the
 in-strip-forever adversary of the +1-only pinch face is exactly
-the density-one dyadic-occupancy adversary -- plus-side in-strip
+the positive-fraction dyadic-occupancy adversary -- plus-side in-strip
 finiteness follows from NO-PERSISTENT-DENSITY, a statement far
 weaker than the KS-mass close, measured in occupancy mass rather
 than ledger positivity. Tier-0 lead material, not probed; the

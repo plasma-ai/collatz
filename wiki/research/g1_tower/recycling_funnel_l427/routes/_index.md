@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:21:56Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/routes
@@ -52,9 +52,12 @@ the hop-ceiling route's churn conversion.
 
 The four routes split the recycling composition by which face of the
 endpoint-bank window ceiling they own: the hop ceiling carries the
-bounded-data depth ceilings and the counts × sizes no-go, the diagonal
-return route holds the import-free equal-endpoint face, the
-moving-threshold route carries the W-uniform bridge-height law, and
-the paradox-window route restates L427(b)'s bounded face in published
-external coordinates. Their open content converges on the mantissa
-face, owned by the hop-ceiling route's churn conversion.
+bounded-data depth ceilings (minted as L610 and L592 §1) and the
+counts × sizes no-go, the diagonal return route holds the import-free
+equal-endpoint face, the moving-threshold route carries the W-uniform
+bridge-height law (minted as L592), and the paradox-window route
+restates L427(b)'s bounded face in published external coordinates.
+The open content of the hop-ceiling, diagonal and paradox-window
+routes converges on the mantissa face, owned by the hop-ceiling
+route's churn conversion; the moving-threshold route's open content
+is a rate (H1's TENDING onset is ineffective).

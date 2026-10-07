@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:05:00Z
-updated: 2026-10-07T20:07:45Z
+updated: 2026-10-07T21:11:41Z
 ---
 
 # research/wall/wallb/d1/flat_return_ledger_l295/doors/m2_corridor
@@ -28,13 +28,15 @@ floor sits. No (III) kill at M >= 2 is claimed.
 
 **Status of the floor.** The funded floor-segment predicate is
 realizable by integers: five engineered witnesses inhabit cell
-(O, N) = (19, 30) (see the claim page's realized-witness addendum and
-the second evidence route), so the corridor's aliveness at M = 2 is
+(O, N) = (19, 30) (see the realized-witness addendum of
+[[theory/wall/wallb/d1/L295_flat_return_ledger/_index|L295]] and its
+second evidence route), so the corridor's aliveness at M = 2 is
 existence-hard, not merely arithmetic. The consistent pair stands:
 natural batteries realize no funded M_seg <= 2 segment at 10^7
 segments — engineered-only at accessible scales. The quantum pricing
-of this face — funded M = 2 segments need O >= 17 and N >= 27 — is
-the terrain of the re-certification quantum
+of this face — funded M = 2 segments need O >= 17 and N >= 27, and
+the density-2/3 cell (2, 3) behind 15376 > 13448 is itself
+ramp-dead — is the terrain of the re-certification quantum
 ([[theory/wall/wallb/d1/L296_recert_quantum/_index|L296]]), which narrows
 the corridor without closing it; the schedule-cycle bridge
 ([[theory/wall/wallb/d1/L307_schedule_cycle_bridge/_index|L307]]) kills the

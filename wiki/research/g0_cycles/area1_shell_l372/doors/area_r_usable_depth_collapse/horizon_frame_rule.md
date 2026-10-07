@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T09:16:32Z
-updated: 2026-07-30T09:16:32Z
+updated: 2026-10-07T21:24:50Z
 ---
 
 # The finite frame rule proved across the horizon j = 10..13
@@ -105,10 +105,13 @@ any other scaling-covariant quantity alone. The base term is kept whole as
 universal gcd claim is made (Theorem CG's `(j,m) = (11,7)` resonance stands).
 
 **NOT claimed.** The uniform selector of bar item 4 (every Cond_3-failing
-convergent level above the exact base) is **open**; see the reduction note
-below, which converts it to two named size lemmas and does not prove it. No
-Archimedean bound on `K_{r,j}` beyond the exact finite comparisons at these four
-levels is claimed.
+convergent level above the exact base) is not claimed here; the reduction note
+[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/selector_reduction|selector_reduction]]
+converts it to two named size lemmas, and
+[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/selector_theorem|selector_theorem]]
+proves it only as a conditional implication, without depth existence at every
+level. No Archimedean bound on `K_{r,j}` beyond the exact finite comparisons at
+these four levels is claimed.
 
 <!-- END PRECISE STATEMENT -->
 

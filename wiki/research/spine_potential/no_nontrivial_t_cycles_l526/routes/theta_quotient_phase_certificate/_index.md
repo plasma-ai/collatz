@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dead
 created: 2026-07-31T15:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:18:48Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/theta_quotient_phase_certificate
@@ -34,13 +34,19 @@ angles (inhomogeneous geometry of numbers; sparse membership mod N)
 arrived at the same object without sight of each other. The
 obstruction and reopen condition are stated in the closure section
 below; the probe record and the mechanism prose stand as delivered.
+Corrected 2026-10-07: the toy-scale bullets are attributed to the
+N = 101, 431, 1967 wall models and the twin rather than to the 46-dim
+exemplar, and the mechanism's single quotient is named F_s, which the
+certificate aggregate Q sums.
 
 ## Closure: why the quotient cannot beat emptiness
 
 Three exact facts close the route as an independent decider; at the
 door level this closure is the corner_window door's eighth amendment
 (the theta-certificate genre is a re-encoding of the corner cell's
-question — carried there by the theta_phase_certificate record):
+question — carried there by the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta_phase_certificate
+lead]]):
 
 1. **The normalization identity.** With the Gaussian weight normalized
    so that F_s(0) = 1, every actual source residue sitting in the
@@ -54,9 +60,13 @@ question — carried there by the theta_phase_certificate record):
    per-translate overlap lemma (each of the 92 signed coordinate
    translates contains at most 1,730 source residues) is provable at
    the (7,5) exemplar without importing the exhaustive source-residue
-   census -- so the lemma the non-enumerative form depended on
-   lands, but by (1) what it yields is an emptiness proof in theta
-   language, not a decider with independent reach.
+   census: the theta_phase_certificate lead proves N(t) <= 1,653 for
+   every t, below the census-free sufficient threshold 1,729 (the
+   1,730 figure used the census count |S| <= 32,444; the census-free
+   bound |S| <= 32,509 needs 1,729) -- so the lemma the
+   non-enumerative form depended on lands, but by (1) what it yields
+   is an emptiness proof in theta language, not a decider with
+   independent reach.
 3. **The dual route dies on the T(k) squeeze.** Expanding the quotient
    on the dual side does not escape (1): the dual expansion's terms
    are squeezed through the same T(k) bounds, and the expansion
@@ -77,9 +87,12 @@ phase certified) before any depth is spent.
 For a lattice L in R^n, a target t, and a width s, the discrete-Gaussian
 comparison quantity
 
-    Q(L, t, s) = rho_s(L - t) / rho_s(L),   rho_s(X) = sum_{x in X} exp(-pi ||x/s||^2)
+    F_s(L, t) = rho_s(L - t) / rho_s(L),   rho_s(X) = sum_{x in X} exp(-pi ||x/s||^2)
 
-is translation-SENSITIVE by construction: Banaszczyk-type bounds and the
+is translation-SENSITIVE by construction; the certificate aggregate Q
+sums F_s over the source/target pairs at the phase
+(`evidence/formulation.md`), so each pair that hits contributes
+F_s = 1. Banaszczyk-type bounds and the
 Aharonov-Regev collision framework make Q a certified decider -- Q < 1 at
 the actual phase certifies target-avoidance content that no phase-blind
 summary can carry, and Q >= 1 flags a hit. This is the one published
@@ -92,10 +105,11 @@ census cost honestly (see the gap below).
 
 ## What is probed at toy scale (evidence/, re-run from this location)
 
-An exact 46-dimensional (K, A) = (7, 5)-format exemplar with eighty-digit
-directed-rounding Decimal sums (`evidence/probe.py`, `evidence/assets/theta_models.json`;
-formulations in `evidence/formulation.md` and
-`evidence/certificate_formulation.md`):
+Toy wall models with eighty-digit directed-rounding Decimal sums
+(`evidence/probe.py`, `evidence/assets/theta_models.json`; formulation in
+`evidence/formulation.md`): three corner-format models at N = 101, 431
+and 1967 (dimension 1 or 2) and the c = -1 twin at (K, A) = (7, 11),
+N = 139:
 
 - at the actual avoiding phase t = 0, all three corner-format aggregates
   certify Q < 1 at every scale tested -- largest certified upper bound
@@ -105,6 +119,12 @@ formulations in `evidence/formulation.md` and
   answer is correct and the mechanism measurably consumes phase;
 - an avoiding twin phase certifies at s = 1/2 and s = 1 but not s = 2
   (Q ~ 1.456), recording the scale-sensitivity honestly.
+
+At the exact 46-dimensional (K, A) = (7, 5) exemplar
+(`evidence/certificate_probe.py`, `evidence/assets/theta_certificate.json`;
+formulation in `evidence/certificate_formulation.md`), the aggregate at
+s = 1/2 certifies the rational bound Q < 7.503e-5 < 1, using the
+31,939-residue source set taken from the exhaustive census.
 
 The deepening pass (`evidence/deep_probe.py`, `evidence/assets/dual_norm_census.json`,
 `evidence/scaling_reduction.md`) reduces the non-enumerative form of the

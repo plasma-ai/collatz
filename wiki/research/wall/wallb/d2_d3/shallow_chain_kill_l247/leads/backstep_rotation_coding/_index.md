@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T18:41:15Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:14:56Z
 ---
 
 # research/wall/wallb/d2_d3/shallow_chain_kill_l247/leads/backstep_rotation_coding
@@ -51,7 +51,8 @@ branches act by
     shallow: mu' = (2/3) mu - 2/(3*2^(a+b))
 
 with `mu'` back in `[1,2)`. Both identities are exact at every legal
-backstep (probe leg L1; the identical facts gate L247's evidence).
+backstep (probe leg L1; L247's evidence gates the dichotomy and the
+deep-step recursion).
 
 **The pure-rotation shadow.** Dropping the `O(2^-(a+b))` corrections
 leaves ONE map: multiply by `4/3`, halve on overflow of `[1,2)` — in
@@ -84,8 +85,8 @@ within the perturbation's reach of the cut.
    strongest.
 
 **What is checked.** Probe legs, exact integers/Fractions throughout: the
-branch identity and both maps on every legal backstep with `v < 40000`
-(13332 instances); the rational shadow facts of consequence 1; and the
+branch identity and both maps on every legal backstep with
+`5 <= v < 40000` (13332 instances); the rational shadow facts of consequence 1; and the
 word test under the constructor's own mod-9 unit-child steering at the
 `2^200` scale — the realized 20-symbol deep/shallow word equals the pure
 rotation surrogate's word at all 267 testable odd starts (133 starts

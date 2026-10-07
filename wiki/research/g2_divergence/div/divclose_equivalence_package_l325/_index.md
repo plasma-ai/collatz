@@ -12,19 +12,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325
 
 [[research/g2_divergence/div/_index|..]]
 
-[[research/g2_divergence/div/divclose_equivalence_package_l325/doors/_index|doors/]]: Program-level doors of the reciprocal-sum floor, carried here by
-the five-way equivalence: the live spray/chain-pinning attack on
-the sole surviving residual, the dormant author-recorded
-chain-pin/entrance-band pass with its middle-band residual, and
-the dormant face-internal contradiction route blocked on a
-sweeper instrument.
+[[research/g2_divergence/div/divclose_equivalence_package_l325/doors/_index|doors/]]: Program-level doors of the reciprocal-sum floor (proved separately
+by L683), carried here by the five-way equivalence: the live
+spray/chain-pinning attack on the lane's sole surviving residual,
+the dormant author-recorded chain-pin/entrance-band pass with its
+middle-band residual, and the dormant face-internal contradiction
+route blocked on a sweeper instrument.
 
 ***
 

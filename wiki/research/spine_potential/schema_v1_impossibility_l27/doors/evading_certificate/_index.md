@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T12:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:35Z
 ---
 
 # research/spine_potential/schema_v1_impossibility_l27/doors/evading_certificate
@@ -40,7 +40,7 @@ g_start = g_end in every configuration; refinement never terminates,
 which is precisely "no finite adaptive partition". The mechanism is
 forced, not searched.
 
-**Machine leg.** `evidence/main.py` (refinement leg) re-runs the search:
+**Machine leg.** L27's `evidence/main.py` (refinement leg) re-runs the search:
 adaptive refinement with best-window selection, bribed and spread gauges
 at tau <= 4, q = 999/1000, asserting the all-ones lineage survives with
 K < 0 and canceled gauges at every round. As the mutation half, the same

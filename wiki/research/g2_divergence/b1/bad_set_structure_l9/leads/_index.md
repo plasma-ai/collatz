@@ -78,7 +78,8 @@ flagship of the same statement class and gives the banked
 calibration table its consumer. The alien-tree majorant records that
 the density-zero door's premise that nothing bounds alien trees from
 above is contradicted at leaf-count grade by the held
-Applegate-Lagarias 1995 Theorem 2.1 majorant half -- root-uniform
-and effective, with the majorant-Chernoff heavy-leaf counts
+Applegate-Lagarias 1995 Theorem 2.1 majorant half -- root-uniform,
+and effective through the explicit level-count bound in its proof,
+with the majorant-Chernoff heavy-leaf counts
 supplying the within-window re-aim piece's missing machinery --
 while the door's S3 excursion wall stays untouched.

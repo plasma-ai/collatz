@@ -2,13 +2,14 @@
 name: research/g2_divergence/c2/quantified_anchor_barrier_l57/doors
 desc: |
   Doors on L57: the open below-floor boundary (synthetic models at
-  k >= 2, the dilation band A in [2, 3^k - 1), and the k = 1 band
-  A in [2, 8)), and the walled rescaling-rescue attack refuted by
+  k >= 2, the dilation band A in [2, 3^k - 1), and polylog-count
+  witnesses for the k = 1 band A in [2, 8), at or above that level's
+  floor 2), and the walled rescaling-rescue attack refuted by
   dilation rigidity.
 tags: []
 sources: []
 created: 2026-07-23T20:37:10Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:25:16Z
 ---
 
 # research/g2_divergence/c2/quantified_anchor_barrier_l57/doors

@@ -2,14 +2,14 @@
 name: research/g2_divergence/carry_four_gap_reduction_l417/routes
 desc: |
   The claim's route folder: researched, actionable approaches to
-  the four-gap reduction's residuals -- currently the rung
+  the residuals L417's refuted four-gap reduction named -- currently the rung
   quantifier lemma, statement work fixing what the coset-coherence
   inequality must actually quantify over. Tier-0 by construction;
   one directory per idea.
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:26:01Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l417/routes
@@ -33,7 +33,8 @@ consumers' clause text does not visibly demand every-conductor
 repulsion and the determination re-prices the required theorem by
 an enormous factor. It carries its posed sub-problem (the
 funnel-consumption lemma: exact quantifier per consumer clause,
-dependency map onto the unfiled rows, the RIDER boundary) and
+dependency map onto the tier-0 filings L543--L545, the margin L544(e)
+withholds, and narrow L548, the RIDER boundary) and
 carries the RIDER fence explicitly rather than spending it.
 Adoption and ranking belong to the program that owns the claim; the
 ladder holds the researched candidate, tier-0 by construction.

@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T02:58:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:14:14Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/keyhole_information_ledger
@@ -546,13 +546,13 @@ imported. Diagonalization as a method is elementary and classical; the
 corpus-local content of the witness section is the exact construction on
 this surface and its fiber-mixing consequence. The prefix bijection is
 re-proved here by the elementary one-step inverse, and every load-bearing
-finite identity is checked in the local evidence. The certified convergent list and its alternating signs are
-read from L261 (tier 0; as of 2026-09-17 it read tier 2); L315 (tier 2)
-supplies only the north-star context. L568 and the tape-weld/Zone-II ladder
-entries inform the vocabulary but do not support the proof: the zero-run
-recurrence, coherence, sheet criterion, and anchor membership used here are
-all re-derived in this package. L601's tape notation and the
-eventually-periodic formula are likewise re-derived at the
+finite identity is checked in the local evidence. The certified convergent
+list and its alternating signs are read from L261 (tier 0; as of 2026-09-17
+it read tier 2); L315 (tier 2) supplies only the north-star context. L568
+and the tape-weld/Zone-II ladder entries inform the vocabulary but do not
+support the proof: the zero-run recurrence, coherence, sheet criterion, and
+anchor membership used here are all re-derived in this package. L601's tape
+notation and the eventually-periodic formula are likewise re-derived at the
 one explicit finite-reading witness.
 
 ## How to verify
@@ -579,8 +579,10 @@ exact Python integers and rationals and no third-party dependency.
 1. Independent adversarial audit of the card pairing and of anything
    outside the frozen candidate-theorem sections; the body's
    counterexamples and corrected arrows survived the independent hostile
-   verification of the rigidity lead (C1/C8 refutation-failed, record at
-   the sibling `keyhole_ladder_rigidity` lead's `evidence/verify/`).
+   verification of the rigidity lead (C1/C8 refutation-failed, report filed
+   2026-08-05 on the sections as they stood on 2026-07-31, record at
+   [[theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/verify/_index|L690's
+   derivation `evidence/verify/`]]).
 2. If retained as a statement-design component, kernelize the finite-level
    hierarchy and coherence law, including the lift index; do not kernelize the
    refuted dlog-only statement.

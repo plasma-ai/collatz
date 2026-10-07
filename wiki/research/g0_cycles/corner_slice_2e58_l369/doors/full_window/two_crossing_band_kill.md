@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T23:24:34Z
-updated: 2026-07-31T23:24:34Z
+updated: 2026-10-07T21:20:27Z
 ---
 
 # research/g0_cycles/corner_slice_2e58_l369/doors/full_window/two_crossing_band_kill
@@ -53,7 +53,7 @@ the second crossing is load-bearing in all four. The class counts
 Every integer of the band lies between `2252458001104755976` and
 `3378687001657133964` above the cell floor, i.e. strictly inside
 `(2^60, 2^62)` — above L369's asserted `2^58` slice **and** above the
-`2^60` rung whose kill run this claim's sibling door leaves unasserted. The
+`2^60` rung whose kill run the sibling rung_2e60 door leaves unasserted. The
 band holds exactly `537,027,836,109` first-order candidates; the forty
 classes kill exactly `171,492,287,507`, leaving `365,535,548,602`. Periodic
 density exactly `327/1024`; refined to one common `2^32` period, 654 of the
@@ -76,12 +76,13 @@ proof or the count.
    identity, using only `delta_2 >= 1`. The margins justify dropping the
    threshold check on these rows. The condition `alpha_nu > 1` alone
    does not suffice on arbitrary profiles; L620(B) retains H_nu.
-3. *Its mechanism is in-tree.* L369's BUDGET certificate at the same depth
-   `n = s+h` already kills every reachable instance (checked on 14 real
-   small-cell instances; BUDGET dominates the certificate on 10 of them and
-   is marginally dominated on 4, killing all 14). What the family gains is
-   evaluation cost — a class-level closed form with no orbit walk — not
-   exclusion power.
+3. *Its mechanism is in-tree.* On the 14 real small-cell instances
+   checked, L369's BUDGET certificate at the same depth `n = s+h` kills
+   every instance (BUDGET dominates the certificate on 10 of them and is
+   marginally dominated on 4); no proof that it kills every reachable
+   instance is recorded. On that evidence the family gains evaluation
+   cost — a class-level closed form with no orbit walk — not exclusion
+   power.
 4. *Its periodic density does not settle scale.* The fixed family has
    r-independent periodic density `327/1024`; its finite count differs
    from that proportion by endpoint terms. Multiplying the smooth census
@@ -92,17 +93,20 @@ proof or the count.
    has the same cost.
 
 **Scope note that must ride with this content.** The *exclusion* holds for
-every `1 <= r <= K-13` unconditionally — it needs only `E(x) <= N q^r` and
-the two valuations, never the floor-adic pinch. The *census reading* ("kills
+every `1 <= r <= K-13` with no window hypothesis — it needs only
+`R(x) = Delta x - N <= N q^r`, the two valuations and L620(B)'s displacement
+identity (tier 0), never the floor-adic pinch. The *census reading* ("kills
 this fraction of band `r`'s first-order candidates") does use the pinch's band
 form, whose tie audit is certified for `r = 1..200` only; and it is vacuous
-past `r ~ 46`, where `N_r = F/(2 * 3^{r+1}) + O(1)` drops below one candidate
-per band. The demonstration at `r = 20` sits well inside both bounds
-(edge fractional parts 0.970489 and 0.793285).
+from about `r = 45`, where the main term of `N_r = F/(2 * 3^{r+1}) + O(1)`
+drops below one candidate per band. The demonstration at `r = 20` sits well
+inside both bounds (edge fractional parts 0.970489 and 0.793285).
 
 **Prior art.** The first-order parametrization `x = 2^k a - 1` with
 `y = 3^k a - 1` is Simons–de Weger's local-minimum ascent form (Acta Arith.
-117 (2005) 51–70; author-hosted v1.44, 2010, §2). Their exclusions run
+117 (2005) 51–70;
+[[../library/simons_de_weger_2010_mcycles_bounds/_index|author-hosted v1.44,
+2010]], §2.1, p. 5). Their exclusions run
 through a global chain equation and transcendence estimates and reach
 `m <= 75`; nothing published reaches this cell's `m = 92`, nor these heights.
 The shared object is the consecutive-odd run, and it is not novel; the

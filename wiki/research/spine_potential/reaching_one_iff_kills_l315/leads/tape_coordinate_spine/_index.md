@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T23:48:42Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:35Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/tape_coordinate_spine
@@ -99,11 +99,17 @@ Kernel declarations, every one with axiom set
 2. **The TAPE coordinate, not the keyhole coordinate.** The seed `nu` is the
    2-adic conjugacy coordinate. Nothing here identifies it with the windowed
    coset-minimum coordinate, and no keyhole claim is made or implied.
-3. **The mathematics is classical.** The conjugacy, the cylinder identity, the
-   word/seed bijection, and the equivalence of the conjecture to `Phi`-side
-   statements are in Bernstein 1994, Bernstein-Lagarias 1996 and Rozier 2019,
-   attributed on L601's card. The cycle-side census is the classical
-   short-period cycle census. No novelty is claimed for any of it.
+3. **The mathematics is classical.** L601's card attributes the cylinder
+   identity and the word/seed bijection to Terras/Everett and Lagarias's
+   2-adic conjugacy, and the seed series to Bernstein 1994,
+   Bernstein-Lagarias 1996 and Rozier 2019 (`nu` is Bernstein's `Phi`).
+   The restatement of the conjecture on the `Phi` side, `Z^+` contained in
+   `Phi((1/3)Z)`, is
+   [[../library/bernstein_1994_noniterative_2adic/_index|Bernstein 1994's
+   Theorems 2 and 3]] and is restated on page 2 of
+   [[../library/bernstein_lagarias_1996_conjugacy_map/_index|Bernstein-Lagarias
+   1996]]. The cycle-side census is the classical short-period cycle census.
+   No novelty is claimed for any of it.
 4. **`1 <= n` in `L526TapeForm` is load-bearing**, not decoration: the all-even
    word is periodic with integral seed `0`, and L526's own domain is `1 <= n`.
 
@@ -126,7 +132,7 @@ The bridges are kernel declarations: `lake build` plus
 `lake exe audit --emit`/`--check` in the tracked tree is the warrant. Numeric
 corroboration of the statements' content (not their proofs) is staged with the
 lead: the period-`p <= 16` census of the cycle equation on words returning
-exactly the seeds `{1, 2}`; the seed recurrence `nu(tail w) = T(nu w)` on its
+exactly the positive seeds `{1, 2}`; the seed recurrence `nu(tail w) = T(nu w)` on its
 residue face; and the two DIV* boundaries (all-even word's scale `2^-N`,
 all-ones word's scale diverging). `evidence/main.py` runs all of them and
 exits 0.

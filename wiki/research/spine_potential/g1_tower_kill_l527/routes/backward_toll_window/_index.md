@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T02:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:57Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/backward_toll_window
@@ -32,14 +32,17 @@ kill-condition measurements; stdlib only, exit 0 = green.
 **Status: open. Tier 0 — an author-recorded exploratory lead, not a
 claim of record. Consumes at live tiers:
 [[theory/g1_tower/L604_toll_transfer_seed_lift/_index|L604]] (tier 0,
-candidate proof — the hit recurrence and cylinder transfer; everything
-here is composition of its algebra, no new analytic input) and the
-toll-corrected deficit criterion's bracket on
+candidate proof — the hit recurrence and cylinder transfer; the
+instrument BW-1 to BW-4 is composition of its algebra, no new analytic
+input) and the toll-corrected deficit criterion's bracket on
 [[research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]].
 Map placement: designed-word/enemy-word territory (TIF* currency via
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]], tier 0 proved);
 the clearance-rate map's rate-law gap (g1) demands realized orbits and
-does not move on this entry alone.**
+does not move on this entry alone. The keying resolution below further
+consumes L577(D) (tier 1), L579(vi) (tier 1), L29(i) (tier 1) and
+L683 (tier 0), and reads L305(b) (tier 0) and L591 (tier 0) for its
+floors and caps.**
 
 ## The instrument (BW-1: the backward congruence)
 
@@ -289,8 +292,8 @@ and THEOREM U's autonomy makes each next block the unique
 (U)-continuation of `(d_i, ε_i^{(W*)})` — a density-1
 forced-continuation law. Hypothesis honesty, loud: the SPEC consumes
 DIVERGENCE ONLY — not H1, not merely-unbounded depths; it is a bridge
-identity in the L578(b)–(d)/L579 unconditional genre, not a horn rate
-statement, and it bounds nothing about L527 by itself. Its consumption
+identity in the H1-free genre of L578(b)–(d) and L579 (hypothesis-free
+or divergence-only), not a horn rate statement, and it bounds nothing about L527 by itself. Its consumption
 set: L577(D), L579(vi), L29(i) (or L683's constant form); realizability
 enters exactly through the distinct-values error control — which is why
 no schedule witness contradicts it. The envelope check: the mass rule's

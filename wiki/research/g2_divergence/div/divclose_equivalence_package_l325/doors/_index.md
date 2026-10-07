@@ -1,12 +1,12 @@
 ---
 name: research/g2_divergence/div/divclose_equivalence_package_l325/doors
 desc: |
-  Program-level doors of the reciprocal-sum floor, carried here by
-  the five-way equivalence: the live spray/chain-pinning attack on
-  the sole surviving residual, the dormant author-recorded
-  chain-pin/entrance-band pass with its middle-band residual, and
-  the dormant face-internal contradiction route blocked on a
-  sweeper instrument.
+  Program-level doors of the reciprocal-sum floor (proved separately
+  by L683), carried here by the five-way equivalence: the live
+  spray/chain-pinning attack on the lane's sole surviving residual,
+  the dormant author-recorded chain-pin/entrance-band pass with its
+  middle-band residual, and the dormant face-internal contradiction
+  route blocked on a sweeper instrument.
 tags: []
 sources: []
 created: 2026-07-23T22:55:42Z
@@ -45,5 +45,9 @@ slower than the product of the single counts.
 
 ***
 
-The three doors carry the program frontier: what would close the DIV
-floor is readable from their statements and status.
+The three doors carry the frontier of this lane's decomposition: what would
+close the DIV floor by this route is readable from their statements and status.
+The floor itself is proved separately by
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (proved, tier 0,
+kernel-checked), so these doors are alternative routes, not unresolved
+requirements for the floor.

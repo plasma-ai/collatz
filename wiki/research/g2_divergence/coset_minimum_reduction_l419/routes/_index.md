@@ -1,11 +1,12 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l419/routes
 desc: |
-  The claim's route folder: researched, actionable approaches to
-  the windowed coset-minimum lower bound -- the transport/descent
-  induction with its anchored floors, and the planted-S-unit
-  window-avoidance reduction -- each carrying its posed sub-problem
-  and first probe. Tier-0 by construction; one directory per idea.
+  The claim's route folder: researched approaches to the windowed
+  coset-minimum lower bound -- the open transport/descent induction
+  with its anchored floors, and the planted-S-unit window-avoidance
+  reduction, dead by its own kill condition -- each carrying its posed
+  sub-problem and probe record. Tier-0 by construction; one directory
+  per idea.
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
@@ -37,22 +38,25 @@ material only.
 
 ***
 
-Two routes stand on this claim, both open, both aimed at the
-windowed coset-minimum lower bound from opposite ends of the zone
-split. The transport-induction entry names descent as its
-mechanism: the exact step identity moves offset-windowed minima
-between consecutive rungs with explicit affine loss, anchored
-floors supply the unconditional base, and fixed-window-all-rungs
-collapses to one finite certified computation plus the
-generic-offset residue. The planted-avoidance entry names the
-supply as posed -- at computed scales the anomalous small values
-are exhaustively the planted two-term S-unit orbit, reducing the
-bound at the data level to a planted-value window-avoidance
-congruence in pure 2-3 exponent arithmetic at the conductor,
-Baker-licensed terrain -- and carries its probe's outcome: the
-declared kill condition fired at A,K <= 12 (unplanted coset
-minima below D/(8I)), so the surviving terrain is A,K <= 8, with
-re-scope or grave left to the adopting program. Each carries its
-posed sub-problem, first probe, and stated kill conditions. Adoption
-and ranking belong to the program that owns the claim; the ladder
-holds the researched candidates, tier-0 by construction.
+Two routes stand on this claim, one open and one dead, both aimed at
+the windowed coset-minimum lower bound from opposite ends of the zone
+split. The transport-induction entry is open: the exact step identity
+moves offset-windowed coset data between consecutive rungs with exact
+drift and explicit loss, and anchored floors supply an unconditional
+base, but the guarded induction is strictly one-step (the
+anti-telescope: conductor growth alone stops a second step at the
+natural window), so it does not iterate to all rungs. Its residual is
+the generic-offset phase repulsion (DL-POSITION on the dlog-avoidance
+lead) and five separate consumer-attachment clauses; its fresh-context
+verification passes returned refuted-as-stated on stated parts, which
+the page repaired with re-verification owed. The planted-avoidance
+entry is dead: its premise -- that the anomalous small coset minima are
+exhaustively the planted two-term S-unit orbit -- failed its own
+declared kill condition at A,K <= 12 (317 of 1126 coset minima below
+D/(8I) are unplanted, unconditional witness m = 35 at D = 18659), a
+mechanism kill rather than a range kill; the A,K <= 8 survival is a
+small-sample fact, and the page states the reopening condition. Each
+entry carries its posed sub-problem, probe record, and kill
+conditions. Adoption and ranking belong to the program that owns the
+successor claim L568; the ladder holds the researched candidates,
+tier-0 by construction.

@@ -59,81 +59,85 @@ the D2 stratum. Only van der Poorten-Shparlinski 1996 is held.
 ***
 
 Four leads stand on this claim, all open: two readings of the same
-openly served Lagarias 1990 scan -- the citation-door verification
+openly served Lagarias 1990 scan -- the citation-door check
 and its Cor. 2.1a sibling -- a reading of the lane's dormant doors
 against the published rationality literature, and a lane hardening
 pass composing four recorded links into one absorption.
 
-The Lagarias 1990 reading stands open. It
-takes the prior_art_positioning door's first task -- verify the
-reported "Lagarias 1990 Cor. 2.1b + p. 37 dichotomy" citation against
-the paper -- and records the reading from the paper's openly served
-scan: Theorem 2.1's periodic-point formula on p. 36 (credited by the
-paper to Bohm-Sontacchi 1978 and Gurwood), the trajectory dichotomy at
-the bottom of p. 37, and Corollary 2.1b at the top of p. 38, whose
+The Lagarias 1990 reading stands open. It takes the
+prior_art_positioning door's first task -- verify the reported
+"Lagarias 1990 Cor. 2.1b + p. 37 dichotomy" citation against the paper
+-- and records the reading from the paper's openly served scan:
+Theorem 2.1's periodic-point formula on p. 36 (credited by the paper
+to Bohm-Sontacchi 1978 and Gurwood), the trajectory dichotomy at the
+bottom of p. 37, and Corollary 2.1b at the top of p. 38, whose
 contrapositive plus the dichotomy is exactly the statement of L172's
 back half for T = 3x+1 on Q[(2)]. The pre-declared novelty fence in
 _proof.md's attribution section holds as recorded, with one refinement
 the fence does not state: the prior art's mechanism is 2-adic
 injectivity of the parity-sequence map, not the affine return map and
-valuation escape, and its scope is the single map
-(a, k, sigma) = (3, 1, 1) on Q[(2)], so L172's uniform-(a, k, sigma)
-back half exceeds the reported prior art in scope. The door's second
-task, the post-2015 section-7 sweep, stands re-run and negative. The
-lead's recorded upgrade is the three-edit absorption -- verified
-citation into the attribution section, the scan onto the shelves with
-a card, the refreshed sweep recorded -- that lets the door close under
-its own law.
+valuation escape, and its scope is the single map (a, k, sigma) = (3,
+1, 1) on Q[(2)], so L172's uniform-(a, k, sigma) back half exceeds the
+reported prior art in scope. The door's second task, the post-2015
+section-7 sweep, stands re-run and negative. The lead's recorded
+upgrade is the three-edit absorption -- checked citation into the
+attribution section, Cor. 2.1b and the dichotomy recorded on the
+scan's shelf card, the refreshed sweep recorded -- that lets the door
+close under its own law. The scan is held on
+[[../library/lagarias_1990_rational_cycles/_index|the Lagarias 1990
+card]], which records Theorem 2.1 but neither Cor. 2.1b nor the
+dichotomy.
 
 The Cor. 2.1a sibling reading stands open. It records that the same
 scan carries, directly above the dichotomy at the bottom of p. 37,
-Corollary 2.1a, its printed proof credited to Coppersmith: for fixed
-k the integers sum_{i=0}^k 2^{a_i} 3^i with a_0 > ... > a_k >= 0 are
-pairwise distinct, the exponents recovered by a 2-adic peeling read
-least term first -- an assertion the paper notes fails across
-different k (2^4 + 3 = 2^2 + 2*3 + 3^2 = 19). Three recorded objects
-carry exactly this normal form: L212's chain calculus, whose part
-(D) proves the fixed-r determination with an explicit 2-adic peeling
-inverse, so the corollary is published prior art, Coppersmith
-credited, for the determination's rho-peeling core; L120's
-evaluator, whose per-rung numerators land in Lagarias's form under
-the same reindexing, so distinct valid displacements have distinct
-rho and exact rho ties live only across different odd counts, the
-paper's 19 the minimal crossing; and L135's Part A, whose
-within-cycle 2-adic separation the corollary complements with the
-across-word fixed-k fact by the same valuation-reads-the-word
-mechanism. The lead's recorded upgrade is the extension of the
-sibling's acquisition -- the shelf card pinning Cor. 2.1a alongside
-Cor. 2.1b with page, statement, Coppersmith credit, and the cross-k
-counterexample -- and the prior-art wiring onto the pages that own
-the objects, by those pages' own law.
+Corollary 2.1a: for fixed k the integers sum_{i=0}^k 2^{a_i} 3^i with
+a_0 > ... > a_k >= 0 are pairwise distinct. The printed proof runs
+through Theorem 2.1; the paper adds a direct proof due to Coppersmith,
+the exponents recovered by a 2-adic peeling read least term first --
+an assertion the paper notes fails across different k (2^4 + 3 = 2^2 +
+2*3 + 3^2 = 19). Three recorded objects carry exactly this normal
+form: L212's chain calculus, whose part (D) proves the fixed-r
+determination with an explicit 2-adic peeling inverse, so the
+corollary is published prior art, Coppersmith credited, for the
+determination's rho-peeling core; L120's evaluator, whose per-rung
+numerators land in Lagarias's form under the same reindexing, so
+distinct valid displacements have distinct rho and ties between
+distinct exponent tuples live only across different odd counts, the
+paper's 19 the minimal crossing; and L135's Part A, whose within-cycle
+2-adic separation the corollary complements with the across-word
+fixed-k fact by the same valuation-reads-the-word mechanism. The
+lead's recorded upgrade is the extension of the sibling's acquisition
+-- the shelf card pinning Cor. 2.1a alongside Cor. 2.1b with page,
+statement, Coppersmith credit, and the cross-k counterexample -- and
+the prior-art wiring onto the pages that own the objects, by those
+pages' own law.
 
 The parity-holonomic rationality lead stands open. It reads the two
 dormant doors of the lane against the published literature: the
 holonomic grade that the mt2_holonomic_upgrade door parks behind
 Rubel's problem is already a theorem for the parity object the
-parity_series_probe door owns, because pi_n has coefficients in
-{0, 1} -- a finite set, exactly the hypothesis under which a
-D-finite power series is rational (van der Poorten-Shparlinski
-1996, quoted as Theorem 1.2 in Bell-Chen 2017, whose Theorem 1.3 is
-the multivariate generalization). The probe door's mintable iff
-chain strengthens with no new gate to "no divergent orbits <=>
-every pi_n rational <=> every pi_n holonomic <=> no pi_n natural
-boundary", radius exactly 1 by construction, no D2 split; Carlson's
-1921 radius-1 dichotomy plus the finite-singularity property of
-holonomic functions discharges the mt2 target on the radius-1
-stratum of F_n, scoping the Rubel gate to the D2 stratum only --
-exactly where mt2's fence concedes no leverage. All four sources
-are tier-0 literature context, held nowhere on the shelves. The
-lead's recorded upgrade is the iff-chain mint with the holonomic
-leg, the shelf acquisition of the open PDFs, and the mt2 fence
-annotation.
+parity_series_probe door owns, because pi_n has coefficients in {0, 1}
+-- a finite set, exactly the hypothesis under which a D-finite power
+series is rational (van der Poorten-Shparlinski 1996, their Lemma 1 on
+p. 148, quoted as Theorem 1.2 in Bell-Chen 2017, whose Theorem 1.3 is
+the multivariate generalization). The probe door's mintable iff chain
+strengthens with no new gate to "no divergent orbits <=> every pi_n
+rational <=> every pi_n holonomic <=> no pi_n natural boundary",
+radius exactly 1 by construction, no D2 split; Carlson's 1921 radius-1
+dichotomy plus the finite-singularity property of holonomic functions
+discharges the mt2 target on the radius-1 stratum of F_n, scoping the
+Rubel gate to the D2 stratum only -- exactly where mt2's fence
+concedes no leverage. All four sources are tier-0 literature context;
+van der Poorten-Shparlinski 1996 is held on its card, and the other
+three are held nowhere on the shelves. The lead's recorded upgrade is
+the iff-chain mint with the holonomic leg, the shelf acquisition of
+the open PDFs, and the mt2 fence annotation.
 
 The lane hardening pass stands open. It reads four connections
 already on the record -- the two sibling readings, the in-corpus
 anchor of the back half, and the AP narrowing filed on L180 -- as
 composing so that a single absorption pass hardens the whole
-generating-function lane. The verified Lagarias citation plus
+generating-function lane. The checked Lagarias citation plus
 L260's schedule rigidity, which anchors the back half on the
 (3, 1, 1)-positive instance independently of any literature
 verdict, reduce the lane's entry claim's only open door to its

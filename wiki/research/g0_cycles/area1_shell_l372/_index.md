@@ -8,34 +8,38 @@ desc: |
   levels; the BCZ/subspace gcd-upper-bound recasting; the
   certificate-prime route, impractical by the saturation law; and
   leads reading the two-defect residue and g2_divergence's
-  coset-minimum gate as one 4-term S-unit family.
+  coset-minimum gate as one 4-term S-unit family, a premise the
+  two-defect door records as unsupported.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g0_cycles/area1_shell_l372
 
 [[research/g0_cycles/_index|..]]
 
-[[research/g0_cycles/area1_shell_l372/doors/_index|doors/]]: Doors of L372: the two-defect corner/straddle S-unit frontier,
-the mechanism's true boundary past the shell (open; the
-two-unit-defect leg won at tier 0 by L576 pending audit), the
-BCZ/subspace gcd-upper-bound road on the necklace conductor
-(open), the level-uniform certificate route made impractical by
-the saturation law (dormant), and the recorded backlog of unexplored
-shell-ascent approaches to the depth-ladder / trade-calculus
-ground (dormant).
+[[research/g0_cycles/area1_shell_l372/doors/_index|doors/]]: Doors of L372: the two-defect corner/straddle frontier, the
+mechanism's true boundary past the shell (open; the two-unit-defect
+leg's candidate proof is L576 and the single-seam leg's is L587,
+both open on the ledger pending audit), the r-seam staircase cover
+with its usable depth collapse (open), the BCZ/subspace
+gcd-upper-bound road on the necklace conductor (open), the
+level-uniform certificate route made impractical by the saturation
+law (dormant), and the recorded backlog of unexplored shell-ascent
+approaches to the depth-ladder / trade-calculus ground (dormant).
 
 [[research/g0_cycles/area1_shell_l372/leads/_index|leads/]]: The claim's lead folder: durable observations past the
-proved shell -- the four-term window bridge, reading the
-two-defect corner/straddle residue and the g2_divergence
+proved shell -- the published frontier against the demand-set
+clauses and tail-gcd legs; the four-term window bridge, reading
+the two-defect corner/straddle residue and the g2_divergence
 windowed coset-minimum center gate as one 4-term S-unit family
-on the shared conductors |2^A - 3^K|, and the one-instrument
+on the shared conductors |2^A - 3^K|; the one-instrument
 composition making G0's first two ranked doors and the G2'
-center gate one shared target on that family. Tier-0 by
-construction; one directory per idea.
+center gate one shared target on that family; and the
+eliminability of L372's Regime W. Author-recorded, no tier;
+one directory per idea.
 
 ***
 

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:26:52Z
 ---
 
 # research/g2_divergence/deep_funnel_identification_l418/doors
@@ -28,7 +28,12 @@ One door by design: the funnel's other residuals are not its own -- the bound
 lives on
 [[research/g2_divergence/coset_minimum_reduction_l419/doors/windowed_minimum_bound/_index|L419's
 center-gate door]] and the branch structure on
-[[research/g2_divergence/carry_four_gap_reduction_l417/doors/_index|L417's doors]]. This
+[[research/g2_divergence/carry_four_gap_reduction_l417/doors/_index|L417's doors]]. L417
+and L419 are refuted rows; their qualified successors
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] and
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]] carry the live
+doors, and the live weld door is
+[[research/g2_divergence/deep_funnel_identification_l567/doors/identity_weld/_index|L567's]]. This
 claim owes exactly the bridge from
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]; until it is
 filed, the funnel weld remains residual NAMING.

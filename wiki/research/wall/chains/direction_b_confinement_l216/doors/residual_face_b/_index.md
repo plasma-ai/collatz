@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:08Z
 ---
 
 # research/wall/chains/direction_b_confinement_l216/doors/residual_face_b
@@ -35,13 +35,19 @@ theorem).
 r = 6 terrain by L224 (successor claims extending the window-lattice
 mechanism up the tower). The live residual is r >= 7. No very-high
 non-bar class is exhibited there; whether the band is
-even inhabited at large r is itself open (Lemma U bounds the band's
-width by (3/2)^r, growing -- the filter, not the band, is the
-constraint that has closed every case so far).
+even inhabited at large r is itself open (Lemma U caps mu_-/2^E at
+(3/2)^r - 1, so the band widens with r -- the lattice filter, with
+the complete greedy 2-adic peel on the lattice points it leaves, not
+the band, is the constraint that has closed every case so far: the
+peel killed 1675 and 4513 at r = 5 and all 11 lattice candidates at
+r = 6).
 
 **Ways in.** (1) Extend the window-lattice closure: parity + mod-3^r
 pinning empties windows whenever mu_- - 2^{E+1} < 2 * 3^r; quantify
 how the gap grows with r. (2) A structural bound forcing
 mu_- <= 2^{E+1} off the bar face at large r would close the door
-outright via Dnvh. (3) A very-high non-bar class with a surviving
-lattice point would localize the search for a genuine undercut.
+outright via Dnvh. (3) A lattice point that survives the peel as
+well would be decided by the exact realization test at its
+(r, E + 3^{r-1}, +1) partner, and a realized survivor would be a
+genuine undercut (L245 and L224 found surviving lattice points at
+r = 5 and r = 6, all peel-certified non-words).

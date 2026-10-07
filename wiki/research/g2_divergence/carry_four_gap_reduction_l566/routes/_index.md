@@ -2,14 +2,14 @@
 name: research/g2_divergence/carry_four_gap_reduction_l566/routes
 desc: |
   The claim's route folder: researched, actionable approaches to
-  the four-gap reduction's residuals -- currently the rung
+  the obligations in L566's conditional template -- currently the rung
   quantifier lemma, statement work fixing what the coset-coherence
   inequality must actually quantify over. Tier-0 by construction;
   one directory per idea.
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-10-07T20:15:08Z
+updated: 2026-10-07T21:27:39Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes
@@ -36,7 +36,12 @@ at all-but-finitely-many rungs with summable slack, or at one
 sufficiently deep rung with orbit-uniform constants, since the
 consumers' clause text does not visibly demand every-conductor
 repulsion and the determination re-prices the required theorem by
-an enormous factor. It carries its posed sub-problem (the
+an enormous factor. Its determination is recorded: no consumer
+clause demands an every-rung bound, and the weakest kill reading is
+Q3U, owing a common-rung incidence lemma. The clauses it reads are
+the recorded pre-re-scope wording of L566, L567 and L568, carried as
+premises: all three were refuted as stated and re-scoped in place to
+conditional templates. It carries its posed sub-problem (the
 funnel-consumption lemma: exact quantifier per consumer clause,
 dependency map onto live tier-0 L543--L545, the margin L544(e) withholds,
 and narrow L548, the RIDER boundary) and

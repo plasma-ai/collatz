@@ -3,7 +3,7 @@ name: research/wall/wallb/d1/cf_ladder_l261/doors/subcritical_face
 desc: |
   F1, the sign-asymmetry face: near-critical SUBCRITICAL
   near-periodic words. The positivity floor reads only
-  sign(3^k - 2^p) < 0; subcritical profiles have positive realizers
+  sign(3^k - 2^p) > 0; subcritical profiles have positive realizers
   and cost slow value descent instead of largeness — exactly the
   side the H2 pinch approaches. Residue after the run-ledger round:
   the critical line itself and unbounded-discrepancy words.
@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:30Z
 ---
 
 # research/wall/wallb/d1/cf_ladder_l261/doors/subcritical_face
@@ -33,8 +33,9 @@ read.
 
 The face is worked at its own row (L265, bare id): the
 bounded-discrepancy subcritical corner — Sturmian, mechanical, and
-periodic-with-defects words at any fixed certified-subcritical
-slope — is closed on divergent tails from their anchors,
+periodic-with-defects words at any fixed rational slope below
+the wall 39168/62539 from the tail's min-Phi anchor, and below
+306/485 on late-enough tails — is closed on divergent tails,
 unconditionally in value. What remains of F1 after that round: the
 CRITICAL LINE itself (window density tending to 1/L3 from below,
 the pinch's own terrain) and UNBOUNDED-DISCREPANCY words, which

@@ -5,14 +5,14 @@ desc: |
   past m = 184 is provably equivalent to killing the m = 92 corner
   window W92*, whose shadow the 184 sector is. Closing the hover branch
   needs a norm floor about 66 bits stronger than the unconditional one
-  at the corner; hover content persists only at doubled corners (T = F).
-  Extending the certified atlas past m = 112 is compute with named
-  hazards (per-rung v-box, >= 256 fractional bits, real-window versus
-  integer-live counts).
+  at the corner; hover content concentrates at the doubled corners of
+  successive continued-fraction generations. Extending the certified
+  atlas past m = 112 is compute with named hazards (per-rung v-box,
+  >= 256 fractional bits, real-window versus integer-live counts).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:19:23Z
 ---
 
 # research/g0_cycles/duty_atlas_descent_l370

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:31:54Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/wall/wallb/d4_d5/completion_criterion_l206/doors
@@ -19,9 +19,9 @@ updated: 2026-09-07T06:00:46Z
 confinement -- it can live only over Wieferich-type bases
 (w_p >= 2). Decided at the two known 2-Wieferich primes by L210
 (collapse at p, sweep-restored attainment at p^2, no gap
-exhibited); the remaining prime-power cells close at L251 under
-the known-primes fence. Open exactly as far as unknown Wieferich
-primes are.
+exhibited); the remaining prime-power cells over both close at
+L251, and the known-primes fence carries the closure to every
+p < 2^64. Open exactly as far as unknown Wieferich primes are.
 
 ***
 

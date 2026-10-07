@@ -1,14 +1,15 @@
 ---
 name: research/g0_cycles/area1_shell_l372/doors
 desc: |
-  Doors of L372: the two-defect corner/straddle S-unit frontier,
-  the mechanism's true boundary past the shell (open; the
-  two-unit-defect leg won at tier 0 by L576 pending audit), the
-  BCZ/subspace gcd-upper-bound road on the necklace conductor
-  (open), the level-uniform certificate route made impractical by
-  the saturation law (dormant), and the recorded backlog of unexplored
-  shell-ascent approaches to the depth-ladder / trade-calculus
-  ground (dormant).
+  Doors of L372: the two-defect corner/straddle frontier, the
+  mechanism's true boundary past the shell (open; the two-unit-defect
+  leg's candidate proof is L576 and the single-seam leg's is L587,
+  both open on the ledger pending audit), the r-seam staircase cover
+  with its usable depth collapse (open), the BCZ/subspace
+  gcd-upper-bound road on the necklace conductor (open), the
+  level-uniform certificate route made impractical by the saturation
+  law (dormant), and the recorded backlog of unexplored shell-ascent
+  approaches to the depth-ladder / trade-calculus ground (dormant).
 tags: []
 sources: []
 created: 2026-07-23T19:30:28Z

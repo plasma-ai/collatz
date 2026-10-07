@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:01:40Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/wall/wallb/d2_d3/entry_blindness_l197/doors
@@ -24,9 +24,9 @@ certificate exists. Open.
 [[research/wall/wallb/d2_d3/entry_blindness_l197/doors/adaptive_lookahead/_index|adaptive_lookahead/]]: Repairing self-referential scheduling by reading the window's own
 data (path potential ahead of the start) instead of the start's:
 adaptive/lookahead scheduling. Walled — the shape L167 walls for
-fixed atoms (Proposition 2, adaptive windows; the alias theorem
-guards the re-labeling escape), and any registration must
-confront that statement first.
+fixed atoms (Proposition 2, adaptive windows; its shifted-potential
+alias reading guards the re-labeling escape), and any registration
+must confront that statement first.
 
 ***
 

@@ -7,13 +7,13 @@ desc: |
   membership kernel, the parked sign-is-complex-conjugation
   probe, and sign-split invariant objects. Each entry carries its
   kill mechanism, its scope, and the condition that would reopen it.
-  Author-recorded judgments, capped at tier 0 except where cited rows
-  carry their own tier.
+  Author-recorded judgments, five kills and one parking; the
+  records they cite are not linked here.
 tags: []
 sources: []
 status: walled
 created: 2026-07-24T14:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:00Z
 ---
 
 # research/wall/sign_datum/blind_f_ownership_l415/doors/recorded_ideation_kills_sign
@@ -22,13 +22,16 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: walled** (prose judgments over recorded computations;
-each proposal was reviewed by three fresh-context skeptics, and
-the judgments stay capped at tier 0 wherever the killing instrument
-is a recorded derivation). Six proposals whose claimed sign
-mechanism died against the certified record; the sign-datum
-ownership discipline this claim states is exactly what these
-kills enforce in the negative.
+**Status: walled** (author-recorded prose judgments over recorded
+computations; the "certified record", the mu- and V-tables and the
+closure ruling the entries cite are not linked from this page, nor
+is any report or grade of the skeptic review each proposal is
+described as having received, so the judgments stay
+author-recorded). Six proposals: five whose claimed sign mechanism
+died against the certified record, and one parked as an
+already-closed shape. They are the negative counterpart of the
+claim's discipline: what the committed sign-blind class data owns,
+and what a proposal must read beyond it to consume the sign.
 
 **The mu compiler.** Compile the per-rank V-tables into one
 uniform-in-r object (cone generating functions, min-plus
@@ -113,5 +116,5 @@ relabeling's reach.
 this door adds to the claim it sits on: proposals die here not
 because sign reading is impossible but because each claimed
 consumption point was, on inspection, relabel-equivariant --
-ownership of the genuine sign datum is exactly what the claim
+what the committed sign-blind class data owns is what the claim
 above adjudicates.

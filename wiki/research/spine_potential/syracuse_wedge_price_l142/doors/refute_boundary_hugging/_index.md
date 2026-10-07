@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T13:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:42Z
 ---
 
 # research/spine_potential/syracuse_wedge_price_l142/doors/refute_boundary_hugging
@@ -43,10 +43,10 @@ and the certified 2^{7p/4} line for a span to slip through, because the
 step from the envelope to the display is a single strict integer
 comparison raised to the p-th power, not an estimate. Trivial-cycle
 leak: the off-base fence is carried in every consumer sentence, the
-necessity is proved on the claim page, and the span (1, 1) is kept as an
+necessity is proved on the proof page, and the span (1, 1) is kept as an
 armed exhibit that fails the display. Dependency probe: the composition
 consumes only the episode-local charge inequality (window-safe by
-construction); the cap side of (iv) is this page's own (ii), not the
+construction); the cap side of (iv) is the claim's own (ii), not the
 prefix-bound cap of L112 (iv).
 
 **What survives the wall.** The sweeps live on as the claim's evidence

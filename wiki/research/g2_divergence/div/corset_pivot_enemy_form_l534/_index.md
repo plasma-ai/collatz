@@ -8,11 +8,11 @@ desc: |
   entropy decrement argument as a published mechanism of that shape,
   with the return-gap pin as the candidate per-entry information cost
   and L31's limit-measure frame as the setting; no Collatz analog of
-  its cross-scale transport is known.
+  its cross-scale transport is recorded in-tree.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:26:59Z
 ---
 
 # research/g2_divergence/div/corset_pivot_enemy_form_l534

@@ -1,10 +1,11 @@
 ---
 name: research/g2_divergence/carry_four_gap_reduction_l566/doors
 desc: |
-  The reduction's four named gaps as doors: the
-  Cesaro-to-positive-density upgrade (G1), the saturation chain's
-  seam (G2/SEAM), the deep-run spray pricing (price(DRS)), and the
-  coset-coherence inequality that is the DEEP residual.
+  The four named gaps inside L566's conditional template as doors:
+  the Cesaro-to-positive-density upgrade (G1), the saturation
+  chain's seam (G2/SEAM), the deep-run spray pricing (price(DRS)),
+  and the DEEP-side coset-coherence inequality -- named
+  obligations, not an exhaustive residual.
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
@@ -41,10 +42,13 @@ the source registry. The least-structured of the four gaps.
 
 ***
 
-The four doors are the reduction's residual gap inventory, carried
-exactly as the composition names them. G1, G2/SEAM, and
-price(DRS) live on the SAT branch; the coset-coherence inequality
-is the whole DEEP branch. Any kill of all four closes kill(CARRY)
-at the composition's recorded standing -- not before the live tier-0
-filings L540--L545 are consumed at their own tiers and the composition
-survives its own adversarial pass.
+The four doors are named obligations inside the hypotheses of
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s
+conditional two-branch template, not an exhaustive residual: L566 was
+refuted as stated and re-scoped in place, and its card asserts no
+four-gap exhaustiveness. G1, G2/SEAM, and price(DRS) are named in the
+SAT hypothesis; the coset-coherence inequality is one part of the DEEP
+hypothesis, which also assumes a deep-event inventory map and the
+missing L548-to-L568 weld. Closing all four would instantiate the SAT
+hypothesis and part of the DEEP hypothesis but, by L566's card,
+exhausts neither branch, so it does not by itself close kill(CARRY).

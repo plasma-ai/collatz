@@ -6,13 +6,13 @@ desc: |
   two-sided counting, which W-SAT cannot -- so full-class non-entailment
   stays open; a threshold-rung engine consuming the odd-step bound only
   above size T C1, unbuilt; and an exponent-mode witness at rate
-  2^(-31/32), where properness forces an amortized window. Walled: the
-  unfenced form, broken by five eps = -1 periodic roots and by u0 = 2 at
-  eps = +1.
+  2^(-31/32), where properness obstructs unbounded fast steps (that it
+  forces an amortized window is unproved). Walled: the unfenced form,
+  broken by five eps = -1 periodic roots and by u0 = 2 at eps = +1.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g2_divergence/bx/wsat_engine_witness_l156
@@ -24,7 +24,8 @@ counterexamples break properness and injectivity; the walling is
 machine-witnessed), the open counting-compatible surgery toward
 full-class non-entailment, the open threshold-rung successor spec
 (design complete, unbuilt), and the open exponent-mode
-breakage-zone probe (properness forces an amortized window).
+breakage-zone probe (unproved sharp statement: properness forces
+an amortized window).
 
 ***
 

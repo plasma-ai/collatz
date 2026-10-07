@@ -5,7 +5,7 @@ desc: |
   deviation-multiset regularity through L120's displacement ball),
   the block residue automaton (the product automaton's residue half
   exists as L59(c) + L531's Lemma T), the zero-bin census layers
-  (the door's missing layers now exist in the corpus; first test at
+  (the door's missing layers exist in the corpus; first test at
   p = 17218217), the m92 windowed event (one repulsion mechanism
   serves both (M92) and L568's center gate), and the assembly of
   those entries into one finite, gated, per-prime program.
@@ -79,7 +79,7 @@ in the corpus (L59(c)'s group-ring census, componentwise block-length
 periodic with period ord_p(2); L531's Lemma T its two-block shadow),
 so the door's hinge reduces to the word-class half alone -- and the
 zero-bin census layers -- the observation that every layer the door
-was shelved for lacking is now a filed card (L59's per-prime census
+was shelved for lacking is a filed card (L59's per-prime census
 DP, L85's coset itinerary as a free product factor, L91's decider
 discipline, and L69's exact rate at which the full Terras coding
 relation resists regularity -- the benchmark for the door's

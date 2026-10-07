@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:18:24Z
 ---
 
 # research/frontiers
@@ -130,11 +130,12 @@ so it cannot be identified with the boundary-seeded rate $r<2$.
 [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] is tier 2:
 `CollatzConjectureC` is equivalent to the conjunction of
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]] (no nontrivial
-shortcut-map cycles) and
-[[theory/spine_potential/L529_no_divergent_orbit/_index|L529]] (no divergence).
-The latter is assembled from the complementary divergence horns
+shortcut-map cycles) and the complementary divergence horns
 [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] and
-[[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]. These four
+[[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]. The
+no-divergence shell
+[[theory/spine_potential/L529_no_divergent_orbit/_index|L529]] is the face the
+two horn kills conjoin to in the kernel assembly. These four
 kill claims are open and have no tier. Their Lean statement declarations
 provide exact interfaces; they are not proofs of the kills.
 
@@ -254,8 +255,8 @@ distinction; none clears the band or the remaining corner window.
 L527 uses the *tending* H1 horn, not mere unboundedness. L577, the
 anchor-clearance equivalence, is tier 1; of L578–L580 (its financing cap,
 bounded-recycling exclusion, and bounded-bank S-unit exclusions), L579 is
-tier 1 on its filed review while L578 and L580 are tier 0; as of 2026-09-18
-all three read tier 1. The anchor-clearance reduction supplies
+tier 1 on its filed review while L578 and L580 are tier 0. The
+anchor-clearance reduction supplies
 the common coordinate bridge for the approaches
 [[research/spine_potential/g1_tower_kill_l527/routes/clearance_rate_path/_index|clearance rate]],
 [[research/spine_potential/g1_tower_kill_l527/routes/tape_path_map/_index|tape]],
@@ -408,10 +409,13 @@ The carry-nonstabilization page, section 7.3, closes the named instance
 clause-by-clause source read applies the Remark after Bugeaud–Yao Theorem 3.1
 at `(p,w,r,s) = (2,7,1,243)` to the paperfolding series `G_(0,2)`, then uses
 the proved affine transfer to obtain transcendence in `Q_2`. The source read
-is author-recorded; the transcendence clause is checked against the held
-Wang–Xu theorem and independently the held Wang 2006 Theorem 1. This does not
-close the general nonstabilization problem or justify re-opening that point
-instance as unsolved.
+is author-recorded. The Remark's transcendence leg rests on the held Wang–Xu
+theorem, with a proposed second cover by the held Wang 2006 Theorem 1; both
+applications, and the independence of the second cover, are unverified author
+reasoning, and each source card's retained verification record is a scoped
+FAIL of its original transcription, repaired only at author standing. This
+does not close the general nonstabilization problem or justify re-opening that
+point instance as unsolved.
 
 The exact-integer partial remains useful methodology: if the value is `p/q`
 in lowest terms, then `max(|p|,|q|) > 2^617`; all 110 examined degrees are

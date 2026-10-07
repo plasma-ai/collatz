@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T14:15:11Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/wall/sign_datum/blind_f_ownership_l415/doors
@@ -21,8 +21,8 @@ compiler, tropical/Perron amortizer, proof-rule escalation,
 membership kernel, the parked sign-is-complex-conjugation
 probe, and sign-split invariant objects. Each entry carries its
 kill mechanism, its scope, and the condition that would reopen it.
-Author-recorded judgments, capped at tier 0 except where cited rows
-carry their own tier.
+Author-recorded judgments, five kills and one parking; the
+records they cite are not linked here.
 
 ***
 

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g2_divergence/c1/word_bound_transport_l107
@@ -22,8 +22,8 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/c1/word_bound_transport_l107/doors/_index|doors/]]: Doors of L107: the open r1_internal_tightness question -- the
 exact per-depth skeleton ceiling inside the R1 class, bracketed
 between the entailed-parity self-improvement of (b) and the true
-backward tree's half-base, with the residual gap an O(d)
-slot-budget term.
+backward tree's base (d + floor(log2 x))/2 + 4, with the residual
+gap an O(d) slot-budget term.
 
 ***
 

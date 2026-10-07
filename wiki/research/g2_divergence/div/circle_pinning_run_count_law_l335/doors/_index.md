@@ -6,11 +6,11 @@ desc: |
   integer-realizability attack -- the EIM-direct hover cap
   (archimedean-2-adic shape mismatch, waiting on a coupling lemma)
   and the miss-rate probe (demoted to sharpening-only after the
-  source registry's dwell-cap theorem closed the hover target).
+  tier-0 dwell-cap theorem L343 closed the hover target).
 tags: []
 sources: []
 created: 2026-07-24T00:17:02Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:26:59Z
 ---
 
 # research/g2_divergence/div/circle_pinning_run_count_law_l335/doors
@@ -45,4 +45,5 @@ seam-collapse pinch) and two proved no-gos fence the route.
 The saturation/occupancy route is open -- an independent second route into
 criterion (f) from the depth dial. The EIM and miss-rate doors are dormant
 halves of one integer-realizability attack; neither is live while the
-recorded dwell-cap theorem stands.
+tier-0 dwell-cap theorem
+[[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]] stands.

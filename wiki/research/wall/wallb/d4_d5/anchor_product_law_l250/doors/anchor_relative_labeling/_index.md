@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-24T03:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:14:56Z
 ---
 
 # research/wall/wallb/d4_d5/anchor_product_law_l250/doors/anchor_relative_labeling
@@ -33,6 +33,8 @@ two-cells-differ flip at a fixed anchor, an instance of the point-fixed
 cross-map truth-flip pattern of
 [[theory/wall/wallb/d4_d5/L208_point_fixed_truth_flip/_index|L208]] — is stated on the
 claim page, and whether it instantiates the sign-consuming schema is adjudicated
-at L253/L254 and L234's open-face statement (the sibling
+at L234's open-face statement, whose (PROD) clause reads the law as
+sigma-variant and not sign-consuming alone, with L253/L254 as context (the
+sibling
 [[research/wall/wallb/d4_d5/anchor_product_law_l250/doors/sign_consumption_adjudication/_index|sign_consumption_adjudication]]
 door carries that routing), not here.

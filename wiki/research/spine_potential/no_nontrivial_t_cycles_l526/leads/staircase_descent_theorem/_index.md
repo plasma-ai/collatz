@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T15:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:39Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/staircase_descent_theorem
@@ -33,6 +33,9 @@ PROBE_OK / ORBIT_AUDIT_OK.
 
 **Status: open.** Tier-0 throughout; a designed lead — it names missing
 mathematics in the anatomy contract's form, never asserts it exists.
+Corrected 2026-10-07: the twin census reads ten minimal lifts and one
+decomposable lift, as `evidence/assets/census.json` records, not nine
+and two.
 
 ## What must exist
 
@@ -70,11 +73,11 @@ as a signed multiset of 2^a·3^b monomials (x in binary), every zero
 subsum enumerated, and the smallest possible maximum block length of
 an exact partition computed — exhaustive through the 203,490 words of
 (13,21). The falsifier-sized proxy "every toy lift partitions into
-zero blocks of length at most 6" is FALSE on the inhabited twin: nine
+zero blocks of length at most 6" is FALSE on the inhabited twin: ten
 of (7,11)'s eleven lifts have NO proper zero subsum at all — they are
-minimal zero relations of length 11, 13, or 17 — and the other two
-have optimal maximum block length 11; the (2,3) controls need at most
-6, the trivial forward controls (1,2), (2,4) need 3 and 4. The
+minimal zero relations of length 11, 13, or 17 — and the eleventh (of
+length 17) has optimal maximum block length 11; the (2,3) controls need
+at most 6, the trivial forward controls (1,2), (2,4) need 3 and 4. The
 binary-expansion calibration reaches minimal length 18 by k = 19, 20,
 non-monotonically: no fixed tiny bound is natural even before the
 staircase constraint. The twin is not a counterexample to the
@@ -90,8 +93,9 @@ exceptional family post hoc.
 
 The definition task is discharged by an exact pair
 (`evidence/definition.md`, checked mechanically by
-`evidence/checker.py` against the filed census; aggregates written to
-`checker_output/results.json`, summary `evidence/checker_report.md`):
+`evidence/checker.py` against the filed census; aggregates regenerated
+into `evidence/checker_output/results.json` on each run, uncommitted;
+summary `evidence/checker_report.md`):
 
 - **D1 (allowed cell-relation application).** A ledger state is a
   pair (M, d) — a finite signed multiset M of monomials 2^a·3^b and

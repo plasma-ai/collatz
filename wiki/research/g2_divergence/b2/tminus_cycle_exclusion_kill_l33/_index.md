@@ -4,14 +4,15 @@ desc: |
   The one recorded attack on L33's Lemma M, and why it is walled:
   hunting a word-count failure at depths or levels beyond the
   machine-checked range (large k, j >= 2 with exotic offset tables,
-  offsets colliding mod 2^j). The 2^j count is an induction uniform in k
-  and j whose only hypothesis is nondegeneracy (Nd), and the degenerate
-  control with offsets colliding mod 4 breaks exactly where (Nd) fails,
-  so the hypothesis is sharp rather than slack.
+  offset tables failing (Nd)). The 2^j count is an induction uniform in
+  k and j whose only hypothesis is nondegeneracy (Nd), and the
+  degenerate j = 2 control (offsets b(1) = 1, b(3) = 3, whose odd-branch
+  images collide mod 4) breaks exactly where (Nd) fails, so the
+  hypothesis is sharp rather than slack.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:24:29Z
 ---
 
 # research/g2_divergence/b2/tminus_cycle_exclusion_kill_l33

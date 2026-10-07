@@ -3,14 +3,14 @@ name: research/wall/wallb/d1/every_horizon_demand_l266/doors/dip_ledger
 desc: |
   The named residual of the every-horizon demand: bound the forward
   Phi-dip profile Delta(a) along divergent tails and MF2's event-size
-  floor upgrades to an event-frequency floor. Defined here, claimed
+  floor upgrades to an event-frequency floor. Defined at L266, claimed
   nowhere; the dip machinery is L291's terrain and the road split is
   L292's.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T01:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:41Z
 ---
 
 # research/wall/wallb/d1/every_horizon_demand_l266/doors/dip_ledger
@@ -30,14 +30,14 @@ frequency.
 
 What is known on this door without new hypotheses: restarts are free
 exactly at forward-running Phi minima; on a divergent orbit Phi tends
-to infinity along pd times, so every dip is transient; and on
-convergent windows the argmin-Phi anchor sits at or near the window
-end — long-horizon demand pressure is a divergent-tail signature,
-invisible on convergent data. The construction lane reads the same
-object from the other side: its escalating cascade carries zero
-funded pd hops (escalation and cashing exclude each other), so an
-engineered tower alternates loud stages with cashes, and each cash
-re-prices the next stage.
+to infinity along pd times, so every dip is transient; and, as
+in-vivo data, on convergent windows the argmin-Phi anchor sits at or
+near the window end — long-horizon demand pressure is a divergent-tail
+signature, invisible on convergent data. The construction lane reads
+the same object from the other side: its t_0 = 4 escalating cascade
+carries zero funded in-word pd hops (all 115 hops pay; escalation and
+cashing exclude each other), so an engineered tower alternates loud
+stages with cashes, and each cash re-prices the next stage.
 
 The dip-penalized demand at arbitrary anchors, the bounded-dip
 recurrence theorem (with the bounded-vs-unbounded dichotomy honestly

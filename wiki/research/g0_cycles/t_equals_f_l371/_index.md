@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g0_cycles/t_equals_f_l371
@@ -30,9 +30,9 @@ ballot floor and the (3/2)^{c-1} = 2 cancellation that puts the
 budget/window pair exactly on the boundary of deductive power.
 
 [[research/g0_cycles/t_equals_f_l371/routes/_index|routes/]]: Routes of L371: researched, actionable approaches built on the T = F
-strip machinery -- currently the Beatty-ballot rigidity substrate,
-the exact lattice form of the cycle-minimum schedule constraint at
-convergent cells.
+strip machinery -- the candidate Beatty-ballot rigidity substrate
+(tier 0), the exact lattice form of the cycle-minimum schedule
+constraint at convergent cells.
 
 ***
 

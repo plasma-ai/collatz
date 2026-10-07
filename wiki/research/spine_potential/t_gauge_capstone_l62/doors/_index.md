@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T13:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/spine_potential/t_gauge_capstone_l62/doors
@@ -32,8 +32,8 @@ is genuine, not definitional.
 [[research/spine_potential/t_gauge_capstone_l62/doors/refutation_probes/_index|refutation_probes/]]: Door (walled): the adversarial battery against the dichotomy's
 edges -- rules built to slip between the two cases, independent
 Lemma A rebuilds, CRT planting attacks on Lemma B', tiling-bound
-stress, and threshold-clearing attacks on c_W. Every design is
-preserved as a machine leg; the battery's one mathematical boundary
+stress, and threshold-clearing attacks on c_W. Representative designs
+are preserved as machine legs; the battery's one mathematical boundary
 fact is that the naive tiling bound without the dip factor is false.
 
 ***

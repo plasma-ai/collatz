@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:56:00Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/wall/wallb/d1/cf_ladder_l261/doors
@@ -44,7 +44,7 @@ Negative knowledge, author-recorded and scope-bounded.
 
 [[research/wall/wallb/d1/cf_ladder_l261/doors/subcritical_face/_index|subcritical_face/]]: F1, the sign-asymmetry face: near-critical SUBCRITICAL
 near-periodic words. The positivity floor reads only
-sign(3^k - 2^p) < 0; subcritical profiles have positive realizers
+sign(3^k - 2^p) > 0; subcritical profiles have positive realizers
 and cost slow value descent instead of largeness — exactly the
 side the H2 pinch approaches. Residue after the run-ledger round:
 the critical line itself and unbounded-discrepancy words.

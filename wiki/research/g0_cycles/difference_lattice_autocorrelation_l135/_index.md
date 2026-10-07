@@ -6,12 +6,13 @@ desc: |
   ceiling family, but it is provably closure-global and even granted
   still needs floor growth or an m-aware margin bound. The
   algebraic-conjugacy reframing is walled: its three examined
-  constructions provide no m-independent-height object. Two leads hunt printed sources (Terras
-  1976; Sinai's structure theorem) for Part B's run-start separation.
+  constructions provide no m-independent-height object. Two leads
+  hunt printed sources (Terras 1976; Sinai's structure theorem) for
+  Part B's run-start separation.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:58:56Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g0_cycles/difference_lattice_autocorrelation_l135
@@ -24,12 +25,16 @@ and ascent control is open, the exact missing inequality at which both
 ceiling mechanisms saturate.
 
 [[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/_index|leads/]]: Leads of L135: two printed-source hunts for Part B's provenance
-rider -- the Terras run-start source (the rider is the Terras 1976
-parity-vector coding theorem at the all-ones word; the primary
-text is held on the collatz shelf) and the Sinai structure source
-(the ergodic line prints the single-AP realizer as Sinai's
-Structure Theorem, restated in the held Kontorovich-Lagarias
-paper). Either closing demotes Part B to a citation.
+rider -- the Terras run-start source (the run-start law is the
+Terras 1976 parity-vector coding theorem at the all-ones word; the
+held article prints the coding as Theorem 1.2 and Corollary 1.3,
+but its searched pages locate no printed run-start specialization)
+and the Sinai structure source (the ergodic line prints the
+single-AP realizer as Sinai's Structure Theorem, restated as
+Theorems 5.1(iii) and 5.2 of the held Kontorovich-Lagarias paper).
+Either lead's endpoint closes the rider: a printed specialization
+demotes Part B to a citation, and the Terras lead's fallback is a
+filed in-corpus specialization.
 
 ***
 

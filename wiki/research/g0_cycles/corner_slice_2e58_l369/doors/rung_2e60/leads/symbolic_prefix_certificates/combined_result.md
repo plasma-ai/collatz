@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-13T13:10:00Z
-updated: 2026-09-13T13:21:26Z
+updated: 2026-10-07T21:22:21Z
 ---
 
 # research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/combined_result
@@ -53,11 +53,12 @@ It does not consume L620's probability law or a Haar-to-finite transfer.
 The band and slice counts concern different sets and are not added together.
 
 The [[theory/g0_cycles/L3_cycle_product_identity/_index|L3 cycle-approximation framework]] supplies background to the cell reduction.
-Its additional Lean constructions cover the positive and negative product
-bounds, the stated approximation implications and convergent obligations.
-They preserve the actual odd-count, proper-prefix and reduced-fraction
-hypotheses. L3's ledger tier (tier 0) is unchanged by them: no new statement
-registration or whole-statement fidelity audit accompanies these constructions.
+Its Lean declaration `Collatz.L3.claim` proves the product identity, the
+positive and negative product bounds, the approximation form and the
+convergent window; nothing here consumes it. L3 stands at tier 0: its
+whole-statement fidelity examination and the tier-2 promotion decision of
+2026-09-14 are filed, but that decision lapsed when the Lean subtree
+changed, as the L3 card records.
 
 ## Attained finite representation bounds
 
@@ -204,11 +205,11 @@ lies beyond the examined bands when K>75. Thus a Haar statement, a
 thresholded certificate and occupied finite integer coverage are different
 statements, with different hypotheses.
 
-The [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement/_index|frozen repaired-statement report and eight-job replay preserve their exact examined subject]].
+The [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement/_index|filed repaired-statement examination replays its unchanged keeper and L620's author programs on the nine-file subject of 2026-09-12]].
 The report records refutation-failed on (A)–(D), refuted-as-stated on the
-universal Scope gloss, and unverified numerical DP provenance. Filing its
-unchanged report, keeper, 33-file package and seven rules does not grade it,
-rewrite its findings or transfer its scope to these new claims. Independent
+proof page's universal Scope gloss, and unverified numerical DP provenance.
+Filing its unchanged report and keeper does not grade it, rewrite its
+findings or transfer its scope to these new claims. Independent
 grading remains a separate, unsupplied record. The new conditional moment
 bound and direct counterexamples are author mathematics at their own standing.
 

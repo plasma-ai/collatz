@@ -3,16 +3,16 @@ name: research/wall/wallk/consumption_necessity_cells_l157/doors/b_only_refutati
 desc: |
   Open kill door: exhibit a sign-blind (B-only) refutation of c = +1
   positive integrality inside a minus-witness cell -- this would
-  contradict Theorem 1. Expected failure mode of any candidate: a
-  smuggled oriented-atom read, either fiber-pinning ("x is a value of
-  an M_{3,+1} orbit") or a mu-invariant predicate that reads
-  c sign(x); audit the candidate's atoms against the mirror lemma's
-  classification first.
+  contradict Theorem 1 (part (II)). Expected failure mode of any
+  candidate: a smuggled oriented-atom read, either fiber-pinning
+  ("x is a value of an M_{3,+1} orbit") or a mu-invariant predicate
+  that reads c sign(x); audit the candidate's atoms against the
+  mirror lemma's classification first.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:16:46Z
 ---
 
 # research/wall/wallk/consumption_necessity_cells_l157/doors/b_only_refutation
@@ -43,7 +43,7 @@ label through the dynamics; (b) the mu-invariance trap -- a
 mu-invariant predicate such as "every integral solution satisfies
 c x < 0" (true in witness cells, and genuinely exclusionary) reads
 the oriented atom c sign(x); mu-invariance is not sign-blindness,
-and the claim page's boundary example exists precisely to keep this
+and the proof page's boundary example exists precisely to keep this
 route honestly labeled. A candidate survives triage only if every
 predicate it uses is B-classified under the mirror lemma's atom
 inventory.

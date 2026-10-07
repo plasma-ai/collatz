@@ -4,14 +4,14 @@ desc: |
   The claim's lead folder: durable author-recorded observations on
   the carry-face reduction -- the undecidability compass reading
   where machine reformulations place the +1, and its geometric sibling
-  fence: no vertex-transitive, purely 2-3-symbolic machine exists
-  (Eskin-Fisher-Whyte), so every good machine must carry the
-  archimedean seat. Tier-0 by construction; one directory per
-  idea.
+  fence: no group-like (Cayley-graph) model of DL(2,3) exists
+  (Eskin-Fisher-Whyte, author-recorded citation), so by an informal
+  bridge every good machine must carry the archimedean seat. Tier-0
+  by construction; one directory per idea.
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:26:01Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l417/leads
@@ -47,9 +47,16 @@ removes the carry from the transition rule has moved it into the
 section, never killed it; its value is calibration -- judge machine
 reformulations by where they place the +1 and what tools that
 placement opens. The Eskin-Fisher-Whyte fence is the geometric half:
-no vertex-transitive, purely 2-3-symbolic machine exists at all, so
-every costume the compass judges must also carry the archimedean
-seat. What would sharpen the pair is the compass's recorded upgrade --
-the costume table (FRACTRAN, tag, transducer, borrow machine, affine
-walk) against +1 placement and the tool class each placement opens,
-with the fence as a standing row.
+DL(m,n) with m != n is quasi-isometric to no finitely generated group,
+so no group-like model of DL(2,3) exists; DL(2,3) is itself
+vertex-transitive, so the fence excludes group-like machines, not
+vertex-transitive ones, and the step from there to "every costume the
+compass judges must also carry the archimedean seat" is the fence's
+informal bridge, its citation still to verify. The compass's costume
+table (FRACTRAN, tag, transducer, borrow machine, affine walk, and
+later intake rows) is filed on its page, with the fence as its
+exclusion row; what would sharpen the pair is the fence's own upgrade,
+the Eskin-Fisher-Whyte statement at citation grade and the DL(2,3)
+identification of the {2,3} shadow. This paragraph was corrected on
+2026-10-07: it had called the fence a ban on vertex-transitive machines
+and the filed costume table an upgrade still owed.

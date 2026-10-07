@@ -44,5 +44,6 @@ the rung-five door is a strategy question (whether any deeper rung is worth
 certifying at all, given the measured trends). The mathematical door this rung
 most strengthens -- keeping the advanced term -- is filed once for the ladder at
 [[research/g2_divergence/b1/kl_ladder_rung3_l148/doors/untruncated_advance/_index|L148's
-untruncated_advance]], where the k = 4 six-decimal gamma_4 agreement lands as
-the third data point of the identity conjecture.
+untruncated_advance]], where this rung's k = 4 comparison is a third data point
+for the identity conjecture: the untruncated value ~0.689109 against the printed
+gamma_4 = 0.6891080, strings that differ in the sixth decimal place.

@@ -1,12 +1,12 @@
 ---
 name: research/g2_divergence/b2/tao_consumption_map_l434/leads
 desc: |-
-  The claim's lead folder: headline decay pin (the [IMPORT-CS]
-  pin exists at headline grade in Tao 2022's Proposition 1.17, a
-  grade that dissolves the beta != 1 digit-complexity rider) and
-  wegner offset transfer (Wegner's 3x+k relation as a printed
-  constant-offset discharge of the same rider, with the [GAP-J2b]
-  no-print boundary). One directory per idea.
+  The claim's lead folder: headline decay pin (Tao's Proposition 1.17
+  in the held arXiv v7 pins the [IMPORT-CS] source quantifiers with no
+  digit-block hypothesis; class identification and the beta transfer
+  remain open) and wegner offset transfer (a constant-offset 3x+k
+  relation reported from Wegner's unheld preprint, unchecked, with a
+  reported no-print boundary for [GAP-J2b]). One directory per idea.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
@@ -37,23 +37,23 @@ Two leads stand on this claim, both open, both reading the
 [IMPORT-CS] door against the literature. The headline decay pin
 reads the door's mandate -- pin which frequencies, which decay
 rate, uniform in what, from arXiv 1909.03562 before any
-load-bearing use -- against the paper itself, and finds the pinned
-form strictly stronger than the door's digit-block paraphrase:
-Proposition 1.17's decay is uniform in n and in every frequency not
-divisible by 3, with no digit-block condition anywhere in the
-paper, so the door's unproved beta != 1 digit-complexity rider
-guards a hypothesis the importable statement does not carry, and
-the claim page's exact scaling identity transfers the decay to
-every unit offset on its own. Its recorded upgrade is the door-side
-pin, the one-line in-tree transfer, and the [GAP-J2b] re-scope on
-the compliance claim's inhomogeneous character-decay door. The
-wegner offset transfer reads the same rider against the 3x+k
-literature and finds the transfer printed as such: Wegner's
-relation between the Syracuse-iterate distributions across all k
-coprime to 6 shows the oscillation quantity Tao's mechanism
-consumes is k-independent -- the decay piece transferred across
-constant offsets, the rider's content at integer beta -- while its
-targeted search filed the boundary the print leaves: nothing
-published covers the inhomogeneous offset words of [GAP-J2b]. Its
-recorded upgrade is the quantifier-grade pin of Wegner's relation
-and the no-print verdict filed on the compliance claim's door.
+load-bearing use -- against the held arXiv v7: Proposition 1.17
+(page 12) bounds the characteristic function of the source's
+Syracuse random residue by C_A n^(-A) for every fixed A > 0,
+uniformly in n >= 1 and in every frequency not divisible by 3, and
+the proposition carries no digit-block hypothesis. The selected
+pages do not show that no such condition occurs elsewhere in the
+paper. Transferring the bound to the class variables still needs an
+explicit identification of F_m^1(G) with the source object and a
+recorded use of the claim page's beta-scaling identity; the lead
+proposes that transfer conditionally and does not close
+[IMPORT-CS]. The wegner offset transfer reads the same rider
+against the 3x+k literature: it reports that Wegner relates the
+Syracuse-iterate distributions across all k coprime to 6 and shows
+the oscillation quantity Tao's mechanism consumes is k-independent
+-- a constant-offset transfer, the rider's content at integer beta
+-- and that a targeted search found nothing published on the
+inhomogeneous offset words of [GAP-J2b]. Wegner's preprint is not
+held, so that report is unchecked against the print. Its recorded
+upgrade is the quantifier-grade pin of Wegner's relation and the
+no-print verdict filed on the compliance claim's door.

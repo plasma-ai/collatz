@@ -6,13 +6,14 @@ desc: |
   inclusion, so a full period's value set is completely pinned and
   conductor-free, and what stays open for proper segments is the
   order of visitation, never which values occur; and the
-  Konyagin-Shparlinski long-window law, the literature cap on
-  where a proper-segment floor can live.  Tier-0 by construction;
-  one directory per idea.
+  long-window character-sum law at q = 3^n (cited to the
+  Konyagin-Shparlinski tract, not held; Korobov 1972 is the held
+  source), the literature cap on where a proper-segment floor can
+  live.  Tier-0 by construction; one directory per idea.
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-17T10:05:17Z
+updated: 2026-10-07T21:27:21Z
 ---
 
 # research/g2_divergence/coset_segment_dichotomy_l561/leads
@@ -50,10 +51,16 @@ witness -- and the open proper-segment question is relocated: it is a question
 about where the orbit of multiplication by the inverse cube visits the small
 values, never about which values are available.  What would sharpen it to a
 route is a positional statement for that orbit.  The second is a literature
-lead on exactly that ask's long-window half: the Konyagin-Shparlinski tract's
-character-sum bounds at prime-power moduli -- q = 3^n with 2 a primitive root
-the strongest case -- force equidistribution of windowed segments above an
-explicit crossover length, so no conductor-growing floor lives on a long
-window and the genuinely open ground shrinks to short windows.  What would
-upgrade it is recomputing the tract's exponents at q = 3^n and stating the
-crossover against the wall-relevant window scale.
+lead on exactly that ask's long-window half: character-sum bounds at
+prime-power moduli -- q = 3^n with 2 a primitive root -- force
+equidistribution of windowed segments above an explicit crossover length, so
+no conductor-growing floor lives on a long window and the genuinely open
+ground shrinks to short windows.  The lead cites these bounds to the
+Konyagin-Shparlinski tract, which is not held and whose inventory L568's
+prime-power frontier lead records as prime and almost-all composite moduli,
+with no pointwise short-window statement at fixed prime-power conductors;
+the held source for this regime is
+Korobov (1972), Theorems 4 and 5 (sums of e(a q^x/p^alpha) over x < P, and
+block counts, modulo p^alpha).  What would upgrade it is recomputing the
+bound's exponents at q = 3^n and stating the crossover against the
+wall-relevant window scale.

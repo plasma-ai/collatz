@@ -5,13 +5,13 @@ desc: |
   92 corner cell. The one lead derives the residue x == 3 (mod 4) for
   every odd window element of an orbit closing at the cell from clause
   (i) at k = 2 alone, with no minimality hypothesis, so the class
-  enumeration over x == 3 (mod 4) prefixes loses no cycle element, not
-  only no minimum. Its novelty against the literature is unassessed;
-  author-recorded only.
+  enumeration over x == 3 (mod 4) prefixes loses no window element of a
+  cycle at the cell, not only no minimum. Its novelty against the
+  literature is unassessed; author-recorded only.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g0_cycles/corner_prefix_budget_exclusion_l619

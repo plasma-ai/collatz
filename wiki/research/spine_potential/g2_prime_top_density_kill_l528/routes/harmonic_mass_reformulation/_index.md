@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T10:25:06Z
-updated: 2026-10-07T20:08:14Z
+updated: 2026-10-07T21:17:07Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/harmonic_mass_reformulation
@@ -41,16 +41,16 @@ never standing).**
 Assessed against the live ledger; the route stays filed as an
 import-lane program, ranked below the map of record.
 
-1. **Link 1 carries a wording defect.** As written ("on every
+1. **Link 1 is correct only FaceDIV-scoped.** Unscoped ("on every
    divergent orbit the selected odd tail points are pairwise distinct
    with divergent reciprocal sum") it contradicts
    [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0: the
    reciprocal sum over odd points CONVERGES on every divergent orbit).
    What L325(e) actually supplies is its CONTRAPOSITIVE with the
    cofinally-tame antecedent: a divergent orbit **with infinitely many
-   W-tame times** has divergent reciprocal sum. The link is correct
-   only FaceDIV-scoped (the face's own CT conjunct discharges the
-   antecedent) and must carry it, as chain entry 1 below now states.
+   W-tame times** has divergent reciprocal sum. The face's own CT
+   conjunct discharges that antecedent, and the link must carry it, as
+   chain entry 1 below states.
 2. **The destination is already held.** The route's target — FaceDIV
    empty for every window — is HELD BY CITATION on the map of record
    (L683 + L325(e), the entry-3 closure of
@@ -118,11 +118,14 @@ foreign counting tools fire on the shell).
    the posed sub-problem of record). Measured honestly against the
    literature:
    [[theory/g2_divergence/b2/L434_tao_consumption_map/_index|L434]] T3
-   (proved, tier 0 read live) shows Tao 2019 proves LOG-DENSITY ZERO
-   for the relevant exceptional sets where MASS-TaoCC needs
-   octave-summability — the distance is ONE named exponent
-   (exceptional densities summable over octaves rather than merely
-   tending to zero), currently beyond the import shelf; and
+   (proved, tier 0 read live; stated for abstract class-A systems)
+   puts TaoCC, the form of Tao 2019's theorem, in threshold form: the
+   upper log density of `{n : inf_t T^t(n) > B}` is at most any
+   `eps > 0` once `B` is large. That is LOG-DENSITY tending to zero as
+   `B` grows, not log-density zero at any fixed `B`, where MASS-TaoCC
+   needs octave-summability at one fixed `B` — the distance is ONE
+   named exponent (exceptional densities summable over octaves rather
+   than merely tending to zero), currently beyond the import shelf; and
    Krasikov–Lagarias 2003 lower-bounds the wrong set (the
    reaches-below set, not `S_B`'s complement structure). A proof of
    MASS-TaoCC for any single `B` suffices.

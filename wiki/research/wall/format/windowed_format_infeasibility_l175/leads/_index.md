@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/wall/format/windowed_format_infeasibility_l175/leads
@@ -23,8 +23,9 @@ level-3 LP. It supplies the certified lower
 bound (> 0.6102) the dormant kl_separation door waits on (modulo
 L148's identity door), certifies the low rung of L83's
 exact_lp_certification door, and anchors L148's gamma_3 identity.
-Harness genre proven in-tree (L58, L162); L149's fence leaves the
-untruncated term as the only route past 41/64. Not probed.
+Harness genre proven in-tree (L58, L162); L149's fence makes the
+untruncated term the recorded route past the truncated format's
+plausible ceiling. Not probed.
 
 ***
 

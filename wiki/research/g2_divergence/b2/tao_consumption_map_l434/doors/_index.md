@@ -3,12 +3,13 @@ name: research/g2_divergence/b2/tao_consumption_map_l434/doors
 desc: |
   Doors of L434: the two named gaps between Ax1-Ax5 and TaoCC -- the
   open first-passage/restart implication [GAP-FP], and the
-  character-sum decay import [IMPORT-CS] with its unpinned
-  quantifiers and beta-transfer rider.
+  character-sum decay import [IMPORT-CS], whose source quantifiers
+  are pinned at Tao's Proposition 1.17 while class adoption and the
+  beta transfer remain open.
 tags: []
 sources: []
 created: 2026-07-23T22:49:18Z
-updated: 2026-09-11T03:47:21Z
+updated: 2026-10-07T21:23:48Z
 ---
 
 # research/g2_divergence/b2/tao_consumption_map_l434/doors
@@ -29,8 +30,13 @@ plus Ax2 drift above the floor.
 
 ***
 
-Two doors, and together they are EXACTLY the distance between the
-axioms and TaoCC: close [GAP-FP] (first_passage_restart/) and pin
-[IMPORT-CS] (character_sum_import/), and Tao's epoch iteration runs
-at class level. Neither is attempted on the claim page; both are
-stated exactly, and the recommended order is pin first, then attack.
+Two doors, and together they are EXACTLY the distance the claim's
+map records between the axioms and TaoCC: close [GAP-FP]
+(first_passage_restart/) and adopt [IMPORT-CS] for the class
+(character_sum_import/), and Tao's epoch iteration would run at
+class level. Neither is attempted on the claim page; both are stated
+exactly. The source quantifiers of [IMPORT-CS] are pinned at Tao's
+Proposition 1.17 in the held arXiv v7; identifying the class law
+with the source object and recording the beta transfer remain open,
+and the recommended order is to finish that import before attacking
+[GAP-FP].

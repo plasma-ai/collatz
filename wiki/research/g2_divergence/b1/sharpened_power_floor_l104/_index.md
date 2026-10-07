@@ -6,12 +6,12 @@ desc: |
   rung takes: inside the k = 2 class-system architecture only
   ~0.013-0.015 of exponent remains (a float-grade measurement; a rung
   like 55/128 is plausibly certifiable), so a material lift needs a k =
-  3 architecture -- which the ladder rungs L148 and L149 later supplied,
-  consumed at L190 and L191.
+  3 architecture -- which the ladder rung L148 later supplied, with
+  L149 at k = 4 above it, consumed at L190 and L191.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:41Z
 ---
 
 # research/g2_divergence/b1/sharpened_power_floor_l104

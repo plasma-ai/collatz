@@ -34,5 +34,5 @@ Dormant -- a refinement, not a repair.
 
 Two doors, both dormant: the recorded audit angle against the
 claim's central equivalence (closed form vs direct mechanism), and
-the per-m ceiling re-pricing that would sharpen every floor price
-without changing the structure lemma.
+the per-m ceiling re-pricing that would weakly lower every firing
+floor without changing the structure lemma.

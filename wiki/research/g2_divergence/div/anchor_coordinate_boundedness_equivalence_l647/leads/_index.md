@@ -57,7 +57,8 @@ family uniformity, closes no shell.
 
 ***
 
-The approach ladder, one directory per lead: the nu-integrality
+The approach ladder, one directory per lead, each an author-recorded
+tier-0 candidate with no non-author audit: the nu-integrality
 bridge welds Phi-boundedness to the 2-adic seed's digit finiteness,
 the EP kill clears every eventually periodic corner word, the W_TM
 kill decides the first aperiodic member of the immune family, and

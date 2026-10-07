@@ -6,14 +6,14 @@ desc: |
   (undershoot), no group theory. Toy censuses kill every profile at
   (13,21) and (41,65); universal corner undershoot is FALSE at m = 92
   (a positive 92-block profile has, in every rotation, a grouped term
-  exceeding Delta; 92 exact deficit certificates). Survives as a
+  exceeding Delta; its 92-certificate record is not retained). Survives as a
   stratifier plus the posed bulk instrument on the m >= 92 strata the
   classifier cannot kill.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T05:20:35Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:18:24Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/wrap_undershoot_stratification
@@ -26,8 +26,8 @@ m3_corner_pin directory carries the executable m = 3 corner-rung pin
 
 ***
 
-**Status: open.** Tier-0 throughout; tiers below are read live from
-`wiki/lemmas.md`.
+**Status: open.** Tier-0 throughout except L1 and L2 (tier 1); tiers below
+are read live from `wiki/lemmas.md`.
 
 **Verification standing (independent verifier, refuted-as-stated;
 surviving fragments named).** An isolated verifier's
@@ -46,7 +46,10 @@ path); (3) the advertised 92-rotation certificate / two-verifier
 record is not preserved in the evidence tree. Repair shapes: restate
 the rung claims in the profile-block statistic or prove the
 dictionary to L370's; rebase the witness script path; either preserve
-or withdraw the 92-rotation record sentence. No tier moves.
+or withdraw the 92-rotation record sentence. No tier moves. As of
+2026-10-07 the witness script resolves the corner_window profiles relative to
+its own location, the shape of repair (2), but no rerun is recorded; the
+92-rotation sentence below is qualified as unretained pending repair (3).
 
 ## The mechanism
 
@@ -72,9 +75,10 @@ integer arithmetic): (5,8): 0/6 profiles undershot; (8,13): 117/126;
 exists at any tested cell. Universal undershoot is FALSE at the
 corner scale: a concrete positive 92-block corner profile has, in
 every one of its 92 rotations, one grouped term already exceeding
-Delta — 92 rational deficit certificates checked by two independent
-exact verifiers (different logarithm enclosures; all 8,464 term
-exponents reconstructed). The general workload form recovers the
+Delta — recorded as 92 rational deficit certificates checked by two
+independent exact verifiers (different logarithm enclosures; all 8,464
+term exponents reconstructed), a record not preserved in the evidence
+tree (verification standing above). The general workload form recovers the
 known exponential m-cycle ceiling K < (W + log2 m)(alpha^m - 1) /
 (alpha - 1), stalling at m = 92 — consistent with the counting
 family's pin at exactly m = 92 (the corner window's fourth amendment;

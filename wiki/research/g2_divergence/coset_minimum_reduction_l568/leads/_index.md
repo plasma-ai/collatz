@@ -7,7 +7,8 @@ desc: |
   (Stewart two-base, subgroup-interval counts, number walls, BLMV
   effective x2x3, Lagarias ternary), in-corpus imports (the
   twin-split fence, the pruned-tower floor generator), g0
-  shared-wall imports, the single-seam composition, and the
+  shared-wall imports, the single-seam composition, the
+  anchored-inventory, selection and read-supply layer, and the
   recorded dead ground. Tier-0 by construction; one directory per
   idea.
 tags: []
@@ -403,11 +404,13 @@ head-count question.  Tier-0 refutation record.
 
 ***
 
-Twenty-seven leads stand on this claim, twenty-four open and three dead.
+Forty-two leads stand on this claim, thirty-nine open and three dead.
 Two localize the missing object: the zone-localization entry
 splits the center gate into an anchor-local zone covered
 unconditionally by floors and transport and a generic-offset zone
-where the repulsion actually lives, and the step-closure entry
+where the repulsion actually lives (its prediction that every pinned
+witness is generic-offset fails in the corrected dlog coordinate),
+and the step-closure entry
 replaces the observed 13-recurrence with the exact conductor step
 identity and its family closure. Two recast it: the
 borrow-machine entry makes the windowed bound a quiet-window
@@ -441,10 +444,23 @@ missing clause, and the sub-period entry localizes both areas'
 residuals to sub-period <2>-orbit segments, named in
 mutually-usable L84/L85 coordinates. One composes: the
 single-seam entry has five recorded candidates isolating the
-residual to the L557(c) conductor-transport seam. The dead entry
-records why modulus-averaged and modulus-constructed mechanisms
-cannot reach the pointwise per-rung object, with exact reopen
-conditions so the ground is not re-walked. Each open entry
+residual to the L557(c) conductor-transport seam. The three dead
+entries record why modulus-averaged and modulus-constructed
+mechanisms cannot reach the pointwise per-rung object, with exact
+reopen conditions so the ground is not re-walked; why the
+bounded-defect word supply's coverage predicate is vacuous; and why
+the succinct-witness typing transfers nothing. The remaining entries
+are summarized by their rows: the anchored-inventory and selection
+layer (anchor transport, r-shadow, lift budget, selection floors,
+orbit selection, endpoint reach -- an independent audit found items 1
+and 5 of the anchor-transport entry refuted as stated, and L568's card
+fences consumption accordingly), the read-supply records (mandatory
+visit, near-critical, depth persistence), the digit-fiber and
+order-import line (fiber count, itinerary intersection, split-scale
+re-pose, periodic-conductor import, relation desert, order coupling),
+and the frontier and statement records (import triviality,
+prime-power frontier, Zone-II statement, rung-transfer break, S-unit
+visibility, 3^tau floors, gap-cost law, mechanical pad). Each open entry
 carries the recorded upgrade or probe that would sharpen it --
 the frame's two checks, the closure check at the irregular steps,
 the anchor-lattice distances, the Baker-loss crossover, the

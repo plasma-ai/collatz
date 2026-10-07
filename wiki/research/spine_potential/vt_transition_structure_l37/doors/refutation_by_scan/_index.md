@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T12:04:02Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:59Z
 ---
 
 # research/spine_potential/vt_transition_structure_l37/doors/refutation_by_scan
@@ -38,13 +38,15 @@ succeed while the arguments in [_proof.md](../../../../../theory/spine_potential
 every statement is a short exact congruence whose two directions are both
 derived -- there is no asymptotic or generic-case gap for a counterexample
 to hide in. The design is therefore kept alive rather than discarded:
-`evidence/main.py` legs 1-6 ARE this attack, re-run green on every
-verification, and leg 8 proves the harness would catch a false structure
+`evidence/main.py` legs 1-6 ARE this attack, re-runnable by any reader
+(in this tree's own code, so not the independent re-implementation the
+approach describes), and leg 8 proves the harness would catch a false structure
 (a shifted class formula and a false spine are both detected). A red run
 of any leg reopens this door immediately.
 
 **What survives.** The one hit this program ever produced was out of scope of
 the claim as stated here and is absorbed as the
 [[research/spine_potential/vt_transition_structure_l37/doors/general_map_transfer/_index|general
-map transfer door]]: the scan style (systematic (a,b)-sweep) is what established
-that the spine characterizes a - b = 2.
+map transfer door]]: the scan style (systematic (a,b)-sweep) is what found that
+the spine characterizes a - b = 2, which the converse half of (ii) in _proof.md
+proves.

@@ -3,16 +3,19 @@ name: research/g2_divergence/deep_funnel_identification_l567
 desc: |
   Approaches to the inventory map L567's conditional transfer assumes:
   matching kernel-pointwise events at 3-power conductors to L568
-  windows. The index-3 descent from <8> to <2> is statement work (2 is
-  a primitive root mod 3^n, so <8>-coset minima are stride-3 <2>-coset
-  events); conductor transport from 3^{2k_1} is structurally empty, and
-  the suffix-tail exchange identity supplies an exact bijection onto
-  reduced S-unit conductors. Author-recorded; the windowed lower bound
-  stays open on L568.
+  windows. Author-recorded and open: the index-3 descent from <8> to
+  <2> is statement work (2 is a primitive root mod 3^n, so <8>-coset
+  minima are stride-3 <2>-coset events); divisibility transport from
+  3^{2k_1} reaches only the sparse sub-family D = 2^A - 1 with
+  2*3^{2k_1-1} | A, the K >= 1 conductors being prime to 3; and a
+  suffix-tail exchange identity, probed but not filed, maps onto
+  reduced S-unit conductors off its degenerate fibers, without the
+  label-closure clause (false at the (19,12) rung) that would land it
+  in L568's family. The windowed lower bound stays open on L568.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:26:52Z
 ---
 
 # research/g2_divergence/deep_funnel_identification_l567

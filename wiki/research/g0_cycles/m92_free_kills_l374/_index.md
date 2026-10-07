@@ -4,15 +4,16 @@ desc: |
   What L374's kills, ladders, and FIFO instrument leave open. The
   m = 94 wide cells at spine 2 do not close: three k <= 2 residual
   cells (~1.56e21 points) with measured power-law certification tails
-  (alpha ~ 0.31); the two known ways through are return-time
-  inequalities at m >= 94 or a verified floor at 2^74 - 1 (every
-  X*_j(94) < 2^74 - 1, exact). The negative-sector classification is
-  measured for k <= 30 but unproved k-uniformly: step-2 states with
-  s = 0, u >= 3 at k >= 15 remain unclassified.
+  (alpha ~ 0.31, measured at five cells); the two known ways through
+  are return-time inequalities at m >= 94 or a verified floor at
+  2^74 - 1 (every X*_j(94) < 2^74 - 1, exact). The negative-sector
+  closures are measured for k = 3..30 (j = 2, m = 93) but no
+  k-uniform classification is proved: step-2 states with s = 0,
+  u >= 3 at k >= 15 remain unclassified.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:19:36Z
 ---
 
 # research/g0_cycles/m92_free_kills_l374

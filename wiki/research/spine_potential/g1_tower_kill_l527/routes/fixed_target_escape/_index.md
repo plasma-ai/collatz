@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T20:30:00Z
-updated: 2026-10-07T20:08:12Z
+updated: 2026-10-07T21:17:57Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/fixed_target_escape
@@ -35,11 +35,12 @@ pd times with `x_k ∉ C_V`** — per V, ONE fixed residue class, escaped
 once per epoch. Quantifier honesty: convergence (tending), never
 accumulation — the accumulation reading is the merely-unbounded overlap
 ([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](iv) is the
-io/accumulation statement for the full orbit; vocabulary only).
+analogous io/accumulation criterion, stated for the charter map at its
+degenerate point `−1/3`, not for T at `−1`; vocabulary only).
 Monotonicity makes the escape-witnessing V an up-set, so ONE absolute
 `V_0` suffices for the whole kill (the uniform-V0 gift; larger V_0 is
-strictly weaker). Quantifier honesty: the kill itself is per-orbit
-(∀orbit ∃V); the uniform form (∃V_0 ∀orbit) is STRICTLY STRONGER — the
+weaker). Quantifier honesty: the kill itself is per-orbit
+(∀orbit ∃V); the uniform form (∃V_0 ∀orbit) is STRONGER — the
 gift is a license to AIM at the uniform form, whose proof would close
 the kill; its failure would not refute the kill, and the converse
 direction is not claimed. Face-free packaging (one line from THEOREM U,
@@ -61,18 +62,21 @@ general — `t` can carry odd factors; the display is 2-adic. For even
 **Fork B (this route's program): every divergent orbit has some V with
 infinitely many pd ANCHORS of depth `<= V`.** Sufficient for the kill
 with zero bridge (a pd anchor is a pd time; pd times recur — kernel row
-on L527's card). NOT necessary: the record-margin separation schedules
-exhibit pd-anchor depths tending to infinity while H1 fails by clearance
-collapse. The complement — **Fork C: pd-anchor depths → ∞ with
-clearances not tending** — forces inter-pd elapsed time
+on L527's card). Not necessary over the structural anchor-hop laws: the
+record-margin separation schedules exhibit pd-anchor depths tending to
+infinity while H1 fails by clearance collapse; they are abstract
+schedules, not T-orbits, so on actual orbits necessity is open. The
+complement — **Fork C: pd-anchor depths → ∞ with clearances not
+tending** — forces inter-pd elapsed time
 `>= (3·a_next − W)/2` infinitely often: sparse deep recurrences
 separated by long excursions, exactly
 [[theory/g1_tower/L427_recycling_funnel/_index|L427]](b)'s named territory (gap
 g2's face). The kill's prosecution factors: Fork B is g1's fixed-target
 face; Fork C's residue is assigned to g2, never silently absorbed.
-Unconditioned-anchor variants are INCOMPARABLE with the kill (both
-failure directions witnessed by the margin schedules) — any candidate
-posed on unconditioned anchors registers false progress.
+Unconditioned-anchor variants are INCOMPARABLE with the kill over the
+structural laws (both failure directions witnessed by the margin
+schedules, again abstract schedules) — any candidate posed on
+unconditioned anchors registers false progress.
 
 ## What is exact, and what the probe record localizes
 

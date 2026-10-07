@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-15T00:45:17Z
-updated: 2026-09-15T00:45:17Z
+updated: 2026-10-07T21:30:09Z
 ---
 
 # research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/backward_union_transfer
@@ -22,7 +22,7 @@ any finite union of complete backward orbits. The obstruction is an exact
 finite-prefix intersection, proved below.
 
 **Standing and source use.** This is an author-recorded argument. The
-[[../library/bell_lagarias_2014_genfun_natural_boundaries/inverse_orbit_natural_boundary_interface|Bell–Lagarias interface supplies the map, backward-set definitions, Theorem 1.1, and the recalled Pólya–Carlson statement]].
+[[../library/bell_lagarias_2014_genfun_natural_boundaries/inverse_orbit_natural_boundary_interface|Bell–Lagarias interface supplies the map, backward-set definitions, Theorems 1.1 and 1.2, and the recalled Pólya–Carlson statement]].
 That account is claims checked and author-recorded; its source proofs have
 not been verified. The set obstruction uses only the definitions and the
 stated orbit hypotheses. The analytic consequences below consume the source
@@ -236,7 +236,7 @@ $$
 
 Together with a separate proof that $b$ is nonrational, this would exclude
 rational $\chi_O$: otherwise $b=\chi_O+h$ would be rational. Applying the
-accepted Pólya–Carlson statement to the integer-coefficient series $\chi_O$
+recalled Pólya–Carlson statement to the integer-coefficient series $\chi_O$
 of radius exactly $1$ would then give its natural boundary. This is a
 conditional implication only. Neither eventual residue-class membership of
 $H$ nor nonrationality of $b$ is established here. The finite-target

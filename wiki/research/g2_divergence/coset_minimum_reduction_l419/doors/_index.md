@@ -2,10 +2,10 @@
 name: research/g2_divergence/coset_minimum_reduction_l419/doors
 desc: |
   The reduction's owed items as doors: the windowed
-  coset-minimum lower bound (the single missing object -- the
-  center gate of the funnel programs), the windowed-table
-  verification pass (cheapest promotion), and the scope-fence
-  overlap.
+  coset-minimum lower bound (the single missing object L419's text
+  named -- the center gate of the funnel programs), the windowed-table
+  verification pass (met at recorded standing on L568's copy of
+  the door), and the scope-fence overlap.
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
@@ -37,8 +37,16 @@ standing. The table is the form the missing bound quantifies over.
 
 ***
 
-Statement design is closed -- every rival form is refuted with
-recorded witnesses -- so the doors are exactly the owed items: the
-bound (the only remaining mathematics), the table pass (the only
-remaining verification), and the fence seam (the only remaining
-statement work).
+These doors are the owed items as L419's text posed them: the bound,
+the table pass, and the fence seam. That text called statement design
+closed; its successor
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]] does
+not: verification found shape uniqueness shown only against tested
+forms and no inventory theorem behind the reduction, so L568 carries
+the inventory theorem as a second missing object beside the bound.
+The table pass is met at recorded standing by the independent exact
+recomputation on
+[[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_table_pass/_index|L568's
+door]]. Live work on the bound and the fence seam is carried under
+[[research/g2_divergence/coset_minimum_reduction_l568/doors/_index|L568's
+doors]].

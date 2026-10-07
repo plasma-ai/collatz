@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-27T00:00:00Z
+updated: 2026-10-07T21:22:09Z
 ---
 
 # The D-sign defect is a bounded coboundary, and the structure group behind it
@@ -146,10 +146,11 @@ d(s_j) = (-1)^{j+1} and
     c(s_{j-1}, s_j) = d(s_j) = (-1)^{j+1} = -sgn W_j,          (2)
 
 where W_j = rho_j D_{j-1} - rho_{j-1} D_j = (-1)^j 2^{p_j+p_{j-1}-2}
-is L337 (N2)'s ladder Wronskian. The exact table at L261's ten
-certified rungs (j = 1..9, with (p, q) pairs from (1,1),(2,1) up to
-(1054,665),(24727,15601)) is re-checked in exact integers by
-evidence/main.py, together with the normalized collapse
+is L337 (N2)'s ladder Wronskian. The exact table at the nine
+adjacent pairs of L261's ten certified rungs (j = 1..9, with
+(p, q) pairs from (1,1),(2,1) up to (1054,665),(24727,15601)) is
+re-checked in exact integers by evidence/main.py, together with the
+normalized collapse
 W_j / 2^{p_j + p_{j-1}} = (-1)^j / 4. The relation (2) is only an
 orientation shadow: c discards the entire dyadic valuation
 p_j + p_{j-1} - 2 and all rho-magnitude data.
@@ -224,13 +225,17 @@ rho(w)/2^{E(w)}. The ax+b group is solvable (its commutator subgroup
 is the translation subgroup), hence amenable, so its bounded
 cohomology with real coefficients vanishes and every homogeneous
 quasimorphism on it is a homomorphism; its homomorphisms to the
-reals factor through the abelianization, so up to scale the only one
-is log lambda -- that is, alpha itself. Hence any bounded-defect
-instrument that factors through the package *and extends to the
-group the package generates* homogenizes to a multiple of alpha:
-rho-blind, twin-fixed, class zero. The D-sign kill above is the
-visible shadow of that rigidity (sgn D = sgn alpha is the sign of
-the unique character), not an unlucky choice of candidate.
+reals factor through the abelianization. On the group the package
+generates the slopes 3^{|w|}/2^{E(w)} form a rank-two lattice (the
+letters give 3/2 and 3/4, so the slopes 2 and 3 both occur), and the
+translations lie in the commutator subgroup, so its real
+homomorphisms pull back to the span of |w| and E(w), with alpha one
+of them. Hence any bounded-defect instrument that factors through
+the package *and extends to the group the package generates*
+homogenizes to a combination x|w| + y E(w): rho-blind, twin-fixed,
+class zero. The D-sign kill above is the visible shadow of that
+rigidity (sgn D = sgn alpha is the sign of one such character), not
+an unlucky choice of candidate.
 
 **The escape: the word semigroup is free inside it.** The package
 map w -> (|w|, E(w), rho(w)) is injective on words (evidence/main.py

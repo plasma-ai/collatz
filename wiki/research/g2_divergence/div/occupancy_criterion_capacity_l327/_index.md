@@ -2,17 +2,18 @@
 name: research/g2_divergence/div/occupancy_criterion_capacity_l327
 desc: |
   Approaches around L327's occupancy criterion: a summable-density
-  bound on the dyadic occupancy V_j closes the floor, while packing or
-  sieving at any fixed modulus caps per-block density only at a
-  constant. Both doors are walled by it: packing or sieving as sole
-  closer, and return-word counting, whose per-gap pins leave 2^{j-cg}
-  classes at gap g but sum back to capacity order. What survives is
-  non-counting use of the same pins, as contraction across chained
-  returns, on L325's chain-pinning door.
+  bound on the dyadic occupancy V_j closes the floor on its orbit,
+  while packing or sieving at any fixed modulus caps per-block density
+  only at a constant. Both doors are walled by it: packing or sieving
+  as sole closer, and return-word counting, whose per-gap pins leave
+  2^{j-cg} classes at gap g but sum back to capacity order. What
+  survives is cross-scale coupling, notably non-counting use of the
+  same pins, as contraction across chained returns, on L325's
+  chain-pinning door.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:27:17Z
 ---
 
 # research/g2_divergence/div/occupancy_criterion_capacity_l327

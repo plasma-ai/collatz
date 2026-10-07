@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:31:12Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/wall/chains/congruence_skeleton_corner_l233/doors
@@ -24,7 +24,7 @@ closes and what survives at each cost frontier.
 [[research/wall/chains/congruence_skeleton_corner_l233/doors/minima_preservation/_index|minima_preservation/]]: OPEN (locus characterized): mu-equality on the trailing-loop
 ladder. The append injection proves mu(r+1, E+shift) <=
 3 mu(r, E) + 2^E on every realized pair; the equality locus is
-now the subject of L243 (EQ-CHAR: equality iff the ladder branch
+the subject of L243 (EQ-CHAR: equality iff the ladder branch
 weakly undercuts every u-anchored branch), which settles r = 1
 exactly and leaves the subfamily/frontier question open.
 

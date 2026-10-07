@@ -6,13 +6,14 @@ desc: |
   sterility rule, and upper-face counting alone cannot certify a
   predecessor floor above 51/128. The one door tried to reread the
   displayed generating function f as the friendliest placement and
-  rebracket a lower pessimal floor; exact certificates refute it and its
-  f_min successor recipe, leaving a closed attack. Successor questions
-  live at L161 and L173.
+  rebracket a lower pessimal floor; the realization lemma and exact
+  certificates refute it and its f_min successor recipe, leaving a closed
+  attack. The successor claims are L161, refuted as stated, and L173,
+  which repackages L161's surviving certificate layer.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:22:59Z
 ---
 
 # research/g2_divergence/b1/faces_only_pessimal_exponent_l150

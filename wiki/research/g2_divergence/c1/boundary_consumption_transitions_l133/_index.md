@@ -6,13 +6,13 @@ desc: |
   generation-(g+1) cuts equal to the generation-g cuts composed with one
   fixed affine substitution, an exact-cover endgame shape with a kill
   test and sign discipline -- and constancy of the 10-straggler census
-  across ranges (the nonemptiness half is now L152). Dormant: the h >= 2
-  window levels, graded mod 3^h, expected to transcribe verbatim but
-  never derived or run.
+  across ranges (the nonemptiness half was later established as L152).
+  Dormant: the h >= 2 window levels, graded mod 3^h, expected to
+  transcribe verbatim but never derived or run.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g2_divergence/c1/boundary_consumption_transitions_l133
@@ -23,10 +23,10 @@ updated: 2026-09-05T00:54:50Z
 filtration (open; equality of cut families under one fixed affine
 substitution -- the exact-cover endgame shape, with its kill test
 and sign discipline), census constancy of the 10-straggler set
-(open; nonemptiness at every lattice depth plus range constancy --
-the sharpest kill-or-confirm numerical target), and the h >= 2
-window levels (dormant; verbatim-structure generalization, no
-attempt recorded).
+(open: range constancy, the sharpest kill-or-confirm numerical
+target; its nonemptiness-at-every-lattice-depth target was later
+established as L152), and the h >= 2 window levels (dormant; an
+expected verbatim-structure generalization, no attempt recorded).
 
 ***
 

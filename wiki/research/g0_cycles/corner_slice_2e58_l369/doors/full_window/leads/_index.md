@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T23:16:00Z
-updated: 2026-09-13T04:24:28Z
+updated: 2026-10-07T21:20:27Z
 ---
 
 # research/g0_cycles/corner_slice_2e58_l369/doors/full_window/leads
@@ -37,6 +37,9 @@ depth-`nu` survival probabilities `sigma_nu` of L620 and the `r`-independent
 kill fractions of cylinder families. A lead here takes one explicit band and
 one explicit depth and replaces the density by an exact integer count over the
 band's actual first-order candidates, with the certificate's threshold proved
-rather than assumed. The live lead is
-[[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/leads/finite_band_depth2/_index|finite_band_depth2]],
-band `r = 20` at crossing depth two.
+rather than assumed. Both leads work in band `r = 20`:
+[[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/leads/finite_band_depth2/_index|finite_band_depth2]]
+at crossing depth two and
+[[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/leads/finite_band_depth3/_index|finite_band_depth3]]
+at crossing depth three; each leaves a nonempty residual outside its
+certificate event.

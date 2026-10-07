@@ -7,12 +7,13 @@ desc: |
   The executed increments wobble irregularly (c = -1: 3,2,2,2,2,1;
   c = +1: 4,1,1,2,3,2, no period visible), a constructive floor
   B_u(r+1) >= B_u(r) + 1 holds on doubly-defined cells, and
-  widening-vs-collapse is the sign of (spine growth - s). No growth law, no mechanism.
+  widening-vs-collapse is the sign of (spine growth - s). No growth
+  law, no mechanism.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T23:20:00Z
-updated: 2026-10-07T20:08:01Z
+updated: 2026-10-07T21:19:09Z
 ---
 
 # research/wall/wallk/slack_frontier_law_l262/doors/spine_growth_residual
@@ -44,11 +45,11 @@ increments dB_u(r) wobble through {1, 2, 3, 4}. Two structural
 facts constrain the answer: the constructive monotone floor
 B_u(r + 1) >= B_u(r) + 1 on doubly-defined cells (each deeper
 cheapest chain extends a depth-r chain by at least one letter), so
-each sign's spine minimum grows at least one per rung; and the achiever sets stabilize
-in-window (u = 11 dominant late at c = -1, u = 5 from r = 2 at
-c = +1) while remaining non-unique in general -- the r = 4, c = -1
-frontier is an exact entry tie, so any growth law must be stated on
-values, never on achievers.
+each sign's spine minimum grows at least one per rung; and the
+achiever sets stabilize in-window (u = 11 dominant late at c = -1,
+u = 5 from r = 2 at c = +1) while remaining non-unique in general --
+the r = 4, c = -1 frontier is an exact entry tie, so any growth law
+must be stated on values, never on achievers.
 
 **Shape of an answer.** A closed form or asymptotic rate for
 B_u(r) at the stabilized achievers (u = 11 and u = 43 at c = -1,

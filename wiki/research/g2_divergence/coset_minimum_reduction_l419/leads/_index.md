@@ -89,15 +89,18 @@ the center gate into an anchor-local zone covered unconditionally
 by floors and transport and a generic-offset zone where the
 repulsion actually lives, and the step-closure entry replaces the
 observed 13-recurrence with the exact conductor step identity and
-its family closure. Two recast it: the borrow-machine entry makes
-the windowed bound a quiet-window visitation statement and
+its family closure (signed closure checked at every computable step;
+strict closure fails at (84,53) by a sign swap). Two recast it: the
+borrow-machine entry makes the windowed bound a quiet-window
+visitation statement and
 derives the quotient/section law that rules quotient-blind
 instruments out in advance, while the affine-walk entry offers the
 two-register master frame in which strips, ledgers, and realizers
 are one walk's height, horocycle, and boundary datum. Three
 transfer published engines at honestly stated strength: Stewart's
-two-base digit-sum theorem (real unconditional repulsion,
-doubly-logarithmic, below the polylog target), subgroup-interval
+two-base digit-count theorem (real unconditional repulsion,
+doubly-logarithmic, below the polylog target; its executed
+crossover yields nothing at computed scales), subgroup-interval
 counts (the bound restated as dlog avoidance of a short list),
 and number-wall certificates (a certificate format hunting a
 substitution law along the mediant recursion -- low odds, high
@@ -106,6 +109,6 @@ modulus-averaged and modulus-constructed mechanisms cannot reach
 the pointwise per-rung object, with exact reopen conditions so
 the ground is not re-walked. Each open entry carries the recorded
 upgrade or probe that would sharpen it -- the frame's two checks,
-the closure check at the irregular steps, the anchor-lattice
-distances, the Baker-loss crossover, the number wall at the first
-certified rungs.
+a general closure proof beyond the computed steps, the anchor-lattice
+distances, the Baker-loss crossover at identified window anchors, the
+number wall at the first certified rungs.

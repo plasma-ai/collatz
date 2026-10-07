@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:40:00Z
-updated: 2026-10-07T20:07:42Z
+updated: 2026-10-07T21:11:36Z
 ---
 
 # research/wall/value_floors/band_window_floor_l317/doors/anchored_transport
@@ -67,9 +67,10 @@ The obligations that keep this open:
    redone there.
 4. **The zero-premium split.** The face d_i >= r_i conflates deep
    arrival with short window; separating the two needs the real
-   anchors' window-length control (the companion collapse at real
-   anchors -- the zero-premium face emptying except for a single
-   boundary word -- is also L332 terrain).
+   anchors' window-length control (the companion collapse -- the
+   zero-premium face d > r empty, d = r the single boundary word --
+   is proved in L332 THEOREM AW (iv), for the anchor classes AW
+   covers).
 
 The moment a ledger-eligible anchored functional exists it is a new
 candidate claim with its own admission obligations, not an

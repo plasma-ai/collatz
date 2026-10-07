@@ -5,14 +5,14 @@ desc: |
   exp(-k/200)) and Korec-type dips (theta = 0.97) for every (2,3) parity
   system from Ax1-Ax3 alone. The walled door spent Ax3's full C2 N^(1/2)
   slack on heavy itinerary words; the proof's own counting kills it
-  (o(N) at fixed depth, O(N^0.85) under the depth cap k <= (1/2) log2
-  N). The dormant door would sharpen constants toward the binomial rate
-  D(11/20 || 1/2) and the Korec exponent log 3 / log 4; no consumer
-  needs it.
+  (o(N) at fixed depth, O(N^0.85) at the proof's depth k* ~ 0.35 log2 N,
+  inside Ax3's depth cap k <= (1/2) log2 N). The dormant door would
+  sharpen constants toward the binomial rate D(11/20 || 1/2) and the
+  Korec exponent log 3 / log 4; no consumer needs it.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g2_divergence/b2/class_a_statistics_l32
@@ -20,9 +20,9 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/b2/_index|..]]
 
 [[research/g2_divergence/b2/class_a_statistics_l32/doors/_index|doors/]]: Doors of L32: the walled C2-slack allocation attack (spend Ax3's
-full N^(1/2) budget on heavy words -- dies against the fixed-depth
-counting and Ax3's own depth restriction) and the dormant
-sharper-constants program (rate toward D(11/20 || 1/2), dip
+full N^(1/2) budget on heavy words -- dies against the proof's
+counting at fixed depth and at its depth k* ~ 0.35 log2 N) and the
+dormant sharper-constants program (rate toward D(11/20 || 1/2), dip
 exponent toward log 3 / log 4).
 
 ***

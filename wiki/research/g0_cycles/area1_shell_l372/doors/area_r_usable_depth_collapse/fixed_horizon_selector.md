@@ -13,23 +13,23 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T17:33:52Z
-updated: 2026-07-30T17:33:52Z
+updated: 2026-10-07T21:24:50Z
 ---
 
 # The renewal selector at adjacent, two-step, and fixed horizon
 
 ***
 
-**Standing: tier 0; one independent fresh-context adversarial verification
-cycle survived** — that independent verification returned
-**refutation-failed** for the page's three conditional selector
-implications (m = 2 and m = 3 closures and the fixed-m k_m/J_m bounds,
-confirmed by disjoint exact reproduction; the verdict report is not
-retained in this repository). Candidate proof awaiting
-adversarial audit. Consumes L328 at its live tier and the (S1)/(S2)/L618/
-selector package at their tier-0 candidate standing. This page carries the
-adjacent, two-step, and fixed-horizon results as one dossier: they share
-their method and their constants specialize into one another.
+**Standing: author-recorded, tier 0; candidate proof awaiting
+adversarial audit.** A fresh-context verification is reported to have
+returned **refutation-failed** for the page's three conditional selector
+implications (m = 2 and m = 3 closures and the fixed-m k_m/J_m bounds, by
+disjoint exact reproduction); its report is not retained in this
+repository, so it warrants no standing here. Consumes L328 at its live tier
+and the (S1)/(S2)/L618/selector package at their tier-0 candidate standing.
+This page carries the adjacent, two-step, and fixed-horizon results as one
+dossier: they share their method and their constants specialize into one
+another.
 
 ## Statements
 

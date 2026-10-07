@@ -33,5 +33,5 @@ Retriable outside: non-counting consumption of the same pins
 ***
 
 Both doors are walled by the parent claim's own clause (c); their
-"outside" sections name the surviving frontier (cross-scale coupling,
-chain pinning).
+"What remains alive" sections name the surviving frontier (cross-scale
+coupling, chain pinning).

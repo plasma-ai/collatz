@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:18:24Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/uck_interface
@@ -27,7 +27,7 @@ A reformulation route: the exact interface statement any g3 instrument
 must output for the composition to the kill to go through, posed as a
 statement in its own right. Implication direction: **equivalent** (to the
 claim above the corner frontier, given the held legs named below).
-Tier-0 throughout except L328 (tier 1); tiers read live from
+Tier-0 throughout except L1, L2 and L328 (tier 1); tiers read live from
 `wiki/lemmas.md`.
 
 ## The interface statement
@@ -95,7 +95,9 @@ carrying: UCK restricted to a named word stratum ("no one-defect word at
 any live cell...") composes the same way and kills its stratum -- the
 ladder of such theorems approaches UCK from below, with
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/_index|the
-one-defect rung]] its first member and the full UCK the residual gap.
+one-defect rung]] its first member (closed as a family by
+[[theory/g0_cycles/L717_one_defect_uck_exclusion/_index|L717]], tier 0) and
+the full UCK the residual gap.
 
 ## Posed sub-problem
 

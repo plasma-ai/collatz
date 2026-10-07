@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:16:46Z
 ---
 
 # research/wall/wallk/ola1_face_identification_l223/doors/tie_case_and_analogs
@@ -29,10 +29,11 @@ the same ultrametric argument as the rest, but the census under caps
 r <= 8, E <= 20 contains zero tie steps -- the evidence checks the
 emptiness loudly rather than pretending coverage. What is unbuilt:
 either an explicit family of realized tie steps (constructed
-backward from 1, since a tie constrains rho_t == 3^m - c 2^(S_t)
-mod 2^(S_t + 1) and witnesses will be large), or a scarcity theorem
-explaining why ties are rare on realized chains. Either would turn
-the branch from proved-but-unexercised into exercised.
+backward from 1, since a tie constrains
+c rho_t == 3^m - 2^(S_t) mod 2^(S_t + 1) and witnesses will be
+large), or a scarcity theorem explaining why ties are rare on
+realized chains. Either would turn the branch from
+proved-but-unexercised into exercised.
 
 **The analogs.** The identification is stated INTO-1 at q = 3 only.
 FROM-1 (and general any-root) analogs would need the appropriate

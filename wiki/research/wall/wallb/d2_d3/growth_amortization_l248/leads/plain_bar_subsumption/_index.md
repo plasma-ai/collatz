@@ -4,8 +4,8 @@ desc: |
   A single-hop plain-bar certificate telescopes, along any chain whose
   intermediate hops stay above n0, into a Reading-A certificate at
   C = 0. So L248's fence-free (A, c in (0,1)) kill IMPLIES the plain
-  bar's conclusion, widening it from registered rational c to every
-  real c and from m in {0, 2, 4} to every m. Subsumption at statement
+  bar's conclusion, widening it from rational c to every real c and
+  from m in {0, 2, 4} to every m. Subsumption at statement
   level only: both proofs share the four-family machinery, so this is
   a refutation coupling, not independence.
 tags: []
@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T23:39:26Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:15:31Z
 ---
 
 # research/wall/wallb/d2_d3/growth_amortization_l248/leads/plain_bar_subsumption
@@ -56,10 +56,13 @@ too, at every real `c` and every `m`.
    that the amortized weakening honestly degrades.
 2. *A refutation coupling.* Any certificate refuting the plain bar at some
    rational `c` in `(0, 1)` also refutes this row's `c < 1` quadrant directly,
-   by the telescoping above. The two rows fall together, and each survival
-   corroborates the other.
+   by the telescoping above. The coupling runs one way: a Reading-A
+   certificate that needs `C > 0` is not a plain-bar certificate, so a
+   refutation of this row's quadrant need not refute the plain bar. This
+   row's survival therefore implies the plain bar's conclusion, not
+   conversely.
 3. *A scope widening, stated where it is cheap.* The plain bar's conclusion is
-   registered-rational-`c` and `m in {0, 2, 4}`; the argument here carries it to
+   rational-`c` and `m in {0, 2, 4}`; the argument here carries it to
    every real `c` in `(0, 1)` and every `m`, at no extra cost.
 
 **What it is NOT.** Not an independence result and not a replacement: both proofs

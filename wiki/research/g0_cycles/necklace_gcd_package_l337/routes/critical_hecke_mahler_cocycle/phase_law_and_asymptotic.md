@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-26T09:23:52Z
+updated: 2026-10-07T21:22:09Z
 ---
 
 # The standard-word phase law and the critical-boundary asymptotic
@@ -125,7 +125,8 @@ A_j + q_j = p_j), giving
 ## 3. The boundary asymptotic, effective form
 
 Let theta = log2 3, eps_j = p_j - q_j theta (so |eps_j| < 1/q_{j+1}
-and sign(eps_j) = (-1)^j alternates by the convergent straddle).
+and sign(eps_j) = (-1)^{j+1} alternates by the convergent straddle,
+starting from eps_0 = 1 - theta < 0).
 With r_{j,i} = (i p_j + t_j) mod q_j a permutation of 0..q_j - 1
 (gcd(p_j, q_j) = 1), the exact rewriting
 
@@ -173,7 +174,7 @@ standard word is exactly the L363 rotation
     m_j = p_j - t_j = q_j + [j odd].
 
 Lemma B needs only gcd(h, q) = 1 and q <= h -- no convergent or
-supercriticality hypothesis -- so it covers the subcritical (even)
+supercriticality hypothesis -- so it covers the subcritical (odd)
 rungs too, and the limit above for this rotation family follows from
 its closed form by the same Riemann-sum step L363 already runs at
 its extremal rotations. The residually new content of this page is

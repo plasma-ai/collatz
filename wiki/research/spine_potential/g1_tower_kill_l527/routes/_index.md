@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes
@@ -42,7 +42,7 @@ realized point is the least nonnegative residue of 2^{-N}C_N mod
 3^{O_N} and enemy tails are self-generated with zero free choices.
 Buys adversary removal and the Omega-closure bridge; the
 tail-exclusion stays outside; the sharp constant sits unnamed in
-L218's proof step (a).
+L218's proof Step 0(a).
 
 [[research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/_index|automatic_word_slice_tif/]]: The automatic slice of TIF* made concrete: an explicit five-state
 2-automatic word satisfying DIV* and H1 in the TENDING form — the
@@ -301,7 +301,7 @@ demand stream. Fragment route; composition target: the reload law
 [[research/spine_potential/g1_tower_kill_l527/routes/storage_immune_window/_index|storage_immune_window/]]: The storage-immune schedule window is exactly c in (1, log2 3],
 bracketed by two proved lines with exact boundary margins. On it,
 TIF*_min is equivalent to the lacunary two-prime series
-nu(w)+1 = -Sum 2^{r_i+d_i} 3^{-(d_0+...+d_i)} never landing in
+nu(w)+1 = -Sum (2^{g_i}-1) 2^{r_i+d_i} 3^{-(d_0+...+d_i)} never landing in
 Z_{>=0}. Integer-ratio schedules are already storage-dead; the
 fixed-Q AP-Tschakaloff transposition is dead (telescope breaks at
 term 4), leaving variable-Q, multi-value, and Mahler methods open.
@@ -355,8 +355,9 @@ E = +infinity.
 [[research/spine_potential/g1_tower_kill_l527/routes/transparent_collaboration_lemma/_index|transparent_collaboration_lemma/]]: The multi-slot exit-law system scalarizes exactly: per cell, one
 fibered scalar Strassmann instance controls all collaborative
 zeroing, pivot forced into one class mod 2^{(L+D-a_1)-3}.
-Collaboration is provably transparent (relocates the root, never
-creates, destroys, splits, or amortizes capacity). Probed at scale,
+Collaboration is transparent by a five-line candidate proof, tier 0
+(relocates the root, never creates, destroys, splits, or amortizes
+capacity). Probed at scale,
 zero violations. Carries the typing-rule obstruction package (no
 resultant eliminant; no global 2-adic position-channel extension).
 

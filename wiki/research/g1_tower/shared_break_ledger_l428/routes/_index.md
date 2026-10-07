@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T21:32:31Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes
@@ -92,8 +92,9 @@ stream. At positive clearance, L577(C)'s RESET branch attains
 exactly at hops into pd anchors — the G2' reset chain and the G1
 induced pd skeleton are one renewal process, three meters are one
 account at three index sets, and the spacing law collapses the H2
-enemy's schedule freedom to one axis. Posed sub-problem: mint the
-biconditional, join, and spacing law with a fresh-context pass.
+enemy's schedule freedom to one axis. The biconditional is held as
+L599(f) and the L305 join as L593's join clause; posed sub-problem:
+mint the spacing law and the L241 residue with a fresh-context pass.
 
 [[research/g1_tower/shared_break_ledger_l428/routes/stretch_exit_block_form/_index|stretch_exit_block_form/]]: The stretch+exit S-unit block form: a maximal near-critical gap-1
 stretch composes through the bounded-bank bridge identity into a
@@ -124,23 +125,24 @@ depth–dlog ruler (depth pinned to the discrete log of the carry phase),
 and the linear-forms trichotomy built on the ruler (every hop of a deep
 tail pays bank churn, or even steps, or certifies bank level, through
 the 2-adic caps of the import row). The linear-forms import row is the
-draft of that archimedean and 2-adic import, which L591 now carries; it
+draft of that archimedean and 2-adic import, which L591 carries; it
 gates the trichotomy and the pd-pair three-log exclusion (realized as
 L595: no two consecutive low-bank pd anchors past an explicit depth,
-conditional on the import). The S-unit-lattice bank exclusion extends
-the bounded-bank exclusions to any-size banks in a fixed finitely
-generated multiplicative lattice. The coset-minimum duality identifies
-the G1 demand stream with the 3-adic kernel's coset-minimum object (the
-duality lemma is L596) and records by exact census that its proposed
-bad-set law is false in kind. The remaining four are instruments:
-collar inertness (the thin collar where two-log and n-log bounds cap
-gap and next depth, so the 2-power skeleton can never finance
-clearance; the height-darkness record beside it says why the machinery
-cannot reach the bulk), the reset/pd dictionary (at positive clearance,
-L577's reset branch attains exactly at hops into pd anchors), the
-stretch+exit block form (the exit hop as a block's unique
+conditional on the import). The S-unit-lattice bank exclusion, a
+proposed fragment, extends the bounded-bank exclusions to any-size banks
+in a fixed finitely generated multiplicative lattice. The coset-minimum
+duality identifies the G1 demand stream with the 3-adic kernel's
+coset-minimum object (the duality lemma is L596) and records by exact
+census that its proposed bad-set law is false in kind. The remaining
+four are instruments: collar inertness (the thin collar where two-log and
+n-log bounds would cap gap and next depth, so the 2-power skeleton could
+never finance clearance; it bounds nothing until its constants are
+instantiated, and the height-darkness record beside it says why the
+machinery cannot reach the bulk), the reset/pd dictionary (at positive
+clearance, L577's reset branch attains exactly at hops into pd anchors),
+the stretch+exit block form (the exit hop as a block's unique
 arithmetic-injection site), and the cumulative burst-energy floor (a
-quadratic-in-N floor on summed per-block demand). The live questions
-are the burst gap — localizing per-block and cumulative floors to
-per-window, eventually-always growth of φ(Q) — and the cross-block
-rigidity no published import supplies.
+quadratic-in-N floor on summed per-block demand). The live questions are
+the burst gap — localizing per-block and cumulative floors to per-window,
+eventually-always growth of φ(Q) — and the cross-block rigidity no
+published import supplies.

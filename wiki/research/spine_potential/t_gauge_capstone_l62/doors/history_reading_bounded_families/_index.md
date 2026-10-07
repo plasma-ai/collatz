@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T13:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:59Z
 ---
 
 # research/spine_potential/t_gauge_capstone_l62/doors/history_reading_bounded_families
@@ -41,11 +41,12 @@ finiteness discharged by ONE uniform-in-parameter argument, with NO demand for a
 uniform bound on firing lengths. Under that settled reading, per-member bounds
 B(k) proved uniformly ARE admissible certificate data -- demanding uniform
 bounds would close this gap by definitional fiat, and L38 refuses exactly that
-inflation. The theorem's (I.b) covers only uniform family firing data;
-per-member-bounded firing data lies outside the kill, so the gap is genuine, not
-definitional. The dichotomy mechanism itself does not need the convention; the
-honest boundary of the MECHANISM (as opposed to the schema's letter) lies
-exactly here.
+inflation. For a history-reading rule, the theorem's (I.b) covers only
+uniform family firing data (its other branch needs a memoryless rule);
+per-member-bounded firing data lies outside the kill, so the gap is genuine,
+not definitional. The dichotomy mechanism itself does not need the
+convention; the honest boundary of the MECHANISM (as opposed to the schema's
+letter) lies exactly here.
 
 **What survives.** Closing the gap would take a reachability
 analysis uniform across family members -- showing the scattered

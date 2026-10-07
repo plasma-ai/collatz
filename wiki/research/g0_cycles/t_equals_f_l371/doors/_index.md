@@ -32,4 +32,6 @@ nonzero closes that cell's strip and slice endpoint margin-free.
 
 Anything a door produces of independent value graduates to its own claim;
 the walling vocabulary of the area chapter applies. Both doors here build
-on the certificate lemma and the 2-adic transfer proved on the claim.
+on the claim's proof page: the certificate lemma (section 7) and the 2-adic
+transfer (section 5), which is proved there but is not part of the claim's
+statement.

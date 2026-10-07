@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T00:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:57Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/envelope_adaptive_reach
@@ -63,9 +63,13 @@ the greedy `c`-family and `θ`-bracket kills (corner instances, via the
 dictionary below). The filed complement witness is L614's saturation
 word: height reaching the complexity index only at `2^{Θ(K²)}` — the
 predicate correctly refuses it. The residual after A4 is ONE quadrant —
-{exp-or-worse envelope} × {at-or-above-firing complexity} — shared
-verbatim with the post-floor residual on
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision/_index|height_complexity_collision]].
+{exp-or-worse envelope} × {at-or-above-firing complexity} — the
+post-floor residual that the demand-law flank of
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]
+(folded there from `height_complexity_collision`) aims at. That flank
+withdrew its categorical residual fence: its corrected cap law only
+localizes firing to finitely many `K` under memberwise exponential
+hypotheses, so the quadrant is a shared aim, not a proved boundary.
 
 ## The two-clock dictionary (rides this route; anchor ↔ raw translator)
 
@@ -108,9 +112,9 @@ nothing more.
    instances (the W★ argument with letters; the greedy/bracket corner
    bounds via the dictionary), converting each filed instance into a
    corollary of A4.
-3. Then attack the residual quadrant as its own object — it is the same
-   quadrant the L528 post-floor residual names, so one instrument addresses
-   both shells' remainder.
+3. Then attack the residual quadrant as its own object — the L528
+   post-floor flank aims at the same quadrant, so one instrument
+   addresses both shells' remainder.
 
 ## Lens
 

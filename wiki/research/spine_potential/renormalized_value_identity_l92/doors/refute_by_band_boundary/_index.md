@@ -8,7 +8,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T12:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:35Z
 ---
 
 # research/spine_potential/renormalized_value_identity_l92/doors/refute_by_band_boundary
@@ -37,11 +37,13 @@ interval membership its own hypothesis asserts. The consequence sentences
 add nothing attackable: marginal-forever divergence is (ii)'s lower bound
 read along p -> infinity with the upper bound capping the rate, and the
 banded-cycle escape is the parity fact a^P odd, 2^sigma even (see
-[_proof.md](../../../../../theory/spine_potential/L92_renormalized_value_identity/_proof.md)). A sweep of several hundred marginal prefixes
-over high-excursion orbits at integer and real band levels
-(`evidence/main.py`, the level-W sweep leg) finds the pinch tight and
-exceptionless; the mutation legs confirm the same sweep detects a false
-coefficient and a false bound, so its silence is meaningful.
+[_proof.md](../../../../../theory/spine_potential/L92_renormalized_value_identity/_proof.md)). A sweep of 273 marginal prefixes
+over the high-excursion orbits of 27, 703, 871 and 26623 at the integer
+levels W in {1, 2, 3} and the real band 6^{1/2} (L92's
+`evidence/main.py`, the level-W sweep leg) finds the pinch
+exceptionless; the mutation leg confirms that the identity check rejects
+a false additive coefficient and that the integer-band sweep catches a
+false upper bound, so the harness's silence is meaningful.
 
 **What would reopen it.** Nothing at this statement: a refutation would
 contradict one-block algebra. A sharper target is the strengthened constants
