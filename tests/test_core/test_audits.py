@@ -24,6 +24,7 @@ __all__ = [
     'test_target_fields_and_forbidden_keys_are_parameters',
     'test_valid_card_passes',
     'test_each_vocabulary_term_passes',
+    'test_the_holding_policy_admits_only_open_terms_on_held_files',
     'test_each_license_defect_is_one_finding',
     'test_card_frontmatter_defects_end_the_card_checks',
     'test_findings_name_every_defect_of_a_card',
@@ -373,10 +374,42 @@ def test_valid_card_passes(
 def test_each_vocabulary_term_passes(repository: pathlib.Path, term: str) -> None:
     """Test that each SPDX identifier, unversioned CC term and corpus word is a term."""
     _card(repository, 'first', f'license: {term}', files=(_PDF,))
-    assert audit_library_licenses(repository) == (
+    assert audit_library_licenses(repository, open_only=False) == (
         [],
         ['license-audit: 1 cards, 1 held files, 0 findings, 0 notes'],
     )
+
+
+@pytest.mark.parametrize(
+    argnames=('term', 'open_license'),
+    argvalues=[
+        ('MIT', True),
+        ('CC-BY-4.0', True),
+        ('LicenseRef-CC-BY-SA', True),
+        ('CC0-1.0', True),
+        ('CC-BY-NC-ND-4.0', False),
+        ('CC-BY-ND-4.0', False),
+        ('LicenseRef-CC-BY-NC', False),
+        ('reserved', False),
+        ('unstated', False),
+    ],
+)
+def test_the_holding_policy_admits_only_open_terms_on_held_files(
+    repository: pathlib.Path, term: str, open_license: bool
+) -> None:
+    """A held file under a term that is not an open license is a finding under the policy."""
+    _card(repository, 'first', f'license: {term}', files=(_PDF,))
+    findings, _ = audit_library_licenses(repository, open_only=True)
+    assert (findings == []) == open_license, findings
+    if not open_license:
+        assert findings == [
+            f'{_CARD}: held file {_PDF} under the term {term!r}:'
+            ' the library holds a file only under an open license'
+        ]
+    # a card holding no file keeps the term it read, whatever the policy
+    _card(repository, 'first', f'license: {term}')
+    (repository / 'library' / 'first' / _PDF).unlink()
+    assert audit_library_licenses(repository, open_only=True)[0] == []
 
 
 @pytest.mark.parametrize(
@@ -385,7 +418,6 @@ def test_each_vocabulary_term_passes(repository: pathlib.Path, term: str) -> Non
         # the key, present exactly when a file is held
         ((_PDF,), (), f'missing license (holds {_PDF})'),
         (_TWO, (), f'missing license (holds {_PDF}, {_TARBALL})'),
-        ((), ('license: MIT',), 'license on a card holding no file'),
         # the shape, a scalar for one file and a mapping for several
         (
             (_PDF,),
@@ -457,7 +489,6 @@ def test_each_vocabulary_term_passes(repository: pathlib.Path, term: str) -> Non
     ids=[
         'no license',
         'no license for two',
-        'nothing held',
         'mapping for one',
         'scalar for two',
         'missing key',
@@ -604,13 +635,13 @@ def test_arxiv_records_map_to_card_terms(
     _record(repository, 'first', 'first', url, arxiv_id)
     # the mapped term passes
     _card(repository, 'first', f'license: {term}', files=(_PDF,))
-    assert audit_library_licenses(repository) == (
+    assert audit_library_licenses(repository, open_only=False) == (
         [],
         ['license-audit: 1 cards, 1 held files, 0 findings, 0 notes'],
     )
     # any other vocabulary term is a finding naming the mapped one
     _card(repository, 'first', 'license: Apache-2.0', files=(_PDF,))
-    assert audit_library_licenses(repository) == (
+    assert audit_library_licenses(repository, open_only=False) == (
         [
             f"{_CARD}: license term 'Apache-2.0' for {_PDF} disagrees with its arXiv"
             f' record ({term})'
@@ -629,7 +660,7 @@ def test_reserved_against_a_mapped_record_is_a_note(repository: pathlib.Path) ->
         _NEW_ID,
     )
     _card(repository, 'first', 'license: reserved', files=(_PDF,))
-    assert audit_library_licenses(repository) == (
+    assert audit_library_licenses(repository, open_only=False) == (
         [],
         [
             f'{_CARD}: license reserved for {_PDF} while its arXiv record maps to'

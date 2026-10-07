@@ -23,6 +23,10 @@ DOCS_DIR = 'docs'
 THEORY_DIR = 'theory'
 #: the library of held sources, a sibling of the mathematics wiki at the repository root
 LIBRARY_DIR = 'library'
+#: whether a held third-party file must carry an open license term: the
+#: library holds a paper's file only under an open license, and otherwise
+#: the card cites the source (``False`` leaves the holding policy unenforced)
+LIBRARY_OPEN_TERMS_ONLY = False
 #: the depth of a card's folder below the library (1: ``library/<slug>/_index.md``)
 LIBRARY_CARD_DEPTH = 1
 #: wiki roots checked by the repository gate: the mathematics wiki, the

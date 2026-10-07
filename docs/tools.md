@@ -273,8 +273,9 @@ keys and vocabulary under [[research]] "Lead pages".
 ### License audit contract
 
 `collatz license-audit [--path <repo root>]` audits the library cards' `license`
-terms against the third-party files they hold; `library/_index.md` "Holding
-policy" states what a card records.
+terms against the third-party files they hold and the holding policy;
+`library/_index.md` "Holding policy" states what a card records. The gate's
+`library licenses` leg runs the same audit.
 
 - **Cards.** The `_index.md` exactly `LIBRARY_CARD_DEPTH` folders
   (`tools/constants.py`, 1 here) below the library root `library/` at the
@@ -292,7 +293,15 @@ policy" states what a card records.
   the audit rules on it.
 - **The `license` key.** A scalar term when the card holds exactly one held
   file; a mapping from file name to term, keys in byte order, when it holds
-  several; absent when it holds none.
+  several; optional when it holds none, so the term a card read stays when its
+  file is not held.
+- **The holding policy.** With `LIBRARY_OPEN_TERMS_ONLY` (`tools/constants.py`)
+  set, a held file under a term that is not an open license is a finding: the
+  library holds a paper's file only under an open license, and otherwise the
+  card cites the source. `reserved`, `unstated` and every Creative Commons term
+  with a NonCommercial or NoDerivatives element, in SPDX or `LicenseRef-CC-*`
+  spelling, are not open; every other term of the vocabulary is. The constant is
+  `False` in a repository that records terms without enforcing the policy yet.
 - **Vocabulary.** An SPDX license identifier as the SPDX list spells it, a
   single identifier with no space, `+` or parenthesis
   (`packaging.licenses.canonicalize_license_expression(term) == term`); a
@@ -314,12 +323,12 @@ policy" states what a card records.
   (`confirm the card quotes the printed notice`), not a finding; a term outside
   the vocabulary is not cross-checked.
 - **Findings.** One per defect, each naming its card: held files without a
-  `license`; a `license` without a held file; a mapping for one held file or a
-  scalar for several; mapping keys that do not name exactly the held files (the
-  missing and extra ones named) or are out of byte order; a term outside the
-  vocabulary; the term of a PDF disagreeing with its arXiv record; a record URL
-  with no mapping; frontmatter missing or invalid, a duplicate key included,
-  which ends that card's checks.
+  `license`; a mapping for one held file or a scalar for several; mapping keys
+  that do not name exactly the held files (the missing and extra ones named) or
+  are out of byte order; a term outside the vocabulary; a held file under a term
+  that is not an open license, under the holding policy; the term of a PDF
+  disagreeing with its arXiv record; a record URL with no mapping; frontmatter
+  missing or invalid, a duplicate key included, which ends that card's checks.
 - **Output.** Streams follow the convention above. Each finding prints on its
   own line on stdout as `<path>: <message>`; the notes and the summary
   `license-audit: N cards, H held files, F findings, M notes` print on stderr;

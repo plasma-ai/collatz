@@ -1439,10 +1439,13 @@ card's, a held file outside Git LFS (a non-PDF under 1 MB) is identified by its
 path, and result pages and consumers link the card rather than repeat it. When
 the held edition differs from the one a claim card or a research page cites, the
 card says so and result pages cite the held edition's pages. Each card records
-the terms it observed for every file it holds. The frontmatter key `license`
-carries one term when the folder holds one file and a mapping from file name to
-term, keys in byte order, when it holds several; a card holding no file carries
-no key. A term is an SPDX license identifier as the SPDX list spells it
+the terms it observed for every file it holds or read. The frontmatter key
+`license` carries one term when the folder holds one file and a mapping from
+file name to term, keys in byte order, when it holds several; a card holding no
+file may still carry the term it read. Files are held under the terms the cards
+record: the open-license holding policy that the license audit can enforce is
+not enforced in this repository. A term is an SPDX license identifier as the
+SPDX list spells it
 (`CC-BY-4.0`, `Apache-2.0`), a Creative Commons license whose version the source
 does not state, named without one (`LicenseRef-CC-BY`,
 `LicenseRef-CC-BY-NC-ND`), `reserved` (every right reserved: a copyright or

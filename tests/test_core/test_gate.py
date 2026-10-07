@@ -216,6 +216,7 @@ def test_gate_passes_a_healthy_tree_with_visible_skips(
     assert by_name['ledger --check'].state == 'PASS'
     assert by_name['problem claims'].state == 'PASS'
     assert '1 problem(s); 0 claim page(s)' in by_name['problem claims'].detail
+    assert by_name['library licenses'].state == 'PASS'
     assert by_name['wiki wiki'].state == 'PASS'
     assert by_name['wiki library'].state == 'PASS'
     assert by_name['wiki docs'].state == 'PASS'

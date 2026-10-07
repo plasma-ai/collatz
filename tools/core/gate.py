@@ -19,6 +19,7 @@ import subprocess
 import sys
 from typing import Optional
 
+import tools.core.audits
 import tools.core.display_extinction
 import tools.core.files
 import tools.core.ledger
@@ -81,6 +82,9 @@ def run_gate(
     # check generated corpus structure
     root = root.resolve()
     legs = [_ledger_leg(root), _problem_claims_leg(root, settled=settled)]
+
+    # check the library cards' license terms against the files they hold
+    legs.append(_library_licenses_leg(root))
 
     # check navigation and lint for each wiki root
     for wiki_root in WIKI_ROOTS:
@@ -146,6 +150,24 @@ def _problem_claims_leg(root: pathlib.Path, *, settled: bool) -> LegResult:
         return LegResult('problem claims', 'FAIL', str(error))
     return LegResult(
         'problem claims',
+        'FAIL' if findings else 'PASS',
+        '; '.join([*findings, *notes]),
+    )
+
+
+def _library_licenses_leg(root: pathlib.Path) -> LegResult:
+    """Check every card's license terms against the files it holds and the holding policy."""
+    # require the mathematics root
+    if not (root / MATH_DIR).is_dir():
+        return LegResult(
+            'library licenses', 'FAIL', f'missing required {MATH_DIR}/ root'
+        )
+    try:
+        findings, notes = tools.core.audits.audit_library_licenses(root)
+    except (OSError, RuntimeError) as error:
+        return LegResult('library licenses', 'FAIL', str(error))
+    return LegResult(
+        'library licenses',
         'FAIL' if findings else 'PASS',
         '; '.join([*findings, *notes]),
     )

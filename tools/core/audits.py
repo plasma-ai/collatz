@@ -34,6 +34,7 @@ from tools.constants import (
     LEAD_TARGET_FIELDS,
     LIBRARY_CARD_DEPTH,
     LIBRARY_DIR,
+    LIBRARY_OPEN_TERMS_ONLY,
     MATH_DIR,
 )
 
@@ -158,18 +159,22 @@ def audit_library_licenses(
     root: pathlib.Path,
     *,
     card_depth: int = LIBRARY_CARD_DEPTH,
+    open_only: bool = LIBRARY_OPEN_TERMS_ONLY,
 ) -> tuple[list[str], list[str]]:
     """Return library license findings, then the notes and the count summary.
 
     One finding per defect, each naming its card: held files without a
-    ``license``, a ``license`` without a held file, a mapping for one held
-    file or a scalar for several, mapping keys that do not name exactly the
-    held files or are out of byte order, a term outside the vocabulary (an
-    SPDX license identifier as the SPDX list spells it, one of
-    ``LICENSE_REFS``, ``reserved`` or ``unstated``), the term of a PDF
-    disagreeing with the license its arXiv record names, a record naming a
-    license URL with no mapping, or frontmatter that is missing or invalid (a
-    duplicate key included), which ends that card's checks. The notes name
+    ``license``, a mapping for one held file or a scalar for several, mapping
+    keys that do not name exactly the held files or are out of byte order, a
+    term outside the vocabulary (an SPDX license identifier as the SPDX list
+    spells it, one of ``LICENSE_REFS``, ``reserved`` or ``unstated``), a held
+    file under a term that is not an open license when ``open_only`` (the
+    holding policy: ``reserved``, ``unstated`` and every NC or ND term), the
+    term of a PDF disagreeing with the license its arXiv record names, a
+    record naming a license URL with no mapping, or frontmatter that is
+    missing or invalid (a duplicate key included), which ends that card's
+    checks. A ``license`` on a card holding no file is allowed: the term a
+    card read stays when its file is not held. The notes name
     each file directly in a card folder that is neither held, a record nor
     markdown, each ``reserved`` term whose arXiv record maps differently, and
     a missing library; the count summary ends them. Nothing is written.
@@ -235,7 +240,7 @@ def audit_library_licenses(
             for name, relative in records.get(folder, {}).items()
             if name in held
         }
-        issues, remarks = _license_issues(metadata, held, arxiv)
+        issues, remarks = _license_issues(metadata, held, arxiv, open_only=open_only)
         findings.extend(f'{where}: {issue}' for issue in issues)
         notes.extend(f'{where}: {remark}' for remark in remarks)
     notes.append(
@@ -365,22 +370,24 @@ def _license_issues(
     metadata: dict[str, Any],
     held: list[str],
     arxiv: dict[str, dict[str, Any]],
+    *,
+    open_only: bool,
 ) -> tuple[list[str], list[str]]:
     """Return one issue per defect in a card's license, and the remarks beside them.
 
     ``held`` names the card's held files in byte order and ``arxiv`` maps a
-    held PDF's name to its arXiv record.
+    held PDF's name to its arXiv record; ``open_only`` makes a held file under
+    a term that is not an open license an issue.
     """
     issues: list[str] = []
     remarks: list[str] = []
-    # the key, present exactly when the card holds a file
+    # the key, required when the card holds a file and kept when it holds none
     if 'license' not in metadata:
         if held:
             issues.append(f'missing license (holds {", ".join(held)})')
         return issues, remarks
     value = metadata['license']
     if not held:
-        issues.append('license on a card holding no file')
         return issues, remarks
     # its shape: a scalar term for one held file, a mapping from file name to
     # term for several, the keys naming exactly the held files in byte order
@@ -405,11 +412,17 @@ def _license_issues(
                 f'license must map each held file to its term (holds {", ".join(held)})'
             )
         terms = dict.fromkeys(held, value)
-    # each term, from the vocabulary
+    # each term, from the vocabulary, and an open license when the holding
+    # policy is enforced
     for name, term in terms.items():
+        at = f' for {name}' if isinstance(value, dict) else ''
         if not _valid_term(term):
-            at = f' for {name}' if isinstance(value, dict) else ''
             issues.append(f'license term {term!r}{at} is not {_TERMS}')
+        elif open_only and not _open_term(term):
+            issues.append(
+                f'held file {name} under the term {term!r}: the library holds a'
+                ' file only under an open license'
+            )
     # each held PDF with an arXiv record: the record's license, mapped to a
     # term, is the card's term, a reserved term apart (a notice the card
     # quotes from the PDF may be stricter than the license arXiv recorded)
@@ -456,6 +469,19 @@ def _valid_term(term: Any) -> bool:
     except packaging.licenses.InvalidLicenseExpression:
         return False
     return canonical == term
+
+
+def _open_term(term: str) -> bool:
+    """Return whether a valid term is an open license.
+
+    ``reserved`` and ``unstated`` are not, nor is any Creative Commons term with
+    a NonCommercial or NoDerivatives element, in SPDX or ``LicenseRef-CC-*``
+    spelling; every other term of the vocabulary is.
+    """
+    if term in (_RESERVED, _UNSTATED):
+        return False
+    elements = term.removeprefix('LicenseRef-').split('-')
+    return not {'NC', 'ND'}.intersection(elements)
 
 
 def _arxiv_term(url: str) -> Optional[str]:
