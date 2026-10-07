@@ -104,7 +104,9 @@ def lint_references(root: PathLike) -> LintReport:
     fail to resolve, resolves every wikilink under the wiki roots,
     regenerates the ledger and the standing view against ``wiki/``
     to verify an empty diff, checks that every ``depends_on`` id names
-    an existing claim, cross-checks the claim surface against
+    an existing claim, checks that the tier or status a research page
+    states for a cited claim is the ledger's and that no refuted claim is
+    cited as a warrant, cross-checks the claim surface against
     ``lean/Manifest.json`` in both directions -- skipping that check
     with a note while ``lean/`` is absent -- and sweeps every tracked or
     non-ignored untracked text file for machine-local references and,
@@ -122,6 +124,7 @@ def lint_references(root: PathLike) -> LintReport:
     issues.extend(_lint_wikilinks(root))
     issues.extend(_lint_generated(root))
     issues.extend(_lint_depends_on(root))
+    issues.extend(_lint_cited_standing(root))
     manifest_issues, manifest_notes = _lint_lean_manifest(root)
     issues.extend(manifest_issues)
     notes.extend(manifest_notes)
@@ -285,6 +288,239 @@ def _lint_depends_on(root: pathlib.Path) -> list[str]:
                 )
     # return the findings
     return issues
+
+
+def _lint_cited_standing(root: pathlib.Path) -> list[str]:
+    """Check the standing research pages state for the claims they cite.
+
+    A page of the research layer (``research/`` and ``theory/`` under the
+    mathematics root) that writes a tier or a status next to a claim id
+    must write the ledger's: ``L21 (tier 0)`` where the ledger reads tier 1
+    is a finding, as is ``L418 is proved`` where the ledger reads refuted,
+    and so is a refuted claim cited as a warrant (``by L419``, ``L419
+    gives``) in a sentence that does not say it is refuted. Dated,
+    conditional and negated sentences are the page's own history and
+    hypotheses and are not checked; the generated views, evidence records,
+    refutation records and the folders of refuted claims are frozen records
+    and are not swept. Scan failures are the ledger check's to report.
+    """
+    # a repository without a math tree has no ledger to cite
+    math_root = root / MATH_DIR
+    if not math_root.is_dir():
+        return []
+    try:
+        claims = tools.core.ledger.scan_claims(math_root)
+    except (ValueError, FileNotFoundError):
+        return []
+    ledger = {claim.id: claim for claim in claims}
+    refuted_folders = {
+        (math_root / claim.path).resolve()
+        for claim in claims
+        if claim.status == 'refuted'
+    }
+    issues = []
+    for path in _markdown_files(root):
+        relative = path.relative_to(root)
+        parts = relative.parts
+        if (
+            len(parts) < 3
+            or parts[0] != MATH_DIR
+            or parts[1] not in ('research', 'theory')
+        ):
+            continue
+        if 'evidence' in parts or path.name == '_refutation.md':
+            continue
+        if any(folder in path.resolve().parents for folder in refuted_folders):
+            continue
+        text = _mask_code(path.read_text(encoding='utf-8', errors='replace'))
+        for line, sentence in _sentences(text):
+            for message in _standing_mismatches(sentence, ledger):
+                issues.append(f'{relative.as_posix()}:{line}: {message}')
+    # return the findings
+    return issues
+
+
+def _sentences(text: str) -> list[tuple[int, str]]:
+    """Return each sentence of ``text`` with the line its paragraph starts on."""
+    sentences = []
+    lines = text.split('\n')
+    start = None
+    buffer: list[str] = []
+    for number, line in enumerate([*lines, ''], start=1):
+        if line.strip():
+            if start is None:
+                start = number
+            buffer.append(line.strip())
+            continue
+        if buffer:
+            paragraph = _WIKILINK_LABEL.sub(_wikilink_label, ' '.join(buffer))
+            for sentence in re.split(r'(?<=[.!?])\s+(?=[A-Z\[*(`])', paragraph):
+                sentences.append((start, sentence))
+        start = None
+        buffer = []
+    return sentences
+
+
+def _wikilink_label(match: re.Match) -> str:
+    """Return a wikilink's label, or its target's last segment without one."""
+    target, label = match.group(1), match.group(2)
+    if label is not None:
+        return label
+    return target.rstrip('/').rsplit('/', 1)[-1]
+
+
+def _standing_mismatches(sentence: str, ledger: dict[int, object]) -> list[str]:
+    """Return the mismatches between a sentence's cited standings and the ledger.
+
+    A citation whose surrounding clause dates, conditions or negates it is the
+    page's own history or hypothesis and is not a live citation.
+    """
+    messages = []
+    for match in [
+        *_CITED_TIER_PAREN.finditer(sentence),
+        *_CITED_TIER_VERB.finditer(sentence),
+    ]:
+        if _hedged(sentence, match):
+            continue
+        claim = ledger.get(int(match.group(1)))
+        tier = int(match.group(2))
+        if claim is None:
+            continue
+        if claim.tier != tier:
+            messages.append(
+                f'L{claim.id} cited at tier {tier}; the ledger reads'
+                f' {_ledger_standing(claim)}'
+            )
+        elif claim.standing == 'stale' and not _STALE_WORD.search(
+            _clause(sentence, match)
+        ):
+            messages.append(
+                f'L{claim.id} cited at tier {tier} without its stale mark; the ledger'
+                f' reads {_ledger_standing(claim)}'
+            )
+    for match in _CITED_TIER_LIST.finditer(sentence):
+        if _hedged(sentence, match):
+            continue
+        tier = int(match.group(2))
+        for cited in re.findall(r'L(\d+)', match.group(1)):
+            claim = ledger.get(int(cited))
+            if claim is not None and claim.tier != tier:
+                messages.append(
+                    f'L{claim.id} cited at tier {tier}; the ledger reads'
+                    f' {_ledger_standing(claim)}'
+                )
+    for match in [
+        *_CITED_STATUS_PAREN.finditer(sentence),
+        *_CITED_STATUS_VERB.finditer(sentence),
+    ]:
+        if _hedged(sentence, match):
+            continue
+        claim = ledger.get(int(match.group(1)))
+        word = match.group(2).lower()
+        if claim is None:
+            continue
+        live = claim.status if claim.standing != 'stale' else 'stale'
+        if word != claim.status and word != live:
+            messages.append(
+                f'L{claim.id} cited as {word}; the ledger reads {_ledger_standing(claim)}'
+            )
+    if not _REFUTATION_WORDS.search(sentence) and not _NEGATED.search(sentence):
+        for match in _WARRANT.finditer(sentence):
+            if _hedged(sentence, match):
+                continue
+            claim = ledger.get(int(match.group(1) or match.group(2)))
+            if claim is not None and claim.status == 'refuted':
+                messages.append(
+                    f'L{claim.id} cited as a warrant; the ledger reads refuted'
+                )
+    return messages
+
+
+def _hedged(sentence: str, match: re.Match) -> bool:
+    """Return whether the clause around ``match`` dates, conditions or negates it."""
+    return _SKIPPED_SENTENCE.search(_clause(sentence, match)) is not None
+
+
+def _clause(sentence: str, match: re.Match) -> str:
+    """Return the clause of ``sentence`` holding ``match``: between clause separators."""
+    start = max(
+        (m.end() for m in _CLAUSE_BREAK.finditer(sentence, 0, match.start())), default=0
+    )
+    after = _CLAUSE_BREAK.search(sentence, match.end())
+    return sentence[start : after.start() if after else len(sentence)]
+
+
+def _ledger_standing(claim: object) -> str:
+    """Render a claim's live standing as the ledger prints it."""
+    status = claim.status + (' (stale)' if claim.standing == 'stale' else '')
+    return f'{status}, tier {claim.tier}' if claim.tier is not None else status
+
+
+#: a wikilink, whose label is the text a reader sees
+_WIKILINK_LABEL = re.compile(r'\[\[([^\]|]+)(?:\|([^\]]*))?\]\]')
+#: a clause ends at a semicolon, a parenthesis or a dash
+_CLAUSE_BREAK = re.compile(r'[;()]|\s[\u2014\u2013]\s|\s--\s')
+#: the stale mark a stale row's citation carries
+_STALE_WORD = re.compile(r'\bstale\b', flags=re.I)
+#: a sentence that dates, conditions or negates its statement is not a live citation
+_SKIPPED_SENTENCE = re.compile(
+    r'\d{4}-\d{2}-\d{2}|\bas of\b|\bformerly\b|\bhad been\b|\buntil\b'
+    r'|\blowered\b|\braised\b|\bbefore\b|\bhistor|\bat the time\b|\bthen\b'
+    r'|\bwas (?:tier|proved|refuted|open|read)\b|\bread tier\b'
+    r'|\bif\b|\bshould\b|\bwould\b|\bunless\b|\blater\b|\blapses?\b'
+    r'|\bwere\b|\bwhether\b|\bsuppos|\bhypothetic|\bin case\b',
+    flags=re.I,
+)
+#: ``L21 (tier 0 ...)`` and ``L147(c) (proved, tier 1, ...)``
+_CITED_TIER_PAREN = re.compile(
+    r'\bL(\d+)(?:\([a-z]\))?\s*\([^()]{0,60}?\btier[ -]?(\d)\b', flags=re.I
+)
+#: ``L21 and L22 are both rows tier 0``, ``L343(c), L330(a) read tier 0``
+_CITED_TIER_LIST = re.compile(
+    r'((?:\bL\d+(?:\([a-z]\))?(?:,\s*|\s+and\s+))+L\d+(?:\([a-z]\))?)\s+'
+    r'(?:are|stand|read|remain|sit|both)(?:\s+both)?\s+(?:rows?\s+|at\s+)?tier[ -]?(\d)\b',
+    flags=re.I,
+)
+#: ``L585 stands at tier 1``, ``L330(a) reads tier 0``
+_CITED_TIER_VERB = re.compile(
+    r'\bL(\d+)(?:\([a-z]\))?(?:\'s)?(?:,[^,.;]{0,80},)?(?:\s+\w+){0,3}?\s+(?:stands?|sits?|rests?|is|reads?'
+    r'|remains?|now|are)\s+(?:a\s+)?(?:row\s+)?(?:at\s+)?tier[ -]?(\d)\b',
+    flags=re.I,
+)
+#: ``L418 (refuted)``, ``L21 (proved, tier 1)``
+_CITED_STATUS_PAREN = re.compile(
+    r'\bL(\d+)(?:\([a-z]\))?\s*\([^()]{0,40}?\b(proved|refuted|open|stale)\b'
+    r'(?=\s*[,;)]|\s+tier)',
+    flags=re.I,
+)
+#: ``L21 is proved``, ``L418 remains open`` (not ``its relation to L568 remains open``)
+_CITED_STATUS_VERB = re.compile(
+    r'(?<!\bto )(?<!\bof )(?<!\bwith )(?<!\bon )(?<!\bfor )(?<!\bagainst )'
+    r'\bL(\d+)(?:\([a-z]\))?\s+(?:is|stands|reads|remains)\s+(proved|refuted|open|stale)\b'
+    r'(?=\s*[,;.)]|\s+tier|\s*$)',
+    flags=re.I,
+)
+#: a claim relied on: ``by L419``, ``rests on L419``, ``L419 gives``
+_WARRANT = re.compile(
+    r'(?:\bby\b|\bfrom\b|\bvia\b|\brests? on\b|\brel(?:y|ies) on\b|\bconsum(?:e|es|ing)\b'
+    r'|\bimport(?:s|ed|ing)?\b|\bus(?:e|es|ing)\b|\bappl(?:y|ies|ying)\b|\bfinanced by\b'
+    r'|\bfunded by\b|\bsupplied by\b|\bgiven by\b)\s+(?:the\s+)?L(\d+)\b'
+    r'|\bL(\d+)(?:\'s\s+\w+)?\s+(?:gives|supplies|provides|guarantees|ensures|shows|proves'
+    r'|yields|delivers|closes|finances|funds)\b',
+    flags=re.I,
+)
+#: the sentence says the claim is refuted or superseded
+_REFUTATION_WORDS = re.compile(
+    r'refut|re-?scoped|retired|withdrawn|superseded|as written|as stated|former|dead'
+    r'|killed|fail|repair|successor|replaced|stale',
+    flags=re.I,
+)
+#: the sentence denies the reliance
+_NEGATED = re.compile(
+    r'\bno\b|\bnot\b|\bnever\b|\bnone\b|\bnothing\b|\bneither\b|\bwithout\b'
+    r'|\bcited bare\b',
+    flags=re.I,
+)
 
 
 def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:

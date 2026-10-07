@@ -90,31 +90,33 @@ uv run --no-sync collatz reflint --path .
 ```
 
 The linter checks tracked and non-ignored untracked working files, including new
-destinations of unstaged moves. Ignored scratch is excluded. Seven surfaces are
+destinations of unstaged moves. Ignored scratch is excluded. Eight surfaces are
 checked: every relative markdown path reference resolves (including plain
 cross-root links between `wiki/` and `docs/`); every wikilink under the wiki
 roots (`wiki/`, `library/`, `docs/`, `campaign/guides/`) resolves to a page or
 asset; generated files regenerate to an empty diff (the ledger scan's
 claim-frontmatter and claim-shape findings surface here); every `depends_on` id
-names an existing claim; when `lean/` is present, the claim surface and
-`lean/Manifest.json` name each other exactly (tier-2 claims name manifest
-declarations, manifest claim-surface declarations belong to pinned claims whose
-status matches what was declared, and every kernel dependency the manifest
-records for a claim is disclosed in that claim's `depends_on` frontmatter; while
-`lean/` is absent this check is skipped with a note on stderr); every tracked or
-non-ignored untracked text file is free of machine-local references -- absolute
-home paths, the private temp root, and paths into another checkout's `.fractal/`
-or `.worktrees/` tree -- with those two trees themselves exempt and noted on
-stderr; and every tracked or non-ignored untracked text file outside the
-retained copies and the records the linter lists is free of retired conventions
-paths -- the thirteen conventions pages and the `nodes/` folder named under the
-folder that held them before 2026-10-05, now the mathematics root, in a plain
-path, a relative link or a wikilink -- with the dated note's marker block
-skipped and no `<name>.md` page or `nodes/` folder at the top of that root
-taking one of the names. The two markdown surfaces skip a converter canonical --
-the `.md` at a held PDF's stem in its `library/<folder>/`, the paper's own words
-in full and never a page. Findings print as `path:line: message` diagnostics;
-the exit code is the contract (0 clean, 1 findings).
+names an existing claim; every tier or status a research page writes beside a
+cited claim id is the ledger's and no refuted claim is cited as a warrant; when
+`lean/` is present, the claim surface and `lean/Manifest.json` name each other
+exactly (tier-2 claims name manifest declarations, manifest claim-surface
+declarations belong to pinned claims whose status matches what was declared, and
+every kernel dependency the manifest records for a claim is disclosed in that
+claim's `depends_on` frontmatter; while `lean/` is absent this check is skipped
+with a note on stderr); every tracked or non-ignored untracked text file is free
+of machine-local references -- absolute home paths, the private temp root, and
+paths into another checkout's `.fractal/` or `.worktrees/` tree -- with those
+two trees themselves exempt and noted on stderr; and every tracked or
+non-ignored untracked text file outside the retained copies and the records the
+linter lists is free of retired conventions paths -- the thirteen conventions
+pages and the `nodes/` folder named under the folder that held them before
+2026-10-05, now the mathematics root, in a plain path, a relative link or a
+wikilink -- with the dated note's marker block skipped and no `<name>.md` page
+or `nodes/` folder at the top of that root taking one of the names. The two
+markdown surfaces skip a converter canonical -- the `.md` at a held PDF's stem
+in its `library/<folder>/`, the paper's own words in full and never a page.
+Findings print as `path:line: message` diagnostics; the exit code is the
+contract (0 clean, 1 findings).
 
 Command errors exit 2; completed checks with failing findings exit 1.
 

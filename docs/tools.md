@@ -396,7 +396,7 @@ schema". Look one ledger row up with `grep '^| L527 |' wiki/lemmas.md`.
 
 ### Reference linter contract
 
-`collatz reflint [--path <repo root>]` checks seven surfaces and exits nonzero
+`collatz reflint [--path <repo root>]` checks eight surfaces and exits nonzero
 on findings (`path:line: message` on stdout, advisory notes on stderr):
 
 1. Every relative path reference in the repository's markdown resolves on disk,
@@ -417,7 +417,19 @@ on findings (`path:line: message` on stdout, advisory notes on stderr):
 4. Every `depends_on` id in claim frontmatter names an existing claim: an edge
    naming no claim books exposure against nothing and is unreachable by any
    blast-radius sweep.
-5. The claim surface and `lean/Manifest.json` join coherently, both directions.
+5. Cited standings: a page of the research layer (`wiki/research/` and
+   `wiki/theory/`, outside evidence records, refutation records and the folders
+   of refuted claims) that writes a tier or a status beside a claim id, in the
+   forms the check reads (`L21 (tier 0)`, `L147(c) (proved, tier 1)`,
+   `L585 stands at tier 1`, `L21 and L22 are both rows tier 0`,
+   `L418 is refuted`), writes the ledger's, a stale row with its stale mark; and
+   a refuted claim is not cited as a warrant (`by L419`, `L419 gives`) in a
+   sentence that does not say it is refuted. A clause that dates, conditions or
+   negates the citation is the page's own history or hypothesis and is not
+   checked; wikilinks are read by their labels; code is masked. The drift this
+   catches is the research layer's: a tier raised or lowered on a card, or a row
+   refuted, while the pages that cite it keep the old words.
+6. The claim surface and `lean/Manifest.json` join coherently, both directions.
    Forward: every `tier: 2` claim's `lean:` declaration appears in the manifest.
    Kernel-dependency disclosure: every id in a manifest claim row's `depends`
    list (the other claims whose namespace constants the proof closure reaches)
@@ -439,7 +451,7 @@ on findings (`path:line: message` on stdout, advisory notes on stderr):
    landed first) is an advisory note -- wiki promotion by a non-author remains
    pending -- never a finding. While `lean/` is absent the check is skipped with
    a note.
-6. Machine-local references (convention 8): every tracked or non-ignored
+7. Machine-local references (convention 8): every tracked or non-ignored
    untracked text file, read from `git ls-files` and swept UNMASKED (code spans
    and fences count, since code and recipes carry paths too), is free of
    references into another machine or checkout: absolute home paths (a leading
@@ -461,8 +473,8 @@ on findings (`path:line: message` on stdout, advisory notes on stderr):
    page. The `.fractal/` and `.worktrees/` trees are themselves exempt, with a
    note on stderr. Private runtime data must not appear in the publication tree.
    Outside a Git checkout the machine-local sweep is skipped with a note.
-7. Retired conventions paths (the swap guard of 2026-10-05): every tracked or
-   non-ignored untracked text file, swept UNMASKED like surface 6, is free of
+8. Retired conventions paths (the swap guard of 2026-10-05): every tracked or
+   non-ignored untracked text file, swept UNMASKED like surface 7, is free of
    the thirteen conventions page names and the `nodes/` folder under `wiki/`,
    the folder the conventions left that day (now the mathematics wiki) -- in a
    plain path ending at `.md` (or at the folder's slash), in a relative link

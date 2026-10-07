@@ -37,6 +37,7 @@ __all__ = [
     'test_revision_anchored_node_paths_are_still_findings',
     'test_generic_runtime_roots_are_portable_documentation',
     'test_depends_on_ids_must_name_existing_claims',
+    'test_cited_standings_must_agree_with_the_ledger',
     'test_retired_conventions_paths_are_findings_outside_listed_records',
     'test_swap_note_markers_belong_to_the_verification_guide_alone',
     'test_reserved_conventions_names_at_the_mathematics_root_are_findings',
@@ -950,6 +951,66 @@ def test_depends_on_ids_must_name_existing_claims(repo: pathlib.Path) -> None:
         'depends_on names no existing claim (L999)' in issue for issue in report.issues
     ), report.issues
     assert not any('(L1)' in issue for issue in report.issues)
+
+
+def test_cited_standings_must_agree_with_the_ledger(repo: pathlib.Path) -> None:
+    """A research page's stated tier or status of a cited claim is the ledger's; a refuted claim is no warrant."""
+    write_claim(repo / 'wiki', 'wall', 2, 'second', status='proved', tier=1)
+    write_claim(repo / 'wiki', 'wall', 3, 'third', status='refuted')
+    write_claim(
+        repo / 'wiki', 'wall', 4, 'fourth', status='proved', standing='stale', tier=1
+    )
+    write_views(repo / 'wiki')
+    lead = repo / 'wiki' / 'research' / 'wall' / 'x_l2' / 'leads' / 'y' / '_index.md'
+    write_page(
+        lead,
+        '---',
+        'name: research/wall/x_l2/leads/y',
+        'desc: A lead.',
+        '---',
+        '',
+        '# y',
+        '',
+        '***',
+        '',
+        '[[theory/wall/L2_second/_index|L2]] (tier 0) gives the bound, and L2(c)',
+        '(proved, tier 0, read live) too.',
+        '',
+        'L2 is refuted. By L3 the window closes; L3 gives the rest. L4, the',
+        'package, stands at tier 1 on the live ledger; L4 (stale, tier 1) is fine.',
+        '',
+        'Should L2 later read tier 0, the grade lapses. L3 was refuted on',
+        '2026-01-01, and L2 (tier 1) stands. No step from L3 is used here.',
+        '',
+        '```',
+        'L2 (tier 0) in a code block never counts.',
+        '```',
+    )
+    # frozen records: a refutation record and the refuted claim's own proof
+    write_page(
+        repo / 'wiki' / 'theory' / 'wall' / 'L2_second' / '_refutation.md',
+        '# record',
+        '',
+        'L2 (tier 0) at the time of the record.',
+    )
+    write_page(
+        repo / 'wiki' / 'theory' / 'wall' / 'L3_third' / '_proof.md',
+        '# proof',
+        '',
+        'By L2 (tier 0) the chain closes.',
+    )
+    report = lint_references(repo)
+    cited = sorted(issue for issue in report.issues if ' cited ' in issue)
+    page = 'wiki/research/wall/x_l2/leads/y/_index.md'
+    assert cited == [
+        f'{page}:10: L2 cited at tier 0; the ledger reads proved, tier 1',
+        f'{page}:10: L2 cited at tier 0; the ledger reads proved, tier 1',
+        f'{page}:13: L2 cited as refuted; the ledger reads proved, tier 1',
+        f'{page}:13: L3 cited as a warrant; the ledger reads refuted',
+        f'{page}:13: L3 cited as a warrant; the ledger reads refuted',
+        f'{page}:13: L4 cited at tier 1 without its stale mark; the ledger reads'
+        ' proved (stale), tier 1',
+    ]
 
 
 def test_retired_conventions_paths_are_findings_outside_listed_records(
