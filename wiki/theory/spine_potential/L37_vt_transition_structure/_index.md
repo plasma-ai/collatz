@@ -25,14 +25,15 @@ statement: |
   the reading class t(n) = t' + 1; (v) each landing class holds
   exactly 2^{K-(v+t'+1)} odd residues per period 2^K (K >= v+t'+1),
   the densities
-  2^{-(v+t'+1)} sum to 1/2, and the landing classes partition the
-  positive odd integers exactly; over negative odds the exceptions
-  are exactly -1 and its preimages -(2^v+1)/3, v odd. [map: Syr]
+  2^{-(v+t'+1)} sum to 1/2, and when a > 0 and a + b > 0 (as for
+  (3,1)) the landing classes partition the positive odd integers
+  exactly; for (3,1), over negative odds the exceptions are exactly
+  -1 and its preimages -(2^v+1)/3, v odd. [map: Syr]
 status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T12:04:02Z
-updated: 2026-10-07T20:32:49Z
+updated: 2026-10-07T21:09:12Z
 ---
 
 # theory/spine_potential/L37_vt_transition_structure
@@ -110,7 +111,14 @@ report, grade or verification record of that review is retained in this
 repository, so it warrants no tier, and the claim stands as author-recorded
 until a record is filed under `evidence/verify/`. Depends on no other
 claim. No Lean declaration for this claim exists in this tree, and no
-tier is asserted on kernel grounds.
+tier is asserted on kernel grounds. On 2026-10-07 the statement's clause
+(v) was corrected from an unscoped "the landing classes partition the
+positive odd integers exactly; over negative odds the exceptions are
+exactly -1 and its preimages" to the partition when a > 0 and a + b > 0
+(as for (3,1)) and the negative-side exception set for (3,1), the scope
+that the coverage step of [_proof.md](_proof.md) (v) and its Remark 2
+support (at (3,-5), n = 1 lands on -1); the clause is weaker for general
+odd a, b.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the certificate stratum's shared frame: the

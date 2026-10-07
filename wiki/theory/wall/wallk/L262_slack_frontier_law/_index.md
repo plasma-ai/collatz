@@ -82,7 +82,7 @@ status: proved
 tier: 0
 depends_on: [L212]
 created: 2026-07-23T23:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:44:17Z
 ---
 
 # theory/wall/wallk/L262_slack_frontier_law
@@ -172,7 +172,10 @@ and slacks (including the r = 4 tie, decided on branch value
 B_u(r + 1) >= B_u(r) + 1. The asymptotic fate of sigma_fail -- and
 with it the widening-vs-collapse dichotomy between the signs -- is
 open and reduces exactly to the spine-growth question recorded on
-the door.
+the door. On 2026-10-07 the proof's c = +1 strictness step was
+corrected from a one-line bound rho < 2^(E') on every chain to the
+cell-by-cell in-window verification used at c = -1, since an INTO-u
+chain gives only rho_u < 2^(E') u (proof, Section 4).
 
 ## Roadmap
 

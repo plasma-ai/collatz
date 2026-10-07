@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T23:24:34Z
-updated: 2026-10-07T20:26:40Z
+updated: 2026-10-07T21:08:54Z
 ---
 
 # theory/g0_cycles/L620_corner_crossing_survival_density/_proof
@@ -65,7 +65,11 @@ then `P_ν > N q^r ≥ E(x)`, where `E(x) := xΔ − N ≤ N q^r` because
 `x ≤ b_r ≤ F(1+q^r)`, so no closing word exists and `x` is excluded
 as a corner-cell cycle minimum. (Use `α_ν − 1 ≥ 3^{−E_ν}` — `α_ν` is a
 rational with denominator dividing `3^{E_ν}` — and
-`β_ν − q^r < 2^{D_ν} − 1`.)
+`β_ν − q^r < 2^{D_ν} − 1`. The exclusion reads `P_ν` as the first `ν`
+crossing groups of L369's crossing-time expansion
+`E(x) = Σ_{t: s_t<K} 2^{t−1} G(s_t)` of a cycle minimum, all of whose
+terms are positive; that needs `j_ν < K`, which the threshold gives:
+`3^{E_ν} ≤ (3/2)^{K−r}` forces `K − r ≥ 1` and `E_ν < K − r`.)
 
 *(A former corollary claiming the corner-cell certificate at bounded
 depth is exactly `α_ν > 1` was removed by the batch verification's

@@ -1,18 +1,19 @@
 ---
 name: theory/g0_cycles/L229_w92_window/obstruction_map
 desc: |
-  The m = 92 obstruction map: every classical analytic channel PROVED
-  spent at the surviving corner cell (q', p') -- fractional-parts
+  The m = 92 obstruction map: the classical analytic channels recorded
+  as spent at the surviving corner cell (q', p') -- fractional-parts
   bounds, irrationality measures, interpolation determinants,
   unit-equation counting, the places 2 and 3, counting at the cell,
-  halo-depth functionals, telescoping -- each with the exact reason it
-  cannot move the corner verdict. With the band-scale honesty gaps and
+  halo-depth functionals, telescoping -- each with the reason recorded
+  for it, as author-recorded findings with no proof or verification
+  record retained. With the band-scale honesty gaps and
   the priced procurement line (the floor raise to X* = 2^73.8676 that
   closes m = 92 outright).
 tags: []
 sources: []
 created: 2026-07-23T17:20:00Z
-updated: 2026-10-07T20:24:29Z
+updated: 2026-10-07T21:46:36Z
 ---
 
 # theory/g0_cycles/L229_w92_window/obstruction_map
@@ -22,14 +23,15 @@ updated: 2026-10-07T20:24:29Z
 ***
 
 Supporting page of [[theory/g0_cycles/L229_w92_window/_index|L229]]. This page
-states the map of what is SPENT at the m = 92 corner -- which analytic
-channels are proved unable to move the verdict, and why -- so that the
+states the map of what is recorded as SPENT at the m = 92 corner -- which
+analytic channels are recorded as unable to move the verdict, and why -- so that the
 residue (the [[research/g0_cycles/w92_window_l229/doors/m92_residue/_index|m92_residue]]
 door) is read against an honest ledger of what has already been tried
-and killed. It states the map; it never inflates it. Each row's kill is
-an obstruction theorem verified in an adversarial synthesis; the rows
-are retold here with their mathematical content, and this page carries
-no tier of its own -- it is a reading companion, not a claim.
+and killed. It states the map; it never inflates it. Each row is an
+author-recorded obstruction finding: no proof or verification record of
+any row is retained in this repository, the rows are retold here with
+their mathematical content, and this page carries no tier of its own --
+it is a reading companion, not a claim.
 
 ## Setting
 
@@ -53,8 +55,8 @@ cluster.
 
 ## The map
 
-Each channel is PROVED spent at the surviving cell -- not heuristically
-discouraged, proved:
+Each channel is recorded as spent at the surviving cell, with the reason
+the record gives; none of these findings is proved in this repository:
 
 | Channel | Why it is spent | Status |
 |---|---|---|

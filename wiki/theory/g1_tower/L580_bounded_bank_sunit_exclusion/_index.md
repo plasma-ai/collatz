@@ -24,8 +24,9 @@ statement: |
   never re-proved; qualitative finiteness only, NO effectivity available):
   Evertse 1984 (Compositio Math. 53, 225-244,
   Theorem 1 / Corollary 1) — in a fixed number field with fixed finite
-  place set and term count, x_0 + ... + x_n = 0 has finitely many
-  projective S-unit solutions with no vanishing proper subsum. (a) THE
+  place set containing the infinite places and fixed term count,
+  x_0 + ... + x_n = 0 has finitely many projective S-unit solutions
+  with no vanishing proper subsum. (a) THE
   BOUNDED-ENDPOINT HOP EXCLUSION: for every fixed M >= 1, a divergent
   positive T-orbit has only finitely many consecutive-anchor hops with
   both endpoint mantissas <= M. Mechanism: for a fixed odd pair (m, m'),
@@ -81,7 +82,7 @@ status: proved
 tier: 0
 depends_on: [L379, L577, L29]
 created: 2026-07-29T17:35:00Z
-updated: 2026-10-07T19:44:06Z
+updated: 2026-10-07T21:33:44Z
 ---
 
 # theory/g1_tower/L580_bounded_bank_sunit_exclusion
@@ -173,7 +174,12 @@ to match. On 2026-10-07 the statement's clause (c) was corrected from "X_f <
 82.2·O·E" to "X_f < 57·O·E/ln 2", the bound L376's _proof.md derives below its
 fence (THEOREM NO-U1-RETURN-PW at (mu, kappa) = (2, 57): X_f + 1 < 57·O·E/ln 2,
 the E-form of its coverage clause); 57/ln 2 is about 82.23, so 82.2 stated a
-slightly stronger bound than L376 proves.
+slightly stronger bound than L376 proves. On 2026-10-07 the statement's
+IMPORTED THEOREM paraphrase was corrected from "fixed finite place set" to
+"fixed finite place set containing the infinite places", the hypothesis
+Theorem 1 prints ("a finite set of primes on K enclosing S_∞", Evertse 1984,
+page 227); the place sets of both legs contain the infinite place
+(`_proof.md`), so the legs are unchanged.
 
 History, kept for the record and not the warrant for the current text. The
 assembly was independently re-derived twice same-chain (both nondegeneracy
@@ -251,10 +257,10 @@ only, stated against those contacts; the sweep's report of record is
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of
   an independent fresh-context refutation review of the current statement,
   naming its subject date, paths and verdict, graded by a separate
-  grader, with the premises L379 and L29 reading tier at least 1 at filing
-  (both read tier 1 in the live ledger; L379 read tier 0 as of 2026-09-18).
-  The harness retained there is the first pre-repair pass's reviewer leg
-  (subject of 2026-07-29T17:54:13Z) and asserts no tier.
+  grader, with the premises L379, L577 and L29 reading tier at least 1 at
+  filing (all three read tier 1 in the live ledger; L379 read tier 0 as of
+  2026-09-18). The harness retained there is the first pre-repair pass's
+  reviewer leg (subject of 2026-07-29T17:54:13Z) and asserts no tier.
 - [ ] The effective moving-threshold bridge-height extension: replace
   fixed-(M, K) finiteness by a bound uniform at a threshold moving with
   the clearance — the named open lane toward
@@ -264,8 +270,8 @@ only, stated against those contacts; the sweep's report of record is
   lower bounds on it (the linear-forms import row), never through
   off-fiber selection.
 - [x] Steiner / Simons–de Weger / "S-unit equations applied to 3x+1"
-  primary-source novelty pass (delivered: the 19.3 divergent-side
-  verdict; contacts named in the novelty block).
+  primary-source novelty pass (delivered: the cycle-lineage prior pass's
+  divergent-side verdict; contacts named in the novelty block).
 
 **Next:**
 
@@ -317,9 +323,9 @@ bank through the S-unit reduction — and they compose, not compete:
 Cross-ladder: the S-unit lattice route on
 [[theory/g1_tower/L428_shared_break_ledger/_index|L428]]'s ladder
 (any-size banks in finitely generated lattices) extends this program
-past bounded/smooth support entirely — its grading is pending, and its
-adjacency to ranks 1 and 3 is recorded
-here so the two ladders compose deliberately, never by accident.
+past bounded/smooth support entirely — it is an open route, ungraded,
+and its adjacency to ranks 1 and 3 is recorded here so the two ladders
+compose deliberately, never by accident.
 
 ## Research
 

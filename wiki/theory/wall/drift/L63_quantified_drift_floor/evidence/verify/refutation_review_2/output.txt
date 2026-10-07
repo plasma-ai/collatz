@@ -1,0 +1,18 @@
+[ok] A (i) integer identity at 1914634 cuts, all n0 <= 20000
+[ok] B sorted-matching lemma m_i >= 2i-1 on maximal distinct windows, n0 <= 20000
+[ok] B (ii) cap P_p <= C(k_p) on 1914634 distinct-odd windows
+[ok] B equality P_p = C(k_p) occurs only at k_p in {1, 3}  (k values [1, 3]; e.g. [(1, 1, 1, (1,))], [(3, 8, 3, (3, 5, 1))])
+[ok] B k_p = 2: max realized P_p is 64/45 < C(2) = 40/27  (max P at k=2 is 64/45, C(2) = 40/27)
+[ok] D (iii)-(iv) certificate 20 k 3^(6k) n0^6 >= 2^(6e), k >= 1
+[ok] D k_p = 0 floor n0 >= 2^(e_p)
+[ok] C headline shape log C(k) <= 1/2 + (1/6) log k, 1 <= k <= 100000  (min margin 0.212318 at k = 1; log C(K) - (1/6) log K = 0.269215)
+[ok] E n0 = 1 + 2^(2m+1) follows (100)^m, 1 <= m <= 300
+[ok] E sign certificate 2^3 = 8 > 6 (1 - 3 alpha < 0)
+[ok] E 2^25 + 1 follows (100)^12 exactly and then leaves (100)^inf  (first deviating step index 38)
+[ok] F (v) mirror floor n0 3^k >= 2^e, all n0 <= 20000, p <= 200
+[ok] F (v) equality only at pure-halving cuts (k_p = 0)  (15 equality cuts, e.g. [(1, 0), (2, 1), (4, 2), (8, 3)])
+[ok] F boundary witness: 3n-1 orbit of 8 has M_3 = 1/8
+[ok] G control: cap fails on the 1-4-2 cycle at p = 9 (repeated odds)  (k = 3, odd values [1, 1, 1])
+[ok] G control: density certificate fails there even with 20.09 > e^3
+[ok] G control: identity rejects one halving removed
+ALL LEGS PASS

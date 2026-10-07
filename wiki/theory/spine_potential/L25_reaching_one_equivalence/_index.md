@@ -23,7 +23,7 @@ tier: 1
 lean: Collatz.L25.claim
 depends_on: [L24]
 created: 2026-07-23T11:43:30Z
-updated: 2026-10-07T19:25:10Z
+updated: 2026-10-07T21:45:38Z
 ---
 
 # theory/spine_potential/L25_reaching_one_equivalence
@@ -93,15 +93,18 @@ takes this acceptance out of force and this card says so; should L24 be
 refuted or return to open, this claim also becomes stale under the
 standing rules. L24 is load-bearing for the corollary alone -- the three
 equivalences cite no claim -- but the statement field is one claim and
-takes no partial tier. The reviewed text is the current text: the statement
-field, [_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py`
+takes no partial tier. Apart from the one proof edit disclosed below, the
+reviewed text is the current text: the statement field, [_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py`
 are unchanged since 2026-09-18 (still so on 2026-10-02);
 this filing changed the `tier:` line and the body from **Standing** onward
 and added the `evidence/verify/` pages, whose generated link row and
 `updated:` stamp are the only later change to `evidence/_index.md`. The
 review's findings, none a counterexample or an unproved load-bearing step,
 are recorded on the record page and not applied to the reviewed bytes; any
-later edit to them is a new revision disclosed here. The declaration named
+later edit to them is a new revision disclosed here. One such edit is made:
+in the proof's (ii) => (iii) step, "for i < v" reads "for 1 <= i < v", the
+range the step uses (at i = 0 the value is n, not 3n+1); the argument and its
+conclusion are unchanged. The declaration named
 in the `lean:` field, `Collatz.L25.claim`, exists in the Lean corpus (the
 statement is the conjunction of the named parts `equivalenceCT`,
 `equivalenceTSyr`, `transferT`, `transferSyr` in the claim folder's

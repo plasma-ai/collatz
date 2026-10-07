@@ -58,7 +58,7 @@ status: proved
 tier: 0
 depends_on: [L260, L261, L328]
 created: 2026-07-24T07:05:00Z
-updated: 2026-10-07T20:30:43Z
+updated: 2026-10-07T21:10:22Z
 ---
 
 # theory/g2_divergence/z/L346_balanced_word_kill
@@ -200,7 +200,13 @@ was corrected from 0.32943 to 0.32910, the root of
 nu s^2 + s - nu = 0 (s_3* lies below both, so J7 is unaffected), its
 J7 setting was corrected to say that c in Z + alpha Z other than alpha
 and 1 - alpha is covered by neither J6 nor J7, and its 2n citation now
-carries Alessandri-Berthé's threshold; the statement is unchanged.
+carries Alessandri-Berthé's threshold; the statement is unchanged. On
+2026-10-07 the BK-2 proof gained the step its statement names: a
+Sturmian word is a lower or upper mechanical word (Morse-Hedlund
+Theorem 5.3, Lothaire Theorem 2.1.13), and an upper word agrees with
+the lower word of the same slope and intercept past its single
+boundary hit, so the orbit shifted past that hit has a lower
+mechanical parity word; the statement is unchanged.
 
 ## Roadmap
 

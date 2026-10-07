@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T00:00:00Z
-updated: 2026-10-07T20:43:37Z
+updated: 2026-10-07T22:11:02Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes/cross_horn_live_board
@@ -155,10 +155,12 @@ statement shells; no tier rides any of them.
    [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]],
    and [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]], the
    KS-mass composite re-scoped in place to a conditional cashing lemma
-   (minimum tier 0; source provenance and every stated window/scope fence
-   retained).**  L565 explicitly consumes the
+   (L341 and L565 at tier 0; L536--L539 are open rows, quoted with no
+   proof in this tree; source provenance and every stated window/scope
+   fence retained).**  L565 explicitly consumes the
    L325/L330/L343 frame (entry 4: L325 and L330 at tier 1, L343 at tier 0)
-   and the live tier-0 corridor rows to propose
+   and states the corridor caps as named hypotheses (the corridor rows
+   L536--L539 are open rows, quoted with no proof in this tree) to propose
    \[
      \sum_j (g^*(j)+1)N^{bT}_j2^{-j}<\infty,
    \]
@@ -203,8 +205,8 @@ statement shells; no tier rides any of them.
    uniform constants) -- but they are not progress toward this face; the
    kill(FD) cell rides the same floor through
    [[theory/g2_divergence/L393_exact_factorization/_index|L393]](a) (row
-   tier 0; clauses (a)+(b) carry a tier-1 fragment warrant on L393's card)
-   and inherits L393(a)'s verification standing.  Instrument fence retained
+   tier 0; clauses (a)+(b) survived two ungraded fresh-context cycles,
+   which warrant no tier) and inherits L393(a)'s standing.  Instrument fence retained
    from the KS-mass program, from the recorded D4 narrowing: the
    weighted-capacity instrument space there is charted for
    regularly-varying gauges only — an explicit summable mod-3-weighted
@@ -245,7 +247,8 @@ statement shells; no tier rides any of them.
    [[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]],
    [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]],
    and [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]], the CARRY
-   branch template (minimum tier 0; conditional sufficiency, not a kill).**
+   branch template (minimum tier 0 on the proved rows, L540 and L545 open;
+   conditional sufficiency, not a kill).**
    At their live author-recorded standing these rows split a hypothetical
    CARRY witness into bounded-depth SAT and unbounded-depth DEEP and supply
    the hypothesis names of L566's template; L566 itself (refuted as stated,
@@ -253,7 +256,9 @@ statement shells; no tier rides any of them.
    closes no instrument class, and its four doors are named obligations
    inside its hypotheses, not an exhaustive residual.  L396's forced-structure
    legs still carry their own fresh-pass debt, L544(e)'s margin remains
-   quarantined, and L540--L545 stand at author-recorded tier 0 only.  The
+   quarantined, L541--L544 stand at author-recorded tier 0 only (L541, L542
+   and L544 for their asserted clauses, each with a marked open part), and
+   L540 and L545 are open.  The
    exact arithmetic sign visible on this board is the positive crossover
    deficit \(\log_2 3-3/2>0\), certified by \(9>8\); that arithmetic alone
    kills no branch.

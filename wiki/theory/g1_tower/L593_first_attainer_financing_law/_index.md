@@ -32,12 +32,12 @@ statement: |
   THE TWO REPAIRS ARE PART OF THE STATEMENT. Repair 1 (tie priority):
   L577(C)'s carry/reset alternatives are NOT exclusive — at seed 27,
   anchor r = 18, both the reset term 3d′ − 2g and the carried term
-  Q_{r+1} − 2(d′+g) equal Q_r = 1. The exact max recursion survives (it is
-  the repaired L577(C) now on the ledger); any case-split gives reset tie
-  priority. Repair 2 (Q > 0 on the unclipped forms): the terminal-spike
-  identity and the "reset attains iff the next anchor is pd" reading both
-  require Q_i > 0 (seed 3, anchor r = 0: next anchor pd while Q_r = 0, raw
-  margin −3).
+  Q_{r′} − 2(d′+g) (r′ = 23 the next anchor) equal Q_r = 1. The exact max
+  recursion survives (it is the repaired L577(C) now on the ledger); any
+  case-split gives reset tie priority. Repair 2 (Q > 0 on the unclipped
+  forms): the terminal-spike identity and the "reset attains iff the next
+  anchor is pd" reading both require Q_i > 0 (seed 3, anchor r = 0: next
+  anchor pd while Q_r = 0, raw margin −3).
   SCOPE CORRECTION (novelty honesty). The record-ledger face is
   algebraically identical to L578(e)'s telescope
   Σ(5δ_n − Q_n) = S_a − S_b, and L578(e) already carries the
@@ -58,7 +58,7 @@ status: proved
 tier: 0
 depends_on: [L577, L578, L305, L527, L428]
 created: 2026-07-30T02:50:00Z
-updated: 2026-10-07T20:19:54Z
+updated: 2026-10-07T20:45:14Z
 ---
 
 # theory/g1_tower/L593_first_attainer_financing_law
@@ -137,7 +137,11 @@ act). Row citations read live tiers: L577 tier 1, L578 tier 0 (as of
 (machinery citation), L527 open (only its kernel-held `d3_isGreatest`
 consumed, for attainment). No report or grade of these passes is
 retained under this card, so the tree warrants tier 0 only, and a tier
-assertion needs such a retained record first (noted 2026-10-07).
+assertion needs such a retained record first (noted 2026-10-07). On
+2026-10-07 the statement's Repair 1 carried term was corrected from
+`Q_{r+1} − 2(d′+g)` to `Q_{r′} − 2(d′+g)`, r′ = 23 the next anchor at
+seed 27 (time 19 is inside the anchor-18 block, not an anchor), as in
+L577(C)'s recursion and seed-27 witness.
 
 ## Roadmap
 

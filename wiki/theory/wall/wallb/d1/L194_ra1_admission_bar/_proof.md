@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:38:16Z
 ---
 
 # theory/wall/wallb/d1/L194_ra1_admission_bar/_proof
@@ -26,9 +26,10 @@ comparison.
 
 ## 1. D3 is total, with a certified stopping rule
 
-For every x and k, x_k + 1 <= (3/2)^k (x + 1): an even step halves
-x + 1 minus 1/2, an odd step maps x + 1 to (3/2)(x + 1). Hence the
-k-th ledger term satisfies 3 v_2(x_k + 1) - 2k <= 3 log2(x_k + 1) - 2k
+For every x and k, x_k + 1 <= (3/2)^k (x + 1): an even step maps
+x + 1 to (x + 1)/2 + 1/2 <= (3/2)(x + 1), an odd step maps x + 1 to
+(3/2)(x + 1). Hence the k-th ledger term satisfies
+3 v_2(x_k + 1) - 2k <= 3 log2(x_k + 1) - 2k
 <= 3 log2(x + 1) - k(5 - 3 L3). The certificate 3^3 < 2^5 gives
 5 - 3 L3 > 0, so the majorant decreases strictly and linearly in k;
 the term at k = 0 is >= 0 whenever x is odd (and the k-th term is >= -2k

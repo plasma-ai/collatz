@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T12:10:00Z
-updated: 2026-10-07T20:47:45Z
+updated: 2026-10-07T22:19:02Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/pd_word_class_dictionary
@@ -55,8 +55,10 @@ either route is the other's carrier.
    entropy at exact near-threshold rate h(B) >= (2B − L3)/L3 for rational
    B in (L3/2, 1], the bound's load-bearing scope
    ([[theory/wall/strips/L320_pinch_width_classification/_index|L320]](d), tier 0)
-   while the zero-entropy collapse is constructively refuted at 1.5056439
-   bits/step ([[theory/g2_divergence/L540_carry_window_trilemma/_index|L540]] via
+   while the zero-entropy collapse is recorded as constructively refuted at
+   1.5056439 bits/step
+   ([[theory/g2_divergence/L540_carry_window_trilemma/_index|L540]], an open
+   row quoted with no proof in this tree, via
    [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]], tier 0),
    and a comparator engine (one congruence class per word, O(1) defect
    tolerance) prices only zero-entropy strata. A generating-function

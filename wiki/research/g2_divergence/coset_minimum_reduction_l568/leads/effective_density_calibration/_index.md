@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:48:59Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/effective_density_calibration
@@ -78,7 +78,8 @@ conductor) where a repulsion floor can consistently live,
 complementing
 [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545's
 pricing fence -- Fourier, moment, and completion aggregate
-calculus cannot reach pointwise minima]] from the opposite side.
+calculus cannot reach pointwise minima]] (an open row, quoted with no
+proof in this tree) from the opposite side.
 
 **Dead-ground honesty.** This claim's lead folder holds the BLMV
 class as dead ground on the repulsion side:

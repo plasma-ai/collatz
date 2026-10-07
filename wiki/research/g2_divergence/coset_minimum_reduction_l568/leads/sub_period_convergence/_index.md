@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:07:31Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/sub_period_convergence
@@ -90,7 +90,7 @@ visitation -- purely positional, an equidistribution question
 about a single cyclic orbit]]. That is exactly the type of the two
 unconsumed data items sitting across the area boundary. Outbound:
 [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545's
-pricing (consumed at its recorded tier-0 standing: exact two-sided
+pricing (an open row, quoted with no proof in this tree: exact two-sided
 pseudorandomness at every 3-adic scale, with the Fourier, moment,
 and completion detours quantitatively closed -- the aggregate
 calculus cannot reach pointwise minima)]] transports verbatim as a

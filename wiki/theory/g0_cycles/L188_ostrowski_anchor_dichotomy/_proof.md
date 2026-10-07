@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:45:13Z
-updated: 2026-10-07T20:29:34Z
+updated: 2026-10-07T21:09:47Z
 ---
 
 # Proof of L188 (Ostrowski anchor dichotomy and support forcing)
@@ -64,7 +64,7 @@ If the lowest nonzero digit sits at even m <= M1 - 1, then
 E(b) >= beta_{m+1} + beta_{M1+1} > 0; if the even anchor is
 m = M2 > M1 (odd caps: no odd site above m exists), then
 E(b) >= c_m beta_m >= beta_{M2} > 0. In every case delta(b) =
-1 - E(b) > 1 - (beta_1 - beta_{M2+1}) > 1/2, which is all that parts
+1 - E(b) >= 1 - (beta_1 - beta_{M2+1}) > 1/2, which is all that parts
 F/Ev/S and the exhaustive legs consume.
 
 *Proof (m <= M1 - 1).* Negative part N = sum over odd j > m of

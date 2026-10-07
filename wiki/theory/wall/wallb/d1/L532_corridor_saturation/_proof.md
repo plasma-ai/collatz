@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T17:50:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:41:04Z
 ---
 
 # theory/wall/wallb/d1/L532_corridor_saturation/_proof
@@ -49,10 +49,13 @@ consumed below: O_max^4(11) = O_max^5(11) = 7, and the columns
 M = 4 and M = 5 first differ at N = 17 (m = 16) -- depth-5 runs
 change nothing below m = 16. The general-M SHARP closed form for
 all N (the earlier record's max-plus ramp study) is NOT filed in
-this corpus; nothing below consumes it. Within the DP range the
+this corpus; nothing below consumes it. Within the DP range, at
+4 <= N <= 60 for M = 4 and 7 <= N <= 60 for M = 5, the
 caps display the deficit pattern (M+1) O <= M(N-1) - c(M) with
 c(4) = 5 and c(5) = 8, tight at the floor: 5*7 = 35 = 4*11 - 9 and
-6*7 = 42 = 5*11 - 13 -- displays, not inputs.
+6*7 = 42 = 5*11 - 13 -- displays, not inputs. The display fails at
+N = 2, 3 at both depths and at N = 6 for M = 5, where
+O_max^5(6) = 3 gives 6*3 = 18 > 17.
 
 ## 2. Kill below the floor, the floor, the ladder (exact tables)
 

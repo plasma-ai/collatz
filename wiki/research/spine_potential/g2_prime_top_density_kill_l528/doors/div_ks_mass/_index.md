@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T21:13:44Z
+updated: 2026-10-07T22:10:29Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors/div_ks_mass
@@ -49,8 +49,9 @@ warrant. The tame-face exclusion does not change that standing.
 
 **Standing caution.** L565 retains its tier-0 conditional schema after
 the earlier unconditional composite was refuted as stated. Its five
-hypotheses remain obligations; the tier-0 filings L536--L539 retain source
-provenance, inherit no source standing, and do not supply those hypotheses.
+hypotheses remain obligations; L536--L539 are open rows, quoted with no
+proof in this tree: they retain source provenance, inherit no source
+standing, and do not supply those hypotheses.
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565's independent-target-discharge ruling]]
 and [[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|L651's conservative-restatement standing]]
 qualify the ledger conclusion supplied by L651 at tier 0: financing

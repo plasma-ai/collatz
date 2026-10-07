@@ -1,18 +1,18 @@
 ---
 name: theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify
 desc: |
-  Independent verification records for L335: refutation_review_2/,
-  the graded review of the repaired statement (verdict refutation-failed;
-  grade PASS, the tier-1 acceptance the card cites; clause (g)
-  uncertified); refutation_review/, the earlier graded review
-  before the (f) repair (verdict refuted-as-stated on the (f) closing
-  sentence; grade PASS, no tier; the repair made at its filing); and
-  main.py, an earlier review's harness kept as a leg without a report (no
-  tier).
+  Independent verification records for L335: refutation_review_3/, the
+  graded review of the statement as frozen on 2026-10-07 (verdict
+  refutation-failed; grade PASS, the tier-1 acceptance the card cites;
+  clause (g) uncertified); refutation_review_2/, the graded review of the
+  text before 2026-10-07 (grade PASS, tier 1 for that text);
+  refutation_review/, the review before the (f) repair (refuted-as-stated;
+  no tier); and main.py, an earlier harness kept as a leg
+  without a report.
 tags: []
 sources: []
 created: 2026-07-24T05:10:00Z
-updated: 2026-10-03T01:54:30Z
+updated: 2026-10-07T22:08:35Z
 ---
 
 # theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify
@@ -39,38 +39,52 @@ the GUARD and the FENCES, clause (g) uncertified); both by
 fresh-context sessions named by role and model; the disclosed exposure
 ruled immaterial.
 
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_3/_index|refutation_review_3/]]: Independent refutation-charge whole-claim review of L335 as frozen on
+2026-10-07: the fresh-context reviewer's report (verdict
+refutation-failed; six findings, F1 major framing, none a disproof) with
+four legs, and the separate grader's grade (PASS; tier 1 asserted for
+(a)-(f), the GUARD, the FENCES read literally and the sharpness datum,
+clause (g) uncertified, conditional on L325's fresh grade); both Claude
+Opus 5.5.
+
 ***
 
-**Standing of this folder.** `refutation_review_2/` is the record of
-standing: the graded fresh-context refutation-charge review of the whole
-statement as repaired (its statement field with the scope paragraph), the
-proof and the author evidence as they stood on 2026-09-18T23:06:10Z, which are
-the current bytes -- the reviewer's report (verdict refutation-failed; eight
-findings, none load-bearing), the separate grader's grade (PASS; under the
-tier law the tier-1 acceptance of L335 as frozen at that revision, certifying
-clauses (a)-(f), the GUARD and the FENCES, with clause (g) carried under its
-EXPLORATORY label and not certified), the reviewer's two legs with their
-recorded outputs, five planted controls filed as diffs with their outputs, and
-the grader's spot-check program with its output. Its filing page names the
-subject by date and paths, quotes the verdict and the grade with its five
-conditions, identifies the reviewer and the grader by role and model, records
-the dependency rows as read and as live, gives the rerun line and exit code of
-each leg, states the reviewer's disclosed exposure with the grader's ruling,
-and discloses the filing edits. The grade's PASS is the tier-1 acceptance in
-force; the card records tier 1 citing the grade and asserts none of its own.
-`refutation_review/` is the earlier graded review of the text before
-the (f) repair: the reviewer's report (verdict refuted-as-stated, narrowly: the
-closing sentence of clause (f), "the hover residual gap is one factor of
-j^{1+eps} below capacity", was false as worded, the claim's own criterion
-giving j^{2+eps}; seven findings, the other six not disproofs), the separate
-grader's grade (PASS; no tier asserted, a refuted-as-stated verdict warranting
-none), the reviewer's runnable checks, seven planted controls filed as diffs
-with their logs, and the grader's spot-check; the repair the grade specified
-was made at that filing, so under the frozen-statement rule
-(`docs/verification.md`, Grading and claim standing) that record warranted no
-tier for the repaired statement, which the record above reviews. `main.py` is
-the harness of an earlier fresh-context adversarial review of L335, kept as a
-leg without a report, which confers no tier.
+**Standing of this folder.** `refutation_review_3/` is the record of
+standing: the graded fresh-context refutation-charge review of the statement
+field, the proof and the author evidence as frozen on 2026-10-07, which are
+the current bytes -- the reviewer's report (verdict refutation-failed; six
+findings, F1 major framing, none a disproof), written during the blind cycle,
+returned as text and filed verbatim by the commissioner on
+2026-10-07T21:38Z, before the grade; the separate grader's grade (PASS; the
+tier-1 acceptance of L335 as frozen on 2026-10-07, certifying clauses
+(a)-(f), the GUARD, the FENCES in their literal reading and the SHARPNESS
+datum, with clause (g) carried under its EXPLORATORY label and not
+certified, conditional on L325's fresh grade); the reviewer's four legs with
+their recorded outputs; and the grader's census program with its output.
+Its filing page names the subject by date and paths, the reviewer and the
+grader by role and model, the two disclosed exposures with the grader's
+ruling, and the grade's six conditions. The card records tier 1 citing that
+grade and asserts none of its own. `refutation_review_2/` is the graded
+review of the statement as it stood before 2026-10-07 (subject as of
+2026-09-18T23:06:10Z): the reviewer's report (verdict refutation-failed;
+eight findings, none load-bearing), the separate grader's grade (PASS; tier
+1 for that text, with clause (g) not certified), the reviewer's two legs
+with their recorded outputs, five planted controls filed as diffs with their
+outputs, and the grader's spot-check program with its output. It warranted
+that text and does not warrant the statement as corrected on 2026-10-07 in
+its (b) comparison clause. `refutation_review/` is the earlier graded review
+of the text before the (f) repair: the reviewer's report (verdict
+refuted-as-stated, narrowly: the closing sentence of clause (f), "the hover
+residual gap is one factor of j^{1+eps} below capacity", was false as
+worded, the claim's own criterion giving j^{2+eps}; seven findings, the
+other six not disproofs), the separate grader's grade (PASS; no tier
+asserted, a refuted-as-stated verdict warranting none), the reviewer's
+runnable checks, seven planted controls filed as diffs with their logs, and
+the grader's spot-check; the repair the grade specified was made at that
+filing, so under the frozen-statement rule (`docs/verification.md`, Grading
+and claim standing) that record warranted no tier for the repaired
+statement. `main.py` is the harness of an earlier fresh-context adversarial
+review of L335, kept as a leg without a report, which confers no tier.
 
 **Provenance.** `main.py` was written by the fresh-context verifier of the div
 rows band during this claim's adversarial verification round,

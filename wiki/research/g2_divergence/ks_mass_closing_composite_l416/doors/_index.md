@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:21:06Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l416/doors
@@ -17,10 +17,10 @@ updated: 2026-10-07T21:23:57Z
 [[research/g2_divergence/ks_mass_closing_composite_l416/doors/composed_write_up/_index|composed_write_up/]]: Open door (gap G1) of the refuted L416: the window-to-run-to-mass
 bookkeeping (visit cap + dwell charge + the L330/L343 ledger) has
 never been written as ONE argument or verified as such. The
-financing legs stand separately as L536--L539 at tier 0; the live
-copy of this door is L565's. Closing it needs the same
-orbit-run-decomposition object the earlier record's kernel spine
-identified.
+financing legs stand separately as the open rows L536--L539,
+quoted with no proof in this tree; the live copy of this door is
+L565's. Closing it needs the same orbit-run-decomposition object
+the earlier record's kernel spine identified.
 
 [[research/g2_divergence/ks_mass_closing_composite_l416/doors/lemma_st_scope/_index|lemma_st_scope/]]: Open door (gap G3) of the refuted L416: Lemma ST's per-window dwell
 charge is stated for CROSSING windows, but L416's primary route

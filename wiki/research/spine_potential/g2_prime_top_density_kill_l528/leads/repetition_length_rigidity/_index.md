@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T00:07:18Z
-updated: 2026-10-07T20:30:38Z
+updated: 2026-10-07T22:18:44Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity
@@ -148,9 +148,10 @@ that lane: [[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544
 complexity floor `p_w(N) > 1.7095(N − log₂ y*)`, whose `1.7095` is — per
 L544's own row — the four-decimal floor of `1/(L3−1)` (the row brackets
 `1.7095 < 1/(L3−1) < 1.7096` and declines the literal decimal equality), the
-reciprocal of the constant here. L544 is tier 0 at recorded standing and
-carries rider (e) — no consumer may spend its margins until the source repair
-re-mints — and this page reaches the same currency without touching it, so the
+reciprocal of the constant here. The floor sits in L544's open part, quoted
+with no proof in this tree (L544 proves at tier 0 only its single-inequality
+arithmetic and the constant bracket), under rider (e) — no consumer may spend
+its margins until the source repair re-mints — and this page reaches the same currency without touching it, so the
 lane is enterable while L544 stays quarantined. That floor now has an in-tree
 proof, free of L544(e)'s rider and in a sharper constant-free form:
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]]

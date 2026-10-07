@@ -1,0 +1,34 @@
+Leg A: affine identity (i) via shortcut iteration, both signs
+  [ok]   n_i 2^A_i = q^i n_0 + C_i and mod-M transport, 6 (q,c), M odd 3..51, |n_0| < 2^200 both signs
+Leg B: unions, disjointness, totals (ii) at all 36 cells
+  [ok]   derived union classes match the valuation predicates
+  [ok]   four unions pairwise disjoint; K=1 compound UNION disjoint from them
+  [ok]   four-family total 2^(1-T)+2^(1-(K+T)); d_total; K=1 five-family
+  [ok]   K=1, m=0, T=7: compound union is 170 mod 512; five total 13/512
+Leg C: depth-t layer classes and densities
+  [ok]   layer classes: CLIMB/DESC mod 2^(t+1), JUMP_X1/JUMP_X mod 2^(K+t+1), EVEN3X1 mod 2^(t+3), z_t integral with v2 = t+1
+Leg D: whole compound family (all t >= 0) against JUMP_X1 at K = 1
+  [ok]   x = 254 lies in JUMP_X1 at K=1, depth >= 7 (y = 127)
+  [ok]   x = 254 lies in the compound family at depth t = 0 (3*127+1 = 382 = 2*191)
+  [ok]   every JUMP_X1(K=1, >=7) member is a compound depth-0 member (overlap density 2^-8)
+Leg E: per-window anchor sheet (iv)
+    s  distinct-maps  pairwise-distinct  distinct-anchors
+    1              1  False                             1
+    2              2  False                             2
+    3              6  True                              4
+    4              6  True                              6
+    5              6  True                              6
+    6              6  True                              6
+    7              6  True                              6
+    8              6  True                              6
+    9              6  True                              6
+   10              6  True                              6
+  [ok]   bijection onto {0,1}^s and all-ones anchor -c inv(q-2), s = 1..10
+  [ok]   WITNESS: at s = 1 the six maps are one map and the six anchors coincide
+  [ok]   anchors pairwise distinct exactly from s = 4 on (s = 1..10)
+Leg F: twin transport (iv)
+  [ok]   T_{3,-1}(-x) = -T_{3,+1}(x) on |x| < 5000
+  [ok]   twin layers have equal counts per period, compound residues negated
+Leg G: CRT shares (iii)
+  [ok]   each layer AP meets every class mod odd M once per M steps
+FAILURES: none

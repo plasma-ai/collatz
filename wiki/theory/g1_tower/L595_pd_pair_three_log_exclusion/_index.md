@@ -40,10 +40,10 @@ statement: |
   δ*(M) — the least δ ≥ 1 beyond which, for ALL δ' ≥ δ,
   (19/30)·δ' ≥
   log2(1.74·(1.585δ' + log2 M + 1)) + C_M·log2(e·(240δ' + 150·log2 M + 284))
-  (it exists, and the two sides cross exactly once: the right side's slope
-  is below (19/30) at the crossing and decreasing, since C_M > 10 forces
-  the crossing past δ ≈ C_M where the slope has fallen under
-  1/(ln C_M · ln 2); shape δ*(M) = Θ(C·ln M·ln(C ln M))) — such that NO
+  (it exists, and the two sides cross exactly once: the right side is
+  concave in δ' and the left linear, so their difference is convex,
+  negative at δ' = 1 and unbounded above, hence crosses zero once and
+  stays positive past it; shape δ*(M) = Θ(C·ln M·ln(C ln M))) — such that NO
   positive-clearance pd anchor past the value-floor index with
   δ_n ≥ δ*(M) has both m_n ≤ M and m_{n+1} ≤ M. (For u_n = 1 the import is
   not consumed: L328's measure gives ε_n > 1/(360·(O^w_n)^{13.3}) — tier
@@ -69,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L591, L328, L379, L381, L577, L578, L579]
 created: 2026-07-30T02:32:00Z
-updated: 2026-10-07T20:08:24Z
+updated: 2026-10-07T20:37:28Z
 ---
 
 # theory/g1_tower/L595_pd_pair_three_log_exclusion
@@ -152,7 +152,14 @@ gate — the `u ≠ 1` face rides the L591 import at rung Conditional and no
 booking is asserted here; of the consumed L577/L578/L579 rows L577 and
 L579 read tier 1 in the ledger (L579 on the retained review of its
 card), while L578 reads tier 0 for want of a retained record of its own.
-The statement records its rung honestly; nothing here promotes.
+The statement records its rung honestly; nothing here promotes. On
+2026-10-07 the statement's single-crossing reason in (4) was corrected
+from "the crossing past δ ≈ C_M where the slope has fallen under
+1/(ln C_M · ln 2)" (at δ ≈ C_M the right side's slope is about
+1/ln 2 > 19/30) to "the right side is concave in δ' and the left linear,
+so their difference is convex … crosses zero once" (the right side
+displayed in (4) is a sum of logarithms of increasing affine functions);
+the conclusion, one crossing, is unchanged.
 
 ## Priority: UNCHECKED, and blocking
 

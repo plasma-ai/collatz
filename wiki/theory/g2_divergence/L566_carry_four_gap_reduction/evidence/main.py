@@ -63,13 +63,12 @@ def cited_card_ok(relative_path, live_id, map_fragment):
     text = target.read_text()
     return (
         f"id: {live_id}\n" in text
-        and "status: proved\n" in text
         and map_fragment in text
     )
 
 
 checker.check(
-    "cited financing-leg cards L540--L545 exist and are proved",
+    "cited financing-leg cards L540--L545 exist",
     all(cited_card_ok(*card) for card in CITED_CARDS),
 )
 

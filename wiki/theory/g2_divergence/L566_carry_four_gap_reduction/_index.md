@@ -37,7 +37,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-27T12:52:50Z
-updated: 2026-10-07T20:21:36Z
+updated: 2026-10-07T22:11:43Z
 ---
 
 # theory/g2_divergence/L566_carry_four_gap_reduction
@@ -124,7 +124,7 @@ statement, each with the audit's finding:
 | DEEP one-object bridge | L567 and L568 fail in the same batch; L548 stops at 3^{2k_1} and <8>, with no S-unit conductor transport or index-3 descent. |
 | Four gaps called "exact" | Each of G1, G2/SEAM, price(DRS), and the coset inequality remains open; G2/SEAM has no owner statement. |
 | Evidence coverage | The author leg checks only relocation metadata and the scalar deficit. |
-| Contract (e) | L396, L402, L540--L545, L567, L568 are all tier 0; the first eight are substantively consumed by the superseded statement. |
+| Contract (e) | L396, L402, L541--L544, L567 and L568 are tier 0, and L540 and L545 are open; L396, L402 and L540--L545 are substantively consumed by the superseded statement. |
 
 **What this claim does NOT assert.** No branch is killed and no branch is
 claimed killable by exactly these hypotheses: the template states sufficiency

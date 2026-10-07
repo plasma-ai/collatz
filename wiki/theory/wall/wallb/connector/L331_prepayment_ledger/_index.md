@@ -38,12 +38,13 @@ statement: |
   particular, ahead of every realized-cell corridor entry, for
   every 0 <= g <= tau + 2: D3_7(x_{tau+2-g}) >= 3(N - 1) - 2g, so
   s5 PRE-PAYS the entry along the whole approach — the D3_7
-  channel sits above its universal odd floor (D3_7 >= 3 at every
-  odd point) at every point within (3N - 6)/2 steps of the core,
-  42 steps at N = 30. The slope is exactly 2 in the sharp regime:
-  the slope-1 ramp fails at interior indices i = 9..28 of the
-  committed double-entry witness, while ramp EQUALITY holds on the
-  doubling-ray approach at g = 0..11.
+  channel sits at or above its universal odd floor (D3_7 >= 3 at
+  every odd point) at every point within (3N - 6)/2 steps of the
+  core, 42 steps at N = 30 (strictly above within fewer). The
+  slope is exactly 2 in the sharp regime: the slope-1 ramp fails
+  at interior indices i = 9..28 of the committed double-entry
+  witness, while ramp EQUALITY holds on the doubling-ray approach
+  at g = 0..11.
 
   LEMMA CP2 (the value ceiling). For every positive integer x and
   every shift s >= 1: D3_s(x) <= 3 log2(x + s), exact integer form
@@ -149,7 +150,7 @@ statement: |
 status: open
 depends_on: [L323]
 created: 2026-07-24T00:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:43Z
 ---
 
 # theory/wall/wallb/connector/L331_prepayment_ledger
@@ -161,7 +162,7 @@ the ramp CP1 as the k = g term of the defining max, the ceiling
 CP2 by a one-step contraction of the shifted value (3^3 < 2^5),
 fixed-shift constancy FS by valuation algebra at the core
 (v_2(core_m + s) = v_2(4sb - a) - 2), the countdown TG from the
-distance identity v_2(4bx + a) = 2 + v_2(x - x_per), the ledger
+distance identity v_2(4bx + a) = 2 + v_2(x - x_per/4), the ledger
 CC assembled with its exact witness cycle, and the 27/17 pivot
 by CF spine, three-compare bracket, and minimality sweep.
 
@@ -249,7 +250,17 @@ from its (a, b) definition with the double-entry return executed, both witness
 cores' +7 reads and D3_7 values, the full slope-1 interior failure set, the
 fixed-shift constancy table, the countdown reads on computed orbits, the 816-LCD
 cycle ledger double-routed, and the pivot's spine, bracket, and minimality
-sweep.
+sweep. On 2026-10-07 the statement's CP1 floor clause was corrected from "sits
+above its universal odd floor ... within (3N - 6)/2 steps" to "sits at or above
+... (strictly above within fewer)": the ramp floor 3(N - 1) - 2g meets the
+floor 3 at g = (3N - 6)/2, as [_proof.md](_proof.md) "Lemma CP1" states. On
+2026-10-07 the proof's TG distance identity was corrected from
+4b x_per + a = 0 and v_2(4bx + a) = 2 + v_2(x - x_per) to b x_per + a = 0 and
+v_2(4bx + a) = 2 + v_2(x - x_per/4), the distance to the odd core x_per/4
+(with x_per = -a/b, 4b x_per + a = -3a; at the r_2 first core the three
+valuations read 61, 59 and 0), with the perturbation control's reading
+(x_per/4 - 1 for x_per/4) and the proof's description corrected to match; the
+countdown bounds and the statement's shift -x_per/4 are unchanged.
 
 ## Roadmap
 

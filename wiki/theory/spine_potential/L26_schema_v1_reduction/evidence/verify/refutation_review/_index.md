@@ -7,12 +7,13 @@ desc: |
   its leg and seven planted controls filed as diffs, and the separate
   grader's grade (PASS; tier 1 in force only while L24 and L25 stand at
   tier at least 1 with no stale mark; tier 2 declined) with its checks;
-  both by fresh-context sessions named by role and model; the record
-  L26's tier 1 cites.
+  both by fresh-context sessions named by role and model; it warrants
+  the statement as it stood on 2026-09-18 and no tier for the statement
+  repaired on 2026-10-07.
 tags: []
 sources: []
 created: 2026-09-18T13:40:00Z
-updated: 2026-10-03T01:54:24Z
+updated: 2026-10-07T22:04:05Z
 ---
 
 # theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review
@@ -253,7 +254,10 @@ non-blocking repairs left to the author (a leg for the accepted path of
 `check_certificate` and Remark 1's description of it; Remark 4's probe and
 the wording of its summary; the docstring's mode line), each an edit to a
 reviewed byte to be disclosed on the card's standing line when made; they
-are open Roadmap items on the card.
+are open Roadmap items on the card. On 2026-10-07 Finding 2's inline
+rho_c was made in the `statement:` field, which made the repaired statement
+a new frozen subject: this record warrants no tier for it, and L26's tier 1
+cites the fresh review filed at `evidence/verify/refutation_review_2/`.
 
 **Legs.** Filed unchanged, standard library only, exact integer and
 rational arithmetic, no file read or written. `independent_checks.py` is

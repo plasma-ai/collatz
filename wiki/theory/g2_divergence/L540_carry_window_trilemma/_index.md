@@ -5,8 +5,8 @@ desc: |
   constructively refuted at 1.5056439 bits/step, every union of odd
   dyadic classes is priced at deficit
   log2(3)-3/2 = 0.0849625... bits/step, and the +1 pole leaves the
-  trivial cycle in every bounded-depth window. Author-recorded.
-  Map: T.
+  trivial cycle in every bounded-depth window. Open; (c) and the
+  deficit enclosure verified in-tree. Map: T.
 tags: []
 sources: []
 id: L540
@@ -27,13 +27,12 @@ statement: |
   superseded statement, not an assumption that L343 fails on its
   own DIV-face domain.
   [map: T; depth t(x)=v_2(x+1) on odd points; W_B as defined above]
-status: proved
-tier: 0
+status: open
 depends_on:
   - L325
   - L343
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T20:04:49Z
+updated: 2026-10-07T21:49:36Z
 ---
 
 # theory/g2_divergence/L540_carry_window_trilemma
@@ -78,24 +77,19 @@ carry entropy left after pricing this \(+1\)-fed depth information.
 trilemma on L566's bounded-depth SAT branch, where it fences window-only
 instruments]].
 
-**Standing and provenance.** Recorded by its author; tier 0.  The statement is
+**Standing and provenance.** Open: on 2026-10-07 the row was set to open,
+because the tree holds its statement and no proof of it.  The statement is
 quoted from L566's superseded statement, which recorded the trilemma at
-author-recorded standing; L566's batch verification report
-(`evidence/verify/report.md` on L566) refuted that statement as stated and
-names, among its defects, that L540's entropy construction and pin-ceiling
-proof live outside the tree.  The constructive entropy witness and the
-pin-ceiling lemma are not present here, so no proof of clauses (a) and (b) is
-filed in this repository.
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] supplies the face/map
-vocabulary; L343, at tier 0 in the live ledger (as of 2026-09-17 it read tier
-1), is cited only as the object of the non-transfer fence.  No warrant is
-inferred from the fact that L566 once quoted the trilemma.  The statement
-text was reworded to remove predecessor identifiers and stale standing glosses;
-its mathematical content is unchanged; there is no verification record to
-update because the claim has had no independent verification.  On 2026-10-07
-the statement's citation of the fence was corrected from "L566's SAT clause"
-to the SAT clause of L566's superseded statement, since L566's re-scoped
-statement no longer carries that clause; the mathematics is unchanged.
+author-recorded standing; the constructive entropy witness of clause (a) and
+the pin-ceiling lemma of clause (b) are not present here, and L566's batch
+verification names that absence among its defects.  What the tree does verify
+is recorded without inflating it: clause (c), that the trivial cycle's odd
+point has \(t(1)=1\) and lies in every \(W_B\), \(B\ge1\), and the exact
+enclosure \(0.0849625\le\log_2 3-3/2<0.0849626\) of the deficit value named in
+(b), both certified by `evidence/main.py`; neither is the trilemma.
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] supplies the face
+vocabulary; L343 is cited only as the object of the non-transfer fence.  No
+warrant is inferred from the fact that L566 once quoted the trilemma.
 
 **How to verify.** The SAT parenthesis of L566's superseded statement, the
 quoted source of the three clauses and fence, survives only in the repository
@@ -120,10 +114,12 @@ to the CARRY face, not the validity of L343 on the DIV face.
 
 ## Roadmap
 
-- [x] The trilemma, depth-window convention, L343 fence, and \(+1\) sign-site
-  are carried with fresh exact checks of every elementary display.
-- [ ] The entropy construction and pin-ceiling proof remain unproved in this
-  repository; an independent adversarial pass is open.
+- [x] Clause (c), \(t(1)=1\) so the trivial cycle's odd point lies in every
+  \(W_B\), and the exact enclosure \(0.0849625\le\log_2 3-3/2<0.0849626\)
+  of the deficit value are certified in-tree by `evidence/main.py`.
+- [ ] Clauses (a) and (b), the entropy construction at \(h_\infty=1.5056439\)
+  and the pin-ceiling lemma, are open: no proof of either is filed in this
+  repository.
 
 **Next:**
 

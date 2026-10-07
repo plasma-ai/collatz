@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-07T22:21:06Z
 ---
 
 # research/wall/wallb/d2_d3
@@ -49,10 +49,11 @@ the pointer was at issue; since 2026-10-07 the statement marks
 L301 refuted and cites L558's part (ii).
 
 [[research/wall/wallb/d2_d3/depth_budget_law_l199/_index|depth_budget_law_l199/]]: Approaches around L199, the depth-budget law: the window bijection
-makes class-guaranteed deep-ending horizon windows impossible at
-c = 1, each class past the boundary keeping at most one sporadic
-member per scale. Open here: do deep-ending horizon windows exist
-at unbounded scale? The recorded lead points the door's
+leaves every-class families no depth budget at c = 1, each class
+past the boundary keeping at most one member per scale, and
+deep-ending horizon windows exist at every depth. Open here: do
+they, or the single-class family past the boundary, re-arm L167's
+jump directions at c = 1? The recorded lead points the door's
 Krasikov-Lagarias-style backward-tree count at the root-uniform
 predecessor floors (L40, L148, L149) and L130's windowed booking;
 the fixed-root versus root-comparable regime and the C versus T map
@@ -91,9 +92,9 @@ as stated and repaired at L558. The leads serve the repair: the
 exact closed form of the JUMP_X1 read vector, its maximal
 constancy classes C(eps, v) and why the t == 3 (mod 4) qualifier
 is needed, and finite-parameter boundary corrections to the class
-partition and the JUMP_X endpoint formula. The door is whether
-deep-ending horizon windows exist at unbounded scale, which the
-depth-budget law leaves open.
+partition and the JUMP_X endpoint formula. The door is the re-arm
+front: deep-ending horizon windows exist at every depth (L199), and
+whether an affine family assembles from them is open.
 
 [[research/wall/wallb/d2_d3/s3_confrontation_l203/_index|s3_confrontation_l203/]]: Approaches around L203, the s3 confrontation: potential-indexed
 schedules delta_r(R(x)) never open the MARF class. Two scope

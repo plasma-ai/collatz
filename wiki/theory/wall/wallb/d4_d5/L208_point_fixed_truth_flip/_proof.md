@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:02:31Z
-updated: 2026-10-07T20:03:30Z
+updated: 2026-10-07T20:38:14Z
 ---
 
 # Proof of L208 (the point-fixed truth-flip at p_3 = -1/3)
@@ -125,7 +125,11 @@ iff (q-4)x < 1 for all x >= 1 iff q < 4. At q = 3 the reversal is
 universal (part (ii)). At q = 5: x = 17 is in S_5
 (nu_2(86) = 1) with 5*17 - 1 = 84 = 2^2 * 21, e = 2,
 T_{5,-1}(17) = 21 > 17. At q = 9: x = 5 is in S_9 (nu_2(46) = 1)
-with 9*5 - 1 = 44 = 2^2 * 11, e = 2, T_{9,-1}(5) = 11 > 5. So for
+with 9*5 - 1 = 44 = 2^2 * 11, e = 2, T_{9,-1}(5) = 11 > 5. Every
+odd q > 4 has such an ascent: take x == 5 q^(-1) mod 8 with x > 1,
+so qx == 5 mod 8; then qx + 1 == 6 mod 8 puts x in S_q,
+qx - 1 == 4 mod 8 gives e = 2 exactly, and
+T_{q,-1}(x) = (qx-1)/4 > x since (q-4)x >= x > 1. So for
 q > 4 the shell mixes descent and ascent under the minus map: the
 FLIP (truth-value change of the universal order statement) persists
 at every charted q, while the UNIVERSAL REVERSAL (every shell point

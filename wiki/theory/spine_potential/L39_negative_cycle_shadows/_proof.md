@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T13:00:00Z
-updated: 2026-10-07T20:03:26Z
+updated: 2026-10-07T20:37:53Z
 ---
 
 # theory/spine_potential/L39_negative_cycle_shadows/_proof
@@ -48,8 +48,8 @@ fires on either cycle's symbol path**, at any phase.
 **Theorem.** Let x be any odd element of either recharge cycle, with
 period length p (blocks per period; p = 2 resp. 7), period valuation
 sum sigma, and t-profile maximum t_max. For every L >= 1 put
-d_L = sigma L + t_max + 1. Then every odd integer n = x (mod 2^{d_L})
-satisfies:
+d_L = sigma L + t_max + 1. Then every positive odd integer
+n = x (mod 2^{d_L}) satisfies:
 
 - (i) **(shadow forcing)** the first pL blocks of n carry exactly L
   periods of the cycle's (v, t)-itinerary -- all v's and all t's
@@ -90,7 +90,7 @@ not fire.
 
 (iii) The affine form (the (B2) accounting of L26) over the pL
 blocks gives Syr^{pL}(n) = (3^{pL} n + rho)/2^{sigma L} with rho > 0
-(every term of rho is positive for the (3, 1) map), so
+(every term of rho is positive for the (3, 1) map) and n > 0, so
 Syr^{pL}(n)/n > 3^{pL}/2^{sigma L} = (3^p/2^sigma)^L, which exceeds 1
 since 9 > 8 and 2187 > 2048. Equal endpoint t (part (i)) cancels the
 gauge factors g(t(n)) = g(t(Syr^{pL}(n))) exactly, leaving the size

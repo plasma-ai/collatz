@@ -1,0 +1,27 @@
+== leg_antichains.py (exit 0)
+A  levels witness: counts [1, 1, 2, 3, 5, 6], all <= (3/2)^j; max antichain mass over all 2^18 subsets = 316/243 > 1; maximizers 1, e.g. depths [2, 4, 4, 4, 5, 5]
+B  proxy depth 14: counts [1, 1, 1, 2, 2, 2, 4, 4, 4, 8, 8, 8, 16, 16, 16]; 46-node antichain, depths [3, 4, 6, 6, 7, 7, 9, 9, 9, 9, 10, 10, 10, 10, 12, 12, 12, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14], mass 5344744/4782969 = 1.117453; dual supermeasure certifies it is maximal
+C  infinite caterpillar at gamma = 15/8: dual supermeasure with root value 1 (all antichain masses <= 1, feasible for every lambda); indicator product 2^(j-1) <= (15/8)^j at j = 10, > at j = 11 and beyond; depth-14 truncation max mass 1
+D  Theorem R falsification search (200 trials): necessity on 400 families, sufficiency on 94 feasible families x 3 lambdas, 106 infeasible families skipped; no violation
+LEG ANTICHAINS PASSED
+== leg_sign.py (exit 0)
+E  2a: F(0) = F(1) = 2 exactly; F'(1) = (1/2)log(27/16) in [0.261624071882, 0.261624071882] > 0
+F  eps = 1/2 witness: K(21/5) in [-0.0961700565, -0.0961700565] < 0;  K(1) in [0.6180914604, 0.6180914604] > 0
+G  eps = 1/4 variant: K(theta) >= (9/8)log(3/2) - (5/8)log 2 in [0.0229312588, 0.0229312588] > 0 for every theta (3^9 = 19683 > 2^14 = 16384); sampled 32 phases agree
+H  eps = 1/2, phase 4.2, m = 293, log x = 461.293: R - 2 = -4.104e-04
+H  eps = 1/2, phase 4.2, m = 294, log x = 462.864: R - 2 = -4.090e-04
+H  eps = 1/2, phase 4.2, m = 295, log x = 464.435: R - 2 = -4.076e-04
+H  eps = 1/2, phase 1.0, m = 293, log x = 460.493: R - 2 = +2.693e-03
+H  eps = 1/2, phase 1.0, m = 294, log x = 462.064: R - 2 = +2.684e-03
+H  eps = 1/2, phase 1.0, m = 295, log x = 463.635: R - 2 = +2.675e-03
+H  eps = 1/4, 64 phases at log x ~ 460: min R - 2 = +3.649e-04
+H  L = (log x)^-2, x = 10^20+1: R - 2 = +1.205e-02
+H  L = (log x)^-2, x = 10^60+1: R - 2 = +3.864e-03
+H  L = (log x)^-2, x = 10^200+1: R - 2 = +1.143e-03
+LEG SIGN PASSED
+== leg_resolvent.py (exit 0)
+I  preimages of x < 150000: exactly 2x and, at x == 2 mod 3, the odd (2x-1)/3
+J  mass conserved on every iterate; K  truncated identity and norm exact at lambda in {11/10, 3/2, 19/10}, 18 terms
+L  mutation (extra preimage credited at x = 2) is rejected
+LEG RESOLVENT PASSED
+ALL REVIEWER LEGS PASSED

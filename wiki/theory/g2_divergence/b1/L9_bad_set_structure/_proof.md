@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:05:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T21:08:04Z
 ---
 
 # theory/g2_divergence/b1/L9_bad_set_structure/_proof
@@ -19,8 +19,9 @@ updated: 2026-07-24T21:55:27Z
 Throughout, C(n) = n/2 for even n and 3n + 1 for odd n; T(n) = n/2 for
 even n and (3n + 1)/2 for odd n; Syr(n) = (3n + 1)/2^{v2(3n+1)} for odd
 n. B = {n in Z_{>=1} : the C-orbit of n never contains 1}. V = 2^68 is
-the verified convergence floor: every n <= V reaches 1 under C (Barina
-2020; literature input, consumed only in part (b)). sigma_M(n) is the
+the verified convergence floor: every n <= V reaches 1 under C (the
+statement's literature input from Barina 2020, with its two bridging
+steps; used directly only in part (b)). sigma_M(n) is the
 least k >= 1 with M^k(n) < n, infinity if there is none.
 
 ## Part (0): map bridge
@@ -166,11 +167,16 @@ PredTree(m) is exactly B. QED (d)
    inequality and the state of the program aimed at it.
 2. Nothing in the proof presupposes that any orbit terminates, and no
    step passes from "almost all" to "all": every argument is pointwise
-   and elementary. The verified floor enters exactly once, in (b), as
-   base-case coverage.
-3. Cousin test: parts (a), (c), (d) use only determinism and positivity
-   and hold verbatim for any Collatz-like map; on 3n-1 (where orbits
-   through 5 or 17 never reach 1) the full structure theory of those
-   parts is inhabited and machine-checked in the evidence. Part (b) is
-   the 3n+1-specific input, consumed as literature. Nothing here
-   asserts B is empty, so no uniformity barrier is engaged.
+   and elementary. The verified floor enters directly only in (b), as
+   base-case coverage; the clauses of (c) and (d) that mention V use it
+   through (b).
+3. Cousin test: the content of parts (a), (c), (d) that does not
+   mention V uses only determinism and positivity and holds for any
+   Collatz-like map; on 3n-1 (where orbits through 5 or 17 never reach
+   1) that content is inhabited. The clauses that mention V (in (c),
+   "entirely > V"; in (d), m > V, the set S_V and the step
+   m <= 4 <= V) rest on (b) and on the trivial cycle 1 -> 4 -> 2, and
+   do not transfer: on 3n-1, 5 -> 14 -> 7 -> 20 -> 10 -> 5 never meets
+   1. Part (b) is the 3n+1-specific input, consumed as literature.
+   Nothing here asserts B is empty, so no uniformity barrier is
+   engaged.

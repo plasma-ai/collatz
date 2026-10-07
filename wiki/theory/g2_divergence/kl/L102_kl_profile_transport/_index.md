@@ -31,17 +31,21 @@ statement: |
   K = 1, per-root-uniform constants depending only on m. The
   counting-transport step is re-proved self-contained. COROLLARY 1
   (profile domination): Theta_A(1 - 1/(2m)) >= Theta_gen for every
-  m >= 3, where Theta_A(d0) is the sup of exponents theta such that
-  some class-A member with bad-set lower density >= d0 satisfies
-  KL(theta, c) at all its structural unit roots for some c > 0, and
-  Theta_gen the genuine sup at all 3-indivisible roots. COROLLARY 2
+  m >= 3, both read in the fixed form F0, where Theta_A(d0) is the sup
+  of exponents theta such that some class-A member with bad-set lower
+  density >= d0 satisfies KL(theta, c) in its F0-presentation at all
+  its structural unit roots for some c > 0 (for F0 = T the member's
+  own map; for F0 = C the C-presentation of a member assembled from
+  phi-conjugated copies of the genuine map, as S_W(m) is, never the
+  member's own shortcut map), and Theta_gen the genuine sup in form F0
+  at all 3-indivisible roots. COROLLARY 2
   (WALL, EXPONENT-COMPLETE): no proof mechanism whose input from
   backward-tree counting is a uniform-theta floor KL(theta, c) at
   unit roots -- ANY exponent theta in (0, 1], any constant, K = 1
   threshold, either map form -- can distinguish the genuine system
   from class-A members with bad sets of lower density
   >= 1 - 1/(2m): every such input holds verbatim (same theta) in
-  the witness. The covariance is of the input class
+  the witness's F0-presentation. The covariance is of the input class
   {KL(theta, c) : c > 0}; a separation must consume an input that
   BREAKS conjugation-covariance. COROLLARY 3 (the 27/64 instance,
   conditional): IF the genuine C-map satisfies KL(27/64, c_*) at
@@ -58,7 +62,7 @@ status: proved
 tier: 0
 depends_on: [L49, L99]
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T20:08:03Z
+updated: 2026-10-07T20:37:28Z
 ---
 
 # theory/g2_divergence/kl/L102_kl_profile_transport
@@ -197,7 +201,16 @@ and with nothing else; L99 enters only through the scope note's
 identification of the structural unit sets. Corollary 3 is conditional
 solely on
 [[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52]], cited at
-its standing, never consumed unconditionally.
+its standing, never consumed unconditionally. On 2026-10-07 the
+statement's Corollary 1 was corrected from Theta_A read through a
+class-A member's KL(theta, c), unqualified, to Theta_A and Theta_gen
+read in the one form F0, the member's KL taken in its F0-presentation
+(for F0 = C the C-presentation, not the member's own shortcut map), and
+Corollary 2's "holds verbatim in the witness" to "in the witness's
+F0-presentation": the Theorem delivers the floors only in S_W(m)'s
+F0-presentation, and L49's class-A members are shortcut-form
+(`_proof.md`, Setting and Part 3; L49's statement); the same
+correction was made to Corollary 1 in `_proof.md`.
 
 ## Roadmap
 

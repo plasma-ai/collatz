@@ -93,7 +93,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T02:00:00Z
-updated: 2026-10-07T19:40:44Z
+updated: 2026-10-07T22:08:35Z
 ---
 
 # theory/wall/wallb/d1/L298_floor_word
@@ -111,7 +111,7 @@ with WD1.
 [[theory/wall/wallb/d1/L298_floor_word/evidence/_index|evidence/]]: Machine evidence for L298: WD0 collapse against orbit truth on
 a fresh battery (with a perturbed-recursion control), WD1
 uniqueness by two independent enumeration methods including the
-full 3,124,550- and 10,015,005-word brutes, the exact funded
+full 3,124,550- and 20,030,010-word brutes, the exact funded
 ladder boundary with its slope certificate, WD2 threading
 values, and the WD3 census with all counts. Exact integers
 everywhere. Quick ~1 s, full ~2 min, exit 0 = green.
@@ -138,10 +138,10 @@ against integral realization.
 
 **Conventions.** T-steps throughout; v, D3, pd, coast, segment as in
 the statement; the lemma labels FR0/FR1(b)/FR2/FR3 are L295's,
-RC0/RC1/RC2 are L296's, CP1 is L294's, RL1 is L265's, and the
-certified-stopping evaluator conventions (M1/W2) are L304's -- all
-consumed as definitions and cited in prose (bare ids), never
-re-derived here. "Ramp-tight" means the RC1 inequality 3O <= 2N - 3
+RC0/RC1/RC2 are L296's, CP1 is L294's, RL1 is L265's, the
+certified-stopping potential M1 is L304's, and the per-step D3
+recursion W2(i) is L241's -- all consumed as definitions and cited in
+prose (bare ids), never re-derived here. "Ramp-tight" means the RC1 inequality 3O <= 2N - 3
 holds with equality: N = (3O + 3)/2, odd O. "Full-wall" means the
 ramp set plus every WD0-collapsed committed wall of WD2's list. Every
 committed sign decision is an exact integer comparison.
@@ -173,8 +173,8 @@ single concrete target instead of a class]].
 **Standing.** Proved (see [_proof.md](_proof.md)); every load-bearing
 numeric is exercised by this claim's evidence in exact integer
 arithmetic, including the full brute-force enumerations at (17, 27)
-(3,124,550 words) and (19, 30) (10,015,005 words) in the full
-profile. Two precision points are part of the committed surface,
+(C(26, 17) = 3,124,550 words) and (19, 30) (C(29, 19) = 20,030,010
+words) in the full profile. Two precision points are part of the committed surface,
 both instructive: the forced consequence deliberately says "some
 funded ramp-admissible cell" rather than "some cell of the census" --
 funded segments can be longer than the census fence, so the census
@@ -196,7 +196,15 @@ integral orbit realizes a funded floor segment is OPEN" to five
 engineered integers realizing one at the tight cell (19, 30) on
 W*(19), natural batteries realizing none, and only whether a divergent
 tail can walk the funded M = 2 corridor OPEN (L295, "Realized
-witnesses" addendum and not-claimed items (1) and (4)).
+witnesses" addendum and not-claimed items (1) and (4)). On 2026-10-07
+the (19, 30) brute count was corrected from 10,015,005 to
+C(29, 19) = 20,030,010, the number of words the evidence enumerates, and
+the W2(i) recursion was attributed to L241 rather than L304. On 2026-10-07
+the same count was corrected from 10,015,005 to 20,030,010 at its remaining
+sites, the evidence page's summary (which the evidence row above repeats)
+and run note and the evidence script's docstring and check label, as the
+script's enumeration over combinations(range(29), 19) fixes; the script's
+checks are unchanged.
 
 ## Roadmap
 

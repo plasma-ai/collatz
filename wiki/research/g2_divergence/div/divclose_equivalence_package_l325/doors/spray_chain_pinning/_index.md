@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:05:00Z
-updated: 2026-10-07T20:31:55Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning
@@ -63,7 +63,8 @@ multiplicative pair count kills the door back into the counting
 ceiling.
 
 **Recorded frontier (qualified live map).** Three results stand as
-separate tier-0 filings and are consumed only at their own tier: the
+separate open rows, quoted with no proof in this tree and consumed only as
+quoted: the
 corridor middle-band wedge kill
 [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]],
 the far-band window cap
@@ -71,13 +72,13 @@ the far-band window cap
 chain-suffix visit cap
 [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]]. No outside
 standing transfers to them. Two companion observations named below have
-no card here and stand author-recorded only. The live L537 wedge kill
-caps lifetime corridor down-window counts at
+no card here and stand author-recorded only. The L537 wedge kill,
+an open row with no proof in this tree, would cap lifetime corridor down-window counts at
 2^{0.94996 j + O(log j)} <= 2^j/j^4 for every j >= 2311, reducing the
-spray residual to the far band alone; the live L538 far-band cap has shape ~2^{0.9502 j}
+spray residual to the far band alone; the open row L538 records a far-band cap of shape ~2^{0.9502 j}
 (an author-recorded companion observation, uncarded here, has the supply
-deficit exponential rather than polynomial -- the cap is near-sharp); live
-L539 is the chain-suffix
+deficit exponential rather than polynomial -- the cap is near-sharp); the
+open row L539 records the chain-suffix
 visit-cap that RAN this door's probe with the smallest import cone in the program (the
 run-mass identity of L330 plus a single corollary of the sibling
 claim

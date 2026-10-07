@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:58:03Z
+updated: 2026-10-07T22:16:27Z
 ---
 
 # research/wall/wallb/d2_d3/depth_budget_law_l199/leads/kl_ladder_transfer
@@ -26,8 +26,9 @@ updated: 2026-10-07T20:58:03Z
 **Status: open.** The door names the style; the corpus already holds
 the machinery.
 [[research/wall/wallb/d2_d3/depth_budget_law_l199/doors/sporadic_deep_enders/_index|The
-sporadic_deep_enders door — existence of deep-ending horizon windows
-at unbounded scale, open in both directions — names a
+sporadic_deep_enders door — deep-ending horizon windows at unbounded
+scale, whose existence the parent claim's deep-ender theorem proves at
+tier 0, leaving their re-arm of L167 open — names a
 Krasikov-Lagarias-style backward-tree count as the natural attack]],
 and that count is built and certified in the divergence area's
 ladder:
@@ -85,17 +86,20 @@ entry uses the corpus rungs, not the paper's printed bounds]].
 Context only; it verifies nothing.
 
 **Chains toward.** The sporadic face is the one open flank of the
-c = 1 horizon question: the parent corollary makes
+c = 1 horizon question: the parent corollary leaves every-class
+families no depth budget at the horizon schedule, while the
+single-class family past the boundary forces growing depth, and
+whether either re-arms
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167's
 JUMP_X1/JUMP_X recession directions — the jump directions of the
-climb-entry-jump kill of every MARF template]] class-unrealizable at
-the horizon schedule, and
+climb-entry-jump kill of every MARF template]] is open on the parent
+claim; and
 [[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558, the
 horizon non-closure repair, holds the standing statement
 that the registered class-family closure does not transport to
-c = 1]]. A non-existence proof retires the jump directions at the
-horizon for good; an existence proof is the first half of a sporadic
-re-arm against c = 1, since the door records that L167's realization
+c = 1]]. Existence is proved on the parent claim, so non-existence is
+excluded; existence is the first half of a sporadic re-arm against
+c = 1, since the door records that L167's realization
 step consumes affine families, not lone members. Navigation only;
 nothing here moves standing.
 
@@ -105,7 +109,8 @@ x/m = O(1), so the adaptation is a windowed booking in L130's format
 plus the explicit C-to-T dictionary; (2) run the door's calibration
 census at scales past n = 20 against the 2^(n-1-d) heuristic — the
 cheap probe testing whether the count has the strength a re-arm
-needs. Either the adapted floor yields deep-enders at unbounded scale
-— the door's existence proof — or the adaptation hits an obstruction,
+needs. Either the adapted floor yields deep-enders in the counts a
+re-arm needs — existence itself being proved on the parent claim — or
+the adaptation hits an obstruction,
 which is recorded here so the door's named route states what actually
 blocks it.

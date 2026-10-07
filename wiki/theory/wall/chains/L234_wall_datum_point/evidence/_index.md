@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:22:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:51:49Z
 ---
 
 # theory/wall/chains/L234_wall_datum_point/evidence
@@ -47,6 +47,7 @@ X -> -X bridge at q in {3, 5, 9}, both signs; and the closed-chain
 specialization on the three small cycles. FENCES: nothing 3-adic is
 checked; F2 is checked only in its pointwise congruence form (the
 omega-limit context is L29's); check 8 verifies the closed forms,
-not the solved cell data they calibrate against (L50's). `--quick`
+not the cell data they calibrate against (L50's clause (2), open; the
+depths ord_{2^j}(3) are L50's clause (3), proved there). `--quick`
 shrinks only grid sizes and depths; every identity is checked
 exactly in both modes.

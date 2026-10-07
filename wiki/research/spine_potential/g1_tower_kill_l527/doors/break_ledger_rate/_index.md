@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T20:29:40Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate
@@ -948,16 +948,21 @@ explicit count (L610's bank escape) — so the surviving supply channel is
 single-sided, priced by the `kappa = 1` share-of-bit-length floor
 ([[research/spine_potential/g1_tower_kill_l527/leads/single_sided_supply_channel/_index|the
 single-sided supply-channel lead]]). And the display-only face of that
-channel is closed too:
+channel is closed on finite-prefix realizations:
 [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]] exhibits a
 word carrying DIV\* and H1 — by L601 the complete positional content of
-the horn — whose realizations' banks rise at every hop above every floor,
-so no instrument reading only positional data plus DIV\*, H1 and the
-displayed statements forces even one low landing; consuming the infinite
-tail is necessary but NOT sufficient for bank-level conclusions (L614
-COROLLARY 2, collapsing L600's trichotomy), and the surviving supply-side
-address is seed-bitlength non-uniformity — the integrality of `ν(w)`,
-uncashable at any finite window
+the horn — whose finite-prefix realizations have banks rising at every
+hop above every floor, so no instrument reading only positional data plus
+DIV\*, H1 and the displayed statements, with its landing index and floor
+fixed by the word's data, forces a low landing on those realizations;
+consuming the infinite tail only as positional truth of the word is
+insufficient for bank-level conclusions on finite-prefix realizations
+(L614 COROLLARY 2, read against L600's trichotomy). L614 does not claim
+this on an integer orbit that itself carries DIV\* and H1. An instrument
+leaves the class by reading the tail on the orbit itself (for this word,
+the integrality of `ν(w)`), by a seed-dependent landing index or floor
+(seed-bitlength non-uniformity), or by an additive global currency outside
+the displays; the integrality address is uncashable at any finite window
 ([[research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address/_index|the
 integrality-sole-address lead]], the exchange-rate no-go beside it).
 

@@ -9,7 +9,7 @@ desc:
 tags: []
 sources: []
 created: 2026-07-31T09:25:49Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:03:13Z
 ---
 
 # L571 — adopted keeper legs of the independent verification
@@ -17,9 +17,10 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 The three legs of the batch fresh-context verification's harness whose
-refutation-failed pass carries this row's tier (the card's tier
-paragraph holds the grading record), adopted here as the claim-local
-keeper home. All verdict paths use exact Python integers and
+refutation-failed pass carried this row's tier for the statement as it
+stood before 2026-10-07 (the card's earlier-verification paragraph holds
+the grading record; the row is tier 0 since 2026-10-07), adopted here as
+the claim-local keeper home. All verdict paths use exact Python integers and
 `fractions.Fraction`; no leg imports the author's evidence or uses
 floating point. Each leg names its audited page, read from the tree by
 path, before checking anything (as filed, each resolved the page at

@@ -6,13 +6,13 @@ desc: |
   form at the horizon window (anchor endpoint at depth exactly 1
   reading LTE data; both jumps absorbed; descent via the
   compound family), (ii) slope rows force alpha = 0 and the
-  conditional cone, nonempty by interior point, (iii)
+  conditional cone, nonempty by an exhibited point, (iii)
   non-closure via the depth-budget law: no class-realizable
   ray carries the deep jump reads at c = 1.
 tags: []
 sources: []
 created: 2026-07-24T02:20:05Z
-updated: 2026-07-24T02:20:05Z
+updated: 2026-10-07T21:32:52Z
 ---
 
 # Proof of L301 (the horizon non-closure)
@@ -143,7 +143,8 @@ uncontrolled mixed words — never realized by a family's residue
 structure. (Exhaustive small-scale censuses in the evidence show the
 sporadic population directly, with frequencies consistent with the
 2^{n-1-d} heuristic.) The jump family itself cannot supply deep ends:
-its window spans its entire climb, and members with w >= 1 exit into
+its window spans its entire climb, and the class members
+x_0 = 2(2^t(2w + 1) - 1) with w >= 1 (JUMP_X1 above is w = 0) exit into
 the unpinned tail where depth is no longer family-forced.
 
 Meanwhile the coupled per-K sweep (L198) survives at every traversed
@@ -164,11 +165,15 @@ structure.**
 It says: L167's mechanism does not extend to the horizon through the
 objects it consumes. It does not say: some horizon certificate is
 valid. Validity is a statement over ALL x >= n0, not over registered
-families, and it resolved NEGATIVE — with alpha = 0 forced, R is a
-pure 2-adic/congruence functional, per-window validity telescopes
-along hop chains (the chain ledger,
-[[theory/wall/wallb/d2_d3/L246_chain_ledger/_index|L246]]), and both-ends-shallow
-chains of every length kill every candidate
-([[theory/wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]]). The non-closure
-statement above is unaffected: what died is the candidate class,
-killed by a new mechanism, not L167's.
+families, and it resolved NEGATIVE only conditionally — with
+alpha = 0 forced, R is a pure 2-adic/congruence functional,
+per-window validity telescopes along hop chains (the chain ledger,
+first filed as the refuted
+[[theory/wall/wallb/d2_d3/L246_chain_ledger/_index|L246]] and carried by its
+successor
+[[theory/wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559]]), and
+both-ends-shallow chains of every length would kill every candidate;
+[[theory/wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]] proves that
+kill only on its open chain-supply hypothesis H_Fa. The non-closure
+statement above is unaffected: what is conditionally dead is the
+candidate class, by a new mechanism, not L167's.

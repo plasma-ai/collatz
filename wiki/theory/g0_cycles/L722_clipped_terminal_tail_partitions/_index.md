@@ -6,7 +6,7 @@ tags: []
 sources: []
 id: L722
 statement: |
-  For the same fixed L369 numerical cell and safe PINCH complements
+  For the fixed L369 numerical cell and safe PINCH complements
   X_h, h in {50,54,55}, assume complete pointwise DIP/BUDGET
   certifiability by 3000 odd-to-odd blocks. In the terminal-tail grammar
   of _proof.md, an orbit object fixes n-1 exact letters p and a final
@@ -27,7 +27,7 @@ status: proved
 tier: 0
 depends_on: [L369]
 created: 2026-09-13T08:08:00Z
-updated: 2026-09-13T13:21:26Z
+updated: 2026-10-07T20:45:39Z
 ---
 
 # theory/g0_cycles/L722_clipped_terminal_tail_partitions
@@ -40,7 +40,7 @@ updated: 2026-09-13T13:21:26Z
 
 ***
 
-**Standing.** Author-recorded proof, tier 0. No independent whole-statement examination or new tier is supplied.
+**Standing.** Author-recorded proof, tier 0. No independent whole-statement examination or new tier is supplied. On 2026-10-07 the statement's opening was corrected from "For the same fixed L369 numerical cell" to "For the fixed L369 numerical cell": "same" had no antecedent on this card, and the cell is the one fixed in the proof's "Fixed finite domain and certificate predicates" section; no mathematical change.
 
 A final threshold permits several actual terminal valuations in one
 object. This is a separate grammar from an exact forced word. The

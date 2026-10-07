@@ -1,0 +1,11 @@
+  [ok] 1 (b) one-step congruence, all odd x in (3e5, 4e5]
+  [ok] 1 (b) congruence along the odd points of eight large seeds
+  [ok] 2 (c) 3 ln P_p <= sum 1/x_j <= (18/5) ln P_p, every prefix
+  [ok] 2 per-term ratio in (3, 1/ln(4/3)], 1/ln(4/3) in (3.476, 3.477)
+  [ok] 2 negative control: upper constant 3.4 fails at x = 1
+  [ok] 3 (I1) and (I2) exact on every prefix, eight fresh orbits
+  [ok] 4 (c)(5) dyadic bracket on every prefix
+  [ok] 5 (e) ledger x_k 2^N = x_(s0) 3^O_k P_win, all pairs
+  [ok] 5 (e) tame values <= x_(s0) 2^W P_win and < x_(s0) 2^W P (185247 tame pairs)
+  [ok] 6 hand instance seed 7: 26 * 8 = 7 * 27 * P_win = 208, 2-tame bound
+ALL LEGS PASS

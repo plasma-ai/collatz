@@ -86,7 +86,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T03:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:43:14Z
 ---
 
 # theory/wall/wallb/d2_d3/L201_threshold_table
@@ -249,7 +249,13 @@ is custody only and asserts no tier and no refutation: the second pass's
 keeper legs `l201_anchor_leg.py` and `exactlog2.py`, the first pass's
 `leg_a_disjoint.py` (its report was graded void on a reporting-ceremony
 omission), and the plain-file snapshot of the reviewed pages at the pin
-under `evidence/assets/frozen_subject/`.
+under `evidence/assets/frozen_subject/`. On 2026-10-07 two steps of the
+proof's witness-depth arithmetic were corrected (`_proof.md`, Theorem (i),
+case E_C = 0, alpha < 0): "square both sides of 2^{t/(2p)} >= t" became
+"raise both sides to the p-th power at p >= 1, p = 0 trivial", and
+"t(x_0) = t at the canonical member" became "t(x_0) = t - 1 at the
+canonical member 2^t - 1 (the evidence's `climb_member(t, 0)`), so the
+comparison holds a fortiori"; the conclusion is unchanged.
 
 **Later-refutation trigger.** If L201 is later refuted, re-audit every other
 pass by the same second verifier.  That batch verification supplied no

@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:00:41Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/div/corridor_entrance_band_package_l536/leads/bracket_engine_weld
@@ -55,7 +55,8 @@ left-special word]], tier 0 (as of 2026-09-17 it read tier 1), and its
 [[research/g2_divergence/div/run_count_law_kernel_l348/doors/cross_block_complexity/_index|cross_block_complexity
 door is already aimed at the corridor convention this package rides]].
 
-**The one weld to check.** L536's certified brackets put the width-W
+**The one weld to check.** L536's quoted brackets, certified at the
+source and not in this tree, put the width-W
 cocycle rates strictly above zero (h_2 >= 0.827 > 0 -- the statement's
 own branching lemma at cocycle-model level), so the n=1200
 certification's "complexity == n+1" cannot be counting confined words
@@ -93,8 +94,8 @@ complete. That discharges L536's stated caveat and its promotion
 blocker; the recomputation is the claim roadmap's own first item, here
 with named in-tree instruments.
 
-**Fences.** Navigation only: nothing here moves L536's tier -- its
-warrant stays outside the tree until the recomputation is run and
+**Fences.** Navigation only: nothing here moves L536's standing --
+it stays an open row, its warrant outside the tree until the recomputation is run and
 audited. The L494/L495 standings (tier 0; as of 2026-09-18 they
 read tier 1) cover those claims' own statements (slope-only
 Beatty-block products), never L536's corridor cocycle, and no

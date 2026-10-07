@@ -28,7 +28,7 @@ statement: |
   M1 certified stopping (L304), the W2(i) recursion (L241).
   LEMMA RC0 (THE PD-CONE LEDGER; unconditional, any orbit):
   (a) EVERY pd time p issues a cone — 3 v(x_{p+k}) <= 3 v(x_p) + 2k
-  for ALL k >= 0; a coast is exactly the offset-0 instance (FR0).
+  for ALL k >= 0; a coast is exactly the v(x_p) = 0 instance (FR0).
   (b) For consecutive pd times p < p' at gap g = p' - p, the
   tightening quantum Q := 2g - 3 (v(x_{p'}) - v(x_p)) satisfies
   Q >= 0, and the cone re-issued at p' is TIGHTER than the p-cone
@@ -105,7 +105,7 @@ depends_on:
   - L294
   - L295
 created: 2026-07-24T02:20:00Z
-updated: 2026-10-07T19:17:11Z
+updated: 2026-10-07T21:10:04Z
 ---
 
 # theory/wall/wallb/d1/L296_recert_quantum
@@ -210,7 +210,11 @@ are doors: the M >= 3 ramps (unpriced, per-M gauge expected) and the
 corridor floor cell (17, 27), which survives this claim's arithmetic.
 On 2026-10-07 the statement's citation "M1/W2 certified stopping (L304)"
 was corrected to name W2's owner: plank M1 is L304's, and the W2(i)
-recursion is L241's; no mathematics changed.
+recursion is L241's; no mathematics changed. On 2026-10-07 the
+statement's RC0(a) identification of a coast was corrected from "the
+offset-0 instance" (offset here is the step offset k, whose k = 0
+instance is trivial) to "the v(x_p) = 0 instance", the cone anchored
+at height zero, as _proof.md RC0(a) states.
 
 ## Roadmap
 

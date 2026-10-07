@@ -4,14 +4,16 @@ title: L302 -- proof
 desc: |
   Proof of L302: the one-odd-class identity behind the exact
   geometric nu2 law and its (q, c)-free census counts, the E[a] = 2
-  partial-sum identity giving drift L_q - 2, the conjugation
-  identity, the black-box reading of the propagation core, and the
-  two-leg classification -- fuel inversion at q = 5 on the family
-  leg, twin-identical declared inputs on the sigma leg.
+  partial-sum identity giving the mean L_q - 2 of the
+  multiplier-and-valuation part, the conjugation identity, the
+  black-box reading of the propagation core, and the two-leg
+  classification -- fuel inversion at q = 5 on the family leg,
+  twin-identical declared inputs on the sigma leg, with
+  sigma-blindness not proved.
 tags: []
 sources: []
 created: 2026-07-24T03:21:11Z
-updated: 2026-07-30T18:38:14Z
+updated: 2026-10-07T21:52:08Z
 ---
 
 # L302 -- proof
@@ -50,9 +52,14 @@ are not merely similar, they are the same finite tables.
 
 Under the geometric law, sum_{i=1}^{K} i 2^-i = 2 - (K + 2) 2^-K
 (exact Fraction identity; induction on K, or telescoping the sum of
-tails), so E[a] = 2 in the limit and
+tails), so E[a] = 2 in the limit and the multiplier-and-valuation
+part log2 q - a(n) of log2(Syr(n)/n) has mean
 
-E[log2(Syr(n)/n)] = log2 q - E[a] = L_q - 2.
+E[log2 q - a(n)] = log2 q - E[a] = L_q - 2.
+
+The step identity's remaining term log2(1 + c/(q n)) is not dropped
+exactly, and no limiting drift equality is claimed (adjudication note
+below).
 
 The sign of the drift is decided by a pure integer comparison:
 L_q - 2 > 0 iff q > 2^2. Hence sign(L_q - 2) = sign(q - 4):
@@ -101,8 +108,9 @@ level and nothing more: the 5x+1 analog STATEMENT (almost-sure
 attainment of almost bounded values) is expected-false but is NOT
 disproven here -- no theorem about that statement is claimed.
 
-**Sigma leg (twin 3x-1) -- SIGMA-BLIND, proven for the
-reconstruction.** Each ingredient is twin-identical:
+**Sigma leg (twin 3x-1) -- declared inputs twin-identical;
+sigma-blindness NOT proved.** Each ingredient is twin-identical as a
+marginal:
 
 - M2: the six census tables are equal as finite tables (exact
   counts; machine-checked at level 18), so the nu2 statistics the
@@ -118,13 +126,15 @@ reconstruction.** Each ingredient is twin-identical:
   among units are negation-symmetric, so the offset statistics the
   box declares are twin-identical as well.
 
-With M4 black-boxed, the proof obligation for the sigma leg is
-exactly that its declared inputs are twin-identical -- and each is.
-The mechanism transports verbatim to 3x-1 and exhibits no
-sigma-variant reader. The classification is sound as a
-MECHANISM-LEVEL claim; whether the full argument's exceptional-set
-fine structure could host a sigma reader is not decided by this and
-is fenced in the statement (see
+With M4 black-boxed, what this proves is that each declared input
+is twin-identical as a marginal. Sigma-blindness at mechanism level
+needs more: a joint-invariance bridge, showing that every joint
+reader of the declared data commutes with negation, which neither
+this proof nor L571 (i) supplies. So the statement records
+sigma-blindness, and the mechanism's verbatim transport to 3x-1, as
+not proved. Whether the full argument's exceptional-set fine
+structure could host a sigma reader is not decided either, and is
+fenced in the statement (see
 [doors/sigma_variant_refinement/](../../../../../research/wall/wallb/d4_d5/tao_mechanism_l302/doors/sigma_variant_refinement/_index.md)).
 
 (Adjudication note: twin-identical declared inputs do not by
@@ -137,13 +147,17 @@ infinite-horizon bridge to the propagation core -- so the sigma leg's
 the card's verification record holds the counter-model and the
 surviving legs.)
 
-**Consequence for the door.** The strongest known measure-relaxed
-decrease consumes no sign-of-c content at mechanism level. Family
+**Consequence for the door.** Whether the strongest known
+measure-relaxed decrease consumes sign-of-c content at mechanism
+level is not proved here: its declared inputs are twin-identical as
+marginals, and the remaining step is the joint-invariance bridge
+(adjudication note above). Family
 discrimination enters only through the multiplier port
 sign(L_q - 2) = sign(q - 4) -- the same port that fuels the Terras
 instrument's budget arithmetic
 ([[theory/wall/wallb/d4_d5/L205_terras_instrument/_index|L205]]) and gf1's
-margin arithmetic (L174/L180). A sigma-variant refinement of the
-theorem, if one exists, must therefore read order-coupled value data
-absent from this reconstruction; residue-alphabet refinements
-collapse by the finite-depth affine collapse (L571 (i)).
+margin arithmetic (L174/L180). That a sigma-variant refinement of
+the theorem, if one exists, must read order-coupled value data
+absent from this reconstruction awaits the same bridge;
+residue-alphabet refinements collapse by the finite-depth affine
+collapse (L571 (i)), at finite depth with explicit windows only.

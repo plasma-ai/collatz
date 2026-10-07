@@ -70,9 +70,9 @@ statement: |
   M >= 4 constants are not claimed.
 status: proved
 tier: 0
-depends_on: [L312]
+depends_on: [L299, L300, L312]
 created: 2026-07-23T23:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:38:15Z
 ---
 
 # theory/wall/value_floors/L472_mean_lag_floor_cap3
@@ -165,7 +165,10 @@ for l = 2..20 with l = 3 the single exception; the four rationing
 compares run both routes; the deficit formula, tolls, and
 cross-cap compare are exact; and the in-vivo census on the
 documented battery pins the lag-2 exclusion and reports the
-realized control pair loud.
+realized control pair loud. On 2026-10-07 depends_on was completed
+from [L312] to [L299, L300, L312]: the proof consumes L299's cap-3
+ramp with its exceptional cell O_max(3) = 1 and L300's (9, 14)
+floor cell, both proved at tier 0.
 
 ## Roadmap
 

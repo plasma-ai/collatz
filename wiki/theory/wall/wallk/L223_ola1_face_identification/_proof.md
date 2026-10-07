@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:05:00Z
-updated: 2026-10-07T20:15:17Z
+updated: 2026-10-07T20:44:17Z
 ---
 
 # theory/wall/wallk/L223_ola1_face_identification/_proof
@@ -50,8 +50,9 @@ suffix chain v_t -> ... -> v_r = 1; its mod-3^r face at t = 0 is
 exactly L186's congruence. In the backward-tree formalism it is the
 tower identity (i) of L176 at root N = 1, cited corroboratively.)
 
-**Lemma 2 (annotation formula).** At every step t, rho_t is odd,
-D_t is even, and v_2(v_t + 1) = v_2(2^(S_t) + D_t).
+**Lemma 2 (annotation formula).** At every step t < r (so m >= 1;
+the anchor t = r has rho_r = 0), rho_t is odd, D_t is even, and
+v_2(v_t + 1) = v_2(2^(S_t) + D_t).
 
 *Proof.* Parity: rho_t has exactly one odd term (the split-off
 3^{m-1} 2^0; every later term carries a positive power of 2), so

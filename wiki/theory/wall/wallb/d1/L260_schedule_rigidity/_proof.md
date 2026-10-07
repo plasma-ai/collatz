@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:11:16Z
-updated: 2026-07-24T01:11:16Z
+updated: 2026-10-07T21:32:45Z
 ---
 
 # Proof of L260 (schedule rigidity)
@@ -53,13 +53,18 @@ T are injective affine maps with denominator 2). Hence the set of
 2-adic points realizing a fixed infinite word is a nested
 intersection of single residue classes mod 2^l — at most one point.
 
-**Uniqueness and realization.** x_w realizes w^inf: A_w fixes x_w,
-and parity-consistency of the fixed point with the letters of w
-follows from the same induction (each intermediate value's parity is
-forced by the branch used to build the composite); the machine legs
-check this to depth 26 on every census word. By the
-nested-intersection argument the realizer is unique in Z_2, so it IS
-x_w.
+**Uniqueness and realization.** T extends to Z_2 (parity is the
+residue mod 2), and the bijection argument above runs verbatim on
+2-adic points: a point's first l letters depend only on its residue
+mod 2^l. The residue classes realizing the length-l prefixes of
+w^inf are nonempty (by the bijection) and nested (agreement to l + 1
+implies agreement to l), so they meet in exactly one point y of Z_2,
+and y realizes w^inf. Since w^inf has period p, T^p(y) also realizes
+w^inf, so T^p(y) = y by that uniqueness. The first p letters of y are
+w, so T^p acts on y through the branches of w: T^p(y) = A_w(y). Hence
+A_w(y) = y, and y = x_w by the uniqueness of the fixed point. So x_w
+realizes w^inf and is its unique 2-adic realizer; the machine legs
+check the parity consistency to depth 26 on every census word.
 
 **Rigidity.** Let a positive-integer T-orbit have word eventually
 equal to w^inf, say from step s on. The tail integer x_s is a 2-adic

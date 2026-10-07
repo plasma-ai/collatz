@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-10-07T20:20:42Z
+updated: 2026-10-07T21:09:14Z
 ---
 
 # Proof
@@ -56,7 +56,8 @@ integer certificate term for term; every factor is positive, so the log and
 integer forms are equivalent. `E >= g >= 1` because the window opens at the
 even exit and contains the block's whole even gap. The tau-form follows from
 `O <= tau` (replacing `3^{3O}` by `3^{3·tau}`), and the 20:1 charging ratio
-is `5/c < 21` against `5/5 = 1`.
+is `20 < 5/c < 21` against `5/5 = 1` (`5/c > 20` iff `c < 1/4` iff
+`L3 > 19/12`, certificate `3^12 = 531441 > 524288 = 2^19`).
 
 **(c) The even-step budget.** On a divergent orbit the values tend to
 infinity and are pairwise distinct

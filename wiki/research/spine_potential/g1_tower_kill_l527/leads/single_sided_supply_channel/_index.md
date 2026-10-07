@@ -7,15 +7,15 @@ desc: |
   the sole surviving channel — a low landing from a high source —
   carries the kappa = 1 share-of-bit-length floor as its cost. Not a
   density law; the frequency question is the open object — answered
-  negatively for the display currency by L614's corollaries (under an
-  unadjudicated refuted-as-stated verdict), pointing to the integrality
-  lead.
+  negatively for the display currency on finite-prefix realizations by
+  L614's corollaries (restated in that reading after a refuted-as-stated
+  verdict), pointing to the integrality lead.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T06:40:00Z
-updated: 2026-10-07T20:55:23Z
+updated: 2026-10-07T22:13:25Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/single_sided_supply_channel
@@ -166,18 +166,24 @@ needs a currency that is not a multiplicity bound.
 
 The display currency's answer to item 1 is
 [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]], and it is
-negative as filed — its COROLLARIES 1 and 2 carry an ungraded independent
-refuted-as-stated verdict on their finite-prefix-to-integer transfer, not
-yet adjudicated, while its clauses (a)-(e) survived: an explicit word
-carries DIV\* and H1 — by L601 the
+negative on finite-prefix realizations only — its COROLLARIES 1 and 2 were
+found refuted as first stated on their finite-prefix-to-integer transfer
+and are restated in the finite-prefix reading, while its clauses (a)-(e)
+survived: an explicit word carries DIV\* and H1 — by L601 the
 complete positional content of the horn — while every realization's bank
-rises at every hop, with realizations above every floor, so no composition
-consuming only positional data plus DIV\*, H1 and the displayed
-L577/L578/L598/L600/L610/L612/L613 statements can force even one low
-landing (COROLLARY 1); and consuming the infinite tail is insufficient by
-itself for bank-level conclusions (COROLLARY 2 — the collapse of L600's
-trichotomy). The surviving address is seed-bitlength non-uniformity — the
-integrality of `ν(w)` — whose finite-window no-go and routing live on
+rises at every hop, with finite-prefix realizations above every floor, so
+no composition consuming only positional data plus DIV\*, H1 and the
+displayed L577/L578/L598/L600/L610/L612/L613 statements, with its landing
+index and floor fixed by the word's data, can force a low landing on those
+realizations (COROLLARY 1); and consuming the infinite tail only as
+positional truth of the word is insufficient for bank-level conclusions on
+finite-prefix realizations (COROLLARY 2, read against L600's trichotomy).
+Neither corollary claims anything about an integer orbit that itself
+carries DIV\* and H1. The exits from that class are reading the tail on
+the orbit itself (for this word, the integrality of `ν(w)`), a
+seed-dependent landing index or floor (seed-bitlength non-uniformity), or
+an additive global currency outside the displays; the integrality
+address's finite-window no-go and routing live on
 [[research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address/_index|the
 integrality-sole-address lead]].
 

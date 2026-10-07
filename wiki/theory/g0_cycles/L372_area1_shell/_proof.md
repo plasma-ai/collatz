@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:20:00Z
-updated: 2026-10-07T20:21:13Z
+updated: 2026-10-07T21:09:14Z
 ---
 
 # theory/g0_cycles/L372_area1_shell/_proof
@@ -57,8 +57,8 @@ rho(uv) = 3^{|v|} rho(u) + 2^{E(u)} rho(v) (split the defining sum
 at |u|). Applying this to the standard recursion gives the two-term
 Wronskian W_j = rho_j D_{j-1} - rho_{j-1} D_j: expanding both
 products by the recursion and telescoping the exponents yields
-W_j = -2^{p_{j-1} + p_{j-2}} W_{j-1}-type collapse with W_1 = -2,
-hence the closed form
+W_j = -2^{p_j - p_{j-2}} W_{j-1} = -2^{a_j p_{j-1}} W_{j-1} with
+W_1 = -2, hence the closed form
 
 rho_j D_{j-1} - rho_{j-1} D_j = (-1)^j 2^{p_j + p_{j-1} - 2}. (4)
 

@@ -41,7 +41,7 @@ statement: |
   over subsets S of the prime set and
   G_S = n_S SUM_{T subseteq S} (-1)^{|S-T|} m_T/n_T >= 0:
   |V_rho(r,m) - n^{r-1}/m| <= (1/m) SUM_{S nonempty}
-  (n/n_S)^{r-1} n_S G_S^{(r-1)/2} (k = 1 is the single-prime Lemma-B
+  (n/n_S)^{r-1} n_S G_S^{(r-1)/2} (k = 1 is the single-prime
   special case); (J2) SUM_{S nonempty} G_S^{(r-1)/2}/n_S^{r-2} < 1
   implies every residue class mod m is a complete-count value; the
   bound is sharp with exact rational equality at r = 3
@@ -50,7 +50,7 @@ status: proved
 tier: 0
 depends_on: [L375]
 created: 2026-07-24T12:20:00Z
-updated: 2026-10-07T20:20:32Z
+updated: 2026-10-07T20:43:16Z
 ---
 
 # theory/g0_cycles/L349_ccet_order_leverage
@@ -126,7 +126,11 @@ can kill outright, and which fibers are provably populated]].
 
 **Standing.** Recorded by its author (tier 0): proofs
 self-contained in [_proof.md](_proof.md), evidence green in both
-modes, awaiting an independent adversarial pass.
+modes, awaiting an independent adversarial pass. On 2026-10-07 the
+statement's Theorem J gloss was corrected from "the single-prime
+Lemma-B special case" to "the single-prime special case": no page
+this card or its proof cites locates a Lemma B, and the k = 1 reading
+is Theorem J itself with the one nonempty subset S = {p_1}.
 
 ## Roadmap
 

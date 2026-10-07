@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:40:00Z
-updated: 2026-10-07T20:17:55Z
+updated: 2026-10-07T20:45:33Z
 ---
 
 # theory/wall/chains/L215_vr2_rotation_kill/_proof
@@ -38,8 +38,8 @@ g_r^m == 1 (mod 3^{r+j}) iff v_3(m) >= j: the order of g_r modulo
 3^{r+j} is exactly 3^j.
 
 (ii) *Realization.* For c = +1, E = 2m: 2^E == 1 (mod 3), so
-v_0 = (2^E - 1)/3 is a positive integer, odd (2^E - 1 == 3
-mod 8 for E >= 2 gives (2^E - 1)/3 odd; E = 2 gives v_0 = 1), and
+v_0 = (2^E - 1)/3 is a positive integer, odd (2^E - 1 is odd,
+so (2^E - 1)/3 is odd; E = 2 gives v_0 = 1), and
 its whole charter block is 3 v_0 + 1 = 2^E -> 1 with full
 extraction e = E: the word is (E) and rho = 2^0 = 1 = bar_3(1).
 Likewise c = -1, E = 2m + 1: 2^E == -1 (mod 3),
@@ -85,14 +85,19 @@ identity, v_0 == 3^{-r} (2^E - c rho) mod 3^j, and (r, E, c) are
 class data). Fix a realized class: the largest constant floor valid
 on it is mu_c(r, E), attained by the minimizing chain, and any
 residue-reading floor is <= its value at the minimizer's residue, so
-the maximal valid VR3 family is exactly the mu table. Its
+the maximal valid VR3 floor is the minimum of rho - bar_3(r) per
+(class, residue mod 3^j), whose minimum over residues is the mu
+table: at the class grade the maximal valid VR3 family is exactly
+the mu table. Its
 sign-variance is the C2'b question -- Direction A settled by
 [[theory/wall/chains/L213_last_letter_shift/_index|L213]] Theorem S+, Direction B
 the terrain of [[theory/wall/chains/L216_direction_b_confinement/_index|L216]] --
-plus the per-residue refinement settled sharply by
-[[theory/wall/chains/L214_vr1_kill/_index|L214]] (relabeling off the corner, real
-failure on it, class-min grade open as posed). No further kill
-theorem is needed: VR3 IS the face-B object.
+plus the per-residue refinement, settled sharply by
+[[theory/wall/chains/L214_vr1_kill/_index|L214]] at 2-adic residues (relabeling off the corner, real
+failure on it, class-min grade open as posed); at residues mod 3^j
+L214 supplies only Corollary M3's affine relabeling. At the class
+grade no further kill theorem is needed: there VR3 IS the face-B
+object.
 
 **VR4 reduction.** A bracket floor reads v_0's size window together
 with residue data. Its value face transports across the sign pairing

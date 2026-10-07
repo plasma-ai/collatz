@@ -208,7 +208,8 @@ statement: |
   ### C1. Consecutive-pd and arbitrary endpoint bridge forms
 
   Let `u = b/a` be in lowest terms with `a, b` positive odd, `a != b`,
-  and put `B = max(b_1, b_2)`.  The import interface is exactly (A.4):
+  let `b_1, b_2 >= 1`, and put `B = max(b_1, b_2)`.  The import
+  interface is exactly (A.4):
 
       |b_1 log 3 - b_2 log 2 - log(b/a)| > (eB)^{-C_M},
       C_M = C_A log 3 log 2 max(log M, 0.16),                       (I.1)
@@ -322,7 +323,8 @@ statement: |
      L579(i).
 
   The common Collatz sign-site is the `+1`: it creates the positive odd
-  Mersenne carry `c'`, which makes the endpoint form nonzero.  No
+  carry `c'` (the Mersenne number `2^g - 1` on a single hop, L579's
+  type), which makes the endpoint form nonzero.  No
   off-fiber selection and no per-hop error accounting is used.
 
   ## Sources and provenance
@@ -352,7 +354,7 @@ status: proved
 tier: 0
 depends_on: [L381, L328]
 created: 2026-07-30T02:40:00Z
-updated: 2026-10-07T16:45:18Z
+updated: 2026-10-07T21:09:09Z
 ---
 
 # theory/g1_tower/L591_linear_forms_import_row
@@ -439,7 +441,14 @@ report, grade or verification record of either pass is retained in this
 repository, so they confer no tier. The frontmatter carries the
 statement's real consumption: L381's pair ledger,
 consumed in degenerate-ledger item 3, and L328's `u = 1` slice, cited in
-degenerate-ledger item 1. No novelty assertion is made.
+degenerate-ledger item 1. No novelty assertion is made. On 2026-10-07 the
+statement's C1 hypotheses were corrected from "`a, b` positive odd, `a != b`"
+to the same with `b_1, b_2 >= 1` added, the hypothesis `r, s >= 1` that (A.4)
+carries in the same statement. On 2026-10-07 the statement's closing sentence
+was corrected from "the positive odd Mersenne carry `c'`" to "the positive odd
+carry `c'` (the Mersenne number `2^g - 1` on a single hop, L579's type)", since
+L381's carry ledger (`_proof.md`, Lemma D2(iv)) makes `c'` a sum of
+3-power-times-2-power terms that is Mersenne only on a single hop.
 
 ## Roadmap
 

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:21:06Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/doors
@@ -18,10 +18,10 @@ updated: 2026-10-07T21:23:57Z
 [[research/g2_divergence/ks_mass_closing_composite_l565/doors/composed_write_up/_index|composed_write_up/]]: Open door (gap G1, L565's hypothesis (1)): the window-to-run-to-mass
 bookkeeping (visit cap + dwell charge + the L330/L343 ledger) has
 never been written as ONE argument or verified as such. L536--L539
-stand separately at tier 0, and L565's re-scoped statement consumes
-none of them. Closing it needs the same orbit-run-decomposition
-object the earlier record's kernel spine identified, the door's
-retained non-ledger consumer.
+stand separately as open rows, quoted with no proof in this tree,
+and L565's re-scoped statement consumes none of them. Closing it
+needs the same orbit-run-decomposition object the earlier record's
+kernel spine identified, the door's retained non-ledger consumer.
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope/_index|lemma_st_scope/]]: Open door (gap G3, L565's hypothesis (2)(i) scope, re-scoped):
 Lemma ST -- the per-window dwell charge, said to be stated for

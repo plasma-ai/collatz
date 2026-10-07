@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:22:19Z
-updated: 2026-07-23T21:22:19Z
+updated: 2026-10-07T21:55:11Z
 ---
 
 # Proof of L234 (the wall datum is a point)
@@ -142,8 +142,9 @@ statement in two charts.
 
 ## 5. Calibration in point coordinates
 
-Two closed forms tie the coordinate to the solved sign-deviation cell
-geography (L50) without any new claim on that data:
+Two closed forms tie the coordinate to the sign-deviation cell geography
+that L50 records (its order arithmetic, clause (3), is proved there; its
+cells, clause (2), are open) without any new claim on that data:
 
 - **First-cell law.** For j = 1..6 the first deviation cell in
   column j sits at level l = ord_{2^j}(3) = 1, 2, 2, 4, 8, 16. In

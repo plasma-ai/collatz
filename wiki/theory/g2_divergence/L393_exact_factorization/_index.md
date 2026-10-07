@@ -76,7 +76,7 @@ depends_on:
   - L346
   - L535
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T20:25:21Z
+updated: 2026-10-07T21:44:18Z
 ---
 
 # theory/g2_divergence/L393_exact_factorization
@@ -159,11 +159,11 @@ factored exactly into the two kills the face's program attacks, with
 the direction question answered]].
 
 **Current standing.** Recorded by its author in this corpus; row
-tier 0. Clauses (a)+(b) carry a tier-1 fragment warrant, the owner's
-grade on two independent fresh-context cycles cited by date in
-the verification record below; clauses (c) and (d) have no
-independent verification, and since the ledger's single tier column
-prices the whole statement, they hold the row at 0. Clause (d)'s
+tier 0. Clauses (a)+(b), as repaired, survived two independent
+fresh-context cycles with verdict refutation-failed (the verification
+record below), but neither cycle was graded by a grader distinct from
+author and reviewer, so they warrant no tier; clauses (c) and (d) have
+no independent verification. Clause (d)'s
 standing is also conditional and stated so: its cone includes the
 corridor weld
 [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], open since
@@ -193,9 +193,7 @@ both records under `evidence/verify/` read as the sole substantive
 premise of (a)+(b), were rewritten to record that L683 supplies the
 reciprocal-sum floor and that L325(e) composes with it to exclude the
 tame face; L325's statement, proof, evidence and tier were unchanged by
-that rewrite. On 2026-09-17 this card's Current standing paragraph was
-rewritten to record the tier-1 fragment warrant of clauses (a)+(b) and
-that clauses (c)+(d) hold the row at tier 0, the Significance paragraph
+that rewrite. On 2026-09-17 the Significance paragraph was rewritten
 to read clause (d) as a second route to the floor beside L683, and the
 post-L683 reading and the scope paragraph to record that L683 with
 L325(e) and clause (a) empties both factorization cells, a contextual
@@ -218,8 +216,8 @@ kill(DIV) used in (a) and the whole-side reading identified by (b) hold
 on that chain of one kernel-checked tier-0 row and one tier-1 row. L683
 read through the factorization (a) also yields kill(FD): the
 (R_p -> infinity, divergent-sum) cell is empty. That reading rests on
-L683 (tier 0, kernel-checked) and clause (a)'s fragment warrant (see the
-verification record); it takes no tier from this row and, like the
+L683 (tier 0, kernel-checked) and clause (a)'s partition logic, an
+author-recorded step (see the verification record); it takes no tier from this row and, like the
 DIV-face composition recorded on the research side
 ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]),
 has no claim card of its own. These contextual consequences do not
@@ -241,7 +239,7 @@ definition (repair shape 1) was a source-text dependency audit over
 the eight in-area consumers, not a whole-statement verification of any
 consumer.
 
-**Verification record (clauses (a)+(b), the owner's grade).** The
+**Verification record (clauses (a)+(b)).** The
 REPAIRED statement of clauses (a)+(b) has survived TWO independent
 fresh-context adversarial cycles: the batch fresh-context
 verification whose subject 1 was this statement (report of record filed on
@@ -254,11 +252,11 @@ harness, git-archive isolation, blind to the first cycle; verdict
 REFUTATION-FAILED on the complete bounded repaired (a)+(b)
 statement; report of record filed on 2026-07-30T19:55:18Z, readable copy
 `evidence/verify/assets/regrade_report.md` on the same
-home). The tier-1 warrant for clauses (a)+(b) therefore stands on
-this tree with both verdicts cited. The ROW's tier is held at 0 solely
-by clauses (c) and (d), which carry no independent verification — the
-ledger's single tier column prices the whole statement, and this card
-never claims above it. Clauses (a)+(b) carry landed kernel content
+home). Neither cycle was graded by a grader distinct from author and
+reviewer, and no grade or decision record is retained (the regrade
+report asserts no tier), so the two verdicts warrant no tier for
+clauses (a)+(b). Clauses (c) and (d) carry no independent
+verification. The row is author-recorded (tier 0). Clauses (a)+(b) carry landed kernel content
 (three plain-namespace modules at
 `lean/Collatz/G2Divergence/L393_ExactFactorization/`, zero claim
 surface, no `lean:` pin by design — a `Collatz.L393.*` triple would be
@@ -298,12 +296,12 @@ door.
 - [x] The REPAIRED (a)+(b) statement survived two further independent
   fresh-context cycles (the batch verification reporting on
   2026-07-30T18:52:59Z; the separate regrade reporting on
-  2026-07-30T19:55:18Z, refutation-failed, disjoint harness) — the tier-1
-  warrant for (a)+(b) stands on the tree; see the verification record. The
-  row's tier is held at 0 by (c)+(d) alone.
-- [ ] Tier 0: clauses (c) and (d) have no independent fresh-context
-  adversarial verification — the one remaining bar between this row
-  and tier 1.
+  2026-07-30T19:55:18Z, refutation-failed, disjoint harness), but
+  neither cycle was graded, so they warrant no tier; see the
+  verification record.
+- [ ] Tier 0: a tier for the row needs a graded tier-1 review of the
+  whole statement; clauses (c) and (d) have had no independent
+  fresh-context adversarial verification.
 
 **Next:**
 
@@ -311,9 +309,8 @@ door.
    one closure would give the floor a second route beside L683
    (tier 0, kernel-checked), screened first against the Proposition-U law.
 2. Adversarial verification of L535 and clause (d)'s composition.
-3. Adversarial verification of clause (c) -- (a)+(b) already hold
-   their fragment warrant (see the verification record); (c) and
-   (d) are the two clauses holding the row at tier 0.
+3. Adversarial verification of clause (c), and a graded tier-1
+   review of the whole statement (see the verification record).
 
 ## Research
 

@@ -11,9 +11,14 @@ id: L689
 statement: |
   Map convention: `C(n)=3n+1` for odd `n` and `C(n)=n/2` for even `n`;
   `T(x)=(3x+1)/2` for odd `x` and `T(x)=x/2` for even `x`, on
-  `Z_{>=1}`; a parity word records parity before each T-step. With
-  `L526TapeForm`, `DivStarTapeForm`, `TIF*_min`, and `L528TapeForm` the
-  tape predicates defined in L601, the charter statement
+  `Z_{>=1}`; a parity word records parity before each T-step. Use the
+  tape predicates of L601's kernel namespace `Collatz.L601`:
+  `L526TapeForm` says that every periodic word (some period `p >= 1`)
+  whose seed is a positive integer `n` has `n = 1` or `n = 2`;
+  `DivStarTapeForm` says that every DIV* word has a seed with infinitely
+  many nonzero binary digits; `TIF*_min` says this for every H1 word,
+  with no DIV* hypothesis; and `L528TapeForm` says that every DIV* word
+  with finite-support seed satisfies H1. Then the charter statement
   `CollatzConjectureC` that every positive C-orbit reaches 1 is equivalent to
   `L526TapeForm AND DivStarTapeForm`. Equivalently, it is equivalent to
   the split conjunction
@@ -25,7 +30,7 @@ tier: 0
 lean:
 depends_on: [L315, L526, L527, L528, L529, L601]
 created: 2026-07-31T03:30:00Z
-updated: 2026-10-07T20:03:03Z
+updated: 2026-10-07T20:38:16Z
 ---
 
 # theory/spine_potential/L689_tape_form_conjecture
@@ -104,6 +109,11 @@ L601's namespace — no claim-surface declaration of this card's own exists,
 so the ledger row's lean cell is deliberately empty (a lean cell certifies
 a claim triple, never a pointer into another claim's namespace). Both displayed card statements await
 non-author whole-statement fidelity audit against their Lean declarations.
+On 2026-10-07 the statement's predicate clause was corrected from "the
+tape predicates defined in L601" to the tape predicates of L601's kernel
+namespace `Collatz.L601`, each defined in prose as its declaration in
+`lean/Collatz/G1Tower/L601_TapeInfinitudeForm/Minimal.lean` states it,
+since the L601 card defines none of the four by these names.
 
 ## Roadmap
 

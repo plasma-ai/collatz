@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:00:00Z
-updated: 2026-07-24T02:00:00Z
+updated: 2026-10-07T21:17:52Z
 ---
 
 # Proof of L298 (the floor word)
@@ -104,8 +104,11 @@ inherits FR2's exception horizon throughout. QED
 
 **What the proof does not do.** It does not exhibit -- or exclude --
 an integral orbit realizing any funded floor segment (the
-realization fence); it does not characterize the non-tight words it
-counts; and it computes no alive/count data beyond N = 45. The
+realization fence; L295's realized-witness addendum exhibits five
+engineered integers realizing one at (19, 30) on W*(19), and whether a
+divergent tail can walk the funded M = 2 corridor stays open); it does
+not characterize the non-tight words it counts; and it computes no
+alive/count data beyond N = 45. The
 connection the periodicity opens -- the floor word as a periodic
 schedule meeting the periodic-core sign theory -- is the
 schedule-cycle bridge

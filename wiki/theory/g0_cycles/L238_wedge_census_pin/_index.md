@@ -37,9 +37,10 @@ statement: |
   enumeration-certified: per-cell closure of the wedge is
   non-terminating without a size bound capping m). The m = 92 row is
   exactly seven cells, every K = q_43 plus a small combination of
-  one-sided best approximants (upper-side denominators q_37 =
-  4640282259296926456, q_39 = 27444133206411171953, q_40 =
-  50247984153525417450, q_41 of delta): K = 205632218873398596256
+  one-sided best approximants (upper-side convergent denominators
+  q_37 = 4640282259296926456, q_39 = 27444133206411171953, q_41 of
+  delta, and the lower-side q_40 = 50247984153525417450, which
+  enters only in q_43+q_40+q_37): K = 205632218873398596256
   (q_43), 210272501132695522712 (q_43+q_37), 233076352079809768209
   (q_43+q_39 = 3 q_41), 237716634339106694665 (q_43+q_39+q_37),
   260520485286220940162 (q_43+q_40+q_37), 283324336233335185659
@@ -59,7 +60,7 @@ status: proved
 tier: 0
 depends_on: [L119]
 created: 2026-07-24T07:13:07Z
-updated: 2026-10-07T20:18:58Z
+updated: 2026-10-07T20:40:54Z
 ---
 
 # theory/g0_cycles/L238_wedge_census_pin
@@ -135,7 +136,12 @@ plus a range argument, while the 101..105 rows are printed-statement
 grade only; the SdW Lemma-7 bands and the ceiling are printed
 formulas evaluated as certified intervals. The ceiling uses the
 conservative upper endpoint, so the census is a superset near the
-ceiling — cells may die, none are missing.
+ceiling — cells may die, none are missing. On 2026-10-07 the
+statement's m = 92 gloss was corrected from calling q_37, q_39,
+q_40, q_41 all upper-side denominators to naming q_37, q_39, q_41
+upper-side and q_40 lower-side, per the continued fraction of delta
+(p_40/q_40 = 79641170620168673833/50247984153525417450 < delta); the
+seven K values are unchanged.
 
 The enumeration itself is certified-complete mathematics: the D1
 fuzz-budget certificate ties the proxy error to the spent window

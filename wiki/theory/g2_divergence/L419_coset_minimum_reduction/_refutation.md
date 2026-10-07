@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T12:52:50Z
-updated: 2026-10-07T20:24:37Z
+updated: 2026-10-07T22:11:43Z
 ---
 
 # theory/g2_divergence/L419_coset_minimum_reduction/_refutation
@@ -24,9 +24,10 @@ this corpus; this includes the kernel exact aggregate and pricing law.
 That is a predicate about this repository's claim ledger, so one live
 counter-claim is enough to refute it. The current tree supplies:
 
-- The kernel exact aggregate and pricing law is filed as [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]], at tier 0.
+- The kernel exact aggregate and pricing law is filed as [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]], an open claim.
 
-That claim stands at tier 0. Therefore the predicate is false.
+That claim has a live claim card, though its row is open, quoted with no
+proof in this tree. Therefore the predicate is false.
 
 ## Scope of the refutation
 

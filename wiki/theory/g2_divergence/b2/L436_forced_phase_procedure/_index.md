@@ -29,22 +29,27 @@ statement: |
   and v3(2 q(z) - 1) <= 0, then no (theta, beta) with unit beta
   satisfies Ax4 for T_b at all (the criterion is independent of
   beta). (II, two decided instances) For j = 2 with offsets
-  (b1, b3) = (1, 5) and (b1, b3) = (1, 7): NO pair (theta, beta)
-  satisfies Ax4, exotic phases included. Certificates: for (1, 5),
+  (b1, b3) = (1, 5), a Level-M member, and (b1, b3) = (1, 7), a map
+  of the same form that fails L33's (Nd) (its odd residues 3 and 5
+  mod 8 both map to 0 mod 4) and so lies outside Level M, to which
+  the argument of (I) applies verbatim since it uses only Ax4's
+  clauses and the map's form: NO pair (theta, beta) satisfies Ax4's
+  clauses, exotic phases included. Certificates: for (1, 5),
   the cycle {1, 2} forces q(1) = 1 and the chain
   2, 4, 8, 5, 10, 20, 13 forces q = id up to 13; the genuine odd
   edge 7 -> 13 has v3(2 * 13 - 1) = v3(25) = 0. For (1, 7), the
   chain through 32 forces q(19) = 21 and q(38) = 42; the genuine odd
   edge 25 -> 38 has v3(2 * 42 - 1) = v3(83) = 0. [map: Level-M
-  abstract members per L33, shortcut normalization; nothing here
-  asserts anything about the charter map C]
+  abstract members per L33 and the (1, 7) map of their form,
+  shortcut normalization; nothing here asserts anything about the
+  charter map C]
 status: proved
 tier: 0
 depends_on:
   - L433
   - L33
 created: 2026-07-23T22:14:27Z
-updated: 2026-10-07T20:13:50Z
+updated: 2026-10-07T20:42:36Z
 ---
 
 # theory/g2_divergence/b2/L436_forced_phase_procedure
@@ -163,12 +168,12 @@ finding (no positive control in the filed evidence) is supplied by
 the review's harness, retained verbatim under
 [[theory/g2_divergence/b2/L436_forced_phase_procedure/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg without a report or grade; it confers no tier.
-Correction noted 2026-10-07: the menu (b1, b3) = (1, 7) fails L33's
-(Nd) at j = 2 -- the odd residues 3 and 5 mod 8 both map to 0 mod 4,
-as (Nd) at j = 2 needs b1 == b3 mod 4 -- so it is not a Level-M member,
-and the statement's framing of it as one is left for adjudication.
-Its Ax4 refutation stands as a statement about the map, since Part I
-uses only Ax4's clauses and the map's form; (1, 5) satisfies (Nd).
+On 2026-10-07 the statement's Part II was corrected from treating
+(b1, b3) = (1, 7) as a Level-M member to stating it as a map of the
+same form outside Level M, refuted on Ax4's clauses by the argument of
+Part I, which uses only those clauses and the map's form (source: L33's
+(Nd) clause, which at j = 2 needs b1 == b3 mod 4; for (1, 7) the odd
+residues 3 and 5 mod 8 both map to 0 mod 4); (1, 5) satisfies (Nd).
 
 ## Roadmap
 

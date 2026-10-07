@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-10-07T20:29:29Z
+updated: 2026-10-07T22:21:06Z
 ---
 
 # theory/wall/wallb/d2_d3
@@ -53,11 +53,12 @@ exists. Proved; map: T, q = 3.
 
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index|L199_depth_budget_law/]]: L199 (depth-budget law):
 for every k, d >= 0, x mod 2^(k+d) |-> (k-window parity word,
-T^k(x) mod 2^d) is a bijection, so a class guaranteeing a length-k
-word plus endpoint congruence mod 2^d meets every block iff
-k + d <= n - 1; past the boundary at most one sporadic member per
-scale. At the c = 1 horizon the budget is zero: L167's jump
-directions are class-unrealizable. Map: T, q = 3.
+T^k(x) mod 2^d) is a bijection, so every class mod 2^(k+d) meets
+every block iff k + d <= n - 1. At the c = 1 horizon no class of
+modulus <= 2^(n-1) forces endpoint depth >= 1, while single classes
+past the boundary force depth growing with the scale; horizon
+deep-enders of every depth exist. Whether L167's P7 fails at c = 1
+is open. Map: T, q = 3.
 
 [[theory/wall/wallb/d2_d3/L200_beyond_horizon/_index|L200_beyond_horizon/]]: L200 (beyond-horizon c > 1, parked): at c = 2 the window
 k0 = floor(2 log2 x) exceeds every guaranteed-population residue
@@ -132,8 +133,9 @@ classes; the pure-alpha row is asserted only on one fixed class
 (in particular t == 3 mod 4). The necessary cone is nonempty,
 so the registered class-family closure does not transport to the
 horizon. Parts (i)--(ii) are self-contained; part (iii) consumes
-L198 (tier 0) and L199 (tier 1), so its dependency audit is dual
-and no tier lift is filed. Map: T, q = 3.
+L198 and L199, both tier 0, and the class-unrealizability it
+cites from L199 is open there, so no tier lift is filed. Map: T,
+q = 3.
 
 [[theory/wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559_chain_ledger_repair/]]: L559 (quantifier-honest successor to L246): horizon-window
 validity telescopes along composable shortcut-map hop chains.
@@ -228,9 +230,10 @@ degraded but sufficient. Growth at the natural scale (c = 1)
 escapes the fixed-template kill and is exposed to the chain kill
 at the same moment, dead conditionally on H_Fa: the
 climb gain k(log2 3 - 1) is paid only by zeroing the Archimedean
-atom (alpha = 0 forced on L558's fixed JUMP_X1 class — the
-fixed-template cone provably cannot close through class families
-there, by L199's depth-budget law), and alpha = 0 leaves a pure
+atom (alpha = 0 forced on L558's fixed JUMP_X1 class — whether the
+fixed-template cone can close through class families there is open,
+since L199's depth-budget law zeroes the budget of every-class
+families only), and alpha = 0 leaves a pure
 2-adic/congruence functional that composed windows telescope to
 death — hop chains with both ends congruent to 2 mod 4 force
 r\*delta <= osc(gamma) (L559); H_Fa would supply such chains at

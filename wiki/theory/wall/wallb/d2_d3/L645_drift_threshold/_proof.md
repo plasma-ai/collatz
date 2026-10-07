@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T11:30:29Z
-updated: 2026-07-31T19:18:39Z
+updated: 2026-10-07T20:42:02Z
 ---
 
 # theory/wall/wallb/d2_d3/L645_drift_threshold/_proof
@@ -74,7 +74,7 @@ convenient form.
 
 **(T2)** `3 * 2^(bitlen(y_j)-2) = 2^(e_j) * 3 * 2^(beta_j-2) =
 2^(e_j) B_j`, so `m(y_j) = y_j - 2^(e_j) B_j = 2^(e_j)(x_j - B_j) +
-delta_j = 2^(e_j)(m_j + eta_j)`. Valid at every epoch.
+2^(e_j) eta_j = 2^(e_j)(m_j + eta_j)`. Valid at every epoch.
 
 **(T3)** By the cut, `deep(x_j)` iff `m_j <= 0` and `deep(y_j)` iff
 `m(y_j) <= 0`, which by T2 is `m_j + eta_j <= 0`. Exactly one of the
@@ -118,7 +118,7 @@ equal-drop exponent ledger on the agreed prefix gives
 `e_{i+1} = e_i + b_i >= e_i`, and `e_0 = 2l >= 2`, so every
 recurrence term `1 - 2^(-e_i)` is positive and `eta_i > 0`
 throughout; but `G_k = 0` gives
-`zeta_j = sum_{k=0}^{j-1}(2/3)^(k+1) = 1 - (2/3)^j < 1`,
+`zeta_j = sum_{k=0}^{j-1} 2^k/3^(k+1) = 1 - (2/3)^j < 1`,
 contradicting the positive-arm strict threshold (T4 + T5). For the
 crossing statement: on an agreed transition `eta_j < 1` gives
 `eta_{j+1} < (2^(a_j+1) + 1)/3`, and `(2^(a+1)+1)/3 <= 1` iff

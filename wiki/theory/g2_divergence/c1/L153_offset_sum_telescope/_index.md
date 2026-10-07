@@ -62,7 +62,7 @@ tier: 0
 lean: Collatz.L153.claim
 depends_on: [L152, L133, L25]
 created: 2026-07-23T21:30:00Z
-updated: 2026-10-07T20:02:51Z
+updated: 2026-10-07T20:38:14Z
 ---
 
 # theory/g2_divergence/c1/L153_offset_sum_telescope
@@ -250,7 +250,12 @@ named declaration omits, which the Standing prose denies exist. Nothing in
 the mapping table, ProbeB, or the findings could only have come from the
 body sections" -- and the record's filing page states the ruling. The
 search box in the evidence is machine evidence, not part of the packaged
-claim.
+claim. On 2026-10-07 the proof's remark (S2) was completed: it asserted
+that a chain is extendable iff its endpoint is fertile but argued only
+that a sterile endpoint has no successor, and it now argues the converse
+by the residue of the endpoint mod 3 (the four cases rechecked in
+section 4 of `evidence/verify/statement_fidelity/grade.md`); the
+statement is unchanged.
 
 ## Roadmap
 

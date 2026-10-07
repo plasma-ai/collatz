@@ -46,7 +46,7 @@ status: proved
 tier: 0
 depends_on: [L320, L346]
 created: 2026-07-24T01:50:00Z
-updated: 2026-10-07T20:28:05Z
+updated: 2026-10-07T21:08:50Z
 ---
 
 # theory/g2_divergence/z/L362_zk_fence_sentence
@@ -201,7 +201,11 @@ complementary and lives at
 proof there; M1 remains that route's single named hypothesis for the canonical
 core). M3-a's growth clause is BYPASSED by this composition, not solved -- the
 [[research/g2_divergence/z/zk_fence_sentence_l362/doors/m3_bypass_receipt/_index|m3_bypass_receipt]]
-door records exactly what was bypassed and where its open legs live.
+door records exactly what was bypassed and where its open legs live. On
+2026-10-07 the proof's plus-side Case (b) was corrected from justifying "a
+non-divergent positive orbit is bounded, since it is bounded below by 1" to "an
+orbit in [1, infinity) that does not tend to +infinity revisits some [1, M]
+infinitely often", which is P2's hypothesis; the conclusion is unchanged.
 
 Author-recorded (tier 0): no independent verification record (subject
 revision, paths, verdict, grade) is retained under `evidence/verify/`.

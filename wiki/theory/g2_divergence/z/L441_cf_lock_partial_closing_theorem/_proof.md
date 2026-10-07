@@ -9,7 +9,7 @@ desc: |
   the zero window feeding the wall's chained defect floor at zero
   defects; and the exact residual (R-a)/(R-b) derivations.
 created: 2026-07-24T01:05:00Z
-updated: 2026-10-07T20:31:13Z
+updated: 2026-10-07T21:08:39Z
 ---
 
 # theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_proof
@@ -293,9 +293,17 @@ beta + gamma), gamma in [0,1) (gamma = 0 is canonical; every tail of a member is
 a member, so "all intercepts" subsumes "all orbit tails"). The missing
 statement: for every gamma and every certified supercritical rung, SOME rotation
 of the rung profile has defect count <= F0 + 2(L+1)^2/(h h') on [0, L), with an
-absolute constant F0. If (R-b) holds, the pin at d <= F0 kills every W_gamma at
-every scale served by availability, and the canonical face closes in full
-conditional on (R-a). The lemma is three-distance-shaped; classical machinery
+absolute constant F0. If (R-b) holds, set d* = floor(F0 + 2(L+1)^2/(h h')) and
+suppose an integral T-orbit with all window values <= 2^{b0} realizes
+W_gamma[0 : L). The pin of section 3 at the rotation (R-b) supplies, with its
+actual defect count d <= d* and X = 2^{b0}, gives 2^{L-d} <= (D 2^{b0} +
+c_max)^{d+1}; since D 2^{b0} + c_max >= 2, the left side does not increase and
+the right side does not decrease as d rises to d*, so 2^{L-d*} <= (D 2^{b0} +
+c_max)^{d*+1}. Hence W_gamma is killed at every scale b0 for which some L
+satisfies 2^{L-d*} > (D 2^{b0} + c_max)^{d*+1}. This is not (R-a)'s d = 0
+availability: d* grows quadratically in L, so the kill is not shown at every
+scale (R-a) serves, and the canonical face is not shown to close in full on
+(R-a) alone. The lemma is three-distance-shaped; classical machinery
 exists in the literature but is NOT consumed here (fence). Battery evidence and
 the exact open shape live on the
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_b_uniform_intercept_timing/_index|r_b_uniform_intercept_timing]]

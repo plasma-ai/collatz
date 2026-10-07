@@ -45,14 +45,17 @@ statement: |
   (c) VERDICT: a slope-faithful deformation drives the connection
   modulus strictly below the certified floor, so the modulus is
   ANNIHILABLE within the slope-faithful class -- interpolation
-  decoration, not an invariant of the integer data. The one
-  semi-global smooth invariant produced by the extension's
-  connection is thereby dead as integer-data content: smooth-level
-  rigidity of slope-faithful extensions sees exactly
-  sign(2^A - 3^m) and nothing more, and any route that would mine
-  the connection modulus for residue data beyond that sign (in
-  particular a Baker-bridge residue branch) is closed at this
-  criterion. SCOPE FENCE (per
+  decoration, not an invariant of the integer data. The
+  connection modulus on [-1, 0] is thereby dead as integer-data
+  content, and any route that would mine the connection modulus
+  for residue data beyond sign(2^A - 3^m) (in particular a
+  Baker-bridge residue branch) is closed at this criterion.
+  INTERPRETATION, not certified: with the Koenigs collapse of local
+  data to the multipliers, this reads as smooth-level rigidity of
+  slope-faithful extensions seeing exactly sign(2^A - 3^m) and
+  nothing more; the "nothing more" rests on the connection modulus
+  being the only semi-global candidate, an enumeration _proof.md
+  section (c) argues but does not prove. SCOPE FENCE (per
   [[theory/wall/smooth_flow/L177_flow_embedding_criterion/_index|L177]]):
   osc(E_h*) <= U with U > 0 leaves the sign of osc(E_h*) undecided
   -- embeddability of f_h* itself is neither claimed nor needed;
@@ -66,7 +69,7 @@ depends_on:
   - L171
   - L177
 created: 2026-07-23T22:50:00Z
-updated: 2026-10-07T20:21:11Z
+updated: 2026-10-07T20:39:11Z
 ---
 
 # theory/wall/smooth_flow/L178_stage2_annihilation_test
@@ -176,7 +179,14 @@ evidence page). The constructive protocol that CHOSE h* (projection
 of an exact annihilating vector field onto quadratic truncations)
 is recorded in _proof.md for comprehension; none of its numerics
 enters the certificate -- the theorem consumes only the frozen
-exact dyadic coefficients.
+exact dyadic coefficients. On 2026-10-07 the statement's verdict (c) was
+corrected from asserting "smooth-level rigidity of slope-faithful extensions
+sees exactly sign(2^A - 3^m) and nothing more" to the certified "the
+connection modulus on [-1, 0] is not integer-data content", with the
+"nothing more" sentence marked as interpretation: the certificate proves
+only that this modulus deforms below L171's floor, and the enumeration of
+candidate invariants in _proof.md section (c) is framing (_proof.md "What
+is and is not claimed" certifies (0), (a), (b) only); this weakens (c).
 
 ## Roadmap
 

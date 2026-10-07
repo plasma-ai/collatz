@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-10-07T20:29:29Z
+updated: 2026-10-07T22:08:35Z
 ---
 
 # theory/g1_tower
@@ -350,12 +350,16 @@ Conditional on the repaired L580(b)/L611/L612 carriers. Prices the
 rank-1 door's supply-lane census currency. Map: T.
 
 [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614_supply_side_positional_saturation/]]: L614 (supply-side positional saturation): an explicit anchor word with
-DIV* and H1 whose bank rises at EVERY hop for EVERY mantissa, so no
-instrument reading only positional data plus DIV*, H1 and the displayed
-L577/L578/L598/L600/L610/L612/L613 statements can force a low bank
-landing. Closes route (i) of L600's trichotomy for bank-level
-conclusions, leaving the seed-bitlength route as the only survivor.
-A no-go; bounds nothing, kills a proof class. Map: T.
+DIV* and H1 whose bank rises at EVERY hop for EVERY mantissa, with
+finite-prefix realizations above every floor, so no instrument whose
+bank conclusion at a fixed index is fixed by positional data, DIV*, H1
+and the displayed L577/L578/L598/L600/L610/L612/L613 statements can
+force a low bank on those realizations; route (i) of L600's
+trichotomy, consumed only as positional truth of the word, is
+insufficient there. A no-go; bounds nothing, kills a proof class. The
+corollaries were restated in this finite-prefix reading on 2026-10-07,
+after an ungraded reviewer verdict found them refuted as first stated;
+(a)-(e) survive. Map: T.
 
 [[theory/g1_tower/L696_doubling_ladder_mahler_class/_index|L696_doubling_ladder_mahler_class/]]: L696 (the doubled-pair Mahler class): every constant-gap word
 W_{D,g}=product_m(1^(D2^m)0^g)^2 is aperiodic, H1-TENDING,

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T21:35:04Z
 ---
 
 # theory/g0_cycles/L167_marf_no_decrease_certificate/_proof
@@ -163,10 +163,25 @@ for window-length-tuned forms such as u = c(x + 2^K): on JUMP_X1
 every legal start has u(x_0) = c 2^K 2^t (2w+1), so the read is
 t-deep on the entire family -- the exclusion region contains every
 legal jump target and no generic target exists; the linear program
-then loses C3 for such U. The theorem nevertheless survives for
-scale-tuned forms via a per-form family augmentation: an explicit
-fifth family (an even-entry family in the style of EVEN3X1 below)
-restores B1 <= 0, and the combination closes as before. For
+then loses C3 for such U: JUMP_X1 realizes e_(x+1) - e_u in place
+of e_(x+1) (D_u = -(K + t)), so C3 weakens to B1 - Bt <= 0, with Bt
+the sum of beta_u over the forms c(x + 2^K) (all read alike). The
+theorem nevertheless survives for scale-tuned forms via a per-form
+family augmentation, an even-entry fifth family in the style of
+EVEN3X1 below: x_0 = 2^K y with y = 2^K (2^(T-K) s - 1), s odd and
+T > 2K + m. Its K steps are even (nu2(x_0) = 2K) and end at y;
+u(x_0) = c 2^K (2^T s - 2^K + 1) has depth K and u(y) = c 2^T s has
+depth T, so D_u = T - K grows with T, while nu2(x) falls from 2K to
+K, the other U_PRIMARY reads are 0 at both even endpoints, and the
+endpoint classes are fixed (x_0 = -2^(2K) mod 2^(K+T),
+y = -2^K mod 2^T). P7 then gives C5: Bt <= 0, and C5 plus the
+weakened C3 restores B1 <= 0; the combination closes as before with
+C5 weighted K (1 in the K = 1 compound). The four standard families
+and EVEN3X1 read the c(x + 2^K) forms at constant depth once
+t > 2K. The fifth family needs the remaining forms of U not to
+vanish 2-adically at -2^(2K) or -2^K, a finite exclusion like the
+genericity one (a form vanishing there is itself tuned to the window
+length); U_PRIMARY meets it at every K >= 1. For
 U_PRIMARY = {x, x+1, x-1, x+3, 3x+1} and K >= 2 the standard
 constructions are already generic (mechanically verified).
 
@@ -202,7 +217,7 @@ mechanically certified) and the standard 4-family certificate
 applies verbatim. For U containing the legal form 3x - 1 the twin
 has its own shifted-read coupling (nu2(3x-1) = nu2(T'(x)) + 1), and
 the 4-family witness set is defeated there (e.g. the candidate
-alpha = -3, beta_x = 3, beta_{x+3} = 4, beta_{3x-1} = 4); the kill
+alpha = -3, beta_x = 4, beta_{x+3} = 4, beta_{3x-1} = 4); the kill
 is the MIRRORED compound family EVEN3X1 (start 2z with
 3z - 1 = 2^{t+1} * odd) — the mirror image of the primary side's
 compound closure, per the theorem's mirrored-families clause.

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:40:00Z
-updated: 2026-10-07T20:32:16Z
+updated: 2026-10-07T21:09:03Z
 ---
 
 # theory/g0_cycles/L370_duty_atlas_descent/_proof
@@ -118,13 +118,14 @@ notation section.)
 
 *Proof.* By Theorem A an inhabitant would be a shadow of a genuine
 (m/L)-cycle, L >= 2, L | m. If the base is the trivial cycle, the
-shadow is the no-ones family [2]^L with m(w) = L * m([2]) = 0
-(Lemma M under the block-start rung convention), outside every
-sector with m >= 1. Otherwise the base is nontrivial, and for
-m <= 183 every quotient has m/L <= floor(183/2) = 91 (exhaustive
-integer check: the maximum of m/L over m <= 183, L | m, L >= 2 is
-91, attained at m = 182, L = 2). No genuine NONTRIVIAL cycle with
-rung <= 91 exists: this is the m <= 91 no-cycle theorem [H]
+shadow is the no-ones family [2]^L with m(w) = 0 (directly from
+the block-start rung convention: no letter 1 precedes any block),
+outside every sector with m >= 1. Otherwise the base is
+nontrivial, and for m <= 183 every quotient has
+m/L <= floor(183/2) = 91 (exhaustive integer check: the maximum of
+m/L over m <= 183, L | m, L >= 2 is 91, attained at m = 182,
+L = 2). No genuine NONTRIVIAL cycle with rung <= 91 exists: this
+is the m <= 91 no-cycle theorem [H]
 carried by [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]],
 whose statement defines an m-cycle as a nontrivial cycle with
 exactly m local minima — the nontriviality clause is exactly what
@@ -164,13 +165,16 @@ to 2,999,278,727,230,463,750,029.
 the factorization 2 * 92 with quotient >= 92 (exhaustive). The base
 92-cycle must survive every m = 92 exclusion: the width test kills
 all cells but the corner (L183 repair chain), and the surviving
-window at the corner is W92* (L229 for the window theorem, L230 for
-the closing price; both stated against the same corner cell). The
-shadow keeps the base's minimum (shadow transport), so sector(184)
-is in bijection with the surviving m = 92 corner population.
-Conversely a genuine 92-cycle's double re-traversal constructs the
-shadow. More generally, for 184 <= m <= 210 the sector is empty at
-odd m (L = 3 first allows m >= 276; the first odd member of
+window at the corner is W92* (L229 for the window theorem and its
+upper end, L230 for the closing price; both stated against the same
+corner cell; the lower end T is L371's m >= 2 seal, statement part
+(v): the 92-cycle's min-rotation word has 92 >= 2 blocks, so
+S >= 3^K + 2^{K-2} and x_min >= T + 2^{K-2}/Delta > T). The shadow
+keeps the base's minimum (shadow transport), so sector(184) is in
+bijection with the surviving m = 92 corner population. Conversely a
+genuine 92-cycle's double re-traversal constructs the shadow. More
+generally, for 184 <= m <= 210 the sector is empty at odd m (L = 3
+first allows m >= 276; the first odd member of
 R = {m : m/lpf(m) >= 92} is 279 = 3 * 93), and sector(2s) is
 nonempty iff a genuine s-cycle exists at a rung-s live cell. QED
 

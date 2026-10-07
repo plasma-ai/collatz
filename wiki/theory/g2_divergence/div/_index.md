@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-10-07T20:36:59Z
+updated: 2026-10-07T22:08:35Z
 ---
 
 # theory/g2_divergence/div
@@ -172,20 +172,20 @@ points.
 [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536_corridor_entrance_band_package/]]: L536 (the corridor entrance-band package): tilt survival, the
 per-letter ceiling, n=1200 cocycle brackets, uniform confinement,
 entrance-band closure, and Lemma ST's dwell charge.
-Author-recorded, quoted from its door page and L565. Map:
-T / Syracuse odd points.
+Open; quoted from its door page and L565, with no proof in this
+tree. Map: T / Syracuse odd points.
 
 [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537_corridor_middle_band_wedge_kill/]]: L537 (the corridor middle-band wedge kill): lifetime corridor
 down-window counts are at most 2^j/j^4 from j=2311 onward, with
 analytic exponent 0.94996j+O(log j), leaving only the far band.
-Author-recorded, quoted from its door page; L565 names it as a
-financing leg. Map: T / Syracuse odd points.
+Open; quoted from its door page; L565 names it as a financing
+leg. Map: T / Syracuse odd points.
 
 [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538_far_band_window_cap/]]: L538 (the far-band window cap): exact finite-range and
 corroborating j^4 caps beyond the recorded radius r(j)+1, with
-analytic exponent about 0.9502j. Author-recorded, quoted from its
-door page and L565's superseded statement. Map: T / Syracuse odd
-points.
+analytic exponent about 0.9502j. Open; author-recorded, quoted
+from its door page and L565's superseded statement. Map: T /
+Syracuse odd points.
 
 [[theory/g2_divergence/div/L546_gap_forced_cheapness_floor/_index|L546_gap_forced_cheapness_floor/]]: L546 (gap-forced cheapness floor): the excess of a returned
 Syracuse down-window is exactly the endpoint ratio times the

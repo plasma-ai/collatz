@@ -15,7 +15,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T20:26:17Z
+updated: 2026-10-07T21:44:50Z
 ---
 
 # research/g2_divergence/exact_factorization_l393/doors/two_band_residual
@@ -43,7 +43,7 @@ that reduces kill(S) to these bands: kill(S), whose recorded closing
 shape is L565's conditional lemma, and, through clause (d), a second route to the floor.
 Neither purchase has independent verification: no independent pass
 has touched L535 in this tree, and clause (d) is unverified (the
-L393 row is tier 0; only (a)+(b) carry a tier-1 fragment warrant).
+L393 row is tier 0, and its (a)+(b) survived only ungraded cycles).
 
 **Obstruction inventory (recorded for whoever pushes).**
 

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T20:08:41Z
+updated: 2026-10-07T20:38:15Z
 ---
 
 # theory/wall/wallk/L144_ancestry_rate_recomputation/_proof
@@ -52,8 +52,9 @@ F(u) >= r u componentwise, then rho* >= r.
 maximum: rho* is the supremum of rates r admitting a positive
 feasible vector, and u is one. (Nothing more is needed: the
 defining set is nonempty -- u == 1 gives F(u) >= u since every
-label has an E-edge -- and bounded above by Lemma 2, so the max is
-well-defined.) QED
+label has an E-edge -- and bounded above by Lemma 2, so the supremum
+is finite; every clause reads rho* only through the bounds of Lemmas
+1 and 2, which hold for the supremum.) QED
 
 **Lemma 2 (selection ceiling).** Let sigma pick one lift from the
 trio of every live label, and let M_sigma be the nonnegative

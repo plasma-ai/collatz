@@ -1,17 +1,18 @@
 ---
 name: theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify
 desc: |
-  Independent verification records for L325: refutation_review/
-  holds the fresh-context refutation-charge whole-claim review as of
-  2026-09-18 -- the reviewer's report (verdict refutation-failed)
-  with two legs and eight planted controls, and the separate grader's grade
-  (PASS; the tier-1 acceptance) with its spot-check -- the record the
-  card's tier 1 cites; beside it, the earlier log-bracket leg main.py and
-  the kernel_correspondence note, neither a tier record.
+  Independent verification records for L325: refutation_review_2/ holds
+  the second fresh-context refutation-charge whole-claim review, of the
+  statement as corrected on 2026-10-07 -- the reviewer's report (verdict
+  refutation-failed) and the separate grader's grade (PASS; the tier-1
+  acceptance) -- the record the card's tier 1 cites; refutation_review/
+  holds the first, as of 2026-09-18, which warranted the statement as it
+  stood before 2026-10-07; beside them, the earlier log-bracket leg main.py
+  and the kernel_correspondence note, neither a tier record.
 tags: []
 sources: []
 created: 2026-07-24T04:30:00Z
-updated: 2026-10-03T01:52:11Z
+updated: 2026-10-07T22:08:35Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify
@@ -34,21 +35,36 @@ the whole statement; six findings, none load-bearing) and the separate
 grader's grade (PASS; the tier-1 acceptance, tier 2 declined), both by
 fresh-context sessions identified by role and model, with the reviewer's
 two runnable legs, the eight planted controls as run and the grader's
-spot-check; the record L325's tier 1 cites.
+spot-check; the record L325's tier 1 cited for the statement as it stood
+before 2026-10-07.
+
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Second refutation-charge whole-claim review of L325, of the statement as
+corrected on 2026-10-07: the reviewer's report (Opus 5.5; verdict
+refutation-failed, four wording findings) and the separate grader's grade
+(Opus 5.5; PASS, the tier-1 acceptance with s_0 of (e) read as fixed, tier
+2 declined), with the reviewer's legs and the grader's spot-check; the
+record L325's tier 1 cites.
 
 ***
 
-The verification lane for L325. `refutation_review/` is the
-record of the graded fresh-context review of the whole statement, proof and
-author evidence as they stood on 2026-09-18; its filing page names the
+The verification lane for L325. `refutation_review_2/` is the record of the
+second graded fresh-context review of the whole statement, as corrected on
+2026-10-07, with its proof and author evidence; its filing page names the
+subject by date and paths, states the filing facts and the grade's rulings on
+the three disclosed exposures, and describes each file. Its grade's PASS is
+the tier-1 acceptance of the current statement, read with the base time s_0
+of (e) fixed; the card records that tier citing the grade and asserts none of
+its own. `refutation_review/` is the record of the first graded fresh-context
+review of the whole statement, proof and author evidence as they stood on
+2026-09-18; its filing page names the
 subject by date and paths, quotes the verdict and the grade, identifies the
 reviewer and the grader by role and model, records the dependency rows as
 the report read them and as the live ledger reads them at filing, discloses
 the extraction's redactions, gives the rerun line of each leg with the exit
 codes observed, and says which reviewed text changed after the review and
-how. The grade's PASS is the tier-1 acceptance of the statement as of
-2026-09-18; the card records that tier citing the grade and asserts none of
-its own. The two files beside that record predate it and confer no tier:
+how. Its grade's PASS was the tier-1 acceptance of the statement as it stood
+before 2026-10-07, and it does not warrant the corrected statement. The two
+files beside those records predate them and confer no tier:
 `main.py` is the retained harness of an earlier fresh-context review whose
 report and grade were not retained, and `kernel_correspondence.md` is the
 author-recorded note preparing the tier-2 fidelity audit of

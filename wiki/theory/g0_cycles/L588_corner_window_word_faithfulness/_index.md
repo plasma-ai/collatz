@@ -70,8 +70,8 @@ statement: |
   already carries
   3^122 (1 + 2^73) - 2^195 >= 11235001691093021257303 (2^195 - 3^123),
   so every envelope derived from the chain and realizability caps fails
-  at j = 123, and frame deletion past 122 needs residue-class
-  information ((3/2)^125 < 11235001691093021257303 <= (3/2)^126
+  at j = 123, and no bound built from those caps alone deletes the
+  frame past 122 ((3/2)^125 < 11235001691093021257303 <= (3/2)^126
   exactly). Not claimed: any index j >= J (at j = J the envelope
   jumps to about 5.1013e22, above T', and every larger horizon inherits
   that rung), and, at indices j >= 123, no statement about prefixes
@@ -81,7 +81,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-07-29T22:10:33Z
-updated: 2026-10-07T20:08:11Z
+updated: 2026-10-07T20:37:28Z
 ---
 
 # theory/g0_cycles/L588_corner_window_word_faithfulness
@@ -240,9 +240,9 @@ word weights is impossible.)
    assignment \((c-j+1,1,\dots,1)\) at \((123,195)\) already carries
    \(3^{122}(1+2^{73})-2^{195}\ge11235001691093021257303\,(2^{195}-3^{123})\),
    so every envelope derived from the chain and realizability caps alone fails
-   there; deleting the frame past \(j=122\) needs residue-class information,
-   not sharper constants. (For scale, the chain carry runs as
-   \((3/2)^{\,j-1}\), and exactly
+   there, whatever its constants; that every route past \(j=122\) needs
+   residue-class information is not claimed. (For scale, the chain carry
+   runs as \((3/2)^{\,j-1}\), and exactly
    \((3/2)^{125}<11235001691093021257303\le(3/2)^{126}\).) Proof:
    `_proof.md` §8.
 
@@ -328,7 +328,12 @@ and reruns green) — refuted-as-stated narrowly on three licensed scope
 surfaces (stale keeper README, absent current-statement first-descent
 leg, overstated j = 123 sentence), with the word-faithfulness mathematics
 and its certificates surviving by name; the open debt is executing the
-three recorded repair shapes at the owner's pen (roadmap).
+three recorded repair shapes at the owner's pen (roadmap). On 2026-10-07
+the statement's j = 123 sentence was corrected from "frame deletion past
+122 needs residue-class information" to "no bound built from those caps
+alone deletes the frame past 122", the third repair shape (verification
+record, "The j = 123 sentence"; `_proof.md` §8, which proves only the
+cap-family wall); item 4's body sentence was narrowed the same way.
 Proof: `_proof.md`. Exact evidence: `evidence/main.py`; its default run
 certifies the log enclosures, the continued fraction through the corner
 convergent, the complete 44-stretch ladder with its partition property, the
@@ -362,8 +367,7 @@ lemma. It is off by default.
 - [x] The frame deleted outright on the initial sub-horizon \(1\le j\le122\)
   by the realizable-word envelope, with the exact method ceiling certified at
   \((j,c)=(123,195)\): every envelope built from the chain and realizability
-  caps alone fails there, so extension past \(122\) needs residue-class
-  information.
+  caps alone fails there, so no such envelope extends past \(122\).
 - [x] Independent adversarial audit of the dossier (the first cycle,
   whose harness and report are retained at `evidence/verify/`):
   **refuted-as-stated on one statement
@@ -394,9 +398,10 @@ lemma. It is off by default.
   population by a disjoint word-first route surviving by name (not a
   survival as stated, so not a candidate for kernel formalization).
 - [ ] Execute the recorded repair shapes at the owner's pen: relabel
-  the \(x=1\) leg as historical boundary regression, add a page-coupled
-  current qualifier/first-descent leg, and narrow the j = 123 sentence
-  to the proved chain/realizability-cap family.
+  the \(x=1\) leg as historical boundary regression and add a
+  page-coupled current qualifier/first-descent leg (the j = 123 sentence
+  was narrowed to the proved chain/realizability-cap family on
+  2026-10-07).
 - [ ] Residual audit surfaces for any tier motion (any tier move
   is the auditor's). Highest-risk surfaces, named by the author chain: the
   headroom of the unrefined bound, which clears its cutoff by only \(0.017\%\),

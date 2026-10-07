@@ -7,7 +7,7 @@ desc: |
   plus the classical balanced classification, Proposition U, and
   Proposition J7 with the endpoint-corrected threshold s_3*.
 created: 2026-07-24T06:31:19Z
-updated: 2026-10-07T20:30:23Z
+updated: 2026-10-07T21:10:22Z
 ---
 
 # theory/g2_divergence/z/L346_balanced_word_kill/_proof
@@ -196,6 +196,23 @@ Tier 0, textbook form
 Ultimately periodic:
 Prop R (lemma package; = L11's statement, self-contained proof
 there).
+Sturmian: by the representation imported in the lemma package's
+sec. 3 (Morse–Hedlund
+[[../library/morse_hedlund_1940_sturmian_trajectories/theorem_5_3|Theorem 5.3 with § 4 of the 1940 paper]],
+in the slope normalization; textbook form
+[[../library/lothaire_2002_algebraic_combinatorics_words/theorem_2_1_13|Lothaire Theorem 2.1.13]])
+the word is, for an irrational slope alpha and some intercept rho,
+the lower mechanical word s(n) = floor(alpha(n+1) + rho) -
+floor(alpha n + rho), i.e. [ {n alpha + rho} in [1-alpha, 1) ], the
+coding of Lemma GS(i), or the upper one s'(n), with ceilings in place
+of floors. Since ceil(y) = floor(y) + 1 - [y in Z],
+s'(n) - s(n) = [alpha n + rho in Z] - [alpha(n+1) + rho in Z], and
+irrational alpha admits at most one n_0 >= 0 with alpha n_0 + rho in
+Z; so s' agrees with s from position n_0 + 1 on (everywhere if there
+is no such n_0). For an upper word pass to x_{n_0+1}: it lies on the
+same divergent orbit, and its parity word is the lower word of slope
+alpha and intercept rho + (n_0 + 1) alpha. So it suffices to treat
+lower words, at every phase.
 Sturmian with s < 0: Theorem J1 (lemma package, drift). s = 0
 (alpha = gamma): Theorem J5(c) (lemma package, via Lemma P±,
 logarithmic supply). s > 0:

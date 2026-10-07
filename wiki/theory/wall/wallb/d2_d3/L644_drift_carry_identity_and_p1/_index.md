@@ -125,7 +125,7 @@ depends_on:
   - L645
   - L646
 created: 2026-07-30T11:30:29Z
-updated: 2026-10-07T20:20:03Z
+updated: 2026-10-07T21:01:36Z
 ---
 
 # theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1
@@ -175,18 +175,15 @@ The refuted sqrt-composition remains dead. This repair is
 author-recorded and does not replace the owed fresh whole-row
 verification.
 
-CONSUMPTION-EXPOSURE NOTE. The batch fresh-context audit of L645
-rules that its
-T8'(iv) word-only quarter-cut and its stated negative-arm identity
-consume L644(I) LOAD-BEARING at this row's tier-0, author-recorded
-standing -- neither proved locally there nor a same-batch result --
-so that consumption fails the evidence contract's dependency gate
-outright, and T8'(iv) is refuted-as-stated in part on exactly this
-citation (its stated proof also covers only the agreed prefix while
-the clause quantifies every run-opening row). Nothing in that pass
-audits or refutes (I) itself; this row stays tier 0 with its fresh
-whole-row verification owed, with a named downstream consumer
-gated on it.
+CONSUMPTION-EXPOSURE NOTE. L645's T8'(iv) word-only quarter-cut
+and its stated negative-arm identity (T5) consume L644(I)
+LOAD-BEARING at this row's tier-0, author-recorded standing; (I) is
+not proved locally on L645. Since 2026-10-07 T8'(iv) is scoped to
+run-opening rows on an agreed prefix (first events), the range on
+which (I) is filed, with later openers stated as swept-corpus
+evidence. T8'(iv) stands author-recorded: no audit of that clause is
+retained in the tree. This row stays tier 0 with its fresh whole-row
+verification owed, and L645 is a named downstream consumer of (I).
 
 SCOPE EXTENSION OF (I) (author-recorded). (I) is filed for every
 j >= 1 along an agreed itinerary. On the machine record below the
@@ -273,8 +270,8 @@ C source (see the scan_ext_c page; ~minutes at -O3).
   (B) recorded with proofs; six machine legs green.
 - [x] Refuted sqrt-composition fenced loudly in the statement.
 - [ ] VERIFY DEBT: fresh-context adversarial verification owed;
-  tier 0 until that pass lands. L645's T8'(iv) repair is gated on
-  this row's (I) (the consumption-exposure note above).
+  tier 0 until that pass lands. L645's T8'(iv) consumes this row's
+  (I) (the consumption-exposure note above).
 - [ ] OPEN (from the extension): prove that (I)'s failure set is
   exactly the spike set rather than merely containing it; the
   one-epoch-per-pair characterization is machine-asserted on 524232

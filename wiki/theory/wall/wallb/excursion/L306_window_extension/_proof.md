@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:52:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:42:36Z
 ---
 
 # theory/wall/wallb/excursion/L306_window_extension/_proof
@@ -43,8 +43,10 @@ B_cert(14). Emptiness alone already gives X_+(l) >= 2l.
 counts 2, 1, 3, 3, 3, 13 -- the dichotomy's second branch executed
 live. For every member the exact integer comparison
 deep * 2 * 3^l >= 4^l holds, i.e. every in-window deep state clears
-t(l); since any excursion OUTSIDE the window has E > B_cert(l) >= 2l
-already, m(l) >= t(l) follows, and VF2 yields X_+(l) >= 2l.
+t(l); since VF2's budget bound puts every excursion with deep
+end < t(l) inside the window (such an excursion has E <= B_cert(l)),
+none lies outside it, so m(l) >= t(l) follows, and VF2 yields
+X_+(l) >= 2l.
 
 **Composition.** X_+(l) >= 2l now holds for all l <= 20 (l <= 12 by
 L297's frozen cells, 13..20 above). EX0's corollary

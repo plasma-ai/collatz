@@ -4,15 +4,15 @@ title: Proof of L264 (spine-growth skeleton)
 desc: |
   Proof of L264: the rung census with leaf exclusions, the
   prepend bijection behind the two-path B computation, the
-  monotone floor lemma, the P1 box corollary with its r <= 2
-  exactness fence, the frontier-law verification bookkeeping with
-  rung-cutoff soundness, the entry-tie and parity-void
-  arithmetic, and the honest-negative scoping of the mechanism
-  probe.
+  monotone floor lemma, the P1 box corollary with the exactness
+  of the tabulated budgets, the frontier-law verification
+  bookkeeping with rung-cutoff soundness, the entry-tie and
+  parity-void arithmetic, and the honest-negative scoping of the
+  mechanism probe.
 tags: []
 sources: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T20:04:49Z
+updated: 2026-10-07T21:00:49Z
 ---
 
 # Proof of L264 (spine-growth skeleton)
@@ -112,10 +112,12 @@ wherever the box fits inside the enumeration window, i.e.
 r D_r <= E_WIN: at q = 3 this holds for r <= 2 (D_1 = 2,
 2 D_2 = 12 <= 34) and fails from r = 3 (3 D_3 = 54 > 34). So the
 box corollary PROVES the r <= 2 table entries are the true
-B_u(r), while at r >= 3 a cheaper word could in principle hide
-beyond the window; the window-stability sweep (B identical at
-e_max 34 vs 24 on every doubly-windowed cell) is EVIDENCE that
-none does, and is labeled evidence, not proof.
+B_u(r), and at every r the enumeration's own budget bound already
+settles it: the window caps the total budget E <= E_WIN, so a
+word cheaper than a tabulated B <= E_WIN lies inside the window
+and would have been found -- every tabulated B (and likewise B~,
+whose base cells sit inside E_HI) is exact; the window-stability
+sweep is a consistency check.
 
 ## 5. The frontier law: derivation and status
 

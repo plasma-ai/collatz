@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:40:00Z
-updated: 2026-07-26T03:26:28Z
+updated: 2026-10-07T20:45:14Z
 ---
 
 # theory/wall/wallk/L145_engine_sign_blindness/_refutation
@@ -41,13 +41,14 @@ determined class 1 and lift trio {1, 4, 7}), so the system is
 F(u)(a) = u(2a) for a != 2 and F(u)(2) = u(4) + min(u(1), u(4),
 u(7)).
 
-*Floor (any rational r with r^6 <= 2).* Take u along the doubling
-cycle from 4: u(4) = 1, u(8) = r, u(7) = r^2, u(5) = r^3,
+*Floor (any rational r > 0 with r^6 <= 2).* Take u along the
+doubling cycle from 4: u(4) = 1, u(8) = r, u(7) = r^2, u(5) = r^3,
 u(1) = r^4, u(2) = r^5. At every a != 2 the constraint
-u(2a) >= r u(a) holds with equality by construction; at 2,
-F(u)(2) = u(4) + min(r^4, 1, r^2) = 1 + 1 = 2 >= r u(2) = r^6
-iff r^6 <= 2. So every rational r with r^6 <= 2 is a certified
-floor: rho*(M*, +1) >= 2^(1/6).
+u(2a) >= r u(a) holds with equality by construction; at 2, for
+r >= 1, F(u)(2) = u(4) + min(r^4, 1, r^2) = 1 + 1 = 2 >= r u(2) =
+r^6 iff r^6 <= 2, and for 0 < r < 1 the min is r^4 and
+F(u)(2) = 1 + r^4 > 1 > r^6. So every rational r > 0 with
+r^6 <= 2 is a certified floor: rho*(M*, +1) >= 2^(1/6).
 
 *Ceiling (any rational s with s^6 >= 2).* A selection picks one
 lift of 2's trio (any one certifies a ceiling); take sigma(2) = 4 and

@@ -1,0 +1,8 @@
+A0 circle lemma identities, j = 2..400: True
+A1 p_j(m) <= m+1, j = 2..40, m = 1..40, cylinders partition B_j: True
+A2 equality on 3<=j<=16, m<=20 and at m = L*(j)-1, j = 2..16: True
+A3 j = 2 exception, p_2(m) = 3 for m = 2..60: True
+A4 cylinder endpoints lie in S_m (j, m <= 30): True
+info: (j, m) with j >= 3 and p_j(m) < m+1 in j <= 40, m <= 40: 0 first few []
+info: L*(j) - 1 for j = 2..16: [2, 3, 4, 4, 5, 6, 6, 7, 8, 8, 9, 10, 10, 11, 12]
+LEG A: PASS

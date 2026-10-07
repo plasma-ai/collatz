@@ -85,15 +85,16 @@ statement: |
   of: (H1) it contains a tail-loud odd step; (H2) LADDER MODE: it
   has O <= 1 odd steps and Delta v >= +1 (a strictly-pd start
   funding a strictly deeper arrival; realized, first witness
-  121 -> 182 -> 91, which is value-DECREASING). The >= 41
-  hypothesis is NECESSARY: the hop 3 -> 5 is positive with no
-  tail-loud step and Delta v = -1.
+  121 -> 182 -> 91, which is value-DECREASING). Some floor is
+  NECESSARY: the hop 3 -> 5 is positive with no tail-loud step and
+  Delta v = -1 (the proof's certificate closes from odd points
+  >= 13).
   WHAT IS NOT CLAIMED: (1) no unconditional delta-validity —
   pd-windows with odd density >= delta*_B and rising checkpoint
   depth are the unresolved face; (2) the checkpoint-depth tower
   (persistent ledger funding) is NOT killed: the C-step budget
   line holds with definite slack on the engineered tail-loud
-  prefix, and the tower lives in the named gap e2_8(iii)
+  prefix, and the tower lives in the named gap L65(iii)
   (arrival-depth tracking at the expanding germ) — this claim
   names the exact constants any closure must read (delta*_B, the
   5/3-escalation, the 2/3 checkpoint budget) and does not close
@@ -104,7 +105,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T20:33:45Z
+updated: 2026-10-07T21:09:12Z
 ---
 
 # theory/wall/wallb/d1/L241_prepayment_ledger
@@ -197,8 +198,22 @@ tail-loud approach, so any tower-closure argument must handle both
 channels (the repair record lives with
 [[theory/wall/wallb/d1/L242_cascade_or_descend/_index|L242]], whose horn (3)
 consumed the bridge). The unresolved faces are doors: the
-checkpoint-depth tower (the e2_8(iii) named gap) and the density band
-above delta*_B.
+checkpoint-depth tower (the L65(iii) named gap) and the density band
+above delta*_B. On 2026-10-07 the statement's OL7 floor clause was
+corrected from "the >= 41 hypothesis is NECESSARY" to "some floor is
+NECESSARY", with the certificate closing from odd points >= 13: the
+3 -> 5 hop shows only that some floor is needed, and the payment
+inequality (3B + 1)^24 < B^24 2^39 holds from B = 12 (see _proof.md,
+"Why the floors are where they are"). On 2026-10-07 the statement's
+locator for the tower's named gap was corrected from e2_8(iii), a label
+no page of this tree defines, to L65(iii), the entry-tracking gap of
+[[theory/wall/foundations/L65_shadow_episode_structure/_index|L65]]
+(clause (iii): unboundedly deep arrivals v_2(n - x_w) at an expanding
+germ, here x_w = -1). On 2026-10-07 the proof's attainment bound was
+corrected from v_2(x_k+1) <= k L3 + log2(x+1) to
+v_2(x_k+1) <= k (L3 - 1) + log2(x+1), the form that
+2^k (x_k + 1) <= 3^k (x + 1) gives and the decay bound
+3 log2(x+1) - k(5 - 3 L3) needs.
 
 **Downstream consumption exposure (from a batch fresh-context verification).**
 The
@@ -225,13 +240,13 @@ row; its own verification debt is unchanged.
   record with L242).
 - [ ] The checkpoint-depth tower is not killed —
   [[research/wall/wallb/d1/prepayment_ledger_l241/doors/checkpoint_depth_tower/_index|checkpoint_depth_tower]]
-  — the e2_8(iii) named gap, with this row's constants as the reading any
+  — the L65(iii) named gap, with this row's constants as the reading any
   closure must beat.
 - [ ] No delta-validity in the band at and above delta*_B —
   [[research/wall/wallb/d1/prepayment_ledger_l241/doors/unresolved_density_band/_index|unresolved_density_band]].
 
 **Next:**
-1. Attack the tower through e2_8(iii): read the germ(-1)
+1. Attack the tower through L65(iii): read the germ(-1)
    arrival-depth sequence itself, beating delta*_B, the 5/3
    escalation, and the 2/3 checkpoint budget; handle BOTH OL7
    channels (tail-loud and ladder mode) — the repair record shows a

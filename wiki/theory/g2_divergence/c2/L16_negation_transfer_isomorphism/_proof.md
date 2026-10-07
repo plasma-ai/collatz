@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T21:09:48Z
 ---
 
 # theory/g2_divergence/c2/L16_negation_transfer_isomorphism/_proof
@@ -117,11 +117,16 @@ b in {1, 5, 17} and every level-k certificate of the -1 system
 system):
 
 #(tree_{-1}(b) cap [1, x]) >= C x^gamma, gamma the certified
-exponent -- with the current table, gamma >= 283/1000 at k = 2 and
+exponent -- with L15's table, gamma >= 283/1000 at k = 2 and
 gamma >= 1093/2500 at k = 4.
 
 *Proof.* L15's soundness theorem applies to any base whose tree meets
-a unit class mod 3: 1, 5, 17 are units mod 3 themselves. QED
+a unit class mod 3: 1, 5, 17 are units mod 3 themselves. The same
+bound holds with gamma = log r / log Bhi for every window-schedule
+certificate of
+[[theory/g2_divergence/c2/L58_window_schedule_certificates/_index|L58]]
+(6887/10000 at k = 9), by L58's sign-uniform soundness theorem, which
+covers every base not divisible by 3. QED
 
 Empirical color (motivation only, never load-bearing): a basin census
 resolves every n <= 10^6 into exactly one of the three trees, with
@@ -144,7 +149,8 @@ of (vii)); call it the true model of (eps, b).
 
 **Theorem F (barrier).** Let gamma-hat be any exponent certified at
 any level for the -1 system (gamma-hat = 1093/2500 via
-k = 4; by Corollary B every +1 certificate supplies the same). Then
+k = 4, or 6887/10000 via L58's windowed certificate at k = 9; by
+Corollary B every +1 certificate supplies the same). Then
 for every k >= 1, every delta < gamma-hat, and every constant C, the
 statement
 

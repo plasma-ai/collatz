@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:34:38Z
-updated: 2026-10-07T20:07:02Z
+updated: 2026-10-07T20:39:11Z
 ---
 
 # Proof of L313 (the critical-line residue routing)
@@ -76,7 +76,9 @@ restated as this claim's content (each row is filed in the wall's
   (the anchored divergence dichotomy): every divergent
   T-orbit has an anchor s* from which either H1 (linear tower) or
   H2 (top-density with defect pinched O(log N / N)) holds; the M3
-  anchor construction; the BL4 word-realizability wall.
+  anchor construction; Theorem AF(i)'s exact value telescope
+  x_k 2^N = x_s 3^O prod (3x+1)/(3x) over the odd points of the
+  window; the BL4 word-realizability wall.
 - **[[theory/wall/wallb/d1/L295_flat_return_ledger/_index|L295]],
   [[theory/wall/wallb/d1/L296_recert_quantum/_index|L296]]** (the flat-return
   density corridor and its
@@ -98,8 +100,9 @@ Everything else below is re-derived in place.
 
 F1 (L261's naming) is the near-critical subcritical near-periodic
 face: tail words whose windows are subcritical with density near
-1/L3 -- the side the positivity floor cannot read. The wall's
-anchored kill (L265) removes from this face every word that is
+1/L3 -- the side the positivity floor cannot read. The value
+telescope priced at the wall's certified constants (L304, L265;
+section 5) removes from this face every word that is
 (alpha, D)-upper-capped at a fixed rational subcritical slope
 (section 5 replays the certificates). What survives is the claim's
 reduced object: tail words of divergent T-orbits, from the anchor
@@ -112,8 +115,8 @@ defect computation, both directions of which are used later:
 - **Capped implies linear defect.** If ones(m) <= alpha m + D for
   all m with alpha < 1/L3 fixed rational, then delta(m) =
   m/L3 - ones(m) >= (1/L3 - alpha) m - D: the defect grows
-  linearly, and RL3a + collar kill the word on a divergent tail
-  (section 5). So nothing capped survives.
+  linearly, and the value telescope plus collar kills the word on
+  a divergent tail (section 5). So nothing capped survives.
 - **Critical density implies uncapped.** If ones(m)/m -> 1/L3 then
   delta(m) = o(m), so for every fixed (alpha, D) with
   alpha < 1/L3 the demand delta(m) >= (1/L3 - alpha) m - D fails
@@ -238,17 +241,33 @@ ROUTED, not closed.
 The reduction does not need to route capped words; they are dead on
 divergent tails:
 
-- **RL3a at the wall** (L265, pinned): no divergent tail word from
-  the anchor is (alpha, D)-capped at any rational
-  alpha < 39168/62539. The wall is genuinely subcritical --
+- **The value telescope at the wall** (L304 AF(i)'s identity,
+  L265's certified constants): no divergent tail word from the
+  anchor is (alpha, D)-capped at any rational
+  alpha < 39168/62539. Suppose it is. A divergent orbit visits
+  each value at most once (a revisit makes it periodic, hence
+  bounded), so take s1 >= s* past its last point < 41; the word
+  from s1 is (alpha, D')-capped with D' = D + alpha (s1 - s*).
+  Each odd factor (3x+1)/(3x) is at most 124/123 at x >= 41, so the
+  telescope gives log2 x_(s1+n) <= log2 x_s1 + O (L3 + c41) - n
+  <= log2 x_s1 + (alpha n + D') K_up - n, with
+  K_up = 62539/39168 > L3 + c41 and c41 = log2(124/123) (L265's
+  certificates N2, N3). As alpha K_up < 1, x_(s1+n) < 1 for large
+  n, impossible for a positive integer orbit. (L265's RL3a kills
+  the factor-wise cap at this wall; it is not cited here because
+  the prefix cap is weaker.) The wall is genuinely subcritical --
   strictly below the critical line:
   **E3:** 39168/62539 < 1/L3 iff 39168 L3 < 62539 iff
   3^39168 < 2^62539. TRUE (the evidence compares the exact powers;
   3^39168 has 62080 bits, 2^62539 has 62540).
-- **The vanishing collar** (L265, pinned) extends the kill from the
-  wall to EVERY fixed rational subcritical slope: the collar of
-  dead slopes below 1/L3 widens to the full subcritical range as
-  the value floor grows. Certified instance replayed:
+- **The vanishing collar** (L265's pricing c(X0) =
+  log2(1 + 1/(3 X0))) extends the kill from the wall to EVERY fixed
+  rational subcritical slope: for alpha < 1/L3 choose X0 with
+  alpha (L3 + c(X0)) < 1 (possible as c(X0) -> 0), take s1 past
+  the orbit's last point < X0, and run the same telescope with
+  c(X0) in place of c41. The collar of dead slopes below 1/L3
+  widens to the full subcritical range as the value floor grows.
+  Certified instance replayed:
   **E4:** c(2^20) < 1/8192, in the committed integer form
   (3*2^20 + 1)^8192 < 2*(3*2^20)^8192 -- equivalently, 8192
   odd-step slope surcharges at value floor 2^20 accumulate to less
@@ -325,8 +344,9 @@ an instrument-side wall datum, recorded in appendix A).
 What would refute this claim, exactly: a committed-constant
 mismatch in any E-leg (E1-E6 -- each is a single integer compare,
 machine-replayed); a divergent tail word (alpha, D)-capped at a
-fixed certified-subcritical slope (would refute the pinned RL3a --
-a tree-level event, not merely this row); the mechanical word
+fixed certified-subcritical slope (would refute section 5's
+telescope at L265's certified constants -- a tree-level event, not
+merely this row); the mechanical word
 failing an N-row (would empty the corner's residue membership); a
 proof that the corridor excludes 1/L3 (would contradict E1/E2).
 The wall's corridor progress or an H2 pinch kill would UPGRADE the

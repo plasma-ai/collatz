@@ -89,7 +89,7 @@ status: proved
 tier: 0
 depends_on: [L577, L521, L134, L29]
 created: 2026-07-29T14:45:00Z
-updated: 2026-10-07T20:20:42Z
+updated: 2026-10-07T21:09:14Z
 ---
 
 # theory/g1_tower/L578_clearance_financing_cap
@@ -184,7 +184,10 @@ author-recorded is the absence of a retained record of its own, not a
 premise's standing. The card directory was
 byte-identical to that pin at booking; the statement field now differs from
 the pinned text by one spelling change only (the American spelling of
-"realizing").
+"realizing"). On 2026-10-07 the proof's (b) charging-ratio step was
+corrected from `5/c < 21` alone to `20 < 5/c < 21` with the lower
+certificate `3^12 = 531441 > 524288 = 2^19` (`c < 1/4`), which the
+statement's "a ratio above 20" consumes; the statement is unchanged.
 
 Earlier standing, kept for the record (written before the post-repair pass
 ran): author-recorded; walked and re-derived on two independent same-chain

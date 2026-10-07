@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T14:40:00Z
-updated: 2026-10-02T23:11:24Z
+updated: 2026-10-07T22:08:35Z
 ---
 
 # theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify
@@ -33,6 +33,13 @@ updated: 2026-10-02T23:11:24Z
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/leg_f_schedule.py|leg_f_schedule.py]]: ...
 
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/leg_h_author_rerun.sh|leg_h_author_rerun.sh]]: ...
+
+[[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/refutation_review/_index|refutation_review/]]: The 2026-10-07 tier-1 refutation review of L199's statement as frozen
+that day: a fresh-context reviewer's report (verdict refuted-as-stated:
+a residue-class family realizes horizon endpoint depth growing with the
+scale, and horizon deep-enders of every depth exist), four exact legs
+with their outputs, and a distinct grader's grade (PASS, verdict upheld,
+no tier), filed by path and date.
 
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/report.txt|report.txt]]: ...
 
@@ -87,7 +94,9 @@ the dependency check clean — the only consumed premise is L167 at
 tier 1; the SETTING import is definitional with the definition displayed
 inline. This is the harness behind the tier-1 grade of the statement as
 frozen at the pin; the grading record is quoted on the claim card and
-the graded report is `report.txt`.
+the graded report is `report.txt`. Leg D searched only moduli coarser
+than the scale, the every-class case, so it could not see the single
+classes past the boundary that refute the corollary sentence.
 
 **Statement rewording after the audit.** The claim's `statement:` field
 was reworded once after this verification, to remove the bare predecessor
@@ -102,12 +111,23 @@ The rewording landed on 2026-09-17. Under the frozen-statement rule
 was a new frozen subject that this record alone did not warrant, and the
 card was author-recorded at tier 0 from that date until 2026-10-02, when
 a blind fresh-context comparison of the preserved statement with the
-current one, graded PASS by a grader distinct from the comparer, found
+reworded one, graded PASS by a grader distinct from the comparer, found
 the two identical in meaning; that comparison and its grade are filed
-under `statement_comparison/`, and together with this record they warrant
-the current field at tier 1. That no hypothesis, conclusion, quantifier,
-convention or constant changed is the comparison's finding, not this
-record's.
+under `statement_comparison/`, and together with this record they
+warranted the field as it stood from 2026-09-17 at tier 1 until
+2026-10-07. That no hypothesis, conclusion, quantifier, convention or
+constant changed is the comparison's finding, not this record's.
+
+**Refutation of 2026-10-07.** A tier-1 refutation review of the
+statement as frozen on 2026-10-07, filed under `refutation_review/`,
+returned refuted-as-stated, and its grade (PASS) upheld the verdict and
+asserted no tier. The refuted sentences (the corollary's "ZERO depth
+budget: no residue-class family realizes endpoint nu2-depth growing
+with the scale" and the fence's "existence at unbounded scale is OPEN
+... open both ways") stand verbatim in the statement this record
+examined, under the same Conventions definition of class-guaranteed, so
+the same witness refutes that statement: this record's verdict
+refutation-failed no longer warrants a tier for any version of L199.
 
 **Running it.** `bash run_all.sh` (exit 0 = all legs pass; exact integer
 arithmetic in every leg; per-leg rerun instructions in each header).

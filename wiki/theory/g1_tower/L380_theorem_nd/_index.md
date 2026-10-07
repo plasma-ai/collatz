@@ -59,7 +59,7 @@ status: proved
 tier: 0
 depends_on: [L332, L376, L379]
 created: 2026-07-23T22:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:12:43Z
 ---
 
 # theory/g1_tower/L380_theorem_nd
@@ -201,7 +201,8 @@ Theorem AM-3 (the 3-adic arrival-mantissa lock) is filed whole in
 the wall band as
 [[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402, the row
 of record for the AM-3 lock]] — the row of record for that
-mathematics is the wall's, not this page's.
+mathematics is the wall's, not this page's. There only clause (i),
+word-determination, is proved (tier 0); clauses (ii)--(iv) are open.
 
 ## Roadmap
 

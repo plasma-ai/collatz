@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T14:10:38Z
-updated: 2026-10-02T23:49:13Z
+updated: 2026-10-07T22:08:35Z
 ---
 
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence
@@ -21,14 +21,13 @@ updated: 2026-10-02T23:49:13Z
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/main.py|main.py]]: ...
 
-[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|verify/]]: The adopted keeper legs of the independent verification whose
-refutation-failed pass carries this row's tier: word-first backward
-solution of the branch equations with signed affine tests and
-invariant odd-label slices, a formal-in-log2(3) Farkas cancellation
-and positive-CRT-slice leg, and a complete-period predicate census
-(a shared-primitive reproduction, not a disjoint route), each leg
-exact; also the subject-1 report page and the preserved
-four-claim original (assets/).
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|verify/]]: Verification records for L571: refutation_review/ holds the
+refutation-charge review of 2026-10-07 (refuted as stated on two
+sentences, (v) proof defective; grade PASS, no tier). Also the keeper
+legs of the 2026-07-30 verification, refutation-failed on the
+statement before 2026-10-07 (backward word solution, a Farkas leg, a
+shared-primitive predicate census), its report page and the
+preserved four-claim original (assets/).
 
 ***
 
@@ -97,4 +96,11 @@ statement (iii) is a structural implication, proved in `_proof.md` by
 contraposition and not machine-checkable; L167's Farkas closure is
 cited at tier 0 (author-recorded) and is not re-derived here; and no leg
 here bears on a `q = 5, 9` decrease kill, which the statement does not
-claim.
+claim. The refutation-charge review of 2026-10-07 (finding F6, under
+`verify/refutation_review/`) found that three legs cannot fail:
+`ledger_totals_ok` (check 6) compares two forms of one closed expression,
+the second test in `joint_reconstruction_ok` (check 2) compares a word with
+itself, and `ap_tail_instances_ok` (check 11) cannot fail at its
+parameters. The program's docstring item 5 claims disjointness on all 36
+`(K, m)` cells, but disjointness is enumerated only at `K = 1`, `T = 7`
+(check 7); Lemma 6 proves it in general. The repair is open.

@@ -52,7 +52,7 @@ statement: |
   at l = 18 ALONE; the l = 20 margin 986759985483/549755813888
   (~1.7949) displays to the same two decimals but is a distinct
   fraction. Two-decimal displays of these margins differ between
-  flooring (3.28/3.38/3.28/1.79/3.20/1.79) and rounding
+  flooring (3.28/3.38/3.29/1.79/3.20/1.79) and rounding
   (3.29/3.39/3.29/1.79/3.21/1.79); the exact fractions govern.
   The compression from the l <= 12 band (max 459/32) to ~1.79 is
   the l >= 21 watch.
@@ -70,7 +70,7 @@ status: proved
 tier: 0
 depends_on: [L297]
 created: 2026-07-24T00:52:00Z
-updated: 2026-10-07T20:19:41Z
+updated: 2026-10-07T20:42:36Z
 ---
 
 # theory/wall/wallb/excursion/L306_window_extension
@@ -136,7 +136,15 @@ was relied on.
 [[theory/wall/wallb/excursion/L314_diagonal_break/_index|L314]], which
 consumes this page's census machinery and margin watch, extends the
 certification one cell to r <= 21 and refutes B_1^+(r) = 2r from
-r = 22; the finite cells certified here are unaffected.
+r = 22; the finite cells certified here are unaffected. On 2026-10-07
+the statement's flooring display was corrected from 3.28 to 3.29 at
+l = 17 (219 * 2 * 3^17 / 4^17 = 28281695697/8589934592 ~ 3.2924,
+recomputed from the stated deep 219; evidence leg W6), and the
+proof's branch (ii) step was repaired to derive m(l) >= t(l) from
+VF2's budget bound (an excursion with deep end < t(l) has
+E <= B_cert(l), so none lies outside the window;
+[[theory/wall/wallb/excursion/L297_excursion_ledger/_index|L297]] VF2
+(ii)) in place of the irrelevant E > B_cert(l) >= 2l.
 
 ## Roadmap
 

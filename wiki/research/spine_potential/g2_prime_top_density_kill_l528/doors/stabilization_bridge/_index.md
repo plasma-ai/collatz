@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:40:00Z
-updated: 2026-10-07T20:40:06Z
+updated: 2026-10-07T22:11:40Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors/stabilization_bridge
@@ -172,7 +172,8 @@ pass bars 1 or 4. The frontier after it:
    0.91–0.94 with b_N mod 8 empirically flat. The shape a proof needs
    is pointwise avoidance-failure at a fixed small modulus on the
    adaptive class — not an exponential lower bound. Standing fence:
-   aggregate/Weyl machinery is walled for pointwise minima (L545(d)).
+   aggregate/Weyl machinery is walled for pointwise minima (L545(d), an
+   open row quoted with no proof in this tree).
 3. **The minimal-modulus form (aim the next attempt here).** b_N even
    infinitely often is SUFFICIENT for non-realization, one parity bit
    per hop, certificate m_0 + S_N >= 2^{H_N} per even index; measured
@@ -212,7 +213,8 @@ pass bars 1 or 4. The frontier after it:
    density p*" — strictly weaker, with ~0.18 of measured slack, and
    needing no recurrence statement.** Standing fence unchanged: the
    route from depth-symmetry to the density bound via
-   equidistribution is walled by L545(d); a fence-legal proof must
+   equidistribution is walled by L545(d), an open row quoted with no proof
+   in this tree; a fence-legal proof must
    account the adversary's steering cost pointwise (the lead records
    the information-critical shape as a heuristic).
 

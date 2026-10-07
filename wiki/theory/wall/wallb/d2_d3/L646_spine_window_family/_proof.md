@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T11:30:29Z
-updated: 2026-07-30T11:30:29Z
+updated: 2026-10-07T20:45:39Z
 ---
 
 # theory/wall/wallb/d2_d3/L646_spine_window_family/_proof
@@ -33,17 +33,28 @@ solved for `h`: a shift `r` is legal exactly when
 `r + steer(2^r z_j) = g_{j-1}`, which caps `r` at one depth past the
 odd chain's death. For `m = -1`: (S1) is the identity
 `3 z_k + 1 = 3(3^(k+1) 2^(t-k) - 1) + 1 = 3^(k+2) 2^(t-k) - 2`,
-whose 2-adic valuation is 1 for `k <= t-1`, giving gap 0 and the
-next segment state; `z_k == -1 == 8 (mod 9)` since
-`9 | 3^(k+1) 2^(t-k)` for `k <= t-1`, and `steer(8 mod 9) = 0 = g_k`
-— legal. (S2) at `k = t` the power of two is exhausted:
-`z_t = (3^(t+1) - 1)/2^V` with `V = v2(3^(t+1) - 1)`; retrace
-legality needs `steer(z_t) = g_{t-1} = 0`, i.e. `z_t in {2, 8} mod
-9` after the shift — the mod-16 computation gives legality iff
-`V = 1`, and `v2(3^(t+1) - 1) = 1` iff `t+1` is odd iff `t` is even.
-(S3) the segment contributes no gap weight, so L645's envelope on
-the `m = -1` chain gives `zeta_j < 1` for `j <= t+1`; by L645 T5 no
-event fires there, so `j >= t+2`. (S4) is the lifting-the-exponent
+whose 2-adic valuation is 1 for `k <= t-2`, giving gap `g_k = 0` and
+the next segment state; at `k = t-1` it is `2(3^(t+1) - 1)`, so
+`g_{t-1} = V` below. `z_k == -1 == 8 (mod 9)` since
+`9 | 3^(k+1) 2^(t-k)` for `1 <= k <= t-1`, and
+`steer(8 mod 9) = 0 = g_{k-1}` — legal. (S2) at `k = t` the power of
+two is exhausted: `z_t = (3^(t+1) - 1)/2^V` with
+`V = v2(3^(t+1) - 1) = g_{t-1}`; retrace legality needs
+`steer(z_t) = g_{t-1} = V`. As `9 | 3^(t+1)`,
+`z_t == -2^(-V) (mod 9)`, so `steer(z_t)` is the least `a >= 0` with
+`a == V` or `a == V+4 (mod 6)`: it is 1 at `V = 1`, it is 0, 1, 2, 3
+at `V = 2, ..., 5`, and it is at most 5 < `V` for `V >= 6`. So
+legality holds iff `V = 1`, and `v2(3^(t+1) - 1) = 1` iff `t+1` is
+odd iff `t` is even.
+(S3) by L645 T3, `m_j = -1 <= 0` puts the event on the `eta_j > 0`
+arm, where L645 T5 requires `zeta_j > 1`. On the spine
+`a_{j-1-k} = g_k`, so `G_k = g_0 + ... + g_{k-1}` is 0 for
+`k <= t-1` and `V` at `k = t`. For `j <= t` this gives
+`zeta_j = 1 - (2/3)^j < 1`. An odd head at depth `j >= t+1` retraces
+the gate, so `V = 1` and `t` is even (S2); then
+`zeta_{t+1} = 1 - (2/3)^t + 2^(t+1)/3^(t+1) = 1 - (2/3)^t/3 < 1`.
+So no event fires at `j <= t+1`, every `m = -1` event has `t` even,
+and `j >= t+2`. (S4) is the lifting-the-exponent
 valuation `v2(3^(t+2) - 1) = v2(t+2) + 2` for even `t`, read on
 `(3^(t+2)-1)/2`.
 

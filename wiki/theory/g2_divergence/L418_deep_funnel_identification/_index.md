@@ -3,7 +3,8 @@ name: theory/g2_divergence/L418_deep_funnel_identification
 desc: |
   L418 — REFUTED AS WRITTEN: its predicate that no quoted input
   except L402 has a claim card of its own here is false because
-  L543--L545 stand at tier 0; its one-object identification was
+  L543--L545 have claim cards here (L543 and L544 at tier 0, L545
+  open); its one-object identification was
   also refuted as stated, in L567's verification; L567 carries only
   the re-scoped identity, obstruction and conditional transfer.
 tags: []
@@ -64,7 +65,7 @@ depends_on:
   - L419
   - L548
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T20:29:29Z
+updated: 2026-10-07T22:11:43Z
 ---
 
 # theory/g2_divergence/L418_deep_funnel_identification

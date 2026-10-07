@@ -1,0 +1,107 @@
+Leg A: thresholds from orbit-derived rho
+  [info] k=1: distinct M_c = [1], dipless classes = 1/2 (odd k: not asserted)
+  [ok] k=2: distinct M_c = [0, 1], dipless classes = 1/4 (M_c in {0, 1} asserted)
+  [info] k=3: distinct M_c = [0, 1], dipless classes = 2/8 (odd k: not asserted)
+  [ok] k=4: distinct M_c = [0, 1], dipless classes = 3/16 (M_c in {0, 1} asserted)
+  [info] k=5: distinct M_c = [0, 1], dipless classes = 4/32 (odd k: not asserted)
+  [ok] k=6: distinct M_c = [0, 1], dipless classes = 8/64 (M_c in {0, 1} asserted)
+  [info] k=7: distinct M_c = [0, 1], dipless classes = 13/128 (odd k: not asserted)
+  [ok] k=8: distinct M_c = [0, 1], dipless classes = 19/256 (M_c in {0, 1} asserted)
+  [info] k=9: distinct M_c = [0, 1], dipless classes = 38/512 (odd k: not asserted)
+  [ok] k=10: distinct M_c = [0, 1], dipless classes = 64/1024 (M_c in {0, 1} asserted)
+  [info] k=11: distinct M_c = [0, 1], dipless classes = 128/2048 (odd k: not asserted)
+  [ok] k=12: distinct M_c = [0, 1], dipless classes = 226/4096 (M_c in {0, 1} asserted)
+  [info] k=13: distinct M_c = [0, 1], dipless classes = 367/8192 (odd k: not asserted)
+  [ok] k=14: distinct M_c = [0, 1], dipless classes = 734/16384 (M_c in {0, 1} asserted)
+  [info] k=15: distinct M_c = [0, 1], dipless classes = 1295/32768 (odd k: not asserted)
+  [ok] k=16: distinct M_c = [0, 1], dipless classes = 2114/65536 (M_c in {0, 1} asserted)
+  [info] k=17: distinct M_c = [0, 1], dipless classes = 4228/131072 (odd k: not asserted)
+  [ok] k=18: distinct M_c = [0, 1], dipless classes = 7495/262144 (M_c in {0, 1} asserted)
+Leg B: threshold semantics vs orbit oracle
+  [ok] k=1: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=2: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=3: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=4: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=5: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=6: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=7: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=8: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=9: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=10: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=11: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=12: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=13: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=14: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=15: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=16: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=17: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=18: per class, first oracle member index == M_c; far members accepted; dipless classes reject
+  [ok] k=1: upward closure in every class, n <= 2^20
+  [ok] k=2: upward closure in every class, n <= 2^20
+  [ok] k=3: upward closure in every class, n <= 2^20
+  [ok] k=4: upward closure in every class, n <= 2^20
+  [ok] k=5: upward closure in every class, n <= 2^20
+  [ok] k=6: upward closure in every class, n <= 2^20
+  [ok] k=7: upward closure in every class, n <= 2^20
+  [ok] k=8: upward closure in every class, n <= 2^20
+  [ok] k=9: upward closure in every class, n <= 2^20
+  [ok] k=10: upward closure in every class, n <= 2^20
+  [ok] k=11: upward closure in every class, n <= 2^20
+  [ok] k=12: upward closure in every class, n <= 2^20
+Leg C: second DFA construction, Hopcroft minimisation
+  [ok] k=2: second DFA == oracle on all n <= 65536
+  [ok] k=2: second DFA == oracle, every class at m in (0, 1, 2, 3, 2^20+5)
+  [ok] k=2: non-canonical words (trailing zeros) rejected
+  [ok] k=2: empty word rejected
+  [ok] k=2: Hopcroft minimal size 5 == asserted 5 (second DFA had 12 states)
+  [ok] k=4: second DFA == oracle on all n <= 65536
+  [ok] k=4: second DFA == oracle, every class at m in (0, 1, 2, 3, 2^20+5)
+  [ok] k=4: non-canonical words (trailing zeros) rejected
+  [ok] k=4: empty word rejected
+  [ok] k=4: Hopcroft minimal size 7 == asserted 7 (second DFA had 44 states)
+  [ok] k=6: second DFA == oracle on all n <= 65536
+  [ok] k=6: second DFA == oracle, every class at m in (0, 1, 2, 3, 2^20+5)
+  [ok] k=6: non-canonical words (trailing zeros) rejected
+  [ok] k=6: empty word rejected
+  [ok] k=6: Hopcroft minimal size 10 == asserted 10 (second DFA had 178 states)
+  [ok] k=8: second DFA == oracle on all n <= 65536
+  [ok] k=8: second DFA == oracle, every class at m in (0, 1, 2, 3, 2^20+5)
+  [ok] k=8: non-canonical words (trailing zeros) rejected
+  [ok] k=8: empty word rejected
+  [ok] k=8: Hopcroft minimal size 25 == asserted 25 (second DFA had 732 states)
+  [ok] k=10: second DFA == oracle on all n <= 65536
+  [ok] k=10: second DFA == oracle, every class at m in (0, 1, 2, 3, 2^20+5)
+  [ok] k=10: non-canonical words (trailing zeros) rejected
+  [ok] k=10: empty word rejected
+  [ok] k=10: Hopcroft minimal size 38 == asserted 38 (second DFA had 2946 states)
+  [ok] k=12: second DFA == oracle on all n <= 65536
+  [ok] k=12: second DFA == oracle, every class at m in (0, 1, 2, 3, 2^20+5)
+  [ok] k=12: non-canonical words (trailing zeros) rejected
+  [ok] k=12: empty word rejected
+  [ok] k=12: Hopcroft minimal size 75 == asserted 75 (second DFA had 11838 states)
+  [ok] k=14: second DFA == oracle on all n <= 65536
+  [ok] k=14: second DFA == oracle, every class at m in (0, 1, 2, 3, 2^20+5)
+  [ok] k=14: non-canonical words (trailing zeros) rejected
+  [ok] k=14: empty word rejected
+  [ok] k=14: Hopcroft minimal size 118 == asserted 118 (second DFA had 47686 states)
+  [ok] k=16: second DFA == oracle on all n <= 262144
+  [ok] k=16: second DFA == oracle, every class at m in (0, 1, 2, 3, 2^20+5)
+  [ok] k=16: non-canonical words (trailing zeros) rejected
+  [ok] k=16: empty word rejected
+  [ok] k=16: Hopcroft minimal size 352 == asserted 352 (second DFA had 192382 states)
+  [ok] k=18: second DFA == oracle on all n <= 262144
+  [ok] k=18: second DFA == oracle, every class at m in (0, 1, 2, 3, 2^20+5)
+  [ok] k=18: non-canonical words (trailing zeros) rejected
+  [ok] k=18: empty word rejected
+  [ok] k=18: Hopcroft minimal size 645 == asserted 645 (second DFA had 771444 states)
+Leg D: automaton-free Myhill-Nerode lower bound
+  [ok] k=2: distinct residual signatures (|u| <= 8, |v| <= 8) = 5 == asserted 5
+  [ok] k=4: distinct residual signatures (|u| <= 9, |v| <= 9) = 7 == asserted 7
+  [ok] k=6: distinct residual signatures (|u| <= 10, |v| <= 10) = 10 == asserted 10
+  [ok] k=8: distinct residual signatures (|u| <= 11, |v| <= 11) = 25 == asserted 25
+Leg E: falsifiability of legs B and C
+  [ok] k=10: mutated M_c 0 -> 1 at class 512 is caught by the second DFA's per-class oracle comparison
+  [ok] k=10: every M_c = 1 class lies below 2^(k-1) (2 classes)
+  [ok] k=10: mutated M_c 1 -> 0 at class 1 fails the leg-B semantics check
+  [ok] k=10: off-by-one-period threshold at class 1 fails the leg-B semantics check
+ALL CHECKS PASS

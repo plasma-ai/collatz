@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:09:18Z
-updated: 2026-10-07T20:15:17Z
+updated: 2026-10-07T20:44:17Z
 ---
 
 # Proof of L262 (the slack-frontier law)
@@ -99,12 +99,13 @@ law asserts this bound is EXACT: at that E the cheapest beater
 strictly undercuts (failure occurs), and below it no defined cell
 fails (no holes). Strictness at the frontier is the dominance of
 the 2-power terms: the ladder branch carries 2^(E - s) while a
-beater carries 2^(E - e_u) with e_u > s. At c = +1 this is a
-one-line proof: rho < 2^(E') on every chain (the margin identity
-gives rho = 2^(E') - 3^R v < 2^(E')), so the beater branch is
-below 2^(E - e_u + 2) <= 2^(E - 2) = 2^(E - s) < ladder. At
-c = -1 the same dominance holds in-window (verified cell-by-cell;
-the beater's minimal rho_u never absorbs the 2-power gap). The
+beater carries 2^(E - e_u) with e_u > s. At both signs the
+dominance holds in-window (verified cell-by-cell; the beater's
+minimal rho_u never absorbs the 2-power gap). No one-line bound
+replaces the check at c = +1: an INTO-u chain satisfies
+3^R v + c rho_u = 2^(E') u, so only rho_u < 2^(E') u follows, and
+rho_u < 2^(E') can fail (u = 341, chain 151 -> 227 -> 341, word
+(1, 1), has rho_u = 5 > 4 = 2^(E')). The
 enumeration (exact integer arithmetic, all INTO-1 and INTO-u
 censuses to depth 8, E <= 30) certifies, at all 14 (sign, r)
 pairs: E_fail(r) = min_u [e_u + B_u(r)] on defined landings, with

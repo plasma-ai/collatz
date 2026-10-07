@@ -15,40 +15,28 @@ id: L411
 statement: |
   Conventions: T_c(x) = (3x + c)/2 for odd x, x/2 for even x,
   c in {+1, -1}; the parity word of an orbit stretch writes 1 at
-  odd values, 0 at even; for a finite word w of length n with b
-  ones, D(w) = 2^n - 3^b and rho_c(w) = c sum over the positions
+  odd values, 0 at even; for a finite word w of length N with b
+  ones, D(w) = 2^N - 3^b and rho_c(w) = c sum over the positions
   k with w_k = 1 of 3^{(number of ones after k)} 2^k, so that a
   periodic orbit of T_c with word w has value
   x_0 = rho_c(w)/D(w), and w is an INTEGER CYCLE WORD iff
   D(w) divides rho_c(w) (integrality at one rotation forces it at
   all, since T_c preserves integrality). The lower Christoffel
   word of slope p/q (gcd(p,q) = 1) is the length-(p+q) word with
-  w_i = floor((i+1)p/(p+q)) - floor(ip/(p+q)). THEOREM TP: for
+  w_i = floor((i+1)p/(p+q)) - floor(ip/(p+q)). CONJECTURE TP: for
   every Farey-adjacent pair u, v of lower Christoffel words
   (|p_1 q_2 - p_2 q_1| = 1) with D(u) and D(v) of the SAME SIGN
   and |D(u) D(v)| >= 2, and for ALL m, n >= 1 and both signs c:
   gcd(rho_c(u^m v^n), D(u^m v^n)) <= |D(u^m v^n)|/2. Hence no
-  rotation of any u^m v^n is an integer cycle word, and the
-  exclusion is floor-free (no value bound enters). ENGINE (split
+  rotation of any u^m v^n is an integer cycle word. ENGINE (split
   rigidity): gcd(rho_c(w), D(w)) divides the splitting form
-  X(u, v) at EVERY factorization w = u v. COMPLEMENTARY COVERAGE,
-  recorded not warranted: UK-1 (all tree pairs including
-  mixed-sign at every distance >= 2), UK-2 (the complete a^m b^k
-  classification; its Rhin import is unverified against the French
-  original, 22x slack declared), the support law and all-alphabet
-  theorems (54 classes, every tree T_e), exact equality
-  gcd = gcd(Psi_a, Psi_b) on rigid pairs, and 88 replayable Pillai
-  certificates. SOURCE-DECLARED CAVEATS, binding on consumption: a
-  literature pass is owed before mint-grade consumption
-  (Halbeisen-Hungerbuhler 1997 Lemma 9 / the Knight neighborhood);
-  UK-2's Rhin import is unverified against the French original
-  (22x slack, declared). [map: T_c, both signs, named
-  in-statement]
+  X(u, v) = rho_c(u) D(v) - rho_c(v) D(u) at EVERY factorization
+  w = u v. [map: T_c, both signs, named in-statement]
 status: open
 depends_on:
   - L1
 created: 2026-07-24T12:25:00Z
-updated: 2026-10-07T20:18:26Z
+updated: 2026-10-07T20:45:47Z
 ---
 
 # theory/g0_cycles/L411_theorem_tp_christoffel_exclusion
@@ -117,16 +105,22 @@ terminating procedure) and the executed P13 overflow repair with its
 exact 1,086-scale all-empty census; that flank has no claim here, so
 extending TP beyond the pair family is open work outside this
 claim's scope. Declared repair: the statement field differs from
-the text reviewed on 2026-09-18 by exactly one edit, the removal of
-the refuted clause "-- the known cycles escape exactly through the
-|D| = 1 Catalan fence," from the "Hence" sentence, which reads
-"Hence no rotation of any u^m v^n is an integer cycle word, and the
-exclusion is floor-free (no value bound enters)." Every other
-sentence of the field -- the label THEOREM, the ENGINE sentence with
-its undefined X(u, v), the COMPLEMENTARY COVERAGE and
-SOURCE-DECLARED CAVEATS paragraphs and the "floor-free" clause -- is
-the reviewed text, with the grade's repair sketch for them on the
-Roadmap.
+the text reviewed on 2026-09-18 by the removal, at the filing that
+day, of the refuted clause "-- the known cycles escape exactly
+through the |D| = 1 Catalan fence," from the "Hence" sentence, and
+by the corrections of 2026-10-07 recorded in the Standing. The
+inventory and caveat paragraphs moved out of the field on
+2026-10-07 read, verbatim: "COMPLEMENTARY COVERAGE, recorded not
+warranted: UK-1 (all tree pairs including mixed-sign at every
+distance >= 2), UK-2 (the complete a^m b^k classification; its Rhin
+import is unverified against the French original, 22x slack
+declared), the support law and all-alphabet theorems (54 classes,
+every tree T_e), exact equality gcd = gcd(Psi_a, Psi_b) on rigid
+pairs, and 88 replayable Pillai certificates. SOURCE-DECLARED
+CAVEATS, binding on consumption: a literature pass is owed before
+mint-grade consumption (Halbeisen-Hungerbuhler 1997 Lemma 9 / the
+Knight neighborhood); UK-2's Rhin import is unverified against the
+French original (22x slack, declared)."
 
 **How to verify.** `evidence/main.py` regenerates the small-slope
 grid deterministically: all lower Christoffel words with slopes
@@ -204,11 +198,23 @@ described as base-case coverage, and the refuted clause is removed
 from the statement field -- the one statement edit (Statement
 notes), which makes the current statement a new frozen text this
 record does not warrant at any tier. The grade's other repair items
-need author judgment beyond its words and stand on the Roadmap with
-the reviewed text in place. The reviewer disclosed one exposure --
-while confirming the frozen subject its `git show ... | grep`
-printed the card's front-matter lines `status: proved` and
-`tier: 0` and L411's row of the frozen `wiki/standing.md`, after
+stood on the Roadmap with the reviewed text in place until
+2026-10-07. On 2026-10-07 the statement field was corrected against
+the grade's condition 1 and the report's findings 1, 3, 6, 7 and 8
+(`evidence/verify/refutation_review/report.md`, Findings): the label
+from "THEOREM TP" to "CONJECTURE TP"; the "Hence" sentence from
+"..., and the exclusion is floor-free (no value bound enters)" to
+the non-integrality consequence alone (no argument supports the
+clause); the ENGINE sentence's undefined "X(u, v)" to
+"X(u, v) = rho_c(u) D(v) - rho_c(v) D(u)", the reviewer's candidate,
+proved by the report's attack 10 to satisfy the divisibility at
+every factorization, which does not by itself give TP; the
+COMPLEMENTARY COVERAGE and SOURCE-DECLARED CAVEATS paragraphs from
+the field to the Statement notes, verbatim; and the word length
+from n to N, so that n is the exponent alone. The reviewer
+disclosed one exposure -- while confirming the frozen subject its
+`git show ... | grep` printed the card's front-matter lines
+`status: proved` and `tier: 0` and L411's row of the frozen `wiki/standing.md`, after
 every attack had run and every finding was drafted -- and the grader
 ruled it immaterial by the content test (the exposed lines carry no
 mathematics, no proof material and no author advocacy; nothing in
@@ -267,18 +273,14 @@ the two-block Christoffel concatenations]].
   and already contain the known cycles, so a proof must use the word
   structure of the trapped periodic points; the trivial-word pairs
   are proved in the report.
-- [ ] The grade's remaining repair items, author judgment beyond its
-  words, the reviewed text standing meanwhile: define X(u, v) or
-  drop the ENGINE sentence (the reviewer's candidate
-  X = rho_u D_v - rho_v D_u satisfies gcd(rho(uv), D(uv)) | X at
-  every factorization but does not give TP); move the COMPLEMENTARY
-  COVERAGE and SOURCE-DECLARED CAVEATS paragraphs out of the
-  statement field or define their terms (the statement notes already
-  carry them); extend `evidence/main.py` to the trivial words 0 and
-  1 and describe the grid as base-case coverage in its docstring;
-  settle the "floor-free" clause, which no argument supports; use
-  one letter for the word length and one for the exponent; and
-  reconsider the label THEOREM on an open statement.
+- [x] The grade's statement repair items, applied on 2026-10-07
+  (Standing): X(u, v) defined as the reviewer's candidate, the
+  inventory and caveat paragraphs moved to the Statement notes, the
+  "floor-free" clause removed, one letter each for the word length
+  and the exponent, and the label CONJECTURE on the open statement.
+- [ ] The grade's evidence repair item: extend `evidence/main.py` to
+  the trivial words 0 and 1 and describe the grid as base-case
+  coverage in its docstring.
 - [x] The grade's condition 4 on the consumer pages:
   `theory/wall/_index.md` and the Halbeisen-Hungerbuhler 1997
   library card describe TP as open, not as a theorem or a result
@@ -302,7 +304,7 @@ the two-block Christoffel concatenations]].
    (`route_b_interval.py`) is the per-pair reduction to start from.
 2. The literature pass -- it gates every mint-grade consumer and is
    the cheapest of the open items.
-3. The statement repairs above, then the fresh review.
+3. The evidence repair above, then the fresh review.
 4. Any extension of TP beyond the pair family starts from the
    beyond-pair flank described in the statement notes, which has no
    claim here.

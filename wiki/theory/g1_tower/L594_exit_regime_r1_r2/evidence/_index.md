@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:55:00Z
-updated: 2026-10-03T01:41:48Z
+updated: 2026-10-07T21:39:09Z
 ---
 
 # theory/g1_tower/L594_exit_regime_r1_r2/evidence
@@ -23,12 +23,12 @@ updated: 2026-10-03T01:41:48Z
 
 [[theory/g1_tower/L594_exit_regime_r1_r2/evidence/main.py|main.py]]: ...
 
-[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/_index|verify/]]: Independent verification records for L594 as of 2026-09-17:
-refutation_review_cycle1/ is the first fresh-context
-review, a focused record carrying no tier (grade WITHHELD on an
-isolation boundary); refutation_review_cycle2/ is the second,
-on a tightened read set, with verdict refutation-failed, grade PASS
-asserting tier 1, two runnable legs and a run sheet.
+[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/_index|verify/]]: Independent verification records for L594: refutation_review_cycle1/
+and refutation_review_cycle2/ review the statement as of 2026-09-17
+(the first WITHHELD, no tier; the second PASS, tier 1 for that text);
+refutation_review_cycle3/ is the blind review of the statement as
+corrected on 2026-10-07, verdict refutation-failed, grade PASS
+asserting tier 1, and the record of standing for the current text.
 
 ***
 

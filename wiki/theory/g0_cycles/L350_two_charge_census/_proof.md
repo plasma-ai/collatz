@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:50:00Z
-updated: 2026-10-07T20:18:12Z
+updated: 2026-10-07T20:45:47Z
 ---
 
 # L350: proof
@@ -70,8 +70,8 @@ unique.)
 
 via the explicit bijection of secs. 3–4. Every T-multiplier of the
 form -alpha/beta (all odd multipliers prime to p arise this way) is
-therefore an enumerable cycle census. Same-sign censuses are
-all-positive (sec. 5).
+therefore an enumerable cycle census. Positive-charge censuses are
+all-positive and negative-charge censuses all-negative (sec. 5).
 
 ## 1. Closure algebra and the boundary split
 
@@ -110,9 +110,11 @@ In C(u, gamma) the j = 0 term is gamma_1 3^{2K-1} 2^0 — odd; every
 j >= 1 term carries 2^{c_j} with c_j >= 1 — even. So C(u, gamma) is
 odd, in particular nonzero, and the same holds for every cyclic
 rotation of the pair (u, gamma). Along a chain, 3 z_i + gamma_i d'
-is even (odd plus odd) and nonzero (3 z_i = -gamma_i d' is
-impossible: 3 !| d' since d' | q and gcd(q, 3) = 1), so a_i >= 1 is
-automatic and every element is odd.
+is even (odd plus odd) and nonzero, since it equals
+2^{a_i} z_{i+1} with z_{i+1} odd and nonzero (the chain's
+definition; in sec. 3, where the chain is built, it equals
+2^{a_1} zeta_2 with zeta_2 odd by the oddness of the rotated carry
+sum), so a_i >= 1 is automatic and every element is odd.
 
 ## 3. Pair to chain
 
@@ -182,9 +184,11 @@ normalization is a property of the chain, not of the cut.
 For alpha, beta > 0 every term of C(sigma^i(u, gamma)) is positive,
 so every rotated carry sum is positive, and by the rotated (1) every
 element z_i = d' C(sigma^{i-1}(u, gamma))/Delta2 > 0 (Delta2 > 0).
-Same-sign censuses therefore consist of all-positive chains —
-a +1-side statement. Mixed-sign censuses genuinely realize elements
-of both signs (exhibited in the evidence).
+Positive-charge censuses therefore consist of all-positive chains —
+a +1-side statement. For alpha, beta < 0 every term is negative and
+the same argument gives every z_i < 0: negative-charge censuses
+consist of all-negative chains. Mixed-sign censuses genuinely
+realize elements of both signs (exhibited in the evidence).
 
 ## 6. The realized census at the corner cell
 

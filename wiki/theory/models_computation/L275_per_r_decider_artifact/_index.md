@@ -29,16 +29,17 @@ statement: |
   the automaton; (4) the per-r floor certificates r = 1..4 at
   c = -1 (79 + 1 classes) re-verified by an import-disjoint
   verifier (in-branch and author-written -- NOT structural
-  independence, recorded as such); (5) the minimized realized-set
-  sizes are |Real_r| = 5, 13, 45-46, 156-158 for r = 1..4 --
-  Theta(3^r) scale on data, with no blow-up at r = 4. [map:
+  independence, recorded as such); (5) the minimized automata for
+  Real_r^c have 5, 13, 46, 158 states at c = -1 and 5, 13, 45, 156
+  at c = +1 for r = 1..4 -- Theta(3^r) scale on data, with no
+  blow-up at r = 4. [map:
   FO(N, +, V_2) decider packaging over L274's setting, r <= 4]
 status: proved
 tier: 0
 depends_on:
   - L274
 created: 2026-07-24T12:45:00Z
-updated: 2026-10-07T20:22:45Z
+updated: 2026-10-07T20:43:14Z
 ---
 
 # theory/models_computation/L275_per_r_decider_artifact
@@ -72,10 +73,10 @@ records but cannot warrant. The automata, the fixture tables, and
 the floor certificates stay with the earlier record and are not
 ported; clause (4)'s independence caveat is the source's own and
 is preserved verbatim because it bounds what the certificates
-prove. The ranges in clause (5) are the two signs, not two runs:
-the minimized automata have 5, 13, 46 and 158 states at c = -1 and
-5, 13, 45 and 156 at c = +1, as L274's evidence records; |Real_r|
-there counts automaton states, Real_r^c itself being infinite.
+prove. Clause (5) gives the minimized state counts per sign, as
+L274's evidence records; the source wrote them as |Real_r| = 5, 13,
+45-46, 156-158, ranges over the two signs that count automaton
+states, Real_r^c itself being infinite.
 
 **Area frame.** [[theory/models_computation/_index|The models_computation
 chapter frames the definability lane's artifact row: the per-r
@@ -103,7 +104,11 @@ census above; all clauses adopted from the source row of record at
 its recorded standing. Recorded by the filing author (tier 0).
 Consumer: L284's definability-corpus read. On 2026-10-07 the
 statement note on clause (5) was corrected: its ranges are the two
-signs' minimized state counts, not two minimization runs.
+signs' minimized state counts, not two minimization runs. On
+2026-10-07 the statement's clause (5) was corrected from
+|Real_r| = 5, 13, 45-46, 156-158 to the per-sign minimized
+automaton state counts 5, 13, 46, 158 at c = -1 and 5, 13, 45, 156
+at c = +1 (L274 `_proof.md`, section 9, "Machine record").
 
 ## Roadmap
 

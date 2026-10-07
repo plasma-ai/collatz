@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T12:10:00Z
-updated: 2026-10-07T20:47:45Z
+updated: 2026-10-07T22:10:36Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/board_composition_path
@@ -60,8 +60,9 @@ refuted-as-stated clause.
 
 An end-to-end map on the G2' kill (a proof sketch in the sense of
 `docs/anatomy.md`); the map asserts navigation, never standing, and its
-composed warrant covers the contiguous held prefix only (entries 1–6:
-minimum tier 0, scope-qualified; entry 4 is route-level).
+composed warrant covers the contiguous held prefix only (entries 1–5:
+minimum tier 0, scope-qualified; entry 4 is route-level; entry 6's
+financing legs are open rows).
 
 Two facts frame the chain. First, the DIV and CARRY objects sit at different
 scopes, and the difference is the whole of this map's relation to its target.
@@ -148,7 +149,7 @@ entry 1.
    The seam's surviving open content is the clause apparatus's non-ledger
    uses (the weighted HIGH/DECAY interface with a payoff still to name),
    the CARRY face, and the H2 channel.
-6. **HELD — L536/L537/L538/L539 (each tier 0), the KS financing legs.**
+6. **OPEN — L536–L539 (open rows, quoted with no proof in this tree), the KS financing legs.**
    Entrance-band package with Lemma ST; the wedge kill (≤ 2^j/j^4, j ≥ 2311,
    exact-integer closure); the far-band cap (≤ 2^j/j^3 exact on
    j ∈ [994, 100000]; analytic ~2^{0.9502j} beyond); the chain-suffix visit
@@ -194,8 +195,9 @@ entry 1.
     FLOOR held, every hypothetical H2 realization pushed onto the CARRY
     face.
 11. **HELD — L396 (tier 0), the CARRY carrier.** The face definition and the
-    exhaustive depth split (SAT: orbit depths ≤ D; DEEP: unbounded); the
-    forced-structure legs ride recorded standing only.
+    exhaustive depth split (SAT: orbit depths ≤ D; DEEP: unbounded); of the
+    forced-structure legs only (F1) is proved there, and (F2), (F3) and the
+    survivor-class reading sit in L396's open part.
 12. **HELD — L566 (tier 0), the four-gap reduction** composing L540–L545,
     L402, L548 (tier 0, narrowed; as of 2026-09-18 it read tier 1) — riders
     carried verbatim: L544(e)'s margin quarantine, and L548's narrowed

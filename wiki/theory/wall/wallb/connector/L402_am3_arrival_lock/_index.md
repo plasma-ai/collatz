@@ -48,17 +48,23 @@ tier: 0
 depends_on:
   - L336
 created: 2026-07-24T12:15:00Z
-updated: 2026-10-07T20:23:16Z
+updated: 2026-10-07T22:21:06Z
 ---
 
 # theory/wall/wallb/connector/L402_am3_arrival_lock
 
 [[theory/wall/wallb/connector/_index|..]]
 
+[[theory/wall/wallb/connector/L402_am3_arrival_lock/_proof|_proof]]: Proof of L402 clause (i), the word-determination lock: the plus
+lane's affine transport 2^s y_s = 3^o(s) y_0 + K_W with K_W fixed
+by the parity word, read mod 3^o(s). Clauses (ii)-(iv) are the
+statement's open part and are not proved here.
+
 [[theory/wall/wallb/connector/L402_am3_arrival_lock/evidence/_index|evidence/]]: Machine evidence for L402 (i): the word-determination
 congruence -- 2^(s+v_s) m_s mod 3^o(s) constant on every realized
 parity-word class -- checked exhaustively over all odd starts
-x_0 < 60000 at s = 12 (--full: x_0 < 400000, s = 12 and 16).
+3 <= x_0 < 60000 at s = 12 (--full: 3 <= x_0 < 400000, s = 12 and
+16).
 
 ***
 
@@ -129,37 +135,34 @@ canonical past an explicit threshold — so the open recurrence
 question would be x2-x3 coset equidistribution, never exotic
 mantissas, with two instrument classes retired]].
 
-**Standing.** Clause (i) verified exhaustively in-tree at the
-stated ranges (and elementary from the affine transport of the
-plus lane: with y_k = x_k + 1, an odd step gives 2 y_{k+1} = 3 y_k
-and an even step 2 y_{k+1} = y_k + 1, so 2^s y_s = 3^{o(s)} y_0 + K_W
-with the integer K_W determined by W, and
-2^{s + v_s} m_s = 2^s y_s == K_W (mod 3^{o(s)}));
-clauses (ii)-(iv) author-recorded, their derivation not held here.
-Recorded by the filing author (tier 0); never promoted by its own
-filer. The statement text was reworded to remove predecessor
-identifiers and stale standing glosses; its mathematical content is
-unchanged (the text before the rewording, as this path stood on
-2026-09-17, is not retained). On 2026-10-07 the statement was
-re-scoped to what this tree proves: clause (i) stays asserted, and
-clauses (ii) CANONICALIZATION (with its 100%-canonical-tail and
-canonical-boundary consequences), (iii) GRQ-3 and (iv) TYPING moved
-to the statement's open part, not proved in this tree. Consumers: the
-v3_pre_repay_recurrence door cites this claim as the
-typing of its residual.
+**Standing.** Clause (i) is proved in [_proof.md](_proof.md) from
+the plus lane's affine transport: with y_k = x_k + 1, an odd step
+gives 2 y_{k+1} = 3 y_k and an even step 2 y_{k+1} = y_k + 1, so
+2^s y_s = 3^{o(s)} y_0 + K_W with K_W an integer determined by W
+alone, and 2^{s+v_s} m_s = 2^s y_s == K_W (mod 3^{o(s)});
+evidence/main.py checks the congruence exhaustively at the stated
+ranges. Clauses (ii) CANONICALIZATION, (iii) GRQ-3 and (iv) TYPING
+are author-recorded: their derivation and clause (iii)'s window
+data are not held in this repository, so they stand in the
+statement's OPEN part, not as conclusions; the row's status judges
+clause (i) only. Recorded by the filing author (tier 0); never
+promoted by its own filer. On 2026-10-07 the statement was
+re-scoped to what this tree proves, moving (ii)-(iv) to its open
+part.
 
 ## Roadmap
 
-- [x] Clause (i), the word-determination lock, verified exhaustively
-  in-tree at the stated ranges (and elementary from the plus lane's
-  affine transport).
+- [x] Clause (i), the word-determination lock, proved in
+  [_proof.md](_proof.md) from the plus lane's affine transport and
+  verified exhaustively in-tree at the stated ranges.
 - [x] Clauses (ii)-(iv) held as the statement's open part,
   author-recorded and not proved in this tree; their derivation and
   clause (iii)'s 518,451-window data are not held here, and the
   window verification is recorded, not re-run.
 - [x] Consumed: the
   [[research/wall/wallb/connector/theorem_uc_undercut_ledger_l336/doors/v3_pre_repay_recurrence/_index|v3_pre_repay_recurrence]]
-  door cites this claim as the typing of its residual.
+  door cites this claim's open clause (iv) as the typing of its
+  residual, not proved in this tree.
 - [ ] The promotion path, deliberately not claimed by this filing:
   re-derive the canonicalization threshold (ii) against window data
   regenerated and held in this repository.

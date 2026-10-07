@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T14:17:39Z
-updated: 2026-10-07T21:06:47Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/div/dwell_cap_theorem_l343/leads/corset_chain_dependency_hub
@@ -51,8 +51,8 @@ conversely, a single retained independent pass on L343 lifts that cap on all
 three at once. It does not promote them: as of 2026-10-07 L343, L533, L534 and
 L547 all read tier 0, each for want of a retained review record of its own, so
 each consumer still needs its own retained review, and L534 also waits on L533.
-Beyond the chain, L343's card names six further proved consumers (L341, L393,
-L413, L535, L540, L565). For anyone pricing verification work in this chapter,
+Beyond the chain, L343's card names six further consumers (L341, L393,
+L413 and L565, proved, and L535 and L540, open rows). For anyone pricing verification work in this chapter,
 L343 is the highest-leverage single row: one pass removes a shared gate from
 every consumer.
 

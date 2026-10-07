@@ -14,7 +14,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:08:15Z
+updated: 2026-10-07T22:17:27Z
 ---
 
 # research/wall/wallk/backward_walk_duality_certificates_l564/leads/four_move_supply_weld
@@ -135,7 +135,7 @@ draw on:
 section says so, and its cross-area alias already displays the word
 dictionary]]. Meanwhile
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index|L199 holds the identical
-lemma at tier 1: its window bijection at (k, d) = (E, l) is clause (d), and
+lemma at tier 0: its window bijection at (k, d) = (E, l) is clause (d), and
 its at-most-one-sporadic-member-per-scale count is clause (e)]], with
 [[theory/g0_cycles/L118_joint_local_blindness/_index|L118 part (A) as the unrefined
 bijection]] and

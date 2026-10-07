@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:32:00Z
-updated: 2026-07-30T02:32:00Z
+updated: 2026-10-07T20:44:09Z
 ---
 
 # theory/g1_tower/L597_saturated_flat_family/_proof
@@ -65,3 +65,19 @@ with `d`.
 `m' < m`, `max(1, m'/m) = 1`: both factors of any
 cofactor-novelty-shaped payment are exactly one, at local reset entry
 `5d`.
+
+**The recorded counterfamily (the narrowed wall clause).** For
+`D >= 2`, `9` is invertible mod `2^D`, so some `t` in `[0, 2^D)` has
+`9t + 3 = 2^{D-1} (mod 2^D)`, that is `v_2(9t + 3) = D - 1` exactly.
+With `d = 1` and `m = 24t + 7` (odd), `x = 2m - 1 = 48t + 13` has
+`v_2(x+1) = 1`, and its one odd step gives
+`3m - 1 = 72t + 20 = 4·(18t + 5)` with `18t + 5` odd, so the gap is
+exactly `g = 2` and the hop lands on `18t + 5 = 2^{d'}·m' - 1`. Then
+`2^{d'}·m' = 18t + 6 = 2·(9t + 3)`, so the landing depth is `d' = D`
+exactly and `m' = (18t + 6)/2^D` is odd. A common divisor of `m` and
+`m'` divides `m'·2^{D+2} - 3m = 4·(18t + 6) - 3·(24t + 7) = 3` (THEOREM
+U's hop identity), and `m = 24t + 7 = 1 (mod 3)`, so
+`gcd(m, m') = 1` and the novelty factor is
+`(2^g - 1)/gcd(m, m') = 3`, at local reset entry
+`3d' - 2g = 3D - 4`, unbounded in `D`. At `D = 2`, `9t + 3 = 2 (mod 4)`
+gives `t = 3`, so `m = 79`, `18t + 6 = 60` and `m' = 15`.

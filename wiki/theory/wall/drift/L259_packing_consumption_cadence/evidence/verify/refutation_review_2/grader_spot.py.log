@@ -1,0 +1,43 @@
+e^(1/2) bracket width 7.02e-42; 1648/1000 < lo: True, hi < 1649/1000: True
+leg A: schedule constants by integer bisection
+  [ok] q_0 = max{q : (2^30 c)^6 >= (6q)^5} = 78007953752, the stated 78007953752
+  [ok] r_m^6 = (2^{u_m} c)^6 / q_{m+1}^5 in [1, 64) for m <= 61
+    u_0..u_3 = [30, 33, 35, 37]; r range [1.000000, 1.994794]
+    decade p_0 = 468047722515, v_0..v_2 = [33, 36, 39]
+leg B: ledger (i) through the closed form of an orbit prefix
+  [ok] 2^{S_p} x_p = 3^p x_0 + sum 3^{p-1-j} 2^{S_j} on 11 seeds, p <= 90
+  [ok] sum_{j<p} 1/R_j == 3 (y_p - x_0) exactly
+  [ok] cap P_p <= e^{1/2} p^{1/6} at 674 distinct-value prefixes
+  [ok] dwell-count ledger at V = 0, 1, 2 on the same prefixes
+leg C: path-cap kills (ii), rational brackets throughout
+    A = 1000/4947, j_0 = 1: kill at stated p* = 2: True; first certified kill 2
+  [ok] (ii) A = 1000/4947, j_0 = 1 contradicted at p* = 2
+    A = 1000/4947, j_0 = 100: kill at stated p* = 225: True; first certified kill 224
+  [ok] (ii) A = 1000/4947, j_0 = 100 contradicted at p* = 225
+    A = 9/10, j_0 = 1: kill at stated p* = 73: True; first certified kill 33
+  [ok] (ii) A = 9/10, j_0 = 1 contradicted at p* = 73
+    A = 9/10, j_0 = 100: kill at stated p* = 84372: True; first certified kill 82464
+  [ok] (ii) A = 9/10, j_0 = 100 contradicted at p* = 84372
+  [ok] threshold identity 2000 * 4947 = 6 * 1000 * 1649 and 2000/1649 < 2 e^{-1/2} (the direction that makes every A < 2000/1649 die)
+leg D: band tests (iii) and (iv), exact stretch sums
+  [ok] (iii) one-ahead: M = 1 not fired (full consumption below the lower budget)
+  [ok] (iii) one-ahead: fires at every M in [2, 60], so M* = 2
+    one-ahead ratio at M = 1, 2, 60: 0.8393, 1.0876, 2.3489
+  [ok] (iii) two-ahead: full consumption below the lower budget at every M in [1, 60]
+    two-ahead max ratio over M <= 60: 0.5767
+  [ok] (iv) decade one-ahead: k = 1 not fired, fires at k = 2 (K* = 2) and every k in [2, 56]
+  [ok] (iv) decade two-ahead: not fired at every k <= 56
+  [ok] (iii) two-ahead never fires at any M >= 1: coefficient 3 e^{1/2} - c g(6) 6^{-5/6} >= 1.35855 > 0 and margin at q_1 >= 119.71 > 3
+leg E: certificates and brackets as integer comparisons
+  [ok] cover certificate 6^5 1000^6 10^6 < 4947^6 9^6
+  [ok] 6^{-i/6} > lo6[i]/100: (lo6[i])^6 6^i < 100^6, i = 1..5; sum 221 > 200
+  [ok] 10^{-i/6} < hi10[i]/100: (hi10[i])^6 10^i > 100^6, i = 1..5; sum 185 < 200
+  [ok] upper brackets 6^{-i/6} < (75, 56, 41, 31, 23)/100, so g(6) < 3.26 as 100 + 226 = 326
+  [ok] 6^{5/6} > 445/100: 445^6 < 6^5 100^6
+  [ok] (s^6 - 1) = (s - 1)(s^5 + ... + 1) as integer polynomials
+leg F: division of labor (v)
+  [ok] 10 q_m > 2^{u_m} + 1 at every m <= 60
+  [ok] odd harmonic sum below 3 (e^{1/2} p^{1/6} - 1) at p in {10, 100, 10^4, 10^6}
+    703: x_61 = 5, next = 1; R <= 1 values [703, 157, 59, 89, 67, 101, 19, 29, 11, 17, 13, 5]
+  [ok] 703 exhibit: 12 steps with R <= 1 before 1, distinct, max/min > 100
+ALL CHECKS PASS

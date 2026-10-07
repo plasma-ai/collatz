@@ -185,7 +185,7 @@ window-uniform bound GT(6), and exact dyadic summation. Survived a
 sealed independent six-rung verification (refutation-failed) and
 the commissioning grading. With L325(e) (tier 1) it empties the
 cofinally-tame side, no L393 clause consumed; through L393(a)
-(tier 0; its card records the (a)+(b) fragment warrant) it yields
+(tier 0; its (a)+(b) survived two ungraded cycles) it yields
 kill(FD).
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion/]]: Lead: the orbit-cardinality counting mechanism replacing the -1

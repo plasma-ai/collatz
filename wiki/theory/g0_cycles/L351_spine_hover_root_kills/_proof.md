@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:40:00Z
-updated: 2026-10-07T20:18:51Z
+updated: 2026-10-07T20:42:09Z
 ---
 
 # L351: proofs
@@ -64,10 +64,11 @@ kills (1,-1), (3,-3), (5,-11), (7,-43), ..., at every window — the
 (1,-1) sliver analysis is the k = 1 line read off this table.
 
 **Root-box distinguisher (rider).** 3N + 1 - 2^k = -2^{k+1}, so
-v_2(3N + 1 - 2^k) = k + 1 exactly; within the
-[[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] root box N is
-the only state with v_2(3N + 1 - 2^k) >= k + 1. The uniqueness
-clause is conditional on the root box as worded; the kill above
+v_2(3N + 1 - 2^k) = k + 1 exactly; within a root box N is the only
+state with v_2(3N + 1 - 2^k) >= k + 1. The uniqueness clause is
+conditional on a root box that no corpus page defines (the
+[[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] card, proof
+and evidence define none; corrected 2026-10-07); the kill above
 consumes none of it.
 
 **Twin mirror (caveat, binding).** At an x_min == 1 (mod 4) minimum
@@ -155,20 +156,20 @@ half-word to solve the corner congruence S == x_min Delta
 (mod 2^{p'-k}), with the miss quantified by N in units 2^{p'-k}.
 
 **Closure form.** If the hover orbit closes in q' steps with word
-sum A^y_{q'} = p' (y_{q'} = y_0), the master identity at r = q'
-reads 2^{p'} y_0 - 2^{k + A^x_{q'}} x_{q'} = 3^{q'} N + S_y(q') -
-2^k S_x(q'); consuming S_x(q') by the segment identity and the
-cycle equation of the spine collapses it to
+sum A^y_{q'} = p' (y_{q'} = y_0), (E) for the y-orbit at r = q'
+reads 2^{p'} y_0 = 3^{q'} y_0 + S_y(q'), so
+S_y(q') = y_0 (2^{p'} - 3^{q'}); substituting y_0 = 2^k x_min + N
+gives
 
-    3^{q'} N + S_y(q') = x_min Delta 2^k,
+    3^{q'} N + S_y(q') = 2^k x_min (2^{p'} - 3^{q'}) + 2^{p'} N,
 
-the full-cycle corner congruence — the exact-miss bookkeeping and
-the closure constraint are the same identity read at r = q'. QED.
+the full-cycle corner congruence: modulo 2^{p'} the closure
+constraint reads 3^{q'} N + S_y(q') == 2^k x_min (2^{p'} - 3^{q'}),
+with the miss carried by N in units 2^{p'}. QED.
 
-*Open defect (noted 2026-10-07).* Delta is not defined in the
-closure form. With Delta = 2^{p'} - 3^{q'}, (E) for the closed
-y-orbit alone gives S_y(q') = y_0 Delta, hence
-3^{q'} N + S_y(q') = 2^k x_min Delta + 2^{p'} N, which differs from
-the display by 2^{p'} N (trivial cycle, k = 1, N = -1: -2 against
-2). The step awaits adjudication; sections 1 to 4 and the segment
+*Corrected 2026-10-07.* The display previously read
+3^{q'} N + S_y(q') = x_min Delta 2^k with Delta undefined, derived
+by consuming S_x(q') through the segment identity; with
+Delta = 2^{p'} - 3^{q'} it omitted the term 2^{p'} N (trivial cycle,
+k = 1, N = -1: -2 against 2). Sections 1 to 4 and the segment
 identity and hover reading do not use it.

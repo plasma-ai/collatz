@@ -32,7 +32,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-10-07T20:17:28Z
+updated: 2026-10-07T20:46:08Z
 ---
 
 # theory/g0_cycles/L231_corner_both_signs_duty
@@ -101,7 +101,12 @@ NOT consumed here; the label "composite C2" is the historical name of
 this corollary, distinct from that pin. Author-recorded (tier 0): no
 independent verification record (paths, date, scope, verdict) is retained
 under `evidence/verify/`; the standing rests on the proof and evidence
-named here.
+named here. On 2026-10-07 the proof's parenthetical sketch of the classical
+best-approximation theorem (section "Best approximation") was corrected from
+"coordinates ... of opposite-sign contributions unless l is q_k itself" to the
+standard argument: the coordinates have opposite signs, so their contributions
+have the same sign, and b = 0 covers every multiple of q_k; the theorem as cited
+and the step it supports are unchanged.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the first of the two corner corollaries sharpening the W92*

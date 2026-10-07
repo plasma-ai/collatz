@@ -1,8 +1,9 @@
 ---
 name: research/wall/wallb/d2_d3/depth_budget_law_l199/leads
 desc: |
-  Leads on L199: durable observations on the open sporadic face —
-  one entry, pointing the sporadic_deep_enders door's
+  Leads on L199: durable observations on the sporadic face, whose
+  existence half L199 proves and whose re-arm half is open — one
+  entry, pointing the sporadic_deep_enders door's
   named Krasikov-Lagarias route at the backward-count ladder already
   built in the divergence area and recording the regime and map gaps
   the transfer must close. One directory per idea; each
@@ -10,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:36:08Z
+updated: 2026-10-07T22:16:12Z
 ---
 
 # research/wall/wallb/d2_d3/depth_budget_law_l199/leads

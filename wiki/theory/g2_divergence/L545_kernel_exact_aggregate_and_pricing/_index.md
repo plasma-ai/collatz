@@ -3,10 +3,10 @@ name: theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing
 desc: |
   L545 (kernel exact aggregate and pricing): THEOREM K-MOM at every
   3-adic scale, the counting law N_tau(Y) <= 2Y^(log_3 2), and a
-  five-direction quantitative closure of aggregate detours,
-  author-recorded; the residual is pointwise coset-segment minima,
-  not another aggregate estimate. Map: charter family M_{3,c},
-  c=+1/-1, in Syracuse block form.
+  five-direction quantitative closure of aggregate detours, quoted
+  and open here (the tree holds no proof); the residual is a lower
+  bound on windowed coset minima, not another aggregate estimate.
+  Map: charter family M_{3,c}, c=+1/-1, in Syracuse block form.
 tags: []
 sources: []
 id: L545
@@ -25,11 +25,11 @@ statement: |
   calculus's LD slack tails, filed as clauses (d) and (g) of
   [[theory/wall/wallk/L563_mirror_calculus_package/_index|L563]].
   Numerically, 0.6309<log_3 2<0.631.
-  (c) PRICING.  The pointwise gap is measured from five directions:
-  Fourier supremum decay is only polynomial, the moment barrier
-  persists, tail truth 2^{-T} is set against the proved 0.631
-  exponent, and the extremes are one-shot aperiodic, with the
-  completion route included in the closure ledger.  The Fourier,
+  (c) PRICING.  The pointwise gap is measured from five directions,
+  of which the recorded aggregate names four: Fourier supremum decay
+  is only polynomial, the moment barrier persists, tail truth 2^{-T}
+  is set against the proved 0.631 exponent, and the extremes are
+  one-shot aperiodic.  The Fourier,
   moment, and completion detours are quantitatively closed: this
   aggregate calculus cannot reach pointwise minima.  The fundable
   residual is a lower bound on the windowed coset minima of L568's
@@ -42,11 +42,10 @@ statement: |
   [map: charter family M_{3,c} at q=3, c=+1/-1, Syracuse block form;
   all kernel-specific symbols retain the recorded kernel aggregate's
   conventions]
-status: proved
-tier: 0
+status: open
 depends_on: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T19:41:22Z
+updated: 2026-10-07T22:11:43Z
 ---
 
 # theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing
@@ -85,7 +84,7 @@ The evidence leg evaluates both integer inequalities.  It does not evaluate
 
 **Clause-level reconciliation.** The superseded statements of L567 and L568
 consumed the kernel aggregate; their re-scoped statements do not, and their
-defect records name L545 only as a tier-0 id.  This card files the aggregate
+defect records name L545 only as a bare id.  This card files the aggregate
 itself rather than presenting consumer clauses as new consequences.  The bound
 that remains absent is L568's missing object: no pointwise/windowed coset
 minimum is lower-bounded here.
@@ -99,7 +98,10 @@ as a sign-sensitive pointwise statement.  The term “two-sided” in K-MOM is
 retained as quoted terminology and is not reinterpreted here as a new theorem
 about the \(c=\pm1\) transport.
 
-**Standing and provenance.** Recorded by its author; tier 0.  The proposition
+**Standing and provenance.** Open: on 2026-10-07 the row was set to open,
+because the tree holds its statement and no proof of it; the only verified
+fragment is the decimal bracket \(0.6309<\log_3 2<0.631\) in clause (b),
+certified exactly by the integer powers in `evidence/main.py`.  The proposition
 is quoted from item (2) of the kernel-program door, which records the kernel
 aggregate at author-recorded standing; no proof or independent verification of
 it is present here.  The card records the statement, not a proof.  Only the
@@ -117,7 +119,13 @@ coset minima of L568's conditional reduction, the object L568's statement and
 its "What this claim does NOT assert" leave missing.  On 2026-10-07 the
 statement's clause (b) locator was corrected from "clause (d) of L563" to
 clauses (d) and (g) of L563, the LD and LD-X slack tails that item (2) of the
-kernel-program door cites as L563(d)/(g).
+kernel-program door cites as L563(d)/(g).  On 2026-10-07 the statement's clause
+(c) was corrected from five directions listed as four "with the completion
+route included in the closure ledger" to five directions "of which the
+recorded aggregate names four": item (2) of the kernel-program door lists four
+directions and names completion only among the quantitatively closed detours,
+which the clause's next sentence keeps, so the correction drops the implied
+identification of completion as the fifth direction.
 
 **How to verify.** First check quotation fidelity against item (2) of the
 [[research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program/_index|kernel K program door]]:
@@ -131,7 +139,7 @@ or completion objects.
 **What this claim does not assert.** It does not define or reconstruct the
 quoted kernel, prove the counting law, adopt the pointwise strata floors as
 originally worded, or establish any pointwise/windowed minimum.  It also
-claims no tier beyond the author-recorded one.  The only fundable residual
+claims no proof: the row is open.  The only fundable residual
 named here is the lower bound on windowed coset minima that L568's
 conditional reduction leaves missing.
 
@@ -141,13 +149,14 @@ conditional reduction leaves missing.
   present at explicit author-recorded standing.
 - [x] The only own-voice numerical display has executable exact-integer
   evidence.
-- [ ] Independent fresh-context adversarial verification remains open; tier 0
-  is the only standing warranted by this tree.
+- [ ] A proof of clauses (a)--(d) in this tree remains open; until one is
+  filed the row is open.
 
 **Next:**
 
 1. Reconstruct the kernel aggregate's definitions and proofs in this
    repository before any consumer treats K-MOM or the counting law as
    load-bearing.
-2. Spend new effort only on the pointwise coset-segment family; aggregate
+2. Spend new effort only on a lower bound for the windowed coset minima
+   that L568's conditional reduction leaves missing; aggregate
    Fourier/moment/completion repetitions remain fenced by the quoted pricing.

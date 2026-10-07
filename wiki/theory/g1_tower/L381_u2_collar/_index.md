@@ -46,7 +46,7 @@ statement: |
   (nu, O, m_A): arrivals with m_B <= X_f/(2E) have zero carry
   freedom. FC3 (executed finite computation): Baker-Davenport
   certified per-(ratio, decade) floors ||O L3 - beta_u|| >=
-  1/(kappa_eff O) through O <= 10^105 for all 226 non-3-smooth odd
+  1/(kappa_eff O) through O <= 10^104 for all 226 non-3-smooth odd
   coprime ratios of height <= 33, exact integer arithmetic. Cofactor
   collapse: the window form depends only on the cell (nu, O, a, b)
   (the common factor s = m_A/a cancels), and exact cross-class
@@ -56,7 +56,7 @@ status: proved
 tier: 0
 depends_on: [L328, L376]
 created: 2026-07-23T23:00:57Z
-updated: 2026-10-07T20:20:36Z
+updated: 2026-10-07T21:08:29Z
 ---
 
 # theory/g1_tower/L381_u2_collar
@@ -164,11 +164,12 @@ beta = 0 instance) and cites
 unfenced comparison beyond q_217 only; outside the statement, the
 auxiliary plank LEMMA G+1 reads
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]'s THEOREM U
-at v = 1 (_proof sec 7.5). Nothing else is consumed. The retained BD
-battery (evidence check 8) certifies floors for O <= 10^104 (decades
-j <= 104), one decade short of the O <= 10^105 that FC3 states
-(recorded 2026-10-07); the statement's range is left unchanged
-pending adjudication.
+at v = 1 (_proof sec 7.5). Nothing else is consumed. On 2026-10-07
+the statement's FC3 range was corrected from "through O <= 10^105" to
+"through O <= 10^104": the retained BD battery (evidence check 8,
+decades j = 1..104 with M = 10^j, each decade's floor covering
+O <= M) certifies floors only through O <= 10^104, as _proof sec 6
+and its evidence summary record.
 
 THE FIBER-THREADING RESIDUAL — G1's primary open object, minted
 here. What the collar does not price: an orbit escaping through
@@ -215,7 +216,7 @@ reduction target the funnel leaves standing]].
 
 - [x] Proved, author-recorded at tier 0: PW-2 with the certified
   constant c* = 1/112.789, the K5/R off-fiber kills, LEMMA LOCK's
-  determinism regime, and the BD floors through 10^105; evidence green
+  determinism regime, and the BD floors through 10^104; evidence green
   (20 checks).
 - [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
   paths and the examination date, an independent fresh-context reviewer's report with its

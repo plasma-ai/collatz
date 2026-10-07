@@ -88,7 +88,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-07-24T02:30:00Z
-updated: 2026-10-07T19:34:02Z
+updated: 2026-10-07T22:12:09Z
 ---
 
 # theory/wall/wallb/d4_d5/L204_exclusion_ledger
@@ -219,7 +219,7 @@ row is the open statement shell
 and the corrected sub-ledger is proved self-contained, without this
 row, in clause (ii) of
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]]
-(proved, tier 1). L571 narrows
+(proved, tier 0). L571 narrows
 [[theory/wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]],
 which first proved that sub-ledger and is itself refuted as stated at
 its clause (iv) bijection-identity sub-clause; its clause (ii)
@@ -295,7 +295,7 @@ shape toward exceptional-set structure rather than budget arithmetic.
   replacement theorem needs a new id and its own evidence. The
   corrected compound row is proved without this row in clause (ii)
   of [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]]
-  (proved, tier 1), the narrowing of the refuted-as-stated
+  (proved, tier 0), the narrowing of the refuted-as-stated
   [[theory/wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]]; the
   full successor is the open statement shell
   [[theory/wall/wallb/d4_d5/L572_exclusion_ledger_corrected/_index|L572]].

@@ -38,8 +38,9 @@ statement: |
   Consequently every first-order 2-adic certificate for orbit
   Hankel windows is a parity-word functional (its F_2
   linear-complexity rank), capped at m; determinant 2-divisibility
-  can arise only from permutation-sum cancellation, never from
-  entry divisibility, and the operation has no constant-coefficient
+  can arise only from permutation-sum cancellation or from the kept
+  column c_{m-1} (raw orbit values), never from entry divisibility
+  in d_0..d_{m-2}, and the operation has no constant-coefficient
   iterate (the second-difference relation depends on orbit values).
   COROLLARY (H1 is dead at first order). The certificate of (ii) +
   (iii) is linear in m against the quadratic requirement of (i).
@@ -50,16 +51,19 @@ statement: |
   probed transient windows sit at corank <= 3) and insufficient even
   if true (it certifies only linear v_2 growth).
   (iv) CLIMB WINDOWS. Inside one T-norm climb, a_s + 1 =
-  c (3/2)^s exactly, so the Hankel window has rank <= 2 and every
-  m >= 3 minor vanishes: long climbs create rank-collapse windows
-  (rationality-direction structure), unusable alone since Kronecker
-  needs vanishing on all large windows and infinite climbs are
-  impossible (climb length = v_2(a + 1) exactly).
+  c (3/2)^s exactly for 3x+1 (a_s - 1 = c (3/2)^s for 3x-1,
+  3 a_s + 1 = c (5/2)^s for 5x+1), so the Hankel window has rank
+  <= 2 and every m >= 3 minor vanishes: long climbs create
+  rank-collapse windows (rationality-direction structure), unusable
+  alone since Kronecker needs vanishing on all large windows and
+  infinite climbs are impossible off the 3x-1 fixed point 1 (climb
+  length = v_2(a + 1), v_2(a - 1), v_2(3a + 1) exactly for 3x+1,
+  3x-1, 5x+1).
 status: proved
 tier: 0
 depends_on: [L172]
 created: 2026-07-24T07:00:00Z
-updated: 2026-10-07T20:18:05Z
+updated: 2026-10-07T20:43:16Z
 ---
 
 # theory/g2_divergence/gf/L174_hankel_first_order_cap
@@ -140,7 +144,23 @@ asserted. Machine evidence green (~1 s, exact integers in every
 verdict path): the probe battery re-verifies the rank collapse on
 periodic controls, the bounded valuations and coranks on the K1
 control and the 27-transient, the climb-window vanishing, and the
-sparsification mechanics.
+sparsification mechanics. On 2026-10-07 the statement's (iii) clause
+on determinant 2-divisibility was corrected, with the matching
+sentence of (iii) in [_proof.md](_proof.md), from "only from
+permutation-sum cancellation, never from entry divisibility" to
+"only from permutation-sum cancellation or from the kept column
+c_{m-1} (raw orbit values), never from entry divisibility in
+d_0..d_{m-2}", since the kept column holds unreduced orbit values
+(the 3x+1 T-norm window 85, 128, 64 at m = 2 has v_2(D) = 6 from
+its kept-column entry alone; _proof.md (iii)). On 2026-10-07 the
+statement's (iv) climb identity and climb length were corrected, with
+the proof's (iv) repaired to match, from the 3x+1 forms
+"a_s + 1 = c (3/2)^s" and "v_2(a + 1)" stated for every map to the
+per-map forms "a_s + 1 = c (3/2)^s, a_s - 1 = c (3/2)^s,
+3 a_s + 1 = c (5/2)^s" and "v_2(a + 1), v_2(a - 1), v_2(3a + 1)"
+for 3x+1, 3x-1, 5x+1, with infinite climbs excluded off the 3x-1
+fixed point 1, recomputed from the map convention (_proof.md (iv));
+the rank-<= 2 conclusion is unchanged.
 
 ## Roadmap
 

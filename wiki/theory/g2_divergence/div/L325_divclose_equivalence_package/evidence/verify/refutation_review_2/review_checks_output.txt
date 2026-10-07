@@ -1,0 +1,18 @@
+  [ok] A (b) x_j == (-1)^v_(j-1) mod 3, T-clock, all n <= 30000
+  [ok] A negative control: x_j == +1 mod 3 rule fails
+  [ok] B (I1) 2^e_p x_p = 3^p x_0 P_p exact, random 256-bit starts
+  [ok] B (I2) y_p = x_0 + (1/3) sum_(j<p) 1/R_j, strictly increasing
+  [ok] C sympy: t - t^2/2 - (5/6)t == t(1-3t)/6
+  [ok] C sympy: d/dt[ln(1+t) - t + t^2/2] == t^2/(1+t) >= 0
+  [ok] C 3 ln P_p <= sum 1/x_j <= (18/5) ln P_p, certified, all prefixes
+  [ok] C per-term ratio in (3, 18/5) for x = 1..199, certified
+  [ok] C optimal upper constant 1/ln(4/3) in [3.476, 3.477] < 18/5
+  [ok] C negative control: t - t^2/2 >= (6/7)t fails at t = 1/3
+  [ok] C (5/6) attained with equality at t = 1/3
+  [ok] D sum V_j 2^-(j+1) < sum 1/x <= sum V_j 2^-j, every prefix
+  [ok] D negative control: off-by-one block index breaks the bracket
+  [ok] E ledger x_k 2^N = x_(s0) 3^O_k P_win, all pairs s0 < k
+  [ok] E every W-tame k has x_k <= x_(s0) 2^W P_win (236361 tame pairs)
+  [ok] E P_win strictly below a containing longer prefix product
+  [ok] F free-s0 reading: 0-tame times = even steps, counts [201, 228, 202, 185]
+ALL LEGS PASS (17 checks)

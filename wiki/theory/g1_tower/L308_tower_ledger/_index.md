@@ -61,9 +61,9 @@ statement: |
   for odd x, x/2 for even]
 status: proved
 tier: 0
-depends_on: [L305, L521]
+depends_on: [L29, L305, L521]
 created: 2026-07-23T21:20:00Z
-updated: 2026-10-07T20:08:13Z
+updated: 2026-10-07T20:38:15Z
 ---
 
 # theory/g1_tower/L308_tower_ledger
@@ -156,7 +156,10 @@ eventually periodic with bounded depths, so tower carriers are
 divergent -- the dichotomy is cited by L-number as L29(i)); finite
 prefixes below 41 shift constants, never the rate. On 2026-10-07 the
 statement's TL3 wording "my integer forms" was corrected to "the
-integer forms"; the clause is unchanged.
+integer forms"; the clause is unchanged. On 2026-10-07 depends_on was
+completed from [L305, L521] to [L29, L305, L521]: TL3's "necessarily
+divergent carrier" and its >= 41 tail consume L29(i), proved at
+tier 1.
 
 One calibration remark on TL3(b): the 3B + 1 factor is honest but
 structurally unkillable on real orbits -- saturating the envelope

@@ -58,7 +58,7 @@ depends_on:
   - L330
   - L343
 created: 2026-07-27T12:52:50Z
-updated: 2026-10-07T20:20:36Z
+updated: 2026-10-07T22:11:43Z
 ---
 
 # theory/g2_divergence/L565_ks_mass_closing_composite
@@ -196,12 +196,12 @@ statement, each with the audit's witness or missing-warrant citation:
 | G2, up-window tail | Infinite-family gap | The exact range stops at j = 100000. The verification's countermodel N_j = 0 up to 100000, N_j = floor(2^j/j) afterward satisfies the finite-range package and has every charged term at least 83/250. |
 | G3, Lemma-ST scope | Quantifier/scope gap | ST is stated for crossing windows; the superseded statement applied it to every beyond-threshold non-dipping window. The j^4 fallback is only conditional until its cap covers the same exhaustive class. |
 | G4, convention/threshold pin | Definition gap | The superseded statement substituted rounded leading slopes for the exact functions. The exact countermodel Theta-hat(j) = ceil(6637 j / 10000), R-hat(j) = floor(6309 j / 10000) + 2 has equality at j = 40. |
-| Source caps | Contract-(e) and content gap | L536--L539 are tier 0 and their own evidence expressly does not prove the cocycle/Paley-Zygmund theorem, hidden-factor count, far-band asymptotic, visit cap, or class partition. |
+| Source caps | Contract-(e) and content gap | L536--L539 are open rows, quoted with no proof in this tree, and their own evidence expressly does not prove the cocycle/Paley-Zygmund theorem, hidden-factor count, far-band asymptotic, visit cap, or class partition. |
 | Consequence language | Overclaim | "(S)-leg closes" and "DIV face closes" were asserted unconditionally while G1--G4 stand open. |
 
 **Ranking note.**
 [[theory/g2_divergence/L585_regular_variation_capacity_package/_index|L585]], the
-regular-variation capacity package, stands at tier 1, stale, on the live
+regular-variation capacity package, stands at tier 1 on the live
 ledger and ranks into this lane as FENCE plus prosecution target: its floor
 and resolvent clauses fence the weight-design space (no positive regularly
 varying weight is both summable and uniformly strictly sub-duplicating, so
@@ -209,12 +209,11 @@ every witness of bare sub-duplication is irregular at some scale), and its
 Theorem R converts level-uniform content feasibility into finite-antichain
 packing -- prosecutable on the pinned beyond-Theta tube family, exactly the
 window family this row's hypotheses charge. Its tier-1 standing is read live
-from the ledger with its stale mark: the mark covers the step from the
-real-variable theorems to the integer weight and the lower direction of
-Bingham-Goldie-Teugels Theorem 1.5.6(i) that clause 2a uses (a consequence
-of the printed two-sided bound, not a printed clause), so the fence is
-provisional use until the step is stated on L585's page and the whole is
-independently re-verified.
+from the ledger: the step from the real-variable theorems to the integer
+weight and the lower direction of Bingham-Goldie-Teugels Theorem 1.5.6(i)
+that clause 2a uses (a consequence of the printed two-sided bound, not a
+printed clause) are stated on L585's page and fall inside its fresh-context
+re-verification.
 
 **What this claim does NOT assert (G5).** FLOOR additionally needs
 kill(FD) -- delivered only through
@@ -259,7 +258,8 @@ a separately named non-ledger payoff.
   [[theory/g2_divergence/div/L581_supercritical_count_escape/_index|L581]])
   attacks a smaller cell with one more hypothesis in hand. Both prices
   stand on the shelf; neither retires the other.
-- [x] The financing legs stand as live tier-0 filings:
+- [x] The financing legs stand as live filings, all four open rows quoted
+  with no proof in this tree:
   [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]]
   (the corridor entrance-band package),
   [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]]

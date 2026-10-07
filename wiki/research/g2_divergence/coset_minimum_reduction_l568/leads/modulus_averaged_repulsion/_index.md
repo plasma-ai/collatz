@@ -11,7 +11,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T20:03:12Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/modulus_averaged_repulsion
@@ -42,7 +42,7 @@ crude version:
   class)** points the null direction (orbits get close), and at the
   joint level the corpus's counting-law fence
   ([[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]],
-  tier 0) is already the sharp per-scale statement; the Fourier
+  open, with no proof in this tree) records the sharp per-scale statement; the Fourier
   fence closes any completion detour around it.
 
 **Reopen conditions (exact).** (i) A dispersion estimate

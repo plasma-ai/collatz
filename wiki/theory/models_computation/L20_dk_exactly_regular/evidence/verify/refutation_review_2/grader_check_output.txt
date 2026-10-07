@@ -1,0 +1,53 @@
+G1: per-class collapse on integers
+  [ok] k=1: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [info] k=1: distinct M_c = [1] (odd k, not asserted)
+  [ok] k=2: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [ok] k=2: distinct M_c = [0, 1] within {0, 1}
+  [ok] k=3: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [info] k=3: distinct M_c = [0, 1] (odd k, not asserted)
+  [ok] k=4: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [ok] k=4: distinct M_c = [0, 1] within {0, 1}
+  [ok] k=5: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [info] k=5: distinct M_c = [0, 1] (odd k, not asserted)
+  [ok] k=6: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [ok] k=6: distinct M_c = [0, 1] within {0, 1}
+  [ok] k=7: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [info] k=7: distinct M_c = [0, 1] (odd k, not asserted)
+  [ok] k=8: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [ok] k=8: distinct M_c = [0, 1] within {0, 1}
+  [ok] k=9: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [info] k=9: distinct M_c = [0, 1] (odd k, not asserted)
+  [ok] k=10: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [ok] k=10: distinct M_c = [0, 1] within {0, 1}
+  [ok] k=11: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [info] k=11: distinct M_c = [0, 1] (odd k, not asserted)
+  [ok] k=12: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [ok] k=12: distinct M_c = [0, 1] within {0, 1}
+  [ok] k=13: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [info] k=13: distinct M_c = [0, 1] (odd k, not asserted)
+  [ok] k=14: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [ok] k=14: distinct M_c = [0, 1] within {0, 1}
+  [ok] k=15: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [info] k=15: distinct M_c = [0, 1] (odd k, not asserted)
+  [ok] k=16: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [ok] k=16: distinct M_c = [0, 1] within {0, 1}
+  [ok] k=17: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [info] k=17: distinct M_c = [0, 1] (odd k, not asserted)
+  [ok] k=18: oracle == (dip level and n >= N_c) on n <= 2^15 and 3000 n < 2^256
+  [ok] k=18: distinct M_c = [0, 1] within {0, 1}
+G2: minimal sizes by tail table filling and trie hash-consing
+  [ok] k=2: minimal size 5 == asserted 5
+  [ok] k=4: minimal size 7 == asserted 7
+  [ok] k=6: minimal size 10 == asserted 10
+  [ok] k=8: minimal size 25 == asserted 25
+  [ok] k=10: minimal size 38 == asserted 38
+  [ok] k=12: minimal size 75 == asserted 75
+  [ok] k=14: minimal size 118 == asserted 118
+  [ok] k=16: minimal size 352 == asserted 352
+  [ok] k=18: minimal size 645 == asserted 645
+G3: falsifiability controls
+  [ok] non-strict threshold floor(rho/d) disagrees with the oracle
+  [ok] dropping canonicity changes the k=4 count (10 != 7)
+  [ok] raising M_c 0 -> 1 at class 128 changes the k=8 count (32 != 25)
+  [ok] hand k=2 language 0(0|1)*1 + 10(0|1)*1 == oracle, |w| <= 12
+ALL CHECKS PASS

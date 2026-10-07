@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T17:20:00Z
-updated: 2026-10-07T20:30:02Z
+updated: 2026-10-07T21:51:47Z
 ---
 
 # research/g0_cycles/w92_window_l229/doors/m92_residue
@@ -118,7 +118,8 @@ without excluding anything:
   wild primes of Delta: any candidate residue construction inherits the
   window and the minima profile above as side constraints.
 - **Any statement implying (M92)** -- subject to the twin duty, and to the fact
-  that every classical analytic channel is already spent at this cell: the
+  that every classical analytic channel is recorded as spent at this cell
+  (author-recorded findings, with no proof retained): the
   [[theory/g0_cycles/L229_w92_window/obstruction_map|obstruction map]] is the
   channel-by-channel record, and the
   [[research/g0_cycles/w92_window_l229/doors/zero_bin_automaton/_index|zero_bin_automaton]]

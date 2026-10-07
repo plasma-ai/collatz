@@ -19,8 +19,8 @@ statement: |
   y_j = x_j/R_j (exact rationals), so P_p = y_p/x_0 is the packing
   product of L63(ii) with all p block steps odd; on a DIVERGENT
   positive Syracuse orbit the values are distinct (L29 terrain)
-  and P_p <= e^{1/2} p^{1/6}. THE SCHEDULE (a schedule, not an
-  orbit; no realizability is claimed and none is used): c =
+  and P_p <= e^{1/2} p^{1/6} for p >= 1. THE SCHEDULE (a schedule,
+  not an orbit; no realizability is claimed and none is used): c =
   4947/1000, base depth 30, q_0 = max{q : (2^30 c)^6 >= (6q)^5}
   = 78007953752, marks q_m = q_0 6^m, depths u_m = min{u >= 30 :
   (2^u c)^6 >= q_{m+1}^5} -- the one-mark-ahead cadence: the depth
@@ -28,7 +28,7 @@ statement: |
   realizations of this schedule by divergent orbits. (i)
   RECIPROCAL-R LEDGER: y_{j+1} = y_j + 1/(3 R_j) exactly, so
   sum_{j<p} 1/R_j = 3 (y_p - x_0) = 3 x_0 (P_p - 1) <=
-  3 x_0 (e^{1/2} p^{1/6} - 1); hence the DWELL-COUNT LEDGER
+  3 x_0 (e^{1/2} p^{1/6} - 1) for p >= 1; hence the DWELL-COUNT LEDGER
   #{j < p : R_j <= 6^V} <= 3 x_0 6^V (e^{1/2} p^{1/6} - 1). (ii)
   R-PATH-CAP FLOOR, the 6x sharpening: if R_j <= (A/x_0) j^{5/6}
   on [j_0, p) then sum_{j<p} 1/R_j >= (x_0/A) sum j^{-5/6} ~
@@ -77,7 +77,7 @@ status: proved
 tier: 1
 depends_on: [L63]
 created: 2026-07-23T21:00:00Z
-updated: 2026-10-07T20:18:47Z
+updated: 2026-10-07T21:35:02Z
 ---
 
 # theory/wall/drift/L259_packing_consumption_cadence
@@ -127,7 +127,12 @@ the cap reads P_p <= e^{1/2} p^{1/6}. R_j and y_j are exact
 rationals; no real number appears in any certified comparison — the
 e-enclosures are the rational brackets 2718281/10^6 < e <
 2719201/10^6 = (1649/1000)^2, giving 1648/1000 < e^{1/2} <
-1649/1000, each direction used only where its sign certifies. The
+1649/1000, each direction used where its sign certifies, save in the
+evidence's not-fired checks: these compare the endpoint-dropped
+consumption with the upper enclosure, which does not certify a
+not-fired verdict, and those verdicts are certified instead by the
+independent legs retained with the 2026-10-07 review (the full
+consumption against the true e^{1/2}; see Standing). The
 telescoping identity behind (i) is L92 terrain, re-derived in one
 line in the proof; the sibling span accounting on the charter side
 is [[theory/wall/drift/L134_depth_capacity_ledger/_index|L134]] (informative
@@ -138,9 +143,11 @@ orbit. No realizability is claimed, and every leg is one-directional
 — it excludes readings of the schedule by divergent orbits (under
 L29-terrain distinctness) or reports that a test did not fire, and a
 not-fired test admits nothing. The exclusions are R-space objects
-only: by (v), every value-space shadow of the packing cap is
-dominated by plain counting of distinct values, so the claim's new
-content lives exactly where counting is silent. The two-marks-ahead
+only: (v) shows plain counting of distinct values dominating the
+value-space shadows it tests — the value band at every mark m <= 60
+and the odd-harmonic shadow at p in {10, 100, 10^4, 10^6} — and
+claims no more, so the claim's new content lives where counting is
+silent. The two-marks-ahead
 reading survives (iii) at both cadences — that is a fence, not an
 endorsement.
 
@@ -152,86 +159,89 @@ reopenable behind it]].
 **Standing.** Proved at tier 1 (see [_proof.md](_proof.md)), consuming
 [[theory/wall/drift/L63_quantified_drift_floor/_index|L63]](ii) with
 k_p = p as its one premise. Machine evidence green in quick and full modes:
-the ledger identity at every prefix of long rides including a deep
-2^181-scale anchor, the cap and dwell-count ledgers on data, the 6x
-identity and the path-cap kills at their explicit p*, the band exclusion at
-M* = 2 and every M in [2, 60], the two-marks-ahead not-fired sweep with its
-asymptotic margin, the decade comparison including the K* = 2 firing, the
-g-brackets, and the division-of-labor legs. The whole statement survived an
-independent fresh-context refutation-charge review as of 2026-09-18
-(reviewer: fresh-context session, Claude Fable 5.1; verdict
-**refutation-failed**), graded **PASS** with tier 1 asserted by a
-separately spawned fresh-context grader (Claude Fable 5.1), distinct from
-author and reviewer; the record -- report, grade, the reviewer's leg and
-twelve planted controls with their transcripts, and the grader's spot-check
-with its output -- is retained under
-[[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject by date and paths, the reviewer and
-the grader by role and model, and the dependency rows read; this card
-records the tier citing that grade (`grade.md`) and the report
-(`report.md`) and asserts none of its own. The review re-derived the ledger
-(i) in sum and product form, matched the product to L63's at the cut with
-exactly p odd steps, and checked both exactly on five rides; reproduced
-every path-cap kill two-sidedly in exact arithmetic (floor and ceiling
-sums over Newton integer roots) with the threshold direction
-2000/1649 < 2 e^{-1/2}; recomputed the band exclusion by its own exact
-stretch sums (first firing at M* = 2, every M in [2, 60], the two-ahead
-test silent through M = 61) and bounded the two-ahead ratio analytically
-for every M (at most 0.730); derived the finite-M form of the overshoot
-ratio and verified all ten per-term brackets as exact sixth-power
-comparisons; checked the counting legs, the e-enclosures and the p = 0
-edge; reran the author evidence in both modes and planted twelve controls
-on it, nine exiting 1 on the check named and three green by design; the
-grader re-derived the ledger from the classical closed form, the M* = 2
-firing from a hand-written two-stretch sum and the kills with exact
-fractions, confirmed the extraction against the frozen revision, reran the
-evidence, the reviewer's leg and the controls, and ran the content test for
-independence. Eight findings, none load-bearing, recorded on the record
-page and none applied: the statement omits p >= 1, so its cap and ledger
-display fail read at p = 0 (Finding 1, low); the stated p* = 73, 225,
-84372 are the first firings of the certified lower sums, the true first
-violations being 33, 224, 82464 -- any of these is a valid kill point
-(Finding 2, low to medium); A = 9/10 covers only the unrounded dwell level,
-the bit-rounded band's path-cap coefficient reaching 1.795 on 37 of 61
-stretches, so the actual schedule reading is excluded by (iii), not by
-(ii)'s A = 9/10 kill (Finding 3, low to medium); the evidence's two-ahead
-scan stops at M = 59 while its label and the statement say M <= 60, M = 60
-and 61 verified silent independently (Finding 4, low); (iv)'s
-over-consumption factor is an asymptotic normal form against the certified
-budget, worded as exact (Finding 5, low); "dies at both cadences"
-asymptotically needs g(10) > 2, true but not certified in the frozen
-evidence (Finding 6, low); the aggregate 75 + 56 + 41 + 31 + 23 < 245
-certifies g(6) < 3.45, not the 3.26 named, though the per-term brackets sum
-to exactly 226 so 326/100 > g(6) is true (Finding 7, low); the 703
-exhibit's span > 100 relies on including j = 0 (Finding 8, observation).
-The acceptance applies to the statement field with its Conventions and
-Scope paragraphs, [_proof.md](_proof.md), `evidence/_index.md` and
-`evidence/main.py` as they stood on 2026-09-18, which are the current
-text: since that date this folder has changed only in this card's tier
-line, `updated:` stamp and body (Significance, Standing and Roadmap;
-on 2026-10-07 the Significance paragraph's window reading of (ii) and
-the first consumer note's A = 23/20 kill point were corrected in
-wording), the `verify/` row and `updated:` stamp in `evidence/_index.md`,
-and the added
-`evidence/verify/` record; when any finding's repair is made (the grade's
-fourth condition names adding p >= 1, extending the two-ahead scan to M =
-60 and replacing < 245 by <= 226), it is an edit to a reviewed byte
-disclosed here. Dependency reading: L63 proved, tier 1, no
-`standing: stale` mark as of 2026-09-18 and in the live ledger at this
-filing, the reading the grade's second condition requires; L63 was accepted
-first, on its own record at `evidence/verify/refutation_review/` filed at
-the landing of 2026-09-18, and L259 second, at this landing; L63 consumes
-nothing, so there is no cycle. An accepted review is read at its filing,
-and a grade written conditional on a premise's tier is governed by its
-condition: the condition is met at this filing; should L63 later fall to
-tier 0 for want of a retained record, this acceptance stays in force and
-this card discloses L63's live standing; should L63 be refuted or return to
-open, this claim becomes stale under the standing rules. L29 (distinct
-values on a divergent orbit) and L92 (the telescoping identity) are cited
-as terrain and are not in `depends_on`: the direction of L29 used is the
-hypothesis clause L63(ii) itself names, and the L92 identity is re-derived
-in one line in the proof and again by the reviewer and the grader; neither
-is load-bearing, as the grade resolved, and `depends_on` is unchanged. An
+the ledger identity at every prefix of long rides including the anchor
+2^180 * 5 - 1, the cap and dwell-count ledgers on data, the 6x identity and
+the path-cap kills at their explicit p*, the band exclusion at M* = 2 and
+every M in [2, 60], the two-marks-ahead sweep with its asymptotic margin
+(through M = 59 and in the non-certifying direction; F3 and F4 below), the
+decade comparison including the K* = 2 firing, the g-brackets, and the
+division-of-labor legs. The statement as repaired on 2026-10-07 survived an
+independent fresh-context refutation-charge whole-claim review (reviewer:
+fresh-context session, Claude Opus 5.5; verdict **refutation-failed**),
+graded **PASS** with tier 1 asserted by a separately spawned fresh-context
+grader (Claude Opus 5.5), distinct from author and reviewer; the record --
+report, the reviewer's legs and their output, the grader's spot-check with
+its output, and grade -- is retained under
+[[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]],
+whose filing page names the subject by paths and times, the reviewer and
+the grader by role and model, and the filing facts; this card records the
+tier citing that grade (`grade.md`) and the report (`report.md`) and
+asserts none of its own. The warrant covers the `statement:` field,
+[_proof.md](_proof.md) and `evidence/main.py` as frozen on 2026-10-07 (the
+commissioner's extraction built at 20:58:51Z UTC, the card file last
+changed at 20:41:51Z, `_proof.md` and `evidence/main.py` unchanged since
+20:36:32Z); it does not cover this card's Conventions and Scope paragraphs,
+which the extraction did not carry and which the grade found to add no
+hypothesis, convention or restriction to the statement field, nor
+`evidence/_index.md`. The reviewer re-derived the transfer of L63(ii) to
+the Syracuse frame, the floor (ii) for every rational A < 2000/1649 and
+every j_0 >= 1 by integral comparison, and the two-ahead test's silence at
+every M by an analytic bound (margin above 119 against the 3 it must
+beat); reran the author evidence in both modes (20 and 25 checks); and ran
+its own legs (integer schedule searches, interval arithmetic with the true
+e^{1/2}, exact stretch sums with the full consumption on the not-fired
+side), certifying the two-ahead test not fired at every M in [1, 60]. The
+grader checked the assignment, the extraction against the tree, the
+verbatim filing and the contract; ran the content test for independence,
+ruling the one exposure (a directory listing naming the earlier record
+folder, no content read) immaterial; re-derived the load-bearing steps;
+reran all three programs; and ran its own exact-rational spot-check,
+reproducing M* = 2, K* = 2, every stated kill and the true first kills 2,
+224, 33 and 82464. Findings, none refuting: the stated p* = 225, 73 and
+84372 are certified kill points, not first contradiction depths (F1);
+A = 9/10 covers the unrounded one-mark-ahead level 6^{5/6}/c, not the
+bit-rounded peaks, which reach 1.7948 q_m^{5/6} at a stretch start (F2);
+the evidence's two-ahead loop stops at M = 59 (F3); its not-fired checks
+compare the endpoint-dropped consumption with the upper enclosure, which
+does not certify a not-fired verdict (F4); (iv)'s factor is leading order
+(F5); the anchor 2^180 * 5 - 1 has bit length 183, not the docstring's
+2^181 scale (F6); the aggregate `< 245` certifies g(6) < 3.45, not the
+326/100 its label names, though the per-term brackets sum to exactly 226
+(G1); the dwell-count display carries no p >= 1 of its own and is read in
+the range of the display it follows (G2). F1, F2 and G2 (with F5) are
+statement wording, and editing them would make a new frozen subject; F3,
+F4, F6 and G1 are evidence edits the grade permits under this acceptance
+if made exactly as it writes them and disclosed here; none is made (see
+Roadmap). On 2026-10-07 the Conventions sentence on enclosure directions
+and the Scope sentence on value-space shadows were qualified, as the
+grade's fourth condition requires (its G3 and G4), without touching the
+statement field. Dependency reading: L63 proved, tier 1, no
+`standing: stale` mark in the live ledger at this filing (2026-10-07), the
+reading the grade's first condition requires; L63 consumes nothing, so
+there is no cycle. An accepted review is read at its filing, and a grade
+written conditional on a premise's tier is governed by its condition:
+should L63 later fall to tier 0 for want of a retained record, this
+acceptance stays in force and this card discloses L63's live standing;
+should L63 be refuted or return to open, this claim becomes stale under
+the standing rules. L29 (distinct values on a divergent orbit) and L92 (the
+telescoping identity) are cited as terrain and are not in `depends_on`:
+the direction of L29 used is the hypothesis clause L63(ii) itself names,
+and the L92 identity is re-derived in one line in the proof; the
+2026-10-07 grade derived the consumed list again and found
+`depends_on: [L63]` complete. The earlier refutation-charge review,
+retained under
+[[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
+(reviewer and grader each a fresh-context session, Claude Fable 5.1;
+verdict refutation-failed, grade PASS), warranted the statement field with
+the Conventions and Scope paragraphs, `_proof.md`, `evidence/_index.md` and
+`evidence/main.py` as they stood on 2026-09-18, before the statement
+repair, and its eight findings are recorded on its filing page. On
+2026-10-07 the statement's cap and reciprocal-R ledger display were
+corrected from unqualified in p to holding for p >= 1, the range L63(ii)
+states its cap on (k_p >= 1, with k_p = p here; at p = 0 the cap would read
+1 <= 0), that review's Finding 1. The change to the `statement:` field made
+a new frozen subject, which the 2026-09-18 record does not warrant; the
+tier of the repaired statement rests on the 2026-10-07 grade alone. An
 earlier fresh-context refutation review described on this card through
 2026-09-18 -- re-deriving the telescoping and 6x identities by hand,
 auditing the enclosure direction at every consumption site, re-running the
@@ -255,24 +265,35 @@ stands behind the page. No Lean declaration exists for this claim, so tier
 
 ## Roadmap
 
-- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
-  the subject revision and paths, the fresh-context reviewer's report with
-  its restatement, eleven attacks and verdict refutation-failed, the
+- [x] Tier 1 on the statement as repaired on 2026-10-07: filed at
+  `evidence/verify/refutation_review_2/` -- the frozen subject's paths and
+  times, the fresh-context reviewer's report with its restatement, attacks
+  and verdict refutation-failed, the reviewer's legs with their output, the
+  grader's spot-check with its output, and the grade PASS by a grader
+  distinct from author and reviewer.
+- [x] Tier 1 on the statement as it stood on 2026-09-18, before the
+  2026-10-07 repair: filed at `evidence/verify/refutation_review/` -- the
+  subject revision and paths, the fresh-context reviewer's report with its
+  restatement, eleven attacks and verdict refutation-failed, the
   reviewer's leg and twelve planted controls with their transcripts, the
   grader's spot-check with its output, and the grade PASS by a grader
   distinct from author and reviewer.
-- [ ] The review's non-blocking repairs, each an edit to a reviewed byte to
-  be disclosed on the standing line when made (the grade's fourth
-  condition): add p >= 1 to the statement's cap and ledger display
-  (Finding 1); extend the evidence's two-ahead scan to M = 60 so that the
-  check label and the statement's M <= 60 match the range scanned
-  (Finding 4); replace the aggregate `< 245` by `<= 226` in
-  `evidence/main.py` so that the check certifies the 326/100 it names
-  (Finding 7); and the wording notes -- the statement's p* are
-  certificate-relative (Finding 2), A = 9/10 covers the unrounded level
-  only (Finding 3), (iv)'s factor is asymptotic (Finding 5), and g(10) > 2
-  has no certificate (Finding 6). Adding L29 to `depends_on` is the
-  grade's optional editorial disclosure, not made here.
+- [ ] Open findings of the 2026-10-07 review. Evidence edits its grade
+  permits under the acceptance, each to be made exactly as the grade's
+  fifth condition writes it and disclosed on the standing line: run the
+  two-ahead loop through M = 60, keeping its label (F3); make each
+  not-fired check compare the full consumption with the lower enclosure
+  1648/1000 (F4); describe the anchor 2^180 * 5 - 1 by its bit length, 183
+  (F6); and replace `< 245` by `<= 226` (G1). Statement wording, each edit
+  a new frozen subject that holds no tier until a fresh blind review: the
+  p* are certified kill points, not first contradiction depths (F1);
+  A = 9/10 covers the unrounded level only (F2); the dwell-count display
+  carries no p >= 1 of its own (G2); and (iv)'s factor is leading order
+  (F5). Still open from the 2026-09-18 record: g(10) > 2 has no
+  certificate in the evidence (its Finding 6), and the 703 exhibit's
+  span > 100 relies on the j = 0 term (its Finding 8). Adding L29 to
+  `depends_on`, the 2026-09-18 grade's optional editorial disclosure, is not
+  made.
 - [x] Machine evidence green in quick and full modes, exact arithmetic
   in every certificate (full mode adds the 2^181-scale anchor).
 - [x] Consumer note stands: near-threshold path-cap kills fire at p*

@@ -69,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L2, L369]
 created: 2026-07-31T23:24:34Z
-updated: 2026-10-07T20:36:59Z
+updated: 2026-10-07T21:08:54Z
 ---
 
 # theory/g0_cycles/L620_corner_crossing_survival_density
@@ -291,7 +291,10 @@ earlier text; neither is re-adjudicated by these edits, and the read-set
 ruling of 2026-09-18 rules only on the focused assessment's read set. The
 row stays at tier 0. On 2026-10-07 the Significance paragraph's account
 of the full_window door and the read-set ruling's date were corrected to
-match those pages.
+match those pages. On 2026-10-07 the proof's Lemma B was corrected from
+leaving `j_ν < K` unstated to stating that the threshold `H_ν` gives it,
+so that `P_ν` is a partial sum of L369's crossing-time expansion (the
+whole-statement examination's finding F4, its section (c) W1).
 
 ## Roadmap
 

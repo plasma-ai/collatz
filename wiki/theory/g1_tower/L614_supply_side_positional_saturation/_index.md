@@ -2,12 +2,16 @@
 name: theory/g1_tower/L614_supply_side_positional_saturation
 desc: |
   L614 (supply-side positional saturation): an explicit anchor word with
-  DIV* and H1 whose bank rises at EVERY hop for EVERY mantissa, so no
-  instrument reading only positional data plus DIV*, H1 and the displayed
-  L577/L578/L598/L600/L610/L612/L613 statements can force a low bank
-  landing. Closes route (i) of L600's trichotomy for bank-level
-  conclusions, leaving the seed-bitlength route as the only survivor.
-  A no-go; bounds nothing, kills a proof class. Map: T.
+  DIV* and H1 whose bank rises at EVERY hop for EVERY mantissa, with
+  finite-prefix realizations above every floor, so no instrument whose
+  bank conclusion at a fixed index is fixed by positional data, DIV*, H1
+  and the displayed L577/L578/L598/L600/L610/L612/L613 statements can
+  force a low bank on those realizations; route (i) of L600's
+  trichotomy, consumed only as positional truth of the word, is
+  insufficient there. A no-go; bounds nothing, kills a proof class. The
+  corollaries were restated in this finite-prefix reading on 2026-10-07,
+  after an ungraded reviewer verdict found them refuted as first stated;
+  (a)-(e) survive. Map: T.
 tags: []
 sources: []
 id: L614
@@ -41,7 +45,9 @@ statement: |
   because the scores decrease), and again by L578(b)'s accounting identity
   Q_r = 3D − 2·tau on the canonical next-pd window, which here has
   (tau, O, E) = (1, 0, 1) and D = d_{i+1} — the window is the single even
-  step of the gap. Both routes are recorded because they are independent.
+  step of the gap. Both routes are recorded as a consistency check; they
+  are not independent, since L578(b)'s identity is L577(B)'s closed form
+  read at its attaining anchor.
 
   (b) H1 HOLDS, IN TENDING FORM. Q_i -> infinity, so by L577(E) — an IFF —
   H1(w) holds; the minimum pd depth in block i is ceil(Q_i/5) -> infinity,
@@ -52,10 +58,10 @@ statement: |
   (c) DIV* HOLDS. In L601's coordinates P_N = 3^{O_N}/2^N and
   S_N = sum_{k<N} w_k 2^k 3^{−O_{k+1}} >= 0. Within a block each odd step
   multiplies P by 3/2 and the single even step is the block's endpoint, so
-  P attains its per-block minimum at an endpoint; and at endpoints
-  P_{N_i} = prod_{j<i} 3^{d_j}/2^{d_j+1} with every factor > 1 (d_j >= 2)
-  and the factors tending to infinity. Hence P_N(1 + S_N) -> infinity,
-  which is DIV*(w).
+  P attains its per-block minimum at an endpoint; and at the endpoint
+  N_i = r_{i+1} of block i, P_{N_i} = prod_{j<=i} 3^{d_j}/2^{d_j+1} with
+  every factor > 1 (d_j >= 2) and the factors tending to infinity. Hence
+  P_N(1 + S_N) -> infinity, which is DIV*(w).
 
   (d) THE BANK RISES AT EVERY HOP, FOR EVERY MANTISSA. At every hop
 
@@ -83,27 +89,49 @@ statement: |
   whole class share the prefix, since d_0 + A_W + 1 = sum_{i<=W} d_i + W + 1
   is exactly the raw prefix length through the terminal odd-run exit).
 
-  COROLLARY 1 (THE SUPPLY-SIDE NO-GO). No instrument whose only inputs are
-  positional anchor-stream data together with DIV*, H1, and the DISPLAYED
-  statements of L577, L578, L598 (NBT, NBT-F, NBT-Q), L600, L610, L612 and
-  L613 can force even one low bank landing — hence none can force low-bank
-  recurrence, and none can lower-bound low-landing frequency. Reason: w
-  satisfies every one of those inputs, and by (d)+(e) its realizations have
-  no bank at or below any prescribed floor. Scoped exactly as L613(e) scopes
-  its own ceiling: this is a statement about compositions consuming the
-  ENUMERATED displays, never "no argument can ever".
+  COROLLARY 1 (THE SUPPLY-SIDE NO-GO, FINITE-PREFIX READING). Consider an
+  instrument whose only inputs are positional anchor-stream data of the
+  word together with the truth of DIV*, H1, and the DISPLAYED statements
+  of L577, L578, L598 (NBT, NBT-F, NBT-Q), L600, L610, L612 and L613, and
+  whose bank conclusion is a low bank landing at a fixed index: some bank
+  <= M_0 at an anchor index <= i_0, where i_0 (which also bounds the
+  finite window the instrument reads) and M_0 are fixed by the word's
+  positional data and the truth of its tail predicates alone. No such
+  instrument can force a low bank, since finite-prefix realizations of w
+  lie above every floor: w satisfies every one of those inputs, and by
+  (d)+(e), for every W >= i_0 + 1 and every floor M, a positive integer
+  realizes the first W blocks of w with all W+1 banks above M, so the
+  instrument's conclusion fails on finite-prefix realizations of w. The
+  same holds for any recurrence or frequency conclusion that commits to a
+  low landing at an index so fixed. Scoped exactly as L613(e) scopes its
+  own ceiling: this is a statement about compositions consuming the
+  ENUMERATED displays, never "no argument can ever". NOT claimed: that
+  such an instrument fails on an integer orbit that itself carries DIV*
+  and H1. A finite-prefix realization is constrained by w only through
+  block W, so its own DIV* and H1 are not established, and no single
+  integer orbit is shown to carry both the word's tail data and high
+  banks; an instrument whose landing index or floor depends on the seed is
+  outside the class.
 
-  COROLLARY 2 (COLLAPSE OF L600'S TRICHOTOMY, BANK-LEVEL CONCLUSIONS).
-  L600's COROLLARY requires any proof of the surviving target to consume
-  (i) the infinite tail — divergence, or H1's eventually-always quantifier;
-  (ii) the seed's own bitlength (the per-orbit ineffective variant); or
-  (iii) archimedean data comparing x_N to the seed, which L326 pre-kills.
-  The word w HAS the full infinite-tail data — DIV* and H1 both hold — and
-  still admits no low bank. So for bank-level conclusions route (i) is
-  INSUFFICIENT BY ITSELF; with (iii) pre-killed, route (ii) is the only
-  surviving branch, unless an additive global currency outside the named
-  display set is introduced. Equivalently, in L601's terms: a surviving
-  supply-side instrument must consume the integrality of nu(w).
+  COROLLARY 2 (L600'S TRICHOTOMY, BANK-LEVEL CONCLUSIONS ON FINITE-PREFIX
+  REALIZATIONS). L600's COROLLARY requires any proof of the surviving
+  target to consume (i) the infinite tail — divergence, or H1's
+  eventually-always quantifier; (ii) the seed's own bitlength (the
+  per-orbit ineffective variant); or (iii) archimedean data comparing x_N
+  to the seed, which L326 pre-kills. The word w HAS the full infinite-tail
+  data — DIV* and H1 both hold of it — and its finite-prefix realizations
+  have no bank at or below any prescribed floor. So route (i), consumed
+  only as positional truth of the word, is INSUFFICIENT for bank-level
+  conclusions on finite-prefix realizations: an instrument consuming it
+  so, with its landing index and floor fixed by the word's data, is in
+  COROLLARY 1's class. With (iii) pre-killed, an instrument leaves that
+  class only by reading route (i) on the orbit itself rather than on its
+  word (an orbit that follows w forever has seed nu(w), so for w this
+  presupposes the integrality of nu(w), L601's address), by letting its
+  landing index or floor depend on the seed (route (ii)), or by an
+  additive global currency outside the named display set. NOT claimed:
+  that route (i) is insufficient on an integer orbit that itself carries
+  DIV* and H1.
 
   SCOPE, STATED LOUD. (1) This bounds nothing and asserts nothing about the
   target's truth: if L527 holds there are no divergent H1 orbits and the
@@ -115,10 +143,11 @@ statement: |
   fence); the source anchor here is odd, so r_0 = 0 is an anchor and no
   initial even segment arises. (4) NBT-Q is NOT consumed — the witness makes
   its antecedent empty, since a non-increasing run needs m_{n+1} <= m_n and
-  no hop here has one — so L598's candidate-proof rung and defective evidence
-  warrant are not inherited. Likewise no L610 numerical bound and no L591
-  face is consumed: L610's low-bank displays are satisfied vacuously, never
-  used as premises. The only imports are L577, L578, L600, L601 and, fenced
+  no hop here has one — so L598's candidate-proof rung and the
+  evidence-coverage defects its outside pass found (repaired on that card)
+  are not inherited. Likewise no L610 numerical bound and no L591 face is
+  consumed: L610's low-bank displays are satisfied vacuously, never used as
+  premises. The only imports are L577, L578, L600, L601 and, fenced
   to the hop identity, L379; L30(ii) for the prefix congruence; L34 for the
   variant ray's provenance. (5) No novelty is claimed: L600 and L601 already
   identify the governing obstruction class and its integrality address, the
@@ -130,7 +159,7 @@ status: proved
 tier: 0
 depends_on: [L577, L578, L600, L601, L379, L30, L34]
 created: 2026-07-30T11:04:09Z
-updated: 2026-10-07T19:16:04Z
+updated: 2026-10-07T21:52:51Z
 ---
 
 # theory/g1_tower/L614_supply_side_positional_saturation
@@ -169,21 +198,28 @@ supply-side bank program this no-go re-points]].
 ## Significance
 
 The supply-side answer to the rank-1 door's injection (b) for the display
-currency, and the collapse of the door's obstruction menu to one branch. The
-door's fence offered a disjunction — consume the infinite tail, or be
+currency, and the narrowing of the door's obstruction menu on finite-prefix
+realizations. The door's fence offered a disjunction — consume the infinite tail, or be
 per-orbit ineffective in the seed's bitlength — and every supply-side posing
 on this lane has cleared the post-tape class by the first disjunct ("the
 infinite tail is consumed ONLY through L29(i)", L610 §4). COROLLARY 2 closes
-that disjunct: an explicit word carries the complete positional content of
-L527's horn — DIV\* and H1, by L601 the whole of it — while L600 LEMMA A
-forces every realization's bank to rise at every hop, for every mantissa,
-with realizations above every floor. Consuming the infinite tail is
-therefore necessary but not sufficient for bank-level conclusions; the
-surviving address is seed-bitlength non-uniformity — in L601's vocabulary,
-the integrality of `ν(w)` — or a currency outside the display set entirely.
-A no-go: it bounds nothing, kills a proof class, and leaves L527 exactly as
-open as it found it. The census no-go (L613(e)) walled multiplicity-bound
-currencies; this walls the display currency wholesale.
+that disjunct on finite-prefix realizations: an explicit word carries the
+complete positional content of L527's horn — DIV\* and H1, by L601 the
+whole of it — while L600 LEMMA A forces every realization's bank to rise at
+every hop, for every mantissa, with finite-prefix realizations above every
+floor. Consuming the infinite tail only as positional truth of the word is
+therefore insufficient for bank-level conclusions on those realizations;
+what escapes is the tail read on the orbit itself — in L601's vocabulary,
+the integrality of `ν(w)` — seed-bitlength non-uniformity, or a currency
+outside the display set entirely. A no-go: it bounds nothing, kills a proof
+class, and leaves L527 exactly as open as it found it. The census no-go
+(L613(e)) walled multiplicity-bound currencies; this walls the display
+currency on finite-prefix realizations. The wider reading, a wall on
+genuine orbits, is not claimed: the filed, ungraded reviewer verdict under
+Current standing found both corollaries refuted as first stated, because no
+single integer orbit is shown to carry both the word's tail data and the
+realizations' high banks, and the corollaries now state the finite-prefix
+reading.
 
 ## How to verify
 
@@ -215,7 +251,11 @@ clause-(d) certificates with their exact thresholds (least `d = 4` linear;
 the variant's raw predicate holds at 12, fails at 17, stable from 18), and
 six negative controls that must fire (wrong residue breaks the word, a
 shallow ray breaks LEMMA A's criterion, an increasing-score ray breaks
-every-anchor-pd, L578(b)'s certificate flips exactly where it must).
+every-anchor-pd, L578(b)'s certificate flips exactly where it must). The
+filed verification record finds that the final gate reads the per-case,
+certificate and control summaries computed before it, so a leaf set false
+after its summary is computed still prints `RESULT PASS`: the gate does not
+read the leaves themselves.
 
 ## What this does NOT establish
 
@@ -223,7 +263,8 @@ Nothing about the target's truth: if L527 holds there are no divergent H1
 orbits and the surviving target is vacuously true. `w` is a candidate
 counterexample *word*; whether its 2-adic seed `ν(w)` is an integer is
 TIF\* (L601), open, and untouched. COROLLARY 1 is scoped to compositions
-consuming the enumerated displays — never "no argument can ever". The
+consuming the enumerated displays and to finite-prefix realizations of `w`
+— never "no argument can ever". The
 backward-tree grade is NOT cleared wholesale: the recorded BX death
 mechanism of L34's ghost (L96: "S\* fails BX1") cannot transfer — every
 finite-prefix realization anchor is a genuine positive integer with the
@@ -249,7 +290,23 @@ Bernstein–Lagarias conjugacy already carries. The prior-art
 sweep (Steiner / Simons–de Weger) remains owed. The statement's gloss
 "L379, tier 1" records the standing L379 held until it was lowered on
 2026-09-17; L379 has since returned to tier 1 on the record filed under its
-`evidence/verify/refutation_review/`.
+`evidence/verify/refutation_review/`. On 2026-10-07 the statement's gloss
+on L598, which called its evidence warrant defective, was corrected to name
+the evidence-coverage defects that L598's card records as repaired. On
+2026-10-07 the statement's (a) note on the two clearance routes, and the
+proof's matching phrase, were corrected from "independent" to "a
+consistency check", since L578(b)'s identity is L577(B)'s closed form read
+at its attaining anchor (L578's proof, (b)), and the statement's (c)
+endpoint product was corrected from an undefined `N_i` with `prod_{j<i}`
+to the endpoint `N_i = r_{i+1}` of block `i` with `prod_{j<=i}`, as L601's
+`P_N = 3^{O_N}/2^N` and this card's proof (c) give. On 2026-10-07, on
+the owner's review ruling, COROLLARY 1 and 2 were restated in the
+finite-prefix reading that clauses (d) and (e) prove — no instrument whose
+bank conclusion at a fixed index is fixed by the word's positional data
+and the truth of its tail predicates alone can force a low bank, and route
+(i), consumed only as positional truth of the word, is insufficient for
+bank-level conclusions on finite-prefix realizations — with the matching
+repair to the corollaries' proofs; the row stays proved at tier 0.
 
 ## Known consumers
 

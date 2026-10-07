@@ -35,7 +35,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T16:21:07Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:09:47Z
 ---
 
 # theory/g0_cycles/L188_ostrowski_anchor_dichotomy
@@ -153,7 +153,12 @@ errors after the elementary mirror to the reciprocal slope log_3 2]] --
 a hook, not a dependency in either direction. Author-recorded (tier 0):
 no independent verification record (revision, scope, verdict) is
 retained under `evidence/verify/`; the standing rests on the proof and
-evidence named here.
+evidence named here. On 2026-10-07 the proof's part A display was
+corrected from delta(b) = 1 - E(b) > 1 - (beta_1 - beta_{M2+1}) to
+delta(b) = 1 - E(b) >= 1 - (beta_1 - beta_{M2+1}), since the
+even-anchored full even stack b = q_{M2+1} - 1 attains window lemma W's
+bound E = beta_1 - beta_{M2+1}; the conclusion delta(b) > 1/2 is
+unchanged.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the Hercher-capstone stratum's scale law: what forcing

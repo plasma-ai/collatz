@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:41:06Z
-updated: 2026-10-07T20:32:35Z
+updated: 2026-10-07T21:09:03Z
 ---
 
 # theory/g0_cycles/L619_corner_prefix_budget_exclusion/_proof
@@ -166,7 +166,7 @@ of the statement.
 
 A nontrivial \(T\)-cycle minimum \(x > 1\) is odd (an even member's half
 is a smaller member). If \(x \equiv 1 \pmod 4\) and \(x > 1\), then
-\(3x+1 \equiv 4 \pmod 8\), so \(T(x) = (3x+1)/2\) is even and
+\(3x+1 \equiv 0 \pmod 4\), so \(T(x) = (3x+1)/2\) is even and
 \(T^2(x) = (3x+1)/4 < x\) (equivalent to \(x > 1\)) — contradicting
 minimality. So every nontrivial cycle minimum satisfies
 \(x \equiv 3 \pmod 4\), and a class enumeration over

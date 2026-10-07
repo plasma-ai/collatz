@@ -108,7 +108,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T21:25:00Z
-updated: 2026-10-07T20:11:38Z
+updated: 2026-10-07T21:51:49Z
 ---
 
 # theory/wall/chains/L234_wall_datum_point
@@ -172,8 +172,12 @@ is made here. F3 is scoped to closed chains — the open-chain content is exactl
 (CHAN), no more. The adjudication (ADJ)/(PROD) prices the two known exhibits; it
 does not assert that NO sign-consuming argument exists — that question is the
 open door. The calibration face (the first-cell law l = ord_{2^j}(3) and the
-sigma-phase closed form) reads an already-solved cell geography (L50) in point
-coordinates; it adds a reading, not a new claim on that data.
+sigma-phase closed form) reads the cell geography that L50 records in point
+coordinates; it adds a reading, not a new claim on that data. The first-cell
+law's depths ord_{2^j}(3) = 1, 2, 2, 4, 8, 16 are L50's clause (3), proved
+there for every j; the deviation cells they are matched against are L50's
+clause (2), which stands in the open part of its statement, not proved in
+this tree.
 
 **How to verify.** Re-run [evidence/main.py](evidence/main.py): twelve
 exact-arithmetic checks — the coordinate identity on a 2-adic grid to precision
@@ -194,21 +198,22 @@ letter-reading exhibits are adjudicated against]].
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its author, tier
 0\. Machine evidence green in quick and full modes. The claim is an assembly
 with owned legs: the datum equality is L146's, the omega-limit context is L29's,
-and the solved cell geography read by the calibration is L50's — what is proved
-here is the point mint, the coordinate lemmas, the four-face assembly, the point
-= channel corollary, and the adjudication verdicts. What is NOT established
-anywhere in this claim: a sign-CONSUMING argument in the sense of (CONS). Both
-known exhibits (the shell flip and the anchor-product law) are sigma-variant and
-adjudicated blind; the exact residual — pole-choice consumption at fixed
-integers — is recorded as this claim's open door. On 2026-10-07 the statement's
-F2 dynamical clause was corrected from "the odd terms of a divergent orbit
-accumulate 2-adically exactly at the point" to L29 (iv)'s equivalence: the odd
-terms of a positive orbit accumulate at the point iff their letters are
-unbounded (iff 0 lies in the omega-limit set), L29 (iv) asserting no
+and the cell geography read by the calibration is L50's, whose order arithmetic
+(clause (3)) is proved there and whose deviation cells (clause (2)) are open —
+what is proved here is the point mint, the coordinate lemmas, the four-face
+assembly, the point = channel corollary, and the adjudication verdicts. What is
+NOT established anywhere in this claim: a sign-CONSUMING argument in the sense
+of (CONS). Both known exhibits (the shell flip and the anchor-product law) are
+sigma-variant and adjudicated blind; the exact residual — pole-choice
+consumption at fixed integers — is recorded as this claim's open door. On
+2026-10-07 the statement's F2 dynamical clause was corrected from "the odd terms
+of a divergent orbit accumulate 2-adically exactly at the point" to L29 (iv)'s
+equivalence: the odd terms of a positive orbit accumulate at the point iff their
+letters are unbounded (iff 0 lies in the omega-limit set), L29 (iv) asserting no
 accumulation for divergent orbits. On 2026-10-07 the proof's F2 paragraph was
-repaired to match: it had claimed that a divergent orbit's odd-term
-omega-limit set consists of points of unbounded letter and accumulates exactly
-at -1/3, which L29 (iv) does not give.
+repaired to match: it had claimed that a divergent orbit's odd-term omega-limit
+set consists of points of unbounded letter and accumulates exactly at -1/3,
+which L29 (iv) does not give.
 
 ## Roadmap
 

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T19:29:52Z
-updated: 2026-10-07T20:54:52Z
+updated: 2026-10-07T22:10:36Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/band_coordinate_end_to_end_map
@@ -219,7 +219,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    — so the face's kill demand along this arm is POINTWISE mod-2
    non-avoidance of even `b_N`, a second closure coordinate beside the
    D-fire edge (either closes its half alone). Fences carried: L545(d)
-   (tier 0, read live) governs the aggregate-vs-pointwise distinction, and the
+   (an open row, quoted with no proof in this tree) governs the aggregate-vs-pointwise distinction, and the
    semiconvergent brick (E″) fences the naive density argument.
    **Arm M (Mahler/holonomic).**
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer]]

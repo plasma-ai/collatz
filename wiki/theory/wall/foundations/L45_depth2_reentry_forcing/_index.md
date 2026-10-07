@@ -47,7 +47,8 @@ statement: |
   is the exact C-itinerary of the 2-adic periodic point -5 (cycle
   -5 -> -14 -> -7 -> -20 -> -10 -> -5, odd t-values {2, 1}), and
   every finite prefix of w is realized by positive integers (the
-  residue class of -5 mod 2^{E+1}; n = 27 = -5 mod 32 follows the
+  length-d prefix by the residue class of -5 mod 2^{E+1}, E = zeros
+  among the first d - 1 symbols; n = 27 = -5 mod 32 follows the
   first period: 27 -> 82 -> 41 -> 124 -> 62 -> 31). (v)
   SIGN-BLINDNESS: (i)-(iv) are invariant under the 3n-1 mirror
   (negation conjugacy: N(x) = -x conjugates the 3n+1 charter
@@ -61,7 +62,7 @@ status: proved
 tier: 0
 depends_on: [L30, L31, L44]
 created: 2026-07-23T22:00:00Z
-updated: 2026-10-07T20:32:50Z
+updated: 2026-10-07T21:09:14Z
 ---
 
 # theory/wall/foundations/L45_depth2_reentry_forcing
@@ -166,7 +167,10 @@ exactly 7/19 — the constant tracks the edge with zero conversion slack — and
 v = 3 variant forced strictly above the bound. The layering with L44 is acyclic
 from both ends: this proof consumes L44 nowhere. No record of that review
 (revision, scope, verdict, grade) is retained under `evidence/verify/`, so it
-confers no tier.
+confers no tier. On 2026-10-07 the statement's clause (iv) residue class was
+corrected from "-5 mod 2^{E+1}" with E undefined to the length-d prefix's class
+"-5 mod 2^{E+1}, E = zeros among the first d - 1 symbols", the definition the
+proof's (iv) uses.
 
 ## Roadmap
 

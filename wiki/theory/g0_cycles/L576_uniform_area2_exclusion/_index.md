@@ -40,7 +40,7 @@ statement: |
 status: open
 depends_on: [L328, L372]
 created: 2026-07-29T16:45:00Z
-updated: 2026-10-07T20:32:27Z
+updated: 2026-10-07T21:08:59Z
 ---
 
 # theory/g0_cycles/L576_uniform_area2_exclusion
@@ -156,7 +156,12 @@ collapse/normalization/W2S/rotation sections; the general terminal
 X2''/top-pair algebra beyond the
 exhaustively tested a_j = 1 level (j = 6; symbolically re-derived
 and adversarially spot-checked at j = 12, 13 in the iteration
-record); the L328-dependent tail; whole-statement fidelity at j = 3.
+record); the L328-dependent tail; whole-statement fidelity at j = 3. On
+2026-10-07 the level-coverage branch analysis in [_proof.md](_proof.md)
+was corrected for a_j = 1 from LHS >= q_{j-3} >= q_13 (false at j = 15,
+where q_12 = 111202 < q_13) to LHS = q_{j-1} - q_{j-2}, which is
+q_14 - q_13 = 10400200 at j = 15 and >= q_{j-3} = q_13 at j = 16; the
+conclusion and the evidence's branch leg are unchanged.
 
 ## Roadmap
 

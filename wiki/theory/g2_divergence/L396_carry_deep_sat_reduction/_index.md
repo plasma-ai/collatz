@@ -6,11 +6,10 @@ desc: |
   exhaustively by whether orbit depths are bounded, and any
   realization carries (F1) ramp density (ascent share > 2 - log2 3
   eventually); the deep-entry floor (F2), the patched telescope
-  (F3), the survivor-class reading, the census value D(6) = 6 and
-  the companions are its open part, not proved in this tree. The
-  CARRY program's carrier row; the conditional template L566 shares
-  its depth split by classical logic and consumes none of its
-  results. Map: T.
+  (F3), the survivor-class reading and the census value D(6) = 6
+  are its open part, not proved in this tree. The CARRY program's
+  carrier row; the conditional template L566 shares its depth split
+  by classical logic and consumes none of its results. Map: T.
 tags: []
 sources: []
 id: L396
@@ -33,21 +32,24 @@ statement: |
   realization; the survivor-class reading -- the reduction's
   windowed survivor R_S is A survivor, not THE survivor, the
   run-count windows Q_S and the class {s_2(x+1) <= S} also passing
-  both fences; the census correction of the D(sigma) = 1 + R(sigma)
-  law at sigma = 6 (D(6) = 6); and the companions (the updraft
-  cluster -- the U-R equivalence theorem and the ascent horizon --
-  and the germ-ledger cluster -- the depth floors).
+  both fences; and the census correction of the D(sigma) =
+  1 + R(sigma) law at sigma = 6 (D(6) = 6).
 status: proved
 tier: 0
 depends_on:
   - L325
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T20:23:52Z
+updated: 2026-10-07T22:11:43Z
 ---
 
 # theory/g2_divergence/L396_carry_deep_sat_reduction
 
 [[theory/g2_divergence/_index|..]]
+
+[[theory/g2_divergence/L396_carry_deep_sat_reduction/_proof|_proof]]: Proof of L396's asserted part: the depth split is exhaustive by
+propositional logic, and (F1) ramp density follows from L325's
+W-tame definition (finitely many 0-tame odd-point arrivals from
+x_0's time, so R_p > 1 eventually) and the count e_p >= 2p - n1_p.
 
 ***
 
@@ -72,23 +74,23 @@ L396 as the carrier row of its CARRY program: the exhaustive depth
 dichotomy with its repaired forced structure, which every downstream
 CARRY object rides]].
 
-**Standing (a repaired reduction proposal, recorded honestly).**
-Recorded by its author; tier 0. The source row was a reduction
-PROPOSAL that survived one repair round: the telescope's boundary
-term was patched, the survivor-uniqueness over-claim was refuted
-and re-stated (R_S is A survivor -- the fences do not single it
-out), and the census law was corrected at sigma = 6. The
-forced-structure legs (F1)/(F2) are three-line arguments that
-were never given a fresh independent pass -- the cheapest owed
-item on the CARRY board, and this claim's first door. (F1)'s
-argument is written out in the tree: under the CARRY hypothesis
-the odd-point arrival times are W-tame for W = 0 exactly when
-R_p <= 1, so R_p > 1 eventually and e_p < p log2 3, while
-e_p >= n1_p + 2(p - n1_p) gives n1_p > (2 - log2 3) p; (F2) and
-(F3) have no argument in the tree. On 2026-10-07 the statement
-was re-scoped to what the tree proves, the depth split and (F1),
-moving (F2), (F3), the survivor-class reading, the census value
-D(6) = 6 and the companions clause into its open part.
+**Standing.** Recorded by its author; tier 0. The asserted content
+is the depth split, exhaustive by propositional logic (orbit depths
+are bounded by some D or they are not), and (F1), whose proof is in
+[[theory/g2_divergence/L396_carry_deep_sat_reduction/_proof|_proof.md]]
+and consumes L325's W-tame definition with the CARRY hypothesis at one
+value of W: W = 0 when the face's base time is x_0's time, and otherwise
+W = n or W = 2o - n (n and o as in the proof), the shift that moves
+tameness between the two base times. The source row
+was a reduction proposal that survived one repair round (telescope
+boundary term patched, survivor-uniqueness refuted and restated,
+census corrected at sigma = 6); (F2), (F3), the survivor-class
+reading and D(6) = 6 have no argument in this tree and stand in the
+statement's OPEN part, never as conclusions. On 2026-10-07 the
+statement was re-scoped to what the tree proves, the depth split and
+(F1), moving the rest to its open part; the same day the companions
+clause, which named two clusters without a checkable statement, moved
+from the open part to the Roadmap.
 
 **Doors.**
 [[research/g2_divergence/carry_deep_sat_reduction_l396/doors/forced_structure_pass/_index|forced_structure_pass]]
@@ -103,13 +105,14 @@ this page carries none. The reader's checklist: (1) the DEPTH
 SPLIT is exhaustive by propositional logic alone — orbit depths
 are bounded by some D or they are not; check the statement claims
 nothing stronger for it. (2) (F1) is the only
-forced-structure clause asserted; check the counting in Standing
+forced-structure clause asserted; check its proof in
+[[theory/g2_divergence/L396_carry_deep_sat_reduction/_proof|_proof.md]]
 (R_p > 1 eventually, and every non-ascent odd step carries
 v_j >= 2). (3) (F2), (F3), the survivor reading (NON-uniqueness:
 Q_S and {s_2(x+1) <= S} also pass both fences — the weaker, honest
-form of the refuted over-claim), the census correction and the
-companions sit in the statement's OPEN part — confirm the statement
-asserts none of them.
+form of the refuted over-claim) and the census correction sit in
+the statement's OPEN part — confirm the statement asserts none of
+them.
 (4) The owed fresh pass on (F1)/(F2) is carried as the
 forced_structure_pass door; the conditional template
 ([[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]])
@@ -129,12 +132,18 @@ row as read context, not consumption.
 - [ ]
   [[research/g2_divergence/carry_deep_sat_reduction_l396/doors/forced_structure_pass/_index|forced_structure_pass]]
   -- (F1)/(F2) are three-line arguments never given an independent pass; (F1)'s
-  is written out in Standing, while (F2) and (F3) stay in the statement's open
-  part until an argument for them lands.
+  is written out in
+  [[theory/g2_divergence/L396_carry_deep_sat_reduction/_proof|_proof.md]],
+  while (F2) and (F3) stay in the statement's open part until an argument for
+  them lands.
 - [ ]
   [[research/g2_divergence/carry_deep_sat_reduction_l396/doors/survivor_gate/_index|survivor_gate]]
   -- the gate lemma and the sigma-indexed census statement, designed against the
   survivor CLASS, not R_S alone.
+- [ ] Companions -- the source row named an updraft cluster (the U-R
+  equivalence theorem and the ascent horizon) and a germ-ledger cluster (the
+  depth floors) as companions, with no statement in this tree; each needs a
+  precise statement before it can return to the card's open part.
 
 **Next:**
 

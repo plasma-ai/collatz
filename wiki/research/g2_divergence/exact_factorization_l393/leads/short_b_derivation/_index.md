@@ -11,7 +11,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T12:20:00Z
-updated: 2026-10-07T21:04:50Z
+updated: 2026-10-07T21:44:50Z
 ---
 
 # research/g2_divergence/exact_factorization_l393/leads/short_b_derivation
@@ -24,8 +24,9 @@ updated: 2026-10-07T21:04:50Z
 clause (b) no tier and changes no claim's standing** — it restates the
 qualitative core of the recorded proof of (b) and adds its dual `(x+1)`-clock
 form. On 2026-10-07 this page was corrected: the two-line route is the
-tame-value bound L393's proof already runs for (b), not a shorter route, and
-(b) carries a tier-1 fragment warrant on the L393 card, not tier 0.
+tame-value bound L393's proof already runs for (b), not a shorter route. L393
+is tier 0: its clauses (a)+(b) survived two ungraded fresh-context cycles,
+which warrant no tier.
 
 **What it says.** Clause (b) — no divergent orbit is cofinally tame with
 convergent reciprocal sum — follows from two facts this claim already cites, in
@@ -63,9 +64,9 @@ The two clocks are dual presentations of the oriented `+1`: it banks on the odd
 steps in the `x` clock and on the even steps in the `(x+1)` clock.
 
 **Why it might be worth acting on.** (b) is load-bearing wherever the DIV face
-is cashed out. The L393 row is tier 0, but on its card clauses (a)+(b) carry a
-tier-1 fragment warrant from two independent fresh-context cycles and landed
-kernel content with no `lean:` pin; the emptiness argument there is already the
+is cashed out. The L393 row is tier 0; on its card clauses (a)+(b) survived two
+independent fresh-context cycles, ungraded and so warranting no tier, and carry
+landed kernel content with no `lean:` pin; the emptiness argument there is already the
 two-line one off L325 (tier 1), so this lead offers no cheaper verification
 target for (b). What it adds is the dual `(x+1)`-clock form, which no
 independent pass has examined.

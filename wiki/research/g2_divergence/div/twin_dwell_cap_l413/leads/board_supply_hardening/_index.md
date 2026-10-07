@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:00:41Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/div/twin_dwell_cap_l413/leads/board_supply_hardening
@@ -140,10 +140,10 @@ Monthly 116 (2009), 788-803, give the exact Markov law of base-b
 carries -- explicit stationary distribution and spectral gap --
 against
 [[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541's exact
-per-step ledger s_2(x_{i+1}) = 2 s_2(x_i) + 1 - t_i - c_i and its
-Kummer-gauge Cesaro saturation bound]]. The summands 2x and x + 1
-are dependent: a target model, not a proof. Neither text is held
-on the shelves.
+per-step ledger s_2(x_{i+1}) = 2 s_2(x_i) + 1 - t_i - c_i and the
+Kummer-gauge Cesaro saturation bound its open part quotes]]. The
+summands 2x and x + 1 are dependent: a target model, not a proof.
+Neither text is held on the shelves.
 
 **Where it points.** The five links would resolve the named warrant
 limitations of the G2' reductions: the twin gate
@@ -161,8 +161,8 @@ L328's statement and provenance prose; L188's certified CF ladder;
 L536's statement fences and clause (vi); L494's and L495's
 certificates at their recorded tiers; L348's clauses (b) and (c)
 at its recorded tier; L542's statement (a)/(b) and its
-author-recorded standing; L541's ledger and gauge; L565's
-financing legs and primary charge route; L566's re-scoped template
+author-recorded standing; L541's ledger and its open gauge bound;
+L565's financing legs and primary charge route; L566's re-scoped template
 and its named obligations; and the three filed leads linked above.
 The Gouillon, Laurent-Mignotte-Nesterenko, Holte, and Diaconis-Fulman
 texts are tier-0 literature context, consumed by nothing; Gouillon

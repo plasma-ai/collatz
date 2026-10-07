@@ -25,13 +25,15 @@ statement: |
   L92 identity row, slack floors (L271(iii)), ghost anchors,
   corridor demand, the L142 wedge row (c=+1 side), and
   anti-collision stratum counts, in variants A/B and types P/D; the
-  family OF RECORD is the 28 c=+1 systems (grid V in {2^32, 2^40}
-  x {A, B} x {P, D} x open windows {16, 64, 256} + closed stratum)
-  serialized deterministically by the evidence assembler from its
-  certified tables. VERDICT (pre-registered outcome 3, DEATH,
+  family OF RECORD is the 28 c=+1 systems (grid per V in
+  {2^32, 2^40}: {A, B} x ({P, D} x open windows {16, 64, 256} +
+  type-P closed stratum); the V = 2^32 copy serialized
+  deterministically by the evidence assembler from its certified
+  tables, the V = 2^40 copy re-assembled in memory with the same
+  assembler). VERDICT (pre-registered outcome 3, DEATH,
   S*-ghost-no-new-pricing): (a) all 28 registered c=+1 LPs are
   FEASIBLE, each certified by an exact-rational occupation point
-  satisfying every serialized row; (b) the surviving open-window
+  satisfying every assembled row; (b) the surviving open-window
   ghost is the single-cell constant-itinerary spiral
   (K, D, s) = (1, 2, 0) -- an S*-type schedule of the L34 shape --
   and NO assembled row prices it (R2 margin 0.1699 per block, R6
@@ -45,7 +47,7 @@ statement: |
   ghost = a drift-balanced two-cell mix at L_hi with R2.closure
   margin exactly 2(L_hi - L_lo) = 1/10594047737 (control, no
   claim). The weld adds nothing at the ghost. [map: T_c as in L271;
-  V-floors per L271; family of record = the serialized 28 LPs]
+  V-floors per L271; family of record = the assembled 28 LPs]
 status: proved
 tier: 0
 depends_on:
@@ -55,7 +57,7 @@ depends_on:
   - L142
   - L271
 created: 2026-07-24T06:40:00Z
-updated: 2026-10-07T20:22:46Z
+updated: 2026-10-07T20:43:43Z
 ---
 
 # theory/g2_divergence/div/L278_welded_lp_feasibility_verdict
@@ -159,9 +161,19 @@ are re-derived by the pricing leg. The claim is terminal -- it
 records a negative program outcome, and its value is the fence plus
 the named successor doors. Statement scope note: the registered
 family (caps, windows, buckets, row set) is quantified exactly and
-only over the serialized systems the evidence rebuilds
+only over the assembled systems the evidence rebuilds
 deterministically; no claim is made outside the registered grid.
 Recorded by its author (tier 0); awaiting independent verification.
+On 2026-10-07 the statement's grid gloss was corrected from "V in
+{2^32, 2^40} x {A, B} x {P, D} x open windows {16, 64, 256} + closed
+stratum", serialized by the evidence assembler (readable as 32
+systems, all serialized), to the grid per V of {A, B} x ({P, D} x
+open windows + type-P closed stratum), 2 x 7 = 14 per V, the
+V = 2^32 copy serialized and the V = 2^40 copy re-assembled in
+memory, with "serialized" read as "assembled" in clause (a), the map
+tag and the scope note above (source: `evidence/util/lp5_assemble.py`
+`registered_lps` and `main`, `evidence/util/lp5_verify.py` part 4,
+as `_proof.md` Step 1 states).
 
 ## Roadmap
 

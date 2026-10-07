@@ -6,12 +6,12 @@ desc: |
   counterexample or an unproved load-bearing step) with two runnable legs
   and seven planted controls, and the separate grader's grade (PASS; the
   tier-1 acceptance, no premise condition) with the grader's own check,
-  both by fresh-context sessions identified by role and model; the record
-  L20's tier 1 cites.
+  both by fresh-context sessions identified by role and model; tier 1 for
+  the statement before its 2026-10-07 repair only.
 tags: []
 sources: []
 created: 2026-09-18T11:30:00Z
-updated: 2026-10-03T02:23:58Z
+updated: 2026-10-07T22:04:42Z
 ---
 
 # theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review
@@ -170,7 +170,11 @@ alike. This filing sets L20's row to tier 1 on this record.
 at tier 1 citing `grade.md` and `report.md`; the card asserts no tier of its
 own, and this filing supplies none. The proof consumes no claim as a
 premise, so no premise's later standing can make this acceptance stale under
-the standing rules.
+the standing rules. On 2026-10-07 the `statement:` field was repaired (the
+census clause, F3), so this acceptance warrants no tier for the current
+statement; L20's tier 1 now cites the review of the statement as frozen on
+2026-10-07, filed at
+[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review_2/_index|refutation_review_2/]].
 
 **Reviewed bytes.** The acceptance covers the `statement:` field, the
 Conventions and Scope paragraphs, `_proof.md`, `evidence/_index.md` less its

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T16:45:00Z
-updated: 2026-10-07T20:32:27Z
+updated: 2026-10-07T21:08:59Z
 ---
 
 # theory/g0_cycles/L576_uniform_area2_exclusion/_proof
@@ -459,7 +459,8 @@ iterated once, twice, and three times respectively: at j = 14 (where
 a_14 = 55) the left side is q_14 - 2 q_13 = 10209663 against
 3(13.3 * 14.724 + 5.37) + 11 <= 615; at j = 15 and 16 the left side
 is >= q_13 = 190537 on every branch (a_j >= 2 gives
-LHS >= q_{j-2} >= q_13; a_j = 1 gives LHS >= q_{j-3} >= q_13)
+LHS >= q_{j-2} >= q_13; a_j = 1 gives LHS = q_{j-1} - q_{j-2}, which
+is q_14 - q_13 = 10400200 at j = 15 and >= q_{j-3} = q_13 at j = 16)
 against 3(176.89 * 14.724 + 76.791) + 12 <= 8057 and
 3(2352.64 * 14.724 + 1026.74) + 12 <= 107015.
 

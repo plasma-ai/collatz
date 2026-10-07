@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-10-07T20:21:03Z
+updated: 2026-10-07T22:08:35Z
 ---
 
 # theory/wall/sign_datum
@@ -66,13 +66,12 @@ robust witnesses exist, least both-nonvacuous at N = 11); the
 converse stays open. Proved; map: charter family at q = 3.
 
 [[theory/wall/sign_datum/L415_blind_f_ownership/_index|L415_blind_f_ownership/]]: L415 (Blind_F ownership: model closure + smuggling discharge):
-the model construction left open by L159's Prop 3 is closed at
-Port_inf strength (deviant-exponential models, v2(3^N + 1)
-cofinal in the model's own order), and the named gap's "visibly
-does not smuggle" becomes checkable syntactic criteria discharged
-per family in a 26-row table over F7/F2/F1/F4. Clauses (i)-(ii)
-author-recorded; the forcing valuation law verified in-tree. Map:
-per L159's setting.
+the model construction left open by L159's Prop 3, recorded as
+closed at Port_inf strength (deviant-exponential models,
+v2(3^N + 1) cofinal in the model's own order), and the named gap's
+"visibly does not smuggle" as checkable syntactic criteria
+discharged per family in a 26-row table over F7/F2/F1/F4. Open;
+(iii) is L159's R2. Map: per L159's setting.
 
 ***
 
@@ -89,9 +88,10 @@ induction — every fragment carrying it entails the raw 2-adic datum
 with zero port instances, while bare congruence arithmetic decides
 each fixed-N instance — and the tower identity (L176) shows the
 affine-cut additive data and the P3 channel are one integer object.
-The Blind_F ownership filing (L415) closes the model construction
-L159 leaves open, at Port_inf strength, and discharges its smuggling
-criterion per family, both author-recorded. Together they fix what
+The Blind_F ownership filing (L415), an open claim, records a
+closure of the model construction L159 leaves open, at Port_inf
+strength, and a per-family discharge of its smuggling criterion,
+both author-recorded and not held in this tree. Together they fix what
 "the wall consumes the sign" means and price exactly which reads of
 the +1 an instrument must couple to before sign-consumption claims
 carry any content.

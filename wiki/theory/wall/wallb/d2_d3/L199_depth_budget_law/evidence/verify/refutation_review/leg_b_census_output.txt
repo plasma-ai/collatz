@@ -1,0 +1,9 @@
+  n = 16: depth histogram 0:16243, 1:8356, 2:4123, 3:1981, 4:1018, 5:566, 6:231, 7:149, 8:67, 9:12, 10:16, 11:1, 12:4, 13:1
+  n = 18: depth histogram 0:65359, 1:33018, 2:16395, 3:8072, 4:4074, 5:2184, 6:941, 7:535, 8:291, 9:80, 10:73, 11:14, 12:22, 13:12, 14:1, 15:1
+  n = 20: depth histogram 0:261749, 1:131616, 2:65532, 3:32440, 4:16396, 5:8449, 6:3934, 7:2115, 8:1123, 9:399, 10:288, 11:84, 12:94, 13:46, 14:11, 15:11, 16:1
+  max horizon depth by n: 4:2, 5:4, 6:4, 7:4, 8:6, 9:6, 10:7, 11:7, 12:10, 13:10, 14:12, 15:12, 16:13, 17:13, 18:15, 19:15, 20:16, 21:18, 22:18
+  [ok] n = 18 histogram leads 65359, 33018, 16395
+  [ok] n = 18: exactly one member reaches depth 15 = k0 - 2, and 15 is the maximum
+  [ok] n = 16 and n = 20 censuses are exhaustive with maximum depth >= 10
+  [ok] maximum horizon depth is nondecreasing in n (n = 4..22)
+ALL CHECKS PASS (4 checks)

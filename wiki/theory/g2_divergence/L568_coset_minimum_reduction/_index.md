@@ -49,7 +49,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-27T12:52:50Z
-updated: 2026-10-07T20:21:14Z
+updated: 2026-10-07T22:11:43Z
 ---
 
 # theory/g2_divergence/L568_coset_minimum_reduction
@@ -220,7 +220,7 @@ statement, each with the audit's finding:
 | Shape uniqueness | Finite failures/calibrations rule out tested forms only; they do not prove uniqueness among all forms. |
 | Least-chain-head consequence | The divisor lemma does not define or prove that every search may be restricted ONLY to least chain heads. |
 | Evidence prose | The old "exact integers in every verdict" sentence was false because the author leg used one float logarithm; the adjacent integer bracket happened to protect the tested formula. |
-| Contract (e) | L545 is tier 0 and the other source ids have no ledger rows. |
+| Contract (e) | L545 is open and the other source ids have no ledger rows. |
 
 **Doors.**
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]

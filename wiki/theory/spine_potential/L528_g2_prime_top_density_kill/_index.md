@@ -11,13 +11,14 @@ id: L528
 statement: |
   With pd times and checkpoint depths as in L527: no divergent
   positive T-orbit has a bounded-depth pd subsequence -- for no
-  divergent orbit is there a depth bound V such that beyond every
-  index K some pd time k >= K has v2(T^k(n)+1) <= V. [map: T]
+  n >= 1 with a divergent T-orbit is there a depth bound V such that
+  beyond every index K some pd time k >= K has v2(T^k(n)+1) <= V.
+  [map: T]
 status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-10-07T16:44:52Z
+updated: 2026-10-07T21:10:00Z
 ---
 
 # theory/spine_potential/L528_g2_prime_top_density_kill
@@ -48,7 +49,11 @@ constants.
 the `lean:` field; it passes the axiom audit, and no tier rides a
 statement shell. The mathematics of this front lives in the
 [[theory/g2_divergence/_index|g2_divergence area chapter]] -- the divergence
-corpus this shell names as its target.
+corpus this shell names as its target. On 2026-10-07 the statement's closing
+gloss was corrected from "for no divergent orbit" (its n unbound) to "for no
+n >= 1 with a divergent T-orbit", binding the n of v2(T^k(n)+1) as
+`Collatz.L528.statement` binds it
+(`lean/Collatz/SpinePotential/L528_G2PrimeTopDensityKill/Statement.lean`).
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the decomposition's top-density front (G2'): a

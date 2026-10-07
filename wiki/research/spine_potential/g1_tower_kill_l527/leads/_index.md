@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:21:06Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -231,8 +231,9 @@ give this shell more than a rate law.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address/_index|integrality_sole_address/]]: Finite-window realized-word counting equals positional counting
 on the stated depth-word class. A candidate supply-side routing
-conclusion through L614's corollaries carries their scoped adverse
-verdict, not yet adjudicated. The forest pincer's raw-count stall
+conclusion through L614's corollaries holds only in their
+finite-prefix reading, never on an integer orbit carrying DIV* and
+H1. The forest pincer's raw-count stall
 motivates a weighted transfer-operator approach; it does not
 exclude new constraints or other inputs.
 
@@ -435,9 +436,9 @@ divergence alone (bounded-bank pairs stop, after an explicit count);
 the sole surviving channel — a low landing from a high source —
 carries the kappa = 1 share-of-bit-length floor as its cost. Not a
 density law; the frequency question is the open object — answered
-negatively for the display currency by L614's corollaries (under an
-unadjudicated refuted-as-stated verdict), pointing to the integrality
-lead.
+negatively for the display currency on finite-prefix realizations by
+L614's corollaries (restated in that reading after a refuted-as-stated
+verdict), pointing to the integrality lead.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/sparse_twist_minimal_fold/_index|sparse_twist_minimal_fold/]]: Lead: the minimal q-Pade vanishing demand of the drift tower's first
 rung -- 2-adic irrationality of the twisted ramp series F_S for every

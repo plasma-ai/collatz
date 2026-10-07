@@ -4,15 +4,15 @@ desc: |
   Open door (gap G1, L565's hypothesis (1)): the window-to-run-to-mass
   bookkeeping (visit cap + dwell charge + the L330/L343 ledger) has
   never been written as ONE argument or verified as such. L536--L539
-  stand separately at tier 0, and L565's re-scoped statement consumes
-  none of them. Closing it needs the same orbit-run-decomposition
-  object the earlier record's kernel spine identified, the door's
-  retained non-ledger consumer.
+  stand separately as open rows, quoted with no proof in this tree,
+  and L565's re-scoped statement consumes none of them. Closing it
+  needs the same orbit-run-decomposition object the earlier record's
+  kernel spine identified, the door's retained non-ledger consumer.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T21:02:18Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/doors/composed_write_up
@@ -33,8 +33,8 @@ composite was refuted as stated; the claim is re-scoped in place to a
 conditional cashing lemma whose hypothesis (1), an exhaustive disjoint
 allocation of the orbit's level-j entries into the charged window
 classes, is what this door would supply. L536--L539 stand separately
-at tier 0, and the re-scoped statement consumes none of them; no
-kill(S) is asserted.
+as open rows, quoted with no proof in this tree, and the re-scoped
+statement consumes none of them; no kill(S) is asserted.
 
 **The named missing object.** The bookkeeping needs a formal
 orbit-run-decomposition object -- the device that sums per-block
@@ -49,8 +49,8 @@ discharges both the kernel-port assembly and this write-up.
 stating the decomposition (runs of a distinct-values orbit as a
 disjoint union over (j, entry) with the visit cap and charge
 applied per class), from which the composite's display follows by
-the checked arithmetic; then the live filings L536--L539 consumed,
-each at its re-earned tier; then the whole through a fresh-context
+the checked arithmetic; then the open rows L536--L539 proved and
+consumed, each at the tier it earns; then the whole through a fresh-context
 adversarial pass.
 
 **Consumer.** This door discharges L565's hypothesis (1). L565

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:50:00Z
-updated: 2026-10-07T20:14:57Z
+updated: 2026-10-07T20:42:36Z
 ---
 
 # theory/wall/wallb/connector/L323_s5_bar_verdict/_proof
@@ -35,12 +35,12 @@ D3_s(x) = max(3 v_2(x + s), D3_s(T x) - 2).
 
 Iterating K times along any window unrolls it to
 D3_s(x_0) = max over j < K of (3 v_2(x_j + s) - 2j) joined with
-D3_s(x_K) - 2K. Two consequences used throughout: D3_s never falls
-faster than 2 per step (Delta D3_s >= -2K over a K-window read
-backward), and it never rises faster than 2 per step
-(D3_s(x_K) <= D3_s(x_0) + 2K), so |Delta D3_7| <= 2K on every
-K-window whose intermediate reads contribute nothing beyond the
-endpoint terms — and unconditionally Delta D3_7 <= 2K.
+D3_s(x_K) - 2K. The consequence used throughout: D3_s never rises
+faster than 2 per step (D3_s(x_K) <= D3_s(x_0) + 2K), so
+unconditionally Delta D3_7 <= 2K. No lower bound of this kind holds
+in general — a deep read at x_0 makes D3_s(x_0) exceed D3_s(x_K) by
+any amount — so on the anchor family the lower bound
+Delta D3_7 >= 0 comes from the response formula below.
 
 **Window pins.** On the anchor family, for 0 <= j <= t - 2,
 
@@ -147,32 +147,39 @@ engineered residue whose shift-1 response is also tail-quiet
 (Delta D3 = -3K); the scan realizes j = 0. The pair then
 satisfies, all computed exact:
 
-1. Both members are == -1 mod 2^t. Hence for every fixed linear
+1. On both members x_0 == -1 mod 2^t and x_K == -1 mod 2^{t-K}
+   (x_K + 1 = 2^{t-K} 3^K m). Hence for every fixed linear
    nu_2-form c x + a and both window endpoints,
-   c x + a == a - c mod 2^t: whenever v_2(a - c) < t the read
-   v_2(c x + a) equals v_2(a - c) on both members — pinned by the
-   coefficients alone — and in the degenerate direction a = c the
-   read is v_2(c) + v_2(x + 1), which matches slot-for-slot since
-   both members share the window word 1^K at the same t. Every
-   probed fixed atom — including the pointwise +7 read, pinned
-   = 1 on both — agrees across the pair at both endpoints.
+   c x + a == a - c mod 2^{t-K}: whenever v_2(a - c) < t - K the
+   read v_2(c x + a) equals v_2(a - c) on both members — pinned by
+   the coefficients alone — and in the degenerate direction a = c
+   the read is v_2(c) + v_2(x + 1), which matches slot-for-slot
+   since both members share the window word 1^K at the same t. A
+   form with a != c and v_2(a - c) >= t - K is not pinned and can
+   separate the pair: at x_K, x + 1 + 2^296 = 2^296 (81 m + 1)
+   reads 2 + 296 = 298 on m_q (81 * 3 + 1 = 4 * 61) and
+   3 + 296 = 299 on m_l (81 m_l + 1 == 1 - 3^{-294} mod 2^200, and
+   v_2(3^294 - 1) = 3). Every probed fixed atom — including the
+   pointwise +7 read, pinned = 1 on both — agrees across the pair
+   at both endpoints.
 2. The shift-1 responses agree: Delta D3 = -3K on both (both
    tail-quiet; the first germ's arithmetic is face-blind).
 3. The +7 responses split: 0 on m_q (face (b), certified sup)
    versus 2K on m_l (face (a), theorem).
 
 Suppose some instrument of the kill's shape — increments an affine
-functional of reads over a fixed finite atom set U, with
-coefficients (alpha, beta, gamma) fixed per (K, m, U) template —
-reproduced s5's increments on the family. All its inputs agree on
-the pair (item 1), so its output would agree; but s5's increments
-differ by 2K beta_7 != 0 (items 2 and 3). So no fixed finite U and
-no coefficient family realizes s5's increment vector:
-increment-vector constancy over fixed finite U fails on the anchor
-family itself. This is the escape from the standing kill (bare row
-L167): the kill's constancy hypothesis and its linear-realization
-hypothesis both fail for s5's class. The split lives in the order
-atom D3_7 — a max over the future — and in no fixed linear form.
+functional of reads over a fixed finite atom set U whose forms
+all have a = c or v_2(a - c) < t - K = 296, with coefficients
+(alpha, beta, gamma) fixed per (K, m, U) template — reproduced s5's
+increments on the family. All its inputs agree on the pair (item
+1), so its output would agree; but s5's increments differ by
+2K beta_7 != 0 (items 2 and 3). So no such U and no coefficient
+family realizes s5's increment vector: increment-vector constancy
+over such U fails on the anchor family itself. This is the escape
+from the standing kill (bare row L167): the kill's constancy
+hypothesis and its linear-realization hypothesis both fail for
+s5's class on such U. The split lives in the order atom D3_7 — a
+max over the future — and in no fixed linear form item 1 pins.
 
 ## Lemma JP (the jump pins)
 
@@ -245,9 +252,9 @@ that — the control fails exactly as the window says it must.
 
 On every anchor-climb window the +7 reads are pinned = 1
 (preliminaries) and |Delta D3_7| <= 2K (the response formula's
-range [0, 2K]; the recursion bounds it by 2K on any window), so at
-beta_7 = 5/272 the s5 window ledger differs from R_A1's by at most
-(5/272) * 2K = (5/136) K. The corridor lane's excursion-terrain
+range [0, 2K]; on any window the recursion bounds it above by 2K),
+so at beta_7 = 5/272 the s5 window ledger differs from R_A1's by at
+most (5/272) * 2K = (5/136) K. The corridor lane's excursion-terrain
 kill-only gate compares per-window ledgers against a slack that
 dwarfs (5/136) K, and s5 states no cap clause over past marks —
 the same structural reason the first germ passed. The gate does
@@ -260,13 +267,13 @@ symbolic control: responses on the realized admission families
 computed in closed form where pins allow (the response formula,
 TQ7a, JP) and as certified-exact values elsewhere (V1 on grids to
 ~2^600). Second, a realized escape with absorbed gain: the
-class-exit pair defeats every fixed-finite-U representation at one
-stroke, while Lemma AB certifies that the escaping coordinate's
-climb gain +K (L3 - 1) is absorbed on both faces throughout
-0 < beta_7 <= 5/272. Third, honesty about what is not delivered:
-no certificate is emitted, no descent or delta-validity claim is
-made, and the kill-only gate is reported as not-fired rather than
-as support. All three are met above; the row is an admission, and
-everything an admission does not settle — descent theory on s5,
-validity, the connector re-acquisition program — is the open
-content recorded on the doors.
+class-exit pair defeats every fixed-finite-U representation whose
+forms item 1 of TQ7(c) pins at one stroke, while Lemma AB certifies
+that the escaping coordinate's climb gain +K (L3 - 1) is absorbed
+on both faces throughout 0 < beta_7 <= 5/272. Third, honesty about
+what is not delivered: no certificate is emitted, no descent or
+delta-validity claim is made, and the kill-only gate is reported as
+not-fired rather than as support. All three are met above; the row
+is an admission, and everything an admission does not settle —
+descent theory on s5, validity, the connector re-acquisition
+program — is the open content recorded on the doors.

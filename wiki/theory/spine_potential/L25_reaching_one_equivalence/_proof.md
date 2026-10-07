@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T21:45:38Z
 ---
 
 # theory/spine_potential/L25_reaching_one_equivalence/_proof
@@ -71,7 +71,7 @@ n >= 1 with T^k(n) = 1, the Syr-orbit of odd(n) contains 1. If k = 0 then
 n = 1 and odd(1) = 1. Let k >= 1 and assume the claim below k. If n = 1 we
 are done, since odd(1) = 1. If n is even: T(n) = n/2 has
 odd(T(n)) = odd(n), and T^{k-1}(T(n)) = 1; apply the inductive hypothesis to
-T(n). If n is odd: odd(n) = n; put v = v(n). We claim v <= k: for i < v the
+T(n). If n is odd: odd(n) = n; put v = v(n). We claim v <= k: for 1 <= i < v the
 value T^i(n) = (3n+1)/2^i cannot equal 1, since (3n+1)/2^i = 1 would give
 3n+1 = 2^i and hence v = v2(3n+1) = i < v, a contradiction; so if v > k,
 then T^k(n) -- one of these values, as k >= 1 -- would not be 1. Thus

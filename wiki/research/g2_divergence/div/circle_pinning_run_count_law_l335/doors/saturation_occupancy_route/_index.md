@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T04:20:00Z
-updated: 2026-10-07T21:00:41Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/saturation_occupancy_route
@@ -34,10 +34,15 @@ s_2(T(x)) = 2 s_2(x) + 1 - t - c(x) with t = v_2(x+1) the depth
 toll and c(x) the carry count — the +1's entire ledger presence is
 the toll term.
 
-**What stands (filed at tier 0 as
+**What stands (recorded as
 [[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]] and
-[[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]];
-author-recorded, no outside verification transfers).** A four-layer
+[[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]],
+which prove at tier 0 the ledger of (i), the 00-free reading of (iii),
+and the mass identity, self-destruction theorem and depth-one case of
+(iv), and quote the Cesaro bound of (ii), the full-saturation
+identification of (iii) and the occupancy caps of (iv) in their open
+parts, with no proof in this tree; author-recorded, no outside
+verification transfers).** A four-layer
 chain, recorded as the saturation ledger L541 and the occupancy split
 L542, with two exceptions that stay this door's own at recorded
 standing: the seam identity, which L541 files only as an

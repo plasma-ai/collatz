@@ -55,9 +55,11 @@ statement: |
   family is the per-class minimum mu_c(r, E), so VR3's sign
   content is exactly the sign-variance of the mu table -- the
   Direction-B terrain of L216, plus the per-residue refinement
-  characterized sharply by L214. VR4 REDUCTION: bracket floors'
-  value face transports by the exact identity v_0' = u_r 2^E - v_0
-  (L214 Lemma M, read mod 3^j via Corollary M3), and their residue
+  (characterized sharply by L214 at 2-adic residues; at 3-adic
+  residues L214 supplies Corollary M3's affine relabeling only).
+  VR4 REDUCTION: bracket floors' value face transports by the
+  exact identity v_0' = u_r 2^E - v_0 (L214 Lemma M, read mod 3^j
+  via Corollary M3), and their residue
   face is VR1 + VR2 -- dispatched by composition of L214 and this
   page. FENCES: rotation instances certified at r <= 4, j <= 3
   (312 (r, c, j, t) AP steps, single-word tower certificates with
@@ -71,7 +73,7 @@ status: proved
 tier: 0
 depends_on: [L212, L213, L214]
 created: 2026-07-23T20:40:00Z
-updated: 2026-10-07T20:17:55Z
+updated: 2026-10-07T20:45:33Z
 ---
 
 # theory/wall/chains/L215_vr2_rotation_kill
@@ -151,7 +153,20 @@ the residual object it exposes (the mu table's sign-variance) is
 owned by [[theory/wall/chains/L216_direction_b_confinement/_index|L216]]. Machine
 evidence green in quick and full modes (quick runs the LTE, r = 1
 kill and every-r rotation legs at j <= 3; full adds the enumeration
-transport faces at j <= 2).
+transport faces at j <= 2). On 2026-10-07 the statement's VR3
+attribution was corrected from "the per-residue refinement
+characterized sharply by L214" to that refinement "characterized
+sharply by L214 at 2-adic residues; at 3-adic residues L214 supplies
+Corollary M3's affine relabeling only", since L214's sharp
+per-residue results (Theorem K1(3), Theorem K2, Lemma Q) read
+v_0 mod 2^k. On 2026-10-07 the proof's Lemma R(ii) parity step was
+corrected from "2^E - 1 == 3 mod 8 for E >= 2" (false for E >= 3,
+where 2^E - 1 == 7 mod 8) to "2^E - 1 is odd, so (2^E - 1)/3 is
+odd". On 2026-10-07 the proof's VR3 reduction was corrected from
+"the maximal valid VR3 family is exactly the mu table" to the
+maximal valid floor per (class, residue mod 3^j), whose minimum over
+residues is mu_c(r, E), with the per-residue refinement attributed to
+L214 at 2-adic residues only, as in the statement.
 
 ## Roadmap
 

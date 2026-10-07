@@ -36,28 +36,31 @@ statement: |
   PROFILE-UNIFORM constants (D, c_{w0}) named for the entire class.
   TIGHTNESS: the minimal witness attains equality exactly when
   (2^{pR} - c_{w0})/D is a POSITIVE integer — divisibility alone is
-  not enough (at c_{w0} >= 2^{pR}, e.g. the all-ones word at R = 1
-  where c_{w0} = D, the divisor test can pass with no positive
-  witness). At (p, k) = (3, 2), w0 = (110): D = 1, c = 5, minimal
-  witness x = 2^{3R} - 5 always.
+  not enough (at c_{w0} >= 2^{pR}, e.g. w0 = (0,1,1) at R = 1,
+  where D = 1 divides 8 - 10 = -2 and the minimal witness is 6, the
+  divisor test can pass with no positive equality witness). At
+  (p, k) = (3, 2), w0 = (110): D = 1, c = 5, minimal witness
+  x = 2^{3R} - 5 always.
   THEOREM A (CHAINED DEFECT FLOOR — near-periodic lock-in). Fix a
   supercritical profile w0, with constants D and c_max := the
-  maximum over rotations of the rotated affine constants. Let an
-  integral T-orbit window of length L have word W, compare W to the
-  periodic extension of w0 at ANY fixed phase, let d = #(positions
-  where they differ), and suppose every defect-free maximal run's
-  START VALUE is <= X (window values <= X suffices). Then the EXACT
-  integer certificate 2^{L-d} <= (D X + c_max)^{d+1} holds;
-  equivalently d + 1 >= (L - d)/log2(D X + c_max): defects accumulate
-  at rate >= 1/log2(D X) per step, uniformly over the supercritical
-  class. Boundary-truncated runs are INCLUDED — prefix rigidity
-  needs neither maximality nor completeness of the runs.
+  maximum over rotations of the rotated affine constants. Let a
+  positive integral T-orbit window of length L have word W, compare
+  W to the periodic extension of w0 at ANY fixed phase, let
+  d = #(positions where they differ), and suppose every defect-free
+  maximal run's START VALUE is <= X, an integer X >= 1 (window values
+  <= X suffices). Then the EXACT integer certificate
+  2^{L-d} <= (D X + c_max)^{d+1} holds; equivalently
+  d + 1 >= (L - d)/log2(D X + c_max): defects accumulate at
+  asymptotic rate >= 1/(log2(D X + c_max) + 1) per step, uniformly
+  over the supercritical class. Boundary-truncated runs are
+  INCLUDED — prefix rigidity needs neither maximality nor
+  completeness of the runs.
   LEMMA QC (QUASI-CYCLE VALUE CAP on the subcritical side). On any
-  window of an integral T-orbit with all odd points >= 41 whose
-  density is at-or-below critical (3^O <= 2^N, O = odd steps,
-  N = window length): x_{s+N} 123^O <= x_s 124^O — value growth on
-  subcritical windows rides only the (124/123)^O stream, so with the
-  eta~ stream priced O(log N) on divergent orbits (L63(ii), bare
+  window of a positive integral T-orbit with all odd points >= 41
+  whose density is at-or-below critical (3^O <= 2^N, O = odd
+  steps, N = window length): x_{s+N} 123^O <= x_s 124^O — value
+  growth on subcritical windows rides only the (124/123)^O stream,
+  so with the eta~ stream priced O(log N) on divergent orbits (L63(ii), bare
   id), subcritical-pinched stretches are QUASI-CYCLES with poly(N)
   value growth, and window words of length N >> log2 x_s determine
   the anchor value outright (rigidity). The cap is
@@ -92,19 +95,20 @@ statement: |
   canonical mechanical word of slope 1/L3 — W(n) = e(n+1) - e(n),
   e(n) = max{j : 3^j <= 2^n}, the extremal zero-entropy schedule
   whose density converges to 1/L3 at the optimal rate — is
-  UNREALIZABLE as the window word of any integral T-orbit whose
-  window values are <= 2^{b0}, at each certified cell (kill = some
-  phase violates Theorem A's certificate): b0 = 60 at rung (84,53)
-  with L = 600 and at rung (1054,665) with L in {2400, 4200, 12000,
-  18000, 26000}; b0 in {180, 1000} at rung (1054,665) with L in
-  {4200, 12000, 18000, 26000}. MECHANISM: at the straddling rung
-  the mechanical word is itself near-periodic — its defect supply
-  against the rung profile is O(L^2/(p_k p_{k+1})) by three-distance
-  telescoping — while Theorem A demands >= (L - d)/log2(D 2^{b0} + c)
-  defects from any low-valued integral realization; the coarse rungs
-  (3,2) and (19,12) never bite (the word sits a positive density gap
-  from them, defect supply linear in L): the kill genuinely uses the
-  CF structure. FENCE (loud): these are PER-SCALE, PER-COMPUTED-RUNG
+  UNREALIZABLE as the window word of any positive integral T-orbit
+  whose window values are <= 2^{b0}, at each certified cell
+  (kill = some phase violates Theorem A's certificate): b0 = 60 at
+  rung (84,53) with L = 600 and at rung (1054,665) with L in
+  {2400, 4200, 12000, 18000, 26000}; b0 in {180, 1000} at rung
+  (1054,665) with L in {4200, 12000, 18000, 26000}. MECHANISM: at
+  the straddling rung the mechanical word is itself near-periodic —
+  its defect supply against the rung profile is O(L^2/(p_k p_{k+1}))
+  by three-distance telescoping — while Theorem A demands
+  >= (L - d)/log2(D 2^{b0} + c) defects from any low-valued positive
+  integral realization; the coarse rungs (3,2) and (19,12) never
+  bite (the word sits a positive density gap from them, defect
+  supply linear in L): the kill genuinely uses the CF structure.
+  FENCE (loud): these are PER-SCALE, PER-COMPUTED-RUNG
   certificates only. The all-scale statement ("no integral orbit
   tail realizes any slope-1/L3 mechanical word") is not delivered
   here: it is proved by L362 (bare id), and its values form at every
@@ -139,7 +143,7 @@ statement: |
   (poly value growth); (d) the zero-entropy extremal adversary dies
   per-scale at every certified scale (60/180/1000 bits) via the CF
   ladder. It kills NONE of F1/F2/F3. Machine caps: sign law all
-  words p <= 10 (411 supercritical); floor witnesses p <= 6,
+  words p <= 10 (411 supercritical); floor witnesses 2 <= p <= 6,
   R <= 3, pR <= 24 (114 cases; the theorem itself is proved for all
   p, k, R); run and window legs 43 orbit starts with values to
   ~2^200, window length 400, profiles (110) and a p = 12
@@ -153,7 +157,7 @@ tier: 0
 depends_on:
   - L260
 created: 2026-07-24T02:00:00Z
-updated: 2026-10-07T19:44:06Z
+updated: 2026-10-07T21:33:22Z
 ---
 
 # theory/wall/wallb/d1/L261_cf_ladder
@@ -224,15 +228,17 @@ windows are compatible with it, and the (110)^R word already exhibits
 exponential value growth with bounded depth — an unconditional value cap on that
 face would be false. Second, Theorem B's tightness needs the POSITIVITY
 qualifier, not bare divisibility: when c_w >= 2^{pR} (the all-ones word at R =
-1, where c_w = D, is the canonical case) the divisor test can pass while the
-equality point is non-positive, so the minimal positive witness sits strictly
-above the floor. F1 is worked at its own row (L265, bare id): the
-bounded-discrepancy subcritical corner is closed on divergent tails there,
-leaving the critical line itself and unbounded-discrepancy words (which merge
-into F2) as F1's residue. Inputs from other lanes — the one-class congruence
-feed, the lock-pinch calibration whose anchored floor is independently replayed
-in this claim's evidence, and the residual decomposition that refines G2'-Z —
-are cited as bare ids on their own rows; none is a dependency of the statement.
+1, where c_w = D, is the canonical case) the equality point (2^{pR} - c_w)/D is
+non-positive, and the divisor test can still pass (w = (0,1,1) at R = 1: D = 1
+divides 8 - 10 = -2), so the minimal positive witness sits strictly above the
+floor (there x = 6, with D x + c_w = 16). F1 is worked at its own row (L265,
+bare id): the bounded-discrepancy subcritical corner is closed on divergent
+tails there, leaving the critical line itself and unbounded-discrepancy words
+(which merge into F2) as F1's residue. Inputs from other lanes — the one-class
+congruence feed, the lock-pinch calibration whose anchored floor is
+independently replayed in this claim's evidence, and the residual decomposition
+that refines G2'-Z — are cited as bare ids on their own rows; none is a
+dependency of the statement.
 
 **Nonsingular-rate consumer, priced blind on arrival.** The certified
 rungs have a second consumer: on the inverse-branch affine relation on
@@ -304,7 +310,26 @@ every scale and intercept (the leg G2'-Z) is carried by L583 (bare id), where
 absorbed by the phase quantifier" to "is not absorbed by the phase quantifier"
 (L583 absorbs intercepts by factor-set invariance plus linear recurrence, at
 one bit of ceiling), per the g2z_all_scale door's scope repair and prose
-correction and the L362 and L583 statements (L362 THEOREM; L583 THEOREM U).
+correction and the L362 and L583 statements (L362 THEOREM; L583 THEOREM U);
+_proof.md's Theorem Z closing sentence was corrected to match on the same
+date. Also on 2026-10-07 the statement's machine cap for the floor witnesses
+was corrected from "p <= 6" to "2 <= p <= 6", the range of the 114 cases the
+evidence counts (all 39 supercritical words with p <= 6 would give 117).
+Also on 2026-10-07 the statement's Theorem A, Lemma QC and Theorem Z were
+restricted from "integral" T-orbits to "positive integral" ones (Theorem A also
+with X >= 1), as Theorem B(ii)'s proof needs and `Statement.lean` states
+(`chainedDefectFloor` and the `zKill` cells with 1 <= x, `qcValueCap` over the
+naturals): on negative orbits Theorem A fails (the cycle -5 -> -7 -> -10 at w0 =
+(110), L = 6, d = 0, X = 1 gives 64 > 11) and Lemma QC fails (-8 -> -1 in three
+even steps); _proof.md's run lemma and Theorem Z cells were corrected to match
+on the same date, and the MECHANISM's "low-valued integral realization" reads
+"positive integral". Also on 2026-10-07 the statement's tightness example was
+corrected from "the all-ones word at R = 1 where c_{w0} = D" to "w0 = (0,1,1) at
+R = 1" (for p >= 2 the all-ones D does not divide 2^p - D, so the divisor test
+fails there; _proof.md Theorem B "Tightness"), and Theorem A's rate gloss from
+"at rate >= 1/log2(D X)" to "at asymptotic rate >= 1/(log2(D X + c_max) + 1)",
+the rate its certificate d + 1 >= (L - d)/log2(D X + c_max) gives; _proof.md's
+gloss was corrected to match.
 
 ## Roadmap
 
@@ -336,9 +361,8 @@ correction and the L362 and L583 statements (L362 THEOREM; L583 THEOREM U).
   the tail-level sentence is proved at tier 0 by L362 (bare id), and the values
   form is carried at every scale and intercept by L583 (bare id, tier 0), where
   (R-a) and (R-b) are dissolved, not proved; refinement only remains. The
-  statement's Theorem Z fence ("the named open leg G2'-Z") and its aside that
-  the phase quantifier absorbs intercept variation are superseded as the door
-  records.
+  statement's Theorem Z fence and its intercept aside were corrected to this
+  reading on 2026-10-07 (Standing).
 
 **Next:**
 1. G2'-Z needs refinement only: the three-distance timing route serves a

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:25:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:39:11Z
 ---
 
 # theory/g2_divergence/c1/L106_deviation_cell_derivation/_proof
@@ -206,9 +206,13 @@ v = 2^{e_1 + ... + e_a} u - c with c = sum_r m^{a-r} 2^{E_r}, E_r the partial
 exponent sums -- the same sum shape as C_m(l, a) with l the total exponent (the
 chain algebra of [[theory/g2_divergence/c1/L56_anchored_ray_family/_index|L56]], whose
 depth-graded family these constants price). The odd-children rotation (L14;
-v -> 4v + 1, shifting one step's exponent by 2) acts on constants by
-i_r -> i_r + 2, i.e. c -> c + 3 m^{a-r} 2^{i_r} (= c + m^{a-r+1} 2^{i_r} at
-m = 3): rotations sweep the constant set through residue classes mod m^a; for
+v -> 4v + 1, shifting one step's exponent by 2) at the node of the r-th odd
+step inserts two even steps after that step (T^3(4v + 1) = T(v) at
+(m, b) = (3, +1)), so it acts on constants by i_s -> i_s + 2 for every
+s > r, with l -> l + 2, i.e. c -> c + 3 sum_{s>r} m^{a-s} 2^{i_s}
+(= c + sum_{s>r} m^{a-s+1} 2^{i_s} at m = 3); it moves a single index only
+at r = a - 1, and the start class and the nodes before step r change with
+it: rotations sweep the constant set through residue classes mod m^a; for
 m = 3 the sweep is unipotent (4 has order 3^{a-1} mod 3^a). This is the
 mechanism by which columns CLOSE: as l - a grows, the window 2^l
 (u - m^a) < c <= 2^l u admits sweeps long enough to hit the boundary residues

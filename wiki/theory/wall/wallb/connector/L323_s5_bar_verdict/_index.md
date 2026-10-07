@@ -38,9 +38,10 @@ statement: |
 
   VERDICT (open program result): s5 is admitted — its new
   coordinate is non-constant on the realized anchor family in a
-  way no fixed finite observable menu reproduces, while the
-  coordinate's climb gain is absorbed throughout the certified
-  window 0 < beta_7 <= 5/272 — by the following proved components.
+  way no fixed finite observable menu of the forms TQ7(c) pins
+  reproduces, while the coordinate's climb gain is absorbed
+  throughout the certified window 0 < beta_7 <= 5/272 — by the
+  following proved components.
 
   (Lemma TQ7a, the exhaustion read.) For t >= 2,
   v_2(x_{t-1} + 7) = 1 + v_2(3^{t-2} m + 1): the read at the one
@@ -62,16 +63,18 @@ statement: |
   certified sup.
   (c) CLASS-EXIT PAIR: at (K, t) = (4, 300) there are two members
   — the generic m = 3 and a lift of the deep-face class — with
-  identical reads on every fixed linear nu_2-form at both window
-  endpoints (both members are == -1 mod 2^t, so every fixed form's
-  read is pinned by its coefficients below depth t), identical
+  identical reads on every fixed linear nu_2-form c x + a with
+  a = c or v_2(a - c) < t - K at both window endpoints (on both
+  members x_0 == -1 mod 2^t and x_K == -1 mod 2^{t-K}, so such a
+  form's read is pinned by its coefficients and (t, K); a form with
+  a != c and v_2(a - c) >= t - K can separate the pair), identical
   shift-1 responses Delta D3 = -3K, and +7 responses 0 versus 2K.
   Increment-vector constancy over any fixed finite observable set
-  U therefore FAILS on the anchor family, and no coefficient
-  family (alpha, beta, gamma) over any fixed finite U reproduces
-  both s5 responses (the standing kill's constancy and
+  U of such forms therefore FAILS on the anchor family, and no
+  coefficient family (alpha, beta, gamma) over any such U
+  reproduces both s5 responses (the standing kill's constancy and
   linear-realization hypotheses — bare row L167 — both fail for
-  s5's class).
+  s5's class on such U).
 
   (Lemma JP, the jump pins.) The JUMP_X odd pre-image
   z = (2^{t+1} w~ - 1)/3 satisfies z + 7 = 4 (2^{t-1} w~ + 5)/3
@@ -85,13 +88,15 @@ statement: |
   (Lemma AB, the absorption window.) The total anchor response is
   the first germ's committed response plus beta_7 {0, 2K} (faces
   (b)/(a)). For 0 < beta_7 <= 5/272 the deep-face response is
-  <= K (L3 - 13/8 + 5/136) = K (L3 - 27/17) < 0, by the exact
-  identity 13/8 - 5/136 = 27/17 and the certificate 3^17 < 2^27;
-  the generic face is the first germ's committed negative response
-  (certificate 3^8 < 2^13). End-to-end signs are certified at
-  beta_7 = 5/272 by exponent-816 integer power comparisons on
-  realized members of both faces. The control beta_7 = 1/2 fails:
-  it needs L3 < 5/8 and 3^8 > 2^5 kills it.
+  <= K (L3 - 13/8 + 5/136) + eps = K (L3 - 27/17) + eps, with the
+  per-member climb correction eps = log2(1 + (1 - (2/3)^K)/x_0) > 0
+  and K (L3 - 27/17) < 0 by the exact identity 13/8 - 5/136 = 27/17
+  and the certificate 3^17 < 2^27; the generic face is the first
+  germ's committed negative response (certificate 3^8 < 2^13).
+  End-to-end signs are certified at beta_7 = 5/272 by exponent-816
+  integer power comparisons on realized members of both faces. The
+  control beta_7 = 1/2 fails: it needs L3 < 5/8 and 3^8 > 2^5 kills
+  it.
 
   (Kill-only budget.) On every anchor-climb window the +7 reads
   are pinned = 1 and |Delta D3_7| <= 2K, so at beta_7 = 5/272 the
@@ -108,7 +113,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-07-23T23:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:42:36Z
 ---
 
 # theory/wall/wallb/connector/L323_s5_bar_verdict
@@ -178,9 +183,10 @@ committed grids, member by member, not claimed for all generic m.
 The deep face (a) is a theorem for every class member at every
 admissible (t, K). The pair in (c) is one realized cell; its force
 is categorical (a single pair defeats every fixed-finite-U
-representation at once). Lemma AB certifies absorption of the +7
-coordinate's gain against the first germ's committed response; it
-prices no orbit and moves no validity question.
+representation whose forms TQ7(c) pins, at once). Lemma AB
+certifies absorption of the +7 coordinate's gain against the first
+germ's committed response; it prices no orbit and moves no validity
+question.
 
 **Area frame.** [[theory/wall/_index|The wall chapter's admission
 discipline run kill-first: the s5 instrument earns its seat by
@@ -204,7 +210,21 @@ certified evaluator with its executed falsifier, the exhaustion closed form with
 shift-5 and perturbation controls, both faces on the full grids, the class-exit
 pair probe-for-probe, the jump pins with the refuted draft pin exhibited
 failing, the absorption signs at exponent 816 double-routed, and the kill-only
-budget.
+budget. On 2026-10-07 the statement's TQ7(c) was corrected from identical reads
+on every fixed linear nu_2-form (both members == -1 mod 2^t at both endpoints)
+to identical reads on the forms c x + a with a = c or v_2(a - c) < t - K, since
+x_K is == -1 mod 2^{t-K} only and x + 1 + 2^296 reads 298 versus 299 at x_K,
+with its no-fixed-finite-U consequence, the verdict's menu clause, this page's
+Scope sentence and _proof.md's TQ7(c) restricted to such forms (source:
+_proof.md TQ7(c) item 1). On 2026-10-07 the statement's Lemma AB deep-face
+bound was corrected from <= K (L3 - 27/17) < 0 to <= K (L3 - 27/17) + eps with
+the per-member correction eps = log2(1 + (1 - (2/3)^K)/x_0) > 0, its sign
+resting on the per-member exponent-816 certificates (source: _proof.md Lemma
+AB). On 2026-10-07 _proof.md's preliminaries were corrected from D3_s never
+falling faster than 2 per step to the one-sided bound
+D3_s(x_K) <= D3_s(x_0) + 2K, the anchor family's lower bound
+Delta D3_7 >= 0 coming from the response formula, and the kill-only budget's
+citation likewise (source: the one-step recursion).
 
 ## Roadmap
 

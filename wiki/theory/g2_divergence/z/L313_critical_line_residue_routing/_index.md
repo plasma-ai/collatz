@@ -60,10 +60,17 @@ statement: |
   scope line, L261). KILLED COMPLEMENT (why the residue is the
   critical line, not a band): words (alpha, D)-upper-capped at any
   fixed rational subcritical slope are dead on divergent tails --
-  the anchored discrepancy kill at the certified wall 39168/62539
-  (subcritical by 3^39168 < 2^62539), extended to every fixed
-  rational subcritical slope by the vanishing collar (certified
-  instance c(2^20) < 1/8192, committed integer form
+  the exact value telescope x_(s*+m) 2^m = x_s* 3^ones(m)
+  prod (3x+1)/(3x) over the odd points (registry id L304, Theorem
+  AF(i)), priced at odd points >= 41 (all but finitely many on a
+  divergent orbit), drives x below 1 under any prefix cap below
+  the certified wall 39168/62539 (subcritical by
+  3^39168 < 2^62539; 62539/39168 > L3 + log2(124/123) by L265's
+  certificates, whose RL3a kills only the stronger factor-wise
+  cap), extended to every fixed rational subcritical slope by the
+  vanishing collar (pricing at points >= X0 with
+  c(X0) = log2(1 + 1/(3 X0)) -> 0; certified instance
+  c(2^20) < 1/8192, committed integer form
   (3*2^20 + 1)^8192 < 2*(3*2^20)^8192). RESIDUE MEMBERSHIP (the
   corner is not vacuous): the mechanical word is not capped at
   certified subcritical slopes -- five exhibits, rows
@@ -84,7 +91,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:40:00Z
-updated: 2026-10-07T20:07:02Z
+updated: 2026-10-07T20:39:11Z
 ---
 
 # theory/g2_divergence/z/L313_critical_line_residue_routing
@@ -208,7 +215,15 @@ the
 [[research/g2_divergence/z/critical_line_residue_routing_l313/doors/schedule_switching/_index|schedule_switching]]
 door carries the folded interface theorem's consequence -- escaping corridor
 walks must switch tight-cell words cofinally, making the census multiplicity
-data load-bearing for the corridor endgame.
+data load-bearing for the corridor endgame. On 2026-10-07 the
+statement's killed-complement clause was corrected from "the anchored
+discrepancy kill at the certified wall" (L265's RL3a, which is stated for
+the factor-wise cap, not the prefix cap defined here) to the exact value
+telescope of L304 Theorem AF(i) priced at L265's certified constants, which
+kills the prefix cap at the same wall and, with the vanishing collar, at
+every fixed rational subcritical slope; the conclusion is unchanged. On
+2026-10-07 the proof's sections 2.1, 5 and 8 were repaired to match: section
+5 now derives the kill from that telescope in place of citing RL3a.
 
 **Standing addendum (verification pass).** Author-recorded (tier 0): no
 independent verification record (subject date, paths, verdict, grade) is

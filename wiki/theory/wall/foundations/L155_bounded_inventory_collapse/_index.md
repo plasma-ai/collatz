@@ -27,10 +27,11 @@ statement: |
   d_i = v_2(q_i n_{t_i} - r_i) of the arrival value and the germ --
   the depth sequence carries no information beyond the arrival
   values and germs.
-  (2) FLOOR: at negative germs, n_{t_i} >= (2^{d_i} - P_i)/q_i >=
-  (2^{d_i} - B)/B, so unbounded depths force unbounded values along
-  the sequence. The converse fails: values never force depths
-  (arrivals of arbitrarily poor saturation exist at every scale).
+  (2) FLOOR: at negative germs, n_{t_i} >= (2^{d_i} - P_i)/q_i and
+  n_{t_i} >= (2^{d_i} - B)/B, so unbounded depths force unbounded
+  values along the sequence. The converse fails: values never
+  force depths (arrivals of arbitrarily poor saturation exist at
+  every scale).
   Consequently any candidate divergence mechanism whose input is
   the depth sequence alone is equivalent, at bounded inventory, to
   one reading the arrival-value 2-parts along the orbit.
@@ -51,7 +52,7 @@ status: proved
 tier: 0
 depends_on: [L110]
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:41:04Z
 ---
 
 # theory/wall/foundations/L155_bounded_inventory_collapse
@@ -121,6 +122,19 @@ and without an explicit inventory bound a depth-record reader
 cannot even distinguish a bounded orbit from a divergent one — so
 any mechanism pressing the lane's open gap must read where arrivals
 land, not how deep]].
+
+**Standing.** Proved (see [_proof.md](_proof.md)); recorded by its
+author at tier 0. On 2026-10-07 the statement's floor (2) was corrected
+from the chain n_{t_i} >= (2^{d_i} - P_i)/q_i >= (2^{d_i} - B)/B, whose
+middle inequality fails when 2^{d_i} < P_i (B = 10, germ -9, n = 1,
+d = 1: -7 < -4/5), to the two floors n_{t_i} >= (2^{d_i} - P_i)/q_i
+and n_{t_i} >= (2^{d_i} - B)/B, each of which holds (L110(i)(b); the
+second directly when 2^{d_i} >= P_i and trivially otherwise), with the
+matching repair of the proof's section (1)-(2); and the proof's
+section (3) justification that the per-germ floor is <= 1 was
+corrected from "x_j > 1 makes r_j positive" (the germs x_j are
+negative: x_1 = -7, x_2 = -143/17) to the depth-value lock
+q_j + P_j >= 2^{2j + 1}.
 
 ## Roadmap
 

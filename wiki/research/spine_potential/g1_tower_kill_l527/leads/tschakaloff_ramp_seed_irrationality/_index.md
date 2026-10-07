@@ -14,7 +14,7 @@ research_state: blocked
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-30T10:25:06Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-07T22:14:08Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality
@@ -143,7 +143,7 @@ deficit-weighted operator's high-deficit sector consumes.
    first explicit, infinite, named DIV\*-and-H1 subfamily of TIF\*'s
    domain proved seed-irrational — strictly stronger than tape
    infinitude on the family, and the first inhabitant in this corpus of
-   the surviving branch
+   an exit from the finite-prefix class that
    [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]]'s
    COROLLARY 2 names — L600's route (ii), instruments consuming the
    integrality of `ν(w)`.

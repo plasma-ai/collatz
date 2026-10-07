@@ -53,7 +53,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:05:00Z
-updated: 2026-10-07T20:42:24Z
+updated: 2026-10-07T21:08:04Z
 ---
 
 # theory/g2_divergence/b1/L9_bad_set_structure
@@ -102,14 +102,17 @@ the orbit geometry -- it identifies the exact value-set relationship and
 adds the dip bridge (iii), which part (d) consumes. The proof here is
 self-contained, so no dependency is recorded.
 
-**Honesty: what is and is not 3n+1-specific.** Parts (a), (c), (d) hold
-verbatim for any Collatz-like map (they use only determinism and
-positivity of the iteration) -- they claim no 3n+1-specific content, and
-the evidence exercises them on the 3n-1 cousin, whose bad-set analog is
-genuinely inhabited (the cycle through 5). Part (b) is exactly where the
-3n+1-specific input enters, and it enters as literature: V = 2^68 is
-Barina's computational verification (D. Barina, "Convergence verification
-of the Collatz problem", J. Supercomput. 77 (2021), online 2020), which
+**Honesty: what is and is not 3n+1-specific.** The content of parts (a),
+(c), (d) that does not mention V holds for any Collatz-like map (it uses
+only determinism and positivity of the iteration) -- it claims no
+3n+1-specific content, and the evidence exercises it on the 3n-1 cousin
+(for (c) and (d), only the cyclic face), whose bad-set analog is genuinely
+inhabited (the cycle through 5). The clauses of (c) and (d) that mention V
+rest on (b) and on the trivial cycle 1 -> 4 -> 2, and do not transfer. Part
+(b) is exactly where the 3n+1-specific input enters, and it enters as
+literature: V = 2^68 is Barina's computational verification (D. Barina,
+"Convergence verification of the Collatz problem", J. Supercomput. 77
+(2021), online 2020), which
 reports convergence for all numbers below 2^68 under descent semantics; the
 in-statement hypothesis "every n <= 2^68 reaches 1 under C" is literally
 stronger than that report, by the endpoint and the step from descent to
@@ -130,99 +133,105 @@ finiteness of sub-bound visits. `evidence/main.py` machine-checks every
 part on ranges: the bridge value-set identities, contains-1 and dip
 agreement between C and T, forward-closure invariance, the trivial-cycle
 exhibit, small-scale floor consistency, and -- the non-vacuous leg -- the
-full (a)/(c)/(d) structure theory on the 3n-1 cousin where the bad-set
-analog is inhabited (cycles through 5 and 17), including orbit minima with
-infinite stopping time and the predecessor-tree membership reading.
+cyclic face of the (a)/(c)/(d) structure theory on the 3n-1 cousin where
+the bad-set analog is inhabited (cycles through 5 and 17), including orbit
+minima with infinite stopping time and the predecessor-tree membership
+reading of each bad element's own minimum; no divergent element, no S_V
+set and no predecessor-tree union identity is checked there (finding F1
+of the 2026-10-07 review).
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L9 as the foundation of its bad-set lane: the object B, its floor, and
 the orbit-minimum bridge every divergence claim in the area stands on]].
 
-**Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md); machine evidence green in quick and full modes. Tier 1
-by the retained record
+**Standing.** Proved by the self-contained argument in [_proof.md](_proof.md);
+machine evidence green in quick and full modes. Tier 1 by the retained record
 [[theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]],
 for the `statement:` field as frozen on 2026-10-07 with `_proof.md`,
 `evidence/main.py` and the Barina 2020 library card: a fresh-context reviewer
 session (Claude Opus 5.5; `report.md`) ran a blind refutation-charge review of
 the whole statement -- parts (0), (a), (b), (c), (d) with the in-statement
-convention -- and returned **refutation-failed** after thirteen attacks,
-among them the C/T/Syr bridge under both readings of "dips", the Barina 2020
-floor chain (descent and join semantics, the base case n = 1, the endpoint),
-the S_V guard, the predecessor-tree converse, empty-set extrema, and the
-V-free skeleton of (a), (c), (d) on the 3n-1 and 3n+5 cousins, with its
-independent `check.py` and four caught mutants in `mutants.py`. The reviewer
-wrote the report during the blind cycle and returned it as text, because the
-session's harness blocks subagent writes of report files; a first separately
-spawned fresh-context grader (Claude Opus 5.5; `grade.md`) graded the cycle
-**VOID** at 2026-10-07T20:12Z because the report was then missing, asserted no
-tier, and is not an acceptance; the commissioner filed the report verbatim at
-2026-10-07T20:31Z. A second separately spawned fresh-context grader (Claude
-Opus 5.5; `grade_2.md`), distinct from the author, the reviewer and the first
-grader, ruled that filing within the contract and the reviewer's exposures
-immaterial, graded the report **PASS** and asserted **tier 1 for L9 as frozen
-on 2026-10-07**; this card records the tier citing that grade and asserts none
-of its own. Part (b), and through it the clauses of (c) and (d) that mention
-V and the direction "B nonempty implies S_V nonempty", hold relative to the
-statement's labeled literature input -- every n <= 2^68 reaches 1 under C,
-from Barina 2020 (pp. 6-7) and the two bridging steps -- which the review
-assumed and did not certify; the tier warrants that implication and does not
-certify Barina's computation, which no repository record re-runs. Parts (0)
-and (a), and the rest of (c) and (d), are unconditional. The review's six
-findings (F1 to F6) are editorial or harness defects, none refuting; the
-Roadmap lists them. Consumed rows: none (`depends_on: []`; L25 is a
-cross-filing, not a premise). The earlier record
+convention -- and returned **refutation-failed** after thirteen attacks, among
+them the C/T/Syr bridge under both readings of "dips", the Barina 2020 floor
+chain (descent and join semantics, the base case n = 1, the endpoint), the S_V
+guard, the predecessor-tree converse, empty-set extrema, and the V-free skeleton
+of (a), (c), (d) on the 3n-1 and 3n+5 cousins, with its independent `check.py`
+and four caught mutants in `mutants.py`. The reviewer wrote the report during
+the blind cycle and returned it as text rather than as a filed report; a first
+separately spawned fresh-context grader (Claude Opus 5.5; `grade.md`) graded the
+cycle **VOID** at 2026-10-07T20:12Z because the report was then missing,
+asserted no tier, and is not an acceptance; the commissioner filed the report
+verbatim at 2026-10-07T20:31Z. A second separately spawned fresh-context grader
+(Claude Opus 5.5; `grade_2.md`), distinct from the author, the reviewer and the
+first grader, ruled that filing within the contract and the reviewer's exposures
+immaterial, graded the report **PASS** and asserted **tier 1 for L9 as frozen on
+2026-10-07**; this card records the tier citing that grade and asserts none of
+its own. Part (b), and through it the clauses of (c) and (d) that mention V and
+the direction "B nonempty implies S_V nonempty", hold relative to the
+statement's labeled literature input -- every n <= 2^68 reaches 1 under C, from
+Barina 2020 (pp. 6-7) and the two bridging steps -- which the review assumed and
+did not certify; the tier warrants that implication and does not certify
+Barina's computation, which no repository record re-runs. Parts (0) and (a), and
+the rest of (c) and (d), are unconditional. The review's six findings (F1 to F6)
+are editorial or harness defects, none refuting; the Roadmap lists them. On
+2026-10-07, after that grade, F1 was corrected in `_proof.md` as the grade
+describes: Remark 2 says the floor enters directly only in (b), Remark 3 is
+narrowed to the content that does not mention V and no longer says
+"machine-checked", and the proof's preamble likewise says the floor is used
+directly only in (b) and names it as the statement's literature input with its
+two bridging steps; this card's Honesty and How to verify paragraphs were
+narrowed to match. Consumed rows: none (`depends_on: []`; L25 is a cross-filing,
+not a premise). The earlier record
 [[theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
-warranted tier 1 for the statement as it stood before 2026-10-07 and warrants
-no tier for the corrected statement: as of 2026-09-18 the whole statement and
-the proof survived an independent fresh-context refutation-charge review
-(reviewer: fresh-context session, Claude Fable 5.1; `report.md`), which
-returned **refutation-failed** after thirteen attacks: clause-by-clause
-re-derivation of every part, the map bridge and its dip agreement computed on
-fixed-step prefixes not cut at 1 across 307 seeds, 300 random above 2^68 with
-floor-boundary and small values among them, the (d) equivalence and
-predecessor-tree union identity on the inhabited 3n-1 cousin, the evidence
-rerun in both modes, and ten planted mutants of `main.py`. A separately
-spawned fresh-context grader (Claude Fable 5.1; `grade.md`) graded that report
-**PASS** and asserted tier 1 for L9 as of 2026-09-18. The statement, proof and
-`evidence/main.py` were unchanged from 2026-09-18 until that correction
-(checked again on 2026-10-03), and that filing changed on this card only the
-`tier:` field, this paragraph and the Roadmap (the evidence index gained the
-`verify/` row). That review's four findings were precision items, none
-load-bearing: the floor clause "every n <= 2^68 reaches 1 under C" is literally
-stronger than the source statement the Barina card
-records (strict endpoint, descent semantics; two elementary steps bridge them),
-"min B > V" needs a reading at B empty, and two evidence legs (the minima
-conjunct of the (0)(iii) leg; the cousin structure and closure sub-checks) have
-no failing input because (a), (c), (d) hold for every deterministic map. None
-of these repairs was made at that filing. Filing order at that filing: L10
-(`depends_on: [L9]`) held a graded acceptance at the same revision whose tier
-1 takes effect only with L9 at tier at least 1 without a stale mark; L9 was
-promoted first by that record and L10 second, and both cards record the order.
-An earlier fresh-context refutation review, described on this card before the
-2026-09-18 filing (an off-floor prefix attack on the map bridge; two
-evidence-precision findings -- a tautological cut-at-1 minima comparison and
-an over-broad cousin-cycle check description -- repaired in the evidence as it
-stands), left no retained record and confers nothing. The 2026-09-18 reviewer
-disclosed that printing the card whole exposed its Significance, Honesty, How
-to verify, Area frame, Standing and Roadmap prose beyond the commissioned statement and Conventions, the Standing paragraph
-then carrying that earlier description; the grader judged the exposure "**not
-disqualifying**" -- "Every attack and finding traces to allowed material", the
-off-floor prefix attack "extends the evidence's own `prefix_dip_bridge` leg and
-its seed list", and "The exposed verdict belongs to an unretained review that
-the card itself says confers no tier; as encouragement it adds nothing beyond
-the card's own `status: proved`" -- while recording that "A stricter reading
-would treat any description of prior attacks as excluded unless deliberately
-supplied for a second cycle and require a fresh reviewer"; that record's filing
-page states the ruling. Post-review clarification of 2026-10-07: the Honesty
-paragraph now states the source's strict endpoint and descent semantics beside
-the floor hypothesis (that review's first finding). On 2026-10-07 the
-statement's floor attribution was corrected from "literature input, Barina
-2020" for every n <= V to Barina 2020 reporting convergence for all n < 2^68
-under descent semantics (pp. 6-7), with the two bridging steps to the unchanged
-n <= V hypothesis stated: strong induction below 2^68, and 68 halvings at
-V = 2^68; the corrected statement is the subject of the 2026-10-07 review
-above.
+warranted tier 1 for the statement as it stood before 2026-10-07 and warrants no
+tier for the corrected statement: as of 2026-09-18 the whole statement and the
+proof survived an independent fresh-context refutation-charge review (reviewer:
+fresh-context session, Claude Fable 5.1; `report.md`), which returned
+**refutation-failed** after thirteen attacks: clause-by-clause re-derivation of
+every part, the map bridge and its dip agreement computed on fixed-step prefixes
+not cut at 1 across 307 seeds, 300 random above 2^68 with floor-boundary and
+small values among them, the (d) equivalence and predecessor-tree union identity
+on the inhabited 3n-1 cousin, the evidence rerun in both modes, and ten planted
+mutants of `main.py`. A separately spawned fresh-context grader (Claude Fable
+5.1; `grade.md`) graded that report **PASS** and asserted tier 1 for L9 as of
+2026-09-18. The statement, proof and `evidence/main.py` were unchanged from
+2026-09-18 until that correction (checked again on 2026-10-03), and that filing
+changed on this card only the `tier:` field, this paragraph and the Roadmap (the
+evidence index gained the `verify/` row). That review's four findings were
+precision items, none load-bearing: the floor clause "every n <= 2^68 reaches 1
+under C" is literally stronger than the source statement the Barina card records
+(strict endpoint, descent semantics; two elementary steps bridge them), "min B >
+V" needs a reading at B empty, and two evidence legs (the minima conjunct of the
+(0)(iii) leg; the cousin structure and closure sub-checks) have no failing input
+because (a), (c), (d) hold for every deterministic map. None of these repairs
+was made at that filing. Filing order at that filing: L10 (`depends_on: [L9]`)
+held a graded acceptance at the same revision whose tier 1 takes effect only
+with L9 at tier at least 1 without a stale mark; L9 was promoted first by that
+record and L10 second, and both cards record the order. An earlier fresh-context
+refutation review, described on this card before the 2026-09-18 filing (an
+off-floor prefix attack on the map bridge; two evidence-precision findings -- a
+tautological cut-at-1 minima comparison and an over-broad cousin-cycle check
+description -- repaired in the evidence as it stands), left no retained record
+and confers nothing. The 2026-09-18 reviewer disclosed that printing the card
+whole exposed its Significance, Honesty, How to verify, Area frame, Standing and
+Roadmap prose beyond the commissioned statement and Conventions, the Standing
+paragraph then carrying that earlier description; the grader judged the exposure
+"**not disqualifying**" -- "Every attack and finding traces to allowed
+material", the off-floor prefix attack "extends the evidence's own
+`prefix_dip_bridge` leg and its seed list", and "The exposed verdict belongs to
+an unretained review that the card itself says confers no tier; as encouragement
+it adds nothing beyond the card's own `status: proved`" -- while recording that
+"A stricter reading would treat any description of prior attacks as excluded
+unless deliberately supplied for a second cycle and require a fresh reviewer";
+that record's filing page states the ruling. Post-review clarification of
+2026-10-07: the Honesty paragraph states the source's strict endpoint and
+descent semantics beside the floor hypothesis (that review's first finding). On
+2026-10-07 the statement's floor attribution was corrected from "literature
+input, Barina 2020" for every n <= V to Barina 2020 reporting convergence for
+all n < 2^68 under descent semantics (pp. 6-7), with the two bridging steps to
+the unchanged n <= V hypothesis stated: strong induction below 2^68, and 68
+halvings at V = 2^68; the corrected statement is the subject of the 2026-10-07
+review above.
 
 ## Roadmap
 
@@ -230,13 +239,12 @@ The delivered structure theory and the review of record are folded into
 Standing. The review's optional editorial repairs and one mathematical gap
 remain:
 
-- [ ] Optional, named by the governing grade (condition 3): narrow the
-  proof's Remark 3 to the content that does not mention V, drop
-  "machine-checked", and say in Remark 2 that the floor enters directly only
-  in (b) (F1); label the minima conjunct of the (0)(iii) evidence leg as
-  implied by the interleaving, and the 3n+1 half of the closure leg as a
-  sample (F5). Either correction, made as the grade describes and disclosed
-  here, leaves the 2026-10-07 acceptance in force. The other findings sit in
+- [ ] Optional, named by the governing grade (condition 3): label the
+  minima conjunct of the (0)(iii) evidence leg as implied by the
+  interleaving, and the 3n+1 half of the closure leg as a sample (F5); made
+  as the grade describes and disclosed here, it leaves the 2026-10-07
+  acceptance in force (F1 was corrected in `_proof.md` on 2026-10-07, as
+  Standing records). The other findings sit in
   the `statement:` field -- define "dips" (F2), say "whose periodic part is a
   nontrivial C-cycle" (F3), name the sieve's join certificates and the base
   case n = 1 in the floor gloss (F4), and read "min B > V" as "every element of

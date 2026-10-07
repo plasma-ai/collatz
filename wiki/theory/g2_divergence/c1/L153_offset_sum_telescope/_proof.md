@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:29:56Z
-updated: 2026-07-23T21:29:56Z
+updated: 2026-10-07T20:38:14Z
 ---
 
 # Proof of L153 (offset sum telescope)
@@ -58,7 +58,13 @@ every m >= 1 we have 2^m u == 0 (mod 3), while integrality of
 (2^m u - eps)/3 requires 2^m u == eps == +-1 (mod 3). So a member
 divisible by 3 has no successor: it can only be the endpoint
 u_{L+1}. Call an endpoint **sterile** if 3 | u_{L+1} and **fertile**
-otherwise; a chain is extendable iff its endpoint is fertile. In
+otherwise; a chain is extendable iff its endpoint is fertile. A
+sterile endpoint has no successor by the above; a fertile endpoint u
+has one, since 2^m == 2, 1 (mod 3) for m = 1, 2, so 2^m u == eps
+(mod 3) holds with m = 2 for u == 1 and m = 1 for u == 2 (mod 3) when
+eps = +1, and with m = 1 for u == 1 and m = 2 for u == 2 when
+eps = -1; the successor (2^m u - eps)/3 is then an integer, positive
+since 2^m u - eps >= 1, and odd since 2^m u - eps is odd. In
 particular 3 does not divide u_i for any i <= L.
 
 **(S3) Roots.** Both signs have the closed relation at 1:

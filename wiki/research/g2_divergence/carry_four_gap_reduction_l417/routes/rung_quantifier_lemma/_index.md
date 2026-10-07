@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T21:04:46Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l417/routes/rung_quantifier_lemma
@@ -32,8 +32,9 @@ warrants):
   theorem forcing any windowed minimum to grow is the named target.
 - L417's (DEEP) clause states the residual as ONE coset-coherence
   inequality with no per-conductor universal quantifier in the clause
-  text; the tier-0 filings L543--L545 preserve the quoted clauses but
-  do not supply that missing consumer quantifier.
+  text; the tier-0 filing L543, the re-scoped L544 (its single-inequality
+  form quoted in its open part) and the open row L545 preserve the quoted
+  clauses but do not supply that missing consumer quantifier.
 - [[theory/g2_divergence/L418_deep_funnel_identification/_index|L418]]'s
   per-depth deficit (hit density 1/(a+1) against available mass
   3/(5a^3), margin already an order of magnitude at small depth) is
@@ -81,9 +82,9 @@ coset.
 - Q2 (all but finitely many rungs, with controlled exceptional slack) needs a
   hit-allocation lemma: a DEEP orbit cannot place all forced depth-\(a\) hits on
   exceptional rungs.  The lemma is stateable now, but its hypotheses depend on
-  the depth-mantissa factorization and the single-inequality form, filed only
-  at tier 0 as L543 and L544, with L544's margin fenced by its rider (e), so
-  it is not certifiable here.
+  the depth-mantissa factorization, filed only at tier 0 as L543, and the
+  single-inequality form, quoted in L544's open part with its margin
+  fenced by the quoted rider L544(e), so it is not certifiable here.
 - Q3 needs the quantifier order
   \[
   \exists a\ge a_0\ \forall\hbox{ DEEP orbits }\mathcal O:
@@ -122,8 +123,8 @@ statement-design on the seam the scope-fence door already flags
 the required theorem's strength class before any bound attempt is
 made. The determination above delivers this statement work at consumer
 granularity; what remains of the sub-problem is the certification half the
-RIDER blocks -- the tier-0 filings L543 and L544, the margin L544(e)
-quarantines, and the conductor-transport/index-descent
+RIDER blocks -- the tier-0 filing L543, L544's open single-inequality
+form, the margin L544(e) quarantines, and the conductor-transport/index-descent
 weld -- none of it dischargeable by further statement work here.
 
 **Sign-site.** The transported conductor/coset is the \(+1\)'s

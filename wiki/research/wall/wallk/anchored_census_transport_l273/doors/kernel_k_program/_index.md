@@ -3,16 +3,17 @@ name: research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program
 desc: |
   Dormant door recording the 3-adic kernel (K) results at their recorded
   standing: the mirror slack calculus (filed as L563), the exact aggregate
-  (L545), the pointwise strata floors (refuted as worded; repaired narrowly
-  as L548), and the census certificates (L564) -- all four at tier 0,
-  importing no outside standing and supplying no windowed coset-minimum
+  (L545, an open row quoted with no proof in this tree), the pointwise
+  strata floors (refuted as worded; repaired narrowly as L548), and the
+  census certificates (L564) -- L563, L548 and L564 at tier 0, none
+  importing outside standing and none supplying a windowed coset-minimum
   lower bound. SBC and NK's departure-chain semantics stay uncarded
   leads; the pointwise gap is the residual.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-24T12:20:00Z
-updated: 2026-10-07T20:56:55Z
+updated: 2026-10-07T22:10:23Z
 ---
 
 # research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program
@@ -33,7 +34,7 @@ backward-walk census certificates at
 both proved at tier 0 without importing any outside standing. The exact
 aggregate and the pointwise strata floors have the qualified filings
 [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]
-(tier 0) and narrow
+(an open row, quoted with no proof in this tree) and narrow
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]
 (tier 0), respectively. None of these
 filings supplies the missing pointwise floor; this door keeps the
@@ -90,7 +91,8 @@ definitions and fabrication risk live at
 (2) THE EXACT AGGREGATE
 (filed as
 [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]
-at tier 0 and consumed only at that tier): THEOREM K-MOM,
+as an open row, quoted with no proof in this tree, and consumed only
+as open): THEOREM K-MOM,
 n-point two-sided pseudorandomness of the kernel at every 3-adic
 scale (exact Weyl sup 2^{m-1}), plus the counting-final Archimedean
 law N_tau(Y) <= 2 Y^{log_3 2} (exponent = the repeller dimension,

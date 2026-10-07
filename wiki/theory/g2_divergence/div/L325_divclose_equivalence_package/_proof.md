@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:55:42Z
-updated: 2026-09-18T11:30:00Z
+updated: 2026-10-07T21:10:00Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package/_proof
@@ -112,7 +112,8 @@ holds with <= on the left. Neither the equivalence (1) <=> (5) nor
 the contrapositive in (e) uses the strictness. This is Finding 1 of
 the refutation-charge review filed under
 `evidence/verify/refutation_review/`, confirmed by its
-grader; the statement's display is not edited.
+grader; on 2026-10-07 the statement's display was corrected to
+<= on the left, strict when sum_j 1/x_j < inf.
 
 ## (e) DIV-CLOSE, self-contained form
 

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T04:20:00Z
-updated: 2026-10-07T20:18:06Z
+updated: 2026-10-07T20:40:54Z
 ---
 
 # theory/wall/wallb/d4_d5/L257_f3_bar_verdict/_proof
@@ -89,7 +89,8 @@ in (Z/3^r)*. The identity therefore carries NO c-slot at all. QED.
 
 ## 4. Lemma F3-W (the shift pairing never co-locates)
 
-Let r >= 2 and suppose the (r, E, c) mu-witness and the
+Let 2 <= r <= 6 (the cited identity's range; the step rho' = rho
+below consumes it) and suppose the (r, E, c) mu-witness and the
 (r, E + delta, -c) mu-witness (delta = 3^{r-1}) shared the same
 v_0. Their margin identities read 2^E - 3^r v_0 = c rho and
 2^{E+delta} - 3^r v_0 = -c rho', with rho' = rho by the cited

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:33:43Z
-updated: 2026-07-23T17:33:43Z
+updated: 2026-10-07T21:08:54Z
 ---
 
 # Proof of L375 (necklace coprimality law and the loophole cells)
@@ -279,7 +279,7 @@ cycle; D = -1, rho = 5). Each satisfies D x = rho.
 
 **Lemma 11.** Let m divide both 2^{p_1} - 3^{q_1} and
 2^{p_2} - 3^{q_2}, with p_1, q_1 >= 1 and
-p_1 q_2 = p_2 q_1 + d. Then m divides 2^d - 1 and 3^d - 1. Hence
+d = |p_1 q_2 - p_2 q_1|. Then m divides 2^d - 1 and 3^d - 1. Hence
 gcd(2^{p_1} - 3^{q_1}, 2^{p_2} - 3^{q_2}) divides
 gcd(2^d - 1, 3^d - 1) at d = |p_1 q_2 - p_2 q_1|, and two Christoffel
 denominators with unimodular slope determinant -- in particular any
@@ -291,7 +291,7 @@ tree-adjacent pair, whose abelianized determinant is 1 (evidence leg
 (3 | m would give 3 | 2^{p_1} since q_1 >= 1). Mod m:
 2^{p_1} = 3^{q_1} and 2^{p_2} = 3^{q_2}. Raising to powers,
 2^{p_1 q_2} = 3^{q_1 q_2} = 2^{p_2 q_1}, so
-2^{p_2 q_1}(2^d - 1) = 0 mod m; m odd gives m | 2^d - 1. Likewise
-3^{q_2 p_1} = 2^{p_1 p_2} = 3^{q_1 p_2}, so
-3^{q_1 p_2}(3^d - 1) = 0 mod m and m | 3^d - 1. For the coprimality
-corollary, d = 1 gives gcd | gcd(1, 2) = 1. QED
+2^{min(p_1 q_2, p_2 q_1)}(2^d - 1) = 0 mod m; m odd gives m | 2^d - 1.
+Likewise 3^{q_2 p_1} = 2^{p_1 p_2} = 3^{q_1 p_2}, so
+3^{min(q_2 p_1, q_1 p_2)}(3^d - 1) = 0 mod m and m | 3^d - 1. For
+the coprimality corollary, d = 1 gives gcd | gcd(1, 2) = 1. QED

@@ -87,8 +87,10 @@ statement: |
   certificates (it exits the class); the mechanical gate is a
   420-window verdict-for-verdict cross-check of the exact window
   trichotomy on the sub-functional R_M = log2 x + (5/8) v_2(x+1)
-  at delta = 1/8 against the canonical checker of the kill
-  program's certificate calculus.
+  at delta = 1/8 by two independently derived exact verdict routes,
+  restating by content the original cross-check against the
+  canonical checker of the kill program's certificate calculus
+  (L167).
   WHAT IS NOT CLAIMED: (1) R_A1 is NOT delta-valid as-is — on
   tail-loud anchor windows (members committed at x_0 ~ 2^181) and
   on short-window approach segments the response is positive;
@@ -105,7 +107,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:38:16Z
 ---
 
 # theory/wall/wallb/d1/L194_ra1_admission_bar
@@ -207,7 +209,16 @@ failed with no finding attached, and a later fresh-context
 re-verification re-confirmed it, attaching the grid-reach correction
 folded into the statement above. The open faces are doors: the
 tail-loud validity face (the honest door of the whole candidate), and
-the walled first-draft exit route.
+the walled first-draft exit route. On 2026-10-07 the statement's bar
+clause (iii) was corrected from a cross-check "against the canonical
+checker of the kill program's certificate calculus" to a cross-check
+"by two independently derived exact verdict routes", restating the
+original by content, as the evidence's MG leg (`evidence/main.py`,
+section 8) and [_proof.md](_proof.md) section 6 record; the canonical
+checker is L167's terrain, not run by this claim's evidence. On the
+same date [_proof.md](_proof.md) section 1's even-step clause was
+corrected from "halves x + 1 minus 1/2" to "maps x + 1 to
+(x + 1)/2 + 1/2 <= (3/2)(x + 1)"; the bound it supports is unchanged.
 
 ## Roadmap
 

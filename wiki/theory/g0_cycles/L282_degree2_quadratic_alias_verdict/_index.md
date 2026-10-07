@@ -13,19 +13,21 @@ statement: |
   instance (K, m) in {1,2,3,4,6,8,10,12} x {0,2}, no degree <= 2
   candidate certificate beats the linear Farkas bar B = K(L3 - 1)
   simultaneously on every pre-registered recession family (the
-  registered depth-recession families, the pinned-class families,
-  CRASH_X1, and the named CUT generators). Every instance is DEATH,
-  witnessed by exact Motzkin certificates over Q(L3) on every branch
-  of the Lemma-R disjunction tree. SCOPE FENCE: this is death
-  relative to the pre-registered family basis — a necessary-row
-  relaxation of the true degree-2 program, not an absolute
-  impossibility theorem for degree 2.
+  registered depth-recession families, the pinned CRASH_X1 class
+  families, and the named CUT generator at (1, 2)). Every instance
+  is DEATH, witnessed by exact Motzkin certificates over Q(L3) on
+  every branch of the Lemma-R disjunction tree. SCOPE FENCE: this is
+  death relative to the pre-registered family basis — a
+  necessary-row relaxation of the true degree-2 program, so the
+  death holds for that program at each of these instances; it is
+  not an impossibility theorem for degree 2 beyond this grid and
+  L281's atom set.
 status: proved
 tier: 0
 depends_on:
   - L281
 created: 2026-07-23T19:03:50Z
-updated: 2026-10-07T20:09:14Z
+updated: 2026-10-07T20:39:50Z
 ---
 
 # theory/g0_cycles/L282_degree2_quadratic_alias_verdict
@@ -120,7 +122,17 @@ on the proof and evidence named here. Disclosure (2026-10-07): the proof
 page's family counts were reattributed (12 to 18 is the whole basis: ten
 depth-recession families plus the CRASH_X1 class families) and its alias
 reading now gives the CLIMB response of q = a_L as +K(L3 - 1), the bar, as
-check D6 asserts.
+check D6 asserts. On 2026-10-07 the statement's family list was corrected
+from "the pinned-class families, CRASH_X1, and the named CUT generators" to
+"the pinned CRASH_X1 class families, and the named CUT generator at
+(1, 2)" (the registered basis on [_proof.md](_proof.md) and `catalog` and
+`instance_catalog` in `evidence/main.py`), and its scope fence from "not
+an absolute impossibility theorem for degree 2" to "the death holds for
+that program at each of these instances; it is not an impossibility
+theorem for degree 2 beyond this grid and L281's atom set", since every
+registered family is a class of realized windows (check D2) and so a
+necessary row under L281's row semantics, and infeasibility against
+necessary rows is infeasibility of the full program.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the degree-2 engine's plain-block decision layer: all sixteen

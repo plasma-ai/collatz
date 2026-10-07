@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T07:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:43:16Z
 ---
 
 # theory/g2_divergence/gf/L174_hankel_first_order_cap/_proof
@@ -70,9 +70,11 @@ mod 2 EQUALS the Hankel window of the parity word (using
 By (ii) the first-order certificate v_2 >= m - rank is therefore a
 functional of the parity word alone — its F_2 linear-complexity
 rank — and is at most m. Determinant 2-divisibility can only arise
-from permutation-sum cancellation (all surviving entries are odd),
-pure parity-word combinatorics with no growth mechanism; and the
-operation cannot be iterated with constant coefficients, because
+from permutation-sum cancellation (all surviving entries of
+d_0..d_{m-2} are odd), pure parity-word combinatorics with no growth
+mechanism, or from the kept column c_{m-1}, whose entries are raw
+orbit values and may be even (one factor per permutation term); and
+the operation cannot be iterated with constant coefficients, because
 the second-difference relation among orbit values depends on the
 values themselves, not only on parities. QED (iii).
 
@@ -94,15 +96,23 @@ by (iii) the orbit recurrences supply no such structure. QED.
 
 ## (iv) Climb windows
 
-Inside one T-norm climb the exact recurrence is
-a_{s+1} + 1 = (3/2)(a_s + 1), so a_s + 1 = c (3/2)^s: the window
+Inside one T-norm climb the odd step x -> (a x + k)/2 fixes
+x* = -1, 1, -1/3 for 3x+1, 3x-1, 5x+1, so the exact recurrence is
+a_{s+1} - x* = rho (a_s - x*) with rho = 3/2, 3/2, 5/2: for 3x+1
+a_{s+1} + 1 = (3/2)(a_s + 1), so a_s + 1 = c (3/2)^s; for 3x-1
+a_s - 1 = c (3/2)^s; for 5x+1 3 a_s + 1 = c (5/2)^s. The window
 values are a rank-<= 2 combination of the two geometric streams
-(3/2)^s and 1, hence every Hankel window inside a climb has rank
+rho^s and 1, hence every Hankel window inside a climb has rank
 <= 2 and every minor of size m >= 3 vanishes (verified on 27's
-climb 31..161). This is rationality-direction structure at high
+3x+1 climb 31..161). This is rationality-direction structure at high
 density, but unusable alone: Kronecker needs vanishing on ALL
-large windows, and infinite climbs are impossible — a climb
-starting at odd a lasts exactly v_2(a + 1) odd steps. QED (iv).
+large windows, and infinite climbs are impossible off the 3x-1
+fixed point 1 — writing the shifted integer a + 1, a - 1 or 3a + 1
+as 2^e u with u odd, each odd step multiplies it by the odd
+numerator 3 or 5 and halves it, and the value stays odd exactly
+while the shifted integer is even, so a climb starting at odd a
+lasts exactly v_2(a + 1), v_2(a - 1), v_2(3a + 1) odd steps for
+3x+1, 3x-1, 5x+1. QED (iv).
 
 ## Imports and evidence
 

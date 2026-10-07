@@ -1,17 +1,17 @@
 ---
 name: theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify
 desc: |
-  Independent verification records for L330: refutation_review_2/,
-  the graded review of the statement as repaired (verdict
-  refutation-failed; grade PASS, the tier-1 acceptance the card cites);
-  refutation_review/, the earlier graded review of the text
-  before the (e) display repair (grade PASS conditional on that repair,
-  made at its filing); and main.py, an earlier review's harness kept as a
-  leg without a report (it confers no tier).
+  Independent verification records for L330: refutation_review_3/, the
+  graded review of the statement as corrected on 2026-10-07 (verdict
+  refutation-failed; grade PASS, the tier-1 acceptance the card cites, in
+  force after L325's promotion); refutation_review_2/, the graded review of
+  the statement as it stood before that correction; refutation_review/, the
+  graded review of the text before the (e) display repair; and main.py, an
+  earlier review's harness kept as a leg without a report (no tier).
 tags: []
 sources: []
 created: 2026-07-24T05:10:00Z
-updated: 2026-10-03T01:52:11Z
+updated: 2026-10-07T22:08:35Z
 ---
 
 # theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify
@@ -37,34 +37,51 @@ grade (PASS; the tier-1 acceptance the card's tier 1 cites) with its
 third-route check; both by fresh-context sessions named by role and
 model; the disclosed exposure ruled immaterial.
 
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_3/_index|refutation_review_3/]]: Independent refutation-charge whole-claim review of L330 as frozen on
+2026-10-07, the statement as corrected that day: the reviewer's report
+(verdict refutation-failed; five findings, none demoting) with its legs,
+and the separate grader's grade (PASS; tier 1 asserted, in force once
+L325's fresh grade lands as a PASS) with its third-route check; both
+named by role and model; the listing exposure ruled immaterial.
+
 ***
 
-**Standing of this folder.** `refutation_review_2/` is the record of
+**Standing of this folder.** `refutation_review_3/` is the record of
 standing: the graded fresh-context refutation-charge review of the whole
-statement as repaired, the proof and the author evidence as they stood on
-2026-09-18T14:25:53Z -- the reviewer's report (verdict refutation-failed;
-seven findings, none load-bearing), the separate grader's grade (PASS; under
-the tier law the tier-1 acceptance of L330 as frozen at that revision), the
-reviewer's legs, planted-control driver and probe with the copies they ran,
-and the grader's third-route check. Its filing page names the subject by date
-and paths, quotes the verdict and the grade with its five
-conditions, identifies the reviewer and the grader by role and model,
-records the dependency rows as read and as live, gives the rerun line and
-exit code of each leg, states the reviewer's disclosed exposure with the
-grader's ruling, and discloses the filing edits. The grade's PASS is the
-tier-1 acceptance in force; the card records tier 1 citing the grade and
-asserts none of its own. `refutation_review/` is the earlier
-graded review of the text before the (e) display repair: the reviewer's
-report (verdict refutation-failed; six findings, none a disproof), the
-separate grader's grade (PASS; tier 1 asserted for the reviewed text with
-the (e) display read in the proof's form, conditional on the display's
-repair), the reviewer's runnable checks, seven planted controls filed as
-diffs with their outputs, and the grader's spot-check; the repair was made at
-that filing, so under the frozen-statement rule (`docs/verification.md`,
-Grading and claim standing) that record warranted no tier for the repaired
-statement, which the record above reviews. `main.py` is the harness of an
-earlier fresh-context adversarial review of L330 of which no report and no
-grade are retained: a leg without a report, which confers no tier.
+statement as corrected on 2026-10-07, the proof and the author evidence
+program as frozen that day -- the reviewer's report (verdict
+refutation-failed; five findings, none demoting), filed verbatim by the
+commissioner from the text the reviewer returned, the separate grader's
+grade (PASS; under the tier law tier 1 for L330 as frozen on 2026-10-07, in
+force once L325 stands at tier at least 1 on a filed PASS grade of a fresh
+review of its own corrected statement, in the order L325, then L330), the
+reviewer's legs with their output, and the grader's third-route check with
+its output. Its filing page names the subject by date and paths, identifies
+the reviewer and the grader by role and model, states the filing facts, the
+reviewer's disclosed listing exposure with the grader's immateriality
+ruling, the findings and the dependency reading. The card records tier 1
+citing that grade and asserts none of its own. `refutation_review_2/` is
+the graded review of the statement as repaired on 2026-09-18T14:25:53Z, the
+proof and the author evidence as they stood then -- the reviewer's report
+(verdict refutation-failed; seven findings, none load-bearing), the
+separate grader's grade (PASS; the tier-1 acceptance of L330 as frozen at
+that revision), the reviewer's legs, planted-control driver and probe with
+the copies they ran, and the grader's third-route check; its Findings 1 to
+4 were applied to the statement field on 2026-10-07, so under the
+frozen-statement rule (`docs/verification.md`, Grading and claim standing)
+that record warranted the statement as it stood before 2026-10-07 and
+warrants no tier for the corrected statement. `refutation_review/` is the
+earliest graded review, of the text before the (e) display repair: the
+reviewer's report (verdict refutation-failed; six findings, none a
+disproof), the separate grader's grade (PASS; tier 1 asserted for the
+reviewed text with the (e) display read in the proof's form, conditional on
+the display's repair), the reviewer's runnable checks, seven planted
+controls filed as diffs with their outputs, and the grader's spot-check;
+the repair was made at that filing, so under the frozen-statement rule that
+record warranted no tier for the repaired statement, which
+`refutation_review_2/` reviewed. `main.py` is the harness of an earlier
+fresh-context adversarial review of L330 of which no report and no grade
+are retained: a leg without a report, which confers no tier.
 
 **Provenance.** `main.py` was written by the fresh-context verifier of that
 earlier review, delivered as a complete self-contained script and committed

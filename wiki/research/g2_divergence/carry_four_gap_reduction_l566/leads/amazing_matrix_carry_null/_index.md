@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:49:09Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/leads/amazing_matrix_carry_null
@@ -93,9 +93,9 @@ dependence kept -- conditioned on bounded depth \(t\le B\), and compare its
 saturated-state mass against the quoted Cesaro bound \(B-0.415\).  Then
 price the orbit-vs-chain discrepancy with a tilt certificate in the corpus's
 own style:
-[[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]] tilts
-confined-word counts to the iid geometric law at \(x^*\) and certifies the
-deficit;
+[[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]] (open,
+quoted with no proof in this tree) tilts confined-word counts to the iid
+geometric law at \(x^*\) and records the deficit as certified;
 [[theory/models_computation/L498_m3_survival_upper_bound/_index|L498]] prices
 survival with an exact rational tilt (\(t=41/24\)) and a Beatty floor from
 one integer inequality.  A chain law plus such a certificate promotes this

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:55:50Z
-updated: 2026-07-24T00:55:50Z
+updated: 2026-10-07T20:42:36Z
 ---
 
 # L272 — proofs
@@ -96,11 +96,12 @@ leaves 9·2^b + 3·2^c + 2^d = 80 with b >= 3 impossible
 (9·8 = 72, remainder 8 = 3·2^c + 2^d has no solution with
 c < d, c >= 4), a = 1 leaves 134 ≡ 2 (mod 4) while
 9·2^b + 3·2^c + 2^d with 2 <= b < c < d is ≡ 0 (mod 4) — both
-branches die (a = 0 is excluded since 27 odd would force parity
-mismatch at the next extraction). Audit closure: E <= 7 is
+branches die (a = 0 is excluded: a = e_0 >= 1, as every letter
+is >= 1). Audit closure: E <= 7 is
 impossible outright (2^E < 3^5 violates the margin identity),
-and E = 8 forces rho = 13, below the least realized depth-5
-state rho_min = 211. Hence B_1^+(5) = 10. ∎
+and E = 8 forces rho = 13, below 211 = 81 + 27·2 + 9·4 + 3·8 + 16,
+the least rho over all depth-5 words with letters >= 1. Hence
+B_1^+(5) = 10. ∎
 
 The general-r statement B_1^+(r) = 2r is FALSE (refuted from
 r = 22; see the claim page's cross-note, L314/L288): the r <= 10
@@ -108,7 +109,8 @@ certification here is finite-range and stands.
 
 ## Theorem M1-G (anchor-entry lemma)
 
-Fix odd q >= 3 and c = +-1. u is a T_c-predecessor of 1 iff q u + c = 2^e for
+Fix odd q >= 3 and c = +-1. u is an M_{q,c}-predecessor of 1 (on all odd
+integers, q-divisible leaves included) iff q u + c = 2^e for
 some e >= 1, iff u = (2^e - c)/q with 2^e == c (mod q); such u is automatically
 odd (e >= 1 makes 2^e even and c is odd, so q u = 2^e - c is odd, hence u is
 odd). The solvable exponents form a residue class: 2^e == c (mod q) has a

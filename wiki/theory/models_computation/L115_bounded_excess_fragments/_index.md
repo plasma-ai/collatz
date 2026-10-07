@@ -105,7 +105,7 @@ depends_on:
   - L497
   - L498
 created: 2026-07-23T19:40:00Z
-updated: 2026-10-07T20:42:23Z
+updated: 2026-10-07T21:09:23Z
 ---
 
 # theory/models_computation/L115_bounded_excess_fragments
@@ -316,9 +316,8 @@ L497 and L498) was reviewed by a fourth independent fresh-context
 refutation-charge review (reviewer: fresh-context session, Opus 5.5), verdict
 **refutation-failed** with five findings, F1 to F5; the record is retained under
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_4/_index|evidence/verify/refutation_review_4/]].
-The reviewer wrote the report inside the blind cycle and returned it as text,
-because the session's harness blocks subagent writes of report files; the
-commissioner filed it verbatim on 2026-10-07 at 20:31 UTC, after a first grade
+The reviewer wrote the report inside the blind cycle and returned it as text;
+the commissioner filed it verbatim on 2026-10-07 at 20:31 UTC, after a first grade
 by a separately spawned fresh-context grader (Claude Opus 5.5) had recorded
 **VOID** for the then-absent report (`grade.md`, which stays filed as its own
 judgment). The governing grade is
@@ -351,7 +350,11 @@ the reviewer is L115's own `wiki/standing.md` row (proved, tier 1), printed
 beside the premise rows, ruled immaterial because it "is the card's tier, which
 is outside the subject. It has no mathematical content. Nothing in the report
 follows it". The report read L47, L497 and L498 each proved, tier 1, with no
-stale mark at 2026-10-07T19:58Z, and the grade read the same.
+stale mark at 2026-10-07T19:58Z, and the grade read the same. Later on
+2026-10-07 the m = 5 paragraph of [_proof.md](_proof.md) was corrected to stop
+asserting that lim N_5(k)/2^k is positive, which is unproved (the third
+review's Finding 3); that paragraph supports a non-claim, and no theorem
+changes.
 
 Proved (see [_proof.md](_proof.md)): the truncation
 implements exactly the allowed excess moves, the ledger is

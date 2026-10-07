@@ -17,10 +17,12 @@ statement: >
   chain columns (a_r, a_E, their squares and window products) and the
   attainment-AP guard columns to the pure degree-2 block produces LP
   feasibility (LP-life) on the sound INTO-1-realized sub-family rows,
-  and every such life is gate-rejected: its support is coboundary
-  chain columns or gap x a_L (the guarded-only c = -1 decisions carry
-  pure-only support, a committed-row artifact resolved by plain-row
-  re-adjunction returning DEATH); it survives the sign-blind ablation
+  and every such life is gate-rejected: full-mode life is carried by
+  the coboundary chain columns, and at every guarded-only decision
+  (both signs) the pure-only decision has identical counts, a
+  committed-row artifact resolved by plain-row re-adjunction (DEATH
+  on re-adjoining the plain rows at c = -1; L282's plain-catalog
+  grid verdict at c = +1); it survives the sign-blind ablation
   envelope; and the canonical exact exhibit R = a_L + a_E (margin
   exactly K above the Farkas bar at both signs) has validity
   Collatz-equivalent to the conjecture at c = +1 and realized-false
@@ -29,7 +31,7 @@ status: proved
 tier: 0
 depends_on: [L281, L282]
 created: 2026-07-23T20:20:00Z
-updated: 2026-10-07T20:18:12Z
+updated: 2026-10-07T20:45:47Z
 ---
 
 # theory/g0_cycles/L283_degree2_signed_block_verdict
@@ -101,7 +103,14 @@ and the guard-inertness reading is made structural (identical pure-only counts
 at both signs) rather than a vertex diagnostic, which is pivot-path dependent.
 Author-recorded (tier 0): no independent verification record (subject paths,
 date, scope, verdict) is retained under `evidence/verify/`; the standing rests
-on the proof and evidence named here.
+on the proof and evidence named here. On 2026-10-07 the statement's support
+clause was corrected from "its support is coboundary chain columns or gap x a_L"
+to the structural reading the proof and evidence assert (full-mode life
+chain-carried; identical pure-only counts at every guarded-only decision, both
+signs, resolved by plain-row re-adjunction at c = -1 and by L282's grid at
+c = +1), since the gap x a_L vertex support is pivot-path dependent and not
+asserted ([[theory/g0_cycles/L283_degree2_signed_block_verdict/_proof|_proof]]
+leg C, *Support read*; `evidence/main.py` leg C, check C2).
 
 ## Roadmap
 

@@ -15,7 +15,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T20:49:09Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/rung_quantifier_lemma
@@ -55,7 +55,8 @@ the DEEP residual, fix WHAT must be bounded. Clause readings
   theorem forcing any windowed minimum to grow is the named target.
 - L566's (DEEP) clause states the residual as ONE coset-coherence
   inequality with no per-conductor universal quantifier in the clause
-  text; the live tier-0 filings L543--L545 preserve the source
+  text; the tier-0 filing L543, the re-scoped L544 (its single-inequality
+  form quoted in its open part) and the open row L545 preserve the source
   clauses but do not supply that missing consumer quantifier.
 - [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]]'s
   per-depth deficit (hit density 1/(a+1) against available mass
@@ -64,9 +65,10 @@ the DEEP residual, fix WHAT must be bounded. Clause readings
   orbit-uniform per depth as quoted; a DEEP orbit presents hits at
   every large depth, so on the face-value arithmetic a contradiction
   at ONE sufficiently deep rung with orbit-uniform constants would
-  kill every deep orbit -- but L544 is only a tier-0 filing, its
-  margin stays quarantined by L544(e) pending a repair no card here
-  supplies, and L548 is narrowed by its conductor
+  kill every deep orbit -- but L544 proves at tier 0 only the scalar
+  comparison and its constant bracket, quotes the single-inequality form
+  open, and its margin stays quarantined by the quoted rider L544(e)
+  pending a repair no card here supplies, and L548 is narrowed by its conductor
   fences; the RIDER therefore still forbids spending the margin.
 - The coset quantifier needs NO weakening: by the transport law the
   wall-relevant class per rung and sign is the single transported

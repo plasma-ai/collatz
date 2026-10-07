@@ -4,8 +4,8 @@ desc: |
   L536 (the corridor entrance-band package): tilt survival, the
   per-letter ceiling, n=1200 cocycle brackets, uniform confinement,
   entrance-band closure, and Lemma ST's dwell charge.
-  Author-recorded, quoted from its door page and L565. Map:
-  T / Syracuse odd points.
+  Open; quoted from its door page and L565, with no proof in this
+  tree. Map: T / Syracuse odd points.
 tags: []
 sources: []
 id: L536
@@ -63,13 +63,12 @@ statement: |
   clauses is asserted.
   [map: T; odd points in Syracuse form; blocks and corridor windows
   per L341 and the quoted corridor convention]
-status: proved
-tier: 0
+status: open
 depends_on:
   - L325
   - L341
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T19:41:20Z
+updated: 2026-10-07T21:53:26Z
 ---
 
 # theory/g2_divergence/div/L536_corridor_entrance_band_package
@@ -109,18 +108,24 @@ sign-sensitive theorem.
 capacity-crossing erratum 0.6642j = j/h_inf that clause (i)'s Paley--Zygmund
 block-escape argument theorem-backs, at author-recorded standing]].
 
-**Standing and provenance.** Recorded by its author; tier 0. The
+**Standing and provenance.** Open: on 2026-10-07 the row was set to
+open, because the tree holds its statement and no proof of it. The
 statement is quoted from the door page that records the package at
 author-recorded standing, with clause (vi)'s charge named after L565's
 statement; no proof of the package is filed in this repository, and no
-independent adversarial pass has touched it here. The card records the
-statement, not a proof. Carried caveat: the bracket certification
-asserts its factor-enumeration complexity ("complexity == n+1") rather
-than proving it. On 2026-10-07 the statement's quotation of that caveat
-was corrected to the door page's exact text; its mathematics is
-unchanged. On 2026-10-07 clause (vi) was also corrected from "Lemma ST
-supplies the per-window dwell charge \(g^*(j)+1\sim0.664j+1\) used by
-L565's primary charge route" to a naming clause that asserts neither a
+independent adversarial pass has touched it here. `evidence/main.py`
+certifies by exact rational arithmetic only displayed constant
+relations (the enclosures of \(L_3\), \(x_*\), \(1/h_\infty\) and the
+ceiling slope, the ordering of the four quoted brackets and their
+conservative deficit shadow, and \(0.626\le1.8\)); it proves no clause
+of this row. The card records the statement, not a proof. Carried
+caveat: the bracket certification asserts its factor-enumeration
+complexity ("complexity == n+1") rather than proving it. On
+2026-10-07 the statement's quotation of that caveat was corrected to
+the door page's exact text; its mathematics is unchanged. On
+2026-10-07 clause (vi) was also corrected from "Lemma ST supplies the
+per-window dwell charge \(g^*(j)+1\sim0.664j+1\) used by L565's
+primary charge route" to a naming clause that asserts neither a
 value of \(g^*(j)+1\) nor Lemma ST, since neither source supports
 either: the door page does not name Lemma ST, and L565's statement names
 \(g^*(j)+1\) as Lemma ST's charge without a value and its body lists

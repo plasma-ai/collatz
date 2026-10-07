@@ -10,8 +10,8 @@ arithmetic:
   C1  2^(s+v_s) * m_s mod 3^o(s) is CONSTANT on each word class
       (the word constant C_W(s) exists) -- every realized class.
 
-Quick: x_0 < 60000, s = 12 (seconds).  --full: x_0 < 400000,
-s in {12, 16} (< 1 min).  Exit 0 iff all checks pass.
+Quick: 3 <= x_0 < 60000, s = 12 (seconds).  --full:
+3 <= x_0 < 400000, s in {12, 16} (< 1 min).  Exit 0 iff all checks pass.
 """
 
 import sys

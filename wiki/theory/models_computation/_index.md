@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:12:20Z
-updated: 2026-10-07T20:22:08Z
+updated: 2026-10-07T22:08:35Z
 ---
 
 # theory/models_computation
@@ -319,13 +319,14 @@ in (19319/10000, 1932/1000); never-dip class density decays
 geometrically. b-blind; upper bound only; matched pair with
 L497.
 
-[[theory/models_computation/L50_cousin_rig_state_datum/_index|L50_cousin_rig_state_datum/]]: L50 (the cousin-rig state datum): exact unreduced
-reachable-state counts are identical for (3,+1) vs (3,-1) at
-every level l = 1..24; the mod-2^j refinements agree except
-twelve listed transient off-by-1 cells; saturation caps
-ord_{2^j}(m) 2^j agree across all three rigs except at j = 2,
-where (5,+1) separates. State counts author-recorded machine
-data; cap arithmetic verified in-tree. Map: cousin rigs T_{m,b}.
+[[theory/models_computation/L50_cousin_rig_state_datum/_index|L50_cousin_rig_state_datum/]]: L50 (the cousin-rig state datum): the saturation caps
+ord_{2^j}(m) 2^j agree across the three cousin rigs at every
+j >= 1 except j = 2, where (5,+1) separates (8 vs 4), proved for
+every j from ord_{2^j}(3) = ord_{2^j}(5) = 2^{j-2} (j >= 3).
+Open, not proved in this tree (author-recorded machine data):
+the (3,+1) vs (3,-1) reachable-state count identity at
+l = 1..24 and the twelve off-by-1 refinement cells. Map: cousin
+rigs T_{m,b}.
 
 [[theory/models_computation/L51_per_residue_affine_impossibility/_index|L51_per_residue_affine_impossibility/]]: L51 (per-residue affine impossibility): no termination measure
 for D on any step-closed set containing the encodings, with
@@ -513,13 +514,16 @@ of a retained record of their own; the last three
 read tier 1 as of 2026-09-18T00:26:09Z and were lowered for want of a
 retained record of their own, each keeping its reviewer's checker under
 `evidence/verify/` as a leg without a report or grade; L20, L68,
-L496 and L497 have since returned to tier 1 on filed reviews. Two of
-the tier-0 rows
+L496 and L497 have since returned to tier 1 on filed reviews. Two rows
 ([[theory/models_computation/L50_cousin_rig_state_datum/_index|L50]],
 [[theory/models_computation/L275_per_r_decider_artifact/_index|L275]])
 are adoptions of source-registry rows of record, their in-tree
-clauses proved or corroborated by exact arithmetic and their adopted
-clauses carried at the source row's recorded standing. Of the forty,
+clauses proved or corroborated by exact arithmetic; both are tier 0.
+L275 carries its adopted clauses at the source row's recorded
+standing; L50 asserts only its in-tree clause (3), the saturation
+caps, proved for every level on its proof page, and holds its
+adopted clauses (1)-(2) in its statement's open part as
+author-recorded machine data. Of the forty,
 thirty-seven are described on their cards as having survived an
 independent fresh-context verification pass — coding frozen before
 any author surface was read, statement-fidelity boundary

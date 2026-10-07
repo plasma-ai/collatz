@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:15:02Z
-updated: 2026-10-03T02:29:25Z
+updated: 2026-10-07T22:08:35Z
 ---
 
 # theory/wall/drift/L63_quantified_drift_floor/evidence
@@ -22,12 +22,12 @@ updated: 2026-10-03T02:29:25Z
 
 [[theory/wall/drift/L63_quantified_drift_floor/evidence/main.py|main.py]]: ...
 
-[[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/_index|verify/]]: Independent verification records for L63: refutation_review/
-holds the fresh-context refutation-charge whole-claim review as of
-2026-09-18 -- the reviewer's report (verdict refutation-failed on
-the whole statement) with its runnable legs and two planted controls, the
-grader's spot-check, and the grade (PASS; the tier-1 acceptance) -- the
-record the card's tier 1 cites.
+[[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/_index|verify/]]: Independent verification records for L63: refutation_review_2/ holds
+the fresh-context refutation-charge whole-claim review of the statement
+as frozen on 2026-10-07 (verdict refutation-failed; grade PASS, the
+tier-1 acceptance the card's tier 1 cites); refutation_review/ holds the
+review of the statement as it stood on 2026-09-18, which does not
+warrant the statement repaired on 2026-10-07.
 
 ***
 

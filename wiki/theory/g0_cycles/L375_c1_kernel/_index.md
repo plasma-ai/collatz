@@ -32,7 +32,7 @@ tier: 0
 lean: Collatz.L375.claim
 depends_on: []
 created: 2026-07-23T17:40:00Z
-updated: 2026-10-07T20:26:14Z
+updated: 2026-10-07T21:08:54Z
 ---
 
 # theory/g0_cycles/L375_c1_kernel
@@ -103,9 +103,9 @@ what the word setting supplies for free (nonempty words with positive
 letters have E >= 1 and |w| >= 1). Cross-level structure beyond a
 single denominator is available in the same toolkit: if m divides
 2^{p_1} - 3^{q_1} and 2^{p_2} - 3^{q_2} (first cell nontrivial), then
-m divides 2^d - 1 and 3^d - 1 at d the slope determinant
-p_1 q_2 - p_2 q_1; tree-adjacent denominators are exactly coprime
-(_proof.md appendix).
+m divides 2^d - 1 and 3^d - 1 at d = |p_1 q_2 - p_2 q_1|, the
+absolute slope determinant; tree-adjacent denominators are exactly
+coprime (_proof.md appendix).
 
 **How to verify.** [_proof.md](_proof.md) is the complete argument,
 self-contained at the level of elementary number theory and induction
@@ -138,7 +138,12 @@ retained under `evidence/verify/`, so the card is author-recorded
 door. On 2026-10-07 the prior-art paragraph's trivial-cycle boundary,
 earlier recorded as unresolved, was replaced by the exception
 (k, x) = (2, 1) that the Knight card computes from the source's
-definitions.
+definitions. On 2026-10-07 the cross-level law's exponent, in the
+Statement precision paragraph and in the first sentence and proof of
+the proof's Lemma 11, was corrected from the signed determinant
+d = p_1 q_2 - p_2 q_1 (for which 2^d - 1 need not be an integer) to
+d = |p_1 q_2 - p_2 q_1|, the form the Lemma's Hence-sentence and the
+evidence's N6 leg already use.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the exclusion front's kernel landing: the loophole-word

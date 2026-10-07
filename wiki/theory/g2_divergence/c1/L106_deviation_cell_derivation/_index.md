@@ -66,7 +66,7 @@ status: proved
 tier: 0
 depends_on: [L14, L56]
 created: 2026-07-23T20:25:00Z
-updated: 2026-10-07T20:09:48Z
+updated: 2026-10-07T20:39:11Z
 ---
 
 # theory/g2_divergence/c1/L106_deviation_cell_derivation
@@ -121,10 +121,11 @@ and the charter map -- which is why the chain-constant algebra of
 constants C_m(l, a) of the coding formula are exactly the backward odd-chain
 constants, and the odd-children rotation
 ([[theory/g2_divergence/c1/L14_odd_children_rotation/_index|L14]], the v_{t+1} = 4
-v_t + 1 law this page consumes at framing grade) acts on them by shifting one
-exponent by 2. That reading also names the closing mechanism: rotation sweeps
-move the constant through residue classes mod m^a, and columns close when the
-window admits a sweep long enough to hit the boundary residues -- see the
+v_t + 1 law this page consumes at framing grade) acts on them by shifting
+every exponent after the rotated step by 2. That reading also names the closing
+mechanism: rotation sweeps move the constant through residue classes mod m^a,
+and columns close when the window admits a sweep long enough to hit the
+boundary residues -- see the
 [[research/g2_divergence/c1/deviation_cell_derivation_l106/doors/column_closing_law/_index|column_closing_law]]
 door for the named open item.
 
@@ -175,7 +176,13 @@ second-route harness preserved from the review (the full-range direct
 leg at l = 15..20 plus the fresh-m sweep), retained under
 [[theory/g2_divergence/c1/L106_deviation_cell_derivation/evidence/verify/_index|evidence/verify/]]
 with a one-line quick gate. That harness is a reviewer leg without a
-report or grade, so it confers no tier.
+report or grade, so it confers no tier. On 2026-10-07 the
+chain-algebra reading's rotation action (framing only; no proof step
+consumes it, and the statement is unchanged) was corrected from the
+single shift i_r -> i_r + 2 to the suffix shift i_s -> i_s + 2 for
+every s > r with l -> l + 2, since v -> 4v + 1 inserts two even steps
+after the rotated odd step (T^3(4v + 1) = T(v) at m = 3), in _proof.md
+"The chain-algebra reading" and the Conventions paragraph above.
 
 ## Roadmap
 

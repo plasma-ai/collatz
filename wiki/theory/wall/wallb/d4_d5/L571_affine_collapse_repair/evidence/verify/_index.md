@@ -1,18 +1,17 @@
 ---
 name: theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify
 desc: |
-  The adopted keeper legs of the independent verification whose
-  refutation-failed pass carries this row's tier: word-first backward
-  solution of the branch equations with signed affine tests and
-  invariant odd-label slices, a formal-in-log2(3) Farkas cancellation
-  and positive-CRT-slice leg, and a complete-period predicate census
-  (a shared-primitive reproduction, not a disjoint route), each leg
-  exact; also the subject-1 report page and the preserved
-  four-claim original (assets/).
+  Verification records for L571: refutation_review/ holds the
+  refutation-charge review of 2026-10-07 (refuted as stated on two
+  sentences, (v) proof defective; grade PASS, no tier). Also the keeper
+  legs of the 2026-07-30 verification, refutation-failed on the
+  statement before 2026-10-07 (backward word solution, a Farkas leg, a
+  shared-primitive predicate census), its report page and the
+  preserved four-claim original (assets/).
 tags: []
 sources: []
 created: 2026-07-31T09:19:00Z
-updated: 2026-10-03T02:34:09Z
+updated: 2026-10-07T22:08:35Z
 ---
 
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify
@@ -24,6 +23,13 @@ updated: 2026-10-03T02:34:09Z
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/farkas_survival.py|farkas_survival.py]]: ...
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/predicate_census.py|predicate_census.py]]: ...
+
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/refutation_review/_index|refutation_review/]]: Refutation-charge whole-claim review of L571 as frozen on 2026-10-07:
+the reviewer's report (the charge succeeds: (ii) and (iv) refuted as
+stated on one sentence each, witnesses x = 254 and s = 1; (v) proof
+defective, statement unresolved) with its legs, and the separate
+grader's grade (PASS; no tier asserted) with its checks; both
+fresh-context Claude Opus 5.5, named by role and model.
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|report]]: The retained subject-1 record of the batch fresh-context verification that
 carries L571's tier: restatement, checklist, weakest steps, strongest
@@ -40,10 +46,22 @@ record only, with no finding on L571’s mathematics and no tier move.
 
 ***
 
-The keeper home of the verification that the card's tier paragraph
-records: each leg names its audited page before checking, decides
-everything in exact integer/Fraction arithmetic, and prints the
-concrete failing input of its mutations. Run commands and green lines
+**Refutation-charge review of 2026-10-07.** `refutation_review/` is the
+record of standing. It holds `report.md` (the reviewer's report: the
+refutation charge succeeds), `review_legs.py` and `review_legs_output.txt`
+(the reviewer's legs and their output), `grade.md` (grade PASS, no tier
+asserted), and `grade_check.py` and `grade_check_output.txt` (the grader's
+checks and their output). Its verdict: (ii) and (iv) refuted as stated on
+one sentence each, and (v) proof defective; statement unresolved. The card
+records tier 0 citing the grade; its index page gives the subject, the
+filing facts, the exposures and the rerun lines.
+
+**Verification of 2026-07-30.** The keeper legs below belong to the
+verification that carried tier 1 for the statement as it stood before
+2026-10-07, recorded in the card's earlier-verification paragraph; it
+warrants no tier for the statement as changed that day. Each leg names its
+audited page before checking, decides everything in exact integer/Fraction
+arithmetic, and prints the concrete failing input of its mutations. Run commands and green lines
 are in the README; exit 0 on all three legs is the pass. The
 reverse-word and formal-Farkas legs are structurally disjoint from
 the author route; the census leg is a broader-grid reproduction that

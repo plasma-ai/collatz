@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T03:20:00Z
-updated: 2026-10-07T21:08:15Z
+updated: 2026-10-07T22:17:50Z
 ---
 
 # research/wall/wallb/d4_d5/tao_mechanism_l302/doors/sigma_variant_refinement
@@ -50,7 +50,7 @@ proof rather than at its interface.
 
 **What any candidate must survive.** The finite-depth affine collapse
 ([[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]] (i),
-tier 1) shows every residue label along an orbit is a word-affine
+tier 0) shows every residue label along an orbit is a word-affine
 function of the initial label at every finite depth (its fence: no
 infinite-horizon density claim), and its (iv) carries the exclusion
 sub-ledger's layers to the twin with every modulus, density, and

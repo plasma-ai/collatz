@@ -122,7 +122,7 @@ status: proved
 tier: 0
 depends_on: [L601, L577]
 created: 2026-07-31T15:10:00Z
-updated: 2026-10-07T20:23:05Z
+updated: 2026-10-07T21:49:43Z
 ---
 
 # theory/g1_tower/L602_quasi_affine_reach_package
@@ -233,33 +233,20 @@ the corollary.
 
 ## Current standing
 
-Proved, tier 0 — author-recorded; candidate proof throughout. Per
-clause: the telescope identity, the one-period collapse, and Lemma A
-are proved (exact elementary algebra, machine-checked); Theorem C's
-classification, Lemmas B–C, Theorem R, and the corollary's
-identification are candidate proofs, with the unsplit (Bang) joint the
-classification's highest-risk step. Single-author (the derivation
-package's fence); the package records a second, independent implementation
-exercising Lemma B's lexicographic tie branch and Lemma C's exact
-value on every lex-tie schedule of the census (380 schedules, 14,391
-anchors, 0 mismatches) and a fourth independent implementation on
-fresh `K = 4` ground (0 mismatches) — machine evidence, never a tier.
-Independent fresh-context adversarial verification is owed. The card
-records that a batch independent adversarial verification graded it
-refuted as stated on five surfaces, among them Lemma C's displayed
-clearance coefficient (false on the witnesses the Roadmap names);
-those surfaces are not established until repaired and re-audited.
-On 2026-10-07 the statement's Lemma C clearance was corrected from
-`Q = σ*(s) n + τ*(s)` to `Q = max(0, σ*(s) n + τ*(s))`, the floor
-at 0 of L577(B)'s closed anchor form, which both Roadmap witnesses
-fit exactly (`Q_i = max(0, 4 − i)`, `Q_{2n} = max(0, 1 − n)`) and
-which the derivation's item 2, Lemma C and R.2 proof now carry;
-R.2's criterion is unchanged.
-On 2026-10-07 the row was kept proved at tier 0 on the condition that
-the derivation's proof establishes the corrected Lemma C, which it
-does: its argument starts from L577(B)'s floored closed form
-`Q = max(0, max_ρ [2e + B_ρ])` and so already uses the floor at 0,
-needing nothing beyond it.
+Proved, tier 0 — author-recorded; candidate proof throughout, with the
+telescope identity, the one-period collapse and Lemma A proved by exact
+algebra and machine-checked. On 2026-10-07 the statement's Lemma C
+clearance was corrected to `Q = max(0, σ*(s) n + τ*(s))`, the floor at
+0 of L577(B)'s closed anchor form, which both Roadmap witnesses fit
+exactly; the row was kept proved at tier 0 on the condition that the
+derivation's proof establishes the corrected lemma, which it does: its
+argument starts from L577(B)'s floored form
+`Q = max(0, max_ρ [2e + B_ρ])` and uses nothing beyond that floor, and
+R.2's criterion is unchanged. The batch adversarial verification that
+graded the earlier statement refuted as stated is recorded; the
+corrected statement is a new author-recorded subject, and its defects
+(ii)–(v), on evidence and card surfaces, stay listed in the Roadmap
+until repaired. Independent fresh-context verification is owed.
 
 ## Known consumers
 
@@ -281,28 +268,34 @@ needing nothing beyond it.
 - [ ] Outstanding repairs: a batch independent adversarial verification
   graded this card refuted-as-stated on five evidence/card surfaces.
   These defects prevent treating the affected surfaces as established.
-  The exact defect shapes: (i) LEMMA C's
-  displayed clearance coefficient is false — on the period-one
+  The exact defect shapes: (i) REPAIRED 2026-10-07 — LEMMA C's
+  displayed clearance coefficient was false — on the period-one
   schedule `(a,c,b,e) = (1,2,1,1)` every anchor is pd with exact
   clearance `Q_i = max(0, 4 − i)`, eventually zero, while the
   displayed `σ*(0) = 3a − 2c = −1`; the period-two schedule
   `a = (0,1)`, `c = (2,0)`, all intercepts one, refutes it with a
   nonempty later-residue set (`Q_{2n} = max(0, 1 − n)` against
-  `σ*(0) = −1`); (ii) the advertised census accumulator is ungated —
-  a plus-one-per-period corruption changes the printed census and
-  flips `match_converge` to `False`, yet the aggregator still exits 0
-  with every driver green; (iii) the "Lemmas A–C and Theorem R at
-  every anchor of 407 schedules" scope note does not describe the
-  computation (the drivers query far fewer anchors than the raw
-  census: 162,393/83,215/71,648 A/B/C queries against 162,800 raw
-  anchors on one driver; 6,240 B and 3,252 C queries against 145,600
-  on the other); (iv) the exact integer/rational-arithmetic scope
-  sentence is false on the theta-containment branch (float endpoints
-  with a `2e-6` cushion accept a theta value below the driver's own
-  certified lower endpoint while reporting `contained=True`); (v) the
-  declared L601 premise fails the live dependency rule (its row reads
-  `proved | 0`). These five defects require explicit repairs before a
-  fresh independent audit of the repaired statement.
+  `σ*(0) = −1`); the statement's Lemma C now reads
+  `Q = max(0, σ*(s) n + τ*(s))`, as the
+  [[theory/g1_tower/L602_quasi_affine_reach_package/derivation/derivation|derivation]]'s
+  corrected Lemma C states and proves it, and both witnesses fit it
+  exactly; (ii)–(iv) are evidence-surface defects: (ii) the advertised
+  census accumulator is ungated — a plus-one-per-period corruption
+  changes the printed census and flips `match_converge` to `False`,
+  yet the aggregator still exits 0 with every driver green; (iii) the
+  "Lemmas A–C and Theorem R at every anchor of 407 schedules" scope
+  note does not describe the computation (the drivers query far fewer
+  anchors than the raw census: 162,393/83,215/71,648 A/B/C queries
+  against 162,800 raw anchors on one driver; 6,240 B and 3,252 C
+  queries against 145,600 on the other); (iv) the exact
+  integer/rational-arithmetic scope sentence is false on the
+  theta-containment branch (float endpoints with a `2e-6` cushion
+  accept a theta value below the driver's own certified lower endpoint
+  while reporting `contained=True`); (v) is a
+  promotion blocker, not a status defect: the declared L601 premise
+  fails the live dependency rule (its row reads `proved | 0`).
+  Defects (ii)–(v) require explicit repairs before a fresh independent
+  audit of the repaired statement.
 
 **Next:**
 

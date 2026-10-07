@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-10-07T20:29:29Z
+updated: 2026-10-07T21:51:47Z
 ---
 
 # theory/g0_cycles
@@ -267,8 +267,8 @@ p) of the carry-sum ensemble equals, via an explicit bijection, the
 number of closed balanced two-charge chains at the doubled cell
 (26,42) with denominators dividing q = 2^21 + 3^13 — every
 odd-representable T-multiplier is an enumerable cycle census;
-same-sign censuses all-positive. Proved; map: exact (3x+d)-type
-chains at the corner cell.
+positive-charge censuses all-positive. Proved; map: exact
+(3x+d)-type chains at the corner cell.
 
 [[theory/g0_cycles/L351_spine_hover_root_kills/_index|L351_spine_hover_root_kills/]]: L351 (spine hover-root arithmetic): Theorem R3-1(b), the
 unconditional anti-merge kill — the root N = -(2^k+1)/3 dies at
@@ -780,8 +780,9 @@ the survivor stands the obstruction map: every analytic channel —
 fractional parts, irrationality measures, interpolation
 determinants, unit-equation counting, the places 2 and 3, wild
 primes, counting at the cell, halo functionals, telescoping — is
-proved spent at the corner, where every relevant quantity is an
-exactly computed number rather than an improvable bound. The named
+recorded as spent at the corner, where every relevant quantity is an
+exactly computed number rather than an improvable bound; the rows are
+author-recorded findings, with no proof or verification record retained. The named
 residue M92+ is what a genuinely new idea must prove; any true
 statement implying it closes m = 92 below the brute-force price,
 and it must consume Delta = 2^A - 3^K > 0, because the 3n-1 twin

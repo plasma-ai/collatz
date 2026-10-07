@@ -1,0 +1,4 @@
+A semantic = (B1) windows, 3 maps, d = 1..10; max of s - (d-1) over determined prefixes = 0; min room (d-1) - s over full windows = 0, max = 8
+B descent by definition: 1865 passing (class, L, gauge, q) combos, 22308 strict Psi drops, 92 sub-bound members failing the obligation
+C author's check_class on (1 mod 32, L = -1, tau = 0, q = 9/10): accepted=True, threshold=2 (ok)
+legs: PASS

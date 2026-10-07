@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T21:07:33Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l416/doors/lemma_st_scope
@@ -50,8 +50,8 @@ lemma_st_scope]].
 a chain factor ~0.66 j, i.e. ~0.88 j^2 per window -- against which the
 j^3-shaped far-band cap is exactly marginal, and the route would close
 on the j^4-shaped caps (the wedge kill of L537 at j >= 2311, the
-corroborating far-band cap of L538 at j >= 1279). Neither input is in
-hand: no filed row states the chain factor as a per-window bound, and
+corroborating far-band cap of L538 at j >= 1279, both open rows quoted
+with no proof in this tree). Neither input is in hand: no filed row states the chain factor as a per-window bound, and
 L565's finite census exhibits a level-10 window with 18 chained
 segments against 0.66 j + 1 = 7.6; and L565's defect record (G3) holds
 the j^4 fallback conditional until its cap covers the same exhaustive

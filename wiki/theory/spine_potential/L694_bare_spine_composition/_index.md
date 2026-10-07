@@ -17,12 +17,13 @@ statement: |
   part of the statement: assume the author-recorded statement fidelity
   of L601 and L684-L689 (all `proved | 0`, read live from the ledger)
   and L690's Lemma 1/Theorem 2.  Let `L` be a cofinal admissible (LC)
-  spine whose first-rung caps bound the fiber sizes (first rung `(5,3)`,
-  or any `Q_1 = 6` rung); the explicit spine `L(6)` — 6-banded rungs
-  `Q_i = 6` thinned to `A`-gaps `>= 3`, first rungs `(41,26), (125,79),
-  (190,120), ...` — is PROVED cofinal, admissible, (LC) and spread at
-  every pair, with no tight rung anywhere, so on `L(6)` every spine
-  hypothesis is discharged rather than assumed.  For `z in Z_2` write
+  spine with `Q_j >= 6` at every rung whose first-rung caps bound the
+  fiber sizes (first rung `(5,3)`, or any `Q_1 = 6` rung); the explicit
+  spine `L(6)` — 6-banded rungs `Q_i = 6` thinned to `A`-gaps `>= 3`,
+  first rungs `(41,26), (125,79), (190,120), ...` — is PROVED cofinal,
+  admissible, (LC) and spread at every pair, with no tight rung
+  anywhere, so on `L(6)` every spine hypothesis is discharged rather
+  than assumed.  For `z in Z_2` write
   `Per(z)`/`D(z)`/`H(z)` for periodicity/DIV*/H1 of its parity word and
   `Pos(z)` for `z in Z_{>=1}`; by L693(iii) the fiber-constant predicate
   `Inf_L(rho)` (infinitely many nonzero binary digits of one,
@@ -49,7 +50,7 @@ status: proved
 tier: 0
 depends_on: [L526, L527, L528, L529, L601, L684, L685, L686, L687, L688, L689, L690, L693]
 created: 2026-08-01T06:15:00Z
-updated: 2026-10-07T20:19:07Z
+updated: 2026-10-07T20:44:09Z
 ---
 
 # theory/spine_potential/L694_bare_spine_composition
@@ -139,7 +140,14 @@ survived one independent hostile verification cycle on the mathematics,
 with its dependency check failing at the tier-0 rows the condition names
 (C4's overreach in the shared derivation was repaired by the author and is
 excluded from this row's statement); this card/statement pairing has not
-itself been audited.
+itself been audited.  On 2026-10-07 the statement's spine hypothesis was
+corrected from a cofinal admissible (LC) spine whose first-rung caps
+bound the fiber sizes to one with `Q_j >= 6` at every rung as well, as
+the shared derivation's "The bare-spine composition" and "The exact
+fibers and the H1 split witness" sections state it (the exact fiber
+`{-6,...,-1}` carrying the `-6/-5` witness needs `6 D_j < M_j` at every
+rung); this narrows the general-spine claim and leaves its `L(6)`
+content, where every `Q_i = 6`, unchanged.
 
 ## Roadmap
 

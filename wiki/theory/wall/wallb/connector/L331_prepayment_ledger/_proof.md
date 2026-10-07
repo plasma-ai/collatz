@@ -7,13 +7,13 @@ desc: |
   CP2 by a one-step contraction of the shifted value (3^3 < 2^5),
   fixed-shift constancy FS by valuation algebra at the core
   (v_2(core_m + s) = v_2(4sb - a) - 2), the countdown TG from the
-  distance identity v_2(4bx + a) = 2 + v_2(x - x_per), the ledger
+  distance identity v_2(4bx + a) = 2 + v_2(x - x_per/4), the ledger
   CC assembled with its exact witness cycle, and the 27/17 pivot
   by CF spine, three-compare bracket, and minimality sweep.
 tags: []
 sources: []
 created: 2026-07-24T00:21:47Z
-updated: 2026-10-07T20:03:13Z
+updated: 2026-10-07T20:37:53Z
 ---
 
 # Proof — L331 (the pre-payment ledger)
@@ -173,10 +173,11 @@ ledger.
 
 ## Corollary TG — the third germ, the countdown
 
-The residency datum migrates one level up. Since 4b x_per + a = 0,
-the rational-shift germ measures 2-adic distance to the cell core:
+The residency datum migrates one level up. Since b x_per + a = 0,
+the rational-shift germ measures 2-adic distance to the cell's odd
+core x_per/4:
 
-v_2(4bx + a) = v_2(b (4x - 4 x_per)) = 2 + v_2(x - x_per),
+v_2(4bx + a) = v_2(b (4x - x_per)) = 2 + v_2(x - x_per/4),
 
 so reading the germ v_2(4bx + a) at an orbit point reads how deep
 the point still agrees with the periodic core — REMAINING
@@ -190,7 +191,7 @@ v_2(4b x_{2+iN} + a) >= N(m - i) + 1,
 exact reads 61/31 at m = 2, 92/62/32 at m = 3, 121/91/61/31 at
 m = 4 — a near-exact countdown in steps of N = 30. A perturbation
 control pins core-specificity: the wrong-core shift a + 4b (reading
-x_per - 1 instead of x_per) is shallow at the deep rungs
+x_per/4 - 1 instead of x_per/4) is shallow at the deep rungs
 (v_2(4bx + a + 4b) < 91 at the m = 3 first core).
 
 The instrument class that prices residency therefore carries the realized cores'

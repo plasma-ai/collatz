@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T11:04:09Z
-updated: 2026-07-30T11:04:09Z
+updated: 2026-10-07T21:52:51Z
 ---
 
 # theory/g1_tower/L614_supply_side_positional_saturation/_proof
@@ -56,7 +56,8 @@ the terms strictly decrease), giving
     Q_i = B_{r_{i+1}} + 2e_i = 3d_{i+1} − 2(r_{i+1} − r_i − d_i)
         = 3d_{i+1} − 2  > 0.
 
-Second route, recorded because it is independent:
+Second route, recorded as a consistency check (not independent: L578(b)'s
+identity is L577(B)'s closed form read at its attaining anchor):
 [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](b)'s accounting
 identity `Q_r = 3D − 2τ` on the canonical next-pd window. Here the next pd
 anchor is the next anchor, so the window is the single even step of the
@@ -144,49 +145,74 @@ realization implies the congruence and both are single classes mod `2^L`.
 The class contains members with `m_0` above any floor `M` (an arithmetic
 progression), and by (d) every one of its `W + 1` banks then exceeds `M`. ∎
 
-**COROLLARY 1 (the supply-side no-go).** *Proof.* The word `w` satisfies
-every enumerated input. The tail predicates: DIV\*(w) by (c) and H1(w) by
-(b) — by L601 these are exactly the positional content of divergence and
-H1. The displays, instantiated on `w`'s anchor stream and its
-realizations: L577's displays are (a)–(b)'s content; L578(a) holds at
-every pd anchor (`5d_i ≥ Q_i`), (b)/(c) hold with non-vacuous exact
-certificates, (e)'s telescope is exact, and (d) reads on `O ≥ 1` windows
-only, which do not occur; L598's NBT is satisfied maximally (every hop
-rises, by (d)), and NBT-F/NBT-Q have empty antecedents (no frozen hop, no
-non-increasing run); L600's LEMMA A is the tool of (d) and THEOREMS 1–2
-are ambient statements about other seeds;
+**COROLLARY 1 (the supply-side no-go, finite-prefix reading).** *Proof.*
+The word `w` satisfies every enumerated input. The tail predicates:
+DIV\*(w) by (c) and H1(w) by (b) — by L601 these are exactly the
+positional content of divergence and H1. The displays, instantiated on
+`w`'s anchor stream and its realizations: L577's displays are (a)–(b)'s
+content; L578(a) holds at every pd anchor (`5d_i ≥ Q_i`), (b)/(c) hold
+with non-vacuous exact certificates, (e)'s telescope is exact, and (d)
+reads on `O ≥ 1` windows only, which do not occur; L598's NBT is
+satisfied maximally (every hop rises, by (d)), and NBT-F/NBT-Q have empty
+antecedents (no frozen hop, no non-increasing run); L600's LEMMA A is the
+tool of (d) and THEOREMS 1–2 are ambient statements about other seeds;
 [[theory/g1_tower/L610_two_run_hop_ceiling/_index|L610]] (0.1)–(0.3) hold at
 every hop (exact bit identity at `g = 1`) while §§1–5's displays are
 conditional on a bounded-bank hop or a low landing and hold vacuously on
 realizations lifted above the bank floor;
 [[theory/g1_tower/L612_low_low_hop_census/_index|L612]]'s counts are satisfied
 at zero and [[theory/g1_tower/L613_pair_uniform_census_rate/_index|L613]]'s
-ambient upper bounds are compatible with the selected stream. Now suppose
-a composition consuming only those inputs forced a low bank landing —
-some hop with `m ≤ M_0` or `m' ≤ M_0` at some finite anchor index `i_0`.
-Take (e)'s realization of the first `W ≥ i_0 + 1` blocks with
-`m_0 > M_0`: by (d) all its banks exceed `M_0`, every finite-window input
-consumed is true of it, and the tail inputs are true of `w` itself. So
-the composition's conclusion fails on an object satisfying all its
-inputs; no such composition is sound. Scoped exactly as L613(e) scopes
-its own ceiling: this walls compositions consuming the ENUMERATED
-displays, never "any argument whatsoever". ∎
+ambient upper bounds are compatible with the selected stream. Now take
+an instrument of the class. From `w`'s positional data and the truth of
+DIV\*(w) and H1(w) alone it fixes an anchor index `i_0`, which bounds
+both the finite window it reads and the landing it asserts, and a floor
+`M_0`; it concludes a low bank landing — some hop with `m ≤ M_0` or
+`m' ≤ M_0` at an anchor index `≤ i_0`. Because `i_0` and `M_0` are fixed
+by the word and not by any seed, `W ≥ i_0 + 1` may be chosen after them.
+Take (e)'s realization `n` of the first `W` blocks with `m_0 > M_0`. Its
+parity word agrees with `w` through block `W` (L30(ii)), so its letters,
+depths and gaps through index `i_0` are `w`'s; every input the
+instrument consumes is true as listed above; and by (d) all
+`W + 1` of its banks exceed `M_0`. So the instrument's conclusion, fixed
+by the word, fails on `n`: no such instrument is sound on the
+finite-prefix realizations of `w`. A recurrence or frequency conclusion
+that commits to a low landing at an index so fixed fails on the same
+realizations. Scoped exactly as L613(e) scopes its own ceiling: this
+walls compositions consuming the ENUMERATED displays, never "any argument
+whatsoever". ∎
 
-**COROLLARY 2 (collapse of L600's trichotomy for bank-level
-conclusions).** *Proof.* L600's COROLLARY: any proof of the surviving
-target must consume (i) the infinite tail — divergence, or H1's
-eventually-always quantifier; or (ii) the seed's own bitlength; or (iii)
-archimedean orbit-vs-seed data, pre-killed through
+What this proof does not show. The realization `n` is constrained by
+`w` only through block `W`, so the DIV\* and H1 of its own orbit are not
+established, and `w` itself has no known integer seed (TIF\*, L601,
+open). No single integer orbit is therefore shown to satisfy DIV\*, H1
+and the displays while having no low bank, and the argument does not
+refute an instrument on genuine orbits; such an instrument could hold
+vacuously if L527 holds. Nor does it reach an instrument whose `i_0` or
+`M_0` depends on the seed, since `W` is chosen after `i_0` and `M_0` and
+before the seed.
+
+**COROLLARY 2 (L600's trichotomy, bank-level conclusions on
+finite-prefix realizations).** *Proof.* L600's COROLLARY: any proof of
+the surviving target must consume (i) the infinite tail — divergence, or
+H1's eventually-always quantifier; or (ii) the seed's own bitlength; or
+(iii) archimedean orbit-vs-seed data, pre-killed through
 [[theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]]. By L601,
-route (i)'s content is exactly the positional pair DIV\*(w) ∧ H1(w). An
-instrument for bank-level conclusions consuming only finite-window
-positional data together with route (i) is therefore an instrument of
-COROLLARY 1's class, and `w` refutes it: `w` has the full infinite-tail
-data and admits no low bank at any floor. So (i) is insufficient by
-itself for bank-level conclusions; with (iii) pre-killed, what survives
-is (ii) — seed-bitlength non-uniformity — or an additive global currency
-outside the named display set. In L601's terms: the surviving
-supply-side instrument must consume the integrality of `ν(w)`. ∎
+route (i)'s positional content is exactly the pair DIV\*(w) ∧ H1(w). An
+instrument for bank-level conclusions that consumes route (i) only as
+this positional truth of the word, together with finite-window positional
+data, and whose landing index and floor are fixed by that data alone, is
+an instrument of COROLLARY 1's class; by COROLLARY 1 it is not sound on
+the finite-prefix realizations of `w`, while `w` has the full
+infinite-tail data. So route (i), consumed only as positional truth of
+the word, is insufficient for bank-level conclusions on finite-prefix
+realizations. With (iii) pre-killed, an instrument leaves COROLLARY 1's
+class only by reading route (i) on the orbit itself rather than on its
+word — an orbit that follows `w` forever has seed `ν(w)`, so for `w` this
+presupposes the integrality of `ν(w)`, L601's address — by letting its
+landing index or floor depend on the seed (route (ii)), or by an additive
+global currency outside the named display set. Not shown: that route (i)
+is insufficient on an integer orbit that itself carries DIV\* and H1,
+since COROLLARY 1's realizations are not shown to carry them. ∎
 
 The two corollaries bound nothing and assert nothing about the target's
 truth: if [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] holds there

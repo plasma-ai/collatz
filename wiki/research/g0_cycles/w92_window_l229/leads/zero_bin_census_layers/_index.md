@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:48:46Z
+updated: 2026-10-07T21:51:47Z
 ---
 
 # research/g0_cycles/w92_window_l229/leads/zero_bin_census_layers
@@ -40,7 +40,8 @@ the leads pen the door and the machines it needs are mutually
 unwired. Since the
 [[theory/g0_cycles/L229_w92_window/obstruction_map|obstruction map records
 the wild primes p >= 5 as the one channel with no known handle --
-every classical analytic channel proved spent at the corner]], wiring
+every other classical analytic channel recorded as spent at the corner, as
+author-recorded findings with no proof retained]], wiring
 the built census/automaton record to the one reformulation never
 pursued is the residual move the map leaves open. The sibling leads
 divide the same ground: the

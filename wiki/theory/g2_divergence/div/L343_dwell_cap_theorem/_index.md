@@ -73,7 +73,7 @@ depends_on:
   - L330
   - L335
 created: 2026-07-24T11:39:02Z
-updated: 2026-10-07T16:44:39Z
+updated: 2026-10-07T22:11:43Z
 ---
 
 # theory/g2_divergence/div/L343_dwell_cap_theorem
@@ -158,7 +158,7 @@ territory. Known scope pins, recorded honestly: the cap is
 in-block; its O(j)-strength CROSS-RUN transplant (a chain analog
 across same-block runs) is obstructed by the cross-run clause of
 [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]]
-(at that claim's recorded standing), so consumers attacking the
+(an open row, quoted with no proof in this tree), so consumers attacking the
 spray residual should not assume a suffix-composition shortcut
 across runs. The twin-verbatim transposition ("same proof, sign
 flipped, for 3n-1") is NOT part of this claim and was refuted as a

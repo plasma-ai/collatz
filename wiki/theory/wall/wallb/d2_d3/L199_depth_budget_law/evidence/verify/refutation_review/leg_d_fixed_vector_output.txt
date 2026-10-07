@@ -1,0 +1,4 @@
+  distinct data vectors over odd j = 3..401: [(1, (1, 0, 0, 0, 0), 10, 4, 2)]
+  [ok] x0(j) = (2^(j+2) - 2)/3 has c = 1 window k0 = j for every odd j = 3..401 (starts up to 2^402)
+  [ok] one fixed datum (o, D, h0, h1, cp) = (1, (1, 0, 0, 0, 0), 10, 4, 2) is realized at all 200 scales
+ALL CHECKS PASS (2 checks)

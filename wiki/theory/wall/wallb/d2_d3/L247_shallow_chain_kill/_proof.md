@@ -6,17 +6,18 @@ desc: |
   the backward construction, whose correctness (legality, stage
   invariant, dichotomy, no-3-deep, X4 trick) is proved here.
 created: 2026-07-24T02:37:50Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T21:34:09Z
 ---
 
 # theory/wall/wallb/d2_d3/L247_shallow_chain_kill/_proof
 
 ***
 
-This class cannot work, because: the only two ways a horizon MARF
-can pay for per-window decrease are the Archimedean atom and the
-bounded 2-adic/congruence reads; the horizon's own family arithmetic
-zeroes the first, and chain composition exhausts the second.
+This class cannot work if H_Fa holds, because: the only two ways a
+horizon MARF can pay for per-window decrease are the Archimedean atom
+and the bounded 2-adic/congruence reads; the horizon's own family
+arithmetic zeroes the first, and chain composition, given the H_Fa
+chain supply, exhausts the second.
 
 ## Disposal of alpha != 0
 
@@ -57,8 +58,8 @@ backstep with unit child is reachable in at most 3 doublings
 
 **Stage invariant.** Let d := bitlen(v) - steps - 1, where steps
 counts backward steps taken this stage. Doubling raises bitlen and
-steps by 1 each: d is preserved. An odd backstep keeps steps' + 1
-but bitlen((2v - 1)/3) is bitlen(v) or bitlen(v) - 1: d drops by
+steps by 1 each: d is preserved. An odd backstep raises steps by 1
+while bitlen((2v - 1)/3) is bitlen(v) or bitlen(v) - 1: d drops by
 exactly 1 (shallow) or 2 (deep). A stage starting at head v0 begins
 with d = bitlen(v0) - 1 > 0 and d moves only downward. When d = 0
 is hit, the current value x satisfies bitlen(x) = steps + 1, i.e.
@@ -111,7 +112,17 @@ retried from the 4^l-bumped head, shifting its landing target by
 2l. Missed landing levels are isolated (one skip per deep step) and
 never three-in-a-row two apart (that would need 3 consecutive deep
 steps), so l in {0, 1, 2} lands whenever the bumped paths share
-their deep/shallow itinerary. The proof does not establish that
+their deep/shallow itinerary. In detail: the bumped head starts its
+stage at d raised by 2l, and d moves only at backsteps, by an amount
+fixed by their deep/shallow type; so on a shared itinerary the
+l-bumped path lands exactly when the unbumped d sequence, continued
+along that itinerary, visits -2l. If l = 0, 1, 2 all fail, the
+levels 0, -2 and -4 are all skipped. A skipped level j is crossed
+by a deep step j + 1 -> j - 1, so the backsteps leaving levels 1,
+-1 and -3 are all deep: three consecutive deep odd backsteps with
+only doublings between them. On the l = 2 path they leave levels 5,
+3 and 1, the first at bit length at least 6, which the no-3-deep
+lemma above forbids. The proof does not establish that
 hypothesis: its estimates do not rule out itinerary divergence near
 a dichotomy boundary. Nor do they prove that the z-ladder below
 eventually escapes every unresolved boundary event. Those two points

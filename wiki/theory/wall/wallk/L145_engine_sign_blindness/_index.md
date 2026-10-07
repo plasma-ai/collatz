@@ -58,7 +58,7 @@ status: refuted
 tier: 0
 depends_on: [L182]
 created: 2026-07-23T21:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:45:14Z
 ---
 
 # theory/wall/wallk/L145_engine_sign_blindness
@@ -150,7 +150,12 @@ cannot support a gauge-transport proof; the delimitation must
 constrain what the rules DO under the gauge action -- semantic
 equivariance, exactly the clause
 [[theory/wall/wallk/L166_repaired_attribution_guard/_index|L166]] adds, and
-by M* the clause is not removable.
+by M* the clause is not removable. On 2026-10-07 the refutation's
+step-2 floor computation was corrected from min(r^4, 1, r^2) = 1 for
+every rational r with r^6 <= 2 to that value for r >= 1, with the
+case 0 < r < 1 (min r^4, 1 + r^4 > r^6) argued beside it and the
+family stated for r > 0 ([_refutation.md](_refutation.md) step 2); the
+conclusion rho*(M*, +1) >= 2^(1/6) is unchanged.
 
 ## Roadmap
 

@@ -1,0 +1,5 @@
+author leg on planted doubling map: [ok] complexity (b): p_j(m) <= m+1, fresh scan j = 3..8, m <= 8
+sampled lower bound of p_j(m) for the doubling map, j = 3, m = 10: 444 (> 11: True)
+D1 author (b) leg passes on the wrong map: True
+D2 an itinerary count fails on the wrong map: True
+LEG D: PASS

@@ -7,7 +7,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T22:21:06Z
 ---
 
 # research/wall/wallb/d2_d3/four_family_farkas_l196/leads
@@ -15,7 +15,7 @@ updated: 2026-10-07T21:32:31Z
 [[research/wall/wallb/d2_d3/four_family_farkas_l196/_index|..]]
 
 [[research/wall/wallb/d2_d3/four_family_farkas_l196/leads/one_pass_estate_discharge/_index|one_pass_estate_discharge/]]: Four obligations across the d2_d3 schedule-kill claims share one
-hinge — the unproved re-basing lemma plus L199's tier-1 window
+hinge — the unproved re-basing lemma plus L199's tier-0 window
 bijection — above the author-recorded root pair L196 and L200 that
 L198, L247 and L248 declare and L558 reaches through L198. The
 lemma would turn L202/L203's general-U proviso into a theorem; the

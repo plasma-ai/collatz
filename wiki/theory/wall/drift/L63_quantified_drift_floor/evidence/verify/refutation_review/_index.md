@@ -7,11 +7,12 @@ desc: |
   grader's grade (PASS; the tier-1 acceptance), both by fresh-context
   sessions identified by role and model, with the reviewer's two programs
   and two planted controls, the grader's spot-check, and the outputs
-  captured at filing; the record L63's tier 1 cites.
+  captured at filing; it warranted the statement as it stood before the
+  repair of 2026-10-07, not the repaired statement.
 tags: []
 sources: []
 created: 2026-09-18T13:45:00Z
-updated: 2026-10-03T02:29:25Z
+updated: 2026-10-07T22:02:21Z
 ---
 
 # theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review
@@ -192,7 +193,11 @@ row to tier 1 on this record.
 stands at tier 1 citing `grade.md` and `report.md`; the card asserts no
 tier of its own, and this filing supplies none. The proof consumes no claim
 as a premise, so no premise's later standing can make this acceptance stale
-under the standing rules.
+under the standing rules. On 2026-10-07 the last sentence of the
+statement's (v) was repaired (this record's Finding 1), which made a new
+frozen subject; this record warrants the statement as it stood before that
+repair and not the repaired statement, whose tier 1 rests on the record in
+`evidence/verify/refutation_review_2/`.
 
 **Reviewed bytes.** The `statement:` field with the card's Conventions and
 Scope paragraphs, `_proof.md`, `evidence/_index.md` and `evidence/main.py`

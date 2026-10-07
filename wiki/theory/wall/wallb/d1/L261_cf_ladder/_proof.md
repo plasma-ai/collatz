@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T21:33:22Z
 ---
 
 # theory/wall/wallb/d1/L261_cf_ladder/_proof
@@ -82,14 +82,16 @@ L260 T3, recovered with its constants now read as (D, c_w) = (1, 5).
 
 ## Theorem A: the chained defect certificate
 
-Fix the supercritical profile w0 and a phase, and compare the
-length-L window word W against the periodic extension of w0 at that
-phase. Let d be the number of defects (mismatch positions).
+Fix the supercritical profile w0, a phase and an integer X >= 1,
+and compare the length-L window word W of a positive integral
+T-orbit against the periodic extension of w0 at that phase. Let d
+be the number of defects (mismatch positions).
 
 **Run lemma.** Let a defect-free run of length Lambda start at
-window position i, where the orbit value is y. The run's letters
-are Lambda consecutive letters of w0^inf, i.e. the first Lambda
-letters of sigma^r(w0)^inf for the appropriate rotation sigma^r(w0).
+window position i, where the orbit value is y >= 1 (the orbit is
+positive, as Theorem B(ii) needs). The run's letters are Lambda
+consecutive letters of w0^inf, i.e. the first Lambda letters of
+sigma^r(w0)^inf for the appropriate rotation sigma^r(w0).
 Every rotation of w0 has the same ones-count k, hence the same
 D = 3^k - 2^p > 0 (rotations of a supercritical word are
 supercritical), and its own affine constant c' <= c_max. By Theorem
@@ -111,8 +113,9 @@ Lambda_1 + ... + Lambda_r = L - d, r <= d + 1):
 2^{L-d} = prod 2^{Lambda_i} <= (D X + c_max)^r <= (D X + c_max)^{d+1},
 
 the exact integer certificate. Taking log2:
-d + 1 >= (L - d)/log2(D X + c_max), i.e. defects accumulate at rate
-at least 1/log2(D X) per step once L is large against log2(D X) —
+d + 1 >= (L - d)/log2(D X + c_max), i.e. with
+lambda = log2(D X + c_max), d >= (L - lambda)/(lambda + 1): defects
+accumulate at asymptotic rate at least 1/(lambda + 1) per step —
 uniformly over the supercritical class, since (D, c_max) are named
 per profile by Theorem B.
 
@@ -192,9 +195,9 @@ phi, with the rotated constant c_phi. If some phase has
 
 2^{L - d_phi} > (D 2^{b0} + c_phi)^{d_phi + 1},
 
-then by Theorem A (contrapositive) no integral T-orbit whose window
-word equals W[:L] can have all run-start values <= 2^{b0}: the cell
-is a kill. The certified kill cells are exactly those in the
+then by Theorem A (contrapositive) no positive integral T-orbit
+whose window word equals W[:L] can have all run-start values
+<= 2^{b0}: the cell is a kill. The certified kill cells are exactly those in the
 statement. The mechanism, recorded as data: near the straddling
 rung the mechanical word is itself near-periodic — three-distance
 telescoping bounds its defect supply against the rung profile by
@@ -205,11 +208,14 @@ once L >> b0 + log2 D. At the coarse rungs (3,2) and (19,12) the
 mechanical word sits a positive density gap away, its defect supply
 is linear in L, and the certificate never fires: the kills live
 exactly at the near-critical rungs, which is what "the kill consumes
-the CF structure" means. The all-scale statement would need the
-supply bound at every scale against a rung with q_{k-1} on the
-order of b0 — rung availability beyond the certified ladder plus a
-uniform-intercept timing lemma — and remains the open leg G2'-Z
-(door), refined as (R-a) + (R-b).
+the CF structure" means. The all-scale statement is not delivered
+by these cells: on this route it would need the supply bound at
+every scale against a rung with q_{k-1} on the order of b0 — rung
+availability beyond the certified ladder (R-a) plus a
+uniform-intercept timing lemma (R-b). The tail-level sentence is
+proved by L362 (bare id), and the values form at every scale and
+intercept (the leg G2'-Z) is carried by L583 (bare id), where (R-a)
+and (R-b) dissolve rather than being proved.
 
 ## Sign asymmetry
 

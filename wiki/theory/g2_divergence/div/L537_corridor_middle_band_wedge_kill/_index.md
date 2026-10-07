@@ -4,8 +4,8 @@ desc: |
   L537 (the corridor middle-band wedge kill): lifetime corridor
   down-window counts are at most 2^j/j^4 from j=2311 onward, with
   analytic exponent 0.94996j+O(log j), leaving only the far band.
-  Author-recorded, quoted from its door page; L565 names it as a
-  financing leg. Map: T / Syracuse odd points.
+  Open; quoted from its door page; L565 names it as a financing
+  leg. Map: T / Syracuse odd points.
 tags: []
 sources: []
 id: L537
@@ -30,13 +30,12 @@ statement: |
   made about non-corridor windows or the remaining far band.
   [map: T; odd points in Syracuse form; blocks and down-windows per
   L341]
-status: proved
-tier: 0
+status: open
 depends_on:
   - L325
   - L341
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T20:03:08Z
+updated: 2026-10-07T22:11:43Z
 ---
 
 # theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill
@@ -56,8 +55,9 @@ hypotheses (1)--(5) name what a financed instantiation must prove, and
 its defect record notes that the legs' own evidence does not prove them.
 Combined with the entrance-band closure
 [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]],
-at their author-recorded standing, it removes the corridor residual and
-leaves the far-band cap as the remaining window-count purchase.
+both open rows quoted with no proof in this tree, it would remove the
+corridor residual and leave the far-band cap as the remaining window-count
+purchase.
 
 **Sign-site.** The filing's priced comparison is
 \[
@@ -70,13 +70,18 @@ mechanism is not proved in this repository. Any argument using
 only the displayed crossover is sign-blind and is not a proof of the
 wedge kill.
 
-**Standing and provenance.** Recorded by its author; tier 0. The
-statement is quoted from the door page that records the wedge kill at
-author-recorded standing (L565 names it as a financing leg without
-restating it); no proof of the wedge kill
-is filed in this repository, and no independent adversarial pass has
-touched it here. The card records the statement, not a proof.
-The statement text was reworded to remove predecessor
+**Standing and provenance.** Open: on 2026-10-07 the row was set to
+open, because the tree holds its statement and no proof of it. The
+statement is quoted from the spray_chain_pinning door's “Recorded
+frontier” paragraph at author-recorded standing (L565 names it as a
+financing leg without restating it); no proof of the wedge kill is
+filed in this repository and no independent adversarial pass has
+touched it. `evidence/main.py` proves by exact rational arithmetic that
+the bare exponent satisfies \(2^{0.94996j}<2^j/j^4\) for every integer
+\(j\ge2311\), a consistency check of the two displayed shapes that
+certifies neither the \(O(\log j)\) factor, the threshold, the
+exact-integer closure nor the channel coverage; it proves nothing of
+this row. The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no
 independent verification. On 2026-10-07 the statement's consumer gloss

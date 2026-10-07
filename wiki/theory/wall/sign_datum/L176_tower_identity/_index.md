@@ -75,8 +75,8 @@ statement: |
   so the object identification transports -- PROVED-BY-TRANSPORT
   at the object level; the transition-stability question at
   unbounded depth belongs to that family and is not re-litigated
-  here. (iii) the v2(n + 1) valuation ladder (L157 context):
-  candidate identification -- a 2-adic FACE datum of the same
+  here. (iii) the v2(n + 1) valuation ladder: candidate
+  identification -- a 2-adic FACE datum of the same
   tower, linked through (i) since 2^E N - c R = 3^r v; stated as
   CONJECTURED, deliberately unasserted. (iv) the
   placement-increment structure (L148/L149 context): candidate
@@ -96,7 +96,7 @@ lean: Collatz.L176.claim
 depends_on:
   - L159
 created: 2026-07-23T20:50:00Z
-updated: 2026-10-07T20:13:10Z
+updated: 2026-10-07T20:39:10Z
 ---
 
 # theory/wall/sign_datum/L176_tower_identity
@@ -255,7 +255,10 @@ leg's double fence holds (the c = -1 material never borrows the c = +1
 transition machinery). No record of that review (revision, scope, verdict,
 grade) is retained. On 2026-10-07 the statement's locator for the
 unbounded-depth cut family was corrected from L133(b)/(d)(3) to L133(b), the
-filtration-growth clause; L133 has no clause (d). The main suite's mutation
+filtration-growth clause; L133 has no clause (d). On 2026-10-07 the
+statement's leg (iii) was corrected from "the v2(n + 1) valuation ladder
+(L157 context)" to "the v2(n + 1) valuation ladder", dropping the locator:
+L157's card, proof and evidence carry no v2(n + 1) ladder. The main suite's mutation
 coverage is witness-only -- see the detectability disclosure on the evidence
 page; the retained reviewer
 harness's grid sweep is what covers the tower-inflation mutant.

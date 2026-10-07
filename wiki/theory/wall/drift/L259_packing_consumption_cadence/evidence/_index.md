@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:40:19Z
-updated: 2026-10-03T02:29:25Z
+updated: 2026-10-07T21:39:09Z
 ---
 
 # theory/wall/drift/L259_packing_consumption_cadence/evidence
@@ -21,12 +21,13 @@ updated: 2026-10-03T02:29:25Z
 
 [[theory/wall/drift/L259_packing_consumption_cadence/evidence/main.py|main.py]]: ...
 
-[[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/_index|verify/]]: Independent verification records for L259: refutation_review/
-holds the fresh-context refutation-charge whole-claim review as of
-2026-09-18 -- the reviewer's report (verdict refutation-failed on
-the whole statement) with its runnable leg and twelve planted controls,
-the grader's spot-check, and the grade (PASS; the tier-1 acceptance) --
-the record the card's tier 1 cites.
+[[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/_index|verify/]]: Independent verification records for L259: refutation_review_2/
+holds the fresh-context refutation-charge whole-claim review of the
+statement as repaired on 2026-10-07 -- report (verdict
+refutation-failed), the reviewer's legs, the grader's spot-check and
+the grade (PASS; the tier-1 acceptance the card's tier 1 cites);
+refutation_review/ holds the 2026-09-18 review, whose PASS warranted
+the statement as it stood before that repair.
 
 ***
 

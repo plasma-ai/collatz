@@ -1,0 +1,57 @@
+leg 1: schedule constants (integer-only route)
+  [ok] q_0 = 78007953752 equals the stated 78007953752
+  [ok] u_0 = 30 (base depth already meets mark 1's demand)
+  [ok] bit-rounding r_m in [1, 2) at every m <= 60
+    r_m range over m <= 60: [1.000000, 1.994794]
+leg 2: ledger (i) on data, P_p from the C-orbit's odd steps
+  [ok] L63 map: Syracuse values = C-orbit odd-step values, distinct before 1
+  [ok] identity sum_{j<p} 1/R_j == 3 x_0 (P_p - 1) exactly, all prefixes, 1500 starts + 2 large seeds
+  [ok] cap P_p < e^{1/2} p^{1/6} certified at every prefix
+  [ok] dwell-count ledger at V = 0, 1, 2 at every prefix
+    max P_p^6/p seen (p <= 60): 5.6187 vs e^3 = 20.0855
+leg 2b: the 703 exhibit
+    703 ride: 62 blocks to 1; R <= 1 at j = [0, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61]
+    values [703, 157, 59, 89, 67, 101, 19, 29, 11, 17, 13, 5], max/min = 140.60
+  [ok] 703: R <= 1 dwell set has 12 steps, distinct, factor > 100
+leg 3: path-cap kills (ii), certified intervals, true e^{1/2}
+    A = 1000/4947, j_0 = 1: certified kill at stated p* = 2: True; first kill with true e^(1/2): 2 (first possible 2); first kill vs the 1649/1000 budget: 2
+  [ok] (ii) A = 1000/4947, j_0 = 1 contradicted at p* = 2
+    A = 1000/4947, j_0 = 100: certified kill at stated p* = 225: True; first kill with true e^(1/2): 224 (first possible 224); first kill vs the 1649/1000 budget: 224
+  [ok] (ii) A = 1000/4947, j_0 = 100 contradicted at p* = 225
+    A = 9/10, j_0 = 1: certified kill at stated p* = 73: True; first kill with true e^(1/2): 33 (first possible 33); first kill vs the 1649/1000 budget: 33
+  [ok] (ii) A = 9/10, j_0 = 1 contradicted at p* = 73
+    A = 9/10, j_0 = 100: certified kill at stated p* = 84372: True; first kill with true e^(1/2): 82464 (first possible 82464); first kill vs the 1649/1000 budget: 82705
+  [ok] (ii) A = 9/10, j_0 = 100 contradicted at p* = 84372
+leg 4: band tests (iii)/(iv), exact sums vs true e^{1/2}
+  [ok] (iii) one-ahead: M = 1 certified not fired
+  [ok] (iii) one-ahead: fires at every M in [2, 60]
+    one-ahead consumption/budget at M=1,2,60: 0.8393, 1.0876, 2.3489
+  [ok] (iii) two-ahead: certified NOT fired at every M in [1, 60] (M = 60 included)
+    two-ahead max consumption/budget over M <= 60: 0.5767 (at M=60: 0.5027)
+  [ok] (iv) decade one-ahead: k = 1 not fired, fires at every k in [2, 56]
+  [ok] (iv) decade two-ahead: certified not fired at every k <= 56
+  [ok] (iii) two-ahead never fires at ANY M >= 1 (analytic bound, certified coefficient)
+    analytic coefficient 3e^(1/2) - c g(6)/6^(5/6) = 1.3585; times q_1^(1/6) = 119.71
+leg 5: what A = 9/10 covers (the cover sentence of (ii))
+    rounded level covered by (9/10) j^(5/6) at stretch start: 1 of 61 marks
+    sup_m 2^(u_m)/q_m^(5/6) = 1.7948 vs floor threshold 2000/1649 = 1.2129
+    unrounded one-ahead coefficient 6^(5/6)/c = 0.89974090429399915401605136286050310513542878045361218345204
+  [ok] unrounded coefficient 6^(5/6)/c < 9/10
+leg 6: brackets and identities
+  [ok] 2000 * 4947 == 6 * 1000 * 1649 and 4947 == 3 * 1649
+  [ok] 6^{-i/6} > (74, 55, 40, 30, 22)/100 (high precision and integer form a^6 6^i < 100^6)
+  [ok] 10^{-i/6} < (69, 47, 32, 22, 15)/100 (high precision and integer form a^6 10^i > 100^6)
+    g(6) = 3.22792699877, g(10) = 2.8239021142, 6^(5/6) = 4.45101825354
+  [ok] g(6) > 3 > g(10) and 6^{5/6} > 4.45 > 3.26 > g(6)
+  [ok] g strictly decreasing on (1, inf) (each term is)
+  [ok] (lambda - 1)/(lambda^(1/6) - 1) = lambda^(5/6) g(lambda) at lambda = 6
+  [ok] (lambda - 1)/(lambda^(1/6) - 1) = lambda^(5/6) g(lambda) at lambda = 10
+leg 7: division of labor (v)
+  [ok] 10 q_m > 2^{u_m} + 1 at every m <= 60
+    p = 10: H_odd = 2.13325553, shadow = 4.259975621
+    p = 100: H_odd = 3.284342189, shadow = 7.656186899
+    p = 10000: H_odd = 5.586925199, shadow = 19.95805872
+    p = 1000000: H_odd = 7.889510292, shadow = 46.46163812
+  [ok] odd harmonic sum below the shadow 3(e^{1/2} p^{1/6} - 1) at p in {10, 100, 10^4, 10^6} (margin > 1)
+  [ok] 1648^2 = 2715904 < 2718281 < 10^6 e
+ALL CHECKS PASS

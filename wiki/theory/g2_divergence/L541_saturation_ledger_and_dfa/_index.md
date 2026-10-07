@@ -2,12 +2,14 @@
 name: theory/g2_divergence/L541_saturation_ledger_and_dfa
 desc: |
   L541 (the bounded-depth saturation ledger and DFA obstruction):
-  an exact Kummer carry ledger and discounted conservation law,
-  the recorded two-gauge Cesaro split, golden-mean
-  no-00 positional language, the finite theorem that no odd u
-  survives four successive triplings in that language, and the
-  in-tree seam identity s_2(3x+1) = s_2(x) - Z(x) on the saturated
-  stratum. Map: T / Syracuse odd points.
+  proves the exact Kummer carry ledger and discounted conservation
+  law (a), the bracket 0.694 < log2(phi) < 0.695 for the no-00
+  language (c), the finite theorem that no odd u survives four
+  successive triplings in that language (d), and the seam identity
+  s_2(3x+1) = s_2(x) - Z(x) on the saturated stratum (e); the
+  recorded two-gauge Cesaro split (b) and the identification of
+  full positional saturation with the Fibonacci-counted no-00
+  language stay open here. Map: T / Syracuse odd points.
 tags: []
 sources: []
 id: L541
@@ -17,24 +19,14 @@ statement: |
   x_{i+1}=(3x_i+1)/2^{v_2(3x_i+1)}.  Write s_2(x) for binary digit
   sum, t_i=v_2(x_i+1), and c_i for the number of binary carries
   (with multiplicity by column) in the two-summand addition
-  2x_i+(x_i+1)=3x_i+1.  The bounded-depth saturation ledger, quoted
-  at author-recorded standing, gives: (a) the exact per-step ledger
+  2x_i+(x_i+1)=3x_i+1.  Then: (a) the exact per-step ledger
   s_2(x_{i+1})=2s_2(x_i)+1-t_i-c_i and its discounted conservation
   law
   s_2(x_0)=sum_{i>=0}2^{-(i+1)}(t_i+c_i-1);
-  (b) the two-gauge split -- count-level near-saturation is a
-  digit-sum coboundary and alone separates nothing, whereas an
-  orbit with t_i<=B has the Kummer-gauge Cesaro upper bound
-  limsup_{n->infinity} n^{-1} sum_{i<n}(s_2(x_i)-c_i)
-  <= B-0.415 (the quoted display prints this as avg(s-c) <= B-0.415
-  and does not say which reading of avg it intends; the limsup of
-  the Cesaro means is the reading recorded here, and the quoted
-  display does not determine it); (c) full positional
-  saturation is exactly the
-  language whose binary word above the trailing depth block has no
-  occurrence of 00, a Fibonacci-counted (golden-mean) language of
-  occupancy exponent log2(phi)=0.694...<1, where
-  phi=(1+sqrt(5))/2; and (d) the finite DFA obstruction: no
+  (c) for odd x the canonical binary word is 00-free exactly when
+  its word above the trailing depth block (the run of t(x)=v_2(x+1)
+  ones) is, and phi=(1+sqrt(5))/2 satisfies
+  0.694<log2(phi)<0.695<1; and (d) the finite DFA obstruction: no
   positive odd u has all five standard binary expansions
   u,3u,9u,27u,81u free of 00.  SEAM RIDER: the quoted ledger also
   prints "Om-Y=D+1-t" and defines none of Om, Y, D on any page of
@@ -43,14 +35,29 @@ statement: |
   admitted, and this claim therefore does NOT assert any of them to
   be the display's intended one.  What this claim does assert, on
   its own warrant and not as quoted content, is the distinguished
-  reading (e) SEAM: for odd x whose binary word is 00-free -- exactly the
-  positional saturation of clause (c) -- writing L(x) for bit
+  reading (e) SEAM: for odd x whose binary word is 00-free -- the
+  00-free stratum of clause (c) -- writing L(x) for bit
   length and Z(x) = L(x) - s_2(x) for the zero count,
   s_2(3x+1) = s_2(x) - Z(x), equivalently c = L(x) - t(x) + 1,
   equivalently the printed shape with Om = c, Y = s_2(x), D = Z(x):
   c - s_2(x) = Z(x) + 1 - t(x), i.e. the Kummer gauge satisfies
   s_2(x) - c = t(x) - 1 - Z(x) there.  The 00-free hypothesis cannot
-  simply be omitted: x = 9 fails all four forms.
+  simply be omitted: x = 9 fails all four forms.  OPEN (not proved
+  in this tree): the bounded-depth saturation ledger, quoted here
+  at author-recorded standing, further asserts (b) the two-gauge
+  split -- count-level near-saturation is a
+  digit-sum coboundary and alone separates nothing, whereas an
+  orbit with t_i<=B has the Kummer-gauge Cesaro upper bound
+  limsup_{n->infinity} n^{-1} sum_{i<n}(s_2(x_i)-c_i)
+  <= B-0.415 (the quoted display prints this as avg(s-c) <= B-0.415
+  and does not say which reading of avg it intends; the limsup of
+  the Cesaro means is the reading recorded here, and the quoted
+  display does not determine it); and, completing (c), that full
+  positional saturation is exactly the
+  language whose binary word above the trailing depth block has no
+  occurrence of 00, a Fibonacci-counted (golden-mean) language of
+  occupancy exponent log2(phi)=0.694...<1 (the evidence counts the
+  length-n no-00 words as F_{n+2} for n<=16 only).
   [map: T; odd points in Syracuse form; depth t=v_2(x+1);
   Kummer carries as defined above; 00-free means the canonical
   binary expansion has no adjacent zero bits]
@@ -59,7 +66,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T19:56:52Z
+updated: 2026-10-07T21:55:54Z
 ---
 
 # theory/g2_divergence/L541_saturation_ledger_and_dfa
@@ -163,7 +170,7 @@ door and from L566, which record the ledger at author-recorded standing, so for
 the Cesàro theorem and the saturation-language identification no proof is
 filed in this repository.  The ledger algebra and DFA obstruction have fresh
 executable certificates here, and clause (e) is proved in this tree rather than
-quoted -- it is the only clause with a proof here -- but no independent
+quoted -- it is the only clause `_proof.md` proves -- but no independent
 whole-statement adversarial pass has occurred.  The statement text was
 reworded to remove predecessor identifiers and stale standing glosses; its
 mathematical content is unchanged; there is no verification record to update
@@ -171,7 +178,16 @@ because the claim has had no independent verification.
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] supplies the
 orbit/map vocabulary at tier 1 in the live ledger (it was lowered to tier 0 on
 2026-09-18 for want of a retained record and returned to tier 1 on its filed
-review; gloss corrected 2026-10-07).
+review; gloss corrected 2026-10-07).  On 2026-10-07 the statement was
+re-scoped in place to what the tree proves: it asserts (a), proved by the
+Kummer derivation under "Ledger convention" above, the trailing-block
+equivalence and the bracket \(0.694<\log_2\phi<0.695\) of (c), proved in
+`_proof.md` and by exact power comparisons in `evidence/main.py`, (d), proved
+by the evidence's exhaustion of the complete nine-state product automaton, and
+(e), proved in `_proof.md`, and it moves the two-gauge split (b) and the rest
+of (c) -- the identification of full positional saturation with the no-00
+language, its Fibonacci count at every length and its occupancy exponent --
+into a part marked OPEN (not proved in this tree).
 
 **How to verify.** Run `python3 evidence/main.py --quick` (the default run and
 `--quick` execute the same checks).  It checks the ledger for every odd

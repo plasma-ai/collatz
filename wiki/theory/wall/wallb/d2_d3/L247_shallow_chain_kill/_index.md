@@ -86,7 +86,7 @@ status: proved
 tier: 0
 depends_on: [L196, L200, L558, L559]
 created: 2026-07-24T02:40:00Z
-updated: 2026-10-07T19:40:28Z
+updated: 2026-10-07T21:34:09Z
 ---
 
 # theory/wall/wallb/d2_d3/L247_shallow_chain_kill
@@ -212,7 +212,11 @@ marker while retaining tier 0. On 2026-10-07 the statement's "only
 bar-passing schedule" parenthetical was corrected from "c > 1 is vacuous,
 L200" to "c > 1 is parked by L200: at c = 2 verification through
 guaranteed-population residue classes is vacuous, no kill claimed", per the
-L200 statement's CLAIM (c = 2), VERDICT and NOT-claimed clauses.
+L200 statement's CLAIM (c = 2), VERDICT and NOT-claimed clauses. On
+2026-10-07 the proof's Landing paragraph gained the derivation of its
+three-in-a-row step, which it had asserted with its reason only: missing
+the bumped levels 0, -2 and -4 forces deep backsteps out of levels 1, -1
+and -3, three in a row on the l = 2 path, which the no-3-deep lemma forbids.
 
 **Verification-surface pricing.** A necessary-only numeric pre-gate armed
 for this door never received its input constants and never ran; because it

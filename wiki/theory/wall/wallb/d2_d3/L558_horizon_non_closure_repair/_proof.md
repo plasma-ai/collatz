@@ -7,11 +7,12 @@ desc: |
   qualified slope extraction forces alpha = 0 and leaves a
   nonempty conditional cone. L198 and L199 are then consumed
   only for the scoped failure of the registered fixed-template
-  class-family closure; their live tiers are 0 and 1 respectively.
+  class-family closure; both are live at tier 0, and the
+  class-unrealizability cited from L199 is open there.
 tags: []
 sources: []
 created: 2026-07-27T13:05:08Z
-updated: 2026-07-27T13:05:08Z
+updated: 2026-10-07T22:12:09Z
 ---
 
 # Proof of L558 (qualified horizon non-closure)
@@ -288,21 +289,25 @@ We now use exactly two imported propositions.
 1. [[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index|L199]] proves that
    prescribing a length-\(k\) parity word and \(d\) bits of endpoint
    congruence costs exactly \(k+d\) start bits. At dyadic scale \(n\), the
-   horizon already has \(k=n-1\), leaving zero class-guaranteed endpoint-depth
-   budget. In particular, the two growing jump directions used by the
-   registered fixed-template class-family closure are not class-realizable at
-   the horizon.
+   horizon already has \(k=n-1\), leaving zero endpoint-depth budget for
+   every-class families. The step used here, that the two growing jump
+   directions used by the registered fixed-template class-family closure are
+   not class-realizable at the horizon, is open on L199: a single class past
+   the budget boundary does force growing endpoint depth, and whether such
+   families meet the closure's realization requirements is not settled there.
 2. [[theory/wall/wallb/d2_d3/L198_coupled_perk_sweep/_index|L198]] proves, under its
    coupled reading, that the \(c=1\) anchor sequence meets each traversed
    \(K\) only at the shallow edge and that these coupled restrictions remain
    satisfiable inside the forced \(\alpha=0\) cone.
 
-At the verification motion L199 is live at tier 1 and L198 at tier 0.
-Thus this use and the conclusion built on it remain provisional through L198.
+Both rows are live at tier 0, and the step of item 1 is open on L199.
+Thus this use and the conclusion built on it remain provisional through both
+rows, and open through item 1.
 Both rows are cited, not re-proved.
 
 The registered fixed-template closure mechanism needs its class-realized
-growing jump rows; L199 removes precisely that realization at \(c=1\).
+growing jump rows; L199 removes that realization at \(c=1\) for
+every-class families only, and for single-class families it is open there.
 The remaining coupled anchor restrictions do not replace the missing
 contradiction, by L198. Independently, part (ii) shows how the horizon pays the
 positive climb coefficient: it forces \(\alpha=0\), removing the
@@ -312,8 +317,8 @@ mechanism does not transport to, and does not close at, the horizon.
 
 This conclusion is deliberately narrow. It does not assert that every possible
 class-family mechanism fails. It does not decide whether sporadic deep-ending
-horizon windows occur at unbounded scales; L199 explicitly leaves that question
-open. It does not exhibit or validate a certificate over all large starts. The
+horizon windows occur at unbounded scales; L199 now proves that horizon
+deep-enders of every depth exist, and nothing here uses them. It does not exhibit or validate a certificate over all large starts. The
 separate validity direction is recorded on L247, at its recorded standing; no
 result from that row is used here. These are scope boundaries of the
 proposition, not afterthoughts.

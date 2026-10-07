@@ -5,7 +5,7 @@ desc: Candidate proofs D1-D6 and N1-N27.2 -- growth/scale laws and the L527 rest
 tags: []
 sources: []
 created: 2026-07-31T19:21:34Z
-updated: 2026-10-07T20:10:13Z
+updated: 2026-10-07T20:39:11Z
 ---
 
 # Carry sustainability on the AFS halving machine: candidate derivation
@@ -268,7 +268,7 @@ This is a second, transducer-free derivation of D1. It does not replace D1 — D
 > delta = 2                        otherwise.
 > ```
 
-*Proof.* `delta = 1` iff `ell(x/2) = k-1` iff `x/2 in [n_{k-1}, n_k)` iff `x in [2 n_{k-1}, 2 n_k)`. Since `x < n_{k+1} = ceil(3n_k/2) < 2 n_k`, the upper constraint is vacuous, so `delta = 1` iff `x >= 2 n_{k-1}`. `delta = 2` is the complement, using `ell(x/2) >= k-2` — which holds because `x/2 >= n_k / 2 >= n_{k-2}` (as `n_k <= (9/4) n_{k-2} + 15/4` and `n_{k-2} >= 1`). ∎
+*Proof.* `delta = 1` iff `ell(x/2) = k-1` iff `x/2 in [n_{k-1}, n_k)` iff `x in [2 n_{k-1}, 2 n_k)`. Since `x < n_{k+1} = ceil(3n_k/2) < 2 n_k`, the upper constraint is vacuous, so `delta = 1` iff `x >= 2 n_{k-1}`. `delta = 2` is the complement, using `ell(x/2) >= k-2` — which holds because `x/2 >= n_k / 2 >= n_{k-2}` (as `n_k >= (9/4) n_{k-2} >= 2 n_{k-2}`, from `n_{j+1} = ceil(3 n_j/2) >= (3/2) n_j` twice). ∎
 
 Verified on all 100,000 even `x <= 200000`, zero violations (`V4_OFFSET_CRITERION` and `S2_OFFSET_RULE`).
 

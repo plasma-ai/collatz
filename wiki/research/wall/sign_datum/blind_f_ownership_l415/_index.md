@@ -1,9 +1,10 @@
 ---
 name: research/wall/sign_datum/blind_f_ownership_l415
 desc: |
-  L415 closes L159's below-induction model construction at Port_inf
-  strength and replaces the smuggling criterion by checkable syntactic
-  criteria, author-recorded (tier 0). The one record here is negative:
+  L415, an open claim, records closing L159's below-induction model
+  construction at Port_inf strength and replacing the smuggling
+  criterion by checkable syntactic criteria, both author-recorded and
+  not held in this tree. The one record here is negative:
   six proposals claiming sign consumption on the mu-/V-table terrain
   (the mu compiler, the tropical/Perron amortizer, proof-rule
   escalation, the membership kernel, sign-split invariant objects,

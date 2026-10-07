@@ -28,8 +28,10 @@ statement: |
   exponents, n positive odd coprime to 3, the equation not imposed),
   vanishing proper subsums exist -- the candidate patterns are
   exactly J >= {T_P, T_Q, T_0, T_{k-1}} proper (2^(k-2) - 1 per
-  k >= 3), realized from k = 3 on (minimal witness k = 3, A = 5,
-  S = {0, 2}, n = 5) -- so nondegeneracy is bought by the equation's
+  k >= 3), first realized at k = 3 (minimal witness k = 3, A = 5,
+  S = {0, 2}, n = 5; T-side witnesses at every k = 3..8 in the box
+  k <= 8, A <= 26, twin witnesses at k = 7, 9 in the box k <= 10)
+  -- so nondegeneracy is bought by the equation's
   single-positive-term sign structure, not by cycle shape. An
   amplifier hypothesis consuming nondegeneracy must consume
   solutionhood/sign. [map: odd T and twin U]
@@ -38,7 +40,7 @@ tier: 0
 depends_on:
   - L2
 created: 2026-07-23T17:00:00Z
-updated: 2026-10-07T20:13:07Z
+updated: 2026-10-07T20:38:32Z
 ---
 
 # theory/g0_cycles/L184_cycle_subsum_nondegeneracy
@@ -115,7 +117,11 @@ rather than to cycle-shaped data, since the latter admits the explicit
 degenerate families cataloged here. Author-recorded (tier 0): no
 independent verification record (subject paths, UTC date, scope,
 verdict) is retained under `evidence/verify/`; the standing rests on the
-proof and evidence named here.
+proof and evidence named here. On 2026-10-07 the statement's part-B clause
+was corrected from "realized from k = 3 on" to "first realized at k = 3",
+with the witnessed ranges (T side every k = 3..8, twin k = 7, 9), since
+`_proof.md` section D and the evidence's candidate boxes exhibit witnesses
+only there and give no argument for every k >= 3.
 
 **Literature.** [[../library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/theorem_1_1|The s-unit
 shelf's Evertse-Schlickewei-Schmidt card holds the uniform counting

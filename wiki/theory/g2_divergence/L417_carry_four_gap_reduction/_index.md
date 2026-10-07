@@ -3,7 +3,7 @@ name: theory/g2_divergence/L417_carry_four_gap_reduction
 desc: |
   L417 — REFUTED AS WRITTEN: its blanket assertion that the
   composed inputs have no claim card of their own here is false
-  because L540--L545 stand at tier 0. Its four-gap core was also
+  because L540--L545 have claim cards here. Its four-gap core was also
   refuted as stated, in L566's verification; L566 carries only a
   conditional branch template.
 tags: []
@@ -83,7 +83,7 @@ depends_on:
   - L419
   - L548
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T19:41:06Z
+updated: 2026-10-07T22:08:35Z
 ---
 
 # theory/g2_divergence/L417_carry_four_gap_reduction
@@ -91,8 +91,8 @@ updated: 2026-10-07T19:41:06Z
 [[theory/g2_divergence/_index|..]]
 
 [[theory/g2_divergence/L417_carry_four_gap_reduction/_refutation|_refutation]]: Refutation of L417 as written: the proposition's bookkeeping predicate
-(that its composed inputs are not filed as claims here) is false in
-the live tree; L566 is the qualified successor.
+(that its composed inputs are not filed as claims here) is false;
+its successor L566 was itself refuted as stated and re-scoped.
 
 [[theory/g2_divergence/L417_carry_four_gap_reduction/evidence/_index|evidence/]]: The reduction's own arithmetic displays verified exactly: the
 pin-ceiling crossover deficit's sign (9 > 8) and its displayed
@@ -133,7 +133,9 @@ RIDER clauses were found to cite L418's deep-funnel object and L419's missing
 object as live warrants for the DEEP residual, although both cards are refuted
 as written and their successors L567 and L568 were refuted as stated, L567's
 record finding no one-object identification; the retained text is left as
-written, with that defect noted here.
+written, with that defect noted here. On 2026-10-07 the Area frame link was
+corrected: it had said the chapter frames L417 as kill(CARRY) reduced to
+exactly four named gaps, a framing the chapter gives to neither row.
 
 **Artifact record.** The original statement and argument below are retained as
 the artifact of record. Their old standing and roadmap language is historical,
@@ -188,10 +190,10 @@ their successors
 as stated and re-scoped to conditional statements, so these names are
 residual naming, not live warrants.
 
-**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
-L417 as the target map of its CARRY program: kill(CARRY) reduced to
-exactly four named gaps, every other instrument class fenced or
-priced]].
+**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter files
+the CARRY face's reductions as the depth-split carrier L396 and the
+conditional branch template L566, the re-scoped successor of this
+card's refuted four-gap reduction]].
 
 **Original recorded standing (retained as artifact).** Recorded by its
 author; tier 0. The reduction composes the arrival lock

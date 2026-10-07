@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T04:30:00Z
-updated: 2026-10-07T20:29:18Z
+updated: 2026-10-07T22:13:08Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law
@@ -223,10 +223,11 @@ words finance the demand with room to spare (the L614 linear ray has
 **route-(ii)** instrument in
 [[theory/g1_tower/L600_post_tape_universality/_index|L600]]'s /
 [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]]
-COROLLARY 2's trichotomy — exactly the branch those cards identify as the
-only survivor. That only-survivor reading is L614 COROLLARY 2's, which the
-filed ungraded reviewer verdict refutes as stated; the route-(ii) label
-itself rests on L600's trichotomy. It must never be stated as a rate law or
+COROLLARY 2's trichotomy. The reading of route (ii) as the only survivor
+was L614 COROLLARY 2's first statement, which the filed ungraded reviewer
+verdict found refuted; the restated corollary, in its finite-prefix
+reading, names route (ii) as one exit among three, and the route-(ii)
+label itself rests on L600's trichotomy. It must never be stated as a rate law or
 as an effective bound. (3) H1 enters only in the TENDING form, through
 L577(E)'s iff.
 
@@ -279,19 +280,20 @@ needs analytic number theory, not more bookkeeping.
 ## The answer to L614 COROLLARY 2
 
 [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]]'s
-COROLLARY 2 ends: *"a surviving supply-side instrument must consume the
-integrality of `ν(w)`."* The theta kill on the ramp lead is exactly such
-an instrument and settles that card's open integrality question on its
+COROLLARY 2 names, as one way out of its finite-prefix class, reading
+route (i) on the orbit itself, which for `w` presupposes the integrality
+of `ν(w)`. The theta kill on the ramp lead is exactly such an instrument and settles that card's open integrality question on its
 linear ray. Therefore:
 
 - **L614 COROLLARY 1's supply-side no-go survives only in its
   finite-prefix reading** — its "realizations" are prefix realizations,
   because by the theta kill the infinite word has none. This
   independently confirms, by a stronger route, the filed ungraded reviewer
-  verdict that COROLLARIES 1 and 2 are refuted as stated for an invalid
-  2-adic finite-prefix-to-integer transfer (the finite/global model splice;
-  clauses (a)–(e) survived whole): the splice can never be repaired for
-  this word.
+  verdict that COROLLARIES 1 and 2 were refuted as first stated for an
+  invalid 2-adic finite-prefix-to-integer transfer (the finite/global
+  model splice; clauses (a)–(e) survived whole), and the corollaries'
+  restatement in the finite-prefix reading: the splice can never be
+  repaired for this word.
 - The `c = g = 1` member of the theta kill's family IS the corpus's L614
   word (machine-checked against the
   [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]

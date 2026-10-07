@@ -64,7 +64,7 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-07-23T18:20:00Z
-updated: 2026-10-07T20:21:13Z
+updated: 2026-10-07T21:09:14Z
 ---
 
 # theory/g0_cycles/L372_area1_shell
@@ -205,7 +205,11 @@ deficit ledger; the mathematics is unchanged. On 2026-10-07 the proof's
 section 6 was corrected to cite L576 as open on the ledger (it read
 "tier 0 pending independent audit") and section 8 to put the rank
 shortfall of 17218217 alone at some thirteen orders of magnitude (it
-gave the pair rank's seven); no step of the proof changed.
+gave the pair rank's seven); no step of the proof changed. On 2026-10-07
+the proof's section 1 Wronskian recursion was corrected from
+W_j = -2^{p_{j-1} + p_{j-2}} W_{j-1} to W_j = -2^{p_j - p_{j-2}} W_{j-1}
+(= -2^{a_j p_{j-1}} W_{j-1}), the recursion the closed form (4) requires
+(W_1 = -2, W_2 = 8, W_3 = -512); (4) and every later step are unchanged.
 
 **Literature.** The proof path consumes no shelf source (the one
 external input is L328's in-tree measure). Prospective, and labeled

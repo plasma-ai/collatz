@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T09:20:00Z
-updated: 2026-10-07T20:43:12Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes/st_free_charge_financing
@@ -42,7 +42,7 @@ per-run cap 2L\*(j)-1
 L565/L416's own statements, evidence docstrings, and the two G3 doors, and
 no filed row states a per-window run-multiplicity bound of any shape. Its
 two candidate sources both fail at scope level: L535's sharing constant
-S_j = g\*(j)+G_eps(j)+1 is an unexpanded source object (tier 0, g\*-laden —
+S_j = g\*(j)+G_eps(j)+1 is an unexpanded source object (an open row, g\*-laden —
 not ST-free in any scope-relevant sense), and the definitional bound
 runs-per-window <= gap yields 0.66j exactly and only where gap < g\*(j),
 while on long-gap windows the wedge's own ceiling (gamma < 1 + j^{3+eps}/2,
@@ -190,8 +190,9 @@ B(g,j) = sum_{E=E0}^{E0+2} C(E-1,g-1) (2^{max(j-E,0)} + 1),
 E0(g)  = floor(g log2 3)  = (3^g).bit_length() - 1     (exact)
 ```
 
-— three `E` values only, which is licensed by **L535's D3 weld** (excess `>= 2`
-forces an interior dip, so non-dipping ⇒ cheap) together with **L341(iv)**
+— three `E` values only, which is licensed by **L535's D3 weld** (an open row,
+quoted with no proof in this tree: excess `>= 2` forces an interior dip, so
+non-dipping ⇒ cheap) together with **L341(iv)**
 E-confinement. Every statement below is therefore *a fortiori*: the honest
 census is at least `B`.
 
@@ -288,7 +289,8 @@ saturation.)
 
 **Consequence for the route.** Leg (i) — "mint the gap-weighted per-level count
 cap by weighted summation of L341(iii)" — is **graved**. The walling brick is
-exact computation at the levels checked on tier-0 rows, not a prose judgment:
+exact computation at the levels checked on the tier-0 row L341 and the open
+row L535, not a prose judgment:
 L341(i)+(ii)+(iii)+(iv) with L535's D3 weld, plus L341's own capacity-crossing
 errata. Leg (ii) (L535's D3 weld) does not empty
 the high-chain class either: D3 constrains the excess, never the gap, and the
@@ -418,5 +420,5 @@ unconditional DIV closure.
 
 **Fences.** The recorded dead terrain beside the kill shell
 (forced_window_reduction) is not consumed or contradicted here; the
-L585 (stale) regular-variation fence stands as the prosecution check on any
+L585 (tier 1) regular-variation fence stands as the prosecution check on any
 weight-design shortcut attempted in place of the mint.

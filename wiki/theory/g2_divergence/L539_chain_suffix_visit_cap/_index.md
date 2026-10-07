@@ -6,7 +6,8 @@ desc: |
   channel by 2^{0.9501j+o(j)}, records that an O(j)-strength
   cross-run counting transplant is impossible, and records
   summable weighted mass on every remaining window class.
-  Author-recorded. Map: T / Syracuse odd points.
+  Open; no proof of any clause in this tree. Map: T / Syracuse
+  odd points.
 tags: []
 sources: []
 id: L539
@@ -28,13 +29,12 @@ statement: |
   superseded statement quoted, not a strengthening of it.
   [map: T; odd points in Syracuse form; blocks, runs, and
   corridor windows per L330/L341]
-status: proved
-tier: 0
+status: open
 depends_on:
   - L330
   - L341
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T19:52:19Z
+updated: 2026-10-07T22:11:43Z
 ---
 
 # theory/g2_divergence/L539_chain_suffix_visit_cap
@@ -63,8 +63,8 @@ Corollary T3a of
 is silently imported.
 
 **Clause-level reconciliation.** L565's superseded unconditional statement
-consumed this tier-0 filing of the chain-suffix visit cap as a financing
-input; the batch verification report that refuted it (L565's
+consumed this filing of the chain-suffix visit cap, an open row quoted with
+no proof in this tree, as a financing input; the batch verification report that refuted it (L565's
 `evidence/verify/report.md`) records that L539(c) merely quotes the
 every-other-window-class conclusion (defect G1), and the re-scoped L565
 consumes none of L536--L539.  Clause (c) above is the same corollary that
@@ -83,15 +83,20 @@ sign-blind summability calculation proves the visit cap.
 claim beside the KS-mass consumer whose superseded window-to-run closing
 chain cited the chain-suffix visit cap]].
 
-**Standing and provenance.** Recorded by its author; tier 0.  Clauses (a)
+**Standing and provenance.** Open: on 2026-10-07 the row was set to open,
+because the tree holds its statement and no proof of any of its clauses;
+the import cone does not supply one, L341(vi) itself being an analytic
+clause recorded at source standing and not re-derived in-tree.  What the
+tree does verify is recorded without inflating it: `evidence/main.py`
+certifies the exponent margin \(1-9501/10000=499/10000\) and the grouped
+geometric majorant of the \(O(j)\)-charged series, both conditional on
+the quoted cap; neither is a clause of the statement.  Clauses (a)
 and (b) are quoted from the
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
 door, which records the cap at author-recorded standing, and clause (c)
 from L565's superseded statement as its verification report restates it; no
-proof of the cap is filed in this repository, so the claim stands as an
-author-recorded premise.  L330 stands at tier 1 and L341 at tier 0;
-provisional standing therefore propagates even before the missing proof is
-considered.  The statement text was reworded to remove predecessor
+proof of the cap is filed in this repository.  L330 stands at tier 1 and
+L341 at tier 0.  The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no
 independent verification.  On 2026-10-07 the statement's glosses on L565 were
@@ -118,8 +123,8 @@ cap is filed here, and no part of kill(CARRY) is touched.
 
 - [x] The cap's three clauses, their exact import cone, the L565 recovery, and
   the sign-site are stated without claiming a proof this repository lacks.
-- [ ] Independent fresh-context adversarial verification of the chain-suffix
-  visit cap remains open; tier 0 is the only standing warranted by this tree.
+- [ ] Clauses (a)--(c) are open: no proof of the visit cap, the cross-run
+  impossibility or the window-class summability is filed in this repository.
 
 **Next:**
 

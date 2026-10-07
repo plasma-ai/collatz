@@ -86,9 +86,9 @@ statement: |
   q = 3, full extraction, both signs]
 status: proved
 tier: 0
-depends_on: [L245]
+depends_on: [L213, L216, L245]
 created: 2026-07-23T20:40:00Z
-updated: 2026-10-07T20:32:58Z
+updated: 2026-10-07T21:08:50Z
 ---
 
 # theory/wall/chains/L224_c2b_theorem_r6
@@ -195,7 +195,11 @@ attained, the prefix-cap-20 exactness gate — and the peel-method wording; thos
 rest at prose level on this page and its evidence. A citer who needs r = 6
 per-residue EQUALITY mu_-(6, E) = V(6, E mod 486) must therefore cite the prose
 leg, not the kernel. The area's live frontier — C2'b at r >= 7 — is this claim's
-open door.
+open door. On 2026-10-07 `depends_on` was completed from [L245] to [L213, L216,
+L245]: the proof's assembly consumes L213's Theorem S+ and Corollary B and L216's
+Theorems Dbar, Dnvh and D2 verbatim (_proof.md sections 0, 3 and 4), and both
+stand proved at tier 0, as this card does; L212 and L186 enter only through
+L245's Theorem X and Lemma Q, so their edges belong to L245.
 
 ## Roadmap
 

@@ -15,8 +15,11 @@ id: L125
 statement: |
   Setting: the cycle-equation rung lattice -- for odd-step count k,
   the RUNG-LATTICE FLOOR is D(k) = min_{n >= 1} |2^n - 3^k|,
-  attained at n*(k) = round(k log2 3); delta(k) margins and the
-  hunt-space parametrization are those of L120. THE RECORDED HUNT
+  attained at n*(k) in {floor(k log2 3), ceil(k log2 3)} (equal to
+  round(k log2 3) at the three named rungs, not in general: at
+  k = 6, n = 9 gives 217 and round(6 log2 3) = 10 gives 295);
+  delta(k) margins and the hunt-space parametrization are those of
+  L120. THE RECORDED HUNT
   (many-move delta-lattice hunt; an honest negative): at all three
   named rungs -- k = 971 (n* = 1539, D(k) a 1530-bit integer),
   k = 15601 (n* = 24727, D(k) a 24712-bit integer), and k = 190537
@@ -38,7 +41,7 @@ tier: 0
 depends_on:
   - L120
 created: 2026-07-24T12:40:00Z
-updated: 2026-10-07T20:17:34Z
+updated: 2026-10-07T20:45:47Z
 ---
 
 # theory/g0_cycles/L125_delta_lattice_hunt
@@ -103,7 +106,12 @@ remove predecessor identifiers and stale standing glosses; its
 mathematical content is unchanged (the text before rewording is
 this path's text as it stood on 2026-09-17, which is not retained).
 Consumers: L333 (N2 stratum), L154 (formalism 4), the wall
-chapter's four-formalism census.
+chapter's four-formalism census. On 2026-10-07 the statement's
+minimizer clause was corrected from "attained at n*(k) =
+round(k log2 3)" to "attained at n*(k) in {floor(k log2 3),
+ceil(k log2 3)}", the rounding holding at the three named rungs
+but not in general (direct computation: |2^9 - 3^6| = 217 <
+295 = |2^10 - 3^6|, as How to verify records).
 
 ## Roadmap
 

@@ -1,0 +1,7 @@
+  [ok] lift identity T^k(r + 2^k t) = T^k(r) + 3^o t, same word, on 3000 random lifts (k < 40, t < 2^60)
+  [ok] window map Z/2^(k+d) -> {0,1}^k x Z/2^d injective (so bijective) for every k, d with k + d <= 14
+  [ok] every class mod 2^M meets [2^(n-1), 2^n) iff M <= n - 1; for M > n - 1 a class has one member exactly when its least residue lies in the block (n = 2..16, M = 0..n+3)
+  [ok] anchor C_n: word 1^(n-1), odd endpoint on every lift, anchor depth exactly 1; mod 2^(n+e) lifts move the endpoint by 3^(n-1) 2^(e+1) (n = 2..64, e <= 20)
+  [ok] restricted reading holds: no class mod 2^M with M <= n - 1 guarantees an odd horizon endpoint on all its members (n = 2..12, every M)
+  [ok] the anchor family C_n is one residue class per scale, its member 2^n - 1 lies in the scale block at every scale (window k0 = n - 1), and every member has horizon endpoint depth >= 1: d = 1 with k0 + d = n (n = 2..64)
+ALL CHECKS PASS (6 checks)

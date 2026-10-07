@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T12:52:50Z
-updated: 2026-10-07T19:34:01Z
+updated: 2026-10-07T22:11:43Z
 ---
 
 # theory/g2_divergence/L416_ks_mass_closing_composite/_refutation
@@ -24,12 +24,13 @@ cap -- are not filed as claims in this corpus.
 That is a predicate about this repository's claim ledger, so one live
 counter-claim is enough to refute it. The corpus files all four:
 
-- The corridor entrance-band package is filed as [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]], at tier 0.
-- The corridor middle-band wedge kill is filed as [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]], at tier 0.
-- The far-band window cap is filed as [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]], at tier 0.
-- The chain-suffix visit cap is filed as [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]], at tier 0.
+- The corridor entrance-band package is filed as [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]], an open claim.
+- The corridor middle-band wedge kill is filed as [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]], an open claim.
+- The far-band window cap is filed as [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]], an open claim.
+- The chain-suffix visit cap is filed as [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]], an open claim.
 
-Every listed claim stands at tier 0. Therefore the predicate is false.
+Every listed claim has a live claim card, though all four are open rows,
+quoted with no proof in this tree. Therefore the predicate is false.
 
 ## Scope of the refutation
 

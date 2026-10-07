@@ -37,7 +37,7 @@ statement: |
   floor(g log2 3) + 2}, by the pin from below and cheapness from
   above. ANALYTIC CLAUSES (recorded at source standing, not
   re-derived in-tree): (v) certified Chernoff decay
-  N_j(g, cheap) <= 2^(2.768 + j - 0.07839 g) + 2^(4.768 + 1.50658 g)
+  N_j(g, cheap) <= 2^(2.768 + j - 0.07838 g) + 2^(4.768 + 1.50658 g)
   for g >= 8, including the certified entropy-drift constant
   log2 3 - 1.50658 >= 0.07838 bits per gap-step; (vi) COROLLARY
   T3a -- the mid band of cheap down-return gaps
@@ -69,7 +69,7 @@ depends_on:
   - L533
   - L534
 created: 2026-07-24T11:55:00Z
-updated: 2026-10-07T20:24:37Z
+updated: 2026-10-07T21:09:41Z
 ---
 
 # theory/g2_divergence/div/L341_spray_window_census
@@ -175,7 +175,12 @@ verifications THERE -- standing this tree records but cannot
 warrant. Recorded by the filing author (tier 0); the reading of
 (viii) is expressed through the in-tree claims L533/L534 and
 carries no warrant beyond their in-tree standing and this claim's
-own source-recorded clauses (v)-(vii).
+own source-recorded clauses (v)-(vii). On 2026-10-07 the
+statement's clause (v) first-term decay coefficient was corrected
+from 0.07839 to 0.07838, a weakening: 0.07839 exceeds the certified
+drift log2 3 - 1.50658 in [0.07838, 0.07839) that the clause itself
+names (the constants leg L8 of
+[evidence/verify/main.py](evidence/verify/main.py)).
 
 **Independent grading record (report pass; promotion blocked).**
 The commissioning manager graded the contract-complete report of

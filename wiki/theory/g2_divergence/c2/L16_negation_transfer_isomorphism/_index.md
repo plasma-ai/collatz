@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: [L15]
 created: 2026-07-23T20:40:00Z
-updated: 2026-10-07T19:41:22Z
+updated: 2026-10-07T21:09:48Z
 ---
 
 # theory/g2_divergence/c2/L16_negation_transfer_isomorphism
@@ -71,7 +71,8 @@ T_{-1} the ground truth is three pairwise disjoint backward trees
 up to x by the machinery of
 [[theory/g2_divergence/c2/L15_congruence_counting_class/_index|L15]] (whose
 certificates apply to every admissible base, either sign -- this is
-where the transported rate does real work). Negating residues pulls
+where the transported rate does real work) and, for the windowed
+figure, by L58's soundness theorem. Negating residues pulls
 the true tree-of-1 counting data of T_{-1} back to a perfectly valid
 model of the +1 axioms; in that model the tree of 1 misses at least
 two disjoint trees' worth of integers. So no derivation sound over the

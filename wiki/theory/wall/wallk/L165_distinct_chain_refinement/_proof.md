@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:27:09Z
-updated: 2026-07-23T22:27:09Z
+updated: 2026-10-07T20:46:08Z
 ---
 
 # Proof of L165 (distinct-chain window refinement)
@@ -130,11 +130,12 @@ v_2 (1 - 1/(9 v_1)) (1 - 1/(9 v_2)) >= 3 * (8/9) * (26/27)
 contradicting the bound. So v_2 = 1; then v_1 = S(1) = 1 = v_2:
 values repeat. Contradiction. QED (5).
 
-(The same two moves do not close depth 3 at q = 9: the bound forces
-v_3 = 1 or v_3 = 3 with tightly constrained interiors, but v_3 = 3
-survives the counting -- S(3) = 13, S(13) = 29, ... -- and the
-window there holds by computation, not by this argument. Depth >= 3
-at q = 9 is covered only by the searches at their fences.)
+(The same two moves close depth 3 at q = 9: v_3 >= 3 gives
+v_3 PROD_(j=1..3) (1 - 1/(9 v_j)) >= (26/9)(8/9)^2 = 1664/729 > 1,
+so v_3 = 1 and v_2 = S(1) = 1 repeats. They close every depth
+r <= 10 the same way, since (26/9)(8/9)^(r-1) > 1 there; the
+estimate drops below 1 from r = 11. Clause (5) states depth <= 2
+only.)
 
 ## 5. Why this cannot be pushed further as stated
 

@@ -56,8 +56,8 @@ statement: |
   fixed-K fibers are bounded intervals with exact endpoints per
   K <= 24 (c = 1/2: [2^(2K), 2^(2K+2) - 1]; c = 1:
   [2^K, 2^(K+1) - 1]; c = 2 short, some EMPTY), symbolic beyond
-  (x_max(K) < 2^((K+1)q/p), monotone), so no kill family recesses
-  inside a fixed-K fiber; by contrast the s2a fibers
+  (x_max(K) < 2^((K+1)q'/p') for c = p'/q', monotone), so no kill
+  family recesses inside a fixed-K fiber; by contrast the s2a fibers
   {x : nu2(x+1) = s} are UNBOUNDED residue classes and fixed-window
   recession families live INSIDE single fibers (fiber s = 0 alone
   carries L197's legs B, C, D) — why s2a dies through this axis and
@@ -66,7 +66,7 @@ status: proved
 tier: 0
 depends_on: [L196, L200, L195]
 created: 2026-07-24T03:40:00Z
-updated: 2026-10-07T20:06:53Z
+updated: 2026-10-07T20:39:11Z
 ---
 
 # theory/wall/wallb/d2_d3/L198_coupled_perk_sweep
@@ -174,7 +174,11 @@ statement's "(L301)" gloss was marked refuted as stated and pointed
 to its successor L558's part (ii), and its F-D2-1 provenance gloss
 was corrected to say the ruling's text is not held; the mathematics
 of the reviewed statement is unchanged. The proof page carries the
-F-3 correction of the c = 1/2 anchor formula to floor((t - 1)/2).
+F-3 correction of the c = 1/2 anchor formula to floor((t - 1)/2). On
+2026-10-07 the statement's supporting-data bound was corrected from
+x_max(K) < 2^((K+1)q/p) to x_max(K) < 2^((K+1)q'/p') for c = p'/q', the
+whole-row report's F-5 (the bare q collided with q = 3; L195 names the rate
+p'/q', as the proof page's supporting-data section already does).
 
 ## Roadmap
 

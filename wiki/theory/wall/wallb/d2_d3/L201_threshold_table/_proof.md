@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:43:14Z
 ---
 
 # theory/wall/wallb/d2_d3/L201_threshold_table/_proof
@@ -95,14 +95,16 @@ violates as soon as delta(x_0) > |alpha|*eps_C(x_0), which by E1 is
 certified by the rational comparison delta(x_0) >= |alpha|*2y_C(x_0).
 Witness-depth arithmetic: c_K = 3^K - 2^K < 3^K and x_0 >= 2^t - 1
 give y_C = c_K/(3^K x_0) < 1/x_0 <= 2^{1-t}. For
-t >= 4p^2 one has 2^{t/2} >= t^p (square both sides of
-2^{t/(2p)} >= t, true for t/(2p) >= log2 t, which holds at
-t >= 4p^2); for t >= 2*log2(8|alpha|/c) one has
-2^{t/2} >= 8|alpha|/c. Multiplying, 2^t >= (8|alpha|/c) t^p, i.e.
+t >= 4p^2 one has 2^{t/2} >= t^p (at p >= 1 raise both sides of
+2^{t/(2p)} >= t to the p-th power, true for t/(2p) >= log2 t, which
+holds at t >= 4p^2; at p = 0, t^p = 1 <= 2^{t/2} trivially); for
+t >= 2*log2(8|alpha|/c) one has 2^{t/2} >= 8|alpha|/c.
+Multiplying, 2^t >= (8|alpha|/c) t^p, i.e.
 c/t^p >= 8|alpha|*2^{-t} > |alpha|*2*2^{1-t} > |alpha|*2y_C. Hence
 every t >= max(4p^2, 2*log2(8|alpha|/c), K + m + 6) is a witness
-depth, and t(x_0) = t at the canonical member keeps the schedule
-evaluation exact. Witnesses persist: the comparison only improves
+depth: at the canonical member x_0 = 2^t - 1, t(x_0) = t - 1 <= t,
+so delta(x_0) = c/(t - 1)^p >= c/t^p and the comparison holds a
+fortiori. Witnesses persist: the comparison only improves
 with t (left side polynomial decay, right side exponential), which
 the evidence re-checks at t + 60 and at members past 2^180 for all
 100 committed grid cells — all CONTRADICTS.

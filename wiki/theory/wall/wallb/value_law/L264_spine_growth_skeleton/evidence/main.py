@@ -37,7 +37,8 @@ What this checks
     + D_r) replays realized and reduces back to the argmin.
 9.  Window stability: B values identical at the full and the
     10-smaller letter window on every doubly-windowed cell
-    (exactness evidence at r >= 3; the box PROVES r <= 2).
+    (a consistency check: the enumeration caps the total budget
+    at the window, so every tabulated B is exact at every r).
 10. MECHANISM PROBE (honest negative): the increment tables are
     exactly dB_5 = 4, 1, 1, 2, 3, 2 (c = +1), dB_11 = 4, 1, 2, 2,
     2, 1 and dB_43 = 2, 3, 1, 3, 2, 2 (c = -1) -- non-constant,
@@ -384,8 +385,8 @@ for c in (1, -1):
                 ws_ok &= Bs[r] == B[r]
 checker.check(
     f'window stability: B identical at e_max {E_WIN} vs '
-    f'{E_WIN - 10} on {n_ws} doubly-windowed cells (exactness '
-    'evidence at r >= 3; the box proves r <= 2)',
+    f'{E_WIN - 10} on {n_ws} doubly-windowed cells (a consistency '
+    'check; the budget-capped enumeration makes B exact)',
     ws_ok and n_ws >= (30 if QUICK else 60))
 
 # 10. mechanism probe: increment pins, honest negative

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-07-26T00:00:00Z
+updated: 2026-10-07T21:55:54Z
 ---
 
 # theory/g2_divergence/L541_saturation_ledger_and_dfa/_proof
@@ -16,9 +16,10 @@ updated: 2026-07-26T00:00:00Z
 
 ***
 
-Only clause (e) is proved here. Clauses (a)--(d) are relocated at recorded
-standing and carry the external warrant the claim's standing paragraph
-discloses; this page adds nothing to them.
+Only clause (e) is proved here, with the trailing-block equivalence of clause
+(c) in the next paragraph. Clause (a) is derived on the claim page, the bracket
+of (c) and clause (d) are proved by `evidence/main.py`, and the open part of
+the statement stays open; this page adds nothing to them.
 
 Notation as in the statement: for odd \(x\), \(L(x)\) is the binary length,
 \(s_2(x)\) the binary digit sum, \(Z(x)=L(x)-s_2(x)\) the number of binary

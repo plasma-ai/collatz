@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:41:07Z
-updated: 2026-09-18T22:10:39Z
+updated: 2026-10-07T22:08:35Z
 ---
 
 # theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence
@@ -18,13 +18,13 @@ updated: 2026-09-18T22:10:39Z
 
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/_index|verify/]]: Independent verification records for L330: refutation_review_2/,
-the graded review of the statement as repaired (verdict
-refutation-failed; grade PASS, the tier-1 acceptance the card cites);
-refutation_review/, the earlier graded review of the text
-before the (e) display repair (grade PASS conditional on that repair,
-made at its filing); and main.py, an earlier review's harness kept as a
-leg without a report (it confers no tier).
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/_index|verify/]]: Independent verification records for L330: refutation_review_3/, the
+graded review of the statement as corrected on 2026-10-07 (verdict
+refutation-failed; grade PASS, the tier-1 acceptance the card cites, in
+force after L325's promotion); refutation_review_2/, the graded review of
+the statement as it stood before that correction; refutation_review/, the
+graded review of the text before the (e) display repair; and main.py, an
+earlier review's harness kept as a leg without a report (no tier).
 
 ***
 

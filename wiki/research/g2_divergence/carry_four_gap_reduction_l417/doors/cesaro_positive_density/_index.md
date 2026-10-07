@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T21:03:27Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l417/doors/cesaro_positive_density
@@ -25,7 +25,7 @@ updated: 2026-10-07T21:03:27Z
 Cesaro saturation in the Kummer gauge (the two-gauge split quoted at
 author-recorded standing as
 [[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]](b),
-tier 0, with no proof of its Cesaro bound filed here and, per L566's
+in that card's open part, with no proof of its Cesaro bound filed here and, per L566's
 defect record, not warranted by L540--L542) -- an averaged statement.
 What the branch kill needs is positive density: the upgrade from
 Cesaro to a positive-density saturation statement is gap G1, the

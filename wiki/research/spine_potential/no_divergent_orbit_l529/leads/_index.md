@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:21:06Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads
@@ -191,8 +191,8 @@ the dichotomy's mint. Tier 0.
 the two weld shapes, the CARRY normal form, and finite-window
 realized-word counting. Constrained-prefix and tail-fed approaches
 remain open; the band-to-digit transfer supplies one tail-complexity
-mechanism. Tier 0, with L614's disputed routing corollaries carried
-with their recorded ungraded adverse verdict.
+mechanism. Tier 0, with L614's routing corollaries carried in their
+restated finite-prefix reading only.
 
 ***
 

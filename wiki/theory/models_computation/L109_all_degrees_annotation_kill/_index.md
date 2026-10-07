@@ -35,7 +35,7 @@ statement: |
   obstruction is witnessed by an explicit finite certificate: two
   q-rows times (T + 1) j-columns of two-ones words in a single
   signature cell and a single constant-k stratum, with
-  T = (d + 1)^2 columns sufficient a priori. Outside scope: richer
+  T = (d + 1)^2 sufficient a priori. Outside scope: richer
   inputs (bit positions, 2-adic digit functionals, s_p itself),
   single-parameter subfamilies (exactly polynomial along a fixed-q
   column), s_p mod M admitted into the signature, and
@@ -46,7 +46,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:45:00Z
-updated: 2026-10-07T20:14:08Z
+updated: 2026-10-07T20:39:10Z
 ---
 
 # theory/models_computation/L109_all_degrees_annotation_kill
@@ -175,8 +175,11 @@ stratum-crossing column is provably not affine — so the kill is not vacuously
 strong. The review confirmed depends_on [] against the proof text: the engine
 is fully self-carried. No report, grade or verification record of that pass is
 retained in this repository, so it warrants no tier, and the claim stands as
-author-recorded until a record is filed under `evidence/verify/`. An
-adversarial re-verification program (independent
+author-recorded until a record is filed under `evidence/verify/`. On
+2026-10-07 the statement's grid-size clause was corrected from
+"T = (d + 1)^2 columns sufficient" to "T = (d + 1)^2 sufficient": the
+grid has T + 1 columns (the proof's Step 0 and Witnesses, 2(T + 1) words).
+An adversarial re-verification program (independent
 certificate re-verification, engine re-derivation with uniformity probes on rigs
 beyond the three, and an honest existence search for representing families) is
 recorded at the

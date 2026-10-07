@@ -6,9 +6,10 @@ tags: []
 sources: []
 id: L723
 statement: |
-  Assume L620(C)'s independent geometric phase law: all h_i for
-  i>=0 and delta_j for j>=1 are independent and have probability
-  2^-k at each integer k>=1. Put q=2/3, D_0=0,
+  Assume L620(C)'s independent geometric phase law, read with
+  h_0=1+g for L620's delay g and h_i (i>=1) L620's inter-crossing
+  runs: all h_i for i>=0 and delta_j for j>=1 are independent and
+  have probability 2^-k at each integer k>=1. Put q=2/3, D_0=0,
   D_j=sum_(i=1)^j delta_i, E_j=sum_(i=0)^(j-1)h_i, and
   alpha_nu=sum_(j=0)^(nu-1)2^D_j(2^delta_(j+1)-1)q^E_(j+1).
   For every integer nu>=1, Pr[alpha_nu<=1] is at most
@@ -20,7 +21,7 @@ status: proved
 tier: 0
 depends_on: [L620]
 created: 2026-09-13T08:08:00Z
-updated: 2026-10-07T20:18:51Z
+updated: 2026-10-07T20:43:16Z
 ---
 
 # theory/g0_cycles/L723_conditional_alpha_survival_bound
@@ -44,7 +45,11 @@ is an implication from the independence hypothesis stated above; it does
 not establish that hypothesis. The [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/phase_scope|phase-scope argument]]
 explains the finite-coverage gap. L620's repaired-statement examination is
 separate evidence with its own exact subject and verdict; this theorem
-does not change that standing.
+does not change that standing. On 2026-10-07 the statement's premise
+was corrected from L620(C)'s law "for all h_i, i>=0" to that law read
+with h_0=1+g for L620's delay g, the identification L620's proof
+makes (E_1 = 1+g, E_(nu+1) = E_nu + h_nu; L620's proof page, notation
+paragraph and Lemma C), since L620(C) states the law of g, not of h_0.
 
 The [proof](_proof.md) fixes the definitions and implication scope.
 

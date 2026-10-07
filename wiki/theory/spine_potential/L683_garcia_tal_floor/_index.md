@@ -19,8 +19,7 @@ statement: |
   the statement the corpus's divergence chapters name FLOOR. No
   further consequence is part of this claim: the downstream sentence
   "hence kill(DIV) and kill(FD)" is dependency-held at L393(a) (the
-  L393 row is tier 0; clauses (a)+(b) carry a tier-1 fragment
-  warrant) and is asserted nowhere;
+  L393 row is tier 0) and is asserted nowhere;
   nothing here proves divergent orbits exist or decides
   L526/L527/L528/L529. The 3n-1 twin has no counterpart claim: the
   twin control in evidence is a finite computational control on the
@@ -29,7 +28,7 @@ status: proved
 tier: 0
 lean: Collatz.L683.claim
 created: 2026-07-30T08:29:27Z
-updated: 2026-10-07T20:20:47Z
+updated: 2026-10-07T21:45:18Z
 ---
 
 # theory/spine_potential/L683_garcia_tal_floor
@@ -78,9 +77,8 @@ grader or decider asserted the tier; the tier law has required all three
 since 2026-09-17, so the record warrants no tier 2. On 2026-09-17, after
 the audit, the statement text was reworded to remove predecessor
 identifiers and stale standing glosses and its parenthetical on L393(a)'s
-standing was restated from the row-level reading to the clause-level one,
-and the Scope section below was expanded to record L393(a)+(b)'s tier-1
-fragment warrant; the mathematical content is unchanged (see the
+standing was restated from the row-level reading to a clause-level one,
+and the Scope section below was expanded to match; the mathematical content is unchanged (see the
 verification record), the fidelity record of 2026-07-31 audited the
 earlier text, and any raise of this claim's tier audits the current
 statement text.
@@ -101,17 +99,16 @@ Conditional sparsity only: the claim quantifies over divergent positive
 T-orbits and is vacuously true if none exist. It kills no shell by itself.
 The identification of which L393 partition cells it empties is exactly the
 dependency-held sentence above, which this claim neither supplies nor
-assumes. That dependency's standing: L393(a)+(b) carry a tier-1 fragment
-warrant, the owner's grade on two independent fresh-context cycles cited by
-date in
-[[theory/g2_divergence/L393_exact_factorization/_index|L393's verification record]];
-the L393 row stays tier 0 because clauses (c)+(d) have no independent
-verification, and no whole-row promotion follows. The parenthetical in the
-statement records exactly this standing; it was updated from the row-level
-reading (tier 0, no whole-row independent verification) to the clause-level
-one with the mathematical content unchanged, and the `statement:` field
-remains the audited object of this claim's fidelity record (see the
-verification record). The consequence sentence itself remains outside this
+assumes. That dependency's standing: L393(a)+(b) survived two independent
+fresh-context cycles cited by date in
+[[theory/g2_divergence/L393_exact_factorization/_index|L393's verification record]],
+but neither cycle was graded, so they warrant no tier, and the L393 row is
+tier 0. The parenthetical in the statement records exactly this standing. It
+once credited clauses (a)+(b) with a tier-1 fragment warrant, a reading no
+grade supports, and now reads only that the L393 row is tier 0; the
+mathematical content is unchanged, and the `statement:` field remains the
+audited object of this claim's fidelity record (see the verification
+record). The consequence sentence itself remains outside this
 claim and is no
 claim card's statement: the DIV-face composition it names has no claim card
 of its own and is recorded on the research side

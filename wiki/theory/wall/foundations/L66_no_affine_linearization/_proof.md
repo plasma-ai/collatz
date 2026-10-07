@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:35:15Z
-updated: 2026-07-23T21:35:15Z
+updated: 2026-10-07T21:10:00Z
 ---
 
 # Proof of L66 (no affine linearization)
@@ -140,8 +140,10 @@ past contains infinitely many odd steps, at times s_1 > s_2 > ...
 (3b) to windows [-N, 0) pins y_0 mod 3^i for every i, and the
 congruences converge (the i-th term has v_3 = i - 1): the compatible
 fiber is the SINGLETON Phi(past) = sum_{i >= 1} 3^(i-1) 2^(-c_i) in
-Z_3. Checks: the all-odd past gives sum 3^(i-1) = 1/(1 - 3) = -1/2,
-the odd branch's fixed point; every phase of the -7 cycle (itinerary
+Z_3. Checks: the formal all-odd past (a check of the formula only; it
+is not admissible, since an odd step is always followed by an even one)
+gives sum 3^(i-1) = 1/(1 - 3) = -1/2, the odd branch's fixed point;
+every phase of the -7 cycle (itinerary
 (10010)^infinity) evaluates to the corresponding cycle value. If the
 past has only finitely many odd steps, the congruence chain stops at
 a finite level and the compatible set is one 3-adic cylinder --

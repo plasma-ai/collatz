@@ -70,16 +70,18 @@ statement: |
   q = 15 included), the c = -1 set is {q : q - 1 a 2-power} =
   {3, 5, 9, 17, ...}; note |1 - p_{q,c}|_2 = |q + c|_2 -- the
   loop letter is the 2-adic distance from the anchor to the pole
-  read as an exponent. GENERAL APPEND LAW: appending a trailing
-  letter to any INTO-1 word gives rho' = q rho + 2^E with v_0' =
-  v_0; the margin s = c transforms by s' = (q s + 1)/2^{v_2(q+c)}
-  and is a fixed point at every loop-admitting (q, c) precisely
-  because 2^{v_2(q+c)} = q + c there. At q = 3 -- and only at
-  q = 3 -- the margin map is the Collatz step itself ((3s+1)/2 at
-  c = -1, E-shift 1; (3s+1)/4 at c = +1, E-shift 2); interpretive
-  fence: on INTO-1 chains s = c identically, so the margin map is
-  only ever evaluated AT its fixed point -- the naming is
-  structural, not dynamical. LADDER DATA AT THE FENCE (q = 3,
+  read as an exponent. GENERAL APPEND LAW: at a loop-admitting
+  (q, c), appending the self-loop letter v_2(q + c) to any INTO-1
+  word gives rho' = q rho + 2^E with v_0' = v_0 (the rho transform
+  alone holds for any trailing letter); the margin s = c
+  transforms by s' = (q s + 1)/2^{v_2(q+c)} and is a fixed point
+  at every loop-admitting (q, c) precisely because 2^{v_2(q+c)} =
+  q + c there. At q = 3 -- and only at q = 3 -- the margin map is
+  the Collatz step itself ((3s+1)/2 at c = -1, E-shift 1; (3s+1)/4
+  at c = +1, E-shift 2); interpretive fence: on INTO-1 chains
+  s = c identically, so the margin map is only ever evaluated AT
+  its fixed point -- the naming is structural, not dynamical.
+  LADDER DATA AT THE FENCE (q = 3,
   r <= 5, E <= 16, letters <= 16): the <= direction mu_-(r+1,
   E+1) <= 3 mu_-(r, E) + 2^E (and mu_+ with E-shift 2) is PROVED
   on every pair by the append injection; equality (minima
@@ -95,7 +97,7 @@ status: proved
 tier: 0
 depends_on: [L234]
 created: 2026-07-23T21:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:43:41Z
 ---
 
 # theory/wall/chains/L233_congruence_skeleton_corner
@@ -205,6 +207,13 @@ check; the pole/point framing it reads in is
 doors: the full cokernel characterization (open), minima preservation
 on the ladder (open, with the 21/41 vs 9/34 split as first two-sided
 data), and source-side minimality beyond t <= 3 (open, not consumed).
+On 2026-10-07 the statement's general append law was corrected from
+v_0' = v_0 for any trailing letter to v_0' = v_0 for the self-loop
+letter v_2(q + c) at a loop-admitting (q, c), the rho transform alone
+holding for any letter (a weakening to what the proof's section 5
+argues; [[theory/wall/wallb/value_law/L253_margin_collatz_comparison/_index|L253]]
+statement (i) records the witness: at (3, +1) the word (2) appended
+with e = 8 starts from v_0' = 113).
 
 ## Roadmap
 

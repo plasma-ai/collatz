@@ -24,7 +24,7 @@ statement: |
   (5, 4), (85, 8), (341, 10), (5461, 14), (21845, 16) resp.
   (11, 5), (43, 7), (683, 11), (2731, 13), (43691, 17),
   (174763, 19); the excluded q-divisible preimages (backward
-  leaves) are 21, 1365 at c = +1 and 3, 171 at c = -1. The RAW
+  leaves) are 21, 1365 at c = +1 and 3, 171, 10923 at c = -1. The RAW
   spine budget B_u(r) is the min E over realized depth-r backward
   words into u; the LADDER-DEFINED budget B~_u(r) is the same min
   restricted to words whose beater image cell (r + 1, e_u + E)
@@ -57,11 +57,11 @@ statement: |
   removes a letter e >= 1. (4) P1 BOX COROLLARY (proved):
   composed P1 down-shifts (L254) reduce any realized word into
   the letter box [1, D_r]^r without raising E, so B_u(r) is
-  attained in the box; the box PROVES in-window exactness of the
-  tabulated B at r <= 2 (the box fits inside the window), while
-  at r >= 3 exactness is supported by window stability as
-  EVIDENCE, as labeled (B identical at e_max 34 vs 24 on every
-  doubly-windowed cell). (5) MECHANISM PROBE, HONEST NEGATIVE:
+  attained in the box; every tabulated B is exact at every r,
+  since the enumeration bounds the total budget by E_WIN and a
+  cheaper word would lie inside it (window stability, B
+  identical at e_max 34 vs 24 on every doubly-windowed cell, is
+  a consistency check). (5) MECHANISM PROBE, HONEST NEGATIVE:
   the increments dB_u(r) = B_u(r + 1) - B_u(r) are NOT eventually
   constant in-window -- they wobble in {1, 2, 3, 4} with no
   period visible at r <= 7 (u = 5, c = +1: 4, 1, 1, 2, 3, 2;
@@ -99,7 +99,7 @@ status: proved
 tier: 0
 depends_on: [L254, L243]
 created: 2026-07-24T00:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:43Z
 ---
 
 # theory/wall/wallb/value_law/L264_spine_growth_skeleton
@@ -108,11 +108,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/wallb/value_law/L264_spine_growth_skeleton/_proof|_proof]]: Proof of L264: the rung census with leaf exclusions, the
 prepend bijection behind the two-path B computation, the
-monotone floor lemma, the P1 box corollary with its r <= 2
-exactness fence, the frontier-law verification bookkeeping with
-rung-cutoff soundness, the entry-tie and parity-void
-arithmetic, and the honest-negative scoping of the mechanism
-probe.
+monotone floor lemma, the P1 box corollary with the exactness
+of the tabulated budgets, the frontier-law verification
+bookkeeping with rung-cutoff soundness, the entry-tie and
+parity-void arithmetic, and the honest-negative scoping of the
+mechanism probe.
 
 [[theory/wall/wallb/value_law/L264_spine_growth_skeleton/evidence/_index|evidence/]]: Machine evidence for L264: rung censuses with cutoff
 arithmetic, spot values and argmin replays, two-path B
@@ -203,7 +203,17 @@ value comparison, floor and prefix replays on every
 doubly-defined cell, box-minimality with shift-reduce round
 trips, window stability, the parity-void cell, both fresh-q legs
 including the widened window, and the negative control -- all in
-exact integer arithmetic. Recorded by its author.
+exact integer arithmetic. Recorded by its author. On 2026-10-07 the
+statement's c = -1 leaf list was corrected from 3, 171 to 3, 171,
+10923: f = 15 gives (2^15 + 1)/3 = 10923 = 3 x 3641, a q-divisible
+preimage inside e_u <= 19 (see [_proof.md](_proof.md) section 1); the
+rung list is unchanged. On 2026-10-07 statement (4) and the exactness
+fence of [_proof.md](_proof.md) section 4 were corrected: they had
+proved the tabulated B exact only at r <= 2 through the box and
+offered window stability as evidence at r >= 3, but the enumeration
+caps the total budget at E_WIN, so a word cheaper than a tabulated B
+lies inside the window and every tabulated B (and B~) is exact at
+every r; window stability is now a consistency check.
 
 ## Roadmap
 

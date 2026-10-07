@@ -3,9 +3,9 @@ name: theory/g2_divergence/div/L538_far_band_window_cap
 desc: |
   L538 (the far-band window cap): exact finite-range and
   corroborating j^4 caps beyond the recorded radius r(j)+1, with
-  analytic exponent about 0.9502j. Author-recorded, quoted from its
-  door page and L565's superseded statement. Map: T / Syracuse odd
-  points.
+  analytic exponent about 0.9502j. Open; author-recorded, quoted
+  from its door page and L565's superseded statement. Map: T /
+  Syracuse odd points.
 tags: []
 sources: []
 id: L538
@@ -40,14 +40,13 @@ statement: |
   independently certified up-window tail.
   [map: T; odd points in Syracuse form; blocks and windows per L341,
   with r(j) in the quoted far-band convention]
-status: proved
-tier: 0
+status: open
 depends_on:
   - L325
   - L341
   - L536
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T20:11:29Z
+updated: 2026-10-07T21:53:38Z
 ---
 
 # theory/g2_divergence/div/L538_far_band_window_cap
@@ -86,17 +85,21 @@ as a proof of the cap.
 block and window conventions named in the statement's map bracket (blocks and
 windows per L341)]].
 
-**Standing and provenance.** Recorded by its author; tier 0. The
-statement is quoted from the door page, which records only the cap's
+**Standing and provenance.** Open: on 2026-10-07 the row was set from
+proved at tier 0 to open, because the tree holds its statement and no
+proof of it; no fragment of it has been verified. The statement is
+quoted from the door page, which records only the cap's
 shape \(\sim2^{0.9502j}\), and from L565's superseded statement, which
 L565's page no longer carries; L565's verification report
 (`evidence/verify/report.md` under L565, Subject 1 checklist) quotes
 the finite range \(994\le j\le100000\). No proof of the cap is filed in
 this repository, and no independent adversarial pass has touched it
-here. The card records the statement, not a proof. A companion recorded
-judgment says the supply deficit is exponential rather than polynomial,
-making this cap near-sharp; that contextual judgment is not filed as a
-clause of L538.
+here. The card records the statement, not a proof. `evidence/main.py`
+proves exact arithmetic on the bare exponent and the rounded linear
+thresholds (see below), which proves no clause of this row. A
+companion recorded judgment says the supply deficit is exponential
+rather than polynomial, making this cap near-sharp; that contextual
+judgment is not filed as a clause of L538.
 The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no

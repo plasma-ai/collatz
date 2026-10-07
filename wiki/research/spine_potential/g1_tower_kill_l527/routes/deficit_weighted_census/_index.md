@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T17:50:00Z
-updated: 2026-10-07T20:50:15Z
+updated: 2026-10-07T22:14:24Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/deficit_weighted_census
@@ -55,10 +55,10 @@ identity), the deficit `δ_2(w, N) = N − bitlen(R_N)`.
    [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] + L30(ii) (tiers
    as filed, read live).** The horn's gap-1 face in tape coordinates:
    `R_N` is the least non-negative integer realizing the length-N
-   prefix, so the deficit is the seed-bitlength currency — exactly the
-   one supply-side currency
+   prefix, so the deficit is the seed-bitlength currency — one of the
+   exits from the finite-prefix class that
    [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]]
-   COROLLARY 2 leaves alive, and the one the finite-window exchange
+   COROLLARY 2 names, and the one the finite-window exchange
    rate ([[research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address/_index|integrality_sole_address]])
    proves uncashable at any finite window.
 

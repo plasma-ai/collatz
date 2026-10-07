@@ -48,8 +48,8 @@ statement: |
 
   Consequence. No nonempty finite parity-cylinder condition at an odd
   orbit point can force a new unread-tape bit: the prescribed word
-  begins three steps after the seed's last nonzero inverse-cylinder
-  bit.
+  begins three steps after tape exhaustion (time `2q`), four after the
+  seed's last nonzero inverse-cylinder bit `η_{2q−1}`.
 
   LEMMA A (the bank direction is positional). At any anchor hop,
   THEOREM U gives, exactly,
@@ -165,7 +165,7 @@ status: proved
 tier: 0
 depends_on: [L527, L577, L379, L326]
 created: 2026-07-30T05:50:00Z
-updated: 2026-10-07T20:21:18Z
+updated: 2026-10-07T21:08:29Z
 ---
 
 # theory/g1_tower/L600_post_tape_universality
@@ -286,7 +286,14 @@ conjugacy, lifting the exponent at 2 — and the inverse-cylinder
 construction is published in substance). The statement's SETTING
 gloss "L379, tier 1" records the standing L379 held until it was
 lowered on 2026-09-17; L379 has since returned to tier 1 on the
-record filed under its `evidence/verify/refutation_review/`.
+record filed under its `evidence/verify/refutation_review/`. On
+2026-10-07 the statement's THEOREM 1 Consequence was corrected from
+"begins three steps after the seed's last nonzero inverse-cylinder
+bit" to "begins three steps after tape exhaustion (time `2q`), four
+after the seed's last nonzero inverse-cylinder bit `η_{2q−1}`": the
+last nonzero bit is `η_{2q−1}` and the word starts at time `2q + 3`
+(THEOREM 1's first and third bullets; the bitlength count closing
+THEOREM 1's proof on [_proof.md](_proof.md)).
 
 ## Known consumers
 

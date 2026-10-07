@@ -71,9 +71,11 @@ statement: |
   certified supercritical rung, some rotation of the rung profile
   has defect count <= F0 + 2(L+1)^2/(h h') on [0, L) against
   W_gamma(n) = floor((n+1) beta + gamma) - floor(n beta + gamma),
-  with an absolute F0; if (R-b) holds, the same mechanism at
-  d <= F0 kills every W_gamma -- all intercepts, hence all orbit
-  tails -- at every scale served by availability. [map: T
+  with an absolute F0; if (R-b) holds, the same mechanism, with the
+  pin at the (R-b) count d = floor(F0 + 2(L+1)^2/(h h')), kills
+  every W_gamma -- all intercepts, hence all orbit tails -- at every
+  scale b0 for which some window length L satisfies 2^{L-d} >
+  (D 2^{b0} + c_max)^{d+1} (all window values <= 2^{b0}). [map: T
   (shortcut), orbits priced through parity words in the affine
   convention stated in-statement; the word-level clauses are exact
   integer combinatorics of the CF ladder of log2 3]
@@ -81,7 +83,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:05:00Z
-updated: 2026-10-07T20:31:13Z
+updated: 2026-10-07T21:08:39Z
 ---
 
 # theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem
@@ -216,7 +218,13 @@ door carries the availability residual (including the earlier
 irrationality-measure overclaim and its correction), and the
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_b_uniform_intercept_timing/_index|r_b_uniform_intercept_timing]]
 door carries the timing residual with its engineered intercept battery; together
-they are the exact price of closing the face in full.
+they are the exact price of closing the face in full. On 2026-10-07 the
+statement's (R-b) consequence was corrected from "the same mechanism at
+d <= F0 kills every W_gamma ... at every scale served by availability" to the
+pin at d = floor(F0 + 2(L+1)^2/(h h')) killing W_gamma at each scale b0 for
+which some window length L satisfies 2^{L-d} > (D 2^{b0} + c_max)^{d+1}, the
+defect count (R-b) supplies and the demand of L261's Theorem A as pinned in
+[_proof.md](_proof.md) section 3, which section 4 now derives.
 
 Author-recorded (tier 0): no independent verification record (subject date,
 paths, verdict, grade) is retained under `evidence/verify/`. This card describes

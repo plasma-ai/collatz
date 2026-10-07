@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T20:08:03Z
+updated: 2026-10-07T20:37:28Z
 ---
 
 # Proof of L102 (KL-profile transport and the exponent-complete wall)
@@ -180,21 +180,25 @@ over the unit-label roots, which is the set covered here.
 profile at bad-set density d0 as
 
     Theta_A(d0) := sup{theta : some class-A member with bad-set lower
-      density >= d0 satisfies KL(theta, c) at all its structural unit
-      roots, some c > 0},
+      density >= d0 satisfies KL(theta, c) in its F0-presentation at
+      all its structural unit roots, some c > 0},
 
-and the genuine profile Theta_gen := sup{theta : the genuine system
-satisfies KL(theta, c) at all 3-indivisible roots, some c > 0} (either
-sup may be a supremum only, not attained; both are about floors
-PROVABLE-OR-TRUE of the respective systems -- see the kind guard). Then
+for the fixed form F0 (for F0 = T the member's own map; for F0 = C the
+C-presentation of a member assembled from phi-conjugated copies of the
+genuine map, as S_W(m) is, never the member's own shortcut map), and
+the genuine profile Theta_gen := sup{theta : the genuine system
+satisfies KL(theta, c) in form F0 at all 3-indivisible roots, some
+c > 0} (either sup may be a supremum only, not attained; both are about
+floors PROVABLE-OR-TRUE of the respective systems -- see the kind
+guard). Then
 for every m >= 3, taking d0 = 1 - 1/(2m):
 
     Theta_A(1 - 1/(2m)) >= Theta_gen.
 
 *Proof.* S_W(m) has bad-set lower density >= 1 - 1/(2m) (L49, variant
-family) and by the Theorem inherits every KL(theta, c) the genuine
-system satisfies, at all structural unit roots, with positive
-constants. QED
+family) and by the Theorem its F0-presentation inherits every
+KL(theta, c) the genuine system satisfies in form F0, at all structural
+unit roots, with positive constants. QED
 
 Consequence: any exponent ever established for the genuine backward
 tree (at these quantifiers) is AUTOMATICALLY realized inside class A
@@ -208,7 +212,7 @@ uniform-theta floor KL(theta, c) at unit roots -- for ANY exponent
 theta in (0, 1], any constant, any K = 1 threshold, in either map
 form -- can distinguish the genuine system from class-A members with
 bad sets of lower density >= 1 - 1/(2m): every such input holds
-verbatim (same theta) in the witness. This upgrades any per-instance
+verbatim (same theta) in the witness's F0-presentation. This upgrades any per-instance
 observation at a fixed exponent to all exponents at once. Scope clause:
 the covariance is of the input CLASS {KL(theta, c) : c > 0} -- the
 transported constant degrades by (2m)^(-theta) resp. 3^(-theta), so a

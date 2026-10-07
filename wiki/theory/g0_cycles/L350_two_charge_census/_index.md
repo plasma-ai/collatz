@@ -7,8 +7,8 @@ desc: |
   number of closed balanced two-charge chains at the doubled cell
   (26,42) with denominators dividing q = 2^21 + 3^13 — every
   odd-representable T-multiplier is an enumerable cycle census;
-  same-sign censuses all-positive. Proved; map: exact (3x+d)-type
-  chains at the corner cell.
+  positive-charge censuses all-positive. Proved; map: exact
+  (3x+d)-type chains at the corner cell.
 tags: []
 sources: []
 id: L350
@@ -28,12 +28,13 @@ statement: |
   (the halving splits A|A at the charge boundary; load-bearing),
   counted per (z1, d') tuple with gcd(z1, d') = 1. Every
   odd-representable T-multiplier is an enumerable cycle census;
-  same-sign censuses are provably all-positive (the carry sum is
-  positive termwise at every rotation).
+  positive-charge censuses are provably all-positive and
+  negative-charge censuses all-negative (the carry sum has the
+  charges' sign termwise at every rotation).
   Realized at the corner cell (ensemble 125970 words): T(-1) = 34264
-  (charges (1,1); per-d' 149 -> 8, 991 -> 32, q -> 27102),
-  T(1) = 152482, T(-3) = 30101, T(3) = 30618, T(-9) = 27900,
-  T(9) = 26952, T(-13/3) = 35461 (charges (13,3)).
+  (charges (1,1); per-d' spot values 149 -> 8, 991 -> 32,
+  q -> 27102), T(1) = 152482, T(-3) = 30101, T(3) = 30618,
+  T(-9) = 27900, T(9) = 26952, T(-13/3) = 35461 (charges (13,3)).
   The word-sum floor with its equality case is not part of this
   claim: it is subsumed cell-generically by L371 (ii)/(v), recorded
   at RC-0's (U3) clause. [map: exact (3x+d)-type chains at the
@@ -42,7 +43,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T12:50:00Z
-updated: 2026-10-07T20:18:12Z
+updated: 2026-10-07T20:45:47Z
 ---
 
 # theory/g0_cycles/L350_two_charge_census
@@ -74,7 +75,7 @@ objects: a bump or dip of the pair statistic T at an odd multiplier
 IS the number of closed balanced two-charge chains — generalized
 (3x+d)-type cycles with two charges riding the divisors of
 q = 2^21 + 3^13 — at the doubled cell. The conversion is signed
-throughout (charges carry signs, same-sign censuses provably
+throughout (charges carry signs, positive-charge censuses provably
 all-positive, the chains are +1/-1-side objects at once), and it is
 exact bookkeeping, not a mean-value argument: every census is an
 enumerable set; the statistic is computed at all seven multipliers
@@ -116,6 +117,18 @@ independent adversarial pass. The statement text was reworded to
 remove predecessor identifiers and stale standing glosses; its
 mathematical content is unchanged (the text before rewording is this
 path's text as it stood on 2026-09-17, which is not retained).
+On 2026-10-07 the statement's sign clause was corrected from
+"same-sign censuses are provably all-positive" to "positive-charge
+censuses are provably all-positive and negative-charge censuses
+all-negative" ([_proof.md](_proof.md) sec. 5 proved it for
+alpha, beta > 0 only; with both charges negative every z_i is
+negative), and its (1,1) list from "per-d' 149 -> 8, 991 -> 32,
+q -> 27102" to "per-d' spot values ...", the values at three of
+the twelve divisors of q (summing to 27142 of T(-1) = 34264;
+_proof.md sec. 6). On 2026-10-07 the nonvanishing step of
+_proof.md sec. 2 was repaired: its reason "3 !| d'" fails when 3
+divides the charge (z_i = -d', gamma_i = 3), and nonvanishing now
+rests on 3 z_i + gamma_i d' = 2^{a_i} z_{i+1} with z_{i+1} odd.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the census half of a split RC-0 row: spectral pair

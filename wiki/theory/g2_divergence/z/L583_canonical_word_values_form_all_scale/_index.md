@@ -99,9 +99,10 @@ statement: |
   load-bearing, so THEOREM U and the (R-b) dissolution inherit
   L346's author-recorded standing): all mechanical words of a fixed
   irrational angle share
-  one factor set and are linearly recurrent, every factor of length
+  one factor set and are recurrent, every factor of length
   n with h_m <= n < h_{m+1} occurring in every window of length
-  n + h_{m+1} + h_m - 1 (Morse-Hedlund recurrence function). No new
+  n + h_{m+1} + h_m - 1 (Morse-Hedlund 1940 recurrence function,
+  (11.2)). No new
   technique is claimed: L346 THEOREM J3 already translates the
   window to an occurrence position for angles of positive drift;
   this is the same move at the edge angle beta composed with L261
@@ -195,7 +196,7 @@ depends_on:
   - L320
   - L346
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-07T19:41:20Z
+updated: 2026-10-07T21:32:36Z
 ---
 
 # theory/g2_divergence/z/L583_canonical_word_values_form_all_scale
@@ -214,7 +215,7 @@ the aggregate runner nonzero.
 ***
 
 Author-recorded (tier 0); every clause is a candidate proof. An independent
-post-repair whole-page adversarial cycle has run and returned
+post-repair whole-page adversarial cycle (frozen tree of 2026-07-31) returned
 refuted-as-stated on two independently sufficient defects: the exact
 entering-point evidence is non-exit-determining (leg 3 prints 67/490/24737
 but its pass predicate never compares them, and a mutation shifting all
@@ -253,12 +254,19 @@ reading in the adjudication record below recorded that the statement's
 phrase "linearly recurrent" overstates Morse-Hedlund 1940 (R(n, alpha)/n is
 bounded only for bounded partial quotients), while the exact recurrence
 window the proof consumes holds for every irrational alpha; the statement
-field is left as it stands, and the repair of that phrase is an open
-statement repair. On 2026-10-07 Theorem U's window-price display was
-corrected from "against 83 / 568 / 25780" (the plateau lengths L*) to
-"against 82 / 567 / 25779", the windows N = h + h' - 2 that the factor
-Lambda/N names, recomputed from the statement's definitions at the rungs
-(19,12), (84,53) and (1054,665) with h' = 65, 485, 24727.
+field was left as it stood, and the repair of that phrase was left open.
+On 2026-10-07 the statement's occurrence clause was corrected from "share
+one factor set and are linearly recurrent" to "share one factor set and
+are recurrent", with the window cited as "(Morse-Hedlund 1940 recurrence
+function, (11.2))": on page 33 of Morse-Hedlund 1940, (11.2) gives the
+exact window for every irrational alpha, while (11.3) bounds R(n, alpha)/n
+only when the partial quotients are bounded, so the correction drops an
+unsupported clause the proof never consumed. On 2026-10-07 Theorem U's
+window-price display was corrected from "against 83 / 568 / 25780" (the
+plateau lengths L*) to "against 82 / 567 / 25779", the windows
+N = h + h' - 2 that the factor Lambda/N names, recomputed from the
+statement's definitions at the rungs (19,12), (84,53) and (1054,665)
+with h' = 65, 485, 24727.
 
 Consumers and consequences of record:
 
@@ -325,13 +333,12 @@ python3 wiki/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/ev
 - [ ] Derive the least-serving-rung law (an overshoot bound across
   partial-quotient jumps) or record it unprovable at this window
   length; the per-rung fence sentence is unaffected.
-- [ ] Repair the statement's phrase "linearly recurrent", which the source
+- [x] Repair the statement's phrase "linearly recurrent", which the source
   reading of 2026-09-09 in the adjudication record below found to
   overstate Morse-Hedlund 1940 (R(n, alpha)/n is bounded only for
   bounded partial quotients), to the exact recurrence window the proof
-  consumes, which holds for every irrational alpha (the open statement
-  repair recorded in the standing paragraph above; a statement change
-  re-opens the row's verification).
+  consumes, which holds for every irrational alpha (repaired on
+  2026-10-07, as the standing paragraph above records).
 
 ## Remint provenance (of record)
 
@@ -348,7 +355,7 @@ independent verification of that precise statement. Author-recorded
 (tier 0) until that regrade.
 
 **Adjudication record (repair/regrade).** The occurrence/recurrence
-step in Theorem U is load-bearing, so L346 is now explicit in `depends_on`;
+step in Theorem U is load-bearing, so L346 is explicit in `depends_on`;
 the former omission flag is retired, without changing the row's tier-0
 standing. The aggregate runner and output directory already carry the L583
 identity. The defect-placement driver is only a deterministic seeded sample
@@ -356,14 +363,14 @@ of twelve placements, not complete enumeration; the universal pigeonhole
 argument is the displayed prose proof. The occurrence driver checks an
 occurrence **start** by `Lambda` and therefore machine-covers containment in
 `Lambda+N` letters; the length-`Lambda` universal containment is the imported
-L346 recurrence theorem, not a machine result. The exact-point leg now gates
+L346 recurrence theorem, not a machine result. The exact-point leg gates
 the filed third and fourth pairs rather than merely printing their booleans.
 The recurrence input behind that step is carded (Morse-Hedlund recurrence
 function: [[../library/morse_hedlund_1940_sturmian_trajectories/theorem_10_1|Theorem 10.1, (11.2)]];
 the shared factor set is
 [[../library/morse_hedlund_1940_sturmian_trajectories/theorem_3_7|Theorem 3.7]]; statements
 checked against the print, proofs not verified). The card records that the
-statement's "linearly recurrent" overstates the print: R(n, alpha)/n is
+statement's former "linearly recurrent" overstated the print: R(n, alpha)/n is
 bounded only for bounded partial quotients, and Corollary 11.1 of the 1940
 paper makes lim sup R(n, alpha)/(n log n) infinite for almost all alpha; the
 exact window consumed is correct for every irrational alpha, and the paper's

@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:56:02Z
-updated: 2026-10-07T20:03:08Z
+updated: 2026-10-07T20:38:14Z
 ---
 
 # L237 -- proof
@@ -70,11 +70,14 @@ conventions, fixed once:
   below is exact for the band form and an upper bound on the true
   firing floor (doors/sharper_per_m_ceiling records the re-pricing
   route).
-- **Equality is unreachable.** target(m) is irrational (delta is
+- **Equality is unreachable.** target(m) is irrational: delta is
   irrational since 2^a = 3^b has no solution in positive integers,
-  and 1.4784 is rational), so q_n >= target(m) and q_n > target(m)
-  agree; the same applies to every comparison of an integer against
-  target(m) or against X ln 2 / m below.
+  hence transcendental (Gelfond--Schneider 1934: were delta
+  algebraic, 2^delta = 3 would be transcendental), so delta^m is
+  transcendental, and 1.4784 is a nonzero rational. So
+  q_n >= target(m) and q_n > target(m) agree; the same applies to
+  every comparison of an integer against target(m), and, for integer
+  X >= 1, against X ln 2 / m below (ln 2 is irrational, section 2).
 
 ## 2. Structure lemma: closed form
 
@@ -287,8 +290,9 @@ hypothesis live inside L235's pin; Hercher's Theorem 23 is used only
 to call the m = 91 row redundant. The one classical input used
 directly on this page is the irrationality of ln 2 (Lambert 1761,
 via e^r irrational for rational r != 0) for the never-a-tie clause
--- and the irrationality of delta (elementary: 2^a != 3^b) for the
-equality-unreachable convention.
+-- and the transcendence of delta (Gelfond--Schneider 1934, with
+2^a != 3^b for its irrationality) for the equality-unreachable
+convention.
 
 The fence is L235's, inherited verbatim: at EVERY floor the map
 prices the all-upper word class only. No wedge cell (m, K, x_min) is

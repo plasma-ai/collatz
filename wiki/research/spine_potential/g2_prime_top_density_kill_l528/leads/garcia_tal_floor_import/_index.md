@@ -8,14 +8,14 @@ desc: |
   sealed independent six-rung verification (refutation-failed) and
   the commissioning grading. With L325(e) (tier 1) it empties the
   cofinally-tame side, no L393 clause consumed; through L393(a)
-  (tier 0; its card records the (a)+(b) fragment warrant) it yields
+  (tier 0; its (a)+(b) survived two ungraded cycles) it yields
   kill(FD).
 tags: []
 sources: []
 research_state: ready
 review_status: reviewed
 created: 2026-07-30T05:41:20Z
-updated: 2026-10-07T20:36:50Z
+updated: 2026-10-07T21:44:50Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import
@@ -119,12 +119,11 @@ ledger records that tier.
 - **kill(FD) through L393(a):** read through the four-cell factorization of
   [[theory/g2_divergence/L393_exact_factorization/_index|L393]](a), FLOOR also
   empties the (R_p -> infinity, divergent-sum) cell, which is kill(FD).
-  Clauses (a)+(b) of L393 carry a tier-1 fragment warrant, the owner's grade
-  on two independent fresh-context cycles cited by date on L393's card;
-  the L393 row stays tier 0 because clauses (c)+(d) have no independent
-  verification. The kill(FD) reading rests on L683 (tier 0) and clause (a)'s
-  fragment warrant, inherits that standing, and takes no tier from the L393
-  row; the sentence "hence kill(DIV) and kill(FD)" in L393(a)'s cell
+  Clauses (a)+(b) of L393 survived two independent fresh-context cycles
+  cited by date on L393's card, but neither cycle was graded, so they warrant
+  no tier; the L393 row is tier 0. The kill(FD) reading rests on L683 (tier
+  0) and clause (a)'s author-recorded partition logic, inherits that
+  standing, and takes no tier from the L393 row; the sentence "hence kill(DIV) and kill(FD)" in L393(a)'s cell
   vocabulary stays dependency-held there and must not be cited as a
   whole-row-verified consequence.
 
@@ -139,8 +138,8 @@ Conditional sparsity: nothing here proves divergent orbits exist or decides
 L527/L528/L529 or Collatz. At the four-cell ledger level, the import kills
 the divergent-sum cells directly, and — through L325(e), whose hypothesis it
 discharges — the cofinally-tame cells as well; the shell-level composition
-stated in L393(a)'s cell names rides L393(a) at its recorded standing (a
-tier-1 fragment warrant on a tier-0 row). It leaves the
+stated in L393(a)'s cell names rides L393(a) at its recorded standing
+(author-recorded, tier 0). It leaves the
 single surviving cell (`NT` with convergent reciprocal sum), H2's inventory,
 and the CARRY realization problem untouched. It does **not** leave every
 CARRY coordinate unconstrained: through

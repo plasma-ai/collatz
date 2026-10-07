@@ -37,7 +37,7 @@ depends_on:
   - L548
   - L568
 created: 2026-07-27T12:52:50Z
-updated: 2026-10-07T20:26:45Z
+updated: 2026-10-07T22:11:43Z
 ---
 
 # theory/g2_divergence/L567_deep_funnel_identification
@@ -107,7 +107,7 @@ statement, each with the audit's finding:
 | Unwarranted universality | L402's 100%-tail canonicalization and typing are source-only; finite word-determination checks do not prove them. |
 | Pricing as identity evidence | Density and aggregate-method prices constrain possible methods; they do not prove equality of objects. |
 | Evidence absence | The superseded statement had no own evidence tree for the central identity. |
-| Contract (e) | L402/L543/L544/L545 are tier 0 and were substantively consumed; L568 failed in the same verification batch. |
+| Contract (e) | L402/L543/L544 are tier 0 and L545 is open; all four were substantively consumed; L568 failed in the same verification batch. |
 
 **How to verify.** The depth-mantissa identity and the obstruction are
 elementary: read the proofs in the standing paragraph and re-derive them. The

@@ -108,9 +108,9 @@ statement: |
   evidence [map: T, q = 3]
 status: proved
 tier: 0
-depends_on: []
+depends_on: [L29, L241, L304]
 created: 2026-07-24T01:10:00Z
-updated: 2026-10-07T16:45:38Z
+updated: 2026-10-07T21:09:54Z
 ---
 
 # theory/wall/wallb/d1/L265_run_ledger
@@ -216,7 +216,10 @@ subcritical stretches are value-funded per the chain-ledger exchange
 rate (the headline alpha*(1/10) in (7/9, 4/5) reproduces from the
 rung certificates alone, replayed in evidence) and depth-starved per
 RL3a from the anchor; the two ledgers meet on the manufacture events
-RL1 names. The open faces are doors: the critical line and the
+RL1 names. On 2026-10-07 the `depends_on` field, which was empty, was
+completed with L304 (M1, the M3 anchor and AF(i)), L241 (OL0, W2(i)
+and OL2) and L29(i), which the proof consumes as the conventions above
+record. The open faces are doors: the critical line and the
 run-unbounded (F2) residue.
 
 ## Roadmap

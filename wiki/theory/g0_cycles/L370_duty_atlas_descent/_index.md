@@ -66,9 +66,9 @@ statement: |
   below 184 rides [H]/L119. [map: shortcut T]
 status: proved
 tier: 0
-depends_on: [L2, L119, L183, L228, L229, L230]
+depends_on: [L2, L119, L183, L228, L229, L230, L371]
 created: 2026-07-23T18:40:00Z
-updated: 2026-10-07T20:32:16Z
+updated: 2026-10-07T21:09:03Z
 ---
 
 # theory/g0_cycles/L370_duty_atlas_descent
@@ -151,9 +151,11 @@ width-test chain]],
 [[theory/g0_cycles/L228_w92_width_kill/_index|L228 reduces the m = 92 census
 to its unique corner cell]],
 [[theory/g0_cycles/L229_w92_window/_index|L229 identifies the surviving
-corner interval]], and
+corner interval]],
 [[theory/g0_cycles/L230_w92_closing_price/_index|L230 pins its inclusive
-upper endpoint and least closing floor]]. The
+upper endpoint and least closing floor]], and
+[[theory/g0_cycles/L371_t_equals_f/_index|L371's m >= 2 seal puts every
+92-cycle minimum above T, the window's lower end]]. The
 [[../library/hercher_2023_no_mcycles_91/_index|cycles shelf holds the Hercher source
 whose repaired ladder underlies this dependency chain]].
 
@@ -179,6 +181,12 @@ The stated theorem carries its pinned-record qualification in part (4); the
 atlas census itself remains a recorded machine output. Author-recorded (tier 0):
 no independent verification record (revision, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
+On 2026-10-07 the proof's section-4 lower end T of W92* was corrected from
+crediting L229 (whose window starts at 3.745000e21) to L371's m >= 2 seal
+(L371 statement part (v): S >= 3^K + 2^{K-2}, so x_min > T), and L371 was
+added to `depends_on`. On 2026-10-07 the proof's section-3 value m([2]^L) = 0 was
+corrected from citing Lemma M (stated only for words with both letter types)
+to the block-start rung definition (no letter 1 precedes any block).
 
 ## Roadmap
 

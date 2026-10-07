@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-02T23:10:00Z
-updated: 2026-10-02T23:11:24Z
+updated: 2026-10-07T22:03:53Z
 ---
 
 # theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/statement_comparison
@@ -38,7 +38,9 @@ of 2026-07-27 whose frozen subject is preserved under
 `evidence/assets/frozen_subject/`. Under the frozen-statement rule
 (`docs/verification.md`, Grading and claim standing) the reworded field was a
 new frozen subject until a blind comparison of the reviewed statement with the
-current one, graded by a distinct grader, established that the two are
+reworded one, graded by a distinct grader, established that the two are
 identical in meaning. The comparer's report and the grader's grade are filed
-here; the acceptance of 2026-07-27 therefore warrants the current statement,
-and the card's tier 1 rests on that acceptance together with this record.
+here; the acceptance of 2026-07-27 therefore warranted the statement as
+reworded on 2026-09-17, and the card's tier 1 rested on that acceptance
+together with this record until 2026-10-07, when a refutation review
+(`../refutation_review/`) refuted sentences that both statements share.

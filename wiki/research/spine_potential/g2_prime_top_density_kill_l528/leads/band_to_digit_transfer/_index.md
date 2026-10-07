@@ -15,7 +15,7 @@ research_state: ready
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-30T18:52:00Z
-updated: 2026-10-07T20:29:40Z
+updated: 2026-10-07T22:11:40Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer
@@ -1080,8 +1080,9 @@ The cheapest target is (E′): one parity bit per hop, certificate
 on every live corner word (the adversarial-hunt resistance datum is
 withdrawn as a search artifact — see the adaptive-stress note at
 (E′)). The standing fence:
-aggregate/Weyl machinery is walled for pointwise minima (L545(d)), so
-an equidistribution theorem does not discharge it; what is needed is
+aggregate/Weyl machinery is walled for pointwise minima (L545(d), an
+open row quoted with no proof in this tree), so an equidistribution
+theorem does not discharge it; what is needed is
 pointwise non-avoidance at a fixed small modulus on the adaptive
 class. Nothing on this page shortens the primary sketch — the
 instrument space is re-coordinatized, not the chain of reductions.
@@ -1171,7 +1172,8 @@ family through `3^53 > 2^84`; the band `|ρ_j − τ_j| < 1` of the greedy
 witness, an author-recorded proof on that page, read and found sound and
 recomputed exactly to depth 3000; and the rows L683, L325(e), L582(ii),
 L268(a), L440(c), L260(T1) and L545(d), consumed at their live ledger
-standing, which neither record read. Owed program maintenance, not executed by
+standing (L545 is an open row, quoted with no proof in this tree), which
+neither record read. Owed program maintenance, not executed by
 this review: `independent_audit.py` reads each driver's results file beside
 the drivers while `main.py` writes under `output/`, so the two should share
 one set of paths, and the "~3 min" in `main.py`'s docstring should follow the

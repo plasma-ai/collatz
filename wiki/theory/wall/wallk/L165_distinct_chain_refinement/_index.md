@@ -70,7 +70,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-10-07T20:18:12Z
+updated: 2026-10-07T20:46:08Z
 ---
 
 # theory/wall/wallk/L165_distinct_chain_refinement
@@ -172,7 +172,11 @@ exact degeneracy locus, the 2-power enumeration of the open set on [3, 31], the
 structural identity in exact rational arithmetic on an enumerated chain battery,
 the strictness lemma, the q = 9 depth-<=2 exclusion facts, and all four search
 legs with their loud counts (q = 3 cap count 0, q = 5 cap count 97010 reproduced
-exactly). The grade is the author's (tier 0).
+exactly). The grade is the author's (tier 0). On 2026-10-07 the proof's
+depth-3 remark at q = 9 (section 4) was corrected from "v_3 = 3 survives the
+counting" to "the same two moves close depth 3, and every depth r <= 10", since
+v_3 >= 3 gives the bound's product >= (26/9)(8/9)^2 = 1664/729 > 1; clause (5)
+is unchanged.
 
 ## Roadmap
 

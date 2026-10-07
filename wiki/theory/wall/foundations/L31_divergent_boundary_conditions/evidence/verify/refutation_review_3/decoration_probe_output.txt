@@ -1,0 +1,6 @@
+  [FAIL] leg 1: closed-form rho at every step and (i) bound, n0 <= 64 to 1 plus 6 steps
+  [FAIL] leg 1: floor-chain equality set is exactly {(2^m, m + 3j)} (15 points)
+  [ok] leg 1: envelope equality set is exactly {(1, 1)}
+mutant breaks tightness at (2^5, 5): True
+evidence check_tightness passes under mutant: True
+review leg 1 detects the mutant: True

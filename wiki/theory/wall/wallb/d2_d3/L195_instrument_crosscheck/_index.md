@@ -52,8 +52,9 @@ statement: |
   excluded by the same guard. Skipped windows are excluded, never
   asserted. Compared members reach 2^201, window lengths reach 64,
   and m lies in {0, 2, 4}. The instrument also agrees on 192
-  kill-family windows (3 t-values x 4 w-values x 4 families x 4
-  lengths, reaching window lengths to 182 and members to 2^230);
+  kill-family comparisons (3 t-values x 4 w-values x 4 families x 4
+  lengths; 156 distinct windows, the jump-x member being independent
+  of w; reaching window lengths to 182 and members to 2^230);
   the endpoint identity 2^k x_k = 3^o x_0 + cp is additionally
   asserted on every compared random window — an internal
   consistency check the canonical evaluator does not provide. This
@@ -71,7 +72,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T02:35:00Z
-updated: 2026-10-07T20:20:18Z
+updated: 2026-10-07T21:01:36Z
 ---
 
 # theory/wall/wallb/d2_d3/L195_instrument_crosscheck
@@ -155,7 +156,15 @@ the canonical evaluator from L167's evidence home at run time. Its
 window calculus is exact and its MT19937 corpus selector and
 conservative skip guard are disclosed above. Tier 0 as filed:
 authored here; independent verification of this narrowed whole
-statement belongs to the area manager.
+statement belongs to the area manager. On 2026-10-07 the statement's
+family-leg count was corrected from 192 kill-family windows to 192
+kill-family comparisons over 156 distinct windows (the jump-x member
+is built at one wt per t, independent of w), per the family-leg loop
+of evidence/main.py. On 2026-10-07 the proof's section 1 inductive
+step was corrected from tripling only the main term to cp_{j+1} =
+3 cp_j + 2^j, and its remark that cp >= 0 exactly when o is counted
+correctly was replaced by the uniqueness of o in the identity (an
+undercount leaves cp positive).
 
 ## Roadmap
 
@@ -190,3 +199,7 @@ is scoped to the window-data, schedule, and L3-symbolic calculations,
 and the float corpus selector is disclosed in-statement as
 deterministic and reproducible. Status stays proved, tier stays 0;
 the row is ready for regrade against the repaired statement.
+
+No report of this pass is retained in the tree, so the record names
+no UTC date of the examination and no paths it examined: it stands
+undated, and its verdict is carried here as author-recorded.

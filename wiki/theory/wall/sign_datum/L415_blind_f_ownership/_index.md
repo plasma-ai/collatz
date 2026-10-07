@@ -2,19 +2,19 @@
 name: theory/wall/sign_datum/L415_blind_f_ownership
 desc: |
   L415 (Blind_F ownership: model closure + smuggling discharge):
-  the model construction left open by L159's Prop 3 is closed at
-  Port_inf strength (deviant-exponential models, v2(3^N + 1)
-  cofinal in the model's own order), and the named gap's "visibly
-  does not smuggle" becomes checkable syntactic criteria discharged
-  per family in a 26-row table over F7/F2/F1/F4. Clauses (i)-(ii)
-  author-recorded; the forcing valuation law verified in-tree. Map:
-  per L159's setting.
+  the model construction left open by L159's Prop 3, recorded as
+  closed at Port_inf strength (deviant-exponential models,
+  v2(3^N + 1) cofinal in the model's own order), and the named gap's
+  "visibly does not smuggle" as checkable syntactic criteria
+  discharged per family in a 26-row table over F7/F2/F1/F4. Open;
+  (iii) is L159's R2. Map: per L159's setting.
 tags: []
 sources: []
 id: L415
 statement: |
-  Setting as in L159: the sign-datum fragment language; A0 = the
-  exponent quantifier available but no exponent-inventory
+  Setting as in L159: the sign-datum fragment language; A0 =
+  L159's A0 extended by the exponent quantifier, as L159's
+  prop3_below_induction door reads it, with no exponent-inventory
   induction; Blind_F = the committed sign-blind class data of the
   rowed families; Port_d(F) = the port package at generation depth
   d, Port_inf(F) = all depths; S_att(M_{3,+1}) the universal
@@ -41,14 +41,14 @@ statement: |
   (iii) STANDARD LAW (the forcing fact, exact): in the standard
   model, v2(3^N + 1) = 2 for N odd and 1 for N even -- bounded by
   2 -- so cofinal valuations as in (i) certify non-elementarity.
-  [map: fragment setting, families, and port packages per L159's
-  statement]
-status: proved
-tier: 0
+  [map: fragment setting per L159's statement and its
+  prop3_below_induction door; families F7, F2, F1, F4 as pinned in
+  L158 (V3); Blind_F and port packages per L146 clause (III)]
+status: open
 depends_on:
   - L159
 created: 2026-07-24T12:02:00Z
-updated: 2026-10-07T20:18:12Z
+updated: 2026-10-07T21:49:33Z
 ---
 
 # theory/wall/sign_datum/L415_blind_f_ownership
@@ -62,7 +62,7 @@ the two mod-8 congruences that prove it.
 
 ***
 
-**Significance.** This closes the named gap on the
+**Significance.** This records a closure of the named gap on the
 [[research/wall/sign_datum/sign_datum_fragment_entailment_l159/doors/prop3_below_induction/_index|prop3_below_induction]]
 door of [[theory/wall/sign_datum/L159_sign_datum_fragment_entailment/_index|L159]]: the
 door's compactness sketch needed (a) a model construction with valuations
@@ -72,7 +72,7 @@ strength, stronger than the door's "no finite d" conjecture -- and clause (ii)
 turns "visibly does not smuggle" into syntactic criteria a reader can check
 against the committed family data. The door's A0-row upgrade is the claim
 owner's call, not this filing's: this page records the closure at its honest
-grade (tier 0).
+grade (author-recorded).
 
 **Statement notes (fidelity).** Clauses (i) and (ii) are
 author-recorded: the three model constructions and the 26-row
@@ -96,24 +96,41 @@ as the filed Blind_F ownership, its disposition carried on this card:
 in-tree proof for the valuation law, author-recorded standing for the
 model closure and the smuggling discharge]].
 
-**Standing.** Clause (iii) proved (elementary, machine-checked
-in-tree); clauses (i)-(ii) author-recorded, their constructions and
-table not held here. Recorded by the filing author (tier 0); never
-promoted by its own filer. The statement text was reworded to
+**Standing.** Open: on 2026-10-07 the row was set to open, because
+the tree holds its statement and no proof of clauses (i) and (ii):
+the three deviant-exponential model constructions and the 26-row
+discharge table are author-recorded and not held in this
+repository. Clause (iii), the standard-model valuation law
+v2(3^N + 1) = 2 for N odd and 1 for N even, stands proved as
+L159's R2 (cap leg), whose proof is on L159; evidence/main.py
+re-verifies it exactly over N = 1..4000 (--full: 40000) and it is
+not this row's own content. The closure this row records remains
+the named gap of the prop3_below_induction door, and L159's A0
+verdict-table row stays conditional until the constructions and the
+table are held and checked here. Recorded by the filing author;
+never promoted by its own filer. The statement text was reworded to
 remove predecessor identifiers and stale standing glosses; its
 mathematical content is unchanged (the text before rewording is the
 text of this path as it stood on 2026-09-17; it is not retained).
-Consumers: the
-prop3_below_induction door's named-gap paragraph cites this claim;
-the A0 verdict-table row of L159 remains conditional until the
-claim owner reads this filing and rules.
+On 2026-10-07 the
+statement's A0 gloss was corrected from the exponent quantifier
+attributed to L159 to L159's A0 extended by the exponent quantifier
+as the prop3_below_induction door reads it (L159's statement,
+REFERENCE FRAGMENTS, has no quantifier over exponents; the door's
+proposition paragraph supplies the quantifier), and its map was
+corrected from families and port packages per L159's statement to
+the families as pinned in
+[[theory/wall/wallk/L158_two_adic_datum_entailed/_index|L158]] (V3)
+and Blind_F and port packages per
+[[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]]
+clause (III).
 
 ## Roadmap
 
 - [x] Clause (iii) proved in-tree (the elementary mod-8 valuation
-  law), machine evidence green in quick and full modes.
-- [x] Clauses (i)-(ii) author-recorded; tier 0, never promoted by
-  its own filer.
+  law, L159's R2), machine evidence green in quick and full modes.
+- [ ] Clauses (i)-(ii): open; the model constructions and the
+  discharge table are author-recorded and not held in this tree.
 - [x] The
   [[research/wall/sign_datum/blind_f_ownership_l415/doors/recorded_ideation_kills_sign/_index|recorded_ideation_kills_sign]]
   door walled: six recorded proposals (five killed, one parked), each with its

@@ -80,7 +80,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-07-24T02:30:00Z
-updated: 2026-10-07T19:40:28Z
+updated: 2026-10-07T22:12:09Z
 ---
 
 # theory/wall/wallb/d2_d3/L301_horizon_non_closure
@@ -91,7 +91,7 @@ updated: 2026-10-07T19:40:28Z
 form at the horizon window (anchor endpoint at depth exactly 1
 reading LTE data; both jumps absorbed; descent via the
 compound family), (ii) slope rows force alpha = 0 and the
-conditional cone, nonempty by interior point, (iii)
+conditional cone, nonempty by an exhibited point, (iii)
 non-closure via the depth-budget law: no class-realizable
 ray carries the deep jump reads at c = 1.
 
@@ -111,14 +111,15 @@ start (escape coordinate: fixed K, against the fixed-template kill
 L167), and the horizon schedule k(x) = floor(log2 x) is the door's only
 bar-passing shape: the shorter rational rates c < 1 die by a four-family
 Farkas argument (L196) and c > 1 is beyond every start's pinnable bit
-budget (L200). This claim is what "passing the bar" at the horizon
-consists of, and it is double-edged. On one edge, the kill does not
+budget (L200, which parks c > 1 and claims no kill there). This claim
+is what "passing the bar" at the horizon consists of, and it is
+double-edged. On one edge, the kill does not
 transport under the escape: alpha = 0 is forced and the remaining cone
 is nonempty (parts (i)-(ii), which survived as fragments), while the
 non-closure through class-realizable families, part (iii), is refuted
 as stated here and is carried by the successor
 [[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558]],
-whose part (iii) consumes L198 (tier 0) and L199 (tier 1). On the
+whose part (iii) consumes L198 and L199, both tier 0. On the
 other edge, the price of the escape is the whole Archimedean atom: growth
 pays the +k(L3 - 1) climb gain only by zeroing alpha, which leaves a
 pure 2-adic/congruence functional — and that surviving class is
@@ -181,7 +182,7 @@ passage imports L199's depth-budget law and L198's coupled per-K survival,
 and its consequence sentence imports L247's no-valid-member kill.
 All three stood at tier 0 at verdict filing, so they are unproved
 load-bearing premises under the pre-committed grading instrument; on the
-live ledger L199 stands at tier 1, and L198 and L247 at tier 0.
+live ledger L199, L198 and L247 all stand at tier 0.
 
 This is a proof-standing refutation: it is not a counterexample to
 the proposition.  Parts (i) and (ii)—the exact family responses,
@@ -199,6 +200,16 @@ the whole family D_{x-1}, D_{x+3} and D_{3x+1} vary with t (L558 part (i);
 this row's own proof extracts the row on t == 3 mod 4); and part (iii)'s
 "The s1 c = 1 class itself has NO valid member" holds only if the open
 supply hypothesis H_Fa holds (L247 statement, CONDITIONAL CONSEQUENCE).
+On 2026-10-07 the proof's closing paragraph was corrected to the same
+conditional reading and to cite L559 for the chain ledger in place of the
+refuted L246. On 2026-10-07 a third defect was noted and the text kept:
+part (ii)'s "(interior point exhibited)" holds only as "(a point
+exhibited)", since the point (0, 1, 0, -1, -1) of this row's proof,
+part (ii), has B1 = 0 and lies on the cone's face B1 = 0 (L558 part (ii)
+exhibits a relative-interior point, with B1 = 1). On 2026-10-07 the
+proof's part (iii) was corrected to define the jump-family members
+"with w >= 1" as x_0 = 2(2^t(2w + 1) - 1), the parameter of L196's
+family constructors, of which the JUMP_X1 family is w = 0.
 
 **Archive reading notes.** An earlier record of this claim listed its
 dependencies forward, at the chain rows L246-L248 that CONSUME it — an

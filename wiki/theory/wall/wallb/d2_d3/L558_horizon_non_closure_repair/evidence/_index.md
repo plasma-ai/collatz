@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T13:05:08Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:12:09Z
 ---
 
 # theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/evidence
@@ -87,7 +87,7 @@ it carries no weight without a fresh rerun.
 ## Scope
 
 The finite class checks support, but do not replace, the universal proof.
-Part (iii)'s use of L198 (tier 0) and L199 (tier 1) is a cited proof
+Part (iii)'s use of L198 and L199 (both tier 0) is a cited proof
 dependency, not a machine re-proof in this leg. The evidence asserts no
 validity of a concrete
 horizon certificate and no claim about sporadic deep-ending windows at

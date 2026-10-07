@@ -65,7 +65,7 @@ tier: 0
 lean: Collatz.L619.claim
 depends_on: [L2, L230, L370, L371]
 created: 2026-07-30T05:41:06Z
-updated: 2026-10-07T20:32:35Z
+updated: 2026-10-07T21:09:03Z
 ---
 
 # theory/g0_cycles/L619_corner_prefix_budget_exclusion
@@ -144,6 +144,11 @@ four basenames that exist under L618's `evidence/size_law_135/`
 evidence and are not comparable with the files the report read, and no
 `SHA256SUMS.txt` exists there. Pages the record names that moved on
 2026-09-04 are re-pointed in it at their current homes.
+
+**Standing.** On 2026-10-07 the proof's minimality residue step (section 4)
+was corrected from 3x+1 == 4 (mod 8) to 3x+1 == 0 (mod 4) for odd
+x == 1 (mod 4), since x == 5 (mod 8) gives 3x+1 == 0 (mod 8); the step needs
+only 4 | 3x+1, and clause (ii) is unchanged.
 
 **Roadmap.**
 

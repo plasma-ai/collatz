@@ -155,15 +155,18 @@ statement: |
   Case A the pairing is automatic; only gap-rich Case B words can
   approach the three-quarter boundary.
   (iv) WORD-SIDE SUFFICIENT CONDITION (the reduction). At a
-  run-opening mismatch row, if both word envelopes sit below a
-  quarter of the cut B_j = 3*2^(beta_j-2), i.e.
+  run-opening mismatch row on an agreed prefix (a first event), if
+  both word envelopes sit below a quarter of the cut
+  B_j = 3*2^(beta_j-2), i.e.
   zeta_j < 3*2^(beta_j-4)  and  zeta'_j 2^(-e_j) < 3*2^(beta_j-4),
   then (ii) holds and the mismatch pairs. Indeed T3 gives
   D_j < |eta_j| on both arms and L644(I) gives
   |eta_j| <= max(zeta_j, zeta'_j 2^(-e_j)) on the agreed prefix,
-  while (ii) needs exactly D_j < B_j/4. The condition is stated in
-  word data alone — no head, no state — and holds at every
-  run-opening row of the swept corpus, the worst base ratio being
+  while (ii) needs exactly D_j < B_j/4. At a later run-opening row
+  L644(I) is not proved, so there the implication is swept-corpus
+  evidence only. The condition is stated in word data alone — no
+  head, no state — and holds at every run-opening row of the swept
+  corpus, the worst base ratio being
   zeta_j/(B_j/4) = 0.9734: it is a SHARP condition, and a proof of
   zeta_j < B_j/2 would not suffice.
   (T9, the corrected head-free clause.) sigma_j is exponent data,
@@ -224,7 +227,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-30T11:30:29Z
-updated: 2026-10-07T20:20:18Z
+updated: 2026-10-07T21:01:36Z
 ---
 
 # theory/wall/wallb/d2_d3/L645_drift_threshold
@@ -256,7 +259,29 @@ arithmetic throughout, no analytic input — pending fresh-context
 adversarial verification. The lemma is the fence instrument of
 [[research/wall/wallb/d2_d3/shallow_chain_kill_l247/doors/margin_events/_index|margin_events]]
 (L247's F-a door): it turns "when can the 4^l-bumped itineraries
-diverge" into exact word conditions.
+diverge" into exact word conditions. On 2026-10-07 the statement's
+T8'(iv) scope was corrected from "at a run-opening mismatch row" to
+"at a run-opening mismatch row on an agreed prefix (a first event)",
+later openers stated as swept-corpus evidence, because its proof
+consumes L644(I), which L644 proves only along an agreed itinerary;
+the clause is weakened. T8'(iv) stands author-recorded in both
+forms: no audit of the clause is retained in the tree.
+On 2026-10-07 the proof's T2 step was
+corrected from the undefined "+ delta_j" to "+ 2^(e_j) eta_j", and
+its T6 display from sum (2/3)^(k+1) (which sums to
+2(1 - (2/3)^j)) to sum 2^k/3^(k+1), the G_k = 0 terms of T5, which
+sum to the stated 1 - (2/3)^j. On 2026-10-07 the Roadmap's claim
+that proving the opener inequality gives even run lengths and T9
+unconditionally was corrected: it pairs only a run's opening row,
+and a run of length 3 or more needs the pairing at its third row
+too. On 2026-10-07 this row's consumption of
+[[theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1/_index|L644]](I)
+(tier 0, author-recorded) was made explicit: T5's negative-arm
+identity zeta'_J 2^(-e_J) - zeta_J = -eta_J and T8'(iv)'s bound
+|eta_j| <= max(zeta_j, zeta'_j 2^(-e_j)) take it as a premise on the
+agreed prefix. The premise is recorded here and not in `depends_on`,
+because L644 already depends on this row and the edge would close a
+cycle.
 
 INDEPENDENT ADJUDICATION. The former all-epoch T1 and strict two-sided
 T4 were refuted-as-stated by a batch fresh-context verification at the
@@ -346,10 +371,13 @@ python3 wiki/theory/wall/wallb/d2_d3/L645_drift_threshold/evidence/event_pair_ma
   T5 exact scope; repaired T6; the event-pair clauses T7-T9 recorded
   with proofs; extended exact machine leg green (535150 transitions,
   963 mismatch rows, 534678 head-free matches).
-- [ ] OPEN, reduced to one word-side inequality: prove
-  T8'(iv)'s hypothesis at run-opening rows — zeta_j < B_j/4 and
-  zeta'_j 2^(-e_j) < B_j/4. That gives even run lengths and hence T9
-  unconditionally. Inside Case A (zeta_j < 2) it is immediate. The
+- [ ] OPEN, the word-side opener inequality: prove T8'(iv)'s
+  hypothesis at run-opening rows — zeta_j < B_j/4 and
+  zeta'_j 2^(-e_j) < B_j/4. That pairs each run's opening row; even
+  run lengths, and hence T9 unconditionally, also need the pairing
+  at every odd-position row of a run (the third, the fifth, ...)
+  and L644(I) at openers past the first event. Inside Case A
+  (zeta_j < 2) it is immediate. The
   crude route zeta_j < 2^(S_j) (equivalently 2^(beta_j+D_j-b)) is
   PROVED but too weak: it fires at only 26 of 303 first-event
   openers because D_j outruns b; sharpening it needs a prefix-wise

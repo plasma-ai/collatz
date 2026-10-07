@@ -61,9 +61,9 @@ statement: |
   for every j = 2..16, and at every (j, m) with 3 <= j <= 16,
   m <= 20; at j = 2 the cut chain dies in the image gap at level 1
   (19/3 lies in [25/4, 13/2)), so p_2(m) = 3 for all m >= 2.
-  Against the multiplicative subword count W(m) ~ (4/3)^m,
-  p_j(m) = m+1 wins from m = 5 on (W(5) = 7 > 6), by an
-  exponential margin in the hover regime. (c) UNIVERSAL
+  Against the multiplicative subword count W(m) <= 2 (4/3)^m
+  (L329(c)), p_j(m) = m+1 wins from m = 5 on (W(5) = 7 > 6), by
+  an exponential margin in the hover regime. (c) UNIVERSAL
   SUBADDITIVE RUN-COUNT LAW: for every j >= 2 and L >= 2,
   #{odd x in B_j : dwell_j(x) >= L} <= 2^{j-E_min(L)} + L. Orbit
   form (corollary, via distinct entries of distinct j-runs on
@@ -129,7 +129,7 @@ depends_on:
   - L329
   - L330
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T20:27:38Z
+updated: 2026-10-07T22:04:21Z
 ---
 
 # theory/g2_divergence/div/L335_circle_pinning_run_count_law
@@ -253,115 +253,88 @@ statement retained as refutation_review_2/, and records that the floor
 lane's kernel law L348 proves the Sturmian complexity bound in integers
 only, eliminating the circle-pinning machinery from the law]].
 
-**Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
-with the declared (f) repair named in the statement notes; the statement
-otherwise matches the registry row of record for L335 with its riders kept.
-Tier 1 on a filed record: the whole statement field with its scope paragraph
-("What this claim does NOT assert"), `_proof.md`, `evidence/_index.md` and
-`evidence/main.py` as of 2026-09-18T23:06:10Z -- the text as repaired at the
-landing of 2026-09-18T14:25:53Z, unchanged since -- survived an independent
-fresh-context refutation-charge whole-claim review (reviewer: fresh-context
-session, Claude Fable 5.1; `report.md`; thirteen attacks and five planted
-controls; verdict **refutation-failed**), graded **PASS** with tier 1 asserted
-by a separately spawned fresh-context grader (Claude Fable 5.1; `grade.md`),
-distinct from author and reviewer: "Tier asserted: 1, for the statement field
-of L335 as frozen on 2026-09-18T23:06:10Z, with clause (g) carried as labelled
-exploratory text and not certified. This grade is the acceptance; the card
-cites it and asserts no tier of its own." The record -- report, grade, the
-reviewer's two legs with their recorded outputs, the five planted controls as
-unified diffs with their outputs, and the grader's spot-check program with its
-output -- is retained under
-[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]],
-whose filing page names the subject by date and paths, the reviewer and the
-grader by role and model, the grade's five conditions and how each is met, the
-dependency rows as read and as live, the rerun line and exit code of each leg,
-the disclosed exposure with the grader's ruling, and the filing edits; this
-card records the tier citing that grade and report and asserts none of its
-own, and the filing supplies none. What the acceptance covers: clauses (a)-(f),
-the GUARD and the FENCES as theorem content; clause (g) (ROUTE LEDGER,
-EXPLORATORY) is carried under its own label and is not certified -- the grade:
-"this acceptance certifies clauses (a)-(f), the GUARD and the FENCES as
-theorem content; clause (g) is carried under its own label and is not
-certified by it" -- and its placement stays a Roadmap decision, since moving
-it would change the frozen text. The review re-derived (a)-(f) clause by clause
-with the three weakest steps ((b) arc constancy, (c) the arc count with Lemma
-T, (e) the Abel summation and tails) and the comparison algebra; reproduced (b)
-by forward refinement of the two-cell partition, a route structurally
-different from the author's backward chain, on the whole stated census range,
-with a periodicity and chain-death scan to j = 60 and 400 pullbacks; ran an
-exhaustive dwell census to j = 20 with its own dwell function for (c), (d) and
-(e) at every admissible L_0; checked the comparison grid to j, L <= 400 with
-the all-j algebra, L*(j) to 10^5, the tails and displays in exact rationals,
-the (f) certificates, six convergent orbits and the definition of dwell_j; and
-reran the author evidence in both modes (20 checks, exit 0) with five planted
-controls (one passes, Finding 6; three fail their legs; one crashes before any
-verdict). The grader re-derived the two load-bearing steps, reran the author
-evidence and both legs, ran its own arc-by-arc program exercising the (c)
-mechanism (j = 2..14; tightest ratio 0.443...) and a third route to (b), and
-recomputed every display constant. Eight findings, none load-bearing, none
-applied, recorded on the record page and as a Roadmap item here: the
-SHARPNESS census quoted rather than recomputed by `evidence/main.py` (true on
-its whole range by the reviewer's leg), the unproved forcing sentence inside
-clause (g), the word "exactly" in (b) outrunning the containment the proof
-shows, the undeclared L327 citation, dwell_j possibly infinite in an open edge
-case the clauses tolerate, two census legs with no failing input on their
-range, the overloaded H_j and the undeclared `typer` dependency. The current
-statement field, scope paragraph, [_proof.md](_proof.md), `evidence/_index.md`
-(outside its `verify/` row) and `evidence/main.py` are the reviewed text of
-2026-09-18T23:06:10Z: since that date this folder has changed only in this
-card's `tier:` line, `updated:` stamp, Standing, Roadmap, one retitled
-paragraph heading and one phrase in that paragraph, the description and
-standing prose of `evidence/verify/_index.md`, the earlier record page's
-description, `updated:` stamp, one citation sentence and one pointer
-sentence, the generated `verify/` row and `updated:` stamp of
-`evidence/_index.md`, the added record, and the leaf-page delimiter carried
-into `_proof.md` on 2026-10-01; any edit to the statement field, the placement
-of (g) included, is a new frozen subject under the frozen-statement rule
-(`docs/verification.md`, Grading and claim standing) needing its own review,
-disclosed here when made. The premises: L329 and L325 are consumed as the
-record reads them (L329(a), (b) and Lemma T in (a)(iv) and (c), the no-11 step
-resting on the pointwise fact L329(b)'s own parenthetical states, as the grader
-notes, with W and its recurrence in the comparison; L325(a) in the orbit
-corollary and (f), L325(c)(5) as the occupancy currency) and read proved, tier
-1, no stale mark in the live ledger (`wiki/standing.md` as of 2026-09-19 and
-as of 2026-10-07), their records retained under
-[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/_index|L329's refutation_review/]]
-and
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/_index|L325's refutation_review/]];
-L330 is declared in `depends_on` and only compared ((f)'s
-"supersedes-by-improvement L330(e), which remains true" and "widening
-L330(e)'s beta < 18/25"), consumed by no proof step, its tier-1 record under
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_2/_index|L330's refutation_review_2/]];
-L327 (tier 0) is a limitation citation only (the FENCES, the proof's Remark,
-the uncited 2^j/3 + 3 figure of Display 2), consumed by no proof step; L93 is
-context only. The acceptance rests on L329 and L325 at tier 1 with no stale
-mark, and the grade is written conditional on the premise rows (its condition
-1); under `docs/verification.md`, Grading and claim standing, if a
-load-bearing premise later falls to tier 0 for want of a retained record
-rather than by refutation, the acceptance stays in force and this card
-discloses the premise's live standing, the grade being governed by its
-condition; a refutation of L329 or L325 would make L335 stale; L330's and
-L327's standing do not bear on the acceptance. The reviewer disclosed one
-exposure -- the assignment note quoted the statement fields of L327 and L93,
-marked as undeclared citations -- and the grade ruled it immaterial by the
-content test (both are cited in the frozen statement itself; nothing in the
-report could only have come from the quotations; no attack direction follows
-from them); the record page carries the ruling in full. The earlier graded
-review is retained under
+**Standing.** Proved by the self-contained argument in [_proof.md](_proof.md).
+Tier 1 on a filed record: the `statement:` field, [_proof.md](_proof.md) and
+`evidence/main.py` as frozen on 2026-10-07, after the statement repair of
+2026-10-07T21:09:10Z, survived an independent refutation-charge whole-claim
+review (reviewer: fresh-context reviewer, Claude Opus 5.5; `report.md`; four
+legs; verdict **refutation-failed**; six findings, F1 major, none a disproof),
+graded **PASS** with tier 1 asserted by a separately spawned fresh-context
+grader (Claude Opus 5.5; `grade.md`), distinct from author and reviewer: "Tier
+asserted: 1, for the statement field of L335 as frozen on 2026-10-07, under
+the conditions below." The record is retained under
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_3/_index|evidence/verify/refutation_review_3/]];
+this card records the tier citing that grade and report and asserts none of
+its own. The reviewer wrote the report during the blind cycle and returned it
+as text, and the commissioner filed it verbatim on 2026-10-07T21:38Z, before
+the grade, which rules that this filing meets the contract. What the
+acceptance covers: clauses (a)-(f) as theorem content; the GUARD; the FENCES
+in their literal reading; and the SHARPNESS rider of (b) as a measured-range
+datum, true on its stated range by the record's leg A rather than by
+`evidence/main.py`, whose check 2 cannot fail and which quotes the range
+instead of recomputing it (Findings F3 and F4). Clause (g) (ROUTE LEDGER,
+EXPLORATORY) is carried under its own label and is not certified. The
+claim's own (d) yields, by the suffix argument of Finding F1 (the i-th point
+of a run of finite dwell D has dwell D - i, and these points are distinct),
+dwell_j(x) <= 2 L*(j) - 1 for every odd x in B_j of finite dwell, and on a
+divergent orbit an unconditional hover-mass bound sum_j L*(j)^2 2^{-j} plus a
+finite prefix. So the FENCES sentence "no dwell cap of any shape is proved
+here", the closing sentence of (f) and (g)'s hover sentence are certified only
+in their literal readings, never as asserting that the hover channel stays
+open; any correction to those sentences changes the `statement:` field and is
+a new frozen subject; and the cap is a new claim needing its own
+verification, which this record does not certify (it is stated as clause (a)
+of
+[[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]], a separate
+claim with its own standing). L327 (tier 0) is a limitation citation only
+(the FENCES parenthetical and the proof's closing Remark), ruled not
+consumed: the fence holds directly, since (c) constrains only L >= 2. L330 is
+only compared ((f)'s "supersedes-by-improvement L330(e), which remains true",
+which follows from (f) itself, and "widening L330(e)'s beta < 18/25"),
+consumed by no proof step, and its standing does not bear on the acceptance.
+L93 is context only. The premises: L329 (the setting, (a), (b) and Lemma T
+with W and its recurrence in (c)) and L325(a) are load-bearing and read
+proved, tier 1, no stale mark in `wiki/standing.md` on 2026-10-07. L325's
+statement was repaired on 2026-10-07 in clause (c) only, so its tier for the
+repaired text rests on its fresh review, whose
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_2/grade|grade]],
+filed on 2026-10-07T21:44:01Z, is PASS with tier 1 asserted. The acceptance
+here is conditional on that grade (the grade's condition 1): L325 is accepted
+first, then L335. Were L325's grade VOID or without a tier, this acceptance
+would be held until L325 regained tier 1 on a valid record; a refutation or
+failed proof of L325(a) or of any L329 clause consumed here would make L335
+stale. The reviewer disclosed two exposures -- a directory listing that showed
+the file names, not the contents, of the earlier records under
+`evidence/verify/`, and L335's own row (proved, tier 1), printed by a search
+of `wiki/standing.md` for the premises -- and the grade ruled both immaterial
+by the content test (nothing in the report could only have come from them,
+and the main attack F1 uses no evidence material); the record page carries
+the ruling. The current statement field, [_proof.md](_proof.md) and
+`evidence/main.py` are the reviewed text of 2026-10-07; since the freeze this
+folder has changed only in this card's `updated:` stamp, Standing and
+Roadmap, the description and standing prose of `evidence/verify/_index.md`,
+and the added record. The earlier graded review under
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]]
+(subject as of 2026-09-18T23:06:10Z; reviewer and grader fresh-context
+sessions, Claude Fable 5.1; verdict refutation-failed; grade PASS, tier 1
+asserted, clause (g) uncertified; eight findings, none load-bearing, whose
+open items stand on the Roadmap) warranted the statement as it stood before
+2026-10-07, and it does not warrant the corrected statement. On 2026-10-07
+the statement's (b) comparison clause was corrected from "W(m) ~ (4/3)^m" to
+"W(m) <= 2 (4/3)^m (L329(c))", the bound L329(c) states: by L329(c)'s
+recurrence W(m) = W(m-2) + W(m-3), W grows like rho^m with rho ~ 1.3247 the
+real root of x^3 = x + 1, not like (4/3)^m; the comparison m + 1 < W(m) from
+m = 5 on is unchanged. The graded review under
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
-(subject as of 2026-09-18T14:25:53Z; twelve attacks; verdict refuted-as-stated,
-narrowly, on the (f) closing sentence, whose exponent j^{1+eps} was false as
-worded; grade PASS, no tier): the repair the grade specified -- the (f)
-closing sentence to "terms growing linearly" and "j^{2+eps}", with the
-matching (f) sentence and the uniform-in-j comparison argument in
-`_proof.md` -- was made at that filing and is declared in the statement notes,
-so that under the frozen-statement rule (`docs/verification.md`, Grading and
-claim standing) the repaired statement was a new frozen statement the earlier
-record did not warrant at any tier; the record above is the fresh review of
-that repaired text. The repair was made on 2026-09-18, the day both records
-were filed, and the earlier record read the unrepaired text, whose (f) closing
-sentence read j^{1+eps} and "linear divergence". The earlier fresh-context
-harness retained under
+(subject as of 2026-09-18T14:25:53Z; twelve attacks; verdict
+refuted-as-stated, narrowly, on the (f) closing sentence, whose exponent
+j^{1+eps} was false as worded; grade PASS, no tier) preceded the (f) repair
+declared in the statement notes -- the (f) closing sentence to "terms growing
+linearly" and "j^{2+eps}", with the matching (f) sentence and the uniform-in-j
+comparison argument in `_proof.md` -- made at that filing on 2026-09-18, so
+that under the frozen-statement rule (`docs/verification.md`, Grading and
+claim standing) it warranted the repaired statement at no tier. The earlier
+fresh-context harness retained under
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/_index|evidence/verify/]]
 (`main.py`; its lone probe failure was its verifier's own unconditional
 misreading of the in-block dichotomy fence, corrected on its side) is a leg
@@ -370,46 +343,66 @@ claim; tier 2 is not in question.
 
 ## Roadmap
 
-- [x] Tier 1: filed at `evidence/verify/refutation_review_2/` -- the subject
-  by date and paths, the fresh-context reviewer's report with its
-  restatement, thirteen attacks and verdict refutation-failed, the reviewer's
-  two legs with their recorded outputs, five planted controls as unified
-  diffs with their outputs, the grader's arc-by-arc spot-check, and the grade
-  PASS by a grader distinct from author and reviewer, the tier-1 acceptance of
-  the statement as repaired after 2026-09-18T14:25:53Z (clauses (a)-(f), the
-  GUARD and the FENCES; clause (g) carried under its label, uncertified). The
-  graded review under `evidence/verify/refutation_review/` (verdict
-  refuted-as-stated on the (f) closing sentence; grade PASS, no tier) covers
-  the text before the repair; the retained reviewer harness under
-  `evidence/verify/` is a leg, not a report.
-- [ ] The graded reviews' remaining repair items, not applied at the
-  `refutation_review/` or the `refutation_review_2/` filing (the
-  `refutation_review_2/` grade's condition 5: non-binding, affecting no tier):
-  (i) raise `evidence/main.py`'s full-mode arc ranges to the stated sharpness
-  census j <= 16, m <= 20, so the retained evidence recomputes the datum it
-  quotes "as recorded" (`refutation_review/` Finding 3; `refutation_review_2/`
-  Finding 1; seconds of runtime); (ii) either declare L327 as a
-  cited-context row or reword the (f) proof's parenthetical "(every
+- [x] Tier 1: filed at `evidence/verify/refutation_review_3/` -- the subject
+  as frozen on 2026-10-07 by date and paths, the fresh-context reviewer's
+  report with its restatement, attacks and verdict refutation-failed (six
+  findings, F1 major framing, none a disproof), the reviewer's four legs with
+  their recorded outputs, the grader's word-class census, and the grade PASS
+  by a grader distinct from author and reviewer, the tier-1 acceptance of the
+  statement as frozen on 2026-10-07 (clauses (a)-(f), the GUARD, the FENCES
+  in their literal reading and the SHARPNESS datum; clause (g) carried under
+  its label, uncertified), taking effect after L325's fresh grade (PASS, tier
+  1). The graded review under `evidence/verify/refutation_review_2/`
+  warranted the statement as it stood before 2026-10-07; the graded review
+  under `evidence/verify/refutation_review/` (verdict refuted-as-stated on
+  the (f) closing sentence; grade PASS, no tier) covers the text before the
+  (f) repair; the retained reviewer harness under `evidence/verify/` is a
+  leg, not a report.
+- [ ] Finding F1 of `refutation_review_3/`: the FENCES sentence "no dwell cap
+  of any shape is proved here", the closing sentence of (f) and (g)'s hover
+  sentence present the hover channel as open, although (d) with the suffix
+  argument gives dwell_j(x) <= 2 L*(j) - 1 and an unconditional hover-mass
+  bound. Correcting them changes the statement field, a new frozen subject
+  needing its own review. The scope paragraph's "No dwell cap: the hover
+  channel is unbounded by this package alone" carries the same framing
+  outside the statement field. The cap itself is a separate claim needing its
+  own verification
+  ([[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](a)).
+- [ ] The graded reviews' remaining repair items, none applied and none
+  affecting the tier (the `refutation_review_2/` grade's condition 5 and the
+  `refutation_review_3/` grade's condition 6, both non-binding): (i) raise
+  `evidence/main.py`'s full-mode arc ranges to the stated sharpness census
+  j <= 16, m <= 20, or relabel the check, so the retained evidence no longer
+  quotes the datum "as recorded" (`refutation_review/` Finding 3;
+  `refutation_review_2/` Finding 1; `refutation_review_3/` F4); (ii) replace
+  check 2 of `evidence/main.py`, which cannot fail, with a count of realized
+  itineraries as in leg A (`refutation_review_3/` F3); (iii) add to
+  `_proof.md` the monotonicity line that gives p_2(m) >= 3 (p_j(m) is
+  nondecreasing in m, and the arcs [4, 5), [5, 19/3), [19/3, 8) carry the
+  words 12, 21, 22) (`refutation_review_3/` F5); (iv) either declare L327 as
+  a cited-context row or reword the (f) proof's parenthetical "(every
   dwell <= 2^j/3 + 3)", L327(b)'s capacity figure, to the elementary cap
   dwell <= 2^{j-1} (`refutation_review/` Finding 5; `refutation_review_2/`
-  Finding 4); (iii) decide whether the EXPLORATORY clause (g) stays in the
-  statement field under its label, uncertified by the acceptance, or moves to
-  the research collection, and if it stays consider budget phrasing for its
-  forcing sentence "mass mu_j forces non-hover dwells <= c log(1/mu_j)"
-  (`refutation_review/` Finding 4; `refutation_review_2/` Finding 2); (iv)
-  name the `typer` dependency that `import tools` pulls in
+  Finding 4); (v) name the `typer` dependency that `import tools` pulls in
   through `tools.cli` on the evidence page, or avoid that import path
-  (`refutation_review_2/` Finding 8). Items (i), (ii) and (iv) edit reviewed
-  bytes outside the statement field and are disclosed in Standing and
-  `evidence/_index.md` when made; item (iii), if (g) moves or its sentence
-  changes, refreezes the statement under the frozen-statement rule
+  (`refutation_review_2/` Finding 8); (vi) reword the dwell_j definition to
+  "before an odd point of its Syracuse sequence first falls outside B_j"
+  (`refutation_review_3/` F2); (vii) decide whether the EXPLORATORY clause
+  (g) stays in the statement field under its label, uncertified by the
+  acceptance, or moves to the research collection, and if it stays use
+  budget phrasing for its forcing sentence "mass mu_j forces non-hover
+  dwells <= c log(1/mu_j)" (`refutation_review/` Finding 4;
+  `refutation_review_2/` Finding 2; `refutation_review_3/` F6). Items (i) to
+  (v) edit reviewed bytes outside the statement field and are disclosed in
+  Standing and `evidence/_index.md` when made; items (vi) and (vii) change
+  the statement field, which refreezes it under the frozen-statement rule
   (`docs/verification.md`, Grading and claim standing) and needs its own
   review. The `refutation_review_2/` review's other findings -- "exactly" in
-  (b) outrunning the containment the proof shows (Finding 3), dwell_j possibly
-  infinite in an open edge case the clauses tolerate (Finding 5), two census
-  legs with no failing input on their range (Finding 6), the overloaded H_j
-  (Finding 7) -- are recorded on the record page as wording and
-  evidence-quality notes; none affects the verdict.
+  (b) outrunning the containment the proof shows (Finding 3), dwell_j
+  possibly infinite in an open edge case the clauses tolerate (Finding 5),
+  two census legs with no failing input on their range (Finding 6), the
+  overloaded H_j (Finding 7) -- are recorded on that record page as wording
+  and evidence-quality notes; none affects the verdict.
 - [ ]
   [[research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/saturation_occupancy_route/_index|saturation_occupancy_route]]
   (open): close the hover/occupancy channel from the depth dial; two named gaps

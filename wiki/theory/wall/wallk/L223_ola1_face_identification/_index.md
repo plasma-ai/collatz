@@ -61,7 +61,7 @@ status: proved
 tier: 0
 depends_on: [L185, L186]
 created: 2026-07-23T21:05:00Z
-updated: 2026-10-07T20:15:17Z
+updated: 2026-10-07T21:01:36Z
 ---
 
 # theory/wall/wallk/L223_ola1_face_identification
@@ -122,10 +122,15 @@ definitions.
 **Scope.** The theorem is proved for every realized INTO-1 odd chain
 at both signs, uniformly in depth; the machine census is capped at
 r <= 8, E <= 20 both signs (1073 chains: 475 at c = +1, 598 at
-c = -1; 5370 steps). Three fences are loud. The tie case S_t = d is
-PROVED but unexercised under the caps (zero tie steps occur; the
-evidence checks that emptiness rather than sampling it); the flag
-path occurs exactly once in-caps and escalates exactly. FROM-1 and
+c = -1; 5370 steps). The tie case S_t = d is impossible at every
+realized step t < r, both signs, so case 2 of the theorem is
+vacuous: by Lemma 1 with m >= 1, c = +1 gives v_t < 2^(S_t)/3^m,
+so v_t + 1 < 2^(S_t); c = -1 gives rho_t <= 2^(S_t - m)(3^m - 2^m),
+since every letter is >= 1, so v_t <= 2^(S_t - m) and
+v_t + 1 <= 2^(S_t); either way v_2(v_t + 1) <= S_t, while a tie
+forces v_2(v_t + 1) > S_t. The census's zero tie steps are
+therefore a consequence, not a fence. The flag path occurs exactly
+once in-caps and escalates exactly. Two fences are loud. FROM-1 and
 any-root analogs of the identification are not asserted, and no
 other q is claimed. And the caveat (V) is part of the claim: a
 consumer who reads only the one-bit skeleton (which sign differs)
@@ -149,7 +154,10 @@ escalations, the window lemma on realized suffixes and free words
 (including index wrap), depth uniformity on the freshly
 regenerated table, and the sign-at-the-index counts; the k = 8
 table artifact regenerates into `evidence/output/` with a semantics
-header. The grade is the author's (tier 0).
+header. The grade is the author's (tier 0). On 2026-10-07 the
+proof's Lemma 2 range was corrected from every step t to every step
+t < r, since the anchor t = r of Lemma 1 has rho_r = 0 (proof,
+Lemmas 1 and 2).
 
 ## Roadmap
 

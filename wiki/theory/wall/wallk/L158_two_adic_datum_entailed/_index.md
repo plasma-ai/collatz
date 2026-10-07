@@ -36,8 +36,9 @@ statement: |
   integral; the cells are (1, 2) at c = +1 versus (1, 1), (2, 3) at
   c = -1, and the root of the 2:1 asymmetry is the cap, since
   3^m + 1 = 2^A only at m = 1), matching the witness-versus-
-  witness-free cell data of L157; the halo face is rho-positivity's
-  shadow. (V3) The per-family wall content is EXPRESSIBILITY, not
+  witness-free cell data of L157 on the |D| = 1 cells; the halo
+  face is rho-positivity's shadow. (V3) The per-family wall
+  content is EXPRESSIBILITY, not
   provability, split per-instance versus universal and scoped to
   the four named fragment families as pinned: F7
   (congruence-counting grammars, full residue arithmetic mod
@@ -67,7 +68,7 @@ status: proved
 tier: 0
 depends_on: [L157]
 created: 2026-07-23T21:00:00Z
-updated: 2026-10-07T20:13:35Z
+updated: 2026-10-07T20:41:07Z
 ---
 
 # theory/wall/wallk/L158_two_adic_datum_entailed
@@ -176,6 +177,11 @@ doors are open; neither kill route has been exhibited. On 2026-10-07
 the Catalan-face reading here and on [_proof.md](_proof.md) was scoped
 to the |D| = 1 cells: L157's witness cell (7, 11) and the lap
 multiples lie off that face, so the cap does not decide them.
+On 2026-10-07 the statement's Catalan-face match was corrected from
+"the witness-versus-witness-free cell data of L157" to that data
+"on the |D| = 1 cells", per L157's witness-cell list ((7, 11),
+D = -139, and the lap multiples lie off the face) and the proof's
+"The faces are port faces" paragraph.
 
 ## Roadmap
 

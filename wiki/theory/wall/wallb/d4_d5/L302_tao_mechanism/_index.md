@@ -1,14 +1,16 @@
 ---
 name: theory/wall/wallb/d4_d5/L302_tao_mechanism
 desc: |
-  STALE VERIFICATION — supply repointed onto tier-1 L571; the repointed
-  row was adjudicated refuted-as-stated (2026-07-31). Audit: M2, M5,
-  partial-sum identity, multiplier sign survive; M3's drift equality
-  and M4's sign-blindness have named gaps. L302 (Tao-2019 mechanism
-  classification): the strongest known measure-relaxed decrease,
-  reconstructed as M1-M5; the family leg inverts drift fuel at q = 5.
-  Source fence: binds to the reconstruction, not the paper. Map:
-  Syracuse aggregation of T_{q,c}.
+  STALE VERIFICATION — supply repointed onto tier-0 L571 (i); the repointed
+  row was adjudicated refuted-as-stated (2026-07-31) and re-scoped
+  in place (2026-10-07): M3's drift is stated as a mean, and
+  sigma-blindness is stated as not proved, awaiting a
+  joint-invariance bridge. Proved: M2, M5, partial-sum identity,
+  multiplier sign. L302 (Tao-2019 mechanism classification): the
+  strongest known measure-relaxed decrease, reconstructed as M1-M5;
+  the family leg inverts drift fuel at q = 5. Source fence: binds to
+  the reconstruction, not the paper. Map: Syracuse aggregation of
+  T_{q,c}.
 tags: []
 sources: []
 id: L302
@@ -42,10 +44,12 @@ statement: |
   for (q, c) in {3, 5, 9} x {+-1} are IDENTICAL (machine, level
   A = 18); underlying identity: a(n) = i iff n lies in ONE odd
   residue class mod 2^(i+1). M3 (drift): E[a] = 2 exactly under
-  M2's law, so E[log2(Syr(n)/n)] = L_q - 2; the fuel is the
-  NEGATIVE drift L_3 - 2 < 0. M4 (propagation): the offsets of
-  iterated Syracuse maps equidistribute mod 3^k well enough to
-  propagate the drift along a first-passage argument below a
+  M2's law, so the multiplier-and-valuation part of log2(Syr(n)/n)
+  has mean L_q - 2; the step identity's term log2(1 + c/(q n)) is
+  not dropped exactly and no limiting drift equality is claimed;
+  the fuel is the NEGATIVE drift L_3 - 2 < 0. M4 (propagation):
+  the offsets of iterated Syracuse maps equidistribute mod 3^k well
+  enough to propagate the drift along a first-passage argument below a
   slowly-shrinking barrier; consumed here as a BLACK BOX at
   mechanism level with DECLARED INPUTS: nu2 statistics, value
   magnitudes, 3-adic offsets. M5 (conjugation input):
@@ -59,32 +63,41 @@ statement: |
   first-passage direction reverses; the mechanism does not
   transport. Honest phrasing, load-bearing: this is mechanism-fuel
   inversion; the 5x+1 analog STATEMENT is expected-false, NOT
-  disproven. SIGMA LEG (twin 3x-1): the reconstruction transports
-  VERBATIM -- M2's law is (q, c)-independent (exact census
-  equality), M3 reads only the multiplier, M5 is the conjugation
-  identity, and M4's declared inputs carry no sign(c) reader --
-  SIGMA-BLIND at mechanism level, PROVEN FOR THE RECONSTRUCTION.
-  The drift port sign(q - 4) is a MULTIPLIER port (family content),
-  never a sign port.
+  disproven. SIGMA LEG (twin 3x-1): each declared input transports
+  to the twin as a marginal -- M2's law is (q, c)-independent (exact
+  census equality), M3 reads only the multiplier, M5 is the
+  conjugation identity, and M4's declared inputs are each
+  twin-identical as marginals; sigma-blindness at mechanism level is
+  NOT proved: it awaits a joint-invariance bridge, since a joint
+  reader such as sum_j |x_j| chi_3(r_j) (x_j the values, r_j their
+  offsets mod 3, chi_3 the nontrivial character mod 3) changes sign
+  under negation while every named marginal is preserved. That the
+  reconstruction transports VERBATIM is NOT proved either: it awaits
+  the same bridge. The drift port sign(q - 4) is a MULTIPLIER port
+  (family content), never a sign port.
 
   What is NOT decided (the honest residue). Whether the full
   argument's exceptional-set STRUCTURE -- the value-defined
   barriers, the f(N)-threshold sets, the fine 3-adic offset
-  statistics -- admits a sigma-variant refinement is not answered by
-  mechanism-level blindness: M4's offset statistics live mod 3^k,
-  and mod-3 value data coupled to nu-parity is exactly where a sigma
-  reader could live. A sigma-variant refinement, if one exists, must
-  read order-coupled value data not present in this reconstruction:
-  size refinements transport by the same magnitude arguments, and
-  residue-alphabet refinements collapse to word data plus an initial
-  label (the finite-depth affine collapse, L571 (i)).
+  statistics -- admits a sigma-variant refinement is not answered
+  here, and would not be answered by mechanism-level blindness even
+  once proved: M4's offset statistics live mod 3^k, and mod-3 value
+  data coupled to nu-parity is exactly where a sigma reader could
+  live. The terminal residue conclusion is NOT proved: that a
+  sigma-variant refinement, if one exists, must read order-coupled
+  value data not present in this reconstruction -- size refinements
+  transporting by the same magnitude arguments, residue-alphabet
+  refinements collapsing to word data plus an initial label --
+  awaits the same joint-invariance bridge; the finite-depth affine
+  collapse (L571 (i)) supplies the residue-alphabet collapse only at
+  finite depth with explicit windows.
 status: proved
 standing: stale
 tier: 0
 depends_on:
   - L571
 created: 2026-07-24T03:20:00Z
-updated: 2026-10-07T19:26:15Z
+updated: 2026-10-07T22:12:09Z
 ---
 
 # theory/wall/wallb/d4_d5/L302_tao_mechanism
@@ -93,10 +106,12 @@ updated: 2026-10-07T19:26:15Z
 
 [[theory/wall/wallb/d4_d5/L302_tao_mechanism/_proof|_proof]]: Proof of L302: the one-odd-class identity behind the exact
 geometric nu2 law and its (q, c)-free census counts, the E[a] = 2
-partial-sum identity giving drift L_q - 2, the conjugation
-identity, the black-box reading of the propagation core, and the
-two-leg classification -- fuel inversion at q = 5 on the family
-leg, twin-identical declared inputs on the sigma leg.
+partial-sum identity giving the mean L_q - 2 of the
+multiplier-and-valuation part, the conjugation identity, the
+black-box reading of the propagation core, and the two-leg
+classification -- fuel inversion at q = 5 on the family leg,
+twin-identical declared inputs on the sigma leg, with
+sigma-blindness not proved.
 
 [[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/_index|evidence/]]: Machine evidence for L302: the one-odd-class identity behind the
 nu2 law by enumeration for all six (q, c), the exact geometric
@@ -127,7 +142,7 @@ no sign content. The residue it leaves open -- whether the
 exceptional-set structure itself could host a sigma reader -- is the
 question the door's terminal row
 ([[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]], the
-repaired affine collapse, tier 1) bears on within its finite-depth and
+repaired affine collapse, tier 0) bears on within its finite-depth and
 witnessed-inventory fences; the terminal residue conclusion awaits the same
 joint-invariance bridge, and the residue is held open at the
 sigma_variant_refinement door (Scope below).
@@ -153,8 +168,12 @@ shortcut T_{q,c} and its Syracuse aggregation. The
 [[../library/tao_2019_almost_all_orbits/theorem_1_3|Theorem 1.3 extraction]]
 (arXiv:1909.03562v7, page 3) states the conclusion with strict
 Col_min(N) < f(N); the statement's `<=` is the weaker form the abstract on
-page 1 prints. The family leg proves fuel inversion at
-q = 5, not falsity of the 5x+1 analog statement. Mechanism-level sigma-blindness
+page 1 prints. The statement's "strongest known" predates the library's
+[[../library/mazur_2026_natural_density_log_time/theorem_1_1|Mazur Theorem 1.1
+card]] (claims checked, proof not verified), which states a natural-density,
+logarithmic-time strengthening of the same conclusion. The family leg proves
+fuel inversion at q = 5, not falsity of the 5x+1 analog statement.
+Mechanism-level sigma-blindness
 does not decide whether the full argument's exceptional-set structure admits a
 sigma-variant refinement -- that residue is stated in the claim and held open at
 the
@@ -175,10 +194,11 @@ comparison, and the exact partial-sum identity behind E[a] = 2.
 
 **Area frame.** [[theory/wall/_index|The wall chapter's external benchmark
 placed on the program's own axes: the strongest known measure-relaxed
-decrease is reconstructed and classified sigma-blind at mechanism
-level — its drift fuel inverts at q = 5 through the shared multiplier
-port — with the source fence kept loud and the one open residue
-routed into the exceptional-set structure, not the mechanism]].
+decrease is reconstructed and classified — its drift fuel inverts at
+q = 5 through the shared multiplier port, while its mechanism-level
+sigma-blindness awaits the M4 joint-invariance bridge — with the source
+fence kept loud and the one open residue routed into the exceptional-set
+structure, not the mechanism]].
 
 **Standing.** **STALE VERIFICATION.** The whole-row
 verification on record was graded against a statement whose final
@@ -186,12 +206,20 @@ consequence sentence consumed the refuted-as-stated
 [[theory/wall/wallb/d4_d5/L249_affine_collapse/_index|L249]] to close the
 exceptional-set residue, so that verification chain is invalid even though
 the M1–M5 reconstruction fragments remain separately supported. The supply
-is repointed onto tier-1 L571 (next paragraph), but no fresh whole-row
+is repointed onto L571's clause (i) (next paragraph), but no fresh whole-row
 verification has been graded against the repointed statement: the row
 remains author-recorded at status `proved`, tier 0, and may not be newly
 cited until that pass lands.  Stale does not by itself assert that the
 proposition is false; the later adjudication of the repointed row as
 refuted-as-stated, and what survives it, is under Verification record below.
+On 2026-10-07 the statement was re-scoped in place on the owner's review
+ruling: M3's drift is stated as the mean L_q - 2 of the
+multiplier-and-valuation part of log2(Syr(n)/n), with no limiting drift
+equality claimed, and the sigma leg's mechanism-level blindness, its
+"transports VERBATIM" and the terminal residue conclusion are stated as not
+proved, awaiting a joint-invariance bridge; status stays `proved` at tier 0
+on the surviving fragments (M2's census, M5, the partial-sum identity, the
+multiplier-sign discriminator and the family leg's fuel inversion at q = 5).
 
 The repair's shape was fixed by reconciliation audit and the repoint is
 landed. What the residue closure and the M4 interface consume is the
@@ -200,13 +228,16 @@ its sign-linear window constant `C_i` (linear in `c`, hence negating
 under the twin) and the label transport that carries residue alphabets
 across it. The supply is
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]] clause (i),
-which carries the package at tier 1 — the whole L571 statement survived
-independent fresh-context adversarial verification (the batch
-verification's L571 section of its report of 2026-07-30, retained as
+which carries the package, proved at tier 0. The whole L571 statement as
+then pinned survived independent fresh-context adversarial verification
+(the batch verification's L571 section of its report of 2026-07-30, retained as
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the
-tier-1 verification report kept under L571's evidence/verify/]];
-refutation-failed, fenced to the pinned statement's witnessed inventory)
-— and L571's clause-(i)
+verification report kept under L571's evidence/verify/]];
+refutation-failed, fenced to the pinned statement's witnessed inventory),
+but a later refutation review found clauses (ii) and (iv) refuted as stated
+on one sentence each (both corrected) and moved clause (v) to L571's open
+part, and L571 now stands at tier 0; clause (i) was not among its findings.
+L571's clause-(i)
 fence, finite depth with explicit windows and no infinite-horizon
 density claim, covers exactly what this row consumes. No proof site on
 this row consumes
@@ -273,8 +304,9 @@ remains un-claimed.
 
 - [x] Supply chain re-established: the corrected successor
   [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]] survived
-  independent whole-statement verification (tier 1, fenced to its
-  witnessed inventory) and the repoint onto its clause (i) is applied
+  independent whole-statement verification (fenced to its witnessed
+  inventory; L571 has since dropped to tier 0, with clause (i) intact) and
+  the repoint onto its clause (i) is applied
   at every supply site (statement, proof, doors).
 - [ ] Fresh whole-row verification graded — only that pass lifts
   `standing: stale`; until it lands this row may not be newly cited.
@@ -319,7 +351,7 @@ remains un-claimed.
    (L571); constructing one or proving none exists closes the door.
 2. A line-by-line audit of the published argument would bind the
    classification to the paper and retire the source fence -- not
-   claimed today, deliberately.
+   claimed, deliberately.
 3. Independent fresh-context verification on this tree to re-earn
    the tier.
 

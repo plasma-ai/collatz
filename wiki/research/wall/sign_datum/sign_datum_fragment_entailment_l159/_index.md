@@ -7,7 +7,7 @@ desc: |
   on an open model construction (Proposition 3). The approaches are
   that construction -- whether finite port depth can substitute for
   induction, a compactness sketch whose construction and named gap
-  L415 records closing (tier 0, author-recorded) -- and the surviving
+  L415, an open row, records closing -- and the surviving
   inclusion of Conjecture 5.1: whether window-interior affine-cut
   transcripts determine c R(w) mod 2^K.
 tags: []

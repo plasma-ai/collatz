@@ -1,0 +1,14 @@
+L31 refutation review legs
+  [ok] leg 1: closed-form rho at every step and (i) bound, n0 <= 600 to 1 plus 12 steps
+  [ok] leg 1: floor-chain equality set is exactly {(2^m, m + 3j)} (50 points)
+  [ok] leg 1: envelope equality set is exactly {(1, 1)}
+  [ok] leg 2: pi(n0) = psi(Q(n0)) prefixes, no 11, ceil(k/2) ceiling, alpha(k(m)) = beta/(1+beta), 0-run = v2; n0 <= 1500 + 4 large, 80 T-steps
+  [ok] leg 3: de-logarithmed (ii) identity 2^e n_k = n0 3^a prod, prod <= (4/3)^a, prod <= exp(sum 1/(3n_j)) at orbit end; n0 <= 300 + 27, 703, orbits to 1
+  [ok] leg 4: trivial cycle: every odd value is 1 (error term exactly log(4/3)), floor chain equality on one residue of k mod 3, |3a - k| <= 3
+  [ok] leg 5: C cycles entered from n0 <= 20000: only (1,4,2), 2^e > 3^a, p <= 3a, p = 3a iff trivial
+  [ok] leg 5: 3n-1 cycles entered from n0 <= 20000: exactly {1,2}, period 5 through 5 (odds 5,7), period 18 through 17 (7 odds); all have 3^a > 2^e (density > log2/log6)
+  [ok] leg 5: 5n+1 cycles found ([1, 13, 17]): all have 2^e > 5^a, density < log2/log10
+      (report only) log2/log6 = 0.38685280723454158687; (L2/L3)/(1+L2/L3) - L2/L6 = -1.000E-60
+  [ok] leg 6: 2^60 and 6^23 digit strings, 23/60 - 1/3 = 1/20, 6 < 8, 20 < 24, 4 < 6, 3*2*(10/9) = 20/3 > 6, e < 6, (1/2)(1/3)2^-71 < 2^-72
+  [ok] leg 7: empirical cylinder frequencies: invariance defect <= 2/k on words of length <= 4, f[11] = 0, f[1] = alpha_k, f[1] <= 1/2 + 1/k
+ALL LEGS PASS (11 checks)

@@ -7,9 +7,9 @@ desc: |
   imported. Orbit labels n_i mod M are word-affine in the initial
   label; the label cannot eat and carries no sign;
   word-side eating is priced by a self-contained AP sub-ledger with
-  the corrected K = 1 compound member price. s4/s4b dead at q = 3
-  and twin off upper-density-0 sets, on the witnessed closure
-  inventory. Map: shortcut T_{q,c}.
+  the corrected K = 1 compound member price. The s4/s4b kill at
+  q = 3 and twin off upper-density-0 sets is open. Map: shortcut
+  T_{q,c}.
 tags: []
 sources: []
 id: L571
@@ -55,8 +55,8 @@ statement: |
   {x == -2 inv(3) mod 2^(T+2)}, of density 2^-(T+2); at
   K = 1, m = 0 (T = t_min = 7) that union is x == 170 mod 512, of
   density 1/512. The four standard unions are pairwise disjoint, and
-  the K = 1 compound family is disjoint from all four; for every
-  T >= t_min the four-family cost at depth >= T is exactly
+  the K = 1 compound union at depth >= T is disjoint from all four;
+  for every T >= t_min the four-family cost at depth >= T is exactly
   2^(1-T) + 2^(1-(K+T)) -- positive for every finite T, arbitrarily
   small as T grows -- which at T = t_min is
   d_total(K, m) = 2^-(K+m+6) (2 + 2^(1-K)); the K = 1 five-family cost
@@ -67,10 +67,10 @@ statement: |
   every initial-label class in exact 1/M shares: cutting by the
   initial label removes a fixed 1/M proportion of every layer at every
   depth and can never remove a family; all eating power lies in the
-  word coordinate. If E contains no AP-tail {x == a mod M, x >= x*}
-  then A \ E is unbounded for every AP A; an AP-tail has natural
-  density 1/M > 0, so every E of upper natural density 0 contains no
-  AP-tail.
+  word coordinate. If E contains no AP-tail {x == a mod N, x >= x*}
+  of any modulus N >= 1, then A \ E is unbounded for every AP A; an
+  AP-tail mod N has natural density 1/N > 0, so every E of upper
+  natural density 0 contains no AP-tail.
 
   (iv) SIGN AND FAMILY. Conjugation x -> -x carries v_2(x + 1)-layers
   to v_2(x - 1)-layers and the compound family {2z : v_2(3z + 1) =
@@ -82,10 +82,16 @@ statement: |
   For every q in {3, 5, 9} and c = +-1 the all-ones class mod 2^s is
   x == -c inv(q - 2) mod 2^s and, for each of the six (q, c)
   separately, the word<->class correspondence is a bijection onto
-  {0,1}^s; the six bijections are NOT the same map -- their all-ones
-  anchors already differ -- but each is onto, so every word-defined
-  family has the same class count and the price sheet is
-  family-uniform. A q = 5, 9 decrease kill is NOT claimed.
+  {0,1}^s; for every window s >= 4 the six bijections are NOT the
+  same map -- their all-ones anchors already differ -- but each is
+  onto, so every word-defined family has the same class count and the
+  price sheet is family-uniform. A q = 5, 9 decrease kill is NOT
+  claimed.
+
+  OPEN (not proved in this tree). Part (v) below is not proved here:
+  its proof rests on L167's Farkas closure at tier 0, moves that
+  closure off E without proof, and does not fix the reading sets U it
+  covers.
 
   (v) VERDICT (BAR-FAIL for s4 and s4b on the witnessed inventory,
   kill-only). At the committed instance (3, +1) and its twin (3, -1),
@@ -110,11 +116,11 @@ statement: |
   (iii) keeps above every threshold
   [map: shortcut T_{q,c}; committed instance (3, +1)]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L167
 created: 2026-07-27T14:10:38Z
-updated: 2026-10-07T20:31:09Z
+updated: 2026-10-07T22:03:13Z
 ---
 
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair
@@ -155,8 +161,8 @@ the maps are pairwise distinct — refuted as stated by independent fresh-contex
 verification, with every other clause surviving. This row is L560's one-clause
 narrowing: per-`(q, c)` bijectivity alone carries the family-uniform price
 sheet (a set of `N` words maps onto `N` classes under *any* bijection), so the
-narrowing costs the kill nothing. What survives is the same kill; what changes
-is that nothing false or unwarranted holds it up.
+narrowing costs the kill nothing. The kill itself, part (v), has been open
+since 2026-10-07 (see Standing).
 
 **The sign-site.** The `+1` of `3x + 1` enters these budgets exactly twice: as
 the carry condition `v_2(x + 1) = t` that fixes the CLIMB residue `-1`, and as
@@ -195,10 +201,39 @@ the reduced ranges). The evidence carries a standing regression that asserts the
 parameter price and the member price *separately* for the compound family, so a
 future edit that conflates them turns the suite red rather than passing quietly.
 
-**Standing.** Tier 1 — the verification paragraph below carries the warrant.
-The proposition is stated whole and its
-proof is self-contained relative to one cited row: L167 (author-recorded,
-tier 0), for the certificate system and the Farkas closure. It imports nothing
+**Standing.** Tier 0, author-recorded. On 2026-10-07 a refutation-charge
+whole-claim review of the statement as frozen that day, by a fresh-context
+independent reviewer (Claude Opus 5.5;
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/refutation_review/report|its report.md under
+evidence/verify/refutation_review/]]), graded PASS by a separately spawned
+fresh-context grader (Claude Opus 5.5;
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/refutation_review/grade|grade.md beside it]]), found
+that statement **refuted-as-stated** on two sentences and its part (v)
+**proof defective; statement unresolved**. The (ii) sentence "the K = 1
+compound family is disjoint from all four" fails at x = 254, which lies in
+JUMP_X1 at K = 1, depth >= 7, and in the compound family at depth t = 0;
+only the compound union at depth >= T is disjoint. The (iv) sentence "the six
+bijections are NOT the same map -- their all-ones anchors already differ"
+fails at s = 1, where the six maps are one map; the anchors are pairwise
+distinct exactly from s = 4. Part (v) rests on L167 at tier 0 through a
+transfer of L167's closure off the exceptional set E that L167's statement
+does not assert, over reading sets U the statement does not fix; no
+counterexample is known. Parts (i), (iii) and the rest of (ii) and (iv)
+survived. The grade asserts no tier, so the row is tier 0. On 2026-10-07 the
+two refuted sentences were corrected as the grade names, to the compound
+union at depth >= T in (ii) and to windows s >= 4 in (iv), and (v) moved
+unchanged into the statement's part headed "OPEN (not proved in this tree)";
+the corrected statement holds no tier and can take one only from a fresh
+blind review. The review discloses two exposures, a directory listing of
+this folder (file names and sizes only) and a `grep` of this row of
+`wiki/standing.md` cut to its first 60 characters (no tier or standing);
+the grade rules both immaterial. The premise L167 reads proved, tier 0, with
+no stale mark, in the live ledger. Open finding (F6), outside the statement:
+three legs of `evidence/main.py` cannot fail, and its docstring item 5
+claims disjointness on all 36 cells where it is enumerated only at K = 1,
+T = 7; Lemma 6 proves it in general. The proof of (i)-(iv) is self-contained;
+(v) cites one row, L167 (author-recorded, tier 0), for the certificate system
+and the Farkas closure. The row imports nothing
 from the exclusion ledger L204 (tier 0, refuted as stated) — deliberately, since
 L204's compound `K = 1` row is false as displayed and its verification is not
 warranted at any tier above 0. This row does not repair L204 and does not speak
@@ -212,12 +247,18 @@ against this row's subject matter unchanged. The surviving fragments of both are
 restated here with proof rather than cited. The statement's two glosses on L167
 read the live ledger; they were brought to tier 0 on 2026-10-07, after the
 retained verification record examined the statement with them at tier 1.
+On 2026-10-07 the statement's AP-tail clause in (iii) was corrected from
+"{x == a mod M, x >= x*}", which reused the odd label modulus M, to
+"{x == a mod N, x >= x*} of any modulus N >= 1" with density 1/N: the proof
+of Lemma 10 in _proof.md takes the tail `A n [x*, oo)` at the progression's
+own modulus, a power of two on the killer layers Theorem 12 applies it to.
 
-**Tier 1.** The whole statement survived the independent batch
+**Earlier verification (2026-07-30).** The whole statement as it stood
+before 2026-10-07 survived the independent batch
 fresh-context adversarial verification (its L571 section of the report of
 2026-07-30T15:04:16Z, retained as
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the
-retained tier-1 verification report under evidence/verify/]]), charged to
+retained 2026-07-30 verification report under evidence/verify/]]), charged to
 refute the row frozen at the pin of 2026-07-30T08:55:26Z; its verdict is
 **refutation-failed** on a three-leg harness, adopted whole as the keeper
 legs under
@@ -236,8 +277,8 @@ sign-transport, family-bijection, and fenced Farkas conclusions all survived
 the attacks; the verdict is limited to the pinned statement's witnessed
 inventory and does not enlarge its explicit reader, multiplier, density, or
 finite-window fences. The commissioning grader graded that non-author
-record and adjudicated the move; the warrant is the independent
-verification, never self-promotion.
+record and adjudicated the move to tier 1 for that statement. The record
+warrants no tier for the statement as changed on 2026-10-07.
 
 This grading record was itself adjudicated **refuted-as-stated** — record
 only, no finding on the mathematics and no tier move — on the report of
@@ -267,25 +308,34 @@ read the earlier text.
 - [x] Twin transport of every price, including the mirrored compound family.
 - [x] Non-eating (exact `1/M` CRT shares), AP-tail survival, and the
       natural-density-zero corollary.
-- [x] The s4/s4b BAR verdict with an explicit upper-natural-density-zero
-      quantifier, at `q = 3` and its twin.
+- [ ] The s4/s4b BAR verdict with an explicit upper-natural-density-zero
+      quantifier, at `q = 3` and its twin: open since 2026-10-07. Name the
+      covered reading sets `U`, and prove here that L167's closure holds off
+      `E` (or cite a premise at tier >= 1 that asserts it).
 - [x] Independent whole-statement verification: the batch
       fresh-context adversarial pass returned refutation-failed on the whole
-      displayed statement, fenced to the witnessed inventory (the tier
-      paragraph above).
+      displayed statement as it stood before 2026-10-07, fenced to the
+      witnessed inventory (the earlier-verification paragraph above).
 - [x] Grading record adjudicated refuted-as-stated — record only, no tier
       move — by the later batch fresh-context verification ([[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_batch_report|its retained report]]); repairs applied: the keeper legs adopted under
       `evidence/verify/` (all three re-run green from this tree) and the
       census leg named as a shared-primitive reproduction rather than a
       disjoint route.
+- [x] Refutation-charge review of 2026-10-07, graded PASS with no tier:
+      (ii) and (iv) refuted as stated on one sentence each and corrected;
+      (v) proof defective, moved to the statement's OPEN part (Standing).
+- [ ] A fresh blind review of the corrected statement.
+- [ ] Optional evidence repair (F6): replace the three legs of
+      `evidence/main.py` that cannot fail and correct its docstring item 5.
 - [ ] A `q = 5, 9` decrease kill, if one is wanted: the price sheet here is
       family-uniform, but the kill is the committed instance's.
 
-**Next.** The verification leg is paid; the remaining open item is optional —
-a `q = 5, 9` decrease kill, if one is wanted (the price sheet here is
-family-uniform, but the kill is the committed instance's). Consumer-side, the
-terminal-stale row [[theory/wall/wallb/d4_d5/L302_tao_mechanism/_index|L302]]
-repoints its residue-closure supply onto this row's clause (i) and re-verifies
-whole behind its own recorded gates. Any citation of this row stays inside its
-fences: the verdict does not enlarge the explicit reader, multiplier, density,
-or finite-window fences.
+**Next.** Part (v) is open: name the covered reading sets and prove the
+off-`E` closure of L167's system here, then commission a fresh blind review of the
+corrected statement. The F6 evidence repair and a `q = 5, 9` decrease kill are
+optional. Consumer-side, the terminal-stale row
+[[theory/wall/wallb/d4_d5/L302_tao_mechanism/_index|L302]] repoints its
+residue-closure supply onto this row's clause (i) and re-verifies whole behind
+its own recorded gates; this row no longer stands at tier 1. Any citation of
+this row stays inside its fences: the verdict does not enlarge the explicit
+reader, multiplier, density, or finite-window fences.

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:03:59Z
-updated: 2026-07-23T21:03:59Z
+updated: 2026-10-07T21:08:59Z
 ---
 
 # Proof of L88 (shunt-ray realization)
@@ -194,7 +194,7 @@ For both signs eps:
    C, none of the following is level-1 derivable (either sign), where
    "derivable" means sound over the (i)-(vii) axiom class exactly (see
    section 5 for why the scope matters): (a) growth,
-   "sum_a f_a(x) >= C x^delta for all large x"; (b) density,
+   "sum_a f_a(x) >= C x^delta for all large x" with C > 0; (b) density,
    "sum_a f_a(x) >= rho x for all large x"; (c) co-completeness,
    "sum_a f_a(x) >= x - C x^delta for all large x" -- at level 1 this
    holds for EVERY 0 < delta <= 1 and every C < 1, not only for delta
@@ -219,14 +219,17 @@ every event size x: n(x) >= m^2 >= ((log2 x - 6)/2 - 1)^2, which is
 t >= 28. For event sizes with 10 <= t < 28 the checker verifies the
 integer sufficient form 8 n(x) >= (floor(log2 x) + 1)^2 exactly (it
 verifies it at every event with x >= 2^10). To pass from events to all
-real x >= 2^11: the spine doubles, so the largest event x_e <= x
-satisfies x_e >= x/2 >= 2^10, n(x) = n(x_e), and
+real x >= 2^11: for log2 x >= 28 the bound above applies directly at x
+(its count uses no property of events); for 11 <= log2 x < 28 the spine
+doubles, so the largest event x_e <= x satisfies
+2^10 <= x/2 <= x_e < 2^28, n(x) = n(x_e), and
 8 n(x_e) >= (floor(log2 x_e) + 1)^2 >= (log2 x - 1)^2.
 
 (3) Each statement asserts a lower bound on total count that fails in
 M_eps for large x by (2): C x^delta > (log2 x + 1)^2 eventually, rho x
-likewise, and for (c), x - C x^delta >= x/2 > (log2 x + 1)^2 eventually
-whenever delta < 1, or delta = 1 and C < 1. A statement false in one
+likewise, and for (c), x - C x^delta > (log2 x + 1)^2 eventually
+whenever delta < 1 (then x - C x^delta >= x/2 for large x), or delta = 1
+and C < 1 (then x - C x^delta = (1 - C) x). A statement false in one
 level-1 model is not level-1 derivable.
 
 (4) gamma-model_1 <= 0 by (2): M_eps's upper growth exponent is 0.

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-10-07T20:29:29Z
+updated: 2026-10-07T22:21:06Z
 ---
 
 # theory/g2_divergence
@@ -32,33 +32,34 @@ kill(CARRY-DEEP) AND kill(CARRY-SAT(D))): the CARRY face splits
 exhaustively by whether orbit depths are bounded, and any
 realization carries (F1) ramp density (ascent share > 2 - log2 3
 eventually); the deep-entry floor (F2), the patched telescope
-(F3), the survivor-class reading, the census value D(6) = 6 and
-the companions are its open part, not proved in this tree. The
-CARRY program's carrier row; the conditional template L566 shares
-its depth split by classical logic and consumes none of its
-results. Map: T.
+(F3), the survivor-class reading and the census value D(6) = 6
+are its open part, not proved in this tree. The CARRY program's
+carrier row; the conditional template L566 shares its depth split
+by classical logic and consumes none of its results. Map: T.
 
 [[theory/g2_divergence/L416_ks_mass_closing_composite/_index|L416_ks_mass_closing_composite/]]: L416 — REFUTED AS WRITTEN: its blanket assertion that the
 financing inputs have no claim card of their own here is false
-because L536--L539 stand at tier 0. Successor: L565, whose own
+because L536--L539 have claim cards here, all four open. Successor:
+L565, whose own
 unconditional form was refuted as stated and re-scoped in place to a
 conditional KS-mass cashing lemma.
 
 [[theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417_carry_four_gap_reduction/]]: L417 — REFUTED AS WRITTEN: its blanket assertion that the
 composed inputs have no claim card of their own here is false
-because L540--L545 stand at tier 0. Its four-gap core was also
+because L540--L545 have claim cards here. Its four-gap core was also
 refuted as stated, in L566's verification; L566 carries only a
 conditional branch template.
 
 [[theory/g2_divergence/L418_deep_funnel_identification/_index|L418_deep_funnel_identification/]]: L418 — REFUTED AS WRITTEN: its predicate that no quoted input
 except L402 has a claim card of its own here is false because
-L543--L545 stand at tier 0; its one-object identification was
+L543--L545 have claim cards here (L543 and L544 at tier 0, L545
+open); its one-object identification was
 also refuted as stated, in L567's verification; L567 carries only
 the re-scoped identity, obstruction and conditional transfer.
 
 [[theory/g2_divergence/L419_coset_minimum_reduction/_index|L419_coset_minimum_reduction/]]: L419 — REFUTED AS WRITTEN: its blanket predicate that no quoted
 input has a claim card of its own here is false for the kernel
-aggregate, filed as L545 at tier 0; its other quoted inputs
+aggregate, filed as L545, an open row; its other quoted inputs
 remain author-recorded premises without cards. The mathematical
 core is not refuted; qualified successor: L568.
 
@@ -67,29 +68,33 @@ import cone, the recorded chain probe caps the short-gap spray
 channel by 2^{0.9501j+o(j)}, records that an O(j)-strength
 cross-run counting transplant is impossible, and records
 summable weighted mass on every remaining window class.
-Author-recorded. Map: T / Syracuse odd points.
+Open; no proof of any clause in this tree. Map: T / Syracuse
+odd points.
 
 [[theory/g2_divergence/L540_carry_window_trilemma/_index|L540_carry_window_trilemma/]]: L540 (the CARRY window trilemma): zero-entropy collapse is
 constructively refuted at 1.5056439 bits/step, every union of odd
 dyadic classes is priced at deficit
 log2(3)-3/2 = 0.0849625... bits/step, and the +1 pole leaves the
-trivial cycle in every bounded-depth window. Author-recorded.
-Map: T.
+trivial cycle in every bounded-depth window. Open; (c) and the
+deficit enclosure verified in-tree. Map: T.
 
 [[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541_saturation_ledger_and_dfa/]]: L541 (the bounded-depth saturation ledger and DFA obstruction):
-an exact Kummer carry ledger and discounted conservation law,
-the recorded two-gauge Cesaro split, golden-mean
-no-00 positional language, the finite theorem that no odd u
-survives four successive triplings in that language, and the
-in-tree seam identity s_2(3x+1) = s_2(x) - Z(x) on the saturated
-stratum. Map: T / Syracuse odd points.
+proves the exact Kummer carry ledger and discounted conservation
+law (a), the bracket 0.694 < log2(phi) < 0.695 for the no-00
+language (c), the finite theorem that no odd u survives four
+successive triplings in that language (d), and the seam identity
+s_2(3x+1) = s_2(x) - Z(x) on the saturated stratum (e); the
+recorded two-gauge Cesaro split (b) and the identification of
+full positional saturation with the Fibonacci-counted no-00
+language stay open here. Map: T / Syracuse odd points.
 
 [[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542_bounded_depth_occupancy_split/]]: L542 (the bounded-depth occupancy split): proves the exact
-(B+1)-bonacci mass identity sum_j F_B(j+1)2^{-j}=2^{B+3}-6 and
-kills depth one outright; the quoted cap of F_B(j+1) odd points
-per block B_j for a distinct-values orbit with v_2(x+1)<=B, its
-reciprocal-mass bound below 2^{B+3}-6, and the SAT thin/DRS
-split stay open here. Map: T / Syracuse odd points.
+(B+1)-bonacci mass identity (M) sum_j F_B(j+1)2^{-j}=2^{B+3}-6
+and kills depth one outright (c); the quoted cap (a) of F_B(j+1)
+odd points per block B_j for a distinct-values orbit with
+v_2(x+1)<=B, its reciprocal-mass bound (b) below 2^{B+3}-6, and
+the SAT thin/DRS split (d) stay open here. Map: T / Syracuse odd
+points.
 
 [[theory/g2_divergence/L543_depth_mantissa_factorization/_index|L543_depth_mantissa_factorization/]]: L543 (depth--mantissa factorization): at odd plus-lane points,
 2-adic agreement factors exactly into the shallower depth and,
@@ -100,18 +105,19 @@ supply obeys the exact ceiling max(1, 2^(j-E-l)), so in-block
 supply dies at scale l >= j. Map: shortcut T on the plus lane
 and its Syracuse odd-point return.
 
-[[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544_deep_funnel_single_inequality/]]: L544 (deep-funnel single inequality): the depth-a demand 1/(a+1)
-against available mass 3/(5a^3), its five-constraint round-4
-restatement, the AM-9 complexity floor, and the lambda >= 1 Baker
-fence, author-recorded with the repair rider intact. Map: shortcut
-T on the plus lane.
+[[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544_deep_funnel_single_inequality/]]: L544 (deep-funnel single inequality): proves the comparison
+3/(5a^3) < 1/(a+1) for integer a >= 2 and the bracket
+1.7095 < 1/(log2 3 - 1) < 1.7096; the deep-funnel residual, its
+round-4 constraint set, the AM-9 floor, the lambda >= 1 Baker
+fence and the repair rider are quoted, OPEN. Map: shortcut T on
+the plus lane.
 
 [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545_kernel_exact_aggregate_and_pricing/]]: L545 (kernel exact aggregate and pricing): THEOREM K-MOM at every
 3-adic scale, the counting law N_tau(Y) <= 2Y^(log_3 2), and a
-five-direction quantitative closure of aggregate detours,
-author-recorded; the residual is pointwise coset-segment minima,
-not another aggregate estimate. Map: charter family M_{3,c},
-c=+1/-1, in Syracuse block form.
+five-direction quantitative closure of aggregate detours, quoted
+and open here (the tree holds no proof); the residual is a lower
+bound on windowed coset minima, not another aggregate estimate.
+Map: charter family M_{3,c}, c=+1/-1, in Syracuse block form.
 
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548_pointwise_strata_floor_repair/]]: L548 (repaired pointwise-strata floor package): signed periodic
 tails and block tails obey exact min-representative floors with
@@ -639,7 +645,8 @@ routing the face without closing it — what a composed closure still owes
 is priced on their doors.
 
 **What stands, what remains.** The area's ledger holds 141 claims
-across twelve theme lanes: 135 proved and six refuted as stated
+across twelve theme lanes: 128 proved, seven open (L535--L540 and
+L545, of which nothing is proved in this tree) and six refuted as stated
 ([[theory/g2_divergence/b1/L161_true_pessimal_exponent/_index|L161]], the
 four registry-defective predecessors L416--L419, each kept on the ledger with
 its refutation and qualified successor, and
@@ -674,10 +681,9 @@ the entry/crossing run ledger
 these twelve on the refutation reviews filed under their `evidence/verify/`,
 the regular-variation capacity package
 ([[theory/g2_divergence/L585_regular_variation_capacity_package/_index|L585]],
-its row marked stale since 2026-10-02, so that its tier 1 no longer
-warrants verified standing until a re-verification)
-on its adopted verification record, whose fresh-context report and grading
-record are retained under its `evidence/verify/`, and the circle-pinning
+on its second refutation review, whose fresh-context report and grading
+record are retained under its `evidence/verify/` as
+`refutation_review_2/`), and the circle-pinning
 run-count law
 ([[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]];
 its graded fresh-context review of the statement repaired after its first
@@ -687,9 +693,9 @@ and one holds at tier 2 — a kernel proof with an independent, graded
 whole-statement fidelity audit and the non-author clean gate run at
 promotion — the explicit positive-density log-time theorem
 ([[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]),
-while one hundred twenty-six rows hold at tier 0: the six refuted rows
-L161, L416--L419 and L584 named above, and one hundred twenty
-author-recorded filings. Twenty-eight of the one hundred twenty have
+while one hundred nineteen rows hold at tier 0: the six refuted rows
+L161, L416--L419 and L584 named above, and one hundred thirteen
+author-recorded filings. Twenty-one of the one hundred thirteen have
 not been through the verification ceremony — the earlier filings
 [[theory/g2_divergence/b1/L82_sharpened_cycle_window/_index|L82]],
 [[theory/g2_divergence/gf/L174_hankel_first_order_cap/_index|L174]],
@@ -704,9 +710,9 @@ DIV/CARRY composition layer
 [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]],
 [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]],
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]), the
-source-registry claim group
-([[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]]
-through [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]])
+source-registry claims proved at tier 0
+([[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]]
+through [[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]])
 together with the gap-forced cheapness floor
 [[theory/g2_divergence/div/L546_gap_forced_cheapness_floor/_index|L546]], and
 the later filings
@@ -764,7 +770,9 @@ what has been ruled out reads the walls and the no-go claims; both
 ledgers are exact.
 
 **Relocated and unfiled results.** Eleven results relocated at recorded
-standing have tier-0 claim folders in this area: the chain-pin weld
+standing have claim folders in this area, four at tier 0 (L541--L544)
+and seven (L535--L540 and L545) open, since nothing of their statements
+is proved in this tree: the chain-pin weld
 [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], the corridor
 entrance-band package
 [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]],

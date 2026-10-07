@@ -26,19 +26,22 @@ statement: |
   exceptional set added or discarded — and a complete DFA for it is
   effectively constructible from k. Moreover, writing each residue
   class c mod 2^k as {n : n = c + m 2^k, m >= 0}, membership
-  collapses per class to n in D_k iff n's class has a dip level and
-  n >= N_c, with effective high-part threshold
-  M_c = max(0, ceil((N_c - c)/2^k)); for every even k <= 18 and
-  every class c, M_c is 0 or 1. For even k = 2..18 the minimal
-  complete-DFA state counts (dead state included) are exactly 5, 7,
-  10, 25, 38, 75, 118, 352, 645. Scope: the step data (3, +1) only;
-  no assertion for cousin step data, and no assertion about minimal
-  sizes at odd k. [map: shortcut T]
+  collapses per class to n in D_k iff n's class has a dip level (a
+  level j <= k whose length-j parity prefix p, with a_p ones, has
+  d_p = 2^j - 3^{a_p} > 0; _proof.md Step 1) and n >= N_c (the least
+  descent threshold N_p over the class's dip levels; Step 3), with
+  effective high-part threshold M_c = max(0, ceil((N_c - c)/2^k));
+  for every even k <= 18 and every class c with a dip level, M_c is
+  0 or 1. For even k = 2..18 the minimal complete-DFA state counts
+  (dead state included) are exactly 5, 7, 10, 25, 38, 75, 118, 352,
+  645. Scope: the step data (3, +1) only; no assertion for cousin
+  step data, and no assertion about minimal sizes at odd k. [map:
+  shortcut T]
 status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T16:30:00Z
-updated: 2026-10-07T20:31:13Z
+updated: 2026-10-07T22:04:24Z
 ---
 
 # theory/models_computation/L20_dk_exactly_regular
@@ -134,16 +137,62 @@ adversarial per-class at threshold boundaries, and at deep high-part members
 of every class at k = 16, 18 — together closing the large-n comparator regime
 where exhaustion alone stops at 2^18), exact minimal counts at all nine even
 k, the M_c in {0, 1} census, and mutation probes (a bumped class threshold and
-a flipped comparator acceptance are both caught). The whole statement
-survived an independent fresh-context refutation-charge review as of
-2026-09-18 (reviewer: fresh-context session, Claude Fable 5.1; verdict
-**refutation-failed**), graded **PASS** by a separately spawned fresh-context
-grader (Claude Fable 5.1), distinct from author and reviewer; the record is
-retained under
-[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
+a flipped comparator acceptance are both caught). The whole statement as
+frozen on 2026-10-07, after its repair that day, survived a second
+independent fresh-context refutation-charge whole-claim review (reviewer:
+fresh-context session, Opus 5.5; verdict **refutation-failed**), graded
+**PASS** by a separately spawned fresh-context grader (Opus 5.5), distinct
+from author and reviewer; the record is retained under
+[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]],
 whose filing page names the subject by date and paths, the reviewer and the
-grader by role and model, the legs with their rerun lines and the dependency
-reading. The review re-derived every proof step by hand (the Terras
+grader by role and model, the legs with their rerun lines and the filing
+facts. The grade's PASS is the tier-1 acceptance: this card cites the grade
+(`evidence/verify/refutation_review_2/grade.md`) and the report
+(`evidence/verify/refutation_review_2/report.md`) and asserts no tier of its
+own. It covers the `statement:` field with its Conventions and Scope
+paragraphs, [_proof.md](_proof.md), `evidence/main.py` and
+`evidence/util/dk_dfa.py` as they stood on 2026-10-07, with the shared
+`tools/` helpers they import as required input, and has no premise condition:
+the frozen statement and proof consume no claim (L22 is a data remark and a
+convention cross-reference, L129 a scoping pointer, L21 and L69 convention
+cross-references), so dependency standing at filing, 2026-10-07, is vacuous
+and no premise's later standing can make this acceptance stale. The reviewer
+re-derived the threshold form, the per-class collapse with the M_c formula
+and the construction, with a hand Myhill-Nerode count of five residuals at
+k = 2; reran the author evidence (22 and 44 checks, exit 0); and attacked the
+minimal-size table together with the threshold exactness by a different rho
+source (read off the orbit), an unshared DFA with the clamped ceil-halving
+update minimised by Hopcroft's algorithm, an automaton-free Myhill-Nerode
+lower bound at k <= 8, and planted slips showing the checks can fail
+(`review_leg.py`, 92 checks). The grader re-derived the Terras step, the
+threshold form, the collapse, the construction and the k = 2 machine by
+hand, reran the author evidence and the reviewer's leg, and recomputed the
+M_c census and the nine counts by a third minimisation primitive, bottom-up
+hash-consing of the trie (`grader_check.py`, 40 checks). The reviewer
+disclosed one exposure: a directory listing of `evidence/` and
+`evidence/verify/` showed file and folder names, including the earlier
+`refutation_review` folder, with no contents read; the grade rules it
+immaterial by the content test. The report was returned as text and filed
+verbatim by the commissioner before the grade, which the grade rules meets
+the report contract. Two minor findings, neither touching the statement field
+nor a checklist failure, remain open as wording repairs in
+[_proof.md](_proof.md) that the grade recommends and does not require: Step
+2's parenthetical "(fix the low j bits, accept any canonical continuation)"
+misses a class member whose word is shorter than j letters (witness: j = 3,
+p = "010", s_p = 2, member 2 with word "01"), the conclusion standing (F1);
+and the Construction's "because two independent implementations of it agree"
+has no support inside the frozen evidence (F2). Each, made exactly as the
+grade words it and disclosed here, leaves the acceptance in force. The
+earlier record,
+[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
+is the refutation-charge review of the statement as of 2026-09-18 (reviewer:
+fresh-context session, Claude Fable 5.1; verdict **refutation-failed**),
+graded **PASS** by a separately spawned fresh-context grader (Claude Fable
+5.1); its filing page names the subject by date and paths, the reviewer and
+the grader by role and model, the legs with their rerun lines and the
+dependency reading. Its PASS was the tier-1 acceptance of the statement as it
+stood before the 2026-10-07 repair, and it warrants no tier for the current
+statement. That review re-derived every proof step by hand (the Terras
 bijection, the threshold form, the exact union and the per-class collapse)
 and the k = 2 machine by a hand Myhill-Nerode computation, reran the author
 evidence in both modes (22 and 44 checks, exit 0), and rebuilt the claim by
@@ -171,27 +220,21 @@ by the evidence only through the count table and not at k = 2, and the two
 M_c = 1 thresholds only by the census leg (F5); the M_c = 1 classes are
 exactly c = 0 and c = 1 at every even k <= 18, data not claimed (F6); the
 sigma(1) check reads a step cap as "undefined" for a trivial fact (F7); and
-full-mode runtime measured 8.4 s against the docstring's "~13 s" (F8). The
-grade's PASS is the tier-1 acceptance: this card cites the grade
-(`grade.md`) and the report (`report.md`) and asserts no tier of its own. It
-covers the statement field, the Conventions and Scope paragraphs,
-[_proof.md](_proof.md), `evidence/_index.md` less its `verify/` row,
-`evidence/main.py` and `evidence/util/dk_dfa.py` as they stood on 2026-09-18.
-Since that date this folder has changed only in this card's tier line,
-`updated:` stamp and body, the `verify/` pages' descriptions and rows, the
-`verify/` row and `updated:` stamp of `evidence/_index.md`, the added record,
-the leaf-page delimiter carried into `_proof.md` on 2026-10-01, and two of the
-review's wording repairs made on 2026-10-07; apart from that delimiter the
-current text differs from the reviewed text only by these repairs: Step 0's
-Terras sentence in [_proof.md](_proof.md) reads v_j = T^j(n) mod 2 for
+full-mode runtime measured 8.4 s against the docstring's "~13 s" (F8). That
+acceptance covered the statement field, the Conventions and Scope
+paragraphs, [_proof.md](_proof.md), `evidence/_index.md` less its `verify/`
+row, `evidence/main.py` and `evidence/util/dk_dfa.py` as they stood on
+2026-09-18. Between that date and the freeze of 2026-10-07 the reviewed text
+changed, apart from the leaf-page delimiter carried into `_proof.md` on
+2026-10-01, only by three of that review's wording repairs: Step 0's Terras
+sentence in [_proof.md](_proof.md) reads v_j = T^j(n) mod 2 for
 v_0 = n mod 2 and says T^j(n) moves by the odd number 3^a where it called
-3^a 2^j odd (F1), and the Scope paragraph reads "Step 1" for "step 2" (F2);
-the repair to the statement field (F3) is an open Roadmap item, an edit to a
-reviewed byte disclosed here when made. Dependency reading: `depends_on` is
-empty and the proof consumes no claim as a premise (L22 is a data remark and
-a convention cross-reference, L129 a scoping pointer, L21 and L69 convention
-cross-references), so no premise's later standing can make this acceptance
-stale. An earlier fresh-context round left its second-route harness (a
+3^a 2^j odd (F1), the Scope paragraph reads "Step 1" for "step 2" (F2);
+and on 2026-10-07 the statement's census clause was corrected from "every
+class c, M_c is 0 or 1" to "every class c with a dip level, M_c is 0 or 1",
+with dip level and N_c now defined in the statement by pointer to
+[_proof.md](_proof.md) Steps 1 and 3 (F3); the second review is of that
+repaired text. An earlier fresh-context round left its second-route harness (a
 complete-DFA rebuild with a third comparator semantics and its own Moore
 minimization, the odd-k minimal table k = 1..17 — whose non-Beatty levels
 exactly repeat the k-1 size, corroborating
@@ -215,18 +258,33 @@ door. No Lean declaration exists for this claim in this tree.
 - [x] Proved by the self-contained argument on [_proof.md](_proof.md)
   (prefix algebra, exact threshold form, per-class collapse, and the
   trie-plus-shared-comparator DFA with exact minimal counts).
-- [x] Tier 1: filed at `evidence/verify/refutation_review/` — the subject by
-  date and paths, the fresh-context reviewer's report with its
-  restatement, attacks and verdict refutation-failed, the reviewer's legs and
-  planted controls with recorded outputs, the grader's check, and the grade
-  PASS by a grader distinct from author and reviewer.
-- [ ] The review's recommended wording repairs, each an edit to a reviewed
-  byte disclosed on the standing line when made: the proof's Step 0 Terras
-  sentence reads v_j for v_0 and says the quotient T^j(n) moves by the odd
-  3^a (F1, made 2026-10-07); the Scope paragraph's "step 2" reads Step 1
+- [x] Tier 1 for the statement as frozen on 2026-10-07: filed at
+  `evidence/verify/refutation_review_2/` — the subject by date and paths, the
+  fresh-context reviewer's report with its restatement, attacks and verdict
+  refutation-failed, the reviewer's leg with its recorded output, the
+  grader's check, and the grade PASS by a grader distinct from author and
+  reviewer.
+- [ ] The second review's recommended wording repairs in
+  [_proof.md](_proof.md), each to be made exactly as the grade words it and
+  disclosed on the standing line: Step 2's parenthetical should describe the
+  canonical words of length >= j whose first j letters are the low j bits of
+  s_p, together with the word of s_p when it is shorter than j letters (F1);
+  the Construction's "because two independent implementations of it agree"
+  should be deleted (F2). Neither affects the verdict or the acceptance.
+- [x] Tier 1 for the statement as it stood on 2026-09-18: filed at
+  `evidence/verify/refutation_review/` — the subject by date and paths, the
+  fresh-context reviewer's report with its restatement, attacks and verdict
+  refutation-failed, the reviewer's legs and planted controls with recorded
+  outputs, the grader's check, and the grade PASS by a grader distinct from
+  author and reviewer. It warrants no tier for the statement repaired on
+  2026-10-07.
+- [x] The 2026-09-18 review's recommended wording repairs, each an edit to a
+  reviewed byte disclosed on the standing line when made: the proof's Step 0
+  Terras sentence reads v_j for v_0 and says the quotient T^j(n) moves by the
+  odd 3^a (F1, made 2026-10-07); the Scope paragraph's "step 2" reads Step 1
   (F2, made 2026-10-07); the statement's census sentence should say "every
   class with a dip level" and define dip level and N_c, or point to the proof
-  for them (F3, open). None affects the verdict.
+  for them (F3, made 2026-10-07). None affects the verdict.
 - [x] An earlier fresh-context round rebuilt the DFA with a third comparator
   semantics and its own minimization, retained as the reviewer harness under
   `evidence/verify/`, and closed the one thin regime (deep high-part members

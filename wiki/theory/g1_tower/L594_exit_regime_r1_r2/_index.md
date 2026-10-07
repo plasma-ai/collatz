@@ -21,7 +21,7 @@ statement: |
   with g = 1 the Mersenne carry is 2^1 − 1 = 1, so the cofactor law
   gcd(m, m′) | 2^g − 1 forces gcd(m, m′) = 1: CONSECUTIVE MANTISSAS ACROSS
   A GAP-1 HOP ARE COPRIME. Consequently every consequence of the cofactor
-  law is satisfied VACUOUSLY on gap-1 hops, and no cofactor-conditioned
+  law is satisfied IDENTICALLY on gap-1 hops, and no cofactor-conditioned
   local law can price the near-critical regime — read exactly as the
   colon clause that follows, which is all this sentence quantifies:
   adjoining gcd(m, m′) | 2^g − 1 as a per-window or per-stretch
@@ -37,20 +37,24 @@ statement: |
   (read live at its row): along the door's refuting witness families (the
   per-window family and the iterated near-critical staircase) the bank
   strictly decreases (m_{i+1} < m_i, exact bracket m_1 < m_0 < 4·m_1 per
-  hop), so an infinite tail of such hops on any orbit would have g_n ≤ 1
+  hop), so an infinite tail of regime hops (g_n = 1, m_{n+1} ≤ m_n, which
+  the witness hops satisfy strictly) on any orbit would have g_n ≤ 1
   and m_n ≤ m_N — a bounded-(g, m) anchor tail, which L579(iv) excludes
   on every divergent orbit — hence, under that conditional and nothing
   stronger, THE CONFIGURATION THAT KILLS EVERY UNCONDITIONAL COST LAW
-  CANNOT PERSIST ON THE DIVERGENT SIDE: A DIVERGENT ORBIT LEAVES THE
-  NEAR-CRITICAL GAP-1 NON-INCREASING-BANK REGIME INFINITELY OFTEN.
+  (the door's name for this regime, not a clause proved here) CANNOT
+  PERSIST ON THE DIVERGENT SIDE — read exactly as the colon clause that
+  follows, which is all this sentence quantifies: A DIVERGENT ORBIT
+  LEAVES THE NEAR-CRITICAL GAP-1 NON-INCREASING-BANK REGIME INFINITELY
+  OFTEN (infinitely many of its hops lie outside the regime).
   (Exit DENSITY is not claimed: L579(iv) yields
   exits infinitely often; arbitrarily long finite near-critical stretches
   remain possible on divergent orbits.) [map: T]
 status: proved
 tier: 1
-depends_on: [L379, L577, L579, L428]
+depends_on: [L379, L577, L579]
 created: 2026-07-30T02:55:00Z
-updated: 2026-10-07T20:21:10Z
+updated: 2026-10-07T21:36:28Z
 ---
 
 # theory/g1_tower/L594_exit_regime_r1_r2
@@ -111,11 +115,48 @@ clause asserts exactly what this run regenerates and nothing beyond it.
 
 ## Current standing
 
-Proved as repaired, tier 1 on a graded independent review whose acceptance,
-written conditional on its premises' tiers, is in force from this landing;
-the card cites the grade and asserts no tier of its own. Two fresh-context
-reviews of the repaired statement as of 2026-09-17T18:18:48Z are retained
-under this claim's `evidence/verify/`. The first,
+Proved, tier 1 on a graded independent review of the current statement;
+the card cites the grade and asserts no tier of its own. The record of
+standing is
+[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle3/_index|refutation_review_cycle3/]],
+a fresh blind refutation-charge whole-claim review of the statement as
+corrected on 2026-10-07. Its frozen subject is the `statement:` field of
+this card and `_proof.md` as they stood at 2026-10-07T20:58:51Z, with the
+evidence program (`evidence/main.py`, `evidence/bar_currency_witness.py`,
+`evidence/exit_price_probe.py`) and the statement fields and standing rows
+of L379, L577, L579 and L428; the reviewed text is the current text. The
+reviewer (independent fresh-context reviewer, model Opus 5.5; `report.md`)
+re-derived R-1 from THEOREM U and R-2's witness bracket for every depth,
+attacked an infinite regime tail (the trivial cycle, which is convergent)
+and the width of the `g = 1` regime, recounted the census on the
+accelerated hop map and rebuilt the witness families by backward 3-adic
+CRT (`independent_check.py`), and returned **refutation-failed**. The
+grader (fresh-context grader, model Opus 5.5, distinct from the author and
+the reviewer; `grade.md`) re-derived both parts, reran the evidence program
+and the reviewer's leg, graded the report **PASS**, and asserted tier 1 for
+L594, "R-1 outright and R-2 as the explicit conditional on L579(iv) that
+the statement carries", for the statement as frozen on 2026-10-07. That
+scope binds: R-2 stays conditional on L579(iv), read live at its row, and
+the warrant covers neither an unconditional R-2 nor any exit density. A
+later change to the `statement:` field ends the grade's coverage of the new
+text, and a repair of the reviewer's finding F1 (Roadmap) touches reviewed
+evidence bytes and is disclosed here when made. The reviewer returned the
+report as text and the commissioner filed it verbatim on
+2026-10-07T21:09Z, before the grade; the grader confirmed the filed file
+byte-identical to the returned text. The reviewer disclosed two exposures,
+and the grader ruled each "immaterial; independence stands": the command
+that read the premises' standing rows also matched L594's own row
+(`proved`, tier 1), which carries no mathematics and was seen after the
+subject had been read and the evidence rerun; and a directory listing
+showed the names, only, of `refutation_review_cycle1/` and
+`refutation_review_cycle2/`, which the assignment's "fresh blind cycle"
+already implied. The grade's acceptance holds while L379, L577 and L579
+read tier at least 1 with no stale mark; at filing, on 2026-10-07, all
+three read proved, tier 1, with no stale mark, so it is in force.
+
+The two earlier records under `evidence/verify/` review the statement as it
+stood from 2026-09-17T18:18:48Z until the wording correction of 2026-10-07,
+and warrant no tier for the current statement. The first,
 [[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle1/_index|refutation_review_cycle1/]],
 is a focused record carrying no tier: the reviewer (fresh-context session,
 Claude Fable 5.1) returned refutation-failed, and the grader (separately
@@ -123,11 +164,11 @@ spawned fresh-context session, Claude Fable 5.1) recorded WITHHELD on an
 isolation boundary -- the reviewer's disclosed over-read of this card's
 body -- not on the mathematics, which it found sound. The second,
 [[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle2/_index|refutation_review_cycle2/]],
-is the record of standing: on a tightened read set that excluded this
-card's body, the first-cycle report and every grade, the reviewer
-(fresh-context session, Claude Fable 5.1; `report.md`) re-derived THEOREM U
-and R-1, R-2's bracket and tail argument, recounted the census along the
-3n+1 map (`recount_c_map.py`) with the arithmetic checks in
+was the record of standing for that earlier text: on a tightened read set
+that excluded this card's body, the first-cycle report and every grade, the
+reviewer (fresh-context session, Claude Fable 5.1; `report.md`) re-derived
+THEOREM U and R-1, R-2's bracket and tail argument, recounted the census
+along the 3n+1 map (`recount_c_map.py`) with the arithmetic checks in
 `math_checks.py`, ran four planted controls, and returned
 **refutation-failed** -- "Both parts survive: R-1 is a one-line
 consequence of THEOREM U ... and holds on every gap-1 hop; R-2's bracket
@@ -145,46 +186,47 @@ exposure — a `grep` for front-matter keys on the card returned its key lines
 134 as of 2026-09-17T18:18:48Z, fragments of the evidence link description
 and of this Current standing section as it then read, recounting the
 pre-repair refutation) — which the grader checked against the frozen card
-and ruled "immaterial; independence stands", the fragments carrying "no
-mathematics beyond what the statement says (R-2 is conditional on L579(iv))
-and no verdict content beyond the fact, already implicit in a 'second cycle'
-assignment, that a prior pass existed"; the record's filing page states the
-ruling. At filing L577 and L579 so read, but L379 -- THEOREM U, load-bearing
-for both parts -- read tier 0 (lowered on 2026-09-17T20:31:07Z for want of a
-retained record of its own; as of 2026-09-17T18:18:48Z it read tier 1), and
-L579 was then lowered to tier 0 on 2026-09-18T01:58:31Z on the same ground
-(as of 2026-09-18T00:26:09Z it read tier 1). The grade was
-written conditional on those tiers, so the condition governed: the
-acceptance stayed out of force and the row author-recorded through
-2026-09-18T05:42:56Z; the filing page records the rows read. The condition
-is met at this landing. L379 reads tier 1 on the regrade of its
-refutation-charge review as of 2026-09-18T00:26:09Z, filed under its card at
-`wiki/theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review/`
-(promoted in the order L328, L376, L379); L579 reads tier 1 on the blind
-re-review as of 2026-09-18T03:50:30Z (verdict refutation-failed), filed
-under its card at
-`wiki/theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review/`
-with its grade's conversion condition met in the same landing, in the order
-L29, L379, L579; L577 reads tier 1 on its own record. So the acceptance is
-in force in the order L577, L579, then L594, recorded here and on the
-cycle-2 filing page, and this row stands at tier 1 citing `grade.md`. The
-reviewed text is the current text of the statement: the statement field is
-unchanged since 2026-09-17T18:18:48Z (the lowering of 2026-09-17T20:31:07Z
-changed only standing prose and one tier gloss); in `_proof.md` only the
-L379 tier gloss of its Setting line has changed since the reviewed text: the
-lowering of 2026-09-17T20:31:07Z changed it to read L379 as author-recorded,
-and on 2026-10-07 it was restored to tier 1, the ledger's tier and the tier
-the reviewed text gave; no step of the proof changed. The reviewer's
-Findings 2-4 (wording repairs) are not applied; any such edit is a new
-revision. Flagged, not changed: `depends_on` lists L428 although the proof
-re-derives the cofactor law it cites from THEOREM U, so the edge is
-attribution only, not a consumed premise (the grader's flag and the first
-cycle's finding 3). The statement's gloss "L379, tier 1" records the ledger
-as it stood when the statement was filed and reads so again. Row citations
-read live tiers: L379 tier 1 (fenced to hop identities; tier 0 from
-2026-09-17T20:31:07Z through 2026-09-18T05:42:56Z), L577 tier 1, L579 tier 1
-(tier 0 from 2026-09-18T01:58:31Z through 2026-09-18T05:42:56Z; as of
-2026-09-18T00:26:09Z it read tier 1), L428 open (attribution).
+and ruled "immaterial; independence stands"; the record's filing page
+states the ruling. At filing L577 and L579 so read, but L379 -- THEOREM U,
+load-bearing for both parts -- read tier 0 (lowered on 2026-09-17T20:31:07Z
+for want of a retained record of its own; as of 2026-09-17T18:18:48Z it
+read tier 1), and L579 was then lowered to tier 0 on 2026-09-18T01:58:31Z
+on the same ground (as of 2026-09-18T00:26:09Z it read tier 1). The
+condition governed: the acceptance stayed out of force and the row
+author-recorded through 2026-09-18T05:42:56Z. It came into force when L379
+read tier 1 on the regrade of its refutation-charge review as of
+2026-09-18T00:26:09Z, filed under its card at
+`wiki/theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review/`,
+and L579 read tier 1 on the blind re-review as of 2026-09-18T03:50:30Z
+(verdict refutation-failed), filed under its card at
+`wiki/theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review/`;
+L577 read tier 1 on its own record. From then until 2026-10-07 the row
+stood at tier 1 citing the cycle-2 grade, for the statement as it stood
+before 2026-10-07. On 2026-10-07 the statement's wording was corrected per
+the cycle-2 reviewer's Findings 2-4 (`report.md`, Findings), each change
+pinning the reading under which the reviewer and grader found the clause
+proved: R-1's "satisfied VACUOUSLY" to "satisfied IDENTICALLY" (the
+cofactor law is a theorem on every hop); R-2's "an infinite tail of such
+hops" to an infinite tail of regime hops (g_n = 1, m_{n+1} ≤ m_n), which
+the witness hops satisfy strictly; the label "THE CONFIGURATION THAT KILLS
+EVERY UNCONDITIONAL COST LAW" fenced as the door's name for the regime, the
+sentence read exactly as its colon clause; and "LEAVES ... INFINITELY
+OFTEN" glossed as infinitely many hops outside the regime. The corrected
+statement was a new revision, reviewed afresh in the third cycle above. In
+`_proof.md`, the lowering of 2026-09-17T20:31:07Z changed the L379 tier
+gloss of its Setting line to author-recorded, and on 2026-10-07 it was
+restored to tier 1; no step of the proof changed. On 2026-10-07 L428 was
+dropped from `depends_on`: the proof re-derives the cofactor law it cites
+from THEOREM U, so the edge was attribution only, not a consumed premise
+(the cycle-2 grader's flag and the first cycle's finding 3; the third
+cycle's reviewer and grader found the same); L428 stays cited by name. The
+statement's gloss "L379, tier 1" records the ledger as it stood when the
+statement was filed and reads so again. Row citations read live tiers:
+L379 tier 1 (fenced to hop identities; tier 0 from 2026-09-17T20:31:07Z
+through 2026-09-18T05:42:56Z), L577 tier 1, L579 tier 1 (tier 0 from
+2026-09-18T01:58:31Z through 2026-09-18T05:42:56Z; as of
+2026-09-18T00:26:09Z it read tier 1), L29 tier 1 (inside L579(iv) only),
+L428 open (attribution).
 
 History, kept for the record and not the warrant for the current text.
 The pre-repair card was reviewed twice, both reports only in git history
@@ -240,20 +282,42 @@ statement.
   `evidence/verify/`: the first cycle as of 2026-09-17T18:18:48Z as a
   focused record (verdict refutation-failed; grade WITHHELD on an isolation
   boundary, no tier), and the second cycle at the same revision as the
-  record of standing (verdict refutation-failed; grade PASS asserting tier
-  1, R-1 outright and R-2 as the explicit conditional on L579(iv)), with
-  the reviewer's legs as runnable files.
-- [x] Tier 1 in force: the grade was written conditional on L379, L577 and
-  L579 reading proved at tier 1 with no stale mark, so the condition
-  governs; all three read so on retained records (L379's regrade and L579's
-  re-review filed under their own cards in the landing that set this row to
-  tier 1), and the row stands at tier 1 citing the cycle-2 grade, in the
-  order L577, L579, then L594.
-- [ ] Reconcile `depends_on`: L428 is attribution only (the proof
-  re-derives the cofactor law from THEOREM U); drop it to bare-id prose or
-  document a substantive consumption.
+  record of standing for that text (verdict refutation-failed; grade PASS
+  asserting tier 1, R-1 outright and R-2 as the explicit conditional on
+  L579(iv)), with the reviewer's legs as runnable files.
+- [x] Tier 1 in force for the statement as it stood before 2026-10-07: the
+  grade was written conditional on L379, L577 and L579 reading proved at
+  tier 1 with no stale mark, so the condition governed; all three read so
+  on retained records (L379's regrade and L579's re-review filed under
+  their own cards in the landing that set this row to tier 1), and the row
+  stood at tier 1 citing the cycle-2 grade, in the order L577, L579, then
+  L594, until the wording correction of 2026-10-07.
+- [x] Reconcile `depends_on`: L428 is attribution only (the proof
+  re-derives the cofactor law from THEOREM U), so it was dropped to a
+  citation by name.
+- [x] Wording correction of 2026-10-07 per the cycle-2 reviewer's Findings
+  2-4, a new revision of the statement.
+- [x] Fresh blind review of the corrected statement, frozen at
+  2026-10-07T20:58:51Z, filed as `evidence/verify/refutation_review_cycle3/`:
+  verdict refutation-failed; grade PASS asserting tier 1, R-1 outright and
+  R-2 as the explicit conditional on L579(iv); L379, L577 and L579 read
+  tier 1 with no stale mark at filing, so the row stands at tier 1 citing
+  that grade.
 
 **Next:**
 
 1. Consumers: the door's exit-price pose (what does the exit hop pay, in
    which currency) composes against this card's regime facts.
+2. Open finding F1 (cycle-3 report, confirmed by its grade; evidence only,
+   not verdict-bearing): `bar_currency_witness.py` prints `m_0 < 4*m_1` and
+   both pd flags without asserting them, so those clauses of
+   `evidence/main.py`'s docstring have no failing input. Repair: assert
+   `t['m'] < s['m']`, `s['m'] < 4 * t['m']` and both pd flags; the repair
+   touches reviewed evidence bytes and is disclosed in Current standing.
+3. Open wording flag (cycle-3 grade, for the owner): the "so" in R-2 ties
+   the tail bound to the witness bracket, while the bound follows from the
+   regime's definition. A repair is a new revision of the statement and
+   needs a fresh review before it holds a tier.
+4. Possible new claim (cycle-3 grade, for the owner): any infinite regime
+   tail is the trivial cycle, so every orbit that never reaches 1 leaves
+   the regime infinitely often, unconditionally; filing it needs its own id.

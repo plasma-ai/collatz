@@ -61,10 +61,11 @@ statement: |
   E-phase-aligned at the c-free offset delta_3(r) = 3^{r-1} =
   ord(2 mod 3^r)/2 (2^{3^{r-1}} == -1 mod 3^r) — a statement with
   NO c-slot at all. F3-W (the shift pairing never co-locates): for
-  r >= 2 the (r, E, c) and (r, E + delta_3(r), -c) mu-witnesses are
-  different integers — equal v_0 would force 2^E (2^{delta} - 1) =
-  2*rho, impossible since rho is odd and E >= 2 (4 | LHS, 2 || RHS);
-  their words always differ (letter sums E vs E + delta); at r = 1
+  2 <= r <= 6 (the cited identity's range) the (r, E, c) and
+  (r, E + delta_3(r), -c) mu-witnesses are different integers —
+  equal v_0 would force 2^E (2^{delta} - 1) = 2*rho, impossible
+  since rho is odd and E >= 2 (4 | LHS, 2 || RHS); their words
+  always differ (letter sums E vs E + delta); at r = 1
   the degenerate pairing is the two self-loops at v = 1 with loop
   letters v_2(3 + c) in {2, 1} — pole geometry. THEOREM F3 (shape
   verdict; named-class NO). On the theorem range (q = 3, r <= 6,
@@ -150,15 +151,15 @@ statement: |
   (mu-covariance) hypothesis; machine range r <= 5 windows plus
   r = 6 same-cell census anchors; the identity at r = 6 is cited,
   its shifted cells computed nowhere; r >= 7 and q != 3 are outside;
-  the lemmas F3-P/M/T/W are exact and uncapped; a fence-bounded
-  not-found outside the named classes is a fence datum, never a
-  non-existence datum. [map: charter family (Syracuse at q = 3),
-  ORBIT words]
+  the lemmas F3-P/M/T are exact and uncapped, F3-W exact for
+  2 <= r <= 6 with E uncapped; a fence-bounded not-found outside the
+  named classes is a fence datum, never a non-existence datum. [map:
+  charter family (Syracuse at q = 3), ORBIT words]
 status: proved
 tier: 0
-depends_on: [L252, L255, L256]
+depends_on: [L224, L245, L252, L255, L256]
 created: 2026-07-24T04:20:00Z
-updated: 2026-10-07T20:18:06Z
+updated: 2026-10-07T20:40:54Z
 ---
 
 # theory/wall/wallb/d4_d5/L257_f3_bar_verdict
@@ -287,8 +288,8 @@ mismatch at any cell (kills the F3-T reconstruction and the
 f3-c/g/h verdicts). (3) An in-window (word, sign) evaluation with
 SPA != MA — by the cited theorem this would be a C2'b counterexample
 at r <= 5, which routes to the identity's own pages before any local
-repair. (4) A shift-paired witness pair sharing v_0 at r >= 2 (kills
-F3-W). (5) A named exact observable outside the eight classes
+repair. (4) A shift-paired witness pair sharing v_0 at 2 <= r <= 6
+(kills F3-W). (5) A named exact observable outside the eight classes
 passing all five legs — the open residual any replacement candidate
 must probe; nothing here forecloses it. (6) A failure of any machine
 leg on re-run of this folder's evidence. (7) The blocked-population
@@ -330,8 +331,9 @@ M0 identity; the congruence-coordinate wall),
 [[theory/wall/wallb/d4_d5/L255_f2_bar_verdict/_index|L255]] (F2-D
 determinacy — the secondary kill on f3-a and f3-d),
 [[theory/wall/wallb/d4_d5/L256_f1_bar_verdict/_index|L256]] (F1-COH
-coherence, F1-SK skeleton). Cited in prose, outside this cluster:
-L245 and L224 (the C2'b theorem of record), L234 (the open-face
+coherence, F1-SK skeleton). Inputs outside this cluster: L245 and
+L224 (the C2'b theorem of record, consumed by F3-W and Theorem
+F3 (3)). Cited in prose, outside this cluster: L234 (the open-face
 statement of record), L253 (the append law and the E-shifts), L206 (the
 door conventions), the BS-3 atlas fence; the program page
 [[theory/wall/wallb/d4_d5/L258_flip_atom_face_obituary/_index|L258]]
@@ -340,7 +342,15 @@ were corrected: the general-q append law is cited as L253's proved law
 (it had been called tandem-verified execution), and the leg-(iv)
 E-pacing discharge, formerly attributed to L253, is this row's own
 classification; the L234 locator, given as sec 7, was corrected the
-same day to _proof sec 8, where the open-face sentence stands.
+same day to _proof sec 8, where the open-face sentence stands. On
+2026-10-07 the statement's F3-W range was corrected from r >= 2 to
+2 <= r <= 6, and the fence's uncapped lemmas from F3-P/M/T/W to
+F3-P/M/T, since the F3-W proof's step rho' = rho consumes the C2'b
+identity, a theorem only for r <= 6 (L245 clause (A) for r <= 5,
+L224 clause (A6) at r = 6); the proof's range was restricted to
+match. On 2026-10-07 depends_on was completed from
+[L252, L255, L256] to [L224, L245, L252, L255, L256], since F3-W and
+Theorem F3 (3) consume that identity.
 
 ## Roadmap
 

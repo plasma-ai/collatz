@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:30:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T21:09:23Z
 ---
 
 # theory/wall/chains/L245_direction_b_closure_r5/_proof
@@ -27,7 +27,8 @@ delta_3(r) = 3^{r-1}, bar_3(r) = 3^r - 2^r. Direction B of C2'b (the
 frame is L213's shift theorem) is the assertion that no blocked chain
 of (r, E + delta_3(r), +1) has rho* < mu_-(r, E); by the confinement
 theorems (L216) it is open exactly on very-high (mu_- > 2^{E+1})
-non-bar realized -1 classes at r >= 3. The proof closes that residual
+non-bar realized -1 classes at r >= 3 other than (4, 6) and (4, 8),
+which L216 closes by window lattice. The proof closes that residual
 for r <= 5 by making the candidate set per class finite and then
 empty.
 

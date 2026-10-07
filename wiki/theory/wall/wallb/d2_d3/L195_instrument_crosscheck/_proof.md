@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:35:00Z
-updated: 2026-10-07T20:20:18Z
+updated: 2026-10-07T20:41:36Z
 ---
 
 # theory/wall/wallb/d2_d3/L195_instrument_crosscheck/_proof
@@ -36,19 +36,21 @@ is even, x_{j+1} = x_j / 2, so 2^{j+1} x_{j+1} = 2^j x_j and the
 accumulated identity is unchanged (o and cp unchanged). If x_j is
 odd, x_{j+1} = (3 x_j + 1)/2, so 2^{j+1} x_{j+1} = 3 (2^j x_j) +
 2^j; substituting the inductive identity 2^j x_j = 3^{o_j} x_0 +
-cp_j multiplies the main term by 3 and adds 2^j >= 0 to the
-remainder. Every increment of cp is nonnegative, so cp >= 0. QED
+cp_j multiplies both terms by 3 and adds 2^j to the remainder, so
+cp_{j+1} = 3 cp_j + 2^j >= 0 whenever cp_j >= 0; hence cp >= 0. QED
 
 The fresh evaluator computes o by counting '1' letters of the parity
 word and cp by the subtraction cp = 2^k x_k - 3^o x_0; the lemma
-says this subtraction is the accumulated remainder and is >= 0
-exactly when o was counted correctly — which is why asserting the
-identity per window ties the parity-word route to a direct
-odd-count. The canonical evaluator counts odd steps directly and
-carries no remainder; the evidence asserts the identity using the
-CANONICAL side's o, so a discrepancy in either the word or the count
-on any compared window would surface as a sign violation or a
-mismatch.
+says this subtraction is the accumulated remainder, so it is >= 0
+when o is counted correctly. The sign alone does not certify o (an
+undercount by one leaves cp + 2 * 3^{o-1} x_0 > 0), but with cp fixed
+the identity 2^k x_k = 3^{o'} x_0 + cp holds for exactly one o' —
+which is why asserting the identity per window with an independently
+counted o ties the parity-word route to a direct odd-count. The
+canonical evaluator counts odd steps directly and carries no
+remainder; the evidence asserts the identity using the CANONICAL
+side's o, so a discrepancy in either the word or the count on any
+compared window would surface as a sign violation or a mismatch.
 
 ## 2. Schedule exactness
 

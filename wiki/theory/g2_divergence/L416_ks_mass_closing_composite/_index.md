@@ -3,7 +3,8 @@ name: theory/g2_divergence/L416_ks_mass_closing_composite
 desc: |
   L416 — REFUTED AS WRITTEN: its blanket assertion that the
   financing inputs have no claim card of their own here is false
-  because L536--L539 stand at tier 0. Successor: L565, whose own
+  because L536--L539 have claim cards here, all four open. Successor:
+  L565, whose own
   unconditional form was refuted as stated and re-scoped in place to a
   conditional KS-mass cashing lemma.
 tags: []
@@ -53,7 +54,7 @@ depends_on:
   - L330
   - L343
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T19:34:01Z
+updated: 2026-10-07T22:11:43Z
 ---
 
 # theory/g2_divergence/L416_ks_mass_closing_composite

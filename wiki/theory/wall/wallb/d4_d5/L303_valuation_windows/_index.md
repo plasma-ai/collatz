@@ -117,7 +117,7 @@ tier: 0
 depends_on:
   - L204
 created: 2026-07-24T03:35:00Z
-updated: 2026-10-07T19:40:28Z
+updated: 2026-10-07T22:12:09Z
 ---
 
 # theory/wall/wallb/d4_d5/L303_valuation_windows
@@ -157,11 +157,12 @@ cylinder + v_2 + |n| grammar -- is what the door's terminal shape
 specification demanded. The general affine collapse
 ([[theory/wall/wallb/d4_d5/L249_affine_collapse/_index|L249]]) that
 filed the kill of that shape (s4/s4b) is refuted as stated (its bar
-verdict consumed L204); the surviving kill is its successor
+verdict consumed L204); the surviving kill is its successor, through
+the refuted L560,
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]],
-which proves the consumed exclusion rows itself and leaves s4/s4b dead
+which proves the consumed exclusion rows itself; its kill of s4/s4b
 at q = 3 and on the twin off upper-density-0 sets, on its witnessed
-closure inventory.
+closure inventory, is its clause (v), open there.
 
 **Conventions.** "Density" unqualified is natural density; every
 verdict quantity is decided in integer or Fraction arithmetic
@@ -215,7 +216,11 @@ evidence here retire that defect by construction. No verifier dispute was ever
 raised against this row. The open face -- the full union's density, both
 directions -- is held at the
 [[research/wall/wallb/d4_d5/valuation_windows_l303/doors/full_union_density/_index|full_union_density]]
-door.
+door. On 2026-10-07 the proof's clause (i) gained the derivation of the
+K_0 induction certificate, which it had sketched: on p^s <= m < p^(s+1)
+a valid depth needs C' + s >= theta p^s, and the margin
+theta p^s - (C' + s), positive at s*, grows by theta p^s (p - 1) - 1 > 0
+per step, so no depth m >= p^(s*) is valid.
 
 **STALE VERIFICATION — sanctioned fragment-survival note.**
 The marking rule keeps a fragment-survival dependent stale: survival evidence
@@ -276,10 +281,11 @@ clause (ii) closing sentence was corrected from "the exclusion-ledger
 robustness then reasserts on the complement" to "the candidate never
 reaches the density-0 coordinate where L204(ii)-(iii) speak; no
 exclusion-ledger figure enters the kill", per the L204 statement's clause
-(ii) no-AP-tail hypothesis; the proof paragraph's "applies verbatim" is
-unchanged. The significance paragraph, which sits outside the statement
-span, carries the accurate relation, and since 2026-10-07 its citation of
-L249 names that row's refutation and the surviving successor L571.
+(ii) no-AP-tail hypothesis, and the proof paragraph's "applies verbatim"
+sentence was corrected the same way. The significance paragraph, which
+sits outside the statement span, carries the accurate relation, and since
+2026-10-07 its citation of L249 names that row's refutation and the
+surviving successor L571.
 
 ## Roadmap
 

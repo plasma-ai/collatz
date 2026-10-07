@@ -64,9 +64,9 @@ statement: |
   integer. [map: T]
 status: proved
 tier: 0
-depends_on: [L379, L428]
+depends_on: [L379]
 created: 2026-07-30T02:32:00Z
-updated: 2026-10-07T20:18:18Z
+updated: 2026-10-07T21:00:58Z
 ---
 
 # theory/g1_tower/L597_saturated_flat_family
@@ -105,10 +105,11 @@ obstruction record leans on the narrow wall: CGN's death on
 break_ledger_rate door]] cites this family as the algebraic core of its
 refutation. The construction consumes
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U (tier 1)
-and the cofactor law machinery of
-[[theory/g1_tower/L428_shared_break_ledger/_index|L428]] (an open row; the one
-fact used, `gcd(m, m') | 2^g - 1`, is a single substitution in THEOREM U,
-so no open premise enters the proof), plus the certificate
+and the cofactor law of
+[[theory/g1_tower/L428_shared_break_ledger/_index|L428]] (an open row cited
+by name only, not a dependency; the one fact used, `gcd(m, m') | 2^g - 1`,
+is a single substitution in THEOREM U, so no open premise enters the
+proof), plus the certificate
 `2^5 > 3^3`; the scope fence is part of the claim — a LOCAL family, no
 global pd, no divergence, no chaining.
 
@@ -140,7 +141,13 @@ fixed-coset counterfamily the statement now records as its witness
 (checked through `D = 500`; at `D = 2`, `(t, m, m') = (3, 79, 15)`). The
 wall clause is narrowed accordingly; the construction bullets stand
 verbatim. No report of either pass is retained in this tree, so the
-standing rests on the proof and evidence named here. Tier stays 0.
+standing rests on the proof and evidence named here. Tier stays 0. On
+2026-10-07 the proof page gained the verification of the statement's
+recorded counterfamily (gap 2, landing depth `D`, gcd 1, novelty 3 at
+reset entry `3D - 4`, and the `D = 2` tuple), which it had lacked and
+which neither evidence driver checks. On 2026-10-07 L428 was dropped from
+`depends_on`: the proof cites it only as the name of the cofactor law and
+derives the one fact it uses, `gcd(m, m') | 2^g - 1`, from THEOREM U.
 
 ## Roadmap
 

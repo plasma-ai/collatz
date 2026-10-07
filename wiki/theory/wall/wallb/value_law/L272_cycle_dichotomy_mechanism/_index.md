@@ -57,7 +57,8 @@ statement: |
   with v odd forces e even, e >= 2), and the single sub-2r
   candidate profile at r = 5 (E = 9) dies by exact partial-sum
   analysis. (M1-G, ANCHOR-ENTRY LEMMA) For odd q >= 3 and
-  c = +-1, the T_c-predecessors of 1 are exactly
+  c = +-1, the M_{q,c}-predecessors of 1 (on all odd integers,
+  q-divisible leaves included) are exactly
   {(2^e - c) / q : e >= 1, 2^e == c (mod q)} (oddness automatic);
   the anchor-adjacent letter set is at most one residue class mod
   ord_q(2), nonempty iff c lies in the subgroup <2> mod q. At
@@ -96,9 +97,9 @@ statement: |
   the c = +1 certification of B_1(r) = 2r on this page is
   r <= 10; inventory minima <= 10^5 under the stated caps;
   on-cycle dB tables are dual-window-certified cells only;
-  B_1 = s r at general admitting pairs is checked in-window only
-  (a general proof is open); box exactness r <= 2 is L264's,
-  unchanged.
+  B_1 = s r at admitting pairs beyond q = 3 is checked in-window
+  only (a general proof is open; at (3, +1) it fails from r = 22,
+  L314); box exactness r <= 2 is L264's, unchanged.
 status: proved
 tier: 0
 depends_on:
@@ -106,7 +107,7 @@ depends_on:
   - L254
   - L264
 created: 2026-07-24T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:42:36Z
 ---
 
 # theory/wall/wallb/value_law/L272_cycle_dichotomy_mechanism
@@ -218,7 +219,20 @@ no doors: the cycle-riding mechanism it was opened to test is
 closed by its own theorem (Consequence A), the spine-growth
 mechanism question lives on L264's door, and the general-r
 all-ones question is resolved (cross-note above). Machine
-evidence covers every load-bearing numeric.
+evidence covers every load-bearing numeric. On 2026-10-07 the
+statement's M1-G was corrected from the T_c-predecessors of 1 to
+the M_{q,c}-predecessors on all odd integers (T_c is defined on odd
+u coprime to q, yet the set holds the q-divisible leaves 21 at
+(3, +1) and 3 at (3, -1) listed on
+[[theory/wall/wallb/value_law/L264_spine_growth_skeleton/_index|L264]];
+dropping them instead would break "nonempty iff c in <2>" at
+Wieferich q such as (1093, +1)), its FENCES gloss from "general
+admitting pairs" to "admitting pairs beyond q = 3", with the
+(3, +1) failure from r = 22
+([[theory/wall/wallb/excursion/L314_diagonal_break/_index|L314]])
+named, and the proof's r = 5 kill was repaired to exclude a = 0 by
+e_0 >= 1 and to read 211 as the least rho over all depth-5 words
+with letters >= 1, not a realized state.
 
 ## Roadmap
 

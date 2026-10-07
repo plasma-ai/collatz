@@ -34,9 +34,10 @@ statement: |
   carry-free proxy. Thus multiplicity two is the minimal geometric
   schedule that meets the digit-forcing door's sub-critical bar.
 
-  The bridge lead's THEOREM R2 records that the `k=1` super-critical
-  side is already banked; that lead-resident fact is cited as context,
-  not consumed as support for this proposition. The sign-site is the
+  The bridge lead's THEOREM R2 banks every super-critical word, so the
+  `k=1` side is banked once this proposition shows it super-critical;
+  that lead-resident fact is cited as context, not consumed as support
+  for this proposition. The sign-site is the
   `+1` carry `C_t` (equivalently `S_t`) in the exact deficit; this row
   classifies schedule geography and asserts no packet nonvanishing.
   This is an author-recorded tier-0 statement on its own chain and
@@ -45,7 +46,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-31T23:25:09Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:43:43Z
 ---
 
 # theory/g1_tower/L698_pair_multiplicity_threshold
@@ -89,11 +90,18 @@ stated grid; it does not replace the quantified proof.
 ## Current standing
 
 **Candidate proof awaiting adversarial audit**, author-recorded at tier 0 on
-the digit-forcing door's own chain. No novelty or priority claim is made.
-Prior-art relations for the whole W/P1/K/NT package are recorded in
+the digit-forcing door's own chain. No novelty or priority claim is made. On
+2026-10-07 the statement's THEOREM R2 gloss was corrected from "records that
+the `k=1` super-critical side is already banked" to "banks every
+super-critical word, so the `k=1` side is banked once this proposition shows
+it super-critical" (the bridge lead
+[[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/_index|digit_forcing_alignment_bridge]]'s
+THEOREM R2, which banks super-critical words in general and does not name the
+single-run ladder). Prior-art relations for the whole W/P1/K/NT package are
+recorded in
 [[theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]'s prior-art
-section; growth-threshold comparisons of the `3^k`-versus-`2^(k+1)` flavor
-are ubiquitous in the cycle literature, with no located match for the
+section; growth-threshold comparisons of the `3^k`-versus-`2^(k+1)` flavor are
+ubiquitous in the cycle literature, with no located match for the
 exact-deficit statement -- a shape-level relation only.
 
 ## Roadmap

@@ -51,7 +51,7 @@ status: proved
 tier: 0
 depends_on: [L577, L606]
 created: 2026-08-01T00:01:49Z
-updated: 2026-10-07T20:10:13Z
+updated: 2026-10-07T20:39:11Z
 ---
 
 # theory/spine_potential/L607_transducer_carry_sustainability
@@ -138,7 +138,11 @@ unfenced forms are recorded in the derivation package as fence witnesses, with t
 terminal cycle `1 <-> 2` the standing counterexample witness).
 Tier 1 needs an independent fresh-context adversarial verification
 (`docs/anatomy.md` "Tiers"); none is recorded, and nothing here asserts
-it.
+it. On 2026-10-07 the derivation's N2 proof step `x/2 >= n_k/2 >=
+n_{k-2}` was corrected from the upper bound `n_k <= (9/4) n_{k-2} +
+15/4` to the lower bound `n_k >= (9/4) n_{k-2} >= 2 n_{k-2}` it needs
+(from `n_{j+1} = ceil(3 n_j/2) >= (3/2) n_j`, N1); N2's statement is
+unchanged.
 
 ## Roadmap
 

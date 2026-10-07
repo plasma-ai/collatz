@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T21:08:04Z
 ---
 
 # theory/wall/foundations/L31_divergent_boundary_conditions/_proof
@@ -68,12 +68,12 @@ constant collapses exactly: log 3 + log 2 + log(4/3) = log 8 =
 alpha_k >= 1/3. De-logarithmed, the chain is the integer statement
 n_0 * 8^{a(k)} >= 2^k (each odd step multiplies the value by at most
 4 = (3n+1)/n at n = 1, each even step by 1/2, and n_k >= 1), tight
-exactly at n_0 = 2^m, k = m. If the orbit reaches 1 at time k_0 it
-rides the cycle (1, 4, 2) with one odd step per three, so
-a(k) = a(k_0) + (k - k_0)/3 + O(1) and alpha_k -> 1/3. Tightness on
-the trivial cycle: at n_j = 1 the error term is exactly log(4/3),
-and per lap log 3 - 2 log 2 + log(4/3) = 0 — every inequality in the
-chain is an equality in the limit.
+exactly at the pairs (n_0, k) = (2^m, m + 3j) with m, j >= 0. If the
+orbit reaches 1 at time k_0 it rides the cycle (1, 4, 2) with one odd
+step per three, so a(k) = a(k_0) + (k - k_0)/3 + O(1) and
+alpha_k -> 1/3. Tightness on the trivial cycle: at n_j = 1 the error
+term is exactly log(4/3), and per lap log 3 - 2 log 2 + log(4/3) = 0 —
+every inequality in the chain is an equality in the limit.
 
 **(iii)(c) Divergence window, graded form, envelope.** Rearranging
 (ii): a(k) log 3 - (k - a(k)) log 2 = log n_k - log n_0 - E_k,
@@ -203,11 +203,11 @@ with error terms in [log(2/3), 0), so on a period
 0 = a log 3 - e log 2 + E_p with E_p < 0 forces 3^a > 2^e — the
 cycle inequality reverses, integer form via the (i)-analog
 n_0 (2^e - 3^a) = rho_p < 0 (every summand of rho carries the sign
-of the additive constant -1). The two known positive 3n-1 cycles
-comply: the period-5 cycle through 5 (odd values {5, 7}) has
+of the additive constant -1). The two known nontrivial positive 3n-1
+cycles comply: the period-5 cycle through 5 (odd values {5, 7}) has
 delta = 2/5 with 6^2 = 36 > 32 = 2^5, and the period-18 cycle
 through 17 (odd values {17, 25, 37, 55, 41, 61, 91}) has
 delta = 7/18 with 6^7 = 279936 > 262144 = 2^18 — both sit just
 above the threshold that 3n+1 cycles must sit strictly below. (The
-negative-integer C-cycles through -1, -5, -17 are the same objects
-under n -> -n.) QED
+negative-integer C-cycles through -5 and -17 are these two cycles under
+n -> -n, and the one through -1 is the trivial 3n-1 cycle (1, 2).) QED

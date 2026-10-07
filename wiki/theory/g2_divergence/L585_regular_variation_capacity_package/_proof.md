@@ -7,7 +7,7 @@ tags: []
 sources:
   - https://doi.org/10.1017/CBO9780511721434
 created: 2026-07-29T00:00:00Z
-updated: 2026-07-29T23:28:42Z
+updated: 2026-10-07T21:36:06Z
 ---
 
 # theory/g2_divergence/L585_regular_variation_capacity_package/_proof
@@ -18,6 +18,14 @@ updated: 2026-07-29T23:28:42Z
 
 Write \(w(x)=x^{-\rho}L(x)\), with \(L\) positive and slowly varying, and
 \(y_x=(2x-1)/3\) on \(x\equiv2\pmod3\).
+
+Here \(L\) is a positive measurable slowly varying function on
+\([X,\infty)\) (BGT
+[[../library/bingham_goldie_teugels_regular_variation/theorem_1_2_1|(1.2.1)]]),
+and \(w\) is the restriction of \(x^{-\rho}L(x)\) to the integers; both
+theorems below apply to \(L\) itself and are evaluated at integer points.
+A weight given only on the integers is read through such an extension,
+which for a slowly varying sequence is BGT § 1.9 (not held).
 
 If \(\rho<1\), choose \(\eta>0\) with \(\rho+\eta<1\).  Potter's lower
 bound (BGT
@@ -74,7 +82,8 @@ need not be compared with \(\delta(x)\): since \(\delta>0\), \(L\) is
 decreasing, and \(y_x<2x/3\).  Thus the exact odd-preimage term is strictly
 larger than the fixed-\(2/3\) proxy, which is already \(>2\) eventually.
 
-The local-ratio hypothesis is necessary for this conclusion.  For
+The local-ratio hypothesis cannot be replaced by normalized slow variation
+alone.  For
 
 \[
 \delta(x)=\frac a{\log x}
@@ -119,7 +128,8 @@ Pw
 
 At a gated point, \((Pw)(x)=w(2x)+w((2x-1)/3)\), so the branch ratio is at
 most \(\lambda=2-(2-\lambda)\).  Clause 2a excludes regular variation.
-This proves 2c.
+A regularly varying weight of positive index is not summable, since Theorem
+1.5.6(i) bounds it below by a positive power of x.  This proves 2c.
 
 ## 4. Finite-antichain feasibility
 

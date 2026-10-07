@@ -2,8 +2,8 @@
 name: research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band
 desc: |
   Dormant door recording the one EXECUTED pass at the contraction
-  question and the corridor entrance band (filed at recorded standing
-  as L535 and L536): the chain-pin weld lemmas D1-D5,
+  question and the corridor entrance band (quoted as the open rows
+  L535 and L536): the chain-pin weld lemmas D1-D5,
   the tilt-survival theorem closing the entrance band uniformly in
   the level j, the ceiling theorem killing per-letter Collatz-Wielandt
   certificates, and exact-rational CW brackets h_2, h_3, h_4, h_6 at n = 1200
@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T11:58:00Z
-updated: 2026-10-07T20:47:51Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band
@@ -26,9 +26,9 @@ updated: 2026-10-07T20:47:51Z
 the block-run entry-count cap, through the corridor channel. This door records
 that one full pass at the sibling's contraction question and at the corridor
 entrance band has already been RUN, so that nobody re-derives it blind or
-relies on it beyond its standing. Everything below is author-recorded (tier 0),
-filed as the chain-pin weld L535 and the entrance-band package L536: recorded
-here, independently warranted nowhere in this tree.
+relies on it beyond its standing. Everything below is author-recorded,
+quoted as the open rows L535 (the chain-pin weld) and L536 (the entrance-band
+package): recorded here, independently warranted nowhere in this tree.
 
 **What the pass established (recorded standing).** (1) CHAIN-PIN
 WELD: one-line lemmas D1-D5 (last return; unique realizer via the
@@ -73,7 +73,7 @@ occupancy, and the sole corridor residual is the MIDDLE-BAND WEDGE
 {(gamma, w): gamma*(j,w) < gamma < 1 + j^{3+eps}/2, w <= W_F(j)}.
 
 **Filing route.** The chain-pin weld and the entrance-band package are
-filed, respectively, as tier-0 claims
+filed, respectively, as the open rows
 [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]] and
 [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]].
 Filing is not graduation: neither claim carries an in-tree warrant

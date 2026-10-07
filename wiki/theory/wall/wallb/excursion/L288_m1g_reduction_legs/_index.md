@@ -66,9 +66,10 @@ statement: |
   certifies a chain-mean letter bound above 1, while the certified
   truth on real chains is mean 2 (r <= 10; bare cite L272, whose
   named open this claim reduces): all-ones optimality is INVISIBLE
-  to congruence data at every finite level, and any proof must
-  consume magnitude data -- RX1's port factors are exactly the
-  magnitude data the relaxation discards.
+  to congruence data at every finite level, and any all-r proof
+  would have had to consume magnitude data (moot: the all-r
+  reading is refuted from r = 22, L314) -- RX1's port factors are
+  exactly the magnitude data the relaxation discards.
 
   NAMED CONSEQUENCE (the excursion reduction, an iff):
   B_1^+(r) = 2r for all r iff every excursion of length l (a
@@ -91,7 +92,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T20:06:59Z
+updated: 2026-10-07T20:39:50Z
 ---
 
 # theory/wall/wallb/excursion/L288_m1g_reduction_legs
@@ -169,7 +170,12 @@ both signs, the tower battery with its sharpness control, and the
 self-loop legs with the exclusivity control, in exact integer
 arithmetic. The excursion reduction's certification story continues
 on [[theory/wall/wallb/excursion/L297_excursion_ledger/_index|L297]] and
-its successors in this stratum.
+its successors in this stratum. On 2026-10-07 the statement's RX3 clause
+was corrected from "any proof must consume magnitude data" to "any all-r
+proof would have had to consume magnitude data (moot: the all-r reading
+is refuted from r = 22, L314)", since
+[[theory/wall/wallb/excursion/L314_diagonal_break/_index|L314]] (THEOREM
+(the break)) refutes the all-r reading the clause presupposed open.
 
 ## Roadmap
 

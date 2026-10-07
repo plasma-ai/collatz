@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T20:46:52Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/doors/drs_pricing
@@ -23,9 +23,9 @@ updated: 2026-10-07T20:46:52Z
 to a conditional template, counts no gaps, so landing the pincer no longer
 reads as making the reduction three-gap.
 
-**The gap.** The SAT branch's occupancy theorem (filed as
-[[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]] at
-tier 0, quoted at author-recorded standing with no proof of the universal
+**The gap.** The SAT branch's occupancy theorem (quoted in the open part of
+[[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]],
+at author-recorded standing with no proof of the universal
 occupancy cap filed) bounds a distinct-values bounded-depth orbit's occupancy
 by (B+1)-bonacci thinning, with reciprocal odd-point mass below
 2^{B+3}-6, and kills depth-one divergence outright -- but it names its own

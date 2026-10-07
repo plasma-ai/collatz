@@ -3,8 +3,9 @@ name: research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address
 desc: |
   Finite-window realized-word counting equals positional counting
   on the stated depth-word class. A candidate supply-side routing
-  conclusion through L614's corollaries carries their scoped adverse
-  verdict, not yet adjudicated. The forest pincer's raw-count stall
+  conclusion through L614's corollaries holds only in their
+  finite-prefix reading, never on an integer orbit carrying DIV* and
+  H1. The forest pincer's raw-count stall
   motivates a weighted transfer-operator approach; it does not
   exclude new constraints or other inputs.
 tags: []
@@ -12,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T11:04:09Z
-updated: 2026-10-07T20:36:25Z
+updated: 2026-10-07T22:12:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address
@@ -30,12 +31,13 @@ zero violations. Realized-word counting equals positional counting.
 **Status: open (candidate routing consequence; tier 0,
 author-recorded). Rungs are labeled per sentence; the routing
 identification at the end is prose judgment, not a theorem.** L614's
-corollaries carry a verifier-filed refuted-as-stated verdict, not yet
-adjudicated, on their finite-prefix-to-integer transfer; their repair
-remains open on
-[[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]].
-This page inherits that uncertainty and does not adjudicate the verdict
-or change the claim's `proved`, tier-0 standing.
+corollaries were found refuted as first stated on their
+finite-prefix-to-integer transfer, and
+[[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]]
+restates them in the finite-prefix reading only: proved at tier 0 for
+finite-prefix realizations of the word, with nothing claimed about an
+integer orbit that itself carries DIV\* and H1. This page consumes them
+in that reading.
 
 ## The saturation word and candidate routing inference
 
@@ -49,21 +51,25 @@ bank to rise strictly at **every** hop, for **every** source mantissa, and
 whose finite prefixes are realized by positive integers with every bank
 above any prescribed floor. L614 COROLLARY 1 asserts that no supply-side
 instrument reading only positional data plus DIV\*, H1, and the displayed
-L577/L578/L598/L600/L610/L612/L613 statements can force a low bank
-landing. The recorded adverse verdict challenges that inference from
-changing finite-prefix realizers to one actual orbit; the word and
-finite-prefix clauses survived that same pass.
+L577/L578/L598/L600/L610/L612/L613 statements, with its landing index and
+floor fixed by the word's data, can force a low bank landing on
+finite-prefix realizations of `w`. It claims nothing about one actual
+orbit carrying DIV\* and H1: the transfer from changing finite-prefix
+realizers to one orbit was refuted as first stated and is not asserted.
 
 **(2) Candidate routing inside L600's own trichotomy.** L600's COROLLARY
 offers three inputs: (i) the infinite tail (divergence or H1's
 quantifier); (ii) the seed's own bitlength; (iii) archimedean `x_N`
-against the seed, which L326 pre-kills. L614 COROLLARY 2 argues that,
-because the witness has (i), for bank-level conclusions **(i) is
-insufficient by itself and (iii) is dead, leaving only (ii)** — or an
-additive global currency outside the display set. In L601's vocabulary,
-that proposed routing conclusion points to the **integrality of `ν(w)`**.
-It shares the unadjudicated adverse standing stated above; the named display
-set does not exhaust possible new inputs.
+against the seed, which L326 pre-kills. L614 COROLLARY 2 states that,
+because the witness has (i), **(i) consumed only as positional truth of
+the word is insufficient for bank-level conclusions on finite-prefix
+realizations**, and (iii) is dead; an instrument leaves COROLLARY 1's
+class only by reading (i) on the orbit itself — for `w` this presupposes
+the **integrality of `ν(w)`**, L601's address — by a seed-dependent
+landing index or floor (route (ii)), or by an additive global currency
+outside the display set. It does not claim (i) insufficient on an integer
+orbit that itself carries DIV\* and H1, and the named display set does
+not exhaust possible new inputs.
 
 The routing question concerns the inference "we consume the infinite tail,
 so we clear the post-tape class" —
@@ -71,8 +77,8 @@ so we clear the post-tape class" —
 those words ("the infinite tail is consumed ONLY through L29(i)'s
 divergence input"). A supply-side sketch using this route must explain how
 its tail hypothesis and bank conclusion hold on the same realizations.
-The disputed corollaries do not establish a blanket rejection rule for
-new tail-based arguments.
+The corollaries, in their finite-prefix reading, do not establish a
+blanket rejection rule for new tail-based arguments.
 
 ## The finite-window exchange rate (exact, tier 0, negative)
 
@@ -102,7 +108,8 @@ solely because it lacks any positive integer realizer cannot improve
 the raw positional count. This does not rule out finite computations
 establishing additional restrictions or supporting a proved reduction.
 A tail-coherent integrality theorem is one proposed continuation; the
-broader routing conclusion still depends on the disputed COROLLARY 2.
+broader routing conclusion reaches only as far as COROLLARY 2's
+finite-prefix reading.
 
 ## Why the one grade that killed the analogous witness does not kill this one
 
@@ -120,7 +127,7 @@ positive integer `x_i = 2^{d_i}m_i − 1`, so it has the unique even
 preimage `2x_i` and the full odd-preimage law BX1 demands. The witness is
 arithmetic exactly where L34's ghost is abstract. So the BX-grade death of
 the *sparse-ray shape* leaves these finite-prefix witnesses standing.
-It does not settle the separate challenge to COROLLARY 2. Whether some
+It does not carry COROLLARY 2 past its finite-prefix reading. Whether some
 *other* BX-grade argument reaches the witness is open (the probe rides
 L614's roadmap).
 
@@ -142,8 +149,8 @@ The *weighted / depth-marked transfer-operator* form named by the door is
 a proposed repair of this particular count. A new restriction on the
 counted words or another input may support a different argument. The
 pincer's stall does not prove that every route must take the proposed
-form, and the interpretation through COROLLARY 2 retains its disputed
-standing.
+form, and the interpretation through COROLLARY 2 holds only in its
+finite-prefix reading.
 
 **The honest hazard, stated up front.** Route (ii) is the per-orbit
 *ineffective* variant the door's
@@ -175,7 +182,7 @@ closures on the
 door as corroboration and proposed a tail-coherent theorem on the
 integrality of `nu(w)`, TIF\*'s content, using a weighted/depth-marked
 transfer operator. This is the historical strategy assessment, not a
-current admission condition or an independent warrant for L614's
-disputed corollaries. The scoped counting result, proposed continuation,
+current admission condition or a warrant for L614's corollaries beyond
+their finite-prefix reading. The scoped counting result, proposed continuation,
 and per-orbit ineffectivity qualification remain available as described
 above.

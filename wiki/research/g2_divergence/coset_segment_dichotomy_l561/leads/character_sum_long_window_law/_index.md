@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:51:23Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/coset_segment_dichotomy_l561/leads/character_sum_long_window_law
@@ -87,8 +87,9 @@ modulo \(p\) prime.
 
 **Fence.**
 [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]'s
-pricing clause closes the Fourier, moment, and completion detours away from
-pointwise minima, and this lead does not reopen them: character-sum
+pricing clause, an open row quoted with no proof in this tree, records the
+Fourier, moment, and completion detours as closed away from pointwise
+minima, and this lead does not reopen them: character-sum
 equidistribution buys the long-window side only — it says where the repulsion
 object cannot live, never that it exists — and the short-window clause
 remains the residual, untouched.  Making the crossover explicit is the L545

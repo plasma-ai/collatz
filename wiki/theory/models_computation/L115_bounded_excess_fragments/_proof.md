@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T21:09:23Z
 ---
 
 # theory/models_computation/L115_bounded_excess_fragments/_proof
@@ -158,10 +158,12 @@ would need a certified full-family lower rate strictly above sup_E
 of the fragment rates — exactly the open sup question; no claim is
 made.
 
-**m = 5.** The death series sums to 1 - lim N_5(k)/2^k, which is
-bounded away from 1 (the survival family keeps positive mass in
-the limit), so the ledger does not exhaust, no lower bound on late
-death terms is forced, and no anti-coverage statement is claimed.
+**m = 5.** The death series sums to 1 - lim N_5(k)/2^k (the
+sequence N_5(k)/2^k is nonincreasing). That the limit is positive,
+so that the ledger does not exhaust, is not proved here
+(numerically N_5(k)/2^k is 0.176026... at k = 1000, 2000 and 3000,
+per the third review's Finding 3); the inputs force no lower bound
+on late death terms, and no anti-coverage statement is claimed.
 
 ## (iv) Witnesses
 

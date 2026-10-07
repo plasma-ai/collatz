@@ -3,7 +3,7 @@ name: theory/g2_divergence/L419_coset_minimum_reduction
 desc: |
   L419 — REFUTED AS WRITTEN: its blanket predicate that no quoted
   input has a claim card of its own here is false for the kernel
-  aggregate, filed as L545 at tier 0; its other quoted inputs
+  aggregate, filed as L545, an open row; its other quoted inputs
   remain author-recorded premises without cards. The mathematical
   core is not refuted; qualified successor: L568.
 tags: []
@@ -60,7 +60,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T16:44:12Z
+updated: 2026-10-07T22:11:43Z
 ---
 
 # theory/g2_divergence/L419_coset_minimum_reduction

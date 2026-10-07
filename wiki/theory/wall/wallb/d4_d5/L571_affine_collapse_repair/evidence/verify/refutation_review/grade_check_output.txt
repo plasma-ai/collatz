@@ -1,0 +1,17 @@
+  s  distinct-maps  distinct-anchors
+  1              1                 1
+  2              2                 2
+  3              6                 4
+  4              6                 6
+  5              6                 6
+  6              6                 6
+  7              6                 6
+  8              6                 6
+  [ok]   F3 witness: at s = 1 the six maps are one map, anchors coincide
+  [ok]   anchors pairwise distinct exactly for s >= 4 (s = 1..8)
+  [ok]   F4 witness: 254 in JUMP_X1 (K = 1, depth >= 7) and in the compound family at depth t = 0
+  [ok]   only compound depth t = 0 meets the four K = 1 unions (m = 0, 2, 4; T = t_min)
+  [ok]   K = 1, T = 7: compound union is 170 mod 512; five-family total 13/512
+  CLIMB layer K=3, m=2, t=7 read vectors: [(0, 7, 1, 1, 1, 0, 4, 1, 1, 1, 3, 3)]
+  [ok]   every read of x and T^K x constant on the depth-t CLIMB layer (K = 3, m = 2, t = K + m + 2)
+FAILURES: none

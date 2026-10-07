@@ -15,7 +15,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-07T22:08:35Z
 ---
 
 # research/wall/sign_datum
@@ -31,9 +31,10 @@ coordinate change on Z_2 absorbing c on the window, cycle-side, and
 class-label channels would reduce the datum to bookkeeping; L66
 excludes affine ones).
 
-[[research/wall/sign_datum/blind_f_ownership_l415/_index|blind_f_ownership_l415/]]: L415 closes L159's below-induction model construction at Port_inf
-strength and replaces the smuggling criterion by checkable syntactic
-criteria, author-recorded (tier 0). The one record here is negative:
+[[research/wall/sign_datum/blind_f_ownership_l415/_index|blind_f_ownership_l415/]]: L415, an open claim, records closing L159's below-induction model
+construction at Port_inf strength and replacing the smuggling
+criterion by checkable syntactic criteria, both author-recorded and
+not held in this tree. The one record here is negative:
 six proposals claiming sign consumption on the mu-/V-table terrain
 (the mu compiler, the tropical/Perron amortizer, proof-rule
 escalation, the membership kernel, sign-split invariant objects,
@@ -56,7 +57,7 @@ induction (A1), while its universal verdict over A0 is conditional
 on an open model construction (Proposition 3). The approaches are
 that construction -- whether finite port depth can substitute for
 induction, a compactness sketch whose construction and named gap
-L415 records closing (tier 0, author-recorded) -- and the surviving
+L415, an open row, records closing -- and the surviving
 inclusion of Conjecture 5.1: whether window-interior affine-cut
 transcripts determine c R(w) mod 2^K.
 

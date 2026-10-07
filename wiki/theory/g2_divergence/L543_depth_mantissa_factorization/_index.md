@@ -66,7 +66,7 @@ depends_on:
   - L135
   - L336
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T19:28:42Z
+updated: 2026-10-07T22:11:43Z
 ---
 
 # theory/g2_divergence/L543_depth_mantissa_factorization
@@ -147,9 +147,9 @@ names.  The dictionary sends the Syracuse word \((v_1,\dots,v_r)\) to the
 length-\(E\) T-parity word \(1\,0^{v_1-1}\cdots 1\,0^{v_r-1}\), with
 \(S^r=T^E\) on its realizers, so this page's \((E,l)\) is \((k,d)\) in
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index|L199's window bijection
-(wall, tier 1): x mod 2^(k+d) |-> (length-k parity word, endpoint class mod
-2^d) bijectively, with at most ONE sporadic, not class-forced, member per
-scale past the budget]]; the two proofs run the same affine-bijection
+(wall, tier 0): x mod 2^(k+d) |-> (length-k parity word, endpoint class mod
+2^d) bijectively, with at most ONE member per scale past the budget, which
+the class alone decides]]; the two proofs run the same affine-bijection
 mechanism, this page backward through inverse letters, L199's forward on
 T-branches.  The unrefined bijection is
 [[theory/g0_cycles/L118_joint_local_blindness/_index|L118 part (A) (g0, tier 0,
@@ -161,8 +161,8 @@ each admissible finite C-prefix is realized by exactly one residue class mod
 2^t]].  The navigation point: re-basing (d)/(e) on the in-tree bijection
 would replace this card's quoted, author-recorded link in the realizer-supply
 chain that a DEEP inventory for L566's re-scoped template would draw on with an
-in-tree filed one, and would import L199's class-forced-versus-sporadic vocabulary, exactly the
-fence a DEEP consumer needs when it prices sporadic realizers.  Aliasing
+in-tree filed one, and would import L199's one-member-per-scale count past the budget, exactly the
+fence a DEEP consumer needs when it prices realizers past the budget.  Aliasing
 asserts navigation, never standing; nothing here lifts this claim above
 tier 0.
 
@@ -225,7 +225,7 @@ No recorded schedule count is adopted.
 1. Re-base clauses (d)/(e) on the in-tree bijection, through the word
    dictionary in the cross-area alias above:
    [[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index|L199's window bijection]]
-   (tier 1) at \((k,d)=(E,l)\), or
+   (tier 0) at \((k,d)=(E,l)\), or
    [[theory/g0_cycles/L118_joint_local_blindness/_index|L118 part (A)]] (tier 0,
    author-recorded).  This is the one move that replaces a quoted,
    author-recorded link in the CARRY/DEEP supply chain (the DEEP inventory

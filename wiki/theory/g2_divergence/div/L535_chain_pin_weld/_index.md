@@ -41,12 +41,11 @@ statement: |
   L341]
 status: open
 depends_on:
-  - L325
   - L330
   - L341
   - L343
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T20:22:38Z
+updated: 2026-10-07T21:49:15Z
 ---
 
 # theory/g2_divergence/div/L535_chain_pin_weld
@@ -86,18 +85,16 @@ general dip or twin-sign lemma.
 **Standing and provenance.** Open: on 2026-10-07 the row was set to
 open, because the tree holds the statement and no proof of it. The
 statement is quoted from the door page that records the weld at
-author-recorded standing; no proof of the weld is filed in this
-repository, and no independent adversarial pass has touched it here.
-The card records the statement, not a proof. In particular, the door
-gives only the quoted one-line descriptions of D1--D5 rather than their
-expanded formulas; those descriptions are carried without invention.
-The statement text was reworded to remove predecessor
-identifiers and stale standing glosses; its mathematical content is unchanged;
-there is no verification record to update because the claim has had no
-independent verification. On 2026-10-07 the statement's consumer rider
-was corrected: it had called the two-band output the decomposition
-"financed by L565", but L565 is refuted as stated and re-scoped to a
-conditional schema that finances neither band.
+author-recorded standing; the door gives one-line descriptions of D1--D5
+and not their formulas, so no clause of the package can be reconstructed
+or proved here, and no independent adversarial pass has touched it.
+`evidence/main.py` checks a finite shadow of L341(i)'s pin
+\(2^{E+1}>3^g\) through level 17, which corroborates the pin's exponent
+and proves nothing of this row. L393(d) is a reduction conditional on
+this row; L565's re-scoped statement consumes none of the band filings.
+On 2026-10-07 the L325 entry was removed from `depends_on`: the weld's
+dependency cone is L330 + L341 + L343, and L325 named the package's
+lineage, not a premise the weld consumes.
 
 **How to verify.** Read the statement clause by clause against
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band/_index|the door page that records the weld]],

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T12:52:50Z
-updated: 2026-10-07T20:18:58Z
+updated: 2026-10-07T22:11:43Z
 ---
 
 # theory/g2_divergence/L418_deep_funnel_identification/_refutation
@@ -25,10 +25,11 @@ That is a predicate about this repository's claim ledger, so one live
 counter-claim is enough to refute it. The current tree supplies:
 
 - The depth-mantissa factorization is filed as [[theory/g2_divergence/L543_depth_mantissa_factorization/_index|L543]], at tier 0.
-- The deep-funnel single inequality is filed as [[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]], at tier 0.
-- The kernel exact aggregate and pricing law is filed as [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]], at tier 0.
+- The deep-funnel single inequality is filed as [[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]], proved at tier 0 for its asserted clauses, with the rest in its open part.
+- The kernel exact aggregate and pricing law is filed as [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]], an open claim.
 
-Every listed claim stands at tier 0. Therefore the predicate is false.
+Every listed claim has a live claim card: L543 and L544 stand at tier 0 and
+L545 is open. Therefore the predicate is false.
 
 ## Scope of the refutation
 

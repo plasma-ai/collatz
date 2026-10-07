@@ -4,11 +4,12 @@ desc: |
   Machine evidence for L402 (i): the word-determination
   congruence -- 2^(s+v_s) m_s mod 3^o(s) constant on every realized
   parity-word class -- checked exhaustively over all odd starts
-  x_0 < 60000 at s = 12 (--full: x_0 < 400000, s = 12 and 16).
+  3 <= x_0 < 60000 at s = 12 (--full: 3 <= x_0 < 400000, s = 12 and
+  16).
 tags: []
 sources: []
 created: 2026-07-24T12:16:04Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:12:09Z
 ---
 
 # theory/wall/wallb/connector/L402_am3_arrival_lock/evidence

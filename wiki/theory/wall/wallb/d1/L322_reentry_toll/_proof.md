@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:05:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:39:03Z
 ---
 
 # theory/wall/wallb/d1/L322_reentry_toll/_proof
@@ -189,12 +189,13 @@ claimed). The recursion identity D3_7(x) = max(3 v_2(x+7),
 D3_7(Tx) - 2) is the definition split at k = 0. On the anchor
 family x_0 = 2^t (2w+1) - 1, the climb points satisfy x_j == -1
 mod 2^(t-j) (induction: x == -1 mod 2^s with s >= 2 is odd and
-T(x) = (3x+1)/2 == -1 mod 2^(s-1)), so for j <= t/2 the +1 read is
->= 2 and the exclusion pins v_2(x_j + 7) = 1: the in-window
-contributions to D3_7(x_0) are 3 - 2j, maximized at 3 (j = 0),
-giving the window response formula D3_7(x_0) = max(3, D3_7(x_K) -
-2K). On the even-approach family (x_0 = 2^K x_K) the window points
-are even, their +7 reads are 0, and the formula degrades to
+T(x) = (3x+1)/2 == -1 mod 2^(s-1)), so for t >= 3 and j <= t/2
+(then t - j >= 2) the +1 read is >= 2 and the exclusion pins
+v_2(x_j + 7) = 1: the in-window contributions to D3_7(x_0) are
+3 - 2j, maximized at 3 (j = 0), giving the window response formula
+D3_7(x_0) = max(3, D3_7(x_K) - 2K). On the even-approach family
+(x_0 = 2^K x_K) the window points are even, their +7 reads are 0,
+and the formula degrades to
 D3_7(x_0) = max(0, D3_7(x_K) - 2K). On the jump family (K - 1
 evens, then one odd pre-image z of the deep-even landing point) the
 identity keeps z's own term:

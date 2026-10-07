@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-10-07T20:17:28Z
+updated: 2026-10-07T20:46:08Z
 ---
 
 # theory/g0_cycles/L231_corner_both_signs_duty/_proof
@@ -59,11 +59,15 @@ where ||.|| is the distance to the nearest integer. This is the
 classical best-approximation property of convergent denominators: if
 q_k, q_{k+1} are consecutive convergent denominators of an irrational
 delta, every l with 1 <= l < q_{k+1} has ||l delta|| >= ||q_k delta||.
-(Standard proof: write (l, nearest integer to l delta) in the
-unimodular basis of the neighboring convergent vectors; the
-coordinates are nonzero
-integers of opposite-sign contributions unless l is q_k itself, and
-either coordinate's contribution already exceeds ||q_k delta||.)
+(Standard proof: with p the nearest integer to l delta, write
+(l, p) = a (q_k, p_k) + b (q_{k+1}, p_{k+1}) with integers a, b,
+the basis being unimodular. a = 0 gives l >= q_{k+1}, excluded;
+b = 0 gives |l delta - p| = |a| ||q_k delta||. Otherwise
+0 < l < q_{k+1} forces a and b of opposite signs, and
+q_k delta - p_k and q_{k+1} delta - p_{k+1} also have opposite
+signs, so the two contributions to l delta - p have the same sign
+and |l delta - p| >= |a| ||q_k delta||. Either way
+||l delta|| >= ||q_k delta||.)
 Applied at k = 42: any l with 1 <= l < q_43 has
 ||l delta|| >= eps_42 > eps_43.
 

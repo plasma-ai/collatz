@@ -14,8 +14,9 @@ sources: []
 id: L609
 statement: |
   Let `(x_t)` be a DIVERGENT positive shortcut orbit, `ell`, `n_k`,
-  `s_k`, `V_k` as in L608, `lambda = 199/200`, `q = r lambda =
-  597/400`, `gamma = log r / log q`. Then, exactly as recorded on
+  `s_k`, `V_k` as in L608, `r = 3/2`, `lambda = 199/200`,
+  `q = r lambda = 597/400`, `gamma = log r / log q`. Then, exactly
+  as recorded on
   the working lead (sections N24, N24.1, N24.2), each at its stated
   fence and rung: (N24, the occupancy bootstrap) `V_k < s_k
   lambda^k` for every `k >= 4078` — the pincer's `1/k^2` capacity
@@ -47,7 +48,7 @@ status: proved
 tier: 0
 depends_on: [L607, L608]
 created: 2026-08-01T06:40:00Z
-updated: 2026-10-07T20:14:08Z
+updated: 2026-10-07T20:39:10Z
 ---
 
 # theory/spine_potential/L609_lifetime_occupancy_density
@@ -124,7 +125,10 @@ re-implementations of the assembled inequality and both threshold
 searches). No report or grade of that pass is retained, so it
 warrants no tier; tier 1 needs an independent fresh-context
 adversarial verification with a retained record, and nothing here
-asserts it.
+asserts it. On 2026-10-07 the statement's opening definitions were
+corrected from leaving `r` undefined to `r = 3/2`, as the shared
+derivation package fixes it (its preamble and section N24.2, "With
+`r = 3/2`").
 
 ## Roadmap
 

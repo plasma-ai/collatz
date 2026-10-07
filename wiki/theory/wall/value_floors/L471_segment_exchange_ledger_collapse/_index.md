@@ -92,9 +92,9 @@ statement: |
   claimed; deeper caps are not priced.
 status: proved
 tier: 0
-depends_on: [L310, L311, L312]
+depends_on: [L293, L294, L295, L296, L310, L311, L312]
 created: 2026-07-23T23:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:43:14Z
 ---
 
 # theory/wall/value_floors/L471_segment_exchange_ledger_collapse
@@ -195,7 +195,11 @@ checker has teeth; the scale battery runs 9 streams with
 both-route signs; the order-reader kill tuples are pinned
 exactly; the ledger-collapse mechanics (chain-count freedom both
 ways, the affordability maximum, per-rung profit) and the
-pure-chain convergent-side anchor close the suite.
+pure-chain convergent-side anchor close the suite. On 2026-10-07
+`depends_on` was completed from [L310, L311, L312] to add L293,
+L294, L295 and L296, whose committed cap-2 clause inventory the
+seam lemma XL2 and Theorem X1 consume (`_proof.md`, opening
+paragraph); L298 is cited for the name of the block S only.
 
 ## Roadmap
 

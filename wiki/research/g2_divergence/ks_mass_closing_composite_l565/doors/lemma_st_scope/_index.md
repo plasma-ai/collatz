@@ -15,7 +15,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T21:02:18Z
+updated: 2026-10-07T22:12:08Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope
@@ -62,7 +62,8 @@ class ST is said to be stated for -- is undefined in-tree, and the
 provenance is forked between two filed packages -- the entrance-band
 package L536 against the far-band cap
 [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]] --
-both tier 0. So the door is not "confirm the scope at write-up":
+both open rows, quoted with no proof in this tree. So the door is
+not "confirm the scope at write-up":
 there is no "as written" to check. It is a missing-statement gap,
 and its resolution is an IMPORT act -- file ST's source statement
 with its window-class quantifier explicit, settle the L536/L538

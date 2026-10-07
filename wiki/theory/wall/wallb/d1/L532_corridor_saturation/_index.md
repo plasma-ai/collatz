@@ -24,9 +24,9 @@ statement: |
   A cell (O, N) is ramp-admissible at depth M iff O <= O_max^M(N).
   The general-M sharp closed form for all N is NOT filed in this
   corpus and is consumed nowhere below; within the checked range
-  the caps display (M+1)O <= M(N-1) - c(M) with c(4) = 5,
-  c(5) = 8, tight at the floor (5*7 = 35 = 4*11 - 9;
-  6*7 = 42 = 5*11 - 13).
+  the caps display (M+1)O <= M(N-1) - c(M) with c(4) = 5 at
+  4 <= N <= 60 and c(5) = 8 at 7 <= N <= 60, tight at the floor
+  (5*7 = 35 = 4*11 - 9; 6*7 = 42 = 5*11 - 13).
   COROLLARY RC45 (THE CORRIDOR AT M = 4 AND 5, certificate-level):
   (a) KILL BELOW THE FLOOR: every cell with N <= 10 and
   0 <= O <= O_max^M(N) is integer-killed (41^O 2^N > 124^O) -- and
@@ -91,7 +91,7 @@ depends_on:
   - L299
   - L300
 created: 2026-07-24T17:50:00Z
-updated: 2026-10-07T20:18:47Z
+updated: 2026-10-07T20:41:04Z
 ---
 
 # theory/wall/wallb/d1/L532_corridor_saturation
@@ -190,7 +190,13 @@ grade. The source study's companion datum -- the realized funded
 battery cells at depths 4 and 5 -- is fence-bounded existence data
 of a committed orbit battery, not corridor mathematics, and is
 deliberately not carried: nothing here is an orbit realization of
-any corridor cell.
+any corridor cell. On 2026-10-07 the statement's deficit display was
+corrected from the whole checked range to 4 <= N <= 60 at M = 4
+and 7 <= N <= 60 at M = 5: the exact DP of `evidence/main.py` puts
+N = 2, 3 above the line at both depths and N = 6 above it at M = 5
+(O_max^5(6) = 3, clause (f), gives 6*3 = 18 > 17), with the matching
+change in [_proof.md](_proof.md) section 1; the display is consumed
+nowhere.
 
 ## Roadmap
 

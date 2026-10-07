@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:55:42Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:21:06Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors
@@ -18,8 +18,8 @@ updated: 2026-10-07T21:23:57Z
 [[research/g2_divergence/div/divclose_equivalence_package_l325/_index|..]]
 
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band/_index|chain_pin_entrance_band/]]: Dormant door recording the one EXECUTED pass at the contraction
-question and the corridor entrance band (filed at recorded standing
-as L535 and L536): the chain-pin weld lemmas D1-D5,
+question and the corridor entrance band (quoted as the open rows
+L535 and L536): the chain-pin weld lemmas D1-D5,
 the tilt-survival theorem closing the entrance band uniformly in
 the level j, the ceiling theorem killing per-letter Collatz-Wielandt
 certificates, and exact-rational CW brackets h_2, h_3, h_4, h_6 at n = 1200

@@ -14,7 +14,7 @@ q = 3, T(x) = (3x+1)/2 for odd x, x/2 for even x):
    and both leave exactly W*(O) at ramp-tight cells -- brute force
    at the tight cells up to O = 13 (quick) plus the full
    C(26,17) = 3,124,550-word brute at (17, 27) and the
-   C(29,19) = 10,015,005-word full-wall brute at (19, 30) (full
+   C(29,19) = 20,030,010-word full-wall brute at (19, 30) (full
    mode); uniqueness under the ramp set alone at every odd O in
    1..29.
 3. The funded tight ladder, exact: dead at EVERY odd O <= 15, alive
@@ -294,7 +294,7 @@ def wd1_block():
         brute_19 = brute_words(19, 30, full_ok)
         checker.check(
             'WD1 full brute at (19, 30): full-wall survivors of '
-            f'C(29, 19) = 10,015,005 words == {{W*(19)}} '
+            f'C(29, 19) = 20,030,010 words == {{W*(19)}} '
             f'({len(brute_19)} survivor(s))',
             brute_19 == [tuple(wstar(19))])
     # the funded tight ladder, exact boundary + slope certificate

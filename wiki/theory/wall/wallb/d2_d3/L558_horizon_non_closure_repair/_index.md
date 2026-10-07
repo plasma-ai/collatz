@@ -7,8 +7,9 @@ desc: |
   (in particular t == 3 mod 4). The necessary cone is nonempty,
   so the registered class-family closure does not transport to the
   horizon. Parts (i)--(ii) are self-contained; part (iii) consumes
-  L198 (tier 0) and L199 (tier 1), so its dependency audit is dual
-  and no tier lift is filed. Map: T, q = 3.
+  L198 and L199, both tier 0, and the class-unrealizability it
+  cites from L199 is open there, so no tier lift is filed. Map: T,
+  q = 3.
 tags: []
 sources: []
 id: L558
@@ -108,7 +109,7 @@ status: proved
 tier: 0
 depends_on: [L198, L199]
 created: 2026-07-27T13:05:08Z
-updated: 2026-10-07T19:52:33Z
+updated: 2026-10-07T22:21:06Z
 ---
 
 # theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair
@@ -120,7 +121,8 @@ updated: 2026-10-07T19:52:33Z
 qualified slope extraction forces alpha = 0 and leaves a
 nonempty conditional cone. L198 and L199 are then consumed
 only for the scoped failure of the registered fixed-template
-class-family closure; their live tiers are 0 and 1 respectively.
+class-family closure; both are live at tier 0, and the
+class-unrealizability cited from L199 is open there.
 
 [[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/evidence/_index|evidence/]]: Deterministic exact-arithmetic evidence for L558: the L3
 enclosure, LTE formulas, general all-parity JUMP_X1 response on
@@ -164,10 +166,13 @@ every conceivable family argument.
 [[theory/wall/wallb/d2_d3/L198_coupled_perk_sweep/_index|L198, for the coupled
 per-K satisfiability statement]] and
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index|L199, for the horizon
-zero-depth budget]]. L199 is live at tier 1, while L198 is live at tier
-0. Thus part (iii)'s use of L198 fails the verification contract's current
-dependency reading; the pending reading would pass if L198 reached tier 1
-without a statement change. The exact response and cone parts are re-derived
+zero-depth budget]]. L199 and L198 are both live at tier 0. L199's
+statement proves the zero depth budget only for every-class families: a
+single class past the budget boundary forces growing endpoint depth, and
+whether L167's jump recession directions are class-realizable at the horizon
+is recorded there as open. So the class-unrealizability that part (iii)
+cites from L199 is an open clause there, and part (iii) rests on that open clause as well as
+on tier-0 L198; it fails the verification contract's dependency reading. The exact response and cone parts are re-derived
 here. The graded
 [[research/wall/wallb/d2_d3/horizon_non_closure_l301/leads/jumpx1_read_vector_classes/_index|JUMP_X1
 read-vector lead]] motivated the full fiber classification; its formulas are
@@ -193,11 +198,13 @@ without presupposing the classes, and attacking each slope row with hostile
 exact-rational candidates. Its adopted keeper legs are in `evidence/verify/`.
 
 The report's clause (e) is deliberately dual. Parts (i)--(ii) are
-self-contained; part (iii) consumes L199 (tier 1) and L198 (tier 0).
-Under the live dependency state the tier-0 L198 edge fails clause (e)
+self-contained; part (iii) consumes L199, then at tier 1, and L198 (tier
+0). Under that dependency state the tier-0 L198 edge failed clause (e)
 outright, so no tier promotion is warranted. Under the pending reading in
-which L198 reaches tier 1 with the same statement, clause (e) passes. The
-pending branch is only recorded; it is not asserted to hold.
+which L198 reached tier 1 with the same statement, clause (e) would pass. The
+pending branch is only recorded; it is not asserted to hold. It no longer
+applies as recorded: L199 now stands at tier 0, and the clause part (iii)
+cites from it is open there (Dependency standing above).
 
 ## Roadmap
 

@@ -18,8 +18,9 @@ statement: |
   with t = 1 reached by a block with v >= 2) never fires; their
   integer shadow classes, realized at every depth, carry non-firing
   windows on which every potential Phi(n) = n^alpha g(t(n)) grows
-  geometrically (ratio (9/8)^alpha resp. (2187/2048)^alpha per
-  period, for every alpha > 0 and every positive gauge g).
+  geometrically (by a factor greater than (9/8)^{alpha L} resp.
+  (2187/2048)^{alpha L} over L periods, for every alpha > 0 and
+  every positive gauge g).
   Consequently, within the finite-residue fragment of the schema-v2
   partition scope (K) of L38, the firing obligation (O1) for the
   give-back rule cannot be discharged by congruence input, nor --
@@ -30,7 +31,7 @@ status: proved
 tier: 0
 depends_on: [L26, L28, L31, L37, L38]
 created: 2026-07-23T13:00:00Z
-updated: 2026-10-07T20:03:26Z
+updated: 2026-10-07T20:37:53Z
 ---
 
 # theory/spine_potential/L39_negative_cycle_shadows
@@ -125,7 +126,15 @@ claim stands as author-recorded until a record is filed under
 `evidence/verify/`. [_proof.md](_proof.md) states the depth ledger per
 phase (max_j (s_j + t_j + 1)), with tightness at d_L - 1 exactly at
 max-t-closing phases. No Lean declaration for this claim exists in this
-tree, and no tier is asserted on kernel grounds.
+tree, and no tier is asserted on kernel grounds. On 2026-10-07 the
+statement's growth clause was corrected from an exact ratio (9/8)^alpha
+resp. (2187/2048)^alpha per period to a factor greater than
+(9/8)^{alpha L} resp. (2187/2048)^{alpha L} over L periods, the strict
+lower bound that [_proof.md](_proof.md) theorem (iii) proves. On
+2026-10-07 the proof's theorem was restricted from every odd integer
+n = x (mod 2^{d_L}) to every positive one: (iii) fails at n = x itself
+(ratio 1) and at negative n, where rho > 0 puts the ratio below
+(3^p/2^sigma)^L, and Phi is defined on positive integers.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim in the certificate stratum as the first kill past

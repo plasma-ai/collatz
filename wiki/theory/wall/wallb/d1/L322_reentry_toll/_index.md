@@ -118,7 +118,7 @@ statement: |
   Every D3_7 computation is HORIZON-CAPPED at 700 -- finiteness
   of the uncapped max is NOT claimed. Data legs: the recursion
   identity D3_7(x) = max(3 v_2(x+7), D3_7(Tx) - 2); on the anchor
-  family x_0 = 2^t (2w+1) - 1 every climb point x_j (j <= t/2)
+  family x_0 = 2^t (2w+1) - 1, t >= 3, every climb point x_j (j <= t/2)
   reads v_2(x_j + 7) = 1 exactly (x_j == -1 mod 2^(t-j) with
   t - j >= 2, so the exclusion pins the +7 read; grid to members
   ~ 2^241), giving the window response formula D3_7(x_0) =
@@ -150,7 +150,7 @@ depends_on:
   - L260
   - L261
 created: 2026-07-24T03:05:00Z
-updated: 2026-10-07T20:03:08Z
+updated: 2026-10-07T20:39:03Z
 ---
 
 # theory/wall/wallb/d1/L322_reentry_toll
@@ -271,7 +271,12 @@ separate grader is retained, and the page was repaired after the
 described pass, so the description confers no tier. The consumed
 premises L307, L298, L260 and L261 all read tier 0 in the live
 ledger (L261 read tier 2 on its own assertion until its lowering on
-2026-09-17).
+2026-09-17). On 2026-10-07 the statement's anchor-family clause was
+corrected from every climb point x_j (j <= t/2) to the same at t >= 3,
+with the matching hypothesis in the proof's S5 data legs: j <= t/2
+gives t - j >= 2 only from t = 3, and the +7 pin fails at t = 0, 1, 2
+(at t = 2, w = 0: x_1 = T(3) = 5 reads v_2(5 + 7) = 2); the clause is
+weakened, and the evidence grid (t >= 31) is unaffected.
 
 ## Roadmap
 

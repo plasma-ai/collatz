@@ -68,8 +68,8 @@ only in its pointwise congruence form -- the omega-limit dynamical
 context belongs to L29 and is cited, not re-proved; the family-fixed
 anchoring of K2 is definitional bookkeeping with no numeric content
 (prose only); check 8 verifies the two closed forms in point
-coordinates, not the solved sign-deviation cell data they calibrate
-against (that data is L50's).
+coordinates, not the sign-deviation cell data they calibrate
+against (that data is L50's clause (2), open there).
 
 --quick shrinks the odd-x grids (~500 vs ~4000 points), the sigma
 depth (N <= 8 vs 12), and the segment length (r <= 6 vs 8); every

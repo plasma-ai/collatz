@@ -17,8 +17,10 @@ statement: |
   hypotheses: C2 (the verified floor X0 = 2^71 - 1; computational
   provenance), C7 (the SdW printed ceiling band), C8 (the
   21'-certified ladder stall K >= q' -- L119), and Theorem 21'
-  (L183); no input from SdW Lemma 7. Every nontrivial 92-cycle of C
-  has (K, K+L) = (q', p') = (205632218873398596256,
+  (L183); no direct input from SdW Lemma 7 (C7 itself is proved in
+  SdW v1.44 through Lemma 16, p. 13, whose proof uses Lemma 7). Every
+  nontrivial 92-cycle of C has (K, K+L) = (q', p') =
+  (205632218873398596256,
   325919355854421968365), hence L = 120287136981023372109, and
   minimal element x_min in (3.745000e21, 1.723356e22): the lower end
   is Lemma 2's 1/(3 Lambda(q')) - 1 (certified value 3.74500056e21 =
@@ -35,7 +37,7 @@ status: proved
 tier: 0
 depends_on: [L227, L228, L119, L183]
 created: 2026-07-23T17:05:00Z
-updated: 2026-10-07T20:24:20Z
+updated: 2026-10-07T22:08:35Z
 ---
 
 # theory/g0_cycles/L229_w92_window
@@ -55,12 +57,13 @@ premise ceiling xbar_max(91) with the 12.15 percent margin, and the
 second-window closure chain (X*(90) < xbar_max(91), the Cor-5 cap
 below xbar_max(90), the m2 = 90 premise above the cap).
 
-[[theory/g0_cycles/L229_w92_window/obstruction_map|obstruction_map]]: The m = 92 obstruction map: every classical analytic channel PROVED
-spent at the surviving corner cell (q', p') -- fractional-parts
+[[theory/g0_cycles/L229_w92_window/obstruction_map|obstruction_map]]: The m = 92 obstruction map: the classical analytic channels recorded
+as spent at the surviving corner cell (q', p') -- fractional-parts
 bounds, irrationality measures, interpolation determinants,
 unit-equation counting, the places 2 and 3, counting at the cell,
-halo-depth functionals, telescoping -- each with the exact reason it
-cannot move the corner verdict. With the band-scale honesty gaps and
+halo-depth functionals, telescoping -- each with the reason recorded
+for it, as author-recorded findings with no proof or verification
+record retained. With the band-scale honesty gaps and
 the priced procurement line (the floor raise to X* = 2^73.8676 that
 closes m = 92 outright).
 
@@ -157,9 +160,10 @@ independent verification record (paths, date, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
 Disclosure (2026-10-07): the Conditionality paragraph's "no input from SdW
 Lemma 7 anywhere in the chain" was restated as "no direct invocation", since
-the printed ceiling C7 is proved in the source through Lemma 7; the
-statement's own gloss "no input from SdW Lemma 7" is unchanged and carries
-the same reading.
+the printed ceiling C7 is proved in the source through Lemma 7. On
+2026-10-07 the statement's gloss was corrected from "no input from SdW
+Lemma 7" to "no direct input from SdW Lemma 7", with C7 named as proved
+through Lemma 16 (SdW v1.44, p. 13), whose proof uses Lemma 7.
 
 ## Roadmap
 

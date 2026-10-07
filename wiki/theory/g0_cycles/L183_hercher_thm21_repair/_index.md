@@ -26,9 +26,10 @@ statement: |
   n_{m-m2+1+l} is needed), and the conclusion is not derivable from
   the ingredients the proof cites ([H] Lemma 8, Lemma 20, the floor,
   the max-sum window): an explicit front-loaded configuration
-  satisfies all of them with later window terms at the generic 3/X0
-  rate. (B) THEOREM 21' (repair): if a positive integer m2 <= m
-  satisfies Theorem 21's premise S(m2) log2((162/97) X0) <= (m2/m) K,
+  satisfies all of them with later window terms T = 1/(X0+1), at the
+  generic order-1/X0 rate. (B) THEOREM 21' (repair): if a positive
+  integer m2 <= m satisfies Theorem 21's premise
+  S(m2) log2((162/97) X0) <= (m2/m) K,
   then with v_l = (l/m) K / S(l): delta < (K+L)/K < delta +
   W_rep/(3 K ln 2), where W_rep = (97(m-m2)+73)/(54 X0) +
   sum_{l=1}^{m2} 3/(2^{v_l} - 1) for m2 <= m-2 (first term 3/X0 at
@@ -44,7 +45,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-10-07T20:19:05Z
+updated: 2026-10-07T21:08:29Z
 ---
 
 # theory/g0_cycles/L183_hercher_thm21_repair
@@ -153,7 +154,11 @@ is itself true remains open and unpursued; see the
 [[research/g0_cycles/hercher_thm21_repair_l183/doors/printed_statement_truth/_index|printed_statement_truth]]
 door. Author-recorded (tier 0): no independent verification record (paths,
 date, scope, verdict) is retained under `evidence/verify/`; the standing rests
-on the proof and evidence named here.
+on the proof and evidence named here. On 2026-10-07 the statement's part (A)
+clause on the counter-configuration's later window terms was corrected from "at
+the generic 3/X0 rate" to "T = 1/(X0+1), at the generic order-1/X0 rate", the
+value the configuration gives (_proof.md section A, "Not derivable from the
+cited toolkit"; evidence/main.py check 3(b)).
 
 **Literature.** [[../library/hercher_2023_no_mcycles_91/_index|The cycles shelf's
 Hercher 2023 card holds this claim's object text]]: part A is a

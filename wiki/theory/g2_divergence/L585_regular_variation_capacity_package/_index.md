@@ -57,11 +57,10 @@ statement: |
     46-node antichain of mass 5344744/4782969); the caterpillar separation
     (indicator-dead from j = 11, content-feasible at theta = log_2(15/8)).
 status: proved
-standing: stale
 tier: 1
 depends_on: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-10-07T20:08:27Z
+updated: 2026-10-07T21:36:06Z
 ---
 
 # theory/g2_divergence/L585_regular_variation_capacity_package
@@ -96,9 +95,10 @@ publisher preview).  Cautions recorded on the card: the "lower direction" of
 Theorem 1.5.6(i) used in clause 2a is a consequence of the printed two-sided
 ratio bound (y = X fixed), not a printed clause; both theorems are printed
 for positive measurable functions of a real variable on a neighborhood of
-infinity, and the step to the integer weight w(x) = x^{-rho} L(x)
-(interpolation, or the sequence theory of § 1.9, not held) is not stated on
-this page or its reports; and the preview read is the 1989 paperback's 2001
+infinity, and the step to the integer weight w(x) = x^{-rho} L(x) is stated
+in section 1 of [_proof.md](_proof.md) since 2026-10-07 and was re-derived
+by the review of that date under both integer readings without the sequence
+theory of § 1.9 (not held); and the preview read is the 1989 paperback's 2001
 digital printing, while the 2013 online edition cited above was not
 inspected, so its numbering of the two theorems used is assumed, not checked.
 
@@ -112,38 +112,76 @@ python wiki/theory/g2_divergence/L585_regular_variation_capacity_package/evidenc
 ```
 
 **Standing.**  Proved by the self-contained argument in
-[_proof.md](_proof.md), with green machine evidence.  Tier 1 on a filed
-record: the four clauses 2a--2d frozen on 2026-07-29 survived an
-independent fresh-context refutation-charge review (reviewer: an isolated
-fresh-context session; verdict **refutation-failed** on each clause), whose
-report passed the contract grade filed as
-`evidence/verify/grading_record.md`; the tier-1 assertion is the
-countersign of a non-author grader (the commissioning parent, distinct from
-the author and the reviewer), recorded on
-[verification_record.md](verification_record.md) with the re-run legs it
-rests on.  The record -- `evidence/verify/report.md`, the grading record,
-and the reviewer's structurally disjoint checker
-`evidence/verify/disjoint_verifier.py` -- is retained under
-`evidence/verify/`.  The card asserts no tier of its own; the author never
-made a promotion.
+[_proof.md](_proof.md), with green machine evidence.  Tier 1 on the second
+refutation-charge whole-claim review, filed under
+`evidence/verify/refutation_review_2/` on 2026-10-07: the statement field as
+frozen on 2026-10-07, with [_proof.md](_proof.md) as updated at
+2026-10-07T21:00:07Z, survived the review in
+[report.md](evidence/verify/refutation_review_2/report.md) (reviewer:
+fresh-context session, Claude Opus 5.5; verdict **refutation-failed** on
+each of 2a to 2d), and
+[grade.md](evidence/verify/refutation_review_2/grade.md) (grader:
+separately spawned fresh-context session, Claude Opus 5.5) passed the
+report and asserts tier 1.  The card asserts no tier of its own; the author
+never made a promotion.  The statement consumes no ledger row; its external
+imports are BGT Theorems 1.2.1 and 1.5.6(i), which the reviewer and the
+grader checked on the printed pages.
 
-Standing stale since 2026-10-02.  The source paragraph above, added on
-2026-09-09, records that the step from BGT's real-variable theorems to
-the integer weight w(x) = x^{-rho} L(x) (interpolation, or the sequence
-theory of § 1.9, not held) is not stated on this page or its reports;
-the review of 2026-07-29 predates that paragraph and cannot have checked
-a step the page did not state. The lead page that review derived its
-clause block from, the ks_mass_duplication_tail lead it read as its
-Subject 2 claim and proof page, records since the same day, 2026-09-09,
-that the lower direction of Theorem 1.5.6(i) used in clause 2a is a
-consequence of the printed two-sided bound, not a printed clause; the
-stale mark covers that caveat together with the integer-weight step.
-Under `standing: stale` (`docs/anatomy.md`, Claims) the row no longer
-warrants its prior verified standing, though qualified provisional use
-remains available; the `tier:` field keeps the tier the record
-established, qualified by the stale mark, until the step is stated on
-the page and an independent re-verification of the whole rechecks it.
-Stale does not assert that any clause is false.
+The warrant holds under the readings of the grade's section 5.  Clause 2b
+is the index-one case w = x^{-1} L, and its oscillatory witness is summable
+for a > 1.  Clause 2d takes c(root) > 0 and the tube tree, node-gauge
+axioms, level families and level-uniformity clause as restated in section 4
+of [_proof.md](_proof.md).  An integer weight in 2a is either the
+restriction of x^{-rho} L(x) with L slowly varying on [X, infinity) or a
+regularly varying sequence; the clause holds under both.  The "pinned tail
+card" of the statement's convention is the research lead
+`wiki/research/g2_divergence/ks_mass_closing_composite_l416/leads/ks_mass_duplication_tail/_index.md`,
+whose minimal counting core and level-uniformity clause define those
+objects; the grade rules it definitional material, not a dependency.
+
+The review's commissioned library pages carried text outside the
+extraction cut: L585's tier and stale mark, and sentences recounting L585's
+earlier verification report and L586's component report.  The evidence
+docstrings carry author item labels ("tier 0, author-recorded", "N8(b)",
+"the repaired N9").  The reviewer disclosed both, and the grade rules the
+library exposure immaterial and the docstring labels immaterial and inside
+the subject.
+
+The current [_proof.md](_proof.md) differs from the reviewed text in two
+sentences, changed on 2026-10-07 as the grade's filing condition 2
+requires; the grade states that these edits leave the acceptance in force.
+In section 2, "The local-ratio hypothesis is necessary for this
+conclusion." became "The local-ratio hypothesis cannot be replaced by
+normalized slow variation alone.": the review found, and the grade
+confirmed, that the old sentence is false for the strict sign, since for an
+oscillation amplitude of 1/4 the first-order coefficient stays positive
+although the ratios of delta still oscillate.  Section 3 gained the
+sentence that a regularly varying weight of positive index is not summable,
+which 2c's appeal to 2a needs, since 2a covers only rho >= 0.
+
+The earlier record warranted tier 1 for clauses 2a to 2d and their proof as
+they stood on 2026-07-29: an isolated fresh-context refutation-charge review
+(verdict **refutation-failed** on each clause), its contract grade
+`evidence/verify/grading_record.md`, and the countersign of the
+commissioning parent, a non-author grader, recorded on
+[verification_record.md](verification_record.md).  That record --
+`evidence/verify/report.md`, the grading record, and the reviewer's
+structurally disjoint checker `evidence/verify/disjoint_verifier.py` -- is
+retained under `evidence/verify/`; it does not warrant the proof as
+repaired on 2026-10-07.
+
+The card was marked stale from 2026-10-02 to 2026-10-07.  The step from
+BGT's real-variable theorems to the integer weight was not stated on the
+page or its reports, so the review of 2026-07-29 could not have checked it;
+and the lead that review read as its Subject 2 had recorded since
+2026-09-09 that the lower direction of Theorem 1.5.6(i) used in 2a is a
+consequence of the printed two-sided bound, not a printed clause.  On
+2026-10-07 the integer-weight step was stated in section 1 of
+[_proof.md](_proof.md), which also names the lower direction as the y = X
+instance of the printed bound.  The second review re-checked the whole
+repaired proof, re-deriving 2a under both integer readings; its grade
+records it as the independent re-verification the stale mark awaited, and
+the mark is lifted on that grade.
 
 On 2026-10-02 the card's statement (the map convention and clauses 2a to
 2d) was compared with the clause block the review of 2026-07-29
@@ -170,3 +208,9 @@ subject; the omission is recorded here.
    exponent.
 2. Pin the height-to-tube and root-ensemble bridge before using any
    difference-inequality certificate.
+3. Make `evidence/util/feasibility_check.py` assert the pinned values
+   316/243 and 5344744/4782969 and the 46-node antichain size, and make its
+   proxy antichain check fail when the proxy is feasible; the second
+   review's grade (Finding 5) recommends this and the review's own legs
+   already assert the three values.  Disclose the change here; it does not
+   touch the statement.

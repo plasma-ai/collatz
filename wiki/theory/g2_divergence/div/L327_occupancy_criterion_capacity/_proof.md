@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T21:08:59Z
 ---
 
 # theory/g2_divergence/div/L327_occupancy_criterion_capacity/_proof
@@ -73,12 +73,16 @@ infinitely often). The enemy needs mass, not density.
 the value multiset through a congruence sieve: fix a modulus q >= 1
 and a set S of residues mod q such that every sufficiently large odd
 point is forced into S (the mod-3 lemma is the instance q = 3,
-S = {1, 2}). The number of integers in B_j congruent to a fixed
-residue r mod q is at least floor(2^j / q) >= 2^j/q - 1, so the
-admissible count in B_j is at least |S| (2^j/q - 1): a nonempty
-allowed set leaves Theta(2^j) admissible integers in EVERY block.
-The best per-block occupancy bound any such sieve can yield is
-therefore V_j <= c 2^j + O(1) with the CONSTANT c = |S|/q > 0 --
+S = {1, 2}); drop from S every residue whose class holds no odd
+integer. The odd integers congruent to a fixed residue r in S form
+one class mod 2q (mod q when q is even), so B_j holds at least
+floor(2^j / (2q)) >= 2^j/(2q) - 1 of them, and the admissible count
+in B_j is at least |S| (2^j/(2q) - 1): a nonempty allowed set leaves
+Theta(2^j) admissible odd integers in EVERY block. The best
+per-block occupancy bound any such sieve can yield is therefore
+V_j <= c 2^j + O(1) with the CONSTANT c > 0 the density of odd
+integers in the allowed classes (|S|/(2q) for odd q, |S|/q for
+even q; 1/3 at the mod-3 instance, as in (b)) --
 and a constant-density cap is compatible with
 sum_j V_j 2^{-j} = infinity (the terms are merely bounded by c;
 the enemy profiles above live under any fixed c). Hence

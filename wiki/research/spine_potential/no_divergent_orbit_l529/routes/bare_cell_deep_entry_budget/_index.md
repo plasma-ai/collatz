@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T18:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:18:12Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes/bare_cell_deep_entry_budget
@@ -54,8 +54,8 @@ A consumer that spends the bare constant is spending the weakest case.
 [[research/spine_potential/no_divergent_orbit_l529/routes/three_cell_partition/_index|three-cell partition]]
 poses one residual sub-problem: restate L396's deep-entry floor (F2) — or
 find its replacement — on cells (a) and (b) without the `NT` conjunct.
-[[theory/g2_divergence/L396_carry_deep_sat_reduction/_index|L396]] asserts "(F2)
-the deep-entry floor" by name only; the source text is not on disk, so the
+[[theory/g2_divergence/L396_carry_deep_sat_reduction/_index|L396]] names "(F2)
+the deep-entry floor" only in its open part, by name and with no proof; the source text is not on disk, so the
 debt is statement recovery. Every reading consistent with the recorded
 descriptors is payable on the bare divergent set:
 

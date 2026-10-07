@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:53:06Z
-updated: 2026-07-24T01:53:06Z
+updated: 2026-10-07T21:08:50Z
 ---
 
 # Proof of L362 (ZK+-: the G2'-Z fence sentence, sign-blind)
@@ -90,9 +90,10 @@ angle beta, at phase gamma. Supplier pin L346, clause J5(c), at
 drift 0: no divergent T-orbit has a Sturmian parity word of angle
 beta, at any phase. Contradiction.
 
-*Case (b): the orbit of y is not divergent.* P2 applies (a
-non-divergent positive orbit is bounded, since it is bounded below
-by 1): the parity word is eventually periodic, contradicting P1.
+*Case (b): the orbit of y is not divergent.* P2 applies (an orbit
+in [1, infinity) that does not tend to +infinity revisits some
+[1, M] infinitely often): the parity word is eventually periodic,
+contradicting P1.
 
 **Second route (independent wiring, same supplier).** W_gamma is
 1-balanced (classical import). Supplier pin L346, BK-2 sentence:

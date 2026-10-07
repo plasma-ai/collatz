@@ -7,11 +7,12 @@ desc: |
   grader's grade (PASS; the tier-1 acceptance, tier 2 declined), both by
   fresh-context sessions identified by role and model, with the reviewer's
   two runnable legs, the eight planted controls as run and the grader's
-  spot-check; the record L325's tier 1 cites.
+  spot-check; the record L325's tier 1 cited for the statement as it stood
+  before 2026-10-07.
 tags: []
 sources: []
 created: 2026-09-18T11:30:00Z
-updated: 2026-10-03T01:52:11Z
+updated: 2026-10-07T22:02:39Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review
@@ -182,7 +183,10 @@ written conditional on six premises standing at tier at least 1, names L325
 among them and reads this record; the order is L325, then L647, recorded on
 both cards. Tier 2 remains unwarranted until an independent whole-statement
 fidelity audit of `Collatz.L325.claim` is graded and the non-author
-clean-checkout Lean gate is run at that promotion.
+clean-checkout Lean gate is run at that promotion. This acceptance covers
+the statement as it stood before 2026-10-07; the statement as corrected on
+2026-10-07 holds tier 1 on the second review under `../refutation_review_2/`,
+not on this record.
 
 **Reviewed bytes.** The `statement:` field with its Conventions and Scope
 paragraphs, `_proof.md`, `evidence/_index.md` (without its

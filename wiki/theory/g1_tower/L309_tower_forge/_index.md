@@ -21,7 +21,8 @@ statement: |
   dynamics-forced, so the seed cost is exactly the demand widths):
   (F1) the SATURATED STAIRCASE at window-rate exactly 2/3 with
   Q = 0 at every hop -- entry depths (5, 9, 17, 29, 49, 83) at
-  times (0, 6, 18, 36, 66, 117), even-gaps e_i == -t_i (mod 3), a
+  times (0, 6, 18, 36, 66, 117), even-gaps e_i == -t_i (mod 3)
+  (t_i the i-th entry depth), a
   202-bit member (seed budget 201 pinned bits = span 117 + final
   climb 83 + 1, exactly 1 bit per planted step); the six entries
   are consecutive pd times, entries 0..4 TIED (each tie bought by
@@ -47,7 +48,7 @@ statement: |
   62^5 < 41^5 2^3 and 62^29 > 41^29 2^17 place log2(62/41) in
   (17/29, 3/5), so F1's rate 2/3 is ABOVE the elapsed-clock value
   wall -- LOCK-mortal, N* < 15 (n + 1) steps for any n-bit seed
-  (realized 117 << 3,030) -- while F2's rate 1/2 is BELOW: no
+  (realized 117 << 3,045) -- while F2's rate 1/2 is BELOW: no
   committed value obstruction at any horizon, its obstruction is
   the 1-bit-per-step congruence budget only. Both families are
   FINITE exhibits with stated horizons; no inf-horizon realization
@@ -57,7 +58,7 @@ status: proved
 tier: 0
 depends_on: [L305, L308, L521]
 created: 2026-07-23T21:20:00Z
-updated: 2026-10-07T20:15:27Z
+updated: 2026-10-07T20:41:07Z
 ---
 
 # theory/g1_tower/L309_tower_forge
@@ -129,7 +130,15 @@ anatomy folded here from the scale ledger (see
 L308) gives the F1 face its exact local arithmetic: depth parity
 constant along fully saturated chains, drain >= g/15 bits per
 stage, and the m = 1 endpoint the pure germ point 2^t - 1 with
-LTE-readable coast.
+LTE-readable coast. On 2026-10-07 the statement's even-gap
+congruence was corrected from "e_i == -t_i (mod 3)" to the same
+congruence with "t_i the i-th entry depth" (read with the entry
+times it fails at the first gap, 1 against time 0; evidence/main.py
+F1_T, F1_E), and its
+LOCK-mortality figure from "117 << 3,030" to "117 << 3,045": the
+bound 15 (n + 1) at n = 202, the member r + 2^201's bit length
+(evidence/main.py Planter.member), where 3,030 evaluated it at the
+201 pinned bits, as the evidence's FG5 line still prints.
 
 **Dependency roles.**
 [[theory/g1_tower/L305_arrival_depth_atlas_ii/_index|L305 supplies the D3

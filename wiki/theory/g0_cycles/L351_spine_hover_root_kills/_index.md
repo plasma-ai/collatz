@@ -20,11 +20,11 @@ statement: |
   k_r = -e_r, N_r = y_r - 2^{k_r} x_r.
   (R3-1(b), unconditional anti-merge kill — no pinch, no floor, no
   transcendence) at the minimum of any spine-j hover cycle, the
-  anti-merge root N = -(2^k+1)/3 (k odd; within the L183 root box
-  the only state with v_2(3N + 1 - 2^k) >= k+1, uniqueness
-  conditional on the root box as worded) dies at step 1 by
-  minimality: 3y_0 + 1 = 2^k(3x_min - 1) exactly, x_min == 3 (mod 4)
-  unconditional at any nontrivial cycle minimum, so
+  anti-merge root N = -(2^k+1)/3 (k odd; within a root box the
+  only state with v_2(3N + 1 - 2^k) >= k+1, uniqueness conditional
+  on a root box no corpus page defines; L183 defines none) dies at
+  step 1 by minimality: 3y_0 + 1 = 2^k(3x_min - 1) exactly,
+  x_min == 3 (mod 4) unconditional at any nontrivial cycle minimum, so
   y_1 = (3x_min - 1)/2^{v_2(3x_min - 1)} <= (3x_min - 1)/4 < x_min;
   kills (1,-1), (3,-3), (5,-11), (7,-43), ... at every window (the
   twin mirror N = +(2^k+1)/3 at x_min == 1 (mod 4) transports only
@@ -49,13 +49,14 @@ statement: |
   minimum S(first half-word) = x_min Delta + 2^{p'-k} N — hover is
   exactly the failure of the half-word to solve the corner
   congruence, quantified in units 2^{p'-k}, and the full-cycle
-  closure form is 3^{q'} N + S_y(q') = x_min Delta 2^k. [map: exact
-  (3x+1)/2^e steps]
+  closure form (y_{q'} = y_0, A^y_{q'} = p') is
+  3^{q'} N + S_y(q') = 2^k x_min (2^{p'} - 3^{q'}) + 2^{p'} N.
+  [map: exact (3x+1)/2^e steps]
 status: proved
 tier: 0
 depends_on: [L183]
 created: 2026-07-24T12:40:00Z
-updated: 2026-10-07T20:18:51Z
+updated: 2026-10-07T20:42:09Z
 ---
 
 # theory/g0_cycles/L351_spine_hover_root_kills
@@ -99,8 +100,9 @@ quantified in units 2^{p'-k}.
 
 **Riders, binding.** The root-box uniqueness clause (N is the only
 state in the root box with v_2(3N + 1 - 2^k) >= k+1) is conditional
-on the [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] root box
-as worded — the kill itself is unconditional. The twin mirror
+on a root box that no corpus page defines (the
+[[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] card, proof
+and evidence define none) — the kill itself is unconditional. The twin mirror
 transports the kill only for x_min > 1: at x_min = 1 it fails
 exactly at the trivial twin cycle, and no twin claim is made there.
 mu_r is a dyadic rational and the twin flow is the twin map's
@@ -119,17 +121,19 @@ S-bridge segment and hover-root readings; it does not check the
 full-cycle closure form. ~0.2 s quick, ~1.5 s full.
 
 **Standing.** Recorded by its author (tier 0): proofs
-self-contained in [_proof.md](_proof.md) modulo the cited L183 root
+self-contained in [_proof.md](_proof.md) modulo an undefined root
 box (consumed only by the uniqueness rider), evidence green in both
-modes, awaiting an independent adversarial pass. The L183 card,
-proof and evidence (Hercher Theorem 21 repair) define no root box,
-so the uniqueness rider has no located premise (noted 2026-10-07).
-The full-cycle closure form leaves Delta undefined; read with
-Delta = 2^{p'} - 3^{q'} it misses a term, since closing the y-orbit
-alone gives 3^{q'} N + S_y(q') = 2^k x_min Delta + 2^{p'} N (at the
-trivial cycle with k = 1, N = -1 the left side is -2 and
-2^k x_min Delta is 2), and the clause awaits adjudication (noted
-2026-10-07).
+modes, awaiting an independent adversarial pass. On 2026-10-07 the
+statement's root-box citation was corrected from "within the L183
+root box" to a root box no corpus page defines, since the L183
+card, proof and evidence (Hercher Theorem 21 repair) define none:
+the uniqueness rider has no located premise. On 2026-10-07 the
+statement's full-cycle closure form was corrected from
+3^{q'} N + S_y(q') = x_min Delta 2^k (Delta undefined) to
+3^{q'} N + S_y(q') = 2^k x_min (2^{p'} - 3^{q'}) + 2^{p'} N, which
+is (E) of [_proof.md](_proof.md) for the closed y-orbit with
+y_0 = 2^k x_min + N (sec 5 "Closure form"; at the trivial cycle
+with k = 1, N = -1 both sides are -2, while x_min Delta 2^k is 2).
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as an RC-0 dependency bundle converted to a claim: the
@@ -143,8 +147,8 @@ decomposition behind the spine's hover arithmetic]].
   the twin-mirror caveat at x_min = 1 disclosed.
 - [x] Master integer identity, twin-flow decomposition, and S-bridge
   proved by exact affine expansion; evidence green in both modes.
-- [x] Root-box uniqueness rider disclosed as conditional on the L183
-  root box as worded; the kill itself unconditional.
+- [x] Root-box uniqueness rider disclosed as conditional on a root
+  box no corpus page defines; the kill itself unconditional.
 - [ ] Independent fresh-context adversarial verification (tier
   0 -> 1).
 

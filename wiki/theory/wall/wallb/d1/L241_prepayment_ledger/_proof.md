@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T20:33:45Z
+updated: 2026-10-07T21:09:12Z
 ---
 
 # theory/wall/wallb/d1/L241_prepayment_ledger/_proof
@@ -25,7 +25,7 @@ D3(x) = max_{k>=0} (3 v_2(x_k+1) - 2k) along the T-orbit
 x_0 = x, x_k = T^k(x); pd means D3(x) = P(x). Attainment first: since
 2(T(x)+1) = 3(x+1) for odd x and 2(T(x)+1) = x+2 <= 3(x+1) for even
 x, induction gives 2^k (x_k + 1) <= 3^k (x + 1), so
-v_2(x_k+1) <= log2(x_k+1) <= k L3 + log2(x+1) and the k-th term of
+v_2(x_k+1) <= log2(x_k+1) <= k (L3 - 1) + log2(x+1) and the k-th term of
 the max is at most 3 log2(x+1) - k(5 - 3 L3). The coefficient
 5 - 3 L3 is positive exactly because 3^3 = 27 < 32 = 2^5, so the
 terms decay linearly and the sup is attained at some finite k — and

@@ -38,14 +38,15 @@ statement: |
   per-form family augmentation, which restores the kill.
   Mechanical: 32/32 exact Farkas certificates (grid K in
   {2, 3, 4, 6, 8, 10, 12} x m in {0,2,4} with U_PRIMARY = {x, x+1,
-  x-1, x+3, 3x+1}, K = 1 compound closure, twin mirrors), every
-  sign decided by the enclosure 84/53 < log2 3 < 485/306 from
-  integer-power witnesses. [map: honest 2-branch T]
+  x-1, x+3, 3x+1}, K = 1 at U = {x, x+1}, K = 1 compound closure,
+  twin mirrors), every sign decided by the enclosure
+  84/53 < log2 3 < 485/306 from integer-power witnesses.
+  [map: honest 2-branch T]
 status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:20:00Z
-updated: 2026-10-07T19:44:06Z
+updated: 2026-10-07T21:35:04Z
 ---
 
 # theory/g0_cycles/L167_marf_no_decrease_certificate
@@ -105,14 +106,19 @@ witness carried on the door).
 grades. (1) The fixed-K kill and the K = 1 compound closure are
 theorem-grade and mechanized: exact Farkas certificates re-derived
 from live orbit members at all 32 template cells. (2) Proposition 2
-(adaptive windows) and Annex D (lexicographic stacks) are
-prose-level analysis on top of the mechanized kill; their supporting
-identities (the shifted-observable coupling, the EVEN3X1 direction,
-the mod-2^m strong connectivity) are mechanized but the case
-analyses themselves are not. (3) The coercivity margin exploration
-in Annex A is floating-point evidence-layer material and carries no
-claim weight. Nothing here asserts anything about the truth of the
-Collatz conjecture; the theorem is about a certificate language.
+(adaptive windows), Annex D (lexicographic stacks) and the extension
+from the certified observable sets to general finite U (the
+genericity argument, and for window-length-tuned forms the per-form
+family augmentation, whose fifth family _proof.md writes out in prose
+but does not mechanize) are prose-level analysis on top of the
+mechanized kill; their supporting identities (the shifted-observable
+coupling, the EVEN3X1 direction, the mod-2^m strong connectivity, the
+scale-tuned exclusion) are mechanized but the case analyses themselves
+are not.
+(3) The coercivity margin exploration in Annex A is floating-point
+evidence-layer material and carries no claim weight. Nothing here
+asserts anything about the truth of the Collatz conjecture; the
+theorem is about a certificate language.
 
 **Statement provenance and reconciliation.** The registry statement
 and the proof-page statement agree on the claim; two corrections
@@ -162,7 +168,17 @@ standing rests on the proof and evidence named here. On 2026-10-07 the
 statement's certificate grid was corrected from "K in {1,...,12} x m in
 {0,2,4}" (36 cells, more than the 32/32 count holds) to "K in {2, 3, 4,
 6, 8, 10, 12} x m in {0,2,4}", the 21-cell grid of _proof.md "Mechanical
-confirmation" and `GRID_K` in `evidence/main.py`.
+confirmation" and `GRID_K` in `evidence/main.py`; on the same date its
+list of the 32 certificates gained the three K = 1 cells at U = {x, x+1}
+(21 grid cells, 3 at U = {x, x+1}, 3 compound, 5 twin), which it had
+omitted. On 2026-10-07 _proof.md "General finite U" was repaired to
+write out the fifth family behind the per-form augmentation for
+u = c(x + 2^K) (x_0 = 2^K y, y = 2^K (2^(T-K) s - 1), realizing +e_u),
+which _proof.md had named but not exhibited; the family needs the
+other forms of U not to vanish 2-adically at -2^(2K) or -2^K, which
+U_PRIMARY meets. On the same date the twin K = 1 example candidate in
+_proof.md "K = 1" was corrected from beta_x = 3 to beta_x = 4: at 3 it
+fails the DESC base row (-alpha - beta_x = 0, not <= -delta).
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the MARF fence: the complete expressiveness kill of the

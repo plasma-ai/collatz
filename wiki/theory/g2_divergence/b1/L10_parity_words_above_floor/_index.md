@@ -71,7 +71,7 @@ status: proved
 tier: 1
 depends_on: [L9]
 created: 2026-07-23T20:20:00Z
-updated: 2026-10-07T20:26:14Z
+updated: 2026-10-07T22:11:43Z
 ---
 
 # theory/g2_divergence/b1/L10_parity_words_above_floor
@@ -158,9 +158,9 @@ areas hold under their own names:
 states it on T-words as the cylinder normal form -- a circuit pattern's
 joint local system is exactly one class mod 2^{n(w)} and nothing more]];
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index|L199's window bijection
-(tier 1) prices the refined form in bits -- a class mod 2^(k+d) buys
+(tier 0) prices the refined form in bits -- a class mod 2^(k+d) buys
 exactly a length-k parity word plus an endpoint class mod 2^d, with at
-most one sporadic member per scale past the budget]]; and
+most one member per scale past the budget]]; and
 [[theory/g2_divergence/L543_depth_mantissa_factorization/_index|L543's clauses
 (d)/(e) (tier 0) state it for Syracuse words with an arrival class
 mod 2^l -- one realizer class mod 2^{E+l} per word and arrival

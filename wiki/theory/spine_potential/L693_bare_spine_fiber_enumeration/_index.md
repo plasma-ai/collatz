@@ -25,9 +25,10 @@ statement: |
   `(A_j, K_j)` — a naked residue determines nothing.  (i) FINITE
   CORRECTNESS: the lift-filter sets `E_1 = {[D_1^{-1}(r_1 + t D_1)]_{M_1}
   : 0 <= t < l_1(r_1)}`, `E_{j+1} = {[D_{j+1}^{-1}(r_{j+1} +
-  t D_{j+1})]_{M_{j+1}} : reduction mod M_j in E_j}` equal exactly the
-  prefix-compatible residue sets `{R in Z/M_J : r_j(R mod M_j) = r_j,
-  j <= J}` at every depth `J` — no hidden lift index is guessed.
+  t D_{j+1})]_{M_{j+1}} : 0 <= t < l_{j+1}(r_{j+1}), reduction mod
+  M_j in E_j}` equal exactly the prefix-compatible residue sets
+  `{R in Z/M_J : r_j(R mod M_j) = r_j, j <= J}` at every depth `J` —
+  no hidden lift index is guessed.
   (ii) VALIDITY AND STABILIZATION (cofinal admissible (LC) spine): an
   infinite reading is realized by at least one `z in Z_2` iff every
   `E_J` is nonempty (Koenig); reduction `E_{J+1} -> E_J` is injective;
@@ -49,7 +50,7 @@ status: proved
 tier: 0
 depends_on: [L690]
 created: 2026-08-01T06:15:00Z
-updated: 2026-10-07T20:22:23Z
+updated: 2026-10-07T20:43:14Z
 ---
 
 # theory/spine_potential/L693_bare_spine_fiber_enumeration
@@ -117,6 +118,10 @@ python3, outputs under the package's gitignored output homes.
 Proved, tier 0 — author-recorded.  Clause content survived one independent
 hostile verification cycle (graded on the shared derivation package's
 verify surface); this card/statement pairing has not itself been audited.
+On 2026-10-07 the statement's `E_{j+1}` set-builder was corrected from
+`{... : reduction mod M_j in E_j}` to `{... : 0 <= t < l_{j+1}(r_{j+1}),
+reduction mod M_j in E_j}`, restoring the lift range the derivation's
+`U_{j+1}(t)` carries (derivation, "Reading-only reconstruction", (RF)).
 
 ## Roadmap
 

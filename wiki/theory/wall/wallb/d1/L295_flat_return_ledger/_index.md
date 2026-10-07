@@ -112,10 +112,13 @@ statement: |
 status: proved
 tier: 0
 depends_on:
+  - L241
+  - L265
   - L293
   - L294
+  - L304
 created: 2026-07-24T02:05:00Z
-updated: 2026-10-07T20:35:20Z
+updated: 2026-10-07T21:08:50Z
 ---
 
 # theory/wall/wallb/d1/L295_flat_return_ledger
@@ -237,7 +240,13 @@ certificates and the synthetic M = 1 kill, and FR-c's certificate.
 The five realized witnesses are replayed by the independent second
 route. The open faces are doors: the nested quiet cone (the wall
 statement's residual) and the M >= 2 corridor (the funded-segment
-face the next round narrows).
+face the next round narrows). On 2026-10-07 `depends_on` was completed
+from [L293, L294] to [L241, L265, L293, L294, L304]: the statement
+names OL0(a)/OL2/OL3(iv) (L241), RL1 and RL-defer(b) (L265) and M1
+(L304) as consumed inputs, the proof consumes OL2 in FR1(b), OL0(a)
+and RL1 in FR2(a), RL-defer(b) in FR2(b), and M1's totality of D3 in
+FR0's attained sup, and all three rows stand proved at tier 0, as
+this card does.
 
 ## Roadmap
 

@@ -54,11 +54,12 @@ statement: |
   counts the even steps back to the last j odd steps -- independent
   of n_0; in the natural extension the fiber over any past with
   infinitely many odd steps is the SINGLETON Phi(past) =
-  sum_{i >= 1} 3^(i - 1) 2^(-c_i) in Z_3 (all-odd past: -1/2, the
-  odd branch's fixed point), and over every other past at most one
-  3-adic cylinder: adjoining Z_3 yields no second dynamical
-  direction, no entropy, no invariant-set freedom -- the rank stays
-  1. (4) SOLENOID ANNIHILATION: on the 6-solenoid Sigma_6 =
+  sum_{i >= 1} 3^(i - 1) 2^(-c_i) in Z_3 (formal check on the
+  inadmissible all-odd past: -1/2, the odd branch's fixed point), and
+  over every other past at most one 3-adic cylinder: adjoining Z_3
+  yields no second dynamical direction, no entropy, no invariant-set
+  freedom -- the rank stays 1. (4) SOLENOID ANNIHILATION: on the
+  6-solenoid Sigma_6 =
   (R x Q_2 x Q_3)/Delta(Z[1/6]), every C-orbit satisfies [n_k] =
   (3^(a_k)/2^(e_k)) [n_0], because n_k - (3^(a_k)/2^(e_k)) n_0 =
   rho_k/2^(e_k) in Z[1/6]: the +1-cocycle is a coboundary with
@@ -95,7 +96,7 @@ status: proved
 tier: 0
 depends_on: [L29, L30, L31, L290]
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T19:41:22Z
+updated: 2026-10-07T21:33:44Z
 ---
 
 # theory/wall/foundations/L66_no_affine_linearization
@@ -204,7 +205,12 @@ the statement's entropy citation in (2) was corrected from "(L30)"
 to "(via L30's conjugacy to the golden-mean shift)", since L30
 supplies the conjugacy pi o C = sigma o pi (its clause (iii)) and no
 entropy figure, the value being the golden-mean shift's entropy
-carried by that conjugacy ([_proof.md](_proof.md) (2c)).
+carried by that conjugacy ([_proof.md](_proof.md) (2c)). On 2026-10-07
+the statement's past-formula check in (3) was corrected from "(all-odd
+past: -1/2, ...)" to "(formal check on the inadmissible all-odd past:
+-1/2, ...)", since an odd step of C is always followed by an even one, so
+the all-odd past is no fiber of the natural extension and checks the
+formula only ([_proof.md](_proof.md) (3c)).
 
 ## Roadmap
 

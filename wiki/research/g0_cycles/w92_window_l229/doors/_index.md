@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:20:09Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:51:47Z
 ---
 
 # research/g0_cycles/w92_window_l229/doors
@@ -41,4 +41,5 @@ The doors carry the residue of the m = 92 program: everything the
 machinery proves funnels into the (M92) target, and the zero-bin
 automaton is the one reformulation of that target never pursued. Both
 read against the obstruction map (the claim's supporting page), which
-records why every classical analytic channel is spent at the corner.
+records why each classical analytic channel is taken as spent at the corner,
+as author-recorded findings with no proof retained.
