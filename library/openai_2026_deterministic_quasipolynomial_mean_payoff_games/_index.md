@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T00:41:07Z
+updated: 2026-10-07T09:07:08Z
 ---
 
 # OpenAI (2026): Deterministic quasipolynomial-time mean-payoff games
@@ -75,33 +75,42 @@ claims none.
 
 Consequences (Sections 7-9). Corollary 7.1 (page 18) returns the exact value of
 every vertex as a reduced rational and one positional strategy for each player,
-optimal from every vertex at once against history-dependent opponents, in the
-same quasipolynomial bit bound, through polynomially many threshold queries to
-Theorem 1.1; Corollary 7.2 (page 20) transfers this to the
+optimal from every vertex at once against history-dependent opponents, in
+2^(O((log_2(L+2))^2)) bit operations, the same quasipolynomial form, through
+polynomially many threshold queries to Theorem 1.1; Corollary 7.2 (page 20)
+transfers this to the
 [[openai_2026_randomized_quasipolynomial_mean_payoff_games/_index|randomized companion]]
 with success probability at least 7/8 for the whole output. Corollary 8.1 (page
 21) treats one-resource energy games: given a start v and a nonnegative binary
 credit c, it decides whether Max can keep every finite accumulated weight at
-least -c from v, returning a positional Max policy on a positive answer, and it
-returns the exact minimum winning credit c_min(v), the answer infinity included,
-with a policy winning at that credit; a finite minimum credit is at most (n-1)
-times the largest absolute weight, and the paper cites Brim, Chaloupka, Doyen,
-Gentilini and Raskin for the characterization of minimum credits by an energy
-progress measure. Corollary 9.1 (page 23) decides tropical linear feasibility
-and tropical rank at least n-k for fixed k within the same form of bound,
-through the game reduction of Akian, Gaubert and Guterman.
+least -c from v, returning a positional Max policy on a positive answer, in
+2^(O((log_2(L_c+2))^2)) bit operations with L_c the input length including the
+start and credit, and it returns the exact minimum winning credit c_min(v), the
+answer infinity included, with a policy winning at that credit, in
+2^(O((log_2(L+2))^2)) bit operations; a finite minimum credit is at most (n-1)
+times the largest absolute weight (shown in the proof, page 22), and the paper
+cites Brim, Chaloupka, Doyen, Gentilini and Raskin for the characterization of
+minimum credits by an energy progress measure. Corollary 9.1 (page 23) decides
+tropical linear feasibility and tropical rank at least n-k for fixed k within
+the same form of bound, the rank test's constant depending on k, through the
+game reduction of Akian, Gaubert and Guterman.
 
 Method (Sections 2-6, followed for the architecture only). The finite-box
-comparison interface (Lemma 2.1, Proposition 2.2) is imported from the
-companion; Theorem 2.4 (page 8) is a simultaneous labelling procedure that
-assigns every vertex a boundary label meeting the requirements of every
-mass-bounded Max and Min witness at once, and Sections 3-6 drive a recursion on
-box width and witness mass whose call count gives the bit bound.
+comparison interface (Lemma 2.1, page 6) is imported from the companion, and
+the game reduction at the recursion's initial box width (Proposition 2.2, page
+6) is proved here; Theorem 2.4 (page 8) states that the labelling procedure of
+Section 4 terminates and returns a sign for every vertex, + at every vertex
+claimed by any Max witness and - at every vertex claimed by any Min witness,
+the witnesses being the mass-bounded subsolutions and supersolutions of
+Definition 2.3, and Sections 3-6 drive a recursion on box width and witness
+mass whose call count gives the bit bound.
 
 What the paper does not claim. No polynomial bound; nothing about one-player
 arenas, whose value is a maximum or minimum cycle mean and whose threshold
 problem classical minimum-mean-cycle algorithms already decide in polynomial
-time; nothing about mean-payoff parity games, which the companion
+time; no result on mean-payoff parity games (the introduction cites the
+pseudo-quasipolynomial algorithm of Daviaud, Jurdziński and Lazić for them as
+earlier work), which the companion
 [[openai_2026_mean_payoff_parity_games_quasipolynomial/_index|parity preprint]]
 treats. The release's Lean catalog lists no formalization of this paper, and
 the release README warns that unformalized results "could have issues".

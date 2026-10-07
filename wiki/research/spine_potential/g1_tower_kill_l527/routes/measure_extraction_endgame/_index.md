@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T22:46:36Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T09:44:23Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endgame
@@ -59,7 +59,7 @@ Rochev linear-independence law transposed to the 2-adic place gives
 
 The two-form endgame lemma (~2 pages): quantify the filed derivation
 with the explicit exponent and the two-consecutive-forms nonvanishing
-argument — the worked template is Rochev, arXiv:1006.5413 §4 (the
+argument — the worked template is Rochev, arXiv:1006.5413 §§4–5 (the
 complete forms-to-measure endgame at the archimedean place for exactly
 this construction type; transpose to the 2-adic place). Machine leg: for
 the a = 1, b = 2, g = 1 value, verify two-form nonvanishing

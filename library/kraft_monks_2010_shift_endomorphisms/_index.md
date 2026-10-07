@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:18:33Z
 ---
 
 # Kraft–Monks: shift endomorphisms and Collatz quotients
@@ -43,8 +43,10 @@ produces an endomorphism of the shortcut Collatz map on `Z_2`. The authors
 then identify points having the same image and let Collatz act on the
 resulting equivalence classes. [[kraft_monks_2010_shift_endomorphisms/theorem_1|Theorem 1]]
 says precisely when this quotient system is conjugate to the original one:
-the block-rule endomorphism must be onto. The introduction motivates further
-families of quotients by their distribution across residue classes.
+the block-rule endomorphism must be onto. The abstract and Section 2 then
+announce one infinite family of such quotients, the maps `Ψ_{M_k}` built on
+the block maps `M_k` (digit sums modulo 2), each of whose classes is a
+complete residue system modulo `2^{k−1}`, and cycle results built on them.
 
 This is a useful test for a change of symbolic coordinates. A candidate
 quotient needs a specified block rule, its fibers, and an actual surjectivity

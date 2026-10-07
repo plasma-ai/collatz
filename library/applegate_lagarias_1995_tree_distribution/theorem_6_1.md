@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:08:07Z
 ---
 
 # Theorem 6.1: residue-conditioned average leaf counts
@@ -21,8 +21,7 @@ integer label can occur at different levels. Prune every node divisible by 3,
 and let `N_k^*(a)` count the remaining nodes at depth exactly `k`.
 The pruned tree structure depends only on `a mod 3^(k+1)`.
 
-For a fixed integer `j>=1` and residue `l` with `3` not dividing `l`, define,
-for `k+1>=j`,
+For a fixed integer `j>=1` and residue `l` with `3` not dividing `l`, define
 
     E_k^*[l mod 3^j] = 3^(j-k-1)
                       sum_{a mod 3^(k+1), a = l mod 3^j} N_k^*(a).

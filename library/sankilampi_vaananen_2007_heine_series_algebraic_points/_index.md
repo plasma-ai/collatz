@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T19:22:22Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:17:46Z
 ---
 
 # Sankilampi–Väänänen (2007): values of Heine series at algebraic points
@@ -136,7 +136,7 @@ are thirteen items; [12] is the paper carded at
 
 **The specialization the consumers cite, checked against (6)–(7).** At
 d = 1, n = N = 0 (Q ≡ 1, so f is the Tschakaloff series
-Σ_{k≥0} q^{k(k−1)/2} z^k) and U = 1, the print gives M̃ = 1 + 4D² and
+Σ_{k≥0} q^{k(k−1)/2} z^k) and U = 1, (6)–(7) give M̃ = 1 + 4D² and
 M = (1 + 2D + √(1 + 4D²))/2. At D = 1 this is M = φ² = (3 + √5)/2
 ≈ 2.618 with window M/(M − 1) = φ ≈ 1.618; at D = 2 it is M̃ = 17,
 M = (5 + √17)/2 ≈ 4.562 and M/(M − 1) = (√17 + 1)/4 ≈ 1.2808. With
@@ -230,7 +230,7 @@ identity for γ, the generalization and exclusion remarks, γ ≥ 1 and the
 γ = 1 cases, the ϑ-to-ordinary-derivative remark), all read clause by
 clause on the page images of pages 141–143. The reference list and the
 closing display were read on the page image of page 152 to locate the
-proof's end; the lemma headings of pages 144–147, the sentences that
+proof's end; the lemma headings of pages 143–147, the sentences that
 attribute Lemmas 1, 3 and 4 to their sources and the end of Lemma 2's
 proof on page 146 were read on those page images, as was the
 definition (40) of Γ on page 151; the section start on page 148 was

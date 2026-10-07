@@ -16,7 +16,7 @@ license:
   greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf: reserved
   greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf: reserved
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:08:07Z
 ---
 
 # Greenfeld–Moreira–Zelmanov (2024): complexity of subshifts
@@ -87,7 +87,7 @@ Section 2 (pages 3–5) relates complexity functions of subshifts to
 growth functions of hereditary languages and algebras (Theorem 2.4
 reformulates Theorem 1.1); Sections 3–4 (pages 5–18) construct the
 word of Theorem 1.1 through "Cantor sets of integers" (Remark 4.5 on
-constants); Section 5 (pages 18–24) proves Proposition 1.2 by the
+constants); Section 5 (pages 18–25) proves Proposition 1.2 by the
 Smoktunowicz–Bartholdi construction W(2^{n+1}) = W(2^n)C(2^n) over an
 alphabet X of cardinality b := f(1), assuming f subexponential
 (otherwise f is equivalent to the complexity of any positive-entropy
@@ -103,15 +103,17 @@ lim f(n) = ∞. The acknowledgment (v2 page 3) thanks the referee.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/strip_zero_entropy_closure/_index|strip_zero_entropy_closure]]
 discharges the existence of a uniformly recurrent binary word of factor
 complexity 2^{Θ(√m)} by citation to Cassaigne's Theorem 3 (DLT 2002),
-"seconded (independent method, minimal-subshift form) by
-Greenfeld–Moreira–Zelmanov, arXiv:2408.03403, Proposition 1.2 at
-f = ⌈2^{√n}⌉ (binary since f(1) = 2, f ≤ p ≤ nf)", carrying the caveat
-that both prints deliver only the exponent form log₂ p(n) = Θ(√n). The
-reading holds with two adjustments: the print's inequalities are
-f(n) ⪯ p_X(n) ⪯ nf(n) with the constants C and D of the asymptotic
-order (D inside the argument), not pointwise f ≤ p ≤ nf, which still
-gives log₂ p(n) = Θ(√n); and the alphabet size f(1) = 2 is read from
-the proof (page 20), the statement itself fixing no alphabet. The
+seconded by an independent method in minimal-subshift form:
+Proposition 1.2 at f = ⌈2^{√n}⌉, binary because the construction uses
+an alphabet of size f(1) = 2, with f ⪯ p_X ⪯ nf up to the constants of
+the asymptotic order, noting that v1 lacks "unbounded" and v2 adds it,
+and carrying the caveat that neither print delivers p(n) ≍ 2^{√n} with
+the constants outside the exponent, only the exponent form
+log₂ p(n) = Θ(√n). That reading agrees with the print: the inequalities
+are f(n) ⪯ p_X(n) ⪯ nf(n) with the constants C and D of the asymptotic
+order (D inside the argument), which gives log₂ p(n) = Θ(√n) and no
+pointwise f ≤ p ≤ nf; and the alphabet size f(1) = 2 is read from the
+proof (page 20), the statement itself fixing no alphabet. The
 hypotheses hold for f(n) = ⌈2^{√n}⌉, which is non-decreasing, unbounded
 and submultiplicative (√(n + m) ≤ √n + √m and ⌈x⌉⌈y⌉ ≥ ⌈xy⌉ for
 x, y ≥ 1). Cassaigne's paper, the page's primary citation, is carded at

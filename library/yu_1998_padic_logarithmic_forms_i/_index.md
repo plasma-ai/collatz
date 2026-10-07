@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T20:21:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:16:02Z
 ---
 
 # Yu (1998): p-adic logarithmic forms and group varieties I
@@ -217,13 +217,12 @@ complex-logarithm term of [26], (0.7)* and (0.9)*.
 
 **Hooks.** No page consumes a statement of this paper; six name it.
 [[diophantine_linear_forms|The linear-forms shelf]] carries a
-hook that transcribes Theorem 1 as a bound on ord_p(α_1^{b_1} ⋯
-α_n^{b_n} − 1) by C(n, d, p) h′(α_1) ⋯ h′(α_n) log B with the constant
-(1.10) and Theorem 2 as the δ-form: the page, label, shape and equation
-number agree with the print, whose order and constant are at the prime
-ideal, ord_𝔭 and C(n, d, 𝔭), and whose hypotheses (1.2), (1.8), (1.9)
-and Ξ ≠ 0 the hook does not name; its parenthetical read status records
-this card's earlier standing.
+hook that transcribes Theorem 1 as a bound on ord_𝔭(α_1^{b_1} ⋯
+α_n^{b_n} − 1) by C(n, d, 𝔭) h′(α_1) ⋯ h′(α_n) log B with the constant
+(1.10) under the hypotheses (1.2), (1.8), (1.9) and Ξ ≠ 0, and Theorem
+2 as the δ-form: the page, label, shape, equation number, order and
+constant at the prime ideal and hypotheses agree with the print, and
+its parenthetical read status matches this card's.
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|L528's
 moved_corner_residue_pincer route]] lists the series "Yu I: J. reine
 angew. Math. 502 (1998), II: Acta Arith. 89 (1999), III: Forum Math. 19

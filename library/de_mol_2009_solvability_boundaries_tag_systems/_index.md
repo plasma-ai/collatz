@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:33:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:32:25Z
 ---
 
 # de_mol_2009_solvability_boundaries_tag_systems
@@ -31,10 +31,15 @@ not recorded. Held as
 ## Digest and reading status
 
 Liesbeth De Mol, *On the boundaries of solvability and unsolvability in tag
-systems. Theoretical and experimental results*, arXiv:0906.3329v1 (2009; 11
-pp.). Surveys older and newer results locating the frontier between decidable
-and undecidable classes of tag systems (shift number, alphabet size), with
-emphasis on computer experiments on very small tag systems near the boundary.
+systems. Theoretical and experimental results*, in T. Neary, D. Woods, A. K.
+Seda and N. Murphy (eds.), *The Complexity of Simple Programs 2008*, EPTCS 1
+(2009), 56–66, as the footer of the first page prints (11 pp.); the arXiv
+identifier arXiv:0906.3329v1 is not printed on the held copy. Surveys older
+and newer results locating the frontier between decidable and undecidable
+classes of tag systems by the three decidability criteria of §2.1 (p. 58):
+the deletion number v, the appendant lengths relative to it (l_max − v and
+v − l_min) and the number of symbols μ; with emphasis on computer experiments
+on very small tag systems near the boundary (§3, pp. 59–63).
 Held for the literature search that
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/doors/novelty_against_the_literature/_index|L19's
 novelty-against-the-literature door explicitly charges as unsearched]] — a held

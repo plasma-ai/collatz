@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:52:13Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:21:42Z
 ---
 
 # Ceccherini-Silberstein–Grigorchuk–de la Harpe (1999): amenability
@@ -104,14 +104,14 @@ paradoxical G_(A)-decomposition. The paper attributes the theorem to
 Tarski, points to a Hahn–Banach proof written up in [HS1], and derives
 the first statement from Theorems 25 and 32 through its Hall–Rado
 theorem (Theorem 35), sketching the second on page 5. Definition 23
-(page 15): for a finite subset R of G and a subset A of X the
-R-boundary is the set of x outside A with rho(x) in A for some rho in
-R or its inverses with x in alpha(rho); (G, X) satisfies the Følner
-condition if for any finite R in G and any epsilon > 0 there is a finite
-non-empty F in X with |boundary_R F| < epsilon |F|.
+(page 15): for a subset R of G and a subset A of X the R-boundary is the
+set of x outside A with rho(x) in A for some rho in R or its inverses with
+x in alpha(rho); (G, X) satisfies the Følner condition if for any finite R
+in G and any epsilon > 0 there is a finite non-empty F in X with
+|boundary_R F| < epsilon |F|.
 [[ceccherini_grigorchuk_delaharpe_1999_amenability/theorem_25|Theorem
-25]] (page 15): a pseudogroup of transformations is amenable if and only
-if it satisfies the Følner condition; Item 26 (pages 16–17) proves the
+25]] (page 15): a pseudogroup of transformations is amenable exactly when
+it satisfies the Følner condition; Item 26 (pages 16–17) proves the
 Følner-to-mean direction by a weak-star cluster point of the counting
 means mu_F, and Item 36 (page 21) the converse through Theorem 32 and
 the metric d_R. The remaining chapters were not read.
@@ -145,9 +145,10 @@ read, and the Steklov print is unread. The lead's paraphrase of the two
 theorems agrees with the print; the pseudogroup closure noted above is a
 placement of hypotheses, not a discrepancy.
 
-**Thompson's group F (note of 2026-10-06).** Chapter IV of the held copy,
-in the paragraph on how the Tarski number behaves under extensions and
-HNN-constructions (page 13), recalls that Thompson's group F has no
+**Thompson's group F (note of 2026-10-06).** Section II.4 of the held
+copy, on Tarski numbers of paradoxical group actions, in the paragraph on
+how the Tarski number behaves under extensions and HNN-constructions
+(page 13), recalls that Thompson's group F has no
 non-abelian free subgroups, is an HNN-extension of itself, is
 inner-amenable and is not supramenable, and states that "one does not
 know whether F is amenable or not" (page 13, quotation). The sentence was

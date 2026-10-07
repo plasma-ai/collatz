@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T09:45:19Z
 ---
 
 # research/g2_divergence/b1/bs4_excursion_profile_l192/leads/rrw_extremal_shapes
@@ -36,19 +36,20 @@ the candidate's finite description alone. The repeated-random-walk model
 literature prints exactly such described profiles, with theorem-grade
 laws attached. J. C. Lagarias and A. Weiss, "The 3x+1 problem: two
 stochastic models", Annals of Applied Probability 2(1) (1992), 229-261,
-prove (Theorems 2.1-2.4) the model's maximum-excursion law: limsup_n
+prove (Theorem 2.3, p. 238) the model's maximum-excursion law: limsup_n
 log t(n; omega)/log n = 2 almost surely, t(n; omega) the walk's maximum
-value from seed n. A. V. Kontorovich and J. C. Lagarias, "Stochastic
-models for the 3x+1 and 5x+1 problems", arXiv:0910.1944 (in "The
-Ultimate Challenge: The 3x+1 Problem", AMS, 2010), restate these as
-Theorems 4.1-4.4 — Theorem 4.3 the excursion constant, Theorem 4.4 the
-stratum-density law E|{n <= x : log t(n; omega)/log n >= 2 - alpha}| =
-x^{alpha(1 - o(1))} — and print the extremal-trajectory SHAPE
-prediction: scaled trajectories (k/log n, log T^{(k)}(n)/log n) of
-near-extremal seeds approximate two line segments, ascent at slope
-(3/4) log 3 - log 2 ~ 0.1308 from (0, 1) to the peak (7.645, 2), then
-descent at slope ~ -0.1453 down to (21.55, 0). Ya. G. Sinai,
-"Statistical (3x+1) problem", Comm. Pure Appl. Math. 56 (2003),
+value from seed n; their Theorems 2.1-2.2 are the stopping-time laws and
+Theorem 2.4 the stratum-density law. A. V. Kontorovich and J. C.
+Lagarias, "Stochastic models for the 3x+1 and 5x+1 problems",
+arXiv:0910.1944 (in "The Ultimate Challenge: The 3x+1 Problem", AMS,
+2010), restate Theorems 2.1-2.4 as Theorems 4.1-4.4 — Theorem 4.3 the
+excursion constant, Theorem 4.4 the stratum-density law E|{n <= x : log
+t(n; omega)/log n >= 2 - alpha}| = x^{alpha(1 - o(1))} — and print the
+extremal-trajectory SHAPE prediction: scaled trajectories (k/log n, log
+T^{(k)}(n)/log n) of near-extremal seeds approximate two line segments,
+ascent at slope (3/4) log 3 - log 2 ~ 0.1308 from (0, 1) to the peak
+(7.645, 2), then descent at slope ~ -0.1453 down to (21.55, 0). Ya. G.
+Sinai, "Statistical (3x+1) problem", Comm. Pure Appl. Math. 56 (2003),
 Theorem 3.1, supplies the typical scale: after drift removal and
 normalization by sqrt(M) the model trajectories have a Wiener limit
 with some diffusion constant sigma > 0, fixing the CLT-typical

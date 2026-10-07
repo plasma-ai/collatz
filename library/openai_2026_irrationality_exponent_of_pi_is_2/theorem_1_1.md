@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-06T00:00:00Z
+updated: 2026-10-07T09:07:09Z
 ---
 
 # Theorem 1.1: the irrationality exponent of pi is 2
@@ -36,7 +36,7 @@ whether or not `p/q` is reduced. The threshold `Q(nu)` may depend on `nu`,
 and the paper states that the argument does not give it effectively. The
 lower bound `mu(pi) >= 2` is the pigeonhole bound; the paper derives the
 irrationality it needs from its own upper bound rather than assuming it
-(page 18).
+(page 19).
 
 Not claimed: a uniform bound `|pi - p/q| >= c/q^2`, equivalently bounded
 continued-fraction partial quotients; any value or computable bound for
@@ -49,14 +49,14 @@ continued-fraction partial quotients; any value or computable bound for
 clause by clause on the page image of the held copy, Section 1, page 1 (the
 canonical conversion beside the PDF prints it as Theorem 1, lines 15-18);
 its proof is Section 4, "Choice of parameters and proof of Theorem 1.1",
-pages 17-18, read on the page images and not checked.
+pages 17-19, read on the page images and not checked.
 
 The paper's argument, in outline. Suppose some `nu > 2` admits
 approximations `|pi - p_i/q_i| <= q_i^(-nu)` with unbounded denominators.
 Lemma 4.1 (page 17) fixes rational parameters from `nu`; a dimension `m` is
 then fixed, then interpolation weights, then `m` approximations with
 `q_1, ..., q_m` successively large, so that the separated-weight
-interpolation theorem (Theorem 2.1, page 4) applies at the `K` centres
+interpolation theorem (Theorem 2.1, pages 4-5) applies at the `K` centres
 `c_{ji} = 2 i j p_i/q_i`, approximations to the periods `2 pi i j` of the
 exponential function. For every large, sufficiently divisible degree `H`
 there is then a nonzero full-row minor of the interpolation matrix. Clearing

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T08:49:59Z
+updated: 2026-10-07T09:47:49Z
 ---
 
 # library
@@ -263,8 +263,8 @@ included.
 2025 survey trails.
 
 [[calegari_dimitrov_tang_2025_holonomy_bounds/_index|calegari_dimitrov_tang_2025_holonomy_bounds/]]: Calegari-Dimitrov-Tang (2025): arithmetic holonomy bounds for effective
-Diophantine approximation -- the modern frontier for effectivity upgrades to
-log 2 / log 3 irrationality measures.
+Diophantine approximation -- held as a candidate source for effectivity
+upgrades to log 2 / log 3 irrationality measures; none is extracted.
 
 [[caravenna_2005_positive_local_limit/_index|caravenna_2005_positive_local_limit/]]: Caravenna's conditioned local limit theorem: held 2005 arXiv version,
 with the strict event, normal-domain hypothesis and translated-lattice
@@ -1053,10 +1053,10 @@ Unrefereed; claims checked, proofs not verified.
 
 [[openai_2026_subset_sum_time_2_power_0_49n/_index|openai_2026_subset_sum_time_2_power_0_49n/]]: A uniform randomized classical algorithm deciding worst-case Subset Sum
 with error at most 1/3 in at most C_c 2^(0.49 n) word operations on every
-execution, for n integers of bit length at most n^c on a word RAM with word
-length about 4(n + b + log n): a fixed reduction of the exponential rate
-below the 2^(n/2) meet-in-the-middle scale, decision only. Unrefereed
-release preprint; claims checked in the PDF, proofs not verified.
+execution, for n integers and a target of bit length at most n^c on a word
+RAM with word length about 4(n + b + log n): a fixed reduction of the
+exponential rate below the 2^(n/2) meet-in-the-middle scale, decision only.
+Unrefereed release preprint; claims checked in the PDF, proofs not verified.
 
 [[openai_2026_thompsons_group_f_nonamenable/_index|openai_2026_thompsons_group_f_nonamenable/]]: OpenAI (2026), unrefereed release preprint: Theorem 1.1, Thompson's
 group F is not amenable, argued by a uniform positive lower bound on the
@@ -1082,9 +1082,9 @@ integer greedily in the convergent denominators of a positive irrational
 and the carry rule are stated only in the carrier, Allouche-Shallit's
 Theorem 3.9.1. PDF held; expansion and digit bound claims checked.
 
-[[palojarvi_seppala_2022_padic_linear_form/_index|palojarvi_seppala_2022_padic_linear_form/]]: Palojarvi-Seppala (2022): explicit p-adic Baker-type lower bound for a
-linear form in logarithms -- the tool for 2-adic and 3-adic divisibility
-constraints.
+[[palojarvi_seppala_2022_padic_linear_form/_index|palojarvi_seppala_2022_padic_linear_form/]]: Palojarvi-Seppala (2022): explicit lower bound for the p-adic absolute
+value of a linear form in p-adic logarithms of rational numbers, by Pade
+approximation -- the tool for 2-adic and 3-adic divisibility constraints.
 
 [[peres_schlag_2010_lacunary_sequences/_index|peres_schlag_2010_lacunary_sequences/]]: Quantitative integer-avoidance multipliers and the free-parameter limitation for Collatz.
 
@@ -1283,10 +1283,11 @@ equation in f(z^rho) -- the theorem under Bugeaud-Yao's transcendence step
 (their first-order equation is its n_0 = 1 case) -- with transcendence
 measures for the first-order rational case.
 
-[[wang_xu_2006_padic_transcendence_measures_mahler/_index|wang_xu_2006_padic_transcendence_measures_mahler/]]: Wang-Xu (2006): p-adic transcendence measures for f(alpha), algebraic alpha
-with 0 < |alpha|_p < 1, when f satisfies P(z, f(z), f(z^d)) = 0 under two
-degree conditions -- the source Bugeaud-Yao cite for their transcendence
-step (first-order equations meet the conditions outright).
+[[wang_xu_2006_padic_transcendence_measures_mahler/_index|wang_xu_2006_padic_transcendence_measures_mahler/]]: Wang-Xu (2006): p-adic transcendence measures for f(alpha), alpha a nonzero
+point of the coefficient field in f's neighborhood of 0 inside |alpha|_p < 1,
+when f satisfies P(z, f(z), f(z^d)) = 0 under two degree conditions -- the
+source Bugeaud-Yao cite for their transcendence step (first-order equations
+meet the conditions outright).
 
 [[wirsching_1996_predecessor_sets_combinatorial_structure/_index|wirsching_1996_predecessor_sets_combinatorial_structure/]]: Günther Wirsching (1996), Discrete Math. 148, 265–286: 3n + 1
 predecessor sets of a noncyclic integer represented by admissible

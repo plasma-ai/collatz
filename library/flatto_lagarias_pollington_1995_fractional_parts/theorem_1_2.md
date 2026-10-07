@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:30:26Z
 ---
 
 # Theorem 1.2: the partial-decoupling band
@@ -34,13 +34,14 @@ is defined by the half-open condition s ≤ {ξ(p/q)^n} < s + t (display
 (1.4)). Page 128 adds: the result applies only when q < p ≤ q^2, since
 p > q^2 makes q − pt < 0 under (C1*); the proof establishes a "partial
 decoupling condition", the integer parts g_n = [ξ(p/q)^n] iterating a map
-T_{p/q} on Z^+ with a deterministic relation between g_n and
-x_n = {ξ(p/q)^n} but no analog of the fractional-part map; the result
-was originally developed in Pollington's 1978 thesis. For p/q = 3/2 the
-widest band is [1/5, 4/5] (s = 1/5, t = 3/5, where (C2*) holds with both
-equalities, 1/5 ≤ 1/5 ≤ 1/5), and page 128 sets this beside Pollington's
-1981 result that Z_{3/2}(γ, 1 − γ) has positive Hausdorff dimension,
-hence is uncountable, for γ = 4/65.
+T_{p/q} on Z^+ with a simple deterministic relation between g_n and
+x_n = {ξ(p/q)^n}, while the authors know of no analogue of the
+fractional-part map (property (ii)); the result was originally developed
+in Pollington's 1978 thesis. For p/q = 3/2 the widest band is [1/5, 4/5]
+(s = 1/5, t = 3/5, where (C2*) holds with both equalities,
+1/5 ≤ 1/5 ≤ 1/5), and page 128 sets this beside Pollington's 1981 result
+that Z_{3/2}(γ, 1 − γ) has positive Hausdorff dimension, hence is
+uncountable, for γ = 4/65.
 
 ## Proof and use
 

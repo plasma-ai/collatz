@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:52:13Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:21:15Z
 ---
 
 # Theorem 7: the Tarski alternative for pseudogroups
@@ -42,18 +42,17 @@ and omega(gamma_j) = X for j = 1, 2. For a non-empty subset A of X, G_(A)
 is the pseudogroup of the elements of G with domain and range inside A
 (Example 2 (iv), page 3).
 
-Theorem 7 (Tarski alternative), page 5. Let G be a pseudogroup of
-transformations of a set X. Exactly one of the following holds:
+Theorem 7 (Tarski alternative), page 5. For every pseudogroup G of
+transformations of a set X, exactly one of the two holds:
 
-- either G is amenable,
-- or there exists a paradoxical G-decomposition of X.
+- G is amenable (a G-invariant mean on X exists), or
+- X has a paradoxical G-decomposition.
 
-Let moreover A be a non-empty subset of X and let G_(A) be the pseudogroup
-obtained by restriction of G, as in Example 2 (iv). Exactly one of the
-following holds:
+For every non-empty subset A of X, with G_(A) the restriction of G to A as
+in Example 2 (iv), exactly one of the two holds:
 
-- either there exists a G-invariant mean on X normalized on A,
-- or there exists a paradoxical G_(A)-decomposition of A.
+- a G-invariant mean on X normalized on A exists, or
+- A has a paradoxical G_(A)-decomposition.
 
 Remark 6 (i), page 4, is the easy half: a paradoxical decomposition
 cannot exist when G is amenable, because 1 = mu(X) = mu(X_1) + mu(X_2)

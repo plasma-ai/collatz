@@ -2,13 +2,13 @@
 name: calegari_dimitrov_tang_2025_holonomy_bounds
 desc: |
   Calegari-Dimitrov-Tang (2025): arithmetic holonomy bounds for effective
-  Diophantine approximation -- the modern frontier for effectivity upgrades to
-  log 2 / log 3 irrationality measures.
+  Diophantine approximation -- held as a candidate source for effectivity
+  upgrades to log 2 / log 3 irrationality measures; none is extracted.
 tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:18:33Z
 ---
 
 # calegari_dimitrov_tang_2025_holonomy_bounds
@@ -42,9 +42,9 @@ Consumed as a named candidate:
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 sources_and_sharpening ledger names this arXiv id in its holonomy
 program row -- examined, excluded for now (no named (mu, kappa, q0)
-for the (ln 2, ln 3) plane), and charged "re-check when the full
-development lands"]]; any effective mu < 14.3 extracted from this
-machinery would propagate through
+for the (ln 2, ln 3) plane), and charged with the re-check, reading the
+full development for a named measure, which remains open]]; any
+effective mu < 14.3 extracted from this machinery would propagate through
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328's anchored depth
 law]] into the corpus's cycle bounds.
 

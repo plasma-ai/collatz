@@ -1,14 +1,14 @@
 ---
 name: palojarvi_seppala_2022_padic_linear_form
 desc: |
-  Palojarvi-Seppala (2022): explicit p-adic Baker-type lower bound for a
-  linear form in logarithms -- the tool for 2-adic and 3-adic divisibility
-  constraints.
+  Palojarvi-Seppala (2022): explicit lower bound for the p-adic absolute
+  value of a linear form in p-adic logarithms of rational numbers, by Pade
+  approximation -- the tool for 2-adic and 3-adic divisibility constraints.
 tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:17:46Z
 ---
 
 # palojarvi_seppala_2022_padic_linear_form
@@ -40,10 +40,13 @@ been inspected.
 ## Digest and reading status
 
 Neea Palojärvi and Louna Seppälä, *A p-adic lower bound for a linear
-form in logarithms*, arXiv:2107.00971v2 (2022; 30 pp.). Explicit p-adic
-analog of Baker-type lower bounds (the Yu line of results): bounds the
-p-adic valuation of linear forms in logarithms. The modern explicit tool
-of the Yu line that
+form in logarithms*, arXiv:2107.00971v2 (2022; 30 pp.). Explicit lower
+bounds of the form |Λ_p|_p > cH^{−ω} ((1), page 2) for the p-adic absolute
+value of a linear form Λ_p in p-adic logarithms of rational numbers, proved
+by Padé approximations of the second kind as a p-adic analogue of
+Rhin–Toffin's Archimedean work and compared with Yu's bounds in its
+Appendix A.2 (the abstract and introduction, pages 1–2; the theorems
+themselves are unread). An explicit p-adic bound of the kind that
 [[../wiki/research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder/_index|L75's
 bhv-primitive-ladder door names for its smoothness cap -- effective
 p-adic linear-forms bounds at the pair (2, 3), where the

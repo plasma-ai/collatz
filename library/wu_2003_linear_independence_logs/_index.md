@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:21:15Z
 ---
 
 # wu_2003_linear_independence_logs
@@ -42,4 +42,4 @@ height convention; p. 911's 7.6155 asymptotic record is the ledger's
 sharpening bench, with no printed validity threshold)]], which links
 this PDF directly.
 
-Read status: claims checked — the two statements the corpus consumes are digit-level cross-checks, read at page level against the held text by L328's source ledger and L372's demand_set_published_frontier citation ledger: p. 902 (Rhin's 7.616 measure credited under the same height convention), p. 907 (the Rhin-Toffin measure superseded), and p. 911 (nu(1, ln 2, ln 3) <= 7.6155 asymptotic, with the read's point being the hypothesis it lacks — no printed validity threshold, so it is never substituted for L328's constants); proofs not verified; author-recorded.
+Read status: claims checked — the statements the corpus consumes are digit-level cross-checks, read against the held print by L328's source ledger and L372's demand_set_published_frontier citation ledger: p. 902 (Rhin's 7.616 measure credited under the same height convention), p. 907 (the Rhin-Toffin measure superseded by Corollary 6), and p. 911 (nu(1, ln 2, ln 3) <= 7.6155 asymptotic, printed with the letter mu for the measure the introduction denotes nu, with the read's point being the hypothesis it lacks — no printed validity threshold, so it is never substituted for L328's constants); proofs not verified; author-recorded.

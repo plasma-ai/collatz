@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-22T05:58:28Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:32:25Z
 ---
 
 # Yu (1999): p-adic logarithmic forms and group varieties II
@@ -51,7 +51,7 @@ Theorems 1 and 2 of §1 (pages 338–339), both deduced in §14 and §15 (pages
 assumption (7.5). §2 (pages 340–343) collects the new constants and two
 lemmas; page 343 then says the paper relies on part I's §2♣–§6♣ and numbers
 its own sections §7–§15 to match part I's, a club marking every part I
-item, as in (5.24)♣ or Theorem 7.1♣ (page 340). Page numbers below are the
+item, as in (8.9)♣ or Theorem 7.1♣ (page 340). Page numbers below are the
 printed ones; PDF page k carries printed page k + 336.
 
 Setting (pages 337–338). α_1, …, α_n (n ≥ 1) are non-zero algebraic numbers
@@ -236,7 +236,7 @@ the received date 16 November 1998 confirms the order.
 (2006) card]] says that paper cites neither part I nor part II, which
 nothing in this print can check. [[diophantine_linear_forms|The
 linear-forms shelf]] lists this card as a series member with a
-parenthetical read status that records this card's earlier standing.
+parenthetical read status that matches this card's.
 Prospective: no page consumes a statement of this paper.
 
 **Read status: claims checked.** Pages 337–344 and 377–378 were read on the

@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:38:24Z
 ---
 
 # halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds
@@ -104,9 +104,12 @@ those consumers.
 The paper studies Collatz cycles over the rationals with odd denominator,
 proving optimal estimates for the length of a positive cycle in terms
 of its minimum via a sharpened counting-function argument; derives an
-improved version of Eliahou's criterion and a lower bound of
-102 225 496 on the length of any nontrivial integer cycle from the
-then-verified range. Held because the Christoffel inequality TP,
+improved version of Eliahou's criterion and shows that every integer
+cycle not containing 1 has length at least 102 225 496 provided the
+conjecture is verified for all initial values x_0 <= 212 366 032 807 211
+(abstract and printed page 2), a range the paper states is about 3.3 times
+the one verified at its writing (printed page 2; the example is worked in
+Section 4.4, printed pages 11–12). Held because the Christoffel inequality TP,
 [[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]], is
 open with no proof recorded, and its roadmap names the owed Lemma-9
 literature pass as binding before any mint-grade consumption of TP.

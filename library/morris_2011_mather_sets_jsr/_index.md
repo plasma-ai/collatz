@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:08:07Z
 ---
 
 # morris_2011_mather_sets_jsr
@@ -34,10 +34,12 @@ to the study of joint spectral radii*, arXiv:1109.4615v1 (2011;
 published Proc. Lond. Math. Soc. 107 (2013) 121-150; 31 pp.). Builds
 an ergodic-optimization structure theory for the sequences of matrices
 whose products grow at the maximal exponential rate — Mather sets for
-the joint spectral radius, transplanting Mane-Conze-Guivarc'h ideas to
-matrix cocycles. The prospective ergodic-optimization frame for
-deciding whether periodic CF-convergent rates exhaust the aperiodic
-sup:
+the joint spectral radius, which the abstract (page 1) presents as
+analogous to the Mather set of Lagrangian dynamics and as resting on
+extensions of the Schreiber–Sturman–Stark semi-uniform subadditive
+ergodic theorem and of a lemma of Peres. The prospective
+ergodic-optimization frame for deciding whether periodic CF-convergent
+rates exhaust the aperiodic sup:
 [[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|L47's
 exact-rate door]] and
 [[../wiki/theory/models_computation/L492_survival_spectral_gap/_index|L492's

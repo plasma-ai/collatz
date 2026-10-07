@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T00:41:07Z
+updated: 2026-10-07T09:09:43Z
 ---
 
 # OpenAI (2026): Single-fold Diophantine representations
@@ -71,7 +71,7 @@ and, consequently, of the finite-fold conjecture (pages 1–2; lines 7 and 19).
 The arithmetic constants are fixed once for all S and all inputs but are
 existential: the theorem "gives existence of an integer polynomial without
 displaying its coefficients or a procedure for numerically choosing those
-constants" (page 3; line 23). **Corollary 1.2 (page 3; line 26):** there
+constants" (page 3; line 24). **Corollary 1.2 (page 3; line 26):** there
 exist integers m, D ≥ 1 for which no algorithm has the following property:
 on every input polynomial F ∈ Z[W_1, ..., W_m] of total degree at most D
 satisfying the promise that F has at most one zero in N^m, the algorithm

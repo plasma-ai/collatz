@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: reviewed
 created: 2026-07-30T05:41:20Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T09:45:35Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import
@@ -63,11 +63,15 @@ collision-free-transversal density theorem for generalized `3n+1` maps (the
 PDF is held on [[../library/garcia_tal_1999_dossier/_index|the library card,
 proof verified for GT(6) at (3, 2)]]).
 
-1. For the Hasse-map family with parameters `(M, d)`, `M < d^{d/(d-1)}`,
-   synchronized collision equivalence (`u ~ v` iff some `r` has
-   `H^r(u) = H^r(v)`) partitions the positive integers; Garcia–Tal
-   Theorem 1's proof supplies the window-uniform power-saving bound GT(6):
-   for every window of length `k` and every complete transversal `P`,
+1. For the Hasse-map family with parameters `(M, d)` (the print writes
+   `m`) — integers `M > d ≥ 2` with `gcd(M, d) = 1` and `M < d^{d/(d-1)}`,
+   `R_d` a complete system of non-zero residues modulo `d`, and
+   `H(x) = x/d` when `d` divides `x`, otherwise `H(x) = (Mx − φ(Mx))/d`
+   with `φ(Mx)` the residue of `Mx` in `R_d` — synchronized collision
+   equivalence (`u ~ v` iff some `r` has `H^r(u) = H^r(v)`) partitions the
+   positive integers; Garcia–Tal Theorem 1's proof supplies the
+   window-uniform power-saving bound GT(6): for every window of length `k`
+   and every complete transversal `P`,
    `#(P ∩ [a, a+k)) ≤ 2(⌊log_d k⌋+1)(k^{1−δ1} + g(k))` with
    `g(k) = O(k^{δ2})`, the constants map-level (independent of `a`, `k`,
    `P`, the orbit, and its height).
@@ -75,10 +79,10 @@ proof verified for GT(6) at (3, 2)]]).
    collision on one orbit makes its tail periodic and its value set finite),
    so every infinite orbit embeds whole in some complete transversal, and
    GT(6) transports to that one orbit with the same constants.
-3. At `(M, d) = (3, 2)` with representatives `{0, −1}`, `H` is exactly the
-   shortcut map `T`. Exact dyadic summation of GT(6) over blocks
-   `[2^j, 2^{j+1})` then converges (`δ1 > 0`, `δ2 < 1`), giving the boxed
-   statement; the odd-point sum is a positive subseries.
+3. At `(M, d) = (3, 2)` with `R_2 = {0, −1}`, `H` is exactly the shortcut
+   map `T`. Exact dyadic summation of GT(6) over blocks `[2^j, 2^{j+1})`
+   then converges (`δ1 > 0`, `δ2 < 1`), giving the boxed statement; the
+   odd-point sum is a positive subseries.
 
 ## Verification record
 

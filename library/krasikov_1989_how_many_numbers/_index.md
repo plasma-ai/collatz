@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: CC-BY-3.0
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:21:15Z
 ---
 
 # krasikov_1989_how_many_numbers
@@ -115,7 +115,7 @@ variable m stands elsewhere in the display (the proof on page 795 uses
 Crandall's Math. Comp. 32 paper 1972 where the held descendants print 1978.
 Theorem 1 is the n = 2 case (classes modulo 9) of the system solved by
 hand; the proof of Lemma 4 on pages 794–795 treats the Q_n^5 and Q_n^8
-lines and omits the Q_n^2 line as similar. The closing remark (page 796)
+lines and omits the Q_n^2 line as similar. The closing remark (pages 795–796)
 averages over the classes modulo 3^{n−1}, F_n(y) = 3^{−n+1} Σ φ_n^m(y) over
 m ∈ R_n^2, derives F_n(y) ≥ F_n(y − 2) + (1/3) F_{n−1}(y + α − 2) +
 (1/3) F_{n−1}(y + α − 1), notes that the limit equation

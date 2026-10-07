@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:29:36Z
 ---
 
 # Flatto–Lagarias–Pollington (1995): the range of {ξ(p/q)^n}
@@ -68,8 +68,10 @@ p/q = 3/2 of
 positive real ξ (display (1.11)), so that every interval containing all
 {ξ(p/q)^n} has length at least 1/p. Tijdeman's interval construction
 gives the complementary Ω(θ) ≤ 1/(θ − 1) (display (1.12)), and the
-Pisot-square examples of page 126 show that the bound is special to
-rationals (display (1.3)).
+Pisot-square examples of pages 125–126 show that the bound depends on the
+nature of 3/2: for θ = λ² with λ a totally real Pisot number, the spread
+lim sup {ξθ^n} − lim inf {ξθ^n} can be made smaller than any ε > 0 by a
+choice of ξ > 0 (display (1.3)).
 
 The tool is Mahler's method for generalized Z-numbers. Z_{p/q}(s, s + t)
 is the set of ξ > 0 with s ≤ {ξ(p/q)^n} < s + t for all n ≥ 0 (display

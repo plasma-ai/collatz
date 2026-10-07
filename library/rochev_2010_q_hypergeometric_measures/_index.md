@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:42:08Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:48:57Z
 ---
 
 # Rochev (2010): linear independence measures for q-series values
@@ -63,7 +63,7 @@ author listing for Igor Rochev, checked 9 September 2026, holds
 [[rochev_2011_finite_place_measures/_index|rochev_2011_finite_place_measures]]).
 "Theorem 1.1", "(1.7)–(1.13)", "Remark 1.1/1.2" and "Corollary 1.1"
 belong to the Izvestiya paper; the "M-window", the "lane identity
-θ = (M − 1)/(1 − Mγ)" and the "§4 endgame" belong to this note. The
+θ = (M − 1)/(1 − Mγ)" and the "§§4–5 endgame" belong to this note. The
 corpus never names the note by title: it appears as "arXiv:1006.5413",
 "Rochev 2010" and "Rochev's primary" on the two route pages, neither of
 which cites the Izvestiya paper or its Theorem 1.1, while the flank
@@ -130,10 +130,9 @@ quotes "the Rochev linear-independence law transposed to the 2-adic
 place" for its cross-check exponent μ = 47.91 — the polynomial exponent
 (1.4), which the Izvestiya theorem does not have — and takes the
 integer-forms endgame as its worked template, citing "arXiv:1006.5413
-§4": the forms are § 4 and the passage to the measure is § 5, so the
-citation should read §§ 4–5. Those two pages name this note only
-(as "Rochev's primary" and by id) and never cite the Izvestiya paper;
-the route
+§§4–5": the forms are § 4 and the passage to the measure is § 5. Those
+two pages name this note only (as "Rochev's primary" and by id) and
+never cite the Izvestiya paper; the route
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window]]
 and the lead
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter]]

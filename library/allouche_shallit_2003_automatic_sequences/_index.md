@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:40:35Z
 ---
 
 # allouche_shallit_2003_automatic_sequences
@@ -39,7 +39,7 @@ Shallit 2003" and "This book is in copyright"; no license is stated.
 
 Jean-Paul Allouche and Jeffrey Shallit, *Automatic Sequences: Theory,
 Applications, Generalizations*, Cambridge University Press, 2003
-(587 pp.). Chapter 3 (numeration systems) is the citation base for
+(xvi + 571 pp.). Chapter 3 (numeration systems) is the citation base for
 Ostrowski numeration as
 [[../wiki/theory/g0_cycles/L187_rung_sum_completeness/_index|L187 consumes it: the
 unique-digit-expansion and carry rules its rung-sum enumeration
@@ -49,9 +49,12 @@ Sturmian sequences, numeration, transcendence) makes it the shelf's
 general reference.
 
 Read status: claims checked for Theorem 3.9.1 only — the
-[[ostrowski_1922_hamburg/_index|Ostrowski card]] records a clause-by-clause page-image check of the statement on printed
-page 106: unique digit expansion with `0 <= c_0 <= a_1 - 1`,
-`0 <= c_j <= a_{j+1}`, and `c_j = a_{j+1}` forcing `c_{j-1} = 0`.
-The `E(b)` sign-alternating expansion and the `beta` recurrence named by
-L187 are not part of Theorem 3.9.1 or of the carrier pages read (printed
-106–107); they remain outside this source check. Proofs not verified.
+[[ostrowski_1922_hamburg/_index|Ostrowski card]] records a clause-by-clause
+page-image check of the statement on printed page 106: for an irrational real
+`alpha` with convergent denominators `(q_n)_{n >= 0}`, every non-negative
+integer `N` is uniquely `N = sum_{0 <= i <= j} b_i q_i` with integer digits
+`0 <= b_0 < a_1`, `0 <= b_i <= a_{i+1}` for `i >= 1`, and `b_i = a_{i+1}` for
+`i >= 1` forcing `b_{i-1} = 0`. The `E(b)` sign-alternating expansion and the
+`beta` recurrence named by L187 are not part of Theorem 3.9.1 or of the carrier
+pages read (printed 106–107); they remain outside this source check. Proofs not
+verified.

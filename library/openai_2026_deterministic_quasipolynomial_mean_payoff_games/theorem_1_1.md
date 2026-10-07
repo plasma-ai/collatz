@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-06T00:00:00Z
+updated: 2026-10-07T09:40:35Z
 ---
 
 # Theorem 1.1: deterministic quasipolynomial mean-payoff winning set
@@ -39,12 +39,12 @@ deterministic Turing machine; the bound includes preprocessing, exact
 arithmetic, recursion and the output of U.
 
 Scope remarks. Both quantifiers range over history-dependent strategies;
-positional optimal strategies exist, and the source's Corollary 7.1 returns
-them with the exact rational value of every vertex in the same bound. The
-resource parameter is the binary length of the input, so weights of large
-magnitude are allowed; a polynomial bound in L is not claimed. The statement
-concerns two-player arenas. For a graph all of whose vertices belong to one
-player, U is decided by the sign of the maximum or minimum cycle mean, a
+positional optimal strategies exist, and the source's Corollary 7.1 returns them
+with the exact rational value of every vertex in 2^(O((log_2(L+2))^2)) bit
+operations. The resource parameter is the binary length of the input, so weights
+of large magnitude are allowed; a polynomial bound in L is not claimed. The
+statement concerns two-player arenas. For a graph all of whose vertices belong
+to one player, U is decided by the sign of the maximum or minimum cycle mean, a
 polynomial-time computation by classical minimum-mean-cycle algorithms, which
 the paper does not discuss.
 
@@ -52,7 +52,7 @@ the paper does not discuss.
 
 **Read status: claims checked; proof not verified.** Section 1.1 and Theorem
 1.1 were read in the canonical reading copy (lines 13-22) and checked against
-the PDF, page 2. The proof (Sections 2-6, pages 5-17) replaces each weight
+the PDF, page 2. The proof (Sections 2-6, pages 5-18) replaces each weight
 w(e) by (n+1)w(e)+1, imports the finite-box comparison interface from the
 [[openai_2026_randomized_quasipolynomial_mean_payoff_games/_index|randomized companion]],
 labels vertices by the simultaneous boundary requirements of mass-bounded

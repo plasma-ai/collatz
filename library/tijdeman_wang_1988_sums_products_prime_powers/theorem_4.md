@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:21:15Z
 ---
 
 # tijdeman_wang_1988_sums_products_prime_powers/theorem_4
@@ -34,7 +34,7 @@ m&=2^{a-1}3^0+2^{a-1}+3^b\\
 \end{aligned}
 $$
 
-The large-$m$ restriction applies to this classification; it must not be dropped when reusing the displayed identities as a complete list.
+The print's second sentence states the list for $m=2^a+3^b$ without repeating the threshold; the proof derives it for large $m$ (Case (a2), p. 189), so the large-$m$ restriction applies to this classification and must not be dropped when reusing the displayed identities as a complete list.
 
 ## Proof pointer and scope
 

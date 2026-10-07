@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T00:41:07Z
+updated: 2026-10-07T09:07:09Z
 ---
 
 # OpenAI (2026): The irrationality exponent of π is 2
@@ -65,16 +65,16 @@ it separates an exponent of 2 from a uniform lower bound `c/q^2` (bounded
 continued-fraction partial quotients), which it does not claim. The exponent
 is the supremum of the `nu > 0` with `0 < |x - p/q| < q^(-nu)` for
 infinitely many coprime `p, q` with `q >= 2`; the lower bound 2 is the
-pigeonhole bound (page 18). Corollary 1.2 (page 1): the Flint-Hills series
-`sum_{n >= 1} 1/(n^3 sin^2 n)` converges, angles in radians, through
+pigeonhole bound (pages 1 and 19). Corollary 1.2 (page 1): the Flint-Hills
+series `sum_{n >= 1} 1/(n^3 sin^2 n)` converges, angles in radians, through
 Meiburg's sufficient condition `mu(pi) < 5/2`, for which the paper supplies
 its own dyadic spacing argument (Lemma 5.1, page 19). Corollary 5.2
 (page 20): for fixed real `a, b > 0`, `sum_{n >= 1} 1/(n^a |sin n|^b)`
 converges if and only if `a > max{1, b}`.
 
 **Method, as the paper lays it out** (Section 1.2, pages 2-4; Sections 2-4,
-pages 4-18). A separated-weight interpolation theorem (Theorem 2.1, page 4)
-on logarithmic curves: with coordinate weights chosen one after another
+pages 4-19). Theorem 2.1 (pages 4-5), separated-weight interpolation on
+logarithmic curves: with coordinate weights chosen one after another
 before the interpolation points are known, the map sending a polynomial in
 `Y, X_1, ..., X_m` of bounded weighted degree to its jets at `K` centres
 `(1, c_{j1}, ..., c_{jm})` along `Y = 1 + t`, `X_i = c_{ji} + u_i + log(1 + t)`
@@ -88,7 +88,7 @@ Gaussian-integer determinant and bounded above by translating its rows to
 the exact periods, where rows testing the same entire function cancel at
 repeated Taylor degrees and the remaining rows pay powers of the
 approximation errors (Lemmas 3.1-3.3 and Proposition 3.4, Section 3,
-pages 12-17). Section 4 (pages 17-18) fixes the dimension `m`, then the
+pages 12-17). Section 4 (pages 17-19) fixes the dimension `m`, then the
 weights, then the approximations, and only then lets `H` tend to infinity;
 the two bounds contradict. The paper relates the design to Laurent's
 interpolation determinants, Roth's many-variable method, Philippon's zero
@@ -121,8 +121,8 @@ page follow the PDF.
 
 **Read status: claims checked** for Theorem 1.1, Corollary 1.2, Theorem 2.1
 and Corollary 5.2, read clause by clause on the page images of the held copy
-(pages 1, 4 and 20) and against the canonical conversion. Proposition 3.4,
-Lemma 4.1 and the proof of Theorem 1.1 (pages 16-18) were read on the page
+(pages 1, 4-5 and 20) and against the canonical conversion. Proposition 3.4,
+Lemma 4.1 and the proof of Theorem 1.1 (pages 16-19) were read on the page
 images, and the rest of the text in the canonical conversion only, to trace
 the architecture. No proof is verified here: neither the curve inequality
 and jet generation of Section 2, nor the determinant estimates of Section 3,

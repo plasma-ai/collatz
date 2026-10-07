@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:07:09Z
 ---
 
 # Theorem 1.5.6: Potter's Theorem
@@ -26,7 +26,7 @@ Setting. ℓ is slowly varying in the sense of § 1.2 (page 6): positive,
 measurable on a neighborhood of infinity, with ℓ(λx)/ℓ(x) → 1 for
 every λ > 0 (see
 [[bingham_goldie_teugels_regular_variation/theorem_1_2_1|Theorem 1.2.1]]);
-f is regularly varying of index ρ in the sense of § 1.4 (pages 16–20,
+f is regularly varying of index ρ in the sense of § 1.4 (pages 16–21,
 not read here). Page 25 introduces the result as "global bounds for
 f(y)/f(x), extending Potter (1942)", "actually equivalent to Theorem
 1.5.3".
@@ -50,7 +50,7 @@ f(y)/f(x), extending Potter (1942)", "actually equivalent to Theorem
 
 Printed proof (page 25): (i) "follows at once from the Representation
 Theorem or Theorem 1.5.3"; (ii) combines (i) with local boundedness on
-[0, X], A′ := AA*; (iii) is "immediate from (i)".
+[0, X], A′ := AA*; (iii) is "Immediate from (i)".
 
 ## Proof and use
 

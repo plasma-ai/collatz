@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:30:09Z
 ---
 
 # Theorem 1.1: decoupling and the O(x^γ) count
@@ -61,8 +61,12 @@ the integer-part map is T_{3/2, 0}(m) = ⌈3m/2⌉, the map F_{3/2} of page
 
 **Read status: claims checked; proof not verified.** Section 2 proves
 Proposition 2.1 by repeated application of Lemma 2.1 (pages 131–133,
-read in the text layer) and derives the count from the admissible
-T-expansions; the counting argument (pages 133 onward) was not read.
+read in the text layer); the proof of Theorem 1.1 (page 134) bounds the
+count by the number of symbol sequences of length k that an f-expansion
+confined to [0, qt) can take (display (2.19)), after Lemma 2.2 (page 133)
+shows that distinct integers below q^k have distinct T-expansions of
+length k; that counting argument was read only to its opening on page
+134 and is not verified.
 
 The corpus consumes the theorem as an instrument class, not as a lemma.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|The mahler_sparse_decoupling lead]]

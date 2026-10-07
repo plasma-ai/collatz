@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:07:09Z
 ---
 
 # Bingham–Goldie–Teugels: Regular Variation
@@ -70,28 +70,28 @@ preview carries no printed usage notice beyond the copyright page quoted above.
 ## Digest and reading status
 
 Chapter 1 develops Karamata's theory of slow and regular variation.
-§ 1.1 (pages 1–5) gives the Steinhaus theory of additive functions with
-its measurable and Baire versions. § 1.2 (pages 6–11) defines slow
+§ 1.1 (pages 1–6) gives the Steinhaus theory of additive functions with
+its measurable and Baire versions. § 1.2 (pages 6–12) defines slow
 variation: ℓ is *slowly varying* (in Karamata's sense) if it is a
 positive measurable function on some neighborhood [X, ∞) of infinity
 with ℓ(λx)/ℓ(x) → 1 (x → ∞) for every λ > 0 (1.2.1) (page 6), and
 proves
 [[bingham_goldie_teugels_regular_variation/theorem_1_2_1|Theorem 1.2.1]],
 the Uniform Convergence Theorem (UCT): the convergence in (1.2.1) is
-uniform on each compact λ-set in (0, ∞) (1.2.2), with three proofs
+uniform on each compact λ-set in (0, ∞) (1.2.2), with five proofs
 (Delange's direct measure-theoretic proof, a qualitative second proof,
-and indirect proofs after Matuszewska and others, pages 6–11) and the
-Baire variant Theorem 1.2.1B (page 8). § 1.3 (pages 12–16) is the
-Representation Theorem, § 1.4 (pages 16–20) the Characterisation
-Theorem and the definition of regular variation with index ρ (the class
-R_ρ), § 1.5 (pages 21–30) functions of regular variation: uniform
-convergence and representation for R_ρ (Theorems 1.5.2–1.5.3, pages
-22–23), monotone equivalents, the Zygmund class (Theorem 1.5.5, page
-24),
+and three indirect proofs after Matuszewska, Csiszár and Erdős, and
+Elliott, pages 6–10) and the Baire variant Theorem 1.2.1B (page 8).
+§ 1.3 (pages 12–16) is the Representation Theorem, § 1.4 (pages 16–21)
+the Characterisation Theorem and the definition of regular variation
+with index ρ (the class R_ρ), § 1.5 (pages 21–29) functions of regular
+variation: uniform convergence and representation for R_ρ (Theorems
+1.5.2–1.5.3, pages 22–23), monotone equivalents, the Zygmund class
+(Theorem 1.5.5, page 24),
 [[bingham_goldie_teugels_regular_variation/theorem_1_5_6|Theorem 1.5.6]]
 (Potter's Theorem, page 25), closure properties (Proposition 1.5.7),
 Karamata's Theorem (direct half, pages 26–28) and asymptotic inversion
-(pages 28–30). Only the two consumed theorems, the definition of slow
+(pages 28–29). Only the two consumed theorems, the definition of slow
 variation and the copyright and contents pages were read clause by
 clause; the rest of the held pages was skimmed for orientation.
 
@@ -128,7 +128,8 @@ its proof (page 25) were read clause by clause on the page images of
 the preview, together with the copyright page and the contents. The
 definition of R_ρ (§ 1.4) and Theorem 1.5.3, on which the printed
 proof of Theorem 1.5.6 rests, were not read beyond their headings, and
-no proof is verified. Nothing outside printed pages 1–30 was seen.
+no proof is verified. Nothing of the body outside printed pages 1–30
+was seen.
 
 ## Extracted results
 
