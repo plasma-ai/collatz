@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:28:19Z
-updated: 2026-07-23T20:28:19Z
+updated: 2026-10-07T20:21:14Z
 ---
 
 # Proof of L328: EIM(14.3, 360, 1) for log2(3) from Rhin's 1987 Proposition
@@ -43,12 +43,14 @@ with H = max(|u1|, |u2|) >= 2. Then
 
     |u0 + u1 ln 2 + u2 ln 3| >= H^(-13.3).
 
-An asymptotic companion (for H > H0, H0 effectively computable but
+An asymptotic companion (for H >= H0, H0 effectively computable but
 not printed anywhere located, the exponent improves to 7.616) is NOT
-used here. Logarithms are natural: Rhin's construction integrates
-rational functions H_n(x)/x^(n+1) over [2, 3] and [3, 4], producing
-linear forms in 1, ln(3/2), ln(4/3), and every restating source uses
-the same convention.
+used here. Logarithms are natural: for (8) Rhin's Appendix (p. 162)
+integrates rational functions H_n(x)/x^(n+1) over [2, 3] and [3, 4],
+producing linear forms in 1, ln(3/2), ln(4/3); the chapter prints no
+proof of (7), saying (p. 160) only that it rests on the best
+simultaneous approximations of ln 2 and ln 3 for q <= 7.32 * 10^12;
+and every restating source uses the natural-log convention.
 
 Primary reference: G. Rhin, "Approximants de Padé et mesures
 effectives d'irrationalité", Séminaire de Théorie des Nombres, Paris
@@ -62,10 +64,10 @@ corroborate it --
 the full provenance chain, with the exact quotes, lives in
 [sources_and_sharpening.md](sources_and_sharpening.md), and the
 decisive artifact (Wu 2000, thesis directed by Rhin, p. 82
-Proposition III-1.1, the complete formal statement) is pinned as a
-page image at `evidence/assets/wu2000_p82_prop_III_1_1.png` with its
-hash checked by the evidence run. The transcendence-theoretic input
-itself is consumed as published, not re-derived.
+Proposition III-1.1, the complete formal statement) is held as a
+page image at `evidence/assets/wu2000_p82_prop_III_1_1.png`. The
+transcendence-theoretic input itself is consumed as published, not
+re-derived.
 
 ## 3. Normalization and the certified window
 
@@ -114,10 +116,10 @@ hence p >= 2 and
 for the integer triple (u0, u1, u2) = (0, -p, q). Taking u0 = 0 is
 legitimate: the height ranges over u1, u2 only and u0 is a free
 integer -- the convention every source states or uses (Simons-de
-Weger's published application takes exactly u0 = 0; and even under a
-u0-inclusive height convention the application is unaffected, since
-max(0, p, q) = p). So Rhin's hypothesis holds at EVERY in-window
-pair, and the Proposition gives
+Weger's application, read in the authors' 2010 revision, takes exactly
+u0 = 0; and even under a u0-inclusive height convention the
+application is unaffected, since max(0, p, q) = p). So Rhin's
+hypothesis holds at EVERY in-window pair, and the Proposition gives
 
     |q ln 3 - p ln 2| >= H^(-13.3) = p^(-13.3).
 

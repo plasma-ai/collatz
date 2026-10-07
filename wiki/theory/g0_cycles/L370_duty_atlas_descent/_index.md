@@ -68,7 +68,7 @@ status: proved
 tier: 0
 depends_on: [L2, L119, L183, L228, L229, L230]
 created: 2026-07-23T18:40:00Z
-updated: 2026-10-07T19:21:29Z
+updated: 2026-10-07T20:32:16Z
 ---
 
 # theory/g0_cycles/L370_duty_atlas_descent
@@ -98,8 +98,8 @@ the Archimedean side of the cycle problem cell by cell: at each rung
 m and box cell (K, A) it tests the habitable window (Lemma-F floor
 against width ceiling) and records the survivors. This claim pins
 both halves of the atlas story. On the machine side, the full census
-is certified end-to-end and extended seven rungs past its pinned
-range, with the extension exposing genuinely new terrain: from
+carries a pinned end-to-end certification record and is extended
+seven rungs past its pinned range, with the extension exposing genuinely new terrain: from
 m = 107 the real-window survivor counts strictly overcount the
 integer-live windows (160 windows are certified to contain no odd
 integer at all). On the theory side, the descent branch of the
@@ -161,8 +161,9 @@ whose repaired ladder underlies this dependency chain]].
 periodic-word descent sector and the m-graded duty atlas around L370]].
 
 **Standing.** Proved. The general-cell descent/hover dichotomy (Theorem 2G,
-recorded in the proof, not part of the statement) holds at every cell with
-gcd(K, A) >= 2; this claim consumes only its descent branch, and
+recorded in the proof without its proof, not part of the statement) is stated
+for every cell with gcd(K, A) >= 2; this claim consumes only its
+descent branch, and
 [[theory/g0_cycles/L371_t_equals_f/_index|L371 states the threshold identity
 T = 3^K/Delta exactly and proves T and F never equal]]. The dichotomy's known
 wording defect (iterated descent lands at the primitive-root cell, not

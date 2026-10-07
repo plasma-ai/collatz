@@ -73,7 +73,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:25:31Z
 ---
 
 # theory/g2_divergence/L561_coset_segment_dichotomy
@@ -124,8 +124,9 @@ its depth-D rigidity and phase-tower doctrine (truncation phase is data one
 3-adic level up) — candidate tooling for the visitation-law genre the lead
 names missing, at the stated gap: L14's exactness is full-cycle, and the need
 here is proper-segment.  That proper-segment need is the kernel-branch face
-(L548's F1 clause consumes this claim's \(M_n(k)\) as its end-class minimand
-— the same expression, not an analog) of the windowed coset-minimum genre
+(L548's F1 end-class minimand is this claim's \(M_n(k)\) at \(n=2k_1\) — the
+same expression, not an analog, though L548 does not depend on this claim)
+of the windowed coset-minimum genre
 whose missing lower bound is
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
 coset-minimum center gate]] — navigation only: no weld of this 3-power family

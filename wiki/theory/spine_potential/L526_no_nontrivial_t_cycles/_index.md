@@ -15,7 +15,7 @@ status: open
 lean: Collatz.L526.statement
 depends_on: []
 created: 2026-07-23T20:35:00Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-10-07T20:20:37Z
 ---
 
 # theory/spine_potential/L526_no_nontrivial_t_cycles
@@ -40,7 +40,7 @@ reaching-1 transfers (see
 T-cycle and its C-image determine each other, so the T-form is the
 sanctioned representative. The problem itself is tracked at
 [[problems/collatz/no_nontrivial_cycles/_index|the no-nontrivial-cycles
-problem page, with the literature's exclusion ladder as its claims to come]].
+problem page, with the literature's exclusion ladder as its claims]].
 
 **Non-vacuity.** The statement's `{1, 2}` is genuinely a cycle: the
 sanity theorem `Collatz.L526.collatzT_trivial_cycle`

@@ -42,7 +42,7 @@ status: proved
 tier: 1
 depends_on: [L47, L48]
 created: 2026-07-23T16:40:00Z
-updated: 2026-10-07T16:44:31Z
+updated: 2026-10-07T20:24:35Z
 ---
 
 # theory/models_computation/L498_m3_survival_upper_bound
@@ -142,12 +142,13 @@ with their transcript -- is retained under
 whose filing page names the subject by date and paths, the reviewer and
 the grader by role and model, the dependency rows read, and the
 reconstruction of the controls. Through a defect in the commissioning
-extraction, since repaired (the extraction now ends at the Conventions
-paragraph), the reviewer's frozen extraction also carried this card's
-Scope, Area frame, How to verify, Standing, Roadmap and Research text as it
-stood on 2026-09-18T04:19:12Z, including the then-Standing paragraph's
-account of an earlier, unretained review; the grader ruled that exposure not
-a breach on a content test recorded in the grade, and the acceptance stands.
+extraction, since repaired (the repaired extraction ends at the
+Conventions paragraph), the reviewer's frozen extraction also carried
+this card's Scope, Area frame, How to verify, Standing, Roadmap and
+Research text as it stood on 2026-09-18T04:19:12Z, including the
+then-Standing paragraph's account of an earlier, unretained review; the
+grader ruled that exposure not a breach on a content test recorded in the
+grade, and the acceptance stands.
 The condition is met at this landing: L47 stands at tier 1 on its own filed
 record of the same subject revision
 (`wiki/theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/`,

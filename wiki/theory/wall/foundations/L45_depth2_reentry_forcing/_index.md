@@ -61,7 +61,7 @@ status: proved
 tier: 0
 depends_on: [L30, L31, L44]
 created: 2026-07-23T22:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:32:50Z
 ---
 
 # theory/wall/foundations/L45_depth2_reentry_forcing
@@ -116,9 +116,10 @@ box), so the depth-2 share there is carried entirely by t = 2 steps
 — the extremal configuration this claim's bound is tight against.
 
 **Scope.** Sign-blind by design, and stated so (clause (v)): every
-identity and bound here survives the 3n-1 mirror, where divergence
-is believed to occur — so nothing in this claim can, by itself,
-obstruct divergence. It is boundary-condition work: it narrows where
+identity and bound here survives the 3n-1 mirror, which carries
+nontrivial cycles — so nothing in this claim can, by itself, separate
+3n+1 from its twin, and it constrains divergent orbits without
+excluding them. It is boundary-condition work: it narrows where
 a divergent orbit could live, and its own clause (iv) proves that
 narrowing further requires non-density inputs. Statements (iii)-(iv)
 bear on divergence only; cycles are untouched.
@@ -127,8 +128,8 @@ bear on divergence only; cycles are untouched.
 a boundary-condition brick on its shift-side face: the depth-2
 share is what density hypotheses do force, and clause (iv) is the
 wall stated from inside — an inhabited witness proving that any
-depth-3 forcing must consume the chapter's named +1 inputs
-(integrality, positivity, growth), never density alone]].
+depth-3 forcing must consume non-density inputs (integrality,
+positivity, growth), never density alone]].
 
 **Standing.** Proved (see
 [[theory/wall/foundations/L45_depth2_reentry_forcing/_proof|_proof]]); depends on

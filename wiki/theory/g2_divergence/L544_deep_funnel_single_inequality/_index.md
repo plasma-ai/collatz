@@ -32,8 +32,8 @@ statement: |
   the supercritical-supply constant 1/(L3-1), L3=log2 3, also named
   by L402.  Read exactly, 1.7095 is its four-decimal floor:
   1.7095<1/(L3-1)<1.7096.  Thus this card reconciles the common
-  constant to L402 without asserting the literally false decimal
-  equality written in the quoted prose.
+  constant to L402 without asserting a decimal equality, which
+  would be literally false.
   (d) BAKER-TRANSPARENCY FENCE.  The recorded lambda>=1 fence makes
   every Baker/EIM ride self-dark.
   (e) RIDER.  Until the two repair re-mints named by the deep-funnel
@@ -49,7 +49,7 @@ tier: 0
 depends_on:
   - L402
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T19:19:07Z
+updated: 2026-10-07T20:32:49Z
 ---
 
 # theory/g2_divergence/L544_deep_funnel_single_inequality
@@ -96,9 +96,9 @@ Both are evaluated as exact integer powers by the evidence leg.
 constant used by
 [[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]]'s
 canonicalization threshold, so it is cited rather than independently minted.
-The decimal equality in the quoted prose cannot be literal: the strict
-integer certificates above place the exact constant between consecutive
-four-decimal values.  No existing filed claim carries clauses (a), (b), (d),
+The slope 1.7095 cannot be the constant's exact value: the strict integer
+certificates above place the exact constant between consecutive four-decimal
+values.  No existing filed claim carries clauses (a), (b), (d),
 or the AM-9 assertion of (c).
 
 **The constant's other names.** Together with L402's canonicalization
@@ -140,7 +140,9 @@ already-filed occurrence of the shared named constant and stands at tier 0.
 The statement text was reworded to remove predecessor identifiers and stale
 standing glosses; its mathematical content is unchanged; there is no
 verification record to update because the claim has had no independent
-verification.
+verification.  On 2026-10-07 clause (c)'s closing gloss was corrected: the
+quoted pages call 1.7095 the constant's four-decimal floor, not an equality,
+so the clause now says only that a decimal equality would be false.
 
 **How to verify.** Read clauses (a)--(e) as a two-register statement:
 the density inequality and decimal bracket are own-voice arithmetic, while

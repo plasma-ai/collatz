@@ -37,7 +37,7 @@ status: proved
 tier: 0
 depends_on: [L15]
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:32:27Z
 ---
 
 # theory/g2_divergence/realization/L88_shunt_ray_realization
@@ -195,7 +195,7 @@ count-bound stress, and an exhaustive class-0 gap sweep characterizing every
 sub-3 gap as a dyadic multiple of a forced collision) that failed to refute the
 claim. Two evidence findings are folded in: the tautological D_(i,2)-identity
 check is replaced by a two-E-step construction checked against the census, and
-the census event count is now pinned per mode (the review showed a halved census
+the census event count is pinned per mode (the review showed a halved census
 passed every quick-mode check; the quick pin at 2^24 closes it, with the
 independent census of the review's harness as the standing second route). That
 harness is retained under

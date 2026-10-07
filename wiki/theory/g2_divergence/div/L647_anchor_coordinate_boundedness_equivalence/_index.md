@@ -82,7 +82,7 @@ depends_on:
   - L577
   - L683
 created: 2026-07-31T09:11:32Z
-updated: 2026-10-07T19:26:15Z
+updated: 2026-10-07T20:25:31Z
 ---
 
 # theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence
@@ -152,7 +152,7 @@ roles by model only) were met at filing. A grade written conditional on a
 premise's tier is governed by its condition, so the acceptance came into
 force at that landing, the premises first and then L647 -- in the order
 L10, L115, L325, L379, L577, L683, then L647 -- and the row stood at tier 1
-citing `grade.md`. L683 now reads tier 0, kernel-checked and
+citing `grade.md`. L683 reads tier 0 in the live ledger, kernel-checked and
 author-recorded: its non-author fidelity audit is ungraded, with no
 non-author clean gate and no grader or decider asserting a tier, and the
 six-rung review and grade its card describes are not retained. The same
@@ -162,10 +162,12 @@ again with no stale mark.
 The statement's mathematics is unchanged since the reviewed revision (the
 lowering of 2026-09-17T20:31:07Z changed only standing prose); its text
 differs from the reviewed text only in the L683 tier gloss corrected on
-2026-10-07 (below), and `_proof.md` differs from
-the reviewed text only in its dependency paragraph's tier gloss on
-L10(a')/L115(i), which that lowering changed to tier 0 (both rows have since
-returned to tier 1; the gloss is not edited). MASTER and the prefix
+2026-10-07 (below), and `_proof.md` differs from the reviewed text only in
+its opening standing paragraph: that lowering changed its tier gloss on
+L10(a')/L115(i) to tier 0, and on 2026-10-07 the gloss was set to the
+ledger's tier 1 and the label "candidate proof awaiting adversarial audit"
+was replaced by the row's tier-0 standing, the proof steps unchanged.
+MASTER and the prefix
 cylinders consume
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]/[[theory/models_computation/L115_bounded_excess_fragments/_index|L115]]
 (the statement's glosses "tier 1 read live" on L10(a')/L115(i) and on L379
@@ -264,7 +266,7 @@ exact plus integrality at every hop.
   1) until its graded review as of 2026-09-18T09:03:29Z was filed under its
   card; all six read tier at least 1 with no stale mark at the landing of
   2026-09-18, and the row stood at tier 1 citing the grade, in the order
-  L10, L115, L325, L379, L577, L683, then L647. L683 now reads tier 0 for
+  L10, L115, L325, L379, L577, L683, then L647. L683 reads tier 0 for
   want of a graded record of its own, so the acceptance is out of force and
   the row is author-recorded until L683 reads tier at least 1 again with no
   stale mark. The open mathematical gap remains repulsion/unboundedness of

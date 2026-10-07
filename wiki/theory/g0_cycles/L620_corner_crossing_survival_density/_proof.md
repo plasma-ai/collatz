@@ -7,11 +7,11 @@ desc: |
   census growth constant -- plus Lemma E, the monotone bucketing whose
   rounded grid computation lower-bounds sigma_nu; its reported depth 3-20
   values are author-recorded, with no retained derivation. Candidate
-  proofs awaiting adversarial audit; tier 0.
+  proofs awaiting a graded adversarial audit; tier 0.
 tags: []
 sources: []
 created: 2026-07-31T23:24:34Z
-updated: 2026-07-31T23:24:34Z
+updated: 2026-10-07T20:26:40Z
 ---
 
 # theory/g0_cycles/L620_corner_crossing_survival_density/_proof
@@ -20,8 +20,8 @@ updated: 2026-07-31T23:24:34Z
 
 ***
 
-**Ladder label: candidate proof awaiting adversarial audit** for Lemmas
-A–C, Theorem D, and Lemma E. Tier 0 throughout. Notation as in the
+**Ladder label: candidate proof awaiting a graded adversarial audit**
+for Lemmas A–C, Theorem D, and Lemma E. Tier 0 throughout. Notation as in the
 statement: corner cell `K`, `A`, `Delta = 2^A − 3^K > 0`,
 `N = 3^K − 2^K`, `F = N/Delta`, `q = 2/3`,
 `G(j) = 2^j 3^{K−j} − 2^K > 0` for `j < K`; band edges
@@ -61,7 +61,8 @@ Hence if `α_ν > 1` and
 
     K − r  ≥  log_{3/2}( (2^{D_ν} − 1) · 3^{E_ν} ),
 
-then `P_ν > N q^r ≥ E(x)`, so no closing word exists and `x` is excluded
+then `P_ν > N q^r ≥ E(x)`, where `E(x) := xΔ − N ≤ N q^r` because
+`x ≤ b_r ≤ F(1+q^r)`, so no closing word exists and `x` is excluded
 as a corner-cell cycle minimum. (Use `α_ν − 1 ≥ 3^{−E_ν}` — `α_ν` is a
 rational with denominator dividing `3^{E_ν}` — and
 `β_ν − q^r < 2^{D_ν} − 1`.)

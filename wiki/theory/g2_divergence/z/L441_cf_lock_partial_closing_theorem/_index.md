@@ -81,7 +81,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:31:13Z
 ---
 
 # theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem
@@ -194,8 +194,8 @@ consumes the other, and no standing moves across the identification.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L441 as the partial closing theorem of its z lane: the CF-lock killing
-the canonical word at every certified value scale, filed as the
-composed closure's M1 lemma package]].
+the canonical word at every certified value scale, with the residual
+named exactly]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); machine evidence green in
 quick and full modes, exact integers throughout, floats nowhere. The
@@ -243,7 +243,8 @@ runs -- both zero windows re-verified by an independent word engine to the full
 both kill rungs, the anti-aligned control realizing 357 defects against the
 aligned 1 (alignment decisively load-bearing), and a direct orbit hunt walking
 all 8192 odd starts below 2^14 without the 92-letter kill window appearing
-anywhere -- as having failed to refute the claim. The review's harness is
+in the first 200 positions of any of their parity words -- as having failed
+to refute the claim. The review's harness is
 retained verbatim as
 [[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/evidence/verify/_index|verify]]
 evidence, a reviewer leg without a report or grade, so it confers no tier; the

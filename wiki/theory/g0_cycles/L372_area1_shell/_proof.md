@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:21:13Z
 ---
 
 # theory/g0_cycles/L372_area1_shell/_proof
@@ -184,8 +184,10 @@ of theta).
   anyway -- Cond is sufficient, not necessary.)
 - j = 5 and 7 <= j <= 13: Cond+(j) holds numerically; the arguments
   of sections 3-4 apply, and every position is ALSO certified by
-  exact per-position inequality and confirmed by direct
-  divisibility sweeps.
+  exact per-position inequality; direct divisibility confirms it by
+  exhaustive scan at j = 5, 7, 8 and by big-modulus sweeps at
+  j = 9..11, and the small-prime certificate of section 7 clears
+  the letter-valid stratum at j = 13 independently.
 - j >= 14: from L328, the effective irrationality measure of
   log2 3 (|alpha - p/q| > 1/(360 q^{14.3})), together with the CF
   upper bound |alpha - p_j/q_j| < 1/(q_j q_{j+1}):
@@ -241,9 +243,11 @@ configurations are not covered by any single-unit regime argument
 An earlier count of the single-unit mechanism's partial coverage of
 the area-2 strata (92.8/76.0 percent at j = 7/8) carried no runnable
 derivation and is repaired as unsupported on the door; the family is
-closed whole at every convergent level by
+attacked whole, at every convergent level j >= 4 and for letter-valid
+words at j = 3, by
 [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]]'s
-staircase-normalization dossier, tier 0 pending independent audit.
+staircase-normalization dossier, open on the ledger: a candidate
+proof whose one independent audit is filed and ungraded.
 
 ## 7. Overshoot theorems
 
@@ -287,10 +291,13 @@ parity word w' through x* (2-adic parity coding). Window: at a
 convergent cell the elements of such a cycle lie in an explicit
 window of size on the order of q_j q_{j+1}. Hence every area-<= m
 hit IS an integer 3x+1 or 3x-1 cycle in that window -- exclusion
-past the shell must input the sign, and the wall is at area 4
-exactly: the 3n-1 twin 17-cycle at (7, 11) has word area 4 against
-its balanced necklace, so an area-4 exclusion uniform in c is
-false. Positive-side corollaries of the transfer (floor-conditional
+past the shell must input the sign, and the wall is at area 4: the
+3n-1 twin 17-cycle at (7, 11) has word area 4 against its balanced
+necklace, so an area-4 exclusion uniform in c is false (convention
+flag: that area is 4 under the fixed representative and 3 minimized
+over rotations, so "area 4 exactly" is not a sharp fence until the
+convention is pinned; see the two-defect frontier door).
+Positive-side corollaries of the transfer (floor-conditional
 statements) are NOT part of this claim.
 
 **Theorem CG (conductor growth; Baker-free).** Write R_j for the
@@ -353,8 +360,11 @@ touched through ladders). Facts, all re-verified from scratch in
 evidence: ell is prime; 2^{p_43} == 3^{q_43} (mod ell);
 ell - 1 = 2^3 * 53 * 40609 (40609 prime); ord_ell(2) = 40609 and
 ord_ell(3) = ell - 1, so <2, 3> is the full group (full rank --
-consistent with the saturation law's demand and still seven orders
-short of q_43 as a certificate); rho(s_43) mod ell != 0 through the
+consistent with the saturation law's demand, yet T_ell = ell - 1
+~ 1.7e7 against q_43 ~ 2.1e20 leaves it some thirteen orders of
+magnitude short as a certificate alone, and the available rank
+~1.6e13 of section 7, a pair rank in the cell's ledger, still seven
+orders short); rho(s_43) mod ell != 0 through the
 concatenation ladder (validated against direct evaluation at small
 j and against the Wronskian identity (4) mod ell at j = 43), so the
 coprimality law holds at the fence cell itself; the neighboring

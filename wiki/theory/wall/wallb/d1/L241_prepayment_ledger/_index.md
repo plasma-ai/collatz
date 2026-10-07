@@ -104,7 +104,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:33:45Z
 ---
 
 # theory/wall/wallb/d1/L241_prepayment_ledger
@@ -155,7 +155,10 @@ decreases in value while responding positively, so conflating the two
 readings inverts the dichotomy's content. D3 evaluation is by the
 backward recurrence or by forward scan under the certified stopping
 rule (3^3 < 2^5 makes the tail terms decay); an evaluator that reaches
-its cap fails loud rather than returning a capped value.
+its cap fails loud rather than returning a capped value. S3 in OL4 is
+L194's post-climb tail sup along the climb from x_0 = 2^t (2w+1) - 1,
+S3 = max_{k>=t} (3 v_2(x_k+1) - 2k), and an S3-witness (k*, v*) is an
+index k* attaining it with v* = v_2(x_{k*}+1).
 
 **Scope.** q = 3, integral T-orbits, committed domain of the door-1
 program. The off-base hypothesis (odd points >= 3) in OL3 and the

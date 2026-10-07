@@ -72,7 +72,7 @@ status: proved
 tier: 1
 depends_on: [L376, L328]
 created: 2026-07-23T21:10:00Z
-updated: 2026-09-18T08:17:00Z
+updated: 2026-10-07T20:21:06Z
 ---
 
 # theory/g1_tower/L379_break_rewrite_dissolved
@@ -209,11 +209,11 @@ and their inherited scope: the fenced thresholds 80/662, C-dagger
 and E2 consume
 [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]]'s fenced
 measure as LEMMA PW of its `_proof.md` section 1 (kappa = 57 on
-1 <= q <= q_217 - 1); the proof's section 0 cites L376's card for
-that clause, which L376's statement field does not state — the
-review's Finding 1, resolved as citation precision, the clause being
-proved in L376's proof, by the record's own `cf_exact.py` and by the
-regrader's third route. E1 and E3 consume
+1 <= q <= q_217 - 1); the reviewed proof's section 0 cited L376's
+card for that clause, which L376's statement field does not state —
+the review's Finding 1, resolved as citation precision, the clause
+being proved in L376's proof, by the record's own `cf_exact.py` and
+by the regrader's third route. E1 and E3 consume
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]'s
 measure EIM(14.3, 360, 1) and inherit exactly L328's tier-1 scope
 (Rhin's Proposition consumed as published; Rhin's proof not
@@ -221,14 +221,17 @@ certified). THEOREM U, A-dagger, S-dagger, K-dagger with its census,
 L-dagger and R-dagger consume nothing beyond elementary arithmetic.
 The reviewed text is the current text of the statement field, of
 [_proof.md](_proof.md), of [break_ledger.md](break_ledger.md) and of
-the evidence: since 2026-09-18 this folder has changed only in this
-card's tier line and body, the `verify/` index row in
-`evidence/_index.md`, and the added `evidence/verify/` record.
+the evidence, except for one citation repair: since 2026-09-18 this
+folder has changed only in this card's tier line and body, the
+`verify/` index row in `evidence/_index.md`, the added
+`evidence/verify/` record, and, on 2026-10-07, the proof's section 0
+consumed-inequality item, which now also cites LEMMA PW in L376's
+`_proof.md` section 1 for the fenced measure (the regrade's fifth
+condition; no mathematics changed).
 Earlier passes on this row left no retained record and
 carry no standing. The review's non-blocking repairs
-(Findings 3 to 7) and the citation repair of the proof's section 0
-are open Roadmap items; each is an edit to a reviewed byte and is
-disclosed here when made. The statement's scope discipline is
+(Findings 3 to 7) are open Roadmap items; each is an edit to a
+reviewed byte and is disclosed here when made. The statement's scope discipline is
 deliberate: S/K-dagger, the thresholds, and E1/E2/E3 are cycle or
 mantissa-return statements — no claim about divergent orbits rides
 this row.
@@ -260,10 +263,11 @@ depth law]].
   should assert that its 200-hop cap was never reached (Finding 4);
   the twin-lane pole x' = 1 is excluded in the proof but not on the
   statement surface (Finding 5); "C > 0 over any W-hop chain" needs
-  W >= 1 (Finding 6); the E1a leg is decoration (Finding 7); and the
-  proof's section 0 cites L376's card for the fenced measure that
-  L376's `_proof.md` section 1 (LEMMA PW) states (the regrade's fifth
-  condition). None affects the verdict.
+  W >= 1 (Finding 6); and the E1a leg is decoration (Finding 7). None
+  affects the verdict.
+- [x] Citation repair (the regrade's fifth condition): the proof's
+  section 0 cites L376's `_proof.md` section 1 (LEMMA PW) for the
+  fenced measure, disclosed on the standing line.
 - [x] The break-rewrite obstruction is dissolved, with the
   hop-boundary convention stated explicitly; the predecessor pass
   record and the certified 41/24 twin repair are folded on

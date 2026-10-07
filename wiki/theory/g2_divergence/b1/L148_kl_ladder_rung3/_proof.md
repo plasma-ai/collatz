@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:22:45Z
 ---
 
 # theory/g2_divergence/b1/L148_kl_ladder_rung3/_proof
@@ -397,8 +397,10 @@ for all m in F27 and all real y >= 0.                          (4.1)
 
 **Step A (a designated fertile NON-CYCLE child, u < (64/3) m at
 shift <= 6).** Identical to L52's Step A, which depends only on
-Lemmas A, B(i) and the at-most-one-cycle-child argument, none of it
-class-system specific; restated in brief. Among the three smallest
+Lemmas A, B(i), the mod-9 window (here a corollary of Lemma D3(i)-(ii):
+z mod 9 runs through 1, 4, 7 under multiplication by 4) and the
+at-most-one-cycle-child argument, none of it class-system specific;
+restated in brief. Among the three smallest
 branch nodes z_i = 2^{k0+2i} m (i = 0, 1, 2, exponents <= 6) of
 R(m), exactly two odd children are fertile, and at most one odd
 child of the whole ray lies on a C-cycle (if a child u is on a
@@ -479,8 +481,9 @@ real x >= m. QED
    the inverse step's "upper face" -- 3 u_i < z_i (so
    X_i = 2^{y-s_i}(z_i - 1) < 2^y w in Lemma F) and the truncation
    window pair 3^32 > 2^31, 3^32 < 2^63 -- are proved inline where
-   used, and the historical lower-face size-law statement (refuted;
-   filed under L105) appears nowhere in this argument.
+   used. No lower face of L105's size law appears in this argument,
+   including the historical real-W Cap-2 face (refuted; filed under
+   L105 in repaired integer-W form).
 2. **Relation to the ladder.** Same quantifiers as L40 (9/40) and
    L52 (27/64); exponent lifted to 149/256 = 0.58203125, constant
    reduced to ~3.09e-5. The k = 4 rung (L149, theta_4 = 41/64)
@@ -499,8 +502,9 @@ real x >= m. QED
    consistency comparison with claims-checked numerical data, not
    a proof dependency or a certified supremum identity; the analogous
    k = 2 comparison also leaves the identity question separate.
-   Source feasibility and optimality are not verified by this reading. The min-over-lifts penalty is ~zero at
-   spectrum level; the entire effectivity price is the truncation.
+   Source feasibility and optimality are not verified by this
+   reading. The min-over-lifts penalty is ~zero at spectrum level;
+   the entire effectivity price is the truncation.
    See the doors for the identity conjecture and the k >= 5 fence.
 4. **Sign honesty.** The 3n - 1 analog (branch nodes z == 2 mod 6,
    children (z + 1)/3, r9 = ((z mod 27) + 1)/3 mod 9, k0 swapped

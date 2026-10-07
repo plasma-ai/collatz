@@ -1,17 +1,18 @@
 ---
 name: theory/g0_cycles/L620_corner_crossing_survival_density/verification_record
 desc: |
-  Non-author adversarial disposition for L620 — refuted-as-stated on the
-  narrow universal bounded-depth survival clause with the stated core
-  surviving by name, the owner-executed whole-statement repair at the
-  pinned commit, and the two examiner reports that read the repaired
-  statement: a focused assessment of part (B) and a whole-statement
+  Non-author adversarial disposition for L620 — refuted-as-stated on
+  three grounds (the universal bounded-depth threshold corollary, the
+  capped sigma_1/sigma_2 rationals, the unsafe depth-3 width) with the
+  stated core surviving by name, the owner-executed whole-statement
+  repair filed on 2026-08-01, and the two examiner reports that read
+  the repaired statement: a focused assessment of part (B) and a whole-statement
   examination with mixed scope findings and no accepted grade. No tier
   is asserted; L620 remains tier 0.
 tags: []
 sources: []
 created: 2026-08-04T00:00:00Z
-updated: 2026-08-04T00:00:00Z
+updated: 2026-10-07T20:26:40Z
 ---
 
 # theory/g0_cycles/L620_corner_crossing_survival_density/verification_record
@@ -20,8 +21,10 @@ updated: 2026-08-04T00:00:00Z
 
 An isolated fresh-context non-author pass — the batch fresh-context
 verification whose report of record audited L620 against the frozen subject as
-of 2026-07-31 — returned REFUTED-AS-STATED on the narrow universal
-bounded-depth survival clause; the stated core survived by name — the
+of 2026-07-31 — returned REFUTED-AS-STATED on three grounds: the universal
+bounded-depth threshold corollary, the identification of the capped
+`sigma_1`/`sigma_2` partial sums as exact rationals, and the unsafe depth-3
+width annotation; the stated core survived by name — the
 telescope (A), the displacement identity and conditional certificate of (B),
 the fresh-unit phase law (C), the decimals at shown precision, the outer
 `sigma_3` interval with the depth-3 kill lower bound, and the band-population
@@ -88,6 +91,12 @@ status-only check of the incoming-message table, which returned nothing,
 despite the commission's communication prohibition; the operating guide
 requested that check. This departure is disclosed in the report, and the
 check exposed no message content.
+
+A separately spawned fresh-context grader (Claude Fable 5.1) ruled on
+2026-09-18 that the assessment's read-set exposure (the card's Standing,
+Roadmap and Next, and this record) was IMMATERIAL; the
+[ruling](evidence/verify/conditional_certificate/read_set_ruling.md) leaves
+the record's no-tier scope unchanged.
 
 The assessment does not cover parts (A), (C), (D), the Haar law, or downstream
 uses of (B). It awards no tier. With the whole-statement examination above it

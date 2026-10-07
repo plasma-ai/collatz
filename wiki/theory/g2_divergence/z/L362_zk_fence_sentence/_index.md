@@ -46,7 +46,7 @@ status: proved
 tier: 0
 depends_on: [L320, L346]
 created: 2026-07-24T01:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:28:05Z
 ---
 
 # theory/g2_divergence/z/L362_zk_fence_sentence
@@ -141,13 +141,13 @@ rational intercepts, integer power compares, floats nowhere.
 restated as claims of this corpus:
 [[theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]]
 (the drift-0 Sturmian kill J5(c) and the BK-2 balance sentence; the
-plus side consumes it at both routes -- now filed in this lane at
+plus side consumes it at both routes -- filed in this lane at
 tier 0, so its provenance caveats and verification standing travel
 with any consumption) and
 [[theory/wall/strips/L320_pinch_width_classification/_index|L320]] (clause
 (c): the width-L3 stratum of the pinch language is exactly the
 slope-1/L3 mechanical family, stated sign-blind; consumed only to
-NAME the killed class in the corollary -- now filed thin under the
+NAME the killed class in the corollary -- filed thin under the
 wall's strips lane at tier 0, so its provenance caveats and
 verification standing likewise travel with any consumption).
 Neither is refiled here.

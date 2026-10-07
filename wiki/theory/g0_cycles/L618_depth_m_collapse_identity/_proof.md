@@ -5,15 +5,18 @@ desc: Proof dossier for L618, the depth-m collapse identity package -- imports o
 tags: []
 sources: []
 created: 2026-07-30T02:24:28Z
-updated: 2026-07-30T02:24:28Z
+updated: 2026-10-07T20:29:18Z
 ---
 
 # L618 — proof dossier: the depth-\(m\) collapse identity package
 
 ***
 
-**Standing: candidate proof, author-recorded (tier 0); the independent
-adversarial audit is the Roadmap's open act.** Imports: L372(iii)
+**Standing: candidate proof, author-recorded (tier 0); two batch
+fresh-context verifications returned refuted-as-stated, the first on the
+declared dependencies and the second on this dossier's implementation-count
+sentence, all four clauses surviving both; both repairs stand here, and no
+verification of the repaired dossier is recorded.** Imports: L372(iii)
 Theorem CG (tier 0, author-recorded) — the uniqueness of the nontrivial
 cross-level gcd through \(j=16\), consumed by clause (iii)'s
 exact-instance sentence; L375(i) (tier 0, author-recorded; its kernel

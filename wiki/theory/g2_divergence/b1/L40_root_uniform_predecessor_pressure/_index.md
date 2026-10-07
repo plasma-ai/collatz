@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T20:05:00Z
-updated: 2026-10-07T16:46:07Z
+updated: 2026-10-07T20:29:18Z
 ---
 
 # theory/g2_divergence/b1/L40_root_uniform_predecessor_pressure
@@ -86,7 +86,7 @@ using difference inequalities, Acta Arith. 109; arXiv math/0205002;
 Krasikov-Lagarias 2003 card grounds this comparison-and-transfer
 citation -- not a proof dependency, the proof here is self-contained]])
 prove, for the shortcut map T(n) = n/2 (n even), (3n+1)/2 (n odd) and
-EVERY target a with a nmid 0 mod 3, that
+EVERY positive target a not == 0 (mod 3), that
 pi_a(x) = #{n <= x : T^j(n) = a, some j} satisfies pi_a(x) >= x^0.84
 for all sufficiently large x >= x_0(a) (their Theorem 6.1; the
 threshold is unspecified in a, hence ineffective as stated, and the
@@ -206,7 +206,8 @@ record and two dormant doors remain:
 2. Bank the cheap multiplicative-constant gains at fixed theta
    (sterile rays, even nodes, union over levels).
 3. Open literature_transfer only when a consumer can afford an
-   ineffective threshold and a T-cycle target exclusion.
+   ineffective threshold (Theorem 6.1) or, at the effective internal
+   level (Theorem 2.2), a T-cycle target exclusion.
 
 ## Research
 

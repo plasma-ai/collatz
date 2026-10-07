@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:19:05Z
 ---
 
 # theory/g0_cycles/L183_hercher_thm21_repair/_proof
@@ -42,7 +42,8 @@ then with v = (m2/m) K / S(m2):
 absent).
 
 **Where the printed proof breaks.** Both published renderings agree
-([H] p. 13; the [HJ] text is identical up to typesetting). The proof
+([H] pp. 13-14, the quoted step on p. 14; the [HJ] text is identical
+up to typesetting). The proof
 opens soundly: a pigeonhole/averaging argument picks m2 consecutive
 minima with k-sum >= (m2/m) K, w.l.o.g. n_{m-m2+1}, ..., n_m. [H]
 Lemma 8 gives k_i <= log2(n_i + 1); [H] Lemma 20 (n_{i+1} <
@@ -175,8 +176,10 @@ window's T-sum by Sum_{l=1}^{m2} 3/(2^{v_l} - 1).
 
 The complement is an arc of m - m2 CONSECUTIVE minima (the window is
 one consecutive block), so [H] Theorem 14 applies to it verbatim --
-[H] states after its Lemma 12 that the bound holds for all sums over
-consecutive local minima -- giving (97(m-m2)+73)/(54 X0) for
+[H] ends the proof of Lemma 12 noting that its bound holds for all
+sums over m1 consecutive local minima, Theorem 14's proof runs "as in
+the proof of Lemma 12", and Corollary 17 applies Theorem 14 to such
+cyclic runs -- giving (97(m-m2)+73)/(54 X0) for
 1 <= m2 <= m-2. For m2 = m-1 the complement is the single minimum n_1
 with T(n_1) < 3/X0 (Remark 7 + floor); for m2 = m it is empty. Adding
 the two bounds and inserting into [H] Theorem 16 (delta < (K+L)/K <
@@ -203,7 +206,8 @@ yields the claim. QED.
    [H] Lemma 8, Lemma 20, Remark 7, Theorem 14 (with the printed
    arc-validity note), and Theorem 16 -- each re-read at proof level
    (Lemma 20's printed proof sound and self-contained given Lemma 8;
-   Theorem 14's arc validity printed explicitly; Theorem 16's AM-GM
+   Theorem 14's arc validity inherited from the note closing Lemma
+   12's proof, p. 7; Theorem 16's AM-GM
    argument sound) -- plus the floor X0 (provenance per artifact)
    and, downstream in the ladder, Lemma 22 (printed proof sound,
    re-implemented in the evidence) and the SdW Theorem 3(d)
@@ -212,12 +216,12 @@ yields the claim. QED.
 
 ## Statement reconciliation
 
-The registry row and the proof page agree on both parts, the width
-form, the weakening flag, and the consumer map; the row adds the
-machine-checked coverage constants (the seven calibration integers,
-the 185-ladder row minima 7.7692e19 / 2.7444e19 / 4.6403e18, the
-row-3 print discrepancy against 4.68e18), all of which the evidence
-re-derives. No discrepancy to reconcile.
+The claim statement and the proof page agree on both parts, the width
+form, the weakening flag, and the consumer map; the machine-checked
+coverage constants (the seven calibration integers, the 185-ladder
+row minima 7.7692e19 / 2.7444e19 / 4.6403e18, the row-3 print
+discrepancy against 4.68e18) are recorded on this page and the card,
+and the evidence re-derives all of them. No discrepancy to reconcile.
 
 ## The weakening flag
 
@@ -259,6 +263,8 @@ mentions, the statement itself, and four proof-level citations):
   4.6403e18 but NOT at its printed 4.68e18 -- independently
   reconfirming, per m, the print discrepancy recorded on L119 (the
   Hercher ladder stall), which predates and is unrelated to the gap.
+  (arXiv v3, the held text, prints row 3 as m <= 369: K > 4.64e18 and
+  attributes only the first two rows to Theorem 21, p. 16.)
 - **Corollary 24, remaining rows except the last: do NOT consume**
   (they follow from Corollary 19, a computer-assisted version of
   Corollary 17, whose chain is Theorem 14 + Theorem 16 -- no window

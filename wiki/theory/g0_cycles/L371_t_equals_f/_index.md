@@ -50,7 +50,7 @@ status: proved
 tier: 0
 depends_on: [L2, L328]
 created: 2026-07-23T18:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:21:55Z
 ---
 
 # theory/g0_cycles/L371_t_equals_f
@@ -143,8 +143,8 @@ exact cycle equation whose carry sums define F and T]], while
 effective irrationality measure]] used only to close the all-K tail
 of the strip classification. The
 [[../library/diophantine_linear_forms|linear-forms shelf holds
-the Wu, Waldschmidt, and Simons--de Weger source chain grounding
-L328's imported measure]].
+Rhin's 1987 primary and the Wu, Waldschmidt, and Simons--de Weger
+chain corroborating L328's imported measure]].
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the
 cycle-cell floor, strip, and determinant-certificate lane that L371

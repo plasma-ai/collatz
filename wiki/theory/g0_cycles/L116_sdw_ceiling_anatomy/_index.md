@@ -47,7 +47,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:10:00Z
-updated: 2026-10-07T19:18:11Z
+updated: 2026-10-07T20:32:04Z
 ---
 
 # theory/g0_cycles/L116_sdw_ceiling_anatomy
@@ -136,8 +136,8 @@ on the lower bounds for K and L): an internal inconsistency of the
 preprint, plausibly left over from an earlier version, immaterial to
 every bound consumed here.
 
-**Correction history folded in.** Two errata are folded silently
-into the proof, in corrected form. First, the bootstrap in part (B)
+**Correction history folded in.** Two errata are folded into the
+proof in corrected form. First, the bootstrap in part (B)
 originally cited the constant 1.4784 for ALL m >= 91, but its
 printed range is 91 <= m <= 515619 only; the corrected bootstrap
 splits the range (1.4784 m delta^m below the border, 15.109 m

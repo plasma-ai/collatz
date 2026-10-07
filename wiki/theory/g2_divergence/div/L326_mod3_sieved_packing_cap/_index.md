@@ -52,7 +52,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-23T23:20:00Z
-updated: 2026-10-07T16:44:13Z
+updated: 2026-10-07T20:21:41Z
 ---
 
 # theory/g2_divergence/div/L326_mod3_sieved_packing_cap
@@ -166,7 +166,7 @@ violation could have hidden, and a real-orbit window hunt -- all 14,681
 maximal all->=41 windows over odd seeds below 60000 obey the ninth-power
 window cap, none violating the at-most-one-3-multiple hypothesis in vivo) --
 that failed to refute the claim. The review's evidence-tightness finding is
-folded in [evidence/](evidence/) as it stands: the cap legs now verify against
+folded in [evidence/](evidence/) as it stands: the cap legs verify against
 the certified lower brackets (e_lo and 5389/5000 <= e^{3/40}), so the filed
 inequalities hold with genuine margin rather than up to bracket slack. The
 review's harness is retained verbatim under

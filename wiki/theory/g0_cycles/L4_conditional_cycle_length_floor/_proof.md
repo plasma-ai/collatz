@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:05:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:20:51Z
 ---
 
 # theory/g0_cycles/L4_conditional_cycle_length_floor/_proof
@@ -41,8 +41,8 @@ preamble, Corollary 29).
 - **Theorem 23** (main): "There is no m-cycle with m ≤ 91." The proof
   preamble runs at the Definition-4 floor ([HJ]: 695·2^60; [H]:
   704·2^60) with identical printed iteration rounds in both texts, so
-  the theorem is version-stable. The iteration uses his Corollary 19
-  and Theorem 21 plus the Simons–de Weger ceiling K < 1.4784·m·δ^m
+  the theorem is version-stable. The iteration uses his Theorem 21
+  and Lemma 22 plus the Simons–de Weger ceiling K < 1.4784·m·δ^m
   (δ = log_2 3) — Simons–de Weger's Main Theorem 3, part (d), stated
   for 91 ≤ m ≤ 515619 with different constants outside that range: a
   family of range-limited ceilings, not one universal-in-m
@@ -51,10 +51,11 @@ preamble, Corollary 29).
   X_0 ≥ 695·2^60 with constant (7/5)·m/(695·2^60) and a C++ case
   analysis over up to 36 consecutive summands; [H] v3 uses 704·2^60,
   constant m/(704·2^60) (no 7/5), 60 summands — v3's constant is
-  ≈ 1.42× stronger. Not consumed by the K-threshold legs of this
-  claim; the m ≥ 92 clause DOES consume it, through Theorem 23's
-  iteration — a C++ case analysis with the same program-reliance
-  character as Corollaries 24 and 29.
+  ≈ 1.42× stronger. Not consumed by this claim: the K-threshold legs
+  do not use it, and in v3 Theorem 23's printed iteration cites
+  Theorem 21, whose proof names Corollary 19 only for the case
+  m2 = 0, which no round reaches (every round has m2 ≥ 47); the
+  rounds ran in a Sagemath worksheet (v3, pages 3-4).
 - **Corollary 24, Table 1** (K lower bounds per m-range at the
   Definition-4 floor): the last row — for all m, K > 7.20·10^10 — is
   identical in both versions. The intermediate m-thresholds differ
@@ -108,7 +109,9 @@ claim. ∎
 
 A consistency observation that de-risks the hypothesis side: the
 verification project's *previous* published milestone — all n below
-1.5·2^70 — is exactly 3·2^69, Corollary 29's threshold on the nose. So
+1.5·2^70 — is exactly 3·2^69, Corollary 29's threshold on the nose
+(3·2^69 itself is even and halves into the covered range, so that
+milestone gives X_0 ≥ 3·2^69 in the sense of Definition 4). So
 the conclusion was already supported at the floor preceding H; the 2^71
 record supplies a factor-4/3 margin over the threshold rather than
 first reaching it, and a retreat from the newest record to the prior
@@ -135,17 +138,18 @@ m-increment" free. The primary source says otherwise:
    version-stable**: both preamble floors (695·2^60 and 704·2^60) are
    below 2^71, so the theorem stands a fortiori under H.
 3. **m ≥ 93 is not free.** It would require re-running Theorem 23's
-   iteration (Theorem 21 + Corollary-19-grade bounds + Lemma-22
-   continued-fraction steps) at X_0 = 2^71 and beating the
-   Simons–de Weger ceiling at m = 92 (inside Theorem 3(d)'s stated
-   range), i.e. K < 1.4784·92·δ^92 ≈ 3.4·10^20. Hercher's final
+   iteration (Theorem 21 + Lemma-22 continued-fraction steps) at
+   X_0 = 2^71 and beating the Simons–de Weger ceiling at m = 92
+   (inside Theorem 3(d)'s stated range), i.e.
+   K < 1.4784·92·δ^92 ≈ 3.4·10^20. Hercher's final
    iterate at m ≤ 91 reached K > 7.94·10^21 — an order of magnitude
    above the m = 92 target — so the push looked plausible; the re-run
    was in fact performed and the iteration *stalls* at m = 92 even at
    X_0 = 2^71 − 1 (fixpoint K ≈ 2.056·10^20, a factor ≈ 1.7 below the
    ceiling) — see L119, the Hercher ladder stall. The correction and
    the stall together pin the published frontier m ≤ 91 as the
-   mechanism's exact boundary at current floors, not a scope choice.
+   mechanism's exact boundary at floors through 2^73 − 1 (L119), not
+   a scope choice.
 
 ## Dependency notes
 

@@ -35,7 +35,7 @@ status: proved
 tier: 0
 depends_on: [L227, L228, L119, L183]
 created: 2026-07-23T17:05:00Z
-updated: 2026-10-07T16:45:05Z
+updated: 2026-10-07T20:24:20Z
 ---
 
 # theory/g0_cycles/L229_w92_window
@@ -75,7 +75,7 @@ concrete trap -- any hypothetical 92-cycle lives at the corner cell
 interval spanning about 2.2 octaves in ratio (3.745e21 to
 1.723e22). The lower end is a floor lift: 1.586x above the verified
 floor X0, extracted from the margin alone. The upper end is the kill
-threshold itself: a cycle whose minimum cleared X* would satisfy
+threshold itself: a cycle whose minimum cleared X* would fall under
 the very width test that would then kill it (the boundary minimum
 x_min = X* is the one value the test leaves standing). Closing m = 92 outright
 therefore reduces to raising the verified floor to X* -- the closing
@@ -103,9 +103,8 @@ window is one interval.
 DOWN: "x_min > 3.745000e21". Earlier frozen prints carried the
 half-up rounding 3.745001e21, which over-claims by roughly 4.4e14
 (relative 1.2e-7); the corrected print is part of this statement.
-(The finding circulates under two equivalent labels in older records
--- one from an independent verification record, one from this
-package's kill test; they name the same rounding-direction fact.) The
+(Older records, not retained in the corpus, name this finding under
+two labels; both describe the same rounding-direction fact.) The
 substance -- the 1.586x floor lift -- is unaffected.
 
 **Conditionality.** C2/C7/C8 and
@@ -114,8 +113,12 @@ test]] enter through L227 and L228 (the population and the kill) and
 through the direct invocations of the width test in the upper-end and
 single-window arguments;
 [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119's ladder-stall
-certificate]] carries C8. No input from SdW Lemma 7 anywhere in the
-chain.
+certificate]] carries C8. No step of the chain invokes SdW Lemma 7
+directly: rows 8-9 of the population die under the width test, not
+by Lemma 7. The printed ceiling C7, consumed as a stated hypothesis,
+is itself proved in the source through Lemma 7 (Theorem 3(d) for
+91 <= m <= 515619 rests on Lemma 16, p. 13, whose proof uses
+Lemma 7).
 
 **How to verify.** Re-derive the statement against
 [_proof.md](_proof.md): Lemma 2 (the two-sided window, proved
@@ -135,7 +138,7 @@ card]] grounds C2's floor provenance (Section 6 with Table 10, dated
 2025-01-15: every positive start below 2^71 reaches 1; computation not rerun;
 the 2020 report, coverage below 2^68, does not supply this floor), and the
 cycles shelf's [[../library/hercher_2023_no_mcycles_91/_index|Hercher card]]
-the printed theorems behind the repaired width chain;
+grounds the printed theorems behind the repaired width chain;
 [[../library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
 Simons-de Weger card grounds C7, the printed ceiling band]].
 
@@ -150,8 +153,13 @@ assert: that a 92-cycle exists (the window is a trap for a hypothetical object),
 or that the window can be emptied with current inputs -- emptying it is exactly
 L230's closing price, and the residue of the m = 92 program beyond this
 machinery is recorded on this claim's doors. Author-recorded (tier 0): no
-independent verification record (revision, scope, verdict) is retained under
+independent verification record (paths, date, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
+Disclosure (2026-10-07): the Conditionality paragraph's "no input from SdW
+Lemma 7 anywhere in the chain" was restated as "no direct invocation", since
+the printed ceiling C7 is proved in the source through Lemma 7; the
+statement's own gloss "no input from SdW Lemma 7" is unchanged and carries
+the same reading.
 
 ## Roadmap
 

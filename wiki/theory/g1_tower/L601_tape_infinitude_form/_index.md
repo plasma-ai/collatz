@@ -57,7 +57,7 @@ tier: 0
 lean: Collatz.L601.claim
 depends_on: [L527, L529, L577, L379]
 created: 2026-07-30T05:50:00Z
-updated: 2026-10-07T16:45:25Z
+updated: 2026-10-07T20:20:37Z
 ---
 
 # theory/g1_tower/L601_tape_infinitude_form
@@ -376,7 +376,7 @@ Proved, tier 0 — author-recorded. An independent fresh-context
 adversarial pass adjudicated the pre-repair card refuted-as-stated on
 two defects, both repaired here: (1) the positionality inventory
 consumed L600's LEMMA A while L600's own pinned statement fell in the
-same batch — the bank criterion is now derived inline from THEOREM U
+same batch — the bank criterion is derived inline from THEOREM U
 (the reviewer's offered repair shape; inline chosen over repointing, so
 this row stands free of L600's standing) and the L600 census is read
 as bare-id corroboration only, the declared edge dropped; (2) the
@@ -388,7 +388,7 @@ displays and asserted checks. The pass independently re-derived and
 confirmed the core ν/DIV\*/H1 proposition, its converse, the
 no-class-restriction TIF\* formulation, the boundary cases, the exact
 sandwich, the naive-form fence (with the exact linear-corner witness
-now on the card), and the H1⇒DIV\* note in its original integer-slice form — those
+added to the card), and the H1⇒DIV\* note in its original integer-slice form — those
 stand at full strength, unweakened. (The note has since been
 strengthened on the card to the hypothesis-pair collapse reaching
 TIF\* itself; the strengthened form is author-recorded and its
@@ -435,7 +435,7 @@ kernel-checked alongside it as
   `convention_inertness` — both author-recorded).
 - [ ] Non-author whole-statement fidelity audit of this card and
   `Collatz.L601.claim`, including the disclosure surfaces and an
-  axiom-audit rerun. The kernel's `Statement.lean` conventions now
+  axiom-audit rerun. The kernel's `Statement.lean` conventions
   describe both `VacuityFamily.lean` and the parallel
   `PdFreeStratum.lean`/`VacuityHarmless.lean` witnesses. The audit
   must read those actual modules and the per-carrier pins in

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:04:02Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:32:49Z
 ---
 
 # theory/spine_potential/L37_vt_transition_structure/_proof
@@ -128,9 +128,12 @@ symbols are defined and (iv) applies. QED.
    orbits appears, nothing presupposes termination, and the density
    identity in (v) is a consistency check, never an input to anything
    downstream.
-2. The scope annotations are part of the claim: (i) is map-free, (iv) and (v)
-   hold for any odd a, b, (ii) holds precisely for a - b = 2, and (iii) is
-   specific to (3,1). The converse half of (ii) is what forbids transferring the
+2. The scope annotations are part of the claim: (i) is map-free, (iv) and the
+   counts and densities of (v) hold for any odd a, b, (ii) holds precisely for
+   a - b = 2, and (iii) is specific to (3,1). The coverage step of (v) uses
+   an + b > 0 at every positive odd n (true when a > 0 and a + b > 0); it
+   fails otherwise, e.g. at (3,-5), where n = 1 lands on -1, and the
+   negative-side exception set is computed for (3,1). The converse half of (ii) is what forbids transferring the
    spine to cousin maps; see the
    [[research/spine_potential/vt_transition_structure_l37/doors/general_map_transfer/_index|general
    map transfer door]].

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:10:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:29:10Z
 ---
 
 # theory/g0_cycles/L116_sdw_ceiling_anatomy/_proof
@@ -36,9 +36,9 @@ steps (constants as printed; SdW's x_min is our z_min, their (K, L)
 our (K, n - K)).
 
 - (C1) Margin upper bound (Lemma 4 / Corollary 5): 0 < Lambda <
-  sum_i 1/x_i over the odd elements, hence Lambda < m / z_min --
-  each circuit contributes at least its minimum. Real-variable;
-  sign enters only through positivity.
+  sum_i 1/x_i over the m local minima x_i (our run starts z_i),
+  hence Lambda < m / z_min -- each circuit contributes one term, at
+  most 1/z_min. Real-variable; sign enters only through positivity.
 - (C2) Run condition: at each run start, 2^{k_i} | z_i + 1. This is
   a one-line 2-adic fact about T: if z is odd and v_2(z + 1) = k,
   the next k iterates are the odd steps x -> (3x+1)/2 applied to
@@ -142,7 +142,8 @@ corresponds to x_min >= 3.0e5; every published floor is far above
 either). Two citation riders: printed Lemma 12 sits under the
 paper's standing m >= 2 convention (Sec. 2.1) while this theorem
 covers m >= 1 -- legitimate because the reduction above consumes
-only Corollary 5's margin bound, never Lemma 7, and the fudge
+only Step 3's margin bound (re-derived here at every m >= 1, where
+the printed Lemma 8 uses Corollary 5's), never Lemma 7, and the fudge
 control only tightens as m decreases; and with no floor at all the
 budget argument is replaced by the unconditional n < 2K, giving
 the c*_free form stated with the theorem.
@@ -221,8 +222,9 @@ of exactly two inequality shapes:
 
 - (N1) floor growth: a lower bound K > C m log_2 K with C >= 14.3,
   beating the linear floor by a log factor uniformly in m. All
-  known m-growing floors are linear (they descend from L >= m plus
-  the run condition, as in the printed Lemma-8 route).
+  known m-growing floors are linear (the printed one descends from
+  L >= m through Lemma 8's ratio bound, the last line of
+  Corollary 11).
 - (N2) an m-aware margin lower bound: a replacement for (C5) whose
   strength grows with m. Any polynomial-type bound Lambda >
   (cK)^{-A} -- the shape of all current linear-forms-in-logarithms
@@ -237,7 +239,8 @@ K = m (14.3 log_2 K + c*) is enclosed in (20900, 21700) (about
 2.14e4; the min-form remark improves it to about 2.07e4), against
 the same-m family ceiling 1.4784 * 100 * delta^100 ~ 1.48e22 --
 eighteen orders of magnitude of tower allowance that flatness
-recovers, and the four decades of residual window that it cannot.
+recovers, and the residual window 170.95 = 1.7095 m < K < K* (about
+two decades) that it cannot.
 The floor-window arithmetic (where the conditional 1.375e11 floor
 stops exceeding the flat ceiling at R = m) is on the claim page as
 standing prose, with the crossover certified in (2.3e8, 2.6e8).

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-27T00:00:00Z
+updated: 2026-10-07T20:31:09Z
 ---
 
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_proof
@@ -143,9 +143,10 @@ is `{z == -inv(3) mod 2^(T+1)}` and Lemma 4 with `k = 1` gives one class mod
 `2^(T+2)`, density `2^-(T+2)`; the residue is `-2 inv(3) mod 2^(T+2)`. QED
 
 **Remark (why the row is stated here and not imported).** The corresponding row
-of the tier-0 exclusion ledger L204 prices this compound family at "one residue
-class mod `2^(t+2)` per depth, union density `2^-(t_min+1)`" — the parameter
-prices, one factor of two off the member prices proved above. L204's own JUMP_X1
+of the exclusion ledger L204 (tier 0, refuted as stated) prices this compound
+family at "one residue class mod `2^(t+2)` per depth, union density
+`2^-(t_min+1)`" — the parameter prices, one factor of two off the member prices
+proved above. L204's own JUMP_X1
 and JUMP_X rows apply the Lemma 4 factor; its compound row does not. At
 `K = 1, m = 0` (so `T = t_min = 7`) the union is `x == 170 mod 512` of density
 `1/512`, not `1/256`. The present row is therefore proved here rather than
@@ -300,13 +301,17 @@ verdict consumes them.
 **Theorem 12 (BAR-FAIL for s4 and s4b, at `q = 3` and its twin).** Fix the
 committed instance `(3, +1)` or its twin `(3, -1)`, a template `(K, m)` with
 `K` in `{1, ..., 12}` and `m` in `{0, 2, 4}`, and let `E` be any set of upper
-natural density `0`. Then there is no MARF `R` over the template, no `delta > 0`
-and no `n_0` with
+natural density `0`. Then there is no MARF `R` over the template drawn from the
+witnessed closure inventory (the four standard unions of Lemma 5 and the `K = 1`
+compound fifth family, the classes on which L167's Farkas closure is
+instantiated here), no `delta > 0` and no `n_0` with
 
     R(T^K x) - R(x) <= -delta   for all x >= n_0 with x not in E.
 
-Consequently no statement of shape s4 (the orbit-value joint reader) or s4b (its
-general residue-alphabet extension) supports a decrease.
+Consequently, within that inventory, no statement of shape s4 (the orbit-value
+joint reader) or s4b (its general residue-alphabet extension) supports a
+decrease. MARF readers outside the inventory (the window-tuned residue classes
+admitted by L167's arbitrary-finite-`U` quantifier) are not excluded here.
 
 *Proof.* Let `Phi` be the joint value-residue predicate the candidate reads, at
 finite depth `k` with odd modulus `M`. By Corollary 3 its exceptional set is an
@@ -344,6 +349,8 @@ identity and transport (Lemmas 1–3), the entire corrected price sheet
   explicitly; "small" is never used as a quantifier.
 - The verdict is stated at `q = 3` and its twin. Lemma 8's price sheet is
   family-uniform, but no `q = 5, 9` decrease kill is claimed.
-- No dependency on the tier-0 exclusion ledger L204: every row this verdict
-  consumes is proved in Section 2, and one of L204's rows (the `K = 1` compound
-  price) is false as displayed.
+- The verdict is stated on the witnessed closure inventory of Theorem 12 only;
+  MARF readers outside it are not excluded.
+- No dependency on the exclusion ledger L204 (tier 0, refuted as stated): every
+  row this verdict consumes is proved in Section 2, and one of L204's rows (the
+  `K = 1` compound price) is false as displayed.

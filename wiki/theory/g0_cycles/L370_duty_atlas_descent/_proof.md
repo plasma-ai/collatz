@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:32:16Z
 ---
 
 # theory/g0_cycles/L370_duty_atlas_descent/_proof
@@ -134,11 +134,10 @@ no box frame, no atlas row, no continued-fraction basis. QED
 
 The conditionality reduction is the point: earlier framings of this
 corollary routed it through the descent branch of the general-cell
-dichotomy (a norm-bound argument at gcd(K, A) >= 2 cells). Three
-independent derivations established that the route is unnecessary —
-the elementary chain above suffices — so the corollary stands even
-where the dichotomy's hover-side quantification is still being
-audited.
+dichotomy (a norm-bound argument at gcd(K, A) >= 2 cells). The
+elementary chain above makes that route unnecessary, so the
+corollary depends neither on the dichotomy nor on its hover-side
+quantification.
 
 ## 4. The boundary at 184 and its identification
 
@@ -234,9 +233,11 @@ The machine half of the claim is a census record, stated exactly:
 The general-cell dichotomy behind the sector annotation (Theorem
 2G: at every cell with d = gcd(K, A) >= 2, a solution either
 descends — periodic word, handled above — or hovers, with the
-threshold identity T = F making the hover branch quantitative) was
-proved independently four times; L371 mints the T = F identity as
-primary and this page consumes only the descent branch. Its one
+threshold identity T = 3^K/Delta making the hover branch
+quantitative) is recorded here without its proof and is not part of
+the claim; L371 states T = 3^K/Delta exactly and proves that T and
+F = T(1 - (2/3)^K) are never equal, and this page consumes only the
+descent branch. Its one
 known wording defect — iterated descent lands at the primitive-root
 cell, not necessarily a coprime cell — is corrected wherever this
 page states the dichotomy.

@@ -28,7 +28,7 @@ status: proved
 tier: 0
 depends_on: [L40]
 created: 2026-07-23T20:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:31:56Z
 ---
 
 # theory/g2_divergence/b1/L52_predecessor_floor_sharpened
@@ -97,11 +97,16 @@ J = 2 truncated-window frontier (~0.4261: the evidence shows
 273/640 = 0.4265625 already infeasible for this class vector), which
 sits below the J = 3 frontier (~0.4350), which sits below the
 untruncated C-native k = 2 supremum — numerically indistinguishable
-from the shortcut-map value gamma_2 = 0.4365880 of Krasikov-Lagarias
-2003 (arXiv math/0205002, Acta Arith. 109;
+from the shortcut-map value gamma_2 = 0.4365880 printed in Table 2
+(preprint page 16) of Krasikov-Lagarias 2003, which takes its k <= 9
+values from Applegate-Lagarias (arXiv math/0205002, Acta Arith. 109;
 [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|the analytic shelf's held
 Krasikov-Lagarias 2003 card grounds this frontier comparison --
-consistency-only, not a proof dependency]]). And the true expectation
+consistency-only, not a proof dependency]]). The ~0.4261 and ~0.4350
+frontiers and the agreement with gamma_2 are the estimates the
+constant_polish door reports; on the frontier side the retained
+evidence certifies only that this class vector fails at 273/640 and
+28/64. And the true expectation
 for each fixed fertile root is positive density (exponent 1). What
 27/64 buys over the literature ladder is effectivity and scope:
 explicit rational c_*, threshold K = 1 linear in m, charter-map
@@ -113,7 +118,8 @@ and k = 4 are filed as
 [[theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149]]; k >= 5 systems
 are unbuilt —
 the class count triples per level while the certified increment
-decays by ~0.37x per rung, so the ladder's certified route flattens
+shrinks (~0.197, ~0.160, ~0.059 from 9/40 through 41/64), so the
+ladder's certified route flattens
 (see the doors of the rung claims).
 
 **Sign honesty.** The construction is sign-blind: the 3n - 1 cousin's

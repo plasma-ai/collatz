@@ -43,7 +43,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-18T07:05:00Z
+updated: 2026-10-07T20:19:12Z
 ---
 
 # theory/wall/foundations/L29_divergence_dichotomy
@@ -145,15 +145,16 @@ edge cases; the evidence rerun; the planted controls. Its three findings
 are presentational and not load-bearing. The statement field and
 `evidence/main.py` are unchanged since 2026-09-18; `_proof.md` differs
 from the reviewed text in one sentence: the closing paragraph of (iv)
-was expanded at this filing, after 2026-09-18, to note that infinitely
-many distinct odd values occupy infinitely many distinct indices, so
-the appeal to (i)'s distinctness is not needed (the report's Finding 1,
-confirmed by the grade). This filing also changed this card's `tier:`
-line and its body from **Standing** onward and `evidence/_index.md`
-(its `verify/` link row and `updated:` stamp only), and added the
-`evidence/verify/` pages; the tier attaches to the bytes of 2026-09-18.
-This standing rests on that graded review and the materiality ruling
-filed with it; no other record is retained under `evidence/verify/`.
+was expanded at this filing, after the review of 2026-09-18, to note
+that infinitely many distinct odd values occupy infinitely many
+distinct indices, so the appeal to (i)'s distinctness is not needed
+(the report's Finding 1, confirmed by the grade). This filing also
+changed this card's `tier:` line and its body from **Standing** onward
+and `evidence/_index.md` (its `verify/` link row and `updated:` stamp
+only), and added the `evidence/verify/` pages; the tier attaches to the
+bytes of 2026-09-18. This standing rests on that graded review and the
+materiality ruling filed with it; no other record is retained under
+`evidence/verify/`.
 
 ## Roadmap
 

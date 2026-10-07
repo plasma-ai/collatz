@@ -78,7 +78,7 @@ status: proved
 tier: 1
 depends_on: [L527]
 created: 2026-07-29T14:35:00Z
-updated: 2026-10-07T16:44:15Z
+updated: 2026-10-07T20:20:37Z
 ---
 
 # theory/g1_tower/L577_anchor_clearance_reduction
@@ -121,21 +121,25 @@ nothing about divergent orbits). The rank-1 door of
 [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] states its demand law in
 this claim's currency — on the clearance along pd anchors, never on the
 depths: by the record-margin separation on
-[[theory/g1_tower/L428_shared_break_ledger/_index|L428]]'s ladder, "anchor depths
-tend to infinity" is strictly weaker than H1, and the all-anchors coset
-reading fails the forward direction too.
+[[theory/g1_tower/L428_shared_break_ledger/_index|L428]]'s ladder, over the
+structural anchor-hop laws taken as axioms "anchor depths tend to infinity"
+does not entail H1's clearance form, and the all-anchors coset reading fails
+the forward direction too; both witnesses are abstract schedules, not
+T-orbits, so on actual orbits the relation between the depth formulations and
+H1 is open.
 
 ## How to verify
 
 The equivalence is elementary and proved whole in [_proof.md](_proof.md) —
 six short arguments on L527's own definitions, consuming only the run law,
-the two kernel-held facts of L527's statement module (`d3_isGreatest`,
-`exists_isPd_iterate_ge`, cited as kernel facts), and THEOREM U's hop
-identity; clause (F)'s recurrence consumes only (A), the infinitude of
-anchors, and `d3_isGreatest`. `evidence/main.py` checks (A)–(E)'s finite
-content in exact integer arithmetic on every seed in [1, 5000) — even seeds
-exercise the initial-segment fence — plus a long-orbit sample, each check
-paired with a mutation control that must fail.
+the two kernel-held facts of L527's Lean modules (`d3_isGreatest` in its
+statement module, `exists_isPd_iterate_ge` in its auxiliary proof file, cited
+as kernel facts), and THEOREM U's hop identity; clause (F)'s recurrence
+consumes only (A), the infinitude of anchors, and `d3_isGreatest`.
+`evidence/main.py` checks (A)–(E)'s finite content in exact integer
+arithmetic on every seed in [1, 5000) — even seeds exercise the
+initial-segment fence — plus a long-orbit sample, each check paired with a
+mutation control that must fail.
 `evidence/pd_anchor_recurrence.py` exercises clause (F) separately, with
 its scope stated honestly: on a terminating orbit the terminal time is
 always a pd anchor, so a finite census cannot falsify the clause — the run
@@ -170,18 +174,22 @@ statement untouched against the pin — filed as `countersign.md`; the author's
 node's own grade is filed as void. The tier was never asserted by the author.
 The statement is byte-identical to the pin and `_proof.md` differs from the
 reviewed text only in three `theory/` path prefixes (the page name and two
-wiki links). The keeper `evidence/verify/main.py` is the earlier pre-repair
-pass's harness, whose verdict on the then-statement was refuted-as-stated (the
-seed-27 tie that the repaired clause (C) now states); it is not this row's
-record. `depends_on` is L527 alone, cited for its definitions and kernel-held
-facts; L379 is cited to identify (D)'s hop as THEOREM U, which the report
-re-derives directly, and reads tier 1 in the live ledger, as it did at the
-pin — the acceptance rides on the report's classification of that citation
-as identification, not consumption, and the record page states the alternative
-reading. The arguments originated on L527's ladder (the
-`anchor_clearance_reduction` route, now pointing here) and were walked whole
-on independent same-chain implementations before the pass. Further independent
-whole-statement verification remains an open obligation.
+wiki links) and, from 2026-10-07, in its opening paragraph's locator for
+`exists_isPd_iterate_ge`, corrected from L527's statement module to its
+auxiliary proof file; no mathematical text changed. On 2026-10-07 the
+Significance paragraph's "strictly weaker than H1" was corrected to the
+non-entailment over the structural laws that L428 states. The keeper
+`evidence/verify/main.py` is the earlier pre-repair pass's harness, whose
+verdict on the then-statement was refuted-as-stated (the seed-27 tie that the
+repaired clause (C) now states); it is not this row's record. `depends_on` is
+L527 alone, cited for its definitions and kernel-held facts; L379 is cited to
+identify (D)'s hop as THEOREM U, which the report re-derives directly, and reads
+tier 1 in the live ledger, as it did at the pin — the acceptance rides on the
+report's classification of that citation as identification, not consumption, and
+the record page states the alternative reading. The arguments originated on
+L527's ladder (the `anchor_clearance_reduction` route, which points here) and
+were walked whole on independent same-chain implementations before the pass.
+Further independent whole-statement verification remains an open obligation.
 
 **Literature question requiring a primary-source check.** The
 component run law is classical (Syracuse in x+1 coordinates; recorded as such

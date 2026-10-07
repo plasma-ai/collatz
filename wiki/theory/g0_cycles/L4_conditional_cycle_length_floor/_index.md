@@ -38,7 +38,7 @@ depends_on:
   - L119
   - L183
 created: 2026-07-23T17:05:00Z
-updated: 2026-10-07T16:44:22Z
+updated: 2026-10-07T20:20:51Z
 ---
 
 # theory/g0_cycles/L4_conditional_cycle_length_floor
@@ -94,7 +94,7 @@ raised floor against the Simons–de Weger ceiling K < 1.4784·m·δ^m
 (δ = log_2 3; a range-limited family, stated for 91 ≤ m ≤ 515619, not one
 universal inequality). That re-run was performed: the iteration *stalls* at
 m = 92 even at X_0 = 2^71 − 1 — see L119, the Hercher ladder stall — so
-m ≥ 93 is confirmed not free at the current floor; see
+m ≥ 93 is confirmed not free at the 2^71 floor; see
 [[research/g0_cycles/conditional_cycle_length_floor_l4/doors/next_m_increment/_index|the
 next-m-increment door]].
 
@@ -112,8 +112,9 @@ wherever the conclusion is used; the unconditional fallback K > 7.20·10^10 (the
 version-stable all-m row of Hercher's Corollary 24) needs only the published
 floor, not the 2^71 hypothesis, but shares the program-reliance character of the
 underlying case analyses. The m ≥ 92 clause carries its own provenance: Theorem
-23's iteration consumes Corollary-19-grade C++ case analyses (the same
-program-reliance character) and Theorem 21, whose printed proof has a gap (a
+23's printed iteration consumes no C++ case analysis (Theorem 21's proof names
+Corollary 19 only for m2 = 0, which no round reaches; the rounds ran in a
+Sagemath worksheet) but consumes Theorem 21, whose printed proof has a gap (a
 middle inequality false for l ≥ 2), repaired as Theorem 21′ — the
 machine-checked consumer map of
 [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] covers Theorem 23, so
@@ -126,6 +127,10 @@ odd-element-preserving bijection]] carries the odd-element bound between the
 shortcut and charter conventions verbatim. Author-recorded (tier 0): no
 independent verification record (revision, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
+Corrected 2026-10-07 against the arXiv v3 print: this paragraph and the proof
+page had said that Theorem 23's iteration consumes Corollary 19's C++ case
+analysis; it does not, and the m ≥ 92 clause rests on Theorem 21 (as repaired
+by L183) and Lemma 22.
 
 **Literature.** [[../library/hercher_2023_no_mcycles_91/_index|The cycles shelf's
 Hercher 2023 card grounds both named Hercher inputs -- Corollary 29,

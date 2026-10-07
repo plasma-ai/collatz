@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:50:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:25:31Z
 ---
 
 # theory/g2_divergence/b1/L149_kl_ladder_rung4/_proof
@@ -700,9 +700,10 @@ Let m in Z+ with 3 not dividing m, and let x >= m be real.
 **Step A (a designated fertile NON-CYCLE child, u < (64/3) m at
 shift <= 6).** Verbatim from
 [[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_proof|L52's proof]]
-Step A -- the construction is depth-agnostic (it uses only the ray
-geometry of Section 0 and the at-most-one-cycle-child argument,
-none of which reference the modulus): among the odd children of the
+Step A -- the construction does not depend on this rung's modulus
+81 (it uses L40's Lemma B(i), which also covers even m, L40's mod-9
+window Lemma D for the two fertile children of the first triple,
+and the at-most-one-cycle-child argument): among the odd children of the
 first three branch nodes of R(m) (shifts <= k0 + 4 <= 6), at least
 one -- call it u, at shift s <= 6 -- is fertile, odd, NON-CYCLE,
 with

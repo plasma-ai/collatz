@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:30:59Z
-updated: 2026-07-24T02:30:59Z
+updated: 2026-10-07T20:33:39Z
 ---
 
 # Proof
@@ -29,8 +29,8 @@ v_2(x + 1) and L3 = log2 3.
 (3x + 3)/2 = 3 (x + 1)/2: an exact identity, so each odd step
 multiplies x + 1 by exactly 3/2 — log2(x + 1) grows by exactly
 L3 - 1. (This is an equality; the tightness of the stopping rule
-below comes from it. For even x, T(x) + 1 = (x + 2)/2, which is at
-most (x + 1) times 1/2 up to the summable correction used in eta~.)
+below comes from it. For even x, T(x) + 1 = (x + 2)/2 < x + 1, so
+an even step shrinks x + 1.)
 
 **Totality and the certified stopping rule.** The k-th term of the
 D3 maximum is 3 v(x_k) - 2k <= 3 log2(x_k + 1) - 2k, and by the
@@ -46,13 +46,13 @@ never a cap artifact.
 
 **Bounds and integrality.** The k = 0 term gives D3(x) >= 3 v(x) >=
 0, and at odd x, v(x) >= 1 gives D3(x) >= 3. No positive bound
-holds on the even side: D3(4) = 0 (v(4) = 0 and the orbit 4 -> 2 ->
-1 contributes 0 - 2, 3 - 4 < 0... the terms 3 v(2) - 2 = 1 - 2 and
-3 v(1) - 4 = 3 - 4 are negative), and the first five even attainers
-of D3 = 0 are 4, 8, 16, 20, 24. D3 is a nonnegative integer, so
-Phi(x) = x^24 2^(5 D3(x)) is a positive integer, and W =
-(Z_{>=1}, <) is well-founded — no real number appears anywhere in
-the potential.
+holds on the even side: D3(4) = 0 (v(4) = v_2(5) = 0, and along
+4 -> 2 -> 1 -> 2 -> ... the later terms 3 v(2) - 2 = 0 - 2 and
+3 v(1) - 4 = 3 - 4 are negative, as is every term past them), and
+the first five even attainers of D3 = 0 are 4, 8, 16, 20, 24. D3 is
+a nonnegative integer, so Phi(x) = x^24 2^(5 D3(x)) is a positive
+integer, and W = (Z_{>=1}, <) is well-founded — no real number
+appears anywhere in the potential.
 
 ## Plank M2: the logarithmic identity
 

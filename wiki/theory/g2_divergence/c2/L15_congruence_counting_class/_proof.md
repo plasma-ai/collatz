@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:15:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:35:16Z
 ---
 
 # theory/g2_divergence/c2/L15_congruence_counting_class/_proof
@@ -323,7 +323,9 @@ bounds on gamma*_k, not estimates of it; the shipped witnesses carry
 c_a > 0 at every unit class (stronger than Definition 4 requires, and
 asserted in the evidence so the hypothesis stays checked as the search
 grows). Comparison point (cited, not re-derived here):
-Krasikov--Lagarias 2003 certify x^0.84 at level 3^9 with a richer
-window schema; that schema is formalized inside this class as L58,
-where trivial windows reproduce exactly the certificates above and
-genuine windows extend the ladder.
+Krasikov--Lagarias 2003
+([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_6_1|Theorem 6.1]])
+certify x^0.84 at level 3^11 (k = 11; their Table 2 gives 0.81683 at
+k = 9) with a richer window schema; that schema is formalized inside
+this class as L58, where trivial windows reproduce exactly the
+certificates above and genuine windows extend the ladder.

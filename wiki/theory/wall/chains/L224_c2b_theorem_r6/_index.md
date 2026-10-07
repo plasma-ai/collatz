@@ -88,7 +88,7 @@ status: proved
 tier: 0
 depends_on: [L245]
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:32:58Z
 ---
 
 # theory/wall/chains/L224_c2b_theorem_r6
@@ -126,9 +126,10 @@ the frame is new here — Lemma Q, Lemma R, Theorem V, Theorem W and the
 confinement theorems are all general-r; what is new is exclusively the r = 6
 EXECUTED OBJECTS: the exact V-table over Z/486, the complete very-high census,
 and the closure of all five windows. Running the same procedure twice (r \<= 5,
-then r = 6) is the point: it demonstrates that C2'b at each fixed r is a cheap
-finite computation, which sharpens the open problem into its exact residual form
-— a uniform-in-r mechanism. That frontier (r >= 7) lives on this claim's doors.
+then r = 6) is the point: it demonstrates that C2'b at each fixed r is a finite
+computation (cheap at r \<= 6), which sharpens the open problem into its exact
+residual form — a uniform-in-r mechanism. That frontier (r >= 7) lives on this
+claim's doors.
 
 **Conventions.** All chains are INTO-1 (they terminate at the value 1), odd
 domain, full extraction, ORBIT letter order (e_0 is applied to v_0). The map is

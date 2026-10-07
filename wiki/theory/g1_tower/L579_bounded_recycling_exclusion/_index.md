@@ -127,7 +127,7 @@ status: proved
 tier: 1
 depends_on: [L379, L29, L683]
 created: 2026-07-29T14:55:00Z
-updated: 2026-09-18T08:31:34Z
+updated: 2026-10-07T20:21:36Z
 ---
 
 # theory/g1_tower/L579_bounded_recycling_exclusion
@@ -243,7 +243,7 @@ tier 1 on the regrade of its filed record
 once L328 and L376 stood at tier 1 (both from 2026-09-18T05:42:56Z), in the
 order L328, L376, L379;
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] read tier 2 at
-the landing of 2026-09-18 and reads tier 0 now, kernel-checked and
+the landing of 2026-09-18 and reads tier 0 in the ledger, kernel-checked and
 author-recorded for want of a graded record of its own, which leaves the
 acceptance in force because the grade's condition names only L379 and L29;
 none carries a stale mark; and the four subject paths are unchanged from
@@ -273,9 +273,10 @@ are not made, since each would move the bytes off the reviewed subject;
 they are recorded for a later revision, which is a new subject: (vi)'s
 scope sentence should say "tails with pairwise-distinct values" where it
 says "general tails" (Finding 1; the trivial cycle 1 -> 2 -> 1 violates the
-log2(N+1) display from N = 9 on, and the display excludes it by its
-hypothesis); the proof should state that violation of (iii)'s display is
-monotone in D, which makes the least violating D a threshold (Finding 2;
+log2(N+1) display from N = 8 on, the least such N as the grade records
+against the report's true but not sharp N >= 9, and the display excludes
+it by its hypothesis); the proof should state that violation of (iii)'s
+display is monotone in D, which makes the least violating D a threshold (Finding 2;
 true by the one-line recursion f(D+1) = 3·f(D) + M·L3^{P+1}·(2D +
 4·log2(M+1) − 1) + 2MG, re-derived by reviewer and grader); (v)'s "stretch
 ... with mantissas <= B" should say that every anchor mantissa the stretch
@@ -312,8 +313,8 @@ the author's own, which the tier law does not count; and the later
 countersign of the booking (its report only in the git history of
 2026-07-31) returned countersign-defect on the booking ceremony alone, and
 was expressly not a tier move. No record the tier law counts upheld the
-tier 1 this row read through 2026-09-18T00:26:09Z; the tier recorded now
-rests on the record above alone. The statement field changed after that pin
+tier 1 this row read through 2026-09-18T00:26:09Z; the tier recorded on
+this card rests on the record above alone. The statement field changed after that pin
 only as of 2026-09-18T03:50:30Z, where the α display was corrected from ≈
 0.4195 to ≈ 0.4192; the reviewed text is that revision's.
 
@@ -346,8 +347,8 @@ carries the Pillai-equation check alongside the standing flags on
 - [x] (i)–(vi) proved and machine-checked fence-free; the fragment is cited
   on L428's repaired card and on the rank-1 door's fragment ledger.
 - [x] (vi)'s FLOOR sharpening filed: with L683 (read tier 2 at filing; it
-  reads tier 0 now for want of a graded record) the telescope error on
-  divergent orbits is an orbit constant (Σ eps_n <= (Σ u_n)/ln 2 < ∞), so
+  reads tier 0 in the ledger for want of a graded record) the telescope
+  error on divergent orbits is an orbit constant (Σ eps_n <= (Σ u_n)/ln 2 < ∞), so
   deficit certificates are N-free there; the log-in-count display remains
   the general-tail claim.
 - [x] The batch pass's evidence/consequence repairs: N3 control polarity

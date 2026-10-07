@@ -69,7 +69,7 @@ depends_on:
   - L533
   - L534
 created: 2026-07-24T11:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:24:37Z
 ---
 
 # theory/g2_divergence/div/L341_spray_window_census
@@ -92,14 +92,16 @@ surviving obstruction. The block-and-run vocabulary every clause is stated in is
 rigidity setting, consumed as definitions. The census core (i)-(iv) is what the
 live door
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
-consumes as its return-gap pin and per-word rigidity, and Corollary T3a is the
-mid-band closure that the corridor middle-band wedge kill, the far-band window
-cap and the chain-suffix visit cap
-([[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]],
-[[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]],
-[[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]]; recorded in
-that door's frontier paragraph) built on. The claim is filed so those
-consumers cite a claim of this corpus.
+consumes as its return-gap pin and per-word rigidity. Corollary T3a is the
+mid-band closure the chain-suffix visit cap
+[[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]] consumes,
+while the corridor middle-band wedge kill
+[[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]]
+and the far-band window cap
+[[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]] take their
+blocks, windows and lifetime counts from this card (all three recorded in that
+door's frontier paragraph). The claim is filed so those consumers cite a claim
+of this corpus.
 
 **Proof shape (census core).** (i) A down-window's product form is
 x_return = (3^g x_exit + carry)/2^E with the carry positive: it is
@@ -177,7 +179,7 @@ own source-recorded clauses (v)-(vii).
 
 **Independent grading record (report pass; promotion blocked).**
 The commissioning manager graded the contract-complete report of
-the isolated fresh-context verifier (label `verify_l341`) against
+the isolated fresh-context verifier against
 the whole displayed row frozen on 2026-07-27.  The census core came
 through a structurally disjoint recount: a backward 3-adic preimage
 census reproduced the forward census exactly on j in [8, 14] over
@@ -202,10 +204,11 @@ that clause (v)'s first-term coefficient 0.07839 exceeds the
 certified drift bracket [0.07838, 0.07839), which the row's own
 `>= 0.07838` assertion survives.  Third, clause (viii)'s reading
 consumes L533/L534, promoted ahead of this record in the same
-filing but tier 0 when this verdict filed.  The first two grounds
-outlive any dependency motion: a fresh pass over the repaired
-census core, and either re-deriving (v)--(viii) in-tree or
-splitting them off, are what a promotion of this row needs.
+filing but tier 0 when this verdict filed, and tier 0 again in the
+live ledger.  The first two grounds outlive any dependency motion: a
+fresh pass over the repaired census core, and either re-deriving
+(v)--(viii) in-tree or splitting them off, are what a promotion of
+this row needs.
 
 ## Roadmap
 
@@ -220,10 +223,10 @@ splitting them off, are what a promotion of this row needs.
   prerequisites for a promotion.
 - [x] The corset-pivot inputs of (viii) stand in-tree as L533/L534,
   and the finite-hover-mass antecedent is discharged by L343(a)-(b);
-  all three read tier 0 in the live ledger (author-recorded; as of
-  2026-09-17 they read tier 1), so the reading of (viii) carries
-  their tier-0 standing, and what remains open above is this page's
-  own argument, not location.
+  all three read tier 0 in the live ledger (author-recorded; L533
+  and L534 read tier 1 from 2026-07-28 through 2026-09-17), so the
+  reading of (viii) carries their tier-0 standing, and what remains
+  open above is this page's own argument, not location.
 
 **Next:**
 1. Charge the fresh whole-row pass the grading record requires: the census

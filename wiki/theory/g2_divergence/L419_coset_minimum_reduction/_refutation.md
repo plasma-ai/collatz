@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T12:52:50Z
-updated: 2026-07-27T12:52:50Z
+updated: 2026-10-07T20:24:37Z
 ---
 
 # theory/g2_divergence/L419_coset_minimum_reduction/_refutation
@@ -32,6 +32,11 @@ That claim stands at tier 0. Therefore the predicate is false.
 
 This refutes L419 **only as written**. It does not refute the mathematical
 core assembled around those inputs, and it transfers no grade from their
-recorded standing. The corrected proposition is
-[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]], which qualifies the filed
-and unfiled inputs separately and consumes every filed input at its own tier.
+recorded standing. The qualified successor is
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]], whose original
+statement qualified the filed and unfiled inputs separately; that statement was
+in turn refuted as stated and re-scoped in place to an unconditional elementary
+coset dictionary and a conditional reduction, so L568 does not carry this
+card's exact and bidirectional reduction. This paragraph was corrected on
+2026-10-07; it had called L568 the corrected proposition consuming every filed
+input at its own tier.

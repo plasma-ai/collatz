@@ -8,7 +8,8 @@ desc: |
   label; the label cannot eat and carries no sign;
   word-side eating is priced by a self-contained AP sub-ledger with
   the corrected K = 1 compound member price. s4/s4b dead at q = 3
-  and twin off upper-density-0 sets. Map: shortcut T_{q,c}.
+  and twin off upper-density-0 sets, on the witnessed closure
+  inventory. Map: shortcut T_{q,c}.
 tags: []
 sources: []
 id: L571
@@ -113,7 +114,7 @@ tier: 1
 depends_on:
   - L167
 created: 2026-07-27T14:10:38Z
-updated: 2026-10-07T15:57:38Z
+updated: 2026-10-07T20:31:09Z
 ---
 
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair
@@ -198,11 +199,11 @@ future edit that conflates them turns the suite red rather than passing quietly.
 The proposition is stated whole and its
 proof is self-contained relative to one cited row: L167 (author-recorded,
 tier 0), for the certificate system and the Farkas closure. It imports nothing
-from the tier-0 exclusion ledger L204 — deliberately, since L204's compound
-`K = 1` row is false as displayed and its verification is not warranted at any
-tier above 0. This row does not repair L204 and does not speak for it: L204's
-own standing is settled on its own card. Both predecessors remain refuted as
-stated, permanently: L249 (imported false price), and
+from the exclusion ledger L204 (tier 0, refuted as stated) — deliberately, since
+L204's compound `K = 1` row is false as displayed and its verification is not
+warranted at any tier above 0. This row does not repair L204 and does not speak
+for it: L204's own standing is settled on its own card. Both predecessors
+remain refuted as stated, permanently: L249 (imported false price), and
 [[theory/wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]], whose
 statement (iv) called the six word<->class bijections identical — the one clause
 this row narrows; every other clause of L560 survived its independent

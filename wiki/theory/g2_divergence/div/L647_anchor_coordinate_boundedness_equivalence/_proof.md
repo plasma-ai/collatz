@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T09:11:32Z
-updated: 2026-07-31T09:11:32Z
+updated: 2026-10-07T20:25:31Z
 ---
 
 # theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_proof
@@ -19,8 +19,9 @@ updated: 2026-07-31T09:11:32Z
 
 ***
 
-Notation as in the statement. **Standing: candidate proof awaiting
-adversarial audit, author-recorded.** Every step below is extracted
+Notation as in the statement. **Standing: author-recorded (tier 0);
+the graded review filed on the claim card is out of force while L683
+reads tier 0.** Every step below is extracted
 from the
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]
 route page — the consequence paragraph of its audited item 4 and the
@@ -31,7 +32,7 @@ keep their own standings: A1 and B1 are tier-0 candidates (A1's
 boundary case — equality does not wrap, and both bad branches are
 excluded on anchor words — is classified in the route page's fences);
 (MASTER) and one-class-per-prefix rest on L10(a')/L115(i), both
-author-recorded (tier 0); the forced package is a tier-0 composition.
+tier 1; the forced package is a tier-0 composition.
 
 **(1) The ladder stabilizes (bounded infinitely often forces one
 realizer).** The prefix cylinders nest: a seed following the

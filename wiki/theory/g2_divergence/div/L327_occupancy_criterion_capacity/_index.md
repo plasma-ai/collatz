@@ -46,7 +46,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-23T23:40:00Z
-updated: 2026-10-07T19:25:24Z
+updated: 2026-10-07T20:29:15Z
 ---
 
 # theory/g2_divergence/div/L327_occupancy_criterion_capacity
@@ -108,8 +108,7 @@ multiset.
 **Statement notes (fidelity).** The capacity wording "always" is
 relative to the ambient distinct-values hypothesis (stated in (b)):
 V_j counts distinct values automatically, which is what the capacity
-counts bound. The source row records this reading as the resolved
-one. The source page's companion route census (an exploratory enemy
+counts bound. The source page's companion route census (an exploratory enemy
 profile and route menu, explicitly a non-claim in the source) is not
 filed as claim content; its surviving routes are recorded as doors --
 the two walled ones here, and the live/dormant program doors on L325.
@@ -131,9 +130,9 @@ to dyadic occupancy, and every fixed-modulus packing route proved
 constants-only -- the closer must couple scales]].
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md);
-the two on-page elaborations beyond the compressed row (the explicit criterion
-bound in (a), the sharper away-from-first-block capacity split V_j <= 2^j/3 + 2
-in (b)) are derived there. The claim is recorded by its author (tier 0). This
+the statement's explicit criterion bound in (a) and its sharper
+away-from-first-block capacity split V_j <= 2^j/3 + 2 in (b) are derived
+there. The claim is recorded by its author (tier 0). This
 card describes a fresh-context refutation review that matched the statement to
 the row of record on all three clauses with both elaborations re-proved, and
 checked the resolved "always"-capacity reading and the non-filed route census

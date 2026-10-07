@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:33:45Z
 ---
 
 # theory/wall/wallb/d1/L241_prepayment_ledger/_proof
@@ -67,10 +67,9 @@ v_2(62) = 1, v_2(24) = 3, so Delta v = +2 with N = 3 and
 **OL2 (response identity and the collapse).** An odd step is the
 integer relation 2 x_{j+1} = 3 x_j + 1, i.e.
 x_{j+1} = 3 x_j (1 + 1/(3 x_j)) / 2; an even step is
-x_{j+1} = x_j / 2. Multiplying the odd relations in the form
-2 x_{j+1} (3 x_j) = (3 x_j + 1) (3 x_j) ... — equivalently, take the
-product over the window of x_{j+1} = (3 x_j + 1)/2 (odd) and
-x_{j+1} = x_j/2 (even) and clear all denominators:
+x_{j+1} = x_j / 2. Take the product over the window of
+x_{j+1} = (3 x_j + 1)/2 (odd) and x_{j+1} = x_j/2 (even) and clear
+all denominators:
 x_N 2^N prod_{odd j} (3 x_j) = x_0 3^O prod_{odd j} (3 x_j + 1),
 every factor a positive integer. Taking log2 gives
 Delta log2 x = O L3 - N + eta~ with
@@ -97,8 +96,7 @@ the exact bracket 24 (O L3 - N) + 15 Delta v < 24 Delta R_A1 <=
 directions of this bracket written as one integer power comparison:
 24 O log2(10/3) - 24 N + 15 Delta v < 0 iff
 10^{24O} 2^{15 Delta v} < 3^{24O} 2^{24N}. (iii) substitutes OL1 in
-the form 15 Delta v <= 10 N into (ii):
-24 O log2(10/3) >= 8N - 5 Delta v... >= 8N - (10/3)N... — precisely,
+the form 15 Delta v <= 10 N into the real form of (ii):
 8 O log2(10/3) >= 8N - 5 Delta v >= 8N - (10/3) N = (14/3) N, i.e.
 24 O log2(10/3) >= 14 N. (iv) drops the Delta v term from (ii) when
 Delta v <= 0: 8 O log2(10/3) >= 8N gives O/N >= 1/log2(10/3) =
@@ -146,7 +144,10 @@ inequality 24 log2((3B+1)/B) < 39 fails. QED.
 **Why the floors are where they are.** The off-base floor 3 in OL3
 is the trivial cycle's fence: at x = 1 the odd factor is
 (3 + 1)/1 = 4 and the eta~ cap is vacuous. The 41 floor in OL7 is
-the smallest odd threshold at which the one-odd-step response
-certificate 124^24 < 41^24 2^39 closes; the 3 -> 5 counterexample
-shows some floor is genuinely necessary, not an artifact of the
-certificate chosen.
+the B = 41 rung of the constant ladder, at which the one-odd-step
+response certificate 124^24 < 41^24 2^39 closes; it is not the
+smallest such floor: the payment inequality
+(3B + 1)^24 < B^24 2^39 holds from B = 12 on (it fails at B = 11),
+so on odd points the certificate already closes from 13. The 3 -> 5
+counterexample shows some floor is genuinely necessary, not an
+artifact of the certificate chosen.

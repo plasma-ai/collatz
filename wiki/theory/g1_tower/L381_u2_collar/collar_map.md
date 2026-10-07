@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:05:00Z
-updated: 2026-07-23T23:05:00Z
+updated: 2026-10-07T20:20:36Z
 ---
 
 # theory/g1_tower/L381_u2_collar/collar_map
@@ -61,7 +61,11 @@ max over O <= Q of 1/(O ||O L3 - beta_u||) has median 43.3 and
 maximum ~1.39e3 (champion u = 17/23 at O = 174,566) — the u != 1
 quality constants are the same order as the u = 1 constant 57 at
 the same fence (median below it, worst case +4.6 bits), and their
-growth across three decades of fence is slow. The BD staircase
+growth across three decades of fence is slow. These exact-scan
+figures are the source record's; the per-ratio tables are not
+retained here and the evidence does not re-derive them (sec 6,
+engineering debts), so K4's exact-scan leg is recorded, not
+re-certified, in this tree. The BD staircase
 (_proof.md sec 6) lifts the per-ratio fence to Q = 10^105 at
 per-decade quality: worst-decade kappa_eff per ratio ranges from
 ~1.2e3 through a median near 5.8e3 up to ~1.1e6 (the tail sits
@@ -122,10 +126,10 @@ sentence, and nothing in this subtree consumes it.
 ## 5. Collapse accounting
 
 At u = 1 the fenced clause beat a polynomial instrument (the
-depth-law route) by a factor ~7 in the threshold exponent. At
+depth-law route) by a factor ~6.4 in the threshold exponent. At
 u != 1 there is no intermediate polynomial-class instrument; the
 recorded alternative is the three-log (Matveev-class) table with
-thresholds around 2^(3.71e12) bits at ratio height 3 and
+thresholds around 2^(3.71e12) (3.71e12 bits) at ratio height 3 and
 N = 10^6, degrading linearly in mantissa bits. The collar's
 benchmark thresholds at O = E = 10^6 are 46.2 bits (3-power
 ratios, exact transport) and 47.2 bits (K5, any ratio off-fiber) —

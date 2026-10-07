@@ -129,7 +129,7 @@ depends_on:
   - L329
   - L330
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T19:15:15Z
+updated: 2026-10-07T20:27:38Z
 ---
 
 # theory/g2_divergence/div/L335_circle_pinning_run_count_law
@@ -158,7 +158,7 @@ program, and the point where the lane's word combinatorics is
 replaced by dynamics. The dwell rigidity
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]] prices
 each internal word at one residue class but counts words
-multiplicatively (W(m) ~ (4/3)^m); this claim shows the in-block
+multiplicatively (W(m) <= 2 (4/3)^m); this claim shows the in-block
 continuation map is an injective circle map with ONE cut orbit, so
 only m + 1 length-m itineraries exist at all -- Sturmian-linear, an
 exponential improvement precisely in the hover regime. Feeding that
@@ -247,10 +247,11 @@ exhaustive block dwell censuses and the four reference orbits, the
 law-comparison grid, and exact certificates for every display
 constant ([evidence/](evidence/)).
 
-**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
-L335 as the geometric upgrade of its floor lane's rigidity engine: the
-circle gluing that makes itinerary complexity Sturmian-linear and
-widens the hover-kill criterion to any beta < 1]].
+**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter lists
+L335 among its fourteen tier-1 claims, its graded review of the repaired
+statement retained as refutation_review_2/, and records that the floor
+lane's kernel law L348 proves the Sturmian complexity bound in integers
+only, eliminating the circle-pinning machinery from the law]].
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
 with the declared (f) repair named in the statement notes; the statement

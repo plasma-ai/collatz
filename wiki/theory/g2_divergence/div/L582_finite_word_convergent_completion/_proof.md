@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T21:15:00Z
-updated: 2026-07-29T21:15:00Z
+updated: 2026-10-07T20:26:40Z
 ---
 
 # theory/g2_divergence/div/L582_finite_word_convergent_completion/_proof
@@ -55,8 +55,8 @@ only the endpoint. From the definition, 3^O n_E + c_u = 2^E ≡ 0
 3^O x + c_u ≡ 0 (mod 2^N), whose solution set is a single residue
 class mod 2^N (3^O is odd); by
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) (tier 0,
-author-recorded, its kernel declaration retained — its honesty clause records
-the parity-vector bijection as folklore) the set of length-N-word-u realizers
+author-recorded, its kernel declaration retained — its WHAT IS NOT CLAIMED
+clause (4) records the parity-vector bijection as folklore) the set of length-N-word-u realizers
 is ALSO a single residue class mod 2^N.
 The realizer class satisfies the congruence, so the two classes
 coincide; n_E lies in the congruence class, hence realizes u. Its
@@ -78,7 +78,9 @@ route (cut just after the m-th reset anchor, appending two zeros before
 the cutoff tail), this yields for every m a CONVERGENT positive-integer
 orbit carrying m genuine depth-0 pd anchors with post-anchor reset
 seed 0 and a prior width-1 tame endpoint with S > m/3 — the
-transport-depletion verdict recorded there. The m = 3 case has been
-materialized as an explicit 1281-bit integer with all three anchors
-verified pd of depth 0 under the corpus's own D3 classifier, and 1080
-consecutive-pd gaps on that orbit satisfying the reset law exactly.
+transport-depletion verdict recorded there. The author reports
+materializing the m = 3 case as an explicit 1281-bit integer with all
+three anchors verified pd of depth 0 under the corpus's own D3
+classifier, and 1080 consecutive-pd gaps on that orbit satisfying the
+reset law exactly; that computation is not retained in the evidence
+(whose index lists it as uncommitted authoring corroboration).

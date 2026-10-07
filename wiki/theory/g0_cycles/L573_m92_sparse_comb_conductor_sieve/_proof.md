@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-29T13:37:02Z
+updated: 2026-10-07T20:26:59Z
 ---
 
 # theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_proof
@@ -145,7 +145,7 @@ x = S(w) for every word -- divisibility is automatic and the sieve
 cannot transport. The exact control at (K, A) = (5, 8), Delta = 13:
 all 35 words fail c = 1 closure, all 35 realize at c = 13. The twin
 controls (the 3x-1 17-cycle at (7,11) letter word (1,1,1,2,1,1,4),
-x = 5, 7 at (2,3), x = 1 at (2)) are untouched by the mechanism.
+x = 5, 7 at (2,3), x = 1 at (3,3)) are untouched by the mechanism.
 
 ## Method frontier
 

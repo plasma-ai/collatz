@@ -34,8 +34,9 @@ statement: |
   Thm-21 window (margin factor > 4.75). BY-PRODUCT rows (inclusive
   semantics K >= B; conditional on the 2^71 floor, on Hercher
   Thm 21 -- printed statement, proof gap repaired as Theorem 21',
-  L183, coverage machine-checked per consumer -- and on printed SdW
-  Thm 3(d); no Cor 19, no Cor 29): m <= 100 -> K >= 2.0563e20;
+  L183, whose per-consumer machine check covers Hercher's Thm 23
+  and Cor 24 rows 1-3, not these rows -- and on printed SdW Thm 3(d);
+  no Cor 19, no Cor 29): m <= 100 -> K >= 2.0563e20;
   m <= 124 -> K >= 7.7692e19; m <= 186 -> K >= 2.7444e19;
   m <= 669 -> K >= 4.6403e18 (exact integers in the proof). FLOOR
   PRICING: the exact-method stall persists through X_0 = 2^73 - 1
@@ -48,7 +49,7 @@ status: proved
 tier: 0
 depends_on: [L183]
 created: 2026-07-23T17:40:00Z
-updated: 2026-10-07T16:44:00Z
+updated: 2026-10-07T20:19:30Z
 ---
 
 # theory/g0_cycles/L119_hercher_ladder_stall
@@ -142,9 +143,9 @@ displayed "K > B" carries inclusive stall semantics -- read
 The NEGATIVE results -- the stall, m* = 91, the defective-print
 finding below -- are unconditional computational facts about the
 printed formulas. The POSITIVE by-product rows consume exactly:
-(1) the 2^71 verification floor ("all n below 2^71 converge",
-Barina, J. Supercomputing 81:810 (2025), sec. 6 + project page
-pcbarina.fit.vutbr.cz entry 2025-01-15), consumed at X_0 = 2^71 - 1
+(1) the 2^71 verification floor ("The convergence of all numbers
+below 2^71 is verified", Barina, J. Supercomputing 81:810 (2025),
+p. 12, Table 10, entry 2025-01-15; sec. 6), consumed at X_0 = 2^71 - 1
 in Hercher's Def.-4 sense via falls-below-start semantics and
 strong induction; (2) Hercher's Theorem 21 + Lemma 22 as printed
 statements ([HJ] and arXiv v3 verbatim-identical), noting that
@@ -155,7 +156,9 @@ repair]]), which proves a formally
 incomparable width bound that is strictly tighter at every
 calibration round and whose coverage of the Thm-21 consumers is
 machine-checked per consumer (Thm 23 and Cor 24 rows 1-3 only;
-row 3 covered at the certified 4.6403e18, not the printed 4.68e18);
+row 3 covered at the certified 4.6403e18, not the printed 4.68e18;
+the by-product rows here are not among those consumers and rest on
+the printed statement);
 and (3) printed SdW Theorem 3(d) (entry K > 7.5311e11 and ceiling
 K < 1.4784 m delta^m for 91 <= m <= 515619, consumed at its
 monotone floor hypothesis, valid a fortiori at any larger floor).
@@ -210,6 +213,10 @@ verified ranges of size delta^m, the ceiling itself -- so the floor route is
 brute force restated, not an amplifier. Author-recorded (tier 0): no independent
 verification record (revision, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
+On 2026-10-07 the statement's gloss on L183 was corrected to say that
+L183's per-consumer machine check covers Hercher's Theorem 23 and
+Corollary 24 rows 1-3, not the by-product rows, which rest on printed
+Theorem 21.
 
 **Literature.** The three printed inputs are all shelf-held:
 [[../library/hercher_2023_no_mcycles_91/_index|the cycles shelf's Hercher 2023 card
@@ -220,11 +227,12 @@ in-tree repair are L183's object, not this page's);
 Simons-de Weger 2010 card grounds printed Theorem 3(d) -- the entry
 bound and the ceiling K < 1.4784 m delta^m, consumed at its monotone
 floor hypothesis]]; and
-[[../library/barina_2020_convergence_verification/_index|the cycles shelf's Barina card grounds
-the verified-floor input's computational provenance]] -- the held
-paper documents the verification method, while the 2^71 record
-consumed here as the named conditional input X_0 = 2^71 - 1 is the
-project's later figure, cited on this page to its own printed source.
+[[../library/barina_2025_improved_verification_limit/_index|the Barina 2025 card grounds
+the verified-floor input: Section 6 reports convergence for every start
+below 2^71]], consumed here as the named conditional input
+X_0 = 2^71 - 1, while
+[[../library/barina_2020_convergence_verification/_index|the Barina 2020 card]]
+holds the earlier report below 2^68 and supplies no 2^71 floor.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the
 ladder-anatomy stratum whose m = 92 stall this claim certifies -- the

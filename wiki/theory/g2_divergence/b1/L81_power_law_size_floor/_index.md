@@ -6,8 +6,8 @@ desc: |
   N_B(x) >= (1/4)(x/(3m+1))^(9/40) for all real x >= 3m+1. The
   mod-3 bridge (S_V oddness, fertility of 3m+1, Pred(3m+1) inside
   B) chains L9's bad-set structure into L40's root-uniform
-  predecessor floor. First "nonempty B forces power-law size"
-  theorem; constants absolute. Proved; map: C.
+  predecessor floor. The corpus's first "nonempty B forces
+  power-law size" theorem; constants absolute. Proved; map: C.
 tags: []
 sources: []
 id: L81
@@ -37,7 +37,7 @@ depends_on:
   - L9
   - L40
 created: 2026-07-23T20:55:00Z
-updated: 2026-09-18T05:17:27Z
+updated: 2026-10-07T20:33:39Z
 ---
 
 # theory/g2_divergence/b1/L81_power_law_size_floor
@@ -153,7 +153,8 @@ sweep cannot discriminate a power floor from a sterile ray count) is
 closed by the review's harness, retained verbatim under
 [[theory/g2_divergence/b1/L81_power_law_size_floor/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report or grade, so it confers no tier. No
-record of that review (revision, scope, verdict, grade) is retained.
+record of that review (subject paths, date, scope, verdict, grade) is
+retained.
 
 ## Roadmap
 
@@ -162,10 +163,11 @@ standing prose. The verification record and the doors:
 
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
   of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader, with the
-  dependencies L9 and L40 reading tier at least 1 at filing (L9 reads
-  tier 1 in the live ledger; L40 reads tier 0). The review described in
-  Standing has none; the retained harness is a leg, not a report.
+  paths, the date they were frozen and its verdict, graded by a
+  separate grader, with the dependencies L9 and L40 reading tier at
+  least 1 at filing (L9 reads tier 1 in the live ledger; L40 reads
+  tier 0). The review described in Standing has none; the retained
+  harness is a leg, not a report.
 
 - [ ] Raise the floor exponent through the floor-agnostic bridge --
   [[research/g2_divergence/b1/power_law_size_floor_l81/doors/theta_ladder/_index|theta_ladder]]

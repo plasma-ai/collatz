@@ -49,7 +49,7 @@ tier: 1
 lean: Collatz.L325.claim
 depends_on: []
 created: 2026-07-23T22:55:00Z
-updated: 2026-09-18T11:30:00Z
+updated: 2026-10-07T20:20:37Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package
@@ -71,7 +71,7 @@ ledger. Exact integer/Fraction arithmetic; exit 0 = green.
 
 **Significance.** This is the setup claim of the reciprocal-sum floor
 program (DIV-CLOSE): every divergent positive T-orbit has *finite*
-reciprocal sum over its odd points. That floor is now proved separately
+reciprocal sum over its odd points. That floor is proved separately
 by [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0,
 kernel-checked). The five-way equivalence (c) expresses it in five
 interchangeable currencies -- product growth, renormalized value, clock
@@ -236,8 +236,8 @@ two-sided constants" means explicit, not sharp (Finding 4); the Scope
 paragraph's composition sentence with L683 depends on L683's statement,
 outside the reviewer's read set, and the grader resolved it (L683's frozen
 statement is precisely the floor hypothesis of (e), proved, tier 2 as the
-ledger read at the grading of 2026-09-18; L683 reads tier 0 now, for want
-of a graded record of its own) (Finding 5); the bare rerun line in
+ledger read at the grading of 2026-09-18; L683 reads tier 0 in the ledger, for
+want of a graded record of its own) (Finding 5); the bare rerun line in
 `evidence/_index.md` presupposes an interpreter with `tools` importable
 (Finding 6). The grade's PASS is the tier-1 acceptance: this card cites the
 grade (`grade.md`) and the report (`report.md`) and asserts no tier of its
@@ -247,21 +247,22 @@ paragraphs, [_proof.md](_proof.md), `evidence/_index.md` and
 current text differs from the reviewed text in four places, none
 mathematical: the Scope paragraph's tier remark on L325(e) and the
 Conventions paragraph's tier remark on L63, two of the three tier remarks
-the commissioning extraction redacted from the reviewer's subject, now read
-tier 1 (the L63 remark since L63's own acceptance was filed under its
-`evidence/verify/`), and [_proof.md](_proof.md) carries the gloss just
-described, appended on 2026-09-18T12:20:51Z, when this record was filed; the
-statement field and `evidence/main.py` are byte-identical to their text of
-2026-09-18T09:03:29Z (still so on 2026-10-02), and every reviewed sentence of
-`evidence/_index.md` is unchanged (its `evidence/verify/` link row, which the
-extraction omitted, is regenerated). The fourth place, since 2026-10-02: the
-Scope paragraph's gloss of L683's tier reads tier 0, kernel-checked, where the
-reviewed text read tier 2, recording the live standing of the floor premise
-that sentence composes with; the gloss is not examined mathematics, and the
-grade is not conditional on it. The proof consumes no claim as a premise
-(`depends_on: []`, confirmed by the review's dependency reading, which
-classified the mentions of L92, L326, L683 and L63 as none of them
-load-bearing), so no premise's later standing can make this acceptance stale.
+the commissioning extraction redacted from the reviewer's subject, which read
+tier 1 in the current text (the L63 remark since L63's own acceptance was
+filed under its `evidence/verify/`), and [_proof.md](_proof.md) carries the
+gloss just described, appended on 2026-09-18T12:20:51Z, when this record was
+filed; the statement field and `evidence/main.py` are byte-identical to their
+text of 2026-09-18T09:03:29Z (still so on 2026-10-02), and every reviewed
+sentence of `evidence/_index.md` is unchanged (its `evidence/verify/` link row,
+which the extraction omitted, is regenerated). The fourth place, since
+2026-10-02: the Scope paragraph's gloss of L683's tier reads tier 0,
+kernel-checked, where the reviewed text read tier 2, recording the live standing
+of the floor premise that sentence composes with; the gloss is not examined
+mathematics, and the grade is not conditional on it. The proof consumes no
+claim as a premise (`depends_on: []`, confirmed by the review's dependency
+reading, which classified the mentions of L92, L326, L683 and L63 as none of
+them load-bearing), so no premise's later standing can make this acceptance
+stale.
 The filed acceptance of
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]],
 written conditional on six premises standing at tier at least 1, names this
@@ -305,12 +306,11 @@ the author-recorded statement-correspondence note
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/kernel_correspondence|kernel_correspondence]]
 prepares the whole-statement fidelity audit and asserts no tier (its remark
 that the ledger row stays `proved | 1 | Collatz.L325.claim` records the row
-as it stood when the note was filed; as of 2026-09-17 the row read tier 1,
-and its `wiki/lemmas.md` path is the ledger's former location, now
-`wiki/lemmas.md`). No independent whole-statement fidelity audit of that
-rendering is retained, so the kernel proof does not lift the card above
-tier 1; the grade declines tier 2 on that ground and names the non-author
-clean-checkout Lean gate as the other requirement at that promotion.
+as it stood when the note was filed; as of 2026-09-17 the row read tier 1).
+No independent whole-statement fidelity audit of that rendering is retained, so
+the kernel proof does not lift the card above tier 1; the grade declines tier 2
+on that ground and names the non-author clean-checkout Lean gate as the other
+requirement at that promotion.
 
 ## Roadmap
 

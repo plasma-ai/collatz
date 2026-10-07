@@ -51,7 +51,7 @@ status: proved
 tier: 0
 depends_on: [L375]
 created: 2026-07-24T12:40:00Z
-updated: 2026-10-07T16:43:38Z
+updated: 2026-10-07T20:23:11Z
 ---
 
 # theory/g0_cycles/L337_necklace_gcd_package
@@ -102,8 +102,9 @@ exact.
 **Division of content with L375.** The coprimality law C1, rotation
 transport, the loophole classification, and the general cross-level
 divisor law are canonical on
-[[theory/g0_cycles/L375_c1_kernel/_index|L375]] (kernel-checked) and are
-cited, never restated. This claim carries what L375 does not state:
+[[theory/g0_cycles/L375_c1_kernel/_index|L375]] (its statement (i)-(iii)
+kernel-checked; the divisor law is its proof's appendix Lemma 11) and
+are cited, never restated. This claim carries what L375 does not state:
 the D-side bilinear law and the explicit continuant recursion (N1),
 the standard-word ladder closed form (N2) with its binding
 convention rider, and the residue closed forms (N5, N5-general),
@@ -119,8 +120,9 @@ windowed_minimum_bound door names as its opening move, from the
 earlier record at its recorded standing]] is N5's coset shape (a
 signed 2-3-smooth unit times the previous determinant's inverse,
 read in <2>-coordinates, 2- and 3-powers interchanging mod D_j via
-2^{p_j} == 3^{q_j}), and that door names N5-general's
-renormalization shape as the general transport form; the conductor
+2^{p_j} == 3^{q_j}), and that door cites N5-general's
+renormalization beside it as proved arithmetic for the general
+transport form; the conductor
 step identity e_k = 2^a e_{k-1} + 3^{K_{k-1}} e', exact at the
 eight consecutive certified rung pairs of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/_index|L568's

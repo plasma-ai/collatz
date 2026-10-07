@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T16:45:00Z
-updated: 2026-07-29T22:06:53Z
+updated: 2026-10-07T20:32:27Z
 ---
 
 # theory/g0_cycles/L576_uniform_area2_exclusion/_proof
@@ -22,7 +22,8 @@ updated: 2026-07-29T22:06:53Z
 ***
 
 Every label below is the claim ladder's: the dossier as a whole is a
-**candidate proof awaiting adversarial audit** — author-recorded, tier 0.
+**candidate proof awaiting adversarial audit** — author-recorded; the
+claim is open, so no tier is asserted.
 The machine layer is [[theory/g0_cycles/L576_uniform_area2_exclusion/evidence/_index|evidence/]]
 (exact integer arithmetic throughout; exhaustive at every enumerable
 level).
@@ -284,7 +285,7 @@ derivation proves and all that Theorem A2 consumes (its Cond2/Cond2''
 cover starts at j = 6; j = 3, 4, 5 close by the finite scans, and the
 j = 5 case-tree clauses were separately proved by the second-cycle
 verifier's own exhaustive enumeration — the original "j >= 4" header
-overstated the derivation's scope and was graded refuted-as-stated,
+overstated the derivation's scope and was found refuted-as-stated,
 narrow, by the second-cycle verifier's verdict; see the roadmap). For
 j >= 6:
 
@@ -436,8 +437,8 @@ the tight interlock of the whole cover.
 
 a_j = 1: if 3^{q'-s_2} >= 49 q_{j+1} take H2''; else
 s_2 > q' - Q - C. If s_2 >= q': T2''-beta unless g > q' - Q - C, in
-which case X2''-s g >= q'' + Q + C follows once
-q' - q'' >= 2Q + 2C (Cond2''-s 12 > 2C). If s_2 <= q' - 1:
+which case X2'' (g >= q'' + Q + C) follows once
+q' - q'' >= 2Q + 2C (Cond2'' has 12 > 2C). If s_2 <= q' - 1:
 T2''-alpha unless s_1 < Q + C_alpha, in which case
 g = s_2 - s_1 > q' - 2Q - C - C_alpha, and X2'' follows once
 q' - q'' >= 3Q + 2C + C_alpha — and 12 > 2C + C_alpha is exactly
@@ -459,7 +460,7 @@ a_14 = 55) the left side is q_14 - 2 q_13 = 10209663 against
 3(13.3 * 14.724 + 5.37) + 11 <= 615; at j = 15 and 16 the left side
 is >= q_13 = 190537 on every branch (a_j >= 2 gives
 LHS >= q_{j-2} >= q_13; a_j = 1 gives LHS >= q_{j-3} >= q_13)
-against 3(176.89 * 14.724 + 76.79) + 12 <= 8057 and
+against 3(176.89 * 14.724 + 76.791) + 12 <= 8057 and
 3(2352.64 * 14.724 + 1026.74) + 12 <= 107015.
 
 **The EIM tail (conditional on L328 at its stated strength).** For
@@ -499,6 +500,9 @@ chain above raises the closure threshold past q_12, which is why the
 exact integer checks extend through j = 16 and the tail starts at
 j = 17. A later draft displayed the four-application coefficients
 rounded down (31290.07, 13660.35); the displays above are exact. The
+j = 15 constant 5.37 (1 + 13.3) = 76.791 was likewise displayed as
+76.79 until 2026-10-07; the filed audit recorded it as not
+load-bearing (the exact right side is 8055.95808 <= 8057). The
 corrected chain is machine-checked in the evidence.)
 
 ## 8. The theorem

@@ -32,7 +32,7 @@ tier: 0
 lean: Collatz.L375.claim
 depends_on: []
 created: 2026-07-23T17:40:00Z
-updated: 2026-10-07T16:46:40Z
+updated: 2026-10-07T20:26:14Z
 ---
 
 # theory/g0_cycles/L375_c1_kernel
@@ -80,13 +80,15 @@ Knight, "Collatz High Cycles Do Not Exist" -- preprint HAL
 hal-04261183 (2023), catalogued as Discrete Mathematics 349(3)
 (2026), an edition not held or inspected here;
 [[../library/knight_2026_high_cycles/theorem_5_4|Theorem 5.4 in the held
-HAL v1 preprint, with its definitions and unresolved boundary]] -- states
+HAL v1 preprint, with its definitions and trivial-cycle boundary]] -- states
 that no high cycle consists of integers. The source orders positive rational
 cycles by their minima with both length k and odd-term count x fixed.
-The extraction is partial: the trivial-cycle boundary is unresolved, and
-its correspondence with a positive-cycle balanced-necklace exclusion at
-eligible abelianization has not been established. This is a source-use
-limitation on the comparison, not a proof dependency.
+The extraction is partial: at (k, x) = (2, 1) the only cycle is the trivial
+1-2-1, which is then the high cycle and consists of integers, so an import
+of the theorem carries that exception; and its correspondence with a
+positive-cycle balanced-necklace exclusion at eligible abelianization has
+not been established. This is a source-use limitation on the comparison,
+not a proof dependency.
 What this claim delivers relative to that record: the coprimality
 law C1 at every reduced slope in [1,2] and every rotation; both
 signs of x, so the twin (3x-1)-cycles on positive integers are
@@ -128,12 +130,15 @@ passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
 no native_decide); its module's `Fidelity.lean` carries the author's
 restatement pins, the floor-defined Christoffel words and the loophole
 cells included. No independent whole-statement fidelity audit is
-retained (no report, grade or decision record with subject revision,
-scope and verdict), and no other independent verification record is
+retained (no report, grade or decision record naming its subject date,
+paths, scope and verdict), and no other independent verification record is
 retained under `evidence/verify/`, so the card is author-recorded
 (tier 0). The executed port path is recorded on the
 [[research/g0_cycles/c1_kernel_l375/doors/kernel_port/_index|kernel_port]]
-door.
+door. On 2026-10-07 the prior-art paragraph's trivial-cycle boundary,
+earlier recorded as unresolved, was replaced by the exception
+(k, x) = (2, 1) that the Knight card computes from the source's
+definitions.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the exclusion front's kernel landing: the loophole-word
@@ -152,7 +157,7 @@ record.
 - [ ] Tier 2: the kernel declaration and its axiom audit are in place;
   what is missing is an independent whole-statement fidelity audit of
   `Collatz.L375.claim` under the verification contract, with its report
-  (subject revision, paths, verdict), a distinct grader's accepted
+  (subject date, paths, verdict), a distinct grader's accepted
   grade, the non-author clean gate and, where one applies, the
   promotion decision record retained under `evidence/verify/`.
 - [x] Novelty bounded against Knight's high-cycle exclusion; what

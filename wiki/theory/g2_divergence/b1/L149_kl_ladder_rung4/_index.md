@@ -30,7 +30,7 @@ status: proved
 tier: 0
 depends_on: [L52, L40]
 created: 2026-07-23T21:50:00Z
-updated: 2026-10-07T16:45:58Z
+updated: 2026-10-07T20:25:31Z
 ---
 
 # theory/g2_divergence/b1/L149_kl_ladder_rung4
@@ -89,8 +89,10 @@ consumptions: Lemma F of
 [[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_proof|L52's proof]]
 (the ray-block box-closure recursion, stated there for arbitrary
 index sets and consumed here verbatim -- it is depth-agnostic and
-shift-uniform, never casing on the shift s) and Lemmas A (inverse
-step) and B(i) (rays and branch nodes) of
+shift-uniform, never casing on the shift s) together with L52's
+Step A (the designated fertile non-cycle child, consumed verbatim),
+and Lemmas A (inverse step), B(i) (rays and branch nodes) and, through
+that Step A, D (the mod-9 window) of
 [[theory/g2_divergence/b1/L40_root_uniform_predecessor_pressure/_index|L40]],
 the base rung supplying the elementary substrate (its
 [[theory/g2_divergence/b1/L40_root_uniform_predecessor_pressure/_proof|proof page]]

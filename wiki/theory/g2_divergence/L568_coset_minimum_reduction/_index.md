@@ -49,7 +49,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-27T12:52:50Z
-updated: 2026-10-07T16:44:15Z
+updated: 2026-10-07T20:21:14Z
 ---
 
 # theory/g2_divergence/L568_coset_minimum_reduction
@@ -73,8 +73,7 @@ and
 remain at their predecessor paths. They target L568's corrected object, but no
 local L568 route directory is asserted. The planted-S-unit probe fired that
 route's declared kill condition at its probed range (A,K <= 12; the surviving
-terrain is A,K <= 8) -- whether to re-scope or grave that route is an open
-decision recorded here.
+terrain A,K <= 8 is small-sample), and the route page records the route dead.
 
 **Significance.** This is the board's center gate, carried at its warranted
 strength. The elementary coset dictionary -- zero-run law, z_max formula, run

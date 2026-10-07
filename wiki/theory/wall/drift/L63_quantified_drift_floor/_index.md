@@ -57,7 +57,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-18T13:45:00Z
+updated: 2026-10-07T20:20:51Z
 ---
 
 # theory/wall/drift/L63_quantified_drift_floor
@@ -139,8 +139,9 @@ exactly; no improvement is possible without a value floor. (The orbit of 3 is
 eventually periodic; its window is distinct until the cycle re-enters, which is
 exactly the per-window hypothesis of (ii) -- the witness attains the cap in
 scope.) The display of (iii) is self-referential in k_p -- legitimately: it is
-equivalent to the exact integer certificate 3^{6 k_p} n_0^6 k_p e^3 >= 2^{6
-e_p}, and a consumer wanting a closed form in p alone iterates it. The log-form
+equivalent to the certificate 3^{6 k_p} n_0^6 k_p e^3 >= 2^{6 e_p}, integer but
+for the factor e^3, which a rational lower bound decides, and a consumer
+wanting a closed form in p alone iterates it. The log-form
 headline constant 1/2 is generous against the rational object: C(k)^6 / k stays
 below 5.62 for all k <= 5000 (attained at k = 1) against e^3 = 20.08..., about
 0.21 nats of room -- the rational cap C(k_p) is the tight object, and downstream
@@ -204,11 +205,13 @@ cites the grade (`grade.md`) and the report (`report.md`) and asserts no
 tier of its own. It applies to the statement field with its Conventions and
 Scope paragraphs, [_proof.md](_proof.md), `evidence/_index.md` and
 `evidence/main.py` as they stood on 2026-09-18, which are the current
-text: none of the findings' wording or harness suggestions is applied, and
-since that date this folder has changed only in this card's tier line,
-`updated:` stamp and body (Standing and Roadmap), the `verify/` row and
-`updated:` stamp in `evidence/_index.md`, and the added `evidence/verify/`
-record; when any finding's repair is made, it is an edit to a reviewed byte
+text: none of the findings' wording or harness suggestions is applied to
+that text, and since that date this folder has changed only in this card's
+tier line, `updated:` stamp and body (Standing and Roadmap), the `verify/`
+row and `updated:` stamp in `evidence/_index.md`, the added `evidence/verify/`
+record, and on 2026-10-07 the Adversarial standing paragraph's "exact integer
+certificate" wording (Finding 3), corrected outside the reviewed text; when any
+finding's repair is made, it is an edit to a reviewed byte
 disclosed here. `depends_on` is empty and the proof consumes no ledger row
 as a premise (L44, L29, L31 and L10 are terminology, a re-derived aside, a
 derivation target and an informative pointer), so no premise's standing can

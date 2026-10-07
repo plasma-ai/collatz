@@ -57,7 +57,7 @@ depends_on:
   - L5
   - L117
 created: 2026-07-23T16:50:00Z
-updated: 2026-10-07T16:44:19Z
+updated: 2026-10-07T20:20:47Z
 ---
 
 # theory/g0_cycles/L118_joint_local_blindness
@@ -155,10 +155,10 @@ past the committed digraph grid. In Syracuse-word parametrization the
 same realization law is
 [[theory/g2_divergence/L543_depth_mantissa_factorization/_index|L543's
 realizer-class clauses (d)/(e) (tier 0, author-recorded, quoted from
-L566 and L567): exact-word realizers with an arrival class mod 2^l occupy
-one class mod 2^(E+l)]] -- the g2 DEEP supply chain's form, whose quoted,
-author-recorded link this bijection (or L199's refinement) could replace
-with an in-tree filed one.
+L566 and L567 as first filed): exact-word realizers with an arrival
+class mod 2^l occupy one class mod 2^(E+l)]] -- the g2 DEEP supply
+chain's form, whose quoted, author-recorded link this bijection (or
+L199's refinement) could replace with an in-tree filed one.
 
 **How to verify.** [_proof.md](_proof.md) derives the orbit affine
 formula, the bijection, the cylinder normal form, and the
@@ -178,7 +178,7 @@ layer: no profile or spread constraint can come from run conditions, gap
 coordinates, and descent exactness without closure, at any fixed order m or
 uniformly. Progress on profile constraints must consume the closure congruence
 plus the size window, per the layer map above. Author-recorded (tier 0): no
-independent verification record (revision, scope, verdict) is retained under
+independent verification record (subject date, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
@@ -191,7 +191,7 @@ couple only through the closure divisibility]].
 - [x] Parts A-C proved; the negative is honest and total for the
   joint local layer, sharp even m-dependently.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths, verdict) and
+  verification contract, with its report (subject date, paths, verdict) and
   a distinct grader's grade retained under `evidence/verify/`.
 - [x] Evidence green: exhaustive class-to-word bijection and
   joint-system == cylinder equivalence at small moduli,

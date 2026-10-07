@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T19:48:53Z
-updated: 2026-07-29T19:48:53Z
+updated: 2026-10-07T20:26:59Z
 ---
 
 # theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_refutation
@@ -67,6 +67,7 @@ refutes the consequence sentence, not the exclusion. The repair
 scopes the interval sentence to the exceptional progressions
 (r >= 154) and awaits independent verification as the restated whole.
 The statement's candidate-relevance clause consumes L575's corner
-caps; L575 is refuted as stated with the caps surviving as a
-fragment, and the strict batch rule makes that citation a defect the
-repair restates against L575's repaired successor.
+caps; L575's predecessor statement was refuted as stated with the
+caps surviving as a fragment, and the strict batch rule made that
+citation a defect, which the repair restates against L575's repaired
+statement (proved, tier 0).

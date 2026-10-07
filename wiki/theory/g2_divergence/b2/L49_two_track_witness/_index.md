@@ -59,7 +59,7 @@ tier: 0
 depends_on:
   - L32
 created: 2026-07-23T20:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:24:53Z
 ---
 
 # theory/g2_divergence/b2/L49_two_track_witness
@@ -120,8 +120,9 @@ family S_W(m) is the same idea with the tracks re-weighted to densities
 >= 1 - 1/(2m); the weaker reading ">= 1 - 1/m for every m >= 3" that
 older summaries sometimes quote is implied. The m >= 3 fence itself is
 conservative, kept to match the row of record: the S_W(m) construction
-goes through verbatim for every m >= 1 (the verification pass
-instantiated S_W(1) and S_W(2) and ran the full battery -- structure,
+goes through verbatim for every m >= 1 (the review described under
+Standing, which left no report, instantiated S_W(1) and S_W(2) in
+its retained harness and ran the full battery -- structure,
 Ax-P, Ax2, partition, C2 = 2, density floor -- clean), and the
 meta-corollary needs only large m. Part (a) asserts LOWER
 density bounds only: the natural density of B(S_W) need not exist, and
@@ -236,7 +237,7 @@ its harness, retained (with one declared docstring edit) under
 as a reviewer leg without a report or grade; it confers no tier. The
 review's two precision findings are folded at source: the
 conservative m >= 3 fence is declared above, and the evidence's
-rational lower bound for e is now certified by the truncated
+rational lower bound for e is certified by the truncated
 factorial series rather than hand-pinned.
 
 ## Roadmap

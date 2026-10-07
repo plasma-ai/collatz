@@ -2,38 +2,41 @@
 name: theory/g0_cycles/L618_depth_m_collapse_identity/size_law_addendum
 title: 'The size-law addendum: the two-sided growth law for the depth-m cofactor'
 desc: |
-  Candidate addendum to the L618 dossier (tier 0, non-author audit
-  pending): a one-page Dirichlet-only derivation of the two-sided
-  growth law for the normalized depth-m cofactor K_{r,j} -- the T-form
-  statement of record (factor-two bracket, c <= 4), the F-cap ledger
-  form as its equivalent dual, the exact valuation law (v_2 = 0,
-  v_3 = q_r [m even]), and falsifier fixtures (the m = 8 j = 11
-  four-bit margin, the (14,11) wall). Independent 135-pair exact
-  re-derivation GREEN, zero exceptions.
+  Candidate addendum to the L618 dossier (tier 0; its non-author audit
+  returned refuted-as-stated, repairs open): a one-page Dirichlet-only
+  derivation of the two-sided growth law for the normalized depth-m
+  cofactor K_{r,j} -- the T-form statement of record (factor-two
+  bracket, c <= 4), the F-cap ledger form as its equivalent dual, the
+  exact valuation law (v_2 = 0, v_3 = q_r [m even]), and falsifier
+  fixtures (the m = 8 j = 11 four-bit margin, the (14,11) wall).
+  Independent 135-pair exact re-derivation GREEN, zero exceptions.
 tags: []
 sources: []
 created: 2026-07-30T17:33:52Z
-updated: 2026-07-30T17:33:52Z
+updated: 2026-10-07T20:29:18Z
 ---
 
 # The size-law addendum: the two-sided growth law for the depth-m cofactor
 
 ***
 
-**Standing: candidate, tier 0; one batch adversarial verification
+**Standing: candidate, tier 0; a first batch adversarial verification
 returned refuted-as-stated on this page's consequence and evidence
-surfaces, repaired in place.** The central Dirichlet-only size law and
-the exact valuation law SURVIVED independent derivation; the kills were
-the false empty-base-window sentence (repaired below with the exact
+surfaces, repaired in place, and the non-author audit of the repaired
+page returned refuted-as-stated, its repairs open.** The central
+Dirichlet-only size law and the exact valuation law SURVIVED
+independent derivation; the kills were the false empty-base-window
+sentence (repaired below with the exact
 (3,5) and (2,4) witnesses), the wrong unique-odd-term attribution in
 the matchings argument (repaired: the 2-adic and 3-adic minima are
 different terms), and checker-surface findings (75/135 sandwich
 coverage, ungated exception lists, three absent manifest files, an
 unreproducible default sign range) -- all repaired on the evidence
-surface: the sandwich is now checked on 135/135 pairs (zero
+surface: the sandwich is checked on 135/135 pairs (zero
 exceptions), the exception lists gate the exit code, the manifest
 lists exactly the committed files, the default reproduces the
-committed artifact, and the arithmetic backend version rides the
+committed artifact in every mathematical field (not byte for byte: the
+timing field differs), and the arithmetic backend version rides the
 receipt. The non-author
 audit of the repaired page has run (see
 [[theory/g0_cycles/L618_depth_m_collapse_identity/verification_record|verification_record]])

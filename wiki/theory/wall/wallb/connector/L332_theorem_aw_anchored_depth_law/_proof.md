@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:35:28Z
 ---
 
 # theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law/_proof
@@ -65,7 +65,7 @@ For x >= 13, (3x + 1)/x <= 40/13, and the certificate
 inequality fails ((3x+1)/x is 10/3, 22/7, 34/11, all > 2^{39/24}),
 and the machine leg confirms the exception list is exactly {3, 7, 11}
 over all climb points (odd, depth >= 2) below 10^5. The raw
-inequality also fails at 5 and 9, but those have depth 1 and take no
+inequality also fails at 1, 5 and 9, but those have depth 1 and take no
 climb step — the lemma is a statement about climb steps, and its
 exception census is scoped to them. On c = -1:
 (3x - 1)^24 < 3^24 x^24 < 2^39 x^24

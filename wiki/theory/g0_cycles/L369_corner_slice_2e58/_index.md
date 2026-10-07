@@ -33,7 +33,7 @@ status: proved
 tier: 0
 depends_on: [L2]
 created: 2026-07-23T18:05:00Z
-updated: 2026-09-17T08:16:47Z
+updated: 2026-10-07T20:21:13Z
 ---
 
 # theory/g0_cycles/L369_corner_slice_2e58
@@ -85,12 +85,12 @@ the two conventions across the corpus is the subject of L371, the
 T = F repair.)
 
 **How to verify.** Run `evidence/main.py` (~0.2 s; `--full` adds a
-complete smaller-slice kill run, ~10 s). It rebuilds every consumed
-constant from scratch by directed-rounding integer series — the
-floor, the working constant floor(T' 2^220) bit-for-bit (89 digits),
-and the 200 band edges with their no-tie audits — then recomputes
-the candidate census on two independent enumeration geometries
-(per-band and per-zero-run), checks the whole-slice accounting
+complete smaller-slice kill run, the 2^54 slice, ~1-3 min). It rebuilds
+every consumed constant from scratch by directed-rounding integer
+series — the floor, the working constant floor(T' 2^220) bit-for-bit
+(89 digits), and the 200 band edges with their no-tie audits — then
+recomputes the candidate census on two independent enumeration
+geometries (per-band and per-zero-run), checks the whole-slice accounting
 identity at every rung, re-kills the full 2^50 and (with `--full`)
 2^54 slices with the exact DIP/BUDGET certificates, and runs the
 positive and mutation controls.
@@ -140,7 +140,10 @@ candidates, zero survivors, max depth 251) is a pinned machine record,
 re-derived in discipline but not re-executed, and the page's boundary language
 keeps 2^60 unpromoted. Author-recorded (tier 0): no independent verification
 record (revision, scope, verdict) is retained under `evidence/verify/`; the
-standing rests on the proof and evidence named here.
+standing rests on the proof and evidence named here. On 2026-10-07 the
+proof's section 9 was corrected to match this paragraph (it had called the
+2^60 remainder's accounting exact, put the gap at order 10^-7 of the slice
+and the census growth at H^2); the 2^58 proof is unchanged.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the exclusion front at the corner cell itself: the
@@ -165,7 +168,7 @@ window the W92* crown leaves open]].
    candidates above the held slice. The roughly 46-fold whole-rung census
    ratio is not a measured runtime or a price for that unidentified gap.
 2. The full-window door compares finite-cylinder computation with mechanisms
-   using more of the closure equation. L620's provisional Haar alpha-test
+   using more of the closure equation. L620's tier-0 Haar alpha-test
    probabilities do not by themselves give a finite band's firing count;
    the threshold event and endpoint accounting remain essential. Route (ii)'s
    crossing-language sector is reduced to the moving-conductor decay

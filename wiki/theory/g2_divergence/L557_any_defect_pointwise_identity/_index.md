@@ -101,7 +101,7 @@ tier: 0
 depends_on:
   - L548
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:29:34Z
 ---
 
 # theory/g2_divergence/L557_any_defect_pointwise_identity
@@ -129,7 +129,8 @@ unit is progressively perturbed at explicitly controlled 3-adic depths.
 
 The same calculation also supplies the missing negative comparison with the
 S-unit vocabulary: its conductors are powers \(3^q\) with \(q\ge2\), whereas
-the only power of three of the form \(\lvert2^A-3^H\rvert\) is \(3^1\).
+the only positive power of three of the form \(\lvert2^A-3^H\rvert\) is
+\(3^1\).
 Together with the index-three inclusion
 \(\langle8\rangle<\langle2\rangle\), this keeps the proposed identity weld
 honest.  A conductor transport or index-three descent would still be needed
@@ -162,7 +163,12 @@ in the live ledger for want of a retained record of its own.  This is a new
 in-tree derivation from the displayed map convention and L548's filed DIV
 inequality, not relocated registry prose and not an assertion of external
 warrant.  The proof supplies the quantified argument; `evidence/main.py`
-checks its finite shadows but does not itself promote the claim.
+checks its finite shadows but does not itself promote the claim.  The
+statement field differs from the frozen 2026-07-27 text in one
+cross-reference only, disclosed 2026-10-07: its FENCES sentence names
+L567's identity-weld door where the frozen text named L418's (L418 is
+refuted as written, with L567 its qualified successor); the mathematics is
+unchanged.
 
 **How to verify.** Check the affine recurrence first, then the unique
 least-valuation term and the wrap exclusion in the proof.  For the conductor
@@ -201,7 +207,7 @@ order is part of this history.  The commissioner's verdict was
 1.  What
 [[theory/g2_divergence/L557_any_defect_pointwise_identity/evidence/verify/_index|evidence/verify]]
 retains is that disposition and the adopted independent harness, not the
-report it graded, so the tier this tree warrants today is 0.
+report it graded, so the tier the retained record warrants is 0.
 
 ## Roadmap
 

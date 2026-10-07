@@ -9,7 +9,7 @@ desc: |
   BK-1 with its residue table -- every lemma with exact constants
   and a machine leg.
 created: 2026-07-24T06:31:19Z
-updated: 2026-07-24T06:31:19Z
+updated: 2026-10-07T20:30:23Z
 ---
 
 # theory/g2_divergence/z/L346_balanced_word_kill/lemma_package
@@ -134,13 +134,13 @@ A = A(u) > 0. Then:
 
 Corpus anchors (prior art, disclosed): the power form of clause 2 on
 periodic words is [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] B(i)/(ii):
-"forall supercritical w0, x >= 1, R: realizes w0^R => 2^{pR} <=
-D x + c_{w0}". Clause 1's sign statement is L260's T2. What is
-new here is only the packaging (arbitrary rational skeleton points,
-Lemma P) and the DOWNSTREAM USE (secs. 4-8): the corpus rows were
-built for the cycle/schedule face; nothing in-tree prices divergence
-words with them. SER-P's letter-1 case pole("1") = -c is L314's ray
-fixed point.
+for every supercritical w0, every positive integer x whose orbit
+realizes w0^R (any R >= 1) has D x + c_{w0} >= 2^{pR}. Clause 1's
+sign statement is L260's T2. What is new here is only the packaging
+(arbitrary rational skeleton points, Lemma P) and the DOWNSTREAM USE
+(secs. 4-8): the corpus rows were built for the cycle/schedule face;
+nothing in-tree prices divergence words with them. SER-P's letter-1
+case pole("1") = -c is L314's ray fixed point.
 
 **Remark L328 (near-critical pole caps).** For near-critical u the
 denominator q(u) is small and the floor weakens;

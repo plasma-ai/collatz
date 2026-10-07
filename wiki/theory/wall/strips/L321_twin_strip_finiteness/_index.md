@@ -79,7 +79,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T03:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:22:45Z
 ---
 
 # theory/wall/strips/L321_twin_strip_finiteness
@@ -124,9 +124,9 @@ obligation carried by the
 door. In the wall's map the strip face sits beside schedule rigidity (L260) and
 the CF ladder (L261), which price the periodic and near-periodic strata of the
 same terrain; the strip language itself is sign-blind, and its width
-stratification (finite language below width L3, a mechanical/Sturmian boundary
-stratum at width exactly L3, positive entropy above) is context here, carrying
-no claim weight on this page — it is filed as
+stratification (with L320's width 2B, twice this page's B: finite language for
+2B < L3, a mechanical/Sturmian boundary stratum at 2B = L3, positive entropy
+above) is context here, carrying no claim weight on this page — it is filed as
 [[theory/wall/strips/L320_pinch_width_classification/_index|L320]]. Beyond the word
 level, the boundary stratum's fate is the z lane's:
 [[theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362 closes the width-L3

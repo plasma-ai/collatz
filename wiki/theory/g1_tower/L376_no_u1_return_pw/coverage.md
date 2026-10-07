@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:40:00Z
-updated: 2026-07-23T20:40:00Z
+updated: 2026-10-07T20:24:53Z
 ---
 
 # theory/g1_tower/L376_no_u1_return_pw/coverage
@@ -96,7 +96,8 @@ returns die for all N >= N*(r); exact-rational bisection gives:
 The collapse ratio tends to 14.3/2 = 7.15. The fence is vacuous here
 (O <= N <= 2941 far below Q_57), so the fiber statement consumes no
 transcendence input and no external floor. Composing instead against
-an external sweep floor (~2^71) buys O to ~4.25e9 at natural E —
+an external sweep floor (~2^71) buys O to ~4.25e9 on the (N+2)-form
+return-natural slice (~7.0e9 under the E-form at natural E, sec 1) —
 conditional on that import, which this claim does not warrant.
 
 ## 4. Correction history (what the mint carried)
@@ -108,9 +109,16 @@ refutation-scope repair, sec 1; the two-worst-slots fact, sec 2).
 The fourth was the fence-degradation ladder: the first partial
 quotient of L3 exceeding 55 is a_218 = 100 — not 964 at index ~230
 as first drafted — with exceedances (218, 100), (230, 964),
-(243, 88), and the "966 beyond q_229" step itself scoped to q_329
-(a_330 = 2436, a_528 = 3308). All four were found by multiple
+(243, 88), (267, 75) through index 329, and the "966 beyond q_229"
+step itself scoped to q_329 (a_330 = 2436, a_528 = 3308). All four
+were found by multiple
 disjoint routes and moved zero downstream numbers; display riders
 (a threshold printed 42.91 that is 42.90; 86.09 display-rounded; the
 8,061 harvested validation pairs are occurrences, 118-140 distinct
 per fence) travel here so no page of this subtree re-inflates them.
+Two corrections of 2026-10-07 follow the refutation review's
+Findings 2 and 4: the exceedance list above had omitted (267, 75),
+and sec 3 had labeled the ~4.25e9 reach "at natural E" though it is
+the (N+2)-form return-natural slice; neither moves a ladder constant
+(100 is the maximum through a_229, 964 through a_329) or a table
+value.

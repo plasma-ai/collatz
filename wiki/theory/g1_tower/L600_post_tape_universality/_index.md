@@ -165,7 +165,7 @@ status: proved
 tier: 0
 depends_on: [L527, L577, L379, L326]
 created: 2026-07-30T05:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:21:18Z
 ---
 
 # theory/g1_tower/L600_post_tape_universality
@@ -265,13 +265,21 @@ CLEARANCE FENCE's witness family is that pass's counterexample), and
 the pre-repair COROLLARY consequently misclassified clearance as
 finite-window positional data. THEOREM 1, LEMMA A, LEMMA B's
 qualified depth-run statement, LEMMA C (whose nonzero-3-adic-limit
-stability step, now on the proof page, that pass supplied), and the
-zero post-tape access components survived the pass at full strength;
-the statement on this card is the repaired one and claims exactly
-what the surviving proof forces. The repaired statement is
-author-recorded — not tier 1; its own fresh-context re-verification
-is owed. The pass's two independent harness legs are preserved
-runnable under `evidence/verify/`. No novelty is claimed (standing
+stability step, on the proof page, that pass supplied), and the
+zero post-tape access components survived the pass at full strength,
+as this card records; the pass's report is not retained, and the
+retained `evidence/verify/` index names only THEOREM 1, LEMMA A and
+zero post-tape access as surviving. The statement on this card is the
+repaired one and claims exactly what the surviving proof forces. The
+repaired statement is author-recorded — not tier 1; its own
+fresh-context re-verification is owed. The pass's two independent
+harness legs are preserved runnable under `evidence/verify/`. A later
+batch fresh-context pass on the evidence as it stood on 2026-08-01,
+filed with its accepted grade at
+[[theory/g1_tower/L600_post_tape_universality/evidence/verify/census_gate_record|evidence/verify/census_gate_record]],
+found the 1,781,129-hop census count ungated and named no mathematical
+defect on the statement; the live `extended_post_tape2.py` carries the
+adjudicated exact-count gate. No novelty is claimed (standing
 embargo; the components are classical and named as such — the
 parity-vector bijection Terras/Everett with Lagarias's 2-adic
 conjugacy, lifting the exponent at 2 — and the inverse-cylinder
@@ -301,7 +309,7 @@ record filed under its `evidence/verify/refutation_review/`.
 ## Roadmap
 
 - [x] Statement, proofs, and runnable evidence minted from the
-  door-facing lead (which now points here).
+  door-facing lead (which points here).
 - [x] Independent fresh-context adversarial pass — pre-repair
   statement adjudicated refuted-as-stated (THEOREM 2 part 3's
   pd/clearance eventual constancy; the COROLLARY's clearance

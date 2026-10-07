@@ -37,7 +37,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-18T11:30:00Z
+updated: 2026-10-07T20:24:49Z
 ---
 
 # theory/g2_divergence/b2/L32_class_a_statistics
@@ -184,7 +184,7 @@ strongest recorded attack
 are folded into the standing prose.
 
 - [x] Tier 1: filed at `evidence/verify/refutation_review/` --
-  the subject revision and paths, the fresh-context reviewer's report with
+  the subject's date and paths, the fresh-context reviewer's report with
   its restatement, attacks and verdict refutation-failed, the reviewer's
   programs and six planted controls with outputs captured at filing, and
   the grade PASS by a grader distinct from author and reviewer.

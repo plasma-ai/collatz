@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:15:00Z
-updated: 2026-07-23T21:15:00Z
+updated: 2026-10-07T20:33:45Z
 ---
 
 # theory/g1_tower/L305_arrival_depth_atlas_ii/atlas
@@ -52,7 +52,7 @@ x_s 3^O prod(3 x_j + 1) over odd steps).
   (eps L3). The divergence hypothesis is NECESSARY: on a convergent
   orbit the trivial-cycle drag (odd density -> 1/2 < 1/L3) realizes
   permanent anchored dips at every eps < 1/L3 - 1/2. Consequence
-  (ratified upstream at the time): the anchored reading of the G1
+  (L521 clause (c)): the anchored reading of the G1
   rate clause is arithmetic-dead on divergent orbits -- the
   surviving content of the tower hypothesis on its anchored
   inventory is the DEEP-TOP face, and the residual anchored carrier
@@ -128,7 +128,7 @@ quanta, and no funded multi-ladder interleave could be constructed
 within the stated fillers and horizons (fence, not a verdict --
 mechanism: each quantum SHRINKS x by (3x+1)/(4x), and the
 interleaving hop must rebuild value and return to a strictly-pd
-v = 1 start). Tail-loudness is engineered, never generic (0/256
+v = 1 start). Tail-loudness is engineered, never seen generically (0/256
 random members per t; realized minimal price ~2t seed bits against
 the recession-necessity floor ~0.082t -- the open price gap). The
 OL4-floor-saturated cascades (stages t' = ceil((5t+2)/3)) lift by

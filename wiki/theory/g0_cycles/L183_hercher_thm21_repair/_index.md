@@ -44,7 +44,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-10-07T16:44:13Z
+updated: 2026-10-07T20:19:05Z
 ---
 
 # theory/g0_cycles/L183_hercher_thm21_repair
@@ -91,9 +91,10 @@ Theorem 23's statement "There is no m-cycle with m <= 91" -- survives the
 repair unchanged, with a sound proof underneath.
 
 The honest conditionality is part of the claim: Theorem 21' consumes
-[H] Lemma 8, Lemma 20, Remark 7, Theorem 14 (with its printed
-arc-validity note), and Theorem 16, plus the floor X0 (provenance per
-artifact) -- each re-derived or re-read at proof level; see
+[H] Lemma 8, Lemma 20, Remark 7, Theorem 14 (its proof runs as Lemma
+12's, which ends with the printed note that the bound holds for all
+sums over consecutive local minima), and Theorem 16, plus the floor X0
+(provenance per artifact) -- each re-derived or re-read at proof level; see
 [[theory/g0_cycles/L183_hercher_thm21_repair/_proof|_proof]]. Downstream in
 the ladder sit Lemma 22 and the printed SdW Theorem 3(d) entry and
 ceiling bands. No claim here depends on the broken printed step.
@@ -138,7 +139,8 @@ part B: Theorem 21' with the stated inventory). The calibration and coverage
 findings: all seven Theorem 23 rounds reproduce exactly under Theorem 21' with
 strictly tighter widths (relative tightening between 1e-30 and 4.3e-12 per
 round); Corollary 24 rows 1-2 are covered as printed, row 3 at its certified
-value 4.6403e18 rather than the printed 4.68e18 -- independently reconfirming
+value 4.6403e18 rather than the JIS print's 4.68e18 at m <= 276 (arXiv v3, the
+held text, prints row 3 as m <= 369, K > 4.64e18) -- independently reconfirming
 the print discrepancy recorded on L119, the Hercher ladder stall, which predates
 and is unrelated to the gap. The m = 92 stall is mode-independent (identical
 fixpoints), while the m = 92 transition pair moves down by ~5.5e10 (relative
@@ -149,9 +151,9 @@ reading X0* as the exact largest stalling X0 additionally assumes ladder-outcome
 monotonicity in X0, which is unproved. Whether the printed Theorem 21 statement
 is itself true remains open and unpursued; see the
 [[research/g0_cycles/hercher_thm21_repair_l183/doors/printed_statement_truth/_index|printed_statement_truth]]
-door. Author-recorded (tier 0): no independent verification record (revision,
-scope, verdict) is retained under `evidence/verify/`; the standing rests on the
-proof and evidence named here.
+door. Author-recorded (tier 0): no independent verification record (paths,
+date, scope, verdict) is retained under `evidence/verify/`; the standing rests
+on the proof and evidence named here.
 
 **Literature.** [[../library/hercher_2023_no_mcycles_91/_index|The cycles shelf's
 Hercher 2023 card holds this claim's object text]]: part A is a
@@ -174,7 +176,7 @@ certificate re-rests on]].
   widths; consumer coverage machine-checked per consumer (Theorem
   23, Corollary 24 rows 1-3).
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths, verdict) and
+  verification contract, with its report (subject paths, date, verdict) and
   a distinct grader's grade retained under `evidence/verify/`.
 - [ ]
   [[research/g0_cycles/hercher_thm21_repair_l183/doors/printed_statement_truth/_index|printed_statement_truth]]

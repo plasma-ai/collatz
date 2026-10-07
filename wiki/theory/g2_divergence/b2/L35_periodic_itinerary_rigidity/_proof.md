@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:00:00Z
-updated: 2026-07-23T20:36:25Z
+updated: 2026-10-07T20:32:27Z
 ---
 
 # Proof of L35 (periodic itinerary rigidity)
@@ -34,8 +34,8 @@ with rho_{m+p} = rho_m for all m >= m0.
 one-step map applied at time m is determined by rho_m alone: the
 parity of T_b^m(n) is rho_m mod 2 (since j >= 1), and on odd steps the
 offset used is b(rho_m mod 2^j) = b(rho_m) (offsets read residues mod
-2^j, which rho_m carries). Hence the composite over any full period,
-starting from any time m >= m0, is the SAME affine map each time.
+2^j, which rho_m carries). Hence the composite over any full period
+starting at a time m0 + t p (t >= 0) is the SAME affine map each time.
 Composing the p one-step maps (each x -> x/2 or x -> (3x + b)/2)
 yields
 

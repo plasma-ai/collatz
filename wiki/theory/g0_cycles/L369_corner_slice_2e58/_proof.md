@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:05:00Z
-updated: 2026-07-23T18:04:40Z
+updated: 2026-10-07T20:21:13Z
 ---
 
 # Proof of L369 (corner-cell bottom slice, no cycle minimum)
@@ -206,10 +206,12 @@ nothing); restoring the cap kills all 332.
 ## 9. Boundary: the 2^60 rung is not claimable
 
 The 2^60 census (47,934,314,122 candidates) is certified as a count,
-but the kill run over it is incomplete: a contiguous subrange of
-1,073,741,855 integers (about 2^30, order 10^-7 of the slice) was
-never scanned, while the accounting identity for the remainder is
-exact. No exclusion is asserted at 2^60. The completion cost scales
-as the census (roughly H^2 in the slice height H), which is what the
+but the kill run over it is incomplete: the source reports a
+contiguous unscanned subrange of 1,073,741,855 integers (about 2^30,
+order 10^-9 of the slice's 2^60 integers), but the retained material
+supplies neither its exact endpoints and inclusion convention nor
+checked coverage of the remainder. No exclusion is asserted at 2^60.
+The census grows roughly as H^{log_{3/2} 3} ~ H^{2.71} in the slice
+height H (the ladder above: about 46-fold from 2^58 to 2^60); the
 [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/_index|rung_2e60]]
-door prices.
+door records the missing completion inputs.

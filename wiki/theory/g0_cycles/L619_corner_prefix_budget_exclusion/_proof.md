@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:41:06Z
-updated: 2026-07-30T05:41:06Z
+updated: 2026-10-07T20:32:35Z
 ---
 
 # theory/g0_cycles/L619_corner_prefix_budget_exclusion/_proof
@@ -184,11 +184,12 @@ refutation of L588's unqualified descent-index sentence (exact witness
 strictly descends); the sentence is REPAIRED on the L588 row with the
 explicit \(x > X_w\) frame its own proof derives, and every
 corner-window element satisfies \(x > X_w\) (the window sits above
-\(1.35\,X_w\)), so the FRAMED sentence — now the row's statement of
+\(1.35\,X_w\)), so the FRAMED sentence — the row's statement of
 record — is exactly what this part cites. The remaining condition is
-L588's own standing (open row, candidate; independent re-verification
-of its repaired statement is its open debt), never a missing
-qualifier.
+L588's own standing (open row, candidate; the re-verification of its
+repaired dossier refuted it as stated on three scope surfaces, with the
+word-faithfulness mathematics surviving, so its repair and a further
+independent audit are its open debt), never a missing qualifier.
 
 For an odd landing after \(j\) Syracuse steps, the coefficient decision
 is \(2^{c_j} \gtrless 3^j\); equality is impossible by unique

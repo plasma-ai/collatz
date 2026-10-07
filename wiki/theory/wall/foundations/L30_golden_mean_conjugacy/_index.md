@@ -51,7 +51,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:30:00Z
-updated: 2026-09-18T13:39:38Z
+updated: 2026-10-07T20:25:21Z
 ---
 
 # theory/wall/foundations/L30_golden_mean_conjugacy
@@ -179,11 +179,13 @@ wording note under the 2-adic conjugacy item, not a leak); the statement
 asserts Haar T-invariant while the proof page derives only the C-defect,
 the deduction following in one line from (ii) or from
 T^-1(B) = 2B union (2B - 1)/3 (Finding 2, minor); the author evidence checks
-a nonatomicity bound weaker than the proof's pairing bound and sharp
-maximum, both of which the reviewer's leg checks exactly and finds true
-(Finding 3, note); the author evidence touches only positive integers, the
-`tools` maps raising on n <= 0, while the proofs are algebraic over Z_2 and
-the reviewer's leg covers every residue class (Finding 4, note). The
+a nonatomicity bound weaker than the proof's sharp maximum, and weaker than
+its pairing bound for odd m only (the grade's range correction to the
+report), and exercises neither on-page bound, both of which the reviewer's
+leg checks exactly and finds true (Finding 3, note); the author evidence
+touches only positive integers, the `tools` maps raising on n <= 0, while
+the proofs are algebraic over Z_2 and the reviewer's leg covers every
+residue class (Finding 4, note). The
 reviewer read, beyond the commissioned "Tiers" section of
 `docs/anatomy.md`, that page's "Collatz-specific" section and heading list,
 law text and not claim content, and disclosed it; the grader ruled the

@@ -53,7 +53,7 @@ status: proved
 tier: 0
 depends_on: [L372, L375]
 created: 2026-07-30T02:15:00Z
-updated: 2026-10-03T00:58:55Z
+updated: 2026-10-07T20:36:59Z
 ---
 
 # theory/g0_cycles/L618_depth_m_collapse_identity
@@ -71,14 +71,14 @@ by explicit matching enumeration at m <= 6, the gcd law with the
 (11, 4) = 23 instance and depth-3 coprimality, the closed forms and
 the W2S anchor. Deterministic, stdlib only, exit 0 iff all pass.
 
-[[theory/g0_cycles/L618_depth_m_collapse_identity/size_law_addendum|size_law_addendum]]: Candidate addendum to the L618 dossier (tier 0, non-author audit
-pending): a one-page Dirichlet-only derivation of the two-sided
-growth law for the normalized depth-m cofactor K_{r,j} -- the T-form
-statement of record (factor-two bracket, c <= 4), the F-cap ledger
-form as its equivalent dual, the exact valuation law (v_2 = 0,
-v_3 = q_r [m even]), and falsifier fixtures (the m = 8 j = 11
-four-bit margin, the (14,11) wall). Independent 135-pair exact
-re-derivation GREEN, zero exceptions.
+[[theory/g0_cycles/L618_depth_m_collapse_identity/size_law_addendum|size_law_addendum]]: Candidate addendum to the L618 dossier (tier 0; its non-author audit
+returned refuted-as-stated, repairs open): a one-page Dirichlet-only
+derivation of the two-sided growth law for the normalized depth-m
+cofactor K_{r,j} -- the T-form statement of record (factor-two
+bracket, c <= 4), the F-cap ledger form as its equivalent dual, the
+exact valuation law (v_2 = 0, v_3 = q_r [m even]), and falsifier
+fixtures (the m = 8 j = 11 four-bit margin, the (14,11) wall).
+Independent 135-pair exact re-derivation GREEN, zero exceptions.
 
 [[theory/g0_cycles/L618_depth_m_collapse_identity/verification_record|verification_record]]: Non-author adversarial disposition for the repaired L618 size-law
 addendum (batch subject 5, frozen on 2026-07-31) — refuted-as-stated
@@ -104,7 +104,7 @@ statement consumes [[theory/g0_cycles/L372_area1_shell/_index|L372]](iii)'s
 uniqueness sentence; all four
 mathematical clauses survived a fourth disjoint derivation route.
 Repaired by self-containment: the adjacent Wronskian and the
-cross-conductor divisor law are now proved inside the dossier (proof
+cross-conductor divisor law are proved inside the dossier (proof
 sections 1 and 4; N1 was already local), depends_on = [L372, L375],
 L337 demoted to prior-occurrence lineage throughout. Keeper harness:
 evidence/verify/ (the reviewer's frozen-pin instrument — it grades

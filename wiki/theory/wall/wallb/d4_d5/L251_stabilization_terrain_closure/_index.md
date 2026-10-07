@@ -60,7 +60,7 @@ status: proved
 tier: 0
 depends_on: [L250]
 created: 2026-07-24T03:20:00Z
-updated: 2026-10-07T19:19:48Z
+updated: 2026-10-07T20:33:39Z
 ---
 
 # theory/wall/wallb/d4_d5/L251_stabilization_terrain_closure
@@ -184,9 +184,9 @@ conventions).
   [[research/wall/wallb/d4_d5/stabilization_terrain_closure_l251/doors/super_wieferich_fence/_index|super_wieferich_fence]]
   open: the closure's load-bearing boundary — Wieferich primes beyond the two
   known and w >= 3 sit outside the computed decisions.
-- [ ] Tier 0: author-recorded; the adversarial verification described
-  under Standing left no retained record, so a tier needs a record
-  filed on this tree.
+- [ ] Tier 1: needs a verification record filed on this tree; the
+  adversarial verification described under Standing left no retained
+  record.
 
 **Next:**
 

@@ -72,7 +72,7 @@ status: proved
 tier: 0
 depends_on: [L2, L229, L370, L575]
 created: 2026-07-29T13:37:02Z
-updated: 2026-10-07T19:17:43Z
+updated: 2026-10-07T20:26:59Z
 ---
 
 # theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve
@@ -164,7 +164,7 @@ library only; writes its recorded tables to `evidence/output/`). Exit
 including the generated class table's expected digest, row count, and
 header, the saturation fixture (all 35 words at (K,A) = (5,8) fail
 c = 1 closure and realize at c* = Delta = 13) and the twin controls
-(the 3x-1 17-cycle's rotations, x = 5, 7 at (2,3), x = 1 at (2)).
+(the 3x-1 17-cycle's rotations, x = 5, 7 at (2,3), x = 1 at (3,3)).
 
 **Standing.** Author-recorded repaired whole. The 25-unit-interval
 sentence is restricted to the exceptional progressions for which its
@@ -197,7 +197,7 @@ those paths. The re-verification report also names the mixed-rung door's
 `evidence/mixed_rung/output_independent/` and `output_kill/` folders:
 their `result.json` files are retained under the door's
 `evidence/assets/mixed_rung/independent/` and `kill/`, where the report
-now points, while each folder's `_index.md` and `SHA256SUMS.txt` were
+points, while each folder's `_index.md` and `SHA256SUMS.txt` were
 dropped on 2026-08-04 with no copy. It also names the L618 size-law
 addendum's working tree (`leads/size_law_addendum_package/`, with its
 `evidence/size_law_135/`), which was never retained in this repository:
@@ -225,8 +225,10 @@ on 2026-09-04 are re-pointed in the records at their current homes.
   `evidence/verify/report.md`): refuted-as-stated on the
   proof-method sentence (_proof.md section 3, "exhaustive log table" vs the
   actual prime-cofactor exponent certificate); repaired in place. The
-  conductor sieve's mathematics survived all attacks; part (e)'s batch
-  reading clears with L575's repair in the same batch. Keeper harness:
+  conductor sieve's mathematics survived all attacks; part (e) failed
+  because the candidate-relevance clause consumes L575 at tier 0, the
+  report's conditional reading clearing only if a separate assessment
+  excluded L575's false utility sentence. Keeper harness:
   evidence/verify/ (the reviewer's frozen-pin instrument).
 - [x] The later batch corner re-verification returned: REFUTED-AS-STATED (its
   L573 section, `evidence/verify/corner_rescope_report.md`) — "The repaired

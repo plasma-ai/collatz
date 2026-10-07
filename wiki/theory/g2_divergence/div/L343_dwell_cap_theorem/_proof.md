@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:39:02Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:20:47Z
 ---
 
 # theory/g2_divergence/div/L343_dwell_cap_theorem/_proof
@@ -111,9 +111,11 @@ every odd x in B_j:
 
 dwell_j(x) <= 2 L*(j) - 1, or dwell_j(x) = infinity,
 
-and the infinite branch occurs iff the T-orbit of x never leaves
-B_j, equivalently iff it reaches a cycle whose odd points all lie in
-B_j (an in-block cycle) without leaving B_j first.
+and the infinite branch occurs iff no odd point of the T-orbit of x
+leaves B_j, equivalently iff the orbit reaches a cycle whose odd
+points all lie in B_j (an in-block cycle) before any odd point
+leaves B_j. (Leaving is read on odd points, as in dwell_j: the even
+point (3y+1)/2 after an odd y > gamma_j lies in B_{j+1}.)
 
 *Proof.* Suppose m = dwell_j(x) is finite with m >= 2 L*(j); write
 L* = L*(j) and let x_0 = x, x_1, ..., x_{m-1} be the run's odd
@@ -127,13 +129,13 @@ dwell_j(x_i) = m - i >= L*. That exhibits m - L* + 1 >= L* + 1
 distinct odd points of B_j with dwell >= L* -- every suffix of a
 long run is itself a hover candidate at the same block -- i.e.
 N_j(L*) >= L* + 1, contradicting Lemma 7. Conversely, if
-dwell_j(x) = infinity the orbit stays forever inside the finite set
-of odd points of B_j, hence repeats a point, hence enters an
-in-block cycle; and an orbit that reaches an in-block cycle without
-leaving B_j has never left, so its dwell is infinite. (An orbit that
-exits B_j and only later falls into an in-block cycle has finite
-dwell_j; that is why the equivalence is stated for orbits that never
-leave.) QED
+dwell_j(x) = infinity the orbit's odd points stay forever inside the
+finite set of odd points of B_j, hence repeat a point, hence the
+orbit enters an in-block cycle; and an orbit that reaches an
+in-block cycle before any odd point leaves B_j never has one leave,
+so its dwell is infinite. (An orbit that exits B_j and only later
+falls into an in-block cycle has finite dwell_j; that is why the
+equivalence is stated for orbits that never leave.) QED
 
 The composition spends no new arithmetic: Lemma 6 composed with
 itself through orbit determinism. For the charter map on positive

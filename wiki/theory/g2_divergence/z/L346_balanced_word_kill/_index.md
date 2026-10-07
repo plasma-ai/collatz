@@ -58,7 +58,7 @@ status: proved
 tier: 0
 depends_on: [L260, L261, L328]
 created: 2026-07-24T07:05:00Z
-updated: 2026-10-07T16:45:33Z
+updated: 2026-10-07T20:30:43Z
 ---
 
 # theory/g2_divergence/z/L346_balanced_word_kill
@@ -185,7 +185,8 @@ exit codes plus the assertion banners.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L346 as the balanced-word kill of its z lane: the 3-specific squeeze
-closing the rotation-word stratum below the exact root s_3*]].
+closing the balanced stratum, with J7 reaching rotation words of drift
+in (0, s_3*)]].
 
 **Standing.** Proved: the two proof pages carry the complete
 arguments with exact constants, the classical imports flagged, and
@@ -194,7 +195,12 @@ empty at periodic words; Proposition U exactly false on 3n-1). The
 A-condition hypothesis travels with Proposition U in any
 restatement; J7's drift endpoint is the exact root s_3*, never its
 rounding. Recorded by its author (tier 0); awaiting independent
-verification.
+verification. On 2026-10-07 the proof page's u_1 = beta regime bound
+was corrected from 0.32943 to 0.32910, the root of
+nu s^2 + s - nu = 0 (s_3* lies below both, so J7 is unaffected), its
+J7 setting was corrected to say that c in Z + alpha Z other than alpha
+and 1 - alpha is covered by neither J6 nor J7, and its 2n citation now
+carries Alessandri-Berthé's threshold; the statement is unchanged.
 
 ## Roadmap
 

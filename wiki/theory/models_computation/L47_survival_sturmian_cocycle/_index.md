@@ -48,7 +48,7 @@ status: proved
 tier: 1
 depends_on: [L21]
 created: 2026-07-23T17:00:00Z
-updated: 2026-09-18T07:10:00Z
+updated: 2026-10-07T20:23:11Z
 ---
 
 # theory/models_computation/L47_survival_sturmian_cocycle
@@ -99,7 +99,7 @@ one index (s_{j+1} = W(j)), the zero-entropy parity schedule that
 at every certified value scale b0 <= 23683 (Theorem L, riding a
 ten-convergent certified CF ladder for log2 3)]] and that
 [[theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362 fences at tail
-level: no integral orbit tail realizes any slope-1/L3 lower mechanical
+level: no integral orbit tail realizes any slope-1/log2(3) lower mechanical
 word, at any intercept]]. The lanes ask different questions of the one
 word -- here, which residue classes its coefficient domination lets
 survive; there, whether any orbit tail realizes it as a parity word --
@@ -156,7 +156,7 @@ from-definitions checks of its own, among them the lift identity on random
 n of either sign and clause (iii) in four further rigs. Six findings, none
 a counterexample or an unproved load-bearing step: the Sturmian designation
 in (i) consumes the irrationality of log_m 2, which holds, although the
-proof's closing Remark says irrationality is unused; leg D of the evidence
+proof's closing Remark said irrationality is unused; leg D of the evidence
 certifies the census, not the bijection of (iii); `evidence/_index.md`
 lists the legs in an order the program does not run them in; the
 `depends_on` declaration over-declares (below); Step 4's induction
@@ -164,12 +164,14 @@ hypothesis is implicit; the statement does not say which word a class
 carries. The grade's PASS is the tier-1 acceptance: this card cites the
 grade (`grade.md`) and the report (`report.md`) and asserts no tier of its
 own. It applies to the statement field, [_proof.md](_proof.md) and
-`evidence/main.py` as they stood on 2026-09-18T04:19:12Z, which are the
-current text: since that date this folder has changed only in this card's tier
+`evidence/main.py` as they stood on 2026-09-18T04:19:12Z: through
+2026-10-03 this folder had changed since that date only in this card's tier
 line, `updated:` stamp and body, the `verify/` row and `updated:` stamp in
-`evidence/_index.md` and the added `evidence/verify/` record (checked on
-2026-10-03); the wording repairs the review recommends are open Roadmap items,
-each an edit to a reviewed byte disclosed here when made. This claim is
+`evidence/_index.md` and the added `evidence/verify/` record; the wording
+repairs the review recommends are Roadmap items, each an edit to a reviewed
+byte disclosed here when made. On 2026-10-07 the Finding 1 repair was made in
+[_proof.md](_proof.md): Step 1 states that log_m 2 is irrational, and the
+closing Remark is narrowed to (ii)-(iv); no other step changed. This claim is
 promoted first in the order L47, L48, L498, L497, L115: the acceptances of the
 four claims that consume it are conditioned on this claim standing at tier 1,
 are filed after it in the same landing, and each of their cards records its
@@ -212,11 +214,10 @@ for this claim in this tree.
   PASS by a grader distinct from author and reviewer; first in the order
   L47, L48, L498, L497, L115.
 - [ ] The review's non-blocking repairs, each an edit to a reviewed byte to
-  be disclosed on the standing line when made: Step 1 should state that
-  m^a = 2^j only at (0, 0) makes log_m 2 irrational, so the word is
-  Sturmian, and the closing Remark should be narrowed to (ii)-(iv)
-  (Finding 1); leg D of `evidence/main.py` could assert distinctness of the
-  2^KSEM words, and "against the actual maps" in `evidence/_index.md` and
+  be disclosed on the standing line when made (Finding 1's repair, the
+  irrationality of log_m 2 in Step 1 and the closing Remark narrowed to
+  (ii)-(iv), was made on 2026-10-07): leg D of `evidence/main.py` could
+  assert distinctness of the 2^KSEM words, and "against the actual maps" in `evidence/_index.md` and
   the docstring overstates what it discriminates (Finding 2);
   `evidence/_index.md` lists the legs in an order the program does not run
   them in, and the docstring names Python 3.13 (Finding 3); Step 4's

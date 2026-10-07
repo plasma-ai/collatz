@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:23:11Z
 ---
 
 # theory/models_computation/L47_survival_sturmian_cocycle/_proof
@@ -37,7 +37,8 @@ two-sided integer test 2^j < m^{nu_m(j)} and m^{nu_m(j) - 1} <= 2^j
 certifies nu_m(j) exactly (membership plus minimality), and the
 evidence asserts it at every level. The word s is by construction the
 first-difference sequence of j -> nu_m(j) = floor(j log_m 2) + 1,
-the characteristic Sturmian word of slope log_m 2.
+the characteristic Sturmian word of slope log_m 2: log_m 2 is
+irrational, since m^a = 2^j holds only at (a, j) = (0, 0).
 
 **Step 2 (prefix monotonicity).** Survival through level j + 1 is
 the conjunction of the level-i conditions for i <= j and the
@@ -97,8 +98,9 @@ m >= 3) and is the unique word with a_j = j, so
 g_j(j - nu_m(j)) = 1. QED.
 
 **Remark (what is deliberately not used).** Aperiodicity of s -- equivalently
-irrationality of log_m 2 -- appears nowhere above: the claim is exact
-combinatorics at every finite level. Consequences that do consume it (the growth
+irrationality of log_m 2 -- is used above only for the Sturmian designation
+in (i); the counting content of (ii)-(iv) is exact combinatorics at every
+finite level and does not use it. Consequences that do consume it (the growth
 rate of N_m as a cocycle Lyapunov quantity, the nonexistence of a single
 generating matrix) are downstream questions held by the
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|exact_rate]]

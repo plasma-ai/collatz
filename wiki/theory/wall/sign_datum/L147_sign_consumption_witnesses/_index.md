@@ -85,7 +85,7 @@ tier: 0
 depends_on:
   - L146
 created: 2026-07-23T20:30:00Z
-updated: 2026-10-07T16:45:38Z
+updated: 2026-10-07T20:26:12Z
 ---
 
 # theory/wall/sign_datum/L147_sign_consumption_witnesses
@@ -154,8 +154,8 @@ the
 door).
 
 **The refinement landscape (root parity).** The window failure (b) is
-maximally cheap -- its witness chains ride cycles or use partial
-extraction -- and the natural question is whether DISTINCT-VALUED
+cheap -- on the fiber q = 2^k + 1 its witness is the cycle-riding pair
+(1, 1) -- and the natural question is whether DISTINCT-VALUED
 chains can also violate the minus-side window. The answer splits on
 the root-parity convention, and the split is the instructive content:
 
@@ -214,8 +214,9 @@ it asserts no blindness theorem and no per-family derivability
 verdict. What would refute it: an error in the chain-law/orbit-form
 plumbing of [[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]] (P2/P3),
 with which it shares fate; the failure chains of (b) shown
-inadmissible under the tree's chain conventions (they ride cycles or
-use a partial-extraction root -- the committed schema form carries no
+inadmissible under the tree's chain conventions (at q = 2^k + 1 the
+family witness rides a cycle, and the any-root chains use a
+partial-extraction root -- the committed schema form carries no
 distinctness hypothesis, so the schema pair matches the committed
 form, and the refinement landscape above prices exactly what changes
 if a convention pins parity or distinctness); a proof that the

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T10:38:20Z
+updated: 2026-10-07T20:21:14Z
 ---
 
 # theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening
@@ -85,10 +85,12 @@ lists Rhin's six polynomial exponents 0.552418, 0.704324,
 0.447582, 0.109072, 0.038934, 0.054368 -- digit-for-digit the list printed under
 Proposition III-1.1 in Wu's thesis (and Zudilin's rescaled quadratics are the
 same polynomials: 17x^2 - 102x + 144 = 9(17z^2 - 34z + 16) under x = 3z). All
-five sources restate one and the same Proposition, and the primary text itself
-is held on the linear-forms shelf and read directly: p. 160 confirms
-inequality (7) at H >= 2 with no threshold, the effectively calculable H0
-attaching only to the asymptotic companion (8). The transcription question is
+five sources trace to one and the same Proposition (the first three restate (7);
+Wu 2003 and Zudilin reach it only through the 7.616 companion and the polynomial
+data), and the primary text itself is held on the linear-forms shelf and read
+directly: p. 160 confirms inequality (7) at H >= 2 with no threshold, the
+effectively calculable H0 attaching only to the asymptotic companion (8). The
+transcription question is
 closed against the printed original. Cautions recorded on the Zudilin card:
 the print's order is 0.704324 on (z - 1), 0.552418 on (z - 2/3), 0.447582 on
 (z - 4/3), 0.109072 on (5z - 4), 0.038934 on (17z^2 - 34z + 16) and 0.054368

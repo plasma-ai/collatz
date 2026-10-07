@@ -58,7 +58,7 @@ depends_on:
   - L330
   - L343
 created: 2026-07-27T12:52:50Z
-updated: 2026-10-07T16:44:25Z
+updated: 2026-10-07T20:20:36Z
 ---
 
 # theory/g2_divergence/L565_ks_mass_closing_composite
@@ -143,7 +143,7 @@ Lemma-ST class priority, and partition its complement by the exact integer
 test `100c(W)<=66j+100`. This is disjoint and exhaustive by trichotomy, with
 no asymptotic inference. On the low side,
 `c(W)<=C_j<=0.66j+1=O(j)` and L343(a)'s per-run cap
-`2L*(j)-1=O(j)` give O(j^2) charge per window; the filed j^-4 count
+`2L*(j)-1=O(j)` give O(j^2) charge per window; the named j^-4 count
 hypothesis makes its normalized level contribution O(j^-2). On the high
 side no pointwise chain-factor bound survives. Its exact replacement is the
 explicit weighted-count hypothesis
@@ -165,13 +165,13 @@ so these are only the two registered proxy classes. In particular the data
 neither prove nor refute either asymptotic count hypothesis. Scope of the
 forcing, two-sided (the extended census on the financing route,
 evidence/st_free_charge_financing/extended_levels): the registered
-non-dipping filter excludes nothing at any enumerable level (the operational
+non-dipping filter excludes nothing at any enumerated level (the operational
 corridor class coincides with the unfiltered class there, proven by
-exhaustive enumeration through j = 30, where the display fails at every level
-16-30 with 25-40% violation share), while the asymptotic corridor restriction
-itself is untestable by any feasible census — the census decides the display
-question on the operational class and cannot engage the corridor hypothesis
-beyond it.
+exhaustive enumeration at the even levels j = 16-30, where the display fails
+at every enumerated level with 25-40% violation share), while the asymptotic
+corridor restriction itself is untestable by any feasible census — the census
+decides the display question on the operational class and cannot engage the
+corridor hypothesis beyond it.
 
 This high-chain residue is distinct from the narrow **threshold sliver**
 `Theta_eps(j)<gap<g*(j)` recorded on the route: that threshold sliver has a

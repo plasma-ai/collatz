@@ -37,7 +37,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-27T12:52:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:21:36Z
 ---
 
 # theory/g2_divergence/L566_carry_four_gap_reduction
@@ -95,9 +95,10 @@ because 3^2 > 2^3; and the exact rational enclosure 1.5849625 <= log2 3 <
 1.5849626 reproducing the displayed seven-place truncation 0.0849625...); the
 rider obstruction, re-derived by the independent audit (for k >= 1, 3^{2k} is
 never of the form |2^A - 3^K| for nonnegative A, K -- mod 3 kills every case
-with K >= 1 or A = 0, and for K = 0 < A the residue 2^A - 1 == 7 mod 8 at
-A >= 3 against 3^{2k} == 1 mod 8, with A = 1, 2 giving 1, 3 < 9 -- and <8> has
-index 3 in <2> mod 3^{2k}, by the LTE computation ord_{3^m}(2) = 2*3^{m-1});
+with K >= 1, A = K = 0 gives 0, and for K = 0 < A the residue
+2^A - 1 == 7 mod 8 at A >= 3 against 3^{2k} == 1 mod 8, with A = 1, 2 giving
+1, 3 < 9 -- and <8> has index 3 in <2> mod 3^{2k}, by the LTE computation
+ord_{3^m}(2) = 2*3^{m-1});
 and the propositional composition itself ("if both branches are impossible,
 the face is empty" is the whole warranted composition). The rider obstruction
 proves a bridge is NEEDED; it does not supply one. No branch theorem, four-gap
@@ -142,8 +143,10 @@ on by the re-scoped statement.
   record above carries the exact findings.
 - [x] The surviving arithmetic stands with proof on this page (depth
   dichotomy, scalar displays, the rider obstruction with its mod-3/mod-8
-  plus LTE derivation); `evidence/main.py` certifies the scalar displays in
-  exact integer arithmetic.
+  plus LTE derivation); `evidence/main.py` certifies the log2 3 - 3/2 sign
+  and its seven-place truncation in exact integer arithmetic, and the
+  3/(5a^3) display rests on 5a^3 >= 20a > 3a + 3 at a >= 2, as the report
+  derives it.
 - [ ]
   [[research/g2_divergence/carry_four_gap_reduction_l566/doors/cesaro_positive_density/_index|cesaro_positive_density]]
   (G1),

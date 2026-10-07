@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:29:10Z
 ---
 
 # theory/wall/chains/L224_c2b_theorem_r6/_proof
@@ -67,7 +67,8 @@ nothing structural is re-derived at r = 6.
 - **Direction A** (L213, Theorem S+, general r): every realized
   (r, E, +1) class transports to (r, E + delta_3(r), -1) with
   equality of minima; Corollary B reduces C2'b to Direction B on
-  very-high non-bar -1 classes.
+  high -1 classes, which the confinement above narrows to very-high
+  non-bar -1 classes.
 
 What is new at r = 6 is exclusively the EXECUTED OBJECTS: the table
 (Section 1), the census (Section 2), and the closures (Section 3).
@@ -182,7 +183,7 @@ uncapped: mu_{-c}(r, E + 3^{r-1}) = mu_c(r, E) whenever (r, E, c) is
 realized.
 
 *Proof.* Direction A is L213 Theorem S+ at every r. Direction B: for
-r <= 2 there are no blocked chains at all (L213); for r <= 5 it is
+r <= 2 it is L216 Theorem D2; for r <= 5 it is
 [[theory/wall/chains/L245_direction_b_closure_r5/_index|L245]]'s assembly; for
 r = 6 it is the theorem above. By L213 Corollary B the two directions
 combine into the identity on every realized class with r <= 6. QED.

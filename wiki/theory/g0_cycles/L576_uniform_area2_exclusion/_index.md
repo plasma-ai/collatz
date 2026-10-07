@@ -40,7 +40,7 @@ statement: |
 status: open
 depends_on: [L328, L372]
 created: 2026-07-29T16:45:00Z
-updated: 2026-10-07T19:27:38Z
+updated: 2026-10-07T20:32:27Z
 ---
 
 # theory/g0_cycles/L576_uniform_area2_exclusion
@@ -119,9 +119,9 @@ boundary instance, and the finite base scan at j = 3, 4, 5; exit 0 =
 green.
 
 **Standing.** Open; the dossier standing is **candidate proof, one
-pre-adjudication audit filed, ungraded** (tier 0, author-recorded) — the
-repaired successor of a dossier refuted as stated by its
-commissioned independent audit (the first cycle, pinned on
+pre-adjudication audit filed, ungraded** (author-recorded; no tier
+while open) — the repaired successor of a dossier refuted as stated
+by its commissioned independent audit (the first cycle, pinned on
 2026-07-29), with the killing arithmetic re-verified at adjudication
 and retained in the proof's correction records. What the audit
 killed and the repair replaces: Lemma SZ's asserted 3.53/3.47/3.36/
@@ -144,11 +144,13 @@ The repaired whole has since had one independent fresh-context audit,
 filed pre-adjudication (refutation-failed; harness and report retained
 at `evidence/verify/`, see the roadmap); grading and any tier motion
 remain the grader's, and no tier is asserted. A second-cycle verifier's
-verdict graded the repaired Lemma SZ's "j >= 4" header refuted-as-stated,
+verdict found the repaired Lemma SZ's "j >= 4" header refuted-as-stated,
 narrow; the header is restated to j >= 6, all that Theorem A2 consumes,
 with j = 3, 4, 5 closed by the finite scans (see the roadmap and
-[_proof.md](_proof.md)). Highest-risk surfaces for the filed audit,
-recorded by the repairing iteration: splice fidelity of the
+[_proof.md](_proof.md)). No record of that second-cycle verdict is
+retained under `evidence/verify/`, whose one report is the
+refutation-failed audit above. Highest-risk surfaces for the filed
+audit, recorded by the repairing iteration: splice fidelity of the
 repaired sections against the unchanged
 collapse/normalization/W2S/rotation sections; the general terminal
 X2''/top-pair algebra beyond the
@@ -180,7 +182,7 @@ record); the L328-dependent tail; whole-statement fidelity at j = 3.
   weighed and not consumed (the bridge re-derives W2S organization
   from L372 alone, so no new audit exposure is inherited). The
   repaired whole stands at candidate proof awaiting adversarial
-  audit, tier 0.
+  audit, with no tier while open.
 - [x] Independent fresh-context adversarial audit of the REPAIRED
   dossier (the fresh-context verification whose harness and report
   are retained at `evidence/verify/`):

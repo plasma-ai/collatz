@@ -47,7 +47,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-30T07:20:00Z
-updated: 2026-10-07T19:19:26Z
+updated: 2026-10-07T20:28:05Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row
@@ -118,8 +118,8 @@ word.  This row supplies only the numerical substitution
 n=r=2W+1,\qquad
 \log B_W=(6(2W+1))^{3(2W+1)}(2W+2).
 \]
-Those three corpus-side obligations are discharged on L612 rather than
-hidden in the import.
+Those three corpus-side obligations are taken up on L612, which cites
+them from L580(b)'s bridge identity, rather than hidden in the import.
 
 ## Sources and provenance
 
@@ -173,13 +173,15 @@ contradicts coefficient-uniformity at fixed \((n,r)\), which is what this
 row imports.  A later Amoroso–Viada sharpening is named in L580's source
 lead but is not imported or used here because its primary source is not
 pinned on this row.  The pinned carrier also records, on its page 2,
-Rémond's sharper special case (\(n\ge3\)): at most
+Rémond's special case (\(n\ge3\)): at most
 \(2^{n^{4n^2}(r+1)}\) nondegenerate solutions, by a Vojta–Faltings
 method rather than the quantitative Subspace Theorem.  It applies at
-this row's consumer parameters \(n=r=2W+1\ge3\) and would replace
-\(B_W\) by a smaller constant.  It is named, not imported: its primary
-source (Rémond) is not pinned on this row, and the named-substitute pin
-is owed before any consumer switches to it.
+this row's consumer parameters \(n=r=2W+1\ge3\) but does not improve
+\(B_W\): its exponent \(n^{4n^2}(r+1)\log 2\) exceeds the ESS exponent
+\((6n)^{3n}(r+1)\) at every \(n\ge3\) (at \(W=1\), about
+\(4.2\cdot10^{17}\) against \(4\cdot18^9\approx7.9\cdot10^{11}\)).  It is
+named, not imported: its primary source (Rémond) is not pinned on this
+row.
 
 The walled
 [[research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|L5
@@ -283,6 +285,11 @@ evidence line, with no orphan claims.
 The source bytes and finite specializations are checked; the published
 theorem is consumed as published and has not been independently proved
 in this corpus.
+
+Correction (2026-10-07): the scope section formerly called Rémond's
+carried bound sharper and said it would replace \(B_W\) by a smaller
+constant; its exponent exceeds the ESS exponent at every \(n\ge3\), so it
+does not, and the statement field is unaffected.
 
 ## Roadmap
 

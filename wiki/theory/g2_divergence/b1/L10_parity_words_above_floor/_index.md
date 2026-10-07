@@ -71,7 +71,7 @@ status: proved
 tier: 1
 depends_on: [L9]
 created: 2026-07-23T20:20:00Z
-updated: 2026-09-18T08:15:52Z
+updated: 2026-10-07T20:26:14Z
 ---
 
 # theory/g2_divergence/b1/L10_parity_words_above_floor
@@ -162,9 +162,9 @@ joint local system is exactly one class mod 2^{n(w)} and nothing more]];
 exactly a length-k parity word plus an endpoint class mod 2^d, with at
 most one sporadic member per scale past the budget]]; and
 [[theory/g2_divergence/L543_depth_mantissa_factorization/_index|L543's clauses
-(d)/(e) (tier 0, warrant outside the tree) state it for Syracuse words
-in the DEEP supply chain -- one realizer class mod 2^{E+l} per word and
-arrival class]].
+(d)/(e) (tier 0) state it for Syracuse words with an arrival class
+mod 2^l -- one realizer class mod 2^{E+l} per word and arrival
+class]].
 
 **Cousin calibration.** The machinery is cousin-safe (it asserts
 constraints, never emptiness), and the calibration is mandatory reading
@@ -232,8 +232,8 @@ the one premise, L9, standing at tier at least 1 without a stale mark at
 integration: the B-specific sentences of (c) and (d) consume L9(b) and
 L9(c), while (a), (a'), (b), the finite-k display of (c) and the
 conditional parts of (d) consume no premise. As of 2026-09-18 L9 read
-tier 0, so the assertion was not then in effect. L9 now stands at tier 1
-on its own record of the same subject revision
+tier 0, so the assertion was not then in effect. L9 stands at tier 1
+on its own record, a review of L9 as of the same date
 (`wiki/theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review/`),
 promoted first at the landing that filed both records, and this
 acceptance took effect second, as the grade directs. The condition
@@ -242,10 +242,13 @@ cites the grade and asserts no tier of its own. The `statement:` field,
 [_proof.md](_proof.md) and `evidence/main.py` are the reviewed text,
 byte-identical to their text of 2026-09-18 (and still so on 2026-10-03);
 this card and the evidence index differ from that text only in the prose,
-fields and generated rows that record the filing. The grade's
-non-blocking author repairs (a citation label in the proof, a docstring
-in `evidence/main.py`, an optional domain restatement in (d)) are unmade
-and listed in the Roadmap. An earlier fresh-context refutation review,
+fields and generated rows that record the filing. On 2026-10-07 two
+mechanical corrections were made in [_proof.md](_proof.md), changing no
+step: the citation "L9(0)(i)" reads "L9(0)", the grade's citation-label
+repair, and Remark 2's integer inequality "111 > 102" reads "105 > 102",
+the comparison the Cap 2 witness uses. The grade's other non-blocking
+author repairs (a docstring in `evidence/main.py`, an optional domain
+restatement in (d)) are unmade and listed in the Roadmap. An earlier fresh-context refutation review,
 described on this card before the filing (the finite-k window
 instantiated on real orbit segments across three floors, adversarially
 tight Cap-2 packings, realization stress past the evidence's word-length
@@ -281,11 +284,12 @@ door, whose re-aimed invariant is stated in this claim's language.
   and verdict, graded PASS by a separate grader, filed as
   `evidence/verify/refutation_review/`, with the grade's condition
   on L9's standing met by L9's own record, promoted first.
-- [ ] Non-blocking repairs the grade names, none needed for the tier: write
-  "L9(0)" for "L9(0)(i)" in [_proof.md](_proof.md), since L9's clause (0)
-  has no sub-item (i); soften `evidence/main.py`'s docstring item 3 to what
-  leg 3 computes (four members of the located class and one excluded
-  neighbor, not "nothing else"); optionally restate "on Z_{>=1}" inside
-  clause (d), a statement edit and so a new frozen statement. Each
-  post-dates the reviewed revision, and Standing must then say how the text
-  differs from it.
+- [x] The grade's citation-label repair: [_proof.md](_proof.md) writes
+  "L9(0)" for "L9(0)(i)", since L9's clause (0) has no sub-item (i);
+  Standing records the change.
+- [ ] Non-blocking repairs the grade names, none needed for the tier: soften
+  `evidence/main.py`'s docstring item 3 to what leg 3 computes (four
+  members of the located class and one excluded neighbor, not "nothing
+  else"); optionally restate "on Z_{>=1}" inside clause (d), a statement
+  edit and so a new frozen statement. Each post-dates the reviewed text,
+  and Standing must then say how the text differs from it.

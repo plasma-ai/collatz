@@ -33,7 +33,7 @@ tier: 0
 lean: Collatz.L92.claim
 depends_on: []
 created: 2026-07-23T12:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:30:57Z
 ---
 
 # theory/spine_potential/L92_renormalized_value_identity
@@ -167,7 +167,7 @@ direction the impossibility theorems leave live rests]].
 - [x] Proved by the self-contained argument in [_proof.md](_proof.md);
   the machine legs are green and mutation-falsifiable.
 - [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
+  paths and date, an independent fresh-context reviewer's report with
   its restatement, attacks and verdict, and a grade by a grader distinct
   from author and reviewer; the review this card describes (exact
   identity checks, band-pinch sweeps with a tripped blindness control,

@@ -37,7 +37,7 @@ status: proved
 tier: 1
 depends_on: [L328]
 created: 2026-07-23T20:40:00Z
-updated: 2026-10-07T16:44:59Z
+updated: 2026-10-07T20:24:53Z
 ---
 
 # theory/g1_tower/L376_no_u1_return_pw
@@ -154,12 +154,16 @@ caveat riding that claim's source measure rides here too. The
 two-worst-slots fact, the repaired refutation scope, the corrected
 fence-degradation ladder, and the scaling-free coverage refutation
 are stated in [coverage.md](coverage.md) as standing fact. The
-reviewed text is the current text of the statement, of
-[coverage.md](coverage.md) and of the evidence; [_proof.md](_proof.md)
-differs from the reviewed text only in section 1's list of partial
-quotients exceeding 55, completed at this landing with a_267 = 75 as
-the grade's fifth condition directs (the review's Finding 2, not
-load-bearing; the ladder constants are unchanged). Statement hygiene
+reviewed text is the current text of the statement and of the
+evidence; [_proof.md](_proof.md) and [coverage.md](coverage.md)
+differ from it only by the grade's fifth condition: the lists of
+partial quotients exceeding 55 in _proof.md section 1 and
+coverage.md section 4 are completed with a_267 = 75 (the review's
+Finding 2; the coverage.md half on 2026-10-07), and coverage.md
+section 3 labels the ~4.25e9 reach as the (N+2)-form
+return-natural slice rather than "at natural E" (Finding 4,
+2026-10-07). Neither is load-bearing, and no ladder constant or
+table value moves. Statement hygiene
 inherited from the draft of record: the X_f >= N hypothesis of the
 earlier charter form is unnecessary and dropped; E >= 1 is a
 consequence, not a hypothesis.
@@ -201,13 +205,12 @@ residual collapse and the sqrt-height cost law]].
   the reviewer's leg with its recorded output, and the grade PASS by a
   grader distinct from author and reviewer, whose acceptance took
   effect when L328 was promoted first in the same landing.
-- [ ] The grade's fifth condition on the source pages: complete
-  [coverage.md](coverage.md) section 4's exceedance list with
-  a_267 = 75 (the review's Finding 2; the [_proof.md](_proof.md) half
-  is done) and repair section 3's "at natural E" wording, where
-  4,254,465,179 is the (N+2)-form return-natural slice, not the E-form
-  natural-E reach (Finding 4); neither alters the frozen statement or
-  the grade.
+- [x] The grade's fifth condition on the source pages: the
+  exceedance lists of [_proof.md](_proof.md) section 1 and
+  [coverage.md](coverage.md) section 4 carry a_267 = 75 (the review's
+  Finding 2), and coverage.md section 3 reads 4,254,465,179 as the
+  (N+2)-form return-natural slice, not the E-form natural-E reach
+  (Finding 4); neither alters the frozen statement or the grade.
 - [x] Coverage honesty filed: the floor, not the fence, is binding —
   coverage grows as sqrt(2^F); the correction history stands as fact
   on [coverage.md](coverage.md).
@@ -217,7 +220,6 @@ residual collapse and the sqrt-height cost law]].
   and (t1) ride [[theory/g1_tower/L381_u2_collar/_index|L381]].
 
 Closed on the mathematics of this row; standing is settled by the
-filed record, with only the two [coverage.md](coverage.md) wording
-items above open. Any caveat riding L328's source measure rides here
+filed record. Any caveat riding L328's source measure rides here
 too, and the successor work lives on L377's doors and L381's
 fiber-threading residual.

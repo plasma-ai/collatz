@@ -9,7 +9,7 @@ desc: |
   the zero window feeding the wall's chained defect floor at zero
   defects; and the exact residual (R-a)/(R-b) derivations.
 created: 2026-07-24T01:05:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:31:13Z
 ---
 
 # theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_proof
@@ -130,8 +130,8 @@ the same two-case computation gives |eps_n| + |delta| < 1/(2h) for
 2 <= n <= h' - 2, and the boundary letters agree directly: W(0) =
 0 = floor((2q + 1)/(2h)) - floor(1/(2h)) = M(0) (using q < h, true
 at every subcritical rung), and W(1) = 1 = M(1) (using q/h > 1/2 as
-above, valid at every certified subcritical rung since (2,1) has
-q/h = 1/2 -- there M(1) = floor(5/4) - floor(3/4) = 1 directly).
+above, valid at every certified subcritical rung except (2,1), which
+has q/h = 1/2 -- there M(1) = floor(5/4) - floor(3/4) = 1 directly).
 This proves S2.
 
 (iii) QUADRATIC BOUND. Supercritical rung. The orbit {x_n} visits
@@ -191,11 +191,11 @@ than position h - q + i (there are q - 1 - i ones after it), so
 c_w <= 2^{h-q} sum_i 3^{q-1-i} 2^i < 2^{h-q} 3^{q-1} sum_{i>=0}
 (2/3)^i = 2^{h-q} 3^q. (c) At a supercritical rung, floor(q L3) = h
 (since h < q L3 < h + 1/q' <= h + 1), so 3^q < 2^{h+1} and
-bits(c_w) <= h - q + ceil(q L3) + 1 <= 2h - q + 1 -- uniformly over
+bits(c_w) <= h - q + ceil(q L3) = 2h - q + 1 -- uniformly over
 all rotations of the rung profile, in particular for c_max(h, q) =
 max over the h rotations. (The realized aligned-phase values are
 far inside this crude budget: bits at the two kill rungs are 88 and
-1062 against budgets 115 and 1443; see `evidence/main.py` D2.)
+1062 against budgets 116 and 1444; see `evidence/main.py` D2.)
 
 ## 3. Theorem L (canonical kill at every certified scale)
 

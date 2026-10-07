@@ -70,7 +70,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T21:10:00Z
-updated: 2026-10-07T19:18:12Z
+updated: 2026-10-07T20:33:45Z
 ---
 
 # theory/g1_tower/L305_arrival_depth_atlas_ii
@@ -101,8 +101,8 @@ deep germ(-1) arrivals. This claim is the measuring apparatus for
 that question, executed at scale: it ties the parity word to the
 depth ledger exactly (runs ARE depths, census-exact), prices
 deferral exactly (the ledger identity: every pd-free stretch of
-length g is paid for by depth 2g/3 + the carried head balance,
-under the strict-interior convention), and tags every run start
+length g is paid for by depth 2g/3 plus a third of the carried head
+balance, under the strict-interior convention), and tags every run start
 with the exact critical-density stratum of its manufacturing
 window. Its headline structural finding: on the engineered deep-top
 face, funding concentrates at block transitions (the 9/108
@@ -195,10 +195,10 @@ that the tower ledger and forge consume]].
   9/108 table row for row, the wall discrepancies). Re-execution of the
   author's own census is author evidence and warrants no tier.
 - [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
-  its restatement, attacks and verdict, and a grade by a grader distinct
-  from author and reviewer; no such review of this claim is described or
-  recorded here.
+  paths and the date they were frozen, an independent fresh-context
+  reviewer's report with its restatement, attacks and verdict, and a grade
+  by a grader distinct from author and reviewer; no such review of this
+  claim is described or recorded here.
 - [x] The ledger identity's evidentiary role calibrated: an
   anchor-independent theorem of the profile recurrence; the
   falsifiable census content is the pd set, the counts, the strata,

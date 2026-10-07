@@ -76,7 +76,7 @@ depends_on:
   - L346
   - L535
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T16:44:00Z
+updated: 2026-10-07T20:25:21Z
 ---
 
 # theory/g2_divergence/L393_exact_factorization
@@ -198,9 +198,10 @@ post-L683 reading and the scope paragraph to record that L683 with
 L325(e) and clause (a) empties both factorization cells, a contextual
 consequence that takes no tier from this row; none of those edits
 touched the statement or the proof. On 2026-10-07 the body's descriptions
-of L565 were corrected from a financing of the two bands to the
-re-scoped conditional cashing lemma its card carries; the statement and
-proof are unchanged.
+of L565 were corrected from a financing of the two bands, and the proof's
+closing pointer to it in (d) from the band-closure target, to the re-scoped
+conditional cashing lemma its card carries; the statement and the proof's
+mathematics are unchanged.
 
 **Post-L683 reading.** [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]]
 (tier 0, kernel-checked) gives the reciprocal-sum floor on every

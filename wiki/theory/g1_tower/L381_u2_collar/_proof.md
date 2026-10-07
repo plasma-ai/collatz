@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:05:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:20:36Z
 ---
 
 # theory/g1_tower/L381_u2_collar/_proof
@@ -192,7 +192,8 @@ shape as the
 homogeneous law. FC3 is its execution:
 certified per-(ratio, decade) floors D_u(O) >= 1/(kappa_eff O)
 through O <= 10^105 for all 226 non-3-smooth odd coprime ratios of
-height <= 33 (evidence check 8 re-derives the battery; quality
+height <= 33 (evidence check 8 re-derives the battery, all 226
+ratios under `--full`, for decades through O <= 10^104; quality
 numbers on [[theory/g1_tower/L381_u2_collar/collar_map|collar_map]]). The
 amplifier self-reports resonance: at u = 3^j the values
 ||q_k beta_u|| collapse to ~ j/q_{k+1} scale and no level is
@@ -245,7 +246,7 @@ sequence is a rotation orbit with one-sided, floored drift. The
 u = 1 case is L376's theorem in E-form; beyond the fence the same
 statement holds with
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]'s unfenced
-measure, 1/(360 O^{143/10}) in place of 1/(57 O).
+measure, ||O L3|| > 1/(360 O^{133/10}) in place of 1/(57 O).
 
 **THEOREM BM.** If an orbit has values -> infinity and infinitely
 many anchors carry mantissa m <= m0, then some single odd m* <= m0
@@ -344,6 +345,7 @@ harvest — the engine inequality, fiber membership of every
 above-floor u != 1 pair, zero LEMMA Q violations (check 6); LOCK's
 four legs with the fake-address teeth (check 7); the BD amplifier —
 floor-vs-scan consistency at small M, full per-(ratio, decade)
-coverage through 10^105, resonant self-report at u = 3^k (check 8);
+coverage through 10^104 (decades j <= 104), resonant self-report at
+u = 3^k (check 8);
 the equal-delta lattice by exhaustive small-cell classification
 (check 9); and the K5 benchmark bracket 47.2 bits (check 10).

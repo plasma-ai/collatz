@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:36:25Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:36:59Z
 ---
 
 # theory/g2_divergence/b1
@@ -166,8 +166,8 @@ growth -- there is an odd m in S_V such that
 N_B(x) >= (1/4)(x/(3m+1))^(9/40) for all real x >= 3m+1. The
 mod-3 bridge (S_V oddness, fertility of 3m+1, Pred(3m+1) inside
 B) chains L9's bad-set structure into L40's root-uniform
-predecessor floor. First "nonempty B forces power-law size"
-theorem; constants absolute. Proved; map: C.
+predecessor floor. The corpus's first "nonempty B forces
+power-law size" theorem; constants absolute. Proved; map: C.
 
 [[theory/g2_divergence/b1/L82_sharpened_cycle_window/_index|L82_sharpened_cycle_window/]]: L82 (sharpened cycle-pinning window, map C): every nontrivial
 C-cycle has odd-letter density in [log2/(log6 + 1/(3V)),

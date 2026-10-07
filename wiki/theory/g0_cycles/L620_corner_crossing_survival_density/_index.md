@@ -69,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L2, L369]
 created: 2026-07-31T23:24:34Z
-updated: 2026-10-07T19:24:56Z
+updated: 2026-10-07T20:36:59Z
 ---
 
 # theory/g0_cycles/L620_corner_crossing_survival_density
@@ -82,7 +82,7 @@ certified depth-nu Haar firing mass with the band population law and
 census growth constant -- plus Lemma E, the monotone bucketing whose
 rounded grid computation lower-bounds sigma_nu; its reported depth 3-20
 values are author-recorded, with no retained derivation. Candidate
-proofs awaiting adversarial audit; tier 0.
+proofs awaiting a graded adversarial audit; tier 0.
 
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/_index|evidence/]]: L620's stdlib exact-arithmetic engines. main.py checks part (A)
 exhaustively, part (B) on real cell instances, the shat_1/shat_2
@@ -93,11 +93,12 @@ checks Lemma E's reported depth-3 figure against that bracket, plus
 planted controls. bracket_check.py re-derives the certified brackets
 from part (C)'s law by direct enumeration.
 
-[[theory/g0_cycles/L620_corner_crossing_survival_density/verification_record|verification_record]]: Non-author adversarial disposition for L620 — refuted-as-stated on the
-narrow universal bounded-depth survival clause with the stated core
-surviving by name, the owner-executed whole-statement repair at the
-pinned commit, and the two examiner reports that read the repaired
-statement: a focused assessment of part (B) and a whole-statement
+[[theory/g0_cycles/L620_corner_crossing_survival_density/verification_record|verification_record]]: Non-author adversarial disposition for L620 — refuted-as-stated on
+three grounds (the universal bounded-depth threshold corollary, the
+capped sigma_1/sigma_2 rationals, the unsafe depth-3 width) with the
+stated core surviving by name, the owner-executed whole-statement
+repair filed on 2026-08-01, and the two examiner reports that read
+the repaired statement: a focused assessment of part (B) and a whole-statement
 examination with mixed scope findings and no accepted grade. No tier
 is asserted; L620 remains tier 0.
 
@@ -257,8 +258,9 @@ the record stays what it was, a no-tier focused assessment on which no
 standing rests. Parts (A)–(D) as repaired are
 proved at candidate rung; the asymptotic decay rate `0.2113` bits per
 crossing and the `4.39` bits per crossing description cost are **not**
-part of the statement — they are Monte-Carlo measurements recorded on
-the door, not claims here. `sigma_3` is asserted as the stated one-sided
+part of the statement — the first is a heuristic large-deviation reading
+and the second a Monte-Carlo measurement, both recorded on the door, not
+claims here. `sigma_3` is asserted as the stated one-sided
 bracket (exact tail allowance `5/2^51`, displayed width `3e-15`),
 computed by the direct six-fold sum and cross-validated three ways:
 against the same engine's same-caps `sigma_2` by-product, against strict
@@ -343,7 +345,7 @@ match those pages.
 **Next:**
 
 1. The exact exponential decay rate, sharpening L723's conditional upper
-   bound. The three readings currently disagree in value while agreeing
+   bound. The three readings disagree in value while agreeing
    in consequence: the variational bound gives `0.2113` bits per crossing
    (heuristic), Monte Carlo `0.3362` (measured), the bucketed DP `0.4724`
    (an author-recorded reading whose derivation is not retained). All lie

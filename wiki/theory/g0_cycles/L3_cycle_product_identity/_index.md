@@ -31,7 +31,7 @@ depends_on:
   - L1
   - L2
 created: 2026-07-23T16:35:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:19:37Z
 ---
 
 # theory/g0_cycles/L3_cycle_product_identity
@@ -89,8 +89,9 @@ stated. Recorded deliberately: the convergent window (iv) is the
 entry-level form of the mechanism, not the frontier.
 
 **Calibration against the frontier.** The self-derived positive-cycle
-bound (ii) reproduces the
-shape of Hercher's m-independent bound (his Theorem 27, 2023: delta <
+bound (ii), in its approximation form (iii), reproduces the
+shape of Hercher's m-independent bound (his Theorem 27, page 19 of arXiv v3,
+2023: delta <
 (K+L)/K < delta + (3/4) * 1/(3 X_0 log 2), with his delta = log_2 3, his
 (K+L)/K our n/k, his X_0 our verification floor): the constant here is
 1/(3 x_min log 2), his is 3/4 of that with x_min replaced by the floor.
@@ -188,7 +189,8 @@ found the grader's filing conditions met and warranted tier 2 while that
 Lean subtree, the statement and Lean field, and the retained evidence as
 filed remained unchanged; the subtree has changed since and a gold keeper
 subject file was edited on 2026-10-01, so the decision no longer holds and
-tier 2 waits on a fresh non-author clean-checkout gate and a fresh decision. The exact decision preserves the disclosed independence,
+tier 2 waits on a fresh non-author clean-checkout gate and a fresh decision.
+The exact decision preserves the disclosed independence,
 role and interpretation limits. The decider was also the lifecycle
 operator, distinct from the examiner, grader and author; the decision
 discloses the shared model family with the grader. The gate checked
@@ -197,8 +199,9 @@ refusal-stamp freshness and did not rerun the full refusal suite.
 **Literature.** Consistency-only:
 [[../library/hercher_2023_no_mcycles_91/_index|the cycles shelf's Hercher card holds
 the Theorem 27 this page's frontier calibration reads]] -- the
-self-derived bound (ii) reproduces its shape and locates the 25
-percent block-structure gain; no source sits on the proof path.
+self-derived bound (ii), in its approximation form (iii), reproduces its
+shape and locates the 25 percent block-structure gain; no source sits on
+the proof path.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the foundation stratum's hinge: the product identity that

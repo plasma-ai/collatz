@@ -89,7 +89,7 @@ status: proved
 tier: 0
 depends_on: [L577, L521, L134, L29]
 created: 2026-07-29T14:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:20:42Z
 ---
 
 # theory/g1_tower/L578_clearance_financing_cap
@@ -211,7 +211,7 @@ because there it is combined with eventual positive clearance; H1 buys
 their own hypotheses hold, price the consecutive-pd window per-anchor.
 Machine-checked (with the "next anchor instead of next pd anchor" mutation
 control firing) in the
-[pd_pair_three_log_exclusion route's evidence](../L595_pd_pair_three_log_exclusion/evidence/main.py)
+[evidence of L595, the pd_pair_three_log_exclusion route's claim](../L595_pd_pair_three_log_exclusion/evidence/main.py)
 and on the map's evidence (the canonical-witness check). Negative knowledge recorded beside the caps: the
 record-drop currency is the clock (the score identity S_n − S_{n+1} =
 2(delta_n + tau_n) + 3(delta_n − delta_{n+1}) makes descent 2 per elapsed
@@ -264,5 +264,7 @@ second bound. Both facts live as bar rationale on the rank-1 door.
    ledger live as the rank-1 door's price displays (with their committed
    checks on the map's evidence), and the phi(Q)-shaped candidate is the
    [[research/g1_tower/shared_break_ledger_l428/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion
-   route]] (import-gated). Remaining composition distance is tracked
-   there and on the door.
+   route]], minted as
+   [[theory/g1_tower/L595_pd_pair_three_log_exclusion/_index|L595]] (proved,
+   tier 0, conditional on the L591 import for its u ≠ 1 face). Remaining
+   composition distance is tracked there and on the door.

@@ -36,7 +36,7 @@ status: proved
 tier: 1
 depends_on: [L12, L13]
 created: 2026-07-23T20:40:00Z
-updated: 2026-10-07T19:18:43Z
+updated: 2026-10-07T20:35:06Z
 ---
 
 # theory/g2_divergence/c1/L14_odd_children_rotation
@@ -215,8 +215,8 @@ reading: L12 proved, tier 1, no `standing: stale` mark, load-bearing for
 (R) only, in the frozen rows as of 2026-09-18T14:25:53Z (the reviewer's
 reading), in the live ledger as of 2026-09-18T19:46:23Z (the grader's) and
 at this filing, the reading the grade's first condition requires; L12's
-tier rests on its record `evidence/verify/refutation_review/` and L13's on
-`evidence/verify/refutation_review/`; L12 consumes nothing, so
+and L13's tiers each rest on the `evidence/verify/refutation_review/`
+record in their own card folders; L12 consumes nothing, so
 there is no cycle. Under the standing rules, if L12 later falls to tier 0
 for want of a retained record rather than by refutation, the acceptance
 stays in force and this card discloses L12's live standing, the grade

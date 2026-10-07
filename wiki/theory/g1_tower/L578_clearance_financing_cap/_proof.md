@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-29T14:30:41Z
+updated: 2026-10-07T20:20:42Z
 ---
 
 # Proof
@@ -60,8 +60,10 @@ is `5/c < 21` against `5/5 = 1`.
 
 **(c) The even-step budget.** On a divergent orbit the values tend to
 infinity and are pairwise distinct
-([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i): "unbounded iff
-n_k → ∞, and in that case all n_k are pairwise distinct").
+([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i): "it is
+unbounded iff n_k -> infinity in the archimedean sense, and in that case all
+n_k are pairwise distinct", stated for the charter map C; the T-orbit is a
+subsequence of the C-orbit, so both properties pass to it).
 Past a fixed index every odd value is `>= 6` (values below 6 are finitely
 many and each is visited at most once), so each odd window factor obeys
 `(3x + 1)/(3x) <= 19/18`, whence `eta~ <= O·log2(19/18)` — this is the

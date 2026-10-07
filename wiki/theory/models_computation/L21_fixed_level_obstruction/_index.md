@@ -44,7 +44,7 @@ status: proved
 tier: 1
 depends_on: [L20]
 created: 2026-07-23T16:45:00Z
-updated: 2026-09-18T13:45:00Z
+updated: 2026-10-07T20:22:45Z
 ---
 
 # theory/models_computation/L21_fixed_level_obstruction
@@ -79,7 +79,8 @@ construction but an exact property of the survivor tree. Part (ii) pins where
 descent can begin at all — only at Beatty levels floor(a log2 3) + 1, the levels
 where a power of 3 falls inside a dyadic octave — and part (iii) quantifies the
 residual per-class gap, realized already by n = 1. The counts N3(k), exact
-through k = 40, are the growth data for any future account of survivor density;
+through k = 40, are calibration data for the survivor-growth bounds of the
+sibling cluster (L497's all-k floor and L498's all-k upper bound);
 the density-1 complement itself is Terras 1976, cited as context and
 deliberately not re-derived on this page (see the
 [[research/models_computation/fixed_level_obstruction_l21/doors/survivor_density/_index|survivor_density]]
@@ -131,9 +132,9 @@ all survivor states, realized dip levels exactly the Beatty set, per-class
 threshold audit against exact orbit values, the n = 1 tight-point data, and
 mutation probes (a parent-level survival test and a shifted Beatty law are both
 caught). The whole statement survived an independent fresh-context
-refutation-charge review as of 2026-09-18 (reviewer: fresh-context
-session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** by a
-separately spawned fresh-context grader (Claude Fable 5.1), distinct from
+refutation-charge review as of 2026-09-18 (reviewer: a fresh-context
+reviewer, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** by a
+separate fresh-context grader (Claude Fable 5.1), distinct from
 author and reviewer; the record is retained under
 [[theory/models_computation/L21_fixed_level_obstruction/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject by date and paths, the reviewer and the
@@ -223,8 +224,10 @@ proof. No Lean declaration exists for this claim in this tree.
 - [x] Machine evidence green in both modes with mutation probes; refutation
   program walled at
   [[research/models_computation/fixed_level_obstruction_l21/doors/refute_beatty_dip_law/_index|refute_beatty_dip_law]].
-- [ ] Survivor density (N3(k)/2^k -> 0) cited as classical, not derived
-  in-corpus:
+- [ ] Survivor density (N3(k)/2^k -> 0) cited here as classical, not
+  derived on this page; the sibling claim L498 derives it in-corpus with
+  an explicit geometric rate (N3(k)^65 <= R^k, R < 2^65), and the door
+  keeps only its own ballot-refinement proof shape:
   [[research/models_computation/fixed_level_obstruction_l21/doors/survivor_density/_index|survivor_density]].
 - [x] Multiplier-5 contrast recorded as data, its asymptotic claim
   proved in the sibling cluster (L493's all-k floor, L492's
@@ -233,10 +236,11 @@ proof. No Lean declaration exists for this claim in this tree.
 - [ ] No Lean declaration exists for this claim in this tree.
 
 **Next:**
-1. Open the survivor_density door: a self-contained quantified proof
-   that N3(k)/2^k -> 0 with an explicit rate, calibrated against the
-   exact counts to k = 40 (the door sketches the large-deviation /
-   ballot-refinement shape).
+1. Open the survivor_density door's remaining target: a self-contained
+   ballot-refinement proof of the decay N3(k)/2^k -> 0 with an explicit
+   rate, calibrated against the exact counts to k = 40 (an explicit
+   geometric rate is already L498's all-k bound; the door sketches the
+   large-deviation / ballot-refinement shape).
 
 ## Research
 

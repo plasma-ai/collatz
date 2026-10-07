@@ -33,7 +33,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T20:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:35:16Z
 ---
 
 # theory/g2_divergence/c2/L15_congruence_counting_class
@@ -74,10 +74,12 @@ barrier program: single-level mod-3 data certifies no polynomial growth
 at all.
 
 The claim is stated for T_eps; it reaches the charter map C with no
-bridge lemma, because a C-orbit reaches b iff the corresponding T-orbit
-does (T is the odd-step shortcut of C, and the two orbits pass through
-the same odd values interleaved with halvings), so tree_{+1}(b) is one
-set shared by both conventions.
+bridge lemma, because the T-orbit of n is the C-orbit of n with each
+value 3m + 1 after an odd m skipped (T(m) = C(C(m)) at odd m). So
+tree_{+1}(b) is contained in the C-tree of b, and every lower bound here
+holds for the C-tree; the two sets coincide unless b == 4 (mod 6), where
+the C-tree also holds (b - 1)/3 and its ancestors (at b = 4, the points
+1 and 2).
 
 **The axioms (interface form).** The class consists of all consequences
 of the following level-k data and nothing else: (i) even edges
@@ -162,7 +164,11 @@ ladder itself lives behind
 [[research/g2_divergence/c2/congruence_counting_class_l15/doors/raise_the_certified_ladder/_index|the
 raise-the-certified-ladder door]]: push k and the search caps, chase the sup
 question sup_k gamma*_k = 1. No record of that review (revision, scope, verdict,
-grade) is retained under `evidence/verify/`, so it confers no tier.
+grade) is retained under `evidence/verify/`, so it confers no tier. On
+2026-10-07 the Significance note on the charter map was corrected (the
+T-tree and C-tree of b coincide only for b != 4 (mod 6); the T-tree is
+always contained in the C-tree), and the proof's Krasikov-Lagarias comparison was
+corrected (their x^0.84 is Theorem 6.1 at k = 11, not at level 3^9).
 
 ## Roadmap
 

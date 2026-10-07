@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:30:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:33:45Z
 ---
 
 # theory/wall/foundations/L65_shadow_episode_structure/_proof
@@ -92,11 +92,11 @@ exactly. Hence n_k <= 4^{a(k)} 2^{-e(k)} n_0, and n_k >= 1 gives
 2^{e(k)} <= 4^{a(k)} n_0, exact at every k. Taking log_2 and
 substituting a(k) = k - e(k): e(k) <= 2(k - e(k)) + log_2 n_0, i.e.
 3 e(k) <= 2k + log_2 n_0, i.e. e(k) <= (2/3)k + (log_2 n_0)/3.
-(This de-logarithmed density chain is the elementary instance of the
-L31 window bounds; it is re-proved inline to keep the page
-self-contained.) Chaining the two displays proves (ii). The raw-sum
-corollary adds 2 e(w_i) <= 2E per episode: sum_i d_i <=
-e(k) + 2Em. QED (ii).
+(This de-logarithmed density chain is the elementary instance of
+L31's prefix floor (iii)(b), liminf a(k)/k >= 1/3; it is re-proved
+inline to keep the page self-contained.) Chaining the two displays
+proves (ii). The raw-sum corollary adds 2 e(w_i) <= 2E per episode:
+sum_i d_i <= e(k) + 2Em. QED (ii).
 
 ## (ii') Depth bridge
 

@@ -56,7 +56,7 @@ status: proved
 tier: 0
 depends_on: [L328, L376]
 created: 2026-07-23T23:00:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:20:36Z
 ---
 
 # theory/g1_tower/L381_u2_collar
@@ -161,7 +161,14 @@ re-derived by the evidence here. The claim consumes
 ladder of L3, the fence data a_j <= 55 through level 217, and the
 beta = 0 instance) and cites
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] for the
-unfenced comparison beyond q_217 only; nothing else is consumed.
+unfenced comparison beyond q_217 only; outside the statement, the
+auxiliary plank LEMMA G+1 reads
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]'s THEOREM U
+at v = 1 (_proof sec 7.5). Nothing else is consumed. The retained BD
+battery (evidence check 8) certifies floors for O <= 10^104 (decades
+j <= 104), one decade short of the O <= 10^105 that FC3 states
+(recorded 2026-10-07); the statement's range is left unchanged
+pending adjudication.
 
 THE FIBER-THREADING RESIDUAL — G1's primary open object, minted
 here. What the collar does not price: an orbit escaping through
@@ -170,7 +177,7 @@ exceptional scales — pairs whose (O, u) lies on EXC(beta_u) (at most
 one scale per CF level per ratio), together with the inherited
 above-hyperbola escape (O E >= 2^F ln2/57) and the range O >= q_217.
 Realized above-floor single hops are automatic fiber points by
-COROLLARY R's chain, and the +1's own coprimality (gcd(m, 3^v m + 1)
+COROLLARY R's chain, and the +1's own coprimality (gcd(m, 3^d m + 1)
 = 1) pushes every single-hop pair to maximal ratio height — so the
 fiber is inhabited by forced algebra, and no approximation statement
 alone can close the face. What closes it, if anything, is an
@@ -211,7 +218,7 @@ reduction target the funnel leaves standing]].
   determinism regime, and the BD floors through 10^105; evidence green
   (20 checks).
 - [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
-  revision and paths, an independent fresh-context reviewer's report with its
+  paths and the examination date, an independent fresh-context reviewer's report with its
   restatement, attacks and verdict, and a grade by a grader distinct from author
   and reviewer; the earlier passes this card recounts as history left none.
 - [x] The three-log comparator is replaced below the fence: the

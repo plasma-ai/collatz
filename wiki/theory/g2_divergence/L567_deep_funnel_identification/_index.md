@@ -37,7 +37,7 @@ depends_on:
   - L548
   - L568
 created: 2026-07-27T12:52:50Z
-updated: 2026-10-07T16:45:33Z
+updated: 2026-10-07T20:26:45Z
 ---
 
 # theory/g2_divergence/L567_deep_funnel_identification
@@ -63,10 +63,10 @@ it is the
 [[research/g2_divergence/deep_funnel_identification_l567/doors/identity_weld/_index|identity_weld]]
 door.
 
-**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
-L567 as the funnel identification of its CARRY program: the DEEP
-residual, the 3-adic kernel gap, and the coset-minimum target
-witnessed as one object from three directions]].
+**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter files
+L567, the deep-funnel identification, behind the CARRY face's
+conditional branch template L566, beside the coset-minimum
+reduction L568]].
 
 **Standing (refuted as stated; re-scoped in place).** Recorded by its author;
 tier 0. The row's original statement was **refuted as stated** by independent
@@ -74,10 +74,10 @@ batch fresh-context verification charged to refute it, whose report of
 record is committed at this claim's
 `evidence/verify/report.md`, with its
 runnable harness beside it at
-`evidence/verify/harness/`. The statement now
+`evidence/verify/harness/`. The statement
 carried is the re-scoped warranted clause set: the depth-mantissa identity,
 the conductor/subgroup obstruction, and the conditional transfer. The original
-statement is superseded -- retained in git and paraphrased, with its
+statement is superseded -- paraphrased, with its
 "ONE object" clause quoted, in the report's restatement and strongest-attack
 sections -- and, per the L416--L419 precedent, a superseded statement
 stays citable, never relied on. What survives, warranted: the depth-mantissa
@@ -135,10 +135,10 @@ kill(DIV).
 - [x] Refuted as stated by batch fresh-context verification and
   re-scoped in place onto the warranted clause set; the defect record above
   carries the exact findings.
-- [x] The surviving arithmetic stands with proof on this page: the
-  depth-mantissa identity and the conductor/subgroup obstruction (the latter
-  shared with [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s
-  rider record).
+- [x] The surviving arithmetic stands with proof: the depth-mantissa
+  identity on this page, and the conductor/subgroup obstruction on
+  [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s
+  rider record.
 - [ ]
   [[research/g2_divergence/deep_funnel_identification_l567/doors/identity_weld/_index|identity_weld]]
   -- the transfer's hypotheses (i)--(iii) as one obligation: a bidirectional

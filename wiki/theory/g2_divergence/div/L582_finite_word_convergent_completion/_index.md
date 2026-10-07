@@ -5,9 +5,10 @@ desc: |
   parity word has an honest positive-integer completion to a power
   of two -- the realizer is exact, (2^E - c_u)/3^O with E solving a
   primitive-root congruence -- so every finite pd/reset/tame
-  transcript occurs on convergent orbits. Upgrades the door's
-  19/19 realizability probe to an all-words theorem; the brick
-  under the transport-depletion verdict. Map: T, shortcut clock.
+  transcript occurs on convergent orbits. Upgrades the
+  forced_window_reduction route's 19/19 realizability probe to an
+  all-words theorem; the brick under the transport-depletion
+  verdict. Map: T, shortcut clock.
 tags: []
 sources: []
 id: L582
@@ -40,7 +41,7 @@ lean: Collatz.L582.claim
 depends_on:
   - L260
 created: 2026-07-29T21:15:00Z
-updated: 2026-10-07T19:24:56Z
+updated: 2026-10-07T20:26:40Z
 ---
 
 # theory/g2_divergence/div/L582_finite_word_convergent_completion
@@ -80,13 +81,13 @@ route's Obstruction 3 (its 19/19 realizability probe) to an exhaustive
 statement.
 
 **Novelty, honestly.** No novelty is claimed. The parity-vector
-bijection is folklore (L260's own honesty clause records this); the
-primitive-root fact is classical; the completion-to-a-power-of-two
-construction is elementary and plausibly folklore in the 3x+1
-literature (Terras/Everett parity-vector results, Lagarias's surveys).
-The survey debt rides the roadmap below and is paid before any novelty
-language. What is corpus-new is only the exhaustive form replacing the
-recorded probe.
+bijection is folklore (L260's own WHAT IS NOT CLAIMED clause (4)
+records this); the primitive-root fact is classical; the
+completion-to-a-power-of-two construction is elementary and plausibly
+folklore in the 3x+1 literature (Terras/Everett parity-vector
+results, Lagarias's surveys). The survey debt rides the roadmap below
+and is paid before any novelty language. What is corpus-new is only
+the exhaustive form replacing the recorded probe.
 
 **Dependency roles.**
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260(T1) is cited by the

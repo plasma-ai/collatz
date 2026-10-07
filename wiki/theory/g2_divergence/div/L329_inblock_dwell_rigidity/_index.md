@@ -78,7 +78,7 @@ tier: 1
 depends_on:
   - L325
 created: 2026-07-23T23:30:00Z
-updated: 2026-09-18T11:30:00Z
+updated: 2026-10-07T20:21:18Z
 ---
 
 # theory/g2_divergence/div/L329_inblock_dwell_rigidity
@@ -153,7 +153,7 @@ delta(L_0) is per-block density, and the (d) fence is part of the
 statement. No individual dwell cap: (e) bounds hover COUNT, not
 hover dwell, and (f) proves no word-level cap exists. No claim about
 which words integers realize: the exhaustive small-scale dwell census
-(evidence check 8) is a FENCE DATUM -- per-block max dwell tracks
+(evidence check 10) is a FENCE DATUM -- per-block max dwell tracks
 L*(j) from just below (j = 12..16: max dwell 8, 8, 9, 10, 11 against
 L*(j) = 10, 11, 11, 12, 13) and never crosses it in range -- never
 evidence of a cap.

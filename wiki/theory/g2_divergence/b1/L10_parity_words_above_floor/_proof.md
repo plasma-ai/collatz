@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:26:14Z
 ---
 
 # theory/g2_divergence/b1/L10_parity_words_above_floor/_proof
@@ -40,7 +40,7 @@ subshift; no infinite-word realization is asserted.
 **Proof.** (1) If n_j is odd then n_{j+1} = 3 n_j + 1 is even (odd
 times odd plus one). So a 1 in the word is always followed by a 0.
 
-(2) By the orbit interleaving of L9(0)(i): an odd T-step at value m
+(2) By the orbit interleaving of L9(0): an odd T-step at value m
 appears in the C-orbit as the two steps m (odd), 3m + 1 (even) --
 word contribution "10" -- while an even T-step appears as the single
 even C-step "0". Reading the whole orbit gives the per-orbit
@@ -247,7 +247,7 @@ re-derived here.
    log(1 + x) <= x and one integral comparison; every numeric
    constant in the claims is an exact expression, and every
    load-bearing comparison reduces to an integer inequality (8 > 6,
-   8 < 10, 111 > 102, e < 3, 2^e vs 3^a).
+   8 < 10, 105 > 102, e < 3, 2^e vs 3^a).
 3. The finite verification enters only as the floor V through L9(b).
 4. The refuted infinite-realization wording of (a) is recorded on the
    claim page (statement repairs); no proof step here ever used the

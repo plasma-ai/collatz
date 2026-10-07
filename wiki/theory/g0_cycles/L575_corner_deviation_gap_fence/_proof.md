@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-29T13:37:02Z
+updated: 2026-10-07T20:26:45Z
 ---
 
 # theory/g0_cycles/L575_corner_deviation_gap_fence/_proof
@@ -97,7 +97,8 @@ cell translation applies.
 - **s_2 given s_1 = t:** from step 2,
   2^{s_2 - t} <= x_{t+1} + 1 <= (3^t (X*+1) + 2^t)/2^{t+1}, i.e.
   2^{s_2 + 1} <= 3^t (X*+1) + 2^t. The cap is maximized at t = 26
-  among t <= 26, where it equals 114 (3^26 * 2^73 + 2^25 < 2^115);
+  among t <= 26, where it equals 114
+  (2^115 <= 3^26 (X*+1) + 2^26 < 2^116);
   over all t <= 72 it is maximized at t = 72, where it equals 186.
   Reaching s_2 >= 150 needs 2^{151} <= 3^t (X*+1) + 2^t, i.e.
   t >= 49.
@@ -143,5 +144,5 @@ Witness (evidence leg 2): n = 3, s = 6, m = 5 -- the true element is
 1, the "bound" is 940/1024. At the corner the iterated form yields
 h <= 137 and 325992 relevant triples: an under-cap that would claim
 vacuity the tree has not proved. The closed form of step 3 is the
-rigorous one; its caps (114 / 190 / 49 / 138 / 328389) are the
+rigorous one; its caps (114 / 186 / 49 / 138 / 328389) are the
 constants of record.

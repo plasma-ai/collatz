@@ -32,7 +32,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T12:04:02Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:32:49Z
 ---
 
 # theory/spine_potential/L37_vt_transition_structure
@@ -69,9 +69,12 @@ pinned mod 2^{t'+1} only (the class fixes n at depth v+t'+1, the image at
 depth t'+1), which is the class-refinement pressure that defeats
 fixed-modulus rules elsewhere in the area.
 
-**Map scope is part of the claim.** (i) is map-free; (iv) and (v) hold for any
-odd a, b; (ii) -- the exact spine -- holds precisely for the maps with
-a - b = 2; (iii) is specific to (3,1). The converse half of (ii) means cousin
+**Map scope is part of the claim.** (i) is map-free; (iv) and the counts and
+densities of (v) hold for any odd a, b; (v)'s partition of the positive odds
+needs an + b > 0 there (a + b > 0 with a > 0, as for (3,1), (3,-1) and
+(5,1)), and its negative-side exception set is computed for (3,1); (ii) --
+the exact spine -- holds precisely for the maps with a - b = 2; (iii) is
+specific to (3,1). The converse half of (ii) means cousin
 maps (any a - b != 2) have no constant t-drop: arguments about cousins must
 compute their own symbol dynamics, never transfer the spine (see the
 [[research/spine_potential/vt_transition_structure_l37/doors/general_map_transfer/_index|general

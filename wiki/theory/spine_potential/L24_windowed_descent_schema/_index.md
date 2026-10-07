@@ -20,7 +20,7 @@ tier: 1
 lean: Collatz.L24.claim
 depends_on: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-09-18T11:30:00Z
+updated: 2026-10-07T20:31:40Z
 ---
 
 # theory/spine_potential/L24_windowed_descent_schema
@@ -129,9 +129,10 @@ this claim for its certificate-transfer corollary, its acceptance is
 conditioned on this claim standing at tier at least 1 with no stale mark, it
 is filed after this claim in the same landing, and its card records the second
 place. The declaration named in the `lean:` field, `Collatz.L24.claim`, exists
-in the Lean corpus (statement in the claim folder's `Statement.lean` with
-named part defs, proof by the minimal-counterexample argument in `Proof.lean`,
-statement-fidelity pins in `Fidelity.lean`) and passes the axiom audit
+in the Lean corpus (statement in `Statement.lean` of the Lean folder
+`lean/Collatz/SpinePotential/L24_WindowedDescentSchema/` with named part defs,
+proof by the minimal-counterexample argument in `Proof.lean`, statement-fidelity
+pins in `Fidelity.lean`) and passes the axiom audit
 (propext, Classical.choice, Quot.sound; no sorry, no native_decide); it is
 written to render the whole statement, but the review did not audit it (no
 Lean file was in the reviewer's read set) and no independent whole-statement

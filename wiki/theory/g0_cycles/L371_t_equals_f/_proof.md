@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:54:42Z
-updated: 2026-07-23T17:54:42Z
+updated: 2026-10-07T20:21:55Z
 ---
 
 # Proof of L371 (T = F identity package)
@@ -233,7 +233,7 @@ for all p and all q >= 1, this integerizes to
 
     2^{10(K-2)} <= 360^{10} K^{133},
 
-whose failure set is exactly 3 <= K <= 98: crossover K* = 99. The K <= 10^5
+whose failure set is exactly 1 <= K <= 98: crossover K* = 99. The K <= 10^5
 sweep covers the finite set with three orders of margin, so the
 classification is complete for all K. (Redundant closures of the same tail
 exist via Ellison's 1970/71 lower bound and via a best-approximation
@@ -344,7 +344,8 @@ floor.
 
 Sections 1-5, 7, 8, 9 and the R1-R4 reductions with the K <= 10^5 sweep are
 elementary, self-contained, and machine-checked in exact arithmetic
-(`evidence/main.py`); they consume no other claim. The all-K tail of
+(`evidence/main.py`); they consume no other claim beyond L2's cycle
+equation (section 1). The all-K tail of
 section 6 consumes the L328 irrationality measure (out-of-area; the
 crossover arithmetic is re-verified exactly in the evidence). The realized
 cycles quoted in section 4 are re-simulated, not imported. Nothing here

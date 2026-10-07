@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:10:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:26:12Z
 ---
 
 # theory/wall/wallb/d1/L265_run_ledger/_proof
@@ -90,12 +90,12 @@ slope is 306/485 - 39168/62539 = 140454/30331415 > 0. The floor 41 is
 load-bearing for this pricing: the analogous certificate at the next
 odd value below fails (118^256 > 2^3 117^256, i.e.
 log2(1 + 1/(3*39)) > 3/256), and with it the assembled chain constant
-— an overclaimed version of RL3a without the floor would be false as
-stated.
+— this chain does not deliver RL3a at the wall 39168/62539 without the
+floor.
 
 ## Theorem RL3a (anchored discrepancy kill, tail form)
 
-Setting: (x_k) a divergent T-orbit (unbounded = divergent, L29(1)
+Setting: (x_k) a divergent T-orbit (unbounded = divergent, L29(i)
 consumed in T-orbit form), s0 past its last point < 41, s* the
 min-Phi pd time >= s0 (exists unconditionally, M3). Fix rational
 alpha < 39168/62539 and D >= 1; suppose toward a contradiction that
@@ -128,8 +128,8 @@ the parity word on [s*, infinity) is (alpha, D)-upper-capped.
 5. The left side of AF(i) is at most 15 CAP (v(x_k) <= CAP by step 1,
    v(x_{s*}) >= 0). Taking a pd time with n > N*(alpha, D) :=
    (15 CAP + 24 D K_up) / (24 (1 - alpha K_up)) — one exists by
-   step 2 — makes the right side exceed 15 CAP: 15 CAP > 15 CAP,
-   contradiction. QED.
+   step 2 — makes the right side exceed 15 CAP, so 15 CAP >= left
+   side >= right side > 15 CAP, a contradiction. QED.
 
 The headline crossings evaluate exactly:
 N*(62/100, 1) = 120612050/374129 (~322) and

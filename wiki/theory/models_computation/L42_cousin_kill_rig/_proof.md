@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:31:40Z
 ---
 
 # theory/models_computation/L42_cousin_kill_rig/_proof
@@ -128,7 +128,8 @@ additive constant. QED.
 Within the schema c -> a^p on De Mol's wiring, an odd input n lands
 on (p n + p - 2)/2: multiplier and additive constant are coupled
 through p, so p = 3 forces the constant +1, and no choice of
-production lengths reaches -1. The pivot flip breaks the coupling by
+production length reaches 3n - 1 (the constant -1 arises only at
+p = 1, with multiplier 1). The pivot flip breaks the coupling by
 exchanging which parity class runs the 3x phase — in D the odd-n
 segment grows (a^n -> a^((3n+1)/2)) and the even-n segment halves; in
 D' the even-length segment (i) grows and the odd-length segment (ii)

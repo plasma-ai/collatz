@@ -55,7 +55,7 @@ status: proved
 tier: 0
 depends_on: [L15, L16, L88]
 created: 2026-07-23T21:00:00Z
-updated: 2026-10-07T19:18:41Z
+updated: 2026-10-07T20:30:57Z
 ---
 
 # theory/g2_divergence/realization/L89_level2_density_barrier
@@ -207,7 +207,7 @@ as reviewer legs, without a report or grade, so they confer no tier.
   [[research/g2_divergence/realization/shunt_ray_realization_l88/doors/stationary_value_equality/_index|L88's
   stationary-value-equality door]].
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths, verdict) and
+  verification contract, with its report (subject paths and date, verdict) and
   a distinct grader's grade retained under `evidence/verify/`; the reviewer
   harness retained there is a leg, not a report.
 

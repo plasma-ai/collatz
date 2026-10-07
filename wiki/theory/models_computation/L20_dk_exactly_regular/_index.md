@@ -38,7 +38,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T16:30:00Z
-updated: 2026-09-18T11:30:00Z
+updated: 2026-10-07T20:31:13Z
 ---
 
 # theory/models_computation/L20_dk_exactly_regular
@@ -98,7 +98,7 @@ pages of this cluster
 their class and word data in this same convention.
 
 **Scope.** The statement and proof cover the step data (3, +1) only — the
-threshold trichotomy in the proof's step 2 uses rho_p >= 0, which is specific to
+threshold trichotomy in the proof's Step 1 uses rho_p >= 0, which is specific to
 b = +1. The general-(m, b) threshold form (rays for b > 0, finite pieces at
 negative denominators for b = -1) is a separate claim,
 [[theory/models_computation/L129_dk_machine_rederivation/_index|L129]], held outside
@@ -162,7 +162,7 @@ with a pairwise distinguishability certificate, and reran the author
 evidence, the reviewer's legs and the retained harness. Eight findings, none
 a counterexample or an unproved load-bearing step: the proof's Step 0 Terras
 sentence says v_0 where v_j is meant and calls 3^a 2^j odd (F1); the Scope
-paragraph above places the threshold trichotomy in "step 2" where it is
+paragraph above placed the threshold trichotomy in "step 2" where it is
 Step 1 of the proof (F2); the statement's "every class c, M_c is 0 or 1" is
 defined only for classes with a dip level, its forced reading, and "dip
 level" and N_c are defined only in the proof (F3); the class description
@@ -176,16 +176,20 @@ grade's PASS is the tier-1 acceptance: this card cites the grade
 (`grade.md`) and the report (`report.md`) and asserts no tier of its own. It
 covers the statement field, the Conventions and Scope paragraphs,
 [_proof.md](_proof.md), `evidence/_index.md` less its `verify/` row,
-`evidence/main.py` and `evidence/util/dk_dfa.py` as they stood on 2026-09-18,
-which are the current text: since that date this folder has changed only in
-this card's tier line, `updated:` stamp and body, the `verify/` pages'
-descriptions and rows, the `verify/` row and `updated:` stamp of
-`evidence/_index.md`, the added record and the leaf-page delimiter carried
-into `_proof.md` on 2026-10-01; the wording repairs the review recommends
-(F1-F3) are an open Roadmap item, each an edit to a reviewed byte disclosed
-here when made. Dependency reading: `depends_on` is empty and the proof
-consumes no claim as a premise (L22 is a data remark and a convention
-cross-reference, L129 a scoping pointer, L21 and L69 convention
+`evidence/main.py` and `evidence/util/dk_dfa.py` as they stood on 2026-09-18.
+Since that date this folder has changed only in this card's tier line,
+`updated:` stamp and body, the `verify/` pages' descriptions and rows, the
+`verify/` row and `updated:` stamp of `evidence/_index.md`, the added record,
+the leaf-page delimiter carried into `_proof.md` on 2026-10-01, and two of the
+review's wording repairs made on 2026-10-07; apart from that delimiter the
+current text differs from the reviewed text only by these repairs: Step 0's
+Terras sentence in [_proof.md](_proof.md) reads v_j = T^j(n) mod 2 for
+v_0 = n mod 2 and says T^j(n) moves by the odd number 3^a where it called
+3^a 2^j odd (F1), and the Scope paragraph reads "Step 1" for "step 2" (F2);
+the repair to the statement field (F3) is an open Roadmap item, an edit to a
+reviewed byte disclosed here when made. Dependency reading: `depends_on` is
+empty and the proof consumes no claim as a premise (L22 is a data remark and
+a convention cross-reference, L129 a scoping pointer, L21 and L69 convention
 cross-references), so no premise's later standing can make this acceptance
 stale. An earlier fresh-context round left its second-route harness (a
 complete-DFA rebuild with a third comparator semantics and its own Moore
@@ -217,12 +221,12 @@ door. No Lean declaration exists for this claim in this tree.
   planted controls with recorded outputs, the grader's check, and the grade
   PASS by a grader distinct from author and reviewer.
 - [ ] The review's recommended wording repairs, each an edit to a reviewed
-  byte to be disclosed on the standing line when made: the proof's Step 0
-  Terras sentence should read v_j for v_0 and say the quotient T^j(n) moves
-  by the odd 3^a (F1); the Scope paragraph's "step 2" should read Step 1
-  (F2); the statement's census sentence should say "every class with a dip
-  level" and define dip level and N_c, or point to the proof for them (F3).
-  None affects the verdict.
+  byte disclosed on the standing line when made: the proof's Step 0 Terras
+  sentence reads v_j for v_0 and says the quotient T^j(n) moves by the odd
+  3^a (F1, made 2026-10-07); the Scope paragraph's "step 2" reads Step 1
+  (F2, made 2026-10-07); the statement's census sentence should say "every
+  class with a dip level" and define dip level and N_c, or point to the proof
+  for them (F3, open). None affects the verdict.
 - [x] An earlier fresh-context round rebuilt the DFA with a third comparator
   semantics and its own minimization, retained as the reviewer harness under
   `evidence/verify/`, and closed the one thin regime (deep high-part members

@@ -65,7 +65,7 @@ tier: 0
 lean: Collatz.L619.claim
 depends_on: [L2, L230, L370, L371]
 created: 2026-07-30T05:41:06Z
-updated: 2026-10-07T19:19:05Z
+updated: 2026-10-07T20:32:35Z
 ---
 
 # theory/g0_cycles/L619_corner_prefix_budget_exclusion
@@ -130,11 +130,12 @@ with no copy kept: L573's `evidence/output/base_floors.tsv`,
 `evidence/output/depth2_summary.txt` (removed 2026-09-04), L618's
 `evidence/output/_index.md` (removed 2026-08-04) and
 `evidence/output/report.json` and `python_version.txt` (removed 2026-09-04),
-and L619's `evidence/output/result.json` (removed 2026-08-04); the record names them, and no retained file answers to those paths. It also names the
+and L619's `evidence/output/result.json` (removed 2026-08-04); the record
+names them, and no retained file answers to those paths. It also names the
 mixed-rung door's `evidence/mixed_rung/output_independent/` and
 `output_kill/` folders: their `result.json` files are retained under the
 door's `evidence/assets/mixed_rung/independent/` and `kill/`, where the
-report now points, while each folder's `_index.md` and `SHA256SUMS.txt` were
+report points, while each folder's `_index.md` and `SHA256SUMS.txt` were
 dropped on 2026-08-04 with no copy. It also names the L618 size-law
 addendum's working tree (`leads/size_law_addendum_package/`, with its
 `evidence/size_law_135/`), which was never retained in this repository: the

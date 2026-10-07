@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:45:13Z
-updated: 2026-07-23T16:45:13Z
+updated: 2026-10-07T20:29:34Z
 ---
 
 # Proof of L188 (Ostrowski anchor dichotomy and support forcing)
@@ -55,9 +55,8 @@ Certified numerics: beta_1 = 2 - theta in (0.4150, 0.4151), so
 max E < 1/2; beta_0 = theta - 1 < 0.585. Hence for any eps <= 1/2,
 delta(b) < eps forces E(b) = -delta(b) exactly: E is congruent to
 -delta mod 1, and the wrap branch E = 1 - delta > 1/2 exceeds max E.
-(This is also the correct justification of the corresponding window
-step in L187's proof; "|E| < 1" alone would not exclude the wrap
-branch.)
+(L187's proof justifies its window step the same way; "|E| < 1" alone
+would not exclude the wrap branch.)
 
 ## A (even anchor excluded)
 

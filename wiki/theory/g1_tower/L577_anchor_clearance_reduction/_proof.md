@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-29T14:30:41Z
+updated: 2026-10-07T20:20:37Z
 ---
 
 # Proof
@@ -20,9 +20,10 @@ updated: 2026-07-29T14:30:41Z
 
 Fix a positive shortcut-`T` orbit `x_k = T^k(n)`, `n >= 1`, and write
 `a_k = v2(x_k + 1)` (L527's checkpoint depth) and `B_k = 3a_k − 2k`. L527's
-statement module supplies, kernel-proved, that `D3` is an attained max
-(`d3_isGreatest`) and that pd times recur beyond every index
-(`exists_isPd_iterate_ge`); those two facts are cited here, never re-derived.
+Lean modules supply, kernel-proved, that `D3` is an attained max
+(`d3_isGreatest`, in the statement module) and that pd times recur beyond
+every index (`exists_isPd_iterate_ge`, in the auxiliary proof file); those two
+facts are cited here, never re-derived.
 Since `D3(x_k) = max_{j>=k} B_j + 2k` and `3a_k = B_k + 2k`, a time is pd
 exactly when `B_k = max_{j>=k} B_j`.
 

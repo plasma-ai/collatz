@@ -32,7 +32,7 @@ tier: 1
 lean: Collatz.L26.claim
 depends_on: [L24, L25]
 created: 2026-07-23T12:20:00Z
-updated: 2026-09-18T13:40:00Z
+updated: 2026-10-07T20:31:13Z
 ---
 
 # theory/spine_potential/L26_schema_v1_reduction
@@ -79,7 +79,7 @@ stopping rules; and the precise schema definition that makes the emptiness
 theorem [[theory/spine_potential/L27_schema_v1_impossibility/_index|L27]] possible
 to state and prove at all.
 
-**The base-case bound N** carries a stall guard.** (C5) demands base cases up to
+**The base-case bound carries a stall guard.** (C5) demands base cases up to
 max(max_c N_c, floor(gmax/gmin) + 1), not merely max_c N_c. The second term is
 load-bearing: above it, Phi(n) >= n * gmin > gmax forces the discretized
 potential to be positive, and without positivity the descent transfer yields no
@@ -218,7 +218,7 @@ the review's four non-blocking repairs.
 
 - [x] Proved by the self-contained argument in [_proof.md](_proof.md).
 - [x] Tier 1: filed at `evidence/verify/refutation_review/` --
-  the subject revision and paths, the fresh-context reviewer's report with
+  the subject by date and paths, the fresh-context reviewer's report with
   its restatement, attacks and verdict refutation-failed, the reviewer's
   independent leg and planted controls, the grader's own checks, and the
   grade PASS by a grader distinct from author and reviewer, asserting tier
@@ -226,7 +226,7 @@ the review's four non-blocking repairs.
   mark.
 - [ ] Tier 2: needs a record filed under `evidence/verify/` of an
   independent whole-statement fidelity audit of `Collatz.L26.claim`
-  against the statement of record -- the subject revision and paths, the
+  against the statement of record -- the subject by date and paths, the
   reviewer's report with its verdict, a separate grader's grade, and the
   clean-checkout Lean gate run by a non-author at promotion. The filed
   review read no Lean file, and its grade declined tier 2 on that ground.

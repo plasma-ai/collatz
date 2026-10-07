@@ -115,7 +115,7 @@ depends_on:
   - L293
   - L294
 created: 2026-07-24T02:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:35:20Z
 ---
 
 # theory/wall/wallb/d1/L295_flat_return_ledger
@@ -222,8 +222,11 @@ corridor whose M = 1 cell is killed — and the wall statement names what
 any further kill must read, the nested quiet cone no committed wall
 reads]].
 
-**Standing.** Proved (see [_proof.md](_proof.md)); every displayed
-inequality, certificate, and constant is exercised by this claim
+**Standing.** Proved (see [_proof.md](_proof.md)); author-recorded
+(tier 0). The original verification named under Realized witnesses
+left no retained report, grade or promotion record (`evidence/verify/`
+holds only the second evidence route), so it confers no tier. Every
+displayed inequality, certificate, and constant is exercised by this claim
 folder's evidence in exact integer arithmetic — the certificate cone
 and its converse at every windowed battery point (both directions of
 FR0, with the boundary-tightness census), the ledger identity and

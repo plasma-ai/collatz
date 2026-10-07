@@ -67,7 +67,7 @@ depends_on:
   - L325
   - L329
 created: 2026-07-23T23:30:00Z
-updated: 2026-09-18T21:00:00Z
+updated: 2026-10-07T20:23:11Z
 ---
 
 # theory/g2_divergence/div/L330_entry_crossing_run_ledger
@@ -101,8 +101,8 @@ landing/drop pairs), and ascents never skip while descents can.
 Clause (e) spends
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]]'s
 hover count cap (consumed) to make the hover channel's death
-CONDITIONAL on a single exponent: any per-run dwell cap below
-18/25 of capacity finishes it. The criterion is
+CONDITIONAL on a single exponent: any per-run dwell cap
+2^{beta j} with beta < 18/25 finishes it. The criterion is
 widened (any beta < 1, one polylog below capacity) by the
 circle-pinning claim
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]]

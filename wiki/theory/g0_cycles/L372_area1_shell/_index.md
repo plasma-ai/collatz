@@ -64,7 +64,7 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-07-23T18:20:00Z
-updated: 2026-10-07T16:44:50Z
+updated: 2026-10-07T20:21:13Z
 ---
 
 # theory/g0_cycles/L372_area1_shell
@@ -168,7 +168,8 @@ mod 17218217 from scratch.
 Proved. Statement scope worth keeping exact: the shell theorem starts at
 j = 3 because levels j <= 2 are the |D| = 1 loophole cells (1,1), (1,2),
 (2,3) hosting the three classical cycles; the (7,11) twin 17-cycle lives
-at a non-convergent cell and its word sits at area 4, so both known
+at a non-convergent cell and its word sits at area 4 (under the fixed
+representative; 3 minimized over rotations, as flagged above), so both known
 non-loophole phenomena are consistent with -- and explained by -- the
 theorem's boundary. The EIM enters only to make "every j" a theorem: any
 finite range of j is EIM-free arithmetic on three consecutive convergent
@@ -200,7 +201,11 @@ this claim and is recorded here only as lineage. Author-recorded
 retained under `evidence/verify/`; the standing rests on the proof and
 evidence named here. On 2026-09-17 the proof's section 8 was reworded to
 strike a predecessor identifier from its reference to the earlier
-deficit ledger; the mathematics is unchanged.
+deficit ledger; the mathematics is unchanged. On 2026-10-07 the proof's
+section 6 was corrected to cite L576 as open on the ledger (it read
+"tier 0 pending independent audit") and section 8 to put the rank
+shortfall of 17218217 alone at some thirteen orders of magnitude (it
+gave the pair rank's seven); no step of the proof changed.
 
 **Literature.** The proof path consumes no shelf source (the one
 external input is L328's in-tree measure). Prospective, and labeled

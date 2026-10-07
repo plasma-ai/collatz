@@ -77,7 +77,7 @@ status: proved
 tier: 0
 depends_on: [L2, L45, L229]
 created: 2026-07-29T13:37:02Z
-updated: 2026-10-07T16:45:33Z
+updated: 2026-10-07T20:26:45Z
 ---
 
 # theory/g0_cycles/L575_corner_deviation_gap_fence
@@ -163,7 +163,7 @@ superseded iterated bound. The maintained first-deviation leg checks the
 corner-window cap used in the repaired clauses. These checks retain their
 stated scope and do not change the claim's standing.
 
-**Standing.** Author-recorded repaired whole. The cell translation now
+**Standing.** Author-recorded repaired whole. The cell translation
 states the hypothesis its valuation proof uses,
 v_2(n+1) < A; the corner specialization verifies the stronger size
 fence n+1 < 2^74 < 2^A. The predecessor's counterexample remains the
@@ -190,7 +190,7 @@ those paths. The re-verification report also names the mixed-rung door's
 `evidence/mixed_rung/output_independent/` and `output_kill/` folders:
 their `result.json` files are retained under the door's
 `evidence/assets/mixed_rung/independent/` and `kill/`, where the report
-now points, while each folder's `_index.md` and `SHA256SUMS.txt` were
+points, while each folder's `_index.md` and `SHA256SUMS.txt` were
 dropped on 2026-08-04 with no copy. It also names the L618 size-law
 addendum's working tree (`leads/size_law_addendum_package/`, with its
 `evidence/size_law_135/`), which was never retained in this repository:

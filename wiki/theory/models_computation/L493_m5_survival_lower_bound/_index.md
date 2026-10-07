@@ -32,7 +32,7 @@ status: proved
 tier: 0
 depends_on: [L47, L48]
 created: 2026-07-23T17:00:00Z
-updated: 2026-10-07T19:17:15Z
+updated: 2026-10-07T20:32:50Z
 ---
 
 # theory/models_computation/L493_m5_survival_lower_bound
@@ -70,9 +70,13 @@ faster than it can grow at jumps, because jumps are rare -- at most
 single integer inequality 2^30 < 5^13 (log_5 2 < 13/30). The
 criticality behind the census is theta_5 = log_5 2 < 1/2; the same
 mechanism provably cannot certify positive survival at m = 3 for ANY
-weight c > 0 (see the remark in [_proof.md](_proof.md)), where
-theta_3 = log_3 2 > 1/2 -- this dichotomy, not the constant, is the
-content the gap claim consumes. The all-k statement rests on a
+weight c > 0 (see the remark in [_proof.md](_proof.md)): for c > 1
+because theta_3 = log_3 2 > 1/2, and for 0 < c <= 1 because the m = 3
+upper bound
+[[theory/models_computation/L498_m3_survival_upper_bound/_index|L498]]
+blocks the certifying gate. The gap claim consumes the floor
+f(k) >= c5 > 0, not the size of c5, and reads this dichotomy as the
+mechanism behind the gap. The all-k statement rests on a
 per-level ledger, per-step weight inequalities, and the all-k
 census; the k <= 600 table enters only as the exact base point
 f(600) -- finite data feeding an all-k induction, never evidence for
@@ -99,8 +103,10 @@ range; a sub-unit weight must fail the gate).
 **Standing.** Proved (see [_proof.md](_proof.md)). Machine evidence green in
 quick and full modes; quick mode runs the full k0 = 600 pipeline (the
 statement's base point is not negotiable) and reduces only auxiliary sweep
-ranges. The constant c5 is nowhere near sharp (the true limiting fraction at
-m = 5, if it exists, is not pinned by this page); sharpening lives behind the
+ranges. The constant c5 is not sharp: the limit of f(k), which exists because f
+is non-increasing and bounded below, is not pinned by this page, and the
+verifier's deep-k estimates place it near 0.176026, about 1.6 percent above c5;
+sharpening lives behind the
 [[research/models_computation/m5_survival_lower_bound_l493/doors/c5_sharpness/_index|c5_sharpness]]
 door and is not needed by any consumer in this tree. Author-recorded (tier 0):
 the retained verification material is a reviewer harness -- the

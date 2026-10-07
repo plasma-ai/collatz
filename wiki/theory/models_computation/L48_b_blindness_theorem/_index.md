@@ -53,7 +53,7 @@ status: proved
 tier: 1
 depends_on: [L47]
 created: 2026-07-23T17:00:00Z
-updated: 2026-09-18T07:10:00Z
+updated: 2026-10-07T20:24:35Z
 ---
 
 # theory/models_computation/L48_b_blindness_theorem
@@ -221,7 +221,7 @@ k = 2..13. No Lean declaration exists for this claim in this tree.
 **Next:**
 1. Run the hidden-sign audit against any claim wearing the b-blind
    tag whose proof route is not pure L47-structure data -- the design
-   is held at threshold_layer and currently has no target.
+   is held at threshold_layer, which names no target.
 2. Map which other coefficient-layer constructions the
    negation-mirror mechanism covers (mirror_scope), keeping the
    counting-structure/certificate distinction against L143 exact.

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:50:04Z
-updated: 2026-07-24T11:50:04Z
+updated: 2026-10-07T20:23:11Z
 ---
 
 # L337: proofs
@@ -47,10 +47,10 @@ convention-sensitivity of N2 below).
     rho(uv) = 3^{|v|} rho(u) + 2^{E_u} rho(v),
     D(uv)   = 3^{|v|} D(u)   + 2^{E_u} D(v).
 
-*Proof.* Both are second components of the same monoid morphism: the
-affine going-around map of w is M_w(x) = (3^{|w|} x + rho(w))/2^{E_w},
-and M_{uv} = M_v o M_u gives the rho law by expanding the
-composition. For D, expand directly:
+*Proof.* The rho law is the translation component of a monoid
+morphism: the affine going-around map of w is
+M_w(x) = (3^{|w|} x + rho(w))/2^{E_w}, and M_{uv} = M_v o M_u gives
+the rho law by expanding the composition. For D, expand directly:
 3^{|v|}(2^{E_u} - 3^{|u|}) + 2^{E_u}(2^{E_v} - 3^{|v|})
 = 2^{E_u + E_v} - 3^{|u|+|v|}. QED.
 
@@ -89,7 +89,8 @@ give a different Wronskian — still of the form +-2^a 3^b by the tree
 rigidity proved on [[theory/g0_cycles/L375_c1_kernel/_index|L375]] (Lemma
 3), but not this closed form, and a mixed pairing (Christoffel
 against standard) is not a tree pair and need not be 2-3-smooth at
-all. The evidence exhibits all three behaviors at j = 2..7.
+all. The evidence checks the first two behaviors at j = 2..7; the
+mixed pairing is not among its legs.
 
 ## 3. N5 and N5-general: residue closed forms
 

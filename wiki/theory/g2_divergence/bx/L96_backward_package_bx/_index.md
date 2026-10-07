@@ -60,7 +60,7 @@ status: proved
 tier: 0
 depends_on: [L32, L33, L34]
 created: 2026-07-23T20:55:00Z
-updated: 2026-10-07T16:46:33Z
+updated: 2026-10-07T20:29:06Z
 ---
 
 # theory/g2_divergence/bx/L96_backward_package_bx
@@ -147,27 +147,26 @@ systematic development is the dormant door
 [[research/g2_divergence/bx/backward_package_bx_l96/doors/threshold_package/_index|threshold_package]].
 The j >= 2 mixing clause says "can fail": the natural labels fail on the
 exhibited member, and whether some exotic labeling rescues such members is open
-(recorded on the same door). Krasikov-Lagarias is cited for provenance of the
-input shapes only; no constant or mechanism of the cited work -- in particular
-the exponent 0.84 -- is used in any derivation here.
+(recorded on the same door). Krasikov-Lagarias
+([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|the
+library card]]) is cited for provenance of the input shapes only; no constant
+or mechanism of the cited work -- in particular the exponent 0.84 of its
+Theorem 6.1 -- is used in any derivation here.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L96 as the axiomatic root of its backward-explosion package: the BX
 axioms that buy real backward-tree floors beyond class-A statistics]].
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md). The statement was
-re-derived from the full package treatment and cross-checked against the
-registry-of-record row; the enumeration here adds the coherence axiom BX0
+[_proof.md](_proof.md). The statement enumerates the coherence axiom BX0
 explicitly (it is part of the package definition the compliance proofs
 use) and states the j >= 2 clause with its positive converse (single
-offset class mod 3^K gives the threshold form), both present in the
-source treatment. The dependency edges
+offset class mod 3^K gives the threshold form), both proved in
+[_proof.md](_proof.md) sections 1 and 4. The dependency edges
 [[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]],
 [[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index|L33]], and
-[[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]] likewise
-enrich the old row's bare dependency note: all three are load-bearing
-in the statement as filed, and the edges record that honestly.
+[[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]] are all
+load-bearing in the statement as filed.
 Author-recorded (tier 0): the retained evidence is the proof, the
 primary harness, and the reviewer's harness under
 [[theory/g2_divergence/bx/L96_backward_package_bx/evidence/verify/_index|evidence/verify/]]

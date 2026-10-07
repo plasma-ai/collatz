@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:28:46Z
-updated: 2026-07-23T16:28:46Z
+updated: 2026-10-07T20:31:13Z
 ---
 
 # Proof of L20 (D_k exactly regular)
@@ -41,11 +41,12 @@ cases the identity persists with a' = a + v.
 
 **Terras bijection.** The prefix of length j depends on n only
 through n mod 2^j, and the map (residue mod 2^j) -> (length-j
-prefix) is a bijection: v_0 = n mod 2 splits each class mod 2^{j}
-into its two refinements mod 2^{j+1}, and by the affine identity
-the parity of T^j(n) on a fixed class mod 2^j takes both values on
-the two sub-classes mod 2^{j+1} (the numerator 3^a n + rho moves by
-the odd number 3^a 2^j as n moves by 2^j). Write s_p for the least
+prefix) is a bijection: v_j = T^j(n) mod 2 splits each class mod
+2^{j} into its two refinements mod 2^{j+1}, and by the affine
+identity the parity of T^j(n) on a fixed class mod 2^j takes both
+values on the two sub-classes mod 2^{j+1} (as n moves by 2^j the
+numerator 3^a n + rho moves by 3^a 2^j, so T^j(n) moves by the odd
+number 3^a). Write s_p for the least
 positive representative of the class of p, so n has prefix p iff
 n = s_p (mod 2^j).
 

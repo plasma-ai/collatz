@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:10:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:21:06Z
 ---
 
 # theory/g1_tower/L379_break_rewrite_dissolved/_proof
@@ -58,7 +58,9 @@ return is a chain with m_W = m_0 (depths free at the ends).
 Consumed inequalities, cited not re-proved:
 
 - [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]] fenced measure
-  (kappa = 57): |L3 - p/q| > 1/(57 q^2) for all integers p and all
+  (kappa = 57), stated and proved as LEMMA PW in section 1 of
+  [[theory/g1_tower/L376_no_u1_return_pw/_proof|L376's proof]]:
+  |L3 - p/q| > 1/(57 q^2) for all integers p and all
   1 <= q <= Q_57 = q_217 - 1 > 10^100. Used fenced-only, Q <= 10^100.
 - [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] unfenced
   measure: |L3 - p/q| > 1/(360 q^{143/10}) for ALL p and ALL q >= 1;

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:25:21Z
 ---
 
 # theory/g2_divergence/L393_exact_factorization/_proof
@@ -139,6 +139,9 @@ the band decomposition of the corridor weld and window-count rows
 [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], and the filed
 window census [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]]);
 the decomposition is NOT re-derived here, and if the weld falls, (d)
-falls. (a)-(c) consume only filed claims and stand regardless. The
-band-closure target itself is
-[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]].
+falls. (a)-(c) consume only filed claims and stand regardless. No
+filed row asserts the band closure itself:
+[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]],
+refuted as stated and re-scoped in place, records its closing shape
+only as a conditional cashing lemma under five named financing
+hypotheses.

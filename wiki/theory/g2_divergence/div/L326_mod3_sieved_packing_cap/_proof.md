@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:21:41Z
 ---
 
 # theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_proof
@@ -74,7 +74,7 @@ i.e. P_k <= (10/9) e^{1/3} (3k-2)^{1/9}. QED (global cap)
 e < (349/250)^3 = 42508549/15625000 = 2.72054...; with the certified
 rational bracket e < 2232105163/821145600 (partial factorial sum to
 12 plus the tail bound sum_{n>=13} 1/n! < 1/(12! * 12); the bracket
-is 2.7182818287...) the cube comparison is an exact integer
+is 2.71828182846...) the cube comparison is an exact integer
 cross-multiplication. Then (10/9)(1396/1000) = 1745/1125 =
 1.55111... < 1552/1000, giving the displayed
 P_k < (1552/1000)(3k-2)^{1/9}.

@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:39:29Z
-updated: 2026-07-23T17:39:29Z
+updated: 2026-10-07T20:19:30Z
 ---
 
 # Proof of L119 (Hercher ladder stall)
@@ -32,13 +32,13 @@ the divergence is pinned explicitly). [SdW] = Simons-de Weger
 K < 1.4784 m delta^m, printed at their floor x_min > 5*2^60 and
 valid a fortiori at any larger verified floor (the lower bounds only
 strengthen with the floor). The floor consumed here is
-X_0 = 2^71 - 1: "all numbers below 2^71 converge" (Barina,
-J. Supercomputing 81:810 (2025), sec. 6; project page
-pcbarina.fit.vutbr.cz, entry 2025-01-15), which gives [H] Def. 4's
-"all n <= X_0 reach the trivial cycle" via falls-below-start
-semantics and strong induction. [H] Remark 31 is the license to
-re-run at a raised floor: all results except Cor 19/24/29 are
-X_0-parametric ("we needed at most X_0 > 765").
+X_0 = 2^71 - 1: "The convergence of all numbers below 2^71 is
+verified" (Barina, J. Supercomputing 81:810 (2025), p. 12, Table 10,
+entry 2025-01-15; sec. 6), which gives [H] Def. 4's "for all
+positive integers n <= X_0 their Collatz sequences reach the trivial
+cycle" via falls-below-start semantics and strong induction. [H]
+Remark 31 is the license to re-run at a raised floor: all results
+except Cor 19/24/29 are X_0-parametric ("we needed at most X_0 > 765").
 
 ## A. The ladder
 
@@ -107,9 +107,9 @@ Sensitivities: the arXiv-v3 floor 704*2^60 and the "+1" typo variant
 of B1's printed proof display (statement says +73) leave every
 output bit-identical. Stall-mode gate: at the [HJ] floor the per-m
 fixpoints reproduce [HJ] Cor 24 Table 1's Thm-21-attributed rows
-m <= 98 -> K >= 77692117359936589403 (~7.76e19) and m <= 117 ->
-K >= 27444133206411171953 (~2.74e19) exactly (line 3 is the
-version finding, part F).
+m <= 98 -> K >= 77692117359936589403 (~7.769e19, printed 7.76e19)
+and m <= 117 -> K >= 27444133206411171953 (~2.744e19, printed
+2.74e19) exactly (line 3 is the version finding, part F).
 
 ## C. Main result: the stall at m = 92, with certificate
 
@@ -186,7 +186,8 @@ triples the best printed Cor-19-free row ([HJ]'s m <= 98 ->
 printed 276 ([HJ]) / 369 (v3). Conditionality: exactly the stack in
 the claim statement -- the 2^71 floor, printed Thm 21 (repaired as
 Theorem 21', L183; coverage of the Thm-23/Cor-24 consumers
-machine-checked per consumer), printed [SdW] Thm 3(d).
+machine-checked per consumer, these rows not among them), printed
+[SdW] Thm 3(d).
 
 ## E. Floor pricing: what would buy m = 92
 

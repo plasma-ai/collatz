@@ -92,7 +92,7 @@ status: proved
 tier: 1
 depends_on: [L29, L63]
 created: 2026-07-23T22:05:00Z
-updated: 2026-10-07T16:46:43Z
+updated: 2026-10-07T20:31:56Z
 ---
 
 # theory/g1_tower/L521_lock_pinch_package
@@ -175,7 +175,7 @@ saturated hop 61 -> 23, the 27-orbit depth-5 germ descent).
 
 ## Current standing
 
-Proved at tier 1. The statement as it now stands, frozen on
+Proved at tier 1. The current statement, frozen on
 2026-09-18T23:06:10Z, was reviewed under the refutation charge by a
 fresh-context reviewer (fresh-context session, Claude Fable 5.1) and
 graded by a separately spawned fresh-context grader (Claude Fable

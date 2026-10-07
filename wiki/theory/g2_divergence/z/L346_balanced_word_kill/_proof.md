@@ -7,7 +7,7 @@ desc: |
   plus the classical balanced classification, Proposition U, and
   Proposition J7 with the endpoint-corrected threshold s_3*.
 created: 2026-07-24T06:31:19Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:30:23Z
 ---
 
 # theory/g2_divergence/z/L346_balanced_word_kill/_proof
@@ -295,10 +295,14 @@ higher than medium on structure and constants; H' unaudited.
 
 Setting: a (binary) rotation word of angle alpha (irrational) and
 interval length c in (0,1), phase rho: w_t = [ {t*alpha + rho} in
-[1-c, 1) ], with c not in Z + alpha*Z (else the word is
-Sturmian-equivalent / covered by J6 up to the classical identifications). These
-words have factor complexity 2n (Alessandri–Berthé; classical import)
-and are NOT balanced (Kesten: [1-c,1) is a bounded-remainder interval
+[1-c, 1) ], with c not in Z + alpha*Z (c in {alpha, 1-alpha} gives a
+Sturmian word, covered by J6/BK-2; the other c in Z + alpha*Z give
+bounded-remainder words that are not 1-balanced and are covered by
+neither J6 nor this proposition). These words have eventual factor
+complexity 2n (Alessandri–Berthé Theorem 10 with its remark: from the
+connectedness index on, when 1, alpha and the boundaries are rationally
+independent; classical import, its fit to this coding unresolved on that
+card) and are NOT balanced (Kesten: [1-c,1) is a bounded-remainder interval
 iff c in Z + alpha*Z) — so BK-2 says nothing about them. Drift
 s := c*L3 - 1.
 
@@ -342,7 +346,7 @@ one-counts, now via (a)). Chain, writing O() for s-and-angle constants:
       and (*) gives
       q_{m+1} <= (t_2 - t_0) + max(beta*q_m, s*(t_2 + q_m)) + O(o(q_m)).
 
-  With u_1 := max(beta, f(s)) (= beta for s <= 0.32943) and
+  With u_1 := max(beta, f(s)) (= beta for s <= 0.32910) and
   g(s) := u_1 + max(beta, s*(1 + beta + u_1)), survival at scale m
   forces q_{m+1} <= g(s)*q_m + o(q_m); q_{m+1} > q_m kills whenever
   g(s) < 1.
@@ -356,7 +360,7 @@ is the root of 2*nu*s^2 + (1+3*nu)*s + nu - 1 = 0, nu := 1 - gamma:
 
 (For s < 0 the H'-supply makes the orbit bounded — dead; s = 0 needs
 the P± logarithmic-supply variant, not claimed here.) In the u_1 = beta
-regime (valid since s_3* < 0.32943) the survival bound is g(s) =
+regime (valid since s_3* < 0.32910) the survival bound is g(s) =
 beta + s(1 + 2 beta) and g(s_3*) = 1 by the quadratic above.
 
 Reading: each additional partition point of the coding costs one more

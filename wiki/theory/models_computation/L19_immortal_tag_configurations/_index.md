@@ -55,7 +55,7 @@ depends_on:
   - L17
   - L18
 created: 2026-07-23T16:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:27:05Z
 ---
 
 # theory/models_computation/L19_immortal_tag_configurations
@@ -215,8 +215,8 @@ exists or is named for this claim.
    novelty_against_the_literature door names Wang, Cocke-Minsky, the
    mortality-problem tradition) -- attribution, plus possible census
    techniques.
-2. Push the cycle census beyond start length 14, where the two-cycle
-   (now three-cycle) inventory is unfenced.
+2. Push the cycle census beyond start length 14, where the cycle
+   inventory (three cycles through start length 14) is unfenced.
 
 ## Research
 

@@ -29,7 +29,7 @@ status: proved
 tier: 0
 lean: Collatz.L683.claim
 created: 2026-07-30T08:29:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:20:47Z
 ---
 
 # theory/spine_potential/L683_garcia_tal_floor
@@ -103,7 +103,7 @@ The identification of which L393 partition cells it empties is exactly the
 dependency-held sentence above, which this claim neither supplies nor
 assumes. That dependency's standing: L393(a)+(b) carry a tier-1 fragment
 warrant, the owner's grade on two independent fresh-context cycles cited by
-revision in
+date in
 [[theory/g2_divergence/L393_exact_factorization/_index|L393's verification record]];
 the L393 row stays tier 0 because clauses (c)+(d) have no independent
 verification, and no whole-row promotion follows. The parenthetical in the

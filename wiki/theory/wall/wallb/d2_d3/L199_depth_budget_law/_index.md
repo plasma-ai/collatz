@@ -60,7 +60,7 @@ status: proved
 tier: 1
 depends_on: [L195]
 created: 2026-07-24T03:20:00Z
-updated: 2026-10-07T16:46:33Z
+updated: 2026-10-07T20:31:25Z
 ---
 
 # theory/wall/wallb/d2_d3/L199_depth_budget_law
@@ -109,14 +109,17 @@ clauses (d)/(e) (tier 0, author-recorded) state the same
 congruence-realization law in Syracuse-word parametrization —
 realizers of a word with budget E and arrival class mod 2^l occupy
 one class mod 2^(E+l), which is (k, d) = (E, l) here under the word
-dictionary 1 0^(v_1-1) ... 1 0^(v_r-1), S^r = T^E]] — the
-supply-chain input to the DEEP branch of
-[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] and
-witness (i) of
-[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]], so a
-re-basing of L543(d)/(e) on this bijection would rest that chain on
-this tier-1 row and hand the DEEP consumers this law's
-class-forced-versus-sporadic fence for pricing sporadic realizers.
+dictionary 1 0^(v_1-1) ... 1 0^(v_r-1), S^r = T^E]]. That law was the
+2-adic witness the superseded statements of
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] (its DEEP
+branch) and
+[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]] (its
+witness (i)) used; both were refuted as stated and re-scoped, and neither
+re-scoped claim consumes L543(d)/(e). A re-basing of L543(d)/(e) on this
+bijection would put this tier-1 row in the realizer-supply chain that a
+DEEP inventory for L566's re-scoped template would draw on, and hand a
+DEEP consumer this law's class-forced-versus-sporadic fence for pricing
+sporadic realizers.
 
 **Conventions.** Window data and reads as on
 [[theory/wall/wallb/d2_d3/L195_instrument_crosscheck/_index|L195]]. The
@@ -142,12 +145,11 @@ about sporadic deep-enders beyond the committed census scales: their
 existence at unbounded scale is the open face (see the door below),
 and it is open in both directions.
 
-**Area frame.** [[theory/wall/_index|The wall chapter's pricing in bits: what a
-residue class can force about its own scheduled window is budgeted
-exactly, and the door's hinge is the zero-budget horizon — the kill's
-jump recession directions become class-unrealizable there — with the
-sporadic face left open in both directions and named so both sides can
-be hunted]].
+**Area frame.** [[theory/wall/wallb/d2_d3/_index|The door-2 stratum index
+cites the depth-budget law for why the fixed-template cone cannot close
+through class families at c = 1, and for locating the chain ledger's
+killing chains strictly beyond every start's pinnable range, where no
+residue-class family argument sees them]].
 
 **Standing.** Proved as stated (see [_proof.md](_proof.md)); the
 evidence checks the bijection lemma exhaustively at three (k, d)
@@ -177,7 +179,11 @@ text is unchanged) and a grader distinct from the comparer graded the
 comparison PASS the same day; the record is filed at
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/statement_comparison/_index|evidence/verify/statement_comparison]],
 the acceptance of 2026-07-27 warrants the current statement, and the
-card is at tier 1.
+card is at tier 1. On 2026-10-07 the Significance was corrected to stop
+describing L543(d)/(e) as the input to L566's DEEP branch and L567's
+witness (i), which belong to those claims' superseded statements, and
+the Area frame was repointed to the door-2 stratum index, which frames
+this row; the statement field is unchanged.
 
 **The acceptance of 2026-07-27.** The commissioning grader graded the
 contract-complete report of an isolated fresh-context reviewer
@@ -229,8 +235,8 @@ carries it to the field as reworded on 2026-09-17.
   (`evidence/assets/frozen_subject/_index.md.txt`) with the current
   statement field, graded PASS by a grader distinct from the comparer on
   2026-10-02, restored tier 1.
-- [ ] Whole-statement fidelity audit toward tier 2, after the tier is
-  restored.
+- [ ] Tier 2: a Lean proof passing the axiom audit and an independent
+  whole-statement fidelity audit of it; no Lean declaration exists.
 
 **Next:**
 
