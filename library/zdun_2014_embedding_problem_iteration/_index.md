@@ -1,5 +1,6 @@
 ---
 name: zdun_2014_embedding_problem_iteration
+title: "Zdun (2014): The embedding problem in iteration theory"
 desc: |
   Zdun (2014): survey of embedding a map into a real flow and the
   Abel/Schröder functional equations that decision requires.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T10:57:26Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# zdun_2014_embedding_problem_iteration
+# Zdun (2014): The embedding problem in iteration theory
 
 [[_index|..]]
 

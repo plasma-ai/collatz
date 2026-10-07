@@ -1,5 +1,6 @@
 ---
 name: applegate_lagarias_1995_density_bounds_2
+title: "Applegate–Lagarias (1995): Density bounds for the 3x+1 problem. II. Krasikov inequalities"
 desc: |
   Applegate–Lagarias (1995), part II: the published .81 counting bound and
   Table 4.1's numerical values through congruence level 9.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# applegate_lagarias_1995_density_bounds_2
+# Applegate–Lagarias (1995): Density bounds for the 3x+1 problem. II. Krasikov inequalities
 
 [[_index|..]]
 

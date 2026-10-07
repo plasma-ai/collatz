@@ -1,5 +1,6 @@
 ---
 name: palojarvi_seppala_2022_padic_linear_form
+title: "Palojärvi–Seppälä (2022): A p-adic lower bound for a linear form in logarithms"
 desc: |
   Palojarvi-Seppala (2022): explicit lower bound for the p-adic absolute
   value of a linear form in p-adic logarithms of rational numbers, by Pade
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T09:17:46Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# palojarvi_seppala_2022_padic_linear_form
+# Palojärvi–Seppälä (2022): A p-adic lower bound for a linear form in logarithms
 
 [[_index|..]]
 

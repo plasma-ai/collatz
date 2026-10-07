@@ -1,5 +1,6 @@
 ---
 name: wu_2000_linear_independence_thesis
+title: "Wu (2000): Mesure d'indépendance linéaire de logarithmes et diamètre transfini entier"
 desc: |
   Wu (2000): doctoral thesis (dir. Rhin) restating Rhin's proposition in full
   (p. 82, Prop. III-1.1) -- a printed corroboration of the
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T06:07:46Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# wu_2000_linear_independence_thesis
+# Wu (2000): Mesure d'indépendance linéaire de logarithmes et diamètre transfini entier
 
 [[_index|..]]
 

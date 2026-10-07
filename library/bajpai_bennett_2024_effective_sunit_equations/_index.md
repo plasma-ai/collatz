@@ -1,15 +1,16 @@
 ---
 name: bajpai_bennett_2024_effective_sunit_equations
+title: "Bajpai–Bennett (2024): Effective S-unit equations beyond 3 terms: Newman's conjecture"
 desc: |
   Effective projective height bounds for nondegenerate five-term S-unit equations with at most three places.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T11:42:18Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# bajpai_bennett_2024_effective_sunit_equations
+# Bajpai–Bennett (2024): Effective S-unit equations beyond 3 terms: Newman's conjecture
 
 [[_index|..]]
 

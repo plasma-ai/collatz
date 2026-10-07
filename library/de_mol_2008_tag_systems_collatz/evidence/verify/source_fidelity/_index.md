@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-14T06:29:28Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T12:36:28Z
 ---
 
 # de_mol_2008_tag_systems_collatz/evidence/verify/source_fidelity
@@ -20,7 +20,7 @@ updated: 2026-10-05T06:03:24Z
 
 The [report](assets/REPORT.md.txt) and [clause map](assets/SOURCE_MAP.md.txt)
 record a source-attribution examination by an isolated fresh-context reviewer
-(model gpt-6-astra). The result is an accepted focused comparison of literal
+(model GPT-6 Astra). The result is an accepted focused comparison of literal
 source clauses, with findings and no verification tier. Neither the source proof
 nor L17's argument was examined. The report and clause map are the reviewer's
 documents, findings theirs; both were reduced under convention 9 to their

@@ -1,5 +1,6 @@
 ---
 name: bourgain_varju_2010_expansion_sld
+title: "Bourgain–Varjú (2010): Expansion in SL_d(Z/qZ), q arbitrary"
 desc: |
   Bourgain-Varju (2010): expansion in SL_d(Z/qZ) for arbitrary modulus q --
   spectral gap uniform in the level.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T11:57:38Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# bourgain_varju_2010_expansion_sld
+# Bourgain–Varjú (2010): Expansion in SL_d(Z/qZ), q arbitrary
 
 [[_index|..]]
 

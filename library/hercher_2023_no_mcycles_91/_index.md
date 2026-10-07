@@ -1,5 +1,6 @@
 ---
 name: hercher_2023_no_mcycles_91
+title: "Hercher (2023): There are no Collatz m-cycles with m <= 91"
 desc: |
   Hercher (2023): there are no Collatz m-cycles with m <= 91 -- the current
   frontier of the Diophantine exclusion ladder.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T06:54:28Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# hercher_2023_no_mcycles_91
+# Hercher (2023): There are no Collatz m-cycles with m <= 91
 
 [[_index|..]]
 

@@ -1,5 +1,6 @@
 ---
 name: konstadinidis_2006_real_3x1
+title: "Konstadinidis (2006): The Real 3x+1 Problem"
 desc: |
   Konstadinidis (2006): a single piecewise linear extension U of the 3n+1
   function to the reals x >= 1, whose only cycles are the integer ones, with
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T11:15:39Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# konstadinidis_2006_real_3x1
+# Konstadinidis (2006): The Real 3x+1 Problem
 
 [[_index|..]]
 

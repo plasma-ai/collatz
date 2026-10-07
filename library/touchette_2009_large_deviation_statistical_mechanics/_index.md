@@ -1,14 +1,15 @@
 ---
 name: touchette_2009_large_deviation_statistical_mechanics
+title: "Touchette (2009): The large deviation approach to statistical mechanics"
 desc: |
   Touchette: a large-deviation reading route, with explicit cautions on the Markov-chain discussion.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# touchette_2009_large_deviation_statistical_mechanics
+# Touchette (2009): The large deviation approach to statistical mechanics
 
 [[_index|..]]
 

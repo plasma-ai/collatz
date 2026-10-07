@@ -1,5 +1,6 @@
 ---
 name: bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields
+title: "Bourgain–Glibichuk–Konyagin (2006): Estimates for the number of sums and products and for exponential sums in fields of prime order"
 desc: |
   Jean Bourgain, Alexey A. Glibichuk, and Sergei V. Konyagin, *Estimates for
   the number of sums and products and for exponential sums in fields of prime
@@ -12,10 +13,10 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields
+# Bourgain–Glibichuk–Konyagin (2006): Estimates for the number of sums and products and for exponential sums in fields of prime order
 
 [[_index|..]]
 

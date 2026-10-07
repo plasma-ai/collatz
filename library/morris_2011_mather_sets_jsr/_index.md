@@ -1,5 +1,6 @@
 ---
 name: morris_2011_mather_sets_jsr
+title: "Morris (2011): Mather sets for sequences of matrices and applications to the study of joint spectral radii"
 desc: |
   Morris (2011): Mather sets for sequences of matrices — the
   ergodic-optimization structure theory of maximal-growth products and joint
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T09:08:07Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# morris_2011_mather_sets_jsr
+# Morris (2011): Mather sets for sequences of matrices and applications to the study of joint spectral radii
 
 [[_index|..]]
 

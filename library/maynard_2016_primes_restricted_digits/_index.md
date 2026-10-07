@@ -1,5 +1,6 @@
 ---
 name: maynard_2016_primes_restricted_digits
+title: "Maynard (2016): Primes with restricted digits"
 desc: |
   Maynard (2016): infinitely many primes omit any fixed decimal digit —
   circle-method counting inside a digit-constrained set of density x^c with
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# maynard_2016_primes_restricted_digits
+# Maynard (2016): Primes with restricted digits
 
 [[_index|..]]
 

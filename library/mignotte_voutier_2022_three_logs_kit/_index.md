@@ -1,5 +1,6 @@
 ---
 name: mignotte_voutier_2022_three_logs_kit
+title: "Mignotte–Voutier (2022): A kit for linear forms in three logarithms"
 desc: |
   Mignotte-Voutier (2022, appendix by Laurent): a worked kit, with shared
   code, for explicit lower bounds on linear forms in three logarithms.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T05:52:15Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# mignotte_voutier_2022_three_logs_kit
+# Mignotte–Voutier (2022): A kit for linear forms in three logarithms
 
 [[_index|..]]
 

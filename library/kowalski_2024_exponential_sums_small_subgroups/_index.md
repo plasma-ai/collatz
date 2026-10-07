@@ -1,5 +1,6 @@
 ---
 name: kowalski_2024_exponential_sums_small_subgroups
+title: "Kowalski (2024): Exponential sums over small subgroups, revisited"
 desc: |
   Kowalski (2024): expository account of the proof of the
   Bourgain-Glibichuk-Konyagin bound for exponential sums over very small
@@ -9,10 +10,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T11:28:16Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# kowalski_2024_exponential_sums_small_subgroups
+# Kowalski (2024): Exponential sums over small subgroups, revisited
 
 [[_index|..]]
 

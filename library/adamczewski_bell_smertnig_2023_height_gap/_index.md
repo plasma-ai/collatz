@@ -1,15 +1,16 @@
 ---
 name: adamczewski_bell_smertnig_2023_height_gap
+title: "Adamczewski–Bell–Smertnig (2023): A height gap theorem for coefficients of Mahler functions"
 desc: |
   Five coefficient-height classes and the regularity threshold for Mahler series.
 tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T08:11:02Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# adamczewski_bell_smertnig_2023_height_gap
+# Adamczewski–Bell–Smertnig (2023): A height gap theorem for coefficients of Mahler functions
 
 [[_index|..]]
 

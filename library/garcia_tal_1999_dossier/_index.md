@@ -1,5 +1,6 @@
 ---
 name: garcia_tal_1999_dossier
+title: "Garcia–Tal (1999): A note on the generalized 3n+1 problem"
 desc: |
   The primary source behind the FLOOR import: Garcia-Tal (1999), the
   published collision-free-transversal density theorem for generalized 3n+1
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-08-05T20:24:33Z
-updated: 2026-10-07T09:40:35Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# garcia_tal_1999_dossier
+# Garcia–Tal (1999): A note on the generalized 3n+1 problem
 
 [[_index|..]]
 

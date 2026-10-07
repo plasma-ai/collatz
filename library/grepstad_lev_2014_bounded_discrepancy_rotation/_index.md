@@ -1,5 +1,6 @@
 ---
 name: grepstad_lev_2014_bounded_discrepancy_rotation
+title: "Grepstad–Lev (2014): Sets of bounded discrepancy for multi-dimensional irrational rotation"
 desc: |
   Grepstad-Lev (2014): bounded remainder sets for irrational rotations of the
   d-torus -- parallelepiped constructions and the equidecomposability
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# grepstad_lev_2014_bounded_discrepancy_rotation
+# Grepstad–Lev (2014): Sets of bounded discrepancy for multi-dimensional irrational rotation
 
 [[_index|..]]
 

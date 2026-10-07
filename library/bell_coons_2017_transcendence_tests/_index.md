@@ -1,15 +1,16 @@
 ---
 name: bell_coons_2017_transcendence_tests
+title: "Bell–Coons (2017): Transcendence tests for Mahler functions"
 desc: |
   Eigenvalue and finite Hankel-rank tests after an exact Mahler equation is known.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# bell_coons_2017_transcendence_tests
+# Bell–Coons (2017): Transcendence tests for Mahler functions
 
 [[_index|..]]
 

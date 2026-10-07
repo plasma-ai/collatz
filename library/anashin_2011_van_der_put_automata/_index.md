@@ -1,5 +1,6 @@
 ---
 name: anashin_2011_van_der_put_automata
+title: "Anashin (2011): Automata finiteness criterion in terms of van der Put series of automata functions"
 desc: |
   Anashin (2011): finiteness criterion for automata in terms of the van der
   Put series of the automaton function -- which 1-Lipschitz maps are
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# anashin_2011_van_der_put_automata
+# Anashin (2011): Automata finiteness criterion in terms of van der Put series of automata functions
 
 [[_index|..]]
 

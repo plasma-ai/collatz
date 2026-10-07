@@ -1,15 +1,16 @@
 ---
 name: bell_bugeaud_coons_2015_mahler_numbers
+title: "Bell–Bugeaud–Coons (2015): Diophantine approximation of Mahler numbers"
 desc: |
   Archimedean approximation bounds for reciprocal-integer Mahler values.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T11:05:11Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# bell_bugeaud_coons_2015_mahler_numbers
+# Bell–Bugeaud–Coons (2015): Diophantine approximation of Mahler numbers
 
 [[_index|..]]
 

@@ -1,5 +1,6 @@
 ---
 name: krasikov_1989_how_many_numbers
+title: "Krasikov (1989): How many numbers satisfy the 3x+1 conjecture?"
 desc: |
   Ilia Krasikov, *How many numbers satisfy the 3x+1 conjecture?*, Internat. J.
   Math. Math. Sci. 12 (1989) 791-796 (doi 10.1155/S0161171289000979). The
@@ -12,10 +13,10 @@ tags: []
 sources: []
 license: CC-BY-3.0
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T09:21:15Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# krasikov_1989_how_many_numbers
+# Krasikov (1989): How many numbers satisfy the 3x+1 conjecture?
 
 [[_index|..]]
 

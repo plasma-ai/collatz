@@ -1,14 +1,15 @@
 ---
 name: lyons_peres_2016_probability_trees_networks
+title: "Lyons–Peres (2016): Probability on Trees and Networks"
 desc: |
   Lyons and Peres: branching, cutsets, electrical networks, and random walks on trees.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# lyons_peres_2016_probability_trees_networks
+# Lyons–Peres (2016): Probability on Trees and Networks
 
 [[_index|..]]
 

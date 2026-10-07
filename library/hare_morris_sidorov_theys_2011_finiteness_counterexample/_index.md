@@ -1,5 +1,6 @@
 ---
 name: hare_morris_sidorov_theys_2011_finiteness_counterexample
+title: "Hare–Morris–Sidorov–Theys (2011): An explicit counterexample to the Lagarias-Wang finiteness conjecture"
 desc: |
   Hare-Morris-Sidorov-Theys (2011): the first explicit counterexample to the
   Lagarias-Wang finiteness conjecture.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# hare_morris_sidorov_theys_2011_finiteness_counterexample
+# Hare–Morris–Sidorov–Theys (2011): An explicit counterexample to the Lagarias-Wang finiteness conjecture
 
 [[_index|..]]
 

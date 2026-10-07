@@ -1,5 +1,6 @@
 ---
 name: robbins_1955_stirling_formula
+title: "Robbins (1955): A Remark on Stirling's Formula"
 desc: |
   Robbins (1955), A Remark on Stirling's Formula: primary factorial
   remainder bounds used to certify explicit survival constants.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-15T07:45:00Z
-updated: 2026-10-07T11:15:39Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# robbins_1955_stirling_formula
+# Robbins (1955): A Remark on Stirling's Formula
 
 [[_index|..]]
 

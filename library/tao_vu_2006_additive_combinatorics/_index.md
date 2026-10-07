@@ -1,14 +1,15 @@
 ---
 name: tao_vu_2006_additive_combinatorics
+title: "Tao–Vu (2006): Additive Combinatorics"
 desc: |
   Tao and Vu: additive energy, Fourier methods, and inverse structure.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# tao_vu_2006_additive_combinatorics
+# Tao–Vu (2006): Additive Combinatorics
 
 [[_index|..]]
 

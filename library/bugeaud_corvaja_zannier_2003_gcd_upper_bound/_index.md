@@ -1,5 +1,6 @@
 ---
 name: bugeaud_corvaja_zannier_2003_gcd_upper_bound
+title: "Bugeaud–Corvaja–Zannier (2003): An upper bound for the G.C.D. of a^n - 1 and b^n - 1"
 desc: |
   Bugeaud-Corvaja-Zannier (2003): the subexponential upper bound gcd(a^n-1,
   b^n-1) < exp(epsilon n) via the Schmidt subspace theorem.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# bugeaud_corvaja_zannier_2003_gcd_upper_bound
+# Bugeaud–Corvaja–Zannier (2003): An upper bound for the G.C.D. of a^n - 1 and b^n - 1
 
 [[_index|..]]
 

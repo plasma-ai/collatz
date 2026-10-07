@@ -1,14 +1,15 @@
 ---
 name: serre_1973_arithmetic
+title: "Serre (1973): A Course in Arithmetic"
 desc: |
   Serre (1973): a compact p-adic prerequisite and local-global comparison source.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# serre_1973_arithmetic
+# Serre (1973): A Course in Arithmetic
 
 [[_index|..]]
 

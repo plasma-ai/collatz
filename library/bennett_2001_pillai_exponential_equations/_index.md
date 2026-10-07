@@ -1,5 +1,6 @@
 ---
 name: bennett_2001_pillai_exponential_equations
+title: "Bennett (2001): On Some Exponential Equations of S. S. Pillai"
 desc: |
   Bennett (2001): Pillai's equation a^x - b^y = c has at most two solutions
   in positive integers x, y for fixed a, b >= 2 and nonzero c, with explicit
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T06:16:12Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# bennett_2001_pillai_exponential_equations
+# Bennett (2001): On Some Exponential Equations of S. S. Pillai
 
 [[_index|..]]
 

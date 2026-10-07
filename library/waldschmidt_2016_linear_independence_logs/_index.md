@@ -1,5 +1,6 @@
 ---
 name: waldschmidt_2016_linear_independence_logs
+title: "Waldschmidt (2016): Linear Independence of Logarithms of Algebraic Numbers"
 desc: |
   Waldschmidt (2016 version): lecture notes on linear independence of
   logarithms of algebraic numbers; ch. 12 restates Rhin's |b0 + b1 log 2 + b2
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# waldschmidt_2016_linear_independence_logs
+# Waldschmidt (2016): Linear Independence of Logarithms of Algebraic Numbers
 
 [[_index|..]]
 

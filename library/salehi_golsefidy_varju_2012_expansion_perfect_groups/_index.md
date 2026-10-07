@@ -1,5 +1,6 @@
 ---
 name: salehi_golsefidy_varju_2012_expansion_perfect_groups
+title: "Salehi Golsefidy–Varjú (2012): Expansion in perfect groups"
 desc: |
   Salehi Golsefidy-Varju (2012): expansion in perfect groups -- the general
   super-approximation theorem for square-free moduli.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# salehi_golsefidy_varju_2012_expansion_perfect_groups
+# Salehi Golsefidy–Varjú (2012): Expansion in perfect groups
 
 [[_index|..]]
 

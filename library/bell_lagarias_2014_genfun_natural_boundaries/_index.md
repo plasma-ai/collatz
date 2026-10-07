@@ -1,5 +1,6 @@
 ---
 name: bell_lagarias_2014_genfun_natural_boundaries
+title: "Bell–Lagarias (2014): 3x+1 Inverse Orbit Generating Functions Almost Always Have Natural Boundaries"
 desc: |
   Bell-Lagarias (2014): 3x+k inverse-orbit generating functions have the unit
   circle as natural boundary for almost all starting points -- the
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# bell_lagarias_2014_genfun_natural_boundaries
+# Bell–Lagarias (2014): 3x+1 Inverse Orbit Generating Functions Almost Always Have Natural Boundaries
 
 [[_index|..]]
 

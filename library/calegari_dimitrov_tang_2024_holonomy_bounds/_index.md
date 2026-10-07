@@ -1,5 +1,6 @@
 ---
 name: calegari_dimitrov_tang_2024_holonomy_bounds
+title: "Calegari–Dimitrov–Tang (2024): The linear independence of 1, zeta(2), and L(2, chi_-3)"
 desc: |
   Calegari-Dimitrov-Tang (2024): the full holonomy-bounds development
   (irrationality of L(2, chi_-3)) whose effective irrationality machinery the
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T12:07:36Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# calegari_dimitrov_tang_2024_holonomy_bounds
+# Calegari–Dimitrov–Tang (2024): The linear independence of 1, zeta(2), and L(2, chi_-3)
 
 [[_index|..]]
 

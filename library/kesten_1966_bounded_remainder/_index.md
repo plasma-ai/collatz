@@ -1,5 +1,6 @@
 ---
 name: kesten_1966_bounded_remainder
+title: "Kesten (1966): On a conjecture of Erdős and Szüsz related to uniform distribution mod 1"
 desc: |
   Kesten (1966), Theorem 4: a nonempty proper half-open interval has bounded
   remainder exactly when its length lies in xi Z + Z.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T08:32:04Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# kesten_1966_bounded_remainder
+# Kesten (1966): On a conjecture of Erdős and Szüsz related to uniform distribution mod 1
 
 [[_index|..]]
 

@@ -1,5 +1,6 @@
 ---
 name: de_mol_2008_tag_systems_collatz
+title: "De Mol (2008): Tag systems and Collatz-like functions"
 desc: |
   De Mol (2008), held 22 October 2007 manuscript: Theorem 2.1's three-symbol
   tag construction, shortcut-valued displays, step counts and reachability
@@ -9,10 +10,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:33:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# de_mol_2008_tag_systems_collatz
+# De Mol (2008): Tag systems and Collatz-like functions
 
 [[_index|..]]
 

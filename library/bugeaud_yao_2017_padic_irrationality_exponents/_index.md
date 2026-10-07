@@ -1,5 +1,6 @@
 ---
 name: bugeaud_yao_2017_padic_irrationality_exponents
+title: "Bugeaud–Yao (2017): Hankel determinants, Pade approximations, and irrationality exponents for p-adic numbers"
 desc: |
   Bugeaud-Yao (2017): Hankel determinants and Pade approximations give
   transcendence and exact irrationality exponent 2 for large classes of
@@ -9,10 +10,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T11:56:30Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# bugeaud_yao_2017_padic_irrationality_exponents
+# Bugeaud–Yao (2017): Hankel determinants, Pade approximations, and irrationality exponents for p-adic numbers
 
 [[_index|..]]
 

@@ -1,5 +1,6 @@
 ---
 name: halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds
+title: "Halbeisen–Hungerbühler (1997): Optimal bounds for the length of rational Collatz cycles"
 desc: |
   Halbeisen-Hungerbuhler (1997): optimal estimates for the length of a
   rational Collatz cycle in terms of its minimum.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T09:38:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds
+# Halbeisen–Hungerbühler (1997): Optimal bounds for the length of rational Collatz cycles
 
 [[_index|..]]
 

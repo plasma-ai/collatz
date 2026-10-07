@@ -1,5 +1,6 @@
 ---
 name: damanik_lenz_2004_uniform_ergodic_theorem
+title: "Damanik–Lenz (2004): A Condition of Boshernitzan and Uniform Convergence in the Multiplicative Ergodic Theorem"
 desc: |
   Damanik-Lenz (2004): on a minimal subshift satisfying Boshernitzan's
   condition (B) (every Sturmian subshift does), every locally constant
@@ -9,10 +10,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T10:15:09Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# damanik_lenz_2004_uniform_ergodic_theorem
+# Damanik–Lenz (2004): A Condition of Boshernitzan and Uniform Convergence in the Multiplicative Ergodic Theorem
 
 [[_index|..]]
 

@@ -1,5 +1,6 @@
 ---
 name: mahler_1968_powers_three_halves
+title: "Mahler (1968): An unsolved problem on the powers of 3/2"
 desc: |
   Mahler (1968): Z-number definition (1), the eventual counting bound (24),
   and the paired integer/fractional-part recurrence (2) under confinement.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# mahler_1968_powers_three_halves
+# Mahler (1968): An unsolved problem on the powers of 3/2
 
 [[_index|..]]
 

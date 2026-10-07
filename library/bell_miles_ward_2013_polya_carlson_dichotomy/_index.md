@@ -1,5 +1,6 @@
 ---
 name: bell_miles_ward_2013_polya_carlson_dichotomy
+title: "Bell–Miles–Ward (2013): Towards a Pólya–Carlson dichotomy for algebraic dynamics"
 desc: |
   Bell-Miles-Ward (2013): towards a Polya-Carlson dichotomy (rational or
   natural boundary at the unit circle) for dynamical zeta functions of compact
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T10:00:45Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# bell_miles_ward_2013_polya_carlson_dichotomy
+# Bell–Miles–Ward (2013): Towards a Pólya–Carlson dichotomy for algebraic dynamics
 
 [[_index|..]]
 

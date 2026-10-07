@@ -1,14 +1,15 @@
 ---
 name: iwaniec_kowalski_2004_analytic_number_theory
+title: "Iwaniec–Kowalski (2004): Analytic Number Theory"
 desc: |
   Iwaniec and Kowalski: characters, exponential sums, and sieve methods.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# iwaniec_kowalski_2004_analytic_number_theory
+# Iwaniec–Kowalski (2004): Analytic Number Theory
 
 [[_index|..]]
 

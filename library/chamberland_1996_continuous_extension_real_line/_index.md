@@ -1,5 +1,6 @@
 ---
 name: chamberland_1996_continuous_extension_real_line
+title: "Chamberland (1996): A continuous extension of the 3x+1 problem to the real line"
 desc: |
   Chamberland (1996): the entire extension f_C(x) = x + 1/4 - ((2x+1)/4)
   cos(pi x) of the shortcut map -- the primary source of the smooth-flow
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T10:14:22Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# chamberland_1996_continuous_extension_real_line
+# Chamberland (1996): A continuous extension of the 3x+1 problem to the real line
 
 [[_index|..]]
 

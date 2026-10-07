@@ -1,5 +1,6 @@
 ---
 name: simons_de_weger_2010_mcycles_bounds
+title: "Simons–de Weger (2010): Theoretical and computational bounds for m-cycles of the 3n+1 problem"
 desc: |
   Simons-de Weger (2010, v1.44): bounds for m-cycles of the 3n+1 problem --
   the authors' revision of a refereed paper whose Lemma 12 proof consumes
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T06:33:58Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# simons_de_weger_2010_mcycles_bounds
+# Simons–de Weger (2010): Theoretical and computational bounds for m-cycles of the 3n+1 problem
 
 [[_index|..]]
 

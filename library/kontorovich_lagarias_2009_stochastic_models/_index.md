@@ -1,5 +1,6 @@
 ---
 name: kontorovich_lagarias_2009_stochastic_models
+title: "Kontorovich–Lagarias (2009): Stochastic Models for the 3x + 1 and 5x + 1 Problems"
 desc: |
   Kontorovich-Lagarias (2009): stochastic models for the 3x+1 and 5x+1
   problems -- the canonical negative control separating what heuristics
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# kontorovich_lagarias_2009_stochastic_models
+# Kontorovich–Lagarias (2009): Stochastic Models for the 3x + 1 and 5x + 1 Problems
 
 [[_index|..]]
 

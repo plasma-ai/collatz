@@ -1,14 +1,15 @@
 ---
 name: tao_2006_structure_randomness
+title: "Tao (2006): The Dichotomy Between Structure and Randomness, Arithmetic Progressions, and the Primes"
 desc: |
   Tao: structure and randomness survey, held as the December 2005 preprint.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# tao_2006_structure_randomness
+# Tao (2006): The Dichotomy Between Structure and Randomness, Arithmetic Progressions, and the Primes
 
 [[_index|..]]
 

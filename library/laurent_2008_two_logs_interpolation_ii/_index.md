@@ -1,5 +1,6 @@
 ---
 name: laurent_2008_two_logs_interpolation_ii
+title: "Laurent (2008): Linear forms in two logarithms and interpolation determinants II"
 desc: |
   Michel Laurent, *Linear forms in two logarithms and interpolation
   determinants II*, Acta Arithmetica 133(4) (2008), 325-348
@@ -11,10 +12,10 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# laurent_2008_two_logs_interpolation_ii
+# Laurent (2008): Linear forms in two logarithms and interpolation determinants II
 
 [[_index|..]]
 

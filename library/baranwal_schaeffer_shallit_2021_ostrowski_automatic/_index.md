@@ -1,5 +1,6 @@
 ---
 name: baranwal_schaeffer_shallit_2021_ostrowski_automatic
+title: "Baranwal–Schaeffer–Shallit (2021): Ostrowski-automatic sequences: theory and applications"
 desc: |
   Aseem Baranwal, Luke Schaeffer, and Jeffrey Shallit, *Ostrowski-automatic
   sequences: theory and applications*, Theor. Comput. Sci. 858 (2021) 122-142
@@ -11,10 +12,10 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# baranwal_schaeffer_shallit_2021_ostrowski_automatic
+# Baranwal–Schaeffer–Shallit (2021): Ostrowski-automatic sequences: theory and applications
 
 [[_index|..]]
 

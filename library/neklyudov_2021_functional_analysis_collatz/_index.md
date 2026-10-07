@@ -1,5 +1,6 @@
 ---
 name: neklyudov_2021_functional_analysis_collatz
+title: "Neklyudov (2021): Functional Analysis Approach to the Collatz Conjecture"
 desc: |
   Neklyudov (2021): a composition/transfer-operator dictionary for Collatz --
   cycles and divergent trajectories as fixed-point classes, with an index
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: CC-BY-NC-SA-4.0
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# neklyudov_2021_functional_analysis_collatz
+# Neklyudov (2021): Functional Analysis Approach to the Collatz Conjecture
 
 [[_index|..]]
 

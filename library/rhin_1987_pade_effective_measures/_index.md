@@ -1,5 +1,6 @@
 ---
 name: rhin_1987_pade_effective_measures
+title: "Rhin (1987): Approximants de Padé et mesures effectives d'irrationalité"
 desc: |
   Rhin (1987): effective irrationality measures for linear forms in the
   logarithms of small rationals via Pade approximation -- the proposition
@@ -9,10 +10,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T05:52:15Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# rhin_1987_pade_effective_measures
+# Rhin (1987): Approximants de Padé et mesures effectives d'irrationalité
 
 [[_index|..]]
 

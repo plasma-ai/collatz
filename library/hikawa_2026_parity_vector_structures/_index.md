@@ -1,5 +1,6 @@
 ---
 name: hikawa_2026_parity_vector_structures
+title: "Hikawa (2026): Finite-Dimensional Combinatorial and Arithmetic Structures of Parity Vectors for the Accelerated Collatz Map"
 desc: |
   Hikawa's parity-vector preprint: selected primary HTML definitions
   inspected, with a provisional length/weight dictionary. The exact v2.1
@@ -8,10 +9,10 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-15T06:53:01Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# hikawa_2026_parity_vector_structures
+# Hikawa (2026): Finite-Dimensional Combinatorial and Arithmetic Structures of Parity Vectors for the Accelerated Collatz Map
 
 [[_index|..]]
 

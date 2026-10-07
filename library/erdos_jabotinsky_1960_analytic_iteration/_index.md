@@ -1,5 +1,6 @@
 ---
 name: erdos_jabotinsky_1960_analytic_iteration
+title: "Erdos–Jabotinsky (1960): On analytic iteration"
 desc: |
   Erdos-Jabotinsky (1960): when a function admits complete analytic iterates
   -- the classical foundation of continuous iteration.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# erdos_jabotinsky_1960_analytic_iteration
+# Erdos–Jabotinsky (1960): On analytic iteration
 
 [[_index|..]]
 

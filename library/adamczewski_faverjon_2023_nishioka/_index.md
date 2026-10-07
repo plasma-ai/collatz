@@ -1,5 +1,6 @@
 ---
 name: adamczewski_faverjon_2023_nishioka
+title: "Adamczewski–Faverjon (2023): A new proof of Nishioka’s theorem in Mahler’s method"
 desc: |
   Regular-point transcendence-degree transfer and homogeneous relation lifting.
 tags: []
@@ -8,10 +9,10 @@ license:
   adamczewski_faverjon_2023_nishioka_arxiv_v1.pdf: CC-BY-4.0
   adamczewski_faverjon_2023_nishioka_journal.pdf: CC-BY-4.0
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# adamczewski_faverjon_2023_nishioka
+# Adamczewski–Faverjon (2023): A new proof of Nishioka’s theorem in Mahler’s method
 
 [[_index|..]]
 

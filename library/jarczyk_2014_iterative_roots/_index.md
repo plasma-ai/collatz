@@ -1,5 +1,6 @@
 ---
 name: jarczyk_2014_iterative_roots
+title: "Jarczyk (2014): Recent results on iterative roots"
 desc: |
   Jarczyk (2014): survey of recent results on iterative roots (fractional
   iterates) of continuous self-maps of a real interval: conjugacy of
@@ -9,10 +10,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T11:18:10Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# jarczyk_2014_iterative_roots
+# Jarczyk (2014): Recent results on iterative roots
 
 [[_index|..]]
 

@@ -1,14 +1,15 @@
 ---
 name: robert_2000_padic_analysis
+title: "Robert (2000): A Course in p-adic Analysis"
 desc: |
   Robert (2000): p-adic topology, continuous-function expansions, and analytic prerequisites.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# robert_2000_padic_analysis
+# Robert (2000): A Course in p-adic Analysis
 
 [[_index|..]]
 

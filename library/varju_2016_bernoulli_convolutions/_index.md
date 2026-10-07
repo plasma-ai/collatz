@@ -1,5 +1,6 @@
 ---
 name: varju_2016_bernoulli_convolutions
+title: "Varju (2016): Recent progress on Bernoulli convolutions"
 desc: |
   Varju (2016): survey of recent progress on the regularity of Bernoulli
   convolutions.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T06:17:14Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# varju_2016_bernoulli_convolutions
+# Varju (2016): Recent progress on Bernoulli convolutions
 
 [[_index|..]]
 

@@ -1,5 +1,6 @@
 ---
 name: tao_2019_almost_all_orbits
+title: "Tao (2019): Almost All Orbits of the Collatz Map Attain Almost Bounded Values"
 desc: |
   Tao (2019): almost all Collatz orbits attain almost bounded values in
   logarithmic density, via fine-scale equidistribution of the Syracuse random
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# tao_2019_almost_all_orbits
+# Tao (2019): Almost All Orbits of the Collatz Map Attain Almost Bounded Values
 
 [[_index|..]]
 

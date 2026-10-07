@@ -1,5 +1,6 @@
 ---
 name: lagarias_2006_annotated_bibliography_2
+title: "Lagarias (2006): The 3x+1 Problem: An Annotated Bibliography, II (2000-2009)"
 desc: |
   Lagarias: annotated 3x+1 bibliography, part II (2000-2009), same format and
   role as part I.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T08:44:55Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# lagarias_2006_annotated_bibliography_2
+# Lagarias (2006): The 3x+1 Problem: An Annotated Bibliography, II (2000-2009)
 
 [[_index|..]]
 

@@ -1,5 +1,6 @@
 ---
 name: hieronymi_2021_decidability_sturmian_words
+title: "Hieronymi et al. (2021): Decidability for Sturmian words"
 desc: |
   Hieronymi et al. (2024): first-order statements about Sturmian words are
   decidable, with automated proofs via Ostrowski automata.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T08:33:40Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# hieronymi_2021_decidability_sturmian_words
+# Hieronymi et al. (2021): Decidability for Sturmian words
 
 [[_index|..]]
 

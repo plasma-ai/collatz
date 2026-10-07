@@ -1,5 +1,6 @@
 ---
 name: levin_2019_gcd_vojta_blowups
+title: "Levin (2019): Greatest common divisors and Vojta's conjecture for blowups of algebraic tori"
 desc: |
   Aaron Levin, *Greatest common divisors and Vojta's conjecture for blowups of
   algebraic tori*, Invent. Math. 215 (2019) 493-533 (doi
@@ -12,10 +13,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-07T11:28:16Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# levin_2019_gcd_vojta_blowups
+# Levin (2019): Greatest common divisors and Vojta's conjecture for blowups of algebraic tori
 
 [[_index|..]]
 

@@ -1,5 +1,6 @@
 ---
 name: evertse_2023_linear_forms_logarithms
+title: "Evertse (2023): Linear forms in logarithms"
 desc: |
   Evertse (2023 edition): reworked later edition of the same chapter --
   different complex-logarithm setup and updated statements.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# evertse_2023_linear_forms_logarithms
+# Evertse (2023): Linear forms in logarithms
 
 [[_index|..]]
 

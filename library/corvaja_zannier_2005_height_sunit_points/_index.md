@@ -1,5 +1,6 @@
 ---
 name: corvaja_zannier_2005_height_sunit_points
+title: "Corvaja–Zannier (2005): A lower bound for the height of a rational function at S-unit points"
 desc: |
   Corvaja-Zannier (2005): height lower bounds for rational functions at S-unit
   points -- the general moving-target form of the gcd bound.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# corvaja_zannier_2005_height_sunit_points
+# Corvaja–Zannier (2005): A lower bound for the height of a rational function at S-unit points
 
 [[_index|..]]
 

@@ -1,5 +1,6 @@
 ---
 name: terras_1976_stopping_time_problem
+title: "Terras (1976): A stopping time problem on the positive integers"
 desc: |
   Terras (1976): the stopping time has a limiting distribution F with F(k) ->
   0 -- almost every n stops; the parity-vector engine's founding paper.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# terras_1976_stopping_time_problem
+# Terras (1976): A stopping time problem on the positive integers
 
 [[_index|..]]
 

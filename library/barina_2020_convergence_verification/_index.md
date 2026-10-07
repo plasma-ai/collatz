@@ -1,5 +1,6 @@
 ---
 name: barina_2020_convergence_verification
+title: "Barina (2020): Convergence verification of the Collatz problem"
 desc: |
   Barina (2020): the historical verification report below 2^68,
   with source maps, descent semantics and an inclusive-endpoint limitation.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# barina_2020_convergence_verification
+# Barina (2020): Convergence verification of the Collatz problem
 
 [[_index|..]]
 

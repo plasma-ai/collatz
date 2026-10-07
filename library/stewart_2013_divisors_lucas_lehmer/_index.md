@@ -1,5 +1,6 @@
 ---
 name: stewart_2013_divisors_lucas_lehmer
+title: "Stewart (2013): On divisors of Lucas and Lehmer numbers"
 desc: |
   Stewart (2013), held 2010 preprint: Theorem 1 bounds greatest prime factors
   of homogeneous cyclotomic values, with an effective parameter-dependent threshold.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# stewart_2013_divisors_lucas_lehmer
+# Stewart (2013): On divisors of Lucas and Lehmer numbers
 
 [[_index|..]]
 

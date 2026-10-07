@@ -1,5 +1,6 @@
 ---
 name: zudilin_2007_three_halves_power_bound
+title: "Zudilin (2007): A new lower bound for ‖(3/2)^k‖"
 desc: |
   Zudilin (2007): an effective exponential lower bound for the distance
   of powers of 3/2 to integers, used as a historical published specimen.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# zudilin_2007_three_halves_power_bound
+# Zudilin (2007): A new lower bound for ‖(3/2)^k‖
 
 [[_index|..]]
 

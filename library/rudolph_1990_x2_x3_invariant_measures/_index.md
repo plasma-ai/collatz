@@ -1,5 +1,6 @@
 ---
 name: rudolph_1990_x2_x3_invariant_measures
+title: "Rudolph (1990): ×2 and ×3 invariant measures and entropy"
 desc: |
   Rudolph (1990): jointly x2/x3-invariant circle probability measures,
   ergodic for the generated semigroup; positive entropy for either
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# rudolph_1990_x2_x3_invariant_measures
+# Rudolph (1990): ×2 and ×3 invariant measures and entropy
 
 [[_index|..]]
 

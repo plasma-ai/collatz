@@ -1,14 +1,15 @@
 ---
 name: flajolet_sedgewick_2009_analytic_combinatorics
+title: "Flajolet–Sedgewick (2009): Analytic Combinatorics"
 desc: |
   Flajolet and Sedgewick: exact symbolic counting, transfer matrices, and asymptotic coefficient methods.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# flajolet_sedgewick_2009_analytic_combinatorics
+# Flajolet–Sedgewick (2009): Analytic Combinatorics
 
 [[_index|..]]
 

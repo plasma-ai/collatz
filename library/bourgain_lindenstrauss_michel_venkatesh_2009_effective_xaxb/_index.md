@@ -1,5 +1,6 @@
 ---
 name: bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb
+title: "Bourgain–Lindenstrauss–Michel–Venkatesh (2009): Some effective results for xa-xb"
 desc: |
   Bourgain-Lindenstrauss-Michel-Venkatesh (2009): effective versions of the
   Furstenberg and Rudolph-Johnson theorems -- explicit density rates for xa-xb
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T09:17:46Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb
+# Bourgain–Lindenstrauss–Michel–Venkatesh (2009): Some effective results for xa-xb
 
 [[_index|..]]
 

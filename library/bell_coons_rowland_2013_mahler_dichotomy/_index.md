@@ -1,15 +1,16 @@
 ---
 name: bell_coons_rowland_2013_mahler_dichotomy
+title: "Bell–Coons–Rowland (2013): The rational-transcendental dichotomy of Mahler functions"
 desc: |
   D-finite Mahler functions are rational; function transcendence needs a value bridge.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T08:11:02Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# bell_coons_rowland_2013_mahler_dichotomy
+# Bell–Coons–Rowland (2013): The rational-transcendental dichotomy of Mahler functions
 
 [[_index|..]]
 

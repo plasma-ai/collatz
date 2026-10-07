@@ -1,14 +1,15 @@
 ---
 name: freidlin_wentzell_2012_random_perturbations
+title: "Freidlin–Wentzell (2012): Random Perturbations of Dynamical Systems"
 desc: |
   Freidlin and Wentzell: small-noise dynamics, action functionals, and exit problems.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# freidlin_wentzell_2012_random_perturbations
+# Freidlin–Wentzell (2012): Random Perturbations of Dynamical Systems
 
 [[_index|..]]
 

@@ -1,5 +1,6 @@
 ---
 name: chamberland_2003_update_survey
+title: "Chamberland (2003): An Update on the 3x+1 Problem"
 desc: |
   Chamberland (2003): panoramic survey of the 3x+1 problem organized by attack
   surface -- the fastest map from an approach idea to its prior literature.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T06:17:50Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# chamberland_2003_update_survey
+# Chamberland (2003): An Update on the 3x+1 Problem
 
 [[_index|..]]
 

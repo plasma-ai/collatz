@@ -4,7 +4,7 @@ desc: Original scoped source-statement PASS, exact subjects and explicit exclusi
 tags: []
 sources: []
 created: 2026-09-11T06:52:03Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T12:36:28Z
 ---
 
 # kesten_1966_bounded_remainder/evidence/verify/theorem_4
@@ -17,7 +17,7 @@ updated: 2026-10-05T06:03:24Z
 
 **PASS for the original source-statement fidelity subject.** The
 [report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
-identify the independent fresh-context examination (model gpt-6-astra) as of
+identify the independent fresh-context examination (model GPT-6 Astra) as of
 2026-09-11T03:44:14Z. The subject comprises the complete original digest and
 Theorem 4 page. That revision is not in the repository's history, so both pages
 are preserved as plain files under [`assets/subject/`](assets/subject/), at

@@ -1,5 +1,6 @@
 ---
 name: hieronymi_terry_2014_ostrowski_addition_automata
+title: "Hieronymi–Terry (2014): Ostrowski numeration systems, addition and finite automata"
 desc: |
   Hieronymi-Terry (2015): addition in quadratic Ostrowski numeration systems
   is recognizable by a finite automaton.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# hieronymi_terry_2014_ostrowski_addition_automata
+# Hieronymi–Terry (2014): Ostrowski numeration systems, addition and finite automata
 
 [[_index|..]]
 

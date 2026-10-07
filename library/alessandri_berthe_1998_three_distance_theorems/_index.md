@@ -1,5 +1,6 @@
 ---
 name: alessandri_berthe_1998_three_distance_theorems
+title: "Alessandri–Berthe (1998): Three distance theorems and combinatorics on words"
 desc: |
   Alessandri-Berthe (1998): three distance theorems and their
   combinatorics-on-words generalizations.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T12:25:35Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# alessandri_berthe_1998_three_distance_theorems
+# Alessandri–Berthe (1998): Three distance theorems and combinatorics on words
 
 [[_index|..]]
 

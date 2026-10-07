@@ -1,5 +1,6 @@
 ---
 name: yamada_2025_argument_algebraic_power
+title: "Yamada (2025): A note on Laurent's paper on linear forms in two logarithms: the argument of an algebraic power"
 desc: |
   Yamada (2025): an improved lower bound for the argument of an algebraic
   power, deduced from Laurent's two-logarithm bound -- the two-variable shape
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T09:59:40Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# yamada_2025_argument_algebraic_power
+# Yamada (2025): A note on Laurent's paper on linear forms in two logarithms: the argument of an algebraic power
 
 [[_index|..]]
 

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-14T06:29:28Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T12:36:28Z
 ---
 
 # rudolph_1990_x2_x3_invariant_measures/evidence/verify/source_fidelity
@@ -20,7 +20,7 @@ updated: 2026-10-05T06:03:24Z
 
 The [report](assets/REPORT.md.txt) and [clause map](assets/SOURCE_MAP.md.txt)
 record the fresh-context examination by an isolated reviewer (model
-gpt-6-astra). They are the reviewer's documents, findings theirs; both were
+GPT-6 Astra). They are the reviewer's documents, findings theirs; both were
 reduced under convention 9 to their subject, independence facts and findings,
 with the reviewer named by role and model, and the subject revision, paths,
 slice bounds, coverage and verdict are unchanged. The two documents carry the

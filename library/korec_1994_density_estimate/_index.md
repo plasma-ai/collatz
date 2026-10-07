@@ -1,5 +1,6 @@
 ---
 name: korec_1994_density_estimate
+title: "Korec (1994): A density estimate for the 3x+1 problem"
 desc: |
   Korec (1994): the set of n whose trajectory dips below n^theta has density
   1, for every theta > log 3 / log 4.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# korec_1994_density_estimate
+# Korec (1994): A density estimate for the 3x+1 problem
 
 [[_index|..]]
 

@@ -4,7 +4,7 @@ desc: Independent fresh-context source-statement/convention fidelity PASS for Th
 tags: []
 sources: []
 created: 2026-09-11T06:25:22Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T12:36:28Z
 ---
 
 # anashin_2011_van_der_put_automata/evidence/verify/theorem_4_2
@@ -14,7 +14,7 @@ updated: 2026-10-05T06:03:24Z
 ***
 
 **Recorded verdict of the independent fresh-context reviewer (model
-gpt-6-astra): PASS within the selected source-statement/convention
+GPT-6 Astra): PASS within the selected source-statement/convention
 commission.** The [original report](assets/REPORT.md.txt) records comparisons
 F1–F14 and a failed attempt to refute the selected fidelity claim. The
 [original source map](assets/SOURCE_MAP.md.txt) gives the exact inputs,

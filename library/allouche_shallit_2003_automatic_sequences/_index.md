@@ -1,5 +1,6 @@
 ---
 name: allouche_shallit_2003_automatic_sequences
+title: "Allouche–Shallit (2003): Automatic Sequences: Theory, Applications, Generalizations"
 desc: |
   Allouche-Shallit (2003): the standard reference on automatic sequences --
   k-automatic and k-regular sequences, morphic words, and their closure and
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T09:40:35Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# allouche_shallit_2003_automatic_sequences
+# Allouche–Shallit (2003): Automatic Sequences: Theory, Applications, Generalizations
 
 [[_index|..]]
 

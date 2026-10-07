@@ -1,5 +1,6 @@
 ---
 name: anashin_2006_ergodic_transformations_padic
+title: "Anashin (2006): Ergodic transformations in the space of p-adic integers"
 desc: |
   Anashin (2006): a 1-Lipschitz map of Z_p preserves Haar measure iff it is
   bijective modulo p^k for every k and is ergodic iff it is transitive modulo
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-07T11:10:14Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# anashin_2006_ergodic_transformations_padic
+# Anashin (2006): Ergodic transformations in the space of p-adic integers
 
 [[_index|..]]
 

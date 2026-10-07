@@ -1,5 +1,6 @@
 ---
 name: wang_2006_padic_transcendence_mahler_values
+title: "Wang (2006): p-adic Transcendence and p-adic Transcendence Measures for the Values of Mahler Type Functions"
 desc: |
   Wang (2006): p-adic transcendence of f(alpha) for algebraic alpha with 0 <
   |alpha|_p < min(1, R) when f satisfies a polynomial Mahler-type functional
@@ -10,10 +11,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T06:18:25Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# wang_2006_padic_transcendence_mahler_values
+# Wang (2006): p-adic Transcendence and p-adic Transcendence Measures for the Values of Mahler Type Functions
 
 [[_index|..]]
 

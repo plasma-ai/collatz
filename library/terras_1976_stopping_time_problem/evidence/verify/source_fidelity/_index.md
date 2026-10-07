@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T01:51:24Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T12:36:28Z
 ---
 
 # terras_1976_stopping_time_problem/evidence/verify/source_fidelity
@@ -39,7 +39,7 @@ separately from those subject bytes.
 ### Subject and verdict
 
 **Reviewer:** a separately commissioned, isolated fresh-context reviewer
-(model gpt-6-astra).
+(model GPT-6 Astra).
 This is a focused source-statement fidelity review, not a proof audit, a claim
 tier review, or a grading decision.
 

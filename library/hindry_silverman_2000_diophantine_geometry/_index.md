@@ -1,14 +1,15 @@
 ---
 name: hindry_silverman_2000_diophantine_geometry
+title: "Hindry–Silverman (2000): Diophantine Geometry: An Introduction"
 desc: |
   Hindry and Silverman (2000): height conventions, S-unit equations, and finiteness versus effectivity.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# hindry_silverman_2000_diophantine_geometry
+# Hindry–Silverman (2000): Diophantine Geometry: An Introduction
 
 [[_index|..]]
 

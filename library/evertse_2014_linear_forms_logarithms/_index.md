@@ -1,5 +1,6 @@
 ---
 name: evertse_2014_linear_forms_logarithms
+title: "Evertse (2014): Linear forms in logarithms"
 desc: |
   Evertse (2014 edition): textbook chapter on Baker's lower bounds for linear
   forms in logarithms, with explicit versions and applications.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T11:10:14Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# evertse_2014_linear_forms_logarithms
+# Evertse (2014): Linear forms in logarithms
 
 [[_index|..]]
 

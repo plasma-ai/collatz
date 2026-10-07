@@ -1,5 +1,6 @@
 ---
 name: bugeaud_laurent_1996_padic_distance_powers
+title: "Bugeaud–Laurent (1996): Minoration effective de la distance p-adique entre puissances de nombres algébriques"
 desc: |
   Bugeaud-Laurent (1996): effective lower bounds for the p-adic distance
   between powers of algebraic numbers -- specialized two-variable constants
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T06:33:58Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# bugeaud_laurent_1996_padic_distance_powers
+# Bugeaud–Laurent (1996): Minoration effective de la distance p-adique entre puissances de nombres algébriques
 
 [[_index|..]]
 

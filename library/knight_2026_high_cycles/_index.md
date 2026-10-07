@@ -1,5 +1,6 @@
 ---
 name: knight_2026_high_cycles
+title: "Knight (2026): Collatz High Cycles Do Not Exist"
 desc: |
   Knight (HAL v1, 2023): the high-cycle statement, fixed-(k, x)
   definitions, and unresolved boundary.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# knight_2026_high_cycles
+# Knight (2026): Collatz High Cycles Do Not Exist
 
 [[_index|..]]
 

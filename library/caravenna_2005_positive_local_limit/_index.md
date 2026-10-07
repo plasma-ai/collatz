@@ -1,5 +1,6 @@
 ---
 name: caravenna_2005_positive_local_limit
+title: "Caravenna (2005): A Local Limit Theorem for random walks conditioned to stay positive"
 desc: |
   Caravenna's conditioned local limit theorem: held 2005 arXiv version,
   with the strict event, normal-domain hypothesis and translated-lattice
@@ -9,10 +10,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-15T08:47:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# caravenna_2005_positive_local_limit
+# Caravenna (2005): A Local Limit Theorem for random walks conditioned to stay positive
 
 [[_index|..]]
 

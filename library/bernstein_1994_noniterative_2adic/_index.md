@@ -1,5 +1,6 @@
 ---
 name: bernstein_1994_noniterative_2adic
+title: "Bernstein (1994): A non-iterative 2-adic statement of the 3N+1 conjecture"
 desc: |
   Bernstein (1994): the 3N+1 conjecture restated non-iteratively as Z^+
   contained in Phi((1/3)Z), via the 2-adic permutation Phi.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T07:09:56Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# bernstein_1994_noniterative_2adic
+# Bernstein (1994): A non-iterative 2-adic statement of the 3N+1 conjecture
 
 [[_index|..]]
 

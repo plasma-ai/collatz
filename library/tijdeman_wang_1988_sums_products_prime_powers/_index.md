@@ -1,15 +1,16 @@
 ---
 name: tijdeman_wang_1988_sums_products_prime_powers
+title: "Tijdeman–Wang (1988): Sums of products of powers of given prime numbers"
 desc: |
   Tijdeman–Wang: bounded representations by prime-power products.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T09:21:15Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# tijdeman_wang_1988_sums_products_prime_powers
+# Tijdeman–Wang (1988): Sums of products of powers of given prime numbers
 
 [[_index|..]]
 

@@ -1,5 +1,6 @@
 ---
 name: bourgain_konyagin_shparlinski_2012_cosets_small_subgroups
+title: "Bourgain–Konyagin–Shparlinski (2012): Distribution of elements of cosets of small subgroups and applications"
 desc: |
   Bourgain-Konyagin-Shparlinski (2012): distribution of small-height elements
   in cosets of small multiplicative subgroups mod p.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# bourgain_konyagin_shparlinski_2012_cosets_small_subgroups
+# Bourgain–Konyagin–Shparlinski (2012): Distribution of elements of cosets of small subgroups and applications
 
 [[_index|..]]
 

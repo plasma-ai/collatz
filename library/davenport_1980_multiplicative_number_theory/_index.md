@@ -1,14 +1,15 @@
 ---
 name: davenport_1980_multiplicative_number_theory
+title: "Davenport (1980): Multiplicative Number Theory"
 desc: |
   Davenport, second edition: Dirichlet characters and distribution estimates.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# davenport_1980_multiplicative_number_theory
+# Davenport (1980): Multiplicative Number Theory
 
 [[_index|..]]
 

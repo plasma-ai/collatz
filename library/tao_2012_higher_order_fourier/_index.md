@@ -1,14 +1,15 @@
 ---
 name: tao_2012_higher_order_fourier
+title: "Tao (2012): Higher Order Fourier Analysis"
 desc: |
   Tao: higher-order Fourier analysis, with held draft pagination distinguished.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# tao_2012_higher_order_fourier
+# Tao (2012): Higher Order Fourier Analysis
 
 [[_index|..]]
 

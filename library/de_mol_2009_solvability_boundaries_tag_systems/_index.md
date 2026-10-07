@@ -1,5 +1,6 @@
 ---
 name: de_mol_2009_solvability_boundaries_tag_systems
+title: "De Mol (2009): On the boundaries of solvability and unsolvability in tag systems. Theoretical and experimental results"
 desc: |
   De Mol (2009): survey of the boundaries of solvability and unsolvability in
   tag systems, with computer-experimental results on very small tag systems.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:33:00Z
-updated: 2026-10-07T09:32:25Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# de_mol_2009_solvability_boundaries_tag_systems
+# De Mol (2009): On the boundaries of solvability and unsolvability in tag systems. Theoretical and experimental results
 
 [[_index|..]]
 

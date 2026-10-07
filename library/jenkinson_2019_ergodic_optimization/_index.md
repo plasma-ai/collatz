@@ -1,5 +1,6 @@
 ---
 name: jenkinson_2019_ergodic_optimization
+title: "Jenkinson (2019): Ergodic Optimization in Dynamical Systems"
 desc: |
   Jenkinson (2019): survey of ergodic optimization -- maximizing measures,
   subactions, and the Mane-Conze-Guivarc'h coboundary lemma.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# jenkinson_2019_ergodic_optimization
+# Jenkinson (2019): Ergodic Optimization in Dynamical Systems
 
 [[_index|..]]
 

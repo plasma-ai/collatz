@@ -1,15 +1,16 @@
 ---
 name: adamczewski_bell_2017_mahler_functions
+title: "Adamczewski–Bell (2017): A problem about Mahler functions"
 desc: |
   Simultaneous Mahler equations in independent bases force rationality.
 tags: []
 sources: []
 license: unstated
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# adamczewski_bell_2017_mahler_functions
+# Adamczewski–Bell (2017): A problem about Mahler functions
 
 [[_index|..]]
 

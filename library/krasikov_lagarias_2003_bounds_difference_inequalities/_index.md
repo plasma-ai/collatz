@@ -1,5 +1,6 @@
 ---
 name: krasikov_lagarias_2003_bounds_difference_inequalities
+title: "Krasikov–Lagarias (2003): Bounds for the 3x+1 Problem using Difference Inequalities"
 desc: |
   Krasikov-Lagarias: the held 2002 preprint of the 2003 paper, with
   Theorems 6.1 and 2.2, Table 2 numerical data, and explicit reading
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# krasikov_lagarias_2003_bounds_difference_inequalities
+# Krasikov–Lagarias (2003): Bounds for the 3x+1 Problem using Difference Inequalities
 
 [[_index|..]]
 

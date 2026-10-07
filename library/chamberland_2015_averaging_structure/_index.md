@@ -1,5 +1,6 @@
 ---
 name: chamberland_2015_averaging_structure
+title: "Chamberland (2015): Averaging Structure in the 3x+1 Problem"
 desc: |
   Chamberland (2015): the generating functions of the iterates of the qx+r
   maps are rational with poles at the 2^n-th roots of unity, and their
@@ -9,10 +10,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T11:29:05Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# chamberland_2015_averaging_structure
+# Chamberland (2015): Averaging Structure in the 3x+1 Problem
 
 [[_index|..]]
 

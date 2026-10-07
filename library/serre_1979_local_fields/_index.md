@@ -1,14 +1,15 @@
 ---
 name: serre_1979_local_fields
+title: "Serre (1979): Local Fields"
 desc: |
   Serre (1979): discrete valuations, completion, local measure, and ramification background.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# serre_1979_local_fields
+# Serre (1979): Local Fields
 
 [[_index|..]]
 

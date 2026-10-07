@@ -1,5 +1,6 @@
 ---
 name: applegate_lagarias_1995_density_bounds_1
+title: "Applegate–Lagarias (1995): Density Bounds for the 3x+1 Problem. I. Tree-Search Method"
 desc: |
   Applegate-Lagarias (1995), part I: Theorem 1.2 gives a target-dependent
   signed predecessor bound; its statement and counting conventions are extracted.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# applegate_lagarias_1995_density_bounds_1
+# Applegate–Lagarias (1995): Density Bounds for the 3x+1 Problem. I. Tree-Search Method
 
 [[_index|..]]
 

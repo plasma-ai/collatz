@@ -1,14 +1,15 @@
 ---
 name: levin_peres_wilmer_2009_markov_chains_mixing_times
+title: "Levin–Peres–Wilmer (2009): Markov Chains and Mixing Times"
 desc: |
   Levin, Peres, and Wilmer: finite Markov chains, coupling, and mixing; first-edition source.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# levin_peres_wilmer_2009_markov_chains_mixing_times
+# Levin–Peres–Wilmer (2009): Markov Chains and Mixing Times
 
 [[_index|..]]
 

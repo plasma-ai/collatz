@@ -1,5 +1,6 @@
 ---
 name: adamczewski_faverjon_2020_multivariate_mahler
+title: "Adamczewski–Faverjon (2020): Mahler’s method in several variables and finite automata"
 desc: |
   Multivariate Mahler methods with an explicit main-paper/addendum version seam.
 tags: []
@@ -9,10 +10,10 @@ license:
   adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf: CC-BY-4.0
   adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf: unstated
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# adamczewski_faverjon_2020_multivariate_mahler
+# Adamczewski–Faverjon (2020): Mahler’s method in several variables and finite automata
 
 [[_index|..]]
 

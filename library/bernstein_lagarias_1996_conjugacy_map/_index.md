@@ -1,5 +1,6 @@
 ---
 name: bernstein_lagarias_1996_conjugacy_map
+title: "Bernstein–Lagarias (1996): The 3x+1 conjugacy map"
 desc: |
   Bernstein-Lagarias (1996): the 3x+1 conjugacy map Phi with Phi o S o
   Phi^{-1} = T, studied through its induced permutations mod 2^n.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T07:09:56Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# bernstein_lagarias_1996_conjugacy_map
+# Bernstein–Lagarias (1996): The 3x+1 conjugacy map
 
 [[_index|..]]
 

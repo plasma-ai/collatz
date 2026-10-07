@@ -1,15 +1,16 @@
 ---
 name: stewart_1975_greatest_prime_factor
+title: "Stewart (1975): The greatest prime factor of aⁿ − bⁿ"
 desc: |
   Stewart: large prime factors of cyclotomic values at prime and twice-prime indices.
 tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# stewart_1975_greatest_prime_factor
+# Stewart (1975): The greatest prime factor of aⁿ − bⁿ
 
 [[_index|..]]
 

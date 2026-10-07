@@ -1,5 +1,6 @@
 ---
 name: matveev_2000_linear_forms
+title: "Matveev (2000): An explicit lower bound for a homogeneous rational linear form in the logarithms of algebraic numbers. II"
 desc: |
   Matveev (2000), Izv. Math. 64: explicit lower bound for
   Λ = b_1 ln α_1 + ⋯ + b_n ln α_n over a number field of degree D, exponential
@@ -12,10 +13,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T08:42:53Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# matveev_2000_linear_forms
+# Matveev (2000): An explicit lower bound for a homogeneous rational linear form in the logarithms of algebraic numbers. II
 
 [[_index|..]]
 

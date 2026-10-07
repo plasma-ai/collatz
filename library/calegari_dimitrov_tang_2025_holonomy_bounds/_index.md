@@ -1,5 +1,6 @@
 ---
 name: calegari_dimitrov_tang_2025_holonomy_bounds
+title: "Calegari–Dimitrov–Tang (2025): Arithmetic holonomy bounds and effective Diophantine approximation"
 desc: |
   Calegari-Dimitrov-Tang (2025): arithmetic holonomy bounds for effective
   Diophantine approximation -- held as a candidate source for effectivity
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T09:18:33Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# calegari_dimitrov_tang_2025_holonomy_bounds
+# Calegari–Dimitrov–Tang (2025): Arithmetic holonomy bounds and effective Diophantine approximation
 
 [[_index|..]]
 

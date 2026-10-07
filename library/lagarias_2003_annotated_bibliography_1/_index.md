@@ -1,5 +1,6 @@
 ---
 name: lagarias_2003_annotated_bibliography_1
+title: "Lagarias (2003): The 3x+1 Problem: An Annotated Bibliography (1963-1999)"
 desc: |
   Lagarias: annotated 3x+1 bibliography, part I (1963-1999), one entry per
   work.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# lagarias_2003_annotated_bibliography_1
+# Lagarias (2003): The 3x+1 Problem: An Annotated Bibliography (1963-1999)
 
 [[_index|..]]
 

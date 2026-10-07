@@ -1,5 +1,6 @@
 ---
 name: misiurewicz_rodrigues_2005_real_3x1
+title: "Misiurewicz–Rodrigues (2005): Real 3x+1"
 desc: |
   Misiurewicz-Rodrigues (2005): the free semigroup of the two branch maps on
   the positive reals -- what survives of 3x+1 rigidity without the integers.
@@ -7,10 +8,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T10:54:17Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# misiurewicz_rodrigues_2005_real_3x1
+# Misiurewicz–Rodrigues (2005): Real 3x+1
 
 [[_index|..]]
 

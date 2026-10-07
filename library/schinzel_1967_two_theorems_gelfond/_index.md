@@ -1,15 +1,16 @@
 ---
 name: schinzel_1967_two_theorems_gelfond
+title: "Schinzel (1967): On two theorems of Gelfond and some of their applications"
 desc: |
   Schinzel: explicit archimedean and p-adic logarithm estimates and applications.
 tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T10:57:54Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# schinzel_1967_two_theorems_gelfond
+# Schinzel (1967): On two theorems of Gelfond and some of their applications
 
 [[_index|..]]
 

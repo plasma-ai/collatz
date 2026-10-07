@@ -1,5 +1,6 @@
 ---
 name: janssen_van_leeuwaarden_2017_spitzer_identity
+title: "Janssen–van Leeuwaarden (2017): Spitzer's identity for discrete random walks"
 desc: |
   Janssen and van Leeuwaarden, Spitzer's identity for discrete random walks:
   held 2017 manuscript, selected transform statements checked. The survival
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-15T06:53:01Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# janssen_van_leeuwaarden_2017_spitzer_identity
+# Janssen–van Leeuwaarden (2017): Spitzer's identity for discrete random walks
 
 [[_index|..]]
 

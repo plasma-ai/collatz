@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T12:36:28Z
 ---
 
 # halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/evidence/verify/equation_2
@@ -41,7 +41,7 @@ that file at the reviewed revision was byte-identical to its copy as it stood
 on 2026-09-11T06:55:09Z; the text of that date is not retained here.
 Whole-file identity processing does not enlarge those consumer ranges.
 
-The reviewer is an isolated fresh-context reviewer (model gpt-6-astra). It
+The reviewer is an isolated fresh-context reviewer (model GPT-6 Astra). It
 reports no subject authorship, collaboration or prior use, no supplied private
 author explanation or earlier review, and no ungranted semantic exposure. It
 independently rendered, displayed and read PDF pages 1–3. These are attributed

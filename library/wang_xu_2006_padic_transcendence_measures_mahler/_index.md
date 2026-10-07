@@ -1,5 +1,6 @@
 ---
 name: wang_xu_2006_padic_transcendence_measures_mahler
+title: "Wang–Xu (2006): p-adic Transcendence Measures for the Values of Functions Satisfying Algebraic Functional Equation of Mahler Type"
 desc: |
   Wang-Xu (2006): p-adic transcendence measures for f(alpha), alpha a nonzero
   point of the coefficient field in f's neighborhood of 0 inside |alpha|_p < 1,
@@ -10,10 +11,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T09:42:25Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# wang_xu_2006_padic_transcendence_measures_mahler
+# Wang–Xu (2006): p-adic Transcendence Measures for the Values of Functions Satisfying Algebraic Functional Equation of Mahler Type
 
 [[_index|..]]
 

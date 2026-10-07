@@ -1,15 +1,16 @@
 ---
 name: lagarias_2009_ternary_expansions_powers_2
+title: "Lagarias (2009): Ternary expansions of powers of 2"
 desc: |
   Uniform digit-omission bounds for 3-adic doubling; finite-hit and infinite-hit sets distinguished.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T11:05:11Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# lagarias_2009_ternary_expansions_powers_2
+# Lagarias (2009): Ternary expansions of powers of 2
 
 [[_index|..]]
 

@@ -1,5 +1,6 @@
 ---
 name: evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group
+title: "Evertse–Schlickewei–Schmidt (2002): Linear equations in variables which lie in a multiplicative group"
 desc: |
   Evertse-Schlickewei-Schmidt (2002): uniform bound on the number of
   nondegenerate solutions of linear equations in n variables from a
@@ -8,10 +9,10 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-07T07:08:31Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group
+# Evertse–Schlickewei–Schmidt (2002): Linear equations in variables which lie in a multiplicative group
 
 [[_index|..]]
 

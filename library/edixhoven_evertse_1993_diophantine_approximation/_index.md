@@ -1,14 +1,15 @@
 ---
 name: edixhoven_evertse_1993_diophantine_approximation
+title: "Edixhoven–Evertse, eds. (1993): Diophantine Approximation and Abelian Varieties"
 desc: |
   Edixhoven and Evertse (eds., 1993): approximation, Subspace Theorem, heights, and arithmetic geometry lectures.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:04:15Z
 ---
 
-# edixhoven_evertse_1993_diophantine_approximation
+# Edixhoven–Evertse, eds. (1993): Diophantine Approximation and Abelian Varieties
 
 [[_index|..]]
 
