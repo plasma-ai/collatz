@@ -1,7 +1,8 @@
 ---
 name: theory/g0_cycles/L588_corner_window_word_faithfulness
 desc: |
-  Open claim (candidate proof awaiting adversarial audit): below the
+  Open claim (candidate proof; its adversarial audits refuted the
+  dossier as stated on scope surfaces only, repairs pending): below the
   convergent horizon 137528045312, word descent and integer descent agree at
   every index of every Syracuse orbit prefix that stays above 8.32e21; word
   ascent is faithful unconditionally from the positive +1 carry. A certified
@@ -80,7 +81,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-07-29T22:10:33Z
-updated: 2026-10-03T00:56:27Z
+updated: 2026-10-07T20:08:11Z
 ---
 
 # theory/g0_cycles/L588_corner_window_word_faithfulness
@@ -109,8 +110,9 @@ tier is asserted.
 
 ***
 
-**Open; the dossier is a candidate proof awaiting independent adversarial
-audit. No tier is asserted.**
+**Open; the dossier is a candidate proof whose independent adversarial
+audits refuted it as stated on scope surfaces only (see Standing); the
+recorded repairs and a further audit are owed. No tier is asserted.**
 
 ## Proposed statement
 
@@ -307,15 +309,15 @@ formula, and the evidence re-certifies every explicit constant.
 
 \(X_\ast\) is restated as an explicit integer rather than imported from the
 conditional m = 92 window chain L227–L230, so none of that chain's hypotheses
-enters here. Nothing uses L573, L574, or L575, which are refuted as stated.
-The statement therefore carries `depends_on: []`.
+enters here. Nothing uses L573, L574, or L575 (each proved, tier 0, in its
+repaired form). The statement therefore carries `depends_on: []`.
 
 ## Standing
 
 Open; candidate proof, author-recorded, no tier. Independent verification
 (the first cycle, whose harness and report are retained at
 `evidence/verify/`) refuted one statement surface — the unqualified
-first-descent sentence, witness \(x=1\) — now repaired in place with the
+first-descent sentence, witness \(x=1\) — since repaired in place with the
 explicit \(x>X_w\) frame its own proof derives; the framed theorem and its
 certificates survived every other attack. The repaired statement's
 batch re-verification has run (most recently a third cycle, judged

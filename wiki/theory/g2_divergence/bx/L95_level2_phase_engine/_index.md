@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: [L96, L97, L100, L49]
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:02:51Z
 ---
 
 # theory/g2_divergence/bx/L95_level2_phase_engine
@@ -166,7 +166,7 @@ end-to-end genuine-T integration of the real backward tree of u0 = 8
 to depth 40, where transport, enablement, live-set predictions and
 s~ windows all match actual arithmetic) -- that failed to refute the
 claim. One cosmetic finding was folded in: the evidence's
-transfer-check labels now print the rate constants from the variables
+transfer-check labels print the rate constants from the variables
 the comparison actually uses. The review's harness is preserved as
 the second-route check under
 [[theory/g2_divergence/bx/L95_level2_phase_engine/evidence/_index|evidence]];

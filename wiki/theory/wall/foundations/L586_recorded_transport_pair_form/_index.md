@@ -52,7 +52,7 @@ depends_on:
   - L146
   - L147
 created: 2026-07-29T00:00:00Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-10-07T20:03:13Z
 ---
 
 # theory/wall/foundations/L586_recorded_transport_pair_form
@@ -162,8 +162,5 @@ has since returned to tier 1 on the refutation review filed under its
 
 **Next**
 
-1. Refute the whole full-interface statement under a fresh-context pass,
-   with the zero-cycle, primitive-word, realized-representative, and
-   external-data fences held fixed.
-2. Decide whether a genuinely external class construction avoids pair
+1. Decide whether a genuinely external class construction avoids pair
    factorization; interface-fed constructions are closed by this claim.

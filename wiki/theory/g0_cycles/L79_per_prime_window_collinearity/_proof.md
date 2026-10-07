@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:08:13Z
 ---
 
 # theory/g0_cycles/L79_per_prime_window_collinearity/_proof
@@ -25,10 +25,11 @@ B <= x_min on the least odd element of a putative positive T-cycle),
 and the window in cone form is W_B = {(n, k) in Z^2 with
 n, k >= 1 : 0 < delta_nat(n, k) < k/(3B)},
 delta_nat(n, k) = n ln 2 - k ln 3. This is
-[[theory/g0_cycles/L3_cycle_product_identity/_index|L3]]'s multiplicative
-window clause after taking natural logs; dividing the cone
-inequality by k ln 2 yields the ratio form verbatim, so both define
-the same set. Membership depends only on the ratio n/k, so W_B is a
+[[theory/g0_cycles/L3_cycle_product_identity/_index|L3]]'s positive-cycle
+bound (ii) with the floor B in place of x_min (B <= x_min only
+widens the window); dividing the cone inequality by k ln 2 yields
+L3's approximation form (iii) at the same floor, so both define the
+same set. Membership depends only on the ratio n/k, so W_B is a
 union of full integer rays (L75, the ray Zsygmondy package, ray
 clause). For a prime p not dividing 6, the divisor-lattice
 dictionary of [[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]]
@@ -89,13 +90,13 @@ The numerical radii satisfy, in exact integer arithmetic,
 (B, K0) = (2^68, 24 771 202 935) and (2^71, 70 063 542 295); the
 evidence re-verifies both inequalities exactly.
 
-Remark (consistency with the convergent clause). L3's convergent
-clause makes each individual window ratio n/k a continued-fraction
+Remark (consistency with the convergent window). L3's convergent
+window (iv) makes each individual window ratio n/k a continued-fraction
 convergent of log_2 3 (for k^2 <= x_min). Clause (ii) is a
 statement about the JOINT set of window pairs and is proved
 independently by the determinant argument above. The two are
-consistent: distinct convergents have unit-type minors, so (i)
-forbids two distinct convergent directions from both being window
+consistent: distinct convergent directions are linearly
+independent, so (ii) forbids two of them from both being window
 pairs below K0 -- only one convergent direction survives per
 K-range. QED (ii).
 

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:50:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:09:14Z
 ---
 
 # theory/g0_cycles/L136_q7_ladder_anatomy/_proof
@@ -24,9 +24,11 @@ cycle traversal has n steps, K odd members, and m maximal odd runs
 (local minima); Lambda = n ln 2 - K ln 3 is the natural-log margin;
 delta = log_2 3 = 1.58496... is the Simons--de Weger ceiling base
 (letter trap: NOT the margin). Throughout, X_0 = 695 * 2^60 (the
-published verification floor), E = 7 * 10^11 (the m-free entry
-bound), LG := log_2((162/97) X_0) (certified enclosure 70.18...),
-and S(j) := (delta^j - 1)/(delta - 1).
+verification floor L183 attributes to the journal version of
+Hercher's paper; the held arXiv v3 prints X_0 = 704 * 2^60 in
+Definition 4, p. 2, and the proof of Theorem 23, p. 15), E = 7 * 10^11
+(the m-free entry bound), LG := log_2((162/97) X_0) (certified
+enclosure 70.18...), and S(j) := (delta^j - 1)/(delta - 1).
 
 **Inputs.** The Q7 round formula below is the published per-m
 exclusion machinery -- Hercher's Thm 21 margin bound (consumed as

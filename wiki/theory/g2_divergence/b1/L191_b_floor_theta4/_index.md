@@ -45,7 +45,7 @@ depends_on:
   - L149
   - L102
 created: 2026-07-23T21:41:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:39Z
 ---
 
 # theory/g2_divergence/b1/L191_b_floor_theta4
@@ -159,8 +159,11 @@ theta_4 bad-set floor -- the area's top certified exponent]].
 **Standing.** Proved by the composition in [_proof.md](_proof.md): the
 bridge is consumed verbatim from L81, the counting rung from
 [[theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149]] at its stated
-interface, and the join is the same two-line Step 4' that L104's
-Remark 1 pre-authorizes for every new rung. Author-recorded
+interface, and the join is L104's two-line Step 4', which L81's
+floor-agnostic bridge (L81 _proof.md, Remark 1) admits for every rung
+with the same quantifiers; on 2026-10-07 that attribution was
+corrected from L104's Remark 1, which compares L104 with L81 and
+licenses no further rung. Author-recorded
 (tier 0): no independent verification record (subject revision,
 paths, verdict, grade) is retained under `evidence/verify/`; what is
 retained there is the reviewer's harness, described below. This card

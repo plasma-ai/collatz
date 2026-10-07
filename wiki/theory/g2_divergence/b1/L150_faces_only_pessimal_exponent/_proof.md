@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:02:12Z
 ---
 
 # theory/g2_divergence/b1/L150_faces_only_pessimal_exponent/_proof
@@ -199,4 +199,6 @@ placement, and proposed a (z^6 + z^8)/(1 - z^6) successor for the
 triple of the fence's actual menu -- two kills in one triple is not a
 2-of-3 placement (Lemma 2 forces exactly one sterile child per
 consecutive triple) -- and is struck for cause. The full walling is in
-`doors/placement_relabel/`.
+the
+[[research/g2_divergence/b1/faces_only_pessimal_exponent_l150/doors/placement_relabel/_index|placement_relabel]]
+door.

@@ -19,9 +19,10 @@ statement: |
   B <= x_min on the least odd element of a putative positive
   T-cycle), W_B := {(n, k) in Z^2 with n, k >= 1 :
   0 < delta_nat(n, k) < k/(3B)} where
-  delta_nat(n, k) := n ln 2 - k ln 3. This is the multiplicative
-  window clause of L3 (the cycle product identity) after taking
-  natural logs; dividing by k ln 2 gives the equivalent ratio form.
+  delta_nat(n, k) := n ln 2 - k ln 3. This is the positive-cycle
+  bound (ii) of L3 (the cycle product identity) with the floor B in
+  place of x_min; dividing by k ln 2 gives the equivalent ratio form,
+  L3's approximation form (iii) at the same floor.
   W_B constrains only the ratio n/k, so it is a union of full
   integer rays. Divisor-lattice dictionary per L73: for a prime p
   not dividing 6, p | 2^n - 3^k iff (n, -k) in L_p;
@@ -61,7 +62,7 @@ status: proved
 tier: 0
 depends_on: [L3, L73, L75, L76, L78]
 created: 2026-07-23T17:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:08:13Z
 ---
 
 # theory/g0_cycles/L79_per_prime_window_collinearity
@@ -144,9 +145,9 @@ progression point in range is a hit), while straddling primes
 satisfy the index bound, the smallness bound p < 6^sqrt(|H_p|) via
 an explicit box witness, and the near-threshold ratio
 2079 B' |det|/(1000 k1 k2) is reported (observed up to
-2118501/2124548, about 0.99715, at B' = 500 in quick mode, and up
-to about 0.99732 at B' = 1000 in full mode: the constant has
-essentially no slack to tighten).
+2118501/2124548, about 0.99715, at B' = 500 in full mode, and up
+to 64449/64622, about 0.99732, at B' = 1000, the single quick-mode
+floor: the constant has essentially no slack to tighten).
 
 **Dependency roles.**
 [[theory/g0_cycles/L3_cycle_product_identity/_index|L3 supplies the
@@ -167,20 +168,23 @@ divisor-lattice counting lane whose collinearity engine is L79]].
 **Standing.** Proved. Three reconciliations from the source corpus are
 recorded here. First, the registry row listed only L76 as a dependency;
 the page load-bearingly consumes L3 (the window cone is L3's
-multiplicative window clause after logs, and the ratio form is L3's
-ratio clause verbatim -- an equivalence that was machine-verified when
-the citation was normalized), L73 (the divisor-lattice dictionary behind
-every hit statement), L75 (window membership depends only on n/k, so W_B
-is a union of full rays), and L78 (the terminology rule, the relation
-shapes, and the sup-norm minimum behind (iv)(b)) -- all five are listed;
-the short row line was a row defect, not a mathematical one. Second,
-this page is the unique statement of this lemma in this repository; no
-duplicate claim exists. Third, clause (ii) is complementary to L3's
-convergent clause (each window ratio is a continued-fraction convergent
-of log_2 3): (ii) is a statement about the JOINT set of window pairs,
-proved independently by the determinant argument, and the two are
-consistent -- distinct convergents have unit-type minors, so (i) forbids
-two of them from being window pairs below K0. Scope notes: the statement
+positive-cycle bound (ii) at the floor B, and the ratio form is L3's
+approximation form (iii) at the same floor), L73 (the divisor-lattice
+dictionary behind every hit statement), L75 (window membership depends
+only on n/k, so W_B is a union of full rays), and L78 (the terminology
+rule, the relation shapes, and the sup-norm minimum behind (iv)(b)) --
+all five are listed; the short row line was a row defect, not a
+mathematical one. On 2026-10-07 the statement's citation of L3 was
+corrected from an unnamed "multiplicative window clause" and "ratio
+clause" to L3's named positive-cycle bound (ii) and approximation form
+(iii); the window W_B is unchanged. Second, this page is the unique
+statement of this lemma in this repository; no duplicate claim exists.
+Third, clause (ii) is complementary to L3's convergent window (iv) (each
+window ratio is a continued-fraction convergent of log_2 3): (ii) is a
+statement about the JOINT set of window pairs, proved independently by
+the determinant argument, and the two are consistent -- distinct
+convergent directions are linearly independent, so (ii) forbids two of
+them from being window pairs below K0. Scope notes: the statement
 concerns the positive-side window only; the identical determinant
 argument runs on the mirrored negative-side window and is equally true
 there, which is admissible for a counting statement (it excludes
@@ -192,9 +196,9 @@ input whose consumers live downstream (the effectivity bridge L80 and
 the capstone window clusters), and the giant-prime contrapositive is
 part of the claim itself, not an unbuilt input. No Lean declaration for
 this claim exists in this tree. Author-recorded (tier 0): no independent
-verification record (revision, scope, verdict) is retained under
-`evidence/verify/`; the standing rests on the proof and evidence named
-here.
+verification record (subject paths, date, scope, verdict) is retained
+under `evidence/verify/`; the standing rests on the proof and evidence
+named here.
 
 ## Roadmap
 

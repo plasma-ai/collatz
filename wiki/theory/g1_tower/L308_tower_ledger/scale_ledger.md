@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:40:00Z
-updated: 2026-07-23T21:40:00Z
+updated: 2026-10-07T20:08:13Z
 ---
 
 # theory/g1_tower/L308_tower_ledger/scale_ledger
@@ -31,7 +31,7 @@ corpus as [[theory/g1_tower/L521_lock_pinch_package/_index|L521]], with
 the narrative frame under L305's atlas -- plus the wall lane's
 scope annotation,
 the odd-side response identity OL2, the forced climb RL1, and
-L29(1) for unbounded-implies-divergent on integral orbits.
+L29(i) for unbounded-implies-divergent on integral orbits.
 Machine legs: this claim's `evidence/main.py` (S1/S2/S3/S5 and the
 S0 certificate battery) and L309's evidence (the SA stage-anatomy
 checks).
@@ -134,7 +134,8 @@ pigeonhole -- log2 m cancels EXACTLY and the window's odd count is
 PINNED two-sided with NO start term: O L3 = N + (v' - v) - eta+,
 i.e. delta_w = (1 + dv/N)/L3 - eta+/(N L3). The horn's window
 density sits in an explicit ribbon strictly above 1/L3 (for
-dv > 0), of width < 1/(29 L3) once every even point is >= 42 (all
+dv > eta+, e.g. dv >= (N - O)/29 once every even point is >= 42),
+of width < 1/(29 L3) once every even point is >= 42 (all
 points large on the horn at scale), shrinking to zero as the horn's
 values grow. CONTRAST with the committed (e): (e) is one-sided (a
 ceiling) and priced by the start term C_s; the mirror identity is

@@ -51,7 +51,7 @@ depends_on:
   - L343
   - L533
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:02:46Z
 ---
 
 # theory/g2_divergence/div/L534_corset_pivot_enemy_form
@@ -112,13 +112,13 @@ proposition was extracted from a source-registry row whose independent audit
 is not carried here: the claim's source-recorded warrant lives OUTSIDE the
 tree.  The proof on this page is freshly derived from L533 and L343, and the
 finite boundary arithmetic is freshly executable.  L533 and L343 both read
-tier 0 in the live ledger (lowered with this row for want of a retained
-report and distinct grade; as of 2026-09-17 they read tier 1) and are
-consumed at the standing on their own cards.
+tier 0 in the ledger (they stood at tier 1 when this row was filed and were
+lowered, like this row, for want of a retained report and distinct grade)
+and are consumed at the standing on their own cards.
 
 **Standing addendum (verification pass).**  The commissioning manager graded
-the contract-complete report of the isolated fresh-context verifier (label
-`verify_l534`) against the whole displayed row frozen on 2026-07-27.
+the contract-complete report of the isolated fresh-context verifier against
+the whole displayed row frozen on 2026-07-27.
 The verifier was charged to refute the every-fixed-slope quantifier, hover
 closure, contrapositive, closing cap, and count-ceiling insufficiency fence.
 Its strongest attack pressed the ceiling boundary for slopes arbitrarily close
@@ -126,7 +126,8 @@ to \(2/3\) with exact scans through \(j=3000\) and an all-\(j\) integer
 certificate, using \(a=3/4\) as a live convicting control; it found no
 counterexample and no proof gap.  The report verdict is **refutation-failed**,
 and the commissioner grades the report **pass**.  The hover closure consumes
-L343(a)--(c) and the enemy-form mid-band closure consumes L533(a); both rows
+L343(a)--(b), clauses (b)-(c) consume L343(c), and the enemy-form mid-band
+closure consumes L533(a); both rows
 stood at tier 1 at filing by the same filing's preceding grades.  The filing
 order was L343, then L533, then this row, exactly the order the dependency
 chain requires, and the disposition records it.  What is retained of that
@@ -137,8 +138,8 @@ with the four reviewed pages preserved as a frozen-subject snapshot under
 not retained, and the grader is named only by the commissioning role while
 the reviewed card reads "Recorded by the filing author", so no grade distinct
 from the author is shown; the description therefore confers no tier, and the
-row is author-recorded at tier 0.  L343 and L533 now read tier 0 in the live
-ledger (as of 2026-09-17 they read tier 1) and are consumed at the standing on
+row is author-recorded at tier 0.  L343 and L533 read tier 0 in the ledger
+(lowered from their tier 1 at filing) and are consumed at the standing on
 their own cards.
 
 ## Roadmap

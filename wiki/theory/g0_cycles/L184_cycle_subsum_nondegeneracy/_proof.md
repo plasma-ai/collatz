@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:00:00Z
-updated: 2026-07-23T17:00:00Z
+updated: 2026-10-07T20:13:07Z
 ---
 
 # Proof of L184 (cycle subsum nondegeneracy; boundary sharp)
@@ -78,8 +78,8 @@ twin is symmetric under swapping T_P and T_Q):
 - J contains T_Q only: |sigma_J| = n 3^k + Sigma_S.
 - J contains both: |sigma_J| = Sigma_{S^c}.
 
-(The two cases with n use the cycle equation once; properness makes
-each right-hand side a nonempty sum.) Hence the minimum over proper
+(The two cases containing T_P use the cycle equation once; properness
+makes each right-hand side a nonempty sum.) Hence the minimum over proper
 nonempty J of |sigma_J| equals min_i T_i, and
 
 min_i T_i = min_i 3^{k-1-i} 2^{b_i} >= min_i 3^{k-1-i} 2^i >= 2^{k-1}
@@ -177,8 +177,10 @@ k = 3, A = 5, S = {0, 2}, b_0 = 0, b_2 = 4, n = 5:
 
 independent of the free b_1 in {1, 2, 3}. Among the twin families is
 one at the frame of the realized twin 17-cycle -- k = 7, A = 11,
-n = 17, S = {0,1,2,3,5,6}, exponents (0,1,2,3,5,9): the cycle's own
-tuple with index 4 freed and the final exponent moved from 7 to 9.
+n = 17, S = {0,1,2,3,5,6}, exponents (0,1,2,3,5,9) on S, so that
+Sigma_S = 2363 = 17 (3^7 - 2^11): against the cycle's own tuple
+(0,1,2,3,5,6,7), index 4 is freed (the ordering forces b_4 = 4), b_5
+moves from 6 to 5 and the final exponent from 7 to 9.
 Witness families sit directly adjacent to realized solutions.
 
 **Consequence.** Nondegeneracy is a property of solutionhood --

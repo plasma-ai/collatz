@@ -52,10 +52,11 @@ statement: |
   coordinates of affine integer forms — the already-walled point-
   coordinate shape; on CLIMB nu_2(x_0 + 1) = t and the window
   response is -K exactly; the scale-independent form x + 1 falls
-  under the Blocks-note genericity in its erratum-scoped form
-  (L167). (P-C) congruence face: rho mod q^{r+j} is exactly
-  (r, E, v_0 mod q^j) data — the entry-value congruence coordinate,
-  the walled shape of the order-coupling line; dead by design rule.
+  under the scoped genericity argument of L167 ("General finite U:
+  genericity, correctly scoped"). (P-C) congruence face: rho mod
+  q^{r+j} is exactly (r, E, v_0 mod q^j) data — the entry-value
+  congruence coordinate, the walled shape of the order-coupling
+  line; dead by design rule.
   (P-T) threshold readers [rho >= f(r, E)]: P-R's finite support
   saturates every threshold along recession (worked cell
   (r, E) = (2, 6): realized support {5}); on windows they are P-W.
@@ -74,7 +75,7 @@ status: proved
 tier: 0
 depends_on: [L250, L251]
 created: 2026-07-24T03:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:59Z
 ---
 
 # theory/wall/wallb/d4_d5/L252_margin_residual_identity
@@ -116,7 +117,7 @@ available there.
 line are stated once on L206 and bind here; the anchor-generalized
 conventions, the s-form, and the mu bijection are L250's. The kill
 families and their recession grids are those of L167 (families
-L3-L6: CLIMB, DESC, JUMP_X1, JUMP_X, both the 3n+1 system and its
+P3-P6: CLIMB, DESC, JUMP_X1, JUMP_X, both the 3n+1 system and its
 twin transport); "window" data means both endpoints in hand, word
 known.
 
@@ -137,11 +138,12 @@ statement only on s = +1 cells, and the fails-somewhere witness on
 s = -1 keeps the general bound honest.
 
 **P-V scoping note (priced dependency).** The P-V prong's reach
-beyond the primary certificate observables rides L167's Blocks note
-in its erratum-scoped form. The prior audit priced this precisely:
-if the scoped Blocks note fell, P-V would narrow to
-U_PRIMARY-certificate scope; the other four prongs and M0/M1
-untouched. L167 is cited bare with that scoping carried verbatim.
+beyond the primary certificate observables rides L167's scoped
+genericity argument (its section "General finite U: genericity,
+correctly scoped"). The prior audit priced this precisely: if the
+scoped argument fell, P-V would narrow to U_PRIMARY-certificate
+scope; the other four prongs and M0/M1 untouched. L167 is cited
+bare with that scoping carried verbatim.
 
 **Mechanical gate.** No certificate is emitted. This row's
 independent T-window evaluator is cross-checked against the
@@ -182,9 +184,12 @@ conventions, s-law),
 [[theory/wall/wallb/d4_d5/L251_stabilization_terrain_closure/_index|L251]]
 (attain-or-empty, consumed by the verdict line). Cited in prose,
 outside this cluster: L209 (word-constancy wall), L207, L167 (kill
-families and the scoped Blocks note — the kill whose bar this shape
-answers to), and the fixed-target thinness genre of the door's
-earlier stratum.
+families and the scoped genericity argument — the kill whose bar this
+shape answers to), and the fixed-target thinness genre of the door's
+earlier stratum. Corrected 2026-10-07: the statement's P-V citation
+of L167 named a "Blocks note" that L167 does not carry under that
+name; it now names L167's scoped genericity section, and the body
+names L167's kill families by their labels there, P3-P6.
 
 ## Roadmap
 
@@ -204,8 +209,8 @@ earlier stratum.
   or a reader of genuinely different type can produce recession columns — named,
   not claimed.
 - [ ] P-V's reach beyond the primary certificate observables rides
-  L167's Blocks note in its erratum-scoped form: a priced
-  dependency — if the scoped note fell, P-V would narrow to
+  L167's scoped genericity argument: a priced
+  dependency — if the scoped argument fell, P-V would narrow to
   U_PRIMARY-certificate scope, the other prongs untouched.
 - [ ] Tier 0: author-recorded; the prior corpus's adversarial
   verification does not transfer, so the tier must be re-earned on
@@ -219,8 +224,8 @@ earlier stratum.
 2. Independent fresh-context verification to re-earn the tier; the
    recorded attack surfaces are prong-partition totality and the
    twelve-for-twelve per-cell counts.
-3. Track the L167 Blocks-note scoping: any change there re-prices
-   P-V and only P-V.
+3. Track the scoping of L167's genericity argument: any change there
+   re-prices P-V and only P-V.
 
 ## Research
 

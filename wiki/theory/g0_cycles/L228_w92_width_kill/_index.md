@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: [L227, L119, L183]
 created: 2026-07-23T16:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:09:14Z
 ---
 
 # theory/g0_cycles/L228_w92_width_kill
@@ -121,12 +121,15 @@ exactly the gap that L230 prices: the floor at which the same test would
 kill candidate 1 is the closing price X* = 17233559145553948757361.
 Author-recorded (tier 0): no independent verification record (revision,
 scope, verdict) is retained under `evidence/verify/`; the standing rests
-on the proof and evidence named here.
+on the proof and evidence named here. Disclosure (2026-10-07): the C2
+literature link was moved from the 2020 Barina card, which reaches only 2^68,
+to the 2025 Barina source, whose Section 6 reports coverage below 2^71.
 
 **Literature.** The non-claim pins are shelf-grounded:
-[[../library/barina_2020_convergence_verification/_index|the cycles shelf's Barina card
-grounds C2, the floor the width test invokes directly as
-xbar = X0]], and
+[[../library/barina_2025_improved_verification_limit/section_6|Barina's 2025
+coverage below 2^71 grounds C2, the floor the width test invokes directly as
+xbar = X0]] (the 2020 Barina card covers only the range below 2^68 and does
+not supply this floor), and
 [[../library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
 Simons-de Weger card grounds C7, which reaches this page only
 through L227's population]].

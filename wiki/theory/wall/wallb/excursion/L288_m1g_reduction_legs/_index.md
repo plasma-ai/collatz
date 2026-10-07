@@ -91,7 +91,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:59Z
 ---
 
 # theory/wall/wallb/excursion/L288_m1g_reduction_legs
@@ -196,9 +196,11 @@ its successors in this stratum.
 
 1. Independent fresh-context verification to earn tier 1; the
    attack surfaces are the three exact legs and the BFS baselines.
-2. Any proof attempt on port maximization must consume magnitude
-   data — RX1's port factors are exactly what the congruence
-   relaxation discards (RX3); that is the row's standing direction.
+2. Port maximization for all r is refuted from r = 22
+   ([[theory/wall/wallb/excursion/L314_diagonal_break/_index|L314]]);
+   its certification through r = 21 consumed magnitude data (the
+   value floor of L297 and L314), as RX3 requires of any proof.
+   Nothing on this row remains to attempt in that direction.
 3. The minus mirror stays dormant until something downstream
    consumes it — closing it means restating RX2/RX3 at c = -1 with
    proofs and sharpness controls.

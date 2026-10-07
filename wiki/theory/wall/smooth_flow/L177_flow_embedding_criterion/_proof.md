@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:11:40Z
 ---
 
 # theory/wall/smooth_flow/L177_flow_embedding_criterion/_proof
@@ -27,7 +27,9 @@ f'(0) = 1/2, f'(-1) = 3/2, f' > 0 on [-1, 0], f > id on (-1, 0) --
 and phi_0, phi_1, s0, s1, E are its Koenigs data. The only
 classical import is the Koenigs linearization theorem for analytic
 hyperbolic germs (Milnor, *Dynamics in One Complex Variable*,
-sec. 8; Koenigs 1884), and it is used only in (1) => (2).
+sec. 8; Koenigs 1884): the preliminaries cite it for the existence
+of the two clocks of a general member of the class, and its
+analytic extension of the linearizers is used only in (1) => (2).
 
 ## Preliminaries
 
@@ -50,8 +52,10 @@ deformation members with certified preconditions) the existence,
 normalization, and two-sided bounds on the end segments are
 re-proven quantitatively by the telescoped tail lemmas in the proof
 of
-[[theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_proof|L171]],
-with no citation consumed. The defining limits give the functional
+[[theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_proof|L171]]
+(stated there for f_C; L178's proof runs the same lemmas with
+per-map certified constants for its deformation member), with no
+citation consumed. The defining limits give the functional
 equations phi_0(f(x)) = phi_0(x)/2 and phi_1(f(x)) = (3/2)
 phi_1(x), which propagate both linearizers from the end segments to
 all of (-1, 0). Both are strictly increasing where defined:
@@ -209,8 +213,7 @@ analytic, with F^t(-1) = -1 and (F^t)'(-1) = (3/2)^t.
 *Joint continuity on R x [-1, 0].* Interior joint continuity is
 noted above; the endpoint fibers remain. Fix T > 0 and let
 t in [-T, T]. Monotonicity of each F^t in x and the group law give
-the sandwich F^(-T)(x) <= F^t(x) <= F^T(x) for all x (apply the
-increasing map F^t to F^(-T)... F^0 ordering, or directly: s0 is
+the sandwich F^(-T)(x) <= F^t(x) <= F^T(x) for all x (s0 is
 increasing and s0(F^t(x)) = s0(x) + t is monotone in t). Both
 envelope maps are fixed continuous self-maps of [-1, 0] fixing the
 endpoints, so as x -> 0^- both tend to 0 and as x -> -1^+ both
@@ -250,10 +253,12 @@ nonzero derivative is all that (ii) uses). QED
   point, stated for commuting maps and kept self-contained (the
   same mechanism underlies Szekeres-style regular-iteration
   uniqueness; cf. Kuczma, *Functional Equations in a Single
-  Variable*). The only classical import anywhere is analyticity of
-  the Koenigs germ, consumed only in (1) => (2); direction
-  (3) => (1), which the corollary uses, is fully self-contained
-  here.
+  Variable*). The only classical import anywhere is Koenigs'
+  theorem: the existence of the two clocks for a general member of
+  the class (re-proven for f_C by L171's tail lemmas) and the
+  analyticity of the Koenigs germ, consumed only in (1) => (2);
+  direction (3) => (1), which the corollary uses, is
+  self-contained here given the two clocks.
 - Direction (3) => (1) is deliberately hypothesis-light. Endpoint
   fixing is hypothesis (ii), not derived -- though it is forced if
   each F^t is additionally continuous with t -> F^t(p) continuous

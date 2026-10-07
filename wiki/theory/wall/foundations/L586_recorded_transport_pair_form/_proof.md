@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-07-29T23:28:42Z
+updated: 2026-10-07T20:03:13Z
 ---
 
 # theory/wall/foundations/L586_recorded_transport_pair_form/_proof
@@ -157,12 +157,12 @@ component meets two of the three.  \(\square\)
 The bound \(3n+c\ge2\) uses only \(c\ge-1\), and \(3n+c\le-2\) only
 \(c\le1\): the lemma is exactly the statement that neither twin's shift is
 large enough to cross the origin.  This is where the *smallness* of the sign
-datum enters, and it is the only place it does.  **Calibration fence:** in
-the charter-form family \(M_{3,c}\) of L146/L147 the lemma holds for
-\(c=\pm1\) and fails at every larger odd \(|c|\), always first at the seed
-\(n=\mp1\): at \(|c|=3\) the crossing lands on \(0\), and from \(|c|=5\) it
-lands strictly across.  The one-bit-per-component reading of the mark exists
-only under this lemma.
+datum enters, and it is the only place it does.  **Calibration fence:** the
+lemma holds for \(c=\pm1\), the only signs of the charter-form family
+\(M_{3,c}\) of L146/L147; extended to every larger odd \(|c|\) it fails,
+always first at the seed \(n=\mp1\): at \(|c|=3\) the crossing lands on
+\(0\), and from \(|c|=5\) it lands strictly across.  The
+one-bit-per-component reading of the mark exists only under this lemma.
 
 ### Lemma 2 (components are forward-merge classes)
 

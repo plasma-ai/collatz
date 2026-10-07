@@ -33,7 +33,7 @@ status: proved
 tier: 0
 depends_on: [L690]
 created: 2026-07-31T16:55:23Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:08:41Z
 ---
 
 # theory/spine_potential/L691_keyhole_ladder_optimum
@@ -61,7 +61,7 @@ information the reading family can carry.
 
 ## Proof
 
-Clauses (i)–(iii) are proved at their kernel form:
+Clauses (i) and (iii) are proved at their kernel form:
 `Collatz.KeyholeRigidity.res_zero_eq_res_one` (i) and
 `Collatz.KeyholeRigidity.res_succ_iff` (iii) in
 `lean/Collatz/SpinePotential/L690_KeyholeLadderRigidity/KeyholeRigidityCore.lean`
@@ -71,8 +71,11 @@ that package's Question 3 (iv) (candidate proof: at a tight `(A,1)` rung collide
 seeds are adjacent with `[-3 nu]_{2^A} in {0,1,2}`; reduction mod 16 leaves
 `{0, 5, 10}`; the `(4,3)` anchor numerators `{0, 7, 14}` against threshold 5
 kill the last two; the converse is (i)); the content survived the rigidity
-package's independent hostile cycle and the commissioning chain's graded
-audit — verification report and grading record at
+package's one independent fresh-context adversarial cycle, graded on the
+commissioning chain's grading record (the optimum's component was
+refuted-as-stated on its evidence-coverage prose only, the mathematics
+surviving, and repaired by the author) — verification report and grading
+record at
 [[theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/verify/_index|L690's shared derivation verification package]].
 
 ## Scope and sign-site
@@ -95,10 +98,10 @@ from `lean/`.
 
 ## Current standing
 
-Proved, tier 0 — author-recorded. Clause content survived independent
-verification cycles (the rigidity package's independent verification; an
-in-chain graded audit); this card/statement pairing is newly minted and has
-not itself been audited.
+Proved, tier 0 — author-recorded. Clause content survived one independent
+verification cycle (the rigidity package's report, graded on the
+commissioning chain's record); this card/statement pairing has not itself
+been audited.
 Kernel backing covers (i) and (iii) exactly; (ii) and (iv) are prose-side.
 
 ## Roadmap

@@ -19,9 +19,10 @@ statement: |
   q odd >= 3, L_q = log2 q, and carry no general-q claim). MARF
   class over a template (K, m, U) as in L167, K >= 2, U = U_PRIMARY
   = {x, x+1, x-1, x+3, 3x+1} committed, general finite U under the
-  genericity proviso of L167's Blocks note as a hypothesis; block
-  aggregates B1 (forms c(x+1)), B0 (forms cx); E_C := alpha*K*(L3
-  - 1) - K*B1, E_D := -K*(alpha + B0). s3 = potential-indexed
+  genericity proviso of L167's proof section "General finite U:
+  genericity, correctly scoped" as a hypothesis; block aggregates
+  B1 (forms c(x+1)), B0 (forms cx); E_C := alpha*K*(L3 - 1) -
+  K*B1, E_D := -K*(alpha + B0). s3 = potential-indexed
   schedules: delta(x) = delta_r(R(x)) for a function delta_r on
   R's value range ("the requirement vanishes as the potential
   falls").
@@ -97,7 +98,7 @@ status: proved
 tier: 0
 depends_on: [L202]
 created: 2026-07-24T03:58:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:03Z
 ---
 
 # theory/wall/wallb/d2_d3/L203_s3_confrontation
@@ -222,7 +223,10 @@ five branches was hunted and none exists, the two horns being
 exhaustive by the zero-slack LP; the pure-gamma cycle death was
 re-derived; and the erratum-scoping of the general-U proviso was
 verified. Old-world verification history does not transfer as tier:
-filed tier 0, the area verification ceremony re-grades.
+filed tier 0, the area verification ceremony re-grades. On 2026-10-07 the
+statement's locator for the genericity proviso was corrected from
+"L167's Blocks note", which no L167 page carries, to the L167 proof
+section that states it; the mathematics is unchanged.
 
 ## Roadmap
 

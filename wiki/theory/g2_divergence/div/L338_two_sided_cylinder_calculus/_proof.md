@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:44:26Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:02:46Z
 ---
 
 # theory/g2_divergence/div/L338_two_sided_cylinder_calculus/_proof
@@ -130,7 +130,7 @@ ratio the chain consumes is first over last). Hence
 Since (L-1) log2 3 is irrational for L >= 2 (3^{L-1} is not a power
 of 2), E > (L-1) log2 3 - 1 forces the integer bound
 E >= floor((L-1) log2 3). Combining with the combinatorial floor
-E >= E_min(L) of L329(c):
+E >= E_min(L) of L329(b):
 
 E >= E_dyn(L) := max(E_min(L), floor((L-1) log2 3)). QED.
 

@@ -61,7 +61,7 @@ status: proved
 tier: 0
 depends_on: [L206, L207]
 created: 2026-07-24T03:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:30Z
 ---
 
 # theory/wall/wallb/d4_d5/L208_point_fixed_truth_flip
@@ -206,30 +206,29 @@ transport-covariant reading stays sign-blind, so the door neither
 pivots nor folds on this row]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its
-author at tier 0. The claim survived two prior independent
-adversarial verifications rebuilt away from here, both against the
-FENCED form, which is the form this page states. A fresh-context
-refutation attempt under the full audit contract (the source
-record's frozen verification report; a parallel grading record
-files the same subject under another letter) re-derived the closed form, the
-exit count, the descent leg, and Lemma S by hand, swept every battery
-statement against small-x boundaries, and returned a split verdict:
-the core (i)-(iii) and the battery REFUTATION-FAILED; the covariant
-control's unfenced ascent SENTENCE refuted-as-written at x = 1 --
-the one real refutation of its batch, repaired by the custodial
-fence this page carries. A later from-scratch adversarial pass
-confirmed the fenced form: it attacked the exit count at the
-off-by-one, checked the edge s = 2, verified the big members
-3*2^181 - 1 and 5*2^200 - 1, proved x = 1 is the only shell
-exception (grid to 10^5), and verified the machine guard is real.
-Neither verdict transfers tier. The coordinate identity consumed
-from L207's cross-reference (b) was re-derived independently in both
-passes as a one-line 2-adic fact, and is re-derived again in this
-folder's evidence. The machine evidence rebuilds the full battery
-(mirror-control leg first, then the letter, order, exit, dual-ball,
-covariant-control, and bookkeeping legs) and vendors the Lemma S
-legs as re-derivations; the fence's counterexample is asserted
-positively (x = 1 on the shell, fixed).
+author at tier 0. This card describes earlier independent
+adversarial scrutiny, none of it with a record retained in this
+repository (subject paths and date, scope, verdict, grade), so none
+of it confers a tier: two verifications performed outside this
+repository, described as run against the FENCED form this page
+states; a fresh-context refutation attempt that re-derived the
+closed form, the exit count, the descent leg, and Lemma S by hand,
+swept every battery statement against small-x boundaries, and
+returned a split verdict -- the core (i)-(iii) and the battery
+REFUTATION-FAILED, the covariant control's then-unfenced ascent
+SENTENCE refuted-as-written at x = 1, repaired by the custodial
+fence this page carries; and a later from-scratch adversarial pass
+on the fenced form that attacked the exit count at the off-by-one,
+checked the edge s = 2, verified the big members 3*2^181 - 1 and
+5*2^200 - 1, proved x = 1 is the only shell exception (grid to
+10^5), and verified the machine guard is real. The coordinate
+identity consumed from L207's cross-reference (b) was re-derived
+independently in the last two passes as a one-line 2-adic fact, and
+is re-derived again in this folder's evidence. The machine evidence
+rebuilds the full battery (mirror-control leg first, then the letter,
+order, exit, dual-ball, covariant-control, and bookkeeping legs) and
+vendors the Lemma S legs as re-derivations; the fence's
+counterexample is asserted positively (x = 1 on the shell, fixed).
 
 ## Roadmap
 

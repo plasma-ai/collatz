@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: [L219]
 created: 2026-07-23T22:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:11:40Z
 ---
 
 # theory/wall/adelic/L220_anti_collision_place_two
@@ -65,7 +65,7 @@ bijection cross-check. Quick ~0.1 s, full ~2 s.
 
 **Significance.** Where a generic S-unit or subspace-theorem count of
 collisions among k-term sums of the shape sum 3^{a_i} 2^{b_i} pays
-exponential-in-k losses (the
+super-exponential-in-k losses (the
 [[../library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|S-unit shelf's held
 Evertse–Schlickewei–Schmidt card grounds this consistency-only
 contrast]], not a dependency), the structured Collatz family has an
@@ -98,7 +98,10 @@ words of length A with exactly k ones, all sharing Delta(V) =
 2^A - 3^k. The agreement length of two A-periodic words is computed
 on the infinite periodizations; two distinct words of the same
 length differ within one period, so ell <= A - 1 — equality
-ell = A - 1 occurs for words agreeing on all letters but the last.
+ell = A - 1 occurs for words agreeing on all letters but the last,
+which have different numbers of ones; two distinct words of one
+stratum differ in at least two letters, so within a stratum
+ell <= A - 2 and the ceiling A - 1 is not attained.
 The negation twin needs no separate statement: C(V) is
 twin-independent, and d enters only through the scope corollary's
 form D.
@@ -127,11 +130,11 @@ modes: the valuation identity and the ell <= A - 1 ceiling on every
 pair of the strata (9, 4), (10, 6) and — full mode — (12, 7),
 with per-stratum injectivity mod 2^A and the exact second-moment
 (Parseval surrogate) identity on each; the W1_2 corollary displayed
-on seeded samples; and the exhaustive integrality-distance census
-at (24, 15) over the window [1, 4095] — all 1,307,504 words —
-reproducing the corrected run-strata table on the walled door
-exactly, the geometric-null histogram figures, and the 330 = 330
-bijection cross-check, in exact arithmetic.
+on seeded samples; and — full mode — the exhaustive
+integrality-distance census at (24, 15) over the window [1, 4095]
+— all 1,307,504 words — reproducing the corrected run-strata table
+on the walled door exactly, the geometric-null histogram figures,
+and the 330 = 330 bijection cross-check, in exact arithmetic.
 
 ## Roadmap
 

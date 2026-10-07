@@ -8,14 +8,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T22:10:33Z
-updated: 2026-07-29T22:10:33Z
+updated: 2026-10-07T20:08:11Z
 ---
 
 # Candidate proof: descent word-faithfulness above the envelope floor
 
 ***
 
-**Candidate proof awaiting adversarial audit.** The argument is self-contained
+**Candidate proof; its adversarial audits (see the card's Standing) refuted
+the dossier as stated on scope surfaces only.** The argument is self-contained
 apart from its transparent finite exact-arithmetic leg, `evidence/main.py`. It
 consumes no other claim as a premise and assigns itself no tier. For
 orientation only, the map conventions match L1 and L2 (both tier 1), the
@@ -394,7 +395,7 @@ weights \(c_0,\dots,c_{j-1}\): it needs no orbit iteration and no per-index
 threshold, only the word and the one number \(x\). It is the exact frame
 condition \(3^ix+\rho_i>X_w2^{c_i}\) with the positive carry dropped, so it is
 conservative in the safe direction. For \(x\) above the corner floor it holds
-whenever \(E_j<\log_2 1.35=0.4330\ldots\).
+whenever \(E_j<\log_2 1.35=0.4329\ldots\).
 
 For the first-descent corollary, suppose \(x>X_w\) — the hypothesis is
 load-bearing, not decorative: \(x=1\) has word descent at \(j=1\) and no
@@ -569,7 +570,7 @@ admissible weight there — where the envelope reaches about
 `evidence/main.py` runs it. Representative worst cases: \(j=41\) at the
 convergent \(c=65\); \(j=121\) at \(c=192\), clearing the floor by less
 than a factor \(1.2\) — the tightest index of the sub-horizon; \(j=122\) at
-\(c=194\) with an order of magnitude to spare.
+\(c=194\), clearing it by a factor about \(1.97\).
 
 The failure at \(j=123\) is the method's ceiling, not the term-wise
 relaxation's. The extremal cap-feasible weight assignment at \((123,195)\) is
@@ -587,8 +588,9 @@ carry is exactly
 Every upper envelope derived from the chain and realizability caps alone must
 dominate that assignment, so every such envelope fails the test at
 \((123,195)\): deleting the frame past \(j=122\) by a residue-blind
-word-level bound of this shape is impossible whatever its constants, and
-further progress needs residue-class information. (For scale, the chain carry
+word-level bound of this shape is impossible whatever its constants. That is
+all that is proved; that every route past \(j=122\) needs residue-class
+information is not. (For scale, the chain carry
 runs as \((3/2)^{\,j-1}\), and exactly
 \((3/2)^{125}<T'_{\mathrm{odd}}\le(3/2)^{126}\).)
 

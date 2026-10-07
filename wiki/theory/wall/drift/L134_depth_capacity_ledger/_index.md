@@ -64,7 +64,7 @@ status: proved
 tier: 1
 depends_on: [L63]
 created: 2026-07-23T20:45:00Z
-updated: 2026-09-18T21:00:00Z
+updated: 2026-10-07T20:03:03Z
 ---
 
 # theory/wall/drift/L134_depth_capacity_ledger
@@ -127,9 +127,9 @@ whether such spans OCCUR on real orbits is entry-tracking territory (L65, L94
 terrain), untouched here. Cycles untouched; window discrepancy untouched. This
 page prices spans, it does not count them: see the
 [[research/wall/drift/depth_capacity_ledger_l134/doors/which_spans_occur/_index|which_spans_occur]]
-door. Distinctness in (iii) is a real hypothesis, not decoration — a
-cycle-containing span has repeated odd values and the cap can fail there (the
-machine evidence carries a negative control).
+door. Distinctness in (iii) is a real hypothesis, not decoration — a span
+that covers an odd cycle value twice has repeated odd values and the cap can
+fail there (the machine evidence carries a negative control).
 
 **Area frame.** [[theory/wall/_index|The wall chapter frames the
 depth-capacity ledger as the drift family's accounting backbone:
@@ -189,17 +189,22 @@ proves (Finding 7, note). The grade's PASS is the tier-1 acceptance: this
 card cites the grade (`grade.md`) and the report (`report.md`) and asserts
 no tier of its own. It applies to the statement field with its Conventions
 and Scope paragraphs, [_proof.md](_proof.md), `evidence/_index.md` and
-`evidence/main.py` as they stood on 2026-09-18, which are the current
-text: none of the findings' wording, docstring or harness suggestions is
-applied, and since that date this folder has changed only in this card's
-tier line, `updated:` stamp and body (Standing and Roadmap), the `verify/`
-row and `updated:` stamp in `evidence/_index.md`, and the added
-`evidence/verify/` record; when any finding's repair is made, it is an edit
-to a reviewed byte disclosed here. The grade's first condition: L63, the
-one declared premise (its (ii) certificate chain carries the log shape of
-(iii); L29 is terrain whose one used direction the proof proves itself),
-stood proved at tier 1 with no stale mark in the live ledger at this
-filing, on its own retained record under
+`evidence/main.py` as they stood on 2026-09-18. Since that date this
+folder has changed only in this card's tier line, `updated:` stamp and body
+(Standing and Roadmap), the `verify/` row and `updated:` stamp in
+`evidence/_index.md`, the added `evidence/verify/` record, and two finding
+repairs made on 2026-10-07, each an edit to a reviewed byte that the filed
+report did not review: the Scope sentence on cycle-containing spans reads
+as Finding 1 proposes, and `_proof.md` (iv)(c) cites the one-line floor
+argument rather than (iii)'s conditional second bound (Finding 2); neither
+touches the statement field or a proof step's mathematics. The other
+findings' wording, docstring and harness suggestions are not applied; when
+any is made, it is an edit to a reviewed byte disclosed here. The
+grade's first condition: L63, the one declared premise (its (ii)
+certificate chain carries the log shape of (iii); L29 is terrain whose
+one used direction the proof proves itself), stood proved at tier 1 with
+no stale mark in the live ledger at this filing, on its own retained
+record under
 [[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/_index|its card's evidence/verify/refutation_review/]];
 the acceptance is in force in that order, L63 first and then L134. If L63
 later falls to tier 0 for want of a retained record rather than by
@@ -224,17 +229,15 @@ tier 2 is not in question.
   reviewer's programs, transcript and five planted controls, with the
   outputs captured at filing, the grader's check, and the grade PASS by a
   grader distinct from author and reviewer.
-- [ ] The review's non-blocking suggestions, each an edit to a reviewed
-  byte to be disclosed on the standing line when made, the filed report
-  never edited to imply it reviewed the repair: in the Scope paragraph
-  write "a span that covers an odd cycle value twice has repeated odd
-  values" (Finding 1); write "natural log" once in (iii) (Finding 7); in
-  `_proof.md` (iv)(c), cite the one-line floor argument (each factor at
-  most 1 + 1/(3 V_S), no distinctness needed) rather than (iii)'s
-  conditional second bound (Finding 2); make the `main.py` docstring's
-  "before cycle entry" precise (cycle entry at index 109, the first
-  repeated value at index 112) (Finding 3); keep the equality-case leg on
-  the ride of 3, the leg that pins the cap's exact form (Finding 4).
+- [ ] The review's remaining non-blocking suggestions, each an edit to a
+  reviewed byte to be disclosed on the standing line when made, the filed
+  report never edited to imply it reviewed the repair: write "natural log"
+  once in (iii) (Finding 7); make the `main.py` docstring's "before cycle
+  entry" precise (cycle entry at index 109, the first repeated value at
+  index 112) (Finding 3); keep the equality-case leg on the ride of 3, the
+  leg that pins the cap's exact form (Finding 4). Findings 1 (Scope
+  wording) and 2 (`_proof.md` (iv)(c) citation) were repaired on
+  2026-10-07 and are disclosed on the standing line.
 - [x] Machine evidence green in quick and full modes; the ledger
   display is attained with zero slack at every span, and the packing
   cap is attained exactly on the ride of 3.

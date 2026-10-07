@@ -69,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L591, L328, L379, L381, L577, L578, L579]
 created: 2026-07-30T02:32:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:08:24Z
 ---
 
 # theory/g1_tower/L595_pd_pair_three_log_exclusion
@@ -136,7 +136,7 @@ Proved, tier 0 — author-recorded, at rung Conditional: the `u ≠ 1` face is
 conditional on the archimedean three-log import (L591, interface C1/(I.1));
 the `u = 1` face runs on L328 (tier 1) and is import-free. An independent
 fresh-context adversarial pass, charged to refute and reading only
-bytes at the pin of 2026-07-30, verified every
+the card, proof and evidence as they stood on 2026-07-30, verified every
 C1/Matveev hypothesis under the actual instantiation, certified the δ*(M)
 crossing on a disjoint exact-rational route
 (δ*(1) = 35,951,313,184,772, δ*(3) = 259,805,692,301,158,
@@ -144,33 +144,31 @@ crossing on a disjoint exact-rational route
 and failed to refute the pairwise engine or the qualitative corollary; the
 refuted surface was a former explicit rate display
 φ(Q) = c''·(Q/5)/(C·log2(Q/5)) — its c'' was never defined and the
-load-bearing inversion of δ*(M) was never derived — so the statement now
+load-bearing inversion of δ*(M) was never derived — so the statement
 carries the surviving qualitative corollary only, with the inversion
-recorded as owed work below. Tier stays 0 on this row's own gate — the
-`u ≠ 1` face rides the L591 import at rung Conditional and no booking
-is asserted here; of the consumed L577/L578/L579 rows L577 and L579 read
-tier 1 in the live ledger (L579 on the retained review of its card as of
-2026-09-18T03:50:30Z; as of 2026-09-18T05:42:56Z it read tier 0), while
-L578 reads tier 0 for want of a retained record of its own (as of
-2026-09-18T00:26:09Z it read tier 1). The statement records its rung
-honestly; nothing here promotes.
+recorded as owed work below. No record of that pass is retained under
+`evidence/`, so it warrants no tier. Tier stays 0 on this row's own
+gate — the `u ≠ 1` face rides the L591 import at rung Conditional and no
+booking is asserted here; of the consumed L577/L578/L579 rows L577 and
+L579 read tier 1 in the ledger (L579 on the retained review of its
+card), while L578 reads tier 0 for want of a retained record of its own.
+The statement records its rung honestly; nothing here promotes.
 
 ## Priority: UNCHECKED, and blocking
 
 Linear forms in logarithms applied to 3x+1 structures are classical on
 the cycle side (Steiner; Simons–de Weger). Whether the divergent-side
 pd/witness application appears in print is UNCHECKED — the primary-source
-pass has not run; it is pending beside the import row's
-transcription task. Until it lands, this card asserts nothing about
+pass has not run. Until it lands, this card asserts nothing about
 priority, in any wording.
 
 ## Roadmap
 
 - [x] Statement, proof, and runnable evidence filed; the source route on
   L428's ladder points here.
-- [x] Independent fresh-context adversarial pass (run at the pin above;
-  the engine and the qualitative corollary survived; the undefined-rate
-  display excised from the statement).
+- [x] Independent fresh-context adversarial pass (run on 2026-07-30, no
+  record retained; the engine and the qualitative corollary survived; the
+  undefined-rate display excised from the statement).
 - [ ] The owed quantitative form: derive an explicit φ by inverting the
   monotone δ*(M) — a named positive constant, an explicit onset, and the
   inequality δ*(2^{φ(Q)}) ≤ Q/5 past it. Owed work; no rate display

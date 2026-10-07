@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:09:39Z
-updated: 2026-07-23T19:09:39Z
+updated: 2026-10-07T20:04:49Z
 ---
 
 # L374 — proof: the m = 92-stack free kills, ladder closures, and instrument rebuild
@@ -102,8 +102,9 @@ e_0 = 0; so if e_0 = 0 then either N_0 = 0 (descent fires) or
 the window. Hence either descent fires, or e_0 = -k with k >= 1 and
 y_0 = 2^k x_min + N, N odd: the **root state (k, N)**. The six kills
 below exclude root states; the census of root states with |N| bounded
-through B0 (|N| < 2^k x_min / T_j <= 2^k X*_j(94) / T_j) is the L238
-cell structure the kills are filed against.
+through B0 (|N| < 2^k x_min / T_j <= 2^k X*_j(94) / T_j), taken at the
+spine (K, A) cells of the L238 census, is the cell structure the kills
+are filed against (L238 itself lists only the (K, A) exponent pairs).
 
 ## 3. The six kills
 

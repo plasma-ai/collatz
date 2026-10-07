@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-27T00:00:00Z
+updated: 2026-10-07T20:11:40Z
 ---
 
 # theory/wall/wallb/d4_d5/L560_affine_collapse_repair/_proof
@@ -143,13 +143,14 @@ is `{z == -inv(3) mod 2^(T+1)}` and Lemma 4 with `k = 1` gives one class mod
 `2^(T+2)`, density `2^-(T+2)`; the residue is `-2 inv(3) mod 2^(T+2)`. QED
 
 **Remark (why the row is stated here and not imported).** The corresponding row
-of the tier-0 exclusion ledger L204 prices this compound family at "one residue
-class mod `2^(t+2)` per depth, union density `2^-(t_min+1)`" — the parameter
-prices, one factor of two off the member prices proved above. L204's own JUMP_X1
-and JUMP_X rows apply the Lemma 4 factor; its compound row does not. At
-`K = 1, m = 0` (so `T = t_min = 7`) the union is `x == 170 mod 512` of density
-`1/512`, not `1/256`. The present row is therefore proved here rather than
-cited, and this claim declares no dependency on L204.
+of the exclusion ledger L204 (tier 0, since refuted as stated at that row)
+prices this compound family at "one residue class mod `2^(t+2)` per depth,
+union density `2^-(t_min+1)`" — the parameter prices, one factor of two off
+the member prices proved above. L204's own JUMP_X1 and JUMP_X rows apply the
+Lemma 4 factor; its compound row does not. At `K = 1, m = 0` (so
+`T = t_min = 7`) the union is `x == 170 mod 512` of density `1/512`, not
+`1/256`. The present row is therefore proved here rather than cited, and this
+claim declares no dependency on L204.
 
 **Lemma 6 (disjointness and exact totals).** For every template, the four
 standard unions at depth `>= T` (`T >= t_min`) are pairwise disjoint, and
@@ -337,6 +338,6 @@ identity and transport (Lemmas 1–3), the entire corrected price sheet
   explicitly; "small" is never used as a quantifier.
 - The verdict is stated at `q = 3` and its twin. Lemma 8's price sheet is
   family-uniform, but no `q = 5, 9` decrease kill is claimed.
-- No dependency on the tier-0 exclusion ledger L204: every row this verdict
-  consumes is proved in Section 2, and one of L204's rows (the `K = 1` compound
-  price) is false as displayed.
+- No dependency on the exclusion ledger L204 (tier 0, refuted as stated): every
+  row this verdict consumes is proved in Section 2, and one of L204's rows (the
+  `K = 1` compound price) is false as displayed.

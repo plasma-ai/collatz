@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:30:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:07:02Z
 ---
 
 # theory/models_computation/L140_nonaffine_boundary_empty/_proof
@@ -167,7 +167,7 @@ Corollary S forbids exactly this. QED.
   contradict the strict boundary decrease that
   [[theory/models_computation/L138_ms_localization_theorem/_index|L138]]
   extracts from any MS certificate. The v_2 keying is powerless
-  because capped-v_2 keys are eventually periodic (mod 2^(K+1))
+  because capped-v_2 keys are exactly periodic (mod 2^(K+1))
   and the tie instances carry the same key on both endpoints (key
   0 at n and n/2, by F2).
 - **Contrast with the state-affine kill.** The affine grid of

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:05:04Z
-updated: 2026-07-23T22:05:04Z
+updated: 2026-10-07T20:02:51Z
 ---
 
 # Proof of L164 (level-4 barrier bracket)
@@ -79,8 +79,9 @@ level 4 has counting exponent at least 321/500, i.e.
 gamma*_4 >= 321/500 = 0.6420.
 
 Both signs carry their own certificate; the two certify the identical
-gamma. (For calibration, the fixed-schedule level-4 row of L58 gives
-1093/2500 = 0.4372; the staged window search improves it to 0.6420.)
+gamma. (For calibration, the fixed-schedule level-4 value is L15's
+certified 1093/2500 = 0.4372, the trivial-baseline entry of L58's
+level-4 row; the staged window search improves it to 0.6420.)
 
 ## 3. Ceiling: gamma*_4 <= 1 + log2(44769/50000)
 
@@ -160,7 +161,7 @@ None is derivable from level-4 congruence data alone. QED
 
 - **L58** (window-schedule certificates, this theme): soundness of
   the floor schema and the realization-ceiling remark; also the
-  fixed-schedule calibration row.
+  level-4 calibration value (L15's 1093/2500, quoted in L58's table).
 - **L432** (level-4 steered witness, this theme): the ceiling's
   modelhood -- schedule + Perron certificate + cap imply an R1 model
   at exponent 1 + log2(lam) -- and the eps = +1 transport via L16.

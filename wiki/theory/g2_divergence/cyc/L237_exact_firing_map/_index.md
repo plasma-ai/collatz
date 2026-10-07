@@ -39,7 +39,7 @@ statement: |
   Endpoints: at X_0 = 2^71 - 1 the fire set within the band head
   m = 91..140 is exactly {91, 92} (m = 91 redundant with Hercher's
   m <= 91 theorem), with X_fire(92) = 615895122750769394857 ~
-  2^69.06 -- the mechanism was live below the current floor -- and
+  2^69.06 -- the mechanism was live below X_0 -- and
   X_fire(93) = 3682196883689853745429 ~ 1.5595 X_0 ~ 2^71.64 the
   first cascade rung. (v) CASCADE: at the corner-closing price floor
   X* = 17233559145553948757361 ~ 2^73.87 the fire set is exactly
@@ -55,7 +55,7 @@ tier: 0
 depends_on:
   - L235
 created: 2026-07-23T22:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:08Z
 ---
 
 # theory/g2_divergence/cyc/L237_exact_firing_map
@@ -93,7 +93,7 @@ exact per-m price list in floor currency: the first rung is cheap
 (X_fire(93) ~ 1.56 X_0, a 56% floor raise), and the corner-closing
 price X* buys five additional all-upper rows (m = 93..97) beyond the
 m = 92 row it is priced for -- the cascade answer. The cascade stops
-one binary order short of m = 98 (X*/X_fire(98) = 0.9527).
+about 5% short of m = 98 (X*/X_fire(98) = 0.9527).
 
 **What X* is here.** X* = 17233559145553948757361 enters this claim
 only as a distinguished integer evaluation point of the map -- the
@@ -150,7 +150,9 @@ cascade at the corner-closing price]].
 faithful to what it prices: the all-upper word class per (X, m) under
 the pinned band form -- the strategic reading (floor currency, cascade
 procurement) adds no mathematical content beyond the table and the
-step-function structure.
+step-function structure. On 2026-10-07 the statement's gloss "below
+the current floor" was reworded "below X_0"; its mathematics is
+unchanged.
 
 Author-recorded (tier 0). This card describes a fresh-context refutation
 review -- the statement matched to the row of record (the closed form,

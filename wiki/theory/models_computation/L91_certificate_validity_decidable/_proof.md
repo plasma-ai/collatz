@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:14:29Z
-updated: 2026-07-23T17:14:29Z
+updated: 2026-10-07T20:03:26Z
 ---
 
 # Proof of L91 (certificate-family validity decidable)
@@ -110,10 +110,10 @@ the procedure's witness matches the proof's witness.)
 ## The decision procedure (exact, polynomial in q)
 
 1. **Trim** to reachable-and-co-reachable states (two BFS passes).
-   Empty result: L accepts nothing (an empty-word-only NFA trims
-   to a single co-reachable state, nonempty, and is decided VALID
-   by the later steps finding no cycles and no short paths): VALID
-   vacuously.
+   Empty result: L accepts nothing, VALID vacuously. (An NFA
+   accepting only the empty word trims to a single state, not to
+   nothing; the later steps find no short path and no cycle and
+   decide it VALID.)
 2. **Short paths, case (a).** DP over layers 1 <= n < q of pairs
    (state, ones) with parent pointers; at every accepting state test
    m^{ones} >= 2^n. At most q^2 pairs per layer (ones <= length

@@ -33,7 +33,7 @@ statement: |
   climb, and writing x_p + 1 = 2^t m (m odd) the entire
   post-release future is the 2-adic residue data of m; NO committed
   wall reads m's residues -- the exact slack. (TL3, elapsed-clock
-  ceilings, two clocks) my integer forms (a) (x_k + 1) 2^(2k-O) <=
+  ceilings, two clocks) the integer forms (a) (x_k + 1) 2^(2k-O) <=
   (x_0 + 1) 3^k on any orbit and (b) 2^(v_k) (2B)^O 2^(k-O) <=
   2 x_0 (3B+1)^O on prefixes with odd points >= B (B = 3, 41)
   force, at scale on the >= 41 tail of the necessarily divergent
@@ -63,7 +63,7 @@ status: proved
 tier: 0
 depends_on: [L305, L521]
 created: 2026-07-23T21:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:08:13Z
 ---
 
 # theory/g1_tower/L308_tower_ledger
@@ -153,8 +153,10 @@ fence on TL3/TL4 is part of the claim: the B = 41 forms run on
 prefixes whose odd points are all >= 41, and every carrier of an
 infinite envelope tower has such a tail (a bounded orbit is
 eventually periodic with bounded depths, so tower carriers are
-divergent -- the dichotomy is cited by L-number as L29(1)); finite
-prefixes below 41 shift constants, never the rate.
+divergent -- the dichotomy is cited by L-number as L29(i)); finite
+prefixes below 41 shift constants, never the rate. On 2026-10-07 the
+statement's TL3 wording "my integer forms" was corrected to "the
+integer forms"; the clause is unchanged.
 
 One calibration remark on TL3(b): the 3B + 1 factor is honest but
 structurally unkillable on real orbits -- saturating the envelope
@@ -199,10 +201,10 @@ and the exact slack — m-residue steering — is named in scope]].
   anatomy, and the two-clocks ceilings -- with all machine legs green
   on re-derivation and frozen counts reproduced exactly.
 - [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
-  its restatement, attacks and verdict, and a grade by a grader distinct
-  from author and reviewer; no such review of this claim is described or
-  recorded here.
+  paths and examination date, an independent fresh-context reviewer's
+  report with its restatement, attacks and verdict, and a grade by a
+  grader distinct from author and reviewer; no such review of this claim
+  is described or recorded here.
 - [x] Consumed content scoped honestly: the L3 - 1 refinement and
   the moving-window fence price cited from L521, the channel kills
   and cascade prior art under L305's atlas fold; only the

@@ -46,7 +46,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:54:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:06Z
 ---
 
 # theory/models_computation/L274_per_r_buchi_definability
@@ -187,7 +187,7 @@ decided CYC-A completely at m <= 7 with the three known 3n - 1
 cycles as exactly the witnesses, re-derived every _proof.md section-9
 figure, and caught all four planted mutations. Its census also
 established that the walk clause's oddness check is dead code —
-the fact now recorded in the statement parenthetical. No report,
+the fact recorded in the statement parenthetical. No report,
 grade or verification record of that pass is retained in this
 repository, so it warrants no tier, and the claim stands as
 author-recorded until a record is filed under `evidence/verify/`. No
@@ -198,10 +198,10 @@ Lean declaration is planned for this claim.
 - [x] Proved on [_proof.md](_proof.md): Lemma REG with the
   load-bearing register equality and both convention pins, plus the
   companion lemmas R-a, R-b, TWIN-DISJ, and CYC-A.
-- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
-  revision and paths, an independent fresh-context reviewer's report with its
-  restatement, attacks and verdict, and a grade by a grader distinct from author
-  and reviewer; the review this card describes left none.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject's
+  paths and the review date, an independent fresh-context reviewer's report
+  with its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes left none.
 - [x] Machine evidence green in both modes; the two historical near-misses
   preserved as mutation legs and the refutation program walled at
   [[research/models_computation/per_r_buchi_definability_l274/doors/refute_the_definability/_index|refute_the_definability]].

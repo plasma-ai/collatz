@@ -84,7 +84,7 @@ status: proved
 tier: 0
 depends_on: [L3, L73, L75, L76, L79]
 created: 2026-07-23T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:04:04Z
 ---
 
 # theory/g0_cycles/L80_primitive_part_effectivity
@@ -179,8 +179,8 @@ apparition progression and LTE valuation law]], and
 collinearity radii and straddling-prime correction]] used in the
 coverage template. The
 [[../library/stewart_2013_divisors_lucas_lehmer/_index|S-unit shelf's held Stewart 2013
-card records the classical intrinsic-prime provenance]], while the
-proof here remains self-contained; the
+preprint carries the classical intrinsic-prime provenance (its
+Lemma 1)]], while the proof here remains self-contained; the
 [[../library/hercher_2023_no_mcycles_91/_index|cycles shelf's held Hercher card
 grounds the explicitly consistency-only frontier comparison]], not
 a proof dependency.
@@ -201,30 +201,34 @@ round-to-nearest display of the exact bound 0.9999999996760306..., which
 as an enclosure endpoint must round outward; the interval here carries
 677, the lower (load-bearing) endpoint is unchanged, and no downstream
 figure moves, since only the lower bound feeds theta. The frontier
-citation in (iii) is consistency-only, deliberately not a dependency:
+comparison with (iii) is consistency-only, deliberately not a dependency:
 the corridor q0(2^68) = 7.2057*10^10 reproduces the leading digits of
-the published unconditional cycle-length bound K > 7.20*10^10 (Hercher),
-and at 2^71 the published conditional K > 1.375*10^11 is stronger than
-the bare corridor because it consumes exclusion machinery on top -- no
-clause of L80 depends on either published figure's truth. That citation
-survives the in-corpus repair audit of Hercher's Theorem 21
+Hercher's unconditional bound K > 7.20*10^10 on the number of odd
+members of a nontrivial cycle (Corollary 24, Table 1, the m-independent
+row, which the print derives from earlier work), and at 2^71 the
+published conditional K > 1.375*10^11 (Corollary 29, under
+X_0 >= 3 * 2^69) is stronger than the bare corridor because it consumes
+exclusion machinery on top -- no clause of L80 depends on either
+published figure's truth. That citation survives the in-corpus repair
+audit of Hercher's Theorem 21
 ([[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]], the Hercher
-Thm 21' repair): the conditional figure's source (Corollary 29 there)
-does not consume the repaired step at all, and the repaired-window rerun
-reproduces the printed unconditional ladder identically, so the
+Thm 21' repair): neither Corollary 29 nor the m-independent row of
+Corollary 24 consumes Theorem 21 (L183's consumer map), so the
 consistency cross-check stands on audited ground. Provenance of (i): the
 intrinsic-prime clause has a classical ancestor -- Stewart's Lemma 1
-(Acta Math. 211 (2013), p. 5, itself citing an earlier Stewart lemma)
-states that for Lucas pairs, Phi_n carries at most one non-primitive
-prime divisor, to the first power, all others == +-1 (mod n), sharpened
-to == 1 (mod n) for coprime integer pairs -- but the proof here is
-self-contained (LTE plus Mobius), asserts the stronger exact-apparition
-form on rays, and invokes no literature on the path; the classical
-statement is provenance, not input. Zsygmondy's theorem is likewise
-nowhere used: existence at g >= 2 with XY even follows already from (i)
-(X + Y odd has an odd prime factor of rank exactly 2), and (ii) is
-strictly stronger where it applies. Scope notes: (ii) is silent at g = 1
--- the coprime base points, which by (iii) constitute ALL of the window
+(held 2010 preprint of the Acta Math. 211 (2013) paper, manuscript
+p. 5, proved there by citing Lemma 6 of an earlier Stewart paper)
+states that if (alpha + beta)^2 and alpha beta are coprime, n > 4 and
+n != 6, 12, then P(n/(3, n)) divides Phi_n(alpha, beta) to at most the
+first power and all other prime factors of Phi_n(alpha, beta) are
+== +-1 (mod n) -- but the proof here is self-contained (LTE plus
+Mobius), asserts the exact-apparition form on rays with == 1 (mod g),
+and invokes no literature on the path; the classical statement is
+provenance, not input. Zsygmondy's theorem is likewise nowhere used:
+existence at g = 2 with XY even is elementary (X + Y odd has an odd
+prime factor of rank exactly 2), and for g >= 3 (ii) makes existence
+quantitative wherever it is nonvacuous. Scope notes: (ii) is silent at
+g = 1 -- the coprime base points, which by (iii) constitute ALL of the window
 below k = q1 at the real floors, so the theorem's bite starts at k = 2
 q0; that gap is the open door of this claim. The greatest prime factor
 of D(g) is not improved by (ii) (mass, not max). The mirrored window has

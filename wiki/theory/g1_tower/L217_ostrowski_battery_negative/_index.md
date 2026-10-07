@@ -49,7 +49,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T20:29:23Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:08:24Z
 ---
 
 # theory/g1_tower/L217_ostrowski_battery_negative
@@ -120,7 +120,7 @@ which is the sense in which this claim is proved.
 **How to verify.** Read [protocol.md](protocol.md) against the
 statement, then run `python3 evidence/main.py --quick` (~1 s:
 the full 98-table target battery, twin table, on-lattice discovery,
-and geography spot checks) or in full mode (no flag, ~3 s: adds
+and geography spot checks) or in full mode (no flag, ~5 s: adds
 the 404-table control ensemble, the exact C5 counts and z, the C6
 neighbor-clustered control groups, and the control-manifest counts and
 deficits). The evidence recomputes everything from first principles
@@ -191,7 +191,7 @@ shadowing; one hardening item remains open below.
   resolutions inside the predicted band. Re-execution of the author's
   own battery is author evidence and warrants no tier.
 - [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
+  paths and examination date, an independent fresh-context reviewer's report with
   its restatement, attacks and verdict, and a grade by a grader distinct
   from author and reviewer; no such review of this claim is described or
   recorded here.
@@ -208,7 +208,7 @@ shadowing; one hardening item remains open below.
 - [ ] Strengthen the evidence: re-derive the three target-extraction
   lists (assets/) from the upstream straggler census inside the leg,
   so the pre-registration is recomputed rather than read -- their
-  provenance today is the origin commit.
+  provenance is the upstream census sweep's extraction output.
 
 **Next:**
 

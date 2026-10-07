@@ -67,7 +67,7 @@ tier: 0
 lean: Collatz.L347.claim
 depends_on: []
 created: 2026-07-23T21:23:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:06Z
 ---
 
 # theory/models_computation/L347_automatic_certificate_kills
@@ -215,12 +215,13 @@ uniform impossibility proof must answer. **Kernel scope disclosure**:
 the Lean surface `Collatz.L347.statement`/`.claim` renders the abstract
 pumping core alone — walkPeriodicity, blockSplitting, windowTransfer
 (abstract over any obligation family with an m-independent base
-constraint), and set-level thresholdMonotonicity. THEOREM K3, THEOREM
-K4, LEMMA C, and the concrete-family half of THEOREM P are warranted by
-this page's machine evidence, not by the kernel; the independent
-adversarial verification this card describes as survived has no
-report, grade or verification record retained in this repository, so
-it warrants no tier. The claim therefore stands author-recorded at
+constraint), and set-level thresholdMonotonicity. THEOREM K3, LEMMA C, and the
+concrete-family half of THEOREM P are warranted by this page's machine
+evidence and THEOREM K4 by its SAT-derived window verdicts (pinned, not
+re-run in-tree), not by the kernel; no independent adversarial
+verification of this claim has a report, grade or verification record
+retained in this repository, so none warrants a tier. The claim
+therefore stands author-recorded at
 tier 0 — the kernel fragment `Collatz.L347.claim` exists and passes the
 axiom audit but is a partial warrant, disclosed here so the ledger's
 `lean` column is never read as whole-statement kernel coverage, and no
@@ -235,13 +236,14 @@ author-recorded until a record is filed under `evidence/verify/`.
   divisibility-event bijection.
 - [x] Machine evidence green in both modes, with the honest
   re-verification split for K4 stated leg by leg.
-- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
-  revision and paths, an independent fresh-context reviewer's report with its
-  restatement, attacks and verdict, and a grade by a grader distinct from author
-  and reviewer; the adversarial verification this card describes left none.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject's
+  paths and the review date, an independent fresh-context reviewer's report
+  with its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; none is retained.
 - [x] Partial kernel warrant disclosed: `Collatz.L347.claim` renders
-  the abstract pumping core only; K3, K4, Lemma C, and the
-  concrete-family half of Theorem P are evidence-warranted.
+  the abstract pumping core only; K3, Lemma C, and the concrete-family
+  half of Theorem P are evidence-warranted, K4 by its pinned SAT-derived
+  window verdicts.
 - [ ] The N = 5 uniform window (sixty residues, compute-bound):
   [[research/models_computation/automatic_certificate_kills_l347/doors/n5_window/_index|n5_window]].
 - [ ] K4's twelve SAT-derived verdicts pinned but not re-run in-tree:

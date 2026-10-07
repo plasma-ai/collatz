@@ -61,7 +61,7 @@ status: proved
 tier: 0
 depends_on: [L577, L604]
 created: 2026-07-31T23:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:08:27Z
 ---
 
 # theory/g1_tower/L605_toll_selected_subcritical_family
@@ -263,7 +263,12 @@ Proved, tier 0 — author-recorded candidate proof; standing is
 provisional while
 [[theory/g1_tower/L604_toll_transfer_seed_lift/_index|L604]] (tier 0) is
 unverified, and propagates its verification state. Independent
-fresh-context adversarial verification is owed.
+fresh-context adversarial verification is owed: the first independent
+cycle (the card as it stood on 2026-08-01;
+[[theory/g1_tower/L605_toll_selected_subcritical_family/verification_record|verification record]])
+returned refuted-as-stated on the evidence surface and the batch
+citation rule, the restricted-family mathematics surviving whole, and
+moved no tier.
 
 ## Known consumers
 

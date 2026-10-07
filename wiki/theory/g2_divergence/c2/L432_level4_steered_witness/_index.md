@@ -70,7 +70,7 @@ status: proved
 tier: 0
 depends_on: [L15, L16, L88]
 created: 2026-07-23T22:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:10:13Z
 ---
 
 # theory/g2_divergence/c2/L432_level4_steered_witness
@@ -201,7 +201,7 @@ version fails; 0 of 54 admissible single-coordinate schedule swaps
 still certify lam with the pinned v, excluding any vacuous-check
 scenario; depth-14 unfolding beyond the evidence's 12) -- that
 failed to refute the claim. The review's one label-precision
-finding is applied (the prefix check's label now states its
+finding is applied (the prefix check's label states its
 non-tautological content), and its from-scratch verifier is
 retained verbatim under
 [[theory/g2_divergence/c2/L432_level4_steered_witness/evidence/verify/_index|evidence/verify/]]
@@ -222,7 +222,7 @@ tier.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
   independent fresh-context refutation review naming its subject revision, paths
   and verdict, graded by a separate grader. The review described in Standing
-  left only its harness there.
+  left only its from-scratch verifier there.
 
 **Next:**
 1. Attack the non_synthetic_witness route -- a true-system density

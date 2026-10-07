@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:54:11Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:03:06Z
 ---
 
 # theory/models_computation/L274_per_r_buchi_definability/_proof
@@ -141,7 +141,7 @@ automatic (R-b) —
 
 ONE congruence. Level 0 is the register congruence
 rho == c 2^E (mod 3^r), the fact identified elsewhere as C2'a
-(the old corpus's L186 band); the identification is not
+and proved as part (I) of L186; the identification is not
 load-bearing — level 0 is (T_0) reduced mod 3^r, derived above.
 R-a licenses the decider architecture: a word-shape automaton
 crossed with a single mod-3^r congruence tracker.
@@ -195,8 +195,8 @@ The claim localizes the consumption of c exactly:
   selection: automatic on the INTO-1 face (R-b) but load-bearing
   on the cycle face, where it selects the sign of D.
 - In the forward reading the atoms are e = v_2(3v + c); the
-  2-adic pole |v - (-c/3)|_2 moves with c (the pole datum of the
-  old corpus's L146/L234 band — context, not consumed).
+  2-adic pole |v - (-c/3)|_2 moves with c (the pole datum of L146
+  and L234 — context, not consumed).
 - The argument FAILS for 3n - 1 exactly as required: the same
   template at c = -1 is SAT on the cycle face with witnesses
   1/5/17 and generates the OTHER mu column

@@ -61,7 +61,7 @@ status: proved
 tier: 0
 depends_on: [L96]
 created: 2026-07-23T21:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:08:29Z
 ---
 
 # theory/g2_divergence/bx/L156_wsat_engine_witness
@@ -169,9 +169,9 @@ BX label package and the (D1)--(D3) size-window forms that W-SAT is
 built to satisfy]].
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
-L156 as the witness fencing its engine subset: W-SAT satisfies the
-engines' hypothesis set while violating their conclusion shape at a
-non-periodic root]].
+L156 as the witness fencing its engine subset: at a non-periodic root
+W-SAT satisfies the engines' hypothesis set while violating SL(i)'s
+upper face at every O-edge]].
 
 **Standing.** Proved at the FENCED statement by the self-contained
 argument in [_proof.md](_proof.md).
@@ -200,7 +200,7 @@ exactly the recorded one -- plus the general-quantifier
 compliance/violation sweep at five (C1, S0) pairs including the
 tight boundary, and a depth-17 injectivity probe) that failed to
 refute the claim. One review phrasing finding is folded in the
-statement (the gap clause now says "applied to sizes"); the
+statement (the gap clause says "applied to sizes"); the
 dependency note stands as filed (L105 is attributed commentary,
 never a dependency -- cleaner than the row and declared in prose).
 

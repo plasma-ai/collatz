@@ -51,7 +51,7 @@ status: proved
 tier: 0
 depends_on: [L577, L606]
 created: 2026-08-01T00:01:49Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:10:13Z
 ---
 
 # theory/spine_potential/L607_transducer_carry_sustainability
@@ -95,13 +95,14 @@ critically slow divergent orbits — neither claimed).
 
 ## Where the work lives
 
-The full candidate derivation (D1–D6, N1–N21.1) and the evidence
+The full candidate derivation (D1–D6, N1–N27.2) and the evidence
 battery live in this claim's
 [[theory/spine_potential/L607_transducer_carry_sustainability/derivation/_index|derivation package]]
-— this card is the claim of record for exactly that package at its
-corrected statements (the mean pin carries its divergence hypothesis;
-the cross-odd `11`-ban carries its height fence). The package also houses
-the derivations and evidence shared with L608 and L609. The route context
+— this card is the claim of record for that package's D1–D6 and
+N1–N21.1 at their corrected statements (the mean pin carries its
+divergence hypothesis; the cross-odd `11`-ban carries its height fence).
+The package also houses the derivations and evidence shared with L608 and
+L609, and the bridge sections N25–N27. The route context
 and fences are on
 [[research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|afs_tape_dichotomy]].
 
@@ -131,12 +132,13 @@ enumerations and stated finite ranges, each capped in the filed text.
 
 Tier 0, author-recorded: the restatement and the derivation's
 quantified laws are candidate proofs at their stated fences, recorded
-by the authoring chain after its own adversarial audit (the corrected
+by the author after an author-side adversarial audit (the corrected
 mean-pin and `11`-ban statements are the filed forms; the refuted
 unfenced forms are recorded in the derivation package as fence witnesses, with the
 terminal cycle `1 <-> 2` the standing counterexample witness).
-Independent verification beyond tier 0 belongs to the verify channel;
-nothing here asserts it.
+Tier 1 needs an independent fresh-context adversarial verification
+(`docs/anatomy.md` "Tiers"); none is recorded, and nothing here asserts
+it.
 
 ## Roadmap
 
@@ -149,13 +151,16 @@ nothing here asserts it.
 - [ ] Independent fresh-context adversarial verification (tier 1 gate)
 - [ ] Either closing instrument on the (G3) arms: an upper bound on
       consecutive boundary-hit pass-gaps, or an exclusion of
-      critically slow divergent orbits
+      critically slow divergent orbits (L608, proved at tier 0, empties
+      the drift arm without the latter)
 
 **Next**
 
 1. Refute or establish a pass-gap upper bound against `alpha`'s
    continued-fraction ladder (the boundary-hit arm's named instrument).
 2. Refute or establish an exclusion of critically slow divergent
-   orbits (`liminf (log x_t)/t = 0` regime — the drift arm's named
-   instrument).
-3. Survive the verify channel (tier 1).
+   orbits (`liminf (log x_t)/t = 0` regime — N21's instrument for the
+   drift arm; L608, proved at tier 0, empties that arm without it, so
+   the exclusion bears only on critically slow orbits in the
+   boundary-hit arm).
+3. Pass an independent fresh-context adversarial verification (tier 1).

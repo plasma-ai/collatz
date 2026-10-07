@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:16:39Z
-updated: 2026-07-23T21:16:39Z
+updated: 2026-10-07T20:03:08Z
 ---
 
 # Proof of L101 (Q(KL): the exceptional-set answer and the routing reduction)
@@ -188,9 +188,10 @@ drops the level by one; the three lifts are free), and each even step
 preserves the level (doubling is invertible mod 3^K); a point j odd
 steps below the root therefore has its level-(K - j) label forced and
 its top j trits free. Liveness of O(z) is lambda_1(O(z)), i.e. the
-level-1 label one further odd step down: it is root-forced iff
-(j + 1) + ... consumes at most K - 1 levels, i.e. iff z sits within
-K - 2 odd steps of the root. QED
+level-1 label one further odd step down: O(z) sits j + 1 odd steps
+below the root, so its label is forced at level K - (j + 1), and
+lambda_1(O(z)) is root-forced iff K - (j + 1) >= 1, i.e. iff z sits
+within K - 2 odd steps of the root. QED
 
 **Necessity of the hypothesis (cycle points).** In the corpus's own
 compliant witness -- genuine T, labels n mod 3^K, eps = +1 -- take

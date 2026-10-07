@@ -2,7 +2,8 @@
 name: theory/wall/wallb/d4_d5/L249_affine_collapse
 desc: |
   REFUTED AS STATED — the frozen BAR-verdict proof consumes the
-  tier-0 L204 exclusion ledger. L249 (general affine collapse):
+  L204 exclusion ledger (tier 0 at filing, since refuted as
+  stated). L249 (general affine collapse):
   every Syracuse-orbit label n_i mod m is a word-affine function
   of the initial label, so joint value-residue exceptional sets
   are (initial-label class) x (word data). The initial label
@@ -106,7 +107,7 @@ tier: 0
 depends_on:
   - L204
 created: 2026-07-24T03:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:01:14Z
 ---
 
 # theory/wall/wallb/d4_d5/L249_affine_collapse
@@ -211,10 +212,11 @@ registered shapes, with the knife-edge disclosed: MENTIONING c is not
 READING c]].
 
 **Standing.** **REFUTED AS STATED.** The consuming site is the frozen
-proof's BAR-entailment passage (`_proof.md`, the word-eating ledger
-around lines 104–119): its claim that every committed ledger cost is
+proof's BAR-entailment passage (`_proof.md` Section 3, paragraph (a),
+the word-eating ledger): its claim that every committed ledger cost is
 priced exactly by L204 is load-bearing for the filed terminal verdict.
-L204 stood at tier 0 at verdict filing.
+L204 stood at tier 0 at verdict filing and has since been refuted as
+stated at its clause (i) compound EVEN3X1 price.
 
 This is a proof-standing refutation: it is not a counterexample to the
 proposition.  The general affine identity, label transport, backward word

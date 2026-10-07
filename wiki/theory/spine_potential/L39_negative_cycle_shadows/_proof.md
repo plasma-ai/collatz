@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T13:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:03:26Z
 ---
 
 # theory/spine_potential/L39_negative_cycle_shadows/_proof
@@ -138,8 +138,10 @@ sense:
 
 **Note (the density half is conditional).** The density sub-claim of
 (b) rests entirely on the density-envelope claim L31; the 2/5 and
-7/18 computations are exact (density = p/(p + sigma) per cycle) and
-re-checked in evidence, but the envelope -- that no per-window
+7/18 values are exact (density = p/(p + sigma) per cycle, from the
+profiles that evidence leg 1 re-checks), and their window membership
+is the exact comparison 6^2 = 36 > 32 = 2^5 resp.
+6^7 = 279936 > 262144 = 2^18, but the envelope -- that no per-window
 density floor constrains divergent orbits -- is an import with L31's
 standing, not this page's theorem. The claim of record carries the
 congruence half unconditionally and the density half as

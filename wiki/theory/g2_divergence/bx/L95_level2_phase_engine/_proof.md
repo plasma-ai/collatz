@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:02:51Z
 ---
 
 # theory/g2_divergence/bx/L95_level2_phase_engine/_proof
@@ -187,10 +187,11 @@ page reduces to integer powers.
 
 **Applications (inherited verbatim from the lineage's roots).** The
 floor applies wherever the engine lineage's roots apply, with the same
-verification (each root non-periodic and unit-label, constants C1 = 1,
-so s~ = s + 2): genuine shortcut T at u0 = 8; T_minus at u0 in
-{2, 14, 50}, one off-cycle root per attractor; S_W at u0 in {20, 4},
-both attractors of the two-track witness (S_W is the
+verification (each root non-periodic and unit-label): genuine shortcut
+T at u0 = 8 and T_minus at u0 in {2, 14, 50}, one off-cycle root per
+attractor, both with C1 = 1, so s~ = s + 2; S_W at u0 in {20, 4},
+both attractors of the two-track witness, with C1 = 4, so s~ = s + 8
+(S_W is the
 [[theory/g2_divergence/b2/L49_two_track_witness/_index|L49]] member; its
 full-package compliance is
 [[theory/g2_divergence/kl/L99_sw_full_package/_index|L99]]). Each application

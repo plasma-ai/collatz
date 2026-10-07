@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: [L2, L119, L183, L238, L369]
 created: 2026-07-23T19:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:04:49Z
 ---
 
 # theory/g0_cycles/L374_m92_free_kills
@@ -80,9 +80,10 @@ artifact of LIFO certificate ordering, not a real price. What
 remains genuinely open at these cells is exactly the m = 94 wide
 residual (see the doors).
 
-The kills are stated against the census cells of
+The kills are stated against the root-state cells (k, N) at the spine
+(K, A) cells of the census of
 [[theory/g0_cycles/L238_wedge_census_pin/_index|L238]] (referenced by id,
-never re-derived here). The
+never re-derived here; L238 lists only the exponent pairs). The
 spine-2 closure supersedes the priced job rows; the repriced
 ~$10-100 frontier-export form of the job is fallback pricing only.
 

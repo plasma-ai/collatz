@@ -4,8 +4,8 @@ desc: |
   L537 (the corridor middle-band wedge kill): lifetime corridor
   down-window counts are at most 2^j/j^4 from j=2311 onward, with
   analytic exponent 0.94996j+O(log j), leaving only the far band.
-  Author-recorded, quoted from its door page and L565. Map:
-  T / Syracuse odd points.
+  Author-recorded, quoted from its door page; L565 names it as a
+  financing leg. Map: T / Syracuse odd points.
 tags: []
 sources: []
 id: L537
@@ -20,8 +20,9 @@ statement: |
   for every j >= 2311, with exact-integer closure at all large j.
   Consequently the corridor middle-band wedge is closed at a
   summable count shape and the spray residual reduces to the far
-  band alone. This is the wedge-kill financing leg consumed by
-  L565. FENCES: the corridor wedge, the hidden constant in
+  band alone. This is the wedge-kill financing leg named by
+  L565, whose re-scoped statement consumes none of its financing
+  legs. FENCES: the corridor wedge, the hidden constant in
   O(log j), and “exact-integer closure” are the wedge kill's objects
   carried at author-recorded standing; this card does not
   reconstruct the omitted enumeration or turn the bare 0.94996
@@ -35,7 +36,7 @@ depends_on:
   - L325
   - L341
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:08Z
 ---
 
 # theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill
@@ -50,10 +51,13 @@ hence the displayed bare exponent lies below 2^j/j^4.
 
 **Significance and consumer.** This is the first financing leg named
 by [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]].
+L565's re-scoped statement consumes none of the financing legs: its
+hypotheses (1)--(5) name what a financed instantiation must prove, and
+its defect record notes that the legs' own evidence does not prove them.
 Combined with the entrance-band closure
 [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]],
-it removes the corridor residual and leaves the far-band cap as the
-remaining window-count purchase.
+at their author-recorded standing, it removes the corridor residual and
+leaves the far-band cap as the remaining window-count purchase.
 
 **Sign-site.** The filing's priced comparison is
 \[
@@ -67,19 +71,23 @@ only the displayed crossover is sign-blind and is not a proof of the
 wedge kill.
 
 **Standing and provenance.** Recorded by its author; tier 0. The
-statement is quoted from the door page and the L565 page that record
-the wedge kill at author-recorded standing; no proof of the wedge kill
+statement is quoted from the door page that records the wedge kill at
+author-recorded standing (L565 names it as a financing leg without
+restating it); no proof of the wedge kill
 is filed in this repository, and no independent adversarial pass has
 touched it here. The card records the statement, not a proof.
 The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no
-independent verification.
+independent verification. On 2026-10-07 the statement's consumer gloss
+"consumed by L565" was corrected to "named by L565", since L565's
+re-scoped statement consumes none of its financing legs; the mathematics
+is unchanged.
 
 **How to verify.** Compare the statement with the “Recorded frontier”
 paragraph of
-[[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|the spray_chain_pinning door]]
-and with L565's first financing leg. `evidence/main.py` proves by exact
+[[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|the spray_chain_pinning door]];
+L565's roadmap lists the leg without restating it. `evidence/main.py` proves by exact
 rational arithmetic and a dyadic-block induction that the *bare*
 exponent satisfies
 \(2^{0.94996j}<2^j/j^4\) for every integer \(j\ge2311\).

@@ -64,7 +64,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:01:14Z
 ---
 
 # theory/wall/wallk/L157_consumption_necessity_cells
@@ -107,7 +107,8 @@ inhabits. Downstream,
 frame at the 2-adic datum (its Catalan face is the integrality face
 of exactly these cells), and the engine-blindness rows
 ([[theory/wall/wallk/L144_ancestry_rate_recomputation/_index|L144]],
-[[theory/wall/wallk/L145_engine_sign_blindness/_index|L145]],
+[[theory/wall/wallk/L145_engine_sign_blindness/_index|L145]] (refuted as
+stated; its true legs stand as L182),
 [[theory/wall/wallk/L182_engine_gauge_transport/_index|L182]]) instantiate
 the same forced-read shape at other surfaces.
 

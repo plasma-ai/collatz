@@ -38,7 +38,7 @@ tier: 0
 depends_on:
   - L2
 created: 2026-07-23T17:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:13:07Z
 ---
 
 # theory/g0_cycles/L184_cycle_subsum_nondegeneracy
@@ -113,9 +113,9 @@ hypothesis design downstream: any nondegeneracy input to a counting
 argument must be anchored to the cycle equation (or its sign structure)
 rather than to cycle-shaped data, since the latter admits the explicit
 degenerate families cataloged here. Author-recorded (tier 0): no
-independent verification record (revision, scope, verdict) is retained
-under `evidence/verify/`; the standing rests on the proof and evidence
-named here.
+independent verification record (subject paths, UTC date, scope,
+verdict) is retained under `evidence/verify/`; the standing rests on the
+proof and evidence named here.
 
 **Literature.** [[../library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/theorem_1_1|The s-unit
 shelf's Evertse-Schlickewei-Schmidt card holds the uniform counting
@@ -133,7 +133,7 @@ any S-unit counting route over cycle equations must consume]].
   independent proofs (sign; sign-blind valuations); evidence green
   in exact integer arithmetic.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths,
+  verification contract, with its report (subject paths, UTC date,
   verdict) and a distinct grader's grade retained under
   `evidence/verify/`.
 

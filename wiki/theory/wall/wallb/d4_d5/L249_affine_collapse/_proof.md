@@ -11,12 +11,17 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:53:23Z
-updated: 2026-07-24T03:53:23Z
+updated: 2026-10-07T20:01:14Z
 ---
 
 # Proof of L249 (the general affine collapse; death of shapes s4 and s4b)
 
 ***
+
+**Standing.** L249 is refuted as stated (see the claim card): Section 3,
+paragraph (a), prices word-side eating by the L204 exclusion ledger,
+which was tier 0 at filing and has since been refuted as stated. The
+surviving content is proved self-contained in L571.
 
 Setting: Syracuse aggregation Syr_{q,c}(n) = (q n + c)/2^a with
 a = v_2(q n + c) >= 1, on odd n of either sign; q odd >= 3,

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:21:26Z
-updated: 2026-07-24T00:21:26Z
+updated: 2026-10-07T20:06:59Z
 ---
 
 # Proof of L288 (M1-G reduction legs)
@@ -109,7 +109,9 @@ at most the minimum mean cycle weight of the level-k graph, which
 the self-loop caps at 1. The certified truth on real chains is mean
 2 (B_1^+(r) = 2r, certified r <= 10 by the direct route cited on
 the row this claim reduces, and r <= 12 by the window route of
-[[theory/wall/wallb/excursion/L297_excursion_ledger/_index|L297]]). So no
+[[theory/wall/wallb/excursion/L297_excursion_ledger/_index|L297]];
+[[theory/wall/wallb/excursion/L314_diagonal_break/_index|L314]]
+certifies it through r = 21 and refutes it from r = 22). So no
 fixed-level 3-adic congruence relaxation can certify the truth:
 all-ones optimality is invisible to congruence data at every finite
 level. The data the relaxation discards is exactly the magnitude

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:08:03Z
 ---
 
 # theory/models_computation/L67_transducer_dk_rederivation/_proof
@@ -123,8 +123,9 @@ track followed by subset construction; the subset construction's intermediate
 state count is capped (400,000 states). The cap trips inside composition --
 before minimization -- at j = 7 for the m = 3 rigs and j = 6 for (5,+1); the
 certified horizons k <= 6/6/5 are the last fully-built levels. This is a
-resource fact about THIS pipeline, not about D_k: the minimal sizes |R_j| stay
-near m^j while the pre-minimization subset blow-up does not. Composing in the
+resource fact about THIS pipeline, not about D_k: the minimal sizes |R_j| grow
+by a factor of roughly m per level while the pre-minimization subset blow-up
+does not stay that small. Composing in the
 reversed order (T_rel o R_j) is strictly worse (wall at j = 5 for m = 3) --
 recorded as a dead end on the
 [[research/models_computation/transducer_dk_rederivation_l67/doors/close_the_algebra_free_gap/_index|close_the_algebra_free_gap]]

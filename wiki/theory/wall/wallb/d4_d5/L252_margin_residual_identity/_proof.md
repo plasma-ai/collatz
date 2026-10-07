@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:39:43Z
-updated: 2026-07-24T03:39:43Z
+updated: 2026-10-07T20:06:59Z
 ---
 
 # Proof of L252
@@ -64,7 +64,7 @@ letter is.
 ## The bar verdict: every prong fails
 
 A margin reader must produce recession columns against the kill
-families (L167's L3-L6, both systems). By M1 there are exactly five
+families (L167's P3-P6, both systems). By M1 there are exactly five
 ways to read the datum; each dies on a wall already in place.
 
 **(P-W) Window readers.** Any functional of the window's margin
@@ -112,12 +112,13 @@ through the margin's finite realized range.
 coordinates of affine integer forms — the already-walled
 point-coordinate shape. On CLIMB, nu_2(x_0 + 1) = t is the
 recession parameter itself and the window response is -K exactly.
-The Blocks note of L167 absorbs every linear reading; the form
-x + 1 is scale-independent (not window-length-tuned), so the
-erratum-scoped genericity argument applies exactly as repaired. See
-the priced scoping note on the claim page: if the scoped Blocks
-note fell, this prong would narrow to the primary certificate
-observables; the other four prongs and M0/M1 are untouched.
+The genericity argument of L167 ("General finite U: genericity,
+correctly scoped") absorbs every linear reading; the form x + 1 is
+scale-independent (not window-length-tuned), so the scoped
+genericity argument applies exactly as repaired. See the priced
+scoping note on the claim page: if the scoped argument fell, this
+prong would narrow to the primary certificate observables; the
+other four prongs and M0/M1 are untouched.
 
 **(P-C) Congruence face.** By M0, rho mod q^{r+j} is exactly
 (r, E, v_0 mod q^j) data: stacking it into a certificate coordinate

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:06:53Z
 ---
 
 # theory/wall/wallb/d2_d3/L198_coupled_perk_sweep/_proof
@@ -23,16 +23,17 @@ Map convention: T(n) = (3n+1)/2 for odd n, n/2 for even n; q = 3.
 ## The duty and its reading
 
 A growing schedule k(.) traverses each window value K on a bounded
-range of starts, so "is the certificate delta-valid at fixed K" has
-no honest naive form: above any n0 the fixed-K range is eventually
-empty (auto-pass, vacuous), while demanding validity on the bounded
-range itself would kill certificates for behavior the schedule never
+range of starts, so "is the certificate delta-valid at fixed K" has no
+honest naive form: above any n0 the fixed-K range is eventually empty
+(auto-pass, vacuous), while demanding validity on the bounded range
+itself would kill certificates for behavior the schedule never
 exercises at scale (over-kill). The ruled reading (the wall-area
-F-D2-1 ruling, adopted verbatim) couples the two variables: follow
-the anchor family x_0 = 2^t - 1 through the pairs (t, K = k(x_0))
-and evaluate each traversed K's kill cone ON THE COUPLED MEMBERS.
-Survival must hold along the coupled sequence; bounded-range fixed-K
-facts are supporting data, neither pass nor fail.
+F-D2-1 ruling, whose text the corpus does not hold) couples the two
+variables: follow the anchor family x_0 = 2^t - 1 through the pairs
+(t, K = k(x_0)) and evaluate each traversed K's kill cone ON THE
+COUPLED MEMBERS. Survival must hold along the coupled sequence;
+bounded-range fixed-K facts are supporting data, neither pass nor
+fail.
 
 Anchor orbit arithmetic used throughout: from x_0 = 2^t - 1 the
 orbit is x_j = 3^j 2^(t-j) - 1, odd for j = 0..t-1 (the climb is
@@ -72,21 +73,22 @@ even neighbor and exits at 1 + the LTE order), with the gamma
 transition 15 -> (2 3^K - 1) mod 16.
 
 Survival is a satisfiability statement inside the forced alpha = 0
-cone (the forcing is the horizon row L301): the coupled constraints
-Delta R(K) <= -delta admit interior points. With alpha = 0 and
-B1 > 0 the term -K B1 grows linearly in K while the LTE reads are
-bounded by 2 + log2(K + 1) (closed forms: nu2(3^j - 1) = 1 for j
-odd, 2 + nu2(j) for j even; nu2(3^j + 1) = 2 for j odd, 1 for j
+cone (the forcing is part (ii) of the horizon row L301, refuted as
+stated, re-established as part (ii) of its successor L558): the
+coupled constraints Delta R(K) <= -delta admit interior points. With
+alpha = 0 and B1 > 0 the term -K B1 grows linearly in K while the LTE
+reads are bounded by 2 + log2(K + 1) (closed forms: nu2(3^j - 1) = 1
+for j odd, 2 + nu2(j) for j even; nu2(3^j + 1) = 2 for j odd, 1 for j
 even) and the gamma oscillation is bounded by the finite table, so
-domination holds for all large K and n0 clears the finitely many
-small members. With B1 = 0, taking beta_{3x+1} < 0 also suffices:
-the read nu2(3^(K+1) - 1) >= 1 at every K. Two such interior points
-are machine-checked exactly along the entire traversed sequence.
-The sweep is exact at K <= 24 and extends symbolically beyond
-through the same closed forms. The schedule genuinely escapes the
-fixed-K kill's per-window geometry; what a delta-valid certificate
-would further cost is not this row's claim (the sibling closure
-story: L246, L247, L248).
+domination holds for all large K and n0 clears the finitely many small
+members. With B1 = 0, taking beta_{3x+1} < 0 also suffices: the read
+nu2(3^(K+1) - 1) >= 1 at every K. Two such interior points are
+machine-checked exactly along the entire traversed sequence. The sweep
+is exact at K <= 24 and extends symbolically beyond through the same
+closed forms. The schedule genuinely escapes the fixed-K kill's
+per-window geometry; what a delta-valid certificate would further cost
+is not this row's claim (the sibling closure story: L246, refuted as
+stated, with successor L559; L247; L248).
 
 ## c = 2: overshoot, nothing to evaluate
 
@@ -107,8 +109,9 @@ recorded as non-instantiation, not as a pass or a kill.
 The s1 fixed-K fibers {x : k(x) = K} are bounded intervals with
 exact endpoints — c = 1/2: [2^(2K), 2^(2K+2) - 1]; c = 1:
 [2^K, 2^(K+1) - 1]; c = 2: short intervals, some empty (K = 1 has no
-member) — symbolic beyond K = 24 via x_max(K) < 2^((K+1)q/p),
-monotone. Bounded fibers mean no kill family can recess inside a
+member) — symbolic beyond K = 24 via x_max(K) < 2^((K+1)q'/p')
+for c = p'/q' (the schedule's denominator q', not the multiplier
+q = 3), monotone. Bounded fibers mean no kill family can recess inside a
 fixed-K fiber, which is why the coupled reading, not a per-fiber
 one, carries the duty. The s2a contrast makes the point sharp: the
 fibers {x : nu2(x+1) = s} are the unbounded residue classes

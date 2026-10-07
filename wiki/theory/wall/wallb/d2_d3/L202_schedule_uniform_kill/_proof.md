@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:45:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:06:53Z
 ---
 
 # theory/wall/wallb/d2_d3/L202_schedule_uniform_kill/_proof
@@ -25,8 +25,8 @@ updated: 2026-07-24T21:55:27Z
 q = 3; T(x) = (3x+1)/2 for odd x, x/2 for even x. Fix a template
 (K, m, U) with K >= 2 and U containing the forms x and x + 1
 (U = U_PRIMARY = {x, x+1, x-1, x+3, 3x+1} committed; general finite
-U under the genericity proviso of L167's Blocks note, inherited as a
-hypothesis). A MARF is
+U under the genericity proviso of L167's proof section "General
+finite U: genericity, correctly scoped", inherited as a hypothesis). A MARF is
 R(x) = alpha*log2 x + sum_{u in U} beta_u nu2(u(x)) + gamma_{x mod 2^m}
 with rational alpha, beta_u and a rational table gamma on Z/2^m;
 B1 is the block aggregate over the forms u = c(x+1) and B0 over the
@@ -158,7 +158,7 @@ exits to region-restricted validity (the region door; L203 routes
 it). F2 — K >= 2: at K = 1 the JUMP_X word 0^{K-1} 1 degenerates
 and the five-family compound of L167 would be needed; not claimed.
 F3 — margins n0-dependent; only existence is uniform. F4 — general
-finite U rides the genericity proviso of L167's Blocks note as a
-hypothesis (the U_PRIMARY class is certificate-grounded). F5 —
+finite U rides the genericity proviso of L167's genericity scoping
+as a hypothesis (the U_PRIMARY class is certificate-grounded). F5 —
 q = 3 committed; the mechanism is machine-checked at q in {3, 5, 9}
 with climb gain K(L_q - 1), and no general-q theorem is claimed.

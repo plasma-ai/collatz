@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-07-24T00:20:00Z
+updated: 2026-10-07T20:04:49Z
 ---
 
 # Proof of L264 (spine-growth skeleton)
@@ -45,7 +45,8 @@ and f = 2 gives u = 1 (the anchor loop), f = 6 gives 21 and
 f = 12 gives 1365 (both divisible by 3, leaves), leaving
 (5, 4), (85, 8), (341, 10), (5461, 14), (21845, 16) as the rungs
 with e_u <= 16; at (3, -1) the preimages sit at odd f, f = 1
-gives u = 1, f = 3 gives 3 and f = 9 gives 171 (leaves), leaving
+gives u = 1, f = 3 gives 3, f = 9 gives 171 and f = 15 gives
+10923 = 3 x 3641 (leaves), leaving
 (11, 5), (43, 7), (683, 11), (2731, 13), (43691, 17),
 (174763, 19) with e_u <= 19. At (5, +1): f = 4 gives 3, f = 8
 gives 51 = 3 x 17, f = 12 gives 819 -- all coprime to 5, all

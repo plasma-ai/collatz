@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:04:04Z
 ---
 
 # theory/g0_cycles/L80_primitive_part_effectivity/_proof
@@ -85,10 +85,10 @@ X + Y is odd, so it has an odd prime factor q, and q has rank
 exactly 2 (q | X + Y | D(2); if also q | X - Y then q | 2X and
 q | 2Y, contradicting gcd(q, 2XY) = 1) -- so Phi*_2 > 1
 unconditionally here. The classical Zsygmondy exceptions require
-2 | X + Y or Y = 1 < 3 <= min(X, Y) on window rays, so they do not
-occur in this family; for g >= 3, clause (ii) makes existence
-quantitative wherever it is nonvacuous. Zsygmondy's theorem is not
-invoked anywhere in this proof;
+2 | X + Y or Y = 1, while on window rays X + Y is odd and
+min(X, Y) >= 3, so they do not occur in this family; for g >= 3,
+clause (ii) makes existence quantitative wherever it is nonvacuous.
+Zsygmondy's theorem is not invoked anywhere in this proof;
 [[theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] cites it for its own
 per-ray existence statement, and the two routes are independent.
 

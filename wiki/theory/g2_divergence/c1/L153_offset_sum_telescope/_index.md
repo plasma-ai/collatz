@@ -62,7 +62,7 @@ tier: 0
 lean: Collatz.L153.claim
 depends_on: [L152, L133, L25]
 created: 2026-07-23T21:30:00Z
-updated: 2026-09-18T08:15:52Z
+updated: 2026-10-07T20:02:51Z
 ---
 
 # theory/g2_divergence/c1/L153_offset_sum_telescope
@@ -185,7 +185,7 @@ clean-checkout Lean gate, which ran at filing on 2026-09-17
 (`bash scripts/gate.sh --clean` on the filing tree of 2026-09-17T20:31:07Z,
 exit 0, its `lean/` subtree identical to that of 2026-09-17T18:18:48Z), and
 L25 reading proved, tier 2, with no stale mark, when
-the record was filed. L25 read tier 0 at filing and reads tier 1 now, so
+the record was filed. L25 read tier 0 at filing and reads tier 1 in the live ledger, so
 under the contract the acceptance is out of force: a grade written
 conditional on a premise's tier is governed by its condition, only a
 grader can waive a grader's condition, and the decision filed with the
@@ -223,9 +223,10 @@ kernel-checks that declaration, and the kernel proof and the fidelity
 audit stand, but the grade's condition on L25's card tier governs the
 acceptance. L133 and L152 read
 proved, tier 1, at filing and scope the reading only; both read tier 0 in
-the live ledger (lowered for want of a retained record of their own; as of
-2026-09-17T23:05:53Z they read tier 1), consumed at the standing on their
-own cards and outside the Lean statement and closure. The earlier
+the live ledger (they read tier 1 as of 2026-09-17T23:05:53Z and were
+lowered later for want of a retained record of their own), consumed at
+the standing on their own cards and outside the Lean statement and
+closure. The earlier
 fresh-context refutation review this card described -- the
 clause-for-clause match with the historical trap (the refuted naive
 "on-lattice iff closed") carried and all three counterexample tails

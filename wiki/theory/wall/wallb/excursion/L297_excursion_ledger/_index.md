@@ -113,7 +113,7 @@ status: proved
 tier: 0
 depends_on: [L288]
 created: 2026-07-24T00:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:52Z
 ---
 
 # theory/wall/wallb/excursion/L297_excursion_ledger
@@ -216,8 +216,9 @@ transmits the break to the walk diagonal exactly.
   dormant: m_obs(12) = 105 is an upper bound; one committed unbounded-budget
   forward sweep over odd u < 105 would decide exactness — nothing downstream
   needs it.
-- [ ] Tier 0: author-recorded; verification is due before any other
-  line of work consumes this row.
+- [ ] Tier 0: author-recorded; tier 1 needs a retained record of an
+  independent fresh-context verification (L306 and L314 already
+  consume this row as a tier-0 premise).
 
 **Next:**
 

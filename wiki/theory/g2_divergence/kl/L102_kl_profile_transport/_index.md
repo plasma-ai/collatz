@@ -58,7 +58,7 @@ status: proved
 tier: 0
 depends_on: [L49, L99]
 created: 2026-07-23T21:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:08:03Z
 ---
 
 # theory/g2_divergence/kl/L102_kl_profile_transport
@@ -87,13 +87,14 @@ the backward-counting lane. The lane's floors -- from the engine grade 1/4
 through 9/40 and up every certified rung -- are all uniform-theta statements:
 "P_q(x) >= c (x/q)^theta at every admissible root". The theorem here says that
 EVERY such statement, at every exponent simultaneously, transports verbatim into
-the two-track witness family of L49, whose bad set has lower density 1 - 1/(2m),
-arbitrarily close to 1. So a uniform-theta backward floor -- however high its
-exponent, however it was obtained, in either map form -- can never by itself
-separate the genuine system from a member that provably fails to converge on a
-set of positive density. Any separation must consume an input that breaks
-conjugation-covariance: the recorded candidate families (2-adic affine
-integrality of the kind that blocks the two-track construction itself -- see the
+the two-track witness family of L49, whose bad set has lower density at least
+1 - 1/(2m), arbitrarily close to 1. So a uniform-theta backward floor --
+however high its exponent, however it was obtained, in either map form -- can
+never by itself separate the genuine system from a member that provably fails
+to converge on a set of positive density. Any separation must consume an
+input that breaks conjugation-covariance: the recorded candidate families
+(2-adic affine integrality of the kind that blocks the two-track construction
+itself -- see the
 rigidity of [[theory/g2_divergence/b2/L35_periodic_itinerary_rigidity/_index|L35]] --
 class-naming anchoring, positional structure) live behind the
 [[research/g2_divergence/kl/kl_profile_transport_l102/doors/covariance_breaking_inputs/_index|covariance_breaking_inputs]]
@@ -126,7 +127,7 @@ rung is certified.
   labels per the variants section of
   [[theory/g2_divergence/kl/L99_sw_full_package/_index|L99]]); no claim is made
   at any other root (such roots exist, e.g. the F-track's planted-cycle
-  basin roots not of the form phi_F(q)).
+  basin roots phi_F(q) with q not in U).
 - Corollary 1's quantifier order is per-m: d0 -> 1 along the family,
   never a single density-1 member.
 - Corollary 2's covariance is of the input CLASS {KL(theta, c) : c > 0}:
@@ -142,11 +143,12 @@ rung is certified.
   instantiate a witness, treat root correspondence, or give per-root
   uniformity -- nothing here is entailed by it, and to keep the chains
   decoupled the counting step is re-proved self-contained; the fixed
-  KL-axiom package carried by S_W
-  ([[theory/g2_divergence/kl/L99_sw_full_package/_index|L99]]) is unconditional
-  at a fixed exponent bundle, whereas this page is conditional-generic
-  over ALL floors the genuine system satisfies -- neither entails the
-  other.
+  backward package carried by S_W
+  ([[theory/g2_divergence/kl/L99_sw_full_package/_index|L99]]: BX at every
+  level with the x^(1/4) engine floor, and L100's KL-Count(1/4, 1/4)) is
+  unconditional at a fixed exponent bundle, whereas this page is
+  conditional-generic over ALL floors the genuine system satisfies --
+  neither entails the other.
 
 **How to verify.** [_proof.md](_proof.md) carries the complete argument:
 the exact affine forms and two-sided bounds for phi_G and phi_F, the
@@ -185,7 +187,7 @@ closed: the near-tautological transport instance check is superseded by
 the end-to-end sweeps of the review harness, retained verbatim under
 [[theory/g2_divergence/kl/L102_kl_profile_transport/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report or grade, so it confers no tier, and
-the primary evidence now pins its c_* transcription digit-exact against
+the primary evidence pins its c_* transcription digit-exact against
 L52's filed statement (a 1-ulp corruption convicts). The theorem and
 every bound were re-derived for this page and the machine legs
 re-implemented fresh. The theorem rises and falls with the witness

@@ -56,7 +56,7 @@ tier: 0
 depends_on:
   - L171
 created: 2026-07-23T22:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:11:40Z
 ---
 
 # theory/wall/smooth_flow/L177_flow_embedding_criterion
@@ -147,7 +147,7 @@ the statement that is checkable: the hypothesis-class membership of
 f_C -- the exact endpoint identities f_C(0) = 0, f_C(-1) = -1,
 f_C'(0) = 1/2, f_C'(-1) = 3/2 (exact rational identities through
 the four symbolic trigonometric inputs) and the certified
-preconditions inf f_C' > 0.303 and f_C > id inside -- the
+preconditions inf f_C' >= 0.303 and f_C > id inside -- the
 commuting-iterate instances of the rigidity lemmas (the clock shift
 laws s0(f^k(x)) = s0(x) + k and s1(f^k(x)) = s1(x) + k, the
 conclusions of Lemmas A/B at the commuting maps G = f^k with
@@ -167,7 +167,10 @@ kills every interpolating semiflow for f_C]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); the equivalence is
 exact mathematics with one classical citation (Koenigs
-linearization) used only in direction (1) => (2). Machine evidence
+linearization), whose analytic extension of the linearizers is used
+only in direction (1) => (2); the proof's preliminaries also cite it
+for the existence of the two clocks of a general member of the
+class, which for f_C L171's tail lemmas re-prove. Machine evidence
 green in quick (~21 s) and full (~2 min) modes. The corollary's
 dependency chain is mechanical: this criterion plus L171's certified
 floor.
@@ -176,7 +179,8 @@ floor.
 
 - [x] The criterion proved as an equivalence for the whole
   hypothesis class ((1) iff (2) iff (3)), with one classical
-  citation (Koenigs) used only in the (1) => (2) direction.
+  citation (Koenigs): the clocks' existence for a general member,
+  and their analytic extension only in the (1) => (2) direction.
 - [x] Corollary delivered: f_C admits no interpolating semiflow,
   even in the weak class (3), consuming exactly L171's certified
   floor; machine evidence green in quick and full modes with the

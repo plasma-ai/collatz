@@ -25,7 +25,7 @@ tier: 0
 depends_on:
   - L281
 created: 2026-07-23T19:03:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:09:14Z
 ---
 
 # theory/g0_cycles/L282_degree2_quadratic_alias_verdict
@@ -88,8 +88,9 @@ constant the divergence face prices as a gap floor.
 
 Run `evidence/main.py` (`--quick`, the default, decides the four
 m = 0 instances K in {1,2,3,4}, roughly a minute and a half;
-`--full` decides all sixteen — the m = 2 instances carry LP trees two
-orders of magnitude larger, expect half an hour to an hour). The
+`--full` decides all sixteen — the m = 2 instances carry branch trees
+2.4 to 5.3 times the m = 0 dead-leaf counts, expect half an hour to an
+hour). The
 evidence re-implements the whole decision layer from scratch: the
 registered basis and its
 response tables from the symbolic window engine, a lex branch tree
@@ -106,15 +107,20 @@ certifies basis fidelity.
 Proved at the grid, with the scope fence stated. All sixteen instances
 have been re-decided green in this corpus with exact Motzkin
 certificates and exact provenance pins — the dead-leaf count of every
-instance matches the recorded verdict table (m = 0 band under `--quick`,
-the full grid including all eight m = 2 instances under `--full`).
+instance matches the recorded verdict table (the four m = 0 instances
+K <= 4 under `--quick`, the full grid including all eight m = 2
+instances under `--full`).
 Provenance: the source decision decided all sixteen instances with exact
 certificates and recorded the verdict table this evidence pins against;
 one CUT generator at (1, 2) sits beyond the enumerated coverage of the
 original audit and is re-registered here from its full specification.
 Author-recorded (tier 0): no independent verification record (revision,
 scope, verdict) is retained under `evidence/verify/`; the standing rests
-on the proof and evidence named here.
+on the proof and evidence named here. Disclosure (2026-10-07): the proof
+page's family counts were reattributed (12 to 18 is the whole basis: ten
+depth-recession families plus the CRASH_X1 class families) and its alias
+reading now gives the CLIMB response of q = a_L as +K(L3 - 1), the bar, as
+check D6 asserts.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the degree-2 engine's plain-block decision layer: all sixteen

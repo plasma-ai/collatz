@@ -30,7 +30,7 @@ status: proved
 tier: 0
 depends_on: [L26, L28, L31, L37, L38]
 created: 2026-07-23T13:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:26Z
 ---
 
 # theory/spine_potential/L39_negative_cycle_shadows
@@ -62,22 +62,22 @@ finite residue partitions. The mechanism is the map's own negative
 cycles: each one is a 2-adic periodic point whose (v,t)-word is
 forced onto positive integers to arbitrary depth, and on both
 recharge cycles that word never fires the rule while every admissible
-potential grows geometrically along it. The same mechanism organizes
-the area's earlier obstructions (the fixed point -1 behind the
-bounded-depth kill, the (-5,-7) loop behind the excursion
-obstruction), and the capstone L62 reuses this kill as the never-fire
-horn of its dichotomy.
+potential grows geometrically along it. The same mechanism underlies
+the area's bounded-depth kill (L27, whose trailing-ones chains are
+integer shadows of the fixed point -1), and the capstone L62 reuses
+this kill as the never-fire horn of its dichotomy.
 
-**Scope and honesty.** The registry claim is the congruence half: the theorem
-and prong (a) of the kill are proved outright, and prong (b) excludes congruence
-data unconditionally. The density half -- that prefix-density input cannot
-discharge (O1) either -- rests on
+**Scope and honesty.** The registry claim carries the congruence half
+unconditionally: the theorem and prong (a) of the kill are proved outright, and
+prong (b) excludes congruence data unconditionally. The density half -- that
+prefix-density input cannot discharge (O1) either -- rests on
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_index|the density-envelope
 claim L31, whose odd-density trichotomy supplies the divergence-compatible
 window]] (no per-window density floor; both cycles' block densities 2/5 and 7/18
 lie inside that window) and is exactly as strong as L31's standing; the
-arithmetic sub-facts are exact and re-checked in evidence, but the envelope is
-an import (the
+arithmetic sub-facts are exact (the densities p/(p + sigma) follow from the
+cycle profiles that evidence leg 1 re-checks), but the envelope is an import
+(the
 [[research/spine_potential/negative_cycle_shadows_l39/doors/density_discharge/_index|density
 discharge door]]). The kill is scoped to the finite-residue fragment of L38's
 (K): parametric class families evade the pigeonhole member-wise (the

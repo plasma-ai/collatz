@@ -84,7 +84,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:02Z
 ---
 
 # theory/g2_divergence/z/L313_critical_line_residue_routing
@@ -144,7 +144,7 @@ points there rather than restating it.
 
 **Statement repairs (explicit, vs the statement of record).** None substantive.
 Two recorded precision repairs from the source page's own review are preserved
-as filed (they predate this rewrite): the condition-C notation names rung
+as filed: the condition-C notation names rung
 word-lengths, not denominators; and the (S-ii) route names the component split
 -- the corridor chain reads the coast component of a pinch-band word, the
 non-coast component rides the score-horn roads. One prose-level correction is

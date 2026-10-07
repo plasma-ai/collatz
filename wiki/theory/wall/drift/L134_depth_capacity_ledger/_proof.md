@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:45:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:03:03Z
 ---
 
 # theory/wall/drift/L134_depth_capacity_ledger/_proof
@@ -84,9 +84,11 @@ deficit reading of (a) is a statement about a coefficient, and it
 becomes a statement about an orbit only with an off-base floor as
 in (c).
 
-(c) V_S >= 3 in (iii)'s second bound gives P_S <= (10/9)^{a_S};
-then 3^{a_S} P_S / 2^{2 a_S} <= (3 (10/9) / 4)^{a_S} with
-3 (10/9) / 4 = 30/36 = 5/6 exactly, and 5/6 < 1 iff 10 < 12.
+(c) Each factor of P_S is at most 1 + 1/(3 V_S) (the termwise floor
+bound of (iii), which needs no distinctness), so V_S >= 3 gives
+P_S <= (10/9)^{a_S}; then 3^{a_S} P_S / 2^{2 a_S} <=
+(3 (10/9) / 4)^{a_S} with 3 (10/9) / 4 = 30/36 = 5/6 exactly, and
+5/6 < 1 iff 10 < 12.
 Rate: capacity loss per odd step >= log2(6/5); per step (three
 steps per odd step at this composition) > 1/12 iff 4 log2(6/5) > 1
 iff (6/5)^4 > 2 iff 6^4 > 2 * 5^4, checked as integers:

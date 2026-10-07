@@ -53,7 +53,7 @@ tier: 0
 depends_on:
   - L116
 created: 2026-07-23T16:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:13:07Z
 ---
 
 # theory/g0_cycles/L117_rotation_identity_catalog
@@ -167,9 +167,9 @@ that printed input. The doors record the two residual algebraic
 directions (functional equation: open; norm-form reading: closed) and
 the joint-local profile question, since answered by
 [[theory/g0_cycles/L118_joint_local_blindness/_index|L118]].
-Author-recorded (tier 0): no independent verification record (revision,
-scope, verdict) is retained under `evidence/verify/`; the standing rests
-on the proof and evidence named here.
+Author-recorded (tier 0): no independent verification record (subject
+paths, UTC date, scope, verdict) is retained under `evidence/verify/`; the
+standing rests on the proof and evidence named here.
 
 **Literature.** Part (B)'s one printed input is shelf-held:
 [[../library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
@@ -192,7 +192,7 @@ uniform-cancellation route]].
   stands -- profile constraints or an m-aware margin bound, never a
   re-packaged linear-forms application.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths,
+  verification contract, with its report (subject paths, UTC date,
   verdict) and a distinct grader's grade retained under
   `evidence/verify/`.
 - [x]

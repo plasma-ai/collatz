@@ -60,7 +60,7 @@ depends_on:
   - L329
   - L335
 created: 2026-07-24T00:44:26Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:02:46Z
 ---
 
 # theory/g2_divergence/div/L338_two_sided_cylinder_calculus
@@ -152,7 +152,7 @@ repaired explicitly, none affecting substance:
    lane (L329(d): 2/9; L335(e): 1/8; E_dyn form: 1/9, prefactor
    4). The statement here files the exact geometric envelope
    2^{j-E_dyn(L)} <= 2^{j+1} 3^{-(L-1)} instead and flags the
-   figure. (Flagged to the area manager.)
+   figure.
 3. The strictness set of the E_dyn improvement is stated with its
    exceptions ("unchanged at L = 9, 11") made explicit; the
    source's own verification recorded that "from L = 8 on"
@@ -219,7 +219,7 @@ R re-run at mechanism level (the proof's own arc construction at j = 10..22,
 sharper than the filed census), the Lemma T congruence on every non-trivial
 same-word group, and the j = 46 first-exceedance witness independently confirmed
 -- that failed to refute the claim. The review's two findings are folded as they
-stand: the Theorem F Case-2 display chain in [_proof.md](_proof.md) now carries
+stand: the Theorem F Case-2 display chain in [_proof.md](_proof.md) carries
 the exponent a M s throughout (the filed equality had dropped the M s factor;
 the induction closes identically), and the absorbed waypoint's origin is named
 in the Standing prose above. No report of that review (subject revision, paths,

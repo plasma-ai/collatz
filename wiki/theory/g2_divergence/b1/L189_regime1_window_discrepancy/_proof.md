@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:41:19Z
-updated: 2026-07-23T21:41:19Z
+updated: 2026-10-07T20:03:03Z
 ---
 
 # Proof of L189 (Regime-I theorem, window discrepancy)
@@ -45,7 +45,7 @@ Ingredients consumed, each at its stated interface, never re-proved:
   P_p := prod_{j<p} (1 + 1/(3 x_j)), along any Syracuse orbit prefix
   (map-generic; the b = -1 and a = 5 forms are used only in the sign
   controls).
-- L29 part (1), cited in plain text at its stated content: the
+- L29 part (i), cited in plain text at its stated content: the
   value-repeat dichotomy for positive C-orbits -- bounded iff
   eventually periodic; divergent orbits have pairwise-distinct
   values.
@@ -84,7 +84,7 @@ the halving cascade of 3 x_j + 1, so x_{j+1} = Syr(x_j): the odd
 trace is a Syracuse orbit.
 
 **(b)** The x_j are pairwise distinct: they are values of a divergent
-C-orbit, and by L29(1) a divergent positive C-orbit has
+C-orbit, and by L29(i) a divergent positive C-orbit has
 pairwise-distinct values.
 
 **(c)** Divergence coincides across the two presentations. The
@@ -93,7 +93,7 @@ positive orbit), and Syr-trace values are C-orbit values. A divergent
 C-orbit has unbounded trace: every C-term after the initial halvings
 is at most 3 x_j + 1 for the most recent odd term x_j, so a bounded
 trace would bound the orbit. Conversely a divergent Syr trace makes
-the containing C-orbit unbounded, hence divergent by L29(1)'s
+the containing C-orbit unbounded, hence divergent by L29(i)'s
 dichotomy. Likewise a repeated Syr value makes the Syr trace -- and
 then the C-orbit -- eventually periodic. So for positive orbits,
 divergence, non-eventual-periodicity, and pairwise-distinct values
@@ -144,7 +144,7 @@ the -1 analog (Sign checks, item 2).
 
 The orbit is divergent, so its values -- in particular the trace
 values x_0, ..., x_{p-1} -- are pairwise-distinct odd positive
-integers (L29(1) via Lemma S(b)). At the C-cut immediately after the
+integers (L29(i) via Lemma S(b)). At the C-cut immediately after the
 p-th odd step fires, the cut data reads k = p with odd-step values
 exactly x_0, ..., x_{p-1} and cut product equal to this P_p; L63(ii)
 gives
@@ -178,7 +178,7 @@ e^{1/2} < 1649/1000, by the exact chain
       = 1957/720 + (1/5040)(8/7) = 1957/720 + 1/4410
       = 31967/11760 < (1649/1000)^2 = 2719201/1000000.
 
-(The tail step: for n = 7 + k, 1/n! = (1/7!)/(8 * 9 *** (7 + k)) <=
+(The tail step: for n = 7 + k, 1/n! = (1/7!)/(8 * 9 * ... * (7 + k)) <=
 (1/7!) 8^{-k}. The final comparison is the integer cross-check
 2719201 * 11760 > 31967 * 1000000, i.e. 31977803760 > 31967000000.)
 So it suffices that p^{5/6} > (4947/1000) x_0 6^W with
@@ -248,7 +248,7 @@ conventions.
    distinctness as hypothesis), Step 2's packing floor is the unique
    discreteness consumption, entering through L63(ii) and nowhere
    else. Hypothesis BOOKKEEPING outside the tension also touches
-   integers -- Lemma S(a)'s all-even-tail impossibility and L29(1)'s
+   integers -- Lemma S(a)'s all-even-tail impossibility and L29(i)'s
    pigeonhole consume integrality/positivity, but only to convert
    "divergent" into the distinctness hypothesis, never to exclude;
    and Step 1's floor direction consumes positivity (division by

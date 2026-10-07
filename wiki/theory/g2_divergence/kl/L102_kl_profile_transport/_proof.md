@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:40:00Z
-updated: 2026-07-23T21:40:00Z
+updated: 2026-10-07T20:08:03Z
 ---
 
 # Proof of L102 (KL-profile transport and the exponent-complete wall)
@@ -70,8 +70,9 @@ differ from 2mn by -(2m - 1) resp. -(4m - 2), both within
 [-(4m - 2), -(2m - 1)], and 2mn - (4m - 2) = 2m(n - 2) + 2. QED
 
 *Proof of (F).* n = (4m - 2)Q + i gives lam n = 4mQ + i lam =
-4mQ + i + i/(2m - 1), so phi_F(n) - lam n = 2 - i/(2m - 1), which lies
-in (0, 2] at i = 1 down to exactly 0 at i = 4m - 2; and
+4mQ + i + i/(2m - 1), so phi_F(n) - lam n = 2 - i/(2m - 1), which is
+2 - 1/(2m - 1) in (0, 2) at i = 1, decreasing to exactly 0 at
+i = 4m - 2; and
 lam n + 2 <= (lam + 2) n iff 2 <= 2n, true for n >= 1. QED
 
 ## Part 1: conjugacy carries predecessor sets exactly
@@ -170,8 +171,8 @@ through phi_G/phi_F) in the variants section of
 [[theory/g2_divergence/kl/L99_sw_full_package/_index|L99]]. No claim is made
 at any other point of Z+ as root -- such roots exist, e.g. the
 F-track's planted-cycle basin roots not of the form phi_F(q), q in U;
-the class-A KL axiom of L99 quantifies over the structural units, which
-is the set covered here.
+the class-A KL-Count schema of L100, posed on L99's labels, quantifies
+over the unit-label roots, which is the set covered here.
 
 ## Corollaries
 

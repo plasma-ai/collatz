@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-10-07T20:00:15Z
+updated: 2026-10-07T20:21:11Z
 ---
 
 # theory/g2_divergence/div
@@ -178,8 +178,8 @@ T / Syracuse odd points.
 [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537_corridor_middle_band_wedge_kill/]]: L537 (the corridor middle-band wedge kill): lifetime corridor
 down-window counts are at most 2^j/j^4 from j=2311 onward, with
 analytic exponent 0.94996j+O(log j), leaving only the far band.
-Author-recorded, quoted from its door page and L565. Map:
-T / Syracuse odd points.
+Author-recorded, quoted from its door page; L565 names it as a
+financing leg. Map: T / Syracuse odd points.
 
 [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538_far_band_window_cap/]]: L538 (the far-band window cap): exact finite-range and
 corroborating j^4 caps beyond the recorded radius r(j)+1, with

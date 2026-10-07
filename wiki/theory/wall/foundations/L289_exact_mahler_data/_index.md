@@ -4,9 +4,9 @@ desc: |
   L289 (exact Mahler data): binomial-coefficient data of C-orbit
   observables on Z_2 -- parity indicator and the C-step at decay
   slope exactly 1; cylinder indicators with exact rational
-  generating function and level-m tail slope 1/2^(m-1); the
-  one-step composition operator U on Mahler coefficients,
-  row-finite with band 3k+1 (no finite U-stable window); the
+  generating function and level-m tail slope at least 1/2^(m-1);
+  the one-step composition operator U on Mahler coefficients,
+  row-finite with band 3k+1 (no U-stable window with K >= 1); the
   slope dictionary making residue level a
   coefficient-TAIL invariant. Proved infrastructure consumed by
   L290. Map: C on Z_2.
@@ -62,7 +62,7 @@ status: proved
 tier: 1
 depends_on: [L30]
 created: 2026-07-23T21:30:00Z
-updated: 2026-09-18T21:07:25Z
+updated: 2026-10-07T20:05:55Z
 ---
 
 # theory/wall/foundations/L289_exact_mahler_data
@@ -95,12 +95,15 @@ hope into bookkeeping -- and the bookkeeping is what
 consumes to prove that every finite Mahler/Fourier window is level-
 and size-blind. Two structural facts carry all the downstream
 weight. First, the slope dictionary of (3): residue level m
-manifests in Mahler data as tail-decay slope 1/2^(m-1), so the level
-of a locally constant observable is pure TAIL data -- any functional
-of finitely many coefficients is blind to it. Second, the band of
-(4): U is row-finite with window growth K -> 3K + 1 per step (the
+forces tail-decay slope at least 1/2^(m-1) in Mahler data (attained
+for m <= 4 by machine check), so the level of a locally constant
+observable is TAIL data -- no functional of finitely many
+coefficients determines it or bounds it above (a finite prefix can
+bound it below; F1 under Standing). Second, the band of (4): U is
+row-finite with window growth K -> 3K + 1 per step (the
 coefficient-side shadow of the odd branch's multiplication by 3), so
-no finite coefficient window is stable under composition with C --
+no finite coefficient window with K >= 1 is stable under composition
+with C (the constants' window K = 0 is fixed; F2 under Standing) --
 matching the fact that C is not locally constant at any finite
 level.
 

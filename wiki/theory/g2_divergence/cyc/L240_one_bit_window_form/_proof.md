@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:40:00Z
-updated: 2026-07-23T23:40:00Z
+updated: 2026-10-07T20:02:46Z
 ---
 
 # Proof of L240 (one-bit window form)
@@ -322,7 +322,8 @@ forcing agreement exactly A), and the twin-gate walk (exact closure
 j = 0 for the three realized 3n-1 cycles inside their mirrored
 windows). Runtime ~0.2 s both modes; exit 0 iff all checks pass.
 
-Grade: **PROVED given the stated chain (conditional reduction)**.
+Standing: **PROVED given the stated chain (conditional reduction)**,
+author-recorded (tier 0).
 Nothing on this page excludes any wedge point; the m = 92 corner
 remains open as the word-realization statement, now at one bit of
 analytic slack.

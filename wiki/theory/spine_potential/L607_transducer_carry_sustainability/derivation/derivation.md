@@ -5,7 +5,7 @@ desc: Candidate proofs D1-D6 and N1-N27.2 -- growth/scale laws and the L527 rest
 tags: []
 sources: []
 created: 2026-07-31T19:21:34Z
-updated: 2026-07-31T19:21:34Z
+updated: 2026-10-07T20:10:13Z
 ---
 
 # Carry sustainability on the AFS halving machine: candidate derivation
@@ -1761,7 +1761,7 @@ climbing `alpha`'s approximation ladder — iterated-exponentially so if the
 orbit grows exponentially — or (arm 3) the orbit is critically slow
 (`liminf (log x_t)/t = 0`) with non-summable class occupancy. H1 in TENDING
 form is rate-free (N21.1) and cannot choose between them. Two named
-instruments would close it, neither available on this route today: an upper
+instruments would close it, neither supplied by N16–N21.1: an upper
 bound on hit pass-gaps (arm 2), or an exclusion of critically slow divergent
 orbits (arm 3). The finite census exhibits strict descent of all
 boundary-seeded thin re-entries at `j <= 10000`, but exporting that pattern

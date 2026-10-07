@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-07-29T23:28:42Z
+updated: 2026-10-07T20:03:13Z
 ---
 
 # theory/wall/foundations/L586_recorded_transport_pair_form/verification_record
@@ -21,7 +21,7 @@ disposition and the verifier-authored executable leg are adopted locally in
 this claim; no external worktree or runtime artifact is required to interpret
 or rerun them.
 
-Candidate verdicts in that report:
+Candidate verdicts in that report (`evidence/verify/component_report.md`):
 
 | Clause | Verdict |
 |---|---|

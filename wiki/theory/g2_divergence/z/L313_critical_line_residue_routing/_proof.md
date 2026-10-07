@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:34:38Z
-updated: 2026-07-24T01:34:38Z
+updated: 2026-10-07T20:07:02Z
 ---
 
 # Proof of L313 (the critical-line residue routing)
@@ -65,10 +65,13 @@ restated as this claim's content (each row is filed in the wall's
 - **[[theory/wall/wallb/d1/L265_run_ledger/_index|L265]]**
   (the anchored discrepancy kill): THEOREM RL3a -- no
   divergent T-orbit's tail word from its anchor is
-  (alpha, D)-upper-capped at any rational alpha < 39168/62539 --
-  plus the vanishing value-floor collar extending the kill to every
-  fixed rational subcritical slope, the run-depth identity RL1, and
-  the uniform-window impossibility witness 0^100.
+  (alpha, D)-upper-capped at any rational alpha < 39168/62539 and
+  any D >= 1, where L265's cap is factor-wise (every factor of
+  length l has at most alpha l + D ones); it implies the prefix cap
+  above, not conversely -- plus the vanishing value-floor collar
+  extending the kill to every fixed rational subcritical slope, the
+  run-depth identity RL1, and the uniform-window impossibility
+  witness 0^100.
 - **[[theory/wall/wallb/d1/L304_end_to_end_map/_index|L304]]**
   (the anchored divergence dichotomy): every divergent
   T-orbit has an anchor s* from which either H1 (linear tower) or

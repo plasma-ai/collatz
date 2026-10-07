@@ -22,8 +22,9 @@ statement: |
   gamma_{x mod 2^m}, with U = U_PRIMARY = {x, x+1, x-1, x+3, 3x+1}
   committed; block aggregates B1 = sum of beta_u over the forms
   u = c(x+1), B0 = sum over the forms u = cx; general finite U
-  under the genericity proviso of L167's Blocks note, inherited as
-  a HYPOTHESIS. SCHEDULE VALIDITY: delta is ANY function
+  under the genericity proviso of L167's proof section "General
+  finite U: genericity, correctly scoped", inherited as a
+  HYPOTHESIS. SCHEDULE VALIDITY: delta is ANY function
   {n >= n0} -> (0, infinity) — no decay rate, no monotonicity, no
   shape or vanishing assumption; R is delta(.)-valid above n0 iff
   R(T^K(x)) - R(x) <= -delta(x) for every x >= n0.
@@ -53,7 +54,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T03:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:53Z
 ---
 
 # theory/wall/wallb/d2_d3/L202_schedule_uniform_kill
@@ -159,7 +160,7 @@ on inspection.
   contradiction is uniform over (delta, n0); no uniform margin
   constant is claimed.
 - F4 — general finite U inherits the genericity proviso of L167's
-  Blocks note VERBATIM, priced as a hypothesis (see Scope).
+  genericity scoping VERBATIM, priced as a hypothesis (see Scope).
 - F5 — q = 3 is the committed statement; the mechanism (families,
   identity, climb gain K(L_q - 1)) is machine-checked at
   q in {3, 5, 9}, and no general-q theorem is claimed.
@@ -168,10 +169,11 @@ on inspection.
 
 **Scope.** The MARF class, the block aggregates, and the killed
 fixed-delta class are L167's (cited bare). The general-U leg rides a
-prose-level argument (L167's Blocks note), whose genericity
-hypothesis was repaired by an erratum in the old record; this
-row prices that leg as a PROVISO — a hypothesis the statement
-inherits, not a theorem citation — while the committed U_PRIMARY
+prose-level argument (L167's proof section "General finite U:
+genericity, correctly scoped"), whose scoping L167's page records
+as a correction folded into its standing text; this row prices
+that leg as a PROVISO — a hypothesis the statement inherits, not a
+theorem citation — while the committed U_PRIMARY
 class is certificate-grounded (the fixed-delta kill certificates it
 extends were re-verified through the canonical checker during
 adversarial verification). In-cluster: shares the family and
@@ -191,24 +193,28 @@ nowhere structural — with the instrument line binding successors to cite
 the theorem rather than rebuild it, and every fence priced as a fence]].
 
 **Standing.** Proved; the evidence re-derives every load-bearing
-numeric (the enclosure, the identity per-coordinate in Q[L3] across
-q in {3, 5, 9}, the full kill battery with every instance dispatched
-via the proof's named case and an exact member certificate, and the
-q-sweep witnesses). The claim survived an independent adversarial
-verification charged to refute it (frozen report, cited by author):
-the cancellation identity was re-verified as a POLYNOMIAL identity
-in (alpha, B0, B1, L_q) at K in {1, 2, 5, 12}; the margin transfer
-was machine-checked with the exact bracket L3 - 1 > 4/7; the
-schedule-blindness attack — could a wild oscillating schedule
-re-enter through the direction constraints? — failed STRUCTURALLY,
-blindness being a property of the jump responses rather than an
-assumption; and the K = 1 soft spot was probed and found honestly
-fenced, with no over-claim to refute. A necessary-only numeric
-pre-gate armed for this door never received its input constants and
-never ran; because it was necessary-only, its absence cannot hide a
-pass — recorded so the verification surface is priced honestly.
-Old-world verification history does not transfer as tier: filed
-tier 0, the area verification ceremony re-grades.
+numeric (the enclosure, the identity per-coordinate in Q[L3] across q
+in {3, 5, 9}, the full kill battery with every instance dispatched via
+the proof's named case and an exact member certificate, and the
+q-sweep witnesses). An earlier record states that the claim survived
+an independent adversarial verification charged to refute it (frozen
+report, cited by author; no report of it is held in the repository, so
+it carries no verification warrant here): the cancellation identity
+was re-verified as a POLYNOMIAL identity in (alpha, B0, B1, L_q) at K
+in {1, 2, 5, 12}; the margin transfer was machine-checked with the
+exact bracket L3 - 1 > 4/7; the schedule-blindness attack — could a
+wild oscillating schedule re-enter through the direction constraints?
+— failed STRUCTURALLY, blindness being a property of the jump
+responses rather than an assumption; and the K = 1 soft spot was
+probed and found honestly fenced, with no over-claim to refute. A
+necessary-only numeric pre-gate armed for this door never received its
+input constants and never ran; because it was necessary-only, its
+absence cannot hide a pass — recorded so the verification surface is
+priced honestly. Old-world verification history does not transfer as
+tier: filed tier 0, the area verification ceremony re-grades. On
+2026-10-07 the statement's locator for the genericity proviso was
+corrected from "L167's Blocks note", which no L167 page carries, to
+the L167 proof section that states it; the mathematics is unchanged.
 
 ## Roadmap
 

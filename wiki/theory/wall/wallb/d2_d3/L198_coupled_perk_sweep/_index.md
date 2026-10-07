@@ -16,8 +16,9 @@ statement: |
   q = 3 throughout; T is the 2-branch shortcut map T(n) = (3n+1)/2
   for odd n, n/2 for even n (the shared tools package fixes the map
   definitions). SETTING as on L195 (door 2 of the wallb build); m = 4
-  profiles. DUTY READING (adopted verbatim from the wall-area F-D2-1
-  ruling): the per-K restriction sweep evaluates the ANCHOR FAMILY's
+  profiles. DUTY READING (the wall-area F-D2-1 ruling, whose text
+  the corpus does not hold; the reading is stated in full here): the
+  per-K restriction sweep evaluates the ANCHOR FAMILY's
   coupled sequence (t, K = k(x_0)) against each traversed K's kill
   cone — survival must hold ALONG THE COUPLED SEQUENCE;
   bounded-range fixed-K validity is NEITHER pass NOR fail evidence
@@ -39,9 +40,10 @@ statement: |
   endpoint literally 2 3^K - 1, D_{x-1} = nu2(3^K - 1),
   D_{x+3} = nu2(3^K + 1), D_{3x+1} = nu2(3^(K+1) - 1) — plus the
   gamma transition 15 -> (2 3^K - 1) mod 16; SURVIVAL holds along
-  the coupled sequence inside the forced alpha = 0 cone (L301): the
-  survival side is an EXISTENCE (satisfiability) claim, not a
-  validity theorem — with B1 > 0 the -K B1 term dominates the
+  the coupled sequence inside the forced alpha = 0 cone (L301,
+  refuted as stated; the forcing is part (ii) of its successor
+  L558): the survival side is an EXISTENCE (satisfiability) claim,
+  not a validity theorem — with B1 > 0 the -K B1 term dominates the
   bounded LTE/gamma terms for all large K (n0 clears the finitely
   many small members), and with B1 = 0, beta_{3x+1} < 0 also
   suffices since nu2(3^(K+1) - 1) >= 1 at every K; symbolic beyond
@@ -64,7 +66,7 @@ status: proved
 tier: 0
 depends_on: [L196, L200, L195]
 created: 2026-07-24T03:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:53Z
 ---
 
 # theory/wall/wallb/d2_d3/L198_coupled_perk_sweep
@@ -90,9 +92,10 @@ Exact arithmetic; quick = full, < 1 s.
 sweep showing how the growing schedule stands against the fixed-K
 kill at every window value it actually traverses. The correct
 reading of that duty is itself a ruled matter (the wall-area F-D2-1
-ruling, adopted verbatim): both naive readings are broken, and the
-sweep must follow the anchor family's COUPLED sequence — the pair
-(t, K = k(x_0)) — through each traversed K's kill cone. The three
+ruling, whose text the corpus does not hold): both naive readings
+are broken, and the sweep must follow the anchor family's COUPLED
+sequence — the pair (t, K = k(x_0)) — through each traversed K's
+kill cone. The three
 schedules then separate cleanly: at c = 1/2 the coupled sequence
 lands deep and realizes the kill's binding face exactly (FAIL, the
 machine half of
@@ -118,11 +121,15 @@ part of the statement.
 
 **Scope.** The survival side at c = 1 is a satisfiability claim
 about the coupled constraint system inside the forced alpha = 0 cone
-(the cone forcing is L301's row, cited not consumed as a
-dependency-free fact here beyond its statement), not a validity
-theorem for any concrete certificate over all x >= n0 — what
-validity would further cost is the sibling closure story (L246,
-L247, L248). The sweep is exact at K <= 24 and symbolic beyond
+(the cone forcing is cited from L301, refuted as stated, whose
+part (ii) survived as a fragment and is re-established as part (ii)
+of its successor
+[[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558]];
+the satisfiability facts need only the cone region, a finite list of
+sign constraints), not a validity theorem for any concrete
+certificate over all x >= n0 — what validity would further cost is
+the sibling closure story (L246, refuted as stated, with successor
+L559; L247; L248). The sweep is exact at K <= 24 and symbolic beyond
 through the LTE closed forms; nothing is claimed about non-anchor
 coupled families, and the c = 2 leg asserts non-instantiation, not a
 verdict.
@@ -140,16 +147,14 @@ the c = 1 shallow-edge traversal with its LTE deltas, endpoint, and
 gamma transition, two interior points of the survival cone checked
 exactly along the whole traversed sequence, the c = 2 overshoot with
 its empty instantiation table, and the fiber endpoints (quick =
-full, < 1 s). The row was verified by an independent fresh-context
-adversarial report with no defect found — the report of record is
-the batch verification shared with L195/L196/L197/L199 (an
-earlier record mis-cited a different report, one that never
-examined this row; the mis-citation is corrected here); that
-verification re-proved the LTE identities from
-scratch, re-checked cone satisfiability with the unconstrained
-beta_{x+3} free, and located the F-D2-1 ruling matching the adopted
-duty reading verbatim. The row's strongest scrutiny is the
-whole-row fresh-context verification charged to refute it at the pin
+full, < 1 s). An earlier record names a batch fresh-context
+verification shared with L195/L196/L197/L199 as this row's report
+of record; no report of it is held in the repository, the sibling
+pages name that batch without this row, and the whole-row report
+below finds the narrative not reproducible (its F-2) and the F-D2-1
+ruling's text absent from the corpus (its F-1), so that batch
+carries no verification warrant here. The row's retained scrutiny is
+the whole-row fresh-context verification charged to refute it at the pin
 frozen for the review of 2026-07-27 (a revision outside
 this repository's history; the reviewed pages are preserved as plain
 files under `evidence/assets/frozen_subject/` and the record states
@@ -161,9 +166,15 @@ report are adopted at
 [[theory/wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/_index|evidence/verify]],
 and its audit files the c = 1/2 consumption of L196 (tier 0) as the
 edge on which the row's (e) audit does not pass at the current
-ledger. No promotion ceremony was executed for
+ledger, and files the "(L301)" citation as a second such edge under
+the stricter reading. No promotion ceremony was executed for
 this row; tier is 0 as filed: authored here; verification
-ceremonies belong to the area manager.
+ceremonies belong to the area manager. On 2026-10-07 the
+statement's "(L301)" gloss was marked refuted as stated and pointed
+to its successor L558's part (ii), and its F-D2-1 provenance gloss
+was corrected to say the ruling's text is not held; the mathematics
+of the reviewed statement is unchanged. The proof page carries the
+F-3 correction of the c = 1/2 anchor formula to floor((t - 1)/2).
 
 ## Roadmap
 
@@ -175,24 +186,21 @@ ceremonies belong to the area manager.
 - [x] Evidence green: LTE closed forms to j = 200, exact traversals at
   every K in [4, 24], two interior points of the survival cone checked
   along the whole coupled sequence; quick = full, < 1 s.
-- [x] Survived the batch independent fresh-context adversarial
-  verification (LTE re-proved from scratch, cone satisfiability
-  re-checked, the F-D2-1 ruling located verbatim); tier 0 as filed —
-  authored here.
 - [x] Whole-row fresh-context verification charged to refute:
   refutation-failed at the pin frozen for the review of
   2026-07-27; findings F-1..F-5 textual only, none felling;
   keeper harness and graded report adopted under
   `evidence/verify/`; tier stays 0 through the L196
   tier-0 consumption edge under the audit's (e).
-- [ ] Area-manager verification ceremony against the batch report of
-  record; tier stands 0 as filed until then.
+- [ ] Area-manager verification ceremony against the whole-row report;
+  tier stands 0 as filed until then.
 
 **Next:**
 
 1. Nothing mathematical remains on this row: the c = 1 survival is
    deliberately satisfiability, and what validity would further cost
-   is the sibling closure story (L246, L247, L248), not this duty
+   is the sibling closure story (L246, refuted as stated, with
+   successor L559; L247; L248), not this duty
    sweep's terrain.
 
 ## Research

@@ -56,7 +56,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T18:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:06Z
 ---
 
 # theory/models_computation/L128_carry_bounded_atoms
@@ -97,9 +97,9 @@ carry-permanence reads off the sign of b for positive cycles. The
 regularity question this page's tables point at is settled by
 [[theory/models_computation/L114_carry_language_nonregular/_index|L114]]:
 W^(C) is not regular at any fixed C, which retroactively upgrades
-this page's coverage-DP block (below) from "blocked on an open gap"
-to a theorem-grade wall. L114 consumes nothing from this page; the
-dependency runs the other way only as context.
+the coverage-DP block of [_proof.md](_proof.md) from "blocked on an
+open gap" to a theorem-grade wall. L114 consumes nothing from this
+page; the dependency runs the other way only as context.
 
 **Conventions.** Words are abstract LSB-first parity words over
 {0, 1} (1 = odd step), prefix-closed, no canonicity constraint —
@@ -182,15 +182,17 @@ for both signs with 0 never in the endpoint closure, ran the live-tree b = +1
 versus b = -1 identity exhaustively (length 16 at m in {3, 5}, 14 at m in {7,
 9}), attacked two-sided Lemma C with 3,356 constructed hypothesis-true pairs at
 exact worst-margin deltas (zero violations) while proving the one-sided form
-false independently, certified Nerode floors at least 27/720/974 and 25/214/738
-for the D chains, reproduced all six effective-endpoint tables exactly by a
+false independently, certified Nerode floors at least 27/720/974 at (3, +-1)
+and 25/214/738 at (5, +-1) for C = 1/2/4, reproduced all six effective-endpoint
+tables exactly by a
 structurally different construction, and machine-verified all six cycles of
 Lemma E at every rotation; no report, grade or verification record of that
 pass is retained in this repository, so it warrants no tier, and the claim
 stands as author-recorded until a record is filed under `evidence/verify/`. A
-checker preserved under L114's `evidence/verify/` was written from the
-statement text of L114 and L128 and certifies the part (D) floors named above;
-it names L114 as its subject and is not a record for this claim. The
+checker preserved under L114's `evidence/verify/` was written from the L114
+statement text alone and certifies the floors named above, which imply the
+part (D) bounds; it names L114 as its subject and is not a record for this
+claim. The
 coverage-DP deepening over a fixed-C automaton is walled by L114 (no such
 automaton exists at any fixed C); per-level exact DP and budgets growing with
 depth remain the live route (L114's open door). No Lean declaration exists for
@@ -202,11 +204,12 @@ this claim in this tree.
   with the honesty ledger explicit — the refuted one-sided Lemma C
   recorded, the A/B sandwich honestly skipped at its two infeasible
   cells.
-- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
-  revision and paths, an independent fresh-context reviewer's report with its
-  restatement, attacks and verdict, and a grade by a grader distinct from author
-  and reviewer; the review this card describes (checker frozen before any author
-  surface was read, sixteen (rig, C) cells including composite m) left none.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject's
+  paths and the review date, an independent fresh-context reviewer's report
+  with its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes (checker frozen
+  before any author surface was read, sixteen (rig, C) cells including
+  composite m) left none.
 - [x] Evidence green in quick and full modes: certified Nerode
   chains with complete separation matrices, effective-endpoint
   tables, four cycle certificates, mutation probes.

@@ -150,7 +150,7 @@ depends_on:
   - L260
   - L261
 created: 2026-07-24T03:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:08Z
 ---
 
 # theory/wall/wallb/d1/L322_reentry_toll
@@ -181,16 +181,17 @@ data legs. Exact arithmetic everywhere. Quick ~0.15 s, full
 **Significance.** The endgame question of the M = 2 corridor: a
 divergent orbit that uses the corridor must PAY for it -- can it
 afford to? This claim makes the price exact and names the datum that
-pays it. TL1 closes the periodic road completely: every realized
-corridor word, and every concatenation of them, has a negative
-non-integral core, so no positive integral orbit rides any periodic
-corridor schedule -- corridor residency is inherently intermittent.
+pays it. TL1 closes the periodic road completely: every concatenation
+of realized corridor words has a negative core (each single word's core
+is moreover non-integral), so no positive integral orbit rides any
+periodic corridor schedule -- corridor residency is inherently
+intermittent.
 TL2 prices the intermittency: consecutive re-entries at the same
 tight cell pin the start point ever deeper 2-adically, the floor
 multiplying by more than 2^N per re-entry while TL3 caps the
-per-segment payback below one bit at every realized cell (below 1/8
-bit at the floor cell -- a >= 240x deficit): the corridor cannot
-self-fund its own re-entry ladder. SG turns the ledger into an
+per-segment payback below one bit at every realized tight cell
+(below 1/8 bit at the floor cell -- a >= 240x deficit): the corridor
+cannot self-fund its own re-entry ladder. SG turns the ledger into an
 instrument statement: the datum that reads corridor entries is
 v_2(x + 7) -- the second germ, the minus cycle's own odd core --
 and the shift exclusion makes every committed germ(-1) instrument
@@ -264,12 +265,13 @@ confirmed as fidelity defects (the depends_on omission of L260/L261;
 a door desc caveat) and folded into the page afterwards; the
 reviewer's legs A/B are retained runnable under
 [[theory/wall/wallb/d1/L322_reentry_toll/evidence/verify/_index|evidence/verify/]]
-as reviewer legs. No report of that adjudication (subject revision,
-paths, scope, verdict, independence section) and no grade by a
+as reviewer legs. No report of that adjudication (subject paths and
+date, scope, verdict, independence section) and no grade by a
 separate grader is retained, and the page was repaired after the
 described pass, so the description confers no tier. The consumed
 premises L307, L298, L260 and L261 all read tier 0 in the live
-ledger (as of 2026-09-17 L261 read tier 2).
+ledger (L261 read tier 2 on its own assertion until its lowering on
+2026-09-17).
 
 ## Roadmap
 
@@ -278,7 +280,7 @@ ledger (as of 2026-09-17 L261 read tier 2).
   `evidence/verify/`; no report or grade is retained.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of
   an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader, with the
+  paths, date and verdict, graded by a separate grader, with the
   dependencies L307, L298, L260 and L261 reading tier at least 1 at
   filing (all four read tier 0 in the live ledger). The adjudication
   described in Standing left only its legs there.

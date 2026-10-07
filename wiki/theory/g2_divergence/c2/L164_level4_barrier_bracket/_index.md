@@ -45,7 +45,7 @@ status: proved
 tier: 0
 depends_on: [L58, L89, L432]
 created: 2026-07-23T22:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:02:51Z
 ---
 
 # theory/g2_divergence/c2/L164_level4_barrier_bracket
@@ -171,7 +171,7 @@ floor r exactly min T_a/c_a with zero slack, the raw Perron ratio
 exactly equal to the pinned lam_raw, and the cap tight to sub-integer
 margin -- that failed to refute the claim. The review's two findings
 are folded as they stand: the stale "Remark R-c" citation in
-[_proof.md](_proof.md) now points at the filed L58's consumption audit
+[_proof.md](_proof.md) points at the filed L58's consumption audit
 with the old name attributed, and the dependency question was settled
 by a ruling of which no record is retained (the frontmatter keeps the
 row's [L58, L89, L432]; the statement's direct invocations of L15's

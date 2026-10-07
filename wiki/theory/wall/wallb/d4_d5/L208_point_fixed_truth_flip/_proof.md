@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:02:31Z
-updated: 2026-07-24T03:02:31Z
+updated: 2026-10-07T20:03:30Z
 ---
 
 # Proof of L208 (the point-fixed truth-flip at p_3 = -1/3)
@@ -87,7 +87,7 @@ x_{s-1} = 3^{s-1} 2 u - 1 == 1 mod 4 (since 3^{s-1} 2 u == 2
 mod 4): the orbit has exited the shell. Each in-shell step
 strictly increases (by (i)), so the first-exit value x_{s-1}
 exceeds x; directly, x_{s-1} + 1 = 2*3^{s-1} u > 2^s u = x + 1
-since 3^{s-1} >= 2^{s-1} with s >= 2.
+since 3^{s-1} > 2^{s-1} for s >= 2.
 
 *Minus side.* By (ii) every in-shell step of T_{3,-1} strictly
 decreases and stays positive and odd. A strictly decreasing

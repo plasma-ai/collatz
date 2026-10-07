@@ -8,11 +8,11 @@ desc: |
   certificate); and the certificate: certified preconditions and
   clock-derivative tail lemmas, a mean-value adaptive box cover of
   one s0-period, and exact-rational comparisons against the frozen
-  quotable, the stage-1 floor, and the brief-unit pin.
+  quotable, the stage-1 floor, and the anchored-unit pin.
 tags: []
 sources: []
 created: 2026-07-23T22:50:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:06:53Z
 ---
 
 # theory/wall/smooth_flow/L178_stage2_annihilation_test/_proof
@@ -94,7 +94,8 @@ and its shifted-Chebyshev coefficients decay super-geometrically
 **Truncation and freeze.** Truncating h_target at degree J gives a
 polynomial deformation whose modulus (float estimates) decays
 geometrically in J: already at J = 2 the estimate sits at
-~7.5e-8, five orders below the certified stage-1 floor, and higher
+~7.5e-8, nearly five orders below the certified stage-1 floor
+(a factor of about 5 x 10^4), and higher
 truncations fall further (e.g. ~1e-24 at J = 32). The quadratic
 truncation was frozen -- smallest rung, cheapest certificate,
 sharpest reading (a QUADRATIC slope-faithful deformation suffices)
@@ -178,14 +179,14 @@ box. The chain of decided inequalities, all exact
 rational-vs-rational comparisons: U <= 0.000249547 (the statement's
 frozen quotable); 0.000249547 < 0.00398479854300 (stage-1 floor
 quotable, certified <= osc(E) in L171); for (b),
-log(3/2) U <= 0.000101183 < 0.00159649715182 (the brief-unit
+log(3/2) U <= 0.000101183 < 0.00159649715182 (the anchored-unit
 comparison, through outward interval multiplication by an
 enclosure of log(3/2), against L171's certified positive pin
 E_A(X_LO) -- a lower bound for sup |E_A| under the anchored
 convention); and sup |E_A[h*]| <= log(3/2) osc(E_h*) holds for
-EVERY basepoint convention because E_A of h at x equals
-log(3/2)(E_h(base) - E_h(x)) ranges over differences of E_h
-values. A regression leg runs the identical parametric machinery
+EVERY basepoint convention because (E_A[h])(x) =
+log(3/2)(E_h(base) - E_h(x)) is log(3/2) times a difference of two
+values of E_h, at most osc(E_h) in absolute value. A regression leg runs the identical parametric machinery
 at h = 0 and reproduces L171's certified pin enclosures
 (consistency of the parametrization; the floor itself is CITED
 from L171, not re-established by the regression).

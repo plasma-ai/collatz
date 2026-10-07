@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:08:41Z
 ---
 
 # theory/wall/wallk/L144_ancestry_rate_recomputation/_proof
@@ -111,10 +111,11 @@ M_sigma v' <= r_hi v' bracket its Perron root two-sidedly, and the
 power comparisons rho_lo^10000 > 2^4612 and rho_hi^10000 < 2^4614
 certify its exponent in (0.4612, 0.4614). The calibration sentence
 (adversary worth about 0.074, ladder gain about 0.020) is the
-arithmetic of the certified exponent brackets: 0.4612 - 0.3869 >
-0.406886... - 0.3868 reads directly off the pins (the evidence
-checks the exact rational inequality friendly_lo/gamma-form vs
-ladder pins via the k = 5 power comparisons rho_lo(5)^10000 >
+arithmetic of the certified exponent brackets: the adversary's worth
+is at least 0.4612 - 0.3869 = 0.0743 and the level-3-to-5 ladder
+gain is at most 0.4069 - 0.3868 = 0.0201 (the evidence checks this
+in integer ten-thousandths of exponent, 4612 - 3869 > 4069 - 3868,
+with the k = 5 bracket from the power comparisons rho_lo(5)^10000 >
 2^4068 and rho_hi(5)^10000 < 2^4069).
 
 **Why the per-sign pins are data, not the equality theorem.** The

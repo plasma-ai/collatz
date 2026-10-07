@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-10-07T19:29:09Z
+updated: 2026-10-07T20:21:11Z
 ---
 
 # theory/g0_cycles
@@ -432,7 +432,8 @@ Regime W; magnitude 2 is the metric area-2 shell's single-seam
 component. Every mu >= 2 word is letter-invalid: formal-shell
 content, no cycle-exclusion consequence.
 
-[[theory/g0_cycles/L588_corner_window_word_faithfulness/_index|L588_corner_window_word_faithfulness/]]: Open claim (candidate proof awaiting adversarial audit): below the
+[[theory/g0_cycles/L588_corner_window_word_faithfulness/_index|L588_corner_window_word_faithfulness/]]: Open claim (candidate proof; its adversarial audits refuted the
+dossier as stated on scope surfaces only, repairs pending): below the
 convergent horizon 137528045312, word descent and integer descent agree at
 every index of every Syracuse orbit prefix that stays above 8.32e21; word
 ascent is faithful unconditionally from the positive +1 carry. A certified

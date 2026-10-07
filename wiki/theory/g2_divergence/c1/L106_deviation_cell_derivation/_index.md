@@ -66,7 +66,7 @@ status: proved
 tier: 0
 depends_on: [L14, L56]
 created: 2026-07-23T20:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:09:48Z
 ---
 
 # theory/g2_divergence/c1/L106_deviation_cell_derivation
@@ -97,7 +97,9 @@ count difference between the state sets of the two signed Terras rigs
 backward window/congruence structure of chain constants -- the
 mechanism native to the exact-count machinery of the anchored-ray
 family [[theory/g2_divergence/c1/L56_anchored_ray_family/_index|L56]], whose
-chain constants are literally the same sums C_m(l, a). The value is
+backward odd-chains v = (2^e u - 1)/3, composed, carry constants of exactly
+the shape C_m(l, a) at m = 3 (L56 states the chains, not these sums; the
+composition is _proof.md's chain-algebra reading). The value is
 threefold. First, the dictionary (b) is a standing bridge: it
 transports window counting into the state-count world of the deviation
 formalism (states reachable at multiplier m^a = chain constants in a

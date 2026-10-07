@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:40:00Z
-updated: 2026-07-23T20:40:00Z
+updated: 2026-10-07T20:08:24Z
 ---
 
 # theory/g1_tower/L217_ostrowski_battery_negative/geography
@@ -34,7 +34,8 @@ explanatory force. The evidence run re-derives its headline facts.
 **Three-distance necessity, observed.** The first entrance into the
 gap of width d = |delta| on the offset's side is always a one-sided
 record n* = q_k* + t* q_{k*+1} (t* = 0 at a convergent) -- forced by
-minimality, verified against direct enumeration. Examples the
+minimality; the evidence confirms it by direct enumeration at
+delta_+(5, 3). Examples the
 evidence re-derives: delta_+(103, 2): n* = 306 = q_7;
 delta_+(70313, 1): n* = 79335 = q_11; delta_+(5, 3):
 n* = 29 = q_3 + 2 q_4; the composite delta2_+(5, 3, 2):

@@ -53,7 +53,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:13:07Z
 ---
 
 # theory/wall/wallk/L284_diagonal_exact_mu
@@ -90,8 +90,9 @@ depth-1 case is the anchor-entry parity) decides, per cell, whether
 the diagonal is inhabited. The rung identity (iv) anchors the
 trailing-one ladder of the chain-structure corpus
 ([[theory/wall/chains/L212_chain_structure_theorem/_index|L212]] and its family)
-with an all-r exact column, and the append form is the depth-floor
-case of the channel append recursion identified on
+with an all-r exact column, and the prepend form (an append in
+L263's word orientation) is the depth-floor case of the channel
+append recursion identified on
 [[theory/wall/wallk/L263_ola3_termwise_identification/_index|L263]]. The
 sign split of nearby off-diagonal cells is real and strict -- the
 evidence replays the (2, 10) cell with mu_- = 11 against mu_+ = 7,

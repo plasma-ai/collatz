@@ -66,7 +66,7 @@ status: refuted
 tier: 0
 depends_on: [L301]
 created: 2026-07-24T02:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:59Z
 ---
 
 # theory/wall/wallb/d2_d3/L246_chain_ledger
@@ -105,7 +105,7 @@ statement on integral orbits — any surviving candidate must funnel
 every n0-high orbit linearly deep into the 2-adic roots of its
 negatively-weighted forms — and its contrapositive is exactly the
 kill direction that [[theory/wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]]
-executes.
+executes, conditionally on its open chain-supply hypothesis H_Fa.
 
 **Conventions.** Map convention T (shortcut), q = 3 fixed; the shared
 `tools` package fixes the map definitions. Reads are 2-adic
@@ -138,7 +138,8 @@ window rides THROUGH the entire climb (L301: the JUMP_X1 endpoint
 depth is +1 constant), and its remaining cases spend the sign of
 alpha, which the horizon forces to 0. Both hypotheses fail exactly
 at c = 1: this claim is the missing unbounded-growth case, and the
-ledger is its closing mechanism. (This delineation was checked
+ledger is the mechanism that would close it, given the H_Fa chain
+supply (L247). (This delineation was checked
 against the L167 text by an independent adversarial verification and
 found accurate — a durable citation-safety datum.)
 
@@ -146,10 +147,13 @@ found accurate — a durable citation-safety datum.)
 arithmetic is q-independent in shape — the telescoping and the
 boundary-read bound use nothing about q; only the exhibits and the
 alpha = 0 forcing citation (L301) are q = 3. The corollary's
-unconditional clauses consume the L247 construction where chains of
-unbounded length are needed; the committed exhibits (r up to 16)
-carry the quantitative refutation delta > (B0 + osc(gamma))/16
-unconditionally.
+clauses that need chains of unbounded length consume the L247 chain
+supply, which L247 states as its open hypothesis H_Fa. The committed
+exhibits (r up to 16) are not unconditional: each prices a candidate
+only when n0 is at most the minimum of its validity points (all
+below 2^85), so the bound delta <= (B0 + osc(gamma))/16 holds only
+for n0 <= 9673040141129092653018155
+([[theory/wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559]]).
 
 **Area frame.** [[theory/wall/_index|The wall chapter's brick found in a new
 genre: the growth escape pays its climb gain only by zeroing the
@@ -173,6 +177,14 @@ imported steps.  No repaired theorem is filed under this id; the successor
 row is the quantifier-honest
 [[theory/wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559]].
 
+Corrected 2026-10-07: the statement's corollary (i) calls the r <= 16
+exhibit bound unconditional and (iii) says L247 constructs
+both-ends-shallow chains at every (n0, r); the exhibits hold only for
+n0 up to the thresholds L559 records, and L247 proves its kill only
+conditionally on the open chain supply H_Fa. The Scope paragraph and
+the L247 references in the body now say so; the statement is left as
+frozen.
+
 **Archive reading notes.** The committed chain data is map-convention
 sensitive: under the charter map C the committed chains provably fail — a
 reading hazard worth carrying. A prior evidence generation emitted kill
@@ -185,7 +197,8 @@ evidence here emits the budget in the law's orientation.
 
 - [x] Contract-complete verification outcome booked: refuted as stated at
   the frozen pin of 2026-07-26 by the grade of the second independent
-  verifier's report, recorded on
+  verifier's report of that date; the report itself is not retained, and
+  its adopted code and the frozen subject are on
   [[theory/wall/wallb/d2_d3/L246_chain_ledger/evidence/verify/_index|evidence/verify/]].
 - [x] The exact unproved load-bearing premises and consuming sites are
   recorded above; the bar was not rewritten.

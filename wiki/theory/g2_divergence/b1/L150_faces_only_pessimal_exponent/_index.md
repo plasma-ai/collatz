@@ -48,7 +48,7 @@ status: proved
 tier: 0
 depends_on: [L40]
 created: 2026-07-23T21:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:02:12Z
 ---
 
 # theory/g2_divergence/b1/L150_faces_only_pessimal_exponent
@@ -98,7 +98,7 @@ admissible shifts form the menu {2, 4, 6, ...} -- the realization lemma
 in [_proof.md](_proof.md) proves the true per-step menus have least
 element 1 or 2 and spacing 2, of which the p = 2 menu is the worst case.
 (The size law packaging this forcing lives at L105, this area; the
-refuted Cap-2 part of that claim is nowhere consumed here.)
+refuted real-W Cap-2 face of that claim is nowhere consumed here.)
 
 **Standing honesty: the correction that was itself corrected.** This
 claim's history carries a full correction-of-the-correction, recorded
@@ -116,9 +116,9 @@ placements are kill-{2, 8, ...}, kill-{4, 10, ...}, kill-{6, 12, ...};
 the displayed f is the kill-smallest placement and the termwise MINIMUM
 of the three; and the other two placements are supercritical at all
 three question points (exact lower bounds in `evidence/main.py`, e.g.
-M(51/128) >= 1.46 and >= 1.73). The f_min successor recipe is STRUCK
-for cause: it kills both 2 and 4 in the first triple, which is not a
-2-of-3 placement of this fence. The
+M_2(51/128) > 1.46 and M_3(51/128) > 1.73). The f_min successor recipe
+is STRUCK for cause: it kills both 2 and 4 in the first triple, which is
+not a 2-of-3 placement of this fence. The
 [[research/g2_divergence/b1/faces_only_pessimal_exponent_l150/doors/_index|doors/]]
 folder walls the relabel approach with the full argument.
 
@@ -140,10 +140,10 @@ exponent bracket behind the L161/L173 fence claims]].
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full modes.
 A sharpening once claimed to locate the TRUE pessimal
-exponent of the richer placement-aware inventory; its headline is
-refuted as stated under this page's restored reading, and its surviving
-certificate layer and canonical successor fence carry the claim ids
-L161 and L173 in this area.
+exponent of the richer placement-aware inventory; it is L161 in this
+area, refuted as stated under this page's restored reading, and its
+surviving certificate layer is repackaged as the canonical successor
+fence L173 (proved, tier 0).
 
 The claim is recorded by its author (tier 0). This card describes a
 fresh-context refutation review -- the filed statement matched

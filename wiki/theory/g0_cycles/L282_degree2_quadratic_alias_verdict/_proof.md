@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:03:50Z
-updated: 2026-07-23T19:03:50Z
+updated: 2026-10-07T20:09:14Z
 ---
 
 # Proof (Lemma D2-1, decided by exact certificate)
@@ -24,13 +24,13 @@ candidate q is a quadratic form in the window coordinates; it beats
 the linear Farkas bar B = K(L3 - 1) iff its response on every
 pre-registered family strictly improves on the bar's response there.
 
-**The registered basis.** Per instance the basis comprises the
+**The registered basis.** Per instance the basis comprises 12
+families at K = 1, 14 at K = 2, 16 at K = 3 and 18 at K >= 4: the ten
 depth-recession families produced by the symbolic window engine of
-[[theory/g0_cycles/L281_degree2_window_engine/_index|L281]] (12 at K = 1,
-14 at K = 2, 16 at K = 3, 18 at K >= 4), the fully pinned class
-families, CRASH_X1, and
-the named CUT generators (one additional generator at (1, 2),
-re-registered from its full specification). Each family's response
+[[theory/g0_cycles/L281_degree2_window_engine/_index|L281]], plus the
+fully pinned CRASH_X1 class families, two for each crash depth t0 in
+{1, 2, 3, K} with t0 <= K; at (1, 2) alone one named CUT generator is
+added, re-registered from its full specification. Each family's response
 to a candidate q is a polynomial in the family parameter with
 coefficients linear in q's entries — the response table.
 
@@ -60,7 +60,8 @@ feasible and zero undecided leaves. This is the verdict: ALL SIXTEEN
 DEATH.
 
 **Alias reading.** The linear certificate q = a_L attains the bar
-exactly: its CLIMB response equals -K(L3 - 1) on the all-ones face.
+exactly: its CLIMB response equals the bar K(L3 - 1) (evidence check
+D6; the all-ones-face Farkas value is -K(L3 - 1)).
 Death of every strict improvement therefore means the degree-2 layer
 aliases the linear bar over the registered basis — the quadratic
 program's registered relaxation has the same value as the linear one.

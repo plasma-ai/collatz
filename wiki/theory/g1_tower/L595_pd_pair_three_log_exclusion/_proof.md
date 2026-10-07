@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:32:00Z
-updated: 2026-07-30T02:32:00Z
+updated: 2026-10-07T20:08:24Z
 ---
 
 # theory/g1_tower/L595_pd_pair_three_log_exclusion/_proof
@@ -31,7 +31,9 @@ updated: 2026-07-30T02:32:00Z
    Q_n = 3δ_{n+1} − 2τ_n (L578(b)'s accounting identity) and the
    L578(c)/(d) budgets price the consecutive-pd window.
 2. **[L578(a)]** Q_n ≤ 5δ_n at pd anchors; with 1: 3δ_{n+1} ≤ 5δ_n + 2τ_n.
-3. **[L578(d)]** τ_n < 90·t_n + 80 on divergent orbits past the floor.
+3. **[L578(d)]** τ_n < 90·t_n + 80 on divergent orbits past the floor
+   (L578(d) is read at O_n ≥ 1; at O_n = 0 its direct (b)-form gives
+   τ_n = E_n < (3/5)·t_n, inside the same cap).
 4. **[bounded bank]** t_n < δ_n·L3 + log2 M + 1 and t_n ≥ δ_n·L3
    (x_{e_n} = 3^{δ_n}m_n − 1, 3^δ − 1 ≥ 3^δ/2).
 5. **[caps]** B_n ≤ (5/3)(δ_n + τ_n) < 240·δ_n + 150·log2 M + 284.

@@ -60,7 +60,7 @@ status: proved
 tier: 0
 depends_on: [L2, L3, L5, L116, L183]
 created: 2026-07-23T16:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:09:14Z
 ---
 
 # theory/g0_cycles/L136_q7_ladder_anatomy
@@ -90,11 +90,16 @@ members, and m maximal odd runs (local minima);
 Lambda = n ln 2 - K ln 3 is the natural-log margin;
 delta = log_2 3 = 1.58496... is the Simons--de Weger ceiling base
 (letter trap: delta is NOT the margin). X_0 = 695 * 2^60 is the
-published verification floor, E = 7 * 10^11 the m-free entry bound,
-LG = log_2((162/97) X_0) (certified 70.18...), and
+verification floor this claim runs, E = 7 * 10^11 the m-free entry
+bound, LG = log_2((162/97) X_0) (certified 70.18...), and
 S(j) = (delta^j - 1)/(delta - 1). The Q7 round map -- the published
 per-m exclusion machinery as a formula -- is displayed on
-[_proof.md](_proof.md).
+[_proof.md](_proof.md). Floor provenance: the held arXiv v3 of
+Hercher's paper prints X_0 = 704 * 2^60 (Definition 4, p. 2, and the
+proof of Theorem 23, p. 15); 695 * 2^60 is the floor
+[[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] attributes
+to the journal version, which the held copy does not show, so
+"published floor" on this page means that attribution.
 
 **Significance.** Parts A-D dissect the machinery that produced the strongest
 published per-m cycle exclusions and expose why its reach in m is
@@ -102,13 +107,13 @@ frontier-shaped: the interval width has an unconditional floor below the flip
 (A), the flip threshold is exponential in m (B), each round's gain is capped
 (C), and -- the structural core -- every single input of the per-m system loses
 strength as m grows (D). Part E converts that anatomy into a theorem-grade
-no-go: an explicit pair of 20-digit convergents of delta satisfies every
-constraint the published family F can bring to bear, simultaneously for every
-m >= 92, so NO derivation inside F -- including one using any future improvement
-of two-log margin constants -- excludes any single m >= 92 at the published
-floor. The exceptions are empty, and the escapes are exactly the pair (N1) floor
-growth or (N2) word-aware margin, proved unavoidable for the whole transfer
-family rather than for the flat case only. Part F closes the loop with a
+no-go: an explicit pair of 20- and 21-digit convergents of delta satisfies
+every constraint the published family F can bring to bear, simultaneously for
+every m >= 92, so NO derivation inside F -- including one using any future
+improvement of two-log margin constants -- excludes any single m >= 92 at the
+published floor. The exceptions are empty, and the escapes are exactly the
+pair (N1) floor growth or (N2) word-aware margin, proved unavoidable for the
+whole transfer family rather than for the flat case only. Part F closes the loop with a
 postdiction: the published frontier m <= 91 is reproduced to the round as the
 mechanism's exact stall boundary, one continued-fraction cell of delta from the
 wall. F' prices escape (N1): certified exponential floor growth, with the exact
@@ -199,10 +204,13 @@ published per-m exclusion ladder and its two escape lanes]].
 evidence green. External inputs consumed at printed strength and not re-proved
 here: the Q7 round formula's constants (Hercher Thm 21 as repaired by L183,
 Lemma 22, Thm 23), [SdW] Lemma 12 in printed form, and the ceiling range anatomy
-as pinned by L116. The claim's tier is capped by those citations, as everywhere
-in the ladder family. Author-recorded (tier 0): no independent verification
-record (revision, scope, verdict) is retained under `evidence/verify/`; the
-standing rests on the proof and evidence named here.
+as pinned by L116. No tier on this claim certifies those printed inputs, as
+everywhere in the ladder family. Author-recorded (tier 0): no independent
+verification record (revision, scope, verdict) is retained under
+`evidence/verify/`; the standing rests on the proof and evidence named here.
+Disclosure (2026-10-07): the Conventions paragraph now records that the held
+arXiv v3 prints X_0 = 704 * 2^60, the floor this claim runs (695 * 2^60) being
+L183's attribution to the journal version; the statement is unchanged.
 
 ## Roadmap
 

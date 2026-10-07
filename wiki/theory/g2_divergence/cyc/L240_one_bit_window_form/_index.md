@@ -56,7 +56,7 @@ tier: 0
 depends_on:
   - L239
 created: 2026-07-23T23:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:02:46Z
 ---
 
 # theory/g2_divergence/cyc/L240_one_bit_window_form
@@ -86,7 +86,7 @@ corner: on top of the unconditional reduction of
 [[theory/g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239]] (the
 base claim, whose word engine and Theorem E* supply every derivation
 here), the wedge-hybrid window squeezes the corner's analytic slack
-from 6.53 bits to ONE bit -- threshold "one letter past one full
+from 6.52 bits (log2 92) to ONE bit -- threshold "one letter past one full
 period" -- and classifies everything the window admits short of an
 exact cycle: the only surviving near-returns are C^{p'}(n) = n -+ 1 at
 agreement exactly one period, and a single further letter kills them

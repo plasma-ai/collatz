@@ -53,7 +53,7 @@ status: proved
 tier: 0
 depends_on: [L129]
 created: 2026-07-23T16:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:08:03Z
 ---
 
 # theory/models_computation/L67_transducer_dk_rederivation
@@ -98,7 +98,7 @@ D_k = union_{j <= k} {n : T^j(n) < n} is computed literally. The
 isomorphism per reached k anchors the algebra's output to an
 algebra-free semantics; above the reached horizon the anchor for the
 algebra route remains direct orbit simulation (the exhaustive and
-randomized oracles of L129). The wall and growth data are the
+adversarial-sample oracles of L129). The wall and growth data are the
 quantitative content: the RELATION layer pays the m-adic carry price
 (|R_j| growing like m^j), while the projected per-level sets and
 their unions stay at the small certificate sizes -- evidence that
@@ -125,10 +125,12 @@ convergence, coverage, or any statement quantified over unbounded k.
 The construction never uses the sign of b beyond feeding it into the
 one-step carry automaton, and the (3, +1)/(3, -1) minimal relation
 sizes are identical at every reached j -- the relation-level echo of
-the sign-blindness of this area's partition layer (see L68's layer
-split; the sign enters this claim family only through threshold
-data). Growth ratios and the b-identity clause are finite-data
-observations at j <= 6; no uniformity in j is claimed or used.
+the numeric sign-blindness of this area's partition layer (see L68's
+layer split: its counts and minimal automaton sizes are blind to the
+sign of b, while the sign enters the partition sets themselves and
+the member thresholds). Growth ratios and the b-identity clause are
+finite-data observations at j <= 6; no uniformity in j is claimed or
+used.
 
 **Area frame.** [[theory/models_computation/_index|The models_computation
 chapter frames the descent-automata layer this claim de-risks: an
@@ -165,10 +167,10 @@ wall clause's only machine corroboration, since this page records it as prose;
 no report, grade or verification record of that review is retained in this
 repository, so it warrants no tier, and the claim stands as author-recorded
 until a record is filed under `evidence/verify/`. Its two precision notes (the
-m = 5 growth-ratio wording, now carried as the exact climb; the wall clause's
+m = 5 growth-ratio wording, carried as the exact climb; the wall clause's
 prose-only status) are folded in. The wall is honest: k <= 6/6/5 is where the
-certified
-algebra-free anchor stops, and the gap to the algebra route's k <= 18 horizon is
+certified algebra-free anchor stops, and the gap to the algebra route's
+horizons (k <= 18 at (3, +1), k <= 12 at (3, -1) and (5, +1), per L129) is
 real -- closing it needs either a bounded intermediate representation for the
 composition ladder or a smarter composition strategy, and per-class affine
 decomposition is not an option (it reintroduces the algebra whose independence
@@ -189,7 +191,8 @@ door. No Lean declaration exists for this claim in this tree.
   coverage) ran and failed --
   [[research/models_computation/transducer_dk_rederivation_l67/doors/refute_route_a/_index|refute_route_a]]
   (walled).
-- [ ] Extend the algebra-free anchor to the algebra route's k <= 18 horizon --
+- [ ] Extend the algebra-free anchor to the algebra route's horizons
+  (k <= 18/12/12) --
   [[research/models_computation/transducer_dk_rederivation_l67/doors/close_the_algebra_free_gap/_index|close_the_algebra_free_gap]]
   (dormant).
 

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-10-07T19:29:09Z
+updated: 2026-10-07T20:21:11Z
 ---
 
 # theory/wall/wallb/d4_d5
@@ -81,7 +81,8 @@ one is empty -- no gap cell exhibited anywhere. Proved; map:
 charter family per L206.
 
 [[theory/wall/wallb/d4_d5/L249_affine_collapse/_index|L249_affine_collapse/]]: REFUTED AS STATED — the frozen BAR-verdict proof consumes the
-tier-0 L204 exclusion ledger. L249 (general affine collapse):
+L204 exclusion ledger (tier 0 at filing, since refuted as
+stated). L249 (general affine collapse):
 every Syracuse-orbit label n_i mod m is a word-affine function
 of the initial label, so joint value-residue exceptional sets
 are (initial-label class) x (word data). The initial label

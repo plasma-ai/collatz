@@ -25,7 +25,7 @@ tier: 0
 lean:
 depends_on: [L315, L526, L527, L528, L529, L601]
 created: 2026-07-31T03:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:03Z
 ---
 
 # theory/spine_potential/L689_tape_form_conjecture
@@ -56,7 +56,10 @@ factor per L315 shell.
 
 ## Proof
 
-The two-factor proof is the Lean declaration named in `lean:`. [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] gives
+The two-factor proof is the Lean declaration
+`Collatz.L601.collatzConjectureC_iff_tape_forms` (the card's `lean:` field is
+empty; see Current standing).
+[[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] gives
 
 \[
  \mathrm{CollatzConjectureC}

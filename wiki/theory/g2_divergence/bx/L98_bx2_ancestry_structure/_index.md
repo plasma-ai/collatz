@@ -54,7 +54,7 @@ status: proved
 tier: 0
 depends_on: [L96, L97, L34, L32]
 created: 2026-07-23T21:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:02:12Z
 ---
 
 # theory/g2_divergence/bx/L98_bx2_ancestry_structure
@@ -181,10 +181,9 @@ which the primary evidence checks for genuine T only; and a
 unit-label periodic fence probe at T_minus u = 1 confirming the label
 hypothesis is load-bearing and the fence honest) -- that failed to
 refute the claim. The review's harness is preserved as the
-second-route check under
-[[theory/g2_divergence/bx/L98_bx2_ancestry_structure/evidence/_index|evidence]];
-no record of the review itself (revision, scope, verdict, grade) is
-retained, so it confers no tier.
+second-route check under `evidence/verify/`; no record of the review
+itself (revision, scope, verdict, grade) is retained, so it confers no
+tier.
 
 ## Roadmap
 
@@ -195,9 +194,9 @@ standing prose. The verification record and the door:
   of an independent fresh-context refutation review naming its subject
   revision, paths and verdict, graded by a separate grader, with the
   premises L96, L97, L34 and L32 reading tier at least 1 at filing
-  (all four read tier 0 in the live ledger). The review described in
-  Standing has none; the retained reviewer harness under
-  `evidence/verify/` is a leg, not a report.
+  (on 2026-10-07 the ledger reads L32 and L34 at tier 1, L96 and L97
+  at tier 0). The review described in Standing has none; the retained
+  reviewer harness under `evidence/verify/` is a leg, not a report.
 - [ ] Whether any class-A member with BX(eps, infinity) has a divergent point
   (open in both directions) -- the
   [[research/g2_divergence/bx/bx2_ancestry_structure_l98/doors/ghost_forest_repair/_index|ghost_forest_repair]]

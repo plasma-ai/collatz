@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:08:11Z
 ---
 
 # theory/g0_cycles/L84_shift_twisted_symmetrization_identities
@@ -83,8 +83,9 @@ k = 2 collapses to a single discrete-logarithm condition
 2^g = -3 (mod p) and yields the two-sided avoider criterion with both
 branches machine-witnessed. Third, the mirror form localizes the
 k = 2 asymmetry to the two directions of one two-sided ray. The
-joint-group continuation with two shift parameters — for primes where
-3 is not in the doubling orbit — is the two-shift normal form
+joint-group continuation with two shift parameters — over H = <2, 3>,
+which is larger than the doubling orbit exactly when 3 is not in it — is
+the two-shift normal form
 [[theory/g0_cycles/L85_two_shift_normal_form/_index|L85]].
 
 **Where the analytic gap sits.** Every object above is a sum of
@@ -104,10 +105,11 @@ two systems differ only in which (n, k) windows are admissible, so
 any exclusion built on these identities must consume the window range
 explicitly (the p = 13 witness shows range-blocking is real and
 sharp). The claim excludes nothing by itself. Moreover, by
-[[theory/g0_cycles/L46_records_are_rungs/_index|L46]] no nontrivial positive
-cycle has odd-step count below R* = 72,057,431,991, so all small-rung
-structure here (avoiders, spikes) is calibration of the machinery,
-not load-bearing exclusion.
+[[theory/g0_cycles/L46_records_are_rungs/_index|L46]] (its T7, conditional
+on H(V): every positive integer up to V = 2^68 or 2^71 reaches 1) no
+nontrivial positive cycle of the shortcut map has odd-step count below
+R* = 72,057,431,991, so all small-rung structure here (avoiders,
+spikes) is calibration of the machinery, not load-bearing exclusion.
 
 **How to verify.** Run `evidence/main.py` (fractions of a second in
 both modes). It re-implements the group ring directly as integer

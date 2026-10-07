@@ -61,7 +61,7 @@ standing: stale
 tier: 1
 depends_on: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-10-07T20:08:27Z
 ---
 
 # theory/g2_divergence/L585_regular_variation_capacity_package
@@ -99,8 +99,8 @@ for positive measurable functions of a real variable on a neighborhood of
 infinity, and the step to the integer weight w(x) = x^{-rho} L(x)
 (interpolation, or the sequence theory of § 1.9, not held) is not stated on
 this page or its reports; and the preview read is the 1989 paperback's 2001
-digital printing, whose theorem numbers agree with the 2013 online edition
-cited above for the two theorems used, no other edition check being possible.
+digital printing, while the 2013 online edition cited above was not
+inspected, so its numbering of the two theorems used is assumed, not checked.
 
 The proof is [_proof.md](_proof.md).  The primary evidence driver preserves
 the source lead's exact RV, sharpness, and feasibility legs and adds a

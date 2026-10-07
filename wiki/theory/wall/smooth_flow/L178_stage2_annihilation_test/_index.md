@@ -66,7 +66,7 @@ depends_on:
   - L171
   - L177
 created: 2026-07-23T22:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:21:11Z
 ---
 
 # theory/wall/smooth_flow/L178_stage2_annihilation_test
@@ -80,7 +80,7 @@ Chebyshev truncations -- context only, no float enters the
 certificate); and the certificate: certified preconditions and
 clock-derivative tail lemmas, a mean-value adaptive box cover of
 one s0-period, and exact-rational comparisons against the frozen
-quotable, the stage-1 floor, and the brief-unit pin.
+quotable, the stage-1 floor, and the anchored-unit pin.
 
 [[theory/wall/smooth_flow/L178_stage2_annihilation_test/evidence/_index|evidence/]]: Machine evidence for L178: exact admissibility identities,
 certified preconditions for f_h*, the h = 0 stage-1 regression,
@@ -159,7 +159,7 @@ adaptive interval box cover of one full s0-period
 tail-factor lemmas, _proof.md), the cover bound U computed as an
 exact Fraction max/min over boxes, the statement's frozen quotable
 0.000249547 PROVEN >= U by exact comparison, and the floor and
-brief-unit comparisons (a), (b) as exact endpoint comparisons
+anchored-unit comparisons (a), (b) as exact endpoint comparisons
 against L171's frozen quotables. Both modes run the complete
 certificate including the cover; full mode re-runs it at raised
 working precision and tighter stop radii.

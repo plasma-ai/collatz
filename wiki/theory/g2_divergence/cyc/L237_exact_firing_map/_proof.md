@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:56:02Z
-updated: 2026-07-23T22:56:02Z
+updated: 2026-10-07T20:03:08Z
 ---
 
 # L237 -- proof
@@ -51,7 +51,8 @@ L235 proves: a nontrivial 3n+1 cycle (shortcut map
 C(n) = (3n+1)/2 for odd n, n/2 for even n) with m local minima in
 the band 91 <= m <= 515619, every element above the floor X, and
 every min-to-min block form upper, forces K >= m q_{n*(X,m)} odd
-steps. The band ceiling (Simons--de Weger 2005, Theorem 3(d),
+steps. The band ceiling (Simons--de Weger, version 1.44 (2010) of
+the paper published in Acta Arith. 117 (2005), Theorem 3(d),
 restated as external input C7 on L235's proof page) bounds
 K < 1.4784 m delta^m on the same band. The exclusion therefore
 fires -- no such cycle exists -- exactly when the forced rung clears
@@ -221,7 +222,7 @@ m = 140 continue the same closed form and were not tabulated).
 
 ## 5. Endpoints and the cascade
 
-**At the current floor X_0 = 2^71 - 1 = 2361183241434822606847.**
+**At the verified floor X_0 = 2^71 - 1 = 2361183241434822606847.**
 The fire set within the band head m = 91..140 is exactly {91, 92}:
 X_fire(92) = 615895122750769394857 <= X_0 <
 X_fire(93) = 3682196883689853745429, and monotonicity in m
@@ -231,7 +232,7 @@ with m <= 91", arXiv:2201.00406v3; J. Integer Seq. 26 (2023),
 art. 23.3.5, Theorem 23) excludes all m <= 91 cycles outright -- so
 among open rows the set is exactly {92}, reproducing L235's headline.
 
-**The mechanism was live below the current floor.** X_fire(92) ~
+**The mechanism was live below X_0.** X_fire(92) ~
 2^69.06 = 0.2608 X_0: the m = 92 all-upper kill was already
 purchasable at a floor about a quarter of X_0. At the firing floor
 the binding rung is q_36 = 4242721909926539673 (n_req(92) = 36); at
@@ -249,7 +250,8 @@ X_fire(98) = 18088697898461615511276, again down-closed by
 section 3. So raising the verified floor from X_0 to X* fires the
 all-upper exclusion at FIVE new rows m = 93, 94, 95, 96, 97 beyond
 the m = 92 row already firing at X_0 -- and the cascade stops just
-short of m = 98: X*/X_fire(98) = 0.9527, one Barina doubling shy.
+short of m = 98: X*/X_fire(98) = 0.9527, so a further floor raise
+of about 5% fires m = 98.
 (X* enters this claim as a bare integer evaluation point; its
 provenance as the corner-closing price is restated on the enclosure
 claim [[theory/g2_divergence/cyc/L240_one_bit_window_form/_index|L240]],
@@ -266,7 +268,8 @@ which quotes the window theorem and certifies Lambda * X* in (1, 2).)
   X_fire scales linearly in m along the plateau (increment
   ~ s/ln 2 per row); between plateaus X_fire jumps by the
   continued-fraction geometry. The longest tabulated plateaus are
-  m = 101..108 and m = 122..130; the former is priced by
+  m = 112..120 and m = 122..130 (nine rows each), then m = 101..108
+  (eight rows); the last is priced by
   s_43 = q_43 + q_44 = 7941964418702608664581, a SEMICONVERGENT
   denominator (q_43 + 1*q_44 with a_45 > 1; certified not a
   convergent denominator).
@@ -278,8 +281,8 @@ which quotes the window theorem and certifies Lambda * X* in (1, 2).)
 ## 7. External inputs and the fence
 
 All external inputs enter through the firing predicate, i.e. through
-L235: the band ceiling (SdW 2005 Thm 3(d)) defines target(m); the
-analytic anchor (SdW 2005 Lemma 4 + Corollary 5) and the floor
+L235: the band ceiling (SdW v1.44 (2010) Thm 3(d)) defines target(m);
+the analytic anchor (SdW v1.44 (2010) Lemma 4 + Corollary 5) and the floor
 hypothesis live inside L235's pin; Hercher's Theorem 23 is used only
 to call the m = 91 row redundant. The one classical input used
 directly on this page is the irrationality of ln 2 (Lambert 1761,

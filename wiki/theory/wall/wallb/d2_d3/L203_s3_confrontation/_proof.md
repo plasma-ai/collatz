@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:58:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:03:03Z
 ---
 
 # theory/wall/wallb/d2_d3/L203_s3_confrontation/_proof
@@ -42,7 +42,7 @@ is deep).
 gamma_{x_0 mod 2^m}, so the content is the valuation profile of the
 start. The block form reads the construction depth exactly: for DESC,
 nu2(x_0) = t and nu2(x_0 + 1) = 0; for the canonical CLIMB member,
-nu2(x_0 + 1) = 2^t(2j+1) gives nu2 = t exactly and nu2(x_0) = 0.
+x_0 + 1 = 2^t(2j+1) gives nu2(x_0 + 1) = t exactly and nu2(x_0) = 0.
 Every rest form u is pinned by the family's 2-adic limit: DESC
 members converge 2-adically to x* = 0 as t grows (x_0 == 0
 mod 2^t), CLIMB members to x* = -1 at q = 3 (x_0 == -1 mod 2^t; at

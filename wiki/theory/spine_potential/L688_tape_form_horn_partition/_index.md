@@ -23,7 +23,7 @@ tier: 0
 lean:
 depends_on: [L315, L527, L528, L529, L601]
 created: 2026-07-31T03:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:05:55Z
 ---
 
 # theory/spine_potential/L688_tape_form_horn_partition
@@ -44,7 +44,8 @@ by L685, L687, and L686.
 
 ## Proof
 
-The proof is the Lean theorem named in the `lean:` field; its kernel term
+The proof is the Lean theorem `Collatz.L601.divStarTapeForm_iff_horns` (the
+card's `lean:` field is empty; see Current standing); its kernel term
 rewrites the L529 horn partition through the three tape iff-components.
 There is also a direct pointwise reading.
 

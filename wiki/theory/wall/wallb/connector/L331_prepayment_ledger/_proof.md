@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:21:47Z
-updated: 2026-07-24T22:43:46Z
+updated: 2026-10-07T20:03:13Z
 ---
 
 # Proof — L331 (the pre-payment ledger)
@@ -57,9 +57,10 @@ max. For the second, apply it at the point x_{tau+2-g} with g steps
 to the core: T^g(x_{tau+2-g}) = x_{tau+2} and the entry read gives
 v_2(x_{tau+2} + 7) >= N - 1. QED.
 
-The ramp floor 3(N - 1) - 2g stays above the universal odd floor —
-D3_7(x) >= 3 v_2(x + 7) >= 3 at every odd x, since x + 7 is even —
-for exactly g <= (3N - 6)/2, which is 42 steps at N = 30: the s5
+The ramp floor 3(N - 1) - 2g stays at or above the universal odd
+floor — D3_7(x) >= 3 v_2(x + 7) >= 3 at every odd x, since x + 7 is
+even — for exactly g <= (3N - 6)/2, strictly above for smaller g and
+meeting it at g = (3N - 6)/2, which is 42 steps at N = 30: the s5
 potential rises toward every corridor entry for 42 steps before the
 core. This is the PRE-PAYMENT: the shift-7 channel of s5 = R_A1 +
 beta_7 D3_7 pays the entry bump 3(N - 1) at slope 2 beta_7 per step

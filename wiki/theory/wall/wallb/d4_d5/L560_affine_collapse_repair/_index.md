@@ -19,7 +19,7 @@ statement: |
   orbit n_0, n_1, ... of odd terms write a_i for the i-th valuation
   and A_k = a_0 + ... + a_(k-1) (A_0 = 0). MARF and the killer
   families CLIMB, DESC, JUMP_X1, JUMP_X with their inequality system
-  (C1)-(C4) are those of L167 (cited at tier 1); templates are
+  (C1)-(C4) are those of L167 (cited at tier 0); templates are
   (K, m) with K in {1, ..., 12}, m in {0, 2, 4}, t_min = K + m + 6.
   Density unqualified is natural density.
 
@@ -91,7 +91,7 @@ statement: |
   extension) supports a decrease: the reader's residue coordinate is
   word data plus one non-eating initial label by (i) and (iii), its
   word-side eating is priced by (ii), the prices are sign- and
-  family-blind by (iv), and L167's Farkas closure -- cited at tier 1,
+  family-blind by (iv), and L167's Farkas closure -- cited at tier 0,
   including its K = 1 compound closure through the fifth family, for
   which L167 states only the parameter congruence z == -inv(3) mod
   2^(t+1) and no density -- reasserts on the realizations that
@@ -102,7 +102,7 @@ tier: 0
 depends_on:
   - L167
 created: 2026-07-27T14:10:38Z
-updated: 2026-09-17T20:07:56Z
+updated: 2026-10-07T20:11:40Z
 ---
 
 # theory/wall/wallb/d4_d5/L560_affine_collapse_repair
@@ -157,9 +157,7 @@ compound closure that uses the fifth family — L167 states that family by its
 parameter congruence `z == -inv(3) mod 2^(t+1)` and asserts no density for
 it, so nothing imported here carries the defective price; the affine identity
 and transport, the entire corrected price sheet, non-eating and survival, and
-the verdict are proved in `_proof.md`. The statement's two glosses "cited at
-tier 1" on L167 record the standing as of 2026-09-17T18:18:48Z; L167 reads
-tier 0 in the live ledger since it was lowered on 2026-09-17T20:31:07Z.
+the verdict are proved in `_proof.md`.
 
 **How to verify.** Read `_proof.md` in order: Lemma 4 (scaling) is the pivot —
 every price in Lemma 5 is one application of it, and the corrected compound row
@@ -188,8 +186,13 @@ preserved as plain files under `evidence/assets/frozen_subject/`.
 Family-uniformity of the price sheet is rescuable from per-`(q, c)` bijectivity
 alone, and the one-clause narrowing is refiled as
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]]. This row's
-statement, proof, and evidence bytes are frozen; the id stays refuted as
-stated, permanently, like its predecessor L249.
+statement, proof, and evidence bytes are frozen apart from the dated tier-gloss
+correction below; the id stays refuted as
+stated, permanently, like its predecessor L249. Correction (2026-10-07): the
+statement's two glosses on L167 read "cited at tier 1", the standing recorded
+as of 2026-09-17T18:18:48Z, and now read "cited at tier 0", L167's ledger tier
+since it was lowered on 2026-09-17T20:31:07Z; the frozen copy under
+`evidence/assets/frozen_subject/` keeps the reviewed wording.
 
 ## Roadmap
 

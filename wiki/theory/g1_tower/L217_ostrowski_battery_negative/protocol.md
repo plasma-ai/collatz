@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:40:00Z
-updated: 2026-07-23T20:40:00Z
+updated: 2026-10-07T20:08:24Z
 ---
 
 # theory/g1_tower/L217_ostrowski_battery_negative/protocol
@@ -103,9 +103,11 @@ admissible only on digits where the two legs agree exactly; a leg-B
 "partial" (an undecidable interval floor) was permitted only at a
 leg-A exact zero -- an exactly on-lattice offset -- and such a table
 is excluded. This re-execution computes every digit by a single
-exact integer route (no floats, no intervals), so the cross-leg
-agreement clause -- a guard against the interval leg's undecidable
-floors -- has no analog to enforce; the surviving content of the
+certified route (an exact integer path for on-lattice values,
+certified adaptive-precision rational enclosures with a fail-loud cap
+otherwise, no floats), so the cross-leg agreement clause -- a guard
+against the interval leg's undecidable floors -- has no analog to
+enforce; the surviving content of the
 frozen rule is its exclusion, and the surrogate applied here is: a
 table is admissible iff its offset is not exactly on-lattice. The
 substitution is faithful because a leg-B partial arose only at the

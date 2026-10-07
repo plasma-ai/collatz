@@ -8,15 +8,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T08:04:56Z
-updated: 2026-09-07T08:04:56Z
+updated: 2026-10-07T20:07:02Z
 ---
 
 # Proof of L716 (positive-density second basin)
 
 ***
 
-This is an author-recorded composition of L715, L9(0), L49, L99, and
-L101. It assumes L715 at its recorded standing. No time estimate is
+This is an author-recorded composition of L715, L9 part (0), L49, L99,
+and L101. It assumes L715 at its recorded standing. No time estimate is
 transported between maps, and no claim is independently verified here.
 
 ## 1. Forget the clock while preserving the counted set
@@ -38,7 +38,7 @@ and integrality give the exact interval identity
 
 In particular, `liminf_(m -> infinity) A_R(m)/m >= c`.
 
-By [[theory/g2_divergence/b1/L9_bad_set_structure/_index|L9(0)]], an
+By [[theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]] part (0), an
 ordinary orbit contains 1 exactly when its genuine shortcut orbit
 contains 1. Therefore `R` is also `{n >= 1 : T0^j(n) = 1 for some j}`.
 This uses only L9's map bridge, not its convergence floor. The clocks

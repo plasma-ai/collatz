@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:13:07Z
 ---
 
 # theory/wall/wallk/L284_diagonal_exact_mu/_proof
@@ -92,7 +92,8 @@ r + 1, so the rung is exact on the diagonal mu values. QED (iv).
 argument's engine is the composition count: E = r pins every letter
 to its floor. One budget unit above the diagonal (E = r + 1) the
 cell already contains r words as compositions, realization becomes
-a genuine constraint, and the minimum is a table entry, not a
-formula -- the evidence's (2, 10) replay shows the two signs'
-minima differing (11 vs 7) with distinct witness words. A closed
+a genuine constraint, and no closed form is claimed: the minimum is
+a table entry. Further off the diagonal, the evidence's (2, 10)
+replay shows the two signs' minima differing (11 vs 7) with
+distinct witness words. A closed
 form there needs new structure; the door records the lead.

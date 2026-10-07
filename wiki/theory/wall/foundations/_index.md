@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:21:11Z
 ---
 
 # theory/wall/foundations
@@ -47,9 +47,9 @@ self-contained; map: Syracuse form of M_{3,c}.
 [[theory/wall/foundations/L289_exact_mahler_data/_index|L289_exact_mahler_data/]]: L289 (exact Mahler data): binomial-coefficient data of C-orbit
 observables on Z_2 -- parity indicator and the C-step at decay
 slope exactly 1; cylinder indicators with exact rational
-generating function and level-m tail slope 1/2^(m-1); the
-one-step composition operator U on Mahler coefficients,
-row-finite with band 3k+1 (no finite U-stable window); the
+generating function and level-m tail slope at least 1/2^(m-1);
+the one-step composition operator U on Mahler coefficients,
+row-finite with band 3k+1 (no U-stable window with K >= 1); the
 slope dictionary making residue level a
 coefficient-TAIL invariant. Proved infrastructure consumed by
 L290. Map: C on Z_2.

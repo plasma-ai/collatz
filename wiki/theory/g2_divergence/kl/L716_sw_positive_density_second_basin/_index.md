@@ -48,7 +48,7 @@ status: proved
 tier: 0
 depends_on: [L9, L49, L99, L101, L715]
 created: 2026-09-07T08:04:56Z
-updated: 2026-09-07T08:04:56Z
+updated: 2026-10-07T20:07:02Z
 ---
 
 # theory/g2_divergence/kl/L716_sw_positive_density_second_basin
@@ -89,10 +89,11 @@ kernel keepers retain the explicit hypotheses `densityConstant = Spec.c`
 and `cutoff = Spec.X0`. Constant correspondence rests on independent
 symbolic comparison; no analytical proof audit, successful constant bridge,
 or executed mutation certificate is claimed.
-The other consumed claims retain their existing standing. Only
-[[theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]](0)'s
-ordinary/shortcut reaching-1 equivalence is used from L9; its verified
-floor and other assertions are not inputs.
+The other consumed claims retain their existing standing. Only the
+ordinary/shortcut reaching-1 equivalence of
+[[theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]] part (0)
+(L9 stands at tier 1) is used from L9; its verified floor and other
+assertions are not inputs.
 [[theory/g2_divergence/b2/L49_two_track_witness/_index|L49]] supplies the exact model
 and its class-A verdict;
 [[theory/g2_divergence/kl/L99_sw_full_package/_index|L99]] supplies full BX compliance and the root-4
@@ -117,7 +118,7 @@ depends on either of those constructions.
 
 **How to verify.** Read the
 [[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_proof|proof]]
-against L715's strict counting interval, L9(0)'s set equivalence, and
+against L715's strict counting interval, L9 part (0)'s set equivalence, and
 L49/L99's definitions of the tracks, size function, labels, and root 4.
 The only new arithmetic is exact floor counting and a limit comparison;
 no finite orbit experiment certifies the asserted asymptotic density.

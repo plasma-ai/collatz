@@ -36,7 +36,7 @@ status: proved
 tier: 0
 depends_on: [L138, L139]
 created: 2026-07-23T18:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:02Z
 ---
 
 # theory/models_computation/L140_nonaffine_boundary_empty
@@ -76,9 +76,11 @@ choosing f well. The only unsatisfiable demand is a tie on a
 Together with the state-affine grid of
 [[theory/models_computation/L137_macro_step_cone/_index|L137]] (which
 dies in the interior cone geometry rather than at the boundary),
-this leaves the macro-step relaxation with no seeded certificate
-shape surviving; the threshold forms are resolved on
-[[theory/models_computation/L141_threshold_boundary_resolved/_index|L141]].
+this leaves no affine, lex-pair or v_2-keyed seeded shape surviving.
+The third seeded shape, the threshold forms, is split on
+[[theory/models_computation/L141_threshold_boundary_resolved/_index|L141]]:
+its finitely-banked forms are empty, while its infinitely-banked forms
+are blocked at a stated obstruction, not decided.
 
 **Area frame.** [[theory/models_computation/_index|The models_computation
 chapter frames the macro-step boundary frontier this claim clears:

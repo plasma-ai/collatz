@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:41:19Z
-updated: 2026-07-23T21:41:19Z
+updated: 2026-10-07T20:07:39Z
 ---
 
 # Proof of L191 (B-floor at theta_4 = 41/64)
@@ -45,9 +45,11 @@ Inputs consumed:
   down).
 
 Template: [[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104]]
-(the same statement at the 27/64 rung), whose _proof.md Remark 1
-pre-authorizes exactly this substitution: each new rung theta' lands
-an analog by the same two-line consumption. The proof below is
+(the same statement at the 27/64 rung). L81's _proof.md Remark 1
+records that its bridge is floor-agnostic: any root-uniform floor
+with those quantifiers chains identically, so each new rung theta'
+lands an analog by the same two-line consumption, and L104's card
+states the interface check such a rung must pass. The proof below is
 L104's with the k = 4 rung in place of the 27/64 floor; nothing else
 changes.
 
@@ -106,8 +108,8 @@ Chaining the two inequalities and substituting m' = 3m + 1 gives
    smaller m.
 3. **Face discipline of the consumed rung.** The rung family's SL
    consumption is upper-face-only at every certified k (recorded on
-   L148's pages for k = 3, with the same consumption profile at
-   k = 4); the lower faces and the realizability window are not
+   L148's card for k = 3 and on L149's card for k = 4); the lower
+   faces and the realizability window are not
    consumed anywhere in it, and L81's Steps 1-3 consume no SL face
    at all. No link of this composition rests on a lower SL face.
    This discipline is what insulates the composition from the SL
