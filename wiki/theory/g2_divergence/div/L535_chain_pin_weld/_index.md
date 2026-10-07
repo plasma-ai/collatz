@@ -39,15 +39,14 @@ statement: |
   verification or new quantitative strengthening is asserted.
   [map: T; odd points in Syracuse form; blocks and down-windows per
   L341]
-status: proved
-tier: 0
+status: open
 depends_on:
   - L325
   - L330
   - L341
   - L343
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T19:36:44Z
+updated: 2026-10-07T20:22:38Z
 ---
 
 # theory/g2_divergence/div/L535_chain_pin_weld
@@ -84,7 +83,8 @@ finite scan in `evidence/main.py` includes witnesses for which deleting
 the exponent's \(+1\) makes the pin false, but it does not verify the
 general dip or twin-sign lemma.
 
-**Standing and provenance.** Recorded by its author; tier 0. The
+**Standing and provenance.** Open: on 2026-10-07 the row was set to
+open, because the tree holds the statement and no proof of it. The
 statement is quoted from the door page that records the weld at
 author-recorded standing; no proof of the weld is filed in this
 repository, and no independent adversarial pass has touched it here.
@@ -116,7 +116,7 @@ quoted prose and receive no fake evidence stub.
   no-proof-here fence explicit.
 - [ ] Recover the expanded D1--D5 formulas and independently audit every
   channel, especially the excess-\(\ge2\) dip and the \(3n-1\) sign
-  exclusion; tier 0 stands until that fresh-context pass succeeds.
+  exclusion; the row stays open until a proof is filed.
 
 **Next:**
 

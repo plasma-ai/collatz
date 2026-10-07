@@ -18,11 +18,11 @@ statement: |
   package — and d = -1 is the 3n-1 twin read directly, without the
   negation conjugacy). W(y) denotes the parity itinerary of y in
   Z_2: the sequence (T_d^i(y) mod 2)_{i >= 0}. For a finite word
-  V = (v_0, ..., v_{A-1}) in {0,1}^A with k ones, define C(V) =
-  sum_{i<A} v_i 3^{sigma_i} 2^i where sigma_i = #{j > i : v_j = 1},
-  Delta(V) = 2^A - 3^k (odd), and the branch fixed point x_d(V) =
-  d C(V)/Delta(V), a well-defined element of Z_2. ell(., .) is the
-  agreement length of two parity words (length of the longest
+  V = (v_0, ..., v_{A-1}) in {0,1}^A, A >= 1, with k ones, define
+  C(V) = sum_{i<A} v_i 3^{sigma_i} 2^i where sigma_i = #{j > i :
+  v_j = 1}, Delta(V) = 2^A - 3^k (odd), and the branch fixed point
+  x_d(V) = d C(V)/Delta(V), a well-defined element of Z_2. ell(., .)
+  is the agreement length of two parity words (length of the longest
   common prefix; infinite iff equal). CLAIM (Theorem H, the halo
   law). For every d in {+1, -1}, every finite word V, and every
   y in Z_2: v2(Delta(V) y - d C(V)) = ell(W(y), V^infinity), an
@@ -37,7 +37,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:40:00Z
-updated: 2026-10-07T19:27:41Z
+updated: 2026-10-07T20:09:06Z
 ---
 
 # theory/wall/adelic/L219_halo_law
@@ -166,6 +166,10 @@ Correction (2026-10-07): the Attribution paragraph formerly called
 the isometry a folklore conjugacy observed by Bernstein and Lagarias;
 their paper records it as constructed several times, apparently
 first by Lagarias (1985), and the paragraph now says so.
+On 2026-10-07 the statement's word range was corrected from
+V in {0,1}^A to V in {0,1}^A, A >= 1: at A = 0 Delta(V) = 0, so
+Delta is not odd and x_d(V) is undefined (the proof's preamble and
+the Conventions paragraph already take A >= 1).
 
 ## Roadmap
 

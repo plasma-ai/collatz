@@ -23,7 +23,8 @@ statement: |
   level k, no level-k derivation certifies co-x^delta completeness
   of the tree of 1 ("sum_a f_a(x) >= x - C x^delta") for any
   delta < gamma-hat, the best certified counting exponent (this
-  corpus certifies 1093/2500; self-strengthening with every better
+  corpus certifies 1093/2500 at fixed composition (L15) and
+  6887/10000 windowed (L58); self-strengthening with every better
   certificate),
   because the true counting data of the three pairwise disjoint
   T_{-1} trees of 1, 5, 17 pulls back along N to a level-k model of
@@ -38,7 +39,7 @@ status: proved
 tier: 0
 depends_on: [L15]
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:41:22Z
 ---
 
 # theory/g2_divergence/c2/L16_negation_transfer_isomorphism
@@ -182,7 +183,12 @@ claims) and
 [[research/g2_divergence/c2/negation_transfer_isomorphism_l16/doors/mixed_moduli_growth_anchor/_index|the
 mixed-anchor door]] (restate the anchor so growth soundness extends to mixed
 moduli). No record of that review (revision, scope, verdict, grade) is retained
-under `evidence/verify/`, so it confers no tier.
+under `evidence/verify/`, so it confers no tier. On 2026-10-07 the statement's
+figure for gamma-hat was corrected from "this corpus certifies 1093/2500" to
+1093/2500 at fixed composition (L15) and 6887/10000 windowed (L58), since L58's
+statement certifies 6887/10000 at k = 9 inside L15's class for every base prime
+to 3, both signs, and Lemma E and Theorem F of [_proof.md](_proof.md) take any
+certified exponent.
 
 ## Roadmap
 

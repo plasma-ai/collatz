@@ -108,9 +108,9 @@ statement: |
   exact integer arithmetic by this claim's evidence [map: T, q = 3]
 status: proved
 tier: 0
-depends_on: [L265]
+depends_on: [L29, L241, L265, L304]
 created: 2026-07-24T01:40:00Z
-updated: 2026-10-07T19:36:07Z
+updated: 2026-10-07T20:09:20Z
 ---
 
 # theory/wall/wallb/d1/L266_every_horizon_demand
@@ -210,13 +210,17 @@ proof chain, made because the lane's later rows cite MF1/MF2
 load-bearing (the dip ledger's DL2(ii) consumes MF1 directly), is
 described as having found no gap; no report, grade or verification
 record of it is retained in this repository, so it warrants no tier.
-The `depends_on` field carries only the L265 edge, while the proof
-also consumes L304 (the M3 anchor and AF(i)), L241 (OL0, W2) and
-L29(i), cited bare as the conventions above record, and the
-amortization interface shell, which has no claim of its own. The
-machine leg is self-contained in this folder. The open face is a
-door: the dip ledger itself (frequency via anchor-density control),
-the named residual this round defines and does not claim.
+On 2026-10-07 the `depends_on` field, which carried only the L265
+edge, was completed with L304 (the M3 anchor and AF(i)), L241 (OL0,
+W2) and L29(i), which the proof consumes as the conventions above
+record; the amortization interface shell, also consumed, has no
+claim of its own. On 2026-10-07 the proof's Step 2 telescope was
+corrected from O L3 - (n' - O) + err to O L3 - n' + err (odd steps
+give L3 - 1 + err, even steps -1); the next display already used
+the corrected form, so the chain is unchanged. The machine leg is
+self-contained in this folder. The open face is a door: the dip
+ledger itself (frequency via anchor-density control), the named
+residual this round defines and does not claim.
 
 ## Roadmap
 

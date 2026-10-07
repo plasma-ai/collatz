@@ -41,9 +41,9 @@ statement: |
 
   ADJACENT-GAP DENSITY. For fixed `d >= 1` and `d' >= 3`, the gaps
   `g` with `r < 2^g` contain no adjacent pair, so the toll-active
-  gaps (`r >= 2^g`) have lower density at least one half in every
-  finite interval of alternative gap lengths: at least `floor(m/2)`
-  of every `m` consecutive candidate gaps are toll-active.
+  gaps (`r >= 2^g`) have lower density at least one half across
+  alternative gap lengths: at least `floor(m/2)` of every `m`
+  consecutive candidate gaps are toll-active.
 
   GENERALIZED BOUNDARY-WORD FORM. With the block `1^d v 1^{d'}` at
   time `t` — `v` a boundary word of length `h` beginning with `0` and
@@ -55,7 +55,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-31T23:20:00Z
-updated: 2026-10-07T19:56:23Z
+updated: 2026-10-07T20:12:43Z
 ---
 
 # theory/g1_tower/L604_toll_transfer_seed_lift
@@ -245,7 +245,13 @@ chain — no external tier asserted). The first independent
 fresh-context cycle, on the card as it stood on 2026-08-01, returned
 refuted-as-stated on the evidence surface alone; the mathematics
 survived (see the verification record). A fresh-context adversarial
-verification that the statement survives is still owed.
+verification that the statement survives is still owed. On 2026-10-07
+the statement's adjacent-gap density clause was corrected from "lower
+density at least one half in every finite interval" to "lower density
+at least one half across alternative gap lengths", per step (8) of the
+proof above: an odd interval such as inactive, active, inactive has
+active fraction 1/3, so in every interval only the `floor(m/2)` count
+holds.
 
 ## Known consumers
 

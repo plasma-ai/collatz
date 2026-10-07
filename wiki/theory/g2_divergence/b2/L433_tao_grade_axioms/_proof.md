@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:14:27Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:11:06Z
 ---
 
 # theory/g2_divergence/b2/L433_tao_grade_axioms/_proof
@@ -81,9 +81,10 @@ hence F_m^beta = beta F_m^1 pointwise in Z/3^m. QED.
 ## (L1c) Non-unit collapse
 
 If 3 | beta, then by L1b every value F_m^beta(g) = beta F_m^1(g) lies
-in 3 Z/3^m. A probability distribution P supported on 3 Z/3^m gives
-the complement (2/3 of the group, uniform mass 2/3) probability 0, so
-TV(P, Unif(Z/3^m)) >= |P(3 Z/3^m) - 1/3| = 2/3 >= 1/3. (The claim
+in 3 Z/3^m. For m >= 1, a probability distribution P supported on
+3 Z/3^m gives the complement (2/3 of the group, uniform mass 2/3)
+probability 0, so TV(P, Unif(Z/3^m)) >= |P(3 Z/3^m) - 1/3| = 2/3 >=
+1/3; at m = 0 the group Z/3^0 is trivial and the distance is 0. (The claim
 states the floor 1/3; the support argument in fact gives 2/3 for the
 collapsed case. The 1/3 floor is the form the downstream
 non-uniformity corrections quote, where it is also the exact value of

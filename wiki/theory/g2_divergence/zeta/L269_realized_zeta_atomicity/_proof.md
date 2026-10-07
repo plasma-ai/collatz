@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:12:15Z
-updated: 2026-07-23T23:12:15Z
+updated: 2026-10-07T20:12:43Z
 ---
 
 # Proof of L269 (realized-zeta atomicity with determinant packaging)
@@ -193,7 +193,9 @@ sum of weighted cycles, one per atom.
 
 **Route 1 (cycle-block Leibniz).** det(I - B_c) factors over the
 blocks. For one cycle block of length n with edge weights
-w_1, ..., w_n, the Leibniz expansion of det(I - C) has exactly two
+w_1, ..., w_n: if n = 1 the edge is a self-loop on the diagonal,
+I - C is the 1 x 1 matrix (1 - w_1), and det(I - C) = 1 - w_1; if
+n >= 2 the Leibniz expansion of det(I - C) has exactly two
 nonvanishing permutations -- the identity (product of diagonal 1s)
 and the full n-cycle (sign (-1)^{n-1}, entries -w_i) -- giving
 1 + (-1)^{n-1} PROD (-w_i) = 1 - w_1 ... w_n. The block of atom N

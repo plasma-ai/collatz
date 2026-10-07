@@ -70,7 +70,7 @@ depends_on:
   - L34
   - L49
 created: 2026-07-23T22:55:00Z
-updated: 2026-10-07T19:48:19Z
+updated: 2026-10-07T20:12:43Z
 ---
 
 # theory/g2_divergence/b2/L435_tao_axiom_compliance
@@ -234,7 +234,12 @@ kills for the two mixed menus rest on
 [[theory/g2_divergence/b2/L436_forced_phase_procedure/_index|L436]]'s finite
 certificates, so L436's standing -- author-recorded (tier 0), its
 certificates exact and re-run by its evidence and its retained
-reviewer harness -- carries them.
+reviewer harness -- carries them. On 2026-10-07 proof step (e4) was
+corrected from placing each ghost with index i >= m in the box
+(1^k, -1 mod 3^m) only at depth pairs with k <= i to placing it there
+at every depth k, since ghost itineraries are all-ones ((e3)); that is
+what the stated floor (17/10) log2 N - 6 - m needs when k > m, and the
+statement is unchanged.
 
 ## Roadmap
 

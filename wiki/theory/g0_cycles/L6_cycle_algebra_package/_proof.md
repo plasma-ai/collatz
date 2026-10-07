@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:15:00Z
-updated: 2026-10-07T19:48:56Z
+updated: 2026-10-07T20:11:06Z
 ---
 
 # theory/g0_cycles/L6_cycle_algebra_package/_proof
@@ -88,8 +88,8 @@ parity-driven orbit follows s. ∎
 ## (iv) Integer cycles
 
 The cycle of (iii) is integral iff (2^n − 3^k) divides rho(s) — then
-all its elements are integers, being the rotations' values x_0(σ^j s,
-d) with numerators d·rho(σ^j s) over the same odd denominator —
+all its elements are integers, being the T_d-iterates of the integer
+x_0(s, d), and T_d maps integers to integers —
 and conversely every integer T_d-cycle arises as x_0(s, d) from its
 own parity vector, by the uniqueness in (ii). Fixtures: s = (1, 0),
 d = +1 gives 1; the −1, −5, −17 cycles and their d = −1 mirrors
@@ -114,8 +114,9 @@ contributes 1/2 exactly, each odd step ((3x_j + 1)/2)/x_j =
 Positivity of every x_j makes each factor > 3; x_j ≥ x_min ≥ 1 bounds
 each factor by 3 + 1/x_min, with equality in the product iff every
 odd element equals x_min — and then x_min = 1: all odd elements equal
-to a common x means each odd step returns (3x + 1)/2^a = x for its
-even run a, so x | 1, forcing x = 1 (and a = 2). ∎
+to a common x means each odd step returns (3x + 1)/2^a = x, a the
+number of halvings from that odd element to the next (the odd step's
+own included), so x | 1, forcing x = 1 (and a = 2). ∎
 
 For a T_{+1}-cycle of negative integers every element is ≤ −1, so
 3 + 1/x_j lies in [2, 3) and 2^n < 3^k. By the negation symmetry this

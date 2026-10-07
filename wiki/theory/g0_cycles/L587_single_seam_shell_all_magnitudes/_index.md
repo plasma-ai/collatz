@@ -47,7 +47,7 @@ statement: |
 status: open
 depends_on: [L328, L372]
 created: 2026-07-29T19:48:53Z
-updated: 2026-10-07T19:56:32Z
+updated: 2026-10-07T20:13:46Z
 ---
 
 # theory/g0_cycles/L587_single_seam_shell_all_magnitudes
@@ -235,6 +235,10 @@ counterexample; its disjoint integer-only leg reproduced all 922 wrap rows
 On 2026-10-07 the `j = 22` sentence was qualified to what the retained cover
 driver checks, and the exhaustive-runs sentence was corrected to the cover's
 sparse magnitude ladder; the keeper-currentness repair remains owed.
+On 2026-10-07 the proof's H-low bound was corrected from
+`(mu[delta<0] - 0.83)/alpha` to `(mu[delta<0] - 0.81)/alpha`, since (V*)
+with `theta' < 1/12` gives `-0.9 + 1/12 > -0.82`; the end bound
+`q' + K + 1.2` is unchanged (`_proof.md` section 5, H-low).
 Proof: `_proof.md`. Exact
 evidence: `evidence/main.py` (aggregator over two probes:
 `evidence/cover/` — the all-magnitudes two-shift cover at j = 5, 7, 8 —

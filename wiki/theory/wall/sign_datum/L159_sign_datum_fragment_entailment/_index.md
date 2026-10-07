@@ -18,7 +18,8 @@ statement: |
   THE RAW DATUM R (c-free exponent arithmetic, two facets):
   R1 (mod-8 dichotomy): for all N >= 1, 3^N mod 8 in {1, 3} --
   equivalently -1 is not in the 2-adic closure of the semigroup
-  <3> in Z_2^x, while +1 is (v2(3^{2^k} - 1) = 2 + k -> infinity).
+  <3> in Z_2^x, while +1 is (v2(3^{2^k} - 1) = 2 + k -> infinity
+  for k >= 1).
   R2 (LTE cap/growth): v2(3^N + 1) = 2 for N odd, 1 for N even
   (so <= 2 always); v2(3^N - 1) = 1 for N odd, 2 + v2(N) for N
   even (so unbounded along N = 2^k). THE ATTACHED SCHEMA
@@ -89,7 +90,7 @@ tier: 0
 depends_on:
   - L146
 created: 2026-07-23T20:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:12:34Z
 ---
 
 # theory/wall/sign_datum/L159_sign_datum_fragment_entailment
@@ -265,7 +266,10 @@ in-tree consumer; it stands as a fence. Doors:
 [[research/wall/sign_datum/sign_datum_fragment_entailment_l159/doors/prop3_below_induction/_index|prop3_below_induction]]
 and
 [[research/wall/sign_datum/sign_datum_fragment_entailment_l159/doors/cuts_determine_channel/_index|cuts_determine_channel]],
-both open.
+both open. On 2026-10-07 the statement's R1 growth formula was corrected from
+v2(3^{2^k} - 1) = 2 + k to the same formula for k >= 1 (at k = 0 the value is
+v2(2) = 1), as the proof's Theorem 1 (i) and R2's even-N value 2 + v2(N) state
+it.
 
 ## Roadmap
 

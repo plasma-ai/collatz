@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-05T22:31:30Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:54:52Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/delta_partition_truth_cell
@@ -243,7 +243,7 @@ author-recorded, and nothing here promotes it.
   row beyond what the anchor card's own chain already consumes.
 - **Proved substrate, read live through the cited cards' chains, never
   strengthened here:** L683 (tier 0) and L325 (tier 1) through the anchor
-  card's Lemma F; L647's MASTER (L10 and L115 both read tier 1) through its
+  card's Lemma F; L647's MASTER (L10 reads tier 1, L115 tier 0) through its
   Lemma B1 and the realizer split; L260(T1) (tier 0) where that
   card cites it; L577 (tier 1, schedule statement only) on the bridge's
   window schedule.

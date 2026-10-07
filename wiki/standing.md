@@ -124,7 +124,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L112 | [germ channel lockin](theory/spine_potential/L112_germ_channel_lockin/_index.md) | spine_potential | proved | 0 |  |
 | L113 | [level3 density barrier](theory/g2_divergence/realization/L113_level3_density_barrier/_index.md) | g2_divergence | proved | 0 |  |
 | L114 | [carry language nonregular](theory/models_computation/L114_carry_language_nonregular/_index.md) | models_computation | proved | 0 |  |
-| L115 | [bounded excess fragments](theory/models_computation/L115_bounded_excess_fragments/_index.md) | models_computation | proved | 1 |  |
+| L115 | [bounded excess fragments](theory/models_computation/L115_bounded_excess_fragments/_index.md) | models_computation | proved | 0 |  |
 | L116 | [sdw ceiling anatomy](theory/g0_cycles/L116_sdw_ceiling_anatomy/_index.md) | g0_cycles | proved | 0 |  |
 | L117 | [rotation identity catalog](theory/g0_cycles/L117_rotation_identity_catalog/_index.md) | g0_cycles | proved | 0 |  |
 | L118 | [joint local blindness](theory/g0_cycles/L118_joint_local_blindness/_index.md) | g0_cycles | proved | 0 |  |
@@ -397,7 +397,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L532 | [corridor saturation](theory/wall/wallb/d1/L532_corridor_saturation/_index.md) | wall | proved | 0 |  |
 | L533 | [corset pivot partial floor](theory/g2_divergence/div/L533_corset_pivot_partial_floor/_index.md) | g2_divergence | proved | 0 |  |
 | L534 | [corset pivot enemy form](theory/g2_divergence/div/L534_corset_pivot_enemy_form/_index.md) | g2_divergence | proved | 0 |  |
-| L535 | [chain pin weld](theory/g2_divergence/div/L535_chain_pin_weld/_index.md) | g2_divergence | proved | 0 |  |
+| L535 | [chain pin weld](theory/g2_divergence/div/L535_chain_pin_weld/_index.md) | g2_divergence | open |  |  |
 | L536 | [corridor entrance band package](theory/g2_divergence/div/L536_corridor_entrance_band_package/_index.md) | g2_divergence | proved | 0 |  |
 | L537 | [corridor middle band wedge kill](theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index.md) | g2_divergence | proved | 0 |  |
 | L538 | [far band window cap](theory/g2_divergence/div/L538_far_band_window_cap/_index.md) | g2_divergence | proved | 0 |  |

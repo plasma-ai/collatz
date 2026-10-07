@@ -53,7 +53,7 @@ tier: 0
 depends_on:
   - L235
 created: 2026-07-23T23:20:00Z
-updated: 2026-10-07T19:29:35Z
+updated: 2026-10-07T20:10:01Z
 ---
 
 # theory/g2_divergence/cyc/L239_corner_reduction_theorem
@@ -193,7 +193,11 @@ under
 as a reviewer leg, without a report or grade (no subject revision, verdict or
 grader is retained), so it confers no tier. Its one dependency,
 [[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_index|L235]], reads
-tier 0 on the same ground.
+tier 0 on the same ground. On 2026-10-07 the proof's section 7 gained the
+short argument for the mirrored ceiling x_min < m/|Lambda'|, which it had
+stated without proof: a run of k odd 3n-1 steps needs n == 1 (mod 2^k), which
+keeps each mirrored ledger term below 1/n_i; Theorem E* does not consume the
+bound.
 
 ## Roadmap
 

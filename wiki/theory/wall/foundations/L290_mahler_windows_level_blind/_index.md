@@ -66,7 +66,7 @@ statement: |
   golden-mean words of length l for every l <= 2m: X and X' are
   indistinguishable by complete level-m data and complete depth-2m
   language -- by (1)-(3), by ANY functional of finitely many
-  Fourier coefficients of level <= 2^m or finitely many
+  Fourier coefficients of order dividing 2^m or finitely many
   Mahler-window threshold observables resolving level <= m; (4d) no
   finite-level property separates the statistics class from
   unbounded-positive-trace sets, and statistics-class membership is
@@ -93,7 +93,7 @@ status: proved
 tier: 0
 depends_on: [L289, L29, L30, L31]
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T19:36:07Z
+updated: 2026-10-07T20:08:47Z
 ---
 
 # theory/wall/foundations/L290_mahler_windows_level_blind
@@ -189,6 +189,12 @@ door]] holds the standing demand for an independent adversarial verification of
 this claim. The door posed the demand for this claim together with its data
 supplier L289; L289's own refutation review, filed on its card, discharges it
 for L289 alone (L289 stands at tier 1), and the demand stands for this claim.
+On 2026-10-07 the statement's clause (4c) was corrected from "Fourier
+coefficients of level <= 2^m" to "Fourier coefficients of order dividing 2^m",
+the characters of (2) that factor through Z/2^m, which is all the level-m data
+of [_proof.md](_proof.md) (2) and (4c) supports. On 2026-10-07 the proof's (4a)
+count was corrected: the period-cover bound it gave only places the 1-count
+within 18/5 of 2L/5, and it now splits L = 5k + r to place it within 2.
 
 ## Roadmap
 

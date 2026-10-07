@@ -162,10 +162,12 @@ floor(3C/2) + 1 is realized exactly on engineered data, so no
 smaller constant can serve.
 
 **Consistency with RL3a.** L265's RL3a kills every infinite
-(alpha, D)-capped divergent tail, so the capped regime (pd depths
-<= C forever) is finite on divergent tails: DL2c is a
-finite-stretch instrument. The unconditional content of DL2 is the
-disjunction (iii) — events recur cofinally, and every long gap is
+(alpha, D)-upper-capped divergent tail word below the wall, but a
+pd-depth cap gives only a run cap, not such a word cap (BL4's
+(1,1,0)^R family has pd depths <= 2 at density 2/3), so whether the
+capped regime (pd depths <= C forever) is finite on divergent tails
+is open — an H2-type tail of L304. The unconditional content of DL2
+is the disjunction (iii) — events recur cofinally, and every long gap is
 closed by a settlement point whose depth prices the gap.
 
 **The honest contrapositive.** If the dip profile is bounded — ANY

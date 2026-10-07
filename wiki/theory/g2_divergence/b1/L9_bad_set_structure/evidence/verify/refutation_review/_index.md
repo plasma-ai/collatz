@@ -6,11 +6,12 @@ desc: |
   on every clause of parts (0) to (d), four precision findings, none
   load-bearing) and the separate grader's grade (PASS, tier 1 asserted),
   both by fresh-context sessions identified by role and model, with the
-  reviewer's runnable attack.py; the record that warrants L9's tier 1.
+  reviewer's runnable attack.py; the record that warranted L9's tier 1
+  for the statement as it stood before 2026-10-07.
 tags: []
 sources: []
 created: 2026-09-18T04:30:00Z
-updated: 2026-10-03T02:24:04Z
+updated: 2026-10-07T20:42:24Z
 ---
 
 # theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review

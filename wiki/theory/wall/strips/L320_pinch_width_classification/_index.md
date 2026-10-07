@@ -3,9 +3,10 @@ name: theory/wall/strips/L320_pinch_width_classification
 desc: |
   L320 (width classification of the pinch language): via the exact
   gamma-reduction, the strip word language stratifies by width = 2B:
-  branching iff width >= log2(3); below log2(3) FINITE for every
-  phase; at log2(3) exactly the mechanical/Sturmian stratum; above,
-  every position extends forever with entropy
+  branching iff width > log2(3) (at log2(3) only at countably many
+  phases); below log2(3) FINITE for every phase; at log2(3) exactly
+  the mechanical/Sturmian stratum; above, every position extends
+  forever with entropy
   h(B) >= (2B - log2(3))/log2(3) for rational B in (log2(3)/2, 1].
   Sign-blind by design; no kill on either sign by itself. Proved;
   map: the signed shortcut twins T_s.
@@ -30,14 +31,18 @@ statement: |
   symbolic dynamics of choosing representatives of one
   beta-rotation orbit inside I. WIDTH CLASSIFICATION, for every
   phase:
-  (a) BRANCHING exists iff width >= L3, by the single integer
-  certificate 3^q <= 2^{2p} (B = p/q).
+  (a) BRANCHING exists if width > L3 and never if width < L3, by
+  the single integer certificate 3^q <= 2^{2p} (B = p/q); at
+  width = L3 (B irrational) only at the countably many phases whose
+  one-point two-child window c - B + 1 is met.
   (b) WIDTH < L3: the language is FINITE — no infinite word exists
   for any phase, so the sub-L3 shell of the pinch is closed at the
   word level, for integers, 2-adics, and both signs.
   (c) WIDTH = L3: the boundary stratum is exactly the mechanical
   (Sturmian) words of slope 1/L3 — per phase a representative always
-  exists and is a.e. unique, giving one infinite word.
+  exists and is a.e. unique, giving one infinite word at all but
+  countably many phases and two (the lower and upper mechanical
+  words) at the others.
   (d) WIDTH > L3: every position extends forever, and for rational
   B in (L3/2, 1] the language has positive entropy with the exact
   near-threshold rate h(B) >= (2B - L3)/L3 > 0 (Weyl
@@ -49,7 +54,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T06:50:00Z
-updated: 2026-10-07T19:30:10Z
+updated: 2026-10-07T20:11:46Z
 ---
 
 # theory/wall/strips/L320_pinch_width_classification
@@ -145,7 +150,22 @@ Machine evidence green (~0.2 s, exact integers in every verdict
 path): an independent reimplementation covering all four clauses
 with negative controls; its ledger-side sections re-verify L321's
 caps as a side effect (shared strip machinery — the leg is kept
-whole rather than split; disclosed in the evidence index).
+whole rather than split; disclosed in the evidence index). On
+2026-10-07 the statement's clause (a) was corrected from "BRANCHING
+exists iff width >= L3" to branching if width > L3, never below,
+and at width = L3 only at countably many phases, since there the
+two-child window is the one point c - B + 1, never met at c = 0
+(it would need 3^{2O+1} = 2^{2k+2}; proof section 2). On 2026-10-07
+the statement's clause (c) was corrected from "giving one infinite
+word" to one word at all but countably many phases and two (the
+lower and upper mechanical words) at the others, as the endpoint
+index of the length-1 window admits both representatives (proof
+section 4). On 2026-10-07 proof section 2 gained the phase-general
+real-window argument and the reachability of a branch state above
+L3, which it had proved only as window nonemptiness at phase 0. On
+2026-10-07 proof section 4 was corrected from a unique word per
+phase to at most one ambiguous index per phase, giving two words
+at the countably many exceptional phases.
 
 ## Roadmap
 

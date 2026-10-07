@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T19:33:41Z
+updated: 2026-10-07T20:09:20Z
 ---
 
 # theory/g2_divergence/div/L547_logarithmic_corset/_proof
@@ -165,8 +165,8 @@ by runs of dwell \(<c\log_2 j\) is itself infinite. That is clause (d).
 
 Suppose \(R_j\le K2^j/(j(\log_2 j)^{2+\varepsilon})\) for all large \(j\). Then
 \((\log_2 j)R_j2^{-j}\le K/(j(\log_2 j)^{1+\varepsilon})\), and grouping
-\(2^k\le j<2^{k+1}\) gives at most \(2^k\cdot 2^{-k}k^{-(1+\varepsilon)}
-=k^{-(1+\varepsilon)}\) per group, a convergent series. Clause (c) then applies.
+\(2^k\le j<2^{k+1}\) gives at most \(2^k\cdot K2^{-k}k^{-(1+\varepsilon)}
+=Kk^{-(1+\varepsilon)}\) per group, a convergent series. Clause (c) then applies.
 Against the linear-weighted criterion, whose admissible shape is
 \(O(2^j/(j^2(\log_2 j)^{1+\varepsilon}))\), the admissible entry count has risen
 by exactly the factor \(j/\log_2 j\). That is clause (e).

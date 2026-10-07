@@ -88,7 +88,7 @@ statement: |
 
   LEMMA C (the clearance in closed form; candidate proof). For a pd
   anchor `(n,s)`, L577(B)'s clearance is eventually
-  `Q = σ*(s) n + τ*(s)` with
+  `Q = max(0, σ*(s) n + τ*(s))` with
   `σ*(s) = 2 p_s + max( max_{s'>s} ψ_{s'}, max_{s'} ψ_{s'} − 2M )`,
   which depends only on the SLOPES.
 
@@ -122,7 +122,7 @@ status: proved
 tier: 0
 depends_on: [L601, L577]
 created: 2026-07-31T15:10:00Z
-updated: 2026-10-07T19:53:23Z
+updated: 2026-10-07T20:23:05Z
 ---
 
 # theory/g1_tower/L602_quasi_affine_reach_package
@@ -249,6 +249,17 @@ records that a batch independent adversarial verification graded it
 refuted as stated on five surfaces, among them Lemma C's displayed
 clearance coefficient (false on the witnesses the Roadmap names);
 those surfaces are not established until repaired and re-audited.
+On 2026-10-07 the statement's Lemma C clearance was corrected from
+`Q = σ*(s) n + τ*(s)` to `Q = max(0, σ*(s) n + τ*(s))`, the floor
+at 0 of L577(B)'s closed anchor form, which both Roadmap witnesses
+fit exactly (`Q_i = max(0, 4 − i)`, `Q_{2n} = max(0, 1 − n)`) and
+which the derivation's item 2, Lemma C and R.2 proof now carry;
+R.2's criterion is unchanged.
+On 2026-10-07 the row was kept proved at tier 0 on the condition that
+the derivation's proof establishes the corrected Lemma C, which it
+does: its argument starts from L577(B)'s floored closed form
+`Q = max(0, max_ρ [2e + B_ρ])` and so already uses the floor at 0,
+needing nothing beyond it.
 
 ## Known consumers
 

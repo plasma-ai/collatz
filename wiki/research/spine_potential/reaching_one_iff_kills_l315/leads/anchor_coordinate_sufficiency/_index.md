@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:39Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/anchor_coordinate_sufficiency
@@ -189,7 +189,7 @@ This proves Lemma F. \(\square\)
 
 *Candidate proof.* Since \(N_j\ge2j\to\infty\), eventually
 \(2^{N_j}>(n+1)P_\infty\). Then (F2) gives
-\(0<x_{r_j}<3^{D_j}\). [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s MASTER identity (L10 and L115 both read tier 1)
+\(0<x_{r_j}<3^{D_j}\). [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s MASTER identity (L10 reads tier 1, L115 tier 0)
 gives \(x_{r_j}\equiv c_j2^{-N_j}\pmod{3^{D_j}}\), so the anchor itself is
 the least positive representative in (3). Dividing (F2) by \(R_j\) yields
 
@@ -250,7 +250,7 @@ CERT-E therefore give the author-recorded candidate proof
 \]
 
 The load-bearing proved rows are L315 (tier 2), L325 (tier 1), L683 and L260
-(tier 0), and L647's MASTER identity (L10 and L115 both read tier 1).
+(tier 0), and L647's MASTER identity (L10 reads tier 1, L115 tier 0).
 The forced package and B1 composition are reproved in Section 3 at this page's
 own tier-0 candidate standing rather than imported from L647's bank (tier 0
 with L647's row). L379 and L577 are context but are not load-bearing. L419 is
@@ -431,8 +431,8 @@ than as a hypothesis: (10.1) defines \(\nu_j\) and (10.2) is immediate.)
 induction \(x\mapsto(3x+1)/2\), \(x\mapsto x/2\) with \(c\mapsto3c+2^t\) at the
 odd step at elapsed time \(t\); it uses no positivity, so for **any** integer
 seed \(n\) whose parities follow the \(j\)-prefix,
-\(2^{N_j}x_{r_j}=3^{D_j}n+c_j\). L647 records this (L10(a') and L115(i) both
-read tier 1) in its positive-seed form, and L260(T1) (tier 0) records both
+\(2^{N_j}x_{r_j}=3^{D_j}n+c_j\). L647 records this (L10(a') reads tier 1,
+L115(i) tier 0) in its positive-seed form, and L260(T1) (tier 0) records both
 the affine composition shape \(A_w(x)=(3^{D}x+c)/2^{N}\) and the bijection of
 length-\(\ell\) words with residues mod \(2^\ell\). So the seeds following the
 \(j\)-prefix are one residue class mod \(2^{N_j}\), that class is contained in

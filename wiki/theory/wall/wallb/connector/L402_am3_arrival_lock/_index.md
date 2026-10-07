@@ -2,14 +2,14 @@
 name: theory/wall/wallb/connector/L402_am3_arrival_lock
 desc: |
   L402 (Theorem AM-3, the 3-adic arrival-mantissa lock): every
-  arrival mantissa is word-determined mod 3^o(s), and past the
+  arrival mantissa is word-determined mod 3^o(s), proved in-tree
+  by the plus lane's affine transport and checked exhaustively.
+  Open, not proved in this tree (author-recorded): past the
   threshold s* <= (1/(L3 - 1)) log2 y_0 (1.7095 is only its
-  four-decimal floor) it EQUALS the canonical representative in
-  [1, 3^o(s)). Any hypothetical deep-horn orbit has a 100%
-  canonical tail, typing the v3 wall as x2-x3 coset
-  equidistribution. Clause (i) verified exhaustively in-tree;
-  clauses (ii)-(iv) author-recorded. Map: T, plus lane, per L336's
-  setting.
+  four-decimal floor) the mantissa equals the canonical
+  representative in [1, 3^o(s)), the GRQ-3 widening, and the
+  typing of the v3 wall as x2-x3 coset equidistribution. Map: T,
+  plus lane, per L336's setting.
 tags: []
 sources: []
 id: L402
@@ -23,28 +23,32 @@ statement: |
   C_W(s), a function of W alone, with
   m_s == 2^{-(s + v_s)} C_W(s) (mod 3^{o(s)}) for EVERY odd start
   x_0 realizing W -- equivalently, 2^{s + v_s} m_s mod 3^{o(s)} is
-  constant on the word class. (ii) CANONICALIZATION: writing
-  L3 = log2 3, past the explicit threshold
-  s* <= (1/(L3 - 1)) log2 y_0, the arrival mantissa EQUALS the
-  canonical representative of its class in [1, 3^{o(s)}), deep
-  arrivals canonicalizing first. The coefficient obeys the strict
-  bracket 1.7095 < 1/(L3 - 1) < 1.7096, so 1.7095 is its
-  four-decimal floor, not an equality. Hence the infinite tail of
-  any hypothetical deep-horn orbit is 100% canonical, and riders of
-  supercritical words depart exactly at the canonical boundary (why
-  finite censuses are structurally blind to them). (iii) GRQ-3: the
-  germ quantum widens from the single mantissa m' = m to the whole
-  <3>-ray (verified exactly over 518,451 recorded windows). (iv)
-  TYPING: the deep-horn v3 residual is thereby typed as x2-x3 COSET
-  EQUIDISTRIBUTION -- not an effective-irrationality-measure
-  question and not a word-statistics question. [map: T, plus lane;
+  constant on the word class.
+  OPEN (not proved in this tree; author-recorded, their derivation
+  not held here): (ii) CANONICALIZATION: writing L3 = log2 3, past
+  the explicit threshold s* <= (1/(L3 - 1)) log2 y_0, the arrival
+  mantissa equals the canonical representative of its class in
+  [1, 3^{o(s)}), deep arrivals canonicalizing first (the
+  coefficient obeys the strict bracket
+  1.7095 < 1/(L3 - 1) < 1.7096, so 1.7095 is its four-decimal
+  floor, not an equality); with (ii), the infinite tail of any
+  hypothetical deep-horn orbit would be 100% canonical, and riders
+  of supercritical words would depart exactly at the canonical
+  boundary (why finite censuses would be structurally blind to
+  them). (iii) GRQ-3: the germ quantum widens from the single
+  mantissa m' = m to the whole <3>-ray (recorded as verified
+  exactly over 518,451 windows whose data are not held here).
+  (iv) TYPING: with (ii), the deep-horn v3 residual is typed as
+  x2-x3 COSET EQUIDISTRIBUTION -- not an
+  effective-irrationality-measure question and not a
+  word-statistics question. [map: T, plus lane;
   mantissa, headroom, and window conventions per L336's statement]
 status: proved
 tier: 0
 depends_on:
   - L336
 created: 2026-07-24T12:15:00Z
-updated: 2026-10-07T19:33:29Z
+updated: 2026-10-07T20:23:16Z
 ---
 
 # theory/wall/wallb/connector/L402_am3_arrival_lock
@@ -58,17 +62,19 @@ x_0 < 60000 at s = 12 (--full: x_0 < 400000, s = 12 and 16).
 
 ***
 
-**Significance.** This is the theorem that TYPES the anchored lane's residual.
+**Significance.** This claim's open part TYPES the anchored lane's residual.
 The undercut ledger
 [[theory/wall/wallb/connector/L336_theorem_uc_undercut_ledger/_index|L336]] confines
 all net anchor-ladder funding to the pre-repay legs, and its open door
 [[research/wall/wallb/connector/theorem_uc_undercut_ledger_l336/doors/v3_pre_repay_recurrence/_index|v3_pre_repay_recurrence]]
-asks whether a deep-cofinal orbit can recur that funding forever. AM-3 pins what
-the recurring object IS: past an explicit, linear-in-log2 y_0 threshold every
-arrival mantissa is the CANONICAL representative of its word-determined 3-adic
-class, so the question is not about exotic mantissas (there are none in the
-tail) but about the equidistribution of the canonical <2>x<3> coset walk -- and
-clause (iv) records the two instrument classes this correctly retires
+asks whether a deep-cofinal orbit can recur that funding forever. Clause (i)
+proves every arrival mantissa word-determined mod 3^o(s); the open clause (ii)
+asserts that past an explicit, linear-in-log2 y_0 threshold every arrival
+mantissa is the CANONICAL representative of its word-determined 3-adic class,
+so that the question would not be about exotic mantissas (there would be none
+in the tail) but about the equidistribution of the canonical <2>x<3> coset
+walk -- and the open clause (iv) records the two instrument classes this would
+retire
 (irrationality-measure bounds; sign-blind word statistics), agreeing with the
 ceiling knowledge recorded on that door.
 
@@ -116,12 +122,12 @@ canonicalization threshold against window data regenerated and
 held in this repository -- the promotion path, deliberately not
 claimed by this filing.
 
-**Area frame.** [[theory/wall/_index|The wall chapter's typing theorem for
-the anchored residual: every arrival mantissa is word-determined
-and, past an explicit threshold, canonical — so the open recurrence
-question is x2-x3 coset equidistribution, never exotic mantissas —
-with two instrument classes retired and clauses (ii)-(iv) recorded
-at author standing, not independently warranted here]].
+**Area frame.** [[theory/wall/_index|The wall chapter's typing claim for
+the anchored residual: every arrival mantissa is word-determined,
+and the open clauses (ii)-(iv), not proved in this tree, make it
+canonical past an explicit threshold — so the open recurrence
+question would be x2-x3 coset equidistribution, never exotic
+mantissas, with two instrument classes retired]].
 
 **Standing.** Clause (i) verified exhaustively in-tree at the
 stated ranges (and elementary from the affine transport of the
@@ -134,7 +140,11 @@ Recorded by the filing author (tier 0); never promoted by its own
 filer. The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is
 unchanged (the text before the rewording, as this path stood on
-2026-09-17, is not retained). Consumers: the
+2026-09-17, is not retained). On 2026-10-07 the statement was
+re-scoped to what this tree proves: clause (i) stays asserted, and
+clauses (ii) CANONICALIZATION (with its 100%-canonical-tail and
+canonical-boundary consequences), (iii) GRQ-3 and (iv) TYPING moved
+to the statement's open part, not proved in this tree. Consumers: the
 v3_pre_repay_recurrence door cites this claim as the
 typing of its residual.
 
@@ -143,8 +153,9 @@ typing of its residual.
 - [x] Clause (i), the word-determination lock, verified exhaustively
   in-tree at the stated ranges (and elementary from the plus lane's
   affine transport).
-- [x] Clauses (ii)-(iv) author-recorded (tier 0); their derivation
-  and clause (iii)'s 518,451-window data are not held here, and the
+- [x] Clauses (ii)-(iv) held as the statement's open part,
+  author-recorded and not proved in this tree; their derivation and
+  clause (iii)'s 518,451-window data are not held here, and the
   window verification is recorded, not re-run.
 - [x] Consumed: the
   [[research/wall/wallb/connector/theorem_uc_undercut_ledger_l336/doors/v3_pre_repay_recurrence/_index|v3_pre_repay_recurrence]]

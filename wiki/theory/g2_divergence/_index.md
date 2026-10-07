@@ -27,14 +27,16 @@ to the two-band residual that owns kill(S). Proved (the
 reduction clause conditional on a recorded weld); map: T /
 Syracuse odd points.
 
-[[theory/g2_divergence/L396_carry_deep_sat_reduction/_index|L396_carry_deep_sat_reduction/]]: L396 (the CARRY depth split, repaired -- kill(CARRY) <=
+[[theory/g2_divergence/L396_carry_deep_sat_reduction/_index|L396_carry_deep_sat_reduction/]]: L396 (the CARRY depth split, re-scoped -- kill(CARRY) <=
 kill(CARRY-DEEP) AND kill(CARRY-SAT(D))): the CARRY face splits
-exhaustively by whether orbit depths are bounded, with forced
-structure on any realization ((F1) ramp density, (F2) the
-deep-entry floor, (F3) the patched telescope); the windowed
-survivor R_S is A survivor, not THE survivor. The CARRY program's
-carrier row; the conditional template L566 shares its depth split
-by classical logic and consumes none of its results. Map: T.
+exhaustively by whether orbit depths are bounded, and any
+realization carries (F1) ramp density (ascent share > 2 - log2 3
+eventually); the deep-entry floor (F2), the patched telescope
+(F3), the survivor-class reading, the census value D(6) = 6 and
+the companions are its open part, not proved in this tree. The
+CARRY program's carrier row; the conditional template L566 shares
+its depth split by classical logic and consumes none of its
+results. Map: T.
 
 [[theory/g2_divergence/L416_ks_mass_closing_composite/_index|L416_ks_mass_closing_composite/]]: L416 — REFUTED AS WRITTEN: its blanket assertion that the
 financing inputs have no claim card of their own here is false
@@ -82,12 +84,12 @@ survives four successive triplings in that language, and the
 in-tree seam identity s_2(3x+1) = s_2(x) - Z(x) on the saturated
 stratum. Map: T / Syracuse odd points.
 
-[[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542_bounded_depth_occupancy_split/]]: L542 (the bounded-depth occupancy split): a distinct-values orbit
-with v_2(x+1)<=B occupies block B_j in at most the
-(B+1)-bonacci word count F_B(j+1), hence has reciprocal mass
-below 2^{B+3}-6; depth one is killed outright, and the remaining
-SAT branch splits between this thin stratum and DRS. Map: T /
-Syracuse odd points.
+[[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542_bounded_depth_occupancy_split/]]: L542 (the bounded-depth occupancy split): proves the exact
+(B+1)-bonacci mass identity sum_j F_B(j+1)2^{-j}=2^{B+3}-6 and
+kills depth one outright; the quoted cap of F_B(j+1) odd points
+per block B_j for a distinct-values orbit with v_2(x+1)<=B, its
+reciprocal-mass bound below 2^{B+3}-6, and the SAT thin/DRS
+split stay open here. Map: T / Syracuse odd points.
 
 [[theory/g2_divergence/L543_depth_mantissa_factorization/_index|L543_depth_mantissa_factorization/]]: L543 (depth--mantissa factorization): at odd plus-lane points,
 2-adic agreement factors exactly into the shallower depth and,

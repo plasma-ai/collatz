@@ -1,0 +1,2 @@
+maxcol_32^(1/256) = 1.99850942; 2^256 - maxcol has 254 bits
+(a) 2/1 passes: True; (b) 511/256 fails: True; (c) 1999/1000 passes: True

@@ -7,11 +7,12 @@ desc: |
   and nine planted controls, and the separate grader's grade (PASS; the
   tier-1 acceptance, conditioned on L20 and L21 standing at tier 1 at
   filing) with the grader's own third-route audit, both by fresh-context
-  sessions identified by role and model; the record L22's tier 1 cites.
+  sessions identified by role and model; the record that warranted L22's
+  tier 1 for the statement as it stood before 2026-10-07.
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
-updated: 2026-10-03T02:23:58Z
+updated: 2026-10-07T20:41:57Z
 ---
 
 # theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review
@@ -252,7 +253,10 @@ L21's tier-1 standing and conditions on it: should either later fall to tier
 stays in force and the card discloses the premise's live standing, under the
 standing rules; should either be refuted or its proof fail, the grade's (e)
 reading no longer holds and L22 becomes stale under the standing rules until
-re-verified as a whole.
+re-verified as a whole. On 2026-10-07 the statement field was corrected
+(Finding 3), which made a new frozen subject this record does not cover; L22's
+tier 1 now cites the second review's governing grade,
+`refutation_review_2/grade_2.md`.
 
 **Reviewed bytes.** The acceptance covers the `statement:` field, the
 Conventions and Scope paragraphs, `_proof.md`, `evidence/_index.md` and

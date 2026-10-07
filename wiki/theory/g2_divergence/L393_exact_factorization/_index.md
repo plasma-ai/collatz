@@ -63,9 +63,9 @@ statement: |
   cone, explicit: L330 + L343 + L341 (filed;
   [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]]) and
   the chain-pin weld
-  [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], filed at
-  tier 0 -- if the weld falls, the reduction (d) falls; (a)-(c) stand
-  regardless.
+  [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], open
+  (the tree holds its statement and no proof), so the reduction (d) is
+  conditional on L535; (a)-(c) stand regardless.
 status: proved
 tier: 0
 depends_on:
@@ -122,15 +122,15 @@ Proposition U does (the one banked instrument every hypothetical
 fake-DIV witness must be screened against). Clause (d) reduces the
 second cell to terrain already under attack: kill(FD)'s run mass
 rides the same two bands, the corridor middle band and the far band, to
-which the tier-0 L535 weld reduces kill(S);
+which the open L535 weld reduces kill(S);
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]],
 refuted as stated and re-scoped in place, records kill(S)'s closing
 shape only as a conditional cashing lemma under five named financing
 hypotheses. The floor itself is held by
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0,
-kernel-checked); a two-band closure would still buy, on the tier-0
-[[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]] weld that
-reduces kill(S) to these bands, kill(S) and, through (d), a second
+kernel-checked); a two-band closure would still buy, on the
+[[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]] weld
+(open) that reduces kill(S) to these bands, kill(S) and, through (d), a second
 route to the floor beside L683.
 
 **How to verify.** [_proof.md](_proof.md) derives (a) and (b) in full
@@ -165,10 +165,13 @@ the verification record below; clauses (c) and (d) have no
 independent verification, and since the ledger's single tier column
 prices the whole statement, they hold the row at 0. Clause (d)'s
 standing is also conditional and stated so: its cone includes the
-filed tier-0 corridor weld and window-count rows
-([[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]] and
-[[theory/g2_divergence/div/L341_spray_window_census/_index|L341]]); if L535 falls,
-clause (d) falls. The
+corridor weld
+[[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], open since
+2026-10-07 because the tree holds its statement and no proof, and the
+window-count row
+[[theory/g2_divergence/div/L341_spray_window_census/_index|L341]]; clause (d)
+is a reduction conditional on L535, and on 2026-10-07 the statement's gloss
+on L535 was corrected from "filed at tier 0" to that condition. The
 factorization, emptiness, and fence stand on
 filed claims alone. Two reading caveats are part of the claim's
 citable form and are folded into (c)'s wording: the Z_2 fence is
@@ -277,10 +280,12 @@ door.
 
 ## Roadmap
 
-- [x] The corridor weld clause (d) rides is filed at tier 0 as
-  [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]]; clause (d)'s
-  conditional cone is wholly named on filed claims. If L535 falls, (d)
-  falls; (a)--(c) stand regardless.
+- [ ] The corridor weld clause (d) rides is
+  [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], open (no
+  proof in the tree); clause (d)'s conditional cone is wholly named on
+  filed claims, and (d) holds once a proof of L535 is filed; (a)--(c)
+  stand
+  regardless.
 - [ ]
   [[research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|two_band_residual]]
   -- close the two bands at the 2^j/j^{2+eps} count shape, against the O0-O4

@@ -58,9 +58,10 @@ statement: |
   Phi_y(T x) 2^24 y^24 = Phi_y(x) (y + 1)^24 2^{15 v'} -- an
   identity (2 T(x) + 2 = y + 1); Delta Lambda = 15 v' - 24 + eps(y)
   with eps(y) := 24 log2(1 + 1/y) in (0, 10) for y >= 3 and (0, 3)
-  for y >= 14: the ARRIVAL PREMIUM, net positive exactly at arrival
-  depth v' >= 2. Deep arrivals are the ONLY funding channel of the
-  pd potential.
+  for y >= 14; the ARRIVAL PREMIUM 15 v' - 24 is net positive
+  exactly at arrival depth v' >= 2 (Delta Lambda itself is positive
+  at v' = 1 only at x = 2, the step into 1). Deep arrivals are the
+  ONLY funding channel of the pd potential.
 
   Lemma UC-0 (hop trichotomy + repay cap). Let p < p' be CONSECUTIVE
   anchors of one window, p deep with repay k* <= K. Then exactly one
@@ -135,7 +136,7 @@ depends_on:
   - L332
   - L334
 created: 2026-07-23T23:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:13:12Z
 ---
 
 # theory/wall/wallb/connector/L336_theorem_uc_undercut_ledger
@@ -277,6 +278,12 @@ continuation-eligible chains beside the cascade-kind hops), and the
 twin transport spot leg; evidence/verify/ preserves the
 adversarial legs of the bridge adjudication, runnable. Exact
 integer arithmetic; ~0.2 s --quick, ~0.5 s full; exit 0 = green.
+On 2026-10-07 the statement's UC-1(b) premium clause was corrected
+from "Delta Lambda ...: the ARRIVAL PREMIUM, net positive exactly
+at arrival depth v' >= 2" to the premium 15 v' - 24 net positive
+exactly at v' >= 2, with Delta Lambda positive at v' = 1 only at
+x = 2 (y = 3, where -9 + 24 log2(4/3) > 0), per UC-1(b) of
+[[theory/wall/wallb/connector/L336_theorem_uc_undercut_ledger/_proof|_proof]].
 
 ## Roadmap
 

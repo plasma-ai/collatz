@@ -39,8 +39,9 @@ statement: |
   so C commutes with no x -> 3^m x on any set containing an odd
   point; every continuous affine self-map of Z_2 is 1-Lipschitz with
   topological entropy 0 while h_top(C) = log((1 + sqrt 5)/2) > 0
-  (L30), so NO homeomorphism of Z_2 conjugates C to an affine map or
-  group endomorphism -- (Z_2, +) admits no expanding continuous
+  (via L30's conjugacy to the golden-mean shift), so NO
+  homeomorphism of Z_2 conjugates C to an affine map or group
+  endomorphism -- (Z_2, +) admits no expanding continuous
   endomorphism at all, so the x2-x3 configuration (two commuting
   expanding algebraic endomorphisms of one compact group) has no
   Z_2 counterpart, unconditionally. (3) SKEW PRODUCT WITH SLAVED
@@ -94,7 +95,7 @@ status: proved
 tier: 0
 depends_on: [L29, L30, L31, L290]
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T16:44:12Z
+updated: 2026-10-07T19:41:22Z
 ---
 
 # theory/wall/foundations/L66_no_affine_linearization
@@ -198,7 +199,12 @@ algebra, the slaving congruence with its n_0-independence, the past
 formula on the all-odd past and on every phase of the -7 cycle, the
 solenoid coboundary identity in Z[1/6], the one-cylinder realizing
 sets, and the full window/Chernoff certificate chain are all checked
-in exact arithmetic. Recorded at tier 0 by its author.
+in exact arithmetic. Recorded at tier 0 by its author. On 2026-10-07
+the statement's entropy citation in (2) was corrected from "(L30)"
+to "(via L30's conjugacy to the golden-mean shift)", since L30
+supplies the conjugacy pi o C = sigma o pi (its clause (iii)) and no
+entropy figure, the value being the golden-mean shift's entropy
+carried by that conjugacy ([_proof.md](_proof.md) (2c)).
 
 ## Roadmap
 

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:08:59Z
-updated: 2026-10-03T02:24:04Z
+updated: 2026-10-07T20:42:24Z
 ---
 
 # theory/g2_divergence/b1/L9_bad_set_structure/evidence
@@ -18,12 +18,13 @@ updated: 2026-10-03T02:24:04Z
 
 [[theory/g2_divergence/b1/L9_bad_set_structure/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/_index|verify/]]: Independent verification records for L9: refutation_review/
-holds the fresh-context refutation-charge whole-claim review as of
-2026-09-18 -- the reviewer's report (verdict refutation-failed,
-four precision findings, none load-bearing) with its runnable attack.py,
-and the separate grader's grade (PASS, tier 1 asserted) -- the record
-that warrants L9's tier 1.
+[[theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/_index|verify/]]: Independent verification records for L9: refutation_review_2/ holds
+the fresh-context refutation-charge review of the statement frozen on
+2026-10-07 -- the reviewer's report (refutation-failed, six editorial
+findings), a first grade (VOID, report then missing) and the governing
+second grade (PASS, tier 1 asserted) -- the record that warrants L9's
+tier 1; refutation_review/ holds the review and grade that warranted
+tier 1 for the statement as it stood before 2026-10-07.
 
 ***
 

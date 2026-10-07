@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: [L9, L10]
 created: 2026-07-23T20:35:00Z
-updated: 2026-10-07T19:48:05Z
+updated: 2026-10-07T20:13:35Z
 ---
 
 # theory/g2_divergence/b1/L11_divergent_aperiodic_parity
@@ -143,7 +143,13 @@ later legs consume the same recursion its first leg anchors against
 direct C-stepping, is recorded here as the anchoring structure of the
 harness; the anchor was mutation-verified to have teeth. No record of
 that review (subject paths and date, scope, verdict, grade) is retained under
-`evidence/verify/`, so it confers no tier.
+`evidence/verify/`, so it confers no tier. On 2026-10-07 the proof's cousin
+calibration was corrected from "the identical proof runs for 3n - 1" to the
+same proof with one split in the expanding case, s_0 = 0 (the orbit sits on
+the fixed point x* and is periodic) or s_0 != 0 (the valuation blowup), since
+for 3n - 1 the step "v2(3^{am} s_0) = v2(s_0) is constant" fails at
+n_{k_0} = x*, as on the 3n - 1 cycle through 5 ([_proof.md](_proof.md),
+Cousin calibration); claims (1) and (2) stand as stated.
 
 ## Roadmap
 

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T05:45:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:09:20Z
 ---
 
 # theory/wall/wallb/d4_d5/L258_flip_atom_face_obituary/_proof
@@ -77,23 +77,24 @@ row says so) on its source row:
 
 Instance check, class by class (mechanism column of the kill map):
 f2-a, f2-b, f2-f and the T2-side kills f1-b, f1-e, and f3-a's
-secondary read are data-determination instances of **W-DET**; f2-d
-and the letter-zero half of f2-e are **W-SEP**; f1-a is C2'a at
-block granularity and f2-c is C2'a verbatim — congruence-genre
-kills whose walled form is **W-CONG** at their granularities (the
-automatic-FAIL genre of leg (iv)); f1-c is **W-SK**; f1-d, f2-e's
-regeneration half, and f1-f's chart-label death are location reads
-— **W-ONE**'s genre at the orbit level (exact localization
-BSD(c; n) = BSD(+1; c*n)) with W-SEP supplying the stream
+secondary read are data-determination instances of **W-DET**; f2-d and
+the letter-zero half of f2-e are **W-SEP**; f1-a is C2'a at block
+granularity and f2-c is C2'a verbatim — congruence-genre kills whose
+walled form is **W-CONG** at their granularities (the automatic-FAIL
+genre of leg (iv)); f1-c is **W-SK**; f1-d and f2-e's regeneration
+half are location reads — **W-ONE**'s genre at the orbit level (exact
+localization BSD(c; n) = BSD(+1; c*n)) with W-SEP supplying the stream
 regeneration; f3-a, f3-e, f3-h die by **W-CONG** (F3-M/F3-P); f3-b
 dies by **W-ONE**'s transport clause (SPA == MA); f3-c, f3-g, and
-f3-h's location half die by **W-ONE**'s reconstruction; f3-d's
-value read dies by **W-DET** (selector bit = F2-D margin sign of
-the selected chain) and its pairing read by **W-LOC**; f3-f's
-pacing read is the pole label itself (leg (i)) and its E-pacing is
-C2'a-genre transport. Every kill lands on a wall; no kill needs a
-wall not listed; the walls' lemmas and source rows are validated
-mechanically in the evidence.
+f3-h's location half die by **W-ONE**'s reconstruction; f3-d's value
+read dies by **W-DET** (selector bit = F2-D margin sign of the
+selected chain) and its pairing read by **W-LOC**; f3-f's pacing read
+is the pole label itself (leg (i)) and its E-pacing is C2'a-genre
+transport. The two T1 chart-label deaths, f1-f's cell selection (legs
+(i)/(iii) on L256) and f3-f's pacing read, land on no wall: each dies
+by definition at leg (i). Every other kill lands on a wall; no kill
+needs a wall not listed; the walls' lemmas and source rows are
+validated mechanically in the evidence.
 
 ## 3. The replacement spec is forced by the walls
 
@@ -146,11 +147,11 @@ pole-choice face. That strip is this row's open door.
 ## 5. Why this cannot work (the dead-end summary)
 
 Twenty named ways to read the pole at fixed integers were defined
-exactly, run against the five-leg bar kill-first, and each died at
-a named leg; the deaths are not twenty accidents but instances of
-seven structural walls, each an exact lemma of a committed row. Any
-successor candidate faces the six-clause spec, with both sides of
-the vise theorem-grade. The named-class NO is final on its terrain;
-the residual outside the named classes is open, priced, and
-inherited by any successor program — a fence-bounded not-found is a
-fence datum, never a non-existence datum.
+exactly, run against the five-leg bar kill-first, and each died at a
+named leg; the deaths are not twenty accidents: all but the two T1
+chart-label deaths are instances of seven structural walls, each an
+exact lemma of a committed row. Any successor candidate faces the
+six-clause spec, with both sides of the vise theorem-grade. The
+named-class NO is final on its terrain; the residual outside the named
+classes is open, priced, and inherited by any successor program — a
+fence-bounded not-found is a fence datum, never a non-existence datum.

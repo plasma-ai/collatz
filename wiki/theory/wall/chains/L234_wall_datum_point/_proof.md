@@ -87,11 +87,12 @@ as geometry.)
 **F2 (ray accumulation).** Pointwise: v_2(3u + 1) >= j iff
 u == -1/3 (mod 2^j) — immediate from Lemma 2.1, since
 v_2(u - (-1/3)) = v_2(3u + 1). The dynamical context is L29(iv)'s
-omega-limit face: along a divergent positive orbit the odd terms'
-2-adic omega-limit set consists of points where the letters grow
-unboundedly, and by the pointwise form that set accumulates exactly
-at the point -1/3. The face is stated in that context — accumulation
-lives on divergent orbits, not on a free-standing set.
+degenerate-point criterion: along any positive orbit, the letters
+v_2(3u + 1) of the odd terms are unbounded iff, by the pointwise
+form, the odd terms accumulate 2-adically at the point -1/3, iff 0
+lies in the omega-limit set. The face is stated in that context —
+accumulation at the point is equivalent to unbounded letters; it is
+not asserted for divergent orbits.
 
 **F3 (closed-chain cocycle evaluation; scoped).** Specialize the
 tower identity of Corollary 4.1 below to a closed chain (y_r = y_0):

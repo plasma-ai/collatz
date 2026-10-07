@@ -78,19 +78,22 @@ statement: |
   to its N <= 45 fence), and every funded segment realizing a
   ramp-tight cell walks EXACTLY W*(O): the M = 2 escape at the
   corridor floor is WORD-DETERMINED and its schedule PERIODIC.
-  NOT CLAIMED (load-bearing): no realization claim -- whether
-  any integral orbit realizes a funded floor segment is OPEN
-  (L295's fence); the census cap N <= 45 is a fence, cells
-  beyond it unexamined (tight-ladder uniqueness alone is proved
-  for all odd O); non-tight words are COUNTED, not
-  characterized; "eventually" inherits FR2's exception horizon
-  -- a word failing an eventual-regime wall is killed on the
-  eventual regime only [map: T, q = 3]
+  NOT CLAIMED (load-bearing): no realization claim -- natural
+  batteries realize no funded M_seg <= 2 segment, while L295's
+  realized-witness addendum exhibits five engineered integers
+  realizing a funded floor segment at the tight cell (19, 30),
+  each walking W*(19); whether a divergent tail can walk the
+  funded M = 2 corridor is OPEN (L295's fence); the census cap
+  N <= 45 is a fence, cells beyond it unexamined (tight-ladder
+  uniqueness alone is proved for all odd O); non-tight words are
+  COUNTED, not characterized; "eventually" inherits FR2's
+  exception horizon -- a word failing an eventual-regime wall is
+  killed on the eventual regime only [map: T, q = 3]
 status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T02:00:00Z
-updated: 2026-10-07T19:20:05Z
+updated: 2026-10-07T19:40:44Z
 ---
 
 # theory/wall/wallb/d1/L298_floor_word
@@ -187,9 +190,13 @@ runs <= 2 cap pd-free gaps at 3) -- the walls are mutually
 consistent, and the pin/gap checks are data fidelity rather than
 independent cuts at this depth cap. On 2026-10-07 the Scope paragraph
 and the realization Roadmap item were corrected to report L295's five
-realized witnesses at (19, 30); the statement's not-claimed clause
-calling realization by any integral orbit open is left as written,
-pending adjudication.
+realized witnesses at (19, 30). On 2026-10-07 the statement's
+not-claimed realization clause was corrected from "whether any
+integral orbit realizes a funded floor segment is OPEN" to five
+engineered integers realizing one at the tight cell (19, 30) on
+W*(19), natural batteries realizing none, and only whether a divergent
+tail can walk the funded M = 2 corridor OPEN (L295, "Realized
+witnesses" addendum and not-claimed items (1) and (4)).
 
 ## Roadmap
 

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-02T19:31:11Z
+updated: 2026-10-07T20:26:20Z
 ---
 
 # research/g2_divergence/exact_factorization_l393/doors
@@ -18,7 +18,7 @@ updated: 2026-10-02T19:31:11Z
 far band at the 2^j/j^{2+eps} count shape) that clause (d)
 reduces kill(FD) to -- the same bands the KS-mass composite L565
 finances for kill(S). The floor is held by L683 (tier 0); a
-closure would still buy, on the tier-0 L535 weld, kill(S) and a
+closure would still buy, on the open L535 weld, kill(S) and a
 second route to the floor through the unverified clause (d).
 Carries the obstruction inventory O0-O4, led by the
 Proposition-U screening law every fake-DIV witness model must

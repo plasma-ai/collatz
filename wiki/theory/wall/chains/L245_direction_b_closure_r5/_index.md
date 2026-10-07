@@ -34,7 +34,8 @@ statement: |
   blocked meaning e_{r-1} <= delta_3(r), the complement of the
   shift injection's image -- has rho* < mu_-(r, E); after L216
   this is open exactly on very-high (mu_- > 2^{E+1}) non-bar
-  realized -1 classes at r >= 3. A class is very-high if
+  realized -1 classes at r >= 3 other than (4, 6) and (4, 8),
+  which L216 closes by window lattice. A class is very-high if
   mu_-(r, E) > 2^{E+1}, and bar-attaining if mu_-(r, E) =
   bar_3(r). THEN: (Q) ONE ODD LATTICE -- on any realized
   (r, E, -1) class, every realized rho and every blocked-undercut
@@ -89,7 +90,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T20:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:41:20Z
 ---
 
 # theory/wall/chains/L245_direction_b_closure_r5
@@ -180,7 +181,11 @@ design space's sign content there is exactly the proved mu-shift identity]].
 0\. Machine evidence green in quick and full modes. The r >= 6 extension door is
 walled — the r = 6 instance is closed by
 [[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]], where the area's live frontier
-(r >= 7) now lives.
+(r >= 7) now lives. On 2026-10-07 the statement's gloss on L216 was
+corrected from "open exactly on very-high non-bar realized -1 classes at
+r >= 3" to the same classes "other than (4, 6) and (4, 8), which L216
+closes by window lattice", per L216's statement (Theorem D46/D48); clause
+(X) closes both classes again independently.
 
 ## Roadmap
 

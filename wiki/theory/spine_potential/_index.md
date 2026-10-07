@@ -42,7 +42,8 @@ c -> -c, step data b -> -b): a sign-invariant valid certificate
 would certify 3n-1 descent on Z_{>=1}, refuted by the realized
 3n-1 cycle {5, 7, 10}. Kills b-blind (word-only) certificates
 outright and forces every candidate to spend a mu-breaking
-check. Proved; map: Syr, 3n-1 falsifier in-statement.
+check. Proved; map: shortcut T_{a,b}, 3n-1 falsifier
+in-statement.
 
 [[theory/spine_potential/L24_windowed_descent_schema/_index|L24_windowed_descent_schema/]]: L24 (windowed descent schema): windowed/amortized strict decrease
 of a well-founded-valued potential forces every orbit of an

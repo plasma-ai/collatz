@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:20:00Z
-updated: 2026-10-07T19:34:24Z
+updated: 2026-10-07T20:08:47Z
 ---
 
 # theory/g0_cycles/L368_locked_block_exclusion/_proof
@@ -112,8 +112,8 @@ w~, so rho(w) - rho(w~) = -3^{q-k-2} 2^{E_k + 1}.
 
 *(d) Endgame.* If l divides gcd(rho(w), |D|) for one rotation, by (a) it
 divides rho of both members of the adjacent-swap pair from (b) with the
-swap at (0, 1), so by (c) l divides 3^{q-2} 2^{E_1 + 1}, forcing l in
-{2, 3} -- excluded. QED
+swap at (0, 1), so by (c) at k = 0 l divides 3^{q-2} 2^{E_0 + 1} =
+2 * 3^{q-2}, forcing l in {2, 3} -- excluded. QED
 
 ## 5. The endgame and the theorem
 

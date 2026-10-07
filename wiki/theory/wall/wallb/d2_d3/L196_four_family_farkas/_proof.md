@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:32:33Z
-updated: 2026-10-07T19:33:14Z
+updated: 2026-10-07T20:10:20Z
 ---
 
 # Proof of L196
@@ -76,7 +76,7 @@ k0 - 2 halvings. The x read (i.e. nu2 of the point itself) enters at
 depth 1 and exits at depth t - k0 + 1: D_x = t - k0 + 1, growing like
 (1 - c)t, while the single odd step contributes only O(1) to o, so
 the size term is ~ -alpha c t (each halving loses one bit; the net
-log2-size change along the window is ~ -(k0 - 2) + L3 - 1 ~ -ct). All
+log2-size change along the window is ~ -(k0 - 1) + L3 - 1 ~ -ct). All
 other reads pinned 0. Dividing by t and passing to the limit:
 -c alpha + (1 - c) B0 <= 0. (4)
 

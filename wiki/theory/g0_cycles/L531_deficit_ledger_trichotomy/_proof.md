@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:38:46Z
-updated: 2026-10-07T19:53:23Z
+updated: 2026-10-07T20:13:12Z
 ---
 
 # L531: proofs and derivations
@@ -93,9 +93,11 @@ from block j to block i and conserves K, A, and the block count:
 Collecting the two groups gives the claimed form. For the adjacent
 pair (i, i+1) the (2/3)^s coefficient collapses to the closed form
 
-    C1 = 3^{K - k_i} 2^{k_i} (2^{l_i} - 1),
+    C1 = 3^{K_{>i}} 2^{A_{<i} + k_i} (2^{l_i} - 1)
 
-used in section 4's constructions. QED.
+(K_{>i} and k_i read at s = 0), which for the pair (1, 2) is
+3^{K - k_1} 2^{k_1} (2^{l_1} - 1), the form section 4's
+constructions use. QED.
 
 **Corollary (survivor trichotomy).** For any prime p | Delta with
 p not in {2, 3}, the mod-p survivor set {s : p | S(w_s)} of any

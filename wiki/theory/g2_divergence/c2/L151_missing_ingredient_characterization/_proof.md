@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:55:00Z
-updated: 2026-10-07T19:48:49Z
+updated: 2026-10-07T20:11:29Z
 ---
 
 # theory/g2_divergence/c2/L151_missing_ingredient_characterization/_proof
@@ -219,9 +219,11 @@ hypothesis.
   [[research/g2_divergence/c2/missing_ingredient_characterization_l151/doors/decide_the_affine_refinement_case/_index|the affine-refinement door]].
 - **Sufficiency, bookkeeping half.**
   [[theory/g2_divergence/c1/L133_boundary_consumption_transitions/_index|L133]]:
-  at horizon h = 1, pin + unbounded-depth cuts + congruence base
-  give exact self-propagation with zero discarded mass,
-  pro-finitely. This claim consumes the BOOKKEEPING half only: the
+  on the +1 side only (L133's scope), at horizon h = 1 the affine
+  state sigma_1 determines one generation exactly with zero
+  discarded mass, and its pullbacks determine generation g on an
+  affine filtration growing per generation; no pin is consumed, so
+  the conjunction suffices a fortiori. This claim consumes the BOOKKEEPING half only: the
   cover half (residual emptiness) is not decided by any h = 1
   statement -- it is the depth-uniformity gap
   ([[theory/g2_divergence/c1/L56_anchored_ray_family/_index|L56]]'s
@@ -236,6 +238,7 @@ hypothesis.
 Together the flanks triangulate Hypothesis MI's shape -- the pin
 must be sub-floor (L57), the extra data must exceed every fixed
 lattice resolution (L152), the word channel cannot carry it (L132),
-and the conjunction suffices at h = 1 for bookkeeping (L133) -- but
+and the conjunction suffices at h = 1 for bookkeeping on the +1
+side (L133) -- but
 the two open flanks (cover half; affine-refinement case) are
 exactly why the hypothesis is filed as a hypothesis.

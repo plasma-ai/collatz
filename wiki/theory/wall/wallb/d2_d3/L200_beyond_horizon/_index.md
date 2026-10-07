@@ -26,10 +26,11 @@ statement: |
   have distinct length-(B+1) words agreeing on the first B.
   Committed exhibit: the three members r + i 2^30, i in {1, 3, 5},
   of one class mod 2^30 (r = 2^30 + 12345; windows k0 in [62, 65])
-  agree for the 30 pinned steps PLUS ONE COINCIDENTAL STEP and first
-  diverge at word position 31 (0-indexed) — the theory needs only
-  divergence at SOME position >= B = 30; the pinned count 30 is the
-  guaranteed budget, not the measured shared prefix. CONSEQUENCE:
+  agree for the 30 pinned steps plus one step forced by their common
+  class mod 2^31 (r + i 2^30 = 12345 + (1 + i) 2^30, 1 + i even) and
+  first diverge at word position 31 (0-indexed) — the theory needs
+  only divergence at SOME position >= B = 30; the pinned count 30 is
+  the guaranteed budget, not the measured shared prefix. CONSEQUENCE:
   no class family of the kind consumed by L167's recession reduction
   (P7 of its proof) — one with guaranteed population at its scale
   (at scale s, a class mod 2^B with B <= s, so every dyadic scale
@@ -56,7 +57,7 @@ status: proved
 tier: 0
 depends_on: [L199, L195]
 created: 2026-07-24T03:30:00Z
-updated: 2026-10-07T19:33:14Z
+updated: 2026-10-07T20:09:41Z
 ---
 
 # theory/wall/wallb/d2_d3/L200_beyond_horizon
@@ -130,10 +131,12 @@ from the guaranteed-population bound B <= s, not from a finite
 nonexistence search. Tier 0 as filed: authored here; independent
 verification of the narrowed whole statement is pending. On
 2026-10-07 the statement's horizon gloss was corrected to name L301
-as refuted with L247/L558/L559 as the live horizon rows; its exhibit
-gloss calling the agreement at position 30 coincidental is left for
-adjudication, since the three members share one class mod 2^31 and
-that agreement is forced (corrected in the conventions and proof).
+as refuted with L247/L558/L559 as the live horizon rows. On
+2026-10-07 the statement's exhibit gloss was corrected from "plus one
+coincidental step" to "plus one step forced by their common class mod
+2^31": r + i 2^30 = 12345 + (1 + i) 2^30 with 1 + i even, so the L199
+bijection at (31, 0) pins position 30 (proof, "The committed
+exhibit").
 The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is
 unchanged (see the verification record below).

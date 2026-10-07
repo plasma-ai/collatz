@@ -37,15 +37,15 @@ statement: |
   window length; window-length-tuned forms (u = c(x + 2^K)) need a
   per-form family augmentation, which restores the kill.
   Mechanical: 32/32 exact Farkas certificates (grid K in
-  {1,...,12} x m in {0,2,4} with U_PRIMARY = {x, x+1, x-1, x+3,
-  3x+1}, K = 1 compound closure, twin mirrors), every sign decided
-  by the enclosure 84/53 < log2 3 < 485/306 from integer-power
-  witnesses. [map: honest 2-branch T]
+  {2, 3, 4, 6, 8, 10, 12} x m in {0,2,4} with U_PRIMARY = {x, x+1,
+  x-1, x+3, 3x+1}, K = 1 compound closure, twin mirrors), every
+  sign decided by the enclosure 84/53 < log2 3 < 485/306 from
+  integer-power witnesses. [map: honest 2-branch T]
 status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:20:00Z
-updated: 2026-10-07T16:44:37Z
+updated: 2026-10-07T19:44:06Z
 ---
 
 # theory/g0_cycles/L167_marf_no_decrease_certificate
@@ -158,7 +158,11 @@ penultimate section as standing prose. The survivor axes -- what a
 viable descent format must have that this class lacks -- are the two
 doors. Author-recorded (tier 0): no independent verification record
 (revision, scope, verdict) is retained under `evidence/verify/`; the
-standing rests on the proof and evidence named here.
+standing rests on the proof and evidence named here. On 2026-10-07 the
+statement's certificate grid was corrected from "K in {1,...,12} x m in
+{0,2,4}" (36 cells, more than the 32/32 count holds) to "K in {2, 3, 4,
+6, 8, 10, 12} x m in {0,2,4}", the 21-cell grid of _proof.md "Mechanical
+confirmation" and `GRID_K` in `evidence/main.py`.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the MARF fence: the complete expressiveness kill of the

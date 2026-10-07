@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:39:32Z
-updated: 2026-07-24T00:39:32Z
+updated: 2026-10-07T20:09:06Z
 ---
 
 # Proof of L242 (cascade-or-descend)
@@ -63,8 +63,16 @@ arbitrarily deep germ(-1) congruence classes at linear frequency.
 
 For the channel split, telescope any funded window over its
 consecutive-pd hops: since Delta R_A1 >= 0 over the window and the
-response adds over hops, some hop has positive response. Every
-positive hop launched at points >= 41 is sorted by OL7 into exactly
+response adds over hops, some hop has response >= 0. A hop from x to
+y with zero response has 24 log2(y/x) + 15 Delta v = 0, so the
+rational y/x has rational log2 and y = 2^j x for an integer j. If
+j >= 0, y halves to x in j steps (or y = x), so x recurs; if j < 0,
+x halves to y in |j| steps, and either the hop is those |j| even
+steps (O = 0, response < 0 by OL1, as in OL7's O = 0 case) or y
+recurs. Either way the orbit is eventually periodic, its checkpoint
+depths are bounded, and it carries no tower; on the tower every hop
+has nonzero response, so some hop has positive response. Every
+positive hop whose points are all >= 41 is sorted by OL7 into exactly
 one of tail-loud (contains a tail-loud odd step) or ladder mode
 (O <= 1 and Delta v >= +1) — and both horns are realized, so neither
 channel is removable. On the tail-loud channel the dominant-entry

@@ -104,7 +104,7 @@ tier: 0
 depends_on:
   - L293
 created: 2026-07-24T01:50:00Z
-updated: 2026-10-07T19:52:33Z
+updated: 2026-10-07T20:26:20Z
 ---
 
 # theory/wall/wallb/d1/L294_coast_pin
@@ -116,7 +116,7 @@ iterated W2 recursion above; CP1 by the width-3 window containing
 exactly one multiple of 3, per residue of k mod 3; CP2 by
 splitting D3's defining sup at the halving prefix; CP3 by
 chaining CP2(c), CP1, and floor monotonicity, with the mirror by
-three-case evaluation; CP4 by finiteness of chains plus the
+two-case (parity) evaluation; CP4 by finiteness of chains plus the
 limsup dichotomy on odd-part storage.
 
 [[theory/wall/wallb/d1/L294_coast_pin/evidence/_index|evidence/]]: Machine evidence for L294: pin and mirror arithmetic (exhaustive
@@ -205,6 +205,13 @@ the door: bounded-storage coasting, the (III) residual that CP4 leaves
 standing and the chain's later rounds narrow. On 2026-10-07 the
 statement's citation of the W2 recursion was corrected from L304 to
 L241's (W2i), where that recursion is stated; L304 supplies M1 only.
+On 2026-10-07 the proof's mirror-identity evaluation was corrected from
+a three-case split on a mod 3 to a two-case split on the parity of a,
+which is what ceil(3a/2) depends on (_proof.md, CP3). On 2026-10-07 the
+proof's strictness step for y not pd was corrected from bare floor
+monotonicity, which gives only floor(2k/3) >= floor(2m/3), to the fd
+stretch identity 3 v(x_p) = D3(y) + 2(k - m) >= 2m + 1 from the W2
+recursion, which gives v(x_p) >= floor(2m/3) + 1 (_proof.md, CP3).
 
 ## Roadmap
 

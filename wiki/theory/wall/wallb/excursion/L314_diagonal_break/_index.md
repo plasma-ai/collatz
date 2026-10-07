@@ -69,7 +69,7 @@ statement: |
   strictly descends ((2u - 1)/3 < u for all u >= 1) and ends by
   mod-3 integrality. The minus excursion floor does NOT break in
   range: X_-(l) >= 2l for ALL 1 <= l <= 24, with equality only at
-  l = 24 (X_-(24) = 48). The states 5 and 7 form a T_{-1} 2-cycle
+  l = 24 (X_-(24) = 48). The states 5 and 7 form a U_{-1} 2-cycle
   disjoint from {1}, so they appear in NO backward excursion from
   1 at any length (the census corroborates: 0 of 12 minimum-E
   witnesses at l <= 12 visit {5, 7}).
@@ -86,7 +86,7 @@ status: proved
 tier: 0
 depends_on: [L297, L306]
 created: 2026-07-24T01:05:00Z
-updated: 2026-10-07T19:53:05Z
+updated: 2026-10-07T20:12:28Z
 ---
 
 # theory/wall/wallb/excursion/L314_diagonal_break
@@ -157,12 +157,14 @@ per-cell claim is made there. The minus floor statement is range-fenced:
 [[theory/wall/wallb/excursion/L324_post_break_floor_law/_index|L324]]'s (28, 59)
 census finds the minus excursion floor breaking first at l = 26
 (X_-(26) = 51 < 52), so the sign reads that outlive the range are the
-walk-level contrast B_1^-(r) = r and the fixed point x* = -c. The statement's
-"T_{-1} 2-cycle" names the full-extraction map U_{-1} (5 -> 7 -> 5); under the
-shortcut T_{-1} the same cycle reads 5 -> 7 -> 10 -> 5. This page resolves the
-named open of L272 negatively at c = +1; L272 and the minus baseline L284 are
-cited as context, not consumed. The mechanism's portability to anchors other than 1 is the open face
-recorded at
+walk-level contrast B_1^-(r) = r and the fixed point x* = -c. On 2026-10-07 the
+statement's {5, 7} clause was corrected from "T_{-1} 2-cycle" to "U_{-1}
+2-cycle": the setting reserves T for the shortcut map, under which the cycle
+reads 5 -> 7 -> 10 -> 5, while the full-extraction map gives U_{-1}(5) = 7 and
+U_{-1}(7) = 5 (the proof page's section 5; L272's q = 3 cycle inventory). This
+page resolves the named open of L272 negatively at c = +1; L272 and the minus
+baseline L284 are cited as context, not consumed. The mechanism's portability to
+anchors other than 1 is the open face recorded at
 [[research/wall/wallb/excursion/diagonal_break_l314/doors/mechanism_template/_index|doors/mechanism_template]].
 
 ## Roadmap

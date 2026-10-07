@@ -12,7 +12,7 @@ tags: []
 sources:
   - https://arxiv.org/abs/1909.03562
 created: 2026-07-23T23:05:00Z
-updated: 2026-10-07T19:38:34Z
+updated: 2026-10-07T20:09:34Z
 ---
 
 # theory/g2_divergence/b2/L437_tao_grade_boundary/_proof
@@ -276,11 +276,10 @@ inf_n s(T^n y) <= 2 C1 + 1 -- contradicting that every tail value
 exceeds 2 C1 + 1. So a >= 1. If 3^a < 2^p, Ax2 gives per period
 s(T^{t+p} x) <= (3^a/2^p) s(T^t x) + p C1 (3/2)^p (one step is
 s(Tx) <= m s(x) + C1 with branch factor m; composing p steps
-multiplies the factors to 3^a/2^p <= the running product's bound and
-inflates each additive C1 by at most (3/2)^p): a contraction with
-bounded additive term keeps the block-start sizes bounded,
-contradicting divergence. And 3^a = 2^p is impossible by parity. So
-3^a > 2^p.
+multiplies the factors to 3^a/2^p and inflates each additive C1 by
+at most (3/2)^p): a contraction with bounded additive term keeps
+the block-start sizes bounded, contradicting divergence. And
+3^a = 2^p is impossible by parity. So 3^a > 2^p.
 
 **Step 1 (log-many orbit points below N).** The orbit visits no
 point twice (a repeat forces the ORBIT eventually periodic, hence
@@ -358,8 +357,9 @@ deviation at (w~, N) is
 which exceeds any h(N) = o(log N) for N large: Tight(h, K) fails at
 depth k. For S* itself (u = (1), p = a = 1, w~ = 1^k): every ghost
 has V_k = 1^k (L34 (b)) and L435 (e) at m = 0 gives
-count_G(N) >= (17/10) log2 N - 6, while the N-part's tight CRT
-(L435 (a)) bounds its deviation by 3, so
+count_G(N) >= (17/10) log2 N - 6 for N >= 4 (for N <= 3 the right
+side is negative and the bound is trivial), while the N-part's tight
+CRT (L435 (a)) bounds its deviation by 3, so
 
     count(1^k, N) - N 2^(-k) >= count_G(N) - 3
                              >= (17/10) log2 N - 9.

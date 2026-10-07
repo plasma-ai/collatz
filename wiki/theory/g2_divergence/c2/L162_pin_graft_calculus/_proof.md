@@ -266,11 +266,14 @@ exponent. Lemma 2 gives every atom of X in the forest
 exponent <= log2(191/125) < 6118/10000 -- namely the steered witness
 M* of L89 ITSELF, unmodified: its root is a class-1 element of size
 907 <= A, and its cap clause holds for all x >= 1 with
-K = 893.9... < 907. No graft is needed: M_2's pin role in the
-Theorem is played by M_1's own root. The floor extends to every
-rational A >= 894: cap data in the sigma*-unfolding family is
-root-size-uniform, so re-seeding M* at root size A >= 894 > K keeps
-(C) and every other clause and puts the pinned element at size A.
+K < 907 (about 896.4 for L89's committed vector). No graft is
+needed: M_2's pin role in the Theorem is played by M_1's own root.
+The floor extends to every rational A >= 894: cap data in the
+sigma*-unfolding family is root-size-uniform, and a sharper
+certificate of the same Perron bound has cap constant
+K' = 3091250/3481 = 888.03..., so re-seeding M* at root size
+A >= 894 > K' keeps (C) and every other clause and puts the pinned
+element at size A.
 
 *Proof.* L89 (dependency): M* is an R1 element model of (i)-(vii) at
 level 2, eps = -1, root class 1, root size 907, with
@@ -278,18 +281,32 @@ N(x) <= K x/907 <= x for all x >= 1 at K = C0/(1 - 191/250)^2 and
 the exact comparison 907 >= K, and with counting exponent
 <= log2(191/125) (certified by the entrywise Perron inequality
 T v <= (191/250) v). Its root witnesses (vii''_{2,A}) for every
-A >= 907. For A in [894, 907): re-seed the same unfolding at root
-size A; the certificate is root-size-uniform, the exact comparison
-A >= 894 > 893.9... = K holds, and the root is a class-1 element of
-size A <= A. QED
+A >= 907. For A in [894, 907): the cap form of L89 section 2 holds
+for any positive v with T v <= lam v, with C0 = sum(v)/v_root. Take,
+indexed by class mod 9,
 
-**The band below the constant.** For A in [8, 894) the pin is
-satisfiable in-class -- L57's union-of-true-trees witnesses realize
-it down to the exact floor A = 3^2 - 1 = 8 -- but those witnesses
-carry NO exponent certificate (true backward trees have unknown
-counting exponent), so certified-exponent coverage stops at the cap
-constant. Closing the band -- a certified-exponent model with a
-class-1 element of size in [8, ~894) -- is the named open item behind
+    v = (3058, 100, 518, 1, 536, 151, 1, 230, 351).
+
+Under L89's T ((T v)_c = (1/2) v_{5c mod 9} plus (3/2) v_a for each
+available a with sigma*(a) = c), T v = (2333, 151/2, 395, 1/2, 409,
+115, 1/2, 351/2, 268), and (191/250) v = (2336.312, 76.4, 395.752,
+0.764, 409.504, 115.364, 0.764, 175.72, 268.164), so
+T v <= (191/250) v entrywise. With sum(v) = 4946 and v_1 = 100,
+K' = (4946/100)/(59/250)^2 = 3091250/3481 = 888.03... < 894.
+Re-seed the same unfolding at root size A; the cap form at s0 = A
+with this certificate gives N(x) <= K' x/A <= x for all x >= 1, since
+A >= 894 > K', and the root is a class-1 element of size A <= A. QED
+
+**The band below the constant.** For A in [1, 894) the pin is
+satisfiable in-class -- the true data of tree_{-1}(1) is a level-2
+model of the -1 axioms (L15 Step 1) whose element 1 lies in class 1,
+realizing it down to A = 1 (L57's floor A = 3^2 - 1 = 8 is a +1
+statement: its union witnesses are negation pullbacks,
+and class-seeing anchoring does not transport, per L16) -- but that
+witness carries NO exponent certificate (true backward trees have
+unknown counting exponent), so certified-exponent coverage stops at
+the cap constant. Closing the band -- a certified-exponent model with
+a class-1 element of size in [1, ~894) -- is the named open item behind
 [[research/g2_divergence/c2/pin_graft_calculus_l162/doors/close_the_subfloor_band/_index|the close-the-subfloor-band door]]; a proof that it
 CANNOT close would be a genuine mixed-axiom obstruction (the pin
 would cost exponent below the cap constant), which is

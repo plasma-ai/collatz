@@ -55,10 +55,10 @@ statement: |
   BR-K (FLOOR-CELL KILL): the corridor floor cell (17, 27) admits
   NO funded integral realizer -- floor = 2^28 - 28 = 268435428,
   D = 2^27 - 3^17 = 5077565, c_u = 2273747284, and the squeeze
-  fails with kill quotient floor * D // c_u = 599450 EXACT; the
-  forced word's fixed point c_u/D lies in (447, 448),
-  non-integral -- the only value scale at which a funded walker
-  of W*(17) could live, and it holds no integer. The same
+  fails with kill quotient floor * D // c_u = 599450 EXACT;
+  funding caps any walker of W*(17) at x_0 <= c_u/D, the forced
+  word's fixed point, which lies in (447, 448) -- far below the
+  cylinder floor 2^28 - 28. The same
   per-word test kills EVERY admissible word at the two
   subcritical multiplicity cells of L298's census: all 12 words
   at (22, 35) (min integer margin floor * D - c_u =
@@ -139,7 +139,7 @@ tier: 0
 depends_on:
   - L298
 created: 2026-07-24T02:10:00Z
-updated: 2026-10-07T19:30:10Z
+updated: 2026-10-07T20:10:15Z
 ---
 
 # theory/wall/wallb/d1/L307_schedule_cycle_bridge
@@ -236,7 +236,15 @@ beyond-fence cells. Second, the kill data are pinned as exact integers
 bounds: the evidence recomputes each from its pieces, and the
 corollary check is likewise recomputed from the census split plus the
 per-cell deaths plus the (19, 30) compares rather than asserted, so
-no check in the chain can pass vacuously.
+no check in the chain can pass vacuously. On 2026-10-07 the
+statement's BR-K reading of the fixed point was corrected from
+"c_u/D in (447, 448) -- the only value scale at which a funded walker
+of W*(17) could live, and it holds no integer" to "funding caps any
+walker of W*(17) at x_0 <= c_u/D, which lies in (447, 448) -- far below
+the cylinder floor 2^28 - 28", since funded walkers fill the integers
+up to 447 and the kill is the floor exceeding that cap (BR-P's funding
+inequality, _proof.md "BR-P" and "BR-K"); the same sentence in
+_proof.md "BR-K" was amended to match.
 
 ## Roadmap
 

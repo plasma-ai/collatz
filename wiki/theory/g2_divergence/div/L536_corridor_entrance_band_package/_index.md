@@ -48,8 +48,11 @@ statement: |
   corridor residual is the middle-band wedge
   {(gamma,w): gamma*(j,w) < gamma < 1+j^{3+eps}/2,
   w <= W_F(j)}.
-  (vi) LEMMA ST supplies the per-window dwell charge
-  g*(j)+1 ~ 0.664j+1 used by L565's primary charge route.
+  (vi) LEMMA ST: g*(j)+1 names Lemma ST's per-window dwell charge
+  as L565's statement names it; L565 gives it no value and records
+  Lemma ST's source-level statement as a dependency debt, the door
+  page does not name Lemma ST, and this package asserts neither a
+  value of g*(j)+1 nor Lemma ST.
   FENCES: delta, gamma*, W_F, g*, and the O(1) term are the
   package's named quantities carried at author-recorded standing;
   their omitted definitions and the n=1200 factor enumeration are
@@ -66,7 +69,7 @@ depends_on:
   - L325
   - L341
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T19:16:46Z
+updated: 2026-10-07T19:41:20Z
 ---
 
 # theory/g2_divergence/div/L536_corridor_entrance_band_package
@@ -115,7 +118,14 @@ statement, not a proof. Carried caveat: the bracket certification
 asserts its factor-enumeration complexity ("complexity == n+1") rather
 than proving it. On 2026-10-07 the statement's quotation of that caveat
 was corrected to the door page's exact text; its mathematics is
-unchanged.
+unchanged. On 2026-10-07 clause (vi) was also corrected from "Lemma ST
+supplies the per-window dwell charge \(g^*(j)+1\sim0.664j+1\) used by
+L565's primary charge route" to a naming clause that asserts neither a
+value of \(g^*(j)+1\) nor Lemma ST, since neither source supports
+either: the door page does not name Lemma ST, and L565's statement names
+\(g^*(j)+1\) as Lemma ST's charge without a value and its body lists
+Lemma ST's source-level statement as a dependency debt; the clause is
+weakened.
 The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no
@@ -138,8 +148,8 @@ Lemma ST, and L565 lists L536 only among its financing legs, which its
 re-scoped statement does not consume, and records the source-level
 statement and scope of Lemma ST as an explicit dependency debt. L565's
 statement names \(g^*(j)+1\) as Lemma ST's per-window dwell charge but
-gives it no value: the approximation \(\sim0.664j+1\) in clause (vi) is
-in neither source page (it matches \(j/h_\infty\) of clause (i), L341's
+gives it no value: the approximation \(\sim0.664j+1\) that clause (vi)
+carried before 2026-10-07 is in neither source page (it matches \(j/h_\infty\) of clause (i), L341's
 capacity-crossing erratum 0.6642j).
 
 ## Roadmap

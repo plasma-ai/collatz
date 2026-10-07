@@ -22,7 +22,7 @@ statement: |
   supremum 2^{m-1}.
   (b) COUNTING-FINAL LAW.  N_tau(Y)<=2Y^{log_3 2}; the exponent is
   the repeller dimension and the law strictly sharpens the mirror
-  calculus's LD slack tails, filed as clause (d) of
+  calculus's LD slack tails, filed as clauses (d) and (g) of
   [[theory/wall/wallk/L563_mirror_calculus_package/_index|L563]].
   Numerically, 0.6309<log_3 2<0.631.
   (c) PRICING.  The pointwise gap is measured from five directions:
@@ -32,7 +32,8 @@ statement: |
   completion route included in the closure ledger.  The Fourier,
   moment, and completion detours are quantitatively closed: this
   aggregate calculus cannot reach pointwise minima.  The fundable
-  residual is the coset-segment family named by L568.
+  residual is a lower bound on the windowed coset minima of L568's
+  conditional reduction.
   (d) POINTWISE FENCE.  Nothing in (a)--(c) bounds a pointwise or
   windowed minimum.  The pointwise strata floors were refuted as
   worded and are not adopted here (their repaired wording, at
@@ -45,7 +46,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T16:43:57Z
+updated: 2026-10-07T19:41:22Z
 ---
 
 # theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing
@@ -110,7 +111,13 @@ there is no verification record to update because the claim has had no
 independent verification.  Corrected 2026-10-07: the prose no longer presents
 L567 and L568 as quoting the aggregate, since their re-scoped statements do
 not; the statement's coset-segment family "named by L568" is not named on the
-re-scoped L568 and is left for adjudication.
+re-scoped L568.  On 2026-10-07 the statement's clause (c) residual was corrected
+from "the coset-segment family named by L568" to a lower bound on the windowed
+coset minima of L568's conditional reduction, the object L568's statement and
+its "What this claim does NOT assert" leave missing.  On 2026-10-07 the
+statement's clause (b) locator was corrected from "clause (d) of L563" to
+clauses (d) and (g) of L563, the LD and LD-X slack tails that item (2) of the
+kernel-program door cites as L563(d)/(g).
 
 **How to verify.** First check quotation fidelity against item (2) of the
 [[research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program/_index|kernel K program door]]:

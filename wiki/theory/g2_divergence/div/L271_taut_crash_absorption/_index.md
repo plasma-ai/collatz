@@ -7,8 +7,8 @@ desc: |
   anti-aligned across signs; absorption at c = +1 under a certified
   basin bound V (2^32 and 2^40 machine-certified); contrapositive
   slack floor 3n+1 > V*2^D on basin-avoiding orbits; absorption FALSE
-  at c = -1 for every V >= 5 (witness 7 -> 5), V_- = 3 maximal.
-  Proved; map: T_c.
+  at c = -1 for every V >= 5 (witness 7 -> 5), V_- = 3 maximal
+  among odd bounds. Proved; map: T_c.
 tags: []
 sources: []
 id: L271
@@ -37,12 +37,13 @@ statement: |
   verbatim at c = -1; part (ii) is FALSE at c = -1 for every
   V >= 5 -- the depth-2 taut visitor n = 7 has crash image 5, and
   {5, 7} is a T_{-1}-cycle, so 5 never reaches 1 -- while V_- = 3 is
-  a certified basin bound at c = -1 and is maximal.
+  a certified basin bound at c = -1, maximal among odd bounds (every
+  V >= 5 fails).
 status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-10-07T19:37:53Z
+updated: 2026-10-07T20:08:40Z
 ---
 
 # theory/g2_divergence/div/L271_taut_crash_absorption
@@ -112,9 +113,9 @@ records as machine-certified are:
   the 2^40 run's ledger peak is 400558740821250122033728 at
   n = 871673828443 (the script recomputes the two peaks, not their
   maximality).
-- c = -1: V_- = 3, certified AND maximal -- the same sweep engine
-  run to 2^24 fails descent exactly at n = 5 and n = 17 (the
-  twin-cycle and 17-cycle minima), so every V >= 5 is
+- c = -1: V_- = 3, certified AND maximal among odd bounds -- the
+  same sweep engine run to 2^24 fails descent exactly at n = 5 and
+  n = 17 (the twin-cycle and 17-cycle minima), so every V >= 5 is
   uncertifiable; `evidence/main.py` re-certifies V_- = 3 directly.
 
 External verification records (~2^71, literature) are cited as
@@ -191,7 +192,11 @@ the twin falsifier that keeps each row honest]].
 [_proof.md](_proof.md). The
 statement is parametric in V throughout -- nothing is claimed past
 the certified watermarks quoted above, and the c = -1 parameter
-V_- = 3 keeps the statement sign-honest.
+V_- = 3 keeps the statement sign-honest. On 2026-10-07 the
+statement's clause (iv) was corrected from "V_- = 3 ... is maximal"
+to "V_- = 3 ... maximal among odd bounds (every V >= 5 fails)",
+since V = 4 certifies the same odd set {1, 3} under the card's own
+definition ([_proof.md](_proof.md), Part (iv)).
 
 The claim is recorded by its author (tier 0). This card describes a
 fresh-context refutation review that ran a clause-by-clause silent-drift hunt

@@ -50,8 +50,9 @@ statement: |
   m demands v_p >= theta m > 0, an integer, hence p | c_w)
   d(V_theta(m)) <= 1/2 and d(E at depth m) >= 1/2 at EVERY depth
   m >= 1, ATTAINED at m = 1 (V(1) = the even numbers). No schedule
-  of (p, theta, m) makes the exceptional set density 0; the
-  exclusion-ledger robustness then reasserts on the complement.
+  of (p, theta, m) makes the exceptional set density 0, so the
+  candidate never reaches the density-0 coordinate where
+  L204(ii)-(iii) speak; no exclusion-ledger figure enters the kill.
   The kill needs no census and no asymptotics: one pairing, all
   depths. Machine coverage: the frozen legs this verdict was first
   audited under exercised 8 of the 18 configs
@@ -116,7 +117,7 @@ tier: 0
 depends_on:
   - L204
 created: 2026-07-24T03:35:00Z
-updated: 2026-10-07T19:20:48Z
+updated: 2026-10-07T19:40:28Z
 ---
 
 # theory/wall/wallb/d4_d5/L303_valuation_windows
@@ -268,13 +269,17 @@ L167 kill of record is never displaced and no exclusion-ledger figure
 enters this row's kill. The sentence is not load-bearing -- the proof
 states "This is the whole kill" before it -- so the row's verdict is
 unchanged and the correction is a strict narrowing of displayed prose. It
-is recorded here rather than applied: the sentence sits in the row's
+was first recorded here rather than applied: the sentence sits in the row's
 statement span, narrowing it is a statement-surface repair, and a citation
-to an id always denotes one fixed statement -- this standing ruling records
-the correction and performs no statement edit. The significance paragraph,
-which sits outside the statement span, carries the accurate relation, and
-since 2026-10-07 its citation of L249 names that row's refutation and the
-surviving successor L571.
+to an id always denotes one fixed statement. On 2026-10-07 the statement's
+clause (ii) closing sentence was corrected from "the exclusion-ledger
+robustness then reasserts on the complement" to "the candidate never
+reaches the density-0 coordinate where L204(ii)-(iii) speak; no
+exclusion-ledger figure enters the kill", per the L204 statement's clause
+(ii) no-AP-tail hypothesis; the proof paragraph's "applies verbatim" is
+unchanged. The significance paragraph, which sits outside the statement
+span, carries the accurate relation, and since 2026-10-07 its citation of
+L249 names that row's refutation and the surviving successor L571.
 
 ## Roadmap
 

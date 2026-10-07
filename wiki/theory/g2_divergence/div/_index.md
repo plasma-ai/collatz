@@ -37,8 +37,8 @@ crash images the AP kappa_D + 6Z with kappa_D literally in {1,5},
 anti-aligned across signs; absorption at c = +1 under a certified
 basin bound V (2^32 and 2^40 machine-certified); contrapositive
 slack floor 3n+1 > V*2^D on basin-avoiding orbits; absorption FALSE
-at c = -1 for every V >= 5 (witness 7 -> 5), V_- = 3 maximal.
-Proved; map: T_c.
+at c = -1 for every V >= 5 (witness 7 -> 5), V_- = 3 maximal
+among odd bounds. Proved; map: T_c.
 
 [[theory/g2_divergence/div/L278_welded_lp_feasibility_verdict/_index|L278_welded_lp_feasibility_verdict/]]: L278 (E5 verdict on the welded divergence LP family, terminal):
 all 28 registered c=+1 occupation LPs over renewal blocks are

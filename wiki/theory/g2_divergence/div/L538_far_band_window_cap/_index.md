@@ -21,11 +21,14 @@ statement: |
   j >= 1279; and (iii) an analytic per-level law
   ~2^{0.9502j} beyond the exact-certificate range.
   This was the second financing leg of L565's superseded
-  statement. With Lemma ST's g*(j)+1 ~ 0.664j+1 charge and the
-  displayed comparison
+  statement. That route, with Lemma ST's g*(j)+1 ~ 0.664j+1 charge
+  and the displayed comparison
   Theta_eps(j) ~ 0.6637j > r(j)+1 ~ 0.6309j+1 for j >= 40,
-  every beyond-Theta_eps non-dipping window routes through this
-  far-band cap in the primary charge route.
+  routed every beyond-Theta_eps non-dipping window through this
+  far-band cap in the primary charge route; the routing holds only
+  if the exact functions satisfy Theta_eps(j) > r(j)+1 for
+  j >= 40 and Lemma ST, stated for crossing windows, covers the
+  windows charged (L565's defect record, G3 and G4).
   FENCES: r(j) is the cap's far-band threshold, carried at
   author-recorded standing with its displayed asymptotic
   r(j)+1 ~ 0.6309j+1; its exact definition is not filed in this
@@ -44,7 +47,7 @@ depends_on:
   - L341
   - L536
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T19:47:45Z
+updated: 2026-10-07T20:11:29Z
 ---
 
 # theory/g2_divergence/div/L538_far_band_window_cap
@@ -100,7 +103,12 @@ there is no verification record to update because the claim has had no
 independent verification. On 2026-10-07 the statement's consumer gloss
 "This is L565's second financing leg" was corrected to name L565's superseded
 statement, since L565's re-scoped statement consumes none of the financing
-legs; the statement's mathematics is unchanged.
+legs; the statement's mathematics is unchanged. On 2026-10-07 the
+statement's routing sentence was corrected from "every
+beyond-Theta_eps non-dipping window routes through this far-band
+cap" to the superseded route's routing, conditional on the exact
+comparison Theta_eps(j) > r(j)+1 for j >= 40 and on Lemma ST's
+crossing-window scope (L565's defect record, G3 and G4).
 
 **How to verify.** Read clause (iii)'s shape against the “Recorded
 frontier” paragraph of

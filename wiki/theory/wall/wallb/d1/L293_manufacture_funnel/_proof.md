@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:10:00Z
-updated: 2026-10-07T19:38:23Z
+updated: 2026-10-07T20:09:34Z
 ---
 
 # theory/wall/wallb/d1/L293_manufacture_funnel/_proof
@@ -127,7 +127,7 @@ ones and is terminated by a zero of the factor or the factor's end,
 so ones <= S (zeros + 1) = S (ell - ones + 1), i.e.
 (S + 1) ones <= S (ell + 1). Then
 excess = ones - alpha ell <= S(ell + 1)/(S + 1) - alpha ell
-= S + ell (S - (S+1) alpha)/(S + 1) <= S whenever
+= S/(S + 1) + ell (S - (S+1) alpha)/(S + 1) <= S whenever
 alpha >= S/(S + 1). Contrapositive: for S <= alpha/(1 - alpha),
 every excess-S factor contains a run of length > S. At
 alpha = 53/100 the threshold alpha/(1 - alpha) = 53/47 lies in

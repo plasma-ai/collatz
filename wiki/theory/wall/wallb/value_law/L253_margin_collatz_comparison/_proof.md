@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:15:58Z
-updated: 2026-10-07T19:34:02Z
+updated: 2026-10-07T20:09:41Z
 ---
 
 # Proof of L253 (margin-Collatz lemma + three-way comparison)
@@ -42,18 +42,24 @@ part of the display: 2^e = q + c pins e.
 anchor 1 to the pole, read as an exponent.
 
 **Append law.** Let v_0 -> ... -> v_r = 1 be realized with word W,
-letter sum E, and constant rho, so q^r v_0 = 2^E - c rho. Append any
-letter a at the anchor end: the extended chain passes v_r = 1 and
-continues one step with letter a; it is realized iff the letter-a
-backward preimage of the new endpoint is the old one, and in the
-self-loop case a = s it always is. The extended word has r' = r + 1,
-E' = E + a, and its own margin identity q^{r+1} v_0 = 2^{E+a} -
-c rho'. Subtracting q times the original identity:
+letter sum E, and constant rho, so q^r v_0 = 2^E - c rho. Composing
+the steps v_{i+1} 2^{e_i} = q v_i + c gives the closed form
+rho = sum_{i<r} q^{r-1-i} 2^{E_i}, E_i = e_0 + ... + e_{i-1}, which
+never reads the last letter. Append any letter a at the anchor end.
+If the extended word W a (r' = r + 1, E' = E + a) is realized at
+all, from some start v_0' with q^{r+1} v_0' = 2^{E+a} - c rho', its
+constant reads every letter of W and not a:
 
-    rho' = c (2^{E+a} - q 2^E) + q rho = q rho + c (2^a - q) 2^E.
+    rho' = sum_{i<=r} q^{r-i} 2^{E_i} = q rho + 2^E.
 
-For the self-loop letter a = s, 2^s = q + c gives c (2^s - q) =
-c * c = 1, hence
+The letter a enters only through realization and the start v_0'
+(at (3, +1) the word (2) extends with a = 8 from v_0' = 113, and
+with a = 4 or 6 not at all). For the self-loop letter a = s the
+extended chain v_0 -> ... -> v_r = 1 -> 1 is realized, since the
+letter-s backward preimage of 1 is (2^s - c)/q = 1; its margin
+identity is q^{r+1} v_0 = 2^{E+s} - c rho', and subtracting q times
+the original identity gives rho' = q rho + c (2^s - q) 2^E, where
+2^s = q + c gives c (2^s - q) = c * c = 1, hence
 
     rho' = q rho + 2^E,  v_0' = v_0.
 

@@ -73,9 +73,10 @@ statement: |
   the stretch, each contains an event of size > S, and on stretches
   where pd depths stay <= C each advances at most
   P_C := m_B + floor(3C/2) + 1 steps: N_{>S}(M) >= floor(M / P_C).
-  RL3a kills every infinite capped divergent tail, so the capped
-  regime is finite there — the UNCONDITIONAL reading of DL2 is the
-  disjunction (iii): events recur cofinally and every long gap is
+  Whether a divergent tail can keep pd depths <= C forever is open
+  (an H2-type tail of L304; RL3a kills (alpha, D)-upper-capped
+  words only, and a pd-depth cap is not such a word cap) — the
+  UNCONDITIONAL reading of DL2 is the disjunction (iii): events recur cofinally and every long gap is
   closed by a settlement point whose depth prices the gap. THE
   HONEST CONTRAPOSITIVE: on any divergent tail, EITHER the explicit
   event recurrence holds at every (S, alpha) with the B-explicit
@@ -100,7 +101,8 @@ statement: |
   the unconditional statement is the disjunction (iii) plus the
   dichotomy; (2) no claim that any divergent orbit has bounded (or
   unbounded) dips; (3) no unrealizability claim; (4) DL2c's floor is
-  coarse and its capped regime is finite on divergent tails; (5) the
+  coarse, and its capped regime is not claimed finite on divergent
+  tails; (5) the
   in-vivo battery is convergent prefixes plus engineered members (no
   divergent orbit exists to sample); the machine legs verify the
   proof-form guarantees and the free face datum-wise under the
@@ -112,7 +114,7 @@ status: proved
 tier: 0
 depends_on: [L265, L266]
 created: 2026-07-24T02:00:00Z
-updated: 2026-10-07T19:50:04Z
+updated: 2026-10-07T20:11:38Z
 ---
 
 # theory/wall/wallb/d1/L291_dip_ledger
@@ -230,7 +232,16 @@ self-contained per the area's evidence law. The open face is a door:
 the dip dichotomy — bounded versus unbounded dip profiles, both sides
 open, the named head that
 [[theory/wall/wallb/d1/L292_three_roads/_index|L292]]'s trichotomy
-works pointwise.
+works pointwise. On 2026-10-07 the statement's DL2c sentence was corrected
+from "RL3a kills every infinite capped divergent tail, so the capped regime is
+finite there" to "whether a divergent tail can keep pd depths <= C forever is
+open", and WHAT IS NOT CLAIMED (4) from "its capped regime is finite on
+divergent tails" to "its capped regime is not claimed finite": L265's RL3a
+kills (alpha, D)-upper-capped words below the wall, a pd-depth cap gives only
+a run cap, and L304 (ii)-(iii) leave the bounded-depth H2 horn open, with
+BL4's (1,1,0)^R family at pd depths <= 2 and density 2/3. On 2026-10-07 the
+proof's "Consistency with RL3a" paragraph was repaired to match, dropping
+that inference.
 
 ## Roadmap
 

@@ -23,8 +23,8 @@ statement: |
   rigidity) For every d, every word V of length A with k ones, and
   every integer n with n != x_d(V): writing ell = ell(W(n),
   V^infinity) and D = Delta(V) n - d C(V) (a nonzero integer),
-  2^ell <= |D| = |Delta(V)| |n - x_d(V)|_infinity-scaled exactly:
-  2^ell divides D, so 2^ell <= |D|. (R1, window rigidity) If n and
+  2^ell <= |D| = |Delta(V)| |n - x_d(V)|: 2^ell divides D, so
+  2^ell <= |D|. (R1, window rigidity) If n and
   the rational/2-adic value x_d(V) both lie in a window (X_0,
   x_max) of positive reals and ell >= log2(|Delta(V)| x_max), then
   D = 0: n = x_d(V) is an integer branch fixed point and its orbit
@@ -54,7 +54,7 @@ tier: 0
 depends_on:
   - L219
 created: 2026-07-23T23:00:00Z
-updated: 2026-10-07T19:52:53Z
+updated: 2026-10-07T20:11:58Z
 ---
 
 # theory/wall/adelic/L221_deep_agreement_rigidity
@@ -214,6 +214,9 @@ the corner enclosure re-derived from scratch in exact rationals
 (2^26 < Lambda(q') x_max(92) < 2^27); the LTE leg v2(3^{q'} - 1) =
 7 by the ruler identity verified exhaustively below 400 and applied
 at v2(q') = 5; and the R2 drift-count bound checked on wedge cells.
+On 2026-10-07 the statement's R clause was corrected from the
+garbled "|n - x_d(V)|_infinity-scaled exactly" to the plain
+"|n - x_d(V)|", the identity the proof's R section proves.
 
 ## Roadmap
 

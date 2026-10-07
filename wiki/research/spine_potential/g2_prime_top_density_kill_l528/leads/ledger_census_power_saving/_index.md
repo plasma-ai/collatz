@@ -4,7 +4,7 @@ desc: |
   Lead: the per-window census upgrades the FORCED convergent ledger
   from exponent 1 to a power saving, sum (2^{N_j}/3^{D_j})^s < infinity
   for every s > 138/139 (sharp Chernoff exponent) on every divergent
-  positive T-orbit, carried by MASTER (L10 and L115, tier 1) and FLOOR
+  positive T-orbit, carried by MASTER (L10, tier 1, and L115, tier 0) and FLOOR
   (tier 0) only, no L647 bank consumed; no band-lock at any
   c < 139/138. Consequence: sum_j j R_j 2^{-j} <= 3.43e8 absolutely,
   L565's CONCLUSION with no L565 hypothesis. Tier 0; c = 2 survives,
@@ -14,7 +14,7 @@ sources: []
 research_state: blocked
 review_status: needs_update
 created: 2026-07-31T22:19:49Z
-updated: 2026-09-17T20:07:56Z
+updated: 2026-10-07T20:54:52Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving
@@ -73,7 +73,7 @@ The chain consumes only proved ledger rows plus the dossier instantiation:
   vocabulary via
   [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]](a′) and
   [[theory/models_computation/L115_bounded_excess_fragments/_index|L115]](i),
-  both tier 1;
+  tier 1 and tier 0 respectively;
 - the **deposit recursion** `c_{j+1} = 3^{d_{j+1}}c_j + 2^{N_j}(3^{d_{j+1}}−2^{d_{j+1}})`
   — L647's CONVENTIONS, definitional;
 - **FLOOR** — [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], tier 0;

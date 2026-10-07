@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:35:00Z
-updated: 2026-10-07T19:48:49Z
+updated: 2026-10-07T20:11:29Z
 ---
 
 # theory/g2_divergence/c2/L57_quantified_anchor_barrier/_proof
@@ -347,13 +347,15 @@ does not escape derivability barriers altogether: the synthetic
 shunt-ray model of L88 (sibling claim, this area) satisfies
 (vii''_{1,A}) for every A >= 8 (its spine root has class 1 and size
 8) while its total count is Theta((log x)^2). The floor at k = 1 is
-3 - 1 = 2, so thresholds A in [2, 8) are not witnessed by anything
-in this corpus; for A >= 8 the caveat stands unconditionally. Hence
+3 - 1 = 2, so thresholds A in [2, 8) are covered by Theorem 2's
+co-x^delta witness but have no polylog-count witness in this
+corpus; for A >= 8 the caveat stands unconditionally. Hence
 the missing ingredient that value-pinning points at is either a
 below-8 level-1 anchor or a k >= 2 (or cross-level) phenomenon;
 smallness plus the class of 1 at level 1 with A >= 8 is provably
-not it. Whether the below-floor question at k = 1 (A < 2, and the
-band [2, 8)) admits synthetic witnesses is OPEN -- no rescaling of
+not it. Whether the below-floor question at k = 1 (A < 2), and the
+band [2, 8) at polylog-count grade, admit synthetic witnesses is
+OPEN -- no rescaling of
 the shunt-ray construction settles it (the eps = -1 rescale is
 impossible by the Lemma 8 mechanism; an eps = +1 rescale with root
 size below 2 is unproved).

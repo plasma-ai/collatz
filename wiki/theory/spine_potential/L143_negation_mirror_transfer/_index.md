@@ -8,7 +8,8 @@ desc: |
   would certify 3n-1 descent on Z_{>=1}, refuted by the realized
   3n-1 cycle {5, 7, 10}. Kills b-blind (word-only) certificates
   outright and forces every candidate to spend a mu-breaking
-  check. Proved; map: Syr, 3n-1 falsifier in-statement.
+  check. Proved; map: shortcut T_{a,b}, 3n-1 falsifier
+  in-statement.
 tags: []
 sources: []
 id: L143
@@ -57,13 +58,13 @@ statement: |
   word alone, reading only the word and word-derived counts to
   fixed finite depth).
   COROLLARY 2: a valid descent certificate over ING, if one
-  exists, carries at least one check moved by mu. [map: Syr;
-  3n-1 falsifier in-statement]
+  exists, carries at least one check moved by mu. [map: shortcut
+  T_{a,b}; 3n-1 falsifier in-statement]
 status: proved
 tier: 0
 depends_on: [L24, L38]
 created: 2026-07-23T13:30:00Z
-updated: 2026-10-07T19:38:23Z
+updated: 2026-10-07T20:08:40Z
 ---
 
 # theory/spine_potential/L143_negation_mirror_transfer
@@ -176,7 +177,11 @@ range the assembly lemma proves,
 the b-blind letter carries its fixed-finite-depth reading scope, the
 evidence's conjugacy leg determines each affine branch from two
 points rather than restating coefficients, and its b-reading control
-reads the step-data sign as a genuine dialect sentence. No Lean
+reads the step-data sign as a genuine dialect sentence. On 2026-10-07
+the statement's map tag was corrected from "[map: Syr; ...]" to
+"[map: shortcut T_{a,b}; ...]", with the desc to match: the statement
+fixes the shortcut (T-form) maps T_{a,b} and the Conventions read
+T-form parity words throughout, not the Syracuse map. No Lean
 declaration exists for this claim in this tree.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter

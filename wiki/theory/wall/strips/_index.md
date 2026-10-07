@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:26:20Z
 ---
 
 # theory/wall/strips
@@ -19,9 +19,10 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/strips/L320_pinch_width_classification/_index|L320_pinch_width_classification/]]: L320 (width classification of the pinch language): via the exact
 gamma-reduction, the strip word language stratifies by width = 2B:
-branching iff width >= log2(3); below log2(3) FINITE for every
-phase; at log2(3) exactly the mechanical/Sturmian stratum; above,
-every position extends forever with entropy
+branching iff width > log2(3) (at log2(3) only at countably many
+phases); below log2(3) FINITE for every phase; at log2(3) exactly
+the mechanical/Sturmian stratum; above, every position extends
+forever with entropy
 h(B) >= (2B - log2(3))/log2(3) for rational B in (log2(3)/2, 1].
 Sign-blind by design; no kill on either sign by itself. Proved;
 map: the signed shortcut twins T_s.

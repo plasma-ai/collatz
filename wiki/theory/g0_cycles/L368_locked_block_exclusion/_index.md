@@ -34,17 +34,18 @@ statement: |
   (locked, with its unique attracting cycle) or FREE (cycle-free).
   (vi) Twin rigidity: the only in-block cycles of the 3n-1 twin are
   {1} in B_0 and {5, 7} in B_2, at determinant -1. (vii) Lock
-  frontier of record: j = 18 (q = 1,568,444), j = 20 (q =
-  3,894,297), j = 23 (q = 1,867,829) at exact-integer grade (the
-  grade certifies the cycle half; death is interval grade), j = 24
-  at interval grade (q = 72,788,200; zero letter mismatches), j =
-  25 an honest negative (no backchain death within 2.5e8 steps);
-  j = 21/22 exact upgrades are not credited. [map: Syr]
+  frontier of record: j = 17 (q = 314,323), j = 18 (q =
+  1,568,444), j = 19 (q = 739,597), j = 20 (q = 3,894,297), j = 23
+  (q = 1,867,829) at exact-integer grade (the grade certifies the
+  cycle half; death is interval grade), j = 24 at interval grade
+  (q = 72,788,200; zero letter mismatches), j = 25 an honest
+  negative (no backchain death within 2.5e8 steps); j = 21/22
+  exact upgrades are not credited. [map: Syr]
 status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T20:20:00Z
-updated: 2026-10-07T19:34:24Z
+updated: 2026-10-07T20:08:47Z
 ---
 
 # theory/g0_cycles/L368_locked_block_exclusion
@@ -134,8 +135,12 @@ D positive, the letter sum, and in-blockness with matching letters at x_0 and
 sixteen sampled rotations; no step-by-step closure). Author-recorded (tier 0):
 no independent verification record (paths, date, scope, verdict) is retained
 under `evidence/verify/`; the standing rests on the proof and evidence named
-here. Statement item (vii) lists only j = 18, 20, 23 among the exact-grade
-locks; the record also holds j = 17 and 19 at exact grade (noted 2026-10-07).
+here. On 2026-10-07 the statement's item (vii) was corrected from exact-grade
+locks j = 18, 20, 23 to j = 17, 18, 19, 20, 23, adding j = 17 (q = 314,323) and
+j = 19 (q = 739,597) per [_proof.md](_proof.md) sec 12 and the evidence's
+FRONTIER table. On 2026-10-07 the proof's sec 4(d) was corrected to read that
+l divides 3^{q-2} 2^{E_0 + 1} = 2 * 3^{q-2} (step (c) at k = 0) in place of
+3^{q-2} 2^{E_1 + 1}; the conclusion l in {2, 3} is unchanged.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the exclusion front: the unconditional,

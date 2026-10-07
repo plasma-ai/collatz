@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T12:05:00Z
-updated: 2026-10-07T19:50:51Z
+updated: 2026-10-07T20:13:12Z
 ---
 
 # theory/g1_tower/L602_quasi_affine_reach_package/derivation
@@ -61,9 +61,10 @@ An independent adversarial verification recorded on the
 (roadmap, "Outstanding repairs") graded five of its surfaces
 refuted-as-stated, and three bear on this package (disclosed
 2026-10-07): the clearance form `Q = sigma*(s) n + tau*(s)` of item 2
-and Lemma C drops L577(B)'s floor at 0 and is false when
+and Lemma C dropped L577(B)'s floor at 0 and was false when
 `sigma*(s) < 0` (period one, `(a,c,b,e) = (1,2,1,1)`:
-`Q_i = max(0, 4 - i)` against `sigma*(0) = -1`), which leaves R.2's
+`Q_i = max(0, 4 - i)` against `sigma*(0) = -1`), and was corrected on
+2026-10-07 to `Q = max(0, sigma*(s) n + tau*(s))`, which leaves R.2's
 `sigma*(s) <= 0` branch untouched; `evidence/main.py` passes even when
 the census numbers of item 6 are corrupted, so its exit 0 does not
 gate them; and the drivers check Lemmas B-C only at late anchors, not
@@ -96,7 +97,7 @@ at every anchor of the 407 schedules.
    - **score normal form** `B_{Kn+s} = -M n^2 + L_s n + kappa_s` (proved);
    - **eventually-pd residues**: lexicographic conditions on `(L, kappa)`
      (candidate proof);
-   - **clearance** `Q = sigma*(s) n + tau*(s)`
+   - **clearance** `Q = max(0, sigma*(s) n + tau*(s))`
      with `sigma*(s) = 2 p_s + max( max_{s'>s} psi_{s'}, max_{s'} psi_{s'} - 2M )`
      (candidate proof);
    - **DIV\*** iff `3^A > 2^{A+C}` (both directions; the negative direction via

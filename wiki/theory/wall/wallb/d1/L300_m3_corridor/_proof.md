@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:00:00Z
-updated: 2026-07-24T02:00:00Z
+updated: 2026-10-07T20:12:58Z
 ---
 
 # Proof of L300 (the corridor at M = 3)
@@ -46,8 +46,10 @@ residue, at its own O's admissibility edge. (The M = 2 floor
 are ramp-tight.)
 
 **(c) The O-floor.** Fix O <= 8. At N = ceil((4O + 6)/3), the
-minimal N the ramp admits for this O, funding fails (exact compare,
-eight cells). Deadness propagates upward in N: 41^O 2^N > 124^O
+minimal N the ramp admits for this O when O != 1, funding fails
+(exact compare, eight cells). At O = 1 the exceptional N = 3
+(O_max(3) = 1) is smaller still; the cell (1, 3) is dead by (a),
+41 * 2^3 = 328 > 124. Deadness propagates upward in N: 41^O 2^N > 124^O
 only strengthens as N grows with O fixed. So no cell with O <= 8 is
 alive at any N, and O >= 9 is forced. With (a) this gives
 (O, N) >= (9, 14) coordinatewise.

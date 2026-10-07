@@ -23,10 +23,12 @@ statement: |
   explicit minimal complete DFA A_k with L(A_k) = enc(D_k) is
   constructed from an independent implementation of the parity-prefix
   algebra, with two structurally different constructions (threshold
-  fold and event union) machine-checked language-equivalent, an
-  exhaustive characterization identity per k, and minimal sizes at
-  even k equal to all nine values of the corpus-internal DP table:
-  5, 7, 10, 25, 38, 75, 118, 352, 645 at k = 2, 4, ..., 18. (ii) The
+  fold and event union) machine-checked language-equivalent at
+  k <= 14 (at k = 15..18 the fold-side legs alone), a
+  characterization identity checked exhaustively on finite bands,
+  and minimal sizes at even k equal to all nine values of the
+  corpus-internal DP table: 5, 7, 10, 25, 38, 75, 118, 352, 645 at
+  k = 2, 4, ..., 18. (ii) The
   same artifacts for (3, -1) and (5, +1) for every fixed k <= 12.
   (iii) Per-class descent trichotomy, both signs, proved for all odd
   m >= 3 and b = +-1: on the class of a length-j parity prefix p with
@@ -46,7 +48,7 @@ tier: 0
 depends_on:
   - L20
 created: 2026-07-23T17:40:00Z
-updated: 2026-10-07T19:49:02Z
+updated: 2026-10-07T20:11:58Z
 ---
 
 # theory/models_computation/L129_dk_machine_rederivation
@@ -179,8 +181,11 @@ door; the algebra-free anchoring gap beyond small k is the open
 door. On 2026-10-07 the dual-construction range at (3, +1) in the desc,
 Standing and proof was corrected from k <= 18 to k <= 14 against
 `evidence/main.py`, the L20 locator from step 2 to Steps 1-2, and the
-Promotion rider's DP table to L20's even-k minimal-size table; the statement's
-clause (i) still reads k <= 18 for the equivalence. No Lean declaration exists
+Promotion rider's DP table to L20's even-k minimal-size table. On 2026-10-07
+the statement's clause (i) was corrected from equivalence at every k <= 18 and
+an exhaustive characterization identity per k to equivalence at k <= 14 (the
+fold-side legs alone at k = 15..18) and an identity exhaustive on finite bands,
+against `evidence/main.py` (`check_rig` and `main`). No Lean declaration exists
 for this claim in this tree.
 
 ## Roadmap

@@ -1,12 +1,12 @@
 ---
 name: theory/g2_divergence/L542_bounded_depth_occupancy_split
 desc: |
-  L542 (the bounded-depth occupancy split): a distinct-values orbit
-  with v_2(x+1)<=B occupies block B_j in at most the
-  (B+1)-bonacci word count F_B(j+1), hence has reciprocal mass
-  below 2^{B+3}-6; depth one is killed outright, and the remaining
-  SAT branch splits between this thin stratum and DRS. Map: T /
-  Syracuse odd points.
+  L542 (the bounded-depth occupancy split): proves the exact
+  (B+1)-bonacci mass identity sum_j F_B(j+1)2^{-j}=2^{B+3}-6 and
+  kills depth one outright; the quoted cap of F_B(j+1) odd points
+  per block B_j for a distinct-values orbit with v_2(x+1)<=B, its
+  reciprocal-mass bound below 2^{B+3}-6, and the SAT thin/DRS
+  split stay open here. Map: T / Syracuse odd points.
 tags: []
 sources: []
 id: L542
@@ -18,19 +18,23 @@ statement: |
   no run 1^{B+1}; equivalently F_B(0)=1, F_B(n)=2^n for
   1<=n<=B, and
   F_B(n)=sum_{r=1}^{B+1}F_B(n-r) for n>=B+1.  Thus F_B is the
-  (B+1)-bonacci word count.  The bounded-depth occupancy theorem,
-  quoted here at author-recorded standing, gives: (a) for every
-  positive T-orbit with
-  pairwise distinct odd points and t(x_i)<=B for every i, the orbit
-  occupies B_j in at most F_B(j+1) odd points, for every j>=0;
-  (b) consequently its reciprocal odd-point mass satisfies
-  sum_{i>=0}1/x_i < 2^{B+3}-6, with the constant exact through
-  sum_{j>=0}F_B(j+1)2^{-j}=2^{B+3}-6; (c) the case B=1 admits no
-  divergent orbit, since t(x)=1 implies x==1 (mod 4) and the next
-  odd point is strictly below x for x>1; and (d) on L566's SAT
-  branch the remaining occupancy alternative is
-  (B+1)-bonacci-thin occupation versus the recorded deep-run spray
-  stratum DRS, whose price(DRS) gap remains open.
+  (B+1)-bonacci word count.  Then, for every B>=1,
+  sum_{j>=0}F_B(j+1)2^{-j}=2^{B+3}-6 exactly; and (c) the depth
+  ceiling B=1 admits no divergent orbit: no positive T-orbit with
+  t(x_i)<=1 for every i diverges, since t(x)=1 implies x==1
+  (mod 4) and the next odd point is strictly below x for x>1.
+  OPEN (not proved in this tree): the bounded-depth occupancy
+  theorem, quoted here at author-recorded standing, which asserts
+  (a) for every positive T-orbit with pairwise distinct odd points
+  and t(x_i)<=B for every i, the orbit occupies B_j in at most
+  F_B(j+1) odd points, for every j>=0; (b) consequently its
+  reciprocal odd-point mass satisfies sum_{i>=0}1/x_i < 2^{B+3}-6,
+  the constant being the exact sum above; and (d) on the SAT branch
+  of L566's superseded statement the remaining occupancy
+  alternative is (B+1)-bonacci-thin occupation versus the recorded
+  deep-run spray stratum DRS, whose price(DRS) gap remains open;
+  the re-scoped L566 carries DRS only as the (SAT-DRS) obligation
+  named inside its conditional SAT hypothesis.
   [map: T; odd points in Syracuse form; depth t=v_2(x+1); blocks
   B_j and distinct-values convention as above]
 status: proved
@@ -39,7 +43,7 @@ depends_on:
   - L325
   - L329
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T19:57:04Z
+updated: 2026-10-07T20:23:09Z
 ---
 
 # theory/g2_divergence/L542_bounded_depth_occupancy_split
@@ -134,7 +138,15 @@ remove predecessor identifiers and stale standing glosses; its mathematical
 content is unchanged; there is no verification record to update because the
 claim has had no independent verification.  On 2026-10-07 the card body was
 corrected to cite L566's superseded statement, not its re-scoped one, as the
-source of the quoted split.
+source of the quoted split.  On 2026-10-07 the statement's clause (d) was
+corrected from "on L566's SAT branch" to "on the SAT branch of L566's
+superseded statement", adding that the re-scoped L566 carries DRS only as the
+(SAT-DRS) obligation inside its conditional SAT hypothesis (L566's statement and
+its defect record, row "SAT imported structure").  On 2026-10-07 the
+statement was re-scoped to what the tree proves, the exact mass identity and
+the depth-one clause (c), with the occupancy cap (a), the reciprocal-mass bound
+(b) and the SAT thin/DRS split (d) moved to an open part marked as not proved in
+this tree.
 
 **How to verify.** Run `python3 evidence/main.py --quick` (the default run and
 `--quick` execute the same checks).  It brute-counts the avoidance words and

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:21:12Z
-updated: 2026-10-07T19:36:07Z
+updated: 2026-10-07T20:09:20Z
 ---
 
 # Proof of L266 (the every-horizon demand)
@@ -69,7 +69,7 @@ Step 2 (the bare-x clock telescope). Each odd step multiplies x by
 log2(1 + 1/(3x)) to log2 x; each even step contributes exactly -1.
 Over [s*, k') with O odd steps:
 
-log2 x_{k'} - log2 x_{s*} = O L3 - (n' - O) + err,
+log2 x_{k'} - log2 x_{s*} = O L3 - n' + err,
 
 where 0 <= err <= O c41 because every odd point on the tail is
 >= 41, so 1/(3x) <= 1/123 and log2(1 + 1/(3x)) <= log2(124/123) =

@@ -1,0 +1,41 @@
+  [ok] m = 3, L = 512: the actual driving word shows exactly 513 distinct length-512 windows (found by j <= 2048)
+  [ok] m = 3: doubling the scan (j <= 4096) adds no window
+    m=3 E= 2: rate(mincol)=1.740391 rate(maxcol)=1.747306  lower 5/3 upper 7/4
+  [ok] m = 3, E = 2: lower 5/3 passes and upper 7/4 passes (1 < num/den <= 2)
+    m=3 E= 4: rate(mincol)=1.848093 rate(maxcol)=1.859648  lower 9/5 upper 28/15
+  [ok] m = 3, E = 4: lower 9/5 passes and upper 28/15 passes (1 < num/den <= 2)
+    m=3 E= 5: rate(mincol)=1.868101 rate(maxcol)=1.881911  lower 28/15 upper 17/9
+  [ok] m = 3, E = 5: lower 28/15 passes and upper 17/9 passes (1 < num/den <= 2)
+    m=3 E= 6: rate(mincol)=1.880239 rate(maxcol)=1.896229  lower 15/8 upper 243/128
+  [ok] m = 3, E = 6: lower 15/8 passes and upper 243/128 passes (1 < num/den <= 2)
+    m=3 E= 7: rate(mincol)=1.888028 rate(maxcol)=1.906152  lower 15/8 upper 39/20
+  [ok] m = 3, E = 7: lower 15/8 passes and upper 39/20 passes (1 < num/den <= 2)
+    m=3 E= 8: rate(mincol)=1.893232 rate(maxcol)=1.913461  lower 17/9 upper 39/20
+  [ok] m = 3, E = 8: lower 17/9 passes and upper 39/20 passes (1 < num/den <= 2)
+    m=3 E=12: rate(mincol)=1.902376 rate(maxcol)=1.930888  lower 19/10 upper 39/20
+  [ok] m = 3, E = 12: lower 19/10 passes and upper 39/20 passes (1 < num/den <= 2)
+    m=3 E=16: rate(mincol)=1.904695 rate(maxcol)=1.941345  lower 19/10 upper 39/20
+  [ok] m = 3, E = 16: lower 19/10 passes and upper 39/20 passes (1 < num/den <= 2)
+    m=3 E=24: rate(mincol)=1.905246 rate(maxcol)=1.956677  lower 19/10 upper 63/32
+  [ok] m = 3, E = 24: lower 19/10 passes and upper 63/32 passes (1 < num/den <= 2)
+    m=3 E=32: rate(mincol)=1.905252 rate(maxcol)=1.968623  lower 19/10 upper 63/32
+  [ok] m = 3, E = 32: lower 19/10 passes and upper 63/32 passes (1 < num/den <= 2)
+    m=3 E=48: rate(mincol)=1.905252 rate(maxcol)=1.985689  lower 19/10 upper 255/128
+  [ok] m = 3, E = 48: lower 19/10 passes and upper 255/128 passes (1 < num/den <= 2)
+  [ok] m = 5, L = 256: the actual driving word shows exactly 257 distinct length-256 windows (found by j <= 512)
+  [ok] m = 5: doubling the scan (j <= 1024) adds no window
+    m=5 E= 2: rate(mincol)=1.773102 rate(maxcol)=1.783500  lower 7/4 upper 9/5
+  [ok] m = 5, E = 2: lower 7/4 passes and upper 9/5 passes (1 < num/den <= 2)
+    m=5 E= 4: rate(mincol)=1.886045 rate(maxcol)=1.903348  lower 15/8 upper 39/20
+  [ok] m = 5, E = 4: lower 15/8 passes and upper 39/20 passes (1 < num/den <= 2)
+    m=5 E= 8: rate(mincol)=1.931632 rate(maxcol)=1.959461  lower 19/10 upper 63/32
+  [ok] m = 5, E = 8: lower 19/10 passes and upper 63/32 passes (1 < num/den <= 2)
+    m=5 E=16: rate(mincol)=1.940656 rate(maxcol)=1.985393  lower 19/10 upper 255/128
+  [ok] m = 5, E = 16: lower 19/10 passes and upper 255/128 passes (1 < num/den <= 2)
+    m=5 E=32: rate(mincol)=1.940807 rate(maxcol)=1.998509  lower 19/10 upper 2/1
+  [ok] m = 5, E = 32: lower 19/10 passes and upper 2/1 passes (1 < num/den <= 2)
+  [ok] certified set (m = 3 upper certificate < 19/10) is {2, 4, 5, 6}
+  [ok] first recorded lower certificate reaching 19/10 is at E0 = 12
+  [ok] E0 = 12 lower certificate is genuinely 19/10 (mincol_12 10^512 > 19^512)
+  [ok] m = 5, E = 32: 511/256 fails as an upper certificate (maxcol 256^256 >= 511^256), 2/1 passes
+ALL PASS

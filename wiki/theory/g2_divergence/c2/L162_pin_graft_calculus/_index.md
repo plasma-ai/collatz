@@ -7,7 +7,7 @@ desc: |
   exponent = max of components'. Corollary at k = 2, eps = -1: the
   value-pin (vii''_{2,A}) costs nothing for A >= 907 -- the steered
   witness M* alone carries it; floor 894 by root-size uniformity;
-  open band [8, ~894) at exponent grade. Proved; map: T_eps (3n+-1)
+  open band [1, ~894) at exponent grade. Proved; map: T_eps (3n+-1)
   shortcut.
 tags: []
 sources: []
@@ -45,16 +45,17 @@ statement: |
   steered witness M* of L89 itself, whose root is a class-1 element
   of size 907 and whose cap constant K = C0/(1 - 191/250)^2
   satisfies the exact comparison K < 907; root-size uniformity of
-  the certificate extends the floor to every rational A >= 894. For
-  A in [8, 894) the pin is satisfiable in-class (L57's floor
-  witnesses) but with no exponent certificate: the band is open at
-  exponent grade. [map: T_eps shortcut, both signs; witnesses at
-  eps = -1]
+  the cap form, under a sharper certificate of the same Perron
+  bound (_proof.md section 5), extends the floor to every rational
+  A >= 894. For A in [1, 894) the pin is satisfiable in-class (the
+  true data of tree_{-1}(1), whose element 1 lies in class 1) but
+  with no exponent certificate: the band is open at exponent grade.
+  [map: T_eps shortcut, both signs; witnesses at eps = -1]
 status: proved
 tier: 0
 depends_on: [L15, L16, L57, L88, L89]
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T19:57:04Z
+updated: 2026-10-07T20:15:44Z
 ---
 
 # theory/g2_divergence/c2/L162_pin_graft_calculus
@@ -119,17 +120,19 @@ are dependency inputs, cited not re-derived. This page's own content
 the instantiation -- is re-derived in full. Cap constants are
 per-vector. The dependency grade supports the floor 907 and, by
 root-size uniformity, every A at or above L89's constant (about
-896.4); it does not support the stated floor 894, which rests on a
-constant 893.9... that no retained record carries. The machine
-evidence's FRESH vector does not repair this: it certifies the
-transposed matrix, for which sum(v)/v_root is not a cap constant (see
-Standing).
+896.4); the floor 894 rests on a sharper certificate of the same
+bound, displayed with its nine exact inequalities in _proof.md
+section 5 (cap constant 3091250/3481 = 888.03...). The machine
+evidence's FRESH vector does not check that certificate: it certifies
+the transposed matrix, for which sum(v)/v_root is not a cap constant
+(see Standing).
 
-**The open band.** Between the in-class pin floor A = 8 (attained by
+**The open band.** Between the in-class pin floor A = 1 (attained by
+the true data of tree_{-1}(1), which carries no exponent certificate;
 [[theory/g2_divergence/c2/L57_quantified_anchor_barrier/_index|L57]]'s
-union-of-true-trees witnesses, which carry no exponent
-certificate) and the cap constant ~894, no certified-exponent pinned
-model is known.
+union-of-true-trees floor A = 8 is a +1 statement, its witnesses being
+negation pullbacks) and the cap constant ~894, no certified-exponent
+pinned model is known.
 [[research/g2_divergence/c2/pin_graft_calculus_l162/doors/close_the_subfloor_band/_index|The close-the-subfloor-band door]]
 records the two outcomes and why either sharpens the missing-ingredient
 characterization.
@@ -196,23 +199,31 @@ and 4, and for the transposed certificate the cap form needs
 C0 = v_root/min(v), not sum(v)/v_root, so its "K <= 894" check certifies
 nothing about M*. The statement's 894 floor is left for adjudication; the
 A >= 907 corollary is unaffected, since L89's evidence checks K <= 907
-exactly.
+exactly. On 2026-10-07 the statement's floor clause was corrected from
+"root-size uniformity of the certificate" to "root-size uniformity of the
+cap form, under a sharper certificate of the same Perron bound", the proof
+displaying a vector v with T v <= (191/250) v entrywise under L89's T and
+cap constant 3091250/3481 < 894 (L89 _proof.md sections 2 and 3: the cap
+form is per-vector); and its band clause was corrected from "A in [8, 894)
+... (L57's floor witnesses)" to "A in [1, 894) ... (the true data of
+tree_{-1}(1))", since L57's floor-8 witnesses (Theorem 6 there) are negation
+pullbacks modelling the +1 axioms, while L57's Definition 1 records that the
+true tree of 1 contains 1 itself.
 
 ## Roadmap
 
 - [ ]
   [[research/g2_divergence/c2/pin_graft_calculus_l162/doors/close_the_subfloor_band/_index|close_the_subfloor_band]]
-  -- A in [8, ~894): pin satisfiable in-class, no exponent certificate known.
+  -- A in [1, ~894): pin satisfiable in-class, no exponent certificate known.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
   of an independent fresh-context refutation review naming its subject
   revision, paths and verdict, graded by a separate grader. The review
   described in Standing has none.
 
 **Next:**
-1. Certify a sharper Perron vector at dependency grade, oriented as
-   L89's T (the machine evidence's fresh vector is for the transpose and
-   certifies no cap constant), and re-run the corollary to certify or
-   shrink the ~894 floor.
+1. Machine-check the sharper Perron vector of _proof.md section 5,
+   oriented as L89's T (the machine evidence's fresh vector is for the
+   transpose and certifies no cap constant).
 2. Hunt a certified-cap component with a class-1 element below ~894
    and graft it under the cap-composition law -- the exact shape the
    pin-graft theorem prepares.

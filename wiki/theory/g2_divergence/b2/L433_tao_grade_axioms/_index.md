@@ -41,8 +41,8 @@ statement: |
   1 0^(g_1 - 1) ... 1 0^(g_m - 1) from theta = 0, on gap tuples in
   Z_{>=1}^m, are system-independent and satisfy
   F_m^beta = beta F_m^1 pointwise. (L1c) If 3 | beta then F_m^beta
-  takes all values in 3 Z/3^m, and its total-variation distance to
-  uniform on Z/3^m is >= 1/3 for every m. (L2) If the orbit of x
+  takes all its values in 3 Z/3^m, and its total-variation distance to
+  uniform on Z/3^m is >= 1/3 for every m >= 1. (L2) If the orbit of x
   visits {pi = 1} only finitely often then inf_n s(T^n x) <=
   2 C1 + 1; hence every x with inf_n s(T^n x) > 2 C1 + 1 has a
   well-defined infinite Syracuse gap sequence. (L3) With
@@ -61,7 +61,7 @@ tier: 0
 depends_on:
   - L32
 created: 2026-07-23T22:14:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:11:06Z
 ---
 
 # theory/g2_divergence/b2/L433_tao_grade_axioms
@@ -180,7 +180,13 @@ F_m^beta with beta-scaling; and an L3 sharpness probe with maximal
 counting error landing comfortably inside the claimed bracket) -- that
 failed to refute the claim. No record of that review (revision, scope,
 verdict, grade) is retained under `evidence/verify/`, so it confers no
-tier.
+tier. On 2026-10-07 the statement's (L1c) value clause was corrected from
+"takes all values in 3 Z/3^m" to "takes all its values in 3 Z/3^m": the
+proof's (L1c) and the evidence show only that every value lies there, and the
+values miss 9 Z/3^m for m >= 2. On 2026-10-07 the statement's (L1c) range was
+corrected from "for every m" to "for every m >= 1", and the proof's (L1c)
+support step restricted to m >= 1 with it: at m = 0 the group Z/3^0 is trivial
+and the distance is 0.
 
 ## Roadmap
 

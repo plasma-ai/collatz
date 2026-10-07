@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T17:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:10:01Z
 ---
 
 # theory/g2_divergence/div/L413_twin_dwell_cap/_proof
@@ -138,7 +138,7 @@ length-(L-1) letter itinerary of f is constant, and x's run word is
 its arc's word. *Proof of constancy:* induction on i <= L - 2: an
 arc A avoids {gamma-, seam}, so it lies in one region; if f^{i+1}(A)
 met gamma- or the seam, the meeting point would pull back into
-f^{-(i+1)}(gamma-) resp. f^{-i}(seam) = f^{-(i-1)}(gamma-) (using
+f^{-(i+1)}(gamma-) resp. f^{-(i+1)}(seam) = f^{-i}(gamma-) (using
 T1(iii)), both inside S_{L-1}, excluded; branch maps are affine
 increasing, so interval images stay intervals in C_j; the letter
 dichotomy (Lemma 1-) identifies intrinsic letters with region

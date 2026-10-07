@@ -1,0 +1,38 @@
+  [ok] B3 L498 constant: 65^65 * 1000^65 < 1932^65 * 24^24 * 41^41
+  [ok] B3 1932/2000 = 483/500
+  [ok] B3 step factor 19 * 500^2 > 20 * 483^2
+  [ok] B3 least J with P(J) is 18409 (= 18409)
+  [ok] B4 share algebra: (ii)-upper / (*) <= stated closed form for all j in (J, 2J], sampled J, every certified-set rate
+  [ok] B6 m = 3: at every jump j <= 200, the height E = (j-1) - nu(j-1) sheds all first dips (share 1)
+  [ok] B6 m = 5: at every jump j <= 200, the height E = (j-1) - nu(j-1) sheds all first dips (share 1)
+  [ok] B2 (3, +1): negative-representative classes give distinct words and confined counts = DP, k <= 11
+  [ok] B2 (3, -1): negative-representative classes give distinct words and confined counts = DP, k <= 11
+  [ok] B2 (5, +1): negative-representative classes give distinct words and confined counts = DP, k <= 11
+  [ok] B2 (5, -1): negative-representative classes give distinct words and confined counts = DP, k <= 11
+  [ok] B1 m = 3, E = 2: lower 5/3 and upper 7/4 bounds hold at every k <= 6000 (empirical rate 1.745648)
+  [ok] B1 m = 3, E = 4: lower 9/5 and upper 28/15 bounds hold at every k <= 6000 (empirical rate 1.856846)
+  [ok] B1 m = 3, E = 5: lower 28/15 and upper 17/9 bounds hold at every k <= 6000 (empirical rate 1.878271)
+  [ok] B1 m = 3, E = 6: lower 15/8 and upper 243/128 bounds hold at every k <= 6000 (empirical rate 1.891680)
+  [ok] B1 m = 3, E = 7: lower 15/8 and upper 39/20 bounds hold at every k <= 6000 (empirical rate 1.900622)
+  [ok] B1 m = 3, E = 8: lower 17/9 and upper 39/20 bounds hold at every k <= 6000 (empirical rate 1.906880)
+  [ok] B1 m = 3, E = 12: lower 19/10 and upper 39/20 bounds hold at every k <= 6000 (empirical rate 1.919519)
+  [ok] B1 m = 3, E = 16: lower 19/10 and upper 39/20 bounds hold at every k <= 6000 (empirical rate 1.924518)
+  [ok] B1 m = 3, E = 24: lower 19/10 and upper 63/32 bounds hold at every k <= 6000 (empirical rate 1.928392)
+  [ok] B1 m = 3, E = 32: lower 19/10 and upper 63/32 bounds hold at every k <= 6000 (empirical rate 1.929838)
+  [ok] B1 m = 3, E = 48: lower 19/10 and upper 255/128 bounds hold at every k <= 6000 (empirical rate 1.930913)
+  [ok] B1 m = 5, E = 2: lower 7/4 and upper 9/5 bounds hold at every k <= 6000 (empirical rate 1.781845)
+  [ok] B1 m = 5, E = 4: lower 15/8 and upper 39/20 bounds hold at every k <= 6000 (empirical rate 1.900600)
+  [ok] B1 m = 5, E = 8: lower 19/10 and upper 63/32 bounds hold at every k <= 6000 (empirical rate 1.954211)
+  [ok] B1 m = 5, E = 16: lower 19/10 and upper 255/128 bounds hold at every k <= 6000 (empirical rate 1.973118)
+  [ok] B1 m = 5, E = 32: lower 19/10 and upper 2/1 bounds hold at every k <= 6000 (empirical rate 1.978818)
+  [ok] B5 (float, illustrative) J = 18409: max jump term log = -653.6 at j = 18411 >= log (c/2) u^J / J = -1283.4
+    E = 2: log share Shed_E(j)/g_(j-1)(0) = -1854.0
+    E = 4: log share Shed_E(j)/g_(j-1)(0) = -718.3
+    E = 5: log share Shed_E(j)/g_(j-1)(0) = -507.5
+    E = 6: log share Shed_E(j)/g_(j-1)(0) = -376.9
+  [ok] B5 (float, illustrative) J = 19409: max jump term log = -688.5 at j = 19413 >= log (c/2) u^J / J = -1334.7
+    E = 2: log share Shed_E(j)/g_(j-1)(0) = -1955.4
+    E = 4: log share Shed_E(j)/g_(j-1)(0) = -757.9
+    E = 5: log share Shed_E(j)/g_(j-1)(0) = -535.6
+    E = 6: log share Shed_E(j)/g_(j-1)(0) = -397.9
+ALL PASS

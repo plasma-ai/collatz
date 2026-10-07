@@ -31,8 +31,10 @@ statement: |
   n0 and whose two endpoints are 2 mod 4. CONDITIONAL CONSEQUENCE:
   if H_Fa holds, then the s1 c = 1 class — the door's only
   bar-passing schedule (registered rational c in (0,1) dies by
-  Farkas closure, L196; c > 1 is vacuous, L200) — has no valid
-  member. H_Fa is not proved here;
+  Farkas closure, L196; c > 1 is parked by L200: at c = 2
+  verification through guaranteed-population residue classes is
+  vacuous, no kill claimed) — has no valid member. H_Fa is not
+  proved here;
   the backward search below proves its step algebra and the
   same-itinerary landing lemma, while F-a records the remaining
   itinerary-divergence/z-ladder obligation.
@@ -84,7 +86,7 @@ status: proved
 tier: 0
 depends_on: [L196, L200, L558, L559]
 created: 2026-07-24T02:40:00Z
-updated: 2026-10-07T19:19:30Z
+updated: 2026-10-07T19:40:28Z
 ---
 
 # theory/wall/wallb/d2_d3/L247_shallow_chain_kill
@@ -206,7 +208,11 @@ promotion. L559 read tier 1 at that grade and reads tier 0 on its live card
 (lowered for want of a retained record of its own; as of 2026-09-18 it read
 tier 1). The old L301/L246 invalidation has been replaced by live L558/L559
 edges, so the commissioning grade removes the obsolete `standing: stale`
-marker while retaining tier 0.
+marker while retaining tier 0. On 2026-10-07 the statement's "only
+bar-passing schedule" parenthetical was corrected from "c > 1 is vacuous,
+L200" to "c > 1 is parked by L200: at c = 2 verification through
+guaranteed-population residue classes is vacuous, no kill claimed", per the
+L200 statement's CLAIM (c = 2), VERDICT and NOT-claimed clauses.
 
 **Verification-surface pricing.** A necessary-only numeric pre-gate armed
 for this door never received its input constants and never ran; because it

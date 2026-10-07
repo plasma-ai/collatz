@@ -75,7 +75,7 @@ depends_on:
   - L328
   - L343
 created: 2026-07-24T17:20:00Z
-updated: 2026-10-07T19:36:44Z
+updated: 2026-10-07T20:10:01Z
 ---
 
 # theory/g2_divergence/div/L413_twin_dwell_cap
@@ -180,7 +180,11 @@ empties (c)'s eventually-periodic alternative per run for every
 j >= 3 (the dwell cap holds outright there), collapses (d)'s
 in-block twin cycle sparsity bound L*(j) to zero, and certifies
 that the j = 2 exception list every consumer of the L343/L413 pair
-must name is complete.
+must name is complete. On 2026-10-07 the proof's Lemma 4- constancy step
+was corrected from f^{-i}(seam) = f^{-(i-1)}(gamma-) to
+f^{-(i+1)}(seam) = f^{-i}(gamma-), the set an arc point meeting the seam
+after i + 1 steps lies in; it is still inside S_{L-1} for i <= L - 2, so
+the lemma stands.
 
 **What this claim does NOT assert.** No twin analog of L330's
 run-mass identity is claimed, so the plus side's reciprocal-floor

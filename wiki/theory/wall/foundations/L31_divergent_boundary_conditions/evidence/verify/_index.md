@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T21:10:00Z
-updated: 2026-10-03T02:29:25Z
+updated: 2026-10-07T20:33:43Z
 ---
 
 # theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify
@@ -25,6 +25,13 @@ with a standard-library leg and eleven mutants of the author evidence, and
 the separate grader's grade (PASS; tier 1 asserted under its premise
 condition on L29 and L30, the acceptance L31's tier 1 cites); both by
 fresh-context sessions named by role and model.
+
+[[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Second refutation-charge whole-claim review of L31, on the statement
+corrected and frozen on 2026-10-07, read from a frozen extraction: the
+report (refutation-failed; four findings, none load-bearing; a file-name
+exposure to the earlier record, ruled immaterial), an independent leg with
+its output, and the grade (PASS, tier 1 asserted), by fresh-context
+sessions named by role and model.
 
 ***
 

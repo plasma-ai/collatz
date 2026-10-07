@@ -51,8 +51,8 @@ statement: |
   upper 7/4, 28/15, 17/9, 243/128, 39/20, 39/20, 39/20, 39/20,
   63/32, 63/32, 255/128. m = 5 (L = 256): lower 7/4, 15/8, 19/10,
   19/10, 19/10 and upper 9/5, 39/20, 63/32, 255/128, 2/1 at
-  E = 2, 4, 8, 16, 32 (the E = 32 upper is vacuous: L = 256 is too
-  short to separate from 2).
+  E = 2, 4, 8, 16, 32 (the E = 32 upper is vacuous: no rung of the
+  threshold ladder below 2 passes at L = 256).
   (iii) Anti-coverage along a dyadic subsequence (m = 3 only; conditional
   on the two inputs named below): write
   c = (10/19)^512, u = 19/20, vhat = 483/500. Inputs:
@@ -77,11 +77,13 @@ statement: |
   upper certificate at any L can place S_12 strictly below 19/10,
   and this window mechanism cannot extend the certified set to
   E >= 12 against the current full-family constant. The
-  uniform-in-E anti-coverage statement is OPEN (blocked for this
+  uniform-in-E anti-coverage statement (anti-coverage for every
+  E >= 0, with E-dependent constants; a bound with E-independent
+  constants fails by part (i)) is OPEN (blocked for this
   mechanism, not refuted; a certified full-family lower rate
   strictly above sup_E of the fragment rates would reopen it).
-  Nothing is asserted for E in {7,...,11}. No anti-coverage claim
-  is made for m = 5.
+  No anti-coverage is asserted for E in {7,...,11}. No
+  anti-coverage claim is made for m = 5.
   (iv) Witnesses: the balanced ray w_1 = 1, w_j = s_j (j >= 2) has
   excess exactly 0 at every level, never dips, and lies in the
   E-fragment for every E >= 0, realized at each level k by exactly
@@ -97,13 +99,13 @@ statement: |
   the survival DP, not convergence mechanisms. [map: shortcut T;
   cousin rigs b-blind with semantic re-verification as stated]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L47
   - L497
   - L498
 created: 2026-07-23T19:40:00Z
-updated: 2026-10-07T19:18:24Z
+updated: 2026-10-07T20:42:23Z
 ---
 
 # theory/models_computation/L115_bounded_excess_fragments
@@ -270,8 +272,8 @@ The separately spawned fresh-context grader (Claude Fable 5.1) graded it
 least 1 with no stale mark in the live ledger, each promoted before L115. That
 condition was met on 2026-09-18, when the graded records of L47, L48, L498
 and L497 were filed and their tiers moved in that order before this card's: L115
-stands at tier 1, fifth in the order L47, L48, L498, L497, L115, citing the
-grade and the report; this card asserts no tier of its own. The reviewer
+stood at tier 1 from then until 2026-10-07, fifth in the order L47, L48, L498,
+L497, L115, citing the grade and the report. The reviewer
 disclosed, and the grader ruled immaterial to independence, that the
 commissioning extraction carried the card body's Area frame, How to verify,
 Standing, Roadmap and Research paragraphs beyond the statement field and the
@@ -285,17 +287,71 @@ cells and means that no anti-coverage is asserted there (Finding 2); the proof's
 m = 5 paragraph asserts positive limiting survivor mass without proof, in
 support of a non-claim (Finding 3); the symbol R in clause (iii) is L498's
 constant 65^65/(24^24 41^41) and is not defined inside the statement field
-(Finding 4); three further notes are informational. The acceptance covers the
+(Finding 4); three further notes are informational. The acceptance covered the
 statement field, the Conventions paragraph, [_proof.md](_proof.md),
 `evidence/_index.md`, `evidence/main.py` and `evidence/util/fragments.py`
-exactly as they stood on 2026-09-18T04:19:12Z, and the current text of each is
-the reviewed text (`evidence/_index.md` outside its generated `verify/` row and
-`updated:` stamp); a later repair of any finding is an edit to a
-reviewed byte and is disclosed here when made, saying by exactly what the
-current text then differs. Should L47, L497 or L498 be refuted or return to
-open, this claim becomes stale under the standing rules; should any of them
-later fall to tier 0 only for want of a retained record, the acceptance stays in
-force and this card discloses the premise's live standing.
+exactly as they stood on 2026-09-18T04:19:12Z. On 2026-10-07 the statement's
+clause (iii) scope sentence was corrected from "Nothing is asserted for E in
+{7,...,11}" to "No anti-coverage is asserted for E in {7,...,11}", the wording
+Finding 2 of the third review's report suggests. That is a change to the
+`statement:` field, so the corrected statement is a new frozen subject: this
+record warrants the statement as it stood before 2026-10-07 and none of its
+later text. Reassessed on 2026-10-07 under `docs/verification.md` "Grading and
+claim standing", as the fourth record's grade asks, this record's acceptance
+also does not extend to clause (ii)'s parenthetical "L = 256 is too short to
+separate from 2", which stood verbatim in the text it accepted. Its report read
+that clause at the threshold ladder's resolution ("maxcol·256^256 ≥ 511^256, so
+2/1 passes and 511/256 fails — 'vacuous: too short to separate from 2' is
+exact"), the neighboring-quantity check that the audit checklist's pattern
+"Extremal claims are audited in the claim's own units" rules out, and the fourth
+record's exact witness, below, refutes the clause in that text too. Its findings
+on the theorems of parts (i) to (v) are unaffected.
+
+As of 2026-10-07 L115 is author-recorded (tier 0), because the fourth review's
+governing grade asserts no tier and no record warrants the statement as it now
+stands. The statement as frozen on 2026-10-07 (the `statement:` field with its
+in-statement convention and [_proof.md](_proof.md), with `evidence/main.py`,
+`evidence/util/fragments.py` and the statement fields and standing rows of L47,
+L497 and L498) was reviewed by a fourth independent fresh-context
+refutation-charge review (reviewer: fresh-context session, Opus 5.5), verdict
+**refutation-failed** with five findings, F1 to F5; the record is retained under
+[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_4/_index|evidence/verify/refutation_review_4/]].
+The reviewer wrote the report inside the blind cycle and returned it as text,
+because the session's harness blocks subagent writes of report files; the
+commissioner filed it verbatim on 2026-10-07 at 20:31 UTC, after a first grade
+by a separately spawned fresh-context grader (Claude Opus 5.5) had recorded
+**VOID** for the then-absent report (`grade.md`, which stays filed as its own
+judgment). The governing grade is
+[grade_2.md](evidence/verify/refutation_review_4/grade_2.md), by a second
+separately spawned fresh-context grader (Claude Opus 5.5): **PASS** on the
+report contract, the late verbatim filing ruled to meet it, and the verdict as
+graded **refuted-as-stated**, scoped to one clause; the reviewer's
+refutation-failed is not accepted, and no tier is asserted. The defect is clause
+(ii)'s parenthetical as frozen, "the E = 32 upper is vacuous: L = 256 is too
+short to separate from 2", which is false in the claim's own units. The exact
+witness is m = 5, L = 256, E = 32: maxcol_32 · 1000^256 < 1999^256, so part
+(ii)'s own upper theorem gives S_32(k) <= (2000/1999)^256 (1999/1000)^k for
+every k >= 1, a window certificate at L = 256 with rate strictly below 2
+(`r4_vacuity.py`, `grader_2_check.py`); only the threshold ladder's next rung,
+511/256, fails. Every theorem of parts (i) to (v) survives, as do every
+recorded certificate, the certified set {2, 4, 5, 6}, the crossing E0 = 12,
+J1 = 18409, the share bound and both witnesses; no proof step uses the false
+sentence. On 2026-10-07 the clause was repaired as the grade states, to "the
+E = 32 upper is vacuous: no rung of the threshold ladder below 2 passes at
+L = 256", and the same repair defines part (iii)'s uniform-in-E anti-coverage
+statement as anti-coverage for every E >= 0 with E-dependent constants, a bound
+with E-independent constants failing by part (i) (Finding F1: the share is
+exactly 1 at every jump level j <= 400 for E = (j-1) - nu_m(j-1), which the
+grade rules not a refutation under the statement's own context but requires
+defined in any repair). The repaired statement is a new frozen subject that
+holds no tier: it stays author-recorded until a fresh blind refutation-charge
+review of it and a fresh grade. The reviewer disclosed four exposures, all ruled
+immaterial by the grade's content test; the one in which excluded text reached
+the reviewer is L115's own `wiki/standing.md` row (proved, tier 1), printed
+beside the premise rows, ruled immaterial because it "is the card's tier, which
+is outside the subject. It has no mathematical content. Nothing in the report
+follows it". The report read L47, L497 and L498 each proved, tier 1, with no
+stale mark at 2026-10-07T19:58Z, and the grade read the same.
 
 Proved (see [_proof.md](_proof.md)): the truncation
 implements exactly the allowed excess moves, the ledger is
@@ -330,7 +386,7 @@ review read it as of 2026-09-18T00:26:09Z — its Finding 2, a tier-0 load-beari
 (iii); L497 read tier 1 then and was lowered on 2026-09-18T01:58:31Z;
 the second review of 2026-09-18T02:48:12Z and the third as of
 2026-09-18T04:19:12Z read both, and L47, at tier 0), and part (ii)'s
-block superset is L497(i). Tier 1 on the third record, as the Standing
+block superset is L497(i). Tier 0 as of 2026-10-07, as the Standing
 paragraphs above say. An independent fresh-context verification pass
 (exact arithmetic throughout) is described here as having reproduced the
 fragment ladder from the statement text alone with the exact ledger
@@ -352,24 +408,32 @@ contradicts the statement: nothing here asserts anti-coverage for
 E in {7,...,11},
 and the uniformity failure at E0 = 12 stands. No report, grade or
 verification record of that pass is retained in this repository, so
-it warrants no tier and carries no standing; the three records under
-`evidence/verify/` are the reviews above, the first two asserting no
-tier and the third the acceptance this card's tier 1 cites. No Lean
+it warrants no tier and carries no standing; the four records under
+`evidence/verify/` are the reviews above, the first, second and fourth
+asserting no tier and the third the acceptance of the statement as it
+stood before 2026-10-07. No Lean
 declaration is planned for this claim; kernel status: none.
 
 ## Roadmap
 
 - [x] Proved with the corrected anti-coverage form (iii) and the
   witnessed uniformity failure at E0 = 12.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_3/` — the subject
-  by date and paths, the fresh-context reviewer's report with its
-  restatement, nine attacks and verdict refutation-failed, the reviewer's
-  eight legs and eight planted controls with recorded outputs, and the grade
-  PASS by a grader distinct from author and reviewer, whose acceptance took
-  effect once every premise the proof consumes (the block superset L497(i),
-  the rate inputs L497(iii) and L498(b), the Terras bridge L47(iii)) stood at
-  tier 1 without a stale mark, in the order L47, L48, L498, L497, L115. The
-  two earlier records assert no tier: the first reviewed the pre-repair
+- [ ] Tier 1 for the statement as repaired on 2026-10-07: needs a fresh
+  blind refutation-charge review of the repaired statement and a fresh
+  grade. The fourth record, `evidence/verify/refutation_review_4/`, graded
+  the statement as frozen on 2026-10-07 refuted-as-stated on clause (ii)'s
+  E = 32 vacuity sentence, which the repair replaces, and asserts no tier.
+  The third record, `evidence/verify/refutation_review_3/`, was the tier-1
+  acceptance of the statement as it stood before 2026-10-07 — the
+  fresh-context reviewer's report with its restatement, nine attacks and
+  verdict refutation-failed, the reviewer's eight legs and eight planted
+  controls with recorded outputs, and the grade PASS by a grader distinct
+  from author and reviewer, whose acceptance took effect once every premise
+  the proof consumes (the block superset L497(i), the rate inputs L497(iii)
+  and L498(b), the Terras bridge L47(iii)) stood at tier 1 without a stale
+  mark, in the order L47, L48, L498, L497, L115; it does not extend to the
+  vacuity sentence, which stood verbatim in that text. The first two
+  records assert no tier: the first reviewed the pre-repair
   statement, the second the statement as of 2026-09-18T02:48:12Z before the
   surface repairs; the earlier pass this card describes (exact arithmetic,
   ledger identity to k = 1500, all sixteen certificate cells re-derived) left

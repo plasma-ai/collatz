@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:20:00Z
-updated: 2026-10-07T19:29:35Z
+updated: 2026-10-07T20:10:01Z
 ---
 
 # Proof of L239 (corner reduction theorem)
@@ -402,6 +402,17 @@ consumes Delta > 0 explicitly (positivity of x_+ = c/Delta with
 c > 0); the mirrored form consumes Delta < 0. Rigidity forces, it
 never excludes: a reduction whose engine could not find the realized
 twin cycles would be suspect; this one finds all three exactly.
+
+The mirrored ceiling holds on every positive 3n-1 cycle, although the
+plus-side termwise bound does not carry over verbatim
+(-ln(1 - a/n) can exceed 1/n). Let a run of k odd steps enter at n
+and put a = 1 - (2/3)^k. The run's j-th iterate is
+(3/2)^j (n - 1) + 1, an odd integer for every j < k only if
+2^k | n - 1; so n > 2^k, or n = 1 and the cycle is the fixed point 1
+with k = 1. Either way (2/3)^k >= 1/(2n), and with x = 1/n,
+e^{-x} < 1 - x + x^2/2 <= 1 - a x, so -ln(1 - a/n) < 1/n. Summing
+over the m runs gives |Lambda'| < Sum_i 1/n_i <= m/x_min. Theorem E*
+does not consume this bound (section 6).
 
 ## 8. Verification record
 

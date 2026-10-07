@@ -51,8 +51,9 @@ statement: |
   linear rate pinned between (8/5)(1 - delta log2(10/3)) and the
   OL1 cap 2/3 per step — the orbit runs arbitrarily deep into
   germ(-1) congruence classes at linear frequency. By the
-  positive-hop dichotomy (L241 OL7), for hops launched at points
-  >= 41, the funding flows through EXACTLY TWO channels:
+  positive-hop dichotomy (L241 OL7), for consecutive-pd hops whose
+  points are all >= 41, the funding flows through EXACTLY TWO
+  channels:
   (ch-1) TAIL-LOUD climbs (fd-approach funding), whose
   dominant-entry depths escalate at ratio >= 5/3 + 2/(3t) per
   stage (OL4); (ch-2) LADDER-MODE arrivals (O <= 1,
@@ -76,7 +77,7 @@ status: proved
 tier: 0
 depends_on: [L241]
 created: 2026-07-24T00:45:00Z
-updated: 2026-10-07T19:35:08Z
+updated: 2026-10-07T20:09:06Z
 ---
 
 # theory/wall/wallb/d1/L242_cascade_or_descend
@@ -126,7 +127,7 @@ committed sign decision is an integer power comparison; the evidence
 carries no floats.
 
 **Scope.** q = 3, integral T-orbits, the door-1 committed domain. The
-off-base hypothesis (odd points >= 3) and the >= 41 hop-launch floor
+off-base hypothesis (odd points >= 3) and the >= 41 all-points floor
 in horn (3)'s channel split are load-bearing: the hop 3 -> 5 is funded
 with neither channel available, so the floor cannot be dropped (it
 entered the horn's statement text in a recorded repair, having
@@ -168,7 +169,14 @@ own 2/3 checkpoint cap, inside which horn (2) pins the forced growth rate. Horn
 (1)'s threshold delta*_B < 1/log2 3 sits strictly below the divergence-forced
 density, so the dichotomy never contradicts a divergent orbit's arithmetic — it
 localizes what such an orbit must do to the checkpoint ledger. The realizability
-of the tower is the open door.
+of the tower is the open door. On 2026-10-07 the statement's horn (3) channel
+split was corrected from "for hops launched at points >= 41" to "for
+consecutive-pd hops whose points are all >= 41", the hypothesis of L241 OL7 (its
+statement and proof) and of this claim's evidence (check 5), a narrowing.
+On 2026-10-07 the proof's horn (3) channel split was repaired: the OL7 sort now
+names OL7's all-points hypothesis, and the step from a funded window to a
+positive hop now excludes zero-response hops, which force an eventually
+periodic orbit and so cannot occur on the tower.
 
 ## Roadmap
 
@@ -177,7 +185,7 @@ of the tower is the open door.
   machine-checked in exact integer arithmetic including an in-vivo
   ~2^181 window (quick ~1 s, full ~4 s, exit 0).
 - [x] Tier 0, author-recorded; the false horn-(3) intermediate is
-  disclosed with its machine refutation, and the >= 41 hop-launch
+  disclosed with its machine refutation, and the >= 41 all-points
   floor entered the statement text in a recorded repair.
 - [x] The anchored reading removes the anchored tower from divergent
   orbits (lock-pinch, re-exercised by L261's evidence), leaving

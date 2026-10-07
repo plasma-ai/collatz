@@ -22,8 +22,8 @@ statement: |
   at the odd step at elapsed time k -- obeys the deposit recursion
   c_{j+1} = 3^{d_{j+1}} c_j + 2^{N_j}(3^{d_{j+1}} - 2^{d_{j+1}}),
   c_0 = 0. If a positive integer n follows the word for j blocks
-  then, exactly (Terras vocabulary; L10(a')/L115(i), tier 1 read
-  live), (MASTER) 2^{N_j} x_{r_j} = 3^{D_j} n + c_j at the odd
+  then, exactly (Terras vocabulary; L10(a'), tier 1, and L115(i),
+  tier 0, read live), (MASTER) 2^{N_j} x_{r_j} = 3^{D_j} n + c_j at the odd
   anchors x_{r_j}, and the seeds following the j-prefix form exactly
   one residue class mod 2^{N_j} -- the prefix CYLINDER, one class
   per prefix, nested in j. n_min(j) is the least positive member of
@@ -82,7 +82,7 @@ depends_on:
   - L577
   - L683
 created: 2026-07-31T09:11:32Z
-updated: 2026-10-07T20:25:31Z
+updated: 2026-10-07T20:49:42Z
 ---
 
 # theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence
@@ -132,7 +132,8 @@ L379's per-hop factor for the forced package. The grade was written
 conditional on those tiers, so the condition governed: the acceptance stayed
 out of force while any named premise read tier 0, and the card stayed
 author-recorded through 2026-09-18T09:03:29Z; the filing page records the
-six rows read. L10, L115 and L379 returned to tier 1, each with its own
+six rows read. By 2026-09-18 L10, L115 and L379 had returned to tier 1,
+each with its own
 record filed under its `evidence/verify/` (L115 on the review as of
 2026-09-18T04:19:12Z, filed under its card as
 `evidence/verify/refutation_review_3/`, its tier moving in the order L47,
@@ -144,7 +145,8 @@ refutation-failed; grade PASS asserting tier 1) filed under its card at
 `wiki/theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/`.
 Checked against the live table at that landing (2026-09-18), the grade's
 condition 2 (every one of the six rows at tier at least 1 with no stale
-mark) held on all six: L10 tier 1, L115 tier 1, L325 tier 1, L379 tier 1,
+mark) held on all six as of that landing on 2026-09-18: L10 tier 1, L115
+tier 1, L325 tier 1, L379 tier 1,
 L577 tier 1 and L683 tier 2, and none of the six carried a stale mark (the
 table's stale rows are L302 and L303); the grade's filing conditions (the
 legs filed and rerun green, the card reconciled, the reviewed bytes named,
@@ -169,12 +171,11 @@ ledger's tier 1 and the label "candidate proof awaiting adversarial audit"
 was replaced by the row's tier-0 standing, the proof steps unchanged.
 MASTER and the prefix
 cylinders consume
-[[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]/[[theory/models_computation/L115_bounded_excess_fragments/_index|L115]]
-(the statement's glosses "tier 1 read live" on L10(a')/L115(i) and on L379
-record the standing as of 2026-09-17T18:18:48Z, the reviewed date; all three
-read tier 0 from 2026-09-17T20:31:07Z until the records that lift their
-tiers were filed, and all three are consumed at the standing on their own
-cards); the finite-bank/anchor package consumes
+[[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]/[[theory/models_computation/L115_bounded_excess_fragments/_index|L115]],
+each consumed at the standing on its own card; the statement's glosses on
+L10(a') and L379 record the standing as of 2026-09-17T18:18:48Z, the
+reviewed date, and on 2026-10-07 its gloss on L115(i) was set to the
+ledger's tier 0, L115's corrected statement holding no tier; the finite-bank/anchor package consumes
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]],
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]],
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] and
@@ -261,7 +262,9 @@ exact plus integrality at every hop.
   L325, L379, L577 and L683 all standing at tier at least 1 with no stale
   mark, so the condition governs; L10, L115 and L379 read tier 0 in the live
   ledger at filing and returned to tier 1, each with its own record filed
-  (L115 last in the order L47, L48, L498, L497, then L115), and L325 read
+  (L115 last in the order L47, L48, L498, L497, then L115; L115 reads tier
+  0 again from 2026-10-07, its corrected statement holding no tier, so the
+  condition is not met), and L325 read
   tier 0 from 2026-09-18T00:26:09Z (as of 2026-09-17T23:05:53Z it read tier
   1) until its graded review as of 2026-09-18T09:03:29Z was filed under its
   card; all six read tier at least 1 with no stale mark at the landing of

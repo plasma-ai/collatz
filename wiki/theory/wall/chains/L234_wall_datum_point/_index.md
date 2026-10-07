@@ -43,9 +43,9 @@ statement: |
   (z - c)/q satisfies u - z/q = -c/q: each odd preimage is
   displaced from the scaled parent by exactly the point. F2 (ray
   accumulation) -- pointwise, v_2(3u + 1) >= j iff u == -1/3
-  (mod 2^j); in the omega-limit context of L29(iv), the odd terms
-  of a divergent orbit accumulate 2-adically exactly at the
-  point. F3 (closed-chain cocycle evaluation; scoped to closed
+  (mod 2^j); hence, by L29(iv), the odd terms of a positive orbit
+  accumulate 2-adically at the point iff their letters are
+  unbounded (iff 0 lies in the omega-limit set). F3 (closed-chain cocycle evaluation; scoped to closed
   chains) -- on a closed chain (y_r = y_0) the cocycle numerator
   is the word polynomial evaluated at the point: (2^E - q^r) y_0
   = c R(w). F4 (sigma-ray attractor) -- sigma(x) = 4x + 1
@@ -108,7 +108,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T21:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:11:38Z
 ---
 
 # theory/wall/chains/L234_wall_datum_point
@@ -200,7 +200,15 @@ here is the point mint, the coordinate lemmas, the four-face assembly, the point
 anywhere in this claim: a sign-CONSUMING argument in the sense of (CONS). Both
 known exhibits (the shell flip and the anchor-product law) are sigma-variant and
 adjudicated blind; the exact residual — pole-choice consumption at fixed
-integers — is recorded as this claim's open door.
+integers — is recorded as this claim's open door. On 2026-10-07 the statement's
+F2 dynamical clause was corrected from "the odd terms of a divergent orbit
+accumulate 2-adically exactly at the point" to L29 (iv)'s equivalence: the odd
+terms of a positive orbit accumulate at the point iff their letters are
+unbounded (iff 0 lies in the omega-limit set), L29 (iv) asserting no
+accumulation for divergent orbits. On 2026-10-07 the proof's F2 paragraph was
+repaired to match: it had claimed that a divergent orbit's odd-term
+omega-limit set consists of points of unbounded letter and accumulates exactly
+at -1/3, which L29 (iv) does not give.
 
 ## Roadmap
 

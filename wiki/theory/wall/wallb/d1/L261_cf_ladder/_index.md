@@ -106,13 +106,17 @@ statement: |
   from them, defect supply linear in L): the kill genuinely uses the
   CF structure. FENCE (loud): these are PER-SCALE, PER-COMPUTED-RUNG
   certificates only. The all-scale statement ("no integral orbit
-  tail realizes any slope-1/L3 mechanical word") is the named open
-  leg G2'-Z, refined into (R-a) rung availability beyond the
-  certified ladder (b0 > 23683) plus (R-b) a uniform-intercept
-  timing lemma (three-distance); no route through
-  irrationality-measure bounds is claimed or consumed. Slope
-  exactness matters: intercept variation is absorbed by the phase
-  quantifier, but words at slope != 1/L3 with the same zero-entropy
+  tail realizes any slope-1/L3 mechanical word") is not delivered
+  here: it is proved by L362 (bare id), and its values form at every
+  scale and intercept (the leg G2'-Z) is carried by L583 (bare id),
+  where (R-a) rung availability beyond the certified ladder
+  (b0 > 23683) and (R-b) a uniform-intercept timing lemma
+  (three-distance) dissolve; no route through irrationality-measure
+  bounds is claimed or consumed. Slope exactness matters: intercept
+  variation is not absorbed by the phase quantifier (the kill cells
+  are for the intercept-zero word; L583 absorbs intercepts by
+  factor-set invariance plus linear recurrence, at one bit of
+  ceiling), and words at slope != 1/L3 with the same zero-entropy
   structure are a different (easier, density-gap) case.
   SIGN ASYMMETRY. Theorem B reads sign(3^k - 2^p) = -sign(core): the
   positivity floor exists EXACTLY on the supercritical side.
@@ -149,7 +153,7 @@ tier: 0
 depends_on:
   - L260
 created: 2026-07-24T02:00:00Z
-updated: 2026-10-07T16:44:30Z
+updated: 2026-10-07T19:44:06Z
 ---
 
 # theory/wall/wallb/d1/L261_cf_ladder
@@ -292,7 +296,15 @@ folded in left its legs A/B retained runnable under
 [[theory/wall/wallb/d1/L261_cf_ladder/evidence/verify/_index|evidence/verify/]]
 as reviewer legs, without a report or grade. The consumed premise L260 reads
 tier 0 in the live ledger. The open faces F1, F2, and the re-scoped G2'-Z are
-the doors below.
+the doors below. On 2026-10-07 the statement's Theorem Z FENCE was corrected
+from "is the named open leg G2'-Z, refined into (R-a) ... plus (R-b) ..." to
+"is not delivered here: it is proved by L362 (bare id), and its values form at
+every scale and intercept (the leg G2'-Z) is carried by L583 (bare id), where
+(R-a) ... and (R-b) ... dissolve", and its aside from "intercept variation is
+absorbed by the phase quantifier" to "is not absorbed by the phase quantifier"
+(L583 absorbs intercepts by factor-set invariance plus linear recurrence, at
+one bit of ceiling), per the g2z_all_scale door's scope repair and prose
+correction and the L362 and L583 statements (L362 THEOREM; L583 THEOREM U).
 
 ## Roadmap
 

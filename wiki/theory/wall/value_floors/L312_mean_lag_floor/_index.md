@@ -85,9 +85,9 @@ statement: |
   orbit of eventual depth cap 2.
 status: proved
 tier: 0
-depends_on: [L310]
+depends_on: [L296, L310]
 created: 2026-07-23T23:20:00Z
-updated: 2026-10-07T19:48:36Z
+updated: 2026-10-07T20:13:35Z
 ---
 
 # theory/wall/value_floors/L312_mean_lag_floor
@@ -191,7 +191,10 @@ documented battery; and the convergent controls aggregate the
 battery's realized lag stream to a NEGATIVE reader pair, far
 under the line. On 2026-10-07 the statement's display value of tau
 was corrected from 24.76 to 24.78 (tau = 24.781...); the exact
-threshold and every compare are unchanged.
+threshold and every compare are unchanged. On 2026-10-07 `depends_on` was
+completed from [L310] to [L296, L310]: Step 1 of the proof consumes L296's
+ramp 3O <= 2N - 3 (Theorem RC1, segments with N >= 2 and 1-runs of length
+<= 2) verbatim, and L296 stands proved at tier 0, as this card does.
 
 ## Roadmap
 

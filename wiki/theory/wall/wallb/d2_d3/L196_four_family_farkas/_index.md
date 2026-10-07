@@ -27,7 +27,7 @@ statement: |
   schedule s1: k(x) = floor(c log2 x) in the MARF class over
   (m, U_PRIMARY), for any m in {0, 2, 4} and any n0. Four families
   force four exact rows (each response symbolically derived and
-  machine-asserted on grids whose members reach 2^196-2^207,
+  machine-asserted on grids whose members reach 2^196-2^216,
   affineness certified along explicit floor-period subsequences of
   t, all non-{x, x+1} U_PRIMARY reads pinned constant, gamma
   differences 0 or constant per family): ANCHOR x_0 = 2^t - 1 (word
@@ -56,7 +56,7 @@ status: proved
 tier: 0
 depends_on: [L195]
 created: 2026-07-24T02:35:00Z
-updated: 2026-10-07T19:33:14Z
+updated: 2026-10-07T20:10:20Z
 ---
 
 # theory/wall/wallb/d2_d3/L196_four_family_farkas
@@ -145,8 +145,12 @@ filed: promotion waits on the L195 dependency leg recorded below.
 On 2026-10-07 the grid range on this page was corrected to
 2^196-2^216 (the largest members at c = 1/2 and c = 2/3 have 197 to
 217 bits), the proof's closure rationals to the five the evidence
-checks, and the L167 erratum locator to L167's standing; the
-statement's figure 2^196-2^207 is left for adjudication.
+checks, and the L167 erratum locator to L167's standing. On
+2026-10-07 the statement's grid range was corrected from
+2^196-2^207 to 2^196-2^216 (`evidence/main.py`, the family loops at
+c = 1/2 and c = 2/3), and the proof's JUMP_X net log2-size change
+from -(k0 - 2) + L3 - 1 to -(k0 - 1) + L3 - 1 = L3 - k0 (the window
+has k0 - 1 halvings; row (4) is unchanged).
 
 ## Roadmap
 

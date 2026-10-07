@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:14:51Z
-updated: 2026-07-23T17:14:51Z
+updated: 2026-10-07T20:13:35Z
 ---
 
 # Proof of L138 (MS localization theorem)
@@ -140,7 +140,13 @@ Q_{>=0}: the three cases become 2 phi(k) >= 2 phi(T(k)) + 2 >
 2 phi(T(k)) + 1 at pure sources, equality on the interior, and
 2 phi(m) + 1 > 2 phi(m) at strict rows — an MS certificate with
 values in Q_{>=0} and boundary trajectory 2 phi. Its image lies in
-(1/N) Z_{>=0} whenever phi's does, which is well-founded.
+(1/N) Z_{>=0} whenever phi's does, which is well-founded. For an
+arbitrary phi the image is still well-founded: if phi(n) <= L, the
+iterates n, T(n), ... can stay >= 2 for at most L steps (phi drops
+by at least 1 at each and stays >= 0), so the T-orbit of n reaches 1
+within floor(L) steps; at most 2^(floor(L) + 1) integers do (each
+value has at most two T-preimages), so only finitely many image
+values lie below any bound, and no infinite descending chain exists.
 Conversely, an MS certificate with values in Q_{>=0} whose boundary
 trajectory phi has image with common denominator N rescales by N to
 an integer-valued map, and the strict inequality

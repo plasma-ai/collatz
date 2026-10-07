@@ -43,14 +43,15 @@ statement: |
   pullback or union-of-pullbacks countermodel exists and the
   derivability question is OPEN at every level: at k = 1 the
   synthetic shunt-ray model witnesses thresholds A >= 8 with polylog
-  count (A in [2, 8) at k = 1 is unwitnessed), and the dilation band
+  count (A in [2, 8) at k = 1, at or above the floor 2 and covered
+  by (a), has no polylog-count witness), and the dilation band
   A in [2, 3^k - 1) and synthetic below-floor models at k >= 2 are
   open. [map: T_eps shortcut, both signs]
 status: proved
 tier: 0
 depends_on: [L15, L16, L88]
 created: 2026-07-23T20:35:00Z
-updated: 2026-10-07T19:48:49Z
+updated: 2026-10-07T20:11:29Z
 ---
 
 # theory/g2_divergence/c2/L57_quantified_anchor_barrier
@@ -127,8 +128,9 @@ eps = -1 rescale is provably impossible (root class 1 forces two elements at
 sub-2 scale, the same mechanism as Lemma 8); and an eps = +1 rescale with root
 size in [7/4, 2) is unproved. What stands at k = 1: value-pinning at A >= 8
 certifies nothing polynomial (the synthetic model has Theta((log x)^2) count),
-thresholds A in [2, 8) are unwitnessed, and the below-floor boundary is open at
-k = 1 exactly as at every other level. The
+thresholds A in [2, 8) -- at or above the k = 1 floor 3 - 1 = 2, so covered by
+Theorem 2 -- have no polylog-count witness, and the below-floor boundary is open
+at k = 1 exactly as at every other level. The
 [[research/g2_divergence/c2/quantified_anchor_barrier_l57/doors/below_floor_boundary/_index|below_floor_boundary
 door]] (the open boundary this claim leaves) records the three open fronts.
 
@@ -186,7 +188,12 @@ The review's harness is retained verbatim under
 [[theory/g2_divergence/c2/L57_quantified_anchor_barrier/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg; no report, grade or other record of the review
 (subject paths and date, scope, verdict) is retained there, so it
-confers no tier.
+confers no tier. On 2026-10-07 the statement's (d) qualifier was
+corrected from "A in [2, 8) at k = 1 is unwitnessed" to "has no
+polylog-count witness", since the k = 1 floor is 3 - 1 = 2 and
+Theorem 2 ([_proof.md](_proof.md) sec 3) witnesses every A >= 2;
+the same correction is made in the scope repair above and in
+[_proof.md](_proof.md) sec 7.
 
 ## Roadmap
 
@@ -204,7 +211,8 @@ confers no tier.
    toward derivability boundary.
 2. Front 2: decide the dilation band A in [2, 3^k - 1) -- a growth
    bound that closes it or a dilated witness that survives it.
-3. Front 3: the k = 1 band A in [2, 8), unwitnessed on either side.
+3. Front 3: the k = 1 band A in [2, 8) at polylog-count grade,
+   unwitnessed on either side.
 
 ## Research
 

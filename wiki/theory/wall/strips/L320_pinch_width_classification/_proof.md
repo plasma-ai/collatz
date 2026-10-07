@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T06:50:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:11:46Z
 ---
 
 # theory/wall/strips/L320_pinch_width_classification/_proof
@@ -62,9 +62,30 @@ A state (k, O) admits both letters iff both children satisfy the
 strip test at time k + 1. For rational B = p/q at phase 0 the two
 integer tests intersect in a nonempty O-range iff
 3^q <= 2^{2p} — a single integer comparison, equivalent to
-B >= L3/2, i.e. width >= L3. The evidence checks the certificate on
-both sides of the threshold (B in {3/4, 25/32} below;
-{51/64, 13/16, 1} above) and the equivalence of the collapse. QED.
+B >= L3/2, i.e. width >= L3.
+
+For a general phase c the test in real form: a state of value
+d = delta_k has the child 0 iff d - 1 >= c - B and the child 1 iff
+d + beta <= c + B, so it has two children iff d lies in
+J = [c - B + 1, c + B - beta], of length 2B - L3, and at least one
+child whenever J is nonempty. Below L3, J is empty: no state
+branches at any phase. At width L3 (B irrational), J is the one
+point c - B + 1 and the state values O L3 - k form a countable set,
+so a branch occurs at only countably many phases (none at c = 0,
+where it would need 3^{2O+1} = 2^{2k+2}). Above L3, a branch is
+reached at every phase with |c| <= B (those whose strip holds
+delta_0 = 0): follow any path, which never dies. If it met no
+branch, each 1 would be taken at a value p in [c - B, c - B + 1)
+(a value in J branches), and the next run starts at p + beta,
+which lies in J whenever p lies in [c - B + 1 - beta,
+c + B - 2 beta], an interval meeting [c - B, c - B + 1) in positive
+length. The value p after a ones is the representative in
+[c - B, c - B + 1) of a beta mod 1, dense by KRONECKER, so some p
+lands there: contradiction.
+
+The evidence checks the certificate on both sides of the threshold
+(B in {3/4, 25/32} below; {51/64, 13/16, 1} above) and the
+equivalence of the collapse. QED.
 
 ## 3. Clause (b): width < L3 forces a finite language
 
@@ -85,13 +106,19 @@ is closed at the word level for integers, 2-adics, and both signs
 ## 4. Clause (c): the width-L3 boundary stratum
 
 At width exactly L3, |I| = 1: a representative of each rotation
-value always exists and is unique except at the countably many
-indices hitting an endpoint (a.e. unique). Per phase this yields a
-unique infinite word — precisely the mechanical (Sturmian) word of
-slope 1/L3 at that intercept: the choice sequence e_i is the
-return-word coding of the rotation by beta with a window of length
-exactly 1, which is the standard mechanical-word presentation. The
-boundary stratum equals the slope-1/L3 mechanical family. QED.
+value always exists and is unique except where it hits an endpoint;
+the two endpoints agree mod 1 and the orbit is injective mod 1
+(beta irrational), so at most one index per phase is ambiguous, and
+only at countably many phases. Per phase this yields a unique
+infinite word at all but countably many phases and two at the
+others — precisely the mechanical (Sturmian) words of slope 1/L3 at
+that intercept: the choice sequence e_i is the return-word coding
+of the rotation by beta with a window of length exactly 1, which is
+the standard mechanical-word presentation. The two words of an
+exceptional phase part at the one state of value c - B + 1
+(section 2) as u10v and u01v, both continuations reaching the value
+c + B - 1 two steps later: the lower and upper mechanical words.
+The boundary stratum equals the slope-1/L3 mechanical family. QED.
 
 ## 5. Clause (d): positive entropy above L3
 

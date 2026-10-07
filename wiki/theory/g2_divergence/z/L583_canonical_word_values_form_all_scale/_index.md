@@ -112,7 +112,7 @@ statement: |
   the intercept quantifier: one bit of ceiling and a window longer
   by the factor Lambda/N (67 vs 68 at (19,12), 490 vs 491 at
   (84,53), 24737 vs 24738 at (1054,665); windows 230 / 2105 /
-  101013 letters against 83 / 568 / 25780).
+  101013 letters against 82 / 567 / 25779).
   (COROLLARY U', defect-tolerant form.) Let a positive integral
   T-orbit window of length L have a parity word within Hamming
   distance d of a factor of W_gamma for some gamma in [0,1), with
@@ -195,7 +195,7 @@ depends_on:
   - L320
   - L346
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-07T16:46:33Z
+updated: 2026-10-07T19:41:20Z
 ---
 
 # theory/g2_divergence/z/L583_canonical_word_values_form_all_scale
@@ -254,7 +254,11 @@ phrase "linearly recurrent" overstates Morse-Hedlund 1940 (R(n, alpha)/n is
 bounded only for bounded partial quotients), while the exact recurrence
 window the proof consumes holds for every irrational alpha; the statement
 field is left as it stands, and the repair of that phrase is an open
-statement repair.
+statement repair. On 2026-10-07 Theorem U's window-price display was
+corrected from "against 83 / 568 / 25780" (the plateau lengths L*) to
+"against 82 / 567 / 25779", the windows N = h + h' - 2 that the factor
+Lambda/N names, recomputed from the statement's definitions at the rungs
+(19,12), (84,53) and (1054,665) with h' = 65, 485, 24727.
 
 Consumers and consequences of record:
 

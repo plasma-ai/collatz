@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:13:35Z
 ---
 
 # theory/g2_divergence/b1/L11_divergent_aperiodic_parity/_proof
@@ -112,10 +112,15 @@ claim (2). QED
 
 ## Cousin calibration
 
-Claims (1) and (2) are cousin-robust: the identical proof runs for
+Claims (1) and (2) are cousin-robust: the same proof runs for
 3n - 1 and 5n + 1 with the rho recursion adjusted (for 3n - 1 the odd
 step gives rho -> 3 rho - 2^e from 0, so rho <= -1 once a >= 1; for
-5n + 1, 3 becomes 5). Constraint lemmas should be cousin-robust --
+5n + 1, 3 becomes 5) and, for 3n - 1, one split in the expanding
+case: there u = rho <= -1, so s_0 = d n_{k_0} + u can vanish. If
+s_0 = 0 then n_{k_0} = x* and n_{k_0 + m p} = x* for every m: the
+orbit sits on the fixed point and is periodic. If s_0 != 0 the
+valuation blowup runs verbatim (v2(s_0) is finite and constant in m),
+and no positive orbit realizes the block. Constraint lemmas should be cousin-robust --
 they assert no emptiness. Claim (3) is 3n+1-SPECIFIC and correctly
 breaks on 3n - 1: there x* = -rho/d = |rho|/d > 0 is possible, i.e.
 an expanding block CAN be realized -- by an orbit sitting exactly on

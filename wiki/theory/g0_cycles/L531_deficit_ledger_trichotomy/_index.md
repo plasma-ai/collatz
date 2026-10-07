@@ -16,8 +16,8 @@ statement: |
   On the corner ladder of upper best approximations p_n/q_n of
   log2 3 (cells (K, A) = (q_n, p_n) with Delta = 2^A - 3^K > 0; the
   level-43 corner cell is (205632218873398596256,
-  325919355854421968365), whose determinant carries the single known
-  corner-ledger prime 17218217 = 24.0374 bits), with
+  325919355854421968365), whose determinant's only known prime is
+  17218217 = 24.0374 bits), with
   W(m) = log2[C(K-1, m-1)·C(A-K-1, m-1)] the m-block word census at
   the rung-m corner cell and Def_word(m) = W(m) - (known ledger bits)
   the word-side determinant deficit, and with S(w) =
@@ -62,7 +62,7 @@ status: proved
 tier: 0
 depends_on: [L371]
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:13:12Z
 ---
 
 # theory/g0_cycles/L531_deficit_ledger_trichotomy
@@ -163,7 +163,15 @@ with perturbation controls, and the flicker strata. ~10 s in
 awaiting an independent adversarial pass. The statement is designed
 against the failure mode that killed its predecessor: every clause
 that is a model statement says so in-statement, and the census law is
-stated only in the form the mathematics supports.
+stated only in the form the mathematics supports. On 2026-10-07 the
+statement's level-43 clause was corrected from "the single known
+corner-ledger prime 17218217" to "whose determinant's only known
+prime is 17218217", since 9343 | Delta_45 (L371) and 13 | Delta_47
+(clause (v)) are known corner primes too (the proof's section 6).
+On 2026-10-07 the proof's adjacent-pair closed form in Lemma T was
+corrected from C1 = 3^{K - k_i} 2^{k_i} (2^{l_i} - 1), right only
+for the pair (1, 2), to C1 = 3^{K_{>i}} 2^{A_{<i} + k_i} (2^{l_i} - 1);
+section 4 uses the pair (1, 2), so its constructions are unchanged.
 
 ## Roadmap
 

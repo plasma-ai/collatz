@@ -57,9 +57,11 @@ statement: |
   classes (L256), eight f3 classes (L257), TWENTY named classes in
   all, each dead at the admission bar with its killing leg named
   and machine-run, all three shape verdicts filed kill-first (zero
-  theory built on any candidate). Every kill is an instance of one
-  of SEVEN STRUCTURAL WALLS (each exact and uncapped where its
-  source row says so): W-DET (Lemma F2-D, L255) — the pole choice
+  theory built on any candidate). Every kill but the two T1
+  chart-label deaths (f1-f's cell selection and f3-f's pacing read,
+  both dead by definition at leg (i)) is an instance of one of
+  SEVEN STRUCTURAL WALLS (each exact and uncapped where its source
+  row says so): W-DET (Lemma F2-D, L255) — the pole choice
   is a COORDINATE of realized fixed data, recoverable one-step
   linearly (c = 2^{e_0} v_1 - q v_0) and by aggregate sign; no
   tuple (v_0, word) is realized at both c, so no flip with both
@@ -142,7 +144,7 @@ status: proved
 tier: 0
 depends_on: [L250, L251, L252, L255, L256, L257]
 created: 2026-07-24T05:45:00Z
-updated: 2026-10-07T19:38:05Z
+updated: 2026-10-07T20:09:20Z
 ---
 
 # theory/wall/wallb/d4_d5/L258_flip_atom_face_obituary
@@ -350,7 +352,13 @@ outside this cluster: L234 (the open-face statement of record),
 L206 (the door conventions), L245 and L224 (the C2'b theorem of
 record, via L257), the BS-3 atlas fence. The L234 locator, given
 as sec 7 before 2026-10-07, was corrected that day to _proof sec 8,
-where the open-face sentence stands (sec 7 is twin transport).
+where the open-face sentence stands (sec 7 is twin transport). On
+2026-10-07 the statement's wall clause was corrected from "Every
+kill is an instance of one of SEVEN STRUCTURAL WALLS" to every kill
+but the two T1 chart-label deaths (f1-f's cell selection, L256
+_proof sec 5; f3-f's pacing read, L257 _proof sec 6), which die by
+definition at leg (i) and land on no wall; _proof sec 2 and sec 5
+were restricted to match, and f1-f was removed from W-ONE's genre.
 
 ## Roadmap
 

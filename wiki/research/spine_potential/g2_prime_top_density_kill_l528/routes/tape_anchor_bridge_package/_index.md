@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:39Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package
@@ -33,8 +33,8 @@ denominator mutations. main.py exit 0 = green; < 1 s.
 semantics, all machine-verified from this directory (`evidence/main.py`,
 exit 0, < 1 s). Consumed rows at live tiers: L601 (tape identity, tier 0),
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] where cited by
-the tape side (tier 1), the anchor-layer lifting fence L10(a′)/L115(i)
-(both tier 1), the coset-floor identity carried on
+the tape side (tier 1), the anchor-layer lifting fence L10(a′), tier 1, and L115(i),
+tier 0, the coset-floor identity carried on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]
 (tier 0), L268(a) (tier 0),
 [[theory/g2_divergence/c2/L16_negation_transfer_isomorphism/_index|L16]]

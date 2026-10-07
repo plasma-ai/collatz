@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T12:05:00Z
-updated: 2026-10-07T19:50:51Z
+updated: 2026-10-07T20:13:12Z
 ---
 
 # The q-ladder reach boundary, candidate proofs
@@ -245,7 +245,7 @@ per-schedule crossover bound rather than a fixed cut.
 > sigma(s,s',j) = 2 p_s + psi_{s'} - 2 M j,
 > tau(s,s',j) = 2(beta_s + b_s) - M j^2 + j L_{s'} + kappa_{s'}.
 > ```
-> Hence eventually `Q = sigma*(s) n + tau*(s)` with
+> Hence eventually `Q = max(0, sigma*(s) n + tau*(s))` with
 > `sigma*(s) = 2 p_s + max( max_{s'>s} psi_{s'}, max_{s'} psi_{s'} - 2M )`,
 > which depends only on the **slopes**.
 
@@ -263,11 +263,13 @@ the period-three wall instance's pd residues).*
 
 *Defect recorded on the
 [[theory/g1_tower/L602_quasi_affine_reach_package/_index|L602]] card:*
-L577(B)'s clearance is floored at 0, so the eventual identity
-`Q = sigma*(s) n + tau*(s)` fails when `sigma*(s) < 0` (period one,
-`(a,c,b,e) = (1,2,1,1)`: every anchor is pd with `Q_i = max(0, 4 - i)`
-against `sigma*(0) = -1`). R.2 below uses only that `Q` is eventually
-bounded or floored at 0 when `sigma*(s) <= 0`.
+L577(B)'s clearance is floored at 0, so the eventual identity as first
+displayed, `Q = sigma*(s) n + tau*(s)`, failed when `sigma*(s) < 0`
+(period one, `(a,c,b,e) = (1,2,1,1)`: every anchor is pd with
+`Q_i = max(0, 4 - i)` against `sigma*(0) = -1`); on 2026-10-07 the
+display was corrected to `Q = max(0, sigma*(s) n + tau*(s))`. R.2 below
+uses only that `Q` is eventually bounded or floored at 0 when
+`sigma*(s) <= 0`.
 
 ### Theorem R — the exact reach cell
 
@@ -303,8 +305,8 @@ small, so the driving terms (each `< 1`) cannot accumulate and
 `x_N = n P_N + y_N` is bounded and DIV\* fails. `lambda A = M` is
 impossible (`lambda` irrational, `A > 0`). ∎
 
-*Proof of R.2.* Lemma C gives `Q = sigma*(s) n + tau*(s)` along each pd
-residue. If `sigma*(s) > 0` on all of them, `Q -> infinity` along pd
+*Proof of R.2.* Lemma C gives `Q = max(0, sigma*(s) n + tau*(s))` along
+each pd residue. If `sigma*(s) > 0` on all of them, `Q -> infinity` along pd
 anchors; if `sigma*(s) <= 0` for one, `Q` is eventually bounded (or
 floored at 0) along that subsequence. Apply
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E) (read live,

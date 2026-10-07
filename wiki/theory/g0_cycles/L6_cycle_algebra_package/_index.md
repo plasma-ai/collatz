@@ -29,7 +29,8 @@ statement: |
   equality iff the orbit is the trivial cycle traversed repeatedly;
   negative T_{+1}-cycles (equivalently positive 3x-1 cousins) force
   2^n < 3^k; (vi) under floor hypothesis H(V), (3V + 1)^k <=
-  V^k 2^n excludes the (n, k) class, deadness is monotone in n, and
+  V^k 2^n excludes every nontrivial positive integer T_{+1}-cycle
+  with n steps and k odd steps, deadness is monotone in n, and
   the single test at n_min(k) = min{n : 2^n > 3^k} decides the whole
   column k; (vii) contracting odd steps is a bijection between
   C_d-cycles and T_d-cycles on nonzero integers with N = n + k,
@@ -39,7 +40,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:15:00Z
-updated: 2026-10-07T19:48:56Z
+updated: 2026-10-07T20:11:06Z
 ---
 
 # theory/g0_cycles/L6_cycle_algebra_package
@@ -113,7 +114,18 @@ per-rung deadness propagates — graduated to its own claim,
 [[theory/g0_cycles/L46_records_are_rungs/_index|L46]], records are rungs.
 Author-recorded (tier 0): no independent verification record (subject paths,
 date, scope, verdict) is retained under `evidence/verify/`; the standing rests
-on the proof and evidence named here.
+on the proof and evidence named here. On 2026-10-07 the statement's (vi) clause
+was corrected from "excludes the (n, k) class" to "excludes every nontrivial
+positive integer T_{+1}-cycle with n steps and k odd steps", the claim
+[_proof.md](_proof.md) (vi) proves (the trivial cycle at (2, 1) passes the test
+for every V >= 1). On 2026-10-07 the integrality step of
+[_proof.md](_proof.md) (iv) was corrected from "numerators d·rho(σ^j s) over
+the same odd denominator" to "T_d-iterates of the integer x_0(s, d), and T_d
+maps integers to integers", since a common denominator does not give each
+rotation's divisibility. On 2026-10-07 the equality case of
+[_proof.md](_proof.md) (v) was corrected from "for its even run a" to "a the
+number of halvings from that odd element to the next (the odd step's own
+included)", since the trivial cycle's even run is 1 while a = 2.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the foundation's package page: parity-vector composition,

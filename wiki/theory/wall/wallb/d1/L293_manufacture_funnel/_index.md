@@ -142,9 +142,9 @@ statement: |
   evidence [map: T, q = 3]
 status: proved
 tier: 0
-depends_on: []
+depends_on: [L241, L265, L266, L291, L292]
 created: 2026-07-24T01:10:00Z
-updated: 2026-10-07T19:38:23Z
+updated: 2026-10-07T20:09:34Z
 ---
 
 # theory/wall/wallb/d1/L293_manufacture_funnel
@@ -259,7 +259,13 @@ realizability against the standing per-scale walls; the uniform-window
 approach is walled. On 2026-10-07 the statement's item (6) was corrected:
 it had pointed to independent verification coverage on the evidence page,
 which records none; and the proof's remark that S = 1 stays forced deep
-was scoped to alpha >= 1/2, the range R1F-d gives it.
+was scoped to alpha >= 1/2, the range R1F-d gives it. On 2026-10-07
+the proof's R1F-d algebra was corrected from "= S + ell (S - (S+1)
+alpha)/(S + 1)" to "= S/(S + 1) + ell (S - (S+1) alpha)/(S + 1)", the
+bound excess <= S unchanged; and on 2026-10-07 `depends_on` was
+completed from [] to [L241, L265, L266, L291, L292], the claims whose
+results the proof consumes as cited (L304's M2 and M3 planks are
+re-derived in place and stay out).
 
 ## Roadmap
 

@@ -7,12 +7,12 @@ desc: |
   exactly one multiple of 3, per residue of k mod 3; CP2 by
   splitting D3's defining sup at the halving prefix; CP3 by
   chaining CP2(c), CP1, and floor monotonicity, with the mirror by
-  three-case evaluation; CP4 by finiteness of chains plus the
+  two-case (parity) evaluation; CP4 by finiteness of chains plus the
   limsup dichotomy on odd-part storage.
 tags: []
 sources: []
 created: 2026-07-24T01:51:18Z
-updated: 2026-07-24T01:51:18Z
+updated: 2026-10-07T20:13:46Z
 ---
 
 # Proof of L294 (the coast pin)
@@ -103,13 +103,17 @@ part's stored charge.
 *Mirror identity.* Suppose y is itself pd, D3(y) = 3 v(y). The fd
 stretch below the exit coast ends at y, which is pd, so p = y and
 k = m = ceil(3 v(y)/2). The pin returns
-v(x_p) = floor(2 ceil(3a/2)/3) with a = v(y); writing a = 3t + c for
-c in {0, 1, 2} and evaluating each case gives floor(2 ceil(3a/2)/3)
+v(x_p) = floor(2 ceil(3a/2)/3) with a = v(y); splitting by the
+parity of a (a even: ceil(3a/2) = 3a/2; a odd: ceil(3a/2) =
+(3a + 1)/2, so 2 ceil(3a/2)/3 = a + 1/3) gives floor(2 ceil(3a/2)/3)
 = a exactly. The prompt-exit coast stores nothing and loses nothing:
 it mirrors the arrival its own odd part had already scheduled. If y
 is not pd the first pd lies strictly past y, k > m, and the
-conversion is a strict one-sided floor — deferral manufactures more,
-at RL-defer's rate; no exactness is claimed. QED.
+conversion is a strict one-sided floor: every point from y to
+x_{p-1} is fd, where the W2 recursion reads D3(x) = D3(Tx) - 2, so
+3 v(x_p) = D3(y) + 2(k - m) >= D3(y) + 2 >= 2m + 1 (as
+2m <= D3(y) + 1), giving v(x_p) >= floor(2m/3) + 1 — deferral
+manufactures more, at RL-defer's rate; no exactness is claimed. QED.
 
 ## Theorem CP4 (the funnel sharpened)
 

@@ -68,7 +68,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T20:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:09:01Z
 ---
 
 # theory/wall/wallk/L185_blind_bar_attainment
@@ -144,7 +144,12 @@ identically zero at both signs]].
 (`evidence/main.py`): full replays the witness family through
 r = 6 (numbers at the 2^249 scale) and an exhaustive both-sign
 INTO-1 census; `--quick` stops the family at r = 5 and shrinks the
-census. The grade is the author's (tier 0).
+census. The grade is the author's (tier 0). On 2026-10-07 the
+proof's (V) unrolling step was corrected from "valid verbatim with
+q in place of 3" to the general-q all-ones-prefix class
+v_0 == -1/(q - 2) mod 2^r, which contains every
+v_0 = (2^E - rho)/q^r (the q = 9 witness 101 lies off -1 mod 4);
+the power-residue reduction and the statement are unchanged.
 
 ## Roadmap
 

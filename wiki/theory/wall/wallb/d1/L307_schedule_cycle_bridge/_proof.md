@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:10:00Z
-updated: 2026-10-07T19:30:10Z
+updated: 2026-10-07T20:10:15Z
 ---
 
 # theory/wall/wallb/d1/L307_schedule_cycle_bridge/_proof
@@ -114,10 +114,9 @@ At the corridor floor cell (17, 27), with the forced word u(17):
 
 The squeeze inequality fails by nearly six orders of magnitude, so
 (17, 27) admits no funded integral realizer. Equivalently: funding
-caps any subcritical walker of W*(17) at the fixed point c_u / D,
-which lies strictly between 447 and 448 -- the only value scale at
-which such a walker could live, and it contains no integer -- while
-the cylinder demands at least 2^28 - 28.
+caps any subcritical walker of W*(17) at x_0 <= c_u / D, the fixed
+point, which lies strictly between 447 and 448, while the cylinder
+demands at least 2^28 - 28.
 
 The kill closes over the admissible words: at a tight cell there is
 exactly one (WD1); at the two subcritical multiplicity cells of

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:49:26Z
-updated: 2026-10-03T02:23:58Z
+updated: 2026-10-07T20:46:17Z
 ---
 
 # theory/models_computation/L22_sigma_chi_agreement/evidence
@@ -20,10 +20,11 @@ updated: 2026-10-03T02:23:58Z
 
 [[theory/models_computation/L22_sigma_chi_agreement/evidence/main.py|main.py]]: ...
 
-[[theory/models_computation/L22_sigma_chi_agreement/evidence/verify/_index|verify/]]: Verification lane for L22: refutation_review/, the record of
-the graded fresh-context refutation-charge review of 2026-09-18 (verdict
-refutation-failed; grade PASS, tier 1 in force, conditioned on L20 and L21
-standing at tier 1 at filing), which the claim's tier 1 cites.
+[[theory/models_computation/L22_sigma_chi_agreement/evidence/verify/_index|verify/]]: Verification lane for L22: refutation_review_2/, the record of the graded
+fresh-context refutation-charge review of the statement as frozen on
+2026-10-07 (verdict refutation-failed; second grade PASS, tier 1), which the
+claim's tier 1 cites; and refutation_review/, the record of 2026-09-18 that
+warranted tier 1 for the statement as it stood before 2026-10-07.
 
 ***
 

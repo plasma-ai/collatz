@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:36:25Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:26:20Z
 ---
 
 # theory/g2_divergence/c2
@@ -46,7 +46,7 @@ stay in class (i)-(v)+(vii) unconditionally and satisfy the cap
 exponent = max of components'. Corollary at k = 2, eps = -1: the
 value-pin (vii''_{2,A}) costs nothing for A >= 907 -- the steered
 witness M* alone carries it; floor 894 by root-size uniformity;
-open band [8, ~894) at exponent grade. Proved; map: T_eps (3n+-1)
+open band [1, ~894) at exponent grade. Proved; map: T_eps (3n+-1)
 shortcut.
 
 [[theory/g2_divergence/c2/L164_level4_barrier_bracket/_index|L164_level4_barrier_bracket/]]: L164 (level-4 barrier bracket): 321/500 <= gamma*_4 <= 1 +

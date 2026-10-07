@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:55:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:12:43Z
 ---
 
 # theory/g2_divergence/b2/L435_tao_axiom_compliance/_proof
@@ -181,9 +181,9 @@ log2 3 < 317/200 -- no new non-rational inputs):
 (17/10 <= 200/117 since 17 x 117 = 1989 <= 2000; the constant 6
 absorbs the additive log2 6 and the -1). By (e2), every counted
 ghost with index i >= m lies in the box (1^k, -1 mod 3^m) at every
-depth pair (k, m) with k <= i -- the SAME box for all of them -- and
-at most m of the counted ghosts have i < m. So the single box
-(1^k, -1 mod 3^m) carries ghost excess >= (17/10) log2 N - 6 - m:
+depth k (ghost itineraries are all-ones, (e3)) -- the SAME box for
+all of them -- and at most m of the counted ghosts have i < m. So the
+single box (1^k, -1 mod 3^m) carries ghost excess >= (17/10) log2 N - 6 - m:
 logarithmically growing, concentrated, and forced (not an artifact
 of the fiat seed, by (e2)). QED (e).
 

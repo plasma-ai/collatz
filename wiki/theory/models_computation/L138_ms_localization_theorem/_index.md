@@ -56,7 +56,7 @@ status: proved
 tier: 0
 depends_on: [L17, L18]
 created: 2026-07-23T17:20:00Z
-updated: 2026-10-07T19:50:51Z
+updated: 2026-10-07T20:13:35Z
 ---
 
 # theory/models_computation/L138_ms_localization_theorem
@@ -195,6 +195,12 @@ per-residue-affine impossibility
 superseded: L139's Corollary S gives the unconditional kill, and
 [[theory/models_computation/L140_nonaffine_boundary_empty/_index|L140]] decides the
 shapes through it. No Lean declaration exists for this claim in this tree.
+On 2026-10-07 the proof's margin/Q corollary step was corrected from
+well-foundedness of the Q_{>=0}-valued certificate's image argued only for
+phi with a common denominator to every phi: phi(n) <= L forces the T-orbit
+of n to reach 1 within floor(L) steps, so finitely many image values lie
+below any bound ([_proof.md](_proof.md), The margin/Q corollary); the
+statement stands as written.
 
 ## Roadmap
 

@@ -35,10 +35,12 @@ statement: |
   (17, 27)'s ramp-tightness -- and O = 9's minimal
   ramp-admissible N is ceil((4*9 + 6)/3) = 14 exactly: the floor
   closes on itself.
-  (c) O-FLOOR: every O <= 8 fails funding at its minimal
-  ramp-admissible N = ceil((4O + 6)/3), and deadness is monotone
-  upward in N (2^N grows, the other factors are fixed) -- O >= 9
-  forced.
+  (c) O-FLOOR: every O <= 8 fails funding at N =
+  ceil((4O + 6)/3), its minimal ramp-admissible N for O != 1 (at
+  O = 1 the minimal one is the exceptional N = 3, O_max(3) = 1,
+  and the cell (1, 3) is dead in the kill table (a):
+  41 * 2^3 = 328 > 124), and deadness is monotone upward in N
+  (2^N grows, the other factors are fixed) -- O >= 9 forced.
   (d) NEAR-FLOOR LADDER: N = 15 DEAD (at its ramp cap O = 9:
   41^9 2^15 - 124^9 = 3796662914534375424, exact); N = 16 DEAD
   (at its ramp cap O = 10: 41^10 2^16 - 124^10 =
@@ -78,8 +80,10 @@ statement: |
   NOT CLAIMED (load-bearing): NO kill on (III) at M = 3 -- the
   row NARROWS (minimum gauge N >= 14, O >= 9, plus the six-unit
   per-segment head tax); it does not close, and the openness is
-  structural. Whether an integral orbit realizes any alive cell
-  is OPEN; no realization claim on any word. "Eventually"
+  structural. Whether a divergent integral orbit realizes any
+  alive cell along its tail is OPEN (single funded segments at
+  the alive cell (19, 30) are realized: L295's realized-witness
+  addendum); no realization claim on any word. "Eventually"
   inherits FR2's exception horizon. Caps loud: ladder table
   N <= 23, witness table N <= 60 -- the all-N >= 24 clause rides
   the LEMMA (proved), not the tables [map: T, q = 3]
@@ -88,7 +92,7 @@ tier: 0
 depends_on:
   - L299
 created: 2026-07-24T02:00:00Z
-updated: 2026-10-07T19:54:04Z
+updated: 2026-10-07T20:12:58Z
 ---
 
 # theory/wall/wallb/d1/L300_m3_corridor
@@ -180,6 +184,16 @@ extends this corollary to M = 4 and 5 and proves the floor ETERNAL
 at every M >= 4 -- the corridors at M = 4 and 5 coincide with
 common floor (7, 11), so the M = 3 floor (9, 14) filed here is the
 last floor that moves. Not a dependency of anything claimed here.
+On 2026-10-07 the statement's (c) was corrected from naming
+ceil((4O + 6)/3) as every O's minimal ramp-admissible N to excepting
+O = 1, whose minimal admissible N is 3 (O_max(3) = 1, RM3 of
+[[theory/wall/wallb/d1/L299_m3_ramp/_index|L299]]) with the cell
+(1, 3) dead in the kill table (a), and the proof's (c) step was
+repaired to match. On 2026-10-07 the statement's realization clause
+was corrected from "whether an integral orbit realizes any alive
+cell is OPEN" to the same question along a divergent tail, since
+L295's realized-witness addendum realizes single funded segments at
+the alive cell (19, 30).
 
 ## Roadmap
 

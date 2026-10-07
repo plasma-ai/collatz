@@ -80,7 +80,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-07-24T02:30:00Z
-updated: 2026-10-07T19:22:47Z
+updated: 2026-10-07T19:40:28Z
 ---
 
 # theory/wall/wallb/d2_d3/L301_horizon_non_closure
@@ -192,6 +192,13 @@ fidelity includes its consequence sentences and load-bearing imported
 steps.  No repaired theorem is filed under this id; the successor
 row, minted as its own claim, is
 [[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558]].
+On 2026-10-07 two defects of the retained statement were noted and the
+text kept: part (ii)'s "JUMP_X1 — a pure alpha row: every read constant"
+holds only on one fixed constancy class such as t == 3 mod 4, since along
+the whole family D_{x-1}, D_{x+3} and D_{3x+1} vary with t (L558 part (i);
+this row's own proof extracts the row on t == 3 mod 4); and part (iii)'s
+"The s1 c = 1 class itself has NO valid member" holds only if the open
+supply hypothesis H_Fa holds (L247 statement, CONDITIONAL CONSEQUENCE).
 
 **Archive reading notes.** An earlier record of this claim listed its
 dependencies forward, at the chain rows L246-L248 that CONSUME it — an

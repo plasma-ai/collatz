@@ -132,10 +132,11 @@ start with both parities every position lies in a block, and the
 count is the block-transition count). Pigeonhole on the segments: the
 defect count is at least N/(B + 1) - 1 =
 N/(log2(x_s + 1) + alpha N (L3 - 1) + log2(d + a) + 1) - 1, which
-tends to 1/(alpha (L3 - 1)) > 0 as N grows — a positive constant per
-window, independent of N. Exhibit: x_0 = 2^60 - 5, N = 3000 gives
-1447 agreement blocks against the (1,1,0) phase family with maximal
-block 60, the constructed prefix and never again.
+tends to 1/(alpha (L3 - 1)) - 1 as N grows — a positive constant per
+window (alpha <= 1 < 1/(L3 - 1)), independent of N. Exhibit:
+x_0 = 2^60 - 5, N = 3000 gives 1447 agreement blocks against the
+(1,1,0) phase family with maximal block 60, the constructed prefix
+and never again.
 
 ## T4: general q
 

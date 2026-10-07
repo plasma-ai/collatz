@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T19:36:07Z
+updated: 2026-10-07T20:08:47Z
 ---
 
 # theory/wall/foundations/L290_mahler_windows_level_blind/_proof
@@ -102,10 +102,12 @@ a topological module over the other). The two displayed pairings are
 the standard ones. QED (3c).
 
 **(4a) X: nonempty, compact, invariant, in-class, integer-free.**
-*Nonempty.* u := (10010)^infinity is golden-mean, and any factor of
-length L is covered by ceil(L/5) + 1 consecutive periods and covers
-at least floor(L/5) - 1 whole periods, each period containing
-exactly two 1s: the 1-count is within 2 of 2L/5, so the frequency
+*Nonempty.* u := (10010)^infinity is golden-mean, and a factor of
+length L = 5k + r (0 <= r <= 4) splits into k consecutive length-5
+blocks, each a rotation of 10010 with exactly two 1s, and r further
+symbols holding at most two 1s (no length-4 factor of u has three):
+the 1-count lies in [2k, 2k + 2] and 2L/5 = 2k + 2r/5 in
+[2k, 2k + 8/5], so the 1-count is within 2 of 2L/5 and the frequency
 lies in [2/5 - 2/L, 2/5 + 2/L], inside [39/100, 41/100] whenever
 2/L <= 1/100, i.e. L >= 200. Since L0 >= 340, u in Sigma_win.
 

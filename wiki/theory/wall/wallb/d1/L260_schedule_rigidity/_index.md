@@ -68,13 +68,13 @@ statement: |
   of whose rotations start with the same parity, a case that only
   ADDS defects), so its
   DEFECT COUNT is at least N/(log2(x_s + 1) + alpha N (L3 - 1) +
-  log2(d + a) + 1) - 1, tending to 1/(alpha (L3 - 1)) as N grows:
-  a positive constant per window, independent of N. Window exhibit
-  from x_0 = 2^60 - 5, N = 3000: 1447 agreement blocks (block count
-  under the maximal-agreement greedy tiling that _proof.md and the
-  evidence code fix; other block conventions count the same window
-  differently), maximal block 60 (the constructed prefix, never
-  again).
+  log2(d + a) + 1) - 1, tending to 1/(alpha (L3 - 1)) - 1 as N
+  grows: a positive constant per window, independent of N. Window
+  exhibit from x_0 = 2^60 - 5, N = 3000: 1447 agreement blocks
+  (block count under the maximal-agreement greedy tiling that
+  _proof.md and the evidence code fix; other block conventions count
+  the same window differently), maximal block 60 (the constructed
+  prefix, never again).
   T4 (GENERAL q). The sign law is q-uniform: at q in {5, 9},
   q^k > 2^p forces x_w^{(q)} = c_w^{(q)}/(2^p - q^k) < 0. Censuses
   FENCED at p <= 8: q = 5 negative integer realizers {-1, -2} =
@@ -126,7 +126,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:10:00Z
-updated: 2026-10-07T16:44:37Z
+updated: 2026-10-07T19:44:06Z
 ---
 
 # theory/wall/wallb/d1/L260_schedule_rigidity
@@ -265,7 +265,13 @@ as conjuncts or the statement re-scoped, then a fresh fidelity audit at its
 own revision, graded by a separate grader, with the clean-checkout Lean
 gate run by a non-author at promotion. The statement text is unchanged
 since the reviewed revision; the lowering change of 2026-09-17T20:31:07Z
-changed only standing prose. On 2026-09-19 the axiom audit program
+changed only standing prose. On 2026-10-07 the statement's per-window
+DEFECT COUNT limit was corrected from "tending to 1/(alpha (L3 - 1))" to
+"tending to 1/(alpha (L3 - 1)) - 1", the limit of the displayed bound
+N/(log2(x_s + 1) + alpha N (L3 - 1) + log2(d + a) + 1) - 1 itself (still
+positive, as alpha <= 1 < 1/(L3 - 1)), with _proof.md's per-window
+corollary corrected for the same slip, so the statement differs from the
+reviewed text in that clause alone. On 2026-09-19 the axiom audit program
 (`lean/Audit/Main.lean`) began admitting compiler axioms of the
 `native_decide` shape under the rule of `docs/compiler_trust.md`, recording
 them in `lean/Manifest.json`; the 23 conjuncts the Lean statement renders

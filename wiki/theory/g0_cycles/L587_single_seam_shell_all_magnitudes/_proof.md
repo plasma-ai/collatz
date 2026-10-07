@@ -5,7 +5,7 @@ desc: Proof dossier for L587, the single-seam shell at every magnitude (candidat
 tags: []
 sources: []
 created: 2026-07-29T19:48:53Z
-updated: 2026-10-07T19:56:32Z
+updated: 2026-10-07T20:13:46Z
 ---
 
 # Proof: the single-seam shell at every magnitude
@@ -241,7 +241,7 @@ fired witness at every such row.) Two subcases by which term attains
 - **H-low, `V + p <= p+p'-2`, i.e. `V <= p'-2`.** Then
   `X_0 = 2^{p'-2-V} 3^{s+1-c}`, `X_1 = N'|D'|`. By (V*),
   `log_3 X_0 = (p'-2-V)/alpha + (s+1-c)
-  <= q' + 1 - c + (mu[delta<0] - 0.83)/alpha <= q' + K + 1.2` (the same
+  <= q' + 1 - c + (mu[delta<0] - 0.81)/alpha <= q' + K + 1.2` (the same
   `mu log_3 2 <= K + log_3 2` accounting as in T), and
   `log_3 X_1 <= q' + K + log_3(0.8/q) < q' + K`. Both below `B_0/9` when
   `q - q' >= Q + K + 4`.

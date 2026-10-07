@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:54:59Z
-updated: 2026-09-18T07:48:21Z
+updated: 2026-10-07T20:46:17Z
 ---
 
 # theory/models_computation/L115_bounded_excess_fragments/evidence
@@ -21,14 +21,13 @@ updated: 2026-09-18T07:48:21Z
 
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/main.py|main.py]]: ...
 
-[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/_index|verify/]]: Independent verification records for L115: refutation_review/
-(verdict refuted-as-stated on clause (ii); grade PASS, no tier), answered
-by the clause (ii) repair;
-refutation_review_2/ (the repaired statement; verdict
-refutation-failed; grade WITHHELD on part (e) alone, no tier), answered
-by the statement-surface repairs; refutation_review_3/ (the
-statement as it now stands; verdict refutation-failed; grade PASS, tier 1
-in force), which the claim's tier 1 cites.
+[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/_index|verify/]]: Verification records for L115: refutation_review/ (refuted-as-stated
+on clause (ii); PASS, no tier); refutation_review_2/ (refutation-failed;
+WITHHELD, no tier); refutation_review_3/ (the statement before
+2026-10-07; refutation-failed; PASS, tier 1 for that text, not for the
+E = 32 vacuity sentence); refutation_review_4/ (the statement frozen
+2026-10-07; graded refuted-as-stated on that sentence; first grade VOID,
+second PASS, no tier), answered by the 2026-10-07 repair.
 
 ***
 

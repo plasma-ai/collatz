@@ -23,7 +23,10 @@ statement: |
   write M = 2^s 3^t u with gcd(u, 6) = 1, and set
   P2 = ord(2 mod 3^t u), P3 = ord(3 mod 2^s u) (ord(x mod 1) = 1).
   THEOREM: (i) for j >= s, a >= t the residue d(j, a) mod M depends
-  exactly on (j mod P2, a mod P3); (ii) the admissible set
+  only on (j mod P2, a mod P3), and the periods are exact: for
+  j, j' >= s, 2^j = 2^{j'} (mod M) iff j = j' (mod P2), and for
+  a, a' >= t, 3^a = 3^{a'} (mod M) iff a = a' (mod P3); (ii) the
+  admissible set
   A(M) = {d(j, a) mod M : j >= s, a >= t} is EXACTLY the set of the
   P2 * P3 cell-representative residues (representatives lifted past
   the floors) — a proper subset of Z/M in general (A(8) = {5, 7},
@@ -54,7 +57,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:12:28Z
 ---
 
 # theory/models_computation/L108_denominator_realization
@@ -171,7 +174,11 @@ arithmetic, two-directional admissible-set enumeration, below-floor witness
 hunts, lattice and coverage batteries — is recorded at the
 [[research/models_computation/denominator_realization_l108/doors/refute_the_realization/_index|refute_the_realization]]
 door, walled by the finite exactness of every check. No Lean declaration exists
-for this claim in this tree.
+for this claim in this tree. On 2026-10-07 the statement's part (i) was
+corrected from "depends exactly on (j mod P2, a mod P3)" to "depends only on (j
+mod P2, a mod P3)" with the exact periods stated separately for 2^j and 3^a, as
+the proof's part (i) derives them: the cell-to-residue map is not injective in
+general (M = 5 has sixteen cells and five residues).
 
 ## Roadmap
 

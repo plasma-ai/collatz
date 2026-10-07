@@ -54,7 +54,7 @@ status: proved
 tier: 0
 depends_on: [L115, L494]
 created: 2026-07-23T17:40:00Z
-updated: 2026-10-07T19:49:02Z
+updated: 2026-10-07T20:49:42Z
 ---
 
 # theory/models_computation/L495_truncated_spectral_ladder
@@ -178,10 +178,12 @@ a finite family of exact integer or rational comparisons, executed
 in full by the evidence in both modes. Machine evidence green in
 quick and full modes. Author-recorded (tier 0): that proof and the
 machine evidence under `evidence/` are the warrant on this page; the
-premise L115 reads tier 1 in the live ledger on the refutation review
-filed under its `evidence/verify/refutation_review_3/` (it
-read tier 0 as of 2026-09-18T06:56:03Z), and L494 is consumed at the
-standing on its own card. L115's statement was repaired on 2026-09-18
+premise L115 reads tier 0 in the live ledger from 2026-10-07 (its
+statement was corrected that day and the review of the corrected
+statement asserted no tier, a side clause of its part (ii) refuted as
+stated with every theorem standing; it read tier 1 on the review filed
+under its `evidence/verify/refutation_review_3/`), and L494 is consumed
+at the standing on its own card. L115's statement was repaired on 2026-09-18
 (the repaired statement is the subject of L115's second review, as of
 2026-09-18T02:48:12Z) -- clause (ii)'s upper implication,
 refuted-as-stated over num/den > 2 by the review recorded under
@@ -232,8 +234,8 @@ claim in this tree.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
   of an independent fresh-context refutation review naming its subject
   revision, paths and verdict, graded by a separate grader, with the
-  premises L115 and L494 reading tier at least 1 at filing (L115 reads
-  tier 1 and L494 tier 0 in the live ledger). The review described in
+  premises L115 and L494 reading tier at least 1 at filing (both read
+  tier 0 in the live ledger). The review described in
   Standing left only its checker and engine there.
 - [ ] Identify sup_E r_E --
   [[research/models_computation/truncated_spectral_ladder_l495/doors/close_the_sup/_index|close_the_sup]]

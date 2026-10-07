@@ -65,9 +65,11 @@ statement: |
   threshold A >= 3^k - 1); the named parity/word channel is dead by
   entailment (L132); the pure-lattice case of (MI-b) necessity
   holds at every depth (L152: per-depth straggler nonemptiness);
-  sufficiency's h = 1 BOOKKEEPING half holds (L133: pin +
-  unbounded-depth cuts + congruence base give exact
-  self-propagation with zero discarded mass). The COVER half
+  sufficiency's h = 1 BOOKKEEPING half holds on the +1 side (L133,
+  +1 side only: the affine state sigma_1 determines one generation
+  exactly, zero discarded mass, and its pullbacks determine
+  generation g on an affine filtration growing per generation;
+  no pin is consumed). The COVER half
   (residual emptiness) and the affine-refinement case of (MI-b)
   necessity are OPEN and asserted by nothing here. (III) MI-1
   (named open target, NOT asserted): with enrichments pinned to the
@@ -84,7 +86,7 @@ status: proved
 tier: 0
 depends_on: [L15, L16, L57, L88, L132, L133, L152, L153, L162]
 created: 2026-07-23T22:55:00Z
-updated: 2026-10-07T19:48:49Z
+updated: 2026-10-07T20:11:29Z
 ---
 
 # theory/g2_divergence/c2/L151_missing_ingredient_characterization
@@ -202,6 +204,13 @@ Definition R1 name the objects Hypothesis MI quantifies over.
 Machine evidence green end to end.
 The open flanks -- MI-1 in the pinned grammar, the
 affine-refinement case, the cover half -- are doors, not claims.
+On 2026-10-07 the statement's (II)(c) gloss of L133 was corrected
+from "pin + unbounded-depth cuts + congruence base give exact
+self-propagation with zero discarded mass" to the +1-side
+one-generation determination by the affine state sigma_1 on a
+growing affine filtration, with no pin consumed (L133 statement
+(b) and its +1-side scope note); the sufficiency bookkeeping flank
+is weakened to the +1 side.
 
 Recorded by its author (tier 0). This card describes a fresh-context
 refutation review -- fidelity checked against the old proof page's full

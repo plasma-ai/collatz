@@ -106,8 +106,8 @@ statement: |
   cannot certify (L103 context). The once-announced "~0.17 sign
   contribution" is NOT this quantity and does not reproduce from
   these endpoints (gap factor ~3.4): it measures the
-  different-baseline gap between the C1-free one-step grade and
-  the windowed grade, certified as the two-sided bracket
+  different-baseline gap between the C1 = 0 windowed control grade
+  (L160) and the windowed grade, certified as the two-sided bracket
   [0.1597, 0.1708] (L175's leg, with the windowed engine itself at
   L130) -- two baselines, both certified, no discrepancy. [map:
   shortcut-form sign family T_eps; the shared tools package fixes
@@ -116,7 +116,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T21:10:00Z
-updated: 2026-10-07T19:52:57Z
+updated: 2026-10-07T20:11:58Z
 ---
 
 # theory/wall/sign_datum/L154_signed_term_stress_test
@@ -301,9 +301,10 @@ content is unchanged (see the rewording note on the
 [[theory/wall/sign_datum/L154_signed_term_stress_test/evidence/verify/_index|evidence/verify/]]
 page). On 2026-10-07 the calibration paragraph and the proof's
 section 6 were corrected to name the ~0.17 baseline as L160's
-C1 = 0 windowed control grade, not a one-step grade; the
-statement's "C1-free one-step grade" carries the same misnaming
-and is left for adjudication. Door:
+C1 = 0 windowed control grade, not a one-step grade. On
+2026-10-07 the statement's calibration clause was corrected from
+"the C1-free one-step grade" to "the C1 = 0 windowed control grade
+(L160)", per L160 statement (iii) and L175 consequence (ii). Door:
 [[research/wall/sign_datum/signed_term_stress_test_l154/doors/open_input_families/_index|open_input_families]]
 (open).
 

@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:18:13Z
-updated: 2026-07-24T01:18:13Z
+updated: 2026-10-07T20:10:35Z
 ---
 
 # Proof of L348 (run-count law, kernel form)
@@ -92,17 +92,26 @@ circle map, no seam gluing enters. Let R_m(w) denote the set of odd
 x in W realizing the in-window word w of length m, and
 p_W(m) := #{w : R_m(w) nonempty}.
 
-**Realizer sets are integer intervals (word_convex).** With the
+**Realizer sets lie in disjoint intervals (word_convex).** With the
 word fixed, the i-step image x_{i+1} = (3^i x + t_i)/2^{E_i} is a
-strictly increasing affine function of x. The condition "x realizes
-w" is the conjunction over i = 0..m of: x_{i+1} in W, and the
-letter at x_i equals v_i, i.e., x_i < c or x_i >= c per part (a).
-Each conjunct is a threshold condition on an increasing affine
-image of x, hence a condition of the form (x <= A) or (x >= B).
-The intersection is an interval of integers (intersected with the
-odd points, which preserves interval order); in particular the
-realizer sets of the distinct length-m words are disjoint intervals
-ordered along W.
+strictly increasing affine function of x. Let I(w) be the set of
+integers x satisfying, over i = 0..m: x_{i+1} in W, and the letter
+condition at x_i, i.e., x_i < c for v_i = 1 or x_i >= c for
+v_i = 2 per part (a). Each conjunct is a threshold condition on an
+increasing affine image of x, hence a condition of the form
+(x <= A) or (x >= B), so I(w) is an interval of integers. Every
+realizer of w lies in I(w): along its orbit each x_i is an odd
+point of W with in-window successor, so part (a) ties its letter to
+its side of c.
+For distinct length-m words w, w', I(w) and I(w') are disjoint: at
+the first index i where they differ, the two words give x the same
+image x_i, which cannot lie both below c and at or above c. The
+realizer sets themselves need not be intervals of odd integers --
+realization also requires each fixed-letter image to be an odd
+integer, a congruence on x (at P = 64 the word (1) is realized by
+67, 71, 75, 79, 83 only) -- but R_m(w) lies in I(w), and the I(w)
+of the distinct length-m words are disjoint intervals ordered
+along W.
 
 **At most one left-special word per length (special_unique).** Call
 w (length m) left-special if both 1w and 2w are realized in-window,
@@ -110,9 +119,9 @@ i.e., R_m(w) contains a letter-1 image of some in-window point and
 a letter-2 image of another. By the zones of part (a), letter-1
 images satisfy 2y >= 3P+1 and letter-2 images 2y <= 3P-1; so a
 left-special w has realizers on both sides of the gap. The
-realizer sets of distinct length-m words being disjoint intervals,
-at most one of them can contain points on both sides of the fixed
-gap. ∎
+realizer sets of distinct length-m words lying in disjoint
+intervals I(w), at most one of them can contain points on both
+sides of the fixed gap. ∎
 
 **Complexity (p_W(m) <= m+1).** Every realized word of length m+1
 is v w where w (its last m letters) is realized by the image point
@@ -155,11 +164,17 @@ N_j(L) <= 2^{j-E_min(L)} + L, and its L338(b) sharpening
 2^{j-E_dyn(L)} + L. For L >= L3(j) the cap here is <= L, which
 neither block form goes below (both carry the addend L); so from
 the threshold on, this law's constants supersede by improvement.
-Below the threshold, the bound here is
-L(floor(2^{j+1}/3^{L-1}) + 1), whose exponential term carries the
-prefactor L; the block forms, with prefactor 1 on their
-exponential terms, are then smaller. All three statements are
-true and stand; consumers cite the pointwise minimum. Part (c) is
+Below the threshold, the bound here is L(f + 1) with
+f := floor(2^{j+1}/3^{L-1}) >= 1, whose exponential term carries the
+prefactor L. The L338(b) form is then smaller: E_dyn(L) >=
+floor((L-1) log2 3) gives 2^{E_dyn(L)+1} > 3^{L-1}, so
+2^{j-E_dyn(L)} < 2^{j+1}/3^{L-1} and, being an integer or below 1,
+2^{j-E_dyn(L)} <= f, whence 2^{j-E_dyn(L)} + L <= f + L < L(f + 1)
+for L >= 2. The L335(c) form, with exponent E_min(L) <= E_dyn(L), is
+not smaller at every j: at j = 122, L = 78 (below L3(122) = 79) the
+bound here is 78 (1 + 1) = 156 and L335(c) gives
+2^{122-115} + 78 = 206. All three statements are true and stand;
+consumers cite the pointwise minimum. Part (c) is
 what removes L335(b) from the proof above -- nothing in sections
 1-4 mentions arcs, cuts, or the circle. ∎(d)
 

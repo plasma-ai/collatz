@@ -139,15 +139,18 @@ statement: |
   the pinch's failure from `t = gamma lambda_M` to every `t` above it.
   Both comparisons are in the evidence, together with the fact that the
   same point comparison FAILS at `7.5 * 10^13` (and the envelope directly
-  permits a `t` above the `7.5 * 10^13` line at `M = 3`), so (3.2)'s
-  coefficient is not slack by more than the `5*10^11` grid it was located
-  on. ∎
+  permits a `t` above the `7.5 * 10^13` line at `M = 3`), so this envelope
+  cannot give a linear coefficient below `7.5 * 10^13`; the point
+  comparison first closes at `9.4 * 10^13` on the `5*10^11` grid it was
+  located on (computed, not gated). ∎
 
   **(c) Monotone refinement (sharp).** `R_M` is nondecreasing, so
   `d <= Psi_k` implies `d <= Psi_{k+1} := R_M(Psi_k)/log 3`.  Seeded at
-  (3.1) this reaches the envelope's own crossover — the largest `t` with
-  `t log 3 < R_M(t)` — within eight rounds at every tested conductor from
-  `M = 1` to `M = 10^100`.  Every stage is a theorem; no dovetailing and no
+  (3.1) this approaches the envelope's own crossover — the largest `t` with
+  `t log 3 < R_M(t)` — from above, ending within a factor 2 of it after at
+  most eight rounds at every tested conductor from `M = 1` to
+  `M = 10^100` (the gated bound; the computed ratios are below
+  `1 + 10^{-11}`).  Every stage is a theorem; no dovetailing and no
   equality-decision assumption enter.
 
   ## 4. The orbit consequence
@@ -303,7 +306,7 @@ status: proved
 tier: 0
 depends_on: [L29, L328, L379, L591]
 created: 2026-07-30T06:40:00Z
-updated: 2026-10-07T19:35:08Z
+updated: 2026-10-07T20:10:20Z
 ---
 
 # theory/g1_tower/L610_two_run_hop_ceiling
@@ -429,6 +432,16 @@ read live" on L328 in §2 and "L328, tier 1, read live" in §6 match the
 live ledger again: L328 read tier 0 from 2026-09-17, when it was lowered,
 until the record filed on 2026-09-18 under
 `evidence/verify/refutation_review/` on its own card returned it to tier 1.
+On 2026-10-07 the statement's §3(b) closing clause was corrected from
+"(3.2)'s coefficient is not slack by more than the `5*10^11` grid" to
+"this envelope cannot give a linear coefficient below `7.5 * 10^13`",
+with the point comparison first closing at `9.4 * 10^13` on that grid
+(`evidence/main.py`, `mutation_controls` and the ungated
+`least_certified_gamma`), and its §3(c) clause from "reaches the
+envelope's own crossover within eight rounds" to "approaches it from
+above, ending within a factor 2 of it" (`evidence/main.py`, the
+`refinement_within_2x_of_crossover` check; the computed ratios are
+below `1 + 10^{-11}`).
 
 The paragraph below records the pre-pass verification state, kept for
 the record. The statement survived two same-chain fresh-context

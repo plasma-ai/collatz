@@ -37,8 +37,8 @@ statement: |
   a loop-admitting (q, c), appending the forced trailing letter
   s = v_2(q + c) to any realized INTO-1 word gives a realized
   INTO-1 word with rho' = q rho + 2^E and v_0' = v_0. The rho
-  transform alone is letter-blind (ANY trailing letter e yields a
-  realized word with rho' = q rho + 2^E), but v_0 preservation
+  transform alone is letter-blind (EVERY realized extension by a
+  trailing letter e has rho' = q rho + 2^E), but v_0 preservation
   requires the letter pin: at (3, +1) the word (2) (v_0 = 1)
   appended with e = 8 is realized INTO-1 from v_0' = 113. The margin
   s transforms by s' = (q s + 1)/2^{v_2(q+c)}, and s = c is a
@@ -89,7 +89,7 @@ status: proved
 tier: 0
 depends_on: [L214, L233, L245]
 created: 2026-07-23T23:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:09:41Z
 ---
 
 # theory/wall/wallb/value_law/L253_margin_collatz_comparison
@@ -194,7 +194,18 @@ as reviewer legs. No report of that adjudication (subject revision,
 paths, scope, verdict, independence section) and no grade by a separate
 grader is retained, and the statement was repaired after the described
 pass, so the description confers no tier. The consumed premises L214,
-L233 and L245 read tier 0 in the live ledger.
+L233 and L245 read tier 0 in the live ledger. On 2026-10-07 the
+statement's letter-blind clause was corrected from "ANY trailing
+letter e yields a realized word with rho' = q rho + 2^E" to "EVERY
+realized extension by a trailing letter e has rho' = q rho + 2^E":
+at (3, +1) the word (2) extended by e = 4 or 6 has no integral start
+(2^{E+e} - rho' = 57 or 249, not divisible by 9). On the same date
+the proof's append step was repaired: it derived rho' = q rho +
+c (2^a - q) 2^E for every appended letter a by assuming v_0' = v_0,
+which holds only at a = s (at (3, +1), word (2), a = 8 it gives 1015
+against the true 7); it now derives rho' = q rho + 2^E for every
+realized extension from the closed form of rho and keeps the
+subtraction for a = s alone.
 
 ## Roadmap
 

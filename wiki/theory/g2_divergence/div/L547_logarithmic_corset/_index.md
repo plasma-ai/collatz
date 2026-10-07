@@ -55,7 +55,7 @@ depends_on:
   - L335
   - L343
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T19:33:41Z
+updated: 2026-10-07T20:09:20Z
 ---
 
 # theory/g2_divergence/div/L547_logarithmic_corset
@@ -150,7 +150,10 @@ refutation reviews filed under their `evidence/verify/` (L335 on
 `refutation_review_2/`, after reading tier 0 from 2026-09-18 for want
 of a retained record of its own); L343 reads tier 0 (lowered for want of a
 retained record of its own; as of 2026-09-17 all four read tier 1); the four
-are consumed at the standing on their own cards.
+are consumed at the standing on their own cards. On 2026-10-07 the
+proof's §7 per-group bound was corrected from \(k^{-(1+\varepsilon)}\) to
+\(Kk^{-(1+\varepsilon)}\), restoring the constant of the hypothesis on
+\(R_j\); convergence and clause (e) are unaffected.
 
 **Standing addendum (verification pass).**  The commissioning manager graded
 the contract-complete report of the isolated fresh-context verifier against

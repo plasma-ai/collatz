@@ -104,7 +104,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T03:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:09:01Z
 ---
 
 # theory/wall/wallb/d4_d5/L205_terras_instrument
@@ -253,7 +253,15 @@ SIGMA wall leg, run together, both kill-only) is stated as content in
 the statement's verdict clause; it is the door's standing discipline,
 and this row is the door's proof that the discipline bites in both
 directions at once: the same construction that works at q = 3 dies
-twice at q in {5, 9} and transports untouched to the twin.
+twice at q in {5, 9} and transports untouched to the twin. On
+2026-10-07 two forcing-theorem steps of the proof were corrected:
+the telescoping from "exactly the committed inequality" (read off
+the squared product) to the committed inequality as the sum of the
+per-block log bounds, the squared product giving the weaker slack-1
+form the evidence replays; and the dichotomy's hypothesis from
+limsup B_N/N < p*_3(K) to liminf B_N/N < p*_3(K), argued along a
+subsequence, which the stated liminf conclusion needs. The
+statement is unchanged.
 
 **L204 citation boundary.**
 [[theory/wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]] is refuted as

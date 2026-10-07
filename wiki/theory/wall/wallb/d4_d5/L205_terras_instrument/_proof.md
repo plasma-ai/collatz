@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:00:00Z
-updated: 2026-10-07T19:34:02Z
+updated: 2026-10-07T20:09:01Z
 ---
 
 # Proof of L205 (Terras certificate family)
@@ -114,19 +114,24 @@ telescoped SQUARED form -- exceptional block:
 needs no logarithm at all; the c_w <= 3^o 2^(K-o) bound itself is
 machine-enforced on every class at K <= 12.)
 
-**Telescoping.** Multiplying the per-block squared bounds over the
-first N blocks:
+**Telescoping.** Summing the per-block log bounds over the first N
+blocks gives the committed inequality
+log2 x_NK - log2 x_0 <= -delta_3(K) G_N + (K(L_3 - 1) + s_K) B_N.
+Multiplying the per-block squared bounds instead gives
 
 x_NK^2 2^(K G_N) 2^(2K B_N) <= x_0^2 3^(o* G_N) (4 3^(2K))^(B_N),
 
-which in log form is exactly the committed inequality
-log2 x_NK - log2 x_0 <= -delta_3(K) G_N + (K(L_3 - 1) + s_K) B_N.
+whose log form is the weaker slack-1 inequality
+log2 x_NK - log2 x_0 <= -delta_3(K) G_N + (K(L_3 - 1) + 1) B_N,
+the form the evidence replays.
 
-**The dichotomy.** If additionally limsup B_N / N < p*_3(K) =
-delta_3(K) / (K(L_3 - 1) + s_K + delta_3(K)), then writing B_N = p N,
-G_N = (1 - p) N with p < p*: the right side is
-N (p (K(L_3 - 1) + s_K + delta_3(K)) - delta_3(K)) < 0 linearly in N,
-so log2 x_NK -> -infinity -- impossible for a positive integer orbit.
+**The dichotomy.** If additionally liminf B_N / N < p*_3(K) =
+delta_3(K) / (K(L_3 - 1) + s_K + delta_3(K)), fix p' < p*_3(K) with
+B_N <= p' N for infinitely many N. Along those N, with
+G_N = N - B_N, the right side is at most
+N (p' (K(L_3 - 1) + s_K + delta_3(K)) - delta_3(K)) < 0 linearly in N,
+so log2 x_NK -> -infinity along that subsequence -- impossible for a
+positive integer orbit.
 Hence every orbit either attains a value below n0_3(K) or carries
 exceptional-block frequency liminf B_N/N >= p*_3(K). The display
 bracket for p*_3(8): with K = 8, o* = 5, p* is a Möbius function of
