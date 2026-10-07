@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-06T00:00:00Z
+updated: 2026-10-07T08:24:44Z
 ---
 
 # Theorem 1.1: Thompson's group F is not amenable
@@ -72,7 +72,7 @@ The proof of Proposition 2.3 (Section 2.3, pages 5–7: the correlation
 comparison through exact covariance, the variance estimate and the
 averaged displacement bound) was read for its structure and is not
 verified; the construction of the displacement map in Appendix A (pages
-8–13) was not read beyond the statement of Proposition A.1. The source is
+8–11) was not read beyond the statement of Proposition A.1. The source is
 an unrefereed release preprint dated September 23, 2026.
 
 The result the corpus records is the bare conclusion and the shape of its

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:15:07Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:23:04Z
 ---
 
 # Introduction, pages 2–3: the carried count bounds
@@ -63,8 +63,8 @@ independent of Γ such that for all tuples a outside finitely many
 most C."
 
 The references as printed on page 11: [5] J.-H. Evertse, K. Győry,
-C. L. Stewart, R. Tijdeman, S-unit equations in two unknowns, Invent. Math.
-92 (1988), 461–477; [6] J.-H. Evertse, H. P. Schlickewei, W. M. Schmidt,
+C.L. Stewart, R. Tijdeman, S-unit equations in two unknowns, Invent. Math.
+92 (1988), 461–477; [6] J.-H. Evertse, H.P. Schlickewei, W.M. Schmidt,
 Linear equations in variables which lie in a multiplicative group, Ann.
 Math. 155 (2002), 807-836; [8] G. Rémond, Sur les sous-variétés des tores,
 Compos. Math. 134 (2002), 337-366.

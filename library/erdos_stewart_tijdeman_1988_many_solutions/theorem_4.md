@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:55:36Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:24:28Z
 ---
 
 # Theorem 4: x + y = z with exp((4 − ε)(s/log s)^{1/2}) S-unit solutions
@@ -21,9 +21,10 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-Setting (§2, page 48): S = {p_1, ..., p_s} is a set of prime numbers, and
-an S-unit equation over Q is (11) ax + by = cz in integers x, y, z composed
-of primes from S; P(n) denotes the greatest prime factor of n (§1, page 38).
+Setting (§2, page 48): S = {p_1, ..., p_s} is a set of prime numbers, a, b
+and c are non-zero integers, and an S-unit equation over Q is (11)
+ax + by = cz in integers x, y, z composed of primes from S; P(n) denotes the
+greatest prime factor of n > 1 (§1, page 38).
 
 Theorem 4 (page 49). Let ε be a positive real number. There exists a number
 s_0(ε), which is effectively computable in terms of ε, such that if s is an

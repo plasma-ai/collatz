@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:55:36Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:44:55Z
 ---
 
 # Erdős–Stewart–Tijdeman (1988): equations with many solutions
@@ -71,14 +71,26 @@ S-unit equation x + y = z in coprime positive integers composed of primes
 from S, and the Győry–Stewart–Tijdeman theorem that some a + b (a in A, b in
 B, |A| = k ≥ |B| = l ≥ 2) has greatest prime factor exceeding
 C log k loglog k. §1 (pages 38–48) treats the Erdős–Turán problem: Theorem 1
-(page 39) shows that C log k loglog k cannot be replaced by
-(log k loglog k)², and Theorem 2 treats l = δ log k through the Dickman
-function; both rest on Lemma 1, a combinatorial result the paper calls
-fundamental for all its results, on Lemma 2, the Canfield–Erdős–Pomerance
-estimate for the count ψ(N, t) of smooth integers, and on Lemma 3, which
-produces sets A, B of integers with every product a(a + b) smooth. §2 (pages
-48–51) turns to S-unit equations over Q: with S = {p_1, ..., p_s} a set of
-prime numbers, (11) ax + by = cz in integers composed of primes from S; the
+(page 39), which for 0 < ε < 1, f with f(x) → ∞ and f(x)/log x monotone
+non-increasing, k large and 2 ≤ l ≤ (log k)/f(k) gives distinct positive
+integers a_1, ..., a_k and distinct non-negative integers b_1, ..., b_l with
+P(∏_{i,j} (a_i + b_j)) < ((1 + ε)((log k)/l) log((log k)/l))^l, from which
+the introduction deduces that for l = 2 the bound C log k loglog k cannot be
+replaced by ((1/4) + ε)(log k loglog k)² for any ε > 0, and Theorem 2
+(page 43), which for 0 < ε, θ < 1 and 2 ≤ l ≤ θ log k bounds the same
+P(∏_{i,j} (a_i + b_j)) by k^{h(θ)+ε},
+h(θ) = min_{u ≥ 1} (1 − θ log ρ(u))/u with ρ the Dickman function; both rest
+on Lemma 1 (page 39), a combinatorial result the paper calls fundamental for
+all its results, on Lemma 2 (page 40), the Canfield–Erdős–Pomerance lower
+bound for the count ψ(x, y) of integers up to x free of prime divisors
+larger than y, and on Lemma 3 (page 40), which for constants c ≥ 1 and
+0 < δ < 1, f as in Theorem 1, N large and 2 ≤ l ≤ (log N)/f(N) produces m
+distinct integers a_1, ..., a_m in {1, ..., N} and integers
+0 = b_1 < b_2 < ... < b_l < N with P(∏_{i,j} (a_i + b_j)) ≤ t, where
+m = ⌈exp{(1 − δ)((log N)/log((log N)/l))(1 + (log c)/l)}⌉ and
+t = ⌊c((log N)/l)^l⌋. §2 (pages 48–51) turns to S-unit equations over Q:
+with S = {p_1, ..., p_s} a set of prime numbers and a, b, c non-zero
+integers, (11) ax + by = cz in integers composed of primes from S; the
 section recalls Mahler's finiteness, Evertse's bound 3 × 7^{2s+3} for coprime
 solutions, and the Evertse–Győry–Stewart–Tijdeman theorem that outside
 finitely many equivalence classes the equation has at most two coprime
@@ -102,14 +114,17 @@ exp(s^{2/3 + ε}) for s > C_2(ε). §3 (pages 51–54) treats Thue–Mahler
 equations: the Corollary (page 52) turns Theorem 4 into
 exp((4 − ε)(s/log s)^{1/2}) solutions of xy(x + y) = p_1^{z_1} ··· p_s^{z_s}
 in non-negative integers with gcd(x, y) = 1, and Theorem 5 (page 53) gives,
-for ε > 0 and l ≥ 2, a monic F(X) ∈ Z[X] of degree l with distinct roots for
-which F(x) = p_1^{z_1} ··· p_s^{z_s} has at least
-exp{(l² − ε) s^{1/l}/(log s)^{(l−1)/l}} solutions for s ≥ s_0(ε, l), so
+for ε > 0, l ≥ 2 and 2 = p_1, p_2, ... the sequence of primes, a monic
+F(X) ∈ Z[X] of degree l with distinct roots for which
+F(x) = p_1^{z_1} ··· p_s^{z_s} has at least
+exp{(l² − ε) s^{1/l}/(log s)^{(l−1)/l}} solutions in non-negative integers
+x, z_1, ..., z_s for s ≥ s_0(ε, l), so
 Evertse's exp(n³(4s + 7)) cannot be replaced by exp(n² s^{1/n}/log s); the
 Remark (page 54) notes that this F has only rational integer zeros and that
 the irreducible case remains open. Every count in the paper is a lower
-bound obtained by construction, with thresholds s_0 effectively computable
-in the stated parameters and never given numerically.
+bound obtained by construction, with thresholds (on k in §1, s_0 in §§2–3)
+effectively computable in the stated parameters and never given
+numerically.
 
 The corpus consumes Theorem 4 as a fence on how uniform a solution count can
 be, never as an input to a claim.
@@ -160,10 +175,9 @@ distinct from the held
 **Read status: claims checked.** §0 (pages 37–38), the opening of §2 with
 Theorems 3 and 4 (pages 48–49), the proof of Theorem 4 (page 51), the
 Corollary (page 52), Theorem 5 (page 53) and the Remark (page 54) were read
-clause by clause on the page images of the Numdam copy. Theorems 1–2 and the
-lemmas of §1 were read only through the introduction's description and their
-opening words in the text layer. No proof is verified, and no threshold
-s_0 was evaluated.
+clause by clause on the page images of the Numdam copy, as were the
+statements of Theorems 1–2 and Lemmas 1–3 of §1 (pages 39–43), whose proofs
+were not read. No proof is verified, and no threshold s_0 was evaluated.
 
 ## Extracted result
 

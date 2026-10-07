@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-22T05:58:28Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:44:55Z
 ---
 
 # Amou–Matala-aho–Väänänen (2007): Siegel–Shidlovskii theory for q-difference equations
@@ -88,7 +88,7 @@ pages 333–334) supplies a fact about linear difference equations used
 there. A note added in proof (page 334) records Bertrand's independent
 analogue of Theorem 2.1. No page of the corpus consumes this part.
 
-The second part (Sections 5–10, pages 318–333) is the arithmetic
+The second part (Sections 5–10, pages 318–332) is the arithmetic
 application the corpus cites. Here 𝕂 is a number field, of degree κ over
 ℚ (the print's blackboard K; the plain K below is a constant), and the
 equation is
@@ -272,7 +272,7 @@ entry at T' = τn and closes, in its words, "in the usual way"
 debt D3, not held by the corpus. The shape of (5.5) is the shape of
 (6.8).
 
-**Sections 7–10 (pages 323–333), located.** Section 7 (pages 323–325)
+**Sections 7–10 (pages 323–332), located.** Section 7 (pages 323–325)
 solves (5.1) by the recurrences (7.1)–(7.2) and builds second-kind
 Padé-type approximations with Siegel's lemma; Section 8
 (pages 325–327) is the nonvanishing lemma: Lemma 8.1 (page 327) gives,
@@ -284,11 +284,12 @@ Theorem 5.1 from Theorem 6.1 on the interval [ϱ_1, ϱ_2] = [ϱ, ϱ + δm]
 (9.1) with the A and B of page 319; it takes μ as the larger of the two
 endpoint values and balances them by equating A/B at the two ends
 (9.3), whose unique positive solution is the root of (5.3); the same
-pages derive (5.6) at δ = 1/2, λ = −1. Section 10 (pages 328–333)
+pages derive (5.6) at δ = 1/2, λ = −1. Section 10 (pages 328–332)
 proves Corollary 5.1 from the q-difference system (10.3) that the
-f_{jμν} satisfy (Lemma 10.1), with Lemma 10.2 and Remark 10.1
-(page 332). Pages 327–328 were read on the page images to see where
-(5.3) and (5.6) come from; none of these arguments is verified here.
+f_{jμν} satisfy (Lemma 10.1), with Lemma 10.2 (stated on page 329,
+proved through page 332) and Remark 10.1 (page 332). Pages 327–328 were
+read on the page images to see where (5.3) and (5.6) come from; none of
+these arguments is verified here.
 
 **Hooks.** No theory page consumes a statement of this paper; the
 research pages below use it at their own standing, and this reading

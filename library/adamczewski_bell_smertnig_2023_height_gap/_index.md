@@ -6,7 +6,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:11:02Z
 ---
 
 # adamczewski_bell_smertnig_2023_height_gap
@@ -37,8 +37,9 @@ Held as
 545,607 bytes.
 
 Read status: **claims checked** for the Mahler definition, logarithmic absolute
-Weil height, Landau convention, and Theorems 1.1–1.2, pp. 2526–2528; proofs not
-verified. The [[adamczewski_bell_smertnig_2023_height_gap/theorems_1_1_1_2|result page]]
+Weil height, Landau convention, and Theorems 1.1–1.2, pp. 2526–2528, and for
+the k-kernel, k-automatic and k-regular definitions of Section 3.2,
+pp. 2533–2534; proofs not verified. The [[adamczewski_bell_smertnig_2023_height_gap/theorems_1_1_1_2|result page]]
 contains the five growth alternatives and the automatic/regular thresholds.
 The general-field extension and decision procedure are not separately extracted.
 Also read: the last paragraph of the proof of Theorem 4.3 (p. 2537) invokes

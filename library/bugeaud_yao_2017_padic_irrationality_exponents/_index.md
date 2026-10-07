@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:44:12Z
 ---
 
 # bugeaud_yao_2017_padic_irrationality_exponents
@@ -35,14 +35,18 @@ Yann Bugeaud and Jia-Yan Yao, *Hankel determinants, Pade approximations, and
 irrationality exponents for p-adic numbers*, Ann. Mat. Pura Appl. 196 (2017)
 929-946 (author manuscript; the published version is a distinct file with a
 different digest and is NOT this holding). Theorem 3.1 gives transcendence
-(and irrationality exponent 2) for values f(b) of Mahler-type functional
-equations f(z) = A/B + (C/D) f(z^d) at p-adic arguments b = p^w with
-nonvanishing denominators along the orbit and a nonzero Hankel-determinant
-subsequence; the Remark after its proof extends to rational arguments
-b = r p^w / s (r, s coprime, p dividing neither). The proof of Theorem 1.1
-displays the exact Thue-Morse functional equation
-z - (1-z^2)F(z) + (1-z^2)(1-z)F(z^2) = 0, and Theorem 4.1's proof supplies
-the nonzero Hankel subsequence from non-eventual-periodicity. Consumed by
+for values f(b) of integer-coefficient power series f satisfying a
+Mahler-type functional equation f(z) = A/B + (C/D) f(z^d) with A, B, C, D
+in Z[z] and d >= 2, at p-adic arguments b = p^w with B, C and D
+nonvanishing at every b^{d^m}, m >= 0, and a nonzero Hankel-determinant
+subsequence H_{n_i}(f) != 0 along an increasing sequence (n_i), and bounds
+the irrationality exponent by (1+rho) rho^3 min{rho^4, d} for
+rho = limsup n_{i+1}/n_i, so exponent 2 when rho = 1; the Remark after its
+proof extends to rational arguments b = r p^w / s (r != 0, s > 0 coprime,
+p dividing neither). The proof of Theorem 1.1 displays the exact Thue-Morse
+functional equation z - (1-z^2)F(z) + (1-z^2)(1-z)F(z^2) = 0, and Theorem
+4.1's proof supplies the nonzero Hankel subsequence from
+non-eventual-periodicity. Consumed by
 [[../wiki/research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/w_tm_witness_kill/_index|w_tm_witness_kill]]
 at (p, w, r, s) = (2, 7, 1, 243): F(128/243) transcendental in Q_2, hence
 the W_TM corner word's 2-adic seed is transcendental — one countable
@@ -90,3 +94,10 @@ Remark's transcendence clause rides [WX06, p. 464], read against the held
 text ([[wang_xu_2006_padic_transcendence_measures_mahler/_index|Wang–Xu]])
 and independently against the held Wang 2006
 paper's Theorem 1.
+
+Disclosure: on 2026-10-07 the digest's summary of Theorem 3.1 was corrected
+to the print's hypotheses (B, C and D nonvanishing at every b^{d^m}) and its
+bound (1+rho) rho^3 min{rho^4, d}, exponent 2 only when rho = 1, where it
+had read exponent 2 off a nonzero Hankel subsequence with nonvanishing
+denominators alone; the consumed instance above already carried B, C and D
+nonvanishing and the rho = 1 route.

@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:51:03Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:43:13Z
 ---
 
 # Juschenko–Monod (2013): topological full groups are amenable
@@ -47,37 +47,39 @@ pages) was not inspected. The pages read carry no printed usage notice.
 
 ## Digest and reading status
 
-Definitions (page 1). A Cantor system (T, C) is a homeomorphism T of the
-Cantor space C; it is minimal if T admits no proper invariant closed
-subset. The topological full group of (T, C) is the group of all
-homeomorphisms of C which are given piecewise by powers of T, each piece
-being open in C; it is countable and, by Giordano–Putnam–Skau, a complete
+Definitions (page 1). A Cantor system (T, C) consists of the Cantor
+space C and a homeomorphism T of C; the system is minimal when no proper
+closed subset of C is invariant under T. The topological full group of
+(T, C) is, in the paper's words, "the group of all homeomorphisms of C
+which are given piecewise by powers of T, each piece being open in C"
+(page 1); it is countable and, by Giordano–Putnam–Skau, a complete
 invariant of flip-conjugacy. The introduction recalls Matui's results --
 the commutator subgroup of the topological full group is simple for any
-minimal Cantor system, and is finitely generated if and only if (T, C) is
-conjugate to a minimal subshift -- and the Grigorchuk–Medynets conjecture
-that the topological full group is amenable, which Theorem A confirms.
+minimal Cantor system, and is finitely generated if and only if (T, C)
+is conjugate to a minimal subshift -- and the Grigorchuk–Medynets
+conjecture that the topological full group is amenable, which Theorem A
+confirms.
 
 [[juschenko_monod_2013_cantor_systems_amenable/theorem_a|Theorem A]]
-(page 1): the topological full group of any minimal Cantor system is
-amenable. The same page remarks that the statement fails as soon as two
-commuting homeomorphisms are allowed (Elek–Monod). Corollary B (page 1):
-there exist finitely generated simple groups that are infinite amenable,
-and 2^{aleph_0} non-isomorphic ones, by combining Theorem A with the
-Giordano–Putnam–Skau and Matui results. The method (pages 1–2): W(Z) is
-the group of bijections g of Z with |g|_w = sup_j |g(j) − j| finite; the
-topological full group of a minimal Cantor system embeds in W(Z) by
-identifying a T-orbit with Z (the homomorphism pi_p defined by
+(page 1): for every minimal Cantor system the topological full group is
+an amenable group. The same page remarks that the statement fails as soon
+as two commuting homeomorphisms are allowed (Elek–Monod). Corollary B
+(page 1): there exist finitely generated simple groups that are infinite
+amenable, and 2^{aleph_0} non-isomorphic ones, by combining Theorem A
+with the Giordano–Putnam–Skau and Matui results. The method (pages 1–2):
+W(Z) is the group of bijections g of Z with |g|_w = sup_j |g(j) − j|
+finite; the topological full group of a minimal Cantor system embeds in
+W(Z) by identifying a T-orbit with Z (the homomorphism pi_p defined by
 g(T^j p) = T^{pi_p(g)(j)} p, injective when the orbit of p is dense, page
-9); and Theorem C (page 2) states that the W(Z)-action on the collection
-of finite sets of integers admits an invariant mean giving full weight to
-the collection of sets containing 0. Section 2 builds the L^2 functions
-f_n on the Bernoulli space {0, 1}^Z behind Theorem C, Section 3 turns the
-mean into amenability criteria (Lemma 3.1, Proposition 3.3), and Section 4
-proves Theorem A on page 10 from Lemma 4.2 (for minimal T the image of
-pi_p has the ubiquitous pattern property), Lemma 4.1 (the stabilizers of
-the sets E△N are then locally finite) and Proposition 3.3. No proof is
-reproduced here.
+9); and Theorem C (page 2) states that the action of W(Z) on the finite
+subsets of Z admits an invariant mean giving full weight to the subsets
+that contain 0. Section 2 builds the L^2 functions f_n on the Bernoulli
+space {0, 1}^Z behind Theorem C, Section 3 turns the mean into
+amenability criteria (Lemma 3.1, Proposition 3.3), and Section 4 proves
+Theorem A on page 10 from Lemma 4.2 (for minimal T the image of pi_p has
+the ubiquitous pattern property), Lemma 4.1 (the stabilizers of the sets
+E△N are then locally finite) and Proposition 3.3. No proof is reproduced
+here.
 
 The corpus cites the paper on research pages only, as tier-0 literature
 context, and no claim consumes it.

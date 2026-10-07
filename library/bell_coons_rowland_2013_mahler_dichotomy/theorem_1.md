@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:11:02Z
 ---
 
 # bell_coons_rowland_2013_mahler_dichotomy/theorem_1
@@ -13,12 +13,13 @@ updated: 2026-10-05T06:03:24Z
 ***
 
 Source: [[bell_coons_rowland_2013_mahler_dichotomy/_index|Bell–Coons–Rowland]],
-arXiv:1210.2070v2, Theorem 1 on p. 3, with equation (2) on p. 2.
+journal print, Theorem 1 and the k-Mahler definition (2), both on p. 3.
 The authors attribute this result to Bézivin and supply a new proof.
 Read status: **claims checked**; proofs not verified.
 
 Fix an integer $k\ge2$. Let $F(z)\in\mathbb C[\![z]\!]$ be $k$-Mahler, meaning
-that for polynomials $a_0,\ldots,a_d\in\mathbb C[z]$ with $a_0a_d\ne0$,
+that there exist a non-negative integer $d$ and polynomials
+$a_0,\ldots,a_d\in\mathbb C[z]$ with $a_0a_d\ne0$ such that
 
 $$
 \sum_{i=0}^{d}a_i(z)F(z^{k^i})=0.

@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:11:17Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:43:41Z
 ---
 
 # Evertse (1984): sums of S-units and linear recurrences
@@ -68,14 +68,17 @@ The paper works over an algebraic number field K of degree D with a finite set
 S of primes (places) of K containing the infinite ones. An S-unit is an
 element with ‖α‖_v = 1 at every place outside S and an S-integer one with
 ‖α‖_v ≤ 1 there; page 226 prints "v ∈ S" in both clauses, a slip against the
-paper's own next sentence and every later use, which run the standard
-convention. The height ‖x‖ of a coordinate vector is the largest conjugate of
-a coordinate (display (2)) and H(X) the product over all places of the
-coordinate maxima (display (3)); for K = Q, ‖x‖ = H(X) exactly when the
-integer coordinates have gcd 1 (display (5)). A projective point is
-(c, d, S)-admissible when its coordinates can be chosen S-integral with
-∏_{v∈S} ∏_k ‖x_k‖_v ≤ c·H(X)^d (display (6)); the (1, 0, S)-admissible points
-are those whose coordinates can be chosen to be S-units.
+admissibility condition (6) and the "Clearly" sentence on page 227, and every
+later use, which run the standard convention. The height ‖x‖ of a coordinate
+vector is the largest conjugate of a coordinate (display (2)) and H(X) the
+product over all places of the coordinate maxima (display (3)); for K = Q,
+‖x‖ = H(X) exactly when the integer coordinates have gcd 1 (display (5)). A
+projective point is (c, d, S)-admissible when its coordinates can be chosen
+S-integral with ∏_{v∈S} ∏_k ‖x_k‖_v ≤ c·H(X)^d (display (6)); the
+coordinates of a (1, 0, S)-admissible point can be chosen to be all S-units
+(page 227), and the converse, that a point with S-unit coordinates is
+(1, 0, S)-admissible, is a one-line consequence of the product formula, not a
+printed clause.
 [[evertse_1984_sums_of_s_units/theorem_1|Theorem 1]] (page 227):
 for c > 0 and 0 ≤ d < 1, only finitely many (c, d, S)-admissible projective
 points satisfy x_0 + ... + x_n = 0 with no proper nonempty subsum vanishing.

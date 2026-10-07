@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:32:04Z
 ---
 
 # stewart_1975_greatest_prime_factor/theorem_2
@@ -33,7 +33,7 @@ P_p>\frac12p(\log p)^{1/4},
 P_{2p}>p(\log p)^{1/4}.
 $$
 
-Here $\log$ is the natural logarithm. The assertion concerns sufficiently large primes, where the relevant cyclotomic values exceed one.
+The print does not declare the base of the logarithm; the natural logarithm is the reading adopted here, consistent with the exponential $e^{(\log n)^{\lambda}}$ in equation (6) on p. 429. The assertion concerns sufficiently large primes, where the relevant cyclotomic values exceed one.
 
 ## Proof pointer and scope
 

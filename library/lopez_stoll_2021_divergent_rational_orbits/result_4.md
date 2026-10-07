@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:01:13Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:23:04Z
 ---
 
 # Result 4: existence and irrationality of Φ_R(v) above criticality
@@ -38,14 +38,18 @@ The two lemmas cited split the conclusion. **Lemma 23** (page 27) gives
 the existence half: an aperiodic word v with liminf h/ℓ > ln 2/ln 3 has
 a convergent series Φ_R(v), and its limit is below −1. **Lemma 26**
 (page 29) gives the other half under the same hypothesis on v: the
-orbit O(Φ_R(v)) has at least one accumulation point. The step from
-accumulation points to Φ_R(v) ∉ Q_odd is taken in the proof of Theorem 1
-(page 29) and rests on **Lemma 24** (page 28), the statement the corpus
-disputes (below), quoted as printed: "Let v be an aperiodic word having
-the limit ζ = Φ_R(v). The elements of trajectory T(ζ) are all different
-from each other, so that orbit O(ζ) is an infinite set." Example 4
-(page 15) illustrates the result with words (0^n 1^m)_n of slope
-α = ln 2, Φ_R(v) ≈ −24.17309.
+orbit O(Φ_R(v)) has accumulation points. The step from accumulation
+points to Φ_R(v) ∉ Q_odd is taken in the proof of Theorem 1 (page 29)
+on the ground stated on pages 3–4: the orbit of ζ = Φ_R(v) is an
+infinite set by Lemma 24, and an infinite orbit inside Q_odd has no
+accumulation points (Monks–Yazinski [8], Lemma 3.2, as cited there).
+Lemma 26's proof draws its accumulation point from the distinctness of
+**Lemma 24** (page 28), the statement the corpus disputes (below),
+quoted as printed: "Let v be an aperiodic word having the limit
+ζ = Φ_R(v). The elements of trajectory T(ζ) are all different from each
+other, so that orbit O(ζ) is an infinite set." Example 4 (page 15)
+illustrates the result with words (0^n 1^m)_n of slope α = ln 2,
+Φ_R(v) ≈ −24.17309.
 
 ## Proof and use
 

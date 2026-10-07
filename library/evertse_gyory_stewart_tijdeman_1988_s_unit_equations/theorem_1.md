@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:57:39Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:24:44Z
 ---
 
 # Theorem 1: at most two solutions outside finitely many classes
@@ -40,13 +40,13 @@ at most two.
 Page 462 adds that for s = |S| > 1 the upper bound "two" cannot be
 improved, since infinitely many S-equivalence classes have two solutions,
 and that the proof "is based on the Main Theorem on S-Unit Equations
-(Lemma 1) which is proved by the p-adic analogue of the Thue–Siegel–Roth–
-Schmidt method and is therefore ineffective. Consequently, its proof does
-not enable one to describe the triples (α_1, α_2, α_3) for which (1) has no
-more than two solutions." Page 464 notes that the case K = Q was treated in
-the authors' survey [6], §5, and that the theorem extends to any subfield K
-of C with U_S any finitely generated multiplicative subgroup, or any
-subgroup of finite rank, of C*.
+(Lemma 1) which is proved by the p-adic analogue of the
+Thue-Siegel-Roth-Schmidt method and is therefore ineffective.
+Consequently, its proof does not enable one to describe triples
+(α_1, α_2, α_3) for which (1) has no more than two solutions." Page 464
+notes that the case K = Q was treated in the authors' survey [6], §5, and
+that the theorem extends to any subfield K of C with U_S any finitely
+generated multiplicative subgroup, or any subgroup of finite rank, of C*.
 
 ## Proof and use
 
@@ -62,11 +62,12 @@ X_0 + ... + X_n = 0 with no vanishing proper subsum. After normalizing
 α_1 x + α_2 y = 1 give the vanishing S-unit sum (10)
 x_1 y_2 − x_2 y_1 + x_2 y_3 − x_3 y_2 + x_3 y_1 − x_1 y_3 = 0 with (11)
 x_1 y_2 ≠ x_2 y_1, x_2 y_3 ≠ x_3 y_2, x_3 y_1 ≠ x_1 y_3; the vanishing
-proper subsums are enumerated in cases (a), (b1), (b2), (c1)–(c3); Lemma 1
-gives finitely many projective points in each case, hence finitely many
-values of x_2/x_1 and y_2/y_1, and page 466 recovers α_1 and α_2 up to
-S-units from them. The Remark on page 466 replaces "two" by "one" when
-α_1 = α_2 and the solutions (x, y), (y, x) are not distinguished.
+proper subsums are enumerated in cases (a), (b1), (b2), (c1)–(c3); case
+(b2) is impossible, Lemma 1 gives finitely many projective points in each
+other case, hence finitely many values of x_2/x_1 and y_2/y_1, and page
+466 recovers α_1 and α_2 up to S-units from them. The Remark on page 466
+replaces "two" by "one" when α_1 = α_2 and the solutions (x, y), (y, x)
+are not distinguished.
 
 In the corpus the
 [[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check

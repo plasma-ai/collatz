@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:59:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:24:28Z
 ---
 
 # Corvaja–Zannier (2004): approximations to powers of an algebraic number
@@ -86,21 +86,26 @@ inequality with a moving target, as the theorem in [CZ] — their paper on
 the length of the continued fraction for the ratio of two power sums, cited
 as to appear in J. Théor. Nombres Bordeaux — where they considered quotients
 of power sums with integral roots instead of elements of a finitely
-generated multiplicative group. §2 (pages 177–191) fixes the notation
+generated multiplicative group. §2 (pages 177–186) fixes the notation
 — K a number field Galois over Q, places v with absolute values normalized
 so that the product formula holds and the absolute Weil height is
-H(x) = ∏_v max{1, |x|_v} — and proves the results: Lemma 1, which the
-authors note can be deduced from a theorem of Evertse, is proved with the
-subspace theorem in the form [S, Chapter V, Theorem 1D']; Lemma 2 is a
-special case of the unit-equation theorem of Evertse and van der
-Poorten–Schlickewei; Lemma 3 is the key lemma, again by the subspace
-theorem; then come the proof of the Main Theorem, the proof of Theorem 1,
-which needs an additional result for α not an algebraic integer, the proof
-of Theorem 2, and an appendix with a transcendental counterexample. The Main
-Theorem as printed asserts finiteness only: no count of the pairs and no
-bound on q or on H(u) appear in its statement, and the introduction
-announces the Schmidt subspace theorem as the method; no effectivity remark
-was read on the pages inspected.
+H(x) = ∏_v max{1, |x|_v} — and proves the Main Theorem and Theorem 1:
+Lemma 1 (page 178), which the authors note can be deduced from a theorem of
+Evertse, is proved with the subspace theorem in the form [S, Chapter V,
+Theorem 1D']; Lemma 2 (page 179) is a special case of the unit-equation
+theorem of Evertse and van der Poorten–Schlickewei; Lemma 3 (page 180) is
+the key lemma, again by the subspace theorem; then come the proof of the
+Main Theorem (pages 183–184), Lemma 4 (page 184), by which an algebraic α
+with positive integers q_n, log q_n = o(n), making the trace of q_n α^n a
+non-zero integer for infinitely many n is a root of a rational number or an
+algebraic integer, and the proof of Theorem 1 (pages 185–186). §3 (pages
+186–190) proves Theorem 2 through Lemma 5 (page 188), and the appendix
+(pages 190–191) constructs a real α > 1 with ‖α^n‖ ≤ 2^{−n} for infinitely
+many n and no power α^d a Pisot number, necessarily transcendental by
+Theorem 1. The Main Theorem as printed asserts finiteness only: no count of
+the pairs and no bound on q or on H(u) appear in its statement, and the
+introduction announces the Schmidt subspace theorem as the method; no
+effectivity remark was read on the pages inspected.
 
 The corpus lists the Main Theorem as a source on one route and consumes it
 there as a candidate import.
@@ -130,8 +135,9 @@ statement's q^{−d−ε} reads q as a positive integer; the route writes |q|.
 **Read status: claims checked.** The introduction (pages 175–177) —
 Theorems 1 and 2, the Definition and the Main Theorem — and the notation
 paragraph of §2 (page 177) were read clause by clause on the page images;
-the remainder of §2 and the appendix were read only through the text layer's
-headings and the lemma statements' locations. No proof is verified.
+in the remainder of §2, in §3 and in the appendix only the section headings,
+the statements of Lemmas 1–5 and the appendix's statement were read on the
+page images, for their location and shape. No proof is verified.
 
 ## Extracted result
 

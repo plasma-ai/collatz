@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:33:40Z
 ---
 
 # hieronymi_2021_decidability_sturmian_words
@@ -37,9 +37,10 @@ Philipp Hieronymi, Dun Ma, Reed Oei, Luke Schaeffer, Chris Schulz, and Jeffrey
 Shallit, *Decidability for Sturmian words*, arXiv:2102.08207 (journal version:
 Log. Methods Comput. Sci. 20(3) (2024) 12:1-12:38). Shows that first-order
 statements about Sturmian words — with quantification over the slope — are
-decidable, by reducing to an extension of Presburger arithmetic recognized
-through Ostrowski-automatic sequences, and demonstrates the Pecan prover
-re-deriving classical Sturmian theorems automatically. The decidability layer
+decidable, by proving that the expansions of Presburger arithmetic by a single
+Sturmian word are uniformly ω-automatic through the general Ostrowski adder of
+Baranwal, Schaeffer and Shallit, and demonstrates the Pecan prover re-deriving
+classical Sturmian theorems automatically. The decidability layer
 above the Hieronymi-Terry adder, on the same prospective hooks:
 [[../wiki/research/g0_cycles/w92_window_l229/doors/zero_bin_automaton/_index|L229's corner-word
 regularity question]] and the models area's survivor-automaton laws

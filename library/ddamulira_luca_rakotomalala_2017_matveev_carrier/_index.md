@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T18:00:49Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:11:04Z
 ---
 
 # Ddamulira–Luca–Rakotomalala (2017): Pillai's problem for F_n − 2^m
@@ -58,9 +58,11 @@ The paper (§1, page 1) recalls Pillai's theorem that for coprime a, b the
 equation c = a^x − b^y has at most one positive solution once c > c_0(a, b),
 Pillai's conjecture for (a, b) = (3, 2) with its three exceptional c
 (1 = 3 − 2 = 3² − 2³, −5, −13) confirmed by Stroeker and Tijdeman, and
-finds all positive integers c admitting two representations c = F_n − 2^m
-with n ≥ 2, m ≥ 1 (representations with n ∈ {1, 2} counted once): Theorem 1
-lists them in display (1). §2 (page 2) states the tool: for an algebraic
+finds all integers c admitting two representations c = F_n − 2^m with
+n ≥ 2, m ≥ 1 (representations with n ∈ {1, 2} counted once; the
+introduction says positive integers, but Theorem 1's eight values include
+0 and four negative ones): Theorem 1 names them and refers their
+representations to display (1). §2 (page 2) states the tool: for an algebraic
 number η of degree d with minimal polynomial a_0 ∏ (x − η^{(i)}) over the
 integers, the logarithmic height is
 h(η) = (1/d)(log|a_0| + Σ log max{|η^{(i)}|, 1}); for L an algebraic number

@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:15:07Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:23:04Z
 ---
 
 # Evertse (2004): group solutions in a small number of subspaces
@@ -78,7 +78,7 @@ for every coefficient tuple outside them the non-degenerate solutions of
 (1.2) lie in the union of not more than 2^n proper linear subspaces of K^n.
 §2 (pages 4–5) recalls Laurent's finiteness result as Proposition 2.1 (a
 system of polynomial equations in Γ has finitely many non-degenerate
-solutions), §3 (pages 5–8) proves the Theorem, and §4 (from page 8) gives
+solutions), §3 (pages 5–8) proves the Theorem, and §4 (pages 8–11) gives
 an example showing 2^n cannot be replaced by a quantity smaller than n
 (Lemmas 4.1–4.2).
 

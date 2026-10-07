@@ -6,17 +6,17 @@ desc: |
   the base-q period of a/m equals the count of x < P with a q^x in a
   residue window modulo m (identity (4)); for m = p^α,
   |Σ_{x<P} e^{2πi a q^x/p^α}| < 3P^{1−γ/r²} with γ = 1/(3·10⁶), P^r = p^α,
-  α > 12β and 1.5 < r < α/(8β) (Theorem 4), whence
-  N_P = P/q^n + O(r P^{1−γ/r²} ln P) (Theorem 5). Russian original (Mat.
-  Sb.) and English translation (Math. USSR-Sb.) held, each statement
-  located in both.
+  α > 12β and 1.5 < r < α/(8β) (Theorem 4), and for α > 16β and
+  2 < r < α/(8β), N_P = P/q^n + O(r P^{1−γ/r²} ln P) (Theorem 5). Russian
+  original (Mat. Sb.) and English translation (Math. USSR-Sb.) held, each
+  statement located in both.
 tags: []
 sources: []
 license:
   korobov_1972_sbornik_english.pdf: reserved
   korobov_1972_sbornik_russian.pdf: reserved
 created: 2026-09-09T20:39:32Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:52:04Z
 ---
 
 # Korobov (1972): distribution of digits in periodic fractions
@@ -27,7 +27,7 @@ updated: 2026-10-05T06:03:24Z
 block δ_1 ⋯ δ_n starts in the base-q period of a/m equals the number of
 x < P with a q^x ≡ y (mod m), h_1 < y ≤ h_2, for h_1 = [tm/q^n],
 h_2 = [(t+1)m/q^n], 0.δ_1 ⋯ δ_n = t/q^n (Mat. Sb. 89(131) (1972), pages
-655 and 658; translation pages 660 and 663).
+655 and 658; translation pages 660 and 664).
 
 [[korobov_1972_sbornik/korobov_1972_sbornik_english.pdf|korobov_1972_sbornik_english.pdf]]: ...
 
@@ -36,7 +36,7 @@ h_2 = [(t+1)m/q^n], 0.δ_1 ⋯ δ_n = t/q^n (Mat. Sb. 89(131) (1972), pages
 [[korobov_1972_sbornik/theorem_4|theorem_4]]: For p prime, m = p^α, (q, p) = (a, p) = 1, α > 12β, γ = 1/(3·10⁶) and r
 defined by P^r = p^α: if 1.5 < r < α/(8β) then
 |Σ_{x=0}^{P−1} e^{2πi a q^x/p^α}| < 3P^{1−γ/r²} (Mat. Sb. 89(131) (1972),
-page 666; translation page 671); β is defined by (7). The remarks after
+page 666; translation pages 671–672); β is defined by (7). The remarks after
 the proof place the threshold of nontriviality at P of order
 e^{M ln^{2/3} τ}, M ≤ 165.
 
@@ -106,7 +106,7 @@ N_P(δ_1 ⋯ δ_n; a/m) = T_P(h_1, h_2) "for a special choice of integers h_1
 and h_2", reduces digit distribution to counting solutions of (3) and
 hence to the trigonometric sums S(P) = Σ_{x=0}^{P−1} e^{2πi a q^x/m},
 P ≤ τ (5); the choice is made in the proof of Theorem 1 (657–658 /
-662–663), where 0.δ_1 ⋯ δ_n = t/q^n, h_1 = [tm/q^n], h_2 = [(t + 1)m/q^n]
+662–664), where 0.δ_1 ⋯ δ_n = t/q^n, h_1 = [tm/q^n], h_2 = [(t + 1)m/q^n]
 and the identity is display (14). Section 1 (656–662 / 661–667): for
 m = p_1^{α_1} ⋯ p_s^{α_s}, m_0 = p_1 ⋯ p_s and τ_0 the exponent of q modulo
 m_0, the exponents β_1, …, β_s are defined by
@@ -114,21 +114,23 @@ q^{(μ+1)τ_0} − 1 = u_0 p_1^{β_1} ⋯ p_s^{β_s}, (u_0, p_1 ⋯ p_s) = 1 (7)
 with μ = 1 if m ≡ 0 (2), τ_0 ≡ 1 (2) and q ≡ 3 (4), and μ = 0 otherwise;
 m′ = p_1^{β_1} ⋯ p_r^{β_r} p_{r+1}^{α_{r+1}} ⋯ p_s^{α_s} (8) keeps the
 primes with α_ν > β_ν in the first r places; τ′ is the exponent of q
-modulo m′, and τ = (m/m′) τ′ with τ′ = 2τ_0 or τ_0 according to (9). With
-h′ the least non-negative residue of h_2 − h_1 modulo m′, properties 1°
-and 2° (656–657 / 661–662) express T_τ(h_1, h_2) through T_{τ′} — the
-alignment bookkeeping between windows and the shorter period. Theorem 1
+modulo m′, and τ = (m/m′) τ′ with τ′ = 2τ_0 or τ_0 according to (9).
+Properties 1° and 2° (656–657 / 661–662) express T_τ(h_1, h_2) through
+T_{τ′}: 1° at (h_1, h_1 + h′) for any h′ ≥ 0 with h_2 ≡ h_1 + h′ (mod m′)
+(Theorem 1's proof takes the least such h′), 2° at any (h_1′, h_2′) with
+h_1′ ≡ h_1, h_2′ ≡ h_2 (mod m′) and h_2′ ≥ h_1′ — the alignment
+bookkeeping between windows and the shorter period. Theorem 1
 (657 / 662): N_τ(δ_1 ⋯ δ_n; a/m) = τ/q^n + R_n with |R_n| ≤ (1 − 1/q^n) τ′
 (11), an estimate the introduction calls not further improvable; Theorem
-2 (659 / 664) relates the block counts of two fractions with the same
+2 (659 / 664–665) relates the block counts of two fractions with the same
 prime divisors through equality (6). Section 2 (662–670 / 667–676): Lemma
-2 (662 / 667); Theorem 3 (663 / 668), summarized in the introduction
+2 (662 / 667); Theorem 3 (663–664 / 668–669), summarized in the introduction
 (655 / 660–661) as N_P = P/q^n + O(m^{1/2+ε}) for any ε > 0, so that
 blocks are uniformly distributed in the part m^{1/2+ε} < P < τ of the
-period (the theorem's own hypotheses were not read); Lemma 3 (665 / 671), a
-Vinogradov-type mean-value bound for the double sum (26); and then, for
-p prime, m = p^α and β, τ, τ′ as in (7) and (9),
-[[korobov_1972_sbornik/theorem_4|Theorem 4]] (666 / 671): if
+period (the theorem's own hypotheses were not read); Lemma 3
+(665–666 / 671), a Vinogradov-type mean-value bound for the double sum
+(26); and then, for p prime, m = p^α and β, τ, τ′ as in (7) and (9),
+[[korobov_1972_sbornik/theorem_4|Theorem 4]] (666 / 671–672): if
 (q, p) = 1, (a, p) = 1, α > 12β, γ = 1/(3·10⁶) and r is defined by
 P^r = p^α, then for 1.5 < r < α/(8β),
 |Σ_{x=0}^{P−1} e^{2πi a q^x/p^α}| < 3P^{1−γ/r²}. The remarks after its
@@ -159,8 +161,8 @@ Korobov's h′-terms as its alignment obligation. Its "edition caveat" that
 γ appears as 1/(2·10⁶) in one edition is not borne out by the two 1972
 editions held: both print γ = 1/(3·10⁶) in Theorems 4 and 5 and the
 exponent 1 − 1/(3·10⁶ r²) at the end of Theorem 4's proof (669 / 674).
-The route also omits Theorem 4's hypotheses α > 12β and 1.5 < r < α/(8β)
-and the coprimality conditions.
+The route states Theorem 4's hypotheses α > 12β, 1.5 < r < α/(8β) and
+the coprimality conditions beside its ceiling.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|L527's
 deficit_correlation_closure route]] reads the theorem as effective
 power-saving cancellation for {a · 2^j mod 3^k} in ranges
@@ -191,12 +193,19 @@ shelf]] beside
 (14), the definitions (1)–(3) and (5), displays (7)–(9), properties 1° and
 2°, Theorem 1's statement, Theorem 4 with the remarks following its
 proof, and Theorem 5 were read clause by clause on the page images of
-Russian pages 654–658, 666 and 669 and English pages 659–663, 671 and
-674–675. Theorems 2 and 3 and Lemmas 2 and 3 were read only in the
+Russian pages 654–658, 666 and 669 and English pages 659–664, 671–672
+and 674–675. Theorems 2 and 3 and Lemmas 2 and 3 were read only in the
 introduction's summaries and by their headings; the proofs (Russian
-657–658 and 662–670, English 662–663 and 667–676) were not read beyond
+657–659 and 662–670, English 662–664 and 667–676) were not read beyond
 the lines that fix the window choice and the final display of Theorem 4's
 proof, and nothing here verifies a proof.
+
+Disclosure: on 2026-10-07 the desc's summary of Theorem 5 was corrected to
+the print's hypotheses α > 16β and 2 < r < α/(8β) (it had carried Theorem
+4's α > 12β and 1.5 < r < α/(8β)), and property 1° was restated as printed,
+for any h′ ≥ 0 with h_2 ≡ h_1 + h′ (mod m′), the least such h′ being the
+choice made in Theorem 1's proof rather than part of 1°; the Theorem 5 page
+stated its hypotheses as printed throughout.
 
 ## Extracted results
 

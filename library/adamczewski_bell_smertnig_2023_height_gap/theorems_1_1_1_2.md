@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:11:02Z
 ---
 
 # adamczewski_bell_smertnig_2023_height_gap/theorems_1_1_1_2
@@ -52,9 +52,9 @@ asymptotic estimate.
 - $f$ is $k$-regular if and only if $h(a_n)\in O(\log n)$.
 
 Automatic means the $k$-kernel of the coefficient sequence is finite;
-regular means its span over the coefficient field is finite dimensional.
-The $k$-kernel consists of subsequences $(a_{k^en+r})_{n\ge0}$ for
-$e\ge0$ and $0\le r<k^e$.
+regular means its span over the coefficient field is finite dimensional
+(Section 3.2 and Definition 3.3, pp. 2533–2534). The $k$-kernel consists
+of subsequences $(a_{k^en+r})_{n\ge0}$ for $e\ge0$ and $0\le r<k^e$.
 
 The assumption of a Mahler equation is essential to both statements.
 A bounded sequence alone need not be automatic. These results classify

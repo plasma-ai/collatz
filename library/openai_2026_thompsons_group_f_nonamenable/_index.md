@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T01:54:50Z
+updated: 2026-10-07T08:24:44Z
 ---
 
 # OpenAI (2026): Thompson's group F is nonamenable
@@ -72,7 +72,7 @@ The proof (Section 2, pages 3–7) violates the Følner criterion directly,
 with no free subgroup and no ping-pong. Lemma 1.2 (page 2) supplies, on
 the closed unit ball B of a real Hilbert space, a Lipschitz map f: B → B
 and a δ > 0 with ||f(x) − x|| ≥ δ for all x in B (Benyamini–Sternfeld
-1983; Appendix A, pages 8–13, constructs such a map on L²([0, 1]; R²) with
+1983; Appendix A, pages 8–11, constructs such a map on L²([0, 1]; R²) with
 δ = 1/2, Proposition A.1, page 8). Lemma 2.2 (page 4) is the transport
 fact: for pairs I < J and I' < J' of basic dyadic intervals with endpoints
 in (0, 1), where I < J requires a positive gap, some h in F carries I onto
@@ -95,13 +95,16 @@ against display (1.1).
 
 Section 3 (pages 7–8) records two consequences through companion release
 manuscripts, neither used in the proof: Corollary 3.1 (page 7), for every
-ε > 0 a uniformly bounded representation of F with norms at most 1 + ε
-that no bounded invertible operator makes unitary, through the release's
-unitarizability manuscript (not held here); and Corollary 3.2 (page 8),
-for every finite symmetric generating set S of F the simple Cayley graph
-G_S has a bounded critical connection operator, p_c < p_{2→2} ≤ p_u, and
-almost surely infinitely many infinite open clusters at every fixed p in
-(p_c, p_u), through Corollary 1.2 of
+ε > 0 a representation of F on a separable complex Hilbert space with
+norms at most 1 + ε that no bounded invertible operator makes unitary,
+through the release's unitarizability manuscript (not held here); and
+Corollary 3.2 (page 8), for every finite symmetric generating set
+S ⊂ F \ {id} the simple undirected Cayley graph G_S has a bounded
+connection operator at p_c, p_c < p_{2→2} ≤ p_u, almost surely infinitely
+many infinite open clusters at every fixed p in (p_c, p_u), and, for
+deterministic p_c < p_1 < p_2 < 1 depending on S, almost surely infinitely
+many infinite open clusters simultaneously for every p in [p_1, p_2] in
+the standard coupling by uniform edge labels, through Corollary 1.2 of
 [[openai_2026_nonuniqueness_percolation_nonamenable_quasi_transitive_graphs/_index|the release's percolation manuscript]].
 The paper claims nothing about Thompson's groups T or V or about any
 group other than F. It is an unrefereed release preprint, and the
@@ -122,8 +125,9 @@ PDF and located on the page images of pages 1–10, which also fix the
 numbering used here (the conversion renumbers results consecutively). The
 proof of Proposition 2.3 (pages 5–7) was read for its architecture and is
 not verified. Not read: the proofs of Lemmas A.2 and A.3 and of
-Proposition A.1 (pages 9–13). No proof is verified here, and the
-companion manuscripts' theorems that Section 3 applies were not checked.
+Proposition A.1 (pages 9–11) and the references (pages 12–13). No proof
+is verified here, and the companion manuscripts' theorems that Section 3
+applies were not checked.
 
 **Bears on.** No claim consumes an amenability statement; this card is
 literature context for L526's amenability leads, and it changes no

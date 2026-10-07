@@ -6,14 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:32:04Z
 ---
 
 # kesten_1966_bounded_remainder/theorem_4
 
 ***
 
-Harry Kesten, *On a conjecture of Erdos and Szusz related to uniform
+Harry Kesten, *On a conjecture of Erdős and Szüsz related to uniform
 distribution mod 1*, *Acta Arithmetica* 12 (1966), 193–212. The statement is
 **Theorem 4 in the introduction, p. 193**, with definitions immediately above
 it and equations (1.1) and (1.2), in the
@@ -61,7 +61,7 @@ exclude both empty intervals and the full interval \([0,1)\). The integer
 Both directions are printed: (1.2) suffices for boundedness, and boundedness
 requires (1.2). The paragraph immediately following the statement credits
 earlier sufficiency to references [6] and [10] and identifies necessity as
-confirming the conjecture of Erdos and Szusz [2]. Those references and the
+confirming the conjecture of Erdős and Szüsz [2]. Those references and the
 arguments for either direction have not been inspected.
 
 ## Quantifiers and notation conventions

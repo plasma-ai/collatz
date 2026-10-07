@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-13T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:11:04Z
 ---
 
 # kontorovich_lagarias_2009_stochastic_models/rrw_statement_locators
@@ -182,11 +182,11 @@ as $x\to\infty$. The statement ends before "These theorems suggest".
 ## Separate descriptive two-segment prediction
 
 File/visible page 26, Section 4.3, after Conjecture 4.2/display (4.12) and
-before Section 4.4 ("Critique"). This is source prediction/discussion, not part
-of Theorems 4.3 or 4.4, a corollary, or a proved consequence; its scaled-data
-display is unnumbered. The passage says that the large deviations model also
-predicts the graphs of the trajectories achieving maximum excursion when they
-are plotted as the scaled data points
+before Section 4.4 ("$3x+1$ RRW Model: Critique"). This is source
+prediction/discussion, not part of Theorems 4.3 or 4.4, a corollary, or a
+proved consequence; its scaled-data display is unnumbered. The passage says
+that the large deviations model also predicts the graphs of the trajectories
+achieving maximum excursion when they are plotted as the scaled data points
 
 $$
 \left\{\left(\frac{k}{\log n},\frac{\log T^{(k)}(n)}{\log n}\right):

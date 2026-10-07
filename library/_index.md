@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T07:55:45Z
+updated: 2026-10-07T08:49:59Z
 ---
 
 # library
@@ -708,10 +708,10 @@ primitive root" and Lagarias's "modulo p" differ from the print.
 the base-q period of a/m equals the count of x < P with a q^x in a
 residue window modulo m (identity (4)); for m = p^α,
 |Σ_{x<P} e^{2πi a q^x/p^α}| < 3P^{1−γ/r²} with γ = 1/(3·10⁶), P^r = p^α,
-α > 12β and 1.5 < r < α/(8β) (Theorem 4), whence
-N_P = P/q^n + O(r P^{1−γ/r²} ln P) (Theorem 5). Russian original (Mat.
-Sb.) and English translation (Math. USSR-Sb.) held, each statement
-located in both.
+α > 12β and 1.5 < r < α/(8β) (Theorem 4), and for α > 16β and
+2 < r < α/(8β), N_P = P/q^n + O(r P^{1−γ/r²} ln P) (Theorem 5). Russian
+original (Mat. Sb.) and English translation (Math. USSR-Sb.) held, each
+statement located in both.
 
 [[kourovka_2026_notebook_unsolved_problems_group_theory/_index|kourovka_2026_notebook_unsolved_problems_group_theory/]]: Khukhro and Mazurov (eds.), *Unsolved Problems in Group Theory. The Kourovka
 Notebook*, No. 21, 2026, held as arXiv:1401.0300v47. Entries read, all by

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T20:12:00Z
-updated: 2026-10-07T06:27:32Z
+updated: 2026-10-07T08:48:48Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation
@@ -26,9 +26,10 @@ updated: 2026-10-07T06:27:32Z
 **Status: open lead (tier 0; reformulation entry). Implication
 direction: EQUIVALENCE at aligned windows — the reformulated
 statement is the door object, not a weakening. Bridge obligation:
-the window-alignment bookkeeping (Korobov's h′-terms: h′ = least
-non-negative residue of h_2 − h_1 mod m′, properties 1°, 2°, display
-(12); digested on [[../library/korobov_1972_sbornik/identity_4|identity_4]])
+the window-alignment bookkeeping (Korobov's h′-terms: any h′ ≥ 0
+with h_2 ≡ h_1 + h′ mod m′, least in Theorem 1's proof; properties
+1°, 2°, display (12); digested on
+[[../library/korobov_1972_sbornik/identity_4|identity_4]])
 between arbitrary offset windows and repetend-aligned blocks.**
 
 ## The reformulation
@@ -36,7 +37,8 @@ between arbitrary offset windows and repetend-aligned blocks.**
 Korobov 1972 (Mat. Sb. 89(131); Math. USSR-Sb. 18:4 659–676),
 [[../library/korobov_1972_sbornik/identity_4|identity (4)]] (Russian p. 655
 and, with the window (h_1, h_2] = ([tm/q^n], [(t+1)m/q^n]] fixed in the
-proof of Theorem 1, p. 658; translation pp. 660, 663), carded at
+proof of Theorem 1, p. 657, where it is display (14), p. 658;
+translation pp. 660, 662 and 664), carded at
 [[../library/korobov_1972_sbornik/_index|Korobov (1972)]]: occurrences of a
 designated digit block in the base-q
 repetend of a/D are IDENTICALLY visits of the ⟨q⟩-walk to a residue
@@ -51,7 +53,7 @@ of the center gate: the L419-side transport package).
 ## The two-sided published frontier (explicit for the first time)
 
 - Ceiling: Korobov [[../library/korobov_1972_sbornik/theorem_4|Theorem 4]]
-  (Russian p. 666 / translation p. 671; hypotheses (q,p) = (a,p) = 1,
+  (Russian p. 666 / translation pp. 671–672; hypotheses (q,p) = (a,p) = 1,
   α > 12β, P^r = p^α, 1.5 < r < α/(8β)) —
   |Σ_{x<P} e_{p^α}(a q^x)| < 3P^{1−γ/r²},
   γ = 1/(3·10⁶), nontrivial only from P ≈ e^{M(ln τ)^{2/3}}, M ≤ 165
@@ -66,7 +68,7 @@ of the center gate: the L419-side transport package).
   check ([[../library/korobov_1972_sbornik/_index|Korobov (1972)]], claims
   checked on the page images of both editions, proofs not verified): both
   1972 editions print γ = 1/(3·10⁶) — in Theorem 4 (Russian 666 /
-  English 671), Theorem 5 (669 / 675) and the exponent 1 − 1/(3·10⁶ r²)
+  English 671–672), Theorem 5 (669 / 675) and the exponent 1 − 1/(3·10⁶ r²)
   at the end of Theorem 4's proof (669 / 674), checked at 200 dpi; no
   1/(2·10⁶) in either, so the "other edition" is not one of these
   (possibly the 1992 book, unheld). The M ≤ 165 threshold and the

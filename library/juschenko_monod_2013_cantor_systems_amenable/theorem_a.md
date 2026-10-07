@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:51:03Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:43:13Z
 ---
 
 # Theorem A: minimal Cantor systems have amenable full groups
@@ -20,26 +20,26 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-Setting (page 1 of the arXiv copy). A Cantor system (T, C) is a
-homeomorphism T of the Cantor space C; it is called minimal if T admits no
-proper invariant closed subset. The topological full group of a Cantor
-system is the group of all homeomorphisms of C which are given piecewise
-by powers of T, each piece being open in C.
+Setting (page 1 of the arXiv copy). A Cantor system (T, C) consists of
+the Cantor space C and a homeomorphism T of C; the system is minimal
+when no proper closed subset of C is invariant under T. The topological
+full group of a Cantor system is, in the paper's words, "the group of
+all homeomorphisms of C which are given piecewise by powers of T, each
+piece being open in C" (page 1).
 
-Theorem A (page 1). The topological full group of any minimal Cantor
-system is amenable.
+Theorem A (page 1). For every minimal Cantor system (T, C), the
+topological full group of (T, C) is an amenable group.
 
 Corollary B (page 1), deduced from Theorem A with the results of
 Giordano–Putnam–Skau [GPS99] and Matui [Mat06] recalled in the
-introduction: There exist finitely generated simple groups that are
-infinite amenable. In fact, there are 2^{aleph_0} non-isomorphic such
-groups.
+introduction: finitely generated simple groups that are both infinite and
+amenable exist, and there are 2^{aleph_0} pairwise non-isomorphic ones.
 
 Theorem C (page 2), the reformulation through which Theorem A is proved:
 let W(Z) be the group of all bijections g of Z for which
-|g|_w := sup{|g(j) − j| : j ∈ Z} is finite. The W(Z)-action on the
-collection of finite sets of integers admits an invariant mean which
-gives full weight to the collection of sets containing 0.
+|g|_w := sup{|g(j) − j| : j ∈ Z} is finite. The action of W(Z) on the
+finite subsets of Z admits an invariant mean that gives full weight to
+the finite subsets containing 0.
 
 ## Proof and use
 

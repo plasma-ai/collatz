@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:32:04Z
 ---
 
 # kesten_1966_bounded_remainder
@@ -43,7 +43,7 @@ read 2026-10-02).
 
 ## Digest
 
-Harry Kesten, *On a conjecture of Erdos and Szusz related to uniform
+Harry Kesten, *On a conjecture of Erdős and Szüsz related to uniform
 distribution mod 1*, Acta Arith. 12 (1966) 193-212 (ICM/matwbn digitized scan
 via EuDML doc 204796; two journal pages per sheet, no text layer). The
 one-dimensional bounded-remainder characterization is printed as
@@ -53,7 +53,7 @@ interval in the unit interval, bounded remainder is equivalent to its length
 being a fractional part of an integer multiple of the fixed rotation. The
 statement includes rational rotations. Kesten's paragraph following the theorem
 attributes sufficiency to earlier work and necessity to the resolution of the
-Erdos-Szusz conjecture; this reading does not audit either proof.
+Erdős-Szüsz conjecture; this reading does not audit either proof.
 
 The existing corpus hooks name
 [[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346's balanced-word kill,

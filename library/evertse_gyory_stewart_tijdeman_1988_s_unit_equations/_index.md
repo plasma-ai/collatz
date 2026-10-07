@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:57:39Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:24:44Z
 ---
 
 # Evertse–Győry–Stewart–Tijdeman (1988): S-unit equations in two unknowns
@@ -138,29 +138,32 @@ S of cardinality s and infinitely many pairwise S-inequivalent
 (n + 1)-tuples for which (7) has at least exp((4 + o(1))(s/log s)^{1/2})
 non-degenerate solutions, so the constants two and s + 1 of Theorems 1–2
 have no analog in more than two unknowns; and it cites the Evertse–Győry
-bound of 2^{(n+1)!} subspaces, held on
+bound of 2^{(n+1)!} proper linear subspaces, held on
 [[evertse_gyory_1988_weighted_unit_equations/_index|the Evertse–Győry
-card]], whose Theorem 4 generalizes Theorem 1 here. §1 (pages 464–466)
+card]], whose Theorem 4 generalizes Theorem 1 here (at n = 2, the print
+notes, with the weaker bound 2^6 in place of 2). §1 (pages 464–466)
 proves Theorem 1: Lemma 1 restates Evertse's theorem for points of
 P^n(U_S), which "consists precisely of all (1, 0, S)-admissible points";
 three distinct solutions of (9) α_1 x + α_2 y = 1 give the vanishing S-unit
-sum (10); the vanishing proper subsums are enumerated in cases (a),
-(b1), (b2), (c1)–(c3); each case yields finitely many values of x_2/x_1 and
-y_2/y_1; and the Remark notes that "two" becomes "one" when α_1 = α_2 and
-(x, y), (y, x) are identified. §2 (pages 466–467) fixes valuations and
+sum (10); the possible vanishing proper subsums are enumerated in cases
+(a) (none vanishes), (b1), (b2), (c1)–(c3); case (b2) is impossible and
+each other case yields finitely many values of x_2/x_1 and y_2/y_1; and
+the Remark notes that "two" becomes "one" when α_1 = α_2 and (x, y),
+(y, x) are identified. §2 (pages 466–467) fixes valuations and
 heights (displays (12)–(20)). §3 (pages 467–471) opens by fixing notation
 — S has r + 1 infinite and t finite places, s = r + t + 1, U_S has rank
 s − 1, and c_1, c_2, ... are effectively computable numbers > 1 depending
-only on d and |D_K| — and collects Lemmas 2–7
-(independent units after Siegel and Zimmert, S-integer representations,
-Lemma 6 the Baker and van der Poorten lower bounds for linear forms in
-logarithms at infinite and finite places, Lemma 7 Győry's height bound for
-the solutions). §4 (pages 471–475) proves Theorems 2 and 3, with
-c_20, c_21, ... "explicitly computable"; the proof of Theorem 3 (page 475)
-combines Theorem 2 with Lemma 7. §5 (page 476) builds the example from
-Theorem 3 of the Erdős–Stewart–Tijdeman paper: a set W of s − 1 primes and
-an integer c with x_1 − x_2 = c having exp((4 + o(1))(s/log s)^{1/2})
-solutions in positive integers composed of primes from W, S = {∞} ∪ W, and
+only on d and |D_K| — and collects Lemmas 2–7 (independent units, with
+the class number and regulator bounded after Siegel and Zimmert,
+S-integer representations, Lemma 6 the Baker and van der Poorten lower
+bounds for linear forms in logarithms at infinite and finite places,
+Lemma 7 Győry's height bound for the solutions). §4 (pages 471–475)
+proves Theorems 2 and 3, with c_20, c_21, ... "explicitly computable";
+the proof of Theorem 3 (page 475) combines Theorem 2 with Lemma 7. §5
+(page 476) builds the example from Theorem 3 of the Erdős–Stewart–Tijdeman
+paper: a set W of s − 1 primes and an integer c with x_1 − x_2 = c having
+at least exp((4 + o(1))(s/log s)^{1/2}) solutions in positive integers
+composed of primes from W, S = {∞} ∪ W, and
 the equations x_1 − x_2 + q_j x_3 + x_4 + ... + x_n = c + q_j + n − 3 for
 primes q_j chosen beyond W, pairwise S-inequivalent by a q_k-adic argument
 (43). No numerical value of C_1, ..., C_4 was read.
@@ -219,12 +222,13 @@ composing with its size displays, and from the Stewart cards
 
 **Read status: claims checked.** §0 (pages 461–464) with Theorems 1–3, the
 definitions (1)–(5) and the announcement of the §5 result, §1 through
-Lemma 1 and the case census (pages 464–466), the statements of Lemmas 6–7
-(page 470), the opening of §4 (page 471), the proof of Theorem 3 (page 475),
-§5 (page 476) and the references (page 477) were read clause by clause on
-the page images. No proof is verified; Lemmas 2–5 and the body of the proof
-of Theorem 2 (pages 467–474) were read only at low resolution for their
-structure, and the values of C_1, ..., C_4 were not located.
+Lemma 1 and the case census (pages 464–466), the opening of §3 (page 467),
+the statements of Lemmas 6–7 (page 470), the opening of §4 (page 471), the
+proof of Theorem 3 (page 475), §5 (page 476) and the references (page 477)
+were read clause by clause on the page images. No proof is verified;
+Lemmas 2–5 and the body of the proof of Theorem 2 (pages 467–474) were
+read only at low resolution for their structure, and the values of
+C_1, ..., C_4 were not located.
 
 ## Extracted results
 

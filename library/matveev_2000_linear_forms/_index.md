@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:42:53Z
 ---
 
 # matveev_2000_linear_forms
@@ -52,7 +52,7 @@ term in n is the exponential C^n; it carries no factor ln(A_1 ⋯ A_{n−1});
 as in part I it imposes no individual lower bound on the A_j, and it now
 drops part I's lower bound on their product Ω; and the parameter B of (1.3)
 is kept in the general case. Section 2 (pages 1219–1220) states the results.
-Sections 3–19 (pages 1220–1258) build the machinery, in this order: vector
+Sections 3–19 (pages 1220–1259) build the machinery, in this order: vector
 conventions, lattices, heights, Liouville inequalities, the inductive
 assumption, generalized binomial polynomials, auxiliary functions,
 multipowers, arithmetic-analytic continuation, the choice of parameters,
@@ -192,9 +192,9 @@ fact about two records:
 
 The carrier's statement is therefore a weakened multiplicative restatement
 of the real case of Corollary 2.3, not the print's wording, and nothing read
-in the print contradicts it. Each of these consumers still reaches the bound through the carrier;
-L591's sentence that the statement was checked against the carrier only
-stands on that claim card, while its research copy,
+in the print contradicts it. Each of these consumers still reaches the bound
+through the carrier; L591's sentence that the statement was checked against
+the carrier only stands on that claim card, while its research copy,
 bounded_type_hop_ceiling and pillai_source_pass carry this card's read
 status.
 

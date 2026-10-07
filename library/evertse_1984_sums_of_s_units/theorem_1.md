@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:11:17Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:11:02Z
 ---
 
 # Theorem 1: finitely many nondegenerate admissible solutions
@@ -29,8 +29,9 @@ infinite ones, and ‖·‖_v the valuation at v normalized so that the product
 formula ∏_v ‖α‖_v = 1 holds (display (1)). For a finite set S of primes
 enclosing S_∞, an S-unit is an element α of K with ‖α‖_v = 1 and an
 S-integer one with ‖α‖_v ≤ 1, for every prime v outside S (page 226 prints
-"v ∈ S" in both clauses; the paper's own next sentence and every later use
-run the standard "v ∉ S"). For x = (x_0, ..., x_n) in K^{n+1},
+"v ∈ S" in both clauses; the admissibility condition (6), the "Clearly"
+sentence on page 227 and every later use run the standard v ∉ S). For
+x = (x_0, ..., x_n) in K^{n+1},
 ‖x‖ = max_{k, j} |σ_j(x_k)| over the embeddings σ_j of K in C (display
 (2)); for a projective point X = (x_0 : ... : x_n) in P^n(K),
 H(X) = ∏_v max(‖x_0‖_v, ..., ‖x_n‖_v) (display (3)). X is
@@ -66,7 +67,7 @@ coordinates have vanishing sum and no vanishing proper subsum.
 
 **Read status: claims checked; proof not verified.** The statement and the
 definitions it uses were read clause by clause on the page images of pages
-226–227 of the Numdam copy. The printed proof (§3, page 234) derives
+226–227 of the Numdam copy. The printed proof (§3, pages 234–235) derives
 Theorem 1 from Theorem 2 (page 228), the Roth-strength lower bound
 (∏_k ∏_{v∈S} ‖x_k‖_v) ∏_{v∈T} ‖x_0 + ... + x_n‖_v ≥
 C (∏_{v∈T} max_k ‖x_k‖_v) ‖x‖^{-ε} for x in O_K^{n+1} with no vanishing

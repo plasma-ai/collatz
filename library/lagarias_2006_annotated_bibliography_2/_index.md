@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:44:55Z
 ---
 
 # lagarias_2006_annotated_bibliography_2
@@ -39,4 +39,4 @@ covers the De Mol tag-system papers, so the first instrument for the search
 novelty-against-the-literature door charges]]. Hook prospective until that
 search runs.
 
-Read status: claims checked — entry 67 (López–Stoll 2009, *The 3x+1 conjugacy map over a Sturmian word*: the Bernstein–Lagarias conjugacy Φ, examples computed without proof, and the existence of an aperiodic 2-adic x with periodic Φ(x) recorded as unknown and conjectured not to happen) consumed by [[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]] as the open-status record behind its L696 novelty face — the entry's content restated there and the bibliography's full text named in that page's search scope is this bibliography's only read record, tier-0; what is checked here is the annotation, not the López–Stoll paper; the [[lopez_stoll_2009_sturmian_conjugacy/_index|López–Stoll source card]] records its separate primary-text reading coverage; proofs not verified. The full-text novelty sweeps recorded on L428, L528 and L564 consume no statement, and the L19 novelty-against-the-literature search this part is the first instrument for is run by none.
+Read status: claims checked — entry 67 (page 23; López–Stoll 2009, *The 3x+1 conjugacy map over a Sturmian word*: the Bernstein–Lagarias conjugacy Φ, explicitly computed examples that the annotation says suggest the images Φ(x) have 2-adic expansions of full complexity, and the existence of an aperiodic 2-adic x with periodic Φ(x) recorded as unknown and conjectured not to happen) consumed by [[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]] as the open-status record behind its L696 novelty face — the entry's content restated there and the bibliography's full text named in that page's search scope is this bibliography's only read record, tier-0; what is checked here is the annotation, not the López–Stoll paper; the [[lopez_stoll_2009_sturmian_conjugacy/_index|López–Stoll source card]] records its separate primary-text reading coverage; proofs not verified. The full-text novelty sweeps recorded on L428, L528 and L564 consume no statement, and the L19 novelty-against-the-literature search this part is the first instrument for is run by none.

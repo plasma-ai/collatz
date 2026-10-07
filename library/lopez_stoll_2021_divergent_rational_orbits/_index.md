@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-09-09T18:01:13Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:42:53Z
 ---
 
 # López–Stoll (2021): the 3x+1 periodicity conjecture in R (unrefereed)
@@ -41,8 +41,8 @@ Josefina López and Peter Stoll, *The 3x+1 Periodicity Conjecture in R*,
 2021, 51 pages and 18 figures. The arXiv listing shows a single version, no
 journal reference and no DOI, and its metadata title misspells "Conjeture"; the
 manuscript is unrefereed. The authors write from Camataquí, Bolivia, with no
-institution; a footnote records that Peter Stoll (1942–2019) died before the
-posting. The inspected copy is the arXiv file
+institution; a footnote gives Peter Stoll's dates as 1942–2019 (Dr. phil.
+nat., University of Bern). The inspected copy is the arXiv file
 (`https://arxiv.org/pdf/2101.12747`); the copy's retrieval date was not
 recorded. Held as
 [lopez_stoll_2021_divergent_rational_orbits.pdf](lopez_stoll_2021_divergent_rational_orbits.pdf):
@@ -72,7 +72,7 @@ same series in R, writing Φ_R(v) for the real limit when it exists (the
 partial sums Φ_R(u) over prefixes u are negative and decreasing, so the
 series converges or diverges to −∞; page 8), and follows the
 pseudo-trajectory obtained by applying the letter maps (3x + 1)/2 and
-x/2 along v to a real x regardless of parity. Part I (pages 1–6) recalls
+x/2 along v to a real x regardless of parity. Part I (pages 1–7) recalls
 Lagarias's relation (2.31) for divergent integer trajectories, display
 (12): liminf h/ℓ ≥ ln 2/ln 3 with h the number of 1's among the first ℓ
 parity letters, and Monks–Yazinski's Theorem 2.7 b extending it to
@@ -80,7 +80,7 @@ Q_odd, and states
 [[lopez_stoll_2021_divergent_rational_orbits/theorem_1|Theorem 1]]
 (page 6): if the trajectory of some ζ ∈ Q_odd is divergent, then the
 lower limit of h/ℓ equals ln 2/ln 3 (display (14), whose limit symbol is
-underlined, as in (12), (13) and the abstract). Part II (pages 7–11)
+underlined, as in (12), (13) and the abstract). Part II (pages 7–12)
 writes the inverse limit lim← Φ_R(v) = (Φ_R(u^{(ℓ)}) mod 2^ℓ)_ℓ and
 asserts lim← Φ_R(v) = Φ(v) (display (15)) and
 Φ(v) = (Φ_R(u^{(ℓ)}) mod 2^ℓ)_ℓ (display (16)), with the sentence "If
@@ -113,9 +113,10 @@ Sections 4–5 ("Basic facts in a new form", Lemmas 1–12, pages 20–23;
 Lemma 18, and Section 7 ("The word 1c_v associated to v", Lemmas 27–31,
 pages 30–33) and Sections 8–14 (Lemmas 32–58, pages 33–50: "Infinite
 cycles", "Upper and lower limits of Sturmian trajectories", "Terms of
-−Φ_R(1c_α)", "Pseudo Trajectories over 1c_α", "A sufficient condition
-for the existence of Φ_R(1c_v)", "Proof of Result 6", "Lemmas concerning
-Example 6") were not read.
+−Φ_R(1c_α) for α = ln(2)/ln(3)", "Pseudo Trajectories over 1c_α for
+α = ln(2)/ln(3)", "A sufficient condition for the existence of
+Φ_R(1c_v)", "Proof of Result 6", "Lemmas concerning Example 6") were not
+read.
 
 The corpus carries the manuscript at manuscript standing and imports
 nothing from it.
@@ -149,7 +150,7 @@ Monks–Yazinski card extracts Theorem 2.7 b is not asserted here.
 **Read status: claims checked.** Theorem 1 with displays (12)–(14)
 (page 6), displays (15)–(16) with their surrounding text (pages 7–8),
 Result 4 (page 15), and Lemmas 23, 24 and 26 with the proof of Theorem 1
-(pages 27–29) were read clause by clause on the page images; Examples
+(pages 27–30) were read clause by clause on the page images; Examples
 1–2 (pages 5, 7–8) and Lemmas 18–22 and 25 in the text layer. No proof
 is verified here; this card does not adjudicate the corpus's refutation
 of the proof, and Sections 4–5 (except Lemma 18) and 7–14 were not

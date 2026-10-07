@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-13T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:32:04Z
 ---
 
 # hieronymi_terry_2014_ostrowski_addition_automata/addition_recognizability_statement_account
@@ -30,7 +30,7 @@ on the source card.
 
 ## Theorem B: literal statement, file/printed page 3
 
-> **Theorem B.** Let $a$ is a quadratic. Then
+> **Theorem B.** Let $a$ is [sic] a quadratic. Then
 > $\{(x,y,z)\in\mathbb N^3:x+y=z\}$ is $a$-recognizable.
 
 The wording “Let $a$ is a quadratic.” is retained as printed. The recognizable

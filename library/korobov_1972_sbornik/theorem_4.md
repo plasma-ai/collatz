@@ -5,13 +5,13 @@ desc: |
   For p prime, m = p^α, (q, p) = (a, p) = 1, α > 12β, γ = 1/(3·10⁶) and r
   defined by P^r = p^α: if 1.5 < r < α/(8β) then
   |Σ_{x=0}^{P−1} e^{2πi a q^x/p^α}| < 3P^{1−γ/r²} (Mat. Sb. 89(131) (1972),
-  page 666; translation page 671); β is defined by (7). The remarks after
+  page 666; translation pages 671–672); β is defined by (7). The remarks after
   the proof place the threshold of nontriviality at P of order
   e^{M ln^{2/3} τ}, M ≤ 165.
 tags: []
 sources: []
 created: 2026-09-09T20:39:32Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:52:04Z
 ---
 
 # Theorem 4: the exponential-sum bound 3P^{1−γ/r²} at prime-power moduli
@@ -40,7 +40,7 @@ that r is defined by P^r = p^α. If 1.5 < r < α/(8β), then
 
     | Σ_{x=0}^{P−1} e^{2πi a q^x / p^α} | < 3 P^{1 − γ/r²}.
 
-(Russian 666 / English 671.)
+(Russian 666 / English 671–672.)
 
 Remarks printed after the proof (Russian 669 / English 674–675),
 without detail: for sufficiently large α the estimate, complemented by that of
@@ -57,11 +57,11 @@ introduction (Russian 656 / English 661) states the same threshold as
 
 **Read status: claims checked; proof not verified.** The statement, the
 standing assumptions and the remarks were read on the page images of
-Russian pages 656, 666 and 669 and English pages 661, 671 and 674–675 of
+Russian pages 656, 666 and 669 and English pages 661, 671–672 and 674–675 of
 the held copies (identified on the source digest); both editions print γ =
 1/(3·10⁶) in the statement and the final display of the proof as |Σ| ≤ 2P
 p^{−s/(5350 n²)} + P^{3/4} < 3P^{1 − 1/(3·10⁶ r²)} (Russian 669 / English 674).
-The proof (Russian 666–669 / English 671–674), which chooses integers s and n
+The proof (Russian 666–669 / English 672–674), which chooses integers s and n
 with α/(4r) − 1 < s ≤ α/(4r) and α/s − 1 ≤ n < α/s (the unnumbered display
 before (27), Russian 666 / English 672) and runs through Lemma 3's
 Vinogradov-type mean value, was not read beyond those lines and is not verified.
@@ -71,10 +71,10 @@ In the corpus,
 korobov_repetend_reformulation route]] records the bound as its ceiling,
 "|Σ_{x<P} e_{p^α}(a q^x)| < 3P^{1−γ/r²}, γ = 1/(3·10⁶), nontrivial only
 from P ≈ e^{M(ln τ)^{2/3}}, M ≤ 165", and the P > τ^ε remark as
-"3P^{1−γ₁ε²}"; the conclusion and the remarks match the print, while the
-hypotheses α > 12β, 1.5 < r < α/(8β) and the coprimality conditions are
-not stated there, and the route's "edition caveat" of a γ = 1/(2·10⁶)
-edition matches neither 1972 edition held.
+"3P^{1−γ₁ε²}"; the conclusion, the remarks and the hypotheses α > 12β,
+1.5 < r < α/(8β) and the coprimality conditions match the print, and the
+route's "edition caveat" of a γ = 1/(2·10⁶) edition matches neither 1972
+edition held.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|L527's
 deficit_correlation_closure route]] reads the theorem at p = 3, q = 2
 (where (7) gives β = 1, since 2² − 1 = 3) as power-saving cancellation for

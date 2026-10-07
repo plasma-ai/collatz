@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T20:48:36Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:24:55Z
 ---
 
 # Ostrowski (1922): remarks on the theory of Diophantine approximation
@@ -106,17 +106,20 @@ Siegel's approximation theorem (page 82); |S(x)| < c x/log x and
 |alpha - p/q| > e^{-lambda q} and > e^{-lambda q^2} (page 83); and the
 same orders for the alternating sums sum_{n <= x} (-1)^n R(n alpha)
 (pages 83–85; at most 27 A log x in absolute value for bounded a_i and
-x > 10, page 85), through a lemma carrying a growth bound
-q_{i+1} < phi(q_i) from alpha to 2 alpha (page 84). Section II (pages
-85–92) answers Hardy–Littlewood's question whether log x is the true
-order: for every real irrational alpha, limsup |S(x)|/log x >= 1/720
-(page 90, announced on page 85); for bounded a_i <= A both
+x > 10, page 85), through a lemma turning a growth bound
+q_{i+1} < phi(q_i) for alpha, phi non-decreasing with phi(y) >= y and
+phi(2y) >= 2 phi(y) for y > 1, into qbar_{i+1} < phi(4 qbar_i) for the
+barred denominators qbar_i of the convergents of 2 alpha (page 84).
+Section II (pages 85–92) answers Hardy–Littlewood's question whether
+log x is the true order: for every real irrational alpha,
+limsup |S(x)|/log x >= 1/720 (page 90, announced on page 85); for
+bounded a_i <= A both
 limsup S(x)/log x >= 1/(8 (A+1)^6) and liminf S(x)/log x <= -1/(8 (A+1)^6)
 (page 87); and for every monotone phi(x) -> infinity, however slow, there
 are alpha with liminf S(x)/phi(x) >= 0 and alpha with
 limsup S(x)/phi(x) <= 0 (pages 90–92), built from continued fractions
 whose odd-index (or even-index) partial quotients are all 1 while the
-others grow fast (page 91). The section closes by leaving open whether
+others grow fast (pages 91–92). The section closes by leaving open whether
 S(x) can stay bounded on one side for some alpha (page 92). Section III
 (pages 92–98) counts the R(n alpha), n <= x, in an interval of length rho:
 N(x) = x rho + Theta_5 sum_e b^{(e)} with |Theta_5| <= 12 (page 95), hence

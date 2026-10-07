@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:11:02Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T08:24:44Z
 ---
 
 # Corollary 8 (arXiv 3.2): the append-1 law for odd n
@@ -43,8 +43,9 @@ the version of record and of arXiv page 5; the corollary's proof and Remark 9,
 on printed page 333, were read on the arXiv page-5 image and in the version of
 record's text layer. Proposition 7's proof applies
 [[eliahou_verger_gaugry_2025_cras/proposition_2|Proposition 2]] to ⟨n⟩1,
-⟨n⟩0 and ⟨n⟩2; the corollary is "Immediate from the above Proposition". Remark 9
-(page 333) reads the corollary as the base-3/2 counterpart of halving in base 2:
+⟨n⟩0 and ⟨n⟩2; the corollary's proof (page 333) reads "Immediate from the
+above proposition". Remark 9 (page 333) reads the corollary as the base-3/2
+counterpart of halving in base 2:
 for odd n the map n ↦ (3n + 1)/2 "just add[s] 1 as rightmost digit".
 
 Use. The route
