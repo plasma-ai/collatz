@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T14:22:59Z
+updated: 2026-10-07T19:38:48Z
 ---
 
 # OpenAI (2026): Single-fold Diophantine representations
@@ -138,8 +138,9 @@ involved, which says that a witness-uniqueness property buys no
 decidability in general and transfers nothing to the single 3n + 1 map.
 Prospective: the ct_cycle_finiteness_fence lead,
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|L19's class-transposition cycle-finiteness fence]]
-on Kourovka 21.74 (whether an element of Kohl's group CT(Z) has only finite
-cycles, or none), names this paper as at most a method source, a
+on Kourovka 21.74 (whether it is decidable if a given element of Kohl's group
+CT(Z) has only finite cycles, or no finite cycles), names this paper as at most
+a method source, a
 promise-unique undecidable set for a construction its route as drafted does
 not need; nothing is consumed and no reduction is claimed. The shelf's held problem-side fence is
 [[kurtz_simon_2007_generalized_collatz_undecidability/_index|Kurtz–Simon (2007)]].

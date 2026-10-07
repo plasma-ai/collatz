@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T14:10:25Z
+updated: 2026-10-07T19:37:02Z
 ---
 
 # OpenAI (2026): Finite Instructions and Solenoidal Shear Flows
@@ -100,12 +100,12 @@ transition table, with controls S_q, A_r, R_r, F_q, L_q and complete symbols
 carrying a work letter, a history symbol in {E, P} together with the instruction
 records [r], and a return mark, such that every destination control has a
 fixed incoming displacement and the destination control together with the
-written symbol determine the predecessor, on the whole allowed domain;
-initialized with the history frontier P at a cell r_0 ≥ 2, its n-th
-checkpoint is the original configuration after n instructions with the
-frontier at r_0 + n, the next checkpoint follows after exactly
-2(r_0 + n − h′) + 4 transitions when that original instruction moves the
-head to h′, and a halting checkpoint is reached exactly when the original
+written symbol determine the preceding control and the read symbol, on the
+whole allowed domain; initialized with the history frontier P at a cell
+r_0 ≥ 2, its n-th checkpoint is the original configuration after n
+instructions with the frontier at r_0 + n, the next checkpoint follows after
+exactly 2(r_0 + n − h′) + 4 transitions when that original instruction moves
+the head to h′, and a halting checkpoint is reached exactly when the original
 machine halts. The record symbol [r] plays the role of Bennett's
 instruction record (page 3; line 44). Lemma 3.1 (page 5; line 104): the four
 shears Y(−λ), X(1/λ − 1), Y(1), X(λ − 1) compose to diag(λ, 1/λ), and when
@@ -125,9 +125,11 @@ force f = ∂_t V − νΔV is smooth, mean zero and solenoidal, with (V, 0) the
 solution from rest, unique in the stated periodic classical class
 (page 6; lines 135–147). Corollary 3.3 (page 9; line 217) turns the 2h
 excursion into observation bounds. Lemma 4.1 (page 10; line 248): the
-recorder's source and target rectangle families are separately positively
-separated with gap at least κ/B^2, where κ = 1/(32N), B = 2m + 1, N is the
-number of recorder controls and m the size of the complete alphabet. The
+recorder's source and target rectangle families are separately pairwise
+positively separated, with gap at least κ/B^2 in some coordinate for every
+pair and side lengths positive, rational and at most κ, where
+κ = 1/(32N), B = 2m + 1, N is the number of recorder controls and m the size
+of the complete alphabet. The
 assembly (Section 4, pages 9–12; lines 254–294) takes h = κ/2, z_0 = 1/2,
 K = [1/8, 13/16] × [3/8, 7/16], a one-time loader for the rational input
 code, and the all-time bound x ≤ 9/32 < 1/2 on every branch with nonterminal

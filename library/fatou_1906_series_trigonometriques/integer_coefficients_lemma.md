@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:23:06Z
-updated: 2026-10-07T11:06:59Z
+updated: 2026-10-07T19:30:14Z
 ---
 
 # Fatou's normalization (pp. 369–370): denominator constant term ±1
@@ -47,10 +47,10 @@ constant factor, 1 + βz + γz² + ⋯ + λz^q with integers β, γ, …, λ.)
 
 In modern terms: if a power series with integer coefficients is a
 rational function, it can be written P(z)/Q(z) with P, Q ∈ Z[z] coprime
-and Q(0) = 1 (Fatou's α = ±1, the sign absorbed into P). The radius
-hypothesis of the surrounding determination is not used up to this
-point; it enters afterwards (λ = ±1, zeros on the unit circle,
-Kronecker's theorem) to reach display (8), P(z)/(1 − z^k)^h, and the
+and Q(0) = 1 (Fatou's α "égal à l'unité", that is ±1, the sign absorbed
+into P). The radius hypothesis of the surrounding determination is not
+used up to this point; it enters afterwards (λ = ±1, zeros on the unit
+circle, Kronecker's theorem) to reach display (8), P(z)/(1 − z^k)^h, and the
 conclusion of page 371 that these are the only rational fractions with
 an integer-coefficient expansion of radius one.
 

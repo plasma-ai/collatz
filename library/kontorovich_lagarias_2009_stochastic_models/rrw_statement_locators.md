@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-13T00:00:00Z
-updated: 2026-10-07T08:11:04Z
+updated: 2026-10-07T19:30:59Z
 ---
 
 # kontorovich_lagarias_2009_stochastic_models/rrw_statement_locators
@@ -29,7 +29,8 @@ Each item below gives the file/visible page and the printed label of a
 statement and restates it in this account's words; only the defining formula
 of each item is quoted, with its printed display number where one is printed.
 The source text itself is read from the held PDF. Numbers and formulas are the
-source's, not recalculated values or endorsed model predictions.
+source's, not endorsed model predictions; only the two-segment slopes are
+recomputed, below.
 
 ## Selected definitions and model notation
 
@@ -201,10 +202,16 @@ as a dotted black line in its Figure 4.4 and reports substantial agreement
 with the empirical evidence.
 
 The approximations, vertices, slope expressions, figure description, and
-empirical-agreement sentence are recorded as source assertions. Figure 4.4
-has not been inspected here; none of those numbers, formulas, or empirical
-assertions has been calculated, corrected, or validated. Conjectures 4.1 and
-4.2 and Section 4.4's critique are outside this account.
+empirical-agreement sentence are recorded as source assertions. Recomputed
+from the printed vertices, the first slope agrees with its expression
+($1/7.645\approx0.13080$ and $\tfrac34\log3-\log2\approx0.13081$), but the
+second does not: the vertices $(7.645,2)$ and $(21.55,0)$ give slope
+$-2/13.905\approx-0.1438$, which is $\tfrac12\log\tfrac34\approx-0.14384$,
+while the printed expression $(\tfrac12\log\tfrac34)^{-1}$ evaluates to about
+$-6.952$ and the printed value $-0.1453$ matches neither. The second slope is
+a misprint in the source (the held TeX source prints the same). Figure 4.4 was
+not inspected and the empirical assertions were not validated. Conjectures 4.1
+and 4.2 and Section 4.4's critique are outside this account.
 
 ## Definition and dependency map
 
@@ -223,7 +230,7 @@ its correctness or its applicability to a corpus object.
 | $t(n;\omega)$; $\rho(\omega)$; $\rho_{RRW}$ | Section 4.3, page 25, defines the supremum statistic; Theorem 4.3/(4.9)–(4.10), page 26, prints the limsup and constant. | These remain RRW model quantities; there is no deterministic Collatz transfer. The comma in the theorem's prose $t(n,\omega)$ and semicolon in its displays are retained. |
 | $E[\lvert\{\cdots\}\rvert]$ | Theorems 4.2 and 4.4 describe their displayed quantities as expected values. | Reading the bars as set cardinality is explanatory notation, not a separately printed definition or validation of the probability space. |
 | $T(n)$; $T^{(k)}(n)$; $\log$ | The Section 4 attribution names the $3x+1$ map $T(n)$; the descriptive passage uses its iterates and scaled logarithmic coordinates. | No map formula, iterate construction, separate logarithm-base definition, or deterministic stopping-time definition is imported from outside the selected regions. |
-| Figure 4.4 and the two-segment slopes/vertices | The separate page 26 passage gives a prediction and refers to the figure and empirical evidence. | Figure inspection, numerical calculation, empirical comparison and a theorem-level consequence are absent. |
+| Figure 4.4 and the two-segment slopes/vertices | The separate page 26 passage gives a prediction and refers to the figure and empirical evidence. | The slopes are recomputed above: the printed second slope is a misprint. Figure inspection, empirical comparison and a theorem-level consequence are absent. |
 
 ## Source attribution, reading coverage, and consumer boundary
 
@@ -242,8 +249,9 @@ Section 4.1 paragraph/(4.1), and Section 4.2 statistics/attribution on page
 23; and the selected Section 4.3 statistic/attribution on page 25 were also
 compared clause by clause against the page images. The separate page 26
 two-segment passage was compared as descriptive source text, including its
-unnumbered display and printed assertions; this does not check their numerical
-or empirical correctness. Title-page bibliographic fields and the six selected
+unnumbered display and printed assertions; its slopes were recomputed against
+its vertices (the second is a misprint), and its empirical claims were not
+checked. Title-page bibliographic fields and the six selected
 visible page labels were read from the images.
 
 The comparisons cover the statements located in this account, not the whole

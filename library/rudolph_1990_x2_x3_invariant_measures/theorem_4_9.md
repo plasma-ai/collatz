@@ -9,7 +9,7 @@ tags: []
 sources:
   - "D. J. Rudolph, ×2 and ×3 invariant measures and entropy, ETDS 10 (1990), 395–406, Theorem 4.9, p. 405."
 created: 2026-09-13T00:00:00Z
-updated: 2026-10-07T10:05:26Z
+updated: 2026-10-07T19:41:26Z
 ---
 
 # Theorem 4.9 — zero entropy outside the Lebesgue lift
@@ -207,7 +207,7 @@ The separate
 retains literal matches and unresolved interpretations for the examined version.
 Its I07 comparison observed that the printed lifted-class definition on p. 399
 uses plain \(\mathcal M\), followed by \(\widehat{\mathcal M}_0\).
-The table above now labels its added hat as explanatory normalization; it is
-not a literal transcription of that class-definition glyph or a checked erratum.
+The table above labels its added hat as explanatory normalization; it is not
+a literal transcription of that class-definition glyph or a checked erratum.
 The review did not verify the table's inferred identifications, projection
 identities, ergodicity characterization or point-mass reasoning.

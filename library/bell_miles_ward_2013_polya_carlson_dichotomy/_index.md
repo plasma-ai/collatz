@@ -3,13 +3,13 @@ name: bell_miles_ward_2013_polya_carlson_dichotomy
 title: "Bell–Miles–Ward (2013): Towards a Pólya–Carlson dichotomy for algebraic dynamics"
 desc: |
   Bell-Miles-Ward (2013): towards a Polya-Carlson dichotomy (rational or
-  natural boundary at the unit circle) for dynamical zeta functions of compact
-  group automorphisms.
+  natural boundary at the circle of convergence) for dynamical zeta functions
+  of compact group automorphisms.
 tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:58:04Z
 ---
 
 # Bell–Miles–Ward (2013): Towards a Pólya–Carlson dichotomy for algebraic dynamics
@@ -31,8 +31,8 @@ with arithmetic hypotheses, radius normalizations, and missing orbit bridges.
 ## Digest and reading status
 
 Jason Bell, Richard Miles, and Thomas Ward, *Towards a Pólya–Carlson dichotomy
-for algebraic dynamics*, arXiv:1307.2369v1 (2013; published Indag. Math. 25
-(2014) 652-668; 19 pp.). Results and background rationale for a dichotomy
+for algebraic dynamics*, arXiv:1307.2369v1 (2013; 19 pp.; published Indag.
+Math. 25 (2014) 652-668). Results and background rationale for a dichotomy
 between rationality and a natural boundary at the circle of convergence for the
 dynamical zeta functions of compact group automorphisms, with the natural-boundary side
 proved for families of S-integer systems. Raw material for
@@ -79,6 +79,6 @@ normalization on pp. 16–17 was read as explicit source data. The general
 suggestion on pp. 2–3 remains unproved in the paper. Proofs are not verified.
 The interface gives the exact read map and the unresolved place-notation and
 auxiliary-lemma qualifications; unselected statements do not inherit this
-coverage. The unit-circle wording in the description names the classical
-comparison; the paper's proposed general dichotomy and Theorem 15 concern each
-function's own circle of convergence, which need not be the unit circle.
+coverage. The paper's proposed general dichotomy and Theorem 15 concern each
+function's own circle of convergence, which need not be the unit circle; the
+unit circle belongs to the classical Pólya–Carlson comparison.

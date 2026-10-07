@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:25:14Z
 ---
 
 # Chamberland (1996): A continuous extension of the 3x+1 problem to the real line
@@ -30,9 +30,9 @@ attribution boundary for L171.
 
 [[chamberland_1996_continuous_extension_real_line/chamberland_1996_continuous_extension_real_line.pdf|chamberland_1996_continuous_extension_real_line.pdf]] is the canonical source.
 
-The inherited catalog records 18 PDF pages; that page count was not
-independently checked by the scoped review below. The copy's URL and retrieval
-date were not recorded. Held as
+The inherited catalog records 18 PDF pages, which the held file has; that
+page count was not independently checked by the scoped review below. The
+copy's URL and retrieval date were not recorded. Held as
 [chamberland_1996_continuous_extension_real_line.pdf](chamberland_1996_continuous_extension_real_line.pdf):
 162,368 bytes. The author preprint prints no notice, and the journal edition is
 not the held file, so no publisher page applies; the term is unstated. Its first
@@ -81,9 +81,11 @@ those pages use is re-derived and machine-checked in-tree.
 The following reading account records the original author checks. It is
 kept separate from the later independent source-statement review below.
 
-Read status: claims checked — limited to the extension definition and its
-map/domain conventions on the images of printed/PDF pages 1–2. Section 1
-calls its function f entire; the second line of its unnumbered defining
+Read status: claims checked — for the extension definition and its
+map/domain conventions on the images of printed/PDF pages 1–2 and, at
+statement level only, for part 1 of Lemma 2.2 (page 7) and Theorems
+3.1–3.3 (pages 8–9) as the digest states them. Section 1 calls its
+function f entire; the second line of its unnumbered defining
 display agrees literally with the f_C formula quoted above, apart from the
 function name. No proof is verified. No attracting-cycle theorem or other
 dynamics result has been extracted. Correction of 2026-10-07: the digest's

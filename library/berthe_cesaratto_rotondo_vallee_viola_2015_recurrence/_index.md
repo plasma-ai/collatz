@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T17:55:09Z
-updated: 2026-10-07T11:27:38Z
+updated: 2026-10-07T19:22:47Z
 ---
 
 # Berthé–Cesaratto–Rotondo–Vallée–Viola (2015): Sturmian recurrence
@@ -118,9 +118,11 @@ original is preserved, with the same sentence, among the assets of
 verification home]]. The L583 card itself imports the recurrence formula
 from
 [[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346's lemma
-package]] as the Morse–Hedlund recurrence function and does not cite
-this paper, which the reports used as an independent restatement of the
-1940 theorem; the corpus holds no Morse–Hedlund card.
+package]] as the Morse–Hedlund recurrence function and cites the 1940
+original at
+[[morse_hedlund_1940_sturmian_trajectories/theorem_10_1|Morse–Hedlund
+Theorem 10.1]], not this paper, which the reports used as an
+independent restatement of the 1940 theorem.
 
 **Read status: claims checked.** The definitions of Section 2 (page 2)
 and Proposition 2 with the continuant conventions (page 3) were read

@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:42:08Z
-updated: 2026-10-07T09:48:57Z
+updated: 2026-10-07T19:40:41Z
 ---
 
 # Rochev (2010): linear independence measures for q-series values
@@ -63,12 +63,13 @@ author listing for Igor Rochev, checked 9 September 2026, holds
 [[rochev_2011_finite_place_measures/_index|rochev_2011_finite_place_measures]]).
 "Theorem 1.1", "(1.7)–(1.13)", "Remark 1.1/1.2" and "Corollary 1.1"
 belong to the Izvestiya paper; the "M-window", the "lane identity
-θ = (M − 1)/(1 − Mγ)" and the "§§4–5 endgame" belong to this note. The
-corpus never names the note by title: it appears as "arXiv:1006.5413",
-"Rochev 2010" and "Rochev's primary" on the two route pages, neither of
-which cites the Izvestiya paper or its Theorem 1.1, while the flank
-route and lead that cite "Rochev 2011 Theorem 1.1" never write the
-note's id; the sites are named under the hooks below.
+θ = (M − 1)/(1 − Mγ)", the "§§4–5 endgame" and the Rochev half of
+"the SV 2007/Rochev M-formula" belong to this note. The corpus never names the note by
+title: it appears as "arXiv:1006.5413", "Rochev 2010" and "Rochev's
+primary" on the two route pages, neither of which cites the Izvestiya
+paper or its Theorem 1.1, and by its M-formula alone on the flank route
+and the ramp lead, which cite "Rochev 2011 Theorem 1.1" and never write
+the note's id; the sites are named under the hooks below.
 
 ## Digest and reading status
 
@@ -132,11 +133,18 @@ place" for its cross-check exponent μ = 47.91 — the polynomial exponent
 integer-forms endgame as its worked template, citing "arXiv:1006.5413
 §§4–5": the forms are § 4 and the passage to the measure is § 5. Those
 two pages name this note only (as "Rochev's primary" and by id) and
-never cite the Izvestiya paper; the route
+never cite the Izvestiya paper. The route
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window]]
 and the lead
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
+cite the Izvestiya paper and also name this note's threshold, without
+its id, as "the SV 2007/Rochev M-formula" (the lead: the
+"VW–SV–Rochev-2010 M-formula lineage") in a three-print wall: their
+bound M/(M − 1) = (√17 + 1)/4 is γ < 1/M written as λ < M/(M − 1) with
+λ = 1/(1 − γ), at d = 1, monomial P and S = 2, where (1.3) gives
+M = (5 + √17)/2. The lead
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter]]
-cite the Izvestiya paper only and consume nothing from this note. No
+cites the Izvestiya paper only and consumes nothing from this note. No
 theory page cites the note.
 
 **Read status: claims checked.** Theorem 1 with displays (1.1)–(1.4)

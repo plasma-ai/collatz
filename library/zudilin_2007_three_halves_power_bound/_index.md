@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:46:11Z
 ---
 
 # Zudilin (2007): A new lower bound for ‖(3/2)^k‖
@@ -33,9 +33,8 @@ is the canonical source. Its CEDRAM cover prints the
 [article reference](http://jtnb.cedram.org/item?id=JTNB_2007__19_1_311_0);
 that address has not been separately accessed.
 
-The inherited total of 14 PDF pages remains unverified holding metadata;
-the retained review does not establish that count or assert it false.
-Held as
+The held PDF has 14 pages: the CEDRAM cover and the printed pages
+311–323. Held as
 [zudilin_2007_three_halves_power_bound.pdf](zudilin_2007_three_halves_power_bound.pdf):
 539,502 bytes. PDF page 1, the CEDRAM cover, prints "© Université Bordeaux 1,
 2007, tous droits réservés." and the journal's usage notice, which requires
@@ -56,22 +55,21 @@ The theorem supplies no numerical value for `K`. Its threshold symbol is
 `K`, not `K0`; effectiveness must not be presented as a numerical threshold
 or a verified small-exponent range.
 
-Historical author-reading account as of 2026-09-11:
-
-Read status: claims checked for Theorem 1 and its necessary notation, by
-clause-by-clause author comparison with page images. Coverage includes the
+**Read status: claims checked** for Theorem 1 and its necessary notation,
+by clause-by-clause author comparison with the page images (2026-09-11;
+compared again with the page images on 2026-10-07). Coverage includes the
 strict inequality, full base-2 expression and printed decimal precision,
 integer-exponent context, threshold comparison and exact effective-constant
 qualification; the opening-page passages define integer and fractional parts
 and the distance from a real number to the nearest integer. The bibliographic
-cover/header and folios were also inspected. Independent source-fidelity
-disposition remains pending. This is bounded statement reading, not
-whole-source reading: other results and source proofs remain outside the
-checked coverage, and no proof or application is verified.
+cover/header and folios were also inspected, and PDF page 14 for the closing
+folio 323. This is bounded statement reading, not whole-source reading: other
+results and source proofs remain outside the checked coverage, and no proof
+or application is verified.
 
 The [[zudilin_2007_three_halves_power_bound/evidence/verify/theorem_1/_index|retained source-fidelity record]]
-records **FAIL F1** for the reviewed source pages' descriptions of L229's
-attribution. The literal theorem and necessary notation match is a separate
+(2026-09-11) records **FAIL F1** for the reviewed source pages' descriptions
+of L229's attribution. The literal theorem and necessary notation match is a separate
 reported finding, not an overall PASS. The documentary corrections filed
 with this record do not constitute a new source-fidelity PASS, source-proof
 verification, consumer-application verdict or tier promotion.

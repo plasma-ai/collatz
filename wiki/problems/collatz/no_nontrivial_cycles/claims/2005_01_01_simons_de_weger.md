@@ -14,7 +14,7 @@ links:
 - url: https://doi.org/10.4064/aa117-1-3
   kind: paper
 created: 2026-10-07T05:07:09Z
-updated: 2026-10-07T05:20:48Z
+updated: 2026-10-07T19:46:50Z
 ---
 
 ***
@@ -58,9 +58,9 @@ reproved here from m = 2 on (Lemmas 15, 17 and 18(a) cover 2 ≤ m ≤ 63,
 2 ≤ m ≤ 68 and 69 ≤ m ≤ 75). The refereed range is narrower than the held
 statement: the held file is the authors' version 1.44 of August 2010,
 whose footnote says that version 1.3 is the one published in Acta
-Arithmetica, and Hercher's introduction (held arXiv v3, page 2) reports the
-published edition as proving m ≥ 68 and the 2010 update as proving m ≥ 76
-with the larger X_0 then known; the paper's own Section 8 says the border
+Arithmetica, and Hercher's introduction (held arXiv v3, pages 2–3) reports
+the published edition as proving m ≥ 68 and the 2010 update as proving
+m ≥ 76 with the larger X_0 then known; the paper's own Section 8 says the border
 75/76 is set directly by X_0. The journal edition is not held, so the range
 its Theorem 3(b) prints was not read here, and the rungs of the held version
 above the published range, through m = 75, rest on the authors' unrefereed
@@ -93,8 +93,8 @@ Section 2.1 convention m ≥ 2 and the Section 8 border commentary; proofs
 are consumed at printed strength, not verified. Theorem 3(b), the
 exclusion this page records, is not among the statements the card lists as
 checked; for this page the statement of Theorem 3 was read on the page
-image of page 5 of the held print, and Lemma 18(a) on the held text,
-statements only. The lattice computation behind Lemma 18 (3.2 seconds by
-the paper's account) and the external value of X_0 are taken as printed.
-This page does not claim a verified proof, a comparison with the journal
-edition, or a Lean formalization.
+image of page 5 of the held print, and Lemma 18(a) on the page image of
+page 15, statements only. The lattice computation behind Lemma 18
+(3.2 seconds by the paper's account) and the external value of X_0 are
+taken as printed. This page does not claim a verified proof, a comparison
+with the journal edition, or a Lean formalization.

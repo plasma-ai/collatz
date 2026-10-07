@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T09:07:09Z
+updated: 2026-10-07T19:22:33Z
 ---
 
 # Bingham–Goldie–Teugels: Regular Variation
@@ -64,8 +64,11 @@ contents (pages vii–xv), the preface and the preface to the paperback edition
 through the first page of § 1.6). PDF page n carries printed page n − 22 for n =
 23, ..., 52. Every statement below was read on the page images. The remainder of
 the book (pages 31–491, including § 1.9 on sequences and the appendices) is not
-held, and the "additions" of the paperback edition were not identified. The
-preview carries no printed usage notice beyond the copyright page quoted above.
+held. The preface to the paperback edition (page xix) names its additions:
+corrections, brief addenda at the ends of Chapters 3 and 4 and of Appendices 1
+and 4, and a supplementary bibliography, none of them within the held pages.
+The preview carries no printed usage notice beyond the copyright page quoted
+above.
 
 ## Digest and reading status
 
@@ -85,9 +88,9 @@ Elliott, pages 6–10) and the Baire variant Theorem 1.2.1B (page 8).
 § 1.3 (pages 12–16) is the Representation Theorem, § 1.4 (pages 16–21)
 the Characterisation Theorem and the definition of regular variation
 with index ρ (the class R_ρ), § 1.5 (pages 21–29) functions of regular
-variation: uniform convergence and representation for R_ρ (Theorems
-1.5.2–1.5.3, pages 22–23), monotone equivalents, the Zygmund class
-(Theorem 1.5.5, page 24),
+variation: representation (1.5.1)–(1.5.2) and uniform convergence
+(Theorem 1.5.2) for R_ρ (pages 21–23), monotone equivalents (Theorems
+1.5.3–1.5.4, pages 23–24), the Zygmund class (Theorem 1.5.5, page 24),
 [[bingham_goldie_teugels_regular_variation/theorem_1_5_6|Theorem 1.5.6]]
 (Potter's Theorem, page 25), closure properties (Proposition 1.5.7),
 Karamata's Theorem (direct half, pages 26–28) and asymptotic inversion
@@ -100,27 +103,28 @@ the regular-variation floor of
 [[../wiki/theory/g2_divergence/L585_regular_variation_capacity_package/_index|L585]]
 (clause 2a of its statement and § 1 of
 [[../wiki/theory/g2_divergence/L585_regular_variation_capacity_package/_proof|its proof]],
-tier 1): for a weight w(x) = x^{−ρ}L(x) with L positive and slowly
-varying, "Potter's lower bound (BGT Theorem 1.5.6(i)) gives
-L(x) ≥ Cx^{−η} eventually" when ρ < 1, and "the uniform convergence
-theorem for slow variation (BGT Theorem 1.2.1), applied on a compact
-neighborhood of {2, 2/3}" gives the limit ratio F(ρ) = 2^{−ρ} + (3/2)^ρ
-when ρ ≥ 1. L585's verification report and the identical component
-report of
+tier 1, standing stale): for a weight w(x) = x^{−ρ}L(x) with L positive
+and slowly varying, Potter's lower bound, cited as BGT Theorem 1.5.6(i)
+in its y = X instance, gives L(x) ≥ Cx^{−η} eventually for some C > 0
+when ρ < 1, and "the uniform convergence theorem for slow variation
+(BGT Theorem 1.2.1), applied on a compact neighborhood of {2, 2/3}"
+gives the limit ratio F(ρ) = 2^{−ρ} + (3/2)^ρ when ρ ≥ 1. L585's
+verification report and the identical component report of
 [[../wiki/theory/wall/foundations/L586_recorded_transport_pair_form/_index|L586]]
 record "The only imported results are BGT Theorems 1.2.1 and 1.5.6(i)"
 and that their statements were checked in this preview; the research
 lead
 [[../wiki/research/g2_divergence/ks_mass_closing_composite_l416/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail]]
 carries the same floor as tier-0 maturation. The two statements match
-the print, with two readings the consumers make silently: the lower
-bound is the case y = X of Potter's two-sided bound (i), and both
+the print, with two readings: the lower bound is the case y = X of
+Potter's two-sided bound (i), which L585's proof names; and both
 theorems are stated for positive measurable functions of a real
 variable on a neighborhood of infinity, while L585's weight is
 indexed by positive integers — the passage to an integer-indexed
 weight (by interpolation, or through the book's separate treatment of
 regularly varying sequences in § 1.9, not held) is not stated on the
-consumer pages.
+consumer pages, and L585 records that unstated step as a reason for its
+stale standing.
 
 **Read status: claims checked.** The definition of slow variation and
 Theorem 1.2.1 (page 6), Theorem 1.2.1B (page 8) and Theorem 1.5.6 with

@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:41:26Z
 ---
 
 # Salehi Golsefidy–Varjú (2012): Expansion in perfect groups
@@ -78,15 +78,17 @@ argument below it was read. No whole-source reading or proof coverage is claimed
 
 The [[../wiki/research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_realization/_index|existing
 L527 realization-backlog exclusion]] is the source-condition context served by
-this extraction. The source theorem's hypotheses are now addressable without
+this extraction. The source theorem's hypotheses are addressable without
 turning the consumer's exclusion into a theorem import. This reading does not
 assess the consumer's object, its Zariski closure or congruence quotients, or the
 consumer verdict; it does not establish an exclusion of all expansion methods.
 
-The earlier source card also records a prospective uniform-in-level spectral-gap
-hook at [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|L528's
+This card also records a prospective uniform-in-level spectral-gap hook at
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|L528's
 joint transfer-operator lead]], alongside the
-[[bourgain_varju_2010_expansion_sld/_index|Bourgain–Varju source]].
-Those linked materials and the proposed application have not been inspected
-here. This remains a prospective hook, not a consumed estimate or a resolved
-bridge.
+[[bourgain_varju_2010_expansion_sld/_index|Bourgain–Varju source]]. That lead
+asks for a spectral gap uniform in $b$ for an operator on
+$\mathbb Z/2^a\times\mathbb Z/3^b$ and does not cite this paper. Theorem 1's
+moduli are square-free and coprime to $q_0$, so it supplies no gap at those
+prime-power levels; the hook is an analogy, not a consumed estimate or a
+resolved bridge.

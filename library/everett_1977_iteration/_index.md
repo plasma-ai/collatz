@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T06:33:58Z
+updated: 2026-10-07T19:29:02Z
 ---
 
 # Iteration of the number-theoretic function
@@ -140,11 +140,12 @@ none as a proof dependency.
   a reader to Terras and Everett for; the print agrees with that reading
   (descent below the start, natural density one).
   [[../wiki/theory/g2_divergence/b1/L9_bad_set_structure/_index|L9's orbit-minimum
-  bridge]] names it, in its significance paragraph and its Remark 1, as
-  natural density zero for the integers with sigma_T = infinity, where L9
-  defines sigma_T(n) as the least k ≥ 1 with T^k(n) < n; the print's A(M)
-  counts exactly the complement of that set up to M, so the transcription
-  agrees, and L9 records it as context rather than a dependency. The
+  bridge]] names it, in its significance paragraph and its proof page's
+  Remark 1, as natural density zero for the integers with
+  sigma_T = infinity, where L9 defines sigma_T(n) as the least k ≥ 1 with
+  T^k(n) < n; the print's A(M) counts exactly the complement of that set
+  up to M, so the transcription agrees, and L9 records it as context rather
+  than a dependency. The
   [[../wiki/research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|density_zero_via_tree_bounds
   door]] carries the same reading.
   [[../wiki/theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] cites
@@ -153,9 +154,9 @@ none as a proof dependency.
   wall index name the "Terras/Everett/Korec" grade of counting input without
   consuming this text.
   [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/coset_minimum_descent_sufficiency/_index|L315's
-  coset-minimum lead]] credits the density-one result to Terras "(also
-  Everett 1977)": the print proves that density statement but never names or
-  defines a stopping time.
+  coset-minimum lead]] credits the density-one result to Terras ("the
+  density-one result also Everett 1977"): the print proves that density
+  statement but never names or defines a stopping time.
 - Theorem 1 with its Corollary is the finite parity-vector bijection that
   [[../wiki/theory/g1_tower/L600_post_tape_universality/_index|L600's dictionary]]
   (the map from x mod 2^H to the parities of T^j x for j < H is a bijection
@@ -179,19 +180,18 @@ none as a proof dependency.
   construction, no primitive-root congruence and nothing about a realizer
   reaching 1; its entire content is Theorem 1, the Corollary and Theorem 2.
 
-**Differences between consumers and the print.** Each is a fact about two
-records; no consumer was changed.
+**Consumers against the print.** Each item compares a consumer's reading
+with the print.
 
 1. [[../wiki/theory/spine_potential/L607_transducer_carry_sustainability/derivation/_index|L607's
-   derivation]] and its derivation page credited the odd-density threshold
-   log 2/log 3 to "Terras 1976; Everett 1977" (the
+   derivation]] and its derivation page credit the classical odd-density
+   accounting to "Terras 1976; Everett 1977", name Everett's printed
+   threshold log 2/log(10/3), page 44, display (7), and credit the
+   log 2/log 3 cutoff they use, the 3/2-multiplier cutoff, to neither
+   paper; that agrees with the print, which has no log 2/log 3. The
    [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|afs_tape_dichotomy
-   route]] credits the same accounting to both papers without naming the
-   constant), and now name Everett's printed threshold log 2/log(10/3),
-   page 44, display (7), crediting the log 2/log 3 cutoff, the
-   3/2-multiplier cutoff, to neither paper. Everett's print has no such
-   constant; its threshold is log 2/log(10/3), from the 5/3 bound (page
-   44). The constant must be sourced from Terras or derived in-corpus.
+   route]] credits the same accounting to both papers without naming a
+   constant.
 2. L32's design note describes the "Terras/Everett counting mechanism" as
    consuming a two-branch multiplier with additive error and equidistribution
    of words at depth up to (1/2) log_2 N. Everett's count uses the exact
@@ -199,12 +199,10 @@ records; no consumer was changed.
    with no error term, valid only while the iterate exceeds 1. L32 describes
    its own axioms, not this statement; the note is recorded so that the label
    is not read as a transcription.
-3. L9's hook to this card said its Theorem 2 was "located and unread"; that
-   was the card's state when L9 was woven. The read status above supersedes
-   it, and the hook now reads "its Theorem 2 claims checked at page 45".
-4. L582 cited the title without the hyphen of "Number-Theoretic"; the print
-   hyphenates it in the title and the running heads, and L582 now carries
-   the hyphen.
+3. L9's hook to this card reads "its Theorem 2 claims checked at page 45",
+   in agreement with the read status above.
+4. L582 cites the title with the hyphen of "number-theoretic", as the print
+   hyphenates "Number-Theoretic" in the title and the running heads.
 
 **Unread.** The proof of Theorem 1 (pages 43–44) and the proof of Theorem 2
 (pages 44–45) are not verified; the four pages contain nothing else, and the

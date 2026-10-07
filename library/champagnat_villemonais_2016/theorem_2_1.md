@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T06:17:50Z
+updated: 2026-10-07T19:24:25Z
 ---
 
 # Theorem 2.1: six equivalent conditions for uniform QSD convergence
@@ -97,10 +97,10 @@ Version note. In v1 (page 7) the last sentence of the theorem reads "if
 either Assumption (A) or Assumption (A′) is satisfied, then (iv) holds
 with the explicit bound" followed by the display (2.3); v2 reads "if
 Assumption (A′) is satisfied, then (iv) holds with the explicit bound".
-Since (A) is the case ν_{x_1,x_2} ≡ ν of (A′) with
-c_2 P_x(t < τ_∂) ≤ c_2 sup_x P_x(t < τ_∂), the explicit bound under (A)
-alone is Theorem 1.1's (1.2) in both versions; the card records the
-wording change without resolving it.
+Since (A) is the case ν_{x_1,x_2} ≡ ν of (A′) with the same t_0, c_1,
+c_2 ((A2) holds for every x ∈ E, hence against sup_x P_x(t < τ_∂)), the
+explicit bound under (A) alone is Theorem 1.1's (1.2) in both versions,
+and the wording change does not alter it.
 
 ## Proof and use
 

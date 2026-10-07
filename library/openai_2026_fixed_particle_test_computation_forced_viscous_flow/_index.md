@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T14:10:25Z
+updated: 2026-10-07T19:37:15Z
 ---
 
 # OpenAI (2026): A Fixed Particle Test for Computation in a Forced Viscous Flow
@@ -86,9 +86,9 @@ O = {(x, y, z) : 1/2 < x < 1} at a finite time if and only if M halts on w.
 The force may also be chosen divergence free with the same velocity and
 event; the constants may depend on M, w, ν and the derivative orders; after
 a loading interval the velocity mechanism depends on M but not on w
-(page 3). **Corollary 1 (page 10):** no algorithm decides the fixed
-particle event for every force description produced by this construction;
-the proof composes a hypothetical decider with the compiler of Theorem 1
+(page 3). **Corollary 1 (page 10):** "No algorithm decides the fixed
+particle event for every force description produced by this construction."
+The proof composes a hypothetical decider with the compiler of Theorem 1
 and invokes Turing's symbol-printing theorem (page 10).
 
 **Mechanism (Sections 3–5, pages 4–10).** The tape halves are coded by

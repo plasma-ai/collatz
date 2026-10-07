@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:12:29Z
+updated: 2026-10-07T19:35:39Z
 ---
 
 # Laurent (2008): Linear forms in two logarithms and interpolation determinants II
@@ -105,7 +105,8 @@ is genre context only. Its polynomial model, crossing calculation, residual
 window and applicability of Laurent have not been checked; this digest does
 not identify that model as a literal Laurent statement.
 
-The existing contextual note about
-`yamada_2025_argument_algebraic_power.pdf` describes an argument-case
-sharpening of this paper's bound. That note has not been checked against either
-source's relevant statements here; the Yamada paper was not read.
+The [[yamada_2025_argument_algebraic_power/_index|Yamada (2025) card]]
+describes that note as deducing from this paper's two-logarithm bound an
+improved lower bound for the argument of an algebraic power. That description
+has not been checked against either source's statements here; the Yamada note
+is unread on its card.

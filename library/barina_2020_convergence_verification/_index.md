@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:20:22Z
 ---
 
 # Barina (2020): Convergence verification of the Collatz problem
@@ -40,7 +40,10 @@ pagination and online-publication date above are inherited metadata, not
 confirmed by that page; FIT-repository custody is also inherited from the source
 record. The held copy is not journal-paginated 2681–2688: its first file page
 has no printed numeral, and its inspected subsequent pages use manuscript
-numerals 2, 3, 6 and 7.
+numerals 2, 3, 6 and 7. The later
+[[barina_2025_improved_verification_limit/_index|2025 article]] cites this
+paper as its reference [4] (printed page 14 of 14) with the same volume and
+pages, issue 3 and DOI 10.1007/s11227-020-03368-x.
 
 The PDF has eight file pages. The copy's URL and retrieval date were not
 recorded. Held as
@@ -91,7 +94,11 @@ PASS for that frozen revision. Its complete permitted-page context exposure is
 recorded separately and does not rewrite the author account above. It verifies
 neither the computation nor an inclusive endpoint or convention bridge, consumer
 application, later-source assertion or tier. This filing and its new status
-links are outside the reviewed pin and receive no new verdict.
+links are outside the reviewed pin and receive no new verdict. On 2026-10-07 the
+consumer paragraph closing this card was rewritten to name the W92* cards, L9
+and L83 directly, and the 2025 article's citation of this paper was added
+under the source record; the source clauses the review compared are
+unchanged.
 
 ## Consumer scope and the distinct later publication
 
@@ -110,14 +117,19 @@ independently verified or rerun. That prior record is preserved as separate
 coverage; neither those pages nor the 2025 source were re-examined for this
 historical extraction.
 
-[[../wiki/theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4's later-floor provenance paragraph]]
-attributes its $2^{71}$ hypothesis to a later published figure while linking
-this historical card. The strict historical statement must be distinguished
-from that later provenance. The card's inherited attribution also associates
-$X_0=2^{71}-1$ with the W92* chain, from
-[[../wiki/theory/g0_cycles/L227_w92_cor5_population/_index|L227's inherited population hook]]
-through
-[[../wiki/theory/g0_cycles/L230_w92_closing_price/_index|L230's inherited closing-price hook]],
-and names L9 and L83 among floor consumers. Those additional consumer claims
-and their proof chains are not covered by this reading. None acquires a
+[[../wiki/theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4's literature paragraph]]
+links the historical result page and keeps its $2^{71}$ hypothesis on the later
+publication. Three W92* cards link this card for the provenance of their
+hypothesis C2, the floor $X_0=2^{71}-1$:
+[[../wiki/theory/g0_cycles/L227_w92_cor5_population/_index|L227]],
+[[../wiki/theory/g0_cycles/L229_w92_window/_index|L229]] and
+[[../wiki/theory/g0_cycles/L230_w92_closing_price/_index|L230]]. This paper
+supplies no such floor; the $2^{71}$ figure is the 2025 card's.
+[[../wiki/theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]] states its
+floor as every $n\le 2^{68}$ reaching 1 under $C$, attributed to this paper,
+which is stronger than the strict range below $2^{68}$ (L9's standing records
+the gap), and
+[[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83]]
+consumes that floor through L9. These consumer claims and
+their proof chains are not covered by this reading, and none acquires a
 $2^{71}$ warrant from the present source or the historical extraction.

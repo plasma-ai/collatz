@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:15:07Z
-updated: 2026-10-07T08:23:04Z
+updated: 2026-10-07T19:29:42Z
 ---
 
 # Evertse (2004): group solutions in a small number of subspaces
@@ -71,7 +71,9 @@ large rank, so that no bound independent of Γ holds outside finitely many
 classes; then the subspace counts, Evertse–Győry 1988's 2^{(n+1)!} (stated
 here for number fields and Γ = U_S^n, with the remark that the proofs extend
 to any K of characteristic 0 and finite-rank Γ), Evertse 1992's (n!)^{2n+2},
-and Schlickewei–Viola's C(2n+1, n) − n² − n − 2 for rank-one groups. The
+and Schlickewei–Viola's C(2n+1, n) − n² − n − 2 for the rank-one groups
+{(α_1^z, ..., α_n^z) : z ∈ Z} in which no α_i and no quotient α_i/α_j is a
+root of unity. The
 paper's Theorem (page 3): for K of characteristic 0, n ≥ 3 and Γ of finite
 rank, there are finitely many Γ-equivalence classes C_1, ..., C_t such that
 for every coefficient tuple outside them the non-degenerate solutions of
@@ -89,7 +91,9 @@ ESS count, reconciles the formula with the Annals primary, discloses the (1.3)
 index-set seam (the carrier prints {1, ..., r} where ESS and the row require
 {1, ..., n}), takes its nondegeneracy convention from the primary alone,
 records the Győry–Stewart–Tijdeman–Evertse lower bound as its second novelty
-fence, and names Rémond's sharper bound without importing it;
+fence, and names Rémond's bound without importing it (L611 calls it
+sharper; the print does not, and the bound is weaker than the ESS count at
+every n ≥ 3, as the carried-count-bounds page shows);
 [[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/_index|L611's
 evidence]] and
 [[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/_index|its

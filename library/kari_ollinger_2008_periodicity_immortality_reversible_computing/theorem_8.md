@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T02:02:46Z
-updated: 2026-10-07T00:00:00Z
+updated: 2026-10-07T19:30:08Z
 ---
 
 # Theorem 8: periodicity of complete reversible Turing machines is undecidable
@@ -35,8 +35,8 @@ DTM is periodic or mortal there is a uniform bound, so a periodic DTM is
 uniformly periodic (some power of its transition map is the identity) and a
 mortal one is uniformly mortal; Lemma 2 (page 7): periodicity is the same
 property under the moving-head model; Lemma 5 (page 8): the reverse of a
-complete RTM is complete, so a complete RTM is a bijection of its
-configuration space.
+complete RTM is complete, so a complete RTM is surjective, and, being
+injective as a reversible machine, a bijection of its configuration space.
 
 Theorem 8 (page 9): it is undecidable whether a given complete RTM is
 periodic.

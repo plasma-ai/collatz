@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-07T14:06:45Z
+updated: 2026-10-07T19:33:18Z
 ---
 
 # Kourovka Notebook (2026): unsolved problems in group theory, 21st issue
@@ -147,4 +147,5 @@ consumes nothing from this card; it has no row for 21.73 or 18.47. A
 prospective hook, consumed by no page yet:
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's
 ambient_class_transposition_sandwich lead]] places G_T in CT_{2,3}(Z) through
-Kohl's 2010 and 2017 papers directly and cites neither 17.60 nor 17.61.
+Kohl's 2010 and 2017 papers directly and cites neither 17.60 nor 17.61;
+it names 18.47 only through that question's problem page.

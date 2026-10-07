@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:46:11Z
 ---
 
 # zudilin_2007_three_halves_power_bound/theorem_1
@@ -73,13 +73,11 @@ was used to strengthen the statement's qualitative qualification.
 
 ## Reading coverage and limits
 
-The following author-reading account, including its pending-status wording,
-is historical as of 2026-09-11.
-
-Read status: claims checked for the complete Theorem 1 statement and the
-notation passages specified here, by author comparison with page images.
-Independent source-fidelity disposition is pending. This status does not
-cover the source proof or any application.
+**Read status: claims checked** for the complete Theorem 1 statement and the
+notation passages specified here, by author comparison with the page images
+(2026-09-11; compared again with the page images on 2026-10-07). This status
+does not cover the source proof or any application; the independent
+source-fidelity record is described below.
 
 | PDF page (index) | Observed printed label | Inspected material supporting this record |
 | --- | --- | --- |
@@ -94,16 +92,17 @@ Statement and notation assessment was confined to the stated passages on PDF pag
 Some crops also displayed adjacent introductory-result fragments and the
 opening of Section 3; those passages are outside the checked coverage.
 Other introductory results, the remaining source statements and all proofs
-are outside the checked coverage. No page after PDF page 4 was inspected.
+are outside the checked coverage. No page after PDF page 4 was inspected,
+apart from PDF page 14 for its closing folio 323.
 No alternate edition or erratum was inspected. No necessary clause of the
 quoted statement or its notation remains missing; the proof, a more specific
 proof locator and the construction of the effective threshold remain
 unexamined. No source proof is verified.
 
 The [[zudilin_2007_three_halves_power_bound/evidence/verify/theorem_1/_index|retained source-fidelity record]]
-records **FAIL F1** for the reviewed source pages' descriptions of L229's
-attribution. Its literal theorem and necessary notation match is a separate
-reported finding, not an overall PASS. The documentary corrections filed
+(2026-09-11) records **FAIL F1** for the reviewed source pages' descriptions
+of L229's attribution. Its literal theorem and necessary notation match is a
+separate reported finding, not an overall PASS. The documentary corrections filed
 with this record do not constitute a new source-fidelity PASS, source-proof
 verification, consumer-application verdict or tier promotion.
 

@@ -9,12 +9,12 @@ desc: |
   Δ_N([0, β); α). The second half of the Kesten/Dupain–Sós machinery
   L527's walled Kesten-timetable door names. Journal scan held (landscape
   pages, no text layer); Theorems A, B and Corollaries I–III claims
-  checked, no proof read.
+  checked, no proof verified.
 tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-22T06:37:18Z
-updated: 2026-10-07T13:12:29Z
+updated: 2026-10-07T19:26:50Z
 ---
 
 # Dupain–Sós (1980): one-sided boundedness of the discrepancy function of {nα}
@@ -127,8 +127,9 @@ expansion β = Σ_{k≥1} b_k θ_k of every β with −α ≤ β < 1 − α unde
 digit conditions (14)–(16) (Descombes [2], Sós [18], Lesca [11], [12]),
 lists its properties (17)–(20), and restates (1)–(3), resp. (4)–(6), as
 tail conditions (21), resp. (22), on the digits b_ν; page 367 writes
-Δ_N(β) for Δ_N([0, β); α) and states the explicit formula (23)–(24) for
-it from Sós [17], with consequences (25)–(28) running onto page 368.
+Δ_N(β) for Δ_N([0, β); α), and for Δ_N([0, 1 + β); α) when −α < β < 0,
+and states the explicit formula (23)–(24) for it from Sós [17], with
+consequences (25)–(28) running onto page 368.
 Lemmas 1–4 (pages 368–371) give the necessity half of Theorem A for
 boundedness from above, concluded on page 372; Lemma 5 (pages 372–373)
 gives Theorem B, and the sufficiency half of Theorem A is Theorem B; the

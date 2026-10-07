@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-14T06:29:28Z
-updated: 2026-10-07T12:36:28Z
+updated: 2026-10-07T19:41:26Z
 ---
 
 # rudolph_1990_x2_x3_invariant_measures/evidence/verify/source_fidelity
@@ -32,8 +32,8 @@ The exact subject is the named paths as they stood on 2026-09-14: the source
 card, Theorem 4.9 and Corollary 4.10 accounts, and only a slice of the
 `rj_affine_rigidity_program` card, preserved below as `consumer_excerpt.txt`.
 The whole consumer slice was assessed for source-facing attribution. The whole
-consumer was handled opaquely; no surrounding argument was read. That commit is
-not in this repository's history. The exact pages the reviewer read are
+consumer was handled opaquely; no surrounding argument was read. The examined
+revision is not in this repository's history. The exact pages the reviewer read are
 preserved as plain files under `assets/artifacts/subject/` at their
 repository-relative paths, as reviewed apart from the held PDF's digest, dropped
 from the source card's provenance line: the source card `_index.md`,
@@ -70,8 +70,8 @@ of the lifted invariant-measure class uses plain `M`, followed by hatted `M_0`.
 The account's explanatory table had supplied a hat on the former. Because the
 table introduced explanatory notation, the reviewer did not treat this as a
 proved mathematical error; it retained the unflagged normalization as an
-interpretive-attribution issue. The current table now labels that normalization
-explicitly. The original table and report remain unchanged in this record, and
+interpretive-attribution issue. The table was later amended to label that
+normalization explicitly. The original table and report remain unchanged in this record, and
 the read record keeps the crop command for the enlarged witness; the later
 clarification is not the subject of the earlier review.
 
@@ -84,7 +84,7 @@ not adjudicate the broader mathematical implication or other literature.
 
 The selected consumer slice already disclaimed that broader attribution and
 distinguished the circle statement from lifted Theorem 4.9. Its argument outside
-the slice was not examined. The current consumer citation retains those
+the slice was not examined. The consumer citation retains those
 qualifications. No AIR+, affine-balance, integer-origin, point-mass or other
 consumer law follows from accepting this source comparison.
 

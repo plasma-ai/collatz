@@ -5,11 +5,11 @@ desc: |
   For the characteristic Sturmian sequence ω of slope α,
   ind*(α) = 1 + ice(ω); the Section 4.2 proof displays
   ice(ω) = lim sup (q_{k+1} + q_k − 2)/q_k, the initial-power numerator
-  the corpus imports.
+  the corpus cites.
 tags: []
 sources: []
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:23:15Z
 ---
 
 # Theorem 1.2: ind*(α) = 1 + ice(ω) for the characteristic sequence
@@ -62,11 +62,13 @@ equality in the Fibonacci case and strict inequality for
 The proof is the displayed chain above, resting on Corollary 3.5 and so
 on Proposition 3.3, whose proof was read but not verified.
 
-The corpus imports from this page the numerator q_k + q_{k+1} − 2 of the
+The corpus cites from this page, as prior art for a plateau it proves
+from the floor identity outright, the numerator q_k + q_{k+1} − 2 of the
 Section 4.2 chain, as the initial-power length of the characteristic
 sequence at each rung
 ([[../wiki/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583's Lemma P]],
-[[../wiki/theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584's Lemma P]]);
+[[../wiki/theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584's Lemma P]],
+the latter on a refuted row);
 the theorem's own conclusion, the relation between ice and ind*, has no
 corpus consumer. Caution: the theorem is asymptotic (a limit superior);
 the exact per-k statement — the length-q_k prefix repeats to length

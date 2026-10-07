@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T20:21:41Z
-updated: 2026-10-07T10:34:23Z
+updated: 2026-10-07T19:22:11Z
 ---
 
 # Banerji (1996): some properties of the 3n+1 function
@@ -100,15 +100,15 @@ equivalently h^{2m+1}(n) = f^m(x) (x = 0 gives h^{2m}(2^m − 1) = 3^m − 1);
 checked for m = 1, ..., 4 and x = 0, ..., 7. The corpus consumes nothing
 from Proposition 1. Page 479 then defines the odd-to-odd map
 g(n) = (3n + 1)/2^k, k being the exponent that leaves the quotient odd,
-notes that g is many-to-one with g(4n + 1) = g(n), and fixes g^{-1}(n) as
-the one preimage t of n under g that is not congruent to 5 modulo 8. The
-corpus's gloss: the other preimages are 4t + 1, 16t + 5, ..., each 5
-modulo 8, so the chosen t is the least preimage, the one whose g-step
-divides by the smallest power of 2; this is what the consumers mean by
-the minimal-exponent backward walk. The 3n+1 conjecture is restated on
-page 479 as posed: "Any odd integer reduces, after a finite number of
-applications of g, to 1" (page 479). With d the map n ↦ 4n + 1,
-Proposition 2 gives an equivalent form: every odd integer is
+notes that g is many-to-one with g(4n + 1) = g(n) for odd n, and fixes
+g^{-1}(n) as the one preimage t of n under g that is not congruent to 5
+modulo 8. The corpus's gloss: the other preimages are 4t + 1, 16t + 5,
+..., each 5 modulo 8, so the chosen t is the least preimage, the one
+whose g-step divides by the smallest power of 2; this is what the
+consumers mean by the minimal-exponent backward walk. The 3n+1
+conjecture is restated on page 479 as posed: "Any odd integer reduces,
+after a finite number of applications of g, to 1" (page 479). With d
+the map n ↦ 4n + 1, Proposition 2 gives an equivalent form: every odd integer is
 g^{-m_k} d^{l_k} ⋯ g^{-m_1} d^{l_1}(1) for some finite k, with m_i ≥ 0 and
 l_i ≥ 0 for 1 ≤ i ≤ k (the print's inequalities are non-strict and its
 indices run from 1), which the author calls "really a conjecture" (page

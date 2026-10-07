@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:31:12Z
 ---
 
 # Kesten (1966): On a conjecture of Erdős and Szüsz related to uniform distribution mod 1
@@ -96,8 +96,8 @@ author checks confer no independent acceptance.
 L346's J7 setting and source-import passage are the identified consumer
 interface. Its balanced-word conclusion and use of necessity have not been
 checked. The existing references to L527 and other uses above remain outside
-this reading coverage; L428's stretch-exit route was previously recorded as
-"consumed at statement level pending transcription" and has not been inspected.
+this reading coverage; no use of the theorem along L428's stretch-exit route
+has been inspected, and the L428 claim card does not cite this card.
 
 ## Retained independent source-statement review
 

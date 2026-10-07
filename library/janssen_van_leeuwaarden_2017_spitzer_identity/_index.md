@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-15T06:53:01Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:29:25Z
 ---
 
 # Janssen–van Leeuwaarden (2017): Spitzer's identity for discrete random walks
@@ -35,7 +35,8 @@ it; the term is unstated.
 on printed page 2 and Proposition 2, equation (1.4), on page 3 were compared
 with page images. The proof was read, but is not recorded as verified.
 The [Proposition 2 account](proposition_2.md) records the applicable scope
-and a sign defect in the displayed proof.
+and a sign defect in the displayed proof, which Proposition 4's (2.5) shares;
+the (2.5) defect was added to that account on 2026-10-07.
 
 The
 [[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival argument]]

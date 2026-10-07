@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:34:08Z
 ---
 
 # Kowalski (2024): Exponential sums over small subgroups, revisited
@@ -55,14 +55,16 @@ and
 cleanest coordinates: corner-vs-box equidistribution below the
 period scale, with the free coset itinerary to condition on]].
 Prospective, with the fit gap stated: BGK bounds complete sums over
-a whole small subgroup, while the wall's window L <= 2k sits far
+a whole small subgroup, while the wall's window L <= n - 1 < 2k sits far
 inside the orbit; neither claim names this literature.
 
 Read status: unread — no statement consumed. The survey is named only as
-the held account of BGK: L561's long-window lead and L526's order-carrier
-route cite it as mod-p shelf material beside the prime-power question,
-and L568's import-triviality frontier records the complete-sum subgroup
-bodies (BGK, Heath-Brown-Konyagin, Shkredov) dead below `D^{3/4}`;
+the held account of BGK: L561's long-window lead cites it as mod-p shelf
+material beside the prime-power question, L526's order-carrier route
+names it as library-held small-subgroup exponential-sum territory for
+its missing word count, and L568's import-triviality frontier records
+the complete-sum subgroup bodies (BGK, Heath-Brown-Konyagin, Shkredov)
+dead below `D^{3/4}`;
 neither L84 nor L85 names it. Only the introduction (pages 1–3: the
 stamp, the abstract, the statement of Theorem 1.1, the remarks that
 follow it and the list of changes) and the reference list were read,

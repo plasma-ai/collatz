@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:28:17Z
 ---
 
 # Grepstad–Lev (2014): Sets of bounded discrepancy for multi-dimensional irrational rotation
@@ -68,7 +68,7 @@ in §§1.1–1.3, 2.1 and 4.1 (pages 1–3, 6, 7 and 19), and the statement-leve
 roles of Theorems 1, 2 and Corollary 2. The zero-measure endpoint remains
 unresolved as stated below. The parallelepiped construction is unread and no
 source proof has been verified. This is author-recorded reading, not
-independent acceptance. The existing hooks (L377, L526 and the wall's
+independent acceptance. The existing hooks (L377 and the wall's
 L44/L265/L321 fronts) remain prospective.
 
 The held text identifies itself as arXiv:1404.0165v2 [math.DS], 22 October

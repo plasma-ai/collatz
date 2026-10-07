@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T23:13:06Z
-updated: 2026-10-07T12:21:20Z
+updated: 2026-10-07T19:37:16Z
 ---
 
 # Theorem 1.2: quantitative fixed-target theorem
@@ -55,9 +55,9 @@ stays strictly above N_0. Section 3.6 (page 11) and
 Appendix D (page 24) explain the cap: the band-local analysis needs d < 1/20
 and d < 1/(2κ) for the phase exponent κ of
 [[mazur_2026_natural_density_log_time/proposition_3_2|Proposition 3.2]];
-at κ = 143/10 the second guard is 5/143 < 1/20 and is binding, so
-0 < d < 5/143 is the complete origin of the open cap, and 0.034965 is below
-the cap, not another notation for it.
+at κ = 143/10 the second guard is 5/143 < 1/20 and is binding, so the
+guards reduce to 0 < d < 5/143, which Appendix D calls the complete origin of
+the open cap, and 0.034965 is below the cap, not another notation for it.
 
 ## Proof and use
 

@@ -14,7 +14,7 @@ license:
   yu_han_2021_tams_arxiv_v1.pdf: reserved
   yu_han_2021_tams_arxiv_v3.pdf: reserved
 created: 2026-09-09T20:40:36Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:44:41Z
 ---
 
 # Han Yu (2021): an improvement on Furstenberg's intersection problem
@@ -80,8 +80,8 @@ density of {2^k 3^m a mod 1} [F67] and his CP-chain result that
 dim_H A_2 ∩ A_3 = 0 when the dimension sum is below 0.5 [F70], Theorem 1.2
 (Hochman–Shmerkin's projection theorem for uA_2 + vA_3) and Theorem 1.3
 (Shmerkin, Wu: for u ≠ 0 the upper box dimension of A_2 ∩ (uA_3 + v) is
-bounded by dim_H A_2 + dim_H A_3 − 1; the print writes "≤ min{0, …}" where
-the standard statement has max, a display not consumed here). It then
+at most max{0, dim_H A_2 + dim_H A_3 − 1}; the print writes "≤ min{0, …}"
+where the standard statement has max, a display not consumed here). It then
 introduces sparseness. Definition 1.4 (page 2): for a compact A ⊂ R,
 
     W(A) = {k ∈ N : A ∩ ([2^{−k−1}, 2^{−k}] ∪ [−2^{−k}, −2^{−k−1}]) ≠ ∅}
@@ -113,8 +113,10 @@ paper develops Wu's ergodic sampling theorem (Sections 1.2 and 7),
 doubling measures (Theorem 4.1), the relations between sparseness and
 dimension (Section 4.2), discrepancy lemmas for irrational rotations
 (Section 5, where Remark 5.3 mentions α = log 2/log 3), the proof of
-Theorem 1.5 (Section 6), Sinai's factor theorem and Wu's theorem
-(Section 7), and further results (Corollary 9.1, page 26, the paper's
+Theorem 1.5 (Section 6, pages 14–15, through Lemmas 5.1 and 5.2 and the
+dipole direction set of Section 4.3), Sinai's factor theorem and Wu's
+theorem (Section 7), the proof of Theorem 1.6 (Section 8), and further
+results (Corollary 9.1, page 26, the paper's
 "higher dimensional version of Corollary 1.7", whose printed hypothesis
 is that log p_1/log p_i for i ∈ {2, …, k} "are irrational numbers which
 are linearly independent over the field of rational numbers"; the page
@@ -128,17 +130,18 @@ The corpus consumes the paper on one research lead.
 ladder_slicing_two_base_repulsion lead]] specifies, as its link 6, "Yu's
 Theorem 1.5 (arXiv:1811.11073, Trans. AMS 2021) in its windowed band-count
 form" for an import that is "not yet minted"; its transcription matches
-the print apart from omitting u ≠ 0 and the affine parameters of the
-intersection. The lead also reads the s < 1/27 gauge-measure consequence
-and states that on 1/2 ≤ s < 1 "only an ineffective o(N) (weak-*
+the print, and a parenthetical adds the print's l = A_2 ∩ (uA_3 + v) with
+u ≠ 0 and its uniformity in k only. The lead also reads the s < 1/27
+gauge-measure consequence and states that on 1/2 ≤ s < 1 "only an ineffective o(N) (weak-*
 compactness) survives": that o(N) is Theorem 1.6, whose object is the
 sparse index W(l_{u,v}, a) of the intersection near its own points rather
 than Theorem 1.5's distance-set index W(|l − l|), and the parenthetical
 names a proof method not checked here; the lead's constant extraction
 "through the continued fraction of log₂3" is its own program. The
 lead's link 3 describes the paper's uniform box-dimension-zero statement
-as holding "when the dimensions sum past 1"; the abstract (page 1),
-Theorem 1.6 and Corollary 1.7 (page 3) assume dim_H A_2 + dim_H A_3 < 1.
+as holding "when the dimensions sum past 1", and carries a flagged
+correction: the abstract (page 1), Theorem 1.6 and Corollary 1.7 (page 3)
+assume dim_H A_2 + dim_H A_3 < 1.
 [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection/_index|L568's
 fiber_itinerary_intersection lead]] names "direct counting in the Han Yu
 style" as a donor genre without a statement. No theory page consumes the
@@ -158,7 +161,10 @@ definitions on the page image of page 6; Theorem 1.6, Corollary 1.7, the
 consequences on page 3, Section 3.6 and the remark on general bases were
 read on the text layer; the v1 text layer was read to locate Theorem 8.1
 and the v2 text layer to compare it with v3. The proof (Section 6, with
-Sections 4, 5 and 7) was not read, and nothing here verifies it.
+Sections 4 and 5) was not read, and nothing here verifies it. On
+2026-10-07 the description of that proof was corrected: it uses Lemmas 5.1
+and 5.2 and does not rest on the ergodic sampling theorem of Section 7,
+which serves Theorem 1.6.
 
 ## Extracted result
 

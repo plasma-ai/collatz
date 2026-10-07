@@ -4,8 +4,8 @@ title: "Stephan (2026): superlinear complexity of the (3/2)^n steering word"
 desc: |
   Stephan (arXiv:2607.11648v2, 2026, unrefereed): the steering word
   t_n = 2m_{n+1} − 3m_n of the nearest-integer orbit m_n = round((3/2)^n)
-  has superlinear subword complexity (Theorem 1.1 = 5.7), formalized in
-  Lean 4 from the Evertse–Schlickewei subspace theorem through the
+  has superlinear subword complexity (Theorem 1.1 = 5.7), reported
+  formalized in Lean 4 from the Evertse–Schlickewei subspace theorem via the
   Corvaja–Zannier Main Theorem (Theorem 4.1) and a corrected
   Nair–Kumar–Rout S-unit pair theorem (Theorem 5.3, Remark 5.4); v2
   numbering, partly renumbered in v3.
@@ -15,7 +15,7 @@ license:
   stephan_2026_steering_word_complexity_arxiv_v2.pdf: CC0-1.0
   stephan_2026_steering_word_complexity_arxiv_v3.pdf: CC0-1.0
 created: 2026-09-09T18:05:16Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T20:08:07Z
 ---
 
 # Stephan (2026): superlinear complexity of the (3/2)^n steering word
@@ -34,7 +34,8 @@ steering word T = (t_n), parity word b_n = m_n mod 2; page 3 of v2
 [[stephan_2026_steering_word_complexity/theorem_1_1|theorem_1_1]]: The subword complexity p_T(k) of the steering word T = (2m_{n+1} − 3m_n)
 of the nearest-integer orbit of (3/2)^n is superlinear: for every C there
 is K with p_T(k) > Ck for k ≥ K; page 2, proved as Theorem 5.7 (page 10)
-from the Evertse–Schlickewei subspace theorem, ineffectively, in Lean 4.
+from the Evertse–Schlickewei subspace theorem, ineffectively, with a
+reported Lean 4 formalization.
 
 [[stephan_2026_steering_word_complexity/theorem_4_1|theorem_4_1]]: For a finitely generated Γ ⊂ Q̄^×, fixed δ ∈ Q̄^× and ϵ > 0, only finitely
 many (q, u) ∈ Z × Γ with d = [Q(u):Q] have |δqu| > 1, δqu not pseudo-Pisot
@@ -68,8 +69,9 @@ comparison only. Held as
 439,410 bytes. The arXiv record places both versions under the CC0 1.0 Universal
 public domain dedication (https://creativecommons.org/publicdomain/zero/1.0/).
 The comparison: Sections 2–4 keep their numbers (Lemma 2.1, Theorem 2.3,
-Proposition 2.5, Lemmas 2.7–2.8, Theorem 4.1, Remark 4.2); Definition 1.2
-becomes Definition 1.4 behind a new Proposition 1.2 and Corollary 1.3; Theorem
+Proposition 2.5, Lemmas 2.7–2.8, Theorem 4.1, Remark 4.2); Definitions 1.2 and
+1.3 become Definitions 1.4 and 1.5 behind a new Proposition 1.2 and Corollary
+1.3; Theorem
 5.3 keeps its number and wording but is retitled "repair of [NKR25, Thm.
 1.3(i)]"; Remark 5.4 is retitled "a counterexample to the printed statement" and
 a new Remark 5.5 ("The authors' correction") follows it; Lemma 5.5, Theorem 5.6,
@@ -99,8 +101,8 @@ factors, Definition 2.2) yields the repetition identity of Theorem 2.3,
 3^k(m_c − m_a) = 2^k(m_{c+k} − m_{a+k}), hence the divisibilities of
 Corollary 2.4, the growth ceiling 2^{k+c+1} ≤ 3^{c+1} for 2 ≤ a < c
 (Proposition 2.5), the contraction |ε_c − ε_a| ≤ (2/3)^k (Lemma 2.7) and
-the trivial repulsion floor 2^c ‖(3/2)^c − (3/2)^a‖ ≥ 1 (Lemma 2.8, from
-the odd numerator 3^a(3^{c−a} − 2^{c−a})); these give aperiodicity
+the trivial repulsion floor 2^c ‖(3/2)^c − (3/2)^a‖ ≥ 1 for 1 ≤ a < c
+(Lemma 2.8, from the odd numerator 3^a(3^{c−a} − 2^{c−a})); these give aperiodicity
 (Theorem 2.9) and the linear floor p_T(k) ≥ (41/24)k − 3 (Theorem 2.10,
 with the certificate 3^{41} ≤ 2^{65}; Remark 2.11 credits Dubickas
 [Dub09] with the analogous bound for the digit words of ⌈(p/q)^n⌉).
@@ -147,15 +149,17 @@ lingering rigid words, as one arm of an undischarged rotation-coding
 pincer), imports the Corvaja–Zannier Main Theorem in the Remark 4.2
 specialization (integer multiplier q = M_i, u = 3^{b_i} 2^{−a_i} ∈ Γ,
 strict positivity from an odd carry) as the instrument of its lingering
-face, cites Remark 5.4's machine-checked correction of [NKR25] as
-external confirmation that strict positivity is load-bearing, and
+face, cites Remark 5.4's correction of [NKR25] (whose refutation of the
+printed statement the paper reports machine-checked) as external
+confirmation that strict positivity is load-bearing, and
 inherits Remark 5.9's ineffectivity. The route's other listed statements
 (Lemma 2.1, Theorem 2.3, Proposition 2.5, Lemmas 2.7–2.8, Lemma 5.5) are
 not used in its body.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/novelty_pass_mn_family/_index|L527's novelty_pass_mn_family lead]]
-cites the paper (without a version) as the one above-κ complexity result
-in print, a proof of superlinear complexity for a boundary word via the
-subspace theorem, and proposes a Stephan-method probe on its own family.
+cites the paper (no version on its source line, arXiv v2 in its body) as
+the one above-κ complexity result in print, a proof, in an unrefereed
+preprint, of superlinear complexity for a boundary word via the subspace
+theorem, and proposes a Stephan-method probe on its own family.
 The Corvaja–Zannier source itself, Acta Math. 193 (2004), is cited by
 the route directly and is not covered by this card; it is carded at
 [[corvaja_zannier_2004_powers_algebraic_number/_index|Corvaja–Zannier (2004)]].

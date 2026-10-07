@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-15T08:47:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:24:19Z
 ---
 
 # caravenna_2005_positive_local_limit/theorem_2
@@ -34,4 +34,4 @@ one even when $\beta$ is irrational. At bounded positive heights the
 display's main term is $O(n^{-1/2})$; its stated $o(1)$ error does
 not control that scale. The
 [[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/positive_walk_toolkit|direct toolkit proves the required uniform endpoint bound and renewal expansion]]
-without importing a sharper source remainder.
+(author-recorded) without importing a sharper source remainder.

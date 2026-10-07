@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:29:19Z
-updated: 2026-10-07T06:17:20Z
+updated: 2026-10-07T20:08:07Z
 ---
 
 # Zudilin (2005): elementary irrationality of Tschakaloff series
@@ -22,7 +22,7 @@ coefficients C_k(q) of degree at most n(n+1)/2, the series I_n with
 shift m = floor(beta n), its expansion (8), and the clearing (9) that
 makes I~_n = B_n T_q(z) - A_n with A_n, B_n integers.
 
-[[zudilin_2005_tschakaloff_irrationality/theorem|theorem]]: The Theorem (page 1): for nonzero rationals q = q_1/q_2 and z with
+[[zudilin_2005_tschakaloff_irrationality/theorem|theorem]]: The Theorem (pages 1-2): for nonzero rationals q = q_1/q_2 and z with
 |q| > 1 and gamma = log|q_2|/log|q_1| < gamma_0 = (3 - sqrt 5)/2, T_q(z)
 is irrational and |T_q(z) - a/b| > |b|^{-1 - (sqrt 5 - 1)/(2(gamma_0 -
 gamma)) - eps} for |b| >= b_0(eps).

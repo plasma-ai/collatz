@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T20:21:41Z
-updated: 2026-10-07T12:07:36Z
+updated: 2026-10-07T19:46:31Z
 ---
 
 # Yu (1998): p-adic logarithmic forms and group varieties I
@@ -243,8 +243,9 @@ card]] names the series as later work than the theorem
 through de Weger's tract, as the received date 9 January 1997 and the
 citation of [24] confirm.
 [[gyory_yu_2006_s_unit_decomposable_form_bounds/_index|The
-Győry–Yu (2006) card]] names part I among the shelf's holdings without a
-statement. Prospective: no page consumes a statement of this paper.
+Győry–Yu (2006) card]] says that paper cites neither part I nor part II,
+which nothing in this print can check, and records no statement of part
+I. Prospective: no page consumes a statement of this paper.
 
 **Read status: claims checked.** Pages 29–34, 39, 41, 42, 48, 50, 51, 54
 and 87–92 were read on the page images. Read clause by clause: the

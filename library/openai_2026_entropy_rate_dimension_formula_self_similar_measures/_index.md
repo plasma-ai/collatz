@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T14:10:25Z
+updated: 2026-10-07T19:37:02Z
 ---
 
 # OpenAI (2026): The entropy-rate dimension formula for self-similar measures on the line
@@ -57,11 +57,10 @@ were copied on 2026-10-06 from the release at that revision.
 Section 1 (displays (1.1)–(1.4)), Lemma 2.3, Lemma 2.4, Definition 3.1,
 Lemma 3.2, Proposition 4.2, Lemma 6.1 and Corollaries 6.2–6.5, read clause
 by clause on the page images of the held PDF (no converter reading copy was
-available at the time of reading; the copy beside the PDF now is a later seed
+available at the time of reading; the copy beside the PDF is a later seed
 from the TeX source, not checked against the statements); the abstract, the
-introduction's
-background and strategy (pages 1–4), the closing non-claims paragraph
-(page 20) and the references (pages 21–22) were read. The proofs of
+introduction's background and strategy (pages 1–4), the closing non-claims
+paragraph (page 20) and the references (pages 21–22) were read. The proofs of
 Sections 2–5 were followed for architecture only and are not verified; the
 admissible constant C_k = 60000 k^4 is the paper's statement, not
 recomputed here. No Lean was executed.
@@ -119,8 +118,8 @@ and c_ℓ(ν) the pair capacity of Definition 3.1 (page 9), the largest total
 weight of fair two-point laws at distances in [2^{−ℓ}, 2^{1−ℓ}) whose
 weighted sum is a submeasure of ν; the constant is independent of the
 smallest positive distance in F, and the proof says one may take
-C_k = 60000 k^4 (page 11). The two-point gain (Lemma 2.4, page 8), for
-0 < s < v < t and an independent fair bit J,
+C_k = 60000 k^4 (page 11). The two-point gain (Lemma 2.4, page 8), for a
+bounded X, an independent fair bit J and 0 < s < v < t,
 G_{s,t}(X + vJ) − G_{s,t}(X) ≥ Δ_v(X) − s/v − v/t, converts each fair pair
 into entropy gain. Section 4 conditions the coding on block types so that
 the pair mass sits in finite bands of scales (Proposition 4.2, page 14,

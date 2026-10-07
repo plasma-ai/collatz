@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:15:07Z
-updated: 2026-10-07T08:23:04Z
+updated: 2026-10-07T19:29:42Z
 ---
 
 # Introduction, pages 2–3: the carried count bounds
@@ -94,6 +94,11 @@ Cautions for a consumer. The carrier's field is any field of characteristic
 0, while the Annals primary normalizes to an algebraically closed field; L611
 records the embedding that reconciles them. A consumer cites the count from
 the primary and uses this page only for the seam and for the two records
-(Rémond's sharper bound, the lower bound) that the primary does not carry.
+(Rémond's bound, the lower bound) that the primary does not carry. Rémond's
+bound is not sharper than the ESS count for (1.2): its exponent
+n^{4n^2}(r+1) log 2 exceeds the ESS exponent (6n)^{3n}(r+1) at every n ≥ 3
+(at n = 3, about 1.04·10^17 against 1.98·10^11 per unit of r + 1), and the
+print presents it only as a different method yielding a general result for
+subvarieties of tori.
 The version of record in Indagationes Mathematicae was not inspected, so
 whether (1.3) is corrected there is unknown.

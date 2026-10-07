@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:34:40Z
 ---
 
 # Levin (2019): Greatest common divisors and Vojta's conjecture for blowups of algebraic tori
@@ -64,7 +64,7 @@ variety along centres that sit in general position with the boundary of
 the torus (Theorem 1.14, page 503; Theorem 1.16, page 505; Section 4,
 pages 520–526). And it classifies when terms F(m), G(n) of two algebraic
 simple linear recurrences can share a large common divisor (Theorem
-1.11, page 501; Section 5, pages 526–531). Section 2 (pages 505–512)
+1.11, page 501; Section 5, pages 526–531). Section 2 (pages 505–513)
 fixes the conventions: absolute values on a number field k normalized so
 that the product formula holds, the absolute logarithmic height h, the
 ring O_{k,S} of S-integers and its unit group, Laurent's theorem on
@@ -85,10 +85,11 @@ generalized log gcd of f(u) and g(u) is strictly less than ε times the
 largest of h(u_1), …, h(u_n). There is no O(1) term: the proof removes
 it by enlarging Z (page 517, in the proof of Theorem 3.2). Remark 1.15
 (pages 503–504) states the general trade for Theorem 1.14's inequality —
-dropping the O(1) makes Z depend on the choice of height functions and
-on ε — and names Theorem 1.1 as an inequality without O(1) whose Z can
-be chosen independent of the field, the place set and Γ "up to finitely
-many points" (page 504); Z does depend on ε. The gcd is the one of
+without the O(1), Z must be allowed to depend on the choice of height
+functions and on ε — and names Theorem 1.1 as an inequality without O(1)
+whose Z can be chosen independent of the field, the place set and Γ "up
+to finitely many points" (page 504); the proofs give no independence of
+Z from ε, since their constructions depend on ε. The gcd is the one of
 Definition 1.4 (page 496), the print's "generalized logarithmic greatest
 common divisor": for algebraic α, β not both zero, log gcd(α, β) is
 minus the sum, over all places v of a number field containing both, of
@@ -206,23 +207,24 @@ boundary components meet, page 503); then for every ε > 0 there is a
 proper Zariski closed Z in X̃ with m_{D,S}(P) + h_{K_X̃ + D_0}(P) ≤ ε
 h_A(P) + O(1) at every P in π^{−1}(G_m^n(O_{k,S})) outside Z, so the
 pair (X̃, Ṽ) satisfies Vojta's conjecture whenever it is admissible.
-Theorem 1.16 (page 505): for a closed subscheme Y of P^n of codimension
-at least 2 that avoids the n + 1 coordinate points and a finitely
-generated Γ in G_m^n(Q̄), h_Y(P) ≤ ε h(P) + O(1) on Γ outside finitely
-many translates of proper subgroups; page 504 derives the introduction's
-inequality (1) from Theorem 1.14, for a nonsingular Y meeting the
-coordinate hyperplanes transversally, by reading the blowup of P^n along
-Y back on P^n; Theorem 1.16 replaces transversality by avoidance of the
-coordinate points and is obtained on page 522 by combining Theorems 4.1
-and 4.3 with Remark 4.2; page 494 calls inequality (1) a geometric or
-projective version of Theorem 1.1. Section 4 reaches these through
-Theorem 4.1 (page 521, the proximity function of a divisor on P^n
-avoiding the coordinate points, from Theorem 3.3), Theorem 4.3 (page
-522, the counting function of a subscheme of P^n of codimension at least
-2, from Theorem 3.2), their toric forms Theorems 4.4 and 4.5 (pages
-523–524) and a canonical-divisor computation (pages 525–526). Page 505
-attributes the n = 2 cases to Corvaja–Zannier's Theorem 1.5 and names
-Yasufuku's and McKinnon's related results.
+Theorem 1.16 (page 505): for a closed subscheme Y of P^n, defined over a
+number field, of codimension at least 2 that avoids the n + 1 coordinate
+points and a finitely generated Γ in G_m^n(Q̄), h_Y(P) ≤ ε h(P) + O(1)
+on Γ outside finitely many translates of proper subgroups; page 504
+derives the introduction's inequality (1) from Theorem 1.14, for a
+nonsingular Y meeting the coordinate hyperplanes transversally, by
+reading the blowup of P^n along Y back on P^n; Theorem 1.16 replaces
+transversality by avoidance of the coordinate points and is obtained on
+page 522 by combining Theorems 4.1 and 4.3 with Remark 4.2; page 494
+calls inequality (1) a geometric or projective version of Theorem 1.1.
+Section 4 reaches these through Theorem 4.1 (page 521, the proximity
+function of a divisor on P^n avoiding the coordinate points, from
+Theorem 3.3), Theorem 4.3 (page 522, the counting function of a
+subscheme of P^n of codimension at least 2, from Theorem 3.2), their
+toric forms Theorems 4.4 and 4.5 (pages 523–524) and a canonical-divisor
+computation (pages 525–526). Page 505 attributes the n = 2 cases to
+Corvaja–Zannier's Theorem 1.5 and names Yasufuku's and McKinnon's
+related results.
 
 **Corpus hooks and how the print compares.** The corpus consumes this
 source by name and shape only; no claim depends on it and no result page
@@ -256,7 +258,7 @@ polynomials (page 529 shows monomial factors can be cleared when the sum
 is taken outside S, as in Theorem 3.2); not both zero at the origin
 (with f = x_1 − x_2 vanishing there, g needs a nonzero constant term);
 an exceptional set of finitely many translates of proper algebraic
-subgroups depending on ε (Remark 1.15); and the right side ε max_i
+subgroups that may depend on ε (Remark 1.15); and the right side ε max_i
 h(u_i), which for u_i = 2^a or 3^b is ε times a log 2 or b log 3 — the
 door's "eps * A" up to that constant and the choice of the largest
 coordinate. Whether the staircase sum at bounded run-rank meets these

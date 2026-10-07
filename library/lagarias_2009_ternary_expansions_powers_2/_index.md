@@ -2,12 +2,12 @@
 name: lagarias_2009_ternary_expansions_powers_2
 title: "Lagarias (2009): Ternary expansions of powers of 2"
 desc: |
-  Uniform digit-omission bounds for 3-adic doubling; finite-hit and infinite-hit sets distinguished.
+  Uniform digit-omission bounds for 3-adic doubling; at-least-k-hit and infinite-hit sets distinguished.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:31:42Z
 ---
 
 # Lagarias (2009): Ternary expansions of powers of 2
@@ -56,18 +56,18 @@ constraint as membership in a restricted-digit 3-adic set. If a carry or
 integrality argument produces a fixed nonzero parameter whose relevant times
 are doubling iterates, the extracted count provides a precise frequency
 estimate. Establishing that encoding, and proving that its time variable
-agrees with the theorem's exponent, remain separate obligations. A sequence
+is the theorem's doubling index n, remain separate obligations. A sequence
 of unrelated parameters indexed by word length does not automatically inherit
 a fixed-orbit conclusion. Nor can a zero-density exceptional set exclude a
 specified positive integer. The source therefore supports quantitative tests
 for a carry model, rather than a Collatz termination theorem.
 
 **Read status: claims checked.** Section 1.3 definitions and Theorem 1.4,
-preprint page 4, read clause by clause; the adjacent finite-hit definition
-and Theorem 1.5(1) distinguish the sets. Proofs not verified. Correction of
-2026-10-07: the result page states the counted range as printed, n ≤ X in
-display (1.9) and 1 ≤ n ≤ X in the proof's (3.2), in place of a gloss n ≥ 0
-taken from equation (1.2).
+preprint page 4, read clause by clause; the adjacent at-least-k-hit
+definition (1.11) and Theorem 1.5(1) distinguish the sets. Proofs not
+verified. Correction of 2026-10-07: the result page states the counted range
+as printed, n ≤ X in display (1.9) and 1 ≤ n ≤ X in the proof's (3.2), in
+place of a gloss n ≥ 0 taken from equation (1.2).
 
 ## Extracted result
 

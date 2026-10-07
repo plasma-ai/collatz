@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:57:39Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:27:54Z
 ---
 
 # Theorem 3: an effective height ceiling when there are s + 2 solutions
@@ -41,8 +41,8 @@ where C_3 and C_4 are effectively computable numbers depending only on d and
 Page 463 introduces it as the combination of Theorem 2 with Győry's explicit
 upper bound for the heights of the solutions of (1) (Lemma 7, page 470):
 any triple with more than s + 1 solutions is S-equivalent to an integral
-triple whose solutions have heights below "an effectively computable number
-independent of α_1, α_2, α_3".
+triple whose solutions have heights not exceeding "an effectively computable
+number independent of α_1, α_2, α_3".
 
 ## Proof and use
 

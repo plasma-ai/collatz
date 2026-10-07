@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:11:17Z
-updated: 2026-10-07T08:11:02Z
+updated: 2026-10-07T19:29:23Z
 ---
 
 # Theorem 1: finitely many nondegenerate admissible solutions
@@ -75,8 +75,10 @@ subsum, whose constant C the print asserts to exist, depending only on ε, S, K,
 n, with no effectivity clause; §2 (pages 230–234) derives Theorem 2 from
 Schlickewei's p-adic Thue–Siegel–Roth–Schmidt theorem (Theorem 4, page 231), the
 lineage that makes the finiteness ineffective — the paper declares the method on
-page 225 and never prints the word. Neither derivation was checked. The paper
-states no bound on the number of solutions and none on their heights.
+page 225 and never prints the word. Neither derivation was checked. The
+statement bounds neither the number of solutions nor their heights; the
+proof ends in H(X)^{(1−d)/2} ≤ c_14/c_18 (page 235), whose constant
+inherits Theorem 2's asserted one, so no explicit height bound is printed.
 
 Cautions for a consumer. S must contain the infinite primes. The finiteness
 is of projective points, so a consumer needs its own scaling pin (L580 uses

@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:42:29Z
-updated: 2026-10-07T07:54:03Z
+updated: 2026-10-07T19:32:56Z
 ---
 
 # Khinchin (1964): Continued Fractions
@@ -64,7 +64,7 @@ adds "This book is also available in a clothbound edition from The
 University of Chicago Press"). Translated from the Russian by Scripta
 Technica, Inc.; English translation edited by Herbert Eagle, Brown
 University; Library of Congress Catalog Card Number 64-15819; "© 1964 by
-The University of Chicago. All rights reserved. Published 1964. First
+The University of Chicago. All rights reserved [sic] Published 1964. First
 Phoenix Edition 1964." The same page records the Russian lineage, "First
 Russian edition published 1935. Third edition published by the State
 Publishing House of Physical-Mathematical Literature, Moscow, 1961", and
@@ -156,9 +156,10 @@ bounds only inside the proof of Theorem 17 (section 6, pages 27-28).
 Theorem BA]] (|q alpha - p| >= |q_n alpha - p_n| for 1 <= q < q_{n+1}),
 proved on the page, adds that Theorem 17 "is the textbook statement for
 1 <= q <= q_n" and that the range q_n < q < q_{n+1} "follows from his
-Theorem 16"; the printed Theorem 17 covers 0 < d <= q_n with strict
-inequality and the trivial exception alpha = a_0 + 1/2, and the range
-q_n < q < q_{n+1} is indeed not part of its statement. On the research
+Theorem 16 together with the strict decrease of |q_k alpha - p_k| in k";
+the printed Theorem 17 covers 0 < d <= q_n with strict inequality and the
+trivial exception alpha = a_0 + 1/2, and the range q_n < q < q_{n+1} is
+indeed not part of its statement. On the research
 side
 [[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
 quotes Borda's divisibility form of Legendre's theorem with "Khinchin,

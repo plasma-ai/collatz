@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T02:02:46Z
-updated: 2026-10-07T12:33:20Z
+updated: 2026-10-07T19:35:39Z
 ---
 
 # Theorem 8: a recursive bijection of N with an undecidable finite-cycle question
@@ -45,11 +45,13 @@ start, C(M # w_0 #), followed by the digit 1 repeated to the same length as
 n. (3) On a number of that padded shape, C(M # w_0 #) followed by ones, for
 which no halting computation of M from w_0 has a code shorter than the
 number, f(n) is the largest proper prefix of n. (4) Every other number is
-fixed. The paper argues surjectivity and injectivity case by case (for
-instance, the start code C(M # w_0 #) is the image of that code padded by
-one 1 (f(m1) = m, page 599), and two numbers of different lengths cannot
-share an image because the code of a deterministic computation is determined
-by its start). For n = C(M # w_0 #): if M does not halt on w_0, the iterates
+fixed. The paper argues surjectivity and injectivity case by case
+(pages 599–600). For instance, the start code m = C(M # w_0 #) is the image
+of that code padded by one 1 (f(m1) = m, page 599); and if f(n_1) = f(n_2)
+with n_1 < n_2 and f lengthens n_1, then n_1 is of the form (3), n_2 cannot
+be, because the computation is deterministic, and f(n_2) is then either n_2
+or a number with at least two digits 1, which the definition of f and the
+coding exclude. For n = C(M # w_0 #): if M does not halt on w_0, the iterates
 grow without bound and never return; if it halts, the iterates run up the
 computation to its halting code, jump to the padded start of the same length,
 and descend prefix by prefix back to n, so f^(k)(n) = n for some k > 1. Hence

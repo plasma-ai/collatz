@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T14:10:42Z
+updated: 2026-10-07T19:38:48Z
 ---
 
 # OpenAI (2026): Randomized quasipolynomial-time mean-payoff games
@@ -89,10 +89,11 @@ exact winning set with an integer potential and positional strategies for both
 players, the potential checked in polynomial time against the clipped
 fixed-point equation; it never accepts an incorrect output and accepts with
 probability at least 7/8, so repeating until acceptance gives an always-correct
-procedure with expected quasipolynomial bit cost and no bound on every tape.
-An appendix gives a two-variable counterexample to a printed variable-selection
-rule in one specific arXiv version of a claimed strongly polynomial tropical
-algorithm, a comparison the paper confines to that version and rule.
+procedure with expected quasipolynomial bit cost and no asserted bound on every
+tape. An appendix gives a two-variable counterexample to a printed
+variable-selection rule in one specific arXiv version of a claimed strongly
+polynomial tropical algorithm, a comparison the paper confines to that version
+and rule.
 
 What the paper does not claim. No polynomial bound; no deterministic algorithm,
 which is the companion's; nothing about one-player arenas, where the threshold

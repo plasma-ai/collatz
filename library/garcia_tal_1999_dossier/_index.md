@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-08-05T20:24:33Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:28:52Z
 ---
 
 # Garcia–Tal (1999): A note on the generalized 3n+1 problem
@@ -72,9 +72,9 @@ explicit constants, and `Proof.lean` closes `Collatz.L683.claim` on the standard
 axiom trio. The line-by-line read of the source is of Fundamental Lemma 3's
 proof (pp. 248–249) and Theorem 1's hypothesis walk (p. 249), carried in the
 kernel files' own line-referenced comments; the whole-statement fidelity audit
-is adopted at
+of L683's statement (not of the paper's lemmas) is adopted at
 `spine_potential/L683_garcia_tal_floor/evidence/verify/fidelity_report.md`
-(fidelity-confirmed). The paper's general-parameter theorem and its
+(fidelity-confirmed, ungraded, warranting no tier). The paper's general-parameter theorem and its
 Proposition 1 census are not verified here; only the specialization the corpus
 consumes is.
 

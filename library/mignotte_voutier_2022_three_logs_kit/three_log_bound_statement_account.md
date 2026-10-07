@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-13T00:00:00Z
-updated: 2026-10-07T05:52:15Z
+updated: 2026-10-07T19:35:21Z
 ---
 
 # mignotte_voutier_2022_three_logs_kit/three_log_bound_statement_account
@@ -19,7 +19,7 @@ Maurice Mignotte and Paul Voutier, with an appendix by Michel Laurent,
 29 September 2023, paper date October 2, 2023. The
 [[mignotte_voutier_2022_three_logs_kit/_index|source card records the held edition and the limits of its corpus hooks]].
 The canonical [held PDF](mignotte_voutier_2022_three_logs_kit.pdf) has 44 file
-pages; its fingerprint is on the source card. The directory's `2022` does not
+pages; its byte size is on the source card. The directory's `2022` does not
 identify the date of this held edition.
 
 Theorem 2.1 is in section 2.3, file/printed page 5. Its incorporated

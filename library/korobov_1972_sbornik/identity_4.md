@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:39:32Z
-updated: 2026-10-07T08:13:36Z
+updated: 2026-10-07T19:32:00Z
 ---
 
 # Identity (4): block counts as window counts of the walk a q^x mod m
@@ -67,7 +67,7 @@ In the corpus,
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|L528's
 korobov_repetend_reformulation route]] is built on this identity, stated
 there as "occurrences of a designated digit block in the base-q repetend
-of a/D are identically visits of the ⟨q⟩-walk to a residue window mod D"
+of a/D are IDENTICALLY visits of the ⟨q⟩-walk to a residue window mod D"
 and read backward at q = 2 and odd D as a first-occurrence statement for
 the windowed ⟨2⟩-coset minimum; the walk in the print is x ↦ a q^x mod m,
 the residue window is (h_1, h_2] with the values above, the count runs

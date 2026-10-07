@@ -2,13 +2,13 @@
 name: hieronymi_terry_2014_ostrowski_addition_automata
 title: "Hieronymi–Terry (2014): Ostrowski numeration systems, addition and finite automata"
 desc: |
-  Hieronymi-Terry (2015): addition in quadratic Ostrowski numeration systems
+  Hieronymi-Terry (2014): addition in quadratic Ostrowski numeration systems
   is recognizable by a finite automaton.
 tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:29:45Z
 ---
 
 # Hieronymi–Terry (2014): Ostrowski numeration systems, addition and finite automata
@@ -39,15 +39,18 @@ not asserted. The held file has 17 file pages. Held as
 
 ## Digest and reading status
 
-The following catalog summary and its other prospective hooks remain
-unexamined against the primary text:
+The following catalog summary was compared on 2026-10-07 with the held copy's
+abstract and the introduction's addition paragraph (pages 1–2) only; its
+prospective hooks remain unexamined against the primary text:
 
 Philipp Hieronymi and Alonza Terry Jr., *Ostrowski numeration systems, addition
 and finite automata*, arXiv:1407.7000v2 (2015; published Notre Dame J. Form.
 Log. 59 (2018); 17 pp.). An elementary three-pass algorithm for addition in
 Ostrowski numeration systems; when the base alpha is quadratic, addition is
-recognizable by a finite automaton, so first-order predicates over Ostrowski
-representations become automaton-decidable. All hooks prospective -- the adder
+recognizable by a finite automaton; the abstract deduces that a set
+X ⊆ N^n is definable in (N, +, V_a) if and only if the set of Ostrowski
+representations of its elements is recognizable by a finite automaton, so
+the theory of (N, +, V_a) is decidable. All hooks prospective -- the adder
 is candidate tooling, consumed nowhere yet. The automaton substrate for g0's
 zero-bin question -- whether the residual corner word-class is regular at block
 granularity, posed by
@@ -60,7 +63,10 @@ Sturmian words]] -- and for
 [[../wiki/research/models_computation/congruence_covering_partition_l68/doors/ndk_growth_law/_index|the
 models area's survivor-automaton growth-law door (L68), the program this adder
 is held for]], with [[../wiki/theory/models_computation/L21_fixed_level_obstruction/_index|its
-Beatty dip law (L21), the staircase substrate beneath that program]].
+Beatty dip law (L21), the staircase substrate beneath that program]]. The
+L120 and L86 rung words have rational slopes n/k approximating log2 3, which
+is not quadratic (it is transcendental), so Theorem B's quadratic hypothesis
+does not reach them directly; a use needs a bridge this card does not supply.
 
 The canonical
 [[hieronymi_terry_2014_ostrowski_addition_automata/addition_recognizability_statement_account|Theorem B statement account]]
@@ -96,7 +102,7 @@ definitions or source-proof findings.
 
 The exact citation in
 [[../wiki/theory/models_computation/L68_congruence_covering_partition/_index|L68's prospective shelf context]]
-(lines 201–205 of the cited page as of 2026-09-12) calls this adder a held input
+(in the card body before its Roadmap section) calls this adder a held input
 for the named door, not grounding consumed by that page. No application or model
 bridge is established here. The other catalog hooks retain their unexamined
 standing.

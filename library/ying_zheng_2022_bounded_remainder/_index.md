@@ -3,7 +3,7 @@ name: ying_zheng_2022_bounded_remainder
 title: "Ying–Zheng (2022): one-sided boundedness of the local discrepancy"
 desc: |
   Ying–Zheng (2022; Acta Arith. 206): for irrational alpha > 0 and
-  rational c = h/k in (0, 1), the local discrepancy
+  c = h/k in (0, 1) in lowest terms, the local discrepancy
   D_n(alpha, c) = sum_{j <= n} 1_{{j alpha} < c} - cn is bounded above
   (resp. below) iff k divides q_{m+2n} for all n >= 0 for some even
   (resp. odd) m >= -1, iff a type-k condition on the partial quotients
@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T18:13:31Z
-updated: 2026-10-07T12:16:15Z
+updated: 2026-10-07T19:45:55Z
 ---
 
 # Ying–Zheng (2022): one-sided boundedness of the local discrepancy
@@ -79,12 +79,13 @@ disconnected. § 2 (pages 3–5) describes the path: Lemma 2.1 (one point
 {jα}, 1 ≤ j ≤ q_n, per interval (r/q_n, (r+1)/q_n)), Proposition 2.2
 (the case k | q_n: D_{q_n} = 0 and D_{lq_n + j} = D_j for 1 ≤ j ≤ q_n
 and 0 ≤ l ≤ ⌊(q_{n+1} − j)/q_n⌋), Proposition 2.3
-(the case k ∤ q_n, n even) and Corollary 2.4; § 3 (pages 6–8) proves
+(the case k ∤ q_n, n even, with the odd case printed under the same
+number on page 5) and Corollary 2.4; § 3 (pages 6–8) proves
 the convergent criterion (1) ⟺ (2); § 4 (pages 8–12) the partial
 quotient criterion through type-k tuples; § 5 (pages 12–15) the
 topology. Nothing past Theorem 1.2 is consumed.
 
-The corpus consumes Theorem 1.2 once, on a research route at tier 0.
+The corpus consumes Theorem 1.2 once, on a research route.
 [[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
 names it, in the third of its recorded walls, as "the one-sided
 bounded-remainder criterion (… one-sided boundedness of the local
@@ -102,7 +103,7 @@ with a dyadic denominator, are the route's steps, not the paper's;
 failure of (2) for both parities is what "unbounded in both directions"
 needs. The shelf guide
 [[dynamics_symbolic|dynamics_symbolic]] lists the Kesten card
-beside the three distance theorems. No claim consumes it.
+beside the three distance theorems. No claim consumes Theorem 1.2.
 
 **Read status: claims checked.** The abstract, the definitions of D_n
 and η, Theorem 1.1, the continued-fraction conventions and Theorems

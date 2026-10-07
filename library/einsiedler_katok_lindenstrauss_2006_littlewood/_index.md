@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:26:55Z
 ---
 
 # Invariant measures and the set of exceptions to Littlewood's conjecture
@@ -39,10 +39,11 @@ have not been verified; later results are outside this coverage.
 The source connects Diophantine approximation to diagonal actions on spaces
 of unimodular lattices. Its positive-entropy classification applies to
 invariant ergodic probability measures for the full positive diagonal group
-on `SL(k,R)/SL(k,Z)`, with `k ≥ 3`. Positive entropy for a one-parameter
-subgroup is an essential hypothesis. Algebraicity does not mean the full
-ambient invariant measure in every dimension: Corollary 1.4 gives that
-stronger conclusion when `k` is prime.
+on `SL(k,R)/SL(k,Z)`, with `k ≥ 3`. Positive entropy for some one-parameter
+subgroup of the diagonal group is a hypothesis of Theorem 1.3; without it the
+classification is Margulis's Conjecture 1.1 (p. 514), which the source leaves
+open. Algebraicity does not mean the full ambient invariant measure in every
+dimension: Corollary 1.4 gives that stronger conclusion when `k` is prime.
 
 The extracted [[einsiedler_katok_lindenstrauss_2006_littlewood/theorem_1_5|Theorem 1.5]]
 controls the exceptional set for simultaneous multiplicative approximation.

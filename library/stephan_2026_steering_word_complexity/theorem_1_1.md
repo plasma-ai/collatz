@@ -5,11 +5,12 @@ desc: |
   The subword complexity p_T(k) of the steering word T = (2m_{n+1} − 3m_n)
   of the nearest-integer orbit of (3/2)^n is superlinear: for every C there
   is K with p_T(k) > Ck for k ≥ K; page 2, proved as Theorem 5.7 (page 10)
-  from the Evertse–Schlickewei subspace theorem, ineffectively, in Lean 4.
+  from the Evertse–Schlickewei subspace theorem, ineffectively, with a
+  reported Lean 4 formalization.
 tags: []
 sources: []
 created: 2026-09-09T18:05:16Z
-updated: 2026-10-07T10:15:09Z
+updated: 2026-10-07T19:42:38Z
 ---
 
 # Theorem 1.1: the steering word has superlinear subword complexity

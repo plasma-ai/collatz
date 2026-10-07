@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:36:47Z
 ---
 
 # Morris (2011): Mather sets for sequences of matrices and applications to the study of joint spectral radii
@@ -38,16 +38,19 @@ whose products grow at the maximal exponential rate — Mather sets for
 the joint spectral radius, which the abstract (page 1) presents as
 analogous to the Mather set of Lagrangian dynamics and as resting on
 extensions of the Schreiber–Sturman–Stark semi-uniform subadditive
-ergodic theorem and of a lemma of Peres. The prospective
-ergodic-optimization frame for deciding whether periodic CF-convergent
-rates exhaust the aperiodic sup:
-[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|L47's
-exact-rate door]] and
-[[../wiki/theory/models_computation/L492_survival_spectral_gap/_index|L492's
-survival spectral gap]], companion to
+ergodic theorem and of a lemma of Peres. The corpus holds it as a
+prospective ergodic-optimization frame for comparing periodic-approximant
+rates with an aperiodic rate:
 [[../wiki/theory/models_computation/L495_truncated_spectral_ladder/_index|L495's
-truncated spectral ladder]] — held inputs, unconsumed by those
-pages' proofs.
+truncated spectral ladder]] names it, with the JSR finiteness
+counterexample, as a held input for identifying sup_E r_E, unconsumed by
+L495's proof; and
+[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|L47's
+exact-rate door]] carries
+[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/mather_language_lift|a
+language-lift sketch]] that applies Theorem 2.1 to a constructed
+finite-memory matrix family at author standing and records the periodic
+comparison still missing for L47.
 
 Read status: **claims checked, selected scope only** — an author comparison
 of Theorem 2.1 (page 4), Proposition 2.2 (pages 4–5), and Theorem 2.3(1),

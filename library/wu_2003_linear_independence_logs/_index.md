@@ -3,12 +3,12 @@ name: wu_2003_linear_independence_logs
 title: "Wu (2003): On the linear independence measure of logarithms of rational numbers"
 desc: |
   Wu (2003): explicit linear independence measures for 1, log 2, log 3, log 5
-  -- usable numeric exponents for lower-bounding |a log 2 - b log 3|.
+  -- asymptotic exponents (H >= H0(eps), H0 unprinted) for |a log 2 - b log 3|.
 tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:43:22Z
 ---
 
 # Wu (2003): On the linear independence measure of logarithms of rational numbers
@@ -33,9 +33,11 @@ license is stated.
 Qiang Wu, *On the linear independence measure of logarithms of rational
 numbers*, Math. Comp. 72 (2003) 901-911 (S 0025-5718(02)01442-4).
 Explicit linear independence measures for 1, log 2, log 3, log 5 (and
-with log 7), via integer polynomials of small norm on intervals. Directly
-usable numeric exponents for lower-bounding |a log 2 - b log 3| — the
-quantity that governs how close 2^a can come to 3^b in cycle equations.
+with log 7; Theorems 3 and 4, p. 906), via integer polynomials of small
+norm on intervals. Numeric exponents for lower-bounding |a log 2 - b log 3|
+— the quantity that governs how close 2^a can come to 3^b in cycle
+equations — but asymptotic ones: each holds only for H >= H0(eps), a
+threshold the paper calls effectively computable and does not print.
 Consumed as a digit-level cross-check by
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 source ledger (p. 902 credits Rhin's 7.616 measure under the same

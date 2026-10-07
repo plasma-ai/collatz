@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:11:02Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:26:55Z
 ---
 
 # Proposition 2 (arXiv 2.2): the digit recursion of ⟨n⟩
@@ -39,7 +39,8 @@ Moreover, we have a_0 = 2n_0 − 3n_1 and a_0 ≡ n_1 mod 2.
 
 **Read status: claims checked; proof read, not verified.** Statement and
 proof were read on the page image of printed page 331 of the version of
-record and of arXiv page 2, both identified on the source digest. The proof is
+record and of arXiv pages 2–3 (statement on page 2, proof on page 3), both
+identified on the source digest. The proof is
 the display n_0 = (1/2)(a_k (3/2)^k + ⋯ + a_1 (3/2) + a_0) =
 ((1/2)(a_k (3/2)^{k−1} + ⋯ + a_1)) · 3/2 + a_0/2, whence
 a_0 ≡ 2n_0 mod 3 and ⟨n_1⟩ = a_k ⋯ a_1.

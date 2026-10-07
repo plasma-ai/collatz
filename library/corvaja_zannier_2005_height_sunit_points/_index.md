@@ -3,12 +3,12 @@ name: corvaja_zannier_2005_height_sunit_points
 title: "Corvaja–Zannier (2005): A lower bound for the height of a rational function at S-unit points"
 desc: |
   Corvaja-Zannier (2005): height lower bounds for rational functions at S-unit
-  points -- the general moving-target form of the gcd bound.
+  points -- the height form of the gcd bound, for a fixed group and function.
 tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:24:32Z
 ---
 
 # Corvaja–Zannier (2005): A lower bound for the height of a rational function at S-unit points
@@ -32,11 +32,15 @@ and its exact examined inputs.
 ## Digest and reading status
 
 Pietro Corvaja and Umberto Zannier, *A lower bound for the height of a
-rational function at S-unit points*, arXiv:math/0311030v2 (2004;
-published Monatsh. Math. 144 (2005) 203-224; 18 pp.). Generalizes the
+rational function at S-unit points*, arXiv:math/0311030v2 (2004; 18 pp.;
+published Monatsh. Math. 144 (2005) 203-224). Generalizes the
 gcd bound to height lower bounds for rational functions evaluated at
-S-unit points, via the subspace theorem — the moving-target machinery
-in its general form, still ineffective. The companion to the
+S-unit points, via the subspace theorem, for a fixed rational function
+and a fixed finitely generated group Γ ⊂ G_m^2(Q̄); the print has no
+moving-target form. Theorem 1 (printed p. 1) places its exceptional
+solutions in finitely many translates of 1-dimensional subtori, which can
+be effectively determined, and a finite set, for which no effective
+determination is stated. The companion to the
 Bugeaud-Corvaja-Zannier bound on the same doors:
 [[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|g0's
 two-defect frontier / bcz_gcd_upper_bound door on L372]],
@@ -52,7 +56,7 @@ ENS 38 (2005), is a different paper, carded at
 [[corvaja_zannier_2005_ens/_index|Corvaja–Zannier (2005), ENS]]
 (Theorem 3 claims checked; proofs not verified).
 
-Read status: claims checked — Corollary 1 (Gamma a finitely generated subgroup of G_m^2(Q̄); for multiplicatively independent pairs (u, v) in Gamma, h((u - 1)/(v - 1)) ~ h(1 : u : v) as max{h(u), h(v)} -> infinity) read against the held copy at L568's periodic_conductor_order_import lead, which records why the height form is cited rather than the introduction's integer gcd statement (the claimed absence of Theorem 1's exceptional subtorus translates for multiplicatively independent pairs is unverified consumer reasoning, not an explicit Corollary 1 or source-commentary clause) and consumes only the reachable ord -> infinity substatement; the domain `Q̄` denotes the algebraic closure of `Q` and is an author-recorded adoption of the reviewer finding. The [[corvaja_zannier_2005_height_sunit_points/evidence/verify/corollary_1_source_fidelity/_index|retained source-fidelity review]] of the text of 2026-09-11 remains INCOMPLETE: explicit lowercase projective-height and elementary group/independence definition closure was not established in the selected pages. This filed correction receives no favorable whole-statement verdict; the Main Theorem and Theorem 1 are named, not read, by the remaining consumers (L372's bcz_gcd_upper_bound door, L527's valuation_axis_ceiling lead, L526's s_unit_ascent_path route) — the 'Corvaja–Zannier Main-Theorem data point' of L527's band_return_seed_floors route is the Acta Math. 193 (2004) rational-approximation paper, not this one; proofs not verified.
+Read status: claims checked — Corollary 1 (Gamma a finitely generated subgroup of G_m^2(Q̄); for multiplicatively independent pairs (u, v) in Gamma, h((u - 1)/(v - 1)) ~ h(1 : u : v) as max{h(u), h(v)} -> infinity) read against the held copy at L568's periodic_conductor_order_import lead, which records why the height form is cited rather than the introduction's integer gcd statement (the claimed absence of Theorem 1's exceptional subtorus translates for multiplicatively independent pairs is unverified consumer reasoning, not an explicit Corollary 1 or source-commentary clause) and consumes only the reachable ord -> infinity substatement; the domain `Q̄` denotes the algebraic closure of `Q` and is an author-recorded adoption of the reviewer finding. The [[corvaja_zannier_2005_height_sunit_points/evidence/verify/corollary_1_source_fidelity/_index|retained source-fidelity review]] of the text of 2026-09-11 remains INCOMPLETE: explicit lowercase projective-height and elementary group/independence definition closure was not established in the selected pages. This filed correction receives no favorable whole-statement verdict; the Main Theorem and Theorem 1 are cited by statement in none of the remaining consumers: L527's valuation_axis_ceiling lead and L526's s_unit_ascent_path route name this paper's gcd machinery in general, and L372's bcz_gcd_upper_bound door names the Bugeaud–Corvaja–Zannier / Levin line, not this paper — the 'Corvaja–Zannier Main-Theorem data point' of L527's band_return_seed_floors route is the Acta Math. 193 (2004) rational-approximation paper, not this one; proofs not verified.
 
 ## Held edition and reading boundary
 

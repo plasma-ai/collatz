@@ -2,15 +2,15 @@
 name: rhin_1987_pade_effective_measures
 title: "Rhin (1987): Approximants de Padé et mesures effectives d'irrationalité"
 desc: |
-  Rhin (1987): effective irrationality measures for linear forms in the
-  logarithms of small rationals via Pade approximation -- the proposition
-  Simons-de Weger's Lemma 12 consumes, and the effectivity pattern behind log
-  2 / log 3 measures.
+  Rhin (1987): effective irrationality measures for logarithms of rationals
+  from integrals generalizing the Pade approximants of log(1 - z), and the
+  two-log Proposition (p. 160) |u0 + u1 log 2 + u2 log 3| >= H^-13.3 that
+  Simons-de Weger's Lemma 12 consumes.
 tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:39:24Z
 ---
 
 # Rhin (1987): Approximants de Padé et mesures effectives d'irrationalité
@@ -56,9 +56,9 @@ settling exactly the seam
 chain otherwise consumes only through restatements]].
 [[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|g0's L411
 declares its UK-2 import unverified against this French original
-(22x slack) -- the read is now possible from this card]];
+(22x slack) -- the read can be made from this card]];
 [[../wiki/theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116's two-log exponent
-constant A = 13.3 is Rhin's measure, carried at printed strength]].
+constant 13.3 is Rhin's measure, carried at printed strength]].
 The held secondary chain remains beside it:
 wu_2000_linear_independence_thesis.pdf (p. 82, Prop. III-1.1),
 waldschmidt_2016_linear_independence_logs.pdf (ch. 12), and

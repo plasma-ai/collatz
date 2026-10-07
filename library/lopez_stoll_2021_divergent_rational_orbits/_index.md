@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-09-09T18:01:13Z
-updated: 2026-10-07T08:42:53Z
+updated: 2026-10-07T19:35:41Z
 ---
 
 # López–Stoll (2021): the 3x+1 periodicity conjecture in R (unrefereed)
@@ -102,8 +102,9 @@ Lemma 19 (an existing Φ_R(v) forces 2^ℓ/3^h → 0 and liminf h/ℓ ≥
 ln 2/ln 3), Lemma 22 (a Sturmian word lifts onto a word above it by
 01 → 10 replacements), Lemma 23 (liminf > ln 2/ln 3 gives an existing
 Φ_R(v) < −1), Lemma 24 (the trajectory of ζ = Φ_R(v) has pairwise
-distinct elements), Lemma 25 (the orbit of Φ_R(1c_α) is bounded between
-Φ_R(0c_α) = 3Φ_R(1c_α) + 1 and Φ_R(1c_α)), Lemma 26 (liminf > ln 2/ln 3
+distinct elements), Lemma 25 (for irrational 1 > α > ln 2/ln 3, the
+orbit of Φ_R(1c_α) is bounded between Φ_R(0c_α) = 3Φ_R(1c_α) + 1 and
+Φ_R(1c_α)), Lemma 26 (liminf > ln 2/ln 3
 gives accumulation points) and the proof on pages 29–30: in the case
 liminf > ln 2/ln 3 the accumulation points give Φ_R(v) ∉ Q_odd and "From
 (15) and (16) it follows that the 2-adic Φ(v) is aperiodic"; in the case
@@ -136,10 +137,11 @@ replays Example 1's value −65/27 and Example 2's residues as convention
 fixtures, which agree with pages 5 and 7–8.
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|L528's published_frontier_baseline lead]]
 lists Theorem 1 as the unpublished, unaudited row above the published
-lim inf bound, paraphrasing it as "lim h/ℓ exists and = log₃2"; the print
-asserts a lower limit, not the existence of a limit, as the
-criticality-import route already records. The published half of the
-chain is Monks–Yazinski's Theorem 2.7 b, from the paper carded at
+lim inf bound, paraphrasing it as "lim h/ℓ exists and = log₃2" and
+adding its own caution that the print asserts a lower limit, not the
+existence of a limit, as the criticality-import route also records.
+The published half of the chain is Monks–Yazinski's Theorem 2.7 b,
+from the paper carded at
 [[monks_yazinski_2004_autoconjugacy/_index|Monks–Yazinski (2004)]],
 and Lagarias's relation (2.31) is in the survey carded at
 [[lagarias_1985_generalizations/_index|Lagarias (1985)]], which
@@ -148,7 +150,7 @@ records it at claims-checked grade (printed page 16, introduced on page
 Monks–Yazinski card extracts Theorem 2.7 b is not asserted here.
 
 **Read status: claims checked.** Theorem 1 with displays (12)–(14)
-(page 6), displays (15)–(16) with their surrounding text (pages 7–8),
+(pages 5–6), displays (15)–(16) with their surrounding text (pages 7–8),
 Result 4 (page 15), and Lemmas 23, 24 and 26 with the proof of Theorem 1
 (pages 27–30) were read clause by clause on the page images; Examples
 1–2 (pages 5, 7–8) and Lemmas 18–22 and 25 in the text layer. No proof

@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-22T06:37:01Z
-updated: 2026-10-07T05:52:15Z
+updated: 2026-10-07T19:36:59Z
 ---
 
 # Nishioka (1996): algebraic independence of Mahler functions and their values
@@ -187,10 +187,11 @@ algebraic-independence theorems for Mahler functions and values at
 algebraic points", one of the Archimedean and general reference frames
 it names while consuming no external Mahler-value theorem. The print
 agrees with that description at the level it is made: Theorems 3–5 are
-the function theorems, Theorems 1, 2 and 6 the value theorems, and the
-paper is Archimedean throughout (a complex polydisc, the complex
-absolute value in (III), values in C), so the audit's ruling that the
-paper is a reference frame and not a warrant for a 2-adic statement is
+the function theorems, stated over any field C of characteristic 0,
+Theorems 1, 2 and 6 the value theorems, and the value theorems are
+Archimedean (a complex polydisc, the complex absolute value in (III),
+values in C), so the audit's ruling that the paper is an Archimedean or
+general reference frame and not a warrant for L696's 2-adic statement is
 consistent with what it proves. The audit transcribes no statement,
 names no theorem label, and consumes none, so there is no transcription
 to compare beyond that sentence. The shelf catalog

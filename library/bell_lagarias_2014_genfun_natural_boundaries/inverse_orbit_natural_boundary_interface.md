@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-14T20:20:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:58:04Z
 ---
 
 # bell_lagarias_2014_genfun_natural_boundaries/inverse_orbit_natural_boundary_interface
@@ -83,15 +83,15 @@ convention in this account, its wording about positive integers in
 Theorem 1.4 is read together with (1.5): integer dynamics,
 positive targets, and positive exponents. This clarification does not add
 an assertion that every such $T_k$ preserves $\mathbb N^+$. For $k=\pm1$,
-the source does state that positive and negative integers are separately invariant under forward and
-backward iteration. In particular, $f_{1,m}=f_{-1,m}=0$ for $m\le-1$
+the source does state that positive and negative integers are separately
+invariant under forward and backward iteration. In particular, $f_{1,m}=f_{-1,m}=0$ for $m\le-1$
 (file p. 3). Its footnote 1 there gives $\mathcal O_k^-(0)=\{0\}$, so
 (1.5) also gives $f_{k,0}=0$.
 
 The natural-boundary conclusions concern analytic continuation from the
 open unit disk. The source states that (1.5) is holomorphic on $|z|<1$.
-The following radius bookkeeping is a direct consequence of the definition: a finite positive
-support gives a polynomial with radius of convergence $+\infty$ (including
+The following radius bookkeeping is a direct consequence of the
+definition: a finite positive support gives a polynomial with radius of convergence $+\infty$ (including
 the zero function), whereas an infinite 0/1 support gives radius exactly 1.
 For $m\ge1$, all distinct values $2^j m$, $j\ge0$, belong to
 $\mathcal O_k^-(m)$ by the even branch, so $f_{k,m}$ has radius exactly 1.
@@ -239,9 +239,10 @@ re-extracted or re-examined.
 
 The comparison consumer is
 [[../wiki/research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/_index|L180's forward-indicator dichotomy paragraph]],
-whose lines 24–28 describe $\chi_O$ as the indicator series of a divergent
-orbit's value set $O$, assert radius exactly 1, and state a rational versus
-natural-boundary dichotomy. The comparison is limited to that paragraph;
+headed "The dichotomy (proved; _proof.md Remark I)", which describes
+$\chi_O$ as the indicator series of a divergent orbit's value set $O$,
+asserts radius exactly 1, and states a rational versus natural-boundary
+dichotomy. The comparison is limited to that paragraph;
 its proof and surrounding consumer definitions are not assessed.
 
 | Object | Exponent records | Coefficient records | Scope of the comparison |

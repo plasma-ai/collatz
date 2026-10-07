@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T14:22:59Z
+updated: 2026-10-07T19:37:07Z
 ---
 
 # OpenAI (2026): The irrationality exponent of π is 2
@@ -83,15 +83,20 @@ converges if and only if `a > max{1, b}`.
 
 **Method, as the paper lays it out** (Section 1.2, pages 2-4; Sections 2-4,
 pages 4-19). Theorem 2.1 (pages 4-5), separated-weight interpolation on
-logarithmic curves: with coordinate weights chosen one after another
-before the interpolation points are known, the map sending a polynomial in
-`Y, X_1, ..., X_m` of bounded weighted degree to its jets at `K` centres
-`(1, c_{j1}, ..., c_{jm})` along `Y = 1 + t`, `X_i = c_{ji} + u_i + log(1 + t)`
-is surjective for all large, sufficiently divisible degrees `H`, provided the
-centres' `X_i`-coordinates are pairwise distinct for each `i`. Supposing
-some fixed `nu > 2` admits approximations `|pi - p_i/q_i| <= q_i^(-nu)` with
-unbounded `q_i`, the centres `c_{ji} = 2 i j p_i/q_i` approximate the periods
-`2 pi i j` of the exponential function. A nonzero full-row minor of the
+logarithmic curves: fix integers `m, K >= 1` and positive rationals
+`w_0, v_0, theta` with `theta < 1`, `K theta^m < 1` and
+`K (w_0/v_0) theta^m < 1`; for weights `w_1, ..., w_m` above successive
+thresholds depending only on these data and the earlier weights, not on
+the interpolation points, the map sending a polynomial in
+`Y, X_1, ..., X_m` of `W`-degree at most `H`, `W = (w_0, ..., w_m)`, to its
+jets of `V`-weight below `H`, `V = (v_0, w_1/theta, ..., w_m/theta)`, at
+`K` centres `(1, c_{j1}, ..., c_{jm})` along `Y = 1 + t`,
+`X_i = c_{ji} + u_i + log(1 + t)` is surjective for all sufficiently large,
+sufficiently divisible `H`, provided the centres' `X_i`-coordinates are
+pairwise distinct for each `i`. Supposing some fixed `nu > 2` admits
+approximations `|pi - p_i/q_i| <= q_i^(-nu)` with unbounded `q_i`, the centres
+`c_{ji} = 2 i j p_i/q_i` approximate the periods `2 pi i j` of the
+exponential function. A nonzero full-row minor of the
 interpolation matrix is bounded below by clearing denominators to a
 Gaussian-integer determinant and bounded above by translating its rows to
 the exact periods, where rows testing the same entire function cancel at

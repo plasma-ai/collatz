@@ -4,14 +4,15 @@ title: "Wang–Xu (2006): p-adic Transcendence Measures for the Values of Functi
 desc: |
   Wang-Xu (2006): p-adic transcendence measures for f(alpha), alpha a nonzero
   point of the coefficient field in f's neighborhood of 0 inside |alpha|_p < 1,
-  when f satisfies P(z, f(z), f(z^d)) = 0 under two degree conditions -- the
-  source Bugeaud-Yao cite for their transcendence step (first-order equations
-  meet the conditions outright).
+  when f satisfies P(z, f(z), f(z^d)) = 0 under two degree conditions and an
+  orbit nonvanishing condition -- the source Bugeaud-Yao cite for their
+  transcendence step (first-order equations meet the degree conditions
+  outright).
 tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:44:20Z
 ---
 
 # Wang–Xu (2006): p-adic Transcendence Measures for the Values of Functions Satisfying Algebraic Functional Equation of Mahler Type
@@ -84,15 +85,18 @@ Molchanov's result with `s = 1` is a special case of the Theorem, the case
 `deg_y P = deg_u P = 1`; Remark 2 (p. 464) states that Theorem 2 of its
 reference [6], Wang's Acta Math. Sinica paper (the held Wang 2006 paper),
 is a corollary of the Theorem apart from an additional factor `D^ε`, the
-case `m = 1`, so the two papers stand in the relation general theorem /
-special case, two papers, two debts, never conflated. Consumed by the
+case `m = 1`. Remark 2 concerns that Theorem 2 alone: the Wang 2006
+paper's Theorem 1, which admits every algebraic `α` and does not impose
+the second condition of (2), is not a case of this Theorem — two papers,
+two debts, never conflated. Consumed by the
 [[bugeaud_yao_2017_padic_irrationality_exponents/_index|Bugeaud–Yao
 import]] for the transcendence
 clause at `f(z) = A/B + (C/D)·f(z^d)`, `b = p^w` (or `r p^w / s`): here
 `P(z, y, u) = B·D·y − A·D − B·C·u`, so `m = deg_y P = 1` and (2) reads
 `d^2 > d`, `d > 1`; `α = b` lies in `K ∩ U \ {0}` since `|b|_p < 1`; and
 `P(α^{d^k}, f(α^{d^k}), u) ≢ 0` in `u` whenever `B(α^{d^k}) C(α^{d^k}) ≠ 0`,
-which Bugeaud-Yao's `B·C·D ≠ 0` along the orbit supplies.
+which Bugeaud-Yao's `B·C·D ≠ 0` along the orbit supplies; `f`
+transcendental over `C_p(z)` is a further hypothesis to carry.
 Author-recorded source use:
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle
 §7.3 proposes this Theorem's measure as a transcendence leg for its
@@ -112,3 +116,7 @@ PDF page 1 (the opening page, which prints no folio). Remarks 1 and 2
 is unread. The original finding remains FAIL for its frozen subject; this
 repaired transcription has no fresh source-fidelity verdict. The consequence
 and application remain unverified, and source proofs are not verified.
+Disclosure: on 2026-10-07 the digest's reading of Remark 2 was narrowed
+from a general-theorem / special-case relation between the two papers to
+the Wang 2006 paper's Theorem 2 alone, and transcendence of `f` over
+`C_p(z)` was added to the hypotheses the Bugeaud-Yao application carries.

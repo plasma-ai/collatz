@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:11:45Z
-updated: 2026-10-07T11:06:59Z
+updated: 2026-10-07T19:21:00Z
 ---
 
 # Corollary 1: the shifted nearest-integer reciprocal sum bound
@@ -27,12 +27,9 @@ q_{k+1} = a_{k+1} q_k + q_{k−1}); ‖x‖ the distance from x to the
 nearest integer; N ∈ N; K = K(N, α) the largest integer satisfying
 q_K ≤ N (Theorem 1, page 2).
 
-Corollary 1 (page 3). Let N, α, p_k/q_k and K be the same as in
-Theorem 1. Further, let γ ∈ R and n* ∈ [0, N] be an integer such that
-
-    ‖n*α − γ‖ = min_{0≤n≤N} ‖nα − γ‖.
-
-Then
+Corollary 1 (page 3). For N, α, p_k/q_k and K as in Theorem 1, every
+real γ and every integer n* in [0, N] at which ‖nα − γ‖ attains its
+minimum over 0 ≤ n ≤ N,
 
     Σ_{0≤n≤N, n≠n*} 1/‖nα − γ‖
       ≤ 8N(log q_K + 1) + 4q_{K+1}(log(N/q_K) + 2).   (8)

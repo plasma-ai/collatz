@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T14:08:18Z
-updated: 2026-10-07T06:54:28Z
+updated: 2026-10-07T19:21:00Z
 ---
 
 # Berg–Meinardus (1994): functional equations for Collatz
@@ -102,8 +102,8 @@ rational of the form q_n(w)/(1 − w²) (19) with q_n a polynomial with integer
 coefficients. The print gives Conjecture 2 no seed range; its examples have
 seeds 0 to 5 (g_1 = (1 + 2w)/(1 − w²)), and Theorem 3 (page 5) states that
 Conjectures 1 and 2 are equivalent, so the corpus reads Conjecture 2 over the
-N of Conjecture 1. The corpus's gloss: the denominator 1 − w² is the period of
-the cycle 1, 2 that a positive orbit is conjectured to enter. The double
+N of Conjecture 1. The corpus's gloss: the denominator 1 − w² reflects the
+period 2 of the cycle 1, 2 that a positive orbit is conjectured to enter. The double
 series F (20) is holomorphic on the polydisk |z| < 1, |w| < 2/3 (page 6) and
 equals both Σ_m f_m(z) w^m (21) and Σ_n g_n(w) z^n (22).
 

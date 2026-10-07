@@ -15,7 +15,7 @@ license:
   mori_2025_collatz_operators_arxiv_v1.pdf: CC-BY-4.0
   mori_2025_collatz_operators_arxiv_v2.pdf: CC-BY-4.0
 created: 2026-09-09T20:34:51Z
-updated: 2026-10-07T07:54:03Z
+updated: 2026-10-07T19:35:19Z
 ---
 
 # Mori (2025): C*-algebra formulations of the Collatz conjecture
@@ -157,8 +157,9 @@ the 3x+d maps for odd d > 0), with Lemma 5.1.7 (the analog of Lemma
 4.2.2 for C*(T_1, …, T_k)), Theorem 5.1.8 (some e_x is cyclic iff all
 points of X are orbit equivalent) and Corollary 5.1.9 (sufficiency); the
 separating condition with Theorem 5.2.4 (necessity), Cuntz–Krieger
-conditions (Section 5.3) and Section 5.4 follow. Nothing in Section 5 is
-consumed, and only its labels and headings were read.
+conditions (Section 5.3) and Section 5.4 follow. Section 5 is consumed
+only through the covariance-flip lead's pointer to Lemma 5.1.7 for the
+3n − 1 transfer, and only its labels and headings were read.
 
 The corpus consumes the paper on research pages only, as a published
 reformulation that supplies no mechanism.
@@ -211,9 +212,9 @@ span is a reducing subspace and any reducing subspace containing e_n
 contains its class span — but the paper does not print that every
 reducing subspace of C*(T_1, T_2) is a sum of class spans (its commutant
 is characterized only under the conjecture, in Theorem 4.2.6, whose
-unconditional input is Lemma 4.2.5), so the consumers' "the
-reducing-subspace lattice is the orbit
-partition" is their reading, not the printed lemma. And Lemma 4.2.2 is
+unconditional input is Lemma 4.2.5), so the consumers' identification of
+the reducing-subspace lattice with the orbit partition is their reading,
+not the printed lemma. And Lemma 4.2.2 is
 stated for the Collatz map alone, so its transfer to the 3n − 1 map on
 the covariance-flip lead rests on the general Lemma 5.1.7 of Section 5,
 not on the printed Lemma 4.2.2.

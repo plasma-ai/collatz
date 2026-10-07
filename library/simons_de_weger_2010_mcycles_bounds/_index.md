@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:39:23Z
 ---
 
 # Simons–de Weger (2010): Theoretical and computational bounds for m-cycles of the 3n+1 problem
@@ -40,8 +40,9 @@ published text. Rules out nontrivial m-cycles for m <= 75 (Theorem
 3(b), p. 5) via linear forms in logarithms, continued fractions and
 approximation lattices. Held for its proof of Lemma 12 (statement
 p. 10, proof p. 11), which applies "the Proposition on p. 160 of
-[Rh]" with free u0 and height over (u1, u2) -- an application in a
-refereed paper, read here in the authors' later revision, consumed by
+[Rh]" with u0 = 0 and H = u1 = K + L > |u2| = K, so the
+proposition's constant term u0 is set to 0 and its height runs over
+(u1, u2) -- an application in a refereed paper, read here in the authors' later revision, consumed by
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 source ledger as its third agreeing source, confirming the page
 number and height convention of Rhin's measure]], which links this
@@ -54,7 +55,7 @@ dissects the printed chain -- Lemma 4/Corollary 5, Lemmas 6, 7, and
 consumes printed Theorem 3(d)'s entry bound and ceiling]].
 On the wall, [[../wiki/theory/wall/adelic/L221_deep_agreement_rigidity/_index|L221's deep-agreement pin imports Theorem 3(d)'s x_min ceiling 5.1825e7 m^2 delta^m for 91 <= m <= 515619, instantiated at m = 92 as x_max(92) = 5.1825e7 * 92^2 * (log2 3)^92, as a stated hypothesis]], and [[../wiki/theory/wall/adelic/L218_adelic_dichotomy_void/_index|L218's word-repulsion corollary instantiates its literature ceiling on cycle minima from Theorem 3(d)]] -- instantiation inputs, not proof dependencies.
 
-Read status: claims checked — the consumed statements read against v1.44: the Lemma 12 proof line (p. 11, below the lemma's statement on p. 10: "We apply the Proposition on p. 160 of [Rh] with u0 = 0, H = u1 = K + L, and u2 = -K") by L328's source ledger for the page number, free u0, and height convention; Lemma 4 / Corollary 5, Lemma 6, Lemma 7, Lemma 8's floor-dependent fudge, Lemma 12, Theorem 3(d) with its four range ceilings and floors, the Sec. 2.1 m >= 2 convention, and the Sec. 8 (p. 16) border commentary by L116 (_proof.md part A, constants carried as printed, two errata folded in, range labels re-checked against v1.44 by its fresh-context refutation pass); Theorem 3(d)'s entry bound K > 7.5311e11 and ceiling 1.4784 m delta^m by L119. Proofs consumed at printed strength, not verified — L116 re-derives inline only the run-condition step (C2) and the L2/L3 fragments, and the two-log step rides Rhin's measure through Lemma 12 as printed.
+Read status: claims checked — the consumed statements read against v1.44: the Lemma 12 proof line (p. 11, below the lemma's statement on p. 10: "We apply the Proposition on p. 160 of [Rh] with u0 = 0, H = u1 = K + L, and u2 = -K") by L328's source ledger for the page number, the proposition's constant term u0 (set to 0 in the application), and height convention; Lemma 4 / Corollary 5, Lemma 6, Lemma 7, Lemma 8's floor-dependent fudge, Lemma 12, Theorem 3(d) with its four range ceilings and floors, the Sec. 2.1 m >= 2 convention, and the Sec. 8 (p. 16) border commentary by L116 (_proof.md part A, constants carried as printed, two errata folded in, range labels re-checked against v1.44 by its fresh-context refutation pass); Theorem 3(d)'s entry bound K > 7.5311e11 and ceiling 1.4784 m delta^m by L119. Proofs consumed at printed strength, not verified — L116 re-derives inline only the run-condition step (C2) and the L2/L3 fragments, and the two-log step rides Rhin's measure through Lemma 12 as printed.
 
 Disclosure (2026-10-07): the Lemma 12 proof line was relocated from
 p. 10 to p. 11 (the lemma's statement is on p. 10), the standing of

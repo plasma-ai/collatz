@@ -1,11 +1,11 @@
 ---
 name: bajpai_bennett_2024_effective_sunit_equations/theorem_1
 desc: |
-  Theorem 1 effectively bounds projective heights for fixed nondegenerate five-term equations.
+  Theorem 1 effectively bounds projective heights of nondegenerate solutions of a fixed five-term S-unit equation when S has at most three places, all infinite places among them.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:21:23Z
 ---
 
 # bajpai_bennett_2024_effective_sunit_equations/theorem_1

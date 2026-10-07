@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-07T05:43:05Z
+updated: 2026-10-07T19:21:43Z
 ---
 
 # Abouzaid (2006): Lucas and Lehmer numbers without primitive divisor
@@ -67,14 +67,20 @@ integers, roots of a degree-two polynomial with positive discriminant,
 with α + β and αβ in Z − {0} coprime and α/β not a root of unity; its
 Lucas numbers are u_n = u_n(α, β) = (α^n − β^n)/(α − β), and a prime
 divisor of u_n is primitive if it does not divide (α − β)² u_1 ⋯ u_{n−1}.
-A Lehmer pair has (α + β)² and αβ in Z − {0} coprime and α/β not a root
-of unity; its Lehmer numbers are ũ_n = (α^n − β^n)/(α − β) for n odd and
-(α^n − β^n)/(α² − β²) for n even, and a prime divisor of ũ_n is primitive
-if it does not divide (α² − β²)² ũ_1 ⋯ ũ_{n−1}. A pair is n-defective when
-the n-th term of its sequence has no primitive divisor (page 300). The
-abstract and page 300 recall that Bilu, Hanrot and Voutier [1] proved
-that for every Lucas or Lehmer pair and every n > 30 the n-th term has a
-primitive divisor, and that Voutier [9] gives the exhaustive list of
+A Lehmer pair is a pair of algebraic integers, roots of a degree-two
+polynomial with strictly positive discriminant, with (α + β)² and αβ in
+Z − {0} coprime and α/β not a root of unity; its Lehmer numbers are
+ũ_n = (α^n − β^n)/(α − β) for n odd and (α^n − β^n)/(α² − β²) for n
+even, and a prime divisor of ũ_n is primitive if it does not divide
+(α² − β²)² ũ_1 ⋯ ũ_{n−1}. A pair is n-defective when the n-th term of
+its sequence has no primitive divisor (page 300). Page 300 also recalls
+Schinzel's [7] extension of both definitions to negative discriminants:
+the definitions as written require a positive discriminant, while the
+tables of Théorème 4.1 contain pairs with b < 0, where b = (α − β)² is
+the discriminant in the coordinates of Section 3. The abstract and page
+300 recall that Bilu, Hanrot and Voutier [1] proved that for every Lucas
+or Lehmer pair and every n > 30 the n-th term has a primitive divisor,
+and that Voutier [9] gives the exhaustive list of
 n-defective Lucas pairs for 4 < n ≤ 30, n ≠ 6, and of n-defective Lehmer
 pairs for 6 < n ≤ 30, n ∉ {8, 10, 12}. The paper's object (page 300) is
 to redo in detail the proofs of [1] in order to fill the gaps left by
@@ -92,11 +98,11 @@ cyclotomic criterion, Théorème 2.1 (page 306): for an integer n > 4
 distinct from 6 and 12, a Lehmer pair (α, β) is n-defective if and only
 if Φ_n(α, β) ∈ {±1, ±P′(n)}, and it is 12-defective if and only if
 Φ_12(α, β) ∈ {±1, ±2, ±3, ±6}, with Φ_n the homogeneous cyclotomic
-polynomial of (1.1)–(1.2) and P′(n) as defined in that section (not
-read here). Section 3 (pages 307–312) treats the cases
-n = 2, 3, 4, 5, 6, 8, 10, 12 in the coordinates (a, b): a Lehmer pair is
-written α, β = (√a ± √b)/2 with p = (α + β)², q = αβ ≠ 0, a = p and
-b = p − 4q; a Lucas pair is written α, β = (a ± √b)/2 with
+polynomial of (1.1)–(1.2), and P′(n) = P(n/(n, 3)) with P(n) the
+largest prime divisor of n (page 305). Section 3 (pages 307–312) treats
+the cases n = 2, 3, 4, 5, 6, 8, 10, 12 in the coordinates (a, b): a
+Lehmer pair is written α, β = (√a ± √b)/2 with p = (α + β)², q = αβ ≠ 0,
+a = p and b = p − 4q; a Lucas pair is written α, β = (a ± √b)/2 with
 m = α + β = √p, a = m and b = m² − 4q (page 307). Equivalent pairs
 (α_1/α_2 = β_1/β_2 = ±1, or in {±1, ±i} for Lehmer pairs) are defective
 together, and the restrictions (3.1)
@@ -168,10 +174,11 @@ directions; it consumes no statement of this paper.
 pages 299–301, the coordinates and restrictions (3.1)–(3.3) of pages
 307–308, the case analyses of pages 308–312 (read for the bold marks and
 the printed (a, b) forms, not audited as proofs) and Théorème 4.1 with
-both tables on pages 312–313 were read on the page images; Théorème 2.1
-was read as a statement on the text layer of page 306. Proposition 2.1,
-Corollaries 2.1–2.3 and Proposition 2.2 (pages 301–305) were not read
-beyond their headings, and no proof is verified.
+both tables on pages 312–313 were read on the page images, as were the
+statement of Théorème 2.1 (page 306) and the definition of P′(n) before
+it (page 305). Proposition 2.1, Corollaries 2.1–2.3 and Proposition 2.2
+(pages 301–305) were not read beyond their headings, and no proof is
+verified.
 
 ## Extracted result
 

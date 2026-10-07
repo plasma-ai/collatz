@@ -5,15 +5,16 @@ desc: |
   Evertse–Győry–Stewart–Tijdeman (1988): α_1 x + α_2 y = α_3 in S-units of a
   number field has at most two solutions outside finitely many S-equivalence
   classes (Theorem 1, ineffective), at most s + 1 outside explicitly
-  height-bounded classes, and an effective height ceiling on all solutions
-  once there are s + 2 (Theorems 2–3, Baker's method, s = |S|); §5 shows no
-  group-free bound exists in more than two unknowns. Read by the hop-ceiling
-  route and the est_uniform_count_check lead.
+  height-bounded classes, and, once there are s + 2, an effective height
+  ceiling on the solutions for an S-equivalent integral triple (Theorems 2–3,
+  Baker's method, s = |S|); §5 shows no group-free bound exists in more than
+  two unknowns. Read by the hop-ceiling route and the est_uniform_count_check
+  lead.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:57:39Z
-updated: 2026-10-07T08:24:44Z
+updated: 2026-10-07T19:27:54Z
 ---
 
 # Evertse–Győry–Stewart–Tijdeman (1988): S-unit equations in two unknowns
@@ -201,8 +202,9 @@ lead]] points to L611 for that attribution. Lemma 1 here is Theorem 1 of
 [[evertse_1984_sums_of_s_units/_index|the Evertse 1984 card]].
 
 Against the print, the readings match with three notes. The route's locator
-"Theorems 2 and 3, pp. 463 and 475" should be read with both statements on
-page 463; page 475 carries the proof of Theorem 3. The heights in Theorems
+"Theorems 2 and 3, pp. 463 and 475" carries its own caution, which the print
+confirms: both statements are on page 463, and page 475 carries the proof of
+Theorem 3. The heights in Theorems
 2–3 are the multiplicative h of (5), so for a rational S-unit 3^d the
 ceiling bounds 3^d itself, and s counts every place of S including the
 infinite ones, as the route's s = 3 for {∞, 2, 3} does. The carried statement

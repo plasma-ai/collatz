@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:21:55Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:42:05Z
 ---
 
 # Theorem 1: two-base digit count lower bound
@@ -52,5 +52,5 @@ In the corpus the theorem is transcribed and compared on
 [[../wiki/research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|L419's
 stewart_two_base_engine lead]], which records the alignment, localization
 and scale obligations that block a direct import into the coset-minimum
-problem; the doubly logarithmic rate is what every citing page prices. No
-claim consumes it.
+problem; most citing pages price its doubly logarithmic rate. No claim
+consumes it.

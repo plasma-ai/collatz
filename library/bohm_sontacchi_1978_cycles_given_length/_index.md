@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T14:08:18Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:22:33Z
 ---
 
 # Böhm–Sontacchi (1978): cycles of given length
@@ -96,7 +96,9 @@ Böhm–Sontacchi numerator rho, as in
 package]]; [[../wiki/theory/g0_cycles/L372_area1_shell/_index|L372's area-1
 shell]] uses the criterion in its necessary direction only, inline in its
 proof, and calls the pairs (rho(w), D(w)) of its gcd upper-bound door
-Böhm–Sontacchi pairs. [[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b/_index|The
+Böhm–Sontacchi pairs; its proof applies that direction to both twins
+x -> (3x ± 1)/2^e, while the print treats only the 3x + 1 map u, the
+3x − 1 sequence appearing on page 261 as motivation alone. [[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b/_index|The
 Lagarias 1990 lead]] records Lagarias's credit of his Theorem 2.1 to this
 note, and the
 [[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior-art

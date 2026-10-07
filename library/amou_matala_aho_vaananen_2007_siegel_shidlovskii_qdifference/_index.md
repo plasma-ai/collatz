@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-22T05:58:28Z
-updated: 2026-10-07T08:44:55Z
+updated: 2026-10-07T19:21:58Z
 ---
 
 # Amou–Matala-aho–Väänänen (2007): Siegel–Shidlovskii theory for q-difference equations
@@ -264,13 +264,14 @@ with
     (6.8)  |β_0 + β_1 Θ_1 + ⋯ + β_m Θ_m|_v > C / (H^{μκ/κ_v} · H^{D (log H)^{−1/2}})
 
 for every nonzero β̄ ∈ 𝕂^{m+1}, H = max{H(β̄), H_0}. The proof
-(pages 322–323) runs the product formula over a nonzero determinant
-entry at T' = τn and closes, in its words, "in the usual way"
-(page 323), citing [Mat, formulae (3.22)–(3.28)] for that final step;
-[Mat] is Matala-aho, Proc. Roy. Soc. Edinburgh Sect. A 132 (2002),
-639–659 (reference list, page 334), the paper the L527 leads call
-debt D3, not held by the corpus. The shape of (5.5) is the shape of
-(6.8).
+(pages 322–323) applies the product formula to the number
+G_{n,T'} = B_{n,T'}β_0 − ⟨β̂, Ā_{n,T'}⟩, which (6.4) makes nonzero for
+some T' ∈ [ϱ_1 n, ϱ_2 n], takes T' = τn, and closes, in its words,
+"in the usual way" (page 323), citing [Mat, formulae (3.22)–(3.28)] for
+that final step; [Mat] is Matala-aho, Proc. Roy. Soc. Edinburgh
+Sect. A 132 (2002), 639–659 (reference list, page 334), the paper the
+L527 leads call debt D3, not held by the corpus. The shape of (5.5) is
+the shape of (6.8).
 
 **Sections 7–10 (pages 323–332), located.** Section 7 (pages 323–325)
 solves (5.1) by the recurrences (7.1)–(7.2) and builds second-kind
@@ -338,8 +339,8 @@ What the print says about its window is the page-320 sentence and the
 three λ = −1 examples recorded above. The quoted words are not this
 print's: they are the page-49 sentence of
 [[vaananen_2009_arithmetic_properties_qseries/_index|Väänänen (2009)]],
-written there in the letter Q, and both consumers now cite that page
-and record that this print has no Remark 3.
+written there in the letter Q, and both consumers cite that page and
+record that this print has no Remark 3.
 The route's other use, "the window and threshold arithmetic" of the
 paper, is (5.2)–(5.4).
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/countable_family_exclusion_map/_index|The countable_family_exclusion_map route]]

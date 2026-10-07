@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:59:05Z
-updated: 2026-10-07T11:57:05Z
+updated: 2026-10-07T19:24:43Z
 ---
 
 # Lemma 4: the Padé determinant of consecutive approximant pairs
@@ -56,6 +56,7 @@ pair_rigidity_saturation route]] names the lemma within "Lemmas 4/6/8: the
 2-adic gap principle and Padé determinant", among the printed costumes of
 its cross-d rigidity engine in a survey-level novelty pass; the label names
 no lemma singly, and this card reads its "Padé determinant" as this lemma.
-It imports no statement. Cautions: the lemma is about approximants to
-√(1 − z) at the argument δ/w with w a power of 2; nothing in it concerns
-powers of 3.
+It imports no statement. Cautions: the lemma is a polynomial identity for
+approximants to √(1 − z), used at the argument δ/w with w = 2^{15} for
+Theorem 1 (and at Δ/w, w an odd power of N, for Theorem 5); nothing in it
+concerns powers of 3.

@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:28:02Z
 ---
 
 # On the fractional parts of lacunary sequences
@@ -40,7 +40,8 @@ separately checked results.
 
 The extracted [[dubickas_2006_fractional_parts_lacunary/theorem_1|Theorem 1]]
 allows any fixed additive shift and constructs a positive multiplier for
-which every fractional part stays in a prescribed initial interval. Unlike
+which every fractional part stays in the initial interval
+[0, min(r, 1 − 2(3r+6)^{−2})], fixed by the growth parameter r. Unlike
 the [[peres_schlag_2010_lacunary_sequences/_index|Peres–Schlag]]
 integer-frequency statement, its frequencies may be positive real numbers.
 This makes it relevant when a Collatz reformulation produces rational or

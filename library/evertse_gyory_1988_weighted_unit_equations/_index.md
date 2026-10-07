@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:15:07Z
-updated: 2026-10-07T07:09:56Z
+updated: 2026-10-07T19:28:20Z
 ---
 
 # Evertse–Győry (1988): numbers of solutions of weighted unit equations
@@ -80,8 +80,9 @@ Evertse–Győry 1985 [6], and for n = 1 the theorem is trivial. Theorem 2
 (page 331) extends the count to systems (3) of k weighted unit equations with
 C_2(n, Γ); Theorem 3 (page 331), under the section's standing assumption
 n ≥ 2, puts all solutions of (1) in the union of at most C_3(n, Γ)
-linear subspaces of K^n of dimension n − 1, and §4 (page 341) proves
-Theorems 1 and 3 equivalent and deduces Theorem 2. The new tool is
+linear subspaces of K^n of dimension n − 1, and §4 (pages 341–343) proves
+Theorems 1 and 3 equivalent, deduces Theorem 3 from Theorem 4 and Lemma 1,
+and deduces Theorem 2 from Theorem 1. The new tool is
 Theorem 4 (page 332), under the same assumption: for all but finitely many
 Γ-equivalence classes of coefficient tuples, all solutions of (1) lie in
 the union of fewer than 2^{(n+1)!} linear subspaces of K^n of dimension
@@ -89,17 +90,17 @@ n − 1, generalizing the two-unknown result of Evertse–Győry–Stewart–Tij
 [8] (at most two solutions outside finitely many classes); §3 (from
 page 335) proves it from Lemma 1 (page 336, finiteness of non-degenerate
 solutions of the unweighted equation x_1 + ... + x_n = 1 in Γ) and Lemma 2
-(page 337), and §4 deduces Theorem 1 from it. Remark 1 after Lemma 1
-attributes its number-field case to Evertse [2] and van der Poorten and
-Schlickewei [11] and the Appendix (page 353) derives the general finitely
-generated case from it through Theorem 6. Theorem 5 (page 333) is an n = 3
-application over S-unit groups with an explicit count outside finitely many
-classes; §2 (pages 333–335) treats function fields of characteristic 0, with
-Theorem 6 an explicit coefficient-independent subspace bound proved in §5
-(page 343) from Brownawell–Masser heights and a higher-dimensional gap
-principle. Page 332 remarks that Theorems 1–4 extend to K any subfield of C
-and Γ any subgroup of C* of finite rank, replacing Lemma 1 by Laurent's
-version.
+(page 337), and §4 deduces Theorem 1 from it through Theorem 3. Remark 1
+after Lemma 1 attributes its number-field case to Evertse [2] and van der
+Poorten and Schlickewei [11] and the Appendix (pages 353–354) derives the
+general finitely generated case from it through Theorem 6. Theorem 5
+(page 333) is an n = 3 application over S-unit groups with an explicit count
+outside finitely many classes; §2 (pages 333–335) treats function fields of
+characteristic 0, with Theorem 6 (page 334) an explicit coefficient-independent
+subspace bound proved in §5 (from page 343) from Brownawell–Masser heights
+and a higher-dimensional gap principle. Page 332 remarks that Theorems 1–4
+extend to K any subfield of C and Γ any subgroup of C* of finite rank,
+replacing Lemma 1 by Laurent's version.
 
 The corpus consumes Theorem 1 as a qualitative precursor, never as a number.
 [[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's uniform-count
@@ -149,7 +150,9 @@ finiteness itself to [2] and [11]. No discrepancy was found.
 
 **Read status: claims checked.** §0 and §1 through Theorem 4 (pages 329–332)
 were read clause by clause on the page images of the Numdam copy, and
-Lemma 1 with Remarks 1–2 (page 336) on the page image. The proofs (§§3–5 and
+Lemma 1 with Remarks 1–2 (page 336) on the page image; §4 (pages 341–343)
+was read for the route from Theorem 4 to Theorem 1 and for page 342's
+absorption of the coefficients, without verifying it. The proofs (§§3–5 and
 the Appendix) are not verified. Theorems 5 and 6 were read only through the
 introduction's description and their opening lines; they have no corpus
 consumer.

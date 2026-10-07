@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-14T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:36:47Z
 ---
 
 # morris_2011_mather_sets_jsr/maximal_growth_mather_interface
@@ -340,18 +340,25 @@ that each distance tends to zero, that \(z\in Z_{\mathcal A}\), or that
 
 The
 [[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|L47 exact-rate door's periodic-versus-aperiodic comparison]]
-is a prospective use of this structural interface. Its inspected excerpt,
-under “Periodic-vs-aperiodic comparison,” describes rational-slope periodic
-approximants and convergence of Perron data, then says that a comparison
-inequality between periodic roots and the aperiodic rate is unproved.
-Those are the excerpt's assertions, not findings established by this source
-reading. Only that bounded excerpt supplies consumer context here.
+is a prospective use of this structural interface. Under “Which operator is
+being measured” it records that L47's \(M_0,M_1\) act on an unbounded excess
+ladder, with a boundary-seeded count rather than an unrestricted operator
+norm, so they are not a compact family in a fixed \(M_d(\mathbb C)\). Under
+“Remaining comparison questions” it says that consuming the Perron data of
+periodic slope approximants or finite ladder truncations needs a comparison
+that specifies the truncation, initial state, boundary loss and order of
+limits, and that no such comparison follows from the entropy calculation
+alone. Its
+[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/mather_language_lift|language-lift sketch]]
+applies Theorem 2.1 to a constructed finite-memory family at author standing.
+Those are the door's assertions, not findings established by this source
+reading. Only those two passages supply consumer context here.
 
 | Interface item | What the source requires or supplies | What the inspected consumer excerpt supplies | Missing identification or implication |
 | --- | --- | --- | --- |
-| Matrix family | A compact family in a fixed \(M_d(\mathbb C)\); compact metric index set with a continuous surjection onto it. | Periodic-approximant and rate terminology. | Identify the family, dimension, indexing and compactness. No concrete matrices are substituted here. |
-| Products and admissible sequences | Full one-sided shift; \(A_{x_n}\cdots A_{x_1}\). | Continued-fraction periodic approximants. | Identify the words and product order; justify any proposed passage from a constrained family of words to this full-shift interface. |
-| Growth quantities | Joint spectral radius, integrated logarithmic norm growth, pointwise root growth, and the particular normalized spectral-radius limsup in (3). | Perron data, periodic roots and an aperiodic rate. | Establish agreement of objects and normalization before comparing values. |
+| Matrix family | A compact family in a fixed \(M_d(\mathbb C)\); compact metric index set with a continuous surjection onto it. | Operators \(M_0,M_1\) on an unbounded excess ladder, and finite truncations of it. | Identify the family, dimension, indexing and compactness. No concrete matrices are substituted here. |
+| Products and admissible sequences | Full one-sided shift; \(A_{x_n}\cdots A_{x_1}\). | Periodic slope approximants. | Identify the words and product order; justify any proposed passage from a constrained family of words to this full-shift interface. |
+| Growth quantities | Joint spectral radius, integrated logarithmic norm growth, pointwise root growth, and the particular normalized spectral-radius limsup in (3). | Perron data of approximants and the boundary-seeded aperiodic rate. | Establish agreement of objects and normalization before comparing values. |
 | Periodic products | No periodic-attainment conclusion appears in Theorem 2.1, Proposition 2.2 or Theorem 2.3. | Periodic approximation is the posed comparison. | A maximizing measure or nonempty Mather set does not supply a named maximizing periodic product in these statements. The periodic-versus-aperiodic bridge remains open. |
 | Maximizing measures | Invariant Borel probability measures; the variational criterion or Theorem 2.3(2). | No measure or support identification. | Supply the relevant measure and establish its invariance and maximizing criterion. |
 | A particular aperiodic sequence | Mather-set membership gives (4); recurrence is additionally required for (3); weak extremality is the premise of (5). | An aperiodic rate, without these source hypotheses. | Identify the sequence and prove the hypothesis needed for the chosen clause. Existence of an ergodic maximizer or an almost-everywhere growth statement does not identify that sequence. |

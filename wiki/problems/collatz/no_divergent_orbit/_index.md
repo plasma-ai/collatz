@@ -3,7 +3,7 @@ name: problems/collatz/no_divergent_orbit
 title: "No divergent orbit of the 3x+1 map"
 desc: |
   No positive integer has a shortcut-map orbit tending to infinity. Open; no
-  published result settles it, the density results are partial claims on the
+  published result settles it, the partial results are claims on the
   conjecture, and L529 with the horns L527 and L528 is the project's shell.
 tags:
 - collatz
@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-07T02:27:27Z
+updated: 2026-10-07T19:45:44Z
 ---
 
 # No divergent orbit of the 3x+1 map
@@ -28,22 +28,29 @@ either enters a cycle or diverges, and the only cycle is to be {1, 2}.
 
 **Standing.** Open. No claim page is recorded, so the frontmatter carries
 the provisional values `status: open`, `claim: none`. No published result
-settles the problem or any infinite family of its instances; the stopping-time
-and density results of Terras 1976, Everett 1977, Krasikov–Lagarias 2003, Tao
-2019 and Mazur 2026 bound how many starts could diverge, in density, and are
-recorded as partial claims on
-[[problems/collatz/collatz_conjecture/_index|the conjecture]], since each
-excludes cycles and divergence together for the starts it covers. The
-stochastic models of Lagarias–Weiss and Kontorovich–Lagarias predict that no
-orbit diverges, a heuristic and not a claim.
+settles the problem. The stopping-time, density and counting results of
+Terras 1976, Everett 1977, Krasikov–Lagarias 2003, Tao 2019 and Mazur 2026
+are recorded as partial claims on
+[[problems/collatz/collatz_conjecture/_index|the conjecture]]. Only the
+counts of starts that reach 1 exclude divergence for the starts they cover:
+at least x^{0.84} starts up to x by Krasikov–Lagarias, a set of density zero,
+and a positive lower natural density c by Mazur, so the divergent starts have
+upper natural density at most 1 − c. Terras's and Everett's iterate below the
+start and Tao's orbit minimum below a slowly growing threshold are properties
+a divergent orbit can have, so those theorems bound no set of divergent
+starts; Tao's Remark 1.4 (p. 3) expects an unbounded orbit to be met by a
+positive density of starts. The stochastic models of Lagarias–Weiss and
+Kontorovich–Lagarias predict that no orbit diverges, a heuristic and not a
+claim.
 
 ## Project claims and leads
 
 [[theory/spine_potential/L529_no_divergent_orbit/_index|L529, the project's
 kill shell for this problem, open: no positive T-orbit tends to infinity, the
-divergence notion the spine shells share]], equivalent by
-[[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] to the
-conjunction of the two horns,
+divergence notion the spine shells share]], equivalent, through the
+kernel-proved partition of divergence into the two horns
+(`Collatz.L527.h1_iff_not_h2`), to their conjunction, the form in which
+[[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] uses it:
 [[theory/spine_potential/L527_g1_tower_kill/_index|L527, the tower horn: no
 divergent orbit has its checkpoint depths tending to infinity along
 present-dominated times]] and
@@ -62,7 +69,7 @@ approaches and obstructions, and the research areas
 [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|Krasikov–Lagarias
 2003]], [[../library/tao_2019_almost_all_orbits/_index|Tao 2019]] and
 [[../library/mazur_2026_positive_density_log_time/_index|Mazur 2026]] are the
-density results; [[../library/lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss
+partial results; [[../library/lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss
 1992]] and
 [[../library/kontorovich_lagarias_2009_stochastic_models/_index|Kontorovich–Lagarias
 2009]] are the stochastic models, collected on

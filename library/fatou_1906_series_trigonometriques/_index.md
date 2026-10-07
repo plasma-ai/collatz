@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T15:23:06Z
-updated: 2026-10-07T11:06:59Z
+updated: 2026-10-07T19:30:14Z
 ---
 
 # Fatou (1906): Séries trigonométriques et séries de Taylor
@@ -70,7 +70,8 @@ B integer polynomials without common divisor, AA_1 + BB_1 = N ≠ 0 shows
 that N/B, written ν/(α + βz + ⋯ + λz^q) with (α, β, …, λ, ν) coprime as
 a set, also has an integer expansion (display (7)), and a congruence
 argument shows that a prime dividing α would divide β, γ, …, λ as well;
-hence α = ±1, "B(z) est égal à un facteur constant près à:
+hence α is a unit (printed "égal à l'unité", the sign not tracked), and
+"B(z) est égal à un facteur constant près à:
 1 + βz + γz² + … + λz^q où β, γ, …, λ sont des entiers" (page 370). Only
 then does the radius hypothesis enter: λ = ±1, all zeros of B have
 modulus one, and by Kronecker's theorem B is a product of cyclotomic
@@ -95,8 +96,8 @@ does not consume it. The
 [[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior_art_positioning
 door]] and the
 [[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b/_index|lagarias_1990_cor21b
-lead]] name the step as the front half of the argument whose novelty the
-door fences.
+lead]] name the step, with the mod-2 companion-matrix pigeonhole, as the
+front half of the argument whose novelty the door fences.
 
 **Read status: claims checked.** The passage of pages 368–371 — the
 italic proposition, the determination of the rational fractions with

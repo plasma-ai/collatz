@@ -5,14 +5,14 @@ desc: |
   Beukers (1981): x² − D = 2^n through Padé approximants to √2 and gap
   principles -- Theorem 1's |x/p^{1/2} − 1| > 2^{−43.5} p^{−0.9} for odd
   powers p of 2, the Browkin–Schinzel conjecture (Theorem 2), at most four
-  solutions for D > 0 (Theorems 3–4). Lemmas 4, 6 and 8 are the Padé
+  solutions for odd D > 0 (Theorems 3–4). Lemmas 4, 6 and 8 are the Padé
   determinant and the two gap principles that the pair_rigidity_saturation
   route names as one printed costume of its engine; nothing is imported.
 tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-09T17:59:05Z
-updated: 2026-10-07T10:57:26Z
+updated: 2026-10-07T19:24:43Z
 ---
 
 # Beukers (1981): the generalized Ramanujan–Nagell equation I
@@ -72,18 +72,18 @@ The paper studies x² − D = 2^n (D ∈ Z) in positive integers x, n
 has the five solutions (x, n) = (1, 3), (3, 4), (5, 5), (11, 7), (181, 15);
 Apéry showed that for D < 0, D ≠ −7, there are at most two solutions, and
 Browkin and Schinzel conjectured that there are two if and only if D = −23
-or D = 1 − 2^k for some k > 3; Theorem 2 proves this conjecture. For D > 0
-Theorem 4 gives at most four solutions, infinitely many D admit exactly
-four, and Theorem 3 classifies the D < 10^{12} with three or four. Theorems
-2–4 depend on Corollary 1 of Theorem 1, n < 435 + 10 log|D|/log 2 for any
-solution, which makes each equation solvable in finitely many steps, and
-Theorem 1 is a lower bound for the approximation of √2 by rationals with
-power-of-two denominators, proved by an adaptation of Siegel's
-hypergeometric method, the method Baker refined for ∛2. Theorem 5 (§7)
-is an analog for other integers; the appendix (§8, pages 408–409)
-tabulates all odd D with |D| < 1000 and two or more solutions (Table I),
-powers of two and the nearest odd squares (Table II), and the binary
-expansion of √2 (Table III).
+or D = 1 − 2^k for some k > 3; Theorem 2 proves this conjecture for odd D.
+For odd D > 0 Theorem 4 gives at most four solutions, infinitely many D
+admit exactly four, and Theorem 3 classifies the D < 10^{12} with three or
+four. Theorems 2–4 depend on Corollary 1 of Theorem 1,
+n < 435 + 10 log|D|/log 2 for any solution, which makes each equation
+solvable in finitely many steps, and Theorem 1 is a lower bound for the
+approximation of √2 by rationals with power-of-two denominators, proved
+by an adaptation of Siegel's hypergeometric method, the method Baker
+refined for ∛2. Theorem 5 (§7) is an analog for other integers; the
+appendix (§8, pages 408–409) tabulates all odd D with |D| < 1000 and two
+or more solutions (Table I), powers of two and the nearest odd squares
+(Table II), and the binary expansion of √2 (Table III).
 
 §1 (pages 390–392) sets up the hypergeometric function
 F(a, β, γ, z) = 1 + (aβ/(1·γ)) z + (a(a + 1)β(β + 1)/(1·2·γ(γ + 1))) z² + ...

@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T06:56:10Z
+updated: 2026-10-07T19:38:08Z
 ---
 
 # Morse–Hedlund (1938): Symbolic dynamics
@@ -137,20 +137,22 @@ the sequel's page 2 says it solves) and the bibliography (pages
 **Hooks.** All consumers are research pages, and all consume Theorem 7.4
 at μ = 2, p(n) ≥ n + 1 for an aperiodic binary word.
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/mechanism_reach_ceiling/_index|mechanism_reach_ceiling]]
-uses "Morse-Hedlund gives p_w(K) ≥ K + 1 ≥ 2 for an aperiodic word" as
-the lower edge of its firing window, and its evidence scripts
+uses Morse–Hedlund's p_w(K) ≥ K + 1 ≥ 2 for an aperiodic word as the
+lower edge of its firing window, and its evidence scripts
 `main.py` and `firing_window.py` check the inequality on a Sturmian
 word and its failure on a periodic control;
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/complexity_amplification_floor/_index|complexity_amplification_floor]]
-states the bridge "by Morse–Hedlund, complexity < n+1 at any n forces
-the stream eventually periodic", the contrapositive of Theorem 7.4 in
+states the bridge that, by Morse–Hedlund, "complexity < n+1 at any n
+forces the stream eventually periodic", the contrapositive of Theorem 7.4 in
 its one-sided, eventually-periodic form;
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/collision_firing_boundary/_index|collision_firing_boundary]]
 names "Morse–Hedlund/rotation-word complexity" as classical contact.
-The sequel's Theorems 3.5–3.7 invoke this theorem for cell-chains
+The sequel's Theorems 3.5–3.7 invoke § 7 for cell-chains, Lemma 7.2's
+bound below the period for the periodic series of Theorem 3.5 and
+Theorem 7.4's bound for non-periodic ones
 ([[morse_hedlund_1940_sturmian_trajectories/theorem_3_7|Theorem 3.7 there]]),
-and Greenfeld–Moreira–Zelmanov cite it as their [20] for "either
-bounded or at least linear (p(n) ≥ n + 1)" on
+and Greenfeld–Moreira–Zelmanov cite it as their [20] for a complexity
+function being either bounded or at least n + 1, as recorded on
 [[greenfeld_moreira_zelmanov_2024/_index|their card]]. The
 textbook form for one-sided words is Theorem 1.3.13 of Lothaire's
 chapter 1, cited and held, unread, on

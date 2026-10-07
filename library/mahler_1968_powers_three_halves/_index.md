@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:34:17Z
 ---
 
 # Mahler (1968): An unsolved problem on the powers of 3/2
@@ -107,9 +107,13 @@ The existing catalog also associates this holding with
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|L528's shallow-hover import-only fence]]
 and, prospectively, with
 [[../wiki/theory/spine_potential/L62_t_gauge_capstone/_index|L62's positional and mixed 2-adic/3-adic design space]].
-Those consumer associations have not been checked against their pages
-here. The earlier source record attributes secondary reading to
+The L528 door names Mahler's Z-number problem only in that no-export fence
+and cites no statement of this paper; L62's card lists positional and
+mixed 2-adic/3-adic potentials as open design space without citing this
+paper. The earlier source record attributes secondary reading to
 [[flatto_lagarias_pollington_1995_fractional_parts/_index|Flatto–Lagarias–Pollington]]
-and AFS, and mentions the held `zudilin_2007_three_halves_power_bound.pdf`.
+and [[akiyama_frougny_sakarovitch_2008/_index|Akiyama–Frougny–Sakarovitch]],
+and mentions the held
+[[zudilin_2007_three_halves_power_bound/_index|Zudilin (2007)]] paper.
 These retained catalog associations establish no additional statement
 coverage or mathematical composition.

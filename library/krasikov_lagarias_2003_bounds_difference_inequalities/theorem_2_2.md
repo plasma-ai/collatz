@@ -10,7 +10,7 @@ tags: []
 sources:
 - I. Krasikov and J. C. Lagarias, Bounds for the 3x+1 Problem using Difference Inequalities, arXiv:math/0205002v1 (30 April 2002), Theorem 2.2, pp. 3-5.
 created: 2026-09-11T00:00:00Z
-updated: 2026-10-07T06:54:40Z
+updated: 2026-10-07T19:32:55Z
 ---
 
 # Theorem 2.2: exponential bounds from a feasible linear program
@@ -170,7 +170,8 @@ settles it in this extraction. Page 5 also labels the LP constraints
 The page-5 discussion imposes no lower bounds on auxiliary variables.
 It asserts that a feasible solution can keep its principal variables
 and take auxiliary variables equal to the minima (2.15), all at least
-1. It also asserts that an optimum can be normalized to
+1. It also asserts that a feasible solution can be rescaled to
+`min{c_k^m} = 1` while decreasing `C_max`, so that any optimum has
 `min{c_k^m} = 1`. These are source assertions about the named program,
 not additional author proofs or requirements that the input solution
 already be optimal or have auxiliary variables at their maxima.

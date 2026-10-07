@@ -6,13 +6,13 @@ desc: |
   every residue class a mod p^n with p not dividing a and n >= 1 is a
   sufficient set (every orbit meets an orbit from the class), of density
   p^{-n}; the closing remark announces 1 mod 4 and a density-zero set
-  without proof. JSTOR's PDF held, claims checked; Chamberland's "a a
-  primitive root" and Lagarias's "modulo p" differ from the print.
+  without proof. JSTOR's PDF held, claims checked; Chamberland (a primitive
+  modulo p^2) and Lagarias (2 primitive modulo p) differ from the print.
 tags: []
 sources: []
 license: unstated
 created: 2026-09-09T14:08:18Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:30:59Z
 ---
 
 # Korec–Znám (1987): sufficient residue classes

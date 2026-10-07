@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:03:29Z
-updated: 2026-10-07T07:36:37Z
+updated: 2026-10-07T19:40:59Z
 ---
 
 # Lemma 3.1: LBH implies the 3x+1 conjecture
@@ -52,5 +52,6 @@ relies on the same implication when it says LBH implies its target and
 hence L527. Cautions: the lemma covers both horns (no divergent
 trajectory and no non-trivial cycle) at once, since it excludes every
 trajectory missing 1; and it uses LBH at the trajectory minimum with
-arbitrarily large j, so a version of LBH restricted to bounded j or to
-I_0 alone would not suffice as printed.
+arbitrarily large j, so a version of LBH restricted to bounded j would
+not suffice as printed (the I_0 form, Hypothesis 2.2, is equivalent to
+Hypothesis 2.3 with the same C, page 10).

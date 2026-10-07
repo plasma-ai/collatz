@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:19:52Z
 ---
 
 # Theorem 1.1: the rational 3x+1 semigroup
@@ -37,5 +37,6 @@ reciprocal definitions are on p. 2 of the
 [May 2005 version](https://arxiv.org/pdf/math/0411140v2).
 The proof in Section 4 (beginning on p. 13) develops the weak and wild
 formulations together by induction, using the lemmas of Sections 2–3 and
-finite base-case checks. Those checks are not independently executed here. The reusable conclusion is the exact semigroup description. A proposed
+finite base-case checks. Those checks are not independently executed here.
+The reusable conclusion is the exact semigroup description. A proposed
 orbit-level consequence must provide its own compatibility argument.

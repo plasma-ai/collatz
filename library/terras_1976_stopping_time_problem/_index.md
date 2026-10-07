@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:43:11Z
 ---
 
 # Terras (1976): A stopping time problem on the positive integers
@@ -92,17 +92,18 @@ Korec-type statistics from its axioms Ax1-Ax3 alone]], citing the classical
 theorems as comparison only -- deliberately weaker constants, nothing consumed
 from this text -- and [[../wiki/theory/g2_divergence/bx/L71_counting_grade_nogo/_index|L71
 proves the Terras/Everett/Korec-grade counting inputs, as axiomatized, cannot
-make the bad set null in any density notion]]. Frame-grade and unattributed on
-the spine: [[../wiki/theory/spine_potential/L93_entry_sequence_realizer/_index|L93's stage-1
+make the model-internal bad set null in any density notion]]. Frame-grade and
+unattributed on the spine: [[../wiki/theory/spine_potential/L93_entry_sequence_realizer/_index|L93's stage-1
 correspondence -- every valuation word is exactly one odd residue class]] and
 [[../wiki/theory/spine_potential/L37_vt_transition_structure/_index|L37's transition-class
 densities tiling the odds]] restate this paper's word/residue machinery in
-valuation-word vocabulary, never naming Terras. The coefficient stopping time is
-housed at [[../wiki/theory/models_computation/L22_sigma_chi_agreement/_index|L22's sigma-chi
+valuation-word vocabulary without citing this paper. The coefficient stopping
+time is housed at [[../wiki/theory/models_computation/L22_sigma_chi_agreement/_index|L22's sigma-chi
 agreement claim]]. Prospective:
 [[../wiki/research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|the
-terras_run_start_source lead names this primary text the decisive read for
-L135's Part B run-start rider -- the coding theorem at the all-ones word]] and
+terras_run_start_source lead pins the coding statement to this primary text for
+L135's Part B run-start rider -- the coding theorem at the all-ones word, whose
+printed specialization was not located]] and
 [[../wiki/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/ccchallenge_pipeline/_index|L83's
 ccchallenge_pipeline lead cites the held scan in its source row]] -- open
 leads, nothing yet consumed at warranted grade.

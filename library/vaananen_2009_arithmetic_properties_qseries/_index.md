@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-17T15:02:42Z
-updated: 2026-10-07T11:43:15Z
+updated: 2026-10-07T19:44:52Z
 ---
 
 # Väänänen (2009): on arithmetic properties of q-series
@@ -86,12 +86,18 @@ and
 quote these words as the field's named open problem; they were once
 attributed to an "AMV Remark 3", which the held
 [[amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference/_index|AMV]]
-print does not contain, and both pages now cite this page 49. The
-sentence was read on the page image of the held copy; no theorem is
-consumed through it.
+print does not contain, and both pages cite this page 49. The
+survey has a Remark 3 of its own: among the remarks on page 52 that
+follow its statement of the [AMV] result (Theorem 3, page 51), item 3)
+says that the condition −Λ < λ ≤ −1 corresponds to the condition
+"Q is nearly an integer" of the rational case and that removing it would
+be an important improvement. That remark is the survey's, not the AMV
+print's. The page 49 sentence and the page 52 remark were read on the
+page images of the held copy; no theorem is consumed through them.
 
 **Read status: unread.** No theorem of the survey is consumed, so none has
-been checked against the text. The two page 49 sentences and the three
-reference entries above were read on the page images of the held copy for
-this card (the OCR layer garbles the [VW1] label); that is a bibliographic
-check and a check of a quoted remark, not statement coverage.
+been checked against the text. The two page 49 sentences, the page 52
+remark and the four reference entries above ([VW1], [VW2], [KSV] and
+[AMV]) were read on the page images of the held copy for this card (the
+OCR layer garbles the [VW1] label); that is a bibliographic check and a
+check of quoted remarks, not statement coverage.

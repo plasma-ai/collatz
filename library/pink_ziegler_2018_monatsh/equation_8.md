@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:41:51Z
 ---
 
 # Display (8): ν_p(log_p ξ) = ν_p(ξ − 1) for |ξ − 1|_p < p^{−1/(p−1)}
@@ -54,9 +54,10 @@ The proviso is part of the statement: for p = 2 it reads |ξ − 1|_2 < 1/2,
 that is ν_2(ξ − 1) ≥ 2, and at ν_2(ξ − 1) = 1 the print gives only
 ν_2(log_2 ξ) ≥ 1. In the corpus,
 [[../wiki/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|the
-dlog_linear_forms_trichotomy route]] cites "their eq. (8)" as "the
-published log isometry ν_p(log_p ξ) = ν_p(ξ − 1) making the cap literally
-a pole-repulsion radius", without the proviso, beside
+dlog_linear_forms_trichotomy route]] cites the preprint display (8) as the
+log isometry ν_p(log_p ξ) = ν_p(ξ − 1) for |ξ − 1|_p < p^{−1/(p−1)},
+"making the cap literally a pole-repulsion radius", with the proviso and
+this page's p = 2 caution, beside
 [[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591]]'s
-Bugeaud–Laurent leg; the route's reading is at tier 0 and no claim
-consumes the display.
+Bugeaud–Laurent leg; the route is a research page and no claim consumes
+the display.

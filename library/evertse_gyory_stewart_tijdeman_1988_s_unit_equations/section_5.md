@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:57:39Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:27:54Z
 ---
 
 # §5: an S-unit equation in more than two unknowns with many solutions
@@ -47,14 +47,16 @@ proper linear subspaces of K^n.
 
 **Read status: claims checked; construction read, not verified.** Page
 464 and §5 (page 476) were read on the page images. The construction: by
-Theorem 3 of the Erdős–Stewart–Tijdeman paper, held on
-[[erdos_stewart_tijdeman_1988_many_solutions/theorem_4|that card's
-Theorem 4 page]], for s large there are a set W of s − 1 prime numbers and a
-positive integer c such that x_1 − x_2 = c has at least
-exp((4 + o(1))(s/log s)^{1/2}) solutions in positive integers with all prime
-factors from W; S consists of the infinite place and the places of W; primes
-q_1 < q_2 < ... are chosen larger than every prime of W and than c + n − 3,
-with q_{i+1} > q_i + c + n − 3; for each j the S-unit equation
+Theorem 3 of the Erdős–Stewart–Tijdeman paper (reference [2], printed
+"to appear"; Theorem 3 sits on page 49 of the print held on
+[[erdos_stewart_tijdeman_1988_many_solutions/_index|that card]], whose
+extracted Theorem 4 page carries a different count), for s large there are
+a set W of s − 1 prime numbers and a positive integer c such that
+x_1 − x_2 = c has at least exp((4 + o(1))(s/log s)^{1/2}) solutions in
+positive integers with all prime factors from W; S consists of the infinite
+place and the places of W; primes q_1 < q_2 < ... are chosen larger than
+every prime of W and than c + n − 3, with q_{i+1} > q_i + c + n − 3; for
+each j the S-unit equation
 x_1 − x_2 + q_j x_3 + x_4 + ... + x_n = c + q_j + n − 3 has at least that
 many solutions (x_3 = ... = x_n = 1), at most 2n of them degenerate; and the
 tuples (1, −1, q_k, 1, ..., 1, c + q_k + n − 3) are pairwise S-inequivalent

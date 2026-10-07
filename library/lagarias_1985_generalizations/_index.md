@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:33:06Z
 ---
 
 # The 3x+1 Problem and Its Generalizations
@@ -52,10 +52,9 @@ setup, the extension of T to Z_2, the parity variables, Q_∞ in (2.33),
 Theorem L and the Third form of the 3x+1 Conjecture (pages 16–17); Q_2, the
 Periodicity Conjecture and the two consequences stated with it (page 18).
 No proof was verified: Theorem E's proof sketch and Theorem L's proof were
-looked at only to see what they rest on. Before this reading, only the
-revised HTML text had been inspected for orientation. There are no
-extracted result pages; the paragraphs below are the card's record of the
-checked statements.
+looked at only to see what they rest on. The revised HTML text was
+consulted for orientation only. There are no extracted result pages; the
+paragraphs below are the card's record of the checked statements.
 
 **Shape of the survey.** Twenty-one printed pages: an introduction with the
 problem's history (pages 3–4); Section 2 on the 3x+1 problem itself, in
@@ -140,8 +139,8 @@ statement covers negative integers as well. The route calls this row
 published at survey level; the print supplies the statement without a
 proof.
 [[lopez_stoll_2021_divergent_rational_orbits/_index|The López–Stoll card]]
-points here for (2.31) without asserting extraction; this card now checks
-the statement and extracts no separate page.
+points here for (2.31) without asserting extraction; this card checks the
+statement and extracts no separate page.
 
 **Theorem L and the 2-adic form (pages 16–17).** Section 2.8 sets up the
 2-adic integers Z_2 (digits, congruences mod 2^k, the valuation, the discs
@@ -174,7 +173,7 @@ odd denominators, a subset of Z_2 described as exactly the 2-adic integers
 whose expansion is finite or eventually periodic. The survey states an
 equivalence between the Finite Cycles Conjecture and an inclusion
 Q_∞(Z) ⊆ (1/M)Z for some odd M (not checked here), then poses,
-"as a hypothesis for further work" (page 18), the Periodicity Conjecture
+"[a]s a hypothesis for further work" (page 18), the Periodicity Conjecture
 Q_∞(Q_2) = Q_2, with the worked values Q_∞(10) = −26/3,
 Q_∞(−26/3) = −54 and Q_∞(−54) = −82/7. Two further sentences state,
 without proof, that an integer with a divergent trajectory cannot have an
@@ -190,9 +189,8 @@ Bernstein–Lagarias conjugacy; its inverse, recorded as display (1.5) on
 as Φ^{-1}(x) = Σ (T^i(x) mod 2) 2^i, is Q_∞ by (2.33), so the
 transcription is the print's equality; the route then singles out the
 inclusion Q_∞(Q_2) ⊆ Q_2 (no rational has an aperiodic parity vector) as
-the open one and says the conjecture's truth excludes all divergent
-trajectories, whereas the print does not separate the two inclusions and
-states the consequence for integer trajectories only.
+the open one, a separation the print does not make, and states the
+consequence for integer trajectories, as the print does.
 [[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|The L172 prior_art_positioning door]]
 names the conjecture as context.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/_index|The L527 eventually_periodic_tif lead's classical-contact embargo]]

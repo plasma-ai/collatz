@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T07:44:08Z
+updated: 2026-10-07T19:35:41Z
 ---
 
 # Theorem 2.1.13: Sturmian, balanced aperiodic, irrational mechanical
@@ -36,7 +36,8 @@ mechanical word* with *slope* α and *intercept* ρ; if ρ − ρ′ is an
 integer the words coincide, so one may assume 0 ≤ ρ < 1 or 0 < ρ ≤ 1
 (page 47). A word is *irrational mechanical* (respectively *rational
 mechanical*) if it is s_{α,ρ} or s′_{α,ρ} for an irrational
-(rational) α (page 48).
+(rational) α (page 48, whose sentence names the two cases in crossed
+order, an evident misprint).
 
 **Theorem 2.1.13** (page 51). Let s be an infinite word. The following
 are equivalent:

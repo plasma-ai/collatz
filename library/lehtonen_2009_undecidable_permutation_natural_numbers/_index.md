@@ -5,15 +5,15 @@ desc: |
   Lehtonen, RP 2009, LNCS 5797, 120–126, held as a PDF assembled from page
   captures of the publisher's chapter (term reserved). Theorem 1: recursive
   sets A_1, ..., A_5 partitioning N make f(n) = n/2 − 1/2, n/2, n/2 + 1/2,
-  2n, 2n + 1 on A_1, ..., A_5 a permutation for which "does n lie on a finite
-  cycle" is undecidable, by a binary coding of Turing machine computations
-  run upward by f and downward by its inverse; posed after Collatz's 1932
-  permutation. Claims checked; proof not verified.
+  2n, 2n + 1 on A_1, ..., A_5 a permutation for which it is undecidable
+  whether a given n lies on a finite cycle, by a binary coding of Turing
+  machine computations run upward by f and downward by its inverse; posed
+  after Collatz's 1932 permutation. Claims checked; proof not verified.
 tags: []
 sources: []
 license: reserved
 created: 2026-10-07T02:02:46Z
-updated: 2026-10-07T12:40:50Z
+updated: 2026-10-07T19:34:40Z
 ---
 
 # Lehtonen (2009): an undecidable permutation of the natural numbers
@@ -89,8 +89,9 @@ recursive permutation of the stated five-piece form, and for the code n of a
 machine with its initial description, the orbit of n returns to n iff the
 machine halts on that description, so Problem 2 for this f decides the halting
 problem. Section 6 asks how few affine pieces still allow an undecidable
-general cycle-structure problem and expects such an analysis to bear on the
-decidability of iterative permutation problems like Collatz's original one.
+general cycle-structure problem and suggests such an analysis may help in
+analysing the decidability of iterative permutation problems like Collatz's
+original one.
 
 **Read status: claims checked; proof not verified.** Problems 1 and 2,
 Theorem 1, the coding (Definition 1), the sets S_A, S_D, S_H and Algorithm 1

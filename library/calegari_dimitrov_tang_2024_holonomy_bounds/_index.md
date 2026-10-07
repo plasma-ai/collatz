@@ -3,13 +3,13 @@ name: calegari_dimitrov_tang_2024_holonomy_bounds
 title: "Calegari–Dimitrov–Tang (2024): The linear independence of 1, zeta(2), and L(2, chi_-3)"
 desc: |
   Calegari-Dimitrov-Tang (2024): the full holonomy-bounds development
-  (irrationality of L(2, chi_-3)) whose effective irrationality machinery the
-  2025 survey trails.
+  (irrationality of L(2, chi_-3)) whose holonomy bounds the 2025 paper
+  recalls and quantifies into effective measures.
 tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:24:19Z
 ---
 
 # Calegari–Dimitrov–Tang (2024): The linear independence of 1, zeta(2), and L(2, chi_-3)
@@ -32,8 +32,9 @@ CDT 2024, physical pages 1–12; Theorem C and unexamined navigation pointers.
 Frank Calegari, Vesselin Dimitrov, and Yunqing Tang, *The linear
 independence of 1, zeta(2), and L(2, chi_-3)*, arXiv:2408.15403v2
 (2024; 218 pp.). The full development of the arithmetic holonomy
-bounds program — the installment whose machinery the held 2025 survey
-(calegari_dimitrov_tang_2025_holonomy_bounds.pdf) trails — proving
+bounds program — the installment the held 2025 paper
+(calegari_dimitrov_tang_2025_holonomy_bounds.pdf) cites as its reference
+[34] and whose holonomy bounds it recalls and quantifies — proving
 linear independence over Q of 1, zeta(2), and L(2, chi_-3) via
 holonomy bounds for spaces of power series. Consumed as a named
 candidate:
@@ -41,10 +42,12 @@ candidate:
 sources_and_sharpening ledger names this arXiv id in the same
 holonomy-program row as the held 2025 survey and charges this card
 with the re-check of the full development for a named measure -- this
-holding is that full development]]; any effective mu < 14.3 for the
-(ln 2, ln 3) plane extracted from this machinery propagates
+holding is that full development]]; an effective measure (mu, kappa, q0)
+for the (ln 2, ln 3) plane extracted from this machinery would lower
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328's u=1 kill
-threshold]] below 2^295.
+threshold]] below 2^295 only where it improves on (14.3, 360, 1) in L328's
+depth-reduction formula; mu < 14.3 alone does not decide this, since kappa
+and q0 enter the threshold too.
 
 Read status: unread — no theorem of this development is consumed; the
 corpus consumes the paper only as a named candidate source on L328's

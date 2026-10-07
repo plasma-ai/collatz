@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:25:16Z
 ---
 
 # Bugeaud–Yao (2017): Hankel determinants, Pade approximations, and irrationality exponents for p-adic numbers
@@ -34,8 +34,8 @@ license statement, and no publisher edition is held; the term is unstated.
 
 Yann Bugeaud and Jia-Yan Yao, *Hankel determinants, Pade approximations, and
 irrationality exponents for p-adic numbers*, Ann. Mat. Pura Appl. 196 (2017)
-929-946 (author manuscript; the published version is a distinct file with a
-different digest and is NOT this holding). Theorem 3.1 gives transcendence
+929-946 (author manuscript; the published version is a distinct edition and
+is NOT this holding). Theorem 3.1 gives transcendence
 for values f(b) of integer-coefficient power series f satisfying a
 Mahler-type functional equation f(z) = A/B + (C/D) f(z^d) with A, B, C, D
 in Z[z] and d >= 2, at p-adic arguments b = p^w with B, C and D
@@ -73,19 +73,23 @@ Tian-qin AND Xu Guang-shan,
 Adv. Math. (China); a DISTINCT Wang solo paper, Acta Math. Sin. Engl.
 Ser. 22 (2006) 187-194, Zbl 1110.11022, DOI 10.1007/s10114-005-0534-4,
 is held, its Theorem 1 is also stated in full in Bundschuh's signed zbMATH
-review, and its first-order case supplies an independent statement-level
-discharge of the same transcendence leg — two distinct papers, with
-separate reading records and neither proof verified here).
+review, and its first-order case is proposed as an independent
+statement-level cover of the same transcendence leg — two distinct papers,
+with separate reading records and neither proof verified here).
 The WX06 primary text — Wang Tian-qin and Xu
 Guang-shan, *p-adic transcendence measures for the values of functions
 satisfying algebraic functional equation of Mahler type*, Adv. Math.
 (China) 35 (2006), no. 4, 463-475 (issue-internal pages 81-93; written in
 English); Zbl 1482.11142, MR2289669, ISSN 1000-0917, no DOI — is held
 in the [[wang_xu_2006_padic_transcendence_measures_mahler/_index|Wang–Xu
-source folder]]. Its p. 464 Theorem covers the consumed step directly,
-and the held Wang 2006 paper's Theorem 1 covers it independently (its
-`n_0 = 1` case); both reads are author-recorded. The citation chain is
-bibliographically verified: WX06 is a zbMATH-indexed entry of the
+source folder]]. Its p. 464 Theorem is a transcendence measure, from which
+the consumed step is drawn by the inference that a polynomial vanishing at
+f(b) would violate the bound, and the held Wang 2006 paper's Theorem 1 would
+cover the step independently (its `n_0 = 1` case); both reads and both applications
+are author-recorded and unverified, and each source's original scoped
+transcription record is a FAIL whose author-recorded repair carries no
+fresh verdict. The citation chain is author-recorded from zbMATH: WX06 is a
+zbMATH-indexed entry of the
 published Bugeaud-Yao reference list, Bugeaud-Yao is its sole indexed
 citing work, and both in-text leans at [WX06, p. 464] are exactly the
 consumed step.

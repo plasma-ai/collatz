@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:08:05Z
-updated: 2026-10-07T07:08:38Z
+updated: 2026-10-07T19:32:18Z
 ---
 
 # Remark 1.4: CT_{2}(Z) is Higman's G_{2,1}, Thompson's V
@@ -70,7 +70,7 @@ imports the embedding of F_2 in V from Bleak–Salazar-Díaz (their Theorem
 1.1 at K_1 = K_2 = Z, carded separately at
 [[bleak_salazar_diaz_2013_free_products_thompson_v/theorem_1_1|Bleak–Salazar-Díaz (2013), Theorem 1.1]]).
 Cautions: the identification with "Thompson's group V" is by the
-literature's naming of Higman's G_{2,1}; the finite presentability
-belongs to CT_{{2}}(Z) alone, Theorem 3.2 giving only finite generation
-for the other finite P; and the "no underlying tree structure" clause is
-an informal remark, not a theorem.
+literature's naming of Higman's G_{2,1}; the paper asserts finite
+presentability for CT_{{2}}(Z) alone, Theorem 3.2 giving only finite
+generation for the other finite P; and the "no underlying tree
+structure" clause is an informal remark, not a theorem.

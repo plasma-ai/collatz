@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T18:09:37Z
-updated: 2026-10-07T05:52:15Z
+updated: 2026-10-07T19:40:41Z
 ---
 
 # Rochev (2011, arXiv:1102.2014): measures for generalized q-series
@@ -112,12 +112,15 @@ some n in n_0 ≤ n ≤ c_1 n_0 + c_0, "See [2, Lemma 4.3]"); the note is
 not self-contained. § 3 (pages 7–10) defines, for a polynomial A, |A|_v
 as the coefficient sum for v | ∞ and the coefficient maximum for finite
 v, H(A) = Π_v |A|_v^{κ_v/κ} and H_w(A) = Π_{v≠w} |A|_v^{κ_v/κ}, and
-proves Proposition 1: linear forms L_{l,n} with (1) smallness
+proves Proposition 1: for a constant g_0 = g_0(P, Q) ∈ Z_{>0} and all
+positive l, n with n ≥ m g_0 l² + Sl (S = Σ_j max_k s_{j,k}, page 4),
+linear forms L_{l,n} with (1) smallness
 |L_{l,n}(ω⃗)|_w ≤ |ω⃗_1|_w |q|_w^{−ln + m g_0 l³/2 + O(n)} at every
 annihilating vector, (2) H(L_{l,n}) ≤ H(q)^{dn²/2 + O(n^{3/2})} and
-H_w(L_{l,n}) ≤ H(q)^{O(n log n)}, and (3) non-vanishing at every
-nonzero ω⃗ for some n in n_0 ≤ n ≤ g_0 n_0 + O(1). § 4 (pages 10–11)
-proves Theorem 1: the product formula gives
+H_w(L_{l,n}) ≤ H(q)^{O(n log n)}, and (3) non-vanishing at every nonzero
+ω⃗: given n_0 ≥ m g_0 l_0² + S l_0, L_{l_0,n}(ω⃗) ≠ 0 for some n in
+n_0 ≤ n ≤ g_0 n_0 + O(1). § 4 (pages 10–11) proves Theorem 1: the
+product formula gives
 |L_{l,n}(A⃗)|_w^{κ_w/κ} = Π_{v≠w} |L_{l,n}(A⃗)|_v^{−κ_v/κ}
 ≥ Π_{v≠w} (|L_{l,n}|_v |A⃗|_v)^{−κ_v/κ}
 = |A⃗|_w^{κ_w/κ} (H_w(L_{l,n}) H(A⃗))^{−1}, hence

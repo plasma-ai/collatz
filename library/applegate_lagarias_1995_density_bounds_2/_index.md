@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:20:49Z
 ---
 
 # Applegate–Lagarias (1995): Density bounds for the 3x+1 problem. II. Krasikov inequalities
@@ -43,7 +43,7 @@ is stated. No alternate edition or external erratum check is recorded.
 ## Extracted historical table
 
 [[applegate_lagarias_1995_density_bounds_2/table_4_1|Table 4.1 records the printed numerical values, coefficient conventions, and their qualified historical attribution]].
-Its actual title is “Krasikov lower bounds: No truncation of advanced terms,”
+Its actual title is “Krasikov lower bounds: No truncation of advanced terms”,
 printed p. 436, PDF page 10 (index 9). It contains all rows $2\le k\le9$.
 The following paragraph describes approximations to optimized quantities for
 a no-truncation linear program. Their printed numerical grade is preserved;
@@ -64,13 +64,13 @@ from that excerpt at $k=2,5,7,9$. The result page records both digit strings.
 Their discrepancy remains unresolved; an attribution to this source alone
 cannot certify every digit of the later numerical record.
 
-The existing prospective ancestry hook is
+The prospective ancestry hook is
 [[../wiki/theory/g2_divergence/c2/L15_congruence_counting_class/_index|L15's congruence-counting class]],
-whose raise_the_certified_ladder door concerns Bellman-game certificates.
-This is prospective context: neither that page nor its door names this paper
-in the existing source-card account. L564's four_move_supply_weld lead is
-also recorded at survey grade. These hooks do not assert a checked application
-of the extracted table.
+whose page names this paper and part I as ancestry, not a proof dependency;
+its raise_the_certified_ladder door concerns Bellman-game certificates and does
+not name this paper. L564's four_move_supply_weld lead cites this paper and
+part I at survey grade. These hooks do not assert a checked application of the
+extracted table.
 
 ## Reading status and limits
 
@@ -88,13 +88,12 @@ source results, complete auxiliary-theorem dependencies, source proofs,
 numerical certificates, and proposed corpus applications are not verified.
 This author reading confers no independent verification standing.
 
-The original author record discloses incidental display of footnote, proof and
-LP-solution regions outside the selected extraction regions, including full
-images of PDF pages 2 and 6 and an initial broad crop of page 3. Locator output
-also displayed proof-start fragments on printed page 430. Later narrow crops
-do not erase those displays. The author reports no assessment or use of that
-content; it supplies no retained support here. No clean author reading-boundary
-claim or independent verification follows from this disclosure.
+The author record also discloses incidental exposure, outside the selected
+extraction regions, to footnote, proof and LP-solution material: the whole of
+PDF pages 2 and 6, a broad region of page 3, and proof-start fragments on
+printed p. 430. The author reports no assessment or use of that content; it
+supplies no retained support here. No clean author reading-boundary claim or
+independent verification follows from this disclosure.
 
 ## Retained source-statement review
 

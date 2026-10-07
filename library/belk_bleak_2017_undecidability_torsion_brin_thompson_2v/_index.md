@@ -6,14 +6,15 @@ desc: |
   the torsion problem in the Brin–Thompson group nV (n ≥ 2) is unsolvable
   (Theorem 1.1): a complete reversible Turing machine is conjugated to an
   element of 2V of finite order iff it is uniformly periodic, with
-  Kari–Ollinger's Theorem 2.4; transducer periodicity and automata-group
-  finiteness undecidable (Theorems 1.2, 1.3); Section 6 completes incomplete
-  machines for reachability. Claims checked; proofs unverified.
+  Kari–Ollinger's theorem restated as Theorem 2.4; transducer periodicity and
+  automata-group finiteness undecidable (Theorems 1.2, 1.3); Section 6
+  completes incomplete machines for reachability. Claims checked; proofs
+  unverified.
 tags: []
 sources: []
 license: reserved
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-07T12:34:06Z
+updated: 2026-10-07T19:21:22Z
 ---
 
 # Belk–Bleak (2017): undecidability for asynchronous transducers and the Brin–Thompson group 2V

@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:29:19Z
-updated: 2026-10-07T06:54:07Z
+updated: 2026-10-07T19:44:52Z
 ---
 
 # SATZ: the p-adic and Archimedean linear independence measure
@@ -72,7 +72,8 @@ Values of the window evaluated from (2): Γ(1, 0) = (3 − √5)/2 and
 Γ(2, 0) = (5 − √17)/4, the two instances the corpus uses. The formula
 for Γ(l, 0) is the reciprocal of Rochev's M = l + 1/2 + √(l² + 1/4)
 ([[rochev_2010_q_hypergeometric_measures/theorem_1|the 2010
-arXiv note's Theorem 1]] at d = 1), the identity
+arXiv note's Theorem 1]] with P(z) = p_1 z, so d = 1, and
+s_1 = … = s_l = 1, so S = l), the identity
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
 uses.
 
@@ -86,7 +87,7 @@ read.
 
 The corpus uses the SATZ at σ = 0 (values only) and p = 2 with
 q = 3^c/2^{c+h} on the divergence corridor 3^c > 2^{c+h}, so h(q) = 3^c,
-|s|_2 = 2^{−(c+h)} and, granting δ(2) = 1,
+|s|_2 = 2^{−(c+h)} and, with δ(2) = 1,
 γ = 1 − (c + h) log 2 / (c log 3): the constant-gap family at l = 1
 (γ = 1 − log 2/log 3 < Γ(1, 0)) and THEOREM R1(b) at l = 2
 (γ < Γ(2, 0) iff h/c > θ*) on

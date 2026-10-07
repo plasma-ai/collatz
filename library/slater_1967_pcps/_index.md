@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:40:38Z
 ---
 
 # Slater (1967): gaps and steps for the sequence nθ mod 1
@@ -59,8 +59,9 @@ paper). Slater's other two papers are not carded.
 
 ## Digest and reading status
 
-What the survey attributes to this paper (author-copy pages 11–14, read
-on the text layer of the held PDF). Section 3 (page 11) lists Slater
+What the survey attributes to this paper (author-copy pages 11–14 and
+22 and its reference list, read on the text layer of the held PDF and
+checked against the page images of pages 11–14). Section 3 (page 11) lists Slater
 [51] among the provers of the three distance theorem after Sós,
 Świerczkowski and Surányi. Section 4 (pages 13–14): "This theorem
 [the three gap theorem] was first proved by Slater (see [49] and see
@@ -68,7 +69,7 @@ also [50, 51]), in the early fifties, whereas the first proofs of the
 three distance theorem date back to the late fifties"; "The formulation
 of the three gap theorem quoted below is due to Slater. Following the
 notation of [51], let k_i be the sequence of integers k satisfying
-{kα} < β. Then any difference k_{i+1} − k_i is called a gap"; the
+kα < β [sic]. Then any difference k_{i+1} − k_i is called a gap"; the
 frequency of a gap is its frequency in the sequence of successive gaps.
 The theorem, transcribed on
 [[slater_1967_pcps/three_gap_theorem|the result page]]: for
@@ -109,9 +110,10 @@ density remark, and the survey's theorem carries the length hypothesis
 β < 1/2, which the leads do not state; whether Slater's print has that
 hypothesis or the position clause is unverified.
 [[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma package]]
-names "Slater's three-gap return-time theorem gives <= 3 values for any
-interval; the special length eta_m degenerates it to 2" as classical
-context for its self-contained Lemma GS, and
+names Slater's three-gap return-time theorem, in the survey's form, as
+giving "<= 3 values for any interval; the special length eta_m
+degenerates it to 2", classical context for its self-contained Lemma
+GS, and
 [[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_proof|L346's proof]]
 lists a "Slater-degenerate return structure" among two classical
 imports, while the lemma package calls Lemma GS self-contained; the
@@ -130,8 +132,9 @@ hypotheses; dead),
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement/_index|unexplored_leads_corner_displacement]]
 and
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/carry_spectrum_order_gaps/_index|carry_spectrum_order_gaps]]
-use the name as a genre label only. The leads' "Slater 1967 is held
-nowhere" remains true of the copy; the card now exists.
+use the name as a genre label only. The slater_return_times lead's
+"Slater 1967 is held nowhere" is true of the copy; the paper is carded
+here without one.
 
 **Read status: unread.** No page of Slater's paper was seen; the
 abstract was read on the publisher's record. The theorem on the result

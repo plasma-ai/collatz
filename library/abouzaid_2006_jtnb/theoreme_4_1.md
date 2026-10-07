@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:21:43Z
 ---
 
 # Théorème 4.1: the complete small-index defective-pair tables
@@ -102,7 +102,8 @@ both tables were read on the page images of pages 312–313 (PDF pages
 the case analyses of Section 3 (pages 307–312), which rest on the cyclotomic
 criterion of Théorème 2.1 and the arithmetic of Section 2; the case analyses
 were read for their bold marks and printed (a, b) forms and were not audited,
-and Section 2 was not read.
+and Section 2 was read only for the statement of Théorème 2.1 and the
+definition of P′(n) on pages 305–306.
 
 The theorem is the corrected form of Theorem 1.3 of the
 Bilu–Hanrot–Voutier report, whose Table 3 is transcribed on

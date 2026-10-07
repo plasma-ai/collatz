@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:23:06Z
-updated: 2026-10-07T05:53:02Z
+updated: 2026-10-07T19:28:52Z
 ---
 
 # Corollary 2.3: the two-logarithm lower bound for real positive pairs
@@ -84,8 +84,10 @@ two_log_second_measure lead]], which uses it as a constant floor
 exp(−c_0), c_0 ≈ 4.05 × 10⁷, while log b + 3.1 ≤ 1000, and as
 |Λ| ≥ (e^{3.1} b)^{−c} with c ≈ 4.05 × 10⁴ beyond; the lead writes the
 range in terms of the coefficient q where the print has
-b = b_1/log 3 + b_2, a factor of about 2.4 that moves the crossover only
-in its last digits. Cautions: the bound needs b_1, b_2 both non-zero,
+b = b_1/log 3 + b_2, about 2.44 q when |Λ| is small (b_1 ≈ q log 3/log 2),
+so the constant range ends near q = e^996 rather than the lead's e^997,
+while the lead's crossover q0 ≈ 4 × 10⁷, inside that range, does not
+move. Cautions: the bound needs b_1, b_2 both non-zero,
 multiplicative independence (true for 2 and 3), and log A_i at least
 1/D, which at α = 2 exceeds h(2); the lead's certified specialization
 with a computed crossover is its recorded upgrade and does not yet exist.

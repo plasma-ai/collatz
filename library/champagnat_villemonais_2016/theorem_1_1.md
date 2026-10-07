@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T05:41:54Z
+updated: 2026-10-07T19:24:25Z
 ---
 
 # Theorem 1.1: Assumption (A) and the explicit uniform exponential bound
@@ -77,7 +77,7 @@ Theorem 2.1 in Sections 5.1–5.2 (v2 pages 29–38), not read. The
 published PTRF version was not inspected.
 
 Use. This is the statement the research pages call "the
-Champagnat–Villemonais (A1)/(A2) import":
+Champagnat-Villemonais (A1)/(A2) import":
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/survivor_qsd_diffusive_repose/_index|survivor_qsd_diffusive_repose]]
 intends to apply it to a conditioned walk modulo p once a
 "block-Doeblin lemma" supplies (A1) and (A2), reading the bound (1.2)

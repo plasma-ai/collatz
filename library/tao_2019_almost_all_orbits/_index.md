@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:43:11Z
 ---
 
 # Tao (2019): Almost All Orbits of the Collatz Map Attain Almost Bounded Values
@@ -114,10 +114,12 @@ abstract import whose exact quantifiers
 character_sum_import door mandates pinning from this paper]] before any
 load-bearing use. On the wall, [[../wiki/theory/wall/wallb/d4_d5/L302_tao_mechanism/_index|L302
 classifies a self-contained reconstruction of the paper's mechanism behind a
-source fence]] -- stale verification, not refuted: its terminal residue clause
-consumes refuted-as-stated L249, so the row warrants nothing until re-verified;
-cited from memory, the line-by-line audit that would retire the fence
-deliberately not claimed; this holding is what that audit would read -- with
+source fence]] -- stale verification, not refuted: the verification on record
+was graded against a statement whose residue clause consumed refuted-as-stated
+L249, and with its supply repointed onto L571 the row may not be newly cited
+until a fresh whole-row verification is graded; cited from memory, the
+line-by-line audit that would retire the fence deliberately not claimed; this
+holding is what that audit would read -- with
 [[../wiki/research/wall/wallb/d4_d5/tao_mechanism_l302/doors/sigma_variant_refinement/_index|the
 open sigma_variant_refinement door]] on the exceptional-set structure.
 Prospective beyond that:
@@ -148,10 +150,10 @@ Theorem 1.3 is consumed statement-grade by L437 (Step 3 of
 survey-grade account. The linked L437 passages identify the source's Col
 convention; this inventory does not audit their convention or model bridges.
 L302's reconstruction remains behind its source fence and its stale
-verification is unchanged. The headline_decay_pin lead had already recorded
-Proposition 1.17, Proposition 1.14, Remark 1.18 and Lemma 1.12 as tier-0
-literature context. The character_sum_import door now records the source pin,
-while class-object matching and adoption remain separate obligations.
+verification is unchanged. The headline_decay_pin lead names
+Proposition 1.17, Proposition 1.14, Remark 1.18 and Lemma 1.12 as literature
+context, and the character_sum_import door records the source pin, while
+class-object matching and adoption remain separate obligations.
 The source-use updates confer no independent verification.
 No source proof, class transfer or inhomogeneous offset-word estimate is
 verified here; no claim tier or L302 fence is changed.

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-13T00:00:00Z
-updated: 2026-10-07T11:57:38Z
+updated: 2026-10-07T19:29:45Z
 ---
 
 # hieronymi_terry_2014_ostrowski_addition_automata/addition_recognizability_statement_account
@@ -25,7 +25,7 @@ The file/printed page 1 strip reads
 `Date: October 15, 2018.` The footer says that a version of the paper will
 appear in the *Notre Dame Journal of Formal Logic*. The source card's 2018
 journal citation identifies an unexamined edition: no identity of text or
-pagination is asserted. The held PDF has 17 file pages; its fingerprint is
+pagination is asserted. The held PDF has 17 file pages; its byte size is
 on the source card.
 
 ## Theorem B: literal statement, file/printed page 3
@@ -267,10 +267,10 @@ external literature, a remembered convention or a computation:
 
 The exact citation in
 [[../wiki/theory/models_computation/L68_congruence_covering_partition/_index|L68's prospective shelf context]]
-at lines 201–205, as of 2026-09-12, names this adder as a held input for the
-named door, explicitly not grounding consumed by the page. Only that citation
-context was read. There is no consumer application, model bridge, consumer-proof
-assessment or change of standing here.
+in the card body before its Roadmap section names this adder as a held input
+for the named door, explicitly not grounding consumed by the page. Only that
+citation context was read. There is no consumer application, model bridge,
+consumer-proof assessment or change of standing here.
 
 ## Reading coverage
 

@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T11:41:29Z
-updated: 2026-10-07T10:01:41Z
+updated: 2026-10-07T19:33:04Z
 ---
 
 # Kohl (2007): wildness of iteration of certain residue-class-wise affine mappings
@@ -171,9 +171,13 @@ surrounding RCWA theory are not in this paper, which supplies none and
 defers to the dissertation [6] (page 324). The lead's phrase "grow
 without bound" for wild is the abstract's "the set of moduli of its
 powers is not bounded" (page 322) read loosely, no monotone growth being
-asserted. The shelf line restates Definition 1.3, Theorem 2.9 and Table
-1 in agreement with the print. The lead and the shelf line carry this
-card's read status. The
+asserted. The lead's release intake note cites the card a second time,
+for a wildness remark it derives from a characterization of tameness of a
+bijection (a finite partition of Z into residue classes that it permutes)
+which, as the note says, this card does not pin: the paper states no such
+characterization. The shelf line restates Definition 1.3, Theorem 2.9 and
+Table 1 in agreement with the print. The lead and the shelf line carry
+this card's read status. The
 [[kohl_2010_residue_class_simple_group/_index|Kohl (2010)]] card
 names the paper bibliographically and consumes no statement of it; no
 other library card cites it. No theory claim cites the paper; no result

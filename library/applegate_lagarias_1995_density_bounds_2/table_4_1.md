@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T03:21:26Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:20:49Z
 ---
 
 # applegate_lagarias_1995_density_bounds_2/table_4_1
@@ -197,13 +197,12 @@ Source proofs, tabulated LP solutions, certificate feasibility, effective
 constants, and claims beyond the specified clauses remain unverified.
 No external erratum or alternate-edition check is recorded.
 
-The original author record discloses incidental display of footnote, proof and
-LP-solution regions outside the selected extraction regions, including full
-images of PDF pages 2 and 6 and an initial broad crop of page 3. Locator output
-also displayed proof-start fragments on printed page 430. Later narrow crops
-do not erase those displays. The author reports no assessment or use of that
-content; it supplies no retained support here. No clean author reading-boundary
-claim or independent verification follows from this disclosure.
+The author record also discloses incidental exposure, outside the selected
+extraction regions, to footnote, proof and LP-solution material: the whole of
+PDF pages 2 and 6, a broad region of page 3, and proof-start fragments on
+printed p. 430. The author reports no assessment or use of that content; it
+supplies no retained support here. No clean author reading-boundary claim or
+independent verification follows from this disclosure.
 
 ## Retained source-statement review
 

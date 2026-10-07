@@ -4,12 +4,12 @@ title: "Palojärvi–Seppälä (2022): A p-adic lower bound for a linear form in
 desc: |
   Palojarvi-Seppala (2022): explicit lower bound for the p-adic absolute
   value of a linear form in p-adic logarithms of rational numbers, by Pade
-  approximation -- the tool for 2-adic and 3-adic divisibility constraints.
+  approximation -- a held candidate for p-adic caps, consumed by no claim.
 tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:39:04Z
 ---
 
 # Palojärvi–Seppälä (2022): A p-adic lower bound for a linear form in logarithms
@@ -53,13 +53,24 @@ bhv-primitive-ladder door names for its smoothness cap -- effective
 p-adic linear-forms bounds at the pair (2, 3), where the
 p-adic-logarithm bridge condition fails for every p >= 5 and the
 power-product form must be consumed directly]]. Prospective: the door
-names Yu's bound, not this paper, and nothing consumes it.
+names Bugeaud–Laurent's and Yu's bounds, not this paper, and nothing
+consumes it. The paper's own forms are in the logarithms log(1 + α_i)
+of rationals with max_i |α_i|_p < 1 (pages 2–3), so its main bounds do
+not bound the door's power-product form directly. Its Appendix A.2
+(page 30) restates, as Theorem A.2 attributed to Yu [26], Yu's bound for
+ν_p of a power product of non-zero rationals minus 1; that statement is
+Yu's, located on the page image but not claims checked here.
 
 Read status: the main p-adic lower bound remains **unread**. The existing
 source-use record identifies it as unconsumed: L75's bhv-primitive-ladder door
-names Yu's bound, and L591's import row and L219's chim_wild_prime_cap lead
-list this paper as background, without substituting its bound for their inputs.
-Those other consumer attributions have not been re-examined here.
+names Bugeaud–Laurent's and Yu's bounds, L591's import row lists this paper as
+a bench without substituting it for its inputs, and L219's chim_wild_prime_cap
+lead names it as a benchmark for the Bugeaud–Laurent constants the lead
+proposes to extract. The
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy route]]
+cites its Theorem A.2 at tier 0 as one of two transcriptions of Yu's 2007
+bound, reading the statement itself on the Yu (2007) card; no claim
+consumes it.
 
 The Padé machinery has a **claims checked** extraction, limited to Lemmas 4.2
 and 5.1, in

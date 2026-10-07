@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T14:10:42Z
+updated: 2026-10-07T19:39:13Z
 ---
 
 # OpenAI (2026): Quasi-isometric Recognition of Virtually Polycyclic Groups
@@ -51,15 +51,15 @@ Definition 1.3 and Theorem 1.4 (Section 1, pages 2–4; canonical lines
 11–48), read clause by clause in the converter's reading copy, and for
 Lemma 11.1 (page 65; line 1440) and Proposition 11.3 (page 67; line 1487).
 Read as exposition, not verified: the outline in Section 1.3 (page 4;
-lines 54–76) and the proofs of Theorem 1.1 and Corollary 1.2 in Section 11
-(page 69; lines 1522–1534). Not read: Sections 2–10 and the appendix on
-Lipschitz representatives (pages 6–64 and 70–71; lines 78–1426 and
-1536–1553). The paper numbers its results by section; the reading copy
-numbers them consecutively (Theorem 1, Corollary 2, Definition 3, Theorem 4,
-Lemma 49, Proposition 51). The labels and statements were read on the page
-images of the held PDF on 2026-10-07; locations give the print's page and the
-reading copy's line. No proof is verified here, and the release's Lean
-material was not examined.
+lines 54–76) and Section 11 with its proofs, among them those of
+Theorem 1.1 and Corollary 1.2 (pages 65–69; lines 1427–1534). Not read:
+Sections 2–10 and the appendix on Lipschitz representatives (pages 6–64
+and 70–71; lines 78–1426 and 1536–1553). The paper numbers its results by
+section; the reading copy numbers them consecutively (Theorem 1, Corollary 2,
+Definition 3, Theorem 4, Lemma 49, Proposition 51). The labels and statements
+were read on the page images of the held PDF on 2026-10-07; locations give the
+print's page and the reading copy's line. No proof is verified here, and the
+release's Lean material was not examined.
 
 ## Contents
 
@@ -129,10 +129,11 @@ neighboring linear labels, offsets of neighboring sheets, uniform height
 control, and the passage from a sublinear to a bounded height error through
 quotient boundaries.
 
-**What the paper does not claim.** It does not describe the
-quasi-isometries themselves, and it prescribes no ambient Lie group for the
-comparison group in Corollary 1.2 (pages 3 and 69; lines 23 and 1534). Its
-only use here is as a fence on machine shapes, below.
+**What the paper does not claim.** It gives no description of the
+quasi-isometries beyond the height bound of Theorem 1.4, and it prescribes
+no ambient Lie group for the comparison group in Corollary 1.2 (pages 3
+and 69; lines 23 and 1534). Its only use here is as a fence on machine
+shapes, below.
 
 ## Bears on
 
@@ -140,10 +141,11 @@ only use here is as a fence on machine shapes, below.
 [[../wiki/research/g2_divergence/carry_four_gap_reduction_l566/leads/efw_archimedean_seat_fence/_index|L566's archimedean-seat fence, which kills vertex-transitive purely 2-3-symbolic machine shapes through a different Eskin-Fisher-Whyte theorem (the Diestel-Leader graphs DL(m, n) with m ≠ n are quasi-isometric to no finitely generated group) and records this paper as a possible complementary clause for the archimedean side]];
 its superseded sibling
 [[../wiki/research/g2_divergence/carry_four_gap_reduction_l417/leads/efw_archimedean_seat_fence/_index|L417's copy of the fence]]
-points to it. The hook is prospective, and the fence's own pending
-citation-grade check of the 2012 theorem is untouched by this paper. The
-complementary fact reads as follows, in the corpus's words and not the
-paper's: the affine shadow Z[1/6] ⋊ Z^2 that
+defers to the L566 copy and does not name this paper. The hook is
+prospective, and the fence's own pending citation-grade check of the 2012
+theorem is untouched by this paper. The complementary fact reads as
+follows, in the corpus's words and not the paper's: the affine shadow
+Z[1/6] ⋊ Z^2 that
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's class-transposition sandwich lead]]
 names as its amenable pole (named there, not consumed there) is finitely
 generated but not virtually polycyclic, since no finite-index subgroup of

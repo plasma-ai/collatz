@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T02:02:46Z
-updated: 2026-10-07T12:33:20Z
+updated: 2026-10-07T19:35:39Z
 ---
 
 # Theorem 6: reaching 1 is undecidable for 3n + t on recursive odd sets
@@ -26,16 +26,21 @@ N is the set of natural numbers and f^(k) the k-fold iterate. Problem 1
 k ∈ N. A set A ⊆ N is recursive when membership in it is decidable. The
 coding C (Definition 4, page 597) writes a Turing machine M, an initial
 instantaneous description w_0 and a computation w_0 ⊢ w_1 ⊢ ... ⊢ w_l as a
-ternary word C(M # w_0 # w_1 # ... # w_l # α) read as an odd natural number;
-numbers of this shape are the paper's form (3), and Lemma 5 (page 598) gives,
-for every natural m, some t with |t| ≤ 9 such that 3m + t is divisible by
-four but not by eight and (3m + t)/4 is not of the form (3).
+ternary word C(M # w_0 # w_1 # ... # w_l # α) read as an odd natural number.
+The paper's form (3) (page 597) is such an n with α free of # and n, as a
+word, a prefix of C(M # w_0 # ... # w_l # w_(l+1) #) for a next step
+w_l ⊢ w_(l+1): the incomplete code of an unfinished computation. Lemma 5
+(page 598) gives, for every natural m, some t with |t| ≤ 9 such that 3m + t
+is divisible by four but not by eight and (3m + t)/4 is not of the form (3).
 
 Theorem 6 (page 598): there exists a choice of recursive sets A_t,
-t = −9, −8, ..., 8, 9, forming a partition of the odd natural numbers, such
-that Problem 1 is undecidable for
+t = −9, −8, ..., 8, 9, such that Problem 1 is undecidable for
 
     f(n) = 3n + t if n ∈ A_t,   f(n) = n/2 if n is even.
+
+That the sets A_t of the proof partition the odd natural numbers is stated in
+the sentence before the theorem (page 598) and in the introduction (page 596),
+not in the theorem's own words.
 
 ## Proof and role
 
@@ -54,9 +59,10 @@ without bound; if it halts, the iterate that codes the complete computation
 is followed by a step 3n + t, which is ≡ 4 (mod 8), and two halvings to a
 smaller number, and the same argument repeats from every later odd value
 above 9, so the orbit reaches 1. Hence some iterate of n is 1 iff M halts on
-its initial description, and the halting problem is undecidable. The sets
-A_t are recursive because the form (3) and the computation step are
-decidable. Nothing was verified here.
+its initial description, and the halting problem is undecidable. The proof
+does not argue separately that the sets A_t are recursive; membership turns
+on recognising the form (3), computing the next step and choosing t, each
+effective. Nothing was verified here.
 
 Role in the corpus: a hardness fence on a Collatz-like family whose branch
 sets are recursive rather than residue classes, recorded on

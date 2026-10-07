@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:53:02Z
-updated: 2026-10-07T05:42:03Z
+updated: 2026-10-07T19:22:33Z
 ---
 
 # Bleak–Salazar-Díaz (2013): free products in Thompson's group V
@@ -105,7 +105,8 @@ object" and lists it in its upgrade condition among the checked citations. The
 lead of L337]] quotes the sandwich's "F_2 inside CT_{2,3}(Z), via Bleak and
 Salazar-Diaz", and the
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|gt_tarski_side
-lead]] restates the containment without naming the paper. The attribution to
+lead]] restates the containment, citing Theorem 1.1 at K_1 = K_2 = Z as a fact
+the paper records as previously observed. The attribution to
 carry: F_2 = Z * Z is Theorem 1.1 at K_1 = K_2 = Z, since Z is in A, but the
 introduction (page 1) presents the free subgroups of V as a previously
 observed, obvious consequence rather than as the paper's result, even though

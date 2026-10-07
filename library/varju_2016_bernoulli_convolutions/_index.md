@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:43:39Z
 ---
 
 # Varju (2016): Recent progress on Bernoulli convolutions
@@ -39,14 +39,16 @@ regularity theory of Bernoulli convolutions -- the self-similar measures given
 by random power series with fair-coin signs -- through the
 Hochman-Shmerkin-Breuillard-Varju entropy-growth and Fourier-decay methods that
 resolved absolute continuity outside small exceptional sets. Held because the
-Syracuse random variable is a 3-adic self-similar measure of exactly this shape:
-the entropy/Fourier toolkit is the field that solved it, prospectively feeding
+Syracuse random variable is a 3-adic random series of a related shape (2-power
+weights with geometric exponents in place of fair-coin signs), and the
+entropy/Fourier toolkit surveyed here is the one that settled the real case
+outside those exceptional sets, prospectively feeding
 [[../wiki/research/g2_divergence/zeta/truncated_explicit_formula_l440/doors/middle_range_decay/_index|L440's
 middle-range-decay door]] and the character-sum decay that
 [[../wiki/theory/g2_divergence/b2/L435_tao_axiom_compliance/_index|L435's inhomogeneous
-offset-word functionals leave open]]. Consumed nowhere yet.
+offset-word functionals leave open]]. Consumed nowhere.
 
-**2026-10-06.** Two unrefereed release preprints now sit beside this survey
+**2026-10-06.** Two unrefereed release preprints sit beside this survey
 on [[dynamics_rigidity|the rigidity shelf]].
 [[openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|The
 entropy-rate dimension formula preprint]] claims dim_H μ = min{1, h_RW/χ}

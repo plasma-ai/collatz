@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:24:19Z
 ---
 
 # Calegari–Dimitrov–Tang (2025): Arithmetic holonomy bounds and effective Diophantine approximation
@@ -44,10 +44,13 @@ Consumed as a named candidate:
 sources_and_sharpening ledger names this arXiv id in its holonomy
 program row -- examined, excluded for now (no named (mu, kappa, q0)
 for the (ln 2, ln 3) plane), and charged with the re-check, reading the
-full development for a named measure, which remains open]]; any
-effective mu < 14.3 extracted from this machinery would propagate through
+full development for a named measure, which remains open]]; an effective
+measure (mu, kappa, q0) for that plane extracted from this machinery would
+propagate through
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328's anchored depth
-law]] into the corpus's cycle bounds.
+law]] into the corpus's cycle bounds only where it improves on L328's
+(14.3, 360, 1) in the depth-reduction formula; mu < 14.3 alone does not
+decide this, since kappa and q0 enter the threshold too.
 
 Read status: unread — no theorem of this survey is consumed; the
 corpus consumes the paper only as a named candidate source on L328's

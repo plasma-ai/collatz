@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:55:36Z
-updated: 2026-10-07T08:44:55Z
+updated: 2026-10-07T19:28:24Z
 ---
 
 # Erdős–Stewart–Tijdeman (1988): equations with many solutions
@@ -75,7 +75,7 @@ C log k loglog k. §1 (pages 38–48) treats the Erdős–Turán problem: Theore
 non-increasing, k large and 2 ≤ l ≤ (log k)/f(k) gives distinct positive
 integers a_1, ..., a_k and distinct non-negative integers b_1, ..., b_l with
 P(∏_{i,j} (a_i + b_j)) < ((1 + ε)((log k)/l) log((log k)/l))^l, from which
-the introduction deduces that for l = 2 the bound C log k loglog k cannot be
+page 39 deduces that for l = 2 the bound C log k loglog k cannot be
 replaced by ((1/4) + ε)(log k loglog k)² for any ε > 0, and Theorem 2
 (page 43), which for 0 < ε, θ < 1 and 2 ≤ l ≤ θ log k bounds the same
 P(∏_{i,j} (a_i + b_j)) by k^{h(θ)+ε},
@@ -111,14 +111,15 @@ to p_{s_1} together with the prime divisors of Theorem 3's k_1. Page 49 also
 conjectures that for S the first s primes the count is at least
 exp(s^{2/3 − ε}) for s > C_1(ε), while for any S of s primes it is at most
 exp(s^{2/3 + ε}) for s > C_2(ε). §3 (pages 51–54) treats Thue–Mahler
-equations: the Corollary (page 52) turns Theorem 4 into
-exp((4 − ε)(s/log s)^{1/2}) solutions of xy(x + y) = p_1^{z_1} ··· p_s^{z_s}
-in non-negative integers with gcd(x, y) = 1, and Theorem 5 (page 53) gives,
-for ε > 0, l ≥ 2 and 2 = p_1, p_2, ... the sequence of primes, a monic
-F(X) ∈ Z[X] of degree l with distinct roots for which
+equations: the Corollary (page 52) turns Theorem 4 into a set S of s
+primes, for s > s_0(ε), with exp((4 − ε)(s/log s)^{1/2}) solutions of
+xy(x + y) = p_1^{z_1} ··· p_s^{z_s} in non-negative integers with
+gcd(x, y) = 1, and Theorem 5 (page 53) gives, for ε > 0, l ≥ 2 and
+2 = p_1, p_2, ... the sequence of primes, for every s ≥ s_0(ε, l) a monic
+F(X) ∈ Z[X] of degree l with distinct roots, depending on s, for which
 F(x) = p_1^{z_1} ··· p_s^{z_s} has at least
 exp{(l² − ε) s^{1/l}/(log s)^{(l−1)/l}} solutions in non-negative integers
-x, z_1, ..., z_s for s ≥ s_0(ε, l), so
+x, z_1, ..., z_s, so
 Evertse's exp(n³(4s + 7)) cannot be replaced by exp(n² s^{1/n}/log s); the
 Remark (page 54) notes that this F has only rational integer zeros and that
 the irreducible case remains open. Every count in the paper is a lower
@@ -151,7 +152,8 @@ still owed there. Theorem 4 is that printed statement: with S of s primes
 the coprime positive solutions of x + y = z correspond one to one to the
 solutions of x' + y' = 1 in positive S-units (x' = x/z, y' = y/z), and the
 pairs (x', y') lie in (U_S^+)², a subgroup of (Q*)² of rank 2s (U_S^+ has
-rank s; ESS page 4: (Γ_0)^n has rank n r_0, A_0(n, r) ≤ A(n, nr)), so in
+rank s; ESS page 4: for Γ' ⊂ K* of rank r', (Γ')^n has rank n r' in
+(K*)^n, so A'(n, r) ≤ A(n, nr)), so in
 ESS's notation the theorem gives Ã(2, 2s) ≥ exp((4 − ε)(s/log s)^{1/2}),
 that is exp((2√2 − ε')(r/log r)^{1/2}) at rank r = 2s.
 
@@ -162,7 +164,8 @@ Against the print, two readings need care. The general-n shape
 own many-variable result, Theorem 5, has the different exponent
 s^{1/l}/(log s)^{(l−1)/l} for a Thue–Mahler equation. L611's sentence
 attributes the extension to the carrier's page, while the
-est_uniform_count_check lead attaches both shapes to "EST Theorem 4". And
+est_uniform_count_check lead's bullet attaches both shapes to "EST
+Theorem 4" and then cautions that the general-n shape is the ESS remark. And
 the printed constant is 4 − ε (Theorem 4) or 4 + o(1) (page 48), where the
 carrier and the corpus write an absolute c. The example in §5 of the
 Inventiones paper builds on Theorem 3 here, not on Theorem 4. This paper is

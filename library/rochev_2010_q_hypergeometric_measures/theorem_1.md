@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:42:08Z
-updated: 2026-10-07T09:44:23Z
+updated: 2026-10-07T19:40:41Z
 ---
 
 # Theorem 1: the M-formula linear independence measure
@@ -23,34 +23,34 @@ updated: 2026-10-07T09:44:23Z
 
 From I. Rochev, *New linear independence measures for values of
 q-hypergeometric series*, arXiv:1006.5413v1 (28 June 2010), page 1.
-Let q = q_1/q_2 ∈ Q with q_1, q_2 ∈ Z \ {0}, gcd(q_1, q_2) = 1,
-|q_1| > |q_2|, and
+The setting: q = q_1/q_2 ∈ Q with q_1, q_2 ∈ Z \ {0} coprime and
+|q_1| > |q_2|, with
 
-    γ = log |q_2| / log |q_1|.                                      (1.1)
+    γ = log |q_2| / log |q_1|;                                      (1.1)
 
-Let P(z) ∈ Q[z] with d := deg P ≥ 1 and P(q^n) ≠ 0 for all n ∈ Z_{>0};
-f(z) = Σ_{n≥0} z^n / Π_{k=1}^{n} P(q^k).
+a polynomial P(z) ∈ Q[z] of degree d ≥ 1 with P(q^n) ≠ 0 for every
+n ≥ 1; and the series f(z) = Σ_{n≥0} z^n / Π_{k=1}^{n} P(q^k).
 
-**Theorem 1.** Let α_1, …, α_m ∈ Q* be such that the following
-conditions hold: 1. α_j α_k^{-1} ∉ q^Z for all j ≠ k; 2. α_j ∉
-P(0) q^{Z>0} for all j. Let s_1, …, s_m ∈ Z_{>0}. Put
+**Theorem 1.** Take points α_1, …, α_m ∈ Q* with (1) α_j α_k^{-1} ∉ q^Z
+whenever j ≠ k and (2) α_j ∉ P(0) q^{Z>0} for every j, take derivative
+orders s_1, …, s_m ≥ 1, and set
 
     S = s_1 + … + s_m,                                              (1.2)
 
     M = dS + 1/2 + √(d²S² + 1/4)    if P(z) = p_d z^d, p_d ∈ Q*,
         dS + 1 + √(dS(dS + 1))      otherwise.                      (1.3)
 
-Suppose that γ < 1/M, where γ is given by (1.1); then the numbers 1,
+If γ < 1/M, with γ from (1.1), then the 1 + dS numbers 1 and
 f^{(σ)}(α_j q^k) (1 ≤ j ≤ m, 0 ≤ k < d, 0 ≤ σ < s_j) are linearly
-independent over Q. Moreover, there exists a positive constant
-C_0 = C_0(q, P, m, α_j, s_j) such that for any vector
-A = (A_0, A_{j,k,σ}) ∈ Z^{1+dS} \ {0} we have
+independent over Q. Quantitatively, some constant
+C_0 = C_0(q, P, m, α_j, s_j) > 0 makes every nonzero integer vector
+A = (A_0, A_{j,k,σ}) ∈ Z^{1+dS} satisfy
 
     |A_0 + Σ_{j=1}^{m} Σ_{k=0}^{d−1} Σ_{σ=0}^{s_j−1}
                        A_{j,k,σ} f^{(σ)}(α_j q^k)|
         ≥ H^{−μ − C_0/√(log H)},
 
-where H = max{max_{j,k,σ} |A_{j,k,σ}|, 2} and
+with H = max{max_{j,k,σ} |A_{j,k,σ}|, 2} and
 
     μ = (M − 1)/(1 − Mγ).                                           (1.4)
 
@@ -93,9 +93,15 @@ monomial P, M = S + 1/2 + √(S² + 1/4) is indeed the reciprocal of
 Γ(S, 0) = (2S + 1 − √(1 + 4S²))/(2S) — and
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endgame/_index|measure_extraction_endgame]]
 takes the integer-forms endgame as its template, citing "§§4–5"; the
-forms are § 4 and the passage to the measure is § 5. Cautions: the
-hypothesis |q_1| > |q_2| places |q| > 1 at the Archimedean place, and
-any 2-adic use is the consumer's transposition; the constant C_0 is
-existential; H is measured on the coefficients A_{j,k,σ} only, with
-A_0 free; condition 1 ranges over all integer exponents including 0,
-so the points must be distinct.
+forms are § 4 and the passage to the measure is § 5. The route
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window]]
+and the lead
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
+name the threshold γ < 1/M without the id, as "the SV 2007/Rochev
+M-formula" of a three-print wall: at d = 1, monomial P and S = 2,
+M = (5 + √17)/2 and γ < 1/M is λ < M/(M − 1) = (√17 + 1)/4 with
+λ = 1/(1 − γ). Cautions: the hypothesis |q_1| > |q_2| places |q| > 1
+at the Archimedean place, and any 2-adic use is the consumer's
+transposition; the constant C_0 is existential; H is measured on the
+coefficients A_{j,k,σ} only, with A_0 free; condition 1 ranges over
+all integer exponents including 0, so the points must be distinct.

@@ -6,15 +6,16 @@ desc: |
   mappings on F_q[x] and its d-adic completion (mixing stated as there,
   not proved here); two mappings on F_2[x] with provably divergent
   trajectories (Examples 1–2, pages 275–278) whose residues mod x follow
-  a block pattern with no frequency limit, the second also with a
-  periodic trajectory of least period 2^n for every n ≥ 1; L30's
+  a block pattern with no frequency limit, the second also with
+  periodic trajectories T^{2^n}(g_n) = g_n for every n ≥ 1 (least period
+  2^n by its (2.22), a consequence the note does not state); L30's
   matthews_cousin_falsifiers lead pins. PDF held; claims checked, proofs
   unverified.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-22T11:41:29Z
-updated: 2026-10-07T06:33:58Z
+updated: 2026-10-07T19:37:08Z
 ---
 
 # Matthews–Leigh (1987): a generalization of the Syracuse algorithm in F_q[x]
@@ -182,7 +183,7 @@ certain expected uniformity of distribution" (page 274), and the precise
 printed statement is that the frequency (1.2) has no limit for j = 0 and
 j = 1 along these two trajectories (pages 276 and 277). The lead's title
 "to F_q[x]" is the bibliography's rendering; the print reads "in F_q[x]"
-on page 274 and in its running head, as the filing recorded; the review
+on page 274 and in its running head, as the lead itself records; the review
 number MR 88f:11116 is the bibliography's, not the print's; journal,
 volume, year and pages agree with the print. The division of labour the
 lead relies on is also the print's: the almost-everywhere side is
@@ -193,20 +194,21 @@ draws from these, is not stated in this note, so the a.e. model rests on
 [[matthews_watts_1984_generalized_syracuse/theorem_3|Matthews–Watts
 Theorem 3]] and this note contributes the pointwise counterexample; the
 note proves nothing about the residue distribution of a generic
-trajectory; the phrase "provably non-generic distribution", which
+trajectory, so a phrase such as "provably non-generic distribution"
+would combine this note's non-existent frequency with Matthews–Watts's
+almost-everywhere equidistribution;
 [[../wiki/research/wall/foundations/golden_mean_conjugacy_l30/_index|the L30
 collection]] and its
 [[../wiki/research/wall/foundations/golden_mean_conjugacy_l30/leads/_index|leads
-index]] formerly used, combined this note's non-existent frequency with
-Matthews–Watts's almost-everywhere equidistribution, and both now say
-the residue frequencies provably have no limit. The lead's page
+index]] say only that the residue frequencies provably have no limit,
+which is the print's statement. The lead's page
 range "Examples 1 and 2, pages 275-278" agrees with the print (Example 1
 on 275–277, Example 2 on 277–278). Its parenthetical, repeated in the
 leads index (the research leads register carries the lead's description
 without it), the Lagarias card's read-status sentence and the p-adic
 shelf's row carry this card's read status. The lead's upgrade condition
 asks for the divergent-trajectory constructions to be read at corpus
-grade; their statements are now claims checked below, their proofs are
+grade; their statements are claims checked below, their proofs are
 not verified, and whether that meets the condition is the lead's
 decision. The lead's secondary bridge offers these trajectories to
 [[../wiki/research/wall/foundations/divergence_dichotomy_l29/doors/lambda_meets_z_plus/_index|L29's

@@ -15,7 +15,7 @@ license:
   yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf: CC-BY-4.0
   yolcu_aaronson_heule_2021_automated_collatz_cade.pdf: CC-BY-4.0
 created: 2026-09-09T17:59:59Z
-updated: 2026-10-07T06:07:46Z
+updated: 2026-10-07T19:45:55Z
 ---
 
 # Yolcu–Aaronson–Heule (2021/2023): an automated approach to Collatz
@@ -163,8 +163,8 @@ success on weakened variants (Theorem 4.2) and failure on the full
 conjecture, and the mismatch between the mixed-base encoding and the
 tag encoding that
 [[../wiki/theory/models_computation/L41_trajectory_forcing_kill/_index|L41]]'s
-kills quantify over; the shelf holding it said did not exist is this
-card.
+kills quantify over, and points to this card for the transcribed
+statements.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/termination_certificate_reading/_index|L527's termination_certificate_reading lead]]
 reads the equivalence as stronger than L527 and reads "their exclusion of
 the matrix-interpretation class of certificates for the Collatz system"

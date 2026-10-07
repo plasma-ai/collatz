@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:34:51Z
-updated: 2026-10-07T07:21:33Z
+updated: 2026-10-07T19:35:12Z
 ---
 
 # Theorem 4.3.10: irreducibility of C*(S_1, S_2) iff the conjecture
@@ -63,10 +63,10 @@ verifies these proofs.
 In the corpus,
 [[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|L66's
 mori_reducing_subspaces lead]] records the theorem as the Cuntz-algebra
-equivalence ("Thm 4.3.10"), which matches the print. The lead does not
-say that this formulation lives on the basis indexed by N_1 ∪ N_2 and uses
-the first-return map P rather than the operators of Section 4.2; the
-"(2,3) Cuntz–Li form" V_± on l^2(Z) written on
+equivalence ("Thm 4.3.10"), which matches the print, and notes that this
+formulation acts on the basis indexed by N_1 ∪ N_2 through the first-return
+map P rather than on the operators of Section 4.2; the
+"(2,3) Cuntz-Li form" V_± on l^2(Z) written on
 [[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/covariance_flip_no_go/_index|covariance_flip_no_go]]
 and
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/schreier_spectral_measure/_index|schreier_spectral_measure]]

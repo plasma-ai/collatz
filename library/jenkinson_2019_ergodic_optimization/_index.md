@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:30:59Z
 ---
 
 # Jenkinson (2019): Ergodic Optimization in Dynamical Systems
@@ -44,8 +44,8 @@ Oliver Jenkinson, *Ergodic optimization in dynamical systems*,
 arXiv:1712.02307v1 (2017; published Ergodic Theory Dynam. Systems 39 (2019)
 2593-2618; 26 pp.). Survey of ergodic optimization: maximizing orbits and
 invariant measures, maximum ergodic averages, subactions and the
-Mane-Conze-Guivarc'h lemma, typical periodic optimization. Pays three spine
-fronts at once, all prospective -- named tooling, consumed nowhere yet: the LP
+Mane-Conze-Guivarc'h lemma, typical periodic optimization. Bears on three
+spine fronts, all prospective -- named tooling, consumed nowhere yet: the LP
 hook composing [[../wiki/theory/spine_potential/L142_syracuse_wedge_price/_index|L142's wedge
 price]] with [[../wiki/theory/spine_potential/L112_germ_channel_lockin/_index|L112's episode
 budget]], the LP kill probe over Markov measures with drift >= 0 carried by
@@ -53,8 +53,9 @@ budget]], the LP kill probe over Markov measures with drift >= 0 carried by
 derandomization-transfer door]], and
 [[../wiki/research/spine_potential/negation_mirror_transfer_l143/doors/component_level_blindness/_index|L143's
 component-level-blindness door, which names a coboundary-style annihilation
-argument as the machinery its component calculus needs -- the
-subaction / Mane-Conze-Guivarc'h toolkit this survey carries]].
+argument as the machinery its component calculus needs]]; the survey's
+subaction / Mane-Conze-Guivarc'h toolkit is a candidate for that machinery,
+not a supply of it, and the result page records the missing bridges.
 
 **Read status: claims checked for the selected maximum-average and revelation
 interface.** The

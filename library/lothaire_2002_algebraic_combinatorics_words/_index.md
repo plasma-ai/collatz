@@ -16,7 +16,7 @@ license:
   lothaire_2002_algebraic_combinatorics_words.pdf: reserved
   lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf: unstated
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T07:08:31Z
+updated: 2026-10-07T20:08:07Z
 ---
 
 # Lothaire (2002), chapter 2: Sturmian words
@@ -26,8 +26,8 @@ updated: 2026-10-07T07:08:31Z
 [[lothaire_2002_algebraic_combinatorics_words/lemma_2_1_14|lemma_2_1_14]]: Lemma 2.1.14 (chapter file page 51): a mechanical word with slope
 alpha is balanced of slope alpha, purely periodic if alpha is rational
 and aperiodic if alpha is irrational, for every intercept rho and for
-lower and upper words alike; with Theorem 2.1.5 it gives "a lower
-mechanical word of irrational slope is Sturmian at every intercept".
+lower and upper words alike; with Theorem 2.1.5 it gives that a lower
+mechanical word of irrational slope is Sturmian at every intercept.
 
 [[lothaire_2002_algebraic_combinatorics_words/lothaire_2002_algebraic_combinatorics_words.pdf|lothaire_2002_algebraic_combinatorics_words.pdf]]: ...
 
@@ -179,19 +179,19 @@ theorem: the former is not in chapter 2 at all, the latter is chapter
 
 **Hooks.**
 [[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_proof|L346's proof]]
-cites "e.g. Lothaire, Algebraic Combinatorics on Words, ch. 2" as the
-carrier of the classification "an infinite balanced binary word is
-either ultimately periodic or Sturmian ... skew words are ultimately
-periodic": Theorem 2.1.5 read as a dichotomy, with Proposition 2.1.11
-for the rational-slope case; the chapter has no "skew";
+names Theorem 2.1.5 as the textbook form of its classical import "An
+infinite balanced binary word is either ultimately periodic or
+Sturmian", with "skew words are ultimately periodic": Theorem 2.1.5
+read as a dichotomy, with Proposition 2.1.11 for the rational-slope
+case; the chapter has no "skew";
 [[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]] names
 the same "Morse-Hedlund/Lothaire balanced-word classification" as a
 flagged import.
 [[../wiki/theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]] and
 [[../wiki/theory/g2_divergence/z/L362_zk_fence_sentence/_proof|its proof]]
-import "a lower mechanical word of irrational slope is Sturmian:
-aperiodic and 1-balanced, at every intercept (Morse-Hedlund /
-Lothaire)": Lemma 2.1.14 (for lower and upper words and every ρ) with
+import, credited to Morse-Hedlund / Lothaire, "a lower mechanical
+word of irrational slope is Sturmian: aperiodic and 1-balanced, at every
+intercept": Lemma 2.1.14 (for lower and upper words and every ρ) with
 Theorem 2.1.5. L346's lemma package's "Sturmian = 1-balanced aperiodic
 = mechanical with irrational alpha" is Theorem 2.1.13, which it credits
 to Morse–Hedlund alone, as the chapter's notes do. The primary source

@@ -16,7 +16,7 @@ license:
   korobov_1972_sbornik_english.pdf: reserved
   korobov_1972_sbornik_russian.pdf: reserved
 created: 2026-09-09T20:39:32Z
-updated: 2026-10-07T08:52:04Z
+updated: 2026-10-07T19:32:00Z
 ---
 
 # Korobov (1972): distribution of digits in periodic fractions
@@ -128,8 +128,8 @@ prime divisors through equality (6). Section 2 (662–670 / 667–676): Lemma
 (655 / 660–661) as N_P = P/q^n + O(m^{1/2+ε}) for any ε > 0, so that
 blocks are uniformly distributed in the part m^{1/2+ε} < P < τ of the
 period (the theorem's own hypotheses were not read); Lemma 3
-(665–666 / 671), a Vinogradov-type mean-value bound for the double sum
-(26); and then, for p prime, m = p^α and β, τ, τ′ as in (7) and (9),
+(665–666 / 671), a bound for the double sum (26) through the number
+N_{k,n}(P) of solutions of Vinogradov's system; and then, for p prime, m = p^α and β, τ, τ′ as in (7) and (9),
 [[korobov_1972_sbornik/theorem_4|Theorem 4]] (666 / 671–672): if
 (q, p) = 1, (a, p) = 1, α > 12β, γ = 1/(3·10⁶) and r is defined by
 P^r = p^α, then for 1.5 < r < α/(8β),
@@ -172,8 +172,8 @@ p = 3, q = 2 (where (7) gives β = 1), not a printed statement.
 prime_power_conductor_frontier lead]] and
 [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/_index|its
 leads index]] assign the p = 3, k → ∞, full-index ⟨2⟩ regime to
-"Korobov's (1972; book 1992)" on the authority of Shparlinski's 2016
-survey and price the bounds as equidistribution;
+Korobov (this paper and the 1992 book) on the authority of Shparlinski's
+2016 survey and price the bounds as equidistribution;
 [[../wiki/research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality/_index|coset_minimum_duality]]
 files the paper in the "Stoneham/Korobov normality line" and the
 "Korobov/Konyagin–Shparlinski class";

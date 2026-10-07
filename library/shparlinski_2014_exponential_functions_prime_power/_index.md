@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T11:41:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:40:48Z
 ---
 
 # Shparlinski (2014): distribution of exponential functions modulo a prime power
@@ -156,11 +156,13 @@ states no other restriction on N. Recorded as a fact about the print,
 not repaired here; no page uses the statement in an argument. One
 unverified observation on the proof (page 228), glanced at to locate the
 gap and not checked: the printed choice of the auxiliary modulus,
-s ≤ M^γ < ps, does not produce the two lines that follow it (the bound
-ϑ ≤ 2η on the exponent defined by M^ϑ = s, and the term M^{1−γ} in place
-of MN/s), which fit a choice of s near N M^γ; a divisor of q of that
-size exists only when N M^γ ≤ q, which is where a restriction on N of
-that shape would enter. No hypothesis is supplied here.
+s ≤ M^γ < ps, gives ϑ ≤ γ for the exponent defined by M^ϑ = s, so the
+next line's bound ϑ ≤ 2η holds (the proof first assumes N ≥ M^{1/2}, so
+2η ≥ 1), but it gives MN/s < p N M^{1−γ}, not the term M^{1−γ} that the
+final display puts in place of MN/s; that term fits a choice of s near
+N M^γ (which also gives ϑ = η + γ ≤ 2η), and a divisor of q of that size
+exists only when N M^γ ≤ q, which is where a restriction on N of that
+shape would enter. No hypothesis is supplied here.
 
 **Section 3: the generator (pages 228–230).** The sequence (5) is
 eventually periodic: there are T ≥ 1 and ℓ ≥ 0 with u_n = u_{n+T} for

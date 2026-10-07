@@ -2,13 +2,13 @@
 name: hieronymi_2021_decidability_sturmian_words
 title: "Hieronymi et al. (2021): Decidability for Sturmian words"
 desc: |
-  Hieronymi et al. (2024): first-order statements about Sturmian words are
+  Hieronymi et al. (2021): first-order statements about Sturmian words are
   decidable, with automated proofs via Ostrowski automata.
 tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:29:45Z
 ---
 
 # Hieronymi et al. (2021): Decidability for Sturmian words
@@ -41,8 +41,9 @@ statements about Sturmian words — with quantification over the slope — are
 decidable, by proving that the expansions of Presburger arithmetic by a single
 Sturmian word are uniformly ω-automatic through the general Ostrowski adder of
 Baranwal, Schaeffer and Shallit, and demonstrates the Pecan prover re-deriving
-classical Sturmian theorems automatically. The decidability layer
-above the Hieronymi-Terry adder, on the same prospective hooks:
+classical Sturmian theorems automatically. The decidability layer that
+extends the Hieronymi-Terry line (fixed quadratic slopes) to all irrational
+slopes, on the same prospective hooks:
 [[../wiki/research/g0_cycles/w92_window_l229/doors/zero_bin_automaton/_index|L229's corner-word
 regularity question]] and the models area's survivor-automaton laws
 ([[../wiki/research/models_computation/congruence_covering_partition_l68/doors/ndk_growth_law/_index|L68's

@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-07T13:19:57Z
+updated: 2026-10-07T19:27:55Z
 ---
 
 # Flatto–Lagarias–Pollington (1995): the range of {ξ(p/q)^n}
@@ -107,9 +107,11 @@ t ≥ 1/q and (C2*) qt − 1 ≤ (p − q)s ≤ q − pt by a partial decoupling
 the integer parts alone, applicable only for q < p ≤ q^2; for 3/2 the
 widest band is [1/5, 4/5], and page 128 recalls Pollington's 1981 result
 that Z_{3/2}(4/65, 1 − 4/65) has positive Hausdorff dimension. Theorem
-1.3 and Corollary 1.3a (page 129) give Tijdeman-type existence (at least
-one, then exactly one member per unit interval), and Corollary 1.4a
-records Z_{3/2}(s, s + 1/3) = ∅ for s = 0, 1/6, 1/3, 1/2 and 2/3.
+1.3 (page 129, for p ≥ 2q − 1) gives Tijdeman-type existence, at least
+one member in each interval [m + a/(p − q), m + (a + q − 1)/(p − q)],
+and Corollary 1.3a (for p > q^2) exactly one member in each unit
+interval [m, m + 1); Corollary 1.4a records Z_{3/2}(s, s + 1/3) = ∅ for
+s = 0, 1/6, 1/3, 1/2 and 2/3.
 
 The corpus consumes the paper as a method quarry and a calibration, never
 as a lemma. The primary consumer is
@@ -135,8 +137,8 @@ files the ‖(3/2)^n‖ genre as the wrong completion (archimedean bounds);
 names the paper's ×(p/q) orbit-gap bounds as the register its Theorem W
 reformulation of P5 lands in;
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/growing_depth_offset_window/_index|growing_depth_offset_window]]
-cites the paper only as one of the bodies that lead lumps into a single
-Mahler-3/2 register, and does not presume that one published statement
+cites the paper only as one of the bodies the steady-drift lead lumps
+into a single Mahler-3/2 register, and does not presume that one published statement
 family covers both its G1 door and the g2p door;
 [[../wiki/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index|dual_completion_demand_law]]
 names the 1/3 corridor (displays (1.1)–(1.2)) as a published row its

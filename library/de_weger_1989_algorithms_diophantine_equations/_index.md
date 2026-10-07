@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:23:06Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:28:02Z
 ---
 
 # de Weger (1989): Algorithms for Diophantine Equations
@@ -34,9 +34,11 @@ Benne M. M. de Weger, *Algorithms for Diophantine Equations*, CWI Tract
 **65**, Centrum voor Wiskunde en Informatica, Amsterdam, 1989, 212 pages,
 ISBN 90 6196 375 3. The tract publishes the author's Leiden research of
 1983–1987 under R. Tijdeman and F. Beukers (Acknowledgments), Chapter 4
-being joint work with A. Pethő and Chapter 8 with N. Tzanakis; "the
-results of this chapter have been published in de Weger [1987]" opens
-Chapter 5 (page 102). No DOI is recorded, and a Crossref bibliographic
+being joint work with A. Pethő and Chapter 8 with N. Tzanakis; "The
+results of this chapter have been published in de Weger [1987]." opens
+both Chapter 5 (page 102) and Chapter 6 (page 115), and the bibliography
+(page 212) lists an erratum to that paper in J. Number Theory 31 (1989),
+88–89. No DOI is recorded, and a Crossref bibliographic
 query returned nothing usable. The paper of de Weger [1987], J. Number
 Theory 26 (1987) 325–367, is held and carded at
 [[de_weger_1987_exponential_diophantine_lattice_reduction/_index|de Weger (1987)]],
@@ -138,7 +140,9 @@ pure-form frame. The neighboring cards on the linear-forms shelf are
 **Read status: claims checked.** Lemma 2.6 with its constant table and
 the following remark (pages 31–32), the height definition (page 24) and
 the Tijdeman quotation of page 102 were read clause by clause on the page
-images of the CWI scan; L591's transcription (B.1)–(B.2) and its table
+images of the CWI scan, with the opening sentences of Chapters 5 and 6
+(pages 102 and 115) and the bibliography entries for de Weger [1987] and
+Yu (page 212); L591's transcription (B.1)–(B.2) and its table
 match the print. Section 2.4 quotes the lemma from Yu [1987] without
 proof, and Yu's proof is not verified here.
 

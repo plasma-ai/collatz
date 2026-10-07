@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T14:11:44Z
+updated: 2026-10-07T19:39:13Z
 ---
 
 # OpenAI (2026): Primitive roots for every admissible integer base
@@ -69,7 +69,7 @@ after the proof of Theorem 1.1, and Remark 2.5: their hypotheses and
 statements were read clause by clause in the converter's reading copy and
 checked against the page images of pages 1-8 of the held PDF. Read, not
 verified: the proofs of Lemmas 2.3 and 2.4 and the proof of Theorem 1.1
-(pages 6-7), and the statement of Lemma 9.1 (reading copy only). Not read
+(pages 6-7), and the statement of Lemma 9.1 (page 60). Not read
 beyond their headings and the sentences naming the companion preprints:
 Sections 3-8, Section 9.2, Sections 10-12 and Appendix A (pages 8-90). No
 proof is verified here; Theorem 1.2, Proposition 2.1 and Proposition 2.2
@@ -77,12 +77,12 @@ are consumed as claimed, and so are the companion preprints' inputs.
 
 ## Contents
 
-Objects (Section 1, page 2). For an integer a and a prime p not dividing a,
-ord_p(a) is the least positive k with a^k = 1 (mod p); a is a primitive root
-modulo p when ord_p(a) = p - 1; and a is admissible when a is neither -1 nor
-the square of an integer, the two conditions necessary for primitive-root
-behaviour at infinitely many primes. In the prime-counting arguments log is
-the natural logarithm and L = log x.
+Objects (Section 1, pages 2 and 5). For an integer a and a prime p not
+dividing a, ord_p(a) is the least positive k with a^k = 1 (mod p); a is a
+primitive root modulo p when ord_p(a) = p - 1; and a is admissible when a is
+neither -1 nor the square of an integer, the two conditions necessary for
+primitive-root behaviour at infinitely many primes. In the prime-counting
+arguments log is the natural logarithm and L = log x.
 
 Results.
 [[openai_2026_primitive_roots_every_admissible_integer_base/theorem_1_1|Theorem 1.1]]
@@ -117,10 +117,11 @@ q <= exp(L^{0.3}), the primes p in (x, 2x] that split completely in
 Q(mu_q, a^{1/q}) number <<_a x/(q(q - 1)L) + x^{1 - delta_0}, the implied
 constant and the x threshold independent of q; for a = 2 every prime
 q >= 5 is allowed, with absolute constants. Lemma 2.3 (page 6) is the
-splitting test (p splits completely iff p = 1 (mod q) and
-a^{(p - 1)/q} = 1 (mod p)), and Lemma 2.4 (page 6) chooses, with M eight
-times the product of the odd primes dividing a, a class u (mod M) meeting
-Proposition 2.1's conditions on which every prime has (a|p) = -1. The
+splitting test (for a nonzero integer a and primes p, q with p not dividing
+aq, p splits completely iff p = 1 (mod q) and a^{(p - 1)/q} = 1 (mod p)),
+and Lemma 2.4 (page 6) chooses, with M eight times the product of the odd
+primes dividing a, a class u (mod M) meeting Proposition 2.1's conditions on
+which every prime has (a|p) = -1. The
 proof of Theorem 1.1 (page 7) takes Proposition 2.1's primes on
 Lemma 2.4's class; Euler's criterion makes the index (p - 1)/ord_p(a) odd;
 an index divisor equal to Q forces p to divide the product of |a^j - 1|
@@ -148,17 +149,18 @@ of that preprint cited in Section 10); two more companion preprints supply
 lemmas there (*Prime Predecessors with an Even Number of Prime Factors*,
 Section 3;
 *Weighted dilation graphs, smooth shifted primes and totient fibers*,
-Lemmas 2.9 and 7.4, reproved here); and the method of Sections 3-8 follows
-the companion *Quasi-Riemann Hypothesis* preprint. "Unconditional" means
-that no Riemann hypothesis or other unproved hypothesis is assumed, not
-that the argument stands apart from the rest of the release, every part of
-which is unrefereed. The paper does not prove Artin's conjectured
-asymptotic or any positive density of primes with a given primitive root;
-the density of primes with primitive root 2 remains Hooley's theorem under
-the Riemann hypothesis for the Kummer fields' Dedekind zeta functions. It
-says nothing about which primes divide a prescribed integer, about the
-order of 2 modulo a composite modulus, or about two bases being primitive
-roots at the same prime.
+Lemmas 2.9 and 7.4, reproved here); and Sections 3-8 construct over each
+fixed F the coefficient reflection and additive probe that the companion
+*Quasi-Riemann Hypothesis* preprint develops over Q(sqrt(-3)) (page 3).
+"Unconditional" means that no Riemann hypothesis or other unproved hypothesis is
+assumed, not that the argument stands apart from the rest of the release, every
+part of which is unrefereed. The paper does not prove Artin's conjectured
+asymptotic or any positive density of primes with a given primitive root; the
+density of primes with primitive root 2 remains Hooley's theorem under the
+Riemann hypothesis for the Kummer fields' Dedekind zeta functions. It says
+nothing about which primes divide a prescribed integer, about the order of 2
+modulo a composite modulus, or about two bases being primitive roots at the same
+prime.
 
 - [[openai_2026_primitive_roots_every_admissible_integer_base/theorem_1_1|Theorem 1.1: at least c_a x/(log x)^2 primes in (x, 2x) with primitive root a]].
 
@@ -172,9 +174,9 @@ its
 state the reservoir as a thin supply the preprint claims unconditionally
 (claims checked, proof not verified) and keep the GRH clause only for
 positive density; the market's row is killed for L568's every-rung target
-by L73 (vi), since the rungs that target needs have no prime divisor with
-primitive root 2, so the three bridges THIN-ARTIN, CRT-ORDER and DL-POSITION
-no longer serve it. The row's target,
+by L73 (vi), since that target needs rungs with E odd and k even, none of
+whose prime divisors has primitive root 2, so the three bridges THIN-ARTIN,
+CRT-ORDER and DL-POSITION no longer serve it. The row's target,
 [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|L568's dlog-avoidance lead, which needs primes of large base-2 order dividing specific conductors 2^E - 3^k]],
 is a prospective hook: a count of primes in dyadic intervals says nothing
 about the prime divisors of a prescribed thin sequence. The corpus's own

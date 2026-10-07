@@ -5,15 +5,16 @@ desc: |
   Morse–Hedlund (1940): the comparison (1-balance) condition on two-symbol
   cell-sequences; frequency and the irrational/skew/periodic trichotomy;
   representation by the mechanical sequences T(c, alpha), T'(c, alpha)
-  (Theorem 5.3); n + 1 chains of each length (Theorems 3.5-3.7); the
-  recurrency function R(n, alpha) = D_{nu+1} + D_nu + n - 1 for
+  (Theorem 5.3); n + 1 different n-chains for skew and irrational series,
+  and for periodic ones below the period (Theorems 3.5-3.7); for irrational
+  alpha the recurrency function R(n, alpha) = D_{nu+1} + D_nu + n - 1 for
   D_nu <= n < D_{nu+1} (Theorem 10.1 with (10.15) and (11.2)). The general
   complexity theorem is cited to the 1938 paper, not printed here.
 tags: []
 sources: []
 license: unstated
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T07:54:03Z
+updated: 2026-10-07T19:38:08Z
 ---
 
 # Morse–Hedlund (1940): Sturmian trajectories
@@ -142,11 +143,12 @@ similar; Corollary: a skew Sturmian series is symmetric.
 (page 12): two irrational Sturmian trajectories of the same frequency
 share, for each positive integer n, one set of n-chains with exactly
 n + 1 members.
-The proofs of Theorems 3.5 and 3.6 take the lower bound "at least n + 1
-different n-chains" for a non-periodic sequence from SD § 7 ("the
-arguments given in SD concern blocks, but similar arguments apply to
-chains", page 11): the general complexity theorem is invoked here, not
-printed.
+The proof of Theorem 3.5 takes the lower bound "at least n + 1
+different n-chains" for n below the minimum cell-period from SD § 7
+("the arguments given in SD concern blocks, but similar arguments apply
+to chains", page 11), and the proofs of Theorems 3.6 and 3.7 (page 12)
+use the same bound for non-periodic series without a further citation:
+the general complexity theorem is invoked here, not printed.
 
 **Mechanical sequences (§ 4, pages 13–17).** For α > 0 and real c, the
 point set (4.0) ⋯, c − 2β, c − β, c, c + β, c + 2β, ⋯ (β = 1/α) has the

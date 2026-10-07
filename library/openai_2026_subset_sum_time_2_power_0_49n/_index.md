@@ -4,15 +4,16 @@ title: "OpenAI (2026): Subset Sum in Time $O(2^{0.49n})$"
 desc: |
   A uniform randomized classical algorithm deciding worst-case Subset Sum
   with error at most 1/3 in at most C_c 2^(0.49 n) word operations on every
-  execution, for n integers and a target of bit length at most n^c on a word
-  RAM with word length about 4(n + b + log n): a fixed reduction of the
-  exponential rate below the 2^(n/2) meet-in-the-middle scale, decision only.
+  execution, for n >= N_c integers and a target with largest bit length
+  b <= n^c, on a word RAM with word length about 4(n + b + log n): a fixed
+  reduction of the exponential rate below the 2^(n/2) meet-in-the-middle
+  scale, decision only.
   Unrefereed release preprint; claims checked in the PDF, proofs not verified.
 tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T14:10:42Z
+updated: 2026-10-07T19:38:48Z
 ---
 
 # OpenAI (2026): Subset Sum in Time $O(2^{0.49n})$

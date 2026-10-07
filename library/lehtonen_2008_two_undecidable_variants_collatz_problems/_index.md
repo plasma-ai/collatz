@@ -4,16 +4,16 @@ title: "Lehtonen (2008): two undecidable variants of Collatz's problems"
 desc: |
   Lehtonen, Theoret. Comput. Sci. 407 (2008) 596–600, held as the publisher
   PDF (term reserved). Theorem 6: with recursive sets A_t partitioning the odd
-  numbers, "some iterate reaches 1" is undecidable for f(n) = 3n + t on A_t,
-  |t| ≤ 9, and n/2 on even n; Theorem 8: a recursive bijection of N for which
-  "n lies on a finite cycle" is undecidable, posed after Collatz's 1932
-  permutation. Both by a ternary coding of Turing machine computations.
+  numbers, whether some iterate reaches 1 is undecidable for f(n) = 3n + t on
+  A_t, |t| ≤ 9, and n/2 on even n; Theorem 8: a recursive bijection of N for
+  which whether n lies on a finite cycle is undecidable, posed after Collatz's
+  1932 permutation. Both by a ternary coding of Turing machine computations.
   Claims checked; proofs not verified.
 tags: []
 sources: []
 license: reserved
 created: 2026-10-07T02:02:46Z
-updated: 2026-10-07T13:41:39Z
+updated: 2026-10-07T19:35:39Z
 ---
 
 # Lehtonen (2008): two undecidable variants of Collatz's problems
@@ -58,21 +58,26 @@ captures]]) continues Section 3 with a binary coding and five affine pieces.
 
 ## Digest and reading status
 
-Section 1 (page 596) states the 3n + 1 conjecture and the method: a coding of
-Turing machine computations as natural numbers written in ternary, chosen so
-that an affine step on the code extends the coded computation by one digit.
+Section 1 (page 596) states the 3n + 1 conjecture and the method, a coding of
+Turing machine computations as natural numbers; Section 2 writes the codes in
+ternary, so that an affine step on a code extends the coded computation by one
+digit.
 
 Section 2 (pages 597–599). Problem 1: given f : N → N and n ∈ N, decide
 whether f^(k)(n) = 1 for some k ∈ N. Conjecture 2 is Collatz's conjecture for
 C(n) = 3n + 1 on odd n and n/2 on even n; Conjecture 3, that Problem 1 is
 decidable for C, is recorded as open with it, and Conway's undecidable
-variant of Problem 1 is cited. Definition 4 (page 597) codes a Turing machine
-M (alphabet, states, transition list), an initial instantaneous description
-w_0 and a computation w_0 ⊢ w_1 ⊢ ... ⊢ w_l as the ternary word
-C(M # w_0 # w_1 # ... # w_l # α), an odd number of a recognisable form, the
-paper's (3), with α a prefix of the next description. Lemma 5 (page 598): for
-every natural m some t with |t| ≤ 9 makes 3m + t divisible by four and not by
-eight with (3m + t)/4 not of the form (3).
+variant of Problem 1 is cited. Definition 4 (page 597) codes the words that
+describe a Turing machine M (alphabet, states, transition list) and its
+instantaneous descriptions letter by letter into codewords over {0, 2} and
+puts the digit 1 in front, so every code C(w), read in ternary, is odd. The
+paper's form (3) (page 597) is n = C(M # w_0 # w_1 # ... # w_l # α), with
+w_0 a legal initial description, w_0 ⊢ w_1 ⊢ ... ⊢ w_l, α free of #, and n,
+as a word, a prefix of the code C(M # w_0 # ... # w_l # w_(l+1) #) of the
+computation one step longer: the incomplete code of an unfinished
+computation. Lemma 5 (page 598): for every natural m some t with |t| ≤ 9
+makes 3m + t divisible by four and not by eight with (3m + t)/4 not of the
+form (3).
 [[lehtonen_2008_two_undecidable_variants_collatz_problems/theorem_6|Theorem
 6 (page 598): there is a choice of recursive sets A_t, t = −9, ..., 9,
 partitioning the odd natural numbers, such that Problem 1 is undecidable for

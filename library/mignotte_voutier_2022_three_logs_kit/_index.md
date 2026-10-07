@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:35:21Z
 ---
 
 # Mignotte–Voutier (2022): A kit for linear forms in three logarithms
@@ -43,17 +43,17 @@ bibliographic home name, not the held edition's date. Held as
 
 The catalog characterizes the kit as a worked technique, with publicly shared
 code and examples, for explicit lower bounds on forms in three complex
-logarithms of algebraic numbers. Its descriptions of constants as
-“significantly sharper” than general Baker–Matveev bounds and as the
-“sharpest explicit three-log constants published” remain unverified catalog
-characterizations. The selected reading does not establish those comparisons,
-the examples, or the shared code.
+logarithms of algebraic numbers. The abstract (page 1) says the technique can
+produce bounds “significantly better than general results on lower bounds for
+linear forms in logarithms”; that comparison is the authors' claim. The
+selected reading does not establish it, the examples, or the shared code, and
+nothing read supports calling the kit's constants the sharpest published.
 
 The catalog holds the source for
 [[../wiki/research/g1_tower/recycling_funnel_l427/doors/above_fence_boundary/_index|L427's
 above-fence-boundary door, which records that an unfenced analog
-of PW-2 -- an inhomogeneous form of the L328 genre, the shape of the
-collar O*L3 - log2(u) -- is nothing the corpus has]]. This catalog hook
+of PW-2 -- the inhomogeneous form of the L328 genre -- is nothing the
+corpus has]]. This catalog hook
 remains prospective: the catalog records no named supplier or carried use
 there. The door itself has not been re-examined in this source account.
 

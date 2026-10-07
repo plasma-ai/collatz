@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-07T04:31:55Z
+updated: 2026-10-07T20:08:03Z
 ---
 
 # problems/collatz
@@ -26,8 +26,8 @@ no-divergence problems, and the literature's partial results are its claims.
 
 [[problems/collatz/no_divergent_orbit/_index|no_divergent_orbit/]]: No positive
 integer has a shortcut-map orbit tending to infinity. Open; no published result
-settles it, the density results are partial claims on the conjecture, and L529
-with the horns L527 and L528 is the project's shell.
+settles it, the partial results are claims on the conjecture, and L529 with the
+horns L527 and L528 is the project's shell.
 
 [[problems/collatz/no_nontrivial_cycles/_index|no_nontrivial_cycles/]]: The only
 cycle of the shortcut map T on the positive integers is {1, 2}. Open; the

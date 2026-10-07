@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:59:59Z
-updated: 2026-10-07T06:07:46Z
+updated: 2026-10-07T19:45:55Z
 ---
 
 # Theorem 4.10: nonconvergent trajectories cannot avoid 2, 3, 4, 6 mod 8
@@ -47,7 +47,12 @@ The arXiv text adds that Theorems 4.9 and 4.10 "are also not difficult to
 prove by hand", that neither manual nor automated proofs are known for
 0, 1, 5, 7, and poses Conjectures 4.11–4.14 (classes 1, 5, 7, and 5 or 7)
 with a $500 reward; footnote 12 notes that the case 0 follows from the
-case 5 by Figure 1, and the versions with {1, 5} and {1, 7} are proved.
+case 5 by Figure 1, and the text adds that the versions of Conjecture
+4.14 with {1, 5} and {1, 7} are proved, manually and automatically.
+The four classes are settled one at a time: each subsystem's
+termination answers the question for its own residue class (page 34),
+so the theorem says that a nonconvergent trajectory meets each of the
+classes 2, 3, 4 and 6, not merely their union.
 
 ## Proof and use
 

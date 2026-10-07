@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T03:20:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:25:14Z
 ---
 
 # chamberland_1996_continuous_extension_real_line/extension_definition
@@ -98,7 +98,7 @@ This is a definition extraction, not a theorem or a proof extraction. The
 agreement clause is located immediately after the defining display on
 printed page 2; its justification is not checked here. No source proof has
 been read or verified. Other text on those pages, including dynamics
-assertions, is outside this coverage; PDF pages 3–18 remain uninspected.
+assertions, is outside this coverage; PDF pages 3–18 were outside this reading.
 No attracting-cycle result, analytical inequality, or cocycle argument is
 extracted. The comparisons are author checks, not independent verification.
 

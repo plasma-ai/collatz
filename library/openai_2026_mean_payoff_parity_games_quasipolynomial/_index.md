@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T14:11:44Z
+updated: 2026-10-07T19:37:07Z
 ---
 
 # OpenAI (2026): Mean-payoff parity games in quasipolynomial time
@@ -80,12 +80,13 @@ winning on it and one positional Min strategy forcing strictly negative liminf
 payoff off it, which the paper takes from the
 [[openai_2026_deterministic_quasipolynomial_mean_payoff_games/theorem_1_1|deterministic companion's Theorem 1.1]]
 and its Corollary 7.1, converting vertex rewards to edge weights w(v, u) =
-r(v). Lemma 2.2 (page 4) gives a uniform prefix bound -(N-1)W_H for a
-positional Max strategy on an arena of size N won everywhere. Theorem 3.2 (page
+r(v). Lemma 2.2 (page 4) gives a uniform prefix bound -(N-1)W_H for one
+positional Max strategy on a nonempty arena of size N on which Max wins
+ordinary mean payoff from every vertex. Theorem 3.2 (page
 7) proves determinacy of the conjunction, with a conjunction-winning Max
 strategy of uniform prefix bounds; Theorem 4.1 (page 10) is a bounded-dominion
 recursion in the reduced-precision style whose labels are correct on every
-dominion below the given size bounds for each player; Proposition 5.1 (page
+dominion of size at most the given bound for its player; Proposition 5.1 (page
 11) counts 2^(O((log_2(n+2))^2)) mean-payoff queries, each of encoding length
 polynomial in L+2, with the remaining work quasipolynomial in n and polynomial
 in L.
@@ -106,5 +107,6 @@ the release README warns that unformalized results "could have issues".
 the one corpus entry that conjoins an omega-regular objective with an energy
 condition. As posed that stratum has a single chooser, for which parity and
 energy conditions were already decidable in polynomial time, so this is a
-qualifying note: the preprint would matter for a two-player formulation or for
-rewards of large binary length. No lead is opened and no verdict changes.
+qualifying note: the preprint would matter only for a two-player formulation,
+where it handles rewards of large binary length. No lead is opened and no
+verdict changes.

@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:30:59Z
 ---
 
 # Kontorovich–Lagarias (2009): Stochastic Models for the 3x + 1 and 5x + 1 Problems
@@ -64,8 +64,12 @@ each in the corpus's words with its defining formula]]. Read status for that
 account: **claims checked, author comparison only**, for the clauses of
 Theorems 4.1–4.4 and the selected definition/model/statistic text at the
 locations above. The separately labeled two-segment passage was compared
-as source prediction/discussion; its Figure 4.4 reference, numerical values,
-and empirical comparison were not validated. The account records the unresolved
+as source prediction/discussion; its Figure 4.4 reference and empirical
+comparison were not validated, and its slopes, recomputed against its vertices
+on 2026-10-07, show a misprint: the printed second slope
+$(\frac12\log\frac34)^{-1}\approx-0.1453$ disagrees with the vertices'
+$\frac12\log\frac34\approx-0.1438$; L192's rrw_extremal_shapes lead quotes
+the printed $-0.1453$. The account records the unresolved
 underlying walk, stopping-time and $\sigma_\infty$ definitions and the absence
 of a deterministic-transfer or consumer-application check. No source proof or
 original cited work was checked. This bounded author account adds exact
@@ -75,8 +79,8 @@ whole-source, independent-fidelity, proof, or application coverage.
 ## Digest and reading status
 
 Alex V. Kontorovich and Jeffrey C. Lagarias, *Stochastic models for the 3x+1 and
-5x+1 problems*, arXiv:0910.1944v1 (2009; published in "The Ultimate Challenge:
-The 3x+1 Problem", AMS, 2010; 66 pp.). Builds the repeated-random-walk and
+5x+1 problems*, arXiv:0910.1944v1 (2009, 66 pp.; published in "The Ultimate
+Challenge: The 3x+1 Problem", AMS, 2010). Builds the repeated-random-walk and
 branching-process models for 3x+1 orbits side by side with their 5x+1 twins,
 where the same heuristics predict divergence — the canonical negative control
 against arguments that "prove too much". Consumed at lead grade only — tier-0

@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:42:05Z
 ---
 
 # Stewart (2013): On divisors of Lucas and Lehmer numbers
@@ -85,12 +85,14 @@ hypotheses does not check them for the lead's proposed parameters or audit its
 argument about orders. The source-to-consumer specialization and threshold
 obligations remain separate from this source reading.
 
-The existing digest also records proposed threshold uses at
-[[../wiki/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index|L80's coprime-base-points door]]
-and
+The existing digest also records a proposed threshold use at
+[[../wiki/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index|L80's coprime-base-points door]],
+which names extracting the theorem's thresholds as one route through it;
+Stewart-grade as the label for a missing rank input at
 [[../wiki/research/g0_cycles/area1_shell_l372/doors/level_uniform_certificates/_index|L372's level-uniform certificates door]],
-a restatement at L526's mixed_exponent_prime_frontier route, and a comparison
-with Bugeaud–Corvaja–Zannier gcd bounds on the wild-places side of the wall.
+which does not cite the theorem itself; a restatement at L526's
+mixed_exponent_prime_frontier route; and a comparison with
+Bugeaud–Corvaja–Zannier gcd bounds on the wild-places side of the wall.
 These other hooks retain their status as existing corpus references; their
 parameter checks, thresholds and proposed rank/order implications have not
 been examined here. The source proof and those application bridges remain

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:09:37Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:40:41Z
 ---
 
 # Theorem 1: the one-big-place linear independence measure
@@ -25,49 +25,46 @@ updated: 2026-10-05T06:03:24Z
 Setting (pages 1–2). K is a number field of degree κ, M_K its places,
 |p|_v = p^{−1} for finite v | p and |x|_v = |x| for x ∈ Q, v | ∞;
 κ_v = [K_v : Q_v]; H(α⃗) = Π_{v ∈ M_K} |α⃗|_v^{κ_v/κ} with
-|α⃗|_v = max_i |α_i|_v, and H(α) = H((1, α)). Suppose q ∈ K and
-w ∈ M_K satisfy |q|_w > 1 and |q|_v ≤ 1 for all v ∈ M_K \ {w}. Suppose
-P(x, y) ∈ K[x, y] and Q(x) ∈ K[x] satisfy d := deg_y P(x, y) ≥ 1 and
-P(n, q^n) Q(n) ≠ 0 for all n ∈ Z_{>0}; put
-Π_n(z) = Π_{k=1}^{n} P(k, z^k)/Q(k) (n ∈ Z_{≥0}) (1.1) and
+|α⃗|_v = max_i |α_i|_v, and H(α) = H((1, α)). The hypothesis on q:
+q ∈ K and a place w ∈ M_K with |q|_w > 1 and |q|_v ≤ 1 at every other
+place v ≠ w. The data: P(x, y) ∈ K[x, y] and Q(x) ∈ K[x] with
+d := deg_y P(x, y) ≥ 1 and P(n, q^n) Q(n) ≠ 0 for every n ≥ 1, the
+products Π_n(z) = Π_{k=1}^{n} P(k, z^k)/Q(k) (n ∈ Z_{≥0}) (1.1) and
 
     f(z) = Σ_{n≥0} z^n / Π_n(q),   z ∈ C_w,
 
 C_w the completion of the algebraic closure of K_w; f is entire. Write
 P(x, y) = Σ_{ν=0}^{d} p_ν(x) y^ν.
 
-Theorem 1 (pages 2–3). Assume that the polynomials P(x, y), Q(x)
-satisfy (at least) one of the following two conditions:
+Theorem 1 (pages 2–3). Let P(x, y) and Q(x) meet at least one of
 
-- (a) p_d(x) does not depend on x, or
-- (b) p_0(x) and Q(x) do not depend on x.
+- (a) p_d(x) is independent of x;
+- (b) p_0(x) and Q(x) are both independent of x.
 
-Let m ∈ Z_{>0}, d_0 ∈ Z_{≥d}. Suppose numbers α_j ∈ K* and
-s_{j,k} ∈ Z_{>0} (1 ≤ j ≤ m, 0 ≤ k < d_0) satisfy the following three
-conditions:
+Fix m ≥ 1 and d_0 ≥ d, and take α_j ∈ K* and integers s_{j,k} ≥ 1
+(1 ≤ j ≤ m, 0 ≤ k < d_0) meeting all three of
 
-- (i) α_i α_j^{−1} ∉ q^Z for i ≠ j,
-- (ii) s_{j,k} ≤ deg p_d(x) for 1 ≤ j ≤ m and d ≤ k < d_0, and
-- (iii) if deg p_0(x) = deg Q(x), then α_j ∉ (a/b) q^{Z_{>0}} for all
-  j, where a and b are the leading coefficients of p_0(x) and Q(x),
-  respectively.
+- (i) α_i α_j^{−1} ∉ q^Z whenever i ≠ j;
+- (ii) s_{j,k} ≤ deg p_d(x) for 1 ≤ j ≤ m and d ≤ k < d_0;
+- (iii) when deg p_0(x) = deg Q(x), α_j ∉ (a/b) q^{Z_{>0}} for every j,
+  with a and b the leading coefficients of p_0(x) and Q(x).
 
-Then the numbers 1, f^{(σ)}(α_j q^k) (1 ≤ j ≤ m, 0 ≤ k < d_0,
-0 ≤ σ < s_{j,k}) are linearly independent over K. Moreover, there exist
-(effective) positive constants C_0 = C_0(P, Q, q) and
-H_0 = H_0(P, Q, q, m, d_0, α_j, s_{j,k}) such that for any vector
-A⃗ = (A_0, A_{j,k,σ}) ∈ K^{1+Σ_{j,k} s_{j,k}} \ {0⃗},
+Then 1 and the numbers f^{(σ)}(α_j q^k) (1 ≤ j ≤ m, 0 ≤ k < d_0,
+0 ≤ σ < s_{j,k}) are linearly independent over K. Quantitatively, there
+are positive constants, effective by the print, C_0 = C_0(P, Q, q) and
+H_0 = H_0(P, Q, q, m, d_0, α_j, s_{j,k}) such that every nonzero vector
+A⃗ = (A_0, A_{j,k,σ}) ∈ K^{1+Σ_{j,k} s_{j,k}} satisfies
 
     |A_0 + Σ_{j=1}^{m} Σ_{k=0}^{d_0−1} Σ_{σ=0}^{s_{j,k}−1}
         A_{j,k,σ} f^{(σ)}(α_j q^k)|_w
       ≥ |A⃗|_w exp(−C_0 m^{2/3} (log H)^{4/3}),
 
-where H = max{H(A⃗), H_0}.
+with H = max{H(A⃗), H_0}.
 
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** The statement and
-its setting were read on the page images of pages 2–3 of the arXiv PDF
+its setting were read on the page images of pages 1–3 of the arXiv PDF
 (identified on the source digest). The proof (§§ 2–4, pages 4–11) rests on
 Lemmas 1–3 quoted without proof from the Izvestiya paper and on Proposition 1
 (pages 7–8); it was read for structure only. The step the corpus cites is the

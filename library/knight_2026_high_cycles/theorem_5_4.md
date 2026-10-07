@@ -2,11 +2,11 @@
 name: knight_2026_high_cycles/theorem_5_4
 desc: |
   Knight's Theorem 5.4: the printed high-cycle exclusion, its fixed-length
-  and odd-term-count definitions, and unresolved boundary qualifications.
+  and odd-term-count definitions, and the trivial-cycle boundary at (2, 1).
 tags: []
 sources: []
 created: 2026-09-11T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:33:04Z
 ---
 
 # knight_2026_high_cycles/theorem_5_4
@@ -35,9 +35,10 @@ class of balanced or Christoffel words.
 **Read status: claims checked**, limited to the displayed statement and the
 listed definitions; the proof is unread. The displayed statement and the
 listed definitions were compared against page images. The trivial-cycle
-boundary and the correspondence to the corpus terminology remain unresolved.
-No complete, unqualified theorem import or blanket claims-checked status is
-asserted.
+boundary is the exception \((k,x)=(2,1)\) computed below, recorded on
+2026-10-07 in place of the earlier note that it was unresolved; the
+correspondence to the corpus terminology remains unresolved. No complete,
+unqualified theorem import or blanket claims-checked status is asserted.
 
 The proof begins immediately after the statement on printed page 8
 (PDF index 8). Only its heading was inspected for this location; its argument
@@ -118,8 +119,10 @@ Two further printed definitions specify the source's vectors:
 The ordering definition on page 2 is the meaning of high cycle used here.
 Definition 4.1 is retained with its own label; the later characterization
 results connecting its vector to that ordering have not been extracted.
-No equivalence with a balanced-word or Christoffel formulation is inferred
-from the floor formula.
+The opening sentence of printed page 6 (PDF index 6, file page 7) calls
+\(\mathbf v_h\) the well-known (upper) Christoffel word, citing Berstel et
+al. [3]; that identification is the source's, and no equivalence with the
+corpus's balanced-necklace formulation is drawn from it here.
 
 ## Boundary and consumer questions
 
@@ -127,16 +130,22 @@ The introduction explicitly recognizes \(1\to2\to1\). When reporting
 the circuit exclusion, it gives the exception \((k,x)=(2,1)\) across
 printed pages 2–3. Theorem 5.4's statement line, by contrast, does not
 express a nontrivial-cycle qualifier or an exceptional parameter pair.
-The inspected definitions do not settle how that boundary is intended in
-the printed high-cycle exclusion. This extraction neither inserts an
-exception into the quotation nor declares the theorem refuted.
+The definitions above settle the boundary case: at \((k,x)=(2,1)\) the
+parity vectors \(10\) and \(01\) give \(f=1\) and \(f=2\) by (2.1),
+so the only such cycle is \(1\to2\to1\), which is then both the circuit
+and the high cycle, and it consists of integers. Read literally, the
+statement line fails at that pair; an import carries the exception
+\((k,x)=(2,1)\) that the source states for circuits. The quotation above
+stays as printed.
 
 [[../wiki/theory/g0_cycles/L375_c1_kernel/_index|L375's prior-art comparison]]
-attributes a “positive-cycle balanced-necklace exclusion at the eligible
-abelianization” to Knight. Matching that description to the source requires
-identifying its objects with the high cycles defined at fixed \((k,x)\),
-including the positivity, period, and boundary conventions. That
-correspondence remains unestablished here. The link records the source of
+cites Theorem 5.4 for the statement that no high cycle consists of
+integers and records that its correspondence with a positive-cycle
+balanced-necklace exclusion at eligible abelianization has not been
+established. Matching that description to the source requires identifying
+its objects with the high cycles defined at fixed \((k,x)\), including the
+positivity, period, and boundary conventions. That correspondence remains
+unestablished here. The link records the source of
 the comparison, not a proof dependency, a novelty judgment, or a new
 equivalence. Reading L375 was limited to its prior-art paragraph.
 
@@ -153,10 +162,11 @@ this table does not imply a full-page statement or proof audit.
 | Page 3 | 3 / 4 | Introduction continuation, parity convention, (2.1) and positivity paragraph, rotation and aperiodic-vector paragraphs. |
 | Page 4 | 4 / 5 | Opening circuit-vector definition and its displayed specialization of (2.1). |
 | Page 5 | 5 / 6 | Section 4 heading, Definition 4.1 and adjacent Example 4.2. |
+| Page 6 | 6 / 7 | Opening sentence naming \(\mathbf v_h\) the (upper) Christoffel word; identification only. |
 | Page 8 | 8 / 9 | Theorem 5.4 heading and statement; proof-heading word only. |
 
-Six distinct content pages and the identity cover were inspected; pages
-3–5 and 8 only in selected regions. Lemma 3.3, all proof arguments, and the
+Seven distinct content pages and the identity cover were inspected; pages
+3–6 and 8 only in selected regions. Lemma 3.3, all proof arguments, and the
 intervening characterization results are outside this extraction. The
 previously recorded, separate Lemma 3.3 reading retains exactly the scope
 described by the source digest. The journal edition and any differences

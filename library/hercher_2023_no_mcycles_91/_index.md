@@ -2,13 +2,13 @@
 name: hercher_2023_no_mcycles_91
 title: "Hercher (2023): There are no Collatz m-cycles with m <= 91"
 desc: |
-  Hercher (2023): there are no Collatz m-cycles with m <= 91 -- the current
-  frontier of the Diophantine exclusion ladder.
+  Hercher (2023): there are no Collatz m-cycles with m <= 91 -- the frontier
+  of the Diophantine exclusion ladder at its 2023 publication.
 tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:41:39Z
+updated: 2026-10-07T19:29:52Z
 ---
 
 # Hercher (2023): There are no Collatz m-cycles with m <= 91
@@ -55,11 +55,11 @@ in-tree Theorem 21 repair]],
 [[../wiki/theory/g0_cycles/L119_hercher_ladder_stall/_index|L119's stall
 certificate]],
 [[../wiki/theory/g0_cycles/L136_q7_ladder_anatomy/_index|L136's ladder anatomy]],
-the Corollary-5/Lemma-22 chain from
+the repaired conditional chain from
 [[../wiki/theory/g0_cycles/L227_w92_cor5_population/_index|L227's candidate
 population]] through
 [[../wiki/theory/g0_cycles/L230_w92_closing_price/_index|L230's exact closing
-price]], and
+price]] (its Corollary-5 wedge is Simons-de Weger's, not this paper's), and
 [[../wiki/theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4's hardened
 Corollary-29 rerun]], which needs the exact printed form. On the spine it
 feeds [[../wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526's
@@ -71,3 +71,9 @@ family exclusion]], for its actual-hit branch at m <= 91 only; the m >= 92
 branch there uses none of this source.
 
 Read status: claims checked — Theorem 21 read at proof level against both the arXiv v3 and the JIS version of record (its printed proof found broken at the window-minima step and repaired as Theorem 21' on L183, whose evidence re-runs the seven printed calibration rounds exactly), its inventory [H] Lemma 8, Lemma 20, Remark 7, Theorem 14, Theorem 16 and Lemma 22 each re-read at proof level there (Lemma 22 re-implemented in L183's evidence), and Definition 4, Corollary 19, Theorem 23, Corollary 24 Table 1, Corollary 29 and Remark 31 read against both texts on L4's proof page with the load-bearing constants cross-checked by two independent extractions; the computational corollaries (19, 24, 29) are consumed as printed statements with their computer proofs unverified (C++ programs for Corollaries 19 and 29, a Sagemath worksheet resting on Theorem 21, Corollary 19 and the cited m-independent bound for Corollary 24; the Corollary 29 program is recorded defective as a certifier), so the card stops short of proof verified. The converter's reading copy prints Simons-de Weger's bound on page 2 as m > 68 where the print reads m >= 68; the PDF governs the sentence.
+
+The JIS version of record is not held. As L4's proof page records, it differs
+from v3 in load-bearing constants: its Definition 4 gives X_0 = 695 * 2^60
+against v3's 704 * 2^60, and its Corollary 19 and the intermediate rows of
+Table 1 differ; Theorem 23's printed iteration rounds, the all-m row of Table 1
+and Corollary 29 agree. Every page locator and constant on this card is v3's.

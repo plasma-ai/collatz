@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:55:36Z
-updated: 2026-10-07T08:24:28Z
+updated: 2026-10-07T19:28:24Z
 ---
 
 # Theorem 4: x + y = z with exp((4 − ε)(s/log s)^{1/2}) S-unit solutions
@@ -63,8 +63,9 @@ Evertse–Schlickewei–Schmidt count Ã(n, r), the coprime positive solutions o
 x + y = z correspond one to one to the solutions of x' + y' = 1 in positive
 S-units (x' = x/z, y' = y/z), and the pairs (x', y') lie in (U_S^+)², a
 subgroup of (Q*)² of rank 2s: the positive S-units U_S^+ of Q form a group
-of rank s, and page 4 of that later paper notes that (Γ_0)^n has rank n r_0
-in (K*)^n, with A_0(n, r) ≤ A(n, nr). So the theorem gives
+of rank s, and page 4 of that later paper notes that for Γ' ⊂ K* of rank
+r' the product (Γ')^n has rank n r' in (K*)^n, with A'(n, r) ≤ A(n, nr). So
+the theorem gives
 Ã(2, 2s) ≥ exp((4 − ε)(s/log s)^{1/2}), that is
 exp((2√2 − ε')(r/log r)^{1/2}) at rank r = 2s, not the constant 4 at rank
 s; the general-n shape exp(c(n)(r/log r)^{(n−1)/n}) is a remark on page 3

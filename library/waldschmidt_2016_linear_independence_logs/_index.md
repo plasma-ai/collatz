@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:43:39Z
 ---
 
 # Waldschmidt (2016): Linear Independence of Logarithms of Algebraic Numbers
@@ -32,11 +32,11 @@ prints no copyright or license statement; the term is unstated.
 ## Digest and reading status
 
 Michel Waldschmidt, *Linear Independence of Logarithms of Algebraic
-Numbers* (IMSc lecture notes; version dated 29 August 2016). Chapter 12
-restates Rhin's bound: for rational integers b0, b1, b2 with
-B = max{|b1|, |b2|} >= 2, |b0 + b1 log 2 + b2 log 3| >= B^(-13.3),
-with 7.616 only for sufficiently large B. An independent restatement
-consumed by
+Numbers* (lecture notes, IMSc Report 116 (1992), as the title page prints;
+version dated 29 August 2016). Chapter 12 (p. 12-4) restates Rhin's bound:
+for rational integers b0, b1, b2 with B = max{|b1|, |b2|} >= 2,
+|b0 + b1 log 2 + b2 log 3| >= B^(-13.3), with the exponent 7.616 in place of
+13.3 only for sufficiently large B. An independent restatement consumed by
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 source ledger as one of its three agreeing restatements of Rhin's
 Proposition]] (log = ln throughout the notes; the B >= 2 validity

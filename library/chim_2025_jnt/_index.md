@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: CC-BY-NC-ND-4.0
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:25:10Z
 ---
 
 # Chim (2025): lower bounds for linear forms in two p-adic logarithms
@@ -137,7 +137,7 @@ no page consumes them.
 **Consumers and the print.** No consumer consumes a numbered statement;
 each reads the paper for its exponent dependence or its constants, and
 Theorem 2.1 is the statement behind every such reading, which four of
-the five consumers now name by number and page as the statement this
+the five consumers name by number and page as the statement this
 card checked (f1_endclass_two_log_floor names none). The card records
 each reading against the print.
 
@@ -166,7 +166,7 @@ constants audit. Against the print: Theorem 2.1 has no product of two
 logarithms of the exponents; its only such product, log A_1 log A_2,
 is in the heights of α_1 and α_2, and the exponents enter through the
 single logarithm in H. The route's product shape is not the shape of
-Theorem 2.1. The route now records the difference itself: neither its
+Theorem 2.1. The route records the difference itself: neither its
 product nor the lead's single logarithm was taken from the print, and
 Theorem 2.1's exponents enter only through log b' inside H; what the
 route attributes jointly to Bugeaud–Laurent is a matter for that card.
@@ -174,7 +174,7 @@ route attributes jointly to Bugeaud–Laurent is a matter for that card.
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/_index|center_gate_descent_transfer]]
 states Bugeaud–Laurent's Corollary 1 at (p; α_1, α_2) = (3; 2, m) as a
 bound on ν_3(m · 2^s ∓ 1) with a factor B², without defining B, "with
-the sharpening of Chim", which it now describes as H where
+the sharpening of Chim", which it describes as H where
 Bugeaud–Laurent have H², "so with this display's B the gain is from B²
 to B, not to log B", the sharpening "stated flatly here";
 [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier]]
@@ -192,7 +192,7 @@ size, and the sharpening is (log B)² to log B in that B; the B
 that prime_power_conductor_frontier defines for the display the two
 records share is already a logarithm of the exponent, so in that
 notation the print's improvement reads B² to a quantity of the size
-of B, not to log B. Both records now carry the caution:
+of B, not to log B. Both records carry the caution:
 prime_power_conductor_frontier says the paper "sharpens B² toward B",
 Theorem 2.1 (page 299) stating H where Bugeaud–Laurent have H², so
 that with the display's B the gain is to the size of B, not to log B.

@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:58:04Z
 ---
 
 # Bell–Lagarias (2014): 3x+1 Inverse Orbit Generating Functions Almost Always Have Natural Boundaries
@@ -45,8 +45,8 @@ held bytes are the published journal edition.
 ## Digest and reading status
 
 Jason P. Bell and Jeffrey C. Lagarias, *3x+1 Inverse Orbit Generating Functions
-Almost Always Have Natural Boundaries*, arXiv:1408.6884v1 (2014; published Acta
-Arith. 170 (2015) 101-120; 15 pp.). The main inverse-orbit statements are
+Almost Always Have Natural Boundaries*, arXiv:1408.6884v1 (2014; 15 pp.;
+published Acta Arith. 170 (2015) 101-120). The main inverse-orbit statements are
 [Theorems 1.1–1.4 and their definitions](inverse_orbit_natural_boundary_interface.md),
 read against this held edition. Theorem 1.1 characterizes rationality for a
 finite set-union of backward orbits. Theorem 1.4 asserts a unit-circle natural
@@ -60,14 +60,16 @@ series; the forward-indicator comparison below supplies no application
 of these conclusions to a forward orbit.
 
 Consumed directly in the separate Section 7 account:
-[[../wiki/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172 resolves this
-paper's section-7 open problem (Corollary C3) and links this PDF as its primary
-source]], with the novelty scan recorded on
+[[../wiki/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172
+(proved, tier 0, author-recorded) states a resolution of this paper's section-7
+open problem (Corollary C3) and links this PDF as its primary source]], with
+the novelty scan recorded in L172's _proof.md and tracked by
 [[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|its
 prior_art_positioning door]]. Comparison:
 [[../wiki/research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/_index|L180's
 ap_dichotomy_indicator door]] states a Pólya–Carlson dichotomy at radius exactly
-1 for a forward value-set indicator in its lines 24–28. The
+1 for a forward value-set indicator in its paragraph headed "The dichotomy
+(proved; _proof.md Remark I)". The
 [inverse-orbit interface](inverse_orbit_natural_boundary_interface.md)
 distinguishes that indicator from both the inverse sets and the forward
 sequence series, and lists the missing hypotheses for any transfer. The
@@ -89,4 +91,4 @@ and no independent statement-fidelity acceptance is asserted.
 
 **Existing Section 7 record:**
 
-Read status: claims checked — the consumed statement is the Section 7 open problem on the forward-orbit generating functions h_{k,n} (with its easy half, eventually periodic orbit implies rational h_{k,n}), read directly from the held PDF and quoted verbatim in L172's _proof.md (C3), author-recorded (the novelty scan records "a direct read of section 7 from the paper PDF"); L172's fresh-context verifier flagged the family scope k == +-1 (mod 6) from the quoted passage, with no re-read of the PDF recorded on its part. Proofs not verified (there is no proof to check behind an open problem; C3 supplies the missing implication itself).
+Read status: claims checked — the consumed statement is the Section 7 open problem on the forward-orbit generating functions h_{k,n} (with its easy half, eventually periodic orbit implies rational h_{k,n}), read directly from the held PDF and quoted verbatim in L172's _proof.md (C3), author-recorded (the novelty scan in L172's _proof.md records "a direct read of section 7 from the paper PDF"); the fresh-context refutation review described on L172's card, whose harness is retained without a report and so is no verification record, flagged the family scope k == +-1 (mod 6) from the quoted passage, with no re-read of the PDF recorded on its part. Proofs not verified (there is no proof to check behind an open problem; C3 supplies the missing implication itself).

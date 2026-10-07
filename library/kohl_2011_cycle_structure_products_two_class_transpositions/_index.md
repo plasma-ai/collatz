@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-10-07T02:02:46Z
-updated: 2026-10-07T12:33:20Z
+updated: 2026-10-07T19:32:18Z
 ---
 
 # Kohl (2011): on the cycle structure of products of two class transpositions
@@ -62,20 +62,21 @@ rules out the contradictory and equivalent ones in five steps, and lists the
 
 Section 3 (pages 3–5) reports a computation with the GAP package RCWA: 21
 residue classes have modulus at most 6, 69 unordered pairs of them are
-disjoint, so there are 2415 unordered pairs of class transpositions with such
-moduli, and their products fall into 88 cases, tabulated by intersection
-type, order of σ, cycle type (the set of cycle lengths, where the union of
-the finite cycles of each length is a union of finitely many residue classes,
-together with the number of fixed points coming from non-identity affine
-pieces), the number of pairs, and one example in lexicographic order; the
-author expects more cases for larger moduli. Two rows the corpus uses, read
-on the page images: type (1,3,3,4), order ∞, cycle type (N, 0), 28 pairs,
-example (0(2), 1(6)) · (1(4), 2(6)) (page 4), a product of infinite order
-whose cycles are all finite, with every positive integer occurring as a cycle
-length and no fixed points of the stated kind; and type (0,3,3,1), order ∞,
-cycle type ({∞}, 0), 2 pairs, example (0(2), 1(2)) · (1(2), 2(6)) (page 3), a
-product with no finite cycle at all. The same table has finite orders up to
-60 and mixed types such as ({1, 2, 3, ∞}, 2).
+disjoint, so there are C(70, 2) = 2415 unordered pairs of class transpositions
+with such moduli, a class transposition paired with itself included (the 69
+pairs of the (0,3,3,0) row), and their products fall into 88 cases, tabulated
+by intersection type, order of σ, cycle type (the set of cycle lengths, where
+the union of the finite cycles of each length is a union of finitely many
+residue classes, together with the number of fixed points coming from
+non-identity affine pieces), the number of pairs, and one example in
+lexicographic order; the author expects more cases for larger moduli. Two rows
+the corpus uses, read on the page images: type (1,3,3,4), order ∞, cycle type
+(N, 0), 28 pairs, example (0(2), 1(6)) · (1(4), 2(6)) (page 4), a product of
+infinite order whose cycles are all finite, with every positive integer
+occurring as a cycle length and no fixed points of the stated kind; and type
+(0,3,3,1), order ∞, cycle type ({∞}, 0), 2 pairs, example (0(2), 1(2)) ·
+(1(2), 2(6)) (page 3), a product with no finite cycle at all. The same table
+has finite orders up to 60 and mixed types such as ({1, 2, 3, ∞}, 2).
 
 **Read status: claims checked; the computations not reproduced.** The
 definitions, the reduction to 18 types and the two table rows named above

@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:24:25Z
 ---
 
 # Chamberland (2003): An Update on the 3x+1 Problem
@@ -49,4 +49,4 @@ corpus's fastest map from any approach idea to its prior literature.
 Hook prospective by nature — a navigation instrument for whoever opens a new
 approach or runs a literature pass, consumed as a dependency by no claim.
 
-Read status: unread — no consumer; held as a navigation instrument only, and no statement of the survey is read against its text by any corpus page (the corpus's Chamberland dependencies, L171/L177/L178's extension f_C, ride the 1996 real_dynamics paper, not this survey).
+Read status: unread — no consumer; held as a navigation instrument only, and no statement of the survey is read against its text by any corpus page (the corpus's Chamberland dependencies, L171/L177/L178's extension f_C, ride Chamberland's 1996 continuous-extension paper (the chamberland_1996_continuous_extension_real_line card), not this survey).

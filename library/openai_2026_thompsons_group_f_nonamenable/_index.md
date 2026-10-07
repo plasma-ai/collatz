@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T14:24:35Z
+updated: 2026-10-07T19:40:17Z
 ---
 
 # OpenAI (2026): Thompson's group F is nonamenable
@@ -136,8 +136,8 @@ above does not rest on it.
 **Bears on.** No claim consumes an amenability statement; this card is
 literature context for L526's amenability leads, and it changes no
 verdict, tier or lead state.
-[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|L526's gt_tarski_side lead, which asks whether Kohl's three-involution group G_T is amenable or paradoxical and named a ping-pong F_2 as the only paradoxical-side certificate]]
-now records two certificate facts conditional on Theorem 1.1: an
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|L526's gt_tarski_side lead, which asks whether Kohl's three-involution group G_T is amenable or paradoxical and names ping-pong over residue classes as its paradoxical-side certificate instrument]]
+records two certificate facts conditional on Theorem 1.1: an
 embedding of F into G_T would certify nonamenability, since amenability
 passes to subgroups, and the proof is a certificate shape that needs no
 free subgroup; its residue-class analogue is that lead's proposal and is
@@ -156,7 +156,7 @@ boundary.
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|The tight groupoid localization lead]]
 cites the pseudogroup Følner/Tarski frame of
 [[ceccherini_grigorchuk_delaharpe_1999_amenability/_index|Ceccherini-Silberstein–Grigorchuk–de la Harpe (1999)]],
-whose held copy records F's amenability as unknown on its page 13 and now
+whose held copy records F's amenability as unknown on its page 13 and
 carries a dated note pointing here; Proposition 2.3 is the negation of a
 Følner condition for one fixed finite set, the shape a verdict at
 pseudogroup grade would take.

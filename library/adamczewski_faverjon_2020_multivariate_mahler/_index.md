@@ -10,7 +10,7 @@ license:
   adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf: CC-BY-4.0
   adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf: unstated
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:20:08Z
 ---
 
 # Adamczewski–Faverjon (2020): Mahler’s method in several variables and finite automata
@@ -54,9 +54,12 @@ license](https://creativecommons.org/licenses/by/4.0/). Held as
 
 Read status: **unread** for main theorem consumption. The final abstract,
 contents, and addendum opening page were inspected; no multivariate theorem
-is extracted or proof verified. The addendum explicitly strengthens the main
-paper’s global multiplicative-independence requirement to pairwise independence
-in its value result. This is a substantive version distinction.
+is extracted or proof verified. The addendum’s Theorem A.1 (addendum p. 1)
+strengthens part (i) of the main paper’s Theorem 1.1 (final main text p. 3) by
+weakening its hypothesis: the evaluation points need only be pairwise, not
+globally, multiplicatively independent. This is a substantive version
+distinction. An earlier wording of this paragraph, corrected 2026-10-07, read
+the addendum as tightening that hypothesis.
 
 The prospective mechanism is to allow several variables and sufficiently
 independent transformations in Mahler value theory. It may accommodate

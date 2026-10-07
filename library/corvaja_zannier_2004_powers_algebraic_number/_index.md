@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:59:57Z
-updated: 2026-10-07T08:24:28Z
+updated: 2026-10-07T19:25:10Z
 ---
 
 # Corvaja–Zannier (2004): approximations to powers of an algebraic number
@@ -68,24 +68,24 @@ number for some positive integer d, and in particular α is an algebraic
 integer; the conclusion is best possible and fails without the algebraicity
 hypothesis (appendix). Theorem 2 (page 176) answers Problem 6 of Mendès
 France: for a real quadratic irrational α > 0 that is neither the square root
-of a rational number nor a unit of Q(α), the period length of the continued
-fraction of α^n tends to infinity with n; for α the square root of a
-rational, the period length for α^{2n+1} tends to infinity; for α a unit it
-is bounded. The Definition (page 176): a complex algebraic number α is
-pseudo-Pisot when (i) |α| > 1 and all its conjugates have absolute value
-strictly less than 1 and (ii) its trace Tr_{Q(α)/Q}(α) is an integer; the
-algebraic integers among them are the Pisot numbers. The
+of a rational number nor a unit in the ring of integers of Q(α), the period
+length of the continued fraction of α^n tends to infinity with n; for α the
+square root of a rational, the period length for α^{2n+1} tends to infinity;
+for α a unit it is bounded. The Definition (page 176): a complex algebraic
+number α is pseudo-Pisot when (i) |α| > 1 and all its conjugates have absolute
+value strictly less than 1 and (ii) its trace Tr_{Q(α)/Q}(α) is an integer;
+the algebraic integers among them are the Pisot numbers. The
 [[corvaja_zannier_2004_powers_algebraic_number/main_theorem|Main
 Theorem]] (page 177), the tool for both theorems: for Γ ⊂ Q̄* a finitely
 generated multiplicative group of algebraic numbers, δ ∈ Q̄* and ε > 0, there
 are only finitely many pairs (q, u) ∈ Z × Γ with d = [Q(u) : Q] such that
 |δqu| > 1, δqu is not a pseudo-Pisot number and (1.1) 0 < ‖δqu‖ < H(u)^{−ε}
 q^{−d−ε}; conversely a Pisot α with q = 1 and u = α^n gives infinitely many
-solutions of 0 < ‖qu‖ < H(u)^{−ε}. The authors read it as a Thue–Roth
-inequality with a moving target, as the theorem in [CZ] — their paper on
-the length of the continued fraction for the ratio of two power sums, cited
-as to appear in J. Théor. Nombres Bordeaux — where they considered quotients
-of power sums with integral roots instead of elements of a finitely
+solutions of 0 < ‖qu‖ < H(u)^{−ε} for a suitable ε > 0. The authors read it
+as a Thue–Roth inequality with a moving target, as the theorem in [CZ] — their
+paper on the length of the continued fraction for the ratio of two power sums,
+cited as to appear in J. Théor. Nombres Bordeaux — where they considered
+quotients of power sums with integral roots instead of elements of a finitely
 generated multiplicative group. §2 (pages 177–186) fixes the notation
 — K a number field Galois over Q, places v with absolute values normalized
 so that the product formula holds and the absolute Weil height is
@@ -131,6 +131,7 @@ The hypothesis |δqu| > 1 must hold for each pair used. And for rational δqu
 the pseudo-Pisot exclusion is automatic once ‖δqu‖ > 0, since a rational
 pseudo-Pisot number is an integer of absolute value greater than 1. The
 statement's q^{−d−ε} reads q as a positive integer; the route writes |q|.
+The route's lingering-face section carries these cautions beside its import.
 
 **Read status: claims checked.** The introduction (pages 175–177) —
 Theorems 1 and 2, the Definition and the Main Theorem — and the notation

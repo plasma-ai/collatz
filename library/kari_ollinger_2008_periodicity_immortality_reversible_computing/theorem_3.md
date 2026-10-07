@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T02:02:46Z
-updated: 2026-10-07T13:56:29Z
+updated: 2026-10-07T19:30:08Z
 ---
 
 # Theorem 3: periodicity of reversible two-counter machines is undecidable
@@ -50,9 +50,10 @@ that theorem's proof can be given a mortal reverse, so it is enough to
 construct a complete 2-RCM M' that is periodic iff M is mortal. M' has state
 set S × {+, −}, the state (s, +) running M forwards from s and (s, −)
 running it backwards; at a halting configuration the direction is switched.
-If M and its reverse are mortal, every orbit of M' sweeps a finite orbit
-segment of M back and forth and returns; if some configuration of M never
-halts, its forward copy in M' never returns. Mortality of the 2-RCM is
+The sketch stops there; the two directions, as the corpus reads them: if M
+and its reverse are mortal, every orbit of M' sweeps a finite orbit segment
+of M back and forth and returns, and if some configuration of M never halts,
+its forward copy in M' never returns. Mortality of the 2-RCM is
 undecidable by Theorem 1, whose appendix proof (page 14) builds from a
 two-counter machine and an initial state a four-counter machine that is
 mortal iff the machine halts from (s_0, 0, 0), then makes it reversible and

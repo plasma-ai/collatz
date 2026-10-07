@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-14T20:55:03Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:58:04Z
 ---
 
 # bell_miles_ward_2013_polya_carlson_dichotomy/algebraic_dynamics_dichotomy_interface
@@ -17,8 +17,9 @@ updated: 2026-10-05T06:03:24Z
 Bell, Miles and Ward prove rationality/natural-boundary results for particular
 algebraic dynamical systems. Their coefficients count periodic points, and their
 zeta function is an exponential of a weighted counting series. The results do
-include circles of radius less than one. The selected statements do not supply a criterion for an
-arbitrary integer series specified by successive forward-orbit coefficient ratios.
+include circles of radius less than one. The selected statements do not
+supply a criterion for an arbitrary integer series specified by successive
+forward-orbit coefficient ratios.
 
 **Source and standing.** This is an author-recorded, claims-checked statement
 extraction from the
@@ -357,7 +358,7 @@ poses a rationality-or-boundary criterion for integer power series whose
 one-step coefficient ratios belong to $\{1/2\}\cup(3,4]$ for the stated
 $3x+1$ C-norm, with $R_\infty\in(0,1)$. The comparison here uses only that
 posed target. It does not assert a result about the rest of the door or about
-L172, which is merely named at the end of the inspected passage.
+L172, which that passage names only as the criterion's intended partner.
 
 | Source object or hypothesis | What the source supplies | Missing before use for the posed orbit series |
 | --- | --- | --- |

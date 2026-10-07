@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T09:07:09Z
+updated: 2026-10-07T19:22:33Z
 ---
 
 # Theorem 1.5.6: Potter's Theorem
@@ -54,7 +54,7 @@ Theorem or Theorem 1.5.3"; (ii) combines (i) with local boundedness on
 
 ## Proof and use
 
-**Read status: claims checked; proof not read.** The theorem and its
+**Read status: claims checked; proof not verified.** The theorem and its
 one-paragraph proof were read on the page image of page 25 of the held
 publisher preview (paperback edition, digital printing 2001). Theorem
 1.5.3 and the Representation Theorem (§ 1.3) on which (i) rests were
@@ -64,8 +64,8 @@ Use.
 [[../wiki/theory/g2_divergence/L585_regular_variation_capacity_package/_index|L585]]
 (clause 2a) and
 [[../wiki/theory/g2_divergence/L585_regular_variation_capacity_package/_proof|its proof]]
-cite "Potter's lower bound (BGT Theorem 1.5.6(i))" for
-L(x) ≥ Cx^{−η} eventually, with C > 0, when L is positive and slowly
+cite Potter's lower bound, as BGT Theorem 1.5.6(i) in its y = X instance,
+for L(x) ≥ Cx^{−η} eventually, with C > 0, when L is positive and slowly
 varying, hence w(x) = x^{−ρ}L(x) ≥ Cx^{−(ρ+η)} and nonsummability for
 ρ + η < 1; the same step stands on
 [[../wiki/research/g2_divergence/ks_mass_closing_composite_l416/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail]]

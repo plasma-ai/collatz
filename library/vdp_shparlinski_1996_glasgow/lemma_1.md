@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:35:47Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:43:39Z
 ---
 
 # Lemma 1: bounded height forces eventual periodicity
@@ -32,10 +32,10 @@ and with S_0 and S_n having no non-negative integer zero. The height of
 a = r/s with gcd(r, s) = 1 is H(a) = max(|r|, |s|), and
 H_N(A) = max(H(A_0), …, H(A_{N-1})).
 
-Lemma 1. Let (A_h) be a sequence of rationals, and suppose that H_N(A) is
-bounded. Then (A_h) is eventually periodic and thus is a sequence
-satisfying a linear homogeneous recurrence relation with constant
-coefficients. (Printed page 148.)
+Lemma 1 (printed page 148), restated. For a sequence (A_h) of rationals
+under the standing hypotheses, if H_N(A) is bounded as N grows, then
+(A_h) is eventually periodic; consequently it satisfies a linear
+homogeneous recurrence with constant coefficients.
 
 ## Proof and use
 

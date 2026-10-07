@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T11:41:29Z
-updated: 2026-10-07T11:10:14Z
+updated: 2026-10-07T19:21:23Z
 ---
 
 # Avron–Seiler–Simon (1994): the index of a pair of projections
@@ -111,12 +111,13 @@ special case of the commutator-trace formula β_n. Section 6 (pages
 231–232), Theorem 6.1, drops self-adjointness: for arbitrary projections
 on a separable Hilbert space with P − Q ∈ I_{2n+1}, the pair is Fredholm
 and the stabilized odd trace is again index(P, Q).
-The appendix (pages 232–236) collects the Fredholm theory used, from the
-definition on page 233 (a closed operator with closed range and
-finite-dimensional kernel and range complement,
-index(T) = dim Ker T − dim (Ran T)^⊥) through Theorem A.4, Corollary A.5,
-Theorem A.6 with its algebraic-multiplicity index formula (A.1) and trace
-form (A.2), Theorem A.7 (index of a product, (A.3)) and Lemmas A.8–A.9.
+The appendix (pages 232–236) collects the Fredholm theory used, from
+Lemmas A.1–A.2 (page 232), the definition on page 233 (a closed operator
+with closed range and finite-dimensional kernel and range complement,
+index(T) = dim Ker T − dim (Ran T)^⊥) and Lemma A.3 through Theorem A.4,
+Corollary A.5, Theorem A.6 with its algebraic-multiplicity index formula
+(A.1) and trace form (A.2), Theorem A.7 (index of a product, (A.3)) and
+Lemmas A.8–A.9.
 Page 237 carries the acknowledgments, a note added in proof recording
 that Kato had the anticommutation relation of Theorem 2.1(2) in an
 unpublished 1971 manuscript and pointing to C. Davis's 1958 paper on the

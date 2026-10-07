@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T09:30:58Z
-updated: 2026-10-07T10:56:50Z
+updated: 2026-10-07T19:44:20Z
 ---
 
 # Wirsching (1996): on the combinatorial structure of 3N + 1 predecessor sets
@@ -147,12 +147,13 @@ k < 2·3^{μ−1}; Corollary 3.4 (page 281) transfers the four to g through
 μ) to the unit interval with integral 1; Theorem 3.5 (page 282): they
 converge uniformly to a nonnegative C^∞ function φ on R with support [0,
 1] and integral 1, satisfying φ(x) = (3/2)∫_{3x−2}^{3x} φ for every real
-x, the symmetry φ(x) = φ(1 − x), and φ = 3/2 on [1/3, 2/3]; the appendix
-(page 285) sketches a contraction argument, shows that φ is determined
-by the first two conditions, and refers the rigorous proof to the
-author's 1992 preprint [8]. Conjecture 3.6 (page 282) is posed loosely,
-as "In some sense, g_a(k, μ) ≈ g(k, μ) for large μ" (page 282), with a
-reference [9] for a precise form; replacing g_a by g gives A_n (3.14), a
+x, the symmetry φ(x) = φ(1 − x), and φ = 3/2 on [1/3, 2/3]; page 282
+refers the rigorous proof to the author's 1992 preprint [8], and the
+appendix (page 285) sketches a contraction argument and shows that φ is
+determined by the first two conditions. Conjecture 3.6 (page 282) is
+posed loosely, as "In some sense, g_a(k, μ) ≈ g(k, μ) for large μ" (page
+282), citing [9] for reasons it should be possible to state precisely
+and settle; replacing g_a by g gives A_n (3.14), a
 single sum (3.16) over μ of 3·g(K(n, μ), μ + 1) with K(n, μ) = min{n +
 [λμ], 3^{μ−1} − μ} (3.15), approximated through φ by Ã_n (3.18). Lemma
 3.7 (page 283): φ(3^{−μ}x) ≤ 4^{−μ}·3^{−μ(μ−3)/2}·x^μ·φ(x) for 0 ≤ x ≤

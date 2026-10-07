@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:01:13Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:35:41Z
 ---
 
 # Theorem 1: the lower limit of h/ℓ on a divergent Q_odd trajectory
@@ -47,12 +47,12 @@ lim with an underline, the lower limit; the text layer drops the
 underline. The abstract states the same content as: Φ maps aperiodic
 x ∈ Z_2 to aperiodic 2-adic integers provided liminf h/ℓ > ln 2/ln 3,
 "with the following constraint: if there is a rational 2-adic integer
-with a non-cyclic trajectory, then necessarily liminf h/ℓ = ln 2/ln 3".
+with a non-cyclic trajectory, then necessarily" liminf h/ℓ = ln 2/ln 3.
 
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** The statement and
-displays (12)–(14) were read on the page image of page 6. The proof
+displays (12)–(14) were read on the page images of pages 5–6. The proof
 (Section 6, pages 26–30) treats the aperiodic parity word v of ζ: if
 liminf h/ℓ > ln 2/ln 3, Lemma 23 gives an existing real limit
 Φ_R(v) < −1, Lemma 26 gives accumulation points of its orbit, "which

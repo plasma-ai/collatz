@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T20:08:07Z
 ---
 
 # Bajpai–Bennett (2024): Effective S-unit equations beyond 3 terms: Newman's conjecture
@@ -16,7 +16,7 @@ updated: 2026-10-07T13:04:15Z
 
 [[bajpai_bennett_2024_effective_sunit_equations/bajpai_bennett_2024_effective_sunit_equations.pdf|bajpai_bennett_2024_effective_sunit_equations.pdf]]: ...
 
-[[bajpai_bennett_2024_effective_sunit_equations/theorem_1|theorem_1]]: Theorem 1 effectively bounds projective heights for fixed nondegenerate five-term equations.
+[[bajpai_bennett_2024_effective_sunit_equations/theorem_1|theorem_1]]: Theorem 1 effectively bounds projective heights of nondegenerate solutions of a fixed five-term S-unit equation when S has at most three places, all infinite places among them.
 
 ***
 

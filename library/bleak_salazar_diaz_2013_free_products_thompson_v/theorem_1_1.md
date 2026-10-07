@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:53:02Z
-updated: 2026-10-07T05:42:03Z
+updated: 2026-10-07T19:22:33Z
 ---
 
 # Theorem 1.1: free products of groups in the class A embed in V
@@ -21,16 +21,15 @@ updated: 2026-10-07T05:42:03Z
 
 ## Statement
 
-Setting (page 1 of the arXiv copy). V is R. Thompson's group V. FPV
-denotes the class of groups which (1) admit decompositions as free
-products of pairs of non-trivial subgroups, and (2) embed into V. A
-denotes the smallest class of groups so that (1) A contains all finite
-groups, (2) Z is in A, (3) Q/Z is in A, and (4) A is closed under (a)
-isomorphism, (b) passing to subgroup, and (c) taking the direct product
-of any finite member with any member.
+Setting (page 1 of the arXiv copy). V is R. Thompson's group V. FPV is
+the class of groups that both decompose as a free product of two
+non-trivial subgroups and embed in V. A is the smallest class of groups
+that contains every finite group, Z and Q/Z, and is closed under
+isomorphism, under passing to subgroups, and under the direct product
+of a finite member with any member.
 
-Theorem 1.1 (page 1). If K_1, K_2 in A are non-trivial groups, then the
-group K_1 * K_2 is in FPV.
+Theorem 1.1 (page 1). If K_1 and K_2 are non-trivial groups in A, then
+K_1 * K_2 lies in FPV.
 
 The sentence following the theorem (page 1) records as "previously
 observed consequences" that V contains embedded copies of all of the

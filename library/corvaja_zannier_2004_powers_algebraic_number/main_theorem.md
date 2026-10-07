@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:59:57Z
-updated: 2026-10-07T08:24:28Z
+updated: 2026-10-07T19:25:10Z
 ---
 
 # Main Theorem: finitely many well-approximating pairs (q, u) in Z × Γ
@@ -45,10 +45,10 @@ viewed as a Thue–Roth inequality with 'moving target'".
 
 **Read status: claims checked; proof not read.** The statement, the
 Definition and the notation were read on the page images of pages 175–177.
-The proof (§2, from Lemma 3 on page 180 to the paragraph "Proof of the main
-theorem" on pages 183–184) was located and not read; the introduction
-announces the Schmidt subspace theorem as the tool, and the statement
-carries no count and no bound on q or H(u).
+The proof (§2, pages 178–184: Lemmas 1–3 from page 178 and the paragraph
+"Proof of the main theorem" on pages 183–184) was located and not read; the
+introduction announces the Schmidt subspace theorem as the tool, and the
+statement carries no count and no bound on q or H(u).
 
 In the corpus
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|the

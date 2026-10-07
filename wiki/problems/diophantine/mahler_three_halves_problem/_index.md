@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-07T05:20:50Z
+updated: 2026-10-07T19:45:44Z
 ---
 
 # Mahler's 3/2 problem: do Z-numbers exist?
@@ -27,7 +27,8 @@ of Z-numbers, a partial claim on an open problem.
 **Statement.** A Z-number is a positive real number x such that for every
 integer n ≥ 0 the fractional part of x (3/2)^n lies in [0, 1/2) (Mahler 1968,
 definition (1), page 313 of the held paper). Mahler's problem asks whether any
-Z-number exists; the expected answer is that none does.
+Z-number exists; the expected answer is that none does, a conjecture that
+Flatto, Lagarias and Pollington (1995, page 126) attribute to Mahler.
 
 **Standing.** Open, `status: open`, `claim: none`: the one claim page is
 partial and derives nothing:
@@ -36,8 +37,8 @@ claim page of Mahler's own result (24), accepted as refereed, which says that
 for every sufficiently large positive integer N at most N^0.7 Z-numbers lie in
 [0, N], a bound on how many there can be that settles neither existence nor
 nonexistence]]. Without a claim page: Flatto, Lagarias and Pollington (1995),
-whose spread bound on the fractional parts of ξ (3/2)^n holds for every ξ and
-is context that settles no instance of the question; and L527's
+whose spread bound on the fractional parts of ξ (3/2)^n holds for every real
+ξ > 0 and is context that settles no instance of the question; and L527's
 mahler_sparse_decoupling lead, a project lead that uses Mahler's recurrence
 (2) as an instrument and makes no claim on the problem.
 

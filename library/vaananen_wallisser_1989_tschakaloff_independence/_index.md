@@ -11,7 +11,7 @@ license:
   vaananen_wallisser_1989_tschakaloff_independence.pdf: reserved
   vaananen_wallisser_1989_tschakaloff_independence_preview.pdf: reserved
 created: 2026-09-09T15:29:19Z
-updated: 2026-10-07T06:54:07Z
+updated: 2026-10-07T19:44:52Z
 ---
 
 # Väänänen–Wallisser (1989): Skolem's theorem for theta series
@@ -114,7 +114,7 @@ f^{(τ)}(α_j), τ ≤ σ, is read from (3) itself.
 For the corpus's parameters the window is Γ(1, 0) = (3 − √5)/2 and
 Γ(2, 0) = (5 − √17)/4, as the consumers compute; and with q = r/s,
 r = 3^c, s = 2^{c+h}, p = 2 and 3^c > 2^{c+h}, condition (2) reads
-γ = 1 − (c + h) log 2 /(c log 3) once δ(2) = 1 is granted. The
+γ = 1 − (c + h) log 2 /(c log 3), with the printed δ(2) = 1. The
 functional equation f(qx) = xf(x) + 1 is printed in the abstract on
 page 199, and T_q(z) = f(qz) is the Tschakaloff series
 Σ z^n q^{−binom(n, 2)}; the corpus's reparametrization is exact.

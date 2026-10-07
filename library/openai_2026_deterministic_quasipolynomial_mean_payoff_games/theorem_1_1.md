@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-07T09:40:35Z
+updated: 2026-10-07T19:37:02Z
 ---
 
 # Theorem 1.1: deterministic quasipolynomial mean-payoff winning set
@@ -44,9 +44,9 @@ with the exact rational value of every vertex in 2^(O((log_2(L+2))^2)) bit
 operations. The resource parameter is the binary length of the input, so weights
 of large magnitude are allowed; a polynomial bound in L is not claimed. The
 statement concerns two-player arenas. For a graph all of whose vertices belong
-to one player, U is decided by the sign of the maximum or minimum cycle mean, a
-polynomial-time computation by classical minimum-mean-cycle algorithms, which
-the paper does not discuss.
+to one player, v lies in U according to the sign of the largest (Max) or
+smallest (Min) mean of a cycle reachable from v, a polynomial-time computation
+by classical minimum-mean-cycle algorithms, which the paper does not discuss.
 
 ## Proof and role
 

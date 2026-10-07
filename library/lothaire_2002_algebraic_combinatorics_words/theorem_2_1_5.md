@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:35:41Z
 ---
 
 # Theorem 2.1.5: Sturmian iff balanced and aperiodic
@@ -64,7 +64,7 @@ Use. Read as a dichotomy, the theorem says that an infinite balanced
 binary word is either Sturmian or eventually periodic, which is the
 classification
 [[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_proof|L346's proof]]
-imports at tier 0 with this chapter as its "e.g." carrier and
+imports at tier 0 with this theorem as its textbook form and
 [[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]] flags as
 a literature import. The proof's clause "skew words are ultimately
 periodic" has no counterpart in the chapter's vocabulary: the

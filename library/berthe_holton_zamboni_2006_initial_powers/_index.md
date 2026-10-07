@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-07T11:18:10Z
+updated: 2026-10-07T20:08:07Z
 ---
 
 # Berthé–Holton–Zamboni (2006): initial powers of Sturmian sequences
@@ -28,7 +28,7 @@ sequence's longest q_k-periodic prefix has length q_{k+1} + q_k − 2.
 [[berthe_holton_zamboni_2006_initial_powers/theorem_1_2|theorem_1_2]]: For the characteristic Sturmian sequence ω of slope α,
 ind*(α) = 1 + ice(ω); the Section 4.2 proof displays
 ice(ω) = lim sup (q_{k+1} + q_k − 2)/q_k, the initial-power numerator
-the corpus imports.
+the corpus cites.
 
 ***
 
@@ -112,7 +112,7 @@ Proposition 4.1 (page 18) gives a "keep one" sequence with ice ≤ 1 + θ
 (θ the golden mean) for every slope; Section 4.4 treats the Fibonacci
 shift. None of these is consumed.
 
-What the corpus consumes is the initial-power length of the
+What the corpus cites is the initial-power length of the
 characteristic sequence: Proposition 3.3's converse with every c_j = 0
 (so the indicator 1_{a_{k+2} = c_{k+2}} vanishes, a_{k+2} ≥ 1) says that
 for each k ≥ 1 the characteristic sequence begins in its length-q_k
@@ -122,22 +122,25 @@ numerator displayed in the Section 4.2 chain.
 [[../wiki/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583's Lemma P]]
 and
 [[../wiki/theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584's Lemma P]]
-import this for the word side of their plateau statements: with h, h'
+(L584 refuted as stated, its surviving core carried by L583) cite this as
+prior art for the word side of their plateau statements: with h, h'
 the denominators of consecutive convergents of the slope β = log_3 2
 (the corpus's rungs (h, q), (h', q') are the convergents h/q, h'/q' of
 log_2 3), the shifted window W[1 : 1 + L) of the canonical word — the
 characteristic sequence of slope β, W itself being its shift preimage
 0c_β — is periodic with period h for every L ≤ h + h' − 2 and not for
-L = h + h' − 1; both pages state that no novelty is claimed for the
-word-side repetition and that the identification of the period word with
-the aligned mid-cell profile and the phase and defect translation are
-proved in the corpus, not imported.
+L = h + h' − 1. Their statement blocks call the result imported for the
+word side and claim no novelty for the word-side repetition; both
+standing paragraphs record that the fixed-phase plateau is proved from
+the floor identity outright, with no import consumed as a premise. L584
+claimed the exact phase and defect translation as its own; L583 scopes
+the all-phase endpoint exactness to the machine-swept rungs.
 [[../wiki/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|L583's retained verification report]]
-(subject 2 of the four-claim batch report, whose whole readable copy is
-preserved among L571's verification assets) records the limit exactly:
-the paper supplies the characteristic numerator q_k + q_{k+1} − 2 and no
-argument about the all-phase Hamming minima, which stay scoped to the
-machine-swept rungs.
+(subject 2 of the four-claim batch report, whose subject was the L584
+card and whose whole readable copy is preserved among L571's
+verification assets) records the limit exactly: the paper supplies the
+characteristic numerator q_k + q_{k+1} − 2 and does not state the
+all-phase Hamming minima, which stay scoped to the machine-swept rungs.
 
 **Read status: claims checked.** The definitions of ice, prefix power and
 ind* (pages 4–5), the S-adic and continued-fraction conventions (pages

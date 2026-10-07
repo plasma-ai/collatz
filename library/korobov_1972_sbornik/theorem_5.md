@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:39:32Z
-updated: 2026-10-07T08:52:04Z
+updated: 2026-10-07T19:32:00Z
 ---
 
 # Theorem 5: block counts in a part P of the period of a/p^α
@@ -50,6 +50,6 @@ lower bound on P as Theorem 4.
 
 In the corpus,
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|L528's
-korobov_repetend_reformulation route]] names it as "Thm 5 is the
-block-count version" of its ceiling, at printed strength but with the
+korobov_repetend_reformulation route]] names it as the block-count
+version of its ceiling, at printed strength and with the printed
 hypotheses α > 16β and 2 < r < α/(8β).

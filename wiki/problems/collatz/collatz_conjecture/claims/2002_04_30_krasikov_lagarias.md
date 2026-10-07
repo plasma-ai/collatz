@@ -17,7 +17,7 @@ links:
 - url: https://doi.org/10.4064/aa109-3-4
   kind: paper
 created: 2026-10-07T05:06:38Z
-updated: 2026-10-07T05:06:38Z
+updated: 2026-10-07T19:46:57Z
 ---
 
 ***
@@ -49,8 +49,9 @@ Applegate–Lagarias claim page, whose linear program this paper's
 difference-inequality method extends]]. The bound is sublinear, so it is not
 a density statement about
 [[problems/collatz/collatz_conjecture/_index|the Collatz conjecture problem]];
-it settles no single orbit, and its threshold is neither computable from
-the statement nor uniform over targets. A linear count for the target 1 is
+it settles no single orbit, and the statement gives its threshold neither
+in computable form nor uniformly over targets. A linear count for the target
+1 is
 [[problems/collatz/collatz_conjecture/claims/2026_09_05_mazur|Mazur's
 positive-density claim page, which does not extend to other targets]].
 

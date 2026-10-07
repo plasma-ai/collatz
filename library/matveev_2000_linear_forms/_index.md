@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:37:08Z
 ---
 
 # Matveev (2000): An explicit lower bound for a homogeneous rational linear form in the logarithms of algebraic numbers. II
@@ -50,7 +50,7 @@ field K ⊆ C, each ln α_j an arbitrary fixed non-zero value of the logarithm.
 Section 1 (pages 1217–1218) states what is new against part I: the estimate
 carries no factor n^n in any case, and once that factor is gone the main
 term in n is the exponential C^n; it carries no factor ln(A_1 ⋯ A_{n−1});
-as in part I it imposes no individual lower bound on the A_j, and it now
+as in part I it imposes no individual lower bound on the A_j, and it
 drops part I's lower bound on their product Ω; and the parameter B of (1.3)
 is kept in the general case. Section 2 (pages 1219–1220) states the results.
 Sections 3–19 (pages 1220–1259) build the machinery, in this order: vector
@@ -166,8 +166,9 @@ fact about two records:
 - The print's Λ is the additive form (1.1); the carrier's Λ is the
   multiplicative ∏ η_i^{d_i} − 1. Section 2 states no multiplicative
   result; |e^Λ − 1| appears only inside the proof (Lemma 6.1, page 1230).
-  For real Λ the passage between the two forms is the elementary inequality
-  |e^Λ − 1| ≥ |Λ|/e when |Λ| < 1; neither source carries it out.
+  For real Λ the passage from the print's form to the carrier's is the
+  elementary inequality |e^Λ − 1| ≥ |Λ|/e when |Λ| < 1; neither source
+  carries it out.
 - The print's real-case constant is
   C_1(n, 1) = min{(e/2) 30^{n+3} n^{4.5}, 2^{6n+20}}; the carrier's
   1.4·30^{l+3} l^{4.5} rounds e/2 up to 1.4 and drops the second branch, so
@@ -202,19 +203,17 @@ status.
 The third kind names the paper as a genre or a shelf neighbour and consumes
 no statement.
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's source ledger]]
-excluded two-logarithm bounds of the Baker genre, naming
-Laurent–Mignotte–Nesterenko and Matveev, as having the shape
-exp(−C (log B)²);
+excludes two-logarithm bounds of the Baker genre, naming
+Laurent–Mignotte–Nesterenko and Matveev; it gives the exp-quadratic shape
+exp(−C (log B)²) to Laurent–Mignotte–Nesterenko alone and excludes
+Corollary 2.3, display (2.6), page 1219, as first power in ln(eB), by
+constants, not shape, and
 [[../wiki/research/g2_divergence/div/twin_dwell_cap_l413/leads/two_log_second_measure/_index|the two_log_second_measure lead]]
-repeated that description. Against the print, Corollary 2.3 depends on the
+follows it. The print supports that reading: Corollary 2.3 depends on the
 coefficient bound through ln(eB) to the first power, so for A ln 2 + B ln 3
-it is a polynomial lower bound, (e max(|A|, |B|))^{−κ} with κ ≈ 5.7·10^8;
-the exp-quadratic shape belongs to the two-logarithm bounds named in the
-same sentence. L328's exclusion of this print thus rests on the size of the
-exponent, not on its shape; the ledger now says so, naming Corollary 2.3,
-display (2.6), page 1219, as first power in ln(eB) and excluded by
-constants, not shape, with the exp-quadratic shape kept for
-Laurent–Mignotte–Nesterenko alone, and the lead follows it. Genre mentions with
+it is a polynomial lower bound, (e max(|A|, |B|))^{−κ} with κ ≈ 5.7·10^8,
+and L328's exclusion of this print rests on the size of the exponent, not
+on its shape. Genre mentions with
 nothing to compare: L136's proof, L239's provenance fence, L381, its
 collar map and its fiber_condition_is_the_telescope_error lead (which
 names a Matveev-class three-log table), L527's break_ledger_rate door and

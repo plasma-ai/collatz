@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:45:55Z
 ---
 
 # Yu (1989): linear forms in p-adic logarithms
@@ -115,7 +115,9 @@ C_2(p, n) (C_2(2, 2) = 338071); its Corollary (pages 111–112) removes
 (0.7) when (0.9) is replaced by (0.10). Page 112 adds that "Studies with
 G. Wüstholz are in progress so as to remove the Kummer condition (0.6)
 and the appearance of V^+_{n−1} in the bounds of Theorem 1"; the print
-names no paper for them and its bibliography lists none. The tract's
+cites Wüstholz [35] for the multiplicity estimates expected to achieve
+this, but names no paper reporting these studies, and its bibliography
+lists none. The tract's
 remark cites an independence-free result as Yu [1989], "to appear",
 under the bare title "Linear forms in p-adic logarithms" (recorded on the
 de Weger card); that work is not held, whether it is the outcome of these
@@ -155,9 +157,11 @@ its interface C2 "only under its printed Kummer-degree and
 coefficient-order hypotheses" (the interface's (I.3) is Bugeaud–Laurent's
 (C.1) specialized, with no Kummer rider), discharges (0.8) on a Collatz
 bridge in its degenerate-case ledger, and records the tract as "the
-Yu-lineage primary carrier"; it cites no print of Yu, and the print check
-made here adds that the carrier's statement agrees with Theorem 1 as
-printed.
+Yu-lineage primary carrier"; it points to this card's Theorem 1 as the
+print behind the tract's quotation and records that the tract's
+statement and table agree with it, the tract's W being the print's
+simplified sufficient condition for (0.4), as the comparison above
+finds.
 [[../wiki/research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row/_index|The
 linear_forms_import_row route]] carries the same section B;
 [[../wiki/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy]]
@@ -166,8 +170,9 @@ names "Yu's p-adic linear forms" among its unconditional caps, calls
 cap at two logarithms, and lists "Yu/de Weger CWI-65 (B.2)–(B.3)" as a
 landed leg, all through L591;
 [[../wiki/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|pillai_source_pass]]
-records "Yu 1987 (Lemma 2.6 with C_1(2,2) = 768523; Yu 1989 removes the
-independence condition ...)" from the tract's bibliography; and
+records "Yu 1987 (Lemma 2.6 with C_1(2,2) = 768523; … Yu 1989 removes
+the independence condition …)" from the tract, pointing to this card's
+Theorem 1 as the print of Yu 1987; and
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/four_currency_exhaustion/_index|four_currency_exhaustion]]
 names "Yu's p-adic logarithms" as a named-place currency without a
 statement.

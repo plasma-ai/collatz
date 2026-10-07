@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-07T13:56:29Z
+updated: 2026-10-07T19:30:08Z
 ---
 
 # Kari–Ollinger (2008): periodicity and immortality in reversible computing
@@ -113,7 +113,7 @@ here against its table (author-recorded): every configuration lies on a
 finite cycle, the cycle through (l, 0, N) has length 4N + 2, and no period
 bounds them all.
 
-Section 1, reversible counter machines (pages 4–6).
+Section 1, reversible counter machines (pages 3–6).
 [[kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_3|Theorem
 3 (page 5): it is undecidable whether a given 2-RCM is periodic]], with
 Theorem 1 (page 4): it is undecidable whether a given 2-RCM is immortal,
@@ -151,25 +151,25 @@ without periodic points exists, and the question is undecidable for complete
 RTM.
 
 Section 3, reversible cellular automata (pages 10–12). Theorem 11 (page 11,
-cited to Kari–Lukkarila): immortality of a reversible one-dimensional CA is
-undecidable. Theorem 12 (page 11; full proof pages 20–21): it is undecidable
-whether a given one-dimensional CA is periodic, by a reversible CA that
-simulates a complete RTM and is periodic iff the machine is; Corollary 1
-(page 12): equicontinuity of a reversible one-dimensional CA is undecidable.
+cited to Kari–Lukkarila): immortality (and local immortality) of a given
+reversible one-dimensional CA is undecidable. Theorem 12 (page 11; full proof
+pages 20–21): it is undecidable whether a given one-dimensional CA is periodic,
+by a reversible CA that simulates a complete RTM and is periodic iff the machine
+is; Corollary 1 (page 12): equicontinuity of a reversible one-dimensional CA is
+undecidable.
 
-**Read status: claims checked; proofs not verified.** The statements of
-Theorems 1–12, Lemmas 1–5, Corollary 1, Conjectures 1–2 and Example 1 were
-read clause by clause on the page images on 2026-10-07; the proof sketches
-of Theorems 1, 3, 6, 7, 8 and 12 and the appendix proofs of Theorems 1 and 4
-were read as exposition and are not verified; Morita's conversion of counter
-machines and Hooper's theorem, cited by the main-text sketches of Theorems 1,
-3 and 6 (the appendix proof of Theorem 3 rests on Minsky's halting result and
-Morita's conversion instead), are not held; Appendix B was not read beyond its
-purpose. The converter's
-reading copy misreads several glyphs: a calligraphic T for the test-value set
-Υ of page 3, a fraktur Q for the delimiter @ of page 9, ← for ⊢ in the
-instruction listings of page 18, where it also runs the endtest2 and test2
-blocks together, silently corrects page 15's "if finite" and "unform", and
+**Read status: claims checked; proofs not verified.** The statements of Theorems
+1–12, Lemmas 1–5, Corollary 1, Conjectures 1–2 and Example 1 were read clause by
+clause on the page images on 2026-10-07; the proof sketches of Theorems 1, 3, 6,
+7, 8 and 12 and the appendix proofs of Theorems 1, 4 and 8 were read as
+exposition and are not verified; Morita's conversion of counter machines and
+Hooper's theorem, cited by the main-text sketches of Theorems 1, 3 and 6 (the
+appendix proof of Theorem 1 rests on Minsky's halting result and Morita's
+conversion instead), are not held; Appendix B was not read beyond its purpose.
+The converter's reading copy misreads several glyphs: a calligraphic T for the
+test-value set Υ of page 3, a fraktur Q for the delimiter @ of page 9, ← for ⊢
+in the instruction listings of page 18, where it also runs the endtest2 and
+test2 blocks together, silently corrects page 15's "if finite" and "unform", and
 spells Kůrka as Kürka (pages 6 and 12); the PDF governs the symbols.
 
 Answers to four questions on the body, read from the definitions and the

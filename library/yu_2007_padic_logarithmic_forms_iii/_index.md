@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:46:31Z
 ---
 
 # Yu (2007): p-adic logarithmic forms and group varieties III
@@ -180,50 +180,53 @@ the Kummer-conditioned 1989 theorem through de Weger's tract with
 Palojärvi–Seppälä listed only as "the modern Yu-line bench", never
 substituted.
 [[../wiki/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy]]
-reports, as "tier 0; retrieval, not verification", "Yu's 2007 Main
-Theorem" in rational form through two carriers it names,
-Palojärvi–Seppälä's Theorem A.2 and a Chim thesis Theorem 1.15, with
-"joint prefactor 1.5315·10^{11} at (n, d, p) = (2, 1, 2), no Kummer
-condition, p = 2 admissible, cap shape n·C(n,d,p)·h₁h₂·log B (κ = 1)".
-Against the print: the statement with this shape is the first
-consequence on page 190, and at K = Q (d = 1, e_𝔭 = f_𝔭 = 1, ord_𝔭 =
-v_2), p = 2, n = 2 its prefactor n C_0(2, 1, 2) = 2 (16e)^6 2^{3/2} log
-4 · log 2 · 2/(log 2)² evaluates, from the print's formula, to
-1.531517·10^{11}, the route's figure; the print imposes none of (1.5),
-(1.15), (1.16) or independence on it, so "no Kummer condition" and "p =
-2 admissible" agree with the print, whereas the Main Theorem (1.17)
-itself does not apply over Q at p = 2, where (1.5) needs ζ_3 ∈ K. Four
-differences of record, none a disagreement in the bound: (i) the route's
-C(n, d, p) is the print's C_0(n, d, 𝔭); the print's C(n, d, 𝔭) of (1.13)
-is the Main Theorem's min(C_1, C_2), a different quantity; (ii) the
-route's label "Main Theorem" names the theorem the display is derived
-from; the print calls the route's statement the first consequence of the
-Main Theorem, states it without proof and refers its deduction to
-Theorem 3; (iii) in the print's first consequence h_1, h_2 are the
+reports, as "tier 0; retrieval, not verification", "the first consequence
+of Yu's 2007 Main Theorem" (page 190) in rational form through two
+carriers it names, Palojärvi–Seppälä's Theorem A.2 and a Chim thesis
+Theorem 1.15, with joint prefactor 1.5315·10^{11} at (n, d, p) = (2, 1,
+2), no Kummer condition, p = 2 admissible and cap shape n·C₀(n, d,
+p)·h₁h₂·log B, which it labels κ = 1. Against the print: the statement
+with this shape is the first consequence on page 190, as the route says,
+and at K = Q (d = 1, e_𝔭 = f_𝔭 = 1, ord_𝔭 = v_2), p = 2, n = 2 its
+prefactor n C_0(2, 1, 2) = 2 (16e)^6 2^{3/2} log 4 · log 2 · 2/(log 2)²
+evaluates, from the print's formula, to 1.531517·10^{11}, the route's
+figure; the print imposes none of (1.5), (1.15), (1.16) or independence
+on it, so "no Kummer condition" and "p = 2 admissible" agree with the
+print, whereas the Main Theorem (1.17) itself does not apply over Q at p
+= 2, where (1.5) needs ζ_3 ∈ K. The route's C₀ is the print's C_0(n, d,
+𝔭), not the Main Theorem's C(n, d, 𝔭) of (1.13), and the print states
+the first consequence without proof, referring its deduction to Theorem
+3 (page 194). Two differences of record remain, neither a disagreement
+in the bound: (i) in the print's first consequence h_1, h_2 are the
 modified heights max(h_0(α_j), 1/(16e²)) at d = 1 and B satisfies B ≥
-max(|b_1|, |b_2|, 3) (1.18); the route defines neither its h₁, h₂ nor
-its B; (iv) the route's "κ = 1" is its own label for the exponent of log
-B and not the print's κ of (1.2), which is 2 at p = 2, e_𝔭 = 1. The
-print itself carries the statement, so the route's cap rests on page 190
-independently of either carrier. Whether the carriers transcribe that
-display was not established here: the appendix Theorem A.2 of
+max(|b_1|, |b_2|, 3) (1.18), while the route's report defines neither
+its h₁, h₂ nor its B; (ii) the route's κ = 1 is its own label for the
+exponent of log B and not the print's κ of (1.2), which is 2 at p = 2,
+e_𝔭 = 1. The print itself carries the statement, so the route's cap
+rests on page 190 independently of either carrier. Whether the carriers
+transcribe that display was not established here: the appendix Theorem
+A.2 of
 [[palojarvi_seppala_2022_padic_linear_form/_index|Palojärvi–Seppälä 2022]],
 glanced at in that file's text layer only, restates for rational x_i/y_i
 the second consequence, the Sharpening II form with a δB/B_m branch and
 log T in place of log B, whose prefactor at m = 2, p = 2 equals the same
-1.5315·10^{11} because (log 4)² = 2 log 4 · log 2; its card records its
-main p-adic bound as unread, a status not changed here. The Chim thesis
-is not held and is a different document from
-[[chim_2025_jnt/_index|Chim (2025)]].
+1.5315·10^{11} because (log 4)² = 2 log 4 · log 2, so the route's
+description of it as a transcription of the first consequence matches
+only in that prefactor; its card records its main p-adic bound as
+unread, a status not changed here. The Chim thesis is not held and is a
+different document from [[chim_2025_jnt/_index|Chim (2025)]].
 
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/stage_end_coset_factorization/_index|stage_end_coset_factorization]]
-writes that for two-block words "the form has three bounded-height
-multiplicands and Yu's Forum Math. 19 (2007) bound is unconditional",
-recording no display, constant or B-convention. Against the print: the
+writes that for two-block words the form has three bounded-height
+multiplicands and that Yu's Forum Math. 19 (2007) bound, "in the
+first-consequence form of page 190, is unconditional", adding that this
+consequence needs neither (1.5), (1.15) nor independence, while the Main
+Theorem needs all three and Theorems 1–4 need (1.5) and (1.15); it
+records no constant or B-convention. Against the print this agrees: the
 two consequences are the unconditional statements, free of (1.5), (1.15)
-and independence, while the Main Theorem and Theorems 1–4 all carry
-(1.5) and (1.15); at K = Q, p = 2, n = 3 the first consequence reads
-v_2(Ξ − 1) < 3 C_0(3, 1, 2) h_1 h_2 h_3 log B with 3 C_0(3, 1, 2) =
+and independence, while the Main Theorem carries all three and Theorems
+1–4 carry (1.5) and (1.15); at K = Q, p = 2, n = 3 the first consequence
+reads v_2(Ξ − 1) < 3 C_0(3, 1, 2) h_1 h_2 h_3 log B with 3 C_0(3, 1, 2) =
 1.0318·10^{15} (computed here from the print's formula), B ≥ max(|b_1|,
 |b_2|, |b_3|, 3).
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:39:32Z
-updated: 2026-10-07T08:52:04Z
+updated: 2026-10-07T19:32:00Z
 ---
 
 # Theorem 4: the exponential-sum bound 3P^{1−γ/r²} at prime-power moduli
@@ -63,8 +63,9 @@ the held copies (identified on the source digest); both editions print γ =
 p^{−s/(5350 n²)} + P^{3/4} < 3P^{1 − 1/(3·10⁶ r²)} (Russian 669 / English 674).
 The proof (Russian 666–669 / English 672–674), which chooses integers s and n
 with α/(4r) − 1 < s ≤ α/(4r) and α/s − 1 ≤ n < α/s (the unnumbered display
-before (27), Russian 666 / English 672) and runs through Lemma 3's
-Vinogradov-type mean value, was not read beyond those lines and is not verified.
+before (27), Russian 666 / English 672) and runs through Lemma 3 and
+Vinogradov's mean-value theorem (cited from [3]), was not read beyond those
+lines and is not verified.
 
 In the corpus,
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|L528's

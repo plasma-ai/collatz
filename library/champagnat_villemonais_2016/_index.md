@@ -15,7 +15,7 @@ license:
   champagnat_villemonais_2016_arxiv_v1.pdf: reserved
   champagnat_villemonais_2016_arxiv_v2.pdf: reserved
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T05:41:54Z
+updated: 2026-10-07T19:24:25Z
 ---
 
 # Champagnat–Villemonais (2016): exponential QSD convergence
@@ -109,10 +109,11 @@ initial laws, and (vi) ∫_0^∞ sup_x ‖P_x(X_t ∈ · | t < τ_∂) − α‖
 distribution, and under (A′) the explicit bound (2.3) holds. Corollary
 2.2 (page 7) bounds the distance between two conditioned laws by
 (1 − c_1c_2)^{⌊t/t_0⌋}‖µ_1 − µ_2‖_TV/(c_2(µ_1) ∧ c_2(µ_2)); Remark 1
-gives (2.4)–(2.5) for c_2(α). Section 3 (the Q-process, Theorem 3.1),
-Section 4 (applications: generalized birth and death processes,
-multi-dimensional and infinite-dimensional population models, neutron
-transport) and Sections 5–6 (proofs) were not read beyond their
+bounds sup_ρ P_ρ(t < τ_∂) by e^{−λ_0 t} and e^{−λ_0 t}/c_2(α) (2.4) and
+gives a value of c_2(α) (2.5). Section 3 (the Q-process, Theorems 3.1
+and 3.2), Section 4 (applications: generalized birth and death
+processes, multi-dimensional and infinite-dimensional population models,
+neutron transport) and Sections 5–6 (proofs) were not read beyond their
 headings; the introduction's literature survey (pages 3–5) was read on
 the text layer.
 

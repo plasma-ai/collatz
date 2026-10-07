@@ -13,7 +13,7 @@ license:
   rochev_2011_q_series_linear_independence_english.pdf: reserved
   rochev_2011_q_series_linear_independence_russian.pdf: reserved
 created: 2026-09-09T15:29:19Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:40:41Z
 ---
 
 # Rochev (2011): linear independence of q-series values
@@ -66,8 +66,8 @@ usage notice on the pages read.
   [rochev_2011_q_series_linear_independence_russian.pdf](rochev_2011_q_series_linear_independence_russian.pdf):
   764,776 bytes. It has 44 pages; header "СЕРИЯ МАТЕМАТИЧЕСКАЯ Том 75, № 1,
   2011", "УДК 511", "© И. П. Рочев, 2011". Its page numbers exceed the
-  translation's by 4 (Theorem 1.1 on pages 183–184 there, 179–180 in the
-  translation).
+  translation's by 4 in § 1 (Theorem 1.1 on pages 183–184 there, 179–180
+  in the translation) and by 3 at the end (224 against 221).
 
 **This paper has no arXiv version.** The arXiv id 1006.5413, which the
 corpus cites on two route pages, vw_measure_dividend and
@@ -110,14 +110,15 @@ Z(a, b) = π^{-2} Σ_{n≥0} ⌊an + b⌋^{-2} (1.7); if
 (1 ≤ j ≤ m, 0 ≤ k < d, 0 ≤ σ < s_j) are linearly independent over K,
 with the measure |η_0 + Σ η_{j,k,σ} f^{(σ)}(α_j q^k)|_w ≥
 |η|_w exp(−(C_0 + ε)(log H)^{3/2}) for H = max{H(η), H_0} and an
-explicit C_0. Remark 1.1 (page 180) weakens (1.13) when P has roots of
-unity other than 1 among its roots and notes the re-encoding
-P(y) = R(y^t) with λ(q^t) = λ(q); Remark 1.2 (pages 180–181) weakens it
-when two of the α_j q^k have a root-of-unity ratio (for 1, E_q(α),
-E_q(−α): λ < 270/163 against the theorem's λ < 45/28). Corollary 1.1
-(page 181) is the case E_q, K = Q, q = ρ/σ, |ρ| > |σ|: E_q(α) is
-irrational when γ = log|σ|/log|ρ| < 7/12, with an
-exp(−(C_1 + ε)(log S)^{3/2}) measure, and not a quadratic irrational
+explicit C_0. Remark 1.1 (page 180) says the proof can often weaken
+(1.13) a little, for example when P has roots of unity other than 1
+among its roots, and notes the re-encoding P(y) = R(y^t) with
+λ(q^t) = λ(q); Remark 1.2 (pages 180–181) weakens it when two of the
+α_j q^k have a root-of-unity ratio (for 1, E_q(α), E_q(−α):
+λ < 270/163 against the theorem's λ < 45/28). Corollary 1.1
+(page 181) is the case E_q, K = Q, q = ρ/σ, |ρ| > |σ|, α ∈ Q*,
+α ∉ −q^{Z>0}: E_q(α) is irrational when γ = log|σ|/log|ρ| < 7/12, with
+an exp(−(C_1 + ε)(log S)^{3/2}) measure, and not a quadratic irrational
 when γ < 1/6. The paper's further results (Theorems 1.2 and 1.3 and
 the later corollaries) and its §§ 2–6 (difference operators, Bézivin's
 auxiliary polynomials with their Hankel determinants and cyclotomic

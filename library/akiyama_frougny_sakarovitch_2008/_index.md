@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:37:38Z
-updated: 2026-10-07T10:16:19Z
+updated: 2026-10-07T19:57:25Z
 ---
 
 # Akiyama–Frougny–Sakarovitch (2008): rational base number systems
@@ -193,8 +193,8 @@ and its
 [[../wiki/theory/spine_potential/L606_halving_realizer_correctness/derivation/derivation|derivation]]
 says the same of the "carry mechanism" in its Attribution section;
 [[../wiki/theory/models_computation/_index|the models_computation area]] names the
-"rational-base-dynamics lane (base-3/2 numeration in the
-Akiyama–Frougny–Sakarovitch style)";
+"rational-base-dynamics lane" as "base-3/2 numeration in the
+Akiyama–Frougny–Sakarovitch style";
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pisot_collar_skeleton/_index|pisot_collar_skeleton]]
 and
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/sibling_v3_finite_flip_rigidity/_index|sibling_v3_finite_flip_rigidity]]

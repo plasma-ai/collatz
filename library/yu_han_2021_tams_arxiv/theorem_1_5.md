@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:40:36Z
-updated: 2026-10-07T10:05:26Z
+updated: 2026-10-07T19:44:41Z
 ---
 
 # Theorem 1.5: windowed band count O(N^{27s}) for the distance set
@@ -42,8 +42,8 @@ distance set |l − l| is super sparse near 0, and
     #(W(|l − l|) ∩ [k + 1, k + N]) = O(N^{27s})
 
 uniformly in k ∈ N, that is, with an O-constant that does not depend on
-k (Section 3.8, page 7, defines the uniformity). A remark on the same
-page states that the result holds with 2, 3 replaced by p, q with
+k (Section 3.8, page 7, defines the uniformity). A remark on page 2
+states that the result holds with 2, 3 replaced by p, q with
 log p/log q ∉ Q, the bound becoming O(N^{C(p,q)s}) with constants
 depending on p and q.
 
@@ -55,11 +55,12 @@ Definition 1.4 were read on the page image of page 2 of arXiv v3
 page 6 and the uniformity convention of Section 3.8 on the page image of
 page 7; the v2 text layer carries the same label and wording, and in v1 the
 statement is Theorem 8.1 (page 24), with the same hypothesis and conclusion and
-the window variable called a. The proof is Section 6 (page 14 onward), which
+the window variable called a. The proof is Section 6 (pages 14–15), which
 passes to the product set K = A_3 × A_2 and a line l′ = {y = ux + v}, and rests
-on the discrepancy lemmas of Section 5 and the ergodic sampling theorem of
-Section 7; it was not read and nothing here verifies it. The print states the
-uniformity in k only; the O-constant is not stated to be uniform in u and v. The
+on the discrepancy lemmas 5.1 and 5.2 and the dipole direction set of Section
+4.3, not on the ergodic sampling theorem of Section 7, which serves Theorem 1.6
+(corrected 2026-10-07); it was not read and nothing here verifies it. The
+print states the uniformity in k only; the O-constant is not stated to be uniform in u and v. The
 page-3 consequences of the theorem's method are Proposition 4.3 (s < 1/27 gives
 H_g(l_{u,v}) = 0 for g(x) = exp(−(−log x)^{27s})) and, for dimension sum below
 1, Theorem 1.6's o(N) sparseness at every point of l_{u,v}, whose object is
@@ -71,8 +72,8 @@ ladder_slicing_two_base_repulsion lead]] specifies this theorem, "in its
 windowed band-count form", as the import behind its link 6 — "for closed
 ×2,×3-invariant sets with dimension sum s < 1/2, the occupied dyadic
 scales W of the intersection's distance set satisfy
-#(W ∩ [k+1, k+N]) = O(N^{27s}) uniformly in the window position k" — a
-transcription that matches the print apart from omitting u ≠ 0 and the
-parameters u, v of the intersection; the lead marks the import as not yet
-minted and names its obligations (invariance-to-covariance, distance-set
+#(W ∩ [k+1, k+N]) = O(N^{27s}) UNIFORMLY in the window position k" — a
+transcription that matches the print, with a parenthetical adding the
+print's l = A_2 ∩ (uA_3 + v), u ≠ 0, and its uniformity in k only; the lead
+marks the import as not yet minted and names its obligations (invariance-to-covariance, distance-set
 fit, constants). No claim consumes the theorem.

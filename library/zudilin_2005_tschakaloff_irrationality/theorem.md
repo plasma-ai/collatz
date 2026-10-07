@@ -2,14 +2,14 @@
 name: zudilin_2005_tschakaloff_irrationality/theorem
 title: "Theorem: irrationality and measure for Tschakaloff values"
 desc: |
-  The Theorem (page 1): for nonzero rationals q = q_1/q_2 and z with
+  The Theorem (pages 1-2): for nonzero rationals q = q_1/q_2 and z with
   |q| > 1 and gamma = log|q_2|/log|q_1| < gamma_0 = (3 - sqrt 5)/2, T_q(z)
   is irrational and |T_q(z) - a/b| > |b|^{-1 - (sqrt 5 - 1)/(2(gamma_0 -
   gamma)) - eps} for |b| >= b_0(eps).
 tags: []
 sources: []
 created: 2026-09-09T15:29:19Z
-updated: 2026-10-07T06:17:20Z
+updated: 2026-10-07T19:46:11Z
 ---
 
 # Theorem: irrationality and measure for Tschakaloff values

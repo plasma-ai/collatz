@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:15:07Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:28:20Z
 ---
 
 # Theorem 1: a coefficient-uniform count of nondegenerate solutions
@@ -20,22 +20,21 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-Setting (§1, page 330), as printed: Let K be a finitely generated extension
-field of Q, n ≥ 1 an integer, α_1, ..., α_n elements of K*, and Γ a finitely
-generated multiplicative subgroup of K*. A solution (x_1, ..., x_n) of the
-weighted unit equation
+Setting (§1, pages 330–331): K is a finitely generated extension field of Q,
+n ≥ 1 an integer, α_1, ..., α_n elements of K*, and Γ a finitely generated
+multiplicative subgroup of K*. A solution (x_1, ..., x_n) of the weighted unit
+equation
 
     α_1 x_1 + ... + α_n x_n = 1   in x_1, ..., x_n ∈ Γ              (1)
 
-is called non-degenerate if
+is non-degenerate if
 
     Σ_{j∈J} α_j x_j ≠ 0   for each non-empty subset J of {1, ..., n}  (2)
 
 and degenerate otherwise.
 
-Theorem 1 (page 331), as printed: The number of non-degenerate solutions of
-(1) is at most C_1 = C_1(n, Γ), where C_1 is a number depending only on n
-and Γ.
+Theorem 1 (page 331): "The number of non-degenerate solutions of (1) is at
+most C_1 = C_1(n, Γ), where C_1 is a number depending only on n and Γ."
 
 The paragraph that follows it (page 331): "This is a refinement of a result
 of Evertse [2] and van der Poorten and Schlickewei [11] (cf. Lemma 1 in §3
@@ -54,11 +53,12 @@ of §3 by Laurent's more general version.
 **Read status: claims checked; proof not verified.** The setting and the
 statement were read clause by clause on the page images of pages 330–331,
 with the paragraph that follows the theorem and the generalization remark on
-page 332. The printed proof deduces Theorem 1 in §4 (page 341) from
-Theorem 4 (page 332), which §3 (from page 335) proves from Lemma 1
-(page 336) and Lemma 2 (page 337); none of it was checked. The theorem
-counts: it bounds neither the heights of the solutions nor the location of
-any of them, and C_1 is not computable from the proof for n > 2.
+page 332. The printed proof, in §4 (pages 341–343), shows Theorems 1 and 3
+equivalent and deduces Theorem 3 from Lemma 1 and Theorem 4 (page 332), which
+§3 (from page 335) proves from Lemma 1 (page 336) and Lemma 2 (page 337);
+none of it was checked. The theorem counts: it bounds neither the heights of
+the solutions nor the location of any of them, and C_1 is not computable from
+the proof for n > 2.
 
 [[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] records the
 theorem, in the letters F and G, as the coefficient-uniform qualitative

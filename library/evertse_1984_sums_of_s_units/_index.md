@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:11:17Z
-updated: 2026-10-07T08:43:41Z
+updated: 2026-10-07T19:29:23Z
 ---
 
 # Evertse (1984): sums of S-units and linear recurrences
@@ -87,18 +87,21 @@ is the K = Q form: finitely many integer tuples with vanishing sum, no
 vanishing proper subsum, gcd 1, and the weighted size condition (12) over a
 finite set S_0 of prime numbers. Theorem 2 (page 228) is the engine, a
 Roth-strength lower bound (14) on the size, at the places of a subset T of
-S, of a sum with no vanishing subsum, with an ineffective constant depending
-on ε, S, K and n; §2 derives it from
+S, of a sum with no vanishing subsum, with a constant asserted to exist,
+depending only on ε, S, K and n; §2 (pages 230–234) derives it from
 Schlickewei's p-adic Thue–Siegel–Roth–Schmidt theorem (Theorem 4, page 231)
-and §3 derives Theorem 1 from it. Theorem 3 (page 229) applies Theorem 1 to
-a nondegenerate linear recurrence with at least two characteristic roots:
-the greatest prime-ideal norm P_K(u_r/u_s) tends to infinity with r for
-r > s and u_s ≠ 0, without an explicit lower bound. Corollaries 3–4
-(page 230) recover van der Poorten's results (P_K(u_r) tends to infinity;
-finitely many pairs r ≠ s with u_r = u_s); §4 proves Theorem 3. The paper
-bounds neither the size nor the number of solutions anywhere: every
-finiteness statement is qualitative and ineffective. Part of the results were
-obtained independently by van der Poorten and Schlickewei (page 225).
+and §3 (pages 234–235) derives Theorem 1 from it. Theorem 3 (page 229)
+applies Theorem 1 to a nondegenerate linear recurrence with at least two
+characteristic roots: the greatest prime-ideal norm P_K(u_r/u_s) tends to
+infinity with r for r > s and u_s ≠ 0, without an explicit lower bound.
+Corollaries 3–4 (page 230) recover van der Poorten's results (P_K(u_r)
+tends to infinity; finitely many pairs r ≠ s with u_r = u_s); §4 proves
+Theorem 3. No statement bounds the size or the number of solutions, and the
+proof of Theorem 1 ends in H(X)^{(1−d)/2} ≤ c_14/c_18 (page 235), whose
+constant inherits Theorem 2's asserted one, so no explicit bound is
+printed: every finiteness statement is qualitative, and ineffective by the
+method, though the paper prints no effectivity remark. Part of the results
+were obtained independently by van der Poorten and Schlickewei (page 225).
 
 The corpus consumes Theorem 1 in its S-unit case only, as published and never
 re-proved. [[../wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580's

@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T18:00:49Z
-updated: 2026-10-07T08:11:04Z
+updated: 2026-10-07T19:25:34Z
 ---
 
 # Ddamulira–Luca–Rakotomalala (2017): Pillai's problem for F_n − 2^m
@@ -84,10 +84,13 @@ search settles n ≤ 400; for n ≥ 400 Theorem 2 is applied with l = 3,
 d_L = 2 and A_1 = log 5, A_2 = log α, A_3 = 2 log 2 — non-integral choices,
 so the paper's own application does not honor the "positive integers"
 wording — yielding min{(n − n_1) log α, (m − m_1) log 2} < 1.2 × 10^{12}
-(1 + log n); two cases follow, each closed by a Baker–Davenport reduction
-after Dujella and Pethő and by Legendre's criterion, forcing n < 400. The
-paper's own theorem has no corpus consumer; the corpus uses page 2 as a
-quotation carrier for Matveev's bound.
+(1 + log n); two cases, each a further application of Theorem 2, bound the
+maximum by 1.8 × 10^{24}(1 + log n)² (display (11), page 5), a third
+application gives n < 7 × 10^{42} (page 6), and Lemma 3 (page 6), a slight
+variation of Dujella and Pethő's generalization of Baker–Davenport, applied
+on pages 6–9 with Legendre's criterion for the exceptional cases, forces
+n < 400. The paper's own theorem has no corpus consumer; the corpus uses
+page 2 as a quotation carrier for Matveev's bound.
 
 [[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591's linear-forms
 import row]] is the consumer: its archimedean source statement A quotes
@@ -123,8 +126,9 @@ of the real case of that corollary, with six differences listed there.
 **Read status: claims checked.** Page 2 — the height definition, the
 hypotheses and Theorem 2 — was read clause by clause on the page image and
 in the text layer; page 1 and the application on page 3 were read in the
-text layer, and the references on page 9. The proof of Theorem 1 is not
-verified and the list (1) was not checked.
+text layer, and the references on page 9; the digest's outline of §3 was
+compared with the page images of pages 3–9 on 2026-10-07. The proof of
+Theorem 1 is not verified and the list (1) was not checked.
 
 ## Extracted result
 

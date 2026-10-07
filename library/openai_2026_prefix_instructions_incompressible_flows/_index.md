@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T14:11:44Z
+updated: 2026-10-07T19:39:13Z
 ---
 
 # OpenAI (2026): Prefix Instructions and Incompressible Flows
@@ -59,7 +59,7 @@ clause on the page image, and for Lemmas 2.1–2.3 (pages 4–5). Read as
 exposition: the abstract, Sections 1–1.3 and the proof of Lemma 2.2
 (pages 1–5). Not read: pages 6–53, which carry the proof of Theorem 1.1 and
 every later theorem; none of those theorems is named here from the print.
-No proof is verified. The TeX sidecar was consulted only for two word
+No proof is verified. The TeX sidecar was consulted only for word
 searches: Collatz and Conway occur nowhere, and "undecidable" once, as
 above.
 
@@ -117,10 +117,10 @@ L^2 pairing of a divergence-free field with a curl-free field vanishes
 without any pressure norm; Lemma 2.2 (page 4), a prescribed smooth
 divergence-free U on [0, ∞) × R^3 with U(0) = 0, U ∈ CH^2 ∩ C^1L^2 and
 bounded U, ∇U on finite intervals gives the solution (U, 0) of the equation
-with force F_ν[U] = U_t + (U·∇)U − νΔU, unique in each of five separately
-stated comparison classes and in the periodic classical class on a flat
-torus; Lemma 2.3 (page 5), the physical scaling identity. Sections 3–4 prove
-Theorem 1.1, and Sections 5–14 give further realizations with full boxes,
+with force F_ν[U] = U_t + (U·∇)U − νΔU, its velocity unique in each of five
+separately stated comparison classes and in the periodic classical class on
+a flat torus; Lemma 2.3 (page 5), the physical scaling identity. Sections 3–4
+prove Theorem 1.1, and Sections 5–14 give further realizations with full boxes,
 invariant-plane routing, processors organized by where they retain history,
 further history placements, boot instructions and fixed observers, two
 compact reciprocal realizations, and a spatial clock in place of a temporal

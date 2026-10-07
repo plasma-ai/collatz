@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-07T05:20:50Z
+updated: 2026-10-07T19:46:57Z
 ---
 
 # The Collatz conjecture (the 3x+1 problem)
@@ -59,18 +59,18 @@ ordinary steps, the theorem the project adapted natively as L715]]. Claimed,
 an unrefereed preprint whose Lean development the corpus has not built:
 [[problems/collatz/collatz_conjecture/claims/2026_07_21_mazur|Mazur 2026,
 natural density one of starts fall below any threshold tending to infinity
-within C_Coll log N ordinary steps]]. Without a page: the Lagarias surveys
-and the two annotated bibliographies, which claim no result; Kurtz–Simon
-2007 and Lehtonen 2008, hardness fences on generalized families that say
-nothing about the 3x + 1 map itself; Applegate–Lagarias 1995 part I, the
-tree-search method paper whose weaker bound part II supersedes, cited on the
-Applegate–Lagarias page; the project's L315 reduction and the kill shells
-L526, L527, L528 and L529, its own claim cards named below, none settling
-the problem. The cycle exclusions are recorded on the no-nontrivial-cycles
-problem. A full-proof claim from outside the project enters as `claimed` or
-`rejected` only where the corpus has read it. The conjecture is falsifiable
-by a single counterexample orbit and is not known to be decidable; neither
-note is a claim.
+within C_Coll log N ordinary steps]]. Applegate–Lagarias 1995 part I, the
+tree-search paper whose weaker exponent 0.65 part II supersedes, shares the
+Applegate–Lagarias page, which lists both papers. Without a page: the
+Lagarias surveys and the two annotated bibliographies, which claim no
+result; Kurtz–Simon 2007 and Lehtonen 2008, hardness fences on generalized
+families that say nothing about the 3x + 1 map itself; the project's L315
+reduction and the kill shells L526, L527, L528 and L529, its own claim cards
+named below, none settling the problem. The cycle exclusions are recorded on
+the no-nontrivial-cycles problem. A full-proof claim from outside the project
+enters as `claimed` or `rejected` only where the corpus has read it. The
+conjecture is falsifiable by a single counterexample orbit and is not known
+to be decidable; neither note is a claim.
 
 ## Project claims and leads
 

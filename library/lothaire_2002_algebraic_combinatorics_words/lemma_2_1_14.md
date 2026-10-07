@@ -5,12 +5,12 @@ desc: |
   Lemma 2.1.14 (chapter file page 51): a mechanical word with slope
   alpha is balanced of slope alpha, purely periodic if alpha is rational
   and aperiodic if alpha is irrational, for every intercept rho and for
-  lower and upper words alike; with Theorem 2.1.5 it gives "a lower
-  mechanical word of irrational slope is Sturmian at every intercept".
+  lower and upper words alike; with Theorem 2.1.5 it gives that a lower
+  mechanical word of irrational slope is Sturmian at every intercept.
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T07:09:05Z
+updated: 2026-10-07T19:35:41Z
 ---
 
 # Lemma 2.1.14: mechanical words are balanced, aperiodic iff irrational

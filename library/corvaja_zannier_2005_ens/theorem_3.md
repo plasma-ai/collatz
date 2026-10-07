@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:25:10Z
 ---
 
 # Theorem 3: S-unit zeros of a power series lie in finitely many cosets
@@ -53,9 +53,11 @@ it to Masser's vanishing theorem.
 
 **Read status: claims checked; proof not verified.** The statement was
 read on the page images of pages 79–80 (PDF pages 4–5 of Numdam's file,
-identified on the source digest). The proof, which the introduction says rests
-on the structure theory of tori passing through 0 (Section 2 and Theorem 6) and
-is given later in the paper, was not read.
+identified on the source digest). The proof, given later in the paper, was
+not read; the introduction (page 79) calls the structure theorem for cosets of
+tori passing through 0 (Section 2; see Theorem 6) relevant to the case
+f(x_h) = 0, where it gives the variety depending only on f behind the last
+conclusion.
 
 The place ν is fixed on page 77 and otherwise arbitrary, so the theorem
 covers archimedean and p-adic places alike; the hypotheses are that the

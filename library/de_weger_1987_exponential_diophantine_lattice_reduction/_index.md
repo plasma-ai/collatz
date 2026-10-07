@@ -7,14 +7,14 @@ desc: |
   and 4.6) and of x + y = z (Section 5: Theorems 5.1, 5.3 and 5.4) in
   integers composed of fixed primes, from Gelfond–Baker bounds reduced by
   the L³ lattice basis reduction algorithm; the paper in which the held
-  1989 tract says its Chapter 5 results were published. Publisher's
-  PDF held; claims checked for the six theorems and Lemmas 2.1–2.3, no
-  proof read.
+  1989 tract says its Chapter 5 and Chapter 6 results were published.
+  Publisher's PDF held; claims checked for the six theorems and Lemmas
+  2.1–2.3, no proof read.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-22T09:30:58Z
-updated: 2026-10-07T10:15:37Z
+updated: 2026-10-07T19:28:02Z
 ---
 
 # de Weger (1987): solving exponential Diophantine equations using lattice basis reduction algorithms
@@ -50,10 +50,12 @@ any form reserved." and no license notice. Held as
 
 The held tract carded at
 [[de_weger_1989_algorithms_diophantine_equations/_index|de Weger (1989)]]
-opens its Chapter 5 with "the results of this chapter have been published
-in de Weger [1987]" (page 102) and says on page 116 that de Weger [1987]
-used van der Poorten [1977] in place of Yu's lemma and refers to a
-Correction to de Weger [1987]; that card's
+opens both its Chapter 5 (page 102) and its Chapter 6 (page 115) with
+"The results of this chapter have been published in de Weger [1987]." It
+says on page 116 that de Weger [1987] used van der Poorten [1977] in place
+of Yu's lemma and refers to a Correction to de Weger [1987], which its
+bibliography (page 212) lists as an erratum in J. Number Theory 31 (1989),
+88–89; that card's
 [[de_weger_1989_algorithms_diophantine_equations/sunit_census_statement_interfaces|S-integer statement interfaces]]
 record both. Which theorem of this paper corresponds to the tract's
 Theorem 5.2, whose statement falls on the tract scan's missing printed
@@ -209,8 +211,8 @@ z = 2²¹ · 23.
 **The tract's counterparts.** No corpus page consumes a statement of
 this paper; the corpus reaches it through
 [[de_weger_1989_algorithms_diophantine_equations/_index|de Weger (1989)]],
-whose Chapter 5 opens by saying its results were published here and
-whose printed page 116 says this paper used van der Poorten's lemma
+whose Chapters 5 and 6 open by saying their results were published here
+(printed pages 102 and 115) and whose printed page 116 says this paper used van der Poorten's lemma
 where the tract uses Yu's. The Section 4 statements read here agree
 with the tract's Theorems 5.1 and 5.5 as the tract card's
 [[de_weger_1989_algorithms_diophantine_equations/sunit_census_statement_interfaces|S-integer statement interfaces]]
@@ -224,9 +226,14 @@ First, the tract's Theorem 5.2, whose statement falls on the tract
 scan's missing pages, is by position and role the paper's Theorem 4.3:
 that theorem has parts (a) and (b), and its part (a) is what the proof
 of Theorem 5.3 invokes (page 356), the role the tract's Remark 1
-(printed 106) gives Theorem 5.2(a) in the proof of its Theorem 6.2; the
-tract's own text of Theorem 5.2 remains unread, so this is an
-identification from the two records, not a reading of the tract.
+(printed 106) gives Theorem 5.2(a) in the proof of its Theorem 6.2. The
+tract scan's printed page 106, which carries the end of Theorem 5.2's
+proof, also has the p_1 = 15, p_2 = 23 coincidence that the paper
+discusses after Theorem 4.3 (page 343), and its Remark 2 gives 35 seconds
+for the computations of Theorem 5.2's proof, the figure the paper gives
+for Theorem 4.3 (page 342). The tract's own text of Theorem 5.2 remains
+unread, so this is an identification from the two records, not a reading
+of the tract's statement.
 Second, the paper prints C_5 < 1.35 × 10^36 for t = 6, 2 ≤ p_i ≤ 13,
 δ = 1/2 (page 336), where C_5 is defined by the tract's formula for
 C_2; the interfaces page could not find such a display in the tract
@@ -250,11 +257,12 @@ and nothing in this paper refers to it.
 **Hooks.** No corpus page cites this paper directly; the corpus reaches
 it through the tract.
 [[de_weger_1989_algorithms_diophantine_equations/_index|The de Weger (1989) card]]
-names it as the publication of its Chapter 5, whose Tijdeman quotation
-[[../wiki/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the bounded_type_hop_ceiling route]]
+names it as the publication of its Chapters 5 and 6.
+[[../wiki/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|The bounded_type_hop_ceiling route]]
 and
 [[../wiki/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|the pillai_source_pass lead]]
-read from the tract, not from this paper; the same theorem of Tijdeman
+read Chapter 5's Tijdeman quotation from the tract, not from this paper;
+the same theorem of Tijdeman
 is quoted here at the head of Section 4 (page 335). The paper's two
 Diophantine problems sit beside the S-unit shelf's
 [[evertse_1984_sums_of_s_units/_index|Evertse (1984)]] and

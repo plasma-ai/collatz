@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:23:40Z
 ---
 
 # Bourgain–Varjú (2010): Expansion in SL_d(Z/qZ), q arbitrary
@@ -42,7 +42,8 @@ never-built backward-tree equidistribution tool — a spectral gap uniform in th
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|L528's
 shallow-hover backlog door records as the joint (2^a x 3^b) transfer-operator
 lead, "literally the named reopen condition"]]. Prospective — the corpus names
-no expansion literature and the lead is dormant, unwalked.
+the paper only as a template, as the read status says, and the lead is dormant,
+unwalked.
 
 Read status: unread — no consumer. The corpus names the paper once, as
 the multi-scale template for a uniform-in-level twist on L526's

@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:39:54Z
 ---
 
 # Two Erdős problems on lacunary sequences
@@ -38,11 +38,12 @@ The proof is not verified. Its use of the Lovász local lemma is a method
 pointer, not imported proof evidence.
 
 The extracted [[peres_schlag_2010_lacunary_sequences/theorem_1_1|Theorem 1.1]]
-constructs a real multiplier that keeps every term of a lacunary integer
-sequence a uniform distance from the integers. Its separation scale is
-proportional to the relative gap divided by its logarithm. Coloring integers
-by the intervals containing their rotated positions converts separation into
-a finite coloring of the associated difference graph.
+gives, by a local-lemma existence argument, a real multiplier that keeps
+every term of a lacunary integer sequence a uniform distance from the
+integers. Its separation scale is proportional to the relative gap divided by
+its logarithm. Coloring integers by the intervals containing their rotated
+positions converts separation into a finite coloring of the associated
+difference graph.
 
 For Collatz research, this is a useful adversarial model for arguments which
 expect exponential spacing alone to force visits to a forbidden residue

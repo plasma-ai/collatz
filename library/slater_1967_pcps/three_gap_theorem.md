@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:40:38Z
 ---
 
 # Three gap theorem as carried by Alessandri–Berthé
@@ -28,29 +28,31 @@ Carrier. Section 4, "The three gap theorem", of the held survey
 (author-copy pages 13–14), which says "The formulation of the three gap
 theorem quoted below is due to Slater. Following the notation of [51]
 [this paper], let k_i be the sequence of integers k satisfying
-{kα} < β. Then any difference k_{i+1} − k_i is called a gap. Moreover,
-the frequency of a gap is defined as its frequency in the sequence of
-the successive gaps (k_{i+1} − k_i)_{i∈N}."
+kα < β [sic]. Then any difference k_{i+1} − k_i is called a gap.
+Moreover, the frequency of a gap is defined as its frequency in the
+sequence of the successive gaps (k_{i+1} − k_i)_{i∈N}." The theorem
+itself puts the fractional part {αj} in this condition.
 
-**Three gap theorem** (as quoted there). Let α be an irrational number
-in ]0, 1[ and let β ∈ ]0, 1/2[. The gaps between the successive
-integers j such that {αj} < β take at most three values, one being the
-sum of the other two.
+**Three gap theorem** (quoted from the carrier, author-copy pages 13–14):
 
-More precisely, let (p_k/q_k)_{k∈N} and (c_k)_{k∈N} be the sequences of
-the convergents and partial quotients associated to α in its continued
-fraction expansion. Let η_k = (−1)^k(q_kα − p_k). There exists a unique
-expression for β of the form
-
-    β = mη_k + η_{k+1} + ψ,
-
-with k ≥ 0, 0 < ψ ≤ η_k, and if k = 0, 1 ≤ m ≤ c_1 − 1, otherwise
-1 ≤ m ≤ c_{k+1}. Then the gaps between two successive j such that
-{jα} ∈ [0, β[ satisfy the following:
-
-- the gap q_k has frequency (m − 1)η_k + η_{k+1} + ψ,
-- the gap q_{k+1} − mq_k has frequency ψ,
-- the gap q_{k+1} − (m − 1)q_k has frequency η_k − ψ.
+> Let α be an irrational number in ]0, 1[ and let β ∈ ]0, 1/2[. The gaps
+> between the successive integers j such that {αj} < β take at most
+> three values, one being the sum of the other two.
+>
+> More precisely, let (p_k/q_k)_{k∈N} and (c_k)_{k∈N} be the sequences
+> of the convergents and partial quotients associated to α in its
+> continued fraction expansion. Let η_k = (−1)^k(q_kα − p_k). There
+> exists a unique expression for β of the form
+>
+>     β = mη_k + η_{k+1} + ψ,
+>
+> with k ≥ 0, 0 < ψ ≤ η_k, and if k = 0, 1 ≤ m ≤ c_1 − 1, otherwise,
+> 1 ≤ m ≤ c_{k+1}. Then, the gaps between two successive j such that
+> {jα} ∈ [0, β[ satisfy the following:
+>
+> - the gap q_k has frequency (m − 1)η_k + η_{k+1} + ψ,
+> - the gap q_{k+1} − mq_k has frequency ψ,
+> - the gap q_{k+1} − (m − 1)q_k has frequency η_k − ψ.
 
 Remarks quoted from the carrier. For irrational α, "by density of the
 sequence ({nα})_{n∈N}, this theorem still holds when considering the
@@ -75,10 +77,10 @@ the theorem with the hypothesis β < 1/2, for one-sided or two-sided
 sequences, with the position-free form, or with these frequencies, is
 unverified. No proof is verified.
 
-Use. The corpus's "return times of {nθ + γ} to any interval take at
-most three values, one the sum of the other two, set by the CF data of
-θ and the interval length, uniform in the interval's position, hence
-in γ" on
+Use. The corpus's reading -- return times of {nθ + γ} to any interval
+take at most three values, one the sum of the other two, determined by
+the continued-fraction data of θ and the interval's length alone,
+uniformly in the interval's position and hence in γ -- on
 [[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/slater_return_times/_index|slater_return_times]]
 and
 [[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/stratum_closure_chain/_index|stratum_closure_chain]]

@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:28:20Z
 ---
 
 # Evertse (2014): Linear forms in logarithms
@@ -31,7 +31,9 @@ notice, with no publisher edition; the term is unstated.
 ## Digest and reading status
 
 Jan-Hendrik Evertse, *Linear forms in logarithms* (Chapter 5 of the
-Leiden Diophantine approximation course notes), 2014 edition (20 pp.).
+Leiden Diophantine approximation course notes), 2014 edition (20 pp.,
+printed pages 59–78). The pages print neither the author's name nor the
+course; the attribution rests on the file's unrecorded provenance.
 Textbook development of Baker's lower bounds for a nonzero linear
 form gamma + beta_1 log alpha_1 + ... + beta_m log alpha_m in
 logarithms of algebraic numbers, in particular for
@@ -48,4 +50,4 @@ log B, not the polynomial shape the consumption needs)]], and
 proves a better Baker-grade constant cannot close the m-cycle
 window -- the log is structural]].
 
-Read status: unread — no consumer: every corpus citation of "Evertse" is to the 1984 S-unit paper or the 2004 ESS-count carrier (L580's evertse_primary_pass lead, L372's citation ledger), never to this chapter; held for orientation, no statement read against the text.
+Read status: unread — no consumer: the corpus's "Evertse" citations are to his research papers (among them the 1984 S-unit paper, Evertse–Győry 1988, Evertse–Schlickewei–Schmidt 2002 and the 2004 ESS-count carrier, as on L580's evertse_primary_pass lead, L611 and L372's citation ledger), never to this chapter; held for orientation, no statement read against the text.

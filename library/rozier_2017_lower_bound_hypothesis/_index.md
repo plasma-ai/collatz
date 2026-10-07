@@ -15,7 +15,7 @@ license:
   rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf: reserved
   rozier_2017_lower_bound_hypothesis_journal.pdf: reserved
 created: 2026-09-09T18:03:29Z
-updated: 2026-10-07T12:09:31Z
+updated: 2026-10-07T19:40:59Z
 ---
 
 # Rozier (2017): the 3x+1 problem, a lower bound hypothesis
@@ -148,9 +148,10 @@ b_k(l) = 2^{-l} mod 3^k and bounds it below by 2^{j/(1+ρ)} − 2 (display
 (32)); display (35) is LBH's assertion in this case and display (36),
 b_k(l) ≥ 3^k/(e (l + k)^D) for all positive k, l with D ≈ C + 1, is the
 "roughly equivalent" lower bound, "a non-trivial problem in number
-theory" about the discrete logarithms b_k^{-1} in base 1/2 modulo 3^k
-(page 22). Section 6.2's numerics (c(n_{85,56}) = 0.865…) support "the
-idea that LBH may hold with C near 1" (page 22).
+theory" that the paper relates to the distribution of the discrete
+logarithms b_k^{-1} in base 1/2 modulo 3^k (page 22). Section 6.2's
+numerics (c(n_{85,56}) = 0.865…) support "the idea that LBH may hold
+with C near 1" (page 22).
 
 The corpus consumes the paper at research standing; the one theory
 mention,

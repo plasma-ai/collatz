@@ -14,7 +14,7 @@ license:
   eliahou_verger_gaugry_2025_cras_arxiv_v1.pdf: CC-BY-4.0
   eliahou_verger_gaugry_2025_cras_vor.pdf: CC-BY-4.0
 created: 2026-09-09T18:11:02Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:26:55Z
 ---
 
 # Eliahou–Verger-Gaugry (2025): rational base 3/2 and the 3x+1 problem
@@ -88,10 +88,10 @@ expression n = (1/2)(a_k (3/2)^k + a_{k−1} (3/2)^{k−1} + ⋯ + a_0) with
 digits a_i ∈ {0, 1, 2} and a_k ≠ 0 if n ≥ 1; ⟨n⟩ = a_k a_{k−1} ⋯ a_0 is
 its representation in rational base 3/2, ⟨0⟩ = ε, and 0w is identified
 with w; |⟨n⟩| = log_{3/2}(n) + O(1) by Morgenbesser–Steiner–Thuswaldner;
-the language L = {⟨n⟩ : n ∈ N} is prefix-closed (Definition 1, page
-330). The Collatz function is T(n) = n/2 for n ≡ 0 mod 2 and
-(3n + 1)/2 for n ≡ 1 mod 2 (display (1), page 330) — the shortcut map of
-this corpus.
+the language L = {⟨n⟩ : n ∈ N} of Definition 1 (page 330) is
+prefix-closed, as the print observes from [2]. The Collatz function is
+T(n) = n/2 for n ≡ 0 mod 2 and (3n + 1)/2 for n ≡ 1 mod 2 (display (1),
+page 330) — the shortcut map of this corpus.
 [[eliahou_verger_gaugry_2025_cras/proposition_2|Proposition 2]]
 (page 331; arXiv Proposition 2.2): for n_0 ∈ N \ {0} with
 ⟨n_0⟩ = a_k ⋯ a_0, a_0 ≡ 2n_0 mod 3 and ⟨n_0⟩ = ⟨n_1⟩ a_0 where

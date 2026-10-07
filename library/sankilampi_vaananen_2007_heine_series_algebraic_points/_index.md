@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T19:22:22Z
-updated: 2026-10-07T09:17:46Z
+updated: 2026-10-07T19:41:26Z
 ---
 
 # Sankilampi–Väänänen (2007): values of Heine series at algebraic points
@@ -161,12 +161,10 @@ at the infinite place. At d = 1, n = N = 0, U = 1 the finite-place
 exponent is 1 + (2D − 1 + √(1 + 4D²)) / (2 − g(2D + 1 + √(1 + 4D²))),
 the θ(γ, D) the Väänänen–Wallisser (1991) card records from its print.
 These are this card's readings of the printed display (8) and of the
-page-141 definitions, not the print's wording, and no consumer was
-changed on their account.
+page-141 definitions, not the print's wording.
 
 **Hooks.** No theory page consumes a statement of this paper; the
-research pages below use it at their own standing, and this reading
-changed none of them.
+research pages below use it at their own standing.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|L527's vw_measure_dividend route]]
 pins the paper as "SV 2007", the print that states general K and
 general place with the measure included — as printed (K any algebraic
@@ -193,24 +191,24 @@ window constant M̃ = 17 with threshold (√17 + 1)/4, the D = 2
 specialization above, whose value 1.28077640… lies in the lead's
 enclosure (1.280776250, 1.280776500); and in its shelf list places
 Theorem 1 with its window (5) on page 142 (as printed), gives the
-window γ < M/(M − 1) (as printed) and says the window covers log₂3
-"iff M = 2 in the minimal case" with M unpinned: the print pins the
-minimal case (d = D = U = 1, n = N = 0) at M = φ², whose window
-φ ≈ 1.618 exceeds log₂3 ≈ 1.585, and (5) admits γ = log₂3 for every
-M < log₂3/(log₂3 − 1) ≈ 2.71, so the lead's condition is the one for
-the window to equal 2, not the one for it to cover log₂3. Its
-"window ladder-only" description of the shelf matches the print's
-points α_t q^p.
+window γ < M/(M − 1) (as printed) and pins the minimal case
+(d = D = U = 1, n = N = 0) at M̃ = 5, M = φ², whose window φ ≈ 1.618
+covers log₂3 ≈ 1.585, the window equalling 2 iff M = 2; all of this
+agrees with (6)–(7), and (5) admits γ = log₂3 for every
+M < log₂3/(log₂3 − 1) ≈ 2.71. The lead's text before 2026-09-22 left M
+unpinned and tied covering log₂3 to M = 2; the lead records that
+change. Its "window ladder-only" description of the shelf matches the
+print's points α_t q^p.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|The cyclotomic_hankel_2adic_window route]]
 lists the paper in its three-print wall with the same D = 2
 specialization (M̃ = 17, threshold (√17 + 1)/4) as terminating on the
 strip's lower boundary — the ramp lead names that boundary
 Γ(2, 0) = (5 − √17)/4, which is 1/M at D = 2 by the computation above,
-so in this card's variable the window there reads g < 1/M — and files
-the paper on the archimedean side of its survey; Theorem 1 is stated
-at every place v of K with |q|_v < 1, the p-adic places included, with
-the same window (5), so the print itself is not archimedean-only — a
-fact about the two records, the route's survey line not changed here.
+so in this card's variable the window there reads g < 1/M — and cites
+the paper in its survey's archimedean-place line while describing it
+as stated at every place v with |q|_v < 1; that agrees with the print,
+whose Theorem 1 holds at every such place of K, the p-adic places
+included, with the same window (5).
 [[rochev_2010_q_hypergeometric_measures/_index|Rochev (2010)]]
 and its
 [[rochev_2010_q_hypergeometric_measures/theorem_1|Theorem 1 page]]

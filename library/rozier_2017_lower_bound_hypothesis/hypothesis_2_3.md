@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:03:29Z
-updated: 2026-10-07T07:36:37Z
+updated: 2026-10-07T19:40:59Z
 ---
 
 # Hypothesis 2.3: the Lower Bound Hypothesis, with Hypothesis 2.2
@@ -61,8 +61,9 @@ for n ≤ 10^9 in all cases where j ≠ q, except the integers of Table 1,
 and force C ≥ 0.980916600… (display (19)) if LBH holds; the omitted case
 j = q (n ≡ −1 mod 2^j, j > 1) has c(2^j − 1) ≥ −log(1 − 2^{-j})/log j
 (display (20)), a lower bound whose highest value, log(4/3)/log 2 =
-0.415…, is reached at j = 2; Section 6.2 (page 22) finds no larger value
-and supports "the idea that LBH may hold with C near 1".
+0.415…, is reached at j = 2; Section 6.2 (page 22) finds no value of c
+that improves (19) and supports "the idea that LBH may hold with C near
+1".
 
 ## Proof and use
 

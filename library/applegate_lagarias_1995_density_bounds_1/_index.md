@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:20:49Z
 ---
 
 # Applegate–Lagarias (1995): Density Bounds for the 3x+1 Problem. I. Tree-Search Method
@@ -50,8 +50,8 @@ comparison is recorded.
 The result page gives the canonical statement and the definitions of the map
 and counted set. The theorem is a predecessor-count statement; the paper's
 separate level-count estimates and computational method are not covered by
-this extraction. In particular, the level-count bounds summarized by the
-older card are not a transcription of Theorem 1.2.
+this extraction. In particular, the level-count bounds of Theorem 1.1,
+display (1.7) on printed p. 412, are not a transcription of Theorem 1.2.
 
 The
 [[../wiki/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index|tree_search_cycle_root research lead proposes a general-target application of this bound]].
@@ -98,7 +98,6 @@ Theorem 2.1, display (2.15)'s argument, level-count theorem statements, and
 computational certificates remain unexamined.
 
 The recorded consumer reading is limited to the lead's Theorem 1.2 paraphrase
-and its signed-count and unprinted-constant cautions. The earlier card also
-identifies tree_search_fence_bypass and four_move_supply_weld as survey
-citations; those citations and the rest of the consumer proofs are not covered
-by this reading record.
+and its signed-count and unprinted-constant cautions. Survey citations of the
+paper, such as L564's four_move_supply_weld lead, and the rest of the consumer
+proofs are not covered by this reading record.

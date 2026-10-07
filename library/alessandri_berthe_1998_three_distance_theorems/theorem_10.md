@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T03:01:58Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:57:25Z
 ---
 
 # alessandri_berthe_1998_three_distance_theorems/theorem_10
@@ -179,6 +179,10 @@ been located as a separately printed clause in the inspected packet. This
 page does not derive a binary specialization, prove an application to L346,
 or decide whether its argument needs an all-length complexity assertion.
 Those unresolved identifications do not alter L346's recorded standing.
+Since 2026-10-07 L346's literature-import passage states the source's
+threshold $\max(n^{(1)},n^{(2)})$ and the rational-independence remark
+beside its `2n` citation; the identifications in the table remain
+unresolved.
 
 ## Source location, dependencies and limits
 
@@ -208,7 +212,7 @@ extracted.
 | 16 | 16 | 15 | Entire Theorem 10 statement and its first remark. |
 | 30 | 30 | 29 | Page numeral only, not bibliography content. |
 
-The held PDF has 30 file pages; its fingerprint is on the
+The held PDF has 30 file pages; its byte size is on the
 [source card](_index.md).
 The retained bibliographic citation is *Enseign. Math.* (2) 44 (1998),
 103–132. The inspected author-copy identity image does not display that

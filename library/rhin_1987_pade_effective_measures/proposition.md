@@ -12,7 +12,7 @@ sources:
   de Théorie des Nombres, Paris 1985-86, Progress in Mathematics 71 (1987), 155-164,
   Proposition, p. 160.
 created: 2026-09-05T00:36:37Z
-updated: 2026-10-07T05:52:15Z
+updated: 2026-10-07T19:39:24Z
 ---
 
 # Proposition: an effective lower bound for a linear form in logarithms
@@ -33,9 +33,9 @@ the height `H`. No unspecified large-height threshold attaches to this
 `13.3` bound.
 
 The Proposition also gives an asymptotic companion with exponent `7.616`
-for `H >= H_0`, where `H_0` is effectively calculable. No numerical value
-of that threshold is supplied by the existing source record, and the
-corpus does not substitute this companion for the all-`H >= 2` bound.
+for `H >= H_0`, where `H_0` is effectively calculable. The chapter prints
+no numerical value of that threshold, and the corpus does not substitute
+this companion for the all-`H >= 2` bound.
 
 ## Proof and read status
 

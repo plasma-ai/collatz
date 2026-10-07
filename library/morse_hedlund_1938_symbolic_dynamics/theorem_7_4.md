@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T07:44:30Z
+updated: 2026-10-07T19:38:08Z
 ---
 
 # Theorem 7.4: non-periodic trajectories have P(n) ≥ n + μ − 1
@@ -78,16 +78,17 @@ a_{i+r+ω} for all r (7.4). Lemma 7.2 is induction from n = 1, where
 while P(m) < ω, and Theorem 7.4 is its unrestricted case. Nothing here
 verifies these arguments.
 
-Use. At μ = 2 the theorem is the corpus's "Morse–Hedlund gives
-p(n) ≥ n + 1 for an aperiodic word", consumed on
+Use. At μ = 2 the theorem is the corpus's Morse–Hedlund bound
+p(n) ≥ n + 1 for an aperiodic word, consumed on
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/mechanism_reach_ceiling/_index|mechanism_reach_ceiling]]
 (the lower edge of its firing window, checked numerically on a Sturmian
 word by its evidence scripts) and, as the contrapositive "complexity
 < n + 1 at any n forces the stream eventually periodic", on
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/complexity_amplification_floor/_index|complexity_amplification_floor]];
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/collision_firing_boundary/_index|collision_firing_boundary]]
-names it as classical contact. The 1940 sequel uses it for cell-chains
-in its Theorems 3.5–3.7
+names it as classical contact. The 1940 sequel uses § 7 for
+cell-chains in its Theorems 3.5–3.7, Lemma 7.2's bound for the periodic
+series of Theorem 3.5 and this theorem's for the non-periodic ones
 ([[morse_hedlund_1940_sturmian_trajectories/theorem_3_7|Theorem 3.7 there]]).
 
 Cautions. The print concerns two-sided trajectories and concludes with

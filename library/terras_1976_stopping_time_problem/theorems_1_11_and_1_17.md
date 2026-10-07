@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T01:29:51Z
-updated: 2026-10-07T07:31:04Z
+updated: 2026-10-07T19:43:11Z
 ---
 
 # terras_1976_stopping_time_problem/theorems_1_11_and_1_17
@@ -88,10 +88,12 @@ are those printed in equation (6).
 The sequence F(k) converges monotonically to 0.
 
 Together these give the paper's density-one finite-below-start-stopping
-result. The print states lim F(k) = 0, announced on p. 241 as the principal
-result; the density-one reading is its immediate consequence, since every n
-with infinite chi lies in each tail set {chi >= k}, so the set of positive
-integers with finite chi has natural density one. The print does not state
+result. The print states lim F(k) = 0 at the end of the proof on p. 247;
+p. 241 announces it after the principal result, the existence of the
+distribution function F. The density-one reading is its immediate
+consequence, since every n with infinite chi lies in each tail set
+{chi >= k}, so the set of positive integers with finite chi has natural
+density one. The print does not state
 that density-one sentence itself. The limits are taken first in m for each
 fixed k and then in k. The statements do not assert finite chi for every
 positive integer, a bound uniform in the starting integer, or eventual

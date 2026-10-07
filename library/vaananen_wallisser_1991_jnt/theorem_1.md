@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:08:31Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:44:52Z
 ---
 
 # Theorem 1: the D-point p-adic measure, as the records carry it
@@ -84,5 +84,5 @@ evaluation point; Γ(2) = (5 − √17)/4 lies below the pair's γ, so no
 D ≥ 2 instance exists at (3, 2), Γ(2) being the print's Γ(D) at D = 2;
 and the exponent as transcribed is 1 + θ(1, 0, γ) in the 1989 SATZ's
 notation δ(p) + θ, which is what the vw_measure_dividend route's
-surcharge question asks — now read on the print, whose θ(γ, D) is
+surcharge question asks — read on the print, whose θ(γ, D) is
 1 + θ(D, 0, γ) for every D (source card digest).

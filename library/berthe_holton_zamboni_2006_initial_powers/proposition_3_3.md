@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:23:15Z
 ---
 
 # Proposition 3.3: the exact prefix powers of a Sturmian sequence
@@ -84,11 +84,13 @@ the longest common prefix of ω with the periodic sequence built from its
 S-adic prefix in each of the two cases; the converse holds because the
 length formulas do not depend on r or m.
 
-The corpus imports the characteristic specialization for the word side
-of
+The corpus cites the characteristic specialization as prior art for the
+word side of
 [[../wiki/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583's Lemma P]]
 and
-[[../wiki/theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584's Lemma P]]:
+[[../wiki/theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584's Lemma P]]
+(the latter on a refuted row; both prove the fixed-phase plateau from the
+floor identity outright, with no import consumed as a premise):
 with q_k = h and q_{k+1} = h' the denominators of consecutive convergents
 of β = log_3 2, the characteristic sequence c_β — the corpus's canonical
 word W with its first letter removed — agrees with an h-periodic word

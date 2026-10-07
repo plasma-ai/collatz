@@ -2,9 +2,9 @@
 name: openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions
 title: "OpenAI (2026): Arithmetic classification and non-Pisot singularity for Bernoulli convolutions"
 desc: |
-  Claims, for every parameter λ in (0, 1), that the unbiased Bernoulli
-  convolution is singular exactly when λ is approximated from above (by
-  targets r with λ < r ≤ λ + 4^(-n)) by retained real algebraic units of
+  Claims that the unbiased Bernoulli convolution ν_λ is singular for every
+  λ < 1/2 and, for λ in (1/2, 1), exactly when λ is approximated from above
+  (by targets r with λ < r ≤ λ + 4^(-n)) by retained real algebraic units of
   height one (Theorem 2.1); singularity at the reciprocal of every quartic
   Salem number in (1, 2) (Theorem 5.1) and at the reciprocal of the non-Pisot
   real root of an explicit degree-31 polynomial (Theorem 6.1). Unrefereed
@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T14:10:25Z
+updated: 2026-10-07T19:36:59Z
 ---
 
 # OpenAI (2026): Arithmetic classification and non-Pisot singularity for Bernoulli convolutions
@@ -60,7 +60,10 @@ closes Section 3 were read there as architecture.
 Correction of 2026-10-07: the description of Theorem 6.1's parameter as a
 degree-31 non-Pisot unit was replaced by the print's wording, the non-Pisot
 real root of an explicit degree-31 polynomial, since the paper states the
-polynomial's degree and not the root's.
+polynomial's degree and not the root's. Correction of 2026-10-07: the
+description's statement of Theorem 2.1 was restricted to λ in (1/2, 1), with
+every λ < 1/2 singular outright, since the criterion's set contains (0, 1/2)
+as a whole and applies the approximation condition only on (1/2, 1).
 The proofs of Sections 2–6 and the appendix certificate are not verified,
 and the accompanying script was not run. The reading copy numbers results
 consecutively (Theorem 1, Theorem 11, Corollary 14, Theorem 15) where the
@@ -72,10 +75,11 @@ Theorem 6.1); this card and its hooks follow the PDF.
 Objects (Section 1, page 1; Section 2, pages 3–4). For 0 < λ < 1 the
 unbiased Bernoulli convolution ν_λ is the law of Σ_{n≥0} ε_n λ^n with
 independent fair signs ε_n ∈ {−1, 1}; its bit form μ_λ, the law of
-Σ u_n λ^n with independent fair bits u_n ∈ {0, 1}, is the affine image
-Y = 2X − (1 − λ)^{−1} and has the same measure type. Bernoulli convolutions
-are of pure type, singular or absolutely continuous, singular for λ < 1/2
-and uniform at λ = 1/2 (Lemma 2.2, page 4). For integers n ≥ 1 and d ≥ 2,
+Σ u_n λ^n with independent fair bits u_n ∈ {0, 1}, is carried to ν_λ by
+the affine map Y = 2X − (1 − λ)^{−1} and has the same measure type.
+Bernoulli convolutions are of pure type, singular or absolutely
+continuous, singular for λ < 1/2 and uniform at λ = 1/2 (Lemma 2.2,
+page 4). For integers n ≥ 1 and d ≥ 2,
 R(n, d) is the finite set of real algebraic units r ∈ (1/2, 1) of degree dn
 whose minimal polynomial has all coefficients in {−1, 0, 1} and is
 irreducible modulo 2; π_n(p_r) is the vector of the first n coefficients of

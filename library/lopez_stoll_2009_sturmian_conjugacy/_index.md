@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-07T13:19:57Z
+updated: 2026-10-07T19:35:41Z
 ---
 
 # López–Stoll (2009): the conjugacy map over a Sturmian word
@@ -114,9 +114,9 @@ name it as the nearest art to L696's word-to-seed face — examples
 computed without a proof of the complexity they suggest, the
 aperiodic-word-to-irrational-seed question left open — with
 [[lagarias_2006_annotated_bibliography_2/_index|Lagarias's annotated bibliography II]],
-entry 67, as the record that the question is open; that card lists this
-paper as unread at primary, which this card supplies. On the research
-side,
+entry 67, as the record that the question is open; that card checks
+only the annotation and leaves the paper's reading to this card. On
+the research side,
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/family_seed_cantor_avoidance/_index|the family_seed_cantor_avoidance lead]]
 cites Theorem 1 and Corollary 2 (pages 144–145) as the only printed
 handle for exact 2-adic seeds of aperiodic words, its own

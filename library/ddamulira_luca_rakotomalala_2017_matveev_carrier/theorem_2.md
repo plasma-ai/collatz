@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:00:49Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:25:34Z
 ---
 
 # Theorem 2: the carried Matveev lower bound
@@ -56,9 +56,9 @@ claims checked there: that card records the print's A_j as real numbers
 bounded below by (2.1)/(2.4) (printed page 1219), so the "positive
 integers" wording is the carrier's alone, h as the absolute logarithmic
 height of Section 5 (printed pages 1225–1226), and this restatement as a
-weakened multiplicative form of the real case of Corollary 2.3. The paper's own application (page 3) takes
-l = 3, L = Q(√5), d_L = 2 and A_1 = log 5, A_2 = log α, A_3 = 2 log 2, which
-are not integers.
+weakened multiplicative form of the real case of Corollary 2.3. The paper's
+own application (page 3) takes l = 3, L = Q(√5), d_L = 2 and A_1 = log 5,
+A_2 = log α, A_3 = 2 log 2, which are not integers.
 
 In the corpus
 [[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591's linear-forms

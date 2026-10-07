@@ -14,7 +14,7 @@ parts:
 - finite_cycles
 - no_finite_cycles
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-07T02:27:27Z
+updated: 2026-10-07T19:45:23Z
 ---
 
 # Kourovka 21.74: decidability of block systems and finite cycles in CT(Z)
@@ -28,7 +28,8 @@ updated: 2026-10-07T02:27:27Z
 class transposition τ_{r_1(m_1),r_2(m_2)} is the involution of Z that
 interchanges r_1 + km_1 with r_2 + km_2 for every k and fixes every other
 integer, and CT(Z) is the group they generate (the notebook's 17.57). An
-element is given as a word in class transpositions. Problem 21.74 (S. Kohl,
+element is given as a word in class transpositions, the corpus's reading of
+the input; the print says only "a given element". Problem 21.74 (S. Kohl,
 21st issue) asks whether it is algorithmically decidable whether a given
 g ∈ CT(Z) (a) permutes a nontrivial partition of Z into residue classes, (b)
 has only finite cycles, (c) has no finite cycles;
@@ -42,7 +43,7 @@ partial claim names under `settles`.
 the provisional values `status: open`, `claim: none`. The entry carries no
 comment or solution in the notebook's v47 (held) or v48 (dated 2026-10-06, read
 in its source); the corpus's prior-art check of 2026-10-07 found nothing that
-settles any part. Under the finite-partition reading, (a) is Σ^0_1, (b) is
+settles (b) or (c). Under the finite-partition reading, (a) is Σ^0_1, (b) is
 Π^0_2 and (c) is Π^0_1, the corpus's own analysis. Both answers to (b) and (c)
 occur among products of two class transpositions (Kohl's computed table), so
 (b) is not the torsion problem.

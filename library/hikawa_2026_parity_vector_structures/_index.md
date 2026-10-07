@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-15T06:53:01Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:29:45Z
 ---
 
 # Hikawa (2026): Finite-Dimensional Combinatorial and Arithmetic Structures of Parity Vectors for the Accelerated Collatz Map
@@ -30,9 +30,9 @@ preprint is published only on the publication record above, to which the DOI
 resolves; the exact PDF and page images were not obtained here. Comparing the
 selected definitions, equations (18)-(22), Proposition 6.2, Theorem 6.3,
 Remark 6.5 and Conjecture 7.1 against the exact pages is an open source
-obligation, to be met when a copy is obtained. The results that cite this
-source are proved from the corpus's own identities. No full-proof
-verification is recorded.
+obligation, to be met when a copy is obtained. The research results that
+cite this source are derived, author-recorded, from the corpus's own
+identities. No full-proof verification is recorded.
 
 The displayed definitions, equations (18)-(22), and Section 7 use the
 shortcut map and strict coefficient prefixes. Their provisional dictionary
@@ -49,8 +49,10 @@ to the [[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors
 The source excludes the empty word; the generating identities adjoin it.
 Proposition 6.2 gives cycle bounds, Theorem 6.3 and Remark 6.5 give entropy
 rates, and Conjecture 7.1 asks for a fixed-weight Theta refinement.
-The pre-proposition uniqueness assertion is unnecessary: 1110 and 1101
-both survive. The source's existence proof still supplies the bound.
+The pre-proposition uniqueness assertion is unnecessary and, read as
+uniqueness of a surviving cyclic rotation, fails: 1110 and its rotation
+1101 both survive at $\beta=\log_3 2$. The source's existence proof still
+supplies the bound.
 
 The sharp-survival proof derives both projections independently. Its
 fixed-weight conclusion matches the displayed conjecture, subject to the

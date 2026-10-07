@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T20:48:36Z
-updated: 2026-10-07T11:56:30Z
+updated: 2026-10-07T19:40:17Z
 ---
 
 # Ostrowski (1922): remarks on the theory of Diophantine approximation
@@ -242,11 +242,10 @@ against those unheld texts; in this paper the digit bound is asserted
 without argument (page 80) and needs only the recurrence and the
 positivity of the denominators, as remarked above, while the carrier's
 proof runs through (3.33). That door's sentence and the shelf page
-[[dynamics_symbolic|dynamics_symbolic]]'s row carry the present
-reading; L187's link label "card unread" described this card before it
-and now reads "card claims checked for the expansion scheme, display (1),
-page 78, and the digit bound, page 80; uniqueness and the carry rule read
-in Allouche-Shallit Theorem 3.9.1". The
+[[dynamics_symbolic|dynamics_symbolic]]'s row carry this reading, and
+L187's link label reads "card claims checked for the expansion scheme,
+display (1), page 78, and the digit bound, page 80; uniqueness and the
+carry rule read in Allouche-Shallit Theorem 3.9.1". The
 [[allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit
 card]] refers to the page-106 check retained above. The
 [[dupain_sos_1980_one_sided_discrepancy_boundedness/_index|Dupain–Sós

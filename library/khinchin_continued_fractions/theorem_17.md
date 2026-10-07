@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:42:29Z
-updated: 2026-10-07T07:21:33Z
+updated: 2026-10-07T19:32:56Z
 ---
 
 # Theorem 17: convergents are best approximations of the second kind
@@ -59,8 +59,9 @@ p_n/q_n,
 Theorem BA]] states |q alpha - p| >= |q_n alpha - p_n| for all integers
 p, q with 1 <= q < q_{n+1}, proves it on the page, and adds that Theorem
 17 "is the textbook statement for 1 <= q <= q_n", that the range
-q_n < q < q_{n+1} "follows from his Theorem 16", and that "the proof is
-included so this page stands alone";
+q_n < q < q_{n+1} "follows from his Theorem 16 together with the strict
+decrease of |q_k alpha - p_k| in k", and that "the proof is included so
+this page stands alone";
 [[../wiki/research/g2_divergence/cyc/theorem_ba_repaired_pin_l235/doors/attack_theorem_ba_repair/_index|attack_theorem_ba_repair]]
 repeats the pin and notes the printed range. The printed Theorem 17 is
 the range 0 < d <= q_n of Theorem BA (strict, with the trivial

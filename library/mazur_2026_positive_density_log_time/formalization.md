@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-06T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T19:37:16Z
 ---
 
 # Formalization: explicit positive-density logarithmic-time convergence
@@ -204,8 +204,10 @@ dependencies support reproduction without a private archive or source tarball.
 
 Run `lake build` and `lake exe audit --check` from `lean/` to check the native
 proof and universal axiom audit; the complete repository battery is
-`collatz gate --lean` from the root. The L715 card records its actual verification
-tier. External package checks and author-side correspondence lemmas do not
-supply the independent whole-statement fidelity needed for tier 2. Any retained
-fidelity assessment must identify recoverable, exact source inputs and cover
-the full native statement, including its constants and ordinary-map convention.
+`collatz gate --lean` from the root. The L715 card records its verification
+tier (tier 2 in the ledger) and the graded whole-statement fidelity evidence
+behind it. External package checks and author-side correspondence lemmas do
+not by themselves supply the independent whole-statement fidelity needed for
+tier 2; such an assessment must identify recoverable, exact source inputs and
+cover the full native statement, including its constants and ordinary-map
+convention.

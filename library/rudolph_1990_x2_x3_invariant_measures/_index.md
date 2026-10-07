@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:41:26Z
 ---
 
 # Rudolph (1990): ×2 and ×3 invariant measures and entropy
@@ -73,9 +73,10 @@ hatted-measure-space notation preserved explicitly.
 For a Borel probability measure on the circle invariant under both multipliers
 and ergodic for their generated semigroup, the circle dichotomy is Lebesgue
 measure or zero entropy under both generators. The source's positive-entropy
-formulation uses at least one generator. The consumer's broader phrase
-“positive entropy for a semigroup element” remains unsupported by this
-extraction and requires a separately justified formulation.
+formulation uses at least one generator. The broader phrase “positive
+entropy for a semigroup element”, which the consumer marks as unsupported by
+the source, remains unsupported by this extraction and requires a separately
+justified formulation.
 
 | PDF page | Printed page | Inspected passage and purpose |
 | --- | --- | --- |

@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:24:25Z
 ---
 
 # Chamberland (2015): Averaging Structure in the 3x+1 Problem
@@ -44,8 +44,8 @@ fractions at the 2^n-th roots of unity s carry residue data
 A_{n,q,r}(s) and B_{n,q,r}(s), normalized sums over j = 1, ..., 2^n of
 T_{q,r}^{(n)}(j) s^j, q^{O(j)} j s^j and q^{O(j)} s^j, where O(j)
 counts the odd terms among j, T(j), ..., T^{(n-1)}(j) (Theorem 3.1);
-Theorem 3.2 generalizes Berg and Meinardus's functional equation
-linking f_n to f_{n+1}. The averaging structure of the title is
+Theorem 3.2 (for odd q > r > 0) generalizes Berg and Meinardus's
+formula linking f_n to f_{n+1}. The averaging structure of the title is
 Theorem 4.1: at a fixed 2^N-th root of unity s, B_{n+1,q,r}(s) =
 ((q+1)/4) B_{n,q,r}(s) for all n >= N, and likewise for A_{n,q,r}(s)
 when s != 1, so for q = 3 the data at s != 1 stay fixed in n while

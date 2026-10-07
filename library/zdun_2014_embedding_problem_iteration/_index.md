@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T19:45:10Z
 ---
 
 # Zdun (2014): The embedding problem in iteration theory
@@ -33,10 +33,13 @@ were not recorded. Held as
 
 Marek Cezary Zdun, *The embedding problem in iteration theory*, ESAIM
 Proc. Surveys 46 (2014) 86-97 (ECIT 2012). Survey of embeddability of a
-given map in a real flow and its equivalence with systems of functional
-equations (Abel, Schröder). The map from "interpolate 3x+1 into
-continuous time" to the functional equations that decision actually
-requires. Hook prospective — the corpus already answers its own
+given homeomorphism in a real flow, on open subsets of R^N, intervals and
+the circle, and of its relationship with functional equations (the
+embeddings are expressed through solutions of the Schröder, Abel and
+Böttcher equations); it does not treat 3x+1. For the corpus it maps the
+question of interpolating 3x+1 into continuous time onto the functional
+equations that decision requires.
+Hook prospective — the corpus already answers its own
 instance:
 [[../wiki/theory/wall/smooth_flow/L177_flow_embedding_criterion/_index|L177's
 flow-embedding criterion]] decides embeddability for the Chamberland
