@@ -151,7 +151,8 @@ its `claims/` folder and prints one line per schema defect (keys and
 vocabularies, claim page names, the evidence order, the shape of `links`, the
 **Covers.** and **Depends on.** paragraphs, the dependency rule, the `parts` and
 `settles` labels of a multi-part problem and the derivation of each problem's
-`status` and `claim`); a problem with no claim page keeps its provisional
+`status` and `claim`), and one note per dependence on a library result page with
+the page's read status; a problem with no claim page keeps its provisional
 standing and is counted as transition debt unless `--settled` makes it a
 finding, and repeatable `--problem <slug>` options scope the write and the check
 alike to the named folders. The same check is the `problem claims` leg of

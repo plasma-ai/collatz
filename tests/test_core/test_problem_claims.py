@@ -20,6 +20,7 @@ __all__ = [
     'test_parts_and_settles_are_checked',
     'test_a_provisional_standing_without_claims_is_debt_until_settled',
     'test_an_accepted_claim_rests_only_on_accepted_pages',
+    'test_a_dependence_on_a_library_result_page_is_noted_with_its_read_status',
     'test_write_derived_sets_the_two_standing_lines_only',
     'test_a_selection_scopes_the_check_and_the_write_to_named_folders',
     'test_only_index_pages_with_a_status_are_problems',
@@ -192,6 +193,16 @@ def test_a_problem_with_consistent_claims_passes(tmp_path: pathlib.Path) -> None
             ),
             None,
             'is not a wiki page',
+        ),
+        (
+            _CLAIM,
+            _replace(
+                _BODY,
+                '**Depends on.**',
+                '**Depends on.** [[../library/first/missing|a missing result page]].',
+            ),
+            None,
+            'is not a wiki page or a library result page',
         ),
         (_CLAIM, _BODY, 'claimant.md', 'claim page name must be'),
         (_CLAIM, _BODY, '2026_13_02_claimant.md', 'is not a calendar date'),
@@ -504,6 +515,77 @@ def test_an_accepted_claim_rests_only_on_accepted_pages(tmp_path: pathlib.Path) 
         'wiki/problems/alpha/p1/claims/2026_01_02_claimant.md: an accepted claim depends on '
         "'problems/alpha/p2/claims/2026_01_01_other', whose status is 'claimed'"
     ]
+
+
+def test_a_dependence_on_a_library_result_page_is_noted_with_its_read_status(
+    tmp_path: pathlib.Path,
+) -> None:
+    """A result page's read status is a note beside the entry and never enters the derivation."""
+    _problem(tmp_path, 'alpha/p1', status='accepted', claim='proved')
+    write_page(
+        tmp_path / 'library/first/_index.md', '---', 'name: first', '---', '', '***'
+    )
+    write_page(
+        tmp_path / 'library/first/theorem_1.md',
+        '---',
+        'name: first/theorem_1',
+        '---',
+        '',
+        '***',
+        '',
+        '**Read status: claims checked; proof not verified.** The statement was',
+        'read on the page image.',
+    )
+    write_page(
+        tmp_path / 'library/first/lemma_2.md',
+        '---',
+        'name: first/lemma_2',
+        '---',
+        '',
+        '***',
+        '',
+        '**Read depth.** Claims checked: the statement and its hypotheses. The',
+        'proof was not read.',
+    )
+    write_page(
+        tmp_path / 'library/first/remark_3.md', '---', 'name: first/remark_3', '---'
+    )
+    body = _replace(
+        _BODY,
+        '**Depends on.**',
+        '**Depends on.** [[../library/first/theorem_1|Theorem 1]],',
+        '[[../library/first/lemma_2|Lemma 2]] and [[../library/first/remark_3|Remark 3]].',
+    )
+    _claim(tmp_path, body=body)
+    findings, notes = lint_problem_claims(tmp_path)
+    # an accepted claim with such dependences derives as one whose dependence is prose
+    assert findings == []
+    page = 'wiki/problems/alpha/p1/claims/2026_01_02_claimant.md'
+    assert notes[:3] == [
+        f"{page}: depends on '../library/first/theorem_1'"
+        ' (read status: claims checked; proof not verified)',
+        f"{page}: depends on '../library/first/lemma_2'"
+        ' (read status: Claims checked: the statement and its hypotheses)',
+        f"{page}: depends on '../library/first/remark_3' (read status: not stated)",
+    ]
+    # a card is not a result page: name the result page the claim rests on
+    _claim(
+        tmp_path,
+        body=_replace(
+            _BODY,
+            '**Depends on.**',
+            '**Depends on.** [[../library/first/_index|the card]] and',
+            '[[../library/first|the folder]].',
+        ),
+    )
+    findings, notes = lint_problem_claims(tmp_path)
+    assert findings == [
+        f"{page}: Depends on names the library card '../library/first/_index'; name the"
+        ' result page the claim rests on',
+        f"{page}: Depends on names the library card '../library/first'; name the result"
+        ' page the claim rests on',
+    ]
+    assert not any('depends on' in note for note in notes)
 
 
 def test_write_derived_sets_the_two_standing_lines_only(tmp_path: pathlib.Path) -> None:

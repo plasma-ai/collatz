@@ -501,9 +501,11 @@ lists every posting of the claimant's result as `{url, kind, date?}`, `url`
 first, `kind` one of `paper`, `preprint`, `formalization`, `code`, `record` or
 `discussion`, pinned to a commit where one exists. The body says what a partial
 claim settles under **Covers.**, what the claim rests on under **Depends on.**
-(wikilinks to wiki pages only; an accepted claim depends on no unaccepted page),
-and states unproven hypotheses in prose. That a problem is falsifiable or
-verifiable is a body note on an open problem, not a claim.
+(wikilinks to wiki pages, or to library result pages, which the check reports
+with their read status and never counts toward the standing; an accepted claim
+depends on no unaccepted wiki page), and states unproven hypotheses in prose.
+That a problem is falsifiable or verifiable is a body note on an open problem,
+not a claim.
 
 Acceptance lives on the claim page: a claim moves from `claimed` to `accepted`
 only with the evidence it lists, and the problem's `status` and `claim` follow

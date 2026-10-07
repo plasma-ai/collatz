@@ -17,7 +17,7 @@ import pathlib
 import re
 from typing import Any, Optional
 
-from tools.constants import MATH_DIR, PROBLEM_TAGS
+from tools.constants import LIBRARY_DIR, MATH_DIR, PROBLEM_TAGS
 
 __all__ = [
     'CLAIM_SCOPES',
@@ -73,6 +73,7 @@ _DATE = re.compile(r'\d{4}-\d{2}-\d{2}')
 _URL = re.compile(r'https?://\S+')
 _WIKILINK = re.compile(r'\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|[^\]]*)?\]\]')
 _LABEL = re.compile(r'^ {0,3}\*\*(Covers|Depends on)\.\*\*(?=\s|$)', flags=re.M)
+_READ_STATUS = re.compile(r'^ {0,3}\*\*Read (?:status|depth)[.:]?\*{0,2}:?', flags=re.M)
 _FENCE = re.compile(r'^ {0,3}(`{3,}|~{3,})')
 _FRONTMATTER_LINE = re.compile(r'^(status|claim):[^\n]*$', flags=re.M)
 #: the keys a problem page must not carry (they belong to its claims)
@@ -94,8 +95,10 @@ def lint_problem_claims(
     as transition debt unless they are ``open`` and ``none``; with ``settled``
     that debt is a finding. ``select`` narrows the check to the problem folders
     named (by folder name), a scoped check for a batch; a name matching no
-    folder is a finding. Nothing here assesses the mathematics or awards
-    standing: the derivation reads the claim pages' own words.
+    folder is a finding. A dependence on a library result page is a note
+    naming the page's read status; it never enters the derivation. Nothing
+    here assesses the mathematics or awards standing: the derivation reads
+    the claim pages' own words.
     """
     root = root.expanduser().resolve()
     problems = _problems(root)
@@ -110,6 +113,7 @@ def lint_problem_claims(
         problems = [page for page in problems if page.parent.name in select]
     debt = 0
     claim_count = 0
+    dependencies: list[str] = []
     for problem in problems:
         relative = problem.relative_to(root).as_posix()
         try:
@@ -135,13 +139,16 @@ def lint_problem_claims(
                 )
             try:
                 claim = _metadata(page)
-                issues = _claim_issues(
-                    claim, _body(page.read_text(encoding='utf-8')), root, parts
-                )
+                body = _body(page.read_text(encoding='utf-8'))
+                issues = _claim_issues(claim, body, root, parts)
             except ValueError as error:
                 findings.append(f'{page_relative}: {error}')
                 continue
             findings.extend(f'{page_relative}: {issue}' for issue in issues)
+            dependencies.extend(
+                f'{page_relative}: {note}'
+                for note in _library_dependency_notes(root, body)
+            )
             claims.append(claim)
         claim_count += len(claims)
 
@@ -163,6 +170,7 @@ def lint_problem_claims(
                     f'{metadata.get("claim")!r} with no claim page'
                 )
     notes = [
+        *dependencies,
         f'{len(problems)} problem(s); {claim_count} claim page(s); '
         f'{debt} provisional standing(s) without a claim page',
         'Schema checks read the claims as recorded and award no standing.',
@@ -495,9 +503,27 @@ def _claim_issues(
                 f'{label} appears {labels.count(label)} times; expected at most one'
             )
     for target in _dependencies(body):
+        if _library_target(target) is not None:
+            page, card = _library_page(root, target)
+            if page is None:
+                issues.append(
+                    f'Depends on names {target!r}, which is not a wiki page or a'
+                    ' library result page'
+                )
+            elif card:
+                issues.append(
+                    f'Depends on names the library card {target!r}; name the result'
+                    ' page the claim rests on'
+                )
+            # a result page carries no standing: the dependence is shown with the
+            # page's read status (a note) and never enters the derivation
+            continue
         path = _resolve(root, target)
         if path is None:
-            issues.append(f'Depends on names {target!r}, which is not a wiki page')
+            issues.append(
+                f'Depends on names {target!r}, which is not a wiki page or a'
+                ' library result page'
+            )
             continue
         if metadata.get('status') != 'accepted':
             continue
@@ -561,6 +587,74 @@ def _resolve(root: pathlib.Path, target: str) -> Optional[pathlib.Path]:
         if candidate.is_file():
             return candidate
     return None
+
+
+def _library_target(target: str) -> Optional[str]:
+    """Return the library-relative path a wikilink target names, or ``None``.
+
+    A claim page links the library from the mathematics wiki as
+    ``../<library>/<...>/<page>``; any other target is not a library target.
+    """
+    prefix = f'../{LIBRARY_DIR}/'
+    if not target.startswith(prefix):
+        return None
+    rest = target[len(prefix) :]
+    parts = pathlib.PurePosixPath(rest).parts
+    if not parts or any(part in ('', '.', '..') for part in parts):
+        return None
+    return rest
+
+
+def _library_page(
+    root: pathlib.Path, target: str
+) -> tuple[Optional[pathlib.Path], bool]:
+    """Return the library page a target names and whether it is a card.
+
+    A result page is a Markdown page inside a card's folder other than its
+    index; the index, or the folder itself, is the card. A target naming
+    neither returns ``(None, False)``.
+    """
+    rest = _library_target(target)
+    if rest is None:
+        return None, False
+    base = root / LIBRARY_DIR / rest
+    page = base.with_name(base.name + '.md')
+    if page.is_file():
+        return page, page.name == _INDEX
+    if (base / _INDEX).is_file():
+        return base / _INDEX, True
+    return None, False
+
+
+def _library_dependency_notes(root: pathlib.Path, body: str) -> list[str]:
+    """Return one note per dependence on a library result page, with its read status."""
+    notes = []
+    for target in _dependencies(body):
+        page, card = _library_page(root, target)
+        if page is None or card:
+            continue
+        notes.append(f'depends on {target!r} (read status: {_read_status(page)})')
+    return notes
+
+
+def _read_status(page: pathlib.Path) -> str:
+    """Return the read status a library result page states, or ``not stated``.
+
+    The status is the first sentence of the page's read-status paragraph (the
+    paragraph opening ``**Read status: ...**`` or ``**Read depth.** ...``),
+    without the label and the bold markers.
+    """
+    visible = _visible(_body(page.read_text(encoding='utf-8')))
+    match = _READ_STATUS.search(visible)
+    if match is None:
+        return 'not stated'
+    paragraph = visible[match.end() :]
+    end = re.search(r'\n[ \t]*\n', paragraph)
+    if end is not None:
+        paragraph = paragraph[: end.start()]
+    sentence = re.split(r'\.(?:\*\*|\s|$)', paragraph.replace('**', ''), maxsplit=1)[0]
+    sentence = ' '.join(sentence.split()).strip(' :')
+    return sentence or 'not stated'
 
 
 def _body(text: str) -> str:
