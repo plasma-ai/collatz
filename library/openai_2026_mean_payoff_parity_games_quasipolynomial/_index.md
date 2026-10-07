@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T11:06:59Z
+updated: 2026-10-07T14:11:44Z
 ---
 
 # OpenAI (2026): Mean-payoff parity games in quasipolynomial time
@@ -45,7 +45,14 @@ the PDF prints no license notice; the PDF and the TeX bundle were copied on
 }
 ```
 
-## Digest and reading status
+**Read status: claims checked** for Theorem 1.1 and the objective of Section 1,
+Proposition 2.1, Lemma 2.2, Theorem 3.2, Theorem 4.1 and Proposition 5.1, read
+clause by clause on the PDF's page images, with their labels and pages. The
+proofs of Proposition 2.1 and Lemma 2.2 were read, not verified; Sections 3-5
+were followed for the architecture only. No proof is verified here, and no
+Lean was executed.
+
+## Contents
 
 The held copy has 14 letter-size pages, 426,047 bytes. The paper numbers its
 results by section (Theorem 1.1, Proposition 2.1); the converter's canonical
@@ -92,12 +99,7 @@ recursive, strategy-combination and dominion ideas having predecessors it
 names. The release's Lean catalog lists no formalization of this paper, and
 the release README warns that unformalized results "could have issues".
 
-**Read status: claims checked** for Theorem 1.1 and the objective of Section 1,
-Proposition 2.1, Lemma 2.2, Theorem 3.2, Theorem 4.1 and Proposition 5.1, read
-clause by clause on the PDF's page images, with their labels and pages. The
-proofs of Proposition 2.1 and Lemma 2.2 were read, not verified; Sections 3-5
-were followed for the architecture only. No proof is verified here, and no
-Lean was executed.
+## Bears on
 
 **Bears on.**
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|the DIV/CARRY door's checked synthesis welding omega-regular divergence-language emptiness to an energy-decidable stratum]],

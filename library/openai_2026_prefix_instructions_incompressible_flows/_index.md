@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T13:12:29Z
+updated: 2026-10-07T14:11:44Z
 ---
 
 # OpenAI (2026): Prefix Instructions and Incompressible Flows
@@ -46,8 +46,6 @@ the PDF prints no license notice; the PDF and the TeX bundle were copied on
 }
 ```
 
-## Digest and reading status
-
 A release preprint, not refereed; the release's README warns that some
 unformalized results could have issues. The statements below were read on
 the page images of the held PDF (53 pages); page numbers are the print's; a
@@ -55,6 +53,17 @@ converter rendering of the page images was checked against Theorem 1.1 and
 Lemmas 2.1 to 2.3 on 2026-10-07; the reading copy beside the PDF is seeded from
 the TeX source (its record notes one preamble include the renderer could not
 load) and is not checked here, the PDF being canonical.
+
+**Read status: claims checked** for Theorem 1.1 (page 2), read clause by
+clause on the page image, and for Lemmas 2.1–2.3 (pages 4–5). Read as
+exposition: the abstract, Sections 1–1.3 and the proof of Lemma 2.2
+(pages 1–5). Not read: pages 6–53, which carry the proof of Theorem 1.1 and
+every later theorem; none of those theorems is named here from the print.
+No proof is verified. The TeX sidecar was consulted only for two word
+searches: Collatz and Conway occur nowhere, and "undecidable" once, as
+above.
+
+## Contents
 
 **Objects (Section 1, pages 1–2).** A stack is an infinite word whose first
 letter is its accessible end. A prefix instruction (s; v, w) ↦ (s′; v′, w′),
@@ -126,14 +135,7 @@ its full-domain recorder in one later specialization (page 3). The exact
 event is not a finite-precision statement, and no assertion is made about
 arbitrary-data regularity (page 3).
 
-**Read status: claims checked** for Theorem 1.1 (page 2), read clause by
-clause on the page image, and for Lemmas 2.1–2.3 (pages 4–5). Read as
-exposition: the abstract, Sections 1–1.3 and the proof of Lemma 2.2
-(pages 1–5). Not read: pages 6–53, which carry the proof of Theorem 1.1 and
-every later theorem; none of those theorems is named here from the print.
-No proof is verified. The TeX sidecar was consulted only for two word
-searches: Collatz and Conway occur nowhere, and "undecidable" once, as
-above.
+## Bears on
 
 **Bears on.** Background only, through the family's cited statement
 [[openai_2026_finite_instructions_solenoidal_shear_flows/corollary_4_2|Corollary 4.2 of the companion]]:

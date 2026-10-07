@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T14:13:39Z
 ---
 
 # probability
@@ -67,3 +67,9 @@ bridge would control an invariant or estimate uniformly as the noise vanishes.
 [[flajolet_sedgewick_2009_analytic_combinatorics/_index|Flajolet–Sedgewick]]
 complements these sources when probabilities can be encoded by a rigorously
 specified combinatorial class and generating function.
+
+## Source catalog
+
+Sources in this subject are cataloged individually:
+
+- [[openai_2026_nonuniqueness_percolation_nonamenable_quasi_transitive_graphs/_index|OpenAI (2026): Bernoulli bond percolation on every nonamenable quasi-transitive graph has a bounded critical connection operator and p_c < p_{2→2} ≤ p_u, with a coupled interval of p on which infinitely many infinite open clusters coexist almost surely (Theorem 1.1), hence on every Cayley graph of every nonamenable finitely generated group (Corollary 1.2), presented as resolving the bond case of the Benjamini–Schramm nonuniqueness conjecture; the percolation test that L526's gt_tarski_side lead and Banach–Tarski gating protocol record for Kohl's group G_T, nonamenability equivalent, with Burton–Keane's uniqueness on amenable Cayley graphs, to a nonuniqueness phase on its Cayley graphs, a test that decides nothing, yields no finite-data instrument and does not reach the Schreier graphs on Z of the schreier_spectral_measure lead, which are not quasi-transitive; no claim consumes it]] (unrefereed release preprint; claims checked for the Section 1.1 definitions, Theorem 1.1, Corollaries 1.2 and 1.3, Lemmas 2.1, 2.2 and 2.4, Proposition 2.5 and Theorem 2.6 in the canonical conversion, pages 1–4 and 9–10 on the page images; proofs not verified).

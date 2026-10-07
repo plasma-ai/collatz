@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T05:52:15Z
+updated: 2026-10-07T14:24:35Z
 ---
 
 # OpenAI (2026): An infinite finitely presented simple amenable group
@@ -45,6 +45,21 @@ copied on 2026-10-06 from the release at that revision.
   year = {2026}
 }
 ```
+
+**Read status: claims checked** for the definitions and Theorem 1.1 (page
+1), Section 1.1 (pages 1–3) and Section 1.2 (pages 3–4), Lemma 2.1 (page
+4), the definitions of the Boolean polygons, X, Γ, F_m, A_m and the slots
+(pages 5–6), Lemmas 3.1 and 3.2 and Theorem 3.3 (pages 6–7), Theorem 4.1
+(page 8), Theorem 5.1 (page 19), Theorem 8.8 (page 55), Lemma 9.1 and the
+proof of Theorem 1.1 (page 56), read clause by clause on the page images,
+whose labels and page numbers are the ones cited; the canonical
+conversion beside the PDF renumbers results consecutively and is not
+authoritative. The proofs of Lemmas 3.1–3.2, Theorem 3.3 and Lemma 9.1
+were read and are not verified. Sections 4–8 (pages 8–56) were followed
+for their architecture only; no statement beyond Theorems 4.1, 5.1 and
+8.8 is transcribed from them and no proof is verified here.
+
+## Contents
 
 Objects (Section 1, page 1; Section 1.2, pages 3–4; Section 2, pages 4–6).
 A discrete group G is amenable when for every finite K ⊂ G and ε > 0
@@ -109,20 +124,9 @@ its unformalized results may have issues. The release's Lean catalogue
 lists a comparator declaration for this paper (`OAI.SimpleAmenable.main`
 in `OAI/GroupTheory/SimpleAmenable/Main.lean`, read in the release on
 2026-10-06); no Lean was executed or audited here, and the read status
-below does not rest on it.
+above does not rest on it.
 
-**Read status: claims checked** for the definitions and Theorem 1.1 (page
-1), Section 1.1 (pages 1–3) and Section 1.2 (pages 3–4), Lemma 2.1 (page
-4), the definitions of the Boolean polygons, X, Γ, F_m, A_m and the slots
-(pages 5–6), Lemmas 3.1 and 3.2 and Theorem 3.3 (pages 6–7), Theorem 4.1
-(page 8), Theorem 5.1 (page 19), Theorem 8.8 (page 55), Lemma 9.1 and the
-proof of Theorem 1.1 (page 56), read clause by clause on the page images,
-whose labels and page numbers are the ones cited; the canonical
-conversion beside the PDF renumbers results consecutively and is not
-authoritative. The proofs of Lemmas 3.1–3.2, Theorem 3.3 and Lemma 9.1
-were read and are not verified. Sections 4–8 (pages 8–56) were followed
-for their architecture only; no statement beyond Theorems 4.1, 5.1 and
-8.8 is transcribed from them and no proof is verified here.
+## Bears on
 
 **Bears on.** No claim consumes this paper; it is literature context for
 two L526 leads and changes no verdict, tier or lead state.

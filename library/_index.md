@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T11:30:36Z
+updated: 2026-10-07T14:23:00Z
 ---
 
 # library
@@ -583,6 +583,12 @@ Read in both arXiv versions; the journal version is not held.
 [[grepstad_lev_2014_bounded_discrepancy_rotation/_index|grepstad_lev_2014_bounded_discrepancy_rotation/]]: Grepstad-Lev (2014): bounded remainder sets for irrational rotations of the
 d-torus -- parallelepiped constructions and the equidecomposability
 characterization.
+
+[[group_theory|group_theory]]: Group theory inputs beyond the Collatz specifics: the Kourovka Notebook's
+open problems, amenability and non-amenability results for Thompson-type
+and finitely presented groups, and the recognition of polycyclic groups up
+to quasi-isometry, held for the routes that read residue-class-wise affine
+maps and their groups.
 
 [[gyory_yu_2006_s_unit_decomposable_form_bounds/_index|gyory_yu_2006_s_unit_decomposable_form_bounds/]]: Győry–Yu (2006), Acta Arith. 123: completely explicit effective height
 bounds for the solutions of S-unit equations in two unknowns (Theorems
@@ -1511,5 +1517,6 @@ is still open.
 - [[collatz|Collatz literature, map conventions, and published frontiers]]
 - [[diophantine|Diophantine approximation and linear forms]]
 - [[dynamics|Dynamical systems and symbolic methods]]
+- [[group_theory|Group theory and the groups of residue-class-wise affine maps]]
 - [[number_theory|Analytic and combinatorial number theory]]
 - [[probability|Probability, mixing, trees, and large deviations]]

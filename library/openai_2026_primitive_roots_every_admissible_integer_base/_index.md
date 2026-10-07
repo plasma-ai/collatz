@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T13:56:29Z
+updated: 2026-10-07T14:11:44Z
 ---
 
 # OpenAI (2026): Primitive roots for every admissible integer base
@@ -63,7 +63,19 @@ numbers the same results in one sequence (Theorem 1, Theorem 2,
 Proposition 3, Proposition 4, Lemma 5, Lemma 6, Remark 7, Lemma 27), so a
 label read there is translated before it is cited.
 
-## Digest and reading status
+**Read status: claims checked** for Theorem 1.1, Theorem 1.2,
+Proposition 2.1, Proposition 2.2, Lemma 2.3, Lemma 2.4, the base-2 remark
+after the proof of Theorem 1.1, and Remark 2.5: their hypotheses and
+statements were read clause by clause in the converter's reading copy and
+checked against the page images of pages 1-8 of the held PDF. Read, not
+verified: the proofs of Lemmas 2.3 and 2.4 and the proof of Theorem 1.1
+(pages 6-7), and the statement of Lemma 9.1 (reading copy only). Not read
+beyond their headings and the sentences naming the companion preprints:
+Sections 3-8, Section 9.2, Sections 10-12 and Appendix A (pages 8-90). No
+proof is verified here; Theorem 1.2, Proposition 2.1 and Proposition 2.2
+are consumed as claimed, and so are the companion preprints' inputs.
+
+## Contents
 
 Objects (Section 1, page 2). For an integer a and a prime p not dividing a,
 ord_p(a) is the least positive k with a^k = 1 (mod p); a is a primitive root
@@ -148,17 +160,9 @@ says nothing about which primes divide a prescribed integer, about the
 order of 2 modulo a composite modulus, or about two bases being primitive
 roots at the same prime.
 
-**Read status: claims checked** for Theorem 1.1, Theorem 1.2,
-Proposition 2.1, Proposition 2.2, Lemma 2.3, Lemma 2.4, the base-2 remark
-after the proof of Theorem 1.1, and Remark 2.5: their hypotheses and
-statements were read clause by clause in the converter's reading copy and
-checked against the page images of pages 1-8 of the held PDF. Read, not
-verified: the proofs of Lemmas 2.3 and 2.4 and the proof of Theorem 1.1
-(pages 6-7), and the statement of Lemma 9.1 (reading copy only). Not read
-beyond their headings and the sentences naming the companion preprints:
-Sections 3-8, Section 9.2, Sections 10-12 and Appendix A (pages 8-90). No
-proof is verified here; Theorem 1.2, Proposition 2.1 and Proposition 2.2
-are consumed as claimed, and so are the companion preprints' inputs.
+- [[openai_2026_primitive_roots_every_admissible_integer_base/theorem_1_1|Theorem 1.1: at least c_a x/(log x)^2 primes in (x, 2x) with primitive root a]].
+
+## Bears on
 
 **Bears on.** The corpus consumes Theorem 1.1 at a = 2 in one place, the
 GRH-ARTIN row of
@@ -183,7 +187,3 @@ Background only:
 and
 [[../wiki/research/wall/wallk/anchored_census_transport_l273/leads/hasse_even_order_density/_index|the Hasse even-order lead, whose unconditional density 17/24 already contains every prime with primitive root 2]].
 No claim card consumes this paper, and no claim's standing changes.
-
-## Extracted result
-
-- [[openai_2026_primitive_roots_every_admissible_integer_base/theorem_1_1|Theorem 1.1: at least c_a x/(log x)^2 primes in (x, 2x) with primitive root a]].

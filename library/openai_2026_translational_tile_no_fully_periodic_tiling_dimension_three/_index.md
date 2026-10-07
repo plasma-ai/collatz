@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T11:18:10Z
+updated: 2026-10-07T14:10:42Z
 ---
 
 # OpenAI (2026): A translational tile with no fully periodic tiling in dimension three
@@ -46,7 +46,15 @@ were copied on 2026-10-06 from the release at that revision.
 }
 ```
 
-## Digest and reading status
+**Read status: claims checked** for Theorem 1.1 and the definitions of
+Section 1, Definition 2.1, Lemmas 2.2, 2.3 and 2.5, Proposition 2.4, Theorem
+5.2, Corollary 6.3 and Propositions 7.2 and 7.5, read clause by clause in the
+canonical reading copy with labels and pages checked against the PDF. The
+proofs of Lemma 2.3, Proposition 2.4 and Lemma 2.5 were read, not verified;
+Sections 3-7 were followed for the architecture only. No proof is verified
+here, and no Lean was executed.
+
+## Contents
 
 The held copy has 26 letter-size pages, 465,691 bytes. The paper numbers its
 results by section (Theorem 1.1, Proposition 2.4); the converter's canonical
@@ -119,13 +127,7 @@ does not mention it, nothing was built, replayed or audited here, and the
 listing adds no reading or verification credit to this card. The release
 README warns that unformalized results "could have issues".
 
-**Read status: claims checked** for Theorem 1.1 and the definitions of
-Section 1, Definition 2.1, Lemmas 2.2, 2.3 and 2.5, Proposition 2.4, Theorem
-5.2, Corollary 6.3 and Propositions 7.2 and 7.5, read clause by clause in the
-canonical reading copy with labels and pages checked against the PDF. The
-proofs of Lemma 2.3, Proposition 2.4 and Lemma 2.5 were read, not verified;
-Sections 3-7 were followed for the architecture only. No proof is verified
-here, and no Lean was executed.
+## Bears on
 
 **Bears on.** A recorded non-transfer on two pages that ask for a
 two-dimensional rigidity theorem:

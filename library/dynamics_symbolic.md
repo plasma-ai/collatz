@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T14:13:39Z
 ---
 
 # dynamics_symbolic
@@ -52,6 +52,7 @@ Sources in this subject are cataloged individually:
 - [[lothaire_2002_algebraic_combinatorics_words/_index|Lothaire (2002), chapter 2: Sturmian words; Theorem 2.1.5 (Sturmian iff balanced aperiodic), Theorem 2.1.13 (iff irrational mechanical) and Proposition 2.1.18, read in the authors' posted chapter file; the complexity theorem is chapter 1's, held beside it unread]] (claims checked; proofs not verified).
 - [[greenfeld_moreira_zelmanov_2024/_index|Greenfeld–Moreira–Zelmanov (2024): every non-decreasing f with f(n) ≥ n + 1 and f(2n) ≤ f(n)² is asymptotically equivalent to the complexity of a recurrent word (Theorem 1.1), with minimal-subshift realizations (Proposition 1.2)]] (claims checked in both arXiv versions; journal version not held; proofs not verified).
 - [[stephan_2026_steering_word_complexity/_index|Stephan (2026): superlinear complexity of the (3/2)^n steering word]] (unrefereed arXiv v2; claims checked; proofs and Lean development unverified here).
+- [[openai_2026_translational_tile_no_fully_periodic_tiling_dimension_three/_index|OpenAI (2026): a finite set T in Z^3 that tiles Z^3 by translations but has no tiling invariant under a finite-index subgroup, and whose unit-cube thickening tiles R^3 with no lattice-invariant tiling, real translations allowed (Theorem 1.1), a negative resolution of the periodic tiling conjecture in dimension three; the engine is the Greenfeld–Tao two-digit p-adic Sudoku line rule, under which an array can have every column nonconstant but then no positive vertical period (Proposition 2.4); a recorded non-transfer for the reformulation census's spacetime-CA-rigidity entry under L527 and the cross-gap door's Collatz spacetime shift of finite type under L529, whose nearest-neighbour rule and +1 carry no encoding on the page or in the corpus relates to the rule's affine-form carry; nothing consumed]] (unrefereed release preprint; claims checked for Theorem 1.1, Definition 2.1, Lemmas 2.2, 2.3 and 2.5, Proposition 2.4, Theorem 5.2, Corollary 6.3 and Propositions 7.2 and 7.5 in the reading copy against the PDF; proofs not verified; the release's Lean listing not audited here).
 - [[nishioka_1996_lnm1631/_index|Nishioka (1996): Mahler Functions and Transcendence]] (unread for the consumed Theorem 5.1.7; its statement is recorded only through two carded carriers).
 - [[nishioka_1996_algebraic_independence_mahler_values/_index|Nishioka (1996), Tohoku Math. J. 48: algebraic independence of Mahler functions in several variables and of their values at algebraic points, the paper L696's literature audit lists as a general reference]] (claims checked, no proof read; publisher's PDF held).
 

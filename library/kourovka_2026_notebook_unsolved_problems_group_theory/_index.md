@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-07T13:56:29Z
+updated: 2026-10-07T14:06:45Z
 ---
 
 # Kourovka Notebook (2026): unsolved problems in group theory, 21st issue
@@ -54,7 +54,9 @@ with 150 new problems, comments on problems from earlier issues solved since
 the 2022 edition, and an archive of solved problems. The arXiv record
 (https://arxiv.org/abs/1401.0300v47, read 2026-10-06) names arXiv's
 non-exclusive distribution license, every other right reserved, so the term is
-`reserved`; the second page prints the editors' copyright notice.
+`reserved`; the second page prints the editors' copyright notice. The card's
+folder is named for the notebook, the work every consumer cites, rather than
+for its editors, whom the citation names.
 
 ## Digest and reading status
 

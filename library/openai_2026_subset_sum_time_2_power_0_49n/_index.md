@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T13:12:29Z
+updated: 2026-10-07T14:10:42Z
 ---
 
 # OpenAI (2026): Subset Sum in Time $O(2^{0.49n})$
@@ -45,7 +45,15 @@ from the release at that revision.
 }
 ```
 
-## Digest and reading status
+**Read status: claims checked** for the model of Section 1.1 and Theorem 1.1
+(page 2, on the page image) and for Proposition 2.4 (page 6), read clause by
+clause in the text layer. The proof of Theorem 1.1 in Section 6.3 (pages
+26-27) and the assembly of Section 6.1 (page 23) were read in the text layer,
+not verified. Theorems 4.1 and 5.1 are cited from their headings and were not
+read clause by clause; pages 7-22 and 28-33 were not read. No proof is
+verified here.
+
+## Contents
 
 The held copy has 33 letter-size pages, 530,957 bytes. The statements
 recorded here were read in the PDF's text layer, Theorem 1.1 was confirmed on
@@ -103,16 +111,10 @@ for ordinary Subset Sum" (page 2). The paper mentions no Lean formalization,
 and the release's Lean catalog lists none for it. The release README warns
 that unformalized results "could have issues".
 
-**Read status: claims checked** for the model of Section 1.1 and Theorem 1.1
-(page 2, on the page image) and for Proposition 2.4 (page 6), read clause by
-clause in the text layer. The proof of Theorem 1.1 in Section 6.3 (pages
-26-27) and the assembly of Section 6.1 (page 23) were read in the text layer,
-not verified. Theorems 4.1 and 5.1 are cited from their headings and were not
-read clause by clause; pages 7-22 and 28-33 were not read. No proof is
-verified here.
-
 A correction dated 2026-10-07 conditioned the Bears-on note below on the
 preprint's claim, which an earlier wording had stated as a fact.
+
+## Bears on
 
 **Bears on.** A qualifying note, not a consumption, for the cycle front's
 exact meet-in-the-middle searches:

@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T05:52:15Z
+updated: 2026-10-07T14:10:25Z
 ---
 
 # OpenAI (2026): A Fixed Particle Test for Computation in a Forced Viscous Flow
@@ -46,13 +46,20 @@ copied on 2026-10-06 from the release at that revision.
 }
 ```
 
-## Digest and reading status
-
 A release preprint, not refereed; the release's README warns that some
 unformalized results could have issues. Statement-grade throughout: the
 statements were read, the proofs were not verified here, and the paper
 mentions neither Collatz nor Conway's generalized maps (checked by a text
 search of the canonical).
+
+**Read status: claims checked.** The whole paper was read in the
+converter's reading copy; Theorem 1 (page 3), Corollary 1 (page 10),
+Lemma 1 (page 8), Lemma 2 (page 9) and Lemma 3 (page 11) were read clause
+by clause on the page images of the held PDF, with the Section 2 setting
+(pages 2–3). The proofs (Sections 3–5 and Appendix A, pages 4–12) were read
+as exposition and not verified. Locations are the print's page numbers.
+
+## Contents
 
 **Setting (Section 2, pages 2–3).** Incompressible Navier–Stokes on the
 unit flat torus T^3 = (R/Z)^3 at a fixed positive computable viscosity ν,
@@ -108,12 +115,7 @@ stated limits (page 2): exact material trajectories, no uniform
 perturbation tolerance for long runs, no simulation-time bound, and no
 regularity theorem for general data.
 
-**Read status: claims checked.** The whole paper was read in the
-converter's reading copy; Theorem 1 (page 3), Corollary 1 (page 10),
-Lemma 1 (page 8), Lemma 2 (page 9) and Lemma 3 (page 11) were read clause
-by clause on the page images of the held PDF, with the Section 2 setting
-(pages 2–3). The proofs (Sections 3–5 and Appendix A, pages 4–12) were read
-as exposition and not verified. Locations are the print's page numbers.
+## Bears on
 
 **Bears on.** Background on the undecidability registers only; no verdict
 changes. The register

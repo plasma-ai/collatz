@@ -54,6 +54,7 @@ PROBLEM_TAGS: tuple[str, ...] | None = (
     'dynamics_padic',
     'dynamics_rigidity',
     'dynamics_symbolic',
+    'group_theory',
     'number_theory',
     'number_theory_exponential_sums',
     'probability',

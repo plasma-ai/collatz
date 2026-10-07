@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T06:54:40Z
+updated: 2026-10-07T14:10:25Z
 ---
 
 # OpenAI (2026): The entropy-rate dimension formula for self-similar measures on the line
@@ -52,6 +52,21 @@ were copied on 2026-10-06 from the release at that revision.
   year = {2026}
 }
 ```
+
+**Read status: claims checked** for Theorem 1.1, the conventions of
+Section 1 (displays (1.1)–(1.4)), Lemma 2.3, Lemma 2.4, Definition 3.1,
+Lemma 3.2, Proposition 4.2, Lemma 6.1 and Corollaries 6.2–6.5, read clause
+by clause on the page images of the held PDF (no converter reading copy was
+available at the time of reading; the copy beside the PDF now is a later seed
+from the TeX source, not checked against the statements); the abstract, the
+introduction's
+background and strategy (pages 1–4), the closing non-claims paragraph
+(page 20) and the references (pages 21–22) were read. The proofs of
+Sections 2–5 were followed for architecture only and are not verified; the
+admissible constant C_k = 60000 k^4 is the paper's statement, not
+recomputed here. No Lean was executed.
+
+## Contents
 
 Objects (Section 1, pages 1–2). Φ = (φ_i)_{i∈Λ} is a finite nonempty indexed
 family of real affine contractions φ_i(x) = r_i x + t_i with 0 < |r_i| < 1,
@@ -121,18 +136,7 @@ with the declaration `OAI.EntropyRateDimension.entropy_rate_dimension` in
 audited that development, and no reading or verification credit follows
 from the listing.
 
-**Read status: claims checked** for Theorem 1.1, the conventions of
-Section 1 (displays (1.1)–(1.4)), Lemma 2.3, Lemma 2.4, Definition 3.1,
-Lemma 3.2, Proposition 4.2, Lemma 6.1 and Corollaries 6.2–6.5, read clause
-by clause on the page images of the held PDF (no converter reading copy was
-available at the time of reading; the copy beside the PDF now is a later seed
-from the TeX source, not checked against the statements); the abstract, the
-introduction's
-background and strategy (pages 1–4), the closing non-claims paragraph
-(page 20) and the references (pages 21–22) were read. The proofs of
-Sections 2–5 were followed for architecture only and are not verified; the
-admissible constant C_k = 60000 k^4 is the paper's statement, not
-recomputed here. No Lean was executed.
+## Bears on
 
 **Bears on.** Every hook is prospective: no corpus claim or research page
 consumes a statement of this paper, and each hook carries the same transfer

@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T13:41:39Z
+updated: 2026-10-07T14:22:59Z
 ---
 
 # OpenAI (2026): Single-fold Diophantine representations
@@ -46,7 +46,24 @@ the PDF prints no license notice; the PDF and the TeX bundle were copied on
 }
 ```
 
-## Digest and reading status
+**Read status: claims checked** for Theorem 1.1 and Corollary 1.2 (Section 1,
+pages 2–3; lines 11–26), Definition 2.1 and Lemma 2.2 (page 4; lines 49–55),
+Proposition 3.1 (page 5; line 80), Lemma 7.1 (page 16; line 350) and
+Proposition 7.2 (page 17; line 371), read clause by clause in the converter's
+reading copy. Read as exposition and not verified: the proof overview
+(pages 3–4; lines 30–43), the proof of Lemma 2.2 (pages 4–5; lines 57–63),
+the proof of Theorem 1.1 (pages 20–21; lines 454–456) and the proof of
+Corollary 1.2 (page 21; lines 462–466). Not read: the proofs in Sections 3–7
+and Appendices A–B (lines 72–348, 372–452 and 468–562). The paper numbers its
+results by section and letters its appendices; the reading copy numbers the
+results consecutively (Theorem 1, Corollary 2, Definition 3, Lemma 4,
+Proposition 5, Lemmas 6 and 7, Lemma 13, Proposition 14) and leaves its
+section headings unnumbered. The labels and statements were read on the page
+images of the held PDF on 2026-10-07; locations give the print's page and the
+reading copy's line. No proof is verified, and the release's Lean material
+was not examined.
+
+## Contents
 
 A release preprint, not refereed; the release's README warns that some
 unformalized results could have issues. Statement-grade throughout; the
@@ -107,22 +124,7 @@ exactly one solution when the initialized machine halts and none otherwise,
 a clock fixing one power-of-two base for the whole run; the sum of the
 squares of the equations is P (page 21; line 454).
 
-**Read status: claims checked** for Theorem 1.1 and Corollary 1.2 (Section 1,
-pages 2–3; lines 11–26), Definition 2.1 and Lemma 2.2 (page 4; lines 49–55),
-Proposition 3.1 (page 5; line 80), Lemma 7.1 (page 16; line 350) and
-Proposition 7.2 (page 17; line 371), read clause by clause in the converter's
-reading copy. Read as exposition and not verified: the proof overview
-(pages 3–4; lines 30–43), the proof of Lemma 2.2 (pages 4–5; lines 57–63),
-the proof of Theorem 1.1 (pages 20–21; lines 454–456) and the proof of
-Corollary 1.2 (page 21; lines 462–466). Not read: the proofs in Sections 3–7
-and Appendices A–B (lines 72–348, 372–452 and 468–562). The paper numbers its
-results by section and letters its appendices; the reading copy numbers the
-results consecutively (Theorem 1, Corollary 2, Definition 3, Lemma 4,
-Proposition 5, Lemmas 6 and 7, Lemma 13, Proposition 14) and leaves its
-section headings unnumbered. The labels and statements were read on the page
-images of the held PDF on 2026-10-07; locations give the print's page and the
-reading copy's line. No proof is verified, and the release's Lean material
-was not examined.
+## Bears on
 
 **Bears on.** Background only; no verdict changes. On
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|L19's hardness-frontier register]]

@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T09:07:08Z
+updated: 2026-10-07T14:10:25Z
 ---
 
 # OpenAI (2026): Deterministic quasipolynomial-time mean-payoff games
@@ -50,7 +50,14 @@ copied on 2026-10-06 from the release at that revision.
 }
 ```
 
-## Digest and reading status
+**Read status: claims checked** for Theorem 1.1 and the game model of Section
+1.1, Theorem 2.4, and Corollaries 7.1, 7.2, 8.1 and 9.1, read clause by clause
+in the canonical reading copy with labels and pages checked against the PDF.
+The proofs of Corollaries 7.1, 7.2, 8.1 and 9.1 were read, not verified.
+Sections 3-6 were followed for the architecture only and no statement was
+transcribed from them. No proof is verified here, and no Lean was executed.
+
+## Contents
 
 The held copy has 27 letter-size pages, 512,482 bytes. The paper numbers its
 results by section (Theorem 1.1, Corollary 7.1); the converter's canonical
@@ -115,12 +122,9 @@ earlier work), which the companion
 treats. The release's Lean catalog lists no formalization of this paper, and
 the release README warns that unformalized results "could have issues".
 
-**Read status: claims checked** for Theorem 1.1 and the game model of Section
-1.1, Theorem 2.4, and Corollaries 7.1, 7.2, 8.1 and 9.1, read clause by clause
-in the canonical reading copy with labels and pages checked against the PDF.
-The proofs of Corollaries 7.1, 7.2, 8.1 and 9.1 were read, not verified.
-Sections 3-6 were followed for the architecture only and no statement was
-transcribed from them. No proof is verified here, and no Lean was executed.
+- [[openai_2026_deterministic_quasipolynomial_mean_payoff_games/theorem_1_1|Theorem 1.1: deterministic quasipolynomial mean-payoff winning set]].
+
+## Bears on
 
 **Bears on.** Two dormant ideation doors on the spine front frame approaches as
 mean-payoff or energy games:
@@ -133,7 +137,3 @@ was already polynomial, so the hook is a qualifying note rather than a
 consumption: the preprint would matter for a two-player arena, for weights of
 large binary length, or for certified positional strategies. No lead is opened
 and no verdict changes.
-
-## Extracted result
-
-- [[openai_2026_deterministic_quasipolynomial_mean_payoff_games/theorem_1_1|Theorem 1.1: deterministic quasipolynomial mean-payoff winning set]].

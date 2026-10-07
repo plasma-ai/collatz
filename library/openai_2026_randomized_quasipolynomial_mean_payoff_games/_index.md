@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T00:41:07Z
+updated: 2026-10-07T14:10:42Z
 ---
 
 # OpenAI (2026): Randomized quasipolynomial-time mean-payoff games
@@ -46,7 +46,15 @@ copied on 2026-10-06 from the release at that revision.
 }
 ```
 
-## Digest and reading status
+**Read status: claims checked** for Theorem 1.1 and the game model of Section
+1.1, Definition 2.2 (box comparisons), Proposition 2.5, Theorem 7.1 and
+Corollary 8.1, read clause by clause in the canonical reading copy with labels
+and pages checked against the PDF. The proof of Corollary 8.1 was read, not
+verified. Theorem 6.3 and Corollary 6.4 are cited from their headings and were
+not read clause by clause; Sections 3-6 were followed for the architecture
+only. No proof is verified here, and no Lean was executed.
+
+## Contents
 
 The held copy has 41 letter-size pages, 583,649 bytes. The paper numbers its
 results by section (Theorem 1.1, Corollary 8.1); the converter's canonical
@@ -95,13 +103,7 @@ it, nothing was built, replayed or audited here, and the listing adds no
 reading or verification credit to this card. The release README warns that
 unformalized results "could have issues".
 
-**Read status: claims checked** for Theorem 1.1 and the game model of Section
-1.1, Definition 2.2 (box comparisons), Proposition 2.5, Theorem 7.1 and
-Corollary 8.1, read clause by clause in the canonical reading copy with labels
-and pages checked against the PDF. The proof of Corollary 8.1 was read, not
-verified. Theorem 6.3 and Corollary 6.4 are cited from their headings and were
-not read clause by clause; Sections 3-6 were followed for the architecture
-only. No proof is verified here, and no Lean was executed.
+## Bears on
 
 **Bears on.** The same two spine-front doors as the deterministic companion,
 as a qualifying note:

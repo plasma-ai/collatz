@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T11:57:38Z
+updated: 2026-10-07T14:24:35Z
 ---
 
 # OpenAI (2026): Thompson's group F is nonamenable
@@ -52,6 +52,22 @@ from the release at that revision.
   year = {2026}
 }
 ```
+
+**Read status: claims checked** for the definition of F and the Følner
+implication (page 1), Theorem 1.1 (page 1), Lemma 1.2 (page 2), Lemma 2.2
+(page 4), the coloring recursion and the parameter choice (displays
+(2.4)–(2.5), page 4), Proposition 2.3 (page 5), the proof of Theorem 1.1
+(page 7), Corollaries 3.1 and 3.2 (pages 7–8) and Proposition A.1 (page
+8): each was compared clause by clause with the page images of pages 1–8,
+which fix the labels and page numbers used here (the canonical conversion
+beside the PDF, a reading aid, renumbers results consecutively). The
+proof of Proposition 2.3 (pages 5–7) was read for its architecture and is
+not verified. Not read: the proofs of Lemmas A.2 and A.3 and of
+Proposition A.1 (pages 9–11) and the references (pages 12–13). No proof
+is verified here, and the companion manuscripts' theorems that Section 3
+applies were not checked.
+
+## Contents
 
 Thompson's group F is the group of increasing piecewise linear
 homeomorphisms of [0, 1] with finitely many pieces, dyadic rational
@@ -113,21 +129,9 @@ release's Lean catalogue lists a comparator declaration for this paper
 (`OAI.ThompsonNonamenability.thompson_F_nonamenable_composition` in
 `OAI/GroupTheory/Thompson/Main.lean`, read in the release on
 2026-10-06); no Lean was executed or audited here, and the read status
-below does not rest on it.
+above does not rest on it.
 
-**Read status: claims checked** for the definition of F and the Følner
-implication (page 1), Theorem 1.1 (page 1), Lemma 1.2 (page 2), Lemma 2.2
-(page 4), the coloring recursion and the parameter choice (displays
-(2.4)–(2.5), page 4), Proposition 2.3 (page 5), the proof of Theorem 1.1
-(page 7), Corollaries 3.1 and 3.2 (pages 7–8) and Proposition A.1 (page
-8): each was compared clause by clause with the page images of pages 1–8,
-which fix the labels and page numbers used here (the canonical conversion
-beside the PDF, a reading aid, renumbers results consecutively). The
-proof of Proposition 2.3 (pages 5–7) was read for its architecture and is
-not verified. Not read: the proofs of Lemmas A.2 and A.3 and of
-Proposition A.1 (pages 9–11) and the references (pages 12–13). No proof
-is verified here, and the companion manuscripts' theorems that Section 3
-applies were not checked.
+## Bears on
 
 **Bears on.** No claim consumes an amenability statement; this card is
 literature context for L526's amenability leads, and it changes no

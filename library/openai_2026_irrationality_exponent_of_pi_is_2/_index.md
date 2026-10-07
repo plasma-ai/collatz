@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T09:07:09Z
+updated: 2026-10-07T14:22:59Z
 ---
 
 # OpenAI (2026): The irrationality exponent of π is 2
@@ -52,7 +52,16 @@ from the release at that revision.
 }
 ```
 
-## Digest
+**Read status: claims checked** for Theorem 1.1, Corollary 1.2, Theorem 2.1
+and Corollary 5.2, read clause by clause on the page images of the held copy
+(pages 1, 4-5 and 20) and against the canonical conversion. Proposition 3.4,
+Lemma 4.1 and the proof of Theorem 1.1 (pages 16-19) were read on the page
+images, and the rest of the text in the canonical conversion only, to trace
+the architecture. No proof is verified here: neither the curve inequality
+and jet generation of Section 2, nor the determinant estimates of Section 3,
+nor the parameter choice of Section 4 has been checked.
+
+## Contents
 
 **Main result.**
 [[openai_2026_irrationality_exponent_of_pi_is_2/theorem_1_1|Theorem 1.1]]
@@ -112,21 +121,16 @@ an open question on the ledger linked below. The manuscript is an
 unrefereed release preprint. The release's Lean documentation for it
 describes a formalization of the exponent-two statement, with the
 Flint-Hills consequence outside its scope; that development is not held,
-built or audited here, and the read status below does not rest on it. The
+built or audited here, and the read status above does not rest on it. The
 held PDF numbers its results by section (Theorem 1.1, Corollary 1.2,
 Theorem 2.1, Proposition 3.4, Lemma 4.1, Corollary 5.2); the canonical
 conversion beside it numbers them in one sequence (Theorem 1, Corollary 2,
 Theorem 3, Proposition 9, Lemma 10, Corollary 12). The card and the result
 page follow the PDF.
 
-**Read status: claims checked** for Theorem 1.1, Corollary 1.2, Theorem 2.1
-and Corollary 5.2, read clause by clause on the page images of the held copy
-(pages 1, 4-5 and 20) and against the canonical conversion. Proposition 3.4,
-Lemma 4.1 and the proof of Theorem 1.1 (pages 16-19) were read on the page
-images, and the rest of the text in the canonical conversion only, to trace
-the architecture. No proof is verified here: neither the curve inequality
-and jet generation of Section 2, nor the determinant estimates of Section 3,
-nor the parameter choice of Section 4 has been checked.
+- [[openai_2026_irrationality_exponent_of_pi_is_2/theorem_1_1|Theorem 1.1: the irrationality exponent of pi is 2]].
+
+## Bears on
 
 **Bears on.**
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|The L328 source ledger, where this paper is recorded as a non-source for the effective measure the depth law needs and the open log2(3) question is filed]]
@@ -137,7 +141,3 @@ is not sharpened by it, and no corpus claim consumes Theorem 1.1.
 notes the claimed exponent 2 beside the holonomy program's effective 15.086
 as a figure of a different kind. The paper is shelved on
 [[diophantine_rational_approximation|the rational-approximation shelf]].
-
-## Extracted result
-
-- [[openai_2026_irrationality_exponent_of_pi_is_2/theorem_1_1|Theorem 1.1: the irrationality exponent of pi is 2]].

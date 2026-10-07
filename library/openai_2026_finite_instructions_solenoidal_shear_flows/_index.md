@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T12:33:20Z
+updated: 2026-10-07T14:10:25Z
 ---
 
 # OpenAI (2026): Finite Instructions and Solenoidal Shear Flows
@@ -52,12 +52,23 @@ the PDF prints no license notice; the PDF and the TeX bundle were copied on
 }
 ```
 
-## Digest and reading status
-
 A release preprint, not refereed; the release's README warns that some
 unformalized results could have issues. Statement-grade throughout; the
 paper mentions neither Collatz nor Conway's generalized maps (checked by a
 text search of the canonical).
+
+**Read status: claims checked.** The whole canonical (346 lines) was read;
+Theorem 1.1 (page 2; lines 27–35), Lemma 2.1 (page 3; lines 46–55),
+Lemma 3.1 (page 5; line 104), Theorem 3.2 (page 6; lines 123–147),
+Corollary 3.3 (page 9; line 217), Lemma 4.1 (page 10; line 248) and
+Corollary 4.2 (page 12; line 296) were read clause by clause. Their proofs
+were read as exposition and not verified. The paper numbers its results by
+section; the converter's reading copy numbers them consecutively (Theorem 1,
+Lemma 2, Lemma 3, Theorem 4, Corollary 5, Lemma 6, Corollary 7). The labels
+and statements were read on the page images of the held PDF on 2026-10-07;
+locations give the print's page and the reading copy's line.
+
+## Contents
 
 **Setting (Section 1, page 2; canonical lines 21–25).** Navier–Stokes on the
 flat torus T_L^3 = (R/LZ)^3 from zero initial velocity, with periodic mean-zero
@@ -130,16 +141,9 @@ paper's stated limits (page 2; line 19): exact real coordinates, no
 finite-precision robustness, existence only for the constructed family of
 forces.
 
-**Read status: claims checked.** The whole canonical (346 lines) was read;
-Theorem 1.1 (page 2; lines 27–35), Lemma 2.1 (page 3; lines 46–55),
-Lemma 3.1 (page 5; line 104), Theorem 3.2 (page 6; lines 123–147),
-Corollary 3.3 (page 9; line 217), Lemma 4.1 (page 10; line 248) and
-Corollary 4.2 (page 12; line 296) were read clause by clause. Their proofs
-were read as exposition and not verified. The paper numbers its results by
-section; the converter's reading copy numbers them consecutively (Theorem 1,
-Lemma 2, Lemma 3, Theorem 4, Corollary 5, Lemma 6, Corollary 7). The labels
-and statements were read on the page images of the held PDF on 2026-10-07;
-locations give the print's page and the reading copy's line.
+- [[openai_2026_finite_instructions_solenoidal_shear_flows/corollary_4_2|Corollary 4.2: the fixed particle event is undecidable over the compiler's outputs]].
+
+## Bears on
 
 **Bears on.** Background only; no verdict changes. Corollary 4.2 is the
 statement the registers cite as the family's undecidability result:
@@ -166,7 +170,3 @@ and
 [[openai_2026_incompressible_box_transport_finite_computation/_index|Incompressible Box Transport and Finite Computation]];
 the shelf's held problem-side fence is
 [[kurtz_simon_2007_generalized_collatz_undecidability/_index|Kurtz–Simon (2007)]].
-
-## Extracted result
-
-- [[openai_2026_finite_instructions_solenoidal_shear_flows/corollary_4_2|Corollary 4.2: the fixed particle event is undecidable over the compiler's outputs]].

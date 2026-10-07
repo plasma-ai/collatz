@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T10:42:34Z
+updated: 2026-10-07T14:10:25Z
 ---
 
 # OpenAI (2026): Incompressible Box Transport and Finite Computation
@@ -46,12 +46,23 @@ copied on 2026-10-06 from the release at that revision.
 }
 ```
 
-## Digest and reading status
-
 A release preprint, not refereed; the release's README warns that some
 unformalized results could have issues. Statement-grade throughout; the
 paper mentions neither Collatz nor Conway's generalized maps (checked by a
 text search of the canonical), and it states no undecidability corollary.
+
+**Read status: claims checked** for Lemmas 2.1–2.3 (Section 2, pages 4–5;
+lines 60–99), Theorem 3.4 (page 10; line 183) and Theorem 4.1 (page 11;
+line 198), read clause by clause in the converter's reading copy, with the
+abstract, Section 1 and the proofs of Theorems 3.4 and 4.1 read as exposition
+and not verified. Not read: Sections 5–15 beyond their headings (pages 13–75;
+lines 244–1489). The paper numbers its results by section; the reading copy
+numbers them consecutively (Lemmas 1–3, Lemma 5, Theorem 8, Theorem 9). The
+labels and statements were read on the page images of the held PDF on
+2026-10-07; locations give the print's page and the reading copy's line. No
+proof is verified.
+
+## Contents
 
 **Setting (Sections 1.2 and 2, pages 3–6; canonical lines 35–121).**
 Navier–Stokes on R^3 or the flat unit torus at a fixed ν > 0 from rest
@@ -122,16 +133,7 @@ fixed-metric, zero-initial-velocity variant (page 2; lines 21–31); it does
 not assert a regularity theorem for arbitrary fluid data (page 2; line 29)
 and asserts no uniform precision tolerance (page 3; line 41).
 
-**Read status: claims checked** for Lemmas 2.1–2.3 (Section 2, pages 4–5;
-lines 60–99), Theorem 3.4 (page 10; line 183) and Theorem 4.1 (page 11;
-line 198), read clause by clause in the converter's reading copy, with the
-abstract, Section 1 and the proofs of Theorems 3.4 and 4.1 read as exposition
-and not verified. Not read: Sections 5–15 beyond their headings (pages 13–75;
-lines 244–1489). The paper numbers its results by section; the reading copy
-numbers them consecutively (Lemmas 1–3, Lemma 5, Theorem 8, Theorem 9). The
-labels and statements were read on the page images of the held PDF on
-2026-10-07; locations give the print's page and the reading copy's line. No
-proof is verified.
+## Bears on
 
 **Bears on.** Background only, through the family's cited statement
 [[openai_2026_finite_instructions_solenoidal_shear_flows/corollary_4_2|Corollary 4.2 of the companion]]:

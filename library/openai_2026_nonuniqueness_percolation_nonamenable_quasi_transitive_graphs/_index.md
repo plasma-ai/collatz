@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T10:15:09Z
+updated: 2026-10-07T14:11:44Z
 ---
 
 # OpenAI (2026): Nonuniqueness of percolation on nonamenable quasi-transitive graphs
@@ -44,6 +44,21 @@ were copied on 2026-10-06 from the release at that revision.
   year = {2026}
 }
 ```
+
+**Read status: claims checked** for the definitions of Section 1.1 and
+Theorem 1.1 (page 3), Corollary 1.2 with its proof (page 4), Corollary
+1.3 as a statement (page 6), Lemmas 2.1 and 2.2 (page 9), and Lemma 2.4,
+Proposition 2.5 and Theorem 2.6 (page 11), read clause by clause in the
+canonical conversion beside the PDF, which renumbers results
+consecutively; pages 1–4 and 9–10 were read on the page images and the
+remaining page numbers come from the PDF's text layer. The proofs of
+Lemma 2.1, Lemma 2.2 and Lemma 2.4 were read and are not verified.
+Sections 3–10 (pages 15–51) were followed in the conversion for their
+architecture only; no statement is transcribed from them and no proof is
+verified here. The cited inputs (Hutchcroft 2016 and 2019,
+Häggström–Peres–Schonmann 1999) are not held.
+
+## Contents
 
 Setting (Section 1.1, page 3). G = (V, E) is an infinite connected
 locally finite undirected graph, quasi-transitive when Aut(G) has
@@ -105,18 +120,7 @@ unrefereed release preprint, and the release's README warns that its
 unformalized results may have issues; the release's Lean catalogue, read
 on 2026-10-06, lists no formalization for this paper.
 
-**Read status: claims checked** for the definitions of Section 1.1 and
-Theorem 1.1 (page 3), Corollary 1.2 with its proof (page 4), Corollary
-1.3 as a statement (page 6), Lemmas 2.1 and 2.2 (page 9), and Lemma 2.4,
-Proposition 2.5 and Theorem 2.6 (page 11), read clause by clause in the
-canonical conversion beside the PDF, which renumbers results
-consecutively; pages 1–4 and 9–10 were read on the page images and the
-remaining page numbers come from the PDF's text layer. The proofs of
-Lemma 2.1, Lemma 2.2 and Lemma 2.4 were read and are not verified.
-Sections 3–10 (pages 15–51) were followed in the conversion for their
-architecture only; no statement is transcribed from them and no proof is
-verified here. The cited inputs (Hutchcroft 2016 and 2019,
-Häggström–Peres–Schonmann 1999) are not held.
+## Bears on
 
 **Bears on.** No claim consumes this paper; it is context for two L526
 leads and changes no verdict, tier or lead state.

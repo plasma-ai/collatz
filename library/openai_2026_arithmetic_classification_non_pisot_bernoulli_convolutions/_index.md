@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T05:52:15Z
+updated: 2026-10-07T14:10:25Z
 ---
 
 # OpenAI (2026): Arithmetic classification and non-Pisot singularity for Bernoulli convolutions
@@ -46,6 +46,28 @@ were copied on 2026-10-06 from the release at that revision.
   year = {2026}
 }
 ```
+
+**Read status: claims checked** for Theorem 2.1 with the definitions of
+Section 2 (displays (2.1)–(2.3)), Lemma 2.2, Propositions 4.1 and 4.2,
+Theorem 5.1, Corollary 5.4, Theorem 6.1 and Proposition 6.2, read clause by
+clause in the converter's reading copy and confirmed on the page images of
+the held PDF for Section 2 through Theorem 2.1 and Lemma 2.2 (pages 3–4),
+Propositions 4.1 and 4.2 (pages 10–11), Theorem 5.1 (page 12),
+Corollary 5.4 (page 17) and Theorem 6.1 with Proposition 6.2 (page 18); the
+abstract and introduction (pages 1–3) were read in the reading copy, and
+the statements of Propositions 3.2 and 3.5 and the quantifier matching that
+closes Section 3 were read there as architecture.
+Correction of 2026-10-07: the description of Theorem 6.1's parameter as a
+degree-31 non-Pisot unit was replaced by the print's wording, the non-Pisot
+real root of an explicit degree-31 polynomial, since the paper states the
+polynomial's degree and not the root's.
+The proofs of Sections 2–6 and the appendix certificate are not verified,
+and the accompanying script was not run. The reading copy numbers results
+consecutively (Theorem 1, Theorem 11, Corollary 14, Theorem 15) where the
+PDF numbers them by section (Theorem 2.1, Theorem 5.1, Corollary 5.4,
+Theorem 6.1); this card and its hooks follow the PDF.
+
+## Contents
 
 Objects (Section 1, page 1; Section 2, pages 3–4). For 0 < λ < 1 the
 unbiased Bernoulli convolution ν_λ is the law of Σ_{n≥0} ε_n λ^n with
@@ -120,25 +142,7 @@ measure type of a general non-Pisot algebraic parameter; the criterion is
 not a membership algorithm. The release's Lean catalog
 (`lean/formalization.yaml`) lists no formalization for this manuscript.
 
-**Read status: claims checked** for Theorem 2.1 with the definitions of
-Section 2 (displays (2.1)–(2.3)), Lemma 2.2, Propositions 4.1 and 4.2,
-Theorem 5.1, Corollary 5.4, Theorem 6.1 and Proposition 6.2, read clause by
-clause in the converter's reading copy and confirmed on the page images of
-the held PDF for Section 2 through Theorem 2.1 and Lemma 2.2 (pages 3–4),
-Propositions 4.1 and 4.2 (pages 10–11), Theorem 5.1 (page 12),
-Corollary 5.4 (page 17) and Theorem 6.1 with Proposition 6.2 (page 18); the
-abstract and introduction (pages 1–3) were read in the reading copy, and
-the statements of Propositions 3.2 and 3.5 and the quantifier matching that
-closes Section 3 were read there as architecture.
-Correction of 2026-10-07: the description of Theorem 6.1's parameter as a
-degree-31 non-Pisot unit was replaced by the print's wording, the non-Pisot
-real root of an explicit degree-31 polynomial, since the paper states the
-polynomial's degree and not the root's.
-The proofs of Sections 2–6 and the appendix certificate are not verified,
-and the accompanying script was not run. The reading copy numbers results
-consecutively (Theorem 1, Theorem 11, Corollary 14, Theorem 15) where the
-PDF numbers them by section (Theorem 2.1, Theorem 5.1, Corollary 5.4,
-Theorem 6.1); this card and its hooks follow the PDF.
+## Bears on
 
 **Bears on.** Background only, and every hook is prospective: no corpus
 claim or research page consumes the measure type of a real Bernoulli
