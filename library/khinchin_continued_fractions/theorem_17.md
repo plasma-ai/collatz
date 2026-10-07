@@ -4,12 +4,12 @@ title: "Theorem 17: convergents are best approximations of the second kind"
 desc: |
   Theorem 17 (page 26): every convergent is a best approximation of the
   second kind (page 24: c/d != a/b and 0 < d <= b imply |d alpha - c| >
-  |b alpha - a|), the sole exception being alpha = a_0 + 1/2 with
-  p_0/q_0 = a_0/1; Theorem 16 (page 24) is its converse.
+  |b alpha - a|), with one trivial exception, p_0/q_0 = a_0/1 when
+  alpha = a_0 + 1/2; Theorem 16 (page 24) is its converse.
 tags: []
 sources: []
 created: 2026-09-09T20:42:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:21:33Z
 ---
 
 # Theorem 17: convergents are best approximations of the second kind
@@ -31,17 +31,19 @@ c/d != a/b and 0 < d <= b imply
 every best approximation of the second kind is one of the first kind and
 that the converse fails.)
 
-THEOREM 16 (page 24). Every best approximation of the second kind is a
-convergent.
+THEOREM 16 (page 24). A best approximation of the second kind is always
+a convergent.
 
-THEOREM 17 (page 26). Every convergent is a best approximation of the
-second kind, the sole exception being the trivial case of
+THEOREM 17 (page 26). Each convergent is a best approximation of the
+second kind, with a single trivial exception: when
 
-    alpha = a_0 + 1/2,    p_0/q_0 = a_0/1.
+    alpha = a_0 + 1/2,    p_0/q_0 = a_0/1,
 
-Preliminary remark (page 26): in the case alpha = a_0 + 1/2 the fraction
-p_0/q_0 = a_0/1 is not a best approximation of the second kind because
-|1 . alpha - (a_0 + 1)| = |1 . alpha - a_0|.
+the convergent p_0/q_0 is not one. The print's preliminary remark (page
+26) explains the exception: for alpha = a_0 + 1/2 the fractions a_0/1
+and (a_0 + 1)/1 are equally close in the sense of the second kind,
+|1 . alpha - (a_0 + 1)| = |1 . alpha - a_0|, so a_0/1 fails the strict
+inequality.
 
 ## Proof and use
 
@@ -55,12 +57,15 @@ p_n/q_n,
 
 [[../wiki/theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_proof|L235's
 Theorem BA]] states |q alpha - p| >= |q_n alpha - p_n| for all integers
-p, q with 1 <= q < q_{n+1}, proves it on the page, and adds "(Khinchin,
-Continued Fractions, Theorem 17 is the textbook statement; the proof is
-included so this page stands alone.)";
+p, q with 1 <= q < q_{n+1}, proves it on the page, and adds that Theorem
+17 "is the textbook statement for 1 <= q <= q_n", that the range
+q_n < q < q_{n+1} "follows from his Theorem 16", and that "the proof is
+included so this page stands alone";
 [[../wiki/research/g2_divergence/cyc/theorem_ba_repaired_pin_l235/doors/attack_theorem_ba_repair/_index|attack_theorem_ba_repair]]
-repeats the pin. The printed Theorem 17 is the range 0 < d <= q_n of
-Theorem BA (strict, with the trivial exception); the range
-q_n < q < q_{n+1} is not in its statement, and reaching it from the book
-needs Theorem 16 together with the decrease of |q_k alpha - p_k|. The
-page's own proof, not the citation, carries the claim.
+repeats the pin and notes the printed range. The printed Theorem 17 is
+the range 0 < d <= q_n of Theorem BA (strict, with the trivial
+exception); the range q_n < q < q_{n+1} is not in its statement, and
+reaching it from the book needs Theorem 16 together with the decrease of
+|q_k alpha - p_k|, which the print derives inside the proof of Theorem
+17 (pages 27-28). The page's own proof, not the citation, carries the
+claim.

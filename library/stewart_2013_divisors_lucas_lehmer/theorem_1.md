@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:54:07Z
 ---
 
 # stewart_2013_divisors_lucas_lehmer/theorem_1
@@ -96,7 +96,7 @@ replacement parameter such as \((\alpha-\beta)^2\).
 The earlier sequence definitions impose coprimality conditions that Theorem 1
 does not impose. On manuscript p. 1, Lucas parameters have
 \(\alpha+\beta\) and \(\alpha\beta\) nonzero coprime integers and
-\(\alpha/\beta\) not a root of unity. The Lucas integers are
+\(\alpha/\beta\) not a root of unity. The Lucas numbers are
 
 \[
 u_n=\frac{\alpha^n-\beta^n}{\alpha-\beta},\qquad n\ge0.
@@ -114,7 +114,7 @@ For positive integer \(n\), manuscript p. 1 defines
 \end{cases}
 \]
 
-The naming as Lehmer integers continues on manuscript p. 2. These definitions
+The naming as Lehmer numbers continues on manuscript p. 2. These definitions
 provide sequence context; the object bounded in Theorem 1 is
 \(P(\Phi_n(\alpha,\beta))\).
 

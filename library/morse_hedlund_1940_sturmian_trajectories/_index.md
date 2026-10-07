@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:54:03Z
 ---
 
 # Morse–Hedlund (1940): Sturmian trajectories
@@ -35,10 +35,10 @@ cell and on the beam preceding the final cell of its critical p-chain;
 the printed form of "skew words are ultimately periodic", for two-sided
 cell-series.
 
-[[morse_hedlund_1940_sturmian_trajectories/theorem_3_7|theorem_3_7]]: Theorem 3.7 (page 12): two irrational Sturmian trajectories with the
-same frequency contain the same n + 1 different n-chains for each
-positive integer n; the chain form of "one factor set per irrational
-angle" and of complexity n + 1.
+[[morse_hedlund_1940_sturmian_trajectories/theorem_3_7|theorem_3_7]]: Theorem 3.7 (page 12): two irrational Sturmian trajectories of the
+same frequency share, for each positive integer n, one set of
+n-chains with exactly n + 1 members; the chain form of "one factor set
+per irrational angle" and of complexity n + 1.
 
 [[morse_hedlund_1940_sturmian_trajectories/theorem_5_3|theorem_5_3]]: Theorem 5.3 (page 19) with the mechanical sequences of Section 4
 (page 13): T(c, alpha) and T'(c, alpha) are Sturmian series of
@@ -47,9 +47,9 @@ irrational frequency alpha is T(c, alpha) or T'(c, alpha) for at least
 one c; the paper's frequency alpha is beta^{-1} = b's per cell, so the
 corpus's slope is alpha/(1 + alpha).
 
-[[morse_hedlund_1940_sturmian_trajectories/theorem_7_2|theorem_7_2]]: Theorem 7.2 (page 24): any Sturmian trajectory with irrational
-frequency is recurrent with a recurrency function R(n, alpha) uniquely
-determined by alpha; with Condition S (page 22), Theorem 7.1 and the
+[[morse_hedlund_1940_sturmian_trajectories/theorem_7_2|theorem_7_2]]: Theorem 7.2 (page 24): every Sturmian trajectory of irrational
+frequency alpha is recurrent, and its recurrency function R(n, alpha)
+depends on alpha alone; with Condition S (page 22), Theorem 7.1 and the
 definition of R(n) (pages 23-24). The clause that makes the recurrence
 window independent of the word.
 
@@ -75,9 +75,10 @@ pages. Held as
 [morse_hedlund_1940_sturmian_trajectories.pdf](morse_hedlund_1940_sturmian_trajectories.pdf):
 6,751,445 bytes. The volume file it was cut from is not held:
 `sim_american-journal-of-mathematics_1940_62.pdf`, 147,303,911 bytes. The scan
-carries an OCR text layer that garbles formulas and Greek letters; every
-statement below was read on the page images. The pages read carry no printed
-usage notice. The Crossref record carries no license field, and the publisher's
+carries an OCR text layer that garbles formulas and Greek letters; the
+statements below were read on the page images except where the digest
+records a text-layer reading. The pages read carry no printed usage notice.
+The Crossref record carries no license field, and the publisher's
 page could not be read on 2026-10-02 (DOI 10.2307/2371431); the term is
 unstated.
 
@@ -116,17 +117,20 @@ on the text layer only, not transcribed).
 **Classification (§ 3, pages 6–12).** A series or beam has *cell-period*
 p if B_{i+p} = B_i (3.4). Theorem 3.1 (page 7): a periodic Sturmian
 series or beam with rational frequency α = q/p, (q, p) = 1, has the
-minimum cell-period p. Series with irrational frequency are termed
+minimum cell-period p, and its b-lengths satisfy nα − 1 < b_n < nα + 1
+(3.5), assuming each integral value in that range. Series with
+irrational frequency are termed
 *irrational* (page 8); Theorem 3.2 (page 8): their b-lengths satisfy
 nα − 1 < b_n < nα + 1 (3.6), assuming each integral value in that
 range. Series with rational frequency that are not periodic are termed
 *skew* (page 8); in a skew series with frequency q/p exactly one
 p-chain, the *critical chain*, has b-length different from q (page 9).
 [[morse_hedlund_1940_sturmian_trajectories/theorem_3_3|Theorem 3.3]]
-(page 9): the beams following and preceding the critical chain have
-cell-period p. Lemma 3.3 (page 11): for a given constant α ≥ 0 the set
-of Sturmian chains satisfying (2.11)′ {(2.11)″} contains at most n + 1
-different n-chains. Theorem 3.5 (page 11): a periodic Sturmian series
+(page 9): the beam after the initial cell of the critical chain and the
+beam before its final cell have cell-period p. Lemma 3.3 (page 11): for
+a fixed constant α ≥ 0, the Sturmian chains satisfying (2.11)′
+{respectively (2.11)″} include at most n + 1 different n-chains.
+Theorem 3.5 (page 11): a periodic Sturmian series
 or beam with frequency q/p, (q, p) = 1, contains n + 1 different
 n-chains if 0 < n < p and p different n-chains if n ≥ p; two periodic
 Sturmian series with the same frequency are similar (index shifts of
@@ -135,8 +139,9 @@ n + 1 different n-chains for every positive integer n; two skew series
 with the same frequency and critical chains of the same b-length are
 similar; Corollary: a skew Sturmian series is symmetric.
 [[morse_hedlund_1940_sturmian_trajectories/theorem_3_7|Theorem 3.7]]
-(page 12): two irrational Sturmian trajectories with the same frequency
-contain the same n + 1 different n-chains for each positive integer n.
+(page 12): two irrational Sturmian trajectories of the same frequency
+share, for each positive integer n, one set of n-chains with exactly
+n + 1 members.
 The proofs of Theorems 3.5 and 3.6 take the lower bound "at least n + 1
 different n-chains" for a non-periodic sequence from SD § 7 ("the
 arguments given in SD concern blocks, but similar arguments apply to
@@ -152,16 +157,17 @@ T′(c, α) is s_n or s_n + 1, where n = s_nβ + r_n with 0 ≤ r_n < β (4.1);
 hence T(c, α) and T′(c, α) are Sturmian series, with frequency α, for
 every pole c (page 13). Theorem 4.1 (page 14): for irrational α,
 T(c, α) and T(a, α) are identical if and only if c ≡ a mod β. The
-rational case (Theorems 4.2–4.8, pages 14–17, text layer) introduces
-the skew mechanical series S(m, α) and S′(m, α). Representation (§ 5,
+rational case (pages 14–17, with Theorems 4.2–4.8 on pages 15–16, text
+layer) introduces the skew mechanical series S(m, α) and S′(m, α).
+Representation (§ 5,
 pages 17–19): Theorem 5.1, a periodic Sturmian series with frequency α
 is T(c, α) for a suitable c; Theorem 5.2, a skew one is S(n, α) or
 S′(n, α) for a suitable integer n; Lemma 5.1 (page 18), an m-chain
 whose n-chains satisfy nα − 1 < b_n < nα + 1 (5.1) for some α ≥ 0 has a
 copy in T(c, α) for each value of c;
 [[morse_hedlund_1940_sturmian_trajectories/theorem_5_3|Theorem 5.3]]
-(page 19), a Sturmian series with irrational frequency α is identical
-with T(c, α) or T′(c, α) for at least one value of c. Continuations
+(page 19), a Sturmian series of irrational frequency α coincides with
+T(c, α) or T′(c, α) for some real c. Continuations
 (§ 6, pages 19–21): Theorem 6.1, each Sturmian chain admits aleph
 continuations; Theorem 6.2, each Sturmian beam with irrational
 frequency admits at least one and at most two Sturmian continuations,
@@ -189,12 +195,14 @@ every n-block of Ω; the least such m is the n-th *recurrency index*
 R(n), and R(n) the *recurrency function* (pages 23–24, "cf. SD, p.
 827"). A skew Sturmian trajectory is not recurrent (page 24).
 [[morse_hedlund_1940_sturmian_trajectories/theorem_7_2|Theorem 7.2]]
-(page 24): any Sturmian trajectory with irrational frequency is
-recurrent with a recurrency function R(n, α) uniquely determined by α.
+(page 24): every Sturmian trajectory of irrational frequency α is
+recurrent, and its recurrency function R(n, α) depends on α alone.
 
-**The recurrency function (§§ 8–11, pages 24–40).** By (8.6), R(n, α) is
-the chain recurrency function ρ(n, γ) of the derived trajectory, where
-γ = α(1 + α)^{−1} (page 28); Theorem 9.1 (page 27) gives
+**The recurrency function (§§ 8–11, pages 24–40).** By (8.6) (page 26,
+restated on page 28), R(n, α) is the chain recurrency function ρ(n, γ)
+of a Sturmian trajectory with frequency γ = α(1 + α)^{−1}, the
+trajectory whose derived trajectory (§ 8) has frequency α; Theorem 9.1
+(page 27) gives
 ρ(n, α) = E[l(n + 1, α), α] + n − 1 (9.1) through the ergodic function
 E and the shortest-interval length l of the rotation by β on the
 β-circle; Lemmas 10.0–10.3 (pages 29–32) evaluate these through the
@@ -206,14 +214,15 @@ increases by unity from n − 1 to n except when n is a denominator D_ν,
 where R(D_ν, α) = D_{ν+1} + 2D_ν − 1 (10.13); the proof's display
 (10.15) reads R(n, α) = D_ν + D_{ν−1} + n − 1 for D_{ν−1} ≤ n < D_ν,
 restated as (11.2) R(n, α) = D_{ν+1} + D_ν + n − 1 (D_ν ≤ n < D_{ν+1})
-with 1 = D_0 ≤ D_1 < D_2 < ⋯ (11.1) on page 33. Theorem 10.2 (pages
-32–33): R(n, α) and R(n, 1/α) are identical, and equal recurrency
-functions force α′ = α or α′ = α^{−1}. § 11 derives (11.3)
-2 + D_ν/(D_{ν+1} − 1) ≤ R(n, α)/n ≤ 2 + (D_{ν+1} − 1)/D_ν, the
+with 1 = D_0 ≤ D_1 < D_2 < ⋯ (11.1) on page 33. Theorem 10.2 (page 32,
+proof on page 33): for irrational α, R(n, α) and R(n, 1/α) are identical,
+and equal recurrency functions force α′ = α or α′ = α^{−1}. § 11 derives
+(11.3) 2 + D_ν/(D_{ν+1} − 1) ≤ R(n, α)/n ≤ 2 + (D_{ν+1} − 1)/D_ν, the
 sharpness of the constant 2 in lim inf R(n)/n ≥ 2 and the bound
 R(n, α) < ((5 + √5)/2) n for the proper α (both summarized on page 2) and
-the almost-all growth criterion of Theorem 11.5 (page 38; the lim sup
-of R(n, α)/(n φ(log n)) is finite or infinite for almost all α according
+the almost-all growth criterion of Theorem 11.5 (page 38; for φ
+positive, non-decreasing on x ≥ 0 and unbounded, the lim sup of
+R(n, α)/(n φ(log n)) is finite or infinite for almost all α according
 as Σ 1/φ(n) converges or diverges, summarized on page 2) with its
 Corollary 11.1 (page 39; the lim sup of R(n, α)/(n log n) is infinite
 for almost all α) and Corollary 11.2 (page 40; for a > 1 the lim sup of
@@ -297,6 +306,13 @@ text layer only; Theorem 11.5, Corollaries 11.1–11.2 and Theorem 11.6
 (pages 38–40) were read on the page images for their labels and
 statements only; §§ 11–12 beyond these were not read. No proof is
 verified.
+
+Disclosure: on 2026-10-07 two card-side readings were corrected, the
+digest's account of (8.6), which now makes the trajectory of frequency
+γ = α(1 + α)^{−1} the one whose derived trajectory has frequency α, and
+the Theorem 5.3 page's correspondence, which now pairs the upper
+mechanical word with T(c, α) and the lower with T′(c, α); a consumer's
+reading of either can be revisited.
 
 ## Extracted results
 

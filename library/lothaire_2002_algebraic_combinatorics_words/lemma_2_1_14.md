@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:09:05Z
 ---
 
 # Lemma 2.1.14: mechanical words are balanced, aperiodic iff irrational
@@ -24,7 +24,7 @@ updated: 2026-10-05T06:03:24Z
 Definitions (chapter file pages 42, 45, 47). Balanced words and the
 height h(u) are as on
 [[lothaire_2002_algebraic_combinatorics_words/theorem_2_1_5|Theorem 2.1.5]];
-the slope of a finite word is π(u) = h(u)/|u| (page 44), and the slope
+the slope of a nonempty word is π(u) = h(u)/|u| (page 44), and the slope
 of an infinite balanced word x is α = lim π(x_n) over its prefixes
 (Corollary 2.1.8, page 45), with |π(u) − α| ≤ 1/|u| for every nonempty
 factor u (Proposition 2.1.10, (2.1.4)). Proposition 2.1.11 (page 46):
@@ -39,7 +39,7 @@ both, for any intercept.
 Then s is balanced of slope α. If α is rational, then s is purely
 periodic. If α is irrational, then s is aperiodic.
 
-Printed proof, as read (page 51). For s = s_{α,ρ} lower ("the proof is
+Printed proof, as read (page 51). For s = s_{α,ρ} lower ("The proof is
 similar for upper mechanical words"), the height of a factor
 u = s(n)⋯s(n + p − 1) is h(u) = ⌊α(n + p) + ρ⌋ − ⌊αn + ρ⌋, so
 

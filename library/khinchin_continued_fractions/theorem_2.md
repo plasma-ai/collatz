@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:42:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:21:33Z
 ---
 
 # Theorem 2: the determinant identity of consecutive convergents
@@ -49,11 +49,11 @@ elements; once the elements are integers (section 4) it makes every convergent
 irreducible (Theorem 11, page 12).
 
 [[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_proof|L75's part (iv)]] cites the
-identity as p_j q_{j-1} - p_{j-1} q_j = (-1)^{j-1} "(classical; Khinchin,
-Continued Fractions, ch. I)" to conclude gcd(p_j, q_j) = 1 for the
-principal convergents of log_2 3; that is (8) with its two terms
-exchanged. [[../wiki/theory/g0_cycles/L46_records_are_rungs/_proof|L46's
+identity as p_j q_{j-1} - p_{j-1} q_j = (-1)^{j-1}, classical, to this
+theorem, to conclude gcd(p_j, q_j) = 1 for the principal convergents of
+log_2 3; that is (8) with its two terms exchanged.
+[[../wiki/theory/g0_cycles/L46_records_are_rungs/_proof|L46's
 conventions]] use the same identity as the unimodularity of the basis
 matrix ((p_j, p_{j+1}), (q_j, q_{j+1})), and the recursion (7) as the
 recurrence e_{j+1} = a_{j+1} e_j + e_{j-1} for e_j = q_j theta - p_j,
-citing "sec. 4-6"; both facts are printed in section 2.
+citing "sections 2-4"; both facts are printed in section 2.

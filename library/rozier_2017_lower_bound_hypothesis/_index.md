@@ -15,7 +15,7 @@ license:
   rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf: reserved
   rozier_2017_lower_bound_hypothesis_journal.pdf: reserved
 created: 2026-09-09T18:03:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:36:37Z
 ---
 
 # Rozier (2017): the 3x+1 problem, a lower bound hypothesis
@@ -81,9 +81,12 @@ v4): 18 pages, stamp "arXiv:1510.01610v4 [math.NT] 17 Nov 2016". Held as
 (https://doi.org/10.7169/facm/1583, read 2026-10-02); for the arXiv file, the
 arXiv record names arXiv's non-exclusive distribution license
 (arXiv:1510.01610); every other right is reserved for both. The statements
-consumed below carry the same numbers and wording in both versions, except that
-the proof of Lemma 2.4 says "any integer m" in v4 and "any odd integer m" in
-print. Neither file prints a usage notice.
+consumed below carry the same numbers in both versions, and the same wording
+up to three changes: Hypothesis 2.2 counts "q odd integers" in v4 and "q odd
+terms" in print, Lemma 2.5 runs over the odd terms of "the finite sequence" in
+v4 and of "the sequence" in print, and the proof of Lemma 2.4 says "any
+integer m" in v4 and "any odd integer m" in print. Neither file prints a usage
+notice.
 
 Rozier's other items cited in the corpus are different sources: the
 parity-sequences paper (Integers 19 (2019), A8; arXiv:1805.00133) is not

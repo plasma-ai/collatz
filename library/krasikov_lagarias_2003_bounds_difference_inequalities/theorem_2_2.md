@@ -10,7 +10,7 @@ tags: []
 sources:
 - I. Krasikov and J. C. Lagarias, Bounds for the 3x+1 Problem using Difference Inequalities, arXiv:math/0205002v1 (30 April 2002), Theorem 2.2, pp. 3-5.
 created: 2026-09-11T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:54:40Z
 ---
 
 # Theorem 2.2: exponential bounds from a feasible linear program
@@ -165,7 +165,7 @@ explanation and (2.15) suggest the three constraints
 reading, not the literal (L4) block.** The difference in index set and
 shifts is preserved here; no external erratum or journal comparison
 settles it in this extraction. Page 5 also labels the LP constraints
-“(D4)” and “(D1)–(D3)” in its explanation, whereas page 4 uses L labels.
+“(D4)” and “(D1)-(D3)” in its explanation, whereas page 4 uses L labels.
 
 The page-5 discussion imposes no lower bounds on auxiliary variables.
 It asserts that a feasible solution can keep its principal variables

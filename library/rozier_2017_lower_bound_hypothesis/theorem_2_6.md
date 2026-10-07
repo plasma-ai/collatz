@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:03:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:36:37Z
 ---
 
 # Theorem 2.6: the entropy floor on distinct-term windows
@@ -20,25 +20,25 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-Setting (pages 8–10). T(n) = (3n + 1)/2 for odd n, n/2 for even n;
+Setting (pages 7–10). T(n) = (3n + 1)/2 for odd n, n/2 for even n;
 I(j, q) is the set of positive integers with exactly q odd terms among
 n, T(n), …, T^{(j−1)}(n); H is the binary entropy function; the paper
 introduces the theorem as stating "the validity of the inequality (9)
 [LBH] for a large part of the sequences with a ones-ratio between 1/2
 and r_H = 0.609…" (page 11).
 
-**Theorem 2.6** (pages 11–12). Let 1 ≤ q < j such that
-r = q/j ≤ ρ^{-1} = 0.630…, where ρ = log₂ 3, and let n ∈ I(j, q) for
-which the terms n, T(n), …, T^{(j)}(n) are all distinct. Then
+**Theorem 2.6** (pages 11–12). Take 1 ≤ q < j with ones-ratio
+r = q/j ≤ ρ^{-1} = 0.630…, ρ = log₂ 3, and an n ∈ I(j, q) whose j + 1
+terms n, T(n), …, T^{(j)}(n) are pairwise distinct. Then
 
     n ≥ j^{-1/6} · 2^{(1−ρr)j}.                                       (12)
 
-Assume further that r ≤ r_H = 0.609089767…, where r_H is the unique
-non-zero real number such that
+If moreover r ≤ r_H = 0.609089767…, r_H being the unique non-zero real
+root of
 
-    H(r_H) log 2 = r_H log 3.                                         (13)
+    H(r_H) log 2 = r_H log 3,                                         (13)
 
-Then there holds the lower bound
+then also
 
     n ≥ j^{-1/6} · 2^{(1−H(r))j}.                                     (14)
 

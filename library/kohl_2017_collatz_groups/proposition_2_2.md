@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:08:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:08:38Z
 ---
 
 # Proposition 2.2: G_T is transitive on N_0 exactly when Collatz holds
@@ -21,10 +21,11 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-Setting (page 1). r(m) is the residue class r + mZ, 0 ≤ r < m; the class
-transposition τ_{r_1(m_1), r_2(m_2)} interchanges r_1 + km_1 and
-r_2 + km_2 for each integer k and fixes all other points (Definition
-1.1); permutations act on the right, n^g, and words act left to right.
+Setting (page 1). r(m) is the residue class r + mZ, 0 ≤ r < m; for
+disjoint residue classes r_1(m_1) and r_2(m_2), the class transposition
+τ_{r_1(m_1), r_2(m_2)} interchanges r_1 + km_1 and r_2 + km_2 for each
+integer k and fixes all other points (Definition 1.1); permutations act
+on the right, n^g, and words act left to right.
 The Collatz conjecture is stated for C(n) = n/2 on 0(2), 3n + 1 on 1(2):
 iterating C on any positive integer yields 1 after finitely many steps.
 

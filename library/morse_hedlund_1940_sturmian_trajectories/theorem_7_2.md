@@ -2,15 +2,15 @@
 name: morse_hedlund_1940_sturmian_trajectories/theorem_7_2
 title: "Theorem 7.2: irrational Sturmian trajectories are recurrent"
 desc: |
-  Theorem 7.2 (page 24): any Sturmian trajectory with irrational
-  frequency is recurrent with a recurrency function R(n, alpha) uniquely
-  determined by alpha; with Condition S (page 22), Theorem 7.1 and the
+  Theorem 7.2 (page 24): every Sturmian trajectory of irrational
+  frequency alpha is recurrent, and its recurrency function R(n, alpha)
+  depends on alpha alone; with Condition S (page 22), Theorem 7.1 and the
   definition of R(n) (pages 23-24). The clause that makes the recurrence
   window independent of the word.
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:21:33Z
 ---
 
 # Theorem 7.2: irrational Sturmian trajectories are recurrent
@@ -34,19 +34,19 @@ b-trajectories ⋯bbbbb⋯ (7.2) and ⋯bbabb⋯ (7.3). A non-special
 Sturmian trajectory has the frequency α of any Sturmian series
 representing it; a trajectory defined by an irrational or skew series
 is termed irrational or skew (page 23). A trajectory Ω is *recurrent*
-if corresponding to any positive integer n there exists an integer m
-such that each m-block of Ω contains a copy of every n-block of Ω; the
-least such m is the n-th *recurrency index* R(n) of Ω and the function
-R(n) is the *recurrency function* of Ω (pages 23–24, "cf. SD, p.
-827"). A skew Sturmian trajectory is not recurrent; the periodic
+if for every positive integer n there is an integer m such that each
+m-block of Ω contains a copy of every n-block of Ω; the least such m
+is the n-th *recurrency index* R(n) of Ω, and R(n) is the *recurrency
+function* of Ω (pages 23–24, "cf. SD, p. 827"). A skew Sturmian
+trajectory is not recurrent; the periodic
 Sturmian trajectory with frequency α is represented by T(0, α), is
 recurrent, and its recurrency function depends only on α (page 24).
 Lemma 7.1 (page 24): a limit trajectory of a Sturmian trajectory with
 frequency α is a Sturmian trajectory with frequency α.
 
-**Theorem 7.2** (page 24). Any Sturmian trajectory with irrational
-frequency is recurrent with a recurrency function R(n, α) uniquely
-determined by α.
+**Theorem 7.2** (page 24). Every Sturmian trajectory whose frequency α
+is irrational is recurrent, and its recurrency function, written
+R(n, α), depends on α alone.
 
 Printed argument, as read (page 24): a limit trajectory Ω′ of an
 irrational Sturmian trajectory Ω has the same frequency (Lemma 7.1),

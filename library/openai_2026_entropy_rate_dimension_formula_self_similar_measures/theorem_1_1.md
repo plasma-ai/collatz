@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-06T00:00:00Z
+updated: 2026-10-07T06:54:40Z
 ---
 
 # Theorem 1.1: the entropy-rate dimension formula
@@ -56,9 +56,9 @@ assertion of absolute continuity.
 
 Specializations recorded in the source's Section 6: without exact overlaps
 h_RW = H(p) and dim_H μ = min{1, H(p)/χ} (Corollary 6.2); the attractor then
-has dim_H K_Φ = min{1, s_*}, where Σ_i |r_i|^{s_*} = 1 (Corollary 6.3); for a
-common ratio λ ∈ (0, 1) and no exact overlaps,
-dim_H μ = min{1, H(p)/log(1/λ)} (Corollary 6.4).
+has dim_H K_Φ = min{1, s_*}, where Σ_i |r_i|^{s_*} = 1 (Corollary 6.3); for
+m ≥ 2 maps x ↦ λx + t_i with a common ratio λ ∈ (0, 1) and no exact
+overlaps, dim_H μ = min{1, H(p)/log(1/λ)} (Corollary 6.4).
 
 ## Proof and role
 

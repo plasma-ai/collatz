@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T00:41:07Z
+updated: 2026-10-07T06:56:10Z
 ---
 
 # OpenAI (2026): Primitive roots for every admissible integer base
@@ -81,9 +81,10 @@ interval is open at both ends, the constants and the threshold may depend
 on a and are not displayed, and the count sits one logarithm below the
 x/log x scale of Artin's conjectured asymptotic: the paper claims
 infinitude with this lower bound, not a density. For a = 2 it states
-(page 8) that the constants and the threshold are absolute, through the
-choice (M, c, u) = (8, 4, 5) in Proposition 2.1: the primes are
-p = 5 (mod 8) with p - 1 = 4rQ, and the class gives (2|p) = -1 directly. No
+(page 8) that the constants are absolute, through the choice
+(M, c, u) = (8, 4, 5) in Proposition 2.1: the primes are p = 5 (mod 8)
+with p - 1 = 4rQ, and the class gives (2|p) = -1 directly; the base-2
+clause of Proposition 2.2 (page 6) adds an absolute threshold for x. No
 numerical value of c_2 or x_2 is given. Theorem 1.2 (page 3) is the
 analytic input: for every cyclotomic number field F containing the 12th
 roots of unity and every finite-order Hecke character eta of F, the

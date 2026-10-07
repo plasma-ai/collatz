@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T14:08:18Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:54:28Z
 ---
 
 # Berg–Meinardus (1994): functional equations for Collatz
@@ -94,9 +94,10 @@ divergent orbit; apart from the polydisk of F on page 6, the paper says
 nothing else about where the series (14) converge. Theorem 2 (page 4): each
 f_m is the rational function p_m(z)/(1 − z^{2^m})² (15), where p_m (16) has
 the coefficients (17), namely t_m(ν) at z^ν for 1 ≤ ν ≤ 2^m and −t_m(ν −
-2^{m+1}) for 2^m < ν < 2^{m+1}; page 5 adds that the top coefficient is
-−t_m(−1) = 1, so that p_m has integer coefficients and exact degree 2^{m+1} −
-1, and prints f_0(z) = z/(1 − z)². Conjecture 2 (page 5): each g_n of (14) is
+2^{m+1}) for 2^m < ν < 2^{m+1}; page 5 adds that the leading coefficient is
+−t_m(−1) = 1, so that p_m has exact degree 2^{m+1} − 1 (its coefficients (17)
+are iterate values, so integers, which the print leaves unsaid), and prints
+f_0(z) = z/(1 − z)². Conjecture 2 (page 5): each g_n of (14) is
 rational of the form q_n(w)/(1 − w²) (19) with q_n a polynomial with integer
 coefficients. The print gives Conjecture 2 no seed range; its examples have
 seeds 0 to 5 (g_1 = (1 + 2w)/(1 − w²)), and Theorem 3 (page 5) states that
@@ -149,7 +150,7 @@ the print's g_n under Bell–Lagarias's letter, and the credit for (13), (14),
 (20) and Theorem 4 is right, with page 2's pointer to the earlier preprint
 [10] as the one qualification; the k = −1 member (the 3n − 1 map) is the
 consumer's own extension through Bell–Lagarias's family, since the print has
-one map only; and the radius statement is the page-4 remark quoted above, made
+no 3n − 1 map; and the radius statement is the page-4 remark quoted above, made
 for every seed, so the print asserts convergence for |w| < 2/3 and nothing
 further in the divergent case, which is what Bell–Lagarias's "only assert"
 says.

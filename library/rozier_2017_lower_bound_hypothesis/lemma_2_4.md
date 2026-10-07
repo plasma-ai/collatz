@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:03:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:36:37Z
 ---
 
 # Lemma 2.4: min I_0(j, q) = 2^{j−2q} for 2q ≤ j
@@ -19,7 +19,7 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-Setting (page 9). T(n) = (3n + 1)/2 for odd n, n/2 for even n;
+Setting (pages 7 and 9). T(n) = (3n + 1)/2 for odd n, n/2 for even n;
 I_0(j, q) is the set of integers 1 ≤ n ≤ 2^j whose vector
 (n, T(n), …, T^{(j−1)}(n)) contains exactly q odd terms.
 

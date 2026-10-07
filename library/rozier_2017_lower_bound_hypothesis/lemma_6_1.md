@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:03:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:36:37Z
 ---
 
 # Lemma 6.1: I_0(j, j−1) explicitly, with displays (35)–(36)
@@ -21,35 +21,35 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-Setting (page 21). I_0(j, q) is the set of integers 1 ≤ n ≤ 2^j with
-exactly q odd terms among n, T(n), …, T^{(j−1)}(n); the section opens:
-"we know very little about the smallest element of the set I_0(j, q) in
-all cases where log₃ 2 < q/j < 1", and treats the simplest case
-q = j − 1, for which #I_0(j, j − 1) = j.
+Setting (pages 9 and 21). I_0(j, q) is the set of integers 1 ≤ n ≤ 2^j
+with exactly q odd terms among n, T(n), …, T^{(j−1)}(n); the section
+opens: "we know very little about the smallest element of the set
+I_0(j, q) in all cases where log₃ 2 < q/j < 1", and treats the simplest
+case q = j − 1, for which #I_0(j, j − 1) = j.
 
-**Lemma 6.1** (page 21). Let j ≥ 2. Then I_0(j, j − 1) = {n_{j,k}}_{k=0}^{j−1}
-with
+**Lemma 6.1** (page 21). For j ≥ 2 the set I_0(j, j − 1) consists of the
+j integers n_{j,k}, 0 ≤ k ≤ j − 1, given by
 
     n_{j,0} = 2^j − 2   and   n_{j,k} = (2/3)^k (b_k(j − k) · 2^{j−k} − 1) − 1
 
-for 1 ≤ k ≤ j − 1, where b_k(l) = 2^{-l} mod 3^k. Moreover, the set
-I_0(j, j − 1) is bounded from below by
+for 1 ≤ k ≤ j − 1, where b_k(l) denotes 2^{-l} mod 3^k; and every element
+of I_0(j, j − 1) is at least
 
     2^{j/(1+ρ)} − 2                                                   (32)
 
 with ρ = log₂ 3.
 
-Page 22 continues: the effective bound (32) "has an exponential growth,
-but it is quite weak compared to LBH which asserts that
+Page 22 continues: the effective bound (32) grows exponentially but is
+"quite weak compared to LBH", which asserts in this case that
 
     min I_0(j, j−1) ≥ j^{-C} 2^{(1−H(1−1/j))j} ∼ e^{-1} j^{-(C+1)} 2^j.    (35)
 
-A simple calculation shows that the assumption (35) on the n_{j,k}
-integers leads to the roughly equivalent lower bound
+A simple calculation, not printed, turns the assumption (35) on the
+n_{j,k} into what the paper calls "the roughly equivalent lower bound"
 
     b_k(l) ≥ 3^k / (e · (l + k)^D)   for all k, l positive integers,   (36)
 
-where D ≈ C + 1 is a constant. To our knowledge, proving (36) is a
+with D ≈ C + 1 a constant; "To our knowledge, proving (36) is a
 non-trivial problem in number theory." The group (Z/3^kZ)* is cyclic of
 order 2·3^{k−1}, so b_k is periodic with period 2·3^{k−1} and
 b_k(2·3^{k−1}) = 1; "The inverse functions b_k^{-1} are the discrete

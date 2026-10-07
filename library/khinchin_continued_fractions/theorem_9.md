@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:42:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:21:33Z
 ---
 
 # Theorem 9: the upper error bound 1/(q_k q_{k+1})
@@ -20,8 +20,8 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-THEOREM 9 (page 9). The value alpha of the convergent infinite continued
-fraction (13) for arbitrary k >= 0 satisfies the inequality
+THEOREM 9 (page 9). If alpha is the value of the convergent infinite
+continued fraction (13), then for every k >= 0
 
     |alpha - p_k/q_k| < 1/(q_k q_{k+1}).
 
@@ -45,4 +45,5 @@ is the matching lower bound.
 this theorem. [[../wiki/theory/g0_cycles/L46_records_are_rungs/_proof|L46]] lists
 the strict decrease of |e_j| = |q_j theta - p_j| among its standard
 facts; the inspected edition prints no separately numbered statement of
-that decrease, which follows from this bound with Theorem 13.
+that decrease, which follows from this bound with Theorem 13, as the
+closing step of the proof of Theorem 17 (pages 27-28) shows.

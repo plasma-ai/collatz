@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:29:19Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:54:07Z
 ---
 
 # SATZ: the p-adic and Archimedean linear independence measure
@@ -35,7 +35,7 @@ h = h(q) = max{|r|, s}. Let α_i, i = 1, …, l, be nonzero rational
 numbers with α_i/α_j ≠ q^n for all n ∈ Z and i ≠ j. Let p be prime or
 p = ∞ and
 
-    (2)  γ := δ(p) + (log |s|_p)/(log h) < Γ = Γ(l, σ)
+    (2)  γ = δ(p) + (log |s|_p)/(log h) < Γ = Γ(l, σ)
             = (2l(σ + 1) + 1 − √(1 + 4l²(σ + 1)²)) / (2l(σ + 1)).
 
 The statement continues on page 201 (PDF page 4 of the held scan),

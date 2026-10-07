@@ -2,13 +2,13 @@
 name: khinchin_continued_fractions/theorem_19
 title: "Theorem 19: Legendre's criterion"
 desc: |
-  Theorem 19 (pages 30-31): every irreducible rational fraction a/b with
+  Theorem 19 (page 30): every irreducible rational fraction a/b with
   |alpha - a/b| < 1/(2 b^2) is a convergent of alpha -- Legendre's
   criterion, proved from Theorem 16.
 tags: []
 sources: []
 created: 2026-09-09T20:42:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:21:33Z
 ---
 
 # Theorem 19: Legendre's criterion
@@ -19,19 +19,18 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-THEOREM 18 (page 30). If a number alpha has a convergent of order k > 0,
-at least one of the following two inequalities must hold:
-|alpha - p_k/q_k| < 1/(2 q_k^2), |alpha - p_{k-1}/q_{k-1}| <
-1/(2 q_{k-1}^2).
+THEOREM 18 (page 30). Whenever alpha has a convergent of order k > 0, at
+least one of |alpha - p_k/q_k| < 1/(2 q_k^2) and
+|alpha - p_{k-1}/q_{k-1}| < 1/(2 q_{k-1}^2) holds.
 
 Khinchin calls the next theorem its converse "in a certain sense":
 
-THEOREM 19 (pages 30-31). Every irreducible rational fraction a/b that
-satisfies the inequality
+THEOREM 19 (page 30; proof to page 31). An irreducible rational fraction
+a/b with
 
     |alpha - a/b| < 1/(2 b^2)
 
-is a convergent of the number alpha.
+is necessarily a convergent of alpha.
 
 ## Proof and use
 

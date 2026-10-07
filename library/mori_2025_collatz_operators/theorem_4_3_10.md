@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:34:51Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:21:33Z
 ---
 
 # Theorem 4.3.10: irreducibility of C*(S_1, S_2) iff the conjecture
@@ -42,14 +42,10 @@ and S_1 = T_1* T_2*, S_2 = T_2*. Proposition 4.3.4: C*(S_1, S_2) =
 C*(T_1, T_2), and C*(S_1, S_2) is isomorphic to the Cuntz algebra O_2 (S_1
 and S_2 are isometries with S_1 S_1* + S_2 S_2* = I and S_1* S_2 = 0).
 
-Theorem 4.3.10 (Necessary and sufficient condition). The following are
-equivalent:
-
-(i) C*(S_1, S_2) has no non-trivial reducing subspaces;
-
-(ii) The Collatz conjecture holds.
-
-(arXiv v2, page 16.)
+Theorem 4.3.10 (Necessary and sufficient condition): C*(S_1, S_2) has no
+non-trivial reducing subspace if and only if the Collatz conjecture
+holds; the print states this as the equivalence of (i), the
+irreducibility, with (ii), the conjecture (arXiv v2, page 16).
 
 ## Proof and use
 

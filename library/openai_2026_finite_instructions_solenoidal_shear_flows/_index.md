@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T01:54:50Z
+updated: 2026-10-07T06:54:28Z
 ---
 
 # OpenAI (2026): Finite Instructions and Solenoidal Shear Flows
@@ -91,9 +91,10 @@ records [r], and a return mark, such that every destination control has a
 fixed incoming displacement and the destination control together with the
 written symbol determine the predecessor, on the whole allowed domain;
 initialized with the history frontier P at a cell r_0 ≥ 2, its n-th
-checkpoint is the original configuration after n instructions, reached
-after exactly 2(r_0 + n − h′) + 4 transitions when the next head position
-is h′, and a halting checkpoint is reached exactly when the original
+checkpoint is the original configuration after n instructions with the
+frontier at r_0 + n, the next checkpoint follows after exactly
+2(r_0 + n − h′) + 4 transitions when that original instruction moves the
+head to h′, and a halting checkpoint is reached exactly when the original
 machine halts. The record symbol [r] plays the role of Bennett's
 instruction record (page 3; line 44). Lemma 3.1 (page 5; line 104): the four
 shears Y(−λ), X(1/λ − 1), Y(1), X(λ − 1) compose to diag(λ, 1/λ), and when

@@ -47,7 +47,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-30T07:20:00Z
-updated: 2026-09-18T08:17:58Z
+updated: 2026-10-07T07:52:41Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row
@@ -62,11 +62,12 @@ and planted wrong-sign/rank controls.
 
 ## Primary transcription and seam audit
 
-The frozen Annals PDF is
+The held PDF is
 `library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf`,
-held with its provenance line on
+the authors' preprint of the Annals paper, paginated 1–33 and carrying
+no journal pagination, held with its provenance line on
 [[../library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|its library card]].
-On PDF page 2 (journal page 808), Theorem 1.1 reads:
+On its page 2 (PDF page 2), Theorem 1.1 reads:
 
 > “Suppose Γ has finite rank r. Then the number A(a₁,…,aₙ;Γ) of
 > non-degenerate solutions x∈Γ of equation (1.1) satisfies the estimate”

@@ -3,13 +3,13 @@ name: khinchin_continued_fractions/theorem_8
 title: "Theorem 8: the value lies between the even- and odd-order convergents"
 desc: |
   Theorem 8 (page 9): the value of a convergent infinite continued
-  fraction is greater than any of its even-order convergents and less than
-  any of its odd-order convergents; Theorem 4 (page 6) is the finite
+  fraction exceeds each of its even-order convergents and falls below each
+  of its odd-order convergents; Theorem 4 (page 6) is the finite
   statement behind it.
 tags: []
 sources: []
 created: 2026-09-09T20:42:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:21:33Z
 ---
 
 # Theorem 8: the value lies between the even- and odd-order convergents
@@ -21,17 +21,17 @@ updated: 2026-10-05T06:03:24Z
 ## Statement
 
 Under the standing assumption that the elements a_1, a_2, ... are
-positive (page 6), Theorem 4 (page 6) states: even-order convergents form
-an increasing and odd-order convergents a decreasing sequence; also,
-every odd-order convergent is greater than any even-order convergent.
+positive (page 6), Theorem 4 (page 6) states that the even-order
+convergents increase, that the odd-order convergents decrease, and that
+each odd-order convergent exceeds every even-order one.
 The same page notes that for a finite continued fraction alpha every
 even-order convergent is less than alpha and every odd-order convergent
 greater, except the last, which equals alpha. For infinite continued
 fractions Khinchin passes to the value alpha of a convergent fraction
 (section 3, page 8) and states:
 
-THEOREM 8 (page 9). The value of a convergent infinite continued fraction
-is greater than any of its even-order convergents and is less than any of
+THEOREM 8 (page 9). A convergent infinite continued fraction has a value
+that exceeds each of its even-order convergents and falls below each of
 its odd-order convergents.
 
 ## Proof and use
@@ -46,4 +46,5 @@ the alternation ("they alternate around alpha") to produce infinitely
 many upper convergents of log_2 3, and
 [[../wiki/theory/g0_cycles/L46_records_are_rungs/_proof|L46]] fixes from it the
 sign pattern e_j = q_j theta - p_j > 0 for even j and e_j < 0 for odd j;
-both cite the book without a theorem number.
+L5 cites chapter I with Theorems 9, 8 and 12, and L46 sections 2-4 with
+Theorems 1-2, 4, 8, 9 and 13.

@@ -2,14 +2,14 @@
 name: morse_hedlund_1940_sturmian_trajectories/theorem_3_7
 title: "Theorem 3.7: one set of n + 1 n-chains per irrational frequency"
 desc: |
-  Theorem 3.7 (page 12): two irrational Sturmian trajectories with the
-  same frequency contain the same n + 1 different n-chains for each
-  positive integer n; the chain form of "one factor set per irrational
-  angle" and of complexity n + 1.
+  Theorem 3.7 (page 12): two irrational Sturmian trajectories of the
+  same frequency share, for each positive integer n, one set of
+  n-chains with exactly n + 1 members; the chain form of "one factor set
+  per irrational angle" and of complexity n + 1.
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:21:33Z
 ---
 
 # Theorem 3.7: one set of n + 1 n-chains per irrational frequency
@@ -24,15 +24,15 @@ Setting (pages 3–12). Cell-series, n-chains, b-lengths and the
 comparison Condition C are as on page 3; the frequency α = lim b_n/n as
 in Theorem 2.2 (page 4); Sturmian series with irrational frequency are
 termed irrational (page 8). Two chains are identical if their cells
-agree in order (page 3). Lemma 3.3 (page 11): corresponding to a given
-constant α ≥ 0 the set of Sturmian chains satisfying (2.11)′ {(2.11)″}
-contains at most n + 1 different n-chains. Theorem 3.2 (page 8): the
+agree in order (page 3). Lemma 3.3 (page 11): for a fixed constant
+α ≥ 0, the Sturmian chains satisfying (2.11)′ {respectively (2.11)″}
+include at most n + 1 different n-chains. Theorem 3.2 (page 8): the
 b-lengths of an irrational Sturmian series with frequency α satisfy
 nα − 1 < b_n < nα + 1 (3.6).
 
-**Theorem 3.7** (page 12). Two irrational Sturmian trajectories with the
-same frequency contain the same n + 1 different n-chains for each
-positive integer n.
+**Theorem 3.7** (page 12). If two irrational Sturmian trajectories have
+the same frequency, then for each positive integer n they have the same
+set of n-chains, and that set has exactly n + 1 members.
 
 Printed proof, as read (page 12): since neither trajectory is periodic,
 each contains at least n + 1 different n-chains for each n (the lower

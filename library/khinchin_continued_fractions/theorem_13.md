@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:42:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:21:33Z
 ---
 
 # Theorem 13: the lower error bound 1/(q_k (q_{k+1} + q_k))
@@ -52,4 +52,5 @@ page without citing the book; that page's citation is to
 gives the strict decrease |q_{k+1} alpha - p_{k+1}| < 1/q_{k+2} <=
 1/(q_{k+1} + q_k) < |q_k alpha - p_k| that
 [[../wiki/theory/g0_cycles/L46_records_are_rungs/_proof|L46]] lists among its
-standard facts; that inference is this card's, not a printed theorem.
+standard facts; the print makes that inference only inside the proof of
+Theorem 17 (pages 27-28), not as a numbered theorem.

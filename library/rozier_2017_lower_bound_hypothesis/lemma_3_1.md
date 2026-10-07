@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:03:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:36:37Z
 ---
 
 # Lemma 3.1: LBH implies the 3x+1 conjecture
@@ -28,8 +28,8 @@ quasi-exponential function of j and "implies that the ones-ratio of any
 given trajectory always converges to 1/2 as the number of iterations
 tends to ∞".
 
-**Lemma 3.1** (page 14). LBH implies that the trajectory of any positive
-integer leads to the trivial cycle (3x + 1 problem).
+**Lemma 3.1** (page 14), quoted: "LBH implies that the trajectory of any
+positive integer leads to the trivial cycle (3x + 1 problem)."
 
 ## Proof and use
 

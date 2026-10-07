@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:47:50Z
 ---
 
 # Theorem 3.3: the structure of a skew Sturmian series
@@ -28,22 +28,25 @@ differ by at most one (Condition C, page 3), and it has the frequency
 α = lim b_n/n (Theorem 2.2, page 4). It has *cell-period* p if
 B_{i+p} = B_i for each admissible i (3.4, page 7). "Sturmian series
 which have rational frequencies but which are not periodic will be
-termed *skew*" (page 8). An n-chain of a Sturmian series T whose
-b-length is the maximum or minimum among b-lengths of n-chains of T is
-of *max* or *min type*; a cell B_r is of max or min type if the chain
-aB_r a is (page 9). By Lemma 3.1, in any skew Sturmian series T with
-frequency q/p there exists one and only one p-chain whose b-length is
-different from q; it is called the *critical chain* of T (page 9).
+termed *skew*" (page 8). An n-chain of a Sturmian series T is of *max*
+or *min type* when its b-length is the largest or the smallest among
+the b-lengths of T's n-chains; a cell B_r is of max or min type when
+the chain aB_r a is (page 9). By Lemma 3.1, a skew Sturmian series T
+with frequency q/p has exactly one p-chain whose b-length differs from
+q; the paper calls it the *critical chain* of T (page 9).
 
-**Theorem 3.3** (page 9). Let T be a skew Sturmian series with critical
-p-chain C. The beam following (preceding) the initial (final) cell of
-C has the cell-period p. The initial cell B of C is identical with the
-final cell of C while the cells immediately preceding and following C
-are identical and opposite in type to B.
+**Theorem 3.3** (page 9). Let T be a skew Sturmian series and C its
+critical p-chain. The beam that begins after the initial cell of C, and
+the beam that ends before the final cell of C, each have cell-period p.
+The initial cell B of C equals the final cell of C, and the two cells
+adjacent to C, the one just before it and the one just after it, are
+equal to each other and of the type opposite to B's.
 
 Companions read with it. Theorem 3.1 (page 7): a periodic Sturmian
 series or beam with rational frequency q/p, (q, p) = 1, has the minimum
-cell-period p. Theorem 3.2 (page 8): an irrational Sturmian series has
+cell-period p, and its b-lengths satisfy nα − 1 < b_n < nα + 1 (3.5),
+taking each integral value in that range. Theorem 3.2 (page 8): an
+irrational Sturmian series has
 b-lengths nα − 1 < b_n < nα + 1 (3.6) taking both integral values for
 each n. Theorem 6.3 (page 20): a non-periodic Sturmian beam (one-sided)
 with rational frequency admits a unique Sturmian continuation, which by

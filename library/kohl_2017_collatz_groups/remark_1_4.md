@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:08:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:08:38Z
 ---
 
 # Remark 1.4: CT_{2}(Z) is Higman's G_{2,1}, Thompson's V
@@ -57,9 +57,10 @@ on the binary tree of residue classes.
 **Read status: claims checked; relations not verified.** Remark 1.4 was
 read on the page image of page 2 and Remark 3.4 on the page image of page
 4. The argument as printed: the four generators satisfy Higman's
-defining relations, so CT_{{2}}(Z) is a quotient of G_{2,1}, and
-simplicity of G_{2,1} gives the isomorphism; the "straightforward
-calculation" and Higman's presentation were not checked here.
+defining relations and G_{2,1} is simple, whence the isomorphism (that
+CT_{{2}}(Z) is then a quotient of G_{2,1} is the unprinted step); the
+"straightforward calculation" and Higman's presentation were not
+checked here.
 
 In the corpus,
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's ambient_class_transposition_sandwich lead]]

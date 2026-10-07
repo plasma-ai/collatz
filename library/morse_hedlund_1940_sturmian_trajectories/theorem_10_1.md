@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:21:33Z
 ---
 
 # Theorem 10.1: the recurrency function R(n, α)
@@ -38,15 +38,14 @@ is irrational" (page 29); page 32 recalls γ = α(1 + α)^{−1}, writes
 γ = [d_0, d_1, d_2, ⋯] for its continued fraction and C_ν/D_ν for the
 corresponding ν-th convergent.
 
-**Theorem 10.1** (page 32). The recurrency function R(n, α) increases
-by unity when n increases from n − 1 to n except when n is a
-denominator D_ν of γ = α(1 + α)^{−1}. For these exceptional values of
-n,
+**Theorem 10.1** (page 32). As n passes from n − 1 to n, the recurrency
+function R(n, α) grows by exactly one unless n is a denominator D_ν of
+γ = α(1 + α)^{−1}; at those exceptional values of n,
 
     R(D_ν, α) = D_{ν+1} + 2D_ν − 1        (ν ≥ 0)              (10.13)
 
-starting with D_1 when D_0 = D_1. R(n, α) is thereby uniquely
-determined for all positive integers n.
+the relation beginning at D_1 when D_0 = D_1. These two rules fix
+R(n, α) for every positive integer n.
 
 Displays of the proof (page 32): according to (8.6) and (9.1),
 
@@ -76,14 +75,14 @@ layer; the case is not part of the theorem).
 
 ## Proof and use
 
-**Read status: claims checked; proof not read.** The statement, the
-displays (10.13)–(10.16) and (11.1)–(11.3) and the standing hypothesis
-of § 10 were read on the page images of pages 29 (text layer), 32 and
-33 of the held archive.org copy. The proof rests on § 8's derivation
-(8.6), Theorem 9.1's formula (9.1) through the ergodic function
-E(ε, α) and the shortest-interval function l(n, α) of the rotation by
-β = 1/α, and Lemmas 10.0–10.3 (pages 26–32), none of which is verified
-here.
+**Read status: claims checked; proof not read.** The statement and the
+displays (10.13)–(10.16) and (11.1)–(11.3) were read on the page images
+of pages 32 and 33 of the held archive.org copy, and the standing
+hypothesis of § 10 on the text layer of page 29. The proof rests on
+§ 8's derivation (8.6) (page 26), Theorem 9.1's formula (9.1) (page 27)
+through the ergodic function E(ε, α) and the shortest-interval function
+l(n, α) of the rotation by β = 1/α, and Lemmas 10.0–10.3 (pages
+29–32), none of which is verified here.
 
 Bookkeeping for the corpus's notation: the paper's frequency α counts
 b's per cell (α ∈ (0, ∞)), and γ = α/(1 + α) is the density of b in the

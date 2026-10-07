@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:03:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:36:37Z
 ---
 
 # Lemma 2.5: the product formula for T^{(j)}(n)/n
@@ -19,16 +19,15 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-Setting (pages 8–9). T(n) = (3n + 1)/2 for odd n, n/2 for even n;
+Setting (pages 7–9). T(n) = (3n + 1)/2 for odd n, n/2 for even n;
 I(j, q) is the set of positive integers n whose vector
 (n, T(n), …, T^{(j−1)}(n)) contains exactly q odd terms (no bound on n).
 
-**Lemma 2.5** (page 11). Let 1 ≤ q ≤ j and n ∈ I(j, q). Then
+**Lemma 2.5** (page 11). For 1 ≤ q ≤ j and every n ∈ I(j, q),
 
     T^{(j)}(n) / n = 2^{-j} ∏_{k=0}^{q−1} (3 + m_k^{-1})              (11)
 
-where m_0, …, m_{q−1} are the odd terms in the sequence
-(T^{(k)}(n))_{k=0}^{j−1}.
+with m_0, …, m_{q−1} the q odd terms among T^{(0)}(n), …, T^{(j−1)}(n).
 
 The paper introduces it as "a generalization of a formula by Eliahou [4]
 regarding all cycles of the T function" (page 11).

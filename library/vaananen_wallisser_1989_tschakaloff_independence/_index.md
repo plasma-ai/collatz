@@ -11,7 +11,7 @@ license:
   vaananen_wallisser_1989_tschakaloff_independence.pdf: reserved
   vaananen_wallisser_1989_tschakaloff_independence_preview.pdf: reserved
 created: 2026-09-09T15:29:19Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:54:07Z
 ---
 
 # Väänänen–Wallisser (1989): Skolem's theorem for theta series
@@ -53,7 +53,7 @@ centre's cover sheet (the work's record and its terms of use: access for
 noncommercial educational, research and private purposes, publication
 and reproduction reserved to the library's written permission) and pages
 2–15 carry the printed pages 199–212, one per PDF page, as page images
-with no text layer; page 212 prints "(Eingegangen am 24. April 1989)".
+with no text layer; page 212 prints "(Eingegangen am 24.April [sic] 1989)".
 Held as
 [vaananen_wallisser_1989_tschakaloff_independence.pdf](vaananen_wallisser_1989_tschakaloff_independence.pdf):
 922,554 bytes. The
@@ -94,7 +94,7 @@ begins on page 200: l, σ nonnegative integers; q = r/s ∈ Q with
 nonzero rationals with α_i/α_j ≠ q^n for all n ∈ Z and i ≠ j; p prime
 or p = ∞; and condition (2),
 
-    γ := δ(p) + (log |s|_p)/(log h) < Γ = Γ(l, σ)
+    γ = δ(p) + (log |s|_p)/(log h) < Γ = Γ(l, σ)
        = (2l(σ + 1) + 1 − √(1 + 4l²(σ + 1)²)) / (2l(σ + 1)).
 
 Its conclusion and the definition of δ(p) follow on page 201 (PDF page

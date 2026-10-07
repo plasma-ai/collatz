@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T07:52:41Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/schreier_spectral_measure
@@ -91,10 +91,15 @@ checked; the (2,3) Cuntz-Li form V_± on l^2(Z) is the corpus's
 construction, not in the paper), and
 [[research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|mori_reducing_subspaces]]
 holds the range shift e_n -> e_{3n+1} that is the D1 sign-site -- and
-the reducing-subspace lattice of that concrete representation is the
-orbit partition. Decorating each reducing subspace with the spectral
-measure of M restricted to it is therefore a candidate for the D1-D3
-bridge cell
+each orbit-class span is a reducing subspace of that concrete
+representation, which is as far as
+[[../library/mori_2025_collatz_operators/lemma_4_2_2|Mori's Lemma 4.2.2]]
+reaches: as printed, for the Collatz map on l^2(N), it identifies
+each basis vector's cyclic subspace with the span of its orbit class.
+The stronger reading that the whole reducing-subspace lattice is the
+orbit partition is the corpus's, not the paper's. Decorating each
+class span with the spectral measure of M restricted to it is
+therefore a candidate for the D1-D3 bridge cell
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction/_index|the
 one-object reduction]] describes as "an orbit-partition enrichment that
 outruns the component-partition exclusion": spectral where the

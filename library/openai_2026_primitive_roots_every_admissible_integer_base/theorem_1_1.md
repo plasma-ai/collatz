@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-06T00:00:00Z
+updated: 2026-10-07T06:56:10Z
 ---
 
 # Theorem 1.1: primes with a prescribed primitive root in every large dyadic interval
@@ -40,15 +40,15 @@ below the x/log x scale of Artin's conjectured asymptotic: the theorem
 asserts infinitude with this lower bound and claims no density among the
 primes.
 
-The base 2. The paper states (page 8) that for a = 2 the constants and the
-threshold are absolute: the construction can take (M, c, u) = (8, 4, 5) in
+The base 2. The paper states (page 8) that for a = 2 the constants are
+absolute: the construction can take (M, c, u) = (8, 4, 5) in
 Proposition 2.1, so the counted primes are p = 5 (mod 8) with p - 1 = 4rQ,
 Q > x^{0.9} prime and every prime divisor of r in
 (exp((log x)^{0.1}), exp((log x)^{0.3})), and the residue class gives
-(2|p) = -1 directly; Proposition 2.2 for a = 2 allows every prime q >= 5
-with absolute constants. "Absolute" means independent of every parameter,
-not that a number is written down: the corpus has no numerical c_2 or x_2
-from this source.
+(2|p) = -1 directly; Proposition 2.2 for a = 2 (page 6) allows every prime
+q >= 5 with absolute constants and an absolute threshold for x. "Absolute"
+means independent of every parameter, not that a number is written down:
+the corpus has no numerical c_2 or x_2 from this source.
 
 ## Proof and role
 

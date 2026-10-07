@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:03:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:36:37Z
 ---
 
 # Hypothesis 2.3: the Lower Bound Hypothesis, with Hypothesis 2.2
@@ -21,7 +21,7 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-Setting (pages 8–9). T(n) = (3n + 1)/2 for odd n, n/2 for even n; for
+Setting (pages 7–10). T(n) = (3n + 1)/2 for odd n, n/2 for even n; for
 j ≥ 1 and 0 ≤ q ≤ j, I(j, q) is the set of positive integers n whose
 parity vector V_j(n) = (n, T(n), …, T^{(j−1)}(n)) mod 2 has exactly q
 ones, and I_0(j, q) = I(j, q) ∩ {1, 2, …, 2^j}, so that I(j, q) is the
@@ -31,37 +31,38 @@ entropy function H(x) = −x log₂ x − (1 − x) log₂(1 − x), and r = q/j
 the ones-ratio, extended here to all finite sequences of iterations
 whatever the last term.
 
-**Hypothesis 2.2** (pages 9–10). For each j ≥ 1 and 0 ≤ q ≤ j, let
-I_0(j, q) be the set of integers n with 1 ≤ n ≤ 2^j such that the vector
-(n, T(n), T(T(n)), …, T^{(j−1)}(n)) contains exactly q odd terms. Then
-there is a real constant C ≥ 0 such that, for all j ≥ 2 and all
-0 ≤ q ≤ j, the set I_0(j, q) is bounded from below by
+**Hypothesis 2.2**, quoted as posed (pages 9–10): "For each j ≥ 1 and
+0 ≤ q ≤ j, let I_0(j, q) be the set of integers n with 1 ≤ n ≤ 2^j such
+that the vector (n, T(n), T(T(n)), …, T^{(j−1)}(n)) contains exactly q
+odd terms. Then there is a real constant C ≥ 0 such that, for all j ≥ 2
+and all 0 ≤ q ≤ j, the set I_0(j, q) is bounded from below by
 
     j^{-C} · 2^{(1−H(r))j}                                            (7)
 
-where r = q/j is called the "ones-ratio".
+where r = q/j is called the 'ones-ratio' and H is the binary entropy
+function H(x) = −x log₂(x) − (1 − x) log₂(1 − x)."
 
-**Hypothesis 2.3 (Lower Bound Hypothesis – LBH)** (page 10). There is a
-real constant C ≥ 0 such that for all positive integers j and n not both
-equal to 1, we have
+**Hypothesis 2.3 (Lower Bound Hypothesis – LBH)**, quoted as posed (page
+10): "There is a real constant C ≥ 0 such that for all positive integers
+j and n not both equal to 1, we have
 
     n ≥ j^{-C} · 2^{(1−H(q/j))j},                                     (9)
 
 where q is the number of odd integers in the vector
-(n, T(n), …, T^{(j−1)}(n)).
+(n, T(n), …, T^{(j−1)}(n))."
 
 The paper states that the two hypotheses are equivalent with the same
 constant C and refers to both as LBH (page 10). Sharpness remarks (page
-10): C near 0 suffices at r = 0 and r = 1 (I_0(j, 0) = {2^j},
-I_0(j, j) = {2^j − 1}); C = 0 is sharp at r = 1/2 since 1 ∈ I_0(2q, q);
-LBH holds for every C ≥ 0 when r ≤ 1/2 by Lemma 2.4 and H(x) ≥ 2x. The
-numerics of Section 2.3 (pages 13–14) show LBH with C = 0 for n ≤ 10^9
-in all cases where j ≠ q, except the integers of Table 1, and force
-C ≥ 0.980916600… (display (19)) if LBH holds; the omitted case j = q
-(n ≡ −1 mod 2^j, j > 1) has c(2^j − 1) ≥ −log(1 − 2^{-j})/log j (display
-(20)), at most log(4/3)/log 2 = 0.415… at j = 2; Section 6.2 (page 22)
-finds no larger value and supports "the idea that LBH may hold with C
-near 1".
+10): the bound is sharp with C near 0 at r = 0 and r = 1 (I_0(j, 0) =
+{2^j}, I_0(j, j) = {2^j − 1}) and with C = 0 at r = 1/2, since
+1 ∈ I_0(2q, q); LBH holds for every C ≥ 0 when r ≤ 1/2 by Lemma 2.4 and
+H(x) ≥ 2x. The numerics of Section 2.3 (pages 13–14) show LBH with C = 0
+for n ≤ 10^9 in all cases where j ≠ q, except the integers of Table 1,
+and force C ≥ 0.980916600… (display (19)) if LBH holds; the omitted case
+j = q (n ≡ −1 mod 2^j, j > 1) has c(2^j − 1) ≥ −log(1 − 2^{-j})/log j
+(display (20)), a lower bound whose highest value, log(4/3)/log 2 =
+0.415…, is reached at j = 2; Section 6.2 (page 22) finds no larger value
+and supports "the idea that LBH may hold with C near 1".
 
 ## Proof and use
 

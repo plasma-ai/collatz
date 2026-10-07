@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:29:51Z
-updated: 2026-07-23T22:29:51Z
+updated: 2026-10-07T07:52:28Z
 ---
 
 # Proof of L235 (Theorem BA repaired pin)
@@ -122,7 +122,9 @@ have opposite signs, hence a r_n and b r_{n+1} have EQUAL signs, so
 (Khinchin, *Continued Fractions*,
 [[../library/khinchin_continued_fractions/theorem_17|Theorem 17]] is the
 textbook statement for 1 <= q <= q_n; the range q_n < q < q_{n+1} follows
-from his Theorem 16, and the proof is included so this page stands alone.)
+from his Theorem 16 together with the strict decrease of |q_k alpha - p_k|
+in k, which the book derives only while proving Theorem 17 (pages 27-28),
+and the proof is included so this page stands alone.)
 
 ## 4. External inputs (literature pins)
 

@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T00:41:07Z
+updated: 2026-10-07T06:54:40Z
 ---
 
 # OpenAI (2026): The entropy-rate dimension formula for self-similar measures on the line
@@ -82,10 +82,11 @@ survey, and the 2016 Varjú survey it does hold is not cited by the paper.
 Section 6 (pages 19–20) derives the no-overlap specializations: without
 exact overlaps H(G_n) = nH(p), so dim_H μ = min{1, H(p)/χ} (Corollary 6.2);
 the attractor K_Φ has dim_H K_Φ = min{1, s_*} with Σ_i |r_i|^{s_*} = 1
-(Corollary 6.3); for a common ratio λ, dim_H μ = min{1, H(p)/log(1/λ)}
-(Corollary 6.4), in particular for the three maps λx, λx + 1, λx + t
-(Corollary 6.5). Lemma 6.1 (page 19) reduces an exact overlap between words
-of different lengths to one between words of equal length.
+(Corollary 6.3); for m ≥ 2 maps with a common ratio 0 < λ < 1,
+dim_H μ = min{1, H(p)/log(1/λ)} (Corollary 6.4), in particular for the
+three maps λx, λx + 1, λx + t (Corollary 6.5). Lemma 6.1 (page 19) reduces
+an exact overlap between words of different lengths to one between words of
+equal length.
 
 Proof architecture and non-claims (pages 3–4, Sections 2–5, page 20). The
 upper bound d ≤ min{1, h/χ} is a covering argument (display (1.3), page 4).

@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:54:28Z
 ---
 
 # hercher_2023_no_mcycles_91
@@ -33,12 +33,22 @@ retrieval date was not recorded. Held as
 
 Christian Hercher, *There are no Collatz m-cycles with m <= 91*,
 arXiv:2201.00406v3 (2023; published J. Integer Seq. 26 (2023),
-Article 23.3.5; 22 pp.). Works with the shortcut map T -- the map
-convention is pinned from this primary text. Extends the
-Simons-de Weger ladder from m <= 75 to m <= 91: sharpened
-continued-fraction and linear-form estimates for the cycle equation's
-2^K - 3^L quantities plus large-scale computation exclude every
-m-cycle with at most 91 local minima. The most-consumed source of the
+Article 23.3.5; 22 pp.). Works with the shortcut map, written C in
+Definition 1 (page 1; the corpus's T, while the print's T(n_i) of
+Definition 6 is a sum of reciprocals) -- the map convention is pinned
+from this primary text. Extends the ladder from Simons-de Weger's
+m <= 75 and Hercher's 2018 m <= 76 (page 3) to m <= 91: with K the
+number of odd and L the number of even members of an m-cycle, upper
+bounds on the reciprocal sums T(n_i) (Section 2) give
+delta < (K+L)/K < delta + epsilon for delta = log(3)/log(2) (Theorem
+16, Corollary 17, Theorem 21), the continued-fraction Lemma 22 turns
+each such window into a lower bound on K, and iterating this seven
+times in the proof of Theorem 23 (page 15) pushes K past Simons-de
+Weger's upper bound K < 1.4784 m delta^m < 2.2 * 10^20 (page 16),
+excluding every m-cycle with at most 91 local minima; the print says
+these computations ran in a Sagemath worksheet in a few minutes (pages
+3-4), the five-week C++ computation belonging to Corollary 29 (page
+21). The most-consumed source of the
 g0 area -- [[../wiki/theory/g0_cycles/L183_hercher_thm21_repair/_index|L183's
 in-tree Theorem 21 repair]],
 [[../wiki/theory/g0_cycles/L119_hercher_ladder_stall/_index|L119's stall
@@ -59,4 +69,4 @@ published at this card's claims-checked standing by
 family exclusion]], for its actual-hit branch at m <= 91 only; the m >= 92
 branch there uses none of this source.
 
-Read status: claims checked — Theorem 21 read at proof level against both the arXiv v3 and the JIS version of record (its printed proof found broken at the window-minima step and repaired as Theorem 21' on L183, whose evidence re-runs the seven printed calibration rounds exactly), its inventory [H] Lemma 8, Lemma 20, Remark 7, Theorem 14, Theorem 16 and Lemma 22 each re-read at proof level there (Lemma 22 re-implemented in L183's evidence), and Definition 4, Corollary 19, Theorem 23, Corollary 24 Table 1, Corollary 29 and Remark 31 read against both texts on L4's proof page with the load-bearing constants cross-checked by two independent extractions; the computational corollaries (19, 24, 29) are consumed as printed statements with their C++ proofs unverified (the Corollary 29 program is recorded defective as a certifier), so the card stops short of proof verified.
+Read status: claims checked — Theorem 21 read at proof level against both the arXiv v3 and the JIS version of record (its printed proof found broken at the window-minima step and repaired as Theorem 21' on L183, whose evidence re-runs the seven printed calibration rounds exactly), its inventory [H] Lemma 8, Lemma 20, Remark 7, Theorem 14, Theorem 16 and Lemma 22 each re-read at proof level there (Lemma 22 re-implemented in L183's evidence), and Definition 4, Corollary 19, Theorem 23, Corollary 24 Table 1, Corollary 29 and Remark 31 read against both texts on L4's proof page with the load-bearing constants cross-checked by two independent extractions; the computational corollaries (19, 24, 29) are consumed as printed statements with their computer proofs unverified (C++ programs for Corollaries 19 and 29, a Sagemath worksheet resting on Theorem 21, Corollary 19 and the cited m-independent bound for Corollary 24; the Corollary 29 program is recorded defective as a certifier), so the card stops short of proof verified.

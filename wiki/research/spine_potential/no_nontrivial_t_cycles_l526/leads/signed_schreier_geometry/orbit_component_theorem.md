@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-26T09:23:52Z
+updated: 2026-10-07T07:51:08Z
 ---
 
 # Signed Schreier geometry: the orbit/component correspondence
@@ -20,9 +20,10 @@ updated: 2026-07-26T09:23:52Z
 
 Notation: T(n) = n/2 for even n, (3n + 1)/2 for odd n, on all of Z.
 The undirected T-graph joins n to T(n). G_T = <a, b, c> with
-a = tau_{0(2),1(2)}, b = tau_{1(2),2(4)}, c = tau_{1(4),2(6)}, where
-tau_{r1(m1),r2(m2)} interchanges r1 + k m1 with r2 + k m2 and fixes
-everything else. Kohl's maps (from the proof of
+a = tau_{0(2),1(2)}, b = tau_{1(2),2(4)}, c = tau_{1(4),2(6)}, where,
+for disjoint residue classes r1(m1) and r2(m2), tau_{r1(m1),r2(m2)}
+interchanges r1 + k m1 with r2 + k m2 and fixes everything else.
+Kohl's maps (from the proof of
 [[../library/kohl_2017_collatz_groups/proposition_2_2|Proposition 2.2]],
 carded with the statement and its displayed maps checked against the
 author's preprint, proof not verified; the print's s is the two-case

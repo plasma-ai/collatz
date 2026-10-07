@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:23:06Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:36:37Z
 ---
 
 # Lemma 2.6 (Yu): the explicit p-adic linear-forms bound
@@ -77,9 +77,12 @@ less the same constants. This result will be easier to apply if d ≥ 1."
 In the tract's bibliography Yu [1987] is the Bonn report MPI/87-20
 "Linear forms in the p-adic logarithms" (to appear in Acta Arith.) and
 Yu [1989] is "Linear forms in p-adic logarithms, to appear". The height
-h is the absolute logarithmic height of Section 2.1 (page 24). B' is
-defined among the parameters but does not occur in the bound, as
-printed.
+h is the absolute logarithmic height of Section 2.1 (page 24). B_n and
+B' are defined among the parameters but do not occur in the bound, as
+printed. The print types the last summand of the bound inline as
+f_𝔭·(log p)/8·n; Section 6.2 (page 116) specializes the same summand to
+the built fraction (log p_s)/(8·t) with n = t and d = f_𝔭 = 1, which
+fixes the grouping as (log p)/(8n), the reading used above.
 
 ## Proof and use
 

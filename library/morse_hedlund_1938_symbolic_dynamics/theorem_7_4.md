@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:44:30Z
 ---
 
 # Theorem 7.4: non-periodic trajectories have P(n) ≥ n + μ − 1
@@ -21,14 +21,15 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-Setting (§ 2, page 817; § 6, page 825). A *trajectory* is the class of
+Setting (§ 2, page 817; § 6, pages 824–825). A *trajectory* is the class of
 shifts of a two-sided indexed sequence ⋯a_{−1}a_0a_1⋯ (2.1) over a
 finite set of μ > 1 generating symbols; an *n-block* is a finite
 subsequence a_{r+1}⋯a_{r+n} (2.3) up to shift. For a trajectory t,
 P(n) = P_t(n) is the number of different n-blocks of t, its n-th
-*permutation number*. A trajectory has the *period* ω if the indexed
-representation satisfies a_i = a_{i+ω} for all i (the relation (7.4)
-proved on page 829); *periodic* means having a period.
+*permutation number*. A trajectory has the *period* r if an indexed
+representation satisfies a_{n+r} = a_n for n = 0, ±1, ±2, ⋯ (§ 6,
+page 824); *periodic* means having a period. The proof of Theorem 7.3
+establishes this relation for its period ω as (7.4) on page 829.
 
 Lemma 7.1 (page 828). If P(n) is the number of different n-blocks in a
 trajectory t, P(n + 1) ≥ P(n).
@@ -53,24 +54,28 @@ for all values n for which P(n) < ω.
 
     P(n) ≥ n + μ − 1.
 
-Companions on page 830: Lemma 7.3 and Theorem 7.5, a non-periodic
+Companions on page 830: Lemma 7.3, a recurrent trajectory with no
+period less than ω has R(n) ≥ P(n) + n ≥ 2n + μ − 1 (7.6) for each n
+with P(n) < ω (μ as in Lemma 7.2); Theorem 7.5, a non-periodic
 recurrent trajectory involving μ generating symbols has
 R(n) ≥ P(n) + n ≥ 2n + μ − 1 (7.8); Theorem 7.6, a trajectory involving
 μ generating symbols with a minimum period ω has R(n) ≤ n + ω − 1
-(7.9), n = 1, 2, ⋯.
+(7.9), n = 1, 2, ⋯, the first clause of a statement that continues on
+page 831 with (7.10) and (7.11), not extracted here.
 
 ## Proof and use
 
 **Read status: claims checked; proof read for its shape, not
-verified.** Pages 817, 827, 828, 829 and 830 were read on the page
-images of the held archive.org copy. The printed proof of Theorem 7.3
+verified.** Pages 817, 824 and 827–831 were read on the page images
+of the held archive.org copy. The printed proof of Theorem 7.3
 (page 829) argues that, with just P(m) dissimilar m-blocks, the symbol
-following a copy of an m-block B_i is always the same, and "similarly
-the elements immediately preceding copies of B_i must always be the
-same"; a similarity relation [i + 1, i + m] ∼ [i + 1 + ω, i + m + ω]
+following a copy of an m-block B_i is always the same ("Similarly the
+elements immediately preceding copies of B_i must always be the
+same"); a similarity relation [i + 1, i + m] ∼ [i + 1 + ω, i + m + ω]
 with 0 < ω ≤ P(m) then propagates in both directions to a_{i+r} =
-a_{i+r+ω} for all r (7.4). Lemma 7.2 is induction on the Corollary from
-P(1) = μ, and Theorem 7.4 is its unrestricted case. Nothing here
+a_{i+r+ω} for all r (7.4). Lemma 7.2 is induction from n = 1, where
+(7.5) is called clear, on Theorem 7.3's consequence P(m + 1) > P(m)
+while P(m) < ω, and Theorem 7.4 is its unrestricted case. Nothing here
 verifies these arguments.
 
 Use. At μ = 2 the theorem is the corpus's "Morse–Hedlund gives
@@ -92,7 +97,8 @@ inequality to one-sided streams and read its failure as "eventually
 periodic": that one-sided form (a one-sided word with P(n) ≤ n for
 some n is eventually periodic, so a word that is not eventually
 periodic has P(n) ≥ n + 1) is Theorem 1.3.13 of Lothaire's chapter 1
-and Coven–Hedlund's, neither held here, not a statement of this paper.
-"Involving μ generating symbols" means that μ symbols actually occur
-(P(1) = μ in the proof of Lemma 7.2), so the binary bound n + 1 needs
-both letters to occur.
+(held, unread, on its own card) and Coven–Hedlund's (not held), not a
+statement of this paper. "Involving μ generating symbols" means that
+μ symbols actually occur (the proof of Lemma 7.2 takes (7.5) at n = 1,
+P(1) ≥ μ, as clear), so the binary bound n + 1 needs both letters to
+occur.

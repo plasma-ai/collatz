@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:56:10Z
 ---
 
 # Morse–Hedlund (1938): Symbolic dynamics
@@ -72,7 +72,7 @@ derivation methods (§ 9), and transitive rays (§§ 11–12).
 
 § 2 (page 817). A finite set of μ > 1 distinct *generating symbols*;
 indexed sequences (I-sequences) of the forms (2.1) ⋯a_{−1}a_0a_1⋯
-(*I-trajectories*, two-sided), (2.2)′ a_r a_{r+1}a_{r+2}⋯ and (2.2)″
+(*I-trajectories*, two-sided), (2.2′) a_r a_{r+1}a_{r+2}⋯ and (2.2″)
 ⋯a_{m−2}a_{m−1}a_m (*I-rays*, one-sided) and (2.3)
 a_{r+1}a_{r+2}⋯a_{r+n} (*I-blocks* of length n, *n-blocks*). Two
 I-sequences are identical if their index ranges and values agree, and
@@ -106,17 +106,21 @@ for the number P(n) of different n-blocks of a trajectory. Theorem 7.3
 (page 828): a trajectory t for which P(m + 1) = P(m) for some m has a
 period ω ≤ P(m); Corollary (page 829): for a non-periodic trajectory
 P(m + 1) > P(m) for each m > 0, and this is best possible since
-trajectories with P(n + 1) = P(n) + 1 exist ("an example of a recurrent
+trajectories with P(n + 1) = P(n) + 1 exist ("An example of a recurrent
 trajectory for which P(n + 1) = P(n) + 1 for each n > 0 will be given
 in a later paper" — the Sturmian trajectories of the 1940 sequel).
 Lemma 7.2: a trajectory involving μ generating symbols with no period
 less than ω has P(n) ≥ n + μ − 1 (7.5) for all n with P(n) < ω.
 [[morse_hedlund_1938_symbolic_dynamics/theorem_7_4|Theorem 7.4]]
 (page 830): a non-periodic trajectory involving μ generating symbols
-has P(n) ≥ n + μ − 1. Lemma 7.3 and Theorem 7.5: a non-periodic
-recurrent trajectory involving μ generating symbols has
-R(n) ≥ P(n) + n ≥ 2n + μ − 1 (7.8). Theorem 7.6: a trajectory involving
-μ generating symbols with minimum period ω has R(n) ≤ n + ω − 1 (7.9).
+has P(n) ≥ n + μ − 1. Lemma 7.3 (page 830): a recurrent trajectory
+with no period less than ω has R(n) ≥ P(n) + n ≥ 2n + μ − 1 (7.6) for
+each n with P(n) < ω (μ as in Lemma 7.2); Theorem 7.5 (page 830): a
+non-periodic recurrent trajectory involving μ generating symbols has
+R(n) ≥ P(n) + n ≥ 2n + μ − 1 (7.8). Theorem 7.6 (pages 830–831): a
+trajectory involving μ generating symbols with a minimum period ω has
+R(n) ≤ n + ω − 1 (7.9) for n = 1, 2, ⋯; its further clauses (7.10) and
+(7.11), on the largest m with P(m) < ω, are not extracted.
 §§ 8–14 (pages 832–864: § 8 the Morse recurrent trajectory and its
 recurrency function, § 9 the derivation of recurrent trajectories, § 10
 deferred recurrence, §§ 11–12 transitive rays, their ergodic functions
@@ -155,7 +159,7 @@ chapter 1, cited and held, unread, on
 **Read status: claims checked.** The definitions of § 2 (page 817), the
 recurrency function, Theorems 7.1–7.3, Lemma 7.1 and the Corollary
 (pages 827–829), Lemma 7.2 and Theorems 7.4–7.6 with Lemma 7.3 (pages
-829–830) were read clause by clause on the page images; page 815 was
+829–831) were read clause by clause on the page images; page 815 was
 read on the image and pages 816 and 825 (the introduction's summary and
 the permutation number) on the text layer only. No proof is verified.
 

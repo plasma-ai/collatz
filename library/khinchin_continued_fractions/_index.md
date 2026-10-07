@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:42:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:54:03Z
 ---
 
 # Khinchin (1964): Continued Fractions
@@ -33,10 +33,10 @@ under the convention excluding a last element equal to 1.
 
 [[khinchin_continued_fractions/theorem_17|theorem_17]]: Theorem 17 (page 26): every convergent is a best approximation of the
 second kind (page 24: c/d != a/b and 0 < d <= b imply |d alpha - c| >
-|b alpha - a|), the sole exception being alpha = a_0 + 1/2 with
-p_0/q_0 = a_0/1; Theorem 16 (page 24) is its converse.
+|b alpha - a|), with one trivial exception, p_0/q_0 = a_0/1 when
+alpha = a_0 + 1/2; Theorem 16 (page 24) is its converse.
 
-[[khinchin_continued_fractions/theorem_19|theorem_19]]: Theorem 19 (pages 30-31): every irreducible rational fraction a/b with
+[[khinchin_continued_fractions/theorem_19|theorem_19]]: Theorem 19 (page 30): every irreducible rational fraction a/b with
 |alpha - a/b| < 1/(2 b^2) is a convergent of alpha -- Legendre's
 criterion, proved from Theorem 16.
 
@@ -45,8 +45,8 @@ with the order -1 convergent p_{-1} = 1, q_{-1} = 0 of the remark on
 page 5; the recursion (7) of Theorem 1 is its input.
 
 [[khinchin_continued_fractions/theorem_8|theorem_8]]: Theorem 8 (page 9): the value of a convergent infinite continued
-fraction is greater than any of its even-order convergents and less than
-any of its odd-order convergents; Theorem 4 (page 6) is the finite
+fraction exceeds each of its even-order convergents and falls below each
+of its odd-order convergents; Theorem 4 (page 6) is the finite
 statement behind it.
 
 [[khinchin_continued_fractions/theorem_9|theorem_9]]: Theorem 9 (page 9): the value alpha of a convergent infinite continued
@@ -95,7 +95,8 @@ is the 1964 Chicago edition's.
 Chapter I develops the formal apparatus for finite and infinite continued
 fractions [a_0; a_1, a_2, ...] with convergents p_k/q_k: the recursion
 p_k = a_k p_{k-1} + p_{k-2}, q_k = a_k q_{k-1} + q_{k-2} (Theorem 1, (7),
-page 4, valid for k >= 1 with p_{-1} = 1, q_{-1} = 0), the determinant
+page 4, for k >= 2, and for k = 1 once the remark on page 5 sets
+p_{-1} = 1, q_{-1} = 0), the determinant
 identity [[khinchin_continued_fractions/theorem_2|Theorem 2]]
 (page 5) with its corollary p_{k-1}/q_{k-1} - p_k/q_k =
 (-1)^k/(q_k q_{k-1}) (9), the alternation of even- and odd-order
@@ -116,13 +117,15 @@ bound [[khinchin_continued_fractions/theorem_13|Theorem 13]]
 best approximations: best approximations of the first kind are
 convergents or intermediate fractions (Theorem 15, page 22), best
 approximations of the second kind (defined on page 24) are convergents
-(Theorem 16, page 24), and every convergent is one
+(Theorem 16, page 24), and every convergent is one, with a single
+trivial exception
 ([[khinchin_continued_fractions/theorem_17|Theorem 17]], page 26);
 section 7 gives the order of approximation, Theorem 18 (page 30: one of
 two consecutive convergents satisfies |alpha - p/q| < 1/(2 q^2)),
 Legendre's criterion
-[[khinchin_continued_fractions/theorem_19|Theorem 19]] (pages
-30-31) and the 1/(sqrt(5) q^2) theorem (Theorem 20, page 31); sections
+[[khinchin_continued_fractions/theorem_19|Theorem 19]] (page 30,
+proof to page 31) and the 1/(sqrt(5) q^2) theorem (Theorem 20, page 31);
+sections
 8-10 (general approximation theorems, algebraic irrationals, quadratic
 irrationals and periodicity) and Chapter III (the elements as functions
 of the number, Gauss's problem and Kuz'min's theorem, average values)
@@ -137,23 +140,26 @@ applies Legendre's criterion as "Khinchin, Continued Fractions, Theorem
 "ch. I" for |q_j alpha - p_j| < 1/q_{j+1}, the alternation around alpha
 and q_j -> infinity: Theorems 9, 8 and 12 (pages 9 and 13).
 [[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_proof|L75's part (iv)]] cites
-"ch. I" for p_j q_{j-1} - p_{j-1} q_j = (-1)^{j-1}: Theorem 2 with its
-two terms exchanged.
+Theorem 2 for p_j q_{j-1} - p_{j-1} q_j = (-1)^{j-1}: the printed (8)
+with its two terms exchanged.
 [[../wiki/theory/g0_cycles/L46_records_are_rungs/_proof|L46's conventions]] cite
-"sec. 4-6" for the sign pattern of e_j = q_j theta - p_j, the strict
-decrease of |e_j|, the recurrence e_{j+1} = a_{j+1} e_j + e_{j-1} and the
-unimodular basis matrix; in the inspected edition the sign pattern is
-Theorems 4 and 8 (sections 2-3), the recurrence is Theorem 1's (7) and
-the unimodularity is Theorem 2 (section 2), the strict decrease is not a
-separately numbered statement of sections 1-7 (Theorems 9 and 13 bound
-|e_j| above by 1/q_{j+1} and below by 1/(q_{j+1} + q_j)), and section 6
-contains none of these facts.
+"sections 2-4" with Theorems 1-2, 4, 8, 9 and 13 for the sign pattern of
+e_j = q_j theta - p_j, the strict decrease of |e_j|, the recurrence
+e_{j+1} = a_{j+1} e_j + e_{j-1} and the unimodular basis matrix; in the
+inspected edition the sign pattern is Theorems 4 and 8 (sections 2-3),
+the recurrence is Theorem 1's (7) and the unimodularity is Theorem 2
+(section 2), and the strict decrease is not a separately numbered
+statement: Theorems 9 and 13 bound |e_j| above by 1/q_{j+1} and below
+by 1/(q_{j+1} + q_j), and the print draws the decrease from these two
+bounds only inside the proof of Theorem 17 (section 6, pages 27-28).
 [[../wiki/theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_proof|L235's
 Theorem BA]] (|q alpha - p| >= |q_n alpha - p_n| for 1 <= q < q_{n+1}),
-proved on the page, adds that "Theorem 17 is the textbook statement"; the
-printed Theorem 17 covers 0 < d <= q_n with strict inequality and the
-trivial exception alpha = a_0 + 1/2, and the range q_n < q < q_{n+1} is
-not part of its statement. On the research side
+proved on the page, adds that Theorem 17 "is the textbook statement for
+1 <= q <= q_n" and that the range q_n < q < q_{n+1} "follows from his
+Theorem 16"; the printed Theorem 17 covers 0 < d <= q_n with strict
+inequality and the trivial exception alpha = a_0 + 1/2, and the range
+q_n < q < q_{n+1} is indeed not part of its statement. On the research
+side
 [[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
 quotes Borda's divisibility form of Legendre's theorem with "Khinchin,
 Continued Fractions, p. 30", the page on which Theorem 19 begins, and
@@ -175,10 +181,16 @@ corollaries of section 2 (pages 4-6), Theorems 8 and 9 (page 9), Theorem
 of the second kind with Theorems 16 and 17 (pages 24 and 26) and Theorems
 18 and 19 (pages 30-31) were read clause by clause on the page images of
 the held 1964 copy; the consumers' citations agree with the print as
-recorded above, with the range and section-pointer caveats noted for
-L235 and L46. No proof was read for verification; sections 8-16 were not
-read beyond their headings; the Dover reprint and the Russian editions
-were not inspected.
+recorded above, with the range caveat noted for L235 and the unnumbered
+strict decrease noted for L46. No proof was read for verification; the
+closing step of Theorem 17's proof (pages 27-28) was read only to locate
+the strict-decrease inequality; sections 8-16 were not read beyond their
+headings; the Dover reprint and the Russian editions were not inspected.
+
+Disclosure: on 2026-10-07 the digest's sentence that section 6 contains
+none of L46's facts was replaced by the account above, which locates
+the strict decrease of |e_j| inside the printed proof of Theorem 17; a
+consumer's reading of that fact can be revisited.
 
 ## Extracted results
 

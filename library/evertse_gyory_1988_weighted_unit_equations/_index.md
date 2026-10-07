@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:15:07Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:09:56Z
 ---
 
 # Evertse–Győry (1988): numbers of solutions of weighted unit equations
@@ -78,12 +78,14 @@ finitely many solutions with property (2)" (page 330; reference [2] is the
 n > 2 (pages 330 and 331); for n = 2 the explicit value is in
 Evertse–Győry 1985 [6], and for n = 1 the theorem is trivial. Theorem 2
 (page 331) extends the count to systems (3) of k weighted unit equations with
-C_2(n, Γ); Theorem 3 (page 331) puts all solutions of (1) in at most
-C_3(n, Γ) hyperplanes of K^n, and §4 (page 341) proves Theorems 1 and 3
-equivalent and deduces Theorem 2. The new tool is Theorem 4 (page 332): for
-all but finitely many Γ-equivalence classes of coefficient tuples, all
-solutions of (1) lie in the union of fewer than 2^{(n+1)!} hyperplanes of
-K^n, generalizing the two-unknown result of Evertse–Győry–Stewart–Tijdeman
+C_2(n, Γ); Theorem 3 (page 331), under the section's standing assumption
+n ≥ 2, puts all solutions of (1) in the union of at most C_3(n, Γ)
+linear subspaces of K^n of dimension n − 1, and §4 (page 341) proves
+Theorems 1 and 3 equivalent and deduces Theorem 2. The new tool is
+Theorem 4 (page 332), under the same assumption: for all but finitely many
+Γ-equivalence classes of coefficient tuples, all solutions of (1) lie in
+the union of fewer than 2^{(n+1)!} linear subspaces of K^n of dimension
+n − 1, generalizing the two-unknown result of Evertse–Győry–Stewart–Tijdeman
 [8] (at most two solutions outside finitely many classes); §3 (from
 page 335) proves it from Lemma 1 (page 336, finiteness of non-degenerate
 solutions of the unweighted equation x_1 + ... + x_n = 1 in Γ) and Lemma 2
@@ -92,7 +94,7 @@ attributes its number-field case to Evertse [2] and van der Poorten and
 Schlickewei [11] and the Appendix (page 353) derives the general finitely
 generated case from it through Theorem 6. Theorem 5 (page 333) is an n = 3
 application over S-unit groups with an explicit count outside finitely many
-classes; §2 (pages 333–334) treats function fields of characteristic 0, with
+classes; §2 (pages 333–335) treats function fields of characteristic 0, with
 Theorem 6 an explicit coefficient-independent subspace bound proved in §5
 (page 343) from Brownawell–Masser heights and a higher-dimensional gap
 principle. Page 332 remarks that Theorems 1–4 extend to K any subfield of C

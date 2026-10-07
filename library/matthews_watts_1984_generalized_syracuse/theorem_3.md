@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:36:37Z
 ---
 
 # Theorem 3: Haar-typical residue frequencies
@@ -18,14 +18,16 @@ updated: 2026-10-05T06:03:24Z
 ## Hypotheses and statement
 
 Let `d>=2` and `m_1,...,m_d` be positive integers, each satisfying
-`gcd(m_i,d)=1`. Let `R_d={a_1,...,a_d}` be a complete set of integer
-representatives modulo `d`. For each `i`, choose `r_i` to be the unique member
-of `R_d` with `r_i = m_i a_i (mod d)`. On the `d`-adic completion `Z_d`, set
+`gcd(m_i,d)=1`. Let `R_d={a_1,...,a_d}` (the print's `x_1,...,x_d`) be a
+complete set of integer representatives modulo `d`. For each `i`, choose
+`r_i` to be the unique member of `R_d` with `r_i = m_i a_i (mod d)`. On the
+`d`-adic completion `Z_d`, set
 
     T(x) = (m_i x-r_i)/d   when x = a_i (mod d).
 
 Let `mu` be normalized Haar measure on `Z_d`; a congruence class modulo
-`d^a` has measure `d^(-a)`. For each integer `a>=1` and
+`d^a` has measure `d^(-a)`. For each integer `a>=1` (the theorem's print
+leaves the range of `a` implicit; conjecture (iv), p. 168, has `a>=1`) and
 `j in {0,...,d^a-1}`, Theorem 3 states
 
     lim_{N->infty} (1/N) #{0<=K<=N : T^K(n)=j (mod d^a)} = 1/d^a

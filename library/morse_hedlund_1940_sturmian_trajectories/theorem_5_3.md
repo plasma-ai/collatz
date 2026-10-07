@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:21:33Z
 ---
 
 # Theorem 5.3: irrational Sturmian series are mechanical sequences
@@ -26,17 +26,15 @@ Setting (§ 2, page 3, and § 4, page 13). A cell-series is a two-sided
 sequence ⋯aB_{−1}aB_0aB_1a⋯ of the symbols a, b whose cells B_n are
 finite, possibly empty, blocks of b's; it is Sturmian if the b-lengths
 of any two of its n-chains differ by at most one (Condition C), and its
-frequency α is the limit of b_n/n (Theorem 2.2, page 4). Let α be a
-positive real number and c an arbitrary real number. On the real axis
-introduce the set of points
+frequency α is the limit of b_n/n (Theorem 2.2, page 4). For a positive
+real α and an arbitrary real c, § 4 marks on the real axis the points
 
     ⋯, c − 2β, c − β, c, c + β, c + 2β, ⋯    (β = 1/α),    (4.0)
 
-with *pole* c. T(c, α) {T′(c, α)} denotes the cell-series of the form
-(2.1) in which the i-th cell B_i contains as many b's as there are
-points (4.0) in the interval i ≤ x < i + 1 {i < x ≤ i + 1}. The
-b-length of an n-chain of T(c, α) or T′(c, α) is either s_n or s_n + 1,
-where
+a set with *pole* c, and defines T(c, α) {T′(c, α)} as the cell-series
+of the form (2.1) whose i-th cell B_i has as many b's as there are
+points of (4.0) in the interval i ≤ x < i + 1 {i < x ≤ i + 1}. An
+n-chain of T(c, α) or of T′(c, α) has b-length s_n or s_n + 1, where
 
     n = s_nβ + r_n        (0 ≤ r_n < β).                           (4.1)
 
@@ -48,9 +46,8 @@ T(c_1, α) ≡ T(c_2, α), T′(c_1, α) ≡ T′(c_2, α). Theorem 4.1 (page 14
 if α is irrational, T(c, α) and T(a, α) {T′(c, α) and T′(a, α)} are
 identical if and only if c ≡ a mod β.
 
-**Theorem 5.3** (page 19). A Sturmian series U with irrational
-frequency α is identical with T(c, α) or T′(c, α) for at least one
-value of c.
+**Theorem 5.3** (page 19). Every Sturmian series U whose frequency α is
+irrational coincides with T(c, α) or with T′(c, α) for some real c.
 
 Companion statements read with it: Theorem 3.2 (page 8), the
 b-lengths of an irrational Sturmian series satisfy
@@ -105,6 +102,7 @@ and the textbook form is Lothaire's Lemma 2.1.14 on
 Cautions. The paper's statements are for two-sided series; the
 one-sided form is Theorem 6.2. The paper's "Sturmian" is the balanced
 class, so the corpus's "Sturmian" corresponds to the paper's irrational
-type. Lower and upper mechanical words correspond to T and T′; the
-corpus's normalization (slope in (0, 1), intercept modulo 1) differs
+type. The upper mechanical word (ceilings) corresponds to T and the
+lower one (floors) to T′, as the counts above show; the corpus's
+normalization (slope in (0, 1), intercept modulo 1) differs
 from the paper's (frequency in (0, ∞), pole modulo β).

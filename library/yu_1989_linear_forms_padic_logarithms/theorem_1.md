@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:31:04Z
 ---
 
 # Theorem 1: the explicit p-adic bound under the Kummer condition
@@ -91,9 +91,10 @@ implies Theorem 1 of Yu [36], the Durham symposium paper.
 **Read status: claims checked; proof not verified.** The statement, the
 setting (0.1)–(0.4), the table and the Remark were read on the page
 images (PDF pages 2 and 3 of the scan, identified on the source digest). The
-proof runs through Chapters 1–5 (pages 112–185), Chapter 3 being "A proposition
+proof runs through Chapters 1–5 (pages 112–183), Chapter 3 being "A proposition
 towards the proof of Theorem 1" and Chapter 5 "Completion of the proofs of
-Theorems 1 and 2" (contents, page 107); none of it was read.
+Theorems 1 and 2" (contents, page 107), with the Appendix on pages 183–185;
+none of it was read.
 
 The theorem is the statement that de Weger's tract quotes as Lemma 2.6
 (Yu) from the Bonn report MPI/87-20, the print's reference [37]; the

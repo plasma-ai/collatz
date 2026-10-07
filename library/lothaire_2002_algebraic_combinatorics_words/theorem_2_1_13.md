@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T07:44:08Z
 ---
 
 # Theorem 2.1.13: Sturmian, balanced aperiodic, irrational mechanical
@@ -21,7 +21,7 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-Definitions (chapter file pages 41–42, 47). Sturmian (P(s, n) = n + 1
+Definitions (chapter file pages 41–42, 47–48). Sturmian (P(s, n) = n + 1
 for all n ≥ 0), balanced (δ(x, y) ≤ 1 on equal-length factors) and
 aperiodic (not eventually periodic) are as on
 [[lothaire_2002_algebraic_combinatorics_words/theorem_2_1_5|Theorem 2.1.5]].
@@ -36,7 +36,7 @@ mechanical word* with *slope* α and *intercept* ρ; if ρ − ρ′ is an
 integer the words coincide, so one may assume 0 ≤ ρ < 1 or 0 < ρ ≤ 1
 (page 47). A word is *irrational mechanical* (respectively *rational
 mechanical*) if it is s_{α,ρ} or s′_{α,ρ} for an irrational
-(rational) α.
+(rational) α (page 48).
 
 **Theorem 2.1.13** (page 51). Let s be an infinite word. The following
 are equivalent:
@@ -61,7 +61,7 @@ mechanical, so the converse of Lemma 2.1.14 fails for rational slopes.
 ## Proof and use
 
 **Read status: claims checked; proof read for its dependencies, not
-verified.** The definitions (page 47), the theorem, both lemmas, the
+verified.** The definitions (pages 47–48), the theorem, both lemmas, the
 proof of the theorem and Example 2.1.16 (pages 51–52) were read on the
 page images of the chapter file. Lemma 2.1.14's proof uses the formula
 x′ − x − 1 < ⌊x′⌋ − ⌊x⌋ < x′ − x + 1 and Proposition 2.1.11; Lemma
@@ -84,7 +84,8 @@ the direction (iii) ⇒ (i), (ii) for lower mechanical words at every
 intercept, which is Lemma 2.1.14 with Theorem 2.1.5 (see
 [[lothaire_2002_algebraic_combinatorics_words/lemma_2_1_14|the lemma's page]]).
 Cautions: mechanical words are normalized to 0 ≤ α ≤ 1 and ρ modulo 1;
-the theorem is for one-sided words (Problem 2.1.1, page 89, notes that
-the two-sided statement needs restrictions); "aperiodic" means not
-eventually periodic, and Lemma 2.1.15's second clause needs "purely
-periodic", not "eventually periodic" (Example 2.1.16).
+the theorem is for one-sided words (page 50 notes that for two-sided
+words it holds only with restrictions, pointing to Problem 2.1.1, page
+89); "aperiodic" means not eventually periodic, and Lemma 2.1.15's
+second clause needs "purely periodic", not "eventually periodic"
+(Example 2.1.16).
