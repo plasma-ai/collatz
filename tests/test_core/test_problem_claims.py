@@ -20,6 +20,7 @@ __all__ = [
     'test_parts_and_settles_are_checked',
     'test_a_provisional_standing_without_claims_is_debt_until_settled',
     'test_a_claim_page_without_authors_is_debt_until_settled',
+    'test_an_empty_authors_list_records_an_unknown_name',
     'test_an_accepted_claim_rests_only_on_accepted_pages',
     'test_a_dependence_on_a_library_result_page_is_noted_with_its_read_status',
     'test_write_derived_sets_the_two_standing_lines_only',
@@ -148,19 +149,13 @@ def test_a_problem_with_consistent_claims_passes(tmp_path: pathlib.Path) -> None
             ),
             _BODY,
             None,
-            'authors must be a nonempty list of distinct nonempty strings',
-        ),
-        (
-            _replace(_without(_CLAIM, *_AUTHORS[1:]), 'authors:', 'authors: []'),
-            _BODY,
-            None,
-            'authors must be a nonempty list of distinct nonempty strings',
+            'authors must be a list of distinct nonempty strings',
         ),
         (
             _replace(_CLAIM, '- B. Coauthor', '- A. Claimant'),
             _BODY,
             None,
-            'authors must be a nonempty list of distinct nonempty strings',
+            'authors must be a list of distinct nonempty strings',
         ),
         (
             _replace(
@@ -533,6 +528,20 @@ def test_a_claim_of_the_corpus_lists_no_authors(tmp_path: pathlib.Path) -> None:
     """The corpus's own claim has no publication, so it is no debt even when settled."""
     _problem(tmp_path)
     _claim(tmp_path, '2026_01_02_corpus.md', frontmatter=_without(_CLAIM, *_AUTHORS))
+    findings, notes = lint_problem_claims(tmp_path, settled=True)
+    assert findings == []
+    assert notes[0].endswith('; 0 claim page(s) without authors')
+
+
+def test_an_empty_authors_list_records_an_unknown_name(tmp_path: pathlib.Path) -> None:
+    """A work whose author's real name is not known lists none; it is no debt even when settled."""
+    _problem(tmp_path)
+    _claim(
+        tmp_path,
+        frontmatter=_replace(
+            _without(_CLAIM, *_AUTHORS[1:]), 'authors:', 'authors: []'
+        ),
+    )
     findings, notes = lint_problem_claims(tmp_path, settled=True)
     assert findings == []
     assert notes[0].endswith('; 0 claim page(s) without authors')

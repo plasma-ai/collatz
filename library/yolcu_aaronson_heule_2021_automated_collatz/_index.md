@@ -15,7 +15,7 @@ license:
   yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf: CC-BY-4.0
   yolcu_aaronson_heule_2021_automated_collatz_cade.pdf: CC-BY-4.0
 created: 2026-09-09T17:59:59Z
-updated: 2026-10-07T22:28:35Z
+updated: 2026-10-07T23:46:15Z
 ---
 
 # Yolcu–Aaronson–Heule (2021/2023): an automated approach to Collatz
@@ -139,7 +139,7 @@ the residue-class results Theorem 4.9 (every class mod 4) and
 Collatz trajectory cannot avoid the residue classes 2, 3, 4, 6 modulo 8,
 with the classes 0, 1, 5, 7 left open; the arXiv text poses Conjectures
 4.11–4.14 (classes 1, 5, 7, and 5 or 7; case 0 is omitted as following
-from case 5 by Figure 1, footnote 12) under a $500 reward. Appendix C of
+from case 5 by Figure 1, footnote 12) with a reward offered. Appendix C of
 the long version (arXiv pages 47–49; CADE §5, CADE copy pages 13–14) lists
 further problems (Mahler's 3/2 problem; arXiv Theorem C.2 = CADE Theorem
 7 on Z-numbers), the related-work section (arXiv §5; CADE §6) credits

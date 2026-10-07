@@ -428,18 +428,16 @@ def _claim_issues(
     # the publication's authors as printed, a list between desc and status
     if 'authors' in metadata:
         authors = metadata['authors']
+        # an empty list records a work whose author's real name is not known
         if (
             not isinstance(authors, list)
-            or not authors
             or not all(
                 isinstance(name, str) and name.strip() == name and name
                 for name in authors
             )
             or len(set(authors)) != len(authors)
         ):
-            issues.append(
-                'authors must be a nonempty list of distinct nonempty strings'
-            )
+            issues.append('authors must be a list of distinct nonempty strings')
         keys = list(metadata)
         position = keys.index('authors')
         if 'desc' in keys[position:] or 'status' in keys[:position]:
