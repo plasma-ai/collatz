@@ -54,10 +54,10 @@ statement: |
   package's named quantities carried at author-recorded standing;
   their omitted definitions and the n=1200 factor enumeration are
   not reconstructed by this card. The bracket certification asserts
-  rather than proves its “complexity = n+1” factor-enumeration
-  claim. Approximate signs and displayed decimal precision are
-  retained as such, and no uniformity beyond the quoted clauses is
-  asserted.
+  rather than proves its factor-enumeration complexity
+  ("complexity == n+1"). Approximate signs and displayed decimal
+  precision are retained as such, and no uniformity beyond the quoted
+  clauses is asserted.
   [map: T; odd points in Syracuse form; blocks and corridor windows
   per L341 and the quoted corridor convention]
 status: proved
@@ -66,7 +66,7 @@ depends_on:
   - L325
   - L341
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:16:46Z
 ---
 
 # theory/g2_divergence/div/L536_corridor_entrance_band_package
@@ -83,9 +83,11 @@ consistency for Theorem U.
 **Significance and consumers.** This package records why the corridor
 entrance band is not the residual: a phase-aware tilt supplies the
 uniform deficit that per-letter certificates cannot, and Corollary EB
-leaves the middle-band wedge. Lemma ST's \(g^*(j)+1\) charge is the
-primary financing route of
-[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]]. Together
+leaves the middle-band wedge. Lemma ST's \(g^*(j)+1\) charge names the
+class of the primary arithmetic implication of
+[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]], whose
+re-scoped statement carries that charge as a named hypothesis and
+consumes none of this package. Together
 with the two-band partition of
 [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], this routes the
 program to the middle and far caps without asserting that either cap
@@ -105,12 +107,15 @@ capacity-crossing erratum 0.6642j = j/h_inf that clause (i)'s Paley--Zygmund
 block-escape argument theorem-backs, at author-recorded standing]].
 
 **Standing and provenance.** Recorded by its author; tier 0. The
-statement is quoted from the door page and the L565 page that record
-the package at author-recorded standing; no proof of the package is
-filed in this repository, and no independent adversarial pass has
-touched it here. The card records the statement, not a proof. Carried
-caveat: the bracket certification asserts its factor-enumeration
-complexity “complexity = n+1” rather than proving it.
+statement is quoted from the door page that records the package at
+author-recorded standing, with clause (vi)'s charge named after L565's
+statement; no proof of the package is filed in this repository, and no
+independent adversarial pass has touched it here. The card records the
+statement, not a proof. Carried caveat: the bracket certification
+asserts its factor-enumeration complexity ("complexity == n+1") rather
+than proving it. On 2026-10-07 the statement's quotation of that caveat
+was corrected to the door page's exact text; its mathematics is
+unchanged.
 The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no
@@ -127,11 +132,15 @@ the conservative displayed deficits
 \(-2\log_2(x_*-1)=-1.54717\ldots\). It also checks only the displayed
 shape comparison \(0.626\le1.8\). It does not rerun the
 Paley--Zygmund proof, the n=1200 factor enumeration, the exact-NB
-calculation, or Corollary EB's threshold bookkeeping. Clause (vi)'s
-placement of Lemma ST inside this package rests on L565's grouping of
-the corridor-window vocabulary inputs rather than on the door page,
-which does not name Lemma ST; the charge itself is quoted from L565's
-statement.
+calculation, or Corollary EB's threshold bookkeeping. Neither source
+page places Lemma ST inside this package: the door page does not name
+Lemma ST, and L565 lists L536 only among its financing legs, which its
+re-scoped statement does not consume, and records the source-level
+statement and scope of Lemma ST as an explicit dependency debt. L565's
+statement names \(g^*(j)+1\) as Lemma ST's per-window dwell charge but
+gives it no value: the approximation \(\sim0.664j+1\) in clause (vi) is
+in neither source page (it matches \(j/h_\infty\) of clause (i), L341's
+capacity-crossing erratum 0.6642j).
 
 ## Roadmap
 

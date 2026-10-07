@@ -35,7 +35,7 @@ status: proved
 tier: 0
 depends_on: [L227, L228, L119, L183]
 created: 2026-07-23T17:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:45:05Z
 ---
 
 # theory/g0_cycles/L229_w92_window
@@ -130,7 +130,12 @@ xbar_max(91) and the 12.15 percent margin (enclosure inside
 xbar_max(90) -- every comparison a certified enclosure separation.
 
 **Literature.** The non-claim pins are shelf-grounded:
-the cycles shelf's [[../library/barina_2020_convergence_verification/_index|Barina card]] grounds C2's floor provenance, and its [[../library/hercher_2023_no_mcycles_91/_index|Hercher card]] the printed theorems behind the repaired width chain;
+the [[../library/barina_2025_improved_verification_limit/_index|Barina 2025
+card]] grounds C2's floor provenance (Section 6 with Table 10, dated
+2025-01-15: every positive start below 2^71 reaches 1; computation not rerun;
+the 2020 report, coverage below 2^68, does not supply this floor), and the
+cycles shelf's [[../library/hercher_2023_no_mcycles_91/_index|Hercher card]]
+the printed theorems behind the repaired width chain;
 [[../library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
 Simons-de Weger card grounds C7, the printed ceiling band]].
 

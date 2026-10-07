@@ -110,7 +110,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:45:38Z
 ---
 
 # theory/wall/wallb/d1/L265_run_ledger
@@ -160,14 +160,14 @@ successors) is the systematic pursuit of that priced survivor.
 shared tools package fixes the definitions); step counts are T-steps
 and never comparable across maps. Divergence means unbounded; the
 equivalence unbounded = divergent is consumed in T-orbit form (proved
-for the charter map C as L29(1); the transfer is trivial and
+for the charter map C as L29(i); the transfer is trivial and
 kernel-closed via the map-generic transport atom). The anchor
 machinery — D3's attained max with its certified stopping rule (M1),
 the pd predicate, the unconditional existence of a min-Phi pd time on
 every tail (M3), and the anchored inequality AF(i) — is the terrain
 of L304, consumed here as stated; the pd-recurrence and product
 identities are [[theory/wall/wallb/d1/L241_prepayment_ledger/_index|L241]]'s
-OL0/W2 and OL2. Phi-comparisons are exact integer comparisons of
+OL0/W2(i) and OL2. Phi-comparisons are exact integer comparisons of
 x^24 2^{5 D3(x)}; the D3 evaluator stops under the certified majorant
 and fails loud at its cap.
 
@@ -181,7 +181,7 @@ calibration slope 665/1054 is supercritical (an upper CF convergent
 of 1/L3, 3^665 > 2^1054): RL2's run cap holds at every slope
 regardless of side, and the battery carries side certificates so the
 labels are themselves checked. Consumed as committed, cited bare:
-L194 (the candidate's admission record), L29(1), L304 (AF(i)/M3/M1),
+L194 (the candidate's admission record), L29(i), L304 (AF(i)/M3/M1),
 L261 (the CF rung certificates, replayed not assumed), and the
 arrival-atlas and chain-ledger data rows of the d1l5 lane (constants
 replayed not assumed — the CL2 coupling below).
@@ -201,17 +201,17 @@ content and re-homed into this folder — the original record
 additionally cross-checked its window primitives against an external
 canonical checker verdict-for-verdict (88/88); the rebuilt leg is
 self-contained and re-establishes the same window verdicts from its
-own primitives. Two display repairs are folded silently into the
-statement above: a headline decimal corrected to ~19, and the
+own primitives. Two display repairs are folded into the statement
+above and disclosed here: a headline decimal corrected to ~19, and the
 665/1054 slope relabeled supercritical with side certificates added
 to the battery (instructive: 665/1054 is an upper convergent of
 1/L3 — supercritical by about 4e-8 — and the run-cap calibration is
-side-independent, so the battery deliberately brackets the wall). At
-the verification of this claim the anchor machinery's own row (now
-L304) was not yet independently minted; the verifier re-derived AF(i)
-from the value ledger and the verdict does not rest on that row's
-status — carried here as provenance, with L304 the standing home of
-the machinery. The CL2 coupling is a two-ledger read: capped
+side-independent, so the battery deliberately brackets the wall). A
+verification of this claim is described as re-deriving AF(i) from
+the value ledger, so that its verdict did not rest on the anchor
+machinery's row (L304, the standing home of the machinery); no
+record of that verification is retained, and it confers no tier.
+The CL2 coupling is a two-ledger read: capped
 subcritical stretches are value-funded per the chain-ledger exchange
 rate (the headline alpha*(1/10) in (7/9, 4/5) reproduces from the
 rung certificates alone, replayed in evidence) and depth-starved per
@@ -231,8 +231,8 @@ run-unbounded (F2) residue.
   unconditionally in value; both display repairs (the ~19 headline,
   the 665/1054 supercritical relabel with side certificates)
   disclosed in Standing.
-- [x] Tier 0, author-recorded; the verifier re-derived AF(i) from
-  the value ledger, so the verdict does not rest on L304's status.
+- [x] Tier 0, author-recorded; a described verification that
+  re-derived AF(i) from the value ledger has no retained record.
 - [ ] The critical line —
   [[research/wall/wallb/d1/run_ledger_l265/doors/critical_line/_index|critical_line]]:
   the one slope the run ledger cannot price.

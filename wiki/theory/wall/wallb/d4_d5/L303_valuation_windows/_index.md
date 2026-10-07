@@ -116,7 +116,7 @@ tier: 0
 depends_on:
   - L204
 created: 2026-07-24T03:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:20:48Z
 ---
 
 # theory/wall/wallb/d4_d5/L303_valuation_windows
@@ -144,18 +144,23 @@ asymptotics. The candidate recast a divergence-side bench shape
 (gf1's valuation-growth window, L174/L180 lineage) as a
 measure-relaxed decrease datum, and the door's duty-1 arithmetic
 inverts on it -- the validity domain can never exceed density 1/2,
-so the exceptional set never approaches density 0 and the
-exclusion-ledger robustness
-([[theory/wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]]) reasserts
-on the complement. The sigma leg is the door's sharpest
+so the exceptional set never approaches density 0, and the candidate
+never reaches the density-0 coordinate where the exclusion ledger
+([[theory/wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]], refuted
+as stated at its clause (i)) speaks. The sigma leg is the door's sharpest
 magnitude-vs-sign datum: sign(c_w) = c is literally the one
 sign-variant bit the coefficient carries, and v_p erases exactly
 that bit. The post-mortem design rule -- any replacement must read
 sign(c_w) COUPLED to orbit-value/order data, outside the
 cylinder + v_2 + |n| grammar -- is what the door's terminal shape
-specification demanded and the general affine collapse
-([[theory/wall/wallb/d4_d5/L249_affine_collapse/_index|L249]]) then
-killed.
+specification demanded. The general affine collapse
+([[theory/wall/wallb/d4_d5/L249_affine_collapse/_index|L249]]) that
+filed the kill of that shape (s4/s4b) is refuted as stated (its bar
+verdict consumed L204); the surviving kill is its successor
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]],
+which proves the consumed exclusion rows itself and leaves s4/s4b dead
+at q = 3 and on the twin off upper-density-0 sets, on its witnessed
+closure inventory.
 
 **Conventions.** "Density" unqualified is natural density; every
 verdict quantity is decided in integer or Fraction arithmetic
@@ -226,8 +231,8 @@ set {2z : 3z + 1 = 2^(t+1) w, w odd} at its z-parameter figures (one class mod
 class mod 2^(t+3) and 2^-(t_min+2). This row reads the three L204 clauses
 enumerated in the stability argument below — (ii), (iii), and (iv) — and none
 is the defective clause (i). Clause (ii)'s qualitative density-zero/AP-tail
-context appears in the statement and is restated in the significance and
-proof prose; the sigma leg proves its own sign-transport identity and does not
+context appears in the statement and is restated in the proof prose; the
+sigma leg proves its own sign-transport identity and does not
 need an L204 sign premise.
 
 Two facts fence the exposure. First, the kill is complete before any L204
@@ -249,13 +254,14 @@ support before then, and it is not itself refuted.
 Author-recorded, tier 0.
 
 **Recorded defect in the L204 context sentence (independent of the
-premise's refutation).** Three sites -- the statement's clause (ii) closing
-sentence, the significance paragraph, and the corresponding proof paragraph
--- say the exclusion-ledger robustness "reasserts on the complement" and,
-in the proof, "applies verbatim". L204(ii) is a no-AP-tail theorem: its
-hypothesis is that the exceptional set contains no AP-tail, and this row's
-complement has density at least 1/2 at every depth -- at m = 1 it is
-exactly the odd numbers, an AP-tail. The theorem therefore does not apply
+premise's refutation).** Two sites -- the statement's clause (ii) closing
+sentence and the corresponding proof paragraph -- say the exclusion-ledger
+robustness "reasserts on the complement" and, in the proof, "applies
+verbatim"; the significance paragraph said the same until its 2026-10-07
+correction. L204(ii) is a no-AP-tail theorem: its hypothesis is that the
+exceptional set contains no AP-tail, and this row's complement has
+density at least 1/2 at every depth -- at m = 1 it is exactly the odd
+numbers, an AP-tail. The theorem therefore does not apply
 to that set, and the accurate relation is the reverse one: this candidate
 never reaches the density-0 coordinate where L204(ii)-(iii) speak, so the
 L167 kill of record is never displaced and no exclusion-ledger figure
@@ -265,7 +271,10 @@ unchanged and the correction is a strict narrowing of displayed prose. It
 is recorded here rather than applied: the sentence sits in the row's
 statement span, narrowing it is a statement-surface repair, and a citation
 to an id always denotes one fixed statement -- this standing ruling records
-the correction and performs no statement edit.
+the correction and performs no statement edit. The significance paragraph,
+which sits outside the statement span, carries the accurate relation, and
+since 2026-10-07 its citation of L249 names that row's refutation and the
+surviving successor L571.
 
 ## Roadmap
 
@@ -297,8 +306,8 @@ the correction and performs no statement edit.
    full-grid by construction.
 3. Any successor shape must read sign(c_w) coupled to
    orbit-value/order data outside the cylinder + v_2 + |n| grammar
-   -- the post-mortem design rule, already priced against the
-   affine collapse (L249).
+   -- the post-mortem design rule, priced against the affine
+   collapse in its surviving form (L571; L249 is refuted as stated).
 
 ## Research
 

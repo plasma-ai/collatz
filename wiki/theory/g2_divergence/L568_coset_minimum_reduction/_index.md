@@ -49,7 +49,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-27T12:52:50Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-10-07T16:44:15Z
 ---
 
 # theory/g2_divergence/L568_coset_minimum_reduction
@@ -103,9 +103,10 @@ machine-verified]].
 **The twin-split fence is a shared predicate.** The TWIN DICTIONARY
 clause's split criterion -- twin and plus data are independent iff
 -1 is not in <2> mod D -- is the same subgroup fence
-[[theory/wall/wallk/L273_anchored_census_transport/_index|L273 proves its
-anchored-census transport through at prime-power conductors (-1 in
-<2> mod q^r, exact, both sides inhabited)]], and the classification
+[[theory/wall/wallk/L273_anchored_census_transport/_index|L273 names
+as the condition of its anchored-census transport (-1 in <2> mod
+q^r, exact, both sides inhabited; the transport theorem is proved
+at q = 3 only)]], and the classification
 and density of odd q across that fence is the named unbuilt item of
 [[research/wall/wallk/anchored_census_transport_l273/doors/general_q_transport/_index|L273's
 general-q transport door]]. One classification pays both walls: it
@@ -282,8 +283,9 @@ context, not consumption.
   (0,2), (0,2), (0,1), (0,3), (0,4)): the valuation is not a class
   function of the coset, so any inventory map must carry the integer
   lift at the correct window anchor (the
-  [[theory/spine_potential/L692_two_rung_decoder/derivation/_index|keyhole_shell_rendering]]
-  lead's sharpened L568 coordinate-gap section; what is proved is that
+  [[theory/spine_potential/L692_two_rung_decoder/derivation/_index|L692
+  keyhole-coordinates derivation]] lead's sharpened L568 coordinate-gap
+  section; what is proved is that
   this particular map fails, not that no identification exists).
   SERVICE: a reading-only cross-rung lift filter (E_{J+1} = top-rung
   lifts filtered by reduction into E_J, exact seed fibers on any (LC)
@@ -313,8 +315,8 @@ context, not consumption.
    fence redrawn; it is the first construction step toward the inventory
    theorem the conditional reduction assumes.
 3. The co-tending leads, ranked into the inventory obligation (adoption
-   recorded; CONSUMPTION fenced behind the batch verify-before-consume
-   pass now staged):
+   recorded; CONSUMPTION fenced behind independent verification, as the
+   fence below records):
    [[research/g2_divergence/coset_minimum_reduction_l568/leads/anchor_transport_inventory/_index|anchor_transport_inventory]]
    (the carriage layer's three-field bijection and budget-reach pincer --
    read with

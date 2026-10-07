@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:29:09Z
 ---
 
 # theory/wall/wallb/d1
@@ -79,8 +79,8 @@ c in {+1, -1}. Self-contained 2-adic valuation arithmetic, no
 orbit semantics; Lean declarations wallFirstLetter_dichotomy and
 wallFirstLetter_owner. Proved; map: 2-adic neighbor valuations.
 
-[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260_schedule_rigidity/]]: L260 (schedule rigidity, kernel-checked): a period-p parity word
-with k ones composes to (3^k x + c_w)/2^p with unique 2-adic
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260_schedule_rigidity/]]: L260 (schedule rigidity, partly kernel-checked): a period-p parity
+word with k ones composes to (3^k x + c_w)/2^p with unique 2-adic
 realizer x_w = c_w/(2^p - 3^k); eventually-periodic words force
 eventual cycles. Supercritical schedules (3^k > 2^p) have
 x_w < 0 — no positive integer realizes one, even eventually —

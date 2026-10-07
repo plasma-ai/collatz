@@ -25,7 +25,7 @@ statement: |
   that follows it) and the funded M = 2 corridor. Consumed inputs,
   cited: FR0/FR1(b)/FR2(a)/FR3 and the segment machinery (L295,
   in-cluster), CP1/CP2 (L294, in-cluster), RL1 (L265), OL1 (L241),
-  M1/W2 certified stopping (L304).
+  M1 certified stopping (L304), the W2(i) recursion (L241).
   LEMMA RC0 (THE PD-CONE LEDGER; unconditional, any orbit):
   (a) EVERY pd time p issues a cone — 3 v(x_{p+k}) <= 3 v(x_p) + 2k
   for ALL k >= 0; a coast is exactly the offset-0 instance (FR0).
@@ -105,7 +105,7 @@ depends_on:
   - L294
   - L295
 created: 2026-07-24T02:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:17:11Z
 ---
 
 # theory/wall/wallb/d1/L296_recert_quantum
@@ -171,11 +171,11 @@ through CP4-(III) and FR2(a)
 [[theory/wall/wallb/d1/L295_flat_return_ledger/_index|L295]], in-cluster).
 Consumed committed objects — FR0/FR1(b)/FR2(a)/FR3 + segment
 machinery (L295), CP1/CP2 (L294), RL1 (L265), OL1 (L241, whose
-pd-pair inequality is RC0(b)'s Q >= 0 re-read), M1/W2 certified
-stopping (L304, re-derived inside this claim's evidence evaluator) —
-are cited, not re-proved. L291's road structure enters only
-TRANSITIVELY, through L294's reliance on L293; no object of L291 is
-consumed directly here.
+pd-pair inequality is RC0(b)'s Q >= 0 re-read), M1 certified
+stopping (L304, re-derived inside this claim's evidence evaluator) and
+the W2(i) recursion (L241) — are cited, not re-proved. L291's road
+structure enters only TRANSITIVELY, through L294's reliance on L293;
+no object of L291 is consumed directly here.
 
 **The repaired tightness leg (instructive).** A tightness check that
 verifies only the FORMULA — that 3 divides 2N - 3 at N == 0 mod 3 —
@@ -208,6 +208,9 @@ exact near-miss margins, and the exactness of the three-unit constant
 (a planted 2N - 4 ramp breaks at every tight cell). The open faces
 are doors: the M >= 3 ramps (unpriced, per-M gauge expected) and the
 corridor floor cell (17, 27), which survives this claim's arithmetic.
+On 2026-10-07 the statement's citation "M1/W2 certified stopping (L304)"
+was corrected to name W2's owner: plank M1 is L304's, and the W2(i)
+recursion is L241's; no mathematics changed.
 
 ## Roadmap
 

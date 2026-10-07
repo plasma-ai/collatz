@@ -69,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L2, L369]
 created: 2026-07-31T23:24:34Z
-updated: 2026-09-18T08:37:48Z
+updated: 2026-10-07T19:24:56Z
 ---
 
 # theory/g0_cycles/L620_corner_crossing_survival_density
@@ -131,18 +131,20 @@ the bottom `2^58` of the corner cell's
 habitable window by censusing first-order candidates and killing each with a
 per-candidate certificate; its
 [[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/_index|full_window]]
-door records a `10^11` scale gap to the whole window and two escape routes,
-of which route (i) — the class-tree DP over letter cylinders — is recorded as
-having "behavior at heights far above `2^58` … unmeasured". This claim
-supplies the law that governs that behavior. Part (B) replaces per-row
+door records a population ratio between `5*10^11` and `6*10^11` from
+L369's census to the full window's first-order census, and two escape
+routes, of which route (i) — the class-tree DP over letter cylinders —
+has its scale discussed through measurements, not a proved bound. This
+claim supplies the Haar-law constants and the census growth law that
+discussion uses. Part (B) replaces per-row
 threshold tables with one closed-form criterion; part (C) identifies the
 exact phase law; part (D) turns them into the certified depth-`nu` Haar
 firing mass (with the alpha-test pass mass `1 - sigma_nu` as its upper
-bound) and the exact census growth exponent. Two of the door's recorded constants
-fall out as consequences rather than measurements: the first-jump survival
-fraction `4/7 + 2.18e-6` is `sigma_1`, and the recorded "about 46x per 4x
-height rung" is the exact constant `3^{log_{3/2} 4} = 42.7847…`, of which
-`46` is one ladder step.
+bound) and the exact census growth exponent. Two of the door's recorded
+constants fall out as consequences rather than measurements: the
+first-jump survival fraction `4/7 + 2.18e-6` is `sigma_1`, and the
+per-4x-rung reading "about 46x" is the exact constant
+`3^{log_{3/2} 4} = 42.7847…`, of which `46` is one ladder step.
 
 **What it quantifies.** The phase law makes the Haar alpha-test survival
 probability sigma_nu independent of r. Certificate firing also needs H_nu,
@@ -244,14 +246,15 @@ statement above is the repaired form executing that verdict (threshold
 event retained in (D), certified brackets, safe width); the repair is
 author-executed and the row remains tier 0. The focused L620(B)
 assessment as of 2026-09-12T01:20:11Z was commissioned from the whole
-claim folder, so its reviewer (a fresh-context session, Claude Fable 5.1)
-received this Standing paragraph, the Roadmap and `verification_record.md`
-with their account of the batch verification and of (B) surviving by name;
-a separately spawned fresh-context grader (Claude Fable 5.1) weighed that
-exposure and ruled it IMMATERIAL — every attack, witness and finding
-traces to the frozen statement, proof, author code and the reviewer's
-own derivations — and the record stays what it was, a no-tier focused
-assessment on which no standing rests. Parts (A)–(D) as repaired are
+claim folder, so its reviewer (a fresh-context session, Claude Fable
+5.1) received this Standing paragraph, the Roadmap and
+`verification_record.md` with their account of the batch verification and
+of (B) surviving by name; a separately spawned fresh-context grader
+(Claude Fable 5.1) weighed that exposure on 2026-09-18 and ruled it
+IMMATERIAL — every attack, witness and finding traces to the frozen
+statement, proof, author code and the reviewer's own derivations — and
+the record stays what it was, a no-tier focused assessment on which no
+standing rests. Parts (A)–(D) as repaired are
 proved at candidate rung; the asymptotic decay rate `0.2113` bits per
 crossing and the `4.39` bits per crossing description cost are **not**
 part of the statement — they are Monte-Carlo measurements recorded on
@@ -281,9 +284,12 @@ evidence's band-20 count was re-attributed from L369's certified count to
 the count L720's proof computes (the frozen L369 card carries none), in
 `main.py`'s comments and the How to verify paragraph, with the value
 `537027836109` and every check unchanged (finding F8 of the
-whole-statement examination). The examinations of 2026-09-12 and the
-read-set ruling of 2026-07-31 read the earlier text; neither is
-re-adjudicated by these edits, and the row stays at tier 0.
+whole-statement examination). The examinations of 2026-09-12 read the
+earlier text; neither is re-adjudicated by these edits, and the read-set
+ruling of 2026-09-18 rules only on the focused assessment's read set. The
+row stays at tier 0. On 2026-10-07 the Significance paragraph's account
+of the full_window door and the read-set ruling's date were corrected to
+match those pages.
 
 ## Roadmap
 

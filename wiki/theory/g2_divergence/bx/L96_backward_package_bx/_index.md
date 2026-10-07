@@ -60,7 +60,7 @@ status: proved
 tier: 0
 depends_on: [L32, L33, L34]
 created: 2026-07-23T20:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:46:33Z
 ---
 
 # theory/g2_divergence/bx/L96_backward_package_bx
@@ -200,7 +200,7 @@ standing prose. The verification record and the door:
   of an independent fresh-context refutation review naming its subject
   revision, paths and verdict, graded by a separate grader, with the
   premises L32, L33 and L34 reading tier at least 1 at filing (all
-  three read tier 0 in the live ledger). The review described in
+  three read tier 1 in the live ledger). The review described in
   Standing has none; the retained reviewer harness under
   `evidence/verify/` is a leg, not a report.
 - [ ] The threshold-form package BX_R0 and the other half of the offset-class

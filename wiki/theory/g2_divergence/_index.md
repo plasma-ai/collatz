@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-09-18T05:17:27Z
+updated: 2026-10-07T19:29:09Z
 ---
 
 # theory/g2_divergence
@@ -43,8 +43,9 @@ refuted; qualified successor: L565.
 
 [[theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417_carry_four_gap_reduction/]]: L417 — REFUTED AS WRITTEN: its blanket assertion that the
 composed inputs have no claim card of their own here is false
-because L540--L545 stand at tier 0. The mathematical core is not
-refuted; qualified successor: L566.
+because L540--L545 stand at tier 0. Its four-gap core was also
+refuted as stated, in L566's verification; L566 carries only a
+conditional branch template.
 
 [[theory/g2_divergence/L418_deep_funnel_identification/_index|L418_deep_funnel_identification/]]: L418 — REFUTED AS WRITTEN: its predicate that no quoted input
 except L402 has a claim card of its own here is false because

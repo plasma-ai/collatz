@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:45:46Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate
@@ -35,7 +35,11 @@ Minted as L594 (R-1, cofactor vacuity at g = 1, from the clause-1 repair
 block; R-2, divergent-side self-termination, from the refuting-mechanism
 block) — see wiki/theory/g1_tower/L594_exit_regime_r1_r2/.
 
-**Status: open.**
+**Status: open.** Correction (2026-10-07): the fragment ledger's F-1
+inversion now reads L579(v)'s `⌈B/2⌉` display,
+`B >= 2·sqrt(d/(α·G))·(1 + o(1)) − 1`, not a constant-2 bound on `B`, and
+the height column's item 4 names its import as L591's interface C1 and its
+law as L592.
 
 **The way in.** The shared break ledger
 ([[theory/g1_tower/L428_shared_break_ledger/_index|L428]], repaired: the horn is the
@@ -833,7 +837,9 @@ exactly. Ledger so far:
   (exact, effective); on inventories where the `d*` term dominates
   (per L579(iii)'s asymptotic — e.g. `M >= 5` fixed, `G → ∞`), inverting
   `d*(G, B) = α·⌈B/2⌉²·G + o(P)` with `α = log_3(log_2 3)` gives
-  `B >= 2·sqrt(d/(α·G))·(1 + o(1))` — the constant is 2, and the `o(1)`
+  `⌈B/2⌉ >= sqrt(d/(α·G))·(1 + o(1))`, i.e.
+  `B >= 2·sqrt(d/(α·G))·(1 + o(1)) − 1` — L579(v) carries the `⌈B/2⌉`
+  display, never a constant-2 lower bound on `B` itself, and the `o(1)`
   is (iii)'s inventory-scoped `o(P)` error, carried, never dropped.
   Surviving complement: unbounded bank, or unbounded gaps, or bounded data
   recurring only in sparse non-consecutive patterns
@@ -906,10 +912,11 @@ these.**
    occur infinitely often: a tail of non-exits has `g = 1` and `m' <= m`,
    hence bounded `(g, m)`, which
    [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]](iv) excludes.
-4. *Conditional result — conditional on the UNMINTED linear-forms import
-   row.* For `u != 1`, the W-uniform endpoint lower bound composes with the
-   staged height law to `H > K_M(t_-)` and `H > H_0^M(Q)` with
-   `H_0^M(Q) ~ log_{5/2}(Q/C_M)`. The `u = 1` face uses
+4. *Conditional result — conditional on the linear-forms import row's
+   interface C1 (L591, proved, tier 0; its theorems consumed as
+   published).* For `u != 1`, the W-uniform endpoint lower bound composes
+   with the height law (L592, tier 0) to `H > K_M(t_-)` and
+   `H > H_0^M(Q)` with `H_0^M(Q) ~ log_{5/2}(Q/C_M)`. The `u = 1` face uses
    [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] and is
    import-free. NOTHING DOWNSTREAM MAY TREAT THIS ITEM AS ESTABLISHED.
 5. *A failed approach and the obstruction it revealed (tier 0).* The

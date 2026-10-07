@@ -64,7 +64,7 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-07-23T18:20:00Z
-updated: 2026-10-07T15:43:31Z
+updated: 2026-10-07T16:44:50Z
 ---
 
 # theory/g0_cycles/L372_area1_shell
@@ -165,16 +165,15 @@ mod 17218217 from scratch.
 
 ## Standing
 
-Proved, with the machine layer re-run green here. Statement scope worth
-keeping exact: the shell theorem starts at j = 3 because levels j <= 2
-are the |D| = 1 loophole cells (1,1), (1,2), (2,3) hosting the three
-classical cycles; the (7,11) twin 17-cycle lives at a non-convergent
-cell and its word sits at area 4, so both known non-loophole phenomena
-are consistent with -- and explained by -- the theorem's boundary. The
-EIM enters only to make "every j" a theorem: any finite range of j is
-EIM-free arithmetic on three consecutive convergent denominators. The
-full default-mode evidence run (all deep legs, the CG table to j = 16)
-passes with exit 0. One display constant in a source derivation chain
+Proved. Statement scope worth keeping exact: the shell theorem starts at
+j = 3 because levels j <= 2 are the |D| = 1 loophole cells (1,1), (1,2),
+(2,3) hosting the three classical cycles; the (7,11) twin 17-cycle lives
+at a non-convergent cell and its word sits at area 4, so both known
+non-loophole phenomena are consistent with -- and explained by -- the
+theorem's boundary. The EIM enters only to make "every j" a theorem: any
+finite range of j is EIM-free arithmetic on three consecutive convergent
+denominators. The default-mode evidence run covers all deep legs and the
+CG table to j = 16. One display constant in a source derivation chain
 (an intermediate bound of the closure arithmetic, 76.79 as printed)
 rounds the true value 76.791 down; the corrected constant leaves the
 final closure inequality intact with margin ~28,000 at the q_12
@@ -184,20 +183,24 @@ two-defect corner/straddle family past the shell (the statement's clause
 object is three monomials, five with the unit conductor expanded; the
 exact object and the repair record are on
 [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|the
-two-defect frontier door]]) is closed whole at every convergent level by
+two-defect frontier door]]) is attacked whole, for every convergent
+level j >= 4 and letter-valid words at j = 3, by
 [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]]'s
-staircase-normalization dossier, tier 0 pending its independent audit;
-the previously recorded "92.8/76.0 percent single-unit closure at j =
-7/8" carried no runnable derivation and is repaired as unsupported on
-the door (the reconstructions give 94.5/96.7 whole-cyclic, rising not
-falling). A companion antipode-law generalization (every conductor m |
-2^p - 3^q) exists in the earlier record as its Theorem W; it is not
-credited by this claim and is recorded here only as lineage.
-Author-recorded (tier 0): no independent verification record (revision,
-scope, verdict) is retained under `evidence/verify/`; the standing rests
-on the proof and evidence named here. On 2026-09-17 the proof's section
-8 was reworded to strike a predecessor identifier from its reference to
-the earlier deficit ledger; the mathematics is unchanged.
+staircase-normalization dossier, open on the ledger: its first uniform
+bridge (Lemma SZ) was refuted by an independent audit, and the repaired
+dossier is a candidate proof whose one independent audit (refutation
+failed) is filed and ungraded; the previously recorded
+"92.8/76.0 percent single-unit closure at j = 7/8" carried no runnable
+derivation and is repaired as unsupported on the door (the
+reconstructions give 94.5/96.7 whole-cyclic, rising not falling). A
+companion antipode-law generalization (every conductor m | 2^p - 3^q)
+exists in the earlier record as its Theorem W; it is not credited by
+this claim and is recorded here only as lineage. Author-recorded
+(tier 0): no independent verification record (revision, scope, verdict) is
+retained under `evidence/verify/`; the standing rests on the proof and
+evidence named here. On 2026-09-17 the proof's section 8 was reworded to
+strike a predecessor identifier from its reference to the earlier
+deficit ledger; the mathematics is unchanged.
 
 **Literature.** The proof path consumes no shelf source (the one
 external input is L328's in-tree measure). Prospective, and labeled
@@ -243,10 +246,14 @@ S-unit family]].
   door and in L576's dossier. The statement's clause (ii) retains the
   historical name; the mathematics it points at is unchanged.
 - [ ] Extend the exclusion to area 2 -- the two-unit-defect component
-  holds a candidate proof at every convergent level,
+  holds a candidate proof at every convergent level j >= 4 (letter-valid
+  words at j = 3),
   [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]] (open on the
-  ledger; its independent audit = the door's pass condition), and the
-  magnitude-2 single-defect component remains the open attack pose:
+  ledger; one independent audit of the repaired dossier filed, ungraded),
+  and the magnitude-2 single-defect component holds a candidate proof at
+  every j >= 4 (letter-valid words at j = 3) as
+  [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
+  (open on the ledger, its audit owed):
   [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|two_defect_frontier]].
 - [ ] The subspace-theorem gcd upper bound on
   [[../library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Bohm-Sontacchi pairs (card claims checked)]] -- finiteness
@@ -258,10 +265,11 @@ S-unit family]].
 
 **Next:**
 
-1. The two-defect frontier: the two-unit-defect component is closed by
-   L576's staircase dossier pending its independent audit -- the door's
-   surviving poses are the audit itself and the magnitude-2 single-defect
-   component, with the fence-posts unchanged (Theorem M's m-band
+1. The two-defect frontier: the two-unit-defect component has a
+   candidate proof in L576's repaired staircase dossier and the
+   magnitude-2 single-defect component one in L587, both open on the
+   ledger -- the open acts are grading L576's filed audit and L587's
+   owed audit, with the fence-posts unchanged (Theorem M's m-band
    confinement; Theorem S's sign wall at area 4, twin-area convention
    flagged on the door).
 2. The BCZ/subspace road: months-scale theory, unwalked; sampled

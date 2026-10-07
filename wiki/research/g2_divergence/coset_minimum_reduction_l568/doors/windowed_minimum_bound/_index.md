@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:18:24Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound
@@ -36,7 +36,7 @@ and [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s
 coset-coherence gap. What is missing is a repulsion mechanism:
 any theorem forcing windowed minima to grow.
 
-**Frontier: the family specification is now fenced from three sides.** Any
+**Frontier: the family specification is fenced from three sides.** Any
 window family carrying the bound must be non-finitary and divergence-only —
 three obstruction certificates, filed with runnable evidence on the
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/forced_window_reduction/_index|forced_window_reduction
@@ -155,7 +155,7 @@ realized by an honest positive integer orbit) shows no cap follows from
 the word ledger plus per-prefix realizability — any proof must consume a
 fixed integer realizer at unbounded precision; L581's corollary closes the
 realizability side (that word is realizable at no fixed integer, so the
-fence is necessarily per-prefix); the per-prefix realizability is now a
+fence is necessarily per-prefix); the per-prefix realizability is a
 theorem for ALL finite words —
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]]:
 every finite nonzero parity word has a convergent positive-integer
@@ -177,11 +177,12 @@ self-contradict — is recorded on
 [[research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_div/_index|h2_cap_div]].
 
 **Design fences on future candidates (test each against them first; each one
-line on cited tier-1 rows).** F-A (tautology): a candidate value-comparable at
-width W — bounded below at W-tame endpoints by c·(orbit value) − C — has
-its clause (iii) equivalent to the face's emptiness: the tame values of a
-divergent orbit are distinct positive integers, so a bounded such
-functional forces finitely many tame times
+line on cited rows: L325 and L259 read tier 1, L326 tier 0).** F-A
+(tautology): a candidate value-comparable at width W — bounded below
+at W-tame endpoints by c·(orbit value) − C — has its clause (iii)
+equivalent to the face's emptiness: the tame values of a divergent orbit
+are distinct positive integers, so a bounded such functional forces
+finitely many tame times
 ([[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](a)(e)'s
 counting); proving its cap IS the kill, never a step toward it. F-B
 (linear corridors): a divergent orbit's value at W-tame times is
@@ -273,7 +274,7 @@ statement-shape ruling on a question posed by the
 the *modulus* question only, and the correction below travels with it —
 never cite the ruling without it.
 **Full-conductor consumption: the mechanism FIRES.** L568's conditional
-reduction quantifies its windows "*at D_k = |2^{A_k} − 3^{K_k}|*" — the
+reduction quantifies its windows "*at D_k = |2^{A_k} - 3^{K_k}|*" — the
 whole composite modulus — and its "*required 2/3-prime identification*"
 names the primes 2 and 3, i.e. the ⟨2⟩-side versus ⟨3⟩-side convention.
 It never quantifies over p^e | D_k. This door's own phrase "per-prime

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-07T19:29:09Z
 ---
 
 # theory/wall/wallb/d4_d5
@@ -149,8 +149,8 @@ replacement spec (the open door). Carries the program charge,
 five-leg admission bar, and leg-(iii) T1/T2/T3 protocol that
 bind the shape rows. Proved; map: charter family.
 
-[[theory/wall/wallb/d4_d5/L302_tao_mechanism/_index|L302_tao_mechanism/]]: STALE VERIFICATION — supply repointed onto tier-1 L571; whole-row
-re-verification owed; not itself refuted. Audit: M2, M5,
+[[theory/wall/wallb/d4_d5/L302_tao_mechanism/_index|L302_tao_mechanism/]]: STALE VERIFICATION — supply repointed onto tier-1 L571; the repointed
+row was adjudicated refuted-as-stated (2026-07-31). Audit: M2, M5,
 partial-sum identity, multiplier sign survive; M3's drift equality
 and M4's sign-blindness have named gaps. L302 (Tao-2019 mechanism
 classification): the strongest known measure-relaxed decrease,

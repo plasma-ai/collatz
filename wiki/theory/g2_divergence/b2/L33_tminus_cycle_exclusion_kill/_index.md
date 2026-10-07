@@ -43,7 +43,7 @@ tier: 1
 depends_on:
   - L32
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-18T13:38:46Z
+updated: 2026-10-07T19:19:49Z
 ---
 
 # theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill
@@ -82,12 +82,14 @@ machinery does and what fixed-level congruence data provably do not.
 **The tight Ax3 is the separating datum.** Lemma M gives Level-M
 members Ax3 with constant error 2^j + 1 at EVERY depth -- no N^(1/2)
 loss, no depth window. Arithmetic members are therefore far inside the
-class boundary; the N^(1/2) slack of L32's Ax3 is consumed only by the
-area's synthetic witnesses (the ghost ray of L34, the two-track member
-of L49). This tight form is also what powers the rigidity theorem on
-L35 (periodic itinerary forces periodic orbit in Level M), whose proof
-consumes 2-adic affine integrality -- a Level-M resource invisible to
-class A.
+class boundary; the N^(1/2) slack of L32's Ax3 is consumed by the
+ghost ray of L34, whose Ax3 is this tight j = 1 form plus the
+logarithmic ghost count, while the two-track members of L49 carry Ax3
+with uniform O(1) error at every depth and consume none of it. Lemma M
+also supplies the class-A side of the rigidity contrast on L35
+(periodic itinerary forces periodic orbit in Level M); the rigidity
+proof itself needs only (WD) and consumes 2-adic affine integrality --
+a Level-M resource invisible to class A.
 
 **Honesty and scope.** Statement (c) is about proofs FROM THE AXIOMS;
 it does not restrict sign-sensitive arguments (3n-1's nontrivial cycles
@@ -170,15 +172,18 @@ scope paragraph (card body, not the statement field) and the consistency
 remark closing [_proof.md](_proof.md) (marked not needed for the proof)
 -- and by nothing else: since that date this folder has changed only in
 those two edits, this card's `tier:` line, `updated:` stamp, Standing
-and Roadmap, the `updated:` stamp and a separator line of `_proof.md`,
-the `verify/` row and `updated:` stamp in `evidence/_index.md`, and the
-added `evidence/verify/` record. The grade's PASS is the tier-1
-acceptance: this card cites the grade (`grade.md`) and the report
-(`report.md`) and asserts no tier of its own. It applies to the
-statement field with its scope paragraph, `_proof.md`,
-`evidence/_index.md` and `evidence/main.py` as they stood on 2026-09-18;
-the statement field, the prose of `evidence/_index.md` and
-`evidence/main.py` are the reviewed bytes, and `_proof.md` is the
+and Roadmap, the 2026-10-07 correction of this card's separating-datum
+paragraph (unreviewed card body: the N^(1/2) slack is consumed by L34's
+ghost ray, not by L49's members, and L35's rigidity proof uses (WD) and
+integrality, not the tight Ax3), the `updated:` stamp and a separator
+line of `_proof.md`, the `verify/` row and `updated:` stamp in
+`evidence/_index.md`, and the added `evidence/verify/` record. The
+grade's PASS is the tier-1 acceptance: this card cites the grade
+(`grade.md`) and the report (`report.md`) and asserts no tier of its
+own. It applies to the statement field with its scope paragraph,
+`_proof.md`, `evidence/_index.md` and `evidence/main.py` as they stood
+on 2026-09-18; the statement field, the prose of `evidence/_index.md`
+and `evidence/main.py` are the reviewed bytes, and `_proof.md` is the
 reviewed text except for the disclosed remark. Findings 2-4 (low, not
 load-bearing, recommended and not applied: write T_b : Z_{>=1} ->
 Z_{>=1}; separate "B(T_minus) is infinite" from "three disjoint cycles"
@@ -211,7 +216,7 @@ walling of its lone recorded attack
 (Nd) shown sharp by the degenerate control) are folded into the standing prose.
 
 - [x] Tier 1: filed at `evidence/verify/refutation_review/` --
-  the subject revision and paths, the fresh-context reviewer's report
+  the subject date and paths, the fresh-context reviewer's report
   with its restatement, fourteen attacks and verdict refutation-failed,
   the reviewer's program and four planted controls with outputs captured
   at filing, and the grade PASS by a grader distinct from author and

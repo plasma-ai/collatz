@@ -30,7 +30,7 @@ status: proved
 tier: 0
 depends_on: [L52, L40]
 created: 2026-07-23T21:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:45:58Z
 ---
 
 # theory/g2_divergence/b1/L149_kl_ladder_rung4
@@ -78,7 +78,7 @@ root m with 3 nmid m (odd or even, cycle member or not), every real
 x >= m, absolute constants, no convergence input anywhere. For
 calibration: the certified 0.640625 clears gamma_3 = 0.6112620, the
 UNTRUNCATED k = 3 value of the Krasikov-Lagarias ladder -- an
-effective-constants statement now beats the ineffective spectrum one
+effective-constants statement beats the ineffective spectrum one
 level down. It also settles a placement question: exponent bands
 near ~0.605-0.611 measured by level-3 congruence methods elsewhere
 in the area are NOT a ceiling for the placement channel -- the
@@ -173,9 +173,11 @@ law for backward steps is sometimes quoted for the two "faces"
 consumed anywhere in this argument -- as the trivial algebra
 X_i < 2^y w inside Lemma F, the truncation window pair
 3^32 > 2^31 and 3^32 < 2^63, and the seed constant (3/64)^(41/64) --
-and each use is re-proved inline. The historical lower-face
-size-law claim (a separate, refuted statement filed under L105) is
-NOT consumed, and this page cites no size law. The proof is
+and each use is re-proved inline. No lower face is consumed: in
+particular not the Cap-2 lower face of
+[[theory/g2_divergence/b1/L105_odd_step_size_law/_index|L105]] (proved,
+tier 0), whose original real-W form is refuted and is filed there in
+repaired integer-W form, and the proof relies on no size law. It is
 self-contained on everything it uses.
 
 **Sign honesty.** The construction is sign-blind: the 3n - 1

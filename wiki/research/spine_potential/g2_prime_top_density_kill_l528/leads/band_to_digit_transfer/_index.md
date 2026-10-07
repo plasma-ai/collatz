@@ -15,7 +15,7 @@ research_state: ready
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-30T18:52:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:20:48Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer
@@ -290,10 +290,11 @@ EXACT_N ⟺ v_2(3^{d_N} b_N + 2^{g_N} − 1) = g_N + d_{N+1}
 Filed relation:
 [[theory/g1_tower/L596_coset_minimum_duality_lemma/_index|L596]] (tier 0 —
 live ledger tier; an outside tier-0 row informs, never supports)
-carries THEOREM U at gap one and the one-way floor
-"`m' < 3^d` ⟹ `m'` is the least representative" (its iff-form recorded
-false) — only that one-way direction is used here, and it is elementary:
-`m' ≡ m (mod 3^d)` with `0 < m' < 3^d` forces `m'` to be the least
+carries THEOREM U at gap one and the exact floor form `m' = r + q·3^d`
+(`r` the least positive representative of `2^{−(d'+1)}` mod `3^d`,
+`q >= 0`) with its iff `m' = r ⟺ m' < 3^d` — only the direction
+`m' < 3^d ⟹ m' = r` is used here, and it is elementary:
+`m' ≡ r (mod 3^d)` with `0 < m' < 3^d` forces `m'` to be the least
 positive residue of its class, proved in place by the division algorithm;
 [[theory/g2_divergence/L557_any_defect_pointwise_identity/_index|L557]]'s proof
 carries representative wrap exclusion in a different conductor
@@ -384,13 +385,14 @@ Caveats that travel with it:
   reference class). The marginal content is effectivity, the explicit
   rate, and the coordinate weld;
 - family-wide corner membership is inherited: NT is
-  certificate-proved (`2^84 < 3^53` per macroletter), the
-  H2/occupancy leg is filed family-wide as **measurement**
-  (`V_j <= 47` at `N = 600`,
-  [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_counting_fence/_index|post_floor_counting_fence]])
-  (clause re-scoped at adjudication — the <= 47 cap is
-  refuted, exact maximum 48 at that horizon; see that page's
-  verification record);
+  certificate-proved (`2^84 < 3^53` per macroletter); the
+  occupancy leg is not closed family-wide — the measured cap
+  `V_j <= 47` at `N = 600` on
+  [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_counting_fence/_index|post_floor_counting_fence]]
+  is refuted (the exact maximum over all 24-macroletter codes at that
+  horizon is 48, attained by `P^5Q^3P^16`; see that page's
+  verification record), so it stands as an exact bounded-horizon
+  computation, not a uniform law;
 - it does **not** pass the
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/stabilization_bridge/_index|stabilization_bridge]]
   bar: the datum is consumed but not through an orbit-level law, and
@@ -529,7 +531,9 @@ recovers
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]]'s
 **Theorem A** (`p_w(K) ≥ τ(K)`); setting `Φ(n) = (x_0+1)2^{αn}` recovers its
 **Corollary A1**, `p_w(K) > κ(K − log₂(x_0+1))`, the published `1.7095`
-slope that page records from its source registry (Dubickas' lower bound for
+slope that
+[[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]](c)
+records from its source registry (Dubickas' lower bound for
 the complexity of Collatz words encoding divergent trajectories); taking the
 two equal factors to be consecutive block copies recovers
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity/_index|repetition_length_rigidity]]'s
@@ -993,15 +997,16 @@ by the extension.
 ### Novelty, stated
 
 The collision mechanism is **published** (Dubickas' complexity lower bound for
-Collatz words encoding divergent trajectories — the `1.7095` slope
-`escape_time_complexity_floor` already records from its source registry) and
+Collatz words encoding divergent trajectories — the `1.7095` slope L544(c)
+records from its source registry, as `escape_time_complexity_floor` notes) and
 **filed** (that page's Theorem A and Corollary A1). Subexponential subword
 complexity for words of the form `⌈θn + κ'log(n+2)⌉`-increments is very
 likely **published in strictly greater generality**: Konieczny and Müllner,
 *Bracket words along Hardy field sequences* (Ergodic Theory Dynam. Systems 44
 (2024) 2621–2648; arXiv:2302.09626) prove bracket words along Hardy field
 sequences are deterministic, i.e. have subexponential subword complexity, and
-(11) is such a bracket word; a conventions-level check against that paper is
+the greedy witness's depth word (the rounding identity of (b)) is such a
+bracket word; a conventions-level check against that paper is
 **not** done here. The residue of novelty in the factor bound is therefore
 **effectivity** — `O(q^4)` with explicit constants where the literature gives
 `e^{o(q)}`. What has no located precedent is the composition: this
@@ -1013,14 +1018,17 @@ they bind digit counts of known integers across two bases, and `m_*` is a
 ### Scope of the flank
 
 Nothing here proves L528, G2′, or Collatz; the corrected cap law does not
-say that this mechanism cannot reach the residual. No claim id is minted. No L596, L594, L577 or L568 clause
-is consumed: the conclusion is absolute seed escape, strictly weaker than
-L568's windowed positive-proportion conclusion, and L568's own row records
-that its unwindowed form is false (witness `39/3 = 13` at offset 202742,
-outside the ruled `[0,200000)` window). The periodic-word case is not touched
-and does not need to be: `floor_forced_word_law`'s periodic closure
-(L268(a)'s sign criterion in anchor coordinates) already kills every periodic
-word outright, so the corner's live enemy set is aperiodic words only.
+say that this mechanism cannot reach the residual. No claim id is minted.
+No L596, L594, L577 or L568 clause is consumed: the conclusion is absolute
+seed escape. L568, refuted as stated and re-scoped in place, carries an
+elementary coset dictionary and a conditional reduction that asserts no
+windowed lower bound; its sieve lemma is a full-period statement only,
+never a windowed one (the window-scope counterexample `39/3 = 13` has its
+quotient at offset 202742, outside the ruled `[0, 200000)` window). The
+periodic-word case is not touched and does not need to be:
+`floor_forced_word_law`'s periodic closure (L268(a)'s sign criterion in
+anchor coordinates) already kills every periodic word outright, so the
+corner's live enemy set is aperiodic words only.
 
 ## Verification record
 

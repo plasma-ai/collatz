@@ -60,7 +60,7 @@ status: proved
 tier: 0
 depends_on: [L250]
 created: 2026-07-24T03:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:19:48Z
 ---
 
 # theory/wall/wallb/d4_d5/L251_stabilization_terrain_closure
@@ -141,24 +141,24 @@ primes, super-Wieferich behavior) are held open as doors, never
 absorbed]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its
-author at tier 0. The prior corpus carried this claim at its highest
-non-kernel scrutiny tier after an independent fresh-context
-adversarial verification: S(b) was re-derived by hand; the
-j-dependence subtlety in Corollary T — the one place a quantifier
-slip could hide — was re-derived on both tracks (fixed j via the
-compatible system over r; across j via the j-independent reduction
-u* == s 2^{-1} mod p^w), covering j >= 2 and j = 1 exactly; kernel
-containment was independently tested across the stall and the stall
-cut confirmed real; the refutation attempt failed. The frozen claim
-row was pointer-grade (the audited claim surface was the program
-page section, from which this statement is rebuilt; the dependency
-list is transcribed from the audit's own enumeration). No tier
-transfers: the machine evidence of this folder re-establishes every
-load-bearing numeric from scratch on this tree. Inputs cited in
+author at tier 0. An independent fresh-context adversarial
+verification is described as having failed to refute the claim: S(b)
+re-derived by hand; the j-dependence subtlety in Corollary T — the
+one place a quantifier slip could hide — re-derived on both tracks
+(fixed j via the compatible system over r; across j via the
+j-independent reduction u* == s 2^{-1} mod p^w), covering j >= 2 and
+j = 1 exactly; kernel containment tested across the stall and the
+stall cut confirmed real. That review read a program-page section
+from which this statement is rebuilt, and no report, grade or
+verification record of it is retained in this repository, so it
+warrants no tier; the machine evidence of this folder re-establishes
+every load-bearing numeric on this tree. Correction of 2026-10-07:
+this paragraph no longer says the claim was carried at a higher tier
+on that review, since no record of it is filed. Inputs cited in
 prose: Theorem D, Lemma B and the conventions block (L206), Theorem
-W and Corollary P with the Wieferich cell verdicts (L210) — outside
-this cluster, cited bare; the 2^64 Wieferich search bound is an
-external computational record, fenced. In-cluster input:
+W and Corollary P with the Wieferich cell verdicts (L210) — cited
+bare; the 2^64 Wieferich search bound is an external computational
+record, fenced. In-cluster input:
 [[theory/wall/wallb/d4_d5/L250_anchor_product_law/_index|L250]] (the
 s-form of the attainment criterion and the anchor-product
 conventions).
@@ -184,16 +184,16 @@ conventions).
   [[research/wall/wallb/d4_d5/stabilization_terrain_closure_l251/doors/super_wieferich_fence/_index|super_wieferich_fence]]
   open: the closure's load-bearing boundary — Wieferich primes beyond the two
   known and w >= 3 sit outside the computed decisions.
-- [ ] Tier 0: author-recorded; the prior corpus's adversarial
-  verification does not transfer, so the tier must be re-earned on
-  this tree before the claim goes load-bearing.
+- [ ] Tier 0: author-recorded; the adversarial verification described
+  under Standing left no retained record, so a tier needs a record
+  filed on this tree.
 
 **Next:**
 
 1. CRT-decompose the membership criterion at composite q and test
    its interaction with the s-law transport at split anchors — the
    first real question of the composite habitat.
-2. Independent fresh-context verification to re-earn the tier; the
+2. Independent fresh-context verification to earn a tier; the
    recorded soft spot is the j-dependence subtlety in Corollary T,
    covered by the two-track derivation.
 3. If the Wieferich search bound moves or a w >= 3 prime appears,

@@ -38,7 +38,7 @@ depends_on:
   - L119
   - L183
 created: 2026-07-23T17:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:44:22Z
 ---
 
 # theory/g0_cycles/L4_conditional_cycle_length_floor
@@ -71,7 +71,7 @@ hypotheses, never facts.
 Supercomputing 81:810 (2025), open access) states verification of convergence
 for all n below 2^71; the per-number machine certificate is falls-below-start,
 which suffices for cycle exclusion directly — a nontrivial cycle with minimum x
-≤ 2^71 would never fall below x. (ii) Hercher's Corollary 29 (J. Integer
+< 2^71 would never fall below x. (ii) Hercher's Corollary 29 (J. Integer
 Sequences 26 (2023), Article 23.3.5): "If X_0 ≥ 1536·2^60 = 3·2^69 then every
 nontrivial cycle contains at least K > 1.375·10^11 odd numbers." Its proof is a
 multi-week C++ computation. The published program is defective *as a certifier*
@@ -113,8 +113,9 @@ version-stable all-m row of Hercher's Corollary 24) needs only the published
 floor, not the 2^71 hypothesis, but shares the program-reliance character of the
 underlying case analyses. The m ≥ 92 clause carries its own provenance: Theorem
 23's iteration consumes Corollary-19-grade C++ case analyses (the same
-program-reliance character) and the printed-false Theorem 21, repaired as
-Theorem 21′ — the machine-checked consumer map of
+program-reliance character) and Theorem 21, whose printed proof has a gap (a
+middle inequality false for l ≥ 2), repaired as Theorem 21′ — the
+machine-checked consumer map of
 [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] covers Theorem 23, so
 the clause stands on the repaired statement; and the "m ≥ 93 is not free" clause
 is the performed stall of
@@ -149,7 +150,8 @@ walled push:
 
 - [x] The next-m-increment push is walled by the performed
   [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119 stall]] — reopening costs
-  floor growth of verification-record scale (X_0 on the order of 2^75):
+  floor growth of verification-record scale (L119 places the floor at which
+  m = 92 clears in (2^73 − 1, 2^74 − 1]):
   [[research/g0_cycles/conditional_cycle_length_floor_l4/doors/next_m_increment/_index|next_m_increment]].
 - [ ] Discharge the program-reliance leg by a hardened re-execution of
   Corollary 29 (race-free, exact or outward-rounded arithmetic):

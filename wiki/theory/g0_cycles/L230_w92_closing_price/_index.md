@@ -33,7 +33,7 @@ status: proved
 tier: 0
 depends_on: [L228, L229, L119, L183]
 created: 2026-07-23T17:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:45:05Z
 ---
 
 # theory/g0_cycles/L230_w92_closing_price
@@ -96,7 +96,12 @@ width test and unique surviving cell]],
 corner denominator]], and
 [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183 supplies
 Theorem 21' at the raised floor]]. The
-cycles shelf holds the [[../library/hercher_2023_no_mcycles_91/_index|Hercher source]] behind this repaired conditional chain, and its [[../library/barina_2020_convergence_verification/_index|Barina card]] grounds C2's floor provenance; the
+cycles shelf holds the
+[[../library/hercher_2023_no_mcycles_91/_index|Hercher source]] behind
+this repaired conditional chain, and the
+[[../library/barina_2025_improved_verification_limit/_index|Barina (2025)
+card]] grounds C2's floor provenance (the reported convergence of every
+n < 2^71, Section 6 and Table 10); the
 [[../library/simons_de_weger_2010_mcycles_bounds/_index|linear-forms shelf's
 Simons-de Weger card grounds C7, the printed ceiling band]].
 

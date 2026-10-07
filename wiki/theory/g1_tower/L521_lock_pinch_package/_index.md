@@ -92,7 +92,7 @@ status: proved
 tier: 1
 depends_on: [L29, L63]
 created: 2026-07-23T22:05:00Z
-updated: 2026-09-19T01:30:00Z
+updated: 2026-10-07T16:46:43Z
 ---
 
 # theory/g1_tower/L521_lock_pinch_package
@@ -193,8 +193,8 @@ failed on the planted defects. The grade is **PASS** with tier 1
 asserted, in the grader's words: "a PASS grade on a refutation-charge
 whole-claim review whose verdict is refutation-failed is the tier-1
 acceptance. This grade is that acceptance for the statement bytes of
-L521 as of 2026-09-18T23:06:10Z. The card records tier 1 citing this
-grade and asserts none of its own." The card asserts no tier of its
+L521 as of 2026-09-18. The card records tier 1 citing this grade and
+asserts none of its own." The card asserts no tier of its
 own and the filing supplied none; the acceptance covers the statement
 bytes as of 2026-09-18T23:06:10Z, which are the current bytes -- the
 statement field, `_proof.md`, `evidence/_index.md` (outside its

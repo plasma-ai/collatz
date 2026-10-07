@@ -36,7 +36,7 @@ status: proved
 tier: 1
 depends_on: [L12, L13]
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-18T21:05:00Z
+updated: 2026-10-07T19:18:43Z
 ---
 
 # theory/g2_divergence/c1/L14_odd_children_rotation
@@ -70,9 +70,11 @@ exactly this convention.)
 **Significance.** This is the cornerstone of the backward-tree structure
 theory: the 3-adic bookkeeping of the backward tree is *exactly* regular.
 Per period 3^h the child residues mod 3^h are a permutation -- an identity
-with zero error, uniform in u and t. Clause (1) rests on
-[[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]]'s branching law;
-the one-third of children divisible by 3 head pure rays by
+with zero error, uniform in u and t. Clause (1) is the odd-child form of
+[[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]]'s branching law,
+derived here directly from the defining equation (L12 itself is consumed
+only in (R), as Standing says); the one-third of children divisible by 3
+head pure rays by
 [[theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]](c), so the
 rotation plus the ray equality tile the whole tree one generation at a
 time. The rigidity clause (R) globalizes L12's one-level-per-odd-step
@@ -223,8 +225,9 @@ stale. The acceptance covers the statement field, [_proof.md](_proof.md),
 `evidence/_index.md` and `evidence/main.py` as they stood on
 2026-09-18T14:25:53Z, which are the current text: since that date this
 folder has changed only in this card's `tier:` line, `updated:` stamp and
-body from Standing onward, the `verify/` row and `updated:` stamp in
-`evidence/_index.md`, and the added `evidence/verify/` record. Any edit to
+body from Standing onward, one Significance sentence on L12's role in
+clause (1) corrected on 2026-10-07, the `verify/` row and `updated:` stamp
+in `evidence/_index.md`, and the added `evidence/verify/` record. Any edit to
 the statement field is a new subject needing its own review. An earlier
 review this paragraph described as of 2026-09-18T14:25:53Z left no record
 and conferred no tier; the filed acceptance supersedes that description. No

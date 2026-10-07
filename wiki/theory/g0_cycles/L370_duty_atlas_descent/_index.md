@@ -68,7 +68,7 @@ status: proved
 tier: 0
 depends_on: [L2, L119, L183, L228, L229, L230]
 created: 2026-07-23T18:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:21:29Z
 ---
 
 # theory/g0_cycles/L370_duty_atlas_descent
@@ -98,7 +98,7 @@ the Archimedean side of the cycle problem cell by cell: at each rung
 m and box cell (K, A) it tests the habitable window (Lemma-F floor
 against width ceiling) and records the survivors. This claim pins
 both halves of the atlas story. On the machine side, the full census
-is certified end-to-end and extended seven rungs past its published
+is certified end-to-end and extended seven rungs past its pinned
 range, with the extension exposing genuinely new terrain: from
 m = 107 the real-window survivor counts strictly overcount the
 integer-live windows (160 windows are certified to contain no odd
@@ -107,11 +107,12 @@ window dichotomy — solutions whose word is a nontrivial power
 u^L — is decoupled from almost everything: Theorem A shows genuine
 cycles never live there, at any rung, unconditionally; emptiness of
 the whole sector below m = 184 needs only two elementary word
-identities, Lemma M, and the m <= 91 exclusion (L119); and the first
-breach at 184 is not a new object but the m = 92 corner window
-(L229, L230) seen through a doubling lens. Descent is therefore
-never a separate purchase: sweeping the corner window would close
-the 184 sector and every higher corner shadow simultaneously.
+identities, Lemma M, and Hercher's printed m <= 91 exclusion [H]
+(carried through L119's ladder); and the first breach at 184 is not
+a new object but the m = 92 corner window (L229, L230) seen through
+a doubling lens. Descent is therefore never a separate purchase:
+sweeping the corner window would close the 184 sector and every
+higher corner shadow simultaneously.
 
 **Layer discipline.** Two statements ride this page and they live at
 different layers. At the m-cycle layer, Theorem A is cap-free and
@@ -142,8 +143,9 @@ the complete chain.
 **Dependency roles.**
 [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2 supplies the
 cycle equation in which periodic words become shadows]], while
-[[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119 supplies the
-m <= 91 base-cycle exclusion]] used below rung 184.
+[[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119 carries the ladder
+behind Hercher's printed m <= 91 base-cycle exclusion and its stall at
+m = 92]]; that exclusion is used below rung 184.
 [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183 carries the repaired
 width-test chain]],
 [[theory/g0_cycles/L228_w92_width_kill/_index|L228 reduces the m = 92 census
@@ -158,15 +160,17 @@ whose repaired ladder underlies this dependency chain]].
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the
 periodic-word descent sector and the m-graded duty atlas around L370]].
 
-**Standing.** Proved. The general-cell descent/hover dichotomy (Theorem 2G)
-holds at every cell with gcd(K, A) >= 2, with the
-[[theory/g0_cycles/L371_t_equals_f/_index|T = F threshold identity that L371
-mints as primary]]; its known wording defect (iterated descent lands at the
-primitive-root cell, not necessarily a coprime cell) is corrected in the
-statement here. The hover branch — everything the dichotomy does not put in
+**Standing.** Proved. The general-cell descent/hover dichotomy (Theorem 2G,
+recorded in the proof, not part of the statement) holds at every cell with
+gcd(K, A) >= 2; this claim consumes only its descent branch, and
+[[theory/g0_cycles/L371_t_equals_f/_index|L371 states the threshold identity
+T = 3^K/Delta exactly and proves T and F never equal]]. The dichotomy's known
+wording defect (iterated descent lands at the primitive-root cell, not
+necessarily a coprime cell) is corrected wherever this page states it. The
+hover branch — everything the dichotomy does not put in
 descent — remains open and quantitatively priced; see the
 [[research/g0_cycles/duty_atlas_descent_l370/doors/hover_branch/_index|hover_branch]]
-door. The 184 boundary cannot be repaired in place; see
+door. No rung-184 instrument moves the 184 boundary; see
 [[research/g0_cycles/duty_atlas_descent_l370/doors/descent_boundary_184/_index|descent_boundary_184]].
 Extending the atlas past m = 112 has named hazards; see
 [[research/g0_cycles/duty_atlas_descent_l370/doors/atlas_beyond_112/_index|atlas_beyond_112]].
@@ -197,9 +201,8 @@ The remaining work is:
    price]] — partial corner progress moves the shadow window
    one-for-one.
 2. Price any quantitative hover attack at the doubled corners (the
-   small-eps even-d cells where
-   [[theory/g0_cycles/L371_t_equals_f/_index|T = F]] holds), not generic
-   cells — that is where hover content persists.
+   small-eps even-d cells, each continued-fraction generation's doubled
+   corner), not generic cells — that is where hover content persists.
 3. Atlas extension is fundable compute: derive the v-box per rung,
    >= 256 fractional bits, record real-window and integer-live
    counts separately.

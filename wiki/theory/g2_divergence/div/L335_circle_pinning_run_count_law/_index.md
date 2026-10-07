@@ -129,7 +129,7 @@ depends_on:
   - L329
   - L330
 created: 2026-07-24T00:20:00Z
-updated: 2026-09-19T01:30:00Z
+updated: 2026-10-07T19:15:15Z
 ---
 
 # theory/g2_divergence/div/L335_circle_pinning_run_count_law
@@ -322,16 +322,15 @@ record reads them (L329(a), (b) and Lemma T in (a)(iv) and (c), the no-11 step
 resting on the pointwise fact L329(b)'s own parenthetical states, as the grader
 notes, with W and its recurrence in the comparison; L325(a) in the orbit
 corollary and (f), L325(c)(5) as the occupancy currency) and read proved, tier
-1, no stale mark in the live ledger at this landing (`wiki/standing.md` as
-of 2026-09-19, the tip this filing builds on, and as regenerated here), their
-records retained under
+1, no stale mark in the live ledger (`wiki/standing.md` as of 2026-09-19 and
+as of 2026-10-07), their records retained under
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/_index|L329's refutation_review/]]
 and
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/_index|L325's refutation_review/]];
 L330 is declared in `depends_on` and only compared ((f)'s
 "supersedes-by-improvement L330(e), which remains true" and "widening
 L330(e)'s beta < 18/25"), consumed by no proof step, its tier-1 record under
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_2/_index|L330's refutation_review/]];
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_2/_index|L330's refutation_review_2/]];
 L327 (tier 0) is a limitation citation only (the FENCES, the proof's Remark,
 the uncited 2^j/3 + 3 figure of Display 2), consumed by no proof step; L93 is
 context only. The acceptance rests on L329 and L325 at tier 1 with no stale

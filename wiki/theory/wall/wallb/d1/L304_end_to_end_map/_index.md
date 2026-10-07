@@ -98,7 +98,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T02:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:25:34Z
 ---
 
 # theory/wall/wallb/d1/L304_end_to_end_map
@@ -175,29 +175,28 @@ unclaimed, the gaps G0/G1/G2' named and open, the BL4 word family standing as
 the wall that shows the top-density horn cannot die to density bookkeeping
 alone\]\].
 
-**Standing.** Proved as stated (see [_proof.md](_proof.md)); every load-bearing
-numeric and every exact form — the two-route D3 evaluator, the even attainers,
-the pd-point form, the anchor, the (x+1)-clock, the exact AF(i) telescope, the
-H1 forcing and H2 pinch in cleared integer form, the BL4 walk, the m(n) sweep —
-is machine-checked by this claim folder's evidence (17 executed checks, exit 0,
-quick and full). Check counting convention: executed check lines, never summary
-banners (an earlier record of this row's machine leg said "20 checks" where the
-pinned artifact printed 19 executed lines plus a banner; counts here are of the
-rebuilt suite). Two display-hygiene records are carried: a broadcast summary
-once drifted to "D3 >= 1" — false on the even side (D3(4) = 0), while the page
-bytes were always correct, and the formal ruling (domain Z_{>=1}, bound D3 >=
-0, ">= 3 at odd" separate, no ">= 1" bound anywhere) is part of the record; and
-BL4's "depths <= 2" is AT PD CHECKPOINTS — the raw walk visits depth 3.
-Verification channel (stated so successors can price it): this row was the
-subject of a dedicated adversarial batch verification (refutation attempted and
-failed) whose verdict is SCOPED "modulo the named premise d1l5_1" — a
-low-impact, interpretive-only scoping (the premise object was held at exhibit
-grade, never minted as a claim) that this rebuild preserves verbatim in the
-statement's deep-top clause; the verifier's record includes a self-caught and
-re-aimed first design of its AF(i) leg, disclosed in its own audit. The
-interface source [[theory/spine_potential/L24_windowed_descent_schema/_index|L24, the
+**Standing.** Proved as stated (see [_proof.md](_proof.md)) and
+author-recorded at tier 0. Every load-bearing numeric and every exact form —
+the two-route D3 evaluator, the even attainers, the pd-point form, the anchor,
+the (x+1)-clock, the exact AF(i) telescope, the H1 forcing and H2 pinch in
+cleared integer form, the BL4 walk, the m(n) sweep — is machine-checked by
+this claim folder's evidence (17 executed checks, exit 0, quick and full;
+counts are of executed check lines, never summary banners). Two
+display-hygiene points are part of the record: "D3 >= 1" is false on the even
+side (D3(4) = 0) — the domain is Z_{>=1}, the bound is D3 >= 0, ">= 3 at odd"
+is a separate statement, and no ">= 1" bound exists anywhere; and BL4's
+"depths <= 2" holds AT PD CHECKPOINTS — the raw walk visits depth 3. A
+dedicated adversarial batch verification of this row (refutation attempted
+and failed), with its verdict scoped "modulo the named premise d1l5_1" (the
+premise object held at exhibit grade, never minted as a claim, and carried in
+the statement's deep-top clause), is described here, but no report, grade or
+verification record of that review is retained in this repository, so it
+warrants no tier. Correction of 2026-10-07: this paragraph and the roadmap no
+longer describe that review as survived on the record, since no record of it
+is filed. The interface source
+[[theory/spine_potential/L24_windowed_descent_schema/_index|L24, the
 windowed-descent interface this row wires the candidate into]] is the one
-in-tree dependency worth a link; L25, L29(1), L63(ii), L315 and the sibling
+in-tree dependency worth a link; L25, L29(i), L63(ii), L315 and the sibling
 engine rows L260/L261 are bare ids, and the amortization shell (see the
 kernel-coverage note above) has no claim of its own; BL4 (wallb_d1_8) and FL3
 (wallb_d1_10) are page-level objects of the old lane with no claim ids — held
@@ -210,9 +209,10 @@ at exhibit grade, cited by alias only.
   Phi-min anchor — and Theorem AF: exact telescope, anchored funding, the
   exhaustive H1/H2 dichotomy with the linear rate and the O(log N / N) pinch,
   BL4 naming the wall.
-- [x] Tier 0 as filed; the row survived a dedicated adversarial batch
-  verification, its verdict scoped modulo the named premise d1l5_1 (exhibit
-  grade, carried verbatim in the deep-top clause).
+- [ ] Tier 1: needs a verification record filed under `evidence/verify/`;
+  the adversarial batch verification described under Standing (verdict
+  scoped modulo the named premise d1l5_1, exhibit grade, carried in the
+  deep-top clause) left none.
 - [x] Evidence green: 17 executed checks, exact arithmetic in every verdict
   path; the amortization lemma is NOT claimed — its exact decomposition into G0,
   G1, G2' is the committed surface.
@@ -227,11 +227,11 @@ at exhibit grade, cited by alias only.
 - [ ] [[research/wall/wallb/d1/end_to_end_map_l304/doors/g0_cycles/_index|g0_cycles]] —
   no nontrivial cycle; independent of the divergence horns, external floors
   cited, never tree-verified.
-- [ ] Kernel coverage: this row was never kernel-checked, and no Lean surface
-  may be minted for it yet — the corpus law (`docs/anatomy.md`) sends a claim to
-  the kernel only after it has earned its tier, and this row stands at tier 0;
-  plank formalization, when it lands after the gate clears, is warranted through
-  the corpus audit manifest.
+- [ ] Kernel coverage: this row was never kernel-checked; under the corpus law
+  (`docs/anatomy.md` "Tiers") dedicated formalization follows independent
+  mathematical verification, which this tier-0 row lacks, though Lean may be
+  used earlier when it helps discovery; plank formalization, when it lands, is
+  warranted through the corpus audit manifest.
 
 **Next:**
 

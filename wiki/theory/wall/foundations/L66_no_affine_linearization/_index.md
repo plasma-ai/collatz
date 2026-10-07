@@ -94,7 +94,7 @@ status: proved
 tier: 0
 depends_on: [L29, L30, L31, L290]
 created: 2026-07-23T21:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:44:12Z
 ---
 
 # theory/wall/foundations/L66_no_affine_linearization
@@ -146,8 +146,11 @@ strengthening of measure data alone crosses from "density zero" to
 "empty".
 
 **Conventions.** C is the charter map; the itinerary conjugacy pi to
-Sigma_GM and h_top(C) = log((1 + sqrt 5)/2) are the terrain of
-[[theory/wall/foundations/L30_golden_mean_conjugacy/_index|L30]]; the
+Sigma_GM is the terrain of
+[[theory/wall/foundations/L30_golden_mean_conjugacy/_index|L30]], and
+h_top(C) = log((1 + sqrt 5)/2) is the golden-mean shift's entropy (the
+log of the Perron root of ((1, 1), (1, 0))) carried to C by that conjugacy
+([_proof.md](_proof.md) (2c)); L30 itself states no entropy; the
 divergence window [log2/log6, 1/2], the trichotomy density tags
 (convergent tail (100)^infinity at 1/3, cycles strictly below
 log2/log6, divergent orbits in the window), and the empirical-limit

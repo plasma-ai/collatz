@@ -52,7 +52,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-23T23:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:44:13Z
 ---
 
 # theory/g2_divergence/div/L326_mod3_sieved_packing_cap
@@ -174,8 +174,11 @@ review's harness is retained verbatim under
 as a reviewer leg, without a report or grade, so it confers no tier. The
 premise
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](b)
-is consumed at the standing on its own card: it reads tier 0 (lowered for want
-of a retained record of its own; as of 2026-09-17 it read tier 1).
+is consumed at the standing on its own card: it reads tier 1 on the
+refutation review and grade filed under its card at
+`evidence/verify/refutation_review/` (it read tier 0 from 2026-09-18T00:26:09Z,
+lowered for want of a retained record of its own, until that record was
+filed).
 
 **Sharp-constant note (tier 0, kernel-anchored).** The filed GLOBAL CAP
 constant (10/9) e^{1/3} = 1.550680... is provably not sharp: the sharper

@@ -51,7 +51,7 @@ status: proved
 tier: 0
 depends_on: [L375]
 created: 2026-07-24T12:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:43:38Z
 ---
 
 # theory/g0_cycles/L337_necklace_gcd_package
@@ -113,23 +113,25 @@ The shell theorem on the same ladder objects is
 
 **The divergence board reads the same forms.** The G2' center gate
 consumes this package's shapes at the S-unit conductors
-|2^A - 3^K|: the ladder transport law of
-[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568 — the
-hover coset at rung k is +-3^b (D_{k-1})^{-1}<2>, verified at its
-eight consecutive certified rung pairs]] is N5's coset shape (a
+|2^A - 3^K|: the transport form +-3^b (D_{k-1})^{-1}<2> that
+[[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|L568's
+windowed_minimum_bound door names as its opening move, from the
+earlier record at its recorded standing]] is N5's coset shape (a
 signed 2-3-smooth unit times the previous determinant's inverse,
 read in <2>-coordinates, 2- and 3-powers interchanging mod D_j via
-2^{p_j} == 3^{q_j}); its conductor step identity
-e_k = 2^a e_{k-1} + 3^{K_{k-1}} e' is an N1 instance, wired on
+2^{p_j} == 3^{q_j}), and that door names N5-general's
+renormalization shape as the general transport form; the conductor
+step identity e_k = 2^a e_{k-1} + 3^{K_{k-1}} e', exact at the
+eight consecutive certified rung pairs of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/_index|L568's
-ladder_step_closure lead]] with the gcd riders answered by N5's
-coprimality and N6; and
-[[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|L568's
-windowed_minimum_bound door names the general transport form —
-N5-general's renormalization shape — as its opening move]]. The
-edge is navigation only: no standing transfers in either direction,
-and L568's ladder includes semiconvergent rungs beyond the
-standard-word levels these closed forms are stated on.
+ladder_step_closure lead]], is an N1 instance, with the gcd riders
+answered by N5's coprimality and N6. The claim
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
+itself was refuted as stated and re-scoped to its elementary coset
+dictionary and conditional reduction; it states no transport law.
+The edge is navigation only: no standing transfers in either
+direction, and L568's ladder includes semiconvergent rungs beyond
+the standard-word levels these closed forms are stated on.
 
 **How to verify.** [_proof.md](_proof.md) derives everything from the
 concatenation law in half a page each: the shared bilinear law is a

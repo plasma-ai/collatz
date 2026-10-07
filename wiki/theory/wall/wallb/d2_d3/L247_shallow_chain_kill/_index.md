@@ -84,7 +84,7 @@ status: proved
 tier: 0
 depends_on: [L196, L200, L558, L559]
 created: 2026-07-24T02:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:19:30Z
 ---
 
 # theory/wall/wallb/d2_d3/L247_shallow_chain_kill
@@ -110,7 +110,9 @@ m = 4 +9/2 datum). Exit 0 = green.
 **Significance.** A conditional terminal kill of the growing-window door's
 horizon program. The horizon schedule is the unique registered s1 rate that
 passes the admission bar (rational c in (0,1) dies by Farkas closure,
-L196; c > 1 is vacuous, L200), and [[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558]]
+L196; c > 1 is parked by L200, which shows only that at c = 2 the bar's
+verification through guaranteed-population residue classes is vacuous and
+claims no kill at c > 1), and [[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558]]
 establishes that the registered fixed-template mechanism cannot close its cone
 through class families. This claim closes the class anyway, by a NEW
 mechanism: alpha = 0 is forced on L558's qualified rows, and the chain ledger
@@ -178,9 +180,11 @@ class-empty conclusion additionally assumes H_Fa. The "only bar-passing
 schedule" clause consumes
 [[theory/wall/wallb/d2_d3/L196_four_family_farkas/_index|L196]] (rational c in
 (0,1) Farkas) and [[theory/wall/wallb/d2_d3/L200_beyond_horizon/_index|L200]]
-(c > 1 vacuity);
-those proved/tier-0 inputs are provisional and cap this consumer at tier 0
-until independently verified, but do not by themselves create a stale edge.
+(the c = 2 park: verification through guaranteed-population residue classes
+is vacuous there; sporadic classes are not excluded and no kill at c > 1 is
+claimed); those proved/tier-0 inputs are provisional and cap this consumer at
+tier 0 until independently verified, but do not by themselves create a stale
+edge.
 
 **Area frame.** [[theory/wall/_index|The wall chapter's post-mortem contract
 discharged in full: what was tried, why it died, and which wall — the

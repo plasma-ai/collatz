@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T20:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:46:07Z
 ---
 
 # theory/g2_divergence/b1/L40_root_uniform_predecessor_pressure
@@ -107,11 +107,14 @@ no residue seeding mod 3^k. The mod-9 window regenerates at every
 fertile node of every backward tree -- that self-similarity is what
 makes the theorem root-uniform. The same is true of the 0.84-strength
 literature machinery: the Krasikov-Lagarias functions phi_k^m(y) are
-defined as infima over ALL targets a == m (mod 3^k) not in a T-cycle,
+defined as infima over ALL targets a == m (mod 3^k) not in a cycle (the
+printed display has 3^j, the surrounding sentences 3^k; printed page 3),
 so root-uniformity is built into the construction, and their Theorem
-2.2 bound holds scale-free for all y >= 0. There is no obstruction at
-the difference-inequality level to root-uniform floors; the open
-direction is only the SIZE of theta.
+2.2 bound phi_k^m(y) >= Delta_1 c_k^m lambda^y holds scale-free for all
+y >= 0, on the classes m == 2 (mod 3), given a feasible solution of
+their linear program at 1 <= lambda <= 2 (printed page 5). There is
+no obstruction at the difference-inequality level to root-uniform
+floors; the open direction is only the SIZE of theta.
 
 **Cousin scope.** The argument uses only the backward-tree algebra of
 C and assumes nothing about forward convergence. Its analogs for
@@ -172,7 +175,8 @@ with L148 and L149 above it in this area. No record of that review
 so it confers no tier; the retained second-route check under
 [[theory/g2_divergence/b1/L81_power_law_size_floor/evidence/verify/_index|L81's
 evidence/verify/]] re-checks only this page's two certificates 2^14 <=
-3^9 and 22^9 <= 2^80 as its L40 interface echo, a fragment that warrants
+3^9 and 22^9 <= 2^80 and the exponent encoding of the floor as its L40
+interface echo, a fragment that warrants
 no tier for the whole row.
 
 ## Roadmap

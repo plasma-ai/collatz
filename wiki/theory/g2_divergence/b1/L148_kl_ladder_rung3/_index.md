@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: [L52, L40]
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:24:56Z
 ---
 
 # theory/g2_divergence/b1/L148_kl_ladder_rung3
@@ -132,9 +132,10 @@ size law for backward steps is sometimes quoted for the two "faces"
 consumed anywhere in this argument -- as the trivial algebra
 X_i < 2^y w inside Lemma F and the truncation window pair
 3^32 > 2^31, 3^32 < 2^63 -- and it is re-proved inline where used;
-the historical lower-face size-law claim (a separate, refuted
-statement filed under L105) is NOT consumed, and this page cites no
-size law. The proof is self-contained on everything it uses.
+the lower faces of L105's size law (whose frozen real-W Cap-2 face
+was refuted and is filed repaired in integer-W form) are NOT
+consumed, and this page cites no size law. The proof is
+self-contained on everything it uses.
 
 **Sign honesty.** The construction is sign-blind: the 3n - 1
 cousin's mod-27 class system is the exact negation relabeling
@@ -193,7 +194,9 @@ second-route check under
 [[theory/g2_divergence/b1/L148_kl_ladder_rung3/evidence/verify/_index|evidence/verify/]]
 (as done for L52), a reviewer leg without a report or grade, so it
 confers no tier. No record of that review (revision, scope, verdict,
-grade) is retained.
+grade) is retained. On 2026-10-07 the size-law paragraph's account of
+L105 and the Next item's account of the six-decimal comparisons were
+corrected to match L105 and the Table 2 card.
 
 ## Roadmap
 
@@ -225,9 +228,10 @@ prose. The verification record and the doors:
    system with the advanced term kept), trading K = 1 for the
    untruncated exponent ~0.611262.
 2. Prove the identity "untruncated C-native supremum = K-L gamma_k"
-   -- three consecutive levels of six-decimal agreement are on
-   record, and a proof would localize the whole effectivity price in
-   the truncation step alone.
+   -- six-decimal agreement is on record at k = 2 and 3, while
+   L149's k = 4 value 0.689109 differs from the printed gamma_4
+   entry 0.6891080 in the sixth decimal place; a proof would
+   localize the whole effectivity price in the truncation step alone.
 
 ## Research
 

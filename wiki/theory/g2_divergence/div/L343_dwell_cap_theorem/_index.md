@@ -73,7 +73,7 @@ depends_on:
   - L330
   - L335
 created: 2026-07-24T11:39:02Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:44:39Z
 ---
 
 # theory/g2_divergence/div/L343_dwell_cap_theorem
@@ -102,7 +102,8 @@ equal path counts, and reference-orbit run caps. Exit 0 = green.
 **Significance.** This is the claim that closed the hover channel of the DIV
 face. Before it, the corpus's hover machinery was conditional:
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](e) made the
-hover channel's death contingent on a per-run dwell cap below 18/25 of capacity,
+hover channel's death contingent on a per-run dwell cap 2^{beta j} with
+beta < 18/25 (capacity to an exponent below 18/25),
 and [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]](f)
 widened the sufficient cap to anything one polylog below capacity -- but no cap
 of any shape was proved. Clause (a) supplies a cap far inside every criterion: 2
@@ -244,10 +245,10 @@ clause.
 
 **Next:**
 
-1. Seven in-tree consumers stand proved at tier 0 -- L341, L393, L413,
-   L535, L540, L565, L566 cite this row -- and each still carries its
+1. Six in-tree consumers stand proved at tier 0 -- L341, L393, L413,
+   L535, L540, L565 cite this row -- and each still carries its
    own verification burden; a dependency audit of this row in any of
-   them now reads it at tier 0 (as of 2026-09-17 it read tier 1). The
+   them reads it at tier 0 (as of 2026-09-17 it read tier 1). The
    remaining citing rows either read tier 0 as well on described
    fresh-context passes whose reports are not retained (L533, L534,
    L547, the corset chain; as of 2026-09-17 they read tier 1), or are

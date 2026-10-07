@@ -40,7 +40,7 @@ lean: Collatz.L582.claim
 depends_on:
   - L260
 created: 2026-07-29T21:15:00Z
-updated: 2026-10-07T06:27:32Z
+updated: 2026-10-07T19:24:56Z
 ---
 
 # theory/g2_divergence/div/L582_finite_word_convergent_completion
@@ -76,7 +76,8 @@ the transport-depletion verdict on the
 route (its first-increment coupling test, answered NEGATIVE), and it
 upgrades the
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/forced_window_reduction/_index|forced_window_reduction]]
-fence (iii)'s 19/19 realizability probe to an exhaustive statement.
+route's Obstruction 3 (its 19/19 realizability probe) to an exhaustive
+statement.
 
 **Novelty, honestly.** No novelty is claimed. The parity-vector
 bijection is folklore (L260's own honesty clause records this); the
@@ -92,14 +93,19 @@ recorded probe.
 bijection step, as the statement's map bracket records]]. L260 is
 author-recorded (tier 0): its kernel declaration `Collatz.L260.claim` and a
 reproduction leg under its `evidence/verify/` are retained, with an
-independent whole-statement fidelity audit on file as of 2026-09-17 that
-asserts no tier, and no graded refutation review. The map bracket was
-reworded once to drop the stale tier gloss on that citation ("L260(T1), tier
-2" became "L260(T1)"); the statement's mathematical content is unchanged, the
-audited text is the statement as of 2026-09-17, which precedes the rewording,
-and `Collatz.L582.claim` is untouched. This card is author-recorded; its
-retained record (the kernel triple and an ungraded fidelity audit) does not
-meet the tier-2 law.
+independent whole-statement fidelity audit on file as of 2026-09-17,
+whose verdict is refuted-as-stated (some clauses of L260's statement are
+not conjuncts of its Lean statement; the T1 realizer and bijection legs
+are) and whose grade, PASS, asserts no tier; no graded refutation review
+is on file. The map bracket was reworded once to drop the stale tier gloss
+on that citation ("L260(T1), tier 2" became "L260(T1)"); the statement's
+mathematical content is unchanged, the text this card's fidelity audit
+read, the statement as of 2026-07-31, is identical to the statement as of
+2026-09-17, the last before the rewording, and `Collatz.L582.claim` is
+untouched. On 2026-10-07 this paragraph's account of L260's audit and of
+the audited text's date was corrected to match those records. This card
+is author-recorded; its retained record (the kernel triple and an
+ungraded fidelity audit) does not meet the tier-2 law.
 
 **Standing.** Kernel-checked and author-recorded (tier 0).
 (i) The named kernel declaration `Collatz.L582.claim` exists and passes
@@ -194,7 +200,7 @@ all-word completion theorem and its executable mathematics survived that
 audit.
 
 That defect is recorded, not erased. The later mainline adoption of
-2026-07-31T14:08:07Z adopted the 652-line non-author
+2026-07-31T14:08:07Z adopted the non-author
 `evidence/verify/fidelity_report.md`, whose overall verdict is
 `fidelity-confirmed` for the whole statement frozen on
 2026-07-31T05:07:52Z, and paired it with the existing kernel triple

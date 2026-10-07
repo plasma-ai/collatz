@@ -32,7 +32,7 @@ status: proved
 tier: 0
 depends_on: [L47, L48]
 created: 2026-07-23T17:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:17:15Z
 ---
 
 # theory/models_computation/L493_m5_survival_lower_bound
@@ -110,8 +110,10 @@ wrapper `run.py` and a provenance note -- kept under
 as a runnable second-route leg without a report, grade or subject revision, so
 it confers no tier; the consumed premises L47 and L48 read tier 1 in the live
 ledger, each on the refutation review filed under its own
-`evidence/verify/refutation_review/` (both read tier 0 as of 2026-09-18).
-This card describes the fresh-context refutation review that produced it:
+`evidence/verify/refutation_review/` (both promoted from tier 0 to tier 1 on
+2026-09-18).
+This card describes the fresh-context refutation review that produced that
+harness:
 the review re-implemented the survival machinery from the statement text alone
 (frozen before any author surface was opened), re-derived the drop identity
 f(j+1) = f(j) - [s_{j+1} = 1] g_j(0)/2^{j+1} exactly to k <= 3000 with its own

@@ -1,8 +1,8 @@
 ---
 name: theory/wall/wallb/d4_d5/L302_tao_mechanism
 desc: |
-  STALE VERIFICATION — supply repointed onto tier-1 L571; whole-row
-  re-verification owed; not itself refuted. Audit: M2, M5,
+  STALE VERIFICATION — supply repointed onto tier-1 L571; the repointed
+  row was adjudicated refuted-as-stated (2026-07-31). Audit: M2, M5,
   partial-sum identity, multiplier sign survive; M3's drift equality
   and M4's sign-blindness have named gaps. L302 (Tao-2019 mechanism
   classification): the strongest known measure-relaxed decrease,
@@ -84,7 +84,7 @@ tier: 0
 depends_on:
   - L571
 created: 2026-07-24T03:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:26:15Z
 ---
 
 # theory/wall/wallb/d4_d5/L302_tao_mechanism
@@ -111,22 +111,26 @@ decrease program: the strongest known theorem of the door's shape --
 decrease demanded almost everywhere rather than everywhere -- placed
 on the program's own axes. The bar frame it is measured against is
 the exclusion ledger
-([[theory/wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]]): door 4
-asks whether a measure statement can carry sign-of-c content, and
-this claim answers for the strongest available mechanism -- it
-cannot, at mechanism level, because every ingredient it reads is
-twin-identical. That makes Tao-2019 (mechanism) an instance of the
-program's recurring pattern: the drift discriminator
-sign(L_q - 2) = sign(q - 4) is a multiplier port shared with the
-Terras instrument
+([[theory/wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]], refuted as
+stated in clause (i)'s compound-member price and consumed by no proof site
+here): door 4 asks whether a measure statement can carry sign-of-c
+content, and this claim's answer for the strongest available mechanism --
+it cannot, at mechanism level, because every ingredient it reads is
+twin-identical -- awaits the M4 joint-invariance bridge named under
+Verification record below and carries no warrant until it is supplied. That
+makes Tao-2019 (mechanism) an instance of the program's recurring pattern:
+the drift discriminator sign(L_q - 2) = sign(q - 4) is a multiplier port
+shared with the Terras instrument
 ([[theory/wall/wallb/d4_d5/L205_terras_instrument/_index|L205]]) and with
 gf1's margin arithmetic (L174/L180) -- three instruments, one port,
 no sign content. The residue it leaves open -- whether the
-exceptional-set structure itself could host a sigma reader -- is
-precisely the question the door's terminal row
+exceptional-set structure itself could host a sigma reader -- is the
+question the door's terminal row
 ([[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]], the
-repaired affine collapse, tier 1) closes within its finite-depth and
-witnessed-inventory fences.
+repaired affine collapse, tier 1) bears on within its finite-depth and
+witnessed-inventory fences; the terminal residue conclusion awaits the same
+joint-invariance bridge, and the residue is held open at the
+sigma_variant_refinement door (Scope below).
 
 **Conventions.** "Density" for the classified statement is
 logarithmic, as the statement itself demands; everywhere else
@@ -143,8 +147,13 @@ classification binds to the reconstruction M1-M5, not to the published text, and
 no line-by-line audit of the paper is claimed
 ([[../library/tao_2019_almost_all_orbits/tao_2019_almost_all_orbits.pdf|the analytic shelf
 holds the Tao 2019 primary text, the binding source for retiring this fence]] --
-reference-only; nothing from the paper is consumed today, and the card's map
-convention differs from the corpus's). The family leg proves fuel inversion at
+reference-only; nothing from the paper is consumed). The paper's map Col
+(3N + 1 on odd N, N/2 on even N) is the corpus's charter map, not this card's
+shortcut T_{q,c} and its Syracuse aggregation. The
+[[../library/tao_2019_almost_all_orbits/theorem_1_3|Theorem 1.3 extraction]]
+(arXiv:1909.03562v7, page 3) states the conclusion with strict
+Col_min(N) < f(N); the statement's `<=` is the weaker form the abstract on
+page 1 prints. The family leg proves fuel inversion at
 q = 5, not falsity of the 5x+1 analog statement. Mechanism-level sigma-blindness
 does not decide whether the full argument's exceptional-set structure admits a
 sigma-variant refinement -- that residue is stated in the claim and held open at
@@ -171,7 +180,7 @@ level — its drift fuel inverts at q = 5 through the shared multiplier
 port — with the source fence kept loud and the one open residue
 routed into the exceptional-set structure, not the mechanism]].
 
-**Standing.** **STALE VERIFICATION — not refuted.** The whole-row
+**Standing.** **STALE VERIFICATION.** The whole-row
 verification on record was graded against a statement whose final
 consequence sentence consumed the refuted-as-stated
 [[theory/wall/wallb/d4_d5/L249_affine_collapse/_index|L249]] to close the
@@ -180,8 +189,9 @@ the M1–M5 reconstruction fragments remain separately supported. The supply
 is repointed onto tier-1 L571 (next paragraph), but no fresh whole-row
 verification has been graded against the repointed statement: the row
 remains author-recorded at status `proved`, tier 0, and may not be newly
-cited until that pass lands.  Stale does not assert that the proposition
-is false.
+cited until that pass lands.  Stale does not by itself assert that the
+proposition is false; the later adjudication of the repointed row as
+refuted-as-stated, and what survives it, is under Verification record below.
 
 The repair's shape was fixed by reconciliation audit and the repoint is
 landed. What the residue closure and the M4 interface consume is the

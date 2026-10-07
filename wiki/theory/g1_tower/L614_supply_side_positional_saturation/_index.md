@@ -130,7 +130,7 @@ status: proved
 tier: 0
 depends_on: [L577, L578, L600, L601, L379, L30, L34]
 created: 2026-07-30T11:04:09Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T19:16:04Z
 ---
 
 # theory/g1_tower/L614_supply_side_positional_saturation
@@ -276,11 +276,14 @@ sweep (Steiner / Simons–de Weger) remains owed. The statement's gloss
   and
   [[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]]
   — COROLLARY 2's named surviving branch (instruments consuming the
-  integrality of `ν(w)`) is now inhabited: the ramp lead's theta kill
-  (tier 0, candidate, conditional on its published import) settles this
-  card's open integrality question on the linear ray, and the surplus
-  demand law is the route-(ii) instrument form. COROLLARY 1's
-  supply-side no-go survives in its finite-prefix reading.
+  integrality of `ν(w)`) is inhabited: the ramp lead carries a tier-0
+  candidate proof, not filed as a claim, that the linear ray's seed is
+  irrational (its integer-increment extension, refutation-failed on the
+  lead's blind re-review of 2026-10-02; the lead's retained evidence
+  legs check even increments only), and
+  the surplus demand law is the route-(ii) instrument form. TIF\* stays
+  open on this card. COROLLARY 1's supply-side no-go survives in its
+  finite-prefix reading.
 
 ## Roadmap
 

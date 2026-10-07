@@ -58,7 +58,7 @@ depends_on:
   - L330
   - L343
 created: 2026-07-27T12:52:50Z
-updated: 2026-10-07T15:54:13Z
+updated: 2026-10-07T16:44:25Z
 ---
 
 # theory/g2_divergence/L565_ks_mass_closing_composite
@@ -121,10 +121,11 @@ threshold arithmetic 0.6637 j > 0.6309 j + 1 <=> j >= 31 for integral j -- a
 statement about the rounded leading slopes only, NOT a comparison of the exact
 functions Theta_eps(j) and r(j) + 1; and the conditional cashing through
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](c) and
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a), both
-of which read tier 0 in the live ledger (lowered for want of a retained record
-of their own; L343 read tier 1 as of 2026-09-18 and L330 as of 2026-09-17), with
-L343 already discharging the hover channel. No unconditional bound on
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a):
+L343 reads tier 0 in the live ledger (author-recorded for want of a retained
+record of its own; it read tier 1 as of 2026-09-17), and L330 reads tier 1 on
+the refutation review filed under its `evidence/verify/refutation_review_2/`,
+with L343 already discharging the hover channel. No unconditional bound on
 the actual lifetime counts N^bT_j, no exhaustive partition of actual runs, and
 no DIV closure survives. The exact-arithmetic author leg (`evidence/main.py`,
 the caps as named hypotheses) and the independent verification leg both support

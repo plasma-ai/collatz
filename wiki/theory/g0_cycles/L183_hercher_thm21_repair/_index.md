@@ -44,7 +44,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:44:13Z
 ---
 
 # theory/g0_cycles/L183_hercher_thm21_repair
@@ -87,8 +87,8 @@ consume window-width bounds of this shape; the crown's width-kill
 arithmetic quotes W_rep's window sum directly. Because the repair is
 strictly tighter at every calibration point and lands in the same
 Lemma-22 cells, Hercher's printed integer ladder -- and with it
-Theorem 23's headline "no m-cycles for m <= 91" -- survives the
-repair unchanged, now with a sound proof underneath.
+Theorem 23's statement "There is no m-cycle with m <= 91" -- survives the
+repair unchanged, with a sound proof underneath.
 
 The honest conditionality is part of the claim: Theorem 21' consumes
 [H] Lemma 8, Lemma 20, Remark 7, Theorem 14 (with its printed

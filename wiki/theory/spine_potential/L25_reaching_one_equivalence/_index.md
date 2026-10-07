@@ -23,7 +23,7 @@ tier: 1
 lean: Collatz.L25.claim
 depends_on: [L24]
 created: 2026-07-23T11:43:30Z
-updated: 2026-09-18T11:30:00Z
+updated: 2026-10-07T19:25:10Z
 ---
 
 # theory/spine_potential/L25_reaching_one_equivalence
@@ -65,8 +65,8 @@ graded independent review whose acceptance, written conditional on L24's
 tier, is in force from this landing; the card cites the grade and asserts no
 tier of its own. The record is retained under
 [[theory/spine_potential/L25_reaching_one_equivalence/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
-as of 2026-09-18 the reviewer (fresh-context session, Claude
-Fable 5.1; `report.md`), reading the statement field, [_proof.md](_proof.md),
+as of 2026-09-18 the reviewer (fresh-context session, Claude Fable 5.1;
+`report.md`), reading the statement field, [_proof.md](_proof.md),
 `evidence/_index.md` and `evidence/main.py` with L24's statement field and
 the two standing rows from a frozen extraction, re-derived the step-fusing
 identities, both strong inductions and the micro-claim v(n) <= k, attacked
@@ -80,8 +80,8 @@ the grader (separately spawned fresh-context session, Claude Fable 5.1;
 both legs with a spot-check of its own (`spot_check.py`), graded the report
 **PASS** and asserted tier 1 for the whole statement field of L25 as of
 2026-09-18, "in force only while L24 stands at tier >= 1 with no stale mark
-in the live ledger", L24's acceptance filed and its tier recorded first. That
-condition is met at this landing: L24 moves to tier 1 on its own graded
+in the live ledger" (the grade's Condition 1). That condition is met at this
+landing: L24 moves to tier 1 on its own graded
 refutation-charge review at the same subject revision, filed under its card
 at
 `wiki/theory/spine_potential/L24_windowed_descent_schema/evidence/verify/refutation_review/`,

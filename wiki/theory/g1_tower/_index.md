@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-09-17T16:43:23Z
+updated: 2026-10-07T19:29:09Z
 ---
 
 # theory/g1_tower
@@ -59,9 +59,10 @@ measure |log2(3) - p/q| > 1/(360 q^14.3) for all p and q >= 1 --
 EIM(14.3, 360, 1), two-sided, strict, no exceptional q --
 derived from Rhin's 1987 Proposition via a certified window and
 exact 10th-power arithmetic; equivalently the CF-denominator
-control q_(k+1) < 360 * q_k^13.3; the G1 u=1 / door G2'-Z kill
-fires at X_f >= 2^295 (threshold certified in (294.03, 294.05) at
-N = O = 10^6). Proved; provenance grade stated on-page.
+control q_(k+1) < 360 * q_k^13.3; under the u=1 depth-reduction
+formula the G1 u=1 / door G2'-Z kill fires at X_f >= 2^295
+(threshold certified in (294.03, 294.05) at N = O = 10^6). Proved;
+provenance grade stated on-page.
 
 [[theory/g1_tower/L376_no_u1_return_pw/_index|L376_no_u1_return_pw/]]: L376 (THEOREM NO-U1-RETURN-PW, the u = 1 gate leg): the
 mantissa-return kill priced by the fenced PW measure. Below the
@@ -273,9 +274,9 @@ removed — divergence is the word condition DIV*, and L527 is
 equivalent to TIF*: every parity word with DIV* and H1 has a 2-adic
 seed ν(w) with infinitely many nonzero bits. The one non-positional
 input is integrality of ν(w) = Bernstein's Φ(w); TIF* slices the
-open half of the Bernstein–Lagarias Periodicity Conjecture. A card
-note: H1 alone forces x_N → ∞ — DIV* is redundant. Equivalent
-formulation, never a reduction. Map: T.
+open half of Lagarias's Periodicity Conjecture. A card note: H1
+alone forces x_N → ∞ — DIV* is redundant. Equivalent formulation,
+never a reduction. Map: T.
 
 [[theory/g1_tower/L602_quasi_affine_reach_package/_index|L602_quasi_affine_reach_package/]]: L602 (the quasi-affine reach package): the theta moves collapse a
 positive block schedule onto a finite rational combination of

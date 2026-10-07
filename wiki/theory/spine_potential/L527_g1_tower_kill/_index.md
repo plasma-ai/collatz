@@ -21,7 +21,7 @@ status: open
 lean: Collatz.L527.statement
 depends_on: [L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:44:52Z
 ---
 
 # theory/spine_potential/L527_g1_tower_kill
@@ -116,10 +116,14 @@ mathematics lives in the tower-descent corpus it names]].
 - [ ]
   [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
   (rank 1): the divergent-side demand rate law, the g1 area's named missing
-  object — a lower bound on the clearance a divergent orbit must produce along
-  canonical next-pd witness windows, measured in even steps and bank churn
-  rather than window length, that no H2 orbit can meet (checked mechanically
-  against H2 overlap and on three test schedules). Proving it closes gap g1.
+  object — a lower bound on the financing cost of clearance along canonical
+  next-pd witness windows that composes with L578's caps and L579's bank
+  telescope into the H1 contradiction, must break when H1 is weakened to
+  unbounded clearance (the H2-overlap check), and is run against four
+  mandatory schedules. The door records that the bar's even-step and
+  bank-churn cost forms are refuted, per window and accumulated; the
+  surviving shapes are a per-orbit ineffective quantifier or a
+  tail-consuming instrument. Proving it closes gap g1.
 - [ ]
   [[research/spine_potential/g1_tower_kill_l527/doors/recycling_funnel/_index|recycling_funnel]]
   (rank 2): the composed no-bounded-recycling law — a tower orbit cannot
@@ -139,13 +143,10 @@ mathematics lives in the tower-descent corpus it names]].
   [[research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_realization/_index|unexplored_leads_realization]].
 
 L577 has independent verification at tier 1; L579 reads tier 1 on the record
-filed under its `evidence/verify/refutation_review/` (lowered on
-2026-09-18T01:58:31Z for want of a retained record, it read tier 0 through
-2026-09-18T05:42:56Z; as of 2026-09-18T00:26:09Z it read tier 1); L578 reads
-tier 0 (author-recorded: no report or grade of the pass it went through is
-retained under its `evidence/verify/`; as of 2026-09-18T00:26:09Z it read tier
-1). L428 remains open; the divergent-side composition is still a mathematical
-obligation.
+filed under its `evidence/verify/refutation_review/`; L578 reads tier 0
+(author-recorded: no report or grade of the pass it went through is retained
+under its `evidence/verify/`). L428 is open; the divergent-side composition is
+a mathematical obligation.
 
 **Next:**
 

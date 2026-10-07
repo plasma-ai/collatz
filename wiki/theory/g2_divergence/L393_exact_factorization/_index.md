@@ -76,7 +76,7 @@ depends_on:
   - L346
   - L535
 created: 2026-07-24T11:54:19Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-07T16:44:00Z
 ---
 
 # theory/g2_divergence/L393_exact_factorization
@@ -121,9 +121,12 @@ Archimedean seed size, which is exactly what
 Proposition U does (the one banked instrument every hypothetical
 fake-DIV witness must be screened against). Clause (d) reduces the
 second cell to terrain already under attack: kill(FD)'s run mass
-rides the same two bands the (S)-leg composite
-[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]]
-finances for kill(S). The floor itself is held by
+rides the same two bands, the corridor middle band and the far band, to
+which the tier-0 L535 weld reduces kill(S);
+[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]],
+refuted as stated and re-scoped in place, records kill(S)'s closing
+shape only as a conditional cashing lemma under five named financing
+hypotheses. The floor itself is held by
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0,
 kernel-checked); a two-band closure would still buy, on the tier-0
 [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]] weld that
@@ -157,7 +160,7 @@ the direction question answered]].
 
 **Current standing.** Recorded by its author in this corpus; row
 tier 0. Clauses (a)+(b) carry a tier-1 fragment warrant, the owner's
-grade on two independent fresh-context cycles cited by revision in
+grade on two independent fresh-context cycles cited by date in
 the verification record below; clauses (c) and (d) have no
 independent verification, and since the ledger's single tier column
 prices the whole statement, they hold the row at 0. Clause (d)'s
@@ -181,7 +184,7 @@ them to integers. On 2026-09-17 the statement text was reworded to
 remove predecessor identifiers and stale standing glosses; its
 mathematical content is unchanged (see the verification record).
 
-Two later changes are disclosed here. On 2026-09-05 the Significance
+Three later changes are disclosed here. On 2026-09-05 the Significance
 and 'Scope and later progress' paragraphs of L325's card body, which
 both records under `evidence/verify/` read as the sole substantive
 premise of (a)+(b), were rewritten to record that L683 supplies the
@@ -194,14 +197,18 @@ to read clause (d) as a second route to the floor beside L683, and the
 post-L683 reading and the scope paragraph to record that L683 with
 L325(e) and clause (a) empties both factorization cells, a contextual
 consequence that takes no tier from this row; none of those edits
-touched the statement or the proof.
+touched the statement or the proof. On 2026-10-07 the body's descriptions
+of L565 were corrected from a financing of the two bands to the
+re-scoped conditional cashing lemma its card carries; the statement and
+proof are unchanged.
 
 **Post-L683 reading.** [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]]
 (tier 0, kernel-checked) gives the reciprocal-sum floor on every
 divergent positive orbit. Combining that theorem with
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
 (tier 1 in the live ledger on the refutation review filed under its
-`evidence/verify/`; it read tier 1 until it was lowered on 2026-09-18)
+`evidence/verify/`; it was lowered to tier 0 on 2026-09-18 for want of a
+retained record and returned to tier 1 on that review)
 empties the whole cofinally-tame side. Hence both the narrow cell reading of
 kill(DIV) used in (a) and the whole-side reading identified by (b) hold
 on that chain of one kernel-checked tier-0 row and one tier-1 row. L683
@@ -259,8 +266,10 @@ awaits its non-author fidelity audit.
 factorization names the two cells, and their emptiness comes from the post-L683
 reading above (L683 at tier 0, kernel-checked, with L325(e) at tier 1, and
 with (a)), not from this row's own warrant. It does not assert the two-band
-closure (that is [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]]'s
-target), only the reduction TO it. The obstruction inventory for the two-band
+closure (which no filed row asserts:
+[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]], refuted
+as stated and re-scoped in place, is a conditional cashing lemma), only the
+reduction TO it. The obstruction inventory for the two-band
 route to kill(FD) lives on the
 [[research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|two_band_residual]]
 door.
@@ -292,7 +301,7 @@ door.
 
 **Next:**
 
-1. two_band_residual -- the same bands L565 finances for kill(S);
+1. two_band_residual -- the same bands the L535 weld reduces kill(S) to;
    one closure would give the floor a second route beside L683
    (tier 0, kernel-checked), screened first against the Proposition-U law.
 2. Adversarial verification of L535 and clause (d)'s composition.

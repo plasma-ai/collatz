@@ -58,7 +58,7 @@ depends_on:
   - L362
   - L583
 created: 2026-07-29T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:46:07Z
 ---
 
 # theory/g2_divergence/div/L581_supercritical_count_escape
@@ -81,9 +81,9 @@ exhibit. Exact int/Fraction arithmetic; exit 0 = green.
 
 ***
 
-**Significance.** The first clause of the
+**Significance.** Clause (ii) of the
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
-door bar carried by proof rather than by candidate design: on every
+door bar, carried by proof rather than by candidate design: on every
 divergent, cofinally-tame germ the strict supercritical candidate fires one
 width up. Through the face freeze on
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]'s ladder this
@@ -112,8 +112,10 @@ row); the creature's hypothesis fails (eventually periodic); the
 constant-stride ghost is not a T-orbit and A, S, nu are undefined on it.
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its author,
-tier 0. The CLAIM sentence carries landed kernel content: the six
-plain-namespace modules at
+tier 0. On 2026-10-07 the Roadmap's account of the corollary's citation
+was corrected from the refuted L584 to its remint L583, which the
+statement cites; the statement is unchanged. The CLAIM sentence carries
+landed kernel content: the six plain-namespace modules at
 `lean/Collatz/G2Divergence/L581_SupercriticalCountEscape/` (`Content.lean`,
 `Clause326iii.lean`, `GlobalCap.lean`, `GlobalCapDischarge.lean`,
 `GlobalCapSharp.lean`, `SharpHeadroom.lean`) prove the three filed
@@ -164,10 +166,13 @@ unchanged by that rewrite, and that report read the earlier text.
   schedule, the proof carries the rotation argument for infinitely
   many positive-time records and states S(N) >= nu(N)/3 (strict when
   nu(N) > 0), B3 decides on exact Fractions and claims only finite
-  growth, and L584 is cited at its repaired statement (tier 0 — its
-  Theorem C core with B_safe >= h' - 2 survived that review's independent
-  attacks). The main cofinally-tame escape theorem — the even-run and
-  crossing lemmas, the three-case analysis, the L325(c) bridge and the
+  growth, and the corollary cites
+  [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]],
+  the remint of L584's surviving core (proved, tier 0 — its Theorem C
+  with B_safe >= h' - 2 survived that review's independent attacks;
+  L584 itself reads refuted in the live ledger and is not consumed).
+  The main cofinally-tame escape theorem — the even-run and crossing
+  lemmas, the three-case analysis, the L325(c) bridge and the
   L326(iii) interface — survived; the verdict is not a counterexample
   to it. The REPAIRED statement's independent re-verification has not
   run; the row stays tier 0.

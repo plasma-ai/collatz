@@ -60,7 +60,7 @@ status: proved
 tier: 1
 depends_on: [L195]
 created: 2026-07-24T03:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:46:33Z
 ---
 
 # theory/wall/wallb/d2_d3/L199_depth_budget_law
@@ -105,7 +105,7 @@ the K-window transition digraph on Z/2^m complete for K >= m, every
 edge realized by a full residue class mod 2^(K+m), with composed
 windows covering K < m. It serves the divergence area the same way:
 [[theory/g2_divergence/L543_depth_mantissa_factorization/_index|L543's
-clauses (d)/(e) (tier 0, warrant outside the tree) state the same
+clauses (d)/(e) (tier 0, author-recorded) state the same
 congruence-realization law in Syracuse-word parametrization —
 realizers of a word with budget E and arrival class mod 2^l occupy
 one class mod 2^(E+l), which is (k, d) = (E, l) here under the word
@@ -114,8 +114,8 @@ supply-chain input to the DEEP branch of
 [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] and
 witness (i) of
 [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]], so a
-re-basing of L543(d)/(e) on this bijection would ground that chain
-in-tree and hand the DEEP consumers this law's
+re-basing of L543(d)/(e) on this bijection would rest that chain on
+this tier-1 row and hand the DEEP consumers this law's
 class-forced-versus-sporadic fence for pricing sporadic realizers.
 
 **Conventions.** Window data and reads as on

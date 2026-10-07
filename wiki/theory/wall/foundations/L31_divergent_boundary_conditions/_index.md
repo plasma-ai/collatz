@@ -99,7 +99,7 @@ status: proved
 tier: 1
 depends_on: [L29, L30]
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-18T21:10:00Z
+updated: 2026-10-07T16:44:00Z
 ---
 
 # theory/wall/foundations/L31_divergent_boundary_conditions
@@ -175,7 +175,7 @@ its shift-side face at the instance-supported grade, never
 theorem-backed: the trichotomy's cycle window and divergence edge
 are sign-sensitive only through the sign of rho — the cousin
 displays (vi) are that grade stated honestly, with the 3n-1 cycle
-inequality reversing and both known positive twin cycles
+inequality reversing and both known nontrivial positive twin cycles
 complying]].
 
 **Standing.** Proved (see
@@ -301,7 +301,9 @@ covers the statement field with its Conventions and Scope paragraphs,
 2026-09-18T14:25:53Z, which are the current text: since that date this
 folder has changed only in this card's `tier:` line, `updated:` stamp and
 body from Standing onward, the `verify/` row and `updated:` stamp in
-`evidence/_index.md` and the added `evidence/verify/` record; any edit to
+`evidence/_index.md`, the added `evidence/verify/` record, and on
+2026-10-07 the Area frame's "both known positive twin cycles", corrected
+to "both known nontrivial positive twin cycles" (Finding 2's count); any edit to
 the statement field is a new subject needing its own review, and the repairs
 the review recommends are open Roadmap items, each an edit to a reviewed
 byte disclosed here when made. Tier 2 is not in question: no Lean

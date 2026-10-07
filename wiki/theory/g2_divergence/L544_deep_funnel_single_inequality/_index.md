@@ -49,7 +49,7 @@ tier: 0
 depends_on:
   - L402
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:19:07Z
 ---
 
 # theory/g2_divergence/L544_deep_funnel_single_inequality
@@ -63,10 +63,14 @@ boundary control, and the 123=3*41 arrival-premium identity.
 ***
 
 **Significance.** This files the deep-funnel single inequality, the third
-witness of the deep funnel in
-[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]] and one of the
-three independent directions used by the DEEP branch of
-[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]].  Its value is the
+witness of the deep funnel in the superseded statement of
+[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]] and one of
+the three directions used by the DEEP branch of the superseded statement of
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] (L418 and
+L417, refuted as written, carry the same inequality).  Both successors were
+refuted as stated by batch fresh-context verification and re-scoped in place;
+neither re-scoped statement uses this inequality, and L566's standing keeps
+only the scalar comparison of (a) as surviving arithmetic.  Its value is the
 single-inequality target and its quantitative fences, not a new solution: the
 inequality's record itself says which low-complexity and Baker-transparent
 designs are already priced out.
@@ -126,15 +130,17 @@ The evidence leg checks that integer identity; it does not pretend to
 reconstruct the five absent constraints.
 
 **Standing and provenance.** Recorded by its author; tier 0.  This proposition
-is quoted from L566, L567, and the v3 pre-repay recurrence page, which record
-the inequality at author-recorded standing; no proof of it is filed in this
+is quoted from the superseded statements of L566 and L567 (L417 and L418
+carry the same inequality) and from the v3 pre-repay recurrence page, which
+records clauses (b)--(d), the rider and the \(123=3\cdot41\) premium; all
+record it at author-recorded standing, and no proof of it is filed in this
 repository.  The card records the statement, not a proof.  Only the elementary
 decimal and density arithmetic is re-derived here.  L402 supplies the
 already-filed occurrence of the shared named constant and stands at tier 0.
-The statement text was reworded to remove predecessor
-identifiers and stale standing glosses; its mathematical content is unchanged;
-there is no verification record to update because the claim has had no
-independent verification.
+The statement text was reworded to remove predecessor identifiers and stale
+standing glosses; its mathematical content is unchanged; there is no
+verification record to update because the claim has had no independent
+verification.
 
 **How to verify.** Read clauses (a)--(e) as a two-register statement:
 the density inequality and decimal bracket are own-voice arithmetic, while
@@ -166,4 +172,4 @@ that this filing clears.
 1. Recover the definitions and exact list (R1)--(R5) from an admissible source
    before any consumer attempts to spend their margins.
 2. Keep the repair rider (e) in force while auditing the single-inequality
-   typing against L567.
+   typing against the funnel identification superseded in L567.

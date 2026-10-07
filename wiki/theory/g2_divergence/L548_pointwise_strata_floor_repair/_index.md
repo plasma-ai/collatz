@@ -133,7 +133,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:44:22Z
 ---
 
 # theory/g2_divergence/L548_pointwise_strata_floor_repair
@@ -151,7 +151,7 @@ transport, DIV bookkeeping, and the f=1 coset identity.
 ***
 
 **Significance.** The periodic-tail and block-tail pieces of the 3-adic
-pointwise kernel now have standalone floors rather than source-registry names.
+pointwise kernel have standalone floors rather than source-registry names.
 The load-bearing wording repairs are inside the proposition: the
 any-alphabet exception is every realized cycle, not an unbounded reading of a
 finite \(\{1,2\}\) census, and K-TAIL explicitly quantifies only over
@@ -176,7 +176,8 @@ complete-period statement**, and the finite index segments \(I\) that F1
 displays are the only place such a bound could live.  This corroborates the
 gap F1 already declares — F1 "identifies an object only on \(f=1\) and
 supplies no lower bound for its coset-segment minimum" — and closes no door:
-L561 gives no bound, in either direction, on any proper segment.  L548's
+beyond the constant pointwise floor \(M_n(k)\ge4\), L561 gives no lower bound
+on the minimum over any proper segment.  L548's
 standing is unchanged by this citation.
 
 **Sign-site.** NPT and BTF are sign-blind after replacing the carry correction

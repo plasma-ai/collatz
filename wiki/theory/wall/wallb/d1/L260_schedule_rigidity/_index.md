@@ -1,8 +1,8 @@
 ---
 name: theory/wall/wallb/d1/L260_schedule_rigidity
 desc: |
-  L260 (schedule rigidity, kernel-checked): a period-p parity word
-  with k ones composes to (3^k x + c_w)/2^p with unique 2-adic
+  L260 (schedule rigidity, partly kernel-checked): a period-p parity
+  word with k ones composes to (3^k x + c_w)/2^p with unique 2-adic
   realizer x_w = c_w/(2^p - 3^k); eventually-periodic words force
   eventual cycles. Supercritical schedules (3^k > 2^p) have
   x_w < 0 — no positive integer realizes one, even eventually —
@@ -126,7 +126,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:10:00Z
-updated: 2026-09-18T08:37:48Z
+updated: 2026-10-07T16:44:37Z
 ---
 
 # theory/wall/wallb/d1/L260_schedule_rigidity

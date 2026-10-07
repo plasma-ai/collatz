@@ -46,7 +46,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-23T23:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:25:24Z
 ---
 
 # theory/g2_divergence/div/L327_occupancy_criterion_capacity
@@ -89,16 +89,19 @@ constants-side instrument that remains fully alive (prices, never closure). What
 survives the localization is exactly the program's live frontier: mechanisms
 whose per-block cap DECAYS in j by coupling occupancy across scales -- the
 run/entry machinery of the lane and the chain-pinning attack carried on L325's
-program door.
+program door. Since L683 proves the floor by another route, this lane is an
+alternative approach to it, as L325's program standing records.
 
-**What this claim does NOT assert.** No occupancy bound beyond
-capacity is proved here -- (a) is a criterion, not a bound; the floor
-itself is open. Nothing claims which occupancies orbits realize: the
-enemy profiles named in (c) (V_j ~ 2^j/j on average, or
-bounded-fraction occupancy on sparse scales) are profile-level
-descriptions of what non-summability under capacity looks like, not
-constructions of orbits. The localization walls packing as the SOLE
-closing mechanism; it does not wall packing as a supplier of
+**What this claim does NOT assert.** No occupancy bound beyond capacity
+is proved here -- (a) is a criterion, not a bound; the floor itself is
+not proved here (it is proved separately by
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], tier 0,
+kernel-checked, by a route outside this lane). Nothing claims which
+occupancies orbits realize: the enemy profiles named in (c) (V_j ~ 2^j/j
+on average, or bounded-fraction occupancy on sparse scales) are
+profile-level descriptions of what non-summability under capacity looks
+like, not constructions of orbits. The localization walls packing as the
+SOLE closing mechanism; it does not wall packing as a supplier of
 constants, nor mechanisms that read orbit structure beyond the value
 multiset.
 
@@ -153,8 +156,8 @@ check reaches). The review's harness is retained verbatim under
 as a reviewer leg, without a report or grade, so it confers no tier. The
 premise
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] is
-consumed at the standing on its own card: it reads tier 0 (lowered for want of
-a retained record of its own; as of 2026-09-17 it read tier 1).
+consumed at the standing on its own card: it reads tier 1, on the graded
+refutation review retained under its own `evidence/verify/`.
 
 ## Roadmap
 

@@ -77,7 +77,7 @@ status: proved
 tier: 0
 depends_on: [L2, L45, L229]
 created: 2026-07-29T13:37:02Z
-updated: 2026-09-09T06:41:50Z
+updated: 2026-10-07T16:45:33Z
 ---
 
 # theory/g0_cycles/L575_corner_deviation_gap_fence
@@ -111,7 +111,7 @@ computed. It is exactly the "positional structure" consumption that
 [[theory/g0_cycles/L5_real_relaxation_barrier/_index|L5]]'s row leaves open,
 and it converts the corner window's word-side design space from open
 terrain into a fenced strip: candidate words have their first two
-deviation levels inside [1, 74] x [2, 190] (and inside
+deviation levels inside [1, 72] x [2, 186] (and inside
 [1, 26] x [2, 114] when the base must be live). Its two standing
 verdicts:
 [[theory/g0_cycles/L574_corner_unit_interval_certificate/_index|L574]]'s
@@ -205,9 +205,10 @@ on 2026-09-04 are re-pointed in the records at their current homes.
 - [x] Laws, caps, and design fence proved and certified two
   independent ways (author legs; the caps additionally re-derived by
   the independent refutation pass).
-- [x] Vacuity verdicts on L573/L574 delivered (both rows now refuted
-  as stated on their own consequence clauses; the fence's verdicts
-  bind their surviving fragments unchanged).
+- [x] Vacuity verdicts on L573/L574 delivered (both rows were refuted
+  as stated on their own consequence clauses and carry repaired
+  statements, proved at tier 0; the fence's verdicts bind their
+  repaired candidate-relevance clauses).
 - [x] Independent adversarial audit returned: refuted-as-stated on
   the unconditional cell identity ([_refutation.md](_refutation.md)).
 - [x] REPAIR: the cell identity is restated under

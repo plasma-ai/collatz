@@ -43,7 +43,7 @@ status: proved
 tier: 0
 depends_on: [L17]
 created: 2026-07-23T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:20:35Z
 ---
 
 # theory/models_computation/L42_cousin_kill_rig
@@ -90,9 +90,10 @@ formalisms in other areas.
 within the schema c -> a^p on De Mol's wiring, an odd input n lands on
 (p n + p - 2)/2, so multiplier and additive constant are coupled
 through p — p = 3 forces +1, and no production-length choice yields
--1. The pivot flip decouples them by exchanging which parity class
-runs the 3x phase; the whole content of the sign lives in the
-orientation of one appended pair plus the unit offset. See
+3n - 1 (the constant -1 arises only at p = 1, with multiplier 1). The
+pivot flip decouples them by exchanging which parity class runs the 3x
+phase; the whole content of the sign lives in the orientation of one
+appended pair plus the unit offset. See
 [_proof.md](_proof.md) for the inventories.
 
 **The bridge identity.** The number-level content of the pivot flip is the
@@ -120,9 +121,9 @@ does not by itself refute a scheme that merely fails to mention the orientation
 — the test is whether the scheme's soundness proof survives the substitution,
 and the harness implements the operational form (SAT on (D', E) = refuted).
 Step-count bookkeeping uses T'-segment costs (n-1 for odd, n for even), which
-differ from D's (n for odd, n+1 for even); no cross-system step-count comparison
-may mix the two. D' also admits a mirrored regular over-approximation, not
-needed by this claim and left unformalized (see the
+differ from D's (n+1 for odd, n for even; L17); no cross-system step-count
+comparison may mix the two. D' also admits a mirrored regular
+over-approximation, not needed by this claim and left unformalized (see the
 [[research/models_computation/cousin_kill_rig_l42/doors/mirrored_regular_invariant/_index|mirrored_regular_invariant]]
 door).
 

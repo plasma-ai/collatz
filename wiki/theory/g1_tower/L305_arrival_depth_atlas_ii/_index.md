@@ -70,7 +70,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T21:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:18:12Z
 ---
 
 # theory/g1_tower/L305_arrival_depth_atlas_ii
@@ -123,8 +123,9 @@ every-horizon demand law of the same band]]; the joint
 wall confrontation that consumes this atlas is
 [[theory/g1_tower/L308_tower_ledger/_index|L308, whose consumed channel
 kills and cascade prior art live under this atlas's fold]] and
-[[theory/g1_tower/L309_tower_forge/_index|L309, whose engineered towers this
-instrument censuses in vivo]].
+[[theory/g1_tower/L309_tower_forge/_index|L309, whose engineered staircases
+instantiate this instrument's D3 profile, pd predicate and Phi ledger
+conventions]].
 
 **Provenance and context.** This claim is part II of the lane's
 arrival-depth atlas; the surrounding exploration -- the lock-pinch

@@ -45,7 +45,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:44:37Z
 ---
 
 # theory/g0_cycles/L167_marf_no_decrease_certificate
@@ -68,8 +68,8 @@ falsifiability. Exact arithmetic, no floats; ~0.1 s.
 
 ***
 
-**Conventions.** T is the honest 2-branch map (not the shortcut):
-T(n) = (3n+1)/2 for n odd, n/2 for n even; T' is the 3n-1 twin. L3
+**Conventions.** T is the honest 2-branch map (the corpus's shortcut
+map): T(n) = (3n+1)/2 for n odd, n/2 for n even; T' is the 3n-1 twin. L3
 denotes log2 3; all L3-linear quantities are carried symbolically
 and signed via the certified enclosure 84/53 < L3 < 485/306.
 U_PRIMARY = {x, x+1, x-1, x+3, 3x+1}. A "certificate" here is a
@@ -89,7 +89,7 @@ order-consuming atom from it. The kill survives every nearby relaxation that
 stays in the class (cutoffs, rescalings, lexicographic stacks, adaptive
 schedules up to K_max) and mirrors to the 3n-1 twin, which pins its nature: the
 language cannot even certify the twin's conjectured descent into its finite
-basins (an open statement in its own right, verified computationally), so this
+basins (an open statement in its own right, observed computationally), so this
 is a death of the certificate format, not evidence about Collatz truth. What
 survives is priced on the doors:
 [[research/g0_cycles/marf_no_decrease_certificate_l167/doors/richer_observables/_index|richer_observables]]

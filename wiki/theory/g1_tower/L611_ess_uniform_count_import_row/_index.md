@@ -47,7 +47,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-30T07:20:00Z
-updated: 2026-10-07T07:52:41Z
+updated: 2026-10-07T19:19:26Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row
@@ -158,7 +158,7 @@ the 1988 paper, is carded at
 [[../library/erdos_stewart_tijdeman_1988_many_solutions/theorem_4|Erdős–Stewart–Tijdeman, Theorem 4]]
 (statement checked against the print, proof not verified); this row
 records it through ESS page 3, not from the print.  (ii) The 2004 carrier,
-pp. 2–3, records Győry–Stewart–Tijdeman–Evertse: for every sufficiently
+p. 3, records Győry–Stewart–Tijdeman–Evertse: for every sufficiently
 large \(r\) there is a rank-\(r\) subgroup of \((\mathbb Q^\times)^n\) and
 infinitely many \(\Gamma\)-equivalence classes of coefficient tuples with
 at least \(\exp(2r^{1/2}(\log r)^{-1/2})\) nondegenerate solutions, so
@@ -172,7 +172,7 @@ print's constant is \(4 + o(1)\) with \(s = |S|\), and the 2004 carrier's
 contradicts coefficient-uniformity at fixed \((n,r)\), which is what this
 row imports.  A later Amoroso–Viada sharpening is named in L580's source
 lead but is not imported or used here because its primary source is not
-pinned on this row.  The pinned carrier also records, on the same page,
+pinned on this row.  The pinned carrier also records, on its page 2,
 Rémond's sharper special case (\(n\ge3\)): at most
 \(2^{n^{4n^2}(r+1)}\) nondegenerate solutions, by a Vojta–Faltings
 method rather than the quantitative Subspace Theorem.  It applies at
@@ -297,8 +297,8 @@ in this corpus.
   at the pin of 2026-07-30T23:11:06Z, graded PASS with tier 1 asserted by
   a separately spawned grader (`depends_on` is empty, so no premise tier
   gated the filing); the report, the reviewer's leg with its run sheet
-  and inputs, the grade, and the parent node's non-author grader's
-  countersign of the earlier booking are retained under
+  and inputs, the grade, and a non-author grader's countersign of the
+  earlier booking are retained under
   `evidence/verify/refutation_review/`.
 - [ ] A further review cycle itemizes the four checklist patterns added
   to `docs/verification.md` after the pin (extremal claims in the
@@ -306,8 +306,8 @@ in this corpus.
   verifier quotations are claims, a cache-reading gate is defective),
   which the grade checked itself and names as an observation, not a
   condition.
-- [ ] Place the Evertse–Győry and Evertse 2004 frozen bytes on the
-  library shelf if the parent elects to carry them.
+- [x] The Evertse–Győry and Evertse 2004 sources are held on their
+  library cards beside the ESS primary.
 
 **Next:**
 

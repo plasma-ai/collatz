@@ -90,7 +90,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T02:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:20:05Z
 ---
 
 # theory/wall/wallb/d1/L298_floor_word
@@ -149,10 +149,13 @@ boundary (dead odd O <= 15, alive odd O >= 17) is exact cell
 arithmetic; WD2 is certificate-level verification of one word's
 profile; WD3 is machine-exhaustive within its loud N <= 45 fence. The
 what-is-NOT-claimed block is part of the committed content: in
-particular the realization fence -- no funded M_seg <= 2 segment
-exists in any examined orbit battery, and whether any integral orbit
-realizes a funded floor segment is open terrain
-(see [[research/wall/wallb/d1/floor_word_l298/doors/floor_realization/_index|the
+particular the realization fence -- natural orbit batteries contain no
+funded M_seg <= 2 segment, while L295's realized-witness addendum
+exhibits five engineered integers (least x_0 = 6,442,450,916) that
+realize a funded floor segment at the tight cell (19, 30), each on
+the word W*(19) as WD1 requires; whether a divergent tail can walk the
+funded M = 2 corridor stays open (L295's not-claimed item (1); see
+[[research/wall/wallb/d1/floor_word_l298/doors/floor_realization/_index|the
 realization door]]); and the census fence -- beyond N = 45 the
 alive/count data is not computed
 (see [[research/wall/wallb/d1/floor_word_l298/doors/census_beyond_fence/_index|the
@@ -182,7 +185,11 @@ ENTAILED by the segment-definition walls (a non-pd prefix forces
 D3(x_1) = 3v(p) - 2(p - 1) in (0, 2], pinning v(p) = floor(2p/3);
 runs <= 2 cap pd-free gaps at 3) -- the walls are mutually
 consistent, and the pin/gap checks are data fidelity rather than
-independent cuts at this depth cap.
+independent cuts at this depth cap. On 2026-10-07 the Scope paragraph
+and the realization Roadmap item were corrected to report L295's five
+realized witnesses at (19, 30); the statement's not-claimed clause
+calling realization by any integral orbit open is left as written,
+pending adjudication.
 
 ## Roadmap
 
@@ -196,9 +203,9 @@ independent cuts at this depth cap.
   independent uniqueness methods.
 - [ ]
   [[research/wall/wallb/d1/floor_word_l298/doors/floor_realization/_index|floor_realization]]
-  -- does any integral orbit realize a funded floor segment? Either direction is
-  decisive: a realizer must walk W*(O) exactly; an exclusion closes the M = 2
-  corridor outright.
+  -- realization of funded floor segments: L295's addendum exhibits five
+  engineered integers realizing one at (19, 30), each walking W*(19) exactly;
+  whether a divergent tail can walk the funded M = 2 corridor is open.
 - [ ]
   [[research/wall/wallb/d1/floor_word_l298/doors/census_beyond_fence/_index|census_beyond_fence]]
   -- the alive/count census beyond N = 45, and a characterization of the counted

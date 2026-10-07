@@ -6,9 +6,9 @@ desc: |
   equivalent to TIF*: every parity word with DIV* and H1 has a 2-adic
   seed ν(w) with infinitely many nonzero bits. The one non-positional
   input is integrality of ν(w) = Bernstein's Φ(w); TIF* slices the
-  open half of the Bernstein–Lagarias Periodicity Conjecture. A card
-  note: H1 alone forces x_N → ∞ — DIV* is redundant. Equivalent
-  formulation, never a reduction. Map: T.
+  open half of Lagarias's Periodicity Conjecture. A card note: H1
+  alone forces x_N → ∞ — DIV* is redundant. Equivalent formulation,
+  never a reduction. Map: T.
 tags: []
 sources: []
 id: L601
@@ -57,7 +57,7 @@ tier: 0
 lean: Collatz.L601.claim
 depends_on: [L527, L529, L577, L379]
 created: 2026-07-30T05:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:45:25Z
 ---
 
 # theory/g1_tower/L601_tape_infinitude_form
@@ -84,9 +84,9 @@ non-positional input in the problem is integrality of `ν(w)`. The
 prosecution of [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]
 steers on this row's iff as its statement of record. `ν(w)` is
 Bernstein's `Φ(w)` verbatim (the classical-contact prose below), so
-TIF* is a slice of the open half of the Bernstein–Lagarias Periodicity
-Conjecture. An equivalence, never a reduction: nothing here prices the
-fight down — it names where the fight is.
+TIF* is a slice of the open half of Lagarias's Periodicity Conjecture
+(stated in Bernstein–Lagarias 1996). An equivalence, never a reduction:
+nothing here prices the fight down — it names where the fight is.
 
 ## Vocabulary
 
@@ -350,7 +350,7 @@ The cylinder identity and the parity-vector bijection are classical
 statement level, untranscribed. The 2-adic seed map is not merely
 analogous to the classical conjugacy: by a machine-checked
 identification (recorded on the dictionary page cited below),
-**ν(w) is [[../library/bernstein_1994_noniterative_2adic/_index|Bernstein's Φ(w) (1994 card: defining expansion, claims checked; proofs not verified)]] verbatim**, and TIF\* is thereby **a slice of the open half of the [[../library/bernstein_lagarias_1996_conjugacy_map/_index|Bernstein–Lagarias Periodicity Conjecture (1996 card: conjugacy displays (1.4)–(1.6) and Appendix A isometry, claims checked; proofs not verified)]]** (eventually periodic word ⟺ rational seed):
+**ν(w) is [[../library/bernstein_1994_noniterative_2adic/_index|Bernstein's Φ(w) (1994 card: defining expansion, claims checked; proofs not verified)]] verbatim**, and TIF\* is thereby **a slice of the open half of the Periodicity Conjecture `Φ(Q ∩ Z_2) = Q ∩ Z_2`, proposed by Lagarias (1985) and stated on page 3 of [[../library/bernstein_lagarias_1996_conjugacy_map/_index|Bernstein–Lagarias 1996 (card: conjugacy displays (1.4)–(1.6) and Appendix A isometry, claims checked; proofs not verified)]]** (eventually periodic word ⟺ rational seed; the inclusion `Φ(Q ∩ Z_2) ⊆ Q ∩ Z_2` is the known half):
 TIF\* asserts non-integrality of `Φ` on the DIV\* ∧ H1 word class. The
 identification is recorded on
 [[research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|the dictionary page]];

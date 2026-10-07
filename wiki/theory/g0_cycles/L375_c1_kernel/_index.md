@@ -32,7 +32,7 @@ tier: 0
 lean: Collatz.L375.claim
 depends_on: []
 created: 2026-07-23T17:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:46:40Z
 ---
 
 # theory/g0_cycles/L375_c1_kernel
@@ -77,8 +77,8 @@ instance it needs, derived self-contained.
 
 **Prior art.** The headline exclusion terrain is not novel: Kevin
 Knight, "Collatz High Cycles Do Not Exist" -- preprint HAL
-hal-04261183 (2023); published in Discrete Mathematics, volume 349,
-issue 3, article 114812 (2026);
+hal-04261183 (2023), catalogued as Discrete Mathematics 349(3)
+(2026), an edition not held or inspected here;
 [[../library/knight_2026_high_cycles/theorem_5_4|Theorem 5.4 in the held
 HAL v1 preprint, with its definitions and unresolved boundary]] -- states
 that no high cycle consists of integers. The source orders positive rational
@@ -86,9 +86,7 @@ cycles by their minima with both length k and odd-term count x fixed.
 The extraction is partial: the trivial-cycle boundary is unresolved, and
 its correspondence with a positive-cycle balanced-necklace exclusion at
 eligible abelianization has not been established. This is a source-use
-limitation on the comparison, not a proof dependency. (The
-bibliographic record here is the corrected one: volume 349 is a
-2026 volume; a "349(3), 2025" citation of the same paper is wrong.)
+limitation on the comparison, not a proof dependency.
 What this claim delivers relative to that record: the coprimality
 law C1 at every reduced slope in [1,2] and every rotation; both
 signs of x, so the twin (3x-1)-cycles on positive integers are
@@ -157,7 +155,7 @@ record.
   (subject revision, paths, verdict), a distinct grader's accepted
   grade, the non-author clean gate and, where one applies, the
   promotion decision record retained under `evidence/verify/`.
-- [x] Novelty bounded against Knight's published exclusion; what
+- [x] Novelty bounded against Knight's high-cycle exclusion; what
   this page adds (C1 at every rotation, both signs, powers, the
   loophole cells) is stated exactly.
 - [x] The

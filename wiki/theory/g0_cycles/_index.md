@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-10-03T00:56:27Z
+updated: 2026-10-07T19:29:09Z
 ---
 
 # theory/g0_cycles
@@ -450,12 +450,12 @@ infrastructure; excludes nothing itself. Proved.
 
 [[theory/g0_cycles/L5_real_relaxation_barrier/_index|L5_real_relaxation_barrier/]]: L5 (real-relaxation barrier): for every floor B >= 1, infinitely
 many pairs (n, k) with 2^n > 3^k admit reals x_j >= B satisfying
-the cycle product identity exactly (equal x_j at upper convergents
-of log_2 3 work). Hence exclusion arguments built solely from the
-identity over R, a floor, and true Archimedean size bounds cannot
-be uniform in k: uniform exclusion must consume integrality,
-orbit-realizability, or the positional structure of rho. Proved;
-map: shortcut T.
+the cycle product identity exactly (equal x_j at every sufficiently
+large upper convergent of log_2 3 work). Hence exclusion arguments
+built solely from the identity over R, a floor, and true
+Archimedean size bounds cannot be uniform in k: uniform exclusion
+must consume integrality, orbit-realizability, or the positional
+structure of rho. Proved; map: shortcut T.
 
 [[theory/g0_cycles/L618_depth_m_collapse_identity/_index|L618_depth_m_collapse_identity/]]: L618 (depth-m collapse identity package, proved): the exact transfer
 determinant identity at every depth m = j - r, with the

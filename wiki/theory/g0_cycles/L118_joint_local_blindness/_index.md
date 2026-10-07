@@ -57,7 +57,7 @@ depends_on:
   - L5
   - L117
 created: 2026-07-23T16:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:44:19Z
 ---
 
 # theory/g0_cycles/L118_joint_local_blindness
@@ -111,7 +111,7 @@ conclusion of parts (B) and (C), are unchanged under either reading
 -- so the blindness verdict survives on both sides of the boundary.
 
 **Layer map (what remains for a profile constraint).** Three local layers are
-now each separately blind: the Archimedean layer -- the real relaxation of the
+each separately blind: the Archimedean layer -- the real relaxation of the
 cycle equation is satisfiable at every scale with flat profiles
 ([[theory/g0_cycles/L5_real_relaxation_barrier/_index|L5, the real-relaxation
 barrier]]) -- the identity layer -- the rotation identity catalog holds
@@ -154,10 +154,11 @@ general_km_connectivity door]] for extending its pure-gamma closure
 past the committed digraph grid. In Syracuse-word parametrization the
 same realization law is
 [[theory/g2_divergence/L543_depth_mantissa_factorization/_index|L543's
-realizer-class clauses (d)/(e) (tier 0, warrant outside the tree):
-exact-word realizers with an arrival class mod 2^l occupy one class
-mod 2^(E+l)]] -- the g2 DEEP supply chain's form, which this bijection
-(or L199's refinement) could re-base in-tree.
+realizer-class clauses (d)/(e) (tier 0, author-recorded, quoted from
+L566 and L567): exact-word realizers with an arrival class mod 2^l occupy
+one class mod 2^(E+l)]] -- the g2 DEEP supply chain's form, whose quoted,
+author-recorded link this bijection (or L199's refinement) could replace
+with an in-tree filed one.
 
 **How to verify.** [_proof.md](_proof.md) derives the orbit affine
 formula, the bijection, the cylinder normal form, and the

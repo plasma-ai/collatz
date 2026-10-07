@@ -42,7 +42,7 @@ status: proved
 tier: 1
 depends_on: [L47, L48]
 created: 2026-07-23T16:40:00Z
-updated: 2026-09-18T07:05:00Z
+updated: 2026-10-07T16:44:31Z
 ---
 
 # theory/models_computation/L498_m3_survival_upper_bound
@@ -226,8 +226,10 @@ confers nothing; the review of record is the one filed above.
 - [ ] Existence of lim N3(k)^(1/k) --
   [[research/models_computation/m3_survival_upper_bound_l498/doors/limit_existence/_index|limit_existence]]
   (dormant); the [[../library/damanik_lenz_2004_uniform_ergodic_theorem/_index|matrix-cocycles shelf
-  holds the Damanik-Lenz uniform ergodic theorem as that door's
-  uniform-convergence input]], unconsumed here.
+  holds the Damanik-Lenz uniform ergodic theorem, for locally constant
+  SL(2,R) cocycles over minimal subshifts with Boshernitzan's condition,
+  as that door's prospective motivation; its identification with the
+  counting cocycle is unresolved]], unconsumed here.
 
 **Next:**
 

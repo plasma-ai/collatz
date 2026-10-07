@@ -195,7 +195,7 @@ depends_on:
   - L320
   - L346
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-07T15:57:38Z
+updated: 2026-10-07T16:46:33Z
 ---
 
 # theory/g2_divergence/z/L583_canonical_word_values_form_all_scale
@@ -222,13 +222,15 @@ three still passes), and Theorem U's occurrence step consumes load-bearing
 tier-0 L346 (with a second tier-0 dependency at the L320(c) band-narrow
 consequence). No counterexample to the mathematical core was found: Lemma P
 (fixed phase and the seven-rung all-phase clause), Lemma D+, Theorem C with
-the (R-a) dissolution, the carry bound, Corollary U's pigeonhole, and the
+the (R-a) dissolution, the carry bound, Corollary U''s pigeonhole, and the
 independently recomputed entering-value constants 67/490/24737 all survived
-the independent exact attacks. That cycle's report and its two legs — the
-disjoint Stern–Brocot recomputation and the executed gate mutation — are
-adopted at
+the independent exact attacks. That cycle's verdict record and its two legs
+— the disjoint Stern–Brocot recomputation and the executed gate mutation —
+are adopted at
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/_index|evidence/verify/]],
-so both the survival and the gate defect re-run from this tree. No external
+so both the survival and the gate defect re-run from this tree; the
+cycle's report itself is adopted whole in L565's verification lane, as that
+record names. No external
 verification tier is asserted. The statement block
 is self-contained except for its explicit dependencies: Lemma P's
 fixed-phase plateau is
@@ -282,8 +284,9 @@ python3 wiki/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/ev
 
 ## Roadmap
 
-- [x] Independent fresh-context adversarial verification ran (the
-  batch fresh-context verification reporting on 2026-07-30, its report
+- [x] Independent fresh-context adversarial verification ran on the L584
+  statement this row remints (the batch fresh-context verification
+  reporting on 2026-07-30, its report
   retained as
   [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|the
   retained verification report under evidence/verify/]]):

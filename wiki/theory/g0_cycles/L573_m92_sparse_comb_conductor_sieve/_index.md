@@ -72,7 +72,7 @@ status: proved
 tier: 0
 depends_on: [L2, L229, L370, L575]
 created: 2026-07-29T13:37:02Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T19:17:43Z
 ---
 
 # theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve
@@ -129,8 +129,9 @@ measure of the distance that remains.
    [[theory/g0_cycles/L575_corner_deviation_gap_fence/_index|the repaired
    L575]]).** Under its stated valuation fence
    v_2(n+1) < A — satisfied at the corner by
-   n+1 < 2^74 < 2^A — a corner candidate word has second deviation
-   level s_2 <= 114, while
+   n+1 < 2^74 < 2^A — a corner candidate word whose first deviation
+   level is s_1 <= 26 (in this family s_1 = t <= 26) has second
+   deviation level s_2 <= 114 (L575's general cap is s_2 <= 186), while
    this proof's tail argument needs r >= 145: the conductor prime
    carries 100% of the candidate-relevant content, on at most 328389
    of the family's 69431718702602833040578557 words (t <= 26,
@@ -167,7 +168,7 @@ c = 1 closure and realize at c* = Delta = 13) and the twin controls
 
 **Standing.** Author-recorded repaired whole. The 25-unit-interval
 sentence is restricted to the exceptional progressions for which its
-tail hypothesis is proved; zero integer measure now follows directly
+tail hypothesis is proved; zero integer measure follows directly
 from the all-member nonintegrality theorem. Candidate relevance reads
 only L575's repaired, explicitly fenced corner caps. The predecessor
 counterexample remains in [_refutation.md](_refutation.md) and is an
@@ -222,38 +223,31 @@ on 2026-09-04 are re-pointed in the records at their current homes.
   and the generated class-table digest is exit-determining.
 - [x] The batch fresh-context verification (report of record at
   `evidence/verify/report.md`): refuted-as-stated on the
-  proof-method sentence (_proof.md:65, "exhaustive log table" vs the
+  proof-method sentence (_proof.md section 3, "exhaustive log table" vs the
   actual prime-cofactor exponent certificate); repaired in place. The
   conductor sieve's mathematics survived all attacks; part (e)'s batch
   reading clears with L575's repair in the same batch. Keeper harness:
   evidence/verify/ (the reviewer's frozen-pin instrument).
-- [x] The later batch corner re-verification returned:
-  REFUTED-AS-STATED (its L573 section,
-  `evidence/verify/corner_rescope_report.md`) —
-  "The repaired proof-method sentence matches the frozen code, and
-  the sparse-comb fixed-cell nonintegrality theorem, 337,650
-  exception classes, 25 base floors, exact tail threshold, and
-  candidate-cap arithmetic survived a new quotient-log/CRT route";
-  the whole-row kill is report-contract part (e) alone: the
-  candidate-relevance clause consumes L575 at tier 0 under the
-  strict batch rule. The repaired
-  clause declares its L575 conditionality explicitly in the
-  statement — a scope annotation, not a math change; the
-  unconditional fixed-cell theorem is untouched. The re-verification's
-  ruling on the record (its L573 section's dependency check, corrected
-  here at 2.14 after a later independent verification found the prior
-  paraphrase invented): the batch rule is ROW-level, never
+- [x] The later batch corner re-verification returned: REFUTED-AS-STATED (its
+  L573 section, `evidence/verify/corner_rescope_report.md`) — "The repaired
+  proof-method sentence matches the frozen code, and the sparse-comb fixed-cell
+  nonintegrality theorem, 337,650 exception classes, 25 base floors, exact tail
+  threshold, and candidate-cap arithmetic survived a new quotient-log/CRT
+  route"; the whole-row kill is report-contract part (e) alone: the
+  candidate-relevance clause consumes L575 at tier 0 under the strict batch
+  rule. The repaired clause declares its L575 conditionality explicitly in the
+  statement — a scope annotation, not a math change; the unconditional
+  fixed-cell theorem is untouched. The re-verification's ruling on the record
+  (its L573 section's dependency check): the batch rule is ROW-level, never
   fragment-level, so the only contract-compliant whole-row verdict was
-  refuted-as-stated even though the verifier independently reproduced
-  the exact L575 fence/caps this row consumes and recorded that its L575
-  refutations (twin-duty sentence, stale check-count prose) "do not
-  mathematically falsify" them. The 2.11 re-scope answers exactly that
-  ruling: the clause now rides L575's stated hypotheses and provisional
-  standing explicitly, and no conditional-clear is claimed from the
-  re-verification —
-  the whole-row verdict stands as filed, with the surviving
-  fixed-cell fragment and the re-scoped clause the row's honest
-  content.
+  refuted-as-stated even though the verifier independently reproduced the exact
+  L575 fence/caps this row consumes and recorded that its L575 refutations
+  (twin-duty sentence, stale check-count prose) "do not mathematically falsify"
+  them. The re-scope answers exactly that ruling: the clause now rides L575's
+  stated hypotheses and provisional standing explicitly, and no
+  conditional-clear is claimed from the re-verification — the whole-row verdict
+  stands as filed, with the surviving fixed-cell fragment and the re-scoped
+  clause the row's honest content.
 - [ ] The exception-specific interval branch that would extend the
   family past h = 13507 -- worth building only if a successor family
   clears the repaired fence first.

@@ -60,7 +60,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-17T18:00:24Z
+updated: 2026-10-07T16:44:12Z
 ---
 
 # theory/g2_divergence/L419_coset_minimum_reduction
@@ -87,19 +87,37 @@ own in this corpus; this includes the 3-adic kernel aggregate. The live
 counter-row is
 [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]] (the
 kernel exact aggregate and pricing). The bookkeeping predicate, not the
-mathematical core, is what fails. The corrected whole proposition is
+mathematical core, is what refutes this card. The qualified successor is
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]], author-recorded at tier 0;
-no standing transfers from the quoted inputs. The statement text was reworded
+no standing transfers from the quoted inputs. L568's own original statement,
+which carried this card's exact and bidirectional reduction with its inputs
+qualified, was in turn refuted as stated by independent batch fresh-context
+verification (its defect record finds no bidirectional inventory map, the
+recursive domain finite data only, the BOTH PRIMES ledger absent from the
+evidence, exhaustiveness a judgment, and shape uniqueness shown only against
+tested forms) and re-scoped in place: what survives there is the
+unconditional elementary coset dictionary (zero-run law, z_max formula, run
+census, twin negation with the sign-split criterion, sieve lemma) and a
+conditional reduction that assumes an inventory theorem the corpus does not
+have. This sentence was corrected on 2026-10-07 to state that re-scoping; it
+had called L568 the corrected whole proposition. The statement text was reworded
 to remove predecessor identifiers and stale standing glosses; its mathematical
 content is unchanged; there is no verification record to update because the
 claim has had no independent verification.
 
 **Artifact record.** The original statement and argument below are retained as
 the artifact of record. Their old standing and roadmap language is historical,
-not a live warrant; the successor carries the qualified proposition and copied
-open work. This card's `routes/**` tree remains in place as the route
-artifact (its pages carry their probes' recorded outcomes); L568 points
-to its two route pages without asserting a local route folder.
+not a live warrant; the successor carries the re-scoped proposition and copied
+open work. The claims the retained Significance leans on,
+[[theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417]] and
+[[theory/g2_divergence/L418_deep_funnel_identification/_index|L418]], are
+themselves refuted as written, with qualified successors
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] and
+[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]]. The route
+pages under this claim's research collection
+(`research/g2_divergence/coset_minimum_reduction_l419/routes/`) remain in place
+as the route artifact (its pages carry their probes' recorded outcomes); L568
+points to its two route pages without asserting a local route folder.
 
 [[research/g2_divergence/coset_minimum_reduction_l419/doors/_index|doors/]]: The
 reduction's owed items as doors: the windowed coset-minimum lower bound (the
@@ -215,8 +233,8 @@ windowed table's constants.
 
 ## Roadmap
 
-Closed -- the false bookkeeping predicate is refuted above. The corrected
-proposition and live work are carried by
+Closed -- the false bookkeeping predicate is refuted above. The re-scoped
+successor proposition and live work are carried by
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]].
 
 ## Research

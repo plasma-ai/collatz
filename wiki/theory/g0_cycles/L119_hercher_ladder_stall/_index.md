@@ -48,7 +48,7 @@ status: proved
 tier: 0
 depends_on: [L183]
 created: 2026-07-23T17:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:44:00Z
 ---
 
 # theory/g0_cycles/L119_hercher_ladder_stall
@@ -168,11 +168,13 @@ consumed is X_0-parametric as printed.
 **Version finding ([HJ] Cor 24 Table 1, line 3).** [HJ] prints
 "m <= 276 -> K > 4.68e18" attributing lines 1-3 to Theorem 21; the
 exact rerun at [HJ]'s own floor shows the true Thm-21 rung at
-m = 276 is 4640282259296926456 (~4.6403e18, which is also what
-arXiv v3 prints), and 4.68e18 is CERTIFIABLY unreachable by the
-attributed mechanism at the stated floor (at the 4.64e18 rung every
-valid m2 is <= 80 and the B1-only width already exceeds the rung
-fraction's distance to delta). The m-threshold 276 is exactly right
+m = 276 is 4640282259296926456 (~4.6403e18; arXiv v3's line 3
+prints the same K value, 4.64e18, but at m <= 369 and attributes it
+to Corollary 19, giving only lines 1-2 to Theorem 21, p. 16), and
+4.68e18 is CERTIFIABLY unreachable by the attributed mechanism at
+the stated floor (at the 4.64e18 rung every valid m2 is <= 80 and
+the B1-only width already exceeds the rung fraction's distance to
+delta). The m-threshold 276 is exactly right
 for the true rung (the fixpoint drops at m = 277). Immaterial to
 Theorem 23 and to everything consumed here, but any citation of
 [HJ] Cor 24 intermediate rows should carry this flag.

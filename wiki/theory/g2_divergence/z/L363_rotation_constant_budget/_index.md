@@ -62,7 +62,7 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-07-24T00:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:21:29Z
 ---
 
 # theory/g2_divergence/z/L363_rotation_constant_budget
@@ -174,25 +174,24 @@ q-| = 1; |L3 - h/q| < 1/(q q')) are named and re-derived where used in
 _proof.md. The claim is word-level exact arithmetic: no orbit statement, no map
 dynamics, no sign content.
 
-**Effectivity companion (waypoint fold, provenance rider).** The
-splice program also delivered, unconditionally, an explicit CF
-growth bound for L3: q_{k+1} < 360 q_k^{133/10} (hence a_{k+1} <
-360 q_k^{123/10}), by chaining the classical consecutive-convergent
-inequality |L3 - h_k/q_k| < 1/(q_k q_{k+1}) against the effective
-irrationality measure |L3 - h/q| > 1/(360 q^{143/10})
+**Effectivity companion (provenance rider).** An explicit CF growth
+bound for L3 holds unconditionally: q_{k+1} < 360 q_k^{133/10} (hence
+a_{k+1} < 360 q_k^{123/10}), by chaining the classical
+consecutive-convergent inequality |L3 - h_k/q_k| < 1/(q_k q_{k+1})
+against the effective irrationality measure |L3 - h/q| > 1/(360
+q^{143/10})
 ([[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], tier 1,
-filed with exactly this bound as EIM(14.3, 360, 1); its provenance
-grade -- primary-confirmed against the held Rhin 1987 Proposition
-(p. 160; claims checked, proof not verified) -- is stated on its page
-and travels with any consumption). What the bound is
-for: it tames monster partial quotients, keeping the log2(3q_k)
-correction in the availability arithmetic additively small at every
-sufficiently large k, so the conditional closure's rung search is
-COMPUTABLY bounded; it does not and cannot serve the lower-bound
-side of availability. This bound is an unminted waypoint of the
-splice program folded here as the budget's effectivity companion;
-consumption trigger: any future load-bearing citation of the growth
-bound itself (beyond this effectivity remark) mints it a row first.
+filed with exactly this bound as EIM(14.3, 360, 1); its provenance grade
+-- primary-confirmed against the held Rhin 1987 Proposition (p. 160;
+claims checked, proof not verified) -- is stated on its page and travels
+with any consumption). What the bound is for: it tames monster partial
+quotients, keeping the log2(3q_k) correction in the availability
+arithmetic additively small at every sufficiently large k, so the
+conditional closure's rung search is COMPUTABLY bounded; it does not and
+cannot serve the lower-bound side of availability. The denominator bound
+is L328's own CF-denominator control form, stated in its statement; the
+partial-quotient form follows from a_{k+1} <= q_{k+1}/q_k and is
+recorded here only as the budget's effectivity companion.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L363 as the constant-budget discharge of its z lane: M2 settled at

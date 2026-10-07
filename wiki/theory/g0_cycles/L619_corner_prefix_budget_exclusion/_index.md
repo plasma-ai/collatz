@@ -65,7 +65,7 @@ tier: 0
 lean: Collatz.L619.claim
 depends_on: [L2, L230, L370, L371]
 created: 2026-07-30T05:41:06Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:19:05Z
 ---
 
 # theory/g0_cycles/L619_corner_prefix_budget_exclusion
@@ -112,8 +112,8 @@ exponent pair.
 
 **Dependency roles.**
 [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2 supplies the
-exact cycle equation a cycle traversal satisfies and the fact that a cycle
-minimum cannot have a preceding strict descent]];
+exact cycle equation a cycle traversal satisfies and the minimum-element
+normalization (a cycle minimum is odd) the minimality residue starts from]];
 [[theory/g0_cycles/L230_w92_closing_price/_index|L230]] and
 [[theory/g0_cycles/L370_duty_atlas_descent/_index|L370]] carry X* and the
 certified corner floor t_0 (with the window's odd count); the dossier never
@@ -163,12 +163,15 @@ evidence and are not comparable with the files the report read, and no
   fixed_conductor_class_demands lead]]); a residue-grade successor to
   this row's budget predicate must be a structural omission proof.
 - The L588-conditional coefficient branch (proof dossier part II) files
-  as a conditional extension when L588's verification settles. Its
-  verification pass returned a statement-surface refutation of L588's
-  unqualified descent-index sentence (exact witness x = 1, outside the
-  corner window); the repair shape is the explicit x > X_w frame the
-  L588 proof itself derives, and every corner-window element satisfies
-  it -- adjudication and repair ride the L588 row, never this one.
+  as a conditional extension when L588's verification settles. L588 is
+  open: its first verification cycle refuted the unqualified
+  first-descent sentence (exact witness x = 1, outside the corner
+  window), and its card now states that sentence under the explicit
+  x > X_w frame its proof derives, which every corner-window element
+  satisfies; the repaired dossier's re-verification refuted it as
+  stated on three scope surfaces, with the word-faithfulness
+  mathematics surviving. Adjudication and repair ride the L588 row,
+  never this one.
 - Depth extension k > 122 is soundness-free on the theorem side: the
   row's own error term needs only k - f < A - K - 74 (~1.2e20), and
   k - f <= A - K for any closing word regardless -- k <= 122 is a

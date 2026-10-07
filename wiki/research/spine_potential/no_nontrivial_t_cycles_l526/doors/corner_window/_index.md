@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-17T08:53:05Z
+updated: 2026-10-07T19:25:34Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window
@@ -389,7 +389,7 @@ can be below 1 at all:
 - **Dual** (finite Fourier inversion of the congruence indicator): with
   `T(k) = prod_j theta(k a_j/Delta)`, the `k = 0` mode is the density
   `|S||C|/Delta`, not `N(t)`, and the expansion carries `e(-kt/Delta)`, so
-  it is phase-sensitive and passes the sixth amendment's filter. This is
+  it is phase-sensitive and passes the relative-phase wall's filter. This is
   the family's only non-circular shape. It dies on a parameter squeeze:
   truncating the `k`-sum requires `T(k)` small for most `k`, while validity
   requires the non-diagonal mass below 1, and the two regimes are disjoint.
@@ -413,8 +413,10 @@ its aggregate stays below 1; that is a question about kernels, not about
 Collatz.
 
 Consequence for this door's residue half: unchanged in shape and one genre
-narrower. The sixth amendment requires the surviving instrument to prove a
-quantity at the actual phase `t = 0` (arg, never `|f(xi)|`); the seventh
+narrower. The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/relative_phase_wall|relative_phase_wall
+page]] requires the surviving instrument to prove a quantity at the actual
+phase `t = 0` (arg, never `|f(xi)|`); the seventh amendment
 bars every invertible modulus below ~1.2e20; this bars normalized-kernel
 aggregates. The surviving object remains the global oriented comparison at
 the full modulus. The one forward artifact the exemplar leaves is the
@@ -465,13 +467,12 @@ unconditional corner corollaries
 ([[theory/g0_cycles/L369_corner_slice_2e58/_index|L369]],
 [[theory/g0_cycles/L371_t_equals_f/_index|L371]]), the free full-window
 kills ([[theory/g0_cycles/L374_m92_free_kills/_index|L374]] -- which
-also proves the wide cells are not FIFO-closable, so honest
-routes are return-time mathematics or the floor raise), and the
-certified duty atlas
+also records that its kills and ladders do not close the m = 94 wide
+cells, a measured boundary (power-law tails), so honest routes are
+return-time mathematics or the floor raise), and the certified duty atlas
 ([[theory/g0_cycles/L370_duty_atlas_descent/_index|L370]]) that makes
-every live set remaining after a floor raise mechanically
-computable. The band
-frontier m = 92 sits just past the printed Hercher ladder
+every live set remaining after a floor raise mechanically computable. The
+band frontier m = 92 sits just past the printed Hercher ladder
 (m <= 91), held on [[../library/collatz_cycles|the collatz
 cycles shelf]] and consumed in-tree through the L183/L119 chain
 above -- the shelf's Hercher card names this door as its

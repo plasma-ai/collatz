@@ -45,7 +45,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:43:57Z
 ---
 
 # theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing
@@ -58,11 +58,13 @@ quantitative-closure objects are not machine-checked.
 
 ***
 
-**Significance.** This files the exact aggregate and pricing quoted by the
-kernel-program door under
-[[theory/wall/wallk/L273_anchored_census_transport/_index|L273]], by witness
-[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]], and by
-[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]].  Its conclusion
+**Significance.** This files the exact aggregate and pricing recorded in item
+(2) of the kernel-program door under
+[[theory/wall/wallk/L273_anchored_census_transport/_index|L273]].
+[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]] and
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]], both refuted
+as stated and re-scoped, name L545 only as a bare id in their defect records,
+as read context and not consumption.  Its conclusion
 is negative but sharp: exact pseudorandomness and the Archimedean counting law
 do not buy the pointwise minima needed at the center gate, so repeating
 Fourier, moment, or completion aggregate calculus is not a funded route.
@@ -80,12 +82,12 @@ without logarithmic floating point:
 The evidence leg evaluates both integer inequalities.  It does not evaluate
 \(N_\tau\), whose definition and data are external to this corpus.
 
-**Clause-level reconciliation.** L568 already quotes the kernel aggregate as
-one component of its reduction, and L567 quotes both the two-sided
-pseudorandomness and counting law as pricing.  This card files the aggregate
-itself rather than presenting those consumer clauses as new consequences.
-The bound that remains absent is still precisely L568's `(MISSING)` clause:
-no pointwise/windowed coset minimum is lower-bounded here.
+**Clause-level reconciliation.** The superseded statements of L567 and L568
+consumed the kernel aggregate; their re-scoped statements do not, and their
+defect records name L545 only as a tier-0 id.  This card files the aggregate
+itself rather than presenting consumer clauses as new consequences.  The bound
+that remains absent is L568's missing object: no pointwise/windowed coset
+minimum is lower-bounded here.
 
 **Sign-site.** The ambient family keeps the \(c=+1/-1\) twin split visible,
 as required by L273's transport discipline.  L273 proves that uncoupled
@@ -97,7 +99,7 @@ retained as quoted terminology and is not reinterpreted here as a new theorem
 about the \(c=\pm1\) transport.
 
 **Standing and provenance.** Recorded by its author; tier 0.  The proposition
-is quoted from the kernel-program door, L567, and L568, which record the kernel
+is quoted from item (2) of the kernel-program door, which records the kernel
 aggregate at author-recorded standing; no proof or independent verification of
 it is present here.  The card records the statement, not a proof.  Only the
 decimal bracket for the exponent is recomputed in this tree, and that
@@ -105,7 +107,10 @@ arithmetic check cannot promote or enlarge the quoted kernel theorems.
 The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no
-independent verification.
+independent verification.  Corrected 2026-10-07: the prose no longer presents
+L567 and L568 as quoting the aggregate, since their re-scoped statements do
+not; the statement's coset-segment family "named by L568" is not named on the
+re-scoped L568 and is left for adjudication.
 
 **How to verify.** First check quotation fidelity against item (2) of the
 [[research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program/_index|kernel K program door]]:
@@ -120,7 +125,8 @@ or completion objects.
 quoted kernel, prove the counting law, adopt the pointwise strata floors as
 originally worded, or establish any pointwise/windowed minimum.  It also
 claims no tier beyond the author-recorded one.  The only fundable residual
-named here is L568's still-open coset-segment minimum family.
+named here is the lower bound on windowed coset minima that L568's
+conditional reduction leaves missing.
 
 ## Roadmap
 

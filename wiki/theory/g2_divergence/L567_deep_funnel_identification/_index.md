@@ -37,7 +37,7 @@ depends_on:
   - L548
   - L568
 created: 2026-07-27T12:52:50Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T16:45:33Z
 ---
 
 # theory/g2_divergence/L567_deep_funnel_identification
@@ -77,8 +77,9 @@ runnable harness beside it at
 `evidence/verify/harness/`. The statement now
 carried is the re-scoped warranted clause set: the depth-mantissa identity,
 the conductor/subgroup obstruction, and the conditional transfer. The original
-statement is superseded -- retained in git and quoted whole in the report's
-restatement -- and, per the L416--L419 precedent, a superseded statement
+statement is superseded -- retained in git and paraphrased, with its
+"ONE object" clause quoted, in the report's restatement and strongest-attack
+sections -- and, per the L416--L419 precedent, a superseded statement
 stays citable, never relied on. What survives, warranted: the depth-mantissa
 identity, with elementary proof (subtracting the displays gives
 x - x' = 2^d m - 2^{d'} m'; for d < d' factor out 2^d and the remaining

@@ -37,7 +37,7 @@ status: proved
 tier: 1
 depends_on: [L328]
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-18T08:17:00Z
+updated: 2026-10-07T16:44:59Z
 ---
 
 # theory/g1_tower/L376_no_u1_return_pw
@@ -81,10 +81,11 @@ alone — so clause (a) consumes no transcendence input; above the
 fence the area's depth law
 ([[theory/g1_tower/L328_rhin87_effective_measure/_index|L328, supplying the
 effective irrationality measure eim(14.3, 360, 1) that clause (b)
-consumes]]) takes over at exponent 14.3. The collapse is 7.3x at
-the benchmark (2^47 against
-2^295), and the fence is never the binding constraint — the floor
-is: coverage grows only as sqrt(2^F). What the theorem leaves alive
+consumes]]) takes over at exponent 14.3. At the benchmark the kill
+threshold drops from 2^295 to 2^47 (about 6.4x in the exponent); the
+reduction collapse of N* in [coverage.md](coverage.md) section 3 is
+about 7.3x, tending to 14.3/2 = 7.15. The fence is never the binding
+constraint — the floor is: coverage grows only as sqrt(2^F). What the theorem leaves alive
 is exactly the above-hyperbola region (large-E returns), collapsed
 by [[theory/g1_tower/L377_u1_residual_collapse/_index|L377]], and the
 u >= 2 face with (t1), which ride

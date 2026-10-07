@@ -80,7 +80,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-07-24T02:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:22:47Z
 ---
 
 # theory/wall/wallb/d2_d3/L301_horizon_non_closure
@@ -109,14 +109,17 @@ deep-ender censuses at bitlen 16/18/20. Quick ~0.2 s, full
 wall program registered certificates whose window length GROWS with the
 start (escape coordinate: fixed K, against the fixed-template kill
 L167), and the horizon schedule k(x) = floor(log2 x) is the door's only
-bar-passing shape: the shorter rates c < 1 die by a four-family Farkas
-argument (L196) and c > 1 is beyond every start's pinnable bit budget
-(L200). This claim is what "passing the bar" at the horizon actually
-consists of, and it is deliberately double-edged. On one edge, the kill
-under escape genuinely does not extend: alpha = 0 is forced, the
-remaining cone is nonempty, and no class-realizable family closes it —
-the fixed-K escape succeeds exactly as the door demanded. On the other
-edge, the price of the escape is the whole Archimedean atom: growth
+bar-passing shape: the shorter rational rates c < 1 die by a four-family
+Farkas argument (L196) and c > 1 is beyond every start's pinnable bit
+budget (L200). This claim is what "passing the bar" at the horizon
+consists of, and it is double-edged. On one edge, the kill does not
+transport under the escape: alpha = 0 is forced and the remaining cone
+is nonempty (parts (i)-(ii), which survived as fragments), while the
+non-closure through class-realizable families, part (iii), is refuted
+as stated here and is carried by the successor
+[[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558]],
+whose part (iii) consumes L198 (tier 0) and L199 (tier 1). On the
+other edge, the price of the escape is the whole Archimedean atom: growth
 pays the +k(L3 - 1) climb gain only by zeroing alpha, which leaves a
 pure 2-adic/congruence functional — and that surviving class is
 precisely what the chain ledger
@@ -125,9 +128,10 @@ the refuted [[theory/wall/wallb/d2_d3/L246_chain_ledger/_index|L246]])
 telescopes against, conditionally on the H_Fa chain supply
 ([[theory/wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]]). The
 escape from the old kill and the exposure to the new one are the same
-event; this row records the first half timelessly, as the non-closure
-statement about L167's cone that holds independently of the validity
-half's conditional resolution (L247).
+event. This row records the first half, the non-closure statement about
+L167's cone, which does not depend on the validity half's conditional
+resolution (L247); as filed here it is refuted as stated, and L558 is
+its successor.
 
 **Conventions.** Map T (shortcut convention), q = 3 with no general-q
 claim on this page. All committed sign decisions are integer power
@@ -166,18 +170,18 @@ r <= 16 exhibits unconditional), by a NEW mechanism (the chain ledger,
 [[theory/wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559]]), not by
 L167's.
 
-**Area frame.** [[theory/wall/_index|The wall chapter's double-edged grading
-recorded timelessly: the escape from the fixed-template kill genuinely
-succeeds — alpha = 0 forced, the remaining cone nonempty, no class
-family closes it — at the price of the whole Archimedean atom, and the
-non-closure half stays true about the kill's cone even with the class
+**Area frame.** [[theory/wall/_index|The wall chapter's double-edged grading:
+the escape from the fixed-template kill — alpha = 0 forced, the
+remaining cone nonempty, the class-family non-closure carried by the
+successor L558 — costs the whole Archimedean atom, and the class is
 conditionally dead, on H_Fa, by a different wall]].
 
 **Standing.** **REFUTED AS STATED.** The frozen part-(iii) consuming
 passage imports L199's depth-budget law and L198's coupled per-K survival,
 and its consequence sentence imports L247's no-valid-member kill.
 All three stood at tier 0 at verdict filing, so they are unproved
-load-bearing premises under the pre-committed grading instrument.
+load-bearing premises under the pre-committed grading instrument; on the
+live ledger L199 stands at tier 1, and L198 and L247 at tier 0.
 
 This is a proof-standing refutation: it is not a counterexample to
 the proposition.  Parts (i) and (ii)—the exact family responses,
@@ -193,7 +197,7 @@ row, minted as its own claim, is
 dependencies forward, at the chain rows L246-L248 that CONSUME it — an
 inverted orientation not reproduced here. The prior verification history's
 second confirmation was recorded as an attestation only, with no separate
-artifact filed — demandable, and priced accordingly.
+artifact filed, so it carries no verification warrant.
 
 ## Roadmap
 

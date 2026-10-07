@@ -50,7 +50,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:05:00Z
-updated: 2026-09-18T08:15:52Z
+updated: 2026-10-07T16:45:29Z
 ---
 
 # theory/g2_divergence/b1/L9_bad_set_structure
@@ -106,13 +106,16 @@ the evidence exercises them on the 3n-1 cousin, whose bad-set analog is
 genuinely inhabited (the cycle through 5). Part (b) is exactly where the
 3n+1-specific input enters, and it enters as literature: V = 2^68 is
 Barina's computational verification (D. Barina, "Convergence verification
-of the Collatz problem", J. Supercomputing 2020; every n <= 2^68 reaches 1
-under C). This corpus cites that verification and does not re-run it
-([[../library/barina_2020_convergence_verification/_index|the cycles shelf's held Barina 2020
-card grounds the floor input at exactly that cited-not-rerun
-strength]]); the
-evidence here checks the floor's LOGIC (a verified prefix forces orbit
-values of B-elements above it) and small-scale consistency, nothing more.
+of the Collatz problem", J. Supercomput. 77 (2021), online 2020), which
+reports convergence for all numbers below 2^68 under descent semantics; the
+in-statement hypothesis "every n <= 2^68 reaches 1 under C" is literally
+stronger than that report, by the endpoint and the step from descent to
+reaching 1. This corpus cites that verification and does not re-run it
+([[../library/barina_2020_convergence_verification/_index|the cycles
+shelf's held Barina 2020 card grounds the floor input at exactly that
+cited-not-rerun strength]]); the evidence here checks the floor's LOGIC
+(a verified prefix forces orbit values of B-elements above it) and
+small-scale consistency, nothing more.
 Nothing in this claim asserts B is empty; the decomposition (c) is
 exhaustive but silent on which face, if either, is inhabited.
 
@@ -183,7 +186,9 @@ the card itself says confers no tier; as encouragement it adds nothing beyond
 the card's own `status: proved`" -- while recording that "A stricter reading
 would treat any description of prior attacks as excluded unless deliberately
 supplied for a second cycle and require a fresh reviewer"; the record's filing
-page states the ruling.
+page states the ruling. Post-review clarification of 2026-10-07: the Honesty
+paragraph now states the source's strict endpoint and descent semantics beside
+the floor hypothesis (the review's first finding); the statement is unchanged.
 
 ## Roadmap
 

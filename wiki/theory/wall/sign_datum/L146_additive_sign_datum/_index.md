@@ -107,7 +107,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T20:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:43:38Z
 ---
 
 # theory/wall/sign_datum/L146_additive_sign_datum
@@ -297,11 +297,13 @@ engine-format delta -- certified floor minus one-step ceiling,
 7/16 - log2(1307500/10^6) = 0.05068..., bracketed exactly in
 (0.0506, 0.0507) -- which is what the stress-test calibration of
 [[theory/wall/sign_datum/L154_signed_term_stress_test/_index|L154]] certifies; and
-(B) the in-class additive-constant gap -- the distance from the
-class-format bracket (0.4393, 0.4495) to the genuine-C certificate
-0.5820 / ceiling 0.6113 (L130), pinned unconditionally to
-[0.1597, 0.1708] (L160, L175). Both are calibration context only;
-nothing on this page builds on them.
+(B) the additive-budget price -- gamma(C1=0) - gamma_w, the C1 = 0
+control's exponent in [0.6092, 0.6102] minus the windowed bracket
+gamma_w in (0.4393, 0.4495) of the L130 format -- pinned
+unconditionally to [0.1597, 0.1708] (L160, L175); the decimal
+differences of {0.6113, 0.5820} against that bracket are display
+distances bracketing (B), not (B) itself (L160 (iv)). Both are calibration
+context only; nothing on this page builds on them.
 
 **Computability.** Everything in P1-P3 is exact integer arithmetic,
 computable along any finite orbit segment or backward chain: c is

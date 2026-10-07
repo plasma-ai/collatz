@@ -6,9 +6,10 @@ desc: |
   EIM(14.3, 360, 1), two-sided, strict, no exceptional q --
   derived from Rhin's 1987 Proposition via a certified window and
   exact 10th-power arithmetic; equivalently the CF-denominator
-  control q_(k+1) < 360 * q_k^13.3; the G1 u=1 / door G2'-Z kill
-  fires at X_f >= 2^295 (threshold certified in (294.03, 294.05) at
-  N = O = 10^6). Proved; provenance grade stated on-page.
+  control q_(k+1) < 360 * q_k^13.3; under the u=1 depth-reduction
+  formula the G1 u=1 / door G2'-Z kill fires at X_f >= 2^295
+  (threshold certified in (294.03, 294.05) at N = O = 10^6). Proved;
+  provenance grade stated on-page.
 tags: []
 sources: []
 id: L328
@@ -44,7 +45,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T12:58:31Z
+updated: 2026-10-07T16:46:15Z
 ---
 
 # theory/g1_tower/L328_rhin87_effective_measure
@@ -127,11 +128,12 @@ directed by Rhin himself, p. 82 Proposition III-1.1 (the page image
 is held at `evidence/assets/wu2000_p82_prop_III_1_1.png` as a
 committed input), Waldschmidt's lecture notes (IMSc Report 116, ch. 12),
 and Simons-de Weger's Lemma 12 proof as the authors' later revision prints
-it -- plus two digit-level
-cross-checks (Wu 2003; [[../library/zudilin_2004_arxiv_rhin/_index|Zudilin 2004]]:
-Rhin's six polynomial exponents identical across sources; Zudilin's
-Theorem 3 bounds an irrationality exponent and is not the effective
-inequality (7) consumed here). With the primary confirmed by direct
+it -- plus two digit-level cross-checks (Wu 2003, crediting Rhin with the
+7.616 measure under the same height convention;
+[[../library/zudilin_2004_arxiv_rhin/_index|Zudilin 2004]], printing Rhin's
+six polynomial exponents digit for digit as Wu's thesis lists them;
+Zudilin's Theorem 3 bounds an irrationality exponent and is not the
+effective inequality (7) consumed here). With the primary confirmed by direct
 read, the residual transcription risk is closed; every named source
 is held at the shelf. Full chain:
 [_proof.md](_proof.md) and
@@ -243,7 +245,9 @@ claim's derivation are unchanged, and the tier never certified Rhin's
 proof; the Simons-de Weger corroboration in
 `sources_and_sharpening.md` cites p. 11 (the proof of Lemma 12) and
 the authors' later revision, which was not compared with the published
-text; and its Waldschmidt citation names IMSc Report 116. All of these
+text; and its Waldschmidt citation names IMSc Report 116. On 2026-10-07
+the `desc` also regained the "under the u=1 depth-reduction formula"
+qualifier (the grade's Finding 2). All of these
 changes are outside the statement, the proof and `evidence/main.py`,
 so the record stays in force. Promotion to tier 2 would run only
 through the kernel.
@@ -273,10 +277,10 @@ stack every return-side kill is priced against]].
   filed before L376, whose acceptance rides on this standing.
 - [ ] The grade's recommended, non-blocking wording repairs:
   "equivalent consumption interface" to "equivalent up to the
-  constant" or "consequence form" (Finding 1), the "under the u=1
-  depth-reduction formula" qualifier restored in the `desc`
-  (Finding 2), and `L3` as notation avoided in the statement field
-  (Finding 6, a statement revision). Any such edit moves the text off
+  constant" or "consequence form" (Finding 1) and `L3` as notation
+  avoided in the statement field (Finding 6), both statement
+  revisions; the "under the u=1 depth-reduction formula" qualifier
+  is restored in the `desc` (Finding 2). Any such edit moves the text off
   the reviewed subject, and the Standing must then say so.
 - [ ] `evidence/main.py` docstring: point its "two independent harness
   designs the claim has survived" sentence at the retained record or

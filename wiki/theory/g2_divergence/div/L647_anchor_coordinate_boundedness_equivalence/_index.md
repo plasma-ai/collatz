@@ -39,7 +39,7 @@ statement: |
   > 0, increments exactly 2^{-rho_j}(1 - (2/3)^{d_{j+1}}) > 0;
   (FORCED PACKAGE, tier-0 compositions riding L379's f-bracket and
   L325, both tier 1 read live, and L577(C)(D), tier 1 read live,
-  over L683 FLOOR, tier 1) on every divergent positive T-orbit:
+  over L683 FLOOR, tier 0) on every divergent positive T-orbit:
   finite bank P_inf < infinity, NT, convergent ledger, and the exact
   anchor factorization x_{r_j} + 1 = (n+1) 2^{rho_j} P_j with P_j
   the even-step bank product, prod over even steps of (1 + 1/(x_i+1)),
@@ -82,7 +82,7 @@ depends_on:
   - L577
   - L683
 created: 2026-07-31T09:11:32Z
-updated: 2026-09-18T08:15:52Z
+updated: 2026-10-07T19:26:15Z
 ---
 
 # theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence
@@ -159,8 +159,10 @@ six-rung review and grade its card describes are not retained. The same
 condition therefore takes the acceptance out of force, and this row stands
 at tier 0, asserting nothing of its own, until L683 reads tier at least 1
 again with no stale mark.
-The statement text is unchanged since the reviewed revision (the lowering of
-2026-09-17T20:31:07Z changed only standing prose); `_proof.md` differs from
+The statement's mathematics is unchanged since the reviewed revision (the
+lowering of 2026-09-17T20:31:07Z changed only standing prose); its text
+differs from the reviewed text only in the L683 tier gloss corrected on
+2026-10-07 (below), and `_proof.md` differs from
 the reviewed text only in its dependency paragraph's tier gloss on
 L10(a')/L115(i), which that lowering changed to tier 0 (both rows have since
 returned to tier 1; the gloss is not edited). MASTER and the prefix
@@ -176,7 +178,8 @@ cards); the finite-bank/anchor package consumes
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] and
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] at the
 standings recorded in the live ledger; the statement's gloss "L683 FLOOR,
-tier 1" is stale (L683 reads tier 0) and is not edited, and its gloss
+tier 1" was corrected on 2026-10-07 to "tier 0", the live ledger's tier, with
+the mathematics unchanged, and its gloss
 "L325, both tier 1 read live" records the standing as of
 2026-09-17T18:18:48Z and reads so again (L325 read tier 0 from
 2026-09-18T00:26:09Z, lowered for want of a retained record of its own,

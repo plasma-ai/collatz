@@ -58,7 +58,7 @@ status: proved
 tier: 0
 depends_on: [L260, L261, L328]
 created: 2026-07-24T07:05:00Z
-updated: 2026-10-07T12:25:35Z
+updated: 2026-10-07T16:45:33Z
 ---
 
 # theory/g2_divergence/z/L346_balanced_word_kill
@@ -161,7 +161,8 @@ supply constant).
 
 **Downstream.** [[theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]]'s
 plus side (the ZK+ fence at the width-L3 stratum) rests on this
-claim's J5(c)/J6 content -- the pin it carries is this row. The
+claim's J5(c) at drift 0 and its BK-2 sentence -- the pin it carries
+is this row. The
 BK-2 fence (divergence words violate 1-balance infinitely often) is
 a theorem-level input available to run-capped strata floors and
 other div-lane instruments.
@@ -199,7 +200,7 @@ verification.
 
 - [ ] Independent adversarial verification -- owed: the claim is
   tier 0 while [[theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]]'s
-  plus side already rests on its J5(c)/J6 content.
+  plus side already rests on its J5(c) and BK-2 content.
 - [ ] J7 covers rotation-word drifts s in (0, s_3*) only; the
   stratum above the exact root s_3* = 0.27325826... is open.
 

@@ -55,7 +55,7 @@ status: proved
 tier: 0
 depends_on: [L15, L16, L88]
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:18:41Z
 ---
 
 # theory/g2_divergence/realization/L89_level2_density_barrier
@@ -90,12 +90,13 @@ fate the odd child lands (part (a), the steering rigidity). The steered
 witness M* shows that this remaining freedom still defeats density: one
 stationary schedule, chosen by exhaustive sweep of all 27 schedules and
 certified by an exact positive-vector Perron bound, produces a genuine
-model of the class whose count grows like x^0.612 -- so no level-2
-congruence-counting derivation can certify positive density for the true
-tree, although the true tree (conjecturally) has it. Together with
+model of the class whose count is at most C x^theta' for every
+theta' > log2(191/125) = 0.6116... -- so no level-2 congruence-counting
+derivation can certify positive density for the true tree, although the true
+tree (conjecturally) has it. Together with
 [[theory/g2_divergence/c2/L15_congruence_counting_class/_index|L15]]'s certified
 level-2 floor this brackets the level-2 optimum in
-[283/1000, log2(191/125)), the first two-sided rung of the exponent
+[283/1000, log2(191/125)], the first two-sided rung of the exponent
 ladder; the level-3 bracket is
 [[theory/g2_divergence/realization/L113_level3_density_barrier/_index|L113]]
 (the exhaustive 19683-schedule extension of this sweep), and the rising
@@ -168,34 +169,31 @@ statement itself: the count bound carries its log factor explicitly (no clean
 power form at theta), and the witness is root-size-normalized (root size 907,
 exceeding the certificate's cap constant) rather than post-hoc rescaled, keeping
 every element-model law exact so that Remark R2 and the windowed lock apply on
-the nose. A third repair is inherited by the quoted constant: an earlier coarse
-bound (49/64) produced a false first decimal and was re-based to 191/250 with
-the exact integer-power decimal 6118/10000. The open directions -- the enriched
-witness question and the value-equality question -- live behind
+the nose. The decimal bound log2(191/125) < 6118/10000 is certified by exact
+integer powers, not by floating point. The open directions -- the
+enriched witness question and the value-equality question -- live behind
 [[research/g2_divergence/realization/level2_density_barrier_l89/doors/enriched_level2_witness/_index|the
 enriched-witness door]] and
 [[research/g2_divergence/realization/shunt_ray_realization_l88/doors/stationary_value_equality/_index|L88's
 stationary-value-equality door]] respectively; the level-3 extension is
 [[theory/g2_divergence/realization/L113_level3_density_barrier/_index|L113]] (same
 construction one level up, with the model projection that makes the ladder
-monotone). The claim is recorded by its author (tier 0). This card describes a
-fresh-context refutation review that matched every row clause including the
-correction-of-record on the census semantics; re-derived the proof hostilely
-(the lift tables with the all-dead forced class, the full weight argument with
-its log-factor split, descent safety, the drop witness fully from scratch);
+monotone). The claim is recorded by its author (tier 0). A fresh-context
+refutation review matched every row clause including the census semantics;
+re-derived the proof hostilely (the lift tables with the all-dead forced
+class, the full weight argument with its log-factor split, descent safety, the
+drop witness fully from scratch);
 confirmed the evidence green both modes with five mutation probes convicting red
 and fast; and mounted original attacks (a two-sided Collatz-Wielandt bracket on
 the live-block restriction pinning the Perron root, exact trace certificates
 separating the 24 non-minimal schedules, an independent cap-constant
 recomputation, and census margin-stability probes) that failed to refute the
-claim. The review discovered the certified minimum is an exact 3-WAY TIE --
-{1->4, 4->b, 7->2} for b in {0, 3, 6} have byte-identical live blocks,
-dead-block routing cannot move the Perron root, and the statement is unaffected
-(it never claims uniqueness) -- now recorded in [_proof.md](_proof.md) and
-checked tie-aware in the evidence (the old first-hit sweep passed only by
-enumeration order); the mirror corroboration is upgraded to tie-set-to-tie-set.
-A tautological fragment check was also replaced. The review's harness is
-retained verbatim, with its census-legs companion, under
+claim. The certified minimum is an exact 3-WAY TIE -- {1->4, 4->b, 7->2} for
+b in {0, 3, 6} have byte-identical live blocks, dead-block routing cannot move
+the Perron root, and the statement is unaffected (it never claims uniqueness);
+[_proof.md](_proof.md) records the tie, the evidence checks the sweep
+tie-aware, and the mirror corroboration is tie-set-to-tie-set. The review's
+harness is retained verbatim, with its census-legs companion, under
 [[theory/g2_divergence/realization/L89_level2_density_barrier/evidence/verify/_index|evidence/verify/]]
 as reviewer legs, without a report or grade, so they confer no tier.
 

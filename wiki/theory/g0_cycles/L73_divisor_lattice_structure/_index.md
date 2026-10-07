@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T16:32:49Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:14:47Z
 ---
 
 # theory/g0_cycles/L73_divisor_lattice_structure
@@ -69,15 +69,16 @@ prime by prime on this family, the subgroup fence
 [[theory/wall/wallk/L273_anchored_census_transport/_index|L273's
 anchored-census transport runs through (-1 in <2> mod q^r)]] and the
 twin-split criterion of
-[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568's BOTH SIGNS
-clause at S-unit conductors]].
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568's TWIN
+DICTIONARY clause at S-unit conductors]].
 
 **Convention.** The statements are pure arithmetic about the integers
 D(n, k) := 2^n - 3^k; no dynamical map enters. They reach cycles only
 through the cycle equation of the shortcut map T (L2, the cycle equation
-admissibility claim): a positive T-cycle with n even steps and k odd steps
-satisfies x_min * D = rho with rho a positive integer determined by the
-cycle word, so D | rho and every prime here divides rho.
+admissibility claim): a positive T-cycle of period n with k odd steps,
+rotated to start at its least element, satisfies x_min * D = rho with rho
+a positive integer determined by the cycle word, so D | rho and every
+prime here divides rho.
 
 **Sign discipline.** Everything on this page is sign-blind in D by design:
 the facts hold for any prime of any nonzero member, either sign. This is an
@@ -95,9 +96,9 @@ ord_p(2) * ord_p(3) <= 2 * 10^5.
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md);
 machine evidence green. The mod-p^2 lifting refinement (Wieferich-type dichotomy
 per prime) is recorded as a dormant door, not developed. Author-recorded (tier
-0): no independent verification record (revision, scope, verdict) is retained
-under `evidence/verify/`; the standing rests on the proof and evidence named
-here.
+0): no independent verification record (subject date, scope, verdict) is
+retained under `evidence/verify/`; the standing rests on the proof and evidence
+named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the divisor-lattice wall's opening: the exact rank-2 lattice
@@ -110,7 +111,7 @@ builds on]].
   quadratic reciprocity; machine evidence green on the full grid
   n <= 40, k <= 25 with complete factorizations.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths, verdict) and
+  verification contract, with its report (subject date, paths, verdict) and
   a distinct grader's grade retained under `evidence/verify/`.
 - [ ]
   [[research/g0_cycles/divisor_lattice_structure_l73/doors/mod_p2_lifting/_index|mod_p2_lifting]]

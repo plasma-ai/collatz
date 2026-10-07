@@ -94,7 +94,7 @@ tier: 0
 depends_on:
   - L265
 created: 2026-07-23T22:25:58Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:18:43Z
 ---
 
 # theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law
@@ -144,8 +144,10 @@ the map definition. Depth is read at the shift c: v(x) = v_2(x + 1)
 on the plus lane. The twin-side definitions (D3_{-1}, pd on c = -1,
 with v_2(0) = +infinity at the pole) are this claim's own
 constructions; the plus-side D3, pd, and Phi are the committed
-instrument stack of the wallb lane (the dip-ledger and run-ledger
-rows, cited in prose as L241–L244-adjacent engine terrain). The
+instrument stack of the wallb lane, defined on the run-ledger row
+[[theory/wall/wallb/d1/L265_run_ledger/_index|L265]] and read with the
+same definitions on the dip-ledger row
+[[theory/wall/wallb/d1/L291_dip_ledger/_index|L291]]. The
 two-form bookkeeping is load-bearing and stated once: Phi = Phi_v
 exactly at pd points, every anchor-side comparison happens at pd
 points and transports between the forms exactly, and the descent

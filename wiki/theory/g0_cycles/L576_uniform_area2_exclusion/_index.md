@@ -40,7 +40,7 @@ statement: |
 status: open
 depends_on: [L328, L372]
 created: 2026-07-29T16:45:00Z
-updated: 2026-10-07T15:43:31Z
+updated: 2026-10-07T19:27:38Z
 ---
 
 # theory/g0_cycles/L576_uniform_area2_exclusion
@@ -107,7 +107,7 @@ tail is conditional]]; the tail applies that measure four times.
 **How to verify.** Walk
 [[theory/g0_cycles/L576_uniform_area2_exclusion/_proof|_proof]] top to
 bottom (the collapse and W2S are a page of exact identities; the
-witness lemmas are two lines each; Lemma SZ now states exact integer
+witness lemmas are two lines each; Lemma SZ states exact integer
 predicates as the theorem and carries its full term-by-term
 derivation — the audit's highest-risk surface, machine-validated at
 the enumerable levels; Lemma CV's interlocks are three exact integer
@@ -143,8 +143,12 @@ witness family rides the companion probe as a regression fixture.
 The repaired whole has since had one independent fresh-context audit,
 filed pre-adjudication (refutation-failed; harness and report retained
 at `evidence/verify/`, see the roadmap); grading and any tier motion
-remain the grader's, and no tier is asserted. Highest-risk surfaces for
-that audit, recorded by the repairing iteration: splice fidelity of the
+remain the grader's, and no tier is asserted. A second-cycle verifier's
+verdict graded the repaired Lemma SZ's "j >= 4" header refuted-as-stated,
+narrow; the header is restated to j >= 6, all that Theorem A2 consumes,
+with j = 3, 4, 5 closed by the finite scans (see the roadmap and
+[_proof.md](_proof.md)). Highest-risk surfaces for the filed audit,
+recorded by the repairing iteration: splice fidelity of the
 repaired sections against the unchanged
 collapse/normalization/W2S/rotation sections; the general terminal
 X2''/top-pair algebra beyond the
@@ -160,7 +164,7 @@ record); the L328-dependent tail; whole-statement fidelity at j = 3.
   REFUTED-AS-STATED, narrow — the "j >= 4" header overstated the
   uniform derivation's scope (proved uniform at j >= 6; j = 6, 7, 8
   machine-exhaustive; the j = 5 clauses proved by the verifier's own
-  enumeration). Repair executed 2.9: the SZ header restated to
+  enumeration). Repair: the SZ header restated to
   j >= 6 (all Theorem A2 consumes), with the j = 4, 5 coverage
   routed through the finite scans as the dossier already proves.
 - [x] Independent adversarial audit of the dossier returned:

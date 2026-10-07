@@ -352,7 +352,7 @@ status: proved
 tier: 0
 depends_on: [L381, L328]
 created: 2026-07-30T02:40:00Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-10-07T16:45:18Z
 ---
 
 # theory/g1_tower/L591_linear_forms_import_row
@@ -412,41 +412,44 @@ Theorem 2 is carded at
 carrier gives no proof). On the 2-adic leg, the print behind the tract's
 quotation, Yu, Acta Arith. 53 (1989), Theorem 1
 ([[../library/yu_1989_linear_forms_padic_logarithms/theorem_1|carded]]), agrees
-with the tract's statement and table; the tract's W is Yu's simplified
-sufficient condition (0.4).
+with the tract's statement and table, except that the tract's condition
+on W is the simplified sufficient condition the print gives for Yu's
+(0.4), with log B_0 kept in both of its cases.
 
 ## Current standing
 
 Proved, tier 0 — author-recorded as an import row: the row's warrant is the
 cited sources, consumed as published; the evidence checks transcribed
 constants, specialization algebra, exact finite witnesses, and negative
-controls only. The independent quantifier-by-quantifier fidelity audit
-against the frozen shelf has run — a fresh-context adversarial pass charged
-to refute, reading only bytes at the pin of 2026-07-30: every displayed
-hypothesis, factor, and branch condition of (A.1)/(B.2)/(C.1) was checked
+controls only. An independent quantifier-by-quantifier fidelity audit
+against the frozen shelf is described, without a retained record — a
+fresh-context adversarial pass charged to refute, reading only bytes at
+the pin of 2026-07-30: every displayed hypothesis, factor, and branch
+condition of (A.1)/(B.2)/(C.1) was checked
 against rendered source pages, and the three imports, their specializations, all
 three consumer interfaces, and both annotations of record survived. The one
 refuted surface was the former degenerate-ledger item-5 consequence (an infinite
 affine family at a fixed `c = 0` type — false: cancellation forces
 `2^{a-a'} = 3^{b-b'}`, so a fixed `(mu, mu')` admits at most one exponent pair,
-exactly as the repaired item now states). A non-author staging pass re-checked
+exactly as the repaired item states). A further non-author check re-derived
 the integer-`A_j` discipline (every corollary uses integer `A_j`), the
 `A_1 A_2 A_3 < 4H(a,b)` step, and the `C_A log 3 log 2 > 16 K_3` step by hand
-(`24·1·(2/3) = 16` exact; `log 3 · log 2 > 2/3`), finding no defect. The
-frontmatter carries the statement's real consumption: L381's pair ledger,
-consumed in degenerate-ledger item 3. No novelty assertion is made.
+(`24·1·(2/3) = 16` exact; `log 3 · log 2 > 2/3`), finding no defect. No
+report, grade or verification record of either pass is retained in this
+repository, so they confer no tier. The frontmatter carries the
+statement's real consumption: L381's pair ledger,
+consumed in degenerate-ledger item 3, and L328's `u = 1` slice, cited in
+degenerate-ledger item 1. No novelty assertion is made.
 
 ## Roadmap
 
 - [x] Statement, pins, interfaces, degenerate-case ledger, and runnable
   evidence filed; the source route on L428's ladder points here.
 - [x] Independent quantifier-by-quantifier source-fidelity audit against
-  the frozen shelf (run at the pin above; sources, specializations,
+  the frozen shelf described (at the pin above; sources, specializations,
   interfaces, and annotations survived; the degenerate-ledger item-5
-  consequence refuted and repaired in place).
-- [ ] Frozen source PDFs placed on the library shelf by the parent (the
-  pins on this card gate the placement).
-
-**Next:**
-
-1. Shelf placement of the three frozen sources.
+  consequence refuted and repaired in place); no record retained.
+- [x] The three source PDFs held on their library cards.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- an
+  independent fidelity audit's report naming its subject by date and
+  paths, and a grade by a grader distinct from author and reviewer.

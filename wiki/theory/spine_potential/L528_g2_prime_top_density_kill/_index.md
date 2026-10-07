@@ -17,7 +17,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:44:52Z
 ---
 
 # theory/spine_potential/L528_g2_prime_top_density_kill
@@ -83,12 +83,14 @@ corpus it names]].
   clock (held at route level, tier 0, through
   [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]; its
   clearance reading rides L577) → the direct DIV-face kill {Div∧CT∧H2}=∅,
-  reduced to the H2 cap SC_HIRC by
-  [[theory/g2_divergence/div/L581_supercritical_count_escape/_index|L581]]'s
-  clause (ii) → the CARRY face, with the
+  reduced to the H2 cap SC_HIRC (clause (iii) of the windowed-minimum door's
+  bar) by
+  [[theory/g2_divergence/div/L581_supercritical_count_escape/_index|L581]],
+  which carries the bar's clause (ii), with the
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/mantissa_center_dictionary/_index|mantissa_center_dictionary]]
-  lead carrying its orientation (depth = commitment to the −1 core;
-  supercritical centers sign-repelled; the realizability fence). Since the
+  lead carrying the DIV kill's orientation (depth = commitment to the −1
+  core; supercritical centers sign-repelled; the realizability fence) → the
+  CARRY face. Since the
   floor L683 with L325(e) puts every divergent orbit on the not-tame side,
   the live obligation is the unsplit {Div∧H2}=∅. Second sketch:
   [[research/spine_potential/g2_prime_top_density_kill_l528/routes/board_composition_path/_index|board_composition_path]]

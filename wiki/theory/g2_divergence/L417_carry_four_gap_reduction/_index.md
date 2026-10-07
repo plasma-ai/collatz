@@ -3,8 +3,9 @@ name: theory/g2_divergence/L417_carry_four_gap_reduction
 desc: |
   L417 — REFUTED AS WRITTEN: its blanket assertion that the
   composed inputs have no claim card of their own here is false
-  because L540--L545 stand at tier 0. The mathematical core is not
-  refuted; qualified successor: L566.
+  because L540--L545 stand at tier 0. Its four-gap core was also
+  refuted as stated, in L566's verification; L566 carries only a
+  conditional branch template.
 tags: []
 sources: []
 id: L417
@@ -82,7 +83,7 @@ depends_on:
   - L419
   - L548
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-17T18:00:24Z
+updated: 2026-10-07T19:19:07Z
 ---
 
 # theory/g2_divergence/L417_carry_four_gap_reduction
@@ -116,13 +117,18 @@ depth-mantissa factorization),
 [[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]] (the
 single inequality), and
 [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]] (the
-kernel aggregate and pricing). The bookkeeping predicate, not the mathematical
-core, is what fails. The corrected whole proposition is
-[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]], author-recorded at tier 0;
-no standing transfers from the quoted inputs. The statement text was reworded
-to remove predecessor identifiers and stale standing glosses; its mathematical
-content is unchanged; there is no verification record to update because the
-claim has had no independent verification.
+kernel aggregate and pricing). This card's refutation rests on that
+bookkeeping predicate alone. The mathematical core was carried forward as
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]], whose batch
+fresh-context verification refuted it as stated -- the four-gap
+exhaustiveness, the branch theorems and both design laws -- and re-scoped L566
+in place to a conditional branch template, author-recorded at tier 0; no
+standing transfers from the quoted inputs. This paragraph and the desc were
+corrected on 2026-10-07: they had called L566 the corrected whole proposition
+and the core unrefuted. The statement text was reworded to remove predecessor
+identifiers and stale standing glosses; its mathematical content is unchanged;
+there is no verification record to update because the claim has had no
+independent verification.
 
 **Artifact record.** The original statement and argument below are retained as
 the artifact of record. Their old standing and roadmap language is historical,
@@ -169,7 +175,13 @@ whose gate is the windowed coset-minimum bound
 Together with the DIV face's closing composite
 ([[theory/g2_divergence/L416_ks_mass_closing_composite/_index|L416]])
 this puts a named object under BOTH faces of the G2' working
-decomposition.
+decomposition. L416, L418 and L419 are themselves refuted as written, and
+their successors
+[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]],
+[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]] and
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]] were refuted
+as stated and re-scoped to conditional statements, so these names are
+residual naming, not live warrants.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L417 as the target map of its CARRY program: kill(CARRY) reduced to
@@ -234,7 +246,8 @@ in-tree inputs
 ([[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]], whose
 suffix composition the statement fences as NOT transferring to this
 face; L396, L418, L419, linked above) are cited at their own
-recorded tiers, and the ambient face vocabulary is
+recorded tiers (L418 and L419 refuted as written), and the ambient
+face vocabulary is
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]'s
 setting, consumed as definitions.
 
@@ -263,9 +276,9 @@ remain owed a fresh pass (the carrier's own door).
   repair-named bookkeeping and no consumer may spend the certified
   margin. The pointwise strata floors' repaired wording is filed as
   [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]],
-  but its N3 obstruction leaves the funnel weld to L419 citable only
-  as residual NAMING until a conductor-transport or index-3 descent
-  claim is filed.
+  but its conductor/subgroup obstruction leaves the funnel weld to L419
+  citable only as residual NAMING until a conductor-transport or
+  index-3 descent claim is filed.
 - [ ]
   [[research/g2_divergence/carry_four_gap_reduction_l417/doors/cesaro_positive_density/_index|cesaro_positive_density]]
   (G1),
@@ -292,8 +305,8 @@ remain owed a fresh pass (the carrier's own door).
 
 ## Roadmap
 
-Closed -- the false bookkeeping predicate is refuted above. The corrected
-proposition and live work are carried by
+Closed -- the false bookkeeping predicate is refuted above. The re-scoped
+conditional branch template and live work are carried by
 [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]].
 
 ## Research

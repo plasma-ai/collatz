@@ -103,7 +103,7 @@ depends_on:
   - L497
   - L498
 created: 2026-07-23T19:40:00Z
-updated: 2026-09-18T08:23:36Z
+updated: 2026-10-07T19:18:24Z
 ---
 
 # theory/models_computation/L115_bounded_excess_fragments
@@ -242,7 +242,7 @@ record's filing page states the ruling. The separately spawned fresh-context
 grader (Claude Fable 5.1) graded it **WITHHELD** on contract part (e) alone,
 because the premises the proof consumes — L47, L497 and L498 — read tier 0, and
 required three statement-surface repairs before any tier (Findings 1 to 3), made
-at this landing: clause (ii)'s parenthetical now names the evidence's threshold
+on 2026-09-18: clause (ii)'s parenthetical now names the evidence's threshold
 ladder, clause (iii) defines g_(j-1)(0) as the excess-0 entry of the
 untruncated cocycle's vector at level j - 1, and L47 joins `depends_on`.
 Clause (iii) also now opens as explicitly conditional on its two inputs, the
@@ -268,8 +268,8 @@ The separately spawned fresh-context grader (Claude Fable 5.1) graded it
 **PASS**, the tier-1 acceptance, asserting tier 1 for L115 as of
 2026-09-18T04:19:12Z effective only once L47, L497 and L498 stand at tier at
 least 1 with no stale mark in the live ledger, each promoted before L115. That
-condition is met at this landing, which files the graded records of L47, L48,
-L498 and L497 and moves their tiers in that order before this card's: L115
+condition was met on 2026-09-18, when the graded records of L47, L48, L498
+and L497 were filed and their tiers moved in that order before this card's: L115
 stands at tier 1, fifth in the order L47, L48, L498, L497, L115, citing the
 grade and the report; this card asserts no tier of its own. The reviewer
 disclosed, and the grader ruled immaterial to independence, that the
@@ -316,15 +316,17 @@ exponentially); part (iii) is the corrected form, and the
 uniformity failure at the crossing is a witnessed mathematical
 fact, not a write-up compromise. Anti-coverage does not bound the
 fragment share at every jump level (only along the constructed
-subsequence) and does not cover E >= 7. The m = 5 death series
-does not exhaust (the ledger keeps positive survivor mass in the
-limit), so no forcing of late death terms exists there and no
-anti-coverage statement is claimed — a subcritical phenomenon.
+subsequence) and does not cover E >= 7. For m = 5 the inputs
+supply no lower bound on late death terms, so no anti-coverage
+statement is claimed; that the survivor mass N_5(k)/2^k stays
+positive in the limit is not proved here (numerically it is
+0.176026... at k = 1000, 2000 and 3000, per the third review's
+Finding 3).
 Part (iii) is conditional on its two rate inputs at the standings on
 their own cards: L497's floor and L498's decay bound both read tier 1
-in the live ledger from this landing, each on its own graded record
-(before it, L498 read tier 0 when the first review read it as of
-2026-09-18T00:26:09Z — its Finding 2, a tier-0 load-bearing citation for
+in the live ledger, each on its own graded record (before those
+records were filed on 2026-09-18, L498 read tier 0 when the first
+review read it as of 2026-09-18T00:26:09Z — its Finding 2, a tier-0 load-bearing citation for
 (iii); L497 read tier 1 then and was lowered on 2026-09-18T01:58:31Z;
 the second review of 2026-09-18T02:48:12Z and the third as of
 2026-09-18T04:19:12Z read both, and L47, at tier 0), and part (ii)'s
@@ -346,7 +348,8 @@ passes the 19/10 frontier exactly, so by the certified-set nesting
 the window mechanism can never place any E >= 8 below 19/10 — the
 genuinely undecided zone is exactly E = 7, whose exact bracket
 still straddles 19/10 at L = 1024. That probe strengthens and never
-contradicts the statement: nothing here asserts E in {7,...,11},
+contradicts the statement: nothing here asserts anti-coverage for
+E in {7,...,11},
 and the uniformity failure at E0 = 12 stands. No report, grade or
 verification record of that pass is retained in this repository, so
 it warrants no tier and carries no standing; the three records under
@@ -385,8 +388,8 @@ declaration is planned for this claim; kernel status: none.
 - [ ] The excess-vs-carry correspondence (ceiling E versus carry bound C of
   W^(C)) — distinct layers, no identification claimed:
   [[research/models_computation/bounded_excess_fragments_l115/doors/excess_vs_carry_interface/_index|excess_vs_carry_interface]].
-- [ ] No anti-coverage statement for m = 5 (subcritical: the death
-  series does not exhaust) and none for E in {7,...,11}.
+- [ ] No anti-coverage statement for m = 5 (the inputs give no lower
+  bound on late death terms) and none for E in {7,...,11}.
 - [ ] Kernel: no Lean declaration exists for this claim, and the
   blocker is the dependency chain plus scale — every object is
   defined over L47's cocycle, part (iii)'s rate inputs are L497 and

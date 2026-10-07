@@ -149,7 +149,7 @@ tier: 0
 depends_on:
   - L260
 created: 2026-07-24T02:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:44:30Z
 ---
 
 # theory/wall/wallb/d1/L261_cf_ladder
@@ -291,8 +291,8 @@ returned NOT REFUTED with three display and fidelity concerns confirmed and
 folded in left its legs A/B retained runnable under
 [[theory/wall/wallb/d1/L261_cf_ladder/evidence/verify/_index|evidence/verify/]]
 as reviewer legs, without a report or grade. The consumed premise L260 reads
-tier 0 in the live ledger. The open faces F1, F2, and the refined G2'-Z are the
-doors below.
+tier 0 in the live ledger. The open faces F1, F2, and the re-scoped G2'-Z are
+the doors below.
 
 ## Roadmap
 
@@ -319,14 +319,20 @@ doors below.
   unbounded-discrepancy words.
 - [ ] F2, the positive-entropy supercritical bulk —
   [[research/wall/wallb/d1/cf_ladder_l261/doors/entropic_bulk/_index|entropic_bulk]].
-- [ ] F3 = G2'-Z, the all-scale kill in its refined (R-a) + (R-b) decomposition
-  — [[research/wall/wallb/d1/cf_ladder_l261/doors/g2z_all_scale/_index|g2z_all_scale]].
+- [ ] F3 = G2'-Z, re-scoped to the values form —
+  [[research/wall/wallb/d1/cf_ladder_l261/doors/g2z_all_scale/_index|g2z_all_scale]]:
+  the tail-level sentence is proved at tier 0 by L362 (bare id), and the values
+  form is carried at every scale and intercept by L583 (bare id, tier 0), where
+  (R-a) and (R-b) are dissolved, not proved; refinement only remains. The
+  statement's Theorem Z fence ("the named open leg G2'-Z") and its aside that
+  the phase quantifier absorbs intercept variation are superseded as the door
+  records.
 
 **Next:**
-1. Push G2'-Z through its exact decomposition: (R-b) the uniform-intercept
-   three-distance timing lemma is a self-contained combinatorial target; (R-a)
-   rung availability binds only past b0 > 23683. Do not route through
-   irrationality-measure bounds — the door names why that fails.
+1. G2'-Z needs refinement only: the three-distance timing route serves a
+   sharper single-window statement, not the values form, and is pursued only
+   with that goal named. An irrationality measure for L3 serves only upper
+   bounds on partial-quotient growth — the door records the re-scoped fence.
 2. Attack F1 where the H2 pinch actually lives: price slow subcritical descent
    against the ledger a divergent orbit must balance, or read the critical line
    directly — this claim's floor contributes constants, not the mechanism.

@@ -78,7 +78,7 @@ status: proved
 tier: 1
 depends_on: [L527]
 created: 2026-07-29T14:35:00Z
-updated: 2026-09-18T08:17:58Z
+updated: 2026-10-07T16:44:15Z
 ---
 
 # theory/g1_tower/L577_anchor_clearance_reduction
@@ -175,8 +175,8 @@ pass's harness, whose verdict on the then-statement was refuted-as-stated (the
 seed-27 tie that the repaired clause (C) now states); it is not this row's
 record. `depends_on` is L527 alone, cited for its definitions and kernel-held
 facts; L379 is cited to identify (D)'s hop as THEOREM U, which the report
-re-derives directly, and reads tier 0 in the live ledger (at the pin it read
-tier 1) — the acceptance rides on the report's classification of that citation
+re-derives directly, and reads tier 1 in the live ledger, as it did at the
+pin — the acceptance rides on the report's classification of that citation
 as identification, not consumption, and the record page states the alternative
 reading. The arguments originated on L527's ladder (the
 `anchor_clearance_reduction` route, now pointing here) and were walked whole

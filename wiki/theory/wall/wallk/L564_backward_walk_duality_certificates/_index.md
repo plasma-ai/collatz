@@ -68,7 +68,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-27T12:31:08Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:46:40Z
 ---
 
 # theory/wall/wallk/L564_backward_walk_duality_certificates
@@ -120,15 +120,16 @@ strengthens `10^9` to `5*10^9`.
 
 ## Roadmap
 
-- [x] Independent fresh-context adversarial verification ran:
-  refuted-as-stated on clause (5)'s tau = 1
-  boundary (no off-stem word exists at tau = 1) and a false
-  3^19-vs-5e9 inequality in clause (4)'s proof (the corrected 3^21
-  bound preserves the clause); repaired in place — clause (5) now
-  starts at tau = 2, clause (3)'s threshold consequence is qualified
-  to Y > 2, and the proof carries the corrected certificate. The
-  REPAIRED statement's independent re-verification has not run; the
-  row stays tier 0.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review of the current
+  statement naming its subject date, paths and verdict. No such record
+  is retained. A review of an earlier text, which left no record and
+  confers nothing, found clause (5) stated from tau = 1, where no
+  off-stem word exists, and a false bound in clause (4)'s proof
+  (3^19 = 1162261467 < 5*10^9); the statement starts clause (5) at
+  tau = 2 and qualifies clause (3)'s threshold consequence to Y > 2,
+  and the proof uses 3^21 = 10460353203 > 5*10^9. The card stays
+  tier 0.
 - [ ] Extend the certified odd-minima table past `tau = 53` (needs a higher
   threshold; `tau = 54`'s off-stem odd minimum already exceeds `5*10^9`).
 - [ ] Settle the separate both-parity scan over `3 <= z <= 10^9` and its

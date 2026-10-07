@@ -47,7 +47,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:18:11Z
 ---
 
 # theory/g0_cycles/L116_sdw_ceiling_anatomy
@@ -130,9 +130,11 @@ delta is computed. So every border -- unlike the three later
 ceilings themselves -- moves with floor or computation. The same
 section mentions a border "m = 343 118 772/343 118 773 in Theorem
 3(d)" that appears nowhere in the printed theorem or its corollary
-(the corresponding printed border is 527 875 034/527 875 035): a
-leftover from an earlier version's floor, an internal inconsistency
-of the preprint, immaterial to every bound consumed here.
+(the corresponding printed border is 527 875 034/527 875 035; the
+section says the mentioned border was introduced only for its impact
+on the lower bounds for K and L): an internal inconsistency of the
+preprint, plausibly left over from an earlier version, immaterial to
+every bound consumed here.
 
 **Correction history folded in.** Two errata are folded silently
 into the proof, in corrected form. First, the bootstrap in part (B)
@@ -235,7 +237,7 @@ range anatomy, and the champion table -- consumed at printed
 strength as the object of parts A and C]]; the two-log exponent
 constant 13.3 is Rhin's measure, reaching this page through
 [[../library/rhin_1987_pade_effective_measures/_index|the Rhin 1987 card (claims checked; proof not verified), reached here only through SdW's Lemma 12 at printed strength, with its held secondary chain (Wu's thesis, Waldschmidt's notes)]]. On the floor side,
-the cycles shelf's [[../library/hercher_2023_no_mcycles_91/_index|Hercher card]] grounds the published Corollary-24 floor K > 7.20e10, and its [[../library/barina_2020_convergence_verification/_index|Barina card]] the verification-floor provenance behind the 2^68/2^71 conditional inputs.
+the cycles shelf's [[../library/hercher_2023_no_mcycles_91/_index|Hercher card]] grounds the published Corollary-24 floor K > 7.20e10, its [[../library/barina_2020_convergence_verification/_index|Barina 2020 card]] the 2^68 verification-floor provenance (a historical report for starts below 2^68), and the [[../library/barina_2025_improved_verification_limit/_index|Barina 2025 card]] the 2^71 floor behind the conditional inputs (coverage below 2^71).
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the
 ladder-anatomy stratum this claim opens: the exact pricing of where

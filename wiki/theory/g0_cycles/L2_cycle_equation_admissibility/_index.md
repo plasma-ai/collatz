@@ -34,7 +34,7 @@ tier: 1
 lean: Collatz.L2.claim
 depends_on: []
 created: 2026-07-23T16:35:50Z
-updated: 2026-09-18T11:30:00Z
+updated: 2026-10-07T16:44:56Z
 ---
 
 # theory/g0_cycles/L2_cycle_equation_admissibility
@@ -144,8 +144,8 @@ which the analytic proof carries; and the `main.py` link row of
 is consumed (`depends_on: []`); the proof's mentions of L3 (the instance
 checks) and L5 (where uniform exclusion must live) were classified by reviewer
 and grader as pointers, not premises, so the acceptance holds whatever their
-tiers (L3 proved, tier 2, and L5 proved, tier 0, in the live ledger at this
-filing, as on 2026-09-18). The acceptance covers the statement field,
+tiers (L3 proved, tier 0, and L5 proved, tier 0, in the live ledger; at the
+2026-09-18 filing L3 read tier 2). The acceptance covers the statement field,
 [_proof.md](_proof.md) and `evidence/main.py` as they stood on 2026-09-18,
 which are the current text: since that date this folder has changed only in
 this card's `tier:` line, `updated:` stamp and body from Standing onward, the

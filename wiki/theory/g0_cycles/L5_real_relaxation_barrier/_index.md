@@ -3,12 +3,12 @@ name: theory/g0_cycles/L5_real_relaxation_barrier
 desc: |
   L5 (real-relaxation barrier): for every floor B >= 1, infinitely
   many pairs (n, k) with 2^n > 3^k admit reals x_j >= B satisfying
-  the cycle product identity exactly (equal x_j at upper convergents
-  of log_2 3 work). Hence exclusion arguments built solely from the
-  identity over R, a floor, and true Archimedean size bounds cannot
-  be uniform in k: uniform exclusion must consume integrality,
-  orbit-realizability, or the positional structure of rho. Proved;
-  map: shortcut T.
+  the cycle product identity exactly (equal x_j at every sufficiently
+  large upper convergent of log_2 3 work). Hence exclusion arguments
+  built solely from the identity over R, a floor, and true
+  Archimedean size bounds cannot be uniform in k: uniform exclusion
+  must consume integrality, orbit-realizability, or the positional
+  structure of rho. Proved; map: shortcut T.
 tags: []
 sources: []
 id: L5
@@ -33,7 +33,7 @@ depends_on:
   - L2
   - L3
 created: 2026-07-23T17:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:45:20Z
 ---
 
 # theory/g0_cycles/L5_real_relaxation_barrier
@@ -83,18 +83,20 @@ integrality input first traces here.
 confirmed layer by layer in the uniform-in-m analyses: the identity layer
 and the joint 2-adic-positional layer are each separately profile-blind,
 and the published per-m input family is simultaneously satisfiable by
-explicit integer witnesses for every m ≥ 92 at the current floor (L116,
-L117, L118, and L136 — the SdW ceiling anatomy, rotation-identity
-catalog, joint local blindness, and Q7 ladder anatomy). The residual
-quantitative profile at the witnesses (equal elements of size
-≈ k/(3·margin), enormous and flat) is the calibration curve against which
-genuine integer near-misses are measured. One concrete interlock ties the
-barrier to the K-threshold mechanism of
+explicit integer witnesses for every m ≥ 92 at the published floor
+X_0 = 695·2^60 that L136 fixes (L116, L117, L118, and L136 — the SdW
+ceiling anatomy, rotation-identity catalog, joint local blindness, and Q7
+ladder anatomy). The residual quantitative profile at the witnesses
+(equal elements of size ≈ k/(3·margin), enormous and flat) is the
+calibration curve against which genuine integer near-misses are measured.
+One concrete interlock ties the barrier to the K-threshold mechanism of
 [[theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4]]: the first
 upper convergent of log_2 3 carrying a 2^71-floor witness is exactly
 k = 137528045312 ≈ 1.375·10^11 — the same convergent denominator that
 sets Corollary 29's K-threshold — so the K-threshold rung and the first
-real-witness rung coincide at the current floor.
+real-witness rung coincide at the 2^71 floor. The coincidence is not a leg
+of `evidence/main.py`, whose 2^71 leg certifies a witness at the first
+upper convergent with k ≥ 6·2^71.
 
 **How to verify.** [_proof.md](_proof.md) is a complete elementary argument
 (four steps on classical continued-fraction facts). `evidence/main.py`
@@ -128,7 +130,7 @@ shapes where every downstream hunt must go]].
   a distinct grader's grade retained under `evidence/verify/`.
 - [x] Downstream confirmations recorded layer by layer (L116, L117,
   L118, L136); the K-threshold/first-witness rung coincidence at
-  k = 137528045312 certified.
+  k = 137528045312 recorded (not a leg of `evidence/main.py`).
 - [x] The S-unit/subspace recast walled by prose judgment — the unknown minimum
   is neither an S-unit nor a fixed coefficient, and counting cannot reach
   emptiness:

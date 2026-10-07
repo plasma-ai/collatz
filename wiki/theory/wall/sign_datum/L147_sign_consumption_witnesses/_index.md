@@ -85,7 +85,7 @@ tier: 0
 depends_on:
   - L146
 created: 2026-07-23T20:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T16:45:38Z
 ---
 
 # theory/wall/sign_datum/L147_sign_consumption_witnesses
@@ -186,7 +186,7 @@ at (c) as the real carrier.
 **Locating consumers in the tree.** Recorded correspondences between
 committed texts, not load-bearing for this page. (1) The
 cycle-exclusion program's first step -- the admissibility clause
-"positivity forces 2^n > 3^k" in the cycle-equation claim L2 --
+"positive cycles force 2^n > 3^k" in the cycle-equation claim L2 --
 derives S_cyc's plus side: the cycle program opens with a consumption
 event. (2) The level-k difference engine (the K-L machinery, rows
 L105 and L148) consumes the UPPER face only; the window face -- W's
@@ -265,7 +265,7 @@ populations (about 600 chains per q); and the pad lemma re-derived by symbolic
 coefficient arithmetic. The review's clause-by-clause fidelity audit of
 (a)-(e) found delivery at filed strength, with one strengthening adopted into
 the statement: the proof delivers E >= r on every integral cycle, not merely
-E >= 1, and the statement now files it. Review legs preserved runnable as
+E >= 1, and the statement files it. Review legs preserved runnable as
 [evidence/verify/main.py](evidence/verify/main.py) (rotation sweep, by-tops
 window sweep, root-extraction invariance), a reviewer harness without a report
 or grade, so they confer no tier. No record of that review (revision, scope,
