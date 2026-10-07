@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:00:45Z
 ---
 
 # bell_miles_ward_2013_polya_carlson_dichotomy
@@ -29,7 +29,7 @@ with arithmetic hypotheses, radius normalizations, and missing orbit bridges.
 
 ## Digest and reading status
 
-Jason Bell, Richard Miles, and Thomas Ward, *Towards a Polya-Carlson dichotomy
+Jason Bell, Richard Miles, and Thomas Ward, *Towards a Pólya–Carlson dichotomy
 for algebraic dynamics*, arXiv:1307.2369v1 (2013; published Indag. Math. 25
 (2014) 652-668; 19 pp.). Results and background rationale for a dichotomy
 between rationality and a natural boundary at the circle of convergence for the

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T10:40:48Z
 ---
 
 # research/models_computation/threshold_boundary_resolved_l141/leads
@@ -32,10 +32,11 @@ frontier moves four door inventories at once.
 per-residue polynomial for any fixed modulus -- matches Kohl's
 published tame/wild dichotomy for residue-class-wise affine
 mappings: tame iff the power-moduli stay bounded, and Kohl 2007
-proves wildness for Collatz-like rcwa classes. A surviving MS
-boundary is a wild object in rcwa language, so published tameness
-criteria are the existing toolbox for the regime the corpus's
-fixed-modulus kills leave open. Tier-0 context.
+proves every surjective, non-injective rcwa mapping wild, the
+Collatz mapping among them. A surviving MS boundary is a wild
+object in rcwa language, so published tameness criteria are the
+existing toolbox for the regime the corpus's fixed-modulus kills
+leave open. Tier-0 context.
 
 ***
 

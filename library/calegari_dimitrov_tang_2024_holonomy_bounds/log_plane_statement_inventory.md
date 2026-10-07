@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-14T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:59:40Z
 ---
 
 # calegari_dimitrov_tang_2024_holonomy_bounds/log_plane_statement_inventory
@@ -146,10 +146,9 @@ re-check and any proposed consumer implication remain unresolved.
 
 **Consumer context.** The holonomy-program bullet in
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
-source-sharpening inventory]] (lines 115–121 in the source record) names
-arXiv:2408.15403 as a potential future sharpening source and leaves the
-full-development re-check open. That citation supplies the question for this
-locator inventory; it does not consume Theorem C as an effective measure.
-Only that bullet is the consumer context of this reading. The source card's
-other consumer links and numerical consequence discussion are outside its
-assessment scope.
+source-sharpening inventory]] names arXiv:2408.15403 as a potential future
+sharpening source and leaves the full-development re-check open. That
+citation supplies the question for this locator inventory; it does not
+consume Theorem C as an effective measure. Only that bullet is the consumer
+context of this reading. The source card's other consumer links and numerical
+consequence discussion are outside its assessment scope.

@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:55:27Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:05:26Z
 ---
 
 # Cassaigne (2002): infinite words of intermediate complexity
@@ -73,10 +73,10 @@ introduction says a typical intermediate complexity function would grow
 like 2^{sqrt n}, that the author was "not able to achieve"
 p_u(n) ~ 2^{sqrt n} (page 174), and that the chapter therefore asks only
 for the weaker log p_u(n) ~ sqrt n. Page 176 defines a recurrent word as
-one each of whose factors appears infinitely many times, and a uniformly
-recurrent word as one each of whose factors appears in every sufficiently
-long block of the word, the systems such words generate being the
-minimal ones; page 178 writes g(t) << f(t), or f(t) >> g(t), for
+one each of whose factors occurs infinitely often, and a uniformly
+recurrent word as one each of whose factors occurs infinitely often with
+bounded gaps, the symbolic dynamical systems such words generate being
+also called minimal; page 178 writes g(t) << f(t), or f(t) >> g(t), for
 g(t)/f(t) -> 0 as t -> +infinity. The print does not define ~; this
 digest reads it as the ratio tending to 1, the sense in which Theorem
 1's two-sided bound yields its "consequently" clause.
@@ -173,11 +173,11 @@ worked example, a uniformly recurrent binary word, log_2 p(n) ~ sqrt n,
 and the introduction's statement that the sharp form was not achieved
 -- agrees with the print clause by clause; here the binary alphabet
 stands in the statement of Theorem 3, whereas for the seconding source
-the alphabet size is read from the proof. The route's caveat that the
-print delivers only the exponent form log_2 p(n) = Theta(sqrt n)
-understates this print, which gives the asymptotic equivalence; the
-weakening is the route's own and costs it nothing, since the Theta form
-is all its collision arithmetic consumes. Its statement that neither
+the alphabet size is read from the proof. The route carries as its
+caveat the exponent form log_2 p(n) = Theta(sqrt n), noting that this
+print gives the asymptotic equivalence and that the weakening is the
+route's own; it costs the route nothing, since the Theta form is all its
+collision arithmetic consumes. Its statement that neither
 print delivers p(n) asymptotically 2^{sqrt n} with constants outside the
 exponent agrees with page 174 for this source. The route classes the
 obligation as dischargeable by citation, at tier 0, and no claim

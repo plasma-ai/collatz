@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T09:30:58Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:15:37Z
 ---
 
 # de Weger (1987): solving exponential Diophantine equations using lattice basis reduction algorithms
@@ -72,7 +72,7 @@ lie in a fixed finite set: the inequality 0 < x − y < y^δ for a fixed
 upper bound on the prime exponents of a solution, and the L³ basis
 reduction algorithm of Lenstra, Lenstra and Lovász, applied to a
 lattice built from the logarithms, lowers that bound to a size that
-enumeration can finish; the introduction (pages 325–327) says the
+enumeration can finish; the introduction (pages 325–328) says the
 reduced bound is usually about the logarithm of the initial one.
 Section 3 (pages 329–335) gives an integer-only variant of the
 reduction algorithm (Table I, page 330), defines l(Γ) as the euclidean

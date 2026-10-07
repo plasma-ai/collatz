@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T11:41:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:01:41Z
 ---
 
 # Kohl (2007): wildness of iteration of certain residue-class-wise affine mappings
@@ -34,8 +34,8 @@ mappings*, Advances in Applied Mathematics **39** (2007), no. 3,
 The running head reads "Advances in Applied Mathematics 39 (2007)
 322–328"; the first page gives the author's affiliation as the Institut
 für Geometrie und Topologie, Universität Stuttgart, records "Received
-15 February 2006; accepted 3 August 2006; Available online 17 October
-2006", and carries the classification "MSC: 11B99; 54H99" and the
+15 February 2006; accepted 3 August 2006" and "Available online 17
+October 2006", and carries the classification "MSC: 11B99; 54H99" and the
 keywords "3n + 1 Conjecture; Residue-class-wise affine mapping;
 Wildness criterion; Furstenberg topology". The held file is the
 publisher's PDF, fetched 2026-09-22 from

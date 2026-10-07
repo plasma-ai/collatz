@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T07:21:13Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:34:23Z
 ---
 
 # Baranwal (2020): Decision Algorithms for Ostrowski-Automatic Sequences (thesis)
@@ -244,10 +244,10 @@ file. The transition law (2.3), the state elimination and Figure 2.3
 17–18) were read the same way, as the exposition those statements' use
 depends on; the recurrences (1.1)–(1.2) (page 4), Definitions 1.1–1.4 and
 the N-automatic notion (pages 2–7), the rest of Chapter 3 (pages 19–21),
-Section 4.1 (pages 22–27) and Sections 5.2–5.4 (pages 48–50) were read in
-the text layer, with Table 4.1 (page 24) and the `ost` calls of page 26
-also on the page images. No proof grade applies: the proofs of Theorems
-2.1 and 2.2 were read as exposition and not verified, and the Fibonacci
-verification of Table 3.2 was not rerun. Unread: Sections 4.2–4.4 and 5.1,
-the proofs of Chapter 4, and the 2021 paper the thesis parallels, which is
-not held.
+Section 4.1 (pages 22–27), Sections 5.2–5.3 and the opening page of
+Section 5.4 (pages 48–50) were read in the text layer, with Table 4.1
+(page 24) and the `ost` calls of page 26 also on the page images. No proof
+grade applies: the proofs of Theorems 2.1 and 2.2 were read as exposition
+and not verified, and the Fibonacci verification of Table 3.2 was not
+rerun. Unread: Sections 4.2–4.4 and 5.1, the proofs of Chapter 4, and the
+2021 paper the thesis parallels, which is not held.

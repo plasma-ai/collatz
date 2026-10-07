@@ -2,18 +2,18 @@
 name: openai_2026_incompressible_box_transport_finite_computation
 title: "OpenAI (2026): Incompressible Box Transport and Finite Computation"
 desc: |
-  Theorem 3.4: positive diagonal determinant-one affine maps between pairwise
-  disjoint rational boxes in R^3 are the time-one map of a compactly supported
-  solenoidal field; Theorem 4.1: a three-stack recorder gives every machine
-  and input a compactly supported Navier-Stokes force on R^3, periodic after
-  time one, whose zero-data solution carries the particle at (4, 0, 0) into
-  (-1, 2)^3 exactly when the machine halts. No Collatz content. Unrefereed;
-  claims checked, proofs not verified.
+  Theorem 3.4: positive diagonal determinant-one affine maps between two
+  separately pairwise disjoint families of rational boxes in R^3 are the
+  time-one map of a compactly supported solenoidal field; Theorem 4.1: a
+  three-stack recorder gives every machine and input a compactly supported
+  Navier-Stokes force on R^3, periodic after time one, whose zero-data
+  solution carries the particle at (4, 0, 0) into (-1, 2)^3 exactly when the
+  machine halts. Unrefereed; claims checked, proofs not verified.
 tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T00:41:07Z
+updated: 2026-10-07T10:42:34Z
 ---
 
 # OpenAI (2026): Incompressible Box Transport and Finite Computation
@@ -59,18 +59,18 @@ Navier–Stokes on R^3 or the flat unit torus at a fixed ν > 0 from rest
 theorem. An effective field is a finite program evaluating every requested
 mixed derivative at computably supplied arguments to any prescribed rational
 error, with the bounds used in the proof; evaluating the field never first
-computes the selected machine run (page 3; line 39). Lemma 2.1 (page 4;
+computes the selected machine run (page 3; line 41). Lemma 2.1 (page 4;
 line 60): an L^2 divergence-free field and an L^2 curl-free field have zero
 pairing, with no assumption that the pressure is in L^2. Lemma 2.2 (page 4;
 line 64): for a prescribed smooth divergence-free U on [0, ∞) × R^3 with
 U(0) = 0, U ∈ CH^2 ∩ C^1L^2 and bounded U, ∇U on each finite interval, the
 residual f = U_t + (U·∇)U − νΔU has the solution (U, 0), unique in each of
 five separately stated comparison classes (from smooth classical with a CH^1
-pressure representative to smooth classical with no pressure condition at
-all) and in the periodic classical class on a flat torus; the pressure
-gradient is unique and the reference material flow is a smooth
-diffeomorphism at every finite time. Lemma 2.3 (page 5; line 99) is the
-physical scaling identity.
+pressure representative to smooth classical with no integrability or
+normalization condition on the pressure) and in the periodic classical class
+on a flat torus; the pressure gradient is unique and the reference material
+flow is a smooth diffeomorphism at every finite time. Lemma 2.3 (page 5;
+line 99) is the physical scaling identity.
 
 **Theorem 3.4 (Section 3.3, page 10; line 183).** Let
 Q_i = a_i + ∏_j [−h_ij, h_ij] and Q′_i = b_i + ∏_j [−k_ij, k_ij], j = 1, 2, 3,
@@ -100,11 +100,12 @@ of the head; the current cell with a finite right block and a boundary
 marker; the records, newest first); every rule preserves the total prefix
 length, so its affine map in base B = 2|Σ| + 1 has determinant exactly one,
 each rule occurrence gets a distinct record symbol, and one work step costs
-2m + 2 rules for a right block of length m; Theorem 3.4 is applied to the
-resulting full boxes, and a no-premature-visit bound keeps every nonhalt
-branch in {x_1 > 2} throughout the period (pages 11–12; lines 200–241).
+2m + 2 rules when the current cell and its finite right block hold m
+symbols; Theorem 3.4 is applied to the resulting full boxes, and a
+no-premature-visit bound keeps every nonhalt branch in {x_1 > 2} throughout
+the period (pages 11–12; lines 200–241).
 
-**Remainder (Sections 5–15, pages 13–76; lines 244–1489; read by heading
+**Remainder (Sections 5–15, pages 13–75; lines 244–1489; read by heading
 only).** History records and complete symbolic domains, history conventions
 and branch subdivision, affine motion on neighborhoods of boxes,
 initialization and observers (a one-time loader, direct placement, a repeated
@@ -118,14 +119,14 @@ recording, and the Euler and Navier–Stokes universality constructions of
 Cardona, Miranda, Peralta-Salas and Presas and of Dyhr, González-Prieto,
 Miranda and Peralta-Salas, and places the present work as the forced,
 fixed-metric, zero-initial-velocity variant (page 2; lines 21–31); it does
-not assert a regularity theorem for arbitrary fluid data (page 2; line 31)
-and asserts no uniform precision tolerance (page 3; line 39).
+not assert a regularity theorem for arbitrary fluid data (page 2; line 29)
+and asserts no uniform precision tolerance (page 3; line 41).
 
 **Read status: claims checked** for Lemmas 2.1–2.3 (Section 2, pages 4–5;
 lines 60–99), Theorem 3.4 (page 10; line 183) and Theorem 4.1 (page 11;
 line 198), read clause by clause in the converter's reading copy, with the
 abstract, Section 1 and the proofs of Theorems 3.4 and 4.1 read as exposition
-and not verified. Not read: Sections 5–15 beyond their headings (pages 13–76;
+and not verified. Not read: Sections 5–15 beyond their headings (pages 13–75;
 lines 244–1489). The paper numbers its results by section; the reading copy
 numbers them consecutively (Lemmas 1–3, Lemma 5, Theorem 8, Theorem 9). The
 labels and statements were read on the page images of the held PDF on

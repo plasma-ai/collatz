@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:05:16Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:15:09Z
 ---
 
 # Theorem 4.1: the Corvaja–Zannier Main Theorem, with Remark 4.2
@@ -52,8 +52,8 @@ pair (x, y), and the multiplier q is a positive integer, q ≥ 1. Over Q a
 pseudo-Pisot number is an integer of absolute value greater than 1, so
 once |δqu| > 1 holds the pseudo-Pisot exclusion says no more than
 δqu ∉ Z, and that already follows from ‖δqu‖ > 0. The remark records
-that each of these choices narrows the source statement, so nothing is
-lost in the specialization.
+that each of these choices restricts the source statement, so the form
+used is an instance of the source theorem and, in its word, harmless.
 
 ## Proof and use
 

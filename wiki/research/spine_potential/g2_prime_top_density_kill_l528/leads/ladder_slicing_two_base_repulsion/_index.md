@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T03:28:07Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T10:40:45Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion
@@ -157,7 +157,7 @@ The path, one link per entry:
    ×2,×3-invariant sets with dimension sum s < 1/2, the occupied dyadic
    scales W of the intersection's distance set satisfy
    #(W ∩ [k+1, k+N]) = O(N^{27s}) UNIFORMLY in the window position k
-   (transcribed at [[../library/yu_han_2021_tams_arxiv/theorem_1_5|Theorem 1.5]],
+   (stated at [[../library/yu_han_2021_tams_arxiv/theorem_1_5|Theorem 1.5]],
    arXiv v2/v3 numbering, TAMS numbering unverified; the print has
    l = A_2 ∩ (uA_3 + v) with u ≠ 0 and states uniformity in k only) — the
    one published statement that is simultaneously windowed, quantitative,

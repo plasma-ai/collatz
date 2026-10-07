@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T09:47:49Z
+updated: 2026-10-07T10:42:34Z
 ---
 
 # library
@@ -366,9 +366,10 @@ from the Monatshefte height paper.
 [[corvaja_zannier_2005_height_sunit_points/_index|corvaja_zannier_2005_height_sunit_points/]]: Corvaja-Zannier (2005): height lower bounds for rational functions at S-unit
 points -- the general moving-target form of the gcd bound.
 
-[[damanik_lenz_2004_uniform_ergodic_theorem/_index|damanik_lenz_2004_uniform_ergodic_theorem/]]: Damanik-Lenz (2004): under Boshernitzan's condition (all Sturmian
-subshifts), every locally constant SL(2,R) cocycle is uniform — Lyapunov
-exponents exist as genuine uniform limits.
+[[damanik_lenz_2004_uniform_ergodic_theorem/_index|damanik_lenz_2004_uniform_ergodic_theorem/]]: Damanik-Lenz (2004): on a minimal subshift satisfying Boshernitzan's
+condition (B) (every Sturmian subshift does), every locally constant
+SL(2,R) cocycle is uniform — Lyapunov exponents exist as genuine uniform
+limits.
 
 [[davenport_1980_multiplicative_number_theory/_index|davenport_1980_multiplicative_number_theory/]]: Davenport, second edition: Dirichlet characters and distribution estimates.
 
@@ -973,13 +974,13 @@ exactly when M halts on w; Corollary 1: that event is undecidable over the
 compiler's outputs. No Collatz content. Unrefereed; claims checked, proofs
 not verified.
 
-[[openai_2026_incompressible_box_transport_finite_computation/_index|openai_2026_incompressible_box_transport_finite_computation/]]: Theorem 3.4: positive diagonal determinant-one affine maps between pairwise
-disjoint rational boxes in R^3 are the time-one map of a compactly supported
-solenoidal field; Theorem 4.1: a three-stack recorder gives every machine
-and input a compactly supported Navier-Stokes force on R^3, periodic after
-time one, whose zero-data solution carries the particle at (4, 0, 0) into
-(-1, 2)^3 exactly when the machine halts. No Collatz content. Unrefereed;
-claims checked, proofs not verified.
+[[openai_2026_incompressible_box_transport_finite_computation/_index|openai_2026_incompressible_box_transport_finite_computation/]]: Theorem 3.4: positive diagonal determinant-one affine maps between two
+separately pairwise disjoint families of rational boxes in R^3 are the
+time-one map of a compactly supported solenoidal field; Theorem 4.1: a
+three-stack recorder gives every machine and input a compactly supported
+Navier-Stokes force on R^3, periodic after time one, whose zero-data
+solution carries the particle at (4, 0, 0) into (-1, 2)^3 exactly when the
+machine halts. Unrefereed; claims checked, proofs not verified.
 
 [[openai_2026_infinite_finitely_presented_simple_amenable_group/_index|openai_2026_infinite_finitely_presented_simple_amenable_group/]]: OpenAI (2026), unrefereed release preprint: Theorem 1.1, an infinite
 finitely presented simple amenable group exists -- the alternating
@@ -1165,9 +1166,10 @@ checked, proof unread.
 [[serre_1979_local_fields/_index|serre_1979_local_fields/]]: Serre (1979): discrete valuations, completion, local measure, and ramification background.
 
 [[shorey_1980_greatest_prime_factor/_index|shorey_1980_greatest_prime_factor/]]: Shorey (1980), Acta Arith. 36, 21–25: an effective Theorem (page 21) on
-w z^m = f(x, y) for a binary form f with two distinct roots, and its
-Corollary (page 22), P[ax^m + by^n] ≫_{a,b,n} ((log m)(log log m))^{1/2}
-for |x| > 1, (ax, by) = 1 and m > e^e, by Gelfond–Baker theory; cited by
+w z^m = f(x, y) for a binary form f with f(x, 1) having at least two
+distinct roots, and its Corollary (page 22),
+P[ax^m + by^n] ≫_{a,b,n} ((log m)(log log m))^{1/2} for |x| > 1,
+(ax, by) = 1 and m > e^e, by Gelfond–Baker theory; cited by
 L372's P2 citation audit and L526's mixed-exponent quantifier wall for
 its fixed-n dependence. Journal scan held (no text layer); Corollary
 claims checked, proof not read.
@@ -1305,8 +1307,9 @@ PDF held; claims checked.
 [[wu_2003_linear_independence_logs/_index|wu_2003_linear_independence_logs/]]: Wu (2003): explicit linear independence measures for 1, log 2, log 3, log 5
 -- usable numeric exponents for lower-bounding |a log 2 - b log 3|.
 
-[[yamada_2025_argument_algebraic_power/_index|yamada_2025_argument_algebraic_power/]]: Yamada (2025): sharpening of Laurent's two-logarithm bound for the argument
-of an algebraic power -- the two-variable shape of log 2 / log 3 questions.
+[[yamada_2025_argument_algebraic_power/_index|yamada_2025_argument_algebraic_power/]]: Yamada (2025): an improved lower bound for the argument of an algebraic
+power, deduced from Laurent's two-logarithm bound -- the two-variable shape
+of log 2 / log 3 questions.
 
 [[ying_zheng_2022_bounded_remainder/_index|ying_zheng_2022_bounded_remainder/]]: Ying–Zheng (2022; Acta Arith. 206): for irrational alpha > 0 and
 rational c = h/k in (0, 1), the local discrepancy
@@ -1370,8 +1373,8 @@ Abel/Schroder functional equations that decision requires.
 [[zudilin_2004_arxiv_rhin/_index|zudilin_2004_arxiv_rhin/]]: Zudilin, An essay on irrationality measures of pi and other logarithms,
 arXiv:math/0404523 (v1 29 April 2004, v2 27 May 2004): a survey of the
 integral constructions behind the best irrationality exponents of log 2
-(Rukhadze), pi (Hata) and log 3 (Rhin); Section 3.4 prints Rhin's
-polynomial H_n(z) with its six exponents and Theorem 3 "after Rhin",
+(Rukhadze), pi (Hata) and log 3 (Rhin); its section 3.4, "Measure for log
+3", prints Rhin's polynomial H_n(z) with its six exponents and Theorem 3,
 mu(gamma) < 8.616 on Q log 2 + Q log 3 -- the digit-level cross-check of
 L328's source ledger. Both versions held; statements checked.
 

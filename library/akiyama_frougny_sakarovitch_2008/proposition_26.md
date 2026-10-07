@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:37:38Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:16:19Z
 ---
 
 # Proposition 26: no expansion of a real but 0^ω is eventually periodic
@@ -49,7 +49,7 @@ In the corpus,
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's
 afs_tape_dichotomy route]] lists "no real's expansion is eventually
 periodic" among the three facts of its printed base and among its
-"companion receipts", omitting the printed exception 0^ω (the expansion of
-0); otherwise consumed at printed strength. The route's contrast with the
-p-adic side (Frougny–Klouda, RAIRO-TIA 46 (2012)) concerns a separate
-paper not held here.
+"companion receipts", and records beside both that the print excepts
+0^ω (the expansion of 0); consumed at printed strength. The route's
+contrast with the p-adic side (Frougny–Klouda, RAIRO-TIA 46 (2012))
+concerns a separate paper not held here.

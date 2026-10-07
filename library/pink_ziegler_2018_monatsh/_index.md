@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:01:41Z
 ---
 
 # Pink–Ziegler (2018): u_n + u_m = w p_1^z_1 ⋯ p_s^z_s, effective bounds
@@ -61,21 +61,24 @@ notice.
 
 The paper (page 1) takes a non-degenerate binary recurrence u_n with
 positive discriminant, a non-zero integer w and distinct primes
-p_1, …, p_s with p_i ∤ w, and proves effective finiteness for the
-equation (1) u_n + u_m = w p_1^{z_1} ⋯ p_s^{z_s} in non-negative integers
-n ≥ m, z_1, …, z_s, with explicit upper bounds for n, m and the z_i and
+p_1, …, p_s with p_i ∤ w, and proves, "under mild technical
+restrictions" (page 1), effective finiteness for the equation (1)
+u_n + u_m = w p_1^{z_1} ⋯ p_s^{z_s} in non-negative integers n ≥ m,
+z_1, …, z_s, with explicit upper bounds for n, m and the z_i and
 "a rather efficient algorithm" (LLL-based: page 7 names "the
 LLL-reduction step"); its first new aspect is to replace one of the two
 complex linear forms of Bravo–Luca's method by a linear form in two
 p_i-adic logarithms for each prime, so that a form in s + 2 logarithms is
 traded for two-term p-adic forms. Section 3, "The Application of p-adic
-methods" (pages 7–8), sets up L = Q_p(α_1, α_2), the valuation ν_p
-extending ord_p with ν_p(p) = 1, the ramification index e and residual
-degree f of L/Q_p, D = [Q(α_1, α_2) : Q]/f and
-h′(α_i) ≥ max{h(α_i), log p / D}, and notes that Bugeaud–Laurent's bound
-requires multiplicative independence "in contrast to the results due to
-Yu [16, 17] which can be applied without this assumption", the dependent
-case being handled separately for the sake of smaller bounds. It then
+methods" (pages 7–11), opens on pages 7–8 by setting up
+L = Q_p(α_1, α_2), the valuation ν_p extending ord_p with ν_p(p) = 1, the
+ramification index e and residual degree f of L/Q_p,
+D = [Q(α_1, α_2) : Q]/f and h′(α_i) ≥ max{h(α_i), log p / D}, and by
+noting that Bugeaud–Laurent's bound requires the algebraic numbers to be
+"linearly independent" (the print's word for Theorem 2's multiplicative
+independence) "in contrast to the results due to Yu [16, 17] which can
+be applied without this assumption", the dependent case being handled
+separately for the sake of smaller bounds. It then
 recalls the p-adic logarithm on a complete field K ⊇ Q_p, with
 log_p(xy) = log_p(x) + log_p(y) and log_p(ξ) = −Σ_{i≥1} (1 − ξ)^i / i for
 |ξ − 1|_p < p^{−1/(p−1)}, and states

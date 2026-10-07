@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-14T09:34:37Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:27:34Z
 ---
 
 # grepstad_lev_2014_bounded_discrepancy_rotation/bounded_remainder_characterization_statement_account
@@ -43,8 +43,9 @@ separate from the quoted statement.
 
 ## Rotation, set and measure conventions
 
-In §1.1 (file/printed page 1) and §2.1 (file/printed page 6), an irrational
-vector $\alpha=(\alpha_1,\ldots,\alpha_d)\in\mathbb R^d$ means that
+In §1.1 (file/printed page 1) the source assumes, and in §2.1 (file/printed
+page 6) it names an *irrational vector*, a vector
+$\alpha=(\alpha_1,\ldots,\alpha_d)\in\mathbb R^d$ such that
 $1,\alpha_1,\ldots,\alpha_d$ are linearly independent over $\mathbb Q$.
 The torus is $\mathbb T^d=\mathbb R^d/\mathbb Z^d$; the orbit used in the
 source's discrepancy is $x+k\alpha$ on this torus. In expanded notation, the

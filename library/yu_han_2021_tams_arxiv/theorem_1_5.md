@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:40:36Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:05:26Z
 ---
 
 # Theorem 1.5: windowed band count O(N^{27s}) for the distance set
@@ -31,27 +31,29 @@ and A is sparse, respectively super sparse, near 0 if W(A) has upper
 natural density 0, respectively upper Banach density 0 (Definition 1.4,
 page 2; densities as in Section 3.7, page 6: d̄(W) = limsup_n
 #{W ∩ [1, n]}/n and d_B(W) = limsup_{k, M → ∞} (1/k) #{W ∩ [M, M + k − 1]}).
-For a set A the distance set is |A − A| = {|x − y| : x, y ∈ A} (Section
-4.2, page 9).
+For a set A ⊂ R the print writes |A − A| for its distance set (Section
+4.2, page 9), read here as {|x − y| : x, y ∈ A}.
 
-Theorem 1.5. Let A_2, A_3 be closed ×2, ×3 invariant sets respectively
-and dim_H A_2 + dim_H A_3 = s < 1/2. Then let l = l_{u,v} = A_2 ∩ (uA_3 + v),
-u ≠ 0 be an intersection. The distance set |l − l| is supersparse near 0.
-Moreover, we have the following bound which is uniform with respect to
-k ∈ N,
+Theorem 1.5 (arXiv v3, page 2). Let A_2 be a closed ×2 invariant set and
+A_3 a closed ×3 invariant set with dim_H A_2 + dim_H A_3 = s < 1/2, and
+for real u ≠ 0 and v let l = l_{u,v} = A_2 ∩ (uA_3 + v). Then the
+distance set |l − l| is super sparse near 0, and
 
-    #(W(|l − l|) ∩ [k + 1, k + N]) = O(N^{27s}).
+    #(W(|l − l|) ∩ [k + 1, k + N]) = O(N^{27s})
 
-(arXiv v3, page 2.) A remark on the same page states that the result
-holds with 2, 3 replaced by p, q with log p/log q ∉ Q, the bound becoming
-O(N^{C(p,q)s}) with constants depending on p and q.
+uniformly in k ∈ N, that is, with an O-constant that does not depend on
+k (Section 3.8, page 7, defines the uniformity). A remark on the same
+page states that the result holds with 2, 3 replaced by p, q with
+log p/log q ∉ Q, the bound becoming O(N^{C(p,q)s}) with constants
+depending on p and q.
 
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** The theorem and
 Definition 1.4 were read on the page image of page 2 of arXiv v3
 (identified on the source digest), the density definitions on the page image of
-page 6; the v2 text layer carries the same label and wording, and in v1 the
+page 6 and the uniformity convention of Section 3.8 on the page image of
+page 7; the v2 text layer carries the same label and wording, and in v1 the
 statement is Theorem 8.1 (page 24), with the same hypothesis and conclusion and
 the window variable called a. The proof is Section 6 (page 14 onward), which
 passes to the product set K = A_3 × A_2 and a line l′ = {y = ux + v}, and rests

@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:16:19Z
 ---
 
 # Corvaja–Zannier (2005): S-unit points on analytic hypersurfaces
@@ -110,8 +110,9 @@ is the special case f(x_h) = 0 for S-units, where conditions (1), (3) and
 cosets on which f vanishes, with tori depending only on f. A Remark
 (page 80) allows the Taylor coefficients to generate an infinite-degree
 extension of Q. Section 2 (pages 80 ff.) defines subgroups passing
-through 0 (Definition 1) and characterizes the tori among them
-(Proposition 1). The proofs, and everything after page 81, were not read.
+through 0 (Definition 1) and gives equivalent conditions for a torus to
+pass through 0 (Proposition 1, pages 80–81). The proofs, and everything
+after page 81, were not read.
 
 The corpus names the paper on one research page.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/_index|The
@@ -120,25 +121,28 @@ vanishing theorems" among the arithmetic legs of Adamczewski–Faverjon's
 lifting theory that are "place-free or algebraic" and, in its lead-level
 survey of arXiv:1809.04823's lemma chain, writes that "the vanishing
 theorem AF derive their condition-(C) supply from — is Corvaja–Zannier,
-Ann. Sci. ENS 38 (2005), Theorem 3, which is PRINTED at an arbitrary
-place ν of the number field (C_ν-convergent series, S-unit points tending
-to 0 in K_ν, height control; an explicit 2-adic instance runs on p. 78),
-so it needs no transposition at all, and a p-adic Masser print is not
-needed (Masser's role is subsumed)". Against the print: Theorem 3 is
-indeed stated for the fixed absolute value ν of K of page 77, which may
-be any place, for a series with algebraic coefficients converging in
-C_ν^n, for S-units tending to zero in K_ν^n, and under the height
-condition ĥ(x_h) = O(−log max_i |x_{hi}|_ν). The 2-adic mention on page
+*S-unit points on analytic hypersurfaces*, Ann. Sci. ENS (4) 38 (2005),
+no. 1, 76–92, Theorem 3 (…), which is PRINTED at an arbitrary place ν of
+the number field (C_ν-convergent series, S-unit points tending to 0 in
+K_ν, height control; an explicit 2-adic instance runs on p. 78), so it
+needs no transposition at all, and a p-adic Masser print is not needed
+(Masser's role is subsumed)", the ellipsis standing for its link to the
+result page here. Against the print: Theorem 3 is indeed stated for the
+fixed absolute value ν of K of page 77, which may be any place, for a
+series with algebraic coefficients converging in C_ν^n, for S-units
+tending to zero in K_ν^n, and under the height condition
+ĥ(x_h) = O(−log max_i |x_{hi}|_ν). The 2-adic mention on page
 78 is the parenthesis on y² = 1 + 2^m + 6^n under the Corollary of
 Theorem 1, which names the 2-adic absolute value as an admissible choice
 of ν; it is not an instance of Theorem 3 and is not worked out on the
 page. What Adamczewski–Faverjon derive from Theorem 3 and whether
 Masser's theorem is thereby subsumed are the route's readings of
 arXiv:1809.04823 and are not checked here; the print's own comparison
-with Masser is the one quoted above. The same route carries the caveat
-that "CZ05 Proposition 3's at-ν display was not sighted (only the
-ramified-gauge branch consumes it; this route's analytic gauge never
-does)"; Proposition 3 is not among the statements read for this card,
+with Masser is the one quoted above; the route records these cautions
+beside its sentence. The same route carries the caveat that "CZ05
+Proposition 3's at-ν display was not sighted (only the ramified-gauge
+branch consumes it; this route's analytic gauge never does)";
+Proposition 3 is not among the statements read for this card,
 which therefore does not check it. No claim consumes the theorem, and
 the route uses it at lead level.
 

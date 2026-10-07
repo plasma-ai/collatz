@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T00:41:07Z
+updated: 2026-10-07T10:15:09Z
 ---
 
 # OpenAI (2026): Nonuniqueness of percolation on nonamenable quasi-transitive graphs
@@ -90,7 +90,7 @@ critical moments and an almost linear susceptibility bound (Section 5), a
 subpower bound for the triangle trace (Section 6), a deformation by
 pivotal corridors against a spectral gap of a symmetric walk (Sections
 7–8), and the contradiction assembled in Section 9 (pages 45–49), after
-which sprinkling opens the interval above p_c. Section 10 (pages 49–53)
+which sprinkling opens the interval above p_c. Section 10 (pages 49–51)
 deduces Corollary 1.3 from the operator conclusion and cited conditional
 theorems.
 
@@ -113,7 +113,7 @@ canonical conversion beside the PDF, which renumbers results
 consecutively; pages 1–4 and 9–10 were read on the page images and the
 remaining page numbers come from the PDF's text layer. The proofs of
 Lemma 2.1, Lemma 2.2 and Lemma 2.4 were read and are not verified.
-Sections 3–10 (pages 15–53) were followed in the conversion for their
+Sections 3–10 (pages 15–51) were followed in the conversion for their
 architecture only; no statement is transcribed from them and no proof is
 verified here. The cited inputs (Hutchcroft 2016 and 2019,
 Häggström–Peres–Schonmann 1999) are not held.

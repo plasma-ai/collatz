@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:05:26Z
 ---
 
 # Theorem 1: the 2-adic series for Φ(1c_α)
@@ -20,15 +20,15 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-Let α = [0; a_1, a_2, ...] be the simple continued fraction expansion of
-the irrational number α with convergents (p_k/q_k),
-1c_α = ⌈(j+1)α⌉ − ⌈jα⌉ for j = 0, 1, 2, ... and 1c_α ∈ Z_2. Then it holds
-in Z_2:
+Theorem 1 (page 144). Let α be an irrational number with simple
+continued fraction α = [0; a_1, a_2, ...] and convergents (p_k/q_k), and
+let 1c_α be the word with letters ⌈(j+1)α⌉ − ⌈jα⌉ for j = 0, 1, 2, ...,
+read as an element of Z_2. Then, in Z_2,
 
     Φ(1c_α) = −1/3 − Σ_{j=0}^{∞} (−1)^{j+1} 2^{q_{j+1} + q_j − 1}
                     / ( 3 (3^{p_{j+1}} − 2^{q_{j+1}}) (3^{p_j} − 2^{q_j}) ).
 
-This is the display on page 144, transcribed from the page image. The
+The display is the print's, read on the page image of page 144. The
 conventions in force (pages 141–144): Φ is the conjugacy with
 Φ ∘ S ∘ Φ^{-1} = T, T the shortcut map on Z_2 (T(x) = x/2 for even x,
 (3x + 1)/2 for odd x) and S the shift; 1c_α is the word whose j-th letter

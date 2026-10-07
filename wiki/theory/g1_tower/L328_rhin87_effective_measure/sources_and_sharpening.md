@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T06:27:32Z
+updated: 2026-10-07T10:38:20Z
 ---
 
 # theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening
@@ -55,7 +55,8 @@ Three independent restatements corroborate the statement:
    and is openly hosted by the Université de Lorraine repository
    (docnum.univ-lorraine.fr, record 2000METZ011S via theses.fr).
 2. **Waldschmidt** (lecture notes, "Linear independence of logarithms of
-   algebraic numbers", IMJ-PRG; held in-tree at
+   algebraic numbers", The Institute of Mathematical Sciences, Madras,
+   IMSc Report 116 (1992), version dated 29 August 2016; held in-tree at
    [[../library/waldschmidt_2016_linear_independence_logs/waldschmidt_2016_linear_independence_logs.pdf|waldschmidt_2016_linear_independence_logs.pdf]]),
    ch. 12 p. 12-4: "for rational integers b0, b1, b2 with
    B = max{|b1|, |b2|} >= 2,

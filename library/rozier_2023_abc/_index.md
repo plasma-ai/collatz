@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:59:40Z
 ---
 
 # Rozier (2023/2025): Collatz and abc
@@ -20,7 +20,7 @@ updated: 2026-10-05T06:03:24Z
 
 Olivier Rozier, *Are the Collatz and abc conjectures related?*, [arXiv:2306.15284v2](https://arxiv.org/abs/2306.15284v2), revised October 21, 2025; first deposited June 27, 2023. The folder year identifies the original deposit. The arXiv record lists *Experimental Mathematics* (2025), pp. 1–10. Statements here remain pinned to v2; the publisher edition was not separately inspected.
 
-**Read status: claims checked** for Hypothesis 1.2, the definition of N(j) in Section 2, and Theorem 2.1. The proof, later results on special abc triples, and computations are not independently verified or rerun.
+**Read status: claims checked** for Hypothesis 1.2 (p. 2), the definition of N(j) in Section 2 (p. 3), and Theorem 2.1 (p. 4). The proof, later results on special abc triples, and computations are not independently verified or rerun.
 
 The source studies lower bounds on starting integers whose finite shortcut-map parity pattern has strongly unbalanced numbers of odd and even terms. Its general Lower Bound Hypothesis is explicitly a hypothesis. The narrow family N(j) consists of positive starts below 2^j with exactly one even term among the first j terms, including the start and excluding the endpoint after j steps.
 

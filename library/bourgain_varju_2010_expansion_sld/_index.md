@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:01:41Z
 ---
 
 # bourgain_varju_2010_expansion_sld
@@ -31,7 +31,7 @@ retrieval date was not recorded. Held as
 
 ## Digest and reading status
 
-Jean Bourgain and Peter P. Varju, *Expansion in SL_d(Z/qZ), q arbitrary*,
+Jean Bourgain and Péter P. Varjú, *Expansion in SL_d(Z/qZ), q arbitrary*,
 arXiv:1006.3365v1 (2010; published Invent. Math. 188 (2012) 151-173; 19 pp.).
 For a finite symmetric set generating a Zariski-dense subgroup of SL_d(Z), the
 Cayley graphs of the reductions mod q form an expander family uniformly over

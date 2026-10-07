@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:05:16Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:15:09Z
 ---
 
 # Theorem 1.1: the steering word has superlinear subword complexity
@@ -36,7 +36,7 @@ the same as p_T(k)/k → ∞.
 alone, p_T(k)/k → ∞. In v3 the restatement is Theorem 5.8. Unconditional
 companions: Theorem 2.9 (T is not eventually periodic) and Theorem 2.10
 (p_T(k) ≥ (41/24)k − 3, "strictly above the universal Morse–Hedlund
-floor k + 1"); Theorem 5.2 is the conditional form resting on
+floor k + 1", page 2); Theorem 5.2 is the conditional form resting on
 Corvaja–Zannier alone.
 
 ## Proof and use

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:05:26Z
 ---
 
 # Corollary 2: the generalized continued fraction for −1/Φ(1c_α)
@@ -20,9 +20,9 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-Let α, (p_k/q_k) and 1c_α be as in
-[[lopez_stoll_2009_sturmian_conjugacy/theorem_1|Theorem 1]]. Then
-it holds in Z_2:
+Corollary 2 (page 145). For α, (p_k/q_k) and 1c_α as in
+[[lopez_stoll_2009_sturmian_conjugacy/theorem_1|Theorem 1]], the
+following holds in Z_2:
 
     −1/Φ(1c_α) = B_0 + A_1 / ( B_1 + A_2 / ( B_2 + A_3 / ( B_3 + ··· ) ) ),
 
@@ -36,10 +36,11 @@ where
 and c_k = (3^{p_k a_{k+1}} − 2^{q_k a_{k+1}}) / (3^{p_k} − 2^{q_k}) for
 k = 1, 2, 3, ....
 
-This is page 145, transcribed from the page image. Page 144 announces it
-as the main result, "a convergent generalized continued fraction
-expansion of −1/Φ(1c_α) in Z_2, formally with rational integers as
-partial denominators and numerators". Readings, not printed clauses:
+The display and the coefficient table are the print's, read on the page
+image of page 145. Page 144 announces the corollary as the main result,
+"a convergent generalized continued fraction expansion of −1/Φ(1c_α) in
+Z_2, formally with rational integers as partial denominators and
+numerators". Readings, not printed clauses:
 each c_k is the geometric sum
 Σ_{i=0}^{a_{k+1}−1} 3^{p_k i} 2^{q_k (a_{k+1}−1−i)}, an integer; the
 factor 3^{(−1)^{k+1}} is 3 for odd k and 1/3 for even k,
@@ -54,9 +55,11 @@ points.
 
 ## Proof and use
 
-**Read status: claims checked; proof not verified.** The proof is in
-Section 3 (pages 154–155, Lemma 21 and the discussion following it),
-which was not read beyond its headings.
+**Read status: claims checked; proof not verified.** The proof is the
+last item of Section 3, on page 155: it reads Lemma 19 (page 154) as the
+determinant formula of the expansion, takes A_k and B_k for k ≥ 2 from
+display (11) (page 154) and fixes B_0, A_1 and B_1 from the first two
+convergents. The lemmas it rests on were not read.
 
 No corpus page uses the continued fraction itself; the corpus cites it
 together with Theorem 1 as the printed handle for exact seeds

@@ -3,9 +3,10 @@ name: shorey_1980_greatest_prime_factor
 title: "Shorey (1980): on the greatest prime factor of ax^m + by^n"
 desc: |
   Shorey (1980), Acta Arith. 36, 21–25: an effective Theorem (page 21) on
-  w z^m = f(x, y) for a binary form f with two distinct roots, and its
-  Corollary (page 22), P[ax^m + by^n] ≫_{a,b,n} ((log m)(log log m))^{1/2}
-  for |x| > 1, (ax, by) = 1 and m > e^e, by Gelfond–Baker theory; cited by
+  w z^m = f(x, y) for a binary form f with f(x, 1) having at least two
+  distinct roots, and its Corollary (page 22),
+  P[ax^m + by^n] ≫_{a,b,n} ((log m)(log log m))^{1/2} for |x| > 1,
+  (ax, by) = 1 and m > e^e, by Gelfond–Baker theory; cited by
   L372's P2 citation audit and L526's mixed-exponent quantifier wall for
   its fixed-n dependence. Journal scan held (no text layer); Corollary
   claims checked, proof not read.
@@ -13,7 +14,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-22T05:58:28Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:16:19Z
 ---
 
 # Shorey (1980): on the greatest prime factor of ax^m + by^n

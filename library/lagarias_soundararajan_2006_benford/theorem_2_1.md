@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:59:40Z
 ---
 
 # Theorem 2.1: finite-prefix Benford discrepancy
@@ -16,17 +16,17 @@ updated: 2026-10-05T06:03:24Z
 ***
 
 Fix an integer base `B>=2`. Use the shortcut map `T(n)=n/2` for even
-positive integers and `T(n)=(3n+1)/2` for odd integers. For an integer
-seed `x0`, put `xk=T^k(x0)`. For a list `Y=(y1,...,yN)`, define normalized
-interval discrepancy by
+integers and `T(n)=(3n+1)/2` for odd integers. For an integer seed `x0`,
+put `xk=T^k(x0)`. For a list `Y=(y1,...,yN)`, define normalized interval
+discrepancy over closed subintervals by
 
     D(Y) = sup_{0 <= a <= b <= 1}
-           | #{k : a <= fractional_part(yk) < b}/N - (b-a) |.
+           | #{k : a <= fractional_part(yk) <= b}/N - (b-a) |.
 
 The list counts multiplicities. This is interval discrepancy, not unnormalized
 count discrepancy or only the star discrepancy over intervals starting at zero.
 
-For every integer `N>=1` and every real `X>=2^N`, all but at most
+For every integer `N>=1` and every `X>=2^N`, all but at most
 `c(B) N^(-1/36) X` integer seeds in `1<=x0<=X` satisfy
 
     D((log_B(x1),...,log_B(xN))) <= 2 N^(-1/36),

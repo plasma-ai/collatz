@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:37:38Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:16:19Z
 ---
 
 # Akiyama–Frougny–Sakarovitch (2008): rational base number systems
@@ -55,7 +55,7 @@ rationals modulo 1 and rational base number systems*, Israel Journal of
 Mathematics **168** (2008), 53–91, DOI
 [10.1007/s11856-008-1056-4](https://doi.org/10.1007/s11856-008-1056-4).
 The print's first page reads "ISRAEL JOURNAL OF MATHEMATICS 168 (2008),
-53–91, DOI: 10.1007/s11856-008-1056-4", gives the affiliations Niigata
+53–91" over "DOI: 10.1007/s11856-008-1056-4", gives the affiliations Niigata
 University; LIAFA, UMR 7089 CNRS and Université Paris 8; LTCI, UMR 5141,
 CNRS / ENST, and carries the footnote "Work partially supported by the
 CNRS/JSPS contract 13 569, and by the 'ACI Nouvelles Interfaces des
@@ -75,7 +75,7 @@ read.
 
 ## Digest and reading status
 
-Section 1 (pages 53–58) frames the distribution of {ξ (p/q)^n} modulo 1,
+Section 1 (pages 54–58) frames the distribution of {ξ (p/q)^n} modulo 1,
 Mahler's Z-numbers [15] and the Josephus constant K(p) [17], and announces
 Theorem 1 (page 55), Theorem 2 (page 55, in the form "every real in
 [0, ω_{p/q}] has exactly one p/q-expansion, but for an infinite countable
@@ -151,19 +151,20 @@ a direct consequence of Lemma 8. Section 4.4 (pages 77–79), the Josephus
 problem: Proposition 30, Corollary 31 and Remark 32 (page 77: for
 p ≥ 2q − 1 the digits g_k of γ_{p/q} follow from G_{k+1} = ⌈(p/q) G_k⌉ and
 g_{k+1} = q G_{k+1} mod p, the ⌈αx⌉ iteration of Odlyzko–Wilf [17]);
-Example 3: ω_{3/2} is the constant K(3). Section 5 (pages 79–87), the
+Example 3: ω_{3/2} is the constant K(3). Section 5 (pages 79–86), the
 reals: Definition 33 (page 79) declares W_{p/q} the set of p/q-expansions
 of reals, an element a expanding x = π(.a); Theorem 2 (page 80): every
 real in [0, ω_{p/q}] has at least one p/q-expansion; Theorem 36: the reals
 with more than one are countably infinite; Corollary 38: for p ≥ 2q − 1 no
 real has more than two. Section 6 (pages 87–89): Lemma 46, Y_{p/q}
 (Notation 47: q intervals of length 1/p; Y_{3/2} = [0, 1/3) ∪ [2/3, 1)),
-Theorem 3 restated (page 88) as a consequence of Theorem 49 (a positive z
-lies in Z_{p/q}(Y_{p/q}) iff qz has two p/q-expansions), Corollary 50, and
-the closing passage on Mahler's Z-numbers (page 89): writing
-z (3/2)^n = h_n + r_n with r_n ∈ [0, 1/2), the parity of h_n puts
-z (3/2)^n / 2 in [0, 1/6) ∪ [2/3, 3/4) for all n (17), so a Z-number z has
-two 3/2-expansions by Theorem 49; Mahler's expansion of {z} for a given
+Theorem 3 restated (page 88) as a consequence of Theorem 49 (for
+p ≥ 2q − 1, a positive z lies in Z_{p/q}(Y_{p/q}) iff qz has two
+p/q-expansions), Corollary 50, and the closing passage on Mahler's
+Z-numbers (page 89): writing z (3/2)^n = h_n + r_n with r_n ∈ [0, 1/2),
+the parity of h_n puts the fractional part of z (3/2)^n / 2 in
+[0, 1/6) ∪ [2/3, 3/4) for all n (17), so a Z-number z has two
+3/2-expansions by Theorem 49; Mahler's expansion of {z} for a given
 h_0 = ⌊z⌋ is the minimal word w(h_0) of T_{3/2} starting at a node
 labeled h_0, it must contain no factor 11, and the nonexistence of
 Z-numbers is transferred to showing that no n has w(n) meeting those
@@ -175,20 +176,22 @@ on three theory pages, none of which carries a tier for it.
 afs_tape_dichotomy route]] names the paper its "printed base" for three
 facts — unique finite expansions of integers (Theorem 1), L_{3/2} not
 context-free (Corollary 9), no real's expansion eventually periodic
-(Proposition 26, whose printed exception 0^ω the route omits) — uses
+(Proposition 26, the printed exception 0^ω recorded beside it) — uses
 Lemma 8 as its "pumping obstruction", reads Proposition 10 as base-3
 residues read off the least-significant end, cites the odometer's
 sequentiality and the addition-by-conversion mechanism of Section 3.3
 behind its doubling machine, and calibrates against the Section 6 Mahler
 passage; it places the ⌈3x/2⌉ integer-part recursion in "AFS §6", where
 the print carries only the parity dichotomy for h_n, the recursion being
-printed in Section 4.4 (Remark 32 and the Odlyzko–Wilf iterates).
+printed in Section 4.4 (Remark 32 and the Odlyzko–Wilf iterates), a
+locator caution the route records.
 [[../wiki/theory/spine_potential/L606_halving_realizer_correctness/derivation/_index|L606's
-derivation index]] and its
+derivation index]] attributes the doubling direction of its halving
+package to the "addition/digit-set-conversion carry pattern" and records
+that "AFS print the odometer's sequentiality" (Sections 3.3 and 3.2.3),
+and its
 [[../wiki/theory/spine_potential/L606_halving_realizer_correctness/derivation/derivation|derivation]]
-attribute the doubling direction of their halving package to the
-"addition/digit-set-conversion carry pattern" and record that "AFS print
-the odometer's sequentiality" (Sections 3.3 and 3.2.3);
+says the same of the "carry mechanism" in its Attribution section;
 [[../wiki/theory/models_computation/_index|the models_computation area]] names the
 "rational-base-dynamics lane (base-3/2 numeration in the
 Akiyama–Frougny–Sakarovitch style)";
@@ -214,7 +217,11 @@ passage were read on the text layer; Lemmas 5 and 6 and every proof were
 read only as far as needed to locate the statements. No proof is
 verified; Sections 4.2, 4.3 and 5.2 and the results not named above
 (Theorems 36 and 44, Propositions 35, 37, 42 and 45, Corollaries 38 and
-50) were not read beyond their statements or headings.
+50) were not read beyond their statements or headings. Correction of
+2026-10-07: the digest's account of display (17) on page 89 was corrected
+to say that the fractional part of z (3/2)^n / 2, not that quantity
+itself, lies in [0, 1/6) ∪ [2/3, 3/4); the route that calibrates against
+the Section 6 passage did not repeat the earlier form.
 
 ## Extracted results
 

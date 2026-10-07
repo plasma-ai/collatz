@@ -9,7 +9,7 @@ tags: []
 sources:
   - "D. J. Rudolph, ×2 and ×3 invariant measures and entropy, ETDS 10 (1990), 395–406, Theorem 4.9, p. 405."
 created: 2026-09-13T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:05:26Z
 ---
 
 # Theorem 4.9 — zero entropy outside the Lebesgue lift
@@ -90,7 +90,8 @@ own label, [[rudolph_1990_x2_x3_invariant_measures/corollary_4_10|Corollary 4.10
 
 ## Dictionary for the symbolic lift
 
-Section 2, **396–398 / PDF 2–4**, builds the symbolic systems from the six
+Section 2 (**396–399 / PDF 2–5**; the construction used here is on
+**396–398 / PDF 2–4**) builds the symbolic systems from the six
 arcs of the equal-interval partition of the circle, labeled
 \(\Sigma=\{0,1,2,3,4,5\}\). Write \(I_j\) for the arc with endpoints
 \(j/6\) and \((j+1)/6\), with the boundary-coding convention described

@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T00:41:07Z
+updated: 2026-10-07T10:16:20Z
 ---
 
 # OpenAI (2026): Prefix Instructions and Incompressible Flows
@@ -73,13 +73,13 @@ problem (Section 1.1, page 2) is Navier–Stokes on the unit flat torus T^3 at
 a fixed positive computable viscosity ν, from rest, with periodic velocity
 and periodic mean-zero pressure; an instance is a deterministic machine
 with a finite input on an otherwise blank two-sided tape and head at cell
-zero, missing transitions read as halting; the classical comparison class
-on the torus asks for u, u_t, the spatial derivatives of u through order
-two, p and ∇p continuous on every finite closed time cylinder; a finite
-effective force prescription evaluates the force and any requested mixed
-derivative to any positive rational error, supplies the derivative bounds
-used on compact sets, describes every instruction branch, and does not
-replay a machine execution.
+zero, missing transitions may be read as halting; the classical comparison
+class on the torus asks for u, u_t, the spatial derivatives of u through
+order two, p and ∇p continuous on every finite closed time cylinder; a
+finite effective force prescription evaluates the force and any requested
+mixed derivative to any positive rational error, supplies the derivative
+bounds used on compact sets, describes every instruction branch, and does
+not replay a machine execution.
 
 **Theorem 1.1 (page 2, "Interspersed history on moving sheets").** At fixed
 positive computable viscosity, every machine and finite input effectively

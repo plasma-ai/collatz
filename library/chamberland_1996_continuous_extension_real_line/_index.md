@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:14:22Z
 ---
 
 # chamberland_1996_continuous_extension_real_line
@@ -56,11 +56,16 @@ real line*, Dynam. Contin. Discrete Impuls. Systems 2 (1996) 495-509
 text layer is pre-Unicode-garbled -- read the print, not the
 extraction). Introduces the entire extension
 f_C(x) = x + 1/4 - ((2x+1)/4) cos(pi x) interpolating the shortcut
-map T and establishes its first real-line dynamics, including the
-two attracting cycles on the positive axis (the integer {1, 2} cycle
-and its non-integer companion near {1.1925, 2.1386}). The published
-primary source of the extension the smooth-flow family consumes by
-name:
+map T and studies its dynamics on the non-negative reals: Theorem 3.2
+(printed page 8) finds exactly two attracting periodic orbits in the
+invariant interval I_2 = [mu_1, mu_3], where mu_0 = 0 < mu_1 < mu_2 <
+... are the fixed points of f on [0, infinity) (Lemma 2.2, page 7),
+namely the integer cycle A_1 = {1, 2} and
+A_2 = {1.192531907..., 2.138656335...}; Theorem 3.1 makes 0 the single
+attracting fixed point of I_1 = [0, mu_1], and Theorem 3.3 (page 9)
+makes any cycle of the 3x+1 function on Z+ an attracting periodic
+orbit of f. The published primary source of the extension the
+smooth-flow family consumes by name:
 [[../wiki/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index|L171
 states f_C's formula self-containedly, machine-verifies
 f_C(n) = T(n), and certifies its connection cocycle non-constant]];
@@ -79,9 +84,11 @@ Read status: claims checked — limited to the extension definition and its
 map/domain conventions on the images of printed/PDF pages 1–2. Section 1
 calls its function f entire; the second line of its unnumbered defining
 display agrees literally with the f_C formula quoted above, apart from the
-function name. No proof is verified. The dynamics summary above is inherited
-background outside this reading coverage; no attracting-cycle theorem or
-other dynamics result has been extracted or checked.
+function name. No proof is verified. No attracting-cycle theorem or other
+dynamics result has been extracted. Correction of 2026-10-07: the digest's
+dynamics sentence, which had placed the two attracting cycles on the whole
+positive axis, was rewritten against the printed statements of Theorems
+3.1-3.3 (pages 8-9), read at statement level only.
 
 The [[chamberland_1996_continuous_extension_real_line/extension_definition|canonical
 unnumbered extension definition]] records both printed forms, the precise

@@ -1,14 +1,15 @@
 ---
 name: damanik_lenz_2004_uniform_ergodic_theorem
 desc: |
-  Damanik-Lenz (2004): under Boshernitzan's condition (all Sturmian
-  subshifts), every locally constant SL(2,R) cocycle is uniform — Lyapunov
-  exponents exist as genuine uniform limits.
+  Damanik-Lenz (2004): on a minimal subshift satisfying Boshernitzan's
+  condition (B) (every Sturmian subshift does), every locally constant
+  SL(2,R) cocycle is uniform — Lyapunov exponents exist as genuine uniform
+  limits.
 tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:15:09Z
 ---
 
 # damanik_lenz_2004_uniform_ergodic_theorem
@@ -54,7 +55,7 @@ separate account of the printed Theorem 11 Sturmian statement.
 subshift satisfying condition (B) and $A:\Omega\to\mathrm{SL}(2,\mathbb R)$
 is locally constant, then $A$ is uniform. Aperiodicity is not a separately
 printed hypothesis of Theorem 1. The abstract's aperiodic-subshift framing
-and the source card's retained description do not replace this theorem text.
+does not replace this theorem text.
 
 The defining conventions are on printed/file pages 1–3: the dynamical system
 and matrix cocycle on page 1; the real limiting quantity in equation (1),

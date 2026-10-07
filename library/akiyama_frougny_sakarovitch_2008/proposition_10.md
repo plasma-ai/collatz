@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:37:38Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:16:19Z
 ---
 
 # Proposition 10: length-k suffixes are residues modulo p^k
@@ -47,8 +47,8 @@ a digit-to-digit right sequential transducer (Figure 3 for 3/2).
 
 In the corpus,
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's
-afs_tape_dichotomy route]] reads the proposition, at p = 3, as "AFS Prop.
-10 reads base-3 residues off the LSD end — the two ends of the tape are the
+afs_tape_dichotomy route]] reads the proposition, at p = 3, as one that
+"reads base-3 residues off the LSD end — the two ends of the tape are the
 two completions"; the first clause matches the print (the length-k suffix
 determines and is determined by the residue modulo 3^k), the second is the
 route's own gloss.

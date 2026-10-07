@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T00:41:07Z
+updated: 2026-10-07T10:29:59Z
 ---
 
 # OpenAI (2026): Quasi-isometric Recognition of Virtually Polycyclic Groups
@@ -54,7 +54,7 @@ statement-grade: the statements were read, the proofs were not verified
 here, and the paper mentions neither Collatz nor Conway's generalized maps
 (checked by a text search of the canonical).
 
-**Objects (Section 1, pages 2–3; canonical lines 11–13 and 37–44).** A group
+**Objects (Section 1, pages 2–4; canonical lines 11–13 and 37–44).** A group
 is polycyclic when it has a finite subnormal series with cyclic factors, and
 virtually polycyclic when a finite-index subgroup is polycyclic. A
 (K, C)-quasi-isometry F : X → Y, with K ≥ 1 and C ≥ 0, distorts distances
@@ -62,8 +62,8 @@ by at most the factor K and the additive constant C in both directions and
 has C-dense image; different finite generating sets give quasi-isometric
 word metrics. For a connected simply connected real-triangulable Lie group
 G (the adjoint representation of its Lie algebra has a simultaneous upper
-triangular form over R), Definition 1.3 (page 3; line 41) puts k equal to the
-intersection of the kernels of the diagonal characters of that triangular
+triangular form over R), Definition 1.3 (pages 3–4; line 41) puts k equal to
+the intersection of the kernels of the diagonal characters of that triangular
 form, W = g/k, and calls the homomorphism π : G → (W, +) whose differential
 is the quotient map the exponential height map.
 

@@ -5,8 +5,8 @@ desc: |
   Zudilin, An essay on irrationality measures of pi and other logarithms,
   arXiv:math/0404523 (v1 29 April 2004, v2 27 May 2004): a survey of the
   integral constructions behind the best irrationality exponents of log 2
-  (Rukhadze), pi (Hata) and log 3 (Rhin); Section 3.4 prints Rhin's
-  polynomial H_n(z) with its six exponents and Theorem 3 "after Rhin",
+  (Rukhadze), pi (Hata) and log 3 (Rhin); its section 3.4, "Measure for log
+  3", prints Rhin's polynomial H_n(z) with its six exponents and Theorem 3,
   mu(gamma) < 8.616 on Q log 2 + Q log 3 -- the digit-level cross-check of
   L328's source ledger. Both versions held; statements checked.
 tags: []
@@ -15,7 +15,7 @@ license:
   zudilin_2004_arxiv_rhin_arxiv_v1.pdf: reserved
   zudilin_2004_arxiv_rhin_arxiv_v2.pdf: reserved
 created: 2026-09-09T20:43:25Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:41:57Z
 ---
 
 # Zudilin (2004): an essay on irrationality measures of logarithms
@@ -43,8 +43,8 @@ other logarithms*,
 both are held; the arXiv record carries no journal reference.
 
 - Version 1, submitted 29 April 2004 (stamp "arXiv:math/0404523v1
-  [math.NT] 29 Apr 2004"; first-page header "E-print math.NT/0404523, 29
-  April 2004"; running head "AN ESSAY ON IRRATIONALITY MEASURES OF
+  [math.NT] 29 Apr 2004"; first-page lines "E-print math.NT/0404523" and
+  "29 April 2004"; running head "AN ESSAY ON IRRATIONALITY MEASURES OF
   LOGARITHMS"), 14 pages, references cited by letter tags ([Rh2], [Wu]).
   Held as
   [zudilin_2004_arxiv_rhin_arxiv_v1.pdf](zudilin_2004_arxiv_rhin_arxiv_v1.pdf):

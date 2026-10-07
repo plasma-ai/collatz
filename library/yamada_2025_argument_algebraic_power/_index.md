@@ -1,13 +1,14 @@
 ---
 name: yamada_2025_argument_algebraic_power
 desc: |
-  Yamada (2025): sharpening of Laurent's two-logarithm bound for the argument
-  of an algebraic power -- the two-variable shape of log 2 / log 3 questions.
+  Yamada (2025): an improved lower bound for the argument of an algebraic
+  power, deduced from Laurent's two-logarithm bound -- the two-variable shape
+  of log 2 / log 3 questions.
 tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T09:59:40Z
 ---
 
 # yamada_2025_argument_algebraic_power
@@ -32,11 +33,14 @@ retrieval date was not recorded. Held as
 ## Digest and reading status
 
 Tomohiro Yamada, *A note on Laurent's paper on linear forms in two logarithms:
-the argument of an algebraic power*, arXiv:1906.00419v5 (2025; 10 pp.). Sharpens
-Laurent's two-logarithm lower bound into an improved bound for the argument of a
-power of an algebraic number on the unit circle. Two-variable forms are exactly
-the shape of log 2 / log 3 questions, where specialized constants beat the
-general theory. Prospective, on the same margin-side front as the reference-only
+the argument of an algebraic power*, arXiv:1906.00419v5 (2025; 10 pp.). Deduces
+from Laurent's two-logarithm lower bound an improved lower bound for the
+argument of a power of an algebraic number of absolute value one that is not a
+root of unity (Theorem 1.2 and its consequence (1.16), p. 3), a slight
+generalization of the special two-logarithm form that Laurent, Mignotte and
+Nesterenko had bounded before. Two-variable forms are exactly the shape of
+log 2 / log 3 questions, where specialized constants beat the general theory.
+Prospective, on the same margin-side front as the reference-only
 [[laurent_2008_two_logs_interpolation_ii/_index|Laurent source]]:
 [[../wiki/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index|L80's
 coprime-base-points door instantiates Laurent's Corollary 2 literally and

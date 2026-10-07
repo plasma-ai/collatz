@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T20:21:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T10:34:23Z
 ---
 
 # Banerji (1996): some properties of the 3n+1 function
@@ -83,9 +83,10 @@ n; for n = 4k + 1 with k even, 3n + 1 is divided by 4 and the odd number
 reached is below n unless k = 0; and whatever odd m the number n reduces
 to, 4n + 1 reduces to the same m, because 3(4n + 1) + 1 = 4(3n + 1).
 Page 476 also records that no number reduces to 3, 9, 15 or 21, since no
-3n + 1 halves down to a multiple of 3. Pages 476–478 ("Binary
-representation") read h, and then the everywhere-defined f(n) = 3n + 1,
-as operations on binary strings; page 478 displays
+3n + 1 halves down to a multiple of 3. Pages 476–478, in the section
+"Binary representation" (pages 476–480), read h, and then the
+everywhere-defined f(n) = 3n + 1, as operations on binary strings; page
+478 displays
 f(x·2^{k+1} + 2^k − 1) = f(x)·2^{k+1} + 2(2^{k−1} − 1) and
 f(x·2^{k+1} + 2^k) = f(x)·2^{k+1} + 2^k + 1 (both hold), introduces a
 corollary of the discussion above them, and Proposition 1 (page 479)
