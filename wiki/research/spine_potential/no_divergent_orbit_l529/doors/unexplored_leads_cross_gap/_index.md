@@ -92,7 +92,18 @@ claim.
   the kernel schedule floor
   ([[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]])
   transports verbatim to "periodic tail-0 tilings are cycles"
-  (~1 day).
+  (~1 day). Source note (2026-10-06), recorded non-transfer:
+  [[../library/openai_2026_translational_tile_no_fully_periodic_tiling_dimension_three/_index|the release preprint on a three-dimensional tile with no fully periodic tiling]]
+  (unrefereed; claims checked, proofs not verified) excludes
+  vertical periods only for arrays obeying a p-adic Sudoku word
+  rule along every integer-slope line (its Proposition 2.4), then
+  encodes that rule into simultaneous tiling equations in
+  Z^2 x (finite cyclic) and lifts the result to Z^3. The Collatz
+  spacetime SFT is a nearest-neighbour Wang-tile system with no
+  such line rule, and the kill sought here is a statement about
+  one specific SFT's periodic points, which the preprint's
+  encoding neither addresses nor supplies a tool for. Nothing
+  transfers; the first test stands.
 - **The conductor-sharpness principle.** Mech: cycle-side fiber
   undercounts and hover-side dwell death at the pinning
   conductor are the same law on two faces; the principle

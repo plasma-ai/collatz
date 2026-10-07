@@ -146,6 +146,29 @@ action piecewise affine with genuine scaling. Either verdict is
 end-blind under the twin fence, so what it yields is admissibility, not
 sign.
 
+**Link (4), updated from unrefereed 2026 manuscripts (2026-10-06).** Two
+release preprints, carded with claims checked and no proof verified, bear
+on the filter and leave it in place.
+[[../library/openai_2026_nonuniqueness_percolation_nonamenable_quasi_transitive_graphs/_index|The percolation manuscript]],
+Corollary 1.2, claims that every Cayley graph of every nonamenable
+finitely generated group, for every finite symmetric generating set, has
+a nonuniqueness phase p_c < p_{2→2} ≤ p_u. With the classical uniqueness
+of the infinite cluster on amenable Cayley graphs (Burton–Keane,
+uncarded), the filter question acquires a percolation reading -- G_T is
+nonamenable exactly when one, equivalently every, Cayley graph of G_T has
+infinitely many infinite clusters at some p -- which restates the
+question without deciding it and supplies no finite-data instrument; it
+is not available on the Schreier graphs of link (3), which are not
+quasi-transitive.
+[[../library/openai_2026_thompsons_group_f_nonamenable/theorem_1_1|The Thompson manuscript's Theorem 1.1]]
+claims that F is not amenable, by a uniform Følner violation for a fixed
+finite set and with no free subgroup, so the filter's paradoxical outcome
+no longer requires "a ping-pong F_2 inside the group": an embedding of F,
+or any such uniform violation, would do, each conditional on that
+manuscript. The Tarski-side lead records both facts and is marked
+needs_update; the filter's position in the protocol, its end-blindness
+under the twin fence and the order of steps are unchanged.
+
 **(5) One design law, stated in two languages, with one watch
 candidate.** The poles of
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|the

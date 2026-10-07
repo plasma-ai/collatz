@@ -41,6 +41,7 @@ Sources in this subject are cataloged individually:
 - [[mahler_1968_powers_three_halves/_index|mahler_1968_powers_three_halves]]
 - [[calegari_dimitrov_tang_2024_holonomy_bounds/_index|calegari_dimitrov_tang_2024_holonomy_bounds]]
 - [[khinchin_continued_fractions/_index|Khinchin (1964): Continued Fractions; the elementary convergent theory five corpus proofs cite (Theorems 2, 8, 9, 12, 13, 17 and 19)]] (claims checked on the page images of the held 1964 copy; no proof verified).
+- [[openai_2026_irrationality_exponent_of_pi_is_2/_index|OpenAI (2026): the irrationality exponent of pi is 2, by an interpolation determinant on logarithmic curves; release preprint, Theorem 1.1 claims checked, proof not verified; the threshold is stated to be ineffective and nothing is said about log 2 and log 3]]
 
 ## Lacunary avoidance
 

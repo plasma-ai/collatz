@@ -124,7 +124,12 @@ records that Kurtz–Simon's exact branch-form hypotheses are held at
 secondary grade and must be pinned against the primary source before any
 corpus row consumes them; this card pins them to Definition 1.2 of the held
 author's copy, not to the LNCS print, and the lead's sentence stands as
-written.
+written. On 2026-10-06 the same register filed, beside this paper's
+family-level fence, undecidability rows from an unrefereed release
+(forced-flow particle machines, single-fold Diophantine representations,
+Hilbert's tenth problem over Q), each read as a stronger-family or
+non-descending result that reaches the 3n + 1 instance no more than
+Theorem 1.4 does.
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/doors/minimal_programmable_extension/_index|L19's minimal_programmable_extension door]]
 poses its boundary question against the published one, Conway 1972 with
 Kurtz–Simon 2007 for the programmable generalized family and De Mol 2008

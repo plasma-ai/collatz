@@ -77,3 +77,17 @@ integer arithmetic, exit 0 = green. A recorded per-conductor fence
 table with the observed match rate against the Hasse calibration
 would turn this observation into a developed approach to the
 classification.
+
+**2026-10-06 (background note).** The release preprint
+[[../library/openai_2026_primitive_roots_every_admissible_integer_base/_index|OpenAI (2026), primitive roots for every admissible integer base]]
+claims, unconditionally, at least c x/(log x)^2 primes p in every large
+open dyadic interval (x, 2x) with ord_p(2) = p - 1 (an unrefereed
+manuscript; claims checked, proof not verified). Every such prime has
+<2> = F_p^*, so -1 lies in <2> and the prime sits on the transport side of
+this fence; the primes with primitive root 2 are a thin subset (a dyadic
+lower bound one logarithm below the prime scale, no density claimed) of
+the density-17/24 set that Hasse's unconditional theorem already
+describes. The preprint adds no density information to the classification
+this lead calibrates and changes nothing here; the conditional-routes
+market under L315 is where its reservoir is consumed. Lead metadata
+unchanged.

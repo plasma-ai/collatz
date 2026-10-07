@@ -56,6 +56,27 @@ centrality, with the sign living on the boundary as the axis endpoint
 complement. When the compass lead's planned costume table is built,
 this fence enters as a row.
 
+**Release intake (2026-10-06).** The archimedean side now has a
+candidate complementary clause. The release preprint held on
+[[../library/openai_2026_quasi_isometric_recognition_virtually_polycyclic_groups/_index|the polycyclic-recognition card]]
+claims (its Theorem 1) that a finitely generated group quasi-isometric
+to a finitely generated virtually polycyclic group is virtually
+polycyclic, resolving the
+Eskin-Fisher-Whyte lattice-recognition conjecture; it is an unrefereed
+manuscript, claims checked on the card, proofs not verified. Read
+against this fence: the affine shadow Z[1/6] semidirect Z^2 of the
+sandwich lead is finitely generated and not virtually polycyclic (no
+finite-index subgroup of Z[1/6] is finitely generated, while every
+subgroup of a polycyclic group is), so under Theorem 1 it is
+quasi-isometric to no virtually polycyclic group, and a group-like
+machine built on a lattice in a solvable Lie group cannot model it.
+That is a possible defensive clause for the purely archimedean side,
+at the same informal bridge scope as the DL(2,3) half: a machine shape
+must first be identified with a group-like model before either theorem
+bites. It changes no verdict here, and the pending citation-grade check
+of the 2012 Eskin-Fisher-Whyte statement, which this fence actually
+rests on, stays pending; the new paper does not discharge it.
+
 **Upgrade.** Verify the Eskin-Fisher-Whyte statement at citation grade
 (it stands author-recorded) and the DL(2,3) identification for the
 {2,3} shadow; then a one-paragraph fence. Cheap and purely defensive.

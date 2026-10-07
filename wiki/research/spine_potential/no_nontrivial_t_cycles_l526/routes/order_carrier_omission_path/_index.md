@@ -136,6 +136,19 @@ homes under this entry's evidence/ when the carrier mints).
   place ~ x Delta, complex places ~ 3^{K-1}-scale, no cancellation); the
   route's content is the quotient structure, never bare size.
 
+**Source note (2026-10-06).** The meet-in-the-middle runs above are certified
+exhaustions: exact zero-hit censuses and exact defect spectra, regenerated and
+matched where stated.
+[[../library/openai_2026_subset_sum_time_2_power_0_49n/_index|An unrefereed release preprint]]
+claims a uniform randomized bounded-error word-RAM algorithm deciding
+worst-case {0,1} Subset Sum in O(2^{0.49 n}) word operations on every
+execution (claims checked, proofs not verified), so the 2^{n/2} rate is not a
+lower bound for subset-sum decision in general. A Monte Carlo decision
+procedure substitutes for neither an exhaustion nor a spectrum, returns no
+witness, and says nothing about the signed and ternary forms the lane's
+demands take; every count, verdict and wall recorded on this page is
+unaffected.
+
 ## The posed sub-problem
 
 (i) **Mint the carrier claim** on the g0_cycles ladder (id from the

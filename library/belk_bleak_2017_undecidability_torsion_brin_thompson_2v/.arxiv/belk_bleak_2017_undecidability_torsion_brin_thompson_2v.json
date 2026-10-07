@@ -1,0 +1,45 @@
+{
+  "authors": [
+    "James Belk",
+    "Collin Bleak"
+  ],
+  "category": "math.GR",
+  "date": "2014-05-05",
+  "fetched": "2026-10-06",
+  "html": {
+    "bytes": 545136,
+    "files": 9,
+    "sha256": "eebac096723880068f88a12538c3df2c13979382d6e71ebae73ceb6c64c529ea",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1405.0982v1"
+  },
+  "id": "1405.0982",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 428400,
+    "previous": [
+      {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "version": null
+      }
+    ],
+    "sha256": "1094fc22ab4e77e954858d415088006108cf46a9690f22fcbea9953ee7112b08",
+    "url": "https://arxiv.org/pdf/1405.0982v1"
+  },
+  "schema": 1,
+  "stamp": null,
+  "tex": {
+    "archive": {
+      "bytes": 46678,
+      "name": "arXiv-1405.0982v1.tar.gz",
+      "sha256": "8ef2d0f6464ec5d596c86aafb96f97e45716c78b67887f4d7988e9f6187b8d45"
+    },
+    "bytes": 93168,
+    "files": 9,
+    "sha256": "25b52fdd29a1bd76950d4710eebb1db58cc42a242555fe7aca14442ae08b402a",
+    "url": "https://arxiv.org/src/1405.0982v1"
+  },
+  "title": "Some undecidability results for asynchronous transducers and the Brin-Thompson group 2V",
+  "version": 1
+}

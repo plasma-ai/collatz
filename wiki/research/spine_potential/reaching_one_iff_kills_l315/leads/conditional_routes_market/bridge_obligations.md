@@ -117,16 +117,44 @@ front transfer remains before L315.
 
 ## GRH-ARTIN — target: L568 `dlog_avoidance_count`
 
-**Input actually supplied.**  Dedekind-zeta GRH in Hooley's family gives a
-positive-density set \(\mathcal A_2\) of primes with
-\(\operatorname{ord}_p(2)=p-1\).  Ordinary RH alone supplies no such
-statement and contributes nothing on this row.
+**Label.**  The row keeps its original name for continuity with
+`market_table.md` and the lead page; since 2026-10-06 the hypothesis the
+name recalls is confined to the density clause below.
+
+**Input actually supplied.**  Let \(\mathcal A_2\) be the set of primes
+\(p\) with \(\operatorname{ord}_p(2)=p-1\).  Unconditionally, by
+[[../library/openai_2026_primitive_roots_every_admissible_integer_base/theorem_1_1|Theorem 1.1 of the release preprint on primitive roots for every admissible base]]
+(an unrefereed manuscript: claims checked, proof not verified, and its
+prime construction takes a marked Type II estimate from a companion
+release preprint), there are constants \(c>0\) and \(x_0\) such that every
+open dyadic interval \((x,2x)\) with \(x\ge x_0\) contains at least
+\(c\,x/(\log x)^2\) primes of \(\mathcal A_2\); the paper states that the
+constants for base 2 are absolute but displays no value.  Dedekind-zeta
+GRH in Hooley's family is now needed only for the stronger statement that
+\(\mathcal A_2\) has positive relative density among the primes (Artin's
+asymptotic).  None of the three bridges consumes density, so the row's
+premise is the thin unconditional supply.  Ordinary RH alone supplies no
+such statement and contributes nothing on this row.
 
 **Bridge 1: THIN-ARTIN.**  Prove that every sufficiently advanced
 wall-relevant conductor, or at least a specified infinite subsequence
 sufficient for the front's transfer, has a prime divisor in
-\(\mathcal A_2\).  Positive density among all primes gives no such result
-for a prescribed thin sequence.
+\(\mathcal A_2\).  A count of primes in dyadic intervals, like a positive
+density among all primes, gives no such result for a prescribed thin
+sequence.  *Parity narrowing (2026-10-06), from the corpus's own
+[[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73 (vi)]]
+(tier 0):* for every prime \(p\mid 2^E-3^k\), \((2|p)^E=(3|p)^k\); on a
+rung with \(E\) odd and \(k\) even this forces \((2|p)=1\), so
+\(\operatorname{ord}_p(2)\) divides \((p-1)/2\) and no prime divisor of
+the rung lies in \(\mathcal A_2\).  The pinned \((19,12)\) rung is such a
+rung: \(|2^{19}-3^{12}|=7153=23\cdot311\), both primes
+\(\equiv7\pmod 8\), with \(\operatorname{ord}_{23}(2)=11\) and
+\(\operatorname{ord}_{311}(2)=155\), index 2 at each; so is the corner
+cell of the conductor barrenness lead (\(K\) even, \(A\) odd).  When
+\(\gcd(E,k)=1\), as at every convergent rung, \(k\) even forces \(E\) odd,
+so the subsequence THIN-ARTIN names must consist of odd-\(k\) rungs; rungs
+with \(E\) and \(k\) both even are not excluded by (vi), and are not
+coprime.
 
 **Bridge 2: CRT-ORDER.**  For the actual composite conductor \(D\), transfer
 the good prime-factor order into a lower bound on
@@ -136,22 +164,27 @@ prime-power loss explicit.  One good factor alone need not control the
 global index.
 
 **Bridge 3: DL-POSITION.**  Place the small-element dlogs outside the
-wall-relevant anchored windows.  Neither GRH nor Artin density gives this
-position statement.
+wall-relevant anchored windows.  Neither the reservoir nor Artin density
+gives this position statement.
 
 **Sign-site.**  Only Bridge 3 can consume \(+1\), through the carry-selected
 window.  The reservoir and CRT statements are twin-blind.
 
-**First increment.**  THIN-ARTIN for one infinite certified rung
-subsequence, with the factor \(p\mid D\) part of the theorem rather than an
-empirical factorization list.
+**First increment.**  THIN-ARTIN for one infinite certified subsequence of
+odd-\(k\) rungs, with the factor \(p\mid D\) part of the theorem rather
+than an empirical factorization list.
 
-**Kill.**  An infinite admissible rung subfamily whose prime divisors avoid
-\(\mathcal A_2\), or a proof that the front requires all rungs while the
-bridge supplies only an unusable subsequence, kills the route.
+**Kill.**  The parity narrowing already meets the letter of the old first
+kill clause on the \(E\)-odd, \(k\)-even rungs, whose prime divisors avoid
+\(\mathcal A_2\); that is a narrowing, not a kill, unless the front needs
+those rungs.  The route dies if the front's transfer requires rungs in
+that quadrant, or all rungs, while the bridge can supply only odd-\(k\)
+rungs; or if an infinite admissible subfamily of odd-\(k\) rungs has prime
+divisors avoiding \(\mathcal A_2\).
 
-**Direction.**  GRH plus three additional open bridges; weaker-than-needed
-until all are proved.
+**Direction.**  Three open bridges over an unconditional but thin
+reservoir; weaker-than-needed until all are proved.  The reservoir's
+source is unrefereed, and a consumer of it discloses that standing.
 
 ## ESS-EFFECTIVE — target: L580's bounded-bank ladder
 

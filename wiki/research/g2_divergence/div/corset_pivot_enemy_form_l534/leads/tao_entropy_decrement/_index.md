@@ -60,6 +60,43 @@ and Elliott conjectures*, Duke Mathematical Journal 168 (2019), sharpens the
 same bookkeeping. Tier-0 context: a published mechanism shape, read here as
 the design for a construction that does not yet exist in this tree.
 
+**Release-manuscript note (2026-10-06).** A second published-form mechanism,
+this one reaching every scale: *Ordinary two-point correlations of
+multiplicative functions*, OpenAI Math Release preprint, September 24, 2026,
+at <https://github.com/openai/math> under
+`preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026`
+-- an unrefereed manuscript with no card in this tree; the statements below
+were claims checked on its pages 3-6 and no proof is verified. Its
+Theorem 1.1 (page 3) claims an absolute `c > 0` such that for fixed integers
+`a_1, a_2 >= 1` and `b_1, b_2 >= 0` with `a_1 b_2 - a_2 b_1 != 0`,
+`|sum_{n <= X} lambda(a_1 n + b_1) lambda(a_2 n + b_2)| <= C X / (log X)^c`
+for every real `X >= 3`, with `C` depending on the forms and, the paper says,
+not necessarily effective: the ordinary (unweighted) two-point Chowla
+statement with a power-of-logarithm saving at every cutoff, where the
+log-averaged argument above, and its ordinary-average descendants as the
+manuscript's own survey records them (page 5), give cancellation only
+outside a set of scales of logarithmic density zero. Theorem 1.2 (page 4) is
+the binary corrected Elliott statement for ordinary averages: for
+multiplicative `f_1, f_2` into the closed unit disc with at least one
+uniformly nonpretentious (its pretentious distance to every fixed
+`chi(n) n^{it}`, `|t| <= N`, tends to infinity with `N`),
+`(1/N) sum_{n <= N} f_1(n + h_1) f_2(n + h_2) -> 0` for fixed distinct
+`h_1, h_2`; no rate is claimed. The mechanism is not an entropy ledger: both
+arguments begin with multiplicative dilations, comparing the correlations at
+`n, n + h` with those at `dn, d(n + h)` to build a graph on the integers with
+edge displacement `hd`, and bound the resulting graph operator by
+closed-walk (trace) estimates with arithmetic cancellation along prohibited
+paths; the quantitative route also uses bounded independence for Boolean
+circuits (Braverman's theorem) to replace the proof's residue tests by
+independent residues (Section 1.2, pages 5-6). For this lead it is
+literature context only, and it sharpens the fence below rather than
+loosening it: the every-scale conclusion shows that sparse scales of
+near-independence are not the ceiling of the published genre, but the input
+it leans on -- the dilation `n -> dn`, which transports the correlation
+between scales and makes the divisor graph -- is exactly the multiplicative
+transport the fence says Collatz orbit data lacks. No import and no standing
+change; a card would be needed before any adaptation is scoped.
+
 **What it rests on.** The two in-tree footings an adaptation would stand on,
 both recorded:
 

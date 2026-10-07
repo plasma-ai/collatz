@@ -44,6 +44,28 @@ middle-range-decay door]] and the character-sum decay that
 [[../wiki/theory/g2_divergence/b2/L435_tao_axiom_compliance/_index|L435's inhomogeneous
 offset-word functionals leave open]]. Consumed nowhere yet.
 
+**2026-10-06.** Two unrefereed release preprints now sit beside this survey
+on [[dynamics_rigidity|the rigidity shelf]].
+[[openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|The
+entropy-rate dimension formula preprint]] claims dim_H μ = min{1, h_RW/χ}
+for every finite self-similar measure on the real line, exact overlaps and
+signed unequal ratios allowed, and says this proves the entropy-rate
+dimension conjecture, which it attributes to Conjecture 3 of Varjú's 2026
+arXiv survey *Entropy rates in the dimension theory of self-similar
+measures* (arXiv:2509.22042v2). That is a later text than the 2016 survey
+held here, which the preprint does not cite; the corpus does not hold the
+2026 survey, and this card has not been read for any conjecture.
+[[openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions/_index|The
+arithmetic-classification preprint]] claims a criterion deciding singular
+against absolutely continuous for every unbiased Bernoulli convolution, by
+one-sided approximation from finite sets of algebraic units, and
+singularity at the reciprocals of every quartic Salem number in (1, 2) and
+of one degree-31 non-Pisot unit. Both are claims checked at most, proofs
+not verified. Neither changes this card's read status or the prospective
+L440 and L435 hooks above: both preprints are archimedean statements about
+real measures with no effective scale bound and no decay rate, and the
+doors need 2-adic or 3-adic Fourier decay with explicit constants.
+
 Read status: unread — no theory claim or research note consumes a
 statement of this survey. The L440 and L435 hooks above are prospective;
 the summary above is not a read against the text; nothing to check until

@@ -64,3 +64,19 @@ moves -- anything that beats the D/3^|T| floor class by argument
 rather than enumeration. Absent that, deeper |T| costs 3^{|T|/2}
 per window against a target that recedes at 3^-|T|: the search
 class itself is out of reach.
+
+**Source note (2026-10-06).**
+[[../library/openai_2026_subset_sum_time_2_power_0_49n/_index|An unrefereed release preprint]]
+claims a uniform randomized bounded-error word-RAM algorithm
+deciding worst-case {0,1} Subset Sum in O(2^{0.49 n}) word
+operations on every execution (claims checked, proofs not
+verified). The 2^{n/2} meet-in-the-middle rate is therefore not a
+lower bound for subset-sum decision in general. It does not touch
+this door: the hunt is an exact window optimization over the
+ternary box {-1, 0, +1}^T with certified optima and calibrated
+distributions, whereas the preprint decides a {0,1} yes/no
+question with no optimum, witness or exactness guarantee on a
+single run, and names the ternary subset-balancing family only as
+related work with no claim of its own. MITM's 3^{|T|/2} remains the
+honest cost of the certified search class, and the wall's verdict
+is unchanged.

@@ -101,3 +101,22 @@ kills ([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed
 are proved seed-irrationality instances on schedule slices of exactly
 this Cantor set — first entries for the census step of the three-step
 program posed here. The census itself remains to be carried out.
+
+**2026-10-06, method note.**
+[[../library/openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|The
+2026 release preprint on the entropy-rate dimension formula]] (an
+unrefereed manuscript; claims checked, proofs not verified) claims
+dim_H μ = min{1, h_RW/χ} for every finite self-similar measure on the real
+line under affine contractions `r_i x + t_i` with `0 < |r_i| < 1`, exact
+overlaps allowed and no separation hypothesis, with h_RW the entropy rate
+of the random composed affine map and χ the Lyapunov exponent. The seed
+set `S[(D_i)]` is the address image of the IFS `{2x, (2x−1)/3}` acting on
+`Z_2`, where the maps contract 2-adically and the recorded lower box
+dimension (`≳ 0.18`) is 2-adic; the preprint's maps contract on the real
+line, so the formula does not apply to `S[(D_i)]` as it stands. It is a
+candidate tool only for an archimedean companion, a real self-similar
+measure whose coding follows the choice tree, where exact overlaps between
+choice words would be tolerated and the dimension would be an entropy rate
+over a Lyapunov exponent. Nothing in it bears on the avoidance statement
+`S[(D_i)] ∩ Z_{≥0} = ∅`, an integrality question the formula does not
+address. No verdict changes.

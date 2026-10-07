@@ -56,6 +56,11 @@ centrality, with the sign living on the boundary as the axis endpoint
 complement. The compass lead's costume table carries this fence as its
 exclusion row, at this fence's stated scope.
 
+**Copy note (2026-10-06).** The
+[[research/g2_divergence/carry_four_gap_reduction_l566/leads/efw_archimedean_seat_fence/_index|L566 copy of this fence]]
+is the live one and carries the release-intake clause on the
+archimedean side; this copy records nothing further.
+
 **Upgrade.** Verify the Eskin-Fisher-Whyte statement at citation grade
 (it stands author-recorded) and the DL(2,3) identification for the
 {2,3} shadow; then a one-paragraph fence. Cheap and purely defensive.

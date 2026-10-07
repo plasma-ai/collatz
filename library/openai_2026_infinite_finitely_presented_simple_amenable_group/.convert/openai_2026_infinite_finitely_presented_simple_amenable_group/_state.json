@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "timestamp": "2026-10-06T23:54:37.154385Z",
+  "run": "2026-10-06T23:54:36.272673Z",
+  "mdconvert": "0.0.0",
+  "seed": "pandoc-tex",
+  "seed_sha256": "105b89fa3ce918d627023ceda8c487ced554fc3e5623c7efd355442307b002bb",
+  "seed_origin": "auto",
+  "protected": null,
+  "scan": false,
+  "ocr": true,
+  "probe": "t3",
+  "source": {
+    "name": "openai_2026_infinite_finitely_presented_simple_amenable_group.pdf",
+    "size": 623899,
+    "mtime_ns": 1791325736778037578,
+    "pages": 58,
+    "sha256": "810ff1d8e0901a21d4cb9075a3dc4716716ebfd75f2279583b335bdfdf43f5f0",
+    "invalidated": false
+  },
+  "sidecar": {
+    "tex": {
+      "stamp": "9411f4ea564fd580020b2830b053c1d2603b31552e9320835347d312dffe1416",
+      "sha256": "366289c7d23b3c60542b8dfb9c746ece54c59786d2338626625f06c195e82371"
+    }
+  },
+  "arxiv": null,
+  "outputs": {
+    "anydoc": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "markitdown": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "opendataloader": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "pandoc-tex": {
+      "timestamp": "2026-10-06T23:54:37.148510Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "status": "ok",
+      "seconds": 0.507,
+      "pages": null,
+      "chars": 187779,
+      "sha256": "105b89fa3ce918d627023ceda8c487ced554fc3e5623c7efd355442307b002bb",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 32678
+    },
+    "pymupdf": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    }
+  },
+  "executions": {}
+}

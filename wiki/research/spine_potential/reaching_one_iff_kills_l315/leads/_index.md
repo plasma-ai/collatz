@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-03T06:36:49Z
+updated: 2026-10-07T00:41:10Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads
@@ -46,9 +46,10 @@ approximation of the ghost. Tier 0.
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|conditional_routes_market/]]: Tier-0 conditional-routes market: irrationality-measure,
 Archimedean Baker, abc-size, and published effective x2x3
 repulsion channels are killed at their exact interfaces;
-abc-radical, published p-adic two-log, GRH/Artin order, and
-effective S-unit counting remain live with named bridge
-obligations. The market is weaker-but-informative, never a
+abc-radical, published p-adic two-log, an Artin prime-order
+reservoir (an unconditional thin supply; GRH only for positive
+density), and effective S-unit counting remain live with named
+bridge obligations. The market is weaker-but-informative, never a
 Collatz reduction.
 
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/coset_minimum_descent_sufficiency/_index|coset_minimum_descent_sufficiency/]]: Tier-0 sufficiency lead.  The orbit-free condition K_cmd asks every

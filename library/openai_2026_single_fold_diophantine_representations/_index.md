@@ -1,0 +1,132 @@
+---
+name: openai_2026_single_fold_diophantine_representations
+title: "OpenAI (2026): Single-fold Diophantine representations"
+desc: |
+  Theorem 1: every recursively enumerable S in N^n has a polynomial P over Z
+  with exactly one auxiliary tuple w in N^m solving P(a, w) = 0 for each a in
+  S and none otherwise, every subsidiary variable counted: the single-fold
+  conjecture, hence the finite-fold conjecture; Corollary 2: for some m, D no
+  algorithm decides solvability in N^m of integer polynomials of degree at
+  most D under an at-most-one-solution promise. No Collatz content.
+  Unrefereed; claims checked, proofs not verified.
+tags: []
+sources: []
+license: Apache-2.0
+created: 2026-10-06T23:54:31Z
+updated: 2026-10-07T00:41:07Z
+---
+
+# OpenAI (2026): Single-fold Diophantine representations
+
+[[_index|..]]
+
+[[openai_2026_single_fold_diophantine_representations/openai_2026_single_fold_diophantine_representations.pdf|openai_2026_single_fold_diophantine_representations.pdf]]: ...
+
+***
+
+OpenAI, *Single-fold Diophantine representations*, OpenAI Math Release preprint,
+September 24, 2026. Released under the Apache License 2.0 at
+<https://github.com/openai/math> (revision adc7f1241), folder
+`preprints/Single-fold-Diophantine-representations-September-24-2026`; the held
+PDF, `paper.pdf` in the release, is retained as
+[openai_2026_single_fold_diophantine_representations.pdf](openai_2026_single_fold_diophantine_representations.pdf),
+and the release's TeX bundle sits beside it as the
+`.tex/openai_2026_single_fold_diophantine_representations/` sidecar.
+
+```bibtex
+@misc{OAI:Single-fold-Diophantine-representations-September-24-2026,
+  author = {{OpenAI}},
+  title = {{Single-fold Diophantine representations}},
+  howpublished = {OpenAI Math Release preprint
+                  \href{https://github.com/openai/math/blob/main/preprints/Single-fold-Diophantine-representations-September-24-2026/paper.pdf}{OAI:Single-fold-Diophantine-representations-September-24-2026}},
+  year = {2026}
+}
+```
+
+## Digest and reading status
+
+A release preprint, not refereed; the release's README warns that some
+unformalized results could have issues. Statement-grade throughout; the
+paper mentions neither Collatz nor Conway's generalized maps (checked by a
+text search of the canonical).
+
+**Objects (Section 1, canonical line 11).** N = {0, 1, 2, ...}. A set
+S ⊆ N^n is recursively enumerable when a deterministic computation accepts
+exactly its members. A Diophantine representation of S is a polynomial
+P ∈ Z[A_1, ..., A_n, W_1, ..., W_m] with a ∈ S if and only if P(a, w) = 0
+for some w ∈ N^m; it is single-fold when that complete tuple w is unique
+whenever it exists, and finite-fold when the set of such tuples is finite
+for every input. The count includes every auxiliary variable, those used
+for subsidiary arithmetic operations included.
+
+**Theorem 1 (line 13).** For every integer n ≥ 1 and every recursively
+enumerable S ⊆ N^n there are an integer m ≥ 1 and a polynomial
+P ∈ Z[A_1, ..., A_n, W_1, ..., W_m] such that for every a ∈ N^n the number
+of w ∈ N^m with P(a, w) = 0 is 1 when a ∈ S and 0 when a ∉ S. The paper
+presents this as the proof of Matiyasevich's single-fold conjecture over N
+and, consequently, of the finite-fold conjecture (lines 7 and 19). The
+arithmetic constants are fixed once for all S and all inputs but are
+existential: the theorem "gives existence of an integer polynomial without
+displaying its coefficients or a procedure for numerically choosing those
+constants" (line 23). **Corollary 2 (line 26):** there exist integers
+m, D ≥ 1 for which no algorithm has the following property: on every input
+polynomial F ∈ Z[W_1, ..., W_m] of total degree at most D satisfying the
+promise that F has at most one zero in N^m, the algorithm halts and
+correctly decides whether that zero set is nonempty. Its proof (Section 8,
+lines 462–464) specializes one fixed single-fold polynomial representing a
+nonrecursive recursively enumerable subset of N; the bounds m, D are
+existential, the coefficients of the specialized polynomials may grow with
+the input, the promise allows zero or one solution, and nothing is claimed
+about the analogous promises over Z or Q (line 466).
+
+**Route (Sections 2–7 and Appendices 9–10).** Definition 3 and Lemma 4
+(lines 49–55) fix single-fold polynomial systems and show that conjunction,
+composition and disjoint unions with case selectors preserve uniqueness,
+after Matiyasevich's 1974 constructions. Proposition 5 (line 80): the curve
+E : y^2 = x^3 − 25x has E(Q) of rank one with torsion
+{O, (0, 0), (5, 0), (−5, 0)}, so every rational point is uniquely nP + t;
+Lemma 6 and Lemma 7 (lines 91 and 99) give unique codes for rational numbers
+and for the group law. Section 4 selects a point for each index, takes the
+integer height W_j of a fixed multiple, and uses the Néron–Tate height to
+get log W_j = a_E j^2 + O(1) with a bounded error, a difference identity that
+singles out the index r = k^2, and a uniquely represented function g with
+δ (log u)^2 < log g(u) < u log u for large u (lines 33–41). Section 5
+recovers exponentiation with unique Pell witnesses from these two bounds
+and Section 6 tests binary digit containment through Lucas's congruence
+(line 43). Section 7 encodes the run of a deterministic counter machine
+with INC and TESTDEC instructions: Lemma 13 (line 350) builds, for each
+recursively enumerable S ⊆ N^n, a counter machine that halts from the input
+counters exactly when a ∈ S; Proposition 14 (line 371) gives a finite system
+of integer polynomial equations whose complete auxiliary tuple has exactly
+one solution when the initialized machine halts and none otherwise, a clock
+fixing one power-of-two base for the whole run; the sum of the squares of
+the equations is P (line 454).
+
+**Read status: claims checked** for Theorem 1 and Corollary 2 (Section 1,
+lines 11–26), Definition 3 and Lemma 4 (lines 49–55), Proposition 5
+(line 80), Lemma 13 (line 350) and Proposition 14 (line 371), read clause by
+clause in the converter's canonical. Read as exposition and not verified:
+the proof overview (lines 30–43), the proof of Lemma 4 (lines 57–63), the
+proof of Theorem 1 (lines 454–456) and the proof of Corollary 2
+(lines 462–466). Not read: the proofs in Sections 3–7 and Appendices 9–10
+(lines 72–348, 372–452 and 468–562). The page images of the held PDF were
+not consulted; locations are canonical line numbers. No proof is verified,
+and the release's Lean material was not examined.
+
+**Bears on.** Background only; no verdict changes. On
+[[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|L19's hardness-frontier register]]
+and on
+[[../wiki/research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger/_index|L566's complexity-transfer ledger]]
+with its
+[[../wiki/research/g2_divergence/carry_four_gap_reduction_l417/leads/complexity_transfer_ledger/_index|L417 short copy]],
+Corollary 2 is a non-descending undecidability row: hardness of a family of
+polynomial equations under a uniqueness promise, with no residue-class map
+involved, which says that a witness-uniqueness property buys no
+decidability in general and transfers nothing to the single 3n + 1 map.
+Prospective: the new lead
+[[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|L19's class-transposition cycle-finiteness fence]]
+on Kourovka 21.74 (whether an element of Kohl's group CT(Z) has only finite
+cycles, or none) names this paper as at most a method source, a
+promise-unique undecidable set for a construction its route as drafted does
+not need; nothing is consumed and no reduction is claimed. The shelf's held problem-side fence is
+[[kurtz_simon_2007_generalized_collatz_undecidability/_index|Kurtz–Simon (2007)]].

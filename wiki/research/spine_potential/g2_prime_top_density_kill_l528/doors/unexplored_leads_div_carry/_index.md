@@ -323,7 +323,18 @@ are recorded-only measurement data.
   ([[theory/models_computation/L347_automatic_certificate_kills/_index|L347]]).
   Step 2: the energy-decidable stratum, honestly unrun. Checked
   sound with repairs; the wall paragraph judged "the best part".
-  Never dived.
+  Never dived. Source note (2026-10-06): the
+  [[../library/openai_2026_mean_payoff_parity_games_quasipolynomial/_index|mean-payoff parity preprint]]
+  decides parity conjoined with nonnegative liminf mean payoff
+  in deterministic quasipolynomial time in the binary input
+  length, through the
+  [[../library/openai_2026_deterministic_quasipolynomial_mean_payoff_games/theorem_1_1|deterministic mean-payoff winning-set theorem]];
+  both are unrefereed release preprints (claims checked, proofs
+  not verified). Step 2 as written has one chooser, for which
+  energy and parity-energy questions were already polynomial,
+  so the stratum stays honestly unrun and unchanged; the
+  preprints would matter for a two-player formulation or for
+  weights of large binary length. No lead opened.
 
 **What would change this door.** A pushed entry either dies with
 its kill recorded (the sheaf min-cut entry above already

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: unreviewed
+review_status: needs_update
 created: 2026-07-28T09:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -87,6 +87,56 @@ three generators. The two instruments do not exhaust the line --
 Tarski's alternative is amenable-or-paradoxical, and an F_2 subgroup
 certifies the paradoxical side without defining it -- which is why
 this is a first probe, well posed, not a dichotomy theorem.
+
+**Certificate update from unrefereed 2026 manuscripts (2026-10-06).**
+Three release preprints change the named machinery above. None is
+refereed; each is carded with claims checked and no proof verified; none
+locates G_T. (i)
+[[../library/openai_2026_thompsons_group_f_nonamenable/theorem_1_1|Theorem 1.1 of the release's Thompson manuscript]]
+claims that Thompson's group F is not amenable. If it holds, two
+certificate facts enter this lead. First, an embedding of F into G_T
+would certify the paradoxical side: amenability passes to subgroups, so
+an embedded copy of F, a group with no nonabelian free subgroup
+(Brin–Squier, as the manuscript recalls), would settle the line without
+any ping-pong. Second, the proof is a certificate shape that needs no
+free subgroup: F carries any separated pair I < J of internal basic
+dyadic intervals affinely onto any other such pair (its Lemma 2.2), and
+averaging a Lipschitz self-map of a Hilbert ball with displacement
+bounded below (Benyamini–Sternfeld) over a would-be Følner set gives, for
+one fixed finite S ⊂ F, a positive lower bound on the relative S-boundary
+of every nonempty finite set (its Proposition 2.3). The residue-class
+analogue -- class transpositions transporting pairs of residue classes
+onto pairs of residue classes, checked with the RCWA tools on a, b and c
+-- is this lead's proposal, unchecked by anyone, and not a citation:
+nothing says G_T's three involutions transport pairs of classes the way F
+transports pairs of intervals. (ii)
+[[../library/openai_2026_nonuniqueness_percolation_nonamenable_quasi_transitive_graphs/_index|The release's percolation manuscript]],
+Corollary 1.2, claims that every Cayley graph of every nonamenable
+finitely generated group, for every finite symmetric generating set, has
+p_c < p_{2→2} ≤ p_u with infinitely many infinite clusters at every p
+strictly between p_c and p_u. With the classical uniqueness of the
+infinite cluster on amenable Cayley graphs (Burton–Keane, uncarded) this
+is a percolation test for the Tarski side: G_T is nonamenable exactly
+when some, equivalently every, Cayley graph of G_T has a nonuniqueness
+phase. It decides nothing and yields no finite-data instrument, and it
+does not apply to the Schreier graphs on Z of
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/schreier_spectral_measure/_index|the Schreier spectral measure lead]],
+which are not quasi-transitive; there Kesten's criterion remains the
+test. Context only. (iii)
+[[../library/openai_2026_infinite_finitely_presented_simple_amenable_group/_index|The release's simple amenable group manuscript]]
+claims an infinite finitely presented simple amenable group, the
+alternating subgroup of a group of piecewise translations of a
+two-dimensional polygon Stone space over Z[(1 + √5)/2], with amenability
+proved by correlated random polygonal partitions. That extends the
+amenable-side toolkit cited above past Z-actions, where Elek–Monod show
+full groups of Z²-actions can be nonamenable, but its elements are still
+piecewise translations; it does not handle the x2/x3 scaling that keeps
+G_T outside that habitat. Consequences for this page: the paradoxical
+side of the upgrade condition now admits a second certificate, an
+embedding of F into G_T or a uniform Følner violation for a fixed finite
+set, each conditional on the Thompson manuscript; the review status is
+set to needs_update because the named machinery has changed; the
+research state, the twin fence and the design-law reading stand.
 
 **Twin fence carried.** A Tarski side for G_T is an invariant of the
 abstract group type, and the sandwich's twin fence prices every such

@@ -56,3 +56,27 @@ avoids.
 **Status: open.** No attempt on record beyond the measurements; the
 door is the natural continuation of the lane, not a walled dead
 end.
+
+**2026-10-06.** Two unrefereed 2026 release preprints joined
+[[../library/dynamics_rigidity|the rigidity shelf]] as prospective sources
+for this door:
+[[../library/openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|the
+entropy-rate dimension formula for self-similar measures on the line]]
+(dim_H mu = min{1, h_RW/chi} for every finite real self-similar measure,
+exact overlaps allowed) and
+[[../library/openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions/_index|the
+arithmetic classification and non-Pisot singularity of Bernoulli
+convolutions]] (a criterion deciding singular against absolutely
+continuous for every unbiased Bernoulli convolution, by one-sided
+approximation from finite sets of algebraic units; singularity at the
+reciprocals of quartic Salem numbers and of a degree-31 non-Pisot unit).
+Both are claims checked at most, proofs not verified. Neither touches the
+gap: this door needs power savings on the equidistribution of the class
+representatives x_d(V) mod 2^j over the 2^A branch words in the regime
+A < j <= A log2 3, that is, decay of a 2-adic residue law's Fourier
+coefficients at an explicit rate, while both preprints state archimedean
+results about real measures, one a dimension identity with no effective
+scale bound, the other a measure-type dichotomy with no decay rate (its
+Salem parameters are singular although their Fourier transforms tend to
+zero, so measure type and decay rate come apart there). The hooks remain
+prospective; the door's status is unchanged.

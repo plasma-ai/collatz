@@ -118,7 +118,20 @@ its own claim.
   {5,7,10} is a value-0 loop (verified); its 17-cycle a
   zero-mean lasso in the mirrored arena. First test: one day --
   build the game at small block/width parameters, exact LP,
-  publish value + dual profile + twin control.
+  publish value + dual profile + twin control. Source note
+  (2026-10-06): the
+  [[../library/openai_2026_deterministic_quasipolynomial_mean_payoff_games/theorem_1_1|deterministic quasipolynomial winning-set theorem]]
+  and its
+  [[../library/openai_2026_randomized_quasipolynomial_mean_payoff_games/_index|randomized companion with a polynomial-time certificate check]]
+  are unrefereed release preprints (claims checked, proofs not
+  verified). As posed this arena has one chooser -- sup over
+  ALL plays IS the max cycle mean -- a one-player problem that
+  classical minimum-mean-cycle algorithms already solve in
+  polynomial time, so the preprints add nothing to the first
+  test as written; they would matter for a two-player arena
+  (prover-chosen planks or charts against the adversary), for
+  weights of large binary length, or for certified positional
+  strategies. No lead opened.
 - **Lex/ordinal progress-measure synthesis.** Mech: templates --
   tropical polynomials, lex stacks evading the telescoping
   obstruction, progress measures synthesized by lex-LP or
@@ -130,7 +143,16 @@ its own claim.
   v_2(x+1) scores; mandatory calibrations on the adversarial
   family, the twin's cycles, and 5x+1 (the feasibility gap is
   the signal). First test: the two-block-type linear system by
-  hand in exact rationals.
+  hand in exact rationals. Source note (2026-10-06): the
+  [[../library/openai_2026_deterministic_quasipolynomial_mean_payoff_games/_index|deterministic mean-payoff preprint]]
+  (unrefereed; claims checked, proofs not verified) computes
+  exact minimum energy credits with positional policies in
+  quasipolynomial bit operations (its Corollary 8.1), citing
+  the energy progress-measure characterization of minimum
+  credits. It bears on the value-iteration step only if the
+  synthesis arena has two players or weights of large binary
+  length; one-player energy feasibility is a shortest-path
+  computation. Fence and first test unchanged; no lead opened.
 - **Fuel-labeled dependency pairs.** Mech: semantic labeling
   of the string-rewriting encoding by (value mod 2^{B+1},
   mod 3); translate kernel amortization and deep-ladder

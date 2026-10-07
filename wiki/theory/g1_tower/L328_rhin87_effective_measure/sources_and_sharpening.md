@@ -128,6 +128,28 @@ consumed digit (v2 adds "nonzero" and a Section 4).
   this triple (Wu 2003 p. 907 replaces a Rhin-Toffin measure for a
   related pair); the 1987 seminar Proposition is the best-of-family
   for (ln 2, ln 3).
+- **Interpolation-determinant exponent for pi** (release manuscript, read
+  2026-10-06): the
+  [[../library/openai_2026_irrationality_exponent_of_pi_is_2/_index|OpenAI release preprint claiming mu(pi) = 2]]
+  claims, for every nu > 2, |pi - p/q| >= q^(-nu) for all integers p and
+  all q >= Q(nu), by an interpolation determinant on logarithmic curves
+  whose centres approximate the periods 2 pi i j of the exponential
+  ([[../library/openai_2026_irrationality_exponent_of_pi_is_2/theorem_1_1|Theorem 1.1, page 1]];
+  unrefereed; claims checked, proof not verified). A non-source, excluded
+  on two independent grounds, neither of them shape: the paper states that
+  its threshold Q(nu) is not effective, so it carries no (mu, kappa, q0) of
+  the polynomial form 1/(kappa q^mu) this claim consumes; and it concerns
+  pi alone, naming no logarithm of a rational and no linear form in log 2
+  and log 3. Open question, filed and not pursued: whether the construction
+  (interpolation centres at approximations to the zeros of e^z - 1) yields
+  any exponent for log2(3), even an ineffective one -- the paper does not
+  ask it. A positive answer would still not serve this claim or the leads
+  that ride its explicit constants,
+  [[research/g2_divergence/div/twin_dwell_cap_l413/leads/two_log_second_measure/_index|two_log_second_measure, whose j >= 4500 leg needs a constant floor out to a computed q0]]
+  and
+  [[research/spine_potential/reaching_one_iff_kills_l315/leads/measure_discharges_lc_s/_index|measure_discharges_lc_s, which pays the keyhole's (LC) and (S) holes with EIM(14.3, 360, 1)'s explicit thresholds]];
+  it would reach the sharpening bench only with a computed threshold, the
+  same condition the bench already sets.
 
 ## The sharpening bench
 

@@ -83,7 +83,22 @@ reopens only under its stated condition.**
   forcing). Sharp import test, sign-site-shaped: any CA-rigidity
   theorem that applies equally to the ×3 and the 3x+1 spacetimes is
   automatically too weak — a consumable import must consume the
-  affine carry (the +1).
+  affine carry (the +1). Checked import (2026-10-06), recorded
+  non-transfer:
+  [[../library/openai_2026_translational_tile_no_fully_periodic_tiling_dimension_three/_index|the release preprint on a three-dimensional tile with no fully periodic tiling]]
+  (unrefereed; claims checked, proofs not verified) prints a 2D
+  rigidity statement, its Proposition 2.4: an array over F_p^× on a
+  strip of width p^2 (p > 200 prime) that obeys the Greenfeld–Tao
+  two-digit p-adic Sudoku rule along every integer-slope line — the
+  value an+b mod p, or (an+b)/p mod p where p divides an+b once —
+  with every column nonconstant has no vertical period. The
+  hypothesis is an all-slope line rule on an abstract array whose
+  carry is the p-adic digit structure of an affine form in the
+  column index; the base-6 CRT spacetime carries a local row
+  grammar along rows and columns only, and its +1 carry is a
+  different object, so the sharp import test is not even reached:
+  the rule says nothing about either the ×3 or the 3x+1 spacetime.
+  Reopening condition unchanged.
 - **Two-valuation logic**: wall and islands. Hieronymi–Schulz
   (STOC 2022 / SICOMP 2024): ANY non-Presburger 2-recognizable set
   with ANY non-Presburger 3-recognizable set makes (N, +, X, Y)

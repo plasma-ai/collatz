@@ -79,6 +79,28 @@ carve the residual population the u = 1 kill leaves]], and
 [[theory/g1_tower/L381_u2_collar/_index|L381's collar, which extends the
 kill to u != 1 mantissa ratios]].
 
+**Release-manuscript note (2026-10-06).** An unrefereed OpenAI release
+preprint,
+[[../library/openai_2026_irrationality_exponent_of_pi_is_2/_index|the
+card for "The irrationality exponent of pi is 2" (claims checked, proof
+not verified)]], claims mu(pi) = 2 exactly: for every nu > 2 a
+threshold Q(nu) beyond which |pi - p/q| >= q^(-nu) for all integers p
+and q, proved by an interpolation determinant on logarithmic curves --
+a machinery unrelated to the holonomy bounds. It changes the gauge
+above without changing the lead: the holonomy installment's
+mu(pi) <= 15.086 is an effective measure with a printed exponent, the
+shape this ledger needs, while the release exponent 2 is, as the paper
+itself states, ineffective -- no Q(nu) is computed -- so for this
+ledger the smaller figure is the less usable one, and the two are not
+comparable as sources. The paper names no (mu, kappa, q0) for the
+(ln 2, ln 3) plane and no linear form in log 2 and log 3; the ledger's
+exclusion of the holonomy program stands as written, the re-check
+charge against the held full development is untouched, and
+[[theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|the
+ledger]] records the paper as a non-source with the open question
+whether its method gives any exponent for log2(3). Nothing here moves
+standing.
+
 **Upgrade condition.** Discharge the ledger's re-check by reading
 the held full development (arXiv:2408.15403) for a named
 (mu, kappa, q0) in the (ln 2, ln 3) plane and recording the

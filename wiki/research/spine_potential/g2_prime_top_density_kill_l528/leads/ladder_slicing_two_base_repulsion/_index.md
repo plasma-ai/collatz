@@ -187,3 +187,24 @@ completion-pair reading is exact: the archimedean smallness of the enemy's
 windows against the wild-place depth of its digit ledgers is controlled by a
 theorem family whose only inputs are dimension and base-invariance — no
 heights, no measures, no logarithmic forms.
+
+**2026-10-06, method note for the link-4 regime gate.**
+[[../library/openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|The
+2026 release preprint on the entropy-rate dimension formula]] (an
+unrefereed manuscript; claims checked, proofs not verified) claims
+dim_H μ = min{1, h_RW/χ} for every finite self-similar measure on the real
+line, exact overlaps allowed and no separation hypothesis, with h_RW the
+entropy rate of the random composed affine map and χ the Lyapunov
+exponent; without exact overlaps the attractor has dimension min{1, s_*}
+(its Corollary 6.3). Link 4 needs the dimension sum s of the rung digit
+sets' ladder limits, and the executed instantiation measured covering
+profiles numerically. Should an alternative aggregation present the digit
+sets as a real self-similar system, the formula computes its Hausdorff
+dimension exactly, exact overlaps included, which is the case to expect at
+S-unit conductors where distinct words can land on one point; that would
+settle which regime (s < 1/27, s < 1/2, s ≥ 1/2) a model falls in. The
+gap: the formula is a dimension identity for real self-similar measures
+with no effective scale bound, so it supplies none of the per-rung
+constants link 6 needs, and the link-4 construction, with its
+×2-invariance and ×3-covariance, remains the open work the formula
+presupposes. No verdict changes.

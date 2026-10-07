@@ -120,6 +120,61 @@ positive-density reservoir of primes \(p\) with
 sequence of integers, or a prime factor of every member of such a sequence,
 meets that reservoir.
 
+Since 2026-10-06 the market cites Hooley only for the positive-density
+clause.  The existence of infinitely many such primes, with a dyadic lower
+bound, is taken from the release preprint recorded next, with its standing
+disclosed there.
+
+## OpenAI release preprint, primitive roots for every admissible base
+
+- OpenAI, *Primitive roots for every admissible integer base*, OpenAI Math
+  Release preprint, October 4, 2026; unrefereed.
+- Held primary:
+  [[../library/openai_2026_primitive_roots_every_admissible_integer_base/_index|the library card]],
+  whose folder holds the release PDF and TeX bundle; the extracted result
+  is
+  [[../library/openai_2026_primitive_roots_every_admissible_integer_base/theorem_1_1|Theorem 1.1]].
+
+Theorem 1.1 (page 2 of the held PDF) says that for every integer \(a\)
+other than \(-1\) and the squares there are constants \(c_a>0\) and
+\(x_a\ge2\) such that, for every real \(x\ge x_a\), at least
+\(c_a\,x/(\log x)^2\) primes \(p\) with \(x<p<2x\) and \(p\nmid a\) have
+\(\operatorname{ord}_p(a)=p-1\).  The interval is open at both ends and no
+density is claimed.  The remark after the proof (page 8) says that for
+\(a=2\) the constants and the threshold are absolute, through the
+progression \(p\equiv5\pmod 8\) with \(p-1=4rQ\); no value is displayed.
+The card's read status: claims checked for Theorem 1.1, Theorem 1.2
+(a common zero-free width \(10^{-6}\) for finite-order Hecke
+\(L\)-functions of cyclotomic fields containing the 12th roots of unity),
+Propositions 2.1 and 2.2 and Lemmas 2.3 and 2.4; proofs not verified; the
+prime construction's marked Type II estimate is an input from a companion
+release preprint, so "unconditional" means no Riemann hypothesis is
+assumed, not independence from the rest of the release.
+
+What the market consumes: the \(a=2\) case of Theorem 1.1 as the reservoir
+\(\mathcal A_2\) of row 5 (`bridge_obligations.md` GRH-ARTIN), at statement
+level, with the limitation disclosed where it is used.  What it does not
+consume: Theorem 1.2, Propositions 2.1 and 2.2, and anything about the
+prime divisors of \(2^E-3^k\), which the paper does not address; the
+parity narrowing of THIN-ARTIN is the corpus's own L73 (vi).
+
+## OpenAI release preprint, the irrationality exponent of \(\pi\)
+
+- OpenAI, *The irrationality exponent of \(\pi\) is 2*, OpenAI Math Release
+  preprint, September 24, 2026; unrefereed.
+- Held primary:
+  [[../library/openai_2026_irrationality_exponent_of_pi_is_2/_index|the library card]],
+  whose read status governs; its Theorem 1 and the effectiveness sentence
+  after it were read in the reading copy for the note below.
+
+Theorem 1 says that for every real \(\nu>2\) there is an integer
+\(Q(\nu)\) with \(|\pi-p/q|\ge q^{-\nu}\) for all integers \(p\) and
+\(q\ge Q(\nu)\), and the paper states that the argument does not give
+\(Q(\nu)\) effectively.  Nothing in the market consumes it: the row 1
+method note in `market_table.md` records only that the result concerns
+\(\pi\), not \(\log_2 3\), and is ineffective, so it is not the effective
+bound row 1's deliverable names and leaves the row's verdict unchanged.
+
 ## Bourgain--Lindenstrauss--Michel--Venkatesh, effective
 \(\times a,\times b\)
 

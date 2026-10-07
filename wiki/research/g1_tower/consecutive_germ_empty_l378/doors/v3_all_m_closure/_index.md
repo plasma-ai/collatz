@@ -52,3 +52,15 @@ evidence discipline — and is not pursued here.
 bounded ranges (w in {3, 4, 5}) directly from the orbit definition of
 F_w — no closed form consumed — and confirms zero fixed points in
 range.
+
+**2026-10-06 (background note).** The Artin-genre order-floor route
+named above was set aside as conditional on multiplicative-order lower
+bounds outside this corpus's evidence discipline. The release preprint
+[[../library/openai_2026_primitive_roots_every_admissible_integer_base/_index|OpenAI (2026), primitive roots for every admissible integer base]]
+removes one conditionality in that genre: unconditionally (an unrefereed
+manuscript; claims checked, proof not verified), every large open dyadic
+interval (x, 2x) holds at least c x/(log x)^2 primes p with
+ord_p(2) = p - 1. That is a thin supply of primes at which 2 has maximal
+order, not a lower bound on ord_m(2) at the moduli a route through F_w
+would meet, and the route's needed statement is not yet specified; so the
+route stays unpursued and the door's status is unchanged.

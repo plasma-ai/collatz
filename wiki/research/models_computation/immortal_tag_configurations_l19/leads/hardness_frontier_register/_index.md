@@ -104,6 +104,47 @@ their shells; nothing here kills a word or asserts a tier.
   exponent 2 is pinned above (Theorem 2.3, p. 238; Conjecture 3,
   p. 232, on the card).
 
+- **Release intake rows (2026-10-06).** New undecidability results
+  from the OpenAI Math release of 2026-10-06, unrefereed manuscripts
+  carded in the library at claims-checked grade with no proof verified;
+  none is a residue-class map, and none fills a print absence above.
+  (i) Universality-frontier row: smooth forced incompressible
+  Navier-Stokes flow on a fixed flat three-torus at fixed positive
+  computable viscosity, from rest, simulates an arbitrary machine so
+  that a fixed particle enters a fixed open set exactly when the
+  machine halts, and the fixed particle event is undecidable over the
+  compiler's outputs --
+  [[../library/openai_2026_finite_instructions_solenoidal_shear_flows/corollary_7|Corollary 7 of the finite-instructions manuscript]],
+  with three companion manuscripts carded beside it. Computability-grade,
+  like every row here: the family has no scaling parameter either, so the
+  complexity-class absence stands; the machine enters as compiled
+  force data, and the smooth, physically canonical dynamics is a new
+  costume, not a new hardness grade. (ii) Non-descending row: every
+  recursively enumerable set has a single-fold Diophantine
+  representation, so Hilbert's tenth problem over N stays undecidable
+  under an at-most-one-solution promise --
+  [[../library/openai_2026_single_fold_diophantine_representations/_index|the single-fold card]];
+  witness uniqueness buys no decidability, a calibration for every
+  certificate-class argument above. (iii)
+  Non-descending row, note only: Hilbert's tenth problem over Q is
+  undecidable, of Turing degree 0' by a Turing reduction from the
+  integer problem, with no many-one completeness and no existential
+  definition of Z in Q claimed (the release manuscript
+  `preprints/Hilberts-tenth-problem-over-the-rational-numbers-September-24-2026`
+  at <https://github.com/openai/math>, read in the release's source,
+  not held, nothing verified); it adds no undecidable source problem
+  beyond the halting problem, the integer problem or
+  Conway/Kurtz-Simon. (iv) Prospective bijective fence:
+  [[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the class-transposition cycle-finiteness fence]]
+  records Kourovka 21.74 (Kohl: is it decidable whether a given element
+  of CT(Z) has only finite cycles, or no finite cycle?) and proposes an
+  undecidability route through Kari-Ollinger's reversible counter
+  machines, inside the group that contains Kohl's Collatz group; a fence
+  on permutations rather than on the non-injective Conway family, a
+  blocked lead (its source theorem is not yet held) with nothing
+  verified, recorded here so that the "no published decidable
+  fragment" line above is read beside it.
+
 **What would upgrade this register.** Any row's absence being filled
 in print (the row then flips to a citation and its fence dissolves),
 or a consumer naming itself for one of the small candidate results —

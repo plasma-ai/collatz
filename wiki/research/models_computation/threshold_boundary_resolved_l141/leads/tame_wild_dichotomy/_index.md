@@ -106,3 +106,33 @@ while an MS boundary is a trajectory function phi whose modulus
 grows in the KEYING -- if the divide does not transport across that
 difference, the lead dies at the definitions and this entry says
 so.
+
+**Release intake note (2026-10-06).** Two items from the OpenAI Math
+release of 2026-10-06, both unrefereed, neither changing this lead's
+standing. First, Hilbert's tenth problem over Q (the release manuscript
+`preprints/Hilberts-tenth-problem-over-the-rational-numbers-September-24-2026`
+at <https://github.com/openai/math>, read in the release's source, not
+held in the library, nothing verified) claims that no algorithm decides
+whether an integer polynomial has a rational zero, with Turing degree 0'
+by a Turing reduction from the integer problem and no many-one
+completeness or existential definition of Z in Q; it supplies no new
+undecidable source problem for rcwa questions, and in particular does
+not unlock Kourovka 21.74 (Kohl's question whether it is decidable that
+a given element of CT(Z) permutes a nontrivial partition of Z into
+residue classes, has only finite cycles, or has no finite cycle), whose
+natural encodings are register machines, not polynomial equations.
+Second, a caution on what the tame/wild divide decides: products of two
+class transpositions of infinite order with only finite cycles exist,
+beside products with no finite cycle at all (Kohl's own computations,
+recorded on the new lead), and an element of infinite order with only
+finite cycles is wild, since a tame bijection permutes a finite
+partition of Z into residue classes on which a power of it acts
+affinely, hence as a translation or a reflection, and a nonzero
+translation has an infinite cycle. Tameness therefore does not decide
+cycle-finiteness; that question is 21.74(b), and the fence proposed for
+it lives on
+[[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the class-transposition cycle-finiteness fence lead]],
+not here. The wildness remark is a corpus-side deduction from Kohl's
+characterization of tameness, which the held
+[[../library/kohl_2007_wildness_residue_class_wise_affine/_index|Kohl (2007) card]]
+does not pin; it is tier-0 context like the rest of this page.

@@ -54,7 +54,16 @@ door names pins to three citations:
   immortality stays undecidable even for reversible counter machines,
   reversible Turing machines, and one-dimensional cellular automata;
   the modern edge of the tradition, and the technique inventory a
-  census extension would raid first.
+  census extension would raid first. Carded, without a file, at
+  [[../library/kari_ollinger_2008_periodicity_immortality_reversible_computing/_index|the
+  Kari-Ollinger card: the HAL full text could not be retrieved on
+  2026-10-06, so the abstract's three claims are recorded as claims at
+  read status unread]]; its Turing-machine periodicity theorem is
+  consumed, as restated, by
+  [[../library/belk_bleak_2017_undecidability_torsion_brin_thompson_2v/_index|Belk-Bleak
+  2017, held as arXiv v1, claims checked, proofs not verified, which
+  makes the torsion problem in the Brin-Thompson group 2V undecidable
+  from it]].
 - H. Wang, "Tag systems and lag systems", Math. Annalen 152 (1963),
   65-74 -- the tag/lag-system frame the door names, setting the
   halting and derivability questions for the tag formalism itself.
@@ -79,7 +88,29 @@ already holds De Mol's 2009 solvability-boundaries survey as a held
 input to this same open door]] -- these three citations extend that
 held stack from De Mol's own survey to the tradition the door names.
 The papers themselves are tier-0 literature context, cited in full
-above, held nowhere on the shelves, consumed by no proof.
+above and consumed by no proof; Hooper and Wang are held nowhere on
+the shelves, and Kari-Ollinger is carded without a file.
+
+**Acquisition rows (2026-10-06).** Two rows of the lineage now exist on
+the computation shelf. Kari-Ollinger 2008 is carded without a file:
+the HAL record was read but its full text could not be retrieved, so
+the card records the abstract's claims (periodicity and immortality
+undecidable for reversible counter machines, reversible Turing
+machines and reversible one-dimensional cellular automata; a periodic
+orbit undecidable for moving-tape Turing machines) as claims at read
+status unread, and lists what the body must pin, the exact
+immortality theorem among them. Belk-Bleak 2017, the held modern
+consumer of that paper's Turing-machine periodicity theorem, is
+carded with the arXiv v1 PDF; it is not one of the three lineages but
+the place where the Kari-Ollinger line is read at claims-checked
+grade. The same unread body blocks
+[[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the
+ct_cycle_finiteness_fence lead, which would reduce reversible
+counter-machine periodicity to Kourovka 21.74 (b), the question whether
+an element of Kohl's class-transposition group has only finite cycles]],
+so pinning Kari-Ollinger's body serves both leads. Hooper 1966 and Wang
+1963 remain uncarded. None of this executes the door's charged search,
+and nothing here moves standing.
 
 **What it chains toward.** Certificate-search discipline for all
 three kills: the corollary is why
@@ -96,8 +127,10 @@ program leans on it.
 these three lineages (plus De Mol's thesis) for any prior record of
 D's immortal configurations or its failure of uniform termination;
 file the outcome on the door either as attribution or as a novelty
-note; add acquisition rows for the three papers to the computation
-shelf in the same motion. A census technique found in the
+note; add acquisition rows for Hooper and Wang to the computation
+shelf in the same motion (Kari-Ollinger's row exists without a file
+since 2026-10-06, and Belk-Bleak's with one), and read the
+Kari-Ollinger body into its card. A census technique found in the
 Kari-Ollinger line that classifies immortality past start length 14
 would promote this lead to a route on its own.
 

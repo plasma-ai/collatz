@@ -128,6 +128,31 @@ T odd branch composed with the doubling inverse). The group-theoretic
 face (amenable or paradoxical) and the operator face (reducing
 subspaces) become two readings of one localization.
 
+**A certificate shape at pseudogroup grade (2026-10-06).** An unrefereed
+release preprint,
+[[../library/openai_2026_thompsons_group_f_nonamenable/theorem_1_1|whose Theorem 1.1 claims that Thompson's group F is not amenable]]
+(carded; claims checked, proof not verified), reaches the paradoxical
+side of the Tarski line for a group with no nonabelian free subgroup by exhibiting
+one fixed finite set S and a positive constant below max over h in S of
+|hA △ A|/|A| for every nonempty finite A (its Proposition 2.3). That is
+the negation of the Følner condition of Definition 23 in the group-action
+case, so by
+[[../library/ceccherini_grigorchuk_delaharpe_1999_amenability/theorem_25|Theorem 25]]
+and
+[[../library/ceccherini_grigorchuk_delaharpe_1999_amenability/theorem_7|Theorem 7]]
+it is one shape a verdict in step (iii) of the upgrade condition could
+take for the Collatz pseudogroup: a fixed finite set R of germs and an
+ε > 0 with |∂_R F| ≥ ε|F| for every finite non-empty F ⊂ Z, with no free
+subgroup and no ping-pong. The manuscript's transport input -- F moves
+any separated pair of internal basic dyadic intervals affinely onto any
+other such pair -- has no stated analogue for the Collatz germs, whose
+domains are residue classes and whose compositions parity constrains, so
+this is a shape, not a route. The held CGH source records F's
+amenability as unknown on its page 13; the dated note on
+[[../library/ceccherini_grigorchuk_delaharpe_1999_amenability/_index|its card]]
+points to the manuscript. Context for step (iii) only; the verdict stays
+sign-blind by the flip above, and nothing here moves.
+
 **Not a reformulation.** No implication toward
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]] is
 asserted: the kill connection routes through the isotropy sibling's

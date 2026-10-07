@@ -92,6 +92,30 @@ amenable as a direct citation, no extension of the technology
 needed. What remains open in that sibling's cell is exactly what
 expansion adds, which is this boundary read from the other side.
 
+**Consistency check against unrefereed 2026 manuscripts (2026-10-06).**
+Two release preprints touch this boundary and leave it where it is; both
+are carded with claims checked and no proof verified.
+[[../library/openai_2026_thompsons_group_f_nonamenable/theorem_1_1|Theorem 1.1 of the Thompson manuscript]]
+claims that F is not amenable. F sits in V = CT_2(Z) (F ≤ T ≤ V is
+standard and uncarded, Cannon–Floyd–Parry 1996; V = CT_2(Z) is
+[[../library/kohl_2017_collatz_groups/remark_1_4|Kohl's Remark 1.4]]),
+and a nontrivial element of F fixes 0 and has a linear piece of slope 2^k
+with k ≠ 0, so under that identification it carries a nontrivial
+multiplier and is not a piecewise translation; F meets the
+translation-only stratum certified amenable here only in the identity,
+and the claimed paradox sits on the expansion side of this boundary,
+where the design law above says it must. This reading of F's elements is
+this lead's own, not the manuscript's, which says nothing about V or
+about class transpositions.
+[[../library/openai_2026_infinite_finitely_presented_simple_amenable_group/_index|The simple amenable group manuscript]]
+argues amenability for a group of piecewise translations of a
+two-dimensional polygon Stone space by correlated random polygonal
+partitions, a route for Z²-type actions where Theorem A does not apply
+and where Elek–Monod exhibit nonamenable full groups, as that manuscript
+recalls; the +1 odometer on Z_2 x Z_3 is a Z-action, so Theorem A remains
+the citation of record here and the new method is context only. No
+verdict, upgrade condition or kill test changes.
+
 **Not a reformulation.** A boundary-placement note on the sandwich:
 it locates the certified amenable/paradoxical boundary inside the
 ambient group; no implication toward the conjecture or toward

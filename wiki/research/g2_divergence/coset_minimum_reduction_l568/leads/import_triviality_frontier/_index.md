@@ -90,6 +90,35 @@ statement, with its triviality onset on this ladder's conductors:
    where it matters.
 6. **Postnikov/Gallagher** (Invent. Math. 16 (1972) 191–201) for
    prime-power factors: relevant only to the `7^3` block at `(149,94)`.
+7. **Unconditional zero-free half-plane** (release manuscript, noted
+   2026-10-06): *The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane
+   Re(s) > 7/8*, OpenAI Math Release preprint, September 30, 2026, at
+   <https://github.com/openai/math> under
+   `preprints/The-Quasi-Riemann-Hypothesis-September-30-2026` -- an
+   unrefereed manuscript with no card in this tree; the two statements
+   below were claims checked on its pages 4 and 7 and its proof is not
+   verified.  Theorem 1.1 (page 4) claims that every Dirichlet
+   `L`-function, `zeta` included, and every finite-order Hecke
+   `L`-function over `Q(sqrt(-3))` has no zero in `Re s > 7/8`, the
+   principal pole at `s = 1` allowed; the manuscript says this does not
+   touch the Riemann hypothesis itself.  Its printed consequence
+   (Corollary 1.2, page 7) is the least quadratic nonresidue bound
+   `n(p) <= C (log p)^A` for odd primes `p`, with absolute `C` and an
+   unoptimized `A = 32`, by the weak-GRH argument.  For this table it is
+   the unconditional Ankeny-type row: a fixed zero-free half-plane makes
+   row 3's polylogarithmic control unconditional at the price of a larger
+   absolute exponent, which the manuscript states only in the
+   prime-modulus quadratic case and which neither it nor this page derives
+   for the composite conductors and general characters of the ladder.
+   Any such exponent `A >= 2` fails below the deep cut exactly as row 3
+   does -- at `(149,94)`, where `(log D)^2` is already `~ 9.9e3` against a
+   deep cut of 1223, the printed 32nd power is `~ 1e64` -- and the
+   interval is longer than Burgess's `D^{1/4}` (`~ 7e10` there) even at a
+   quarter of the printed exponent (`A = 8`, `~ 1e16`), so at every
+   recorded rung the row is weaker than row 2 and sits between rows 2 and
+   3 only in the asymptotic order of its hypothesis.  One row added; no
+   verdict changes: the deep regime's constant-length intervals stay
+   beyond every analytic row, conditional or not.
 
 **The per-factor boundary, in corrected per-term form.**  Termwise, a
 character cell is controlled by Burgess at the PRIMITIVE conductor of

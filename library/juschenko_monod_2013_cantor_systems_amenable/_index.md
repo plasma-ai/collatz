@@ -120,6 +120,26 @@ The corpus's paraphrases of Theorem A and Corollary B agree with the
 print; the minimality and embedding arguments on the odometer lead are
 the lead's own and are not checked here.
 
+**Finite presentation (note of 2026-10-06).** An unrefereed 2026 release
+preprint, carded at
+[[openai_2026_infinite_finitely_presented_simple_amenable_group/_index|OpenAI (2026): an infinite finitely presented simple amenable group]],
+claims to construct an infinite finitely presented simple amenable group
+(its Theorem 1.1; claims checked there, proofs not verified) and presents
+this as answering a finite-presentation existence question that it
+attributes to page 776 of the Annals version of this paper, beside Button
+(2010) and Zaremsky's 2026 problem list. The held arXiv v3 copy prints no
+such question: neither "finitely presented" nor "finite presentation"
+occurs in its text layer, and the Annals version of record is not held,
+so the attribution stands here as the manuscript's and is unverified.
+The manuscript's group is not a topological full group of a minimal
+Z-action; it is the alternating subgroup of a group of piecewise
+translations of a two-dimensional polygon Stone space, and the manuscript
+relates its amenability argument to Theorem C's almost-invariant finite
+configurations while proving it by a separate random-partition method
+(its Section 4). Corollary B's groups remain the first finitely generated
+infinite simple amenable groups as this card states, and nothing the
+corpus consumes from this card changes.
+
 ## Extracted result
 
 - [[juschenko_monod_2013_cantor_systems_amenable/theorem_a|Theorem A: minimal Cantor systems have amenable full groups]].

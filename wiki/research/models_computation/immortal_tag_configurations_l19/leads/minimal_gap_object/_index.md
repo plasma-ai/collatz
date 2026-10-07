@@ -487,6 +487,24 @@ class that placement opens, and the price.
 | **E — encoding discipline** | Conway gives a computation embedding through rational games; the probe here gives a direct step identity for a program-specific affine GCF; L17 distinguishes native from bridged clocks. | At step-exact grade the branch formula names every use of an additive correction. At orbit or reachability grade the \(+1\) may hide inside a synchronization section, which must then be named and checked. | Bisimulation and invariant proofs, compiler correctness, reachability reductions. | Boundary statements must carry their grade. The probe is step-exact but only for the enlarged affine class; family-level undecidability may use the weaker grade and cannot be silently upgraded. |
 | **F — definability fence** | [[theory/models_computation/L274_per_r_buchi_definability/_index\|L274]]: fixed-length realized-word registers are existentially definable in base-2 Büchi arithmetic; [[theory/models_computation/L275_per_r_decider_artifact/_index\|L275]] is the tier-0 finite decider. Dhiman--Pandey (arXiv:2602.06066v2) prove unparameterized reachability for \(T_{q,d}\) (\(q,d\) odd, \(q+d\) a power of two, so \(T_{3,1}\) included) is not definable in \(\langle\mathbb N,+,V_q\rangle\) — base \(q\), not base 2 — by Cobham's theorem, with no universality embedding. | In L274 the sign sits in the suffix congruence tower; in Dhiman--Pandey the fixed \(+d\) helps isolate the halving cycle that extracts powers of two. Neither turns the \(+1\) into a program register. | Büchi arithmetic, automatic structures, Cobham-type nonrecognizability. | Per-length automaticity does not give uniform reachability, and nondefinability is not universality. This fence keeps either side from being mislabeled as the programmable boundary. |
 
+**Axis D costume note (2026-10-06).** The OpenAI Math release of
+2026-10-06 adds a two- and three-dimensional interval-and-fluid costume to
+the branching-geometry axis: four unrefereed manuscripts, carded in the
+library at claims-checked grade with no proof verified, code an arbitrary
+machine's tape into positional expansions of a particle's coordinates
+(Moore's generalized shifts) and drive the particle by a compiled external
+force for incompressible Navier-Stokes flow on a fixed flat torus or on
+\(\mathbb R^3\), so that a fixed particle enters a fixed open set exactly
+when the machine halts; the cited statement is
+[[../library/openai_2026_finite_instructions_solenoidal_shear_flows/corollary_7|Corollary 7 of the finite-instructions manuscript]],
+the undecidability of that particle event over the compiler's outputs. Read
+against the row: the costume's \(+1\) sits nowhere distinguished, since the
+instance would enter only as one compiled machine's data; the row's finding
+already prices it, since changing geometry is not a reduction; and it says
+nothing about the open one-dimensional interval problem the row names or
+about Kaščák's modulus-396 record. No fence, grade or window on this page
+changes.
+
 ## The itemized bridge obligation
 
 There is **no live family-to-instance transfer identity** in the arsenal. To

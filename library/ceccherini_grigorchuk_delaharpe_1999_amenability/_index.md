@@ -145,6 +145,27 @@ read, and the Steklov print is unread. The lead's paraphrase of the two
 theorems agrees with the print; the pseudogroup closure noted above is a
 placement of hypotheses, not a discrepancy.
 
+**Thompson's group F (note of 2026-10-06).** Chapter IV of the held copy,
+in the paragraph on how the Tarski number behaves under extensions and
+HNN-constructions (page 13), recalls that Thompson's group F has no
+non-abelian free subgroups, is an HNN-extension of itself, is
+inner-amenable and is not supramenable, and states that "one does not
+know whether F is amenable or not" (page 13, quotation). The sentence was
+read on the page image; Chapter VI, the post's later comments, was not
+read and may revisit it. An unrefereed 2026 release preprint, carded at
+[[openai_2026_thompsons_group_f_nonamenable/_index|OpenAI (2026): Thompson's group F is nonamenable]],
+claims that F is not amenable
+([[openai_2026_thompsons_group_f_nonamenable/theorem_1_1|its Theorem 1.1]];
+claims checked there, proof not verified). If that theorem holds, the
+question this page records as open is settled on the paradoxical side of
+Theorem 7's alternative, and the certificate is a uniform violation of
+the Følner condition of Definition 23 in the group-action case -- one
+fixed finite set and a positive lower bound on the relative boundary of
+every finite set -- rather than a free subgroup, which F lacks as this
+page itself recalls. Nothing extracted here changes: Theorems 7 and 25
+are statements about pseudogroups in general, and the corpus consumes
+neither on a claim.
+
 ## Extracted results
 
 - [[ceccherini_grigorchuk_delaharpe_1999_amenability/theorem_7|Theorem 7: the Tarski alternative for pseudogroups]].

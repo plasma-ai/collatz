@@ -98,6 +98,17 @@ under the corner window, with its currency labels and controls — is bespoke.
 The bound is still exponential at rate `A/2`, far above the `2^64.44` ceiling:
 **this rung moves no price.**
 
+**Source note (2026-10-06).**
+[[../library/openai_2026_subset_sum_time_2_power_0_49n/_index|An unrefereed release preprint]]
+claims a uniform randomized bounded-error word-RAM algorithm deciding worst-case
+{0,1} Subset Sum in `O(2^(0.49 n))` word operations on every execution (claims
+checked, proofs not verified). So the `2^(n/2)` meet-in-the-middle rate is not
+a lower bound for subset-sum decision in general. It changes nothing on this
+rung: R5 needs exact oriented successor and predecessor queries at arbitrary
+targets with certified exhaustion, and a Monte Carlo yes/no procedure with no
+witness output supplies neither; the rate `A/2` remains the price of the
+certified instrument class, and the honesty line stands.
+
 **R6 (F4) — the quotient-blind kernel-phase wall.** Let `H` be one half list
 and let a *quotient-blind kernel-phase query* be any deterministic
 `Q_H(y) = Psi((mu-hat_H(xi))_xi, (e_N(xi y))_xi, eta)` with `eta` independent of

@@ -74,3 +74,24 @@ ord/D^theta degrades along rungs, the counts trivialize.
 **Sign-site.** Thinner than the transport routes but placeable: the
 counted objects are the run-closing carry artifacts of the digit
 ledger at the conductor.
+
+**2026-10-06 (library note; no change to this lead's state).** The
+conditional-routes market under L315 aims its GRH-ARTIN row at this lead;
+that row assumed Hooley's GRH only to obtain a reservoir of primes with
+ord_p(2) = p - 1. The release preprint
+[[../library/openai_2026_primitive_roots_every_admissible_integer_base/_index|OpenAI (2026), primitive roots for every admissible integer base]]
+claims that reservoir unconditionally, with at least c x/(log x)^2 primes
+in every large open dyadic interval (x, 2x) (an unrefereed manuscript;
+claims checked, proof not verified). For this lead that is context, not an
+input: the lead needs, per rung, a prime divisor p of the actual conductor
+D = |2^E - 3^k| with ord_p(2) a power of D and a certified index cap, and a
+count of primes in dyadic intervals says nothing about the divisors of a
+prescribed thin sequence (the market's THIN-ARTIN bridge, still open). The
+corpus's own
+[[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73 (vi)]] cuts the
+other way on part of the ladder: on a rung with E odd and k even, 2 is a
+quadratic residue modulo every prime divisor, so no divisor has primitive
+root 2 -- at the pinned (19, 12) rung, |D| = 7153 = 23 * 311 with
+ord_23(2) = 11 and ord_311(2) = 155, index 2 at each. The order lower
+bounds this lead already records at computed rungs are of the kind it
+needs and are not what the preprint supplies. Lead metadata unchanged.

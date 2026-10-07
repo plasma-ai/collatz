@@ -171,3 +171,25 @@ slicing statement precisely -- which fibered/self-similar structure
 of the survival class plays the x2-invariant role -- with L497/L498
 supplying the dimension data; and run the statement against the
 grave's obstruction before developing the proposed import further.
+
+**2026-10-06, method note.**
+[[../library/openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|The
+2026 release preprint on the entropy-rate dimension formula]] (an
+unrefereed manuscript; claims checked, proofs not verified) claims
+dim_H mu = min{1, h_RW/chi} for every finite self-similar measure on the
+real line, with exact overlaps and signed unequal contraction ratios
+allowed and no separation hypothesis, h_RW the entropy rate of the random
+composed affine map and chi the Lyapunov exponent; without exact overlaps
+the attractor has dimension min{1, s_*} (its Corollary 6.3). For the
+upgrade condition above, which asks which fibered or self-similar structure
+of the survival class plays the x2-invariant role with L497/L498 supplying
+the dimension data, this is a candidate tool for one step only: once a
+real self-similar model of that structure is written down, its Hausdorff
+dimension is read off an entropy rate even when distinct words define the
+same map, with no separation condition to check. The gap is the lead's
+own: ND lives in Z_2 and is neither x2- nor x3-invariant, the preprint's
+measures live on the real line, and its formula is a dimension identity
+with no effective scale bound, so it says nothing about the invariance
+transport the bridge obligation names and nothing about the sign-sensitive
+per-root estimate the toll analysis narrowed the import to. The grave
+check is untouched. No verdict changes.

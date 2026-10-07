@@ -99,3 +99,32 @@ router. Carry-collapse unengaged (the L^q moment is degree q >= 3 in
 the carry coordinates). L5/L118/L167 (tier 0, read live from
 `wiki/lemmas.md`): no real relaxation, no local-blindness violation,
 no template conclusion.
+
+## Library note
+
+**2026-10-06.** A candidate explicit ingredient for the ceiling half,
+recorded from
+[[../library/openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|the
+2026 release preprint on the entropy-rate dimension formula]], an
+unrefereed manuscript (claims checked, proofs not verified). Its
+Lemma 3.2 (page 9) bounds, for every finitely supported law ν on the real
+line and every scale ρ > 0, the entropy of k independent copies that is
+invisible at scale ρ:
+k(H(ν) − H^0_ρ(ν)) ≤ log|kF| + C_k · Σ_{ℓ : 2^(−ℓ) ≤ 2ρ} c_ℓ(ν), with
+F = supp ν, kF the k-fold sumset, H^0_ρ the fixed-grid entropy at scale ρ,
+c_ℓ(ν) the largest total weight of fair two-point laws at distances in
+[2^(−ℓ), 2^(1−ℓ)) whose weighted sum sits under ν, and C_k = 60000·k^4
+admissible (page 11); the constant does not depend on the smallest
+separation in F. The shape fits this lead's object: the top-peel spectrum
+is a finite two-point convolution whose sumset size the exact binomial
+census controls, so the lemma turns a sumset count plus pair capacities
+into a sub-scale entropy bound with an explicit constant, the currency the
+first pre-registered kill asks for. What it does not supply: the ceiling
+here is an L^q window-multiplicity bound, not an entropy deficit, so an
+entropy-to-L^q bridge is owed; the preprint pairs the lemma with a
+nonsaturation deficit δ (its Lemma 2.3, page 6) that exists by
+contradiction and has no explicit value; and its theorem is archimedean
+with no effective scale bound (page 20), so nothing in it delivers a
+per-step o(1) loss by itself. The kill stands as stated, the re-proof
+obligation on the bespoke structure is unchanged, and this is a named
+ingredient, not a borrowed theorem. No verdict changes.

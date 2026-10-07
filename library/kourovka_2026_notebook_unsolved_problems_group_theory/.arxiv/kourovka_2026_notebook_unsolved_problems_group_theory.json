@@ -1,0 +1,45 @@
+{
+  "authors": [
+    "E. I. Khukhro",
+    "V. D. Mazurov"
+  ],
+  "category": "math.GR",
+  "date": "2026-09-30",
+  "fetched": "2026-10-06",
+  "html": {
+    "bytes": 5586609,
+    "files": 1,
+    "sha256": "b41b4adfde408f941c19704a884e3f52537b5a8bee290617791f4f915f268fc1",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1401.0300v47"
+  },
+  "id": "1401.0300",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 1476249,
+    "previous": [
+      {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "version": null
+      }
+    ],
+    "sha256": "a93b2d27c3f6dcba3103450a2e56ca083377a7431bec04fbc75bff025f145e76",
+    "url": "https://arxiv.org/pdf/1401.0300v47"
+  },
+  "schema": 1,
+  "stamp": null,
+  "tex": {
+    "archive": {
+      "bytes": 347858,
+      "name": "arXiv-1401.0300v47.tar.gz",
+      "sha256": "c1b812d0e19adc1423422607299670a76b1d62157830d482703cb614181fbede"
+    },
+    "bytes": 1154930,
+    "files": 3,
+    "sha256": "df96e73bbcc00fe6cb7e03492e6d43eb0d9e345f005af580a5c5dd410359827b",
+    "url": "https://arxiv.org/src/1401.0300v47"
+  },
+  "title": "Unsolved Problems in Group Theory. The Kourovka Notebook",
+  "version": 47
+}

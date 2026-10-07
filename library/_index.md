@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T00:43:29Z
 ---
 
 # library
@@ -130,6 +130,14 @@ first-order predicates about such sequences....
 with source maps, descent semantics and an inclusive-endpoint limitation.
 
 [[barina_2025_improved_verification_limit/_index|barina_2025_improved_verification_limit/]]: Published computational coverage below 2^71, with algorithms and distributed task accounting.
+
+[[belk_bleak_2017_undecidability_torsion_brin_thompson_2v/_index|belk_bleak_2017_undecidability_torsion_brin_thompson_2v/]]: Belk–Bleak, Trans. Amer. Math. Soc. 369 (2017), held as arXiv:1405.0982v1:
+the torsion problem in the Brin–Thompson group nV (n ≥ 2) is unsolvable
+(Theorem 1.1): a complete reversible Turing machine is conjugated to an
+element of 2V of finite order iff it is uniformly periodic, with
+Kari–Ollinger's Theorem 2.4; transducer periodicity and automata-group
+finiteness undecidable (Theorems 1.2, 1.3); Section 6 completes incomplete
+machines for reachability. Claims checked; proofs unverified.
 
 [[bell_bugeaud_coons_2015_mahler_numbers/_index|bell_bugeaud_coons_2015_mahler_numbers/]]: Archimedean approximation bounds for reciprocal-integer Mahler values.
 
@@ -451,7 +459,8 @@ coordinates, ergodicity criteria, arithmetic origins, and Cantor intersections.
 dichotomy, the Bourgain-Lindenstrauss-Michel-Venkatesh effective x2-x3
 results (explicit density rates and entropy dichotomies), and Varju's survey
 of recent progress on Bernoulli convolutions and the entropy/Fourier-decay
-methods behind it.
+methods behind it, and two unrefereed 2026 release preprints on
+self-similar measures on the line, held with their transfer gap stated.
 
 [[dynamics_symbolic|dynamics_symbolic]]: Rotation codings, numeration automata, arithmetic origins of parity words,
 digit complexity, and rigidity of Mahler series.
@@ -621,6 +630,14 @@ groups. Read in arXiv:1204.2132v3; cited as tier-0 literature context on
 L526's odometer full-group boundary and Tarski-side leads, and consumed
 by no claim.
 
+[[kari_ollinger_2008_periodicity_immortality_reversible_computing/_index|kari_ollinger_2008_periodicity_immortality_reversible_computing/]]: Kari and Ollinger, *Periodicity and immortality in reversible computing*,
+MFCS 2008, LNCS 5162, 419–430. No file held: HAL record hal-00270815 read
+2026-10-06, full text not retrievable by script. The abstract claims
+periodicity and immortality undecidable for reversible counter machines,
+Turing machines and one-dimensional cellular automata, and a periodic orbit
+undecidable for moving-tape Turing machines; recorded as claims, unread; the
+counter-machine theorem must be pinned from the body.
+
 [[kesten_1966_bounded_remainder/_index|kesten_1966_bounded_remainder/]]: Kesten (1966), Theorem 4: a nonempty proper half-open interval has bounded
 remainder exactly when its length lies in xi Z + Z.
 
@@ -686,6 +703,14 @@ residue window modulo m (identity (4)); for m = p^α,
 N_P = P/q^n + O(r P^{1−γ/r²} ln P) (Theorem 5). Russian original (Mat.
 Sb.) and English translation (Math. USSR-Sb.) held, each statement
 located in both.
+
+[[kourovka_2026_notebook_unsolved_problems_group_theory/_index|kourovka_2026_notebook_unsolved_problems_group_theory/]]: Khukhro and Mazurov (eds.), *Unsolved Problems in Group Theory. The Kourovka
+Notebook*, No. 21, 2026, held as arXiv:1401.0300v47. Consumed entries, all by
+S. Kohl: 17.57 (class transpositions, CT(Z)), 17.59 (rcwa permutations),
+17.60–17.61 (CT_P(Z)), 18.47 (three class transpositions, Collatz case),
+18.48 (solved), 21.73 (conjugacy in CT(Z)), 21.74 (partitions and finite
+cycles in CT(Z), open) and 21.75 (solved). Claims checked for those entries;
+nothing else read.
 
 [[kowalski_2024_exponential_sums_small_subgroups/_index|kowalski_2024_exponential_sums_small_subgroups/]]: Kowalski (2024): expository account, with complete proofs, of the
 Bourgain-Glibichuk-Konyagin bounds for exponential sums over very small
@@ -883,6 +908,146 @@ estimates, the Bourgain-Varju / Salehi Golsefidy-Varju expansion theorems
 (spectral gaps uniform in the modulus), Maynard's restricted-digit primes,
 and Kowalski's expository proof of the Bourgain-Glibichuk-Konyagin bounds
 over very small subgroups (the BGK original is reference-only).
+
+[[openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions/_index|openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions/]]: Claims, for every parameter in (0, 1), that the unbiased Bernoulli
+convolution is singular exactly when the parameter is approximated from
+the left at rate 4^(-n) by retained real algebraic units of height one
+(Theorem 2.1); singularity at the reciprocal of every quartic Salem number
+in (1, 2) (Theorem 5.1) and at the reciprocal of a degree-31 non-Pisot
+unit (Theorem 6.1). Unrefereed release preprint; claims checked, proofs
+not verified. Real measures, measure type only, no decay rate.
+
+[[openai_2026_deterministic_quasipolynomial_mean_payoff_games/_index|openai_2026_deterministic_quasipolynomial_mean_payoff_games/]]: A deterministic algorithm computing the zero-threshold winning set of a
+finite mean-payoff game with signed binary weights in 2^(O((log(L+2))^2))
+bit operations, L the explicit input length; exact rational values and
+globally optimal positional strategies, fixed and minimum energy credits,
+and tropical feasibility within the same bound. Unrefereed release
+preprint; claims checked, proofs not verified.
+
+[[openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|openai_2026_entropy_rate_dimension_formula_self_similar_measures/]]: Claims dim_H mu = min{1, h_RW/chi} for every finite self-similar measure on
+the real line: signed unequal contraction ratios, repeated generators and
+exact overlaps allowed, no separation hypothesis, h_RW the entropy rate of
+the random composed affine map and chi the Lyapunov exponent; without exact
+overlaps the attractor has dimension min{1, s_*}. Unrefereed release
+preprint; claims checked, proofs not verified. Archimedean, dimension only,
+no absolute continuity and no effective scale bound.
+
+[[openai_2026_finite_instructions_solenoidal_shear_flows/_index|openai_2026_finite_instructions_solenoidal_shear_flows/]]: Theorem 1: at fixed positive computable viscosity on the unit flat three-torus,
+an algorithm turns a one-tape machine M and input w into an effective
+smooth solenoidal mean-zero force, periodic after time one, whose unique
+classical solution from rest carries the particle at (1/8, 3/8, 1/2) into
+{1/2 < x < 1} exactly when M halts on w; Corollary 7: that event is
+undecidable over the compiler's outputs. No Collatz content. Unrefereed;
+claims checked, proofs not verified.
+
+[[openai_2026_fixed_particle_test_computation_forced_viscous_flow/_index|openai_2026_fixed_particle_test_computation_forced_viscous_flow/]]: Theorem 1: an algorithm turns a single-tape machine M and input w into an
+effective smooth mean-zero force for Navier-Stokes on the unit flat three-torus
+at fixed positive computable viscosity, from rest, whose unique
+classical solution carries the particle at (1/8, 3/8, 0) into {1/2 < x < 1}
+exactly when M halts on w; Corollary 1: that event is undecidable over the
+compiler's outputs. No Collatz content. Unrefereed; claims checked, proofs
+not verified.
+
+[[openai_2026_incompressible_box_transport_finite_computation/_index|openai_2026_incompressible_box_transport_finite_computation/]]: Theorem 8: positive diagonal determinant-one affine maps between pairwise
+disjoint rational boxes in R^3 are the time-one map of a compactly supported
+solenoidal field; Theorem 9: a three-stack recorder gives every machine and
+input a compactly supported Navier-Stokes force on R^3, periodic after time
+one, whose zero-data solution carries the particle at (4, 0, 0) into (-1,
+2)^3 exactly when the machine halts. No Collatz content. Unrefereed; claims
+checked, proofs not verified.
+
+[[openai_2026_infinite_finitely_presented_simple_amenable_group/_index|openai_2026_infinite_finitely_presented_simple_amenable_group/]]: OpenAI (2026), unrefereed release preprint: Theorem 1.1, an infinite
+finitely presented simple amenable group exists -- the alternating
+subgroup of a piecewise-translation group of a polygon Stone space over
+Z[(1+sqrt 5)/2], amenable by correlated random polygonal partitions
+(Theorem 4.1), finitely presented through its Schur multiplier and a
+central cover. Claims checked, proofs not verified. Context on L526's
+amenability leads; no claim consumes it.
+
+[[openai_2026_irrationality_exponent_of_pi_is_2/_index|openai_2026_irrationality_exponent_of_pi_is_2/]]: OpenAI release preprint (2026, unrefereed): the irrationality exponent of
+pi is 2 -- for every nu > 2 there is Q(nu) with |pi - p/q| >= q^(-nu) for
+all integers p and all q >= Q(nu) -- by an interpolation determinant on
+logarithmic curves; the Flint-Hills series converges as a corollary. The
+paper states that its threshold is not effective and says nothing about
+log 2 and log 3, so it is a non-source for the depth law's effective
+measure for log2(3). Claims checked, proof not verified.
+
+[[openai_2026_mean_payoff_parity_games_quasipolynomial/_index|openai_2026_mean_payoff_parity_games_quasipolynomial/]]: A uniform deterministic algorithm computing, in 2^(O((log(L+2))^2)) bit
+operations, every vertex from which Max can force both an even least
+priority seen infinitely often and nonnegative liminf mean payoff, with
+arbitrary signed binary rewards and unrestricted binary priorities, through
+quasipolynomially many queries to the deterministic mean-payoff companion.
+Unrefereed release preprint; claims checked, proofs not verified.
+
+[[openai_2026_nonuniqueness_percolation_nonamenable_quasi_transitive_graphs/_index|openai_2026_nonuniqueness_percolation_nonamenable_quasi_transitive_graphs/]]: OpenAI (2026), unrefereed release preprint: Theorem 1.1, Bernoulli bond
+percolation on every nonamenable quasi-transitive graph has a bounded
+critical connection operator and p_c < p_{2->2} <= p_u, with a coupled
+nonuniqueness interval; Corollary 1.2 gives this on every Cayley graph
+of every nonamenable finitely generated group. Claims checked, proofs
+not verified. Context on L526's Tarski-side leads; no claim consumes it.
+
+[[openai_2026_prefix_instructions_incompressible_flows/_index|openai_2026_prefix_instructions_incompressible_flows/]]: Theorem 1.1: at fixed positive computable viscosity, every machine and
+finite input effectively determine a smooth mean-zero general force on the
+unit flat three-torus, period one for t >= 1, whose unique classical
+solution from rest carries the particle at (1/8, 1/4, 1/4) into {1/2 < x_1 <
+1} exactly when the machine halts; history records interspersed among work
+letters. No undecidability corollary is stated. No Collatz content.
+Unrefereed; Theorem 1.1 claims checked, proofs not verified.
+
+[[openai_2026_primitive_roots_every_admissible_integer_base/_index|openai_2026_primitive_roots_every_admissible_integer_base/]]: For every integer a other than -1 and the squares, at least
+c_a x/(log x)^2 primes in every large open dyadic interval (x, 2x) have
+a as a primitive root (Theorem 1.1; absolute, undisplayed constants for
+a = 2), from a common zero-free width 10^-6 for finite-order Hecke
+L-functions of cyclotomic fields containing the 12th roots of unity
+(Theorem 1.2). No GRH assumed; one input comes from a companion release
+preprint. Claims checked, proofs not verified; no density is claimed.
+
+[[openai_2026_quasi_isometric_recognition_virtually_polycyclic_groups/_index|openai_2026_quasi_isometric_recognition_virtually_polycyclic_groups/]]: Theorem 1: a finitely generated group quasi-isometric to a finitely
+generated virtually polycyclic group is virtually polycyclic, presented as
+resolving the Eskin-Fisher-Whyte lattice-recognition conjecture; Corollary 2
+restates it for lattices in simply connected solvable Lie groups, with
+the ambient group allowed to change; Theorem 4 is the uniform
+bounded-height estimate behind it. No Collatz content. Unrefereed
+release preprint; claims checked, proofs not verified.
+
+[[openai_2026_randomized_quasipolynomial_mean_payoff_games/_index|openai_2026_randomized_quasipolynomial_mean_payoff_games/]]: A randomized algorithm computing the zero-threshold winning set of a finite
+mean-payoff game with signed binary weights in 2^(O((log(L+2))^2)) bit
+operations on every random tape, correct with probability at least 7/8; a
+polynomial-time check certifies the winning regions and positional
+strategies or reports failure, giving an always-correct version with the
+same expected bound. Unrefereed release preprint, Lean-catalogued by the
+release, not audited here; claims checked, proofs not verified.
+
+[[openai_2026_single_fold_diophantine_representations/_index|openai_2026_single_fold_diophantine_representations/]]: Theorem 1: every recursively enumerable S in N^n has a polynomial P over Z
+with exactly one auxiliary tuple w in N^m solving P(a, w) = 0 for each a in
+S and none otherwise, every subsidiary variable counted: the single-fold
+conjecture, hence the finite-fold conjecture; Corollary 2: for some m, D no
+algorithm decides solvability in N^m of integer polynomials of degree at
+most D under an at-most-one-solution promise. No Collatz content.
+Unrefereed; claims checked, proofs not verified.
+
+[[openai_2026_subset_sum_time_2_power_0_49n/_index|openai_2026_subset_sum_time_2_power_0_49n/]]: A uniform randomized classical algorithm deciding worst-case Subset Sum
+with error at most 1/3 in at most C_c 2^(0.49 n) word operations on every
+execution, for n integers of bit length at most n^c on a word RAM with word
+length about 4(n + b + log n): a fixed reduction of the exponential rate
+below the 2^(n/2) meet-in-the-middle scale, decision only. Unrefereed
+release preprint; claims checked in the PDF, proofs not verified.
+
+[[openai_2026_thompsons_group_f_nonamenable/_index|openai_2026_thompsons_group_f_nonamenable/]]: OpenAI (2026), unrefereed release preprint: Theorem 1.1, Thompson's
+group F is not amenable, argued by a uniform positive lower bound on the
+relative S-boundary of every nonempty finite subset for one fixed finite
+S (Proposition 2.3), built from affine transport of separated dyadic
+interval pairs and a Benyamini-Sternfeld displacement map; no free
+subgroup is used. Claims checked, proof not verified. Context for L526's
+amenability leads; no claim consumes it.
+
+[[openai_2026_translational_tile_no_fully_periodic_tiling_dimension_three/_index|openai_2026_translational_tile_no_fully_periodic_tiling_dimension_three/]]: A finite set T in Z^3 that tiles Z^3 by translations but has no tiling
+invariant under a finite-index subgroup, and whose unit-cube thickening
+tiles R^3 with no lattice-invariant tiling, real translations allowed: a
+negative resolution of the periodic tiling conjecture in dimension three,
+driven by a Greenfeld-Tao p-adic Sudoku line rule whose arrays can have
+every column nonconstant but never a vertical period. Unrefereed release
+preprint; claims checked, proofs not verified.
 
 [[ostrowski_1922_hamburg/_index|ostrowski_1922_hamburg/]]: Ostrowski, Bemerkungen zur Theorie der Diophantischen Approximationen,
 Abh. Math. Sem. Univ. Hamburg 1 (1922) 77-98: the source of the

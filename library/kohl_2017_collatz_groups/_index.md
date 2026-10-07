@@ -158,7 +158,12 @@ use the same three generators, their involution property and the
 negative cycle components through the sibling lead, and
 [[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/sarithmetic_affine_home/_index|L66's sarithmetic_affine_home lead]]
 names CT_{{2,3}}(Z) as the paradoxical pole of its amenable/paradoxical
-placement. No page's mathematics uses G_C or Proposition 2.1; their only
+placement. On 2026-10-06
+[[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|L19's hardness-frontier register]]
+took a prospective row on Kourovka 21.74, the decidability of
+cycle-finiteness for elements of CT(Z), the group this paper's G_T lies
+in; that row consumes nothing from this card. No page's mathematics uses
+G_C or Proposition 2.1; their only
 corpus use is the fidelity leg of the signed_schreier_geometry lead's
 evidence (`evidence/util/schreier_probe.py`), which builds G_C from the
 print's generators and replays the proof's identity
