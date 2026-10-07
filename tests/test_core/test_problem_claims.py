@@ -195,6 +195,12 @@ def test_a_problem_with_consistent_claims_passes(tmp_path: pathlib.Path) -> None
         ),
         (_CLAIM, _BODY, 'claimant.md', 'claim page name must be'),
         (_CLAIM, _BODY, '2026_13_02_claimant.md', 'is not a calendar date'),
+        (
+            (*_CLAIM, '- url: https://example.org/paper', '  kind: discussion'),
+            _BODY,
+            None,
+            'links list the same url twice',
+        ),
     ],
 )
 def test_each_schema_defect_is_one_finding(

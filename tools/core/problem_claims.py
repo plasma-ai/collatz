@@ -477,6 +477,13 @@ def _claim_issues(
     else:
         for index, link in enumerate(links):
             issues.extend(f'links[{index}] {issue}' for issue in _link_issues(link))
+        # one posting, one entry
+        urls = [link.get('url') for link in links if isinstance(link, dict)]
+        repeated = sorted(
+            {url for url in urls if isinstance(url, str) and urls.count(url) > 1}
+        )
+        if repeated:
+            issues.append(f'links list the same url twice ({", ".join(repeated)})')
 
     # the labeled paragraphs: what a partial claim covers, what the claim rests on
     labels = [match[1] for match in _LABEL.finditer(_visible(body))]
