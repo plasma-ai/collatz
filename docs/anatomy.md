@@ -504,8 +504,13 @@ claim settles under **Covers.**, what the claim rests on under **Depends on.**
 (wikilinks to wiki pages, or to library result pages, which the check reports
 with their read status and never counts toward the standing; an accepted claim
 depends on no unaccepted wiki page), and states unproven hypotheses in prose.
-That a problem is falsifiable or verifiable is a body note on an open problem,
-not a claim.
+Claims are scoped and valued against the statement the problem page shows, the
+corrected or precise Statement where there is one: a theorem of the whole
+statement is `full`, one on a narrower range is `partial`, and the claim value
+follows the statement's polarity. A result that answers only the site's literal
+wording keeps its claim page with `status` `rejected` and the reason "answers
+the site's wording, not the corrected statement". That a problem is falsifiable
+or verifiable is a body note on an open problem, not a claim.
 
 Acceptance lives on the claim page: a claim moves from `claimed` to `accepted`
 only with the evidence it lists, and the problem's `status` and `claim` follow
