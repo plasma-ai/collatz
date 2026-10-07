@@ -24,7 +24,7 @@ Write $\mathbb T_L^3=(\mathbb R/L\mathbb Z)^3$. We use $$\begin{equation}
  \qquad \operatorname{div}u=0,\qquad u(0)=0.
 \end{equation}$$ Pressure is spatially periodic and has mean zero. A classical competitor on a torus has continuous $u,u_t$, spatial derivatives of $u$ through order two, and $p,\nabla p$ on every finite closed time cylinder. The material position of label $a$ solves $\dot X=u(t,X)$, $X(0)=a$. An effective prescription evaluates each requested mixed derivative at computably supplied arguments to prescribed rational error, with effective bounds on compact sets. It specifies every instruction branch, without first running and replaying the distinguished computation.
 
-**Theorem 1** (Initialized computation by a solenoidal force). *Fix a positive computable viscosity $\nu$ on the unit flat torus $\mathbb T^3$. There is an algorithm taking a deterministic one-tape machine $M$ with head moves in $\{-1,0,1\}$ and a finite input word $w$ to an effective smooth force $f_{M,w}$ with these properties.*
+**Theorem 1.1** (Initialized computation by a solenoidal force). *Fix a positive computable viscosity $\nu$ on the unit flat torus $\mathbb T^3$. There is an algorithm taking a deterministic one-tape machine $M$ with head moves in $\{-1,0,1\}$ and a finite input word $w$ to an effective smooth force $f_{M,w}$ with these properties.*
 
 1.  *The force is divergence free and has zero spatial mean. Equation (eq:NS) has a global smooth solution $(u,p)=(U,0)$, unique in the classical class just specified on every finite time interval.*
 
@@ -34,7 +34,7 @@ Write $\mathbb T_L^3=(\mathbb R/L\mathbb Z)^3$. We use $$\begin{equation}
 
 *For arbitrary fixed real $\nu>0$, the same formulas and conclusions hold; the evaluation algorithm is then relative to that parameter.*
 
-Section 2 constructs the reversible instruction table and proves that each original step takes finitely many positive microsteps. Section 3 gives the full-rectangle shear construction and its intermediate-time bound. Section 4 proves the exact radix interface, initializes the fixed particle, and completes Theorem 1. The mathematical input and output of each step are thus available within this paper. Section 5 then records optional changes to the recorder and the shear schedule.
+Section 2 constructs the reversible instruction table and proves that each original step takes finitely many positive microsteps. Section 3 gives the full-rectangle shear construction and its intermediate-time bound. Section 4 proves the exact radix interface, initializes the fixed particle, and completes Theorem 1.1. The mathematical input and output of each step are thus available within this paper. Section 5 then records optional changes to the recorder and the shear schedule.
 
 ## A recorder with an inverse on its full domain
 
@@ -43,7 +43,7 @@ We use a two-sided tape indexed by $\mathbb Z$. A configuration consists of a co
 Let $Q$ be a finite state set, let $H\subseteq Q$ be the halting states, and let $\Sigma$ be a finite work alphabet with a specified blank symbol $\square\in\Sigma$. Suppose that every nonhalting pair has an instruction $$r=(q,a),\qquad \delta(q,a)=(q_r,b_r,d_r),\qquad d_r\in\{-1,0,1\}.$$ There are no instructions from $H$. To normalize a missing instruction, adjoin a halting state $q_{\mathrm{stop}}$ and put $\delta(q,a)=(q_{\mathrm{stop}},a,0)$ at each missing pair. Hereafter the given machine is this normalized machine. Define $$\mathcal R=(Q\setminus H)\times\Sigma,
  \qquad \mathcal G=\{E,P\}\sqcup\{[r]:r\in\mathcal R\}.$$ The history symbol $E$ means empty; $P$ is the frontier of the recorded instructions. A complete tape symbol is $(a,\ell,m)\in\Sigma\times\mathcal G\times\{0,1\}$. The bit $m$ marks the position to which the head must return. The symbol $[r]$ plays the role of Bennett’s instruction record [1, Eqs. (9)–(11)]; the frontier and return mark implement the recording with one head. The new control states are the distinct symbols $S_q,F_q,L_q$ for $q\in Q$ and $A_r,R_r$ for $r\in\mathcal R$. Controls $S_q$ will be the checkpoints at which the original work configuration is recovered.
 
-**Lemma 2** (Finite recording table). *For the machine just specified there is a finite partial one-head transition table satisfying these properties on its entire allowed domain:*
+**Lemma 2.1** (Finite recording table). *For the machine just specified there is a finite partial one-head transition table satisfying these properties on its entire allowed domain:*
 
 1.  *Each destination control has a fixed incoming displacement.*
 
@@ -101,7 +101,7 @@ The input to this section is geometric rather than symbolic. We prescribe the ac
 The only linear maps needed here expand one coordinate by exactly the factor by which they contract the other. Let $$\mathsf X(a)(r,s)=(r+as,s),\qquad
  \mathsf Y(a)(r,s)=(r,s+ar).$$ Each is the unit-time map of a shear. The following estimate uses the sizes of the initial and final offsets, rather than the norms of the four shear matrices separately.
 
-**Lemma 3**. *Let $\lambda,h>0$ and suppose that $$|r|,\ |s|,\ |\lambda r|,\ |s/\lambda|\le h.$$ The four shears, in chronological order, $$\begin{equation}
+**Lemma 3.1**. *Let $\lambda,h>0$ and suppose that $$|r|,\ |s|,\ |\lambda r|,\ |s/\lambda|\le h.$$ The four shears, in chronological order, $$\begin{equation}
 \label{eq:shears}
  \mathsf Y(-\lambda),\quad \mathsf X(\lambda^{-1}-1),\quad
  \mathsf Y(1),\quad \mathsf X(\lambda-1)
@@ -120,7 +120,7 @@ The only linear maps needed here expand one coordinate by exactly the factor by 
 
 Write $\mathbb T_L^3=(\mathbb R/L\mathbb Z)^3$, where $L>0$ is rational. In each coordinate circle choose an open coordinate interval with rational endpoints and length less than $L$. All coordinates below refer to these fixed charts, so their straight segments have an unambiguous meaning.
 
-**Theorem 4** (Reciprocal affine maps by shears). *For $1\le i\le N$, let $P_i,Q_i$ be closed axis-parallel rectangles with rational endpoints and positive side lengths in the planar chart of $\mathbb T_L^3$. Let their centers be $p_i,q_i$, and suppose $$F_i(X)=q_i+\operatorname{diag}(\lambda_i,\lambda_i^{-1})(X-p_i),
+**Theorem 3.2** (Reciprocal affine maps by shears). *For $1\le i\le N$, let $P_i,Q_i$ be closed axis-parallel rectangles with rational endpoints and positive side lengths in the planar chart of $\mathbb T_L^3$. Let their centers be $p_i,q_i$, and suppose $$F_i(X)=q_i+\operatorname{diag}(\lambda_i,\lambda_i^{-1})(X-p_i),
  \quad F_i(P_i)=Q_i,
  \quad\lambda_i\in\mathbb Q_{>0}.$$ Assume the following:*
 
@@ -190,7 +190,7 @@ With $e_x,e_y,e_z$ the coordinate unit vectors, define $$\begin{align}
 
 Start at $(X,z_0)$ with $X\in P_i$. During the first stage its horizontal coordinate stays fixed. Its source mask is one and every other source mask vanishes. Integrating $b_1$ therefore lifts it exactly to $z_i$.
 
-During the next five stages the height is fixed at $z_i$, where only its own height mask contributes. Write $X=p_i+(r,s)$. The endpoint half-width assumptions give $$|r|,\ |s|,\ |\lambda_i r|,\ |s/\lambda_i|\le h.$$ Lemma 3 shows that the proposed four-shear path stays inside $p_i+[-2h,2h]^2$. Consequently both horizontal cutoffs are one all along it. The proposed path solves the ODE for the localized fields, so uniqueness of the smooth ODE identifies it with the actual path. Its endpoint is $$p_i+\operatorname{diag}(\lambda_i,\lambda_i^{-1})(X-p_i).$$ This argument verifies the plateau condition rather than assuming it.
+During the next five stages the height is fixed at $z_i$, where only its own height mask contributes. Write $X=p_i+(r,s)$. The endpoint half-width assumptions give $$|r|,\ |s|,\ |\lambda_i r|,\ |s/\lambda_i|\le h.$$ Lemma 3.1 shows that the proposed four-shear path stays inside $p_i+[-2h,2h]^2$. Consequently both horizontal cutoffs are one all along it. The proposed path solves the ODE for the localized fields, so uniqueness of the smooth ODE identifies it with the actual path. Its endpoint is $$p_i+\operatorname{diag}(\lambda_i,\lambda_i^{-1})(X-p_i).$$ This argument verifies the plateau condition rather than assuming it.
 
 The sixth field translates by $q_i-p_i$. Its path has the form in (d), with the final offsets bounded by $h$. Convexity of $K$ keeps it in the chart. The endpoint is $F_i(X)\in Q_i$, where the target mask is one and all other target masks vanish. The seventh field therefore lowers it to $z_0$. Source–target intersections cause no interference: sources and targets are used at different times, with separate heights between.
 
@@ -214,7 +214,7 @@ All rectangle gaps and chart margins are rational positive numbers. The precedin
 
 An observation set must be avoided throughout the motion, not only at integer samples. The endpoint-size estimate supplies this additional information without a new transport construction.
 
-**Corollary 5**. *Under Theorem 4, suppose a branch satisfies $p_{i,1},q_{i,1}\le a$. Every point starting in $P_i\times\{z_0\}$ has first coordinate at most $a+2h$ throughout the period. If instead both centers are at least $a$, its first coordinate is at least $a-2h$. If $\mathcal O\subseteq\mathbb T_L^3$ is open and $Q_i\times\{z_0\}\subseteq\mathcal O$, every point starting in $P_i\times\{z_0\}$ reaches $\mathcal O$ at the integer sample and remains there for a time interval.*
+**Corollary 3.3**. *Under Theorem 3.2, suppose a branch satisfies $p_{i,1},q_{i,1}\le a$. Every point starting in $P_i\times\{z_0\}$ has first coordinate at most $a+2h$ throughout the period. If instead both centers are at least $a$, its first coordinate is at least $a-2h$. If $\mathcal O\subseteq\mathbb T_L^3$ is open and $Q_i\times\{z_0\}\subseteq\mathcal O$, every point starting in $P_i\times\{z_0\}$ reaches $\mathcal O$ at the integer sample and remains there for a time interval.*
 
 *Proof.* Lifting preserves the source coordinate. The four scaling stages stay within $2h$ of $p_i$. Translation interpolates between $p_i$ and $q_i$ with an offset of size at most $h$, and lowering preserves the target coordinate. These bounds give both inequalities. At the endpoint the particle is in the target rectangle, and the velocity vanishes on a neighborhood of the integer time. ◻
 
@@ -224,7 +224,7 @@ We now connect the recorder to the geometric theorem. Symbolic injectivity does 
 
 ### An affine map for every auxiliary instruction
 
-We use the positional-coding viewpoint of generalized shifts [7, Lemma 0], keeping the entire prefix intervals rather than only their coded subsets. Let $\mathcal A=\Sigma\times\mathcal G\times\{0,1\}$ be the complete alphabet of Lemma 2, and let $m=|\mathcal A|$. Give its symbols distinct odd digits $d_a\in\{1,3,\ldots,2m-1\}$ and set $B=2m+1$. Define $$C(a_0a_1\cdots)=\sum_{j\ge0}d_{a_j}B^{-j-1},\quad
+We use the positional-coding viewpoint of generalized shifts [7, Lemma 0], keeping the entire prefix intervals rather than only their coded subsets. Let $\mathcal A=\Sigma\times\mathcal G\times\{0,1\}$ be the complete alphabet of Lemma 2.1, and let $m=|\mathcal A|$. Give its symbols distinct odd digits $d_a\in\{1,3,\ldots,2m-1\}$ and set $B=2m+1$. Define $$C(a_0a_1\cdots)=\sum_{j\ge0}d_{a_j}B^{-j-1},\quad
  T_a(v)=\frac{d_a+v}{B},\quad I_a=T_a([0,1]).$$ A code lies in its first-symbol interval, and $T_a^{-1}$ removes that symbol. Distinct $I_a$ have gaps at least $1/B$. Distinct two-symbol intervals $T_a(I_b)$ have gaps at least $1/B^2$: if their first symbols differ they lie in separated first-symbol intervals; otherwise the common map $T_a$ scales a first-symbol gap by $1/B$. These assertions concern entire closed intervals, including their endpoints.
 
 If the current head is at $k$, put $L=C(s_{k-1}s_{k-2}\cdots)$ and $R=C(s_ks_{k+1}\cdots)$. For each allowed recorder instruction $(s,a)\mapsto(s',b,d)$, and each possible letter $l$ immediately to the left, use the source rectangle $I_l\times I_a$. On that rectangle the normalized update is $$\begin{equation}
@@ -245,15 +245,15 @@ Let $\mathcal S$ be the finite recorder control set and $N=|\mathcal S|$. Only $
 \end{equation}$$ For branch $i=(s,a,l)$, denote its source by $P_i=G_s(I_l\times I_a)$, and its target by $Q_i$, obtained by applying the appropriate row of (eq:b-radix-table) and then $G_{s'}$. Thus its physical map is $$F_i=G_{s'}\circ F_i^{\rm norm}\circ G_s^{-1},\qquad
  DF_i=\operatorname{diag}(\lambda_i,\lambda_i^{-1}),\qquad \lambda_i=B^{-d_i}.$$
 
-**Lemma 6** (Separate source and target gaps). *The finite families $(P_i)$ and $(Q_i)$ are separately pairwise positively separated, with gap at least $\kappa/B^2$ in some coordinate for every pair. Their side lengths are positive, rational, and at most $\kappa$. No source–target separation is asserted or needed.*
+**Lemma 4.1** (Separate source and target gaps). *The finite families $(P_i)$ and $(Q_i)$ are separately pairwise positively separated, with gap at least $\kappa/B^2$ in some coordinate for every pair. Their side lengths are positive, rational, and at most $\kappa$. No source–target separation is asserted or needed.*
 
 *Proof.* Different source controls lie in different state squares. Within one control, determinism permits at most one rule for a read letter $a$. Distinct branches therefore differ in $a$ or in $l$, giving the source gap $\kappa/B$.
 
-For targets, different destination controls again give the state-square gap. For one fixed destination control, Lemma 2 gives a single incoming displacement $d$. The same lemma says that a written complete letter $b$ determines the preceding control and read complete letter. Consequently two different branches entering that control must differ in $b$ or in $l$. For $d=+1$, the left image has the two-symbol prefix $(b,l)$; for $d=-1$, the right image has prefix $(l,b)$. The previous two-symbol estimate gives gap $\kappa/B^2$. For $d=0$, the two coordinates expose $l$ and $b$ separately, giving gap $\kappa/B$. The full target descriptions in (eq:b-radix-table) prove this for filled rectangles, not only for their tape-code subsets. The side-length claim follows directly from those descriptions. ◻
+For targets, different destination controls again give the state-square gap. For one fixed destination control, Lemma 2.1 gives a single incoming displacement $d$. The same lemma says that a written complete letter $b$ determines the preceding control and read complete letter. Consequently two different branches entering that control must differ in $b$ or in $l$. For $d=+1$, the left image has the two-symbol prefix $(b,l)$; for $d=-1$, the right image has prefix $(l,b)$. The previous two-symbol estimate gives gap $\kappa/B^2$. For $d=0$, the two coordinates expose $l$ and $b$ separately, giving gap $\kappa/B$. The full target descriptions in (eq:b-radix-table) prove this for filled rectangles, not only for their tape-code subsets. The side-length claim follows directly from those descriptions. ◻
 
-Take $h=\kappa/2$, $z_0=1/2$, and $K=[1/8,13/16]\times[3/8,7/16]$. Use planar charts $(1/32,31/32)$ in both coordinates and vertical chart $(1/8,7/8)$. Each has length strictly less than one. All source and target centers belong to $K$, and $K+[-2h,2h]^2$ lies strictly inside that chart. Theorem 4 therefore produces a period-one velocity $V_M$ acting exactly on all these rectangles and on positive neighborhoods of them. This construction uses only the finite recorder table and rational choices; it does not depend on which branches will be visited.
+Take $h=\kappa/2$, $z_0=1/2$, and $K=[1/8,13/16]\times[3/8,7/16]$. Use planar charts $(1/32,31/32)$ in both coordinates and vertical chart $(1/8,7/8)$. Each has length strictly less than one. All source and target centers belong to $K$, and $K+[-2h,2h]^2$ lies strictly inside that chart. Theorem 3.2 therefore produces a period-one velocity $V_M$ acting exactly on all these rectangles and on positive neighborhoods of them. This construction uses only the finite recorder table and rational choices; it does not depend on which branches will be visited.
 
-For every branch with nonterminal source and target, both first-coordinate centers are at most $1/4$. Corollary 5 then gives throughout its entire period $$\begin{equation}
+For every branch with nonterminal source and target, both first-coordinate centers are at most $1/4$. Corollary 3.3 then gives throughout its entire period $$\begin{equation}
 \label{eq:b-safe}
  x\le1/4+2h=1/4+\kappa\le9/32<1/2.
 \end{equation}$$ Every terminal code has $x\ge3/4$ and hence lies in $O$. The estimate (eq:b-safe) is deliberately applied only to branches whose two ends are nonterminal; the last transition into a terminal checkpoint may enter the detector. No identity rule is added at terminal controls. Such a rule could conflict with an incoming target and is unnecessary for a reachability assertion.
@@ -278,22 +278,22 @@ Now prescribe $$\begin{equation}
 
 ### Completion of the fluid and observation statements
 
-After loading, the particle is precisely the initial code at height $z_0$. At every initialized microstep before a terminal checkpoint it belongs to one and only one source rectangle: its control and the two first letters select that branch. Equations (eq:b-radix-table) and (eq:b-code), together with Theorem 4, send it to exactly the successor recorder code at height $z_0$. This proves the simulation by induction over all microsteps that are defined. The checkpoint induction in Lemma 2 verifies every guard between these checkpoints; arbitrary malformed nonterminal tapes are not asserted to have successors.
+After loading, the particle is precisely the initial code at height $z_0$. At every initialized microstep before a terminal checkpoint it belongs to one and only one source rectangle: its control and the two first letters select that branch. Equations (eq:b-radix-table) and (eq:b-code), together with Theorem 3.2, send it to exactly the successor recorder code at height $z_0$. This proves the simulation by induction over all microsteps that are defined. The checkpoint induction in Lemma 2.1 verifies every guard between these checkpoints; arbitrary malformed nonterminal tapes are not asserted to have successors.
 
-If the original machine never halts, Lemma 2 says that all recorder steps are defined. It also says that each original instruction finishes after the positive finite number $2(2+n-h_{n+1})+4$ of microsteps. In fact this is at least $6$, since $h_{n+1}\le n+1$. Thus the nonhalting run yields infinitely many periods; no accumulation of infinitely many periods in finite time occurs. All control states encountered are nonterminal, so (eq:b-safe) excludes $O$ at every intermediate time, while the loader is safe by construction.
+If the original machine never halts, Lemma 2.1 says that all recorder steps are defined. It also says that each original instruction finishes after the positive finite number $2(2+n-h_{n+1})+4$ of microsteps. In fact this is at least $6$, since $h_{n+1}\le n+1$. Thus the nonhalting run yields infinitely many periods; no accumulation of infinitely many periods in finite time occurs. All control states encountered are nonterminal, so (eq:b-safe) excludes $O$ at every intermediate time, while the loader is safe by construction.
 
 If the machine halts after finitely many original instructions, the finite sum of their finite microstep counts gives a finite period at which the particle reaches a terminal checkpoint, whose code belongs to $O$. If it was initially halted, the loader supplies the hit. A machine with no original instruction at a nonhalting pair is first normalized by the explicit stationary stop transition in Section 2; if its initial state is already halting, only the loader is needed for the hit. We impose no condition on later motion after a hit. This proves both directions of the event equivalence for all real times.
 
 Finally set $$\begin{equation}
 \label{eq:b-force}
  f_{M,w}=U_t-\nu\Delta U.
-\end{equation}$$ Since $(U\cdot\nabla)U=0$, substitution proves that $(U,0)$ solves (eq:NS). Differentiation and integration preserve the vanishing divergence and mean, so the force is solenoidal and mean zero. Its smoothness, periodicity after initialization, and mixed-derivative bounds follow from those of $U$. The energy comparison proved in Theorem 4 applies on every finite interval also across initialization: the reference gradient is bounded there and no time symmetry is required of a competitor. It gives uniqueness in the stated class. Compactness of the torus and the uniform bound for $U$ give the uniform energy bound and the global material flow.
+\end{equation}$$ Since $(U\cdot\nabla)U=0$, substitution proves that $(U,0)$ solves (eq:NS). Differentiation and integration preserve the vanishing divergence and mean, so the force is solenoidal and mean zero. Its smoothness, periodicity after initialization, and mixed-derivative bounds follow from those of $U$. The energy comparison proved in Theorem 3.2 applies on every finite interval also across initialization: the reference gradient is bounded there and no time symmetry is required of a competitor. It gives uniqueness in the stated class. Compactness of the torus and the uniform bound for $U$ give the uniform energy bound and the global material flow.
 
-All state placements, digits, rectangles, and initial rational codes are finite constructions. The effective cutoffs and pulses were proved in Theorem 4; the one-time loader uses the same profiles. An approximate time argument near the join may be handled by evaluating both smooth terms using their zero collars. Periodic evaluation uses a finite superset of nearby translates. Thus no exact equality test at a joining time is needed, and no part of the force evaluator follows the particular machine execution. This completes Theorem 1.
+All state placements, digits, rectangles, and initial rational codes are finite constructions. The effective cutoffs and pulses were proved in Theorem 3.2; the one-time loader uses the same profiles. An approximate time argument near the join may be handled by evaluating both smooth terms using their zero collars. Periodic evaluation uses a finite superset of nearby translates. Thus no exact equality test at a joining time is needed, and no part of the force evaluator follows the particular machine execution. This completes Theorem 1.1.
 
 The loader accounts for the time qualification in that theorem. Periodicity from time zero would require a repeated initialization rule or an input-dependent placement inside the periodic mechanism; it does not follow from adding a one-time loader. The present theorem asserts periodicity after initialization.
 
-**Corollary 7** (Undecidability of the fixed particle event). *No algorithm decides the event of Theorem 1 for every finite force prescription produced by its compiler.*
+**Corollary 4.2** (Undecidability of the fixed particle event). *No algorithm decides the event of Theorem 1.1 for every finite force prescription produced by its compiler.*
 
 *Proof.* Such an algorithm, composed with the terminating force compiler, would decide halting for arbitrary finite machine descriptions and inputs. It would also decide Turing’s symbol-printing problem [8, Section 8]: modify a machine to halt upon printing the specified symbol and to run forever otherwise, including when it stops without printing that symbol. Turing’s undecidability theorem excludes this algorithm. ◻
 
@@ -305,13 +305,13 @@ The complete initialized construction above uses neither of the changes in this 
 
 Some encodings use a marked work head at a checkpoint. This change has an exact description on all configurations, so it does not require a separate simulation argument.
 
-Let $T$ be the partial transition of Lemma 2. Define an involution $J$ on recorder configurations by toggling the mark under the head when the control is $S_q$, and making no change in any other control. The head position, control, work track, and history track remain fixed. Put $$\begin{equation}
+Let $T$ be the partial transition of Lemma 2.1. Define an involution $J$ on recorder configurations by toggling the mark under the head when the control is $S_q$, and making no change in any other control. The head position, control, work track, and history track remain fixed. Put $$\begin{equation}
 \label{eq:conjugacy}
  T_{\mathrm{per}}=J\circ T\circ J,
  \qquad \operatorname{dom}T_{\mathrm{per}}=J(\operatorname{dom}T).
 \end{equation}$$ Only the first and last rows of the table change. The first now reads mark one and writes mark zero before moving to $A_r$. The last preserves mark one while entering $S_q$. All five other rows, including their history guards, are unchanged.
 
-Because $J^2=\operatorname{id}$, the identity $T_{\mathrm{per}}^k=J T^k J$ holds wherever either corresponding iterate is defined. Initialize with the sole mark at the work head. The conjugacy then transfers the checkpoint invariant, the step count, and halting equivalence from Lemma 2. Its two incoming properties also hold directly: at $A_r$ the old mark is known to be one, and at $S_q$ the last row copies the marked symbol. Every other inverse is unchanged. This is an equality of partial maps, not just an equivalence of initialized runs.
+Because $J^2=\operatorname{id}$, the identity $T_{\mathrm{per}}^k=J T^k J$ holds wherever either corresponding iterate is defined. Initialize with the sole mark at the work head. The conjugacy then transfers the checkpoint invariant, the step count, and halting equivalence from Lemma 2.1. Its two incoming properties also hold directly: at $A_r$ the old mark is known to be one, and at $S_q$ the last row copies the marked symbol. Every other inverse is unchanged. This is an equality of partial maps, not just an equivalence of initialized runs.
 
 One may also adjoin a passive track with any finite alphabet. Extend every rule over every value of that track and preserve it at each write. The inverse above reconstructs the active tracks, while the written passive value reconstructs itself. Thus both incoming properties and the checkpoint proof persist. In particular, a passive track initially marked only at the origin retains an absolute reference position. This extension does not change any history guard or append rule.
 
@@ -323,9 +323,9 @@ One may also adjoin a passive track with any finite alphabet. Extend every rule 
  &(r+(\lambda^{-1}-1)s,r+s/\lambda),\\
  &(\lambda r,r+s/\lambda),\\
  &(\lambda r,s/\lambda).
-\end{align*}$$ The proof of Lemma 3 bounds each coordinate by $2h$; convexity handles partial shears. Replacing the four middle scaling fields accordingly preserves the rest of Theorem 4.
+\end{align*}$$ The proof of Lemma 3.1 bounds each coordinate by $2h$; convexity handles partial shears. Replacing the four middle scaling fields accordingly preserves the rest of Theorem 3.2.
 
-Alternatively, split $W_6$ into its two horizontal components and give them successive unit-integral pulses. This gives eight stages with one Cartesian component active at a time. The horizontal center now moves first in one coordinate and then in the other. Both segments stay in the rectangle $K$, so the coordinate bounds and the proof of Corollary 5 persist. Every field is still transverse, mean zero, and free of self-advection. This variant has the same endpoint map, although its translation path differs.
+Alternatively, split $W_6$ into its two horizontal components and give them successive unit-integral pulses. This gives eight stages with one Cartesian component active at a time. The horizontal center now moves first in one coordinate and then in the other. Both segments stay in the rectangle $K$, so the coordinate bounds and the proof of Corollary 3.3 persist. Every field is still transverse, mean zero, and free of self-advection. This variant has the same endpoint map, although its translation path differs.
 
 ## References
 

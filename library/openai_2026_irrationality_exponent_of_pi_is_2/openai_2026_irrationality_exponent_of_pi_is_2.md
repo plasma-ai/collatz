@@ -12,18 +12,18 @@ For an irrational real number $x$, its *irrationality exponent* (also called its
 0<\left|x-\frac pq\right|<q^{-\nu}
 \text{ for infinitely many coprime }p,q\in\mathbb Z,\ q\ge2\right\}.$$ The pigeonhole principle gives $\mu(x)\ge2$. An upper bound limits how frequently rational numbers can approximate $x$ exceptionally closely; irrationality alone supplies no finite upper bound. The expected value for the usual positive circle constant is $2$. Waldschmidt records the corresponding epsilon-dependent approximation conjecture in (Waldschmidt 2004, 265). Our main result proves it.
 
-**Theorem 1**. *The irrationality exponent of $\pi$ is $2$. More precisely, for every real $\nu>2$, there is an integer $Q(\nu)$ such that $$\left|\pi-\frac pq\right|\ge q^{-\nu}
+**Theorem 1.1**. *The irrationality exponent of $\pi$ is $2$. More precisely, for every real $\nu>2$, there is an integer $Q(\nu)$ such that $$\left|\pi-\frac pq\right|\ge q^{-\nu}
 \qquad(p\in\mathbb Z,\ q\in\mathbb Z,\ q\ge Q(\nu)).$$*
 
 The inequality applies to all integer numerators and denominators, whether or not the fraction is reduced. The threshold may depend on $\nu$, and the argument does not give it effectively. In particular, an exponent of $2$ is different from a uniform positive lower bound of the form $c/q^2$, or equivalently from bounded continued-fraction partial quotients.
 
 The related Flint–Hills problem, popularized by Pickover and discussed by Alekseyev (Alekseyev 2011), asks whether $$\sum_{n\ge1}\frac{1}{n^3\sin^2 n}$$ converges, with angles in radians. Integers very close to multiples of $\pi$ make individual denominators small. A rational-approximation bound controls how often such small values can occur, not just their individual size.
 
-**Corollary 2**. *The classical Flint–Hills series converges.*
+**Corollary 1.2**. *The classical Flint–Hills series converges.*
 
-Alekseyev showed that convergence requires $\mu(\pi)\le5/2$ (Alekseyev 2011, Corollary 4); Meiburg proved the sufficient strict condition $\mu(\pi)<5/2$ (Meiburg 2022, Theorem 2.5). Theorem 1 supplies this condition. Section 5 includes a short dyadic proof of the implication needed here. Neither cited criterion settles its equality boundary at $5/2$.
+Alekseyev showed that convergence requires $\mu(\pi)\le5/2$ (Alekseyev 2011, Corollary 4); Meiburg proved the sufficient strict condition $\mu(\pi)<5/2$ (Meiburg 2022, Theorem 2.5). Theorem 1.1 supplies this condition. Section 5 includes a short dyadic proof of the implication needed here. Neither cited criterion settles its equality boundary at $5/2$.
 
-More generally, for fixed real numbers $a,b>0$, consider the family $$\sum_{n=1}^{\infty}\frac{1}{n^a|\sin n|^b}.$$ Theorem 1 and the spacing argument in Section 5 show that, with angles in radians, this series converges if and only if $a>\max\{1,b\}$; see Corollary 12.
+More generally, for fixed real numbers $a,b>0$, consider the family $$\sum_{n=1}^{\infty}\frac{1}{n^a|\sin n|^b}.$$ Theorem 1.1 and the spacing argument in Section 5 show that, with angles in radians, this series converges if and only if $a>\max\{1,b\}$; see Corollary 5.2.
 
 ### Quantitative approximation and related work
 
@@ -39,7 +39,7 @@ The proof uses a multivariable interpolation theorem to construct a nonzero dete
 
 ##### Prescribing coefficients.
 
-A jet here means a finite packet of Taylor coefficients. Give the coordinates $Y,X_1,\ldots,X_m$ positive weights and retain polynomial monomials satisfying one weighted degree inequality. Their exponent vectors fill a simplex. At each point $(1,c_{j1},\ldots,c_{jm})$, expand after the substitution $$Y=1+t,\qquad X_i=c_{ji}+u_i+\log(1+t).$$ The variable $t$ follows the logarithmic curve; the variables $u_i$ are transverse displacements. Theorem 3 states that every packet below the prescribed weighted cutoff can be realized, at finitely many centers whose $X_i$-coordinates are pairwise distinct for each $i$, simultaneously. The weights of $X_1,\ldots,X_m$ are chosen successively before the center locations are known. The weights leave more polynomial coefficients than prescribed Taylor coefficients, but that dimension count alone does not prove full rank at these special centers.
+A jet here means a finite packet of Taylor coefficients. Give the coordinates $Y,X_1,\ldots,X_m$ positive weights and retain polynomial monomials satisfying one weighted degree inequality. Their exponent vectors fill a simplex. At each point $(1,c_{j1},\ldots,c_{jm})$, expand after the substitution $$Y=1+t,\qquad X_i=c_{ji}+u_i+\log(1+t).$$ The variable $t$ follows the logarithmic curve; the variables $u_i$ are transverse displacements. Theorem 2.1 states that every packet below the prescribed weighted cutoff can be realized, at finitely many centers whose $X_i$-coordinates are pairwise distinct for each $i$, simultaneously. The weights of $X_1,\ldots,X_m$ are chosen successively before the center locations are known. The weights leave more polynomial coefficients than prescribed Taylor coefficients, but that dimension count alone does not prove full rank at these special centers.
 
 The proof in Section 2 starts from a local multiplicity comparison between coordinate directions and commuting differential directions. Derivative persistence and separated scales restrict any algebraic obstruction; logarithmic residues then force coordinate constancy. This stage is related to the zero-estimate methods of Philippon (Philippon 1986) and the separated multidegrees in Farhi’s Roth lemma (Farhi 2006, sec. 5.2). The resulting curve inequality bounds total weighted contact at the centers by the weighted degree of the curve. It gives positivity on an ordinary blowup, and vanishing yields all the requested coefficients. The relation between curvewise positivity and asymptotic jet generation is familiar from Demailly’s work (Demailly 1992, sec. 6); the weighted, multiple-center statement on the possibly singular schemes used here is proved explicitly.
 
@@ -51,7 +51,7 @@ For the analytic bound, translate each row to the exact periods and expand in th
 
 ##### Why full simplices and separated choices matter.
 
-The polynomial degree of $Y$ and those of the $X_i$ share one budget. Both the interpolation volume and the arithmetic column cost therefore come from full simplices. Comparing the row count in dimension $m+1$ with the transverse-index count in dimension $m$ produces a collision saving that can grow with $m$, while the other errors decrease. Section 4 arranges this for each fixed $\nu>2$, then chooses approximation denominators meeting all the interpolation thresholds. Their independence from centers prevents a circular choice. Only after dimension, weights, and centers have been fixed does the polynomial degree tend to infinity. The final section proves Corollary 2 using a fixed exponent between $2$ and $5/2$, and establishes the exact convergence criterion in Corollary 12.
+The polynomial degree of $Y$ and those of the $X_i$ share one budget. Both the interpolation volume and the arithmetic column cost therefore come from full simplices. Comparing the row count in dimension $m+1$ with the transverse-index count in dimension $m$ produces a collision saving that can grow with $m$, while the other errors decrease. Section 4 arranges this for each fixed $\nu>2$, then chooses approximation denominators meeting all the interpolation thresholds. Their independence from centers prevents a circular choice. Only after dimension, weights, and centers have been fixed does the polynomial degree tend to infinity. The final section proves Corollary 1.2 using a fixed exponent between $2$ and $5/2$, and establishes the exact convergence criterion in Corollary 5.2.
 
 ##### Conventions and inputs.
 
@@ -63,7 +63,7 @@ We prove the interpolation statement used in the determinant argument. Its essen
 
 All multi-indices below have nonnegative integer entries. For a positive rational vector $W=(w_0,\ldots,w_m)$, the $W$-degree of the monomial $Y^hX_1^{\alpha_1}\cdots X_m^{\alpha_m}$ is $w_0h+\sum_iw_i\alpha_i$. Write $\mathcal P_W(H)$ for the complex vector space of polynomials of $W$-degree at most $H$. For a positive rational vector $V=(v_0,\ldots,v_m)$, let $\mathcal J_V(H)$ be the quotient of $\mathbb C[[t,u_1,\ldots,u_m]]$ by the ideal of series whose monomials all have $V$-weight at least $H$. Thus a vector in $\mathcal J_V(H)$ is a packet of coefficients indexed by $$v_0s+\sum_{i=1}^m v_i\beta_i<H.$$ The strict inequality in this definition will be used throughout.
 
-**Theorem 3** (Separated-weight interpolation). *Fix integers $m,K\ge1$ and positive rational numbers $w_0,v_0,\theta$ such that $0<\theta<1$ and $$\begin{equation}
+**Theorem 2.1** (Separated-weight interpolation). *Fix integers $m,K\ge1$ and positive rational numbers $w_0,v_0,\theta$ such that $0<\theta<1$ and $$\begin{equation}
 \label{geom:volume-hypotheses}
  K\theta^m<1,
  \qquad K\frac{w_0}{v_0}\theta^m<1.
@@ -83,7 +83,7 @@ We first establish a numerical inequality on algebraic curves, and then use it t
 
 A collection of vector fields is called a *normal basis* to a smooth subvariety at a point if its images form a basis of the ambient tangent space modulo the tangent space of the subvariety. For an irreducible subvariety, this terminology will refer to a general smooth point. There are only finitely many possible index sets in the applications below, so all their generic rank conditions can be checked on one common open subset.
 
-**Lemma 4** (Weighted transverse multiplicity). *Give the coordinates $x_1,\ldots,x_d$ positive rational degree weights $\rho_1,\ldots,\rho_d$. On an open subset of $\mathbb C^d$, let $D_1,\ldots,D_d$ be commuting analytic vector fields forming a frame, and assign them positive rational costs $\kappa_1,\ldots,\kappa_d$. Fix $\varepsilon>0$.*
+**Lemma 2.2** (Weighted transverse multiplicity). *Give the coordinates $x_1,\ldots,x_d$ positive rational degree weights $\rho_1,\ldots,\rho_d$. On an open subset of $\mathbb C^d$, let $D_1,\ldots,D_d$ be commuting analytic vector fields forming a frame, and assign them positive rational costs $\kappa_1,\ldots,\kappa_d$. Fix $\varepsilon>0$.*
 
 *Let $N>0$. Suppose that polynomials $f_1,\ldots,f_r$ have weighted degree at most $N$, that $Z$ is an irreducible component of their common zero set of codimension $k\ge1$, and that $$\begin{equation}
 \label{geom:persistent-derivatives}
@@ -148,7 +148,7 @@ Let $C$ be an irreducible algebraic curve whose generic point lies in the affine
  \right\}.
 \end{equation}$$ The logarithm here is its formal expansion at $Y=1$. All entries have positive order, possibly infinite, and their minimum is finite on a nonconstant curve.
 
-**Proposition 5** (Curve inequality). *With the weights chosen above, every such curve satisfies $$\begin{equation}
+**Proposition 2.3** (Curve inequality). *With the weights chosen above, every such curve satisfies $$\begin{equation}
 \label{geom:curve-bound}
  \deg_W C\ge(1+\sigma)\sum_{P\mapsto a_j}h_P,
 \end{equation}$$ where the sum includes all branches through the prescribed points.*
@@ -170,10 +170,10 @@ A polynomial of $W$-degree at most $N$ restricts to a rational function on the c
 
 We have converted excess contact into vanishing of many derivatives on $C$. We next find a component on which that vanishing persists, as in the derivative-ideal method of zero estimates (Philippon 1986, sec. 5), and compare all its normal bases. Put $\delta=\sigma N/L_0$. For $0\le r\le L_0$, let $V_r$ be the common zero set in $Y\ne0$ of the derivatives of cost at most $r\delta$. Let $C^\circ$ be the part of $C$ in this affine open set. The $V_r$ form a decreasing chain, and (geom:derivatives-on-curve) puts $C^\circ$ in $V_{L_0}$. Choose an irreducible component of $V_{L_0}$ containing $C^\circ$, and extend it backwards to nested irreducible components of the earlier $V_r$. Every selected component has dimension between $1$ and $m$: it contains a curve, and it lies in the proper zero set of $F_N$. Since there are $L_0+1=m+3$ levels, two adjacent selected components coincide. Denote this persistent component by $Z$, and write $k=\operatorname{codim}Z$.
 
-Take the derivatives of cost at most $r\delta$ as the equations of the earlier of these two levels. Any further derivative of cost less than $\delta$ vanishes along $Z$, because the fields commute and $Z$ is also a component at the next level. Lemma 4, with $\varepsilon=\sigma/L_0$, gives $$\begin{equation}
+Take the derivatives of cost at most $r\delta$ as the equations of the earlier of these two levels. Any further derivative of cost less than $\delta$ vanishes along $Z$, because the fields commute and $Z$ is also a component at the next level. Lemma 2.2, with $\varepsilon=\sigma/L_0$, gives $$\begin{equation}
 \label{geom:all-bases}
  \prod_{a\in A}w_a\le C_*\prod_{b\in B}v_b
-\end{equation}$$ for every coordinate normal basis $A$ and every frame normal basis $B$. The equations and $Z$ may vary with $N$; the uniformity proved in Lemma 4 is exactly what permits this use.
+\end{equation}$$ for every coordinate normal basis $A$ and every frame normal basis $B$. The equations and $Z$ may vary with $N$; the uniformity proved in Lemma 2.2 is exactly what permits this use.
 
 We show that $Y$ is constant on $Z$, working on the common smooth open subset where all the normal-basis conditions hold. Suppose first that some positive coordinate direction is nontangent to $Z$, and choose the largest such index $i$. Every larger positive index occurs in neither kind of normal basis, since $D_j=\partial_{X_j}$ for $j>0$. Some coordinate normal basis $A$ contains $i$. If a frame normal basis $B$ omitted $i$, the largest positive index where these sets differ would be $i$. Then (geom:separation) would contradict (geom:all-bases). Thus every frame normal basis contains $D_i$.
 
@@ -189,7 +189,7 @@ It remains to rule out a violating curve in that fiber. We work with $C^\circ$ i
 An ordinary partial derivative of cost at most $\sigma N$ still has order at least $(1+2\sigma)N$ at every center and degree at most $N$. The same zero–pole comparison on $C$ therefore gives $$\partial_X^\gamma G_N\big|_C=0
  \qquad\left(\sum_{i=1}^m v_i\gamma_i\le\sigma N\right).$$ If $m=1$, this is already impossible: a nonzero polynomial on the affine line cannot vanish on a curve. Suppose henceforth that $m\ge2$. For $0\le r\le L_0$, let $U_r$ be the common zero set in this fiber of the partial derivatives of $G_N$ of cost at most $r\delta$, with $\delta=\sigma N/L_0$ as before. The curve $C^\circ$ lies in $U_{L_0}$. Choose nested irreducible components containing $C^\circ$ backwards through this chain. Their dimensions lie between $1$ and $m-1$, since $G_N$ is nonzero, so two adjacent components coincide in a component $Z'$. Its codimension in the fiber satisfies $1\le k\le m-1$.
 
-For the equations at the earlier of these two levels, every further partial derivative of cost less than $\delta$ vanishes on $Z'$. Lemma 4, again with $\varepsilon=\sigma/L_0$, therefore gives (geom:all-bases) for $Z'$, with the same $C_*$ and with normal-basis index sets contained in $\{1,\ldots,m\}$.
+For the equations at the earlier of these two levels, every further partial derivative of cost less than $\delta$ vanishes on $Z'$. Lemma 2.2, again with $\varepsilon=\sigma/L_0$, therefore gives (geom:all-bases) for $Z'$, with the same $C_*$ and with normal-basis index sets contained in $\{1,\ldots,m\}$.
 
 Here the coordinate and frame bases are the same. They must have a unique index set: two different basis sets could be ordered so that the largest differing index belongs to $A$, contradicting (geom:separation). The codimension is positive, so this unique normal basis has some index $i$. The other coordinate directions fail to span the normal quotient; hence the tangent space is contained in $\ker dX_i$, and $X_i$ is constant on $Z'$. Coordinatewise distinctness shows that $Z'$ meets at most one prescribed point. Every prescribed point of $C$ belongs to $C^\circ\subseteq Z'$, so the same holds for $C$.
 
@@ -198,7 +198,7 @@ Let that point be $a_j$. Choose a coordinate $X_l$ nonconstant on $C$. The nonze
 
 ### From the curve inequality to all coefficient packets
 
-We complete the proof of Theorem 3. The argument uses ordinary projective schemes and the ordinary blow-up; smoothness or normality of the compactification will not be needed. Curve positivity and asymptotic jet generation are closely related in the Seshadri-constant approach of (Demailly 1992, sec. 6). Here we supply the passage for our weighted ideals at several points, including the eventual ordinary-power comparison required on a possibly singular scheme.
+We complete the proof of Theorem 2.1. The argument uses ordinary projective schemes and the ordinary blow-up; smoothness or normality of the compactification will not be needed. Curve positivity and asymptotic jet generation are closely related in the Seshadri-constant approach of (Demailly 1992, sec. 6). Here we supply the passage for our weighted ideals at several points, including the eventual ordinary-power comparison required on a possibly singular scheme.
 
 Choose an integer $R$ sufficiently large that $R/w_a$ and $R/v_a$ are positive integers for every index. Embed affine space by all monomials of $W$-degree at most $R$, including the constant monomial, and let $X$ be the projective closure of the image. Since these monomials include each coordinate, the chart of the constant monomial is precisely the original affine space. Let $L=\mathcal O_X(1)$, a very ample line bundle.
 
@@ -221,7 +221,7 @@ Write $A=p^*L$ in additive divisor notation. We claim that $$\begin{equation}
 \label{geom:nef-class}
  A-(1+\sigma)E\quad\text{is nef}.
 \end{equation}$$ For a noncontracted integral curve $\Gamma$ upstairs whose image meets the affine chart, the map to its image is birational, since $p$ is an isomorphism away from the finite center. On the complete normalizations, (geom:projective-degree) and (geom:ideal-valuation) give $$A\cdot\Gamma=R\deg_W p(\Gamma),\qquad
- E\cdot\Gamma=R\sum_{P\mapsto a_j}h_P.$$ Proposition 5 gives the desired nonnegative degree. A curve whose image misses the affine chart avoids the exceptional divisor. A contracted curve has $A$-degree zero and positive degree for $-E$ by relative ampleness. These cases account for every integral curve, proving (geom:nef-class).
+ E\cdot\Gamma=R\sum_{P\mapsto a_j}h_P.$$ Proposition 2.3 gives the desired nonnegative degree. A curve whose image misses the affine chart avoids the exceptional divisor. A contracted curve has $A$-degree zero and positive degree for $-E$ by relative ampleness. These cases account for every integral curve, proving (geom:nef-class).
 
 For sufficiently large $a>1$, the divisor $aA-E$ is ample. One can see this directly: choose $b$ so that $I\otimes L^b$ is globally generated. The Rees construction embeds $X'$ in a product $X\times\mathbb P^r$, with the second hyperplane bundle restricting to $bA-E$. Tensoring with the first very ample bundle makes $(b+1)A-E$ ample. Now the identity $$\begin{equation}
 \label{geom:ample-combination}
@@ -245,7 +245,7 @@ By the projection formula, Leray, and Serre vanishing for the ample line bundle 
  I^n\subseteq\{\text{local series of weight at least }nR\}.
 \end{equation}$$ Surjectivity modulo $I^n$ therefore implies surjectivity onto the smaller quotient consisting of the desired packets of weight less than $nR$. Equality in (geom:ideal-inclusion) is not needed.
 
-Finally, every section of $L^n$ for sufficiently large $n$ is supplied by a homogeneous degree-$n$ polynomial in the projective embedding coordinates. This follows from Serre vanishing applied to the homogeneous ideal sheaf of $X$ in its projective space. Such a polynomial restricts on the affine chart to one of $W$-degree at most $nR$. Taking $H=nR$ and undoing the filtered Taylor-polynomial coordinate change proves the surjectivity in (geom:jet-map), and completes the proof of Theorem 3.
+Finally, every section of $L^n$ for sufficiently large $n$ is supplied by a homogeneous degree-$n$ polynomial in the projective embedding coordinates. This follows from Serre vanishing applied to the homogeneous ideal sheaf of $X$ in its projective space. Such a polynomial restricts on the affine chart to one of $W$-degree at most $nR$. Taking $H=nR$ and undoing the filtered Taylor-polynomial coordinate change proves the surjectivity in (geom:jet-map), and completes the proof of Theorem 2.1.
 
 ## The arithmetic and analytic determinant estimates
 
@@ -259,12 +259,12 @@ Throughout this section all parameters except $H$ are fixed. Write $$w\alpha=\su
  \qquad r_i=\frac{2\mathrm ip_i}{q_i}
  \quad(1\le i\le m).
  \label{det:approximations}
-\end{equation}$$ Assume that $p_i\ne0$ and that $m,K,w_0,v_0,\theta,w_1,\ldots,w_m$ satisfy the hypotheses of Theorem 3, with centers $c_{ji}=jr_i$, $0\le j<K$. In particular $w_i$ is a positive integer for $i>0$, while $w_0$ and $v_0$ are positive rational numbers. Fix $F_0>2/\theta$, and put $$\begin{equation}
+\end{equation}$$ Assume that $p_i\ne0$ and that $m,K,w_0,v_0,\theta,w_1,\ldots,w_m$ satisfy the hypotheses of Theorem 2.1, with centers $c_{ji}=jr_i$, $0\le j<K$. In particular $w_i$ is a positive integer for $i>0$, while $w_0$ and $v_0$ are positive rational numbers. Fix $F_0>2/\theta$, and put $$\begin{equation}
  T_i=\left\lceil\frac{F_0w_i}{v_0}\right\rceil,
  \qquad
  G_i(t)=\sum_{1\le k<T_i}\frac{(-1)^{k+1}t^k}{k}.
  \label{det:truncations}
-\end{equation}$$ Empty sums are zero. The first omitted term has weight $v_0T_i\ge F_0w_i>w_i/\theta$. Consequently the substitution $u_i\mapsto u_i+G_i(t)-\log(1+t)$ is an invertible substitution preserving the weighted filtration. It induces an invertible map on every finite space of coefficients of weight less than $H$. Thus replacing the logarithms in Theorem 3 by these $G_i$ preserves surjectivity.
+\end{equation}$$ Empty sums are zero. The first omitted term has weight $v_0T_i\ge F_0w_i>w_i/\theta$. Consequently the substitution $u_i\mapsto u_i+G_i(t)-\log(1+t)$ is an invertible substitution preserving the weighted filtration. It induces an invertible map on every finite space of coefficients of weight less than $H$. Thus replacing the logarithms in Theorem 2.1 by these $G_i$ preserves surjectivity.
 
 ### A full-row-rank minor and its arithmetic size
 
@@ -275,7 +275,7 @@ Use the monomials $$P(Y,X)=Y^hX^\alpha,
  \qquad v_0s+\frac{w\beta}{\theta}<H$$ as rows. The matrix entry is the coefficient of $t^su^\beta$ in $$\begin{equation}
  P\bigl(1+t,jr_1+G_1(t)+u_1,\ldots,jr_m+G_m(t)+u_m\bigr).
  \label{det:matrix}
-\end{equation}$$ For all sufficiently large, sufficiently divisible $H$, choose a square minor $\Delta_H\ne0$ using every row, as permitted by Theorem 3. Denote its size by $M=M_H$, and set $$\begin{equation}
+\end{equation}$$ For all sufficiently large, sufficiently divisible $H$, choose a square minor $\Delta_H\ne0$ using every row, as permitted by Theorem 2.1. Denote its size by $M=M_H$, and set $$\begin{equation}
  \bar b=\bar b_H=\frac{1}{MH}\sum_{\rho=(j,s,\beta)}w\beta.
  \label{det:bbar}
 \end{equation}$$ The elementary lattice count for a simplex gives $$\begin{equation}
@@ -285,7 +285,7 @@ Use the monomials $$P(Y,X)=Y^hX^\alpha,
  \label{det:row-count}
 \end{equation}$$ Indeed, after scaling by $H$, the lattice boxes of side lengths $H^{-1}$ are Riemann sums for the fixed simplex. Its volume is $\theta^m/((m+1)!v_0\prod_iw_i)$; its boundary has volume zero, so the strict inequality in the row definition does not affect the leading term. We always let $H$ tend to infinity only after all the weights and centers have been fixed.
 
-**Lemma 6** (Arithmetic lower bound). *Let $\Lambda=4\log2$, and define $$\begin{equation}
+**Lemma 3.1** (Arithmetic lower bound). *Let $\Lambda=4\log2$, and define $$\begin{equation}
  E_{\rm ar}
  =\frac{\Lambda F_0m}{v_0}
   +\Lambda\sum_{i=1}^m\frac1{w_i}+\frac{\theta}{w_*}.
@@ -328,7 +328,7 @@ For every multi-index $a\in\mathbb Z_{\ge0}^m$ and every selected column $P$, de
  \label{det:test-monomials}
 \end{equation}$$ In particular only indices $a$ with $wa\le H$ can contribute.
 
-**Lemma 7** (Exact row translation). *Every row $\rho=(j,s,\beta)$ of (det:matrix) is a sum of at most $$\begin{equation}
+**Lemma 3.2** (Exact row translation). *Every row $\rho=(j,s,\beta)$ of (det:matrix) is a sum of at most $$\begin{equation}
  Q_H=(\lfloor H\rfloor+1)^{2m}
           (\lfloor H/v_0\rfloor+1)
  \label{det:term-count}
@@ -373,7 +373,7 @@ The product of tails vanishes to order at least $\sum_i d_iT_i$. Consequently a 
 
 The Taylor expansion of interpolation determinants eliminates repeated degrees (Laurent 2000, Theorem 1). Our rows fall into different transverse-index groups, so this cancellation is used only inside a fixed group. The next bound is uniform over all row choices.
 
-**Lemma 8** (Collision estimate). *Choose one translated test row from each row expansion in Lemma 7, and remove its scalar factor. Let $T$ be the resulting square matrix, and let $n_a$ be the number of its rows with index $a$. With $$\begin{equation}
+**Lemma 3.3** (Collision estimate). *Choose one translated test row from each row expansion in Lemma 3.2, and remove its scalar factor. Let $T$ be the resulting square matrix, and let $n_a$ be the number of its rows with index $a$. With $$\begin{equation}
  c=\frac{\log2}{4},\qquad
  E_{\rm hol}=\frac{100K}{w_0}+\frac{\log2}{v_0}
              +\frac{\log(200K)}{w_*},
@@ -406,7 +406,7 @@ Put $$\begin{equation}
 
 Let $0<A<1$ set a cutoff $AH$ for transverse weights, and let $0<\eta<1$ be a fraction of rows. The main arithmetic cost is $1-\bar b$. In each term of the determinant expansion, if at least $\eta M$ rows have $wa\le AH$, they give a collision saving; otherwise the rows with $wa>AH$ supply approximation-error factors. We seek a saving larger than $1-\bar b+E_{\rm ar}+E_{\rm an}$, and choose $A$ and $\eta$ in Section 4.
 
-**Proposition 9** (Determinant comparison). *Let $0<A<1$ and $0<\eta<1$, and define $$\begin{equation}
+**Proposition 3.4** (Determinant comparison). *Let $0<A<1$ and $0<\eta<1$, and define $$\begin{equation}
  g=\nu\bigl(A(1-\eta)-\theta\bigr)-(1-\theta),
  \qquad
  L=\frac{\eta^2K\theta^m}{(m+1)v_0A^m}.
@@ -421,8 +421,8 @@ Let $0<A<1$ set a cutoff $AH$ for transverse weights, and let $0<\eta<1$ be a fr
 
 *Proof.* Let $$D_A(H)=\#\{a\in\mathbb Z_{\ge0}^m:wa\le AH\},
  \qquad L_H=\frac{\eta^2M}{H D_A(H)}.$$ The simplex count, now in dimension $m$, and (det:row-count) show that $$D_A(H)\sim\frac{(AH)^m}{m!\prod_iw_i},
- \qquad L_H\longrightarrow L.$$ Expand $\Delta_H$ by the row identities in Lemma 7. For a choice of terms with indices $a_\rho$, the product of their scalar factors has modulus at most $$\exp\left\{-\nu\sum_\rho wa_\rho
-             +\nu MH\bar b+MH E_{\rm tr}\right\}.$$ There are at most $Q_H^M$ term choices. Apply Lemma 8 to each one.
+ \qquad L_H\longrightarrow L.$$ Expand $\Delta_H$ by the row identities in Lemma 3.2. For a choice of terms with indices $a_\rho$, the product of their scalar factors has modulus at most $$\exp\left\{-\nu\sum_\rho wa_\rho
+             +\nu MH\bar b+MH E_{\rm tr}\right\}.$$ There are at most $Q_H^M$ term choices. Apply Lemma 3.3 to each one.
 
 Suppose first that at least $\eta M$ of its indices obey $wa\le AH$. There are at most $D_A(H)$ such indices, so Cauchy–Schwarz gives $$\sum_a n_a^2\ge\frac{(\eta M)^2}{D_A(H)}=MH L_H.$$ The scalar main exponent $-\nu\sum_\rho w(a_\rho-\beta_\rho)$ is nonpositive, because $a_\rho\ge\beta_\rho$. Discarding it leaves an upper bound $-cL_H+E_{\rm an}+\rho_H$ after division by $MH$.
 
@@ -437,13 +437,13 @@ In the other case, more than $(1-\eta)M$ indices have $wa>AH$. Hence $\sum_\rho 
 \end{equation}$$ All bounds here are uniform over the row-term choices.
 
 For the second alternative, the gap between the two main exponents is at least $g$, since $\bar b\le\theta$ gives $$\nu(A(1-\eta)-\bar b)-(1-\bar b)
- =\nu A(1-\eta)-1-(\nu-1)\bar b\ge g.$$ Under (det:contradiction-conditions), both quantities inside the maximum in (det:upper), after adding $E_{\rm an}+\varepsilon_H$, are strictly less than $-(1-\bar b)-E_{\rm ar}$ for all sufficiently large $H$. For the first quantity, use $L_H\to L$ and $1-\bar b\le1$; for the second, use the displayed uniform gap. This contradicts Lemma 6. ◻
+ =\nu A(1-\eta)-1-(\nu-1)\bar b\ge g.$$ Under (det:contradiction-conditions), both quantities inside the maximum in (det:upper), after adding $E_{\rm an}+\varepsilon_H$, are strictly less than $-(1-\bar b)-E_{\rm ar}$ for all sufficiently large $H$. For the first quantity, use $L_H\to L$ and $1-\bar b\le1$; for the second, use the displayed uniform gap. This contradicts Lemma 3.1. ◻
 
-## Choice of parameters and proof of Theorem 1
+## Choice of parameters and proof of Theorem 1.1
 
 We now combine the interpolation theorem and the determinant estimates. The order of choices is essential: the dimension is fixed before the approximation scales, and all these data are fixed before the polynomial degree tends to infinity.
 
-**Lemma 10**. *For every real $\nu>2$, there are positive rational numbers $\theta,A,B,C$ such that $$\begin{equation}
+**Lemma 4.1**. *For every real $\nu>2$, there are positive rational numbers $\theta,A,B,C$ such that $$\begin{equation}
 \label{par:inequalities}
 0<\theta<A<B<1,\qquad
 \nu(A-\theta)>1-\theta,\qquad
@@ -458,10 +458,10 @@ g:=\nu\bigl(A(1-\eta)-\theta\bigr)-(1-\theta)>0.
 
 The two inequalities used in this construction have different roles. The inequality $\nu(A-\theta)>1-\theta$ supplies the approximation-error gap. The inequality $A^2<\theta$ permits $A/\theta<C<1/A$, and hence a choice of $B$ for which $CB<1$, $C\theta/B>1$, and $B/A>1$. With the full-simplex counts of Section 3, these three ratios make the dimension-dependent errors tend to zero while the collision saving tends to infinity. We now choose one finite dimension realizing both requirements; it will remain fixed throughout the degree limit.
 
-*Proof of Theorem 1.* Fix $\nu>2$. Suppose for a contradiction that there are arbitrarily large positive integers $q$ for which some $p\in\mathbb Z$ satisfies $$\begin{equation}
+*Proof of Theorem 1.1.* Fix $\nu>2$. Suppose for a contradiction that there are arbitrarily large positive integers $q$ for which some $p\in\mathbb Z$ satisfies $$\begin{equation}
 \label{par:good}
 \left|\pi-\frac pq\right|\le q^{-\nu}.
-\end{equation}$$ Fix $\theta,A,B,C,\eta,g$ from Lemma 10, and put $\varepsilon_0=\min(g/2,1/2)$. First choose $F_0>2/\theta$ so large that $\nu/F_0<\varepsilon_0/3$.
+\end{equation}$$ Fix $\theta,A,B,C,\eta,g$ from Lemma 4.1, and put $\varepsilon_0=\min(g/2,1/2)$. First choose $F_0>2/\theta$ so large that $\nu/F_0<\varepsilon_0/3$.
 
 For an integer $m$, set $$\begin{equation}
 \label{par:dimension}
@@ -478,7 +478,7 @@ K\frac{w_0}{v_0}\theta^m=\frac12.
 v_0\sim2\left(\frac{C\theta}{B}\right)^m\longrightarrow\infty,
 \qquad
 \frac{m}{v_0}\longrightarrow0.
-\end{equation}$$ With the notation of Proposition 9, these choices give $$\begin{equation}
+\end{equation}$$ With the notation of Proposition 3.4, these choices give $$\begin{equation}
 \label{par:collision-growth}
 L=\frac{\eta^2K\theta^m}{(m+1)v_0A^m}
  =\frac{\eta^2(B/A)^m}{2(m+1)}\longrightarrow\infty.
@@ -489,7 +489,7 @@ L=\frac{\eta^2K\theta^m}{(m+1)v_0A^m}
 \qquad cL>2.
 \end{equation}$$ Fix this $m$, and hence $K,w_0,v_0$.
 
-The remaining constants are now fixed. Choose approximations $p_i/q_i$ satisfying (par:good), with $w_i=\lceil\log q_i\rceil$, successively sufficiently large for Theorem 3 and, in addition, for $$\begin{equation}
+The remaining constants are now fixed. Choose approximations $p_i/q_i$ satisfying (par:good), with $w_i=\lceil\log q_i\rceil$, successively sufficiently large for Theorem 2.1 and, in addition, for $$\begin{equation}
 \label{par:weight-margin}
 \Lambda\sum_{i=1}^m\frac1{w_i}
 +\frac{\theta+\log4+\log(2K)+\nu+\log(200K)}{w_*}
@@ -503,7 +503,7 @@ E_{\rm ar}+E_{\rm an}
  +\frac{\Lambda F_0m+2\log2}{v_0}+\frac{100K}{w_0}\\
 &\quad +\Lambda\sum_i\frac1{w_i}
  +\frac{\theta+\log4+\log(2K)+\nu+\log(200K)}{w_*}.
-\end{aligned}$$ Our three choices make this less than $\varepsilon_0$. In particular it is less than $g$, while $cL>2>1+E_{\rm ar}+E_{\rm an}$. All hypotheses of Proposition 9 now hold, a contradiction. The degree $H$ in that Proposition tends to infinity only after the dimension, weights, and centers just chosen are fixed.
+\end{aligned}$$ Our three choices make this less than $\varepsilon_0$. In particular it is less than $g$, while $cL>2>1+E_{\rm ar}+E_{\rm an}$. All hypotheses of Proposition 3.4 now hold, a contradiction. The degree $H$ in that Proposition tends to infinity only after the dimension, weights, and centers just chosen are fixed.
 
 We have excluded (par:good) for arbitrarily large $q$, for each fixed $\nu>2$. This gives the required eventual lower bound, in fact with a strict inequality. The contradiction allowed unreduced fractions and zero error. If $\pi$ were rational, exact representations with arbitrarily large denominators would contradict it; hence $\pi$ is irrational.
 
@@ -511,9 +511,9 @@ Finally divide the unit interval into $N$ equal parts and apply pigeonhole to $0
 
 ## Flint–Hills series and its generalization
 
-We first prove Corollary 2. Alekseyev showed that convergence of the classical Flint–Hills series requires $\mu(\pi)\le5/2$ (Alekseyev 2011, Corollary 4); Meiburg proved that $\mu(\pi)<5/2$ is sufficient (Meiburg 2022, Theorem 2.5). We include the short spacing argument needed for the consequence of Theorem 1. Write $\|x\|=\min_{p\in\mathbb Z}|x-p|$ for distance to the nearest integer.
+We first prove Corollary 1.2. Alekseyev showed that convergence of the classical Flint–Hills series requires $\mu(\pi)\le5/2$ (Alekseyev 2011, Corollary 4); Meiburg proved that $\mu(\pi)<5/2$ is sufficient (Meiburg 2022, Theorem 2.5). We include the short spacing argument needed for the consequence of Theorem 1.1. Write $\|x\|=\min_{p\in\mathbb Z}|x-p|$ for distance to the nearest integer.
 
-**Lemma 11** (Dyadic spacing estimate). *Let $\alpha>0$ be irrational. Suppose that, for some $c>0$ and $1<\nu<5/2$, $$\|q\alpha\|\ge c q^{1-\nu}\qquad(q\in\mathbb Z,\ q\ge1).$$ Then $$\sum_{q=1}^{\infty}\frac{1}{q^3\|q\alpha\|^2}<\infty.$$*
+**Lemma 5.1** (Dyadic spacing estimate). *Let $\alpha>0$ be irrational. Suppose that, for some $c>0$ and $1<\nu<5/2$, $$\|q\alpha\|\ge c q^{1-\nu}\qquad(q\in\mathbb Z,\ q\ge1).$$ Then $$\sum_{q=1}^{\infty}\frac{1}{q^3\|q\alpha\|^2}<\infty.$$*
 
 *Proof.* Fix a positive integer $K$, and put $d=c(2K)^{1-\nu}$. For $K\le q<2K$, the points $q\alpha$ on the circle $\mathbb R/\mathbb Z$ have distance at least $d$ from zero. Two distinct such points also have circle distance at least $d$: apply the hypothesis to their nonzero integer difference, whose absolute value is less than $2K$, and use $1-\nu<0$.
 
@@ -521,8 +521,8 @@ On either half-circle starting at zero, arrange the distances in increasing orde
  \le \frac{2}{K^3d^2}\sum_{j=1}^{\infty}\frac{1}{j^2}
  =O\bigl(K^{2\nu-5}\bigr).$$ The implied constant depends only on $c$ and $\nu$. Since $2\nu-5<0$, summing over $K=1,2,4,\ldots$ proves the assertion. ◻
 
-*Proof of Corollary 2.* Fix a real number $\nu$ with $2<\nu<5/2$, and choose a positive integer $Q$ as in Theorem 1. Taking a nearest integer numerator in that theorem gives $$\|q\pi\|\ge q^{1-\nu}\qquad(q\ge Q).$$ The same theorem has established irrationality of $\pi$. Hence $$c=\min\left(\{1\}\cup
-       \left\{q^{\nu-1}\|q\pi\|:q\in\mathbb Z,\ 1\le q<Q\right\}\right)>0.$$ It follows that $\|q\pi\|\ge c q^{1-\nu}$ for every positive integer $q$, including the finitely many exceptions below $Q$. Lemma 11 therefore gives $$\begin{equation}
+*Proof of Corollary 1.2.* Fix a real number $\nu$ with $2<\nu<5/2$, and choose a positive integer $Q$ as in Theorem 1.1. Taking a nearest integer numerator in that theorem gives $$\|q\pi\|\ge q^{1-\nu}\qquad(q\ge Q).$$ The same theorem has established irrationality of $\pi$. Hence $$c=\min\left(\{1\}\cup
+       \left\{q^{\nu-1}\|q\pi\|:q\in\mathbb Z,\ 1\le q<Q\right\}\right)>0.$$ It follows that $\|q\pi\|\ge c q^{1-\nu}$ for every positive integer $q$, including the finitely many exceptions below $Q$. Lemma 5.1 therefore gives $$\begin{equation}
 \label{series:distance-sum}
  \sum_{q=1}^{\infty}\frac{1}{q^3\|q\pi\|^2}<\infty.
 \end{equation}$$
@@ -533,9 +533,9 @@ For each positive integer $n$, choose a nearest nonnegative integer $q$ to $n/\p
 
 The same spacing argument gives the convergence criterion for the two-parameter family.
 
-**Corollary 12** (Generalized Flint–Hills series). *For fixed real numbers $a,b>0$, the series $$\sum_{n=1}^{\infty}\frac{1}{n^a|\sin n|^b}$$ with angles in radians converges if and only if $a>\max\{1,b\}$.*
+**Corollary 5.2** (Generalized Flint–Hills series). *For fixed real numbers $a,b>0$, the series $$\sum_{n=1}^{\infty}\frac{1}{n^a|\sin n|^b}$$ with angles in radians converges if and only if $a>\max\{1,b\}$.*
 
-*Proof.* Suppose first that $a>\max\{1,b\}$, and choose $\varepsilon>0$ so that $a>\max\{1,b\}+b\varepsilon$. Theorem 1, with the finitely many exceptional denominators absorbed into a positive constant as above, gives $\|q\pi\|\ge c_\varepsilon q^{-1-\varepsilon}$ for all $q\ge1$. For an integer $K\ge1$, put $d=c_\varepsilon(2K)^{-1-\varepsilon}$. As in the proof of Lemma 11, the points $q\pi$ on $\mathbb R/\mathbb Z$ with $K\le q<2K$ are mutually $d$-separated and at least $d$ from zero. There are at most $K$ points, so the half-circle ordering gives $$\sum_{K\le q<2K}\frac{1}{q^a\|q\pi\|^b}
+*Proof.* Suppose first that $a>\max\{1,b\}$, and choose $\varepsilon>0$ so that $a>\max\{1,b\}+b\varepsilon$. Theorem 1.1, with the finitely many exceptional denominators absorbed into a positive constant as above, gives $\|q\pi\|\ge c_\varepsilon q^{-1-\varepsilon}$ for all $q\ge1$. For an integer $K\ge1$, put $d=c_\varepsilon(2K)^{-1-\varepsilon}$. As in the proof of Lemma 5.1, the points $q\pi$ on $\mathbb R/\mathbb Z$ with $K\le q<2K$ are mutually $d$-separated and at least $d$ from zero. There are at most $K$ points, so the half-circle ordering gives $$\sum_{K\le q<2K}\frac{1}{q^a\|q\pi\|^b}
  \le 2K^{-a}d^{-b}\sum_{j=1}^{K}j^{-b}
  \ll_{a,b,\varepsilon}
  \begin{cases}

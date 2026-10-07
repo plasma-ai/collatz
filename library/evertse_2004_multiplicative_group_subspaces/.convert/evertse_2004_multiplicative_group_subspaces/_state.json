@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:21.942921Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:36.450386Z",
+  "run": "2026-10-07T19:45:36.277864Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "64f6df714943826602dc6719caa2fc2678489cc390a4d61a5bf51eb11086f44c",
@@ -13,18 +13,18 @@
   "source": {
     "name": "evertse_2004_multiplicative_group_subspaces.pdf",
     "size": 172344,
-    "mtime_ns": 1790582607272130183,
+    "mtime_ns": 1791400309189389417,
     "pages": 12,
     "sha256": "faff4f8864c9a045a5abb3048818c6d282276564e5430f2fb62c703de061b827",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "7abade17f5f10a1ac60e85ba14bb062056d4550a3baba2dd7d58a6e639a61f68",
+      "stamp": "729803df736e737e9e41b1c6370ea02c0aa231ba423377c414cf21684585dd58",
       "sha256": "5d421a732e2a23a6c62874048aec725a35f72e3e1fbefc6284c92c4ee77ce061"
     },
     "tex": {
-      "stamp": "b24c6a1982678ff0007f559dd656b3e5648961dca0589bdf982d499018b7cb70",
+      "stamp": "cdde8df9f9c799f0e1b142325bc5a3f542b58046e337fbfc342579b9aaea3caf",
       "sha256": "b05cdae9bfc299cbfb467adfd0d19cfffd66f41f23c825cc181cb9c0c4f65506"
     }
   },
@@ -91,15 +91,15 @@
       "tokens": 3692
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:55:16.356189Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:36.450386Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.14,
+      "seconds": 0.146,
       "pages": null,
       "chars": 23711,
       "sha256": "ce0bb3f76ac6c50bcae8a190f87f47e5f0abb345d4aa80eac54e0a7f060bd861",
       "notes": null,
-      "similarity": 0.7878024898587215,
+      "similarity": null,
       "tokens": 3916
     },
     "pymupdf": {

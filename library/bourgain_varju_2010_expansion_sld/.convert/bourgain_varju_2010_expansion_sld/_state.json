@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:20.024354Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:32.782727Z",
+  "run": "2026-10-07T19:45:32.476066Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "79de7367245da0f8a223ba48e66f7413dc1b84c261b500cc5068daa2b18f9cf6",
@@ -13,18 +13,18 @@
   "source": {
     "name": "bourgain_varju_2010_expansion_sld.pdf",
     "size": 210796,
-    "mtime_ns": 1790582607078596805,
+    "mtime_ns": 1791400308862477157,
     "pages": 19,
     "sha256": "4cca2184078d800609defec5ed4dcc5be736180d9a7c02924690d98babdd0356",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "18f26e47c3da2316fa5e90bc3251e4e1f836579e848c20362b827f28da634279",
+      "stamp": "575ae2cde937529341bf44d96630dda9859ecd1eaba61b94fe08bb19e9f0e49c",
       "sha256": "f7b51a6cd625c85c2c7a92e35bfa1f0060d44caec2241a5025b97290ac197695"
     },
     "tex": {
-      "stamp": "5d8bf1c5e0cc50b4df60cbc15acf511cb81fccca6e71eaab34feceb6a49216f5",
+      "stamp": "db964faa4a005f1c61ddc572823f47e74a9cc0d3a7c4cd3170cfc89bd00de3ad",
       "sha256": "22541add8877cb72d393161d2ab750f362a461b32a1eb8c57ae42dd379e1ec45"
     }
   },
@@ -91,16 +91,16 @@
       "tokens": 6336
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:38:04.570059Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:32.782727Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.198,
+      "seconds": 0.281,
       "pages": null,
-      "chars": 41948,
-      "sha256": "5c680c8db47c43b80c7e2e60feaca9375100aaa67609789b93781d893acdf8c5",
+      "chars": 41945,
+      "sha256": "ed2ea09d92154947f228b0dbd2f99d2f308402fa8e6637a4174125d9d96a3a7c",
       "notes": null,
-      "similarity": 0.8767257576995343,
-      "tokens": 6169
+      "similarity": null,
+      "tokens": 6166
     },
     "pymupdf": {
       "timestamp": "2026-09-23T10:38:08.548949Z",

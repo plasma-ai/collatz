@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:20.785071Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:35.211539Z",
+  "run": "2026-10-07T19:45:34.758272Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "f253c507d35f56019d73a3a263d139e65b303825c755639679eef376bb891e1b",
@@ -13,18 +13,18 @@
   "source": {
     "name": "damanik_lenz_2004_uniform_ergodic_theorem.pdf",
     "size": 453541,
-    "mtime_ns": 1790582607199314481,
+    "mtime_ns": 1791400309030936544,
     "pages": 38,
     "sha256": "907a44664859a8cd96ba23d6eb037066cea2e84bafb0720c3060fd66ccde3289",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "63057d10c8f02c795618607b7e30b5a12aeb7d0566bfdf2da9d94b2bb58c0fa6",
+      "stamp": "8095c40d0bfe2b95e10e3d887844a366cc6afb93375a5427b493d00fd7e18621",
       "sha256": "49e62dfbdfd662e341dbf94db94645d1b3363c2490313b4d70f14370fb7deecb"
     },
     "tex": {
-      "stamp": "4456ed5ae96400912f431981d6187a01249fb36d516901fd58042e123342bb56",
+      "stamp": "ceb6d2e8b8bb59c3c01daabd3a93773dcc370ab1124b379711488ea78d720ec6",
       "sha256": "eac69f45f48a958b6704c3a257af4d7315a37dc535ba80cd89bd3002b0e431a0"
     }
   },
@@ -91,15 +91,15 @@
       "tokens": 14504
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:48:56.071210Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:35.211539Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.389,
+      "seconds": 0.425,
       "pages": null,
-      "chars": 100553,
-      "sha256": "568f76545dd8d22c78d3d3ce0af36de2ff779d9f6917b2f0ba72c0f7790aeeeb",
+      "chars": 100612,
+      "sha256": "e26c9ef33aab59961a7a004ea633db727f5d38ddb4438e6d9d0a4213aa81eed5",
       "notes": null,
-      "similarity": 0.7560507107184018,
+      "similarity": null,
       "tokens": 17987
     },
     "pymupdf": {

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:19.943734Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:31.856113Z",
+  "run": "2026-10-07T19:45:31.814757Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "c508298e875fc2339bd22608762825f736dcd4a10f853fb188275c30162b1e4a",
@@ -13,18 +13,18 @@
   "source": {
     "name": "bleak_salazar_diaz_2013_free_products_thompson_v.pdf",
     "size": 316888,
-    "mtime_ns": 1790582607060345368,
+    "mtime_ns": 1791400308829931781,
     "pages": 23,
     "sha256": "949433a168580a299d46783f6a543f6f1e86879f8c337c0e2643860b71ba2116",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "67191e9cad3f4dd9a0c2884637b6ad96403ceb53ae2eee38047e0e4c797488a5",
+      "stamp": "aa0b7601dcf0ab1cb3197a579c0c5bf1a8b2fd1e356a49c6e9ed7231c933dbae",
       "sha256": "c2d1923469819bde435e82ac7a578656e87c233f6967ba3abf772309843c4972"
     },
     "tex": {
-      "stamp": "f62f239f7b8ea34be2bd9484a804e928e78c0ae7776bb54ccdd657d3a0950d86",
+      "stamp": "ae42b672b5d74d8ce62a78e258c0df72bee7b0bf793b2180f5fef5a94355b49e",
       "sha256": "63f0c3f510ef8f4369a33ac29428e63fe8a39fd5cb55e71c6dc9951b8f104e75"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 12028
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:39:22.867193Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:31.856113Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "error",
-      "seconds": 0.004,
+      "seconds": 0.005,
       "pages": null,
       "chars": null,
       "sha256": null,

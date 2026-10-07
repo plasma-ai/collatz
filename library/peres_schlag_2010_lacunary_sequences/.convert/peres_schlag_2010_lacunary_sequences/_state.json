@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:23.950179Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:51.801153Z",
+  "run": "2026-10-07T19:45:51.655025Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "135316d6ff651bbe44f3a6a3cc63ddbbe368ae04535eb53a6f8452537d10a8ca",
@@ -13,18 +13,18 @@
   "source": {
     "name": "peres_schlag_2010_lacunary_sequences.pdf",
     "size": 159080,
-    "mtime_ns": 1790582607585485726,
+    "mtime_ns": 1791400309796116208,
     "pages": 9,
     "sha256": "f0c0870c3c678bb3362b50f2895ac92b3fab5872354561c7786dcec9fdb8f6fc",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "fb14a9357155c8c9e4592bdce287ecc9500d2ef1a558bb961d2a183131159cee",
+      "stamp": "12edf03eebbd544a5b15f9d08647c6eb998f9f93b791e6942c3357086637b80b",
       "sha256": "6a0395b6b69d7e16db7c120b36fe3f73f9fb01865651ecdd2354080d5fc8ba98"
     },
     "tex": {
-      "stamp": "99870c86868689f7a8b84c0e332e7008536fa453603a04c5345485323c3e5b8e",
+      "stamp": "aa3ff0234fc110b0b439075342a97ff052a0b9998c01fd8dc774e1ec295e609e",
       "sha256": "1fef25c2b666279eee67f32ccc3aa6db32d4e9363c85825f3ac2f0d570c05097"
     }
   },
@@ -91,15 +91,15 @@
       "tokens": 2351
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:55:56.611490Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:51.801153Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.134,
+      "seconds": 0.12,
       "pages": null,
-      "chars": 16444,
-      "sha256": "9797b7c776657604a14d73f5de8605f9550d86f3e2d1f7cad3249c8466269623",
+      "chars": 16466,
+      "sha256": "95db4dcc12ca96c7eeb81b92a48f98e8ed44477690a83953d90f8e184d03db50",
       "notes": null,
-      "similarity": 0.7706953642384106,
+      "similarity": null,
       "tokens": 2625
     },
     "pymupdf": {

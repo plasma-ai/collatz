@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:24.113567Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:52.797494Z",
+  "run": "2026-10-07T19:45:52.558824Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "4f53193e30f4a39e273c93535da48e60ad57e72a9dea42b4c728974715e5ff01",
@@ -13,18 +13,18 @@
   "source": {
     "name": "rozier_2023_abc.pdf",
     "size": 637508,
-    "mtime_ns": 1790582607613568743,
+    "mtime_ns": 1791400309847029608,
     "pages": 17,
     "sha256": "2fc40fbb1cc86d092d97fe8087a3564d0897f1f66ca72e6ea1aef6ba135aaca2",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "2f092dcc06a775d09bcd8d85c0829a0f27bd952717f7c4c5cfee9d1a6a755486",
+      "stamp": "ec7c853da1e4d4044f787a41b983d51d8e55983cc3cccfb3b4318f4fdcd4ea0d",
       "sha256": "385c8217830fe6942f18b38bc73a8da1cd92d731233f2144322828f75db7d22c"
     },
     "tex": {
-      "stamp": "e5b5f5af4d533aff222596e030271314bb6fcebcd79a8a2d3d382b7603444f62",
+      "stamp": "0653da8b1e9f3d080b22f259449358f3ece6619115ad231a504b7b7b87be456c",
       "sha256": "fac6f5382b1158c7877bd9583869603e8ede399590dc35abef711ee31b223aa6"
     }
   },
@@ -91,13 +91,13 @@
       "tokens": 5528
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:56:00.539930Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:52.797494Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.188,
+      "seconds": 0.21,
       "pages": null,
-      "chars": 32608,
-      "sha256": "097e4754f3e08f0cddbb60fb1208d190cd2e696448ce4cb300fdff9e634de4d2",
+      "chars": 32652,
+      "sha256": "364f2e1333a249bcb8e6c4a7a02d90070d7cebaa1b8dab011bcb9995618976bb",
       "notes": null,
       "similarity": null,
       "tokens": 6406

@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-06T23:54:32.830207Z",
-  "run": "2026-10-06T23:54:32.140021Z",
+  "timestamp": "2026-10-07T19:45:44.086743Z",
+  "run": "2026-10-07T19:45:43.667480Z",
   "mdconvert": "0.0.0",
   "seed": "pandoc-tex",
-  "seed_sha256": "3c173be08cfea75603e2f4db3c928629fb667fbaba352065260250c84b95a9b4",
+  "seed_sha256": "af995c6e621b7c380c4c568b21420aef79c335cc61ffaa788e170062c3947640",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -13,14 +13,14 @@
   "source": {
     "name": "openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions.pdf",
     "size": 566872,
-    "mtime_ns": 1791325736827485044,
+    "mtime_ns": 1791400309706924675,
     "pages": 36,
     "sha256": "d7c67b840e4422308a315ddebfa30f7eaddf8dde07affa3954afa84ac63034a2",
     "invalidated": false
   },
   "sidecar": {
     "tex": {
-      "stamp": "2daccb024d6fb736afb53e60f39fb5f82ebd9cc0477b668803cfc57a7fb22fae",
+      "stamp": "0c0650339e0ec8f4ec83c1fffc09eddf2d34c3b62193f4496064d70458d4ad93",
       "sha256": "aa6bf97a81ff78545c35f98dfb00596850e2e2725a795cd113f683b959577c0e"
     }
   },
@@ -63,13 +63,13 @@
       "tokens": null
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-06T23:54:32.824625Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:44.069040Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.436,
+      "seconds": 0.389,
       "pages": null,
-      "chars": 92126,
-      "sha256": "3c173be08cfea75603e2f4db3c928629fb667fbaba352065260250c84b95a9b4",
+      "chars": 92224,
+      "sha256": "af995c6e621b7c380c4c568b21420aef79c335cc61ffaa788e170062c3947640",
       "notes": null,
       "similarity": 1.0,
       "tokens": 13426

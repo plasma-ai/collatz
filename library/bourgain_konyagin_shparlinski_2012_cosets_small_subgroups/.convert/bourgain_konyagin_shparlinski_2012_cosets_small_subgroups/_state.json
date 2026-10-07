@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:19.990251Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:32.424240Z",
+  "run": "2026-10-07T19:45:32.125047Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "7928689962ea79011908496dcb57e61ee3a1d9c3a1f735a6d554722269b92063",
@@ -13,18 +13,18 @@
   "source": {
     "name": "bourgain_konyagin_shparlinski_2012_cosets_small_subgroups.pdf",
     "size": 340204,
-    "mtime_ns": 1790582607072323143,
+    "mtime_ns": 1791400308853979146,
     "pages": 35,
     "sha256": "1d69c93456687f09ed8c479c9e852dbade8fc811e60e2541ecc76fa7e1c3d1c5",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "c23c515b033f8f4ae41708cafe6d7ae43c6a2d6ed464120947660992e7456c05",
+      "stamp": "5b1dd367bc0ee48d1a5ff3acfcb6281604b8a336d4221672ee656cc62549e6c8",
       "sha256": "40d45af3e87a8829df31df0f1ac448559457ab2bccf8220c33dce43b21eed448"
     },
     "tex": {
-      "stamp": "ad229e80b9258c11814f82f5be2d61ba9d6cf0d2f3945a84fa7ddce6013e3069",
+      "stamp": "efad7cf7eb3dacebce1eb1a1d68cfbd24bcd47dc473639464df731e5210678be",
       "sha256": "c788192c6fb23765d058dbc3538bbefd4c0857e005f0fbc9a0bde49a2afb5fe8"
     }
   },
@@ -91,15 +91,15 @@
       "tokens": 6962
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:38:50.260941Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:32.424240Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.216,
+      "seconds": 0.263,
       "pages": null,
       "chars": 54900,
       "sha256": "c3f88c7eac3147644788ca91d593ac719441d29e822f605b366287a2c7008c8a",
       "notes": null,
-      "similarity": 0.668946383637654,
+      "similarity": null,
       "tokens": 8566
     },
     "pymupdf": {

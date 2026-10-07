@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-30T10:53:14.539031Z",
-  "run": "2026-09-30T10:53:14.538431Z",
+  "timestamp": "2026-10-07T19:45:32.184778Z",
+  "run": "2026-10-07T19:45:32.035436Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "627934668000a78cbe59bd8f95c3f346e267cda3dfa2fb0d8e2927a699aee9b8",
@@ -13,18 +13,18 @@
   "source": {
     "name": "borda_2023_reciprocals_fractional_parts.pdf",
     "size": 193288,
-    "mtime_ns": 1790582607065570642,
+    "mtime_ns": 1791400308846632136,
     "pages": 13,
     "sha256": "b2120ab4d4d4247b7b6df1657583a65d9360eb2c2c4be13f3ea216092175a455",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "da28cacbee4cc223d42cc302292421c110337c78e215b17a25fdbd440edea883",
+      "stamp": "769121caf2e6fb3002685f8d18a21a162752a7a390bb6b6dec2ebae3960037c6",
       "sha256": "363b9418f6050cbc0862f96df5698c71780bc839d1f205fe319c8b2175a34fbe"
     },
     "tex": {
-      "stamp": "f0d2e3778f00c5e5c1e2324b411cdc6ba18217e5f0d285e87524912c67813154",
+      "stamp": "f0a372318ca2fe45a6bd5d6654c1c12c3471b22955b80d45ba56cdde82a1324e",
       "sha256": "76f4648025fad05615164c6760c2ae7b3c0f721c93749b1fb1fdbd3c19d13a07"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 4055
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:36:50.643504Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:32.184778Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "error",
-      "seconds": 0.12,
+      "seconds": 0.128,
       "pages": null,
       "chars": null,
       "sha256": null,

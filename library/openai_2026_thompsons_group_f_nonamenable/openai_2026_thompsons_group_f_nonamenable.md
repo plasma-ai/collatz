@@ -18,7 +18,7 @@ A discrete group $G$ is *amenable* if its bounded real-valued functions admit a 
 
 Thompson introduced $F$ in 1965; an early published construction appears in McKenzie and Thompson (McKenzie and Thompson 1973), with the identification explained by Cannon, Floyd, and Parry (Cannon et al. 1996, 215–16). The latter authors record Geoghegan’s 1979 conjecture that $F$ is nonamenable (Cannon et al. 1996, 227). We prove this conjecture.
 
-**Theorem 1**. *Thompson’s group $F$ is not amenable.*
+**Theorem 1.1**. *Thompson’s group $F$ is not amenable.*
 
 ##### Context and prior work.
 
@@ -32,7 +32,7 @@ There have also been claims of a complete resolution in both directions. Akhmedo
 
 The proof turns approximate translation invariance of finite averages of scalar functions on $F$ into an approximate fixed point of a Lipschitz map on a Hilbert ball. The following infinite-dimensional phenomenon supplies a map for which that conclusion is impossible.
 
-**Lemma 2** (Benyamini–Sternfeld). *There are a real Hilbert space $H$, a Lipschitz map $f:B\to B$ on its closed unit ball, and a constant $\delta>0$ such that $$\lVert f(x)-x\rVert\ge\delta\qquad(x\in B).$$*
+**Lemma 1.2** (Benyamini–Sternfeld). *There are a real Hilbert space $H$, a Lipschitz map $f:B\to B$ on its closed unit ball, and a constant $\delta>0$ such that $$\lVert f(x)-x\rVert\ge\delta\qquad(x\in B).$$*
 
 Benyamini and Sternfeld prove this assertion for every infinite-dimensional normed space (Benyamini and Sternfeld 1983, Theorem, part (3), p. 439). For completeness, Appendix 4 constructs such a map on $L^2([0,1];\mathbb R^2)$ with $\delta=1/2$, including all the needed Lipschitz estimates.
 
@@ -42,13 +42,13 @@ Fix this map $f$, a positive Lipschitz constant $L$, and a large integer $D$. A 
 
 The group $F$ can carry any ordered pair of separated basic intervals with endpoints in $(0,1)$ affinely onto any other such pair. Choose a finite set $S$ of these transports comparing every separated pair among the parents and descendants with one reference pair. The set $S$ is fixed before the arbitrary nonempty finite set $A\subset F$; only the common partition level, chosen fine enough for $A\cup SA$, may depend on $A$. Write $\eta$ for the largest relative $S$-boundary of $A$. Exact covariance of normalized restrictions and finite-average cancellation make all averaged scalar correlations of separated interval colors differ from one common value by at most $\eta$.
 
-Expand the average over $A$ of $\lVert z_i-m\rVert^2$. The common correlation cancels; diagonal and nested pairs occupy only a fraction $1/D$ of each relevant sum, as Figure 1 illustrates. Unit-ball bounds control those exceptions, giving a universal constant times $D^{-1}+\eta$. Since $m$ is also the mean of the $f(z_i)$, convexity and Lipschitz continuity bound the average squared displacement $\lVert m-f(m)\rVert^2$ by a constant times $L^2(D^{-1}+\eta)$. For large $D$ and small $\eta$, this contradicts the uniform lower bound $\delta^2$. Section 2 makes the argument precise and proves a uniform positive boundary bound in Proposition 5, contradicting (eq:folner).
+Expand the average over $A$ of $\lVert z_i-m\rVert^2$. The common correlation cancels; diagonal and nested pairs occupy only a fraction $1/D$ of each relevant sum, as Figure 1 illustrates. Unit-ball bounds control those exceptions, giving a universal constant times $D^{-1}+\eta$. Since $m$ is also the mean of the $f(z_i)$, convexity and Lipschitz continuity bound the average squared displacement $\lVert m-f(m)\rVert^2$ by a constant times $L^2(D^{-1}+\eta)$. For large $D$ and small $\eta$, this contradicts the uniform lower bound $\delta^2$. Section 2 makes the argument precise and proves a uniform positive boundary bound in Proposition 2.3, contradicting (eq:folner).
 
 Section 3 records consequences for uniformly bounded representations and percolation, using separate companion theorems.
 
 ## Recursive colors and finite averages
 
-We prove Theorem 1 using the map supplied by Lemma 2. The argument uses a single finite average over the group. We first record the dyadic facts that make its correlations comparable.
+We prove Theorem 1.1 using the map supplied by Lemma 1.2. The argument uses a single finite average over the group. We first record the dyadic facts that make its correlations comparable.
 
 ### Dyadic partitions and affine transport
 
@@ -64,7 +64,7 @@ For a basic interval $I$, let $s_I:[0,1]\to I$ be the increasing affine map, and
 
 Let $T^{(n)}$ be the uniform partition of $[0,1]$ into intervals of length $2^{-n}$. For $g\in F$, the notation $gT^{(n)}$ denotes the partition formed by the images of these cells.
 
-**Lemma 3**. *For each $g\in F$, the partitions $gT^{(n)}$ are basic for all sufficiently large $n$, and their meshes tend to zero. In particular, given a finite set $K\subset F$ and a finite family $\mathcal J$ of basic intervals, there is an $n_0$ such that $gT^{(n)}$ is basic and respects every member of $\mathcal J$ whenever $g\in K$ and $n\geq n_0$.*
+**Lemma 2.1**. *For each $g\in F$, the partitions $gT^{(n)}$ are basic for all sufficiently large $n$, and their meshes tend to zero. In particular, given a finite set $K\subset F$ and a finite family $\mathcal J$ of basic intervals, there is an $n_0$ such that $gT^{(n)}$ is basic and respects every member of $\mathcal J$ whenever $g\in K$ and $n\geq n_0$.*
 
 *Proof.* The image under $g$ of each breakpoint is dyadic: starting from $g(0)=0$, sum the increments on the preceding linear pieces, each a power of two times a dyadic length. Thus every linear piece has the form $x\mapsto 2^q x+b$ with $q\in\mathbb Z$ and $b$ dyadic. Choose $n$ large enough to resolve all breakpoints, to have $n\geq q$ on every piece, and to make each corresponding $b$ an integer multiple of $2^{q-n}$. The image of each uniform cell is then a basic interval of length $2^{q-n}$. There are finitely many slopes, so the mesh tends to zero.
 
@@ -72,7 +72,7 @@ Two basic intervals with intersecting interiors are nested. Hence a basic partit
 
 Write $I<J$ when $\max I<\min J$; in particular this notation requires a positive gap. An interval is *internal* if both its endpoints lie in $(0,1)$.
 
-**Lemma 4**. *If $I<J$ and $I'<J'$ are pairs of internal basic intervals, there is an $h\in F$ whose restrictions carry $I$ affinely onto $I'$ and $J$ affinely onto $J'$.*
+**Lemma 2.2**. *If $I<J$ and $I'<J'$ are pairs of internal basic intervals, there is an $h\in F$ whose restrictions carry $I$ affinely onto $I'$ and $J$ affinely onto $J'$.*
 
 *Proof.* The two selected intervals leave three complementary gaps, all of positive length and with dyadic endpoints. Partition each gap into basic cells, for example by a sufficiently fine uniform dyadic grid. Do this for both pairs. Within each corresponding pair of gaps, equalize the numbers of cells by successively bisecting cells on the side with fewer cells. Each bisection increases the number by one. The source and target partitions now have the same number of cells, with the two selected intervals in matching positions. Map corresponding cells increasingly and affinely. All breakpoints are dyadic and all slopes are ratios of basic lengths, hence powers of two. This defines the required element of $F$. ◻
 
@@ -83,7 +83,7 @@ The relevant covariance is exact. If $h$ carries $I$ affinely onto $I'$, then $h
 
 ### The recursive coloring
 
-Fix a real Hilbert space $H$, its closed unit ball $B$, and a Lipschitz map $f:B\to B$ as in Lemma 2. Fix $L>0$ and $\delta>0$ such that $$\begin{equation}
+Fix a real Hilbert space $H$, its closed unit ball $B$, and a Lipschitz map $f:B\to B$ as in Lemma 1.2. Fix $L>0$ and $\delta>0$ such that $$\begin{equation}
 \label{color:map}
   \lVert f(x)-f(y)\rVert\leq L\lVert x-y\rVert,\qquad
   \lVert f(x)-x\rVert\geq\delta
@@ -115,11 +115,11 @@ We use the finite family of parent intervals and their descendants $$\mathcal I=
     0,&\text{otherwise}.
   \end{cases}
 \end{equation}$$ In particular these are globally defined $B$-valued functions. Their scalar correlations $$\varphi_{I,J}^{(n)}(g)
-     =\langle X_I^{(n)}(g),X_J^{(n)}(g)\rangle$$ are defined on all of $F$ and have absolute value at most one. By Lemma 3, every finite set of group elements is admissible at one common sufficiently large level $n$.
+     =\langle X_I^{(n)}(g),X_J^{(n)}(g)\rangle$$ are defined on all of $F$ and have absolute value at most one. By Lemma 2.1, every finite set of group elements is admissible at one common sufficiently large level $n$.
 
 ### A uniform boundary bound
 
-For every ordered pair $I<J$ in $\mathcal I$, choose, using Lemma 4, an element $h_{I,J}\in F$ carrying $I,J$ affinely onto $I_1,I_2$, respectively. Let $S$ be the finite set of these elements. All choices so far, in particular $S$, are independent of the finite set to be tested.
+For every ordered pair $I<J$ in $\mathcal I$, choose, using Lemma 2.2, an element $h_{I,J}\in F$ carrying $I,J$ affinely onto $I_1,I_2$, respectively. Let $S$ be the finite set of these elements. All choices so far, in particular $S$, are independent of the finite set to be tested.
 
 For any nonempty finite $A\subset F$, any $h\in F$, and any $\varphi:F\to[-1,1]$, cancellation over $hA\cap A$ gives $$\begin{equation}
 \label{eq:finite-translation}
@@ -128,7 +128,7 @@ For any nonempty finite $A\subset F$, any $h\in F$, and any $\varphi:F\to[-1,1]$
  \le\frac{|hA\mathbin{\triangle}A|}{|A|}.
 \end{equation}$$ This is the finite-average comparison we will apply to the scalar correlations.
 
-**Proposition 5**. *For every nonempty finite set $A\subset F$, $$\begin{equation}
+**Proposition 2.3**. *For every nonempty finite set $A\subset F$, $$\begin{equation}
 \label{avg:boundary-bound}
   \max_{h\in S}\frac{|hA\mathbin{\triangle}A|}{|A|}
   \geq \frac{\delta^2/L^2-4/D}{4(1-1/D)}>0.
@@ -202,31 +202,31 @@ Average (avg:displacement) over $A$ and apply (avg:variance): $$\begin{align*}
   &\leq L^2\left(\frac4D+4\left(1-\frac1D\right)\eta\right).
 \end{align*}$$ Rearranging proves (avg:boundary-bound); its right-hand side is positive by (color:parameters) and does not depend on $A$. ◻
 
-*Proof of Theorem 1.* The fixed finite set $S$ and the uniform positive lower bound in Proposition 5 violate the Følner criterion (eq:folner). Hence $F$ is not amenable. ◻
+*Proof of Theorem 1.1.* The fixed finite set $S$ and the uniform positive lower bound in Proposition 2.3 violate the Følner criterion (eq:folner). Hence $F$ is not amenable. ◻
 
 ## Consequences
 
-Theorem 1 allows us to apply two companion results for nonamenable groups. The first concerns representations that are uniformly close to being isometric but cannot be made unitary by an equivalent Hilbert norm. The second concerns percolation on the simple Cayley graphs of $F$ associated with finite symmetric generating sets. Neither companion result is used in the proof of nonamenability.
+Theorem 1.1 allows us to apply two companion results for nonamenable groups. The first concerns representations that are uniformly close to being isometric but cannot be made unitary by an equivalent Hilbert norm. The second concerns percolation on the simple Cayley graphs of $F$ associated with finite symmetric generating sets. Neither companion result is used in the proof of nonamenability.
 
 ### Uniformly bounded representations
 
-**Corollary 6**. *For every $\varepsilon>0$, there are a separable complex Hilbert space $H$ and a representation $\pi:F\to\mathrm{GL}(H)$ such that $\sup_{g\in F}\lVert \pi(g)\rVert\le1+\varepsilon$, but no bounded invertible operator $S$ on $H$ makes every $S\pi(g)S^{-1}$ unitary.*
+**Corollary 3.1**. *For every $\varepsilon>0$, there are a separable complex Hilbert space $H$ and a representation $\pi:F\to\mathrm{GL}(H)$ such that $\sup_{g\in F}\lVert \pi(g)\rVert\le1+\varepsilon$, but no bounded invertible operator $S$ on $H$ makes every $S\pi(g)S^{-1}$ unitary.*
 
-*Proof.* The group $F$ is countable, by its finite dyadic piecewise linear description, and nonamenable by Theorem 1, so the conclusion follows from the companion unitarizability theorem (OpenAI 2026b, Theorem 1.1). ◻
+*Proof.* The group $F$ is countable, by its finite dyadic piecewise linear description, and nonamenable by Theorem 1.1, so the conclusion follows from the companion unitarizability theorem (OpenAI 2026b, Theorem 1.1). ◻
 
 ### Percolation on Cayley graphs
 
 For a finite symmetric generating set $S\subset F\setminus\{\mathrm{id}\}$, let $G_S$ be the simple undirected Cayley graph with edges $\{x,xs\}$. In Bernoulli bond percolation on this fixed graph, each edge is independently open with probability $p$. Write $p_c$ for the threshold for existence of an infinite open cluster and $p_u$ for the threshold for almost-sure uniqueness of the infinite open cluster. The connection kernel $T_p(x,y)=\mathbb P_p(x\leftrightarrow y)$ acts on counting-measure $\ell^2(F)$, initially on finitely supported functions by summation over $y$; put $p_{2\to2}=\sup\{p\in[0,1]:T_p\text{ is bounded on }\ell^2(F)\}$.
 
-**Corollary 7**. *For every such generating set $S$, $$\lVert T_{p_c}\rVert_{2\to2}<\infty,\qquad p_c<p_{2\to2}\le p_u.$$ For each fixed $p\in(p_c,p_u)$, there are almost surely infinitely many infinite open clusters. Moreover, there are deterministic $p_c<p_1<p_2<1$, depending on $S$, such that in the coupling with independent uniform $[0,1]$ edge labels $U_e$, opening $e$ when $U_e\le p$, there are almost surely infinitely many infinite open clusters simultaneously for every $p\in[p_1,p_2]$.*
+**Corollary 3.2**. *For every such generating set $S$, $$\lVert T_{p_c}\rVert_{2\to2}<\infty,\qquad p_c<p_{2\to2}\le p_u.$$ For each fixed $p\in(p_c,p_u)$, there are almost surely infinitely many infinite open clusters. Moreover, there are deterministic $p_c<p_1<p_2<1$, depending on $S$, such that in the coupling with independent uniform $[0,1]$ edge labels $U_e$, opening $e$ when $U_e\le p$, there are almost surely infinitely many infinite open clusters simultaneously for every $p\in[p_1,p_2]$.*
 
-*Proof.* Apply the companion percolation result (OpenAI 2026a, Corollary 1.2) to $F$, which is nonamenable by Theorem 1. ◻
+*Proof.* Apply the companion percolation result (OpenAI 2026a, Corollary 1.2) to $F$, which is nonamenable by Theorem 1.1. ◻
 
 ## An explicit map with positive displacement
 
-We give a direct construction of the map needed in Lemma 2. This proves the Hilbert-space instance of the Benyamini–Sternfeld theorem (Benyamini and Sternfeld 1983) directly. The aim is to construct a Lipschitz map $G:B\to H$ bounded away from zero and equal to the identity when $\lVert x\rVert\ge1/2$. Then $f(x)=-G(x)/\lVert G(x)\rVert$ has the required displacement. A tube about a curve with a bounded tail supplies $G$.
+We give a direct construction of the map needed in Lemma 1.2. This proves the Hilbert-space instance of the Benyamini–Sternfeld theorem (Benyamini and Sternfeld 1983) directly. The aim is to construct a Lipschitz map $G:B\to H$ bounded away from zero and equal to the identity when $\lVert x\rVert\ge1/2$. Then $f(x)=-G(x)/\lVert G(x)\rVert$ has the required displacement. A tube about a curve with a bounded tail supplies $G$.
 
-**Proposition 8**. *Let $H=L^2([0,1];\mathbb R^2)$ be a real Hilbert space and let $B=\{x\in H:\lVert x\rVert\le1\}$. There is a globally Lipschitz map $f:B\to B$ such that $$\lVert f(x)\rVert=1,
+**Proposition A.1**. *Let $H=L^2([0,1];\mathbb R^2)$ be a real Hilbert space and let $B=\{x\in H:\lVert x\rVert\le1\}$. There is a globally Lipschitz map $f:B\to B$ such that $$\lVert f(x)\rVert=1,
   \qquad \lVert f(x)-x\rVert\ge\frac12
   \quad(x\in B).$$*
 
@@ -245,7 +245,7 @@ Define functions on $\mathbb R$ by $$a(t)=
  \end{cases}$$ For $w\in[0,1]$, put $$v(t)(w)=(\cos(\theta(t)w),\sin(\theta(t)w)),
  \qquad \gamma(t)=a(t)v(t).$$ Thus $\lVert v(t)\rVert=1$, $\gamma(0)=0$, and $\gamma$ follows a straight line for $t\le1$; its tail for $t\ge1$ lies in the ball of radius $5/16$. The next lemma shows that, although the positive tail is bounded, curve points whose parameters differ by a fixed amount remain uniformly separated. This permits a tube of fixed radius along the whole curve.
 
-**Lemma 9**. *The curve $\gamma$ is injective, has a bounded Lipschitz derivative, and $$c:=\inf_{t\in\mathbb R}\lVert \gamma'(t)\rVert=\frac18.$$ Its unit tangent $u(t)=\gamma'(t)/\lVert \gamma'(t)\rVert$ is Lipschitz, $\langle u(t),v(t)\rangle\ge0$, and $u(t)=v(t)$ for $t\le1$. There is a radius $0<\rho<1/32$ such that every point in $$U=\{x\in H:\operatorname{dist}(x,\gamma(\mathbb R))<\rho\}$$ has a unique nearest point $\gamma(t(x))$. Writing $e(x)=x-\gamma(t(x))$, we have $e(x)\perp u(t(x))$, and $$\begin{equation}
+**Lemma A.2**. *The curve $\gamma$ is injective, has a bounded Lipschitz derivative, and $$c:=\inf_{t\in\mathbb R}\lVert \gamma'(t)\rVert=\frac18.$$ Its unit tangent $u(t)=\gamma'(t)/\lVert \gamma'(t)\rVert$ is Lipschitz, $\langle u(t),v(t)\rangle\ge0$, and $u(t)=v(t)$ for $t\le1$. There is a radius $0<\rho<1/32$ such that every point in $$U=\{x\in H:\operatorname{dist}(x,\gamma(\mathbb R))<\rho\}$$ has a unique nearest point $\gamma(t(x))$. Writing $e(x)=x-\gamma(t(x))$, we have $e(x)\perp u(t(x))$, and $$\begin{equation}
 \label{aux:parameter}
  |t(x)-t(y)|\le16\lVert x-y\rVert
  \quad\text{if }x,y\in U\text{ and }\lVert x-y\rVert<\rho.
@@ -287,12 +287,12 @@ For $x,y\in U$ with $\lVert x-y\rVert<\rho$, choose any minimizing parameters $t
 
 We next arrange that a residual perpendicular to the curve’s tangent is carried to a vector perpendicular to $v(t)$. This will let us change the coefficient along $v(t)$ without cancellation by that residual.
 
-**Lemma 10**. *There is a family of orthogonal operators $R_t:H\to H$, Lipschitz in operator norm, such that $R_tu(t)=v(t)$ and $R_t$ is the identity for $t\le1$.*
+**Lemma A.3**. *There is a family of orthogonal operators $R_t:H\to H$, Lipschitz in operator norm, such that $R_tu(t)=v(t)$ and $R_t$ is the identity for $t\le1$.*
 
 *Proof.* Suppress $t$ and put $\kappa=\langle u,v\rangle\ge0$. Define $$Ah=v\langle u,h\rangle-u\langle v,h\rangle,
  \qquad R=\mathrm{Id}+A+\frac{A^2}{1+\kappa}.$$ If $u,v$ are independent, then $A$ is skew-adjoint, $A^2=-(1-\kappa^2)\mathrm{Id}$ on their span, and $R$ restricts there to $\kappa\mathrm{Id}+A$. This restriction is orthogonal and sends $u$ to $v$, while $R$ is the identity on the orthogonal complement. If $u=v$, then $A=0$ and $R=\mathrm{Id}$. These exhaust the cases because $\kappa\ge0$. The formula, the Lipschitz dependence of $u,v$, and $1+\kappa\ge1$ show that $t\mapsto R_t$ is Lipschitz in operator norm, including where $u=v$. ◻
 
-*Proof of Proposition 8.* Fix the tube radius from Lemma 9 and the rotations from Lemma 10. Set $$b(t)=\min\{a(t),-1/8\},\qquad
+*Proof of Proposition A.1.* Fix the tube radius from Lemma A.2 and the rotations from Lemma A.3. Set $$b(t)=\min\{a(t),-1/8\},\qquad
  q(t)=b(t)-a(t)=-\max\{a(t)+1/8,0\}.$$ Then $|q(t)|\le7/16$ and $\mathop{\mathrm{Lip}}(q)\le1/8$. Let $\beta,\chi:[0,\infty)\to[0,1]$ be the continuous piecewise linear functions specified by $$\beta(r)=
  \begin{cases}
  1,&r\le\rho/4,\\

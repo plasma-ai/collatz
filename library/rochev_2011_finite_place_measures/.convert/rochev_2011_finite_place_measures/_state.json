@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:24.010584Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:52.289680Z",
+  "run": "2026-10-07T19:45:52.173216Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "6c8c07af77f0933ef2b2d23c805cdf5276ec105fc730a4c57e6a11ad5ea78b59",
@@ -13,18 +13,18 @@
   "source": {
     "name": "rochev_2011_finite_place_measures.pdf",
     "size": 154040,
-    "mtime_ns": 1790582607598493097,
+    "mtime_ns": 1791400309815460359,
     "pages": 11,
     "sha256": "32ec29e0d0261e2fd89c122ceb60a3a42fed6e01c96c4e67acb81a031c633a4f",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "58786d9a0af14c3ef0a3eabc2590f6a572804a05a9f6c501a19eb5ae4d36ed6a",
+      "stamp": "7a4fae0c00c6cfdb8e75d37ab48f24ed046c0a5c828c51827da0bc60a2d5424b",
       "sha256": "fd47d27f66ac3c50e8a8ee12927a4f3a760ab26f1a480d7e69e46b570d6832b6"
     },
     "tex": {
-      "stamp": "63c0c1e10d19223d3fe74ca64bdfbb54967b67a4458ba207f061335c3c9a81bf",
+      "stamp": "a234a27fb87a9160db8d81844691d54fbbe680ef7d1cdbf03e98275e9c41f028",
       "sha256": "d9fbe5cdb1f472c6f98803f44f47e19fbf546ec3bb1160aa610f2431c0201bf7"
     }
   },
@@ -91,15 +91,15 @@
       "tokens": 2073
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:55:58.577188Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:52.289680Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.122,
+      "seconds": 0.099,
       "pages": null,
       "chars": 21611,
       "sha256": "92a9090e603d43fc99428e2fbf108cb660764c077622ddc4cf1d1d6dab49c2fe",
       "notes": null,
-      "similarity": 0.7383720930232558,
+      "similarity": null,
       "tokens": 2384
     },
     "pymupdf": {

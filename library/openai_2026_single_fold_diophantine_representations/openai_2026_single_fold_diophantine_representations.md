@@ -10,12 +10,12 @@ Every recursively enumerable set of natural-number tuples has a polynomial Dioph
 
 Throughout, $\mathbb N=\{0,1,2,\ldots\}$. A set $S\subseteq\mathbb N^n$ is *recursively enumerable* if a deterministic computation accepts exactly its members; it may run forever on other inputs. A *Diophantine representation* of $S$ is a polynomial $$P\in\mathbb Z[A_1,\ldots,A_n,W_1,\ldots,W_m]$$ such that $a\in S$ if and only if $P(a,w)=0$ for some $w\in\mathbb N^m$. The representation is *single-fold* if this complete tuple $w$ is unique whenever it exists. It is *finite-fold* if the set of such tuples is finite for every input. These definitions count all auxiliary variables, including those used to express subsidiary arithmetic operations.
 
-**Theorem 1**. *For every integer $n\ge1$ and every recursively enumerable set $S\subseteq\mathbb N^n$, there are an integer $m\ge1$ and a polynomial $P\in\mathbb Z[A_1,\ldots,A_n,W_1,\ldots,W_m]$ such that, for every $a\in\mathbb N^n$, $$\#\{w\in\mathbb N^m:P(a,w)=0\}=
+**Theorem 1.1**. *For every integer $n\ge1$ and every recursively enumerable set $S\subseteq\mathbb N^n$, there are an integer $m\ge1$ and a polynomial $P\in\mathbb Z[A_1,\ldots,A_n,W_1,\ldots,W_m]$ such that, for every $a\in\mathbb N^n$, $$\#\{w\in\mathbb N^m:P(a,w)=0\}=
  \begin{cases}1,&a\in S,\\0,&a\notin S.\end{cases}$$*
 
 The Davis–Putnam–Robinson theorem established exponential Diophantine representations of recursively enumerable relations: the defining expressions may use exponentiation as well as addition and multiplication (Davis et al. 1961, sec. 1). Robinson had shown how suitable growth conditions yield an existential definition of exponentiation (Robinson 1952, sec. 3). Matiyasevich’s 1970 construction of an exponentially growing Diophantine relation completed this route to polynomial representations (Matiyasevich 1970, sec. 1 and 3). The resulting representation theorem implies the negative solution of Hilbert’s tenth problem, since a decision procedure for polynomial solvability would decide membership in every recursively enumerable set. It does not bound the number of witnesses.
 
-Matiyasevich obtained a different strengthening in 1974: every recursively enumerable relation has an exponential representation with a unique complete auxiliary tuple (Matiyasevich 1974, sec. 2, Main Theorem). The same paper already formulates the remaining problem of polynomial representations with this uniqueness and reduces it to single-fold binary exponentiation (Matiyasevich 1974, sec. 1). This is the single-fold conjecture; allowing finitely many witnesses gives the finite-fold conjecture (Matiyasevich 2010). Theorem 1 proves the single-fold assertion over $\mathbb N$. The witness domain matters: Miller and Shlapentokh obtain single-fold definitions of computably enumerable sets of rational integers using witnesses in characteristic-zero polynomial rings, and finite-fold definitions of computably enumerable relations in polynomial rings over rings of integers of totally real number fields (Miller and Shlapentokh 2022).
+Matiyasevich obtained a different strengthening in 1974: every recursively enumerable relation has an exponential representation with a unique complete auxiliary tuple (Matiyasevich 1974, sec. 2, Main Theorem). The same paper already formulates the remaining problem of polynomial representations with this uniqueness and reduces it to single-fold binary exponentiation (Matiyasevich 1974, sec. 1). This is the single-fold conjecture; allowing finitely many witnesses gives the finite-fold conjecture (Matiyasevich 2010). Theorem 1.1 proves the single-fold assertion over $\mathbb N$. The witness domain matters: Miller and Shlapentokh obtain single-fold definitions of computably enumerable sets of rational integers using witnesses in characteristic-zero polynomial rings, and finite-fold definitions of computably enumerable relations in polynomial rings over rings of integers of totally real number fields (Miller and Shlapentokh 2022).
 
 Our arithmetic construction develops the classical strategy of recovering powers from Pell solutions and controlling their indices through growth bounds. Cantone, Cuzziol, and Omodeo give a recent account, including a paired-Pell representation and the problem of replacing its exponential cutoff (Cantone et al. 2024, sec. 6, Lemma 6.1 and Theorem 5; Section 7). We supply a cutoff using rational points on a rank-one elliptic curve. Poonen uses rank-one curves and denominator growth to obtain Diophantine definitions between rings of integers (Poonen 2002, Theorem 1 and Section 2.3, Lemma 8). Here the Néron–Tate height compares the full logarithmic x-coordinate height with a quadratic function of an integer index, with uniformly bounded additive error (Silverman 2009, VIII, Proposition 9.1 and Theorem 9.3). The bounded additive error makes the exact index selection below possible.
 
@@ -23,7 +23,7 @@ The computational construction uses the bit-masking method of Jones and Matiyase
 
 The arithmetic constants in the proof are fixed once for all sets $S$ and all inputs. They include rational points and integers whose existence is established below, but whose numerical values are not specified. The theorem therefore gives existence of an integer polynomial without displaying its coefficients or a procedure for numerically choosing those constants.
 
-**Corollary 2** (Undecidability with an at-most-one-solution promise). *There exist integers $m,D\ge1$ for which no algorithm has the following property: on every input polynomial $F\in\mathbb Z[W_1,\ldots,W_m]$ of total degree at most $D$ satisfying the promise $$\#\{w\in\mathbb N^m:F(w)=0\}\le1,$$ the algorithm halts and correctly decides whether this set is nonempty.*
+**Corollary 1.2** (Undecidability with an at-most-one-solution promise). *There exist integers $m,D\ge1$ for which no algorithm has the following property: on every input polynomial $F\in\mathbb Z[W_1,\ldots,W_m]$ of total degree at most $D$ satisfying the promise $$\#\{w\in\mathbb N^m:F(w)=0\}\le1,$$ the algorithm halts and correctly decides whether this set is nonempty.*
 
 The proof appears in Section 8, after the construction of the single-fold representation.
 
@@ -40,19 +40,19 @@ For an input $u$, first choose the unique index $k$ with $W_k\le u+W_1<W_{k+1}$,
 
 Section 5 uses these two bounds to select prescribed solutions of two Pell equations. The upper bound forces their indices below a modulus, so congruences determine those indices exactly. The lower bound ensures that the intended solutions are admitted. An integer quotient then recovers $c=b^n$, with a unique complete witness for every $b\ge2$ and $n\ge0$. Section 6 uses powers and binomial parity to test whether every nonzero binary digit of one integer is also nonzero in another.
 
-Finally, Section 7 packs a deterministic counter machine’s states and counter values into digits of finitely many integers. Binary containment restricts the permitted digits, and polynomial identities enforce transitions and the first accepting halt. A clock fixes one power-of-two base for the entire run. Thus every solution decodes to the actual accepting computation, and that computation determines exactly one complete tuple. Substituting the single-fold arithmetic systems and taking a sum of squares proves Theorem 1. Appendix 10 specifies all coordinates counted in this uniqueness assertion.
+Finally, Section 7 packs a deterministic counter machine’s states and counter values into digits of finitely many integers. Binary containment restricts the permitted digits, and polynomial identities enforce transitions and the first accepting halt. A clock fixes one power-of-two base for the entire run. Thus every solution decodes to the actual accepting computation, and that computation determines exactly one complete tuple. Substituting the single-fold arithmetic systems and taking a sum of squares proves Theorem 1.1. Appendix 10 specifies all coordinates counted in this uniqueness assertion.
 
 ## Polynomial constructions with unique witnesses
 
 This section fixes the meaning of the polynomial notation used in the proof. Its purpose is to make uniqueness survive every substitution, case distinction, and auxiliary arithmetic operation.
 
-**Definition 3**. A *single-fold polynomial system* for a relation $R\subseteq\mathbb N^d$ is a finite list of integer polynomial equations $F_i(a,z)=0$ such that the set of complete tuples $z$ is a singleton for $a\in R$ and empty otherwise. A *single-fold graph* of a function $f:D\to\mathbb N^e$, where $D\subseteq\mathbb N^d$, is such a system for $\{(a,f(a)):a\in D\}$. Thus each input $a\in D$ determines both the output and all further auxiliary variables uniquely. Inputs outside $D$ have no solutions.
+**Definition 2.1**. A *single-fold polynomial system* for a relation $R\subseteq\mathbb N^d$ is a finite list of integer polynomial equations $F_i(a,z)=0$ such that the set of complete tuples $z$ is a singleton for $a\in R$ and empty otherwise. A *single-fold graph* of a function $f:D\to\mathbb N^e$, where $D\subseteq\mathbb N^d$, is such a system for $\{(a,f(a)):a\in D\}$. Thus each input $a\in D$ determines both the output and all further auxiliary variables uniquely. Inputs outside $D$ have no solutions.
 
 All unspecified variables in polynomial systems range over $\mathbb N$. Integer polynomials may have negative coefficients. In particular, a displayed inequality $F\ge G$ means $F-G=s$ with a new variable $s\in\mathbb N$, and $F>G$ means $F-G=1+s$. The slack is unique; the values of $F$ and $G$ need not separately be nonnegative. An integer $z$ is represented by its unique sign code $z=z^+-z^-$, where $z^+,z^-\in\mathbb N$ and $z^+z^-=0$. Its absolute value is $z^++z^-$. Whenever a polynomial expression is passed as a natural-number argument to a system, it can be replaced by a fresh variable equal to that expression. This introduces a unique variable and enforces the required nonnegativity.
 
 The following closure operations belong to the single-fold constructions of (Matiyasevich 1974, secs. 3.1–3.3). In particular, disjoint alternatives require fixing variables that are unused in the chosen case; see also (Cantone et al. 2024, sec. 2, pp. 590–591). We state the precise version needed here.
 
-**Lemma 4** (Composition and disjoint cases). *Finite conjunctions of single-fold polynomial systems, using separate auxiliary tuples for distinct calls, preserve uniqueness for fixed values of all their displayed arguments. Composition of single-fold graphs preserves uniqueness of outputs and complete auxiliary tuples. A finite union of single-fold relations also has a single-fold system if their displayed argument sets are pairwise disjoint.*
+**Lemma 2.2** (Composition and disjoint cases). *Finite conjunctions of single-fold polynomial systems, using separate auxiliary tuples for distinct calls, preserve uniqueness for fixed values of all their displayed arguments. Composition of single-fold graphs preserves uniqueness of outputs and complete auxiliary tuples. A finite union of single-fold relations also has a single-fold system if their displayed argument sets are pairwise disjoint.*
 
 *Proof.* For conjunction, each auxiliary tuple is fixed by its call’s arguments. In a composition of functions, fix the first input and successively determine every intermediate output and its auxiliary tuple. This proves both existence and uniqueness along the chain.
 
@@ -77,7 +77,7 @@ This section supplies unique polynomial codes for the rational points of a rank-
 
 Let $$E:\quad y^2=x^3-25x$$ denote the nonsingular projective cubic obtained by adjoining $O=[0:1:0]$ to this affine equation. We use its chord–tangent group law with identity $O$. Negation sends $(x,y)$ to $(x,-y)$.
 
-**Proposition 5**. *The group $E(\mathbb Q)$ has rank one and torsion subgroup $$\mathcal T=\{O,(0,0),(5,0),(-5,0)\}.$$ Consequently there exists $P\in E(\mathbb Q)$ such that every rational point has a unique expression $nP+t$, with $n\in\mathbb Z$ and $t\in\mathcal T$.*
+**Proposition 3.1**. *The group $E(\mathbb Q)$ has rank one and torsion subgroup $$\mathcal T=\{O,(0,0),(5,0),(-5,0)\}.$$ Consequently there exists $P\in E(\mathbb Q)$ such that every rational point has a unique expression $nP+t$, with $n\in\mathbb Z$ and $t\in\mathcal T$.*
 
 A complete two-isogeny descent proof is given in Appendix 9. The construction below uses the group decomposition in the proposition and the explicit torsion points.
 
@@ -88,7 +88,7 @@ We must count all coordinates of a rational-point computation, including the wit
  pn=0,\qquad d=1+t+s,\qquad (p+n)t+d=1+qd.
 \end{equation}$$ Its value is $(p-n)/d$. The denominator is positive and $0\le t<d$; the last equation asserts that $t$ is an inverse of $p+n$ modulo $d$.
 
-**Lemma 6**. *Every rational number has exactly one code satisfying (eq:rational-code). Any fixed finite sequence of rational additions, subtractions, multiplications, divisions by nonzero divisors, and comparisons on valid codes has a polynomial implementation with unique outputs and auxiliary coordinates.*
+**Lemma 3.2**. *Every rational number has exactly one code satisfying (eq:rational-code). Any fixed finite sequence of rational additions, subtractions, multiplications, divisions by nonzero divisors, and comparisons on valid codes has a polynomial implementation with unique outputs and auxiliary coordinates.*
 
 *Proof.* Put $a=p+n$. Equation (eq:rational-code) gives $\gcd(a,d)=1$, so the represented fraction is reduced. The constraint $pn=0$ uniquely splits its numerator into its positive and negative parts. Conversely a reduced fraction with positive denominator fixes $p,n,d$. If $d>1$, its inverse modulo $d$ has exactly one representative $t$ in $[0,d-1]$; then $$s=d-1-t,\qquad q=\frac{(p+n)t+d-1}{d}$$ are uniquely determined nonnegative integers. If $d=1$, the equations force $t=s=q=0$. In particular the unique code of zero is $(0,0,1,0,0,0)$.
 
@@ -96,7 +96,7 @@ Clear positive denominators in any prescribed rational arithmetic equation. For 
 
 A point code consists of two valid rational codes and a flag $o\in\{0,1\}$. For $o=1$, force both rational numerators to zero; this gives the unique dummy coordinate pair $(0,0)$ and represents $O$. For $o=0$, impose the affine curve equation. More explicitly, if the coordinate numerators and denominators are $a_x,d_x,a_y,d_y$, this equation is $$a_y^2d_x^3=d_y^2(a_x^3-25a_xd_x^2).$$ The implications are imposed by multiplication by $o$ or $1-o$. Thus every point of $E(\mathbb Q)$ has exactly one point code; the flag distinguishes $O$ from the affine point $(0,0)$.
 
-**Lemma 7**. *Given valid codes for $Q_1,Q_2\in E(\mathbb Q)$, addition has a polynomial implementation with a unique output code for $Q_1+Q_2$ and a unique complete tuple of auxiliary coordinates. The same is true of any fixed finite chain of additions and of multiplication by any fixed positive integer.*
+**Lemma 3.3**. *Given valid codes for $Q_1,Q_2\in E(\mathbb Q)$, addition has a polynomial implementation with a unique output code for $Q_1+Q_2$ and a unique complete tuple of auxiliary coordinates. The same is true of any fixed finite chain of additions and of multiplication by any fixed positive integer.*
 
 *Proof.* The output is a shared valid point code. Use the following disjoint cases, with their guards included in the corresponding systems:
 
@@ -119,9 +119,9 @@ At equal x-coordinates the curve equation gives $y_1^2=y_2^2$. If the points are
 In Cases 3 and 4 introduce a case-local rational slope code and impose $$\lambda(x_2-x_1)=y_2-y_1.$$ In Cases 6 and 7 instead impose $$2y_1\lambda=3x_1^2-25.$$ The coefficient of $\lambda$ is nonzero in each case, so its value and complete code are unique. In all four cases require an affine output and impose $$x_3=\lambda^2-x_1-x_2,\qquad
  y_3=\lambda(x_1-x_3)-y_1.$$ These are the chord–tangent formulas; they give the required point on the curve. Cases 1, 2, and 5 specify their output directly.
 
-Apply the gated-case construction of Section 2. In particular, the reducedness equations for a local slope code are gated along with its other equations, and every coordinate of an inactive slope code is forced to zero. Only the shared output code remains globally valid. Thus no inactive branch contributes a choice. Lemma 6 gives uniqueness of every active arithmetic witness. Induction along a fixed finite chain proves the final assertions. ◻
+Apply the gated-case construction of Section 2. In particular, the reducedness equations for a local slope code are gated along with its other equations, and every coordinate of an inactive slope code is forced to zero. Only the shared output code remains globally valid. Thus no inactive branch contributes a choice. Lemma 3.2 gives uniqueness of every active arithmetic witness. Induction along a fixed finite chain proves the final assertions. ◻
 
-Fixed rational points may now be inserted by their fixed integer codes. We henceforth fix $P$ as in Proposition 5, as well as the four points of $\mathcal T$. No assertion that the construction numerically computes this choice of $P$ is needed.
+Fixed rational points may now be inserted by their fixed integer codes. We henceforth fix $P$ as in Proposition 3.1, as well as the four points of $\mathcal T$. No assertion that the construction numerically computes this choice of $P$ is needed.
 
 ## A uniquely represented function with intermediate growth
 
@@ -146,7 +146,7 @@ Define a positive integer-valued function on rational points by $$W(Q)=
  \begin{cases}
  H(x([m_*]Q)),&[m_*]Q\ne O,\\
  1,&[m_*]Q=O.
- \end{cases}$$ It has a unique polynomial computation from the point code: compute $[m_*]Q$ using Lemma 7, and take the maximum of the absolute numerator $p+n$ and denominator $d$ in its x-code. The dummy x-code at infinity gives the same value one. The two disjoint comparisons used to compute a maximum have unique slacks and selectors.
+ \end{cases}$$ It has a unique polynomial computation from the point code: compute $[m_*]Q$ using Lemma 3.3, and take the maximum of the absolute numerator $p+n$ and denominator $d$ in its x-code. The dummy x-code at infinity gives the same value one. The two disjoint comparisons used to compute a maximum have unique slacks and selectors.
 
 Because $m_*$ kills $\mathcal T$, the value of $W(nP+t)$ depends only on $j=|n|$. Denote it by $W_j$. Then $$\begin{equation}
 \label{eq:quadratic-sequence}
@@ -164,17 +164,17 @@ We next choose one point for each positive absolute index. Call a rational point
  \end{gathered}
 \end{equation}$$ This is a finite polynomial system on its point code, with unique auxiliaries for each point satisfying it: there are only four translates, and their addition and comparison computations are unique.
 
-**Lemma 8**. *For each integer $j\ge1$, exactly one point in $(jP+\mathcal T)\cup(-jP+\mathcal T)$ satisfies (eq:representative). These are all the representatives.*
+**Lemma 4.1**. *For each integer $j\ge1$, exactly one point in $(jP+\mathcal T)\cup(-jP+\mathcal T)$ satisfies (eq:representative). These are all the representatives.*
 
 *Proof.* The condition $W(Q)>1$ excludes exactly the torsion points by (eq:quadratic-sequence). Every translate of a nontorsion point by torsion is affine. In a coset $jP+\mathcal T$, $j\ne0$, the x-coordinates are distinct: equality of two x-coordinates on the short Weierstrass curve means that the points are equal or negatives. Equality identifies the torsion translates; the negative possibility would imply that $2jP$ is torsion.
 
-The finite coset therefore has a unique point of maximal x-coordinate. The inequalities in (eq:representative) pick precisely this point. Negation sends it to the unique maximal point in the opposite coset, since negation preserves x and permutes $\mathcal T$. Neither maximal point has y-coordinate zero, because such points are torsion. Exactly one of the two has positive y-coordinate. This proves the claim, including exhaustiveness by Proposition 5. ◻
+The finite coset therefore has a unique point of maximal x-coordinate. The inequalities in (eq:representative) pick precisely this point. Negation sends it to the unique maximal point in the opposite coset, since negation preserves x and permutes $\mathcal T$. Neither maximal point has y-coordinate zero, because such points are torsion. Exactly one of the two has positive y-coordinate. This proves the claim, including exhaustiveness by Proposition 3.1. ◻
 
 ### Selecting and squaring an index
 
 The next construction specifies its points by finitely many height comparisons. Its proof of uniqueness uses the index in $E(\mathbb Q)/\mathcal T$; that index is not an additional variable of the polynomial system.
 
-**Proposition 9**. *There are a total function $g:\mathbb N\to\mathbb N$, a real constant $\delta>0$, and an integer $u_0\ge4$ such that the graph of $g$ has a single-fold Diophantine representation, including uniqueness of its output and every auxiliary coordinate for each input, and $$\begin{equation}
+**Proposition 4.2**. *There are a total function $g:\mathbb N\to\mathbb N$, a real constant $\delta>0$, and an integer $u_0\ge4$ such that the graph of $g$ has a single-fold Diophantine representation, including uniqueness of its output and every auxiliary coordinate for each input, and $$\begin{equation}
 \label{eq:growth-bounds}
  \delta(\log u)^2<\log g(u)<u\log u
        \qquad(u\ge u_0).
@@ -184,7 +184,7 @@ The next construction specifies its points by finitely many height comparisons. 
 \label{eq:index-bracket}
  W(Q)\le u+W_1<
           \max\{W(Q+P),W(Q-P)\}.
-\end{equation}$$ If $Q$ has absolute index $k\ge1$, its two neighbors have W-values $W_{k-1}$ and $W_{k+1}$, in some order. Thus their maximum is $W_{k+1}$. Since the sequence is strictly increasing and unbounded, and $u+W_1\ge W_1$, there is exactly one $k\ge1$ such that $$W_k\le u+W_1<W_{k+1}.$$ Lemma 8 then gives exactly one permissible point $Q$. This reasoning includes $u=0$, for which $k=1$.
+\end{equation}$$ If $Q$ has absolute index $k\ge1$, its two neighbors have W-values $W_{k-1}$ and $W_{k+1}$, in some order. Thus their maximum is $W_{k+1}$. Since the sequence is strictly increasing and unbounded, and $u+W_1\ge W_1$, there is exactly one $k\ge1$ such that $$W_k\le u+W_1<W_{k+1}.$$ Lemma 4.1 then gives exactly one permissible point $Q$. This reasoning includes $u=0$, for which $k=1$.
 
 *Selecting the squared index.* Require a second representative $R$. To derive the comparisons that will determine it, write $r\ge1$ for its absolute index. Like $k$, this is notation for the proof, not a variable of the system. We want to impose $r=k^2$ using only point operations and height comparisons. The quadratic main terms in (eq:quadratic-sequence) suggest the identity $$(2k)^2-2k^2-\bigl((r+1)^2-r^2\bigr)+1=2(k^2-r).$$ Thus the first difference in $r$ cancels its quadratic term, while doubling $k$ leaves a multiple of $k^2$. The same linear combination of logarithmic heights therefore tests $k^2-r=0$ with bounded error. Products express this test without logarithms: using the unique point and height computations, form the positive integers $$\begin{align*}
  L_0&=W([2]Q)\,W(R)\,W_1,\\
@@ -199,7 +199,7 @@ The next construction specifies its points by finitely many height comparisons. 
 \end{align*}$$ The error has six terms when multiplicity is counted: one each from $W_{2k},W_r,W_1,W_{r+1}$, and two from $W_k$. If $r=k^2$, its absolute value is less than $\log\kappa$, so (eq:square-window) holds. If $r\ne k^2$, integer separation and (eq:height-constants) give $$\left|\log\frac{L_0}{D_0}\right|
      \ge2a_E-6c_E>\log\kappa,$$ so the window fails. Therefore exactly the representative of absolute index $k^2$ can serve as $R$. Figure 1 illustrates this separation.
 
-*Totality and unique witnesses.* Set the output to $$g(u)=W(R)=W_{k^2}.$$ The construction uses only fixed addition chains, rational point codes, maxima, products, and comparisons. It is therefore a finite polynomial system. For every $u$, the bracket pins $Q$ and the window pins $R$. Once these points are fixed, their complete codes, every intermediate point and height, all comparison slacks, and all branch selectors are fixed. Lemmas 6 and 7, together with the inactive-variable convention, give uniqueness of every expanded auxiliary. Conversely those uniquely specified points and computations satisfy the system. This proves totality and the single-fold assertion before any asymptotic cutoff is chosen.
+*Totality and unique witnesses.* Set the output to $$g(u)=W(R)=W_{k^2}.$$ The construction uses only fixed addition chains, rational point codes, maxima, products, and comparisons. It is therefore a finite polynomial system. For every $u$, the bracket pins $Q$ and the window pins $R$. Once these points are fixed, their complete codes, every intermediate point and height, all comparison slacks, and all branch selectors are fixed. Lemmas 3.2 and 3.3, together with the inactive-variable convention, give uniqueness of every expanded auxiliary. Conversely those uniquely specified points and computations satisfy the system. This proves totality and the single-fold assertion before any asymptotic cutoff is chosen.
 
 *Growth estimates.* Write $U=u+W_1$. The bracket and (eq:quadratic-sequence) imply $$\begin{equation}
 \label{eq:index-growth-estimate}
@@ -210,7 +210,7 @@ The next construction specifies its points by finitely many height comparisons. 
     \le\frac{(\log(u+W_1)+c_E)^2}{a_E}+c_E
     =O((\log u)^2).$$ This is eventually strictly less than $u\log u$. Choose an integer $u_0\ge4$ beyond both thresholds, proving (eq:growth-bounds). ◻
 
-The real constants used in the estimates are not variables or coefficients of the polynomial system. They justify choices of fixed integers, while all fixed rational points enter through integer codes. Proposition 9 is thus an existence statement about an integer polynomial; no numerical determination of a generator or of the height constants is asserted.
+The real constants used in the estimates are not variables or coefficients of the polynomial system. They justify choices of fixed integers, while all fixed rational points enter through integer codes. Proposition 4.2 is thus an existence statement about an integer polynomial; no numerical determination of a generator or of the height constants is asserted.
 
 **Figure 1:** The index window, schematically for $k\ge2$. At index $r$, the logarithmic ratio lies within $6c_E$ of $2a_E(k^2-r)$. The choice $6c_E<\log\kappa<2a_E-6c_E$ puts the entire middle interval in the admissible band and every other integer-index interval outside it. The error bars represent bounds, not additional variables.
 
@@ -218,9 +218,9 @@ The uniqueness assertion includes every intermediate point in every fixed scalar
 
 ## A power graph from a growth function
 
-We now turn the growth function into a single-fold definition of exponentiation. The two sides of its growth estimate serve different purposes. The upper bound limits the indices of solutions to two Pell equations, so that congruences determine those indices. The lower bound ensures that the intended Pell solutions satisfy the imposed limit. The use of Pell sequences to recover exponentiation belongs to the classical Diophantine representation method. The paired Pell equations, index congruences, and quotient used here adapt Matiyasevich’s exponential single-fold construction (Matiyasevich 1974, sec. 4), as presented in (Cantone et al. 2024, sec. 6, Lemma 6.1 and Theorem 5). Our cutoff is supplied by the complete single-fold polynomial graph of Proposition 9. We begin with the elementary facts about Pell equations needed for this argument.
+We now turn the growth function into a single-fold definition of exponentiation. The two sides of its growth estimate serve different purposes. The upper bound limits the indices of solutions to two Pell equations, so that congruences determine those indices. The lower bound ensures that the intended Pell solutions satisfy the imposed limit. The use of Pell sequences to recover exponentiation belongs to the classical Diophantine representation method. The paired Pell equations, index congruences, and quotient used here adapt Matiyasevich’s exponential single-fold construction (Matiyasevich 1974, sec. 4), as presented in (Cantone et al. 2024, sec. 6, Lemma 6.1 and Theorem 5). Our cutoff is supplied by the complete single-fold polynomial graph of Proposition 4.2. We begin with the elementary facts about Pell equations needed for this argument.
 
-**Lemma 10**. *For an integer $a\ge2$, put $D=a^2-1$ and define integers $x_i(a),y_i(a)$ by $$(a+\sqrt D)^i=x_i(a)+y_i(a)\sqrt D\qquad(i\ge0).$$ Every solution in positive integers of $x^2-Dy^2=1$ is $(x_i(a),y_i(a))$ for exactly one $i\ge1$. Moreover, $$\begin{equation}
+**Lemma 5.1**. *For an integer $a\ge2$, put $D=a^2-1$ and define integers $x_i(a),y_i(a)$ by $$(a+\sqrt D)^i=x_i(a)+y_i(a)\sqrt D\qquad(i\ge0).$$ Every solution in positive integers of $x^2-Dy^2=1$ is $(x_i(a),y_i(a))$ for exactly one $i\ge1$. Moreover, $$\begin{equation}
 \label{eq:pell-bounds}
  y_i(a)\equiv i\pmod{a-1},\qquad
  (2a-1)^{i-1}\le y_i(a)\le(2a)^{i-1}\quad(i\ge1).
@@ -244,7 +244,7 @@ We also have $R_i(bu)\ge bR_i(u)$ for every $i\ge1$. There is equality for $i=1$
 
 The next proposition uses only the growth estimate and the uniqueness of the entire witness for its defining system. In particular, no monotonicity hypothesis on the growth function is needed.
 
-**Proposition 11**. *Suppose that $g:\mathbb N\to\mathbb N$ has a complete single-fold graph and that there are fixed constants $\delta>0$ and $u_0\in\mathbb N$, with $u_0\ge4$, such that $$\begin{equation}
+**Proposition 5.2**. *Suppose that $g:\mathbb N\to\mathbb N$ has a complete single-fold graph and that there are fixed constants $\delta>0$ and $u_0\in\mathbb N$, with $u_0\ge4$, such that $$\begin{equation}
 \label{eq:power-growth-hypothesis}
  \delta(\log u)^2<\log g(u)<u\log u
  \qquad(u\ge u_0).
@@ -252,7 +252,7 @@ The next proposition uses only the growth estimate and the uniqueness of the ent
  b\ge2\ \hbox{ and }\ c=b^n
  \qquad(b,n,c\in\mathbb N)$$ has a complete single-fold representation. In particular, for each $b\ge2$ and $n\in\mathbb N$, the output $c$ and all auxiliary variables are jointly unique.*
 
-*Proof.* The ratio in Lemma 10 suggests taking $c$ as the integer quotient of $y_{n+1}(bu)$ by $y_{n+1}(u)$. To make its error less than one without introducing a free scale, we prescribe $u$ as a polynomial in $c,b,n$. Once the cutoff and congruences have fixed both Pell indices at $n+1$, the lower ratio bound gives $c\ge b^n$, allowing the factor $c+1$ to control the error. For the intended output $c=b^n$, a sufficiently large fixed power of $c+1$ also makes $g(u)$ exceed both intended Pell coordinates.
+*Proof.* The ratio in Lemma 5.1 suggests taking $c$ as the integer quotient of $y_{n+1}(bu)$ by $y_{n+1}(u)$. To make its error less than one without introducing a free scale, we prescribe $u$ as a polynomial in $c,b,n$. Once the cutoff and congruences have fixed both Pell indices at $n+1$, the lower ratio bound gives $c\ge b^n$, allowing the factor $c+1$ to control the error. For the intended output $c=b^n$, a sufficiently large fixed power of $c+1$ also makes $g(u)$ exceed both intended Pell coordinates.
 
 Choose a fixed positive integer $$\begin{equation}
 \label{eq:power-ell}
@@ -276,7 +276,7 @@ Choose a fixed positive integer $$\begin{equation}
    \frac{(2-1/(u+1))^u}{(2-1/u)^{u-1}}
  >\frac{2u-1}{u+1}>1\qquad(u\ge4).$$ This proves (eq:pell-index-cutoff).
 
-In a solution to (eq:power-input)–(eq:power-division), $u\ge u_0\ge4$. The positive coordinates $F,H$ make $X,Y$ positive as well. Lemma 10 therefore gives unique indices $i,j\ge1$ with $$F=y_i(bu),\qquad H=y_j(u).$$ By (eq:power-growth-hypothesis) and (eq:pell-index-cutoff), $$F,H<v<u^u<(2u-1)^{u-1}.$$ If either index were at least $u$, the lower bound in (eq:pell-bounds) would contradict this strict inequality. Hence $1\le i,j<u$.
+In a solution to (eq:power-input)–(eq:power-division), $u\ge u_0\ge4$. The positive coordinates $F,H$ make $X,Y$ positive as well. Lemma 5.1 therefore gives unique indices $i,j\ge1$ with $$F=y_i(bu),\qquad H=y_j(u).$$ By (eq:power-growth-hypothesis) and (eq:pell-index-cutoff), $$F,H<v<u^u<(2u-1)^{u-1}.$$ If either index were at least $u$, the lower bound in (eq:pell-bounds) would contradict this strict inequality. Hence $1\le i,j<u$.
 
 The formula for $u$ also gives $1\le n+1<u-1$. The congruence for $H$ in (eq:power-residue) forces $j\equiv n+1\pmod{u-1}$. Among $1,\ldots,u-1$ exactly the integer $n+1$ has that residue. Similarly, $i\equiv n+1\pmod{bu-1}$, and both integers lie between $1$ and $u-1<bu-1$. Thus $$\begin{equation}
 \label{eq:pinned-pell-indices}
@@ -309,16 +309,16 @@ We must still check that these particular Pell coordinates lie below $v$. From $
 
 *The whole witness is unique.* For fixed $b,n$, the soundness argument first fixes $c$. The formula in (eq:power-input) then fixes $u$, after which the single-fold hypothesis fixes $v$ and every auxiliary variable in its call. Equation (eq:pinned-pell-indices) fixes $F,H$. Their Pell equations fix the natural coordinates $X,Y$, since a nonnegative square root is unique. The two residue equations fix $q,q'$, and the division equation fixes $r$. All inequality slacks are then fixed. Any variables introduced to name polynomial arguments are fixed by their defining equalities. The indices $i,j$ used in the proof introduce no variables in the system. Thus the complete tuple is unique. Finally, the constraint $b\ge2$ excludes all solutions at $b=0,1$. ◻
 
-Applying Proposition 11 to the function supplied by Proposition 9 gives the power graph used in the rest of the proof.
+Applying Proposition 5.2 to the function supplied by Proposition 4.2 gives the power graph used in the rest of the proof.
 
 ## Testing containment of binary digits
 
 For $x,y\in\mathbb N$, write $x\preccurlyeq y$ if every binary digit equal to one in $x$ is also equal to one in $y$. More explicitly, if $$x=\sum_{i\ge0}x_i2^i,\qquad y=\sum_{i\ge0}y_i2^i,
  \qquad x_i,y_i\in\{0,1\},$$ then $x\preccurlyeq y$ means $x_i\le y_i$ for every $i$. In particular, $x\preccurlyeq y$ implies $x\le y$. We will use this relation to restrict the permitted positions of nonzero digits in a computation code. Exponentiation lets us test it by extracting one digit from a binomial expansion. Large-base extraction of binomial coefficients goes back to Julia Robinson (Robinson 1952, sec. 5). Its combination with binomial parity gives the binary-masking method used by Jones and Matiyasevich (Jones and Matiyasevich 1991, sec. 3); the parity criterion is the case modulo two of Lucas’s theorem (Lucas 1878, sec. 3, p. 52). We give its short proof and retain all witnesses of the three power calls and two divisions.
 
-**Proposition 12**. *The relation $x\preccurlyeq y$ on $\mathbb N^2$ has a complete single-fold Diophantine representation.*
+**Proposition 6.1**. *The relation $x\preccurlyeq y$ on $\mathbb N^2$ has a complete single-fold Diophantine representation.*
 
-*Proof.* Require $x\le y$ and use three calls to Proposition 11 to specify $$\begin{equation}
+*Proof.* Require $x\le y$ and use three calls to Proposition 5.2 to specify $$\begin{equation}
 \label{eq:subset-powers}
  B=2^{y+1},\qquad H=B^x,\qquad N=(B+1)^y.
 \end{equation}$$ All three bases are at least two. Introduce natural variables $s,d,r,t$ and impose $$\begin{equation}
@@ -331,11 +331,11 @@ The binomial theorem gives $$N=(B+1)^y=\sum_{j=0}^{y}\binom yj B^j.$$ Every coef
 To determine its parity, work in the polynomial ring over the field $\mathbb F_2$ with two elements. Repeated squaring gives $(1+Z)^{2^i}=1+Z^{2^i}$, and hence $$(1+Z)^y=\prod_{i:\,y_i=1}(1+Z^{2^i})
  \qquad\hbox{in }\mathbb F_2[Z].$$ Each monomial in the product is obtained by choosing some of the positions where $y_i=1$. Uniqueness of binary expansion ensures that distinct choices have distinct exponents. The coefficient of $Z^x$ is thus one precisely when $x\preccurlyeq y$. Equivalently, $\binom yx$ is odd precisely in that case. The final equation $d=2t+1$ in (eq:subset-digit) proves the required equivalence.
 
-For a true instance, the three outputs in (eq:subset-powers) and all their auxiliary variables are unique by Proposition 11. The two divisions uniquely determine $s,d,r$, and oddness uniquely determines the natural number $t=(d-1)/2$. Every inequality slack is likewise unique. Conversely, when the relation is false, either $x>y$ or the extracted digit is even, so the system has no solution. The case $x=y=0$ causes no exception: it gives $$B=2,\quad H=N=1,\quad s=r=t=0,\quad d=1.$$ Thus existence and uniqueness include every natural input pair. ◻
+For a true instance, the three outputs in (eq:subset-powers) and all their auxiliary variables are unique by Proposition 5.2. The two divisions uniquely determine $s,d,r$, and oddness uniquely determines the natural number $t=(d-1)/2$. Every inequality slack is likewise unique. Conversely, when the relation is false, either $x>y$ or the extracted digit is even, so the system has no solution. The case $x=y=0$ causes no exception: it gives $$B=2,\quad H=N=1,\quad s=r=t=0,\quad d=1.$$ Thus existence and uniqueness include every natural input pair. ◻
 
 ## One witness for a halting computation
 
-Propositions 11 and 12 provide single-fold definitions of powers and binary containment. We now use these relations to encode an entire computation by finitely many natural numbers. Determinism will determine the computation, and a clock will determine the size of the blocks used to encode it. Both features are needed: a fixed computation admits many encodings if its block size is left free. The method of recording register computations in a large power-of-two base comes from Jones and Matiyasevich’s bit-masking construction (Jones and Matiyasevich 1984); see especially the exposition in (Jones and Matiyasevich 1991, sec. 4). Determining the base from the input and computation time already appears in Chaitin’s account (Chaitin 1987, sec. 2.3 and 2.6). Here a clock and a dyadic interval determine the base. We verify both the decoding of every solution and the uniqueness of its complete auxiliary tuple.
+Propositions 5.2 and 6.1 provide single-fold definitions of powers and binary containment. We now use these relations to encode an entire computation by finitely many natural numbers. Determinism will determine the computation, and a clock will determine the size of the blocks used to encode it. Both features are needed: a fixed computation admits many encodings if its block size is left free. The method of recording register computations in a large power-of-two base comes from Jones and Matiyasevich’s bit-masking construction (Jones and Matiyasevich 1984); see especially the exposition in (Jones and Matiyasevich 1991, sec. 4). Determining the base from the input and computation time already appears in Chaitin’s account (Chaitin 1987, sec. 2.3 and 2.6). Here a clock and a dyadic interval determine the base. We verify both the decoding of every solution and the uniqueness of its complete auxiliary tuple.
 
 ### The machine model
 
@@ -347,7 +347,7 @@ A counter machine has a finite set of states, a distinguished initial state $q_*
 
 The other counters remain unchanged. The halt state has no instruction. Thus every configuration outside $h$ has exactly one successor. Time counts individual instructions, including those used to implement a subroutine. This is the classical counter instruction set of Minsky (Minsky 1961, Theorem Ia); register-machine formulations were also developed by Shepherdson and Sturgis (Shepherdson and Sturgis 1963, sec. 10, Result 10.3). We include the simulation needed for the direct tuple inputs used here, so no encoded-input convention is imported into the lemma.
 
-**Lemma 13**. *Let $n\geq 1$ and let $S\subseteq\mathbb N^n$ be recursively enumerable. There is a counter machine that, when its first $n$ counters are initialized to $a_1,\ldots,a_n$ and its remaining counters to zero, reaches its halt state if and only if $\mathbf a\in S$.*
+**Lemma 7.1**. *Let $n\geq 1$ and let $S\subseteq\mathbb N^n$ be recursively enumerable. There is a counter machine that, when its first $n$ counters are initialized to $a_1,\ldots,a_n$ and its remaining counters to zero, reaches its halt state if and only if $\mathbf a\in S$.*
 
 *Proof.* Choose a deterministic Turing machine that accepts precisely the unary input words $1^{a_1}\#\cdots1^{a_n}\#$ with $\mathbf a\in S$. Any rejecting terminal behavior can be replaced by an infinite loop, so only acceptance halts. We describe a simulation using the two instruction types above.
 
@@ -368,7 +368,7 @@ Regard an increment instruction as one directed arc, labeled $+j$. Regard a test
 
 ### A finite system for the run
 
-**Proposition 14**. *Fix $n\ge1$ and a deterministic counter machine with finitely many states and counters, instructions $\operatorname{INC}$ and $\operatorname{TESTDEC}$, and one halt state. Initialize each counter by a fixed choice of an input coordinate $a_i$ or zero. There is a finite system of integer polynomial equations in $a\in\mathbb N^n$ and natural auxiliary variables such that, for every input $a$, the complete auxiliary tuple has exactly one solution when the initialized machine halts, and no solution when it does not halt.*
+**Proposition 7.2**. *Fix $n\ge1$ and a deterministic counter machine with finitely many states and counters, instructions $\operatorname{INC}$ and $\operatorname{TESTDEC}$, and one halt state. Initialize each counter by a fixed choice of an input coordinate $a_i$ or zero. There is a finite system of integer polynomial equations in $a\in\mathbb N^n$ and natural auxiliary variables such that, for every input $a$, the complete auxiliary tuple has exactly one solution when the initialized machine halts, and no solution when it does not halt.*
 
 We first give the system using the single-fold relations $\operatorname{Pow}$ and $\preccurlyeq$. Every occurrence is a separate call with fresh auxiliary variables, as in Section 2. Inequalities use the unique slacks from that section. All sets indexing the displayed constraints are fixed finite sets of states, arcs, or counters.
 
@@ -413,7 +413,7 @@ Finally introduce $R_0,\rho_0,\eta_0$ for a clock and impose $$\begin{align}
  &b\leq\rho_0,\qquad 2\rho_0<B.\label{eq:machine-clock-scale}
 \end{align}$$ Its intended value at time $t$ is $C+t$. The last two inequalities put its final value in $[B/4,B/2)$; this leaves room for all counter digits and will select exactly one power-of-two base. We now prove that every solution has these intended meanings, and that every halting run supplies a solution.
 
-*Proof of Proposition 14.* *States and the final halt.* Take any solution. Since $B>2C$ and $C\geq 1+s$, we have $B>2s$; also $B=4b\geq 4$. By (eq:machine-JM), binary containment in $M$ means that every base-$B$ digit of $I_q$ is zero or one, with no nonzero digits outside times $0,\ldots,k-1$. The sum in (eq:machine-state-partition) has at most $s<B$ in each digit, so it has no carries. Thus exactly one state is present at each time. Similarly, (eq:machine-test-partition) partitions the times of each test state into its two branches. Consequently a nonhalt state has exactly one selected outgoing arc, and the halt state has none.
+*Proof of Proposition 7.2.* *States and the final halt.* Take any solution. Since $B>2C$ and $C\geq 1+s$, we have $B>2s$; also $B=4b\geq 4$. By (eq:machine-JM), binary containment in $M$ means that every base-$B$ digit of $I_q$ is zero or one, with no nonzero digits outside times $0,\ldots,k-1$. The sum in (eq:machine-state-partition) has at most $s<B$ in each digit, so it has no carries. Thus exactly one state is present at each time. Similarly, (eq:machine-test-partition) partitions the times of each test state into its two branches. Consequently a nonhalt state has exactly one selected outgoing arc, and the halt state has none.
 
 The digit sums on the right of (eq:machine-state-transition) are at most $|\mathcal A|<B$. Hence those equations also have no carries. They give state $q_*$ at time zero, and at every later time they give the destination of the selected arc at the preceding time. The halt mask has an exact form. Each nonhalt state occurrence selects one arc, so $\sum_{a\in\mathcal A}E_a=M-I_h$. Summing the state equations gives $$M=1+B(M-I_h),\qquad
  BI_h=1+(B-1)M=H=BJ.$$ Thus $I_h=J$: the halt state occurs precisely at time $k-1$. There is exactly one selected arc at each time $t<k-1$, and none at the final time. This also excludes earlier halts and padded records.
@@ -447,27 +447,27 @@ Since $Z_q$ selects some of the ones of $M$, the equation $V_q=M-Z_q$ gives base
 
 All state equations follow from the transitions. The zero-test constraints follow from the zero branches. Summing the actual counter updates gives (eq:machine-counter-transition), with the final digit removed before shifting; summing the clock updates gives (eq:machine-clock-update). The remaining inequalities follow from (eq:machine-unique-scale). Every power and binary-containment call is true on these arguments and therefore has its required unique auxiliary tuple. This also handles $T=0$: then $q_*=h$, $k=1$, $J=M=1$, all arc masks vanish, and every update sum is empty.
 
-*Uniqueness of the complete tuple.* In any solution, the deterministic run fixes $T$, every state, every selected branch, and every counter value. It therefore fixes $k$; the clock inequalities then fix $B$, and hence $w,b,H,J,M$. The run fixes all $I_q,Z_q,N_q,R_j,R_0$, while $V_q=M-Z_q$ fixes every $V_q$. Division by the positive $J$ fixes every $\rho_j,\eta_j$, including the clock pair. These are all the displayed variables. Each introduced argument variable is equal to an already determined polynomial expression; every inequality slack is determined by its endpoints. Finally, Propositions 11 and 12 determine all auxiliary variables in every expanded call. Their internal case selectors and inactive variables are included in that guarantee. Thus uniqueness holds for the complete tuple, not only for the numbers recording the run. ◻
+*Uniqueness of the complete tuple.* In any solution, the deterministic run fixes $T$, every state, every selected branch, and every counter value. It therefore fixes $k$; the clock inequalities then fix $B$, and hence $w,b,H,J,M$. The run fixes all $I_q,Z_q,N_q,R_j,R_0$, while $V_q=M-Z_q$ fixes every $V_q$. Division by the positive $J$ fixes every $\rho_j,\eta_j$, including the clock pair. These are all the displayed variables. Each introduced argument variable is equal to an already determined polynomial expression; every inequality slack is determined by its endpoints. Finally, Propositions 5.2 and 6.1 determine all auxiliary variables in every expanded call. Their internal case selectors and inactive variables are included in that guarantee. Thus uniqueness holds for the complete tuple, not only for the numbers recording the run. ◻
 
 ### The resulting polynomial
 
-*Proof of Theorem 1.* Given the recursively enumerable set $S\subseteq\mathbb N^n$, choose the machine of Lemma 13 and apply Proposition 14. Expand each call to a single-fold relation into its finite polynomial system, using fresh auxiliary variables, and expand all inequalities and disjoint cases according to Section 2. The number of equations and variables is finite: the machine is fixed, its state and counter sets are finite, and each relation call has a fixed finite definition. The time parameter $k$ is one natural variable; the digit expansions used in the proof introduce no additional variables indexed by its value.
+*Proof of Theorem 1.1.* Given the recursively enumerable set $S\subseteq\mathbb N^n$, choose the machine of Lemma 7.1 and apply Proposition 7.2. Expand each call to a single-fold relation into its finite polynomial system, using fresh auxiliary variables, and expand all inequalities and disjoint cases according to Section 2. The number of equations and variables is finite: the machine is fixed, its state and counter sets are finite, and each relation call has a fixed finite definition. The time parameter $k$ is one natural variable; the digit expansions used in the proof introduce no additional variables indexed by its value.
 
 Write the resulting integer polynomial equations as $F_1(\mathbf a,\mathbf z)=\cdots=F_N(\mathbf a,\mathbf z)=0$, where $\mathbf z$ includes every auxiliary coordinate, and set $$P(\mathbf a,\mathbf z)=\sum_{i=1}^N F_i(\mathbf a,\mathbf z)^2.$$ On natural tuples, $P=0$ is equivalent to the simultaneous vanishing of all $F_i$. This operation introduces no variables and preserves the solution set exactly. By the compiler proposition, that set has one element when $\mathbf a\in S$ and is empty otherwise, as asserted. ◻
 
 ## Consequences for Diophantine solvability
 
-For every finite $n\ge1$ and every recursively enumerable $S\subseteq\mathbb N^n$, Theorem 1 also gives a finite-fold representation: each input has at most one complete witness, and therefore finitely many. The stronger uniqueness assertion yields the promise undecidability result stated in the introduction. Its proof specializes one fixed representing polynomial: the degree and number of variables stay fixed, while the coefficients vary with the input.
+For every finite $n\ge1$ and every recursively enumerable $S\subseteq\mathbb N^n$, Theorem 1.1 also gives a finite-fold representation: each input has at most one complete witness, and therefore finitely many. The stronger uniqueness assertion yields the promise undecidability result stated in the introduction. Its proof specializes one fixed representing polynomial: the degree and number of variables stay fixed, while the coefficients vary with the input.
 
-*Proof of Corollary 2.* Fix a nonrecursive recursively enumerable set $S\subseteq\mathbb N$. Theorem 1, with one parameter, supplies a fixed $m\ge1$ and a fixed polynomial $P\in\mathbb Z[A,W_1,\ldots,W_m]$ representing $S$ single-fold. Choose one such $P$, put $D=\max\{1,\deg P\}$, and for each $a\in\mathbb N$ define $$F_a(W_1,\ldots,W_m)=P(a,W_1,\ldots,W_m).$$ Every $F_a$ has at most one zero in $\mathbb N^m$, and it has a zero exactly when $a\in S$. This counts the entire remaining tuple $(W_1,\ldots,W_m)$, including every subsidiary arithmetic variable. Specialization introduces no variables and does not increase total degree, so every $F_a$ satisfies the fixed bounds.
+*Proof of Corollary 1.2.* Fix a nonrecursive recursively enumerable set $S\subseteq\mathbb N$. Theorem 1.1, with one parameter, supplies a fixed $m\ge1$ and a fixed polynomial $P\in\mathbb Z[A,W_1,\ldots,W_m]$ representing $S$ single-fold. Choose one such $P$, put $D=\max\{1,\deg P\}$, and for each $a\in\mathbb N$ define $$F_a(W_1,\ldots,W_m)=P(a,W_1,\ldots,W_m).$$ Every $F_a$ has at most one zero in $\mathbb N^m$, and it has a zero exactly when $a\in S$. This counts the entire remaining tuple $(W_1,\ldots,W_m)$, including every subsidiary arithmetic variable. Specialization introduces no variables and does not increase total degree, so every $F_a$ satisfies the fixed bounds.
 
 Substitution is computable from the finite coefficient encoding of $P$ and $a$. Although the proof does not numerically specify $P$, the finite code of this one fixed polynomial can be hard-coded into a Turing machine. Hence $a\mapsto F_a$ is a computable map of encoded inputs. A hypothetical algorithm with the stated property, applied to $F_a$, would therefore decide membership in $S$, a contradiction. Every constructed input satisfies the promise, so the algorithm’s behavior outside it is irrelevant. ◻
 
-The bounds in Corollary 2 are existential: no numerical values for them or for the fixed polynomial’s coefficients are supplied. The coefficients of $F_a$, and therefore their input bit lengths, may grow with $a$. The promise permits both zero and one complete solution; it is not an exactly-one promise. The corollary makes no claim about analogous uniqueness promises for solutions over $\mathbb Z$ or $\mathbb Q$.
+The bounds in Corollary 1.2 are existential: no numerical values for them or for the fixed polynomial’s coefficients are supplied. The coefficients of $F_a$, and therefore their input bit lengths, may grow with $a$. The promise permits both zero and one complete solution; it is not an exactly-one promise. The corollary makes no claim about analogous uniqueness promises for solutions over $\mathbb Z$ or $\mathbb Q$.
 
 ## The rank and torsion of the chosen curve
 
-*Proof of Proposition 5.* For $E:y^2=x^3-25x$, we first prove $[E(\mathbb Q):2E(\mathbb Q)]\le8$, which will force rank at most one. We then exhibit a nontorsion point and determine the full torsion subgroup. For the rank bound we use the standard two-isogeny descent (Silverman 2009, III, Example 4.5, and Chapter X, Section 4, Example 4.8 and Proposition 4.9), giving the kernel and index calculations explicitly. For rational $a,b$ with $b(a^2-4b)\ne0$, write $$E_{a,b}:y^2=x^3+ax^2+bx,\qquad
+*Proof of Proposition 3.1.* For $E:y^2=x^3-25x$, we first prove $[E(\mathbb Q):2E(\mathbb Q)]\le8$, which will force rank at most one. We then exhibit a nontorsion point and determine the full torsion subgroup. For the rank bound we use the standard two-isogeny descent (Silverman 2009, III, Example 4.5, and Chapter X, Section 4, Example 4.8 and Proposition 4.9), giving the kernel and index calculations explicitly. For rational $a,b$ with $b(a^2-4b)\ne0$, write $$E_{a,b}:y^2=x^3+ax^2+bx,\qquad
  b'=a^2-4b,\qquad E'=E_{-2a,b'}.$$ Both curves are nonsingular. The following maps, with the exceptional points $O$ and $(0,0)$ sent to $O$, are isogenies: $$\begin{align}
  \phi:E_{a,b}&\longrightarrow E',&
  \phi(x,y)&=\left(\frac{y^2}{x^2},

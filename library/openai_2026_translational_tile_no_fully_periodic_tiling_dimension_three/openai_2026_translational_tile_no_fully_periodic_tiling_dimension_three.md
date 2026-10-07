@@ -12,13 +12,13 @@ For subsets $A,F$ of an abelian group $G$, write $A\oplus F=G$ when every elemen
 
 The periodic tiling conjecture asks whether every translational tile admits a periodic tiling. An explicit Euclidean formulation appears in Lagarias and Wang (1996, 346). Our conclusion in dimension three is the following.
 
-**Theorem 1**. *There is a finite nonempty set $T\subset\mathbb Z^3$ such that:*
+**Theorem 1.1**. *There is a finite nonempty set $T\subset\mathbb Z^3$ such that:*
 
 1.  *$T$ tiles $\mathbb Z^3$ by translations, but no translation set $A$ with $A\oplus T=\mathbb Z^3$ is invariant under a subgroup of finite index in $\mathbb Z^3$;*
 
 2.  *the set $\Omega=T+[0,1]^3$ tiles $\mathbb R^3$ by translations up to null sets, but no such tiling has a translation set invariant under a lattice of full rank in $\mathbb R^3$.*
 
-The distinction between a tile and a particular tiling is essential: a tile may admit both periodic and nonperiodic translation sets. The theorem excludes every periodic translation set for the constructed tile. For lattice tilings, dimension three is the smallest possible dimension for this conclusion. Newman’s finite-state argument shows that the translation set of every tiling of $\mathbb Z$ by a finite tile is periodic (Newman 1977, proof of Theorem 2). Bhattacharya proved that every finite tile of $\mathbb Z^2$ admits a periodic tiling (Bhattacharya 2020, Theorem 1.1). Greenfeld and Tao subsequently gave a quantitative version of the planar result and proved that the translation set of every tiling of $\mathbb Z^2$ by one finite tile is a disjoint union of finitely many sets, each invariant under some nonzero translation (Greenfeld and Tao 2021, Theorems 1.3(i) and 1.5). An earlier planar result of Wijshoff and Leeuwen (1984, Theorem 5.4) concerns polyominoes without holes and produces a tiling whose translation set is a single lattice. The unrestricted finite-tile theorem allows arbitrary disconnected sets and only asks for a finite-index period subgroup. For Euclidean tilings, Dios Pont et al. (2026, Theorem 1.1) prove periodic-tiling existence for rational polygonal sets, including disconnected sets and sets with holes. These positive planar results do not establish the conjecture for arbitrary bounded measurable Euclidean tiles. We use the lattice results only for the least-dimension conclusion above; the Euclidean assertion of 1 is proved directly below.
+The distinction between a tile and a particular tiling is essential: a tile may admit both periodic and nonperiodic translation sets. The theorem excludes every periodic translation set for the constructed tile. For lattice tilings, dimension three is the smallest possible dimension for this conclusion. Newman’s finite-state argument shows that the translation set of every tiling of $\mathbb Z$ by a finite tile is periodic (Newman 1977, proof of Theorem 2). Bhattacharya proved that every finite tile of $\mathbb Z^2$ admits a periodic tiling (Bhattacharya 2020, Theorem 1.1). Greenfeld and Tao subsequently gave a quantitative version of the planar result and proved that the translation set of every tiling of $\mathbb Z^2$ by one finite tile is a disjoint union of finitely many sets, each invariant under some nonzero translation (Greenfeld and Tao 2021, Theorems 1.3(i) and 1.5). An earlier planar result of Wijshoff and Leeuwen (1984, Theorem 5.4) concerns polyominoes without holes and produces a tiling whose translation set is a single lattice. The unrestricted finite-tile theorem allows arbitrary disconnected sets and only asks for a finite-index period subgroup. For Euclidean tilings, Dios Pont et al. (2026, Theorem 1.1) prove periodic-tiling existence for rational polygonal sets, including disconnected sets and sets with holes. These positive planar results do not establish the conjecture for arbitrary bounded measurable Euclidean tiles. We use the lattice results only for the least-dimension conclusion above; the Euclidean assertion of 1.1 is proved directly below.
 
 Greenfeld and Tao (2024) disproved the periodic tiling conjecture in sufficiently large dimension. Their construction first produces a tile in $\mathbb Z^2\times G_0$, with $G_0$ a finite abelian $2$-group, by encoding a Sudoku rule with an arithmetic obstruction to periodicity. The present proof follows this general strategy and the $p$-adic Sudoku formulation of Greenfeld and Tao (2025, sec. 4). We also use the idea of combining simultaneous tiling equations into one equation from Greenfeld and Tao (2024, sec. 3). The quotient-to-lattice reduction of Meyerovitch et al. (2025, Theorem 1.1 and Corollary 1.2) explains the relevance of controlling the finite factor: $\mathbb Z^2$ times a finite cyclic group is a quotient of $\mathbb Z^3$.
 
@@ -30,9 +30,9 @@ The central construction here encodes the Sudoku constraints while keeping that 
 
 A stacking construction using a fresh prime then gives one tile in $\mathbb Z^2\times\mathbb Z/Q\mathbb Z$. We supply a direct rigidification argument that passes to $\mathbb Z^3$ and also handles the unit-cube thickening in $\mathbb R^3$. Integer vertices alone would not justify restricting an arbitrary Euclidean tiling to integer translations. Our construction uses two component shapes with the same large common part and one displaced marked cube. The common part forces the component centers in a hypothetical periodic tiling onto a translated grid. Coverage of the marked cubes then forces invariance in the quotient kernel, allowing that tiling to descend. Thus the Euclidean argument includes arbitrary real translation vectors. The result concerns full periodicity; neither connectedness of the tile nor absence of every individual nonzero period is asserted.
 
-1 records the two directions maintained by these constructions. The proof is organized as follows. 2 proves the Sudoku obstruction and gives its last-nonzero-digit model. 3 constructs the cyclic group and the dependence tests; 4 forces activity and rules out periodic common solutions. 5 constructs one common solution explicitly. [sec:stacking,sec:geometry] perform stacking and the passage to three dimensions. Every construction and nonperiodicity argument needed for 1 is proved in the paper.
+1 records the two directions maintained by these constructions. The proof is organized as follows. 2 proves the Sudoku obstruction and gives its last-nonzero-digit model. 3 constructs the cyclic group and the dependence tests; 4 forces activity and rules out periodic common solutions. 5 constructs one common solution explicitly. [sec:stacking,sec:geometry] perform stacking and the passage to three dimensions. Every construction and nonperiodicity argument needed for 1.1 is proved in the paper.
 
-**Figure 1:** The two directions of the proof. The construction proceeds to the right, starting from the explicit last-nonzero-digit array in 6. To exclude full periodicity, any hypothetical periodic tiling is decoded in the reverse direction, producing a line-rule array with nonconstant columns and a vertical period. Every tiling equation at the second stage uses the same translation set, and the last stage uses the same $T$ in both the discrete and Euclidean assertions.
+**Figure 1:** The two directions of the proof. The construction proceeds to the right, starting from the explicit last-nonzero-digit array in 2.5. To exclude full periodicity, any hypothetical periodic tiling is decoded in the reverse direction, producing a line-rule array with nonconstant columns and a vertical period. Every tiling equation at the second stage uses the same translation set, and the last stage uses the same $T$ in both the discrete and Euclidean assertions.
 
 ## A word rule with no vertical period
 
@@ -41,7 +41,7 @@ We begin with a finite word constraint whose solutions on an infinite strip cann
 Fix a prime $p>200$, and set $$N=p^2,\qquad \Sigma=\mathbb F_p^\times,
     \qquad I=\{0,1,\ldots,N-1\}.$$ When an integer occurs in an expression over $\mathbb F_p$, its residue modulo $p$ is understood.
 
-**Definition 2** (Allowed words and the line rule). A word $w\colon I\to\Sigma$ is *allowed* if there are integers $a,b$, not both divisible by $p$, such that, for every $n\in I$, $$w(n)=
+**Definition 2.1** (Allowed words and the line rule). A word $w\colon I\to\Sigma$ is *allowed* if there are integers $a,b$, not both divisible by $p$, such that, for every $n\in I$, $$w(n)=
  \begin{cases}
    an+b\pmod p, & p\nmid an+b,\\[2pt]
    (an+b)/p\pmod p, & p\mid an+b\text{ and }p^2\nmid an+b.
@@ -51,7 +51,7 @@ The allowed-word constraint depends only on the residues of $a,b$ modulo $p^2$. 
 
 For every allowed word, reduction of a witnessing pair gives a nonzero affine form $\ell(n)=\bar a n+\bar b$ over $\mathbb F_p$. The word agrees with $\ell$ wherever $\ell\ne0$. A nonzero affine form has at most one zero residue class, so there are at most $N/p=p$ exceptional indices on $I$. Here and below, “nonzero affine form” means that its coefficients are not all zero; a nonzero constant form is permitted.
 
-**Lemma 3** (Global affine approximation). *If $W$ satisfies the line rule, there are $A,B,C\in\mathbb F_p$, not all zero, such that $$W(n,m)=An+Bm+C
+**Lemma 2.2** (Global affine approximation). *If $W$ satisfies the line rule, there are $A,B,C\in\mathbb F_p$, not all zero, such that $$W(n,m)=An+Bm+C
     \quad\text{whenever }An+Bm+C\ne0.$$*
 
 *Proof.* For each line $m=dn+e$ with $d\in\{-1,0,1\}$, choose the nonzero affine form $\ell_{d,e}(n)$ supplied by an allowed-word witness. Call an index on that line exceptional when $\ell_{d,e}(n)=0$.
@@ -69,28 +69,28 @@ Call a cell *good* if either $H(n,m)=0$ or $W(n,m)=H(n,m)$. We claim that four c
 
 Applying the claim to the four square rows makes those entire rows good. To adjoin a row immediately above a block of four good rows, consider its cell in column $n$. At least one of $$n+4\leq N-1\qquad\text{or}\qquad n-4\geq0$$ holds, since $N\geq8$. Choose $\varepsilon\in\{-1,1\}$ so that the four columns $n+\varepsilon,n+2\varepsilon,n+3\varepsilon,n+4\varepsilon$ are in $I$. If the new row has index $m$, the cells $$(n+j\varepsilon,m-j),\qquad 1\leq j\leq4,$$ are four consecutive good cells on a diagonal through $(n,m)$. The claim makes $(n,m)$ good. For a row immediately below a block of four good rows, use $(n+j\varepsilon,m+j)$ instead. These formulas include both edge columns of the strip. Successively adjoining rows in both directions makes every cell good, proving the lemma. ◻
 
-**Lemma 4** (Vertical nondegeneracy). *Let $H(n,m)=An+Bm+C$ be any affine form supplied by 3. Every column of $W$ is nonconstant if and only if $B\ne0$. In that case every positive vertical period of $W$ is divisible by $p$.*
+**Lemma 2.3** (Vertical nondegeneracy). *Let $H(n,m)=An+Bm+C$ be any affine form supplied by 2.2. Every column of $W$ is nonconstant if and only if $B\ne0$. In that case every positive vertical period of $W$ is divisible by $p$.*
 
 *Proof.* If $B=0$, then $An+C$ is not identically zero. Some $n\in\{0,\ldots,p-1\}$ therefore has $An+C\ne0$, and the entire column at that $n$ has the constant value $An+C$. Conversely, if $B\ne0$, then for any fixed $n$ the form $An+Bm+C$ runs through $\mathbb F_p$ as $m$ runs through a complete residue system modulo $p$. At its $p-1$ nonzero values, the entries of $W$ equal those values. Thus every column takes every symbol of $\Sigma$, and in particular is nonconstant.
 
 Suppose now that $M>0$ satisfies $W(n,m+M)=W(n,m)$ for every $(n,m)$. For a fixed $n$, choose $m$ so that both $H(n,m)$ and $H(n,m+M)$ are nonzero. There are at most two excluded residue classes, so this is possible. Equality of the two entries gives $$BM=H(n,m+M)-H(n,m)=0\quad\text{in }\mathbb F_p.$$ Since $B\ne0$, this implies $p\mid M$. ◻
 
-**Proposition 5** (The vertical-period obstruction). *There is no array $W\colon I\times\mathbb Z\to\Sigma$ satisfying the line rule, having every column nonconstant, and having a positive vertical period.*
+**Proposition 2.4** (The vertical-period obstruction). *There is no array $W\colon I\times\mathbb Z\to\Sigma$ satisfying the line rule, having every column nonconstant, and having a positive vertical period.*
 
-*Proof.* Suppose otherwise, and choose the smallest positive integer $M$ that occurs as a vertical period of any such array. Choose an array with period $M$ and an affine approximation $An+Bm+C$. By 4, $B\ne0$ and $p\mid M$.
+*Proof.* Suppose otherwise, and choose the smallest positive integer $M$ that occurs as a vertical period of any such array. Choose an array with period $M$ and an affine approximation $An+Bm+C$. By 2.3, $B\ne0$ and $p\mid M$.
 
 Choose integers $u,v$ with $A+Bu=C+Bv=0$ in $\mathbb F_p$, and replace $W$ by $$\widetilde W(n,m)=W(n,m+un+v).$$ On a line of slope $d$ and intercept $e$, this samples the original line of slope $d+u$ and intercept $e+v$, so the line rule is preserved. Each column is simply translated in its row coordinate; hence column nonconstancy and the set of vertical periods are preserved. The new affine approximation is $Bm$. Rename this normalized array $W$.
 
-Define $$W_1(n,m)=W(n,pm).$$ This array also satisfies the line rule: its line with slope $d$ and intercept $e$ is the old line with slope $pd$ and intercept $pe$. By 3, it has a nonzero affine approximation $H_1(n,m)=A_1n+B_1m+C_1$. We next prove $B_1\ne0$, which is the step needed to retain column nonconstancy under this rescaling.
+Define $$W_1(n,m)=W(n,pm).$$ This array also satisfies the line rule: its line with slope $d$ and intercept $e$ is the old line with slope $pd$ and intercept $pe$. By 2.2, it has a nonzero affine approximation $H_1(n,m)=A_1n+B_1m+C_1$. We next prove $B_1\ne0$, which is the step needed to retain column nonconstancy under this rescaling.
 
 If $B_1=0$, choose $0\leq n_0<p$ with $c=A_1n_0+C_1\ne0$. Apply the word rule for $W$ to the line $m=n-n_0$, and let $a,b$ be a witnessing pair. Away from the at most two zero residue classes of $\bar a n+\bar b$ and $B(n-n_0)$, both forms equal the array entry on that line. Since $p-2\geq2$, they agree at two distinct residues and therefore are the same affine form. In particular, $$a\equiv B\pmod p,\qquad b\equiv-Bn_0\pmod p.$$ It follows that $p\mid an_0+b$ and $p\nmid a$.
 
 For $0\leq k<p$, put $n=n_0+pk$; all these indices lie in $I$, including the largest possible value $p^2-1$. At the corresponding point of the line, the entry is $$W(n_0+pk,pk)=W_1(n_0+pk,k)=c,$$ where the last equality follows from the nonzero value $H_1(n_0+pk,k)=c$. On the other hand, $$a(n_0+pk)+b
        =p\left(\frac{an_0+b}{p}+ak\right).$$ Whenever the parenthesized expression is nonzero modulo $p$, the second case of the allowed-word rule forces this entry to equal $$\frac{an_0+b}{p}+ak\pmod p.$$ As $k$ runs from $0$ to $p-1$, these residues run through all of $\mathbb F_p$, because $p\nmid a$. Thus $p-1$ of the entries are forced to take the $p-1$ distinct nonzero values, contradicting their common value $c$. The remaining index, where the rule prescribes no value, is not needed for this contradiction.
 
-We have proved $B_1\ne0$, so every column of $W_1$ is nonconstant by 4. But $M/p$ is a positive vertical period of $W_1$, since $$W_1(n,m+M/p)=W(n,pm+M)=W(n,pm)=W_1(n,m).$$ This contradicts the choice of $M$. ◻
+We have proved $B_1\ne0$, so every column of $W_1$ is nonconstant by 2.3. But $M/p$ is a positive vertical period of $W_1$, since $$W_1(n,m+M/p)=W(n,pm+M)=W(n,pm)=W_1(n,m).$$ This contradicts the choice of $M$. ◻
 
-**Lemma 6** (A model for the line rule). *For $t\in\mathbb Z\setminus\{0\}$, let $\operatorname{ord}_p(t)$ be the largest nonnegative integer $r$ for which $p^r\mid t$, and define $$f(t)=\frac{t}{p^{\operatorname{ord}_p(t)}}\pmod p,
+**Lemma 2.5** (A model for the line rule). *For $t\in\mathbb Z\setminus\{0\}$, let $\operatorname{ord}_p(t)$ be the largest nonnegative integer $r$ for which $p^r\mid t$, and define $$f(t)=\frac{t}{p^{\operatorname{ord}_p(t)}}\pmod p,
     \qquad f(0)=1.$$ Then $f\colon\mathbb Z\to\Sigma$, and the array $W(n,m)=f(m)$ satisfies the line rule and has every column nonconstant.*
 
 *Proof.* The definition gives a nonzero residue for every nonzero integer, including negative integers. For every $r\geq0$ and $t\in\mathbb Z$ we have $f(p^rt)=f(t)$; this also holds at $t=0$ by definition.
@@ -158,14 +158,14 @@ We require exactly the following restrictions on the functions $c_i$: $$\begin{e
  \label{enc:dependence}
 \end{equation}$$ The outputs $c_i$ will encode symbols; the other outputs will be used to satisfy the activation equations.
 
-**Lemma 7**. *Fix a channel $i$ and a shift $\sigma\in\mathbb Z^2\times K$. There is a finite nonempty tile $F_{i,\sigma}\subset G$ such that, for every graph satisfying (enc:graph), $$A\oplus F_{i,\sigma}=G
+**Lemma 3.1**. *Fix a channel $i$ and a shift $\sigma\in\mathbb Z^2\times K$. There is a finite nonempty tile $F_{i,\sigma}\subset G$ such that, for every graph satisfying (enc:graph), $$A\oplus F_{i,\sigma}=G
  \quad\Longleftrightarrow\quad
  c_i(b-\sigma)=c_i(b)\text{ for every }b\in\mathbb Z^2\times K.$$ This equation imposes no restriction on the graph’s other outputs.*
 
 *Proof.* Choose any lift $g\in G$ of $\sigma$ with $c_i$-coordinate zero, and partition $H_0$ into $$E_0^{(i)}=\{h\in H_0:c_i(h)=0\},\qquad
  E_{\ne0}^{(i)}=H_0\setminus E_0^{(i)}.$$ Set $$F_{i,\sigma}=E_{\ne0}^{(i)}\sqcup(g+E_0^{(i)}).$$ The union is disjoint because its two parts have, respectively, nonzero and zero $c_i$-coordinates. Fix a target base $b$. The unique graph point above $b$, together with $E_{\ne0}^{(i)}$, covers exactly those points in that fibre whose $c_i$-coordinate differs from $c_i(b)$, once each. The graph point above $b-\sigma$, together with $g+E_0^{(i)}$, covers exactly the points whose $c_i$-coordinate is $c_i(b-\sigma)$, once each. In both assertions, every choice of the other outputs and high coordinates is attained exactly once, since those offsets range freely in $E_0^{(i)}$. The two contributions partition the target fibre precisely when the displayed equality of useful outputs holds. ◻
 
-Apply 7, for each $i$, to a generator of every $K_\ell$ with $\ell\ne i$, keeping all other base coordinates fixed. This removes dependence on the other low inputs. For an ordinary channel $n$, also apply it to the horizontal shift $u_n$ with zero low-coordinate shift. Since $\ker L_n=\mathbb Zu_n$, the remaining dependence on $x$ factors through $L_n(x)$. For each seed use instead the two horizontal shifts $(p^2,0)$ and $(0,p^2)$, again with zero low-coordinate shift. These give precisely dependence on $s(x)$. There are only finitely many such generators and tiles, and their equations are equivalent to (enc:dependence). In particular, they leave all the functions $\beta_i$ and $z$ unrestricted.
+Apply 3.1, for each $i$, to a generator of every $K_\ell$ with $\ell\ne i$, keeping all other base coordinates fixed. This removes dependence on the other low inputs. For an ordinary channel $n$, also apply it to the horizontal shift $u_n$ with zero low-coordinate shift. Since $\ker L_n=\mathbb Zu_n$, the remaining dependence on $x$ factors through $L_n(x)$. For each seed use instead the two horizontal shifts $(p^2,0)$ and $(0,p^2)$, again with zero low-coordinate shift. These give precisely dependence on $s(x)$. There are only finitely many such generators and tiles, and their equations are equivalent to (enc:dependence). In particular, they leave all the functions $\beta_i$ and $z$ unrestricted.
 
 For a graph with these dependences, write $g_{i,x}:K_i\to P_i$ for its useful output at $x$. Define its *active labels* by $$\mathcal A_i(x)=
  \bigl\{j\in J_i:\text{there exist }w,w'\in K_i
@@ -174,7 +174,7 @@ For a graph with these dependences, write $g_{i,x}:K_i\to P_i$ for its useful ou
 
 ### A cycle test for simultaneous activity
 
-**Lemma 8** (Exclusion of simultaneous activity). *Let $C=(i_1,\ldots,i_t)$ be a nonempty cyclically ordered list of distinct channels, and choose a label $j(i)\in J_i$ for each $i\in C$. There is a finite family of finite nonempty tiles such that a graph satisfying (enc:dependence) tiles with every member of this family if and only if, at every $x\in\mathbb Z^2$, at least one of the chosen labels $j(i)$ is inactive.*
+**Lemma 3.2** (Exclusion of simultaneous activity). *Let $C=(i_1,\ldots,i_t)$ be a nonempty cyclically ordered list of distinct channels, and choose a label $j(i)\in J_i$ for each $i\in C$. There is a finite family of finite nonempty tiles such that a graph satisfying (enc:dependence) tiles with every member of this family if and only if, at every $x\in\mathbb Z^2$, at least one of the chosen labels $j(i)$ is inactive.*
 
 *Proof.* For each $i\in C$, let $\operatorname{prev}(i)$ denote the preceding channel in the cycle. Choose arbitrary maps $$d_i:P_{\operatorname{prev}(i)}\longrightarrow U_{i,j(i)}.$$ For $e=(e_i)_{i\in\mathcal I}\in P$, put $$d_i[e]=
  \begin{cases}
@@ -204,7 +204,7 @@ Conversely, suppose every chosen label is active at some $x$. For each $i\in C$ 
  \varepsilon_i:=g_{i,x}(w_i)-g_{i,x}(w_i')\ne0.$$ Set $k_i=w_i$ on the cycle, and choose the other $k_i$ arbitrarily. Extend $\varepsilon$ by zero off $C$ to an element of $P$. For each $i\in C$, choose a map with $$d_i(0)=0,\qquad
  d_i(\varepsilon_{\operatorname{prev}(i)})=w_i-w_i'.$$ The two specified arguments are distinct, so these prescriptions extend to maps on the whole domain. They are among the maps tested in the finite family. At this base, the distinct inputs $0$ and $\varepsilon$ have the same image under (enc:permutation): on $C$ their outputs are respectively $g_{i,x}(w_i)$ and $\varepsilon_i+g_{i,x}(w_i')$, and off $C$ they coincide as well. The permutation condition fails. This proves both directions. ◻
 
-Let $\mathcal W\subseteq\Sigma^N$ be the finite set of allowed words from the word rule. We impose the following specific instances of 8:
+Let $\mathcal W\subseteq\Sigma^N$ be the finite set of allowed words from the word rule. We impose the following specific instances of 3.2:
 
 1.  For every $w\in\Sigma^N\setminus\mathcal W$, use the cycle $(0,1,\ldots,N-1)$ with label $j(n)=w(n)$.
 
@@ -277,7 +277,7 @@ For a seed $i\in\{\eta_1,\eta_2\}$, let $i'$ denote the other seed. For every $(
  s(h)=\tau,\qquad h_1\equiv0\pmod{a_{i'}}.
 \end{equation}$$ There is no slope restriction in this case. Writing $\tau=(\tau_1,\tau_2)\in(\mathbb Z/p^2\mathbb Z)^2$, the first coordinate is prescribed modulo the pairwise coprime integers $r_i,a_i,b_i,p^2,a_{i'}$, while the second coordinate only needs to satisfy $h_2\equiv\tau_2\pmod{p^2}$. Again there are infinitely many choices, so take all horizontal offsets within this seed tile to be distinct. Define $$F_i^{\mathrm{act}}
  =\bigcup_{(l,\delta,\tau)\in K_i\times\Delta_i\times S}
-    \mathcal B_i\bigl(h^{(i)}_{l,\delta,\tau},e_\delta;\{0\}\bigr).$$ Thus an ordinary batch varies the $z$-offset freely, whereas a seed batch has $z$-offset zero. The congruence involving $a_{i'}$ will allow both seed tests to hold with one common $z$-output in the construction of 14.
+    \mathcal B_i\bigl(h^{(i)}_{l,\delta,\tau},e_\delta;\{0\}\bigr).$$ Thus an ordinary batch varies the $z$-offset freely, whereas a seed batch has $z$-offset zero. The congruence involving $a_{i'}$ will allow both seed tests to hold with one common $z$-output in the construction of 5.2.
 
 All unions just defined are disjoint unions of finite sets, because different batches have different horizontal offsets. In particular, the repeated entries of the auxiliary shift list do not introduce weighted tile elements. These tiles are nonempty, and direct counting gives, for every channel $i$, $$\abs{F_i^{\mathrm{act}}}
    =D\prod_{\ell\in\mathcal I}r_\ell\abs{P_\ell}
@@ -285,7 +285,7 @@ All unions just defined are disjoint unions of finite sets, because different ba
 
 ### Exact coverage in a fibre
 
-**Lemma 9** (Activation fibre criterion). *Suppose $A\oplus H_0=G$, so that $A$ is a graph over $(x,k)$. For a target base point $(x,k)$ and a batch with horizontal offset $h$, write $$\begin{equation}
+**Lemma 4.1** (Activation fibre criterion). *Suppose $A\oplus H_0=G$, so that $A$ is a graph over $(x,k)$. For a target base point $(x,k)$ and a batch with horizontal offset $h$, write $$\begin{equation}
 \label{act:source-base}
  x'=x-h,\qquad k_i'=k_i-l,\qquad k_\ell'=k_\ell\quad(\ell\ne i).
 \end{equation}$$ For an ordinary channel $i$, the equation $A\oplus F_i^{\mathrm{act}}=G$ holds if and only if, at every target base point, the map $$\begin{equation}
@@ -308,16 +308,16 @@ In particular, exact coverage forces every value of the target $c_i$ to occur $r
 
 ### Every required channel is active
 
-**Lemma 10** (Ordinary activation). *Every ordinary channel has at least one active label at every $x\in\mathbb Z^2$ in any common solution of the equations specified so far.*
+**Lemma 4.2** (Ordinary activation). *Every ordinary channel has at least one active label at every $x\in\mathbb Z^2$ in any common solution of the equations specified so far.*
 
 *Proof.* Suppose channel $i$ has no active label at some $x$. A function on the finite product $K_i=\prod_{j\in J_i}\mathbb Z/r_{ij}\mathbb Z$ that is independent of every digit is constant: any two inputs can be joined by changing one digit at a time. Thus $g_{i,x}$ has a constant value $c_0\in P_i$. By the dependence condition (enc:dependence) and the equality $L_i(x-h)=L_i(x)$, every source in the activation test at $(x,k)$ has $c_i(x',k')=c_0$. For each $\delta$ there are $r_i$ choices of $l$. The number of batches giving any target value $c\in P_i$ is therefore $$r_i\mu_i(c-c_0).$$ The fibre criterion requires this number to be $r_i$ for every $c$. That is impossible because $\mu_i$ is not constant. ◻
 
-**Lemma 11** (Seed activation). *Each of the two seeds has its label active at some point of $\mathbb Z^2$ in any common solution of the equations specified so far.*
+**Lemma 4.3** (Seed activation). *Each of the two seeds has its label active at some point of $\mathbb Z^2$ in any common solution of the equations specified so far.*
 
 *Proof.* Fix a seed $i$ and suppose it is nowhere active. The dependence condition and the absence of activity give a function $q:S\to P_i$ such that $c_i(x,k)=q(s(x))$ for every base point. Define its nonnegative integer histogram by $$Q(\alpha,\xi)
  =\abs{\{s\in S:q(s)=(\alpha,\xi)\}},
  \qquad
- \sum_{(\alpha,\xi)\in P_i}Q(\alpha,\xi)=D.$$ At any target base point and for a fixed $\delta$, the source pairs $$(s(x'),k_i')=(s(x)-\tau,k_i-l)$$ run once through $S\times K_i$ as $(\tau,l)$ varies. Thus the number of seed batches with useful output $c\in P_i$ is $r_i\sum_{\delta\in\Delta_i}Q(c-e_\delta)$. The necessary marginal count from 9, divided by $r_i$, yields $$(Q*\mu_i)(c)=D\qquad(c\in P_i),$$ where $(Q*\mu_i)(c)=\sum_{e\in P_i}\mu_i(e)Q(c-e)$ is convolution on the finite group $P_i$. Convolution with the constant function $1$ already equals $D$, so $Q*\omega_i=0$. Written out, this says $$\begin{equation}
+ \sum_{(\alpha,\xi)\in P_i}Q(\alpha,\xi)=D.$$ At any target base point and for a fixed $\delta$, the source pairs $$(s(x'),k_i')=(s(x)-\tau,k_i-l)$$ run once through $S\times K_i$ as $(\tau,l)$ varies. Thus the number of seed batches with useful output $c\in P_i$ is $r_i\sum_{\delta\in\Delta_i}Q(c-e_\delta)$. The necessary marginal count from 4.1, divided by $r_i$, yields $$(Q*\mu_i)(c)=D\qquad(c\in P_i),$$ where $(Q*\mu_i)(c)=\sum_{e\in P_i}\mu_i(e)Q(c-e)$ is convolution on the finite group $P_i$. Convolution with the constant function $1$ already equals $D$, so $Q*\omega_i=0$. Written out, this says $$\begin{equation}
 \label{act:mixed-difference}
  Q(\alpha,\xi)-Q(\alpha-1,\xi)
  -Q(\alpha,\xi-1)+Q(\alpha-1,\xi-1)=0.
@@ -332,22 +332,22 @@ We spell out the integer and positivity consequences of this identity. For each 
 
 The graph, dependence, exclusion, and activation equations now form a finite system of tiling equations in $G$. Its solvability will be proved in the next section. We can already exclude all fully periodic common solutions.
 
-**Proposition 12**. *No common solution of this finite system is invariant under a finite-index subgroup of $G$.*
+**Proposition 4.4**. *No common solution of this finite system is invariant under a finite-index subgroup of $G$.*
 
-*Proof.* Let $A$ be any common solution. Fix a total ordering of $\Sigma$. For each ordinary channel $n$ and integer $m$, define $$W(n,m)=\min\mathcal A_n((0,m)),$$ where the minimum is taken in that ordering. This is defined by 10. The dependence condition implies that $\mathcal A_n(x)$ depends only on $L_n(x)$; since $L_n(0,m)=m$, the selected symbol at any $x$ is exactly $W(n,L_n(x))$.
+*Proof.* Let $A$ be any common solution. Fix a total ordering of $\Sigma$. For each ordinary channel $n$ and integer $m$, define $$W(n,m)=\min\mathcal A_n((0,m)),$$ where the minimum is taken in that ordering. This is defined by 4.2. The dependence condition implies that $\mathcal A_n(x)$ depends only on $L_n(x)$; since $L_n(0,m)=m$, the selected symbol at any $x$ is exactly $W(n,L_n(x))$.
 
-For any integers $d,e$, consider $x=(d,e)$. If the word $(W(n,dn+e))_{0\le n<N}$ were forbidden, all its selected labels would be active at $x$. This contradicts the corresponding exclusion equations, by 8. Hence $W$ satisfies the line rule.
+For any integers $d,e$, consider $x=(d,e)$. If the word $(W(n,dn+e))_{0\le n<N}$ were forbidden, all its selected labels would be active at $x$. This contradicts the corresponding exclusion equations, by 3.2. Hence $W$ satisfies the line rule.
 
-By 11, for each $t\in\{1,2\}$ there is a point $x^{(t)}$ where the label of $\eta_t$ is active. The seed-pair exclusions imply that $\mathcal A_n(x^{(t)})$ contains no symbol other than $t$. Since this set is nonempty, it equals $\{t\}$. Therefore $$W\bigl(n,L_n(x^{(1)})\bigr)=1,
+By 4.3, for each $t\in\{1,2\}$ there is a point $x^{(t)}$ where the label of $\eta_t$ is active. The seed-pair exclusions imply that $\mathcal A_n(x^{(t)})$ contains no symbol other than $t$. Since this set is nonempty, it equals $\{t\}$. Therefore $$W\bigl(n,L_n(x^{(1)})\bigr)=1,
  \qquad
  W\bigl(n,L_n(x^{(2)})\bigr)=2
  \quad\text{for every }0\le n<N.$$ The two arguments in each column must be distinct, and every column of $W$ is nonconstant.
 
-Suppose now that $A$ is invariant under a finite-index subgroup $\Lambda\le G$. Consider the actual group element $$e_{\mathrm v}=\bigl((0,1),0_V\bigr)\in G.$$ Its coset has finite order in $G/\Lambda$, so some integer $M>0$ satisfies $M e_{\mathrm v}\in\Lambda$. We thus obtain a period with *zero finite-coordinate component*: $$A+\bigl((0,M),0_V\bigr)=A.$$ Translation by this element takes the unique graph point above $(x,k)$ to the unique graph point above $(x+(0,M),k)$ and leaves all useful outputs unchanged. It follows that every active-label set is unchanged under $x\mapsto x+(0,M)$. At $x=(0,m)$ this gives $W(n,m+M)=W(n,m)$ for all $n,m$. The array is therefore vertically periodic, satisfies the line rule, and has every column nonconstant, contradicting 5. ◻
+Suppose now that $A$ is invariant under a finite-index subgroup $\Lambda\le G$. Consider the actual group element $$e_{\mathrm v}=\bigl((0,1),0_V\bigr)\in G.$$ Its coset has finite order in $G/\Lambda$, so some integer $M>0$ satisfies $M e_{\mathrm v}\in\Lambda$. We thus obtain a period with *zero finite-coordinate component*: $$A+\bigl((0,M),0_V\bigr)=A.$$ Translation by this element takes the unique graph point above $(x,k)$ to the unique graph point above $(x+(0,M),k)$ and leaves all useful outputs unchanged. It follows that every active-label set is unchanged under $x\mapsto x+(0,M)$. At $x=(0,m)$ this gives $W(n,m+M)=W(n,m)$ for all $n,m$. The array is therefore vertically periodic, satisfies the line rule, and has every column nonconstant, contradicting 2.4. ◻
 
 ## A common solution of the tiling equations
 
-We now construct one graph satisfying all the equations of [sec:encoding,sec:activation]. The useful output of each ordinary channel will activate exactly the symbol $f(L_i(x))$ from 6. The high coordinates will record positions within labelled blocks. A further labelling of the horizontal residue set $S$ will let the two seed tests use a single common output $z$.
+We now construct one graph satisfying all the equations of [sec:encoding,sec:activation]. The useful output of each ordinary channel will activate exactly the symbol $f(L_i(x))$ from 2.5. The high coordinates will record positions within labelled blocks. A further labelling of the horizontal residue set $S$ will let the two seed tests use a single common output $z$.
 
 ### Labelled blocks and their inverse map
 
@@ -361,7 +361,7 @@ Define a map $C_{i,j}:K_i\to P_i$ and, for each integer $t$, a permutation $T_{i
 
 The following inverse calculation is the reason for the fibre orderings in [act:fibre-orderings].
 
-**Lemma 13** (Block inverse). *Fix $i,j$, a target horizontal coordinate $x_1\in\mathbb Z$, and a target low coordinate $k_i\in K_i$. For each $(l,\delta)\in K_i\times\Delta_i$, choose an integer $h_1(l,\delta)$ satisfying $$h_1(l,\delta)\equiv l\pmod{r_i},\qquad
+**Lemma 5.1** (Block inverse). *Fix $i,j$, a target horizontal coordinate $x_1\in\mathbb Z$, and a target low coordinate $k_i\in K_i$. For each $(l,\delta)\in K_i\times\Delta_i$, choose an integer $h_1(l,\delta)$ satisfying $$h_1(l,\delta)\equiv l\pmod{r_i},\qquad
  h_1(l,\delta)\equiv\rho^a(\delta)\pmod{a_i},\qquad
  h_1(l,\delta)\equiv\rho^b(\delta)\pmod{b_i}.$$ Then the map $$\begin{equation}
 \label{model:block-map}
@@ -442,18 +442,18 @@ For a seed $i$, its digit set is the singleton $\{*\}$. Abbreviate $C_{i,*}$ and
 
 ### The inverse for each seed test
 
-We verify both seed equations using the same functions (model:shared-output) and (model:seed-outputs). Fix a seed $i$, write $i'$ for the other seed, and fix a target base $(x,k)$. The batch indexed by $(l,\delta,\tau)$ has a predetermined offset $h=h(l,\delta,\tau)$. Its source satisfies $$x'=x-h,\qquad s'=s(x')=s(x)-\tau,\qquad k_i'=k_i-l.$$ In addition to the congruences used by 13, the seed offsets satisfy $$\begin{equation}
+We verify both seed equations using the same functions (model:shared-output) and (model:seed-outputs). Fix a seed $i$, write $i'$ for the other seed, and fix a target base $(x,k)$. The batch indexed by $(l,\delta,\tau)$ has a predetermined offset $h=h(l,\delta,\tau)$. Its source satisfies $$x'=x-h,\qquad s'=s(x')=s(x)-\tau,\qquad k_i'=k_i-l.$$ In addition to the congruences used by 5.1, the seed offsets satisfy $$\begin{equation}
 \label{model:other-seed-congruence}
  h_1\equiv0\pmod{a_{i'}}.
 \end{equation}$$ We will recover a unique batch from every target $$\bigl(c_i^*,\beta_i^*,z^*\bigr)
  \in P_i\times K_i\times\mathbb Z/D\mathbb Z,
- \qquad c_i^*=(\alpha^*,\xi^*).$$ By 9, this is exactly the required tiling property. Put $s''=\lambda^{-1}(z^*)$. Because $R(x_1')$ preserves each label space, the points $s'$ and $s''$ must be in the same region and the same copy of its label space.
+ \qquad c_i^*=(\alpha^*,\xi^*).$$ By 4.1, this is exactly the required tiling property. Put $s''=\lambda^{-1}(z^*)$. Because $R(x_1')$ preserves each label space, the points $s'$ and $s''$ must be in the same region and the same copy of its label space.
 
 ##### The seed is active at the source.
 
 Suppose $s''\in S_i$. In this region the only label coordinate belongs to the other seed $i'$. Equation (model:other-seed-congruence) gives $$y_{i'}(s'')=y_{i'}(s')+x_1-h_1
             =y_{i'}(s')+x_1
- \quad\text{in }\mathbb Z/a_{i'}\mathbb Z.$$ Thus $s'$ is uniquely determined by $s''$: preserve its label-space identity and subtract $x_1$ from its label. Equivalently, $s'=R(-x_1)s''$ within this region. We now know $\tau=s(x)-s'$. For this fixed $\tau$, apply 13 to the offsets $h_1(l,\delta,\tau)$ and the fixed seed partition. The appropriate formula (model:a-inverse) or (model:b-inverse) recovers $\delta$; the source label then fixes $k_i'$ and $l$. The resulting source has the prescribed $s'$ and sends its $z$-coordinate to $z^*$. Every target in this case therefore has exactly one preimage.
+ \quad\text{in }\mathbb Z/a_{i'}\mathbb Z.$$ Thus $s'$ is uniquely determined by $s''$: preserve its label-space identity and subtract $x_1$ from its label. Equivalently, $s'=R(-x_1)s''$ within this region. We now know $\tau=s(x)-s'$. For this fixed $\tau$, apply 5.1 to the offsets $h_1(l,\delta,\tau)$ and the fixed seed partition. The appropriate formula (model:a-inverse) or (model:b-inverse) recovers $\delta$; the source label then fixes $k_i'$ and $l$. The resulting source has the prescribed $s'$ and sends its $z$-coordinate to $z^*$. Every target in this case therefore has exactly one preimage.
 
 ##### The seed is inactive at the source.
 
@@ -474,24 +474,24 @@ The definitions (model:ordinary-outputs), (model:shared-output), and (model:seed
 
 The inverse calculations hold for every integer $x_1$, including negative values, since all rotations use addition in the specified finite label groups. They use only the stated residues of $h_1$, together with $s(h)=\tau$ in a seed test and $L_i(h)=0$ in an ordinary test. Thus any choices of the permitted Chinese remainder lifts, including those made to separate distinct batches, give the same verification. The actual integer $x_1$ in the high outputs and in $z$ causes no extra constraint: the dependence equations (enc:dependence) restrict only the useful outputs $c_i$, not $\beta_i$ or $z$. The useful outputs have exactly those prescribed dependencies, and all activation equations have just been checked on this one graph.
 
-It remains to check the exclusion equations. At every $x$, the unique active ordinary word is $$\bigl(f(L_0(x)),\ldots,f(L_{N-1}(x))\bigr),$$ which is allowed by 6. Hence no forbidden ordinary word has all its labels active. If the seed $\eta_t$ is active at $x$, then (model:seed-regions) gives $L_n(x)\equiv t\pmod p$ for every ordinary $n$. Since $t\in\{1,2\}$ is nonzero modulo $p$, we have $f(L_n(x))=t$. No forbidden seed and ordinary-symbol pair is simultaneously active either. 8 now verifies every exclusion tile.
+It remains to check the exclusion equations. At every $x$, the unique active ordinary word is $$\bigl(f(L_0(x)),\ldots,f(L_{N-1}(x))\bigr),$$ which is allowed by 2.5. Hence no forbidden ordinary word has all its labels active. If the seed $\eta_t$ is active at $x$, then (model:seed-regions) gives $L_n(x)\equiv t\pmod p$ for every ordinary $n$. Since $t\in\{1,2\}$ is nonzero modulo $p$, we have $f(L_n(x))=t$. No forbidden seed and ordinary-symbol pair is simultaneously active either. 3.2 now verifies every exclusion tile.
 
-Combining this common solution with the obstruction already proved in 12 yields the required intermediate result.
+Combining this common solution with the obstruction already proved in 4.4 yields the required intermediate result.
 
-**Theorem 14**. *There are a finite cyclic group $V$ and finitely many nonempty finite sets $F_1,\ldots,F_s\subset G=\mathbb Z^2\times V$ for which the simultaneous tiling equations $$A\oplus F_\nu=G\qquad(1\leq\nu\leq s)$$ have a common solution, but no common solution is invariant under a finite-index subgroup of $G$.*
+**Theorem 5.2**. *There are a finite cyclic group $V$ and finitely many nonempty finite sets $F_1,\ldots,F_s\subset G=\mathbb Z^2\times V$ for which the simultaneous tiling equations $$A\oplus F_\nu=G\qquad(1\leq\nu\leq s)$$ have a common solution, but no common solution is invariant under a finite-index subgroup of $G$.*
 
-*Proof.* Use the graph, dependence, exclusion, and activation tiles constructed in [sec:encoding,sec:activation]. They are finite nonempty sets, and their finite coordinate group $V$ is cyclic. The graph constructed in this section solves all their equations. 12 excludes every fully periodic common solution. ◻
+*Proof.* Use the graph, dependence, exclusion, and activation tiles constructed in [sec:encoding,sec:activation]. They are finite nonempty sets, and their finite coordinate group $V$ is cyclic. The graph constructed in this section solves all their equations. 4.4 excludes every fully periodic common solution. ◻
 
 ## Stacking the system into one tile
 
-We now replace the finite system of 14 by one translational tiling equation. The extra finite coordinate must preserve cyclicity, so we use a fresh prime cyclic group. The argument is a version of the stacking construction in Greenfeld and Tao (2024, Theorem 3.1 and Lemma 3.2), with earlier consolidation results in Greenfeld and Tao (2023, Theorem 1.15 and Section 3). We give the partition and uniqueness arguments in full, choosing a fresh prime to retain the cyclic finite factor.
+We now replace the finite system of 5.2 by one translational tiling equation. The extra finite coordinate must preserve cyclicity, so we use a fresh prime cyclic group. The argument is a version of the stacking construction in Greenfeld and Tao (2024, Theorem 3.1 and Lemma 3.2), with earlier consolidation results in Greenfeld and Tao (2023, Theorem 1.15 and Section 3). We give the partition and uniqueness arguments in full, choosing a fresh prime to retain the cyclic finite factor.
 
-**Lemma 15** (A partition with full difference sets). *For every positive integer $s$ and every finite set of primes, there is a prime $q$ outside that set and a partition $$\mathbb Z/q\mathbb Z=E_1\sqcup\cdots\sqcup E_s$$ into nonempty sets satisfying $E_\nu-E_\nu=\mathbb Z/q\mathbb Z$ for every $\nu$.*
+**Lemma 6.1** (A partition with full difference sets). *For every positive integer $s$ and every finite set of primes, there is a prime $q$ outside that set and a partition $$\mathbb Z/q\mathbb Z=E_1\sqcup\cdots\sqcup E_s$$ into nonempty sets satisfying $E_\nu-E_\nu=\mathbb Z/q\mathbb Z$ for every $\nu$.*
 
 *Proof.* Choose a sufficiently large odd prime $q$, and color the elements of $\mathbb Z/q\mathbb Z$ independently and uniformly with $s$ colors. Fix a nonzero $d\in\mathbb Z/q\mathbb Z$ and a color $\nu$. Since $q$ is prime, the elements $0,d,2d,\ldots,(q-1)d$ form one cycle. The pairs $$(0,d),\ (2d,3d),\ldots,
  ((q-3)d,(q-2)d)$$ are disjoint, and the second element minus the first is $d$ in every pair. The probability that a given pair has color $\nu$ at both ends is $s^{-2}$; these events are independent across the pairs. Therefore the probability that $d\notin E_\nu-E_\nu$ is at most $$(1-s^{-2})^{\lfloor q/2\rfloor}.$$ By the union bound, the probability that some color fails to realize some nonzero difference is at most $$s(q-1)(1-s^{-2})^{\lfloor q/2\rfloor}.$$ For $s=1$ this is zero, and for fixed $s>1$ it tends to zero as $q$ tends to infinity. Choose $q$ large enough that the bound is less than one, also avoiding the specified finite set of primes. A successful coloring gives every nonzero difference in every color. Each color class is consequently nonempty, which also gives the zero difference. ◻
 
-**Proposition 16** (Stacking and periodicity). *Let $H$ be an abelian group, let $F_1,\ldots,F_s\subset H$ be finite nonempty sets, and let $E_1,\ldots,E_s$ be a partition as in 15. Define $$F^{\mathrm{st}}=\bigcup_{\nu=1}^s(F_\nu\times E_\nu)
+**Proposition 6.2** (Stacking and periodicity). *Let $H$ be an abelian group, let $F_1,\ldots,F_s\subset H$ be finite nonempty sets, and let $E_1,\ldots,E_s$ be a partition as in 6.1. Define $$F^{\mathrm{st}}=\bigcup_{\nu=1}^s(F_\nu\times E_\nu)
  \subset H\times\mathbb Z/q\mathbb Z.$$ There is a common solution to $A\oplus F_\nu=H$ for all $\nu$ if and only if $F^{\mathrm{st}}$ tiles $H\times\mathbb Z/q\mathbb Z$. Moreover, a fully periodic tiling by $F^{\mathrm{st}}$ gives a fully periodic common solution, and a fully periodic common solution gives a fully periodic tiling by $F^{\mathrm{st}}$.*
 
 *Proof.* If $A$ is a common solution, then $A\times\{0\}$ is a tiling set for $F^{\mathrm{st}}$: for a target $(g,t)$, the partition of $\mathbb Z/q\mathbb Z$ selects a unique $\nu$ with $t\in E_\nu$, and the equation $A\oplus F_\nu=H$ selects a unique $g=a+f$. If $A$ has a finite-index period subgroup $P\leq H$, then $P\times\{0\}$ has finite index in $H\times\mathbb Z/q\mathbb Z$ and preserves this tiling set.
@@ -508,24 +508,24 @@ Projection $\operatorname{pr}:H\times\mathbb Z/q\mathbb Z\to H$ is injective on 
 
 Finally, if $B+P=B$ for a finite-index subgroup $P\leq H\times\mathbb Z/q\mathbb Z$, then $A+\operatorname{pr}(P)=A$. The induced map $$(H\times\mathbb Z/q\mathbb Z)/P\longrightarrow H/\operatorname{pr}(P)$$ is surjective, so $\operatorname{pr}(P)$ has finite index. This proves the periodicity assertion. ◻
 
-**Corollary 17** (One tile with a cyclic finite coordinate). *For some positive integer $Q$, there is a finite nonempty set $F\subset\Gamma=\mathbb Z^2\times\mathbb Z/Q\mathbb Z$ which tiles $\Gamma$ but admits no fully periodic tiling.*
+**Corollary 6.3** (One tile with a cyclic finite coordinate). *For some positive integer $Q$, there is a finite nonempty set $F\subset\Gamma=\mathbb Z^2\times\mathbb Z/Q\mathbb Z$ which tiles $\Gamma$ but admits no fully periodic tiling.*
 
-*Proof.* Apply 16 to the finite system from 14 in $G=\mathbb Z^2\times V$. Choose the prime $q$ in 15 not to divide $|V|$. Since $V$ is cyclic, $V\times\mathbb Z/q\mathbb Z$ is cyclic of order $Q=q|V|$: a pair of generators has order $Q$ by coprimality. The common solution gives a tiling by the stacked tile, and a fully periodic stacked tiling would give a fully periodic common solution, contrary to 14. Identify the finite product with $\mathbb Z/Q\mathbb Z$ and call the stacked tile $F$. Since every system tile has cardinality $M=|H_0|$, the disjoint stacking gives $|F|=qM$. ◻
+*Proof.* Apply 6.2 to the finite system from 5.2 in $G=\mathbb Z^2\times V$. Choose the prime $q$ in 6.1 not to divide $|V|$. Since $V$ is cyclic, $V\times\mathbb Z/q\mathbb Z$ is cyclic of order $Q=q|V|$: a pair of generators has order $Q$ by coprimality. The common solution gives a tiling by the stacked tile, and a fully periodic stacked tiling would give a fully periodic common solution, contrary to 5.2. Identify the finite product with $\mathbb Z/Q\mathbb Z$ and call the stacked tile $F$. Since every system tile has cardinality $M=|H_0|$, the disjoint stacking gives $|F|=qM$. ◻
 
 ## Passing to three-dimensional space
 
-It remains to remove the finite coordinate in 17. We construct a finite tile in $\mathbb Z^3$ whose unit-cube thickening also excludes periodic tilings with arbitrary real translation vectors. Quotient-to-lattice reductions are studied by Meyerovitch et al. (2025, Theorem 1.1), building on earlier rigid tile constructions such as Greenfeld and Tao (2023, Lemma 9.3). The need to constrain real translation vectors also appears in the Euclidean reduction of Greenfeld and Tao (2024, Theorem 2.1 and Lemma 2.2). The argument below proves both required statements directly for the same finite tile and its unit-cube thickening.
+It remains to remove the finite coordinate in 6.3. We construct a finite tile in $\mathbb Z^3$ whose unit-cube thickening also excludes periodic tilings with arbitrary real translation vectors. Quotient-to-lattice reductions are studied by Meyerovitch et al. (2025, Theorem 1.1), building on earlier rigid tile constructions such as Greenfeld and Tao (2023, Lemma 9.3). The need to constrain real translation vectors also appears in the Euclidean reduction of Greenfeld and Tao (2024, Theorem 2.1 and Lemma 2.2). The argument below proves both required statements directly for the same finite tile and its unit-cube thickening.
 
 Let $$\pi:\mathbb Z^3\longrightarrow\Gamma,\qquad
  \pi(a_1,a_2,a_3)=(a_1,a_2,a_3\bmod Q),
- \qquad w=(0,0,Q).$$ Thus $\ker\pi=\mathbb Zw$. Translate the tile $F$ of 17 so that $0\in F$, and choose a finite set $U\subset\mathbb Z^3$ containing $0$ on which $\pi$ is a bijection onto $F$. In particular, $$\begin{equation}
+ \qquad w=(0,0,Q).$$ Thus $\ker\pi=\mathbb Zw$. Translate the tile $F$ of 6.3 so that $0\in F$, and choose a finite set $U\subset\mathbb Z^3$ containing $0$ on which $\pi$ is a bijection onto $F$. In particular, $$\begin{equation}
  U\cap\ker\pi=\{0\},\qquad w\notin U.
  \label{geom:representatives-U}
 \end{equation}$$ Translating $F$ changes neither tileability nor the existence of a fully periodic tiling.
 
 ### A residue transversal with many differences
 
-**Lemma 18** (Rigid representatives). *For a sufficiently large integer $m\geq2$, one can choose $$T_0=\{t(v):v\in\{0,\ldots,m-1\}^3\},\qquad
+**Lemma 7.1** (Rigid representatives). *For a sufficiently large integer $m\geq2$, one can choose $$T_0=\{t(v):v\in\{0,\ldots,m-1\}^3\},\qquad
  t(v)\equiv v\pmod m,$$ such that, with $T_*=T_0\setminus\{t(0)\}$, $$\begin{equation}
  T_*-T_*\supset
  \{d\in\mathbb Z^3:\norm{d}_\infty\leq m,
@@ -553,9 +553,9 @@ Write $$\Omega_i=T_i+[0,1]^3\quad(i=0,1),\qquad
 
 ### Existence of a tiling
 
-**Proposition 19**. *The tile $T$ tiles $\mathbb Z^3$, and $\Omega$ tiles $\mathbb R^3$ up to null sets.*
+**Proposition 7.2**. *The tile $T$ tiles $\mathbb Z^3$, and $\Omega$ tiles $\mathbb R^3$ up to null sets.*
 
-*Proof.* Let $A\oplus F=\Gamma$ be a tiling from 17, and put $B=\pi^{-1}(A)$. Then $B+w=B$. Also $B\oplus U=\mathbb Z^3$: for any $g\in\mathbb Z^3$, the unique representation of $\pi(g)$ in $A+F$ determines a unique $u\in U$, and then $g-u\in B$ is the unique possible other summand.
+*Proof.* Let $A\oplus F=\Gamma$ be a tiling from 6.3, and put $B=\pi^{-1}(A)$. Then $B+w=B$. Also $B\oplus U=\mathbb Z^3$: for any $g\in\mathbb Z^3$, the unique representation of $\pi(g)$ in $A+F$ determines a unique $u\in U$, and then $g-u\in B$ is the unique possible other summand.
 
 Place copies of $T$ at all translations in $mB$. Their constituent copies of $T_0$ or $T_1$ have centers $m(b+u)$, for $b\in B$ and $u\in U$. Since $B\oplus U=\mathbb Z^3$, there is exactly one such center at every point of $m\mathbb Z^3$. Its type is $1$ precisely at the centers $mB$, because the type-$1$ piece corresponds to $u=0$.
 
@@ -565,18 +565,18 @@ The assembly with $T_0$ at every center in $m\mathbb Z^3$ tiles $\mathbb Z^3$ ex
 
 We next show why arbitrary real translations cannot produce a periodic tiling. The marked-point modification has two roles. The common part forces the centers of the small pieces onto one grid, and the moved point then forces invariance under the kernel direction $w$.
 
-**Lemma 20** (Rounding in the closed box). *Let $m\geq2$, and suppose that $\delta\in\mathbb R^3$ satisfies $\norm{\delta}_\infty\leq m$ and $\delta\notin m\mathbb Z^3$. There is $d\in\mathbb Z^3\setminus m\mathbb Z^3$ such that $$\norm{d}_\infty\leq m,
+**Lemma 7.3** (Rounding in the closed box). *Let $m\geq2$, and suppose that $\delta\in\mathbb R^3$ satisfies $\norm{\delta}_\infty\leq m$ and $\delta\notin m\mathbb Z^3$. There is $d\in\mathbb Z^3\setminus m\mathbb Z^3$ such that $$\norm{d}_\infty\leq m,
  \qquad \norm{\delta-d}_\infty<1.$$*
 
 *Proof.* If $\delta$ is integral, use $d=\delta$. Otherwise, keep every integer coordinate unchanged and round each noninteger coordinate either down or up. Both choices lie in $[-m,m]$, since the endpoints are integers, and both are at distance strictly less than one from the original coordinate. In at least one noninteger coordinate choose a rounding which is not a multiple of $m$. Such a choice exists because two consecutive integers cannot both be multiples of $m\geq2$. The resulting $d$ is not in $m\mathbb Z^3$. Coordinates of $\delta$ equal to $m$ or $-m$ are left unchanged, so the strict distance estimate also holds on the boundary of the box. ◻
 
-**Lemma 21** (A periodic assembly has grid centers). *Suppose copies $c+\Omega_{\iota(c)}$, with types $\iota(c)\in\{0,1\}$, form an almost-everywhere tiling of $\mathbb R^3$. Assume the assembly, including its types, is invariant under a full-rank lattice $\Lambda\subset\mathbb R^3$. Then the set $C$ of centers is $c_0+m\mathbb Z^3$ for some $c_0\in\mathbb R^3$.*
+**Lemma 7.4** (A periodic assembly has grid centers). *Suppose copies $c+\Omega_{\iota(c)}$, with types $\iota(c)\in\{0,1\}$, form an almost-everywhere tiling of $\mathbb R^3$. Assume the assembly, including its types, is invariant under a full-rank lattice $\Lambda\subset\mathbb R^3$. Then the set $C$ of centers is $c_0+m\mathbb Z^3$ for some $c_0\in\mathbb R^3$.*
 
 *Proof.* First, two constituent copies cannot have the same center, because both contain the positive-volume common part $\Omega_*$. Thus the centers and their types are unambiguous. We claim that distinct centers $c,c'$ satisfy $$\begin{equation}
  \norm{c'-c}_\infty\leq m
  \quad\Longrightarrow\quad c'-c\in m\mathbb Z^3.
  \label{geom:nearby-centers}
-\end{equation}$$ If $\delta=c'-c$ violated this assertion, 20 would give a vector $d$ in the difference set in (geom:difference-property) with $\norm{\delta-d}_\infty<1$. Write $d=t-t'$ for $t,t'\in T_*$. The two common-part unit cubes $$c+t+[0,1]^3,\qquad c'+t'+[0,1]^3$$ have lower corners whose coordinate differences have absolute value strictly less than one. Their intersection therefore has positive volume, contradicting the tiling property. This proves [geom:nearby-centers].
+\end{equation}$$ If $\delta=c'-c$ violated this assertion, 7.3 would give a vector $d$ in the difference set in (geom:difference-property) with $\norm{\delta-d}_\infty<1$. Write $d=t-t'$ for $t,t'\in T_*$. The two common-part unit cubes $$c+t+[0,1]^3,\qquad c'+t'+[0,1]^3$$ have lower corners whose coordinate differences have absolute value strictly less than one. Their intersection therefore has positive volume, contradicting the tiling property. This proves [geom:nearby-centers].
 
 In particular, distinct centers have sup-norm distance at least $m$: a nonzero vector in $m\mathbb Z^3$ cannot have smaller sup norm. The set $C$ is consequently uniformly separated and locally finite. The auxiliary closed cubes $$Q_c=c+[-m/2,m/2]^3\qquad(c\in C)$$ have disjoint interiors. Each has volume $m^3$, equal to the volume of either constituent type.
 
@@ -595,14 +595,14 @@ No point of that coset can be missing. The interior of the side-$m$ cube at a mi
 
 ### Kernel invariance and descent
 
-**Proposition 22**. *The Euclidean tile $\Omega$ has no almost-everywhere translational tiling whose translation set is invariant under a full-rank lattice in $\mathbb R^3$.*
+**Proposition 7.5**. *The Euclidean tile $\Omega$ has no almost-everywhere translational tiling whose translation set is invariant under a full-rank lattice in $\mathbb R^3$.*
 
-*Proof.* Suppose, to the contrary, that $\mathcal A\subset\mathbb R^3$ is such a translation set and that $\mathcal A+\Lambda=\mathcal A$ for a full-rank lattice $\Lambda$. Distinct vectors of $\mathcal A$ have sup-norm distance at least one: otherwise their translates of a fixed unit cube in $\Omega$ would overlap in positive volume. Hence $\mathcal A$ is countable. Decompose every translated copy of $\Omega$ using [geom:large-tile]. A copy at $a\in\mathcal A$ has a type-$1$ constituent centered at $a$ and type-$0$ constituents centered at $a+mu$ for $u\in U\setminus\{0\}$. The constituents form an almost-everywhere tiling and inherit the lattice periods, including their types. No two constituents have the same center, as observed in the proof of 21. Consequently the map $$\begin{equation}
+*Proof.* Suppose, to the contrary, that $\mathcal A\subset\mathbb R^3$ is such a translation set and that $\mathcal A+\Lambda=\mathcal A$ for a full-rank lattice $\Lambda$. Distinct vectors of $\mathcal A$ have sup-norm distance at least one: otherwise their translates of a fixed unit cube in $\Omega$ would overlap in positive volume. Hence $\mathcal A$ is countable. Decompose every translated copy of $\Omega$ using [geom:large-tile]. A copy at $a\in\mathcal A$ has a type-$1$ constituent centered at $a$ and type-$0$ constituents centered at $a+mu$ for $u\in U\setminus\{0\}$. The constituents form an almost-everywhere tiling and inherit the lattice periods, including their types. No two constituents have the same center, as observed in the proof of 7.4. Consequently the map $$\begin{equation}
  \mathcal A\times U\longrightarrow C,\qquad(a,u)\longmapsto a+mu
  \label{geom:center-decomposition}
 \end{equation}$$ is a bijection, and the type-$1$ centers are exactly $\mathcal A$.
 
-By 21, $C=c_0+m\mathbb Z^3$. Translate the entire assembly by $-c_0$, which does not change its period lattice, and henceforth write $C=m\mathbb Z^3$. There is a set $B'\subset\mathbb Z^3$ such that $\mathcal A=mB'$. Let $b(a)=\mathbf{1}_{B'}(a)$; this records the type at the center $ma$. The bijection (geom:center-decomposition), divided by $m$, gives $$\begin{equation}
+By 7.4, $C=c_0+m\mathbb Z^3$. Translate the entire assembly by $-c_0$, which does not change its period lattice, and henceforth write $C=m\mathbb Z^3$. There is a set $B'\subset\mathbb Z^3$ such that $\mathcal A=mB'$. Let $b(a)=\mathbf{1}_{B'}(a)$; this records the type at the center $ma$. The bijection (geom:center-decomposition), divided by $m$, gives $$\begin{equation}
  B'\oplus U=\mathbb Z^3.
  \label{geom:upstairs-tiling}
 \end{equation}$$
@@ -614,11 +614,11 @@ Consider the open unit cell with lower corner $t(0)+ma$, for any $a\in\mathbb Z^
 
 The set $B'$ is fully periodic in the discrete sense. It is nonempty, and $\mathcal A=mB'\subset m\mathbb Z^3$. For $a_0\in\mathcal A$ and any $\lambda\in\Lambda$, both $a_0$ and $a_0+\lambda$ belong to $m\mathbb Z^3$, so $\lambda\in m\mathbb Z^3$. Hence $L=m^{-1}\Lambda$ is a rank-three lattice contained in $\mathbb Z^3$ and preserves $B'$. Such an integer lattice has finite index: the matrix formed by an integer basis has nonzero integer determinant, whose absolute value is its index. In particular, $L\leq\mathbb Z^3$ is a finite-index period subgroup of $B'$.
 
-We finally descend the exact tiling (geom:upstairs-tiling) to the quotient. Fix $\gamma\in\Gamma$ and any lift $g\in\mathbb Z^3$. For each $u\in U$, there is a representation $$\gamma=\alpha+\pi(u),\qquad \alpha\in\pi(B'),$$ if and only if $g-u\in B'$. One direction follows by applying $\pi$. For the other, if $\alpha=\pi(b_0)$ with $b_0\in B'$, then $g-u-b_0\in\ker\pi$; [geom:kernel-invariance] therefore puts $g-u$ in $B'$. By [geom:upstairs-tiling], exactly one $u$ has this property, and $\pi$ is injective on $U$. Thus $$\pi(B')\oplus\pi(U)=\Gamma.$$ This quotient tiling is fully periodic. Indeed, $\pi(L)$ preserves $\pi(B')$, and the surjection $\mathbb Z^3/L\to\Gamma/\pi(L)$ shows that $\pi(L)$ has finite index. Since $\pi(U)=F$, this contradicts 17. ◻
+We finally descend the exact tiling (geom:upstairs-tiling) to the quotient. Fix $\gamma\in\Gamma$ and any lift $g\in\mathbb Z^3$. For each $u\in U$, there is a representation $$\gamma=\alpha+\pi(u),\qquad \alpha\in\pi(B'),$$ if and only if $g-u\in B'$. One direction follows by applying $\pi$. For the other, if $\alpha=\pi(b_0)$ with $b_0\in B'$, then $g-u-b_0\in\ker\pi$; [geom:kernel-invariance] therefore puts $g-u$ in $B'$. By [geom:upstairs-tiling], exactly one $u$ has this property, and $\pi$ is injective on $U$. Thus $$\pi(B')\oplus\pi(U)=\Gamma.$$ This quotient tiling is fully periodic. Indeed, $\pi(L)$ preserves $\pi(B')$, and the surjection $\mathbb Z^3/L\to\Gamma/\pi(L)$ shows that $\pi(L)$ has finite index. Since $\pi(U)=F$, this contradicts 6.3. ◻
 
-*Completion of the proof of 1.* The finite nonempty tile $T$ from [geom:large-tile] and its closed unit-cube thickening $\Omega$ admit the tilings in 19. The Euclidean tiling cannot be fully periodic by 22. If a discrete tiling of $T$ had a finite-index period subgroup in $\mathbb Z^3$, thickening its unit cells would give an almost-everywhere tiling of $\Omega$ invariant under the same subgroup, viewed as a full-rank lattice in $\mathbb R^3$. This is also excluded by 22, proving both claims. ◻
+*Completion of the proof of 1.1.* The finite nonempty tile $T$ from [geom:large-tile] and its closed unit-cube thickening $\Omega$ admit the tilings in 7.2. The Euclidean tiling cannot be fully periodic by 7.5. If a discrete tiling of $T$ had a finite-index period subgroup in $\mathbb Z^3$, thickening its unit cells would give an almost-everywhere tiling of $\Omega$ invariant under the same subgroup, viewed as a full-rank lattice in $\mathbb R^3$. This is also excluded by 7.5, proving both claims. ◻
 
-*Remark 23* (Finite selection of the tile data). The finite data in the construction can be selected by terminating finite searches. The primes can be selected successively by trial division. The tiling tests involve maps between finite sets. Lemmas 15 and 18 give explicit inequalities under which a suitable finite coloring or residue transversal exists; exhaustive search then selects one. This describes the finite tile itself. The infinite tiling that proves existence is instead specified by the last-nonzero-digit function. No practical bound on the size of the finite construction is required.
+*Remark 23* (Finite selection of the tile data). The finite data in the construction can be selected by terminating finite searches. The primes can be selected successively by trial division. The tiling tests involve maps between finite sets. Lemmas 6.1 and 7.1 give explicit inequalities under which a suitable finite coloring or residue transversal exists; exhaustive search then selects one. This describes the finite tile itself. The infinite tiling that proves existence is instead specified by the last-nonzero-digit function. No practical bound on the size of the finite construction is required.
 
 ## References
 

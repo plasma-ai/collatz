@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:17.244391Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:29.102581Z",
+  "run": "2026-10-07T19:45:28.828497Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "9adb9ecd88b91b32a23a77bb5ae73c5c381d176e0a902e4c442a148c1e2853df",
@@ -13,18 +13,18 @@
   "source": {
     "name": "applegate_lagarias_2006_semigroup.pdf",
     "size": 183248,
-    "mtime_ns": 1790582606966784449,
+    "mtime_ns": 1791400308641464285,
     "pages": 16,
     "sha256": "284979b80aee8a86c688a6c604a800ee2e0aea812aea29673a3084d03300d9c3",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "f06ee72fbe0e6f5dd509aeba8afbe5cb9b92c20aa7f054f87221661e3fc50c07",
+      "stamp": "43a6953ae5a86c745851f544f0c784abb6f7f6c3e5aac971646126f3173d63f4",
       "sha256": "78fd833180a3bbca05923cf7f4909f303f7b3cf52ca629bd20cf4f0dbd883653"
     },
     "tex": {
-      "stamp": "88c4251dabf1aef0e2799c6bfe517071d271fef117e1db58b37c7f4b9a2f3309",
+      "stamp": "13d889e7ee8ed3306a87f4e773531494a87d7da97d3e591bd375e81313e80c40",
       "sha256": "44c0dd1ea8f5fcbc45b87c101ec897fd5f866b4e71fd6e589f0fcfac1eb764fb"
     }
   },
@@ -91,15 +91,15 @@
       "tokens": 4613
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:37:57.614464Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:29.102581Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.172,
+      "seconds": 0.238,
       "pages": null,
-      "chars": 31920,
-      "sha256": "dbdc883ee49a27c1b90ddc4503d20afe401d9aec5d9dadd579cbeac9ea2150af",
+      "chars": 31968,
+      "sha256": "8f780f457ab42cd8c51cfc48450b7d2a0d772ca7ee00c867f1848ddd262f16e1",
       "notes": null,
-      "similarity": 0.6353005167255915,
+      "similarity": null,
       "tokens": 5886
     },
     "pymupdf": {

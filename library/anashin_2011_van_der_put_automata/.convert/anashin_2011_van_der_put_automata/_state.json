@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:17.175644Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:28.480990Z",
+  "run": "2026-10-07T19:45:28.230348Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "0fb80c9c892488dc0c032f09e8360c362da7fe9e844db21739a38a080284b5e4",
@@ -13,18 +13,18 @@
   "source": {
     "name": "anashin_2011_van_der_put_automata.pdf",
     "size": 192921,
-    "mtime_ns": 1790582606948656056,
+    "mtime_ns": 1791400308616062335,
     "pages": 11,
     "sha256": "5df4f5b6c726799b746e5e039fc64f5945ed2c93c0f7d2445a02a12ab90f6219",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "b0754227a910127679a8d2dbabb65859953570bf62344fe8f8af12c859832025",
+      "stamp": "126d699cffa53ce878416b03d5adc7be095283afc0fc0d3005dbd37b592b6e8e",
       "sha256": "632e7ff88555c8505d6b86828b5056c7fee481ba94d755c5ff6216a841eb63a0"
     },
     "tex": {
-      "stamp": "9ad9127ef328c40e92f1516acf47712b64370be55ebc165c064249238b84b712",
+      "stamp": "c0af2a670db4bf9392cfa6f6d3b04590b859107aededb863abd017c83db3a6cf",
       "sha256": "011f5da928a3292c0d672b533bddb0ec0db5ef4b2833b07a793e4cd28936b540"
     }
   },
@@ -91,15 +91,15 @@
       "tokens": 4609
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:37:20.238416Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:28.480990Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.181,
+      "seconds": 0.218,
       "pages": null,
-      "chars": 32987,
-      "sha256": "88128ed5621317aa40837e49bf99eec6780734962fc01ad6a55b3caba1f4fe1a",
+      "chars": 33027,
+      "sha256": "0d9cd7d50200d2e067964a43f2dfdef890b331b48655600775981581f551f39e",
       "notes": null,
-      "similarity": 0.8110143056900075,
+      "similarity": null,
       "tokens": 5097
     },
     "pymupdf": {

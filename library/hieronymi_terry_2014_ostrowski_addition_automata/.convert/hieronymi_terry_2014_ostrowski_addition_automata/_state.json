@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:22.449759Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:38.126238Z",
+  "run": "2026-10-07T19:45:38.022997Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "a7247a910e87ef25322363d737824621afa4d5fe2146722434115b0baafdb270",
@@ -13,18 +13,18 @@
   "source": {
     "name": "hieronymi_terry_2014_ostrowski_addition_automata.pdf",
     "size": 156617,
-    "mtime_ns": 1790582607331095295,
+    "mtime_ns": 1791400309297711517,
     "pages": 17,
     "sha256": "443e1555be779f4e9ee58d073046ac4291dd3d6130aeade075cff5fe10f906fb",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "a873becb3b65e31b608d541a31797ce1df10c7759ec45378b70dd3f538e87a37",
+      "stamp": "8750834316e2ac93705301e5b05ef270636602133aab8a1e7ffdd5c306f767bb",
       "sha256": "db24e40b6fc7e1eae34dad0e58ca167e648272a7ebfa32e8f99e30a0e9c9cdf2"
     },
     "tex": {
-      "stamp": "72db7780097166a42effa4a7400fa6c31ea254eb0013e8822b07cb89afc5f7a7",
+      "stamp": "32e71070e9a74a6bdf2586e25f19fadc97404bc324812201a5d8b3322f2617c5",
       "sha256": "3146e26e939fa524f95484b12673b2488798430eda94caf76ce53b33d1baf71a"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 7068
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:55:25.284772Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:38.126238Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "error",
-      "seconds": 0.056,
+      "seconds": 0.087,
       "pages": null,
       "chars": null,
       "sha256": null,

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:22.753145Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:39.262318Z",
+  "run": "2026-10-07T19:45:38.746491Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "b050dea4869a14803998815f1e7ef78bfa08f3a24261104e4d3054335434a298",
@@ -13,18 +13,18 @@
   "source": {
     "name": "kontorovich_lagarias_2009_stochastic_models.pdf",
     "size": 823579,
-    "mtime_ns": 1790582607374862634,
+    "mtime_ns": 1791400309374775784,
     "pages": 66,
     "sha256": "9648fd7c2164f824f183cba8eab385edb9bf32179a757b1b1f7963a3eb5af70c",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "041af60ece31c9579bd9216d85266295c1f7b794b18873053f7613e47623c249",
+      "stamp": "d6835c2c2334a5b75e64d194d4ced8e4e3d1c20896b94355318d5259ac23d53a",
       "sha256": "66f89b91be9a44f845784066efe5eb12eac8531db791f2d0e9e94390c36840c5"
     },
     "tex": {
-      "stamp": "bdad7d3338f53ba0326ffd153c557043811552a902c96049881fc9a1c9789416",
+      "stamp": "c8c7c89380b590b5a44e8f1da3cb1f261829c111bb2e2d15f1beb8ebd7f4c64e",
       "sha256": "cb8ef72258ffa287a9f931b83d71a786346c23135f754be82d3282148f32fdd6"
     }
   },
@@ -91,14 +91,15 @@
       "tokens": 22437
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:55:30.851390Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:39.262318Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "error",
-      "seconds": 0.405,
+      "seconds": 0.475,
       "pages": null,
       "chars": null,
       "sha256": null,
       "notes": [
+        "result numbers run in order through the rendering, not as the print numbers them (\\thetheorem is redefined)",
         "RuntimeError: pandoc failed (exit 64): 'Error at \"stochastic-v33.tex\" (line 7507, column 1):\\nunexpected \\\\end\\n\\n^'"
       ],
       "similarity": null,

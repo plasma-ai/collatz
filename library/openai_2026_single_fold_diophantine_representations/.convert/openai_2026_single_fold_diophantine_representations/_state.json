@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-06T23:54:44.034442Z",
-  "run": "2026-10-06T23:54:43.607566Z",
+  "timestamp": "2026-10-07T19:45:49.731528Z",
+  "run": "2026-10-07T19:45:49.389170Z",
   "mdconvert": "0.0.0",
   "seed": "pandoc-tex",
-  "seed_sha256": "52a38702e384c357f86eeb01802dbda7cf474b66d7cf1ecd3d9d9b6cf098a03c",
+  "seed_sha256": "f50c2f9c1c18cb334d18b2125bd8ebc140c9c7a0adfb8da227091f0cff2600bc",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -13,14 +13,14 @@
   "source": {
     "name": "openai_2026_single_fold_diophantine_representations.pdf",
     "size": 429309,
-    "mtime_ns": 1791325737587683284,
+    "mtime_ns": 1791400309767847338,
     "pages": 27,
     "sha256": "0fa6bf81ce22ef3a220e0d05ef9dde5cd3af01fb2eb2c493b43dbcd5d79077f5",
     "invalidated": false
   },
   "sidecar": {
     "tex": {
-      "stamp": "34269275a90e8208de002a53234545a7e1dfee6a1cf212eb272d172735fe49f9",
+      "stamp": "ce33a95504fcea876c18fc8bc5ea5d5f46721a56f831487d1aaab4b341cbc168",
       "sha256": "d59f188d7d967009d2bc422146c9e308dd5a67b70bc67bb55646af8f8fbfda02"
     }
   },
@@ -63,13 +63,13 @@
       "tokens": null
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-06T23:54:44.028930Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:49.721461Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.241,
+      "seconds": 0.314,
       "pages": null,
-      "chars": 68518,
-      "sha256": "52a38702e384c357f86eeb01802dbda7cf474b66d7cf1ecd3d9d9b6cf098a03c",
+      "chars": 68589,
+      "sha256": "f50c2f9c1c18cb334d18b2125bd8ebc140c9c7a0adfb8da227091f0cff2600bc",
       "notes": null,
       "similarity": 1.0,
       "tokens": 11202

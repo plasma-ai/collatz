@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:20.810435Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:35.355072Z",
+  "run": "2026-10-07T19:45:35.224294Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "5d610ad27182f3385ac5241588c30009eb2d9c7e1d033fbc8bb99c0f05ddf124",
@@ -13,18 +13,18 @@
   "source": {
     "name": "ddamulira_luca_rakotomalala_2017_matveev_carrier.pdf",
     "size": 145455,
-    "mtime_ns": 1790582607203204071,
+    "mtime_ns": 1791400309036298676,
     "pages": 9,
     "sha256": "9af6c7636eed929d8e24008d2969da3718ed53cf7091daf15d09dd7dd585dcef",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "8be21139721d8b4044c64ae65f74ff99dafe341e748f5edbf6af5b9ca79e9ded",
+      "stamp": "c29ebe3e19ffebb6957027d4b110cdd6c46b74e9addf8aa3f8264874c7b7d3c5",
       "sha256": "720da7c99629a9c822a86225a591cb35fa6516bbe1077f7cdd6315ecbd8aae0e"
     },
     "tex": {
-      "stamp": "331348bfb697f155665380a44007d5b2b964ae9c9ae9522192b33e1e14585b0b",
+      "stamp": "989fe974cfa67ff9a306290e780150d25c9dfbe706385c452f8e21ed5d16336d",
       "sha256": "0fa5f9252ace325ec8447a46be0b60a7103856310537f8a4495e9188a0355e9e"
     }
   },
@@ -91,15 +91,15 @@
       "tokens": 2311
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:47:29.627845Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:35.355072Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.13,
+      "seconds": 0.113,
       "pages": null,
       "chars": 19782,
       "sha256": "315b6afe29fda7870262b3fdd505655573efa29d515d1a8db53f864bdf190d08",
       "notes": null,
-      "similarity": 0.6629946960424317,
+      "similarity": null,
       "tokens": 2301
     },
     "pymupdf": {

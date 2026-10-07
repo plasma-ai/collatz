@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:19.744602Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:31.764534Z",
+  "run": "2026-10-07T19:45:31.526730Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "9bd09df5eff068233674ed038a4880593c79fb3fa98f2292fe11b83d31cff875",
@@ -13,18 +13,18 @@
   "source": {
     "name": "beresnevich_leong_2017_inhomogeneous_shifted.pdf",
     "size": 192982,
-    "mtime_ns": 1790582607027186621,
+    "mtime_ns": 1791400308783678512,
     "pages": 15,
     "sha256": "471c16d7c38811d85b1d88a33617be014b17c0a79c47ff7c43a88721db04ffa8",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "13b7e92d07f19f8ea1e2bb61ab7d9845c022bed7b752dddb05bff16c872423ca",
+      "stamp": "a5bb4aef06d5f2b0fad19c3139582e43b17a4a318ebf48934815532ecf2fec88",
       "sha256": "b6f1105c6484ebc2693231d0c406e4d9ca539572e77cad147de68b635dccdbbb"
     },
     "tex": {
-      "stamp": "ef2ed568ccf34a591f675fbc620b135aa2b82a96ae9a0c74a89255fd184786fd",
+      "stamp": "1cbc4b283806e370554802c19e7925e37f5c1e74b37812cb05264325edaf0cbb",
       "sha256": "749bf7de1e02c248b4da7380d4941152eb255e0cfcee270422e76fa80254d1c8"
     }
   },
@@ -91,16 +91,18 @@
       "tokens": 4011
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:36:49.073737Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:31.764534Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.194,
+      "seconds": 0.199,
       "pages": null,
-      "chars": 32579,
-      "sha256": "c7128025894e528aca5c53c3430baffd4368b2669431912f8670684000692dd2",
-      "notes": null,
-      "similarity": 0.7688436189334931,
-      "tokens": 4510
+      "chars": 32667,
+      "sha256": "eb5ed3343427effed2fb71652b83a11fd0936031502fb877a78a2305514e1882",
+      "notes": [
+        "result numbers run in order through the rendering, not as the print numbers them (\\thetheoremKM is redefined)"
+      ],
+      "similarity": null,
+      "tokens": 4526
     },
     "pymupdf": {
       "timestamp": "2026-09-23T10:36:52.374017Z",

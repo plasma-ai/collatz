@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-06T23:54:39.166686Z",
-  "run": "2026-10-06T23:54:38.406611Z",
+  "timestamp": "2026-10-07T19:45:47.587824Z",
+  "run": "2026-10-07T19:45:46.824846Z",
   "mdconvert": "0.0.0",
   "seed": "pandoc-tex",
-  "seed_sha256": "639b8909855f38a95469f805fcca474ecc48e2a3ee26f266b054a61ff060762e",
+  "seed_sha256": "40ed720c00d377a139bd3468705943170616315ca04516bf2cd4f9fc8813b26e",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -13,14 +13,14 @@
   "source": {
     "name": "openai_2026_nonuniqueness_percolation_nonamenable_quasi_transitive_graphs.pdf",
     "size": 649525,
-    "mtime_ns": 1791325737364890209,
+    "mtime_ns": 1791400309740638136,
     "pages": 53,
     "sha256": "46a78d044d2713e48cb3faa9b0b9d22da9480193e2202fe63d8e0daa7d8a3dbb",
     "invalidated": false
   },
   "sidecar": {
     "tex": {
-      "stamp": "4a54946d6352182c6e92e659063f45f9baef2a8c047121170693c3df46b20def",
+      "stamp": "e49bbf9f2f0bf66028523c74da3b01fa9db5ab14f5cfd3d3cdf9b5a3c433b8a8",
       "sha256": "38330d08094cf85a0870ee5d9783117f6666aa13c524f97e869bd0a981908a3e"
     }
   },
@@ -63,13 +63,13 @@
       "tokens": null
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-06T23:54:39.148988Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:47.569504Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.407,
+      "seconds": 0.716,
       "pages": null,
-      "chars": 147487,
-      "sha256": "639b8909855f38a95469f805fcca474ecc48e2a3ee26f266b054a61ff060762e",
+      "chars": 147513,
+      "sha256": "40ed720c00d377a139bd3468705943170616315ca04516bf2cd4f9fc8813b26e",
       "notes": null,
       "similarity": 1.0,
       "tokens": 23694

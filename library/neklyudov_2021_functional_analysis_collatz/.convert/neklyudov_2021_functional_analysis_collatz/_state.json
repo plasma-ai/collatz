@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:23.882023Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:43.487799Z",
+  "run": "2026-10-07T19:45:43.307723Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "82ad3a55f02405b9ec2484d7440622e814ce9ca2de09b4e6bf728961c7c6379e",
@@ -13,18 +13,18 @@
   "source": {
     "name": "neklyudov_2021_functional_analysis_collatz.pdf",
     "size": 224601,
-    "mtime_ns": 1790582607572646023,
+    "mtime_ns": 1791400309698139372,
     "pages": 15,
     "sha256": "c07846a19777718a89a68408bc150d5c2ff83a9cb3abfb8a0909b72a26088ce3",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "ed36d1e41b780ef1da7859664a3fa07862546f5bc0aa2edf4ecdea0f36645d79",
+      "stamp": "1183ab6ec01e533b6103e1f6e133d5e4a24f035177dad9a0c6a3264f02877108",
       "sha256": "53fac02d00c8f050fbd8f670ffea1401e8ea993d7d5fbc902112320f04b2501d"
     },
     "tex": {
-      "stamp": "b05e79469267c99b811d6e187562f0c4d2731a35b3ca75a397454cb067a45bde",
+      "stamp": "673161b9f0468d5a058e4d7feea07a5eff19d256aaf7e8bd928be0fac9e2d0c3",
       "sha256": "bed8491e21111b0b762215bbe3051471f058b335eed2ec228abff4a8ffa32989"
     }
   },
@@ -91,15 +91,15 @@
       "tokens": 4013
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:55:54.738197Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:43.487799Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.177,
+      "seconds": 0.164,
       "pages": null,
-      "chars": 34929,
-      "sha256": "6dd916978fb3999dee5bf8b8d28a8ad66808026dc423bc30a193c1b6b19ae5af",
+      "chars": 35021,
+      "sha256": "b8b4af4923112e410078790ca7f3aa83f16ad8d93c025a1a47778c6c65c592d6",
       "notes": null,
-      "similarity": 0.7984486728881348,
+      "similarity": null,
       "tokens": 4421
     },
     "pymupdf": {

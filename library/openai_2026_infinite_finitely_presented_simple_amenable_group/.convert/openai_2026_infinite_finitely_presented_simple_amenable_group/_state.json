@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-06T23:54:37.154385Z",
-  "run": "2026-10-06T23:54:36.272673Z",
+  "timestamp": "2026-10-07T19:45:45.949571Z",
+  "run": "2026-10-07T19:45:45.160143Z",
   "mdconvert": "0.0.0",
   "seed": "pandoc-tex",
-  "seed_sha256": "105b89fa3ce918d627023ceda8c487ced554fc3e5623c7efd355442307b002bb",
+  "seed_sha256": "0db210c691ce6eddde241d9872d232f7e4ee51a8c0ed814ac389f7bca90c4114",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -13,14 +13,14 @@
   "source": {
     "name": "openai_2026_infinite_finitely_presented_simple_amenable_group.pdf",
     "size": 623899,
-    "mtime_ns": 1791325736778037578,
+    "mtime_ns": 1791400309729203038,
     "pages": 58,
     "sha256": "810ff1d8e0901a21d4cb9075a3dc4716716ebfd75f2279583b335bdfdf43f5f0",
     "invalidated": false
   },
   "sidecar": {
     "tex": {
-      "stamp": "9411f4ea564fd580020b2830b053c1d2603b31552e9320835347d312dffe1416",
+      "stamp": "45d909a43cd357f91819e61722325ddb2794cf5e40114f01aa6491b8cff6d97d",
       "sha256": "366289c7d23b3c60542b8dfb9c746ece54c59786d2338626625f06c195e82371"
     }
   },
@@ -63,13 +63,13 @@
       "tokens": null
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-06T23:54:37.148510Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:45.938054Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.507,
+      "seconds": 0.754,
       "pages": null,
-      "chars": 187779,
-      "sha256": "105b89fa3ce918d627023ceda8c487ced554fc3e5623c7efd355442307b002bb",
+      "chars": 188021,
+      "sha256": "0db210c691ce6eddde241d9872d232f7e4ee51a8c0ed814ac389f7bca90c4114",
       "notes": null,
       "similarity": 1.0,
       "tokens": 32678

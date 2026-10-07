@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:13.967422Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:27.177492Z",
+  "run": "2026-10-07T19:45:26.730481Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "adfb4204874f7db8cbcdafdcb72fabf909056d4cc2d60ae6be7d79f0c1480d51",
@@ -13,18 +13,18 @@
   "source": {
     "name": "abram_lagarias_2014_3adic_cantor_intersections.pdf",
     "size": 372071,
-    "mtime_ns": 1790582606882256225,
+    "mtime_ns": 1791400308419336413,
     "pages": 31,
     "sha256": "9cdebcbd27a21d9edf2a21615abfba248098fd43f909e0fecb4d1277497a667a",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "7b9df92d91d0d508932bf5bffb78d7c382c75e4377e8d67b2c7bab43254d2df3",
+      "stamp": "9affe8813d9a9aa1880aefaf06ebfc6a703a1b720039acbbbf8dbdf12a58ed31",
       "sha256": "92285e2e4e6d63292049fbc7288f8ef6ebc0eff45c9ff0223d330b4c0ca07d7a"
     },
     "tex": {
-      "stamp": "168e532c32247a4d554bd4b00edd61c2be9bd58955f624aa69247ddf6552f452",
+      "stamp": "01f95f7885ac657fc3c2f37c14318c13f694c6ab023c7357fe25070db7375db1",
       "sha256": "8f6d15b07cc520040ef9072384b9ad263301c0f4428f2b8dc89240b6c412f260"
     }
   },
@@ -91,15 +91,15 @@
       "tokens": 11324
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:39:10.916749Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:27.177492Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.348,
+      "seconds": 0.397,
       "pages": null,
-      "chars": 78118,
-      "sha256": "4b2dbb21756dafabc1213cd467e24d8b88ccf99acfe8c44586d8efbba5478a4b",
+      "chars": 78223,
+      "sha256": "82eec24a09d5aeb5874dd436953db0c3436f449d2bb6d6d94b6f6417fa541e9f",
       "notes": null,
-      "similarity": 0.750349120217053,
+      "similarity": null,
       "tokens": 13711
     },
     "pymupdf": {

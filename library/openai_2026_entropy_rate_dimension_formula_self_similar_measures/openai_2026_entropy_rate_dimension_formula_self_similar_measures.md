@@ -29,7 +29,7 @@ We use the lower Hausdorff dimension of a measure: $$\dim_H\nu=\inf\{\dim_H E:E\
  \quad\text{for $\mu$-almost every $x$}.
 \end{equation}$$ For an exact-dimensional measure this constant equals both $\dim_H\mu$ and $\inf\{\dim_H E:\mu(E)=1\}$. To see the equivalence, restrict to countably many sets on which the local bounds $s^{d+\varepsilon}\le\mu(B(x,s))\le s^{d-\varepsilon}$ hold uniformly for all sufficiently small $s$. The lower mass bound gives a full-measure union of sets of dimension at most $d+\varepsilon$ by a covering argument; the upper mass bound gives dimension at least $d-\varepsilon$ for every positive-mass set. Let $\varepsilon\downarrow0$. Consequently either Hausdorff measure-dimension convention gives the same statement below.
 
-**Theorem 1**. *For every finite nonempty indexed family $\varphi_i(x)=r_i x+t_i$ on $\mathbb R$ with $0<|r_i|<1$, and every strictly positive probability vector $p$, its self-similar measure satisfies $$\dim_H\mu_{\Phi,p}
+**Theorem 1.1**. *For every finite nonempty indexed family $\varphi_i(x)=r_i x+t_i$ on $\mathbb R$ with $0<|r_i|<1$, and every strictly positive probability vector $p$, its self-similar measure satisfies $$\dim_H\mu_{\Phi,p}
  =\min\left\{1,\frac{h_{\mathrm{RW}}(\Phi,p)}{\chi(\Phi,p)}\right\}.$$ No separation assumption is required; exact overlaps and repeated generators are allowed.*
 
 This proves the entropy-rate dimension conjecture, formulated as Conjecture 3 in Varjú’s survey (Varjú 2026). When there are no exact overlaps, $H(G_n)=nH(p)$, and the theorem gives the usual entropy-to-Lyapunov formula. Section 6 records this case, the attractor formula, and the homogeneous all-weight consequence, including the three-map family $\{\lambda x,\lambda x+1,\lambda x+t\}$. The theorem includes critical and supercritical entropy rates. It asserts dimension, without an assertion of absolute continuity.
@@ -42,7 +42,7 @@ Bernoulli convolutions provide an early and influential model for this question.
 
 Hochman showed that $\dim_H\mu<\min\{1,H(p)/\chi\}$ forces superexponential concentration of cylinder maps (Hochman 2014, Theorem 1.1), using inverse theorems for entropy growth under convolution. For unequal ratios his entropy formulation already keeps track of the full affine map, including its slope (Hochman 2014, Theorem 1.4). The entropy-rate formula under weak exponential separation follows from his work; the version allowing exact collisions is proved in Bárány–Verma (Bárány and Verma 2026, Theorem 3.5). For Bernoulli convolutions, Breuillard–Varjú developed approximation by algebraic parameters with controlled entropy (Breuillard and Varjú 2019). Building on these and earlier entropy methods, Varjú proved full dimension for every transcendental parameter in $(1/2,1)$ (Varjú 2019b, Theorem 3). Rapaport proved the no-exact-overlap formula for algebraic contraction ratios and arbitrary real translations, allowing signed unequal ratios (Rapaport 2022, Theorem 2).
 
-Rapaport–Varjú extended entropy and approximation methods to homogeneous three-map systems (Rapaport and Varjú 2024). For equal weights, their results include an exceptional parameter set of Hausdorff dimension zero and the no-overlap formula when $\lambda>2^{-2/3}$ (Rapaport and Varjú 2024, Corollary 1.4 and Theorem 1.8). Rapaport–Varjú proved the entropy-rate formula, including exact overlaps, for rational translations and a positive common ratio (Rapaport and Varjú 2024, Theorem A.1). Feng–Feng proved the no-exact-overlap formula for algebraic translations and a signed common ratio (Feng and Feng 2025, Theorem 1.2). The distinction in Theorem 1 is that the entropy rate of the full affine-map walk is sharp even when exact collisions occur, with no arithmetic or separation assumption.
+Rapaport–Varjú extended entropy and approximation methods to homogeneous three-map systems (Rapaport and Varjú 2024). For equal weights, their results include an exceptional parameter set of Hausdorff dimension zero and the no-overlap formula when $\lambda>2^{-2/3}$ (Rapaport and Varjú 2024, Corollary 1.4 and Theorem 1.8). Rapaport–Varjú proved the entropy-rate formula, including exact overlaps, for rational translations and a positive common ratio (Rapaport and Varjú 2024, Theorem A.1). Feng–Feng proved the no-exact-overlap formula for algebraic translations and a signed common ratio (Feng and Feng 2025, Theorem 1.2). The distinction in Theorem 1.1 is that the entropy rate of the full affine-map walk is sharp even when exact collisions occur, with no arithmetic or separation assumption.
 
 Absence of exact overlaps does not itself supply a quantitative separation estimate. Baker (Baker 2021, Theorem 1.3) and, independently, Bárány–Käenmäki (Bárány and Käenmäki 2021, Theorem 2.1) constructed systems without exact overlaps whose distinct cylinders approach one another at arbitrarily prescribed superexponential rates. Thus the entropy carried by extremely close maps must be handled without bounding the smallest positive separation.
 
@@ -63,7 +63,7 @@ We prove the upper bound before turning to the contradiction argument. Fix a pos
 For $0<\varepsilon<n\chi$, the strong law shows that almost every address in this block system eventually has, at every length $j$, a prefix of probability at least $2^{-j(H(G_n)+\varepsilon)}$ and absolute contraction at most $2^{-j(n\chi-\varepsilon)}$. There are at most $2^{j(H(G_n)+\varepsilon)}$ such prefixes. For each fixed eventual starting length $J$, let $E_J$ be the closed set of addresses satisfying both conditions for every $j\ge J$. Its compact coding image is covered by intervals of diameter at most $C2^{-j(n\chi-\varepsilon)}$, where $C$ bounds the attractor diameter. The total $a$th power of these diameters tends to zero when $a>(H(G_n)+\varepsilon)/(n\chi-\varepsilon)$. The countable union over eventual starting lengths is a full-measure Borel set with this dimension bound. The case of zero attractor diameter is immediate. Letting $\varepsilon\downarrow0$, then taking the infimum over $n$, gives $$\begin{equation}
 \label{eq:upper-bound}
  d\le\min\{1,h/\chi\}.
-\end{equation}$$ In particular, the conclusion of Theorem 1 already holds when $h=0$, including a single-map system. To prove equality in all other cases, it suffices to rule out $$\begin{equation}
+\end{equation}$$ In particular, the conclusion of Theorem 1.1 already holds when $h=0$, including a single-map system. To prove equality in all other cases, it suffices to rule out $$\begin{equation}
 \label{eq:dimension-loss}
  d<1,\qquad d\chi<h.
 \end{equation}$$ These inequalities are the contradiction hypothesis in Sections 4 and 5.
@@ -78,7 +78,7 @@ For a finite-valued variable $Z$, write $H(Z)=-\sum_z\mathbb P(Z=z)\log\mathbb P
 
 The smoothing and nested-grid identities are the averaged-entropy calculus of (Varjú 2019a, sec. 2.2, Lemmas 5, 6, and 10); we include their proofs.
 
-**Lemma 2** (Entropy calculus). *For every compactly supported real law, $$\begin{equation}
+**Lemma 2.1** (Entropy calculus). *For every compactly supported real law, $$\begin{equation}
 \label{eq:entropy-smoothing}
  \mathcal H_s(X)=h(X+V_s)-\log s,
  \qquad
@@ -109,7 +109,7 @@ Finally, for any two translated grids of lengths $s\le z$, a $z$-cell intersects
 
 The integer-ratio hypothesis is essential to our use of concavity. In the argument below it is applied only with ratios $2$, a chosen integer $K$, or the square of a chosen integer $M$.
 
-**Lemma 3** (Entropy and dimension). *Let $\nu$ be a compactly supported exact-dimensional probability measure on $\mathbb R$ of dimension $d$. Then $$\begin{equation}
+**Lemma 2.2** (Entropy and dimension). *Let $\nu$ be a compactly supported exact-dimensional probability measure on $\mathbb R$ of dimension $d$. Then $$\begin{equation}
 \label{eq:entropy-dimension-upper}
  \limsup_{s\downarrow0}
  \frac{\max\{\mathcal H_s(\nu),H_s^0(\nu)\}}
@@ -126,12 +126,12 @@ For any translated grid of length $s<2r_0$, choose one point of $E$ in each cell
 
 For Bernoulli convolutions, the following nonsaturation property appears in Breuillard–Varjú (Breuillard and Varjú 2019, Lemma 13). The stopping-time argument below extends it to unequal contractions of either sign.
 
-**Lemma 4** (Uniform nonsaturation). *Let $\mu$ be a self-similar probability measure for a finite affine system $x\mapsto r_i x+t_i$ with $0<|r_i|<1$. If $\mu$ is exact dimensional with dimension $d<1$, then $$\begin{equation}
+**Lemma 2.3** (Uniform nonsaturation). *Let $\mu$ be a self-similar probability measure for a finite affine system $x\mapsto r_i x+t_i$ with $0<|r_i|<1$. If $\mu$ is exact dimensional with dimension $d<1$, then $$\begin{equation}
 \label{eq:uniform-nonsaturation}
  \delta:=\inf_{v>0}\Delta_v(\mu)>0.
 \end{equation}$$ No separation or orientation assumption is needed.*
 
-*Proof.* By Lemma 2, $0\le\Delta_v\le1$. We show that a vanishing one-bit deficit would force almost maximal entropy in a fixed wider scale interval. Stopped self-similarity then transfers that estimate to every smaller scale, contradicting the entropy bound supplied by exact dimensionality. Suppose there are $v_n>0$ with $\Delta_{v_n}(\mu)\to0$. For $X\sim\mu$, let $\lambda_v$ be the law of $X+V_v$. An independent fair bit $J$ gives $$\begin{equation}
+*Proof.* By Lemma 2.1, $0\le\Delta_v\le1$. We show that a vanishing one-bit deficit would force almost maximal entropy in a fixed wider scale interval. Stopped self-similarity then transfers that estimate to every smaller scale, contradicting the entropy bound supplied by exact dimensionality. Suppose there are $v_n>0$ with $\Delta_{v_n}(\mu)\to0$. For $X\sim\mu$, let $\lambda_v$ be the law of $X+V_v$. An independent fair bit $J$ gives $$\begin{equation}
 \label{eq:one-bit-information}
  \Delta_v(\mu)
  =h(X+V_{2v})-h(X+V_v)
@@ -162,11 +162,11 @@ We next transfer this near-saturation to every smaller scale. Put $a_*:=\min_i|r
 \end{align}$$ For the second inequality, apply (eq:entropy-scale-comparison) at $(v,z)$ and $(Kv,Kz)$. The loss $C_*$ is independent of $K$ and the scales.
 
 Choose an integer $K$ with $(1-d)\log K>C_*+2$. Then choose one $v=v_n$ such that $G_{v,Kv}(\mu)>\log K-1$, using (eq:large-window-saturation). For every $0<s<v$, $$G_{s,Ks}(\mu)>B:=\log K-C_*-1>d\log K.$$ At $s_m=vK^{-m}$, telescoping gives $$\mathcal H_{s_m}(\mu)-\mathcal H_v(\mu)
- =\sum_{j=1}^mG_{vK^{-j},vK^{-(j-1)}}(\mu)>mB.$$ Its entropy ratio has lower limit at least $B/\log K>d$, contradicting Lemma 3. This proves the lemma. ◻
+ =\sum_{j=1}^mG_{vK^{-j},vK^{-(j-1)}}(\mu)>mB.$$ Its entropy ratio has lower limit at least $B/\log K>d$, contradicting Lemma 2.2. This proves the lemma. ◻
 
 The next estimate explains how the deficit produces gain. Unlike the concavity statements, it does not require an integer ratio of scales. The fair-pair comparison follows the method of (Varjú 2019a, Proposition 20 and Lemma 22).
 
-**Lemma 5** (Two-point gain). *Let $X$ be bounded and $J$ an independent fair bit. For $0<s<v<t$, $$\begin{equation}
+**Lemma 2.4** (Two-point gain). *Let $X$ be bounded and $J$ an independent fair bit. For $0<s<v<t$, $$\begin{equation}
 \label{eq:two-point-gain}
  G_{s,t}(X+vJ)-G_{s,t}(X)
  \ge\Delta_v(X)-s/v-v/t.
@@ -184,14 +184,14 @@ For the coarse-scale gain, adjoining $X$ to the observation yields $$D_t\le I(J;
 
 We next consider a finite probability law without any separation assumption. Its exact entropy may greatly exceed its entropy at a prescribed scale. The following lemma detects that excess through the mass that can be placed in fair pairs at smaller scales. An upper bound for a sumset will make the lemma useful for the block laws in the next section. Varjú’s scale-local decomposition into fair two-point submeasures (Varjú 2019a, Proposition 21) is a predecessor of this approach. Here the sumset term controls the total capacity over all finer bands; we prove the needed estimate by randomized nested partitions.
 
-**Definition 6** (Pair capacity). Let $\nu$ be a probability law with finite support $F\subset\mathbb R$. For $\ell\in\mathbb Z$, let $\mathcal E_\ell(F)$ be the set of unordered pairs $\{x,y\}\subset F$ satisfying $2^{-\ell}\le |x-y|<2^{1-\ell}$. Define $c_\ell(\nu)$ as the maximum of $$\sum_{e\in\mathcal E_\ell(F)}w_e
+**Definition 3.1** (Pair capacity). Let $\nu$ be a probability law with finite support $F\subset\mathbb R$. For $\ell\in\mathbb Z$, let $\mathcal E_\ell(F)$ be the set of unordered pairs $\{x,y\}\subset F$ satisfying $2^{-\ell}\le |x-y|<2^{1-\ell}$. Define $c_\ell(\nu)$ as the maximum of $$\sum_{e\in\mathcal E_\ell(F)}w_e
  \quad\text{subject to}\quad
  w_e\ge0,\qquad
  \frac12\sum_{e\ni x}w_e\le\nu(\{x\})\quad(x\in F).$$ When $\mathcal E_\ell(F)$ is empty, this maximum is zero.
 
 Thus $c_\ell(\nu)$ is the largest total weight of fair two-point laws in the indicated distance band whose weighted sum is a submeasure of $\nu$. Summing the constraints gives $\sum_e w_e\le1$; the feasible set is compact, so the maximum exists and $0\le c_\ell(\nu)\le1$. For example, if $\nu=p\delta_x+(1-p)\delta_y$ with $x\ne y$, then the capacity in the band containing $|x-y|$ is $2\min\{p,1-p\}$, and all its other capacities vanish.
 
-**Lemma 7** (Finite-law pair bound). *For every integer $k\ge1$ there is a finite constant $C_k$ such that every finitely supported probability law $\nu$ on $\mathbb R$ and every $\rho>0$ satisfy $$\begin{equation}
+**Lemma 3.2** (Finite-law pair bound). *For every integer $k\ge1$ there is a finite constant $C_k$ such that every finitely supported probability law $\nu$ on $\mathbb R$ and every $\rho>0$ satisfy $$\begin{equation}
 \label{eq:pair-bound}
  k\bigl(H(\nu)-H^0_\rho(\nu)\bigr)
  \le \log|kF|
@@ -250,7 +250,7 @@ For a fixed level-$h$ partition, integrating the cells out gives the symmetric c
  \frac{10080k^4}{\rho_h}\int|x-y|\,d\pi_h(x,y).
 \end{equation}$$
 
-For each band $2^{-\ell}\le|x-y|<2^{1-\ell}$, the corresponding portion of $\pi_h$ supplies a feasible mixture in Definition 6. Explicitly, the weight assigned to the unordered pair $\{x,y\}$ is $\pi_h(x,y)+\pi_h(y,x)=2\pi_h(x,y)$. The resulting submeasure has mass $\sum_{y:\,2^{-\ell}\le|x-y|<2^{1-\ell}}\pi_h(x,y)$ at $x$, which is at most $\nu(\{x\})$. Its total weight equals the mass of that band under $\pi_h$. Therefore (eq:pair-distance-cost) is at most $$\begin{equation}
+For each band $2^{-\ell}\le|x-y|<2^{1-\ell}$, the corresponding portion of $\pi_h$ supplies a feasible mixture in Definition 3.1. Explicitly, the weight assigned to the unordered pair $\{x,y\}$ is $\pi_h(x,y)+\pi_h(y,x)=2\pi_h(x,y)$. The resulting submeasure has mass $\sum_{y:\,2^{-\ell}\le|x-y|<2^{1-\ell}}\pi_h(x,y)$ at $x$, which is at most $\nu(\{x\})$. Its total weight equals the mass of that band under $\pi_h$. Therefore (eq:pair-distance-cost) is at most $$\begin{equation}
 \label{eq:pair-one-level}
  20160k^4
  \sum_{\ell:\,2^{-\ell}\le2\rho_h}
@@ -262,7 +262,7 @@ For each band $2^{-\ell}\le|x-y|<2^{1-\ell}$, the corresponding portion of $\pi_
 For a fixed $\ell$, the factors $2^{-\ell}/\rho_h$ grow by four at each step and are summed only while they are at most two. Hence $$\sum_{h\ge0:\,2^{-\ell}\le2\rho_h}
        \frac{2^{-\ell}}{\rho_h}\le\frac83.$$ Summing (eq:pair-one-level) in (eq:pair-chain) proves (eq:pair-bound); one may take $C_k=60000k^4$. The separating depth $J$ disappears from the bound. In particular, the estimate includes separations smaller than any prescribed exponential scale. ◻
 
-For a fixed finite law only finitely many pair capacities are nonzero. Later we will apply Lemma 7 to a finite family of finite laws for each fixed block count. Their nonzero capacities therefore lie in a common finite range, although the upper endpoint need not have any effective bound.
+For a fixed finite law only finitely many pair capacities are nonzero. Later we will apply Lemma 3.2 to a finite family of finite laws for each fixed block count. Their nonzero capacities therefore lie in a common finite range, although the upper endpoint need not have any effective bound.
 
 ## Conditioning on block types
 
@@ -271,7 +271,7 @@ Let $\Phi=(\varphi_i)_{i\in\Lambda}$ be a finite affine iterated function system
  d:=\dim_H\mu<1,
  \qquad d\chi<h,
  \qquad \chi=-\sum_{i\in\Lambda}p_i\log|r_i|.
-\end{equation}$$ All logarithms have base $2$. We will find finite conditional coding laws whose exact entropy exceeds their entropy at a prescribed scale by a positive multiple of the number of blocks. Lemma 7 will then turn this deficit into pair mass across finite bands of arbitrarily fine scales.
+\end{equation}$$ All logarithms have base $2$. We will find finite conditional coding laws whose exact entropy exceeds their entropy at a prescribed scale by a positive multiple of the number of blocks. Lemma 3.2 will then turn this deficit into pair mass across finite bands of arbitrarily fine scales.
 
 We condition on the number of occurrences of each symbol in a short block. These counts fix its signed contraction. Once all block contractions are fixed, the translation determines the complete composed map. The entropy cost of recording the counts is small, so the conditional translations retain almost all the map entropy. This argument allows distinct words to define the same map. The block-type disintegration is due to Galicer–Saglietti–Shmerkin–Yavicoli (Galicer et al. 2016, sec. 6.4, Lemma 6.6) and is developed further by Saglietti–Shmerkin–Solomyak (Saglietti et al. 2018, Lemma 6.2); Käenmäki–Orponen explicitly allow repeated indexed maps (Käenmäki and Orponen 2023, sec. 2.2, Proposition 2.8). We retain the signed contraction and estimate the entropy of the complete map after collisions have been combined.
 
@@ -318,7 +318,7 @@ For $n\ge1$, let $\Omega_n=(\omega_0,\ldots,\omega_{n-1})$ be the tuple of the f
  \qquad a_n=\lceil An\rceil-1.
 \end{equation}$$
 
-**Lemma 8** (Entropy retained by types). *For a system satisfying (eq:types-loss), with the parameters (eq:types-parameters) and conditional laws (eq:types-laws), for every $n\ge1$ and $s>0$ we have $$\begin{align}
+**Lemma 4.1** (Entropy retained by types). *For a system satisfying (eq:types-loss), with the parameters (eq:types-parameters) and conditional laws (eq:types-laws), for every $n\ge1$ and $s>0$ we have $$\begin{align}
  \mathbb EH(\nu_{\omega,n})
  &=H(G_{bn}\mid\Omega_n)
  \ge nh_b,\label{eq:types-exact-entropy}\\
@@ -341,7 +341,7 @@ For $n\ge1$, let $\Omega_n=(\omega_0,\ldots,\omega_{n-1})$ be the tuple of the f
 We next compare the finite sum with the original measure at a fixed grid scale. Translation changes fixed-grid entropy by at most one bit: for any bounded random variable $X$ and $t\in\mathbb R$, $$\begin{equation}
 \label{eq:types-grid-translation}
  H_s^0(X+t)\ge H_s^0(X)-1.
-\end{equation}$$ This is the fixed-grid bound in Lemma 2, Equation (eq:entropy-grid-comparison).
+\end{equation}$$ This is the fixed-grid bound in Lemma 2.1, Equation (eq:entropy-grid-comparison).
 
 Condition now only on $\mathcal F_n$. The original symbols after the first $bn$ positions are still independent with law $p$, and are independent of the prefix. Consequently the full coding law conditional on $\mathcal F_n$ is $$\lambda_\omega
    =\nu_{\omega,n}*\mathsf D_{R_n}\mu,
@@ -352,7 +352,7 @@ Condition now only on $\mathcal F_n$. The original symbols after the first $bn$ 
 Set $V_n=H(\nu_{\omega,n})-H_{\rho_n}^0(\nu_{\omega,n})$. Quantization is a function of the exact finite value, so $$\begin{equation}
 \label{eq:types-deficit-bound}
  0\le V_n\le H(\nu_{\omega,n})\le nb\log m.
-\end{equation}$$ By Lemma 3, $\limsup_{s\downarrow0}H_s^0(\mu)/\log(1/s)\le d$. Choose $\eta=\gamma/(4A)>0$. For all sufficiently large $n$, the preceding estimates give $$\begin{align*}
+\end{equation}$$ By Lemma 2.2, $\limsup_{s\downarrow0}H_s^0(\mu)/\log(1/s)\le d$. Choose $\eta=\gamma/(4A)>0$. For all sufficiently large $n$, the preceding estimates give $$\begin{align*}
  \mathbb EV_n
  &\ge nh_b-(d+\eta)\lceil An\rceil-1\\
  &\ge\tfrac34\gamma n-(d+\eta)-1
@@ -364,11 +364,11 @@ Set $V_n=H(\nu_{\omega,n})-H_{\rho_n}^0(\nu_{\omega,n})$. Quantization is a func
 
 The preceding lemma produces entropy that is invisible at scale $\rho_n$. To apply the finite-law estimate, we must also control the number of possible sums of several independent copies of a conditional prefix. Fixing the types makes that count uniform in the environment.
 
-**Proposition 9** (Pair mass in finite scale bands). *Under the assumptions and notation of Lemma 8, there exist $c>0$ and an integer $n_0$ such that, for each $n\ge n_0$, there is a deterministic finite integer $B_n\ge a_n$ satisfying $$\begin{equation}
+**Proposition 4.2** (Pair mass in finite scale bands). *Under the assumptions and notation of Lemma 4.1, there exist $c>0$ and an integer $n_0$ such that, for each $n\ge n_0$, there is a deterministic finite integer $B_n\ge a_n$ satisfying $$\begin{equation}
 \label{eq:types-pair-bands}
  \mathbb E\!\left[\mathbf1_{E_n}
        \sum_{\ell=a_n}^{B_n}c_\ell(\nu_{\omega,n})\right]\ge cn.
-\end{equation}$$ Here $c_\ell(\nu)$ is the maximum total weight of fair two-point laws with separations in $[2^{-\ell},2^{1-\ell})$ whose weighted sum is a submeasure of $\nu$, as in Lemma 7. The constants $b,A,A',c,n_0$ are independent of $n$ and $\omega$; no growth bound on $B_n$ is asserted.*
+\end{equation}$$ Here $c_\ell(\nu)$ is the maximum total weight of fair two-point laws with separations in $[2^{-\ell},2^{1-\ell})$ whose weighted sum is a submeasure of $\nu$, as in Lemma 3.2. The constants $b,A,A',c,n_0$ are independent of $n$ and $\omega$; no growth bound on $B_n$ is asserted.*
 
 *Proof.* Let $\mathcal D_b=\{\varphi_w(0):w\in\Lambda^b\}$. It has at most $m^b$ elements. For fixed types, write $S=\mathop{\mathrm{supp}}\nu_{\omega,n}$. Since every $R_h$ is fixed by the types, $$S\subseteq\sum_{h<n}R_h\mathcal D_b,
  \qquad kS\subseteq\sum_{h<n}R_h(k\mathcal D_b)
@@ -377,19 +377,19 @@ The preceding lemma produces entropy that is invisible at scale $\rho_n$. To app
  \log|kS|\le nm^b\log(k+1).
 \end{equation}$$ This is an upper bound regardless of any collisions among the represented sums and regardless of the signs of the $R_h$.
 
-With $b$ and $\varepsilon$ already fixed, choose an integer $k$ so large that $$m^b\log(k+1)<\frac{k\varepsilon}{2}.$$ Apply Lemma 7 to each $\nu_{\omega,n}$ at scale $\rho_n$. Its conclusion, with a positive constant $C_k$ depending only on $k$, is $$k\bigl(H(\nu_{\omega,n})-H_{\rho_n}^0(\nu_{\omega,n})\bigr)
- \le\log|kS|+C_k\sum_{\ell\ge a_n}c_\ell(\nu_{\omega,n});$$ the index condition follows from $2^{-\ell}\le2\rho_n$ if and only if $\ell\ge a_n$. Multiply by $\mathbf1_{E_n}$ and take expectations. Lemma 8 and (eq:types-sumset) give $$C_k\mathbb E\!\left[\mathbf1_{E_n}
+With $b$ and $\varepsilon$ already fixed, choose an integer $k$ so large that $$m^b\log(k+1)<\frac{k\varepsilon}{2}.$$ Apply Lemma 3.2 to each $\nu_{\omega,n}$ at scale $\rho_n$. Its conclusion, with a positive constant $C_k$ depending only on $k$, is $$k\bigl(H(\nu_{\omega,n})-H_{\rho_n}^0(\nu_{\omega,n})\bigr)
+ \le\log|kS|+C_k\sum_{\ell\ge a_n}c_\ell(\nu_{\omega,n});$$ the index condition follows from $2^{-\ell}\le2\rho_n$ if and only if $\ell\ge a_n$. Multiply by $\mathbf1_{E_n}$ and take expectations. Lemma 4.1 and (eq:types-sumset) give $$C_k\mathbb E\!\left[\mathbf1_{E_n}
        \sum_{\ell\ge a_n}c_\ell(\nu_{\omega,n})\right]
  \ge k\varepsilon n-nm^b\log(k+1)
  \ge\frac{k\varepsilon n}{2}.$$
 
 For fixed $n$ there are finitely many type prefixes and thus finitely many laws $\nu_{\omega,n}$, all with finite support. Collect the dyadic band indices of all distinct pairs of support points in all these laws into a finite set $J_n\subset\mathbb Z$, and set $$B_n=\max\bigl(\{a_n\}\cup J_n\bigr).$$ For every environment, $c_\ell(\nu_{\omega,n})=0$ when $\ell>B_n$. Thus the infinite sum in the last inequality equals the sum from $a_n$ to $B_n$, and (eq:types-pair-bands) follows with $c=k\varepsilon/(2C_k)$. ◻
 
-The bands in Proposition 9 can extend far beyond the scale $2^{-An}$. Their finiteness is enough: the next step will select successive block lengths after the earlier upper endpoints $B_n$ are known. No quantitative separation of distinct cylinder translations has been used.
+The bands in Proposition 4.2 can extend far beyond the scale $2^{-An}$. Their finiteness is enough: the next step will select successive block lengths after the earlier upper endpoints $B_n$ are known. No quantitative separation of distinct cylinder translations has been used.
 
 ## Disjoint windows of entropy gain
 
-Proposition 9 supplies a linear amount of fair-pair weight in a finite interval of logarithmic depths for every sufficiently long block segment. We now turn this weight into entropy gain. The difficulty is that the depth interval may extend arbitrarily far. We choose several segments whose depth intervals are separated, and show that their gains occupy disjoint windows of block indices. At each physical scale the total gain is bounded, whereas every chosen interval contributes the same positive amount after averaging over scales.
+Proposition 4.2 supplies a linear amount of fair-pair weight in a finite interval of logarithmic depths for every sufficiently long block segment. We now turn this weight into entropy gain. The difficulty is that the depth interval may extend arbitrarily far. We choose several segments whose depth intervals are separated, and show that their gains occupy disjoint windows of block indices. At each physical scale the total gain is bounded, whereas every chosen interval contributes the same positive amount after averaging over scales.
 
 Throughout this section, retain the environment and constants from Section 4. Thus $\sigma_j=-\log|R_j|$ is the contraction depth after $j$ blocks, $D$ bounds each block’s depth, and $\mathcal F_j=\sigma(\omega_0,\ldots,\omega_{j-1})$ records the first $j$ types. In particular, $\sigma_j\le Dj$. The logarithmic-depth bands are $[a_n,B_n]$, where $a_n=\lceil An\rceil-1$, and their expected total weight on $E_n=\{\sigma_n\le A'n\}$ is at least $cn$.
 
@@ -399,10 +399,10 @@ Let $\theta$ denote the left shift of the type sequence. Define the suffix laws,
  \qquad n\ge1.
 \end{equation}$$ All these laws have compact support. The signs of $R_j$ are retained in the laws; only scale changes use $|R_j|$.
 
-By Lemma 4, choose $\delta>0$ such that $$\Delta_v(\mu):=1-G_{v,2v}(\mu)\ge\delta\qquad(v>0).$$ Fix an integer $M>4$ with $5/M<\delta/2$. For an integer target depth $L\ge1$, write $r=2^{-L}$ and define $$\begin{equation}
+By Lemma 2.3, choose $\delta>0$ such that $$\Delta_v(\mu):=1-G_{v,2v}(\mu)\ge\delta\qquad(v>0).$$ Fix an integer $M>4$ with $5/M<\delta/2$. For an integer target depth $L\ge1$, write $r=2^{-L}$ and define $$\begin{equation}
 \label{eq:window-entropy}
  g_j=G_{r/M,Mr}(\tau_j).
-\end{equation}$$ Here and below $g_j$ depends on $L$ and $\omega$. The ratio of the two window scales is the integer $M^2$. Lemma 2 and (eq:suffix-convolution) therefore imply, for every environment, $$\begin{equation}
+\end{equation}$$ Here and below $g_j$ depends on $L$ and $\omega$. The ratio of the two window scales is the integer $M^2$. Lemma 2.1 and (eq:suffix-convolution) therefore imply, for every environment, $$\begin{equation}
 \label{eq:window-monotonicity}
  0\le g_j\le2\log M,\qquad g_j\ge g_{j+1}.
 \end{equation}$$
@@ -411,7 +411,7 @@ By Lemma 4, choose $\delta>0$ such that $$\Delta_v(\mu):=1-G_{v,2v}(\mu)\ge\del
 
 An individual conditional tail need not satisfy the nonsaturation bound for $\mu$. To use that bound, we condition only on the types through the end of the finite block segment producing a fair pair. The unobserved future types then average its tail law back to a scaled copy of $\mu$.
 
-**Lemma 10** (Conditional pair gain). *For all integers $j\ge0$, $n\ge1$, and $L\ge1$, with $g_j$ as in (eq:window-entropy), $$\begin{equation}
+**Lemma 5.1** (Conditional pair gain). *For all integers $j\ge0$, $n\ge1$, and $L\ge1$, with $g_j$ as in (eq:window-entropy), $$\begin{equation}
 \label{eq:conditional-gain}
  \mathbb E\bigl[g_j-g_{j+n}\mid\mathcal F_{j+n}\bigr]
  \ge \frac{\delta}{2}
@@ -423,23 +423,23 @@ An individual conditional tail need not satisfy the nonsaturation bound for $\mu
 A selected pair of distance $u\in[2^{-\ell},2^{1-\ell})$ has distance $v=|R_j|u$ after scaling. Since $r=2^{-L}$, $$\frac vr\in
  \bigl[2^{\lceil\sigma_j\rceil-\sigma_j},
        2^{1+\lceil\sigma_j\rceil-\sigma_j}\bigr)
- \subset[1,4).$$ Thus $r/M<v<Mr$ and $$\frac{r/M}{v}+\frac{v}{Mr}\le\frac5M.$$ Even if $R_j$ is negative, the scaled pair, after ordering its endpoints, is a translate of the fair law on $\{0,v\}$. Translation invariance and Lemma 5 show that this pair increases the window entropy of $\tau_{j+n}$ by at least $$\Delta_v(\tau_{j+n})-\frac5M.$$
+ \subset[1,4).$$ Thus $r/M<v<Mr$ and $$\frac{r/M}{v}+\frac{v}{Mr}\le\frac5M.$$ Even if $R_j$ is negative, the scaled pair, after ordering its endpoints, is a translate of the fair law on $\{0,v\}$. Translation invariance and Lemma 2.4 show that this pair increases the window entropy of $\tau_{j+n}$ by at least $$\Delta_v(\tau_{j+n})-\frac5M.$$
 
 The types beginning at index $j+n$ are independent of $\mathcal F_{j+n}$. Since averaging $\mu_\omega$ over the environment gives $\mu$, their conditional mean is the identity of measures $$\mathbb E[\tau_{j+n}\mid\mathcal F_{j+n}]
-   =\mathsf D_{R_{j+n}}\mu.$$ The functional $\Delta_v=1-G_{v,2v}$ is convex by Lemma 2. Each chosen distance $v$ is fixed under the present conditioning. Hence Jensen’s inequality and signed scaling give $$\begin{align*}
+   =\mathsf D_{R_{j+n}}\mu.$$ The functional $\Delta_v=1-G_{v,2v}$ is convex by Lemma 2.1. Each chosen distance $v$ is fixed under the present conditioning. Hence Jensen’s inequality and signed scaling give $$\begin{align*}
  \mathbb E[\Delta_v(\tau_{j+n})\mid\mathcal F_{j+n}]
  &\ge\Delta_v(\mathsf D_{R_{j+n}}\mu)\\
  &=\Delta_{v/|R_{j+n}|}(\mu)\ge\delta.
 \end{align*}$$
 
-Apply concavity of $G_{r/M,Mr}$ to the selected pairs and the residual positive measure in the prefix law. If the residual mass is nonzero, normalize it to a probability law; convolution with that law contributes a nonnegative gain by Lemma 2, since the scale ratio is $M^2$. The same statement is vacuous when the residual mass is zero. Summing the conditional lower bounds for all the selected pairs therefore gives $$\mathbb E[g_j-g_{j+n}\mid\mathcal F_{j+n}]
+Apply concavity of $G_{r/M,Mr}$ to the selected pairs and the residual positive measure in the prefix law. If the residual mass is nonzero, normalize it to a probability law; convolution with that law contributes a nonnegative gain by Lemma 2.1, since the scale ratio is $M^2$. The same statement is vacuous when the residual mass is zero. Summing the conditional lower bounds for all the selected pairs therefore gives $$\mathbb E[g_j-g_{j+n}\mid\mathcal F_{j+n}]
  \ge\left(\delta-\frac5M\right)
        c_\ell(\nu_{\theta^j\omega,n})
  \ge\frac\delta2c_\ell(\nu_{\theta^j\omega,n}),$$ as required. ◻
 
 ### Choosing disjoint block windows
 
-Fix any positive integer $q$. Choose sufficiently large integers $n_1<\cdots<n_q$ successively so that Proposition 9 applies, $a_{n_i}\ge1$, and $$\begin{equation}
+Fix any positive integer $q$. Choose sufficiently large integers $n_1<\cdots<n_q$ successively so that Proposition 4.2 applies, $a_{n_i}\ge1$, and $$\begin{equation}
 \label{eq:separated-bands}
  a_{n_i}-A'n_i-1>B_{n_h}\qquad(h<i).
 \end{equation}$$ This is possible because the previously chosen $B_{n_h}$ are finite and $$a_n-A'n-1=\lceil An\rceil-A'n-2
@@ -457,11 +457,11 @@ Choose an even integer $T$ with $$\begin{equation}
  \mathcal A_{i,j,L}=
  \left\{\sigma_{j+n_i}-\sigma_j\le A'n_i,\quad
  a_{n_i}\le L-\lceil\sigma_j\rceil\le B_{n_i}\right\}.
-\end{equation}$$ This event belongs to $\mathcal F_{j+n_i}$, the same sigma-algebra as the conditioning in Lemma 10.
+\end{equation}$$ This event belongs to $\mathcal F_{j+n_i}$, the same sigma-algebra as the conditioning in Lemma 5.1.
 
 The reason for the separation condition is simple. As a block start $j$ moves forward, the adjusted target depth $L-\lceil\sigma_j\rceil$ is nonincreasing. A retained window in a finer band cannot decrease this depth far enough to reach any coarser band. The next lemma makes this order precise for every environment.
 
-**Lemma 11** (Disjoint retained windows). *For each fixed environment and target $L\in\{1,\ldots,T\}$, all the retained windows in (eq:retention) are pairwise disjoint. Consequently, $$\begin{equation}
+**Lemma 5.2** (Disjoint retained windows). *For each fixed environment and target $L\in\{1,\ldots,T\}$, all the retained windows in (eq:retention) are pairwise disjoint. Consequently, $$\begin{equation}
 \label{eq:telescoping-windows}
  \sum_{i=1}^q\sum_{j\in J_i}
  \mathbf1_{\mathcal A_{i,j,L}}(g_j-g_{j+n_i})
@@ -485,7 +485,7 @@ Figure 1 shows the order of retained windows from two different bands in this p
 
 The disjointness lemma bounds the total gain at one physical scale. Summing over targets recovers every pair scale in each band. Indeed, for a candidate $j\in J_i$, $$0\le\sigma_j\le Dj\le T/2.$$ Because $T$ is even, this also gives $0\le\lceil\sigma_j\rceil\le T/2$. Each integer $\ell\in[a_{n_i},B_{n_i}]$ therefore occurs exactly once as $L-\lceil\sigma_j\rceil$ for $1\le L\le T$: take $L=\ell+\lceil\sigma_j\rceil$. Its lower bound is $1$, and its upper bound is at most $B_{n_i}+T/2<T$.
 
-Each band has at least $T/(2Dn_i)$ candidate starts, and each contributes expected pair mass at least $cn_i$ after summing the targets. The block length cancels, so every band supplies a fixed multiple of $T$. Take expectations in (eq:telescoping-windows). Since the retention indicator is $\mathcal F_{j+n_i}$-measurable, the tower property and Lemma 10 apply to each summand. Sum the result over $L=1,\ldots,T$ and use the preceding exact correspondence to obtain $$\begin{align}
+Each band has at least $T/(2Dn_i)$ candidate starts, and each contributes expected pair mass at least $cn_i$ after summing the targets. The block length cancels, so every band supplies a fixed multiple of $T$. Take expectations in (eq:telescoping-windows). Since the retention indicator is $\mathcal F_{j+n_i}$-measurable, the tower property and Lemma 5.1 apply to each summand. Sum the result over $L=1,\ldots,T$ and use the preceding exact correspondence to obtain $$\begin{align}
  2T\log M
  &\ge\frac\delta2\sum_{i=1}^q\sum_{j\in J_i}
  \mathbb E\left[
@@ -496,43 +496,43 @@ Each band has at least $T/(2Dn_i)$ candidate starts, and each contributes expect
  &\ge\frac{\delta c}{2}\sum_{i=1}^q |J_i|n_i
  \ge\frac{\delta c qT}{4D}.
  \label{eq:final-window-count}
-\end{align}$$ The second inequality uses Proposition 9 and the identical distribution of the type environment under $\theta^j$; independence between different candidate windows is not needed. The last inequality follows from the exact count $$|J_i|=\left\lfloor\frac{T}{2Dn_i}\right\rfloor+1
+\end{align}$$ The second inequality uses Proposition 4.2 and the identical distribution of the type environment under $\theta^j$; independence between different candidate windows is not needed. The last inequality follows from the exact count $$|J_i|=\left\lfloor\frac{T}{2Dn_i}\right\rfloor+1
  \ge\frac{T}{2Dn_i}.$$ After canceling $T$, (eq:final-window-count) bounds the arbitrary integer $q$ by $8D\log M/(\delta c)$. All the constants in this bound were fixed before $q$ was chosen, so this is impossible.
 
-*Completion of the proof of Theorem 1.* The standard upper bound gives $\dim_H\mu\le\min\{1,h/\chi\}$. If the inequality were strict, then $d=\dim_H\mu$ would satisfy $d<1$ and $d\chi<h$. Section 4 would supply the pair bands used above, and (eq:final-window-count) would give a contradiction. Therefore $\dim_H\mu=\min\{1,h/\chi\}$ for the prescribed positive vector $p$. Since $p$ was arbitrary, the conclusion holds for every such vector, including the cases $h=\chi$ and $h>\chi$. ◻
+*Completion of the proof of Theorem 1.1.* The standard upper bound gives $\dim_H\mu\le\min\{1,h/\chi\}$. If the inequality were strict, then $d=\dim_H\mu$ would satisfy $d<1$ and $d\chi<h$. Section 4 would supply the pair bands used above, and (eq:final-window-count) would give a contradiction. Therefore $\dim_H\mu=\min\{1,h/\chi\}$ for the prescribed positive vector $p$. Since $p$ was arbitrary, the conclusion holds for every such vector, including the cases $h=\chi$ and $h>\chi$. ◻
 
 ## Overlap conventions and dimension of the attractor
 
 We first reconcile the two usual word-length conventions for an exact overlap. The following observation also appears in (Hochman 2014, footnote 3). The nonzero contraction hypothesis is useful here as well as in the proof of the measure theorem.
 
-**Lemma 12**. *For a finite family of maps $x\mapsto r_i x+t_i$ with $0<|r_i|<1$, an equality of maps for two distinct nonempty words of arbitrary lengths implies such an equality for two distinct words of the same length.*
+**Lemma 6.1**. *For a finite family of maps $x\mapsto r_i x+t_i$ with $0<|r_i|<1$, an equality of maps for two distinct nonempty words of arbitrary lengths implies such an equality for two distinct words of the same length.*
 
 *Proof.* Suppose $\varphi_u=\varphi_v$ and $u\ne v$. If $u$ were a proper prefix of $v$, writing $v=uw$ and cancelling the invertible map $\varphi_u$ would give $\varphi_w=\mathrm{id}$. This is impossible because a nonempty word has absolute contraction less than one. The same applies with the words interchanged. Now $\varphi_{uv}=\varphi_u\circ\varphi_v
 =\varphi_v\circ\varphi_u=\varphi_{vu}$. The words $uv$ and $vu$ have the same length and are distinct: if they were equal, their first $\min\{|u|,|v|\}$ symbols would show that either $u=v$ or the shorter word is a proper prefix of the longer. ◻
 
-**Corollary 13** (No exact overlaps). *Let $\Phi$ be a finite nonempty indexed family of real similarities with $0<|r_i|<1$ and no exact overlaps. For every strictly positive probability vector $p$, $$\dim_H\mu_{\Phi,p}=\min\{1,H(p)/\chi(\Phi,p)\}.$$*
+**Corollary 6.2** (No exact overlaps). *Let $\Phi$ be a finite nonempty indexed family of real similarities with $0<|r_i|<1$ and no exact overlaps. For every strictly positive probability vector $p$, $$\dim_H\mu_{\Phi,p}=\min\{1,H(p)/\chi(\Phi,p)\}.$$*
 
-*Proof.* At every length $n$, distinct words give distinct complete maps. Hence $G_n$ is an injective function of its symbol word, so $H(G_n)=nH(p)$ and $h_{\mathrm{RW}}=H(p)$. Apply Theorem 1. ◻
+*Proof.* At every length $n$, distinct words give distinct complete maps. Hence $G_n$ is an injective function of its symbol word, so $H(G_n)=nH(p)$ and $h_{\mathrm{RW}}=H(p)$. Apply Theorem 1.1. ◻
 
 Let $K_\Phi$ be the compact attractor, equivalently the set of all coding limits. Its similarity dimension $s_*$ is the unique number $s_*\ge0$ satisfying $$\sum_{i\in\Lambda}|r_i|^{s_*}=1.$$ For at least two symbols, existence and uniqueness follow because this sum is continuous and strictly decreasing from $|\Lambda|>1$ to zero. For one symbol its unique solution is zero.
 
-**Corollary 14**. *For a finite nonempty family of similarities of $\mathbb R$ with arbitrary real translations and $0<|r_i|<1$, absence of exact overlaps implies $$\dim_H K_\Phi=\min\{1,s_*\}.$$*
+**Corollary 6.3**. *For a finite nonempty family of similarities of $\mathbb R$ with arbitrary real translations and $0<|r_i|<1$, absence of exact overlaps implies $$\dim_H K_\Phi=\min\{1,s_*\}.$$*
 
-*Proof.* For one map the attractor is its fixed point and $s_*=0$. For at least two maps choose the strictly positive weights $p_i=|r_i|^{s_*}$. Then $H(p)=s_*\chi(\Phi,p)$. Corollary 13 gives a measure supported on $K_\Phi$ of dimension $\min\{1,s_*\}$, which is a lower bound for its set dimension. For the upper bound, if $a>s_*$, the level-$n$ cylinder sets cover $K_\Phi$, their diameters tend uniformly to zero, and $$\sum_{u\in\Lambda^n}(\operatorname{diam}\varphi_u(K_\Phi))^a
+*Proof.* For one map the attractor is its fixed point and $s_*=0$. For at least two maps choose the strictly positive weights $p_i=|r_i|^{s_*}$. Then $H(p)=s_*\chi(\Phi,p)$. Corollary 6.2 gives a measure supported on $K_\Phi$ of dimension $\min\{1,s_*\}$, which is a lower bound for its set dimension. For the upper bound, if $a>s_*$, the level-$n$ cylinder sets cover $K_\Phi$, their diameters tend uniformly to zero, and $$\sum_{u\in\Lambda^n}(\operatorname{diam}\varphi_u(K_\Phi))^a
  = (\operatorname{diam}K_\Phi)^a
    \left(\sum_i|r_i|^a\right)^n\longrightarrow0.$$ The zero-diameter case is immediate. Thus $\dim_H K_\Phi\le s_*$, and the ambient upper bound is one. ◻
 
-**Corollary 15**. *Let $m\ge2$, $0<\lambda<1$, and $t_1,\ldots,t_m\in\mathbb R$. If the maps $x\mapsto\lambda x+t_i$ have no exact overlaps, then for every strictly positive probability vector $p$ their self-similar measure has $$\dim_H\mu=\min\left\{1,\frac{H(p)}{\log(1/\lambda)}\right\}.$$*
+**Corollary 6.4**. *Let $m\ge2$, $0<\lambda<1$, and $t_1,\ldots,t_m\in\mathbb R$. If the maps $x\mapsto\lambda x+t_i$ have no exact overlaps, then for every strictly positive probability vector $p$ their self-similar measure has $$\dim_H\mu=\min\left\{1,\frac{H(p)}{\log(1/\lambda)}\right\}.$$*
 
-*Proof.* Apply Corollary 13 with $r_i=\lambda$ for every $i$. Since the weights sum to one, $\chi=\log(1/\lambda)$. ◻
+*Proof.* Apply Corollary 6.2 with $r_i=\lambda$ for every $i$. Since the weights sum to one, $\chi=\log(1/\lambda)$. ◻
 
-**Corollary 16** (Three maps). *Let $0<\lambda<1$ and $t\in\mathbb R$. If the indexed maps $$x\longmapsto\lambda x,\qquad
+**Corollary 6.5** (Three maps). *Let $0<\lambda<1$ and $t\in\mathbb R$. If the indexed maps $$x\longmapsto\lambda x,\qquad
  x\longmapsto\lambda x+1,\qquad
  x\longmapsto\lambda x+t$$ have no exact overlaps, then for every $p_0,p_1,p_2>0$ with $p_0+p_1+p_2=1$, their self-similar measure satisfies $$\dim_H\mu
  =\min\left\{1,\frac{-\sum_{i=0}^2 p_i\log p_i}
                          {\log(1/\lambda)}\right\}.$$*
 
-*Proof.* Apply Corollary 15 with translations $0,1,t$. ◻
+*Proof.* Apply Corollary 6.4 with translations $0,1,t$. ◻
 
 No claim of absolute continuity, effective separation, or a quantitative rate of convergence follows from these dimension statements. In particular, the finite upper endpoints of the scale ranges used in the proof have no asserted effective bound.
 

@@ -22,15 +22,15 @@ Under $\mathbb P_p$, every unordered edge is independently open with probability
 \end{align*}$$ The two-point connection kernel is $T_p(x,y)=\mathbb P_p(x\leftrightarrow y)$. We equip $V$ with counting measure and put $$\ell^2(V)=\left\{f:V\to\mathbb C:\sum_{x\in V}|f(x)|^2<\infty\right\},
  \qquad (T_pf)(x)=\sum_{y\in V}T_p(x,y)f(y)$$ initially for finitely supported $f$. Boundedness of $T_p$ means that this action extends to a bounded operator on $\ell^2(V)$. Its threshold is $${p_{2\to 2}}(G)=\sup\{p\in[0,1]:T_p\text{ is bounded on }\ell^2(V)\}.$$ All operator norms in this paper use counting measure, including operators restricted to a vertex orbit. The weights introduced later average the choice of root and define a finite trace; they do not change the Hilbert-space measure.
 
-**Theorem 1**. *Let $G$ be an infinite connected locally finite quasi-transitive graph with $h_V(G)>0$. For Bernoulli bond percolation on $G$, $$\sup_{0\le p<{p_c}}\lVert T_p\rVert_{2\to2}
+**Theorem 1.1**. *Let $G$ be an infinite connected locally finite quasi-transitive graph with $h_V(G)>0$. For Bernoulli bond percolation on $G$, $$\sup_{0\le p<{p_c}}\lVert T_p\rVert_{2\to2}
        =\lVert T_{{p_c}}\rVert_{2\to2}<\infty,
  \qquad {p_c}(G)<{p_{2\to 2}}(G)\le{p_u}(G).$$ There exist ${p_c}<p_1<p_2<1$ such that, in the coupling obtained from independent uniform edge labels, almost surely there are infinitely many infinite open clusters simultaneously for every $p\in[p_1,p_2]$.*
 
 The theorem resolves the bond-percolation nonuniqueness conjecture of Benjamini and Schramm positively, and proves Hutchcroft’s stronger operator-threshold conjecture in the same graph class. The bounds and the interval may depend on $G$. The simultaneous conclusion is a consequence of the strict gap, in accordance with the simultaneous phase theorem of Häggström, Peres, and Schonmann (Häggström et al. 1999, Theorem 1.3). We include a direct proof for the compact interval asserted here.
 
-**Corollary 1** (Arbitrary Cayley graphs). *Let $\Lambda$ be a nonamenable finitely generated group, and let $S$ be any finite symmetric generating set with the identity removed. For Bernoulli bond percolation on the simple undirected Cayley graph with edges $\{x,xs\}$, $x\in\Lambda$, $s\in S$, the critical connection operator is bounded on counting-measure $\ell^2(\Lambda)$ and $${p_c}<{p_{2\to 2}}\le{p_u}.$$ The simultaneous nonuniqueness interval in 1 exists for every such fixed generating set. At every fixed $p\in({p_c},{p_u})$, there are almost surely infinitely many infinite open clusters.*
+**Corollary 1** (Arbitrary Cayley graphs). *Let $\Lambda$ be a nonamenable finitely generated group, and let $S$ be any finite symmetric generating set with the identity removed. For Bernoulli bond percolation on the simple undirected Cayley graph with edges $\{x,xs\}$, $x\in\Lambda$, $s\in S$, the critical connection operator is bounded on counting-measure $\ell^2(\Lambda)$ and $${p_c}<{p_{2\to 2}}\le{p_u}.$$ The simultaneous nonuniqueness interval in 1.1 exists for every such fixed generating set. At every fixed $p\in({p_c},{p_u})$, there are almost surely infinitely many infinite open clusters.*
 
-*Proof.* Left translations act transitively on this locally finite graph. The graph form of the Følner criterion gives positive isoperimetric constant for every fixed finite generating set of a nonamenable group. Apply 1. The final assertion follows from the phase theorem (Häggström et al. 1999, Theorem 1.3). ◻
+*Proof.* Left translations act transitively on this locally finite graph. The graph form of the Følner criterion gives positive isoperimetric constant for every fixed finite generating set of a nonamenable group. Apply 1.1. The final assertion follows from the phase theorem (Häggström et al. 1999, Theorem 1.3). ◻
 
 ### Proof strategy
 
@@ -55,7 +55,7 @@ A corridor is a simple open path whose internal vertices have no other open inci
 
 Nonamenability gives the walk an $\ell^2$ norm $\rho<1$. After deformation time $t$, the norm of the connection kernel loses at most $2t\rho^k\lVert T_p\rVert^2$. Up to an explicit time-dependent factor, the rate of decrease of its averaged row sum is bounded below by an average of products of the deformed susceptibilities, or weighted row sums, at the two corridor endpoints in the graph with the corridor interior deleted, apart from an error bounded by a constant times $\chi_{\max}(p)^2\rho^k\sup_x\nabla_p(x)$. 8 finds a positive proportion of raw paths for which both endpoint row sums remain substantial. Geodesic segments at the two ends provide escapes from the raw path, and random-walk smoothing makes the effect of deleting the corridor small at the escape endpoints.
 
-If $T_{p_c}$ were unbounded, sprinkling would imply $\lVert T_p\rVert\ge c({p_c}-p)^{-1}$. The preceding susceptibility bound would make $\chi_{\max}(p)/\lVert T_p\rVert$ subpower as well. In 9, these estimates permit a length $k=o(\log(1/({p_c}-p)))$ for which the norm stays large while the averaged row sum decreases quadratically in its own size. The row sum would become too small to bound the surviving operator norm. This contradiction proves critical boundedness. Sprinkling then gives ${p_c}<{p_{2\to 2}}$, the uniqueness comparison gives ${p_{2\to 2}}\le{p_u}$, and a finite-modification argument supplies the simultaneous interval in 1.
+If $T_{p_c}$ were unbounded, sprinkling would imply $\lVert T_p\rVert\ge c({p_c}-p)^{-1}$. The preceding susceptibility bound would make $\chi_{\max}(p)/\lVert T_p\rVert$ subpower as well. In 9, these estimates permit a length $k=o(\log(1/({p_c}-p)))$ for which the norm stays large while the averaged row sum decreases quadratically in its own size. The row sum would become too small to bound the surviving operator norm. This contradiction proves critical boundedness. Sprinkling then gives ${p_c}<{p_{2\to 2}}$, the uniqueness comparison gives ${p_{2\to 2}}\le{p_u}$, and a finite-modification argument supplies the simultaneous interval in 1.1.
 
 ### Critical behavior and exponential connectivity
 
@@ -121,7 +121,7 @@ Throughout the proof, all operator norms refer to counting-measure $\ell^2(V)$. 
 
 ### Graph reductions and the two established inputs
 
-**Lemma 1** (Reduction to simple graphs). *It suffices to prove the operator gap and the infinite-cluster conclusion for simple graphs satisfying the hypotheses of 1.*
+**Lemma 1** (Reduction to simple graphs). *It suffices to prove the operator gap and the infinite-cluster conclusion for simple graphs satisfying the hypotheses of 1.1.*
 
 *Proof.* Loops never affect connectivity and may be removed. Replace each remaining edge of $G$, including each copy of a multiple edge, by a two-edge path through its own new vertex, obtaining a simple graph $\widetilde G$. Quasi-transitivity and local finiteness give a finite degree bound $d_0$ and finitely many edge orbits in $G$. The lifted automorphisms consequently have finitely many vertex orbits in $\widetilde G$.
 
@@ -168,7 +168,7 @@ The tree bound is the three-terminal instance of the tree-diagram method of Aize
 
 The remaining assertion, proved in 9, is the principal new estimate.
 
-**Theorem 2** (Critical boundedness for a unimodular action). *Let $G$ be an infinite connected locally finite simple quasi-transitive graph with $h_V(G)>0$. If $\mathop{\mathrm{Aut}}(G)$ is unimodular, then $\lVert T_{{p_c}}\rVert_{2\to2}<\infty$.*
+**Theorem 2.1** (Critical boundedness for a unimodular action). *Let $G$ be an infinite connected locally finite simple quasi-transitive graph with $h_V(G)>0$. If $\mathop{\mathrm{Aut}}(G)$ is unimodular, then $\lVert T_{{p_c}}\rVert_{2\to2}<\infty$.*
 
 ### Averaging over types and a finite trace
 
@@ -983,7 +983,7 @@ Project this successful event onto raw paths admitting these witnesses. By (path
 
 We combine the preceding estimates to prove the critical operator bound. The argument fixes all path constants before choosing the subcritical parameter and the deformation time. We then transfer the bound to an interval above criticality and prove the simultaneous cluster assertion.
 
-*Proof of 2.* Suppose that the critical connection kernel $T_{{p_c}}$ is unbounded. Put $p_0={p_c}/2$. For $p_0\le p<{p_c}$, use the corridor notation $$\delta={p_c}-p,\qquad S=\log(1/\delta),\qquad
+*Proof of 2.1.* Suppose that the critical connection kernel $T_{{p_c}}$ is unbounded. Put $p_0={p_c}/2$. For $p_0\le p<{p_c}$, use the corridor notation $$\delta={p_c}-p,\qquad S=\log(1/\delta),\qquad
  m_0=\lVert T_p\rVert,\qquad R=\frac{\chi_0^+}{m_0}\ge1,
  \qquad a_3=\mathop{\mathrm{tr}}(T_p^3).$$ Sprinkling (eq:s05) with $a=\delta/(1-p)$ would bound $T_{{p_c}}$ if $ad m_0<1$. The assumed unboundedness, together with (eq:s22) and (eq:s23), therefore gives $$\begin{equation}
  m_0\ge\frac{1-p}{d\delta},\qquad
@@ -1047,9 +1047,9 @@ For a selected raw path in 30, let $z$ be either of its two escape endpoints. By
  \label{con:differential-decrease}
 \end{equation}$$ The differentiability and domination established for the deformation justify integration. Since $\chi_t>0$, it yields $$\frac1{\chi_{t_*}}
  \ge c_2(kR)^{-C_2}t_*
- =\frac{c_2(kR)^2}{m_0}.$$ But (con:retained-norm) gives $1/\chi_{t_*}\le2c_\sigma/m_0$. These inequalities are incompatible with $kR\to\infty$. Thus $T_{{p_c}}$ is bounded, proving 2. ◻
+ =\frac{c_2(kR)^2}{m_0}.$$ But (con:retained-norm) gives $1/\chi_{t_*}\le2c_\sigma/m_0$. These inequalities are incompatible with $kR\to\infty$. Thus $T_{{p_c}}$ is bounded, proving 2.1. ◻
 
-The next elementary endpoint lemma records the equivalence between critical boundedness and the uniform subcritical formulation in 1.
+The next elementary endpoint lemma records the equivalence between critical boundedness and the uniform subcritical formulation in 1.1.
 
 **Lemma 32** (Monotone passage to an endpoint). *Let $G$ be an infinite locally finite graph, let $p_*\in(0,1]$, and let $T_p(x,y)=\mathbb P_p(x\leftrightarrow y)$ be its Bernoulli bond connection kernels. Then $T_{p_*}$ is bounded on counting-measure $\ell^2(V)$ if and only if $\sup_{0\le p<p_*}\lVert T_p\rVert_{2\to2}<\infty$. In that case the supremum equals $\lVert T_{p_*}\rVert_{2\to2}$.*
 
@@ -1073,7 +1073,7 @@ Every infinite $p_1$-cluster after the modification contains an infinite $p_1$-c
 
 On this single event, choose an infinite $p_1$-cluster in each of infinitely many distinct counted $p_2$-clusters. For every $p\in[p_1,p_2]$, their containing $p$-clusters are infinite and remain distinct because their $p_2$-clusters are distinct. This proves the simultaneous assertion. ◻
 
-*Proof of 1.* First suppose $G$ is simple. If $\mathop{\mathrm{Aut}}(G)$ is unimodular, 2 gives $\lVert T_{{p_c}}\rVert<\infty$. Since ${p_c}<1$, sprinkling (eq:s05) at $p={p_c}$ with any sufficiently small $a>0$ gives a bounded connection kernel at ${p_c}+(1-{p_c})a>{p_c}$. Thus ${p_c}<{p_{2\to 2}}$.
+*Proof of 1.1.* First suppose $G$ is simple. If $\mathop{\mathrm{Aut}}(G)$ is unimodular, 2.1 gives $\lVert T_{{p_c}}\rVert<\infty$. Since ${p_c}<1$, sprinkling (eq:s05) at $p={p_c}$ with any sufficiently small $a>0$ gives a bounded connection kernel at ${p_c}+(1-{p_c})a>{p_c}$. Thus ${p_c}<{p_{2\to 2}}$.
 
 If $\mathop{\mathrm{Aut}}(G)$ is nonunimodular, 1 supplies both critical boundedness and the strict operator gap. In either case, 4 yields ${p_c}<{p_{2\to 2}}\le{p_u}$.
 
@@ -1085,7 +1085,7 @@ Finally choose ${p_c}<p_1<p_2<1$ with $T_{p_2}$ bounded, which the strict operat
 
 We now prove Corollary 2. The two parts of the connection-operator conclusion play related but distinct roles. Boundedness at criticality makes the triangle diagram finite, bringing the standard mean-field theory into play. The strict interval of operator boundedness above ${p_c}$ gives exponential two-point decay there and supplies the stronger input used for the extrinsic-radius law.
 
-*Proof of Corollary 2.* For every graph in the corollary, 1 makes $T_{{p_c}}$ a bounded operator on counting-measure $\ell^2(V)$. Tonelli’s theorem identifies its nonnegative matrix product with the triangle sum. If $\delta_v$ is the unit vector at $v$, then $$\nabla_{{p_c}}(v)
+*Proof of Corollary 2.* For every graph in the corollary, 1.1 makes $T_{{p_c}}$ a bounded operator on counting-measure $\ell^2(V)$. Tonelli’s theorem identifies its nonnegative matrix product with the triangle sum. If $\delta_v$ is the unit vector at $v$, then $$\nabla_{{p_c}}(v)
  =\langle\delta_v,T_{{p_c}}^{3}\delta_v\rangle
  \le\lVert T_{{p_c}}^{3}\rVert_{2\to2}
  \le\lVert T_{{p_c}}\rVert_{2\to2}^{3}.$$ This proves (eq:critical-triangle). The same implication is recorded in (Hutchcroft 2020d, sec. 1).
@@ -1107,7 +1107,7 @@ The definition of ${p_{\exp}}$ above is equivalent to that in (Hutchcroft 2020d,
  2\lVert T_p\rVert_{2\to2}
  \exp\left(-\frac{\mathop{\mathrm{dist}}_G(x,y)}
                  {e\lVert T_p\rVert_{2\to2}}\right)
- \qquad(x,y\in V).$$ At $p=0$ the off-diagonal connection probabilities vanish. Together with ${p_c}<{p_{2\to 2}}$ from 1, this proves (eq:exponential-threshold) and (eq:exponential-connectivity) for simple graphs.
+ \qquad(x,y\in V).$$ At $p=0$ the off-diagonal connection probabilities vanish. Together with ${p_c}<{p_{2\to 2}}$ from 1.1, this proves (eq:exponential-threshold) and (eq:exponential-connectivity) for simple graphs.
 
 ##### Subdivision and transfer of the laws.
 

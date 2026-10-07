@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:20.760412Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:34.504178Z",
+  "run": "2026-10-07T19:45:34.480615Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "de696af5d721f608391bcdd0d5239bc120f466998fa2a7dc1140b113f1a46662",
@@ -13,18 +13,18 @@
   "source": {
     "name": "corvaja_zannier_2005_height_sunit_points.pdf",
     "size": 191501,
-    "mtime_ns": 1790582607193653577,
+    "mtime_ns": 1791400309021514406,
     "pages": 18,
     "sha256": "bedfe37e5e3bff420921c4d9b71cb4918db9503f24113d7ca8f2e0850c34ca83",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "680305c70de8b10743a9e27ea88f8d6d54422bb3bd45c280fee2aca1d4b1e017",
+      "stamp": "c898d791b58e572123d4d2062d71db9528ddc7a0df625a7db8bc092ebb561d2e",
       "sha256": "7b070fed051dda20ab6c3206186db14c7f7b7a5e3ae05ee3bc817f1b869b8f50"
     },
     "tex": {
-      "stamp": "832a830b62b2e3e39d8ba7691c37d29e63c37675f33d9086185e2a290ec4e2d4",
+      "stamp": "656e89459b0d33bd0dc9274309af5554fb4f5d2ea1f73ea7f869c60086dd2767",
       "sha256": "4248c52215cfee85f784088588471685e32d0ef67fa0c7ef710f80625340c360"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 7304
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:47:59.997286Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:34.504178Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "error",
-      "seconds": 0.009,
+      "seconds": 0.007,
       "pages": null,
       "chars": null,
       "sha256": null,

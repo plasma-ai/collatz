@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:19.656788Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:30.537426Z",
+  "run": "2026-10-07T19:45:30.302146Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "163929fff482ef26341cdf89a631504fad323bd0c6a3991e2f458f87c1ac3f74",
@@ -13,18 +13,18 @@
   "source": {
     "name": "bell_coons_2017_transcendence_tests.pdf",
     "size": 165145,
-    "mtime_ns": 1790582607011810012,
+    "mtime_ns": 1791400308761867484,
     "pages": 9,
     "sha256": "80829e1a53d2f3cb8d58ecd0bc186f51032c631b2f0f5bdd69840d679341d78f",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "09f536316c72f1c5b4e0ddb5fe2c012f2afc15f9cd9e345c183d0b46a79c8437",
+      "stamp": "8f4d3567309e13fe4805af4ab3f119016051085813458d7539c226a7db1da3f8",
       "sha256": "e750345bce5ab2496abc11550142a970ebac1aa59e0545fe2a2974116e1d1446"
     },
     "tex": {
-      "stamp": "fd6691a2649ba50433e8ae3dfea40bfea366f9e42a338e4a5ddbfd4319aa8619",
+      "stamp": "90b478400933ff0f73bdbd2c3afbf6344ad1d3cb38dc3d7dd22cf9ee405ebd78",
       "sha256": "689775202808c8fdee828d6b7492aeeabd08a44f4594e5f2b29e5f0ed10b2704"
     }
   },
@@ -91,15 +91,15 @@
       "tokens": 3697
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:36:46.503290Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:30.537426Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.47,
+      "seconds": 0.21,
       "pages": null,
       "chars": 23405,
       "sha256": "ee65f401453e93c893d4433a51d0aef9ef2f9637fb4eede1f32b1ae94d886576",
       "notes": null,
-      "similarity": 0.8797390949857318,
+      "similarity": null,
       "tokens": 3812
     },
     "pymupdf": {

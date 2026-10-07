@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:22.275876Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:37.303235Z",
+  "run": "2026-10-07T19:45:36.757149Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "518b06d180006cd5fe5ecbf9b01c47aaf0f8b00aad65a5a0735c60281c641859",
@@ -13,18 +13,18 @@
   "source": {
     "name": "grepstad_lev_2014_bounded_discrepancy_rotation.pdf",
     "size": 499575,
-    "mtime_ns": 1790582607311071837,
+    "mtime_ns": 1791400309266749685,
     "pages": 39,
     "sha256": "1b2ea78d254742ebb8b56eeded78fecc09f75308882881b9af98f6a9fac632c4",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "1c8432187d93641511fa174a37b414ba8acedb7eb2bc252b2fe67f9b42aaf5fd",
+      "stamp": "9f47a19bb93ae13a7282c14cbb7d020b25766422b9c5582f42722631c924392f",
       "sha256": "035b1a27729b9890bf597683d3c3e888f3c61920c337d1624ca87344796d38cc"
     },
     "tex": {
-      "stamp": "2e6b29f6185299089cb16a37a0e6d2e908ddb782193890eda467b5bcd2aa5bdd",
+      "stamp": "8f4c2958a9250c67e4782180ff80feb79ee608bfa7607823a9a1d3047a4eb870",
       "sha256": "2519f13a7e2eabcd5912b2e9315a0b08a19a853ead65c567f9d7f766389ac144"
     }
   },
@@ -91,16 +91,16 @@
       "tokens": 17025
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:55:21.282929Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:37.303235Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.441,
+      "seconds": 0.486,
       "pages": null,
-      "chars": 113097,
-      "sha256": "d74e1bb4928fea6d6f3973dd028435720c07c67eb88d67f1dcef14c33549b51c",
+      "chars": 113238,
+      "sha256": "b10f5b6d8e32bc935d1c9cf7c344d775788b55c2c4846e17080cc1ff36fa0706",
       "notes": null,
-      "similarity": 0.8010030649205907,
-      "tokens": 19608
+      "similarity": null,
+      "tokens": 19600
     },
     "pymupdf": {
       "timestamp": null,

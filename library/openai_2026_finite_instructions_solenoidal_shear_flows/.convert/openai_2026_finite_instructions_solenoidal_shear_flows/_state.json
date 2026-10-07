@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-06T23:54:34.400446Z",
-  "run": "2026-10-06T23:54:34.165631Z",
+  "timestamp": "2026-10-07T19:45:44.518299Z",
+  "run": "2026-10-07T19:45:44.321442Z",
   "mdconvert": "0.0.0",
   "seed": "pandoc-tex",
-  "seed_sha256": "74c73cd936bc0ee8d83102721154d746c625d4c712f623c6a6a3e3e6a83c68c5",
+  "seed_sha256": "d399685493ec7fff9ddc37932c8864557f1747c19c5454951e16ee70d73d0403",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -13,14 +13,14 @@
   "source": {
     "name": "openai_2026_finite_instructions_solenoidal_shear_flows.pdf",
     "size": 407030,
-    "mtime_ns": 1791325737137353591,
+    "mtime_ns": 1791400309718063398,
     "pages": 14,
     "sha256": "0cdc2abd5b1a3d152fe55f7793ccc3f49ec6e7a79d0f5b4893e10c1b2c061e8d",
     "invalidated": false
   },
   "sidecar": {
     "tex": {
-      "stamp": "0529614cccbd0ebd67dbc40558d15a12f0109aa0d61a4f9ac498b91547996bf8",
+      "stamp": "5c51676f2ffe773422d1900bfc4c7e7177498eb29bddb552a97ac346d458d11e",
       "sha256": "594062ac6a56f644c54fb4a97a081cf1f924a4eda5dff9182ba53b7df5d9344b"
     }
   },
@@ -63,13 +63,13 @@
       "tokens": null
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-06T23:54:34.394362Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:44.507265Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.12,
+      "seconds": 0.174,
       "pages": null,
-      "chars": 39097,
-      "sha256": "74c73cd936bc0ee8d83102721154d746c625d4c712f623c6a6a3e3e6a83c68c5",
+      "chars": 39149,
+      "sha256": "d399685493ec7fff9ddc37932c8864557f1747c19c5454951e16ee70d73d0403",
       "notes": null,
       "similarity": 1.0,
       "tokens": 6560

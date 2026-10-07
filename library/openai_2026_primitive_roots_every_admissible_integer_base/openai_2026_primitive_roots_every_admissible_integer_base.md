@@ -12,14 +12,14 @@ Let $a$ be an integer and let $p$ be a prime not dividing $a$. The multiplicativ
 
 Artin’s primitive root conjecture, formulated in 1927, asserts that every admissible integer is a primitive root modulo infinitely many primes; its quantitative form predicts a positive-density asymptotic [ArtinHasse08, Section 17.2]. We prove the following lower bound.
 
-**Theorem 1**. *For every admissible integer $a$, there are constants $c_a>0$ and $x_a\ge2$ such that, for every real $x\ge x_a$, $$\#\{p\text{ prime}:x<p<2x,\ p\nmid a,\ \mathop{\mathrm{ord}}_p(a)=p-1\}
+**Theorem 1.1**. *For every admissible integer $a$, there are constants $c_a>0$ and $x_a\ge2$ such that, for every real $x\ge x_a$, $$\#\{p\text{ prime}:x<p<2x,\ p\nmid a,\ \mathop{\mathrm{ord}}_p(a)=p-1\}
        \ge c_a\frac{x}{(\log x)^2}.$$*
 
 The predicted counting scale is $x/\log x$; the theorem gives $x/(\log x)^2$ in every sufficiently large dyadic interval. In particular, it proves the infinitude assertion for each fixed admissible integer, including the prescribed base $2$. The constants and the threshold may depend on the base.
 
 The analytic part of the proof establishes a separate theorem. A finite-order Hecke character of a number field $F$ means a continuous finite-image character of the idele class group $F^\times\backslash\mathbb{A}_F^\times$. Write $\mu_m$ for the group of $m$th roots of unity.
 
-**Theorem 2**. *Let $F$ be a cyclotomic number field containing $\mu_{12}$. For every finite-order Hecke character $\eta$ of $F$, the meromorphic continuation of $L_F(s,\eta)$ has no zeros in $$\operatorname{Re}s>1-10^{-6}.$$*
+**Theorem 1.2**. *Let $F$ be a cyclotomic number field containing $\mu_{12}$. For every finite-order Hecke character $\eta$ of $F$, the meromorphic continuation of $L_F(s,\eta)$ has no zeros in $$\operatorname{Re}s>1-10^{-6}.$$*
 
 The principal character is included, with its pole at $s=1$ permitted. The width is common to all fields and characters in the statement, with no conductor or height cutoff. In the proof, $F$ and $\eta$ are fixed before the auxiliary data are chosen. Constants and the points from which estimates hold may depend on them; the numerical saving in the final Mellin argument does not. This distinction is what allows a uniform splitting estimate for a growing family of fields.
 
@@ -29,7 +29,7 @@ Hooley proved Artin’s predicted asymptotic under the Riemann hypothesis for th
 
 Classical unconditional results allow a finite choice of bases. Gupta and Murty constructed a set of thirteen integers from three distinct primes, at least one of which is a primitive root modulo infinitely many primes [GuptaMurty84]. Heath-Brown proved that at most two prime bases fail the infinitude assertion, so at least one of $2,3,5$ satisfies it [HeathBrown86]. Averaging over the base gives another approach. Goldfeld and Stephens established early average theorems [Goldfeld68, Stephens69]; Klurman, Shparlinski, and Teräväinen obtained the expected asymptotic for almost all integers in a range as short as $1\le a\le\exp((\log\log x)^2)$ [KlurmanShparlinskiTeravainen25]. The exceptional set may depend on $x$, so these average results do not by themselves settle a prescribed base.
 
-Two difficulties must be addressed for a fixed base. One is analytic: the splitting fields vary with the possible index divisor. A standard simultaneous zero-free region for Hecke characters associated with an abelian extension has logarithmic width depending on the field, conductors, and height, and permits at most one simple real exceptional zero [ThornerZaman19, Theorem 3.1]. The common width in Theorem 2 instead gives a common power saving. The other difficulty is the prime construction: we need many primes for which the possible index divisors fall in the range controlled by that saving. We now describe the two parts of the proof and the points where they meet.
+Two difficulties must be addressed for a fixed base. One is analytic: the splitting fields vary with the possible index divisor. A standard simultaneous zero-free region for Hecke characters associated with an abelian extension has logarithmic width depending on the field, conductors, and height, and permits at most one simple real exceptional zero [ThornerZaman19, Theorem 3.1]. The common width in Theorem 1.2 instead gives a common power saving. The other difficulty is the prime construction: we need many primes for which the possible index divisors fall in the range controlled by that saving. We now describe the two parts of the proof and the points where they meet.
 
 ### The Hecke zero-free argument
 
@@ -49,11 +49,11 @@ The construction starts with weighted integers $d=crQ+1$ of this shape. A sieve 
 
 The marked prime estimate is an input from *The Poisson–Dirichlet law for the prime factors of $p-1$* [PoissonDirichlet, Theorem 3.1]. We extract its scalar coefficient criterion and verify the full character and frequency estimates for the rough-factor comparison. The weights require $d-1$ to have a prime divisor in each of several prescribed ranges; these choices are the marks. A bounded multiplier in the bilinear estimate may depend on the quotient left after every power of these primes has been removed. A congruence condition on $d=mn$ need not have this invariance. We therefore expand $mn\equiv u\pmod M$ in Dirichlet characters and separate it into factors $\lambda(m)\lambda(n)$ in the two scalar coefficient sequences. Fixed twists preserve the required long character-sum bound.
 
-The resulting fixed-progression construction is stated separately in Proposition 3. It applies to any fixed data $M,c,u$ satisfying its local coprimality conditions, independently of the primitive-root application. Its proof uses Bombieri–Vinogradov distribution, a Brun–Hooley block sieve, and the continuous rough-number density [Bombieri65, Vinogradov65, FordHalberstam2000, Buchstab1937]. The precise elementary sieve and density forms are adapted from [BlockPaper, Lemmas 2.9 and 7.4], with proofs included here.
+The resulting fixed-progression construction is stated separately in Proposition 2.1. It applies to any fixed data $M,c,u$ satisfying its local coprimality conditions, independently of the primitive-root application. Its proof uses Bombieri–Vinogradov distribution, a Brun–Hooley block sieve, and the continuous rough-number density [Bombieri65, Vinogradov65, FordHalberstam2000, Buchstab1937]. The precise elementary sieve and density forms are adapted from [BlockPaper, Lemmas 2.9 and 7.4], with proofs included here.
 
 ### Organization and notation
 
-Section 2 states the controlled-predecessor and splitting estimates and combines them to prove Theorem 1. Sections 3–8 prove Theorem 2 for a fixed arbitrary $F$ and $\eta$, independently of the integer base. The analytic scale parameters in those sections are local to that proof. Section 9 returns to the fixed integer $a$ and derives the uniform splitting bound. Section 10 proves the marked coefficient and rough-factor estimates; Section 11 supplies the elementary sieve facts; Section 12 proves the fixed-progression construction. Appendix 13 verifies the selected Kazhdan–Patterson specialization and Whittaker normalization.
+Section 2 states the controlled-predecessor and splitting estimates and combines them to prove Theorem 1.1. Sections 3–8 prove Theorem 1.2 for a fixed arbitrary $F$ and $\eta$, independently of the integer base. The analytic scale parameters in those sections are local to that proof. Section 9 returns to the fixed integer $a$ and derives the uniform splitting bound. Section 10 proves the marked coefficient and rough-factor estimates; Section 11 supplies the elementary sieve facts; Section 12 proves the fixed-progression construction. Appendix 13 verifies the selected Kazhdan–Patterson specialization and Whittaker normalization.
 
 Throughout, $\log$ is the natural logarithm, and $L=\log x$ in the prime-counting arguments. The symbols $\ll$ and $O$ have their usual meaning; subscripts record permitted dependence when it matters. Auxiliary parameters are fixed before the relevant asymptotic variable tends to infinity. Uniformity in those parameters is stated explicitly. The general representation-theoretic, class-field, Hecke-continuation, and classical sieve theorems are cited at their points of use. The marked Type II argument also uses the companion papers cited in the bibliography.
 
@@ -63,7 +63,7 @@ For a prime $p\nmid a$, failure of $a$ to generate $\mathbb F_p^\times$ means th
 
 The first proposition supplies the primes, with a fixed congruence that will force quadratic nonresiduosity.
 
-**Proposition 3** (Primes with controlled predecessors). *Let $M$ be a fixed positive multiple of $8$, let $c\in\{2,4\}$, and let $u$ be an integer satisfying $$\begin{equation}
+**Proposition 2.1** (Primes with controlled predecessors). *Let $M$ be a fixed positive multiple of $8$, let $c\in\{2,4\}$, and let $u$ be an integer satisfying $$\begin{equation}
  (u,M)=1,\qquad c\mid u-1,\qquad
  \left(\frac{u-1}{c},\frac Mc\right)=1.
  \label{alg:progression-conditions}
@@ -73,20 +73,20 @@ The first proposition supplies the primes, with a fixed congruence that will for
  \label{eq:controlled-predecessor}
 \end{equation}$$ where $r$ is a positive integer all of whose prime divisors lie in $$\bigl(\exp(L^{0.1}),\exp(L^{0.3})\bigr).$$*
 
-We prove Proposition 3 in Section [sec:construction]. For the second input, write $\mu_m$ for the group of $m$th roots of unity. For a nonzero integer $a$ and a prime $q$, put $$\begin{equation}
+We prove Proposition 2.1 in Section [sec:construction]. For the second input, write $\mu_m$ for the group of $m$th roots of unity. For a nonzero integer $a$ and a prime $q$, put $$\begin{equation}
  E_q=\mathbb{Q}(\mu_q),\qquad K_q=\mathbb{Q}(\mu_q,a^{1/q}).
  \label{alg:kummer-fields}
 \end{equation}$$ The choice of the root $a^{1/q}$ does not affect $K_q$.
 
-**Proposition 4** (Uniform bound for complete splitting). *Fix an integer $a$ with $|a|>1$, and put $\delta_0=10^{-6}$. For all sufficiently large real $x$ and all primes $q$ sufficiently large in terms of $a$, with $q\le\exp(L^{0.3})$, one has $$\begin{equation}
+**Proposition 2.2** (Uniform bound for complete splitting). *Fix an integer $a$ with $|a|>1$, and put $\delta_0=10^{-6}$. For all sufficiently large real $x$ and all primes $q$ sufficiently large in terms of $a$, with $q\le\exp(L^{0.3})$, one has $$\begin{equation}
  \#\{p\text{ prime}:x<p\le2x,\ p\text{ splits completely in }K_q\}
  \ll_a \frac{x}{q(q-1)L}+x^{1-\delta_0}.
  \label{eq:uniform-splitting}
 \end{equation}$$ The implied constant and the threshold for $x$ are independent of $q$. For $a=2$, every prime $q\ge5$ is allowed, with absolute constants and an absolute threshold for $x$.*
 
-Section 9 proves this proposition from the Hecke zero-free theorem, Theorem 2. To apply it, we first record the elementary interpretation of complete splitting.
+Section 9 proves this proposition from the Hecke zero-free theorem, Theorem 1.2. To apply it, we first record the elementary interpretation of complete splitting.
 
-**Lemma 5** (Splitting test). *Let $a\ne0$ be an integer, and let $p,q$ be primes with $p\nmid aq$. Then $p$ splits completely in $K_q$ if and only if $$\begin{equation}
+**Lemma 2.3** (Splitting test). *Let $a\ne0$ be an integer, and let $p,q$ be primes with $p\nmid aq$. Then $p$ splits completely in $K_q$ if and only if $$\begin{equation}
  p\equiv1\pmod q,\qquad a^{(p-1)/q}\equiv1\pmod p.
  \label{eq:kummer-frobenius-test}
 \end{equation}$$*
@@ -96,9 +96,9 @@ Section 9 proves this proposition from the Hecke zero-free theorem, Theorem 2.
  \frac{\sigma(\alpha)}{\alpha}
  \equiv\alpha^{p-1}=a^{(p-1)/q}\pmod{\mathfrak P}.$$ The division is valid because $p\nmid a$. Reduction on $\mu_q$ is injective at $p\ne q$, so the second congruence in (eq:kummer-frobenius-test) is equivalent to $\sigma(\alpha)=\alpha$. Together the two conditions say that $\sigma$ fixes the generators of $K_q$. Since $K_q/\mathbb{Q}$ is Galois, this is precisely complete splitting. ◻
 
-We now choose a progression of quadratic nonresidues satisfying all the hypotheses of Proposition 3.
+We now choose a progression of quadratic nonresidues satisfying all the hypotheses of Proposition 2.1.
 
-**Lemma 6** (A progression of quadratic nonresidues). *Let $a\in\mathbb{Z}$ be neither $-1$ nor an integer square, and set $$M=8\prod_{\substack{\ell\mid a\\\ell\text{ odd prime}}}\ell.$$ There are $c\in\{2,4\}$ and an integer $u$ satisfying (alg:progression-conditions) such that every prime $p\equiv u\pmod M$ satisfies $p\nmid a$ and $(a/p)=-1$.*
+**Lemma 2.4** (A progression of quadratic nonresidues). *Let $a\in\mathbb{Z}$ be neither $-1$ nor an integer square, and set $$M=8\prod_{\substack{\ell\mid a\\\ell\text{ odd prime}}}\ell.$$ There are $c\in\{2,4\}$ and an integer $u$ satisfying (alg:progression-conditions) such that every prime $p\equiv u\pmod M$ satisfies $p\nmid a$ and $(a/p)=-1$.*
 
 *Proof.* Write $a=d_0t^2$, where $t\ge1$ is an integer and $d_0\ne1$ is signed squarefree. We choose $u$ to be a unit modulo $M$, with $u\not\equiv1\pmod\ell$ for every odd prime $\ell\mid M$, and $u\bmod8\in\{3,5,7\}$. These restrictions already imply $p\nmid a$.
 
@@ -114,7 +114,7 @@ The supplementary laws give the first three entries. For the last four, the comb
 
 If $u\equiv3$ or $7\pmod8$, take $c=2$; if $u\equiv5\pmod8$, take $c=4$. In each case $(u-1)/c$ is odd. For every odd $\ell\mid M$, the condition $u\not\equiv1\pmod\ell$ also makes $(u-1)/c$ nonzero modulo $\ell$. This proves (alg:progression-conditions). Finally, $(a/p)=(d_0/p)=-1$, since $p\nmid t$. ◻
 
-*Proof of Theorem 1.* Fix $a$ as in the theorem, so $|a|>1$. Choose $M,c,u$ by Lemma 6, and take the $\gg_a x/L^2$ primes supplied by Proposition 3. For each such prime $p$, Euler’s criterion gives $a^{(p-1)/2}\equiv-1\pmod p$. Consequently $i_p(a)$ is odd: an even index would make $\mathop{\mathrm{ord}}_p(a)$ divide $(p-1)/2$.
+*Proof of Theorem 1.1.* Fix $a$ as in the theorem, so $|a|>1$. Choose $M,c,u$ by Lemma 2.4, and take the $\gg_a x/L^2$ primes supplied by Proposition 2.1. For each such prime $p$, Euler’s criterion gives $a^{(p-1)/2}\equiv-1\pmod p$. Consequently $i_p(a)$ is odd: an even index would make $\mathop{\mathrm{ord}}_p(a)$ divide $(p-1)/2$.
 
 If $i_p(a)>1$, choose a prime divisor $q$ of this index. Since $p-1=crQ$ and $c$ is a power of $2$, we have $q\mid rQ$. Moreover $\mathop{\mathrm{ord}}_p(a)\mid(p-1)/q$, so (eq:kummer-frobenius-test) holds. We bound the number of such primes $p$ in the two possible ranges of $q$.
 
@@ -122,7 +122,7 @@ If $q=Q$, then $$1\le\frac{p-1}{Q}<2x^{0.1}.$$ Thus $p$ divides the positive int
  \le\sum_{1\le j\le2x^{0.1}}\bigl(j\log|a|+\log2\bigr)
  \ll_a x^{0.2}.$$ Every distinct prime divisor $p>x$ contributes at least $L$ to this logarithm. The number of primes lost in this case is therefore $O_a(x^{0.2}/L)=o(x/L^2)$.
 
-If $q\mid r$, then $\exp(L^{0.1})<q<\exp(L^{0.3})$. For large $x$, all these primes are sufficiently large for Proposition 4; also $p\nmid aq$. Lemma 5 and a union bound give at most $$\begin{align}
+If $q\mid r$, then $\exp(L^{0.1})<q<\exp(L^{0.3})$. For large $x$, all these primes are sufficiently large for Proposition 2.2; also $p\nmid aq$. Lemma 2.3 and a union bound give at most $$\begin{align}
  &\ll_a \frac{x}{L}
        \sum_{m>\exp(L^{0.1})}\frac1{m(m-1)}
        +x^{1-\delta_0}\exp(L^{0.3})\notag\\
@@ -134,7 +134,7 @@ If $q\mid r$, then $\exp(L^{0.1})<q<\exp(L^{0.3})$. For large $x$, all these pri
 
 Subtracting these two losses leaves $\gg_a x/L^2$ primes with $i_p(a)=1$. All choices depend only on $a$, and both estimates hold for every sufficiently large real $x$. This proves the theorem. ◻
 
-For $a=2$, the theorem gives $\gg x/L^2$ primes in $(x,2x)$ with primitive root $2$, with absolute constants. This case can use the particularly simple choice $(M,c,u)=(8,4,5)$ in Proposition 3: the predecessors are $4rQ$, and $p\equiv5\pmod8$ gives $(2/p)=-1$ directly.
+For $a=2$, the theorem gives $\gg x/L^2$ primes in $(x,2x)$ with primitive root $2$, with absolute constants. This case can use the particularly simple choice $(M,c,u)=(8,4,5)$ in Proposition 2.1: the predecessors are $4rQ$, and $p\equiv5\pmod8$ gives $(2/p)=-1$ directly.
 
 *Remark 7*. Negative squares are covered by the row $d_0=-1$ in the progression lemma. Odd perfect powers also require no separate exclusion. If $a=b^h$ with fixed odd $h>1$, every prime divisor of $h$ is eventually smaller than every prime factor of $rQ$; hence $(h,p-1)=1$ for the constructed primes. This explains directly how the controlled predecessor removes the obstruction from the fixed exponent.
 
@@ -142,7 +142,7 @@ For $a=2$, the theorem gives $\gg x/L^2$ primes in $(x,2x)$ with primitive root 
 
 The analytic argument will sum over ideals while also using their generators in local fields. We first choose generators for which reciprocity has no supplementary factor. We then identify the two Hecke characters which account for the phases of the cubic and sextic Gauss sums.
 
-Fix a cyclotomic field $F$ containing $\mu_{12}$, and put $[F:\mathbb{Q}]=2r$. At a finite place $v$, normalize the absolute value by $|\varpi_v|_v=(\mathrm{N}v)^{-1}$; at a complex place use the square of the ordinary modulus. These are the absolute values in the product formula. Let $$\psi=\prod_v\psi_v:\mathbb{A}_F/F\longrightarrow \mathbb{C}^\times$$ be the standard trace additive character. We also fix a finite-order Hecke character $\eta$. Choose a finite set $S$ containing the complex places, all places above $6$, the finite conductor of $\eta$, and every place at which $\mathcal O_v$ is not self-dual for the pairing $\psi_v(xy)$. The theta normalization in 13 and the local Euler-product estimate in 24 require two additional fixed finite sets of excluded places. Include both sets in $S$. Their existence is established at those points, independently of the summation variables and of the arithmetic choices below. We may include any further fixed finite set of places. Enlarging $S$ by finitely many primes which generate the ideal class group, we arrange that the ring of S-integers $$R=\mathcal O_S=\{a\in F:v_{\mathfrak p}(a)\geq0
+Fix a cyclotomic field $F$ containing $\mu_{12}$, and put $[F:\mathbb{Q}]=2r$. At a finite place $v$, normalize the absolute value by $|\varpi_v|_v=(\mathrm{N}v)^{-1}$; at a complex place use the square of the ordinary modulus. These are the absolute values in the product formula. Let $$\psi=\prod_v\psi_v:\mathbb{A}_F/F\longrightarrow \mathbb{C}^\times$$ be the standard trace additive character. We also fix a finite-order Hecke character $\eta$. Choose a finite set $S$ containing the complex places, all places above $6$, the finite conductor of $\eta$, and every place at which $\mathcal O_v$ is not self-dual for the pairing $\psi_v(xy)$. The theta normalization in 5.1 and the local Euler-product estimate in 7.3 require two additional fixed finite sets of excluded places. Include both sets in $S$. Their existence is established at those points, independently of the summation variables and of the arithmetic choices below. We may include any further fixed finite set of places. Enlarging $S$ by finitely many primes which generate the ideal class group, we arrange that the ring of S-integers $$R=\mathcal O_S=\{a\in F:v_{\mathfrak p}(a)\geq0
                        \text{ for every }\mathfrak p\notin S\}$$ is principal. This is the final choice of $S$, and all arithmetic data below are constructed for it before the coefficient family is defined. All assertions in this section concern this fixed $F$ and $S$; their auxiliary constants may depend on them.
 
 Write $S_f$ for the finite places in $S$, $s_f=|S_f|$, and $$U_S=R^\times,\qquad F_S=\prod_{v\in S}F_v,\qquad
@@ -151,7 +151,7 @@ Write $S_f$ for the finite places in $S$, $s_f=|S_f|$, and $$U_S=R^\times,\qquad
  \qquad
  \widehat f(y)=\int_{F_S}f(x)\mathrm{e}(-xy)\,dx,$$ where $dx$ is the product of the self-dual local additive measures.
 
-**Lemma 8** (The S-integer lattice). *The diagonal copy of $R$ is a discrete cocompact subgroup of $F_S$, is its own annihilator for the pairing $\mathrm{e}(xy)$, and has covolume $1$. For every Bruhat–Schwartz function $f$ on $F_S$, $$\sum_{m\in R}f(m)=\sum_{\nu\in R}\widehat f(\nu).$$ If $\mathfrak a=aR$ is an exterior fractional ideal, then $$q_a=q_{\mathfrak a},\qquad
+**Lemma 3.1** (The S-integer lattice). *The diagonal copy of $R$ is a discrete cocompact subgroup of $F_S$, is its own annihilator for the pairing $\mathrm{e}(xy)$, and has covolume $1$. For every Bruhat–Schwartz function $f$ on $F_S$, $$\sum_{m\in R}f(m)=\sum_{\nu\in R}\widehat f(\nu).$$ If $\mathfrak a=aR$ is an exterior fractional ideal, then $$q_a=q_{\mathfrak a},\qquad
  (aR)^\perp=a^{-1}R,\qquad
  \sum_{m\in aR}f(m)
    =q_{\mathfrak a}^{-1}\sum_{\nu\in a^{-1}R}\widehat f(\nu).$$*
@@ -164,7 +164,7 @@ More directly, apply adelic Poisson summation [Weil64, Chapter III, §41, equat
 We use Hilbert symbols to remove the supplementary factor in sextic reciprocity. Choose the local reciprocity map $\operatorname{Art}_v$ in which a uniformizer acts as arithmetic Frobenius on an unramified extension. For $n\in\{2,3,6\}$, set $$(a,b)_{n,v}
    =\frac{\operatorname{Art}_v(b)(a^{1/n})}{a^{1/n}}.$$ This orders the two arguments oppositely to the convention in [Neukirch99, Chapter V, §3]. Thus, at a place of residue characteristic prime to $n$, for a unit $u$ and a uniformizer $\varpi$, $$(u,\varpi)_{n,v}\equiv u^{(\mathrm{N}v-1)/n}\pmod v.$$ The value is read in $\mu_n\subset F$. On $$\mathcal V=F_S^\times/F_S^{\times6}$$ define $H_S(x,y)=\prod_{v\in S}(x_v,y_v)_{6,v}$, and let $E$ be the image of $U_S$ in $\mathcal V$. For $T>0$, let $\ell_T\in F_S^\times$ have finite components $1$ and component $T^{1/(2r)}$ at every complex place. Then $|\ell_T|_S=T$.
 
-**Lemma 9** (Generators with fixed power classes). *The pairing $H_S$ on $\mathcal V$ is nondegenerate and alternating. The map $U_S/U_S^6\to\mathcal V$ is injective, its image $E$ satisfies $E^\perp=E$, and there is an isotropic subgroup $B$ such that $\mathcal V=E\oplus B$.*
+**Lemma 3.2** (Generators with fixed power classes). *The pairing $H_S$ on $\mathcal V$ is nondegenerate and alternating. The map $U_S/U_S^6\to\mathcal V$ is injective, its image $E$ satisfies $E^\perp=E$, and there is an isotropic subgroup $B$ such that $\mathcal V=E\oplus B$.*
 
 *Every exterior fractional ideal $\mathfrak a$ has a generator $a$ whose class $[a]$ in $\mathcal V$ belongs to $B$. Any two such generators differ by an element of $U_S^6$. They can be chosen so that $$a/\ell_{q_{\mathfrak a}}\in\mathcal K_{\mathrm{bal}}$$ for one fixed compact subset $\mathcal K_{\mathrm{bal}}\subset F_S^1$, independent of $\mathfrak a$.*
 
@@ -181,9 +181,9 @@ For two S-units, every exterior Hilbert symbol is $1$, since both arguments are 
 
 Let $\mathfrak a=a_0R$. Decompose $[a_0]=e b$ in $E\oplus B$, and choose an S-unit representing $e^{-1}$. Its product with $a_0$ is a generator $a$ with $[a]\in B$. If $a'$ is another, then $a'/a$ is an S-unit whose class lies in $E\cap B$. It is therefore locally a sixth power at $S$, and the injection already proved says $a'/a\in U_S^6$.
 
-Finally $a/\ell_{q_{\mathfrak a}}$ belongs to $F_S^1$, by 8. To see the relevant compactness explicitly, the norm-one idele class group is compact [Neukirch99, Chapter VI, Theorem (1.6)]. The subgroup $F_S^1\times\prod_{v\notin S}\mathcal O_v^\times$ is open in the norm-one ideles and meets diagonal $F^\times$ in $U_S$. Its quotient by $U_S$ is therefore an open, hence closed, subgroup of that compact idele class group. Its projection onto $F_S^1/U_S$ is surjective, so $F_S^1/U_S$ is compact. Since $U_S^6$ has finite index in $U_S$, $F_S^1/U_S^6$ is compact as well. Choosing a compact set which maps onto this quotient and multiplying $a$ by a suitable element of $U_S^6$ proves the last assertion. ◻
+Finally $a/\ell_{q_{\mathfrak a}}$ belongs to $F_S^1$, by 3.1. To see the relevant compactness explicitly, the norm-one idele class group is compact [Neukirch99, Chapter VI, Theorem (1.6)]. The subgroup $F_S^1\times\prod_{v\notin S}\mathcal O_v^\times$ is open in the norm-one ideles and meets diagonal $F^\times$ in $U_S$. Its quotient by $U_S$ is therefore an open, hence closed, subgroup of that compact idele class group. Its projection onto $F_S^1/U_S$ is surjective, so $F_S^1/U_S$ is compact. Since $U_S^6$ has finite index in $U_S$, $F_S^1/U_S^6$ is compact as well. Choosing a compact set which maps onto this quotient and multiplying $a$ by a suitable element of $U_S^6$ proves the last assertion. ◻
 
-Call a generator with class in $B$ *allowed*, and call it *balanced* when it satisfies the compactness condition in 9. We use balanced representatives for estimates involving S-components. In multiplicative identities we may instead use the product of the allowed generators of the prime factors: the product remains allowed and differs from the selected representative by an element of $U_S^6$.
+Call a generator with class in $B$ *allowed*, and call it *balanced* when it satisfies the compactness condition in 3.2. We use balanced representatives for estimates involving S-components. In multiplicative identities we may instead use the product of the allowed generators of the prime factors: the product remains allowed and differs from the selected representative by an element of $U_S^6$.
 
 For an exterior prime $\mathfrak p$, the reduction of $\mu_6$ into $(R/\mathfrak p)^\times$ is injective. Define the sextic residue character by $$\chi_{\mathfrak p}(x)\equiv x^{(q_{\mathfrak p}-1)/6}\pmod{\mathfrak p}
  \quad (x\not\equiv0\pmod{\mathfrak p}),\qquad
@@ -204,7 +204,7 @@ For distinct exterior primes with allowed generators $p,p'$, global reciprocity 
 \label{eq:unit-symbol}
 \end{equation}$$ Thus its dependence on $\mathfrak a$ is through the finite class $[a]$.
 
-**Lemma 10** (Kummer and class characters). *For $u\in R\setminus\{0\}$, the ideal function $$\chi_\bullet(u)(\mathfrak a)=\chi_{\mathfrak a}(u)$$ is induced away from $S$ and the prime divisors of $(u)R$ by a finite-order Hecke character. Its values at those prime divisors are set equal to zero. If $\mathfrak f_u$ is the conductor of the inducing primitive character, then $$\begin{equation}
+**Lemma 3.3** (Kummer and class characters). *For $u\in R\setminus\{0\}$, the ideal function $$\chi_\bullet(u)(\mathfrak a)=\chi_{\mathfrak a}(u)$$ is induced away from $S$ and the prime divisors of $(u)R$ by a finite-order Hecke character. Its values at those prime divisors are set equal to zero. If $\mathfrak f_u$ is the conductor of the inducing primitive character, then $$\begin{equation}
  \mathrm{N}\mathfrak f_u\le C_{F,S}\mathrm{N}\mathop{\mathrm{rad}}((u)R)
                        \le C_{F,S}q_u.\label{eq:kummer-conductor}
 \end{equation}$$ The same bound, with a changed constant, holds after twisting by the fixed $\eta$. The inducing characters associated to $u$ and $v$ agree if and only if $u/v\in F^{\times6}$.*
@@ -236,9 +236,9 @@ We now determine the phases of the Gauss sums. If $\mathfrak c$ is a squarefree 
   =q_{\mathfrak c}^{-1/2}
        \sum_{x\bmod\mathfrak c}\chi_{\mathfrak c}(x)^j\mathrm{e}(x/c),
  \qquad \gamma_j(R)=1.\label{eq:normalized-gauss}
-\end{equation}$$ The additive character on $R/\mathfrak c$ here is primitive by 8. A change $c\mapsto\epsilon^6c$, with $\epsilon\in U_S$, changes the additive argument by a sixth power and is absorbed by a change of residue variable; hence the sum is independent of the allowed generator. At an exterior prime, the adelic product formula gives $$\mathrm{e}(x/p)=\psi_{\mathfrak p}(-x/p).$$ The reduction of $\mu_{12}$ is injective there, so $q_{\mathfrak p}\equiv1\pmod{12}$ and $\chi_{\mathfrak p}(-1)=1$. The minus sign can therefore be suppressed in all these prime Gauss sums.
+\end{equation}$$ The additive character on $R/\mathfrak c$ here is primitive by 3.1. A change $c\mapsto\epsilon^6c$, with $\epsilon\in U_S$, changes the additive argument by a sixth power and is absorbed by a change of residue variable; hence the sum is independent of the allowed generator. At an exterior prime, the adelic product formula gives $$\mathrm{e}(x/p)=\psi_{\mathfrak p}(-x/p).$$ The reduction of $\mu_{12}$ is injective there, so $q_{\mathfrak p}\equiv1\pmod{12}$ and $\chi_{\mathfrak p}(-1)=1$. The minus sign can therefore be suppressed in all these prime Gauss sums.
 
-**Lemma 11** (The Gauss correction characters). *There are a unitary Hecke character $\Lambda$, unramified outside $S$, and a finite-order Hecke character $G$, unramified outside $S$, such that for every exterior prime $\mathfrak p$, $$\begin{equation}
+**Lemma 3.4** (The Gauss correction characters). *There are a unitary Hecke character $\Lambda$, unramified outside $S$, and a finite-order Hecke character $G$, unramified outside $S$, such that for every exterior prime $\mathfrak p$, $$\begin{equation}
  \gamma_2(\mathfrak p)^3=-\Lambda(\mathfrak p),\qquad
  G(\mathfrak p)=\overline{\chi_{\mathfrak p}(4)}\,
                      \gamma_3(\mathfrak p),\qquad
@@ -289,7 +289,7 @@ For the quadratic sum we use one global additive character to relate the local s
           \chi_{\mathfrak p}(x)^3\psi_{\mathfrak p}(x/p)
   =\gamma_3(\mathfrak p).$$ For the second equality, the number of square roots of $x$ is $1+\chi_{\mathfrak p}(x)^3$, and the sum of a nontrivial additive character is zero. The last equality uses $\chi_{\mathfrak p}(-1)=1$.
 
-Put $\mathfrak w_S=\prod_{v\in S}\mathfrak w_v$. Applying the first identity of [eq:weil-index] to $p^{-1}$, all exterior places other than $\mathfrak p$ contribute $1$, and hence $$\gamma_3(\mathfrak p)=\mathfrak w_S(p^{-1})^{-1}.$$ On $B$ the multiplicative defect in the second identity is $$\prod_{v\in S}(a,b)_{2,v}=H_S(a,b)^3=1.$$ Thus $[a]\mapsto\mathfrak w_S(a^{-1})^{-1}$ is a character of $B$ factoring through square classes. It takes values in $\{\pm1\}$; equivalently Gauss inversion gives $\gamma_3(\mathfrak p)^2=\chi_{\mathfrak p}(-1)^3=1$. Extend this B-character by 10. Since $4$ is an S-unit, $\chi_\bullet(4)$ is also a finite-order Hecke character unramified outside $S$. Their product, with $\chi_\bullet(4)$ conjugated, defines $G$ and gives its displayed prime value.
+Put $\mathfrak w_S=\prod_{v\in S}\mathfrak w_v$. Applying the first identity of [eq:weil-index] to $p^{-1}$, all exterior places other than $\mathfrak p$ contribute $1$, and hence $$\gamma_3(\mathfrak p)=\mathfrak w_S(p^{-1})^{-1}.$$ On $B$ the multiplicative defect in the second identity is $$\prod_{v\in S}(a,b)_{2,v}=H_S(a,b)^3=1.$$ Thus $[a]\mapsto\mathfrak w_S(a^{-1})^{-1}$ is a character of $B$ factoring through square classes. It takes values in $\{\pm1\}$; equivalently Gauss inversion gives $\gamma_3(\mathfrak p)^2=\chi_{\mathfrak p}(-1)^3=1$. Extend this B-character by 3.3. Since $4$ is an S-unit, $\chi_\bullet(4)$ is also a finite-order Hecke character unramified outside $S$. Their product, with $\chi_\bullet(4)$ conjugated, defines $G$ and gives its displayed prime value.
 
 It remains to check the sextic duplication factor. In the finite-field notation above put $\phi=\chi^3$. Completing the square and counting square roots gives $$J(\chi,\chi)
   =\overline{\chi(4)}\sum_{t\in k}\chi(1-t^2)
@@ -350,7 +350,7 @@ The comparison uses rows at scale $XY$, where $$\begin{equation}
 
 The theta and reflection arguments in [sec:theta,sec:reflection] prove the following estimate.
 
-**Proposition 12** (Reflected second moment). *Let $F$ be a fixed cyclotomic field containing $\mu_{12}$, let $S$ and the arithmetic data be as above, and fix a compact subset $\mathscr K\subset F_S^\times$. For every $\epsilon>0$, every $Z\geq2$, and all dyadic lengths $P,D\geq1$, $$\begin{equation}
+**Proposition 4.1** (Reflected second moment). *Let $F$ be a fixed cyclotomic field containing $\mu_{12}$, let $S$ and the arithmetic data be as above, and fix a compact subset $\mathscr K\subset F_S^\times$. For every $\epsilon>0$, every $Z\geq2$, and all dyadic lengths $P,D\geq1$, $$\begin{equation}
 \label{eq:reflection-dyadic-mass}
  \sum_{\substack{m\in\mathscr B_Z(\mathscr K)\\
         P\leq q_{\mathfrak h(m)}<2P\\
@@ -388,7 +388,7 @@ Throughout this section $F$ is the fixed cyclotomic field from the preceding sec
 We use the determinant-modified cover of Kazhdan and Patterson with parameter $c=2$, with the ordinary torus section and the canonical root splittings. The embedding $\iota:\mu_3(F)\hookrightarrow\mathbb{C}^\times$ is oriented as in the exterior cocycle formula below. If $a_v(y)$ denotes the chosen torus lift, define the effective scalar $\mathcal C_v(x,y)$ by $$\pi(a_v(x))\pi(a_v(y))
    =\mathcal C_v(x,y)\pi(a_v(xy))$$ in a genuine representation $\pi$. Thus this notation includes the chosen embedding of the central $\mu_3$.
 
-**Proposition 13** (Cubic theta input). *For the fixed field $F$, there is a threefold central cover $$1\longrightarrow\mu_3
+**Proposition 5.1** (Cubic theta input). *For the fixed field $F$, there is a threefold central cover $$1\longrightarrow\mu_3
  \longrightarrow\widetilde{\mathrm{PGL}}_2(\mathbb{A}_F)
  \longrightarrow\mathrm{PGL}_2(\mathbb{A}_F)\longrightarrow1$$ which splits over $\mathrm{PGL}_2(F)$, and an irreducible genuine automorphic representation $\Theta=\bigotimes'_v\Theta_v$ on this cover, with the following properties.*
 
@@ -448,9 +448,9 @@ We use the determinant-modified cover of Kazhdan and Patterson with parameter $c
        |y|_v^{1/2}K_{1/3}\bigl(c_v|y|_v^{1/2}\bigr),\qquad c_v>0.
     \end{equation}$$ The constant term of the automorphic theta function belongs to the Weyl-conjugate torus induction. In particular its dependence on a complex diagonal $a(y)$ is radial, also when the vector on its right has been acted on by a fixed compact element.*
 
-In (eq:theta-normalized-factorization), the condition $W_{\mathfrak p}(1)=1$ fixes every exterior spherical scalar; the remaining normalization belongs to the $S$-functional. 13 derives this product from the nonzero global functional and local uniqueness, including the correction to the original global formula. The noncompact norm integrations below require the separate absolute bounds in 16.
+In (eq:theta-normalized-factorization), the condition $W_{\mathfrak p}(1)=1$ fixes every exterior spherical scalar; the remaining normalization belongs to the $S$-functional. 13 derives this product from the nonzero global functional and local uniqueness, including the correction to the original global formula. The noncompact norm integrations below require the separate absolute bounds in 5.4.
 
-**Corollary 14** (The exterior theta coefficient). *At every exterior prime use an allowed prime generator as the uniformizer in 13. Let $A\in R\setminus\{0\}$ be an allowed generator of an integral exterior ideal $\mathfrak A$. Then $$\begin{equation}
+**Corollary 5.2** (The exterior theta coefficient). *At every exterior prime use an allowed prime generator as the uniformizer in 5.1. Let $A\in R\setminus\{0\}$ be an allowed generator of an integral exterior ideal $\mathfrak A$. Then $$\begin{equation}
 \label{eq:theta-exterior-coefficient}
  \prod_{\mathfrak p\notin S}W_{\mathfrak p}(a(A))
  =
@@ -518,9 +518,9 @@ For completeness, this gives a recurrence on the Whittaker values themselves. If
  W_\varphi(y)=0\quad(|y|_v>C_\varphi),\qquad
  |W_\varphi(y)|\le C_{\varphi,\delta}|y|_v^\delta
        \quad(|y|_v\le1).
-\end{equation}$$ All constants in this paragraph may depend on the place, the vector, and the functional. For a fixed finite list one may choose a common positive $\delta$. The local twisted Jacquet quotients of $\Theta_v$ are finite dimensional by the quotient argument in 13.2. Thus the same conclusions hold term by term for the finite sum of products at $S$ in 13.
+\end{equation}$$ All constants in this paragraph may depend on the place, the vector, and the functional. For a fixed finite list one may choose a common positive $\delta$. The local twisted Jacquet quotients of $\Theta_v$ are finite dimensional by the quotient argument in 13.2. Thus the same conclusions hold term by term for the finite sum of products at $S$ in 5.1.
 
-**Lemma 15** (Finite torus cutoff). *Let $S_f$ be a finite set of nonarchimedean places and let $\lambda_f\ne0$ be a Whittaker functional with character $\prod_{v\in S_f}\psi_v$ on a smooth representation of the product of the local covers. For a vector $\varphi$, put $$W_\varphi(y)=\lambda_f\!\left(\pi\bigl((a(y_v))_{v\in S_f}\bigr)
+**Lemma 5.3** (Finite torus cutoff). *Let $S_f$ be a finite set of nonarchimedean places and let $\lambda_f\ne0$ be a Whittaker functional with character $\prod_{v\in S_f}\psi_v$ on a smooth representation of the product of the local covers. For a vector $\varphi$, put $$W_\varphi(y)=\lambda_f\!\left(\pi\bigl((a(y_v))_{v\in S_f}\bigr)
                          \varphi\right),
  \qquad y\in\prod_{v\in S_f}F_v^\times.$$ Given any open subgroup $H_f$ of the product of the unit groups, there are a compact open product subgroup $U\subset H_f$ and a smooth vector $\varphi_U$ for which $$W_{\varphi_U}(y)=\mathbf{1}_U(y)
  \qquad\left(y\in\prod_{v\in S_f}F_v^\times\right).$$*
@@ -529,14 +529,14 @@ For completeness, this gives a recurrence on the Whittaker values themselves. If
  =W_\varphi(y)\int\phi(t)\prod_v\psi_v(y_vt_v)\,\,\mathrm{d}t
  =W_\varphi(y)\mathbf{1}_U(y).$$ Divide $\varphi'$ by $\lambda_f(\varphi)$. ◻
 
-Here is the choice at $S$ that will be used later. Write $S_f=S\setminus S_\infty$. Let $\mathscr L$ be any fixed finite family of smooth unitary characters $\mathcal L_S$ of $F_S^\times$, each trivial on $U_S$, radially trivial at infinity, and with angular component $\omega_{m_v}$, $m_v\in\{1,-1\}$, at each complex place. This permits the arithmetic character $L_S$ and its finitely many finite-order twists used below. Factor the nonzero global functional at its complex places, leaving a nonzero functional at the finite places of $S$. Apply 15 with an open subgroup contained in the sixth powers and in the intersection of the kernels of the finite components of all $\mathcal L_S\in\mathscr L$. We obtain one product $U=\prod_{v\in S_f}U_v$ and one finite vector. For each $\mathcal L_S$, choose at each complex place the derivative of its angular type. The functions in (eq:theta-complex-derivative) are nonzero at one, and their normalization gives an $S$-Whittaker function $$\begin{equation}
+Here is the choice at $S$ that will be used later. Write $S_f=S\setminus S_\infty$. Let $\mathscr L$ be any fixed finite family of smooth unitary characters $\mathcal L_S$ of $F_S^\times$, each trivial on $U_S$, radially trivial at infinity, and with angular component $\omega_{m_v}$, $m_v\in\{1,-1\}$, at each complex place. This permits the arithmetic character $L_S$ and its finitely many finite-order twists used below. Factor the nonzero global functional at its complex places, leaving a nonzero functional at the finite places of $S$. Apply 5.3 with an open subgroup contained in the sixth powers and in the intersection of the kernels of the finite components of all $\mathcal L_S\in\mathscr L$. We obtain one product $U=\prod_{v\in S_f}U_v$ and one finite vector. For each $\mathcal L_S$, choose at each complex place the derivative of its angular type. The functions in (eq:theta-complex-derivative) are nonzero at one, and their normalization gives an $S$-Whittaker function $$\begin{equation}
 \label{eq:theta-chosen-S-function}
  W_{S,\mathcal L_S}(a(y))=\mathbf{1}_U(y_f)
    \prod_{v\mid\infty}|y_v|_v\,\omega_{m_v}(y_v)
                       K_{1/3}(c_v|y_v|_v^{1/2}).
 \end{equation}$$ In particular $\mathcal L_S(y)^{-1}W_{S,\mathcal L_S}(a(y))$ is the product of the same radial Bessel factors and $\mathbf{1}_U(y_f)$ for every member of the family. The radial profile and its Gaussian averaging kernel below may therefore be chosen in common for this finite family.
 
-The complex constant term is radial by 13, whereas $\mathcal L_S^{-1}$ has a nontrivial angular component. We will use this distinction in 6, after the actual weighted theta sums have been shown to descend to the quotient on which they are integrated.
+The complex constant term is radial by 5.1, whereas $\mathcal L_S^{-1}$ has a nontrivial angular component. We will use this distinction in 6, after the actual weighted theta sums have been shown to descend to the quotient on which they are integrated.
 
 ### Integration on norm sheets
 
@@ -548,7 +548,7 @@ There is at least one complex place. Use the norm section $\ell_u$ from 3; it sa
  =\int_0^\infty\int_{X_u}f(y)\,\,\mathrm{d}^\times_u y\,\frac{\,\mathrm{d}u}{u},
 \end{equation}$$ where the measure on $X_u$ is the translate by $\ell_u$ of that on $X_1$. At a complex place we take angle measure of total mass one, so its multiplicative measure is a fixed constant times $\,\mathrm{d}t/t$ times angle measure, with $t=|y_v|_v$. At a finite place every valuation shell has the same multiplicative measure.
 
-**Lemma 16** (Norm-sheet profiles). *Let $\mathcal I$ be a finite index set. For every $\kappa\in\mathcal I$, let $f_\kappa$ be a finite sum of products $$f_\kappa(y)=\sum_{\ell=1}^{L_\kappa}
+**Lemma 5.4** (Norm-sheet profiles). *Let $\mathcal I$ be a finite index set. For every $\kappa\in\mathcal I$, let $f_\kappa$ be a finite sum of products $$f_\kappa(y)=\sum_{\ell=1}^{L_\kappa}
                 \prod_{v\in S}f_{\kappa,\ell,v}(y_v),
  \qquad y\in F_S^\times.$$ Assume that for one $\delta>0$ all these local factors satisfy the following conditions.*
 
@@ -612,9 +612,9 @@ For the chosen $S$-function (eq:theta-chosen-S-function), the angular characters
  V(u)=\int_{X_u}\mathbf{1}_U(y_f)
        \prod_{v\mid\infty}|y_v|_v
            K_{1/3}(c_v|y_v|_v^{1/2})\,\,\mathrm{d}^\times_u y.
-\end{equation}$$ It is a positive, nonzero profile covered by 16. In this subsection the Mellin convention is $\widehat f(s)=\int_0^\infty f(u)u^s\,\,\mathrm{d}u/u$. The unreflected theta average will contain $V(q_{\mathfrak A}l)$. At $l=T/Z$, the next lemma averages this profile to exactly $P_G(q_{\mathfrak A}/Z)$. After the Weyl operation the norm variable is inverted, and the same kernel instead produces the controlled profiles $\int\mathcal K(T)H_\kappa(u/T)\,\,\mathrm{d}T/T$.
+\end{equation}$$ It is a positive, nonzero profile covered by 5.4. In this subsection the Mellin convention is $\widehat f(s)=\int_0^\infty f(u)u^s\,\,\mathrm{d}u/u$. The unreflected theta average will contain $V(q_{\mathfrak A}l)$. At $l=T/Z$, the next lemma averages this profile to exactly $P_G(q_{\mathfrak A}/Z)$. After the Weyl operation the norm variable is inverted, and the same kernel instead produces the controlled profiles $\int\mathcal K(T)H_\kappa(u/T)\,\,\mathrm{d}T/T$.
 
-**Lemma 17** (Exact Gaussian smoothing). *For $V$ in (eq:theta-V-profile), there are constants $C_0>0$ and $A_0>0$ such that $$\begin{equation}
+**Lemma 5.5** (Exact Gaussian smoothing). *For $V$ in (eq:theta-V-profile), there are constants $C_0>0$ and $A_0>0$ such that $$\begin{equation}
 \label{eq:theta-V-mellin}
  \widehat V(s)
  =C_0 A_0^s
@@ -633,7 +633,7 @@ For the chosen $S$-function (eq:theta-chosen-S-function), the angular characters
 \label{eq:theta-kernel-mellin}
  \widehat{\mathcal K}(-s)
        =\frac{e^{s^2}}{\widehat V(s)}.
-\end{equation}$$ The quotient on the right is interpreted by its entire continuation. For every fixed finite family of rotated $S$-profiles $H_\kappa$ covered by 16, the functions $\Phi_\kappa(u)=\int\mathcal K(T)H_\kappa(u/T)\,\,\mathrm{d}T/T$ obey the signed and absolute bounds of that lemma.*
+\end{equation}$$ The quotient on the right is interpreted by its entire continuation. For every fixed finite family of rotated $S$-profiles $H_\kappa$ covered by 5.4, the functions $\Phi_\kappa(u)=\int\mathcal K(T)H_\kappa(u/T)\,\,\mathrm{d}T/T$ obey the signed and absolute bounds of that lemma.*
 
 *Proof.* The disintegration (eq:sheet-disintegration) and Tonelli give the Mellin transform of $V$ as the product of its local Mellin integrals. Each finite factor is the positive volume of $U_v$, because $|y_v|_v=1$ there. At a complex place put $t=|y_v|_v$. The classical Bessel integral, or the same Laplace integral used above, gives $$\begin{align}
  \int_0^\infty t^{s+1}K_{1/3}(c_v\sqrt t)\,\frac{\,\mathrm{d}t}{t}
@@ -649,15 +649,15 @@ Set $$\mathcal R_V(s)=\frac{e^{s^2}}{\widehat V(s)}
 \label{eq:theta-kernel-definition}
  \mathcal K(T)=\frac{1}{2\pi i}\int_{(\sigma)}
                    \mathcal R_V(s)T^s\,\,\mathrm{d}s
-\end{equation}$$ converges absolutely and is independent of the real line $\sigma$: the horizontal sides of a rectangle tend to zero by the Gaussian bound. Differentiation in $\log T$ inserts a power of $s$. Moving the line to $N$ for $0<T\le1$, and to $-N$ for $T\ge1$, proves (eq:theta-kernel-bounds). In particular every $M_\beta(\mathcal K)$ in 16 is finite.
+\end{equation}$$ converges absolutely and is independent of the real line $\sigma$: the horizontal sides of a rectangle tend to zero by the Gaussian bound. Differentiation in $\log T$ inserts a power of $s$. Moving the line to $N$ for $0<T\le1$, and to $-N$ for $T\ge1$, proves (eq:theta-kernel-bounds). In particular every $M_\beta(\mathcal K)$ in 5.4 is finite.
 
 Fourier inversion in $\log T$ on a vertical line in (eq:theta-kernel-definition) gives $\widehat{\mathcal K}(-s)=\mathcal R_V(s)$ on that line. Both sides are entire, so (eq:theta-kernel-mellin) holds everywhere. For example on any real line $\sigma>0$, absolute Mellin Fubini is valid because $$\int_0^\infty|\mathcal K(T)|T^{-\sigma}\frac{\,\mathrm{d}T}{T}<\infty,
  \qquad
- \int_0^\infty V(u)u^\sigma\frac{\,\mathrm{d}u}{u}<\infty.$$ It follows that the Mellin transform of the left side of (eq:theta-exact-gaussian) is $\widehat V(s)\widehat{\mathcal K}(-s)=e^{s^2}$. The function on the right of (eq:theta-exact-gaussian) has the same transform, by the elementary Gaussian integral. Mellin inversion proves the identity. The final assertion follows from the convolution part of 16. ◻
+ \int_0^\infty V(u)u^\sigma\frac{\,\mathrm{d}u}{u}<\infty.$$ It follows that the Mellin transform of the left side of (eq:theta-exact-gaussian) is $\widehat V(s)\widehat{\mathcal K}(-s)=e^{s^2}$. The function on the right of (eq:theta-exact-gaussian) has the same transform, by the elementary Gaussian integral. Mellin inversion proves the identity. The final assertion follows from the convolution part of 5.4. ◻
 
 ## Reflection and the quadratic large sieve
 
-We prove the second-moment estimate in 12. Following the reflection method of [QuasiRH, Part I, Sections 5–7], we realize $B_m$ as a theta average and apply the rational Weyl element. At a valuation-one row prime the reflected coefficient contributes a first power of the sextic symbol; a squarefree column prime contributes power $-4$ in the same pairing. Their product has exponent $1-4\equiv3\pmod6$, so a quadratic large sieve applies. The reflected norm gives a column length of order $D^2P/Z$, and the rapid decay of the norm profile controls the remaining terms.
+We prove the second-moment estimate in 4.1. Following the reflection method of [QuasiRH, Part I, Sections 5–7], we realize $B_m$ as a theta average and apply the rational Weyl element. At a valuation-one row prime the reflected coefficient contributes a first power of the sextic symbol; a squarefree column prime contributes power $-4$ in the same pairing. Their product has exponent $1-4\equiv3\pmod6$, so a quadratic large sieve applies. The reflected norm gives a column length of order $D^2P/Z$, and the rapid decay of the norm profile controls the remaining terms.
 
 ### An automorphic expression for $B_m$
 
@@ -700,7 +700,7 @@ We insert the moving twists by finite upper-unipotent translations. At an exteri
        =\chi_{\mathfrak p}(t)^j.
 \end{equation}$$ For $j\ne0$, substitution by $t^{-1}$ proves this for a unit $t$, and both sides vanish for a nonunit. For $j=0$, the left side is $1-q_{\mathfrak p}^{-1}\sum_v\psi_{\mathfrak p}(tv/p)$, the unit indicator. Thus the formula includes the masked zeroth power.
 
-For each $\upsilon\in U_6$, choose the theta vector in 13 whose finite $S$-Whittaker function is the indicator of the common small product subgroup contained in sixth powers and in $\ker L_\upsilon$, and whose complex angular type is that of $L_\upsilon$. Denote its automorphic function by $\theta_\upsilon$. The cutoff and the normalizations are those of [eq:theta-chosen-S-function]; these choices form a fixed finite family. For the remainder of this subsection fix a nonzero $m$, put $\upsilon=\upsilon_m$, and write $L=L_\upsilon$.
+For each $\upsilon\in U_6$, choose the theta vector in 5.1 whose finite $S$-Whittaker function is the indicator of the common small product subgroup contained in sixth powers and in $\ker L_\upsilon$, and whose complex angular type is that of $L_\upsilon$. Denote its automorphic function by $\theta_\upsilon$. The cutoff and the normalizations are those of [eq:theta-chosen-S-function]; these choices form a fixed finite family. For the remainder of this subsection fix a nonzero $m$, put $\upsilon=\upsilon_m$, and write $L=L_\upsilon$.
 
 For $y\in F_S^\times$ and digits $\boldsymbol v=(v_{\mathfrak p})_{\mathfrak p\mid\mathfrak m}$, let $g(y,\boldsymbol v)$ have component $a(y)$ at $S$, component $n(v_{\mathfrak p}/p)$ at $\mathfrak p\mid\mathfrak m$, and identity at the other exterior places. Use the lifts in [eq:theta-lift-identities], choose representatives of the residue digits, and set $$\boldsymbol\alpha_m(\boldsymbol v)
    =\prod_{\mathfrak p\mid\mathfrak m}
@@ -741,7 +741,7 @@ The upper constant term has the required invariance at these right arguments as 
 
 Recall $X_l=\{y\in F_S^\times:|y|_S=l\}$ and the sheet measures from [eq:sheet-disintegration]. The quotient $X_l/\Gamma$ is compact; choose a measurable fundamental set $\Omega_1\subset X_1$ and put $\Omega_l=\ell_l\Omega_1$, using the norm section from that disintegration. Every integral over $X_l/\Gamma$ means the integral over $\Omega_l$ with the restricted sheet measure, equivalently the quotient measure induced using counting measure on $\Gamma$. The factors $\mathbf{1}_B([y])$ and $L(y)^{-1}$ also descend, since $[\gamma]=1$ in $\mathcal V$ and $L(\gamma)=1$. The resulting integrands are integrable on the quotient: the digit sums are finite and the factors are smooth or locally constant.
 
-Both combined constant terms have zero weighted integral. To see this, rotate $y$ by a complex number $z$ of modulus one at one complex place. In the plus sum this acts by the left diagonal $a(z)$; in the minus sum it acts by $a(z^{-1})$. The constant term belongs to the torus induction in 13. Its complex inducing law is radial for every right argument, so both sums are unchanged, including at the exterior arguments $wn(v/p)$. The class condition is unchanged because $\mathbb{C}^\times$ is sixth-divisible, while $L(y)^{-1}$ transforms by a nontrivial angular character. Haar invariance therefore gives $$\begin{equation}
+Both combined constant terms have zero weighted integral. To see this, rotate $y$ by a complex number $z$ of modulus one at one complex place. In the plus sum this acts by the left diagonal $a(z)$; in the minus sum it acts by $a(z^{-1})$. The constant term belongs to the torus induction in 5.1. Its complex inducing law is radial for every right argument, so both sums are unchanged, including at the exterior arguments $wn(v/p)$. The class condition is unchanged because $\mathbb{C}^\times$ is sixth-divisible, while $L(y)^{-1}$ transforms by a nontrivial angular character. Haar invariance therefore gives $$\begin{equation}
 \label{eq:reflection-angular-cancellation}
  \int_{X_l/\Gamma}\mathbf{1}_B([y])L(y)^{-1}
              \mathscr D_{m,N}^\pm(y)\,\,\mathrm{d}_l^\times y=0.
@@ -756,7 +756,7 @@ Both combined constant terms have zero weighted integral. To see this, rotate $y
 \end{split}
 \end{equation}$$
 
-**Lemma 18** (Theta representation of the smoothed sum). *Let $V$ and $\mathcal K$ be the common unrotated profile and Gaussian averaging weight from 17. For $l,Z>0$, $$\begin{align}
+**Lemma 6.1** (Theta representation of the smoothed sum). *Let $V$ and $\mathcal K$ be the common unrotated profile and Gaussian averaging weight from 5.5. For $l,Z>0$, $$\begin{align}
  \mathcal T_m(l)
  &=\sum_{\substack{\mathfrak c\ \mathrm{squarefree}\\\mathfrak n}}
     \frac{\gamma_2(\mathfrak c)}{q_{\mathfrak c}^{1/2}q_{\mathfrak n}}
@@ -795,15 +795,15 @@ We justify the orbit substitution with an absolute integral first. The sets $\ga
 \end{split}
 \end{equation}$$ For the last equality, $[v]=1$ on the cutoff, $[A]\in B$, and the angular characters cancel as in [eq:theta-V-profile]. Thus the integral depends on $A$ only through its norm. Multiplicative Haar measure introduces no norm Jacobian.
 
-By 14, the exterior spherical coefficient vanishes unless $\mathfrak A=\mathfrak c\mathfrak n^3$ with $\mathfrak c$ squarefree, and then equals $\gamma_2(\mathfrak c)/(q_{\mathfrak c}^{1/2}q_{\mathfrak n})$. This includes primes shared by $\mathfrak c$ and $\mathfrak n$. Together with [eq:reflection-forward-unfolding] it proves [eq:reflection-unreflected].
+By 5.2, the exterior spherical coefficient vanishes unless $\mathfrak A=\mathfrak c\mathfrak n^3$ with $\mathfrak c$ squarefree, and then equals $\gamma_2(\mathfrak c)/(q_{\mathfrak c}^{1/2}q_{\mathfrak n})$. This includes primes shared by $\mathfrak c$ and $\mathfrak n$. Together with [eq:reflection-forward-unfolding] it proves [eq:reflection-unreflected].
 
-Here are the absolute bounds for the exchanges. Summing [eq:reflection-forward-absolute] with the exterior magnitudes is at most $l^{-\sigma}$ times the convergent expression in [eq:reflection-original-dirichlet-majorant]. Before evaluating the finite digit sums, their total absolute mass is at most $q_{\mathfrak p}^{1/2}$ for $j\ne0$ and is less than $2$ for $j=0$. For a fixed row their finite product multiplies the same spherical majorant, which justifies that earlier exchange. Finally 17 gives every absolute moment of $\mathcal K$. The averaged absolute sum is bounded by a constant times $$Z^\sigma M_{-\sigma}(\mathcal K)$$ times the finite sum in [eq:reflection-original-dirichlet-majorant]. We may therefore apply [eq:theta-exact-gaussian] term by term. [eq:reflection-moving-twist,eq:reflection-S-character] and the definition of $B_m$ give [eq:reflection-exact-average]. ◻
+Here are the absolute bounds for the exchanges. Summing [eq:reflection-forward-absolute] with the exterior magnitudes is at most $l^{-\sigma}$ times the convergent expression in [eq:reflection-original-dirichlet-majorant]. Before evaluating the finite digit sums, their total absolute mass is at most $q_{\mathfrak p}^{1/2}$ for $j\ne0$ and is less than $2$ for $j=0$. For a fixed row their finite product multiplies the same spherical majorant, which justifies that earlier exchange. Finally 5.5 gives every absolute moment of $\mathcal K$. The averaged absolute sum is bounded by a constant times $$Z^\sigma M_{-\sigma}(\mathcal K)$$ times the finite sum in [eq:reflection-original-dirichlet-majorant]. We may therefore apply [eq:theta-exact-gaussian] term by term. [eq:reflection-moving-twist,eq:reflection-S-character] and the definition of $B_m$ give [eq:reflection-exact-average]. ◻
 
 ### The local Weyl calculation
 
 The second expression in [eq:reflection-theta-average] is now the starting point. At $S$, $wa(y)=a(y^{-1})w$ replaces the vector by a fixed rotation and the argument by $y^{-1}$. Its constant term has already been removed in [eq:reflection-angular-cancellation]. At an exterior place with zero or no digit, $w$ is compact. We compute the effect of each nonzero digit.
 
-**Lemma 19** (Local effect of reflection). *Let $\mathfrak p$ be an exterior prime and put $W_e=W_{\mathfrak p}(a(p^e))$. For $j\in\{0,\ldots,5\}$, a unit $t$, and an integer $e$, define $$\mathcal R_{\mathfrak p,j,e}(t)
+**Lemma 6.2** (Local effect of reflection). *Let $\mathfrak p$ be an exterior prime and put $W_e=W_{\mathfrak p}(a(p^e))$. For $j\in\{0,\ldots,5\}$, a unit $t$, and an integer $e$, define $$\mathcal R_{\mathfrak p,j,e}(t)
  =\sum_{v\in k_{\mathfrak p}^{\times}}\alpha_{\mathfrak p,j}(v)
        W_{\mathfrak p}(a(p^{e-2}t)w n(v/p)).$$ It vanishes for $e<0$. For $e\ge0$, $$\begin{equation}
 \label{eq:reflection-local-formula}
@@ -852,7 +852,7 @@ For a row $\mathfrak m=\mathfrak h\mathfrak d$, call a prime active when its dig
 \label{eq:reflection-active-norm}
  \mathfrak f\mid\mathop{\mathrm{rad}}(\mathfrak h),\qquad
  q_{\mathfrak f}^2\le q_{\mathfrak h}.
-\end{equation}$$ Let $\mathcal A(\mathfrak f)$ be the integral exterior ideals $\mathfrak a'_{\mathfrak f}$ supported on $\mathfrak f$, with every exponent congruent to $0$ or $1$ modulo $3$; set $\mathcal A(1)=\{1\}$. This is a convenient common support: the actual coefficient $s_{\mathfrak p,j_{\mathfrak p},e}$ remains zero in the locally vanishing cases of 19.
+\end{equation}$$ Let $\mathcal A(\mathfrak f)$ be the integral exterior ideals $\mathfrak a'_{\mathfrak f}$ supported on $\mathfrak f$, with every exponent congruent to $0$ or $1$ modulo $3$; set $\mathcal A(1)=\{1\}$. This is a convenient common support: the actual coefficient $s_{\mathfrak p,j_{\mathfrak p},e}$ remains zero in the locally vanishing cases of 6.2.
 
 The local support shows that every frequency with a nonzero grouped exterior coefficient occurs among $$\begin{equation}
 \label{eq:reflection-frequency}
@@ -949,7 +949,7 @@ Choose representatives $\varepsilon_u$ for the separate frequency-unit classes $
 \end{split}
 \end{equation}$$ and put it equal to zero otherwise. All character arguments in these formulas are units at their primes on the stated supports. Thus negative character powers are well-defined. These definitions give one coherent row function and one coherent column function for each frozen tuple and class slice.
 
-**Lemma 20** (The reflected expansion). *For every nonzero $m\in R$ and $Z>0$, let $(m)_S=\mathfrak h\mathfrak d$ and $\upsilon=\upsilon_m$. Then $$\begin{equation}
+**Lemma 6.3** (The reflected expansion). *For every nonzero $m\in R$ and $Z>0$, let $(m)_S=\mathfrak h\mathfrak d$ and $\upsilon=\upsilon_m$. Then $$\begin{equation}
 \label{eq:reflection-global-expansion}
 \begin{split}
  B_m(Z)
@@ -977,7 +977,7 @@ Choose representatives $\varepsilon_u$ for the separate frequency-unit classes $
     =\sum_{\ell=1}^{J_\upsilon}
            \prod_{a\in S}|f_{\upsilon,\ell,a}(v_a)|,\qquad
  H^{\mathrm{abs}}_{w,\upsilon}(x)
-    =\int_{X_x}F^{\mathrm{abs}}_{w,\upsilon}(v)\,\,\mathrm{d}_x^\times v.$$ This is an absolute profile of 16; in particular $H^{\mathrm{abs}}_{w,\upsilon}(x)\ll_\sigma x^{-\sigma}$ for $\sigma>1/2$, uniformly over the fixed row-class family. For any $\nu_0\in F^\times$, the sets $\gamma\Omega_l^{-1}$ partition $X_{1/l}$. Tonelli and multiplicative Haar invariance give $$\begin{equation}
+    =\int_{X_x}F^{\mathrm{abs}}_{w,\upsilon}(v)\,\,\mathrm{d}_x^\times v.$$ This is an absolute profile of 5.4; in particular $H^{\mathrm{abs}}_{w,\upsilon}(x)\ll_\sigma x^{-\sigma}$ for $\sigma>1/2$, uniformly over the fixed row-class family. For any $\nu_0\in F^\times$, the sets $\gamma\Omega_l^{-1}$ partition $X_{1/l}$. Tonelli and multiplicative Haar invariance give $$\begin{equation}
 \label{eq:reflection-reflected-absolute}
 \begin{split}
  \sum_{\gamma\in\Gamma}\int_{\Omega_l}
@@ -987,11 +987,11 @@ Choose representatives $\varepsilon_u$ for the separate frequency-unit classes $
 \end{split}
 \end{equation}$$
 
-For a fixed row, this also justifies the exchanges before evaluating the digits. At one nonzero digit, the absolute Whittaker factor in the proof of 19 is $|W_e|$ at numerator valuation $e\ge0$. Summing the absolute digit weights costs at most $q_{\mathfrak p}^{1/2}$ for $j\ne0$ and is less than $2$ for $j=0$. For $\sigma>1/2$, the weighted spherical series is $$\sum_{e\ge0}|W_e|q_{\mathfrak p}^{-\sigma e}
+For a fixed row, this also justifies the exchanges before evaluating the digits. At one nonzero digit, the absolute Whittaker factor in the proof of 6.2 is $|W_e|$ at numerator valuation $e\ge0$. Summing the absolute digit weights costs at most $q_{\mathfrak p}^{1/2}$ for $j\ne0$ and is less than $2$ for $j=0$. For $\sigma>1/2$, the weighted spherical series is $$\sum_{e\ge0}|W_e|q_{\mathfrak p}^{-\sigma e}
    =\frac{1+q_{\mathfrak p}^{-1/2-\sigma}}
           {1-q_{\mathfrak p}^{-1-3\sigma}}<\infty.$$ The denominator shift $e-2$ multiplies this by $q_{\mathfrak p}^{2\sigma}$. There are only finitely many row primes, so their resulting product is finite for the fixed row. Here the numerator valuations at the primes of $\mathfrak d$ are still summed. The product of ordinary spherical series at the other primes is bounded by $\zeta_F^S(\sigma+1/2)\zeta_F^S(3\sigma+1)$. Partitioning the units into the finitely many $U_6$-classes and applying [eq:reflection-reflected-absolute] bounds the absolute sheet sum. The $T$-average then uses $M_\sigma(\mathcal K)<\infty$. Thus these preliminary exchanges are valid for each fixed row. The uniform estimates below use the coefficients after the finite digit sums have been evaluated.
 
-Partition the zero and nonzero digits by $\mathfrak f\in\mathcal F(\mathfrak h)$, apply 19, and parameterize the frequencies by [eq:reflection-frequency]. For the fixed representative $\varepsilon=\varepsilon_u$, write $$\nu=\gamma\nu_0,\qquad
+Partition the zero and nonzero digits by $\mathfrak f\in\mathcal F(\mathfrak h)$, apply 6.2, and parameterize the frequencies by [eq:reflection-frequency]. For the fixed representative $\varepsilon=\varepsilon_u$, write $$\nu=\gamma\nu_0,\qquad
  \nu_0=\varepsilon\frac{a'_{\mathfrak f}c'(n')^3}{(df)^2},
  \qquad \gamma\in\Gamma.$$ The valuations and then the frequency-unit class give a unique such parameterization on the stated support. At $\mathfrak p\mid\mathfrak d$, the local unit of $\nu_0=p^{-2}t$ is $$t=\varepsilon a'_{\mathfrak f}c'(n')^3(d/p)^{-2}f^{-2}.$$ At $\mathfrak p\mid\mathfrak f$, the local unit of $\nu_0=p^{e_{\mathfrak p}-2}t$ is $$t=\varepsilon(a'_{\mathfrak f}/p^{e_{\mathfrak p}})
                   c'(n')^3d^{-2}(f/p)^{-2}.$$ At $\mathfrak q\mid\mathfrak c'$, put $k=v_{\mathfrak q}(\mathfrak n')$. The spherical valuation is $1+3k$, and its unit exponent is $2$ modulo $6$. The cube unit from $(n'/q^k)^3$ disappears from the symbol. A prime of $\mathfrak n'$ outside $\mathfrak c'$ has unit exponent divisible by $6$. Consequently the exact grouped exterior factor on $(\mathfrak d,\mathfrak h\mathfrak n')=
@@ -1107,7 +1107,7 @@ The expansion also displays the length used in the second moment. On dyads $P\le
 
 We use the quadratic large sieve established over $\mathbb{Q}$ by Heath-Brown and extended to Hecke families by Goldmakher–Louvel [HeathBrown95, GoldmakherLouvel13]. We state the latter result in the form needed for [eq:reflection-global-expansion] and verify its family hypotheses for the present generator convention.
 
-**Lemma 21** (Quadratic large sieve for the exterior symbols). *For $C,D\geq1$ and complex coefficients $z_{\mathfrak c}$ supported on squarefree exterior ideals with $q_{\mathfrak c}\leq C$, one has, for every $\epsilon>0$, $$\begin{equation}
+**Lemma 6.4** (Quadratic large sieve for the exterior symbols). *For $C,D\geq1$ and complex coefficients $z_{\mathfrak c}$ supported on squarefree exterior ideals with $q_{\mathfrak c}\leq C$, one has, for every $\epsilon>0$, $$\begin{equation}
 \label{eq:reflection-quadratic-sieve}
  \sum_{\substack{\mathfrak d\ \mathrm{squarefree}\\q_{\mathfrak d}\leq D}}
    \left|\sum_{\substack{\mathfrak c\ \mathrm{squarefree}\\q_{\mathfrak c}\leq C}}
@@ -1131,7 +1131,7 @@ For coprime squarefree exterior ideals, the exact reciprocity of allowed generat
 
 We have thus obtained a quadratic Hecke family in the precise sense of [GoldmakherLouvel13, Definition 1]. Its Theorem 1.1 gives [eq:reflection-quadratic-sieve]. Apply that theorem to the full family and then delete unwanted rows or set unwanted coefficients to zero; a single class slice need not itself be a Hecke family. ◻
 
-*Proof of 12.* The initial element-to-ideal reduction lets us fix one row-unit class $\upsilon\in U_6$ and sum over ideal rows at a bounded cost. Fix dyads $P\leq q_{\mathfrak h}<2P$ and $D\leq q_{\mathfrak d}<2D$ which meet the row set. They satisfy $$\begin{equation}
+*Proof of 4.1.* The initial element-to-ideal reduction lets us fix one row-unit class $\upsilon\in U_6$ and sum over ideal rows at a bounded cost. Fix dyads $P\leq q_{\mathfrak h}<2P$ and $D\leq q_{\mathfrak d}<2D$ which meet the row set. They satisfy $$\begin{equation}
 \label{eq:reflection-PD-range}
  PD\ll_{\mathscr K}Z^{M_0},\qquad P,D\geq1.
 \end{equation}$$ There are $O_F(P^{1/2})$ powerful ideals on the first dyad. In fact every powerful ideal has a unique expression $\mathfrak r^2\mathfrak s^3$ with $\mathfrak s$ squarefree (choose its exponent as the parity of each prime exponent). The fixed-field bound for the number of ideals of norm at most $t$ is $O_F(t)$, hence $$\begin{equation}
@@ -1176,7 +1176,7 @@ It remains to bound the retained terms when $R_0\ge1$. Fix $\mathfrak f,\mathbf 
  \ll_N\min(v_0^\alpha,v_0^{-N})\ll_N1.
 \end{equation}$$ Fourier inversion now separates the norm factors as $(q_{\mathfrak c'}/C)^{i\tau}(q_{\mathfrak d}/D)^{-2i\tau}$ with the bounded integral cost in [eq:reflection-Fourier-separation]. The retained indicator $\mathbf{1}_{q_{\mathfrak a'_{\mathfrak f}}q_{\mathfrak c'}q_{\mathfrak n'}^3\leq R_0}$ is a column coefficient after the two frozen ideals are fixed.
 
-Use Minkowski’s inequality for this Fourier integral and apply 21 to each $\tau$. Separate row factors have modulus at most one, and the column square mass is $$\sum_{C\leq q_{\mathfrak c'}<2C}q_{\mathfrak c'}^{-1}\ll_F1$$ by ideal counting. For any $\delta_2>0$, the row $\ell^2$ norm of this one column dyad, before the factor $\beta_{\mathfrak f}(\mathfrak a'_{\mathfrak f})/q_{\mathfrak n'}$, is therefore at most $$\begin{equation}
+Use Minkowski’s inequality for this Fourier integral and apply 6.4 to each $\tau$. Separate row factors have modulus at most one, and the column square mass is $$\sum_{C\leq q_{\mathfrak c'}<2C}q_{\mathfrak c'}^{-1}\ll_F1$$ by ideal counting. For any $\delta_2>0$, the row $\ell^2$ norm of this one column dyad, before the factor $\beta_{\mathfrak f}(\mathfrak a'_{\mathfrak f})/q_{\mathfrak n'}$, is therefore at most $$\begin{equation}
 \label{eq:reflection-one-column-dyad}
  \ll_{N,\delta_2}(D+C)^{1/2}(DC)^{\delta_2/2}
              \min(v_0^\alpha,v_0^{-N}).
@@ -1235,11 +1235,11 @@ For an exterior ideal $\mathfrak s$, with an allowed generator $s$, put $$g_{\ma
   B_m(Z)\,dt_0 .
  \end{split}
 \label{eq:poisson-probe}
-\end{equation}$$ All undecorated ideal sums in this section are over nonzero integral exterior ideals. The summand for $m=0$ vanishes because $W_0$ is supported in $F_S^\times$. For $\epsilon\in U_S^6$, $\chi_{\mathfrak A}(\epsilon)=\chi_{\mathfrak s}(\epsilon)=1$; changing $m$ to $\epsilon m$ shows that the integrand descends to the quotient. That quotient is compact by 9, and we use representatives in a fixed bounded subset of $F_S^1$. For each such representative the $m$-sum has finite support. The Gaussian weight in $B_m$ makes its ideal sum absolutely convergent.
+\end{equation}$$ All undecorated ideal sums in this section are over nonzero integral exterior ideals. The summand for $m=0$ vanishes because $W_0$ is supported in $F_S^\times$. For $\epsilon\in U_S^6$, $\chi_{\mathfrak A}(\epsilon)=\chi_{\mathfrak s}(\epsilon)=1$; changing $m$ to $\epsilon m$ shows that the integrand descends to the quotient. That quotient is compact by 3.2, and we use representatives in a fixed bounded subset of $F_S^1$. For each such representative the $m$-sum has finite support. The Gaussian weight in $B_m$ makes its ideal sum absolutely convergent.
 
 We first record the additive estimate in the form also used later for conductor characters. If $\mathfrak s=R$, its one residue class is understood to give the single fraction $0$.
 
-**Lemma 22** (Separated additive fractions). *Let $K$ be a fixed compact subset of $F_S$, and let $N,V\ge2$. Choose balanced generators $s$ for the exterior ideals with $q_{\mathfrak s}\le V$. Let $\mathcal P$ be any subset of the distinct points $$\left\{\frac d s+R:
+**Lemma 7.1** (Separated additive fractions). *Let $K$ be a fixed compact subset of $F_S$, and let $N,V\ge2$. Choose balanced generators $s$ for the exterior ideals with $q_{\mathfrak s}\le V$. Let $\mathcal P$ be any subset of the distinct points $$\left\{\frac d s+R:
        q_{\mathfrak s}\le V,\ d\in(R/\mathfrak s)^\times\right\}
        \subset F_S/R.$$ For any complex $b_\alpha$, $$\begin{equation}
  \sum_{m\in R\cap\ell_NK}
@@ -1249,7 +1249,7 @@ We first record the additive estimate in the form also used later for conductor 
 \end{equation}$$ The dual inequality, with the sums over $m$ and $\alpha$ interchanged, has the same constant.*
 
 *Proof.* Reduced fractions with distinct denominator ideals are distinct modulo $R$. Indeed, at a prime dividing its denominator the valuation of a reduced fraction is the negative of the denominator valuation; at any other exterior prime it is nonnegative. If the denominator valuations differ, their difference therefore has negative valuation there. If all agree, congruence modulo $R$ says the residue classes agree. For distinct fractions and any $r\in R$, the numerator in $$\frac d s-\frac {d'}{s'}+r
-       =\frac{ds'-d's+rss'}{ss'}$$ is a nonzero element of $R$. The norm identity of 8 gives $$\begin{equation}
+       =\frac{ds'-d's+rss'}{ss'}$$ is a nonzero element of $R$. The norm identity of 3.1 gives $$\begin{equation}
  \left|\frac d s-\frac {d'}{s'}+r\right|_S
        \ge (q_{\mathfrak s}q_{\mathfrak s'})^{-1}\ge V^{-2}.
 \label{eq:additive-separation}
@@ -1261,7 +1261,7 @@ Expand the square after majorizing it by $\Phi$, and apply Poisson summation on 
    =\sum_{r\in R}\widehat\Phi(r-\alpha+\beta)
    =\mathbf{1}_{\alpha=\beta}\widehat\Phi(0).$$ Since $\delta^{-d_F}\ll N+V^2$, this proves [eq:additive-sieve]. Equality of the operator norms of a finite matrix and its adjoint gives the dual assertion. ◻
 
-**Proposition 23**. *For the weights above, for every $\epsilon>0$ and $Z\ge2$, $$\begin{equation}
+**Proposition 7.2**. *For the weights above, for every $\epsilon>0$ and $Z\ge2$, $$\begin{equation}
  I(Z^a,Z^b,Z)\ll_{F,S,\eta,W_0,W_1,\epsilon}
  Z^{(2M_0-1-b)/2+\epsilon}
        =Z^{933/2000+\epsilon}.
@@ -1272,7 +1272,7 @@ Expand the square after majorizing it by $\Phi$, and apply Poisson summation on 
 
 For each Fourier term, expansion of $g_{\mathfrak s}$ gives a coefficient of modulus $Y^{-1}q_{\mathfrak s}^{-1/2}$ at each reduced fraction $d/s$, with $q_{\mathfrak s}\asymp Y$. Their total squared mass is at most $$Y^{-2}\sum_{q_{\mathfrak s}\asymp Y}
                  q_{\mathfrak s}^{-1}|(R/\mathfrak s)^\times|
- \ll_F Y^{-1},$$ using the fixed-field ideal count. Take $N=XY$ and $V\ll Y$ in 22. The bounded set of representatives $t_0$ only enlarges the fixed compact row box. By the triangle inequality for the Fourier series, the squared $\ell^2$ norm in $m$ of the whole additive factor in [eq:poisson-probe], including $(q_{\mathfrak s}X)^{-1/2}$, is $$\ll (XY)^{-1}\frac{XY+Y^2}{Y}\ll Y^{-1}.$$ The last inequality uses $b<a$. On the same enlarged compact annular row box, 12 gives $$\sum_m |B_m(Z)|^2\ll_\epsilon Z^{2M_0-1+\epsilon}.$$ Cauchy–Schwarz in $m$, followed by integration over the compact quotient, proves [eq:probe-low], after decreasing the preliminary loss. ◻
+ \ll_F Y^{-1},$$ using the fixed-field ideal count. Take $N=XY$ and $V\ll Y$ in 7.1. The bounded set of representatives $t_0$ only enlarges the fixed compact row box. By the triangle inequality for the Fourier series, the squared $\ell^2$ norm in $m$ of the whole additive factor in [eq:poisson-probe], including $(q_{\mathfrak s}X)^{-1/2}$, is $$\ll (XY)^{-1}\frac{XY+Y^2}{Y}\ll Y^{-1}.$$ The last inequality uses $b<a$. On the same enlarged compact annular row box, 4.1 gives $$\sum_m |B_m(Z)|^2\ll_\epsilon Z^{2M_0-1+\epsilon}.$$ Cauchy–Schwarz in $m$, followed by integration over the compact quotient, proves [eq:probe-low], after decreasing the preliminary loss. ◻
 
 ### Poisson summation and three Mellin variables
 
@@ -1347,7 +1347,7 @@ We extend the notation $L^S(s,\eta)$ from 4 to a Hecke character on exterior pri
        (1-\chi_{\mathfrak p}(u)q_{\mathfrak p}^{-w})^{-1}
  \quad(\operatorname{Re}w>1).$$ As before, $\zeta_F^S(s)=\prod_{\mathfrak p\notin S}(1-q_{\mathfrak p}^{-s})^{-1}$.
 
-**Proposition 24**. *For every $u\in\mathcal U$, the series in [eq:calF-definition] has the Euler factorization $$\begin{equation}
+**Proposition 7.3**. *For every $u\in\mathcal U$, the series in [eq:calF-definition] has the Euler factorization $$\begin{equation}
  \mathcal F_u(\xi,w,z)=
  \frac{\zeta_F^S(6z)L^S(w,\chi_\bullet(u))}
       {L^S(\xi,\eta\overline{\chi_\bullet(u)})}
@@ -1479,11 +1479,11 @@ For the remainder of the proof, write $$\mathcal H_\eta(s):=\mathcal H_1(s,1,1/6
 
 ## Zero detection and Mellin continuation
 
-We now prove 2 for the fixed but arbitrary $F$ and $\eta$. The factorization in 24 singles out the frequency $u=1$: it is the only row whose numerator $L$-function has a pole. We shall bound the other rows by a conductor large sieve, isolate the two residues of that principal row, and compare them with 23. The resulting bound for one Mellin integral will exclude zeros of the target function.
+We now prove 1.2 for the fixed but arbitrary $F$ and $\eta$. The factorization in 7.3 singles out the frequency $u=1$: it is the only row whose numerator $L$-function has a pole. We shall bound the other rows by a conductor large sieve, isolate the two residues of that principal row, and compare them with 7.2. The resulting bound for one Mellin integral will exclude zeros of the target function.
 
 ### A conductor large sieve and a zero detector
 
-Let $\omega_u$ denote the primitive Hecke character inducing $\eta\overline{\chi_\bullet(u)}$. By 10, on a dyad $U\le q_u<2U$, $$\begin{equation}
+Let $\omega_u$ denote the primitive Hecke character inducing $\eta\overline{\chi_\bullet(u)}$. By 3.3, on a dyad $U\le q_u<2U$, $$\begin{equation}
  \mathrm{N}\mathfrak f_{\omega_u}\ll_{F,S,\eta}U,
  \qquad
  \#\{u\in\mathcal U:U\le q_u<2U\}\ll_{F,S}U .
@@ -1492,7 +1492,7 @@ Let $\omega_u$ denote the primitive Hecke character inducing $\eta\overline{\chi
 
 We give the conductor estimate required for that detection. In the next lemma and in the detector, ideals without the adjective exterior are integral ideals of $\mathcal O_F$, and $q_{\mathfrak n}=\mathrm{N}\mathfrak n$ also for those ideals.
 
-**Lemma 25** (Primitive conductor large sieve). *Fix $C_0>0$ and a finite set $\mathscr L_S$ of possible local components at $S$. Let $\mathscr X(U)$ be any family of distinct primitive finite-order Hecke characters of $F$ whose conductor norms are at most $C_0U$ and whose components at $S$ belong to that set. For $N,U\ge2$, any complex coefficients $b_{\mathfrak n}$, and every $\epsilon>0$, $$\begin{equation}
+**Lemma 8.1** (Primitive conductor large sieve). *Fix $C_0>0$ and a finite set $\mathscr L_S$ of possible local components at $S$. Let $\mathscr X(U)$ be any family of distinct primitive finite-order Hecke characters of $F$ whose conductor norms are at most $C_0U$ and whose components at $S$ belong to that set. For $N,U\ge2$, any complex coefficients $b_{\mathfrak n}$, and every $\epsilon>0$, $$\begin{equation}
  \sum_{\omega\in\mathscr X(U)}
  \left|\sum_{q_{\mathfrak n}\le N}
                b_{\mathfrak n}\omega(\mathfrak n)\right|^2
@@ -1504,7 +1504,7 @@ We give the conductor estimate required for that detection. In the next lemma an
 
 *Proof.* First restrict the coefficient ideals to one exterior norm dyad and the characters to one choice of their components at $S$. If $\mathfrak q$ is the exterior part of the conductor, principality of $R$ and the global character relation write the value at $\mathfrak n=nR$, for its selected balanced generator $n$, as $$\omega(\mathfrak n)=\lambda_S(n)\lambda_{\mathfrak q}(n).$$ Here $\lambda_S$ is a common fixed unitary function of the S-components, and $\lambda_{\mathfrak q}$ is a primitive residue character modulo $\mathfrak q$. The orientation of the local characters is absorbed in these two symbols. The formula includes zero on nonunits. It follows directly by evaluating the idele character at the rational element $n$: the unramified exterior components give $\omega(\mathfrak n)$, leaving the ramified exterior components and the components in $S$. In particular, for this fixed S-choice the residue character determines $\omega$.
 
-Let $q$ be a balanced generator of $\mathfrak q$. By 8, $(n,d)\mapsto\mathrm{e}(nd/q)$ is a perfect additive pairing on $R/\mathfrak q$. Put $$\tau(\overline{\lambda_{\mathfrak q}})
+Let $q$ be a balanced generator of $\mathfrak q$. By 3.1, $(n,d)\mapsto\mathrm{e}(nd/q)$ is a perfect additive pairing on $R/\mathfrak q$. Put $$\tau(\overline{\lambda_{\mathfrak q}})
    =\sum_{d\bmod\mathfrak q}
           \overline{\lambda_{\mathfrak q}(d)}\,\mathrm{e}(d/q).$$ For a primitive residue character, this Gauss sum has modulus $q_{\mathfrak q}^{1/2}$, and $$\lambda_{\mathfrak q}(n)=
  \frac1{\tau(\overline{\lambda_{\mathfrak q}})}
@@ -1514,7 +1514,7 @@ Let $q$ be a balanced generator of $\mathfrak q$. By 8, $(n,d)\mapsto\mathrm{e}(
        \overline{\lambda_{\mathfrak q}(d)}\mathrm{e}(nd/q)\right|^2
        =q_{\mathfrak q}|(R/\mathfrak q)^\times|.$$ The left side is $|(R/\mathfrak q)^\times|\,|\tau(\overline{\lambda_{\mathfrak q}})|^2$, which proves the asserted modulus. Put $$T_{d/q}=\sum_{\mathfrak n}b_{\mathfrak n}\lambda_S(n)\mathrm{e}(nd/q).$$ Sum the square of the preceding Gauss expansion over the characters of conductor $\mathfrak q$. Extending that sum to all residue characters and using character orthogonality bounds it by $$\frac{|(R/\mathfrak q)^\times|}{q_{\mathfrak q}}
        \sum_{d\in(R/\mathfrak q)^\times}|T_{d/q}|^2
- \le \sum_{d\in(R/\mathfrak q)^\times}|T_{d/q}|^2 .$$ The same assertion holds for the unit conductor with its single residue. Sum now over $q_{\mathfrak q}\le C_0U$. The fractions are distinct reduced fractions. The balanced generators of the coefficient ideals on a norm dyad lie in $\ell_{N'}K$ for one fixed compact $K$, with $N'\le N$, by 9. The dual assertion of 22, with $V=\max(2,C_0U)$, bounds this sum by $(N+U^2)\sum|b_{\mathfrak n}|^2$.
+ \le \sum_{d\in(R/\mathfrak q)^\times}|T_{d/q}|^2 .$$ The same assertion holds for the unit conductor with its single residue. Sum now over $q_{\mathfrak q}\le C_0U$. The fractions are distinct reduced fractions. The balanced generators of the coefficient ideals on a norm dyad lie in $\ell_{N'}K$ for one fixed compact $K$, with $N'\le N$, by 3.2. The dual assertion of 7.1, with $V=\max(2,C_0U)$, bounds this sum by $(N+U^2)\sum|b_{\mathfrak n}|^2$.
 
 To pass to all exterior lengths at most $N$, split into dyads and use Cauchy–Schwarz, at a logarithmic cost. For general $\mathcal O_F$ ideals write $\mathfrak n=\mathfrak n_S\mathfrak n^S$, with the first factor supported in $S_f$. There are $O_S((1+\log N)^{|S_f|})$ possibilities for $\mathfrak n_S$. Within a fixed S-choice the value $\omega(\mathfrak n_S)$ is fixed (or zero). Cauchy–Schwarz over these possibilities and the preceding exterior estimate introduce only powers of $\log N$; the square masses over the disjoint pieces sum to the original square mass. The finite partition by S-components costs a constant. Absorbing all logarithms into $(NU)^\epsilon$ proves [eq:conductor-sieve]. ◻
 
@@ -1526,7 +1526,7 @@ We use standard Hecke continuation and the functional equation in a deliberately
  \qquad
  \prod_{\mathfrak p\mid(u)R}(1-q_{\mathfrak p}^{-\sigma_*})^{-1}$$ is $O_{\epsilon,\sigma_*}(q_u^\epsilon)$, by bounding a sufficiently large prime’s factor by $q_{\mathfrak p}^\epsilon$ and absorbing the finitely many other primes into the constant.
 
-**Proposition 26**. *For the fixed $F,S,\eta$ there are $\rho>0$ and $U_0$ with the following property. For every $U\ge U_0$, there is a set $\mathcal E(U)\subset\{u\in\mathcal U:U\le q_u<2U\}$ of cardinality $$|\mathcal E(U)|\ll_{F,S,\eta}U^{1/2}$$ which contains every row for which $\omega_u$ is principal or $L_F(s,\omega_u)$ has a zero with $\operatorname{Re}s\ge .996$ and $|\operatorname{Im}s|\le4U^\rho$. For $u\notin\mathcal E(U)$ and every $\epsilon>0$, $$\begin{equation}
+**Proposition 8.2**. *For the fixed $F,S,\eta$ there are $\rho>0$ and $U_0$ with the following property. For every $U\ge U_0$, there is a set $\mathcal E(U)\subset\{u\in\mathcal U:U\le q_u<2U\}$ of cardinality $$|\mathcal E(U)|\ll_{F,S,\eta}U^{1/2}$$ which contains every row for which $\omega_u$ is principal or $L_F(s,\omega_u)$ has a zero with $\operatorname{Re}s\ge .996$ and $|\operatorname{Im}s|\le4U^\rho$. For $u\notin\mathcal E(U)$ and every $\epsilon>0$, $$\begin{equation}
  \left|L^S(\xi,\eta\overline{\chi_\bullet(u)})^{-1}\right|
        \ll_{F,S,\eta,\epsilon}U^\epsilon
  \qquad
@@ -1580,7 +1580,7 @@ The first term on the left of [eq:zero-detector] is $e^{-U^{-10}}=1+o(1)$, and t
 
 We spell out the two maximal estimates needed to use the conductor sieve on this assertion. Order the ideals on a dyad by norm, with any fixed order for ties. A prefix is the disjoint union of at most $O(\log N)$ binary index intervals. Cauchy–Schwarz and summation over those intervals bound the squared maximum of all prefixes by the sum of their squared interval sums, with $O((\log N)^2)$ total cost after the large sieve is applied; every coefficient occurs in one interval at each level. For a fixed interval its Dirichlet polynomial $P_\omega(t)$ satisfies on a unit interval the elementary bound $$\sup_{t\in[j,j+1]}|P_\omega(t)|^2
  \ll\int_{j-1}^{j+2}
-        \bigl(|P_\omega(t)|^2+|P_\omega'(t)|^2\bigr)\,dt.$$ The derivative only multiplies its coefficients by $\log q_{\mathfrak n}\ll\log N$. Apply 25 at each $t$, and sum these integrals over $|t|\le4U^\rho$. This costs $U^\rho$ and powers of logarithms. The squared coefficient mass on a dyad is $$\sum_{N<q_{\mathfrak n}\le2N}
+        \bigl(|P_\omega(t)|^2+|P_\omega'(t)|^2\bigr)\,dt.$$ The derivative only multiplies its coefficients by $\log q_{\mathfrak n}\ll\log N$. Apply 8.1 at each $t$, and sum these integrals over $|t|\le4U^\rho$. This costs $U^\rho$ and powers of logarithms. The squared coefficient mass on a dyad is $$\sum_{N<q_{\mathfrak n}\le2N}
        |\alpha_U(\mathfrak n)|^2q_{\mathfrak n}^{-2\sigma_0}
        \ll_{F,\epsilon}N^{1-2\sigma_0+\epsilon}.$$ Since $N>U^2/2$ and $N\le U^{11}$, the nonlogarithmic cost in [eq:conductor-sieve] is bounded by $$\begin{equation}
  (N+U^2)N^{1-2\sigma_0+\epsilon}
@@ -1624,7 +1624,7 @@ Let $I_1(Z)$ denote the contribution of $u=1$ to the initially absolutely conver
  E_*(\sigma_1,1,.16)-C_*(1)
        &=\delta_1+h_0(.16-1/6)
           =-.000666566666\ldots .
- \end{split}$$ The height bounds just given and 24 therefore give $$\begin{equation}
+ \end{split}$$ The height bounds just given and 7.3 therefore give $$\begin{equation}
  \begin{aligned}
  R_w(Z)&=O_{F,S,\eta,W_0,W_1}\bigl(Z^{C_*(1)-.0005}\bigr),\\
  R_z(Z)&=O_{F,S,\eta,W_0,W_1}\bigl(Z^{C_*(1)-.0005}\bigr).
@@ -1668,7 +1668,7 @@ The common $Z$-exponent on the current contour, relative to the principal scale,
      =10^{-7}+\frac7{300}-.132601
      =-.109267566666\ldots .$$ For $U\le Z^{.09}$, use [eq:dyadic-contour-bound] with $\alpha=1$. The $U^{1.1}$ factor adds at most $.09(1.1)=.099$ to this relative exponent, so these rows are already smaller than the principal scale.
 
-We use 26 only in the remaining interval $$\begin{equation}
+We use 8.2 only in the remaining interval $$\begin{equation}
  Z^{.09}<U\le Z^{h_0+.00001}=Z^{.10001},
 \label{eq:intermediate-frequency-range}
 \end{equation}$$ where its threshold $U_0$ is met for all sufficiently large $Z$. For the rows in $\mathcal E(U)$, use the same contour estimate with $\alpha=1/2$. The $U^{.6}$ factor then adds at most $.10001(.6)=.060006$ to the same relative exponent.
@@ -1692,7 +1692,7 @@ To bound the discarded and horizontal portions, integrate in $z,w$ first in [eq:
 
 All these comparisons leave a fixed margin after the arbitrary small power losses. The sums over the $O(\log Z)$ dyads in these ranges cost only another arbitrarily small power.
 
-Finally consider $U>Z^{.10001}$. Now $Z^{h_0}/U\le Z^{-.00001}$, so a fixed rightward $z$-shift suppresses the whole dyad. Keep $\operatorname{Re}\xi=\operatorname{Re}w=4$ and move $z$ to the fixed right line $\operatorname{Re}z=R_0=350000$. The move stays in the Euler region, crosses no pole, and uses the holomorphy of $M$ on $\operatorname{Re}z>0$. Both Hecke factors are bounded by absolute convergence on these lines, so 24 and [eq:triple-height-decay] give $$|\mathcal J_{\mathcal C}(Z)|
+Finally consider $U>Z^{.10001}$. Now $Z^{h_0}/U\le Z^{-.00001}$, so a fixed rightward $z$-shift suppresses the whole dyad. Keep $\operatorname{Re}\xi=\operatorname{Re}w=4$ and move $z$ to the fixed right line $\operatorname{Re}z=R_0=350000$. The move stays in the Euler region, crosses no pole, and uses the holomorphy of $M$ on $\operatorname{Re}z>0$. Both Hecke factors are bounded by absolute convergence on these lines, so 7.3 and [eq:triple-height-decay] give $$|\mathcal J_{\mathcal C}(Z)|
        \ll_\epsilon Z^{3.849}U^{1+\epsilon}
              \left(\frac{Z^{.1}}U\right)^{R_0}
        =Z^{3.849+.1R_0}U^{1-R_0+\epsilon}.$$ The dyads sum geometrically. At their lower endpoint the power of $Z$ is $$\begin{equation}
@@ -1724,7 +1724,7 @@ The numerical exponents established above, before the indicated small losses, ar
 | Good central rows $U\le Z^{.10001}$ |        $-.001256666\ldots$         |
 | Rows $U>Z^{.10001}$, $R_0=350000$   |        $-.017656666\ldots$         |
 
-Combining the principal decomposition $I_1=c_0f_\eta+R_w+R_z$, [eq:principal-remainders,eq:nonprincipal-row-total], and [eq:poisson-mellin] gives, for sufficiently large $Z$, $$I(Z^a,Z^b,Z)=c_0f_\eta(Z)+O(Z^{C_*(1)-.0004}).$$ Use 23 with, for example, a loss $10^{-5}$. Since $1/6000-10^{-5}>1/20000$ and $c_0\ne0$, the preceding identity implies the safe bound $$\begin{equation}
+Combining the principal decomposition $I_1=c_0f_\eta+R_w+R_z$, [eq:principal-remainders,eq:nonprincipal-row-total], and [eq:poisson-mellin] gives, for sufficiently large $Z$, $$I(Z^a,Z^b,Z)=c_0f_\eta(Z)+O(Z^{C_*(1)-.0004}).$$ Use 7.2 with, for example, a loss $10^{-5}$. Since $1/6000-10^{-5}>1/20000$ and $c_0\ne0$, the preceding identity implies the safe bound $$\begin{equation}
  f_\eta(Z)\ll_{F,S,\eta,W_0,W_1}Z^{7/15-1/20000}
        \qquad(Z\text{ sufficiently large}).
 \label{eq:f-large-bound}
@@ -1745,19 +1745,19 @@ We identify this transform on its original line without a formal contour interch
        =\frac1{2\pi}\int_{\mathbb{R}}e^{i\tau t}\mathscr A(2+i\tau)\,d\tau .$$ The function $\mathscr A(2+i\tau)$ is continuous and rapidly decreasing by the Gaussian and the bounded Euler factors. The endpoint bounds on $f_\eta$ make the left side integrable in $t$. Fourier inversion therefore gives $$\begin{equation}
  \mathcal T(2+i\tau)=\mathscr A(2+i\tau)\qquad(\tau\in\mathbb{R}).
 \label{eq:Mellin-identification}
-\end{equation}$$ For $\operatorname{Re}s>1-1/20000$, the second neighborhood in 24 makes the numerator $$e^{(s-5/6)^2}\mathcal H_\eta(s)$$ holomorphic and nowhere zero. The Hecke continuation makes $\mathscr A(s)$ meromorphic there. The identity theorem, first on $\operatorname{Re}s>1$ using [eq:Mellin-identification] and then for meromorphic functions on the connected larger half-plane, identifies $\mathscr A$ with the holomorphic function $\mathcal T$. A zero of $L^S(s,\eta)$ in that half-plane would be a pole of $\mathscr A$, since its numerator is nonzero, which is impossible. A pole of the principal $L$-function simply makes its reciprocal vanish.
+\end{equation}$$ For $\operatorname{Re}s>1-1/20000$, the second neighborhood in 7.3 makes the numerator $$e^{(s-5/6)^2}\mathcal H_\eta(s)$$ holomorphic and nowhere zero. The Hecke continuation makes $\mathscr A(s)$ meromorphic there. The identity theorem, first on $\operatorname{Re}s>1$ using [eq:Mellin-identification] and then for meromorphic functions on the connected larger half-plane, identifies $\mathscr A$ with the holomorphic function $\mathcal T$. A zero of $L^S(s,\eta)$ in that half-plane would be a pole of $\mathscr A$, since its numerator is nonzero, which is impossible. A pole of the principal $L$-function simply makes its reciprocal vanish.
 
-The finite factors removed from $L_F(s,\eta)$ are either one or $1-\eta(\mathfrak p)q_{\mathfrak p}^{-s}$ with $|\eta(\mathfrak p)|=1$; their zeros have real part zero. Thus the same zero exclusion holds for the full $L_F(s,\eta)$. The obtained half-plane contains $\operatorname{Re}s>1-10^{-6}$. All onsets and constants in the proof were allowed to depend on $F,S,\eta$, but the numerical saving $1/20000$ is absolute. A field-dependent onset in [eq:f-large-bound] affects only a finite portion of the integral and does not change its half-plane of convergence. Since the initial field and finite-order character were arbitrary in the scope of 2, this proves that theorem.
+The finite factors removed from $L_F(s,\eta)$ are either one or $1-\eta(\mathfrak p)q_{\mathfrak p}^{-s}$ with $|\eta(\mathfrak p)|=1$; their zeros have real part zero. Thus the same zero exclusion holds for the full $L_F(s,\eta)$. The obtained half-plane contains $\operatorname{Re}s>1-10^{-6}$. All onsets and constants in the proof were allowed to depend on $F,S,\eta$, but the numerical saving $1/20000$ is absolute. A field-dependent onset in [eq:f-large-bound] affects only a finite portion of the integral and does not change its half-plane of convergence. Since the initial field and finite-order character were arbitrary in the scope of 1.2, this proves that theorem.
 
 ## A uniform estimate for complete splitting
 
-We prove Proposition 4 for the fields $K_q=\mathbb{Q}(\mu_q,a^{1/q})$, where $a$ is a fixed integer with $|a|>1$. Theorem 2, proved in Section 8, supplies the common zero-free width $\delta_0=10^{-6}$. We transfer that region to $\zeta_{K_q}$ and then use a smooth explicit formula whose constants depend on the field only through its degree and discriminant.
+We prove Proposition 2.2 for the fields $K_q=\mathbb{Q}(\mu_q,a^{1/q})$, where $a$ is a fixed integer with $|a|>1$. Theorem 1.2, proved in Section 8, supplies the common zero-free width $\delta_0=10^{-6}$. We transfer that region to $\zeta_{K_q}$ and then use a smooth explicit formula whose constants depend on the field only through its degree and discriminant.
 
 ### Field bounds and descent of the zero-free region
 
-The field $K_q$ need not be cyclotomic. We first place it in an abelian extension of a cyclotomic field, so that Theorem 2 applies, and then descend the resulting zero-free region to $\zeta_{K_q}$.
+The field $K_q$ need not be cyclotomic. We first place it in an abelian extension of a cyclotomic field, so that Theorem 1.2 applies, and then descend the resulting zero-free region to $\zeta_{K_q}$.
 
-**Lemma 27**. *Fix an integer $a$ with $|a|>1$. For every sufficiently large prime $q$, the degree $n_q=[K_q:\mathbb{Q}]$ and absolute discriminant $D_q$ satisfy $$\begin{equation}
+**Lemma 9.1**. *Fix an integer $a$ with $|a|>1$. For every sufficiently large prime $q$, the degree $n_q=[K_q:\mathbb{Q}]$ and absolute discriminant $D_q$ satisfy $$\begin{equation}
  n_q=q(q-1),\qquad
  D_q\le q^{q(q-2)}(q^q|a|^{q-1})^{q-1},\qquad
  \log D_q+n_q\ll_a n_q\log(2q).
@@ -1786,7 +1786,7 @@ To obtain (spl:kummer-zero-free), put $$F_q=\mathbb{Q}(\mu_{12q}),\qquad \wideti
          \widehat{\operatorname{Gal}(\widetilde K_q/K_q)}\\\eta\ne1}}
        L_{K_q}(s,\eta).
  \label{spl:factorization-quotient}
-\end{align}$$ See [Neukirch99, Chapter VII, Corollary (10.5), Theorem (10.6), and the following remarks]. Every factor in (spl:factorization-upstairs) is covered by Theorem 2, because $F_q$ is cyclotomic and contains $\mu_{12}$. Thus $\zeta_{\widetilde K_q}$ is zero-free in the indicated half-plane. Every factor in (spl:factorization-quotient) is an entire nonprincipal Hecke $L$-function. A zero of $\zeta_{K_q}$ there would therefore be a zero of $\zeta_{\widetilde K_q}$. This proves (spl:kummer-zero-free). ◻
+\end{align}$$ See [Neukirch99, Chapter VII, Corollary (10.5), Theorem (10.6), and the following remarks]. Every factor in (spl:factorization-upstairs) is covered by Theorem 1.2, because $F_q$ is cyclotomic and contains $\mu_{12}$. Thus $\zeta_{\widetilde K_q}$ is zero-free in the indicated half-plane. Every factor in (spl:factorization-quotient) is an entire nonprincipal Hecke $L$-function. A zero of $\zeta_{K_q}$ there would therefore be a zero of $\zeta_{\widetilde K_q}$. This proves (spl:kummer-zero-free). ◻
 
 The width in (spl:kummer-zero-free) is independent of $q$. It remains to turn it into a prime-ideal estimate whose constants retain only the explicit dependence on degree and discriminant in (spl:degree-discriminant).
 
@@ -1794,7 +1794,7 @@ The width in (spl:kummer-zero-free) is independent of $q$. It remains to turn it
 
 Smoothing permits an absolutely convergent sum over zeros. The following form of the explicit formula is useful because its error is linear in $\log D+n$. We give the calculation with this dependence explicit.
 
-**Lemma 28**. *Fix $0<\delta<1/2$ and a nonnegative function $f\in C_c^\infty((0,\infty))$. Let $K$ be a number field of degree $n$ and absolute discriminant $D$ whose Dedekind zeta function has no zero in $\operatorname{Re}s>1-\delta$. For every real $x\ge2$, $$\begin{equation}
+**Lemma 9.2**. *Fix $0<\delta<1/2$ and a nonnegative function $f\in C_c^\infty((0,\infty))$. Let $K$ be a number field of degree $n$ and absolute discriminant $D$ whose Dedekind zeta function has no zero in $\operatorname{Re}s>1-\delta$. For every real $x\ge2$, $$\begin{equation}
  \Theta_{K,f}(x)
  :=\sum_{\mathfrak p}\sum_{j\ge1}
        (\log\operatorname{N}\mathfrak p)
@@ -1840,7 +1840,7 @@ Every nontrivial zero has $\operatorname{Re}\rho\le1-\delta$. Using (spl:unit-ze
  &\ll_f x^{1-\delta}(\log D+n).
 \end{align*}$$ The residue at zero in (spl:smooth-explicit-formula) is $O_f(n)$. Absorbing it and the left-line error proves (spl:smooth-prime-ideal-bound). ◻
 
-*Proof of Proposition 4.* Choose once and for all a nonnegative $f\in C_c^\infty((0,\infty))$ with $f\ge1$ on $[1,2]$. Apply Lemma 28 to $K_q$ with $\delta=\delta_0$, using Lemma 27. Each rational prime $p\in(x,2x]$ that splits completely supplies $n_q$ prime ideals of norm $p$. Their first-power terms contribute at least $n_qL$ to the nonnegative sum $\Theta_{K_q,f}(x)$. It follows that $$\begin{align*}
+*Proof of Proposition 2.2.* Choose once and for all a nonnegative $f\in C_c^\infty((0,\infty))$ with $f\ge1$ on $[1,2]$. Apply Lemma 9.2 to $K_q$ with $\delta=\delta_0$, using Lemma 9.1. Each rational prime $p\in(x,2x]$ that splits completely supplies $n_q$ prime ideals of norm $p$. Their first-power terms contribute at least $n_qL$ to the nonnegative sum $\Theta_{K_q,f}(x)$. It follows that $$\begin{align*}
  &\#\{p\text{ prime}:x<p\le2x,\ p\text{ splits completely in }K_q\}\\
  &\qquad\ll_f \frac{x}{n_qL}
        +\frac{x^{1-\delta_0}(\log D_q+n_q)}{n_qL}\\
@@ -1881,7 +1881,7 @@ Define $$\begin{equation}
 
 The following is the one-sided marked Type II estimate of *The Poisson–Dirichlet law for the prime factors of $p-1$* [PoissonDirichlet, Theorem 3.1].
 
-**Theorem 29** (One-sided marked Type II estimate). *Fix $\delta,C,D_*>0$ and $q\in(0,1)$. Suppose $H_m,H_n\ge x^\delta$ and $X=H_mH_n\asymp x$. Let $F$ satisfy $|F(h)|\le1$ and $F(ph)=F(h)$ for every prime in the groups defined in [eq:marked-prime-groups]. Let $\alpha_m$ be supported on an arbitrary interval in $[H_m,2H_m]$, where it has the value $$\alpha_m=m^{iv}\left(\mathbf{1}_{m\text{ prime}}
+**Theorem 10.1** (One-sided marked Type II estimate). *Fix $\delta,C,D_*>0$ and $q\in(0,1)$. Suppose $H_m,H_n\ge x^\delta$ and $X=H_mH_n\asymp x$. Let $F$ satisfy $|F(h)|\le1$ and $F(ph)=F(h)$ for every prime in the groups defined in [eq:marked-prime-groups]. Let $\alpha_m$ be supported on an arbitrary interval in $[H_m,2H_m]$, where it has the value $$\alpha_m=m^{iv}\left(\mathbf{1}_{m\text{ prime}}
        -\frac{\mathbf{1}_{P^-(m)>W}}{V(W)\log m}\right),
  \qquad |v|\le L^C.$$ Let $\beta_n$ be supported on $W$-rough integers in $[H_n,2H_n]$, with $|\beta_n|\le L^C$. If $K$ is sufficiently large in terms of $\delta,C,D_*,q$, then $$\begin{equation}
 \label{eq:marked-type-ii}
@@ -1893,7 +1893,7 @@ The invariance is required for every positive $h$, including when $p\mid h$. The
 
 We need the same marked bound for a rough-factor discrepancy. The following lemma isolates a sufficient condition on a scalar coefficient: cancellation against every character of logarithmic modulus throughout the stated frequency range. Its proof extracts the coefficient dependence from the argument of [PoissonDirichlet, Theorem 3.1].
 
-**Lemma 30** (Coefficient criterion for the marked estimate). *Fix $\delta,C,D_*>0$ and $q\in(0,1)$. Retain the marked data and the hypotheses on $F,H_m,H_n$ in 29, with fixed comparison constants in $X=H_mH_n\asymp x$. Let $(\alpha_m)$ and $(\beta_n)$ be scalar sequences indexed by positive integers, supported on $W$-rough integers in their respective dyads, with $\alpha$ supported on an arbitrary interval $I\subseteq[H_m,2H_m]$, and with $|\alpha_m|,|\beta_n|\le L^C$. Suppose that for every fixed $A_0,B,A>0$, every Dirichlet character $\chi$ modulo $k\le L^{A_0}$, and every $|t|\le2XL^B$, $$\begin{equation}
+**Lemma 10.2** (Coefficient criterion for the marked estimate). *Fix $\delta,C,D_*>0$ and $q\in(0,1)$. Retain the marked data and the hypotheses on $F,H_m,H_n$ in 10.1, with fixed comparison constants in $X=H_mH_n\asymp x$. Let $(\alpha_m)$ and $(\beta_n)$ be scalar sequences indexed by positive integers, supported on $W$-rough integers in their respective dyads, with $\alpha$ supported on an arbitrary interval $I\subseteq[H_m,2H_m]$, and with $|\alpha_m|,|\beta_n|\le L^C$. Suppose that for every fixed $A_0,B,A>0$, every Dirichlet character $\chi$ modulo $k\le L^{A_0}$, and every $|t|\le2XL^B$, $$\begin{equation}
 \label{eq:type-ii-long-coefficient-interface}
  \left|\frac1{H_m}\sum_m\alpha_m\chi(m)m^{it}\right|\ll_A L^{-A},
 \end{equation}$$ uniformly in the permitted interval, character, and frequency. The constant and threshold in this hypothesis may depend on $A_0,B,A$, the fixed setup, and all further fixed parameters defining the coefficients; these parameters are chosen before $x$ grows.*
@@ -1969,7 +1969,7 @@ The functions in [eq:rough-density-definition] are jointly continuous on compact
 
 The character count proved below gives $D_\gamma(\log m/L)/L$ as the principal local density of the $x^\gamma$-rough sequence, while the $W$-rough sequence has density $V(W)$. This explains the normalization of its comparison weight.
 
-**Proposition 31** (A rough-factor Type II estimate). *Retain the marked data and all the hypotheses on $F,\beta,H_m,H_n$ of 29. Fix real numbers $0<\gamma<w_-<w_+<1$, and suppose $$[\log H_m/L,\log(2H_m)/L]\subseteq[w_-,w_+].$$ On an arbitrary interval $I\subseteq[H_m,2H_m]$, set $$\begin{equation}
+**Proposition 10.3** (A rough-factor Type II estimate). *Retain the marked data and all the hypotheses on $F,\beta,H_m,H_n$ of 10.1. Fix real numbers $0<\gamma<w_-<w_+<1$, and suppose $$[\log H_m/L,\log(2H_m)/L]\subseteq[w_-,w_+].$$ On an arbitrary interval $I\subseteq[H_m,2H_m]$, set $$\begin{equation}
 \label{eq:rough-type-ii-coefficient}
  \alpha_m=m^{iv}\left(
     \mathbf{1}_{P^-(m)>x^\gamma}
@@ -1977,7 +1977,7 @@ The character count proved below gives $D_\gamma(\log m/L)/L$ as the principal l
                          \right),\qquad |v|\le L^C,
 \end{equation}$$ and set $\alpha_m=0$ outside $I$. Then [eq:marked-type-ii] holds for every fixed $D_*>0$ when $K$ is sufficiently large in terms of the fixed data. Its required lower bound is independent of the particular band exponents $a_i$; the threshold and implicit constant may depend on all the fixed data. In particular, $\gamma$ and the gap $w_--\gamma$ are fixed before $x$ grows.*
 
-*Proof.* We verify [eq:type-ii-long-coefficient-interface] for this coefficient. At low frequencies the two principal counting terms cancel. At higher frequencies the prime-product sequence and the $W$-rough comparison sequence are each small. The support and size conditions of 30 will then follow directly from the coefficient formula.
+*Proof.* We verify [eq:type-ii-long-coefficient-interface] for this coefficient. At low frequencies the two principal counting terms cancel. At higher frequencies the prime-product sequence and the $W$-rough comparison sequence are each small. The support and size conditions of 10.2 will then follow directly from the coefficient formula.
 
 Put $M=H_m$ and write $R_\gamma(m)=\mathbf{1}_{P^-(m)>x^\gamma}$. On this dyad a number counted by $R_\gamma$ has at most $J=\lfloor w_+/\gamma\rfloor$ prime factors counted with multiplicity. Define $$T_\gamma(m)=\sum_{j=1}^{J}\frac1{j!}
        \sum_{\substack{p_1,\ldots,p_j>x^\gamma\text{ prime}\\
@@ -2033,9 +2033,9 @@ For the proxy, the proof of [PoissonDirichlet, Lemma 5.2] gives the following u
 \end{equation}$$ Here $C_0,c_0>0$ are fixed after $A_0,\delta$, and $C_3>0$ is absolute; $C_0$ does not grow with $A_4$. The second range uses the logarithmic-phase estimate of [PrimePredecessors, Lemma 3.3], valid for arbitrary residue classes and subintervals. The first follows in the cited proof of the long-coefficient lemma by comparison with the integral of $y^{iu}$ on each progression.
 
 For $w=\log m/L$, the coefficient of the proxy can be written $$\frac{D_\gamma(w)}{L V(W)}
-       =\frac{wD_\gamma(w)}{V(W)\log m}.$$ The multiplier $wD_\gamma(w)$ is bounded and has bounded total variation on our fixed interval. Since [eq:rough-high-source] holds on every subinterval, one more partial summation proves that same bound for the proxy coefficient. Choose the requested accuracy first, then $A_3,A_4$ and the corresponding $B_0$, and finally take $$B_2>\max\{C+2,\ B_0+2,\ A+C_0+2\}.$$ When $L^{B_2}\le|t|\le2XL^B$, one has $|u|\asymp|t|$, $|u|\ge L^{B_0}$, and $|u|\le2XL^B+L^C<x^2$ for large $x$. The prime convolution and [eq:rough-high-source] therefore give the saving $L^{-A}$ for the two parts separately. The complementary range $|t|\le L^{B_2}$, including $t$ near $-v$, was already handled by cancellation of their low-frequency main terms. This covers every $|t|\le2XL^B$; the conjugated assertion then follows as in 30.
+       =\frac{wD_\gamma(w)}{V(W)\log m}.$$ The multiplier $wD_\gamma(w)$ is bounded and has bounded total variation on our fixed interval. Since [eq:rough-high-source] holds on every subinterval, one more partial summation proves that same bound for the proxy coefficient. Choose the requested accuracy first, then $A_3,A_4$ and the corresponding $B_0$, and finally take $$B_2>\max\{C+2,\ B_0+2,\ A+C_0+2\}.$$ When $L^{B_2}\le|t|\le2XL^B$, one has $|u|\asymp|t|$, $|u|\ge L^{B_0}$, and $|u|\le2XL^B+L^C<x^2$ for large $x$. The prime convolution and [eq:rough-high-source] therefore give the saving $L^{-A}$ for the two parts separately. The complementary range $|t|\le L^{B_2}$, including $t$ near $-v$, was already handled by cancellation of their low-frequency main terms. This covers every $|t|\le2XL^B$; the conjugated assertion then follows as in 10.2.
 
-Finally, $x^\gamma>W$ for large $x$, and $D_\gamma$ is bounded on our fixed interval. Since $LV(W)\asymp L^{0.76}$, both parts of [eq:rough-type-ii-coefficient] are bounded and supported on $W$-rough integers. Thus the support, size, and long-coefficient hypotheses of 30 all hold. Applying that lemma proves [eq:marked-type-ii] and the proposition. ◻
+Finally, $x^\gamma>W$ for large $x$, and $D_\gamma$ is bounded on our fixed interval. Since $LV(W)\asymp L^{0.76}$, both parts of [eq:rough-type-ii-coefficient] are bounded and supported on $W$-rough integers. Thus the support, size, and long-coefficient hypotheses of 10.2 all hold. Applying that lemma proves [eq:marked-type-ii] and the proposition. ◻
 
 ## Two elementary sieve facts
 
@@ -2045,7 +2045,7 @@ The prime construction needs two elementary facts. The first estimates the mass 
 
 The advantage of the following form of the Brun–Hooley sieve is that its remainders occur without divisor weights. Its underlying product inequalities are those of Ford and Halberstam [FordHalberstam2000, Section 1, Lemma 1].
 
-**Lemma 32** (Block sieve). *Let $\mathcal A$ be a finite set with nonnegative weights, and let $\mathcal P$ be a set of primes at most $z$, where $z\ge2$. For each $p\in\mathcal P$, specify a bad condition on $\mathcal A$. Suppose that, for every squarefree product $d$ of primes in $\mathcal P$, the weight of the objects satisfying all conditions at $p\mid d$ is $$A(d)=X'g(d)+E(d),$$ including $d=1$, where $X'\ge0$, $g(1)=1$, and $g$ is multiplicative. Assume that, for fixed constants $\eta_0>0$ and $C_0<\infty$, $$\begin{equation}
+**Lemma 11.1** (Block sieve). *Let $\mathcal A$ be a finite set with nonnegative weights, and let $\mathcal P$ be a set of primes at most $z$, where $z\ge2$. For each $p\in\mathcal P$, specify a bad condition on $\mathcal A$. Suppose that, for every squarefree product $d$ of primes in $\mathcal P$, the weight of the objects satisfying all conditions at $p\mid d$ is $$A(d)=X'g(d)+E(d),$$ including $d=1$, where $X'\ge0$, $g(1)=1$, and $g$ is multiplicative. Assume that, for fixed constants $\eta_0>0$ and $C_0<\infty$, $$\begin{equation}
 \label{eq:block-hypotheses}
  0\le g(p)\le1-\eta_0,
  \qquad
@@ -2098,7 +2098,7 @@ For the product $V(y)$ in (eq:sieve-basic-parameters), Mertens’ theorem gives 
  V(y)\sim\frac{\exp(-\gamma_E)}{\log y},
 \end{equation}$$ where $\gamma_E$ is Euler’s constant.
 
-**Lemma 33** (Rough-number density). *For $0<b<1/2$, $$\begin{equation}
+**Lemma 11.2** (Rough-number density). *For $0<b<1/2$, $$\begin{equation}
 \label{eq:density-identity}
  \int_b^{1/2}D_t(1-t)\,\frac{dt}{t}=D_b(1)-1,
 \end{equation}$$ where the integrand at $1/2$ is interpreted by its left limit. There are absolute constants $b_0,c_d,C_d>0$ such that, for $0<b<b_0$, $$\begin{equation}
@@ -2111,7 +2111,7 @@ For the product $V(y)$ in (eq:sieve-basic-parameters), Mertens’ theorem gives 
  \qquad
  \frac1{j!}\frac{dt_1\cdots dt_{j-1}}{t_1\cdots t_j}.$$ This measure is invariant under permutations of the $j$ coordinates: interchanging a dependent and an independent coordinate has absolute Jacobian one. Except on a set of measure zero, the minimum coordinate is unique. Choose it in $j$ ways and call its value $t$. The remaining $j-1$ coordinates sum to $1-t$ and are at least $t$; their measure is the $(j-1)$-factor term of $D_t(1-t)$, multiplied by $dt/t$, since $j/j!=1/(j-1)!$. Necessarily $t\le1/2$. Summing over $j\ge2$ proves the identity; the omitted one-prime term of $D_b(1)$ equals $1$.
 
-For (eq:density-upper), we compare $D_b(1)$ with ordinary rough integers and then apply Lemma 32. Fix $b>0$, put $L=\log x$, and let $$R_b(x)=\#\{n\in\mathbb{N}:x<n\le2x,\ P^-(n)>x^b\}.$$ We first claim that $$\begin{equation}
+For (eq:density-upper), we compare $D_b(1)$ with ordinary rough integers and then apply Lemma 11.1. Fix $b>0$, put $L=\log x$, and let $$R_b(x)=\#\{n\in\mathbb{N}:x<n\le2x,\ P^-(n)>x^b\}.$$ We first claim that $$\begin{equation}
 \label{eq:density-rough-lower}
  D_b(1)\le\liminf_{x\to\infty}\frac{L}{x}R_b(x).
 \end{equation}$$ For $j\ge2$ and fixed $\eta>0$, count ordered prime lists $(p_1,\ldots,p_j)$ with weight $1/j!$, subject to $$p_i>x^b\quad(i<j),\qquad
@@ -2125,14 +2125,14 @@ Uniformly in the indicated range of $Q$, the prime number theorem gives $$\#\{p_
                        \sum_{i<j}t_i<1-b-\eta}}
        \frac{1}{1-\sum_{i<j}t_i}\prod_{i<j}\frac{dt_i}{t_i}.$$ There are only finitely many relevant $j$ for fixed $b$. The one-prime contribution tends to $1$. First let $x$ tend to infinity with $b,\eta$ fixed, and then let $\eta$ decrease to zero. The boundary hyperplanes are null, so these integrals increase to the terms in $D_b(1)$. This proves (eq:density-rough-lower).
 
-For the upper bound on $R_b(x)$, apply Lemma 32 to the integers in $(x,2x]$, with bad conditions $p\mid n$ for $p\le z=x^b$. Here $X'=x$, $g(d)=1/d$, and $E(d)=O(1)$, uniformly in $d$. The hypotheses hold with absolute constants: $g(p)\le1/2$, and the sums of $1/p$ over $(v,v^2]$ are bounded. Choose $$H=2\left\lfloor\frac{1}{40b}\right\rfloor.$$ For sufficiently small $b$, this is an admissible even integer, $H\gg1/b$, and $b(4H+2)\le1/5+2b<1$. Lemma 32 gives, with absolute implied constants, $$R_b(x)\le xV(x^b)\bigl(1+O(\exp(-c/b))\bigr)
+For the upper bound on $R_b(x)$, apply Lemma 11.1 to the integers in $(x,2x]$, with bad conditions $p\mid n$ for $p\le z=x^b$. Here $X'=x$, $g(d)=1/d$, and $E(d)=O(1)$, uniformly in $d$. The hypotheses hold with absolute constants: $g(p)\le1/2$, and the sums of $1/p$ over $(v,v^2]$ are bounded. Choose $$H=2\left\lfloor\frac{1}{40b}\right\rfloor.$$ For sufficiently small $b$, this is an admissible even integer, $H\gg1/b$, and $b(4H+2)\le1/5+2b<1$. Lemma 11.1 gives, with absolute implied constants, $$R_b(x)\le xV(x^b)\bigl(1+O(\exp(-c/b))\bigr)
                 +O\bigl(x^{1/5+2b}\bigr)$$ with $c=1/20$, since $\exp(-H)\le\mathrm{e}^2\exp(-1/(20b))$. Multiplying by $L/x$, applying (eq:mertens-product), and letting $x$ tend to infinity proves (eq:density-upper) by (eq:density-rough-lower). ◻
 
 The term $1$ in (eq:density-identity) is the one-prime contribution. The integral accounts for the composite contributions by selecting their least prime factor. This is the cancellation that will leave a positive prime mass in the construction below.
 
 ## Primes with a controlled predecessor in a fixed progression
 
-We prove Proposition 3. Fix its data $M,c,u$, so $$\begin{equation}
+We prove Proposition 2.1. Fix its data $M,c,u$, so $$\begin{equation}
 \label{con:progression}
  M\equiv0\pmod8,\qquad c\in\{2,4\},\qquad
  (u,M)=1,\qquad c\mid u-1,\qquad
@@ -2168,9 +2168,9 @@ Use the rough-number density $D_\gamma(s)$ from (eq:rough-density-definition). F
  R_\gamma(m)=\mathbf{1}_{\{P^-(m)>x^\gamma\}},\qquad
  B_\gamma(m)=\frac{D_\gamma(\log m/L)}{LV(W)}
                          \mathbf{1}_{\{P^-(m)>W\}}.
-\end{equation}$$ We will replace $R_\gamma$ by $B_\gamma$ inside sums weighted by $w(mn)$: the factor $D_\gamma/(LV(W))$ compensates for retaining only $W$-roughness. Lemma 30 and the character-transform bound proved in Proposition 31 permit this replacement after the fixed congruence is expanded in characters. We verify that application next. All Dirichlet characters retain the zero extension off the units used in Section 10.
+\end{equation}$$ We will replace $R_\gamma$ by $B_\gamma$ inside sums weighted by $w(mn)$: the factor $D_\gamma/(LV(W))$ compensates for retaining only $W$-roughness. Lemma 10.2 and the character-transform bound proved in Proposition 10.3 permit this replacement after the fixed congruence is expanded in characters. We verify that application next. All Dirichlet characters retain the zero extension off the units used in Section 10.
 
-**Lemma 34** (Type II estimate in the progression). *Fix $\delta>0$ and $0<\gamma<s_-<s_+<1$. Let $H_m,H_n\ge x^\delta$, with $X=H_mH_n\asymp x$ and fixed comparison constants, and let $I\subseteq[H_m,2H_m]$ be an interval. Suppose $$\begin{equation}
+**Lemma 12.1** (Type II estimate in the progression). *Fix $\delta>0$ and $0<\gamma<s_-<s_+<1$. Let $H_m,H_n\ge x^\delta$, with $X=H_mH_n\asymp x$ and fixed comparison constants, and let $I\subseteq[H_m,2H_m]$ be an interval. Suppose $$\begin{equation}
 \label{con:exponent-range}
  [\log H_m/L,\log(2H_m)/L]\subseteq[s_-,s_+].
 \end{equation}$$ Let $|b_n|\le1$ be supported on $W$-rough integers in $[H_n,2H_n]$. For sufficiently large $K$, $$\begin{equation}
@@ -2182,9 +2182,9 @@ Use the rough-number density $D_\gamma(s)$ from (eq:rough-density-definition). F
 
 *Proof.* The congruence in $w$ cannot be incorporated into $F$ while preserving (con:invariance). Instead, character orthogonality and $(u,M)=1$ give $$\mathbf{1}_{\{mn\equiv u\pmod M\}}
  =\frac1{\varphi(M)}\sum_{\lambda\bmod M}
-             \overline{\lambda(u)}\lambda(m)\lambda(n).$$ By the proof of Proposition 31, the sequence $\alpha_m=\mathbf{1}_I(m)m^{iv}(R_\gamma(m)-B_\gamma(m))$ satisfies (eq:type-ii-long-coefficient-interface) for every fixed $A_0,B,A,C>0$, every character of modulus at most $L^{A_0}$, and every $|t|\le2XL^B$, uniformly for $|v|\le L^C$ and every interval $I$ under the present fixed exponent hypotheses. If $\alpha$ satisfies that bound, so does $\alpha_m\lambda(m)$: the product $\lambda\chi$, with its zero extension, is a character modulo $\operatorname{lcm}(M,k)$, which is at most $ML^{A_0}\le L^{A_0+1}$ for large $x$.
+             \overline{\lambda(u)}\lambda(m)\lambda(n).$$ By the proof of Proposition 10.3, the sequence $\alpha_m=\mathbf{1}_I(m)m^{iv}(R_\gamma(m)-B_\gamma(m))$ satisfies (eq:type-ii-long-coefficient-interface) for every fixed $A_0,B,A,C>0$, every character of modulus at most $L^{A_0}$, and every $|t|\le2XL^B$, uniformly for $|v|\le L^C$ and every interval $I$ under the present fixed exponent hypotheses. If $\alpha$ satisfies that bound, so does $\alpha_m\lambda(m)$: the product $\lambda\chi$, with its zero extension, is a character modulo $\operatorname{lcm}(M,k)$, which is at most $ML^{A_0}\le L^{A_0+1}$ for large $x$.
 
-To separate the smooth factor, write $$\widehat\psi(v)=\frac1{2\pi}\int_{\mathbb{R}}\Psi(\mathrm{e}^s)\mathrm{e}^{-ivs}\,ds.$$ Fourier inversion yields $$\Psi(mn/x)=\int_{\mathbb{R}}\widehat\psi(v)x^{-iv}m^{iv}n^{iv}\,dv.$$ For $|v|\le L$, apply Lemma 30 to the invariant function $F$ in (con:weight), with $C=2$, $D_*=6$, and $$\alpha_m=m^{iv}\lambda(m)
+To separate the smooth factor, write $$\widehat\psi(v)=\frac1{2\pi}\int_{\mathbb{R}}\Psi(\mathrm{e}^s)\mathrm{e}^{-ivs}\,ds.$$ Fourier inversion yields $$\Psi(mn/x)=\int_{\mathbb{R}}\widehat\psi(v)x^{-iv}m^{iv}n^{iv}\,dv.$$ For $|v|\le L$, apply Lemma 10.2 to the invariant function $F$ in (con:weight), with $C=2$, $D_*=6$, and $$\alpha_m=m^{iv}\lambda(m)
                    (R_\gamma(m)-B_\gamma(m)),\qquad
  \beta_n=b_n\lambda(n)n^{iv}.$$ Here the formula for $\alpha_m$ applies on $I$, and $\alpha_m=0$ elsewhere. Both sequences are $W$-rough and bounded by $L^2$ for large $x$: $x^\gamma>W$, $D_\gamma$ is bounded on the fixed exponent interval, and $LV(W)\asymp L^{0.76}$. The finite number of characters is fixed with $M$. The integral of $|\widehat\psi|$ is finite, whereas its tail beyond $L$ is $O_A(L^{-A})$ for every fixed $A$. On that tail the bilinear sum is $O_K(X)$ by (con:support). Integration proves (con:type-ii-bound). ◻
 
@@ -2202,7 +2202,7 @@ Let $r$ range over group integers, and define $$\begin{equation}
  \end{split}
 \end{equation}$$ We shall show that $X_0$ is of order $xJ_0/L$, and that the family at each small $r$ has enough distribution to apply the block sieve. The harmonic sum makes this possible without constants depending on the pointwise bound $B_K$.
 
-**Lemma 35** (Harmonic mass). *For each group put $$E_i(t)=\prod_{p\in\mathcal P_i}\left(1+\frac{t}{p-1}\right).$$ The harmonic mass has the exact Euler-product expression $$\begin{equation}
+**Lemma 12.2** (Harmonic mass). *For each group put $$E_i(t)=\prod_{p\in\mathcal P_i}\left(1+\frac{t}{p-1}\right).$$ The harmonic mass has the exact Euler-product expression $$\begin{equation}
 \label{con:harmonic-identity}
  \begin{aligned}
  J_0&=\prod_{i=1}^K\frac{E_i'(1/2)}{V_i}\\
@@ -2232,7 +2232,7 @@ Take temporarily $$\begin{equation}
  E_r(\ell)=A_r(\ell)-g_r(\ell)A_r.
 \end{equation}$$ In particular, $g_r(1)=1$ and $E_r(1)=0$.
 
-**Lemma 36** (Distribution of the weighted family). *For every fixed $A>0$, $$\begin{equation}
+**Lemma 12.3** (Distribution of the weighted family). *For every fixed $A>0$, $$\begin{equation}
 \label{con:bv-sum}
  \sum_{r\le x^\varepsilon}\mathcal W(r)
  \sum_{\substack{\ell\le D\\\ell\text{ odd squarefree}}}|E_r(\ell)|
@@ -2274,10 +2274,10 @@ Partial summation in (con:bv-input) yields $$\begin{equation}
 The term $\ell=1$ of (con:smoothed-bv) evaluates $A_r$. Replacing $I_r/\varphi(N)$ by $A_r$ in the other terms costs at most one logarithmic factor, because $$\sum_{\ell\le D}g_r(\ell)\le\sum_{\ell\le D}\frac1{\varphi(\ell)}
        \ll L.$$ For example, expand $n/\varphi(n)=\sum_{d\mid n}\mu^2(d)/\varphi(d)$ and use $\sum_d\mu^2(d)/(d\varphi(d))<\infty$. Choosing $A'$ sufficiently large gives $\sum_{\ell\le D}|E_r(\ell)|\ll(x/r)L^{-A}$; summing with the marks proves (con:bv-sum).
 
-On the support of $\Psi$, for $r\le x^\varepsilon$ the logarithm in $I_r$ is comparable to $L$, with absolute comparison constants since $\varepsilon<0.01$ and $c\in\{2,4\}$. Thus $I_r\asymp_\Psi x/(rL)$. Summing the evaluation of $A_r$ and using Lemma 35 proves (con:total-mass). The tail divided by $xJ_0/L$ tends to zero since $J_0\ge1$. Although its threshold may depend on $K$, the resulting comparison constants do not.
+On the support of $\Psi$, for $r\le x^\varepsilon$ the logarithm in $I_r$ is comparable to $L$, with absolute comparison constants since $\varepsilon<0.01$ and $c\in\{2,4\}$. Thus $I_r\asymp_\Psi x/(rL)$. Summing the evaluation of $A_r$ and using Lemma 12.2 proves (con:total-mass). The tail divided by $xJ_0/L$ tends to zero since $J_0\ge1$. Although its threshold may depend on $K$, the resulting comparison constants do not.
 
 To obtain the precise asymptotic, fix an auxiliary exponent $0<\theta<\varepsilon$, without changing the sieve parameters. Uniformly for $r\le x^\theta$ and $y$ in the support of $\Psi$, $$\log((xy-1)/(cr))=L+O(\theta L+1),$$ and hence $$I_r=\frac{xA_\Psi}{crL}
-             \bigl(1+O(\theta)+O(L^{-1})\bigr).$$ The constants in these relative errors are independent of $\theta$. Use the $\ell=1$ term of (con:smoothed-bv) with $A'>2$, multiply by $\mathcal W(r)$, and sum over $r\le x^\theta$. The summed progression error is $O(xJ_0L^{-A'})$. Lemma 35 bounds the omitted parts of both $X_0$ and $J_0$; after the harmonic tail is multiplied by $x/L$, both are $o_\theta(xJ_0/L)$, since $J_0\ge1$. Thus $$\frac{c\varphi(N)L X_0}{xJ_0A_\Psi}
+             \bigl(1+O(\theta)+O(L^{-1})\bigr).$$ The constants in these relative errors are independent of $\theta$. Use the $\ell=1$ term of (con:smoothed-bv) with $A'>2$, multiply by $\mathcal W(r)$, and sum over $r\le x^\theta$. The summed progression error is $O(xJ_0L^{-A'})$. Lemma 12.2 bounds the omitted parts of both $X_0$ and $J_0$; after the harmonic tail is multiplied by $x/L$, both are $o_\theta(xJ_0/L)$, since $J_0\ge1$. Thus $$\frac{c\varphi(N)L X_0}{xJ_0A_\Psi}
        =1+O(\theta)+o_\theta(1).$$ First let $x$ tend to infinity with $\theta$ fixed, and then let $\theta$ decrease to zero. This proves (con:mass-asymptotic). For $(M,c,u)=(8,4,5)$, it becomes $X_0\sim xJ_0A_\Psi/(4L)$, since $\varphi(M/c)=\varphi(2)=1$. ◻
 
 To express the sieve products, define $$\begin{equation}
@@ -2302,10 +2302,10 @@ To express the sieve products, define $$\begin{equation}
 
 ### Two sieve estimates
 
-The block sieve of Lemma 32, from [BlockPaper, Lemma 2.9], now gives the initial mass without small prime factors and a conditional mass for a specified divisor. Both estimates use the distribution already proved, but at different sieve depths.
+The block sieve of Lemma 11.1, from [BlockPaper, Lemma 2.9], now gives the initial mass without small prime factors and a conditional mass for a specified divisor. Both estimates use the distribution already proved, but at different sieve depths.
 
-First sieve the prime objects $Q$ in $A_r$, for $r\le x^\varepsilon$, by the conditions $p\mid crQ+1$ at odd primes $p\le z=x^b$. The local densities are $g_r(p)$, with $g_r(p)\le1/2$ and $\sum_{v<p\le v^2}g_r(p)\ll1$ with absolute constants. Choose the even depth $$H=2\left\lfloor\frac1{40b}\right\rfloor.$$ For sufficiently small fixed $b$, this is large enough for the lower bound in Lemma 32; moreover, $$z^{4H+2}\le x^{0.2+2b}<D,\qquad
- \mathrm{e}^{-H}\le\mathrm{e}^2\exp(-1/(20b)).$$ All remainders are therefore covered by (con:bv-sum). Every supported $d$ is odd. Summing the sieve bound with the marks, using (con:mertens)–(con:omitted-primes) and the negligible tail in Lemma 35, gives $$\begin{equation}
+First sieve the prime objects $Q$ in $A_r$, for $r\le x^\varepsilon$, by the conditions $p\mid crQ+1$ at odd primes $p\le z=x^b$. The local densities are $g_r(p)$, with $g_r(p)\le1/2$ and $\sum_{v<p\le v^2}g_r(p)\ll1$ with absolute constants. Choose the even depth $$H=2\left\lfloor\frac1{40b}\right\rfloor.$$ For sufficiently small fixed $b$, this is large enough for the lower bound in Lemma 11.1; moreover, $$z^{4H+2}\le x^{0.2+2b}<D,\qquad
+ \mathrm{e}^{-H}\le\mathrm{e}^2\exp(-1/(20b)).$$ All remainders are therefore covered by (con:bv-sum). Every supported $d$ is odd. Summing the sieve bound with the marks, using (con:mertens)–(con:omitted-primes) and the negligible tail in Lemma 12.2, gives $$\begin{equation}
 \label{con:initial-lower}
  S_b:=\sum_{P^-(d)>x^b}w(d)
  \ge\frac{\mathfrak S_M X_0}{L}
@@ -2313,7 +2313,7 @@ First sieve the prime objects $Q$ in $A_r$, for $r\le x^\varepsilon$, by the con
               (1-C_s\mathrm{e}^{-c_s/b})+o(1)\right\},
 \end{equation}$$ where $C_s,c_s>0$ are absolute; the displayed bound on $\mathrm{e}^{-H}$ permits $c_s=1/20$, after enlarging $C_s$. The remainders are $o(X_0/L)$ by taking $A>2$ in (con:bv-sum).
 
-**Lemma 37** (Mass conditioned on a divisor). *For any fixed $b\le\gamma<\gamma'\le1/2-\kappa$, $$\begin{equation}
+**Lemma 12.4** (Mass conditioned on a divisor). *For any fixed $b\le\gamma<\gamma'\le1/2-\kappa$, $$\begin{equation}
 \label{con:bin-mass-formula}
  \sum_{\substack{x^\gamma<n\le x^{\gamma'}\\n\text{ prime}}}
  \sum_{\substack{n\mid d\\P^-(d)>W}}w(d)
@@ -2321,11 +2321,11 @@ First sieve the prime objects $Q$ in $A_r$, for $r\le x^\varepsilon$, by the con
                   \left(\log\frac{\gamma'}\gamma+o(1)\right).
 \end{equation}$$*
 
-*Proof.* For large $x$, the primes $n$ in this sum exceed $W$ and all group primes, and do not divide $M$. Fix $r\le x^\varepsilon$ and condition the family in $A_r$ on $n\mid crQ+1$. For a squarefree product $\ell$ of odd primes at most $W$, the intersection count is $$A_r(n\ell)=\frac{A_r}{n-1}g_r(\ell)+E_r(n\ell).$$ This includes $\ell=1$, as allowed in Lemma 32. Apply that lemma with main mass $A_r/(n-1)$ and $H=2\lceil(\log L)^2\rceil$. Its relative error tends to zero, and its remainder moduli satisfy $$\ell\le W^{4H+2}=\exp(O(L^{0.24}(\log L)^2))=x^{o(1)},
+*Proof.* For large $x$, the primes $n$ in this sum exceed $W$ and all group primes, and do not divide $M$. Fix $r\le x^\varepsilon$ and condition the family in $A_r$ on $n\mid crQ+1$. For a squarefree product $\ell$ of odd primes at most $W$, the intersection count is $$A_r(n\ell)=\frac{A_r}{n-1}g_r(\ell)+E_r(n\ell).$$ This includes $\ell=1$, as allowed in Lemma 11.1. Apply that lemma with main mass $A_r/(n-1)$ and $H=2\lceil(\log L)^2\rceil$. Its relative error tends to zero, and its remainder moduli satisfy $$\ell\le W^{4H+2}=\exp(O(L^{0.24}(\log L)^2))=x^{o(1)},
  \qquad n\ell\le x^{1/2-\kappa+o(1)}<D.$$ The map $(n,\ell)\mapsto n\ell$ is injective, since $n$ is the unique prime factor exceeding $W$. Thus the total remainder after summing $n$ and the marked $r$’s is bounded by a single copy of (con:bv-sum).
 
 The sieve product is $(1+o(1))V_M(W)$ uniformly in $r$, and Mertens’ theorem gives $$\sum_{\substack{x^\gamma<n\le x^{\gamma'}\\n\text{ prime}}}
-                      \frac1{n-1}=\log(\gamma'/\gamma)+o(1).$$ By (con:mass-definitions), Lemma 35, and (con:total-mass), for every fixed $A>0$ we have $$\sum_{r\le x^\varepsilon}\mathcal W(r)A_r
+                      \frac1{n-1}=\log(\gamma'/\gamma)+o(1).$$ By (con:mass-definitions), Lemma 12.2, and (con:total-mass), for every fixed $A>0$ we have $$\sum_{r\le x^\varepsilon}\mathcal W(r)A_r
        =X_0+o(X_0L^{-A}).$$ This evaluates the contribution of $r\le x^\varepsilon$ with the exact main mass $X_0$; taking $A$ large in (con:bv-sum) makes the remainders $o(X_0V(W))$. Finally, each supported $d$ has at most $\log(2x)/(bL)=O(1/b)$ distinct prime divisors above $x^b$. Consequently the harmonic tail bounds the omitted $r>x^\varepsilon$ contribution even after summing over $n$. This proves (con:bin-mass-formula). ◻
 
 ### Removing composites by their least prime factor
@@ -2336,18 +2336,18 @@ We next pass from $S_b$ to $$U_\kappa=\sum_{P^-(d)>x^{1/2-\kappa}}w(d).$$ For a 
 
 Partition both factors into disjoint half-open dyads with endpoints powers of two, retaining pairs that meet the smooth product support and the range of $n$. On that support, with $t=\log n/L$, $$\frac{\log m}{L}=1-t+O(L^{-1}).$$ Every retained full $m$-dyad therefore satisfies (con:exponent-range) with $$s_-=1/2+\kappa/2,\qquad s_+=1-b/2,$$ for large $x$; in particular $s_->\gamma$. Both dyad scales are at least $x^{b/2}$, and their product is comparable to $x$. There are $O(L)$ such pairs, since each $n$-dyad allows only a bounded number of $m$-dyads.
 
-Apply Lemma 34 in every pair with $\delta=b/2$ and with $b_n$ the prime indicator restricted to its dyad and bin. These coefficients are $W$-rough. The total error is $O(xL^{-5})=o(X_0/L)$, by (con:total-mass) and $J_0\ge1$. Hence $$T_{\gamma,\gamma'}=
+Apply Lemma 12.1 in every pair with $\delta=b/2$ and with $b_n$ the prime indicator restricted to its dyad and bin. These coefficients are $W$-rough. The total error is $O(xL^{-5})=o(X_0/L)$, by (con:total-mass) and $J_0\ge1$. Hence $$T_{\gamma,\gamma'}=
  \sum_{\substack{x^\gamma<n\le x^{\gamma'}\\n\text{ prime}}}
  \sum_{m>x^\gamma}\frac{D_\gamma(\log m/L)}{LV(W)}
                          \mathbf{1}_{\{P^-(m)>W\}}w(mn)+o(X_0/L).$$ Joint continuity of the density on the fixed compact exponent range gives, on the support of the summand, $$D_\gamma(\log m/L)
-       \le\sup_{\gamma\le t\le\gamma'}D_\gamma(1-t)+o(1).$$ Since $n>W$, the remaining roughness condition is precisely $P^-(mn)>W$. Lemma 37 thus gives $$\begin{equation}
+       \le\sup_{\gamma\le t\le\gamma'}D_\gamma(1-t)+o(1).$$ Since $n>W$, the remaining roughness condition is precisely $P^-(mn)>W$. Lemma 12.4 thus gives $$\begin{equation}
 \label{con:bin-cost}
  T_{\gamma,\gamma'}\le\frac{\mathfrak S_M X_0}{L}
  \left\{\sup_{\gamma\le t\le\gamma'}D_\gamma(1-t)
                        \log\frac{\gamma'}\gamma+o(1)\right\}.
 \end{equation}$$
 
-The density estimate in Lemma 33 is normalized to match this expression: $$\begin{equation}
+The density estimate in Lemma 11.2 is normalized to match this expression: $$\begin{equation}
 \label{con:density-budget}
  \int_b^{1/2}D_t(1-t)\frac{dt}{t}=D_b(1)-1,
  \qquad
@@ -2374,7 +2374,7 @@ A composite counted by $U_\kappa$ has exactly two prime factors with multiplicit
 
 The rough-pair bound holds on a slightly wider fixed range of boxes, which includes all the boxes just selected.
 
-**Lemma 38** (An upper bound for rough pairs). *Let $\mathcal B=[M_1,2M_1)\times[M_2,2M_2)$ be any dyadic box such that $$\begin{equation}
+**Lemma 12.5** (An upper bound for rough pairs). *Let $\mathcal B=[M_1,2M_1)\times[M_2,2M_2)$ be any dyadic box such that $$\begin{equation}
 \label{con:rough-box-range}
  x/4\le M_1M_2\le2x,\qquad
  x^{0.46}/2\le M_i\le2x^{0.54}\quad(i=1,2).
@@ -2399,7 +2399,7 @@ For a squarefree product $\ell$ of the designated odd primes, put $$\rho(\ell)=\
              \left(\frac{M_1+M_2}{k_r\ell}+1\right).
 \end{equation}$$ This formula also holds at $\ell=1$.
 
-The local bounds $g(j)\le7/9$ and $g(j)\le3/j$ verify the gap and block-sum hypotheses of Lemma 32, with absolute constants. Its upper bound with $H=2$ uses $\ell\le(z')^{10}=x^{0.02}$. For squarefree $\ell$, $$\rho(\ell)\le\prod_{j\mid\ell}3j\le\tau(\ell)^2\ell,$$ where $\tau$ is the divisor function. Since $\varphi(k_r)\le k_r$ and $k_r=cr\le4r$, (con:lattice-error) gives $$|E(\ell)|\ll\tau(\ell)^2(M_1+M_2+r\ell).$$ The needed divisor sum follows elementarily. Let $\tau_4(n)$ count ordered decompositions of $n$ into four positive factors. Prime by prime, $\tau(n)^2\le\tau_4(n)$; summing over the first three factors therefore yields, for $Y\ge2$, $$\sum_{n\le Y}\tau(n)^2
+The local bounds $g(j)\le7/9$ and $g(j)\le3/j$ verify the gap and block-sum hypotheses of Lemma 11.1, with absolute constants. Its upper bound with $H=2$ uses $\ell\le(z')^{10}=x^{0.02}$. For squarefree $\ell$, $$\rho(\ell)\le\prod_{j\mid\ell}3j\le\tau(\ell)^2\ell,$$ where $\tau$ is the divisor function. Since $\varphi(k_r)\le k_r$ and $k_r=cr\le4r$, (con:lattice-error) gives $$|E(\ell)|\ll\tau(\ell)^2(M_1+M_2+r\ell).$$ The needed divisor sum follows elementarily. Let $\tau_4(n)$ count ordered decompositions of $n$ into four positive factors. Prime by prime, $\tau(n)^2\le\tau_4(n)$; summing over the first three factors therefore yields, for $Y\ge2$, $$\sum_{n\le Y}\tau(n)^2
  \le Y\left(\sum_{a\le Y}\frac1a\right)^3
  \ll Y\bigl(\log(2Y)\bigr)^3.$$ Consequently, taking $Y=x^{0.02}$ and using $M_1+M_2\le4x^{0.54}$ from (con:rough-box-range), we obtain $$\begin{equation}
 \label{con:lattice-sum}
@@ -2415,7 +2415,7 @@ For $j\le W$, the surviving sieve factor is $$1-\frac{3j-2}{j^2}
                          \left(1+\frac1{j(j-1)}\right).$$ The correction products are bounded. Omitting the primes dividing $r$ costs a bounded factor by (con:omitted-primes), and omitting two costs a fixed factor. Thus $$\prod_{\substack{2<j\le z'\\j\nmid r}}(1-g(j))
        \ll V(W)^2V(z').$$ As $X'\ll x/r$, the upper sieve and (con:lattice-sum) bound the pair count at this $r$ by $O((x/r)V(W)^2V(z'))$, uniformly in all the marks. Bound $\Psi$ by one, multiply by $\mathcal W(r)$, and sum. The result is $$O\bigl(xJ_0V(W)^2V(z')\bigr).$$ Finally $V(z')\asymp L^{-1}$, with fixed comparison constants, and (con:total-mass) proves (con:rough-pair-bound). Only $J_0$, rather than the pointwise bound $B_K$, entered this calculation, so $C_1$ has the claimed independence. ◻
 
-Return now to the boxes selected in (con:boxes), whose full coordinate intervals lie in $[x^{0.46},x^{0.54}]$. We replace the prime indicators in each of these boxes. Apply Lemma 34 with $$\gamma=0.4,\qquad s_-=0.46,\qquad s_+=0.54,
+Return now to the boxes selected in (con:boxes), whose full coordinate intervals lie in $[x^{0.46},x^{0.54}]$. We replace the prime indicators in each of these boxes. Apply Lemma 12.1 with $$\gamma=0.4,\qquad s_-=0.46,\qquad s_+=0.54,
  \qquad\delta=b/2.$$ In this range $R_{0.4}(m)$ is exactly the prime indicator, since $2(0.4)>0.54$, and $D_{0.4}(s)=1/s$. Its comparison coefficient is therefore $$B_{\rm pr}(m)=\frac{\mathbf{1}_{\{P^-(m)>W\}}}{V(W)\log m}.$$ The identity $$\begin{aligned}
  \mathbf{1}_{\{m\text{ prime}\}}\mathbf{1}_{\{n\text{ prime}\}}
        -B_{\rm pr}(m)B_{\rm pr}(n)
@@ -2423,7 +2423,7 @@ Return now to the boxes selected in (con:boxes), whose full coordinate intervals
  &\quad+B_{\rm pr}(m)(\mathbf{1}_{\{n\text{ prime}\}}-B_{\rm pr}(n))
  \end{aligned}$$ allows two successive applications, interchanging the variables in the second. The companion coefficient is $W$-rough and bounded by one for large $x$ in both cases. All coefficients retain their box restrictions. The total error over the boxes is $O(xL^{-5})=o(X_0/L)$.
 
-Since $\log m,\log n\ge0.46L$, Lemma 38 bounds the resulting sum in one box by $(0.46)^{-2}C_1X_0/L^2$. The ordered prime-pair sum includes prime squares and may count other semiprimes twice, which is harmless for an upper bound. Summing the boxes gives $$\begin{equation}
+Since $\log m,\log n\ge0.46L$, Lemma 12.5 bounds the resulting sum in one box by $(0.46)^{-2}C_1X_0/L^2$. The ordered prime-pair sum includes prime squares and may count other semiprimes twice, which is harmless for an upper bound. Summing the boxes gives $$\begin{equation}
 \label{con:balanced-cost}
  \sum_{\substack{P^-(d)>x^{1/2-\kappa}\\d\text{ composite}}}w(d)
        \le C_2(\kappa+L^{-1})\frac{X_0}{L}+o(X_0/L),
@@ -2431,15 +2431,15 @@ Since $\log m,\log n\ge0.46L$, Lemma 38 bounds the resulting sum in one box by 
 
 ### Choice of parameters and completion
 
-*Completion of the proof of Proposition 3.* Fix $M,c,u,\Psi$ first, and hence the constants $\mathfrak S_M$ and $C_2$. Choose $0<\kappa<0.01$ such that $$C_2\kappa<\mathfrak S_M/4,$$ and then choose $0<\varepsilon<\kappa$. Choose $b>0$ sufficiently small for the sieve and density estimates, and so that $$\frac{\mathrm{e}^{-\gamma_E}}b
-          (C_s\mathrm{e}^{-c_s/b}+C_d\mathrm{e}^{-c_d/b})<0.2.$$ Fix the partition used in the least-factor subtraction. Only finitely many Type II parameter sets now occur. Choose $K$ sufficiently large for all of them, and choose the exponents afterward, for example $$a_i=0.1+\frac{0.1i}{K+1}\qquad(1\le i\le K).$$ This order is permitted by Lemma 30 and Proposition 31, hence by Lemma 34.
+*Completion of the proof of Proposition 2.1.* Fix $M,c,u,\Psi$ first, and hence the constants $\mathfrak S_M$ and $C_2$. Choose $0<\kappa<0.01$ such that $$C_2\kappa<\mathfrak S_M/4,$$ and then choose $0<\varepsilon<\kappa$. Choose $b>0$ sufficiently small for the sieve and density estimates, and so that $$\frac{\mathrm{e}^{-\gamma_E}}b
+          (C_s\mathrm{e}^{-c_s/b}+C_d\mathrm{e}^{-c_d/b})<0.2.$$ Fix the partition used in the least-factor subtraction. Only finitely many Type II parameter sets now occur. Choose $K$ sufficiently large for all of them, and choose the exponents afterward, for example $$a_i=0.1+\frac{0.1i}{K+1}\qquad(1\le i\le K).$$ This order is permitted by Lemma 10.2 and Proposition 10.3, hence by Lemma 12.1.
 
 Every supported prime is counted by $U_\kappa$. Subtracting (con:balanced-cost) from (con:post-bin), and then taking $x$ sufficiently large for the fixed parameters, gives $$\frac{L}{\mathfrak S_M X_0}\sum_{d\text{ prime}}w(d)
        \ge0.9-0.2-\frac14+o(1)>\frac14.$$ By (con:total-mass), $J_0\ge1$, and $w\le B_K$, the number of distinct supported primes is therefore $\gg_{M,c,u}x/L^2$. Their support in (con:weight) ensures $x<d<2x$, $d\equiv u\pmod M$, and $d=crQ+1$ with $Q>x^{0.9}$ prime. Every prime factor of $r$ belongs to a group in (eq:marked-prime-groups), hence lies in $(\exp(L^{0.1}),\exp(L^{0.3}))$ for all sufficiently large $x$. These are precisely the assertions of the proposition. ◻
 
 ## The cubic theta normalization
 
-This appendix supplies the Kazhdan–Patterson specialization and normalization behind 13. We first specialize their cover, inducing datum, and global representation, and derive the normalized Whittaker factorization. We then verify the exact lift identities and compute the spherical Jacquet integral in the sections used in the paper. The local calculation fixes the Gauss phase and the unit factor together, and includes the modular factor in the triple-valuation step. The main argument uses the resulting global Fourier expansion with normalized local factors and the exact local rules for the Weyl calculation.
+This appendix supplies the Kazhdan–Patterson specialization and normalization behind 5.1. We first specialize their cover, inducing datum, and global representation, and derive the normalized Whittaker factorization. We then verify the exact lift identities and compute the spherical Jacquet integral in the sections used in the paper. The local calculation fixes the Gauss phase and the unit factor together, and includes the modular factor in the triple-valuation step. The main argument uses the resulting global Fourier expansion with normalized local factors and the exact local rules for the Weyl calculation.
 
 ### The selected cover and global representation
 
@@ -2462,13 +2462,13 @@ At finite places, the local quotient and subrepresentation assertions are [KP84,
 
 On the quotient torus the section of $a(y)$ has cocycle $(x,y)_{3,v}^{2}$. Since $-1$ is a cube in $F$, this is an alternating bimultiplicative law. At a tame place it is trivial on pairs of units, and its value on a uniformizer and a unit is the cubic residue symbol or its inverse, with a common orientation at all places. Choose the embedding $\iota$ with the orientation giving (eq:theta-effective-cocycle). The canonical compact splitting agrees with the sections of unit diagonals, Weyl elements, and integral upper root elements by [KP84, Proposition 0.1.3, p. 44]. Conjugating by the Weyl element gives the same agreement for the lower root group. [KP84, Corollary I.3.4, p. 78] gives relations for the coefficient functions defining local Whittaker functionals. [KP84, Theorems I.4.2–I.4.3, p. 87] convert them to spherical Whittaker values with the modular factor and give the central step. The direct local calculation below proves (eq:theta-local-values) and the lift identities (eq:theta-lift-identities) in these conventions.
 
-At a complex place the Hilbert symbol and the cover are trivial. [KP84, Theorem I.6.4(c), p. 104] identifies the exceptional representation with the ordinary principal series when $d\le n$. Our cube datum fixes the characters on all of $\mathbb{C}^\times$, because every complex number has a cube root. Triviality on scalars removes the determinant character; equivalently any possible remaining finite-order continuous character of the connected group $\mathbb{C}^\times$ is trivial. This gives the characters in part (iii) of 13. Their Bessel function is computed in the main text from the Jacquet integral. Finally, the two Bruhat terms in the constant term of the Eisenstein series are described by [KP84, Proposition II.1.2, p. 110]. At the exceptional residue the surviving term belongs to the Weyl-conjugate induction, as in [KP84, Section II.1, p. 114]. Its complex inducing character, including the modular factor, is $|y|_v^{1/3}$; in particular it has no angular part.
+At a complex place the Hilbert symbol and the cover are trivial. [KP84, Theorem I.6.4(c), p. 104] identifies the exceptional representation with the ordinary principal series when $d\le n$. Our cube datum fixes the characters on all of $\mathbb{C}^\times$, because every complex number has a cube root. Triviality on scalars removes the determinant character; equivalently any possible remaining finite-order continuous character of the connected group $\mathbb{C}^\times$ is trivial. This gives the characters in part (iii) of 5.1. Their Bessel function is computed in the main text from the Jacquet integral. Finally, the two Bruhat terms in the constant term of the Eisenstein series are described by [KP84, Proposition II.1.2, p. 110]. At the exceptional residue the surviving term belongs to the Weyl-conjugate induction, as in [KP84, Section II.1, p. 114]. Its complex inducing character, including the modular factor, is $|y|_v^{1/3}$; in particular it has no angular part.
 
 ### The normalized global Whittaker expansion
 
 Let $\lambda$ be the nonzero global functional just obtained. The restricted tensor product is spanned by pure tensors, so there is a pure tensor $\varphi^\circ$ with $\lambda(\varphi^\circ)\ne0$. Its nondistinguished finite places form a finite set. The final $S$ contains this set; the arithmetic data are constructed only after that final choice. For $v\notin S$, varying only the $v$-component of $\varphi^\circ$ gives a nonzero local Whittaker functional. Normalize it at $\varphi_v^\circ$. If other finitely many components have already been varied, the resulting partial functional at $v$ is still a Whittaker functional, and local uniqueness makes it a scalar multiple of the normalized one. Evaluating at $\varphi_v^\circ$ identifies that scalar. Induction on the number of varied components proves (eq:theta-normalized-factorization). The same argument factors the complex components.
 
-At a finite product of remaining places the functional descends to the tensor product of the local twisted Jacquet quotients. The twisted Jacquet quotient of the principal series is finite dimensional by [KP84, Lemma I.3.2, p. 75]. Since $\Theta_v$ is its quotient by Theorem I.2.9(b), its twisted Jacquet quotient is a quotient of that finite-dimensional space. A functional on the finite tensor product is therefore a finite sum of products. This is the finite-S assertion in 13.
+At a finite product of remaining places the functional descends to the tensor product of the local twisted Jacquet quotients. The twisted Jacquet quotient of the principal series is finite dimensional by [KP84, Lemma I.3.2, p. 75]. Since $\Theta_v$ is its quotient by Theorem I.2.9(b), its twisted Jacquet quotient is a quotient of that finite-dimensional space. A functional on the finite tensor product is therefore a finite sum of products. This is the finite-S assertion in 5.1.
 
 This normalization accounts for the correction to the original global formula. The erratum withdraws an auxiliary spherical-functional vanishing assertion on pp. 119–120. It replaces stabilization of the auxiliary coefficient $C_S$ by stabilization of $C_ST(S)$, where in rank two $$T(S)=\prod_{\substack{v\in S\\v\nmid\infty}}(1+Q_v^{-1}),
  \qquad Q_v=\#(\mathcal O_v/\mathfrak p_v).$$ The sums in Theorems II.2.2–II.2.3 become finite-$S$ limits with the factor $T(S)^{-1}$, and the same change applies on p. 130 [KP85Erratum, correction to Theorems II.2.2–II.2.3]. The preceding argument begins with the nonzero automorphic functional and normalizes each exterior local functional at the distinguished spherical vector. It proves the product (eq:theta-normalized-factorization) without the withdrawn assertion or an unnormalized infinite product.

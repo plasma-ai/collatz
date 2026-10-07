@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-30T10:53:15.216766Z",
-  "run": "2026-09-30T10:53:15.216136Z",
+  "timestamp": "2026-10-07T19:45:42.207278Z",
+  "run": "2026-10-07T19:45:41.534114Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "1428f3958c86136fae8f4ae7ed85bea7efe7388d6990d2a29c112bf4323cccd6",
@@ -13,18 +13,18 @@
   "source": {
     "name": "maynard_2016_primes_restricted_digits.pdf",
     "size": 693499,
-    "mtime_ns": 1790582607507646377,
+    "mtime_ns": 1791400309606879461,
     "pages": 70,
     "sha256": "d77407ee9abed7b735870b67d88cf8be86d677908396b0bc5aacd86fbf7f0d2a",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "ae5f1ace76631d7015d9f1b834cea0c1ce844d126b727c633c53894dd1c44b82",
+      "stamp": "de261d66b3222b1bb06cd13e2e23fddf3da1bfc272da3224c33be48c1952317a",
       "sha256": "5a23c1304dcc7fc096d569fdfd6ec0776ce9da23864c9ba9ea6453dad1310292"
     },
     "tex": {
-      "stamp": "343e93ac60feccdc6036b4355789ddf6a70faefe56f3b0cdc381180f54da0cfe",
+      "stamp": "6ba2d4956251a4ec4eef69a8dfbc8f27beac521eabea05f58261e3f045e26f66",
       "sha256": "d029a1b2cb08258eeb0d9ebef9d08cbb66a99cbdd02adc270056f5d9dc546e96"
     }
   },
@@ -91,16 +91,18 @@
       "tokens": 18836
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:55:46.562150Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:42.207278Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.486,
+      "seconds": 0.619,
       "pages": null,
-      "chars": 184081,
-      "sha256": "d999348a19fe5d79c44195c290ffd9f57997476bdf1c1aa65f3c858166058e3b",
-      "notes": null,
-      "similarity": 0.714095711310196,
-      "tokens": 20980
+      "chars": 184169,
+      "sha256": "737f3f48e11fac202d7eff43d7907ea8381f48e21e12aecd71c8d8429288a066",
+      "notes": [
+        "result numbers run in order through the rendering, not as the print numbers them (sblmm numbers within thrm)"
+      ],
+      "similarity": null,
+      "tokens": 20996
     },
     "pymupdf": {
       "timestamp": null,

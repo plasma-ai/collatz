@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:19.701696Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:31.514652Z",
+  "run": "2026-10-07T19:45:31.217106Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "38d481bc7da6b8764fe156fc3ce2c78cc17cc561c1cd987a12e930d62bf9f56d",
@@ -13,18 +13,18 @@
   "source": {
     "name": "bell_miles_ward_2013_polya_carlson_dichotomy.pdf",
     "size": 240523,
-    "mtime_ns": 1790582607022267017,
+    "mtime_ns": 1791400308774452709,
     "pages": 19,
     "sha256": "310c3d165ed771aba3a9a26522f0325e34009ff3d4dbc295fdfea13cebc193a4",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "5fb4b268e4cebb7d5156ffa18e5484dda26f1e95aeeeee2c1e2347a31d3c14ad",
+      "stamp": "211b24b898f48bbfd94023b2bf6b6aafb05c8ffe765ca318db3b42efde340e26",
       "sha256": "0ed195a984dee1a763008420d2b33ad2c5b046cbe002f23aac7031f0fbc018e9"
     },
     "tex": {
-      "stamp": "8429642840127a1aaf13ea765b58f9dc0065f15fb0c241b05104b5b0eb44c5be",
+      "stamp": "b4d06a827d11a2e3e2d3171fa945745e0321d625afe81ca7f8db0264394db819",
       "sha256": "c9afba9201f63c6281393a32e7f98215f12cb54b5c58d6da78712bfedfba135a"
     }
   },
@@ -91,15 +91,15 @@
       "tokens": 6814
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:37:53.621937Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:31.514652Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.202,
+      "seconds": 0.258,
       "pages": null,
       "chars": 42252,
       "sha256": "98dbb8139760cc10501905c899cf3db0162f2d1ef33ddc55a8ac898f6748202b",
       "notes": null,
-      "similarity": 0.8759200059475132,
+      "similarity": null,
       "tokens": 7110
     },
     "pymupdf": {

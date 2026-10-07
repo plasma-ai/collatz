@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:20.167683Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:33.923893Z",
+  "run": "2026-10-07T19:45:32.718693Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "d1c6458a0188f798b39c9e054e9ce1a31b7f8781d505409b1008adb149c3d641",
@@ -13,18 +13,18 @@
   "source": {
     "name": "calegari_dimitrov_tang_2024_holonomy_bounds.pdf",
     "size": 4517169,
-    "mtime_ns": 1790582607135225971,
+    "mtime_ns": 1791400308937249546,
     "pages": 218,
     "sha256": "84c672bd39259ab7cf8e004241f0c132e530d66dff1128d1dc1e7eb653aaa771",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "4ad33880b84c1c2c92565e3a6084cdbb9ff3cd51006e9549f66ee1a914c45087",
+      "stamp": "9754daf7e6c2a6ac92a1397843408ec85ba3e2d45456553c38bde8e9742f9b86",
       "sha256": "18025ba6b598ca4ae2ae530e7c49f7cb135c2ad819ba43c6ee616beb4d065566"
     },
     "tex": {
-      "stamp": "4c8ffb7365aad3ca0dc57a62510e52e249de98349daab0b2be18a2c8f0711c9e",
+      "stamp": "0ff158587ebc19db01bc8b5f6f6a191957a1695d8b2462cfdbf138b1ef78c63b",
       "sha256": "25d616a98ac99f3cf59175c5b9f2567d78cd45b3afa4f59c490fc42cad004c5d"
     }
   },
@@ -91,14 +91,15 @@
       "tokens": 80397
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:53:17.153117Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:33.923893Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "error",
-      "seconds": 0.991,
+      "seconds": 1.057,
       "pages": null,
       "chars": null,
       "sha256": null,
       "notes": [
+        "result numbers run in order through the rendering, not as the print numbers them (theorem shares the equation counter)",
         "RuntimeError: pandoc failed (exit 64): 'Error at \"L2chi.tex\" (line 9296, column 12):\\nunexpected G\\nas computed in~\\\\eqref{logproductnumber}. \\\\hfill $\\\\qed$\\n ^'"
       ],
       "similarity": null,

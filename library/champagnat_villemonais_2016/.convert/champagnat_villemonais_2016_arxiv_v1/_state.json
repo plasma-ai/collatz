@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:20.619424Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:34.595010Z",
+  "run": "2026-10-07T19:45:34.209919Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "1d0a5b827088f516fcf1863a28a4979def22a067fdf4c8b9eb79867660b805c3",
@@ -13,18 +13,18 @@
   "source": {
     "name": "champagnat_villemonais_2016_arxiv_v1.pdf",
     "size": 501101,
-    "mtime_ns": 1790582607178869600,
+    "mtime_ns": 1791400308996101456,
     "pages": 46,
     "sha256": "220589a36b624757ef46c94a74bbfd02d29742e5dc659961360227a1715b087e",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "306e6c701f9601133c72f82cdda250202337c626def7b6df03d24517ed5bb51c",
+      "stamp": "4116f17fe6fad5fbb9022a0c3b355e728d5e694e81d411a785dc6850be2611e6",
       "sha256": "2fe947af1d62e10955f84b97da2f373318e7e793bf1a6b70e87b362219a42be0"
     },
     "tex": {
-      "stamp": "e12c85b3c0a7a74d82e5e9cc6884a9c911132e401584cb8bb3ded7c6d964ee78",
+      "stamp": "ce07e235326b0c54fd179f7c78590b9f930eb79996184f8b115a3a0ad3b6ee42",
       "sha256": "0e4e4f53e3052953fd02111285f1478e51ccd4d554980f7dce0429daeb1ecfc3"
     }
   },
@@ -91,13 +91,13 @@
       "tokens": 10356
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:44:29.767855Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:34.595010Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.29,
+      "seconds": 0.344,
       "pages": null,
-      "chars": 90118,
-      "sha256": "9b7091be7377502242026b7134bf85780bd03717273a5c43722d68cad60f3a16",
+      "chars": 90221,
+      "sha256": "0b6503cba519bcc40ebbba8bb315d762976ad8cc630fddb2b9894b002c715bf4",
       "notes": null,
       "similarity": null,
       "tokens": 11364

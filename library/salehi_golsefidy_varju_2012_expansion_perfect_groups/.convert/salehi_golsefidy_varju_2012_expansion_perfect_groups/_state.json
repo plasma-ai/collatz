@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:24.178875Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:53.666266Z",
+  "run": "2026-10-07T19:45:53.049405Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "ef9a5fdb90a19f4f4181a18fd618248a6ce9f98d956bac59af06307f90bd776e",
@@ -13,18 +13,18 @@
   "source": {
     "name": "salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf",
     "size": 654686,
-    "mtime_ns": 1790582607625808980,
+    "mtime_ns": 1791400309875059603,
     "pages": 62,
     "sha256": "3d64af888a107edb190dcd713b3f82584d2b55426bca7e93bd5dfa5058179d68",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "a9787d41e8f8f88d34db4e72b71abc60246ea09094e133c9fb3c986de318b41b",
+      "stamp": "a539cb7cf50d5eff623dcc9902d59742223d959b5d4a6aec661d355938f8cda0",
       "sha256": "c6146c0741dda478dbbcc43c8573393905dc0067d98b2845a6ba0f714a0494f7"
     },
     "tex": {
-      "stamp": "1d680b64855b4745e2312eb8e2b026e56b367af26b29287f1ba0aab78ec94818",
+      "stamp": "b782b6df3d0638eefe189311bdd292a27477980236585ceed856f0ba59fcc842",
       "sha256": "ae97bf661281737cc6bf956e40d2acb4dcf8965b422206c047e90c1b9f5cd705"
     }
   },
@@ -91,16 +91,16 @@
       "tokens": 24413
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:56:04.231652Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:53.666266Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.616,
+      "seconds": 0.572,
       "pages": null,
-      "chars": 163268,
-      "sha256": "53770ad9bf8030b7dcff1b6c075c62a924539dd54a682b9c9f642cb0b46bf7b3",
+      "chars": 163264,
+      "sha256": "3c0cfb72875a1f9065fe6a78de2e746b012024add746b772cdac2d71a72babd8",
       "notes": null,
       "similarity": null,
-      "tokens": 25199
+      "tokens": 25195
     },
     "pymupdf": {
       "timestamp": null,

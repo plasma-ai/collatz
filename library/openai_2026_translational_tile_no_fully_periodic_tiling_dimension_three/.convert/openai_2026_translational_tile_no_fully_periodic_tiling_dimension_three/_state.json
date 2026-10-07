@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-06T23:54:45.746155Z",
-  "run": "2026-10-06T23:54:45.315648Z",
+  "timestamp": "2026-10-07T19:45:51.307379Z",
+  "run": "2026-10-07T19:45:50.774005Z",
   "mdconvert": "0.0.0",
   "seed": "pandoc-tex",
-  "seed_sha256": "4114cc13107b37f4bfc12c78574ef4cca40a2891cc492f4a3efcb9ef146ee899",
+  "seed_sha256": "df1f8c19c5fb7d59d01796784cd1304aef63d86535d7b4152cb41e78384d7639",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -13,14 +13,14 @@
   "source": {
     "name": "openai_2026_translational_tile_no_fully_periodic_tiling_dimension_three.pdf",
     "size": 465691,
-    "mtime_ns": 1791325736722492820,
+    "mtime_ns": 1791400309777593559,
     "pages": 26,
     "sha256": "195ccaae8617ea5d18a532aa4913a1ba2ca29e95a791f686808f01a9e6242089",
     "invalidated": false
   },
   "sidecar": {
     "tex": {
-      "stamp": "3ab2458f70aacaab07ea0113730b699ff7dde8acd00b484a03fbc639e75033ea",
+      "stamp": "156a0dd636398c32db97d58cbef540c24bd72486f90b6f3347b3c3462ac11ad7",
       "sha256": "b3a7f55ffb8918e8dacc6a5b4222a155d9365acc68a3bbdf021ee8fee18eabb0"
     }
   },
@@ -63,13 +63,13 @@
       "tokens": null
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-06T23:54:45.739640Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:51.262897Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.218,
+      "seconds": 0.457,
       "pages": null,
-      "chars": 71616,
-      "sha256": "4114cc13107b37f4bfc12c78574ef4cca40a2891cc492f4a3efcb9ef146ee899",
+      "chars": 71706,
+      "sha256": "df1f8c19c5fb7d59d01796784cd1304aef63d86535d7b4152cb41e78384d7639",
       "notes": null,
       "similarity": 1.0,
       "tokens": 11968

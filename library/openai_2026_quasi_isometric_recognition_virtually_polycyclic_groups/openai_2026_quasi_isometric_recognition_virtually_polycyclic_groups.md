@@ -12,15 +12,15 @@ A group is *polycyclic* if it has a finite subnormal series with cyclic factors.
 
 A $(K,C)$-*quasi-isometry* $F:X\to Y$, with $K\geq1$ and $C\geq0$, satisfies $$K^{-1}d_X(x,x')-C\leq d_Y(F(x),F(x'))\leq Kd_X(x,x')+C$$ for all $x,x'\in X$, and every point of $Y$ is within distance $C$ of $F(X)$. Different finite generating sets give quasi-isometric word metrics.
 
-**Theorem 1**. *Let $P$ be a finitely generated virtually polycyclic group, and let $H$ be any finitely generated group. If $H$ and $P$ are quasi-isometric, then $H$ is virtually polycyclic.*
+**Theorem 1.1**. *Let $P$ be a finitely generated virtually polycyclic group, and let $H$ be any finitely generated group. If $H$ and $P$ are quasi-isometric, then $H$ is virtually polycyclic.*
 
-The group $H$ in Theorem 1 is subject to no algebraic hypothesis beyond finite generation.
+The group $H$ in Theorem 1.1 is subject to no algebraic hypothesis beyond finite generation.
 
 The virtual lattice characterization of polycyclic groups gives the following equivalent formulation. A lattice is a discrete subgroup of finite covolume; it is uniform if the quotient is compact.
 
-**Corollary 2**. *If a finitely generated group $H$ is quasi-isometric to a lattice in a connected simply connected solvable Lie group, then a finite-index subgroup of $H$ is a uniform lattice in some connected simply connected solvable Lie group.*
+**Corollary 1.2**. *If a finitely generated group $H$ is quasi-isometric to a lattice in a connected simply connected solvable Lie group, then a finite-index subgroup of $H$ is a uniform lattice in some connected simply connected solvable Lie group.*
 
-The ambient Lie group in this conclusion may change. The precise lattice statements and finite-index reductions are given in the proof of Corollary 2.
+The ambient Lie group in this conclusion may change. The precise lattice statements and finite-index reductions are given in the proof of Corollary 1.2.
 
 ### The recognition problem
 
@@ -32,28 +32,28 @@ For several of these models, height control induces actions on boundaries, where
 
 Grayevsky and Pallier obtain rigidity of $\mathrm{Sol}_5$ and its lattices (Grayevsky and Pallier 2025, Theorem C). A different strengthening of the geometric hypothesis is commability: two locally compact groups are commable if they are joined by a finite zigzag of continuous proper homomorphisms with cocompact image (Cornulier and Harpe 2016, Remark 4.C.13). Le Boudec proves virtual-polycyclic recognition under this hypothesis (Le Boudec 2025, Theorem 7 and Corollary 3.7).
 
-Theorem 1 resolves recognition for the full class of virtually polycyclic groups. We establish uniform height control for the general solvable Lie models described below. Combined with amenability, this control yields elementary amenability of the comparison group; finiteness and duality then yield virtual polycyclicity.
+Theorem 1.1 resolves recognition for the full class of virtually polycyclic groups. We establish uniform height control for the general solvable Lie models described below. Combined with amenability, this control yields elementary amenability of the comparison group; finiteness and duality then yield virtual polycyclicity.
 
 ### Uniform bounded height
 
 We use connected simply connected *real-triangulable* Lie groups: the adjoint representation of their Lie algebra admits a simultaneously upper triangular form over $\mathbb R$. Fix a left invariant Riemannian metric on each such group. A group is *unimodular* if its left Haar measure is also right invariant. The relevant quotient has a canonical definition.
 
-**Definition 3**. Let $\mathfrak g$ be the Lie algebra of a real-triangulable group $G$. Denote the diagonal characters of a simultaneous real triangular form of $\mathop{\mathrm{ad}}$ by $\chi_1,\ldots,\chi_s$, including repetitions and zero characters. Put $$\mathfrak k=\bigcap_{j=1}^s\ker\chi_j,
+**Definition 1.3**. Let $\mathfrak g$ be the Lie algebra of a real-triangulable group $G$. Denote the diagonal characters of a simultaneous real triangular form of $\mathop{\mathrm{ad}}$ by $\chi_1,\ldots,\chi_s$, including repetitions and zero characters. Put $$\mathfrak k=\bigcap_{j=1}^s\ker\chi_j,
  \qquad W=\mathfrak g/\mathfrak k.$$ The *exponential height map* is the homomorphism $\pi:G\to(W,+)$ whose differential is the quotient map.
 
 For the zero-dimensional algebra, the empty intersection is $\mathfrak g$. The characters vanish on $[\mathfrak g,\mathfrak g]$, so the quotient is abelian. Their multiset is intrinsic to the adjoint representation; hence $\mathfrak k$ is independent of the triangular basis. Simple connectedness gives the homomorphism $\pi$. Fix any norm on $W$.
 
-**Theorem 4** (Uniform bounded height). *Let $G$ be a connected simply connected real-triangulable unimodular Lie group, with a fixed left invariant Riemannian metric, exponential height map $\pi:G\to W$, and a fixed norm on $W$. There is a finite subgroup $\mathcal A_G\leq\mathop{\mathrm{GL}}(W)$ such that, for every $K\geq1$ and $C\geq0$, there is a constant $B=B(G,K,C)$ with the following property. Every $(K,C)$ self quasi-isometry $F$ of $G$ has an $A_F\in\mathcal A_G$ satisfying $$\begin{equation}
+**Theorem 1.4** (Uniform bounded height). *Let $G$ be a connected simply connected real-triangulable unimodular Lie group, with a fixed left invariant Riemannian metric, exponential height map $\pi:G\to W$, and a fixed norm on $W$. There is a finite subgroup $\mathcal A_G\leq\mathop{\mathrm{GL}}(W)$ such that, for every $K\geq1$ and $C\geq0$, there is a constant $B=B(G,K,C)$ with the following property. Every $(K,C)$ self quasi-isometry $F$ of $G$ has an $A_F\in\mathcal A_G$ satisfying $$\begin{equation}
 \label{eq:height-main}
  \bigl\|\pi F(g)-\pi F(1)-A_F\pi(g)\bigr\|\leq B
  \qquad(g\in G).
 \end{equation}$$*
 
-The finite group $\mathcal A_G$ will be constructed from the exponential rates of bracket-generated volume in Lemma 9. It depends on $G$, whereas the error bound depends additionally on the quasi-isometry constants. When $W=0$, the height statement is vacuous and $G$ is nilpotent; this case is treated separately in recognition.
+The finite group $\mathcal A_G$ will be constructed from the exponential rates of bracket-generated volume in Lemma 3.2. It depends on $G$, whereas the error bound depends additionally on the quasi-isometry constants. When $W=0$, the height statement is vacuous and $G$ is nilpotent; this case is treated separately in recognition.
 
 ### How height gives recognition
 
-We first explain how Theorem 4 implies recognition; the complete deduction appears in Section 11. A virtually polycyclic group is quasi-isometric to a connected simply connected real-triangulable unimodular Lie model $G$. Transporting the left translation action of $H$ across a quasi-isometry gives maps of $G$ with uniform quasi-isometry bounds that respect multiplication up to a uniformly bounded error. This is a *uniform quasi-action*. Equation (eq:height-main) assigns a linear part in the finite group $\mathcal A_G$ to each element of $H$. After passing to a finite-index subgroup $H_0$, all linear parts are the identity. The group $H$ inherits amenability from its virtually polycyclic comparison group by quasi-isometry. Amenability then corrects the bounded defect in the height translations to a homomorphism $\tau:H_0\to W$.
+We first explain how Theorem 1.4 implies recognition; the complete deduction appears in Section 11. A virtually polycyclic group is quasi-isometric to a connected simply connected real-triangulable unimodular Lie model $G$. Transporting the left translation action of $H$ across a quasi-isometry gives maps of $G$ with uniform quasi-isometry bounds that respect multiplication up to a uniformly bounded error. This is a *uniform quasi-action*. Equation (eq:height-main) assigns a linear part in the finite group $\mathcal A_G$ to each element of $H$. After passing to a finite-index subgroup $H_0$, all linear parts are the identity. The group $H$ inherits amenability from its virtually polycyclic comparison group by quasi-isometry. Amenability then corrects the bounded defect in the height translations to a homomorphism $\tau:H_0\to W$.
 
 Every finitely generated subgroup of $\ker\tau$ has polynomial growth: its word paths have bounded height, and the volume of possible endpoints grows polynomially. Gromov’s theorem makes each such subgroup virtually nilpotent. Thus $\ker\tau$, and consequently $H$, is elementary amenable. Finiteness properties and Poincaré duality inherited from the comparison group, together with the structure of elementary amenable groups, then imply that a finite-index subgroup of $H$ is polycyclic. The bounded error is essential: a sublinear height bound alone would not give the bounded-height word paths used to prove polynomial growth in the kernel.
 
@@ -71,13 +71,13 @@ Second we pass from invariant measures to arbitrary maps. We sample large $D$-ch
 
 Finally we improve this error to a bounded one. Contracting rays define maps between nilpotent quotient boundaries. The Haar volumes of their images record height; averaging translated sets then bounds its error. Boundary conjugation theorems, such as those in (Dymarz 2010; Dymarz et al. 2025), produce rigid actions from height control. Here, starting from the uniform sublinear estimate, the boundary maps bound the remaining height error through their image measures. The recognition argument can then use the bounded-height kernel and the finiteness and duality theorems.
 
-The progression from weak height control to bounded error, followed by an application to a transported group action, already occurs in (Eskin et al. 2012, secs. 6.1–6.2 and Theorem 7.3). The present proof establishes the estimate for the full class in Theorem 4. Its volume calculations retain both the bracket directions in $N$ and the multiplicity of the surjection $N\rtimes D\to G$, so no complementary height subgroup is required.
+The progression from weak height control to bounded error, followed by an application to a transported group action, already occurs in (Eskin et al. 2012, secs. 6.1–6.2 and Theorem 7.3). The present proof establishes the estimate for the full class in Theorem 1.4. Its volume calculations retain both the bracket directions in $N$ and the multiplicity of the surjection $N\rtimes D\to G$, so no complementary height subgroup is required.
 
 Sections 2–4 develop the Lie coordinates, volume estimates, and restricted-product lemma. Section 5 identifies stationary slopes. The profile and neighboring-chart arguments lead to the uniform sublinear estimate in Section 9; Section 10 proves bounded height. Section 11 completes the group-theoretic deduction.
 
 ## Cartan models and the canonical height
 
-Throughout this section, $G$ is a connected, simply connected, real-triangulable, unimodular Lie group, with Lie algebra $\mathfrak g$. We fix left invariant Riemannian metrics on every group under consideration. The notation $|x|_J$ denotes distance from the identity in the intrinsic metric of $J$. We construct nilpotent groups $N,D$ whose multiplication maps onto $G$, identify their height coordinates with the canonical quotient of Definition 3, and establish the polynomial coordinate estimates needed to retain the nonsemisimple parts of the adjoint action.
+Throughout this section, $G$ is a connected, simply connected, real-triangulable, unimodular Lie group, with Lie algebra $\mathfrak g$. We fix left invariant Riemannian metrics on every group under consideration. The notation $|x|_J$ denotes distance from the identity in the intrinsic metric of $J$. We construct nilpotent groups $N,D$ whose multiplication maps onto $G$, identify their height coordinates with the canonical quotient of Definition 1.3, and establish the polynomial coordinate estimates needed to retain the nonsemisimple parts of the adjoint action.
 
 The fixed metrics are complete. Indeed, choose a relatively compact identity neighborhood containing a metric ball of positive radius. A Cauchy sequence eventually lies in one left translate of that ball, hence in a compact set; a convergent subsequence then forces the whole sequence to converge. By the Hopf–Rinow theorem, closed bounded sets are compact and any two points can be joined by a minimizing geodesic.
 
@@ -88,7 +88,7 @@ A Cartan subalgebra of a solvable Lie algebra is a nilpotent, self-normalizing s
    (\mathop{\mathrm{ad}}(v)-\gamma(v)\mathop{\mathrm{id}})^{\dim\mathfrak g}u=0
    \text{ for every }v\in\mathfrak d\}.$$ Only characters with a nonzero space are called weights. The exponent in this definition can be replaced by any sufficiently large fixed integer. In particular, this definition allows a nilpotent part on each weight space and does not require $\mathfrak d$ to be abelian.
 
-**Lemma 5** (Cartan model). *There is a real generalized weight decomposition $$\begin{equation}
+**Lemma 2.1** (Cartan model). *There is a real generalized weight decomposition $$\begin{equation}
 \label{eq:cartan-weight-decomposition}
  \mathfrak g=\bigoplus_\gamma\mathfrak g_\gamma,
  \qquad \mathfrak g_0=\mathfrak d,
@@ -135,7 +135,7 @@ Write $\mathfrak d^1=\mathfrak d$ and $\mathfrak d^{j+1}=[\mathfrak d,\mathfrak 
 
 These weighted coordinates and graded limits belong to the classical large-scale geometry of nilpotent groups; see (Guivarc’h 1973; Pansu 1983). The maps $\Delta_r$ will let us place growing $D$-charts on the fixed domain $D_\infty$. We give the finite Baker–Campbell–Hausdorff estimates needed here.
 
-**Lemma 6** (Nilpotent coordinates and scaling). *There is a constant $C\ge1$, depending only on $D$, the metric, and the splitting, such that for $d=\exp_D(\sum_jv_j)$, $$\begin{align}
+**Lemma 2.2** (Nilpotent coordinates and scaling). *There is a constant $C\ge1$, depending only on $D$, the metric, and the splitting, such that for $d=\exp_D(\sum_jv_j)$, $$\begin{align}
  \|v_j\|&\le C(1+|d|_D)^j \quad(1\le j\le s),
        \label{eq:d-coordinate-upper}\\
  |d|_D&\le C\left(1+\max_{1\le j\le s}\|v_j\|^{1/j}\right).
@@ -178,7 +178,7 @@ Finally, the differential of the exponential map, after left translation to the 
 
 We now identify the canonical quotient $W$ in terms of the Cartan weights. This also distinguishes the exact scalar action of height from actual conjugation by $D$: the latter may have a unipotent factor, which the preceding coordinate estimate will bound polynomially in intrinsic length. Choose a simultaneous real triangularization of $\mathop{\mathrm{ad}}(\mathfrak g)$, and let $\chi_1,\ldots,\chi_b$ be its diagonal characters, including repetitions and zero characters. Thus $$\mathfrak k=\bigcap_{j=1}^b\ker\chi_j,\qquad W=\mathfrak g/\mathfrak k.$$ These are the adjoint characters, rather than all real homomorphisms on $\mathfrak g$. Their multiset is independent of the triangularization, as the multiset of composition factors of the adjoint representation. Every $\chi_j$ vanishes on $[\mathfrak g,\mathfrak g]$, so the quotient is abelian. Write $\pi_*:\mathfrak g\to W$ for the quotient and $\pi:G\to W$ for its integrated homomorphism. As usual, we also write $\pi$ for induced linear maps when their domain is clear.
 
-**Lemma 7** (Canonical height and volume-preserving actions). *Each generator weight $\alpha_i$ vanishes on $[\mathfrak d,\mathfrak d]+(\mathfrak d\cap\mathfrak n)$, and inclusion of $\mathfrak d$ into $\mathfrak g$ induces an isomorphism $$\begin{equation}
+**Lemma 2.3** (Canonical height and volume-preserving actions). *Each generator weight $\alpha_i$ vanishes on $[\mathfrak d,\mathfrak d]+(\mathfrak d\cap\mathfrak n)$, and inclusion of $\mathfrak d$ into $\mathfrak g$ induces an isomorphism $$\begin{equation}
 \label{eq:canonical-cartan-height}
  W\cong V\Big/\bigcap_{i=1}^\nu\ker\alpha_i,
  \qquad V=\mathfrak d/[\mathfrak d,\mathfrak d].
@@ -201,10 +201,10 @@ We now identify the canonical quotient $W$ in terms of the Cartan weights. This 
  \qquad(z\in D_\infty, r>0).
 \end{equation}$$*
 
-*Proof.* The restrictions of the diagonal characters $\chi_j$ to $\mathfrak d$ are exactly the generalized weights of its action on $\mathfrak g$, with their multiplicities. All $\chi_j$ vanish on $\mathfrak n$ by Lemma 5. In particular every Cartan weight vanishes on $\mathfrak d\cap\mathfrak n$, and, being a character, also on $[\mathfrak d,\mathfrak d]$.
+*Proof.* The restrictions of the diagonal characters $\chi_j$ to $\mathfrak d$ are exactly the generalized weights of its action on $\mathfrak g$, with their multiplicities. All $\chi_j$ vanish on $\mathfrak n$ by Lemma 2.1. In particular every Cartan weight vanishes on $\mathfrak d\cap\mathfrak n$, and, being a character, also on $[\mathfrak d,\mathfrak d]$.
 
 Homogeneous bracket words in the $X_i$ span $\mathfrak n$. Their weights are sums of the $\alpha_i$, whereas every $\alpha_i$ itself occurs. The weights on $\mathfrak d=\mathfrak g_0$ are zero. It follows that $$\mathfrak k\cap\mathfrak d=\bigcap_i\ker\alpha_i
-       \quad\text{as subspaces of }\mathfrak d.$$ Since $\mathfrak n\subseteq\mathfrak k$ and $\mathfrak g=\mathfrak n+\mathfrak d$, inclusion gives $\mathfrak g/\mathfrak k\cong\mathfrak d/(\mathfrak k\cap\mathfrak d)$, and passing through $V$ proves (eq:canonical-cartan-height). It also shows that every weight of $\mathfrak n$ descends to $W$. The statements about the integrated maps follow from simple connectivity. If $\nu=0$, Lemma 5 gives nilpotence and $W=0$. Conversely, if $W=0$, all adjoint characters vanish, so every adjoint operator is strictly triangular and Engel’s theorem makes $G$ nilpotent.
+       \quad\text{as subspaces of }\mathfrak d.$$ Since $\mathfrak n\subseteq\mathfrak k$ and $\mathfrak g=\mathfrak n+\mathfrak d$, inclusion gives $\mathfrak g/\mathfrak k\cong\mathfrak d/(\mathfrak k\cap\mathfrak d)$, and passing through $V$ proves (eq:canonical-cartan-height). It also shows that every weight of $\mathfrak n$ descends to $W$. The statements about the integrated maps follow from simple connectivity. If $\nu=0$, Lemma 2.1 gives nilpotence and $W=0$. Conversely, if $W=0$, all adjoint characters vanish, so every adjoint operator is strictly triangular and Engel’s theorem makes $G$ nilpotent.
 
 For $d=\exp_D(v)$ and $b_\gamma=\dim\mathfrak n_\gamma$, write $$\mathop{\mathrm{ad}}(v)|_{\mathfrak n_\gamma}
     =\gamma(\pi_*v)\mathop{\mathrm{id}}+T_\gamma(v),
@@ -231,7 +231,7 @@ We now count endpoints separated by a fixed positive distance that can be reache
 
 The nilpotent group $N$ need not be abelian, and a bracket of nonzero weight vectors may have weight zero. We therefore retain every bracket direction. The estimates also retain the kernel of $q:N\rtimes D\to G$.
 
-Throughout this section $N\ne\{1\}$. Use the homogeneous generators $X_1,\ldots,X_\nu$ and their nonzero weights $\alpha_1,\ldots,\alpha_\nu$ from Lemma 5. Let $m$ be the nilpotence class of $\mathfrak n$, and let $\mathcal Z$ be the finite list of all nonzero bracket words of lengths at most $m$ in these generators. Repeated or proportional vectors are allowed as different entries of the list. Each word $Z$ has weight $\gamma_Z$, the sum of its letter weights with multiplicity. The list spans $\mathfrak n$.
+Throughout this section $N\ne\{1\}$. Use the homogeneous generators $X_1,\ldots,X_\nu$ and their nonzero weights $\alpha_1,\ldots,\alpha_\nu$ from Lemma 2.1. Let $m$ be the nilpotence class of $\mathfrak n$, and let $\mathcal Z$ be the finite list of all nonzero bracket words of lengths at most $m$ in these generators. Repeated or proportional vectors are allowed as different entries of the list. Each word $Z$ has weight $\gamma_Z$, the sum of its letter weights with multiplicity. The list spans $\mathfrak n$.
 
 ### Support exponents and normalized boxes
 
@@ -250,7 +250,7 @@ For a nonempty compact set $E\subset W$, define $$\begin{equation}
 
 The next lemma controls the dependence on the maximizing basis choice. A coordinate bound always refers to the displayed scaled basis, rather than to an unscaled Euclidean ball.
 
-**Lemma 8** (Box calculus). *There are constants depending only on the fixed Lie model with the following properties, uniformly for $r\ge0$ and nonempty compact $E$.*
+**Lemma 3.1** (Box calculus). *There are constants depending only on the fixed Lie model with the following properties, uniformly for $r\ge0$ and nonempty compact $E$.*
 
 1.  *The unit cube in a maximizing scaled basis and the Minkowski sum of the intervals $[-e^{rh_Z(E)}Z,e^{rh_Z(E)}Z]$, $Z\in\mathcal Z$, contain constant multiples of one another. Different maximizing bases therefore give boxes comparable by fixed changes of $L$.*
 
@@ -278,9 +278,9 @@ The bracket of two basis words is either zero or a word of the list, with expone
 
 Haar measure of a simply connected nilpotent group in exponential coordinates is a fixed multiple of Lebesgue measure. Indeed the Jacobian factor of the exponential map is $\det((1-e^{-\mathop{\mathrm{ad}}v})/\mathop{\mathrm{ad}}v)=1$, interpreted by its finite power series, since $\mathop{\mathrm{ad}}v$ is nilpotent. The determinant of the scaled basis is its unscaled determinant times $e^{rP(E)}$. The finitely many unscaled determinants are bounded above and away from zero. This proves (eq:box-volume).
 
-For an exact weight dilation, $h_Z(E+w)=h_Z(E)+\gamma_Z(w)$. Every basis has total weight zero: it is a weight-homogeneous basis of $\mathfrak n$, and the total weight is the trace character, which vanishes by Lemma 7. Hence maximizing bases remain maximizing after a translation of $E$, and the claimed shift follows.
+For an exact weight dilation, $h_Z(E+w)=h_Z(E)+\gamma_Z(w)$. Every basis has total weight zero: it is a weight-homogeneous basis of $\mathfrak n$, and the total weight is the trace character, which vanishes by Lemma 2.3. Hence maximizing bases remain maximizing after a translation of $E$, and the claimed shift follows.
 
-For conjugation, first remove the scalar action on each weight space. Lemma 7 bounds the remaining operator and its inverse polynomially in $1+|d|_D$. Words of weight $\alpha_i$ span the weight space containing $X_i$, and each such word satisfies $$\begin{equation}
+For conjugation, first remove the scalar action on each weight space. Lemma 2.3 bounds the remaining operator and its inverse polynomially in $1+|d|_D$. Words of weight $\alpha_i$ span the weight space containing $X_i$, and each such word satisfies $$\begin{equation}
 \label{eq:weight-width-domination}
  h_Z(E)=\sum_{X_j\text{ in }Z}\max_E\alpha_j
  \ge\max_E\sum_{X_j\text{ in }Z}\alpha_j=s_i(E).
@@ -288,13 +288,13 @@ For conjugation, first remove the scalar action on each weight space. Lemma 7 b
 
 Fix Euclidean norms on all the finite-dimensional spaces used below. For sequences $r\to\infty$, a containment in $B_r(E,e^{o(r)})$ means that there is one sequence $\eta_r\to0$ for which all the points under consideration lie in $B_r(E,e^{\eta_r r})$. For a finite construction there is one common such envelope for all its elements. This convention makes no assertion uniform over all possible vanishing sequences. The box calculus shows that a fixed or polynomial number of products preserves such a bound. Changes of $E$ by Hausdorff distance $o(1)$ are also absorbed: each $h_Z$ is Lipschitz in that distance, and the all-word description compares the possibly different maximizing bases.
 
-**Lemma 9** (Support symmetries). *The function $P$ is translation invariant, depends only on the convex hull, and is Lipschitz for Hausdorff distance. The function $$p(w)=P([0,w])$$ is a polyhedral norm on $W$. The group $$\begin{equation}
+**Lemma 3.2** (Support symmetries). *The function $P$ is translation invariant, depends only on the convex hull, and is Lipschitz for Hausdorff distance. The function $$p(w)=P([0,w])$$ is a polyhedral norm on $W$. The group $$\begin{equation}
 \label{eq:support-symmetry-group}
  \mathcal A=\{A\in\mathop{\mathrm{GL}}(W):P(AE)=P(E)\text{ for every nonempty
  compact convex }E\subset W\}
 \end{equation}$$ is finite. Its pullback action permutes the oriented rays of the generator weights $\alpha_i$.*
 
-When recording the dependence on the model in Theorem 4, we write $\mathcal A_G=\mathcal A$ for this same group.
+When recording the dependence on the model in Theorem 1.4, we write $\mathcal A_G=\mathcal A$ for this same group.
 
 *Proof.* Every basis from $\mathcal Z$ contains all the letters $X_i$: all longer words vanish in $\mathfrak n/[\mathfrak n,\mathfrak n]$, and the letters project to its specified basis. As observed above, the sum of the word weights of any such basis is zero. Expanding this identity in letters gives $$\begin{equation}
 \label{eq:positive-weight-relation}
@@ -315,7 +315,7 @@ A generator product scheme is a finite list of indices $i_1,\ldots,i_k$, with en
  \prod_{j=1}^k\exp_N(t_je^{rs_{i_j}(E)}X_{i_j}).
 \end{equation}$$ We use its logarithm in the maximizing scaled coordinates. This is a polynomial map. Besides generating a box, later volume arguments need a scheme whose normalized limiting map has full differential rank somewhere. These are separate conclusions of the next lemma.
 
-**Lemma 10** (Uniform product schemes). *For each fixed $L<\infty$ there are integers and constants depending only on $L$ and the Lie model such that every element of $B_r(E,L)$, for every $r\ge0$ and nonempty compact $E$, is the endpoint of a scheme of at most that many factors, with all $|t_j|$ bounded by that constant. Choices may be made Borel measurably in the endpoint.*
+**Lemma 3.3** (Uniform product schemes). *For each fixed $L<\infty$ there are integers and constants depending only on $L$ and the Lie model such that every element of $B_r(E,L)$, for every $r\ge0$ and nonempty compact $E$, is the endpoint of a scheme of at most that many factors, with all $|t_j|$ bounded by that constant. Choices may be made Borel measurably in the endpoint.*
 
 *For any sequence of these normalized coordinate systems there is a subsequence and one fixed generator product scheme whose normalized polynomial maps converge, with bounded degree and coefficients, to a map submersive at an interior point of a fixed parameter cube. The parameter point may be chosen to map to the identity.*
 
@@ -323,7 +323,7 @@ A generator product scheme is a finite list of indices $i_1,\ldots,i_k$, with en
 
 *Proof.* We construct a submersive scheme for each limiting normalized group. Its persistence under nearby group laws will then give uniform generation by compactness.
 
-Pass first to a subsequence with the same maximizing basis. The normalized structure constants are bounded by Lemma 8, so a further subsequence converges. The Jacobi identity and the nilpotence-class bound pass to the limit, and its group law is the limiting BCH polynomial. Every letter is a basis vector. More generally, the bracket word giving a basis vector satisfies the exact identity $$Z(e^{rs_1(E)}X_1,\ldots,e^{rs_\nu(E)}X_\nu)=e^{rh_Z(E)}Z.$$ Thus its normalized value is the same coordinate vector throughout the sequence and in its limit. The limiting letters therefore still bracket-generate the whole limiting algebra.
+Pass first to a subsequence with the same maximizing basis. The normalized structure constants are bounded by Lemma 3.1, so a further subsequence converges. The Jacobi identity and the nilpotence-class bound pass to the limit, and its group law is the limiting BCH polynomial. Every letter is a basis vector. More generally, the bracket word giving a basis vector satisfies the exact identity $$Z(e^{rs_1(E)}X_1,\ldots,e^{rs_\nu(E)}X_\nu)=e^{rh_Z(E)}Z.$$ Thus its normalized value is the same coordinate vector throughout the sequence and in its limit. The limiting letters therefore still bracket-generate the whole limiting algebra.
 
 Here is a finite endpoint scheme with full rank in this limiting group. Let $H$ be the subgroup generated by its letter one-parameter subgroups, and consider $$U=\mathop{\mathrm{span}}\{\mathop{\mathrm{Ad}}_hX_i:h\in H,\ 1\le i\le\nu\}.$$ This space contains the letters and is invariant under $\mathop{\mathrm{Ad}}_{\exp(tX_i)}$. Differentiating proves its invariance under $\mathop{\mathrm{ad}}X_i$, so it contains all brackets and is the entire algebra. Choose $d_N$ vectors $\mathop{\mathrm{Ad}}_{h_j}X_{i_j}$ forming a basis, with each $h_j$ a finite product of generator exponentials. The map $$\begin{equation}
 \label{eq:submersive-conjugate-scheme}
@@ -344,15 +344,15 @@ The measurable choices in this lemma do not imply any assertion about the volume
 
 At a supporting height, an exponentially large generator displacement can be made by a short path in $G$. The next two lemmas quantify this observation and assemble such switches into paths through prescribed height sets.
 
-**Lemma 11** (Logarithmic distortion). *There is a constant $C$ such that $$|n|_G\le C\log(2+\|\log_Nn\|)\qquad(n\in N).$$ For fixed constants controlling $|d|_D/r$ and the amplitude factor, if $|d|_D=O(r)$, $|t|\le e^{rs_i(E)+o(r)}$, and $\alpha_i(\pi d)=rs_i(E)+o(r)$, then the distance between $xnd$ and $xn\exp(tX_i)d$ is $o(r)$, uniformly in $x,n$. With bounded amplitude factor and exact equality of heights, this distance is $O(\log(2+r))$.*
+**Lemma 3.4** (Logarithmic distortion). *There is a constant $C$ such that $$|n|_G\le C\log(2+\|\log_Nn\|)\qquad(n\in N).$$ For fixed constants controlling $|d|_D/r$ and the amplitude factor, if $|d|_D=O(r)$, $|t|\le e^{rs_i(E)+o(r)}$, and $\alpha_i(\pi d)=rs_i(E)+o(r)$, then the distance between $xnd$ and $xn\exp(tX_i)d$ is $o(r)$, uniformly in $x,n$. With bounded amplitude factor and exact equality of heights, this distance is $O(\log(2+r))$.*
 
-*Proof.* If $\|\log_Nn\|\le e^r$, choose a fixed large centered ball $E$ whose every word exponent is at least one. The finiteness of the unscaled bases gives $n\in B_r(E,L_0)$ for a fixed $L_0$. Lemma 10 writes it as a bounded product of letter factors with amplitudes at most $Me^{rs_i(E)}$. Choose $v_i\in\mathfrak d$ with $\alpha_i(\pi v_i)=1$. Conjugating a letter factor back by $d_i=\exp_D((rs_i(E)+b\log(2+r))v_i)$ removes its exponential amplitude. For a sufficiently large fixed $b$, the extra logarithmic term also dominates the polynomial unipotent factor from Lemma 7. The conjugated-back log vector is bounded, while $|d_i|_G=O(r+1)$. The resulting outward, bounded, and return moves prove the first estimate, also for bounded $n$.
+*Proof.* If $\|\log_Nn\|\le e^r$, choose a fixed large centered ball $E$ whose every word exponent is at least one. The finiteness of the unscaled bases gives $n\in B_r(E,L_0)$ for a fixed $L_0$. Lemma 3.3 writes it as a bounded product of letter factors with amplitudes at most $Me^{rs_i(E)}$. Choose $v_i\in\mathfrak d$ with $\alpha_i(\pi v_i)=1$. Conjugating a letter factor back by $d_i=\exp_D((rs_i(E)+b\log(2+r))v_i)$ removes its exponential amplitude. For a sufficiently large fixed $b$, the extra logarithmic term also dominates the polynomial unipotent factor from Lemma 2.3. The conjugated-back log vector is bounded, while $|d_i|_G=O(r+1)$. The resulting outward, bounded, and return moves prove the first estimate, also for bounded $n$.
 
 By left invariance the distance for a switch is the length of $\mathop{\mathrm{Ad}}_{d^{-1}}\exp(tX_i)$. Its logarithm has norm at most $$C(1+r)^b|t|e^{-\alpha_i(\pi d)}.$$ The first estimate makes this $o(r)$ in the stated regime and $O(\log(2+r))$ in the exact regime. ◻
 
 Write $a_D:D\to V=\mathfrak d/[\mathfrak d,\mathfrak d]$ for abelianization, so that $\pi|_D$ factors through $a_D$.
 
-**Lemma 12** (Paths visiting support positions). *Fix a compact convex $E_V\subset V$, a point $v_0\in E_V$, a constant $L$, and pivots $d_0\in D$ satisfying $a_D(d_0)=rv_0$ and $|d_0|_D\le C_0r$, where $r\ge1$. Every $u\in B_r(\pi E_V,L)$ can be reached from $d_0$ at endpoint $ud_0$ by a path with the following properties:*
+**Lemma 3.5** (Paths visiting support positions). *Fix a compact convex $E_V\subset V$, a point $v_0\in E_V$, a constant $L$, and pivots $d_0\in D$ satisfying $a_D(d_0)=rv_0$ and $|d_0|_D\le C_0r$, where $r\ge1$. Every $u\in B_r(\pi E_V,L)$ can be reached from $d_0$ at endpoint $ud_0$ by a path with the following properties:*
 
 1.  *it uses a bounded number of $D$-legs and generator switches, has length at most $Cr$, and all its $D$-positions have intrinsic length at most $Cr$;*
 
@@ -362,11 +362,11 @@ Write $a_D:D\to V=\mathfrak d/[\mathfrak d,\mathfrak d]$ for abelianization, so 
 
 *Choices may be made measurably in $u$. The analogous statements with switch length $o(r)$ hold for a subexponential box radius. In particular, for a fixed compact convex $E\subset W$ and any pivot of intrinsic length at most $C_0r$ with $\pi d_0\in rE$, the same construction reaches $ud_0$, $u\in B_r(E,L)$, with absolute heights in $rE+O(\log(2+r))$ and total length $O(r)$. The constants in this specialization are independent of the pivot’s other abelianized coordinates. One may also use a prescribed $D$-curve of length $O(r)$ and intrinsic positions $O(r)$ whose height image attains all the required supports, by visiting and reversing portions of that curve.*
 
-*Proof.* Choose, for each letter, a support point $v_i\in E_V$ for $\alpha_i\circ\pi$. Fix a linear section $V\to\mathfrak d$. From the pivot visit $d_i=d_0\exp_D(r\widetilde{v_i-v_0})$, along the corresponding one-parameter segment. Its abelianization traces the segment $r[v_0,v_i]\subset rE_V$, and its length is $O(r)$. Decompose $u$ using Lemma 10. To apply its next letter factor, move along this leg on the current $D$-chart, switch at $d_i$, and reverse the leg on the new sheet. The support equality and Lemma 11 give the claimed switch cost. After the final return the endpoint is $ud_0$.
+*Proof.* Choose, for each letter, a support point $v_i\in E_V$ for $\alpha_i\circ\pi$. Fix a linear section $V\to\mathfrak d$. From the pivot visit $d_i=d_0\exp_D(r\widetilde{v_i-v_0})$, along the corresponding one-parameter segment. Its abelianization traces the segment $r[v_0,v_i]\subset rE_V$, and its length is $O(r)$. Decompose $u$ using Lemma 3.3. To apply its next letter factor, move along this leg on the current $D$-chart, switch at $d_i$, and reverse the leg on the new sheet. The support equality and Lemma 3.4 give the claimed switch cost. After the final return the endpoint is $ud_0$.
 
 Every continuous homomorphism $l$ kills $N$, since its differential kills $\mathfrak n\subset[\mathfrak g,\mathfrak g]$, and factors on $D$ through $V$. It therefore has the specified values on the legs. It is Lipschitz for the fixed metrics, so each short switch changes its values by at most its Lipschitz constant times the switch length. This proves the third assertion.
 
-Measurable generator choices are supplied by Lemma 10. Short connecting paths may also be chosen measurably. The Riemannian exponential map on a closed tangent ball of the asserted length radius is continuous from a compact space and covers the relevant metric ball. Such a map has a Borel section: use nested finite closed covers of successively smaller diameters and choose the first subpiece whose image contains the endpoint; all these image sets are compact, and the nested choices have one limiting point. The corresponding geodesics give the required choices. The same argument gives the subexponential version.
+Measurable generator choices are supplied by Lemma 3.3. Short connecting paths may also be chosen measurably. The Riemannian exponential map on a closed tangent ball of the asserted length radius is continuous from a compact space and covers the relevant metric ball. Such a map has a Borel section: use nested finite closed covers of successively smaller diameters and choose the first subpiece whose image contains the endpoint; all these image sets are compact, and the nested choices have one limiting point. The corresponding geodesics give the required choices. The same argument gives the subexponential version.
 
 For the specialization to $W$, choose an affine section of $\pi:V\to W$ through $a_D(d_0)/r$ over $\pi d_0/r$, with one fixed linear part, and apply the construction to the image of $E$. All leg displacements depend only on differences in that affine section. Their bounds therefore do not depend on its translating kernel component; the bound on $|d_0|_D/r$ controls the positions. For a prescribed curve, replace the displayed legs by its portions between the pivot and a support position, and reverse each portion after the switch. All estimates remain the same. ◻
 
@@ -374,7 +374,7 @@ For the specialization to $W$, choose an affine section of $\pi:V\to W$ through 
 
 The upper and lower counting arguments have different sources. For upper bounds we separate chosen lifts in $N\rtimes D$. For lower bounds we remain on a fixed-$D$-position slice $Nd$, where the parameterization by $N$ is injective. This distinction avoids imposing a splitting hypothesis on $G$.
 
-**Lemma 13** (Path packing). *Fix $C_0>0$ and a separation distance $a>0$. There are constants $C,b$ such that the following holds for $r\ge1$. Let $E\subset W$ be compact and contain zero. The endpoints of paths starting at one point $x$, of length at most $C_0r$, and satisfying $$\pi(x^{-1}\gamma(t))\in rE
+**Lemma 3.6** (Path packing). *Fix $C_0>0$ and a separation distance $a>0$. There are constants $C,b$ such that the following holds for $r\ge1$. Let $E\subset W$ be compact and contain zero. The endpoints of paths starting at one point $x$, of length at most $C_0r$, and satisfying $$\pi(x^{-1}\gamma(t))\in rE
  \quad\hbox{at every point of each path}$$ have $a$-separated subsets of cardinality at most $$\begin{equation}
 \label{eq:finite-path-packing}
  C(1+r)^b e^{rP(E)}.
@@ -382,43 +382,43 @@ The upper and lower counting arguments have different sources. For upper bounds 
 
 *In particular, along a sequence with relative path heights in $r(E+o(1))$ and length $O(r)$, the upper separated count is $e^{rP(E)+o(r)}$, and the lifts have $u\in B_r(E,e^{o(r)})$, $|d|_D=O(r)$. Without a height restriction, a path of length $t$ has a relative lift with $|d|_D\le C(1+t)$ and $\|\log_Nu\|\le e^{C(1+t)}$.*
 
-*Proof.* Translate the starting point to the identity and subdivide the path into at most $C(1+r)$ increments of bounded length. Lemma 5 supplies bounded lifts $(v_j,e_j)$ of these increments. Their accumulated product has coordinates $$d_j=e_1\cdots e_j,
+*Proof.* Translate the starting point to the identity and subdivide the path into at most $C(1+r)$ increments of bounded length. Lemma 2.1 supplies bounded lifts $(v_j,e_j)$ of these increments. Their accumulated product has coordinates $$d_j=e_1\cdots e_j,
  \qquad
  u_j=\prod_{k=1}^j\mathop{\mathrm{Ad}}_{d_{k-1}}v_k.$$ Thus $|d_j|_D\le C(1+r)$, and $\pi d_j$ is the actual height of the corresponding path vertex.
 
-Expand $\log_Nv_k$ in the fixed weight spaces. The polynomial residual action gives, in a weight $\gamma$, coefficients bounded by $C(1+r)^b e^{\gamma(\pi d_{k-1})}$. Words of that weight span its space, and $\max_E\gamma\le h_Z(E)$ for every such word $Z$. Consequently each conjugated increment has normalized coordinates bounded polynomially in $r$. The product estimate in Lemma 8 gives the asserted bound for $u_j$.
+Expand $\log_Nv_k$ in the fixed weight spaces. The polynomial residual action gives, in a weight $\gamma$, coefficients bounded by $C(1+r)^b e^{\gamma(\pi d_{k-1})}$. Words of that weight span its space, and $\max_E\gamma\le h_Z(E)$ for every such word $Z$. Consequently each conjugated increment has normalized coordinates bounded polynomially in $r$. The product estimate in Lemma 3.1 gives the asserted bound for $u_j$.
 
 Bounded right thickening replaces $(u,d)$ by $(u\mathop{\mathrm{Ad}}_dv,de)$ with $(v,e)$ bounded. The same estimate at the terminal height controls this extra factor and proves the thickening assertion.
 
-Equip $N\rtimes D$ with a fixed left invariant Riemannian metric. The homomorphism $q$ is globally Lipschitz: its derivative bound at the identity is transported everywhere by left translations. Therefore $a$-separated projected endpoints have separated chosen lifts, with separation bounded below by a fixed positive number. Small fixed-radius balls around those lifts are disjoint. The thickening assertion places all of them in $$B_r(E,C(1+r)^b)\times B_D(Cr+C).$$ Product Haar is valid by Lemma 7; the first factor has volume at most a polynomial times $e^{rP(E)}$, and the second has polynomial volume by Lemma 6. Every small lifted ball has the same positive Haar volume. This proves (eq:finite-path-packing). Injectivity of $q$ is not used.
+Equip $N\rtimes D$ with a fixed left invariant Riemannian metric. The homomorphism $q$ is globally Lipschitz: its derivative bound at the identity is transported everywhere by left translations. Therefore $a$-separated projected endpoints have separated chosen lifts, with separation bounded below by a fixed positive number. Small fixed-radius balls around those lifts are disjoint. The thickening assertion places all of them in $$B_r(E,C(1+r)^b)\times B_D(Cr+C).$$ Product Haar is valid by Lemma 2.3; the first factor has volume at most a polynomial times $e^{rP(E)}$, and the second has polynomial volume by Lemma 2.2. Every small lifted ball has the same positive Haar volume. This proves (eq:finite-path-packing). Injectivity of $q$ is not used.
 
 For the sequential statement, enlarge $E$ by a vanishing-radius ball so it contains the actual relative path heights divided by $r$ and zero. The support functional changes by $o(1)$, and the box exponents by $o(1)$. Polynomial factors are subexponential. For an unrestricted path of length $t$, its intermediate heights are $O(1+t)$ because $\pi$ is Lipschitz. The same lifted-increment argument now bounds each coordinate by $e^{O(1+t)}$, and its polynomially many BCH terms preserve this bound. ◻
 
-**Lemma 14** (Polynomial packing at bounded height). *Fix $M,C_0,a>0$. There are $C,b$ such that, for every $t\ge0$, the endpoints of paths starting at one point $x$, of length at most $C_0t$, whose every relative height has norm at most $M$, have $a$-separated subsets of cardinality at most $C(1+t)^b$. The constants depend only on the displayed data and the fixed Lie model. This lemma also holds when $N=1$.*
+**Lemma 3.7** (Polynomial packing at bounded height). *Fix $M,C_0,a>0$. There are $C,b$ such that, for every $t\ge0$, the endpoints of paths starting at one point $x$, of length at most $C_0t$, whose every relative height has norm at most $M$, have $a$-separated subsets of cardinality at most $C(1+t)^b$. The constants depend only on the displayed data and the fixed Lie model. This lemma also holds when $N=1$.*
 
-*Proof.* If $N=1$, then $G=D$ is nilpotent. The endpoints lie in the radius-$C_0t$ ball, and disjoint fixed-radius balls about separated points, together with Lemma 6, give the polynomial bound directly. Suppose now that $N\ne1$. Repeat the bounded-increment lifting in the preceding proof. Every accumulated $D$-coordinate has intrinsic length $O(1+t)$ and height norm at most $M$. On each of the finitely many weight spaces the character factor is bounded by a constant depending on $M$, while the residual action is polynomial in $1+t$. Hence every conjugated $N$-increment has polynomial log norm. There are $O(1+t)$ increments; the fixed-degree nilpotent product formula bounds the log norm of their product by $C(1+t)^b$. The same bounds survive fixed bounded right thickening. The allowed $N$ log-coordinate region and the intrinsic $D$-ball both have polynomial Haar volume. Disjoint small balls around lifts of separated endpoints give the result exactly as before. In particular this is a finite polynomial bound; it does not follow by interpreting a subexponential error as polynomial. ◻
+*Proof.* If $N=1$, then $G=D$ is nilpotent. The endpoints lie in the radius-$C_0t$ ball, and disjoint fixed-radius balls about separated points, together with Lemma 2.2, give the polynomial bound directly. Suppose now that $N\ne1$. Repeat the bounded-increment lifting in the preceding proof. Every accumulated $D$-coordinate has intrinsic length $O(1+t)$ and height norm at most $M$. On each of the finitely many weight spaces the character factor is bounded by a constant depending on $M$, while the residual action is polynomial in $1+t$. Hence every conjugated $N$-increment has polynomial log norm. There are $O(1+t)$ increments; the fixed-degree nilpotent product formula bounds the log norm of their product by $C(1+t)^b$. The same bounds survive fixed bounded right thickening. The allowed $N$ log-coordinate region and the intrinsic $D$-ball both have polynomial Haar volume. Disjoint small balls around lifts of separated endpoints give the result exactly as before. In particular this is a finite polynomial bound; it does not follow by interpreting a subexponential error as polynomial. ◻
 
-**Lemma 15** (Packing at a fixed $D$-position). *For every $a>0$ there is $C_a<\infty$ such that, for every $d\in D$, $x\in G$, and bounded measurable $S\subset N$, the set $\{xnd:n\in S\}$ contains an $a$-separated subset with cardinality at least $\mathop{\mathrm{vol}}_N(S)/C_a$. The constant is independent of $x,d,S$. For a fixed finite number of such slices the corresponding assertion holds for product Haar measure and the product maximum metric.*
+**Lemma 3.8** (Packing at a fixed $D$-position). *For every $a>0$ there is $C_a<\infty$ such that, for every $d\in D$, $x\in G$, and bounded measurable $S\subset N$, the set $\{xnd:n\in S\}$ contains an $a$-separated subset with cardinality at least $\mathop{\mathrm{vol}}_N(S)/C_a$. The constant is independent of $x,d,S$. For a fixed finite number of such slices the corresponding assertion holds for product Haar measure and the product maximum metric.*
 
 *Proof.* Set $K_a=N\cap\overline B_G(1,a)$. This is compact since $N$ is closed and the metric on $G$ is proper. If $nd$ and $n_0d$ have distance at most $a$, then $n_0^{-1}n\in\mathop{\mathrm{Ad}}_dK_a$. Conjugation by $d$ preserves $N$-Haar, so the possible $n$ have measure at most $\mathop{\mathrm{vol}}_N K_a$, independently of $d$. A maximal $a$-separated subset of the bounded slice covers it by radius-$a$ balls. Summing the preceding measure bound gives the assertion, after a harmless increase of $a$ or of $C_a$ at boundary points. Left translation by $x$ is an isometry. In the product maximum metric the covering balls are products, so the same proof multiplies the constants. ◻
 
 The next estimate is needed when the $D$-positions vary. It controls how much $N$-volume can be hidden in one projected ball, including volume arising from $N\cap D$.
 
-**Lemma 16** (Multiplicity of variable lifts). *Fix a radius $R$. There are $C,b,c$ such that, for $T,H\ge0$ and any metric ball $B_G(y,R)$, the set $$\{u\in N:\text{ for some }d\in D, |d|_D\le T,
+**Lemma 3.9** (Multiplicity of variable lifts). *Fix a radius $R$. There are $C,b,c$ such that, for $T,H\ge0$ and any metric ball $B_G(y,R)$, the set $$\{u\in N:\text{ for some }d\in D, |d|_D\le T,
  \ \|\pi d\|\le H,\ q(u,d)\in B_G(y,R)\}$$ has $N$-Haar outer measure at most $C(1+T)^b e^{cH}$. In particular, if $T=O(r)$ and $H=o(r)$, this measure is $e^{o(r)}$, with one common envelope for any family subject to those bounds.*
 
-*Proof.* If the set is nonempty, fix one representative $(u_0,d_0)$. Every other projected point differs from it by an element of a fixed radius-$2R$ ball. Choose a bounded lift $(v,e)$ of that difference, using Lemma 5. In $G$, $$ud=u_0d_0ve=u_0\mathop{\mathrm{Ad}}_{d_0}(v)d_0e.$$ It follows that $$\begin{equation}
+*Proof.* If the set is nonempty, fix one representative $(u_0,d_0)$. Every other projected point differs from it by an element of a fixed radius-$2R$ ball. Choose a bounded lift $(v,e)$ of that difference, using Lemma 2.1. In $G$, $$ud=u_0d_0ve=u_0\mathop{\mathrm{Ad}}_{d_0}(v)d_0e.$$ It follows that $$\begin{equation}
 \label{eq:overlap-multiplicity-formula}
  u_0^{-1}u=\mathop{\mathrm{Ad}}_{d_0}(v)a,
  \qquad a=d_0ed^{-1}\in N\cap D,
  \qquad |a|_D\le2T+O_R(1).
 \end{equation}$$ The first factor has log norm at most $C(1+T)^b e^{cH}$ by the character and unipotent bounds. The second has polynomial log norm by intrinsic nilpotent coordinates in $D$. The logarithm of $a$ in $D$ and in $N$ is the same vector in $\mathfrak d\cap\mathfrak n$, because both are restrictions of the injective exponential map of $G$. The finite BCH formula therefore places $u_0^{-1}u$ in an $N$ log-coordinate ball of radius $C(1+T)^{b'}e^{c'H}$. Its Lebesgue, hence Haar, volume has the stated form after changing the constants. This proves the bound even for outer measure and uses no centrality of the overlap. ◻
 
-We have obtained the required two directions of volume comparison. Bracket-generated endpoints at a common $D$-position yield separated points by Lemma 15; images of paths with controlled heights have bounded separated counts by Lemma 13. When a later construction first gives $N$-volume at varying sublinear-height $D$-positions, Lemma 16 supplies the remaining projection bound.
+We have obtained the required two directions of volume comparison. Bracket-generated endpoints at a common $D$-position yield separated points by Lemma 3.8; images of paths with controlled heights have bounded separated counts by Lemma 3.6. When a later construction first gives $N$-volume at varying sublinear-height $D$-positions, Lemma 3.9 supplies the remaining projection bound.
 
 ## Polynomial images and recurrent switches
 
-The product schemes of Lemma 10 will be restricted by conditions on the intermediate group elements. Such restrictions need not contain an open set, and their images need not be described by independent parameters. We therefore need a volume estimate for the image of an arbitrary measurable parameter set. We first prove that estimate, and then show how to retain enough parameter measure through a fixed finite sequence of switches.
+The product schemes of Lemma 3.3 will be restricted by conditions on the intermediate group elements. Such restrictions need not contain an open set, and their images need not be described by independent parameters. We therefore need a volume estimate for the image of an arbitrary measurable parameter set. We first prove that estimate, and then show how to retain enough parameter measure through a fixed finite sequence of switches.
 
 ### Volume of polynomial images
 
@@ -427,7 +427,7 @@ The scalar sublevel estimate uses a Remez-type argument; see (Ganzburg 2017, The
 For a set $A\subset\mathbb R^b$, write $$|A|_{\mathrm{in}}
    =\sup\{|K|:K\subset A\text{ is compact}\},$$ where $|\cdot|$ denotes Lebesgue measure in the indicated dimension. Thus an inner-volume lower bound does not presuppose measurability of $A$. All logarithms below are natural.
 
-**Lemma 17** (Polynomial image volume). *Fix integers $a\ge b\ge1$ and $D\ge1$. There are constants $C>0$ and $A_1,A_2>0$, depending only on $a,b,D$, with the following property. Let $\Phi:\mathbb R^a\to\mathbb R^b$ be a polynomial map of degree at most $D$, all of whose coefficients have absolute value at most $B\ge0$. Suppose that one $b$-column minor of $D\Phi$ has a coefficient of absolute value at least $c>0$. Put $c_0=\min\{c,1\}$. For every $R\ge1$ and every Lebesgue-measurable $E\subset[-R,R]^a$ of measure $m>0$, $$\begin{equation}
+**Lemma 4.1** (Polynomial image volume). *Fix integers $a\ge b\ge1$ and $D\ge1$. There are constants $C>0$ and $A_1,A_2>0$, depending only on $a,b,D$, with the following property. Let $\Phi:\mathbb R^a\to\mathbb R^b$ be a polynomial map of degree at most $D$, all of whose coefficients have absolute value at most $B\ge0$. Suppose that one $b$-column minor of $D\Phi$ has a coefficient of absolute value at least $c>0$. Put $c_0=\min\{c,1\}$. For every $R\ge1$ and every Lebesgue-measurable $E\subset[-R,R]^a$ of measure $m>0$, $$\begin{equation}
 \label{eq:polynomial-image-quantitative}
  |\Phi(E)|_{\mathrm{in}}
  \ge C c_0^{b+1}(1+B)^{-b^2}
@@ -477,7 +477,7 @@ The passage from a large parameter set to a large image is now available. The ne
 
 For a probability measure $\sigma$ on a group, let $\check\sigma$ be its image under inversion. With the convention used here, a random element of law $\sigma*\check\sigma$ has the form $s_1s_2^{-1}$ for independent $s_1,s_2$ of law $\sigma$.
 
-**Lemma 18** (Backward recurrence). *Let $J$ be a second countable unimodular locally compact group with Haar measure $\mu$. Let $Q\subset J$ be compact with $0<\mu(Q)<\infty$, and let $S\subset Q$ be Borel with $\mu(S)>0$. Fix an integer $h\ge1$ and compactly supported probability measures $\sigma_1,\ldots,\sigma_h$ on $J$. Suppose that numbers $D_j\ge1$ satisfy $$\mu(Q\mathop{\mathrm{supp}}\sigma_j)\le D_j\mu(Q)
+**Lemma 4.2** (Backward recurrence). *Let $J$ be a second countable unimodular locally compact group with Haar measure $\mu$. Let $Q\subset J$ be compact with $0<\mu(Q)<\infty$, and let $S\subset Q$ be Borel with $\mu(S)>0$. Fix an integer $h\ge1$ and compactly supported probability measures $\sigma_1,\ldots,\sigma_h$ on $J$. Suppose that numbers $D_j\ge1$ satisfy $$\mu(Q\mathop{\mathrm{supp}}\sigma_j)\le D_j\mu(Q)
        \qquad(1\le j\le h).$$ There are nested Borel sets $$S_0\subset S_1\subset\cdots\subset S_h=S$$ with positive measure such that, writing $a_j=\mu(S_j)/\mu(Q)$ and $\tau_j=a_j/(2D_j)$, one has $$\begin{equation}
 \label{eq:recurrence-mass}
  a_{j-1}\ge\frac{a_j^2}{2D_j}
@@ -505,7 +505,7 @@ Starting with $S_h=S$, work backwards and define $$S_{j-1}
 
 We combine the two estimates. Backward recurrence supplies a lower bound for the probability of successful parameters. A density bound converts this to Lebesgue measure, and a submersive limiting polynomial map converts that measure to endpoint volume.
 
-**Corollary 19** (Restricted product parameters). *Let $r\to\infty$ along a sequence. Fix $h\ge1$, positive integers $a_1,\ldots,a_h$, and $a=\sum_j a_j$. For each $r$, let $J_r,Q_r,S_r,\mu_r$, and $\sigma_{j,r}$ satisfy the hypotheses of Lemma 18, with $$\frac{\mu_r(S_r)}{\mu_r(Q_r)}\ge e^{-o(r)},\qquad
+**Corollary 4.3** (Restricted product parameters). *Let $r\to\infty$ along a sequence. Fix $h\ge1$, positive integers $a_1,\ldots,a_h$, and $a=\sum_j a_j$. For each $r$, let $J_r,Q_r,S_r,\mu_r$, and $\sigma_{j,r}$ satisfy the hypotheses of Lemma 4.2, with $$\frac{\mu_r(S_r)}{\mu_r(Q_r)}\ge e^{-o(r)},\qquad
  \frac{\mu_r(Q_r\mathop{\mathrm{supp}}\sigma_{j,r})}{\mu_r(Q_r)}
        \le e^{o(r)}.$$ For each $j$, let $\theta_j\in\mathbb R^{a_j}$ have a probability law $\nu_{j,r}$, and let the $\theta_j$ be independent. Suppose their joint law $\nu_r$ gives full measure to a Borel admissible domain $\Theta_r\subset[-R_r,R_r]^a$, is absolutely continuous with respect to Lebesgue measure, and satisfies $$1\le R_r\le e^{o(r)},\qquad
  \frac{d\nu_r}{d\theta}\le e^{o(r)}
@@ -516,8 +516,8 @@ We combine the two estimates. Backward recurrence supplies a lower bound for the
  \text{ for every }1\le j\le h\right\}$$ satisfies $$|E_r|\ge e^{-o(r)},\qquad
  |\Phi_r(E_r)|_{\mathrm{in}}\ge e^{-o(r)}.$$ Here $\Phi_r$ may record a product endpoint, several successive endpoints, or a tuple of bundle products; it need not record the intermediate states used in the definition of $E_r$.*
 
-*Proof.* Apply Lemma 18 and choose $x_r\in S_{0,r}$. Independent sampling of the parameters produces the required independent increment laws, so $\nu_r(E_r)\ge
-e^{-o(r)}$. The set $E_r$ is Borel, because $\Theta_r$, multiplication, and the increment maps are Borel. The density upper bound gives $$\nu_r(E_r)\le e^{o(r)}|E_r|,$$ proving the first conclusion. Lemma 17 proves the second. No independence remains necessary after restricting to $E_r$. ◻
+*Proof.* Apply Lemma 4.2 and choose $x_r\in S_{0,r}$. Independent sampling of the parameters produces the required independent increment laws, so $\nu_r(E_r)\ge
+e^{-o(r)}$. The set $E_r$ is Borel, because $\Theta_r$, multiplication, and the increment maps are Borel. The density upper bound gives $$\nu_r(E_r)\le e^{o(r)}|E_r|,$$ proving the first conclusion. Lemma 4.1 proves the second. No independence remains necessary after restricting to $E_r$. ◻
 
 ##### Application to nilpotent product schemes.
 
@@ -525,36 +525,36 @@ In the Lie-group applications, the remaining tasks are to choose output coordina
 
 A generator increment with parameter $t$ can be sampled using $t=s_1-s_2$, where $s_1,s_2$ are independent uniform parameters on a sufficiently large fixed centered interval. The resulting increment law is $\sigma*\check\sigma$. Replacing every scalar parameter in a submersive generator product scheme by such a difference preserves its rank: the linear map $(s_1,s_2)\mapsto s_1-s_2$ is surjective, and the chain rule applies. The parameter intervals can be chosen to contain a preimage of a submersion point in their interiors. All parameters here are the normalized parameters; their number and interval bounds are fixed before the scale tends to infinity.
 
-**Remark 20** (Scope of the parameter estimate). The scheme and its dimensions must be fixed after any needed subsequence of normalized coordinate laws is chosen, and before the successful parameter set is restricted. Each application must verify a submersive limit for its actual polynomial output map. Positive successful probability alone is insufficient without the stated density and rank hypotheses. For example, $(x,y)\mapsto(x,0)$ maps a positive-area parameter square to a zero-area set, while $x\mapsto e^{-r}x$ is submersive for every $r$ but loses an exponential factor on a fixed interval.
+**Remark 4.4** (Scope of the parameter estimate). The scheme and its dimensions must be fixed after any needed subsequence of normalized coordinate laws is chosen, and before the successful parameter set is restricted. Each application must verify a submersive limit for its actual polynomial output map. Positive successful probability alone is insufficient without the stated density and rank hypotheses. For example, $(x,y)\mapsto(x,0)$ maps a positive-area parameter square to a zero-area set, while $x\mapsto e^{-r}x$ is submersive for every $r$ but loses an exponential factor on a fixed interval.
 
-An arbitrary measurable selector of product representations need not give an absolutely continuous parameter law. It cannot be inserted into Corollary 19 merely because its endpoints have positive Haar measure. When endpoints are sampled directly by Haar measure, their measure must instead be retained and used directly in the endpoint packing estimate.
+An arbitrary measurable selector of product representations need not give an absolutely continuous parameter law. It cannot be inserted into Corollary 4.3 merely because its endpoints have positive Haar measure. When endpoints are sampled directly by Haar measure, their measure must instead be retained and used directly in the endpoint packing estimate.
 
 ## Stationary height slopes
 
-The volume estimates of the preceding sections detect which linear maps can occur on the height quotient. Our first source of linear maps is reduced cohomology. We apply it to an invariant probability on a compact space of normalized quasi-isometries. This gives an averaged sublinear estimate for one fixed measure. A coupling of the forward and inverse maps then shows that its slope lies in the finite group $\mathcal A$ of Lemma 9. Removing the invariant measure is a separate task, beginning in Section 6.
+The volume estimates of the preceding sections detect which linear maps can occur on the height quotient. Our first source of linear maps is reduced cohomology. We apply it to an invariant probability on a compact space of normalized quasi-isometries. This gives an averaged sublinear estimate for one fixed measure. A coupling of the forward and inverse maps then shows that its slope lies in the finite group $\mathcal A$ of Lemma 3.2. Removing the invariant measure is a separate task, beginning in Section 6.
 
 The use of invariant measures on spaces of quasi-isometries and their associated cocycles follows the measured-coupling approach developed by Shalom (Shalom 2004, secs. 2.1–2.2). The continuous pair space and the transfer of the same slope to its inverse are constructed below.
 
-Throughout this section $G$ has the hypotheses of Lemma 5, and $W\ne0$. We write $e$ for its identity. The homomorphism $\pi:G\to W$ is Lipschitz after a Euclidean norm on $W$ is fixed: its differential at the identity has bounded operator norm, and left translation transports that bound to every point.
+Throughout this section $G$ has the hypotheses of Lemma 2.1, and $W\ne0$. We write $e$ for its identity. The homomorphism $\pi:G\to W$ is Lipschitz after a Euclidean norm on $W$ is fixed: its differential at the identity has bounded operator norm, and left translation transports that bound to every point.
 
 ### Lipschitz pairs and their compact sections
 
 We first replace coarse maps by continuous maps without losing uniformity. This lets us use compact-open limits and continuous group actions.
 
-**Lemma 21** (Lipschitz representatives). *For each $K\ge1$ and $C\ge0$, there are constants $B<\infty$ and $\Lambda\ge1$, depending only on $G,K,C$, with the following property. Every $(K,C)$ self quasi-isometry of $G$ is within distance $B$ of a map $F$ belonging to a pair $(F,\bar F)$ such that both maps are $\Lambda$-Lipschitz, both satisfy $$d(J(g),J(h))\ge \Lambda^{-1}d(g,h)-\Lambda
+**Lemma 5.1** (Lipschitz representatives). *For each $K\ge1$ and $C\ge0$, there are constants $B<\infty$ and $\Lambda\ge1$, depending only on $G,K,C$, with the following property. Every $(K,C)$ self quasi-isometry of $G$ is within distance $B$ of a map $F$ belonging to a pair $(F,\bar F)$ such that both maps are $\Lambda$-Lipschitz, both satisfy $$d(J(g),J(h))\ge \Lambda^{-1}d(g,h)-\Lambda
  \qquad(J=F,\bar F),$$ and $$d(\bar F(F(g)),g)\le\Lambda,\qquad
  d(F(\bar F(g)),g)\le\Lambda
  \qquad(g\in G).$$*
 
 The proof is given in Appendix 12.
 
-Fix $\Lambda$ as in Lemma 21. Let $\Omega$ be the space of all pairs satisfying its displayed bounds, with the compact-open topology on both maps. More generally, everything below applies to any nonempty closed subspace invariant under the two translations that we now define. Target translation and domain translation act by $$\begin{align*}
+Fix $\Lambda$ as in Lemma 5.1. Let $\Omega$ be the space of all pairs satisfying its displayed bounds, with the compact-open topology on both maps. More generally, everything below applies to any nonempty closed subspace invariant under the two translations that we now define. Target translation and domain translation act by $$\begin{align*}
  L_y(F,\bar F)&=(L_y\circ F,\bar F\circ L_{y^{-1}}),\\
  (F,\bar F)\cdot x&=(F\circ L_x,L_{x^{-1}}\circ\bar F),
 \end{align*}$$ where the $L$’s inside the pairs are ordinary left translations on $G$. These actions commute and preserve every bound defining $\Omega$. Define the normalized sections $$X=\{(F,\bar F)\in\Omega:F(e)=e\},\qquad
  Y=\{(F,\bar F)\in\Omega:\bar F(e)=e\}.$$
 
-**Lemma 22** (The two sections). *The spaces $X$ and $Y$ are compact metrizable. There are homeomorphisms $$G\times X\longrightarrow\Omega,\quad (z,\xi)\longmapsto L_z\xi,
+**Lemma 5.2** (The two sections). *The spaces $X$ and $Y$ are compact metrizable. There are homeomorphisms $$G\times X\longrightarrow\Omega,\quad (z,\xi)\longmapsto L_z\xi,
  \qquad
  Y\times G\longrightarrow\Omega,\quad (\eta,x)\longmapsto\eta\cdot x.$$ The formulas $$T_x\xi=L_{F_\xi(x)^{-1}}(\xi\cdot x),\qquad
  U_y\eta=(L_{y^{-1}}\eta)\cdot\bar F_\eta(y)$$ define continuous right actions on $X$ and $Y$, respectively. In particular, $T_yT_x=T_{xy}$ and $U_zU_y=U_{yz}$.*
@@ -571,12 +571,12 @@ Here and below an invariant probability means invariant under every element of $
 ### Reduced cohomology and one forward comparison
 
 For an invariant probability $\mu$ on $X$, the height evaluation is the $L^2(X,\mu;W)$-valued cocycle $$b(x)(\xi)=\pi F_\xi(x),\qquad
- (\rho(x)f)(\xi)=f(T_x\xi).$$ The convention in Lemma 22 gives $\rho(x)\rho(y)=\rho(xy)$, and $$\begin{equation}
+ (\rho(x)f)(\xi)=f(T_x\xi).$$ The convention in Lemma 5.2 gives $\rho(x)\rho(y)=\rho(xy)$, and $$\begin{equation}
 \label{eq:height-cocycle}
  b(xy)=b(x)+\rho(x)b(y).
 \end{equation}$$
 
-**Lemma 23** (A slope for a fixed ergodic measure). *Let $\mu$ be an invariant ergodic probability on $X$. There is a continuous homomorphism $l:G\to W$ and functions $\phi_j\in L^2(X,\mu;W)$ such that, for every compact $Q\subset G$, $$\begin{equation}
+**Lemma 5.3** (A slope for a fixed ergodic measure). *Let $\mu$ be an invariant ergodic probability on $X$. There is a continuous homomorphism $l:G\to W$ and functions $\phi_j\in L^2(X,\mu;W)$ such that, for every compact $Q\subset G$, $$\begin{equation}
 \label{eq:compact-coboundaries}
  \sup_{x\in Q}
  \bigl\|b(x)+\phi_j\circ T_x-\phi_j-l(x)\bigr\|_{L^2(\mu)}
@@ -600,18 +600,18 @@ A continuous homomorphism to the additive group $W$ kills the derived Lie algebr
 
 We now use the first volume comparison to show that this homomorphism detects exactly the exponential height directions. The argument does not require ergodicity, provided the averaged estimate is already available.
 
-**Lemma 24** (Volume comparison for an averaged slope). *Let $\sigma$ be a probability on $X$, and let $l:G\to W$ be a continuous homomorphism killing $N$. Suppose (eq:stationary-sublinear) holds with $\sigma$ in place of $\mu$. Regard $l|_D$ as a linear map on $V$. Then every nonempty compact convex $E_V\subset V$ satisfies $$\begin{equation}
+**Lemma 5.4** (Volume comparison for an averaged slope). *Let $\sigma$ be a probability on $X$, and let $l:G\to W$ be a continuous homomorphism killing $N$. Suppose (eq:stationary-sublinear) holds with $\sigma$ in place of $\mu$. Regard $l|_D$ as a linear map on $V$. Then every nonempty compact convex $E_V\subset V$ satisfies $$\begin{equation}
 \label{eq:forward-slope-volume}
  P(\pi E_V)\le P(lE_V).
 \end{equation}$$ Consequently $l=A\pi$ for an invertible linear map $A:W\to W$. The same assertion holds for the inverse maps on $Y$.*
 
-*Proof.* Fix $v_0\in E_V$ and a pivot $d_0\in D$ of intrinsic length $O(r)$ whose abelianization is $rv_0$. Put $E=\pi E_V$. Apply Lemma 12 with the set $E_V\subset V$: although $l$ factors through $V$ on $D$, we do not yet know that it factors through $W$. For each $n\in B_r(E)$, that lemma supplies a measurably chosen path from $d_0$ to $nd_0$ of length $O(r)$. Its abelianized $D$-legs stay in $rE_V$, and its switches have length $o(r)$. Since $l$ kills $N$ and is Lipschitz, the path’s $l$-heights lie in $r(lE_V+o(1))$. All its points have distance $O(r)$ from $e$, with common bounds for the sampled endpoints.
+*Proof.* Fix $v_0\in E_V$ and a pivot $d_0\in D$ of intrinsic length $O(r)$ whose abelianization is $rv_0$. Put $E=\pi E_V$. Apply Lemma 3.5 with the set $E_V\subset V$: although $l$ factors through $V$ on $D$, we do not yet know that it factors through $W$. For each $n\in B_r(E)$, that lemma supplies a measurably chosen path from $d_0$ to $nd_0$ of length $O(r)$. Its abelianized $D$-legs stay in $rE_V$, and its switches have length $o(r)$. Since $l$ kills $N$ and is Lipschitz, the path’s $l$-heights lie in $r(lE_V+o(1))$. All its points have distance $O(r)$ from $e$, with common bounds for the sampled endpoints.
 
 Sample $n$ with normalized Haar measure on $B_r(E)$, independently of $\xi\sim\sigma$. Fix $\tau>0$ and sample each path at an arclength mesh of spacing at most $\tau r$, including its endpoints. There are at most $M_\tau$ sampled points, independent of $r,n$. At any of them, say $g_r(n)$, the assumed estimate gives $$\int_X|\pi F_\xi(g_r(n))-l(g_r(n))|^2\,d\sigma(\xi)=o(r^2),$$ uniformly in $n$. Fubini, a finite union bound, and Chebyshev’s inequality show that, for every fixed $\eta>0$, the fraction of pairs $(\xi,n)$ on which a sampled error exceeds $\eta r$ tends to zero. Hence for all large $r$ there is one $\xi$ for which at least half the endpoint volume has no such error.
 
 For these endpoints the entire image path lies at heights within $(c\tau+\eta+o(1))r$ of $r lE_V$. Indeed the image of each mesh interval has diameter at most the common Lipschitz constant times $\tau r$. The initial image point is the common $F_\xi(d_0)$; subtracting its height only translates the allowed height set.
 
-At their common source $D$-position, the good endpoints have a separated subset of cardinality at least $c_0 e^{rP(E)}$, by Lemma 15. Choose the separation large enough that the quasi-isometry lower bound keeps their images separated by a fixed positive amount. Their image paths have length $O(r)$. Lemma 13 and translation invariance of $P$ give $$P(E)\le P\bigl(lE_V+\overline B_W(0,c\tau+\eta)\bigr)$$ after taking $r\to\infty$. First let $\eta\downarrow0$, then $\tau\downarrow0$. Continuity of $P$ for Hausdorff distance proves (eq:forward-slope-volume). This argument only used a fixed finite mesh before the limit; it did not require an $L^2$ bound on the pointwise supremum over a path.
+At their common source $D$-position, the good endpoints have a separated subset of cardinality at least $c_0 e^{rP(E)}$, by Lemma 3.8. Choose the separation large enough that the quasi-isometry lower bound keeps their images separated by a fixed positive amount. Their image paths have length $O(r)$. Lemma 3.6 and translation invariance of $P$ give $$P(E)\le P\bigl(lE_V+\overline B_W(0,c\tau+\eta)\bigr)$$ after taking $r\to\infty$. First let $\eta\downarrow0$, then $\tau\downarrow0$. Continuity of $P$ for Hausdorff distance proves (eq:forward-slope-volume). This argument only used a fixed finite mesh before the limit; it did not require an $L^2$ bound on the pointwise supremum over a path.
 
 Apply (eq:forward-slope-volume) to $[0,v]\subset V$. Since $p$ is a norm, $$p(lv)\ge p(\pi v),\qquad \ker l\subseteq\ker\pi.$$ Writing $d=\dim W$, the inclusion forces $\mathop{\mathrm{rank}}l\ge d$, while the target of $l$ has dimension $d$. Thus $l$ and $\pi$ have the same kernel on $V$, and $l=A\pi$ there for an invertible $A$. Both homomorphisms kill $N$ and $G=ND$, so this equality holds on $G$. All the reasoning applies to the reversed pairs on $Y$ as well. ◻
 
@@ -619,7 +619,7 @@ Apply (eq:forward-slope-volume) to $[0,v]\subset V$. Since $p$ is a norm, $$p(lv
 
 An independently obtained slope for $\bar F$ would not yet show that $A$ preserves $P$. We need its slope to be exactly $A^{-1}$. The commuting actions on $\Omega$ give a finite measure on the inverse section, and averaging over a ball makes the transfer functions well-defined there.
 
-**Lemma 25** (The inverse coupling). *Let $\mu$ be an invariant probability on $X$ and let $A\in\mathop{\mathrm{GL}}(W)$. Suppose there are $\phi_j\in L^2(X,\mu;W)$ satisfying (eq:compact-coboundaries) with $l=A\pi$. There is a finite nonzero $U$-invariant measure $\nu$ on $Y$ and functions $\theta_j\in L^2(Y,\nu;W)$ such that, for every compact $Q\subset G$, $$\begin{equation}
+**Lemma 5.5** (The inverse coupling). *Let $\mu$ be an invariant probability on $X$ and let $A\in\mathop{\mathrm{GL}}(W)$. Suppose there are $\phi_j\in L^2(X,\mu;W)$ satisfying (eq:compact-coboundaries) with $l=A\pi$. There is a finite nonzero $U$-invariant measure $\nu$ on $Y$ and functions $\theta_j\in L^2(Y,\nu;W)$ such that, for every compact $Q\subset G$, $$\begin{equation}
 \label{eq:inverse-coboundaries}
  \sup_{y\in Q}
  \bigl\|\pi\bar F(y)+\theta_j\circ U_y-\theta_j-A^{-1}\pi y
@@ -630,7 +630,7 @@ An independently obtained slope for $\bar F$ would not yet show that $A$ preserv
  \|\pi\bar F(y)-A^{-1}\pi y\|_{L^2(\nu)}=0.
 \end{equation}$$*
 
-*Proof.* *The invariant measure on the inverse section.* Let $m$ be Haar measure on $G$. In the coordinates $\Omega=G\times X$ of Lemma 22, put $M=m\times\mu$. This is a nonzero Radon measure and is target-invariant. Domain translation has the formula $$(z,\xi)\cdot x=(zF_\xi(x),T_x\xi).$$ For each fixed $\xi$, the change in $z$ is right translation, which preserves $m$ by unimodularity. Invariance of $\mu$ therefore makes $M$ domain-invariant as well.
+*Proof.* *The invariant measure on the inverse section.* Let $m$ be Haar measure on $G$. In the coordinates $\Omega=G\times X$ of Lemma 5.2, put $M=m\times\mu$. This is a nonzero Radon measure and is target-invariant. Domain translation has the formula $$(z,\xi)\cdot x=(zF_\xi(x),T_x\xi).$$ For each fixed $\xi$, the change in $z$ is right translation, which preserves $m$ by unimodularity. Invariance of $\mu$ therefore makes $M$ domain-invariant as well.
 
 In the other coordinates $\Omega=Y\times G$, domain translation is $(\eta,x)\mapsto(\eta,xg)$. For a Borel set $E\subset Y$, the measure $B\mapsto M(E\times B)$ is right-invariant and locally finite: for compact $B$ it is bounded by $M(Y\times B)<\infty$. Haar uniqueness gives $M(E\times B)=\nu(E)m(B)$, and countable additivity in $E$ supplies a Borel measure $\nu$ with $$\begin{equation}
 \label{eq:two-section-measure}
@@ -676,21 +676,21 @@ Inside this integral one has $$D_j(\eta,x_1)-D_j(\eta,x_2)
  \int_{Y\cdot B}|E_j(\omega,t)|^2\,dM(\omega)\,dm(t),$$ which tends to zero by (eq:local-increment-defect). We have proved $$\sup_{y\in Q}\|R_j(\cdot,y)\|_{L^2(\nu)}\longrightarrow0.$$ The supremum here is over the individual $L^2$ norms. No common pointwise exceptional set for all $y$ is being asserted or used.
 
 Set $\theta_j=-A^{-1}\Psi_j$ and rearrange (eq:inverse-transfer-identity). This gives $$\pi\bar F_\eta(y)+\theta_j(U_y\eta)-\theta_j(\eta)
- =A^{-1}\pi y-A^{-1}R_j(\eta,y),$$ proving (eq:inverse-coboundaries) with precisely the inverse of the given $A$. The inverse height evaluations form a continuous cocycle for the unitary action on $L^2(Y,\nu;W)$, by the formulas in Lemma 22. Subdividing a geodesic into bounded steps, exactly as in the proof of Lemma 23, proves (eq:inverse-stationary-sublinear). Neither ergodicity of $\nu$ nor a second application of reduced cohomology is needed. ◻
+ =A^{-1}\pi y-A^{-1}R_j(\eta,y),$$ proving (eq:inverse-coboundaries) with precisely the inverse of the given $A$. The inverse height evaluations form a continuous cocycle for the unitary action on $L^2(Y,\nu;W)$, by the formulas in Lemma 5.2. Subdividing a geodesic into bounded steps, exactly as in the proof of Lemma 5.3, proves (eq:inverse-stationary-sublinear). Neither ergodicity of $\nu$ nor a second application of reduced cohomology is needed. ◻
 
 ### Finite stationary labels
 
-**Proposition 26**. *For every invariant ergodic probability $\mu$ on $X$, there is an $A_\mu\in\mathcal A$ such that (eq:compact-coboundaries) holds with $l=A_\mu\pi$ and $$\lim_{r\to\infty}\frac1r\sup_{|x|_G\le Rr}
+**Proposition 5.6**. *For every invariant ergodic probability $\mu$ on $X$, there is an $A_\mu\in\mathcal A$ such that (eq:compact-coboundaries) holds with $l=A_\mu\pi$ and $$\lim_{r\to\infty}\frac1r\sup_{|x|_G\le Rr}
  \|\pi F(x)-A_\mu\pi x\|_{L^2(\mu)}=0
  \qquad(0<R<\infty).$$ The coupled finite invariant measure on $Y$ satisfies the analogous estimate with $A_\mu^{-1}$.*
 
-*Proof.* Lemma 23 gives $l$ and its compact coboundary approximations. Lemma 24 gives $l=A\pi$ with $A$ invertible. The inverse coupling in Lemma 25 supplies a finite nonzero invariant measure $\nu$ and the inverse averaged estimate with the same $A^{-1}$. Normalize $\nu$ to a probability and apply Lemma 24 to the inverse maps.
+*Proof.* Lemma 5.3 gives $l$ and its compact coboundary approximations. Lemma 5.4 gives $l=A\pi$ with $A$ invertible. The inverse coupling in Lemma 5.5 supplies a finite nonzero invariant measure $\nu$ and the inverse averaged estimate with the same $A^{-1}$. Normalize $\nu$ to a probability and apply Lemma 5.4 to the inverse maps.
 
 Every compact convex $E\subset W$ has a compact convex lift to $V$, by a fixed linear section of $\pi:V\to W$. The forward comparison therefore gives $P(E)\le P(AE)$, and the inverse comparison applied to $AE$ gives $P(AE)\le P(E)$. Thus $P(AE)=P(E)$ for every nonempty compact convex $E$, which is precisely $A\in\mathcal A$. ◻
 
 The next form allows an occupation measure to have several ergodic components. It is the only stationary conclusion needed for the microstep argument in the next section.
 
-**Corollary 27** (Stationary increments). *Fix an invariant probability $\mu$ on $X$, without assuming ergodicity. For each $v\in V$, represented in the fixed degree-one complement in $\mathfrak d$, one has $$\begin{equation}
+**Corollary 5.7** (Stationary increments). *Fix an invariant probability $\mu$ on $X$, without assuming ergodicity. For each $v\in V$, represented in the fixed degree-one complement in $\mathfrak d$, one has $$\begin{equation}
 \label{eq:finite-stationary-increments}
  \int_X\mathop{\mathrm{dist}}\left(
    \frac{\pi F_\xi(\exp_D(Lv))}{L},
@@ -698,17 +698,17 @@ The next form allows an occupation measure to have several ergodic components. I
  \longrightarrow0\qquad(L\to\infty).
 \end{equation}$$ For each fixed $L>0$, the integrand is a bounded continuous function on $X$. For $L\ge1$ these functions have a common bound depending only on $v,G,\Lambda$. The convergence is for the fixed $\mu$.*
 
-*Proof.* Write $\mu=\int\mu_s\,d\kappa(s)$ for its ergodic decomposition (Greschonig and Schmidt 2000, Theorem 5.2). On almost every component Proposition 26 gives $A_s\in\mathcal A$. Since $|\exp_D(Lv)|_G\le L\|v\|$ up to the fixed norm convention, its estimate implies convergence of the displayed integral with $\mu_s$ in place of $\mu$.
+*Proof.* Write $\mu=\int\mu_s\,d\kappa(s)$ for its ergodic decomposition (Greschonig and Schmidt 2000, Theorem 5.2). On almost every component Proposition 5.6 gives $A_s\in\mathcal A$. Since $|\exp_D(Lv)|_G\le L\|v\|$ up to the fixed norm convention, its estimate implies convergence of the displayed integral with $\mu_s$ in place of $\mu$.
 
 The normalized height evaluations are uniformly bounded for $L\ge1$ by the Lipschitz bounds for $F$ and $\pi$ and by $F(e)=e$. The comparison set is finite and fixed. Dominated convergence through the ergodic decomposition proves (eq:finite-stationary-increments). No measurable choice of $A_s$ is required: the integrand already takes distance to the full finite set. Continuity for fixed $L$ follows from evaluation in the compact-open topology. ◻
 
-When applying Corollary 27 to limits of occupation measures, one must first fix a limiting invariant measure. One may then pass to the geometric limit for each fixed microstep length $L$, using continuity of its integrand, and only afterwards let $L\to\infty$. This order uses exactly the fixed-measure convergence proved here.
+When applying Corollary 5.7 to limits of occupation measures, one must first fix a limiting invariant measure. One may then pass to the geometric limit for each fixed microstep length $L$, using continuity of its integrand, and only afterwards let $L\to\infty$. This order uses exactly the fixed-measure convergence proved here.
 
 ## Affine limits of chart profiles
 
 The stationary increment estimate applies to invariant probabilities, whereas the quasi-isometry under consideration need not be typical for any such probability. We first obtain invariant probabilities by averaging over large charts. Stationary increments then constrain the slopes of limiting chart profiles to convex hulls of finitely many vectors. A separate volume comparison controls the support exponent of the image of each horizontal segment. Together these inequalities will make every supported limiting profile affine on the interior of its chart, with linear part $A\pi$ for some $A\in\mathcal A$. The label and the affine offset may still differ between profiles; their agreement is the subject of the next two sections.
 
-Throughout this section the bounds on the map pairs are fixed, as in Lemma 22. They, and the group $G$, determine all uniform constants below. We assume $W\ne0$. Fix a Euclidean norm on $W$, and set $$\begin{equation}
+Throughout this section the bounds on the map pairs are fixed, as in Lemma 5.2. They, and the group $G$, determine all uniform constants below. We assume $W\ne0$. Fix a Euclidean norm on $W$, and set $$\begin{equation}
 \label{eq:profile-polytope}
  \mathcal C=\{w\in W:\alpha_i(w)\le\|\alpha_i\|
                          \text{ for every }i\}.
@@ -721,7 +721,7 @@ Write $m$ for the nilpotence class of $N$, and put $$s_- =\min_i s_i(\mathcal C)
    =\{z\in D_\infty:\pi z\in(1-c\delta)\operatorname{int}(\mathcal C)\}.
 \end{equation}$$ The map $\pi$ on $D_\infty$ is the linear height projection in graded logarithmic coordinates. Consequently $\mathcal U_\delta$ is connected.
 
-**Definition 28** (Chart profiles). Let $r\to\infty$ along a sequence. For each $r$, choose a map pair with first map $F$, a basepoint $x\in G$, and a deterministic suffix $k_0\in N$ satisfying $$\begin{equation}
+**Definition 6.1** (Chart profiles). Let $r\to\infty$ along a sequence. For each $r$, choose a map pair with first map $F$, a basepoint $x\in G$, and a deterministic suffix $k_0\in N$ satisfying $$\begin{equation}
 \label{eq:profile-suffix}
  k_0\in B_r((1+\delta)\mathcal C,e^{\varepsilon_r r}),
  \qquad \varepsilon_r\ge0,\quad \varepsilon_r\longrightarrow0.
@@ -733,54 +733,54 @@ Write $m$ for the nilpotence class of $N$, and put $$s_- =\min_i s_i(\mathcal C)
 
 For a continuous $W$-valued function $h$ on a nonempty compact set $Z$, write $\|h\|_Z=\sup_{z\in Z}\|h(z)\|$.
 
-The logarithmic coordinates of $n$ are bounded by $e^{O(r)}$, uniformly along every sequence in Definition 28. Hence Lemma 11 gives $|n|_G=O(r)$, so the values of the profiles at the identity are bounded. Lemma 6 and the uniform Lipschitz bound for $F$ give equicontinuity and boundedness on each compact subset of $D_\infty$: explicitly, $$\|f_{r,x,n}(z)-f_{r,x,n}(z')\|
+The logarithmic coordinates of $n$ are bounded by $e^{O(r)}$, uniformly along every sequence in Definition 6.1. Hence Lemma 3.4 gives $|n|_G=O(r)$, so the values of the profiles at the identity are bounded. Lemma 2.2 and the uniform Lipschitz bound for $F$ give equicontinuity and boundedness on each compact subset of $D_\infty$: explicitly, $$\|f_{r,x,n}(z)-f_{r,x,n}(z')\|
        \le \frac{C_1}{r}\,d_D(\Delta_r z,\Delta_r z'),$$ where $C_1$ is independent of $a,x,F,k_0$. Arzelà–Ascoli and a compact exhaustion therefore give a common compact set containing the profiles along any such sequence, after discarding finitely many terms. In particular their laws have weakly convergent subsequences. Every limiting function is Lipschitz along horizontal segments, with a bound proportional to the norm of the horizontal velocity. Indeed those segments are the uniform limits of $$\begin{equation}
 \label{eq:actual-profile-segment}
  \Psi_{r,t}(z)=\Delta_r^{-1}(\Delta_r z\exp_D(rt v)),
  \qquad v\in V,
-\end{equation}$$ and the corresponding paths in $D$ have speed at most a constant times $r\|v\|$. Here, as in Lemma 6, a vector in $V$ is represented in the chosen first-layer complement of $\mathfrak d$.
+\end{equation}$$ and the corresponding paths in $D$ have speed at most a constant times $r\|v\|$. Here, as in Lemma 2.2, a vector in $V$ is represented in the chosen first-layer complement of $\mathfrak d$.
 
 ### Invariant occupation probabilities
 
 We need chart averages that are asymptotically unchanged by each fixed right translation. The enlarged suffix in (eq:profile-suffix) is important for later comparisons, so the following estimate keeps track of its effect.
 
-**Lemma 29** (Interior slack). *Use the data of Definition 28. Suppose a family $u_r\in N$ has a word expansion of its logarithm whose coefficient of each word $Z$ is bounded in absolute value by $$\exp\bigl(r(1-c\delta)h_Z(\mathcal C)+o(r)\bigr),$$ with a common error envelope for the finitely many words. Then $k_0u_rk_0^{-1}$ has logarithmic coordinates tending exponentially to zero in the coordinates normalized for $B_r(\mathcal C)$. The same conclusion holds uniformly for bounded families satisfying the displayed coefficient bounds with a common envelope.*
+**Lemma 6.2** (Interior slack). *Use the data of Definition 6.1. Suppose a family $u_r\in N$ has a word expansion of its logarithm whose coefficient of each word $Z$ is bounded in absolute value by $$\exp\bigl(r(1-c\delta)h_Z(\mathcal C)+o(r)\bigr),$$ with a common error envelope for the finitely many words. Then $k_0u_rk_0^{-1}$ has logarithmic coordinates tending exponentially to zero in the coordinates normalized for $B_r(\mathcal C)$. The same conclusion holds uniformly for bounded families satisfying the displayed coefficient bounds with a common envelope.*
 
-*Proof.* Expand $\log k_0$ in the finite list of bracket words using Lemma 8. Its coefficient in a word $Y$ is bounded by $\exp(r(1+\delta)h_Y(\mathcal C)+o(r))$. The finite expansion of $\exp(\mathop{\mathrm{ad}}(\log k_0))\log u_r$ consists of brackets of an initial word $Z$ with additional words $Y_1,\ldots,Y_j$. The sum of their lengths is at most $m$ whenever the bracket is nonzero. Before expansion in a maximizing basis, the logarithm of the coefficient divided by $r$ is at most $$(1-c\delta)h_Z(\mathcal C)
+*Proof.* Expand $\log k_0$ in the finite list of bracket words using Lemma 3.1. Its coefficient in a word $Y$ is bounded by $\exp(r(1+\delta)h_Y(\mathcal C)+o(r))$. The finite expansion of $\exp(\mathop{\mathrm{ad}}(\log k_0))\log u_r$ consists of brackets of an initial word $Z$ with additional words $Y_1,\ldots,Y_j$. The sum of their lengths is at most $m$ whenever the bracket is nonzero. Before expansion in a maximizing basis, the logarithm of the coefficient divided by $r$ is at most $$(1-c\delta)h_Z(\mathcal C)
        +(1+\delta)\sum_{\ell=1}^j h_{Y_\ell}(\mathcal C)+o(1).$$ The width of the resulting word is $h_Z(\mathcal C)+\sum_\ell h_{Y_\ell}(\mathcal C)$. Relative to this width the exponent is therefore at most $$\begin{equation}
 \label{eq:profile-slack-exponent}
  -\delta\left(c h_Z(\mathcal C)
                   -\sum_{\ell=1}^j h_{Y_\ell}(\mathcal C)\right)+o(1)
  \le -\delta(cs_--ms_+)+o(1).
-\end{equation}$$ This is bounded above by a negative constant for all large $r$. The basis-exchange comparison in Lemma 8 says that expanding a word in a maximizing basis uses only basis entries whose widths are at least its width. That expansion cannot increase the bound in (eq:profile-slack-exponent). There are only finitely many terms, which proves the assertion. ◻
+\end{equation}$$ This is bounded above by a negative constant for all large $r$. The basis-exchange comparison in Lemma 3.1 says that expanding a word in a maximizing basis uses only basis entries whose widths are at least its width. That expansion cannot increase the bound in (eq:profile-slack-exponent). There are only finitely many terms, which proves the assertion. ◻
 
 For a pair $\omega$ and a point $p\in G$, let $\omega[p]\in X$ denote the pair normalized at $p$; its first map is $g\mapsto F(p)^{-1}F(pg)$. The normalized action has the exact identity $$\begin{equation}
 \label{eq:profile-normalization-action}
  T_g\omega[p]=\omega[pg].
 \end{equation}$$
 
-**Lemma 30** (Occupation invariance). *Let $\rho$ be a continuous compactly supported probability density with respect to Haar measure on $D_\infty$, with support contained in $\mathcal U_\delta$. Independently of $a$, sample $z$ with density $\rho$. Every weak limit of the laws of $$\omega[xak_0\Delta_r z]\in X$$ is an invariant probability for the normalized right action of $G$.*
+**Lemma 6.3** (Occupation invariance). *Let $\rho$ be a continuous compactly supported probability density with respect to Haar measure on $D_\infty$, with support contained in $\mathcal U_\delta$. Independently of $a$, sample $z$ with density $\rho$. Every weak limit of the laws of $$\omega[xak_0\Delta_r z]\in X$$ is an invariant probability for the normalized right action of $G$.*
 
 *Proof.* We prove that the laws of the sampled points are asymptotically unchanged in total variation by right multiplication by each fixed element of $G$. It suffices to consider elements of $D$ and $N$, since these subgroups generate $G$.
 
-For $d\in D$, right multiplication changes $z$ to $$z\longmapsto\Delta_r^{-1}(\Delta_r z\,d).$$ This map preserves Haar measure in the scaled coordinates, because $D$ is unimodular and the coordinate scaling has constant Jacobian. By Lemma 6 it converges to the identity uniformly on compact sets. A continuous compactly supported density changes by $o(1)$ in $L^1$, proving the assertion for $d$.
+For $d\in D$, right multiplication changes $z$ to $$z\longmapsto\Delta_r^{-1}(\Delta_r z\,d).$$ This map preserves Haar measure in the scaled coordinates, because $D$ is unimodular and the coordinate scaling has constant Jacobian. By Lemma 2.2 it converges to the identity uniformly on compact sets. A continuous compactly supported density changes by $o(1)$ in $L^1$, proving the assertion for $d$.
 
 For fixed $u\in N$, right multiplication changes $a$ to $$a\,q_r(z),\qquad
- q_r(z)=k_0\mathop{\mathrm{Ad}}_{\Delta_r z}(u)k_0^{-1},$$ and leaves $z$ unchanged. On the compact support of $\rho$, the weight-action estimate in Lemma 7 bounds a coefficient of $\log\mathop{\mathrm{Ad}}_{\Delta_r z}(u)$ in a word $Z$ by $$\exp\bigl(r\gamma_Z(\pi z)+o(r)\bigr)
- \le \exp\bigl(r(1-c\delta)h_Z(\mathcal C)+o(r)\bigr).$$ The error is uniform there; it includes the polynomial factors from the unipotent part of the $D$ action. Words of zero total weight cause no exception to the inequality. Lemma 29 shows that $q_r(z)$ tends exponentially to the identity in the $\mathcal C$-normalized coordinates, uniformly in $z$.
+ q_r(z)=k_0\mathop{\mathrm{Ad}}_{\Delta_r z}(u)k_0^{-1},$$ and leaves $z$ unchanged. On the compact support of $\rho$, the weight-action estimate in Lemma 2.3 bounds a coefficient of $\log\mathop{\mathrm{Ad}}_{\Delta_r z}(u)$ in a word $Z$ by $$\exp\bigl(r\gamma_Z(\pi z)+o(r)\bigr)
+ \le \exp\bigl(r(1-c\delta)h_Z(\mathcal C)+o(r)\bigr).$$ The error is uniform there; it includes the polynomial factors from the unipotent part of the $D$ action. Words of zero total weight cause no exception to the inequality. Lemma 6.2 shows that $q_r(z)$ tends exponentially to the identity in the $\mathcal C$-normalized coordinates, uniformly in $z$.
 
 The normalized product laws have uniformly bounded polynomial coefficients. Thus, on the fixed coordinate cube defining $B_r(\mathcal C)$, multiplication by $q_r(z)$ and by $q_r(z)^{-1}$ both converge uniformly to the identity. Their images lie in Euclidean boundary enlargements of the cube of thickness tending to zero. Haar invariance now gives $$\sup_{z\in\mathop{\mathrm{supp}}\rho}
  \frac{\mathop{\mathrm{vol}}_N(B_r(\mathcal C)q_r(z)
                      \mathbin{\triangle} B_r(\mathcal C))}
       {\mathop{\mathrm{vol}}_N(B_r(\mathcal C))}\longrightarrow0.$$ This is precisely the required total-variation estimate for the conditional uniform laws of $a$.
 
-The estimates were proved before projecting the sampling coordinates to $G$. Projection decreases total variation, so the possible nonuniqueness of $ND$ coordinates is harmless here. Finally apply (eq:profile-normalization-action). The action on the compact space $X$ is continuous by Lemma 22; every weak limit of the normalized occupation laws is therefore invariant. ◻
+The estimates were proved before projecting the sampling coordinates to $G$. Projection decreases total variation, so the possible nonuniqueness of $ND$ coordinates is harmless here. Finally apply (eq:profile-normalization-action). The action on the compact space $X$ is continuous by Lemma 5.2; every weak limit of the normalized occupation laws is therefore invariant. ◻
 
 ### Two inequalities on a limiting segment
 
-Fix a supported limit $f$ of chart profiles. We first constrain its increments to the convex hull of the stationary slopes, then compare the support exponent of each image segment with that of its source. Finite derivative labels alone would still permit folding: the scalar function $t\mapsto|t|$ has derivative $\pm1$ almost everywhere. The second inequality retains the volume information needed to rule out this behavior. Lemma 33 will combine the two inequalities to prove affinity. Both statements concern every compact horizontal segment in the open chart, and neither uses any comparison between neighboring sheets.
+Fix a supported limit $f$ of chart profiles. We first constrain its increments to the convex hull of the stationary slopes, then compare the support exponent of each image segment with that of its source. Finite derivative labels alone would still permit folding: the scalar function $t\mapsto|t|$ has derivative $\pm1$ almost everywhere. The second inequality retains the volume information needed to rule out this behavior. Lemma 6.6 will combine the two inequalities to prove affinity. Both statements concern every compact horizontal segment in the open chart, and neither uses any comparison between neighboring sheets.
 
-**Lemma 31** (Convex increment constraint). *Let $\nu$ be a weak limit of chart-profile laws, and let $f\in\mathop{\mathrm{supp}}\nu$. If $$J=\{z\exp_\infty(tv):0\le t\le T\}\Subset\mathcal U_\delta,
+**Lemma 6.4** (Convex increment constraint). *Let $\nu$ be a weak limit of chart-profile laws, and let $f\in\mathop{\mathrm{supp}}\nu$. If $$J=\{z\exp_\infty(tv):0\le t\le T\}\Subset\mathcal U_\delta,
  \qquad T>0,\quad v\in V,$$ then $$\begin{equation}
 \label{eq:profile-convex-increments}
  \frac{f(z\exp_\infty(Tv))-f(z)}{T}
@@ -789,7 +789,7 @@ Fix a supported limit $f$ of chart profiles. We first constrain its increments t
 
 *Proof.* First allow the starting point $z$ to vary in a small neighborhood $O$ so that the whole family of segments lies in a compact subset of $\mathcal U_\delta$. Choose a continuous probability density $\eta$ supported in $O$, positive near the specified starting point. Choose another continuous probability density $\rho$, compactly supported in $\mathcal U_\delta$, which is bounded below by a positive number on a compact neighborhood of this swept family. The same neighborhood contains all the actual scaled paths $\Psi_{r,t}(z)$ from (eq:actual-profile-segment), for all large $r$, $z\in\mathop{\mathrm{supp}}\eta$, and $0\le t\le T$.
 
-Let $\mu_r$ be the occupation law obtained with $\rho$. Pass to a subsequence on which $\mu_r$ converges to $\mu$; the prescribed profile limit remains $\nu$. By Lemma 30, $\mu$ is invariant. The cutoff and this subsequence are fixed before choosing a microstep length.
+Let $\mu_r$ be the occupation law obtained with $\rho$. Pass to a subsequence on which $\mu_r$ converges to $\mu$; the prescribed profile limit remains $\nu$. By Lemma 6.3, $\mu$ is invariant. The cutoff and this subsequence are fixed before choosing a microstep length.
 
 Fix an integer $L\ge1$. Put $q=\lfloor rT/L\rfloor$ and divide the actual path into $q$ increments by $\exp_D(Lv)$ and a final remainder. For $0\le j<q$, its $j$th starting point is $$p_j=xak_0\Delta_r z\exp_D(jLv).$$ Right invariance of Haar measure in $D$ shows that the distribution of the scaled $D$ coordinate of $p_j$, when $z$ has density $\eta$, has density at most $\|\eta\|_\infty$. Its support is in the compact set where $\rho$ has a positive lower bound. Hence the law of $\omega[p_j]$ is bounded above by $C_0\mu_r$, with a constant $C_0$ independent of $r,j,L$. The original law of $a$ is unchanged and independent of $z$ throughout this comparison.
 
@@ -805,16 +805,16 @@ Write $K_v=\operatorname{conv}\{A\pi v:A\in\mathcal A\}$ and define the bounded 
 \end{align*}$$ The final error uses the Lipschitz bound on the remainder interval and the boundedness of $K_v$. For this fixed $L$, let $r\to\infty$. Profile compactness and the uniform convergence of $\Psi_{r,T}$ give $$\int\!\int_O
  \mathop{\mathrm{dist}}\left(\frac{f'(z\exp_\infty(Tv))-f'(z)}{T},K_v\right)
       \eta(z)\,dz\,d\nu(f')
- \le C_0\int_X d_L\,d\mu.$$ Now let the integer $L$ tend to infinity. Corollary 27 for this one fixed invariant probability $\mu$ makes the right side tend to zero. No convergence rate uniform over invariant probabilities is required.
+ \le C_0\int_X d_L\,d\mu.$$ Now let the integer $L$ tend to infinity. Corollary 5.7 for this one fixed invariant probability $\mu$ makes the right side tend to zero. No convergence rate uniform over invariant probabilities is required.
 
 The nonnegative integrand on the left is continuous in the profile and the starting point. Its integral being zero, it vanishes on the product of the supports. In particular it vanishes for the specified $f$ and $z$. The argument applies to each segment as stated in the lemma. ◻
 
-**Lemma 32** (Segment volume inequality). *Under the hypotheses of Lemma 31, $$\begin{equation}
+**Lemma 6.5** (Segment volume inequality). *Under the hypotheses of Lemma 6.4, $$\begin{equation}
 \label{eq:profile-segment-volume}
  P(f(J))\ge P(\pi J)=T p(\pi v).
 \end{equation}$$*
 
-*Proof.* *Fixing the endpoint scheme.* Set $E=\pi J$. We may pass to any further subsequence of the one giving $\nu$. First pass to a subsequence on which the nilpotent laws in $E$-normalized coordinates converge. By Lemma 10, choose a fixed finite ordered list of generator increments whose normalized endpoint map has a submersive limit at an interior parameter point. Its length $h$ is fixed independently of $r$. An increment in letter $i$ has the form $\exp(t e^{rs_i(E)}X_i)$, with $t$ in a fixed bounded interval. Replace $t$ by $t_1-t_2$ with independent uniform interval parameters, enlarging their fixed intervals if necessary. The difference map is surjective, so the limiting endpoint map is still submersive somewhere in the parameter cube. Fix this scheme now.
+*Proof.* *Fixing the endpoint scheme.* Set $E=\pi J$. We may pass to any further subsequence of the one giving $\nu$. First pass to a subsequence on which the nilpotent laws in $E$-normalized coordinates converge. By Lemma 3.3, choose a fixed finite ordered list of generator increments whose normalized endpoint map has a submersive limit at an interior parameter point. Its length $h$ is fixed independently of $r$. An increment in letter $i$ has the form $\exp(t e^{rs_i(E)}X_i)$, with $t$ in a fixed bounded interval. Replace $t$ by $t_1-t_2$ with independent uniform interval parameters, enlarging their fixed intervals if necessary. The difference map is surjective, so the limiting endpoint map is still submersive somewhere in the parameter cube. Fix this scheme now.
 
 *Retaining sheets with the prescribed profile.* Choose a compact neighborhood $Z_J\Subset\mathcal U_\delta$ of $J$ that contains all the actual scaled paths $\Psi_{r,t}(z)$, $0\le t\le T$, for large $r$. Put $Q_r=B_r(\mathcal C)k_0$. Because $f\in\mathop{\mathrm{supp}}\nu$, for each fixed positive tolerance the set of $n\in Q_r$ whose profiles are within that tolerance of $f$ on this compact has a positive lower limiting relative measure. Choosing the tolerances slowly enough gives Borel sets $S_r\subset Q_r$ and numbers $\zeta_r\to0$ such that $$\begin{equation}
 \label{eq:profile-good-mass}
@@ -822,31 +822,31 @@ The nonnegative integrand on the left is continuous in the profile and the start
  \sup_{n\in S_r}\|f_{r,x,n}-f\|_{Z_J}\le\zeta_r.
 \end{equation}$$ To be explicit, choose tolerances $1/j$ successively; postpone the $j$th choice until its probability lower bound has logarithm of absolute value at most $r/j$. This also ensures that every other fixed compactness error tends to zero along the diagonal. The scheme and its compact were chosen before this diagonal.
 
-We verify the support-volume hypothesis for recurrence. For an individual generator interval let $\sigma_{j,r}$ denote the law of $\exp(t e^{rs_i(E)}X_i)$. Since $E\subset(1-c\delta)\operatorname{int}(\mathcal C)$, $$s_i(E)\le(1-c\delta)s_i(\mathcal C).$$ Lemma 29 shows that $k_0\mathop{\mathrm{supp}}(\sigma_{j,r})k_0^{-1}$ tends to the identity in normalized $\mathcal C$ coordinates. The bounded polynomial product law therefore gives $$\begin{equation}
+We verify the support-volume hypothesis for recurrence. For an individual generator interval let $\sigma_{j,r}$ denote the law of $\exp(t e^{rs_i(E)}X_i)$. Since $E\subset(1-c\delta)\operatorname{int}(\mathcal C)$, $$s_i(E)\le(1-c\delta)s_i(\mathcal C).$$ Lemma 6.2 shows that $k_0\mathop{\mathrm{supp}}(\sigma_{j,r})k_0^{-1}$ tends to the identity in normalized $\mathcal C$ coordinates. The bounded polynomial product law therefore gives $$\begin{equation}
 \label{eq:profile-recurrence-denominator}
  \mathop{\mathrm{vol}}_N(Q_r\mathop{\mathrm{supp}}(\sigma_{j,r}))
        \le D_{j,r}\mathop{\mathrm{vol}}_N(Q_r),\qquad D_{j,r}=e^{o(r)}.
 \end{equation}$$ All estimates hold with common envelopes for the fixed finite list.
 
-For the $j$th switch, sample $s_{j,1},s_{j,2}$ independently with law $\sigma_{j,r}$, independently also for different $j$, and put $u_j=s_{j,1}s_{j,2}^{-1}$. Its law is $\sigma_{j,r}*\check\sigma_{j,r}$. Apply Lemma 18 in the unimodular group $N$ with the compact set $Q_r$, the Borel set $S_r$, and these increment laws. The mass bound (eq:profile-good-mass), the denominator bound (eq:profile-recurrence-denominator), and the fixed depth $h$ give a starting point $n_0\in S_r$ such that $$\mathbb P\{n_0u_1\cdots u_j\in S_r
+For the $j$th switch, sample $s_{j,1},s_{j,2}$ independently with law $\sigma_{j,r}$, independently also for different $j$, and put $u_j=s_{j,1}s_{j,2}^{-1}$. Its law is $\sigma_{j,r}*\check\sigma_{j,r}$. Apply Lemma 4.2 in the unimodular group $N$ with the compact set $Q_r$, the Borel set $S_r$, and these increment laws. The mass bound (eq:profile-good-mass), the denominator bound (eq:profile-recurrence-denominator), and the fixed depth $h$ give a starting point $n_0\in S_r$ such that $$\mathbb P\{n_0u_1\cdots u_j\in S_r
                    \text{ for every }1\le j\le h\}\ge e^{-o(r)}.$$ Thus every intermediate sheet in a successful sequence has a good profile.
 
-*From parameter measure to endpoint volume.* The successful interval parameters have Lebesgue measure at least $e^{-o(r)}$ in the fixed product cube, since the uniform product density is a fixed constant. In $E$-normalized logarithmic coordinates, the endpoint map for the increments is a polynomial of fixed degree with convergent bounded coefficients and a submersive limit, by our choice of scheme. Lemma 17, or equivalently Corollary 19, now gives accessible endpoint volume in $N$ at least $$\begin{equation}
+*From parameter measure to endpoint volume.* The successful interval parameters have Lebesgue measure at least $e^{-o(r)}$ in the fixed product cube, since the uniform product density is a fixed constant. In $E$-normalized logarithmic coordinates, the endpoint map for the increments is a polynomial of fixed degree with convergent bounded coefficients and a submersive limit, by our choice of scheme. Lemma 4.1, or equivalently Corollary 4.3, now gives accessible endpoint volume in $N$ at least $$\begin{equation}
 \label{eq:profile-accessible-volume}
  \exp\bigl(rP(E)-o(r)\bigr).
 \end{equation}$$ If necessary, restrict the successful parameters to a compact subset of half their measure; this preserves the estimates and makes the image measurable. Left multiplication by $n_0$ preserves the volume. The rank conclusion is a property of the full fixed polynomial map, established before the successful restriction.
 
-*Comparing source and image packing.* Take $d_p=\Delta_r z$ as pivot. For each prescribed generator increment, travel along $\Delta_r z\exp_D(rt v)$ to a point where its weight attains $s_i(E)$, perform the increment, and return to the pivot on the new sheet. Lemma 12 gives an $o(r)$-length switch at that point; the two $D$ legs have length $O(r)$. The difference of two interval parameters is a single generator increment. We therefore do not need a good profile at the algebraic midpoint of $s_1s_2^{-1}$.
+*Comparing source and image packing.* Take $d_p=\Delta_r z$ as pivot. For each prescribed generator increment, travel along $\Delta_r z\exp_D(rt v)$ to a point where its weight attains $s_i(E)$, perform the increment, and return to the pivot on the new sheet. Lemma 3.5 gives an $o(r)$-length switch at that point; the two $D$ legs have length $O(r)$. The difference of two interval parameters is a single generator increment. We therefore do not need a good profile at the algebraic midpoint of $s_1s_2^{-1}$.
 
 All sheet states at which a $D$ leg is traversed belong to $S_r$. The images of these legs consequently have heights in $$\pi F(x)+r\bigl(f(J)+o(1)\bigr).$$ The short switches contribute only $o(r)$ height errors by Lipschitzness. The finite concatenation has length $O(r)$, begins at $xn_0d_p$, and ends at the fixed $D$ position $d_p$ on one of the accessible sheets.
 
-By Lemma 15, the endpoint volume (eq:profile-accessible-volume) gives at least $\exp(rP(E)-o(r))$ source points separated by any prescribed fixed large constant. Choose this constant so their quasi-isometry images remain separated. Their image paths have a common start, length $O(r)$, and relative heights in $r(f(J)-f(z)+o(1))$, since the starting profile value is $f_{r,x,n_0}(z)=f(z)+o(1)$. The compact set $f(J)-f(z)$ contains zero; enlarging it by a ball of radius tending to zero absorbs the error. Lemma 13, translation invariance of $P$, and its continuity for Hausdorff distance give the upper bound $\exp(rP(f(J))+o(r))$ for the same separated points. Taking logarithms and dividing by $r$ proves (eq:profile-segment-volume). When $\pi v=0$ the claimed lower bound is zero; it is also immediate from nonnegativity of $P$. ◻
+By Lemma 3.8, the endpoint volume (eq:profile-accessible-volume) gives at least $\exp(rP(E)-o(r))$ source points separated by any prescribed fixed large constant. Choose this constant so their quasi-isometry images remain separated. Their image paths have a common start, length $O(r)$, and relative heights in $r(f(J)-f(z)+o(1))$, since the starting profile value is $f_{r,x,n_0}(z)=f(z)+o(1)$. The compact set $f(J)-f(z)$ contains zero; enlarging it by a ball of radius tending to zero absorbs the error. Lemma 3.6, translation invariance of $P$, and its continuity for Hausdorff distance give the upper bound $\exp(rP(f(J))+o(r))$ for the same separated points. Taking logarithms and dividing by $r$ proves (eq:profile-segment-volume). When $\pi v=0$ the claimed lower bound is zero; it is also immediate from nonnegativity of $P$. ◻
 
 ### A deterministic affinity criterion
 
 We now use the two segment inequalities twice. At infinitesimal scale they force the horizontal derivative to be $A\pi$ for a measurable label $A\in\mathcal A$. On whole segments, equality between support and positive variation fixes the weight signs along directions avoiding every weight hyperplane. The closures of the cones determined by these signs have extremal rays; passage to those directions gives enough affine line restrictions to obtain smoothness. The derivative label is consequently continuous, hence constant on the connected domain. The following criterion isolates this deterministic argument.
 
-**Lemma 33** (Affinity criterion). *Let $f:\mathcal U_\delta\to W$ be continuous and locally Lipschitz along horizontal segments, with locally uniform bounds for unit horizontal velocities. Suppose that, for every segment $J=\{z\exp_\infty(tv):0\le t\le T\}\Subset\mathcal U_\delta$, $T>0$, both $$\begin{equation}
+**Lemma 6.6** (Affinity criterion). *Let $f:\mathcal U_\delta\to W$ be continuous and locally Lipschitz along horizontal segments, with locally uniform bounds for unit horizontal velocities. Suppose that, for every segment $J=\{z\exp_\infty(tv):0\le t\le T\}\Subset\mathcal U_\delta$, $T>0$, both $$\begin{equation}
 \label{eq:affinity-two-inequalities}
  \frac{f(z\exp_\infty(Tv))-f(z)}{T}
        \in\operatorname{conv}(\mathcal A\pi v),
@@ -883,7 +883,7 @@ For a word basis $\mathcal B$, let $m_i(\mathcal B)$ count all occurrences of $X
                   +\int_{t_i}^T(q_i(t))_+\,dt.
 \end{equation}$$ Consequently a negative derivative cannot occur, on a set of positive measure, before a positive derivative. On this interval each weight’s positive-sign indicator is nonincreasing, up to null sets.
 
-By Lemma 9, pullback by every label permutes the distinct oriented generator-weight rays. Genericity therefore makes every $q_i$ nonzero almost everywhere, and the number of positive signs among those distinct rays is independent of the label $B$. A finite collection of nonincreasing indicators with constant sum has each indicator constant almost everywhere. Thus all weight signs are constant along the line, on the interval under consideration. Applying this on a countable exhaustion of its open interval in $\mathcal U_\delta$ shows the following: if $w$ lies in a chamber of the generator-weight hyperplane arrangement, then almost all labels along the line send that chamber to the same chamber. Here each line meets $\mathcal U_\delta$ in an interval because its projected height moves linearly through a convex set.
+By Lemma 3.2, pullback by every label permutes the distinct oriented generator-weight rays. Genericity therefore makes every $q_i$ nonzero almost everywhere, and the number of positive signs among those distinct rays is independent of the label $B$. A finite collection of nonincreasing indicators with constant sum has each indicator constant almost everywhere. Thus all weight signs are constant along the line, on the interval under consideration. Applying this on a countable exhaustion of its open interval in $\mathcal U_\delta$ shows the following: if $w$ lies in a chamber of the generator-weight hyperplane arrangement, then almost all labels along the line send that chamber to the same chamber. Here each line meets $\mathcal U_\delta$ in an interval because its projected height moves linearly through a convex set.
 
 *Extremal directions have constant horizontal derivative.* The chambers just used are the connected components of $W\setminus\bigcup_i\ker\alpha_i$. Their closures are pointed polyhedral cones, since the weights span $W^*$. Let $w\ne0$ span an extremal ray $R$ of one of these closed cones, and choose a horizontal lift $v\in V$.
 
@@ -902,17 +902,17 @@ The associated graded Lie algebra of $D$ is generated by its first layer $V$. He
 
 The horizontal derivative is now continuous. Its almost-everywhere membership in the finite set $\{A\pi:A\in\mathcal A\}$ from (eq:affinity-label-field) extends to every point, since a full-measure subset is dense. The domain is connected, so that derivative is one constant $A\pi$. Every horizontal derivative of $f-A\pi$ vanishes; the same is then true for iterated brackets. Bracket generation makes its entire differential zero, and connectedness gives $f-A\pi=b$ for one constant $b\in W$. ◻
 
-**Proposition 34** (Affine profile limits). *For every fixed $\delta$ with $0<c\delta<1/2$ and every sequence in Definition 28, the profile laws are relatively compact. Every function in the support of every limiting law has the form $$\begin{equation}
+**Proposition 6.7** (Affine profile limits). *For every fixed $\delta$ with $0<c\delta<1/2$ and every sequence in Definition 6.1, the profile laws are relatively compact. Every function in the support of every limiting law has the form $$\begin{equation}
 \label{eq:affine-profile-limit}
  f(z)=A\pi z+b\quad(z\in\mathcal U_\delta),
  \qquad A\in\mathcal A,\quad b\in W.
 \end{equation}$$*
 
-*Proof.* Relative compactness and horizontal Lipschitz regularity were proved after Definition 28. Lemmas 31 and 32 supply both assumptions of Lemma 33 on every segment. That lemma gives (eq:affine-profile-limit). ◻
+*Proof.* Relative compactness and horizontal Lipschitz regularity were proved after Definition 6.1. Lemmas 6.4 and 6.5 supply both assumptions of Lemma 6.6 on every segment. That lemma gives (eq:affine-profile-limit). ◻
 
 We record precisely the uniform consequence of this supported-law statement that will be used for additional suffixes. It does not yet select a single affine function for a whole chart.
 
-**Corollary 35** (Distance to the affine class). *Fix $\delta$ as above, a function $\varepsilon(r)\ge0$ tending to zero, a nonempty compact set $Z\subset\mathcal U_\delta$, and $\eta>0$. Uniformly over the fixed family of map pairs, all $x\in G$, and all deterministic $k_0\in B_r((1+\delta)\mathcal C,e^{r\varepsilon(r)})$, $$\begin{equation}
+**Corollary 6.8** (Distance to the affine class). *Fix $\delta$ as above, a function $\varepsilon(r)\ge0$ tending to zero, a nonempty compact set $Z\subset\mathcal U_\delta$, and $\eta>0$. Uniformly over the fixed family of map pairs, all $x\in G$, and all deterministic $k_0\in B_r((1+\delta)\mathcal C,e^{r\varepsilon(r)})$, $$\begin{equation}
 \label{eq:distance-to-affine-class}
  \mathbb P_a\left\{
   \min_{A\in\mathcal A}\inf_{b\in W}
@@ -922,7 +922,7 @@ We record precisely the uniform consequence of this supported-law statement that
 
 *Proof.* For a continuous function on $Z$, its distance in the supremum norm to the set of restrictions of $A\pi+b$ is a continuous, $1$-Lipschitz function of that continuous function. The affine restriction set is closed: take a subsequence with fixed $A$, and evaluate at one point of $Z$ to see that the offsets converge.
 
-If (eq:distance-to-affine-class) failed, there would be a sequence of maps, basepoints, and deterministic allowed suffixes for which the displayed probability is bounded below by a positive constant. Profile compactness supplies a subsequential law limit. Proposition 34 supports that limit on the affine class. The event whose probability is bounded below is closed, so the Portmanteau inequality is a contradiction.
+If (eq:distance-to-affine-class) failed, there would be a sequence of maps, basepoints, and deterministic allowed suffixes for which the displayed probability is bounded below by a positive constant. Profile compactness supplies a subsequential law limit. Proposition 6.7 supports that limit on the affine class. The event whose probability is bounded below is closed, so the Portmanteau inequality is a contradiction.
 
 For an independent random suffix, condition on its value. The bad probability is an average of deterministic bad probabilities, and hence is bounded by the same supremum, which tends to zero. For a compact exhaustion of $\mathcal U_\delta$, the zero sets of the continuous affine-distance functions are closed. For each compact in the exhaustion and each $\eta>0$, the Portmanteau inequality for the open event that this distance exceeds $\eta$ shows that its limiting probability is zero. Thus every limiting law is supported on functions affine on all these compact sets. Use a constant-label subsequence and evaluate at a fixed point to see that their labels and offsets are compatible across the exhaustion; equivalently, the class of functions affine on the entire domain is closed in $C_{\mathrm{loc}}(\mathcal U_\delta,W)$.
 
@@ -930,11 +930,11 @@ The function $\varepsilon(r)$ was fixed before taking the limit. This assertion 
 
 ## Agreement of neighboring linear labels
 
-The affine profiles of Proposition 34 may initially have different linear parts, or *labels*, on different sheets. We now exclude that possibility for sheets joined by one generator step of the enlarged chart width. The argument uses only the local affine profiles. In particular, it does not use a global sublinear estimate, or equality of their affine offsets.
+The affine profiles of Proposition 6.7 may initially have different linear parts, or *labels*, on different sheets. We now exclude that possibility for sheets joined by one generator step of the enlarged chart width. The argument uses only the local affine profiles. In particular, it does not use a global sublinear estimate, or equality of their affine offsets.
 
-We retain the polytope $\mathcal C$, the domain $\mathcal U_\delta$, and the profiles $f_{r,x,n}$ from Definition 28. All limits below are along sequences $r\to\infty$. A factor $e^{o(r)}$ has one common vanishing envelope throughout each finite construction. The constants defining the family of Lipschitz quasi-isometry pairs are fixed.
+We retain the polytope $\mathcal C$, the domain $\mathcal U_\delta$, and the profiles $f_{r,x,n}$ from Definition 6.1. All limits below are along sequences $r\to\infty$. A factor $e^{o(r)}$ has one common vanishing envelope throughout each finite construction. The constants defining the family of Lipschitz quasi-isometry pairs are fixed.
 
-**Proposition 36** (Neighboring labels). *There is $\delta_1>0$, depending only on the fixed group and the uniform quasi-isometry bounds, with the following property. Fix $0<\delta\leq\delta_1$. Let $F$, $x$, and the following suffixes and steps vary with $r$: $$\begin{gathered}
+**Proposition 7.1** (Neighboring labels). *There is $\delta_1>0$, depending only on the fixed group and the uniform quasi-isometry bounds, with the following property. Fix $0<\delta\leq\delta_1$. Let $F$, $x$, and the following suffixes and steps vary with $r$: $$\begin{gathered}
  a\sim\frac{1_{B_r(\mathcal C)}}{\mathop{\mathrm{vol}}B_r(\mathcal C)}\,dn,
  \qquad n=ak_0,\qquad
  k_0\in B_r((1+\delta)\mathcal C,e^{o(r)}),\\
@@ -946,7 +946,7 @@ The contradiction comes from reflecting an inward height segment at a facet of $
 
 We will alternate finite sequences of switches on the two sheets. Their source terminal points remain reachable over $E$, so their separated count has exponent at most $P(E)$. To force the larger target exponent, we retain a large joint volume of successive endpoints. The polynomial image estimate then turns the corresponding target increments into terminal volume with exponent $2P(E)$. The next lemma supplies the intervening passage from separated endpoint tuples to volume in lifted $N$ coordinates, allowing $N\cap D\ne\{1\}$. Write $q:N\rtimes D\to G$ for the multiplication map.
 
-**Lemma 37** (Volume from endpoint tuples). *Fix a positive integer $h$ and compact sets $E_1,\ldots,E_h\subset W$ containing $0$. Suppose that, for each $r$, there are $M_r$ tuples $(y_1,\ldots,y_h)\in G^h$, separated by a sufficiently large fixed constant in the maximum product metric. Let $y_0$ be a common basepoint. Suppose each tuple admits lifts relative to $y_0$ of the form $$y_0^{-1}y_j=q(U_1\cdots U_j,d_j),\qquad
+**Lemma 7.2** (Volume from endpoint tuples). *Fix a positive integer $h$ and compact sets $E_1,\ldots,E_h\subset W$ containing $0$. Suppose that, for each $r$, there are $M_r$ tuples $(y_1,\ldots,y_h)\in G^h$, separated by a sufficiently large fixed constant in the maximum product metric. Let $y_0$ be a common basepoint. Suppose each tuple admits lifts relative to $y_0$ of the form $$y_0^{-1}y_j=q(U_1\cdots U_j,d_j),\qquad
  U_j\in B_r(E_j,e^{o(r)}),\qquad
  |d_j|_D\leq Cr,\quad \|\pi d_j\|=o(r),$$ with common bounds for all tuples. Then there is a measurable set $\mathcal T_r\subset N^h$ of increments satisfying the same box bounds, with possibly larger subexponential factors, such that $$\begin{equation}
 \label{eq:tuple-lift-volume}
@@ -964,16 +964,16 @@ For completeness, consider two admissible pairs $(u,d)$ and $(\widetilde u,\wide
 \label{eq:tuple-overlap}
  u^{-1}\widetilde u=\mathop{\mathrm{Ad}}_d(a)z,
  \qquad z=d b\widetilde d^{-1}\in D\cap N.
-\end{equation}$$ The first factor has log norm at most $e^{o(r)}$. The second has $D$-length $O(r)$ and hence polynomial log coordinates, by Lemma 6. The logarithm of their product is therefore bounded by $e^{o(r)}$. Once one admissible pair is fixed, all the other $N$ coordinates in the ball lie in a left translate of an $N$ log ball of radius $e^{o(r)}$. Its Haar volume is $e^{o(r)}$. This is also the specific instance of Lemma 16 needed here. Notice that (eq:tuple-overlap) bounds the entire overlap, without assuming it is central or discrete. ◻
+\end{equation}$$ The first factor has log norm at most $e^{o(r)}$. The second has $D$-length $O(r)$ and hence polynomial log coordinates, by Lemma 2.2. The logarithm of their product is therefore bounded by $e^{o(r)}$. Once one admissible pair is fixed, all the other $N$ coordinates in the ball lie in a left translate of an $N$ log ball of radius $e^{o(r)}$. Its Haar volume is $e^{o(r)}$. This is also the specific instance of Lemma 3.9 needed here. Notice that (eq:tuple-overlap) bounds the entire overlap, without assuming it is central or discrete. ◻
 
-*Proof of Proposition 36.* Both profiles are covered by Proposition 34, since multiplying the allowed suffix by $k$ preserves its enlarged box bound. Suppose the asserted equality of labels fails for arbitrarily small positive $\delta$. We explain first the limiting geometry and then compare source and target volumes.
+*Proof of Proposition 7.1.* Both profiles are covered by Proposition 6.7, since multiplying the allowed suffix by $k$ preserves its enlarged box bound. Suppose the asserted equality of labels fails for arbitrarily small positive $\delta$. We explain first the limiting geometry and then compare source and target volumes.
 
 ##### A reflection at a facet.
 
 Choose violating $\delta\to0$. Passing to a subsequence fixes the letter $X_i$ and distinct labels $A_1,A_2\in\mathcal A$. Compactness of the profiles allows their offsets to converge to $b_1,b_2$. Diagonalize in the scales so that there are Borel sets $$Q_r=B_r(\mathcal C)k_0,\qquad S_r\subset Q_r,\qquad
  \frac{\mathop{\mathrm{vol}}S_r}{\mathop{\mathrm{vol}}Q_r}\geq e^{-o(r)},$$ on which the two profiles converge to $A_1\pi z+b_1$ and $A_2\pi z+b_2$ on every required compact set over $\mathcal C$. To justify the mass assertion, fix each approximation tolerance first. A neighborhood of a point in a limiting support has positive probability. Take its scale sufficiently large that the negative logarithm of this probability divided by $r$ is arbitrarily small, then decrease the tolerance. A compact exhaustion permits any later fixed finite collection of paths. The domains $\mathcal U_\delta$ exhaust the inverse image of $\operatorname{int}\mathcal C$; equicontinuity on compact subsets of $D_\infty$ extends this convergence to the boundary along the same diagonal. Also $k_0,k\in B_r(\mathcal C,e^{o(r)})$ on this diagonal.
 
-At a height in the facet $$H_i=\{w\in\mathcal C:\alpha_i(w)=s_i(\mathcal C)\},$$ the points on the two sheets are a distance $o(r)$ apart: conjugate the step by a $D$ position at that height and use Lemma 11. Thus the limiting affine maps agree on the relative interior of the entire facet. Their linear parts satisfy $$A_1^{-1}A_2 v=v\qquad(v\in\ker\alpha_i).$$ Choose an inner product invariant under the finite group $\mathcal A$. An orthogonal map fixing a hyperplane pointwise is either the identity or its orthogonal reflection. Since $A_1\ne A_2$, the map $A_1^{-1}A_2$ is this reflection.
+At a height in the facet $$H_i=\{w\in\mathcal C:\alpha_i(w)=s_i(\mathcal C)\},$$ the points on the two sheets are a distance $o(r)$ apart: conjugate the step by a $D$ position at that height and use Lemma 3.4. Thus the limiting affine maps agree on the relative interior of the entire facet. Their linear parts satisfy $$A_1^{-1}A_2 v=v\qquad(v\in\ker\alpha_i).$$ Choose an inner product invariant under the finite group $\mathcal A$. An orthogonal map fixing a hyperplane pointwise is either the identity or its orthogonal reflection. Since $A_1\ne A_2$, the map $A_1^{-1}A_2$ is this reflection.
 
 Let $p_0$ be the contact point in the relative interior of $H_i$ and let $v$ be its reflection normal, chosen with $\alpha_i(v)>0$. For a sufficiently small fixed $\epsilon>0$ put $$E_0=[-\epsilon v,0],\qquad E=p_0+E_0\subset\mathcal C,
  \qquad E'_1=A_1E_0,\qquad E'_2=A_2E_0=-A_1E_0.$$ The common affine value at $p_0$ is the target pivot. Translation invariance and segment homogeneity of $P$ give $$\begin{equation}
@@ -992,15 +992,15 @@ We choose the source schemes and their number before restricting parameters to g
 
 The number of bundles is determined by multiplication in the target. Consider the polynomial map multiplying alternating increments from the two target boxes, with output normalized to $E'_1\cup E'_2$. For a sufficiently large fixed number $h$ of increments, its limiting map is submersive. Indeed, every union-scaled generator attains its support maximum in one of the two sets. Its limiting vector therefore belongs to the image of the corresponding limiting embedding. These vectors bracket-generate the union-normalized limiting algebra. Finite products of exponentials from the two embedding images have a submersive endpoint map: their conjugates span the generated Lie algebra, and one inserts variable increments with those conjugates as differentials. Inserting identity factors makes the product alternating. Fix such an $h$. This rank property belongs to the full multiplication map, before any target increments have been selected.
 
-For each of the $h$ source bundles, Lemma 10 supplies an $E$-normalized generator scheme with a submersive limiting product map. Represent its scalar parameters as independent differences of interval parameters. The schemes and their total number of switches are now fixed. These choices depend only on the normalized algebra data, not on $S_r$ or the support tolerances. Passing to this subsequence preserves the profile approximations and the bound $\mathop{\mathrm{vol}}S_r/\mathop{\mathrm{vol}}Q_r\geq e^{-o(r)}$. All the scaled $D$-legs lie in one compact subset over $\mathcal C$, including their facet pivots. The boundary convergence just established therefore controls their profiles.
+For each of the $h$ source bundles, Lemma 3.3 supplies an $E$-normalized generator scheme with a submersive limiting product map. Represent its scalar parameters as independent differences of interval parameters. The schemes and their total number of switches are now fixed. These choices depend only on the normalized algebra data, not on $S_r$ or the support tolerances. Passing to this subsequence preserves the profile approximations and the bound $\mathop{\mathrm{vol}}S_r/\mathop{\mathrm{vol}}Q_r\geq e^{-o(r)}$. All the scaled $D$-legs lie in one compact subset over $\mathcal C$, including their facet pivots. The boundary convergence just established therefore controls their profiles.
 
-Apply backward recurrence to the individual switches in these bundles. For a first-sheet switch with interval law $\sigma$, the increment law is $\sigma*\check\sigma$. For a second-sheet switch it is $\sigma_k*\check\sigma_k$, where $\sigma_k=(\mathop{\mathrm{Ad}}_k)_*\sigma$ is the conjugated interval law. Thus all switches have the form required by Lemma 18, with a depth independent of $r$.
+Apply backward recurrence to the individual switches in these bundles. For a first-sheet switch with interval law $\sigma$, the increment law is $\sigma*\check\sigma$. For a second-sheet switch it is $\sigma_k*\check\sigma_k$, where $\sigma_k=(\mathop{\mathrm{Ad}}_k)_*\sigma$ is the conjugated interval law. Thus all switches have the form required by Lemma 4.2, with a depth independent of $r$.
 
-Every recurrence denominator in Lemma 18 is at most $e^{o(r)}\mathop{\mathrm{vol}}Q_r$. Indeed the supports in question are products of a fixed number of $k_0^{\pm1}$, $k^{\pm1}$, and generator intervals fitting the $\mathcal C$ widths, all with subexponential factors. The box calculus bounds the volume of the corresponding support enlargements by $e^{o(r)}\mathop{\mathrm{vol}}B_r(\mathcal C)$. Hence backward recurrence supplies a nonempty Borel subset of $S_r$ such that each initial state in that subset has conditional successful parameter probability at least $e^{-o(r)}$, with every intermediate pair state in $S_r$. Fix one such state $n_0$.
+Every recurrence denominator in Lemma 4.2 is at most $e^{o(r)}\mathop{\mathrm{vol}}Q_r$. Indeed the supports in question are products of a fixed number of $k_0^{\pm1}$, $k^{\pm1}$, and generator intervals fitting the $\mathcal C$ widths, all with subexponential factors. The box calculus bounds the volume of the corresponding support enlargements by $e^{o(r)}\mathop{\mathrm{vol}}B_r(\mathcal C)$. Hence backward recurrence supplies a nonempty Borel subset of $S_r$ such that each initial state in that subset has conditional successful parameter probability at least $e^{-o(r)}$, with every intermediate pair state in $S_r$. Fix one such state $n_0$.
 
-Apply Corollary 19 to the map from all bundle parameters to the tuple of their products *before* the conjugations by $k$ and before accumulation. The normalized map is the product of $h$ submersive limiting polynomial maps. The normalized pairs of interval parameters have a fixed bounded joint density with respect to Lebesgue measure. Thus the successful probability just proved gives successful Lebesgue measure at least $e^{-o(r)}$, even though the restricted coordinates are correlated. The image consequently contains a compact set of $N^h$ Haar volume at least $e^{rhP(E)-o(r)}$. Conjugation by $k$ preserves Haar on $N$, and the change from successive increments to successive states is triangular and Haar preserving. Consequently the admissible tuples $(n_1,\ldots,n_h)$ of bundle-end states have the same lower volume. This application takes place before conjugation, so it requires no coefficient bound for a conjugation written in $E$-normalized coordinates.
+Apply Corollary 4.3 to the map from all bundle parameters to the tuple of their products *before* the conjugations by $k$ and before accumulation. The normalized map is the product of $h$ submersive limiting polynomial maps. The normalized pairs of interval parameters have a fixed bounded joint density with respect to Lebesgue measure. Thus the successful probability just proved gives successful Lebesgue measure at least $e^{-o(r)}$, even though the restricted coordinates are correlated. The image consequently contains a compact set of $N^h$ Haar volume at least $e^{rhP(E)-o(r)}$. Conjugation by $k$ preserves Haar on $N$, and the change from successive increments to successive states is triangular and Haar preserving. Consequently the admissible tuples $(n_1,\ldots,n_h)$ of bundle-end states have the same lower volume. This application takes place before conjugation, so it requires no coefficient bound for a conjugation written in $E$-normalized coordinates.
 
-By Lemma 15, the corresponding tuples $$\bigl(F(xn_1d_p),\ldots,F(xn_hd_p)\bigr)$$ have a separated-count lower bound $e^{rhP(E)-o(r)}$. Take the source separation sufficiently large that the quasi-isometry preserves a fixed target separation. On the source side each terminal point $xn_hd_p$ is reachable from $xn_0d_p$ by a path of length $O(r)$ whose relative heights lie in $r(E_0+o(1))$. Use the $D$ legs over $E$ and return to the pivot after each generator switch. Second-sheet bundles use $o(r)$ bridges at the pivot. Lemma 13 therefore bounds the covering number of all source terminal points by $$\begin{equation}
+By Lemma 3.8, the corresponding tuples $$\bigl(F(xn_1d_p),\ldots,F(xn_hd_p)\bigr)$$ have a separated-count lower bound $e^{rhP(E)-o(r)}$. Take the source separation sufficiently large that the quasi-isometry preserves a fixed target separation. On the source side each terminal point $xn_hd_p$ is reachable from $xn_0d_p$ by a path of length $O(r)$ whose relative heights lie in $r(E_0+o(1))$. Use the $D$ legs over $E$ and return to the pivot after each generator switch. Second-sheet bundles use $o(r)$ bridges at the pivot. Lemma 3.6 therefore bounds the covering number of all source terminal points by $$\begin{equation}
 \label{eq:source-reflection-count}
  e^{rP(E)+o(r)}
 \end{equation}$$ at every fixed radius.
@@ -1009,23 +1009,23 @@ By Lemma 15, the corresponding tuples $$\bigl(F(xn_1d_p),\ldots,F(xn_hd_p)\bigr
 
 Put $y_j=F(xn_jd_p)$. The successful profiles imply that the transition from $y_{j-1}$ to $y_j$ has a path of length $O(r)$ with relative height set $r(E'_{\tau(j)}+o(1))$, where $\tau(j)$ alternates between $1$ and $2$. All pivot height differences are $o(r)$, since the two limiting affine profiles agree at $p_0$ and every intermediate state is good. Choose lifts of these paths. On accumulating them, the preceding $D$ factors have height $o(r)$ and length $O(r)$; their conjugations preserve the indicated box widths up to subexponential factors. The endpoint lifts thus have the form $$(u'_1\cdots u'_j,d'_j),\qquad
  u'_j\in B_r(E'_{\tau(j)},e^{o(r)}),\qquad
- |d'_j|_D=O(r),\quad \pi d'_j=o(r).$$ Apply Lemma 37 to the separated target tuples. It gives a measurable increment set of Haar volume at least $e^{rhP(E)-o(r)}$. Dividing each factor by its box determinant shows that this set has Lebesgue measure at least $e^{-o(r)}$ in the joint individual-box log coordinates. These coordinates lie in a cube of radius $e^{o(r)}$.
+ |d'_j|_D=O(r),\quad \pi d'_j=o(r).$$ Apply Lemma 7.2 to the separated target tuples. It gives a measurable increment set of Haar volume at least $e^{rhP(E)-o(r)}$. Dividing each factor by its box determinant shows that this set has Lebesgue measure at least $e^{-o(r)}$ in the joint individual-box log coordinates. These coordinates lie in a cube of radius $e^{o(r)}$.
 
 Apply the alternating multiplication map used to choose $h$, with output normalized to $E'_1\cup E'_2$. Its degree is fixed, its coefficients are bounded by the box calculus, and its limit is submersive by that earlier choice. These properties concern the full map and therefore remain available for the measurable increment set just obtained.
 
-Lemma 17, applied to the measurable increment set, gives a compact set of terminal $N$ coordinates of volume at least $$e^{rP(E'_1\cup E'_2)-o(r)}=e^{2rP(E)-o(r)}.$$ Every such terminal coordinate has an accompanying $D$ coordinate of length $O(r)$ and height $o(r)$ projecting near an image terminal. The last assertion of Lemma 37 bounds its volume over any fixed-radius projected ball by $e^{o(r)}$. But (eq:source-reflection-count) and the quasi-isometry cover all image terminals by only $e^{rP(E)+o(r)}$ fixed-radius balls. This is a contradiction because $P(E)>0$. The labels therefore agree for every sufficiently small fixed $\delta$, as asserted. ◻
+Lemma 4.1, applied to the measurable increment set, gives a compact set of terminal $N$ coordinates of volume at least $$e^{rP(E'_1\cup E'_2)-o(r)}=e^{2rP(E)-o(r)}.$$ Every such terminal coordinate has an accompanying $D$ coordinate of length $O(r)$ and height $o(r)$ projecting near an image terminal. The last assertion of Lemma 7.2 bounds its volume over any fixed-radius projected ball by $e^{o(r)}$. But (eq:source-reflection-count) and the quasi-isometry cover all image terminals by only $e^{rP(E)+o(r)}$ fixed-radius balls. This is a contradiction because $P(E)>0$. The labels therefore agree for every sufficiently small fixed $\delta$, as asserted. ◻
 
 The preceding comparison leaves the offsets undetermined. For fixed $\delta$, a generator step can require a height exceeding the facet by order $\delta r$; co-location alone would therefore leave an error of order $\delta$ in the normalized affine offsets. The next section eliminates this error by a separate quotient-volume comparison.
 
 ## Comparing the offsets of neighboring sheets
 
-Proposition 36 gives a common linear label for neighboring sheet profiles. It does not yet identify their constant terms. At a fixed positive chart enlargement, the direct bridge between the sheets can have length proportional to that enlargement times the scale. We retain this error and compare volumes in suitable nilpotent quotients. Their Haar multipliers will detect each component of the difference of the offsets.
+Proposition 7.1 gives a common linear label for neighboring sheet profiles. It does not yet identify their constant terms. At a fixed positive chart enlargement, the direct bridge between the sheets can have length proportional to that enlargement times the scale. We retain this error and compare volumes in suitable nilpotent quotients. Their Haar multipliers will detect each component of the difference of the offsets.
 
 ### Quotients associated to cones of weights
 
 We first construct the quotients used in the comparison. A word in the generators $X_i$ is called *pure for $S$* if every letter has weight in $S$, and *mixed for $S$* otherwise. These terms will always refer to the cone specified in the same argument.
 
-**Lemma 38** (Cone quotients and their Haar multipliers). *Let $S\subset W^*$ be either the closed positive ray generated by a generator weight $\alpha$, or the closed cone generated by two linearly independent generator weights $\alpha,\lambda$. The span $\mathfrak i_S$ of the mixed words is a $\mathfrak d$-invariant ideal of $\mathfrak n$ containing $\mathfrak d\cap\mathfrak n$. Put $$I_S=\exp_N(\mathfrak i_S),\qquad L_S=N/I_S.$$ The group $I_S$ is closed, and $L_S$ is connected, simply connected, and nilpotent. Every compact subset of $L_S$ has compact lifts in $N$ and hence in $G$. There is a well-defined action of $G$ on $L_S$ under which $N$ acts by left translations and $D$ acts by its induced conjugation automorphisms. Write $$p_S(g)=g\cdot 1_{L_S}.$$ Then $p_S(gh)=g\cdot p_S(h)$ and the stabilizer of $1_{L_S}$ is $I_SD$. There is a linear form $\ell_S\in W^*$ such that, for every Haar-measurable $E\subset L_S$, $$\begin{equation}
+**Lemma 8.1** (Cone quotients and their Haar multipliers). *Let $S\subset W^*$ be either the closed positive ray generated by a generator weight $\alpha$, or the closed cone generated by two linearly independent generator weights $\alpha,\lambda$. The span $\mathfrak i_S$ of the mixed words is a $\mathfrak d$-invariant ideal of $\mathfrak n$ containing $\mathfrak d\cap\mathfrak n$. Put $$I_S=\exp_N(\mathfrak i_S),\qquad L_S=N/I_S.$$ The group $I_S$ is closed, and $L_S$ is connected, simply connected, and nilpotent. Every compact subset of $L_S$ has compact lifts in $N$ and hence in $G$. There is a well-defined action of $G$ on $L_S$ under which $N$ acts by left translations and $D$ acts by its induced conjugation automorphisms. Write $$p_S(g)=g\cdot 1_{L_S}.$$ Then $p_S(gh)=g\cdot p_S(h)$ and the stabilizer of $1_{L_S}$ is $I_SD$. There is a linear form $\ell_S\in W^*$ such that, for every Haar-measurable $E\subset L_S$, $$\begin{equation}
  \mathop{\mathrm{vol}}_{L_S}(g\cdot E)
    =e^{\ell_S(\pi g)}\mathop{\mathrm{vol}}_{L_S}(E).
  \label{eq:cone-haar-multiplier}
@@ -1039,7 +1039,7 @@ The action of $N\rtimes D$ on $L_S$ is $$(n,d)\cdot(xI_S)=n(dxd^{-1})I_S.$$ The 
 
 Translations by $N$ preserve quotient Haar measure. The determinant of the $D$-action is the exponential of its trace character; its unipotent parts have determinant one. The weight description thus gives (eq:cone-haar-multiplier). To check its positivity assertion, project to the abelianization of $\mathfrak n$. The image of $\mathfrak i_S$ there is exactly the span of the outside generator images. The inside generator images remain linearly independent in the quotient abelianization. They can be included in a basis of $\mathfrak n/\mathfrak i_S$ selected from pure words. Summing that basis’s weights proves the asserted integral combination. Every inside weight in a two-generator cone is a nonnegative real combination of its two defining weights, and each defining generator itself survives. Both extremal coefficients are therefore positive. ◻
 
-For a ray we also use the notation $I_\alpha,L_\alpha,p_\alpha,\ell_\alpha$. These objects depend on the oriented ray, rather than its representative. For $A\in\mathcal A$ and a cone $S$, put $S'=(A^*)^{-1}S$. Lemma 9 ensures that $S'$ is a cone of the same permitted kind, defined by the corresponding target generator rays.
+For a ray we also use the notation $I_\alpha,L_\alpha,p_\alpha,\ell_\alpha$. These objects depend on the oriented ray, rather than its representative. For $A\in\mathcal A$ and a cone $S$, put $S'=(A^*)^{-1}S$. Lemma 3.2 ensures that $S'$ is a cone of the same permitted kind, defined by the corresponding target generator rays.
 
 ### Ideal boxes and a covering with controlled cardinality
 
@@ -1059,7 +1059,7 @@ Select a maximal-width basis of $\mathfrak i_S$ from mixed words and use it to d
  \mathop{\mathrm{vol}}_I B^I_r(T_j,L)\asymp L^{\dim I}e^{rP_j}
  \quad\text{for fixed }L>0.
  \label{eq:ideal-box-volume}
-\end{equation}$$ The normalized multiplication and word-expansion bounds of Lemma 8 apply to these ideal boxes as well: brackets of mixed words remain mixed, and their word widths add.
+\end{equation}$$ The normalized multiplication and word-expansion bounds of Lemma 3.1 apply to these ideal boxes as well: brackets of mixed words remain mixed, and their word widths add.
 
 We will also use coordinates separating this ideal from its quotient. Choose a linear section $\sigma:\mathfrak n/\mathfrak i_S\to\mathfrak n$ whose image is spanned by the selected pure words. The map $$\begin{equation}
  (i,z)\longmapsto i\exp_N\bigl(\sigma(\log_{L_S}z)\bigr)
@@ -1073,7 +1073,7 @@ We will also use coordinates separating this ideal from its quotient. Choose a l
  \label{eq:ideal-section-boxes}
 \end{equation}$$ where the envelope may be enlarged on either side. To see the forward implication, use the adapted maximal basis: projection retains only its zero-width pure coordinates. Multiplying by the inverse section then leaves an ideal element in the same enlarged box. Conversely, the section of a subexponential quotient log ball lies in the zero-width part of the box, and multiplication gives the assertion.
 
-**Lemma 39** (Strict-width covering and absorption). *Fix the cone, radii, and a letter $X_i$ with weight $\alpha\in S$. Fix also $M>0$. For all sufficiently small fixed $\delta>0$, the following claims hold along every sequence $r\to\infty$. Suppose $$k_q=\exp(t_qX_i),\qquad |t_q|\le e^{M\delta r+o(r)}.$$ There is a measurable partition of $B^I_r(T_1)$ into sets indexed by anchors $i_\kappa\in B^I_r(T_1)$, with $$\begin{align}
+**Lemma 8.2** (Strict-width covering and absorption). *Fix the cone, radii, and a letter $X_i$ with weight $\alpha\in S$. Fix also $M>0$. For all sufficiently small fixed $\delta>0$, the following claims hold along every sequence $r\to\infty$. Suppose $$k_q=\exp(t_qX_i),\qquad |t_q|\le e^{M\delta r+o(r)}.$$ There is a measurable partition of $B^I_r(T_1)$ into sets indexed by anchors $i_\kappa\in B^I_r(T_1)$, with $$\begin{align}
  \text{tile}_\kappa&\subset i_\kappa k_q B^I_r(T_2,O(1))k_q^{-1},
  &\#\{\kappa\}&\le e^{r(P_1-P_2)+o(r)},
  \label{eq:cone-tiles}\\
@@ -1094,13 +1094,13 @@ For the last assertion write $u=i\exp_N\sigma(s)$, where $i\in B^I_r(T_2,e^{o(r)
 
 ### Conditioned probes and the offset comparison
 
-We retain the profiles of Definition 28: $$f_{r,x,n}(z)=\frac{\pi F(xn\Delta_rz)-\pi F(x)}r,
+We retain the profiles of Definition 6.1: $$f_{r,x,n}(z)=\frac{\pi F(xn\Delta_rz)-\pi F(x)}r,
  \qquad a\text{ uniform in }B_r(\mathcal C),\quad n=ak_0,$$ where $k_0\in B_r((1+\delta)\mathcal C,e^{o(r)})$ is independent of $a$. All subexponential bounds below use one common vanishing envelope for the finite constructions under consideration. The maps and basepoints may vary along the sequence. We use $$\mathcal U_\delta
   =\{z\in D_\infty:\pi z\in(1-c\delta)\operatorname{int}\mathcal C\}.$$
 
-**Proposition 40** (Equality of neighboring offsets). *There exists $\delta_2>0$ such that, for every fixed $0<\delta\le\delta_2$, the following holds. Let $r\to\infty$, let $F$ range over the fixed family of smoothed quasi-isometries, let $x\in G$ vary, and let $k_0$ be any allowed deterministic suffix. For a generator letter $X_i$, put $$k=\exp(tX_i),\qquad |t|\le e^{(1+\delta)r s_i(\mathcal C)+o(r)}.$$ Every pair in the support of any limiting joint law of $(f_{r,x,ak_0},f_{r,x,ak_0k})$ has identical affine restrictions to $\mathcal U_\delta$. Equivalently, on every fixed compact subset of that domain, the difference of these profiles tends to zero in probability. The conclusion also holds for suffixes and steps sampled independently of $a$, provided their bounds have a common vanishing envelope.*
+**Proposition 8.3** (Equality of neighboring offsets). *There exists $\delta_2>0$ such that, for every fixed $0<\delta\le\delta_2$, the following holds. Let $r\to\infty$, let $F$ range over the fixed family of smoothed quasi-isometries, let $x\in G$ vary, and let $k_0$ be any allowed deterministic suffix. For a generator letter $X_i$, put $$k=\exp(tX_i),\qquad |t|\le e^{(1+\delta)r s_i(\mathcal C)+o(r)}.$$ Every pair in the support of any limiting joint law of $(f_{r,x,ak_0},f_{r,x,ak_0k})$ has identical affine restrictions to $\mathcal U_\delta$. Equivalently, on every fixed compact subset of that domain, the difference of these profiles tends to zero in probability. The conclusion also holds for suffixes and steps sampled independently of $a$, provided their bounds have a common vanishing envelope.*
 
-*Proof.* Take $\delta$ below the threshold in Proposition 36. The two profiles in a limiting support then have the form $$h_1(z)=A\pi z+b_1,\qquad h_2(z)=A\pi z+b_2
+*Proof.* Take $\delta$ below the threshold in Proposition 7.1. The two profiles in a limiting support then have the form $$h_1(z)=A\pi z+b_1,\qquad h_2(z)=A\pi z+b_2
  \quad(z\in\mathcal U_\delta)$$ with one $A\in\mathcal A$. Fix such a pair and a subsequence whose joint laws converge to a law containing it in its support. It suffices to prove $b_1=b_2$. There are finitely many letters and labels, so these may be fixed after passing to a subsequence. Write $\alpha=\alpha_i$.
 
 ##### Choice of templates.
@@ -1114,7 +1114,7 @@ We will use the ray cone of $\alpha$, and then each cone generated by $\alpha$ a
 The comparison will balance three counts. We will construct at least $e^{rP_1-o(r)}$ separated source endpoints and assign them to at most $e^{r(P_1-P_2)+o(r)}$ tiles. For each tile we will prove an upper bound $$e^{r(P_2-\ell_{S'}(b_2-b_1))+o(r)}$$ for the separated image endpoints. The term $P_2$ comes from their ideal coordinates; the remaining term is the Haar multiplier on the quotient. Summing over tiles cancels $P_2$ and will force $\ell_{S'}(b_2-b_1)\le0$. The construction below arranges these two coordinate restrictions on the same endpoints.
 
 Normalize the source at $w_q$ using the exact automorphism $S_{-rw_q}$, and write $k_q=S_{-rw_q}k$. Since $\alpha(p_0)=s_i(\mathcal C)$, $$k_q=\exp(t_qX_i),\qquad
- |t_q|\le e^{(1+c')\delta r s_i(\mathcal C)+o(r)}.$$ Use Lemma 39 to partition $B^I_r(T_1)$, with anchors $i_\kappa$. Choose a fixed unit cube $J$ in $\mathfrak n/\mathfrak i_S$, and write $\sigma$ for the section used in (eq:ideal-section-coordinates).
+ |t_q|\le e^{(1+c')\delta r s_i(\mathcal C)+o(r)}.$$ Use Lemma 8.2 to partition $B^I_r(T_1)$, with anchors $i_\kappa$. Choose a fixed unit cube $J$ in $\mathfrak n/\mathfrak i_S$, and write $\sigma$ for the section used in (eq:ideal-section-coordinates).
 
 ##### Three paths chosen independently of the starting sheet.
 
@@ -1135,15 +1135,15 @@ The following three sheet changes can be generated with uniformly bounded number
        &&\text{using the template }w_q+T_+,\\
  n_{2,\kappa}&\longrightarrow n_2
        &&\text{using the template }w_q+T_2.
-\end{align*}$$ For the first, $i_1\exp_N\sigma(s)\in B_r(T_1,O(1))$ by (eq:ideal-section-boxes). For the second, the relative normalized increment is $k_q^{-1}i_\kappa k_q$, which satisfies (eq:cone-anchor). For the third it is $k_q^{-1}i_\kappa^{-1}i_1k_q\in B^I_r(T_2,O(1))$ by (eq:cone-tiles). Lemma 10, followed by $S_{rw_q}$, gives the stated generation with generator amplitudes at most $e^{rs_j(w_q+T_l)+o(r)}$ for the indicated template $l$.
+\end{align*}$$ For the first, $i_1\exp_N\sigma(s)\in B_r(T_1,O(1))$ by (eq:ideal-section-boxes). For the second, the relative normalized increment is $k_q^{-1}i_\kappa k_q$, which satisfies (eq:cone-anchor). For the third it is $k_q^{-1}i_\kappa^{-1}i_1k_q\in B^I_r(T_2,O(1))$ by (eq:cone-tiles). Lemma 3.3, followed by $S_{rw_q}$, gives the stated generation with generator amplitudes at most $e^{rs_j(w_q+T_l)+o(r)}$ for the indicated template $l$.
 
-Choose these product representations measurably as functions of $(i_1,s)$, using the measurable bounded product selection in Lemma 10. Its finite family of bounded schemes can be padded by identity factors, and its Borel local inverse choices give Borel parameters for every endpoint. The anchors are already measurable. All choices, including the product parameters and the paths below, are independent of $a$. The number of switches is bounded independently of the probe parameters. Every intermediate suffix is a fixed-length product of the original allowed suffix and increments in the template boxes, and, when needed, $k$. The box calculus and (eq:offset-template-interior) keep it in $B_r((1+\delta)\mathcal C,e^{o(r)})$, with one envelope for all probes.
+Choose these product representations measurably as functions of $(i_1,s)$, using the measurable bounded product selection in Lemma 3.3. Its finite family of bounded schemes can be padded by identity factors, and its Borel local inverse choices give Borel parameters for every endpoint. The anchors are already measurable. All choices, including the product parameters and the paths below, are independent of $a$. The number of switches is bounded independently of the probe parameters. Every intermediate suffix is a fixed-length product of the original allowed suffix and increments in the template boxes, and, when needed, $k$. The box calculus and (eq:offset-template-interior) keep it in $B_r((1+\delta)\mathcal C,e^{o(r)})$, with one envelope for all probes.
 
-Choose a pivot $d_q\in D$ with $\pi d_q=rw_q$ and $|d_q|_D=O(r)$, for example by exponentiating $r$ times a fixed linear lift of $w_q$ to $\mathfrak d$. Each generator switch can be performed by a $D$-leg from the pivot to a support height of its template, the short switch there, and a reversed $D$-leg on the new sheet. The legs have length $O(r)$ and the switches have length $o(r)$, by Lemmas 11 and 12. Their scaled $D$-coordinates lie in a fixed compact subset of $\mathcal U_\delta$, by Lemma 6 and the strict containment (eq:offset-template-interior). We fix a compact neighborhood of all these coordinates for the remaining profile comparisons.
+Choose a pivot $d_q\in D$ with $\pi d_q=rw_q$ and $|d_q|_D=O(r)$, for example by exponentiating $r$ times a fixed linear lift of $w_q$ to $\mathfrak d$. Each generator switch can be performed by a $D$-leg from the pivot to a support height of its template, the short switch there, and a reversed $D$-leg on the new sheet. The legs have length $O(r)$ and the switches have length $o(r)$, by Lemmas 3.4 and 3.5. Their scaled $D$-coordinates lie in a fixed compact subset of $\mathcal U_\delta$, by Lemma 2.2 and the strict containment (eq:offset-template-interior). We fix a compact neighborhood of all these coordinates for the remaining profile comparisons.
 
 ##### Why the intermediate profiles retain their starting offsets.
 
-This step uses only the affinity of individual limiting profiles. Consider one of the selected generator switches, with template $E\Subset(1-c\delta)\operatorname{int}\mathcal C$ and letter $X_j$. There is a nonempty open set of heights in that domain on which $\alpha_j(w)>s_j(E)$, because the support maximum is attained inside the open domain. On a smaller such open set the difference is bounded below by a positive number. At its $D$-positions, conjugating the switch back gives exponentially decaying generator coefficients, up to polynomial factors. The distance of its two source sheet points, divided by $r$, therefore tends to zero. Their image profiles agree there in every joint limit. Proposition 34 makes each limiting profile affine on $\mathcal U_\delta$, so equality on this open set gives equality throughout that domain.
+This step uses only the affinity of individual limiting profiles. Consider one of the selected generator switches, with template $E\Subset(1-c\delta)\operatorname{int}\mathcal C$ and letter $X_j$. There is a nonempty open set of heights in that domain on which $\alpha_j(w)>s_j(E)$, because the support maximum is attained inside the open domain. On a smaller such open set the difference is bounded below by a positive number. At its $D$-positions, conjugating the switch back gives exponentially decaying generator coefficients, up to polynomial factors. The distance of its two source sheet points, divided by $r$, therefore tends to zero. Their image profiles agree there in every joint limit. Proposition 6.7 makes each limiting profile affine on $\mathcal U_\delta$, so equality on this open set gives equality throughout that domain.
 
 It follows by sequence compactness that the difference across each such switch tends to zero in probability on the fixed compact set of legs. This statement is uniform for the permitted parameter choices with their common envelope: a violating sequence of choices would give a joint limit contradicting the preceding open-set argument. Conditioning on any independent probe parameters and integrating proves the same assertion for the measurable choices just made. Since there are boundedly many switches, with probability tending to one their intermediate profiles all differ by $o(1)$ from the starting profile of their respective sheet. The first path uses the profile of $n$; the other two use that of $nk$.
 
@@ -1180,7 +1180,7 @@ For a tile contributing a good probe, the second starting path and the profile c
  \label{eq:offset-lift-with-error}
 \end{equation}$$ The last height bound is only $O(\delta r)$, not $o(r)$.
 
-Apply the absorption part of Lemma 39 to the target ideal $I'=I_{S'}$ and template $AT_2$. After decreasing $\delta$, the ideal coordinate of $u_2e_r$ belongs to $B^{I'}_r(AT_2,e^{o(r)})$. More explicitly, factor $u_2=i_2\exp\sigma'(s_2)$, with $\|s_2\|\le e^{o(r)}$. Factoring $\exp\sigma'(s_2)e_r$ again produces an ideal error with log norm $e^{O(\delta)r+o(r)}$. Every mixed ideal width is strictly positive, so this error fits in the ideal box. This is an ideal-coordinate bound uniform over the accompanying quotient coordinates; it does not require their location to stay in a subexponential ball.
+Apply the absorption part of Lemma 8.2 to the target ideal $I'=I_{S'}$ and template $AT_2$. After decreasing $\delta$, the ideal coordinate of $u_2e_r$ belongs to $B^{I'}_r(AT_2,e^{o(r)})$. More explicitly, factor $u_2=i_2\exp\sigma'(s_2)$, with $\|s_2\|\le e^{o(r)}$. Factoring $\exp\sigma'(s_2)e_r$ again produces an ideal error with log norm $e^{O(\delta)r+o(r)}$. Every mixed ideal width is strictly positive, so this error fits in the ideal box. This is an ideal-coordinate bound uniform over the accompanying quotient coordinates; it does not require their location to stay in a subexponential ball.
 
 The bound remains valid under fixed bounded right thickening of the lifts in (eq:offset-lift-with-error). Such thickening adds an $N$-factor conjugated by $d$. The stated $D$-length and $O(\delta r)+o(r)$ height bounds make its logarithm at most $e^{O(\delta)r+o(r)}$, and the same positive ideal widths absorb it. This explicitly accounts for the non-sublinear height of the lift relative to the second-sheet anchor.
 
@@ -1190,7 +1190,7 @@ The fixed-$\delta$ bridge has now been absorbed in the ideal-coordinate bound. I
 
 ##### Volume at an arbitrary translated quotient location.
 
-Fix a contributing tile and let $g_\kappa=y_{2,\kappa}^{-1}y_0$. Equivariance in Lemma 38, together with (eq:offset-first-quotient), gives the exact restriction $$\begin{equation}
+Fix a contributing tile and let $g_\kappa=y_{2,\kappa}^{-1}y_0$. Equivariance in Lemma 8.1, together with (eq:offset-first-quotient), gives the exact restriction $$\begin{equation}
  p_{S'}(y_{2,\kappa}^{-1}y_1)\in g_\kappa\cdot \mathcal T_r.
  \label{eq:offset-translated-quotient}
 \end{equation}$$ It also holds for the thickened endpoints described above. The Haar multiplier and (eq:offset-anchor-height) imply $$\begin{equation}
@@ -1209,7 +1209,7 @@ To turn this into a separated-point bound, take image endpoints in this tile wit
  \label{eq:offset-tile-count}
 \end{equation}$$ The envelopes here are common to all contributing tiles, since the probe paths, profile tolerances, and coordinate bounds were uniform over their parameters.
 
-The good $n_1$-volume was at least a constant times $e^{rP_1}$. Lemma 15, at the common pivot $d_q$, supplies at least $e^{rP_1-o(r)}$ suitably separated source points from that set. Take the separation large enough that their images are separated at the constant used in (eq:offset-tile-count). Assign each chosen point to its probe tile. Summing (eq:offset-tile-count) over at most $e^{r(P_1-P_2)+o(r)}$ tiles gives $$e^{rP_1-o(r)}
+The good $n_1$-volume was at least a constant times $e^{rP_1}$. Lemma 3.8, at the common pivot $d_q$, supplies at least $e^{rP_1-o(r)}$ suitably separated source points from that set. Take the separation large enough that their images are separated at the constant used in (eq:offset-tile-count). Assign each chosen point to its probe tile. Summing (eq:offset-tile-count) over at most $e^{r(P_1-P_2)+o(r)}$ tiles gives $$e^{rP_1-o(r)}
  \le e^{r(P_1-\ell_{S'}(b_2-b_1))+o(r)}.$$ Divide logarithms by $r$ and let $r\to\infty$. We have proved $\ell_{S'}(b_2-b_1)\le0$.
 
 For the reverse inequality take the original starting suffix to be $k_0k$ and the step to be $k^{-1}$. The former is still in the allowed enlarged box by normalized multiplication, with an enlarged common subexponential envelope; the latter has the same generator amplitude bound. The swapped pair belongs to the swapped limiting support. Repeating the argument gives $\ell_{S'}(b_1-b_2)\le0$. Thus $$\begin{equation}
@@ -1228,11 +1228,11 @@ Finally, compactness converts the support assertion into convergence in probabil
 
 The preceding sections identify affine profiles and compare nearby sheets. We now remove the random chart center. There are two distinct points to check: the affine label must be independent of scale and basepoint, and the chart offset must disappear after division by the scale. Throughout this section the Lipschitz, quasi-isometry and coarse-inverse bounds for the pairs $(F,\bar F)$ are fixed. All constants are uniform over that family.
 
-Choose $\delta>0$ small enough for Proposition 40, and use $\mathcal C$, $\mathcal U_\delta$, and $f_{r,x,n}$ from Definition 28. Thus $$f_{r,x,n}(z)=
+Choose $\delta>0$ small enough for Proposition 8.3, and use $\mathcal C$, $\mathcal U_\delta$, and $f_{r,x,n}$ from Definition 6.1. Thus $$f_{r,x,n}(z)=
  \frac{\pi F(xn\Delta_r z)-\pi F(x)}r,
  \qquad z\in D_\infty.$$ Choose a compact identity neighborhood $Z\subset\mathcal U_\delta$. In particular, $\pi Z$ contains a neighborhood of zero in $W$. We can shrink $Z$ a fixed number of times below.
 
-**Lemma 41** (Suffix comparison and concentration). *Let $a$ be uniform on $B_r(\mathcal C)$. Along every sequence $r\to\infty$, with arbitrary maps $F$, basepoints $x$, and suffixes $$k_0\in B_r((1+\delta)\mathcal C,e^{\eta_r r}),
+**Lemma 9.1** (Suffix comparison and concentration). *Let $a$ be uniform on $B_r(\mathcal C)$. Along every sequence $r\to\infty$, with arbitrary maps $F$, basepoints $x$, and suffixes $$k_0\in B_r((1+\delta)\mathcal C,e^{\eta_r r}),
  \qquad \eta_r\longrightarrow0,$$ one has $$\begin{equation}
 \label{eq:suffix-profile-comparison}
  \|f_{r,x,ak_0}-f_{r,x,a}\|_Z\longrightarrow0
@@ -1247,7 +1247,7 @@ Choose $\delta>0$ small enough for Proposition 40, and use $\mathcal C$, $\math
  \qquad |s_{F,x,r}|\le C r.
 \end{equation}$$ The same approximation holds in probability with $a$ replaced by $ak_0$ in the sequential setting of (eq:suffix-profile-comparison).*
 
-*Proof.* By Lemma 10, an allowed suffix is a product of a bounded number of generator exponentials. Their amplitudes obey the bounds of Proposition 40; all partial products remain allowed suffixes by Lemma 8. The joint law of each successive pair of profiles is relatively compact by Proposition 34. Every limit is supported on identical pairs by Proposition 40. The distance between the two profiles on $Z$ therefore tends to zero in probability. Summing over the bounded number of steps proves (eq:suffix-profile-comparison). If independent random suffixes violated the assertion, conditioning would select deterministic suffixes with failure probability bounded below. This would contradict the deterministic statement.
+*Proof.* By Lemma 3.3, an allowed suffix is a product of a bounded number of generator exponentials. Their amplitudes obey the bounds of Proposition 8.3; all partial products remain allowed suffixes by Lemma 3.1. The joint law of each successive pair of profiles is relatively compact by Proposition 6.7. Every limit is supported on identical pairs by Proposition 8.3. The distance between the two profiles on $Z$ therefore tends to zero in probability. Summing over the bounded number of steps proves (eq:suffix-profile-comparison). If independent random suffixes violated the assertion, conditioning would select deterministic suffixes with failure probability bounded below. This would contradict the deterministic statement.
 
 Write $\mu_r$ for uniform Haar probability on $B_r(\mathcal C)$. The normalized product bounds give a fixed $L\ge1$ such that $$a^{-1}B_r(\mathcal C)\subset B_r(\mathcal C,L)
  \qquad(a\in B_r(\mathcal C)).$$ Let $k$ be independent and uniform on $B_r(\mathcal C,L)$. For each fixed $a$, the conditional law of $ak$ dominates $c\mu_r$ for a constant $c>0$ independent of $r$ and $a$. Indeed, its Haar density on $aB_r(\mathcal C,L)$ is the reciprocal of the volume of that box, and the ratio of this volume to $\mathop{\mathrm{vol}}B_r(\mathcal C)$ is bounded. Consequently, for independent $a,b$ with law $\mu_r$, $$\Pr\{\|f_{r,x,a}-f_{r,x,b}\|_Z>\epsilon\}
@@ -1255,18 +1255,18 @@ Write $\mu_r$ for uniform Haar probability on $B_r(\mathcal C)$. The normalized 
  \Pr\{\|f_{r,x,a}-f_{r,x,ak}\|_Z>\epsilon\}
  \longrightarrow0.$$
 
-The ordinary profile laws are relatively compact and uniformly bounded on $Z$. If $\nu$ is any subsequential limit, the last display says that $\nu\times\nu$ is supported on the diagonal. Thus $\nu$ is a point mass. Proposition 34 says that this point has the form $A\pi+b$, with $A\in\mathcal A$.
+The ordinary profile laws are relatively compact and uniformly bounded on $Z$. If $\nu$ is any subsequential limit, the last display says that $\nu\times\nu$ is supported on the diagonal. Thus $\nu$ is a point mass. Proposition 6.7 says that this point has the form $A\pi+b$, with $A\in\mathcal A$.
 
-Set $$s_{F,x,r}=r\,\mathbb E f_{r,x,a}(1),$$ and choose $A_{F,x,r}\in\mathcal A$ to minimize the expected supremum norm in (eq:ordinary-chart-concentration). These quantities are well defined because the profiles are bounded. The point-mass conclusion proves convergence to zero along every sequence of maps and basepoints; otherwise a violating sequence would have a point-mass subsequential limit for which the minimum is zero. This proves the stated supremum over $F,x$. Finally $|a|_G\le Cr$ by Lemma 11, so the Lipschitz bound for $F$ gives $|s_{F,x,r}|\le Cr$. Equation (eq:suffix-profile-comparison) transfers the deterministic approximation to the allowed suffixes. ◻
+Set $$s_{F,x,r}=r\,\mathbb E f_{r,x,a}(1),$$ and choose $A_{F,x,r}\in\mathcal A$ to minimize the expected supremum norm in (eq:ordinary-chart-concentration). These quantities are well defined because the profiles are bounded. The point-mass conclusion proves convergence to zero along every sequence of maps and basepoints; otherwise a violating sequence would have a point-mass subsequential limit for which the minimum is zero. This proves the stated supremum over $F,x$. Finally $|a|_G\le Cr$ by Lemma 3.4, so the Lipschitz bound for $F$ gives $|s_{F,x,r}|\le Cr$. Equation (eq:suffix-profile-comparison) transfers the deterministic approximation to the allowed suffixes. ◻
 
-**Remark 42**. The suffix assertion is sequential. Equivalently, one can prescribe a vanishing envelope $\eta(r)$ for any fixed finite collection of constructions and then take the corresponding uniform bounds. It does not mean a supremum at a fixed $r$ over every sequence that might eventually satisfy $\eta_r\to0$. The supremum in (eq:ordinary-chart-concentration) concerns ordinary charts and has no such suffix parameter.
+**Remark 9.2**. The suffix assertion is sequential. Equivalently, one can prescribe a vanishing envelope $\eta(r)$ for any fixed finite collection of constructions and then take the corresponding uniform bounds. It does not mean a supremum at a fixed $r$ over every sequence that might eventually satisfy $\eta_r\to0$. The supremum in (eq:ordinary-chart-concentration) concerns ordinary charts and has no such suffix parameter.
 
-**Lemma 43** (Stabilization across scales). *There is $R_0$ independent of $F,x$ such that $A_{F,x,r}$ is independent of $r\ge R_0$. Moreover $$\sup_{F,x}|s_{F,x,r}|/r\longrightarrow0.$$*
+**Lemma 9.3** (Stabilization across scales). *There is $R_0$ independent of $F,x$ such that $A_{F,x,r}$ is independent of $r\ge R_0$. Moreover $$\sup_{F,x}|s_{F,x,r}|/r\longrightarrow0.$$*
 
-*Proof.* Put $q=1+\delta/2$. If $r\le r'\le qr$, let $a$ be uniform on $B_r(\mathcal C)$ and let $k$ be independent and uniform on $B_{r'}(\mathcal C,L)$, for a sufficiently large fixed $L$. For every such $a$, $$a^{-1}B_{r'}(\mathcal C)\subset B_{r'}(\mathcal C,L).$$ The density argument in Lemma 41 shows that the law of $ak$ dominates a fixed multiple of uniform measure on $B_{r'}(\mathcal C)$. This suffix fits the strict expansion at scale $r$, since $r'\le(1+\delta/2)r$.
+*Proof.* Put $q=1+\delta/2$. If $r\le r'\le qr$, let $a$ be uniform on $B_r(\mathcal C)$ and let $k$ be independent and uniform on $B_{r'}(\mathcal C,L)$, for a sufficiently large fixed $L$. For every such $a$, $$a^{-1}B_{r'}(\mathcal C)\subset B_{r'}(\mathcal C,L).$$ The density argument in Lemma 9.1 shows that the law of $ak$ dominates a fixed multiple of uniform measure on $B_{r'}(\mathcal C)$. This suffix fits the strict expansion at scale $r$, since $r'\le(1+\delta/2)r$.
 
 For the same $N$-coordinate $n$, compare the two deterministic approximations at $$z'=\Delta_{r'}^{-1}\Delta_rz,
- \qquad r'\pi z'=r\pi z.$$ On a fixed smaller $Z$, $z'$ stays in the original neighborhood. The errors of both approximations are $o(r)$ in probability, uniformly over $r'\in[r,qr]$, $F$, and $x$. To justify this last uniformity, a violating sequence would be an allowed sequence in Lemma 41, with the fixed envelope coming from $L$; the density comparison constants are fixed. More precisely, the lower domination of the law of $ak$ transfers its scale-$r$ good event to uniform measure on $B_{r'}(\mathcal C)$. Intersect there with the ordinary scale-$r'$ good event. Therefore $$\begin{equation}
+ \qquad r'\pi z'=r\pi z.$$ On a fixed smaller $Z$, $z'$ stays in the original neighborhood. The errors of both approximations are $o(r)$ in probability, uniformly over $r'\in[r,qr]$, $F$, and $x$. To justify this last uniformity, a violating sequence would be an allowed sequence in Lemma 9.1, with the fixed envelope coming from $L$; the density comparison constants are fixed. More precisely, the lower domination of the law of $ak$ transfers its scale-$r$ good event to uniform measure on $B_{r'}(\mathcal C)$. Intersect there with the ordinary scale-$r'$ good event. Therefore $$\begin{equation}
 \label{eq:scale-affine-comparison}
  \sup_{z\in Z}
  \left|s_{F,x,r}-s_{F,x,r'}
@@ -1280,7 +1280,7 @@ For completeness, fix $\epsilon>0$ and choose a fixed $R\ge R_0$ such that $\var
  \le CR+\epsilon\sum_{j:q^jR<r}q^jR
  \le CR+\frac{q}{q-1}\epsilon r.$$ First divide by $r$ and let $r\to\infty$, then let $\epsilon\to0$. This proves the uniform sublinear bound. ◻
 
-**Proposition 44** (Uniform sublinear height estimate). *For each map $F$ there is a single $A_F\in\mathcal A$ and there is a function $\epsilon(R)\to0$, common to the entire fixed family, such that $$\begin{equation}
+**Proposition 9.4** (Uniform sublinear height estimate). *For each map $F$ there is a single $A_F\in\mathcal A$ and there is a function $\epsilon(R)\to0$, common to the entire fixed family, such that $$\begin{equation}
 \label{eq:uniform-sublinear}
  \left|\pi F(xg)-\pi F(x)-A_F\pi g\right|
  \le\epsilon(R)R
@@ -1289,14 +1289,14 @@ For completeness, fix $\epsilon>0$ and choose a fixed $R\ge R_0$ such that $\var
 
 *Proof.* It remains to compare the stabilized labels and center values at different basepoints. Fix a sufficiently small $\eta>0$ relative to $\delta$. Suppose $|x^{-1}y|_G\le\eta r$ and choose a lift $$x^{-1}y=ud,\qquad
  |d|_D\le C(1+\eta r),\qquad
- \|\log u\|\le e^{C(1+\eta r)}$$ using Lemma 13. Set $r_0=(1-\delta/2)r$ and, for $a$ uniform on $B_r(\mathcal C)$, put $$a_y=d^{-1}u^{-1}ad.$$ Its law has constant Haar density $1/\mathop{\mathrm{vol}}B_r(\mathcal C)$ on its support, since conjugation by $d$ has determinant one.
+ \|\log u\|\le e^{C(1+\eta r)}$$ using Lemma 3.6. Set $r_0=(1-\delta/2)r$ and, for $a$ uniform on $B_r(\mathcal C)$, put $$a_y=d^{-1}u^{-1}ad.$$ Its law has constant Haar density $1/\mathop{\mathrm{vol}}B_r(\mathcal C)$ on its support, since conjugation by $d$ has determinant one.
 
 Let $a_0$ be uniform on $B_{r_0}(\mathcal C)$ and let $k$ be independent and uniform on $d^{-1}B_r(\mathcal C,L)d$. We claim that the law of $a_y$ is dominated by a fixed multiple of the law of $a_0k$. Indeed, for every possible $a,a_0$, $$\mathop{\mathrm{Ad}}_d(a_0^{-1}a_y)=(\mathop{\mathrm{Ad}}_da_0)^{-1}u^{-1}a
- \in B_r(\mathcal C,L).$$ The inclusion follows from Lemma 8: the smaller box retains a strict exponent gap after conjugation by $d$, and $u$ fits strictly within the $r$-widths if $\eta$ is small enough. Polynomial conjugation factors are absorbed by these gaps. The Haar volume of the box for $k$ is a fixed multiple of $\mathop{\mathrm{vol}}B_r(\mathcal C)$. Conditional density comparison, followed by integration in $a_0$, proves the claim.
+ \in B_r(\mathcal C,L).$$ The inclusion follows from Lemma 3.1: the smaller box retains a strict exponent gap after conjugation by $d$, and $u$ fits strictly within the $r$-widths if $\eta$ is small enough. Polynomial conjugation factors are absorbed by these gaps. The Haar volume of the box for $k$ is a fixed multiple of $\mathop{\mathrm{vol}}B_r(\mathcal C)$. Conditional density comparison, followed by integration in $a_0$, proves the claim.
 
-All these $k$ lie in the allowed expansion at scale $r_0$. For this use $(1+\delta)(1-\delta/2)>1$ and choose $\eta$ smaller if necessary; the remaining strict gap again absorbs the polynomial factors. Thus Lemma 41 applies with a common envelope to this collection of comparisons.
+All these $k$ lie in the allowed expansion at scale $r_0$. For this use $(1+\delta)(1-\delta/2)>1$ and choose $\eta$ smaller if necessary; the remaining strict gap again absorbs the polynomial factors. Thus Lemma 9.1 applies with a common envelope to this collection of comparisons.
 
-We have the exact identity $$xa\Delta_rz=ya_y d^{-1}\Delta_rz.$$ For $z$ in a fixed smaller neighborhood, the point $z'=\Delta_{r_0}^{-1}(d^{-1}\Delta_rz)$ lies in $Z$. This follows from Lemma 6 and the small bound on $|d|_D/r$; its height satisfies exactly $$r_0\pi z'=r\pi z-\pi d.$$ The two deterministic chart approximations, transferred through the fixed density domination, can now be compared. Their offsets are $o(r)$ by Lemma 43. Subtracting the comparison at two values of $z$ cancels both center values and $\pi d$. Testing a fixed spanning set of heights forces equality of the stabilized labels at $x,y$, uniformly for all sufficiently large $r$. Evaluation at $z=1$ then gives $$\pi F(y)-\pi F(x)-A_{F,y,r_0}\pi(x^{-1}y)=o(r),
+We have the exact identity $$xa\Delta_rz=ya_y d^{-1}\Delta_rz.$$ For $z$ in a fixed smaller neighborhood, the point $z'=\Delta_{r_0}^{-1}(d^{-1}\Delta_rz)$ lies in $Z$. This follows from Lemma 2.2 and the small bound on $|d|_D/r$; its height satisfies exactly $$r_0\pi z'=r\pi z-\pi d.$$ The two deterministic chart approximations, transferred through the fixed density domination, can now be compared. Their offsets are $o(r)$ by Lemma 9.3. Subtracting the comparison at two values of $z$ cancels both center values and $\pi d$. Testing a fixed spanning set of heights forces equality of the stabilized labels at $x,y$, uniformly for all sufficiently large $r$. Evaluation at $z=1$ then gives $$\pi F(y)-\pi F(x)-A_{F,y,r_0}\pi(x^{-1}y)=o(r),
  \qquad |x^{-1}y|_G\le\eta r,$$ uniformly in $F,x,y$.
 
 Any two basepoints can be compared at a sufficiently large scale; therefore the stabilized label is a single $A_F$. To obtain (eq:uniform-sublinear) for $|g|\le R$, take $y=xg$ and $r=R/\eta$. The preceding uniform error then provides one modulus $\epsilon(R)\to0$ for all maps and basepoints.
@@ -1306,13 +1306,13 @@ Finally apply (eq:uniform-sublinear) to both maps in a coarse-inverse pair. For 
 
 ## Quotient boundaries and bounded height error
 
-We now strengthen Proposition 44 to a bounded error. A ray quotient records the directions that contract when one height tends to minus infinity. The sublinear estimate produces homeomorphisms of these quotients. Comparing the volumes of their images first bounds height variation along $N$-fibers. Averaging the image volumes of translates in the source quotient then controls the remaining $D$-directions.
+We now strengthen Proposition 9.4 to a bounded error. A ray quotient records the directions that contract when one height tends to minus infinity. The sublinear estimate produces homeomorphisms of these quotients. Comparing the volumes of their images first bounds height variation along $N$-fibers. Averaging the image volumes of translates in the source quotient then controls the remaining $D$-directions.
 
 Boundary actions play a central role in (Dymarz 2010, Theorem 2 and Section 4) and (Dymarz et al. 2025, sec. 4.1). Here the contracting quotient boundaries are used to compare Haar volumes of boundary images and bound the height error.
 
 ### Contracting rays and boundary homeomorphisms
 
-For a generator ray represented by a nonzero form $\alpha$, abbreviate the objects of Lemma 38 by $$I_\alpha=I_{\mathbb R_{\ge0}\alpha},\qquad
+For a generator ray represented by a nonzero form $\alpha$, abbreviate the objects of Lemma 8.1 by $$I_\alpha=I_{\mathbb R_{\ge0}\alpha},\qquad
  L_\alpha=N/I_\alpha,\qquad p_\alpha(g)=g\cdot1,\qquad
  \ell_\alpha=\ell_{\mathbb R_{\ge0}\alpha}.$$ Multiplying $\alpha$ by a positive scalar does not change these objects. Every weight of $\mathop{\mathrm{Lie}}(L_\alpha)$ is a strictly positive multiple of $\alpha$, and $$\begin{equation}
 \label{eq:ray-trace}
@@ -1328,9 +1328,9 @@ We use two elementary consequences of the quotient action. If $y=nd$ is any lift
  \sup_{q\in Q}\|\log(\mathop{\mathrm{Ad}}_d q)\|
  \le C(1+|d|_D)^M e^{c\beta(\pi d)}
  \qquad\text{if }\beta(\pi d)\le0.
-\end{equation}$$ Indeed the quotient has finitely many weights $c_j\beta$, $c_j>0$; take $c=\min_jc_j$ and use the polynomial bounds on their unipotent parts from Lemma 7, Equation (eq:d-polynomial-unipotent). These statements also hold for compact families of bounded increments.
+\end{equation}$$ Indeed the quotient has finitely many weights $c_j\beta$, $c_j>0$; take $c=\min_jc_j$ and use the polynomial bounds on their unipotent parts from Lemma 2.3, Equation (eq:d-polynomial-unipotent). These statements also hold for compact families of bounded increments.
 
-**Lemma 45** (Boundary maps from sublinear height control). *Let $F$ belong to the fixed Lipschitz quasi-isometry family, let $A=A_F$, and let $\beta$ be a selected target ray representative. Put $\alpha=\beta\circ A$. There is a homeomorphism $$f_\beta:L_\alpha\longrightarrow L_\beta$$ and a fixed compact set $Q_\beta\subset L_\beta$ such that $$\begin{equation}
+**Lemma 10.1** (Boundary maps from sublinear height control). *Let $F$ belong to the fixed Lipschitz quasi-isometry family, let $A=A_F$, and let $\beta$ be a selected target ray representative. Put $\alpha=\beta\circ A$. There is a homeomorphism $$f_\beta:L_\alpha\longrightarrow L_\beta$$ and a fixed compact set $Q_\beta\subset L_\beta$ such that $$\begin{equation}
 \label{eq:boundary-shadow}
  f_\beta(p_\alpha x)\in F(x)\cdot Q_\beta
  \qquad(x\in G).
@@ -1338,9 +1338,9 @@ We use two elementary consequences of the quotient action. If $y=nd$ is any lift
 
 *Proof.* Since $\mathcal A^*$ permutes the generator rays, the source quotient is defined. Choose $v\in\mathfrak d$ with $\alpha(\pi v)<0$. There are only finitely many ray and label choices, so choose all these $v$’s once.
 
-*Convergence and a uniform compact shadow.* For $x_t=x\exp_D(tv)$, Proposition 44 gives $$\beta\bigl(\pi F(x_t)-\pi F(x)\bigr)
+*Convergence and a uniform compact shadow.* For $x_t=x\exp_D(tv)$, Proposition 9.4 gives $$\beta\bigl(\pi F(x_t)-\pi F(x)\bigr)
  =t\alpha(\pi v)+o(t)\le-c_0t
- \qquad(t\ge T_0),$$ with $c_0,T_0>0$ uniform in $F,x$ and the finite choices. Set $y_t=F(x)^{-1}F(x_t)$. Its distance from $1$ is $O(1+t)$. By Lemma 13 it has a lift $y_t=n_td_t$ with $|d_t|_D\le C(1+t)$. The increments $y_t^{-1}y_{t+1}$ have uniformly bounded length and hence bounded lifts. Equations (eq:quotient-step) and (eq:quotient-contraction) imply $$\left\|\log\bigl(p_\beta(y_t)^{-1}p_\beta(y_{t+1})\bigr)\right\|
+ \qquad(t\ge T_0),$$ with $c_0,T_0>0$ uniform in $F,x$ and the finite choices. Set $y_t=F(x)^{-1}F(x_t)$. Its distance from $1$ is $O(1+t)$. By Lemma 3.6 it has a lift $y_t=n_td_t$ with $|d_t|_D\le C(1+t)$. The increments $y_t^{-1}y_{t+1}$ have uniformly bounded length and hence bounded lifts. Equations (eq:quotient-step) and (eq:quotient-contraction) imply $$\left\|\log\bigl(p_\beta(y_t)^{-1}p_\beta(y_{t+1})\bigr)\right\|
  \le C(1+t)^M e^{-c_1t}.$$ The series is summable. In a left invariant Riemannian metric, $d(1,\exp Z)\le C\|Z\|$, by using the path $s\mapsto\exp(sZ)$. Thus the projected trajectory at integer times is Cauchy and stays in a fixed closed ball. Completeness and properness of the metric give convergence in a fixed compact set. The same estimate for time increments of size at most one gives convergence for real $t\to\infty$. The initial interval $0\le t\le T_0$ contributes a fixed compact set, so the limit lies in a fixed compact $Q_\beta$. Equivariance of $p_\beta$ under the $G$-action therefore gives a limit $$\begin{equation}
 \label{eq:boundary-limit}
  b(x)=\lim_{t\to\infty}p_\beta F(x\exp_D(tv))
@@ -1353,17 +1353,17 @@ For fixed $d\in D$, connect $x\exp(tv)$ to $xd\exp(tv)$ by $xd(s)\exp(tv)$, wher
 
 For fixed $u\in I_\alpha$, we will vary the height within the halfspace $\alpha<0$ to realize $u$ while keeping the $\alpha$-height strongly negative. Choose a compact convex set $E\subset W$ containing $\pi v$, entirely in $\alpha<0$, such that every bracket word containing an outside-ray letter has $h_Z(E)>0$. Here is why such an $E$ exists. Every generator form outside the positive $\alpha$-ray is unbounded above on the halfspace $\{\alpha\le\alpha(\pi v)\}$. For each outside form choose a point in that halfspace on which it is as large as desired, and take the convex hull together with $\pi v$. The support maxima for inside-ray letters remain fixed negative numbers. Since the list of words and their lengths is finite, sufficiently large outside maxima make the support sum of every mixed word positive.
 
-By Lemma 38, the mixed words span $\mathop{\mathrm{Lie}}(I_\alpha)$. Thus the fixed element $u$ belongs to $B_t(E,O(1))$ for all sufficiently large $t$. One can see this directly in the all-word description of the box: the fixed coordinates of $\log u$ in a mixed-word basis are dominated by its positive exponential widths. Choose an affine section $\sigma:W\to V$ of $\pi$ with $\sigma(\pi v)$ equal to the abelianization of $v$. The compact convex set $E_V=\sigma(E)$ contains that abelianization and satisfies $\pi E_V=E$. The paths of Lemma 12, applied to $E_V$ and the pivot $\exp(tv)$, connect $\exp(tv)$ to $u\exp(tv)$ in length $O(t)$ with heights in $t(E+o(1))$. All their heights remain strictly negative in $\alpha$ by a linear amount, and all their points have distance $O(t)$ from $1$. Left translation by $x$ and the preceding path estimate give $b(xu)=b(x)$.
+By Lemma 8.1, the mixed words span $\mathop{\mathrm{Lie}}(I_\alpha)$. Thus the fixed element $u$ belongs to $B_t(E,O(1))$ for all sufficiently large $t$. One can see this directly in the all-word description of the box: the fixed coordinates of $\log u$ in a mixed-word basis are dominated by its positive exponential widths. Choose an affine section $\sigma:W\to V$ of $\pi$ with $\sigma(\pi v)$ equal to the abelianization of $v$. The compact convex set $E_V=\sigma(E)$ contains that abelianization and satisfies $\pi E_V=E$. The paths of Lemma 3.5, applied to $E_V$ and the pivot $\exp(tv)$, connect $\exp(tv)$ to $u\exp(tv)$ in length $O(t)$ with heights in $t(E+o(1))$. All their heights remain strictly negative in $\alpha$ by a linear amount, and all their points have distance $O(t)$ from $1$. Left translation by $x$ and the preceding path estimate give $b(xu)=b(x)$.
 
 The stabilizer of $1\in L_\alpha$ is $I_\alpha D$. The two invariances therefore show that $b(x)$ depends only on $p_\alpha x$. Define $f_\beta(p_\alpha x)=b(x)$. This establishes (eq:boundary-shadow).
 
-*Inverse and continuity.* By Proposition 44, $A_{\bar F}=A^{-1}$, so the construction for $\bar F$ gives $\bar f:L_\beta\to L_\alpha$. For $x_t=x\exp(tv)$ the quotient point $p_\alpha x_t$ is fixed. Equation (eq:boundary-shadow) at $x_t$ supplies representatives $z_t$ of $f_\beta(p_\alpha x)$ within a fixed distance of $F(x_t)$: lift the compact set $Q_\beta$ to a bounded set in $G$. The coarse-inverse estimate and the shadow estimate for $\bar f$ then give $$\bar f(f_\beta(p_\alpha x))\in x_t\cdot Q'$$ for a fixed compact $Q'\subset L_\alpha$. The sets on the right contract to $p_\alpha x$, since $\alpha(\pi v)<0$. Thus $\bar f f_\beta=\mathop{\mathrm{id}}$. Interchanging the maps proves $f_\beta\bar f=\mathop{\mathrm{id}}$.
+*Inverse and continuity.* By Proposition 9.4, $A_{\bar F}=A^{-1}$, so the construction for $\bar F$ gives $\bar f:L_\beta\to L_\alpha$. For $x_t=x\exp(tv)$ the quotient point $p_\alpha x_t$ is fixed. Equation (eq:boundary-shadow) at $x_t$ supplies representatives $z_t$ of $f_\beta(p_\alpha x)$ within a fixed distance of $F(x_t)$: lift the compact set $Q_\beta$ to a bounded set in $G$. The coarse-inverse estimate and the shadow estimate for $\bar f$ then give $$\bar f(f_\beta(p_\alpha x))\in x_t\cdot Q'$$ for a fixed compact $Q'\subset L_\alpha$. The sets on the right contract to $p_\alpha x$, since $\alpha(\pi v)<0$. Thus $\bar f f_\beta=\mathop{\mathrm{id}}$. Interchanging the maps proves $f_\beta\bar f=\mathop{\mathrm{id}}$.
 
 Fix $x$ and $t$. The projection of a fixed-radius neighborhood of $x_t$ contains a neighborhood of $p_\alpha x$; this uses only that the quotient projection is a submersion. By the Lipschitz bound and (eq:boundary-shadow), its image under $f_\beta$ is contained in $F(x_t)\cdot Q''$, with $Q''$ fixed. These sets have diameter tending to zero. Indeed, after normalization by $F(x)$, the $D$-part has length $O(t)$ and negative linear $\beta$-height, so (eq:quotient-contraction) applies; quotient left translations are isometries. The fixed action of $F(x)$ is Lipschitz, being a left translation followed by an automorphism. This proves continuity at $p_\alpha x$. The same argument proves continuity of $\bar f$, completing the proof. ◻
 
 ### Boundary volumes and variation along $N$-fibers
 
-**Lemma 46** (Volumes of boundary images). *For each source and target ray pair in Lemma 45, there is a fixed compact ball $U\subset L_\alpha$ with nonempty interior such that $$\begin{equation}
+**Lemma 10.2** (Volumes of boundary images). *For each source and target ray pair in Lemma 10.1, there is a fixed compact ball $U\subset L_\alpha$ with nonempty interior such that $$\begin{equation}
 \label{eq:boundary-volume}
  \mathop{\mathrm{vol}}_{L_\beta}\bigl(f_\beta(x\cdot U)\bigr)
  \asymp e^{\ell_\beta(\pi F(x))}
@@ -1375,20 +1375,20 @@ Fix $x$ and $t$. The projection of a fixed-radius neighborhood of $x_t$ contains
 Choose a bounded lift set for this $U$ once, of radius $R_U$. For every lift $b$ in it, $d_G(F(xb),F(x))\le L_FR_U$. The forward shadow estimate gives $f_\beta(x\cdot U)\subset F(x)\cdot V_+$ for one compact $V_+$. Thus $$F(x)\cdot V_-\subset f_\beta(x\cdot U)
  \subset F(x)\cdot V_+.$$ Both comparison sets have positive finite Haar volume. The $G$-action scales that volume by $e^{\ell_\beta(\pi F(x))}$, proving the assertion. There are finitely many ray and label choices, so all constants can be chosen uniformly. ◻
 
-**Lemma 47** (Bounded variation on $N$-fibers). *There is a uniform constant $B_N$ such that $$|\pi F(xn)-\pi F(x)|\le B_N
+**Lemma 10.3** (Bounded variation on $N$-fibers). *There is a uniform constant $B_N$ such that $$|\pi F(xn)-\pi F(x)|\le B_N
  \qquad(F,\ x\in G,\ n\in N).$$ In particular $|\pi F(nd)-\pi F(d)|\le B_N$ for all $n\in N,d\in D$.*
 
-*Proof.* Fix a generator $X_i$ and any $t\in\mathbb R$. For every source generator ray other than that of $\alpha_i$, the element $\exp(tX_i)$ lies in its ideal and acts trivially on the corresponding quotient. Hence the two source sets $$x\exp(tX_i)\cdot U,\qquad x\cdot U$$ are identical. Lemma 46 bounds the difference of the associated target trace heights by a uniform constant. By (eq:ray-trace), this bounds every target ray-height difference except possibly the ray paired with $\alpha_i$.
+*Proof.* Fix a generator $X_i$ and any $t\in\mathbb R$. For every source generator ray other than that of $\alpha_i$, the element $\exp(tX_i)$ lies in its ideal and acts trivially on the corresponding quotient. Hence the two source sets $$x\exp(tX_i)\cdot U,\qquad x\cdot U$$ are identical. Lemma 10.2 bounds the difference of the associated target trace heights by a uniform constant. By (eq:ray-trace), this bounds every target ray-height difference except possibly the ray paired with $\alpha_i$.
 
-There is a relation $\sum_\rho c_\rho\rho=0$ over all distinct target generator rays, with every $c_\rho>0$, by Lemma 9. Applying it to the height difference bounds the one remaining form as well. Since the ray forms span $W^*$, there is a uniform constant $B_1$ with $$|\pi F(x\exp(tX_i))-\pi F(x)|\le B_1$$ for every $x,i,t$. No bound on $t$ is imposed.
+There is a relation $\sum_\rho c_\rho\rho=0$ over all distinct target generator rays, with every $c_\rho>0$, by Lemma 3.2. Applying it to the height difference bounds the one remaining form as well. Since the ray forms span $W^*$, there is a uniform constant $B_1$ with $$|\pi F(x\exp(tX_i))-\pi F(x)|\le B_1$$ for every $x,i,t$. No bound on $t$ is imposed.
 
-The sets $B_r(\mathcal C)$ exhaust $N$, since every generator support maximum on $\mathcal C$ is positive. By Lemma 10, every such box element is a product of at most one fixed number $M$ of generator exponentials. Their parameters can be arbitrary, because the preceding estimate is parameter independent. Thus $B_N=MB_1$ works for every $n$. Finally $nd=d(d^{-1}nd)$ and $d^{-1}nd\in N$; applying the bound at the basepoint $d$ proves the last assertion without introducing any dependence on $d$. ◻
+The sets $B_r(\mathcal C)$ exhaust $N$, since every generator support maximum on $\mathcal C$ is positive. By Lemma 3.3, every such box element is a product of at most one fixed number $M$ of generator exponentials. Their parameters can be arbitrary, because the preceding estimate is parameter independent. Thus $B_N=MB_1$ works for every $n$. Finally $nd=d(d^{-1}nd)$ and $d^{-1}nd\in N$; applying the bound at the basepoint $d$ proves the last assertion without introducing any dependence on $d$. ◻
 
 ### Averaging and bounded height
 
-Fix a ray pair, its boundary map $f_\beta$, and the ball $U$ from Lemma 46. Pull target Haar measure back to $L_\alpha$ by this map. For $d\in D$, the preceding two lemmas make the mass of every left translate of $d\cdot U$ comparable to $e^{\ell_\beta(\pi F(d))}$, independently of the translating element. The next lemma compares this common mass with the source Haar volume of $d\cdot U$. Since that volume scales by $e^{\ell_\alpha(\pi d)}$, the comparison will relate source and target height characters.
+Fix a ray pair, its boundary map $f_\beta$, and the ball $U$ from Lemma 10.2. Pull target Haar measure back to $L_\alpha$ by this map. For $d\in D$, the preceding two lemmas make the mass of every left translate of $d\cdot U$ comparable to $e^{\ell_\beta(\pi F(d))}$, independently of the translating element. The next lemma compares this common mass with the source Haar volume of $d\cdot U$. Since that volume scales by $e^{\ell_\alpha(\pi d)}$, the comparison will relate source and target height characters.
 
-**Lemma 48** (Averaging translates of a Radon measure). *Let $L$ be a connected simply connected nilpotent Lie group with Haar measure $\mu$ and a left invariant Riemannian metric. Let $\rho$ be a Radon measure on $L$. Suppose a family of compact positive-Haar-measure sets $E_j$, including $E_0$, and positive numbers $a_j$ satisfy $$K^{-1}a_j\le\rho(zE_j)\le Ka_j
+**Lemma 10.4** (Averaging translates of a Radon measure). *Let $L$ be a connected simply connected nilpotent Lie group with Haar measure $\mu$ and a left invariant Riemannian metric. Let $\rho$ be a Radon measure on $L$. Suppose a family of compact positive-Haar-measure sets $E_j$, including $E_0$, and positive numbers $a_j$ satisfy $$K^{-1}a_j\le\rho(zE_j)\le Ka_j
  \qquad(z\in L,\ j)$$ for one $K\ge1$. Then $$\frac{a_j}{\mu(E_j)}\asymp
  \frac{a_0}{\mu(E_0)}$$ with constants depending only on $K$ and a large-scale volume doubling constant of $L$, independently of the shapes and diameters of the sets. Absolute continuity of $\rho$ is not required.*
 
@@ -1400,15 +1400,15 @@ Fix a ray pair, its boundary map $f_\beta$, and the ball $U$ from Lemma 46. Pul
  \le \mu(E)\rho(B(T+R_E)).
 \end{equation}$$
 
-Fix a large-scale doubling constant $D_0$ such that $\mu(B(2T))\le D_0\mu(B(T))$ for all sufficiently large $T$. Such a constant follows from the polynomial volume estimates for nilpotent groups, as in Lemma 6. Put $q_0=a_0/\mu(E_0)$. Apply (eq:haar-kernel-bounds) to $E_0$, first with averaging radius $T-R_{E_0}$ and then with radius $T+R_{E_0}$. The assumed translate bounds and doubling give, for sufficiently large $T$, $$(KD_0)^{-1}q_0\mu(B(T))
+Fix a large-scale doubling constant $D_0$ such that $\mu(B(2T))\le D_0\mu(B(T))$ for all sufficiently large $T$. Such a constant follows from the polynomial volume estimates for nilpotent groups, as in Lemma 2.2. Put $q_0=a_0/\mu(E_0)$. Apply (eq:haar-kernel-bounds) to $E_0$, first with averaging radius $T-R_{E_0}$ and then with radius $T+R_{E_0}$. The assumed translate bounds and doubling give, for sufficiently large $T$, $$(KD_0)^{-1}q_0\mu(B(T))
  \le\rho(B(T))\le KD_0q_0\mu(B(T)).$$ For a fixed $j$, choose $T$ so large that these bounds apply to $T-R_{E_j}$ and $T+R_{E_j}$ and that $T\ge2R_{E_j}$. Use (eq:haar-kernel-bounds) for $E_j$ and the assumed translate bounds once more. Doubling yields $$(K^2D_0^2)^{-1}q_0
  \le\frac{a_j}{\mu(E_j)}
  \le K^2D_0^2q_0.$$ The required averaging radius may depend on $j$; the displayed constants do not. Only integration of nonnegative measurable functions was used, so the proof applies equally to singular Radon measures. ◻
 
-*Proof of Theorem 4.* If $W=0$, the assertion is immediate. Otherwise first take a Lipschitz pair from the uniform family of Lemma 21, with label $A_F$ from Proposition 44. Fix a target ray $\beta$ and its source ray $\alpha=\beta\circ A_F$. Let $f_\beta$ and $U$ be given by Lemmas 45 and 46. Define a Radon measure on $L_\alpha$ by $$\rho(E)=\mathop{\mathrm{vol}}_{L_\beta}(f_\beta(E)).$$ This is a measure because $f_\beta$ is a homeomorphism; no absolute-continuity property is asserted.
+*Proof of Theorem 1.4.* If $W=0$, the assertion is immediate. Otherwise first take a Lipschitz pair from the uniform family of Lemma 5.1, with label $A_F$ from Proposition 9.4. Fix a target ray $\beta$ and its source ray $\alpha=\beta\circ A_F$. Let $f_\beta$ and $U$ be given by Lemmas 10.1 and 10.2. Define a Radon measure on $L_\alpha$ by $$\rho(E)=\mathop{\mathrm{vol}}_{L_\beta}(f_\beta(E)).$$ This is a measure because $f_\beta$ is a homeomorphism; no absolute-continuity property is asserted.
 
-For $d\in D$, put $U_d=d\cdot U$ and $a_d=e^{\ell_\beta(\pi F(d))}$. Every $z\in L_\alpha$ has a representative $n\in N$, and $zU_d=nd\cdot U$. Lemmas 46 and 47 give $$\rho(zU_d)\asymp a_d
- \qquad(z\in L_\alpha,d\in D)$$ with one uniform comparison constant. Lemma 48, applied to these sets and the reference set $U_1=U$, implies $$\frac{e^{\ell_\beta(\pi F(d))}}{\mathop{\mathrm{vol}}_{L_\alpha}(U_d)}
+For $d\in D$, put $U_d=d\cdot U$ and $a_d=e^{\ell_\beta(\pi F(d))}$. Every $z\in L_\alpha$ has a representative $n\in N$, and $zU_d=nd\cdot U$. Lemmas 10.2 and 10.3 give $$\rho(zU_d)\asymp a_d
+ \qquad(z\in L_\alpha,d\in D)$$ with one uniform comparison constant. Lemma 10.4, applied to these sets and the reference set $U_1=U$, implies $$\frac{e^{\ell_\beta(\pi F(d))}}{\mathop{\mathrm{vol}}_{L_\alpha}(U_d)}
  \asymp
  \frac{e^{\ell_\beta(\pi F(1))}}{\mathop{\mathrm{vol}}_{L_\alpha}(U)}.$$ The source action scales Haar by $e^{\ell_\alpha(\pi d)}$. Taking logarithms therefore gives $$\begin{equation}
 \label{eq:trace-height-bound}
@@ -1417,16 +1417,16 @@ For $d\in D$, put $U_d=d\cdot U$ and $a_d=e^{\ell_\beta(\pi F(d))}$. Every $z\in
  \qquad(d\in D),
 \end{equation}$$ with a uniform error.
 
-We identify its linear term using the already proved sublinear estimate. For $w\in W$, choose $H\in\mathfrak d$ with $\pi H=w$ and set $d_t=\exp_D(tH)$. Its length is $O(t)$, so (eq:trace-height-bound) and Proposition 44 give $$t\ell_\alpha(w)+O(1)
+We identify its linear term using the already proved sublinear estimate. For $w\in W$, choose $H\in\mathfrak d$ with $\pi H=w$ and set $d_t=\exp_D(tH)$. Its length is $O(t)$, so (eq:trace-height-bound) and Proposition 9.4 give $$t\ell_\alpha(w)+O(1)
  =\ell_\beta(\pi F(d_t)-\pi F(1))
  =t\ell_\beta(A_Fw)+o(t).$$ After division by $t$, $\ell_\alpha=\ell_\beta\circ A_F$. The target ray traces span $W^*$ by (eq:ray-trace). A fixed spanning subfamily of (eq:trace-height-bound) therefore yields $$|\pi F(d)-\pi F(1)-A_F\pi d|\le B_D
- \qquad(d\in D),$$ with uniform $B_D$. For any $g=nd$, Lemma 47 and $\pi n=0$ extend this bound to $g$, with bound $B_D+B_N$. All finite ray and label choices were absorbed into the constants, so the conclusion holds for the whole fixed family.
+ \qquad(d\in D),$$ with uniform $B_D$. For any $g=nd$, Lemma 10.3 and $\pi n=0$ extend this bound to $g$, with bound $B_D+B_N$. All finite ray and label choices were absorbed into the constants, so the conclusion holds for the whole fixed family.
 
-Finally an original $(K,C)$ quasi-isometry is at a uniformly bounded distance from its Lipschitz approximation by Lemma 21. Since $\pi$ is Lipschitz, changing back alters the error by a uniform constant, proving the stated theorem for the original maps. ◻
+Finally an original $(K,C)$ quasi-isometry is at a uniformly bounded distance from its Lipschitz approximation by Lemma 5.1. Since $\pi$ is Lipschitz, changing back alters the error by a uniform constant, proving the stated theorem for the original maps. ◻
 
 ## From bounded heights to polycyclicity
 
-We now apply Theorem 4 to an arbitrary finitely generated group quasi-isometric to a virtually polycyclic group. The geometric step produces a homomorphism whose kernel is locally virtually nilpotent, meaning that every finitely generated subgroup of the kernel is virtually nilpotent. This proves elementary amenability. Finiteness and duality theorems then supply a polycyclic subgroup of finite index.
+We now apply Theorem 1.4 to an arbitrary finitely generated group quasi-isometric to a virtually polycyclic group. The geometric step produces a homomorphism whose kernel is locally virtually nilpotent, meaning that every finitely generated subgroup of the kernel is virtually nilpotent. This proves elementary amenability. Finiteness and duality theorems then supply a polycyclic subgroup of finite index.
 
 ### The two Lie models
 
@@ -1437,7 +1437,7 @@ For the lattice model, we use the following finiteness terminology. A group $L$ 
 We use the algebraic characterization of an integral Poincaré duality group of dimension $n$: the trivial module $\mathbb Z$ admits a finite-length resolution by finitely generated projective $\mathbb ZL$-modules, and $$H^i(L;\mathbb ZL)=0\quad(i\ne n),
  \qquad H^n(L;\mathbb ZL)\cong\mathbb Z\quad\text{as abelian groups}.$$ The right $L$-module $H^n(L;\mathbb ZL)$ is the orientation module; its action may be nontrivial, so orientability is not part of our convention. See (Bieri 1981, Theorem 9.2 and Section 9.10) and the discussion preceding (Li 2018, Corollary 4.48).
 
-**Lemma 49**. *Let $P$ be a finitely generated virtually polycyclic group, and let $H$ be a finitely generated group quasi-isometric to $P$. There exist a finite-index subgroup $\Gamma\leq P$, a connected simply connected solvable Lie group $S$, and a connected simply connected real-triangulable unimodular Lie group $G$ such that $$\Gamma\text{ is a uniform lattice in }S,
+**Lemma 11.1**. *Let $P$ be a finitely generated virtually polycyclic group, and let $H$ be a finitely generated group quasi-isometric to $P$. There exist a finite-index subgroup $\Gamma\leq P$, a connected simply connected solvable Lie group $S$, and a connected simply connected real-triangulable unimodular Lie group $G$ such that $$\Gamma\text{ is a uniform lattice in }S,
  \qquad H\simeq_{\mathrm{QI}}P\simeq_{\mathrm{QI}}S
              \simeq_{\mathrm{QI}}G.$$ The group $H$ is amenable. Moreover, $\Gamma$ has a finite classifying space and is an integral Poincaré duality group of dimension $\dim S$.*
 
@@ -1466,9 +1466,9 @@ Finally, a connected simply connected solvable Lie group of dimension $n$ is dif
 
 ### Polynomial growth in a height kernel
 
-The polynomial packing estimate needed here is stronger than an estimate of the form $e^{o(t)}$. Lemma 14 gives that estimate for paths whose heights remain bounded at every point. We record carefully how it applies to a subgroup with its own word metric.
+The polynomial packing estimate needed here is stronger than an estimate of the form $e^{o(t)}$. Lemma 3.7 gives that estimate for paths whose heights remain bounded at every point. We record carefully how it applies to a subgroup with its own word metric.
 
-**Lemma 50**. *Let $G$ be a connected simply connected real-triangulable unimodular Lie group with the height homomorphism $\pi:G\to W$, and let $f:H\to G$ be a quasi-isometry from a finitely generated group, normalized by $f(e)=1$. Suppose $H_0\leq H$ and $\tau:H_0\to W$ is a homomorphism such that, for some $D<\infty$, $$\begin{equation}
+**Lemma 11.2**. *Let $G$ be a connected simply connected real-triangulable unimodular Lie group with the height homomorphism $\pi:G\to W$, and let $f:H\to G$ be a quasi-isometry from a finitely generated group, normalized by $f(e)=1$. Suppose $H_0\leq H$ and $\tau:H_0\to W$ is a homomorphism such that, for some $D<\infty$, $$\begin{equation}
 \label{eq:recognition-corrected-height}
  \|\pi f(h)-\tau(h)\|\leq D\qquad(h\in H_0).
 \end{equation}$$ Then every finitely generated subgroup of $K_0=\ker\tau$ has polynomial growth and is virtually nilpotent.*
@@ -1476,15 +1476,15 @@ The polynomial packing estimate needed here is stronger than an estimate of the 
 *Proof.* Fix a finitely generated subgroup $J\leq K_0$ and a finite symmetric generating set $T$ of $J$. The heights of all orbit points $f(j)$, $j\in J$, have norm at most $D$. For a word $j=t_1\cdots t_m$ with $m\leq t$, put $j_i=t_1\cdots t_i$. The upper quasi-isometry inequality gives a constant $L_T$ such that $$d_G(f(j_{i-1}),f(j_i))\leq L_T
  \qquad(1\leq i\leq m).$$ Join these successive points by minimizing geodesics. The resulting path starts at $1$, ends at $f(j)$, and has length at most $L_Tt$. The homomorphism $\pi$ is Lipschitz for a left invariant Riemannian metric: its differential has constant norm in left-trivialized tangent spaces. If $L_\pi$ is a Lipschitz constant, every point of the path has height norm at most $D+L_\pi L_T$.
 
-Lemma 14, with these fixed length and height bounds, shows that a maximal $1$-separated subset of $f(B_T(t))$ has at most $C_T(1+t)^{b_T}$ points. The unit balls about that subset cover $f(B_T(t))$. The lower quasi-isometry inequality bounds the number of elements of $H$ mapping into each such ball by one constant: any two such elements are at uniformly bounded distance in the fixed word metric of $H$. Hence $$|B_T(t)|\leq C'_T(1+t)^{b_T}.$$ This is an intrinsic growth bound for $J$; no undistortion of $J$ in $H$ is assumed. Gromov’s polynomial-growth theorem (Gromov 1981, Main Theorem, p. 54) makes $J$ virtually nilpotent. ◻
+Lemma 3.7, with these fixed length and height bounds, shows that a maximal $1$-separated subset of $f(B_T(t))$ has at most $C_T(1+t)^{b_T}$ points. The unit balls about that subset cover $f(B_T(t))$. The lower quasi-isometry inequality bounds the number of elements of $H$ mapping into each such ball by one constant: any two such elements are at uniformly bounded distance in the fixed word metric of $H$. Hence $$|B_T(t)|\leq C'_T(1+t)^{b_T}.$$ This is an intrinsic growth bound for $J$; no undistortion of $J$ in $H$ is assumed. Gromov’s polynomial-growth theorem (Gromov 1981, Main Theorem, p. 54) makes $J$ virtually nilpotent. ◻
 
-The packing input works with lifts to $N\rtimes D$: compactly bounded increment lifts place chosen endpoint lifts in a polynomial-volume coordinate region. Separation in $G$ separates these lifts, as in Lemma 14, so the argument applies even when $N\cap D\ne\{1\}$.
+The packing input works with lifts to $N\rtimes D$: compactly bounded increment lifts place chosen endpoint lifts in a polynomial-volume coordinate region. Separation in $G$ separates these lifts, as in Lemma 3.7, so the argument applies even when $N\cap D\ne\{1\}$.
 
 ### The transferred action and elementary amenability
 
 We use the term *elementary amenable* for the smallest class of groups containing finite and abelian groups and closed under subgroups, quotients, extensions, and directed unions. In the next proposition amenability is a hypothesis, but elementary amenability is a conclusion.
 
-**Proposition 51**. *Let $G$ be a connected simply connected real-triangulable unimodular Lie group with height homomorphism $\pi:G\to W$. Let $H$ be a finitely generated amenable group quasi-isometric to $G$. Assume the uniform bounded-height conclusion of Theorem 4 for the family of self-quasi-isometries transferred from left translations of $H$. Then there is a finite-index normal subgroup $H_0\leq H$ and a homomorphism $\tau:H_0\to W$ whose kernel is locally virtually nilpotent. In particular, $H$ is elementary amenable.*
+**Proposition 11.3**. *Let $G$ be a connected simply connected real-triangulable unimodular Lie group with height homomorphism $\pi:G\to W$. Let $H$ be a finitely generated amenable group quasi-isometric to $G$. Assume the uniform bounded-height conclusion of Theorem 1.4 for the family of self-quasi-isometries transferred from left translations of $H$. Then there is a finite-index normal subgroup $H_0\leq H$ and a homomorphism $\tau:H_0\to W$ whose kernel is locally virtually nilpotent. In particular, $H$ is elementary amenable.*
 
 *Proof.* Choose quasi-inverse maps $f:H\to G$ and $r:G\to H$. Bounded changes allow us to arrange $f(e)=1$ and $r(1)=e$. For $h\in H$, define $$F_h=f\circ L_h\circ r,
  \qquad L_h(k)=hk.$$ The maps $F_h$ have uniform quasi-isometry constants, because the maps $L_h$ are isometries. There is a constant $D_0$ such that $$\begin{equation}
@@ -1510,7 +1510,7 @@ The subgroup $H_0$ is amenable. Let $m$ be a left-invariant mean on bounded real
  \|\tau(h)-s(h)\|\leq D_1.
 \end{equation}$$ To verify additivity, write $$s(hkx)-s(x)=s(hkx)-s(kx)+s(kx)-s(x).$$ Left invariance under $x\mapsto kx$ shows that the means of the two terms on the right are $\tau(h)$ and $\tau(k)$. Therefore $\tau(hk)=\tau(h)+\tau(k)$.
 
-Let $K_0=\ker\tau$. Equation (eq:recognition-mean-error) is the hypothesis of Lemma 50; that lemma makes each finitely generated subgroup of $K_0$ virtually nilpotent. Nilpotent groups are elementary amenable by their central series, and so are their finite extensions. The finitely generated subgroups of $K_0$ form a directed family with union $K_0$. Thus $K_0$ is elementary amenable. The exact sequence $$1\longrightarrow K_0\longrightarrow H_0
+Let $K_0=\ker\tau$. Equation (eq:recognition-mean-error) is the hypothesis of Lemma 11.2; that lemma makes each finitely generated subgroup of $K_0$ virtually nilpotent. Nilpotent groups are elementary amenable by their central series, and so are their finite extensions. The finitely generated subgroups of $K_0$ form a directed family with union $K_0$. Thus $K_0$ is elementary amenable. The exact sequence $$1\longrightarrow K_0\longrightarrow H_0
    \overset{\tau}{\longrightarrow}\tau(H_0)\longrightarrow1$$ and abelianness of $\tau(H_0)$ show that $H_0$ is elementary amenable. Finally $H/H_0$ is finite, so $H$ is elementary amenable as well. ◻
 
 The image $\tau(H_0)$ need not be discrete in $W$, and the kernel $K_0$ need not be finitely generated. Neither property was used: abelianness of the image and the directed-union argument are sufficient.
@@ -1519,17 +1519,17 @@ The image $\tau(H_0)$ need not be discrete in $W$, and the kernel $K_0$ need not
 
 The previous proposition supplies elementary amenability. To complete recognition, we first transfer $\mathrm{FP}_\infty(\mathbb Z)$ from the comparison lattice. The elementary amenable finiteness theorem then gives a finite-index subgroup of type $F$, which supplies the finite cohomological dimension needed for duality transfer.
 
-*Proof of Theorem 1.* Let $P$ and $H$ satisfy the hypotheses of the theorem. Apply Lemma 49 and retain both the real-triangulable unimodular model $G$ and the uniform lattice $\Gamma\leq S$.
+*Proof of Theorem 1.1.* Let $P$ and $H$ satisfy the hypotheses of the theorem. Apply Lemma 11.1 and retain both the real-triangulable unimodular model $G$ and the uniform lattice $\Gamma\leq S$.
 
-If $W=0$, Lemma 7 makes $G$ nilpotent. Its metric balls have polynomial Haar volume, by the nilpotent coordinate bounds of Lemma 6. A quasi-isometry from $H$ to $G$ has bounded multiplicity on bounded scales, so disjoint small-ball packing transfers this to polynomial word growth of $H$. Gromov’s theorem (Gromov 1981, Main Theorem, p. 54) makes $H$ virtually nilpotent, hence virtually polycyclic. This also includes the zero-dimensional model: in that case $H$ is finite. We may therefore suppose $W\ne0$.
+If $W=0$, Lemma 2.3 makes $G$ nilpotent. Its metric balls have polynomial Haar volume, by the nilpotent coordinate bounds of Lemma 2.2. A quasi-isometry from $H$ to $G$ has bounded multiplicity on bounded scales, so disjoint small-ball packing transfers this to polynomial word growth of $H$. Gromov’s theorem (Gromov 1981, Main Theorem, p. 54) makes $H$ virtually nilpotent, hence virtually polycyclic. This also includes the zero-dimensional model: in that case $H$ is finite. We may therefore suppose $W\ne0$.
 
-By Lemma 49, $H$ is amenable. Apply Theorem 4 to the uniform family transferred from its left translations. Proposition 51 shows that $H$ is elementary amenable.
+By Lemma 11.1, $H$ is amenable. Apply Theorem 1.4 to the uniform family transferred from its left translations. Proposition 11.3 shows that $H$ is elementary amenable.
 
 The group $\Gamma$ has a finite classifying space and is quasi-isometric to $H$. Li’s coarse invariance theorem (Li 2018, Corollary 4.47), applied over $\mathbb Z$ for each $n$, gives $H\in\mathrm{FP}_\infty(\mathbb Z)$. The elementary amenable finiteness theorem (Kropholler et al. 2009, Theorem 1.1, (viii)$\Rightarrow$(v)) now gives a finite-index subgroup $V\leq H$ of type $F$. The structural conclusion recorded in Section 2 of the same paper also gives a finite-index solvable subgroup $U\leq H$. Set $H_1=U\cap V$. Then $H_1$ is solvable and has finite index in $H$. The finite cover of a finite classifying space for $V$ corresponding to $H_1$ is a finite classifying space for $H_1$. In particular, $$\operatorname{cd}_{\mathbb Z}H_1<\infty.$$ This also implies that $H_1$ is torsion-free: restriction of a finite projective resolution to a hypothetical nontrivial finite cyclic subgroup would give finite integral cohomological dimension for that subgroup, which is impossible.
 
 Both $H_1$ and $\Gamma$ now have finite integral cohomological dimension, and they are quasi-isometric. Since $\Gamma$ is an integral Poincaré duality group, Li’s duality transfer (Li 2018, Corollary 4.48), with coefficient ring $\mathbb Z$, makes $H_1$ an integral Poincaré duality group. Here the type-$F$ subgroup supplies the finite-cohomological-dimension hypothesis. Bieri’s theorem (Bieri 1981, Theorem 9.23) says that a solvable integral Poincaré duality group is polycyclic. Hence $H_1$ is polycyclic, and $H$ is virtually polycyclic. ◻
 
-*Proof of Corollary 2.* Let $\Lambda$ be a lattice in a connected simply connected solvable Lie group $S$. Such a lattice is polycyclic (Farb and Weinberger 2008, Proposition 3.4), and is uniform (Geng 2015, Theorem 2.9(i)). It is therefore finitely generated and quasi-isometric to $S$ by the Milnor–Švarc lemma. A finitely generated group $H$ quasi-isometric to $\Lambda$, or equivalently to $S$, is virtually polycyclic by Theorem 1. Dekimpe’s realization theorem (Dekimpe 2000, Theorem 4.1) then embeds a finite-index subgroup of $H$ as a uniform lattice in some connected simply connected solvable Lie group.
+*Proof of Corollary 1.2.* Let $\Lambda$ be a lattice in a connected simply connected solvable Lie group $S$. Such a lattice is polycyclic (Farb and Weinberger 2008, Proposition 3.4), and is uniform (Geng 2015, Theorem 2.9(i)). It is therefore finitely generated and quasi-isometric to $S$ by the Milnor–Švarc lemma. A finitely generated group $H$ quasi-isometric to $\Lambda$, or equivalently to $S$, is virtually polycyclic by Theorem 1.1. Dekimpe’s realization theorem (Dekimpe 2000, Theorem 4.1) then embeds a finite-index subgroup of $H$ as a uniform lattice in some connected simply connected solvable Lie group.
 
 Conversely, every virtually polycyclic comparison group has such a finite-index lattice model by the same realization theorem. Finite index preserves quasi-isometry, so the lattice formulation implies the group formulation. The ambient Lie group obtained for $H$ is not prescribed by this equivalence. ◻
 
@@ -1537,12 +1537,12 @@ Conversely, every virtually polycyclic comparison group has such a finite-index 
 
 We prove the uniform replacement lemma used to construct the compact space of quasi-isometry pairs in Section 5.
 
-*Proof of Lemma 21.* A coarse inverse can first be chosen with constants depending only on $K,C$. Indeed, for each target point choose a source point whose image is within the coarse-surjectivity constant. The two quasi-isometry inequalities bound the distortion of this choice and its two composition errors. It is therefore enough to smooth either member of a uniformly controlled coarse-inverse pair by a bounded amount.
+*Proof of Lemma 5.1.* A coarse inverse can first be chosen with constants depending only on $K,C$. Indeed, for each target point choose a source point whose image is within the coarse-surjectivity constant. The two quasi-isometry inequalities bound the distortion of this choice and its two composition errors. It is therefore enough to smooth either member of a uniformly controlled coarse-inverse pair by a bounded amount.
 
 Choose a maximal $1$-separated set $\mathcal V\subset G$. Properness makes it locally finite, and maximality makes its closed unit balls cover $G$. The cover by open balls of radius $2$ has uniformly bounded multiplicity: disjoint balls of radius $1/3$ about participating centers lie in a ball of fixed radius, and left invariance gives the same Haar-volume ratio at every center. Its nerve therefore has bounded dimension, say $q$; realize each simplex as a standard regular Euclidean simplex with unit edges. The functions $$a_v(g)=\max\{0,2-d(g,v)\},\qquad
  \lambda_v(g)=\frac{a_v(g)}{\sum_{u\in\mathcal V}a_u(g)}$$ define a partition map $\lambda$ from $G$ to the nerve. The denominator is at least $1$. If $M$ bounds the cover multiplicity, normalization and the $1$-Lipschitz cutoffs give $\|\lambda(g)-\lambda(h)\|_1\le4M d(g,h)$. This also controls the intrinsic piecewise Euclidean metric. Indeed, for probability vectors $a,b$ with $\|a-b\|_1<2$, normalize their coordinatewise minimum to a probability vector $c$. The vector $c$ lies in the common face of their support simplices, and the two segments $a$ to $c$ and $c$ to $b$ have total Euclidean length at most $2\|a-b\|_1$. Thus $\lambda$ is locally $8M$-Lipschitz for the intrinsic metric. Subdivision of geodesics in $G$ makes this a global bound.
 
-Let $J$ be either coarse map. Map the vertex $v$ to $J(v)$. The image vertices of a simplex have uniformly bounded diameter, since its source vertices have pairwise distance at most $4$. Extend over simplices by increasing dimension, always preserving the maps already defined on their faces. The required controlled extension uses exponential coordinates on $G$, which are global by Lemma 5. For a center $p\in G$ put $$\mathcal C_p(s,z)=p\exp\bigl(s\log(p^{-1}z)\bigr),
+Let $J$ be either coarse map. Map the vertex $v$ to $J(v)$. The image vertices of a simplex have uniformly bounded diameter, since its source vertices have pairwise distance at most $4$. Extend over simplices by increasing dimension, always preserving the maps already defined on their faces. The required controlled extension uses exponential coordinates on $G$, which are global by Lemma 2.1. For a center $p\in G$ put $$\mathcal C_p(s,z)=p\exp\bigl(s\log(p^{-1}z)\bigr),
  \qquad 0\le s\le1.$$ For every fixed $R$, on $d(p,z)\le R$ this contraction has a uniformly bounded derivative in $s$ and spatial Lipschitz constant at most $c_Rs$. To see the latter bound, differentiate the smooth map $\exp(s\log z)$ on a compact set. Its spatial derivative vanishes at $s=0$, so the mean-value estimate in $s$ supplies the factor $s$. For the spatial distance estimate, bound derivatives on an enlarged compact ball containing geodesics between points of the original ball. Left translation makes the bounds independent of $p$.
 
 On a simplex write a point as $b+s(u-b)$, where $b$ is its barycenter and $u$ lies on its boundary. If $H$ is the previously constructed boundary map, extend it by $\mathcal C_p(s,H(u))$, taking $p$ to be the image of one vertex. Facewise Lipschitz bounds give a Lipschitz boundary map for the Euclidean distance, since the boundary of a regular simplex of dimension at least two has bounded intrinsic quasiconvexity constant. For an edge its two endpoint images already have bounded distance. The radial extension is quantitatively Lipschitz: if $\rho$ is the distance from $b$ to the boundary and $D$ is the maximum distance from $b$ to the simplex, then for $x=b+s(u-b)$ and $x'=b+s'(u'-b)$ one has $$|s-s'|\le \rho^{-1}|x-x'|,\qquad

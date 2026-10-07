@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:19.683258Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:31.126491Z",
+  "run": "2026-10-07T19:45:30.856577Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "1127cfa3239895312e9b7616fdce31c7d9b26fd6c32cd2fee19ebec483f5711e",
@@ -13,18 +13,18 @@
   "source": {
     "name": "bell_lagarias_2014_genfun_natural_boundaries.pdf",
     "size": 179593,
-    "mtime_ns": 1790582607018614305,
+    "mtime_ns": 1791400308768697076,
     "pages": 15,
     "sha256": "f65785666dc864a73594377a52bd52ecc4bc107450e4e2496b9386e2411a815a",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "2e03e2b87c8b7be023ebb6825807af420ea4d12c8973aca76b7bdab921bb16dc",
+      "stamp": "b888a38409232f9534b22fd2a4bc5ff6cbd56691d3378916b22a38b7a6303924",
       "sha256": "d1823115dde1ee531ddf47d4211ca4f933787a3446db5984107b28664522f1d2"
     },
     "tex": {
-      "stamp": "4e9f31e42a5119e7922d33f115223d15bf83d288746d303d82c1e8fa5343cf51",
+      "stamp": "0aa59c91887683e505d531c34c091f1f32c1e03cade600433aa640c91294411d",
       "sha256": "d6ab263b9898e1c3b1ca1e032e594a4a0ebe4864757ca8457241d423c23f0eb2"
     }
   },
@@ -91,15 +91,15 @@
       "tokens": 6904
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:37:28.110990Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:31.126491Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.207,
+      "seconds": 0.23,
       "pages": null,
-      "chars": 40840,
-      "sha256": "d30ff8f58e664652c2743dc05330da50d6ef6f00965c393bb3623227d910c4cf",
+      "chars": 40927,
+      "sha256": "6626f23901a06709eb58d557d9538fd93ad785e092e7450080e256748c4675e3",
       "notes": null,
-      "similarity": 0.817082235286168,
+      "similarity": null,
       "tokens": 7999
     },
     "pymupdf": {

@@ -23,13 +23,13 @@ Garsia connected singularity with entropy of finite sums (Garsia 1963). Algebrai
 
 A *Salem number* is a real algebraic integer $\beta>1$ whose other conjugates consist of $\beta^{-1}$ and conjugates on the unit circle. In degree four there is a single nonreal conjugate pair. Salem proved that the Fourier transform of $\nu_\lambda$ tends to zero whenever $\lambda^{-1}$ is not Pisot (Salem 1943). Thus Fourier nondecay cannot prove singularity for Salem parameters. Marshall-Maldonado and Solomyak recently obtained quantitative decay estimates for these convolutions (Marshall-Maldonado and Solomyak 2026, Appendix B); those estimates do not decide absolute continuity. The existence of singular examples with non-Pisot reciprocal is explicitly recorded as open in the recent literature (Baker et al. 2026; Kern and Sterk 2026).
 
-This paper gives an arithmetic criterion for every parameter and proves two classes of non-Pisot singularity results. The criterion in Theorem 1 uses finite sets of real algebraic units. Their minimal polynomials have coefficients in $\{-1,0,1\}$, prescribed degree, and irreducible reduction modulo two. A target unit is retained when nearby units supply sufficiently many distinct initial coefficient vectors in a fixed positive proportion of the coordinate orthants. Singularity is equivalent to one-sided approximation by these retained targets at a fixed geometric rate. All target sets are defined by finite polynomial algebra; their construction uses no information about the type of any Bernoulli convolution. The resulting classification is an approximation property, and need not provide a short test for membership at a given real parameter.
+This paper gives an arithmetic criterion for every parameter and proves two classes of non-Pisot singularity results. The criterion in Theorem 2.1 uses finite sets of real algebraic units. Their minimal polynomials have coefficients in $\{-1,0,1\}$, prescribed degree, and irreducible reduction modulo two. A target unit is retained when nearby units supply sufficiently many distinct initial coefficient vectors in a fixed positive proportion of the coordinate orthants. Singularity is equivalent to one-sided approximation by these retained targets at a fixed geometric rate. All target sets are defined by finite polynomial algebra; their construction uses no information about the type of any Bernoulli convolution. The resulting classification is an approximation property, and need not provide a short test for membership at a given real parameter.
 
 The main step behind the criterion is a realization lemma. Concentration of the measure produces many pairs of finite bit words with nearby sums and different first bits. Their difference vectors can be completed to height-one polynomials having a root strictly above the parameter. A uniform finite-order nonvanishing estimate preserves a sign change, while prime polynomials in arithmetic progressions over $\mathbb F_2$ supply irreducibility without altering the initial coefficients. This separates the concentration argument from the algebraic realization, and gives a way to translate overlap information into constrained algebraic approximation.
 
-The two non-Pisot results are proved directly; the criterion then yields the corresponding approximation properties. Theorem 11 proves singularity for the reciprocal of every quartic Salem number in $(1,2)$. We construct algebraic multipliers whose unit-circle conjugates become small faster than the associated cosine losses accumulate. Trace identities then localize many Fourier phases to disjoint windows of random signs. Their averages concentrate under the Bernoulli convolution while tending to zero in Lebesgue mean square. This yields singularity even though the Fourier transform tends to zero. The construction applies in particular to the two quartic polynomials specified in Corollary 14.
+The two non-Pisot results are proved directly; the criterion then yields the corresponding approximation properties. Theorem 5.1 proves singularity for the reciprocal of every quartic Salem number in $(1,2)$. We construct algebraic multipliers whose unit-circle conjugates become small faster than the associated cosine losses accumulate. Trace identities then localize many Fourier phases to disjoint windows of random signs. Their averages concentrate under the Bernoulli convolution while tending to zero in Lebesgue mean square. This yields singularity even though the Fourier transform tends to zero. The construction applies in particular to the two quartic polynomials specified in Corollary 5.4.
 
-Theorem 15 treats a root of an explicit degree-$31$ polynomial with a complex-conjugate pair outside the unit circle. Here word evaluations lie in a lattice whose box volume grows slightly faster than the reciprocal parameter to the word length. A product of positive trigonometric factors has bounded Lebesgue integral but grows exponentially on typical word evaluations. The resulting saving outweighs the extra volume growth. A finite-state description of nearly cancelling frequencies controls the integral; an explicit rational calculation verifies the required moment inequalities. Appendix 7 provides the root enclosures, finite recurrences, and analytic error bounds for that calculation.
+Theorem 6.1 treats a root of an explicit degree-$31$ polynomial with a complex-conjugate pair outside the unit circle. Here word evaluations lie in a lattice whose box volume grows slightly faster than the reciprocal parameter to the word length. A product of positive trigonometric factors has bounded Lebesgue integral but grows exponentially on typical word evaluations. The resulting saving outweighs the extra volume growth. A finite-state description of nearly cancelling frequencies controls the integral; an explicit rational calculation verifies the required moment inequalities. Appendix 7 provides the root enclosures, finite recurrences, and analytic error bounds for that calculation.
 
 Sections 2–4 prove the classification and recover the basic Pisot and Garsia cases. Sections 5 and 6 establish the two non-Pisot results. All logarithms are natural unless a base is specified, and all decimal constants used in estimates denote exact rational numbers.
 
@@ -53,7 +53,7 @@ For a bit word $u=(u_0,\ldots,u_{n-1})\in\{0,1\}^n$, let $$\mathcal O_u=
   \label{cls:retained-roots}
 \end{equation}$$ All comparisons in this definition involve algebraic numbers and finite sets. In particular, $R(n,d)$ and $R_*(n,d,j)$ can be obtained by finite enumeration of integer polynomials and exact algebraic comparisons.
 
-**Theorem 1** (Arithmetic criterion). *Define the parameter set $$\begin{equation}
+**Theorem 2.1** (Arithmetic criterion). *Define the parameter set $$\begin{equation}
   \mathcal C=(0,1/2)\ \cup\
   \left[(1/2,1)\cap
   \bigcup_{d\geq2}\ \bigcap_{j\geq1}\
@@ -72,7 +72,7 @@ We use the bit form $$X_\lambda=\sum_{i=0}^\infty u_i\lambda^i,
   \label{cls:prefix-sum}
 \end{equation}$$ Conditioned on this prefix, $X_\lambda$ lies in $s_u(\lambda)+\lambda^n[0,L]$.
 
-**Lemma 2** (Pure type and the baseline parameters). *For $0<\lambda<1$, the measure $\mu_\lambda$ is either singular or absolutely continuous. It is singular for $\lambda<1/2$ and uniform on $[0,2]$ for $\lambda=1/2$. Consequently, $\nu_{1/2}$ is uniform on $[-2,2]$.*
+**Lemma 2.2** (Pure type and the baseline parameters). *For $0<\lambda<1$, the measure $\mu_\lambda$ is either singular or absolutely continuous. It is singular for $\lambda<1/2$ and uniform on $[0,2]$ for $\lambda=1/2$. Consequently, $\nu_{1/2}$ is uniform on $[-2,2]$.*
 
 *Proof.* Let $T_i(x)=i+\lambda x$ for $i=0,1$, and let $\mathcal T\rho=\tfrac12(T_0)_*\rho+\tfrac12(T_1)_*\rho$. Iteration from any probability measure $\rho$ gives the law of $$\sum_{i=0}^{n-1}u_i\lambda^i+\lambda^n Z,$$ where $Z$ has law $\rho$ and is independent of the bits. Since $\lambda^nZ\to0$ in probability, these laws converge weakly to $\mu_\lambda$. Hence $\mu_\lambda$ is the unique invariant probability of $\mathcal T$.
 
@@ -82,7 +82,7 @@ For $\lambda<1/2$, the support is covered, for every $n$, by $2^n$ intervals of 
 
 We shall also use the following elementary formulation of concentration. It isolates the measure-theoretic input needed to establish membership in (cls:criterion).
 
-**Lemma 3** (Compact concentration). *A Borel probability measure $\rho$ on $\mathbb R$ is singular if and only if, for every $\varepsilon>0$, there is a compact set $K$ with $$\operatorname{Leb}(K)<\varepsilon,
+**Lemma 2.3** (Compact concentration). *A Borel probability measure $\rho$ on $\mathbb R$ is singular if and only if, for every $\varepsilon>0$, there is a compact set $K$ with $$\operatorname{Leb}(K)<\varepsilon,
   \qquad \rho(K)>1-\varepsilon.$$*
 
 *Proof.* If $\rho$ is singular, apply inner regularity to a Borel null set of full $\rho$-measure. Conversely, choose such compact sets $K_m$ with $\varepsilon=2^{-m}$. The set $\limsup_m K_m$ has Lebesgue measure zero, since $\sum_m\operatorname{Leb}(K_m)<\infty$, and has $\rho$-measure one, since every union $\bigcup_{m\geq M}K_m$ has $\rho$-measure one. ◻
@@ -102,17 +102,17 @@ Partition the line into half-open bins of length $\lambda^n$, and let $\mathcal 
   \operatorname{Leb}(E_j)\leq\frac{(1+L)N_B}{j},
   \qquad \mu_\lambda(E_j)\geq\frac1d.
   \label{cls:forward-concentration}
-\end{equation}$$ Absolute continuity of a finite measure makes its mass uniformly small on sets of sufficiently small Lebesgue measure. Therefore (cls:forward-concentration), as $j\to\infty$, rules out absolute continuity. Lemma 2 proves singularity.
+\end{equation}$$ Absolute continuity of a finite measure makes its mass uniformly small on sets of sufficiently small Lebesgue measure. Therefore (cls:forward-concentration), as $j\to\infty$, rules out absolute continuity. Lemma 2.2 proves singularity.
 
 ## Constructing the algebraic approximants
 
-We now prove the converse in Theorem 1. Throughout this section, $\lambda\in(1/2,1)$ is fixed, and we abbreviate $\mu=\mu_\lambda$, $X=X_\lambda$, and $s_u=s_u(\lambda)$. The first step is to turn concentration of $\mu$ into many close prefix sums with opposite first bits. Opposite first bits ensure that their difference polynomial has constant coefficient $-1$, as required by the algebraic criterion.
+We now prove the converse in Theorem 2.1. Throughout this section, $\lambda\in(1/2,1)$ is fixed, and we abbreviate $\mu=\mu_\lambda$, $X=X_\lambda$, and $s_u=s_u(\lambda)$. The first step is to turn concentration of $\mu$ into many close prefix sums with opposite first bits. Opposite first bits ensure that their difference polynomial has constant coefficient $-1$, as required by the algebraic criterion.
 
 ### Overlap of the first-bit measures
 
 Define subprobability measures $$\mu_i(A)=\mathbb P(X\in A,\ u_0=i),\qquad i=0,1.$$ Their sum is $\mu$. The following fact uses only $\lambda>1/2$, not singularity.
 
-**Lemma 4**. *There is a finite measure $\xi\ne0$ with $\xi\leq\mu_0$ and $\xi\leq\mu_1$.*
+**Lemma 3.1**. *There is a finite measure $\xi\ne0$ with $\xi\leq\mu_0$ and $\xi\leq\mu_1$.*
 
 *Proof.* If no such measure exists, the densities of $\mu_0$ and $\mu_1$ with respect to $\mu$ have disjoint supports almost everywhere. Thus $\mu_0$ and $\mu_1$ are mutually singular. We will show that this makes the conditional entropy of the first $n$ bits, given a $\lambda^n$-quantization of $X$, arbitrarily small compared with $n$. There are only $O(\lambda^{-n})$ quantization cells, too few to carry the full entropy $n\log2$ of those bits. For every $\eta\in(0,1/2)$, inner regularity then gives disjoint compact sets $K_0,K_1$ such that $$\mathbb P(X\in K_{u_0})>1-\eta.$$ Let $\delta=\operatorname{dist}(K_0,K_1)>0$, and choose an integer $h\geq1$ with $\lambda^h<\delta/3$.
 
@@ -123,18 +123,18 @@ Write $H$ for Shannon entropy using natural logarithms, and put $h_2(\eta)=-\eta
   \leq H(Q_n)+H(u_0,\ldots,u_{n-1}\mid Q_n)
   \leq n\log(1/\lambda)+n h_2(\eta)+O_{\lambda,\eta}(1).$$ Choose $\eta$ so small that $h_2(\eta)<\log(2\lambda)$ and let $n\to\infty$. This is a contradiction. ◻
 
-**Proposition 5** (Many close prefixes with opposite first bits). *If $\mu_\lambda$ is singular, there are constants $a\in(0,L/2)$ and $c>0$, depending only on $\lambda$, with the following property. For every $Q>1$ and all sufficiently large $n$, at least $c2^n$ words $u\in\{0,1\}^n$ with $u_0=0$ each have at least $Q(2\lambda)^n$ distinct neighbors $v\in\{0,1\}^n$ such that $$\begin{equation}
+**Proposition 3.2** (Many close prefixes with opposite first bits). *If $\mu_\lambda$ is singular, there are constants $a\in(0,L/2)$ and $c>0$, depending only on $\lambda$, with the following property. For every $Q>1$ and all sufficiently large $n$, at least $c2^n$ words $u\in\{0,1\}^n$ with $u_0=0$ each have at least $Q(2\lambda)^n$ distinct neighbors $v\in\{0,1\}^n$ such that $$\begin{equation}
   v_0=1,
   \qquad |s_u-s_v|\leq(L-a)\lambda^n.
   \label{cls:cross-pair-bound}
 \end{equation}$$ The constants $a,c$ are independent of $Q$ and $n$.*
 
-*Proof.* Fix $\xi$ from Lemma 4, and write $b=\xi(\mathbb R)>0$. The endpoints $0,L$ have $\mu$-measure zero, because each requires all the bits to have one prescribed value. Choose $a\in(0,L/2)$ so that $\mu([a,L-a])>1-b/8$.
+*Proof.* Fix $\xi$ from Lemma 3.1, and write $b=\xi(\mathbb R)>0$. The endpoints $0,L$ have $\mu$-measure zero, because each requires all the bits to have one prescribed value. Choose $a\in(0,L/2)$ so that $\mu([a,L-a])>1-b/8$.
 
 For each $n$, let $X^{(n)}=\sum_{k\geq0}u_{n+k}\lambda^k$, and restrict the first-bit measures by defining $$\mu'_{i,n}(A)=
   \mathbb P(X\in A,\ u_0=i,\ X^{(n)}\in[a,L-a]).$$ The sum of the masses discarded from $\mu_0,\mu_1$ is less than $b/8$, since $X^{(n)}$ has law $\mu$.
 
-Fix $Q>1$. By Lemma 3, choose a compact set $K$ with $\operatorname{Leb}(K)<\varepsilon$ and $\mu(K)>1-\varepsilon$, where $$\varepsilon<b/8,
+Fix $Q>1$. By Lemma 2.3, choose a compact set $K$ with $\operatorname{Leb}(K)<\varepsilon$ and $\mu(K)>1-\varepsilon$, where $$\varepsilon<b/8,
   \qquad \frac{2\varepsilon Q}{a}<\frac b4.$$ Then $\xi(K)>7b/8$. Partition the line into half-open intervals of length $a\lambda^n$, and let $\mathcal J_n$ consist of those meeting $K$. Compactness of $K$ implies, for all sufficiently large $n$, $$\#\mathcal J_n\leq\frac{2\varepsilon}{a\lambda^n}.$$ To see this, their union is contained in the closed $a\lambda^n$-neighborhood of $K$, whose Lebesgue measure tends to $\operatorname{Leb}(K)$. Moreover, $$\begin{equation}
   \sum_{J\in\mathcal J_n}
        \min_{i=0,1}\mu'_{i,n}(J)\geq\frac{3b}{4}.
@@ -150,9 +150,9 @@ A fixed interval $s_u+\lambda^n[a,L-a]$ meets at most $$C_a=\left\lceil\frac{L-2
 
 ### Completion to irreducible polynomials
 
-For every pair in Proposition 5, the difference $w=u-v$ has $w_0=-1$ and $|\sum_{i<n}w_i\lambda^i|\leq(L-a)\lambda^n$. We next extend any such coefficient vector to a polynomial whose root lies in $(\lambda,\lambda+4^{-n}/2]$. The first lemma ensures that a bounded-coefficient polynomial cannot remain too flat throughout this short interval.
+For every pair in Proposition 3.2, the difference $w=u-v$ has $w_0=-1$ and $|\sum_{i<n}w_i\lambda^i|\leq(L-a)\lambda^n$. We next extend any such coefficient vector to a polynomial whose root lies in $(\lambda,\lambda+4^{-n}/2]$. The first lemma ensures that a bounded-coefficient polynomial cannot remain too flat throughout this short interval.
 
-**Lemma 6** (Uniform finite-order nonvanishing). *Fix $\lambda\in(0,1)$. There are an integer $M\geq1$ and constants $c_0,x_0>0$ such that every real polynomial $p(t)=-1+\sum_{k\geq1}a_kt^k$ with $|a_k|\leq1$ satisfies $$\sup_{t\in[\lambda,\lambda+x]}|p(t)|\geq c_0x^M
+**Lemma 3.3** (Uniform finite-order nonvanishing). *Fix $\lambda\in(0,1)$. There are an integer $M\geq1$ and constants $c_0,x_0>0$ such that every real polynomial $p(t)=-1+\sum_{k\geq1}a_kt^k$ with $|a_k|\leq1$ satisfies $$\sup_{t\in[\lambda,\lambda+x]}|p(t)|\geq c_0x^M
   \qquad(0<x<x_0).$$*
 
 *Proof.* There exist $M\geq1$ and $\delta>0$ such that $$\begin{equation}
@@ -166,7 +166,7 @@ For fixed $M$, equivalence of norms on polynomials of degree at most $M$ gives $
 
 To impose irreducibility without disturbing the prescribed coefficients, we use the prime-polynomial theorem in arithmetic progressions. We include the deduction needed here from the function-field Riemann hypothesis; its character-sum formulation is recalled in (Gorodetsky and Kovaleva 2024, Theorem 3.2 and Lemma 3.3).
 
-**Lemma 7** (Irreducibles with prescribed initial coefficients). *Fix integers $D\geq2$ and $d>2D$. For all sufficiently large $n$, every polynomial $F\in\mathbb F_2[t]$ with $\deg F<Dn$ and $F(0)=1$ has a monic irreducible completion $P\in\mathbb F_2[t]$ satisfying $$\deg P=dn,
+**Lemma 3.4** (Irreducibles with prescribed initial coefficients). *Fix integers $D\geq2$ and $d>2D$. For all sufficiently large $n$, every polynomial $F\in\mathbb F_2[t]$ with $\deg F<Dn$ and $F(0)=1$ has a monic irreducible completion $P\in\mathbb F_2[t]$ satisfying $$\deg P=dn,
   \qquad P\equiv F+t^{Dn}\pmod{t^{Dn+1}}.$$ The threshold in $n$ is uniform in $F$.*
 
 *Proof.* For a monic polynomial $f$, write $\Lambda(f)=\deg P$ if $f=P^k$ for a monic irreducible $P$, and $\Lambda(f)=0$ otherwise. Let $\chi$ be a nonprincipal Dirichlet character modulo $t^\ell$, extended by zero to nonunits. Its $L$-function is a polynomial of degree at most $\ell-1$, with inverse roots $\alpha_j$ satisfying $|\alpha_j|\leq\sqrt2$; this bound includes trivial factors. Taking the logarithmic derivative of the Euler product gives $$\left|\sum_{\substack{f\text{ monic}\\\deg f=s}}
@@ -180,7 +180,7 @@ To impose irreducibility without disturbing the prescribed coefficients, we use 
 \end{equation}$$ The contribution from proper prime powers, even without the congruence restriction, is at most $$\sum_{\substack{k\mid s\\k\geq2}}2^{s/k}
        \leq s2^{s/2}.$$ Take $\ell=Dn+1$, $s=dn$, and $A=F+t^{Dn}$. This is an invertible class. The main term in (cls:prime-progression-bound) has order $2^{(d-D)n}$, whereas the character error and proper-power contribution are $O(n2^{dn/2})$. Since $d>2D$, at least one irreducible polynomial remains for all sufficiently large $n$, uniformly in $A$. ◻
 
-**Proposition 8** (Realization of a polynomial prefix). *Fix $\lambda\in(1/2,1)$ and $a\in(0,L)$, where $L=(1-\lambda)^{-1}$. There is an integer $d_0$ such that, for each integer $d\geq d_0$ and all sufficiently large $n$, the following assertion holds uniformly over $w\in\{-1,0,1\}^n$. If $$\begin{equation}
+**Proposition 3.5** (Realization of a polynomial prefix). *Fix $\lambda\in(1/2,1)$ and $a\in(0,L)$, where $L=(1-\lambda)^{-1}$. There is an integer $d_0$ such that, for each integer $d\geq d_0$ and all sufficiently large $n$, the following assertion holds uniformly over $w\in\{-1,0,1\}^n$. If $$\begin{equation}
   w_0=-1,
   \qquad
   \left|\sum_{i=0}^{n-1}w_i\lambda^i\right|
@@ -191,7 +191,7 @@ To impose irreducibility without disturbing the prescribed coefficients, we use 
 
 *Proof.* We first append digits to make the polynomial small at $\lambda$. We then construct two irreducible completions with opposite signs there but the same sign at a nearby point to its right. Uniform finite-order nonvanishing supplies that second point, and the intermediate value theorem supplies a root between the two points.
 
-Let $M,c_0,x_0$ be supplied by Lemma 6. Choose an integer $D\geq2$ with $$\begin{equation}
+Let $M,c_0,x_0$ be supplied by Lemma 3.3. Choose an integer $D\geq2$ with $$\begin{equation}
   \lambda^D<4^{-M},
   \label{cls:D-choice}
 \end{equation}$$ and then take $d_0=2D+1$.
@@ -202,27 +202,27 @@ Start with the polynomial in (cls:realization-hypothesis) and append coefficient
   \label{cls:residual}
 \end{equation}$$
 
-Put $x_n=4^{-n}/2$. By Lemma 6, there is $t_n\in[\lambda,\lambda+x_n]$ with $|p_0(t_n)|\geq c_0x_n^M$. Meanwhile every possible appendage with coefficients of absolute value at most one, starting at index $Dn$, is bounded throughout this interval by $$\frac{(\lambda+x_n)^{Dn}}{1-\lambda-x_n}=o(x_n^M).$$ This follows from (cls:D-choice), since $Dn x_n\to0$. The estimate is uniform in the prefix and in the eventual length of the appendage.
+Put $x_n=4^{-n}/2$. By Lemma 3.3, there is $t_n\in[\lambda,\lambda+x_n]$ with $|p_0(t_n)|\geq c_0x_n^M$. Meanwhile every possible appendage with coefficients of absolute value at most one, starting at index $Dn$, is bounded throughout this interval by $$\frac{(\lambda+x_n)^{Dn}}{1-\lambda-x_n}=o(x_n^M).$$ This follows from (cls:D-choice), since $Dn x_n\to0$. The estimate is uniform in the prefix and in the eventual length of the appendage.
 
-Fix $d\geq d_0$. Apply Lemma 7 to the reduction of $p_0$ modulo $2$, obtaining a monic irreducible polynomial $P$ of degree $dn$ with $P\equiv p_0+t^{Dn}\pmod{t^{Dn+1}}$. Represent its coefficients of indices $Dn,\ldots,dn$ by integers $b_k\in\{0,1\}$, and let $$T(t)=\sum_{k=Dn}^{dn}b_kt^k,
+Fix $d\geq d_0$. Apply Lemma 3.4 to the reduction of $p_0$ modulo $2$, obtaining a monic irreducible polynomial $P$ of degree $dn$ with $P\equiv p_0+t^{Dn}\pmod{t^{Dn+1}}$. Represent its coefficients of indices $Dn,\ldots,dn$ by integers $b_k\in\{0,1\}$, and let $$T(t)=\sum_{k=Dn}^{dn}b_kt^k,
   \qquad p_\pm(t)=p_0(t)\pm T(t).$$ Here $b_{Dn}=b_{dn}=1$. Thus $T(\lambda)\geq\lambda^{Dn}$, and (cls:residual) implies $p_-(\lambda)<0<p_+(\lambda)$. At $t_n$, the negligible-tail estimate shows that both polynomials have the same nonzero sign as $p_0(t_n)$. One of them therefore has a real root $$r\in(\lambda,t_n]\subset(\lambda,\lambda+x_n].$$
 
 Both $p_\pm$ reduce to $P$ modulo $2$, so they are irreducible over $\mathbb Q$. They have degree $dn$, leading coefficient $\pm1$, constant coefficient $-1$, and all coefficients in $\{-1,0,1\}$. Their roots are algebraic units. For sufficiently large $n$, the chosen $r$ is in $(1/2,1)$, belongs to $R(n,d)$, and its signed minimal polynomial is the chosen $p_\pm$. Its first $n$ coefficients are $w$. ◻
 
 ### Proof of the converse and the quantifiers
 
-Suppose $\mu_\lambda$ is singular. Proposition 5 gives constants $a,c>0$. Choose one integer $d$ large enough for Proposition 8 and also satisfying $1/d<c$. This choice depends on $\lambda$ alone.
+Suppose $\mu_\lambda$ is singular. Proposition 3.2 gives constants $a,c>0$. Choose one integer $d$ large enough for Proposition 3.5 and also satisfying $1/d<c$. This choice depends on $\lambda$ alone.
 
-Fix any integer $j\geq1$ and choose $Q>2j$. For all sufficiently large $n$, each of at least $c2^n$ words $u$ has at least $Q(2\lambda)^n$ neighbors $v$ supplied by Proposition 5. For each difference $w=u-v$, Proposition 8 supplies a root $r_w\in R(n,d)$ with signed minimal polynomial projecting to $w$, and $$\lambda<r_w\leq\lambda+\tfrac12 4^{-n}.$$ Choose any one of these roots as a center $r$. All of them lie within $4^{-n}$ of $r$, so all their projected vectors belong to $W_n(r;d)$. For fixed $u$, its different neighbors give distinct vectors $u-v$, each in $\mathcal O_u$. Furthermore, $$1\leq\left(\frac r\lambda\right)^n
+Fix any integer $j\geq1$ and choose $Q>2j$. For all sufficiently large $n$, each of at least $c2^n$ words $u$ has at least $Q(2\lambda)^n$ neighbors $v$ supplied by Proposition 3.2. For each difference $w=u-v$, Proposition 3.5 supplies a root $r_w\in R(n,d)$ with signed minimal polynomial projecting to $w$, and $$\lambda<r_w\leq\lambda+\tfrac12 4^{-n}.$$ Choose any one of these roots as a center $r$. All of them lie within $4^{-n}$ of $r$, so all their projected vectors belong to $W_n(r;d)$. For fixed $u$, its different neighbors give distinct vectors $u-v$, each in $\mathcal O_u$. Furthermore, $$1\leq\left(\frac r\lambda\right)^n
        \leq\left(1+\frac{4^{-n}}{2\lambda}\right)^n\longrightarrow1$$ uniformly in the choice of center. Hence, for all sufficiently large $n$, each of these $c2^n$ orthants contains at least $j(2r)^n$ distinct vectors of $W_n(r;d)$. Since $c>1/d$, we have $r\in R_*(n,d,j)$ and $\lambda\in[r-4^{-n},r)$.
 
-We have proved that a single $d$ works for every $j$, at every sufficiently large $n$. This proves membership in the expression (cls:criterion) with $\liminf$. Membership in that expression implies membership with $\limsup$, which implies singularity by Section 2.2. Lemma 2 handles $\lambda\leq1/2$ and supplies the absolute continuity of every remaining parameter. This completes the proof of Theorem 1.
+We have proved that a single $d$ works for every $j$, at every sufficiently large $n$. This proves membership in the expression (cls:criterion) with $\liminf$. Membership in that expression implies membership with $\limsup$, which implies singularity by Section 2.2. Lemma 2.2 handles $\lambda\leq1/2$ and supplies the absolute continuity of every remaining parameter. This completes the proof of Theorem 2.1.
 
 ## Recovery of classical parameter classes
 
-The arithmetic criterion is compatible with the classical norm separation argument for Garsia parameters and the Fourier argument for Pisot parameters. The first example directly bounds the crowding in (cls:retained-roots); the second establishes singularity and then uses Theorem 1 to obtain the approximation property.
+The arithmetic criterion is compatible with the classical norm separation argument for Garsia parameters and the Fourier argument for Pisot parameters. The first example directly bounds the crowding in (cls:retained-roots); the second establishes singularity and then uses Theorem 2.1 to obtain the approximation property.
 
-**Proposition 9** (Garsia parameters, (Garsia 1962)). *Let $\beta\in(1,2)$ be an algebraic integer of absolute norm $2$ whose conjugates all have modulus greater than $1$. Then $1/\beta\notin
+**Proposition 4.1** (Garsia parameters, (Garsia 1962)). *Let $\beta\in(1,2)$ be an algebraic integer of absolute norm $2$ whose conjugates all have modulus greater than $1$. Then $1/\beta\notin
 \mathcal C$, and $\nu_{1/\beta}$ is absolutely continuous.*
 
 *Proof.* Put $\lambda=1/\beta$. Consider distinct vectors $w,w'\in\{-1,0,1\}^n$ lying in one closed orthant. Their difference has coefficients in $\{-1,0,1\}$, so $$P(t)=\sum_{i=0}^{n-1}(w_i-w'_i)t^{n-1-i}$$ is a nonzero polynomial of that coefficient type. It cannot vanish at $\beta$. Otherwise, after removing any power of $t$ dividing $P$, its constant coefficient would be $\pm1$, while divisibility by the monic minimal polynomial of $\beta$ would force that coefficient to be divisible by $2$.
@@ -234,27 +234,27 @@ For every other conjugate $\gamma$ of $\beta$, $$|P(\gamma)|\leq\frac{|\gamma|^n
 \end{equation}$$
 
 For any potential hit of (cls:criterion) at a sufficiently large $n$, all projected vectors satisfy the slab bound (cls:slab). Within any one orthant, (cls:garsia-spacing) bounds their number by $$1+\frac{2B\lambda^n}{c_\beta2^{-n}}
-       \leq C_\beta(2\lambda)^n.$$ Choose an integer $j>C_\beta$. Since a hit has $r>\lambda$, no orthant can then meet the threshold $j(2r)^n$. This excludes all sufficiently large $n$, for every degree multiplier $d$. Thus $\lambda\notin\mathcal C$, and Theorem 1 gives absolute continuity. ◻
+       \leq C_\beta(2\lambda)^n.$$ Choose an integer $j>C_\beta$. Since a hit has $r>\lambda$, no orthant can then meet the threshold $j(2r)^n$. This excludes all sufficiently large $n$, for every degree multiplier $d$. Thus $\lambda\notin\mathcal C$, and Theorem 2.1 gives absolute continuity. ◻
 
-**Proposition 10** (Reciprocal Pisot parameters, (Erdős 1939)). *If $\beta\in(1,2)$ is a Pisot number, then $1/\beta\in\mathcal C$, and $\nu_{1/\beta}$ is singular.*
+**Proposition 4.2** (Reciprocal Pisot parameters, (Erdős 1939)). *If $\beta\in(1,2)$ is a Pisot number, then $1/\beta\in\mathcal C$, and $\nu_{1/\beta}$ is singular.*
 
 *Proof.* A Pisot number is an algebraic integer greater than one whose other conjugates have modulus less than one. Here its nonzero integer norm has absolute value less than $\beta<2$, so $\beta$ is a unit. Consequently $\beta^\ell$ is an algebraic integer for every $\ell\in\mathbb Z$, and it can never be a half-integer of odd numerator. In particular, all factors $\cos(\pi\beta^\ell)$ are nonzero.
 
 For negative $\ell$, the quantity $\beta^\ell$ tends exponentially to zero. For positive $\ell$, its distance to an integer tends exponentially to zero: the trace of $\beta^\ell$ is an integer and the contributions of the other conjugates decay exponentially. The quadratic behavior of $-\log|\cos(\pi t)|$ near the integers therefore gives $$\sum_{\ell\in\mathbb Z}-\log|\cos(\pi\beta^\ell)|<\infty.$$ With $\lambda=1/\beta$, independence of the signs yields $$\left|\mathbb E\exp(i\pi\beta^nY_\lambda)\right|
      =\prod_{\ell\leq n}|\cos(\pi\beta^\ell)|
-     \geq\prod_{\ell\in\mathbb Z}|\cos(\pi\beta^\ell)|>0.$$ The Riemann–Lebesgue lemma rules out absolute continuity. Lemma 2 gives singularity, and Theorem 1 gives $\lambda\in\mathcal C$. ◻
+     \geq\prod_{\ell\in\mathbb Z}|\cos(\pi\beta^\ell)|>0.$$ The Riemann–Lebesgue lemma rules out absolute continuity. Lemma 2.2 gives singularity, and Theorem 2.1 gives $\lambda\in\mathcal C$. ◻
 
 ## Degree-four Salem parameters
 
 For a degree-four Salem number $\beta$, the two conjugates on the unit circle form a single complex-conjugate pair. We use simultaneous control of this pair to construct many Fourier phases with appreciable expectation. After removing integer trace terms, widely separated phases depend, up to a small error, on disjoint blocks of the Bernoulli signs. Their averages therefore distinguish the Bernoulli convolution from Lebesgue measure.
 
-**Theorem 11**. *Let $\beta\in(1,2)$ be a Salem number of degree four. Then the unbiased Bernoulli convolution $\nu_{1/\beta}$ is singular with respect to Lebesgue measure.*
+**Theorem 5.1**. *Let $\beta\in(1,2)$ be a Salem number of degree four. Then the unbiased Bernoulli convolution $\nu_{1/\beta}$ is singular with respect to Lebesgue measure.*
 
 The proof has two quantitative requirements. The Fourier products must lose little mass before the algebraic trace becomes an accurate integer approximation; the remaining trace errors must then stay small over many disjoint blocks. The multiplier construction below supplies both requirements. The trace approximation is the familiar arithmetic ingredient in the Fourier analysis of Pisot and Salem parameters (Erdős 1939); see in particular Salem’s small-conjugate construction (Salem 1963, III, Section 3, Theorem III, pp. 28–29). The estimates here also control the losses accumulated while the multiplier changes.
 
 ### Multipliers with small unit-circle conjugates
 
-Fix $\beta$ as in Theorem 11, and write its conjugates as $\beta^{-1},z,\bar z$, where $z=e^{i\theta}$. The number $\beta$ is a unit: the product of its four conjugates is $1$. Moreover, $\theta/\pi$ is irrational, since otherwise $z$, and hence its conjugate $\beta$, would be a root of unity.
+Fix $\beta$ as in Theorem 5.1, and write its conjugates as $\beta^{-1},z,\bar z$, where $z=e^{i\theta}$. The number $\beta$ is a unit: the product of its four conjugates is $1$. Moreover, $\theta/\pi$ is irrational, since otherwise $z$, and hence its conjugate $\beta$, would be a root of unity.
 
 For positive integers $k_1,k_2,\ldots$, to be chosen, define $$\begin{equation}
 \label{sal:multipliers}
@@ -272,7 +272,7 @@ For positive integers $k_1,k_2,\ldots$, to be chosen, define $$\begin{equation}
 
 The construction below balances the decrease of $\delta_m$ against the cosine losses generated by $A_m$. Eventually $L_m$ grows by a factor greater than two while $k_{m+1}\delta_m^2$ tends to zero; these are the margins used in the loss estimate below. It also keeps $b_m$ small compared with $\delta_m^{-1}$, leaving room for many separated blocks of signs. A uniform lower bound on the cosines will permit a quadratic estimate for perturbations of their logarithms.
 
-**Lemma 12**. *There are positive integers $k_m$ and a constant $\gamma>0$ for which the numbers $L_m$ in (sal:multipliers) are positive and satisfy the following properties. Set $$D=\frac{10}{\log\beta},\qquad
+**Lemma 5.2**. *There are positive integers $k_m$ and a constant $\gamma>0$ for which the numbers $L_m$ in (sal:multipliers) are positive and satisfy the following properties. Set $$D=\frac{10}{\log\beta},\qquad
  K_m=\left\lceil2b_m+DL_m\right\rceil\quad(m\ge2).$$ Then $A_m\ge1$ for every $m$, and $$\begin{align}
  K_m\le k_{m+1}\le e^{1.9L_m},\qquad
  L_{m+1}&\ge1.75L_m &&(m\ge2),\label{sal:growth-initial}\\
@@ -327,11 +327,11 @@ It remains to choose $k_2$ large enough to obtain the cosine floor. For $j\le0$ 
 
 ### The loss in the cosine products
 
-Fix the sequence furnished by Lemma 12. Constants denoted by $C$ below may change from line to line, but are independent of $m$ and of the phase index. Define $$f(u)=-\log|\cos(\pi u)|
+Fix the sequence furnished by Lemma 5.2. Constants denoted by $C$ below may change from line to line, but are independent of $m$ and of the phase index. Define $$f(u)=-\log|\cos(\pi u)|
        \quad\text{for }u\notin\mathbb Z+\tfrac12,
  \qquad S_m=\sum_{j\le0}f(u_{m,j}).$$ Each $S_m$ is finite: its terms have a geometrically decaying tail because $u_{m,j}\to0$ as $j\to-\infty$ and $f(u)=O(u^2)$ near zero. The next estimate controls the entire negative-power contribution even though $A_m$ becomes large.
 
-**Lemma 13**. *For the sequence in Lemma 12, $S_m=o(L_m)$. Furthermore, with $\eta=.01$, for $m\ge2$ and $n\ge0$, $$\begin{equation}
+**Lemma 5.3**. *For the sequence in Lemma 5.2, $S_m=o(L_m)$. Furthermore, with $\eta=.01$, for $m\ge2$ and $n\ge0$, $$\begin{equation}
 \label{sal:total-loss}
  \sum_{j\le n}f(u_{m,j})
        \le(2+\eta)S_m+Cn\delta_m^2.
@@ -367,7 +367,7 @@ Set $$J_m=\lfloor e^{1.5L_m}\rfloor,\qquad
  H_m=\lceil b_m+DL_m\rceil,$$ $$\mathcal N_m=\{H_m+s(2H_m+1):s\in\mathbb Z_{\ge0}\}\cap[0,J_m],$$ and let $M_m=|\mathcal N_m|$. All subsequent estimates concern sufficiently large $m$. Since $H_m\le K_m\le e^{.75L_m}$, $$\begin{equation}
 \label{sal:block-count}
  e^{.7L_m}\le M_m\le J_m+1.
-\end{equation}$$ Lemma 13 and $J_m\delta_m^2\le e^{-.5L_m}$ show that $$\begin{equation}
+\end{equation}$$ Lemma 5.3 and $J_m\delta_m^2\le e^{-.5L_m}$ show that $$\begin{equation}
 \label{sal:mean-lower}
  |\mathbb EW_{m,n}|\ge e^{-L_m/20}
              \quad(0\le n\le J_m).
@@ -390,7 +390,7 @@ The difference of the two phase angles, after these replacements, is a sum of in
  \le Ce^{-L_m/2}.\label{sal:window-error}
 \end{align}$$ Here (sal:trace) bounds the first summand by a geometric tail and a contribution $C n\delta_m^2$; the other sum is itself a geometric tail. Finally, $D\log\beta=10$ and $n\le J_m$ give the last inequality. All norms in (sal:window-error) refer to the sign probability space. The windows belonging to consecutive members of $\mathcal N_m$ are disjoint, so the variables $\widetilde W_{m,n}$ are independent.
 
-*Proof of Theorem 11.* For $n\in\mathcal N_m$, let $\sigma_{m,n}\in\{-1,1\}$ be the sign of the real expectation in (sal:expectation). Define the continuous function $$F_m(y)=\frac1{M_m}\sum_{n\in\mathcal N_m}
+*Proof of Theorem 5.1.* For $n\in\mathcal N_m$, let $\sigma_{m,n}\in\{-1,1\}$ be the sign of the real expectation in (sal:expectation). Define the continuous function $$F_m(y)=\frac1{M_m}\sum_{n\in\mathcal N_m}
                        \sigma_{m,n}e^{i\pi A_m\beta^ny}.$$ Its mean at $Y$ is real and, by (sal:mean-lower), $a_m:=\mathbb EF_m(Y)\ge e^{-L_m/20}$. The corresponding average of the independent variables $\sigma_{m,n}\widetilde W_{m,n}$ has centered $L^2$ norm at most $M_m^{-1/2}$, since each variable has modulus one. By the triangle inequality and (sal:window-error), $$\begin{equation}
 \label{sal:concentration}
  \|F_m(Y)-a_m\|_2
@@ -412,12 +412,12 @@ Consider the compact sets $$E_m=\{y\in I:\operatorname{Re}F_m(y)\ge\tfrac12e^{-L
 
 ### Two explicit parameters
 
-**Corollary 14**. *Let $\beta_1$ and $\beta_2$ be the respective real roots greater than one of $$P_1(x)=x^4-x^3-x^2-x+1,
+**Corollary 5.4**. *Let $\beta_1$ and $\beta_2$ be the respective real roots greater than one of $$P_1(x)=x^4-x^3-x^2-x+1,
  \qquad P_2(x)=x^4-2x^3+x^2-2x+1.$$ Then $\beta_1,\beta_2\in(1,2)$ and both $\nu_{1/\beta_1}$ and $\nu_{1/\beta_2}$ are singular.*
 
 *Proof.* For $y=x+x^{-1}$, the equations $P_i(x)/x^2=0$ become, respectively, $$y^2-y-3=0,\qquad y^2-2y-1=0.$$ Their larger roots are $y_1=(1+\sqrt{13})/2$ and $y_2=1+\sqrt2$, both in $(2,5/2)$. For each $i$, the equation $x+x^{-1}=y_i$ has one root $\beta_i\in(1,2)$ and its reciprocal. The other quadratic root $y_i'$ lies in $(-2,2)$, so the remaining two roots of $P_i$ form a nonreal conjugate pair on the unit circle.
 
-It remains to check that these four roots are algebraic conjugates. The quadratic field $\mathbb Q(y_i)$ is real, and the discriminant $y_i^2-4$ has negative image $(y_i')^2-4$ under its nontrivial embedding. It cannot be a square in that field, since the image of a square under a real embedding is nonnegative. Hence $x^2-y_ix+1$ is irreducible over $\mathbb Q(y_i)$, and $[\mathbb Q(\beta_i):\mathbb Q]=4$. Thus $\beta_1$ and $\beta_2$ are degree-four Salem numbers, and Theorem 11 applies. ◻
+It remains to check that these four roots are algebraic conjugates. The quadratic field $\mathbb Q(y_i)$ is real, and the discriminant $y_i^2-4$ has negative image $(y_i')^2-4$ under its nontrivial embedding. It cannot be a square in that field, since the image of a square under a real embedding is nonnegative. Hence $x^2-y_ix+1$ is irreducible over $\mathbb Q(y_i)$, and $[\mathbb Q(\beta_i):\mathbb Q]=4$. Thus $\beta_1$ and $\beta_2$ are degree-four Salem numbers, and Theorem 5.1 applies. ◻
 
 ## A polynomial with a weakly expanding conjugate pair
 
@@ -431,11 +431,11 @@ Throughout this section, every terminating decimal denotes the corresponding exa
  \label{np:relation}
 \end{equation}$$ will control the near-cancellations in the trigonometric product.
 
-**Theorem 15**. *The polynomial $p$ in (np:polynomial) has a unique real root $\beta\in(1.8392,1.8393)$. This root is not a Pisot number, and $\nu_{1/\beta}$ is singular with respect to Lebesgue measure.*
+**Theorem 6.1**. *The polynomial $p$ in (np:polynomial) has a unique real root $\beta\in(1.8392,1.8393)$. This root is not a Pisot number, and $\nu_{1/\beta}$ is singular with respect to Lebesgue measure.*
 
 We first record the root bounds needed in the proof. The proposition is proved by rational root disks in Section 7.1.
 
-**Proposition 16** (Root bounds). *All roots of $p$ are simple. Its roots outside the unit circle are $\beta,\alpha,\overline\alpha$, where $\beta$ is real, $\operatorname{Im}\alpha>0$, and $$\begin{equation}
+**Proposition 6.2** (Root bounds). *All roots of $p$ are simple. Its roots outside the unit circle are $\beta,\alpha,\overline\alpha$, where $\beta$ is real, $\operatorname{Im}\alpha>0$, and $$\begin{equation}
  \begin{gathered}
   1.8392<\beta<1.8393,\qquad
   1.0002089<|\alpha|^2<1.0002094,\\
@@ -460,7 +460,7 @@ For a word $a=(a_0,\ldots,a_{N-1})\in\{0,1\}^N$, define $$\begin{equation}
  \label{np:word-coordinates}
 \end{equation}$$ Vectors indexed by roots are always constrained by $y_{\overline r}=\overline{y_r}$, and a conjugate pair counts as one complex coordinate, or two real coordinates. In particular, the space of all $y$-vectors has real dimension $31$.
 
-**Lemma 17**. *All vectors $y(a)$, for all $N$ and all words $a$, belong to a fixed full lattice in this real vector space. Their contracting coordinates $(y_r)_{r\in I}$ and normalized expanding coordinates $(x_r)_{r\in D}$ lie in fixed bounded boxes. The change from $(x_D,y_I)$ to $(y_D,y_I)$ has real Jacobian determinant of absolute value $\mathcal M^N$.*
+**Lemma 6.3**. *All vectors $y(a)$, for all $N$ and all words $a$, belong to a fixed full lattice in this real vector space. Their contracting coordinates $(y_r)_{r\in I}$ and normalized expanding coordinates $(x_r)_{r\in D}$ lie in fixed bounded boxes. The change from $(x_D,y_I)$ to $(y_D,y_I)$ has real Jacobian determinant of absolute value $\mathcal M^N$.*
 
 *Proof.* Reduction of $\sum a_jt^j$ modulo the monic polynomial $p$ gives an integer coefficient vector of length $31$. Evaluation at the roots is an invertible real-linear map: a polynomial of degree at most $30$ that vanishes at all $31$ distinct roots is zero. The image of $\mathbb Z^{31}$ under this map is the required lattice. No irreducibility assumption is needed. The bounds follow from $$|y_r(a)|\le\frac1{1-|r|}\quad(r\in I),\qquad
  |x_r(a)|\le\frac1{|r|-1}\quad(r\in D).$$ Multiplication of the real coordinate by $\beta^N$ and of the complex coordinate by $\alpha^N$ has determinant $\beta^N|\alpha|^{2N}=\mathcal M^N$. ◻
@@ -489,7 +489,7 @@ For arbitrary expanding coordinates $x_D$, with $x_\beta\in\mathbb R$ and $x_{\o
  \label{np:characters}
 \end{equation}$$ These functions have modulus one.
 
-**Lemma 18** (Characters at word vectors). *If $b_k=a_{N-1-k}$, then for $A\in\{0,1\}$ and $i\in\mathbb Z$, $$\begin{equation}
+**Lemma 6.4** (Characters at word vectors). *If $b_k=a_{N-1-k}$, then for $A\in\{0,1\}$ and $i\in\mathbb Z$, $$\begin{equation}
  Z_i^{(A,N)}(x(a))
  =\exp\!\left(\pi\mathrm i\sum_{k=0}^{N-1}
                      C_A(k-i)(2b_k-1)\right).
@@ -532,7 +532,7 @@ The weakly expanding pair produces long decaying tails in $C_0$. Some shifted ta
  \label{np:predictor}
 \end{equation}$$
 
-**Proposition 19** (Predictor estimates). *There exist weights $w_{ks}\in10^{-9}\mathbb Z$, indexed by $30\le k\le2000$ and $s\in\{0,1\}$, such that $$\begin{equation}
+**Proposition 6.5** (Predictor estimates). *There exist weights $w_{ks}\in10^{-9}\mathbb Z$, indexed by $30\le k\le2000$ and $s\in\{0,1\}$, such that $$\begin{equation}
  0.001+0.0055+\sum_{k,s}|w_{ks}|
    =\frac{198442946}{10^9}<x_*:=0.199
  \label{np:weight-sum}
@@ -546,9 +546,9 @@ The weakly expanding pair produces long decaying tails in $C_0$. Some shifted ta
  \label{np:moment-estimates}
 \end{equation}$$ In particular, $|G_i^{(N)}(x)|\le x_*$ for every $N,i,x$, and $|\mathcal G_i|\le x_*$ for every bit sequence.*
 
-We fix weights supplied by Proposition 19. Their exact rational construction is given in Section 7.2, and the moment bounds are proved in Section 7.4.
+We fix weights supplied by Proposition 6.5. Their exact rational construction is given in Section 7.2, and the moment bounds are proved in Section 7.4.
 
-The next two subsections construct a positive product whose logarithm has a positive mean under this stationary model and whose integral is bounded in the expanding coordinates. These two estimates will remove an exponential proportion of the lattice points allowed by Lemma 17.
+The next two subsections construct a positive product whose logarithm has a positive mean under this stationary model and whose integral is bounded in the expanding coordinates. These two estimates will remove an exponential proportion of the lattice points allowed by Lemma 6.3.
 
 ### Damping the possible frequency cancellations
 
@@ -577,7 +577,7 @@ Let $o(d)=\#\{i:d_i\ne0\}$. At a position $i$ of a block, define $$\begin{equati
  \label{np:damping}
 \end{equation}$$ The same coefficients are repeated in every block. An admissible nonzero pattern has at least three nonzero digits, so all summands are well defined.
 
-**Lemma 20** (Cost of admissible patterns). *Set $$\begin{equation}
+**Lemma 6.6** (Cost of admissible patterns). *Set $$\begin{equation}
  S_*=\left(1+\frac{2x_*^4}{1-x_*^2}\right)^{18}
        \left(1+\frac{2x_*^3}{1-x_*^2}\right)-1.
  \label{np:pattern-cost}
@@ -604,7 +604,7 @@ For the moment fix $N$, and abbreviate $Z_i=Z_i^{(0,N)}$, $G_i=G_i^{(N)}$, and $
  \label{np:factors}
 \end{equation}$$ These factors are bounded above and bounded away from zero uniformly in $N,i,x_D$. Indeed, $h_i\ge1-S_*/3$, and the other factor is at least $1-2x_*>0$.
 
-**Proposition 21** (Bounded integral). *For every $N$ and every fixed complex coordinate $x_\alpha$, $$\begin{equation}
+**Proposition 6.7** (Bounded integral). *For every $N$ and every fixed complex coordinate $x_\alpha$, $$\begin{equation}
  \int_\mathbb R\psi(x_\beta)\prod_{i\in J_N}F_i(x_D)\,dx_\beta
  \le\int_\mathbb R\psi(x_\beta)\,dx_\beta,
  \qquad
@@ -633,7 +633,7 @@ After removing these zero integrals, the last block contributes $\prod_{i\in B_q
 
 We now evaluate the same factors in the stationary model, replacing $Z_i,G_i$ in (np:factors) by $\mathcal Z_i^{(0)},\mathcal G_i$; denote the resulting factors by $\mathcal F_i$. The damping coefficients remain periodic with period $22$, and are used at the same $21$ positions per period.
 
-**Lemma 22** (A logarithmic estimate). *For $0\le x\le x_*$ and $|u|\le2x$, $$\begin{equation}
+**Lemma 6.8** (A logarithmic estimate). *For $0\le x\le x_*$ and $|u|\le2x$, $$\begin{equation}
  \log(1+(1-x^2)u)\ge u-\frac{u^2}{2}-C_*x^3,
  \qquad C_*:=\frac2{3\sqrt{1-x_*^2}}.
  \label{np:log-bound}
@@ -642,16 +642,16 @@ We now evaluate the same factors in the stationary model, replacing $Z_i,G_i$ in
 *Proof.* The assertion is immediate for $x=0$. Otherwise let $D_x(u)=u-u^2/2-\log(1+(1-x^2)u)$. Its derivative is $$D_x'(u)=\frac{x^2-x^2u-(1-x^2)u^2}{1+(1-x^2)u}.$$ For $u\ge0$, this is at most the positive part of $x^2-(1-x^2)u^2$. Integrating that positive part on $[0,\infty)$ gives $2x^3/(3\sqrt{1-x^2})\le C_*x^3$. On $[-2x,0]$, the only possible interior critical point is a minimum, so the maximum is at an endpoint. We have $D_x(0)=0$, whereas $$\frac{d}{dx}D_x(-2x)
  =\frac{2x^2(1-2x-4x^2)}{1-2x+2x^3}\le2x^2.$$ As $D_0(0)=0$, integration gives $D_x(-2x)\le2x^3/3\le C_*x^3$. ◻
 
-**Proposition 23** (Growth on typical words). *For uniformly distributed words $a\in\{0,1\}^N$, $$\begin{equation}
+**Proposition 6.9** (Growth on typical words). *For uniformly distributed words $a\in\{0,1\}^N$, $$\begin{equation}
  \Pr\left\{\sum_{i\in J_N}\log F_i(x(a))>0.000220N\right\}
  \longrightarrow1.
  \label{np:typical-gain-bound}
 \end{equation}$$*
 
-*Proof.* Apply Lemma 22 with $x=|\mathcal G_i|$ and $u=2\mathcal L_i$. The identity $$2\mathbb E\mathcal L_i^2
+*Proof.* Apply Lemma 6.8 with $x=|\mathcal G_i|$ and $u=2\mathcal L_i$. The identity $$2\mathbb E\mathcal L_i^2
  =\mathbb E|\mathcal G_i|^2+
    \operatorname{Re}\mathbb E\bigl[(\mathcal Z_i^{(0)})^2\mathcal G_i^2\bigr]$$ and the bound $\mathbb E|\mathcal G_i|^3\le x_*\mathbb E|\mathcal G_i|^2$ control the second and third order terms. Also $$\log(1-\eta_i|\mathcal G_i|^2)
- \ge-\frac{\eta_i|\mathcal G_i|^2}{1-S_*/3}.$$ Set $\gamma=22^{-1}\sum_{i\in B_0}\mathbb E\log\mathcal F_i$, where the division by $22$ includes the unused index. Since $C_*x_*<0.136$, Proposition 19 and Lemma 20 give the stationary mean rate $\gamma$ with $$\begin{equation}
+ \ge-\frac{\eta_i|\mathcal G_i|^2}{1-S_*/3}.$$ Set $\gamma=22^{-1}\sum_{i\in B_0}\mathbb E\log\mathcal F_i$, where the division by $22$ includes the unused index. Since $C_*x_*<0.136$, Proposition 6.5 and Lemma 6.6 give the stationary mean rate $\gamma$ with $$\begin{equation}
  \begin{split}
  \gamma
  &\ge\frac{21}{22}\left(
@@ -677,9 +677,9 @@ Couple the reversed word bits to $(b_0,\ldots,b_{N-1})$ in this stationary seque
 
 ### Counting typical vectors and proving singularity
 
-The integral bound applies to continuous coordinates, whereas Proposition 23 concerns lattice points. The remaining step is to thicken each such point by a fixed radius. Normalization in the expanding directions makes the resulting change in the whole logarithmic product bounded independently of the word length.
+The integral bound applies to continuous coordinates, whereas Proposition 6.9 concerns lattice points. The remaining step is to thicken each such point by a fixed radius. Normalization in the expanding directions makes the resulting change in the whole logarithmic product bounded independently of the word length.
 
-**Lemma 24** (Thickening word vectors). *There are constants $\rho>0$ and $C_{\mathrm{thick}}<\infty$, independent of $N$, such that the radius-$\rho$ balls about distinct lattice points in Lemma 17 are disjoint, and, whenever $y'$ lies in the ball about $y(a)$, $$\begin{equation}
+**Lemma 6.10** (Thickening word vectors). *There are constants $\rho>0$ and $C_{\mathrm{thick}}<\infty$, independent of $N$, such that the radius-$\rho$ balls about distinct lattice points in Lemma 6.3 are disjoint, and, whenever $y'$ lies in the ball about $y(a)$, $$\begin{equation}
  \left|\sum_{i\in J_N}\log F_i(x'_D)
        -\sum_{i\in J_N}\log F_i(x_D(a))\right|\le C_{\mathrm{thick}},
  \qquad x'_r=r^{-N}y'_r\quad(r\in D).
@@ -690,9 +690,9 @@ The integral bound applies to continuous coordinates, whereas Proposition 23 co
  \le\sum_{i=0}^{N-1}|r|^{i-N}
  <\frac1{|r|-1}\qquad(r\in D).$$ This proves a bound independent of $N$. ◻
 
-*Proof of Theorem 15.* The root assertion and the fact that $\beta$ is not Pisot were proved above. Call a word typical if it satisfies the inequality in (np:typical-gain-bound), and let $\mathcal Y_N$ be the set of distinct vectors $y(a)$ obtained from typical words. Typical words have probability tending to one. Lemma 24 implies that, for all sufficiently large $N$, the product $\prod_{i\in J_N}F_i$ is at least $\exp(0.000216N)$ throughout each of the disjoint balls about $\mathcal Y_N$.
+*Proof of Theorem 6.1.* The root assertion and the fact that $\beta$ is not Pisot were proved above. Call a word typical if it satisfies the inequality in (np:typical-gain-bound), and let $\mathcal Y_N$ be the set of distinct vectors $y(a)$ obtained from typical words. Typical words have probability tending to one. Lemma 6.10 implies that, for all sufficiently large $N$, the product $\prod_{i\in J_N}F_i$ is at least $\exp(0.000216N)$ throughout each of the disjoint balls about $\mathcal Y_N$.
 
-All these balls lie in fixed bounded boxes in $(x_D,y_I)$ coordinates, enlarged from those of Lemma 17. In the real expanding coordinate one may take $|x_\beta|\le3$. The function $\psi$ has a positive minimum on $[-3,3]$. Integrating first in $x_\beta$, Proposition 21 bounds the integral of the product over this fixed box by a constant independent of $N$. The product does not depend on $y_I$. Changing back to $y$ coordinates contributes the Jacobian $\mathcal M^N$. Comparing with the disjoint balls, each of the same positive volume, gives $$\begin{equation}
+All these balls lie in fixed bounded boxes in $(x_D,y_I)$ coordinates, enlarged from those of Lemma 6.3. In the real expanding coordinate one may take $|x_\beta|\le3$. The function $\psi$ has a positive minimum on $[-3,3]$. Integrating first in $x_\beta$, Proposition 6.7 bounds the integral of the product over this fixed box by a constant independent of $N$. The product does not depend on $y_I$. Changing back to $y$ coordinates contributes the Jacobian $\mathcal M^N$. Comparing with the disjoint balls, each of the same positive volume, gives $$\begin{equation}
  \#\mathcal Y_N\le C_{\mathrm{count}}
        \exp\bigl((\log\mathcal M-0.000216)N\bigr)
  \label{np:count}
@@ -707,7 +707,7 @@ Let $\mu$ be the law of $\sum_{k\ge0}b_k\beta^{-k}$ for independent fair bits. B
 
 ## A rational certificate for the degree-31 example
 
-This appendix proves the root bounds in Proposition 16 and the predictor estimates in Proposition 19. The root calculation uses exact rational arithmetic. The moment calculation combines finite rational products with an analytic estimate for their infinite tails. We specify the rounding and the order of operations so that the rational weights in (cert:weights) are completely determined. The accompanying script `verification/verify_degree31.py` implements these instructions using only Python integers and rational fractions; the recurrences below give the complete certificate independently of that implementation. Every terminating decimal in this appendix denotes its exact rational value.
+This appendix proves the root bounds in Proposition 6.2 and the predictor estimates in Proposition 6.5. The root calculation uses exact rational arithmetic. The moment calculation combines finite rational products with an analytic estimate for their infinite tails. We specify the rounding and the order of operations so that the rational weights in (cert:weights) are completely determined. The accompanying script `verification/verify_degree31.py` implements these instructions using only Python integers and rational fractions; the recurrences below give the complete certificate independently of that implementation. Every terminating decimal in this appendix denotes its exact rational value.
 
 ### Locating all the roots
 
@@ -745,7 +745,7 @@ For a complex number write $\|z\|_1=|\Re z|+|\Im z|$ and $\|z\|_\infty=\max(|\Re
  1.0002090<|z_\alpha|^2<1.0002093,\\
  |z|<.9939\quad\hbox{at all other displayed centers}.
  \end{gathered}
-\end{equation}$$ For $|h|=\delta$, the terms of degree at least two in $p(z+h)-p(z)-p'(z)h$ have total modulus at most $$\delta^2\sum_{j=0}^{31}|p_j|3^j<10^{17}\delta^2.$$ Indeed, $|z|<2$ and $\delta<1$, so the binomial expansion gives this bound term by term. By (cert:residual), the constant term is less than $|p'(z)|\delta/2$, whereas the displayed remainder is less than $|p'(z)|\delta/2$. Rouché’s theorem therefore puts exactly one root, counted with multiplicity, in each disk. The disks are disjoint and their number is the degree, so these are all the roots and all are simple. The root in the real-centered disk is real by conjugation. Every other disk misses the real axis, so the remaining roots form fifteen nonreal conjugate pairs. The radius $10^{-35}$ and (cert:center-bounds) imply every bound in Proposition 16, including $|1/\alpha|<.9999$.
+\end{equation}$$ For $|h|=\delta$, the terms of degree at least two in $p(z+h)-p(z)-p'(z)h$ have total modulus at most $$\delta^2\sum_{j=0}^{31}|p_j|3^j<10^{17}\delta^2.$$ Indeed, $|z|<2$ and $\delta<1$, so the binomial expansion gives this bound term by term. By (cert:residual), the constant term is less than $|p'(z)|\delta/2$, whereas the displayed remainder is less than $|p'(z)|\delta/2$. Rouché’s theorem therefore puts exactly one root, counted with multiplicity, in each disk. The disks are disjoint and their number is the degree, so these are all the roots and all are simple. The root in the real-centered disk is real by conjugation. Every other disk misses the real axis, so the remaining roots form fifteen nonreal conjugate pairs. The radius $10^{-35}$ and (cert:center-bounds) imply every bound in Proposition 6.2, including $|1/\alpha|<.9999$.
 
 ### Rounded coefficient arrays and finite products
 
@@ -901,7 +901,7 @@ Applying (cert:logcos-remainder) to all weak tail angles gives $$\left|\sum_{m\
 
 For the rest of the appendix, abbreviate $Z_i=\mathcal Z_i^{(0)}$ and $G_i=\mathcal G_i$ from (np:stationary) and (np:predictor). All expectations are under the stationary law of the two-sided independent bits.
 
-The preceding calculation defines exact rational weights and bounds each moment error uniformly. We next sum those moments to prove the first three estimates of Proposition 19. A final finite-product estimate will prove the fourth.
+The preceding calculation defines exact rational weights and bounds each moment error uniformly. We next sum those moments to prove the first three estimates of Proposition 6.5. A final finite-product estimate will prove the fourth.
 
 Write $X=-.001$, $Y=.0055$, and let $\mathcal R$ be the nonzero rows $(w_{ks},k,s)$ with $30\le k\le2000$. Define $$b_A=\widetilde P_A,\qquad
  m_{k0}=\widetilde P_{00}^{+}(k),\quad
@@ -1020,7 +1020,7 @@ Finally sum these bounds with the absolute row weights. Using (cert:T-bound), (c
  &<.000116\cdot.011+2\cdot.012\cdot.011\cdot.015
                            +.012^2\cdot.0032\\
  &=.0000056968<.000007.
- \end{split}$$ This proves the remaining estimate of Proposition 19.
+ \end{split}$$ This proves the remaining estimate of Proposition 6.5.
 
 ## References
 

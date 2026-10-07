@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:24.909129Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:55.648481Z",
+  "run": "2026-10-07T19:45:55.460477Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "74553e1f8ea331c36d9577a38a28733582823ca0aa95c34dc47f89b4b245d6be",
@@ -13,18 +13,18 @@
   "source": {
     "name": "yamada_2025_argument_algebraic_power.pdf",
     "size": 321452,
-    "mtime_ns": 1790582607723016278,
+    "mtime_ns": 1791400310049521123,
     "pages": 10,
     "sha256": "3f46af3070051b77cf523faf3092e39495ae633621f883cc28cb99e084411dc9",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "d204e7d513cc5b38f69622ab25f36dd74cd70e4b2564e6e3cff7be43d3412928",
+      "stamp": "80cd3a3ea1ca76306d660d8100e0e365608299e21a9b03ea93d2f28da86a9419",
       "sha256": "0814afec206e70f2756e481c1b8efc7cb43e9cc6b20ac6814e9e592ff861b89e"
     },
     "tex": {
-      "stamp": "8c01644d0d5796608c3d582baf19d77c1b74eaff01fdad3138947b721c76b8bd",
+      "stamp": "d74bdced8194ada14e81cb81d446d2cf7e29084252fb144b76f7b4bee936fcb5",
       "sha256": "7bae8c6e8026df21b18efcadb61f32151b86c18541f5233292135a041c020438"
     }
   },
@@ -91,15 +91,15 @@
       "tokens": 2119
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:56:13.802448Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:55.648481Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.129,
+      "seconds": 0.134,
       "pages": null,
-      "chars": 22040,
-      "sha256": "7324b4603aae466563635b5a0abb11e0b64e1ed318f0ae2211ecb04e4a649101",
+      "chars": 22080,
+      "sha256": "51bf89514623568be98f9b6f67579a3f657a2ccba53b711a6e9bf85b9eef0f20",
       "notes": null,
-      "similarity": 0.7050737820901557,
+      "similarity": null,
       "tokens": 2503
     },
     "pymupdf": {

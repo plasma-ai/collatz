@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:22.534642Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:38.495097Z",
+  "run": "2026-10-07T19:45:38.337585Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "596c20a4d07bf353a40eea15287f5f2daad78bfca8cc19bb60d68e0fa454f482",
@@ -13,18 +13,18 @@
   "source": {
     "name": "juschenko_monod_2013_cantor_systems_amenable.pdf",
     "size": 171803,
-    "mtime_ns": 1790582607340884126,
+    "mtime_ns": 1791400309313552871,
     "pages": 10,
     "sha256": "031fb3d1fa32a9dc07f55a88ee3f472dafa2547298ccfa30e7b6924519ae572e",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "2f6a97a6850ed2afcf465ffa1db9f91f1b8c19bd0868206c871182bf04c86703",
+      "stamp": "f6bdaac62f85be9be2852c824b1eae308e26a1aeb2072ad4eac156ba95fe6122",
       "sha256": "249e39b95cbb1eef3a29acda3f3f86ca47f64442cccc7aaf66bb281b53e7aa19"
     },
     "tex": {
-      "stamp": "4f2a5ef4d1feb4660358e102fd4eed8aaabc06e7637fd5ddea26e92e43b766db",
+      "stamp": "756bc0042dcdf709418a8641578fbc9a27bf1b2c744510293cc69cd0cd4b5f07",
       "sha256": "ad28e210541637fad64f3445cd735942a38decb44a18fadf4763d9fa35145898"
     }
   },
@@ -91,16 +91,18 @@
       "tokens": 3635
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:55:27.584229Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:38.495097Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.141,
+      "seconds": 0.138,
       "pages": null,
-      "chars": 25205,
-      "sha256": "a1198172ca77e8a10e81d68b62bdb8bb1881e8463acf3565a077aa31b4c1ab5f",
-      "notes": null,
-      "similarity": 0.8041497266227394,
-      "tokens": 4101
+      "chars": 25293,
+      "sha256": "161dcf58055ea82e36a0c953ab323f9e4b6eced65154b384f3407c89cd4a3658",
+      "notes": [
+        "result numbers run in order through the rendering, not as the print numbers them (\\theitheorem is redefined)"
+      ],
+      "similarity": null,
+      "tokens": 4117
     },
     "pymupdf": {
       "timestamp": null,

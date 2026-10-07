@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:23.707190Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:42.837201Z",
+  "run": "2026-10-07T19:45:42.495168Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "0be0bc86f8371529676696f1ea94cbe555bb2b773f5a75ecd109a44a3996253e",
@@ -13,18 +13,18 @@
   "source": {
     "name": "mori_2025_collatz_operators_arxiv_v1.pdf",
     "size": 258401,
-    "mtime_ns": 1790582607538683766,
+    "mtime_ns": 1791400309648932516,
     "pages": 27,
     "sha256": "7f92b4237cf88bec29f686bdf01bba4ef13db60341d5954904729cfe4b3e8829",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "9f6314f241ff22a8b68979d44edf9aa7c7dca677ff85ddf2ac7e2c330c51487c",
+      "stamp": "25f36415551320ad158ae8e5618da3a2fa442ef018b4807b0a977ba19df4ece2",
       "sha256": "cc2c46a31921b935c5e305518e984a111efc38f01179ccd6e680fb484c5d7acb"
     },
     "tex": {
-      "stamp": "87378d38785338d2d79d5db66f163d0274ff3fedfb1ad8739e0976f83035870d",
+      "stamp": "45cdf08e6610a6c1b2532f6229e769b6a96d5bc109c2ed86085bda661fc633f5",
       "sha256": "ac7420e762a0ae2b0e381da5d29661e45a028422bf675e2070503f525e397f78"
     }
   },
@@ -91,15 +91,15 @@
       "tokens": 8265
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:55:50.584243Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:42.837201Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.243,
+      "seconds": 0.306,
       "pages": null,
-      "chars": 64230,
-      "sha256": "c1fd714eb510878345772b819ca12cd3284990cdbf7a460c37f91bc289d5ba42",
+      "chars": 64552,
+      "sha256": "5967a4854163397367e20bbcf5a596e73634ea53aa84cedc12fed368840ea39f",
       "notes": null,
-      "similarity": 0.6854470674404192,
+      "similarity": null,
       "tokens": 10293
     },
     "pymupdf": {

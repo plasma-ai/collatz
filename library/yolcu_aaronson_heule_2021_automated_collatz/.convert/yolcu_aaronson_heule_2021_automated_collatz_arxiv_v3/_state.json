@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-30T10:53:15.874800Z",
-  "run": "2026-09-30T10:53:15.874613Z",
+  "timestamp": "2026-10-07T19:45:57.017788Z",
+  "run": "2026-10-07T19:45:55.976360Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "bc5395e33036d840228253f9963dda4c945c0b60cf4fe4bd1352a922118e2ba8",
@@ -13,18 +13,18 @@
   "source": {
     "name": "yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf",
     "size": 997800,
-    "mtime_ns": 1790582607734581798,
+    "mtime_ns": 1791400310072562194,
     "pages": 49,
     "sha256": "93448d7a6f3818383d4c6c6000f683cbd43773a0164812701a48cc68b9a5e39f",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "b3a87c34b0e31d7c5520e36328e5f18d81a2510d1f03aad98a60168cf61a43ab",
+      "stamp": "8f4e7cda5f48f41c2b4fe46dea75c066dbcfe6b12a2387cdf5ee523be600f749",
       "sha256": "7c84d968178d377072aac2e112a6af151ec764cbc8ae7a8b326c16593d98e527"
     },
     "tex": {
-      "stamp": "58c19c2fe453cdb09d8453341b1fda16d66437f8e850ac7f0ec5df19208e31c9",
+      "stamp": "740c5dbe0ac60ffb172afe9b89cc61dadae5d6dc125a448ecd96460de544b07a",
       "sha256": "2eb9b4929d935a9ef4689ceba81a5e50fba8f31ab001218574fca8c442c1695c"
     }
   },
@@ -91,16 +91,18 @@
       "tokens": 18241
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:56:16.914354Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:57.017788Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.619,
+      "seconds": 0.968,
       "pages": null,
-      "chars": 177420,
-      "sha256": "415f6c055ad62ab76182d5a9737527991cd6990c2360e5e7d9447eb2ae4a27b6",
-      "notes": null,
-      "similarity": 0.7129037547138876,
-      "tokens": 23482
+      "chars": 177508,
+      "sha256": "0246a37f6b6ecbca74b381d62be98b42aa0c246738d93bba7eee79221a3d618e",
+      "notes": [
+        "result numbers run in order through the rendering, not as the print numbers them (claim is set by hand)"
+      ],
+      "similarity": null,
+      "tokens": 23498
     },
     "pymupdf": {
       "timestamp": null,

@@ -18,9 +18,9 @@ An instance consists of a finite directed graph $G=(V,E)$ in which every vertex 
        \frac1T\sum_{t=0}^{T-1}r(v_t)\ge0.
 \end{equation}$$ Min’s winning objective is the complement of this conjunction. Let $L$ be the length of a fixed conventional explicit binary encoding of the graph, ownership, rewards, and priorities. In particular, large reward magnitudes and large priority values are charged by their binary lengths.
 
-**Theorem 1**. *A uniform deterministic algorithm returns exactly all vertices from which Max can force (eq:objective) against every Min strategy. For an absolute constant $C>0$, it uses at most $$2^{C(\log_2(L+2))^2}$$ bit operations. The number of distinct priorities and the magnitudes of the rewards are unrestricted.*
+**Theorem 1.1**. *A uniform deterministic algorithm returns exactly all vertices from which Max can force (eq:objective) against every Min strategy. For an absolute constant $C>0$, it uses at most $$2^{C(\log_2(L+2))^2}$$ bit operations. The number of distinct priorities and the magnitudes of the rewards are unrestricted.*
 
-The algorithmic input is the deterministic mean-payoff theorem of (OpenAI 2026, Theorem 1.1), together with its positional-strategy guarantees (OpenAI 2026, Corollary 7.1). We state the exact interface in Proposition 2. The reduction from the conjunction to ordinary mean payoff is proved here, including the determinacy and strategy-combination facts used by the recursion. Its number of mean-payoff queries is $2^{O((\log(n+2))^2)}$, where $n=|V|$, and every queried arena has encoding length polynomial in $L+2$.
+The algorithmic input is the deterministic mean-payoff theorem of (OpenAI 2026, Theorem 1.1), together with its positional-strategy guarantees (OpenAI 2026, Corollary 7.1). We state the exact interface in Proposition 2.1. The reduction from the conjunction to ordinary mean payoff is proved here, including the determinacy and strategy-combination facts used by the recursion. Its number of mean-payoff queries is $2^{O((\log(n+2))^2)}$, where $n=|V|$, and every queried arena has encoding length polynomial in $L+2$.
 
 ##### The reduction.
 
@@ -50,16 +50,16 @@ A finite path $\rho=v_0\cdots v_t$ has length $t$ and weight $$\operatorname{wt}
 
 ### The ordinary mean-payoff interface
 
-**Proposition 2** (Mean-payoff input). *For a finite nonempty total arena $H$ with signed binary integer weights, its ordinary mean-payoff winning set $$U_{\mathrm{mp}}(H)=
+**Proposition 2.1** (Mean-payoff input). *For a finite nonempty total arena $H$ with signed binary integer weights, its ordinary mean-payoff winning set $$U_{\mathrm{mp}}(H)=
  \{v:\text{Max can force liminf mean payoff at least }0\}$$ is computable deterministically in $2^{O((\log_2(L_H+2))^2)}$ bit operations, where $L_H$ is its full binary encoding length. There is a single positional Max strategy winning from every vertex of $U_{\mathrm{mp}}(H)$, and a single positional Min strategy forcing strictly negative liminf mean payoff from every vertex outside it. Both guarantees hold against every history-dependent opposing strategy.*
 
 *Proof.* The winning-set bound is (OpenAI 2026, Theorem 1.1). Its Corollary 7.1 supplies exact values and globally optimal positional strategies. Positional attainment identifies $U_{\mathrm{mp}}(H)$ with the vertices of nonnegative value; at every other vertex Min’s strategy bounds the payoff by its strictly negative value. These assertions use the same liminf convention as (eq:objective). ◻
 
-**Lemma 3** (Uniform prefix bound). *If Max wins ordinary mean payoff from every vertex of a nonempty arena $H$ of size $N$, then a single positional strategy guarantees $$\operatorname{wt}(\rho)\ge -(N-1)W_H$$ for every finite consistent path $\rho$, from every start.*
+**Lemma 2.2** (Uniform prefix bound). *If Max wins ordinary mean payoff from every vertex of a nonempty arena $H$ of size $N$, then a single positional strategy guarantees $$\operatorname{wt}(\rho)\ge -(N-1)W_H$$ for every finite consistent path $\rho$, from every start.*
 
-*Proof.* Fix the global positional strategy of Proposition 2, retaining its chosen edge at each Max vertex and all edges at Min vertices. Every simple directed cycle in this graph has nonnegative weight: otherwise Min could repeat a negative cycle starting on it, contradicting the global guarantee. Delete simple cycles successively from any finite walk. Their nonnegative weights leave a path of at most $N-1$ edges whose weight is no greater than that of the original walk. Its weight is at least $-(N-1)W_H$. ◻
+*Proof.* Fix the global positional strategy of Proposition 2.1, retaining its chosen edge at each Max vertex and all edges at Min vertices. Every simple directed cycle in this graph has nonnegative weight: otherwise Min could repeat a negative cycle starting on it, contradicting the global guarantee. Delete simple cycles successively from any finite walk. Their nonnegative weights leave a path of at most $N-1$ edges whose weight is no greater than that of the original walk. Its weight is at least $-(N-1)W_H$. ◻
 
-The same cycle argument underlies the winning-policy construction in (OpenAI 2026, Proposition 2.2). Only the winning set in Proposition 2 is queried by our algorithm; the strategies are used in its correctness proof.
+The same cycle argument underlies the winning-policy construction in (OpenAI 2026, Proposition 2.2). Only the winning set in Proposition 2.1 is queried by our algorithm; the strategies are used in its correctness proof.
 
 ### Attractors and dominions
 
@@ -75,7 +75,7 @@ A *$P$-dominion in $H$* is a set $D$ from each of whose vertices $P$ can win the
 
 The whole winning region of either player is a dominion for that player, even before determinacy is known. Along a winning strategy, the continuation after any consistent finite history still wins, by prefix independence. Every vertex reached therefore belongs to the same player’s winning region. This also shows that the region is closed at the opposing player’s vertices.
 
-**Lemma 4** (Restriction facts). *Let $P,Q$ be opposite players in an arena $H$.*
+**Lemma 2.3** (Restriction facts). *Let $P,Q$ be opposite players in an arena $H$.*
 
 1.  *If $D$ is a $P$-dominion in $H$ and $R$ is a restriction closed at $P$’s vertices, then $D\cap R$ is a $P$-dominion in $R$.*
 
@@ -105,7 +105,7 @@ Each fixed component strategy is restarted with its initial memory. Its prefix b
 
 When the least priority is odd, repeated visits to it already give $\mathrm{Min}$ a win. When it is even, $\mathrm{Max}$ must also control the accumulated rewards. The next construction inserts increasingly long portions of a mean-payoff strategy between successive attempts to visit that priority. The qualitative combination argument and its increasing-round construction appear in (Bouyer et al. 2011, Lemma 5; full version, Lemma 7). We give a proof that tracks a uniform bound for all interrupted prefixes.
 
-**Lemma 5** (Strategy combination). *Let $H$ be a nonempty arena, and let $d\geq0$ be an integer such that $p(v)\geq d$ for every $v\in H$. Define $$\begin{gather*}
+**Lemma 3.1** (Strategy combination). *Let $H$ be a nonempty arena, and let $d\geq0$ be an integer such that $p(v)\geq d$ for every $v\in H$. Define $$\begin{gather*}
  P=\begin{cases}\ensuremath{\mathrm{Max}},&d\text{ even},\\\ensuremath{\mathrm{Min}},&d\text{ odd},\end{cases}
  \qquad
  S=\{v\in H:p(v)=d\},\\
@@ -120,7 +120,7 @@ When the least priority is odd, repeated visits to it already give $\mathrm{Min}
 
 If $S$ is visited infinitely often, its odd priority is the least priority occurring infinitely often, and $\mathrm{Min}$ wins. Otherwise play eventually stays in $R$: each entry into $A$ would force another visit to $S$ in bounded time. The final stay in $R$ follows one winning strategy, so prefix independence again gives a win for $\mathrm{Min}$. The one-edge step after reaching $S$ ensures that successive applications of the rule advance the play.
 
-Now let $d$ be even. By Lemma 3, fix a mean-payoff strategy on $H$ whose every finite prefix, from every start, has weight at least $-B$. For each $x\in R$, also fix one conjunction-winning strategy $\sigma_x$ in $R$ satisfying (eq:uniform-prefix). These choices will remain fixed throughout the construction.
+Now let $d$ be even. By Lemma 2.2, fix a mean-payoff strategy on $H$ whose every finite prefix, from every start, has weight at least $-B$. For each $x\in R$, also fix one conjunction-winning strategy $\sigma_x$ in $R$ satisfying (eq:uniform-prefix). These choices will remain fixed throughout the construction.
 
 Starting at any vertex of $H$, $\mathrm{Max}$ plays rounds $j=1,2,\ldots$. Round $j$ has the following parts.
 
@@ -143,13 +143,13 @@ It remains to prove the uniform prefix property; this will also establish the me
 
 If $q$ rounds have completed by time $T$, then $T\geq 1+2+\cdots+q$. Including a possible unfinished round, at most $1+\sqrt{2T}$ rounds contribute to the $T$-edge prefix $\rho_T$. Summing (eq:round-prefix) gives $$\operatorname{wt}(\rho_T)\geq-\delta T-K_\delta(1+\sqrt{2T}).$$ For a given $\epsilon>0$, set $\delta=\epsilon/2$ and $K=K_{\epsilon/2}$. The elementary inequality $$K\sqrt{2T}\leq\frac{\epsilon T}{2}+\frac{K^2}{\epsilon}$$ shows that (eq:uniform-prefix) holds with $C_\epsilon=K+K^2/\epsilon$. Only the analysis, not the strategy, depends on $\epsilon$. ◻
 
-**Figure 1:** A round in the even-priority construction of Lemma 5, with lower bounds for the weights of finite prefixes of its parts. The $R$-part and its exit edge are omitted when the mean-payoff part ends in $A$. Block widths are schematic. Every completed round $j$ uses at least $j$ edges, which bounds the number of completed rounds by time $T$ by $O(\sqrt T)$.
+**Figure 1:** A round in the even-priority construction of Lemma 3.1, with lower bounds for the weights of finite prefixes of its parts. The $R$-part and its exit edge are omitted when the mean-payoff part ends in $A$. Block widths are schematic. Every completed round $j$ uses at least $j$ edges, which bounds the number of completed rounds by time $T$ by $O(\sqrt T)$.
 
 ### Determinacy with uniform prefix bounds
 
 We next establish that the strategies required on $R$ in the combination lemma are always available at the winning vertices of $\mathrm{Max}$. Proving this assertion jointly with determinacy avoids any assumption that an arbitrary winning strategy already has uniform prefix bounds. The induction follows the attractor reduction in (Chatterjee et al. 2017, Algorithm 3 and Appendix C), carrying the quantitative property through each removal.
 
-**Theorem 6**. *In every finite arena, each vertex is winning for exactly one of $\mathrm{Max}$ and $\mathrm{Min}$. From each vertex winning for $\mathrm{Max}$, there is a conjunction-winning strategy satisfying (eq:uniform-prefix).*
+**Theorem 3.2**. *In every finite arena, each vertex is winning for exactly one of $\mathrm{Max}$ and $\mathrm{Min}$. From each vertex winning for $\mathrm{Max}$, there is a conjunction-winning strategy satisfying (eq:uniform-prefix).*
 
 *Proof.* We prove both assertions by induction on the number of vertices. They are vacuous in the empty arena. Let $H$ be nonempty and assume the assertions for all smaller arenas.
 
@@ -160,26 +160,26 @@ Apply the induction hypothesis to the smaller arena $H\setminus Z$. It is closed
 When $J=\ensuremath{\mathrm{Max}}$, the switch also preserves the quantitative property. For each $\epsilon>0$, the internal prefix in $H\setminus Z$ and the prefix after the switch have lower bounds of the form $-\epsilon t_1-C_1$ and $-\epsilon t_2-C_2$. The intervening edge costs at most $W$, where $W$ bounds the absolute weights in $H$. Taking the constants in common over the finitely many possible entry vertices gives a bound with slope $-\epsilon$ and constant $C_1+C_2+W$. Prefixes before a switch satisfy the first bound. If $J=\ensuremath{\mathrm{Min}}$, the winning strategies of $\mathrm{Max}$ remain entirely in the subarena and retain their prefix bounds without switching. Thus finding such a nonempty $Y$ proves both assertions for $H$.
 
 Let $d=\min_{v\in H}p(v)$, let $P$ be $\mathrm{Max}$ for even $d$ and $\mathrm{Min}$ for odd $d$, and let $Q$ be the other player. Set $$S=\{v\in H:p(v)=d\},\qquad
- A=\operatorname{Attr}_P^H(S),\qquad R=H\setminus A.$$ If $d$ is even and $\mathrm{Max}$ does not win for mean payoff alone everywhere in $H$, Proposition 2 supplies a nonempty set of vertices from which $\mathrm{Min}$ can force failure of the mean-payoff condition. These are conjunction-losing vertices, so they provide $Y$ with $J=\ensuremath{\mathrm{Min}}$ in the preceding reduction. We may therefore assume that the mean-payoff hypothesis of Lemma 5 holds whenever $d$ is even.
+ A=\operatorname{Attr}_P^H(S),\qquad R=H\setminus A.$$ If $d$ is even and $\mathrm{Max}$ does not win for mean payoff alone everywhere in $H$, Proposition 2.1 supplies a nonempty set of vertices from which $\mathrm{Min}$ can force failure of the mean-payoff condition. These are conjunction-losing vertices, so they provide $Y$ with $J=\ensuremath{\mathrm{Min}}$ in the preceding reduction. We may therefore assume that the mean-payoff hypothesis of Lemma 3.1 holds whenever $d$ is even.
 
 Since $S$ is nonempty, $R$ has fewer vertices than $H$. Apply induction to the game on $R$. If its $Q$-winning set is nonempty, these strategies remain winning in $H$: $R$ is closed at $P$’s vertices, so $Q$ can keep play there. Their prefix bounds also remain valid when $Q=\ensuremath{\mathrm{Max}}$. They provide the required set $Y$ with $J=Q$.
 
-In the remaining case, $P$ wins everywhere in $R$, with the uniform prefix property when $P=\ensuremath{\mathrm{Max}}$. Lemma 5 now proves the assertions for all of $H$. Finally, a vertex cannot be winning for both players, since their objectives are complementary. ◻
+In the remaining case, $P$ wins everywhere in $R$, with the uniform prefix property when $P=\ensuremath{\mathrm{Max}}$. Lemma 3.1 now proves the assertions for all of $H$. Finally, a vertex cannot be winning for both players, since their objectives are complementary. ◻
 
 ### A dominion outside the least-priority attractor
 
 We can now turn the combination lemma around. If an opponent dominion had no opponent-winning part outside the relevant attractor, the lemma would give the other player a winning strategy throughout that dominion. For parity games this is the extraction principle of (Lehtinen et al. 2022, Lemma 2.3); here the even case also requires the ordinary mean-payoff hypothesis.
 
-**Lemma 7** (Dominion extraction). *Let $H$ be a nonempty arena and $d\geq0$ an integer such that $p(v)\geq d$ for all $v\in H$. Let $P=\ensuremath{\mathrm{Max}}$ if $d$ is even and $P=\ensuremath{\mathrm{Min}}$ if $d$ is odd, and let $Q$ be the other player. Put $$S=\{v\in H:p(v)=d\},\qquad
+**Lemma 3.3** (Dominion extraction). *Let $H$ be a nonempty arena and $d\geq0$ an integer such that $p(v)\geq d$ for all $v\in H$. Let $P=\ensuremath{\mathrm{Max}}$ if $d$ is even and $P=\ensuremath{\mathrm{Min}}$ if $d$ is odd, and let $Q$ be the other player. Put $$S=\{v\in H:p(v)=d\},\qquad
  R=H\setminus\operatorname{Attr}_P^H(S).$$ If $d$ is even, assume that $\mathrm{Max}$ wins for mean payoff alone everywhere in $H$. Then every nonempty $Q$-dominion $D$ in $H$ contains a nonempty $Q$-dominion of the game on $R$. The conclusion allows $S=\varnothing$.*
 
 *Proof.* Inside the induced game on $D$, form $$R_D=D\setminus\operatorname{Attr}_P^D(D\cap S).$$ Because $D$ is a $Q$-dominion, it is closed at $P$’s vertices in $H$. The attractor complement $R_D$ is closed at $P$’s vertices in $D$, hence also in $H$. It is disjoint from $S$, so the attractor-avoidance observation in Section 2 gives $R_D\subseteq R$.
 
 If $d$ is even, $\mathrm{Max}$ wins for mean payoff alone everywhere in $D$ as well. Indeed, the choices of $\mathrm{Max}$ under a winning strategy in $H$ remain available in $D$, because $D$ is closed at $\mathrm{Max}$’s vertices; $\mathrm{Min}$ is restricted to choosing edges in $D$.
 
-Suppose that the game on $R_D$ has no $Q$-winning vertex. Theorem 6 makes every vertex there winning for $P$, with the uniform prefix property if $P=\ensuremath{\mathrm{Max}}$. Apply Lemma 5 to the arena $D$, using the target $D\cap S$ and its residual arena $R_D$. All its hypotheses have just been verified, so $P$ wins everywhere in $D$, contrary to the fact that $D$ is a nonempty $Q$-dominion. This argument includes $R_D=\varnothing$, when its winning-strategy hypothesis is vacuous.
+Suppose that the game on $R_D$ has no $Q$-winning vertex. Theorem 3.2 makes every vertex there winning for $P$, with the uniform prefix property if $P=\ensuremath{\mathrm{Max}}$. Apply Lemma 3.1 to the arena $D$, using the target $D\cap S$ and its residual arena $R_D$. All its hypotheses have just been verified, so $P$ wins everywhere in $D$, contrary to the fact that $D$ is a nonempty $Q$-dominion. This argument includes $R_D=\varnothing$, when its winning-strategy hypothesis is vacuous.
 
-Consequently the $Q$-winning set in $R_D$ is nonempty. It is a $Q$-dominion there, and it lifts to a $Q$-dominion in $R$ by Lemma 4, since $R_D$ is closed at $P$’s vertices. It is contained in $D$, as required. If $S=\varnothing$, then $R=H$ and $R_D=D$; the same argument applies. ◻
+Consequently the $Q$-winning set in $R_D$ is nonempty. It is a $Q$-dominion there, and it lifts to a $Q$-dominion in $R$ by Lemma 2.3, since $R_D$ is closed at $P$’s vertices. It is contained in $D$, as required. If $S=\varnothing$, then $R=H$ and $R_D=D$; the same argument applies. ◻
 
 ## Recursion with bounded-dominion guarantees
 
@@ -204,7 +204,7 @@ In all remaining cases, define $$d=\min_{v\in H}p(v),\qquad
  R_U=U\setminus\operatorname{Attr}_P^U(S_U).
 \end{equation}$$ In particular, $R_U=U$ if $S_U=\varnothing$.
 
-The subroutine of Proposition 2 computes $U_{\mathrm{mp}}(U)$, the ordinary mean-payoff winning set of $\ensuremath{\mathrm{Max}}$ in $U$. We next define a local procedure $\operatorname{Phase}(U)$, which uses the fixed parameters of its enclosing call and returns a subset of its input arena.
+The subroutine of Proposition 2.1 computes $U_{\mathrm{mp}}(U)$, the ordinary mean-payoff winning set of $\ensuremath{\mathrm{Max}}$ in $U$. We next define a local procedure $\operatorname{Phase}(U)$, which uses the fixed parameters of its enclosing call and returns a subset of its input arena.
 
 > **Procedure $\operatorname{Phase}(U)$.** While $U\ne\varnothing$, perform the following steps.
 >
@@ -216,7 +216,7 @@ The subroutine of Proposition 2 computes $U_{\mathrm{mp}}(U)$, the ordinary mea
 >
 > If the while loop ends because $U=\varnothing$, return $\varnothing$.
 
-The enclosing call uses two reduced phases separated by a single call with unchanged bounds. The first phase rules out small $Q$-dominions in $R_U$. If a $Q$-dominion of size at most $b$ still survives in $U$, Lemma 7 consequently supplies more than $b'$ of its vertices in a $Q$-dominion of $R_U$. The intervening unchanged-bounds call deletes those vertices. At most $b'$ vertices of the original dominion then remain, which is why one final reduced phase suffices.
+The enclosing call uses two reduced phases separated by a single call with unchanged bounds. The first phase rules out small $Q$-dominions in $R_U$. If a $Q$-dominion of size at most $b$ still survives in $U$, Lemma 3.3 consequently supplies more than $b'$ of its vertices in a $Q$-dominion of $R_U$. The intervening unchanged-bounds call deletes those vertices. At most $b'$ vertices of the original dominion then remain, which is why one final reduced phase suffices.
 
 The precise procedure for $\operatorname{Solve}(H,\mathbf b)$ is:
 
@@ -234,17 +234,17 @@ We now prove the claimed removal of $Q$-dominions together with the preservation
 
 ### Termination and correctness
 
-**Theorem 8** (Bounded-dominion guarantee). *For every subarena $H$ of the original game and every $\mathbf b\in\{0,\ldots,n\}^2$, the procedure $\operatorname{Solve}(H,\mathbf b)$ terminates and returns a partition satisfying (eq:label-guarantee) for both players.*
+**Theorem 4.1** (Bounded-dominion guarantee). *For every subarena $H$ of the original game and every $\mathbf b\in\{0,\ldots,n\}^2$, the procedure $\operatorname{Solve}(H,\mathbf b)$ terminates and returns a partition satisfying (eq:label-guarantee) for both players.*
 
 *Proof.* We induct on the number of distinct priorities in $H$. The empty-arena and zero-bound cases terminate immediately and have the stated guarantee: the only dominion subject to a zero size bound is empty, and the other player receives the whole arena.
 
 Consider a call with $H\ne\varnothing$ and both bounds positive. Its fixed value $d$ occurs in $H$. Every child arena $R_U$ excludes all vertices of priority $d$ and is a subset of $H$. It therefore has strictly fewer distinct priorities than $H$, so the induction hypothesis applies to every child. This remains true if $d$ has disappeared from $U$ before the child is formed: the strict decrease is relative to the parent’s input $H$, even when $R_U=U$. Each continuation of a phase loop deletes a nonempty set. Thus its children terminate by induction, its loop can continue at most $|H|$ times, and the enclosing call terminates.
 
-*Preservation of $P$-dominions.* Fix a $P$-dominion $D$ in $H$ with $|D|\le b_P$. We show that every deletion leaves all of $D$ in the current arena and preserves it there as a $P$-dominion. Suppose this holds immediately before a deletion. For a deletion in the mean-payoff step, $P=\ensuremath{\mathrm{Max}}$. A winning strategy that stays in $D$ also wins for mean payoff alone in $U$, so $D\cap X=\varnothing$. Since $D$ is closed at $Q$’s vertices, Lemma 4 shows that $\operatorname{Attr}_Q^U(X)$ misses $D$ and preserves its dominion property in the residual arena.
+*Preservation of $P$-dominions.* Fix a $P$-dominion $D$ in $H$ with $|D|\le b_P$. We show that every deletion leaves all of $D$ in the current arena and preserves it there as a $P$-dominion. Suppose this holds immediately before a deletion. For a deletion in the mean-payoff step, $P=\ensuremath{\mathrm{Max}}$. A winning strategy that stays in $D$ also wins for mean payoff alone in $U$, so $D\cap X=\varnothing$. Since $D$ is closed at $Q$’s vertices, Lemma 2.3 shows that $\operatorname{Attr}_Q^U(X)$ misses $D$ and preserves its dominion property in the residual arena.
 
 For a deletion obtained from a recursive call, the restriction $R_U$ is closed at $P$’s vertices. The same lemma therefore makes $D\cap R_U$ a $P$-dominion in $R_U$. Its size is at most $b_P$, and both kinds of child call retain this bound for $P$. By the induction hypothesis, the child labels every vertex of $D\cap R_U$ for $P$. Its $Q$-labelled set $C\subseteq R_U$ is consequently disjoint from $D$. Again $\operatorname{Attr}_Q^U(C)$ misses $D$ and preserves it as a dominion. This argument applies to deletions in either phase and in the unchanged-bounds stage. Hence $D$ lies in the returned set $\Lambda_P$. In particular, this reasoning uses only the child’s guarantee on small dominions; it does not require that every vertex of $C$ actually be winning for $Q$.
 
-*Removal of $Q$-dominions.* Fix a $Q$-dominion $D$ in $H$ with $|D|\le b$. Every current arena is obtained from the preceding one by removing a $Q$-attractor. Each such restriction is closed at $Q$’s vertices. Applying the intersection part of Lemma 4 after each deletion gives $$\begin{equation}
+*Removal of $Q$-dominions.* Fix a $Q$-dominion $D$ in $H$ with $|D|\le b$. Every current arena is obtained from the preceding one by removing a $Q$-attractor. Each such restriction is closed at $Q$’s vertices. Applying the intersection part of Lemma 2.3 after each deletion gives $$\begin{equation}
 \label{eq:surviving-q-dominion}
  D\cap U\text{ is a $Q$-dominion in the current arena }U.
 \end{equation}$$ Unlike the preceding preservation argument, this assertion allows some vertices of $D$ to have been deleted.
@@ -252,22 +252,22 @@ For a deletion obtained from a recursive call, the restriction $R_U$ is closed a
 Suppose a phase returns a nonempty arena $U$. It did so because its last reduced-bound child returned no $Q$-labelled vertices. The induction hypothesis then implies that $$\begin{equation}
 \label{eq:phase-end}
  R_U\text{ contains no nonempty $Q$-dominion of size at most }b'.
-\end{equation}$$ Moreover, when $d$ is even, the mean-payoff step immediately before that child certified $U_{\mathrm{mp}}(U)=U$. Thus, at a nonempty phase return, all hypotheses of Lemma 7 hold in $U$: every priority is at least $d$, and the required mean-payoff condition holds when $d$ is even. No occurrence of priority $d$ in the current $U$ is required.
+\end{equation}$$ Moreover, when $d$ is even, the mean-payoff step immediately before that child certified $U_{\mathrm{mp}}(U)=U$. Thus, at a nonempty phase return, all hypotheses of Lemma 3.3 hold in $U$: every priority is at least $d$, and the required mean-payoff condition holds when $d$ is even. No occurrence of priority $d$ in the current $U$ is required.
 
-Let $U_1$ be the arena returned by the first phase. If $D\cap U_1$ is nonempty, it is a $Q$-dominion there by (eq:surviving-q-dominion). Lemma 7 gives a nonempty $Q$-dominion $E$ of the game on $R_{U_1}$ such that $$E\subseteq D\cap U_1,\qquad b'<|E|\le b.$$ Here the strict lower bound follows from (eq:phase-end). The unchanged-bounds child has $Q$-bound $b$, so it labels all of $E$ for $Q$. Its subsequent attractor deletion therefore removes at least $b'+1$ vertices of $D$, leaving at most $|D|-(b'+1)\le b-b'-1\le b'$ vertices. If $D\cap U_1$ was already empty, no vertices of $D$ remain. Thus, in either case, the arena $U$ at the start of the final phase satisfies $$\begin{equation}
+Let $U_1$ be the arena returned by the first phase. If $D\cap U_1$ is nonempty, it is a $Q$-dominion there by (eq:surviving-q-dominion). Lemma 3.3 gives a nonempty $Q$-dominion $E$ of the game on $R_{U_1}$ such that $$E\subseteq D\cap U_1,\qquad b'<|E|\le b.$$ Here the strict lower bound follows from (eq:phase-end). The unchanged-bounds child has $Q$-bound $b$, so it labels all of $E$ for $Q$. Its subsequent attractor deletion therefore removes at least $b'+1$ vertices of $D$, leaving at most $|D|-(b'+1)\le b-b'-1\le b'$ vertices. If $D\cap U_1$ was already empty, no vertices of $D$ remain. Thus, in either case, the arena $U$ at the start of the final phase satisfies $$\begin{equation}
 \label{eq:half-remainder}
  |D\cap U|\le b'.
 \end{equation}$$
 
-Let $U_2$ be the arena returned by the final phase. If $D\cap U_2$ were nonempty, it would be a $Q$-dominion in $U_2$ of size at most $b'$ by (eq:surviving-q-dominion) and (eq:half-remainder). Applying Lemma 7 once more would produce a nonempty $Q$-dominion in $R_{U_2}$ of size at most $b'$, contradicting (eq:phase-end). Therefore $D\cap U_2=\varnothing$, and every vertex of $D$ receives label $Q$. The two arguments prove the induction step for both players. ◻
+Let $U_2$ be the arena returned by the final phase. If $D\cap U_2$ were nonempty, it would be a $Q$-dominion in $U_2$ of size at most $b'$ by (eq:surviving-q-dominion) and (eq:half-remainder). Applying Lemma 3.3 once more would produce a nonempty $Q$-dominion in $R_{U_2}$ of size at most $b'$, contradicting (eq:phase-end). Therefore $D\cap U_2=\varnothing$, and every vertex of $D$ receives label $Q$. The two arguments prove the induction step for both players. ◻
 
-To solve the original arena $G$, call $\operatorname{Solve}(G,(n,n))$ and return its $\ensuremath{\mathrm{Max}}$-labelled set. By Theorem 6, the two winning regions partition $G$, and the winning-region observation in Section 2 makes each a dominion. Their sizes are at most $n$, so Theorem 8 labels both regions correctly. It remains to bound the cost of computing this partition.
+To solve the original arena $G$, call $\operatorname{Solve}(G,(n,n))$ and return its $\ensuremath{\mathrm{Max}}$-labelled set. By Theorem 3.2, the two winning regions partition $G$, and the winning-region observation in Section 2 makes each a dominion. Their sizes are at most $n$, so Theorem 4.1 labels both regions correctly. It remains to bound the cost of computing this partition.
 
 ## Complexity in the full binary input length
 
 We first bound the recursion independently of the cost of solving an ordinary mean-payoff game. This separates the combinatorial reduction from the numerical subroutine and shows exactly where the full binary encoding enters the running time.
 
-**Proposition 9** (Cost of the reduction). *For an arena with $n\ge1$ vertices and complete binary input length $L$, the call $\operatorname{Solve}(G,(n,n))$ makes $$2^{O((\log_2(n+2))^2)}$$ calls to the ordinary mean-payoff winning-set subroutine. Each such call has an explicit input of length $(L+2)^{O(1)}$. Apart from those subroutine calls, the computation takes $$2^{O((\log_2(n+2))^2)}(L+2)^{O(1)}$$ bit operations. All constants are absolute.*
+**Proposition 5.1** (Cost of the reduction). *For an arena with $n\ge1$ vertices and complete binary input length $L$, the call $\operatorname{Solve}(G,(n,n))$ makes $$2^{O((\log_2(n+2))^2)}$$ calls to the ordinary mean-payoff winning-set subroutine. Each such call has an explicit input of length $(L+2)^{O(1)}$. Apart from those subroutine calls, the computation takes $$2^{O((\log_2(n+2))^2)}(L+2)^{O(1)}$$ bit operations. All constants are absolute.*
 
 *Proof.* Consider the tree of calls to $\operatorname{Solve}$, counting its immediate base cases as nodes. Every child omits the minimum priority of its parent’s input arena. Thus a path has at most $n$ edges, independently of the numerical values of the priorities.
 
@@ -286,9 +286,9 @@ We next count the nonrecursive work at a node. A phase iteration that continues 
 
 All mean-payoff instances use induced subarenas of the original graph, with the weights $w(v,u)=r(v)$. Renumbering retained vertices uses only polynomial space and time. Even if the reward $r(v)$ is copied explicitly onto every retained outgoing edge, the total number of weight bits is at most the number of edges times the largest original reward bit length, hence polynomial in $L+2$. The rest of each subroutine input is also polynomial in $L+2$. This proves the claimed input-length bound without a dependence on the numerical magnitude of a reward. Combining these per-node bounds with (eq:recursion-count) proves the proposition. ◻
 
-*Proof of Theorem 1.* The empty arena has an empty winning set and is handled immediately. For a nonempty arena, the output of $\operatorname{Solve}(G,(n,n))$ is exact by Theorem 8 and the winning-region argument at the end of Section 4.
+*Proof of Theorem 1.1.* The empty arena has an empty winning set and is handled immediately. For a nonempty arena, the output of $\operatorname{Solve}(G,(n,n))$ is exact by Theorem 4.1 and the winning-region argument at the end of Section 4.
 
-Proposition 2 implements each ordinary mean-payoff call of input length $L'$ in $2^{O((\log_2(L'+2))^2)}$ bit operations, uniformly and deterministically. By Proposition 9, there is an absolute constant $a$ such that $L'\le(L+2)^a$ for every call, after increasing $a$ if necessary. Its cost is therefore $2^{O((\log_2(L+2))^2)}$. The number of calls and all remaining work have the same bound, since $n$ is polynomially bounded by the explicit input length. Their product is again $$2^{O((\log_2(L+2))^2)}.$$ All graph operations and recursion choices admit deterministic implementations, so the complete procedure has the stated uniform deterministic bit complexity. In particular, the constants do not depend on the number of priorities or on the numerical sizes of the binary rewards and priorities. ◻
+Proposition 2.1 implements each ordinary mean-payoff call of input length $L'$ in $2^{O((\log_2(L'+2))^2)}$ bit operations, uniformly and deterministically. By Proposition 5.1, there is an absolute constant $a$ such that $L'\le(L+2)^a$ for every call, after increasing $a$ if necessary. Its cost is therefore $2^{O((\log_2(L+2))^2)}$. The number of calls and all remaining work have the same bound, since $n$ is polynomially bounded by the explicit input length. Their product is again $$2^{O((\log_2(L+2))^2)}.$$ All graph operations and recursion choices admit deterministic implementations, so the complete procedure has the stated uniform deterministic bit complexity. In particular, the constants do not depend on the number of priorities or on the numerical sizes of the binary rewards and priorities. ◻
 
 ## References
 

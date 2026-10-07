@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:22.357194Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:37.770559Z",
+  "run": "2026-10-07T19:45:37.318804Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "7fa5ff3efd88817ba510547cbb6289d9d0466a2042ec7a3974db4d7b688581f4",
@@ -13,18 +13,18 @@
   "source": {
     "name": "hare_morris_sidorov_theys_2011_finiteness_counterexample.pdf",
     "size": 426018,
-    "mtime_ns": 1790582607319721945,
+    "mtime_ns": 1791400309283527373,
     "pages": 27,
     "sha256": "882516616182669c64234d5f09d8558384b9c61d4c9642b6151905d491d49b2d",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "2d89b5aea31d70e1a902c272ab91e7c1c07aa17f3b69e805ceae8421e0bef956",
+      "stamp": "348a7cbe14337d9111aa4f9a74920884d83b27541d4b825bbab2304981c6dc87",
       "sha256": "415c53219fc54c5c19d4010b8647da68da9c396490b9276dcab7b2765e0b67ea"
     },
     "tex": {
-      "stamp": "53789bc11fc653e4989d1f9bf971429bab1ca252d5de355bb313a7291521ef56",
+      "stamp": "9de072b5a4989ba4776020ff475125ddf73bb9169b8639e50be14bd4656138f9",
       "sha256": "a1bc7a597077c7a84c48d53fa5fd4c716b6a5714be646b351855512b5db50114"
     }
   },
@@ -91,13 +91,13 @@
       "tokens": 13419
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:55:23.291177Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:37.770559Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.366,
+      "seconds": 0.41,
       "pages": null,
-      "chars": 99598,
-      "sha256": "af534ac2430bc2f845521cab81cd3987f0b5f6c3f8e82ed8ced535429a205291",
+      "chars": 99806,
+      "sha256": "55b97689142b75303f9325939a4ba70ca4596532fb73ad1c26255211798d1704",
       "notes": null,
       "similarity": null,
       "tokens": 15632

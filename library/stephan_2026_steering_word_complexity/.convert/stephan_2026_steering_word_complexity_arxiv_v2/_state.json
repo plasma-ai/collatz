@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:24.294574Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:53.413713Z",
+  "run": "2026-10-07T19:45:53.234291Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "a99ff3b9a2e77a41774e9bcadfaac31b858a1e1c33e81676b3a744c198ac768c",
@@ -13,18 +13,18 @@
   "source": {
     "name": "stephan_2026_steering_word_complexity_arxiv_v2.pdf",
     "size": 320275,
-    "mtime_ns": 1790582607648296594,
+    "mtime_ns": 1791400309909466273,
     "pages": 12,
     "sha256": "5c3c4df9570bc71e0c97ee02aaff05270127198d78dca67652511f84bf8c8330",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "5866ffb63f59bcc5c35823e25f3fce37ddb0371cfd1d1d55dd1a71f6e15a9e5e",
+      "stamp": "580c6162bd96d20ce4039a98e633bb0cf726b134c46582b7e479532a22c0e5e3",
       "sha256": "31e2221ece5dd744da5ee2e2a4f9f03981d19f1ebdf8c08783aef7c2efbe089e"
     },
     "tex": {
-      "stamp": "25e4c12ce50fb0eb8d0063fc1313532f850b4f5e54ee75f3918726def7c9b00a",
+      "stamp": "3627906b436a0d1f9d41a52e40d817a4be581ca922c1cf2a0971f674c87670a0",
       "sha256": "b469766130f9f1b986f7ca7f3cfba180e95921d93d7568e2bc97abf603b9f39e"
     }
   },
@@ -91,15 +91,15 @@
       "tokens": 4341
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:56:05.439269Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:53.413713Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.182,
+      "seconds": 0.156,
       "pages": null,
-      "chars": 27504,
-      "sha256": "e9746246b1984fecc4dec644dc01dab7c049107a092283cc62d44d32d0025a10",
+      "chars": 27633,
+      "sha256": "79b48a4d09acfb40c2cfc7c61f36dff152bab207a85b136d5f1c8dd08b1511fb",
       "notes": null,
-      "similarity": 0.8761371588523443,
+      "similarity": null,
       "tokens": 4331
     },
     "pymupdf": {

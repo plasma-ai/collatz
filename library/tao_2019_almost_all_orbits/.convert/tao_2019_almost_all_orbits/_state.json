@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:24.406682Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:55.491206Z",
+  "run": "2026-10-07T19:45:54.652488Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "6a87eda504c5e4b0cd8e4ba73ce47f1f7e6a15a4ae749decf95a91d0598b1419",
@@ -13,18 +13,18 @@
   "source": {
     "name": "tao_2019_almost_all_orbits.pdf",
     "size": 1774306,
-    "mtime_ns": 1790582607680526372,
+    "mtime_ns": 1791400309954145831,
     "pages": 58,
     "sha256": "62cf49d4d8e8e681c7a4738ebaf56f3dbb7b67de95f37ccbac6e428ef3fc394e",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "4afc376a531ae34e8b184b6dd40b215a0a69f1044d4ee6361e90096ad452f4be",
+      "stamp": "b2edbabcd4bad8e8a753665a1de3419d18c437c20f9bd340434cb9d242fa500c",
       "sha256": "b1cc79e6641c1e8df8e53d279a7c2eea619ca5894cd5f95562a24812a572ce78"
     },
     "tex": {
-      "stamp": "51242bddae175b46d58e9af3a40eca104649d81bb2a6d4beb63c0c15c2f6d1e4",
+      "stamp": "5edd493644c758cb08806d571b7ac33ced7d05415ed48149164281043ba17ede",
       "sha256": "865f51499fb2ef0063e7ef4846f7e2dccbcf120fe0367a62978455d929971acb"
     }
   },
@@ -91,13 +91,13 @@
       "tokens": 18087
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:56:10.950273Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:55.491206Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.47,
+      "seconds": 0.735,
       "pages": null,
-      "chars": 147907,
-      "sha256": "7f85fd009d071a13a4e90d82eccccfc0eb1b82fa71542fde5700d60e7b4dc463",
+      "chars": 148155,
+      "sha256": "2cf4e31fa9c0c994ad28a493d849d201686162bf50f683989ac600ce8014388a",
       "notes": null,
       "similarity": null,
       "tokens": 23773

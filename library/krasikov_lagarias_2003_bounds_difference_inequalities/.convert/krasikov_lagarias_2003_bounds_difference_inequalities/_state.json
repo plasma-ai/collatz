@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:22.908121Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:39.962592Z",
+  "run": "2026-10-07T19:45:39.936992Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "47cbe987c2a1c3cf90501353c53eacd470d7688fc5dc764200a1391a9586c4a3",
@@ -13,18 +13,18 @@
   "source": {
     "name": "krasikov_lagarias_2003_bounds_difference_inequalities.pdf",
     "size": 219192,
-    "mtime_ns": 1790582607393654411,
+    "mtime_ns": 1791400309417768965,
     "pages": 21,
     "sha256": "e85284de1f3a71257fd5d7af3669139093214a9b7252ba6df909115e79db5af2",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "eef2d1483855d03024a48fec1463b29559020f612e25d2820259b13cd12128f7",
+      "stamp": "a52b0b8e8948e8e5e2a75e50ad6614ff47d16ed4f4cf5384de79bacb0434e142",
       "sha256": "8fa2613ab823ee609d6cce9db0fda359374543aa4d1c67eed5e0e016d3228ba0"
     },
     "tex": {
-      "stamp": "0b043924ab6ccde8fddba38ff77ab216f4bab3a9c6e899c38e044c5f716b1999",
+      "stamp": "d0d460cf91e9f73b998d4429f93576853dee98c452e32b7617f5b48fd4fe6612",
       "sha256": "9e07146597d11b49b8801c387c80a02008d7dca7ba0876bfdd4756748c446d67"
     }
   },
@@ -91,8 +91,8 @@
       "tokens": 7824
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:55:32.756210Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:39.962592Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "error",
       "seconds": 0.006,
       "pages": null,

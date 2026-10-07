@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:24.526262Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:55.127749Z",
+  "run": "2026-10-07T19:45:54.700951Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "816fc4aff70cfd2834b2b6ac170edb1153cc18cc90f84c85a2b50d398a9cfc72",
@@ -13,18 +13,18 @@
   "source": {
     "name": "varju_2016_bernoulli_convolutions.pdf",
     "size": 274980,
-    "mtime_ns": 1790582607702128601,
+    "mtime_ns": 1791400309994025467,
     "pages": 21,
     "sha256": "26eabdc37e59b44804d9b679acfeb95a7ba25625657f6c066770f76b9d292977",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "f3427648c189c8351234f44babc6f3dad15bd149e6fa2603e223eb5edf8d3f4b",
+      "stamp": "a85da46f9a5865f43861f6dc17664165731528cd807bbc39753148f188d20079",
       "sha256": "314ee70ff7520ea04da03bc6eed6bfb68352d8c9dfb9bba3c0da7605b4520cd3"
     },
     "tex": {
-      "stamp": "1e81fa699118575a9a6dbdae8f5161e31267eb4fc43a098633fc57b8ca96fb43",
+      "stamp": "8dfb04942bfcbaa7d1f7bf3ad97a0c9a8acb5fd0355a275df1dd5751a4707800",
       "sha256": "028c6da61099102689afc43057e91d0ba088076981541d9783b223f66d3cd5a8"
     }
   },
@@ -91,15 +91,15 @@
       "tokens": 8129
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:56:12.328171Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:55.127749Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.267,
+      "seconds": 0.393,
       "pages": null,
-      "chars": 49424,
-      "sha256": "139d72221bc6cd2a09b03bfed6ca644a66c3315e600037abe5dde1f7dba4fd29",
+      "chars": 49517,
+      "sha256": "d6ba56f116654184f80fda13bf0f12fbbad26ce86fa0bea91a005ee96bcbc3ce",
       "notes": null,
-      "similarity": 0.9057141088342723,
+      "similarity": null,
       "tokens": 8141
     },
     "pymupdf": {

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:23.360733Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:41.855333Z",
+  "run": "2026-10-07T19:45:41.269409Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "43fba39ad29119122817262a2319714af2517a605988f933d8d3614278fd6694",
@@ -13,18 +13,18 @@
   "source": {
     "name": "lopez_stoll_2021_divergent_rational_orbits.pdf",
     "size": 3711557,
-    "mtime_ns": 1790883140592905860,
+    "mtime_ns": 1791400309560144025,
     "pages": 51,
     "sha256": "e4c5bccec262d8fdb001d7970dee56c347c03d789796c165e79a18dc2d584b9a",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "773c7536a9077c9a04fc68e90e8820e7a7b02f96006e18e4d551a41cb51a481e",
+      "stamp": "c562a8e67d7645dc8d52a0c3c0953d234944311fa57caf1292bde0085ccdc577",
       "sha256": "1e0b0992206560b178c29b5ca4e693da897b67c57e6347396e8cbebbeba8448e"
     },
     "tex": {
-      "stamp": "3c5813654f50b0619657b9ae830c677b984db6d04a07058d1d936086f50b4a7f",
+      "stamp": "b178a6080381f239f7a2bce69d55c26216944d26b32e3d53e740d187ff9974e7",
       "sha256": "bd4867440c408adf61db1648daae562c5cf4b793f88b23f4218e4adb35669c07"
     }
   },
@@ -91,16 +91,16 @@
       "tokens": null
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:55:43.048477Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:41.855333Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.43,
+      "seconds": 0.456,
       "pages": null,
       "chars": 151511,
       "sha256": "fd3f06c75b14cf1dde2be148ec268d934bd88f058c529090ec1e98b86873e83c",
       "notes": null,
       "similarity": null,
-      "tokens": null
+      "tokens": 15729
     },
     "pymupdf": {
       "timestamp": null,

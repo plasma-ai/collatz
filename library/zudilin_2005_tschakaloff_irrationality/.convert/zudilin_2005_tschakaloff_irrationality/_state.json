@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:25.212686Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:57.357763Z",
+  "run": "2026-10-07T19:45:57.341196Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "9163adadef10a2b8ec6d53c1a57ebc2188e6e0cbc5bc3b5343bfae1d283c0cf6",
@@ -13,18 +13,18 @@
   "source": {
     "name": "zudilin_2005_tschakaloff_irrationality.pdf",
     "size": 108847,
-    "mtime_ns": 1790582607768804559,
+    "mtime_ns": 1791400310180807544,
     "pages": 5,
     "sha256": "2a2f512086e806c1c4ffc9c4739a3a5683f5b1049b209e1283421d47b681671a",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "9f4fcce9aaee36104087ba01d978e5dc743c1439ae5a81f9b5487bc439b9173d",
+      "stamp": "256407669f999e2a2727d8e1c4dbb24b1b0e8550c7f378e59b8eeaa32c7e9741",
       "sha256": "1b06958f16d03016aefe8e7c8dee4c90a1d8d7e3309f603efaf320b8205d7f28"
     },
     "tex": {
-      "stamp": "daf4415776d716e8c362b27828ce678776dd9f27e7c0c42d49467f9c07d8e1f2",
+      "stamp": "795af870e9c6349b7d0a7875cd956de7f65c580a37ef757d88e3a32f6f137afe",
       "sha256": "9d739e4aa331cecb5aaf40ba4fbd4f798d354651ea1dff42b0e3525b84e4eb47"
     }
   },
@@ -91,8 +91,8 @@
       "tokens": 1284
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:56:21.676225Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:57.357763Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "error",
       "seconds": 0.002,
       "pages": null,

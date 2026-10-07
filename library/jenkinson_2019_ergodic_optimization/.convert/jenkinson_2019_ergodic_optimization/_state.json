@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:22.505699Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:38.509303Z",
+  "run": "2026-10-07T19:45:38.032343Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "5d6498b1643975108065d5df878a5fa3eebe3ecb43f1bb48c8ed751853c38faf",
@@ -13,18 +13,18 @@
   "source": {
     "name": "jenkinson_2019_ergodic_optimization.pdf",
     "size": 412896,
-    "mtime_ns": 1790582607338350053,
+    "mtime_ns": 1791400309310072116,
     "pages": 26,
     "sha256": "afcf144a2c407f10e682e1d6bf1fa1022b1d69281d2b8a9858f31bf1ac6cc4d3",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "d7f563e64331d13c0fef54fb3ee44e241e278ecde37c9f7bb8c00ad3824844eb",
+      "stamp": "ba3a0c713da1d9b2b829e20ae32f4a63f6767e5572cb94386083c327fdeecd65",
       "sha256": "3cf7e89613ad07701758e26d46daa6234b2f0f920137b5ea7810f65f98dd1d45"
     },
     "tex": {
-      "stamp": "c713137c9b5f2d5614c8d414c543722e4dcd72b31b2fbe93def15b8dba890f18",
+      "stamp": "1d004174dbb500346d0d5e763a75db0b164fbb58c05958063cdcb962af1a240f",
       "sha256": "fcf1d4758c5000c1586f33431da0739b56bd0973d15692a04fef6b5d0d06067a"
     }
   },
@@ -91,16 +91,18 @@
       "tokens": 13741
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:55:26.945383Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:38.509303Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.429,
+      "seconds": 0.451,
       "pages": null,
-      "chars": 81879,
-      "sha256": "719bb3a6b872fdd4cd79d2c3532d818ced96214d8205bfe69020302467e7cb13",
-      "notes": null,
+      "chars": 81967,
+      "sha256": "be1b2c1f0b7c62a2e75fe26643edd638297a820cbdb784e6b0e960a88ddb37e1",
+      "notes": [
+        "result numbers run in order through the rendering, not as the print numbers them (\\thenotation is redefined)"
+      ],
       "similarity": null,
-      "tokens": 14105
+      "tokens": 14121
     },
     "pymupdf": {
       "timestamp": null,

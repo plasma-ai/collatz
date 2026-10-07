@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T03:19:18.596400Z",
-  "run": "2026-10-07T03:19:17.917349Z",
+  "timestamp": "2026-10-07T19:45:44.603033Z",
+  "run": "2026-10-07T19:45:44.322858Z",
   "mdconvert": "0.0.0",
   "seed": "pandoc-tex",
-  "seed_sha256": "e76f566bb7556771b8d788067b9f45f08868565f89959ca6f6e08b794178ad19",
+  "seed_sha256": "3e965a04d274ca67a7659b14236e41cbb071c7d45b10f86028dec72164b191ff",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -13,14 +13,14 @@
   "source": {
     "name": "openai_2026_entropy_rate_dimension_formula_self_similar_measures.pdf",
     "size": 416553,
-    "mtime_ns": 1791343151667849177,
+    "mtime_ns": 1791400309715754562,
     "pages": 22,
     "sha256": "a09f48f43c41539211024d8e079580fe0712dc3dfd8035a16f7057d9b8b5d198",
     "invalidated": false
   },
   "sidecar": {
     "tex": {
-      "stamp": "829917e1ad26c86270cf224087f5bd16e4d9d88227b5d114885860227e840595",
+      "stamp": "e9aa81dcbc34b34747eddade2a062f67173ef60e78cb8162d925f60b68b6102d",
       "sha256": "1391280dc55d1675a7fa7d24d105c12a10cdf3ac387efccafa4f6a45cf105b6c"
     }
   },
@@ -75,13 +75,13 @@
       "tokens": null
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T03:19:18.584050Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:44.594639Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.63,
+      "seconds": 0.253,
       "pages": null,
-      "chars": 57371,
-      "sha256": "e76f566bb7556771b8d788067b9f45f08868565f89959ca6f6e08b794178ad19",
+      "chars": 57449,
+      "sha256": "3e965a04d274ca67a7659b14236e41cbb071c7d45b10f86028dec72164b191ff",
       "notes": [
         "preamble include glyphtounicode.tex not loaded (main.tex line 4)",
         "preamble include glyphtounicode-cmex.tex not loaded (main.tex line 5)"

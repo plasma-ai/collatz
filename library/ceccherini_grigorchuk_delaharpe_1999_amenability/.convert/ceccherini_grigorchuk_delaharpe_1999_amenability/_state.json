@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-04T21:52:20.524679Z",
-  "run": "2026-10-04T21:52:13.867293Z",
+  "timestamp": "2026-10-07T19:45:34.230057Z",
+  "run": "2026-10-07T19:45:34.179571Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "a00ccec21106cc269811c2eca0a4183f91fb2d956ad39d2e6cb3d0bf0896c7c8",
@@ -13,18 +13,18 @@
   "source": {
     "name": "ceccherini_grigorchuk_delaharpe_1999_amenability.pdf",
     "size": 504375,
-    "mtime_ns": 1790582607156712157,
+    "mtime_ns": 1791400308963656039,
     "pages": 52,
     "sha256": "9e4ddbf71219b16e3e17ae92972fcc2aaf9b3919fad58f4de1bce6c995e91804",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "123418c91ddf702e3c58d7a18548cfe6f243a5ec4050771f4f64d9ffdff07382",
+      "stamp": "eb046374d18f3c74f4a01dde63c7e5895faf243065d2107ee2d313d728cb4348",
       "sha256": "47bdec8dfec8c6fcdcd3339d463fbcea930a44c061d5bb2bb04afe3dc9d480b7"
     },
     "tex": {
-      "stamp": "0c5aa7882ff18e55c50b278b7fdb9a4fba8933179bd8e3dcbf1d1903dc56a20a",
+      "stamp": "d9604adfcc017751e3b4d21c65b67d98c567c67ae40a2ceed490c95bbe5151ed",
       "sha256": "b9ab0247cf7cedec2cfbf85f36b8014b08085c8366f5912a9d73578fdc333160"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 22436
     },
     "pandoc-tex": {
-      "timestamp": "2026-09-23T10:44:46.202939Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:34.230057Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "error",
-      "seconds": 0.022,
+      "seconds": 0.023,
       "pages": null,
       "chars": null,
       "sha256": null,

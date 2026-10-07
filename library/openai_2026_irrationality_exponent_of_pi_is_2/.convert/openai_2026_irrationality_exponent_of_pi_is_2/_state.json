@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-06T23:54:37.766212Z",
-  "run": "2026-10-06T23:54:37.418708Z",
+  "timestamp": "2026-10-07T19:45:46.509348Z",
+  "run": "2026-10-07T19:45:46.128945Z",
   "mdconvert": "0.0.0",
   "seed": "pandoc-tex",
-  "seed_sha256": "3fceee14d8dbcf86e5dcbe739a1e65226979c1e268045d7a94af324275d7b30c",
+  "seed_sha256": "1f63c68eb7d6b28e07ec7c8840c62bd77e36e4f1155069a0780cb3c008362941",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -13,14 +13,14 @@
   "source": {
     "name": "openai_2026_irrationality_exponent_of_pi_is_2.pdf",
     "size": 494460,
-    "mtime_ns": 1791325737847515240,
+    "mtime_ns": 1791400309733922669,
     "pages": 23,
     "sha256": "26eec5de7ac9dc49d28183fdea458e0858bc3323b5ba93c3d41bb105d8e3eab6",
     "invalidated": false
   },
   "sidecar": {
     "tex": {
-      "stamp": "66fba5e7c9b2f4dca35327ba3f6ad51e27c50b2b4f255f0ccab3a80183278019",
+      "stamp": "b5a601796b286844390181ce9af79e63a4a15b333ee45589c5e890238696cdbe",
       "sha256": "1aa6e68a0731a4466c69e5b082e6530fb9797ad5731505430a243b563946d0c1"
     }
   },
@@ -63,13 +63,13 @@
       "tokens": null
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-06T23:54:37.760747Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "timestamp": "2026-10-07T19:45:46.495700Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
       "status": "ok",
-      "seconds": 0.19,
+      "seconds": 0.33,
       "pages": null,
-      "chars": 58014,
-      "sha256": "3fceee14d8dbcf86e5dcbe739a1e65226979c1e268045d7a94af324275d7b30c",
+      "chars": 58094,
+      "sha256": "1f63c68eb7d6b28e07ec7c8840c62bd77e36e4f1155069a0780cb3c008362941",
       "notes": null,
       "similarity": 1.0,
       "tokens": 8619
