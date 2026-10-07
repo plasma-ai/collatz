@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T12:52:50Z
-updated: 2026-07-27T12:52:50Z
+updated: 2026-10-07T19:34:01Z
 ---
 
 # theory/g2_divergence/L416_ks_mass_closing_composite/_refutation
@@ -22,7 +22,7 @@ middle-band wedge kill, the far-band window cap and the chain-suffix visit
 cap -- are not filed as claims in this corpus.
 
 That is a predicate about this repository's claim ledger, so one live
-counter-claim is enough to refute it. The current tree supplies:
+counter-claim is enough to refute it. The corpus files all four:
 
 - The corridor entrance-band package is filed as [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]], at tier 0.
 - The corridor middle-band wedge kill is filed as [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]], at tier 0.
@@ -35,6 +35,9 @@ Every listed claim stands at tier 0. Therefore the predicate is false.
 
 This refutes L416 **only as written**. It does not refute the mathematical
 core assembled around those inputs, and it transfers no grade from their
-recorded standing. The corrected proposition is
-[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]], which qualifies the filed
-and unfiled inputs separately and consumes every filed input at its own tier.
+recorded standing. The corrected proposition was filed as
+[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]]. Its
+unconditional form was itself refuted as stated by independent batch
+fresh-context verification, and L565 carries, re-scoped in place, a conditional
+KS-mass cashing lemma that takes the financing caps as five named hypotheses
+and consumes none of L536--L539.

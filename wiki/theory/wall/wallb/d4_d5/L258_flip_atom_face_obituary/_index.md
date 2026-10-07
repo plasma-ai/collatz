@@ -26,7 +26,7 @@ statement: |
   signature (truth-flips that read the point's LOCATION, not the
   sign)? Equivalently: pole-choice consumption at fixed integers,
   the residual face of the wall's candidate 1 (open-face statement
-  of record L234 sec 7). THE ADMISSION BAR (five legs, kill-first:
+  of record L234 _proof sec 8). THE ADMISSION BAR (five legs, kill-first:
   every candidate observable runs the bar before any theory is
   built on it): (i) exact definition; (ii) machine-checked flip
   exhibit at fixed data; (iii) invariance under pole-convention
@@ -142,7 +142,7 @@ status: proved
 tier: 0
 depends_on: [L250, L251, L252, L255, L256, L257]
 created: 2026-07-24T05:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:38:05Z
 ---
 
 # theory/wall/wallb/d4_d5/L258_flip_atom_face_obituary
@@ -172,7 +172,7 @@ state their verdicts against the admission bar and protocol defined
 HERE, and this row assembles them into the pole-choice clause of
 the wall program's candidate-1 obituary. The face it closes: the
 open-face sentence of
-[[theory/wall/chains/L234_wall_datum_point/_index|L234]] sec 7 —
+[[theory/wall/chains/L234_wall_datum_point/_index|L234]] (_proof sec 8) —
 pole-choice consumption at fixed integers is the residual face of
 wall candidate 1. The answer
 filed: theorem-grade NO on every named observable class of every
@@ -230,16 +230,16 @@ source rows (F2-D/F2-S on L255, F1-COH/F1-SK on L256,
 F3-P/M/T/W on L257), never re-proved here. Verdict words are
 spelled in full: bar-PASS / bar-FAIL(leg).
 
-**Cited records.** The open-face statement of record is L234 sec 7,
-citable at full strength. The C2'b mu-shift identity enters only
-through L257, where it is cited as the theorem of record (L245 for
-r <= 5, L224 at r = 6); this row consumes no identity beyond what
-its shape rows committed. The f1 duty of record (the m = 92
-obstruction map's composite duty) is cited on L256. The BS-3 fence
-is the atlas floor, cited as a fence, never consumed as a bound.
-The F2-D provenance bracket (corollary entailed by F2-S + the step
-equation + L252's M0; framing new) is carried on every W-DET
-citation as on L255.
+**Cited records.** The open-face statement of record is L234's
+_proof sec 8 ("What is not proved"; L234 is tier 0). The C2'b
+mu-shift identity enters only through L257, where it is cited as
+the theorem of record (L245 for r <= 5, L224 at r = 6); this row
+consumes no identity beyond what its shape rows committed. The f1
+duty of record (the m = 92 obstruction map's composite duty) is
+cited on L256. The BS-3 fence is the atlas floor, cited as a fence,
+never consumed as a bound. The F2-D provenance bracket (corollary
+entailed by F2-S + the step equation + L252's M0; framing new) is
+carried on every W-DET citation as on L255.
 
 **Order-coupling compliance.** No congruence coordinate enters any
 certificate anywhere on this row (no certificates exist; this row
@@ -328,8 +328,9 @@ the walls and confirmed no clause redundant, and attacked the
 assembly constructively — candidate observables outside the twenty
 classes all factored into a wall, the spec behaving as designed.
 The one inherited finding priced the beyond-window reach of the f3
-row's theorem-of-record citation and was resolved when the cited
-page reached full standing. No tier transfers: the machine evidence
+row's theorem-of-record citation and was resolved in the prior
+corpus when the cited page reached full standing there; on this
+tree L224 and L245 are tier 0. No tier transfers: the machine evidence
 of this folder re-validates the assembly structure and pins the
 quoted counts against the sibling rows' re-established numerics on
 this tree. In-cluster inputs:
@@ -347,7 +348,9 @@ conventions),
 M0 identity behind W-DET's aggregate recovery). Cited in prose,
 outside this cluster: L234 (the open-face statement of record),
 L206 (the door conventions), L245 and L224 (the C2'b theorem of
-record, via L257), the BS-3 atlas fence.
+record, via L257), the BS-3 atlas fence. The L234 locator, given
+as sec 7 before 2026-10-07, was corrected that day to _proof sec 8,
+where the open-face sentence stands (sec 7 is twin transport).
 
 ## Roadmap
 

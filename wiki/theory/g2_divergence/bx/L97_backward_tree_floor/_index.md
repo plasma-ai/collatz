@@ -51,7 +51,7 @@ status: proved
 tier: 0
 depends_on: [L96, L32, L33]
 created: 2026-07-23T21:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:29:35Z
 ---
 
 # theory/g2_divergence/bx/L97_backward_tree_floor
@@ -163,7 +163,7 @@ by exact integers on independently computed ancestor sets, zero
 kills; and the derived tree rebuilt to depth 14, beyond the
 evidence's 12, both signs) -- that failed to refute the claim. The
 review's one robustness finding is folded in: the evidence's
-two steered-walk loops now carry a doubling cap, converting the
+two steered-walk loops carry a doubling cap, converting the
 hang-class corruptions the review found (a sign-flipped odd child;
 a 3-divisible root label) into fast red failures. The two attacks
 are preserved as the second-route check under `evidence/verify/`; no
@@ -178,8 +178,9 @@ standing prose. The verification record and the door:
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
   of an independent fresh-context refutation review naming its subject
   revision, paths and verdict, graded by a separate grader, with the
-  premises L96, L32 and L33 reading tier at least 1 at filing (all
-  three read tier 0 in the live ledger). The review described in
+  premises L96, L32 and L33 reading tier at least 1 at filing (L96
+  reads tier 0 in the ledger; L32 and L33 read tier 1). The review
+  described in
   Standing has none; the retained reviewer harness under
   `evidence/verify/` is a leg, not a report.
 - [ ] The exponent-sharpening program -- the open

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:10:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:28:35Z
 ---
 
 # theory/wall/wallk/L273_anchored_census_transport/_proof
@@ -133,13 +133,14 @@ exhibit E2 (equivalently E0), stated openly on the claim page. QED.
 **Fence (exact boundary).** The tau-leg used exactly one algebraic
 fact: -1 in <2> mod 3^r (Fact W). For general odd q the condition
 "-1 in <2> mod q^r" is decidable and splits the odd q: TRUE at
-q = 3, 5, 11, 13 (each such q gets its own tau by the same proof,
-with the shift the half-order power); FALSE at q = 7 (ord_7(2) = 3
-is odd, so <2> mod 7 = {1, 2, 4} omits -1) and q = 15. The failure
-is not an artifact of the method: at (q, c) = (7, -1) the depth-1
-INTO-1 grammar is empty -- 2^f == -1 mod 7 has no solution -- while
-(7, +1)'s is not (2^f == 1 mod 7 at f = 3), so order-pure data is
-already sign-variant at q = 7 and no transport of any kind can
-identify the two signs' order data there. Where the condition
-holds, the wall stands (order data is sign-blind); where it fails,
-the wall thins. QED.
+q = 3, 5, 11, 13 (where the argument would carry over with the
+shift the half-order power; that general-q theorem is not proved
+here and stays on the general_q_transport door); FALSE at q = 7
+(ord_7(2) = 3 is odd, so <2> mod 7 = {1, 2, 4} omits -1) and q = 15.
+The failure is not an artifact of the method: at (q, c) = (7, -1)
+the depth-1 INTO-1 grammar is empty -- 2^f == -1 mod 7 has no
+solution -- while (7, +1)'s is not (2^f == 1 mod 7 at f = 3), so
+order-pure data is already sign-variant at q = 7 and no transport of
+any kind can identify the two signs' order data there. Where the
+condition holds, the wall stands (order data is sign-blind); where
+it fails, the wall thins. QED.

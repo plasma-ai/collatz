@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:20:00Z
-updated: 2026-07-23T23:20:00Z
+updated: 2026-10-07T19:29:35Z
 ---
 
 # Proof of L239 (corner reduction theorem)
@@ -330,7 +330,7 @@ slack display 6.5236.
 3. **Optional floor.** Intersecting with a verified convergence floor
    (x_min > X_0 = 2^71 - 1, Barina lineage: D. Barina, J.
    Supercomputing 77 (2021) 2681-2688 published 2^68; 2^71 is the
-   current verified extent) shrinks the window to (X_0, x_c) without
+   lineage's later verified extent) shrinks the window to (X_0, x_c) without
    changing the iff, the slack, or the threshold. The unconditional
    statement above deliberately does not consume it.
 4. **The 1-bit sharpening.** Adding the wedge-hybrid window (an upper

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:10:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:38:23Z
 ---
 
 # theory/wall/wallb/d1/L293_manufacture_funnel/_proof
@@ -134,7 +134,9 @@ alpha = 53/100 the threshold alpha/(1 - alpha) = 53/47 lies in
 (1, 2): S = 1 events are always one deep arrival, S >= 2 events may
 be shallow-aggregate. At the wall alpha -> 39168/62539 the threshold
 is 39168/23371 < 2 (integer check 39168 < 2 * 23371 = 46742), so
-S = 1 stays forced deep on the entire admissible alpha range. The
+S = 1 stays forced deep for every alpha in [1/2, 39168/62539); for
+alpha < 1/2 the factor (10)^k has excess k(1 - 2 alpha) > 1 for large
+k with every run of length 1, so S = 1 is not forced deep there. The
 aggregate mode is realized above the threshold: the 39-bit member
 walking (1,1,0)^13 has every run of length 2 <= S = 4 and full-word
 excess 26 - (53/100) * 39 > 4 (scaled: 100 * 26 > 53 * 39 + 400).

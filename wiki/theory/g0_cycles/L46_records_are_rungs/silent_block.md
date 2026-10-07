@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:05:00Z
-updated: 2026-07-26T03:26:28Z
+updated: 2026-10-07T19:29:11Z
 ---
 
 # theory/g0_cycles/L46_records_are_rungs/silent_block
@@ -97,8 +97,8 @@ certified by the evidence as safe-side enclosure comparisons:
   silent block would be dead and the T7 bound would advance from R*
   to at least q_23 = 137,528,045,312. That comparison is the one
   the evidence certifies; the 2^75 - 1 line is a cross-corpus
-  landmark (the L119 m = 93 verification-record scale), not the
-  minimum. By the same margin arithmetic, display-grade and outside
+  landmark (where L119's floor pricing first placed the m = 92
+  clearing, since sharpened there to 2^74 - 1), not the minimum. By the same margin arithmetic, display-grade and outside
   the evidence run: R* dies at any floor
   V >= 4,358,487,209,795,430,953,243 (~2^71.88 display) — already
   at V = 2^72 - 1, margin ratio ~1.08 display, consistent with
@@ -113,9 +113,7 @@ block must decompose as R* plus a sub-block RUNG SUM (rather than
 merely R* plus an arbitrary offset with small delta(b)). By
 additivity plus T5 applied below R* this holds for records of the
 block margin; the completeness of the rung-sum enumeration as a
-low-margin TARGET LIST below explicit bars was machine-checked in
-the earlier record this page absorbs (planted and negative-control
-window scans, exact set equality) but is not re-proved here -- the
-completeness question in its general form is L187, the rung-sum
-completeness claim (S7). Any consumer needing list-completeness
+low-margin TARGET LIST below explicit bars is not proved here --
+the completeness question in its general form is L187, the
+rung-sum completeness claim. Any consumer needing list-completeness
 below a stated bar must cite that claim, not this page.

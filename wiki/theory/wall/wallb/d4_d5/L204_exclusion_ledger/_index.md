@@ -88,7 +88,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-07-24T02:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:34:02Z
 ---
 
 # theory/wall/wallb/d4_d5/L204_exclusion_ledger
@@ -216,9 +216,20 @@ introduces the compound family by the parameter congruence
 repaired theorem is filed under this immutable id; the successor
 row is the open statement shell
 [[theory/wall/wallb/d4_d5/L572_exclusion_ledger_corrected/_index|L572]],
-and the self-contained
-[[theory/wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]] proves
-the corrected sub-ledger it needs without this row.
+and the corrected sub-ledger is proved self-contained, without this
+row, in clause (ii) of
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]]
+(proved, tier 1). L571 narrows
+[[theory/wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]],
+which first proved that sub-ledger and is itself refuted as stated at
+its clause (iv) bijection-identity sub-clause; its clause (ii)
+survived that review. The same review of this row filed a secondary
+statement-level finding: clause (ii) quantifies "no MARF R" without
+the anchor-set fence (L167's kill on its primary and scale-independent
+anchor sets) that only the Conventions paragraph above states. On
+2026-10-07 this paragraph was corrected to name L571, not the refuted
+L560, as the live carrier of the corrected sub-ledger, and to record
+that secondary finding.
 
 The claim descends from a row of the prior corpus that survived two
 independent adversarial audits, both charged to refute it and both
@@ -282,9 +293,10 @@ shape toward exceptional-set structure rather than budget arithmetic.
   (0, eps_3(K)].
 - [x] No repair is carried under this immutable claim id; any
   replacement theorem needs a new id and its own evidence. The
-  wallb restoration's self-contained
-  [[theory/wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]]
-  proves the corrected compound row it needs without this row; the
+  corrected compound row is proved without this row in clause (ii)
+  of [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]]
+  (proved, tier 1), the narrowing of the refuted-as-stated
+  [[theory/wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]]; the
   full successor is the open statement shell
   [[theory/wall/wallb/d4_d5/L572_exclusion_ledger_corrected/_index|L572]].
 

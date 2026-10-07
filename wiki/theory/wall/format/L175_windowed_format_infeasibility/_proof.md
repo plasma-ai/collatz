@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:08:07Z
-updated: 2026-07-23T23:08:07Z
+updated: 2026-10-07T19:28:35Z
 ---
 
 # L175 -- proof
@@ -158,8 +158,9 @@ unconditional: (B) is two-sided in [0.1597, 0.1708].
 
 **(iii) Separation from the published K-L value.** The published
 Krasikov-Lagarias untruncated level-3 value gamma_3 = 0.6112620 is
-literature data (a six-decimal constant quoted as published;
-nothing about it is certified here). Against it, the certified
+literature data (the k = 3 entry of Krasikov-Lagarias Table 2,
+quoted as printed to seven decimal places; nothing about it is
+certified here). Against it, the certified
 ceiling gives a separation of at least 0.6112620 - 0.6102 =
 0.0010620 >= 0.001062, by pure arithmetic on the quoted constant:
 the C1 = 0 control does not reach the untruncated level-3 value. A

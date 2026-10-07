@@ -28,7 +28,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:28:30Z
 ---
 
 # theory/g1_tower/L378_consecutive_germ_empty
@@ -98,8 +98,9 @@ arithmetic throughout.
 machine-validated at the bounds `evidence/main.py` states. The statement was
 proved in the earlier record by five genuinely distinct mechanisms (walk normal
 form; word-grammar ledger-size collision; the mod-4 corridor argument carried
-here; ledger pinch; K-indexed case kill with corridor contraction) and survived
-repeated independent refutation-charged verification; those alternates are
+here; ledger pinch; K-indexed case kill with corridor contraction), which
+describes it as having survived repeated independent refutation-charged
+verification; those alternates are
 recorded as approach descriptions only — the corridor proof is the one
 re-derived and warranted by this tree. Historical machine exhausts reached all
 deep starts below 2^34 and all odd mantissas below 2^31 at depth 2; this tree's

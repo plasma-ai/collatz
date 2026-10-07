@@ -1,8 +1,10 @@
 ---
 name: theory/spine_potential/L27_schema_v1_impossibility
 desc: |
-  L27 (schema v1 impossibility): no schema-v1 certificate exists for
-  any potential n^alpha * gamma(n mod 2^tau) -- the trailing-ones
+  L27 (schema v1 impossibility): for every alpha > 0 the potential
+  n^alpha * gamma(n mod 2^tau) strictly increases over every L-block
+  window from odd n with t(n) >= L + max(tau, 1), and no schema-v1
+  certificate (the alpha = 1 member) exists -- the trailing-ones
   chains (integer shadows of the 2-adic fixed point -1 of T) defeat
   every finite partition, every window choice, and every
   bounded-depth gauge. Proved; map: Syr.
@@ -27,7 +29,7 @@ status: proved
 tier: 1
 depends_on: [L26]
 created: 2026-07-23T12:35:00Z
-updated: 2026-09-18T21:05:00Z
+updated: 2026-10-07T19:26:40Z
 ---
 
 # theory/spine_potential/L27_schema_v1_impossibility
@@ -54,8 +56,8 @@ the finite-obligation framework built on the gauged size potential
 Phi(n) = n^alpha * gamma(n mod 2^tau) admits no instance. The obstruction
 is a single uniform witness family, the trailing-ones classes -1 mod 2^d:
 their window valuations are forced, their gauge factors cancel, and their
-size ratio grows like (3/2)^L, so every obligation coefficient a
-certificate would need turns negative. The kill is structural -- the
+size ratio grows like (3/2)^L, so the obligation coefficient of the
+class a certificate must use for them turns negative. The kill is structural -- the
 obligation set is infeasible -- not a report that a search found nothing.
 
 **What is killed, exactly.** Every potential of the form "size times a
@@ -159,8 +161,8 @@ reviewer's own script, written before the controls ran. The acceptance applies
 to the statement field with its scope paragraph, [_proof.md](_proof.md),
 `evidence/_index.md` and `evidence/main.py` as they stood on
 2026-09-18T14:25:53Z, which are the current text: since that date
-this folder has changed only in this card's `tier:` line, `updated:` stamp and
-body, the `verify/` row and `updated:` stamp in `evidence/_index.md` and the
+this folder has changed only in this card's `tier:` line, `desc:`, `updated:`
+stamp and body, the `verify/` row and `updated:` stamp in `evidence/_index.md` and the
 added `evidence/verify/` pages; the non-blocking repairs the grade leaves to the
 author (Findings 1-4) are open Roadmap items, each an edit to reviewed text
 disclosed here when made. An earlier fresh-context refutation review described
@@ -179,7 +181,7 @@ where the surviving gauge families begin]].
   for every alpha > 0, schema emptiness at alpha = 1 -- by the
   trailing-ones mechanism (D1)-(D3).
 - [x] Tier 1: filed at `evidence/verify/refutation_review/` --
-  the subject revision and paths, the fresh-context reviewer's report with
+  the subject date and paths, the fresh-context reviewer's report with
   its restatement, attacks and verdict refutation-failed, the reviewer's
   independent attacks and planted controls, the grader's own checks, and
   the grade PASS by a grader distinct from author and reviewer, asserting

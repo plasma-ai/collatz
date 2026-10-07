@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:00:00Z
-updated: 2026-07-24T03:00:00Z
+updated: 2026-10-07T19:34:02Z
 ---
 
 # Proof of L205 (Terras certificate family)
@@ -85,7 +85,8 @@ genuine exact decrease by clause (i); their direction inequalities
 read 0 <= 0 on (alpha, beta) = (1, 0) and are satisfied. At K = 1,
 o*_3(1) = 0 and the word (1) is heavy, so the exhibit is stated for
 K >= 2. General-q anchors: the all-ones class mod 2^K is
-x == -(q - 2)^(-1) mod 2^K at every odd q, and the climb log-gain
+x == -(q - 2)^(-1) mod 2^K at every odd q (c = +1; -c (q - 2)^(-1)
+in general), and the climb log-gain
 K(L_q - 1) > 0 by q > 2 -- the exhibit's shape is family-uniform.
 
 ## (iii) The forcing theorem
@@ -206,7 +207,7 @@ infinite-form refinement is the door.
 
 **Control.** At q = 3 the natural unit walk (from 9 > 8) has steps
 +1/-2 and NO u in (0, 1) satisfies (u + u^-2)/2 <= 1: by AM-GM
-u + u^-2 = u + u^-2 > 2 sqrt(u^-1) > 2 on (0, 1) (and the exact grid
+u + u^-2 >= 2 sqrt(u^-1) > 2 on (0, 1) (and the exact grid
 check confirms it at every rational u = i/2000). The supermartingale
 certificate exists exactly on the positive-drift side: sign(L_q - 2) =
 sign(q - 4), with 3 < 4 < 5 <= 9. The walk reads only the multiplier

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T23:25:09Z
-updated: 2026-07-31T23:25:09Z
+updated: 2026-10-07T19:34:01Z
 ---
 
 # theory/g1_tower/L696_doubling_ladder_mahler_class/_proof
@@ -61,7 +61,7 @@ not, and the largest score after the first anchor is exactly `s_(m+1)`: the
 sequence `s` is strictly decreasing (`s_m-s_{m+1}=d_m+4>0`), and
 `t_{m'}<s_{m'+1}` for every `m'>=m` once `d_{m'}>2`, so the maximum over all
 later anchors is `s_{m+1}`.  At offset `j` in the first run the score is
-`s_m-5j`, so L577(B) gives the exact eventual inventory
+`s_m-5j`, so L577(A) gives the exact eventual inventory
 
 \[
  p_m+j\text{ is pd}\quad\Longleftrightarrow\quad

@@ -135,8 +135,8 @@ statement: |
   odd-anchor hypothesis and r_even = 0; the general forms carry
   the degeneracy terms (AS0 is realized data). (6) The battery is
   convergent prefixes plus engineered members; pd-pair enumeration
-  is windowed; in-vivo counts are the author-battery figures, with
-  independent verification coverage noted on the evidence page.
+  is windowed; in-vivo counts are the author-battery figures, and
+  no independent verification of them is recorded.
   (7) q = 3 committed domain throughout. Every quantitative leg is
   machine-checked in exact integer arithmetic by this claim's
   evidence [map: T, q = 3]
@@ -144,7 +144,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:38:23Z
 ---
 
 # theory/wall/wallb/d1/L293_manufacture_funnel
@@ -256,7 +256,10 @@ excess-1 check, and the per-road funnel scores on the witness grids.
 The open faces are doors: the coast horn's realizability (the
 residual face the chain's later rounds narrow) and the score horn's
 realizability against the standing per-scale walls; the uniform-window
-approach is walled.
+approach is walled. On 2026-10-07 the statement's item (6) was corrected:
+it had pointed to independent verification coverage on the evidence page,
+which records none; and the proof's remark that S = 1 stays forced deep
+was scoped to alpha >= 1/2, the range R1F-d gives it.
 
 ## Roadmap
 

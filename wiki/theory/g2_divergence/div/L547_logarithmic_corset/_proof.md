@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-07-26T08:12:12Z
+updated: 2026-10-07T19:33:41Z
 ---
 
 # theory/g2_divergence/div/L547_logarithmic_corset/_proof
@@ -60,8 +60,9 @@ closed forms, \(\operatorname{tail}(L)=\frac{12}7 8^{-L/2}\) for even \(L\) and
 \]
 This is the step the fixed-slope argument does not take: the crude bound
 \(\delta'(L+1)\le\frac34\delta'(L)\) is true but loses the factor
-\(2^{-3/2}/\,(3/4)\approx0.47\) per dwell step, and it is exactly that loss
-that confines the fixed-slope corset to linear cutoffs.
+\(2^{-3/2}/\,(3/4)\approx0.47\) per dwell step; with it alone the grouping
+of §3 converges only for \(c>1/\log_2(4/3)\approx2.41\), and it is the exact
+rate that brings the threshold down to \(c=2/3\).
 
 ## 3. Convergence above the threshold
 

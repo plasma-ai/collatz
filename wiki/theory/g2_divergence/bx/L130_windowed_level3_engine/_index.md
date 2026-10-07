@@ -59,7 +59,7 @@ status: proved
 tier: 0
 depends_on: [L96, L97]
 created: 2026-07-23T21:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:32:55Z
 ---
 
 # theory/g2_divergence/bx/L130_windowed_level3_engine
@@ -131,8 +131,8 @@ context, [[theory/g2_divergence/b1/L148_kl_ladder_rung3/_index|L148]]).
 from scratch by this page's evidence) and as the one-step comparison
 object; no step of the present proof consumes L103's theorem. The
 floor STATEMENT here eventually dominates the one-step floor
-statements at the exponent grade but NOT pointwise: c_w ~ 2^-20 is
-far below the one-step constant c0_3 ~ 3/10, so at small x/s~(u0)
+statements at the exponent grade but NOT pointwise: c_w ~ 2^-18.9
+(certified > 2^-20) is far below the one-step constant c0_3 ~ 3/10, so at small x/s~(u0)
 the one-step floor demands more points. The 27/64 benchmark grade is
 [[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52]]'s (a
 genuine C-map theorem) -- nothing here consumes it, and the in-class
@@ -141,7 +141,8 @@ transport route to it
 dominated by this page's unconditional floor.
 
 **How to verify.** [_proof.md](_proof.md) is the complete argument with
-both pinned certificate vectors in-page: the ray decomposition
+the pinned floor vector in-page (the ceiling witness vector is pinned
+in `evidence/main.py`): the ray decomposition
 (Lemma R), the booking (Lemma B) with its two integer facts, the
 windowed transfer certificate (T3R) and the stopped-forest frontier
 extraction for the floor, the selection/witness/tail max-ratio

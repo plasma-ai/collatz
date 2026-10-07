@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-30T01:15:47Z
+updated: 2026-10-07T19:29:02Z
 ---
 
 # theory/g0_cycles/L574_corner_unit_interval_certificate/_proof
@@ -182,9 +182,16 @@ with no thresholds, run over every word of every cell with K <= 8 and
 letters <= 6 -- the 2,014,585 words with 2^A - 3^K > 0 (the full cube
 has 2,015,538; the 953 nonpositive-Delta words are skipped, where the
 certificate's hypotheses are not posed) -- fires on
-1003 words and never on a word with integral x. The inhabited twin
-cells are untouched: no rotation of the 3x-1 17-cycle at (7,11), nor
-(1,2)/(2,1) at x = 5, 7, nor (2) at x = 1, is certified.
+1003 words and never on a word with integral x. The non-vacuity is
+that of the firing count only: the eight positive-Delta words in
+this range with integral x are the all-2 words closing at x = 1,
+none of which meets the first-letter hypothesis a_1 = 1, so the
+zero-false-kill check has no eligible integral input there (both
+verification reports under `evidence/verify/` record this). The
+inhabited twin cells are untouched: no rotation of the 3x-1 17-cycle
+at (7,11), nor (1,2)/(2,1) at x = 5, 7, nor (2) at x = 1, is
+certified -- vacuously, since (7,11) and (2,3) have Delta < 0 and the
+word (2) has a_1 = 2.
 
 ## Subsumption of L573's tail, and where the content lives
 

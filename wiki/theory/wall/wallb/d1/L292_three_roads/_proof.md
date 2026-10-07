@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:10:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:33:14Z
 ---
 
 # theory/wall/wallb/d1/L292_three_roads/_proof
@@ -170,8 +170,9 @@ finite engineered members, never divergence evidence.
 
 ## The confrontation
 
-The construction-side deep-schedule tower (word 1^j 0^3, j += 4,
-capped at 240 letters; its nine funded hops among 108 replayed
+The construction-side deep-schedule tower (word 1^j 0^3, j = 4, 8,
+12, ..., blocks appended while the length is below 240, 250 letters
+in all; its nine funded hops among 108 replayed
 column-for-column by this cluster's own stack at L291) reads the
 same three roads from the construction side, one quantitative check
 per clause:
@@ -196,7 +197,8 @@ What the confrontation buys (no new claim): the engineered tower
 realizes ALL THREE roads simultaneously at finite scale, while TR-c
 says a genuine divergent tail must carry at least one at unbounded
 scale. Its funded gaps (9..37) sit an order of magnitude inside
-DL2c's coarse floor (P_C = 93 at C = 40, alpha = 53/100, S = 1) —
+DL2c's coarse floor (P_C = 93 at C = 40, alpha = 53/100, S = 1,
+B = 63 the stretch's realized dip bound) —
 the escalating schedule out-performs the worst-case floor, so the
 floor's coarseness is a price of universality, not an error term.
 The realizability question sharpened by TR — which road can an

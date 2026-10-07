@@ -66,7 +66,7 @@ depends_on:
   - L135
   - L336
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:28:42Z
 ---
 
 # theory/g2_divergence/L543_depth_mantissa_factorization
@@ -80,9 +80,14 @@ the per-block realizer supply ceiling max(1, 2^(j-E-l)).
 
 ***
 
-**Significance.** This extracts the 2-adic witness used by the DEEP branch of
-[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] and witness (i) of
-[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]].  The exact
+**Significance.** This extracts the 2-adic witness that the superseded
+statements of
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] (its DEEP
+branch) and
+[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]] (its
+witness (i)) used.  Both were refuted as stated and re-scoped in place: the
+re-scoped L566 template consumes no clause here, and the re-scoped L567 carries
+clause (a) as its unconditional depth-mantissa identity.  The exact
 factorization says why a high-resolution repeat cannot keep changing its
 depth register: once the requested congruence scale exceeds the shallower
 depth, only equal-depth mantissa agreement remains.  Clause (c) separately
@@ -93,7 +98,7 @@ records the finite supply fence inside one dyadic block.
  x-x'=2^d m-2^{d'}m'.
 \]
 If \(d<d'\), the bracket after removing \(2^d\) is odd; the case
-\(d'>d\) is symmetric.  If \(d=d'\), the displayed equality factors
+\(d>d'\) is symmetric.  If \(d=d'\), the displayed equality factors
 \(2^d(m-m')\), and distinct odd \(m,m'\) have even nonzero difference.
 Clause (b) is now the statement \(v_2(x-x')\ge l\) read through (a).
 For (c), a nonzero multiple of \(2^l\) has absolute value at least
@@ -154,9 +159,9 @@ realization clause on C-words is
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10(a') (tier 1):
 each admissible finite C-prefix is realized by exactly one residue class mod
 2^t]].  The navigation point: re-basing (d)/(e) on the in-tree bijection
-would replace this card's quoted, author-recorded link in the supply chain
-feeding L566's DEEP branch and L567's witness (i) with an in-tree filed one,
-and would import L199's class-forced-versus-sporadic vocabulary, exactly the
+would replace this card's quoted, author-recorded link in the realizer-supply
+chain that a DEEP inventory for L566's re-scoped template would draw on with an
+in-tree filed one, and would import L199's class-forced-versus-sporadic vocabulary, exactly the
 fence a DEEP consumer needs when it prices sporadic realizers.  Aliasing
 asserts navigation, never standing; nothing here lifts this claim above
 tier 0.
@@ -168,9 +173,11 @@ letter \(3x+1\).  No sign-blind valuation of \(x\) is substituted for either
 datum.
 
 **Standing and provenance.** Recorded by its author; tier 0.  The proposition
-is quoted from L566 and L567, which record the depth-mantissa factorization at
-author-recorded standing; no independent standing attaches to it in this
-corpus.  The card records the statement at that standing.  Clauses (a)--(e)
+is quoted from the statements of L566 and L567 as first filed, which recorded
+the depth-mantissa factorization at author-recorded standing; both were later
+refuted as stated and re-scoped, and of the two only L567's re-scoped statement
+(tier 0) still records the identity of clause (a).  No independent standing
+attaches to this proposition in this corpus.  The card records the statement at that standing.  Clauses (a)--(e)
 are also re-derived above and their finite shadows are recomputed by
 `evidence/main.py`; this does not promote the claim or verify the wider
 recorded schedule bookkeeping.  The depth and
@@ -181,11 +188,14 @@ L135, which stands at tier 0 (author-recorded); citing it does not lift this
 claim above tier 0.  The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no
-independent verification.
+independent verification.  On 2026-10-07 the Significance, cross-area alias
+and Next prose was corrected to stop describing this card as feeding L566's
+DEEP branch and L567's witness (i), which belong to those claims' superseded
+statements.
 
 **How to verify.** Check the displayed elementary derivations, then run
 `evidence/main.py`.  Quick mode exhausts all distinct odd pairs below
-\(2^{11}\) and all in-block pairs through \(B_{10}\); the default extends
+\(2^{11}\) and all odd in-block pairs through \(B_{10}\); the default extends
 these to \(2^{13}\) and \(B_{12}\).  Both modes enumerate every positive
 Syracuse word with \(E\le10\) and every odd arrival class through \(l=4\),
 and check the clause (e) supply ceiling on every word through \(E\le8\),
@@ -218,8 +228,9 @@ No recorded schedule count is adopted.
    (tier 1) at \((k,d)=(E,l)\), or
    [[theory/g0_cycles/L118_joint_local_blindness/_index|L118 part (A)]] (tier 0,
    author-recorded).  This is the one move that replaces a quoted,
-   author-recorded link in the CARRY/DEEP supply chain feeding L566 and L567
-   with an in-tree filed one.
+   author-recorded link in the CARRY/DEEP supply chain (the DEEP inventory
+   that L566's re-scoped template assumes; neither re-scoped L566 nor L567
+   consumes this card) with an in-tree filed one.
 2. Audit clause (d) against the quoted convention for “scale,” preserving the
    \(2^{E+1}\) exact-word fence.
 3. Re-run both evidence modes before any consumer spends the congruence-class

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:30:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:33:14Z
 ---
 
 # theory/wall/wallb/d2_d3/L200_beyond_horizon/_proof
@@ -54,15 +54,17 @@ unpinned letter.
 Take B = 30, r = 2^30 + 12345, and the three members x_i = r + i 2^30
 for i in {1, 3, 5} — one residue class mod 2^30, windows
 k0 = floor(2 log2 x_i) in [62, 65], all far beyond B. Their window
-words agree at positions 0..29 (the pinned letters) and, by
-coincidence of these particular lifts, also at position 30; they
-first diverge at position 31 (0-indexed). The recorded pinned count
-30 is the guaranteed budget B, not the measured shared prefix; the
-theory needs only divergence at some position >= 30, and the
-measured 31 is the committed value. (An earlier prose form said
-"diverge at step 30"; the artifact's own field read 31, and 31 is
-correct — a record defect, repaired, with no bearing on
-the argument.)
+words agree at positions 0..29 (the pinned letters) and also at
+position 30, which is forced rather than coincidental: x_i =
+12345 + (1 + i) 2^30 with 1 + i even, so the three members lie in
+one class mod 2^31, while mod 2^32 the member i = 3 splits from
+i = 1 and i = 5; they first diverge at position 31 (0-indexed).
+The recorded pinned count 30 is the guaranteed budget B, not the
+measured shared prefix; the theory needs only divergence at some
+position >= 30, and the measured 31 is the committed value. (An
+earlier prose form said "diverge at step 30"; the artifact's own
+field read 31, and 31 is correct — a record defect, repaired, with
+no bearing on the argument.)
 
 ## Scoped vacuity for guaranteed-population classes
 

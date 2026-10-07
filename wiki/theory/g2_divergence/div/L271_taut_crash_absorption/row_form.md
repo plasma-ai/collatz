@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-07-23T22:30:00Z
+updated: 2026-10-07T19:37:53Z
 ---
 
 # theory/g2_divergence/div/L271_taut_crash_absorption/row_form
@@ -47,9 +47,10 @@ stratum, s = floor(log2((3n + 1)/(V 2^D))).
 - **R6** the wedge deficit rows: 4e <= 7p - 1 on non-descending
   spans, at c = +1 from
   [[theory/spine_potential/L142_syracuse_wedge_price/_index|L142]] (ii)
-  directly, and at c = -1 from Lemma T below (which is what makes R6
-  legal at both signs -- the twin gate demands every row hold at
-  c = -1 on the (5, 7) cycle).
+  directly (its off-base hypothesis holds on every span of a
+  basin-avoiding orbit, which never visits 1), and at c = -1 from
+  Lemma T below (which is what makes R6 legal at both signs -- the
+  twin gate demands every row hold at c = -1 on the (5, 7) cycle).
 - **R7** anti-collision stratum counts for all-distinct windows.
 
 ## Lemma T (wedge transport to 3x - 1)

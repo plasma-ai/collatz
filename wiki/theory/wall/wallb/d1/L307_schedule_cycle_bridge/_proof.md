@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:10:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:30:10Z
 ---
 
 # theory/wall/wallb/d1/L307_schedule_cycle_bridge/_proof
@@ -32,7 +32,9 @@ mod 2^b, and every b-letter word is realized by exactly one class
 period-window constants (k, c, b) has realizer x* = c/(2^b - 3^k),
 then any x agreeing with it for l letters satisfies x == x* mod 2^l
 when the denominator is a unit, and in general
-2^l <= |den| * x + c-scale (L261's Theorem B(ii)).
+2^l <= |den| * x + c-scale (L260's T3 at every length l for a
+supercritical word, by T1's word-residue bijection; L261's Theorem
+B(ii) states the full-period case l = pR).
 
 ## BR0: the cylinder floor on the tight ladder
 
@@ -178,11 +180,12 @@ either sign eventually realizes a depth->=3 core. The M = 3
 instance: x_3 = 2(27 - 8)/(16 - 27) = -38/11, and under the
 transport the denominator-11 rational 3n-1 4-cycle {19/11, 23/11,
 29/11, 38/11} (machine-verified on Q). Prefix pricing at M = 3, by
-Theorem B(ii) at denominator 11: following any rotation of (1110)
+L260's T3 at denominator 11: following any rotation of (1110)
 for l letters costs 2^l <= 11x + c with c the rotation's window
 constant, c in {19, 23, 29, 38} by phase -- so phase-uniformly
-2^l <= 11x + 38. This is the steer datum consumed by the M = 3 ramp
-pair (L299/L300); BR-M itself prices only the infinite cores.
+2^l <= 11x + 38. This is the steer datum for the M = 3 ramp pair
+(L299/L300), whose extremal ramp word cruises on the same (1110) core;
+neither page cites it. BR-M itself prices only the infinite cores.
 
 ## BR-C: the criticality census and the CF corner
 

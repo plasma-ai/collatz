@@ -112,7 +112,7 @@ status: proved
 tier: 0
 depends_on: [L265, L266, L291]
 created: 2026-07-24T02:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:33:14Z
 ---
 
 # theory/wall/wallb/d1/L292_three_roads
@@ -159,7 +159,7 @@ routes but does not answer (the door).
 **Conventions.** T is the 2-branch map, q = 3 committed domain (the
 shared tools package fixes the definitions); step counts are T-steps.
 Divergence means unbounded (consumed in T-orbit form; proved for the
-charter map C as L29(1) with kernel-closed transport). The anchor
+charter map C as L29(i) with kernel-closed transport). The anchor
 machinery — D3's attained max with certified stopping, the pd
 predicate, the strengthened min-Phi attainment (M3) — is L304's
 terrain, consumed as stated; pd-recurrence (OL0) and the per-step
@@ -192,8 +192,9 @@ construction-lane exploration clauses this row confronts are
 consumed as data through the deep-schedule table replayed by this
 cluster's own evaluator stack; the funded gaps of that engineered
 schedule (9..37) sit an order of magnitude inside DL2c's coarse
-floor (P_C = 93 at C = 40, alpha = 53/100, S = 1) — the floor's
-coarseness is the price of universality, not an error term.
+floor (P_C = 93 at C = 40, alpha = 53/100, S = 1, with B = 63 the
+stretch's realized dip bound) — the floor's coarseness is the price
+of universality, not an error term.
 Calibration convention, pinned: the depth-horn d-floor list
 (16, 0, 15, 39, 47, 55, 62, 70) along eng(t, 1), t = 8..64 step 8,
 selects the dip segment endpoint as the FIRST pd time k >= t with
@@ -216,8 +217,10 @@ exercised by this claim folder's evidence in exact integer
 arithmetic, and the whole trichotomy chain — the split's exactness,
 the per-anchor rescoping, both D-refinements, and the repaired
 pigeonhole — was independently re-derived at verification with no
-gap found. Two statement subtleties are instructive mathematics, not
-history: (1) TR-c's pigeonhole must be run at an INTEGER level — TR
+gap found; no record of that verification is retained in this tree,
+so it warrants no tier and the card stays at tier 0
+(author-recorded). Two statement subtleties are instructive
+mathematics, not history: (1) TR-c's pigeonhole must be run at an INTEGER level — TR
 quantifies D over Z_{>=1} while max(2 M0, 30 V0) can be a proper
 fraction (at M0 = 1/3, V0 = 1/45 it is 2/3, where TR simply does not
 apply), so the corollary sets D0 := floor(max(2 M0, 30 V0)) + 1,
@@ -236,10 +239,11 @@ machine-leg fences. The machine record this row historically
 summarized carried a stale executed-check count in its display; a
 recorded recount fixed it at 15 strict-PASS legs, exit 0 —
 the corrected count is primary, and no verdict was scoped by the
-display. The dependency set above is rebuilt from the verification
-record's itemized upstream reads (the frozen compressed line carried
+display; the evidence re-homed into this folder runs 16 checks.
+The dependency set above is rebuilt from the verification record's
+itemized upstream reads (the frozen compressed line carried
 an unresolved placeholder; the in-cluster edges are L265, L266,
-L291, with L304, L241, L29(1), L305 cited bare and the amortization
+L291, with L304, L241, L29(i), L305 cited bare and the amortization
 interface shell, which has no claim of its own, see the conventions
 above — L304's verification-time mitigation provenance is recorded on
 L265 — and the construction-lane exploration clauses consumed as
@@ -255,11 +259,12 @@ integral orbit sustain at unbounded scale.
   and the three-roads corollary TR-c with the (1, 1/2, 1/30)
   constant system, every leg machine-checked in exact integer
   arithmetic (quick ~0.5 s, full ~1 s, exit 0).
-- [x] Tier 0 with the channel disclosed: the whole trichotomy chain
-  was independently re-derived at verification with no gap, the
-  first draft's integer-pigeonhole gap and the backwards draft
-  fence both repaired on the statement, and the check-count recount
-  (15 strict-PASS legs) recorded as primary.
+- [x] Tier 0 (author-recorded): the whole trichotomy chain was
+  independently re-derived at verification with no gap, with no
+  verification record retained in this tree; the first draft's
+  integer-pigeonhole gap and the backwards draft fence are both
+  repaired on the statement, and the re-homed evidence runs 16
+  checks.
 - [x] The construction-side tower realizes all three roads at
   finite scale, so no finite-scale obstruction exists.
 - [ ] The realizability gap —

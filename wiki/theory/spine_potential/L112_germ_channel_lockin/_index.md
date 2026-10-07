@@ -72,7 +72,7 @@ status: proved
 tier: 0
 depends_on: [L92, L93]
 created: 2026-07-23T12:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:34:53Z
 ---
 
 # theory/spine_potential/L112_germ_channel_lockin
@@ -188,8 +188,8 @@ LP hook]].
 - [x] Proved: lock-in with the exact consumed ledger, the
   height-cap/tie dichotomy, boundary sharpness at every target depth,
   and the episode budget with the prefix-only cap.
-- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject's
+  paths and date, an independent fresh-context reviewer's report with
   its restatement, attacks and verdict, and a grade by a grader distinct
   from author and reviewer; the review this card describes (760
   engineered entries, 3708 in-lock points, an independently written V1

@@ -34,7 +34,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:34:53Z
 ---
 
 # theory/models_computation/L114_carry_language_nonregular
@@ -130,7 +130,7 @@ verification material is a reviewer harness — the verifier's survival-interval
 calculus `carry.py` and `l114_sweep.py`, kept verbatim, with the committer's
 gate wrapper `run.py` and a provenance note — under
 [[theory/models_computation/L114_carry_language_nonregular/evidence/verify/_index|evidence/verify/]]
-as a runnable leg without a report, grade or subject revision, so it confers no
+as a runnable leg without a report, grade or dated subject, so it confers no
 tier. This card describes the fresh-context verification pass whose calculus
 the leg preserves: the pass, its code frozen before any author surface was
 read, certified live Nerode-class floors far beyond the shipped horizon by that
@@ -144,10 +144,10 @@ object-by-object without a break, re-derived every _proof.md lemma, probed
 strict-versus-nonstrict acceptance (zero equality events among 789,882 live
 prefixes to length 18), checked the Terras bridge semantically (exhaustive
 k <= 8, all four rigs), and re-derived the class boundary from the statement
-text. No record of that pass (revision, scope, verdict, grade) is retained. A
-fresh-context refutation program against the proof — lemma-by-lemma
-re-derivation, an independent third implementation, and extension of the
-mechanism beyond the shipped horizon — is walled at the
+text. No record of that pass (subject paths and date, scope, verdict, grade)
+is retained. A fresh-context refutation program against the proof —
+lemma-by-lemma re-derivation, an independent third implementation, and
+extension of the mechanism beyond the shipped horizon — is walled at the
 [[research/models_computation/carry_language_nonregular_l114/doors/refute_nonregularity/_index|refute_nonregularity]]
 door (research narrative, not a verification record); the surviving open
 direction (beyond-regular exact tools for coverage at growing C) is the
@@ -167,10 +167,10 @@ door. No Lean declaration exists for this claim in this tree.
   [[research/models_computation/carry_language_nonregular_l114/doors/refute_nonregularity/_index|refute_nonregularity]]:
   every prong terminated in a re-derivation.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
-  independent fresh-context refutation review naming its subject revision,
-  paths and verdict, graded by a separate grader. The pass described in
-  Standing has none; the retained calculus and gate wrapper are a leg, not a
-  report.
+  independent fresh-context refutation review naming its subject's paths,
+  the review date and its verdict, graded by a separate grader. The pass
+  described in Standing has none; the retained calculus and gate wrapper are
+  a leg, not a report.
 - [ ] Beyond-regular exact tools for coverage laws at carry budgets growing with
   depth — a program, not a result:
   [[research/models_computation/carry_language_nonregular_l114/doors/nonregular_exact_tools/_index|nonregular_exact_tools]].

@@ -27,7 +27,7 @@ tier: 2
 lean: Collatz.L715.claim
 depends_on: []
 created: 2026-09-07T00:00:00Z
-updated: 2026-09-07T16:39:50Z
+updated: 2026-10-07T19:28:30Z
 ---
 
 # theory/g2_divergence/L715_explicit_positive_density_log_time
@@ -130,7 +130,7 @@ unchanged; the non-author clean gate of 2026-10-04 (above) checked the tree of
 by `scripts/claim_carry_forward.py` on 2026-10-05 from the bound revision to the
 tree of 2026-10-05: clause (b) holds on both legs.
 
-The paper's version 2.1 (September 6, 2026), now the file held on the source
+The paper's version 2.1 (September 6, 2026), the file held on the source
 card, was read against every statement this card and the fidelity record
 attribute to version 2, and
 [[theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/mazur_v2_1_comparison|the retained comparison]]

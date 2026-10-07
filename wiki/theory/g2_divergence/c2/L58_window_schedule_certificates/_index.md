@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: [L15, L16]
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:38:34Z
 ---
 
 # theory/g2_divergence/c2/L58_window_schedule_certificates
@@ -67,11 +67,14 @@ scratch with its gamma pinned digit-exact. Exact arithmetic;
 
 ## What the schema is
 
-[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|Krasikov
-and Lagarias (2003)]] certify #tree(x) >= x^0.84 at level 3^9 by difference
-inequalities on predecessor counts over residue classes mod 3^k, optimized by
-nonlinear programming, over variable-depth words with size windows. This claim
-formalizes that schema shape inside the certificate class of
+[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_6_1|Krasikov
+and Lagarias (2003), Theorem 6.1]] prove #tree(x) >= x^0.84 for all
+sufficiently large x from functional difference inequalities on predecessor
+counts over residue classes mod 3^k, through a computer-found feasible solution
+of their linear-program family at k = 11 (the search for the largest feasible
+parameter being a nonlinear programming problem; held preprint, printed pages 2
+and 16). This claim reads that schema as variable-depth words with size windows
+and formalizes it inside the certificate class of
 [[theory/g2_divergence/c2/L15_congruence_counting_class/_index|L15]] (the parent class
 whose axioms, adversary, and soundness frame this claim extends): the difference
 inequalities become Lemma A of _proof.md, the variable-depth window words become
@@ -138,11 +141,11 @@ flow pass plus exact integer comparisons per witness, gammas pinned digit-exact
 to the rows above), so every number in this table is in-tree re-certifiable.
 
 The trajectory 0.3668, 0.6154, 0.6317, 0.6560, 0.6720, 0.6887 at k = 2, 5, 6, 7,
-8, 9 is strictly increasing at these caps and reaches about 82 percent of the
-Krasikov-Lagarias 0.84 reference at k = 9, with only binary width-2 schedules
-and partial sweeps. The remaining gap is plausibly policy richness (Definition
-G1 allows per-class partial retirement; the recorded searches exercise only the
-binary per-cell family -- the
+8, 9 is strictly increasing at these caps and reaches at k = 9 about 82 percent
+of the Krasikov-Lagarias 0.84 reference (their k = 11 bound), with only binary
+width-2 schedules and partial sweeps. The remaining gap is plausibly policy
+richness (Definition G1 allows per-class partial retirement; the recorded
+searches exercise only the binary per-cell family -- the
 [[research/g2_divergence/c2/window_schedule_certificates_l58/doors/partial_retirement_policies/_index|partial_retirement_policies
 door]], the recorded policy extension) and sweep completion. No for-all-k
 statement is asserted anywhere in this claim: each row is a finite computation
@@ -250,8 +253,10 @@ A's membership inclusions.
   yet exercised.
 - Lemma A's PROOF consumes integer-level parity disjointness, which
   is not among the class axioms: this claim is a true-tree soundness
-  theorem proved directly, not an in-class derivation -- the same
-  soft spot L15 flags for its own soundness proof.
+  theorem proved directly, not an in-class derivation. L15's soundness
+  Step 2 likewise uses integer-level word distinctness (its Lemma 3),
+  although L15's proof page describes Steps 2-3 as derivations within
+  (i)-(vii).
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L58 as the counting lane's windowed ladder: the Krasikov-Lagarias
@@ -263,7 +268,11 @@ raise the falsifier barrier without escaping any level-k theorem]].
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md);
 the windowed-exponent table attaches as verified data per the row's history
 ruling, with per-row caps honesty above. The claim is recorded by its author
-(tier 0). This card describes a fresh-context refutation review -- the statement
+(tier 0). On 2026-10-07 the Krasikov-Lagarias attribution was corrected (the
+x^0.84 bound is their Theorem 6.1 at k = 11, not at level 3^9), and the
+honest-limits note no longer says that L15 flags the parity-disjointness
+reliance, which L15's pages do not do. This card describes a fresh-context
+refutation review -- the statement
 tracked clause-for-clause to the verbatim row of record, all nine table rows'
 constants, window tops, depth caps, completeness qualifiers and sign-provenance
 notes matched row-for-row, the statement refresh and the honest L16 dependency

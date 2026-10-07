@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:38:34Z
 ---
 
 # theory/g2_divergence/c2/L58_window_schedule_certificates/_proof
@@ -81,8 +81,9 @@ over the same 3 lifts as L15 Definition 3; the window and the retirement
 schedule are prover-side choices. The generalization is class-conservative. (b)
 Rational rho and c reduce to integral by clearing denominators (all constraints
 are homogeneous of degree 1), so integrality loses no generality. (c) Definition
-G1 allows per-class partial retirement (the faithful generality of
-[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|Krasikov-Lagarias
+G1 allows per-class partial retirement (the generality this claim reads in the
+difference-inequality iteration of
+[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|Krasikov-Lagarias
 2003]]); the searched engine family retires binarily per cell (rho(e,o) = F(e,o)
 or 0), a strict subfamily. (d) Only Bhi is consumed by the soundness proof
 below; the lower edge Blo is schema shape (it prunes the search space; width-2
@@ -177,14 +178,15 @@ class-axiom vocabulary of L15 (counting functions, split flows, the
 two size laws), but its PROOF consumes integer-level parity
 disjointness of the two parts, which is not among the class axioms
 (i)-(vii). This claim is therefore a true-tree soundness theorem
-proved directly, not an in-class derivation -- the same soft spot
-L15 flags for its own soundness proof. (Over any abstract element
-model of the class, the same proof reads its ingredients off the
-axioms instead: even/odd-part disjointness from the odd-step image
-being disjoint from the even-step image, injectivity from the two
-step maps' injectivity, and the partition identity from the odd
-step being defined exactly on available classes with child class
-among the 3 lifts. See the consumption audit, section 7.)
+proved directly, not an in-class derivation. (L15's soundness Step 2
+likewise uses integer-level word distinctness, its Lemma 3, although
+L15's proof describes Steps 2-3 as derivations within (i)-(vii).)
+(Over any abstract element model of the class, the same proof reads
+its ingredients off the axioms instead: even/odd-part disjointness
+from the odd-step image being disjoint from the even-step image,
+injectivity from the two step maps' injectivity, and the partition
+identity from the odd step being defined exactly on available classes
+with child class among the 3 lifts. See the consumption audit, section 7.)
 
 ## 4. Windowed size bookkeeping
 

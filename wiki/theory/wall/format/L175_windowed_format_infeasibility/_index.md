@@ -54,7 +54,7 @@ lean: Collatz.L175.claim
 depends_on:
   - L160
 created: 2026-07-23T23:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:28:35Z
 ---
 
 # theory/wall/format/L175_windowed_format_infeasibility
@@ -106,10 +106,11 @@ exchanged by the mod-27 negation a -> -a.
 operator T_q -- not about integer orbits, and inherits L160's calibration
 reading: nothing here claims a growth floor at exponent 0.61 for any object. The
 Krasikov-Lagarias comparison in consequence (iii) is arithmetic against the
-six-decimal constant as published
-([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
-analytic shelf's held Krasikov-Lagarias card supplies the published level-3
-constant]] — a comparison input, not a proof dependency); a tree-internal
+constant as printed, to seven decimal places, in the k = 3 row of their Table 2
+([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|the
+held Krasikov-Lagarias preprint's Table 2 page supplies the printed level-3
+gamma, a numerical lower bound that the paper takes for k <= 9 from earlier
+work]] — a comparison input, not a proof dependency); a tree-internal
 certified version of that separation would need a certified lower bound on the
 untruncated level-3 Perron value (the open identity lemma recorded as this
 claim's dormant door). The theorem is sign-blind by construction: negation
@@ -151,10 +152,11 @@ nonnegative u" is rendered as the positive-vector feasibility predicate
   exists in the Lean corpus and passes the axiom audit.
 - [ ] Tier 2 needs, beside the kernel proof `Collatz.L175.claim`, a
   retained record under `evidence/verify/` of an independent
-  whole-statement fidelity audit (subject revision, paths, verdict)
+  whole-statement fidelity audit (subject paths, date, verdict)
   graded by a separate grader, ruling on the `T3RFeasible` rendering of
   the nonnegative clause; tier 1 needs a report of an independent
-  fresh-context refutation review with the same identity and a grade.
+  fresh-context refutation review naming its subject the same way, and
+  a grade.
 - [x] Machine evidence green in quick and default modes; q-coverage is
   total (the potential argument covers q >= 21/20, the corner chain
   covers [100663/10^5, 21/20] with exact adjacency).

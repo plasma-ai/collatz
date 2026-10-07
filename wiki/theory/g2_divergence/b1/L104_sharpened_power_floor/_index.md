@@ -42,7 +42,7 @@ depends_on:
   - L81
   - L52
 created: 2026-07-23T20:55:00Z
-updated: 2026-09-18T05:17:27Z
+updated: 2026-10-07T19:28:42Z
 ---
 
 # theory/g2_divergence/b1/L104_sharpened_power_floor
@@ -179,7 +179,7 @@ the door:
 
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
   of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader, with the
+  paths, date and verdict, graded by a separate grader, with the
   dependencies L9, L81 and L52 reading tier at least 1 at filing (L9
   reads tier 1 in the live ledger; L81 and L52 read tier 0). The review
   described in Standing has none; the retained harness is a leg, not a

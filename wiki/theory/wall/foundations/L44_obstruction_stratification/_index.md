@@ -103,7 +103,7 @@ status: proved
 tier: 0
 depends_on: [L30, L31, L45]
 created: 2026-07-23T21:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:28:35Z
 ---
 
 # theory/wall/foundations/L44_obstruction_stratification
@@ -226,8 +226,8 @@ period — rational cycles are permanently non-integer. The layering with
 from both ends: this proof consumes L45 only at the (v)(D) tightness target (the
 constant re-derived on-page), the negation-conjugacy definition, and the (v,t)
 dictionary, while L45's proof consumes this claim nowhere. No record of that
-review (revision, scope, verdict, grade) is retained under `evidence/verify/`,
-so it confers no tier.
+review (subject paths, date, scope, verdict, grade) is retained under
+`evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
@@ -237,7 +237,7 @@ so it confers no tier.
   two-regime theorem with exact envelopes and alphabet boxes.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
   of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The review
+  paths, date and verdict, graded by a separate grader. The review
   described in Standing has none.
 - [x] Machine evidence green in quick and full modes.
 - [ ]

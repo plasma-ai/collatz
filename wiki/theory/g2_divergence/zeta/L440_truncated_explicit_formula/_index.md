@@ -3,9 +3,9 @@ name: theory/g2_divergence/zeta/L440_truncated_explicit_formula
 desc: |
   L440 (truncated explicit formula): per y, the depth-A word side
   is a blind geometric main term plus ONE defect monomial; window
-  counts are 2^{A+L-j} in the blind range; deep range j >= j*(A, L)
-  survivors are exactly the realized cycle elements of period
-  dividing A (counts = census values under A <= L, 2^L >= 136). The
+  counts are 2^{A+L-j} in the blind range; under A <= L, deep range
+  j >= j*(A, L) survivors are exactly the realized cycle elements of
+  period dividing A (counts = census values when also 2^L >= 136). The
   only sign-consuming term is the atom positivity bit; the +1 deep
   reading is equivalent to the cycle half of Collatz. Middle range:
   measured only. Proved; map: shortcut T_d on Z_2.
@@ -50,7 +50,7 @@ depends_on:
   - L438
   - L268
 created: 2026-07-23T23:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:26:40Z
 ---
 
 # theory/g2_divergence/zeta/L440_truncated_explicit_formula
@@ -91,10 +91,13 @@ cycle half of Collatz, not progress toward it.
 **Dependencies.** The halo law and fixed-point itinerary powering
 (b) and (c) are proved in
 [[theory/g2_divergence/zeta/L438_blind_main_term/_index|L438]]'s _proof.md
-(depends_on); the atom values quoted in (c) are the census pins of
+(depends_on); the atom values quoted in (c) are the census pins
+recorded on the page of
 [[theory/g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]]
-(depends_on: certified to Syracuse depth r <= 26, which covers
-shortcut periods A <= 26 since a period-A cycle has r <= E = A).
+(depends_on: machine-certified data that L268 records beside its
+claim, not part of its statement; certified to Syracuse depth
+r <= 26, which covers shortcut periods A <= 26 since a period-A
+cycle has r <= E = A).
 The within-stratum separation of the branch constants feeding the
 same lane is
 [[theory/g2_divergence/zeta/L439_stratum_anticollision_conductor/_index|L439]]
@@ -156,8 +159,7 @@ self-contained.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L440 as the truncated explicit formula of its zeta lane: the window
-identity assembling the blind main term, the anticollision moduli, and
-the census pins]].
+identity assembling the blind main term and the census pins]].
 
 **Standing.** Proved for all parameters under the stated hypotheses by the
 self-contained argument in [_proof.md](_proof.md) (atom lists census-certified

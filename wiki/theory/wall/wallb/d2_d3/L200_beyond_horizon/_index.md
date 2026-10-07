@@ -42,7 +42,8 @@ statement: |
   made against symbolic responses along sporadic families. VERDICT:
   parked as VACUOUS-FOR-GUARANTEED-POPULATION-CLASS-VERIFICATION, not
   killed — the honest live schedule at the door was the horizon
-  c = 1 (the L301/L247 story). INHERITANCE: any registration of
+  c = 1 (the L247/L558/L559 story; L301, the original horizon row,
+  is refuted). INHERITANCE: any registration of
   intermediate growth (e.g. k(x) = floor(log2 x) + h(x) with h
   unbounded, sub-linear in log2 x) must locate itself against the
   same budget law; any schedule with k(x) - log2 x -> +infinity
@@ -55,7 +56,7 @@ status: proved
 tier: 0
 depends_on: [L199, L195]
 created: 2026-07-24T03:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:33:14Z
 ---
 
 # theory/wall/wallb/d2_d3/L200_beyond_horizon
@@ -86,8 +87,9 @@ bar's guaranteed-population class-family machinery loses contact
 with the schedule. The verdict is deliberately not a kill: nothing
 is refuted at c > 1, and neither sporadic singleton classes nor
 symbolic responses along sporadic families are excluded. The door's
-live fight was at the horizon c = 1 (the L301/L247 story), with this
-row recording the exact excess-step budget fence.
+live fight was at the horizon c = 1 (the L247/L558/L559 story; L301,
+the original horizon row, is refuted), with this row recording the
+exact excess-step budget fence.
 
 **Conventions.** Window data and reads as on
 [[theory/wall/wallb/d2_d3/L195_instrument_crosscheck/_index|L195]]; parity
@@ -95,8 +97,11 @@ words and the window bijection as on
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index|L199]]. Word
 positions are 0-indexed. In the exhibit, the recorded pinned count
 (30) is the class's GUARANTEED budget B; the measured shared prefix
-may exceed it by coincidence — here it does, by exactly one step —
-and only divergence at some position >= B carries content.
+may exceed it — here it does, by exactly one step, because the three
+members r + i 2^30 = 12345 + (1 + i) 2^30 (1 + i even) also share one
+class mod 2^31, so their agreement at position 30 is forced, not
+coincidental — and only divergence at some position >= B carries
+content.
 
 **Scope.** Parked, not killed, and the inventory qualifier is
 load-bearing. The row asserts failure only for class families with
@@ -123,8 +128,13 @@ random-class probe mod 2^40 (quick = full, < 1 s). These computations
 support the budget law and exhibit; the scoped consequence follows
 from the guaranteed-population bound B <= s, not from a finite
 nonexistence search. Tier 0 as filed: authored here; independent
-verification of this narrowed whole statement belongs to the area
-manager. The statement text was reworded to remove predecessor
+verification of the narrowed whole statement is pending. On
+2026-10-07 the statement's horizon gloss was corrected to name L301
+as refuted with L247/L558/L559 as the live horizon rows; its exhibit
+gloss calling the agreement at position 30 coincidental is left for
+adjudication, since the three members share one class mod 2^31 and
+that agreement is forced (corrected in the conventions and proof).
+The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is
 unchanged (see the verification record below).
 
@@ -151,7 +161,7 @@ unchanged (see the verification record below).
 1. Await an intermediate-growth registration; its first duty is to
    locate its excess steps against the budget law.
 2. Re-run a fresh-context whole-statement verification against the
-   narrowed scope and let the area manager grade the result.
+   narrowed scope and have the result graded.
 
 ## Verification record (grade of record)
 
@@ -159,14 +169,14 @@ The independent verification pass on this row returned
 **refuted-as-stated against its pinned statement**: the exact
 bit-budget premise and the committed exhibit SURVIVE; the pinned
 version's two vacuity consequences omitted the sporadic singleton
-inventory. The repair the verdict orders is already implemented by
-the statement as it now stands (the repair pass on the wall pages,
+inventory. The repair the verdict orders is implemented by the
+statement as repaired (the repair pass on the wall pages,
 prior to the grade): sporadic singleton classes and symbolic responses along
 sporadic families are excluded from neither vacuity consequence,
 in-statement. Status stays proved, tier stays 0; the row is ready for
 regrade against the current statement. After that pass the statement
 was reworded once more, to remove a bare predecessor claim identifier
-(the consequence clause now names the class-family kind by L167's
+(the consequence clause names the class-family kind by L167's
 recession reduction, P7 of its proof); the text before that rewording,
 as this path stood on 2026-09-17, is not retained, and the reworded
 statement is mathematically identical to it --

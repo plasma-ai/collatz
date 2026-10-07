@@ -12,7 +12,7 @@ tags: []
 sources:
   - "Baccelli, Cohen, Olsder, Quadrat, Synchronization and Linearity, ch. 3 (max-plus cyclicity theorem)"
 created: 2026-07-23T17:05:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:27:41Z
 ---
 
 # theory/models_computation/L41_trajectory_forcing_kill/_proof
@@ -96,8 +96,14 @@ connected components (SCCs); the condensation is a DAG.
 
 (1) *Within one SCC C with at least one edge*: the max-plus
 cyclicity theorem for irreducible matrices (Synchronization and
-Linearity, ch. 3) gives gamma_C >= 1, L_C, and lambda_C = the
-maximum cycle mean of C, with, for all x, y in C and l >= L_C,
+Linearity, ch. 3: Theorem 3.23 for lambda_C, Theorem 3.109 when the
+critical graph has cyclicity 1, Theorem 3.112 for exact periodicity
+only when G(A_C) and G(A_C^rho) are connected, which fails for a
+component of cyclicity > 1 such as the witness's {1, 2}; the general
+irreducible statement is Heidergott-Olsder-van der Woude 2006,
+Theorem 3.9, not held -- see the index's How to verify) gives
+gamma_C >= 1, L_C, and lambda_C = the maximum cycle mean of C,
+with, for all x, y in C and l >= L_C,
 (A_C^(ox l))_(xy) = lambda_C * l + phi^C_(xy)(l mod gamma_C), where
 phi^C_(xy): Z/gamma_C -> Q u {-oo} is -oo exactly on the residues
 with no length-l walk x -> y (such parity-type gaps are periodic).

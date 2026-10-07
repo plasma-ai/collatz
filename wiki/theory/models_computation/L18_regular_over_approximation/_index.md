@@ -42,7 +42,7 @@ lean: Collatz.L18.claim
 depends_on:
   - L17
 created: 2026-07-23T16:41:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:26:17Z
 ---
 
 # theory/models_computation/L18_regular_over_approximation
@@ -84,7 +84,7 @@ superset, and the (gamma) parameter table is the concrete system
 their constraint harnesses are built on.
 
 **Row partition note.** The (gamma) table above lists five stepping
-rows and two halted rows. Downstream macro-step certificate families
+rows and three halted rows. Downstream macro-step certificate families
 partition the same transition relation into seven labels by
 splitting the two re-entry-capable rows (the S2 row and the S3 row
 with j >= 1) at their exit cases -- the step relation is identical;
@@ -171,7 +171,7 @@ the seg-sum 30 along the T-orbit of 6).
   argument on [_proof.md](_proof.md) (five-case closure analysis,
   reachability induction, exact phase analysis of (delta)).
 - [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
+  paths and date, an independent fresh-context reviewer's report with
   its restatement, attacks and verdict, and a grade by a grader distinct
   from author and reviewer; the review this card describes left none.
   Tier 2 would further need an independent whole-statement fidelity audit

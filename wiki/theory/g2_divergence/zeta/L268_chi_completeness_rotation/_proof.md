@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:27:41Z
 ---
 
 # theory/g2_divergence/zeta/L268_chi_completeness_rotation/_proof
@@ -25,7 +25,7 @@ A_i = a_1 + ... + a_i, and
 
 Both are odd: d(W) is even-minus-odd; the i = 0 term of R(W) is
 3^{r-1} 2^0, the unique odd term. Note d and R depend on W only
-through (r, E) for d, and through the full word for W; rotation
+through (r, E) for d, and through the full word for R; rotation
 preserves (r, E), so d(sigma W) = d(W). *W is realized* (for c) if
 some positive odd integer x has T_c-trajectory with exactly the
 valuations a_1, ..., a_r (that is, v2(3 T_c^{i-1}(x) + c) = a_i for

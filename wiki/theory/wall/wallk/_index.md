@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:42:34Z
 ---
 
 # theory/wall/wallk
@@ -154,7 +154,7 @@ follower class; the slack/end-deficiency identity with error
 window [0, log2(1+tau)+1] on prefix-subcritical words; the
 end-class injection and its excess-pattern repair; LD/LD-X tails
 at general c_0; the departure kernel (4/7,1/7,1/7,1/7),
-irreducibly conditional on 2-adic uniformity; a rational Gibbs
+conditional on 2-adic uniformity of the entry; a rational Gibbs
 certificate for theta* <= 0.3592. SBC is a lead, not asserted.
 Proved, tier 0; map: M_{3,c}, both signs, Syracuse block form.
 

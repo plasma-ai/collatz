@@ -28,7 +28,9 @@ statement: |
   residuals: (I) the corridor middle band and (II) the far band.
   CONSUMER RIDER: this is the weld consumed by L393(d), so if this
   weld falls then L393(d) falls; its two-band output is also the
-  decomposition financed by L565. FENCES: “D1--D5”, the interior-dip
+  decomposition L565 was filed to finance (L565 is refuted as
+  stated and re-scoped in place to a conditional schema that
+  consumes no band filing). FENCES: “D1--D5”, the interior-dip
   threshold, the occupancy and dip-count formulas, g*, and G_eps
   denote the weld's objects exactly as quoted by the door page that
   records it; that door does not expand their internal formulas, and
@@ -45,7 +47,7 @@ depends_on:
   - L341
   - L343
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:36:44Z
 ---
 
 # theory/g2_divergence/div/L535_chain_pin_weld
@@ -63,9 +65,11 @@ showing that the pin's exponent +1 cannot simply be deleted.
 [[theory/g2_divergence/L393_exact_factorization/_index|L393]] expressly rides:
 if the weld falls, (d) falls, while L393(a)--(c) stand independently.
 Its conclusion is the two-band decomposition whose corridor and far
-legs are financed by
-[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]]. The filed
-dependency cone is the run ledger
+legs [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]]
+was filed to finance; L565 is refuted as stated and re-scoped in place
+to a conditional cashing schema whose hypotheses name what a financed
+instantiation must prove, and it consumes none of the band filings. The
+filed dependency cone is the run ledger
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]], the
 window census [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]],
 and the dwell cap
@@ -90,7 +94,10 @@ expanded formulas; those descriptions are carried without invention.
 The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no
-independent verification.
+independent verification. On 2026-10-07 the statement's consumer rider
+was corrected: it had called the two-band output the decomposition
+"financed by L565", but L565 is refuted as stated and re-scoped to a
+conditional schema that finances neither band.
 
 **How to verify.** Read the statement clause by clause against
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band/_index|the door page that records the weld]],

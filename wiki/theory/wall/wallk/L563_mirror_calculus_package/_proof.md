@@ -5,14 +5,14 @@ desc: |
   integrality, no even intermediate); the shifted SI identity, its
   telescope and tight Q_w bound; the end-class unit and forced
   backward reconstruction with excess-pattern repair; the LD tail
-  from the injection; the departure kernel with its irreducibility;
+  from the injection; the departure kernel with its mod-32 failures;
   the Gibbs weak-duality lemma with rational certificate; and the
   general-c_0 tails from letterwise carry bounds, with the
   wider-alphabet failure of the binary-strength form.
 tags: []
 sources: []
 created: 2026-07-27T12:31:08Z
-updated: 2026-07-27T12:31:08Z
+updated: 2026-10-07T19:29:11Z
 ---
 
 # theory/wall/wallk/L563_mirror_calculus_package/_proof
@@ -102,7 +102,8 @@ Reducing `2^A x_end = 3^tau x + c_w` modulo `3^tau` gives
 `x_end == c_w 2^(-A) = gamma_w`. Only the `i = tau` summand of `c_w` survives
 modulo 3, so `c_w == c 2^(A_{tau-1})` is nonzero and `gamma_w` is a unit.
 
-By (S) applied to the last letter, `c_w = 3 c_{w''} + 2^(A_{tau-1})`, so
+At `c = +1` (the scope of the peel), (S) applied to the last letter gives
+`c_w = 3 c_{w''} + 2^(A_{tau-1})`, so
 `2^(a_tau) gamma_w == 3 gamma_{w''} + 1 (mod 3^tau)`; integrality forces
 `2^(a_tau) gamma_w == 1 (mod 3)`, and `2 == -1 (mod 3)` turns this into a parity
 condition on `a_tau`. On `{1,2}` that determines `a_tau`, and iterating peels
@@ -127,7 +128,7 @@ By (c), `w -> x_end` is injective at fixed `tau` (as `x_end` determines
 `gamma_w`), so the count of such `w` is at most the count of positive **odd**
 integers below that bound, namely `1 + 2 (1 + tau) 3^tau 2^(-T)`.
 
-## (e) The departure kernel, and why the hypothesis cannot be weakened
+## (e) The departure kernel, and two refinements where it fails
 
 `v_2(x+1) = 2` is `x == 3 (mod 8)`, so `x + 5 = 8u` and `e = 3 + v_2(u)`. With
 `u` 2-adically uniform, `P(k >= j) = P(v_2(u) >= 3j - 2) = 4 * 2^(-3j)`. At
@@ -138,12 +139,15 @@ further uniform digit splits evenly between `X` and `x`. (The case
 `q == 0 (mod 8)` cannot occur, since `e <= 3k+3`.) Normalizing `4:1:1:1` gives
 `(4/7, 1/7, 1/7, 1/7)`.
 
-**Irreducibility.** `x == 11 (mod 32)` forces `x + 5 == 16 (mod 32)`, hence
-`v_2(x+5) = 4` exactly, hence `e = 4`, `k = 1` and `q = (x+5)/16` odd — class
-`L`, with probability 1. So no conditional class law with `P(L) = 4/7` can hold
-on a stratum refining `x == 3 (mod 8)`; likewise `x == 27 (mod 32)` yields no
-`L` at all at `k = 1`. The uniformity hypothesis is therefore load-bearing at
-full 2-adic depth and cannot be localized.
+**Refinement failures.** `x == 11 (mod 32)` forces `x + 5 == 16 (mod 32)`,
+hence `v_2(x+5) = 4` exactly, hence `e = 4`, `k = 1` and `q = (x+5)/16` odd —
+class `L`, with probability 1. Likewise `x == 27 (mod 32)` forces `e >= 5`, so
+at `k = 1` only `e = 5, 6` occur, in ratio `2 : 1`, and the class law is
+`(0, 1/3, 1/3, 1/3)`. So the kernel fails on these two refinements of
+`x == 3 (mod 8)`, and the uniformity hypothesis is load-bearing there. No
+stronger irreducibility is claimed: some proper 2-adic refinements preserve the
+kernel (refining by the normalized odd part mod 8 halves every `(k, class)`
+cylinder).
 
 ## (f) Weak duality and the Gibbs certificate
 

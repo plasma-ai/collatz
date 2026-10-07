@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:26Z
-updated: 2026-07-24T02:20:26Z
+updated: 2026-10-07T19:34:02Z
 ---
 
 # Proof of L204 (exclusion ledger + density-0 robustness)
@@ -82,6 +82,15 @@ computation its depth-t slice is one residue class mod 2^(t+2)
 residue-class tail as the union -- so every clause below (survival off
 no-AP-tail sets, equality of the three density notions) covers the
 compound certificate verbatim.
+
+These compound figures are the parameter z's, not the members': the
+member set {2z : ...} is one class mod 2^(t+3) per depth (density
+2^-(t+3)) and its union over t >= t_min has density 2^-(t_min+2).
+The card's Standing records the refutation of the displayed figures;
+the corrected member price is proved in clause (ii) of
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]].
+The one-class-per-depth AP structure the clauses below use is
+unaffected. (Note added 2026-10-07.)
 
 ## (ii) The robustness theorem
 
@@ -175,7 +184,7 @@ are class densities, the theorem's hypothesis class ("contains no
 AP-tail") is AP-defined. The twin conjugation x -> -x carries the
 (3, +1) orbit structure to (3, -1) and carries nu2(x + 1)-layers to
 nu2(x - 1)-layers with identical densities (the all-ones anchor class
-mod 2^s is x == -(q - 2)^(-1) mod 2^s, which at q = 3 reads -1 for
+mod 2^s is x == -c (q - 2)^(-1) mod 2^s, which at q = 3 reads -1 for
 c = +1 and +1 for the twin). Every clause of this row holds verbatim
 at (3, -1) with the same numbers. Sign content: NONE in word-defined
 budgets -- the disclosure that routes sign-consuming successors away

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T13:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:36:07Z
 ---
 
 # theory/spine_potential/L28_excursion_obstruction_105/_proof
@@ -32,7 +32,7 @@ next block valuation can exceed 1.
 
 ## Theorem
 
-Every odd n = 105 (mod 128) satisfies:
+Every positive odd n = 105 (mod 128) satisfies:
 
 - (a) its determined block window (B1) at depth 7 has valuations
   (2, 1, 1, 1), with affine form (B2) Syr^4(n) = (81 n + 103)/32;

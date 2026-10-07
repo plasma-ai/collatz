@@ -64,7 +64,7 @@ depends_on:
   - L433
   - L32
 created: 2026-07-23T22:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:32:51Z
 ---
 
 # theory/g2_divergence/b2/L434_tao_consumption_map
@@ -183,7 +183,7 @@ report, grade or verification record of an independent review of
 this claim is retained in this repository, so no tier is warranted;
 the consumed premise L433 is author-recorded as well, and L32 reads
 tier 1 on the refutation review filed under its `evidence/verify/`.
-Described scrutiny, none of it with a retained record (revision,
+Described scrutiny, none of it with a retained record (paths, date,
 scope, verdict, grade): an independent fresh-context refutation
 review confirmed T1-T4 faithful to the record row for row with the
 prior audit repairs baked in (the corrected T3 direction labels, the
@@ -208,7 +208,7 @@ identity harness, retained verbatim under
 [[theory/g2_divergence/b2/L434_tao_consumption_map/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg without a report or grade; it confers no tier. The
 review's two precision findings are folded in: the exact 29/63 value
-is now pinned in the evidence beside the truncated table, and the
+is pinned in the evidence beside the truncated table, and the
 harness stands as second-route evidence.
 
 ## Roadmap
@@ -218,7 +218,7 @@ standing prose. The record still owed, then the two named gaps, each
 a door:
 
 - [ ] Tier 1: needs a record filed under `evidence/verify/` -- the
-  subject revision and paths, an independent fresh-context reviewer's
+  subject paths and date, an independent fresh-context reviewer's
   report with its restatement, attacks and verdict, and a grade by a
   grader distinct from author and reviewer; the review this card
   recounts as history left only its harness there, a leg, not a

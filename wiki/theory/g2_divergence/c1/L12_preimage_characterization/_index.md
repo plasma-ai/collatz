@@ -25,7 +25,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-18T11:30:00Z
+updated: 2026-10-07T19:33:41Z
 ---
 
 # theory/g2_divergence/c1/L12_preimage_characterization
@@ -160,7 +160,7 @@ the Remark points forward to later bookkeeping.
   biconditional, and the residue facts as companions); the `lean:`
   field stays empty until it lands.
 - [x] Tier 1: filed at `evidence/verify/refutation_review/` --
-  the subject revision and paths, the fresh-context reviewer's report
+  the subject date and paths, the fresh-context reviewer's report
   with its restatement, attacks and verdict refutation-failed, the
   reviewer's legs and six planted controls, the grader's check and
   recorded leg output, and the grade PASS by a grader distinct from

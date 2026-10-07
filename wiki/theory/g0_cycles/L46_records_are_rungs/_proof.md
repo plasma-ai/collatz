@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:30:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:29:11Z
 ---
 
 # theory/g0_cycles/L46_records_are_rungs/_proof
@@ -59,8 +59,12 @@ r' = q_{j+2}.
 **Floor hypothesis H(V).** Every positive integer <= V converges to 1
 under the shortcut map T; hence any nontrivial positive integer
 T-cycle has minimal element x_min > V. Instantiated at V = 2^68 and
-V = 2^71 (both published Barina machine verifications,
-converges-to-1 semantics).
+V = 2^71, both attributed to Barina's published machine verifications
+and consumed as named hypotheses: the 2020 report covers starts
+strictly below 2^68 with descent below the start as its stopping
+test, so the endpoint and the convention identification of H(2^68)
+are not supplied by that source (see the claim page, "How the
+conditional enters").
 
 **Dead test (cited from L6).** A nontrivial positive integer T-cycle
 with k odd steps and n total steps satisfies

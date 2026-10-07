@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:05:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:28:42Z
 ---
 
 # theory/g2_divergence/c1/L152_straggler_nonemptiness/_proof
@@ -235,8 +235,10 @@ different-x witness shape is forced by the mechanism proved here.
    least of order 1/(10 3^b) since distinct rationals p/q and p'/q'
    differ by at least 1/(q q'), and at most of order the
    equidistribution gap), so the window-width condition
-   5 2^K (width) > 6 forces K to scale linearly in b. The evidence
-   chooses the least admissible K >= 120 per depth.
+   5 2^K (width) > 6 forces K to grow without bound in b, while the
+   lower bound shows that K > b log2 3 + log2 12 (linear in b)
+   always suffices. The evidence chooses the least admissible
+   K >= 120 per depth.
 3. **Sign mirror (transcription only; nothing run).** In the -1
    system the children are v = (2^m u + 1)/3, the additive term of
    every pullback cut enters with the opposite sign, and each

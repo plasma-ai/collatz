@@ -75,7 +75,7 @@ depends_on:
   - L328
   - L343
 created: 2026-07-24T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:36:44Z
 ---
 
 # theory/g2_divergence/div/L413_twin_dwell_cap
@@ -127,8 +127,9 @@ own. There is no known import-free proof of the chain avoidance for
 all j: the trivial |3^q - 2^p| >= 1 bound reaches only
 q <~ 0.63 j while the law consumes q <= L*(j) ~ (2/3) j -- a
 genuine 5.7-percent exponent gap; any effective irrationality
-measure with exponent below ~26 closes it, and L328's 14.3 does
-with room.
+measure closes it past an explicit crossover in j, a crossover
+inside the import-free range j <= 4499 suffices, and L328's 14.3
+crosses at j = 95.
 
 **How to verify.** [_proof.md](_proof.md) is self-contained given
 L343's page: the fold-window theorem (one-line endpoint algebra),
@@ -191,7 +192,7 @@ the twin's inhabited cycle branch has occupants beyond {5, 7}.
 
 ## Roadmap
 
-- [ ] Tier 0: the independent fresh-context adversarial
+- [ ] Tier 1: the independent fresh-context adversarial
   verification that re-earns the scrutiny grade has not run.
 - [x] Whether any in-block twin cycle exists for j >= 3 is
   answered in the negative by
@@ -209,9 +210,10 @@ the twin's inhabited cycle branch has occupants beyond {5, 7}.
    consumers will lean on it.
 2. Harden the j >= 4500 leg: the claim rides L328 alone there
    (provenance primary-confirmed on L328's card); any effective
-   irrationality measure with exponent below ~26 closes the
-   genuine 5.7-percent exponent gap, so improving L328's
-   provenance -- or landing a second measure -- de-risks the leg.
+   irrationality measure whose crossover falls inside the
+   import-free range closes the genuine 5.7-percent exponent gap,
+   so improving L328's provenance -- or landing a second measure --
+   de-risks the leg.
 
 ## Research
 

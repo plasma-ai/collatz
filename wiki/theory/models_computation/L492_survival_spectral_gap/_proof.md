@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:26:17Z
 ---
 
 # theory/models_computation/L492_survival_spectral_gap/_proof
@@ -51,18 +51,20 @@ applies to each: the entire gap statement holds verbatim with
 threshold data, so no step needs a sign annotation.
 
 **The criticality dichotomy (what drives the gap).** The remark in
-L493's proof: the weight mechanism certifies positive survival
-exactly when the jump density of the driving word stays below 1/2
-in the census sense -- theta_5 = log_5 2 < 13/30 < 1/2 (I3:
-2^30 < 5^13) lets it run at m = 5, while
-theta_3 = log_3 2 > 41/65 > 1/2 (I1) defeats every weight c > 0 at
-m = 3. The gap is m-driven: the multiplier selects the Sturmian
-slope, the slope's position against 1/2 selects the regime. No
-"iff" over general rigs is claimed -- the dichotomy is proved for
-this mechanism at these two multipliers. QED.
+L493's proof: the weight mechanism certifies positive survival when
+the jump density of the driving word stays below 1/2 in the census
+sense -- theta_5 = log_5 2 < 13/30 < 1/2 (I3: 2^30 < 5^13) lets it
+run at m = 5 -- and cannot run at m = 3 for any weight c > 0:
+theta_3 = log_3 2 > 41/65 > 1/2 (I1) defeats every weight c > 1,
+and for 0 < c <= 1 the certifying gate fails because the sibling
+m = 3 upper bound (L498) forces N3(k)/2^k -> 0. The gap is
+m-driven: the multiplier selects the Sturmian slope, the slope's
+position against 1/2 selects the regime. No "iff" over general rigs
+is claimed -- the dichotomy is proved for this mechanism at these
+two multipliers. QED.
 
 **What this page does not assert.** No exact m = 3 rate (the rate
 is pinned two-sidedly only through sibling claims); no limit
 existence; no periodic-vs-aperiodic comparison; and -- per the
-fence above -- nothing about the convergence of any orbit of any
+fence on the claim page -- nothing about the convergence of any orbit of any
 rig.

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:00:00Z
-updated: 2026-07-23T21:55:00Z
+updated: 2026-10-07T19:34:24Z
 ---
 
 # theory/g1_tower/L377_u1_residual_collapse/census
@@ -56,7 +56,7 @@ permits and E_nat := c - O the zero-net-descent even count. A row is
 FREE if E_min <= E_nat (realizable without forced anchor depth);
 otherwise any realization forces start depth d_A > tax :=
 E_min - E_nat via the ledger, i.e. a start anchor
-x_0 >= 2^{1 + tax} congruent to -1 mod 2^{tax + 2}. At the 2^71
+x_0 >= 2^{1 + tax} congruent to -1 mod 2^{tax + 1}. At the 2^71
 floor the 485 rows split 178 free + 307 depth-taxed. Worked
 depth-taxed example (re-verified exactly by the evidence):
 O = 85,231,069,331, gamma = 3.716e-11, E_nat = 49,856,979,455,
@@ -90,8 +90,12 @@ The 271-row and 107-row tables are re-derived by exhaustive scan in
 certified inequality. The 485-row table at 2^71 was
 triple-implemented in the earlier record from independent lattice
 bases (plus fourth and fifth reproductions in its verification
-passes, row-for-row); the evidence re-verifies its extremal rows
-exactly (the minimal survivor and the worked example above), and
-the full table is carried as history with that spot warrant.
+passes, row-for-row); the evidence re-verifies two of its rows
+exactly (the recorded minimal survivor passes the survivor
+condition, and the worked example above), and the full table,
+minimality included, is carried as history with that spot warrant.
+The congruence in sec 3 reads mod 2^{tax + 1} (corrected 2026-10-07
+from mod 2^{tax + 2}): the ledger forces d_A >= tax + d_B >= tax + 1
+and no more.
 Equidistribution-style count predictions (e.g. 485 vs
 an expected 484.2) are heuristics and are not claims.

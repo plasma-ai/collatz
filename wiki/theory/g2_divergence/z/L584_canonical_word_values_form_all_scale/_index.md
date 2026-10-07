@@ -178,7 +178,7 @@ depends_on:
   - L441
   - L362
 created: 2026-07-30T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:33:41Z
 ---
 
 # theory/g2_divergence/z/L584_canonical_word_values_form_all_scale
@@ -187,11 +187,11 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Author-recorded (tier 0); every clause is a candidate proof that
-survived this iteration's two independent fresh-context verification
-passes plus the review audit, with the machine caps re-run three
-independent ways — no external verification tier is asserted. The
-statement block is self-contained: Lemma P is proved from the floor
+Refuted as stated (tier 0, author-recorded): the batch fresh-context
+verification pass returned refuted-as-stated on this minted statement
+with three named defects, and its surviving core is carried by L583
+(section below); no verification tier is asserted. The statement block
+as minted is self-contained: Lemma P is proved from the floor
 identity outright (no import consumed as a premise; the published
 initial-powers theorem is cited as prior art for the word side, and
 novelty is claimed ONLY for the exact phase/defect translation and the
@@ -202,8 +202,8 @@ recurrence function:
 shared factor set is
 [[../library/morse_hedlund_1940_sturmian_trajectories/theorem_3_7|Theorem 3.7]]; statements
 checked against the print, proofs not verified); the pointer stands here
-as a record on the refuted row. The card records that the statement's
-"linearly recurrent" overstates the print (R(n, alpha)/n is bounded only
+as a record on the refuted row. The library card records that the
+statement's "linearly recurrent" overstates the print (R(n, alpha)/n is bounded only
 for bounded partial quotients), while the exact window named is correct
 for every irrational alpha. The statement's glosses "L261 THEOREM A ...
 (tier 2, cited)", "L363's all-rotation budget ... (tier 1, cited)" and
@@ -213,7 +213,7 @@ of a retained whole-statement fidelity audit beside its kernel proof,
 L362 and L363 for want of a retained record of their own). The statement
 is kept as the refuted historical record and is not edited.
 
-Consumers and consequences of record:
+Consumers and consequences of record (carried by L583 since the remint):
 
 - The per-rung ceiling law on
   [[research/g2_divergence/coset_minimum_reduction_l568/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]
@@ -246,8 +246,9 @@ The batch fresh-context verification pass
 report, retained in the remint's verification lane]]) returned
 **refuted-as-stated** on the minted statement above, with three named
 defects — the window-price display, the all-phase endpoint clause, and
-the L320(c) citation — and the core surviving whole (the plateau, D+,
-Theorem C, U, the carry and pigeonhole legs). The in-place statement
+the L320(c) citation — and the core surviving (the fixed-phase plateau,
+D+, Theorem C's inequality, Theorem U's recurrence-based core, the carry
+bound and the U' pigeonhole). The in-place statement
 repair is superseded by the separate claim for the surviving core:
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
 (tier 0, requiring its own independent verification). This row keeps

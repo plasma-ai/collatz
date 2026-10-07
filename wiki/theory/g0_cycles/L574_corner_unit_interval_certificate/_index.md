@@ -89,7 +89,7 @@ status: proved
 tier: 0
 depends_on: [L2, L229, L370, L575]
 created: 2026-07-29T13:37:02Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:29:02Z
 ---
 
 # theory/g0_cycles/L574_corner_unit_interval_certificate
@@ -174,11 +174,11 @@ pinned to this cell]]; the fixed-cell theorem itself consumes none of them.
 both legs (`util/theorem_g.py`, 24 checks; `util/depth2.py`, the
 failing outer-box census) and exits 0 iff both pass.
 
-**Standing.** Author-recorded repaired whole. Corollary G2 now names
+**Standing.** Author-recorded repaired whole. Corollary G2 names
 the necessary outer box and defines the exact predicates actually
 tested: 9654 live-tested pairs and 741 nonlive-tested pairs, with no
 undecided pair. The predecessor witness (28,400) is an executed
-nonlive regression. The census leg now exits nonzero on any mismatch;
+nonlive regression. The census leg exits nonzero on any mismatch;
 an expected-count mutation is an executed failure probe. The
 candidate-vacuity sentence uses the exact (G2) threshold s_2>=139 and
 distinguishes it from the sufficient staircase value P_2=150; it
@@ -219,7 +219,9 @@ on 2026-09-04 are re-pointed in the records at their current homes.
 - [x] Theorem G (depth 1) proved and certified; staircase and
   coverage count re-derived by the independent pass.
 - [x] Saturation passed by exact identity; falsehood control
-  exhaustive at small cells, zero false kills.
+  exhaustive at small cells, zero false kills (vacuous there: no
+  integral word in range meets the first-letter hypothesis, as the
+  proof records).
 - [x] Independent adversarial audit returned: refuted-as-stated on
   the depth-2 exact-live-census clause
   ([_refutation.md](_refutation.md)).

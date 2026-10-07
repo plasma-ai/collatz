@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:36:07Z
 ---
 
 # theory/wall/foundations/L290_mahler_windows_level_blind/_proof
@@ -30,8 +30,8 @@ the bounded-iff-eventually-periodic dichotomy (L29).
 **(1a) Terras bijection on Z_2.** The first shortcut parity
 t_0(x) = x mod 2 depends only on x mod 2. Inductively, if
 x == y mod 2^i with i >= 1 then the same branch applies to both and
-T(x) == T(y) mod 2^(i-1): the even branch halves the difference's
-valuation by one; the odd branch x -> (3x + 1)/2 maps
+T(x) == T(y) mod 2^(i-1): the even branch halves the difference,
+lowering its valuation by one; the odd branch x -> (3x + 1)/2 maps
 x + 2^i Z_2 onto T(x) + 3 * 2^(i-1) Z_2 = T(x) + 2^(i-1) Z_2 (3 is
 a unit). So x mod 2^m determines t_0 ... t_{m-1}. The induced map
 Z/2^m -> {0,1}^m is injective: for m = 1 immediate; for m > 1 and

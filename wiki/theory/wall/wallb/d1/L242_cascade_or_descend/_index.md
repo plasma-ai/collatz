@@ -76,7 +76,7 @@ status: proved
 tier: 0
 depends_on: [L241]
 created: 2026-07-24T00:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:35:08Z
 ---
 
 # theory/wall/wallb/d1/L242_cascade_or_descend
@@ -165,7 +165,7 @@ engineered-prefix slack datum is carried with
 [[research/wall/wallb/d1/prepayment_ledger_l241/doors/checkpoint_depth_tower/_index|L241's
 tower door]]), so that budget cannot kill the tower; the binding budget is OL1's
 own 2/3 checkpoint cap, inside which horn (2) pins the forced growth rate. Horn
-(1)'s threshold delta*_B < 1/L3 sits strictly below the divergence-forced
+(1)'s threshold delta*_B < 1/log2 3 sits strictly below the divergence-forced
 density, so the dichotomy never contradicts a divergent orbit's arithmetic — it
 localizes what such an orbit must do to the checkpoint ledger. The realizability
 of the tower is the open door.

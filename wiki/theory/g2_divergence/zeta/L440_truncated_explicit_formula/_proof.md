@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:05:00Z
-updated: 2026-07-23T23:05:00Z
+updated: 2026-10-07T19:26:40Z
 ---
 
 # Proof of L440 (truncated explicit formula)
@@ -110,9 +110,13 @@ window, so for A <= min(L, 26):
 
     N_{-1}(A) = 1[1|A] + 3[3|A] + 11[11|A],    N_{+1}(A) = 2[2|A].
 
-Both hypotheses are needed for the counts (not for the set
-equality): at (A, L) = (11, 7), 2^7 = 128 >= 91 but 136 exits the
-window and the d = -1 count is 11, not N_{-1}(11) = 12. For A > 26
+The window hypothesis 2^L >= 136 is needed for the counts and not
+for the set equality; A <= L is consumed by the size bound above,
+so the set equality and the counts are proved only under it. At
+(A, L) = (11, 7), outside both hypotheses, 2^7 = 128 >= 91 but 136
+exits the window and the d = -1 count is 11, not N_{-1}(11) = 12
+(the set equality held there as a machine-checked fact, not a
+consequence of the proof). For A > 26
 the set equality above still pins survivors = periodic elements of
 period dividing A; the atom lists are then conjectural (census
 depth).

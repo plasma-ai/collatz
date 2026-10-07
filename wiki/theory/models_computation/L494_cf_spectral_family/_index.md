@@ -52,7 +52,7 @@ status: proved
 tier: 0
 depends_on: [L47, L48]
 created: 2026-07-23T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:26:40Z
 ---
 
 # theory/models_computation/L494_cf_spectral_family
@@ -183,7 +183,7 @@ description alone. No Lean declaration exists for this claim in this tree.
   runnable under evidence/verify.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
   of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader, with the
+  date, paths and verdict, graded by a separate grader, with the
   dependencies L47 and L48 reading tier at least 1 at filing (both read
   tier 1 in the live ledger). The pass described above has none; the
   retained checker is a leg, not a report.

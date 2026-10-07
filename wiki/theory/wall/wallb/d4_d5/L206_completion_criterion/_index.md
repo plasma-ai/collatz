@@ -68,7 +68,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T03:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:30:10Z
 ---
 
 # theory/wall/wallb/d4_d5/L206_completion_criterion
@@ -111,8 +111,9 @@ remaining Wieferich prime-power cells are closed by
 [[theory/wall/wallb/d4_d5/L251_stabilization_terrain_closure/_index|L251]]'s
 stabilization theorem (attain-or-empty there too, under the
 known-primes fence). The q = 3 case of Lemma A is
-[[theory/wall/wallk/L185_blind_bar_attainment/_index|L185]]'s known-input
-theorem; the general-q proof is the same word arithmetic.
+[[theory/wall/wallk/L185_blind_bar_attainment/_index|L185]]'s clause (I)
+(the blind bar, with its margin identity); the general-q proof is the
+same word arithmetic.
 
 **Conventions (binding on every tuple of this page and its door-5
 siblings).** Charter family at odd prime power q, sign c in {+1, -1}:

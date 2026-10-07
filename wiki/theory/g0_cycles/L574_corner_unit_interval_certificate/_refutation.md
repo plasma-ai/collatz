@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T19:48:53Z
-updated: 2026-07-29T19:48:53Z
+updated: 2026-10-07T19:29:02Z
 ---
 
 # theory/g0_cycles/L574_corner_unit_interval_certificate/_refutation
@@ -42,7 +42,7 @@ x - F < 2^74 (q^28 + 2 q^400) + 1/2 < 2^58 ,
 
 exactly checkable: 3^28 = 22876792454961 > 2^44 (since
 3^7 = 2187 > 2^11), so 2^74 q^28 = 2^74 * 2^28 / 3^28 < 2^{102-44}
-/ 2^{14} < 2^58, with the q^400 term and the 1/2 negligible beside
+= 2^58, with the q^400 term and the 1/2 negligible beside
 the margin (the exact floor of the displayed rational is
 221648310657874607, between 2^57 and 2^58). But the corner
 window's live population sits strictly above F + 2^58: the bottom
@@ -71,7 +71,11 @@ survived the independent pass's re-derivation; the base off-integer
 calculations for the outer-box pairs also stand. The repair restates
 Corollary G2 over the outer box with liveness as a tested predicate
 and awaits independent verification as the restated whole. The
-statement's candidate-vacuity clause consumes L575's fence; L575 is
+statement's candidate-vacuity clause consumes L575's fence; L575 was
 refuted as stated with its caps surviving as a fragment — the strict
 batch rule makes that citation a defect the repair restates against
 L575's repaired successor.
+
+Correction of 2026-10-07: the counterexample's chain read
+"< 2^{102-44} / 2^{14} < 2^58", whose middle term 2^44 is not an
+upper bound; the stray "/ 2^{14}" is removed.

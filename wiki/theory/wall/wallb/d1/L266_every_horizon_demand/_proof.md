@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:21:12Z
-updated: 2026-07-24T01:21:12Z
+updated: 2026-10-07T19:36:07Z
 ---
 
 # Proof of L266 (the every-horizon demand)
@@ -118,8 +118,9 @@ time >= s* + m + 1, so p(s) = k'(m) and
 3 v(x_{k'}) >= 2 (k' - s* - m - 1), i.e.
 k'(m) - (s* + m) <= (3/2) v(x_{k'}) + 1 <= (3/2) V(m) + 1. The +1 is
 exactly load-bearing: at the orbit of 8 (anchor a = 0, m = 1) the
-lag is 2 while (3/2) v - 1 = 1/2 — the -1-stressed bound fails, the
-true bound holds with no slack to spare.
+lag is 2 while (3/2) v - 1 = 1/2 — the -1-stressed bound fails (as
+does (3/2) v = 3/2 with the +1 dropped), while the true bound
+(3/2) v + 1 = 5/2 holds.
 
 **(iv) Shape control.** At unsettled horizons the inequality is
 false in general. The L265 witness x_0 = 2^100 (3 2^300 - 1)

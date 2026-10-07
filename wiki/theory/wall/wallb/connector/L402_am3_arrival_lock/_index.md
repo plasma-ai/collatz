@@ -44,7 +44,7 @@ tier: 0
 depends_on:
   - L336
 created: 2026-07-24T12:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:33:29Z
 ---
 
 # theory/wall/wallb/connector/L402_am3_arrival_lock
@@ -105,8 +105,8 @@ certified 41/24 downward rounding]] — naming edges only, consuming
 nothing here.
 
 **How to verify.** Clause (i) is exhaustively checkable:
-`evidence/main.py` walks every odd start x_0 < 60000 for s = 12
-shortcut steps (`--full`: x_0 < 400000, s = 12 and 16), groups
+`evidence/main.py` walks every odd start 3 <= x_0 < 60000 for s = 12
+shortcut steps (`--full`: 3 <= x_0 < 400000, s = 12 and 16), groups
 stretches by parity word, and checks that 2^{s+v_s} m_s mod
 3^{o(s)} is a single constant per word class (2048 realized
 classes at the quick setting; exact integers; exit 0 = green;
@@ -125,8 +125,10 @@ at author standing, not independently warranted here]].
 
 **Standing.** Clause (i) verified exhaustively in-tree at the
 stated ranges (and elementary from the affine transport of the
-plus lane: the orbit stretch's endpoint is an affine function of
-the start with 3-adically unit coefficients determined by W);
+plus lane: with y_k = x_k + 1, an odd step gives 2 y_{k+1} = 3 y_k
+and an even step 2 y_{k+1} = y_k + 1, so 2^s y_s = 3^{o(s)} y_0 + K_W
+with the integer K_W determined by W, and
+2^{s + v_s} m_s = 2^s y_s == K_W (mod 3^{o(s)}));
 clauses (ii)-(iv) author-recorded, their derivation not held here.
 Recorded by the filing author (tier 0); never promoted by its own
 filer. The statement text was reworded to remove predecessor

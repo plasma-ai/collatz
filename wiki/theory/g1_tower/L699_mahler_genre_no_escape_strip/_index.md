@@ -80,7 +80,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-31T23:25:09Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:32:51Z
 ---
 
 # theory/g1_tower/L699_mahler_genre_no_escape_strip
@@ -125,25 +125,35 @@ the digit-forcing door's own chain. No novelty or priority claim is made. In
 particular, the general-`L` construction and place bookkeeping remain explicit
 refutation targets rather than externally verified facts.
 
+On 2026-10-07 the Bugeaud-Yao note under Prior art was corrected: the
+Remark after their Theorem 3.1 reaches `q=2^D/3^D`, where the note had
+read the paper as confined to points `p^w`.
+
 ## Prior art
 
 The recorded relations for the whole W/P1/K/NT package live here; the
 statement fences above already decline novelty, and these notes are the
 record those fences anticipate. Nothing below changes any standing.
 
-- **Nearest published neighbor (adjacent technique, same shape at a
-  different point set).** Bugeaud and Yao, *Hankel determinants, Pade
+- **Nearest published neighbor (adjacent technique, same shape; its
+  Remark reaches this row's point).** Bugeaud and Yao, *Hankel determinants, Pade
   approximations, and irrationality exponents for p-adic numbers*, Ann.
   Mat. Pura Appl. 196 (2017) 929-946 (held at
   [[../library/bugeaud_yao_2017_padic_irrationality_exponents/_index|the Bugeaud–Yao card]]) treats this theorem's grammar
   generalized -- integer-coefficient `f(z)=A(z)/B(z)+(C(z)/D(z))f(z^d)`,
   of which `H=P+cH(x^s)` is the constant-coefficient case -- evaluated
   p-adically through Pade pinches, with stronger conclusions
-  (transcendence, irrationality exponent 2), but only at points `b=p^w`.
-  At such points no odd-denominator/height trade-off arises, so nothing
-  like this row's `2>log_2(3)` two-completion certificate at the rational
-  non-integer `q=2^D/3^D` appears there; their Theorem 4.6 handles an
-  inhomogeneous Stern equation of the same shape as L697's `H_g`. The
+  (transcendence, irrationality exponent 2 when `rho=1`), stated in their
+  Theorem 3.1 at points `b=p^w`. The Remark after its proof (p. 13 of the
+  held manuscript) extends the transcendence conclusion, through
+  [WX06, p. 464], to rational points `b=rp^w/s` with `p` dividing neither
+  `r` nor `s`, `q=2^D/3^D` among them, and states an irrationality-exponent
+  bound under `max{rp^w,s}<p^{2w}`, which at `q` reads `3^D<4^D`, the
+  comparison behind this row's `2>log_2(3)` certificate; the paper calls
+  that verification routine and does not display it. Their Theorem 4.6
+  handles the inhomogeneous twisted Stern equation
+  `T(z)=2-(1+z+z^2)T(z^2)`, of the (3.1) shape that also covers L697's
+  `H_g`. The
   archimedean twin of the genre -- the same grammar at real points `1/b`
   with the same diagonal order-versus-degree ratio near 2 -- is Bugeaud,
   Han, Wen and Yao, *Hankel determinants, Pade approximations, and
@@ -161,8 +171,10 @@ record those fences anticipate. Nothing below changes any standing.
   the value is 2-adic and is never identified with a real sum -- so the
   classical theorems do not cover it; they bound its novelty envelope to
   the 2-adic completion at `q=2^D/3^D`, where the exact odd-denominator
-  clearing, the `2>log_2(3)` two-completion certificate, and the uniform
-  pinch-ratio bound over the genre are not found in print.
+  clearing, a displayed `2>log_2(3)` two-completion certificate (the
+  Bugeaud-Yao Remark states the matching size condition without its
+  verification), and the uniform pinch-ratio bound over the genre are not
+  found in print.
 
 - **Prior-art coverage of NT's value conclusion (resolved, conditional).**
   Wang Tian-qin and Xu Guang-shan, *p-adic transcendence measures for the
@@ -205,8 +217,9 @@ record those fences anticipate. Nothing below changes any standing.
   `e_i` gives `B_i H = A_i` for each `i`, and some `B_i` is nonzero, so
   `H in Q(z)`, contradicting NT's hypothesis. Hence a non-rational `H` is
   transcendental over `C_2(z)`. So under WX06, `H(q)` is transcendental in
-  `C_2`, and NT's value conclusion, the irrationality of `H(q)`, is a weak
-  special case of a published theorem. Standing: this verdict rests on WX06's
+  `C_2` (WX06 prints a transcendence measure, from which its card reads
+  transcendence as an inference), and NT's value conclusion, the
+  irrationality of `H(q)`, is a weak special case of a published theorem. Standing: this verdict rests on WX06's
   proof, which its card records as claims checked and proofs not verified, and
   on the dichotomy as read in the two cited published sources (claims checked,
   proofs not verified); it is not an exhaustive novelty audit of every

@@ -35,7 +35,7 @@ status: proved
 tier: 0
 depends_on: [L1, L3, L46, L119, L153, L183, L186, L224, L229, L230, L237, L238, L245, L337, L346, L349, L351, L375]
 created: 2026-07-23T21:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:38:05Z
 ---
 
 # theory/g0_cycles/L367_rc0_statement
@@ -77,14 +77,16 @@ digits) constraints on the *same* integer pair (rho, Delta).
 The page also settles two propositions outright. The
 balanced/Christoffel-necklace exclusion — no nontrivial positive T-cycle has a
 1-balanced halving necklace, at any slope — closes the Christoffel end of the
-word spectrum with in-corpus material only (the coprimality law for balanced
-necklaces — [[theory/g0_cycles/L375_c1_kernel/_index|L375]], the exclusion's one
-non-elementary input — plus a two-line forcing and an elementary closure of
-2^p - 3^q = 1; the classical high-cycles literature is a prior-art citation,
-consumed nowhere). Together with the Hercher fence m >= 92 (L119 with the L183
-repair) this pins the residual word class between two dead extremes: the
-generalized circuits are gone below m = 92, the balanced necklaces are gone at
-every m. What remains — the unbalanced middle — is the open war, mapped by the
+word spectrum with in-corpus material plus one classical input (the coprimality
+law for balanced necklaces — [[theory/g0_cycles/L375_c1_kernel/_index|L375]], the
+exclusion's one non-elementary in-corpus input — plus the classical
+balanced-word/Christoffel equivalence, a two-line forcing and an elementary
+closure of 2^p - 3^q = 1; the classical high-cycles literature is a prior-art
+citation, consumed nowhere). Together with the Hercher fence m >= 92 (L119 with
+the L183 repair, conditional on the 2^71 floor) this pins the residual word
+class between two dead extremes: the generalized circuits are gone below
+m = 92 under that floor, the balanced necklaces are gone at every m. What
+remains — the unbalanced middle — is the open war, mapped by the
 [[research/g0_cycles/rc0_statement_l367/doors/residual_middle/_index|residual middle
 door]].
 
@@ -178,9 +180,11 @@ carried at recorded standing and are not re-priceable in-tree; the _proof.md's
 register of source standing draws the line clause by clause. Nothing here closes
 the cycle face: the unbalanced middle between the two dead ends is nonempty as a
 word class, and closing it is downstream work that RC-0 prices but does not
-perform. Author-recorded (tier 0): no independent verification record (revision,
-scope, verdict) is retained under `evidence/verify/`; the standing rests on the
-proof and evidence named here.
+perform. Author-recorded (tier 0): no independent verification record (subject
+paths, date, scope, verdict) is retained under `evidence/verify/`; the standing
+rests on the proof and evidence named here. The Christoffel-end sentence above
+was corrected on 2026-10-07 to name the classical balanced-word/Christoffel
+equivalence among its inputs and the 2^71 floor beneath the Hercher end.
 
 The corner cell (K, N) = (205632218873398596256,
 325919355854421968365) and its window constants are certified on

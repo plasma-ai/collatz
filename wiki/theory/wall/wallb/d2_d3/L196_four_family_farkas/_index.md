@@ -56,7 +56,7 @@ status: proved
 tier: 0
 depends_on: [L195]
 created: 2026-07-24T02:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:33:14Z
 ---
 
 # theory/wall/wallb/d2_d3/L196_four_family_farkas
@@ -109,8 +109,9 @@ x_0 + 2 = 2^(t+1)(2w + 1), so D_{x+2} = -(t+1) grows with t
 (machine-checked values -163, -167, -171, -175 at t = 162..174), and
 the first Farkas combination yields only
 alpha(L3 - 1) <= beta_{x+2}, satisfiable with beta_{x+2} free
-positive — byte-for-byte the family-tuned-observable failure mode of
-the erratum genre recorded on L167 (F-D1-BN1). Whether the
+positive — the family-tuned-observable failure mode whose correction
+L167's standing records (window-length-tuned forms
+u = c(x + 2^K)). Whether the
 unrestricted-U form is recoverable is the open face of this claim
 (see the door below): re-basing the jump families at j >= 2 restores
 a constant D_{x+2} read (machine-checked), and any finite U excludes
@@ -127,7 +128,7 @@ cautious, the counter-instantiation is committed surface, and the
 unrestricted form stays an open door]].
 
 **Standing.** Proved as stated (see [_proof.md](_proof.md)); the
-evidence re-derives all four responses on grids reaching 2^196-2^207,
+evidence re-derives all four responses on grids reaching 2^196-2^216,
 asserts the anchor equality-refutation bound decreasing, the descent
 remainder cp = 0 exact, and the Farkas closure over symbolic L3-pairs
 at five rationals spanning (0, 1), plus the D_{x+2}
@@ -140,8 +141,12 @@ verification confirmed — all four responses re-derived by hand, the
 equality refutations re-derived, the symbolic-in-c closure re-derived
 exactly (the batch verification report of record, shared with
 L195/L197/L199). Tier 0 as
-filed: authored here; verification ceremonies belong to the area
-manager.
+filed: promotion waits on the L195 dependency leg recorded below.
+On 2026-10-07 the grid range on this page was corrected to
+2^196-2^216 (the largest members at c = 1/2 and c = 2/3 have 197 to
+217 bits), the proof's closure rationals to the five the evidence
+checks, and the L167 erratum locator to L167's standing; the
+statement's figure 2^196-2^207 is left for adjudication.
 
 ## Roadmap
 
@@ -150,7 +155,7 @@ manager.
   Farkas closure symbolic in c, uniform in n0; the U_PRIMARY scope is
   load-bearing, with the D_{x+2} counter-instantiation committed.
 - [x] Evidence green: all four responses re-derived on grids to
-  2^196-2^207, the closure at five rationals spanning (0, 1), the
+  2^196-2^216, the closure at five rationals spanning (0, 1), the
   j >= 2 re-basing probe; quick = full, < 5 s.
 - [x] Survived the batch independent fresh-context adversarial
   verification (responses and closure re-derived by hand); tier 0 as
@@ -159,8 +164,8 @@ manager.
   [[research/wall/wallb/d2_d3/four_family_farkas_l196/doors/unrestricted_u_rebasing/_index|unrestricted_u_rebasing]]
   — extend the kill to arbitrary finite templates U by re-basing the jump
   families (machine-probed, unproved).
-- [ ] Area-manager verification ceremony against the batch report of
-  record; tier stands 0 as filed until then.
+- [ ] Regrade against the batch report of record once the L195
+  dependency leg regrades; tier stands 0 as filed until then.
 
 **Next:**
 
@@ -176,7 +181,7 @@ arbitrary-rational realization and the Farkas closure survived the
 pass's strongest attacks. Promotion is blocked ONLY by the L195
 dependency leg (this row's data provenance consumes L195's compared
 window data; L195's own grade was refuted-as-stated against its
-pinned pre-repair statement, with the repair now in place on that
+pinned pre-repair statement, with the repair in place on that
 page). Tier stays 0 until the dependency leg regrades.
 
 ## Research

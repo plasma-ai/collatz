@@ -53,7 +53,7 @@ status: proved
 tier: 1
 depends_on: [L26]
 created: 2026-07-23T12:30:00Z
-updated: 2026-09-19T04:30:00Z
+updated: 2026-10-07T19:33:29Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer
@@ -512,9 +512,9 @@ contract allows the assignment to carry claim statements and that independence
 is met.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
-frames this claim as the family line's falsifier rig: the stage-1
-realizer fixing what an impossibility mechanism against repeated
-shadow entries is allowed to claim]].
+places the stage-1 entry-sequence realizer in its entry-sequence family
+line: the machinery of the one direction the impossibility theorems leave
+live, a mechanism tracking the orbit's actual entry sequence]].
 
 ## Roadmap
 

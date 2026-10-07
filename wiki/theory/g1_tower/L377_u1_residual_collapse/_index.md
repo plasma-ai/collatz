@@ -47,7 +47,7 @@ status: proved
 tier: 0
 depends_on: [L376]
 created: 2026-07-23T20:48:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:34:24Z
 ---
 
 # theory/g1_tower/L377_u1_residual_collapse
@@ -127,10 +127,10 @@ gamma(O) > 1/(57 O) against the threshold (a one-line certified
 inequality — the kill extends to O <= 1.54e12); the 2^32 census
 recomputed exhaustively (271 rows below 10^6) and the 2^40 census
 in full mode (107 rows below 10^7, of which 52 are multiples of
-q_13 = 190537); the 2^71 rows spot-verified exactly (the minimal
-survivor O = 72,057,431,991 and the worked depth-taxed example with
-its tax of 10,960,349,601 bits). Exact integer and Fraction
-arithmetic throughout.
+q_13 = 190537); two 2^71 rows spot-verified exactly (the recorded
+minimal survivor O = 72,057,431,991 passes the survivor condition,
+and the worked depth-taxed example carries its tax of 10,960,349,601
+bits). Exact integer and Fraction arithmetic throughout.
 
 **Current standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), re-derived for this corpus and
@@ -140,7 +140,7 @@ tree (the zero census upgraded from a sweep result to a certified
 inequality); the 485-row census at 2^71 was triple-implemented and
 cross-matched row-for-row in the earlier record from independent
 lattice bases and is carried here with exact spot verification of
-its extremal rows — history plus spot warrant, not a fresh
+two of its rows — history plus spot warrant, not a fresh
 exhaustive re-derivation. In the earlier record the claim survived
 repeated independent refutation-charged verification — the decisive
 censuses reproduced by multiple further independent implementations,
@@ -152,11 +152,14 @@ evidence, so the claim is author-recorded at tier 0; no report, grade
 or verification record of an independent review of this claim is
 retained in this repository.
 The companion objects (LEMMA R, PW-Q/X, LD) were verified at
-harness-re-run plus hand-proof depth and ride here as named
+machine-re-run plus hand-proof depth and ride here as named
 statements: their full per-line promotion is open work. The GU
 criterion is necessary, not sufficient: census rows are NOT claimed
 realizable — the sufficiency direction is exactly the
 s1_free_resonances door. The u = 1 lane is not claimed closed.
+The depth-tax congruence on [census.md](census.md) reads
+x_0 congruent to -1 mod 2^{tax + 1} (corrected 2026-10-07 from
+mod 2^{tax + 2}); the statement's x_0 >= 2^{1+tax} is unaffected.
 
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames this
 claim inside the return-side collapse: the residual half of the u = 1
@@ -170,11 +173,11 @@ square-root-of-height cost law]].
   exhaustively, the 2^88 zero census upgraded to a certified inequality
   (kill extends to O <= 1.54e12).
 - [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
-  revision and paths, an independent fresh-context reviewer's report with its
+  paths and date, an independent fresh-context reviewer's report with its
   restatement, attacks and verdict, and a grade by a grader distinct from author
   and reviewer; the earlier passes this card recounts as history left none.
 - [x] The 485-row census at 2^71 is carried on source-program
-  triple implementation plus exact spot verification of its extremal
+  triple implementation plus exact spot verification of two of its
   rows — history plus spot warrant, not a fresh exhaustive
   re-derivation.
 - [ ]

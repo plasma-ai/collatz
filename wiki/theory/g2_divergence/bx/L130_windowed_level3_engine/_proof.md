@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:15:01Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:32:55Z
 ---
 
 # theory/g2_divergence/bx/L130_windowed_level3_engine/_proof
@@ -78,7 +78,7 @@ Each determined mod-9 class c has three level-3 lifts
 {c, c + 9, c + 18}; the six lift sets partition U27. The eps = -1
 system is the negation image: live set -L3(+1) mod 27, child
 classes negated (Lemma G). The evidence re-derives all of this from
-the package algebra (checks in section groups 1 of
+the package algebra (the checks of section 1 of
 `evidence/main.py`); it agrees with L103's tables, as it must.
 
 ## 2. Lemma R (ray decomposition)
@@ -122,8 +122,8 @@ gives s(O v) <= (2/3)(s(v) + C1), hence
 where the last inequality holds UNCONDITIONALLY because
 s~ >= 2 C1 everywhere: the affine absorption
 (2/3) y + (4/3) C1 <= (4/3) y holds iff y >= 2 C1, with equality
-exactly at the floor y = 2 C1 (evidence check: the two rational
-identities at y = 2 and y = 3 in C1-units). Consequently the O-child
+exactly at the floor y = 2 C1 (evidence check, in C1-units: equality
+at y = 2, strict at y = 3, failure at y = 3/2). Consequently the O-child
 at ray position p satisfies
 
     s~(z_p) <= (4/3) s~(E^p w) <= (4/3) 2^p s~(w)

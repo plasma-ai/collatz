@@ -34,7 +34,7 @@ status: proved
 tier: 0
 depends_on: [L47, L48, L493, L498]
 created: 2026-07-23T17:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:26:17Z
 ---
 
 # theory/models_computation/L492_survival_spectral_gap
@@ -65,9 +65,10 @@ inequalities, not asymptotics. What the gap measures is the
 criticality of theta_m = log_m 2 against 1/2: the weight mechanism of
 [[theory/models_computation/L493_m5_survival_lower_bound/_index|L493]]
 certifies positive survival at m = 5 (theta_5 < 13/30 < 1/2) and
-provably cannot run at m = 3 (theta_3 > 41/65 > 1/2; the remark in
-L493's proof) -- an m-driven dichotomy, with no general "iff" over
-rigs claimed.
+provably cannot run at m = 3 (for weights c > 1 because
+theta_3 > 41/65 > 1/2, for 0 < c <= 1 because L498's decay of
+N3(k)/2^k blocks the certifying gate; the remark in L493's proof) --
+an m-driven dichotomy, with no general "iff" over rigs claimed.
 
 **Honest consequence (the fence).** The rig (3,-1) has a positive
 never-returning cycle while (3,+1) is conjectured convergent -- yet
@@ -132,7 +133,7 @@ this claim in this tree.
   directly per level by this page's evidence), and the separation as
   one exact rational comparison; b-blindness scoped via L48.
 - [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
+  paths and date, an independent fresh-context reviewer's report with
   its restatement, attacks and verdict, and a grade by a grader distinct
   from author and reviewer; the review this card describes left none.
 - [x] Machine evidence green in both modes with mutation legs.

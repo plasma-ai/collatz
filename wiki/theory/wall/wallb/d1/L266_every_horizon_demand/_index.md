@@ -110,7 +110,7 @@ status: proved
 tier: 0
 depends_on: [L265]
 created: 2026-07-24T01:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:36:07Z
 ---
 
 # theory/wall/wallb/d1/L266_every_horizon_demand
@@ -158,11 +158,13 @@ terrain by [[theory/wall/wallb/d1/L291_dip_ledger/_index|L291]] and
 **Conventions.** T is the 2-branch map, q = 3 committed domain (the
 shared tools package fixes the definitions); step counts are T-steps.
 Divergence means unbounded (the equivalence is consumed in T-orbit
-form, proved for the charter map C as L29(1) with kernel-closed
-transport). The anchor machinery — D3's attained max with certified
-stopping, the pd predicate, min-Phi anchors on every tail (M3), and
-the anchored inequality AF(i) whose unfolding drives MF2's proof — is
-the terrain of L304, consumed as stated; pd-recurrence (OL0) and the
+form; L29(i) proves it for the charter map C, and a T-orbit is its
+C-orbit with the even C-step after each odd step skipped, so the two
+are bounded or eventually periodic together). The anchor machinery —
+D3's attained max with certified stopping, the pd predicate, min-Phi
+anchors on every tail (M3), and the anchored inequality AF(i) whose
+unfolding drives MF2's proof — is the terrain of L304, consumed as
+stated; pd-recurrence (OL0) and the
 per-step ledger (W2) are
 [[theory/wall/wallb/d1/L241_prepayment_ledger/_index|L241]]'s; the hop-table
 lemmas OL1/OL7 are the same lane's committed alternation dichotomy;
@@ -196,33 +198,25 @@ an object rather than an aspiration — the dip ledger Delta(a), the exact
 residual between the event size the wall forces and the event frequency
 it cannot yet count]].
 
-**Standing.** Proved (see [_proof.md](_proof.md)); every certificate,
-exact rational, witness, and chain step in the statement is exercised
-by this claim folder's evidence in exact integer arithmetic. The
-proof chain was independently re-derived on paper at verification
-with no gap found, and the self-pricing "+1" is exactly load-bearing:
-a -1-stressed bound already fails at the orbit of 8 (a = 0, m = 1:
-lag 2 > 3/2 - 1), while the true bound holds at every settled horizon
-— the corollary carries no slack. Provenance carried whole: this
-claim was verified because six verified rows of the same lane cite
-MF1/MF2 load-bearing (the dip ledger's DL2(ii) consumes MF1
-directly) — coverage follows the standing rule that a verification
-batch sweeps the transitive closure of its subjects' citations, and
-this row is the strongest consumption trigger on record for that
-rule. The frozen compressed
-statement line carried only the L265 edge plus the domain; the
-dependency set above is rebuilt from the verification record's
-itemized upstream reads (L304, L241, L29(1), cited bare, and the
-amortization interface shell — which has no claim of its own, see the
-conventions above — with L304's mitigation provenance recorded on
-L265). The sibling construction-lane artifact this row consumes as
-data displays "13 checks" in its own banner; a recorded recount fixed
-the executed count at 16 strict-PASS legs, exit 0 — the corrected
-count is primary, no verdict was scoped by the display. The machine
-leg is restated by content and re-homed into this folder,
-self-contained per the area's evidence law. The open face is a door:
-the dip ledger itself (frequency via anchor-density control), the
-named residual this round defines and does not claim.
+**Standing.** Proved (see [_proof.md](_proof.md)) and author-recorded
+at tier 0; every certificate, exact rational, witness, and chain step
+in the statement is exercised by this claim folder's evidence in exact
+integer arithmetic. The self-pricing "+1" is load-bearing: the
+-1-stressed bound already fails at the orbit of 8 (a = 0, m = 1:
+lag 2 > 3/2 - 1, and the bound with the +1 dropped, 3/2, fails too),
+while the true bound (3/2) V + 1 = 5/2 holds there and at every
+settled battery horizon. An independent paper re-derivation of the
+proof chain, made because the lane's later rows cite MF1/MF2
+load-bearing (the dip ledger's DL2(ii) consumes MF1 directly), is
+described as having found no gap; no report, grade or verification
+record of it is retained in this repository, so it warrants no tier.
+The `depends_on` field carries only the L265 edge, while the proof
+also consumes L304 (the M3 anchor and AF(i)), L241 (OL0, W2) and
+L29(i), cited bare as the conventions above record, and the
+amortization interface shell, which has no claim of its own. The
+machine leg is self-contained in this folder. The open face is a
+door: the dip ledger itself (frequency via anchor-density control),
+the named residual this round defines and does not claim.
 
 ## Roadmap
 
@@ -231,11 +225,12 @@ named residual this round defines and does not claim.
   self-priced settlement, shape control), the crossing exhibit, and
   the cascade replay, every leg machine-checked in exact integer
   arithmetic (quick ~0.6 s, full ~0.7 s, exit 0).
-- [x] Tier 0 with the channel disclosed: the proof chain was
-  independently re-derived on paper at verification with no gap,
-  the self-pricing +1 confirmed exactly load-bearing, and coverage
-  followed the transitive-closure rule (six verified lane rows cite
-  MF1/MF2 load-bearing).
+- [x] Tier 0, author-recorded: the independent paper re-derivation
+  described in Standing left no retained record, and the self-pricing
+  +1 is machine-confirmed load-bearing.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — an
+  independent fresh-context reviewer's report and a grade by a grader
+  distinct from author and reviewer.
 - [x] The dip ledger Delta(a) is defined as the exact gap between
   event size and event count — the named residual, claimed nowhere.
 - [ ] The frequency residual —

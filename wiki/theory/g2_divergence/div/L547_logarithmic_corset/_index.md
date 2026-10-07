@@ -55,7 +55,7 @@ depends_on:
   - L335
   - L343
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:33:41Z
 ---
 
 # theory/g2_divergence/div/L547_logarithmic_corset
@@ -94,16 +94,17 @@ often each cutoff value recurs. But `3/4` is not the true rate: `E_min` grows at
 `3/2` per dwell step, so `delta'(L) = Theta(L 2^{-3L/2})`, and the exact
 envelope `delta'(L) <= (4L + 41/20) 2^{-3L/2}` is available. Against that rate a
 cutoff of `c log2 j` contributes `~ (log2 j) j^{-3c/2}` per block, which is
-summable precisely when `3c/2 > 1`. The whole improvement is the gap between the
-`3/4` bound and the `2^{-3/2}` truth.
+summable precisely when `3c/2 > 1`. The crude `3/4` rate would also admit a
+logarithmic cutoff, but only for `c > 1/log2(4/3) ~ 2.41`; the gap between the
+`3/4` bound and the `2^{-3/2}` truth is what places the threshold at `2/3`.
 
 **Sign-site.** Unchanged and load-bearing: the `3/2` rate in `E_min` is the
 exact no-`11` exclusion of
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]](b), whose affine
 inequality `9 * 2^j + 3 > 8 * 2^j - 4` carries the `+1` of `3x+1`. The threshold
 `c > 2/3` is exactly `3c/2 > 1` — it is the `3/2` of the sign-site, read off
-directly. A sign-blind packing estimate supplies no such rate, and with any rate
-`r <= 1` the corset would have no convergent regime at all.
+directly. A sign-blind packing estimate supplies no such rate, and the threshold
+moves with the rate: a rate `r` in place of `3/2` would give `c > 1/r`.
 
 **The two thresholds are one threshold.** The hover cutoff sits at
 `L*(j) ~ (2/3) j` and the corset cutoff at `(2/3) log2 j`, and the shared `2/3`
@@ -152,8 +153,8 @@ retained record of its own; as of 2026-09-17 all four read tier 1); the four
 are consumed at the standing on their own cards.
 
 **Standing addendum (verification pass).**  The commissioning manager graded
-the contract-complete report of the isolated fresh-context verifier (label
-`verify_l547`) against the whole displayed row frozen on 2026-07-27.
+the contract-complete report of the isolated fresh-context verifier against
+the whole displayed row frozen on 2026-07-27.
 The verifier was charged to refute convergence for \(c>2/3\), divergence
 of the defining majorant for \(c\le2/3\), the log-weighted floor and enemy
 form, and every non-uniformity fence.  Its strongest attack targeted the
@@ -174,7 +175,7 @@ with the four reviewed pages preserved as a frozen-subject snapshot under
 is not retained, and the grader is named only by the commissioning role
 while the reviewed card reads "Recorded by the filing author", so no grade
 distinct from the author is shown; the description therefore confers no
-tier, and the row is author-recorded at tier 0.  L343 now reads tier 0 in
+tier, and the row is author-recorded at tier 0.  L343 reads tier 0 in
 the live ledger (as of 2026-09-17 it read tier 1) and is consumed at the
 standing on its own card.
 

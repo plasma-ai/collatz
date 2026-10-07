@@ -63,7 +63,7 @@ status: proved
 tier: 0
 depends_on: [L24, L38]
 created: 2026-07-23T13:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:38:23Z
 ---
 
 # theory/spine_potential/L143_negation_mirror_transfer
@@ -157,8 +157,8 @@ independent fresh-context refutation review -- the conjugacy
 identity re-swept across five step data with cross-sign cell
 determinism to k <= 12; the parity-word correspondence checked
 pointwise and on mirror cell pairs; a falsifier census over all
-seeds up to 20000 finding no T'-cycle on Z_{>=1} beyond the three on
-this page; an assembly-domain battery exercising the out-of-range
+seeds up to 20000 finding no T'-cycle on Z_{>=1} beyond the three of
+the proof's Fact C/E; an assembly-domain battery exercising the out-of-range
 controls (the (3, -3) exit from Z_{>=1} and its non-target fixed
 point); anchor, cylinder, and v_2(0)-collision transfer probes; the
 coding interconversion with its all-odd asymmetry; a self-designed

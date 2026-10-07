@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:30:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:38:05Z
 ---
 
 # theory/g0_cycles/L367_rc0_statement/_proof
@@ -179,12 +179,12 @@ source claim at recorded standing with riders named.
   also [[theory/g0_cycles/L372_area1_shell/_index|L372]] for the shell theorem on
   the same objects.]
 - **(U8) Realized-class congruences (scoped).** On realized chains,
-  rho = c 2^E (mod 3^r) with the two signs' classes disjoint mod 3
-  at fixed (r, E) [L186], and the mu-shift law holds at q = 3 for
-  r <= 6 both directions [L224, L245]. Scope rider: these live on
-  into-1 odd chains; application to cycle words is a face
-  identification, not a kernel identity — a consumer must build the
-  convention bridge first.
+  rho = c 2^E (mod 3^r) with the two signs' classes disjoint mod
+  3^r (already mod 3) at fixed (r, E) [L186], and the mu-shift law
+  holds at q = 3 for r <= 6 both directions [L224, L245]. Scope
+  rider: these live on into-1 odd chains; application to cycle
+  words is a face identification, not a kernel identity — a
+  consumer must build the convention bridge first.
 
 ### Group C — conditional (premise stack in-statement)
 
@@ -301,7 +301,7 @@ at the cycle-minimum instantiation (the orbit started at x_min, so
 the filed log2(x_0 + 1) reads log2(x_min + 1) here). The
 realized-class congruences (U8) ride
 [[theory/wall/wallk/L186_realized_class_congruence/_index|L186]] (tier 0; parts I
-and II are exactly the congruence and the mod-3 disjointness, on
+and II are exactly the congruence and the mod-3^r disjointness, on
 into-1 odd chains as the scope rider states) and
 [[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]] +
 [[theory/wall/chains/L245_direction_b_closure_r5/_index|L245]] (both tier 0;
@@ -336,7 +336,7 @@ root-box uniqueness conditional as worded there).
 *Carried at recorded standing:* the census split of
 (C4) and the silent-regime
 shortlist completeness behind the R* certificate of sec 4 (the R*
-window census and margin identity themselves are now
+window census and margin identity themselves are
 re-priceable on
 [[theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]]'s
 evidence; what remains carried at recorded standing is completeness
@@ -523,5 +523,6 @@ asserted.
 4. **Prior art is a citation, not a load-bearing import.** The
    classical high-cycles exclusion literature is pinned
    bibliographically; Theorem X consumes only the
-   [[theory/g0_cycles/L375_c1_kernel/_index|L375]] coprimality law plus the
+   [[theory/g0_cycles/L375_c1_kernel/_index|L375]] coprimality law, the
+   classical balanced-word/Christoffel equivalence (sec 3), and the
    elementary forcing of sec 3.

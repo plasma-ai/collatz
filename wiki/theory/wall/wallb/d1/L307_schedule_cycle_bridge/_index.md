@@ -139,7 +139,7 @@ tier: 0
 depends_on:
   - L298
 created: 2026-07-24T02:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:30:10Z
 ---
 
 # theory/wall/wallb/d1/L307_schedule_cycle_bridge
@@ -183,19 +183,20 @@ caps a subcritical walker at the word's own rational fixed point
 2^28 - 28, and the gap -- quotient 599450 -- kills the corridor floor
 cell (17, 27) outright. The realized corridor is supercritical-only
 with floor (19, 30), and the M = 3 core instance (-38/11, with its
-phase-uniform prefix price 2^l <= 11x + 38) is the steer datum
-consumed by the M = 3 ramp pair
+phase-uniform prefix price 2^l <= 11x + 38) is the steer datum for
+the M = 3 ramp pair
 ([[theory/wall/wallb/d1/L299_m3_ramp/_index|L299]],
-[[theory/wall/wallb/d1/L300_m3_corridor/_index|L300]]).
+[[theory/wall/wallb/d1/L300_m3_corridor/_index|L300]]), whose extremal
+ramp word cruises on the same (1110) core; neither page cites it.
 
 **Conventions.** T-steps throughout; segment, funded, ramp-tight, and
 W*(O) as in [[theory/wall/wallb/d1/L298_floor_word/_index|L298]] (whose WD0
 collapse, WD1 uniqueness, and WD3 census this claim consumes); the
 lemma labels FR1(b)/FR2 are L295's, RC1/RC2 are L296's, RL1 is
-L265's, the realizer/word-residue bijection T1/T2 and the sign
-transport are L260's, and the affine display with its prefix rigidity
-(Theorem B(i)/(ii)) is L261's -- all cited in prose (bare ids), never
-re-derived here. The M = 3 corridor itself is L299/L300's lane; this
+L265's, the realizer/word-residue bijection T1/T2, the sign
+transport and the prefix rigidity at every length (T3) are L260's, and
+the affine display with its full-period floor (Theorem B(i)/(ii)) is
+L261's -- all cited in prose (bare ids), never re-derived here. The M = 3 corridor itself is L299/L300's lane; this
 claim reads only the CORES. Every sign decision is an exact integer
 comparison; decimals are display only.
 

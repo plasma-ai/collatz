@@ -36,7 +36,7 @@ status: proved
 tier: 1
 depends_on: [L20, L21]
 created: 2026-07-23T17:00:00Z
-updated: 2026-09-18T21:05:00Z
+updated: 2026-10-07T19:38:23Z
 ---
 
 # theory/models_computation/L22_sigma_chi_agreement
@@ -169,12 +169,16 @@ j (F4, note). The grade's PASS is the tier-1 acceptance: this card cites the
 grade (`grade.md`) and the report (`report.md`) and asserts no tier of its own.
 It covers the statement field, the Conventions and Scope paragraphs,
 [_proof.md](_proof.md), `evidence/_index.md` less its `verify/` row and
-`evidence/main.py` as they stood on 2026-09-18T14:25:53Z, which are the current
-text: since that date this folder has changed only in this card's tier line,
-`updated:` stamp and body, the `verify/` row and `updated:` stamp of
-`evidence/_index.md`, and the added `verify/` pages and record. The repairs
-the review recommends (F1-F4) are an open Roadmap item, each an edit to a
-reviewed byte disclosed here when made. Dependency reading:
+`evidence/main.py` as they stood on 2026-09-18T14:25:53Z: since that date
+this folder has changed only in this card's tier line, `updated:` stamp and
+body, the `verify/` row and `updated:` stamp of `evidence/_index.md`, the added
+`verify/` pages and record, and the two [_proof.md](_proof.md) edits disclosed
+next. On 2026-10-07 the proof's per-level-minima sentence was reworded to
+state that the minima are not monotone in j (F4), and its locator for
+rho >= 0 on L20's proof page was corrected from step 0 to steps 0-1; neither
+changes a step. The remaining repairs the review recommends (F1-F3) are an
+open Roadmap item, each an edit to a reviewed byte disclosed here when made.
+Dependency reading:
 `depends_on: [L20, L21]`; both read proved, tier 1, no stale mark as of
 2026-09-18T14:25:53Z and read the same in the live ledger at this filing; their
 own acceptances (L20's record, of 2026-09-18T09:03:29Z, and L21's, of
@@ -210,8 +214,9 @@ door. No Lean declaration exists for this claim in this tree.
   rho >= 0 in one line (F1); `check_scan` in `evidence/main.py` should fail
   loudly on step-cap exhaustion, testing `chi is not None and chi == sigma`
   (F2); the statement's parenthetical should read "is not known to imply
-  convergence" or "does not by itself exclude divergent orbits" (F3); the
-  proof's per-level-minima sentence should not read as monotone growth (F4).
+  convergence" or "does not by itself exclude divergent orbits" (F3). The
+  fourth, the proof's per-level-minima sentence not reading as monotone
+  growth (F4), was made on 2026-10-07 and is disclosed on the standing line.
   None affects the verdict.
 - [x] Machine evidence green in both modes with mutation probes; refutation
   program walled at

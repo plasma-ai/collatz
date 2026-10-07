@@ -86,7 +86,7 @@ depends_on:
   - L49
   - L32
 created: 2026-07-23T23:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:38:34Z
 ---
 
 # theory/g2_divergence/b2/L437_tao_grade_boundary
@@ -159,12 +159,15 @@ word, at full depth), and any per-box slack of o(log N) is too small to
 hide them. The Level-M tight CRT of L435 (a) supplies the O(1)-tight
 base members that make the bounded-depth kill (beta-2) non-vacuous.
 
-**Honesty and scope.** (alpha-3) leans on the classical Tao theorem
+**Honesty and scope.** (alpha-3), and (alpha-4) through Step 3 of
+(alpha-3), lean on the classical Tao theorem
 ([[../library/tao_2019_almost_all_orbits/theorem_1_3|Theorem 1.3]],
-held arXiv:1909.03562v7, printed/file page 3) as its SOLE
+held arXiv:1909.03562v7, printed/file page 3) as their SOLE
 statement-grade external input. Its Col map uses 3N+1 on odd N
-and N/2 on even N, with time zero included in the minimum. The
-canonical page pins the real-valued function domain, strict
+and N/2 on even N, with time zero included in the minimum, and its
+f is any real-valued function tending to infinity, with no positivity
+or monotonicity required. The canonical page pins the real-valued
+function domain, strict
 inequality and logarithmic-density definition. These source clauses
 are author claims checked, with proofs unverified. The convention
 and model transfers in this proof retain their own warrants; the

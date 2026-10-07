@@ -62,7 +62,7 @@ tier: 0
 lean: Collatz.L212.claim
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:33:29Z
 ---
 
 # theory/wall/chains/L212_chain_structure_theorem
@@ -115,10 +115,12 @@ are realized chains (e.g. the (2, 4, +1) class minimum is the double +1 1-loop,
 word (2, 2)). Words are in ORBIT order. E is NOT redundant given rho: rho never
 reads the last letter, so (r, rho) leaves e_{r-1} free -- exactly the freedom
 the shift map of [[theory/wall/chains/L213_last_letter_shift/_index|L213]] uses. The
-objects S_c(r, E) and mu_c(r, E) and the conjectures about them named C2'a (the
-forced-disjointness congruence, = tower level 0 here) and C2'b (the mu-shift
-conjecture) originate with the attainment claims L185 and L186, cited here as
-context only; everything this page uses is re-proved on its own conventions.
+objects S_c(r, E) and mu_c(r, E) originate with the attainment claim L185 and
+the congruence claim L186, cited here as context only: C2'a (the
+forced-disjointness congruence, = tower level 0 here) is L186's proved
+congruence, and C2'b (the mu-shift identity) is proved at q = 3 for r \<= 6 by
+[[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]] and open at r >= 7;
+everything this page uses is re-proved on its own conventions.
 
 **Scope.** Two boundaries are load-bearing. (1) The quantifier fence in (V.1):
 the simplified form v_0 == -c 3^{-r} rho (mod 2^k) holds for k \<= E and only
@@ -135,7 +137,7 @@ and no enumeration claim extends past its stated cap.
 
 **Area frame.** [[theory/wall/_index|The wall chapter frames the chain-structure
 theorem as the wr2 family's base brick: the margin collapse every value-reading
-kill in the family factors through\]\].
+kill in the family factors through]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its author (tier
 0): the kernel triple below passes the axiom audit, and no independent

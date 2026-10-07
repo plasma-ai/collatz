@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:28:30Z
 ---
 
 # theory/g1_tower/L378_consecutive_germ_empty/_proof
@@ -54,8 +54,8 @@ through odd points of depth 1 until it next hits a depth >= 2 point.
 
 **(1d) Small deep points never start a germ pair.** The odd points of
 the forward orbits of the deep points below 13 are: 3 -> 5 -> 1;
-7 -> 11 -> 17 -> 13 -> 5 -> 1; 11 -> 17 -> 13 -> 5 -> 1; and 1 is
-fixed under T (the trivial cycle {1, 2}). Along these tails the only
+7 -> 11 -> 17 -> 13 -> 5 -> 1; 11 -> 17 -> 13 -> 5 -> 1; and 1 lies
+on the trivial cycle {1, 2} (T(1) = 2, T(2) = 1). Along these tails the only
 consecutive deep pair is (7, 11), with mantissas 1 != 3 — not a germ
 return — and after reaching 1 the orbit stays in {1, 2} forever,
 meeting no deep point. So a consecutive deep pair that IS a germ

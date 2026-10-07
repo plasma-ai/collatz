@@ -79,7 +79,7 @@ status: proved
 tier: 0
 depends_on: [L14, L36, L55]
 created: 2026-07-23T20:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:28:04Z
 ---
 
 # theory/g2_divergence/c1/L133_boundary_consumption_transitions
@@ -161,8 +161,8 @@ self-contained); the filtration-growth direction of (b) is derived
 (the pullback shows the generation-(g+1) family SUFFICES -- it does
 not prove any fixed truncation fails, and the no-stable-truncation
 statement is explicitly a conjecture, the claim's named open item);
-(c) is exact machine data on a fixed finite domain, fully re-run
-fresh for this page, reproducing the census (10/1251 over 1,167,024
+(c) is exact machine data on a fixed finite domain, re-run in full by
+the page's own evidence, reproducing the census (10/1251 over 1,167,024
 nodes, constant at lattice depths b <= 5, zero class-coordinate
 diffs) with the recorded witness pairs. One statement clarification
 made here: the historical row left the child-data signature implicit;
@@ -202,7 +202,7 @@ ladder independently -- 1,167,024 nodes, 36/36, the exact ten straggler groups,
 T6 pinned at 257/288, zero sigma_1 collisions, plus a per-node kappa-identity
 check -- and the old-convention recount that settles the T6 provenance recorded
 in Honesty above) -- that failed to refute the claim. Two findings were folded
-in: the (a3) display in _proof.md now shows the correct halved shape-form (the
+in: the (a3) display in _proof.md shows the correct halved shape-form (the
 affine claim was never at risk; the evidence checks the 6N form, which is a
 correct equivalence), and the census harness's straggler-group constant was
 renamed to say what it is. The review's forward census is retained verbatim as

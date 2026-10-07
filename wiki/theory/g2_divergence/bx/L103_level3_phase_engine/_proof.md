@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:10:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:38:34Z
 ---
 
 # theory/g2_divergence/bx/L103_level3_phase_engine/_proof
@@ -200,8 +200,8 @@ Via the grade-transfer pipeline of
 as in L95's corollary: the periodic roots are covered by the pipeline's
 cycle witnesses, whose ratio-16 certificates are exponent-independent,
 so the level-2 application members -- genuine T (from 8), T_minus (from
-2, 14, 50), S_W (from 20 and 4; level-3 labels per the S_W package's
-variants, [[theory/g2_divergence/kl/L99_sw_full_package/_index|L99]]) -- carry
+2, 14, 50), S_W (from 20 and 4; level-3 labels per the S_W package,
+[[theory/g2_divergence/kl/L99_sw_full_package/_index|L99]] (i)) -- carry
 native KL-Count(gamma_3, c'_3) at
 every unit root, with the CONVERTED constant
 

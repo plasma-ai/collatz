@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-10-02T19:31:11Z
+updated: 2026-10-07T19:42:34Z
 ---
 
 # theory/spine_potential
@@ -60,8 +60,10 @@ gauged size potential, with verified base cases -- implies that
 every C-orbit reaches 1. The finite-obligation framework theorem.
 Proved; map: Syr -> C.
 
-[[theory/spine_potential/L27_schema_v1_impossibility/_index|L27_schema_v1_impossibility/]]: L27 (schema v1 impossibility): no schema-v1 certificate exists for
-any potential n^alpha * gamma(n mod 2^tau) -- the trailing-ones
+[[theory/spine_potential/L27_schema_v1_impossibility/_index|L27_schema_v1_impossibility/]]: L27 (schema v1 impossibility): for every alpha > 0 the potential
+n^alpha * gamma(n mod 2^tau) strictly increases over every L-block
+window from odd n with t(n) >= L + max(tau, 1), and no schema-v1
+certificate (the alpha = 1 member) exists -- the trailing-ones
 chains (integer shadows of the 2-adic fixed point -1 of T) defeat
 every finite partition, every window choice, and every
 bounded-depth gauge. Proved; map: Syr.

@@ -93,7 +93,7 @@ status: proved
 tier: 0
 depends_on: [L289, L29, L30, L31]
 created: 2026-07-23T21:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:36:07Z
 ---
 
 # theory/wall/foundations/L290_mahler_windows_level_blind
@@ -133,10 +133,11 @@ yield a contradiction. What one C-step does to the coefficient data
 being windowed is the exact bookkeeping of
 [[theory/wall/foundations/L289_exact_mahler_data/_index|L289]], whose slope
 dictionary says the same thing from the coefficient side: residue
-level is a TAIL invariant, so finite windows never see it. The
-kill is unconditional -- the pair and the witness exist regardless
-of the truth of the conjecture, and no step assumes a divergent
-orbit exists.
+level m forces a coefficient-tail decay slope of at least 1/2^(m-1),
+so level is a TAIL invariant that no finite set of Mahler
+coefficients determines. The kill is unconditional -- the pair and
+the witness exist regardless of the truth of the conjecture, and no
+step assumes a divergent orbit exists.
 
 **Conventions.** C is the charter map; the itinerary conjugacy pi to
 the golden-mean subshift Sigma_GM, the parity recoding psi (0 -> 0,
@@ -158,10 +159,10 @@ on the Z_2/shift side; (3b), (4), (5) are integer-side and
 unconditional.
 
 **Scope.** The kill covers finite windows only. The quantities NOT killed are
-tails: coefficient decay slopes (= residue levels, the L289 dictionary), full
-itinerary languages, and the empirical-limit statistics V(s) itself. Any
-Mahler/Fourier foothold on the divergence problem must therefore be a
-TAIL-functional rigidity statement -- see the
+tails: coefficient decay slopes (bounded below by the residue level, the L289
+dictionary), full itinerary languages, and the empirical-limit statistics V(s)
+itself. Any Mahler/Fourier foothold on the divergence problem must therefore be
+a TAIL-functional rigidity statement -- see the
 [[research/wall/foundations/mahler_windows_level_blind_l290/doors/tail_functional_survivors/_index|survivors
 door]]. Barrier discipline: as an impossibility-of-method statement this SHOULD
 and does transfer to cousin maps -- for 3n-1 the same construction runs verbatim
@@ -185,7 +186,9 @@ Y-invariance, and the level-m fullness construction are all checked in exact
 arithmetic. Recorded at tier 0 by its author; the
 [[research/wall/foundations/mahler_windows_level_blind_l290/doors/estate_verification/_index|estate_verification
 door]] holds the standing demand for an independent adversarial verification of
-this claim together with its data supplier L289.
+this claim. The door posed the demand for this claim together with its data
+supplier L289; L289's own refutation review, filed on its card, discharges it
+for L289 alone (L289 stands at tier 1), and the demand stands for this claim.
 
 ## Roadmap
 
@@ -198,8 +201,8 @@ this claim together with its data supplier L289.
 - [ ]
   [[research/wall/foundations/mahler_windows_level_blind_l290/doors/estate_verification/_index|estate_verification]]
   (open): the standing demand for an independent adversarial verification of
-  this claim together with its data supplier L289; surviving it warrants tier 1
-  for the pair.
+  this claim, discharged for its data supplier L289 by L289's own record;
+  surviving it, with a grade, warrants tier 1 for this claim.
 - [ ]
   [[research/wall/foundations/mahler_windows_level_blind_l290/doors/tail_functional_survivors/_index|tail_functional_survivors]]
   (open): the only direction the Mahler/Fourier lane can still face -- slopes,
@@ -209,7 +212,7 @@ this claim together with its data supplier L289.
 
 1. Discharge estate_verification first: downstream kills (the L66
    no-linearization terrain) cite the finite-level blindness here, so
-   the tier trigger has fired for the pair.
+   the tier trigger has fired for this claim.
 2. Any new building in the lane goes through tail_functional_survivors:
    a proved rigidity statement consuming tail data AND trace
    positivity; finite windows are dead by this claim.

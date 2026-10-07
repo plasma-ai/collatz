@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: [L3, L73]
 created: 2026-07-23T16:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:28:04Z
 ---
 
 # theory/g0_cycles/L75_ray_zsygmondy
@@ -71,7 +71,7 @@ valuations along a ray are developed in
 
 **Convention.** Pure arithmetic about D(n, k) := 2^n - 3^k, feeding the
 shortcut-T cycle window of L3, the cycle product identity: a positive
-T-cycle with n even steps, k odd steps, and minimum x_min >= B satisfies
+T-cycle of period n with k odd steps and minimum x_min >= B satisfies
 x_min * D = rho, which places (n, k) in W_B. The ratio form of W_B above
 and the cone form 0 < n ln 2 - k ln 3 < k/(3B) define the same set —
 multiply the ratio inequalities by k ln 2 > 0. What a primitive prime
@@ -83,10 +83,12 @@ m >= 1, a^m - b^m has a prime factor dividing no a^j - b^j with
 1 <= j < m, EXCEPT exactly: m = 1 with a - b = 1 (no prime factors at
 all); m = 2 with a + b a power of 2; m = 6 with (a, b) = (2, 1). Citation
 honesty: this three-case exception-LIST form is folklore-shaped — its
-citable carriers are the range form of Bilu-Hanrot-Voutier 2001 (m > 6,
-sharp at 2^6 - 1 = 63 = 7 * 9), their complete defective-pair tables for
-2 <= m <= 30 as corrected by Abouzaid 2006 together with their Theorem 1.4
-(every m > 30 totally non-defective), and Stewart's P-form (Stewart 2013,
+citable carriers are the range form m > 6 (sharp at 2^6 - 1 = 63 =
+7 * 9), which Bilu-Hanrot-Voutier 2001 recall on report page 4 as
+Zsygmondy's and Birkhoff-Vandiver's theorem rather than as their own;
+their complete defective-pair tables for 2 <= m <= 30 as corrected by
+Abouzaid 2006 together with their Theorem 1.4 (every m > 30 totally
+non-defective); and Stewart's P-form (Stewart 2013,
 display (2)): P(a^m - b^m) >= m + 1 for m > 2, which absorbs the
 (2, 1, 6) exception exactly (P(63) = 7 = 6 + 1). The corrected
 small-index tables are Abouzaid's Théorème 4.1

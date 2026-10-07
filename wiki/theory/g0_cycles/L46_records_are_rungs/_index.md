@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: [L6]
 created: 2026-07-23T16:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:29:11Z
 ---
 
 # theory/g0_cycles/L46_records_are_rungs
@@ -149,7 +149,7 @@ retire the whole block. The bound is the ladder-exact form of the classical
 Eliahou-style cycle-length bounds, independently derived and certificate-backed.
 The record values and the additivity identity are exact; no statement here
 depends on floating-point computation. Author-recorded (tier 0): no independent
-verification record (revision, scope, verdict) is retained under
+verification record (paths, date, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
 
 **Literature.**
@@ -175,7 +175,7 @@ the vocabulary the counting stratum runs on]].
   unconditionally by exact block additivity; T7's conditional cycle-length floor
   certified at both published floors (43 rungs dead, R* genuinely live).
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths, verdict) and
+  verification contract, with its report (subject paths, date, verdict) and
   a distinct grader's grade retained under `evidence/verify/`.
 - [x] The silent block (R*, q_23) settled on
   [[theory/g0_cycles/L46_records_are_rungs/silent_block|silent_block]]:

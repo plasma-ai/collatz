@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:36:44Z
 ---
 
 # theory/g2_divergence/c1/L36_child_count_identity/_proof
@@ -124,8 +124,8 @@ so each odd step shifts the fractional phase by +log_2 3 (mod 1) up to
 the explicit perturbation 0 < -log_2(1 - y) <= 2y at
 y = 2^{-(eps+2t)}/u <= 1/2. The unperturbed skeleton is the irrational
 rotation by log_2 3 mod 1; the perturbation decays geometrically in the
-exponent and in u. This is why no finite partition of the phase circle
-closes the recursion exactly -- and it locates the exact ingredient any
+exponent and like 1/u in u. This is why no finite partition of the phase
+circle closes the recursion exactly -- and it locates the exact ingredient any
 exact cover must consume. Whether every state built from residues plus a
 bounded integer summary of this phase fails like (IV)(b)'s tested forms
 is an explicit conjecture outside this lemma (see the doors); it is not

@@ -49,7 +49,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T06:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:30:10Z
 ---
 
 # theory/wall/strips/L320_pinch_width_classification
@@ -110,9 +110,10 @@ is emptiness of all realizations at once, and the width-L3 stratum
 is named, not excluded (its tail-level exclusion for integral
 orbits is L362's content, under L362's own scope). The entropy
 bound in (d) is asserted only for rational B in (L3/2, 1]; the
-measured values match the bound to 3-4 decimals there (0.00550
-vs 0.00554 at B = 51/64, 0.26200 vs 0.26186 at B = 1) and only >=
-is claimed. One earlier one-line compression of this row dropped
+measured finite-length DP slopes match the bound to 3-4 decimals
+there (0.00550 vs 0.00554 at B = 51/64, 0.26200 vs 0.26186 at
+B = 1; the reading just below the bound at B = 51/64 is
+finite-length error, not a violation) and only >= is claimed. One earlier one-line compression of this row dropped
 the (L3/2, 1] scope; the statement above restores it, and the
 evidence exhibits the out-of-scope failure at B = 2 explicitly.
 

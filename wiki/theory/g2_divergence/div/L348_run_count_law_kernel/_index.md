@@ -61,7 +61,7 @@ tier: 0
 depends_on:
   - L335
 created: 2026-07-24T01:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:29:35Z
 ---
 
 # theory/g2_divergence/div/L348_run_count_law_kernel
@@ -116,7 +116,7 @@ in-tree reconstruction that
 [[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]]
 ranks first on its roadmap: summing the per-word covers over the
 no-run-1^{B+1} word language -- counted by exactly the (B+1)-bonacci
-F_B that L542 quotes at registry standing -- would reproduce its
+F_B that L542 quotes at author-recorded standing -- would reproduce its
 bounded-depth occupancy cap on every window [P, 2P) rather than only
 dyadic blocks. The hook is prospective; L542 upgrades nothing until
 that assembly is written and audited.
@@ -165,10 +165,17 @@ and both filed on their own terms.
 never by replacement: L335(c)/(d)/(e) remain true as stated. At and
 beyond L3(j), the cap <= L here is at least as small as the
 L335(c) value 2^{j-E_min(L)} + L and the L338(b) value
-2^{j-E_dyn(L)} + L; below L3(j) the exponential terms here carry
-the prefactor L and the block forms are smaller. Three forms of one
-law now stand -- L335(c), L338(b), and this cap -- and consumers
-cite the pointwise minimum.
+2^{j-E_dyn(L)} + L. Below L3(j) the exponential term here carries
+the prefactor L, and the L338(b) form is never larger than this
+cover there (2^{j-E_dyn(L)} < 2^{j+1}/3^{L-1}); the L335(c) form is
+at most this cover for every dyadic j <= 121 but not at every j --
+the first exception is j = 122, L = 78, where this cover gives
+78 (1 + 1) = 156 and L335(c) gives 2^7 + 78 = 206. The statement's
+supersession clause and _proof.md section 4 read the L335(c) form
+as smaller throughout below L3(j); that reading was found false at
+this exception on 2026-10-07, and the law itself is unaffected.
+Three forms of one law stand -- L335(c), L338(b), and this cap --
+and consumers cite the pointwise minimum.
 
 **Recorded computation records (earlier record; page-only, no rows;
 quoted with provenance).** Three records accompany the source

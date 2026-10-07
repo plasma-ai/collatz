@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:45:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:32:55Z
 ---
 
 # theory/g2_divergence/gf/L180_pinning_package/_proof
@@ -271,7 +271,7 @@ eventually periodic subset of N has bounded gaps. **QED.**
 
 *Remark (where the ratio set enters).* The H_T family has one-step
 coefficient ratios accumulating at {1, 2} -- disjoint from the
-orbit ratio data {1/2} u (a, a + 1] (C-norm). The counterexample
+orbit ratio data {1/2} u (a, a + 1] (C-norm, k = 1). The counterexample
 does not touch ratio-restricted criteria; it proves such a
 restriction is NECESSARY. The 3-versus-5 discriminant of any future
 positive result must therefore live in the ratio-set / margin data

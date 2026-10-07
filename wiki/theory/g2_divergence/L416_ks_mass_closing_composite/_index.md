@@ -3,8 +3,9 @@ name: theory/g2_divergence/L416_ks_mass_closing_composite
 desc: |
   L416 — REFUTED AS WRITTEN: its blanket assertion that the
   financing inputs have no claim card of their own here is false
-  because L536--L539 stand at tier 0. The mathematical core is not
-  refuted; qualified successor: L565.
+  because L536--L539 stand at tier 0. Successor: L565, whose own
+  unconditional form was refuted as stated and re-scoped in place to a
+  conditional KS-mass cashing lemma.
 tags: []
 sources: []
 id: L416
@@ -52,7 +53,7 @@ depends_on:
   - L330
   - L343
 created: 2026-07-24T11:54:19Z
-updated: 2026-09-17T18:00:24Z
+updated: 2026-10-07T19:34:01Z
 ---
 
 # theory/g2_divergence/L416_ks_mass_closing_composite
@@ -83,9 +84,18 @@ wedge kill), [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]]
 (the far-band cap), and
 [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]] (the chain-suffix
 visit cap). The bookkeeping predicate, not the mathematical core, is what
-fails. The corrected whole proposition is
-[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]], author-recorded at tier 0;
-no standing transfers from the quoted inputs. The statement text was reworded
+fails. The corrected whole proposition was filed as
+[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]]; that
+unconditional statement was itself refuted as stated by independent batch
+fresh-context verification (the composed write-up, up-window tail, Lemma-ST
+scope, threshold pin and source-cap defects on L565's defect record), and L565
+carries, re-scoped in place, only a conditional KS-mass cashing lemma under
+five named financing hypotheses, author-recorded at tier 0. No standing
+transfers from the quoted inputs, and no unconditional KS-mass bound or DIV
+closure survives on either row. On 2026-10-07 this paragraph, the description
+and the refutation page were corrected to record L565's re-scope; they had
+presented L565 as the live corrected proposition and the mathematical core as
+unrefuted. The statement text was reworded
 to remove predecessor identifiers and stale standing glosses; its mathematical
 content is unchanged; there is no verification record to update because the
 claim has had no independent verification.
@@ -135,8 +145,9 @@ the factorization
 [[theory/g2_divergence/L393_exact_factorization/_index|L393]](d) the same
 two-band closure would have paid the kill(FD) cell as well. The floor
 itself is held by
-[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0,
-kernel-checked), and the qualified successor of this refuted row is L565.
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0; its
+Lean declaration carries no graded fidelity audit), and the successor of this
+refuted row is L565, re-scoped to a conditional cashing lemma.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter keeps
 L416 on the ledger as one of the four refuted-as-written rows L416--L419, each
@@ -220,8 +231,8 @@ without re-verification.
 
 ## Roadmap
 
-Closed -- the false bookkeeping predicate is refuted above. The corrected
-proposition and live work are carried by
+Closed -- the false bookkeeping predicate is refuted above. The conditional
+cashing lemma that survives and the live work are carried by
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]].
 
 ## Research

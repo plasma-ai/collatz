@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:38:23Z
 ---
 
 # theory/models_computation/L22_sigma_chi_agreement/_proof
@@ -23,7 +23,7 @@ Throughout, T is the shortcut map at (3, +1), and (a_j, rho_j) is
 the prefix data after j steps: T^j(n) = (3^{a_j} n + rho_j)/2^j
 with rho_j >= 0 (proved with the Terras bijection on
 [[theory/models_computation/L20_dk_exactly_regular/_proof|L20's proof
-page]], step 0).
+page]], steps 0-1).
 
 ## Step 1: sigma >= chi always
 
@@ -56,9 +56,10 @@ level j <= 30. There are exactly 1,166,059, distributed over the
 ([[theory/models_computation/L21_fixed_level_obstruction/_index|L21]]
 (ii)), with per-level counts equal to the survivor DP's
 independent prediction f_{j-1}(a_j). For each class, verify
-n_min d_p - rho_p > 0. Result: zero violations; the minimum margin
-per level runs 2 at j = 1, 4 at j = 2, up to 24,159,191,040 at
-j = 29.
+n_min d_p - rho_p > 0. Result: zero violations; the per-level
+minimum margin is 2 at j = 1, 4 at j = 2 and 24,159,191,040 at
+j = 29, and is not monotone in j (438,272 at j = 12, 303,104 at
+j = 13).
 
 ## Step 4: from classes to integers
 

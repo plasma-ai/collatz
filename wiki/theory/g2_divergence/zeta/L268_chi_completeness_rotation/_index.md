@@ -43,7 +43,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:27:41Z
 ---
 
 # theory/g2_divergence/zeta/L268_chi_completeness_rotation
@@ -131,21 +131,23 @@ shapes, runs an independent odd-x cycle sweep against the census,
 and probes falsifiability (corrupted R, ignored sector); `--quick`
 ~0.7 s, full ~3.5 s (documented in the script).
 
-**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
-L268 as the character-completeness rotation of its zeta lane: the
-unconditional census pins the truncated explicit formula consumes]].
+**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter places
+L268, chi-completeness with the rotation identity, on its word/necklace
+line, which prices the cycle-divergence boundary arithmetically]].
 
 **Standing.** Proved: part (a) and part (b)(i) for all (r, E) and
 all odd c != 0, by the self-contained argument in
 [_proof.md](_proof.md); part (b)(ii) is proved conditional on the
 quoted external input P1, and is quarantined -- no sibling claim
 consumes it. The census data at the stated depths is
-machine-certified (three independent engine families in its
-original certification; freshly re-derived here at reduced depth by
-`evidence/main.py`). The statement is an expansion of the row of
-record: the row carries the chi-completeness content (part (a));
-part (b) folds in the old truncation-exactness companion content
-of the same lane, and this sentence declares that fold.
+recorded as machine-certified by an original certification (three
+independent engine families) that is not retained in this
+repository; `evidence/main.py` re-derives it freshly at reduced
+depth and carries the full-depth counts as constants. The
+statement is an expansion of the row of record: the row carries
+the chi-completeness content (part (a)); part (b) folds in the old
+truncation-exactness companion content of the same lane, and this
+sentence declares that fold.
 
 Author-recorded (tier 0): the warrant on this page is the self-contained proof
 in [_proof.md](_proof.md) and the machine evidence under `evidence/`. This card

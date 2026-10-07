@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:32:33Z
-updated: 2026-07-24T02:32:33Z
+updated: 2026-10-07T19:33:14Z
 ---
 
 # Proof of L196
@@ -25,7 +25,7 @@ an exact linear constraint on (alpha, B1, B0) that the certificate
 must satisfy. Throughout, Delta R denotes the scheduled-window
 increment R(x_{k0}) - R(x_0) with k0 = k(x_0), and every response
 below is derived symbolically in t and machine-asserted on committed
-grids with members reaching 2^196-2^207; affineness in t is certified
+grids with members reaching 2^196-2^216; affineness in t is certified
 along explicit floor-period subsequences (t running through an
 arithmetic progression on which floor(c log2 x_0) advances by a fixed
 integer per step), all non-{x, x+1} reads of U_PRIMARY are pinned
@@ -101,7 +101,7 @@ Combine (3) and (4) with weights (1 - c) and 1: (3) gives
 
 alpha <= 0 and alpha > 0 is a contradiction. The machine leg asserts
 the closure over exact symbolic L3-pairs at c in
-{1/5, 1/3, 1/2, 2/3, 4/5}; the algebra above is one line and symbolic
+{1/3, 1/2, 2/3, 3/4, 9/10}; the algebra above is one line and symbolic
 in c, so the finite grid is illustration, not the carrier of
 uniformity.
 
@@ -125,12 +125,13 @@ and D_{x+2} = -(t + 1) grows (machine-checked: -163, -167, -171,
 -175 at t = 162..174). The combination of (1) and (2) then yields
 only alpha(L3 - 1) <= beta_{x+2}, which a certificate can satisfy
 with beta_{x+2} > 0 free — the four rows no longer close. This is
-precisely the family-tuned-observable failure genre recorded on L167
-(its erratum F-D1-BN1). Re-basing the jump family at j >= 2 restores
-a constant D_{x+2} read (machine-checked), and any finite U spoils
-only finitely many j, so the unrestricted-U form is plausibly
-recoverable by family re-basing — but that recovery is not proved
-here, and the claim does not assert it.
+precisely the family-tuned-observable failure whose correction L167's
+standing records (window-length-tuned forms u = c(x + 2^K)).
+Re-basing the jump family at j >= 2 restores a constant D_{x+2}
+read (machine-checked), and any finite U spoils only finitely many
+j, so the unrestricted-U form is plausibly recoverable by family
+re-basing — but that recovery is not proved here, and the claim
+does not assert it.
 
 ## Which wall the candidate hit
 

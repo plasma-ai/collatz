@@ -6,7 +6,7 @@ desc: |
   window [0, log2(1+tau)+1] on prefix-subcritical words; the
   end-class injection and its excess-pattern repair; LD/LD-X tails
   at general c_0; the departure kernel (4/7,1/7,1/7,1/7),
-  irreducibly conditional on 2-adic uniformity; a rational Gibbs
+  conditional on 2-adic uniformity of the entry; a rational Gibbs
   certificate for theta* <= 0.3592. SBC is a lead, not asserted.
   Proved, tier 0; map: M_{3,c}, both signs, Syracuse block form.
 tags: []
@@ -111,7 +111,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-27T12:31:08Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:42:34Z
 ---
 
 # theory/wall/wallk/L563_mirror_calculus_package
@@ -122,7 +122,7 @@ updated: 2026-09-05T00:54:50Z
 integrality, no even intermediate); the shifted SI identity, its
 telescope and tight Q_w bound; the end-class unit and forced
 backward reconstruction with excess-pattern repair; the LD tail
-from the injection; the departure kernel with its irreducibility;
+from the injection; the departure kernel with its mod-32 failures;
 the Gibbs weak-duality lemma with rational certificate; and the
 general-c_0 tails from letterwise carry bounds, with the
 wider-alphabet failure of the binary-strength form.
@@ -158,13 +158,16 @@ parity-vector territory (Terras; the shared tools package ships `class_word`,
 the Terras bijection) and is cited, never claimed as new. One component of the
 intended source package — the SBC refutation — is not here and is deliberately
 outside the statement; it is recorded as a lead with its missing definitions
-named, and the roadmap carries it.
+named, and the roadmap carries it. On 2026-10-07 the proof's clause-(e)
+paragraph and this card's description were aligned with the repaired (e): they
+claim only the two displayed modulo-32 failures, not irreducibility.
 
 **Two neighbors, cited not re-proved.** L545's counting law
 `N_tau(Y) <= 2 Y^(log_3 2)` is a strictly sharper *aggregate* statement than
-(d) and is the right cite for any Archimedean count; (d) is a different,
-slack-indexed tail. L564 carries the exit leg's census certificates on the
-binary alphabet and shares (c)'s conventions verbatim.
+(d) and is the right cite for any Archimedean count; L545 quotes it at
+author-recorded standing, with `N_tau(Y)` not defined in this corpus. (d) is a
+different, slack-indexed tail. L564 carries the exit leg's census certificates
+on the binary alphabet and shares (c)'s conventions verbatim.
 
 **Provenance.** L563 is a fresh filing by reconstruction; nothing here
 imports a grade.

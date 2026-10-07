@@ -303,7 +303,7 @@ status: proved
 tier: 0
 depends_on: [L29, L328, L379, L591]
 created: 2026-07-30T06:40:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-07T19:35:08Z
 ---
 
 # theory/g1_tower/L610_two_run_hop_ceiling
@@ -349,11 +349,17 @@ and on a divergent orbit that caps how many such hops there can ever be.
 envelope steps of §3(a) and the fixpoint lemma's threshold inequalities
 `A >= 10` and `v >= log 4 + 2 log v` at `v = 21`; that
 `Psi_0(M)` dominates the envelope's crossover at `M = 1, 3, 31, 10^3, 10^6,
-10^12, 10^30, 10^100`; that the §3(c) refinement is monotone and reaches the
-crossover; the §3(b) linear certificate at `9.5*10^13` for all `M <= 10^100`
-(and the least coefficient on a `5*10^11` grid, `9.4*10^13`); the
-`eps < 1.4*10^{-8}` and tail `< 10^{-12}` certificates behind (5.3); the
-(C.2) constant-branch threshold above `21301`; and negative controls — the
+10^12, 10^30, 10^100`; that the §3(c) refinement is monotone, stays at or
+above the crossover and ends within a factor 2 of it; the §3(b) point
+comparison at `9.5*10^13` for all `M <= 10^100` (it computes the least
+coefficient on a `5*10^11` grid, `9.4*10^13`, without gating it; the
+`9.4*10^13` point and slope certificates behind (3.2) are
+`resolve_recheck.py`'s); the `eps < 2*10^{-8}` (at `d = 10^100`) and tail
+`< 10^{-12}` certificates behind (5.3), the `1.4*10^{-8}` endpoint bounds
+that §5 quotes being `resolve_recheck.py`'s; the (C.2) constant-branch
+coefficient `>= 21300` (its leg compares against the upper enclosure of
+`10 - delta`; the correctly directed `theta_at_least_21301` leg is
+`resolve_recheck.py`'s); and negative controls — the
 plan-era coefficient `7.5*10^13` FAILS the same linear certificate, a
 `K/1000` mutation is refuted by the envelope, and every realized
 bounded-bank hop in the door's seed battery respects the displayed ceiling.
@@ -421,8 +427,8 @@ hypothesis, and constant in the repaired statement traced to its proof
 or evidence line; no orphan claims. The statement's glosses "tier 1 —
 read live" on L328 in §2 and "L328, tier 1, read live" in §6 match the
 live ledger again: L328 read tier 0 from 2026-09-17, when it was lowered,
-until the record `evidence/verify/refutation_review/` on its
-own card returned it to tier 1.
+until the record filed on 2026-09-18 under
+`evidence/verify/refutation_review/` on its own card returned it to tier 1.
 
 The paragraph below records the pre-pass verification state, kept for
 the record. The statement survived two same-chain fresh-context

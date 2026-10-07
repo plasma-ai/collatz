@@ -37,7 +37,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:27:41Z
 ---
 
 # theory/wall/adelic/L219_halo_law
@@ -107,8 +107,9 @@ rather than the cycle-bound literature.
 shortcut steps. The twin here is indexed by the sign d directly, NOT
 by negation: x_d(V) may be any 2-adic integer, and the realized 3n-1
 cycles appear at d = -1 as positive integers (1, 5, 17 and their
-orbits). Words are plain (not pointed): any V in {0,1}^A is
-admissible, including the all-zeros word (whose fixed point is 0).
+orbits). Words are plain (not pointed): any V in {0,1}^A with A >= 1 is
+admissible, including the all-zeros word (whose fixed point is 0);
+the empty word is excluded, since Delta = 0 there.
 The agreement length ell is computed on one-sided infinite words;
 V^infinity is the A-periodic word repeating V. The valuation v2 on
 Z_2 takes v2(0) = infinity. The append recursion C(V v) =
@@ -117,12 +118,17 @@ form and the recursion are interchangeable.
 
 **Attribution.** The underlying isometry — parity agreement equals
 2-adic proximity, so the shortcut map is conjugate to the shift on
-{0,1}^infinity — is the folklore 2-adic conjugacy observed by
-Bernstein and Lagarias
-([[../library/bernstein_lagarias_1996_conjugacy_map/bernstein_lagarias_1996_conjugacy_map.pdf|the
+{0,1}^infinity — is the 2-adic conjugacy of the shortcut map with the
+shift that Bernstein and Lagarias (1996) print: they record it as
+constructed several times, apparently first in Lagarias (1985)
+(page 2, with Phi^{-1} given by the parity itinerary in (1.5)), and
+their Corollary A.3 (page 13) makes such a solenoidal bijection a
+2-adic isometry
+([[../library/bernstein_lagarias_1996_conjugacy_map/_index|the
 analytic shelf's held Bernstein–Lagarias conjugacy card]] is the
 attribution's source — attribution only; the proof here is
-self-contained). The halo law is that isometry read at the
+self-contained, and the paper treats d = +1, the d = -1 twin falling
+under its ax + b generalization). The halo law is that isometry read at the
 branch fixed points x_d(V), which is what makes the discrepancy
 Delta(V) y - d C(V) — the S-unit form whose vanishing is cycle
 existence — word-computable.
@@ -156,6 +162,10 @@ precision 3A + 32); the window-distance formula and the
 depth-blindness witness packages of the walled door and the
 wild-prime counterexamples of the open door are re-derived and
 checked exactly.
+Correction (2026-10-07): the Attribution paragraph formerly called
+the isometry a folklore conjugacy observed by Bernstein and Lagarias;
+their paper records it as constructed several times, apparently
+first by Lagarias (1985), and the paragraph now says so.
 
 ## Roadmap
 

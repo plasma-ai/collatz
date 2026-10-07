@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:34:24Z
 ---
 
 # theory/g0_cycles/L368_locked_block_exclusion/_proof
@@ -245,8 +245,8 @@ contraction, hence equals its fixed point. QED
 In h-language the gap cycle's q points are strict down-crossings and the
 genuine cycle's q points strict up-crossings, alternating around the
 circle -- the parity ledger balanced at death blocks, one-sided at free
-blocks; this alternation is machine-checked exactly at every certified
-lock in evidence.
+blocks; this alternation is machine-checked exactly at every lock
+through j = 13 in evidence.
 
 ## 10. Theorem S: the dichotomy
 

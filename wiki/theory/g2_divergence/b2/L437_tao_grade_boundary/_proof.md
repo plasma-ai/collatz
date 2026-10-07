@@ -12,7 +12,7 @@ tags: []
 sources:
   - https://arxiv.org/abs/1909.03562
 created: 2026-07-23T23:05:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:38:34Z
 ---
 
 # theory/g2_divergence/b2/L437_tao_grade_boundary/_proof
@@ -30,10 +30,12 @@ witnesses S* per
 [[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]] and S_W,
 S_W(m) per [[theory/g2_divergence/b2/L49_two_track_witness/_index|L49]].
 The sole external input is Tao's almost-bounded-values theorem
-(arXiv 1909.03562), consumed in Step 3 of (alpha-3) below in the
-form: for every f : Z_{>=1} -> R_{>0} with f(N) -> infinity, the
-minimum value of the Collatz orbit of N is below f(N) for almost all
-N in logarithmic density. The convention bridge in that step makes
+(arXiv 1909.03562), consumed in Step 3 of (alpha-3) below, and through
+that step in (alpha-4), in the form: for every
+f : Z_{>=1} -> R_{>0} with f(N) -> infinity, the minimum value of the
+Collatz orbit of N is below f(N) for almost all N in logarithmic
+density -- the positive-f case of the source's statement, which takes
+any real-valued f. The convention bridge in that step makes
 the consumption robust to which of the three orbit conventions
 (full map C, shortcut map T, Syracuse map) the statement carries,
 and to whether "almost all" ranges over odd integers or all.
@@ -190,7 +192,8 @@ increasing map Z_{>=1} -> Z_{>=1}).
   (5/4) inf_{T0}(n) + 1. If x is bad then (using g(n) >= n and
   monotonicity, f~(g(n)) >= f~(n)) n is genuine-bad for
   f''(n) := max((4/5)(f~(n) - 1), 1) -> infinity. The max keeps f''
-  POSITIVE as the cited f-form requires -- the raw (4/5)(f~ - 1) is
+  POSITIVE, as the consumed form above takes f (Theorem 1.3 itself
+  takes any real-valued f) -- the raw (4/5)(f~ - 1) is
   <= 0 wherever f~ <= 1 -- and costs nothing: orbit values lie in
   Z_{>=1}, so inf_{T0} >= 1 unconditionally and the bad-set
   inclusion survives on the finite segment where the max binds. Log
@@ -244,7 +247,7 @@ phi_F({1, 2}) = {3, 4}.
   x = phi(n) has phi(inf_{T0}(n)) = inf-values(x) >= f~(x) >=
   f~(n), so n is genuine-bad for f_G := f~/(2m) (G-track) resp.
   f_F := max((5/6)(f~ - 2), 1) (F-track), both -> infinity and both
-  POSITIVE as the cited f-form requires (f_G is positive outright;
+  POSITIVE, as the consumed form above takes f (f_G is positive outright;
   the raw (5/6)(f~ - 2) is <= 0 wherever f~ <= 2, so cap at 1 --
   the cap costs nothing since orbit values lie in Z_{>=1}, hence
   inf_{T0} >= 1 unconditionally and the bad-set inclusion survives

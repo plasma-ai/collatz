@@ -69,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L15, L16, L88, L89]
 created: 2026-07-23T22:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:26:17Z
 ---
 
 # theory/g2_divergence/realization/L113_level3_density_barrier
@@ -198,7 +198,7 @@ convicting red and fast; and mounted original attacks (a full independent
 concrete instance, and the odd-edge chain-length pin) that failed to refute the
 claim. The review discovered the sweep minimum is an exact 9-WAY TIE per sign
 with the tie sets mirror-equivariant under sigma_+(a) = -sigma_-(-a) -- a
-stronger end-to-end L16 corroboration than optimum-to-optimum, now recorded in
+stronger end-to-end L16 corroboration than optimum-to-optimum, recorded in
 [_proof.md](_proof.md) and checked tie-aware in the evidence (the statement is
 unaffected: it claims existence and the minimum value). The review's harness is
 retained verbatim under
@@ -218,7 +218,7 @@ as a reviewer leg, without a report or grade, so it confers no tier.
 - [ ] M*_3(-1) unchecked against the enrichment axiom (viii); the
   (viii)-enriched level-3 question is open, as at levels 1 and 2.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths, verdict) and
+  verification contract, with its report (subject paths, date, verdict) and
   a distinct grader's grade retained under `evidence/verify/`; the reviewer
   harness retained there is a leg, not a report.
 

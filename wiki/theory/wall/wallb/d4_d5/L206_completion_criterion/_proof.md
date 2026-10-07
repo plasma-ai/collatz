@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:30:10Z
 ---
 
 # theory/wall/wallb/d4_d5/L206_completion_criterion/_proof
@@ -47,9 +47,10 @@ telescope and v_r = 1 leaves
 2^E = q^r v_0 + c rho(V),
 
 equivalently the margin identity m'(V) = 2^E - q^r v_0 = c rho(V).
-The q = 3 case is the known-input section of
-[[theory/wall/wallk/L185_blind_bar_attainment/_index|L185]] verbatim; the
-general-q argument is the identical word arithmetic.
+The q = 3 case is clause (I) of
+[[theory/wall/wallk/L185_blind_bar_attainment/_index|L185]] with its margin
+identity, verbatim; the general-q argument is the identical word
+arithmetic.
 
 ## Lemma B (completion criterion)
 

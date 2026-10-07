@@ -53,7 +53,7 @@ status: proved
 tier: 0
 depends_on: [L12, L14]
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:36:44Z
 ---
 
 # theory/g2_divergence/c1/L36_child_count_identity
@@ -129,8 +129,8 @@ full and proves (IV) by explicit verified witnesses plus the uniform size
 mechanism (an existential claim with a verified witness is a complete
 proof). `evidence/main.py` checks (I) against brute enumeration on
 adversarial boundary cutoffs for both signs; (II) against brute per-class
-counts for h = 1, 2, 3; the level-up determination and the uniform
-insufficiency witness for h <= 7; (III) on constructed full windows;
+counts for h = 1, 2, 3; the level-up determination exhaustively at
+h = 1, 2 and the uniform insufficiency witness for h <= 7; (III) on constructed full windows;
 (IV)(a) at K = 1..4; (IV)(b) at five witnesses plus the cousin triple;
 (V) verbatim at h = 1, 2; and a tree-level composition census -- summing
 (I) over the odd tree above root 1 (with

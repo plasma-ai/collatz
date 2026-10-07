@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:15:58Z
-updated: 2026-07-23T23:15:58Z
+updated: 2026-10-07T19:34:02Z
 ---
 
 # Proof of L253 (margin-Collatz lemma + three-way comparison)
@@ -154,11 +154,12 @@ read suffices.
 ## Machine leg
 
 `evidence/main.py` checks, in exact integer arithmetic: the loop-iff
-census on walked q in {3, 5, 7, 9, 17} both signs plus the 2-power
-sets to q <= 33 (composite 15 included); the append law rho' =
-q rho + 2^E, v_0' = v_0 on walked appends across all loop-admitting
-walked pairs, including the repair witness q = 5, c = -1, word (6)
-with rho' = 69; margin fixed points s = c at every admitting walked
+census by direct backward search at every odd q <= 33, both signs,
+with the admitting sets {3, 5, 9, 17, 33} (c = -1) and
+{3, 7, 15, 31} (c = +1), composite 15 included; the append law rho' =
+q rho + 2^E, v_0' = v_0 on walked appends at the loop-admitting
+pairs with q in {3, 5, 7, 9, 15, 17}, including the repair witness
+q = 5, c = -1, word (6) with rho' = 69; margin fixed points s = c at every admitting walked
 pair and the q = 3-only Collatz-step forms; the corner-family walk
 t = 1..12 full (t = 1..4 quick) with the pairing identities v_2(v + v_0) = 2t,
 v_2(v_0 - v) = 1; the last-letter invariance sweep and the

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:34:53Z
 ---
 
 # theory/models_computation/L51_per_residue_affine_impossibility/_proof
@@ -131,10 +131,8 @@ lcm(M, M') is a harmless upper bound.) This closes the whole
 finite-modulus affine ladder at once -- every M, including every
 power of 2; the mod-2 instance is the exact cone computation of
 [[theory/models_computation/L43_affine_measure_unsat/_index|L43]],
-and
-[[theory/models_computation/L43_affine_measure_unsat/_index|L43]]'s
-conjecture that every finite-modulus refinement
-fails likewise is resolved by this corollary.
+whose post-mortem expects every finite-modulus refinement to fail
+likewise; this corollary proves it.
 
 **(K2) Arctic and tropical matrix interpretations.** By
 [[theory/models_computation/L41_trajectory_forcing_kill/_index|L41]]'s

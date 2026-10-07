@@ -44,7 +44,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T20:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:34:24Z
 ---
 
 # theory/g0_cycles/L368_locked_block_exclusion
@@ -106,7 +106,7 @@ L183); neither statement consumes the other.
 
 **How to verify.** Re-run
 [[theory/g0_cycles/L368_locked_block_exclusion/evidence/_index|evidence/]]
-(`main.py --quick` ~ 0.4 s; full ~ minutes): letter forcing and the integer
+(`main.py --quick` ~ 5 s; full ~ 2-6 min): letter forcing and the integer
 sandwich exhaustively at small blocks both signs, the word combinatorics
 and all-rotation coprimality with the twin loophole exactly located, the
 Catalan endgame both branches, direct in-block inventories, the circle-map
@@ -115,23 +115,27 @@ blocks j = 2..13 (backchain death, arc structure, the genuine cycle
 rebuilt independently from the Christoffel word, the alternating zero
 census), and frontier corroboration at the recorded exact-grade lock
 parameters. Then read [_proof.md](_proof.md), which is self-contained: the
-integer exclusion needs only secs 2-6; Lambda/E/S need only the map facts
-re-proved in sec 7.
+integer exclusion needs only secs 2-5 (sec 6 the twin); Lambda/E/S need only
+the map facts re-proved in sec 7.
 
-**Standing.** Proved, with the proof re-derived from scratch on this page and
-every machine leg re-run here. The lock frontier rows are bookkeeping of record,
-not premises: the exclusion theorem is uniform in j and consumes no lock
-certificate. The frontier grades are kept honest -- "exact" certifies the locked
-cycle's Christoffel system exactly; the death half of those locks is interval
-grade; j = 21/22 exact upgrades were run but never credited (progress lines
-only, no PASS record), and they stay uncredited here; j = 25 is a negative (no
-death found within the recorded cap), not a claim either way. Re-running the
-deepest frontier certificates step-for-step requires compiled big-integer
-arithmetic (the record's route); the evidence here re-derives every lock through
-j = 13 exactly and corroborates the deep frontier at the recorded parameters
-(closure, slope, in-blockness at sampled rotations). Author-recorded (tier 0):
-no independent verification record (revision, scope, verdict) is retained under
-`evidence/verify/`; the standing rests on the proof and evidence named here.
+**Standing.** Proved, with the proof re-derived from scratch in
+[_proof.md](_proof.md) and every machine leg re-runnable in `evidence/`. The
+lock frontier rows are bookkeeping of record, not premises: the exclusion
+theorem is uniform in j and consumes no lock certificate. The frontier grades
+are kept honest -- "exact" certifies the locked cycle's Christoffel system
+exactly; the death half of those locks is interval grade; j = 21/22 exact
+upgrades were run but never credited (progress lines only, no PASS record), and
+they stay uncredited here; j = 25 is a negative (no death found within the
+recorded cap), not a claim either way. Re-running the deepest frontier
+certificates step-for-step requires compiled big-integer arithmetic (the
+record's route); the evidence here re-derives every lock through j = 13 exactly
+and corroborates the deep frontier at the recorded parameters (gcd(p, q) = 1 and
+D positive, the letter sum, and in-blockness with matching letters at x_0 and
+sixteen sampled rotations; no step-by-step closure). Author-recorded (tier 0):
+no independent verification record (paths, date, scope, verdict) is retained
+under `evidence/verify/`; the standing rests on the proof and evidence named
+here. Statement item (vii) lists only j = 18, 20, 23 among the exact-grade
+locks; the record also holds j = 17 and 19 at exact grade (noted 2026-10-07).
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the exclusion front: the unconditional,
@@ -143,7 +147,7 @@ exclusion that widens the front beyond the W92* crown]].
 - [x] Single-block exclusion proved unconditional, uniform in j and in cycle
   length -- the Poincare import eliminated, not repaired.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths, verdict) and
+  verification contract, with its report (subject paths and date, verdict) and
   a distinct grader's grade retained under `evidence/verify/`.
 - [x] Lock trichotomy settled as a dichotomy (Theorems Lambda, E, S);
   twin inventory exactly {1} and {5, 7}.

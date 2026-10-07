@@ -51,7 +51,7 @@ status: proved
 tier: 0
 depends_on: [L133, L14, L36, L55]
 created: 2026-07-23T21:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:28:42Z
 ---
 
 # theory/g2_divergence/c1/L152_straggler_nonemptiness
@@ -145,7 +145,8 @@ independent review names this claim as its subject. This card
 describes a fresh-context refutation review that -- with the declared
 K(b) presentational repair scrutinized hardest and found genuine (a
 fixed K = 120 serves only bounded b; the window-width argument forces
-K ~ 1.585b and nothing mathematical changes) -- matched the filed
+K to grow with b, K ~ 1.585b suffices, and nothing mathematical
+changes) -- matched the filed
 statement to the row clause-for-clause; re-derived the proof by hand
 (the frac normal form with its child-scale identity and B_1 pullback,
 Lemma A coprimality, the 1/40 separation with tail bands, Lemma B, the
@@ -162,7 +163,10 @@ Two review findings are folded in: the Selector paragraph's exclusion
 display in [_proof.md](_proof.md) is repaired (its inflated chain read
 10u < 8u; the un-inflated route closes), and the
 tautological-after-dedup distinctness checks are closed by the census
-that harness runs.
+that harness runs. On 2026-10-07 the proof's Remark 2 and the
+parenthetical above were corrected: the window-width condition forces
+K to grow with b, and linear growth K ~ b log2 3 suffices; it does
+not force linear growth.
 
 ## Roadmap
 
@@ -171,7 +175,7 @@ that harness runs.
   door, reduced there to a separation statement between filtration generations.
 - [ ] Tier 1 needs a retained record under `evidence/verify/` of an
   independent fresh-context refutation review -- a report naming its subject
-  revision and paths with its verdict, and a grade by a separate grader; the
+  paths and date with its verdict, and a grade by a separate grader; the
   retained reviewer harness under `evidence/verify/` is a leg, not a report.
 
 **Next:**

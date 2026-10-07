@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-10-07T19:29:09Z
+updated: 2026-10-07T19:42:34Z
 ---
 
 # theory/g2_divergence
@@ -38,8 +38,9 @@ by classical logic and consumes none of its results. Map: T.
 
 [[theory/g2_divergence/L416_ks_mass_closing_composite/_index|L416_ks_mass_closing_composite/]]: L416 — REFUTED AS WRITTEN: its blanket assertion that the
 financing inputs have no claim card of their own here is false
-because L536--L539 stand at tier 0. The mathematical core is not
-refuted; qualified successor: L565.
+because L536--L539 stand at tier 0. Successor: L565, whose own
+unconditional form was refuted as stated and re-scoped in place to a
+conditional KS-mass cashing lemma.
 
 [[theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417_carry_four_gap_reduction/]]: L417 — REFUTED AS WRITTEN: its blanket assertion that the
 composed inputs have no claim card of their own here is false

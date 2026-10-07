@@ -103,9 +103,10 @@ statement: |
   both branches unless c = 0. In backward form at q = 3 the additive
   term per odd step is t = -c/3 and b = -3t = c. (The
   position-dependence consequence -- no single affine change of
-  variable linearizes the map -- is L146's statement, cited not
-  re-claimed; the un-halved odd branch z -> 3z + c is conjugated by
-  w = 2z + c to w -> 3w exactly.)
+  variable linearizes the map -- is recorded in L146's
+  absorption-by-normalization prose, cited not re-claimed; the
+  un-halved odd branch z -> 3z + c is conjugated by w = 2z + c to
+  w -> 3w exactly.)
 
   TRANSPORT-STATUS GUARDRAIL. A CONSUMING verdict measures
   READ-LOAD-BEARINGNESS (the read parameter is load-bearing on each
@@ -139,7 +140,7 @@ status: proved
 tier: 0
 depends_on: [L314, L324]
 created: 2026-07-24T01:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:29:02Z
 ---
 
 # theory/wall/wallb/excursion/L333_consumption_battery
@@ -253,7 +254,7 @@ true read only" rested on the identity alone; the repaired detector runs the
 diagonals at both reads, and the swapped slope fails at every r <= 8, both
 signs, so the CONSUMING verdict survives the stronger detector unchanged. (2)
 The transport-guardrail's break-at-22 constant was imported from L324's tables
-without an in-corpus check; the evidence now computes it in place (first
+without an in-corpus check; the evidence computes it in place (first
 diagonal break exactly at r = 22, 43 < 44). Both repairs are re-derived in the
 retained reviewer legs. The uniqueness legs are grid-solves of the exact
 residuals computed from the maps themselves ((c - b(q - 2))/2 on the odd branch,
@@ -262,6 +263,9 @@ that can fail, not by a restatement. The open face -- whether a
 differently-shaped flip detector could reach a different verdict on some
 instance -- is recorded at
 [[research/wall/wallb/excursion/consumption_battery_l333/doors/flip_detector_shape/_index|doors/flip_detector_shape]].
+On 2026-10-07 the statement's locator for the position-dependence
+consequence was corrected from "L146's statement" to L146's
+absorption-by-normalization prose, where it is recorded.
 
 ## Roadmap
 

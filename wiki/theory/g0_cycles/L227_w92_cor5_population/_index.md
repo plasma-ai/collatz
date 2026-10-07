@@ -36,7 +36,7 @@ status: proved
 tier: 0
 depends_on: [L119]
 created: 2026-07-23T16:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:28:04Z
 ---
 
 # theory/g0_cycles/L227_w92_cor5_population
@@ -112,9 +112,11 @@ on the proof and evidence named here.
 
 **Literature.** The two non-claim pins are shelf-grounded:
 [[../library/barina_2020_convergence_verification/_index|the cycles shelf's Barina card
-grounds C2's computational provenance]] (the held paper documents
-the verification method; the 2^71 record is the project's later
-figure, consumed as a stated hypothesis), and
+grounds C2's computational provenance]] (the held 2020 paper documents
+the verification method and reports verification below 2^68; the 2^71
+floor is the project's later figure, Barina, J. Supercomputing 81:810
+(2025), as L119 records it, not in the held paper and consumed as a
+stated hypothesis), and
 [[../library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
 Simons-de Weger card grounds C7, the printed ceiling band capping
 the scan range]].

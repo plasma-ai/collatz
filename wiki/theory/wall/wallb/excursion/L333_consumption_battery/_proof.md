@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:55:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:29:02Z
 ---
 
 # theory/wall/wallb/excursion/L333_consumption_battery/_proof
@@ -142,8 +142,8 @@ b = -3t = c recovers the same value. The machine legs check the
 linearization exactly (q in {3, 5}, both signs, odd x < 400) and
 grid-solve both residuals over a rational grid containing all
 candidate roots; the position-dependence consequence (no single
-affine substitution linearizes the map globally) is L146's statement
-and stays there. The un-halved odd branch z -> 3z + c is conjugated
+affine substitution linearizes the map globally) is recorded in
+L146's absorption-by-normalization prose and stays there. The un-halved odd branch z -> 3z + c is conjugated
 by w = 2z + c to w' = 2(3z + c) + c = 3(2z + c) = 3w -- exactly
 multiplicative, which is why all sign content of the odd branch
 lives in the halving interaction, not in the tripling.

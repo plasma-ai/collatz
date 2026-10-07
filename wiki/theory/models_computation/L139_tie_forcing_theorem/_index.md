@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: [L17, L18, L138]
 created: 2026-07-23T17:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:37:53Z
 ---
 
 # theory/models_computation/L139_tie_forcing_theorem
@@ -190,7 +190,7 @@ tree.
 - [x] Proved, self-contained elementary number theory (only
   Corollary MS consumes L138 and the tag-system context).
 - [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
-  revision and paths, an independent fresh-context reviewer's report with its
+  paths and date, an independent fresh-context reviewer's report with its
   restatement, attacks and verdict, and a grade by a grader distinct from author
   and reviewer; the review this card describes (full hand re-derivation, 29
   off-grid moduli, downstream Corollary S audits, zero findings) left none.

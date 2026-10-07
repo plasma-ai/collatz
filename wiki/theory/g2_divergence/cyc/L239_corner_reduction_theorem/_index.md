@@ -53,7 +53,7 @@ tier: 0
 depends_on:
   - L235
 created: 2026-07-23T23:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:29:35Z
 ---
 
 # theory/g2_divergence/cyc/L239_corner_reduction_theorem
@@ -103,7 +103,7 @@ consumes this claim's word engine and Theorem E* wholesale) stands.
 fixed-point lemma, the halo law v2(Delta(V) y - c(V)) =
 ell(W(y), V^inf), and the rigidity bound 2^ell <= |Delta| |n - x_+|
 are all derived from scratch in about a page, so this claim carries no
-dependency on any not-yet-filed claim. That engine now stands filed
+dependency on any not-yet-filed claim. That engine stands filed
 standalone in the wall's adelic family under the same ids:
 [[theory/wall/adelic/L219_halo_law/_index|L219 states the halo law with the
 residue normal form -- W1, W3, W4, and W6 here are its d = +1
@@ -208,7 +208,7 @@ tier 0 on the same ground.
   leg, not a report.
 
 **Next:**
-1. The word engine now stands filed as
+1. The word engine stands filed as
    [[theory/wall/adelic/L219_halo_law/_index|L219 (halo law and residue
    normal form)]] and
    [[theory/wall/adelic/L221_deep_agreement_rigidity/_index|L221 (rigidity

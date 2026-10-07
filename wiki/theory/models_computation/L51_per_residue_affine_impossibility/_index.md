@@ -49,7 +49,7 @@ depends_on:
   - L18
   - L41
 created: 2026-07-23T17:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:34:53Z
 ---
 
 # theory/models_computation/L51_per_residue_affine_impossibility
@@ -210,8 +210,8 @@ all-degrees lift]].
   eventually per-residue-affine encoding trajectory, for any modulus,
   rates, or constants; corollaries K1 (every finite-modulus affine
   refinement) and K2 (arctic and tropical classes, via L41's Lemma N).
-- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject's
+  paths and date, an independent fresh-context reviewer's report with
   its restatement, attacks and verdict, and a grade by a grader distinct
   from author and reviewer; the review this card describes left none.
 - [x] The two-prong refutation program ran to completion and failed --

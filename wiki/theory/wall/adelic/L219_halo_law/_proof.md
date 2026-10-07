@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:25:32Z
-updated: 2026-07-23T22:25:32Z
+updated: 2026-10-07T19:27:41Z
 ---
 
 # Proof of L219 (the halo law)
@@ -20,7 +20,7 @@ updated: 2026-07-23T22:25:32Z
 
 Throughout, d in {+1, -1} is fixed; T = T_d is the signed shortcut
 map T(y) = y/2 (y even), (3y + d)/2 (y odd) on Z_2; parity means the
-image in Z/2. For a finite word V = (v_0, ..., v_{A-1}) with k ones,
+image in Z/2. For a finite word V = (v_0, ..., v_{A-1}), A >= 1, with k ones,
 C(V) = sum_{i<A} v_i 3^{sigma_i} 2^i with sigma_i = #{j > i :
 v_j = 1}, and Delta(V) = 2^A - 3^k. Since Delta(V) is odd it is a
 unit of Z_2, so x_d(V) = d C(V)/Delta(V) is a well-defined 2-adic
@@ -28,8 +28,9 @@ integer.
 
 ## Step 0: the word-affine form and the append recursion
 
-Appending a letter v to V multiplies each sigma_i by nothing but
-raises each by v and contributes the new top term v 2^A:
+Appending a letter v to V raises each sigma_i (i < A) by v, so
+multiplies each existing term by 3^v, and contributes the new top
+term v 2^A:
 
     C(V v) = 3^v C(V) + v 2^A.
 
@@ -64,8 +65,9 @@ For all x, y in Z_2:
     v2(x - y) = ell(W(x), W(y)),
 
 an equality in [0, infinity] (both sides infinite iff x = y). This
-is the folklore Bernstein–Lagarias conjugacy: parity itineraries are
-2-adic coordinates, and T acts as the shift.
+is the 2-adic conjugacy of T with the shift printed by Bernstein and
+Lagarias (1996; constructed apparently first by Lagarias, 1985):
+parity itineraries are 2-adic coordinates, and T acts as the shift.
 
 *Proof.* If x = y both sides are infinite. Otherwise let m =
 v2(x - y) < infinity. For i < m, v2(T^i(x) - T^i(y)) = m - i >= 1 by

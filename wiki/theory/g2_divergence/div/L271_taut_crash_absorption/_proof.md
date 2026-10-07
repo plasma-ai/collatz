@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:27:12Z
-updated: 2026-07-23T22:27:12Z
+updated: 2026-10-07T19:37:53Z
 ---
 
 # Proof of L271 (taut-crash absorption / depth-uniform slack floor)
@@ -99,8 +99,9 @@ T_{-1}(5) = 14/2 = 7, so {5, 7} is a T_{-1}-cycle and the orbit of 5
 is {5, 7, 5, 7, ...}, never 1. So for every V >= 5 the absorption
 hypothesis "crash image <= V" is satisfied at n = 7 with the
 conclusion false. Meanwhile V_- = 3 is certified -- T_{-1}(1) = 1
-and T_{-1}(3) = 8/8 = 1, so both odd u <= 3 reach 1 -- and maximal,
-since 5 fails. The depth-1 taut visitor at c = -1 is n = 1 with
+and T_{-1}(3) = 8/8 = 1, so both odd u <= 3 reach 1 -- and maximal
+among odd bounds, since 5 fails (V = 4 certifies the same odd set
+{1, 3}; every V >= 5 fails). The depth-1 taut visitor at c = -1 is n = 1 with
 image 1, the trivial twin cycle: the taut cells at c = -1 ARE the
 twin cycles, while at c = +1 the taut images 1 and 5 both reach 1
 (3*5 + 1 = 2^4). The sign enters as realized forward fate, never as

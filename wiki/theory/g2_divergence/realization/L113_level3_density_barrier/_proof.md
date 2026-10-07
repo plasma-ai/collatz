@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:00:00Z
-updated: 2026-07-23T22:00:00Z
+updated: 2026-10-07T19:26:17Z
 ---
 
 # Proof of L113 (level-3 density barrier and model projection)
@@ -30,7 +30,7 @@ sound over the class) are those of
 negation isomorphism N and its certificate transport are
 [[theory/g2_divergence/c2/L16_negation_transfer_isomorphism/_index|L16]]; the
 level-2 instance of the whole construction, whose weight argument is
-restated compactly and self-contained in section 4 below, is
+restated compactly and self-contained in section 3 below, is
 [[theory/g2_divergence/realization/L89_level2_density_barrier/_index|L89]]. We
 work at level k = 3: classes Z/27, the 18 unit classes {a : 3 does not
 divide a}, available classes {a : a == 2 eps (mod 3)} -- nine residues
@@ -112,7 +112,7 @@ independently swept optima correspond under exactly this map --
 optimum-to-optimum, machine-checked -- with identical certified bounds,
 confirming the L16 prediction end-to-end on a computation neither sign
 shares with the other. This corroborates the isomorphism; the +1 half
-of the barrier consumes L16's transport theorem itself (section 5),
+of the barrier consumes L16's transport theorem itself (section 4),
 not this observation.
 
 ## 3. Modelhood of the witness M*_3(-1) (part (b))

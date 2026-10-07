@@ -47,7 +47,7 @@ status: proved
 tier: 0
 depends_on: [L96, L97, L100]
 created: 2026-07-23T21:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:38:34Z
 ---
 
 # theory/g2_divergence/bx/L103_level3_phase_engine
@@ -167,7 +167,7 @@ page-level deps L96 +
 [[theory/g2_divergence/bx/L97_backward_tree_floor/_index|L97]] -- the engine
 lineage's tree floor -- only, and the declaration here follows
 L95's convention for the same consumption), and the window-closure
-parenthetical in _proof.md and the evidence docstring now names the
+parenthetical in _proof.md and the evidence docstring names the
 binding constant c0_3 < 1 (both constants are below 1; the binding
 one is c0_3). The review's harness is preserved as the second-route
 check under

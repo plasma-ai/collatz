@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:37:53Z
 ---
 
 # theory/g2_divergence/div/L271_taut_crash_absorption
@@ -107,9 +107,11 @@ records as machine-certified are:
   and ascending certified-through watermarks, cross-checked in
   exact big-int arithmetic. Two exact excursion fingerprints of
   those sweeps are recomputed from scratch by `evidence/main.py`:
-  the maximal pre-halving peak below 2^32 is 7125885122794452160 at
-  n = 1410123943, and the 2^40 run's ledger peak is
-  400558740821250122033728 at n = 871673828443.
+  the pre-halving peak of n = 1410123943, which the 2^32 sweep
+  records as the maximal one below 2^32, is 7125885122794452160, and
+  the 2^40 run's ledger peak is 400558740821250122033728 at
+  n = 871673828443 (the script recomputes the two peaks, not their
+  maximality).
 - c = -1: V_- = 3, certified AND maximal -- the same sweep engine
   run to 2^24 fails descent exactly at n = 5 and n = 17 (the
   twin-cycle and 17-cycle minima), so every V >= 5 is
@@ -121,9 +123,10 @@ parametric statements. The one recorded procurement line for such an
 input is cross-area:
 [[research/g0_cycles/rc0_statement_l367/doors/h_2e74_purchase/_index|RC-0's
 2^74 - 1 verification-purchase door prices a published,
-semantics-pinned floor raise]] whose G0 targets (a certified-live
-odd-count singleton, the m = 92 clearing threshold, the m = 94 spine
-duty) already justify the buy -- this claim rides the same purchase
+semantics-pinned floor raise]] whose G0 targets (the live odd-count
+singleton, the m = 92 clearing threshold, the all-upper subclass
+through m = 98, with the m = 94 spine duty as a rider) already
+justify the buy -- this claim rides the same purchase
 free, since a floor certified at 2^74 - 1 slots here as a basin
 bound roughly 8x those records, and the semantics pin that door
 demands (falls-below-start composing to converges-to-1 below the
@@ -154,8 +157,8 @@ the constant-itinerary single-cell spiral of
 why the survivor was recognized as the corpus's own S* ghost ray rather than new
 structure), and its entire pricing reduces to floors this page already carries.
 The twin gate was mechanical: the (5, 7) occupation point was verified
-row-by-row on every c = -1 LP before any c = +1 verdict was read, and no wall
-violation occurred. The verdict record is
+row-by-row on every c = -1 type-P LP before any c = +1 verdict was read, and no
+wall violation occurred. The verdict record is
 [[theory/g2_divergence/div/L278_welded_lp_feasibility_verdict/_index|L278]]. What
 survives for successors is recorded as doors: the named next-row families, each
 with its exact margin and its honest limitation -- two walled by the realization
@@ -215,7 +218,7 @@ as a reviewer leg, without a report or grade, so it confers no tier.
 ## Roadmap
 
 - [ ] Tier 1 needs a retained record under `evidence/verify/` of an
-  independent fresh-context refutation review (subject revision, paths,
+  independent fresh-context refutation review (subject paths and date,
   verdict) graded by a separate grader; the retained reviewer harness under
   `evidence/verify/` is a leg, not a report.
 - [ ]
