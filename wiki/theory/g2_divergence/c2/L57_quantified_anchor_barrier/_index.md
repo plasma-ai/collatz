@@ -50,7 +50,7 @@ status: proved
 tier: 0
 depends_on: [L15, L16, L88]
 created: 2026-07-23T20:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:48:49Z
 ---
 
 # theory/g2_divergence/c2/L57_quantified_anchor_barrier
@@ -141,8 +141,9 @@ backward-tree formalism (L14, sibling claim of this area; plain
 reference, cross-cluster). A depth-graded residual obstruction
 reaching the same missing ingredient from the builder's side
 (anchor depth >= c log x / log log x under positive density) is
-recorded with the missing-ingredient claims (L151/L162, siblings,
-filed separately). Nothing here is built on either.
+clause (e) of the anchored ray family L56 (sibling, cross-cluster;
+plain reference), which the missing-ingredient claim L151 consumes.
+Nothing here is built on either.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L57 as the barrier program's threshold theorem: value-pinned anchoring
@@ -171,7 +172,7 @@ the x < 2 window, and the companion u = 2*3^(k-1) - 1); both
 evidence modes green with four mutation probes convicting red and
 fast; the doors audited against the old posed-attack record; and
 three original attacks the filed evidence never runs (a mass audit
-of the counter-model core on [1, 50000] -- 780x beyond the
+of the counter-model core on [1, 50000] -- ~781x beyond the
 filed x = 64 -- with exact pairwise tree disjointness and the
 Theorem-2 completeness-failure inequality holding at four scales on
 a thin real margin, a Lemma 8 ingredient battery on eight fresh
@@ -184,8 +185,8 @@ minimum is 53) is folded in [_proof.md](_proof.md) as it stands.
 The review's harness is retained verbatim under
 [[theory/g2_divergence/c2/L57_quantified_anchor_barrier/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg; no report, grade or other record of the review
-(revision, scope, verdict) is retained there, so it confers no
-tier.
+(subject paths and date, scope, verdict) is retained there, so it
+confers no tier.
 
 ## Roadmap
 
@@ -193,8 +194,8 @@ tier.
   [[research/g2_divergence/c2/quantified_anchor_barrier_l57/doors/below_floor_boundary/_index|below_floor_boundary]]
   -- derivability below 3^k - 1 open at every level, on three fronts.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
-  independent fresh-context refutation review naming its subject revision, paths
-  and verdict, graded by a separate grader. The review described in Standing
+  independent fresh-context refutation review naming its subject paths, the date
+  and its verdict, graded by a separate grader. The review described in Standing
   left only its harness there.
 
 **Next:**

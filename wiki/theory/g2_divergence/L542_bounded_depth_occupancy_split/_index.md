@@ -39,7 +39,7 @@ depends_on:
   - L325
   - L329
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:57:04Z
 ---
 
 # theory/g2_divergence/L542_bounded_depth_occupancy_split
@@ -53,8 +53,9 @@ small bounded-depth orbit prefixes, and the depth-one descent.
 ***
 
 **Significance.** This files the unconditional bounded-depth occupancy theorem
-quoted in the SAT branch of
-[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]].  It converts a
+quoted in the SAT branch of the superseded statement of
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] (refuted as
+stated and re-scoped in place to a conditional branch template).  It converts a
 uniform \(v_2(x+1)\) ceiling into subcapacity occupation at every dyadic scale
 and an exact global reciprocal-mass bound.  It kills the smallest ceiling
 outright and isolates the complementary DRS pricing problem; it does not solve
@@ -79,10 +80,14 @@ For \(B=1\), this is the shifted Fibonacci sequence
 display.  This convention repair changes no substantive clause and is exposed
 rather than silently guessed.
 
-**Clause-level reconciliation.** L566 quotes the
+**Clause-level reconciliation.** L566's superseded statement quoted the
 \((B+1)\)-bonacci-thin/DRS split and the bounded-depth cap; no filed claim
-otherwise carries them.  The blocks come from
-[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]], while
+otherwise carries them.  The re-scoped L566 carries price(DRS) only as the
+named (SAT-DRS) obligation inside its conditional SAT hypothesis, and its
+defect record finds that L540--L542 do not warrant the universal occupancy
+split or the DRS dichotomy.  The blocks come from
+[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]] (which
+takes \(j\ge2\) and carries \(B_0,B_1\) as an exceptional prefix), while
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] supplies
 the distinct-values orbit vocabulary.  Neither claim discharges the bounded
 depth hypothesis.
@@ -109,21 +114,27 @@ every window rather than only dyadic blocks, converting this quoted theorem
 into an owned one.  Nothing upgrades until that reconstruction is
 written and survives audit.
 
-**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter places this
-occupancy theorem on L566's SAT branch, opposite the still-open DRS pricing
-gap]].
+**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter lists this
+bounded-depth occupancy split among the results relocated at recorded
+standing with tier-0 claim folders in the area]].
 
 **Standing and provenance.** Recorded by its author; tier 0.  The orbit-level
 occupancy theorem and its SAT split are quoted from the
 [[research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/saturation_occupancy_route/_index|saturation_occupancy_route]]
-door and from L566, which record them at author-recorded standing; no proof of
-the universal occupancy theorem is filed in this repository.  The \(F_B\)
+door and from L566's superseded statement, which recorded them at
+author-recorded standing; no proof of the universal occupancy theorem is filed
+in this repository.  L566's batch fresh-context verification, which refuted
+that statement as written, found that L540--L542 do not warrant the universal
+occupancy split or the DRS dichotomy; the superseded statement stays citable,
+never relied on, so clause (d) has no live warrant on L566.  The \(F_B\)
 convention, generating-function arithmetic, and depth-one corollary are
 independently pinned here, but no whole-statement adversarial pass has
 occurred.  L325 and L329 stand at tier 1.  The statement text was reworded to
 remove predecessor identifiers and stale standing glosses; its mathematical
 content is unchanged; there is no verification record to update because the
-claim has had no independent verification.
+claim has had no independent verification.  On 2026-10-07 the card body was
+corrected to cite L566's superseded statement, not its re-scoped one, as the
+source of the quoted split.
 
 **How to verify.** Run `python3 evidence/main.py --quick` (the default run and
 `--quick` execute the same checks).  It brute-counts the avoidance words and
@@ -158,5 +169,6 @@ stratum, and its mass is not priced here.
    audit the distinct-values and block-boundary quantifiers, assembling from
    [[theory/g2_divergence/div/L348_run_count_law_kernel/_index|L348's tier-0,
    window-uniform Lemma T pinning, per-word cover, and cut dichotomy]].
-2. Use the resulting exact thin-side theorem only as one arm of L566's split;
-   attack the DRS arm separately rather than treating it as already priced.
+2. Use the resulting exact thin-side theorem only as one arm of the split
+   that L566's conditional SAT hypothesis names; attack the DRS arm
+   separately rather than treating it as already priced.

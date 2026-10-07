@@ -3,13 +3,13 @@ name: theory/g0_cycles/L187_rung_sum_completeness/_proof
 title: Proof of L187 (rung-sum completeness at the (19, 22) instance)
 desc: |
   Proof of L187: window lemma (wrap branch dies against
-  max E = beta_1 - beta_22 < 1/2), parity and depth forcing of the
+  max E = beta_1 - beta_21 < 1/2), parity and depth forcing of the
   anchor into {19, 21} by telescoped stack bounds, additivity, the
   converse, and the exact sharpness witness q_21 - q_18.
 tags: []
 sources: []
 created: 2026-07-23T16:45:13Z
-updated: 2026-07-23T16:45:13Z
+updated: 2026-10-07T19:54:41Z
 ---
 
 # Proof of L187 (rung-sum completeness at the (19, 22) instance)

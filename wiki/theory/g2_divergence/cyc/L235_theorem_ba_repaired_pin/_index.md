@@ -45,7 +45,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:47:56Z
 ---
 
 # theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin
@@ -73,12 +73,12 @@ exclusion mechanism on the cycle face: it consumes the SIGN side of the
 cycle equation (every block form upper, plus the analytic anchor
 0 < Lambda < m/x_min) together with WORD structure (the min-to-min block
 decomposition), and converts a verified floor X into a per-block
-convergent-denominator ladder rung K >= m q_{n*(X,m)}. At the current
-floor X_0 = 2^71 - 1 it closes the all-upper corner of word space at
+convergent-denominator ladder rung K >= m q_{n*(X,m)}. At the floor
+X_0 = 2^71 - 1 it closes the all-upper corner of word space at
 m = 92 -- the least open minima count, since m <= 91 is excluded
-unconditionally by Hercher (Theorem 23, "There are no Collatz m-cycles
-with m <= 91", arXiv:2201.00406v3; J. Integer Seq. 26 (2023),
-art. 23.3.5;
+unconditionally by Hercher, "There are no Collatz m-cycles with
+m <= 91" (Theorem 23, "There is no m-cycle with m <= 91";
+arXiv:2201.00406v3; J. Integer Seq. 26 (2023), art. 23.3.5;
 [[../library/hercher_2023_no_mcycles_91/_index|the cycles shelf holds the Hercher 2023
 paper this band-start exclusion is consumed from at printed
 strength]]). How the firing threshold moves with the floor -- including
@@ -128,11 +128,14 @@ band-blind version of the claim would be false.
 **External inputs (literature pins, restated in _proof.md sec 4).**
 C2-floor: x_min > X; at the headline X_0 = 2^71 - 1 the provenance is
 the Barina convergence-verification lineage (D. Barina, J.
-Supercomputing 77 (2021) 2681-2688 published 2^68; the 2^71 floor is the
-current verified extent of that computation -- the floor is a PARAMETER
-of the lemma and each instance states its floor;
+Supercomputing 77 (2021) 2681-2688 published 2^68,
 [[../library/barina_2020_convergence_verification/_index|the cycles shelf holds the Barina
-convergence-verification paper this floor lineage is drawn from]]).
+convergence-verification paper this floor lineage starts from]]; the 2^71
+floor is D. Barina, J. Supercomputing 81 (2025), art. 810, Section 6 and
+Table 10: every positive integer below 2^71 converges, as of 2025-01-15,
+[[../library/barina_2025_improved_verification_limit/_index|the shelf's
+2025 card holding that published coverage]] -- the floor is a PARAMETER
+of the lemma and each instance states its floor).
 C4: 0 < Lambda <
 Sum_i 1/x_i < m/x_min (Simons-de Weger, version 1.44 (Aug 2010) of
 "Theoretical and computational bounds for m-cycles of the
@@ -171,8 +174,8 @@ all-upper word-class kill at the band head]].
 [_proof.md](_proof.md). The statement is
 faithful to what the mechanism actually delivers: an exclusion of the
 all-upper WORD CLASS at (m, X) pairs where the ladder rung clears the
-band ceiling, nothing more. The m >= 93 rows are open at the current
-floor; their exact prices are the firing table of
+band ceiling, nothing more. The m >= 93 rows are open at the floor
+X_0; their exact prices are the firing table of
 [[theory/g2_divergence/cyc/L237_exact_firing_map/_index|L237]] (first rung
 X_fire(93) = 3682196883689853745429 ~ 1.56 X_0).
 
@@ -206,7 +209,11 @@ page and in [_proof.md](_proof.md) as they stand. The review's
 harness is retained verbatim under
 [[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report or grade (no subject revision,
-verdict or grader is retained), so it confers no tier.
+verdict or grader is retained), so it confers no tier. On 2026-10-07
+the 2^71 floor's citation was corrected from the 2020 Barina paper,
+which reports only below 2^68, to the 2025 paper that publishes it, in
+the External inputs paragraph and in [_proof.md](_proof.md) section 4;
+the statement field is unchanged.
 
 ## Roadmap
 

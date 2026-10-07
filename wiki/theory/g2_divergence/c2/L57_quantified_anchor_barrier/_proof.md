@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:48:49Z
 ---
 
 # theory/g2_divergence/c2/L57_quantified_anchor_barrier/_proof
@@ -323,11 +323,12 @@ k >= 2, remain open (Corollary 7 (3); door).
 
 ## 7. B1-v2: the boundary as a threshold statement
 
-The B1 interface of
-[[theory/g2_divergence/c2/L15_congruence_counting_class/_index|L15]] (section
-recording what transports under negation and what does not) named
-the value-pinned variant -- "f at the class of 1 specifically is
-anchored AT 1" -- as the non-transportable form. The quantitative
+The B1 class boundary of
+[[theory/g2_divergence/c2/L16_negation_transfer_isomorphism/_index|L16]]
+(the record of what transports under negation and what does not,
+anticipated in L15's anchor discussion) named the class-seeing
+variant -- the anchor element lies in the class of 1 specifically --
+as the non-transportable form. The quantitative
 summary this claim proves:
 
 B1-v2 (threshold form). Anchoring the class of 1 at threshold A

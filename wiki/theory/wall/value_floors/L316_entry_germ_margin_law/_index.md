@@ -67,7 +67,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:52:57Z
 ---
 
 # theory/wall/value_floors/L316_entry_germ_margin_law
@@ -101,8 +101,8 @@ germ pays the premium 2^d bar_3(r - d), exactly located in the
 2-adic metric (the first-slack law v_2(rho - bar_3(r)) = d). The
 floor is the exact lower envelope of entry-read floors: the
 attainers of (iii) falsify any pointwise-stronger bound in (d, r),
-and the bar-riders v_0 = 2^m - 1 (germ m, zero premium for every
-r <= m) falsify any germ-blind bound above the bar. Value floors
+and the bar-riders v_0 = 2^m - 1 (c = +1; germ m, zero premium for
+every r <= m) falsify any germ-blind bound above the bar. Value floors
 that want to bite harder than this must read something other than
 entry data -- that boundary is the subject of the doors and of the
 band composition in
@@ -120,15 +120,16 @@ v_0 at unbounded 2-adic modulus: d = v_2(v_0 + c) does not factor
 through any bounded residue data of v_0, and the theorem is
 correspondingly not a residue-class statement -- at fixed (r, E) the
 congruence rho == c 2^E (mod 3^r) (the chain-side residue
-bookkeeping, immediate from the any-root identity read modulo 3^r)
+bookkeeping, immediate from the any-root identity at v_r = 1 read
+modulo 3^r)
 localizes rho to one class but yields no above-bar floor.
 
 **Scope.** The premium is entry-scale content only. On the climb class
-v_0 = 2^m - 1 the germ is m, so every window of length r <= m rides the bar at
-zero premium: the entry premium vanishes exactly where a divergence candidate
-would spend it, and no entry-read functional can charge a divergent orbit's
-ledger. What survives for the wall is (a) the composition with an oriented cap
-on v_0, which is [[theory/wall/value_floors/L317_band_window_floor/_index|L317]], and
+v_0 = 2^m - 1 (c = +1) the germ is m, so every window of length r <= m rides
+the bar at zero premium: the entry premium vanishes exactly where a divergence
+candidate would spend it, and no entry-read functional can charge a divergent
+orbit's ledger. What survives for the wall is (a) the composition with an
+oriented cap on v_0, which is [[theory/wall/value_floors/L317_band_window_floor/_index|L317]], and
 (b) the transport of the premium to anchor sequences along a window, which is
 the open program recorded on L317's doors. Sharpness is machine-realized at
 every cell with r <= 6 and proved for all r by the Lemma B construction; the
@@ -151,9 +152,11 @@ strengthened past the envelope]].
 **Standing.** Proved (see [_proof.md](_proof.md)); self-contained
 chain algebra -- the three lemmas are derived on the proof page, and
 the one classical input (2 is a primitive root modulo 3^r) is
-re-derived there and machine-checked in evidence. Machine evidence
-green in quick and full modes: the exhaustive census (147,456
-prefix-chains: all odd v_0 < 2^14, r = 2..10, both signs) checks
+reduced there to ord(2 mod 9) = 6 and the classical lifting of a
+primitive root from p^2 to every p^k, and machine-checked in
+evidence for r <= 12. Machine evidence green in quick and full modes:
+the exhaustive census (147,456 prefix-chains: all odd v_0 < 2^14,
+r = 2..10, both signs) checks
 (i)-(ii) with the any-root identity on every chain and a perturbed
 floor refuted by the corner witness; the attainer constructor
 realizes all 30 cells (c, r <= 6, d) exactly as scoped; the

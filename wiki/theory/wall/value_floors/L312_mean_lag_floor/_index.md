@@ -3,11 +3,12 @@ name: theory/wall/value_floors/L312_mean_lag_floor
 desc: |
   L312 (mean-lag floor): the lag-value reader splits. Sup-lag
   growth is NOT forced -- an engineered bounded-lag stream
-  threads every committed cap-2 clause (dead). THE MEAN-LAG FLOOR SURVIVES: on a divergent shortcut
-  orbit with cofinal coasts and eventual depth cap 2, the exact
-  ledger R_J = (2c-3)L' - 3cJ' - 3C is forced to +infinity, so
-  the inter-chain lag mean exceeds tau = 3c/(2c-3)
-  in the limsup; tau < 27 is one big-int compare, and every
+  threads every committed cap-2 clause (dead). THE MEAN-LAG
+  FLOOR SURVIVES: on a divergent shortcut orbit with cofinal
+  coasts and eventual depth cap 2, the exact ledger
+  R_J = (2c-3)L' - 3cJ' - 3C is forced to +infinity, so the
+  inter-chain lag mean is at least tau = 3c/(2c-3) in the
+  limsup; tau < 27 is one big-int compare, and every
   re-certification tolls exactly c bits. Proved; map: T.
 tags: []
 sources: []
@@ -54,7 +55,7 @@ statement: |
   R_J >= 3 log2(x_{s_J} / x_{s_0}), and divergence forces
   R_J -> +infinity -- full limit, not limsup; (c) J'_J ->
   infinity, and therefore limsup_J L'_J / J'_J >= tau :=
-  3c / (2c - 3) (approximately 24.76; display only) -- the
+  3c / (2c - 3) (approximately 24.78; display only) -- the
   MEAN-LAG FLOOR, an aggregate demand on the lag VALUES that no
   per-segment or windowed wall states; (d) THRESHOLD IDENTITY:
   27 (2c - 3) - 3c = 3 (17 c - 27) exactly, so tau < 27 iff
@@ -86,7 +87,7 @@ status: proved
 tier: 0
 depends_on: [L310]
 created: 2026-07-23T23:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:48:36Z
 ---
 
 # theory/wall/value_floors/L312_mean_lag_floor
@@ -118,14 +119,14 @@ constant. The split verdict is the content -- pointwise demands
 on lags (sup growth) are not forced, because bounded-lag
 certificate streams thread every committed clause; what
 divergence cannot dodge is the AGGREGATE: the running mean of
-inter-chain lags is pinned above tau = 3c/(2c-3). The threshold
-identity is the page's pivot fact: tau < 27 is EQUIVALENT, by
-exact pair arithmetic, to the corridor's first-cell big-integer
-compare -- one integer comparison carries both the corridor
-funding fact and the mean-lag clearance. Every re-certification
-of the quiet cone tolls exactly c bits of growth ceiling: the
-first value-denominated price of the flat-return regime's
-re-issued promise.
+inter-chain lags is pinned at or above tau = 3c/(2c-3), in the
+limsup. The threshold identity is the page's pivot fact: tau < 27
+is EQUIVALENT, by exact pair arithmetic, to the corridor's
+first-cell big-integer compare -- one integer comparison carries
+both the corridor funding fact and the mean-lag clearance. Every
+re-certification of the quiet cone tolls exactly c bits of growth
+ceiling: the first value-denominated price of the flat-return
+regime's re-issued promise.
 
 **Conventions.** As on
 [[theory/wall/value_floors/L310_blindness_boundary/_index|L310]];
@@ -188,7 +189,9 @@ ceiling, the exact chain halvings, and the unconditional
 telescope are verified in vivo on every 41-fenced segment of the
 documented battery; and the convergent controls aggregate the
 battery's realized lag stream to a NEGATIVE reader pair, far
-under the line.
+under the line. On 2026-10-07 the statement's display value of tau
+was corrected from 24.76 to 24.78 (tau = 24.781...); the exact
+threshold and every compare are unchanged.
 
 ## Roadmap
 

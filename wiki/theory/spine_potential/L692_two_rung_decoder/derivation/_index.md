@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T05:07:58Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:47:48Z
 ---
 
 # theory/spine_potential/L692_two_rung_decoder/derivation
@@ -240,8 +240,7 @@ and
 Convention, disclosed: \(\Phi_{\mathrm{H1}}\) inherits L601's H1 shape, in
 which the inner implication \(\operatorname{KPD}_\rho(k)\Rightarrow
 V<d_\rho(k)\) is vacuously satisfied on any tail with no pd positions —
-the pd-free-word convention the root's L601 fidelity review flagged as
-material. Every witness on this page decides H1 at recurring pd positions
+the pd-free-word convention L601's fidelity review flagged as material. Every witness on this page decides H1 at recurring pd positions
 (the \(1^\infty\) tail has all late positions pd at depth \(\top\); the
 \((110)^\infty\) tail has pd positions of depth 2 recurring), so no
 conclusion here rides the vacuous branch; the convention is disclosed so a
@@ -311,8 +310,8 @@ odd-branch fixed point \(-1\); both words are eventually periodic.
 So the unbounded coordinate tail in the decoder and in both
 \(\Phi\)-formulas is **necessary**, not decoration: the deficiency of any
 finite reading is not one omitted lift index but the missing tail. This
-retires the going-in hypothesis that DIV\* specifically lacks the lift
-index — every fixed finite reading fails, for both predicates, and the
+rules out the hypothesis that DIV\* specifically lacks the lift index —
+every fixed finite reading fails, for both predicates, and the
 integrality rendering's tail form ("for all sufficiently large \(j\)") was
 likewise forced.
 
@@ -332,8 +331,8 @@ valuation is not a class function of the coset. The missing map is a
 bidirectional orbit-state inventory carrying the **integer lift** at the
 correct window anchor (and, for the joint reading, the 2/3-prime
 identification) — exactly hypotheses of L568's conditional inventory
-clause, which this lead does not consume. The prior disclaimer stands, now
-with this sharp reason. What is proved is that this particular map fails,
+clause, which this lead does not consume. The disclaimer stands, with this
+sharp reason. What is proved is that this particular map fails,
 not that no identification exists.
 
 ## Corollary (the shells in keyhole form)
@@ -440,7 +439,7 @@ python3 evidence/renderings_independent_mutations.py
 ```
 
 Exact integers, stdlib only. The first two scripts certify the integrality
-rendering and the spread section as before. `renderings_main.py` exhausts
+rendering and the spread section. `renderings_main.py` exhausts
 the two-rung fiber partition at \(A=5,8,12,16,19\) (all \(2^{19}\) residues
 at the top height), checks tight-fiber compatibility beside every
 non-degenerate pinned-spine rung — all eight of

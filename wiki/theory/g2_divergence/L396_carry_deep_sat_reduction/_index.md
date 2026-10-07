@@ -38,7 +38,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:48:56Z
 ---
 
 # theory/g2_divergence/L396_carry_deep_sat_reduction
@@ -53,11 +53,12 @@ face itself is
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)'s
 never-cofinally-tame residual, consumed as the face definition. The
 conditional branch template
-[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] shares
-its depth split by classical logic and consumes none of its results; the funnel
-identification
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] (refuted
+as stated and re-scoped in place) shares its depth split by classical logic
+and consumes none of its results; the conditional funnel transfer
 [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]]
-lives entirely on the DEEP branch this claim names. The split
+(refuted as stated and re-scoped in place, with no funnel identification
+asserted) is posed on the DEEP side this claim names. The split
 itself is logically exhaustive (bounded or not); the claim's
 content is the forced structure and the repaired survivor
 reading.
@@ -83,8 +84,8 @@ only.
 [[research/g2_divergence/carry_deep_sat_reduction_l396/doors/forced_structure_pass/_index|forced_structure_pass]]
 (the (F1)/(F2) fresh pass) and
 [[research/g2_divergence/carry_deep_sat_reduction_l396/doors/survivor_gate/_index|survivor_gate]]
-(the survivor-class gate: target a CLASS, with the two fundable slots the source
-board names).
+(the survivor-class gate: target a CLASS, with its two named items, the gate
+lemma and the sigma-indexed census statement).
 
 **How to verify.** The claim's warrant is compositional over its
 named inputs; no machine leg can add content to a quotation, so
@@ -105,8 +106,9 @@ cites this row as read context only and consumes none of its results.
 **What this claim does NOT assert.** No branch is killed and no
 survivor is unique. The split does not by itself make progress on
 kill(CARRY): its value is that the SAT branch inherits the
-saturation/occupancy forcing and the DEEP branch inherits the
-funnel -- both at this row's recorded standing; the conditional template
+saturation/occupancy forcing at this row's recorded standing, and the
+DEEP branch is where L567's conditional funnel transfer is posed (no
+funnel identification survives its refutation); the conditional template
 [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] cites this
 row as read context, not consumption.
 
@@ -126,7 +128,7 @@ row as read context, not consumption.
 1. forced_structure_pass -- the cheapest owed item on the CARRY
    board; landing it gives (F1)/(F2) their first independent pass (L566's
    template consumes none of them).
-2. survivor_gate -- fund its two named slots against the class
+2. survivor_gate -- state its two named items against the class
    (R_S, Q_S, {s_2(x+1) <= S} all pass both fences).
 
 ## Research

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:52:53Z
 ---
 
 # theory/wall/adelic/L221_deep_agreement_rigidity/_proof
@@ -130,8 +130,9 @@ whole window is 1 (many n), so the failure is not marginal.
 
 Hypothesis constants: q' = 205632218873398596256, p' =
 325919355854421968365 (v2(q') = 5), X_0 = 2^71 - 1, x_max(92) =
-5.1825e7 * 92^2 * delta^92 with delta = log2 3 (the m = 92
-Simons-de Weger window row, imported as stated hypotheses). To be
+5.1825e7 * 92^2 * delta^92 with delta = log2 3 (Simons-de Weger's
+Theorem 3(d) ceiling for 91 <= m <= 515619, instantiated at m = 92;
+imported as stated hypotheses). To be
 certified: 2^26 < Lambda(q') x_max(92) < 2^27, where Lambda(q') =
 p' ln 2 - q' ln 3 = ln 2 (p' - q' delta).
 
@@ -148,7 +149,7 @@ delta ~ 6.24468e-43: q' ~ 2.056e20 converts one to the other),
 Lambda(q') ~ 8.900755e-23 = 2^{-73.250}, delta^92 by exact rational
 powers, x_max(92) ~ 1.106273e30 = 2^{99.804}, and the product
 
-Lambda(q') x_max(92) ~ 2^{26.554}, certified 2^26 < . < 2^27.
+Lambda(q') x_max(92) ~ 2^{26.553}, certified 2^26 < . < 2^27.
 
 By R2, an integer in (X_0, x_max(92)) whose itinerary agrees for
 p' + 27 letters with an in-window candidate word of the corner cell

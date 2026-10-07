@@ -54,7 +54,7 @@ status: proved
 tier: 0
 depends_on: [L115, L494]
 created: 2026-07-23T17:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:49:02Z
 ---
 
 # theory/models_computation/L495_truncated_spectral_ladder
@@ -181,8 +181,9 @@ machine evidence under `evidence/` are the warrant on this page; the
 premise L115 reads tier 1 in the live ledger on the refutation review
 filed under its `evidence/verify/refutation_review_3/` (it
 read tier 0 as of 2026-09-18T06:56:03Z), and L494 is consumed at the
-standing on its own card. L115's statement changed on
-2026-09-18T02:48:12Z -- clause (ii)'s upper implication,
+standing on its own card. L115's statement was repaired on 2026-09-18
+(the repaired statement is the subject of L115's second review, as of
+2026-09-18T02:48:12Z) -- clause (ii)'s upper implication,
 refuted-as-stated over num/den > 2 by the review recorded under
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review/_index|L115's
 evidence/verify/refutation_review/]], is narrowed to

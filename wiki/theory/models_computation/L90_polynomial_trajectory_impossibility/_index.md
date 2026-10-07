@@ -38,19 +38,19 @@ statement: |
   polynomial with modulus lcm(M, M') exactly, so the claim applies
   -- the whole polynomial-refinement ladder over L43's class dies
   at once. (K2') d = 1 is exactly L51 (the affine case); L51 stays
-  the independently verified d = 1 instance, and nothing here
-  depends on L51's proof. (K3') no macro-step certificate Phi in
-  class MS (definition restated on _proof.md) has an eventually
-  per-residue-polynomial boundary trajectory phi(n) = Phi(S1(n, 0)),
-  under the same factoring proviso (phi rational-valued with W's
-  order agreeing on the values).
+  the separately proved d = 1 instance (author-recorded at tier 0),
+  and nothing here depends on L51's proof. (K3') no macro-step
+  certificate Phi in class MS (definition restated on _proof.md)
+  has an eventually per-residue-polynomial boundary trajectory
+  phi(n) = Phi(S1(n, 0)), under the same factoring proviso (phi
+  rational-valued with W's order agreeing on the values).
 status: proved
 tier: 0
 depends_on:
   - L17
   - L18
 created: 2026-07-23T18:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:56:18Z
 ---
 
 # theory/models_computation/L90_polynomial_trajectory_impossibility
@@ -86,13 +86,14 @@ closes the polynomial-refinement ladder over the per-shape affine
 class of [[theory/models_computation/L43_affine_measure_unsat/_index|L43]],
 and through (K3') it shrinks the live macro-step search space:
 surviving MS boundary shapes must be genuinely non-POLYNOMIAL, not
-merely non-affine — they must consume unbounded 2-adic data or
-non-polynomial growth. The proof needs three pieces of machinery
-beyond the affine case: degree monotonicity along T-steps,
-degree-drop at chain bottoms, and a primitive-root flood closure
-(2 generates the unit group of Z/3^B, so every pass covers every
-coprime-to-3 class and the maximal good-class degree is a
-well-founded progress measure on passes).
+merely non-affine — they must consume data no fixed modulus
+captures (unbounded 2-adic keying, for one), non-polynomial growth,
+or values that do not factor through Q_{>=0}. The proof needs
+three pieces of machinery beyond the affine case: degree
+monotonicity along T-steps, degree-drop at chain bottoms, and a
+primitive-root flood closure (2 generates the unit group of Z/3^B,
+so every pass covers every coprime-to-3 class and the maximal
+good-class degree is a well-founded progress measure on passes).
 
 This is an impossibility theorem, not a certificate, so the sign
 gate applies in the derived sense: the proof consumes the
@@ -132,8 +133,10 @@ residue-verifier pass charged to refute it is described here as having left
 all three clauses standing (3/3 not refuted, zero findings); no report, grade
 or verification record of that pass is retained in this repository, so it
 warrants no tier, and the claim stands as author-recorded until a record is
-filed under `evidence/verify/`. No Lean declaration is planned for this
-claim. The statement's class
+filed under `evidence/verify/`. On 2026-10-07 the statement's (K2') gloss
+on L51 was corrected from "independently verified" to L51's recorded
+standing, author-recorded at tier 0; the mathematics is unchanged. No Lean
+declaration is planned for this claim. The statement's class
 boundary is exact: one fixed modulus M, finitely many residue classes,
 polynomial pieces of bounded degree, values factoring through Q_{>=0}.
 Everything outside that boundary — non-integer growth exponents,

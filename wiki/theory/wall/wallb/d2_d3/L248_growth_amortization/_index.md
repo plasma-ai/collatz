@@ -103,7 +103,7 @@ status: proved
 tier: 0
 depends_on: [L196, L200, L247, L558, L559]
 created: 2026-07-24T03:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:56:39Z
 ---
 
 # theory/wall/wallb/d2_d3/L248_growth_amortization
@@ -166,12 +166,13 @@ the kill are the same event, in the same sense as on L247.
 
 **Alias-wall confrontation.** Growth-tied amortization is NOT the
 fixed-template program's walled shape. L167's Proposition 2
-("adaptive window length — the kill survives amortization") covers
-adaptive/amortized schedules with k(x) <= K_max BOUNDED, via a sign
-dichotomy whose B1 > 0 case needs every window to end INSIDE the
-climb at trailing-ones depth t - k + 1, and whose remaining cases
-spend the sign of alpha; that proposition is prose-level per its own
-closing note. At growing k both hypotheses fail: the horizon window
+(adaptive window length, under which the fixed-K kill goes through)
+covers adaptive/amortized schedules with k(x) <= K_max BOUNDED, via a
+sign dichotomy whose B1 > 0 case needs every window to end INSIDE the
+climb at trailing-ones depth t - k + 1, whose B0 > 0 case likewise
+needs bounded windows ending at depth t - k + 1 past the DESC entry,
+and whose two remaining cases spend the sign of alpha; that
+proposition is prose-level per its own closing note. At growing k both hypotheses fail: the horizon window
 rides THROUGH the entire climb
 ([[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558]]:
 the JUMP_X1 `x+1` read is +1 while its full vector is class-dependent),
@@ -230,9 +231,10 @@ inherited). The degradation
 analysis re-reads the c < 1 admission-bar legs of
 [[theory/wall/wallb/d2_d3/L196_four_family_farkas/_index|L196]], and the
 c > 1 line consumes [[theory/wall/wallb/d2_d3/L200_beyond_horizon/_index|L200]]
-as a transfer. L196 and L200 are proved/tier 0:
-their provisional standing caps this consumer at tier 0 until they are
-independently verified, but does not by itself create a stale edge.
+as a transfer. L200, L247, L558 and L559 are proved/tier 0 (so is
+L196, attributive and non-load-bearing here): their provisional
+standing caps this consumer at tier 0 until they are independently
+verified, but does not by itself create a stale edge.
 
 **Area frame.** [[theory/wall/_index|The wall chapter's degradation honesty:
 the amortized weakening genuinely re-opens ground — the strict

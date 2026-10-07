@@ -54,7 +54,7 @@ status: proved
 tier: 0
 depends_on: [L15, L16, L57, L88, L89]
 created: 2026-07-23T21:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:57:04Z
 ---
 
 # theory/g2_divergence/c2/L162_pin_graft_calculus
@@ -101,7 +101,8 @@ theorem, and the corollary with its exact constants. `evidence/main.py`
 machine-checks every load-bearing computation in exact
 integer/Fraction arithmetic: a fresh Perron certificate for the
 steered schedule (power iteration to entrywise T v <= (191/250) v,
-independent of any prior implementation), the cap-composition
+independent of any prior implementation, but for the transpose of L89's
+matrix -- see Standing), the cap-composition
 arithmetic at roots 907 and 1814, per-element R1 law verification on
 a two-component forest box with exact count additivity, the anchor ray
 and pin element, G1 stability instances with the <=-constant inflation
@@ -111,15 +112,18 @@ unfolding box vs the integer spacing lemma and the true-tree pairs
 
 **Honesty: what is cited, what is fresh.** The corollary's exponent
 leg rides the certified witness M* of L89 -- its Perron certificate
-lam = 191/250, its per-vector cap constant K = 893.9... < 907, and
-its R1-exact modelhood are dependency inputs, cited not re-derived.
-This page's own content -- the forest lemma, the stability
-stratification, the theorem, and the instantiation -- is re-derived in
-full. Cap constants are per-vector: the machine evidence certifies a
-FRESH vector whose constant is far smaller (evidence grade), which
-corroborates but does not replace the cited floor; the claim's stated
-floors (907; 894 by root-size uniformity) are the ones the dependency
-grade supports.
+lam = 191/250, its per-vector cap constant K < 907 (about 896.4 for
+L89's committed vector, per L89's proof), and its R1-exact modelhood
+are dependency inputs, cited not re-derived. This page's own content
+-- the forest lemma, the stability stratification, the theorem, and
+the instantiation -- is re-derived in full. Cap constants are
+per-vector. The dependency grade supports the floor 907 and, by
+root-size uniformity, every A at or above L89's constant (about
+896.4); it does not support the stated floor 894, which rests on a
+constant 893.9... that no retained record carries. The machine
+evidence's FRESH vector does not repair this: it certifies the
+transposed matrix, for which sum(v)/v_root is not a cap constant (see
+Standing).
 
 **The open band.** Between the in-class pin floor A = 8 (attained by
 [[theory/g2_divergence/c2/L57_quantified_anchor_barrier/_index|L57]]'s
@@ -181,6 +185,19 @@ leg already provides the independent second route this claim needs. No
 record of that review (revision, scope, verdict, grade) is retained
 under `evidence/verify/`, so it confers no tier.
 
+On 2026-10-07 a review of this card against L89 found that the corollary's
+894 floor has no retained certificate. L89's proof puts its committed
+vector's cap constant at about 896.4 (recomputed: 896.42), not 893.9...,
+so re-seeding M* at root size A is certified only for A at or above that
+constant. The fresh-Perron leg power-iterates (T v)_a = (1/2) v_{2a} +
+(3/2) v_{sigma*(a)}, the transpose of L89's T (rows children, columns
+parents); its vector fails L89's entrywise inequality at classes 0, 2
+and 4, and for the transposed certificate the cap form needs
+C0 = v_root/min(v), not sum(v)/v_root, so its "K <= 894" check certifies
+nothing about M*. The statement's 894 floor is left for adjudication; the
+A >= 907 corollary is unaffected, since L89's evidence checks K <= 907
+exactly.
+
 ## Roadmap
 
 - [ ]
@@ -192,9 +209,10 @@ under `evidence/verify/`, so it confers no tier.
   described in Standing has none.
 
 **Next:**
-1. Certify a sharper Perron vector at dependency grade (the machine
-   evidence's fresh vector already has a far smaller constant at
-   evidence grade) and re-run the corollary to shrink the ~894 floor.
+1. Certify a sharper Perron vector at dependency grade, oriented as
+   L89's T (the machine evidence's fresh vector is for the transpose and
+   certifies no cap constant), and re-run the corollary to certify or
+   shrink the ~894 floor.
 2. Hunt a certified-cap component with a class-1 element below ~894
    and graft it under the cap-composition law -- the exact shape the
    pin-graft theorem prepares.

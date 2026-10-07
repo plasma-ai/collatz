@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:48:49Z
 ---
 
 # theory/g2_divergence/c1/L56_anchored_ray_family/_proof
@@ -24,7 +24,7 @@ u_j = (4^j - 1)/3, and for odd m in Anc(1) the depth d(m) counts the odd
 values in the orbit of m before its first power-of-2 hit. Throughout,
 "unit" means 3 does not divide. Two facts from the backward-tree cluster
 are used and re-derived where short: the preimage criterion (a node has
-an odd C-preimage iff it is == 4 (mod 6); L12/L13) and the odd-children
+an odd C-preimage iff it is == 4 (mod 6); L12, L55(b)) and the odd-children
 parameterization with its rotation (L14). The decomposition frame is
 [[theory/g2_divergence/c1/L55_ancestry_first_decomposition/_index|L55]].
 
@@ -33,11 +33,11 @@ C(v) = 3v + 1 halving down to u are exactly the solutions of
 3v + 1 = 2^e u with e >= 1: v = (2^e u - 1)/3 must be an integer, which
 mod 3 reads 2^e u == 1 (mod 3); since 2 has order 2 mod 3, this forces
 3 not dividing u and fixes the parity of e (e even iff u == 1 (mod 3)),
-and every admissible e gives v odd automatically (2^e u - 1 is odd... it
-is odd minus even? 2^e u is even, so 2^e u - 1 is odd, and an odd
-multiple of 3 divided by 3 is odd). So a 3-multiple has NO odd children,
-and a unit u has children v_t = (2^{2t + p} u - 1)/3, t >= 0, with
-p = p(u) = 2 if u == 1 (mod 3), else 1. Consecutive children satisfy
+and every admissible e gives v odd automatically (2^e u is even, so
+2^e u - 1 is odd, and an odd multiple of 3 divided by 3 is odd). So a
+3-multiple has NO odd children, and a unit u has children
+v_t = (2^{2t + p} u - 1)/3, t >= 0, with p = p(u) = 2 if u == 1
+(mod 3), else 1. Consecutive children satisfy
 v_{t+1} = (4 (3 v_t + 1) - 1)/3 = 4 v_t + 1: the rotation law. Mod 3,
 v_{t+1} == v_t + 1: among any 3 consecutive children exactly one is a
 3-multiple, at the offset t_0(u) in {0, 1, 2} with v_{t_0} == 0 (mod 3),

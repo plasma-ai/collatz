@@ -51,7 +51,7 @@ status: proved
 tier: 0
 depends_on: [L96, L97, L99]
 created: 2026-07-23T21:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:47:56Z
 ---
 
 # theory/g2_divergence/kl/L100_kl_count_interlock
@@ -169,9 +169,9 @@ GT, the witness construction, and every certificate were re-derived for
 this page, and the computations re-implemented fresh. Consumes
 [[theory/g2_divergence/bx/L96_backward_package_bx/_index|L96]] (package),
 [[theory/g2_divergence/bx/L97_backward_tree_floor/_index|L97]] (engine
-floor), and L99 (S_W compliance and labels), each of which now reads
-author-recorded at tier 0 on its own card; references L40 for grade
-calibration only.
+floor), and L99 (S_W compliance and labels), each of which reads
+author-recorded at tier 0 on its own card as of 2026-10-07; references
+L40 for grade calibration only.
 
 ## Roadmap
 

@@ -63,7 +63,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T03:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:50:04Z
 ---
 
 # theory/wall/wallb/d4_d5/L250_anchor_product_law
@@ -135,8 +135,10 @@ observation that the surviving flip holds a fixed 2-adic point (the
 anchor) across the map pair, and that inventory emptiness is an
 orbit-reachability statement, is recorded WITHOUT a stake: whether
 that satisfies the sign-consuming schema (the OLA-2 shape) is
-adjudicated at the margin-comparison rows L253/L254 and the
-open-face statement of record L234 — this claim stakes neither side.
+adjudicated at the open-face statement of record L234, whose (PROD)
+clause reads this law as sigma-variant and not sign-consuming alone;
+the margin-comparison rows L253/L254 are context and name no verdict
+on it — this claim stakes neither side.
 The surviving flip is the point-fixed cross-map truth-flip pattern of
 L208, not a family-pole artifact: no map-free incidence carries the
 asymmetry.
@@ -177,7 +179,7 @@ enumeration). No tier transfers: the machine evidence of this folder
 re-establishes every load-bearing numeric from scratch on this tree.
 Inputs cited in prose: Lemma B and the conventions block (L206), the
 Wieferich cell verdicts (L210), the q = 7 dichotomy (L207), and the
-adjudication hand-off consistency with L234's addendum — all outside
+adjudication hand-off consistency with L234's (PROD) clause — all outside
 this cluster, cited bare.
 
 ## Roadmap
@@ -200,8 +202,8 @@ this cluster, cited bare.
 - [ ]
   [[research/wall/wallb/d4_d5/anchor_product_law_l250/doors/sign_consumption_adjudication/_index|sign_consumption_adjudication]]
   dormant: whether the surviving fixed-anchor flip instantiates the
-  sign-consuming schema — adjudicated at L253/L254 and L234, staked by neither
-  side here.
+  sign-consuming schema — adjudicated at L234's (PROD) clause, with L253/L254
+  as context, staked by neither side here.
 - [ ] Tier 0: author-recorded; the prior corpus's adversarial
   verification does not transfer, so the tier must be re-earned on
   this tree before the claim goes load-bearing.

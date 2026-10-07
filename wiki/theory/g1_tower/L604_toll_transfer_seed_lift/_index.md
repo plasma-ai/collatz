@@ -55,7 +55,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-31T23:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:56:23Z
 ---
 
 # theory/g1_tower/L604_toll_transfer_seed_lift
@@ -241,8 +241,11 @@ see.
 
 Proved, tier 0 — Candidate proof (tier 0, author-recorded; survived
 two independent detached verification passes within the authoring
-chain — no external tier asserted). Independent fresh-context
-adversarial verification is owed.
+chain — no external tier asserted). The first independent
+fresh-context cycle, on the card as it stood on 2026-08-01, returned
+refuted-as-stated on the evidence surface alone; the mathematics
+survived (see the verification record). A fresh-context adversarial
+verification that the statement survives is still owed.
 
 ## Known consumers
 

@@ -84,7 +84,7 @@ status: proved
 tier: 0
 depends_on: [L15, L16, L57, L88, L132, L133, L152, L153, L162]
 created: 2026-07-23T22:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:48:49Z
 ---
 
 # theory/g2_divergence/c2/L151_missing_ingredient_characterization
@@ -117,7 +117,8 @@ floor-scale pins add nothing;
 [[theory/g2_divergence/realization/L89_level2_density_barrier/_index|L89]]
 and
 [[theory/g2_divergence/realization/L113_level3_density_barrier/_index|L113]]:
-the class itself certifies exponents below 1 at k = 2, 3); the
+at k = 2, 3 the class certifies no counting exponent above a cap
+below 1, hence never positive density); the
 elimination theorems say which enrichment channels are empty
 ([[theory/g2_divergence/c2/L132_rd_entailment_elimination/_index|L132]]:
 the parity/word channel is entailed); the necessity theorems say
@@ -225,8 +226,8 @@ census finding exactly the three known cycles, and an in-box +1 witness
 sweep finding zero non-root closed chains) -- that failed to refute the
 claim. No second-route keeper was flagged: the evidence already carries
 an independent census and the tail counterexamples. No record of that
-review (revision, scope, verdict, grade) is retained under
-`evidence/verify/`, so it confers no tier.
+review (subject paths and date, scope, verdict, grade) is retained
+under `evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
@@ -242,7 +243,7 @@ review (revision, scope, verdict, grade) is retained under
   -- sufficiency's residual-emptiness half, exactly L56's depth-uniformity gap.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
   of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The review
+  paths, the date and its verdict, graded by a separate grader. The review
   described in Standing has none.
 
 **Next:**

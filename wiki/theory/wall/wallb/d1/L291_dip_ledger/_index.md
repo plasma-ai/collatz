@@ -112,7 +112,7 @@ status: proved
 tier: 0
 depends_on: [L265, L266]
 created: 2026-07-24T02:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:50:04Z
 ---
 
 # theory/wall/wallb/d1/L291_dip_ledger
@@ -162,11 +162,12 @@ here as terrain and worked as the joint three-roads theorem of
 **Conventions.** T is the 2-branch map, q = 3 committed domain (the
 shared tools package fixes the definitions); step counts are T-steps.
 Divergence means unbounded (consumed in T-orbit form; proved for the
-charter map C as L29(1) with kernel-closed transport). The anchor
+charter map C as L29(i) with kernel-closed transport). The anchor
 machinery — D3's attained max with certified stopping, the pd
 predicate, the strengthened min-Phi attainment (M3), the settlement
 identity through AF(i) — is L304's terrain, consumed as stated;
-pd-recurrence (OL0) and the per-step ledger (W2) are
+pd-recurrence (OL0), the per-step recurrence (W2i) and the response
+identity (OL2) are
 [[theory/wall/wallb/d1/L241_prepayment_ledger/_index|L241]]'s; the base
 objects at the proof layer — D3's attained max, the pd predicate,
 and the potential Phi(x) = x^24 2^{5 D3(x)} — are consumed as
@@ -208,9 +209,9 @@ left open on both sides is the graded head]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); every certificate,
 exact constant, witness, and chain step in the statement is exercised
-by this claim folder's evidence in exact integer arithmetic, and the
-DL1 face was re-derived at verification independently of MF2, so it
-stands on its own even relative to the round-1 edge. Two statement
+by this claim folder's evidence in exact integer arithmetic. The DL1
+face was also re-derived independently of MF2 in a verification whose
+record is not retained in this tree, so it warrants no tier. Two statement
 subtleties are instructive mathematics, not history: (1) DL2c's chain
 re-anchors AT the settlement point, not at the next pd time after it
 — the settlement point is itself a pd time, so the extra MF1 gap term
@@ -220,12 +221,10 @@ P_C = m_B + floor(3C/2) + 1 is tight: the gap certificate
 floor(3C/2) + 1 is realized exactly in vivo. (2) The DL1 penalty is
 normalized with coefficient 1 in log2-Phi units — the settlement
 identity already carries the drop once, and any 24-weighted guess
-double-counts it. The dependency set above is rebuilt from the
-verification record's itemized upstream reads (the frozen compressed
-line carried an unresolved placeholder; the in-cluster edges are
-L265 and L266, with L304, L241, L29(1) cited bare — the amortization
-interface shell, which has no claim of its own, see the conventions
-above — and the construction-lane rows consumed as data). The machine
+double-counts it. The dependency set is the in-cluster edges L265
+and L266; L304, L241 and L29(i) are cited bare, as is the amortization
+interface shell, which has no claim of its own (see the conventions
+above), and the construction-lane rows are consumed as data. The machine
 leg is restated by content and re-homed into this folder,
 self-contained per the area's evidence law. The open face is a door:
 the dip dichotomy — bounded versus unbounded dip profiles, both sides
@@ -237,8 +236,8 @@ works pointwise.
 
 - [x] Proved as stated: DL0 through DL3c, every certificate, exact
   constant, witness, and chain step machine-checked in exact
-  integer arithmetic (quick ~0.5 s, full ~1 s, exit 0), with the
-  DL1 face re-derived at verification independently of MF2.
+  integer arithmetic (quick ~0.5 s, full ~1 s, exit 0); the
+  independent re-derivation of the DL1 face has no retained record.
 - [x] Tier 0, author-recorded; the two statement subtleties (the
   DL2c re-anchoring that eliminates the weaker draft's gap term,
   the coefficient-1 penalty normalization) are carried as

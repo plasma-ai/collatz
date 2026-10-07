@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T02:58:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:54:02Z
 ---
 
 # theory/spine_potential/L690_keyhole_ladder_rigidity/derivation
@@ -28,12 +28,20 @@ ladder optimum with its single unavoidable fiber.
 
 ***
 
-**Status: open; tier 0.** A candidate sharpening awaiting adversarial audit. It
-does not contradict the keyhole information ledger; it makes the ledger's
-central negative arrow quantitative and thereby replaces its design ruling with
-a strictly stronger one. It is a coordinate ledger, not a kill: no windowed
-minimum, no TIF\* case, no shell fragment, and no Collatz implication is proved
-or used.
+**Status: open; tier 0.** A candidate sharpening. Its components C1–C8 went
+through one independent fresh-context adversarial verification cycle (record at
+`evidence/verify/`): six refutation-failed, and C4 (Corollary 3's closing
+sentence) and C7 (the evidence coverage of (v)) were refuted as stated and
+repaired by the author; the L690/L691 card pairings await their own audit. On
+2026-10-07 the (LC) margin sentence was corrected (deeper pairs compare numbers
+below \(600\), not three-digit numbers), the asymptotic (LC) remark was marked
+as resting on an uncited irrationality-measure bound, and the display of the
+pinned spine in (v) was completed with \((27,17)\), \((46,29)\) and
+\((149,94)\). It does not contradict the keyhole information ledger; it makes
+the ledger's central negative arrow quantitative and thereby replaces its
+design ruling with a strictly stronger one. It is a coordinate ledger, not a
+kill: no windowed minimum, no TIF\* case, no shell fragment, and no Collatz
+implication is proved or used.
 
 ## Setting
 
@@ -149,11 +157,14 @@ for any single \(j_0\), and \(\ell_j\le Q_j+1=\lceil 2^{A_j}/D_j\rceil\). \(\squ
 spine in the evidence: it holds at every consecutive pair from \((5,3)\) upward
 and fails only at the degenerate rung \((3,2)\), where \(D=1\) and the reading
 is empty. The margins are enormous — at \((8,5)\to(19,12)\) the condition reads
-\(92<256\), and every deeper pair compares a three-digit number against a
-number with at least six digits. Asymptotically (LC) is automatic for
-convergents of \(\log_23\): the classical convergent inequality gives
-\(2^{A_j}/D_j=O(K_{j+1})\), polynomial in the rung, against the exponential
-\(2^{A_j}\).
+\(92<256\), and every deeper pair compares a number below \(600\) (the
+largest is \(585\), at \((84,53)\to(149,94)\)) against a number with at least
+six digits. Asymptotically, for convergents of \(\log_23\) the classical
+convergent inequality gives \(2^{A_j}/D_j=O(K_{j+1})\); making (LC) automatic
+also needs \(K_{j+1}\) bounded against the exponential \(2^{A_j}\), which takes
+an irrationality-measure (linear-forms) bound for \(\log_23\) that this page
+does not cite. The remark is explanatory only: neither Theorem 2 nor the pinned
+finite application uses it.
 
 ## Corollary 3 (the bounded-deficit design ruling)
 
@@ -310,7 +321,7 @@ extra pairs and cannot break \(\{0,1\}\).
 choice between the two things a ladder is wanted for. Let
 
 \[
-  L^{**}\;=\;(3,1),\ (4,3),\ \underbrace{(5,3),\ (8,5),\ (19,12),\ (65,41),\ (84,53),\ \ldots}_{\text{the pinned transport spine}},\ \ \text{interleaved with }(A,1)\text{ rungs},
+  L^{**}\;=\;(3,1),\ (4,3),\ \underbrace{(5,3),\ (8,5),\ (19,12),\ (27,17),\ (46,29),\ (65,41),\ (84,53),\ (149,94)}_{\text{the pinned transport spine}},\ \ \text{interleaved with }(A,1)\text{ rungs},
 \]
 
 with the tight rungs \((A,1)\) inserted at heights \(A\) exceeding every spine
@@ -360,13 +371,13 @@ and its "all but \(O(\log K_j)\) digits". The exceptional residue counts at
 \(s=1\) are exact and small on the \(2^{A}-3\) rungs: \(1\) of \(5\) at
 \((3,1)\), \(1\) of \(253\) at \((8,1)\), \(1\) of \(524285\) at \((19,1)\)
 (and \(2\) of \(11\) at \((4,3)\), \(121\) of \(781\) at \((10,5)\), \(815\) of
-\(2465\) at \((12,8)\) — the count grows with \(3^{K_j}=S_j\), so the
-\(K_j=1\) rungs are the extremal ones).
+\(2465\) at \((12,8)\) — the count grows with \(S_j\), which is \(3^{K_j}\)
+when \(D_j=2^{A_j}-3^{K_j}\), so the \(K_j=1\) rungs are the extremal ones).
 
 **(viii) The structural reading.** Tightness means \(D_j=|2^{A_j}-3^{K_j}|\) is
 nearly as large as \(2^{A_j}\) — that is, \(3^{K_j}\) is a **bad** approximation
 to \(2^{A_j}\). The transport spine is built from the **convergents** of
-\(\log_23\), where \(D_j\) is as small as possible, because that is where
+\(\log_23\) and intermediate fractions between them, where \(D_j\) is as small as possible, because that is where
 multiplicative transport is tight. Faithfulness wants the opposite extreme of
 the same family: *the rungs that transport best are the rungs that remember
 worst.* The two demands are per-rung and therefore reconcilable in one ladder,

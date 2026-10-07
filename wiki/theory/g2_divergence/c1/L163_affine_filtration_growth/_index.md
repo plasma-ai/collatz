@@ -67,7 +67,7 @@ status: proved
 tier: 0
 depends_on: [L133, L152, L14, L36, L55]
 created: 2026-07-23T21:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:48:19Z
 ---
 
 # theory/g2_divergence/c1/L163_affine_filtration_growth
@@ -132,9 +132,9 @@ nothing here quantifies how OFTEN sigma_1 fails (sweep censuses find the failure
 thin: the deciding bands have phase width about 2^(-m')/v, so box sweeps barely
 see them). Second, (c) is verified at two scales, K = 24 and K = 30, and its
 all-even-K form is explicitly OPEN -- the first roughly K/2 branches have
-margins far above the difference 9, but the window-tail branches (m near K) need
-the accumulation analysis of L152's separation machinery, which this page does
-not carry out; see the
+margins far above the right-side differences (9, 18 or 27 per bit), but the
+window-tail branches (m near K) need the accumulation analysis of L152's
+separation machinery, which this page does not carry out; see the
 [[research/g2_divergence/c1/affine_filtration_growth_l163/doors/all_even_k_uniformity/_index|all_even_k_uniformity]]
 door. Third, what remains open above this claim: the g -> g+1 induction for
 every g (this page is the g = 1 -> 2 case; see the

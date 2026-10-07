@@ -59,7 +59,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:56:52Z
 ---
 
 # theory/g2_divergence/L541_saturation_ledger_and_dfa
@@ -132,8 +132,9 @@ This does not by itself give clause (b)'s stricter Cesàro upper gap
 hypothesis forces recurrent \(Z(x_i)=O(1)\) at saturated times -- or positive
 density of such times.  Thus it discharges no gap.
 
-**Clause (e) and the L562 seam.**  The digit seam independently graded in
-[[theory/g2_divergence/L562_saturated_stretch_survival/_index|L562]] derives clause
+**Clause (e) and the L562 seam.**  The digit seam proved in
+[[theory/g2_divergence/L562_saturated_stretch_survival/_index|L562]] (tier 0;
+the review its card describes has no retained report or grade) derives clause
 (e) directly.  On a 00-free odd \(x\) of length \(L\), the middle digits of
 \(3x+1\) record exactly where adjacent input bits agree, with a single leading
 one above the word, so \(s_2(3x+1)=1+\#\{1\le i\le L-1: x_i=x_{i-1}\}\); on a
@@ -168,8 +169,9 @@ reworded to remove predecessor identifiers and stale standing glosses; its
 mathematical content is unchanged; there is no verification record to update
 because the claim has had no independent verification.
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] supplies the
-orbit/map vocabulary at tier 0 in the live ledger (it read tier 1 until it was
-lowered on 2026-09-18).
+orbit/map vocabulary at tier 1 in the live ledger (it was lowered to tier 0 on
+2026-09-18 for want of a retained record and returned to tier 1 on its filed
+review; gloss corrected 2026-10-07).
 
 **How to verify.** Run `python3 evidence/main.py --quick` (the default run and
 `--quick` execute the same checks).  It checks the ledger for every odd

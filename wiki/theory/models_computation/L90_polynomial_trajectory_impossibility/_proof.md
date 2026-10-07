@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:25:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:56:18Z
 ---
 
 # theory/models_computation/L90_polynomial_trajectory_impossibility/_proof
@@ -191,9 +191,9 @@ per-shape affine class dies at once, for all moduli and degrees.
 [[theory/models_computation/L51_per_residue_affine_impossibility/_index|L51]]
 (the affine case; at d = 1 the argument even simplifies L51's
 dichotomy step, since a degree-1 class has a genuinely nonzero
-leading coefficient). L51 stays on its own page as the
-independently verified base instance; nothing above depends on
-L51's proof.
+leading coefficient). L51 stays on its own page as the separately
+proved base instance (author-recorded at tier 0); nothing above
+depends on L51's proof.
 
 **(K3') MS transfer.** Class MS (restated from the seeded
 definition, relative to which this corollary is stated): one tag
@@ -260,8 +260,9 @@ first-step break of each chain under the other map.)
   finite-modulus form), lexicographic/ordinal-valued targets, and
   any measure whose trajectory does not factor through Q_{>=0}. The
   live search space after this claim: surviving per-step or MS
-  boundary shapes must consume unbounded 2-adic data or genuine
-  non-polynomial growth.
+  boundary shapes must consume data no fixed modulus captures
+  (unbounded 2-adic keying, for one), genuine non-polynomial growth,
+  or values that do not factor through Q_{>=0}.
 - The polynomial pieces are per-residue with one FIXED modulus M
   and finitely many classes; that finiteness is load-bearing three
   times (finite degree multiset, finite lambda extrema, finitely

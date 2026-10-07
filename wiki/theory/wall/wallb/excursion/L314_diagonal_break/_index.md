@@ -86,7 +86,7 @@ status: proved
 tier: 0
 depends_on: [L297, L306]
 created: 2026-07-24T01:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:53:05Z
 ---
 
 # theory/wall/wallb/excursion/L314_diagonal_break
@@ -153,9 +153,15 @@ row with its single equality cell, the {5, 7} exclusion (theorem plus census
 corroboration), and a planted in-window violator through the same predicate
 object that reads the live windows. The l = 1 minus cell reads X_-(1) = 3 >= 2:
 the floor X_-(l) >= 2l holds on the FULL range 1 <= l <= 24, and no stronger
-per-cell claim is made there. This page resolves the named open of L272
-negatively at c = +1; L272 and the minus baseline L284 are cited as context, not
-consumed. The mechanism's portability to anchors other than 1 is the open face
+per-cell claim is made there. The minus floor statement is range-fenced:
+[[theory/wall/wallb/excursion/L324_post_break_floor_law/_index|L324]]'s (28, 59)
+census finds the minus excursion floor breaking first at l = 26
+(X_-(26) = 51 < 52), so the sign reads that outlive the range are the
+walk-level contrast B_1^-(r) = r and the fixed point x* = -c. The statement's
+"T_{-1} 2-cycle" names the full-extraction map U_{-1} (5 -> 7 -> 5); under the
+shortcut T_{-1} the same cycle reads 5 -> 7 -> 10 -> 5. This page resolves the
+named open of L272 negatively at c = +1; L272 and the minus baseline L284 are
+cited as context, not consumed. The mechanism's portability to anchors other than 1 is the open face
 recorded at
 [[research/wall/wallb/excursion/diagonal_break_l314/doors/mechanism_template/_index|doors/mechanism_template]].
 
@@ -178,8 +184,8 @@ recorded at
   [[research/wall/wallb/excursion/diagonal_break_l314/doors/mechanism_template/_index|mechanism_template]]
   open: run the ray-and-death template at the eleven frontier rungs; portability
   bounded by the missing loop edge -- only the ray arithmetic ports verbatim.
-- [ ] Tier 0: author-recorded; verification is due before any other
-  line of work consumes this row.
+- [ ] Tier 0: author-recorded; independent verification is due, and
+  L324 already consumes this row.
 
 **Next:**
 

@@ -4,7 +4,7 @@ desc: |
   L129 (D_k machine re-derivation): per fixed k, an independent
   re-derivation of the descent layer D_k = {n : sigma(n) <= k} under
   the shortcut map — two structurally different DFA constructions
-  machine-checked equivalent (k <= 18 at (3,+1); k <= 12 at (3,-1),
+  machine-checked equivalent (k <= 14 at (3,+1); k <= 12 at (3,-1),
   (5,+1)), minimal sizes matching all nine corpus-internal DP-table
   values at even k, and the per-class descent trichotomy for both
   signs of b, with the b = -1 finite descent pieces made exact.
@@ -46,7 +46,7 @@ tier: 0
 depends_on:
   - L20
 created: 2026-07-23T17:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:49:02Z
 ---
 
 # theory/models_computation/L129_dk_machine_rederivation
@@ -96,14 +96,16 @@ the abstract parity words of
 [[theory/models_computation/L114_carry_language_nonregular/_index|L114]]
 (no canonicity, no integer being encoded). The scoped dependency: the
 (3, +1) instance of the descent characterization is
-[[theory/models_computation/L20_dk_exactly_regular/_index|L20]] step 2, and
+[[theory/models_computation/L20_dk_exactly_regular/_index|L20]] Steps 1-2
+(the threshold form of one descent event and the exact union), and
 this claim's dependence on L20 is scoped to (m, b) = (3, +1) ONLY.
 The b > 0 form at general odd m is proved here (statement (iii)
 together with the exhaustive per-k characterization identity); cousin
 rigs are not attributed to L20.
 
 **Promotion rider (binding).** "DP-table values" means the
-corpus-internal k <= 40 dynamic-programming table re-derived at
+corpus-internal table of the nine exact minimal complete-DFA sizes at
+even k = 2..18 stated and proved at
 [[theory/models_computation/L20_dk_exactly_regular/_index|L20]] — an
 internal cross-validation between independent implementations, not
 external literature. (The survivor-count side does have an external
@@ -136,17 +138,20 @@ identities per k in range. Machine evidence green in both modes
 (quick 0.2 s / 57 checks; full ~15 s / 77 checks, re-checking the
 same constructions at the full horizons).
 Both structurally different constructions agree as languages
-at every k in range at all three rigs, and all nine even-k minimal
+at every k <= 14 for (3, +1) and every k <= 12 for the cousins (the
+evidence builds the event-union side no further; at k = 15..18 the
+(3, +1) layer rests on the fold-side legs), and all nine even-k minimal
 sizes match the corpus-internal DP table. New data beyond that table,
 recorded here: odd-k minimal sizes 4, 5, 10, 15, 25, 38, 118, 237,
 352 at k = 1, 3, ..., 17 for (3, +1); event-automaton minimal sizes
 |E_k|min = 4, 6, 8, 11, 15, 26, 37, 50, 83, 112, 181, 254, 363, 564,
-794, 1107, 1688, 2375 for k = 1..18; machine-checked language equalities
+794, 1107, 1688, 2375 for k = 1..18 (the evidence re-checks k <= 14);
+machine-checked language equalities
 D_k = D_{k-1} exactly at k in {3, 6, 9, 11, 14, 17} for (3, +1), {3, 6, 9, 11}
 for (3, -1), {2, 4, 6, 8, 9, 11} for (5, +1) — finite-data observations per k,
 matching each multiplier's non-Beatty levels in range, with no uniform claim;
-every effective high-part ray bound is 1; cousin minimal sizes track (3, +1)
-closely but not identically (40 vs 38 at k = 10, 77 vs 75 at k = 12; (5, +1)
+every effective high-part ray bound is at most 1 (maximum exactly 1);
+cousin minimal sizes track (3, +1) closely but not identically (40 vs 38 at k = 10, 77 vs 75 at k = 12; (5, +1)
 reaches 109 at k = 12). Author-recorded (tier 0): the retained verification
 material is a reviewer harness, kept verbatim under
 [[theory/models_computation/L129_dk_machine_rederivation/evidence/verify/_index|evidence/verify/]]
@@ -171,7 +176,12 @@ the
 [[research/models_computation/dk_machine_rederivation_l129/doors/refute_the_rederivation/_index|refute_the_rederivation]]
 door; the algebra-free anchoring gap beyond small k is the open
 [[research/models_computation/dk_machine_rederivation_l129/doors/algebra_free_anchoring/_index|algebra_free_anchoring]]
-door. No Lean declaration exists for this claim in this tree.
+door. On 2026-10-07 the dual-construction range at (3, +1) in the desc,
+Standing and proof was corrected from k <= 18 to k <= 14 against
+`evidence/main.py`, the L20 locator from step 2 to Steps 1-2, and the
+Promotion rider's DP table to L20's even-k minimal-size table; the statement's
+clause (i) still reads k <= 18 for the equivalence. No Lean declaration exists
+for this claim in this tree.
 
 ## Roadmap
 
@@ -185,7 +195,8 @@ door. No Lean declaration exists for this claim in this tree.
   revision, paths and verdict, graded by a separate grader. The retained
   reviewer harness there is a leg, not a report.
 - [x] Evidence green in both modes: both constructions
-  language-equivalent per k, all nine even-k DP-table sizes matched,
+  language-equivalent per k (k <= 14 at (3, +1), k <= 12 for the
+  cousins), all nine even-k DP-table sizes matched,
   the b = -1 finite-piece inventory with semantic witness, mutation
   probes.
 - [x] L20 consumption scoped to (3, +1) only and review-audited as

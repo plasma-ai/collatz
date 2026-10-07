@@ -77,7 +77,7 @@ status: proved
 tier: 0
 depends_on: [L65]
 created: 2026-07-23T20:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:54:02Z
 ---
 
 # theory/wall/foundations/L94_entry_chaining_rigidity
@@ -134,21 +134,20 @@ undershoot exit) -- so no congruence obstruction lives at
 the boundary, and the strict convention is what makes (i)-(iv) exact
 rather than hedged.
 
-**The phase-match/cycle-membership distinction is load-bearing.** The
-tie case of (v) is phase-local, not cycle-local: what matters at an
-in-horizon arrival is whether the target germ IS the current phase
-point z_t, not whether it lies on the same cycle. Itinerary-following
-does not force an arrival germ to be the current phase point, and
-same-cycle arrivals at non-matching phases are real and behave as
-ties: the orbit of 27 realizes one two steps after its entry into the
--5 cycle's shadow (value 94 against the germ -10 while the phase
-stands at -14: lead 2 equals the local height v_2(-14 + 10) = 2, a
-tie, arrival depth 3 = H + 1 where the ledger alone would say 2), and
-the channel resets depth without bound (the orbit of 15099 enters at
-depth 8 and eleven steps later arrives at -10 at depth 13 from ledger
-2). This is why B in (v) ranges over the non-matching phases of ALL
-ordered germ pairs, same-germ included, and why same-cycle runs are
-not ledger-monotone.
+**The phase-match/cycle-membership distinction is load-bearing.** The tie case
+of (v) is phase-local, not cycle-local: what matters at an in-horizon arrival
+is whether the target germ IS the current phase point z_t, not whether it lies
+on the same cycle. Itinerary-following does not force an arrival germ to be the
+current phase point, and same-cycle arrivals at non-matching phases are real
+and behave as ties: the orbit of 27 realizes one six steps after its entry into
+the -5 cycle's shadow, two steps after its phase-match arrival at -10 (value 94
+against the germ -10 while the phase stands at -14: lead 2 equals the local
+height v_2(-14 + 10) = 2, a tie, arrival depth 3 = H + 1 where the ledger alone
+would say 2), and the channel resets depth without bound (the orbit of 15099
+enters at depth 8 and eleven steps later arrives at -10 at depth 13 from ledger
+2). This is why B in (v) ranges over the non-matching phases of ALL ordered
+germ pairs, same-germ included, and why same-cycle runs are not
+ledger-monotone.
 
 **Scope.** Every part is map-generic bookkeeping -- parity-branch
 tracking plus ultrametric arithmetic -- valid verbatim for 5x+1

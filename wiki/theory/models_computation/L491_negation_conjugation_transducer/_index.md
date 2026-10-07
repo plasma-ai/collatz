@@ -45,7 +45,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T18:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:56:18Z
 ---
 
 # theory/models_computation/L491_negation_conjugation_transducer
@@ -106,10 +106,11 @@ imported from this page]].
 length-l words over {0,1}; the transducer processes the class track
 letter by letter and never touches the word track. Parity words are
 forced words of T-orbits, well defined on classes by (ii)'s one-step
-identity (the full prefix identity, with the multiplier m^{a_l},
-belongs to
-[[theory/models_computation/L69_terras_coding_nonregular/_index|L69]] --
-only the one-step form is used and proved here).
+identity (the full prefix identity, with the accumulated multiplier,
+is proved on
+[[theory/models_computation/L69_terras_coding_nonregular/_index|L69]]
+for the rig (3, +1), multiplier 3^{a_l} --
+only the one-step form is used and proved here, for every rig).
 Statement (i) quantifies over ALL integers x and both signs of b;
 (ii) and (iii) quantify over every l >= 1.
 

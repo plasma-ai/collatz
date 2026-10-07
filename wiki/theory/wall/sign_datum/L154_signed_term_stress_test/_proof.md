@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:07:18Z
-updated: 2026-07-23T21:07:18Z
+updated: 2026-10-07T19:52:57Z
 ---
 
 # Proof of L154 (stress-test verdict)
@@ -282,8 +282,10 @@ the floor constant. Grade separations: 1307500^{64} < 2^{27}
 2^{28/64} = 2^{7/16} -- the windowed grade clears exactly the
 grade the one-step format cannot certify. The once-announced
 "~0.17" does not reproduce from these endpoints (gap factor ~3.4)
-because it is a different quantity: the gap between the C1-free
-one-step grade and the windowed grade, certified as the two-sided
-bracket [0.1597, 0.1708] on L175's leg (the windowed engine is
-L130). Both baselines are certified; the numbers reconcile without
+because it is a different quantity: the additive-budget price
+(B) = gamma(C1=0) - gamma_w, the gap between the C1 = 0 windowed
+control grade (additive channel switched off, L160) and the
+windowed engine grade, certified as the two-sided bracket
+[0.1597, 0.1708] on L175's leg (the windowed engine is L130). Both
+baselines are certified; the numbers reconcile without
 discrepancy.

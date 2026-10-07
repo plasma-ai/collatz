@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:57:04Z
 ---
 
 # theory/g2_divergence/c2/L162_pin_graft_calculus/_proof
@@ -81,10 +81,12 @@ for the certificate vector v used. Cap constants are **per-vector**:
 each positive rational v with T v <= lam v entrywise yields its own
 C0 and its own K, and any of them certifies the cap for root sizes
 c >= K. The load-bearing instance in section 5 is L89's own vector,
-whose exact rational comparison K = 893.9... < 907 is asserted by
-its Tier-recorded evidence; the machine evidence of this claim
-additionally certifies a fresh vector from scratch (its K is smaller
-still -- independent corroboration, not the cited constant).
+whose exact rational comparison K < 907 is machine-checked by L89's
+tier-0 evidence; L89's proof puts that constant at about 896.4. The
+machine evidence of this claim additionally power-iterates a fresh
+vector, but for the transpose of this T (its certificate reads
+(T v)_a = (1/2) v_{2a} + (3/2) v_{sigma(a)}), so sum(v)/v_root is not a
+cap constant for it and it corroborates no K here.
 
 ## 2. Lemma 1 (forest graft)
 

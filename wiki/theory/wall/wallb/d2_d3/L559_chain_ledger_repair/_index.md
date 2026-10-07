@@ -128,7 +128,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-27T12:57:21Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:50:04Z
 ---
 
 # theory/wall/wallb/d2_d3/L559_chain_ledger_repair
@@ -165,7 +165,7 @@ The refuted horizon-cone row
 [[theory/wall/wallb/d2_d3/L301_horizon_non_closure/_index|L301 is context for why no
 derivation of that hypothesis is imported]], and the backward-construction row
 [[theory/wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247 is context for where an
-all-threshold construction would have to be repaired]]. Neither row is a
+all-threshold chain supply is an open hypothesis (H_Fa)]]. Neither row is a
 premise of L559; `depends_on` is empty and the proof below re-derives only the
 surviving elementary algebra.
 
@@ -237,8 +237,9 @@ records the recomputed finite gap; it is not an input to the proof of that gap.
   plain-file snapshot of the reviewed pages; adoption is custody only and
   asserts no tier.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: an independent
-  fresh-context refutation review with its report (subject revision in this
-  repository's history, paths read, verdict) and a grade by a separate grader.
+  fresh-context refutation review with its report (subject named by
+  repository-relative paths and the UTC date of the examination, paths read,
+  verdict) and a grade by a separate grader.
   Until then the verdict described in Standing is a card sentence, not a
   record, and the row reads tier 0.
 

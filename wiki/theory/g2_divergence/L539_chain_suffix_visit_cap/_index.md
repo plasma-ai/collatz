@@ -23,9 +23,9 @@ statement: |
   counting transplant is impossible -- any contraction won at the
   chain door is necessarily weaker than the in-run law; and (c)
   every other window class carries summable weighted mass in the
-  corridor-window weighting consumed by L565's closing chain.
-  Clause (c) is precisely the corollary quoted and consumed in
-  L565, not a strengthening of that consumer.
+  corridor-window weighting of the closing chain in L565's
+  superseded statement. Clause (c) is precisely the corollary that
+  superseded statement quoted, not a strengthening of it.
   [map: T; odd points in Syracuse form; blocks, runs, and
   corridor windows per L330/L341]
 status: proved
@@ -34,7 +34,7 @@ depends_on:
   - L330
   - L341
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-17T18:00:24Z
+updated: 2026-10-07T19:52:19Z
 ---
 
 # theory/g2_divergence/L539_chain_suffix_visit_cap
@@ -49,22 +49,28 @@ standing.
 
 ***
 
-**Significance.** The claim files the chain component used by
-[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]].  It is the
-window-to-run bridge: the short-gap spray count is subcritical in the block
-index, while the remaining window classes are recorded as carrying summable
-weighted mass.  The exact import cone is deliberately small -- the run-mass
+**Significance.** The claim files the chain component that the superseded
+statement of
+[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]] used;
+L565's re-scoped conditional statement consumes none of the financing caps.
+It is the window-to-run bridge: the short-gap spray count is subcritical in
+the block index, while the remaining window classes are recorded as carrying
+summable weighted mass.  The exact import cone is deliberately small -- the run-mass
 identity of
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a) and
 Corollary T3a of
 [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]](vi).  Nothing else
 is silently imported.
 
-**Clause-level reconciliation.** L565 consumes this tier-0 filing of the
-chain-suffix visit cap as a financing input. Clause (c) above is the same
-corollary L565 names in its closing chain; it is carried as the filed quoted
-input, not as a new consequence of L565.  The exponent and cross-run no-go do
-not occur in any other filed claim.
+**Clause-level reconciliation.** L565's superseded unconditional statement
+consumed this tier-0 filing of the chain-suffix visit cap as a financing
+input; the batch verification report that refuted it (L565's
+`evidence/verify/report.md`) records that L539(c) merely quotes the
+every-other-window-class conclusion (defect G1), and the re-scoped L565
+consumes none of L536--L539.  Clause (c) above is the same corollary that
+superseded statement named in its closing chain; it is carried as the filed
+quoted input, not as a new consequence of L565.  The exponent and cross-run
+no-go do not occur in any other filed claim.
 
 **Sign-site.** The \(+1\) enters through L341(i)'s exact return-gap pin
 \(2^{E+1}>3^g\), the congruence pinch underneath Corollary T3a and hence the
@@ -74,25 +80,29 @@ arithmetic consequence of having this gap; it does not pretend that a
 sign-blind summability calculation proves the visit cap.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter places the
-claim beside the KS-mass consumer whose window-to-run closing chain cites
-the chain-suffix visit cap]].
+claim beside the KS-mass consumer whose superseded window-to-run closing
+chain cited the chain-suffix visit cap]].
 
-**Standing and provenance.** Recorded by its author; tier 0.  The statement is
-quoted from the
+**Standing and provenance.** Recorded by its author; tier 0.  Clauses (a)
+and (b) are quoted from the
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
-door and from L565, which record the cap at author-recorded standing; no proof
-of the cap is filed in this repository, so the claim stands as an
+door, which records the cap at author-recorded standing, and clause (c)
+from L565's superseded statement as its verification report restates it; no
+proof of the cap is filed in this repository, so the claim stands as an
 author-recorded premise.  L330 stands at tier 1 and L341 at tier 0;
 provisional standing therefore propagates even before the missing proof is
 considered.  The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no
-independent verification.
+independent verification.  On 2026-10-07 the statement's glosses on L565 were
+corrected to name L565's superseded statement, since the re-scoped L565
+consumes no financing cap; clauses (a)--(c) are unchanged.
 
 **How to verify.** Compare clauses (a)--(c) against the recorded-frontier
-paragraph of the `spray_chain_pinning` door and L565's FINANCING/CLOSING CHAIN
-clauses.  Then run `python3 evidence/main.py --quick`.  It verifies exactly
-that \(9501/10000<1\), fixes an explicit half-margin for the \(o(j)\) term, and
+paragraph of the `spray_chain_pinning` door and the restatement of L565's
+superseded statement in L565's `evidence/verify/report.md` ("Subject 1
+(L565) — restatement").  Then run `python3 evidence/main.py --quick`.  It
+verifies exactly that \(9501/10000<1\), fixes an explicit half-margin for the \(o(j)\) term, and
 groups the resulting \(O(j)2^{-499j/20000}\) majorant into a rational geometric
 series.  This is a check of the displayed arithmetic conditional on the
 quoted cap, not a verification of the cap itself.

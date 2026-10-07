@@ -30,7 +30,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T16:21:07Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:00:15Z
 ---
 
 # theory/g0_cycles/L187_rung_sum_completeness
@@ -38,7 +38,7 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g0_cycles/_index|..]]
 
 [[theory/g0_cycles/L187_rung_sum_completeness/_proof|_proof]]: Proof of L187: window lemma (wrap branch dies against
-max E = beta_1 - beta_22 < 1/2), parity and depth forcing of the
+max E = beta_1 - beta_21 < 1/2), parity and depth forcing of the
 anchor into {19, 21} by telescoped stack bounds, additivity, the
 converse, and the exact sharpness witness q_21 - q_18.
 
@@ -54,12 +54,13 @@ a direct scan and a widened-bar mutation.
 **Significance.** The powers 2^n and 3^k interlace, and the rungs where 2^n
 barely clears 3^k -- small delta(k) = ceil(k theta) - k theta -- are exactly
 where a cycle of the charter map could balance its books: for a rung word at
-(n, k), delta(k) < eps iff D = 2^n - 3^k < 3^k (2^eps - 1). Any argument that
-enumerates near-collisions below a bar therefore needs a *completeness*
-theorem: a certified description of every b below the bar, not just a search
-transcript. This claim is that theorem at the instance governing
-b < q_22 = 65,470,613,321: below eps* the hit set is a 159-element lattice
-rectangle {c_19 q_19 + c_21 q_21}, closed under an exactly additive margin.
+(n, k) with n = ceil(k theta), delta(k) < eps iff D = 2^n - 3^k <
+3^k (2^eps - 1). Any argument that enumerates near-collisions below a bar
+therefore needs a *completeness* theorem: a certified description of every b
+below the bar, not just a search transcript. This claim is that theorem at
+the instance governing b < q_22 = 65,470,613,321: below eps* the hit set is a
+159-element lattice rectangle {c_19 q_19 + c_21 q_21}, closed under an exactly
+additive margin.
 Any downstream enumeration whose bars sit below eps* (the silent-regime
 shortlists of the ladder program) is complete by this claim rather than by
 exhaustion of a 6.5e10 range. The general-cap parametrization of the same
@@ -81,14 +82,15 @@ beta_{j+1} = beta_{j-1} - a_{j+1} beta_j. Everything else is elementary
 manipulation plus four certified numeric facts: the continued-fraction tail
 (a_19..a_23) = (1, 15, 1, 9, 2), the sign alternation of q_j theta - p_j,
 eps* > 2.44e-9, and the per-hit ceil identities. Reading limit recorded on
-the Ostrowski card: Theorem 3.9.1 and the two carrier pages read contain the
-digit conditions only; the identity for E(b) is its definition and the
-recurrence is derived in [_proof.md](_proof.md) itself, so the carrier
-covers the carry rules, not the expansion identity and recurrence.
+the Ostrowski card: Theorem 3.9.1 and the two carrier pages read contain
+uniqueness and the digit conditions only; the identity for E(b) is its
+definition and the recurrence is derived in [_proof.md](_proof.md) itself, so
+the carrier covers uniqueness and the carry rules, not the expansion identity
+and recurrence.
 
 **How to verify.** [_proof.md](_proof.md) is the complete argument: a
 window lemma putting E(b) in (-eps*, 0) (the wrap branch dies against
-max E = beta_1 - beta_22 < 1/2, not against the too-weak |E| < 1), parity
+max E = beta_1 - beta_21 < 1/2, not against the too-weak |E| < 1), parity
 and depth forcing of the lowest nonzero digit into {19, 21} by telescoped
 stack bounds, then additivity and the converse. `evidence/main.py`
 recomputes the whole ladder exactly (certified log2-3 enclosures; every
@@ -108,9 +110,9 @@ exact-attainment identity and the strict exclusion are checked in evidence. The
 claim classifies above-side margins delta(b) < eps* on b < q_22 only; nothing is
 asserted for larger b, for the below side, or for bars above eps* -- at general
 caps the pure-odd hit-set shape fails, see L188's even-site floors.
-Author-recorded (tier 0): no independent verification record (revision, scope,
-verdict) is retained under `evidence/verify/`; the standing rests on the proof
-and evidence named here.
+Author-recorded (tier 0): no independent verification record (subject paths
+and date, scope, verdict) is retained under `evidence/verify/`; the standing
+rests on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the Hercher-capstone stratum: the completeness theorem that
@@ -123,7 +125,7 @@ search transcript]].
   re-enumerates every sub-eps* hit in [1, q_22) independently of
   the proof's telescope argument.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths, verdict) and
+  verification contract, with its report (subject paths and date, verdict) and
   a distinct grader's grade retained under `evidence/verify/`.
 - [x]
   [[research/g0_cycles/rung_sum_completeness_l187/doors/raise_the_bar/_index|raise_the_bar]]

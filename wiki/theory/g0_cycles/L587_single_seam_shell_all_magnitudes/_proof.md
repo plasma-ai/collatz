@@ -5,7 +5,7 @@ desc: Proof dossier for L587, the single-seam shell at every magnitude (candidat
 tags: []
 sources: []
 created: 2026-07-29T19:48:53Z
-updated: 2026-07-29T19:48:53Z
+updated: 2026-10-07T19:56:32Z
 ---
 
 # Proof: the single-seam shell at every magnitude
@@ -96,9 +96,9 @@ Since `2^{delta}` and `3` are units mod the odd `D` prime to 3, `F` decides
 the evidence decides every wrap-seam configuration both by this collapse and by
 direct divisibility of the rebuilt word, with zero mismatches. QED
 
-Note `mu = 2` is the unique magnitude with `2^mu - 1` a power of 3; that is why
-the `mu = 2` case reads as a shift of the 3-exponent from `q-1-s` to `q-s`
-rather than as a conductor multiple.
+Note `mu = 2` is the unique magnitude with `2^mu - 1` a power of 3 above 1;
+that is why the `mu = 2` case reads as a shift of the 3-exponent from `q-1-s`
+to `q-s` rather than as a conductor multiple.
 
 ## 3. The two-monomial collapse
 
@@ -270,8 +270,7 @@ Since `K <= mu log_3 2 <= 0.631 mu`, (OV) holds whenever
 mu <= mu_max(j) = (q_j - q_{j-1} - 2 Q - 7) / (2 log_3 2)
 ```
 
--- and the sharper accounting in `_index.md` (`(q-q'-2Q-10)/log_3 2`) is the
-empirically observed boundary; the conservative bound above is what these
+-- the sharp constant is not established, and the bound above is what these
 inequalities prove. Under `Cond+(j)` alone (`q-q' >= 3.2Q+12`), (OV) and the
 H-low condition hold for every `mu` up to that bound, and for `mu = 1, 2` they
 hold outright.
@@ -279,7 +278,8 @@ hold outright.
 **Therefore:** at every level with `Cond+(j)` and every `mu <= mu_max(j)`, every
 single-seam configuration is closed by Lemma 5 at `t = 0` or `t = 1`. With
 Lemma 3 this is the whole rotation orbit, and with Lemma 2 the whole formal
-family. QED (modulo the audit this proof has not had.)
+family. QED (candidate: no adversarial cycle has yet passed the dossier as
+stated; see the card's Standing.)
 
 ## 6. Levels where Cond+ fails, and the `j = 3` exception
 
@@ -300,8 +300,8 @@ For `mu >= 3` those three levels are not claimed.
   collapses have three or more monomials and this two-monomial mechanism does not
   transport to them. The letter-valid content of the metric-area ladder above
   area 1 lives entirely in the multi-seam families.
-- Nothing here touches L372 Theorem M's top-band fence, the `m = 92` corner, or
-  L526.
+- Nothing here touches L372 Theorem M's top-band fence, the `m = 92` fence
+  cell, or L526.
 
 ## Evidence
 

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:55:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:52:19Z
 ---
 
 # theory/g2_divergence/c2/L132_rd_entailment_elimination/_proof
@@ -36,9 +36,10 @@ backward-tree program (L107, where the per-depth word bound moves
 from the true tree to the whole R1 class at base
 2d + floor(log2 x) + 1, against the true tree's base
 floor((d + floor(log2 x))/2) + 4 of
-[[theory/g2_divergence/c1/L56_anchored_ray_family/_index|L56]]). That
-page's parity-rigidity discussion names the delta as "exactly the
-parity rigidity the abstract class forgets": in the true tree, each
+[[theory/g2_divergence/c1/L56_anchored_ray_family/_index|L56]]). L107's
+earlier statement of record framed the delta as the parity rigidity
+the abstract class forgets, a framing L107's card records as
+superseded, citing this claim's entailment: in the true tree, each
 odd step's E-run length has fixed parity determined by the parent's
 class mod 3, and the candidate enrichment for the R-d question (does
 some enrichment separate R1 witnesses from true-tree behavior) is:

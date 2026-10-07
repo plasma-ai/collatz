@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: [L691]
 created: 2026-07-31T16:55:23Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:47:48Z
 ---
 
 # theory/spine_potential/L692_two_rung_decoder
@@ -53,9 +53,10 @@ audits failing closed.
 
 The decoder makes the keyhole coordinate's faithfulness finite at one
 height: a single high tight rung plus the fixed `(4,3)` anchor cuts
-`Z/2^A` into singletons plus `{0,1}`. The H1/DIV* renderings and the
-finite-reading impossibility theorem in the local derivation package consume
-exactly this row's partition.
+`Z/2^A` into singletons plus `{0,1}`. The H1/DIV* renderings in the local
+derivation package consume exactly this row's partition; its finite-reading
+impossibility theorem shows that the decoder's unbounded tail of heights is
+necessary.
 
 ## Proof
 
@@ -68,9 +69,10 @@ adjacent; by the translate criterion ([[theory/spine_potential/L691_keyhole_ladd
 `[-3z]_{2^A} in {0,1,2}`; reducing mod 16 leaves `z == 0, 5, 10 (mod 16)`,
 and the `(4,3)` anchor numerators `{0, 7, 14}` against threshold `5` kill
 the last two. The converse is the universal collision (L691 (i), kernel
-`res_zero_eq_res_one`). The content survived an in-chain graded audit and
-the renderings package's independent hostile verification — its decoder
-component adjudicated refutation-failed — on the record at
+`res_zero_eq_res_one`). The content survived the renderings package's
+independent hostile verification — its decoder component (D2) adjudicated
+refutation-failed, a verdict the commissioning chain's grading record
+accepts — on the record at
 [[theory/spine_potential/L692_two_rung_decoder/derivation/evidence/verify/_index|derivation/evidence/verify/]].
 
 ## Scope and sign-site
@@ -94,12 +96,14 @@ and `lake exe audit --check` from `lean/`.
 
 ## Current standing
 
-Proved, tier 0 — author-recorded. The content survived two independent
-verification passes (an in-chain graded audit; the renderings package's
-independent verification — the decoder component and its consuming
-rendering components all adjudicated refutation-failed); this
-card/statement pairing is newly
-minted and has not itself been audited.
+Proved, tier 0 — author-recorded. The content survived one independent
+verification pass, the renderings package's fresh-context verification of
+the derivation as it stood on 2026-07-31: the decoder component (D2) and the
+H1/DIV* rendering components that consume it (D3, D4) were adjudicated
+refutation-failed, verdicts the commissioning chain's grading record accepts.
+This card/statement pairing has not itself been audited. (Corrected
+2026-10-07: this paragraph had counted the commissioning chain's grading of
+that pass as a second independent verification pass.)
 
 ## Roadmap
 

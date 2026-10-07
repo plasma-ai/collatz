@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:00:00Z
-updated: 2026-07-24T02:00:00Z
+updated: 2026-10-07T19:52:54Z
 ---
 
 # Proof of L299 (the M = 3 re-certification ramp)
@@ -95,11 +95,13 @@ the floor form everywhere at once. QED (sharpness).
 **The no-constant finding.** At N == 2 mod 4 the sharp value is
 O_max = (3N - 6)/4 exactly, so 3 O_max = (9N - 18)/4 > 2N iff
 N > 18: from N = 22 on, every N == 2 mod 4 carries a legal word
-with 3O > 2N. The first such witness is the extremal word's N = 26
-truncation, O = 18 (3*18 = 54 > 52). Hence no inequality of the
-shape 3O <= 2N - c with c >= 0 holds over the M = 3 constraint set:
-the M = 2 ledger's shape does not survive the depth-cap increase,
-and the sharp form genuinely lives on the 4O-vs-3N ledger. QED.
+with 3O > 2N. The least such witness is the extremal word's N = 22
+truncation, O = 15 (3*15 = 45 > 44); the witness the statement
+files is the N = 26 truncation, O = 18 (3*18 = 54 > 52). Hence no
+inequality of the shape 3O <= 2N - c with c >= 0 holds over the
+M = 3 constraint set: the M = 2 ledger's shape does not survive the
+depth-cap increase, and the sharp form genuinely lives on the
+4O-vs-3N ledger. QED.
 
 **What the proof does not do.** It prices no M >= 4 ramp (the
 generalized identity (M+1)O = Mm - MU - S_M holds by the same

@@ -56,7 +56,7 @@ status: proved
 tier: 0
 depends_on: [L17, L18]
 created: 2026-07-23T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:50:51Z
 ---
 
 # theory/models_computation/L138_ms_localization_theorem
@@ -100,9 +100,10 @@ exactly deciding the corresponding strict T-monovariant shape
 class: the number theory is untouched, only relocated — and shown
 to be the whole problem. Downstream,
 [[theory/models_computation/L137_macro_step_cone/_index|L137]]
-leans on the margin/Q
-corollary for its cone normalization and on the D' corollary for
-its cross-system gate; the boundary-shape decisions
+leans on the localization (with L139's Corollary S) to decide its
+j%16 cell on D, and on the D' corollary for that cell on D' and for
+its cross-system harness gate; its cone normalization is its own
+argument, not the margin/Q corollary; the boundary-shape decisions
 [[theory/models_computation/L140_nonaffine_boundary_empty/_index|L140]]
 and
 [[theory/models_computation/L141_threshold_boundary_resolved/_index|L141]]

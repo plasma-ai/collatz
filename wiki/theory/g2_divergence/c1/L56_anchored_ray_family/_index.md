@@ -77,7 +77,7 @@ status: proved
 tier: 0
 depends_on: [L13, L14, L55]
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:48:49Z
 ---
 
 # theory/g2_divergence/c1/L56_anchored_ray_family
@@ -202,7 +202,7 @@ as a reviewer leg, without a report or grade, so it confers no tier.
   -- dormant refinement of the word bound, awaiting a consumer.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
   of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The review
+  paths, the date and its verdict, graded by a separate grader. The review
   described in Standing has none; the reviewer harness retained there is
   a leg, not a report.
 

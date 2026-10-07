@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:49:24Z
-updated: 2026-07-23T18:49:24Z
+updated: 2026-10-07T19:56:18Z
 ---
 
 # Proof of L141 (threshold boundary resolved)
@@ -167,14 +167,15 @@ polynomial per residue class; its proof manipulates exactly that
 data inside the single lattice P = lcm(4, M):
 
 1. *Degree kill at -1* (proof step 1) compares A along the
-   realized self-loop of the class -1 mod 2P; "polynomial vs
+   realized self-loop of the class -1 mod P (instances
+   n == -1 mod 2P); "polynomial vs
    polynomial on an AP tail" requires both endpoints' restrictions
    to be single polynomials on that AP.
 2. *Forward flood* (step 2) propagates forced constancy
    class-to-class along realized edges of the digraph mod P —
    again one polynomial per class.
 3. *CRT walk* (step 3) builds instance families as full AP tails
-   n = 2^v u - 1, u fixed mod P', inside the fixed lattice.
+   n = 2^v u - 1, u fixed mod P, inside the fixed lattice.
 4. *Cycle equalization* (step 5) sums constant differences around
    a finite cycle of classes mod P; undefined when a class
    carries infinitely many constants.
@@ -277,7 +278,7 @@ the class has them; leg 3 runs the absorption bookkeeping on a
 concrete finite threshold form (M = 64, banks of degrees 1-2,
 three global thresholds) over [N0, 20000]; legs 4-5 check the DC1
 sign layer (rho'_p <= 0 for all words to j = 10; the T' cycle
-(5 7 10) dipless; all parity prefixes read from the cycle
+(5 7 10) never below its minimum 5; all parity prefixes read from the cycle
 minimum 5 invalid to j = 60); mutation probes confirm the 3n+1
 side has genuinely
 non-vacuous thresholds (the sign contrast is real), that

@@ -47,7 +47,7 @@ statement: |
 status: open
 depends_on: [L328, L372]
 created: 2026-07-29T19:48:53Z
-updated: 2026-10-03T00:56:27Z
+updated: 2026-10-07T19:56:32Z
 ---
 
 # theory/g0_cycles/L587_single_seam_shell_all_magnitudes
@@ -117,15 +117,21 @@ only: the same conclusion holds at `j = 4` and `j = 6` by exhaustive exact
 scan, and at `j = 3` the formal statement is **false** (exactly one canonical
 formal hit, letter-invalid), so only the letter-valid clause holds there,
 vacuously. For `mu >= 3` those three levels are not claimed. (Corroboration,
-not scope: the cover's internal overlap requirement is implied by `Cond+(j)`
-outright and was verified exactly through `j = 22`.)
+not scope: at `mu = 1, 2` the cover's overlap requirement (OV) is implied by
+`Cond+(j)` outright; the retained cover driver checks `Cond+(j)` and the
+certificates only at `j = 5, 7, 8`, and no retained engine checks the overlap
+at any higher level.)
 
 The bound above is what `_proof.md` section 5's inequality chain proves; with
-`Q_5 = 3.61`, `Q_7 = 5.92`, `Q_8 = 8.79` it reads `mu_max` about 12, 186 and 265
-at `j = 5, 7, 8`. Exhaustive runs close every configuration at `mu <= 16`
-(`j = 5`), `mu <= 192` (`j = 7`) and `mu <= 256` (`j = 8`) -- so the proved bound
-is close at `j = 7, 8` and slightly pessimistic at `j = 5`. The sharp constant is
-NOT established and is not claimed.
+`Q_5 = 3.61`, `Q_7 = 5.92`, `Q_8 = 8.79` it reads `mu_max` = 11.7, 185.6 and
+265.0 at `j = 5, 7, 8` (so `mu <= 11`, `185`, `265`). The cover probe closes
+every configuration on a sparse magnitude ladder topping at `mu = 16`
+(`j = 5`), `192` (`j = 7`) and `256` (`j = 8`); the first-cycle verifier's
+independent leg closed every magnitude up to `floor(mu_max(j))` (466,572
+configurations) and found zero hits at every intermediate magnitude up to those
+ladder tops -- so the proved bound is close at `j = 7, 8` and slightly
+pessimistic at `j = 5`. The sharp constant is NOT established and is not
+claimed.
 Consequently no integer cycle of `x -> (3x + c)/2^e`, `c = +-1`, on either sign
 of the integers has a parity word in the single-seam shell of any such
 magnitude.
@@ -141,7 +147,9 @@ metric-area ladder.
 
 ## Mechanism
 
-Exactly one summand of `rho` moves under a single-seam move, so
+At an interior seam exactly one summand of `rho` moves (at the wrap the same
+displayed quantity decides divisibility up to a unit mod `D_j`; `_proof.md`
+Lemma 1), so
 
 ```
 Delta rho = 3^{q-1-s} 2^{E_s} (2^delta - 1)
@@ -190,11 +198,13 @@ D_{j-1}) = (-1)^{j-1} 3^{q_{j-2}} 2^{p_{j-1}+p_{j-2}-2}`, whence
 
 ## Levels outside Cond+
 
-`Cond+(j)` fails exactly at `j in {3, 4, 6}` (L372 `_proof.md` section 5: "these
-are the only failures anywhere"). Those levels are finite (`q_j <= 53`) and
-close by exhaustive exact scan at `mu = 2`, with **one exception that must be
-stated**: at `j = 3` the *formal* magnitude-2 family contains exactly one
-canonical hit (four redundant presentations), letter-invalid. So the formal
+`Cond+(j)` fails exactly at `j in {3, 4, 6}` among `j >= 3` (L372 `_proof.md`
+section 5: its weaker `Cond(j)` fails there, "these are the only failures
+anywhere", and `Cond+(j)` holds at `j = 5` and every `j >= 7`). Those levels
+are finite (`q_j <= 53`) and close by exhaustive exact scan at `mu = 2`, with
+**one exception that must be stated**: at `j = 3` the *formal* magnitude-2
+family contains exactly one canonical hit (four redundant presentations),
+letter-invalid. So the formal
 statement is false at `j = 3` and sharp at its lower endpoint; only the
 letter-valid clause holds there, vacuously.
 
@@ -210,16 +220,21 @@ and the `0.631 mu <= K + 0.631` decimal line (false at (j, mu) = (9, 10000) by
 exact integer comparison) — while the exclusion conclusion itself survived
 the verifier's independent counterexample search (466,572 configurations at
 j = 5, 7, 8; exact agreement at the mandatory j = 3, 4, 6 mu = 2 counts;
-all 922 wrap rows). All three surfaces are repaired in place. The wrap `nu = -1` branch's
-size estimate — the one proof obligation those repairs left open — is
-now written into section 5's wrap block at candidate ((W0)/(W1)/(WM):
+all 922 wrap rows). All three surfaces are repaired in place. The wrap
+`nu = -1` branch's size estimate — the one proof obligation those repairs left
+open — is written into section 5's wrap block at candidate ((W0)/(W1)/(WM):
 both wrap terms below `B_0/9` under the stated `mu_max(j)` budget, W2
-parity witness, no new hypothesis); the wrap block's estimate is reproduced under batch
-verification — the second batch cycle closed the wrap estimate, and
-the repaired-dossier verification's disjoint integer-only leg
-reproduced all 922 wrap rows
+parity witness, no new hypothesis). The second batch cycle returned
+refuted-as-stated on three dossier surfaces (repaired in place; see the
+Roadmap), with no counterexample, and closed the wrap estimate. The third
+cycle, on the repaired dossier, returned refuted-as-stated narrowly on two
+record surfaces (keeper currentness; the `j = 22` sentence), with no
+counterexample; its disjoint integer-only leg reproduced all 922 wrap rows
 (the 464 odd-wrap rows against the exact W0/W1 bound); see
 [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/verification_record|verification_record]].
+On 2026-10-07 the `j = 22` sentence was qualified to what the retained cover
+driver checks, and the exhaustive-runs sentence was corrected to the cover's
+sparse magnitude ladder; the keeper-currentness repair remains owed.
 Proof: `_proof.md`. Exact
 evidence: `evidence/main.py` (aggregator over two probes:
 `evidence/cover/` — the all-magnitudes two-shift cover at j = 5, 7, 8 —
@@ -242,7 +257,7 @@ the twin/loophole fixtures).
 - [x] The wrap `nu = -1` branch's size estimate — discharged at candidate
   by the section-5 wrap block ((W0)/(W1)/(WM): both wrap terms below
   `B_0/9` under the stated `mu_max(j)` budget, W2 parity witness, no new
-  hypothesis); the verifier's 922-row exact scan is now corroboration,
+  hypothesis); the verifier's 922-row exact scan is corroboration,
   not the warrant. Entered the second batch verification with the
   dossier.
 - [x] Second batch adversarial cycle run: verdict refuted-as-stated on
@@ -266,7 +281,8 @@ the twin/loophole fixtures).
 - [ ] Execute the recorded repair shapes at the owner's pen: make the
   keeper tree explicitly historical and pin-scoped, add a page-coupled
   current-repair leg, and delete/qualify the j = 22 sentence or
-  preserve its actual exact engine.
+  preserve its actual exact engine (the j = 22 sentence was qualified
+  on 2026-10-07; the keeper repairs remain).
 - [ ] The sharp magnitude constant mu_max(j) (NOT claimed; the proved bound
   stands at (q_j - q_{j-1} - 2Q_j - 7)/(2 log_3 2)).
 

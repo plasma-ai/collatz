@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-10-02T20:49:07Z
+updated: 2026-10-07T20:00:15Z
 ---
 
 # theory/g2_divergence/div
@@ -184,7 +184,8 @@ T / Syracuse odd points.
 [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538_far_band_window_cap/]]: L538 (the far-band window cap): exact finite-range and
 corroborating j^4 caps beyond the recorded radius r(j)+1, with
 analytic exponent about 0.9502j. Author-recorded, quoted from its
-door page and L565. Map: T / Syracuse odd points.
+door page and L565's superseded statement. Map: T / Syracuse odd
+points.
 
 [[theory/g2_divergence/div/L546_gap_forced_cheapness_floor/_index|L546_gap_forced_cheapness_floor/]]: L546 (gap-forced cheapness floor): the excess of a returned
 Syracuse down-window is exactly the endpoint ratio times the

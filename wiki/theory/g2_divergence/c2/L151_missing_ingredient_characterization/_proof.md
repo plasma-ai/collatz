@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:55:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:48:49Z
 ---
 
 # theory/g2_divergence/c2/L151_missing_ingredient_characterization/_proof
@@ -179,8 +179,9 @@ remain non-isomorphic even if a +1 non-root cycle existed, since
 their relation inventories could still differ). The honest terminal
 standing is therefore: in-box verification (no nontrivial +1 cycle
 with support minimum <= 10^5 and period <= 10^4, independent
-census, machine-checked here; larger boxes are
-[[theory/g2_divergence/c1/L153_offset_sum_telescope/_index|L153]]'s) plus
+census, machine-checked here;
+[[theory/g2_divergence/c1/L153_offset_sum_telescope/_index|L153]]'s
+evidence searches least members to 10^6 within 40 odd steps) plus
 the cycles-half equivalence. This is a feature, recorded as the
 leg's terminal form: the falsifier leg names exactly which
 resolution-grade input any completed MI theorem must consume, and

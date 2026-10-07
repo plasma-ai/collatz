@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:46:36Z
-updated: 2026-07-24T03:46:36Z
+updated: 2026-10-07T19:48:05Z
 ---
 
 # Proof of L255
@@ -107,7 +107,7 @@ read.
 **f2-c (residual-congruence CONG_k(c; V) = [rho == -c q^r v_0 mod
 2^k], domain k <= E).** At k <= E the own slot holds because
 rho + c q^r v_0 = s 2^E == 0 (mod 2^k); the swapped slot fails for
-2 <= k <= E because rho - (-c) q^r v_0 differs from s 2^E by
+2 <= k <= E because rho + (-c) q^r v_0 differs from s 2^E by
 2 c q^r v_0, and nu_2(2 q^r v_0) = 1. At k > E neither statement is
 claimed nor tested — the domain restriction is part of the class
 definition. The flip reads the realization tower's level-k

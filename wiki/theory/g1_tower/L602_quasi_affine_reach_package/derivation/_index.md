@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T12:05:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-07T19:50:51Z
 ---
 
 # theory/g1_tower/L602_quasi_affine_reach_package/derivation
@@ -55,6 +55,19 @@ Inputs read live: [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]
 anchor-only record criterion and the clearance), and
 [[theory/g1_tower/L600_post_tape_universality/_index|L600]] (the wall this
 instrument is legal against).**
+
+An independent adversarial verification recorded on the
+[[theory/g1_tower/L602_quasi_affine_reach_package/_index|L602]] card
+(roadmap, "Outstanding repairs") graded five of its surfaces
+refuted-as-stated, and three bear on this package (disclosed
+2026-10-07): the clearance form `Q = sigma*(s) n + tau*(s)` of item 2
+and Lemma C drops L577(B)'s floor at 0 and is false when
+`sigma*(s) < 0` (period one, `(a,c,b,e) = (1,2,1,1)`:
+`Q_i = max(0, 4 - i)` against `sigma*(0) = -1`), which leaves R.2's
+`sigma*(s) <= 0` branch untouched; `evidence/main.py` passes even when
+the census numbers of item 6 are corrupted, so its exit 0 does not
+gate them; and the drivers check Lemmas B-C only at late anchors, not
+at every anchor of the 407 schedules.
 
 ## What this lead settles
 
@@ -151,7 +164,7 @@ two surviving currencies plus one discharged one:
    and the `⌊c(3/2)^i⌋` ray each fail the affine-residue test at every
    period — never a transcendence claim: another mechanism may represent
    those seeds; the named one cannot.
-2. **Threshold currency (survives, and is now quantitative).** Within the
+2. **Threshold currency (survives, and is quantitative).** Within the
    collapsed class the mechanism concludes exactly on the 1-density
    window `log_3 2 < ρ < 1/(log_2 3 · (1−Γ(ℓ,0)))`, width `O(1/ℓ)`,
    hugging the sharp DIV* density floor — equivalently the
@@ -165,17 +178,16 @@ two surviving currencies plus one discharged one:
    reach shrinks as the word's minimal quasi-affine period grows. The
    only remaining lever on this currency is a strictly stronger
    Hermite–Padé input than VW's printed `Γ(ℓ,0)`. **The Hermite–Padé
-   lane is RETIRED (3.17, owner's ruling on the record):** its
+   lane is RETIRED:** its
    print-subsumption branch is dead (the LS-2021 audit located the
-   real→2-adic-aperiodicity gap; embargo permanent-form), and the strip
+   real→2-adic-aperiodicity gap), and the strip
    is covered at period 1 by the Rochev closure
    ([[research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter]]
    — period 1 is the reach in ANY encoding, with the measure-strength
    regression named there). Revival condition, exact: a stated
    period-≥2 aim paying the measured factor 2.2239 in the
    cyclotomic-dividend exponent at `m = 4`, or a measure-strength
-   improvement past the named regression. No pose books this lane
-   meanwhile.
+   improvement past the named regression.
 3. **Membership currency (DISCHARGED on the collapsed class).** On the
    whole quasi-affine class both cell conditions are closed integer
    criteria in the slope data alone: `DIV* ⟺ 3^A > 2^{A+C}` and
@@ -226,7 +238,7 @@ words are NOT counterexample words, conditional on VW).
   argument genuinely spends the site (verified against the printed
   functional equation, VW p. 199).
 
-The threshold currency's sole-lever sentence is now measured further:
+The threshold currency's sole-lever sentence is measured further:
 the strongest located print — Rochev 2011 Theorem 1.1, already p-adic
 and m-point — buys exactly the period-1 (two-point) quasi-affine
 fibers, whole-corridor and indeed whole-quadrant, and the period-p

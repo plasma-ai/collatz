@@ -24,7 +24,7 @@ tier: 0
 lean:
 depends_on: [L527, L601]
 created: 2026-07-31T03:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:47:48Z
 ---
 
 # theory/spine_potential/L687_tape_form_g1_horn_minimal
@@ -44,7 +44,8 @@ slice, H1 itself forces divergence.
 
 ## Proof
 
-The proof is the Lean theorem named in the `lean:` field. [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] first proves
+The proof is the Lean theorem `Collatz.L601.l527_iff_tifStarMinimal` (the
+card's `lean:` field is empty; see Current standing). [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] first proves
 [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] equivalent to its original TIF* form. It then proves that a word with H1
 and finite binary support is realized by a natural number, that \(0\) cannot
 satisfy H1, and that H1 on a natural orbit forces divergence. Consequently the

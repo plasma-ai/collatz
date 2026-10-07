@@ -7,8 +7,9 @@ desc: |
   system (satisfiable over Q iff the class is nonempty), and the
   decision over the seeded 16-mode x 2-system grid is UNSAT in
   every cell: 30 cells by on-disk Farkas dual, the j%16 pair by
-  theorem (L139 Corollary S via L138). Macro-stepping does not
-  rescue affine or modulus-keyed measures. Map: shortcut T.
+  theorem (L139 Corollary S via L138 on D, L138's D' corollary on
+  D'). Macro-stepping does not rescue affine or modulus-keyed
+  measures. Map: shortcut T.
 tags: []
 sources: []
 id: L137
@@ -41,10 +42,12 @@ statement: |
   D and D', MS-Aff(M, M') is EMPTY. Thirty of the thirty-two cells
   are decided unconditionally by exact rational LP with an on-disk
   verified Farkas dual each; the two j%16 cells are decided by
-  theorem: the boundary trajectory of any MS-Aff member is
+  theorem: on D the boundary trajectory of any MS-Aff member is
   per-residue affine, hence cannot strictly descend along the
-  shortcut map T (L139 Corollary S through L138's localization) —
-  no direct LP dual is on disk for that pair. The minimal affine
+  shortcut map T (L139 Corollary S through L138's localization),
+  and on D' the MS class is empty outright (L138's D' corollary) —
+  no direct LP dual for that pair is among the committed
+  certificates. The minimal affine
   cores are the odd-segment growth loop T1/T3/T6/T7 on D and the
   even-branch loop T2/T5 on D', each with a hand-checkable
   infeasibility chain. [map: shortcut T]
@@ -52,7 +55,7 @@ status: proved
 tier: 0
 depends_on: [L17, L18, L138, L139]
 created: 2026-07-23T17:52:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:49:02Z
 ---
 
 # theory/models_computation/L137_macro_step_cone
@@ -124,7 +127,7 @@ family also dies, by
 [[theory/models_computation/L138_ms_localization_theorem/_index|L138]]
 localization plus
 [[theory/models_computation/L139_tie_forcing_theorem/_index|L139]]
-Corollary S — the route the j%16 pair's by-theorem decision
+Corollary S — the route the D-side j%16 cell's by-theorem decision
 instantiates); and the non-affine boundary shape families, which
 are decided on
 [[theory/models_computation/L140_nonaffine_boundary_empty/_index|L140]]
@@ -157,7 +160,8 @@ rule; the run and its wall time are recorded in
 self-contained.
 
 **Standing.** Proved (see [_proof.md](_proof.md)): the exactness claim is prose,
-the grid decision is machine-checked with committed certificates.
+the grid decision is machine-checked with committed certificates for thirty
+cells, the j%16 pair decided by theorem.
 Author-recorded (tier 0): the retained verification material is a reviewer
 harness, kept verbatim under `evidence/verify/` as a frozen verify leg — the
 reviewer's own MS-Aff encoder, its exact Fraction simplex with Farkas checker,
@@ -181,9 +185,9 @@ door for what remains open there); no record of the review (revision, scope,
 verdict, grade) is retained. The registry dependency record for this claim
 named L17 and L18 only; the statement of record here additionally carries L138
 and L139 in `depends_on` because the j%16 pair of grid cells is decided through
-L139 Corollary S via L138's localization — the thirty LP-decided cells stand on
-their Farkas duals alone and need neither. A grid-completeness incident in this
-claim's history (a 32-of-32 count once claimed while the true certificate count
+L139 Corollary S via L138's localization (D) and L138's D' corollary
+(D') — the thirty LP-decided cells stand on their Farkas duals alone and
+need neither. A grid-completeness incident in this claim's history (a 32-of-32 count once claimed while the true certificate count
 was 30) is preserved honestly at the
 [[research/models_computation/macro_step_cone_l137/doors/grid_count_honesty/_index|grid_count_honesty]]
 door; the open want of direct LP duals for the j%16 pair is the
@@ -191,13 +195,18 @@ door; the open want of direct LP duals for the j%16 pair is the
 door; the refutation surface (independent encoder, independent simplex,
 independent table re-derivation) is recorded at the
 [[research/models_computation/macro_step_cone_l137/doors/refute_the_cone/_index|refute_the_cone]]
-door. No Lean declaration exists for this claim in this tree.
+door. On 2026-10-07 the statement's j%16 citation was corrected to name L138's
+D' corollary for the D' cell, as [_proof.md](_proof.md) decides it, and its
+gloss "no direct LP dual is on disk" to "none among the committed
+certificates", since the reviewer's direct duals are retained under
+`evidence/verify/`. No Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 
 - [x] Proved: exactness of the cone capture, and every seeded grid
   cell empty — 30 cells by on-disk Farkas dual, the j%16 pair by
-  theorem (L139 Corollary S via L138); author-recorded at tier 0
+  theorem (L139 Corollary S via L138 on D, L138's D' corollary on
+  D'); author-recorded at tier 0
   (the fresh-context review described in Standing — own encoder
   and exact simplex, all 32 cells UNSAT plus an 18-cell off-grid
   extension — left no retained report or grade).

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:29:51Z
-updated: 2026-10-07T07:52:28Z
+updated: 2026-10-07T19:47:56Z
 ---
 
 # Proof of L235 (Theorem BA repaired pin)
@@ -134,9 +134,15 @@ Restated exactly; none is re-derived here.
   X_0 = 2^71 - 1 = 2361183241434822606847, the provenance is the Barina
   convergence-verification lineage: D. Barina, "Convergence
   verification of the Collatz problem", J. Supercomputing 77 (2021)
-  2681-2688 (published extent 2^68); the 2^71 extent is the current
-  continuation of that computation. The floor is a PARAMETER of the
-  lemma; every instance states its floor and provenance.
+  2681-2688 (published extent: below 2^68); the 2^71 extent is that
+  computation's continuation, D. Barina, "Improved verification limit
+  for the convergence of the Collatz conjecture", J. Supercomputing 81
+  (2025), art. 810, Section 6 and Table 10 (every positive integer below
+  2^71 converges, reached 2025-01-15;
+  [[../library/barina_2025_improved_verification_limit/section_6|Section 6]]),
+  so no nontrivial cycle element is at most 2^71 - 1. The floor is a
+  PARAMETER of the lemma; every instance states its floor and
+  provenance.
 - **C4 (analytic anchor).** For a nontrivial m-min cycle,
   0 < Lambda < Sum_{i=1}^m 1/x_i < m/x_min. Simons-de Weger,
   "Theoretical and computational bounds for m-cycles of the
@@ -215,7 +221,7 @@ exact).
   upper side.**
 - At m = 93, X_0 the mechanism does NOT fire: 93 q_37 =
   431546250114614160408 ~ 4.3155e20 < K_ceil(93) ~ 5.4959e20 (ratio
-  0.7852). m >= 93 is open at the current floor; the exact floor at
+  0.7852). m >= 93 is open at X_0; the exact floor at
   which each row falls is L237's firing map
   (X_fire(93) = 3682196883689853745429 ~ 1.56 X_0).
 

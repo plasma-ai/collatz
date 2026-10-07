@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:48:56Z
 ---
 
 # theory/g0_cycles/L6_cycle_algebra_package
@@ -96,13 +96,13 @@ requiring its own scrutiny rather than an inherited warrant.
 each self-contained. `evidence/main.py` exercises every part: the
 composition formula and fixed point on seeded random words (cross-checked
 against the shared tools implementations), exhaustive realization for all
-words of length ≤ 10 in both signs, the integrality criterion on all four
-known T-cycles and their cousin mirrors, the exact pinch with both
-equality cases and the cousin flip, the certified floor dead-test sweep
-(no live column k ≤ 10^4 quick / 10^5 full, at both the 2^68 and 2^71
-floors, certified fast path with exact fallback), and the C↔T bridge on
-all four known cycles including the negative-min trap. Runtime a few
-seconds in quick mode.
+words of length ≤ 10 (≤ 8 in quick mode) in both signs, the integrality
+criterion on all four known T-cycles and their cousin mirrors, the exact
+pinch with both equality cases and the cousin flip, the certified floor
+dead-test sweep (no live column k ≤ 10^4 quick / 10^5 full, at both the
+2^68 and 2^71 floors, certified fast path with exact fallback), and the
+C↔T bridge on all four known cycles including the negative-min trap.
+Runtime a few seconds in quick mode.
 
 **Standing.** Proved by the self-contained arguments in [_proof.md](_proof.md),
 with green machine evidence. Parts (v)–(vi) are classical in substance (the
@@ -111,14 +111,14 @@ certified, code-backed, formalization-ready package, not novelty. The pinch-only
 frontier question — which columns k the dead test can and cannot kill, and how
 per-rung deadness propagates — graduated to its own claim,
 [[theory/g0_cycles/L46_records_are_rungs/_index|L46]], records are rungs.
-Author-recorded (tier 0): no independent verification record (revision, scope,
-verdict) is retained under `evidence/verify/`; the standing rests on the proof
-and evidence named here.
+Author-recorded (tier 0): no independent verification record (subject paths,
+date, scope, verdict) is retained under `evidence/verify/`; the standing rests
+on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
-claim as the foundation stratum's package page: the parity-vector
-algebra, cycle equation, and counting interfaces the later strata
-consume, kept derivation-independent of L1/L2 as a cross-check]].
+claim as the foundation's package page: parity-vector composition,
+the cycle equation, and the counting interfaces the later strata
+consume]].
 
 ## Roadmap
 
@@ -130,7 +130,7 @@ independent verification record.
 - [x] All seven parts proved self-containedly in
   [_proof.md](_proof.md); machine evidence green on every part.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths, verdict) and
+  verification contract, with its report (subject paths, date, verdict) and
   a distinct grader's grade retained under `evidence/verify/`.
 - [x] The part (vii) bridge minimality-transfer step is re-derived from
   scratch, and its historical provenance defect stands disclosed: any

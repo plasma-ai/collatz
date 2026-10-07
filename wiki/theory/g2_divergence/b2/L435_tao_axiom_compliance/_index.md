@@ -70,7 +70,7 @@ depends_on:
   - L34
   - L49
 created: 2026-07-23T22:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:48:19Z
 ---
 
 # theory/g2_divergence/b2/L435_tao_axiom_compliance
@@ -152,8 +152,8 @@ conjugacy), and Ax4 is the two defining equations read off exactly.
 the full Tao-grade set with tight constants while its bad set
 contains the F-track (lower density >= 1/5,
 [[theory/g2_divergence/b2/L49_two_track_witness/_index|L49]]). The consistency
-shape: log-almost-every F-point attains almost bounded values (the
-survey-cited Tao theorem transported through the track conjugacy --
+shape: log-almost-every F-point attains almost bounded values (Tao's
+Theorem 1.3, arXiv 1909.03562, transported through the track conjugacy --
 the capstone claim makes this precise), and every such dip bottoms
 out at or above the planted floor 5 (F = 5 Z_{>=1} is T-invariant,
 so no F-value is ever smaller) and never at 1; a dip below 15, if
@@ -184,9 +184,9 @@ conjugacy and track facts.
 
 **Dependency roles.**
 [[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32 supplies Fact
-0a's log2(3) bracket, consumed by the Ax4/Ax5 compliance comparison
-with no new non-rational inputs, and owns the Ax1--Ax3 class-A
-axioms the compliance analogy is anchored to]].
+0a's bound log2 3 < 317/200, consumed by verdict (e)'s single-box
+concentration floor with no new non-rational inputs, and owns the
+Ax1--Ax3 class-A axioms the compliance analogy is anchored to]].
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L435 as the compliance sweep of its Tao-grade layer: the witness

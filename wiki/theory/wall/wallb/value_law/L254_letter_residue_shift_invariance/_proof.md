@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:45:00Z
-updated: 2026-07-23T23:45:00Z
+updated: 2026-10-07T19:53:05Z
 ---
 
 # Proof of L254 (letter-residue shift invariance)
@@ -140,7 +140,8 @@ compatible with P1's cell structure, and the past-strip in-window
 agreement at lag D_{r+1} is total at r <= 2 (machine leg; pairs
 straddling the strip/tail boundary disagree by design -- that is
 the onset, not the modulus). L243's honest
-negative -- pair agreement well below 1 at lag D_r -- is thereby
+negative -- pair agreement below 1 at lag D_r (from 12/13 down to
+1/7 in its window) -- is thereby
 LOCATED, not contradicted: D_r is one rank short.
 
 ## Strip/tail and collapse: in-window theorems, fenced

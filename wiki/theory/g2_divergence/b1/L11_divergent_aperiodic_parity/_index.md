@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: [L9, L10]
 created: 2026-07-23T20:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:48:05Z
 ---
 
 # theory/g2_divergence/b1/L11_divergent_aperiodic_parity
@@ -69,11 +69,13 @@ avoids 11 and is realized prefix-by-prefix by full residue classes
 unbounded drift (L10(c)) -- and, by this claim, it is APERIODIC. The
 orbit closure of such a word in {0,1}^N is an infinite subshift, and any
 periodic word in that closure is only approximated by the orbit, never
-realized. Part (3) is also the engine behind L10(a)'s properness clause:
-it supplies a systematic family of no-11 words -- among them
+realized. Part (3) also bears on L10(a)'s properness clause: it
+supplies a systematic family of no-11 words -- among them
 (10)^infinity, the expanding block 10 repeated -- that NO positive orbit
-realizes, which is exactly why infinite-word realization fails while
-finite-prefix realization (L10(a')) is complete.
+realizes, so infinite-word realization fails while finite-prefix
+realization (L10(a')) is complete. L10 proves its properness clause
+inline by a residue-class witness for (10)^infinity and does not
+consume this claim.
 
 **The mechanism, in one paragraph.** An eventually periodic word forces
 the orbit values at period spacing to iterate one affine map
@@ -107,7 +109,7 @@ realized period block).
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L11 as the aperiodicity leg of its bad-set lane's word-boundary
-profile, and the non-realization engine behind L10's properness
+profile, with a systematic non-realization family for L10's properness
 clause]].
 
 **How to verify.** [_proof.md](_proof.md) is the complete argument:
@@ -140,7 +142,7 @@ refute the claim. The review's one observation, that the evidence's
 later legs consume the same recursion its first leg anchors against
 direct C-stepping, is recorded here as the anchoring structure of the
 harness; the anchor was mutation-verified to have teeth. No record of
-that review (revision, scope, verdict, grade) is retained under
+that review (subject paths and date, scope, verdict, grade) is retained under
 `evidence/verify/`, so it confers no tier.
 
 ## Roadmap
@@ -152,5 +154,5 @@ Standing. Open:
 
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
   of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The review
+  paths, date and verdict, graded by a separate grader. The review
   described in Standing has none.

@@ -57,7 +57,7 @@ status: proved
 tier: 0
 depends_on: [L10]
 created: 2026-07-23T21:40:00Z
-updated: 2026-09-18T05:17:27Z
+updated: 2026-10-07T19:56:52Z
 ---
 
 # theory/g2_divergence/b1/L105_odd_step_size_law
@@ -185,7 +185,7 @@ windows -- that failed to refute the claim. The review's harness is
 retained verbatim under
 [[theory/g2_divergence/b1/L105_odd_step_size_law/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report or grade, so it confers no tier. No
-record of that review (revision, scope, verdict, grade) is retained.
+record of that review (subject, scope, verdict, grade) is retained.
 
 ## Roadmap
 
@@ -195,7 +195,7 @@ and one editorial item stand:
 
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
   of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader, with the
+  paths, examination date and verdict, graded by a separate grader, with the
   sole dependency L10 reading tier at least 1 at filing (it reads
   tier 1 in the live ledger). The review described in Standing has
   none; the retained harness is a leg, not a report.

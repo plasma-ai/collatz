@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:12:20Z
-updated: 2026-09-19T01:07:47Z
+updated: 2026-10-07T20:00:15Z
 ---
 
 # theory/models_computation
@@ -74,7 +74,7 @@ Proved; map: shortcut T.
 [[theory/models_computation/L129_dk_machine_rederivation/_index|L129_dk_machine_rederivation/]]: L129 (D_k machine re-derivation): per fixed k, an independent
 re-derivation of the descent layer D_k = {n : sigma(n) <= k} under
 the shortcut map — two structurally different DFA constructions
-machine-checked equivalent (k <= 18 at (3,+1); k <= 12 at (3,-1),
+machine-checked equivalent (k <= 14 at (3,+1); k <= 12 at (3,-1),
 (5,+1)), minimal sizes matching all nine corpus-internal DP-table
 values at even k, and the per-class descent trichotomy for both
 signs of b, with the b = -1 finite descent pieces made exact.
@@ -86,8 +86,9 @@ on the pair-count is captured EXACTLY by a finite rational cone
 system (satisfiable over Q iff the class is nonempty), and the
 decision over the seeded 16-mode x 2-system grid is UNSAT in
 every cell: 30 cells by on-disk Farkas dual, the j%16 pair by
-theorem (L139 Corollary S via L138). Macro-stepping does not
-rescue affine or modulus-keyed measures. Map: shortcut T.
+theorem (L139 Corollary S via L138 on D, L138's D' corollary on
+D'). Macro-stepping does not rescue affine or modulus-keyed
+measures. Map: shortcut T.
 
 [[theory/models_computation/L138_ms_localization_theorem/_index|L138_ms_localization_theorem/]]: L138 (MS localization theorem): for any map phi from Z_{>=1} into
 any well-founded order, a macro-step certificate with boundary

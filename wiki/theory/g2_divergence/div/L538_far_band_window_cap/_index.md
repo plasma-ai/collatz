@@ -4,7 +4,8 @@ desc: |
   L538 (the far-band window cap): exact finite-range and
   corroborating j^4 caps beyond the recorded radius r(j)+1, with
   analytic exponent about 0.9502j. Author-recorded, quoted from its
-  door page and L565. Map: T / Syracuse odd points.
+  door page and L565's superseded statement. Map: T / Syracuse odd
+  points.
 tags: []
 sources: []
 id: L538
@@ -19,8 +20,9 @@ statement: |
   > r(j)+1; (ii) a corroborating cap <= 2^j/j^4 for every
   j >= 1279; and (iii) an analytic per-level law
   ~2^{0.9502j} beyond the exact-certificate range.
-  This is L565's second financing leg. With Lemma ST's
-  g*(j)+1 ~ 0.664j+1 charge and the displayed comparison
+  This was the second financing leg of L565's superseded
+  statement. With Lemma ST's g*(j)+1 ~ 0.664j+1 charge and the
+  displayed comparison
   Theta_eps(j) ~ 0.6637j > r(j)+1 ~ 0.6309j+1 for j >= 40,
   every beyond-Theta_eps non-dipping window routes through this
   far-band cap in the primary charge route.
@@ -42,7 +44,7 @@ depends_on:
   - L341
   - L536
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:47:45Z
 ---
 
 # theory/g2_divergence/div/L538_far_band_window_cap
@@ -54,13 +56,19 @@ j^3 and j^4 and the 0.6637j versus 0.6309j+1 threshold comparison.
 
 ***
 
-**Significance and consumer.** This is the second financing leg of
-[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]] and the
-only band left after
+**Significance and consumer.** This was the second financing leg of
+the superseded statement of
+[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]], and the
+far band is the only band left after
 [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]].
-L565's primary route combines it with Lemma ST's charge, filed in
+That statement's primary route combined it with Lemma ST's charge, filed in
 [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]];
-its ST-free route uses the \(j^4\)-shaped cap instead.
+its ST-free route used the \(j^4\)-shaped cap instead. L565 was refuted as
+stated and re-scoped to a conditional cashing lemma that consumes none of the
+financing legs: its hypotheses (1)--(5) name what a financed instantiation
+must prove, and its defect record lists this cap's stop at \(j=100000\) (G2)
+and the rounded-slope stand-in for the exact \(\Theta_\varepsilon(j)\) versus
+\(r(j)+1\) comparison (G4) among the gaps.
 
 **Sign-site.** The filing's checkable pinch is the exponent saving
 \(1-0.9502=0.0498\) against the \(j^3\) and \(j^4\) charges, together
@@ -76,8 +84,11 @@ block and window conventions named in the statement's map bracket (blocks and
 windows per L341)]].
 
 **Standing and provenance.** Recorded by its author; tier 0. The
-statement is quoted from the door page and the L565 page that record
-the cap at author-recorded standing; no proof of the cap is filed in
+statement is quoted from the door page, which records only the cap's
+shape \(\sim2^{0.9502j}\), and from L565's superseded statement, which
+L565's page no longer carries; L565's verification report
+(`evidence/verify/report.md` under L565, Subject 1 checklist) quotes
+the finite range \(994\le j\le100000\). No proof of the cap is filed in
 this repository, and no independent adversarial pass has touched it
 here. The card records the statement, not a proof. A companion recorded
 judgment says the supply deficit is exponential rather than polynomial,
@@ -86,12 +97,17 @@ clause of L538.
 The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no
-independent verification.
+independent verification. On 2026-10-07 the statement's consumer gloss
+"This is L565's second financing leg" was corrected to name L565's superseded
+statement, since L565's re-scoped statement consumes none of the financing
+legs; the statement's mathematics is unchanged.
 
-**How to verify.** Read clauses (i)--(iii) against the “Recorded
+**How to verify.** Read clause (iii)'s shape against the “Recorded
 frontier” paragraph of
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|the spray_chain_pinning door]]
-and the quantitative details and charge routing against L565.
+and clause (i)'s range against Subject 1 of L565's verification report. The
+other figures and the charge routing were quoted from L565's superseded
+statement and have no live page to be read against.
 `evidence/main.py` proves by exact rational arithmetic and dyadic-block
 inductions that the *bare* analytic exponent lies below
 \(2^j/j^3\) from \(j=994\) and below \(2^j/j^4\) from \(j=1279\).

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:45:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:52:54Z
 ---
 
 # theory/wall/sign_datum/L159_sign_datum_fragment_entailment/_proof
@@ -33,8 +33,8 @@ A1 (exponent quantifier + exponent-inventory induction).
 induction over the exponent inventory 3^N mod 8 cycles with the
 parity of N: 3 for N odd, 1 for N even. In particular 7 (== -1
 mod 8) is never attained, and since v2(3^{2^k} - 1) = 2 + k ->
-infinity by (ii), the closure reading follows: +1 is a 2-adic
-limit of <3>, -1 is separated from <3> at modulus 8.
+infinity for k >= 1 by (ii), the closure reading follows: +1 is a
+2-adic limit of <3>, -1 is separated from <3> at modulus 8.
 
 (ii) A1 |- R2. Cap leg: for N odd, 3^N + 1 == 4 (mod 8), so
 v2(3^N + 1) = 2; for N even, 3^N + 1 == 2 (mod 8), so v2 = 1.
@@ -51,8 +51,9 @@ v2(3^M - 1) = 2 + v2(M) by the induction hypothesis, total
 the standard LTE computation, reproduced inside A1.
 
 (iii) Substitution. S_att(M_{3,+1}) is the cap leg with c := +1
-and B = 2. S_att(M_{3,-1}) is refuted: for every B, the exponent
-N = 2^B has v2(3^N - 1) = 2 + B > B. Both derivations used the
+and B = 2. S_att(M_{3,-1}) is refuted: for every B >= 1, the
+exponent N = 2^B has v2(3^N - 1) = 2 + B > B (at B = 0 the
+exponent N = 1 has v2(3 - 1) = 1 > 0). Both derivations used the
 exponent inventory only: no integrality instance I_j, no
 rho-positivity instance R_j, no sign-blind class data. Verdict
 (A1, d* = 0), degenerately port-bounded. QED (Theorem 1)

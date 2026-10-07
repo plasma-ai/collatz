@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:15:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:48:56Z
 ---
 
 # theory/g0_cycles/L6_cycle_algebra_package/_proof
@@ -216,5 +216,5 @@ whenever K·eps_V < 1 (eps_V := log_2(1 + 1/(3V)); this holds for all
 K < 1/eps_V ≈ 6.1·10^20 at V = 2^68) at most n = n_min(K) can pass
 the pinch — the margin at n_min(K) + 1 exceeds 1 > K·eps_V — so the
 single dead test at (n_min(K), K) decides the whole column K. The
-evidence sweep applies this test to every K ≤ 10^5 and finds NO live
-K at either floor (V = 2^68 and 2^71).
+evidence sweep applies this test to every K ≤ 10^5 (10^4 in quick mode)
+and finds NO live K at either floor (V = 2^68 and 2^71).

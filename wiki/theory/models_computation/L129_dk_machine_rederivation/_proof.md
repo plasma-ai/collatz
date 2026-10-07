@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:49:02Z
 ---
 
 # theory/models_computation/L129_dk_machine_rederivation/_proof
@@ -100,16 +100,17 @@ computes folds; the union semantics does that work.
 
 Both automata are complete DFAs built by exact integer arithmetic.
 Their language equivalence per fixed k (checked by reachable product
-at every k in range: k <= 18 for (3, +1), k <= 12 for the cousins)
-is the target identity: two structurally different constructions of
-enc(D_k) agree.
+at k <= 14 for (3, +1) and k <= 12 for the cousins; the evidence does
+not build B'_k past k = 14) is the target identity: two structurally
+different constructions of enc(D_k) agree.
 
 ## Step 4: machine checks (per fixed k; all in evidence/main.py)
 
 - Characterization identity: fold membership equals direct orbit
-  simulation exhaustively in range, all three rigs.
-- Dual construction: B_k language-equivalent to B'_k at every k in
-  range, all three rigs.
+  simulation exhaustively for n <= 2^12 at k = 12 (n <= 2^10 at
+  k = 8 in quick mode), all three rigs.
+- Dual construction: B_k language-equivalent to B'_k at every
+  k <= 14 for (3, +1) and k <= 12 for the cousins.
 - Oracle: B_k agrees with direct simulation exhaustively per k, and
   at k in {17, 18} on a deterministic adversarial class sample at
   threshold-straddling members and 63-bit lifts beyond every
@@ -134,9 +135,11 @@ enc(D_k) agree.
   bit, and a widened witness piece bound are each caught.
 
 Verification scope, stated honestly: layers 0-2 are checked
-exhaustively per k in range; the automaton layer at k = 17, 18 rests
-on the exhaustive band, the deterministic adversarial sample
-(including 63-bit lifts that exercise the comparators far beyond the
-band), the dual-construction equivalence, and the deductive bridge
-of Steps 2-3. A promotion verifier should re-derive the comparator
+exhaustively on the finite bands above; the automaton layer at
+k = 15..18 for (3, +1) rests on the exhaustive band n <= 2^14, the
+minimal-size match with the recorded tables, at k = 17, 18 the
+deterministic adversarial sample (including 63-bit lifts that
+exercise the comparators far beyond the band), and the deductive
+bridge of Steps 2-3; the dual-construction equivalence is checked
+only to k = 14 there. A promotion verifier should re-derive the comparator
 case analysis independently.

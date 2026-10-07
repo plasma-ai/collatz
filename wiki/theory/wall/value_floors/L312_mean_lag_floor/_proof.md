@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:19:05Z
-updated: 2026-07-23T23:19:05Z
+updated: 2026-10-07T19:48:36Z
 ---
 
 # L312 -- proof
@@ -21,7 +21,7 @@ updated: 2026-07-23T23:19:05Z
 Setting as on
 [[theory/wall/value_floors/L310_blindness_boundary/_index|L310]]; c =
 log2(124/41) exactly, as integer pairs. Note 2c - 3 > 0: it says
-4 (124/41)^2 > 8, i.e. 124^2 = 15376 > 13448 = 41^2 x 2^3.
+(124/41)^2 > 8, i.e. 124^2 = 15376 > 13448 = 41^2 x 2^3.
 
 ## Gate: classification before evaluation
 
@@ -115,8 +115,8 @@ If limsup L'_J / J'_J < tau = 3c/(2c-3), then for some eps > 0
 eventually L'_J <= (tau - eps) J'_J, giving (2c-3) L'_J -
 3c J'_J <= -(2c-3) eps J'_J -> -infinity (as J'_J -> infinity and
 2c - 3 > 0), a contradiction. Hence limsup L'_J / J'_J >= tau:
-the running mean of inter-chain lags is pinned above tau in the
-limsup. The demand is genuinely aggregate: single lags can sit
+the running mean of inter-chain lags is pinned at or above tau in
+the limsup. The demand is genuinely aggregate: single lags can sit
 far below tau (chains at 1) or above any bound (realized
 convergent lags reach 59 on the evidence battery); only the mean
 is forced.

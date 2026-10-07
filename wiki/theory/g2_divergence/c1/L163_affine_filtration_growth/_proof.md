@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:48:19Z
 ---
 
 # theory/g2_divergence/c1/L163_affine_filtration_growth/_proof
@@ -94,9 +94,10 @@ N2 = N1 - 3 = 142606333.
   pair, at every even K >= 4 -- one of the (c)-family margin
   conditions holds uniformly, not merely at the checked scales.
 - All 36 sigma_1 bits are equal at (x1, x2). Each bit is a
-  comparison p 2^i 5 <= 3^b N + c 2^j whose right side differs by
-  exactly 3^(b+1) between the nodes (N1 - N2 = 3): 9 for selector
-  bits, 27 for the 9N pullback bits, 18 for the 6N pullback bits.
+  comparison of p 2^i 5 against a right side whose N-coefficient is
+  3, 9 or 6, so the right side differs by exactly three times that
+  coefficient between the nodes (N1 - N2 = 3): 9 for selector bits,
+  27 for the 9N pullback bits, 18 for the 6N pullback bits.
   The evidence does not rely on margin reasoning: it evaluates
   every bit directly on both nodes and finds equality (the actual
   minimum margin at K = 24 is 3 2^23 = 25165824, astronomically
@@ -127,8 +128,9 @@ therefore a (b)-witness at scale K exactly when the remaining sigma_1 bits agree
 at (x1, x2) -- a finite margin check per K, which passes at K = 24 and K = 30
 (machine-verified; these are the two witness pairs of section 2). The all-even-K
 statement -- that the margins never obstruct -- is OPEN: the first branches have
-margins of order 2^(K - O(m)), far above the difference 9, but the window-tail
-branches (m near K) need the accumulation analysis of
+margins of order 2^(K - O(m)), far above the right-side differences (9, 18 or
+27 per bit), but the window-tail branches (m near K) need the accumulation
+analysis of
 [[theory/g2_divergence/c1/L152_straggler_nonemptiness/_index|L152]]'s separation
 section, which this page does not carry out. See the
 [[research/g2_divergence/c1/affine_filtration_growth_l163/doors/all_even_k_uniformity/_index|all_even_k_uniformity]]

@@ -116,7 +116,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T21:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:52:57Z
 ---
 
 # theory/wall/sign_datum/L154_signed_term_stress_test
@@ -222,10 +222,12 @@ grade over the one-step ceiling.
 (0.0506, 0.0507) by integer-power inequalities (this page's
 evidence re-certifies it end to end, including the grade
 separations). The once-announced "~0.17" is a different quantity:
-the gap between the C1-free one-step grade and the windowed grade,
-certified [0.1597, 0.1708] on L175's leg (the windowed engine is
-L130). The two figures measure different baselines and both are
-certified; there is no discrepancy and nothing left to reconcile.
+the additive-budget price (B) = gamma(C1=0) - gamma_w, the gap
+between the C1 = 0 windowed control grade (additive channel
+switched off, L160) and the windowed engine grade, certified
+[0.1597, 0.1708] on L175's leg (the windowed engine is L130). The
+two figures measure different baselines and both are certified;
+there is no discrepancy and nothing left to reconcile.
 
 **Scope.** The verdict is proved relative to its four instance legs: the
 universal refutation is the absorption theorem at the cycle-exclusion family
@@ -297,7 +299,11 @@ names no audited revision. On 2026-09-17 the statement text was reworded to
 remove predecessor identifiers and stale standing glosses; its mathematical
 content is unchanged (see the rewording note on the
 [[theory/wall/sign_datum/L154_signed_term_stress_test/evidence/verify/_index|evidence/verify/]]
-page). Door:
+page). On 2026-10-07 the calibration paragraph and the proof's
+section 6 were corrected to name the ~0.17 baseline as L160's
+C1 = 0 windowed control grade, not a one-step grade; the
+statement's "C1-free one-step grade" carries the same misnaming
+and is left for adjudication. Door:
 [[research/wall/sign_datum/signed_term_stress_test_l154/doors/open_input_families/_index|open_input_families]]
 (open).
 

@@ -30,7 +30,7 @@ status: proved
 tier: 1
 depends_on: [L12]
 created: 2026-07-23T20:20:00Z
-updated: 2026-09-18T13:40:00Z
+updated: 2026-10-07T19:47:56Z
 ---
 
 # theory/g2_divergence/c1/L13_ancestry_graph_structure
@@ -67,7 +67,8 @@ zero. The value of (c) is as the first template of the target shape -- an
 explicit congruence-defined family whose backward recursion closes with
 equality. The exact-cover program hunts positive-density analogs; the
 rotation structure ([[theory/g2_divergence/c1/L14_odd_children_rotation/_index|L14]],
-which consumes (c) to absorb ray subtrees) and the child-count identity
+whose Significance absorbs ray subtrees by (c), though no step of its
+proof consumes this claim) and the child-count identity
 ([[theory/g2_divergence/c1/L36_child_count_identity/_index|L36]], whose composition
 census absorbs rays by (c)) are the next rungs. Root convention used
 downstream: "the ancestor tree of 1" means Tree(8) rooted at 8, per (b);

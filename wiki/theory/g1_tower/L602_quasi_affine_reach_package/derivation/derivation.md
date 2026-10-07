@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T12:05:00Z
-updated: 2026-07-31T12:05:00Z
+updated: 2026-10-07T19:50:51Z
 ---
 
 # The q-ladder reach boundary, candidate proofs
@@ -24,7 +24,11 @@ Everything on this page is tier 0 (author-recorded); each statement
 carries its own rung label. Every irrationality statement is conditional
 on the published Vaananen-Wallisser theorem (Manuscripta Math. 65 (1989)
 199-212, hypotheses checked at page level; the proof pp. 201-212 is NOT
-audited), imported verbatim and never re-proved.
+audited), imported verbatim and never re-proved. The coverage notes
+of the machine checks below were narrowed on 2026-10-07 to what the
+drivers compute (Lemma A at every anchor of each 400-block window but
+the last; Lemmas B-C at late anchors only), and Lemma C carries a note
+on the clearance's floor at 0.
 
 ## Setting and notation
 
@@ -201,8 +205,9 @@ beta_s`).
 *Proof.* Substitute `R_{Kn+s}` above into `B_i = 3 d_i - 2 R_i`. ∎
 
 *Rung: proved (elementary exact algebra; machine-confirmed at every
-anchor of 407 schedules).* The quadratic coefficient `-M` is
-**residue-independent** — the structural fact everything below rests on.
+anchor of each 400-block window but the last, on 407 schedules).* The
+quadratic coefficient `-M` is **residue-independent** — the structural
+fact everything below rests on.
 
 ### Lemma B — the eventually-pd residues
 
@@ -250,9 +255,19 @@ Lemma A at `n+j`. The `n^2` terms cancel identically, and
 so the maximum is at `j = 0` (same period, later residue) or `j = 1`. ∎
 
 *Rung: candidate proof, tier 0 (machine-confirmed as an exact value, not
-merely a slope, at every late pd anchor of 407 schedules; sanity anchors:
+merely a slope, at every late pd anchor — past the asymptotic start and
+inside the first three fifths of the window — of each of the 407
+schedules whose window clears that start; sanity anchors:
 `sigma*(1) = 3` for both exhibited families, and `sigma* = (4, 10, 1)` on
 the period-three wall instance's pd residues).*
+
+*Defect recorded on the
+[[theory/g1_tower/L602_quasi_affine_reach_package/_index|L602]] card:*
+L577(B)'s clearance is floored at 0, so the eventual identity
+`Q = sigma*(s) n + tau*(s)` fails when `sigma*(s) < 0` (period one,
+`(a,c,b,e) = (1,2,1,1)`: every anchor is pd with `Q_i = max(0, 4 - i)`
+against `sigma*(0) = -1`). R.2 below uses only that `Q` is eventually
+bounded or floored at 0 when `sigma*(s) <= 0`.
 
 ### Theorem R — the exact reach cell
 
@@ -438,7 +453,9 @@ Recorded without asserting any tier. Four independent implementations
 stand behind the statements above: the collapse/family battery and the
 exact threshold chart (`evidence/qreach_check.py`,
 `evidence/threshold_chart.py`); a from-first-principles verification of
-Lemmas A-C and Theorem R at every anchor of 407 schedules, with R.2
+Lemmas A-C and Theorem R on 407 schedules (Lemma A at every anchor of
+each 400-block window but the last, Lemmas B-C at the late anchors of
+each schedule whose window clears its asymptotic start), with R.2
 checked against the raw H1 definition and L577(A) re-verified against
 all-times records, plus the negative-direction carry recursion and the
 no-cancellation structural sweep over 2,958,876 schedules

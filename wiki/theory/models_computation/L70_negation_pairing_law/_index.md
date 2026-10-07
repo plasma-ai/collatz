@@ -15,11 +15,13 @@ id: L70
 statement: |
   Fix the shortcut (T-form) map of odd step data (m, b), m odd
   >= 3, b in {+1, -1}: T_{m,b}(x) = x/2 for even x, (m x + b)/2 for
-  odd x. The extension-state machine of L69 assigns to each residue
-  class s in [0, 2^l) the state after its forced length-l parity
-  prefix, (A, u) = (m^{a_l(s)}, T_{m,b}^l(s)), where a_l(s) counts
-  odd steps among the first l; write S^+_l, S^-_l for the sets of
-  states reached at length l by the (m,+1) and (m,-1) rigs, and
+  odd x. The extension-state machine of L69 (stated there for the
+  rig (3, +1) only, read here verbatim for every (m, b)) assigns to
+  each residue class s in [0, 2^l) the state after its forced
+  length-l parity prefix, (A, u) = (m^{a_l(s)}, T_{m,b}^l(s)),
+  where a_l(s) counts odd steps among the first l; write S^+_l,
+  S^-_l for the sets of states reached at length l by the (m,+1)
+  and (m,-1) rigs, and
   neg_l(s) = (-s) mod 2^l. THEN for every odd m >= 3, every l >= 1
   and j >= 1: (I) word transport -- the forced parity word of s
   under (m,+1) equals the forced parity word of neg_l(s) under
@@ -49,7 +51,7 @@ status: proved
 tier: 0
 depends_on: [L491, L69]
 created: 2026-07-23T18:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:48:36Z
 ---
 
 # theory/models_computation/L70_negation_pairing_law
@@ -183,7 +185,9 @@ consumes a fixed-point count), and the repaired form stated here is described
 as having survived a subsequent full independent attack program; the
 [[research/models_computation/negation_pairing_law_l70/doors/refute_the_exceptional_clause/_index|refute_the_exceptional_clause]]
 door catalogs that surface. No Lean declaration exists for this claim in this
-tree.
+tree. On 2026-10-07 the statement's gloss on L69 was corrected to say that L69
+states the extension-state machine for the rig (3, +1) only; the mathematics is
+unchanged.
 
 ## Roadmap
 

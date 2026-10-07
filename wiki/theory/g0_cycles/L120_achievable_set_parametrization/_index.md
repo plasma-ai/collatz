@@ -45,7 +45,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T16:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:54:41Z
 ---
 
 # theory/g0_cycles/L120_achievable_set_parametrization
@@ -123,8 +123,9 @@ anatomy around
 [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]]'s floor
 arithmetic) as the layer that makes their searches searches over real
 cycles. Author-recorded (tier 0): no independent verification record
-(revision, scope, verdict) is retained under `evidence/verify/`; the
-standing rests on the proof and evidence named here.
+(subject paths and date, scope, verdict) is retained under
+`evidence/verify/`; the standing rests on the proof and evidence named
+here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the ladder-anatomy stratum: the exact parametrization of a
@@ -137,7 +138,7 @@ under every window sweep]].
   [_proof.md](_proof.md); evidence green (exhaustive small-rung and
   seeded deep-rung checks, exact arithmetic).
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths,
+  verification contract, with its report (subject paths and date,
   verdict) and a distinct grader's grade retained under
   `evidence/verify/`.
 - [x]

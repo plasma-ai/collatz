@@ -88,7 +88,7 @@ tier: 0
 depends_on:
   - L299
 created: 2026-07-24T02:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:54:04Z
 ---
 
 # theory/wall/wallb/d1/L300_m3_corridor
@@ -145,15 +145,22 @@ uniformity over the orbit head. The fence is the row's own honesty
 datum: the examined battery contains no funded segment with
 M_seg <= 3 (this claim's evidence pins its battery's counts: 17
 segments at the 41 fence, 2 funded, minimum funded max-run 5), so
-nothing here is an orbit realization of the corridor.
+nothing here is an orbit realization of the corridor. Outside that
+battery, single funded segments at an alive cell do exist:
+[[theory/wall/wallb/d1/L295_flat_return_ledger/_index|L295]]'s
+realized-witness addendum records five engineered integers whose
+orbits carry a funded M_seg = 2 segment at (19, 30), alive here
+(19 <= O_max(30) = 21). The statement's open realization question
+is therefore read as realization along a divergent tail (noted
+2026-10-07).
 
 **Consumer note.** L472 (the mean-lag floor at M = 3, in the wall
 area's value-floors terrain) consumes this claim as a bare id and
 writes the segment length as l where this page writes N (l = N): its
 bound tau_3 < 14 is the (9, 14) corridor floor's own certificate,
-and its rationing arithmetic reads this row's floor constants
-exactly -- the floor cell, its funding margin, and the ladder above
-it are committed surface in exactly the shape stated here.
+and its rationing arithmetic is built on the floor cell and its
+funding certificate 124^9 > 41^9 2^14 exactly as stated here; it
+does not read the ladder above the floor.
 
 **Area frame.** [[theory/wall/_index|The wall chapter's honesty about where
 teeth stop: the kill table and floor arithmetic are exhaustive, and the
@@ -190,9 +197,10 @@ last floor that moves. Not a dependency of anything claimed here.
   [[research/wall/wallb/d1/m3_corridor_l300/doors/corridor_above_floor/_index|corridor_above_floor]]
   -- the filled band above (9, 14) cannot be closed by cell arithmetic or any
   bounded per-segment deficit.
-- [ ] Realization at M = 3 is open: whether an integral orbit realizes
-  any alive cell is not settled (the fence datum is never
-  non-existence).
+- [ ] Realization at M = 3 is open: whether a divergent integral orbit
+  realizes alive cells along its tail is not settled (single engineered
+  funded segments at the alive cell (19, 30) are L295's realized
+  witnesses; the fence datum is never non-existence).
 
 **Next:**
 

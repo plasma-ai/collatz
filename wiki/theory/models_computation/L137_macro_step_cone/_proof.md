@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:55:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:49:02Z
 ---
 
 # theory/models_computation/L137_macro_step_cone/_proof
@@ -147,7 +147,9 @@ an MS certificate's boundary trajectory must strictly descend along T. For D'
 the boundary return map is T', not T; that cell is decided outright by
 [[theory/models_computation/L138_ms_localization_theorem/_index|L138]]'s COROLLARY (D'
 mirror) — MS(D') is empty — as the next paragraph records. So MS-Aff(1, 16) is
-empty for both systems. No direct LP dual for the pair is on disk (see the
+empty for both systems. No direct LP dual for the pair is among the committed
+certificates; the reviewer's direct duals for both cells, retained under
+`evidence/verify/`, corroborate but are not the decision of record (see the
 [[research/models_computation/macro_step_cone_l137/doors/jmod16_direct_duals/_index|jmod16_direct_duals]]
 door).
 

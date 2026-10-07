@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:27:45Z
-updated: 2026-07-23T23:27:45Z
+updated: 2026-10-07T19:53:23Z
 ---
 
 # Proof of L336 (THEOREM UC, the undercut ledger)
@@ -42,8 +42,9 @@ UCc4 (14^24 < 13^24 2^3) gives (1 + 1/13)^24 < 8, hence both the
 3-bit y/x bridge 0 < Lambda - log2 Phi = 24 log2((x + 1)/x) < 3 at
 every pd point x >= 13 (using Phi = Phi_v = x^24 2^{15 v} at pd
 points, whence Phi < Phi_y there since x < x + 1; at non-pd points
-D3 >= 3v + 1 reverses the compare — see the claim's standing) and
-eps(y) < 3 for y >= 14 (since 1 + 1/y <= 15/14 < 14/13).
+D3 >= 3v + 1 reverses the compare — see the claim's bridge-repair
+paragraph) and eps(y) < 3 for y >= 14 (since 1 + 1/y <= 15/14 <
+14/13).
 UCc7 is UCc1 cubed (123 = 3 * 41): 3^123 < 2^195 gives 123 L3 < 195,
 and 3^123 > 2^192 gives 123 (L3 - 1) > 192 - 123 = 69.
 

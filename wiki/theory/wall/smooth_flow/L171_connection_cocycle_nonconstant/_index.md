@@ -49,7 +49,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:56:39Z
 ---
 
 # theory/wall/smooth_flow/L171_connection_cocycle_nonconstant
@@ -115,10 +115,10 @@ reading of (iii) consumes the specific anchoring.
 **Scope.** The pins X_HI and X_LO are inputs, not claims: any two points with
 disjoint certified E-enclosures witness a floor, and these two sit near the
 extremes of E over one clock period (their certified s0-clock times from -1/2
-are ~ 0.4625 and ~ 0.9667). The certified floor is a lower bound for osc(E), not
-its value (the first door records the two-sided refinement). Nothing on this
-page is leverage on the Collatz question itself: the claim is a rigidity fact
-about one canonical entire extension of the integer data -- the smooth-flow
+are ~ 0.9667 and ~ 0.4625 respectively). The certified floor is a lower bound
+for osc(E), not its value (the first door records the two-sided refinement).
+Nothing on this page is leverage on the Collatz question itself: the claim is
+a rigidity fact about one canonical entire extension of the integer data -- the smooth-flow
 family chapter ([[theory/wall/smooth_flow/_index|smooth_flow]]) records what the family
 kill makes of it.
 
@@ -139,7 +139,7 @@ mode re-runs the whole certificate at raised precision (320 bits, stop radius
 
 **Area frame.** [[theory/wall/_index|The wall chapter frames the oscillation
 floor as the smooth-flow family's stage-1 brick: the one semi-global
-smooth invariant beyond the multiplier family, certified nonzero\]\].
+smooth invariant beyond the multiplier family, certified nonzero]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)). Machine evidence green in
 quick (~20 s) and full (~80 s) modes. The proof is the certificate: the

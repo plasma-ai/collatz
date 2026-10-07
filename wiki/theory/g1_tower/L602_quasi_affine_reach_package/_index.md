@@ -122,7 +122,7 @@ status: proved
 tier: 0
 depends_on: [L601, L577]
 created: 2026-07-31T15:10:00Z
-updated: 2026-09-17T16:43:23Z
+updated: 2026-10-07T19:53:23Z
 ---
 
 # theory/g1_tower/L602_quasi_affine_reach_package
@@ -183,8 +183,11 @@ exact ρ-window table. `evidence/main.py` runs four of the derivation
 package's drivers from their one home (`derivation/evidence/`) and
 asserts each one's all-green closing line (exit 0 = green; a few
 minutes total): `reach_cell.py`
-(Lemmas A–C and Theorem R at every anchor of 407 schedules, 400 blocks
-each; R.2 against the raw H1 definition; L577(A) re-verified against
+(407 schedules, 400 blocks each: Lemma A at every anchor; Lemmas B–C
+and Theorem R only at the late anchors of each schedule's checked
+window, from its asymptotic start to three fifths of its blocks,
+schedules whose window is too short skipped; R.2 against the raw H1
+definition; L577(A) re-verified against
 all-times records; the exact ρ-window enclosures; six mutation
 controls), `threshold_chart.py` (rational enclosures for `Γ(ℓ,0)` and
 `θ_ℓ`, `ℓ = 1..12`, with the four integer certificates),
@@ -241,7 +244,11 @@ exercising Lemma B's lexicographic tie branch and Lemma C's exact
 value on every lex-tie schedule of the census (380 schedules, 14,391
 anchors, 0 mismatches) and a fourth independent implementation on
 fresh `K = 4` ground (0 mismatches) — machine evidence, never a tier.
-Independent fresh-context adversarial verification is owed.
+Independent fresh-context adversarial verification is owed. The card
+records that a batch independent adversarial verification graded it
+refuted as stated on five surfaces, among them Lemma C's displayed
+clearance coefficient (false on the witnesses the Roadmap names);
+those surfaces are not established until repaired and re-audited.
 
 ## Known consumers
 

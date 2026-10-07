@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:05:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:53:05Z
 ---
 
 # theory/wall/wallb/excursion/L314_diagonal_break/_proof
@@ -56,8 +56,9 @@ lengths. Since 43 < 44, 44 < 46, 45 < 48, the excursion floor
 X_+(l) >= 2l fails at every l = 22, 23, 24.
 
 EX0 turns the floor table into walk floors:
-B_1^+(r) = min_l [X_+(l) + 2(r - l)] over 1 <= l <= r. At r = 22
-the minimum is X_+(22) = 43 (every shorter l pays
+B_1^+(r) = min_l [X_+(l) + 2(r - l)] over realized 0 <= l <= r
+(l = 0 the pure ride, X_+(0) = 0). At r = 22 the minimum is
+X_+(22) = 43 (every shorter l, the pure ride included, pays
 X_+(l) + 2(22 - l) >= 44); at r = 23 it is X_+(23) = 44; at r = 24
 it is X_+(24) = 45. So B_1^+(22, 23, 24) = 43, 44, 45: the diagonal
 B_1^+(r) = 2r is refuted from r = 22, and the walk floor continues
@@ -125,7 +126,7 @@ X_-(l) = 3, 7, 10, 12, 14, 16, 18, 19, 20, 23, 24, 25, 27, 30, 32,
 34, 35, 38, 39, 41, 43, 45, 47, 48 for l = 1..24, so X_-(l) >= 2l
 on the FULL range with equality only at l = 24. (At l = 1 the cell
 reads 3 >= 2; the floor statement is per-length >= 2l and nothing
-stronger.) The states 5 and 7 form a T_{-1} 2-cycle
+stronger.) The states 5 and 7 form a U_{-1} 2-cycle
 (5 -> 7 -> 5) disjoint from {1}: neither reaches 1 forward, so
 neither appears in any backward excursion from 1, at any length --
 a one-line theorem, corroborated by the census (0 of the 12

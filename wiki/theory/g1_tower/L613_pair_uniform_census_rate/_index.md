@@ -121,7 +121,7 @@ status: proved
 tier: 0
 depends_on: [L29, L379, L580, L611, L612]
 created: 2026-07-30T08:07:16Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:56:52Z
 ---
 
 # theory/g1_tower/L613_pair_uniform_census_rate
@@ -173,12 +173,14 @@ read as a rediscovery:
   `limsup_r m_r = infinity` with no rate and no effectivity, and its
   per-pair finiteness is qualitative.
 - [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]](v) already
-  carries a square-root bank law with the same constant 2, and its
-  windowed exclusion (iii) already uses the same `ceil(M/2)^2` inventory
-  pigeonhole. L579(v) is in different variables — it bounds the bank below
-  by `2*sqrt(d/(alpha G))(1+o(1))` in terms of the stretch's FIRST DEPTH
-  `d`, requires the stretch to be gap-bounded by `G`, and carries an
-  inventory-scoped `o(1)`. (c)/(d) here are in WINDOW LENGTH, are
+  carries a square-root bank law of the same `2*ceil(.) - 1` shape, and
+  its windowed exclusion (iii) already uses the same `ceil(M/2)^2`
+  inventory pigeonhole. L579(v) is in different variables — it bounds the
+  bank below through `ceil(B/2) >= sqrt(d/(alpha G))(1+o(1))`, i.e.
+  `B >= 2*sqrt(d/(alpha G))(1+o(1)) - 1`, in terms of the stretch's FIRST
+  DEPTH `d`, only on inventories where its `d*` term dominates, requires
+  the stretch to be gap-bounded by `G`, and carries an inventory-scoped
+  `o(1)`. (c)/(d) here are in WINDOW LENGTH, are
   gap-free, are uniform in the starting index, and carry no `o(1)`.
   Neither implies the other; the shared square root and the shared
   `|S|^2` pigeonhole are noted as lineage, not as novelty.
@@ -297,11 +299,14 @@ under `evidence/verify/` (structurally disjoint: FKM Lyndon
 concatenation, valuation left-inverse rank, algebraic anchor
 generation, rational log-2 enclosure, fresh-symbol infinite extensions;
 six named failing inputs). The row stays proved, tier 0, as repaired;
-the batch post-repair re-verification of that batch returned
-refuted-as-stated on card surfaces with the mathematics surviving —
-the surface repairs are on this card — and the standing gate is the
-next batch re-verify pass over the repaired statement. Statement-fidelity
-pass run: every quantifier, hypothesis, and constant in the repaired
+the batch post-repair pass over L591 and L610–L613 ran (L611's card
+records it, with this row in its list, and its verdict on L611), and
+this card has described its verdict on this row as refuted-as-stated on
+card surfaces with the mathematics surviving, but no record of that
+verdict is retained on this card or under `evidence/`, so it confers
+nothing here and a post-repair re-verification of this row remains
+open (sentence corrected 2026-10-07). The author's own statement-fidelity
+pass: every quantifier, hypothesis, and constant in the repaired
 statement traced to its proof or evidence line; no orphan claims.
 
 ## Roadmap

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:50:04Z
 ---
 
 # theory/wall/wallb/d1/L291_dip_ledger/_proof
@@ -57,7 +57,7 @@ pd-recurrence and positivity).
 a means Phi(x_a) <= Phi(x_c) for every pd c >= a; applying this at
 c = a' gives Phi(x_a) <= Phi(x_{a'}). Free values are non-decreasing.
 
-On a divergent orbit x_k -> infinity (unbounded = divergent, L29(1)
+On a divergent orbit x_k -> infinity (unbounded = divergent, L29(i)
 consumed in T-orbit form), Phi(x_k) >= x_k^24 -> infinity, so the
 ladder tends to infinity and every dip is transient: for each a there
 is a later free anchor whose value exceeds Phi(x_a).

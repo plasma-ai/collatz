@@ -23,7 +23,7 @@ tier: 0
 lean:
 depends_on: [L526, L601]
 created: 2026-07-31T03:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:56:39Z
 ---
 
 # theory/spine_potential/L684_tape_form_cycle_shell
@@ -44,8 +44,9 @@ strength.
 
 ## Proof
 
-The proof is the Lean theorem named in the `lean:` field. Its two mathematical
-directions are as follows.
+The proof is the Lean theorem `Collatz.L601.l526_iff_l526TapeForm` named under
+How to verify (the card's `lean:` field is empty; Current standing says why).
+Its two mathematical directions are as follows.
 
 If [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]] holds and a \(p\)-periodic word has \(\nu(w)=n\ge1\), the seed-tail
 recurrence iterated \(p\) times gives

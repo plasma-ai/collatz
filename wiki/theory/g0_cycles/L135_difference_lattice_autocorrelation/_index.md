@@ -41,7 +41,7 @@ status: proved
 tier: 0
 depends_on: [L3, L5, L116, L118]
 created: 2026-07-23T16:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:53:05Z
 ---
 
 # theory/g0_cycles/L135_difference_lattice_autocorrelation
@@ -169,10 +169,9 @@ joins]].
 **Standing.** Proved: the proofs re-derived on this page's terms and the
 evidence green. The part-C floor hypothesis is explicit in the statement. Part
 C's external input, Simons--de Weger Lemma 12, is consumed at printed strength
-from the literature and is not re-proved here; the claim's tier is capped by
-that citation, as it is for the minima-spread ceiling family. Author-recorded
-(tier 0): no independent verification record (revision, scope, verdict) is
-retained under `evidence/verify/`; the standing rests on the proof and evidence
+from the literature and is not re-proved here. Author-recorded (tier 0): no
+independent verification record (paths, date, scope, verdict) is retained
+under `evidence/verify/`; the standing rests on the proof and evidence
 named here.
 
 ## Roadmap

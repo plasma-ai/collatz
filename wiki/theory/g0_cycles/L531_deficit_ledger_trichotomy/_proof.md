@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:38:46Z
-updated: 2026-07-24T11:38:46Z
+updated: 2026-10-07T19:53:23Z
 ---
 
 # L531: proofs and derivations
@@ -236,8 +236,10 @@ determinant deficit is
 
     Def_word(m) = W(m) - sum_{known primes p | Delta_corner(m)} log2 p.
 
-The only known prime of any corner determinant is 17218217 | Delta_43
-(24.0374 bits). Exact big-integer binomials give
+The only known prime of the rung-92 corner determinant Delta_43 is
+17218217 (24.0374 bits); later corners carry known primes of their
+own (9343 | Delta_45 on L371, 13 | Delta_47 in section 4), outside
+generation 1. Exact big-integer binomials give
 
     W(92)  = 11279.7041 bits,      Def_word(92) = 11255.667 bits,
     W(93) - W(92) = 121.14 bits/rung  (generation 1: the corner cell

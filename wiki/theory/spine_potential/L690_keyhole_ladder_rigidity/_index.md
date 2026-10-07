@@ -35,7 +35,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-31T16:55:23Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:54:02Z
 ---
 
 # theory/spine_potential/L690_keyhole_ladder_rigidity
@@ -100,11 +100,11 @@ The kernel core builds with the corpus: `lake build` and
 
 ## Current standing
 
-Proved, tier 0 — author-recorded. The derivation content survived one independent
-fresh-context adversarial verification cycle (the rigidity package's
-verification report, graded on the record); this card/statement pairing is
-newly minted and has not itself been audited. The kernel core proves the
-single-rung mechanism only, not the ladder statement.
+Proved, tier 0 — author-recorded. The derivation content survived one
+independent fresh-context adversarial verification cycle (the rigidity
+package's verification report, graded on the record); this card/statement
+pairing has not itself been audited. The kernel core proves the single-rung
+mechanism only, not the ladder statement.
 
 ## Roadmap
 

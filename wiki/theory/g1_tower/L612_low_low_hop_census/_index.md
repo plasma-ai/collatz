@@ -82,7 +82,7 @@ status: proved
 tier: 0
 depends_on: [L29, L379, L580, L611]
 created: 2026-07-30T07:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:48:05Z
 ---
 
 # theory/g1_tower/L612_low_low_hop_census
@@ -226,9 +226,11 @@ The pass's keeper harness is adopted under `evidence/verify/`
 (structurally disjoint: closed-endpoint anchor jumps, valuation
 left-inverse rank certificates, subset-by-cardinality window
 enumeration; four named failing inputs). The row stays proved, tier 0,
-as repaired; no post-repair re-verification of this row is recorded on
-this card, and the batch pass over L610–L613 with L591's repaired
-clauses remains an open obligation.
+as repaired. The batch post-repair pass over L591 and L610–L613 ran
+(L611's card records it, with this row in its list, and its verdict on
+L611), but no record of its verdict on this row is retained on this card
+or under `evidence/`, so it confers nothing here and a post-repair
+re-verification of this row remains open.
 Statement-fidelity pass run: every quantifier, hypothesis, and constant
 in the repaired statement traced to its proof or evidence line; no
 orphan claims.
@@ -249,8 +251,8 @@ orphan claims.
 
 **Next:**
 
-1. The re-verification pass on the repaired row (batched with the
-   batch's repaired rows: L610, L611, L613, and L591's repaired
-   clauses).
+1. A post-repair re-verification of this row with a retained record
+   (L611 passed its own post-repair review and is tier 1; the batch's
+   other repaired rows are L610, L613, and L591's repaired clauses).
 2. Compose the count currency with L610 and the standing bank-length
    pricing without smuggling in a location or pd-transfer claim.

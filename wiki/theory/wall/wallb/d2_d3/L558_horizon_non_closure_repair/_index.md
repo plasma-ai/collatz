@@ -108,7 +108,7 @@ status: proved
 tier: 0
 depends_on: [L198, L199]
 created: 2026-07-27T13:05:08Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:52:33Z
 ---
 
 # theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair
@@ -193,7 +193,7 @@ without presupposing the classes, and attacking each slope row with hostile
 exact-rational candidates. Its adopted keeper legs are in `evidence/verify/`.
 
 The report's clause (e) is deliberately dual. Parts (i)--(ii) are
-self-contained; part (iii) consumes L199, now tier 1, and L198, still tier 0.
+self-contained; part (iii) consumes L199 (tier 1) and L198 (tier 0).
 Under the live dependency state the tier-0 L198 edge fails clause (e)
 outright, so no tier promotion is warranted. Under the pending reading in
 which L198 reaches tier 1 with the same statement, clause (e) passes. The

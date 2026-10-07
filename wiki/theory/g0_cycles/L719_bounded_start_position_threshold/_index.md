@@ -58,7 +58,7 @@ status: proved
 tier: 0
 depends_on: [L369, L620]
 created: 2026-09-12T00:43:02Z
-updated: 2026-09-12T00:50:34Z
+updated: 2026-10-07T19:56:23Z
 ---
 
 # theory/g0_cycles/L719_bounded_start_position_threshold
@@ -85,7 +85,8 @@ depth arguments and the algebraic comparison in (C) are given in
 [_proof.md](_proof.md). The exclusion consequence assumes L620(B)'s
 conditional certificate. The cylinder and Haar consequences assume L620(C)'s
 phase law; they do not certify that provisional premise. L620's repaired
-whole statement remains without an independent audit. No independent
+whole statement has two retained examiner reports (2026-09-12) but no
+accepted grade, and L620 remains tier 0. No independent
 whole-statement verification or Lean warrant is asserted for L719.
 
 **Dependency roles.**

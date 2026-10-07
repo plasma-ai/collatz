@@ -73,7 +73,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:33:10Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:52:54Z
 ---
 
 # theory/wall/wallb/d1/L299_m3_ramp
@@ -164,13 +164,14 @@ mechanisms because the degenerate one -- the all-even m = 1 word,
 paying 3U + S = 3 with U = 1, S = 0 and equality 0 = 0 -- genuinely
 satisfies 4O = 3m - 3 while carrying no ramp head at all; a
 characterization claiming the ramp head alone is false at N = 2.
-One piece of adjacent context, cited by alias only (a verified
-study never filed as a claim): the general-M ramp study (alias
-d1l8_3) proves the same sharp form for all N at M = 3 a SECOND,
-independent way -- a max-plus periodicity certificate for the ramp
-DP -- and locates the mechanism shift at M >= 4 where this row's
-two-case proof shape stops extending; it is not a dependency of
-anything claimed here. Its companion corridor study is filed:
+One piece of adjacent context, cited by alias only (a study never
+filed as a claim, whose verification this card does not record):
+the general-M ramp study (alias d1l8_3) reports the same sharp form
+for all N at M = 3 a SECOND, independent way -- a max-plus
+periodicity certificate for the ramp DP -- and locates the
+mechanism shift at M >= 4 where this row's two-case proof shape
+stops extending; it is not a dependency of anything claimed here.
+Its companion corridor study is filed:
 [[theory/wall/wallb/d1/L532_corridor_saturation/_index|L532]] proves the
 funded corridor floor ETERNAL at every M >= 4, with this row's
 constraint set (run cap raised) as its input.

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:05:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T19:56:18Z
 ---
 
 # theory/models_computation/L491_negation_conjugation_transducer/_proof
@@ -36,7 +36,7 @@ m 2^{l-1} t. By induction the first l parities of s + 2^l t equal
 those of s: word_l is a class function mod 2^l, so R_l^{(m,b)} is the
 graph of a function on Z/2^l and |R_l| = 2^l. (Only this one-step
 form is used; the full prefix identity with the accumulated
-multiplier is L69's.)
+multiplier is L69's, proved there for the rig (3, +1) only.)
 
 **Step 3 (relation identity).** By Steps 1-2, for every class s:
 word_l^{(m,-b)}(neg_l(s)) = word_l^{(m,b)}(s), since neg_l(s) is the

@@ -66,7 +66,7 @@ tier: 0
 lean: Collatz.L213.claim
 depends_on: [L212]
 created: 2026-07-23T20:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:52:53Z
 ---
 
 # theory/wall/chains/L213_last_letter_shift
@@ -148,7 +148,7 @@ retained shift engine `Shift.lean` and the census leaf `Census.lean`), rendering
 the whole statement in seventeen named parts -- Lemma L(i) as the card's set
 identity with its `IsLeast` minimal element, Lemma L(ii), the canonicity
 consequence, Theorem S.1-S.3 with the rho-set consequence, Theorem S+, and all
-seven Corollary B clauses including the census and the +1 positivity cap.
+eight Corollary B clauses including the census and the +1 positivity cap.
 Rendering choices, licensed by the statement's own text: completion congruences
 are carried subtraction-free (`3^r | 2^x + 1` for `2^x == -1`); canonicity's
 "can preserve the completion congruence classwise" is quantified as the
@@ -182,10 +182,10 @@ classes, 555 blocked chains with 0 undercuts by both enumeration and an original
 lattice-peel candidate route -- re-ran the evidence green, and caught both
 planted mutants (a delta_3 := 3^r substitution and a Phi shift of delta + 2).
 The review also confirmed the census is robust to E \<= 24 and that r = 5 high
-classes -- (5,5), (5,7), (5,9), (5,10) -- exist just outside the enumerated
-scope, consistent with the stated fence. No record of that review (revision,
-scope, verdict, grade) is retained under `evidence/verify/`, so it confers no
-tier. This page carries no doors: its open residue is Direction B itself, taken
+classes -- among them (5,5), (5,7), (5,9), (5,10) -- exist just outside the
+enumerated scope, consistent with the stated fence. No record of that review
+(paths, date, scope, verdict, grade) is retained under `evidence/verify/`, so it
+confers no tier. This page carries no doors: its open residue is Direction B itself, taken
 up by [[theory/wall/chains/L216_direction_b_confinement/_index|L216]] and closed
 through r \<= 6 by [[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]], whose
 r7 frontier door is the live continuation.
@@ -195,8 +195,8 @@ r7 frontier door is the live continuation.
 - [x] Proved ([_proof.md](_proof.md)); Direction A of C2'b is an equality
   theorem with no enumeration anywhere; machine evidence green in both modes.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
-  independent fresh-context refutation review naming its subject revision, paths
-  and verdict, graded by a separate grader. The review described in Standing has
+  independent fresh-context refutation review naming its subject paths,
+  examination date and verdict, graded by a separate grader. The review described in Standing has
   none.
 - [x] Full kernel triple: `Collatz.L213.claim` packages the statement in
   seventeen named parts (Lemma L with canonicity, Theorem S, Theorem S+,
@@ -205,7 +205,7 @@ r7 frontier door is the live continuation.
   `last_letter_parity`) stays load-bearing beside the triple.
 - [ ] Tier 2 needs, beside the kernel proof `Collatz.L213.claim`, a retained
   record under `evidence/verify/` of an independent whole-statement fidelity
-  audit (subject revision, paths, verdict) graded by a separate grader.
+  audit (subject paths, date, verdict) graded by a separate grader.
 - [ ] Direction B as posed here -- taken up by
   [[theory/wall/chains/L216_direction_b_confinement/_index|L216]], closed through r \<=
   6 by [[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]]; the live continuation is

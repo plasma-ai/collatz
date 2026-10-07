@@ -52,7 +52,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:52:53Z
 ---
 
 # theory/wall/adelic/L218_adelic_dichotomy_void
@@ -124,8 +124,8 @@ at word w requires v_p(S_w) >= v_p(Delta) at every one of them.
 log2(2 max(|x|, |x'|)) — the 2-adic isometry (the halo law of
 [[theory/wall/adelic/L219_halo_law/_index|L219]], read at integer cycle
 points) plus integer size. Instantiated at the m = 92 wedge corner
-with the literature ceiling on cycle minima (Simons–de Weger-type
-bound, minima below 2^99.9;
+with the literature ceiling on cycle minima (Simons–de Weger's
+Theorem 3(d) ceiling at m = 92, minima below 2^99.9;
 [[../library/simons_de_weger_2010_mcycles_bounds/_index|the Simons–de Weger card supplies this imported ceiling on cycle minima (Theorem 3(d)), an instantiation input at the card's claims-checked standing]] — an instantiation input, not a proof dependency), any
 two coexisting corner cycles' words
 must split within their first ~101 letters of N ~ 3.26e20 steps:

@@ -54,7 +54,7 @@ tier: 0
 depends_on:
   - L219
 created: 2026-07-23T23:00:00Z
-updated: 2026-10-07T06:27:32Z
+updated: 2026-10-07T19:52:53Z
 ---
 
 # theory/wall/adelic/L221_deep_agreement_rigidity
@@ -177,8 +177,8 @@ reach set of a word. Window (0, 100), d = -1, V = 11110111000 (the
 139): the threshold is ell >= ceil(log2(139 * 100)) = 14, and the
 set of window integers with agreement >= 14 is EXACTLY {17} — not a
 superset, not empty. The other window integers' agreements with
-V^infinity are computed by the halo law as v2(n - 17) shifted by the
-unit Delta: the deepest non-member agreement in the window is 6 (at n = 81).
+V^infinity are computed by the halo law as v2(Delta (n - 17)) = v2(n - 17),
+Delta being odd: the deepest non-member agreement in the window is 6 (at n = 81).
 Each rotation of V whose orbit element lies in the window reaches
 exactly that element; the rotation with fixed point 136 sits outside
 (0, 100), and its reach set at depth 14 is empty (v2(n - 136) <= 7
@@ -227,7 +227,7 @@ at v2(q') = 5; and the R2 drift-count bound checked on wedge cells.
   and the g(A) bit-position target —
   [[research/wall/adelic/deep_agreement_rigidity_l221/doors/wild_places_obstruction/_index|wild_places_obstruction]]
   (open).
-- [ ] Corner slack sharpening from ~26.55 toward ~6.53 bits via the literature's
+- [ ] Corner slack sharpening from ~26.55 toward ~6.52 bits via the literature's
   refined window row —
   [[research/wall/adelic/deep_agreement_rigidity_l221/doors/corner_slack_sharpening/_index|corner_slack_sharpening]]
   (dormant: nothing downstream consumes the difference; the sharpened

@@ -23,7 +23,7 @@ statement: |
   (equivalently an even pd time, equivalently pd with v = 0 — the
   AS0 degeneracy of L293). The SECOND currency is v_2(x). Consumed
   inputs, cited: RL-defer(b) and RL1 (L265), the OL0 pd predicate
-  (L241), M1 certified stopping and the W2 recursion (L304,
+  and the W2i recursion (L241), M1 certified stopping (L304,
   re-derived where consumed), Theorem FN and Lemma AS0 (L294's
   in-cluster predecessor L293). CP0-CP3 are UNCONDITIONAL
   any-orbit statements; ONLY CP4 rides Theorem FN's hypotheses.
@@ -104,7 +104,7 @@ tier: 0
 depends_on:
   - L293
 created: 2026-07-24T01:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:52:33Z
 ---
 
 # theory/wall/wallb/d1/L294_coast_pin
@@ -165,7 +165,7 @@ anywhere.
 program. CP0-CP3 hold on ANY orbit with no divergence hypothesis —
 the split between them and the FN-conditional CP4 is part of the
 statement. Consumed committed objects — RL-defer(b) and RL1 (L265),
-OL0 (L241), M1/W2 (L304, re-derived where consumed), FN and AS0
+OL0 and W2i (L241), M1 (L304, re-derived where consumed), FN and AS0
 ([[theory/wall/wallb/d1/L293_manufacture_funnel/_index|L293]]) — are cited,
 not re-proved. Engineered families (coast zones 2^j y to member scale
 above 2^180, planted-deep odd parts y = 2^a z - 1 to a = 40) are
@@ -202,7 +202,9 @@ chain, the engineered zero-storage zones and planted-deep mirrors, the
 general cone with its off-coast negative control, and the (III)
 classification datum under its convergent-data fence. The open face is
 the door: bounded-storage coasting, the (III) residual that CP4 leaves
-standing and the chain's later rounds narrow.
+standing and the chain's later rounds narrow. On 2026-10-07 the
+statement's citation of the W2 recursion was corrected from L304 to
+L241's (W2i), where that recursion is stated; L304 supplies M1 only.
 
 ## Roadmap
 
