@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dead
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T19:59:29Z
+updated: 2026-10-07T20:47:18Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/routes/planted_sunit_avoidance
@@ -31,8 +31,9 @@ gate passes and the obstruction reproduces exactly.
 ***
 
 **Status: dead.** The route's
-own declared kill condition fired and reproduces exactly on a fresh run of
-the evidence leg (exit 0; 77 checks; the obstruction re-verified): at
+own declared kill condition fired, and the evidence leg reproduces it
+exactly (its exit 0 requires the obstruction to reproduce; 77 checker
+rows): at
 A,K <= 12, 317 of 1126 coset minima below D/(8I) are unplanted, with the
 unconditional witness m = 35 at D = 18659, 2-3-free — so the premise (the
 anomalous small-value supply is EXHAUSTIVELY the planted two-term S-unit
@@ -57,16 +58,20 @@ The nearest candidate extension -- the signed two-term family
 3^v |2^a - 3^b| widened to both signs, 3^v |2^a +- 3^b| -- covers the
 unconditional witness m = 35 and 232 of the 317 unplanted minima, but
 leaves 85 with no signed two-term representation within the grid.  So the
-two-term repair fails the reopening condition's exhaustiveness demand,
-and no family of two-term S-unit values can meet it: a qualifying supply
-classification needs members of a genuinely different shape.  The
+two-term repair fails the reopening condition's exhaustiveness demand:
+a qualifying supply classification needs members outside the signed
+family.  The certificate does not test the other two-term S-unit
+values |2^a 3^b +- 1| (71 = 2^3 3^2 - 1 lies outside the signed
+family), so it does not exclude every two-term family.  The
 reopening condition stands unmet; this certificate saves the re-walk.
 
 **The planted supply (author-recorded, exact integers, disclosed
 caps).** Over the conductor grid D = |2^A - 3^K|, A, K <= 8 (42
 testable conductors): among coset minima below D/(2I) (I the subgroup
 index), 87.1 pct are values 3^v |2^a - 3^b| against a 13.9 pct
-baseline density (enrichment x4.6); below D/(8I), 89 of 89; below
+baseline density (recorded as enrichment x4.6, though 87.1/13.9 is
+6.3; the baseline's sample definition is not retained, so neither
+figure is corrected here); below D/(8I), 89 of 89; below
 D/(32I), 19 of 19. The most repeated minima across conductors (3, 5,
 7, 11, 13, 29, 19, 17, 9, 31, 25, 37) are every one a two-term S-unit
 value. The mediant identity D_k = |2^{A2} D_1 - 3^{K1} D_2|
@@ -91,7 +96,12 @@ chains are the smooth multiples of convergents, least chain heads the
 convergents -- and the missing repulsion localizes to: **no ACCIDENTAL
 early smooth remainder in the Euclid chain of consecutive
 conductors**, a per-rung-pair finite certificate (Euclid is O(log D)
-steps, indifferent to the factoring wall).
+steps, indifferent to the factoring wall). The evidence leg proves
+that this certificate is vacuous where a kill could fire: every smooth
+Euclid remainder r_i <= D' < D induces an offset with 2^t < D, the
+transport window, so no smooth remainder ever reaches the fireable band
+(2^t >= D, t <= A), and the equivalence with planted window avoidance
+holds there with both sides empty.
 
 **The avoidance congruence.** A windowed lower bound is, at the data
 level, the conjunction of (A) Poisson-bulk avoidance -- calibration
@@ -105,7 +115,9 @@ linear-forms-in-two-logs problem -- the Baker carve-out of the fence of
 as written; the carve-out is used as a premise, not a warrant;
 ride-termination stays fenced). A residual 3-cycle-level lower-tail
 deficit (pooled p ≈ 0.04, N = 170 cycles) survives full dedup --
-weak, but the only repulsion-shaped statistical residue on record; a
+weak, on a sample whose definition is not retained (the evidence leg's
+parity-correct null on its own samples keeps a weaker deficit), but
+the only repulsion-shaped statistical residue on record; a
 candidate mechanism is a gap principle: two planted values cannot both
 be small unless CF-rung-separated, with the spacing supplied by
 [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]]'s certified rungs
@@ -180,7 +192,8 @@ planted value below D/2^z enters the first-W offsets -- equivalently
 the no-early-smooth-remainder law, a Zaremba-flavored statement whose
 tail structure the step identity already gives. (iii) Extend the
 conductor grid (A, K <= 12) and re-test the residual cycle deficit:
-sharpen or kill.
+sharpen or kill. Sweep (iii) has run in the evidence leg, and the kill
+condition fired there (the status paragraph above).
 
 **Sign-site.** The congruence in (B) IS the digit recurrence's state
 equation at offset t at the conductor D = |2^A - 3^K| -- both named

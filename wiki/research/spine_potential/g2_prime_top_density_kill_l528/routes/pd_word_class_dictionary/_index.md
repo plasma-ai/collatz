@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:45Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/pd_word_class_dictionary
@@ -52,7 +52,8 @@ either route is the other's carrier.
    starts of maximal length recur and each is pd). The pinch hierarchy is
    shallow-hover terrain, as a theorem shape rather than a slogan.
 2. *The comparator boundary*: the strip hierarchy fattens to positive
-   entropy at exact near-threshold rate h(B) >= (2B − L3)/L3
+   entropy at exact near-threshold rate h(B) >= (2B − L3)/L3 for rational
+   B in (L3/2, 1], the bound's load-bearing scope
    ([[theory/wall/strips/L320_pinch_width_classification/_index|L320]](d), tier 0)
    while the zero-entropy collapse is constructively refuted at 1.5056439
    bits/step ([[theory/g2_divergence/L540_carry_window_trilemma/_index|L540]] via

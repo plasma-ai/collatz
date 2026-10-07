@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dead
 created: 2026-07-29T13:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:36:50Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/forced_window_reduction
@@ -88,7 +88,7 @@ specified by conditions a divergent orbit's prefix words satisfy must, if
 those conditions are finitary (bounded windows of the word), also contain
 initial segments of convergent orbits, which realize small representatives
 and falsify any repulsion bound. (Certificate:
-`evidence/util/probe_reanchor.py`.) The probed general mechanism is now a
+`evidence/util/probe_reanchor.py`.) The probed general mechanism is a
 theorem for every finite word:
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]]
 (every finite nonzero parity word has a convergent positive-integer

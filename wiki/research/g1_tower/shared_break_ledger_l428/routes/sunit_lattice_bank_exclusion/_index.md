@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:45:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-07T20:58:38Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/sunit_lattice_bank_exclusion
@@ -127,8 +127,8 @@ matching the wild-anchor census count exactly; zero THEOREM U failures;
 the carry-sign mutation fires on all hops; zero vanishing proper subsums
 on realized double-S-unit solutions; extraction recovery exact; the
 1,927 realized `S = {5,7}` double-hops collapse to SEVEN distinct ESS
-tuples — the solution set is tiny exactly as the coefficient-uniform
-count predicts.
+tuples — the solution set is small, consistent with finiteness (the
+coefficient-uniform count's bound is far larger and predicts no size).
 
 ## Standing
 

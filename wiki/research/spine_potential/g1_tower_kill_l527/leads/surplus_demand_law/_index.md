@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T04:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:29:18Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law
@@ -39,7 +39,9 @@ its own tier-0 candidate rung and
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E) at ledger
 tier 1; the barrier flag is a failed approach with its obstruction, and
 its walling-brick candidate is prose judgment, not a theorem. This entry
-is a lead and carries no claim id.** Runnable check:
+is a lead and carries no claim id.** On 2026-10-07 this page's citation of
+the L614 reviewer verdict was corrected from "clause (e)" to its filed
+scope, COROLLARIES 1 and 2. Runnable check:
 [evidence/main.py](evidence/main.py). The surplus-demand comparison, the
 mantissa identity, and the virtual-lock legs decide by exact
 integer/rational arithmetic (the surplus comparison by the exact integer
@@ -222,8 +224,11 @@ words finance the demand with room to spare (the L614 linear ray has
 [[theory/g1_tower/L600_post_tape_universality/_index|L600]]'s /
 [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]]
 COROLLARY 2's trichotomy — exactly the branch those cards identify as the
-only survivor. It must never be stated as a rate law or as an effective
-bound. (3) H1 enters only in the TENDING form, through L577(E)'s iff.
+only survivor. That only-survivor reading is L614 COROLLARY 2's, which the
+filed ungraded reviewer verdict refutes as stated; the route-(ii) label
+itself rests on L600's trichotomy. It must never be stated as a rate law or
+as an effective bound. (3) H1 enters only in the TENDING form, through
+L577(E)'s iff.
 
 ## Self-audit (binding on any reading of the law) and the LOCK identification
 
@@ -282,9 +287,11 @@ linear ray. Therefore:
 - **L614 COROLLARY 1's supply-side no-go survives only in its
   finite-prefix reading** — its "realizations" are prefix realizations,
   because by the theta kill the infinite word has none. This
-  independently confirms the standing verifier refutation of L614 clause
-  (e) (the finite/global model splice) by a stronger route: the splice
-  can never be repaired for this word.
+  independently confirms, by a stronger route, the filed ungraded reviewer
+  verdict that COROLLARIES 1 and 2 are refuted as stated for an invalid
+  2-adic finite-prefix-to-integer transfer (the finite/global model splice;
+  clauses (a)–(e) survived whole): the splice can never be repaired for
+  this word.
 - The `c = g = 1` member of the theta kill's family IS the corpus's L614
   word (machine-checked against the
   [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]

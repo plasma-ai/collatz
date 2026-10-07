@@ -5,7 +5,7 @@ desc: |
   bounded self-adjoint on l^2(Z), reduced by every G_T-orbit, and
   its asymptotic spectral data (norm, atoms, spectral type, density
   of states) threads both recorded fences: each moment is a fenced
-  finite-ball return probability, the limit is an infinite-tail
+  finite-ball return count, the limit is an infinite-tail
   invariant. Kesten's criterion makes component amenability a
   candidate separating datum; calibrations: the three negative
   cycle components and the G_5 control M_5.
@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T07:52:41Z
+updated: 2026-10-07T20:35:49Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/schreier_spectral_measure
@@ -35,7 +35,7 @@ orbit/component correspondence
 signed Schreier geometry]] records. Its spectral measure and density
 of states are Schreier-graph invariants of precisely the type the
 recorded fences leave open, so M is a candidate first construction for
-the four-clause Schreier demand D3 -- the demand whose closing
+the four-clause Schreier demand D3 -- the demand whose third
 clause is that the invariant implies
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|the L526 cycle
 kill]] -- and simultaneously a candidate for the D1-D3 bridge cell
@@ -49,8 +49,9 @@ condition of leg (b) of
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ggt_symbolic_instrument_graves/_index|the
 GGT symbolic instrument graves]] demands an invariant of
 infinite-tail classes rather than any finite-level word statistic.
-Each spectral moment <delta_n, M^k delta_n> is a k-step return
-probability -- exactly a fenced finite-ball statistic -- but the
+Each spectral moment <delta_n, M^k delta_n> counts the closed
+k-step walks at n (3^k times the simple random walk's k-step return
+probability) -- exactly a fenced finite-ball statistic -- but the
 asymptotic spectral data the full moment sequence determines only in
 the limit (operator norm, atoms, spectral type, the density of
 states) is an invariant of the infinite tail, not of any finite
@@ -72,9 +73,9 @@ spectrum", Geom. Dedicata 87 (2001) 209-244; L. Bartholdi and
 R. Grigorchuk, "On the spectrum of Hecke type operators related to
 some fractal groups", Proc. Steklov Inst. 231 (2000) 1-41. Kesten's
 criterion -- H. Kesten, "Symmetric random walks on groups", Trans.
-Amer. Math. Soc. 92 (1959) 336-354; the random-walk Kesten, not the
-bounded-remainder theorem of the same surname held on the symbolic
-shelf -- proved there for Cayley graphs, and in its standard
+Amer. Math. Soc. 92 (1959) 336-354; the random-walk paper, not the
+same author's bounded-remainder theorem (Kesten 1966) held on the
+symbolic shelf -- proved there for Cayley graphs, and in its standard
 extension to regular graphs gives ||M|| = 3 on an orbit exactly
 when the orbit's Schreier graph is amenable, so component
 amenability is itself a candidate separating datum. All of this

@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:42:02Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/rho_coset_identification
@@ -31,12 +31,17 @@ control, the S_a single-step boundary, the N5 crosscheck, and the
 
 ***
 
-**Status: open** (the (UW)/(UT) unimodular-Wronskian-transport upgrade below has had its evidence re-run on bare python3 by a second reader; no review record is retained and an independent pass is still owed — "ALL ASSERTED IDENTITIES HOLD", with the
-unfactored-modulus NOT-VERIFIED row and the (149,94) I >= 1920
-certification both reproduced; the upgrade stands as tier-0 lead
-content and has no claim page of its own). The claim's nine-rung
-ladder and G0's necklace
-ladder are two different ladders sharing five rungs -- and at the
+**Status: open** (the (UW)/(UT) unimodular-Wronskian-transport upgrade
+below has had its evidence re-run on bare python3 by a second reader,
+reproducing "ALL ASSERTED IDENTITIES HOLD" with the unfactored-modulus
+NOT-VERIFIED row and the (149,94) I >= 1920 certification; no review
+record is retained and an independent pass is still owed; the upgrade
+stands as tier-0 lead content and has no claim page of its own). On
+2026-10-07 this page's citations of the RECURSIVE DOMAIN and BOTH PRIMES
+clauses were repointed to L419, whose statement carries them; L568's
+re-scoped statement drops both. The same date records that (UW)'s
+Wronskian half is already in L375's proof (Lemmas 3 and 5, below). The
+claim's nine-rung ladder and G0's necklace ladder are two different ladders sharing five rungs -- and at the
 shared rungs the hover coset is the <2>-coset of the cycle
 equation's own numerator. Reconstructed exactly from the
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/_index|ladder_step_closure
@@ -62,11 +67,14 @@ shared consecutive pairs: exactly ((8,5),(19,12)) and
 
 **The identification, literal at the shared pairs.** At a shared
 consecutive pair N5 reads rho_k == (-1)^k 2^{p_k+p_{k-1}-2}
-D_{k-1}^{-1} (mod D_k): the RECURSIVE DOMAIN transport coset
+D_{k-1}^{-1} (mod D_k): the transport coset
 +-3^b (D_{k-1})^{-1}<2> IS -- up to the explicit sign and the
 3-power translate the ladder_step_closure lead records collapsing
 into <2> at every computed rung -- the <2>-coset rho_k<2> of the
-Bohm-Sontacchi numerator of the rung word. Author-checked in exact
+Bohm-Sontacchi numerator of the rung word (the transport coset is
+[[theory/g2_divergence/L419_coset_minimum_reduction/_index|L419]]'s
+RECURSIVE DOMAIN clause, recorded there as finite data and not carried
+into L568's re-scoped statement). Author-checked in exact
 integers at both pairs, in index-free form:
 rho_k * D_{k-1} == +2^25 (mod 7153) at the (19,12) rung and
 == +2^147 (mod 40432553845953101497907) at (84,53), the exponent
@@ -89,10 +97,12 @@ consistent with
 whose mod-D form makes the rotation orbit a multiplicative
 <2,3>-orbit mod D (proved, tier 0)]] -- so every rotation of the
 rung word's numerator lives in the single coset rho<2,3>,
-precisely the joint <2,3>-coset-minimum cap the BOTH PRIMES clause
-names. A windowed coset-minimum floor at a shared rung is
-therefore simultaneously a floor on |cycle-equation residues| over
-all rotations of the rung word: one repulsion increment pays the
+precisely the joint <2,3>-coset-minimum cap L419's BOTH PRIMES clause
+names (a recorded premise there; L568's defect record finds its "one
+rational" ledger source-only and absent from the evidence). A windowed
+coset-minimum floor at a shared rung is therefore simultaneously a
+floor on |cycle-equation residues| over all rotations of the rung
+word: one repulsion increment pays the
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|windowed_minimum_bound
 door]] and the cycle side at once --
 [[theory/g0_cycles/L367_rc0_statement/_index|RC-0's (U7) conductor sieve
@@ -170,8 +180,8 @@ The ladder transports because every rung step is a single mediant.
 
 **Non-vacuity at the rungs.** The membership statement has content
 iff `⟨2⟩` is a proper subgroup mod `D`. The ⟨2⟩-index
-`I = φ(D)/ord_D(2)` down the nine-rung ladder runs 1, 1, 4, 4,
-48, 112, 32, and — from the full factorization
+`I = φ(D)/ord_D(2)` down the ladder's eight non-unit rungs runs 1, 1,
+4, 4, 48, 112, 32, and — from the full factorization
 `2^149 − 3^94 = 7^3·30809·1765553·1009273943·353617911534038093791`
 (not squarefree) — **1920 at (149,94)**. So (UT) is vacuous only at
 `(5,3)` and `(8,5)` and carries content at every wall-relevant
@@ -198,6 +208,14 @@ search; that wording, never "novel, period", is the claim.
 **Claim-page note:** the statement is word-universal and citable by
 anything transporting along the ladder; it has no claim page in
 theory yet, and a consumer that needs it as a claim may make one.
+For slopes in [1,2], which hold the whole ladder, (UW) is already in-tree:
+[[theory/g0_cycles/L375_c1_kernel/_index|L375]]'s proof (proved, tier 0)
+gives X(u,v) = 2^{a+1} 3^b at every Stern–Brocot word pair (its Lemma 3,
+the (L1)-(L2) argument here) and the concatenation
+mech(p,q) = mech(p_1,q_1) mech(p_2,q_2) (its Lemma 5, step (L3) here),
+and L337's N2 cites that rigidity for the lower Christoffel words. What
+this entry adds is the (UT) reading modulo D_m with its sign, and the
+exponent bookkeeping along the ladder.
 
 **Kill:** the shared-pair identification is checked arithmetic (N5
 plus the recorded 3-collapse), and the semiconvergent extension is

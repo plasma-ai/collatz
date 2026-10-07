@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:25:32Z
-updated: 2026-09-17T10:05:17Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/wall/adelic/halo_law_l219/doors
@@ -23,9 +23,10 @@ word-computable 2-adic residues r_s(V) = x_d(V) mod 2^s and the
 window-distance functional they determine — truncated at any
 fixed depth. The wall is depth blindness, proved here: for every
 s, explicit window pairs have IDENTICAL depth-s halo packages and
-opposite cycle truth, so no functional of depth-s halo data
-decides; the decisive depth is exactly the rigidity threshold,
-and reaching it re-poses the original problem.
+opposite truth (one window holds the word's fixed point, the other
+does not), so no functional of depth-s halo data decides; the
+decisive depth is exactly the rigidity threshold, and reaching it
+re-poses the original problem.
 
 [[research/wall/adelic/halo_law_l219/doors/o2_wild_prime_analog/_index|o2_wild_prime_analog/]]: Open door: is there any wild-prime analog of the halo law — a
 rule computing v_p of the cycle-equation quantities from word

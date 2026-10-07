@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:57:33Z
 ---
 
 # research/wall/foundations/solenoid_grade_blindness_l211/leads/nonsingular_category_twin_blindness
@@ -84,10 +84,12 @@ rates.
 **Scope fence, load-bearing.** The conjugacy lives on the Z_2 and
 solenoid completions, and the positive-integer half-lattice marking
 is exactly what it does NOT preserve. That is the standing
-sign-site law
-([[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]])
-restated, never weakened: the sign survives precisely in the
-marking the category forgets, and no conclusion of this entry
+attribution law of
+[[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]]
+restated, never weakened: sign(x) and its product c*sign(x) with
+the fiber label are oriented atoms, the product even though the
+swap (c, x) -> (-c, -x) fixes it, so the sign survives precisely in
+the marking the category forgets, and no conclusion of this entry
 touches which half-lattice is marked.
 
 **The conjugacy, written out.** Let Z_2 carry Haar measure mu and the
@@ -113,7 +115,7 @@ and -17 <-> 17 (parity word 11110111000), letter-for-letter.
 **Scope fence, load-bearing (restated at the discharge).**
 phi(Z_{>=1}) = Z_{<=-1}: the marked positive half-lattice is the one
 datum the conjugacy does not preserve —
-[[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]]'s sign-site law
-restated, never weakened. No conclusion of this entry touches which
+[[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]]'s attribution
+law restated, never weakened. No conclusion of this entry touches which
 half-lattice is marked, and no pointwise conclusion about positive
 integers follows from any of it.

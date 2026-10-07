@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T09:04:08Z
-updated: 2026-09-17T10:05:17Z
+updated: 2026-10-07T20:30:51Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate
@@ -175,10 +175,13 @@ residue-class theorem.
 reading — statements checked at source, none consumed).** None of
 the four named sources states a theorem whose hypotheses contain the
 fiber count; two failures recur — modulus-coprime-to-base, and
-unit-uniformity. Per source: EMS 1998 requires `gcd(m, g(g−1)) = 1` on the modulus
-`m` (dead at base-power moduli), a global restricted alphabet in a
-base `g ≥ 3` with `gcd(d_2, …, d_t) = 1` (base 2, where one symbol
-would be left, is outside the theorem), and a digits→∞ error term. The
+unit-uniformity. Per source: EMS 1998's Theorem 1 requires
+`gcd(m, g(g−1)) = 1` on the modulus `m` (dead at base-power moduli), a
+global restricted alphabet in a base `g ≥ 3` with
+`gcd(d_2, …, d_t) = 1` (base 2, where one symbol would be left, is
+outside the theorem), and a digits→∞ error term; its Lemma 6
+(pages 115–116), a one-class upper bound with no coprimality
+hypothesis, still assumes `g ≥ 3`, so base 2 stays outside it too. The
 restricted-digit AP paper (arXiv:1809.02430) proves an extremal
 AP-run length, not a count; its digit-deletion descent and its
 `λΔ = μb^{k+1}` resonance wall are the toy forms of this lead's

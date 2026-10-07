@@ -2,16 +2,17 @@
 name: research/g2_divergence/b1/power_law_size_floor_l81/doors/density_clash
 desc: |
   Open door: push the uniform floor exponent theta to 1 (positive
-  lower density somewhere) to clash with the zero-density inventory
-  and conclude B is empty. Fenced twice: counting-grade inputs alone
-  cannot force the complementary ceiling (relabeling covariance +
-  two-track witness), and the missing invariant is +1-specific --
-  the named candidate is excursion control.
+  lower density of B somewhere) and pair it with a density ceiling on
+  B to conclude B is empty; no zero-density statement about B is
+  known, so the ceiling is itself open. Fenced twice: counting-grade
+  inputs alone cannot force that ceiling (relabeling covariance +
+  two-track witness), and the missing invariant is +1-specific -- the
+  named candidate is excursion control.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T20:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:39:22Z
 ---
 
 # research/g2_divergence/b1/power_law_size_floor_l81/doors/density_clash
@@ -20,22 +21,38 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-The terminal target this claim points at: the literature's
-zero-density statements kill any positive-density bad set, so if the
-floor exponent theta could be pushed to 1 -- positive lower density
-of B somewhere -- nonemptiness of B would be outright contradictory
-and B would be proved empty. L81's theta = 9/40 (and the sharpened
-27/64 of
-[[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104]]) are far
-from that; the exact residual gap to a contradiction is the exponent,
-nothing else in the chain.
+The terminal target this claim points at: if the floor exponent theta
+could be pushed to 1 -- positive lower density of B somewhere -- then
+any statement that B has density zero would make nonemptiness of B
+contradictory, and B would be proved empty. No such statement is
+known. The classical density results (Terras and Everett: finite
+stopping time for almost all n; Allouche and Korec: almost all orbits
+dip below n^theta) bound stopping times and orbit minima, not B, and
+L49 shows that the axioms carrying Terras- and Korec-type consequences
+prove no density bound on a bad set. Tao's almost-bounded-values
+[[../library/tao_2019_almost_all_orbits/theorem_1_3|Theorem 1.3]] (held
+arXiv:1909.03562v7, page 3) is in logarithmic density, and his
+Remark 1.4 on the same page calls even a bound Col_min(N) <= C_0 for almost all N
+likely almost as hard as the full conjecture, with heuristics that a
+single orbit avoiding small values would be met by a positive-density
+set of N. A zero-density theorem for B would say that almost all
+integers reach 1, which is open. So the gap to a contradiction is two
+things: the exponent (L81's theta = 9/40 and the sharpened 27/64 of
+[[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104]] are
+far from 1) and a density ceiling on B, which is itself open. On
+2026-10-07 this paragraph and the desc were corrected: they had cited
+a literature zero-density inventory for B that no source supplies and
+called the exponent the only gap.
 
 Two fences bound what can walk through this door:
 
 - **Covariance fence
   ([[theory/g2_divergence/b1/L53_relabeling_covariance/_index|L53]], the
   relabeling lemma).** Uniform-theta counting floors transfer
-  under order-isomorphic relabelings with the exponent preserved --
+  under strictly increasing relabelings of bounded linear
+  distortion, with the exponent preserved and the constant degraded
+  by at most a factor 2 lambda; L53 records the consequence below at
+  inform grade, outside its claim --
   so any argument reaching a density conclusion from floor-grade
   input alone would transfer to relabeled systems where the
   conclusion is false. An exponent-only route cannot close the gap.
@@ -44,8 +61,9 @@ Two fences bound what can walk through this door:
   witness construction).** A two-track witness system matches the
   counting-grade statistics while carrying a model-internal bad set
   of positive lower density -- so no argument consuming only
-  counting-grade/statistics-grade inputs can force ANY nontrivial
-  density ceiling on the bad set. The missing input is +1-specific.
+  counting-grade/statistics-grade inputs (L49's Ax1-Ax3, with or
+  without Ax-P) can force ANY nontrivial density ceiling on the bad
+  set. The missing input is +1-specific.
 
 The named candidate for that missing +1-specific invariant is
 **excursion control**: an upper bound on

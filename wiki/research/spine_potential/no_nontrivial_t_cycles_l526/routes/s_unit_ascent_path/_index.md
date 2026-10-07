@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T16:45:00Z
-updated: 2026-10-07T19:43:17Z
+updated: 2026-10-07T20:32:54Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path
@@ -82,14 +82,15 @@ Bohm-Sontacchi divisibility toward a global moving-target gcd bound.
    [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
    (candidate proof awaiting audit, `depends_on: [L328, L372]` —
    L328 tier 1, L372 tier 0, read live) closes it at EVERY magnitude
-   mu <= mu_max(j), not just mu = 2, with every mu >= 2 word
+   mu <= mu_max(j), not just mu = 2, at every convergent level
+   satisfying L372's master condition Cond+(j), with every mu >= 2 word
    letter-invalid — zero cycle-exclusion content above the unit
    case, and the shell's true difficulty index shown to be the seam
    count r (r moved seams give exactly r + 1 collapse monomials),
    not the metric area. The two-distinct-unit-defect component's
    dossier ([[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]])
-   is CANDIDATE-REPAIRED, audit pending: after the commissioned
-   audit refuted the old bridge (Lemma SZ underived, margins short
+   is CANDIDATE-REPAIRED, its filed audit ungraded: after the
+   commissioned audit refuted the old bridge (Lemma SZ underived, margins short
    by an exact 0.003433), Lemma SZ was re-derived at exact integer
    predicates (49 q_{j+1} / 16 q_{j+1}) with every constant carrying
    its integer witness; the repaired cover closes the whole family —
@@ -98,19 +99,24 @@ Bohm-Sontacchi divisibility toward a global moving-target gcd bound.
    out to be the mixed X2 = (1,0) shift already in the three-shift
    cover); the straddle-class census stands on
    [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/straddle_class_frontier/_index|the
-   lead]]. Both halves of this link now hold candidate uniform
-   proofs on open rows with no tier. The link flips to held when the repaired L576
-   and L587 both hold verified tiers. Verification state: the
-   independent report is ADJUDICATED — L576's repaired dossier survived
-   its refutation pass whole (keeper harness preserved at its
-   `evidence/verify/`); L587's three statement-surface refutations
-   are repaired in place with the wrap nu = -1 size estimate the
-   named open proof obligation (its analytic warrant at wrap seams is
-   the verifier's exhaustive 922-row scan until that estimate is
-   written) — independent re-verification of the repaired L587
-   statement is the remaining verification debt, and the link stays a
-   gap until both rows hold verified tiers. Instrument note (amended):
-   the endpoint-uniformity mechanism "margins grow with j" is FALSE —
+   lead]]. Both halves of this link hold candidate uniform proofs on
+   open rows with no tier. The link flips to held when the repaired
+   L576 and L587 both hold verified tiers. Verification state: L576's
+   repaired dossier survived one independent fresh-context audit
+   (refutation failed; harness and report at its `evidence/verify/`),
+   filed pre-adjudication and ungraded, and a second-cycle verdict
+   found the repaired Lemma SZ's "j >= 4" header refuted-as-stated,
+   narrow, restated to j >= 6 with j = 4, 5 closed by the finite scans;
+   L587's first-cycle statement-surface refutations are repaired in
+   place, its wrap nu = -1 size estimate is written at candidate (the
+   verifier's 922-row scan is corroboration, not the warrant), and its
+   second and third cycles returned narrow refuted-as-stated verdicts
+   on dossier record surfaces with no counterexample, the
+   keeper-currentness repair still owed. On 2026-10-07 this
+   verification-state sentence was corrected to the two cards: it had
+   called L576's audit adjudicated and the L587 wrap estimate unwritten.
+   Instrument note (amended): the endpoint-uniformity mechanism
+   "margins grow with j" is FALSE —
    exhausted at j = 15 (10,590,715 inner-edge rows + 8 terminals,
    factor-4 certificate passing at floor ratio 14 < the 24.99 of
    j = 13) — so uniformity must ride the fixed coefficient

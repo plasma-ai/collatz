@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:40:19Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_table_pass
@@ -38,13 +38,18 @@ b=1 indexed), and firing mutation controls. The leg lives at
 frozen historical leg (its `README.md` carries the exact rerun command
 against the pinned artifact; the six sublegs run green with
 byte-identical window tables across the disjoint routes,
-while the aggregate's `LOT5_AGGREGATE PASS` line diverges at its frozen
-convention pin — the maintained pin is the convention leg at
-`evidence/windowed_table_convention/`).
-Three further independent implementations reproduce the same 18 rows
-field-by-field on the rung-transfer probe's chain (the
+while the aggregate never prints its `SUBJECT5_AGGREGATE PASS` line and
+exits 1 at its frozen convention pin — the maintained pin is the
+convention leg at `evidence/windowed_table_convention/`).
+A later isolated non-author pass reproduced all 18 cells value-for-value
+on the structurally disjoint leg at `evidence/verify/disjoint_harness/`,
+while returning refuted-as-stated on the statement's finite-data
+surface
+([[theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/verification_record|the
+verification record]]). The
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/_index|rung_transfer_break
-lead]]'s evidence).
+lead]]'s scripts recompute pinned-window head minima along the spine
+only as printed reports, with no expected-value check.
 
 **The ruled reading.** The statement's pinned form fixes the shape
 (offset-windowed, chain-deduped, per-prime family, index-carrying, least

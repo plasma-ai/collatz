@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T17:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:56Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/sunit_alignment_bridge
@@ -109,14 +109,15 @@ is fix \(n\) before \(t\) varies.  L611 (tier 1 read live) imports the
 Evertse--Schlickewei--Schmidt bound
 \(\exp((6n)^{3n}(r+1))\) for each fixed \((n,r)\), uniformly in the
 coefficients, and states explicitly that it neither locates nor bounds
-the last solution.  The fixed-\(n\) bounds found in the literature pass
+the last solution.  The fixed-\(n\) bounds of that literature
 therefore do not supply the displayed growing-\(n\) finite set: applying
 one ever-larger bound at each \(t\) gives no common exceptional set.
 No claim that the literature proves G1 is made.
 
 **G2 (normalized non-degeneracy: discharged for this family; and the
-class-count clause that replaces injectivity).**  Non-degeneracy is no longer
-an open obligation on the tower family.  THEOREM ND below proves that for every
+class-count clause that replaces injectivity).**  Non-degeneracy is not an
+open obligation on the tower family at this page's tier: THEOREM ND below
+(candidate proof, tier 0) proves that for every
 finite word whose one-runs satisfy the gap condition — for every \(r<R\) with
 \(g_r\) even, \(1+v_3(g_r)<d_r\), vacuous when every gap is odd — and for
 **every** fixed integer \(m\ge1\), the normalized form has no nonempty
@@ -305,7 +306,7 @@ replaced by the class-count clause of G2, which is immediate.  The front's
 first increment is therefore the G1 subproblem itself, restricted to the one
 explicit word: show that one fixed positive integer cannot lie in the cofinal
 sequence of affine root cylinders of \(w^*\) at the required depth.  That is
-the genuine growing-\(n\) wound, and it is now the route's ONLY open
+the genuine growing-\(n\) wound, and it is the route's ONLY open
 obligation besides the consumer's fixed-\(\eta\) height comparison.  A
 fixed-\(n\) theorem with its constants renamed does not touch it.
 

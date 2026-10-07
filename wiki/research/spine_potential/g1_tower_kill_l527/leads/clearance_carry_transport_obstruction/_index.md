@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T09:02:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:53Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/clearance_carry_transport_obstruction
@@ -58,10 +58,10 @@ pairwise "at most one" statement INSIDE that window, not a deletion of a live
 stratum. See
 [[research/spine_potential/g1_tower_kill_l527/leads/anchor_free_zone/_index|anchor_free_zone]].
 
-**The face after this pass, composed.** The residual object is
+**The face, composed.** The residual object is
 unchanged: TIF\* on the DIV\*∧H1 class
 ([[theory/g1_tower/L601_tape_infinitude_form/_index|L601]], the statement of
-record) — the non-integrality of ν(w). What this pass settles is
+record) — the non-integrality of ν(w). What this record settles is
 WHY every local currency misses it. The crossover is the seed's
 bit length b: before r ≈ b the parity word is free
 ([[theory/g1_tower/L600_post_tape_universality/_index|L600]]'s
@@ -90,16 +90,19 @@ general-word transfer (that lead's chain link 4). Arithmetic
 schedules are exactly where the theta collapse exists (the block
 ratio must be geometric-in-index); super-linear schedules break
 the theta shape — the boundary of the flank is structural, not an
-artifact. Two dependencies of this composed reading are open and
-are consumed as such: the pre-crossover freedom is
+artifact. Two dependencies of this composed reading stand below
+independent verification and are consumed as such: the
+pre-crossover freedom is
 [[theory/g1_tower/L600_post_tape_universality/_index|L600]]'s
 THEOREM 1/COROLLARY, so the composed conclusion inherits L600's
-own evidence standing (author-recorded, open); and the
+own standing (proved, tier 0, author-recorded); and the
 post-crossover emptying rides the
 [[research/spine_potential/g1_tower_kill_l527/leads/anchor_free_zone/_index|anchor_free_zone]]
-lead, whose batch claim as filed did not pass — the exact
-free-zone coefficient fragment and its no-exception scope stand,
-but the lead row carrying them is open.
+lead, an open lead at tier 0 (author-recorded) whose own claim
+waits on a novelty question. (Corrected 2026-10-07: this sentence
+had given L600's standing as "author-recorded, open" and the lead's
+as a failed batch claim; the ledger row and the lead's own status
+line read as above.)
 
 ## The displays
 

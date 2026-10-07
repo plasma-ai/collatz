@@ -1,19 +1,19 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endgame
 desc: |
-  The measure-extraction endgame: the verified AP-ramp construction
+  The measure-extraction endgame: the re-reviewed AP-ramp construction
   upgrades to a finite 2-adic irrationality measure mu ~ 48-49 by the
   standard two-consecutive-forms refinement, yielding the sub-par
   deficit ceiling (1 - 1/mu)K ~ 0.98K on explicit fibers — the
   census route's currency — and the sparse-edit transport ring
-  (edit-position ratio kappa > mu(1+L3)+1 ~ 127), the first covered
+  (edit-position ratio kappa > mu(1+L3)+1 ~ 127.7), the first covered
   family beyond eventual agreement. Gated on the tschakaloff base
   audit. Lead language throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T22:46:36Z
-updated: 2026-10-07T09:44:23Z
+updated: 2026-10-07T20:41:48Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endgame
@@ -27,7 +27,14 @@ candidate construction, never a claim of record. The base object is the
 AP-ramp non-integrality construction on
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
 (survived candidate; its posed non-author audit is this route's standing
-gate).**
+gate).** That audit returned on 2026-10-02: the ramp lead's blind
+re-review found the collapse, the 2-adic Tschakaloff lemma and the tail
+transport refutation-failed, with review status reviewed and no tier
+assigned (the ramp lead's Current review). The ramp lead also records a
+printed measure for the same single value: Väänänen–Wallisser (1991),
+Theorem 1 at `D = 1`, exponent `θ ≈ 48.93` at `(s, r, p) = (2, 3, 2)`
+([[../library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]],
+claims checked on its card, proof unread).
 
 ## Would-deliver
 
@@ -50,9 +57,9 @@ Rochev linear-independence law transposed to the 2-adic place gives
    fiber-to-class gap is that entry's recorded gap and stays open here.
 2. **The sparse-edit transport ring**: every word obtained from a
    covered ramp word by infinitely many finite edits at positions of
-   growth ratio κ > μ(1 + L3) + 1 ≈ 127 inherits non-integrality (and a
-   linear digit-gap law) by measure transport through the verified
-   tail-transport identity — uncountably many covered words per base,
+   growth ratio κ > μ(1 + L3) + 1 ≈ 127.7 inherits non-integrality (and a
+   linear digit-gap law) by measure transport through the ramp lead's
+   tail-transport identity (refutation-failed on its re-review) — uncountably many covered words per base,
    the first covered ring beyond eventual agreement.
 
 ## First increment / probe
@@ -83,8 +90,9 @@ endgame needs the per-n alternative form before any use as an instrument.
 ## Assessment
 
 Gated, on the page's own gate: the tschakaloff base construction's
-non-author audit — until it returns, this route informs and nothing is
-built on it. Binding at graduation: a finite 2-adic irrationality
+non-author audit, which returned on 2026-10-02 with the base
+refutation-failed and no tier assigned; the measure and the transport
+ring remain unproved here, so nothing is built on them. Binding at graduation: a finite 2-adic irrationality
 measure is (i)-shaped in the door's Ψ-form vocabulary
 ([[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]],
 the bar's ledger) — before any instrument use, its (ii) must be

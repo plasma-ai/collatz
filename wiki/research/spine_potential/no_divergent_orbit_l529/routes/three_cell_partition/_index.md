@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T14:07:32Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:52:47Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes/three_cell_partition
@@ -31,8 +31,9 @@ Boolean cell states, mutation controls convicted.
 
 **Status: open.**
 
-**Implication direction: equivalent.** Both displayed equivalences are proved,
-in the kernel, against the spine shells' own definitions. **Bridge obligation:
+**Implication direction: equivalent.** Both displayed equivalences are checked
+in the kernel against the spine shells' own definitions, in a scratch file not
+retained in the tree (a candidate proof; no tier). **Bridge obligation:
 none outstanding** — there is no bridge to owe, because the statements are
 equivalences and not a stronger statement. This entry bounds nothing, kills
 nothing, and leaves L529 exactly as open as it found it. Tier 0 by construction;
@@ -45,8 +46,10 @@ CARRY face: [[theory/g2_divergence/L396_carry_deep_sat_reduction/_index|L396]] i
 "Setting as in L325: the CARRY face is the never-cofinally-tame branch of the
 G2' working decomposition. (DEPTH SPLIT): kill(CARRY) ⟸ kill(CARRY-DEEP) AND
 kill(CARRY-SAT(D)) over all D", and
-[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] carries the same
-dichotomy "on the carrier L396". So every consumer of the depth split reaches it
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] (refuted as
+stated, re-scoped in place to a conditional branch template) shares the same
+bounded/unbounded split of the carrier depth `v2(x_i + 1)` on the CARRY face, by
+classical logic. So every consumer of the depth split reaches it
 only downstream of FLOOR and of the cofinal-tameness vocabulary, and every face
 predicate carries a `CT`/`NT` conjunct that has to be scoped, transported
 between two clocks, and audited.
@@ -148,7 +151,9 @@ kernel shells in a scratch file (candidate proof; a scratch check, no tier).
 lane's ground read globally (L566's Cesàro/occupancy/DRS residuals), (b) is the
 DEEP lane's within H2 (L567's funnel and
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s windowed
-coset minimum), (c) is L527 — with the scope caveat the naming paragraph above
+coset minimum; L566, L567 and L568 are each refuted as stated and re-scoped in
+place with its reduction made conditional, so they name the lanes' ground, not
+a held kill), (c) is L527 — with the scope caveat the naming paragraph above
 carries: the filed lane objects sit INSIDE the corresponding cells (each face
 object carries an `NT` conjunct the cell drops), so a lane program's filed kill
 does not close its cell until FLOOR makes the `NT` conjunct free. Stated this

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T23:21:17Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:49:06Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport
@@ -210,13 +210,16 @@ is `(R_{N+1} − R_N)/2^N`:
 > `a_N ≢ ω_N (mod 2)` for infinitely many `N`.
 
 `band_to_digit_transfer` (B) owns the **fixed-modulus** case: for odd `P ≥ 3`
-with `gcd(C,P) = 1`, `s_i ≡ C2^{−i} (mod P)` and `ε_i = s_i mod 2` are the
-LSB-first digits of `−C/P`. On a zero letter `(C_N, A_N)` are unchanged and
-Theorem D reduces exactly to that `ε_i = s_i mod 2`; on a one letter both the
-carry and the conductor move, and the digit acquires the `+ω_N` correction. So
-(B) is Theorem D's `ω = 0` case, and Theorem D is the form needed to speak
-about `ν(w)` — a 2-adic integer with a growing conductor — rather than about a
-fixed rational `−C/P`. This *adds* to that page where §2 *subtracts* from it.
+with `gcd(C,P) = 1`, the parities `ε_i = s_i mod 2` of the lifted
+long-division states `s_i ≡ C2^{−i} (mod P)` are the LSB-first digits of
+`−C/P` (that page states its strip clause for `C > 0` and carries the
+integer lift as a load-bearing fence). On a zero letter `(C_N, A_N)` are
+unchanged and Theorem D reduces exactly to that `ε_i = s_i mod 2`; on a one
+letter both the carry and the conductor move, and the digit acquires the
+`+ω_N` correction. So (B) is Theorem D's `ω = 0` case, and Theorem D is the
+form needed to speak about `ν(w)` — a 2-adic integer with a growing
+conductor — rather than about a fixed rational `−C/P`. This *adds* to that
+page where §2 *subtracts* from it.
 
 ## 4. Scope, stated so it is not over-read
 

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T16:50:00Z
-updated: 2026-10-07T06:27:32Z
+updated: 2026-10-07T20:38:24Z
 ---
 
 # research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder
@@ -30,7 +30,7 @@ of the window — outside Zsygmondy's reach. The strongest classical
 machinery for primitive divisors is Bilu-Hanrot-Voutier 2001 (with
 [[../library/abouzaid_2006_jtnb/_index|Abouzaid 2006]]'s corrections to the
 small-index tables): every Lucas or Lehmer number u_m with m > 30 has a
-primitive divisor, with complete defective-pair tables below 30. Can
+primitive divisor, with complete defective-pair tables for m <= 30. Can
 that machinery be transported to the g = 1 ladder?
 
 **The wall.** Three obstructions, in increasing order of finality:
@@ -74,7 +74,7 @@ once; no direction recurs).
 
 **Known exits (not through this door).** Two replacement mechanisms are
 on record, neither cyclotomic. Counting: the per-prime lattice of
-[[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]](iv) plus window
+[[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]](iii)–(iv) plus window
 thinness means a fixed prime meets W_B only where its rank-2 lattice
 meets a cone of width O(1/B), so each prime covers few ladder points
 and the ladder must keep recruiting new primes — quasi-primitivity by

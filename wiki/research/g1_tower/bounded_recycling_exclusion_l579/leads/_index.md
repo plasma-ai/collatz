@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g1_tower/bounded_recycling_exclusion_l579/leads
@@ -19,7 +19,8 @@ updated: 2026-09-05T00:54:50Z
 orbit's bank can stop rising (effective, prefix-free special case
 of L580(a) — elementary + L328); frozen hops land logarithmically
 shallow (2^(10 d') < 1080^10 * d^133, per hop); deep non-increasing
-runs are bank-length-priced (N <= 2*m_0 + 1 at depths >= 99).
+runs are bank-length-priced (N <= 2*m_0 + 1 at depths >= 99 below
+the physical ceiling; candidate proof). Minted as L598.
 Supply-side LENGTH pricing; the FREQUENCY law stays the door's
 named missing object. Bounds nothing about L527.
 

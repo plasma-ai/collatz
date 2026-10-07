@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T07:30:00Z
-updated: 2026-10-07T19:42:36Z
+updated: 2026-10-07T20:30:13Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction
@@ -211,7 +211,7 @@ oscillatory delta crosses both sides of 2. The no-go stands regardless,
 because it rests on the limit 2, not on a universal sign. The unqualified
 point-capacity clause is tautological, since the resolvent weight
 w = sum_k lambda^{-k} P^k mu exists for every countable deterministic map
-and both signs; the regularly-varying floor now says something about that
+and both signs; the regularly-varying floor says something about that
 vacuity -- no resolvent weight is regularly varying, so every witness of
 bare sub-duplication is necessarily irregular at some scale. A maxitive
 capacity is vacuous outright: maxitivity and disjoint superadditivity are
@@ -236,7 +236,7 @@ cannot keep a level floor that does not decay -- is correct but never
 binding. The sharpened proofs, the escape witness, the finite probe and
 the formulation gap live on
 [[research/g2_divergence/ks_mass_closing_composite_l416/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail]].
-A non-additive point capacity is no longer the column's only open escape;
+A non-additive point capacity is not the column's only open escape;
 the open escape is any content meeting the tube-form level-uniformity
 clause, and such a content exists -- for every lambda at once -- exactly
 when the beyond-Theta family's finite antichains all satisfy

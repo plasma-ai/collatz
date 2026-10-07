@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T05:38:35Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:08Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/linear_form_kernel
@@ -25,11 +25,15 @@ updated: 2026-09-05T00:54:50Z
 
 **Standing: author-recorded, tier 0.** A reformulation entry, carried by an
 exact finite check on all 32,444 realized triples at (7, 5). It asserts no
-tier and touches no ledger row.
+tier and touches no ledger row. The route's retained evidence verifies its
+form (2′) on those triples; no script behind this page's kernel-vector
+counts is retained, and those figures are author-recorded.
 
 ## The observation
 
-The route's normalized form (2′) sums over the K word boundaries. Summing
+The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/conductor_discrepancy_orbit/_index|conductor-discrepancy
+orbit route]]'s normalized form (2′) sums over the K word boundaries. Summing
 over the **state interval** instead collapses the census to a single linear
 form. Let I be the state interval (46 states at (7, 5)), m_z the
 multiplicity of state z among the boundaries s = 0, ..., K−1, and mu_z the
@@ -49,9 +53,10 @@ per-state multiplicities between 1 and 8.
 
 **The collision structure becomes lattice geometry.** ker Phi is a lattice
 of determinant ell in dimension |I|. At (7, 5) modulo P = 44,835,377,399
-that is determinant P in dimension 46, so the Gaussian-heuristic shortest
-vector has length P^{1/46} ≈ 1.70: the kernel is saturated with very short
-vectors, which is exactly why 32,444 triples collapse to 31,939 residues.
+that is determinant P in dimension 46, so Minkowski's bound puts the
+shortest nonzero kernel vector at l-infinity norm at most P^{1/46} ≈ 1.70:
+the kernel is saturated with very short vectors, which is exactly why
+32,444 triples collapse to 31,939 residues.
 All 505 collision differences are exact kernel vectors, and they are
 minimal-length ones — support 0 (10 of them), 3 (239) or 4 (256); l-infinity
 norm 2, 3, 4 or 6; l1 norm 6, 8, 10 or 12.
@@ -74,8 +79,9 @@ leave the base pin.
 
 **Equivalent**, not a reduction: the miss at a prime ell is exactly the
 statement that the affine set 2m + 2Delta in Z^{|I|} (Delta the defect
-vectors, at most three nonzero entries in {2, −1}) avoids Phi^{-1}([1, W]),
-a union of W cosets of ker Phi. Nothing is gained or lost by the rewriting;
+vector mu, so 2Delta has at most three nonzero defect contributions, each
+2 or −1) avoids Phi^{-1}({2, 4, ..., 2W}), since Phi(2m + 2Delta) = 2x; a
+union of W cosets of ker Phi. Nothing is gained or lost by the rewriting;
 what changes is which tools apply.
 
 **Bridge obligation.** The instrument this shape invites is an inhomogeneous
@@ -93,16 +99,17 @@ separating the box from W = 203,490 cosets in dimension 46 is a tight regime,
 not a soft one. A usable bound has to beat that, and no bound is claimed
 here.
 
-**Upgraded in a later author pass from observation to theorem, at the corner's
-own modulus.** The vacuity is no accident of (7, 5): the door's
+**The vacuity is a theorem at the corner's own modulus.** It is no
+accident of (7, 5): the door's
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/relative_phase_wall|relative_phase_wall
-page]] proves every phase-blind summary — covering radius, successive
+page]] (reviewed whole under the refutation charge, refutation failed; no
+claim tier) proves every phase-blind summary — covering radius, successive
 minima, short-vector saturation, Fourier magnitudes, even the complete
 kernel and dual lattices — coexists with both distance verdicts at the
 full modulus Delta (and already at P = 44,835,377,399: at least
 38,336,110,289 phases avoid while a phase hits, on identical lattice
 data). A usable bound here must consume the inhomogeneous phase itself
-— exactly this lead's bridge obligation, now forced by theorem.
+— exactly this lead's bridge obligation, forced by that theorem.
 
 **Ranking.** The corner door's
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/degree_two_carry_forms|degree-two
@@ -122,7 +129,8 @@ bridge obligation above is its posed sub-problem shape.
 
 Twin-neutral: this is a finite-place identity, consumed only jointly with the
 realized Archimedean window (L5); it spends no +1, and the 3x−1 twin remains
-inhabited at pin 17 at every divisor of D_5 above 203,490 (L118). Stated at
+inhabited at pin 17 at every divisor of D_5 above 203,490, as the companion
+admission-price lead records beside its rows (the L118 fence). Stated at
 (7, 5) only; no all-j claim, no well-founded W (L167). No S-unit finiteness
 on a moving quotient. No equidistribution — every figure above is an exact
 count.

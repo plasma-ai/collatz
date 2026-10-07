@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T09:20:00Z
-updated: 2026-10-07T19:59:26Z
+updated: 2026-10-07T20:53:31Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_statement_absence
@@ -26,12 +26,14 @@ updated: 2026-10-07T19:59:26Z
 **Status: open.** Recorded by its author; tier 0. Lead language throughout.
 
 **The observation.** The complete in-tree trace of "Lemma ST" — the
-per-window dwell charge g\*(j)+1 ~ 0.664j+1 consumed by this composite's
-primary charge route — contains no statement, no proof, and no definition
+per-window dwell charge g\*(j)+1 consumed by this composite's primary
+charge route — contains no statement, no proof, and no definition
 of g\*: (i)
 [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]]
-clause (vi) is a single sentence quoting the charge value back out of
-L565, and L536's FENCES expressly decline the content (the named
+clause (vi) is a single sentence naming the charge after L565's
+statement, which gives g\*(j)+1 no value (the ~0.664j+1 it attaches is,
+by L536's own how-to-verify, in neither source page), and L536's FENCES
+expressly decline the content (the named
 quantities' "omitted definitions ... are not reconstructed by this card");
 (ii) L536's own how-to-verify concedes that the source door never names
 Lemma ST; (iii) the two G3 door generations FORK the provenance — L416's
@@ -39,16 +41,17 @@ door attributes ST to the far-band cap
 [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]], this claim's
 door to the entrance-band package L536; (iv) "crossing
 window" — the class ST is said to be stated for — is itself undefined
-in-tree (the word "crossing" occurs only as L330(c)'s crossings of 2^j
+in-tree (the trace's "crossing" objects are L330(c)'s crossings of 2^j
 and L341's capacity-crossing erratum, neither a window class).
 
 **The consequence.** The G3 door's framing — "either the ST proof covers
 the wider class as written, or it does not" — has no in-tree referent:
-there is no "as written" to check. The scope question is real (the
-constants forensics on the
+there is no "as written" to check. The scope question is real (L565's
+defect record G3: the superseded statement applied ST, said to be stated
+for crossing windows, to every beyond-threshold non-dipping window; the
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/st_free_charge_financing/_index|st_free_charge_financing]]
-route shows the charged class strictly contains ST's plausible stated
-class under either available reconstruction of "crossing"), but its
+route records that on long-gap and up-exit beyond-threshold windows the
+ST charge is unstated), but its
 resolution is an IMPORT: file ST's source statement with its window-class
 quantifier explicit, settling the L536/L538 fork by reading both cards,
 and only then grade the extension. Until that import lands, the

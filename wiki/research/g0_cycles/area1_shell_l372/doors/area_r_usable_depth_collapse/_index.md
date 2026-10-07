@@ -27,7 +27,7 @@ statement: |
   exactly, and no current result bounds the normalized collapse.
 status: open
 created: 2026-07-29T21:45:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:29:39Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse
@@ -188,7 +188,10 @@ the tail-continuant gcd leg (bar 5 binds: no universal gcd claim).**
 
 **Paths the record names.** The corner re-verification report
 (`evidence/verify/corner_rescope_report.md`), whose Subject 6 section
-carries this door's mixed-rung verdict, lists the paths it read at its
+carries this door's mixed-rung verdict (refuted as stated on the
+dossier's exit contract, the theorem and its cycle consequence
+surviving; the exit contract is repaired on mixed_rung), lists the
+paths it read at its
 pin under the `math/` root that preceded the move of 2026-09-04. Among
 them are evidence outputs that this repository treats as
 regenerate-on-demand and never commits (`evidence/output/`, under
@@ -203,7 +206,7 @@ those paths. It also names the mixed-rung door's
 `evidence/mixed_rung/output_independent/` and `output_kill/` folders:
 their `result.json` files are retained under the door's
 `evidence/assets/mixed_rung/independent/` and `kill/`, where the report
-now points, while each folder's `_index.md` and `SHA256SUMS.txt` were
+points, while each folder's `_index.md` and `SHA256SUMS.txt` were
 dropped on 2026-08-04 with no copy. It also names the L618 size-law
 addendum's working tree (`leads/size_law_addendum_package/`, with its
 `evidence/size_law_135/`), which was never retained in this repository:
@@ -216,8 +219,8 @@ on 2026-09-04 are re-pointed in it at their current homes.
 **Frontier.** Ground held: the exact
 depth-m determinant identity and its gcd law
 ([[theory/g0_cycles/L618_depth_m_collapse_identity/_index|L618]], candidate
-proof, tier 0, audit open — verified by three independent
-implementations plus a rational-elimination check), the
+proof, tier 0, audit open — verified by two preserved independent
+implementations plus a rational-elimination cross-check), the
 definition-first base tables at j = 3,4,5,6 (zero letter-valid hits
 in BOTH census conventions), the r = 3 staircase cover at Cond_3
 levels (candidate), and — all candidate, tier 0, audit open — the
@@ -236,7 +239,7 @@ UC_mS clauses at every convergent level j >= 8; the
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/selector_reduction|selector_reduction]]
 note is the map between them and the bar). Standing obstruction:
 depth EXISTENCE at every level — the selector is uniform as an
-implication, its hypotheses now (W)/(G)/coprimality alone (H4 deleted:
+implication, its hypotheses (W)/(G)/coprimality alone (H4 deleted:
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/h4_level_free|h4_level_free]]),
 and no theorem yet proves every Cond_3-failing level admits a depth
 passing them with coprime conductor.
@@ -253,11 +256,12 @@ J_m <= 7m+15) and, along {1,2}-runs, to m ≈ 3.27·log_2 q_{r+1} — the
 (G) ceiling, which is intrinsic to the gap argument
 ([[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/renewal_reach|renewal_reach]]);
 the enemy is exactly the 1-heavy runs (a run whose digits average AT
-MOST 3/2 falls behind (G) — now a theorem, the norm bound
+MOST 3/2 falls behind (G) — a theorem, the norm bound
 λ(M(w)) <= (1+√2)^a φ^(t−a) with φ(1+√2) < 4, every word length; the
 average CHARACTERIZATION is refuted — the exact periodic word
 (2,2,1,2,1,2,1) averages 11/7 > 3/2 and still fails (G) — and the
-true crossover 2-density lies in (σ*, 7/13], σ* = 0.5296…; runs of 2s
+infimum of surviving 2-densities is exactly σ* = 0.5296… (a blocked
+witness survives at 26/49 < 7/13); runs of 2s
 are self-repairing on (G) — rate 1+√2 > 2 — but expire every (W)
 window), and the L328-plus-any-finite-prefix avenue is proved
 insufficient in principle
@@ -282,7 +286,7 @@ j = 3..6, per-site certificate at all 146,008 letter-valid sites
 through j = 13; bar 7's non-author audit outstanding), and its
 coalescence mechanism generalizes to any CONSECUTIVE-support defect
 cluster (the adjacent_cluster_transport lead) — the three-unit
-component's genuinely open part is now its NON-adjacent support.
+component's genuinely open part is its NON-adjacent support.
 
 ## Program
 
@@ -409,7 +413,8 @@ mechanically.
    3 <= j <= 14 — the pose died on the missing size leg, not on gcd.
 6. **Separate mixed rung.** The coefficient-13 and negative shifted
    families (M+)/(M-) receive their own exact size/valuation proof or
-   exact counterexample. L576's proved size table does NOT cover
+   exact counterexample. L576's size table (L576 open, candidate
+   proof, tier 0) does NOT cover
    them (the positive branch carries an extra log_3 13 and both
    branches shift the seam exponents); its normalization lemma and
    valuation witnesses tolerate the odd coefficient 13. Zero hits
@@ -457,8 +462,9 @@ mechanically.
   a theorem (the 2-tail countermodel beta_n of
   [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/selector_l328_obstruction|selector_l328_obstruction]]:
   beta_n shares any given certified prefix, satisfies L328's
-  inequality strictly more strongly — every partial quotient <= 57
-  against the 358 the measure tolerates — and has all its
+  inequality strictly more strongly — every partial quotient <= 55 on
+  the certified prefixes against the 358 the measure tolerates — and
+  has all its
   W1-admissible depths inside the prefix, so (W) fails at every depth
   from an explicit level on, while Cond_3 also fails there). L328
   cannot distinguish beta_n from log_2 3. Reopen condition: a proved

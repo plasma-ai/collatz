@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:50:55Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/leads/ccchallenge_pipeline
@@ -39,10 +39,12 @@ faces sit exactly downstream of that queue:
   [[research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index|The
   exact_lp_certification door]] names the need -- exact-arithmetic
   certification of a Krasikov-Lagarias LP feasible point -- and a
-  completed K-L 2003 formalization IS that certification, kernel-grade,
-  when it lands: feasibility is the door's own finite certificate (a
-  single rational feasible point checked against finitely many linear
-  inequalities), and a kernel-checked point retires part (c)'s
+  completed K-L 2003 formalization that checks a feasible point IS
+  that certification, kernel-grade, when it lands:
+  feasibility is the door's own finite certificate (a single rational
+  feasible point checked against finitely many linear inequalities),
+  and a kernel-checked point, on a program reconciled with the
+  printed index conflicts the door records, retires part (c)'s
   numeric-LP flag at a grade even the in-tree route does not reach.
   The in-tree route to the same certificate is
   [[research/g2_divergence/b1/asymptotic_size_floor_l83/leads/kl_certificate_nexus/_index|the
@@ -82,14 +84,14 @@ above. The literature side is tier-0 context, full citations: I.
 Krasikov and J. C. Lagarias, "Bounds for the 3x+1 problem using
 difference inequalities", Acta Arith. 109 (2003) 237-258
 ([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
-held source on the analytic shelf]]); R. Terras, "A stopping time
+held arXiv:math/0205002v1 preprint on the analytic shelf]]); R. Terras, "A stopping time
 problem on the positive integers", Acta Arith. 30 (1976) 241-252
 ([[../library/terras_1976_stopping_time_problem/terras_1976_stopping_time_problem.pdf|the
 held source on the stochastic-models shelf]]); D. J. Bernstein and
 J. C. Lagarias, "The 3x+1 conjugacy map", Canad. J. Math. 48 (1996)
 1154-1169
 ([[../library/bernstein_lagarias_1996_conjugacy_map/bernstein_lagarias_1996_conjugacy_map.pdf|the
-held source on the analytic shelf]]); S. Eliahou, "The 3x+1 problem:
+held 1996 author preprint on the analytic shelf]]); S. Eliahou, "The 3x+1 problem:
 new lower bounds on nontrivial cycle lengths", Discrete Math. 118
 (1993) 45-56 (no held copy; citation only). The pipeline's status
 lines -- what is queued, what is in formalization -- are the

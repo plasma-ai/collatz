@@ -6,14 +6,15 @@ desc: |
   window-distance functional they determine — truncated at any
   fixed depth. The wall is depth blindness, proved here: for every
   s, explicit window pairs have IDENTICAL depth-s halo packages and
-  opposite cycle truth, so no functional of depth-s halo data
-  decides; the decisive depth is exactly the rigidity threshold,
-  and reaching it re-poses the original problem.
+  opposite truth (one window holds the word's fixed point, the other
+  does not), so no functional of depth-s halo data decides; the
+  decisive depth is exactly the rigidity threshold, and reaching it
+  re-poses the original problem.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T22:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:04:40Z
 ---
 
 # research/wall/adelic/halo_law_l219/doors/halo_depth_exclusion
@@ -58,18 +59,18 @@ twin d = -1: let V be the 11-letter word of the realized cycle
 element 17 (so x_{-1}(V) = 17 exactly). For every s >= 7 the window
 sets {17} and {17 + 2^s} have IDENTICAL depth-s halo packages —
 17 + 2^s == 17 (mod 2^s), so every depth-s residue comparison,
-truncated agreement, and distance value coincides — yet 17 is a
-cycle element and 17 + 2^s is not (its agreement with V^infinity is
-exactly s, finite, by the halo law). Twin d = +1: the 2-letter word
-V = (1, 0) of the cycle element 1 gives the same package identity
-for {1} versus {1 + 2^s}. The blindness is sharp: at depth
-ell* = log2(|Delta(V)| x_max) + O(1) the package does contain the
-answer — that is exactly the rigidity threshold of
+truncated agreement, and distance value coincides — yet 17 is the
+cycle element x_{-1}(V) and 17 + 2^s is not x_{-1}(V) (its agreement
+with V^infinity is exactly s, finite, by the halo law). Twin d = +1:
+the 2-letter word V = (1, 0) of the cycle element 1 gives the same
+package identity for {1} versus {1 + 2^s}. The blindness is sharp:
+at depth ell* = log2(|Delta(V)| x_max) + O(1) the package does
+contain the answer — that is exactly the rigidity threshold of
 [[theory/wall/adelic/L221_deep_agreement_rigidity/_index|L221]] — but
 certifying agreement to that depth for a window integer is the
 original integrality problem, not a shortcut to it. The circularity
 is quantitative at the wedge corner (exponents (K, A) = (q', p'),
-window (2^71 - 1, 2^99.81)): the decision-free floor gives ~99
+window (2^71 - 1, 2^99.80)): the decision-free floor gives ~99
 letters, the rigidity threshold adds ~27 more past one period, and
 the period is A = p' ~ 3.26e20 letters — the two jaws of the pincer
 cover a fraction ~4e-19 of the word; the entire middle of the word
@@ -81,7 +82,8 @@ primes.
 
 - *High-bit pinning by word statistics.* At (A, k) = (24, 15), the
   3600 words sharing one fixed run multiset (one-runs 5, 4, 3, 2, 1;
-  zero-runs 3, 2, 2, 1, 1, in all orders) produce 3600 DISTINCT
+  zero-runs 3, 2, 2, 1, 1, in all orders, each word opening with a
+  one-run) produce 3600 DISTINCT
   residues mod 2^24 whose top-6-bit classes hit all 64 values
   near-uniformly (maximum class load 72 against uniform expectation
   56.25): no run-multiset invariant pins high bits of the halo.

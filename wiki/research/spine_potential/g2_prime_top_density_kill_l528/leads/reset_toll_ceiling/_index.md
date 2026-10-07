@@ -13,7 +13,7 @@ sources: []
 research_state: closed
 review_status: reviewed
 created: 2026-07-29T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:34:14Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling
@@ -217,19 +217,20 @@ none of the live three is re-deriving the ceiling:
    `ΣQ/Σ(d+g) → 4/3`), or from finite-cylinder/height-free reasoning (every
    finite member prefix has honest completions at arbitrarily high
    representatives). This item reopens only on an argument consuming global
-   arithmetic, and the available inputs are now three, not two: the
+   arithmetic, and the available inputs are three, not two: the
    cofactor lane (item 3), Diophantine finiteness (item 4), and
    **word-arithmetic rigidity** (`repetition_length_rigidity` on this ladder
    — elementary, effective, mechanism filed at L11(3)/L35), which already
    excludes the exhibited enemy grammar and every family member whose parity
    word has unbounded early squares, and whose measured density wall
    (bounded-repetition-demand members found only at 1-density ≥ ~1/3, against
-   NT's < 0.29047) empirically pinches the whole equality corner — the pinch
+   NT's < 0.29049) empirically pinches the whole equality corner — the pinch
    conjecture is posed, not proved, on that lead.
 2. **~~A lower bound on the even-bank product `P`~~ — CLOSED: the bank is
-   ledger-decided.** The lower side is now claimed (the reset-toll floor term
-   `u_j ≥ (1/2)·2^{g_j}/A_j` is L379's filed f-bracket — tier 1, carried in
-   L379's own row — in these coordinates, sharper at `g = 1`), and it gains
+   ledger-decided.** The lower side is claimed (the reset-toll floor term
+   `u_j ≥ (1/2)·2^{g_j}/A_j`, elementary from `2^g − 1 ≥ 2^{g−1}`, dominates
+   L379's filed lower f-bracket `u_j ≥ 1/(2x_{r_{j+1}}+1)` — tier 1, carried
+   in L379's own row — with equality at `g = 1`), and it gains
    nothing here for three independent reasons. (i) **Sign:** the bank enters
    this page's ceiling as positive slack — `1 < 2^{ΣQ − S1}·P^3` with
    `ΣQ − S1 ≥ 0` termwise by L577(C) — so a lower bound weakens the toll, and

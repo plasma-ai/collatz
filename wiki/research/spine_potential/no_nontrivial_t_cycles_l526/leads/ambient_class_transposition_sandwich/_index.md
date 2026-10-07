@@ -18,7 +18,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T06:27:32Z
+updated: 2026-10-07T20:32:41Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich
@@ -60,13 +60,13 @@ of 2010).
 Kohl 2017, [[../library/kohl_2017_collatz_groups/remark_1_4|Remark 1.4]],
 identifies CT_2(Z) with Higman's G_{2,1} =
 Thompson's group V, with the relations checked in Remark 3.4. Free
-subgroups require a different source: Bleak and Salazar-Diaz,
+subgroups are cited here to a different source: Bleak and Salazar-Diaz,
 Trans. AMS 365 (2013), prove F_2 embeds in V; since CT_2(Z) is a
 subgroup of CT_{2,3}(Z), the ambient group contains F_2 and is
 non-amenable. Two cautions from the cards: the "different source" is
 not required -- Kohl 2010, Theorem 4.1 / 1.3(2), embeds F_2 in CT(Z)
 with generators of moduli 2 and 4, so citing Bleak-Salazar-Diaz is
-fine but the necessity claim is inaccurate; and "prove F_2 embeds in
+fine but not necessary; and "prove F_2 embeds in
 V" needs a nuance: that paper's
 [[../library/bleak_salazar_diaz_2013_free_products_thompson_v/theorem_1_1|Theorem 1.1]]
 (arXiv version; statement checked, proof not verified, version of

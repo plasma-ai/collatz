@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T13:27:09Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:43:57Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy
@@ -73,9 +73,15 @@ The disjoint verifier retained Lemmas 0--2 with their qualifiers, clauses
 (a)--(g), the `(19,12)` `249,944` and `0/182/74` inventories, lift freedom,
 the `H≥D` boundary, band vacuity, the integer-slice restatement, and the
 null-set fence. It refuted only the post-`(19,12)` principal-sheet forcing
-consequence, by the exact `(65,41)` certificate recorded below. The repair is
-author-side and awaits re-verification; the candidate package verdict on the
-frozen bytes was `refuted-as-stated`.
+consequence, by the exact `(65,41)` certificate recorded below; the candidate
+package verdict on the frozen bytes was `refuted-as-stated`, and its leg is
+`evidence/verify/weld_dichotomy_disjoint.py`. The repair is author-side. A
+further disjoint candidate verdict on the repaired package, as of 2026-07-31,
+was `refutation-failed`: its leg (`evidence/verify/weldmin_frozen_disjoint.py`)
+reproduced the `(65,41)` repair certificate by direct modular arithmetic, and no
+retained clause failed. Both records are tier 0 and promote nothing; the
+refutation-failed record was added here on 2026-10-07 from the verification
+index.
 
 ## Setting
 
@@ -420,7 +426,7 @@ branches of clause (f), one verdict. Three consequences:
 - **The criterion is also lossy where it does apply.** At `(19,12)` the
   coset-minimum criterion fails to force `1706/7153 = 0.238501...` of
   residues, while only `2^{−11} = 0.000488...` of words actually have an
-  all-zero band — a factor of about 489. Even a sharp coset bound would
+  all-zero band — a factor of about 488. Even a sharp coset bound would
   leave most of its potential yield unclaimed; the residual is dominated
   by criterion loss, not by genuine escapers.
 

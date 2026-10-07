@@ -5,8 +5,8 @@ desc: |
   explicit imprimitivity bimodule exchanging a finite-adele
   (sign-blind) crossed product with a crossed product over R -- the
   one known functor moving solenoid-grade data to archimedean-grade
-  data. Open question: does it transport the orbit partition, which
-  by Mori's Lemma 4.2.2 is the reducing-subspace lattice of his
+  data. Open question: does it transport the orbit partition, whose
+  class spans Mori's Lemma 4.2.2 shows are reducing subspaces of his
   concrete representation? P_+ sits outside the C*-diagonal, so
   transport of the pair (rep, P_+) is the entire content.
 tags: []
@@ -17,7 +17,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:42:08Z
 ---
 
 # research/wall/foundations/no_affine_linearization_l66/leads/aadic_duality_orbit_transport
@@ -40,10 +40,11 @@ finite-adele -- hence sign-blind -- side with a crossed product
 over R: the only known functor in this territory that moves
 solenoid-grade data to archimedean-grade data. The open question
 this lead records: does that bimodule transport the ORBIT PARTITION
--- which by Mori's Lemma 4.2.2 (see
+-- whose class spans Mori's Lemma 4.2.2 (see
 [[research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|mori_reducing_subspaces]])
-is exactly the reducing-subspace lattice of his concrete
-representation -- from the blind side to the archimedean side? Lemma
+shows are reducing subspaces of his concrete representation, read
+here as that representation's reducing-subspace lattice -- from the
+blind side to the archimedean side? Lemma
 4.2.2 is transcribed at
 [[../library/mori_2025_collatz_operators/lemma_4_2_2|the card's Lemma 4.2.2 page]]:
 the print gives each orbit-class span as a reducing subspace but does

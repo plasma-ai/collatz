@@ -12,7 +12,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-09-12T04:28:47Z
-updated: 2026-09-13T13:21:26Z
+updated: 2026-10-07T20:29:18Z
 ---
 
 # Symbolic finite-prefix certificates for the retained slices
@@ -533,15 +533,14 @@ L620. The result is a qualified assessment, not a proof of its premises
 or an independent audit of the repaired whole statement.
 
 The [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/EDITORIAL_NOTE|filing provenance preserves the mathematical payload and discloses the communication-instruction departure]].
-The reviewer touched the message channel once, contrary to the assignment's
-communication prohibition; nothing had been received and no message content
-was seen. The departure remains part of the assessment's limits.
+That note discloses a status-only instruction departure that exposed no
+message content; the departure remains part of the assessment's limits.
 L620 remains tier 0 and provisional. Neither this assessment nor any
 conditional ALPHA annotation changes its statement, dependencies or standing,
 and neither contributes to the unconditional residual-zero result above.
 
 
-The [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement/_index|separate frozen repaired-statement examination now has its exact report, keeper and executable package retained]].
+The [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement/_index|separate frozen repaired-statement examination has its exact report, keeper and executable package retained]].
 Its report records refutation-failed on (A)–(D), a refuted universal Scope
 gloss and unverified numerical DP provenance. Filing it changes no findings,
 read set or grade. The [combined result](combined_result.md) keeps this record

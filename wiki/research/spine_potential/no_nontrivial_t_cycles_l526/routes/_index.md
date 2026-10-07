@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-10-07T20:15:08Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes
@@ -36,10 +36,11 @@ language throughout.
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/carry_spectrum_order_gaps/_index|carry_spectrum_order_gaps/]]: Open route: one-sided order-statistic gaps of the carry spectrum at
 the multiples x·Delta — the p-adic depth wall's sole survivor. At
 toys near-target windows are nowhere A-independent, x-blind, or
-rank-determined. The universal-prefix lemma (tier 1; lead evidence,
-no ledger row) resolves the shape layer, leaving the displacement
-layer against a universal ruler as the live content. Posed: a
-one-sided near-target gap bound that never evaluates membership.
+rank-determined. The universal-prefix lemma (lead evidence, no
+ledger row and no tier; refutation-failed under independent review)
+resolves the shape layer, leaving the displacement layer against a
+universal ruler as the live content. Posed: a one-sided near-target
+gap bound that never evaluates membership.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/conductor_discrepancy_orbit/_index|conductor_discrepancy_orbit/]]: Open route: at conductor (p_r, q_r) each defect term factors through
 z_s = q_r*E_s - p_r*s, so a fixed-defect x0-pin depends only on the

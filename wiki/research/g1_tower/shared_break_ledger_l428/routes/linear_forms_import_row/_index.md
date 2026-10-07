@@ -5,13 +5,13 @@ desc: |
   linear-forms import shared by the consecutive-pd exclusion, the
   demanded-valuation route, and the bounded-type hop ceiling.  The
   source statements, constants, degeneracies, and three consumption
-  interfaces are pinned; the row is minted as L591 (tier 0) and
-  awaits an independent source-fidelity audit.
+  interfaces are pinned; the row is minted as L591 (tier 0); an
+  independent fidelity audit is described without a retained record.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T19:00:00Z
-updated: 2026-10-07T19:58:37Z
+updated: 2026-10-07T20:46:27Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row
@@ -24,8 +24,9 @@ Minted as L591 — see wiki/theory/g1_tower/L591_linear_forms_import_row/.
 
 **Standing: minted as L591, proved at tier 0.**  The
 three imported theorems below are consumed as published.  The
-specializations and consumer interfaces are candidate derivations awaiting
-an independent source-fidelity audit.  No novelty assertion is made.
+specializations and consumer interfaces are author-recorded derivations;
+the independent fidelity audit L591's card describes has no retained
+record and confers no tier.  No novelty assertion is made.
 
 Throughout, `log` means the real natural logarithm and `h` is the absolute
 logarithmic Weil height.  Put
@@ -162,8 +163,9 @@ constants”; this draft does **not** transfer the printed constants to
 that later independence-free result.  The print behind the tract's
 quotation, Yu, Acta Arith. 53 (1989), Theorem 1
 ([[../library/yu_1989_linear_forms_padic_logarithms/theorem_1|carded]]),
-agrees with the tract's statement and table; the tract's W is Yu's
-simplified sufficient condition (0.4).
+agrees with the tract's statement and table, except that the tract's
+condition on W is the simplified sufficient condition the print gives
+for Yu's (0.4), with log B_0 kept in both of its cases.
 
 For `p = 2, L = Q, d = e_P = f_P = 1`, (B.2)
 becomes the exact cap
@@ -371,8 +373,13 @@ algebra, exact finite witnesses, and negative controls only.
 
 ## What remains before review
 
-An independent reviewer must compare every quantifier and displayed factor
-against the three frozen PDFs, in particular the carrier's
+L591's card describes an independent quantifier-by-quantifier fidelity
+audit against the three held PDFs (pin of 2026-07-30), which the
+imports, specializations and interfaces survived and which refuted only
+the former degenerate-ledger item-5 consequence, repaired as item 5
+reads above; no report or grade of it is retained, so it confers no
+tier.  Tier 1 needs a filed record of such an audit, covering every
+quantifier and displayed factor, in particular the carrier's
 “positive integers” seam, de Weger's Kummer-degree condition, and the
-squared-log dependence in Bugeaud–Laurent.  Until that audit is filed,
+squared-log dependence in Bugeaud–Laurent.  Until that record is filed,
 L591 stays at tier 0.

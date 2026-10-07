@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:42:08Z
 ---
 
 # research/wall/chains/c2b_theorem_r6_l224/doors/r7_frontier
@@ -33,10 +33,11 @@ because anything breaks.
 
 **Shape of the residual.** The residual is precisely a uniformity
 problem. The confinement theorems (L216) close bar-attaining and
-non-very-high classes at EVERY r, uncapped; r <= 2 has no blocked
-chains at all (L213); so the all-r residual is exactly the very-high
-non-bar classes. At each fixed r those are finitely many (the
-very-high bound caps E at log2 of the executed V_max), and the finite
+non-very-high classes at EVERY r, uncapped, and every r <= 2 class
+(L216's Theorem D2; at r = 1 no blocked chains exist, L213); so the
+all-r residual is exactly the very-high non-bar classes. At each
+fixed r those are finitely many (the very-high bound caps E at log2
+of the executed V_max), and the finite
 procedure of [[theory/wall/chains/L245_direction_b_closure_r5/_index|L245]] and
 [[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]] — exact V-table, strip
 census, floor/spacing/peel closure, exact cascade on any survivor —

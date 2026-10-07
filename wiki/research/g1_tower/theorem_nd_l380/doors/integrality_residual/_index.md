@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:38Z
 ---
 
 # research/g1_tower/theorem_nd_l380/doors/integrality_residual
@@ -30,9 +30,10 @@ threading) and eps-funded (its ledger closes only by spending
 arrival premium), which is why it survives pricing: every mechanism
 bounds its cost, none contradicts its existence.
 
-**What is known against it.** THEOREM ND bounds its rate (deep mass
-> 95/287 of odd steps at every anchor pair); DL+ prices it linearly
-in start value below the D <= 10^100 fence; the exchange-rate form
+**What is known against it.** THEOREM ND bounds its rate (deep
+mass > 95/287 of odd steps at every qualifying anchor pair); DL+
+prices its tight mantissa returns linearly in start value below
+the D <= 10^100 fence (tight-only and fenced); the exchange-rate form
 prices its depth ladder at cumulative density 2^-247 through depth
 96; the exhaustive walks empty every finite box tried (B(64, 22)
 and the census words). What is missing is a mechanism that turns
@@ -48,4 +49,5 @@ by consuming the depth law of
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] beyond the
 fence (the DL+ EIM column shape). (3) A backward-CRT exhaustion of
 the eligible classes at moderate depth — the realization machinery
-of atlas.md sec 4 run as a sieve rather than a witness generator.
+of [[theory/g1_tower/L380_theorem_nd/atlas|L380's atlas]] sec 4
+run as a sieve rather than a witness generator.

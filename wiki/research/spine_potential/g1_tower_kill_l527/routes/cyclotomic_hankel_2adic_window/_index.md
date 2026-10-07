@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T12:32:37Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:31:55Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window
@@ -150,14 +150,16 @@ quantitative part is `|L|₂ ≥ |η|₂ exp(−(C₀+ε)(log H)^{3/2})`; at
 `(c,h) = (30,1)`. That is **weaker than every polynomial bound**,
 whereas the θ\*-half already carried VW's polynomial
 `|L|₂ > Λ·H^{−1−θ−ε}`. The whole-corridor extension is therefore
-**qualitative only**: on `0 < h/c ≤ θ*` there is now irrationality
-and no usable linear-independence measure. Any rate-currency consumer
+**qualitative only**: on `0 < h/c ≤ θ*` there is irrationality and
+no usable linear-independence measure. Any rate-currency consumer
 (the rank-1 `break_ledger_rate` door) reads this as a live demand,
 not as coverage.
 
 The family's H1 boundary is `3c > 2h`, and TIF\*_min holds restricted
 to the whole R1 family (P6/P7 on
-[[research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|the perimeter lead]]).
+[[research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|the perimeter lead]],
+candidate proofs: P6 unconditional, P7 conditional on the Rochev import
+and R1(a)).
 
 ## Frame correction — the corridor is DIV\*, and the target does not consume DIV\*
 
@@ -168,7 +170,7 @@ in the tape form**. The escape corridor is exactly DIV\*
 (`0 < h/c < log₂3 − 1 ⟺ 3^c > 2^{c+h}`), so the corridor is not the
 index set this closure should be stated against. Since (1.13) holds
 on the whole positive `(c,h)` quadrant (see the robustness note
-above: off the corridor `λ = 1`), the correct statement of the
+above: off the corridor `Λ = 1`), the correct statement of the
 closure is:
 
 > **`ν(v) ∉ ℚ`, hence `ν(v) ∉ ℤ_{≥0}`, for EVERY positive
@@ -256,7 +258,7 @@ is P6 on
    coefficient heights (six nearest misses, each failing exactly one
    hypothesis); closing the corridor closes named rays, never the
    whole cell — the residual stands as genuinely new mathematics.
-   The residual is now MEASURED: the instrument family reaches period-1
+   The residual is MEASURED: the instrument family reaches period-1
    (two-point) quasi-affine schedules only, and the H1-relevant
    uncovered low band swallows the corridor as the schedule period
    grows

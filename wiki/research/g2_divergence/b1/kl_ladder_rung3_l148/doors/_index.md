@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:05:21Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g2_divergence/b1/kl_ladder_rung3_l148/doors
@@ -28,12 +28,13 @@ constants collapse -- net certified value plausibly negative by
 k = 6-7.
 
 [[research/g2_divergence/b1/kl_ladder_rung3_l148/doors/untruncated_advance/_index|untruncated_advance/]]: OPEN. Keep the advanced s = 1 term instead of truncating it: the
-k = 3 system's untruncated supremum ~0.611262 equals
-Krasikov-Lagarias's gamma_3 = 0.6112620 to six decimals, and the
-same identity holds at k = 2 and k = 4 -- the conjecture
-"untruncated C-native Perron value = K-L gamma_k" is a concrete
-provable-lemma target. Blocker: the monotone y-induction cannot
-consume advanced arguments; an ineffective-threshold format could.
+k = 3 system's untruncated supremum ~0.611262 agrees with
+Krasikov-Lagarias's printed gamma_3 = 0.6112620 to six decimals, as
+at k = 2, while L149's k = 4 value differs in the sixth decimal --
+the conjecture "untruncated C-native Perron value = K-L gamma_k" is
+a concrete provable-lemma target. Blocker: the monotone y-induction
+cannot consume advanced arguments; an ineffective-threshold format
+could.
 
 ***
 

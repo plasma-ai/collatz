@@ -2,19 +2,19 @@
 name: research/g2_divergence/div/twin_dwell_cap_l413/leads/board_supply_hardening
 desc: |-
   Open lead: five links could clear the warrant riders on
-  the supporting results consumed by the G2' reductions. L368(vi)'s twin
+  the supporting results the G2' reductions name. L368(vi)'s twin
   rigidity wires this claim's settled inventory item, emptying
   (c)'s periodic alternative for j >= 3; the sibling two-log lead
   seconds the j >= 4500 leg riding L328 alone; L494/L495 plus
   L348(c) would discharge L536's two promotion obligations; L348's
   Lemma-T AP covers offer L542's quoted F_B(j+1) cap an in-tree
-  proof; the amazing-matrix carry chain models L566's G1 gap.
+  proof; the amazing-matrix carry chain models L566's (SAT-G1) gap.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:41Z
 ---
 
 # research/g2_divergence/div/twin_dwell_cap_l413/leads/board_supply_hardening
@@ -26,23 +26,29 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.** A dependency observation across the G2'
 reductions: five links, each statable from recorded endpoint pages as
 they stand, together would clear every recorded warrant rider on
-the supporting results the composites consume. Three of the five
-stand as filed leads on their own claims; the chain -- and the two
-links filed nowhere else -- is this entry. Literature is tier-0
+the supporting results the composites name. Three of the five
+stand as filed leads on their own claims; links 1 and 4 are filed
+as no lead (link 1 is recorded on this claim's standing, link 4 on
+L542's and L348's cards), and the chain is this entry. Literature is tier-0
 context throughout; nothing below asserts standing.
 
-**The observation.** The composites consume the following supporting
-results at their recorded standing:
+**The observation.** Both composites are re-scoped conditional
+statements: their superseded statements consumed the supporting
+results below, and the re-scoped ones carry the corresponding
+obligations as named hypotheses, consuming none of L536, L541 or
+L542.
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565, the
-KS-mass closing composite, whose primary charge route consumes
-Lemma ST's g*(j) + 1 per-window dwell charge supplied by L536's
-clause (vi)]];
+conditional KS-mass cashing lemma, takes Lemma ST's g*(j) + 1
+per-window dwell charge as a named hypothesis of its primary charge
+route]], the charge L536's clause (vi) records, and lists L536 among
+its financing legs;
 [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566, the
-CARRY four-gap reduction, whose SAT branch consumes L541's
-saturation ledger and L542's occupancy split and whose named
-residual G1 is the Cesaro-to-positive-density gap]]; and -- by this
-claim's own pricing law -- every sign-blind dwell certificate on
-these reductions consumes
+conditional CARRY branch template, assumes on its bounded-depth branch
+a proved SAT package whose named obligations include (SAT-G1), the
+Cesaro-to-positive-density gap]], the package for which L541's
+saturation ledger and L542's occupancy split are the recorded inputs;
+and -- by this claim's own pricing law -- every sign-blind dwell
+certificate on these reductions consumes
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343's plus-map
 dwell cap, whose clause (d) sign-blindness makes the twin's price
 travel with every fixed-width consumption]] and silently asserts
@@ -89,7 +95,7 @@ sign-blind dwell certificate prices.
 [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536's
 two named promotion obligations -- recompute the n = 1200
 exact-rational Collatz-Wielandt certificates from an independently
-specified cocycle, and prove the asserted "complexity = n+1"
+specified cocycle, and prove the asserted "complexity == n+1"
 factor enumeration its bracket certification carries as a fence]]
 are dischargeable on
 [[theory/models_computation/L494_cf_spectral_family/_index|L494's
@@ -104,10 +110,10 @@ window-uniform left-special uniqueness p_W(m) <= m + 1, integer
 Sturmian complexity at its recorded tier 0]] -- the weld filed as
 [[research/g2_divergence/div/corridor_entrance_band_package_l536/leads/bracket_engine_weld/_index|L536's
 bracket-engine-weld lead, whose one check is that n + 1 counts the
-Sturmian driving skeleton, not confined words]]. L536 finances
-L565's primary charge route.
+Sturmian driving skeleton, not confined words]]. L536's clause (vi)
+records the charge L565's primary charge route takes as a hypothesis.
 
-*Link 4 -- the occupancy cap (in-corpus, filed nowhere else).*
+*Link 4 -- the occupancy cap (in-corpus, filed as no lead).*
 [[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542's
 occupancy cap F_B(j+1) is quoted at recorded standing, not proved in
 this tree]]; summing
@@ -118,10 +124,12 @@ over the (B+1)-bonacci word language would give the cap an
 in-tree, universal proof. The weld to check is the language: the
 depth ceiling t <= B must translate to exactly the no-run-1^{B+1}
 letter constraint the bonacci count enumerates. The cap prices the
-bounded-depth split on L566's SAT branch.
+bounded-depth split that L566's superseded statement placed on its
+SAT branch; L542's clause (d) has no live warrant on the re-scoped
+L566.
 
 *Link 5 -- the carry null (literature).* The named analytic gap in this
-chain is L566's G1 step, Cesaro-to-positive-density.
+chain is L566's (SAT-G1) obligation, Cesaro-to-positive-density.
 [[research/g2_divergence/carry_four_gap_reduction_l566/leads/amazing_matrix_carry_null/_index|L566's
 amazing-matrix lead reads Holte's carry chain as the target
 distributional model for that gap]]: J. M. Holte, "Carries,
@@ -154,21 +162,23 @@ L536's statement fences and clause (vi); L494's and L495's
 certificates at their recorded tiers; L348's clauses (b) and (c)
 at its recorded tier; L542's statement (a)/(b) and its
 author-recorded standing; L541's ledger and gauge; L565's
-financing legs and primary charge route; L566's reduction and
-residual list; and the three filed leads linked above. The
-Gouillon, Laurent-Mignotte-Nesterenko, Holte, and Diaconis-Fulman
-texts are tier-0 literature context, held nowhere, consumed by
-nothing.
+financing legs and primary charge route; L566's re-scoped template
+and its named obligations; and the three filed leads linked above.
+The Gouillon, Laurent-Mignotte-Nesterenko, Holte, and Diaconis-Fulman
+texts are tier-0 literature context, consumed by nothing; Gouillon
+2006 is held on
+[[../library/gouillon_2006_two_logarithms/_index|its library card]],
+the other three nowhere.
 
 **What would upgrade it.** In cost order: wire L368(vi) into
 (c)/(d) -- statement work on this claim, no new mathematics; file
 the Gouillon crossover computation with the L188 strip weld (the
-sibling lead's recorded upgrade); rerun L536's h_2..h_6 brackets
-on the L494/L495 engine with an L348-style completeness proof (the
+sibling lead's recorded upgrade); rerun L536's h_2, h_3, h_4 and h_6
+brackets on the L494/L495 engine with an L348-style completeness proof (the
 bracket-engine lead's weld); sum the Lemma-T AP covers over the
 bonacci language for L542, checking the depth-to-run translation;
 then derive the conditioned carry-chain stationary law against
-L566's quoted Cesaro bound. Each upgrade promotes its link alone;
+L541's quoted Cesaro bound. Each upgrade promotes its link alone;
 the chain needs no joint step.
 
 **Fence.** Navigation and possibility only: literature is tier-0

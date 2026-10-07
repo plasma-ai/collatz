@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T04:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:41Z
 ---
 
 # research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/saturation_occupancy_route
@@ -43,21 +43,26 @@ L542, with two exceptions that stay this door's own at recorded
 standing: the seam identity, which L541 files only as an
 underdetermined display beside its own proved 00-free reading (e),
 and the conditional (f)-shaped inputs of layer (iv):
-(i) the ledger identity, exhaustively machine-verified, with the
-exact discounted conservation law
+(i) the ledger identity, derived from Kummer's digit-sum formula and
+machine-checked for every odd x < 2^20, with the exact discounted
+conservation law
 s_2(x_0) = sum_i 2^{-(i+1)}(t_i + c_i - 1); (ii) a two-gauge
 saturation split — count-level near-saturation is a coboundary of
 the digit sum and separates nothing, while bounded depth forces
 Kummer-gauge Cesaro saturation avg(s - c) <= B - 0.415, with the
-seam identity Om - Y = D + 1 - t coupling the positional deficit
-to the zero count; (iii) positional rigidity — full positional
-saturation is exactly the no-00 (golden-mean) language above the
-depth block, Fibonacci-counted, occupancy exponent
+seam display Om - Y = D + 1 - t, whose symbols no corpus page
+defines (L541(e) proves the reading s_2(3x+1) = s_2(x) - Z(x), D the
+zero count, on the 00-free stratum only); (iii) positional
+rigidity — full positional saturation is exactly the no-00
+(golden-mean) language above the depth block, Fibonacci-counted,
+occupancy exponent
 log2 phi = 0.694 < 1; and (iv) the rate inputs: unconditional
 occupancy caps (any distinct-values orbit with all depths <= B
 occupies block B_j in at most F_B(j+1) points, (B+1)-bonacci
-growth, finite run mass sum 1/x_i < 2^{B+3} - 6 exactly, killing
-uniformly-depth-1 divergence outright), a certified
+growth, finite reciprocal mass sum 1/x_i < 2^{B+3} - 6 with the
+constant exact, killing uniformly-depth-1 divergence outright; quoted
+on L542 with no proof of the occupancy theorem filed in this
+repository), a certified
 self-destruction theorem at the saturated stratum (no odd u has
 u, 3u, 9u, 27u, 81u all 00-free), and conditional inputs in
 exactly the (f) shape — a saturation hypothesis yields a per-run
@@ -81,7 +86,8 @@ positive density — a digit-sum fluctuation bound. G2 (the seam):
 show a divergence hypothesis forces recurrent zero-count collapse
 D_k = O(1) at saturated times — a genuine two-completion pinch
 (digit defect is Archimedean smallness, depth is 2-adic smallness,
-coupled exactly by the seam identity) that no filed claim covers.
+coupled exactly on the 00-free stratum by L541(e)'s reading of the
+seam) that no filed claim covers.
 
 **Kill fences (author-recorded no-gos, outside L541's and L542's
 statements).**

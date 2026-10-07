@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T12:54:01Z
-updated: 2026-10-07T20:15:08Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/wall/wallk/mirror_calculus_package_l563/leads
@@ -25,10 +25,11 @@ names as labels. The uniformity hypothesis is load-bearing: the
 law fails on the displayed mod-32 refinements, though some proper
 2-adic refinements preserve it.
 
-[[research/wall/wallk/mirror_calculus_package_l563/leads/sbc_criterion_reconstruction/_index|sbc_criterion_reconstruction/]]: Open lead: the source's SBC refutation ("round-2 Criterion SBC is
-unsatisfiable on the ledger-compliant family G^k1 F G^k2") cannot
-be filed — every needed definition is unrecorded: the criterion,
-the round index, the ledger, G and F, D, kappa_*. Constant-matching
+[[research/wall/wallk/mirror_calculus_package_l563/leads/sbc_criterion_reconstruction/_index|sbc_criterion_reconstruction/]]: Open lead: the source's SBC refutation ("round-2's Criterion SBC is
+unsatisfiable, killed by exact integer certificates on the
+ledger-compliant family G^k1 F G^k2") cannot be filed — every
+needed definition is unrecorded: the criterion, the round index,
+the ledger, G and F, D, kappa_*. Constant-matching
 reconstruction is the named next step; four candidate values in
 working material are unsourced and must never be filed as
 recovered source data.

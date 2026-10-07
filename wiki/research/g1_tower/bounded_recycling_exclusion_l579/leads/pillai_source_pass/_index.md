@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T17:20:00Z
-updated: 2026-09-15T01:40:56Z
+updated: 2026-10-07T20:36:21Z
 ---
 
 # research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass
@@ -110,9 +110,11 @@ ladder]].**
   Matveev's primary is claims checked on its card, printed page 1219),
   Yu 1987 (Lemma 2.6 with
   `C_1(2,2) = 768523`; the print is
-  [[../library/yu_1989_linear_forms_padic_logarithms/theorem_1|Yu (1989), Theorem 1]];
-  Yu 1989 removes the independence condition "with more or less the same
-  constants"), Schinzel 1967 (Lemma 2.5), Waldschmidt 1980 (Lemma 2.4).
+  [[../library/yu_1989_linear_forms_padic_logarithms/theorem_1|Yu (1989), Theorem 1]],
+  which keeps the Kummer condition; the tract's remark that a separate
+  Yu [1989], cited "to appear", removes that condition "with more or
+  less the same constants" concerns a work not held and is unchecked),
+  Schinzel 1967 (Lemma 2.5), Waldschmidt 1980 (Lemma 2.4).
   Rhin 1987 is already in-corpus as L328 (tier 1) — no import needed.
 
 ## Mapped onto the assembly (facts a consumer needs)

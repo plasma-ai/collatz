@@ -16,7 +16,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-07T13:39:38Z
+updated: 2026-10-07T20:54:50Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market
@@ -143,7 +143,7 @@ bridges cannot discharge the target even if all were proved: the
 \(\mathcal A_2\) route is WORTHLESS-WITH-PROOF for L568's every-rung
 target, the proof being (vi) on those rungs.  The preprint's base-2
 supply cannot help there: every prime with primitive root 2 has
-\((2|p)=-1\), and its base-2 construction runs through
+\((2|p)=-1\), and its base-2 remark (page 8) takes the class
 \(p\equiv5\pmod 8\).  The remaining open route is a different hypothesis
 and not a row of this market: a bounded-index reservoir serving those
 rungs (index-2 primes, \(\operatorname{ord}_p(2)=(p-1)/2\), as at 23 and

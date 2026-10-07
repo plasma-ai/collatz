@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:56Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/digit_forcing
@@ -36,8 +36,9 @@ obstruction. Full-strength reading, pinned at filing: the stated sub-class
 must meet the **sub-critical region** (`limsup −δ < ∞` over the word's
 all-one windows, the deficit `δ` of the bridge lead's THEOREM N1). The
 super-critical region is banked ground, not bar-meeting ground: THEOREM R2
-(the bridge lead) already forces digit support at linear rate on every
-super-critical word and proves the class `H1 ∧ DIV*` meets that region — so
+(the bridge lead) already forces unbounded digit support on every
+super-critical word (at linear rate on its endpoint family `w**`) and proves
+the class `H1 ∧ DIV*` meets that region — so
 a push that lands only super-critical instances re-proves the banked theorem
 and does not clear the bar. Equally, an exact-obstruction verdict clears the
 bar only if it is decidable on a schedule without computing the packet —
@@ -71,10 +72,14 @@ reads the same wound as its link-5 gap.
   (COROLLARY B + the `M = 1` witness): alignment recurrence with all
   packets zero is consistent — but the amortizing witness provably cannot
   be H1, so the obstruction is insufficient input, never a wall. The
-  archimedean lane is closed whole (THEOREM N1 + COROLLARY N1′): height
-  lock, block-height, sparse-zeros irrationality and the lacunary
-  product-formula gap are ONE deficit functional, empty on the sub-critical
-  region. The run coordinate (THEOREM N2): the toll is an explicit affine
+  archimedean lane (THEOREM N1 + COROLLARY N1′): the carry-aware deficit
+  `δ` and its lower form `δ̂ ≤ δ` are two scalars, not one — N1′ refutes the
+  original one-functional ruling as stated, their gap being unbounded with a
+  sign change — and the height-lock and sparse-zeros irrationality lanes
+  close together on `w*` and on every schedule with `δ − δ̂ = O(1)`, a
+  closure with that control hypothesis, not a wall; on the sub-critical
+  region the `δ`-channel's forcing gives only a bounded digit floor. The
+  run coordinate (THEOREM N2): the toll is an explicit affine
   2-adic recursion with index `2^{g_i+d_{i+1}}` and no residual seed
   supply. The super-critical annexation (THEOREM R2): the endpoint family
   `w**` and the wedge are dead ground, H1 meets both sides of the deficit
@@ -215,7 +220,8 @@ reads the same wound as its link-5 gap.
   has length one, so `h` vanishes at every one-run start of `w*`, and
   window-`η` is invariant along a run, so the reduced-height criterion
   collapses to the archimedean deficit at every window of `w*` — where that
-  deficit runs the wrong way (`δ ≍ (4log₂3−5)L_i` at the anchors, THEOREM N1(5),
+  deficit runs the wrong way (`δ ≥ δ̂` with `δ̂/L_i → 4log₂3−5` at the
+  anchors, THEOREM N1(5),
   and linearly in position at every window, the word's ones-density tending
   to one). Any revival of the pullback route must first exhibit a
   sub-critical `H1 ∧ DIV*` schedule carrying cofinal all-one windows of

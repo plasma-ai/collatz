@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T05:55:00Z
-updated: 2026-10-07T19:43:04Z
+updated: 2026-10-07T20:36:50Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tape_bit_dictionary
@@ -33,9 +33,9 @@ counts pinned.
 within the author's own chain — not tier 1). Prior-art verdict of
 record: the ν series is verbatim in Bernstein 1994,
 Bernstein–Lagarias 1996, and Rozier 2019 — no novelty is claimed for
-any component; the content new to this corpus is exactly the DIV*/H1
-positional cut and the access-zero composition. See the
-classical-contact note below.**
+any component; per L601's prior-art pass, the content new to this corpus
+is exactly the DIV*/H1 positional cut and the access-zero composition.
+See the classical-contact note below.**
 
 ## Vocabulary and statement
 
@@ -120,13 +120,15 @@ infinite run of zero blocks, equivalently eventual agreement in (D).
 
 (D) is the standard bit-by-bit parity-vector solution in `Z_2` —
 **published in substance** (Terras/Everett lineage; Lagarias's 2-adic
-conjugacy; cited at statement level on the tape_infinitude_form lead).
+conjugacy; cited at statement level on
+[[theory/g1_tower/L601_tape_infinitude_form/_index|L601]], the row the
+tape_infinitude_form lead was minted as).
 The XOR form and the anchor-block closed form are corpus assembly on top
 of that classical fact. **No novelty is claimed for any component**; the
 prior-art pass is discharged with attribution — the ν series appears
 verbatim in Bernstein 1994, Bernstein–Lagarias 1996, and Rozier 2019;
-what is new to this corpus here is the DIV*/H1 positional cut and the
-access-zero composition, and nothing else.
+what L601's pass records as new to this corpus is the DIV*/H1 positional
+cut and the access-zero composition, and nothing else.
 
 ## The tape-exhaustion statement
 
@@ -220,12 +222,14 @@ a 100,000-seed census with 1,681,165 complete anchor blocks) was
 byte-reproduced independently, and the checker itself was re-run one
 word-length deeper (all 16,383 words of length `≤ 13`, a strict
 superset) with an identical PASS and identical length-independent
-counters.
+counters. The growth-rail record's figures — the (G1) check and mutation
+counts, the ones-density record and the eight coupling witnesses — are
+author-recorded; no checker beside this page re-runs them.
 
 ## What this does NOT establish
 
 Nothing about any divergent orbit and nothing about L527's truth. The
 dictionary is bookkeeping made exact; its value is that the door's
-access currency is now a theorem-grade object (η is a function of word
+access currency is a theorem-grade object (η is a function of word
 and read prefix), that tape exhaustion is a one-line consequence, and
 that the growth rail G is exactly separated from DIV\*.

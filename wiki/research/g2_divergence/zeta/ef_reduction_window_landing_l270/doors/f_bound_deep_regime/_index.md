@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:44:31Z
 ---
 
 # research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors/f_bound_deep_regime
@@ -68,7 +68,7 @@ Within the 202-term certified ladder,
 floors F(m), each exactly attained by convergent-difference
 witnesses, price the per-k margins sharper]] -- for above-side
 margins (2^A > 3^k) only, per that claim's stated scope; the
-mirrored side of the cells is its unwritten
+mirrored side of the cells is its dormant
 [[research/g0_cycles/ostrowski_anchor_dichotomy_l188/doors/below_side_margins/_index|below_side_margins]]
 door. The one-directional shape this door demands has a working
 precedent:

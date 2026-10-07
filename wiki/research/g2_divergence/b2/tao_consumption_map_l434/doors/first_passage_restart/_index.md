@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:18Z
 ---
 
 # research/g2_divergence/b2/tao_consumption_map_l434/doors/first_passage_restart
@@ -38,16 +38,18 @@ plus Ax2 drift with the C1-slop absorbed above a floor
 B >= B_0(C1).
 
 **Why it is the whole distance.** With [GAP-FP] proved and
-[IMPORT-CS] pinned (see the character_sum_import door), the epoch
-iteration of Tao's argument would run at class level and TaoCC would
-follow from Ax1-Ax5; the claim page proves every other row of the
-map. Conversely, nothing on the claim page attempts this
+[IMPORT-CS] adopted for the class variables (see the
+character_sum_import door), the epoch iteration of Tao's argument
+would run at class level and TaoCC would follow from Ax1-Ax5; the
+claim page proves every other row of the map. Conversely, nothing on the claim page attempts this
 implication: the fallback deliverable -- the map plus the compliance
 verdicts -- is complete without it.
 
 **Order of attack.** Any future attempt on this door should FIRST
-re-pin [IMPORT-CS]'s quantifiers from arXiv 1909.03562: the
-first-passage analysis consumes the character-sum decay at specific
-frequency scales, and an attack that discovers mid-proof that the
-import's quantifiers do not cover those scales has wasted its
-effort.
+check [IMPORT-CS]'s quantifiers against the scales it needs: the
+source quantifiers are pinned at Proposition 1.17 of the held
+arXiv:1909.03562v7 (see the character_sum_import door), while their
+adoption for the class variables stays open. The first-passage
+analysis consumes the character-sum decay at specific frequency
+scales, and an attack that discovers mid-proof that the import's
+quantifiers do not cover those scales has wasted its effort.

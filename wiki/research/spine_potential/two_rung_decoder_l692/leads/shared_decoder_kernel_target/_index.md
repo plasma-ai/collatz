@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-08-05T22:32:18Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:04:28Z
 ---
 
 # research/spine_potential/two_rung_decoder_l692/leads/shared_decoder_kernel_target
@@ -64,7 +64,11 @@ that attacks the decoder exhaustively at height 17.
 
 The exchange is exactly this wide and no wider: the K_cmd lead's
 coset-minimum clause and the rigidity stack's fiber law otherwise exchange
-nothing, and no math page outside L690–L692 reads `KeyholeRigidityCore`.
+nothing, and as of 2026-08-05 no math page outside L690–L692 read
+`KeyholeRigidityCore` (the
+[[research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/_index|keyhole_iff_program]]
+route has since named it as the vocabulary its `NatKR` lock and this
+decoder core extend, as targets, not as warrant).
 
 ## What one kernel artifact serves — and what it does not
 
@@ -103,8 +107,9 @@ its iff over `Z_2`, Lemma D over `Z/2^A`. The two are equivalent because
 delta sits **outside** this card's owed pairing audit: the audit is
 card-to-lead, and the
 [[theory/spine_potential/L692_two_rung_decoder/derivation/_index|shell-rendering lead]]'s
-two-rung decoder theorem is stated over `Z_2`, verbatim identical to this
-card's statement — there is no `Z_2 <-> Z/2^A` delta inside the audited
+two-rung decoder theorem is stated over `Z_2`, the same iff as this card's
+statement (the card adds the partition and decoding corollaries) — there
+is no `Z_2 <-> Z/2^A` delta inside the audited
 pairing. The reduction is the bridge an auditor must certify only if they
 bring Lemma D in as auxiliary triangulation.
 

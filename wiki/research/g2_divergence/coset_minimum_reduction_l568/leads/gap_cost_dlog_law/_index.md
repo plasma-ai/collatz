@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T22:15:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:52:21Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/gap_cost_dlog_law
@@ -42,9 +42,10 @@ and 256 bits, and the exact coefficient-2 falsification witness.
   `rep_{2^g}(3^(−d))`, the least positive representative: deep tame gaps
   ARE small-representative events at 2-power conductors.
 
-This is the mirror of the coset-minimum reduction's 3-power conductors —
-the same "small representative at a prescribed conductor" species, read
-on the 2-adic side, complementary to
+This is the mirror of the coset-minimum reduction's least representatives
+of `<2>`-cosets at S-unit conductors `|2^A − 3^K|` — the same "small
+representative at a prescribed conductor" species, read on the 2-adic
+side, complementary to
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|dlog_avoidance_count]]'s
 relocation of the minimum to dlog position. The sign datum enters at the
 `−1` of `2^g − 1` in the hop congruence; the ghost carries no mantissa
@@ -59,8 +60,8 @@ equivalently the 74-bit integer `m = 9950006745799417075771` satisfies
 once the horizon is honest. No polylogarithmic zero-run or
 event-frequency law may be cited from this substrate; such a claim needs
 a theorem-level specialization of p-adic linear-forms bounds (the
-library's two-log and n-log rows), which this probe deliberately did not
-import.
+library's two-log and n-log rows), which the census probe deliberately did
+not import; the two-log fit below imports one and finds it offset-linear.
 
 **The published two-log fit (executed; Tier-0 statement work).**  For an
 internal zero run in bits `j,...,j+r-1`, bracketed by one bits, let `m` be
@@ -68,8 +69,10 @@ the low-`j`-bit prefix.  Then exactly
 
     2^(j-1) <= m < 2^j,       v_2(3^d m - 1) = j+r.
 
-For `m` not a power of 3, Bugeaud-Laurent Theorem 3 at
-`(p,D,f,g)=(2,1,1,1)` and
+For `m` not a power of 3 (so `3` and `1/m` are multiplicatively
+independent),
+[[../library/bugeaud_laurent_1996_padic_distance_powers/theorem_3|Bugeaud-Laurent (1996) Theorem 3]]
+at `(p,D,f,g)=(2,1,1,1)` and
 `(alpha_1,alpha_2,b_1,b_2,A_1,A_2)=(3,1/m,d,1,3,m)` gives
 
     j+r <= 48/(log 2)^4 *
@@ -87,7 +90,7 @@ NOT deliver the desired offset-uniform polylog law: the bracketing bit forces
 The missing bridge is a new theorem controlling or eliminating the moving
 prefix height, not merely another invocation of a two-log bound.
 
-**What would sharpen it now.** A PREFIX-HEIGHT theorem at this exact
+**What would sharpen it.** A PREFIX-HEIGHT theorem at this exact
 Collatz-selected residue, or a census of the rigidity clause on
 divergence-conditioned schedules, where the pinned `d`-class meets the
 financing demands the break-ledger prices.

@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:45Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/board_composition_path
@@ -55,12 +55,13 @@ re-implementation by a separate verifier). Its hypothesis normal form
 IS this spine's dependency list: the composite stands exactly on the
 re-scoped warranted clause sets of L565/L566/L567/L568 (as repaired on
 their pages) plus the DIV band it cites (L325 and L330 tier 1, L343 tier 0;
-L343 read tier 1 as of 2026-09-18); nothing in it leans on a
+as of 2026-09-17 L343 read tier 1); nothing in it leans on a
 refuted-as-stated clause.
 
 An end-to-end map on the G2' kill (a proof sketch in the sense of
 `docs/anatomy.md`); the map asserts navigation, never standing, and its
-composed warrant covers the contiguous held prefix only (entries 1–3: minimum tier 0, scope-qualified).
+composed warrant covers the contiguous held prefix only (entries 1–6:
+minimum tier 0, scope-qualified; entry 4 is route-level).
 
 Two facts frame the chain. First, the DIV and CARRY objects sit at different
 scopes, and the difference is the whole of this map's relation to its target.
@@ -83,9 +84,10 @@ entry 1.
 ## The chain
 
 1. **HELD — L315 (tier 2, `Collatz.L315.claim`) with the open shells
-   L526/L527/L528/L529.** The spine frame: the pd machinery (D3 attained, pd
-   times recurrent beyond every index) is kernel-proved on L527's statement
-   module, the horn partition is `Collatz.L527.h1_iff_not_h2`, and anything
+   L526/L527/L528/L529.** The spine frame: the pd machinery is
+   kernel-proved on L527 (D3 attained, in its statement module; pd times
+   recurrent beyond every index, in its auxiliary proof file), the horn
+   partition is `Collatz.L527.h1_iff_not_h2`, and anything
    emptying the divergent set kills L528 vacuously — the license under which
    the board's overshoot still reaches this target.
 2. **HELD — L325 (tier 1), the DIV-close equivalence package.** Scope:
@@ -126,7 +128,7 @@ entry 1.
    `R_p = x_p/(x_0 P_p)`, so FLOOR's finite `P_∞` plus `x_p → ∞` gives
    `R_p → ∞` — never cofinally tame in L393's own definition, on tier-0
    ground, with no second clock anywhere.
-5. **HELD — L343 (tier 0; as of 2026-09-18 it read tier 1) + L330 (tier 1)
+5. **HELD — L343 (tier 0; as of 2026-09-17 it read tier 1) + L330 (tier 1)
    + L341 (tier 0), the DIV artillery.** Dwell caps on distinct-values
    orbits, the run-mass identity, the single-residual reduction (FLOOR from
    Σ_j j·R_j·2^{-j} < ∞); L341's census core proved, analytic clauses at

@@ -12,7 +12,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-29T17:54:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:44:58Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/record_drop_is_free
@@ -51,11 +51,11 @@ the rank-1 door's price display
 **Elementary (the walling brick — it names no anchor arithmetic at
 all).** `δ_r ≤ log2(x_{p_r} + 1)` (the LOCK primitive,
 `2^{δ_r} | x_{p_r} + 1`) and the archimedean growth cap
-`log2 x_p ≤ log2 x_0 + p·log2(3/2)` (every odd step multiplies by
-`< 3/2`, every even step by `1/2`) give
+`log2(x_p + 1) ≤ log2(x_0 + 1) + p·log2(3/2)` (every odd step multiplies
+`x + 1` by exactly `3/2`, every even step by at most `1`) give
 
 ```
-S_r = 3δ_r − 2p_r ≤ 3·log2 x_0 + (3·log2(3/2) − 2)·p_r + O(1),
+S_r = 3δ_r − 2p_r ≤ 3·log2(x_0 + 1) + (3·log2(3/2) − 2)·p_r,
 ```
 
 and `3·log2(3/2) − 2 = 3·log2 3 − 5 = −c`. Same constant, two lines, no
@@ -76,7 +76,7 @@ has lower pd-density `≥ 1/2` (and then `M_n ≥ (c_6/6)·δ_n → ∞` on that
 substream), or infinitely many prefix lengths `N` have `> N/2` low-bank
 indices and then `S_0 − S_N ≥ (c_6/16)·N·h(⌊N/4⌋)` with
 `h(t) = min_{j ≥ t} ℓ_j → ∞`. The split is exhaustive by the definition
-of `liminf`; the low-bank payment needs `ℓ_n ≥ 12/c_6 ≈ 1051`, so it is a
+of `liminf`; the low-bank payment needs `ℓ_n ≥ 12/c_6 ≈ 1081`, so it is a
 genuinely late-anchor statement. Given the wall above, the DROP horn is
 not a contradiction, so this split is a bookkeeping tool, never a
 dichotomy that can be closed by killing one side.

@@ -3,8 +3,8 @@ name: research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimensio
 desc: |
   The enemy class is positive-DIMENSIONAL, pinned on both sides. Proved
   (own chain): a Cantor family inside DIV* cap H1 with
-  dim_H = lambda/(2 log2 3) = 0.1845 exactly; the 2-adic seed set L601
-  reduces L527 to inherits it by isometry; H1 forces upper
+  dim_H = lambda/(2 log2 3) = 0.1845 exactly; the 2-adic seed set of
+  L601's equivalence (TIF*) inherits it by isometry; H1 forces upper
   ones-density >= 2/5, sharp, with no liminf floor. Candidate: the
   DIV* density law with dimension ceiling H(log3 2) < 1; THEOREM D's
   wider alphabets. Positional only — an obstruction, not a step;
@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-31T10:45:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T20:55:23Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension
@@ -128,7 +128,8 @@ distribution gives from below. Hence `dim_H F = λ/(2 log₂3)` exactly. ∎
 > ```
 
 The set on the left is the exact set of 2-adic seeds whose orbit is
-positionally divergent and satisfies `H1` — the set L601 reduces L527 to.
+positionally divergent and satisfies `H1` — the seed set of L601's
+equivalence L527 ⟺ TIF\* (an equivalence, never a reduction).
 
 > **Design-law row.** No positional instrument whose firing condition is a
 > smallness statement in `(p_w, R_w, H*_w)` **or in Hausdorff dimension** can
@@ -376,9 +377,10 @@ committed outputs carry no evidentiary weight.
   increasing, re-anchor ratios `< 3/2` and approaching it monotonically,
   peaks strictly decreasing to `2/5` (final gap below `10⁻⁶` as an exact
   `Fraction`), troughs strictly decreasing below `10⁻⁹`; literal raw-scan
-  corroboration through anchor 4 (the suffix-max pd audit on the literal
-  16k-letter prefix equals `{0, 10, 119}` = the anchor starts, and the
-  literal prefix densities at anchor ends equal the exact peak fractions).
+  corroboration over blocks 1–3 with anchor 4 as horizon (the suffix-max pd
+  audit on the literal 16k-letter prefix equals `{0, 10, 119}` = the anchor
+  starts of blocks 1–3, and the literal prefix densities at those anchor ends
+  equal the exact peak fractions).
   Run: `python3 evidence/desert_check.py <outdir> 12`. Prints
   `CHECKS=10 FAILURES=0`.
 
@@ -427,13 +429,17 @@ Taken as filed, tier 0 as labeled, rungs per clause as the status
 block states them. Three clauses are working capital for this front:
 COROLLARY C (`ν` is a bijective isometry `{0,1}^ℕ → ℤ₂`) is the exact
 transfer law between word structure and 2-adic seed structure — the
-tape currency's metric backbone; THEOREM E (the re-anchor law: every
-H1 word re-anchors within `3/2` of its current depth, upper
-ones-density `≥ 2/5`, both constants optimal) is the positive
+tape currency's metric backbone; THEOREM E (the re-anchor law: past an
+index, every zero of an H1 word sees a `1`-run of length `L` beginning
+within `(3/2)L` ahead of it, upper ones-density `≥ 2/5`, both constants
+optimal) is the positive
 structural H1 law the terminal-form design law names as the one
 forward exception, Proved on this lead's own chain from the L527 row's
 definitions alone; and the desert word's no-liminf-floor dichotomy is
-the mandatory caveat every re-anchor citation carries. The dimension
+the mandatory caveat every re-anchor citation carries. (On 2026-10-07
+this note's gloss of THEOREM E, formerly "re-anchors within `3/2` of its
+current depth", was corrected to the theorem's own form: the bound is
+`3/2` of the next run's length.) The dimension
 and density rows are obstruction facts (what an instrument cannot
 read), taken as such — the DIMENSION channel closes exactly where
 L66(5d)'s MEASURE channel does. Consistency note from this front's own

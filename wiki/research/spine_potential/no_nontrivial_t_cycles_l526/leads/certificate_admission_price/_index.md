@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T05:38:35Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:48Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/certificate_admission_price
@@ -139,7 +139,8 @@ Consumed jointly, never Archimedean-only: every verdict above is a
 window compared against a congruence support, never a window size alone
 (L5). Nothing here forces a miss at either sign — the content is that a
 miss is *not* forced — and the 3x−1 twin stays inhabited at pin 17 at all
-eleven divisors of D_5 above 203,490, recorded beside every row (L118).
+eleven divisors of D_5 above 203,490, checked by the engine's twin
+control (L118).
 Every statement is stamped with its cell; no all-j claim is made and no
 well-founded W is asserted (L167). No S-unit finiteness on a moving
 quotient is invoked. No equidistribution: the identity is exact counting

@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T01:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:41:54Z
 ---
 
 # research/g2_divergence/div/run_count_law_kernel_l348/doors/cross_block_complexity
@@ -49,4 +49,8 @@ grows rather than shrinks after the earlier record's hover-channel
 closure, since corridor complexity feeds the spray residual carried
 by the program doors on
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]
-(the reciprocal-sum floor program this lane serves).
+(the reciprocal-sum floor program this lane serves). L325's card records
+the floor itself as supplied by
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0), so
+the spray residual, and this door with it, is an alternative route to
+the floor rather than a requirement for it.

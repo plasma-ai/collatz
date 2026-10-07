@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T19:29:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:04:48Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/tube_cap_refinement
@@ -33,7 +33,9 @@ tube_certificate.py rides as the reproduction path. Exit 0 = green.
 
 **Lead, tier 0 (author-recorded).** An additive extension beside
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch]]:
-that route card is under independent audit and nothing here modifies it.
+that route card carries a completed independent audit of its chain (I),
+whose refutation-as-stated report refuted the `c`-uniform ramp count and
+left a repaired per-word form; nothing here modifies it.
 Rungs, per clause: the covering/code-transfer argument is a **candidate
 proof awaiting adversarial audit**; the two certificates are **exact
 computation** at exactly their stated lengths; the corner reading is
@@ -69,9 +71,11 @@ first certificate and 16 for the second):
 translated interval of width 2 plus a monotone logarithmic term of width
 `c·log₂(1 + n/(s+2))`; all starts with `s + 2 > n/(2^{0.005/c} − 1)`
 therefore produce oscillation `< 2.005`, and the excluded early starts
-are `O_c(n)`, contributing at most one factor each. Hence the anchor
-factor complexity satisfies `p_d(n) ≤ A_n(2.005) + O_c(n)`. The parity
-word is the non-erasing code `1 → 10`, `2 → 110`; the band forces the
+(`s < J` or `s + 2 ≤ n/(2^{0.005/c} − 1)`) number at most
+`J + n/(2^{0.005/c} − 1)`, contributing at most one factor each. Hence
+the anchor factor complexity satisfies `p_d(n) ≤ A_n(2.005) + O_{c,J}(n)`,
+per word (onset-dependent, like the route card's repaired ramp count). The
+parity word is the non-erasing code `1 → 10`, `2 → 110`; the band forces the
 depth-two density of every window to `γ·ℓ + O_c(log ℓ)`, so a parity
 factor of length `N` is determined by a constant-size boundary choice and
 an anchor factor of length `ℓ = N/(2+γ) + O_c(log N)`, with polynomially
@@ -87,10 +91,11 @@ throughout
 
     1 < c <= 27095/7861 = 3.4467624... ,
 
-CONDITIONAL on the route's other candidate links (the card's chain (I)
-audit gap). The advertised sharper decimals (a limiting cap near `0.2829`
-and corner near `3.535`) are computational evidence only and are NOT
-certified by anything on this page.
+CONDITIONAL on the route's other candidate links (the card's chain (I),
+consumed at candidate rung with its refutation-as-stated flag). The
+advertised sharper decimals (a limiting cap near `0.2829` and corner near
+`3.535`) are computational evidence only and are NOT certified by anything
+on this page.
 
 ## Scope and fences
 
@@ -99,8 +104,10 @@ certified by anything on this page.
   cylinder bijection exclude the L34 ghost. Cycles are not divergent
   (twin answer). The `+1` enters through the anchor telescope supplying
   the band and the polynomial height law.
-- **No cap-law wall**: the cap law on
+- **No cap-law wall**: the cap law of
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision/_index|height_complexity_collision]]
+  (folded into the demand-law flank of
+  [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]])
   assumes an exponential height lower bound (`Φ(n) ≥ 2^{γ'n}`), whereas
   the band envelope here is polynomial. Even under its own hypotheses the
   corrected law gives only eventual finite localization, not a categorical
@@ -121,9 +128,9 @@ certified by anything on this page.
 A fresh-context adversarial audit of the covering/code-transfer argument
 as one statement, at its three quantifier seams: (i) the translated
 width-2 interval (oscillation language, not an absolute box); (ii) the
-`O_c(n)` early-start count (linear, counted individually); (iii) the
-anchor-length code law (`ℓ = N/(2+γ) + O_c(log N)`, boundary fragments
-bounded). Then either certify the limiting rate or refute it — the
+`O_{c,J}(n)` early-start count (linear per word, counted individually);
+(iii) the anchor-length code law (`ℓ = N/(2+γ) + O_c(log N)`, boundary
+fragments bounded). Then either certify the limiting rate or refute it — the
 mechanism is not idea-dead if the sharper decimals fail. Landing buys:
 the pinch's band widens toward the face corner (`c_*` moves to
 `27095/7861`) and every face demand on the successor face of

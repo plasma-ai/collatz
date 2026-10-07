@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-10-07T20:15:08Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads
@@ -76,8 +76,8 @@ family. Claim-sized: one estimate, three consumers.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/division_automaton_quiet_window/_index|division_automaton_quiet_window/]]: Open lead: the borrow machine B_D -- odd b emits 1 and
 maps to (b+D)/2, even b emits 0 and maps to b/2 -- IS the claim's
-digit recurrence, IS the q = 1, s = +D member of the sign
-separator's own map family, and the windowed coset-minimum bound
+digit recurrence, IS the sign separator's map formula extended
+to q = 1, s = +D, and the windowed coset-minimum bound
 is equivalent to a quiet-window visitation statement for it; mod
 D the carry vanishes, so the object is a section statement, not a
 quotient statement. Tier-0 lead material; identifications
@@ -162,7 +162,7 @@ threads are keyhole-admissible, 92 have zero reads at the three
 designated states, 83 at EVERY visit of their actual orbits, with
 terminating read-free witnesses — so a positive supply theorem
 cannot be finite-local: L582 (tier 0) realizes every finite
-parity word by a convergent orbit, hence no finite parity/residue
+nonzero parity word by a convergent orbit, hence no finite parity/residue
 proxy implies divergent residual membership.  Tier 0.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure/]]: Open lead: the L326-compatible countermodel family for the
@@ -181,7 +181,7 @@ reopen conditions recorded so the ground is not re-walked.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/near_critical_read_supply/_index|near_critical_read_supply/]]: At near-critical rungs — (2^{v+1} - 1)|2^A - 3^K| < 2^A — the local
 supply law fails: a universal boundary ray reads nowhere, so a supply
-law needs an orbit-global gate, now sieved: R1-R3 are jointly
+law needs an orbit-global gate, sieved here: R1-R3 are jointly
 satisfiable yet carry zero R4 mass; every natural globalization
 collapses onto divergence; the surviving obligation R4-U is
 capped — lowest-endpoint read density below 2^-13, so
@@ -282,9 +282,9 @@ at the gate.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/selection_independent_floors/_index|selection_independent_floors/]]: Two selection-independent floors beside the budget-reach lemma of
 anchor_transport_inventory: the per-slab supply cap (at most
-2|Lambda| offsets per lift-bit slab carry any anchor, for every
-selection functional; exactly 28/1705 per slab at (19,12)) and
-the covering cardinality/height floors (>= P/W anchors;
+2|Lambda| offsets per lift-bit slab s >= 2 carry any anchor, for
+every selection functional; exactly 28/1705 per slab 9..60 at
+(19,12)) and the covering cardinality/height floors (>= P/W anchors;
 bounded-exponent families exponentially tall).  They close
 bounded and scale-matched selection; the surviving shape is
 full-density described selection.  Lead language throughout.
@@ -373,8 +373,8 @@ material.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/window_zone_localization/_index|window_zone_localization/]]: Open lead: the board's pinned danger witnesses all sit
 period-deep, far from the anchored windows -- the center gate
-splits into an anchor-local zone controlled unconditionally by
-size forcing and transport, and a generic-offset zone where the
+splits into an anchor-local window controlled unconditionally by
+size forcing, and a generic-offset zone where the
 missing repulsion actually lives. In the corrected dlog coordinate
 the principal witness is anchor-local and that prediction fails.
 Tier-0 lead material.

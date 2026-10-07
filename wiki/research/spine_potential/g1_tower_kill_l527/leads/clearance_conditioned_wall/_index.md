@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: reviewed
 created: 2026-07-30T19:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:30:51Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall
@@ -42,11 +42,18 @@ remains tier 0.
 
 **Status: open; tier 0 throughout — author-recorded. Rung:
 candidate proof.** Nothing on this page asserts a tier the tree cannot
-warrant. [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]],
+warrant. [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]
+(tier 1) and
 [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]],
 [[theory/g1_tower/L600_post_tape_universality/_index|L600]] and
-[[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] are consumed at tier 0,
-read live; every statement depending on them carries that conditionality.
+[[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (tier 0) are
+consumed at their ledger standing, read live; every statement depending on
+the tier-0 rows carries that conditionality. (Corrected 2026-10-07: this
+paragraph formerly read all four rows as tier 0.) The non-author
+[[research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/verification_record|verification record]]
+returned refuted-as-stated on the dependency leg alone, for this
+consumption of the tier-0 L600 and L601 rows; the theorem, both lemmas, the
+block-support limitation and the BANK note survived its attacks.
 
 ## Why this is worth the record
 
@@ -192,7 +199,7 @@ repair is theorem-fed at every threshold by
 2. **The cofinality is block-supported only** (the corollary's own clause).
    Any filing that drops that clause overstates the result.
 3. **The surviving non-finitary input is ONE tail, not two.** By L601's
-   card note "H1 implies DIV\* on positive integers" (cited, not
+   natural-realizer card note "H1 IMPLIES DIV\*" (tier 0; cited, not
    re-proved), the DIV-gauge tail is implied by H1's; a candidate gains
    nothing from a separate divergence premise. The finite DIV slice above
    strengthens the *antecedent* — making the wall harder to satisfy and

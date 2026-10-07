@@ -15,7 +15,7 @@ research_state: ready
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-31T02:20:00Z
-updated: 2026-10-02T21:07:05Z
+updated: 2026-10-07T20:30:38Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion
@@ -1001,7 +1001,7 @@ and the pattern-free layer `K = 33` and impossible at the eight others.
 The three evidence programs reran green with their printed outputs
 reproduced verbatim, but every check is a bare `assert` and
 `extension_main.py` exits 0 unconditionally, so a run under `python -O`
-certifies nothing; the Evidence section and the evidence index now say
+certifies nothing; the Evidence section and the evidence index say
 so, and the lasting repair, each check an explicit test exiting nonzero
 through the shared checker and `extension_main.py` exiting with the
 checker's status, is owed program maintenance not executed by this

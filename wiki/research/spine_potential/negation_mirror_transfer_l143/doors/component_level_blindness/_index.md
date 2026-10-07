@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T13:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:52:47Z
 ---
 
 # research/spine_potential/negation_mirror_transfer_l143/doors/component_level_blindness
@@ -36,13 +36,13 @@ statement is certificate-side blindness here, component-wise
 blindness there. (BETA) Non-descent conclusions: for cycles-only,
 divergence-only, or rigidity-side statements the mirrored conclusion
 has no realized falsifier on 3n-1 -- the transfer never fires, and
-this page says nothing.
+the claim page says nothing.
 
 **What opening it would take.** A component calculus: a notion of
 certificate component over the ingredient dialect stable under mu,
 plus an annihilation argument (coboundary-style rather than
 falsifier-style) showing which components can never encode the sign
-of b. The falsifier method of this page cannot supply it -- there is
+of b. The claim page's falsifier method cannot supply it -- there is
 no false conclusion to transfer when only a component is in play --
 so an opener needs genuinely different machinery, and should expect
 the hull-automorphism observation (s extends to every abelian hull)

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:05:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T20:31:55Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning
@@ -37,9 +37,10 @@ deliver.
 are deterministically chained: the entry of run n+1 is a function of
 the entry of run n. A two-run joint pin is already priced -- it is
 the return-gap pin 2^{E+1} > 3^g at gap g = dwell + inter-block steps
-(the return-gap pin is an unminted waypoint of the source lane's
-launch/exit census, stated and consumed where needed in this family's
-pages), giving entry_n determined mod 2^E with E >= floor(g log2 3).
+(filed as the PIN clause
+[[theory/g2_divergence/div/L341_spray_window_census/_index|L341]](i),
+tier 0, with the word rigidity of L341(ii)), giving entry_n determined
+mod 2^E with E >= floor(g log2 3).
 The OPEN question, never computed: does the joint class count of
 consecutive entry pairs (e_n, e_{n+1}) grow strictly SLOWER than the
 product of the single-entry counts -- a per-chain-step contraction? If
@@ -72,8 +73,8 @@ chain-suffix visit cap
 standing transfers to them. Two companion observations named below have
 no card here and stand author-recorded only. The live L537 wedge kill
 caps lifetime corridor down-window counts at
-2^{0.94996 j + O(log j)} <= 2^j/j^4, reducing the spray residual to the
-far band alone; the live L538 far-band cap has shape ~2^{0.9502 j}
+2^{0.94996 j + O(log j)} <= 2^j/j^4 for every j >= 2311, reducing the
+spray residual to the far band alone; the live L538 far-band cap has shape ~2^{0.9502 j}
 (an author-recorded companion observation, uncarded here, has the supply
 deficit exponential rather than polynomial -- the cap is near-sharp); live
 L539 is the chain-suffix
@@ -81,7 +82,7 @@ visit-cap that RAN this door's probe with the smallest import cone in the progra
 run-mass identity of L330 plus a single corollary of the sibling
 claim
 [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]],
-now filed), closing the short-gap
+its clause (vi)), closing the short-gap
 spray channel at 2^{0.9501 j + o(j)} while proving the O(j)-strength
 cross-run counting transplant impossible (any contraction won here
 is necessarily weaker than the in-run law); and an author-recorded
@@ -98,7 +99,7 @@ below, which none of the recorded rows answers.
 **Starting material.** Lemma T (Terras pinning, restated as the forced-word
 rigidity of sibling claim
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]](c)); the
-return-gap pin, now filed with the window census as sibling claim
+return-gap pin, filed with the window census as sibling claim
 [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]] (i); and a first
 executed pass on the contraction question and the corridor entrance band,
 carried at author-recorded standing with its caveats on the sibling door

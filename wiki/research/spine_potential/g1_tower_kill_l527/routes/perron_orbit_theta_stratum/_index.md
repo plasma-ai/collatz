@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T15:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:37Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum
@@ -150,7 +150,7 @@ char-0 p-adic-place Mahler-method print (searched absence).
 
 ## The witness
 
-`x⁵ = x + 1` (irreducible, Perron ρ = 1.16721…, no root-of-unity
+`x⁵ = x + 1` (irreducible, Perron ρ = 1.16730…, no root-of-unity
 factors), `W = (30,35,41,48,56)`, `N = (40,47,55,64,75)`: depths
 5, 6, 7, 8, 9, 11, … increasing, gaps increasing, density
 → 0.747 > log₃2, and the elementary-Liouville margins tend to −∞ —

@@ -15,7 +15,7 @@ sources: []
 research_state: deferred
 review_status: unreviewed
 created: 2026-07-30T05:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:34:14Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitization_gap
@@ -177,7 +177,7 @@ a disguised restatement of the full no-divergence horn, and a proof of
 sharp next question**: not "can we bound `SUST_pd(B,1)`?" but — is
 there any orbit-side reason a divergent orbit with infinitely many
 low-clearance pd anchors cannot have arbitrarily long high-clearance
-episodes? That is the finitization, and it is now the whole gap.
+episodes? That is the finitization, and it is the whole gap.
 
 ## The dual H2-overlap witness (abstract)
 
@@ -515,8 +515,8 @@ mutations, every one firing.
 Tier 0, author-recorded. Depends on
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1):
 clause (E) for `H1 ⟺ Q → ∞` along pd anchors, clause (F) for pd-anchor
-recurrence, clause (B) for the clearance — and, through L577's
-statement module, the kernel-held attained-max fact. L529 and L527 are
+recurrence, clause (B) for the clearance — and, as L577 cites it, the
+kernel-held attained-max fact of L527's statement module. L529 and L527 are
 consumed as the sandwich's endpoints;
 [[theory/wall/wallb/connector/L331_prepayment_ledger/_index|L331]] is read
 for the steer only (open, untiered — nothing in it is cited as

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:08:20Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors
@@ -29,10 +29,10 @@ close. Open.
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_b_uniform_intercept_timing/_index|r_b_uniform_intercept_timing/]]: The (R-b) residual: the uniform-intercept timing lemma -- for
 every intercept gamma and every certified supercritical rung,
 some rotation of the rung profile tracks W_gamma with defect
-count <= F0 + the quadratic supply bound, F0 absolute. The
-three-distance shape, the engineered 12-cell intercept battery
-(best-rotation defects <= 4, zero ambiguous letters), and what a
-proof closes. Open.
+count <= F0 + 2(L+1)^2/(h h'), F0 absolute. The three-distance
+shape, the engineered 12-cell intercept battery (best-rotation
+defects <= 4, zero ambiguous letters), and what a proof closes:
+the full family only with a multiplicative window demand. Open.
 
 ***
 

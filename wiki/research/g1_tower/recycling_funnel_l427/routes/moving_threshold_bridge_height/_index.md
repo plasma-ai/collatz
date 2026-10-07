@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T20:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:39Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/routes/moving_threshold_bridge_height
@@ -35,20 +35,22 @@ Minted as L592 — see wiki/theory/g1_tower/L592_moving_threshold_bridge_height/
 
 **Status: open — Partial result: the effective moving-threshold law is
 landed at candidate proof, import-conditional.**  The W-uniform
-endpoint law of §1 is a candidate proof conditional on the id-free
-linear-forms import draft.  The cross-window height recursion (see §3 /
+endpoint law of §1 is a candidate proof conditional, on its `u ≠ 1`
+face, on the linear-forms import filed as L591 (interface C1).  The
+cross-window height recursion (see §3 /
 [[research/g1_tower/recycling_funnel_l427/routes/moving_threshold_bridge_height/height_recursion_law/_index|the
 height-recursion page]]) supplies the coefficient input this route
 originally recorded as missing, and two effective moving thresholds
 follow: `H > K_M(t_-)` in the stretch-minimum-height currency and
 `H_0^M(Q) → ∞` indexed by the current clearance.  What remains open is
 a rate — H1's TENDING form gives no effective onset index — and the
-door-side composition (bar clause 3).  No claim id is requested for
-this route.
+door-side composition (bar clause 3).  The law is carried as L592
+(proved, tier 0, author-recorded; import-conditional on the `u ≠ 1`
+face).
 
 The standing rows are read at their live tiers: L577, L328, L29, L379,
 L579, and L134 are tier 1; L578 and L580 are tier 0 (as of 2026-09-18
-they read tier 1); L381 is tier 0 and L521 is tier 1 (on the
+they read tier 1); L381 and L591 are tier 0 and L521 is tier 1 (on the
 acceptance record under its card's
 `evidence/verify/refutation_review_2/`). Everything new on this page
 is author-recorded only.
@@ -270,8 +272,9 @@ The check has two outcomes.
 - The bridge error is endpoint-only.  Intermediate mantissas cancel
   in (1.1); there is no per-hop error summation beyond the already
   filed telescope bracket.
-- The external novelty flag on L580 remains blocking.  This page
-  makes no literature-novelty assertion.
+- L580's external novelty flag is discharged by its literature pass
+  of record, which supports corpus-internal novelty of the assembly
+  only.  This page makes no literature-novelty assertion.
 
 ## 7. Relation to neighboring routes and the bar
 

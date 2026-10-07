@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T10:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:50:15Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/anchor_clearance_reduction
@@ -57,8 +57,8 @@ stated finite censuses and engineered prefixes and proving no divergence
 statement; [[theory/g1_tower/L521_lock_pinch_package/_index|L521]] tier 1 (on
 the acceptance record under its card's
 `evidence/verify/refutation_review_2/`), whose divergent clauses are
-fenced to anchored windows and which explicitly does not kill re-anchored
-DEEP-TOP; the financing caps of
+fenced to anchored windows and which explicitly does not kill DEEP-TOP
+(re-anchored deficit windows are fenced, not excluded); the financing caps of
 [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]], tier read live).
 
 **What would falsify the route's usefulness rather than its correctness:** a

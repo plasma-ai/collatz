@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dead
 created: 2026-07-31T11:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:07:06Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap
@@ -49,7 +49,9 @@ equivalence omitted the eventual negative sign, admitting `1^∞` with seed
 `−1`. The five-row table, corrected absorption argument, IDENT/local/tail, and
 gap-one corridor impossibility were **refutation-failed** under the disjoint
 pass. The weak boundary and sign clause below are author repairs. Later bytes
-inherit neither candidate verdict and no promotion is asserted.
+inherit neither candidate verdict and no promotion is asserted. On 2026-10-07
+the pin_deficit_ledger quotation in Increment B was matched to its text, with
+that page's non-uniformity caveat.
 
 ## The event dictionary (retained)
 
@@ -239,7 +241,7 @@ It means this face's supply coordinate `h_N` **is** the tracking
 dictionary's representative stream — not a cousin of it. Combined with
 [[research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]]'s
 already-filed `bit_N(nu(w)) = b_N XOR omega_N` and "tracking freezes the
-least representative (`R` changes exactly at non-tracked letters, by
+least representative (… `R` changes exactly at non-tracked letters, by
 `+2^N`)", an `h`-jump **is** a non-tracked letter, bit for bit, wherever
 the criterion applies. That face already keeps an identification class
 ("the two entries are one instrument, never to be counted twice", for
@@ -331,10 +333,11 @@ proof. The failure mode is stated on its face: the H1 word set is
 uncountable and the pin sequence deterministic, so a distributional
 reading transfers nothing (the standing no-measure fence). Numbers of this
 kind are already on `pin_deficit_ledger` in the archimedean coordinate
-("designed gap-1 schedule words run `delta ~ 0–4` bits indefinitely,
-measured to `3^2364` moduli across four families"); this is the same
-phenomenon in the 2-adic coordinate, independently measured, and it is
-filed as a second coordinate on that lane, never as a new one.
+("Designed gap-1 schedule words run `δ ≈ 0–4` bits indefinitely",
+measured there to `3^2364` moduli across four families, a reading that
+page's adaptive hunts show is not uniform over designed schedules); this
+is the same phenomenon in the 2-adic coordinate, independently measured,
+and it is filed as a second coordinate on that lane, never as a new one.
 
 **The next increment (stated, not run).** Force `v_2(q_{r_i})` from the
 word's arithmetic. The pin recursion is an explicit automaton (this face's

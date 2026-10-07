@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T05:19:25Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:45Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/uss_j0_unified_join
@@ -84,7 +84,8 @@ with `liminf d_j = 2` are H1 (witnessed exactly — min-pd-depth trends
 The identification, both directions: I.5-L528 is held in-lead (confinement
 I.5, tier 0). **I.5-L527 (candidate, proof sketch recorded):** L527
 restricted to orbits with `U`-tails ⟺ every H1 word of `U` has `ν` of
-infinite binary support — consumption: L601 (0.1) + positionality (tier 0),
+infinite binary support — consumption: L601's finite-support fact
+(confinement's (0.1)) + positionality (tier 0),
 cylinder uniqueness (L260 T1, tier 0), block growth (elementary), L577(F)'s
 pd recurrence (tier 1). **Bridge obligation named: TAIL TRANSPORT** (an
 orbit enemy's word need only be eventually in `U`; the ledger applies from

@@ -2,20 +2,21 @@
 name: research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/neklyudov_index_twin_audit
 desc: |
   Open lead: the published Fredholm-index bound on cycle count
-  (Berg-Meinardus; Neklyudov, in-library) sits unaudited -- cycle
-  finiteness is open, so the claim is conditional, non-effective,
-  or gapped. The twin calibrates the audit: any sound reading must
-  output at least 3 on 3n-1; a mechanism blind to the difference
-  is vacuous and gets recorded as such. An author-recorded reading
-  finds the paper's quantitative skeleton sign-covariant
-  throughout, the index never computed a priori.
+  (Neklyudov, in-library, built on a Berg-Meinardus operator) sits
+  unaudited -- cycle finiteness is open, so the claim is
+  conditional, non-effective, or gapped. The twin calibrates the
+  audit: any sound reading must output at least 3 on 3n-1; a
+  mechanism blind to the difference is vacuous and gets recorded as
+  such. An author-recorded reading finds the paper's quantitative
+  skeleton sign-covariant throughout, the index never computed a
+  priori.
 tags: []
 sources:
   - https://arxiv.org/abs/2106.11859
 research_state: ready
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:49:53Z
 ---
 
 # research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/neklyudov_index_twin_audit
@@ -27,18 +28,24 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.**
 
 A published quantitative claim adjacent to G0 sits in the corpus
-library unaudited: [[../library/berg_meinardus_1994_functional_equations/_index|Berg-Meinardus (1994/95; the 1994
-card claims checked, the 1995 paper not held)]] and Neklyudov
-(arXiv:2106.11859; Results Math. 79:140, 2024;
-[[../library/neklyudov_2021_functional_analysis_collatz/_index|PDF held on the Neklyudov 2021 card]]) associate a
-composition/transfer operator T to the map on the Hardy space H^2(D)
-and assert that the Fredholm index of Id - T upper-bounds the number
-of cycles (the held 1994 print, claims checked, has no Hardy space, no
-composition or transfer operator, no Fredholm index and no bound on
-the number of cycles -- its only operator is the cube-root mean H_3 of
-its page 6, and its results are the generating-function and
-functional-equation reformulations; the 1995 paper is not held, so
-that half of the attribution is unchecked). Cycle-count finiteness is
+library unaudited: Neklyudov (arXiv:2106.11859; Results Math. 79:140,
+2024; [[../library/neklyudov_2021_functional_analysis_collatz/_index|PDF held on the Neklyudov 2021 card]])
+associates a composition/transfer operator T to the map on the Hardy
+space H^2(D) and asserts that the index of Id - T upper-bounds the
+number of cycles (Theorem 4.4, page 7 of the held v9: the number of
+cycles, the trivial one included, is at most the index of Id - T; the
+print writes "index" and does not show that Id - T is Fredholm).
+The 1994 half of a co-attribution to
+[[../library/berg_meinardus_1994_functional_equations/_index|Berg-Meinardus (1994/95)]]
+fails: the held 1994 print, claims checked, has no
+Hardy space, no composition or transfer operator, no Fredholm index
+and no bound on the number of cycles -- its only operator is the
+cube-root mean H_3 of its page 6, and its results are the
+generating-function and functional-equation reformulations; Neklyudov
+credits it with the adjoint F = T^* of his Definition 4.1 (page 6),
+whose fixed-point equation is its (29), not with the bound. The 1995
+paper is not held, so that half of the attribution is unchecked
+(attribution corrected 2026-10-07). Cycle-count finiteness is
 open, so the published claim is
 conditional, non-effective, or gapped -- it deserves a corpus-grade
 audit, and the twin supplies the acceptance test: any sound reading

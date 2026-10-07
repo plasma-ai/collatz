@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:40:19Z
 ---
 
 # research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition
@@ -34,7 +34,10 @@ with denominator exactly 3^36, and the window certificates
 **Status: open lead (tier 0, author-recorded). The candidate proof has
 had no non-author audit; this page records the candidate exactly as
 its transcription of the published algebra and the attached exact
-checks warrant it.**
+checks warrant it.** On 2026-10-07 the transcription shelf and the
+reopening events were brought to the retrieval record (D2 retired
+negative, D3 alone unread), and the lens's carries were written as the
+integers `3^i − 2^i`.
 
 ## The candidate (the transposed criterion)
 
@@ -106,16 +109,20 @@ fence stands on its corrected grounds: every theorem in the class is
 about values of FIXED q-difference solutions on exact q-power ladders
 (an exactly-linear Collatz exponent stream is an eventually periodic
 word — no enemy), and none reads a Collatz sign site. Reopening events
-as recorded there: R1 (a published p-adic-place window covering
-`ω₂ = log₂3` — the named candidates are the two unread sources below),
-R2 (fresh-context verification of THIS transposition — the audit this
-candidate awaits), R3 (a non-stationary-ladder construction — the
+as recorded on
+[[research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|the
+window correction lead]], where the wall lead places them: R1 (a
+published p-adic-place window covering `ω₂ = log₂3` — of its named
+candidates D2 and D3 below, D2 is retired negative and D3 is unread,
+and the Väänänen–Wallisser prints under Published anchors cover the
+pair), R2 (fresh-context verification of THIS transposition — the
+audit this candidate awaits), R3 (a non-stationary-ladder construction — the
 Hecke–Mahler genre at the 2-adic place, a separate research program in
 its own right; the 2022 Bugeaud–Laurent Hecke–Mahler transcendence is
 archimedean-only, and the genre's linear schedules are e.p. words in
 any case). Lens honesty: the machinery's arithmetic sites are the
-q-factorial carries `q^i − 1` (2-adic UNITS at `(3,2)`), geometric
-nodes, and triangular exponents — it reads no `v₂(x+1)`, no Mersenne
+q-factorial carries `3^i − 2^i` (the cleared `q^i − 1`; 2-adic UNITS
+at `(3,2)`), geometric nodes, and triangular exponents — it reads no `v₂(x+1)`, no Mersenne
 carry, no pd conditioning; it cannot distinguish genuine T from the
 L34 ghost, and no direct horn use is possible or asserted.
 
@@ -132,7 +139,7 @@ L34 ghost, and no direct horn use is possible or asserted.
   Tschakaloff (1919) card]] (page images, no text layer; Satz I–II and
   the window displays claims checked there, not consumed by this lead,
   which uses T1's re-proof); Bundschuh, Portugal. Math. 33
-  (1974) 1–17 — primary text not fetched (debt D1, now Bundschuh only;
+  (1974) 1–17 — primary text not fetched (debt D1, Bundschuh alone;
   low priority: T1 re-proves both with the same construction).
 - **T3:** Leinonen, arXiv 1312.3819 — Baker-type measures for
   generalized Heine series; windows `Γ(1,1) ≈ 0.0486` (`ω < ≈1.05`),
@@ -150,25 +157,27 @@ L34 ghost, and no direct horn use is possible or asserted.
   or infinite (Section 5, page 318; the worked cases on page 320
   include the infinite place and `K = Q, v = p`), so the secondary
   snippets' archimedean AND p-adic attribution is confirmed at the
-  statement level; hypotheses and window unchecked here, claims checked
-  on the card —
+  statement level. The card records the hypotheses and window (5.4)
+  and re-evaluates the printed formulas at the Tschakaloff
+  parameters: the grid maximum of `B(ϱ₀)/A(ϱ₀)` is `≈ 1.0725` at
+  `(s, m) = (1, 1)` and smaller at `m = 2, 3, 4`, every value below
+  `log₂3`, so D2 is retired negative, as
   [[research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|L527's
-  qdifference_window_correction lead]] records opening the print and
-  computing the window (a retrieval update offered to this lead, not
-  applied here).
+  qdifference_window_correction lead]] records.
 - **T6 (debt D3, unread):** Matala-aho, Proc. Roy. Soc. Edinburgh A
   132 (2002) 639–659 — the found candidate for v-adic
   place-generality.
 
-D2/D3 are the only located candidates for a genuinely p-adic published
-window; their retrieval is the R1 event's whole content.
+D2 is retired negative and D3 is unread; the published p-adic windows
+that do cover the pair are the Väänänen–Wallisser prints recorded under
+Published anchors below.
 
 ## What would sharpen this
 
 The R2 fresh-context adversarial verification of the transposition
 (the awaited audit — the criterion display, the clearing integrality,
 and the ultrametric nonvanishing argument, against T1's algebra as
-printed); D2/D3 retrieval; and any bridge object carrying a +1 site
+printed); D3 retrieval; and any bridge object carrying a +1 site
 into the construction-owned-heights criterion shape — the one use this
 candidate is held for.
 
@@ -186,8 +195,11 @@ scoping (held for the construction-owned-heights criterion shape) is
 unchanged. The transposition and the ramp derivation share one
 mechanism, so refuting either refutes the shared mechanism; their
 fresh-context verification belongs in a single pass, and no G1 chain
-consumes the criterion before that pass survives. D2/D3 retrieval
-remains open.
+consumes the criterion before that pass survives. The ramp lead
+records two independent fresh-context refutation cycles survived by
+its derivation, whose specialized 2-adic lemma is this criterion at
+`β = 3/5`; the general transposition on this page has had none. D3
+retrieval remains open.
 
 ## Published anchors at the pair (3,2)
 

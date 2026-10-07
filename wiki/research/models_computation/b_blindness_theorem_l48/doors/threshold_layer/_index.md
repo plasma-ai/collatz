@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T17:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:01:57Z
 ---
 
 # research/models_computation/b_blindness_theorem_l48/doors/threshold_layer
@@ -44,7 +44,7 @@ claim's conclusion mentions convergence, divergence, or orbit
 reachability for a specific sign, find the consuming step or reject
 the tag; (4) as a semantic control, re-run the claim's machine legs
 with the sign flipped and require identical survival-layer numbers.
-Step (4) is realized for this page's own objects by the evidence's
+Step (4) is realized for L48's own objects by its evidence's
 four-rig set construction. It also has a standalone form one area
 over: [[theory/wall/wallb/excursion/L333_consumption_battery/_index|the
 wall's consumption battery runs exactly this control as its

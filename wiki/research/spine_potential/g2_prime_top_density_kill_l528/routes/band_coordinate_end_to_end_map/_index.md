@@ -121,11 +121,10 @@ residual there and this map's gap g2 is one instrument menu for it.
    `c > 1` has `h_w ≥ 1/c`. This is what makes cell C's survivor carry
    FORCED positive entropy.
    **Candidate extension of this cell's reach (tier 0, additive beside the
-   route card, which is under independent audit and is not modified
-   here).** A translated-tube covering argument caps the pinch grammar's
+   route card, whose audited statement it leaves unchanged).** A translated-tube covering argument caps the pinch grammar's
    anchor entropy by exact count: with `A_n(W)` counting the
    length-`n` anchor words whose `q`-path oscillation stays below `W`
-   (`q_t = (λ−1)(d_1+…+d_t) − t`), subadditivity
+   (`q_t = (log₂3 − 1)(d_1+…+d_t) − t`), subadditivity
    `A_{m+n}(W) ≤ A_m(W)·A_n(W)` and the exact dynamic-programming counts
    `A_155(101/50) = 20124560854871099915942051379054768249` with
    `A_155^5 < 2^{620}`, and
@@ -214,7 +213,9 @@ residual there and this map's gap g2 is one instrument menu for it.
    one: last gap odd always holds), so the landed criticality card's
    branch criterion (mod 8) and parity criterion (mod 2) are defined at
    every hop. The parity criterion costs one bit per hop — measured
-   pass rate 0.48–0.52 on band ensembles with an adversary floor 0.3886
+   even density 0.48–0.52 on live corner words; the adaptive dodger's
+   0.3886 plateau is a choice-budget artifact, not a floor (search data
+   record a freed dodger at 0.052, still with no all-odd tail)
    — so the face's kill demand along this arm is POINTWISE mod-2
    non-avoidance of even `b_N`, a second closure coordinate beside the
    D-fire edge (either closes its half alone). Fences carried: L545(d)
@@ -507,11 +508,14 @@ audit gates cells B and C's floor at once. Two further products: the
 gamma = p* composition refutation (the entropy cap and
 the parity budget face the SAME way — no composed two-sided pinch
 shortcuts across cells B/C; the dictionary gamma = p* itself is exact
-and held), and ground gained inside cells C/D — the
-eventually-periodic subclass of the corner grammar is dead through
-period 14
+and held), and ground gained inside cells C/D — on the corner grammar
+no canonical all-odd tail is eventually periodic with a supercritical
+depth pattern of least period 15 (the committed gate), with periods
+2–14 and 16–32 author-recorded computation reports with zero survivors,
+all conditional on the sibling shift-coordinate lead's periodic-pattern
+bridge
 ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]],
-candidate rung): a periodic-core boundary theorem; no cell closes,
+candidate rung): a periodic-core boundary result; no cell closes,
 and the aperiodic bulk stands.
 
 ## What would sharpen this
@@ -522,7 +526,7 @@ firing-card audit (its shared-risk link, simultaneously the cheapest
 adversarial pass over arm D-fire's carrying card); g3(a)'s three-letter
 entropy computation (one bounded computation); g3(b)'s census witness; g4's
 E-steady half is one named object — the kick-forcing monovariant hunt
-under the quantitative toll clause (1′), now ruled OUT of the
+under the quantitative toll clause (1′), ruled OUT of the
 normalized echo coordinates (the fourth dead shape) and onto the
 switch renewal gates R23/R32 — and its E-deep half the burst-word
 census against the routed lever's consumer side. The weakest-joint probe above is one exact-arithmetic

@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-31T09:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:50:24Z
 ---
 
 # research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket
@@ -23,8 +23,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open.** Recorded by its author; tier 0. A completed theorem-level
-reading, recorded so novelty claims in this chapter are checked against the
+**Status: open.** Recorded by its author; tier 0. A theorem-level
+reading (one neighbor check still owed, below), recorded so novelty claims in this chapter are checked against the
 published record rather than recollection.
 
 **Verdicts, clause by clause.** Across Applegate–Lagarias I and II (Math.
@@ -45,9 +45,9 @@ growth-law route beside this lead consumes it as ansatz), and his I_0(2q,q) /
 results (statement checked against the print, proof not verified) are
 the same species at the other prime. Beside the LBH shape, Rozier's
 §5 model-flaws remark (ii) is the one published TRACE of the
-least-representative stall phenomenon — "The values min I0(j, q) and
-min I0(j + 1, q) are often equal, and thus, correlated. For example,
-min I0(50, 30) = min I0(51, 30) = 103" — an observation on his random
+least-representative stall phenomenon — "The values min I_0(j, q) and
+min I_0(j + 1, q) are often equal, and thus, correlated. For example,
+min I_0(50, 30) = min I_0(51, 30) = 103" — an observation on his random
 model, no theorem, no rate, no sub-automaton restriction (source
 status: page 20 of the journal print, held with the open arXiv v4 and
 read clause by clause on
@@ -58,7 +58,7 @@ On the Bernstein/Wirsching half, clauses L563(a)/(c) and L564(1)
 reduce to published statements plus one-step bridges — carried with
 their named homes on the mirror package's published-rebase route —
 while clause (2) came back unpublished there too. Of the three
-completeness-neighbor checks once owed, two are now done from
+completeness-neighbor checks once owed, two are done from
 primary text (both papers' full texts read at theorem level; the
 corpus library holds the A–L PDFs): **A–L MC64-I** contains
 tree-leaf counting with Chernoff bounds (Theorems 1.1/1.2/2.1,
@@ -70,7 +70,7 @@ contains the back-tracing uniqueness/trichotomy rows (Theorems
 — adjacent back-walk species, no pruning-completeness or minima
 monotonicity. The one still-owed check is **Wirsching DM148**
 ("small sequences", the fiber counts, the feasible-vector residue
-lemma): the paper is now held on
+lemma): the paper is held on
 [[../library/wirsching_1996_predecessor_sets_combinatorial_structure/_index|the
 Wirsching (1996) card]] (publisher's open-archive PDF, claims checked
 there; its small-sequences section is Section 2, pages 272–278, with

@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T17:50:00Z
-updated: 2026-10-07T19:59:13Z
+updated: 2026-10-07T20:50:55Z
 ---
 
 # research/g1_tower/u2_collar_l381/leads/fiber_condition_is_the_telescope_error
@@ -76,7 +76,7 @@ of the window. ∎
 At `u = 1` PW-2's exceptional set is EMPTY, so off-fiber-ness is free and
 (ii)+(iii) run backwards to give `X ≤ 164.5·O·H ≤ 164.5·O·E`.
 [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]]'s filed threshold is
-`X_f < 57·2^{0.53}·O·E = 82.2·O·E`. The identity reproduces the tier-1
+`X_f < 57·2^{0.53}·O·E ≈ 82.3·O·E`. The identity reproduces the tier-1
 row's headline threshold within a factor 2.001 — the factor being exactly
 L376's dedicated constant 57 against PW-2's 114 (and `H` against `E`).
 

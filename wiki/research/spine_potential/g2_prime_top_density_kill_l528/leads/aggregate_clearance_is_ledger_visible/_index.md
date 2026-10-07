@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T00:07:18Z
-updated: 2026-10-07T20:02:50Z
+updated: 2026-10-07T20:55:56Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/aggregate_clearance_is_ledger_visible
@@ -32,11 +32,14 @@ completion seeds. Exact stdlib int/Fraction; both exit 0.
 
 ***
 
-**Lead, tier 0 (author-recorded).** Rungs, per clause: Lemmas 1–6 and the
-rational lift are **candidate proofs awaiting adversarial audit**; the finite
-battery is **computational evidence**; the closing disposition is a **failed
-approach and the obstruction it revealed** — prose judgment, scoped below. No
-tier is asserted.
+**Lead, tier 0 (author-recorded).** Rungs, per clause: Lemmas 1–2, the §2
+model and family statements and the rational lift are **candidate proofs
+awaiting adversarial audit**; the finite battery is **computational
+evidence**; the closing disposition is a **failed approach and the obstruction
+it revealed** — prose judgment, scoped below. No tier is asserted. On
+2026-10-07 §3's reading of the rigidity lead's density wall as an empirical
+pinch of the whole family was scoped to that wall's search predicate, and the
+verification paragraph was corrected to name both in-tree drivers.
 
 ## 1. The exact aggregate identity (the null benchmark, not the injection)
 
@@ -165,19 +168,23 @@ dichotomy "a successor needs the cofactor lane (injection 3) or S-unit
 finiteness (injection 4)" is **false as stated**: the repetition-length rigidity
 lead on this same ladder supplies a third input that is elementary, effective,
 and already filed as a mechanism at tier 0 (L11(3), L35) — and that input
-refutes *this page's own grammar* as an infinite object, kills every family
-member with unbounded early squares, and empirically pinches the WHOLE family:
-bounded-repetition-demand members were found only at 1-density ≥ ~1/3, outside
-NT's `< 0.29049` window (the rigidity lead's density wall, computational
-evidence; whether the pinch is a theorem is posed there). The enemy status is
-therefore: the formal family stands as the walling brick at the ledger,
-ordered-field and finite-cylinder levels — those three bricks are N1-immune by
-type (no integers / non-integral / convergent) — while its members' INFINITE
-honest realizability is dead for the exhibited grammar, dead for every
-unbounded-early-square member, and open-conjecturally-dead for the whole
-corner. A successor budget law must therefore consume injection 3, injection
-4, or word arithmetic strictly beyond consecutive repetitions (non-consecutive
-recurrence — L579/L580's face — or a proved pinch).
+refutes *this page's own grammar* as an infinite object and kills every family
+member with unbounded early squares. The rigidity lead's density wall
+(computational evidence) found bounded-repetition-demand members only at
+1-density ≥ ~1/3, outside NT's `< 0.29049` window, but under the search's proxy
+predicate (no large square anywhere), which is strictly stronger than the law's
+affordability; that lead also records a candidate family member of 1-density
+2/9, inside the window, whose 100,275-letter census is affordable — finite
+counter-pressure, not an infinite counterexample — and poses the pinch as a
+conjecture. The enemy status is therefore: the formal family stands as the
+walling brick at the ledger, ordered-field and finite-cylinder levels — those
+three bricks are N1-immune by type (no integers / non-integral / convergent) —
+while its members' INFINITE honest realizability is dead for the exhibited
+grammar, dead for every unbounded-early-square member, and open for the rest
+of the corner (conjecturally dead, by the pinch). A successor budget law must
+therefore consume injection 3, injection 4, or word arithmetic strictly beyond
+consecutive repetitions (non-consecutive recurrence — L579/L580's face — or a
+proved pinch).
 
 **Also unclosed, and recorded so no one re-derives it:** the aggregate identity
 of §1 is a re-derivation of a filed row, not new content; and the models are not
@@ -186,16 +193,18 @@ values, the lift is not integral, the completions converge).
 
 ## How to verify
 
-This page's battery (6,969 positive-clearance consecutive-pd windows in 2,514
-maximal chains; 6,335 `O=0` boundary windows; two mutation controls firing on
-every window; 4,096 grammar blocks; 4,096 rational-lift rows; ten completions in
-five height pairs; 502 exhaustive short words; the affine-creature control) and
-an independent re-implementation from the L577/L578 statements reproduce the same
-numbers, including `Q = 3d' − 2τ` checked rather than assumed on every window,
-the positional clearance and L577(C) verified on the grammar, and the
-brute-forced cylinder residue and discrete log reproducing the witness seed.
-The in-tree runnable evidence is `evidence/main.py` alone; no second
-implementation is preserved in this tree, and no unpreserved run carries
-evidentiary weight here (independent disjoint verification of this page, if
-performed, belongs on a verify record). The family checks live in
-the `repetition_length_rigidity` lead's evidence on this ladder.
+`evidence/main.py` runs this page's battery (6,969 positive-clearance
+consecutive-pd windows in 2,514 maximal chains; 6,335 `O=0` boundary windows;
+two mutation controls firing on every window; 4,096 grammar blocks; 4,096
+rational-lift rows; ten completions in five height pairs; 502 exhaustive short
+words; the affine-creature control), with `Q = 3d' − 2τ` checked rather than
+assumed on every window, the positional clearance and L577(C) verified on the
+grammar, and the cylinder residue and discrete log reproducing the witness
+seed. `evidence/independent_completion.py` imports nothing from it: it
+reconstructs each completion seed by reversing its parity word from the
+terminal power of two and replays the word forward. No re-implementation of the
+window battery from the L577/L578 statements is preserved in this tree, and no
+unpreserved run carries evidentiary weight here (independent disjoint
+verification of this page, if performed, belongs on a verify record). The
+family checks live in the `repetition_length_rigidity` lead's evidence on this
+ladder.

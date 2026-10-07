@@ -5,16 +5,16 @@ desc: |
   published as termination of a mixed binary-ternary rewriting system
   (Yolcu-Aaronson-Heule), a termination certificate is exactly a
   Psi-form supplier with the bar's two clauses fused, and their printed
-  exclusion of the matrix-interpretation class is a foreign echo of the
-  (ii)-failure ledger; the bridge obligation is presenting the residual
-  cell as a rewriting restriction, which is likely not finitely
-  presentable.
+  exclusion of natural matrix interpretations for Zantema's unary
+  system is a foreign echo of the (ii)-failure ledger; the bridge
+  obligation is presenting the residual cell as a rewriting
+  restriction, which is likely not finitely presentable.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T08:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:56Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/termination_certificate_reading
@@ -28,8 +28,8 @@ no instrument claimed).**
 
 ## The reformulation, with direction
 
-Yolcu–Aaronson–Heule (*Automated Approaches for Proving Termination of
-Collatz-like Functions*, CADE-28; J. Automated Reasoning 67 (2023))
+Yolcu–Aaronson–Heule (*An Automated Approach to the Collatz
+Conjecture*, CADE-28; J. Automated Reasoning 67 (2023))
 publish an encoding of the Collatz map as a rewriting system over mixed
 binary–ternary strings whose TERMINATION is equivalent to the full
 conjecture. Implication direction: their termination statement is
@@ -42,9 +42,8 @@ supplies nothing until restricted. The paper is carded at
 with the termination equivalence transcribed as
 [[../library/yolcu_aaronson_heule_2021_automated_collatz/theorem_3_17|Theorem 3.17]]
 (arXiv v3 numbering; CADE Theorem 3), claims checked against the arXiv
-v3 and CADE copies, proof not verified. Caution from the card: the
-title given above is not any version's; the printed title of both
-versions is *An Automated Approach to the Collatz Conjecture*.
+v3 and CADE copies, proof not verified. The title above was corrected
+on 2026-10-07 to the printed title of both versions.
 
 ## The demand-bar reading (why it matters for L527)
 
@@ -52,22 +51,25 @@ A termination certificate in their frame — a ranking function
 decreasing along every rewrite — is exactly a Ψ-form supplier for the
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
 door's bar with the two clauses fused: a single well-founded quantity
-that both reads the word grammar (clause (i)) and survives
-height-arrival (clause (ii)), because rewriting termination quantifies
-over every string, not almost all. The published FAILURE half is the
-usable content: their exclusion of the matrix-interpretation class of
-certificates for the Collatz system is a foreign, machine-checked echo
-of the door's (ii)-failure ledger — one more supplier family shown
+that both binds at every finite scale (clause (i), the arithmetic
+obstruction, which must survive height-arrival) and is unbounded on
+every word of the cell (clause (ii), which must survive
+grammar-arrival), because rewriting termination quantifies over every
+string, not almost all. The published FAILURE half is the usable
+content: their exclusion of natural matrix interpretations for
+Zantema's unary Collatz system Z is a foreign, printed-proof echo of
+the door's (ii)-failure ledger — one more supplier family shown
 structurally unable to carry the demand, from a shelf (automated
-termination) the corpus had not yet assessed. The exclusion is carded
-as
+termination) outside that ledger. The exclusion is carded as
 [[../library/yolcu_aaronson_heule_2021_automated_collatz/theorem_3_10|Theorem 3.10]]
 (long version only, with Theorem 3.8 as its direct form; claims
-checked, proof not verified). Caution from the card: as printed, the
-exclusion is of natural matrix interpretations for Zantema's unary
-system Z and its reversal only, and the authors leave the mixed-base
-system T open, so "for the Collatz system" above is not the print's
-scope.
+checked, proof not verified). As printed, the exclusion covers
+natural matrix interpretations (not arctic ones) for Z and its
+reversal only, and the authors leave nonexistence for their mixed-base
+system T open; on 2026-10-07 this paragraph's earlier reading of it as
+an exclusion "for the Collatz system" was narrowed to that scope, and
+its clause labels, which had (i) and (ii) swapped against the door's
+bar, were corrected.
 
 ## The bridge obligation (cost stated, standing)
 

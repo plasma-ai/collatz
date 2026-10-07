@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T09:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:52:21Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/anchor_lift_budget
@@ -59,8 +59,9 @@ Any statement quoting these rows quotes the PAIR, never a bare floor:
 the recorded attainments sit at the ceil, and a floor-quoted budget
 silently understates the demand by exactly one lift everywhere.
 
-The lifts GROW along the ladder (|lambda| ~ q'q'/4 in the CF
-convergent's denominators), and the coefficient obeys the exact moving
+The lifts GROW along the ladder (|lambda| ~ 2^{t*}/(D_k D_{k-1}), a
+quarter of the product of the two rungs' margins 2^A/D, the scale law
+the evidence records), and the coefficient obeys the exact moving
 law s = -(rho_{j-1} + D_{k-1} * floor(rho_j / D_k)) -- a
 moving-coefficient DIAGONAL: no count over a fixed coefficient box
 contains it, so any fixed-B bounded-coefficient theorem silently

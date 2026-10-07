@@ -14,7 +14,7 @@ research_state: ready
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-30T19:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:29:54Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape
@@ -202,8 +202,9 @@ evidence either way.
 > `≥ bitlength(n)`.
 
 An explicit construction, a counting argument, or a density argument over
-the compliant residue classes would settle it; the measured ≈ 1.5·V bits law
-gives a construction its target size. The **entry link is already
+the compliant residue classes would settle it; the measured cost law of §4
+(about 1.4–1.6 bits of seed per unit `V`, an extrapolation) gives a
+construction its target size. The **entry link is already
 theorem-fed at every threshold**:
 [[research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]
 proves per-`V` first-link compliance on a zero-prelude Mersenne family and
@@ -213,7 +214,7 @@ horizon; `q = 7` (`n = 2^14 − 1`) already carries `k = 2` at `V = 1`.
 
 ## Fences
 
-1. **Rung honesty.** §§2–4 are computational evidence; the ≈ 1.5–1.6
+1. **Rung honesty.** §§2–4 are computational evidence; the ≈ 1.4–1.6
    bits/V slope is an extrapolation, labeled as such. Proposition Δ is a
    candidate proof of the *marginal* law only; no bound on `Δ` given a
    grammar shape, and no existence theorem for §6's statement, is proved

@@ -3,10 +3,10 @@ name: research/g0_cycles/area1_shell_l372/doors/two_defect_frontier
 desc: |
   Open door (bar stated): extend the shell exclusion to the metric
   area-2 shell. The two-distinct-unit-defect leg's dossier (L576) is
-  CANDIDATE-REPAIRED, audit pending (Lemma SZ re-derived at exact
-  integer predicates); the magnitude-2 single-defect leg is LANDED as
-  L587. Live frontier: independent audit of the repaired dossier; the
-  r >= 3 family is re-classified by the area_r_usable_depth_collapse
+  CANDIDATE-REPAIRED (Lemma SZ re-derived at exact integer
+  predicates), one independent audit of the repair filed (refutation
+  failed) and ungraded; the magnitude-2 single-defect leg is LANDED as
+  L587. Live frontier: grading the filed audit; the r >= 3 family is re-classified by the area_r_usable_depth_collapse
   door. The 4-term S-unit premise and 92.8/76.0 split are repaired as
   unsupported.
 tags: []
@@ -23,7 +23,7 @@ statement: |
   separately named leg with its own collapse, not a sub-case.
 status: open
 created: 2026-07-23T18:20:00Z
-updated: 2026-10-07T15:57:38Z
+updated: 2026-10-07T20:30:13Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/two_defect_frontier
@@ -33,14 +33,17 @@ updated: 2026-10-07T15:57:38Z
 ***
 
 **Status: open — bar stated below. The two-unit-defect leg's dossier
-(L576) is CANDIDATE-REPAIRED, audit pending: the repair spec of bar
+(L576) is CANDIDATE-REPAIRED: the repair spec of bar
 item 3 is executed — Lemma SZ re-derived from the same declared
 imports at the exact integer predicates 49 q_{j+1} / 16 q_{j+1}
 (the >= 3.474/2.474 margins met with derivation, every constant
 carrying its integer witness); the L587 transplants were weighed and
 not consumed (no inherited audit exposure); the repaired whole
-stands open on the ledger, a candidate proof awaiting adversarial
-audit. The commissioned audit's refutation of the OLD bridge
+stands open on the ledger, a candidate proof with one independent
+fresh-context audit filed (refutation failed) and ungraded; a
+second-cycle verdict refuted the repaired Lemma SZ's "j >= 4" header
+as stated, narrowly, and L576 restates it to j >= 6 with j = 3, 4, 5
+closed by its finite scans. The commissioned audit's refutation of the OLD bridge
 stands as the correction record on the dossier
 (exact witness 40^300 · 2^55 > 3^1041, a 0.003433 deficit; the old
 machine alpha threshold 15 q_{j+1} was additionally unsound,
@@ -84,9 +87,9 @@ the two-step Wronskian lemma at a_j = 1, exact scans at the
 Cond-failing base levels, and the L328 tail — and its finite-level
 machinery survived independent reconstruction (exhaustive and
 hit-free through j = 8 across both the author and audit
-enumerations), but the uniform bridge (Lemma SZ) is refuted as
-stated: underived, with margins that do not follow from the declared
-imports (bar item 3 has the exact spec). What stands proven of the
+enumerations), but the original uniform bridge (Lemma SZ) was refuted as
+stated: underived, with margins that did not follow from the declared
+imports (bar item 3 has the exact spec and records the repair). What stands proven of the
 old framing's correction: the balance was never the obstruction at
 the enumerable levels — the choice of normalization was, and the
 search for it is a finite case tree there; whether that case tree
@@ -128,13 +131,14 @@ passes when all four hold mechanically:
    EXECUTED: Lemma SZ re-derived at the exact integer predicates
    49 q_{j+1} / 16 q_{j+1}, every constant with its integer witness,
    the whole dossier spliced and its evidence green — candidate
-   proof awaiting adversarial audit, open on the ledger. The
+   proof, open on the ledger, its one filed independent audit
+   (refutation failed) ungraded. The
    [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
    transplant candidates were weighed and not consumed (the repair
    re-derives from L372's own facts; no inherited audit exposure).
    On the single-seam component the uniform proof exists as L587's
    dossier (candidate, awaiting its own audit). The bar passes only
-   at the audit: tier movement is the auditor's act.
+   when the filed audit is graded: tier movement is the grader's act.
 4. **No silent scope creep.** Area 3 and the sign wall stay outside
    this door; Theorem M's m-band fence and Theorem S's area-4 sign
    wall stand unchanged — with the twin-area convention flagged: the
@@ -143,15 +147,16 @@ passes when all four hold mechanically:
    "area 4 exactly" is not used as a sharp fence until the
    convention is pinned.
 
-**Program (both poses discharged; the audit is the open act).**
+**Program (both poses discharged; grading the filed audit is the
+open act).**
 
 1. **The SZ repair — DISCHARGED, candidate-repaired.** The uniform
    bridge is closed per the exact spec in bar item 3 (the exact
    integer predicates, derived; the L587 transplants weighed and not
-   consumed). The door's pass condition now rests on the independent
-   audit alone.
+   consumed). The door's pass condition rests on grading the filed
+   independent audit alone.
 2. **The straddle class — DISCHARGED by the repaired bridge, the
-   same audit pending.** The instrument the pose named turned out
+   same audit's grading pending.** The instrument the pose named turned out
    to be the mixed X2 = (1,0) shift already in the three-shift
    cover: the one-common-shift transport fails on all 7357 residual
    configurations at j = 7 while the repaired three-shift predicate
@@ -225,6 +230,7 @@ lemma): only if the audit of L576's dossier refutes a load-bearing
 leg — each was superseded because the staircase cover closes without
 it. **The condition is MET** (the audit refuted Lemma SZ, the
 dossier's load-bearing uniform bridge): the superseded poses stand
-reopened exactly where the SZ repair consumes them; the finite-level
+reopened exactly where the SZ repair consumes them, and the executed
+repair consumed none of them; the finite-level
 staircase machinery they were superseded by remains verified ground
 at j <= 8, so a reopened pose targets the uniform tail only.

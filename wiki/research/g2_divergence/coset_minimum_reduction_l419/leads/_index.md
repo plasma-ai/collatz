@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-10-02T18:19:00Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads
@@ -27,8 +27,8 @@ material, not probed.
 
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/division_automaton_quiet_window/_index|division_automaton_quiet_window/]]: Open lead: the borrow machine B_D -- odd b emits 1 and
 maps to (b+D)/2, even b emits 0 and maps to b/2 -- IS the claim's
-digit recurrence, IS the q = 1, s = +D member of the sign
-separator's own map family, and the windowed coset-minimum bound
+digit recurrence, IS the sign separator's map formula extended
+to q = 1, s = +D, and the windowed coset-minimum bound
 is equivalent to a quiet-window visitation statement for it; mod
 D the carry vanishes, so the object is a section statement, not a
 quotient statement. Tier-0 lead material; identifications
@@ -64,10 +64,11 @@ NW-CARRY-FRAME, NW-RUNG-SUB, NW-TO-WCM. Venue verified (Duke
 Math. J.). Low odds, high ceiling, cheap first test. Tier-0
 lead material.
 
-[[research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|stewart_two_base_engine/]]: Open lead: Stewart's effective two-base digit-sum
-theorem is the only published unconditional repulsion in exactly
-this arithmetic (one rational cannot be digit-simple in base 2
-and base 3 at once, by Baker at the conductor). Bridge assessed:
+[[research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|stewart_two_base_engine/]]: Open lead: Stewart's effective two-base digit-count theorem is
+the published unconditional repulsion nearest this arithmetic (a
+large integer cannot be digit-simple in base 2 and base 3 at once,
+by Baker's method); carrying it to the ledgers of one rational at
+the conductor is the open bridge. Bridge assessed:
 the executed crossover shows valid swept floors never exceed one
 nonzero digit against 18-bit window demands -- the engine yields
 nothing at computed scales; the asymptotic value sits behind ST-ALIGN,
@@ -76,8 +77,8 @@ ST-LOCALIZE, ST-SCALE. Tier-0 lead material.
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/window_zone_localization/_index|window_zone_localization/]]: Open lead: the board's pinned danger witnesses all sit
 period-deep, far from the anchored windows -- the center gate
 splits into an anchor-local zone controlled unconditionally by
-size forcing and transport, and a generic-offset zone where the
-missing repulsion actually lives. Tier-0 lead material.
+size forcing, and a generic-offset zone where the missing
+repulsion actually lives. Tier-0 lead material.
 
 ***
 

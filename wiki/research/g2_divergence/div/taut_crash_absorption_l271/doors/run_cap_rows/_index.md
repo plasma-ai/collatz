@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T22:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:31Z
 ---
 
 # research/g2_divergence/div/taut_crash_absorption_l271/doors/run_cap_rows
@@ -31,7 +31,8 @@ corrections), so staying inside one octave [V 2^s, V 2^{s+1}) caps
 the run. The cap is certified by ONE integer comparison:
 9^6 = 531441 > 524288 = 2 * 8^6, so at most 6 consecutive such
 blocks fit in an octave -- against the w in {16, 64, 256} consecutive
-blocks the ghost schedule demands (violation factors 2x/10x/42x).
+blocks the ghost schedule demands (violation factors w/6 of about
+2.7x/10.7x/42.7x).
 The row is sign-aware and twin-compliant by arithmetic: at c = -1
 the twin value m = 5 is a fixed point of the block map (zero
 within-stratum drift; an infinite run is legal), so the sign enters

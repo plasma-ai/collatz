@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T06:06:58Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:40:06Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/collision_face_ceiling
@@ -479,8 +479,9 @@ block power. ∎
 > `(17.5 − 7.5·log₂3)·R = ((35 − 15log₂3)/2)·R = 5.612781…·R`,
 >
 > positive by `2^{35} > 3^{15}`. This beats Corollary TM's `t = 7R` two-sided
-> construction's `(28 − 15log₂3)·R = 4.225562·R` by a factor `4/3 − o(1)`,
-> and uses the collapsed one-sided form only.
+> construction's `(28 − 15log₂3)·R = 4.225562·R` by the constant factor
+> `(35 − 15log₂3)/(2(28 − 15log₂3)) = 1.328292…`, just under `4/3`, and
+> uses the collapsed one-sided form only.
 
 Checked literally at `k = 1…16` (`R` to `65536`): the factor equality holds
 and the per-`R` excess is `5.612781` at every scale

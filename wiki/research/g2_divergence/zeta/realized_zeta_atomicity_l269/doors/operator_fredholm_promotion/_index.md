@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T23:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:37:05Z
 ---
 
 # research/g2_divergence/zeta/realized_zeta_atomicity_l269/doors/operator_fredholm_promotion
@@ -33,8 +33,9 @@ where it must stall.
 **Why dormant, not open.** The truncation error of the associated
 explicit formula reduces *exactly* to a 2-adic window-landing count
 of the 2^A branch fixed points x_d(V) mod 2^j (the EF-reduction
-claim of this theme -- filed as its own claim; see the theme
-chapter). Nothing analytic is lost in that reduction, so an operator
+claim of this theme,
+[[theory/g2_divergence/zeta/L270_ef_reduction_window_landing/_index|L270]]).
+Nothing analytic is lost in that reduction, so an operator
 build adds no information: whatever the determinant machinery would
 need is already visible as one arithmetic quantity, and its control
 beyond the proved elementary cutoff is (i) an equidistribution

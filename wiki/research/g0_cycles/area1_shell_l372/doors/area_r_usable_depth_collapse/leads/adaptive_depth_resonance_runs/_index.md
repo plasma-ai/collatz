@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-05T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:57:13Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adaptive_depth_resonance_runs
@@ -37,8 +37,8 @@ exit 0 iff all pass.
 every selector lemma of the shape "every Cond_r-failing level admits a
 conductor-coprime depth within a fixed window W <= 2". The adaptive-depth
 IDEA survives, sharpened: any surviving uniform window bound has W >= 3,
-and no fixed W is safe from longer runs on current evidence (runs
-certified only through j <= 10,000). As a negative result on selector
+and no fixed W is safe from longer runs on the recorded evidence
+(the run search reaches only j <= 10,000). As a negative result on selector
 design it walls nothing on the door itself.
 
 ## Setting

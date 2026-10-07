@@ -16,7 +16,7 @@ sources:
   - "D. H. Lehmer, Euclid's algorithm for large numbers, Amer. Math. Monthly 45 (1938) 227-233; R. P. Brent, Computation of the regular continued fraction for Euler's constant, Math. Comp. 31 (1977) 771-777 (the certified digits -> certified quotients template)"
 status: open
 created: 2026-07-30T04:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:31:55Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor
@@ -79,9 +79,12 @@ corpus's own, already consumed at claim rows twice (L376, tier 1,
 whose evidence certifies the CF of L3 through index 530 by
 dual-bracket agreement on `tools.core.exactlog`'s exact enclosure;
 L372, tier 0, whose necklace harness reaches depth 2997); its
-correctness rests on the cylinder form of a held published lemma
-(Hercher 2023, Lemma 22: an enclosure strictly inside a CF cylinder
-certifies the whole quotient prefix; lineage Lehmer 1938, Brent 1977).
+correctness rests on the cylinder step of a held published proof
+(Hercher 2023, page 15, the opening of the proof of Lemma 22: every real
+strictly between two reals sharing a quotient prefix shares that prefix,
+so an enclosure whose endpoints agree certifies the agreed prefix; the
+lemma's statement is the smallest-denominator corollary; lineage Lehmer
+1938, Brent 1977).
 Executed at the full published-table horizon: 229,484
 certified partial quotients of L3 from a 786,432-bit enclosure computed
 by TWO independent certified sources (exact-rational atanh binary
@@ -116,8 +119,8 @@ law, not one uniform c, is the honest object, re-certified at every
 horizon extension. QUADRATIC in N — on a full-density ramp
 this is linear in X where the summed per-depth certified floor is only
 logarithmic: the count bound prices the k-th cheapest block at
-`k/(8q_{K+1})`, not at the worst case. Inhomogeneous variant at any fixed
-shift γ (moving/shifted targets): Beresnevich–Leong, arXiv:1712.03758
+`ln2·(k−1)/(4q_{K+1})`, not at the worst case. Inhomogeneous variant at
+any fixed shift γ (moving/shifted targets): Beresnevich–Leong, arXiv:1712.03758
 [[../library/beresnevich_leong_2017_inhomogeneous_shifted/corollary_1|Corollary 1]]
 (all constants printed, all irrational α) + Cauchy–Schwarz, one log worse.
 The corollary is carded (claims checked; proof not verified); its sum
@@ -183,18 +186,20 @@ are sub-Legendre, all 11 rung multiples.
    cheap-window lane (Gelfond–Schneider + Kronecker–Weyl) walls every
    finite-cap statement; the route routes AROUND the staircase via
    L579(iv) self-termination — it prices exits, never the regime.
-3. **Counting oscillates both ways, certified.** The one-sided
+3. **Counting: no one-sided bound is in sight.** The one-sided
    bounded-remainder criterion (Ying–Zheng arXiv:2210.08441
    [[../library/ying_zheng_2022_bounded_remainder/theorem_1_2|Theorem 1.2]] —
    one-sided boundedness of the local discrepancy iff a CF-divisibility
-   `k | q_{m+2n}` holds on a parity-anchored tail) certifiably FAILS at
-   L3's dyadic windows (odd `q_k` at both parities on the certified
-   ladder): the cheap-window counting function oscillates unboundedly in
-   BOTH directions — no bar design may assume one-sided-bounded
-   cheap-depth counts, and no enemy model may assume the reverse.
-   (Sharpens the Kesten unbounded-remainder record already held on the
-   quantization support material.) The criterion is carded (claims
-   checked; proof not verified); as printed it concerns the one-sided
+   `k | q_{m+2n}` holds on a parity-anchored tail) is an eventual
+   condition, so no finite ladder decides it at L3's dyadic windows: the
+   certified ladder has odd `q_k` at both index parities up to its last
+   indices, so no tail starting inside the certified range qualifies, but
+   two-sided unbounded oscillation of the cheap-window counting function
+   is the expected reading, not a certified one — no bar design may
+   assume one-sided-bounded cheap-depth counts, and no enemy model may
+   assume the reverse. (Extends the Kesten unbounded-remainder record
+   already held on the quantization support material.) The criterion is
+   carded (claims checked; proof not verified); as printed it concerns the one-sided
    interval `[0, c)` of `{jα}` with starting point `θ = 0` and `c = h/k`
    in lowest terms — the transfer to the symmetric window `‖jα‖ ≤ t` and
    the choice of a dyadic `k` are the route's steps, not the paper's.

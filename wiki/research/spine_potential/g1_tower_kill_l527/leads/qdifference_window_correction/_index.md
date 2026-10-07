@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:29:54Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction
@@ -106,14 +106,17 @@ lane an instrument).
 
 **D2 is RETIRED, negative.** The AMV primary (Amou–Matala-aho–Väänänen,
 Acta Arith. 127 (2007), 309–335, DOI 10.4064/aa127-4-2) is opened
-(CC-BY; the publisher's PDF is now the held file of the card named on
+(CC-BY; the publisher's PDF is the held file of the card named on
 the shelf above) and Theorem 5.1's window computed over its own free
 parameter:
-`sup_δ B(ρ₀)/A(ρ₀) = 1.0725` at the Tschakaloff parameters
-`(m, s) = (1, 1)`, shrinking monotonically in `m` — the window can
-never contain `ω₂ = L3 = 1.58496` at any `m`. Settled twice
-independently in the same sweep. R1's letter ("D2/D3 contain a p-adic
-window covering `ω₂ = L3`") is therefore DEAD on the D2 half; D3
+`sup_δ B(ρ₀)/A(ρ₀) ≈ 1.0725` at the Tschakaloff parameters
+`(m, s) = (1, 1)` (a maximum over a grid in δ, which the card
+reproduces from the printed formulas), shrinking in `m` along
+`m = 1, 2, 3, 4` at `s = 1` — no computed window comes near
+`ω₂ = L3 = 1.58496`; the decrease past `m = 4` is extrapolated, not
+proved. Settled twice independently in the same sweep. R1's letter
+("D2/D3 contain a p-adic window covering `ω₂ = L3`") is therefore DEAD
+on the D2 half; D3
 (Matala-aho, PRSE A 132 (2002)) remains window-untranscribed with the
 same expected loss profile (AMV cites its (3.22)–(3.28) as the engine
 and states its own H-dependence is worse than the explicit-Padé line).
@@ -124,8 +127,9 @@ Väänänen–Wallisser pair: Manuscripta Math. 65 (1989) — already
 imported and consumed on
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the
 ramp lead]] (page-image fidelity, exact-integer window certificates) —
-and J. Number Theory 39 (1991), 225–236, now primary-read there in
-full: measure strength `θ ≈ 48.93` at `(2/3, 2, D = 1)`, window
+and J. Number Theory 39 (1991), 225–236, read in full there by the
+lead's author (its card checks Theorem 1 alone): measure strength
+`θ ≈ 48.93` at `(2/3, 2, D = 1)`, window
 `γ = 1 − log2/log3 < (3−√5)/2` certified by `3^89 < 2^144` and
 `199² < 5·89²`. Both consume the `+1` in the integer coordinate `H₀`
 (the `n = 0` rung); ladder-exactness is met exactly on the ray. The

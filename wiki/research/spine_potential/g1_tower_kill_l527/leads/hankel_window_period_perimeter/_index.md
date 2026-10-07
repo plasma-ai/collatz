@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T15:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:37:30Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter
@@ -108,7 +108,7 @@ perimeter is not an artifact of one leg of (1.11).
   gives `Z(5,4) < (1/16 + 1/20)/9 = 1/80` and
   `Z(5,5) < (1/25 + 1/25)/9 = 2/225`, so
   `γ(3) < 3/32 + 1/80 + 2/225 = 829/7200` and
-  `T(3) < (7/8)/(2/3 − 829/7200) = 17200/11913 < 3/2 < log₂3` (last
+  `T(3) < (43/54)/(2/3 − 829/7200) = 17200/11913 < 3/2 < log₂3` (last
   step `3² > 2³`).
 
 ## THEOREM P2 — the period-to-points bridge: period `p` needs exactly `2p` points (candidate)
@@ -256,7 +256,7 @@ cyclotomic-dividend exponent
 | 6 | 0.056799950 | 0.208074207 | +0.151274256 | 3.663281 |
 
 **Period 2 costs a factor 2.2239 in the dividend exponent.** That is
-the flank's named missing object now, stated as a number rather than
+the flank's named missing object, stated as a number rather than
 as a wish: any push past period 1 must beat Rochev's
 `Σ_ℓ e_ℓ(n)φ(ℓ)` asymptotics by that factor at `m = 4`, or must
 weaken (1.13) itself (Rochev's own Remarks 1.1 and 1.2 weaken it when
@@ -308,8 +308,8 @@ conditioned on `H1(w)`, so the quadrant widening is real progress
 only where `H1` holds. **For which positive `(d₀,g₀,c,h)` does `H1`
 hold for the R1 word — in particular off the corridor, where the
 orbit does not diverge?** This is positional and decidable per
-`(c,h)` from L577(C)'s closed anchor form and one-block recursion
-`Q_r = max(0, 3d′ − 2g, Q_{r′} − 2(d′+g))`; it is R1(c)'s territory
+`(c,h)` from L577(B)'s closed anchor form and L577(C)'s one-block
+recursion `Q_r = max(0, 3d′ − 2g, Q_{r′} − 2(d′+g))`; it is R1(c)'s territory
 on the frozen ramp lead. **P6 answers it exactly:** `WordH1` holds
 iff `3c > 2h`, so H1 holds off-corridor exactly on
 `log₂3 − 1 < h/c < 3/2`, for every `(d₀,g₀)`.
@@ -376,11 +376,13 @@ off-corridor `λ = 1`), and finite binary support would force
 2. **The off-corridor band `log₂3 − 1 < h/c < 3/2` is inhabited
    TIF\*_min territory:** there `WordH1` holds while DIV\* fails
    (R1(c)'s recorded DIV\* characterization; divScale bit-drift probe
-   in the evidence). These are the first concrete words witnessing
-   that TIF\*_min's DIV\*-drop is a STRICT hypothesis widening on
-   abstract words — the kernel's hypothesis-pair collapse
-   (`WordH1 → DivStar` on realized words) does not extend off the
-   realizer slice.
+   in the evidence). These are concrete words, with pd positions
+   recurring, witnessing that TIF\*_min's DIV\*-drop is a STRICT
+   hypothesis widening on abstract words — the kernel's
+   hypothesis-pair collapse (`WordH1 → DivStar` on realized words)
+   does not extend off the realizer slice. L601 records a pd-free
+   word whose `WordH1` holds vacuously while DIV\* fails; the R1
+   words show the same with `WordH1` holding non-vacuously.
 3. For `h/c ≥ 3/2`, H1 fails and TIF\*_min says nothing — the
    quadrant closure's irrationality there is true (conditional) but
    is not TIF\*_min currency. Do not book it as family coverage

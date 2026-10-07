@@ -6,14 +6,14 @@ desc: |
   kernel-decide pattern (census checker + proved soundness chain +
   strong induction, no mathlib, no native_decide) has been built to
   H(2^20) (recorded, not re-run here); its projected ladder reaches
-  a kernel floor near 2^48 — below the unverified 2^71/2^74 sweeps,
+  a kernel floor near 2^48 — below the program-reliance 2^71 floor,
   but of strictly higher warrant grade than any floor this claim can
   cite.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T23:01:20Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:45:25Z
 ---
 
 # research/g0_cycles/conditional_cycle_length_floor_l4/doors/kernel_verified_floor
@@ -22,13 +22,15 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**What it gives this claim.** The m >= 92 clause consumes a
-verification floor at program-reliance grade (C++ sweeps; the
-program-reliance rider is explicit in _proof.md). No kernel-verified
-Collatz convergence floor exists anywhere; this door's route
-produces one — "every 1 <= n < N reaches 1" as a genuine kernel
-theorem — so the floor premise, at whatever height the ladder is
-verified, stops being the weakest link in the warrant chain.
+**What it gives this claim.** Both conclusions consume a
+program-reliance verification floor: the K > 1.375*10^11 conclusion
+takes the Barina 2^71 floor as hypothesis (i), and the m >= 92 clause
+runs Hercher's Theorem 23 at his Definition-4 floor 695*2^60 (both
+pinned in _proof.md). The corpus cites no kernel-verified Collatz
+convergence floor; this door's route produces one — "every
+1 <= n < N reaches 1" as a genuine kernel theorem — so the floor
+premise, at whatever height the ladder is verified, stops being the
+weakest link in the warrant chain.
 
 **The landed pattern (recorded, not re-run here).** A standalone
 Lean module: census checker plus a proved soundness chain plus a
@@ -42,10 +44,11 @@ walls of this area.
 
 **The ladder and its cost.** H(2^32) at roughly two core-days; H(2^40)
 and H(2^48) at successive computational rungs. A kernel floor at ~2^48
-does not reach the 2^71 premise of the current m <= 91 closure —
-the door's honest gap — but every rung raises the
-kernel-conditional variant of this claim, and the chunk pattern is
-the same one the Lean phase needs for any census-shaped plank.
+reaches neither the 2^71 premise of the K-threshold conclusion nor
+the 695*2^60 floor of the m <= 91 closure — the door's honest gap —
+but every rung raises the kernel-conditional variant of this claim,
+and the chunk pattern is the same one the Lean phase needs for any
+census-shaped plank.
 
 **First test.** Package the full 16-chunk H(2^20) plus
 census-additivity as one importable module; then H(2^32).

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T06:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:17Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates
@@ -50,9 +50,10 @@ printed as "cannot avoid the residue classes of 2, 3, 4, 6 modulo 8"
 for trajectories of C, and the i.o.-free reading by tail-invariance is
 this route's gloss, not the print's. The unary-negative theorem is
 [[../library/yolcu_aaronson_heule_2021_automated_collatz/theorem_3_10|arXiv Theorem 3.10]]
-(long version only), stated for Zantema's unary system Z and natural
-matrix interpretations; nonexistence for the mixed-base system T is
-left open in print.
+with Theorem 3.8 (arXiv page 15) as its direct form (long version
+only), stated for Zantema's unary system Z and natural matrix
+interpretations; nonexistence for the mixed-base system T is left
+open in print.
 
 **The mechanism.** Encode the corner all-odd/low-lift quota system
 and the mod-8 demand-restricted system as nondeterministic exact

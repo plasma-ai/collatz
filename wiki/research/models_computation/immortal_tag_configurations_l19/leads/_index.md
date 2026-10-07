@@ -11,7 +11,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T01:54:52Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads
@@ -37,9 +37,9 @@ frontier rows beyond the modulus band; and the print absences
 
 [[research/models_computation/immortal_tag_configurations_l19/leads/immortality_tradition_citations/_index|immortality_tradition_citations/]]: Open lead: the novelty door's charged search pinned to three
 verified citations. Hooper 1966 founds the mortality tradition --
-Turing-machine immortality is undecidable, the exact phenomenon
-L19 exhibits for D; Kari-Ollinger 2008 push undecidability into
-reversible machines and 1-D cellular automata; Wang 1963 is the
+Turing-machine immortality is undecidable; L19 exhibits that
+property, immortality, for D; Kari-Ollinger 2008 push it into
+reversible machines and reversible 1-D cellular automata; Wang 1963 is the
 tag/lag-system frame the door names. Attribution baseline plus
 candidate census techniques past start length 14; extends the
 shelf's held De Mol 2009 input to the tradition.

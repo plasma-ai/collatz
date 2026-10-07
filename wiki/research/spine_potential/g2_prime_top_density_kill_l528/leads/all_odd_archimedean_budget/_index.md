@@ -6,14 +6,14 @@ desc: |
   the depth-2 letter density. The parity carrier is EXACTLY critical
   and EXACTLY depth-symmetric (finite exhaustion); supercriticality
   forces density > p* = 0.70951 asymptotically (elementary). Measured
-  all-odd ceiling ~0.50. Replaces the door's renewal-law target with a
+  all-odd ceiling ~0.50-0.53. Replaces the door's renewal-law target with a
   density inequality carrying 0.18 of slack.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T22:00:59Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:30:13Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/all_odd_archimedean_budget
@@ -38,6 +38,10 @@ remains tier 0.
 
 **Tier 0 (author-recorded).** Rungs are stated per clause below and
 differ; nothing here is asserted above the rung its evidence supports.
+(M1) and (M2) had one non-author adversarial pass, recorded on 2026-08-05
+in the verification_record: (M1)'s census survived and its consequence
+sentences were refuted as stated (fenced below); (M2) was not refuted. No
+tier is asserted.
 
 Notation and the parity law are the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/parity_transfer_law/_index|parity_transfer_law]]
@@ -119,12 +123,13 @@ density never exceeds `p* - ε` cannot exceed**
 The margin is a finite budget: it buys hops at a fixed exchange rate
 set by the density deficit.
 
-The same constant reappears on the 2-adic side: `p*` is the lower
-endpoint of the conductor-tail exponent bound
-`theta = Delta/S ∈ [1/log_2 3, 2/3]` that
+The same constant reappears on the 2-adic side: with
+`theta = Delta/S = (1+p)/(2+p)`, the density `p = p*` gives exactly
+`theta = 1/log_2 3`, the lower endpoint of the conductor-tail exponent
+range `theta ∈ (1/log_2 3, 2/3]` that
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]]
-carries for every supercritical pattern — the endpoint is attained
-exactly at the critical density `p = p*`.
+carries for every supercritical pattern — the endpoint is approached
+as `p` decreases to `p*` and is attained by no supercritical pattern.
 
 ## (H) The measured all-odd density ceiling
 
@@ -185,7 +190,7 @@ inequality**:
 > `p* = 0.70951…`.**
 
 Strictly weaker, and better-conditioned in three ways: measured slack
-is ~0.18 (ceiling near 0.50 against a 0.7095 threshold), so a proof may
+is ~0.18 (ceiling 0.50-0.53 against a 0.7095 threshold), so a proof may
 be lossy by a wide margin and still close; (M1b) is an exact finite
 theorem in the relevant coordinates (exact depth symmetry at the
 carrier — per (M1)'s record it does not by itself decide whether the

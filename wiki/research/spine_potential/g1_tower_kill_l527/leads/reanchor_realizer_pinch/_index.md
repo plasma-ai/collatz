@@ -2,9 +2,9 @@
 name: research/spine_potential/g1_tower_kill_l527/leads/reanchor_realizer_pinch
 desc: |
   The quantitative re-anchor/realizer pinch: what strong H1 costs on
-  the integer slice, both constants optimal; candidate proofs, tier 0.
-  THEOREM P: a deep pd re-anchor after every zero, height floor mu^L;
-  mu sharp, c_* unimprovable. THEOREM T's cascade tower meets strong
+  the integer slice, both constants optimal for their routes; candidate
+  proofs, tier 0. THEOREM P: a deep pd re-anchor after every zero,
+  height floor mu^L; mu sharp, c_* the balance point of its route. THEOREM T's cascade tower meets strong
   H1 and DIV*, lock vacuous, so lock-based exclusion is family-bound
   (LEMMA R) and the successor demand collapses to 2-adic digit
   forcing. Least realizers sit at nearly full cylinder scale: the
@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T13:20:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T20:36:25Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/reanchor_realizer_pinch
@@ -158,7 +158,7 @@ mod `2^N`, so the least nonnegative realizer of the L3 cascade prefix is
 `m_0 = (−C_N 3^{−O_N}) mod 2^N`, computable exactly and audited by running `T`
 forward from `m_0` and comparing parity words (all rows pass).
 
-| `L` | `N` | `q` | `⌊log₂(m_0+1)⌋` | `⌊log₂ 2^L(2/3)^q⌋` | slack | `log₂(m_0)/N` |
+| `L` | `N` | `q` | `⌊log₂(m_0+1)⌋` | `⌈log₂ 2^L(2/3)^q⌉` | slack | `log₂(m_0)/N` |
 |---|---|---|---|---|---|---|
 | 10 | 23 | 9 | 22 | 5 | 17 | 22/23 |
 | 30 | 73 | 37 | 71 | 9 | 62 | 71/73 |
@@ -166,6 +166,11 @@ forward from `m_0` and comparing parity words (all rows pass).
 | 300 | 749 | 438 | 748 | 44 | 704 | 748/749 |
 | 1000 | 2498 | 1485 | 2496 | 132 | 2364 | 1248/1249 |
 | 3000 | 7498 | 4483 | 7497 | 378 | 7119 | 7497/7498 |
+
+The fifth column is the driver's bit-length difference of numerator and
+denominator, which on these rows is the ceiling of the logarithm (the floor
+is one less, e.g. `⌊log₂ 2^{10}(2/3)^9⌋ = ⌊4.735⌋ = 4`); the header read
+`⌊·⌋` until 2026-10-07, when it was corrected, the values unchanged.
 
 On the words that make (2) tight, the least integer realizer sits at nearly the
 full cylinder scale `2^{N−1}` with `N ≈ 2.5L`, against the `≈ 0.123L` bits (2)

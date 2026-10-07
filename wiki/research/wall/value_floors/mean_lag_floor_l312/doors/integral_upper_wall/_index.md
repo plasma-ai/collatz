@@ -2,8 +2,8 @@
 name: research/wall/value_floors/mean_lag_floor_l312/doors/integral_upper_wall
 desc: |
   What a kill through the surviving reader still needs: a
-  committed wall bounding R_J (equivalently the inter-chain lag
-  mean) ABOVE on integral orbits, forcing limsup mean-lag < tau
+  committed wall bounding R_J (or the inter-chain lag mean)
+  ABOVE on integral orbits, e.g. forcing limsup mean-lag < tau
   against the floor. A segment-pricing question -- can an
   integral divergent cap-2 orbit sustain mean lag >= tau? --
   living on the corridor terrain, not a reader-shape question.
@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:44:47Z
 ---
 
 # research/wall/value_floors/mean_lag_floor_l312/doors/integral_upper_wall
@@ -25,8 +25,10 @@ updated: 2026-09-05T00:54:50Z
 floor direction: divergence at the cap-2 corridor forces
 limsup mean-lag >= tau = 3c/(2c-3). A kill closes the pincer from
 the other side -- an integral upper wall: prove that every
-integral orbit in the regime keeps R_J bounded above,
-equivalently forces limsup inter-chain mean lag < tau. The two
+integral orbit in the regime keeps R_J bounded above, or the
+stronger form, that it forces limsup inter-chain mean lag < tau
+(which bounds R_J above; the converse fails, since the chain term
+-3C_J can absorb an inter-chain mean at or above tau). The two
 jaws are incompatible, so the pincer would kill divergence in the
 cap-2 flat-return regime outright.
 

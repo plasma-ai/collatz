@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-10-07T20:54:54Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -32,7 +32,7 @@ Archimedean supercriticality condition make incompatible demands on
 the depth-2 letter density. The parity carrier is EXACTLY critical
 and EXACTLY depth-symmetric (finite exhaustion); supercriticality
 forces density > p* = 0.70951 asymptotically (elementary). Measured
-all-odd ceiling ~0.50. Replaces the door's renewal-law target with a
+all-odd ceiling ~0.50-0.53. Replaces the door's renewal-law target with a
 density inequality carrying 0.18 of slack.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/_index|band_deficit_partition/]]: The bridge's archimedean deficit in L528's coordinates, and the
@@ -231,11 +231,12 @@ j = 16; the duplicate-values control breaks the cap. KILL-W itself
 (the summable shave under Div + CT + H2) remains untested: finite
 convergent realizers cannot satisfy its antecedent.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/_index|ladder_slicing_two_base_repulsion/]]: Sketch-map: the coset-minimum reduction casts the bounded-depth
-residual as two-base digit structure of one rational family at
-S-unit conductors — the grammar of Shmerkin–Wu–Yu slicing,
-two-base repulsion free of linear-forms input. Six links: two
-held, one held-as-source, three gaps with owners. The link-4
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/_index|ladder_slicing_two_base_repulsion/]]: Sketch-map: the coset-minimum reduction, if its inventory theorem
+lands, casts the bounded-depth residual as two-base digit structure
+at S-unit conductors — the grammar of Shmerkin–Wu–Yu slicing,
+two-base repulsion free of linear-forms input. Six links: one held,
+one held in part (L568's reduction is conditional), one
+held-as-source, three gaps with owners. The link-4
 opening instantiation is refuted (no three-rung pump; a rung-8/9
 residue survives); link 6 is specified to Yu's Theorem 1.5
 windowed band-count, gated by the profiles' dimension sum.

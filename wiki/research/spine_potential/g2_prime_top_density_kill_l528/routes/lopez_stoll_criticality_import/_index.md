@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dead
 created: 2026-08-01T06:58:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:30:38Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import
@@ -36,7 +36,10 @@ proof of Theorem 1 breaks at its R-to-2-adic bridge: verdict, brick, and
 reopening conditions in the closing grave section. The quotation of
 Theorem 1 below is corrected of record — the source states a liminf, not
 a limit — and the route's kill logic survives that repair unchanged; what
-dies is the import, on the broken bridge.
+dies is the import, on the broken bridge. On 2026-10-07 the Monks–Yazinski
+Theorem 2.7(a) bracket below was corrected to the print's
+`ln2/ln(3 + 1/m)` form, and the posed audit's arms and Lemma 23 were
+restated with the lower limit the print uses.
 
 An audit-then-import route: the strongest published-adjacent statement
 the prior-art reading surfaced, whose soundness would collapse the
@@ -56,7 +59,7 @@ strengths (h = ones among the first ℓ parity letters):
 2. **Published, journal.** Monks–Yazinski, Discrete Math. 275 (2004),
    Theorem 2.7(b): the same lower bound for every divergent
    `x ∈ Q_odd`; Theorem 2.7(a) brackets the eventually-cyclic case by
-   `ln2/(ln3 + 1/m) ≤ lim h/ℓ ≤ ln2/(ln3 + 1/M)` (m, M the extreme
+   `ln2/ln(3 + 1/m) ≤ lim h/ℓ ≤ ln2/ln(3 + 1/M)` (m, M the extreme
    cycle elements).
 3. **UNPUBLISHED manuscript.** López–Stoll, "The 3x+1 Periodicity
    Conjecture in R" (arXiv 2101.12747, v1 January 2021, no revisions,
@@ -95,18 +98,20 @@ earns. This subsumes the single-germ kill of
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/fifth_wall_kick_forcing/_index|fifth_wall_kick_forcing]]
 on this family — which is precisely why suspicion is the correct
 prior: a sound proof of this strength has sat unpublished and
-apparently uncited for five years. Refutation-first is the required
+apparently uncited since its January 2021 posting. Refutation-first is the required
 posture.
 
 ## Posed sub-problem (the route IS the audit)
 
 Fresh-context adversarial audit of López–Stoll Theorem 1, Lemmas
-18–26 (the §6 chain), refutation-first. The named audit surfaces, in
-suspicion order: (a) the upper-bound arm (`lim sup h/ℓ ≤ log₃2` for
-divergent rational orbits) — the lower arm is the standard Lemma 19
-convergence argument and matches the published chain, so any gap
-likely lives where equality is forced; (b) Lemma 23 (existence of
-`Φ_R(v)` for `lim h/ℓ > log₃2`) and Lemma 26 (accumulation points of
+18–26 (Lemma 18 closes §5; Lemmas 19–26 are the §6 chain),
+refutation-first. The named audit surfaces, in suspicion order: (a) the
+upper-bound arm (`lim inf h/ℓ ≤ log₃2` for divergent rational orbits) —
+the lower arm is the proof's `<` case, which cites Monks–Yazinski Theorem
+2.7(b) and matches the published chain (Lemma 19 is the manuscript's own
+convergence form of that bound), so any gap likely lives where equality
+is forced; (b) Lemma 23 (existence of `Φ_R(v)` for
+`lim inf h/ℓ > log₃2`) and Lemma 26 (accumulation points of
 the orbit of `Φ_R(v)`) — whether "accumulation points" delivers
 `∉ Q_odd` at the claimed generality; (c) the R-to-2-adic transport
 steps (15)/(16). Fork, both arms priced: the proof SURVIVES → import
@@ -201,8 +206,9 @@ Lemma 26's proof constructs the set whose accumulation points it takes, and
 membership in `Q_odd` is unambiguous.  This neither refutes Theorem 1
 (whose hypothesis, a divergent rational trajectory, no witness meets —
 every witness's genuine orbit is finite) nor contradicts Monks–Yazinski
-Lemma 3.2 (whose hypothesis, an infinite genuine orbit, no witness meets
-either).  It witnesses the grave's verdict at a named line: a defect in the
+Lemma 3.2 (which says the genuine orbit of an `x ∈ Q_odd` meets every
+bounded real interval in finitely many points; every witness's genuine
+orbit is finite and satisfies it).  It witnesses the grave's verdict at a named line: a defect in the
 proof, not in Theorem 1's statement.  The head-grafted witness of the
 Lemma-24 adjudication below is a sixth instance: `ζ = −2660/473 ∈ Q_odd`
 with the same invariant-interval accumulation structure beyond its head.

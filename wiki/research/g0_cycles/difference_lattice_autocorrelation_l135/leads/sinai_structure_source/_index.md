@@ -7,14 +7,14 @@ desc: |-
   printed as Theorems 5.1(iii) and 5.2 of the held
   Kontorovich-Lagarias restatement. Run-start separation is the
   all-ones specialization; identifying the class as -1 mod 2^k is a
-  one-line computation. Verified at source grade, Part B demotes to
-  a citation without content change.
+  one-line computation. The print covers positive run starts prime
+  to 3 only; negative and 3-divisible starts need a separate line.
 tags: []
 sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:01Z
 ---
 
 # research/g0_cycles/difference_lattice_autocorrelation_l135/leads/sinai_structure_source
@@ -23,7 +23,10 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open.**
+**Status: open.** On 2026-10-07 this page's account of the printed
+theorem's scope was corrected: it covers positive run starts prime to 3
+only, so this lead alone does not demote all of Part B to a citation
+(see the domain caution below).
 
 **Where it points.**
 [[theory/g0_cycles/L135_difference_lattice_autocorrelation/_index|L135]]'s
@@ -77,7 +80,12 @@ accelerated map U (corpus Syr) on Pi = {n : gcd(n, 6) = 1}, while
 Part B is stated for T; a T-run of length >= k is the all-ones
 Syracuse word of length k - 1, so the specialization crosses the
 T <-> Syr dictionary that L135's halo-law provenance paragraph
-already carries.
+already carries. Domain caution: the printed theorems concern the
+positive integers prime to 6, while Part B is sign-uniform and covers
+every odd run start. The citation therefore covers positive run starts
+prime to 3 only; negative starts (the -17 cousin cycle, Part B's
+sharpness witness, is negative) and starts divisible by 3 keep the
+corpus's own one-line computation.
 
 **What it buys toward G0.** Settling the rider demotes Part B to a
 citation without content change, per the rider's own discharge
@@ -95,6 +103,7 @@ reconciliation (at the word (1)^(k-1) the theorem's modulus is
 6 * 2^(k-1) per eps, and the two eps-classes glue by CRT to exactly
 {z == -1 mod 2^k} on Pi). The held Kontorovich--Lagarias scan
 suffices for the printed statement; on success, file the citation
-on L135 and demote Part B. The Sinai primary text is absent from
+on L135 for positive starts prime to 3, with the remaining starts
+kept on L135's own computation. The Sinai primary text is absent from
 library and wants an acquisition row on the stochastic-models
 shelf if the 2003 paper is to be the cited source.

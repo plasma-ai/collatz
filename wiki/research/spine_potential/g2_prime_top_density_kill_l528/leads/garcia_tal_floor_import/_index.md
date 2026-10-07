@@ -15,7 +15,7 @@ sources: []
 research_state: ready
 review_status: reviewed
 created: 2026-07-30T05:41:20Z
-updated: 2026-10-07T19:43:04Z
+updated: 2026-10-07T20:36:50Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import
@@ -120,7 +120,7 @@ ledger records that tier.
   [[theory/g2_divergence/L393_exact_factorization/_index|L393]](a), FLOOR also
   empties the (R_p -> infinity, divergent-sum) cell, which is kill(FD).
   Clauses (a)+(b) of L393 carry a tier-1 fragment warrant, the owner's grade
-  on two independent fresh-context cycles cited by revision on L393's card;
+  on two independent fresh-context cycles cited by date on L393's card;
   the L393 row stays tier 0 because clauses (c)+(d) have no independent
   verification. The kill(FD) reading rests on L683 (tier 0) and clause (a)'s
   fragment warrant, inherits that standing, and takes no tier from the L393
@@ -176,7 +176,7 @@ mean, not in GT(6).
 - The seam instruments on this ladder (the
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/_index|reset-toll]]
   / [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even-bank]]
-  instruments and the two fence leads) is crossed, not contradicted: those
+  instruments and the two fence leads) are crossed, not contradicted: those
   fence ledger-level exclusions, while this import consumes global arithmetic
   (the paper's census), exactly the escape class the fences name.  The forced
   package and the moved convergent-ledger corner are filed at

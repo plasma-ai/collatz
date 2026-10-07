@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/leads
@@ -21,8 +21,8 @@ invariants as functions, and if the positive-cycle census identity
 holds, the tautological and harmless presentations are pointwise
 equal, while if it fails the CLOSED branch is vacuous. The
 admissibility theorem the clause seems to demand cannot exist as
-posed. Two amendments proposed for the owning program. Tier 0
-(candidate proof awaiting adversarial audit).
+posed. Two amendments proposed; the door's bar records Amendment A
+as taken. Tier 0 (candidate proof awaiting adversarial audit).
 
 ***
 

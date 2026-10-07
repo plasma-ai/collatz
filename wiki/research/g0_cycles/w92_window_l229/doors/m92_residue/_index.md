@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:30:02Z
 ---
 
 # research/g0_cycles/w92_window_l229/doors/m92_residue
@@ -52,9 +52,10 @@ pinned three ways:
 - its composition contains blocks of both signs
   ([[theory/g0_cycles/L231_corner_both_signs_duty/_index|L231]],
   unconditional at the cell given the pinned CF facts);
-- the harmonic mean of its odd elements equals
-  q'/(3 Lambda(q')) = 7.700928e41 = 2^139.14, forcing a maximal element
-  at or above 2^139.14 while the minimum sits below 2^73.87
+- the harmonic mean of its odd elements is pinned, at relative width
+  2^-73, to q'/(3 Lambda(q')) = 7.700928e41 = 2^139.14, forcing a
+  maximal element at or above 2^139.14 while the minimum sits below
+  2^73.87
   ([[theory/g0_cycles/L232_corner_harmonic_mean_pin/_index|L232]]);
 - (M92) is equivalent, by the exact local dictionary at places 2 and 3,
   to a word-realization statement: no admissible corner word V has its
@@ -87,9 +88,11 @@ without excluding anything:
   the reason per-candidate testing inside the window is bound by
   orbit length (the largest minima force orbits at the scale of A).
 - Both constraints are simultaneously satisfiable by real chain
-  templates at every scale (the real relaxation of L5 supplies them),
-  so the counting side stays open: the profile is a description of the
-  object (M92) must kill, not an obstruction to its existence.
+  templates at every scale (the real relaxation of L5 in miniature;
+  L5's own equal-element templates sit at large upper convergents, not
+  at this cell), so the counting side stays open: the profile is a
+  description of the object (M92) must kill, not an obstruction to its
+  existence.
 - The counting ledger: words at (m, K, A) = (92, q', p') number about
   2^{1.1e4} compositions, against the modulus Delta = 2^{p'} - 3^{q'}
   of size |Delta| ~ 2^{3.2592e20} (certified enclosure log2 Delta in

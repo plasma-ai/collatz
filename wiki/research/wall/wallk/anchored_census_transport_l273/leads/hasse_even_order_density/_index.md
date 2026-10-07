@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:57:13Z
 ---
 
 # research/wall/wallk/anchored_census_transport_l273/leads/hasse_even_order_density
@@ -23,8 +23,9 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open.** Published anchor (statement shape verified against
-the published form, cited as tier-0 context, not refiled): H. Hasse,
+**Status: open.** Published anchor (cited as tier-0 context, not
+refiled; with no held copy, the statement is not checked against the
+print here): H. Hasse,
 "Über die Dichte der Primzahlen p, für die eine vorgegebene
 ganzrationale Zahl a ≠ 0 von gerader bzw. ungerader Ordnung mod. p
 ist", Mathematische Annalen 166 (1966), 19-23. For a = 2 the density

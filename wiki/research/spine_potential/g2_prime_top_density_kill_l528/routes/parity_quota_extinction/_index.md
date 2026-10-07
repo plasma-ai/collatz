@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T00:44:42Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T20:55:18Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction
@@ -103,7 +103,7 @@ twin the same display vanishes exactly at the realized b = 1 ray
 π = (2,2,2,1), z\* = −7256/139, 139 = 3⁷ − 2¹¹, compliant valuation
 census (`evidence/main.py`). The per-pattern compliance census is the
 cheap decider: a pattern whose census empties has its strict channel
-dead outright — and the census is now exhaustive at period ≤ 8 with
+dead outright — and the census is exhaustive at period ≤ 8 with
 zero empty channels (12/12 rotation classes compliant; see the
 spectral section below), so the negative-rail family is systematic in
 this range. Ride length identifies with L568's zero-run dictionary
@@ -151,10 +151,9 @@ The honest
 reformulation gap: a finite operator faithful to positive canonical
 integers must encode the cone/conductor exclusion of ALL negative
 periodic rails — no finite replacement state space or normalized
-edge-weight law is currently defined; fuel truncation alone cannot do
-it.
+edge-weight law is defined here; fuel truncation alone cannot do it.
 
-The definition-level gap is now closed in the negative direction for
+The definition-level gap is closed in the negative direction for
 the natural quotient class (`evidence/cylinder_obstruction.md`,
 `evidence/probe_cylinder_obstruction.py`). Cylinder lemma
 (candidate-proof note, exhaustively machine-checked below): for any
@@ -188,7 +187,7 @@ have no finite positive word) at the price of a countably infinite
 configuration space; that re-aim is docked at
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/_index|yah_termination_certificates]].
 
-The period ≤ 8 compliance census is now exhaustive
+The period ≤ 8 compliance census is exhaustive
 (`evidence/util/pattern_census.json`, `evidence/util/side_legs.py`):
 76 primitive supercritical words, 12 rotation classes, all 12
 compliant, zero empty strict channels — every class's unique negative

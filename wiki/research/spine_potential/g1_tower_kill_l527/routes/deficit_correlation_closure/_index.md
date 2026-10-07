@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T22:46:36Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:30:09Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure
@@ -414,8 +414,8 @@ Instruments:
   (A1) and survival-comparability (A2), both finite checks at fixed
   `(V, k)` on the certificate's own matrix (primitivity; empirical
   minorization constants swept in the horizon; stability in `k`) — with
-  three cautions from the card: (A1)/(A2) and Theorem 1.1 were verified
-  in arXiv v1 and v2 only, the PTRF print being unverified; the paper's
+  three cautions from the card: (A1)/(A2) and Theorem 1.1 were read
+  in arXiv v1 and v2 only, the PTRF print being uninspected; the paper's
   process is continuous-time (`t ≥ 0`) where the chain here is
   discrete-time, with no discrete-time restatement in the pages read;
   and (A2) is a condition for all `t ≥ 0`, so "finite check at fixed
@@ -533,9 +533,10 @@ merely-unbounded depths.
 
 - Frontier reconciliation: the exact integer witnesses on
   [[research/spine_potential/g1_tower_kill_l527/leads/weld_deficit_certificate/_index|weld_deficit_certificate]]
-  (least-witness frontier, exhaustive envelope through 2.32·10^11) and
+  (least-witness frontier over the exhaustive envelope `[1, 6·10^10)`,
+  threshold 22 dry through `2·10^11`) and
   [[research/spine_potential/g1_tower_kill_l527/leads/rooted_growth_certificate/_index|rooted_growth_certificate]]
-  (rooted witnesses through threshold 25; V = 26 first unresolved)
+  (rooted witnesses through threshold 27; V = 28 first unsettled)
   supersede this page's constructed V = 5 and V = 7 witnesses as the
   supply frontier of record. The rooted instrument this route names is
   built on the latter lead, where the width identity and freeze theorem
@@ -642,5 +643,12 @@ rate law is the same certificate family as forward existence
 (seed-dependent budget); this is a decision law with a seed-free
 site-local budget. Kernel: `d3Term_le_bound` is the global bound; this
 is its localization. Verification state: author-recorded; an
-attached author-side audit SURVIVED — a rung confirmation, never a tier; the
-audit record itself is not retained in the repository.
+attached author-side audit SURVIVED — a rung confirmation, never a tier; that
+audit's record is not retained in the repository. An isolated fresh-context
+adversarial pass over this package as of 2026-08-01 is retained as the
+verdict of record in
+[evidence/verify/](evidence/verify/_index.md) (graded accepted): it refuted
+two filed surfaces as stated — a pinned decimal `12.2394…`, replaced by the
+certified bracket above, and an ungated site count, since gated — while the
+violating-offset certificate, the `< 12.24·log₂H` horizon, the corollaries
+and the `Z₂` fence survived. No tier move.

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T01:20:48Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:38:24Z
 ---
 
 # research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/cycle_lineage_prior_pass
@@ -29,9 +29,9 @@ measured against this claim's exclusions and their route-level kin
 [[research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|L427's
 route]]; the stretch/exit vocabulary on
 [[research/g1_tower/shared_break_ledger_l428/routes/stretch_exit_block_form/_index|L428's
-route]]). Sources fetched with byte provenance (hashes inlined in the
-transcription sections of the underlying reports; the durable facts are
-restated here): Steiner 1977 and the Qx+1 twins (1981), Simons 2005,
+route]]). Sources read as primaries (the underlying reports are not
+retained in this repository; the durable facts are restated here):
+Steiner 1977 and the Qx+1 twins (1981), Simons 2005,
 Simons–de Weger (m ≤ 68 printed 2005; v1.44 m ≤ 75), Hercher 2023
 (m ≤ 91), Eliahou 1993 via substitutes with Halbeisen–Hungerbühler 1997
 primary.
@@ -105,8 +105,8 @@ the mechanism's absence from the literature, at exactly the Mersenne
 sign-site this claim reads as a resource. Any novelty language on this
 claim's card must name the conditional (Rozier–Terracol) and
 measure-side (Kontorovich–Miller) contacts; with that naming, the
-S-unit-scope novelty embargo's factual basis is discharged — the card
-flag itself is the card owner's pen. The claim's novelty flag rests
+S-unit-scope novelty embargo's factual basis is discharged, and the
+flag itself is set on the card. The claim's novelty flag rests
 on the lineage half, the
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|Evertse
 fidelity pass]], and this verdict, with the contact-naming discipline

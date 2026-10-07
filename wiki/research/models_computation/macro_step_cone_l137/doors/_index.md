@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:01:26Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/models_computation/macro_step_cone_l137/doors
@@ -32,7 +32,7 @@ evidence/verify/ as a frozen verify leg, re-run whenever this
 claim's verification is reassessed.
 The pair's decision of record stays by-theorem. Remaining delta:
 the statement-level recount of the grid as 32 certificate-backed
-cells, which amends the verified statement and so waits on a
+cells, which amends the statement of record and so waits on a
 fresh verdict.
 
 [[research/models_computation/macro_step_cone_l137/doors/refute_the_cone/_index|refute_the_cone/]]: Walled attack brief against L137: table re-derivation, sub-cone

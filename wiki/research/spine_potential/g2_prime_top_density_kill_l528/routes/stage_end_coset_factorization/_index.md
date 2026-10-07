@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T00:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:49:06Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/stage_end_coset_factorization
@@ -189,7 +189,8 @@ bounded-height multiplicands and Yu's
 bound, in the first-consequence form of page 190, is unconditional
 (card claims checked; that consequence needs neither (1.5), (1.15) nor
 independence, while the Main Theorem needs all three and Theorems 1–4
-need (1.5) and (1.15); this route records only that unconditional bound
+need (1.5) and (1.15); the print states it and omits its deduction from
+Theorem 3, page 194; this route records only that unconditional bound
 and names no carrier); the computable crossover where
 the adaptive union wall
 (L260/L261) overtakes the Yu bound is either the counterexample shape

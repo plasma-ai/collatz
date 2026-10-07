@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T11:29:20Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:18Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/pd_predecessor_closure
@@ -171,11 +171,14 @@ finite support), which is not in hand.
 What the closure buys, stated against the alternative: the direct
 route through the same S-unit lemma needs a recurrence hypothesis —
 infinitely many consecutive `A_V` intervals of bounded odd-run count —
-for which no proof exists, and against which the L582 many-run word
-family `000 11 0^{g_1} 11 … 11 00` (`g_i ∈ {1,2}`) is an explicit
-word-level obstruction: bounded depth and pd status do not locally
-bound the run count between consecutive depth-0 pd checkpoints. On the
-evidence battery that run count reaches 31 at `V = 0`, against `M = 1`
+for which no proof exists, and against which the many-run word family
+`000 11 0^{g_1} 11 … 11 00` (`g_i ∈ {1,2}`) of
+[[research/g2_divergence/exact_factorization_l393/leads/wave_minima_sunit_count/_index|wave_minima_sunit_count]],
+each finite member completed to a convergent orbit by
+[[theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]],
+is an explicit word-level obstruction: bounded depth and pd status do not
+locally bound the run count between consecutive depth-0 pd checkpoints. On
+the evidence battery that run count reaches 31 at `V = 0`, against `M = 1`
 for the closure route. The closure removes the hypothesis rather than
 proving it.
 

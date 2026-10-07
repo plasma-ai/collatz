@@ -15,7 +15,7 @@ research_state: closed
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-30T22:00:59Z
-updated: 2026-10-02T20:14:43Z
+updated: 2026-10-07T20:43:12Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill
@@ -397,8 +397,8 @@ and
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/evidence/verify/rereview_grade|rereview_grade]],
 and the grade's outcome is review status reviewed and research state closed
 with outcome resolved. The section 3 theorem is refutation-failed in every
-step, (i) to (v), with its one unstated bound `0 < c' < 3^v` now written
-out; its inputs (U0) to (U3) and (C1) to (C3) of sections 1 and 2 are
+step, (i) to (v), with its one unstated bound `0 < c' < 3^v` written out
+in step (ii); its inputs (U0) to (U3) and (C1) to (C3) of sections 1 and 2 are
 refutation-failed by exact-rational and exhaustive legs structurally
 different from the filed gate (every unit coset of `⟨8⟩` modulo `3^v` for
 `v ≤ 8`; every odd state at conductor exponent `M ≤ 9`, all 4,373 with
@@ -420,7 +420,7 @@ records cannot resolve while the load-bearing jump `≥ +3` is reproduced by
 the filed gate. The evidence program reran green in the default interpreter
 mode, but every check is a bare `assert`, so a run under `python -O` prints
 the same lines and exits 0 with no check performed; the Evidence section
-and the evidence index now say so, and the move of the checks to the shared
+and the evidence index say so, and the move of the checks to the shared
 `tools.Checker` is owed program maintenance not executed by this review.
 Landed as well, as the grade's suggested text: the exponent-0 reading of
 `z_π` with `u*_π(M) = 3^{-M} z_π`; the digit variable named in the

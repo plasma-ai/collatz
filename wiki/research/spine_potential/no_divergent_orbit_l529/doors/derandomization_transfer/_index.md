@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T14:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:04:52Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/doors/derandomization_transfer
@@ -36,9 +36,11 @@ cycle half is NOT delivered (every positive cycle measure has
 mean drift strictly below 0 by the product identity, so clause
 (iii) cannot even see cycles; cycles must come from the cycle
 front's own instruments). With the kernel equivalence package in
-this tree (the partition of the conjecture into G0/G1/G2', and
-no-divergence iff both horn kills --
-[[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]]),
+this tree (the partition of the conjecture into G0/G1/G2' --
+[[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]],
+tier 2 -- whose kernel assembly reads no-divergence as both horn
+kills through the kernel-proved horn partition
+`Collatz.L527.h1_iff_not_h2`),
 one external certificate of the (iii) shape converts into both
 divergence horns at once; that equivalence landing is what
 raised this door's value after it was first proposed.

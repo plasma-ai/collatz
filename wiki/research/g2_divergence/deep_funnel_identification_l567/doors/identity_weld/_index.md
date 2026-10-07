@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:37:05Z
 ---
 
 # research/g2_divergence/deep_funnel_identification_l567/doors/identity_weld
@@ -30,13 +30,13 @@ corresponding coset-segment minimum at the power-of-three conductor
 bound for the minimum.
 
 **Recorded obstruction (the direct weld only).**
-[[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] proves that,
-for \(k_1\ge1\), \(3^{2k_1}\) is never of the form
-\(|2^A-3^K|\), and that \(\langle8\rangle\) has index 3 in
-\(\langle2\rangle\). Thus a transport-free inference from F1 to L568's
-S-unit-conductor family is unavailable: the funnel weld remains citable only
-as residual NAMING. This theorem obstructs the direct route, not every bridge,
-so the door remains open.
+[[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] records,
+with a short proof outside its claim statement, that, for \(k_1\ge1\),
+\(3^{2k_1}\) is never of the form \(|2^A-3^K|\), and that
+\(\langle8\rangle\) has index 3 in \(\langle2\rangle\). Thus a
+transport-free inference from F1 to L568's S-unit-conductor family is
+unavailable: the funnel weld remains citable only as residual NAMING. This
+fact obstructs the direct route, not every bridge, so the door remains open.
 
 **Ways in.** A discharge requires a conductor-transport step from
 \(3^{2k_1}\) or an index-3 descent from \(\langle8\rangle\) to
@@ -112,8 +112,9 @@ This prices the index-3 leg as a constant factor rather than a second
 asymptotic obstruction: it costs factor \(4\) and at most one endpoint of
 window slack. The live obstruction is conductor transport:
 the comparison stays at the fixed modulus \(3^{2k_1}\), whereas L568's
-family uses conductors \(|2^A-3^K|\), and L548's N3 arithmetic shows that
-the two conductor families do not meet. Nothing here supplies a lower bound
+family uses conductors \(|2^A-3^K|\), and L548's non-representability
+argument (the N3 arithmetic) shows that the two conductor families do not
+meet. Nothing here supplies a lower bound
 for even one coset minimum. The weld therefore remains citable only as
 residual NAMING, and this door remains open.
 
@@ -145,7 +146,8 @@ divisible by \(3^{2k_1}\) are exactly the \(D=2^A-1\) with
 \(2\cdot3^{2k_1-1}\mid A\) — the reaching exponent being
 \(\operatorname{ord}_{3^{2k_1}}(2)\) — so the least reachable conductor is
 \(2^{2\cdot3^{2k_1-1}}-1\), exponentially deep in \(k_1\). Taking \(A\)
-minimal recovers L548's N3 without its mod-8 branch: the least family
+minimal recovers L548's non-representability fact (N3) without its mod-8
+branch: the least family
 member divisible by \(3^{2k_1}\) already exceeds \(3^{2k_1}\), so none
 equals it.
 
@@ -170,7 +172,9 @@ using that recursion is not barred here.
 *What is still owed.* This prices the debt; it does not discharge it.
 Nothing here supplies a lower bound for any coset minimum, and L568 needs
 the whole recursively generated family, whereas the transport above reaches
-an exponentially sparse sub-family of it. The obligation is therefore
+only the exponentially sparse \(K=0\) conductors \(2^A-1\); the pinned
+transport spine has \(K\ge2\) at every rung through \((149,94)\), so it
+reaches none of the spine's conductors. The obligation is therefore
 sharp: either supply the lower bound at \(3^{2k_1}\), after which transport
 hands over the \(3\)-divisible \(D=2^A-1\) sub-family for free, or find a
 non-comparison bridge to the \(K\ge1\) conductors. The weld remains citable

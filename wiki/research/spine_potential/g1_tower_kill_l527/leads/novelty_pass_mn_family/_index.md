@@ -20,7 +20,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T00:39:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:44:58Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/novelty_pass_mn_family
@@ -44,7 +44,7 @@ the proof (pp. 249–250) is the height-complexity collision run
 slope-vs-slope at the universal envelope `x_n < (3/2)^n(x_0+1)`. With
 orbit determinism this excludes, in substance, EVERY aperiodic word of
 liminf complexity slope `< κ` — an uncountable published exclusion
-family (every Sturmian word included), fifteen years in print. The
+family (every Sturmian word included), in print since 2009. The
 density-side analog (Monks–Yazinski Thm 2.7(b), corpus-pinned) gives
 the other published-in-substance uncountable family. Consequences:
 bare-uncountability readings of the family kill are NOT novel, and the

@@ -5,14 +5,14 @@ desc: |
   question and the corridor entrance band (filed at recorded standing
   as L535 and L536): the chain-pin weld lemmas D1-D5,
   the tilt-survival theorem closing the entrance band uniformly in
-  width, the ceiling theorem killing per-letter Collatz-Wielandt
-  certificates, and exact-rational CW brackets h_2..h_6 at n = 1200
+  the level j, the ceiling theorem killing per-letter Collatz-Wielandt
+  certificates, and exact-rational CW brackets h_2, h_3, h_4, h_6 at n = 1200
   -- residual: the middle-band wedge. Author-recorded; caveats stated.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-24T11:58:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T20:47:51Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band
@@ -85,13 +85,13 @@ it is author-recorded at the source: no fresh-context adversarial
 pass ever touched D1-D5, the tilt-survival theorem, or the ceiling
 theorem; the bracket certification asserts its factor-enumeration
 complexity ("complexity == n+1") rather than proving it; and the
-weld's dependency cone includes the now-filed tier-0 dwell-cap theorem
+weld's dependency cone includes the filed tier-0 dwell-cap theorem
 L343, whose standing supplies no independent verification of the
 source weld. Nothing is known to be wrong -- nobody in this corpus has
 pushed. Pushing this door means: take the source pass as written and
 re-verify it fresh-context (the source names the attack surface: D1-D5,
 S_j, the tilt boundary bookkeeping, the Paley-Zygmund constants, the
 j^{3+eps} occupancy point), or re-derive the entrance-band closure
-independently. A push that survives graduates the relocated weld and
+independently. A push that survives graduates the filed weld and
 entrance-band claims beyond their author-recorded standing and leaves
 the middle-band wedge as the program's named residual.

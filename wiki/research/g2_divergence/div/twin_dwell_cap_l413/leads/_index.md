@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g2_divergence/div/twin_dwell_cap_l413/leads
@@ -20,13 +20,13 @@ updated: 2026-09-05T01:00:21Z
 [[research/g2_divergence/div/twin_dwell_cap_l413/_index|..]]
 
 [[research/g2_divergence/div/twin_dwell_cap_l413/leads/board_supply_hardening/_index|board_supply_hardening/]]: Open lead: five links could clear the warrant riders on
-the supporting results consumed by the G2' reductions. L368(vi)'s twin
+the supporting results the G2' reductions name. L368(vi)'s twin
 rigidity wires this claim's settled inventory item, emptying
 (c)'s periodic alternative for j >= 3; the sibling two-log lead
 seconds the j >= 4500 leg riding L328 alone; L494/L495 plus
 L348(c) would discharge L536's two promotion obligations; L348's
 Lemma-T AP covers offer L542's quoted F_B(j+1) cap an in-tree
-proof; the amazing-matrix carry chain models L566's G1 gap.
+proof; the amazing-matrix carry chain models L566's (SAT-G1) gap.
 
 [[research/g2_divergence/div/twin_dwell_cap_l413/leads/composed_rider_closure/_index|composed_rider_closure/]]: Open lead: the claim's open rider, its settled-but-unwired
 inventory item, and its chain infrastructure close together
@@ -42,7 +42,7 @@ dual-sourced, and shared with G0.
 lemma rides L328's Rhin chain alone; its demand curve is
 exponentially small in q, the shape the two-log genre beats.
 Gouillon 2006's Corollary 2.3 at (2, 3) reads as a constant
-floor exp(-~4.1e7) out to q = e^997, clearing the demand past
+floor exp(-~4.05e7) out to about q = e^996, clearing the demand past
 q0 ~ 4e7, and L188's certified CF ladder closes the
 3001 < q < q0 strip -- a Rhin-independent second cover of the
 leg, the measure the roadmap names. Tier-0 context.

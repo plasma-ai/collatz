@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T23:44:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:29:59Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger
@@ -318,7 +318,7 @@ opposite ends.
 
 ## 7. The exact remaining obstruction
 
-The universal aperiodic family remains open, and the wall is now quantitative
+The universal aperiodic family remains open, and the wall is quantitative
 rather than merely unproved.
 
 Because Lemma E0 is an **identity** with `P_j` pinned in `[1, e^2]`, the
@@ -356,10 +356,10 @@ sign and the supercritical profile is positively inhabited, so the argument is
 
 **Transfer.** I.1–I.4, THEOREM C, THEOREM D and Lemma E0 hold verbatim on every
 unit-gap schedule with `d_j ≥ 2`, unbounded depths included — in particular on
-THEOREM S's sparse sub-critical family, where the same argument identifies
-bounded `Φ` with finite support. THEOREM G and the specific window arithmetic of
-THEOREMs A/E do not transfer verbatim: they use bounded depths and explicit long
-`d = 2` windows respectively.
+the sparse sub-critical family of `band_deficit_partition`'s THEOREM S, where
+the same argument identifies bounded `Φ` with finite support. THEOREM G and the
+specific window arithmetic of THEOREMs A/E do not transfer verbatim: they use
+bounded depths and explicit long `d = 2` windows respectively.
 
 ## 9. Dependencies
 

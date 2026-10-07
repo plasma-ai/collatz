@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:05:57Z
 ---
 
 # research/wall/foundations/no_affine_linearization_l66/leads/atom_count_reference
@@ -37,9 +37,10 @@ index-theorem entry on
 unexplored-leads door]] poses the same probe as its first test
 (truncations N <= 10^6, dim ker/coker of the defect operator, both
 signs) with the design criterion that the index contribution must
-equal the atom-count difference. Those two cards cite each other only
-through the K_*(O_2) = 0 risk line, never as the same probe, and
-neither cites the page holding the target.
+equal the atom-count difference. The Mori lead cites the L526 door
+only through the K_*(O_2) = 0 risk line, never as the same probe; the
+door does not cite the Mori lead; and neither cites the page holding
+the target.
 
 **The answer key.** Part (d) of
 [[theory/g2_divergence/zeta/L269_realized_zeta_atomicity/_index|L269]] is

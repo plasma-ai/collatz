@@ -3,9 +3,9 @@ name: research/models_computation/immortal_tag_configurations_l19/leads/immortal
 desc: |-
   Open lead: the novelty door's charged search pinned to three
   verified citations. Hooper 1966 founds the mortality tradition --
-  Turing-machine immortality is undecidable, the exact phenomenon
-  L19 exhibits for D; Kari-Ollinger 2008 push undecidability into
-  reversible machines and 1-D cellular automata; Wang 1963 is the
+  Turing-machine immortality is undecidable; L19 exhibits that
+  property, immortality, for D; Kari-Ollinger 2008 push it into
+  reversible machines and reversible 1-D cellular automata; Wang 1963 is the
   tag/lag-system frame the door names. Attribution baseline plus
   candidate census techniques past start length 14; extends the
   shelf's held De Mol 2009 input to the tradition.
@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:42:53Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads/immortality_tradition_citations
@@ -44,17 +44,18 @@ door names pins to three citations:
 - P. K. Hooper, "The undecidability of the Turing machine immortality
   problem", J. Symbolic Logic 31 (1966), 219-234 -- the founding
   result: the immortality problem for Turing machines is undecidable,
-  so immortal configurations exist that no effective procedure can
-  exclude. This is the exact phenomenon L19 exhibits for De Mol's D:
-  the period-4 and period-40 words (and the period-120 cycle beyond
+  so no algorithm decides, given a machine, whether some configuration
+  of it never halts. L19 exhibits that property, immortality, for De
+  Mol's D (a single machine, so no undecidability is in play): the
+  period-4 and period-40 words (and the period-120 cycle beyond
   the census horizon) are immortal configurations of a machine whose
   halting from encodings is the conjecture.
 - J. Kari and N. Ollinger, "Periodicity and Immortality in Reversible
   Computing", MFCS 2008, LNCS 5162, Springer (2008), 419-430 --
   immortality stays undecidable even for reversible counter machines,
-  reversible Turing machines, and one-dimensional cellular automata;
-  the modern edge of the tradition, and the technique inventory a
-  census extension would raid first. Carded and held at
+  reversible Turing machines, and reversible one-dimensional cellular
+  automata; the modern edge of the tradition, and the technique
+  inventory a census extension would raid first. Carded and held at
   [[../library/kari_ollinger_2008_periodicity_immortality_reversible_computing/_index|the
   Kari-Ollinger card: the HAL preprint with its appendices, claims
   checked, proofs not verified; immortality undecidable for reversible

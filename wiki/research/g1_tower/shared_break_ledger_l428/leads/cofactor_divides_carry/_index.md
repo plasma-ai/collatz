@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T15:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:31:39Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/cofactor_divides_carry
@@ -63,6 +63,7 @@ rather than minting.
   `d = d' = 1`, i.e. `x = 1`. No Catalan input needed.
 - **Composed with the even-step budget**
   ([[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](c)): at a pd anchor
+  with positive clearance (`Q > 0`, where L578(b)'s witness window exists)
   on a divergent tail above 6, `g <= E < (3/5)(log2 x_e + 1)`, so
   `gcd(m, m') < 2^{3/5}·x_e^{3/5}` — shared mantissa content is bounded by a
   fractional power of the value at the even exit; the multi-hop form is

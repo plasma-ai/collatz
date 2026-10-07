@@ -7,14 +7,15 @@ desc: |
   odd-denominator recurrence. Equivalent dictionary, unconditional,
   proved; no difficulty reduction, infinitude, or minimum bound. The
   structured-numerator weld it once owed is CLOSED in the negative by
-  tape_weld_dichotomy: no prefix-determined lift rule can be
-  informative.
+  tape_weld_dichotomy: an unconstrained prefix-determined lift rule's
+  residue carries only what its author put there (height budget H < D
+  the reopening condition).
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T13:27:09Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:07:06Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tape_continuant_bridge
@@ -31,7 +32,12 @@ gcd-23 census witness, with a two-mutation scratch-copy audit.
 ***
 
 **Status: open; tier 0.** Author-recorded at the rungs stated below;
-nothing here asserts a tier the tree can warrant.
+nothing here asserts a tier the tree can warrant. On 2026-10-07 the
+weld-closure summary was brought to tape_weld_dichotomy's repaired
+statement (the former exhaustive vacuous-or-false dichotomy over
+prefix-determined rules is refuted there and replaced by lift freedom),
+and the exact-rational disjointness this page drew from
+eventually_periodic_tif, refuted there, was withdrawn.
 
 ## Would deliver
 
@@ -43,7 +49,7 @@ target — infinitely many nonzero bits of `ν(w)` — to rung-indexed
 weapon: the dictionary supplies no lower bound and no infinitude, and the
 separate numerator weld that would have put the tape into
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s structured
-windowed-coset vocabulary is now **closed in the negative** — see the
+windowed-coset vocabulary is **closed in the negative** — see the
 obligations section below and
 [[research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/_index|tape_weld_dichotomy]].
 
@@ -172,19 +178,22 @@ finite-window lane is reopened.
    below) and proves the rung-numerator family is a bijective
    re-encoding of `ν(w)` — no bridge-internal coordinate carries more.
 6. [[research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/_index|eventually_periodic_tif]]:
-   TIF* holds outright on eventually periodic words, so L568's
-   exact-rational currency is empty on the `DIV* ∧ H1` class — the weld's
-   target vocabulary and the route's target words are disjoint.
+   TIF* holds outright on eventually periodic words, so no eventually
+   periodic word is a TIF* counterexample. It does not make L568's
+   exact-rational currency disjoint from the route's target words: the
+   rational-to-periodic implication is the open Periodicity Conjecture
+   half, and the `1110` witness there (`ν = −19/11`) is an exact rational
+   satisfying TIF*. No unconditional L568 weld is obtained.
 
 ## Classical-contact embargo
 
 The parity-vector conjugacy is classical (Terras/Everett lineage;
-Lagarias 1985; Bernstein 1994; Bernstein–Lagarias 1996, as pinned on
-`phi_conjugacy_dictionary`). No novelty is claimed for it — (TB), (ZR)
-and (BAND) are corollaries of that prior art plus L601's own
-definitions, **published in substance**. The only possible marginal
-content is corpus assembly: continuant-rung alignment plus the exact
-state/divisibility dictionary in L568's currency.
+Lagarias 1985; Bernstein 1994 and Bernstein–Lagarias 1996, the last two
+as pinned on `phi_conjugacy_dictionary`). No novelty is claimed for
+it — (TB), (ZR) and (BAND) are corollaries of that prior art plus
+L601's own definitions, **published in substance**. The only possible
+marginal content is corpus assembly: continuant-rung alignment plus the
+exact state/divisibility dictionary in L568's currency.
 
 ## The weld obligations, closed
 
@@ -194,17 +203,28 @@ class lies in L568's recursive family). That program is **closed in the
 negative** by
 [[research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/_index|tape_weld_dichotomy]]:
 
-- any weld with a **prefix-determined** lift rule is vacuous (free
-  lifts exist into every class, invisibly to the checked prefix) or
-  false (the canonical lift is `D_j` itself on the seed-1 prefix, which
-  clause (g) realizes inside the `DIV* ∧ H1` class), with the canonical
-  numerator's class an equidistributed coin flip;
-- the only surviving shape is a lift rule fed by the tape **tail** —
-  exactly the non-positional input L600 licenses as necessary — and no
-  functional of the bridge's own rung-numerator family can supply it,
-  because that family is a bijective re-encoding of `ν(w)`;
-- the exact-rational reading is empty on the class
-  ([[research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/_index|eventually_periodic_tif]]).
+- the existential weld is **vacuous** (free lifts exist into every
+  class, invisibly to the checked prefix) and the canonical unit weld is
+  **false** (the canonical lift is `D_j` itself on the seed-1 prefix,
+  which clause (g) realizes inside the `DIV* ∧ H1` class, conditional on
+  L601's positionality inventory), with the canonical numerator's class
+  equidistributed;
+- these two shapes do not exhaust the **prefix-determined** rules (an
+  explicit third rule at `(A,K) = (8,5)` refutes that reading); the
+  lift-freedom theorem closes the axis instead: every prefix predicate is
+  realized by some prefix-determined rule, so an unconstrained rule's
+  residue carries only what its author put there, and a route must
+  constrain the rule (a height budget `H < D`, cross-rung coherence, or
+  canonicality) and say which;
+- tail-fed rules remain a licensed non-finite-window route, the
+  non-positional input L600 permits; the bridge's own rung-numerator
+  family is a bijective re-encoding of `ν(w)`, so it adds no information
+  beyond the tape, though a functional in that coordinate may still
+  expose a useful theorem;
+- the exact-rational reading gives only that eventually periodic words
+  are not TIF* counterexamples
+  ([[research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/_index|eventually_periodic_tif]]);
+  disjointness from the class is not established.
 
 What remains open is the target itself: infinitely many aligned
 odd-state events on the `DIV* ∧ H1` class — TIF* in this coordinate. No

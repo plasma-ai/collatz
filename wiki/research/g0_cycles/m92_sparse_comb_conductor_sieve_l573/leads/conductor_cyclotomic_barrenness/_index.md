@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T13:25:00Z
-updated: 2026-10-07T20:03:46Z
+updated: 2026-10-07T21:11:25Z
 ---
 
 # research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/conductor_cyclotomic_barrenness
@@ -50,7 +50,7 @@ Five modexp-gcd legs, total cost under 5 CPU-minutes (the largest, a
 1.9M-bit gcd, 239 s):
 
 1. **The 3-side structured family is EMPTY.**
-   gcd(Delta, 3^3392 - 1) = 1 (one 5378-bit modexp-gcd;
+   gcd(Delta, 3^3392 - 1) = 1 (one 5377-bit modexp-gcd;
    3392 = 2^6 * 53). Since every divisor of 2K not divisible by P17
    divides 3392, NO prime divisor of Delta has ord_p(3) | 2K unless
    ord_p(3) is a multiple of P17 -- forcing p > 1.2e17. The corner's K
@@ -153,9 +153,11 @@ preprint
 [[../library/openai_2026_primitive_roots_every_admissible_integer_base/_index|OpenAI (2026), primitive roots for every admissible integer base]]
 claims, unconditionally, at least c x/(log x)^2 primes p in every large
 open dyadic interval (x, 2x) with ord_p(2) = p - 1 (an unrefereed
-manuscript; claims checked, proof not verified). The conditional-routes
-market under L315 rescopes its Artin row on that basis and asks
-(THIN-ARTIN) for rungs whose conductor has such a prime divisor. This
+manuscript; claims checked, proof not verified). The
+[[research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|conditional-routes
+market under L315]] reads its Artin row's reservoir from that preprint,
+asks (THIN-ARTIN) for rungs whose conductor has such a prime divisor, and
+records the row as killed for L568's every-rung target by L73 (vi). This
 fence answers for the corner cell: the power-residue law above makes 2 a
 32nd-power residue modulo every prime divisor p of the corner Delta, so
 the index of <2> in F_p^* is divisible by 2^{min(5, v_2(p - 1))}, at least

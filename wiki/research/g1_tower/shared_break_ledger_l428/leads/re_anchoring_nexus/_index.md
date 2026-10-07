@@ -7,15 +7,15 @@ desc: |-
   deficit-window recurrence, L242's moving-window carrier priced
   afresh at each start, L304's exhibit-grade premise d1l5_1 (finite
   anchored dip carrier on the deep-top face). One re-anchored-window
-  rate law, minted here from L521's [d2] price and L380's ND
-  rate/atlas, discharges all four and pays L527's break_ledger_rate
-  door.
+  rate law, to be minted in this claim's slot from L521's [d2] price
+  and L380's ND rate/atlas, would discharge all four and pay L527's
+  break_ledger_rate door.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:39Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/re_anchoring_nexus
@@ -51,9 +51,10 @@ move names the moving-window extension as the door's live edge]], and
 same face at exhibit grade: the scoping premise d1l5_1 — anchored
 eps-dip windows on the deep-top face have a FINITE carrier — is a
 page-level object with no claim id, carrier weight rather than
-tree-warranted truth]]. No page in wall/ links L521 or L428, and
-outside this claim's leads no g1_tower page mentions L242 or L304:
-four filings of one object, none wired across the boundary to another.
+tree-warranted truth]]. When this lead was filed (2026-07-28), no page in
+wall/ linked L521 or L428, and outside this claim's leads no g1_tower page
+mentioned L242 or L304: four filings of one object, none wired across the
+boundary to another.
 
 **Where it points.** One re-anchored-window rate law discharges all
 four filings, and its consumer is already ranked:
@@ -78,8 +79,12 @@ the wall rows' own vocabulary:
 Phi = x^24 2^{15 v} at pd points is L304's pd-point form verbatim, the
 same pd/suffix-min-anchor vocabulary — and supplies the deep-arrival
 rate 861 A_2 > 285 O with no Dd condition plus the (v,m) price atlas,
-on the very deep-top face d1l5_1 scopes]]; L521's clause (d) carries
-the per-window cost, cited above. Each cited result keeps the standing
+on the deep-top face]]; L521's clause (d) carries the per-window cost,
+cited above. L380's THEOREM ND is stated for anchor pairs of one plus
+window — the pd window of an orbit reaching 1, every point of the
+stretch at least 13 — so carrying its rate to the divergent-orbit
+deep-top face that d1l5_1 scopes is part of the law sought, not a
+standing input. Each cited result keeps the standing
 its own page records and nothing here moves it; this entry asserts
 navigation and possibility, never standing — author-recorded lead
 material. Neither side

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T08:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:30:09Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend
@@ -34,7 +34,11 @@ the theta family pages
 [[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]])
 await outstanding literature retrievals before anything is minted from
 them; this route consumes their displays and the published theorems,
-and mints nothing.**
+and mints nothing.** Correction (2026-10-07): the surcharge question
+below was carried as settled only at derivation-audit level; the
+printed exponents of VW 1991 and SV 2007, as their cards read them,
+both carry the finite-place `1 +`, so the YES branch (μ = 1 + θ, the
+0.825K ceiling) is the prints' reading too.
 
 ## The dividend
 
@@ -100,29 +104,28 @@ mathematics.
 
 **The VW 1991 obligation compresses to one bit — the surcharge
 question.** Triangulating the 1989 Satz, Rochev's primary
-(arXiv:1006.5413, in hand, self-contained), and the Sorokin–Väänänen
-2007 review through the lane identity `θ = (M−1)/(1−Mγ)` with
+(arXiv:1006.5413, in hand, self-contained), and the zbMATH review of
+Sankilampi–Väänänen 2007 through the lane identity `θ = (M−1)/(1−Mγ)` with
 `M = 1/Γ(D,0)`: the whole remaining D-point debt is whether the
 finite-place exponent carries the structural `δ(p) = 1` surcharge.
 If YES, μ ≈ 5.714 at the corridor flagship (θ enclosure (4.7143,
 4.7144), the certified row above) and the 0.825K ceiling stands —
 the review-level reading closes confirmatory. If NO, μ = θ ≈ 4.7143
 and the ceiling SHARPENS to `δ₂ ≤ 0.7879K + O(1)` — 3.7 points. The
-bit is settleable without the then-unobtainable text (the 1991 print
-is now held; see the caution closing this paragraph): a day-sized
+bit was posed as settleable without the 1991 text (since held; see the
+caution closing this paragraph): a day-sized
 refutation-charged derivation audit of Rochev 2010 at w = 2, or a
 page read of the Result. Math. 50 (2007) 141–153 print, held on
 [[../library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]]
 and claims checked there for Theorem 1 with (5)–(8) and θ, proof unread
-(the J. Number Theory 39 (1991) 225–236 scan is superseded by the held
-print).
+(a read target superseding the J. Number Theory 39 (1991) 225–236
+scan).
 Import-target repoint, same school, superseding: SV 2007 states
 general K AND general place with the measure included, so the
-obligation points there rather than at VW 1991 (both prints are now
-held on their cards; the Springer wall and the Elsevier wall this
-paragraph once named are down; see the caution closing this
-paragraph); the bridge is a hypothesis-fidelity check against the
-held print, zero new mathematics.
+obligation points there rather than at VW 1991 (both prints are
+held on their cards; see the caution closing this paragraph); the
+bridge is a hypothesis-fidelity check against the held print, zero
+new mathematics.
 Fetch status — MET at holding level, the card's reading at
 claims-checked grade: SV 2007 is pinned exactly (O. Sankilampi, K.
 Väänänen, "On the values of Heine series at algebraic points", Result.
@@ -137,23 +140,24 @@ derivative/`d = 2`/`n = 1` cases all drop below `L3`, with `M̃ = 17`
 and `M/(M−1) = (√17+1)/4` reproducing the strip-infimum row to the
 digit, and `θ = (M−1)/(1−Mγ)` reproducing the corridor-flagship and
 constant-gap enclosures). The publisher abstract confirms archimedean
-AND p-adic cases with a measure given. Not redone here against the
-print: the printed measure EXPONENT (the card reads (8) and θ on page
-142 and records where the factor max{1, |V|_v} puts the plus one) — the
-surcharge bit stays on the derivation-audit YES; the held Result. Math.
-50, 141–153 print, claims checked on its card, is the one-read
-confirmation target. Caution from the card: this paragraph
+AND p-adic cases with a measure given. The printed measure EXPONENT,
+read on the card (claims checked: (8) and θ on page 142): over K = Q at
+a finite place the factor max{1, |V|_v} is 1 and (8) has exponent
+`1 + (M−1)/(1−Mg)` in `max_i |V_i|`, g the window variable — the YES
+branch, at the card's claims-checked grade (a reading of the print,
+proof unread). Caution from the card: this paragraph
 treats the paper as walled, though the ramp lead transcribed Theorem 1
 at `D = 1` (as
 [[../library/vaananen_wallisser_1991_jnt/theorem_1|the card records it]]),
 and that transcription's exponent `θ = 1 + (1+√5)/(2 − γ(3+√5))`
 already contains the "+1" the surcharge question asks about — a
-comparison of records, not a reading of the print. The Elsevier wall
-this paragraph names is down: the 1991 paper's open-archive PDF is held
-on [[../library/vaananen_wallisser_1991_jnt/_index|its card]], claims
+comparison of records, not a reading of the print. The 1991 paper's
+open-archive PDF is held on
+[[../library/vaananen_wallisser_1991_jnt/_index|its card]], claims
 checked there for Theorem 1 (page 226; proof unread), with the printed
-exponent `θ(γ, D) = 1 + θ_1989(D, 0, γ)` recorded in the card's digest;
-this paragraph's YES/NO reading was not redone against it.
+exponent `θ(γ, D) = 1 + θ_1989(D, 0, γ)` recorded in the card's digest
+— the same total exponent `δ(p) + θ` as the 1989 SATZ at a prime, so
+VW 1991's own print also reads YES at claims-checked grade.
 
 The fiber-currency path this route carries, end to end: the tape
 form fixes ν(w)-integrality as the single non-positional input
@@ -189,9 +193,10 @@ question closes in the confirmatory direction; the sharpening branch
 archimedean height, against the product formula. Scope: a
 derivation-audit verdict on the method family (VW 1991's Stihl–Padé
 proof is one member), not a
-page-image of the Satz — the one-read confirmation target stays
-SV 2007, held on its card and claims checked there (Theorem 1 with
-(5)–(8) and θ, page 142; proof unread). Companion mechanism
+page-image of the Satz; the printed statements of VW 1991 (Theorem 1,
+page 226) and SV 2007 (Theorem 1 with (5)–(8) and θ, page 142), each
+read on its card at claims-checked grade with proofs unread, carry the
+same `1 +` at a finite place. Companion mechanism
 law, machine-checked at the flagship modulus (exact 2-adic Hankel
 valuations `3n²(n+1)/2`; ultrametric
 dividend cashing `|Φ_l(q)|₂ = |q|₂^{φ(l)}`): for two-place-big

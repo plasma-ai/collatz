@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:48Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/quotient_t_slice_pipeline
@@ -52,8 +52,8 @@ exactly one of three states:
    cross-check on merged subfamilies of at most five terms.
 3. **A Cond3-failing level.** The staircase's cover condition (the Cond2
    shape one rung up) fails only on a set of levels argued FINITE by the
-   effective-irrationality-measure tail shape (the L576 dossier's EIM-tail
-   argument transported onto
+   effective-irrationality-measure tail shape (the EIM-tail argument of
+   the L576 dossier, L576 open, transported onto
    [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], tier 1, read
    live). The one failing level in surveyed range, `j = 8` at area 3, is
    orbit-real (enrichment-invariant, `tmax ~ 2^148`) and closes by exact
@@ -92,8 +92,9 @@ route only poses it.
 Prove the four-rung Cond3/SZ3 cover lemma against the measured tables
 (cover conditions as inequalities in consecutive convergent denominators,
 closed for large `j` by [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]],
-tier 1); witness-kill the `j = 5, 6` exceptional slices; run the `j = 8`
-area-3 scan. The route's former weakest joint -- the 100% forcing
+tier 1). The pose's other two items -- witness-kill the `j = 5, 6`
+exceptional slices and run the `j = 8` area-3 scan -- are closed below.
+The route's former weakest joint -- the 100% forcing
 resting on one implementation -- is discharged: an independent exact
 enumeration (`evidence/quotient_zero_rederivation/`, built from this
 entry and the corpus alone, no sight of the original code) reproduces
@@ -105,14 +106,14 @@ the exact divisibility census has ZERO hits, so no nonzero quotient
 `t'` actually occurs anywhere in surveyed range; the `j = 5, 6` slices
 are CANDIDATE slices (bounds `|t'| <= 17` resp. `<= 3` with their
 `v_2/v_3` inventories in `candidate_slices.tsv`), not occurring
-quotients. The `j = 6` candidate branch is now CLOSED
+quotients. The `j = 6` candidate branch is CLOSED
 (`evidence/j6_witness_kill/`): exhaustive re-enumeration reproduces all
 187,408 signed three-unit configurations and exactly 204 candidate rows
 (quotient-band histogram 169/20/15 at `|t| = 1, 2, 3`), zero
 divisibility hits, and every candidate dies at the smallest rungs of
 the 2/3-residue witness ladder -- 68 by mod 3, 20 by mod 2, 116 by
 mod 4, ZERO survivors, no factoring of `D_6` consumed. The `j = 5`
-candidate branch is now CLOSED the same way
+candidate branch is CLOSED the same way
 (`evidence/j5_witness_kill/`): a route-faithful exact re-enumeration
 (D1 collapse only -- the D2 system applies only at `a_j = 1` levels and
 `a_5 = 3`) reproduces all 85,280 signed three-seam configurations and
@@ -121,7 +122,7 @@ candidate dies inside the bounded ladder `{2^e, 3^e}`, `e <= 4` --
 1,067 by mod 2, 142 by mod 4, 118 by mod 8, 1,471 by mod 3, 410 by
 mod 9, 290 by mod 27, 36 by mod 81, ZERO survivors, no factoring of
 `D_5` consumed. Both bounded exceptional t-slices of the trichotomy
-are therefore closed, and the `j = 8` area-3 branch is now CLOSED the
+are therefore closed, and the `j = 8` area-3 branch is CLOSED the
 same way (`evidence/j8_area3_kill/`): the exceptional-subtorus
 classification is definition-first (each non-wrap move touches one
 prefix height -- contributions add exactly; the wrap move is one
@@ -132,7 +133,7 @@ scans all 8*C(665,3) = 390,339,040 signed configurations --
 (legitimate because all 1,328 signed increments are distinct mod
 |D_8|), 1,760,928 wrap directly -- with ZERO divisibility survivors,
 coverage counters summing to the full census, and 2,003 word-rebuild
-comparisons mismatch-free. All three trichotomy branches are now
+comparisons mismatch-free. All three trichotomy branches are
 closed in surveyed range; the route's remaining open leg is the
 four-rung Cond3/SZ3 cover lemma against the measured tables. The
 `j = 8` exceptional-subtorus classification is KILLED as a work

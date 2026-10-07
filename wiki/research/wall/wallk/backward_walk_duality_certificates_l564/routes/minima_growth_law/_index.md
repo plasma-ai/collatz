@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T09:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:57:13Z
 ---
 
 # research/wall/wallk/backward_walk_duality_certificates_l564/routes/minima_growth_law
@@ -87,8 +87,10 @@ values from a small survivor — the same residual the walk-survival
 reformulation already isolates. The equidistribution input is a
 short-interval statement about an explicitly generated 3-adic Cantor set
 (2^tau classes in modulus 3^tau read in [1, Y], Y ~ (3/2)^tau) — the
-unavailable-locality wall; Rozier's own §6 discrete-log remarks name
-its simplest stratum's difficulty at the other prime.
+unavailable-locality wall; Rozier's own §6 discrete-log remarks
+(display (36), page 22: a lower bound on 2^(-l) mod 3^k, related there
+to the distribution of discrete logarithms modulo 3^k) name the
+difficulty of its simplest stratum.
 
 **The posed sub-problem (three legs, cheapest first).**
 1. Compute c'(tau) = log_{3/2}((3/2)^tau / min_offstem(tau)) /

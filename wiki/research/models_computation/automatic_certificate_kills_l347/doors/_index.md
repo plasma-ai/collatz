@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:23:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/models_computation/automatic_certificate_kills_l347/doors
@@ -40,7 +40,7 @@ Lambda = lcm(1..5) = 60) is fixed by Theorem P, but the word system
 sits in a hard-SAT regime; partial windows prove nothing (residue
 subtlety). Ways in: SAT portfolio, symmetry-broken pruned
 enumeration, or a Lambda-reduction lemma. Compute-bound, not
-idea-bound; the family frontier is bracketed in [5, 16].
+idea-bound; the depth-25 family's frontier is bracketed in [5, 16].
 
 [[research/models_computation/automatic_certificate_kills_l347/doors/register_avoidance/_index|register_avoidance/]]: Dormant. The deterministic-emptiness program: Lemma C makes
 per-(p, N0) emptiness of the shared-suffix fooling web at bounded

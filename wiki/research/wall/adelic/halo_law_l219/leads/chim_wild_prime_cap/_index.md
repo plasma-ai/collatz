@@ -15,7 +15,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:03:43Z
+updated: 2026-10-07T21:04:40Z
 ---
 
 # research/wall/adelic/halo_law_l219/leads/chim_wild_prime_cap
@@ -39,7 +39,7 @@ wild-places obstruction door wants exclusion input at the odd
 primes of Delta, with the per-word Form C(i) blocked by a
 factorization black box -- nothing computes v_p(Delta) for Delta =
 2^{p'} - 3^{q'}]] -- the same absence
-[[../library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf|the
+[[../library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|the
 s-unit shelf's Bugeaud-Corvaja-Zannier card records in its
 wild-places routing]]. And
 [[theory/wall/adelic/L218_adelic_dichotomy_void/_index|L218's
@@ -74,12 +74,15 @@ along apparition multiples, so no sub-logarithmic cap exists and
 log B is the optimum a two-logarithm bound can print. The cap also
 sharpens a named corpus instrument:
 [[research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder/_index|L75's
-bhv-primitive-ladder door names Bugeaud-Laurent's 24 p/(log p)^2
-quadratic bound and Yu's C(p) log B linear bound, both effective at
-the pair (2, 3), as its smoothness-cap exit]] -- Chim is a
-constants-grade sharpening in the specialized two-logarithm genre,
-Bugeaud-Laurent's, reaching the log B dependence Yu's general bound
-already prints. The copy is held:
+bhv-primitive-ladder door names Bugeaud-Laurent's Theorem 3 bound
+(prefactor 24 p g/((p - 1)(log p)^4) times a squared logarithmic max
+term, quadratic in log b') and Yu's C(p) log B linear bound, both
+effective at the pair (2, 3), as its smoothness-cap exit]] -- Chim
+works in Bugeaud-Laurent's specialized two-logarithm genre and
+reaches the log B dependence Yu's general bound already prints; its
+gain over Bugeaud-Laurent is that dependence, not the constant, which
+the print's own comparison (page 299) calls much larger than
+Bugeaud-Laurent's. The copy is held:
 [[../library/chim_2025_jnt/_index|the linear-forms shelf's Chim card holds
 the publisher's open-access PDF, claims checked for Theorem 2.1, pages
 298–299]]; its
@@ -115,8 +118,9 @@ exact quantity the black box hides.
 **Upgrade.** The paper is on the linear-forms shelf beside the
 Bugeaud-Laurent 1996 card; extract the (2, 3)-specialized
 constants C(p) per wild prime from its Theorem 2.1, benchmarking
-them against the held Yu-line tool already on that shelf
-(palojarvi_seppala_2022); then test the cap in exact arithmetic
+them against the explicit p-adic bounds already on that shelf (Yu's
+papers, and palojarvi_seppala_2022, a Pade-approximation bound whose
+appendix restates Yu's); then test the cap in exact arithmetic
 against the in-corpus witnesses -- the O2 sweep's fifteen wild
 primes p <= 59 with their same-cell pairs, and the corner Delta's
 parameters -- before any door consumes it. Until a door consumes

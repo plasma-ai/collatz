@@ -15,7 +15,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T09:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:44:38Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l416/leads/ks_mass_duplication_tail
@@ -32,7 +32,7 @@ feasibility theorem's antichain certificates.
 ***
 
 **Status: open.** The G2 door's tail (beyond-census
-j > 100000, currently riding the analytic per-level estimate at recorded
+j > 100000, riding the analytic per-level estimate at recorded
 standing) re-read in the volume register. A level-j window class is a
 residue tube of Haar measure 2^(-j)
 (the words-to-residues bijection of
@@ -221,7 +221,7 @@ clause.** The witness satisfies summability AND strict sub-duplication and
 fails only the tube floor: on any level family containing the all-E
 (max-height) tube -- in particular the ambient level family -- its level
 minimum decays at 2^{-41/40} per level = 0.49141..., while the clause
-demands lambda/2^theta per level (0.92530... at theta = 24/25, 0.93165...
+demands lambda/2^theta per level (0.92530... at theta = 24/25, 0.93160...
 at the analytic theta = 0.9502); on the unpinned beyond-Theta subfamily the
 floor is untested, which changes nothing here -- the clauses this witness
 satisfies are what the sentence assesses. Neither global disjoint

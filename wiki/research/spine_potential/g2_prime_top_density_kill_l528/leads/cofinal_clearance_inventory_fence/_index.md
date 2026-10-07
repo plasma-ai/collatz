@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: reviewed
 created: 2026-07-30T03:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:37Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/cofinal_clearance_inventory_fence
@@ -36,7 +36,9 @@ are excluded before any attempt; the fence composes with the
 post_floor_counting_fence (the counting route is closed against the full
 post-FLOOR hypothesis set by explicit witness).
 
-**Lead, tier 0 (author-recorded).** The family theorem and its corollaries are candidate proofs (tier 0) that survived the independent refutation cycle retained under evidence/verify/; the finite replay is
+**Lead, tier 0 (author-recorded).** The family theorem and its corollaries
+are candidate proofs (tier 0) that survived the independent refutation cycle
+retained under evidence/verify/; the finite replay is
 **computational evidence**; the lane disposition is a **failed approach and
 the obstruction it revealed**. No verification tier is asserted.
 
@@ -224,9 +226,10 @@ is explicitly computational evidence, not a theorem, and its search space is
 the equality family `g≡1`, `d∈{1,2}` with H2 at every anchor. Family P's
 zero-density CARRY specialization inserts selected depths
 `H_{n+1}=2K_n+2`, outside that family; those unbounded, sparse separators are
-exactly the skipped inventory the cofinal hypothesis leaves free. The proved
-repetition law may still kill particular members as honest infinite orbits,
-but doing so consumes word arithmetic beyond the L577 ledger. It is therefore
+exactly the skipped inventory the cofinal hypothesis leaves free. The
+repetition law (a candidate proof on that lead) may still kill particular
+members as honest infinite orbits, but doing so consumes word arithmetic
+beyond the L577 ledger. It is therefore
 an escape lane from this fence, not a density consequence already forced by
 H2.
 

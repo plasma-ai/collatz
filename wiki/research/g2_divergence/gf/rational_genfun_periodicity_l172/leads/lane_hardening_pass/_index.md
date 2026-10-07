@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:18Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lane_hardening_pass
@@ -37,8 +37,8 @@ them states.
 
 1. *The verified prior art.*
    [[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b/_index|The
-   sibling reading verifies the reported citation against the openly
-   served scan of J. C. Lagarias, "The set of rational cycles for
+   sibling reading verifies the reported citation against the held
+   journal scan of J. C. Lagarias, "The set of rational cycles for
    the 3x+1 problem", Acta Arith. 56 (1990), no. 1, 33-53]]:
    Corollary 2.1b (top of p. 38, "Any divergent trajectory must have
    an aperiodic parity sequence") plus the p. 37 dichotomy discharge
@@ -68,7 +68,9 @@ them states.
    sibling reading]] observes that the parity series pi_n has
    coefficients in {0, 1} -- a finite set, exactly the hypothesis of
    the van der Poorten-Shparlinski rationality theorem (Glasgow Math.
-   J. 38 (1996), no. 2, 147-155; quoted as Theorem 1.2 in Bell-Chen,
+   J. 38 (1996), no. 2, 147-155, Lemma 1 on p. 148, stated for
+   bounded-height rational sequences satisfying the paper's
+   recurrence (1); quoted as Theorem 1.2 in Bell-Chen,
    J. Combin. Theory Ser. A 151 (2017), 241-253, whose Theorem 1.3
    is the multivariate generalization) -- so the holonomic-grade iff
    chain "no divergent orbits <=> every pi_n rational <=> every pi_n
@@ -126,8 +128,8 @@ odd-part-cascade counting flagged there. All five literature sources
 Berlin (1922), 88-91), Carlson 1921, van der Poorten-Shparlinski
 1996, Bell-Chen 2017 -- are tier-0 context, cited in full with the
 readings on the sibling leads.
-[[../library/lagarias_1990_rational_cycles/_index|Lagarias 1990 is carded]],
-with its primary scan externally linked rather than bundled;
+[[../library/lagarias_1990_rational_cycles/_index|Lagarias 1990 is held
+with its journal scan]];
 van der Poorten-Shparlinski 1996 is held
 ([[../library/vdp_shparlinski_1996_glasgow/_index|card]]). Szego 1922,
 Carlson 1921 and Bell-Chen 2017 remain unheld.
@@ -138,7 +140,8 @@ consistency check.
 **What would upgrade it.** The three absorptions the component leads
 already record, executed as one pass: the verified attribution
 absorbed into [_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)'s attribution section
-with the matwbn scan library-added and the refreshed sweep recorded,
+with the Lagarias 1990 card extended to record Cor. 2.1b and the
+p. 37 dichotomy and the refreshed sweep recorded,
 letting the door close under its own law; the parity-series
 iff-chain row minted with the holonomic leg, citing Szego 1922 and
 van der Poorten-Shparlinski 1996, with Carlson's radius-1 discharge

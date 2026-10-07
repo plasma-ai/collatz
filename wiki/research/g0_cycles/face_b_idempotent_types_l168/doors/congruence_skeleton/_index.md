@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T18:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:25Z
 ---
 
 # research/g0_cycles/face_b_idempotent_types_l168/doors/congruence_skeleton
@@ -36,13 +36,15 @@ argument inside it.
 [[theory/g0_cycles/L168_face_b_idempotent_types/_index|the claim page]]:
 every congruence component is defined identically for the 3n-1
 twin T', the twin anchor carries the mirror type (1, 1, 1, +) with
-the e-clause vacuous, its within-orbit multiplicities along
-2^b + 1 are exactly the same b - L + 1, and twin random orbits
-match their null the same way. The congruence skeleton cannot tell
+the e-clause vacuous, its within-orbit multiplicity along 2^b + 1
+obeys the same proved bound >= b - L + 1 with the same measured
+equality at kappa in {6, 8}, and twin random orbits match their
+null the same way. The congruence skeleton cannot tell
 the two maps apart — and the twin has orbits descending into
 nontrivial cycles, so any skeleton-only argument concluding
-"convergence to 1" or "no divergence" for T proves the same false
-thing for T'. All discriminating power sits in the
+"convergence to 1" for T proves the same false thing for T', and
+no skeleton-only argument can reach any conclusion that separates
+the two maps. All discriminating power sits in the
 order/positivity data: the exact drift compares (3^o vs 2^L,
 x_{i+L} vs x_i) and convergence itself.
 

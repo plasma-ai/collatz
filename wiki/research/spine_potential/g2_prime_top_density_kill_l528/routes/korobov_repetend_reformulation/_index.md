@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T20:12:00Z
-updated: 2026-10-07T19:58:34Z
+updated: 2026-10-07T20:45:03Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation
@@ -62,8 +62,9 @@ written at L419 and carried by its qualified successor L568, tier 0).
   (669 / 675; α > 16β, 2 < r < α/(8β)) is the block-count version;
   power windows
   P > τ^ε get 3P^{1−γ₁ε²}. So at 3^α conductors, equidistribution
-  (the enemy of repulsion) reaches only exponent-windows longer than
-  e^{~175·α^{2/3}}. Edition caveat: the γ constant appears as
+  (the enemy of repulsion) reaches only exponent-windows of order
+  e^{M(α ln 3)^{2/3}} and longer, M ≤ 165 (at most about
+  e^{175·α^{2/3}}). Edition caveat: the γ constant appears as
   1/(2·10⁶) in one edition and 1/(3·10⁶) in another; the discrepancy
   is flagged, not resolved — nothing here selects between them. Card
   check ([[../library/korobov_1972_sbornik/_index|Korobov (1972)]], claims
@@ -199,16 +200,17 @@ accounting). The first-hit probe has run at its registered domains
 (the calibrator record above). Rider RESOLVED: Shparlinski, J. Number
 Theory 143 (2014) 224–231 (DOI 10.1016/j.jnt.2014.04.010) — full text
 closed when this rider was written, after a genuine multi-channel
-sweep (no preprint exists), and since filed on
+sweep (no preprint was found), and since filed on
 [[../library/shparlinski_2014_exponential_functions_prime_power/_index|its
 card]] (publisher's PDF, claims checked there for Theorems 1–4 and
 Corollary 5; its Theorems 1 and 2 are on pages 226–227), against
 which the reconstruction that follows was not redone; reconstructed at quantifier level with every clause
 marked reconstructed-vs-sourced: the sourced statement is the
 anchor-uniform
-windowed coset count T(b,N;ν) ~ c(p,g)·N at p^ν for windows
-N > p^{θν}, θ > 1/2 fixed (the recalled Korobov asymptotic, display
-(2) on page 225, with c(p,g) from the page-225 order bound — not a
+windowed coset count T(b,N;ν) ~ (τ/p^ν)·N at p^ν over a full
+period for windows N > p^{θν}, θ > 1/2 fixed (the recalled Korobov
+asymptotic, display (2) on page 225; the page-225 order bound gives
+only c(p,g) ≤ τ/p^ν < 1, not the constant itself — not a
 theorem of the paper, whose Theorems 1 and 2 are one-sided upper
 bounds) — equidistribution and concentration-count species only, NO
 repulsion clause, sourced or reconstructed. The

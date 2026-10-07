@@ -11,7 +11,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T12:21:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:56:55Z
 ---
 
 # research/wall/wallb/d2_d3/horizon_non_closure_l301/leads/jumpx1_read_vector_classes
@@ -26,11 +26,13 @@ maximality, and the odd-t-only literal in the tracked gate. Exit 0
 
 ***
 
-**Where it points.** L301 is refuted as stated because part (ii) calls
-JUMP_X1 "a pure alpha row: every read constant" without a parameter
-restriction while the proof extracts constancy only on `t == 3 (mod 4)`.
-The successor row L558 states that qualifier in the proposition. This lead
-records the sharper question the qualifier invites — why 3 mod 4, whether
+**Where it points.** L301 is refuted as stated on proof standing (its
+part (iii) consumes rows that stood at tier 0 at verdict filing). Separately,
+its part (ii) calls JUMP_X1 "a pure alpha row: every read constant" without
+a parameter restriction while the proof extracts constancy only on
+`t == 3 (mod 4)`. The successor row L558 states that qualifier in the
+proposition. This lead records the sharper question the qualifier
+invites — why 3 mod 4, whether
 the restriction is necessary, and what the best available statement is —
 whose answer L558 states as the full fiber partition: the strongest true
 form rather than the minimal patch.
@@ -56,7 +58,7 @@ Hence D is constant exactly on each class
 
     C(eps, v) = { t == eps + 2^v  (mod 2^(v+1)) },  eps in {0,1}, v >= 1,
 
-of density `2^-(v+1)`; the classes partition Z (given t, take
+of density `2^-(v+1)`; the classes partition Z \ {0, 1} (given t, take
 `eps = t mod 2`, `v = nu2(t - eps)`; densities sum to 1), no two classes
 carry the same vector (each is maximal), and D(t) is a function of
 `(t mod 2, nu2(t(t-1)))` and nothing else. L301's grid class
@@ -102,7 +104,7 @@ parity-split closed form in its evidence, and its whole-statement
 fresh-context pass returned refutation-failed with the dual dependency
 grade. What this lead still tracks on its own are the two latent scope
 defects above, live in L301's tracked evidence gate. The card stands as an
-author-recorded observation, tier 0 by construction.
+author-recorded observation; as a research note it carries no tier.
 
 Related pages: [[theory/wall/wallb/d2_d3/L301_horizon_non_closure/_index|L301]] —
 the refuted row whose statement defect this lead scopes;

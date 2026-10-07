@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: needs_update
 created: 2026-07-30T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:30:51Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object
@@ -41,9 +41,15 @@ results of this tree. Nothing here beats Kaščák's modulus-396 record.
 
 ## Independent verification fold
 
-This repair folds the independent verifier ruling frozen on
-2026-07-30T13:55:32Z (report of 2026-07-30T17:16:25Z); the verifier leg and
-its candidate record are preserved at `evidence/verify/`. The verifier
+This page folds the independent verifier ruling frozen on
+2026-07-30T13:55:32Z (report of 2026-07-30T17:16:25Z). The record retained
+at `evidence/verify/` is a later candidate verdict, on the package as it
+stood on 2026-07-31: refuted-as-stated for the evidence page's
+all-exact-arithmetic sentence (one predicate used binary floats, since
+replaced by `Fraction`), with the repaired Fence 2 identity, Fence 3's
+coupled-\(6Q\) closure, \(b(U_2)=270\), \(b(P)\ge6\), \(1620>396\),
+Theorems T and T′ and the sublevel form in its surviving inventory; no
+separate report of the 2026-07-30 ruling sits there. The 2026-07-30 verifier
 independently reconstructed the arithmetic criterion, six-phase elimination,
 DEC invariant, five-class floor, and \(U_2\) quotient; it worked without
 author contact and read committed-byte archives. Fences 1 and 1′ survived;
@@ -487,8 +493,8 @@ class that placement opens, and the price.
 | **E — encoding discipline** | Conway gives a computation embedding through rational games; the probe here gives a direct step identity for a program-specific affine GCF; L17 distinguishes native from bridged clocks. | At step-exact grade the branch formula names every use of an additive correction. At orbit or reachability grade the \(+1\) may hide inside a synchronization section, which must then be named and checked. | Bisimulation and invariant proofs, compiler correctness, reachability reductions. | Boundary statements must carry their grade. The probe is step-exact but only for the enlarged affine class; family-level undecidability may use the weaker grade and cannot be silently upgraded. |
 | **F — definability fence** | [[theory/models_computation/L274_per_r_buchi_definability/_index\|L274]]: fixed-length realized-word registers are existentially definable in base-2 Büchi arithmetic; [[theory/models_computation/L275_per_r_decider_artifact/_index\|L275]] is the tier-0 finite decider. Dhiman--Pandey (arXiv:2602.06066v2) prove unparameterized reachability for \(T_{q,d}\) (\(q,d\) odd, \(q+d\) a power of two, so \(T_{3,1}\) included) is not definable in \(\langle\mathbb N,+,V_q\rangle\) — base \(q\), not base 2 — by Cobham's theorem, with no universality embedding. | In L274 the sign sits in the suffix congruence tower; in Dhiman--Pandey the fixed \(+d\) helps isolate the halving cycle that extracts powers of two. Neither turns the \(+1\) into a program register. | Büchi arithmetic, automatic structures, Cobham-type nonrecognizability. | Per-length automaticity does not give uniform reachability, and nondefinability is not universality. This fence keeps either side from being mislabeled as the programmable boundary. |
 
-**Axis D costume note (2026-10-06).** The OpenAI Math release of
-2026-10-06 adds a two- and three-dimensional interval-and-fluid costume to
+**Axis D costume note (2026-10-06).** The OpenAI Math release preprints
+dated 2026-09-27 add a two- and three-dimensional interval-and-fluid costume to
 the branching-geometry axis: four unrefereed manuscripts, carded in the
 library at claims-checked grade with no proof verified, code an arbitrary
 machine's tape into positional expansions of a particle's coordinates
@@ -710,8 +716,9 @@ and \(b(P)=66\) ties at exactly 396. Both ends are candidate proofs of this
 tree; \(b(U_2)=270\) sits far above the window. Open, in both directions:
 whether \(b(P)=6\) is realizable at all — the six observations being
 necessary is not sufficient, and the 6-class shape space (one observation's
-class doubled) is the next finite question, sized at roughly \(6^7\) shapes
-per choice of doubled observation but not run — and whether any compatible
+class doubled) is the next finite question, sized at \(6^6\), \(6^7\) or
+\(6^8\) shapes as the doubled observation carries zero, one or two
+targets, but not run — and whether any compatible
 universal machine exists in the window. Nothing filed here beats 396.
 
 ## Anchors

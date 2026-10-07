@@ -12,7 +12,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T13:27:09Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:36:25Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif
@@ -116,11 +116,16 @@ unconditional L568 weld is obtained.
 ## Classical-contact embargo
 
 The implication from eventually periodic parity vectors to rational
-2-adic points, and the sign argument that the divergent regime yields a
-negative fixed point, are classical (Lagarias 1985; Bernstein 1994;
-Bernstein–Lagarias 1996). **No novelty is claimed for (1)–(3).** The
-reverse rational-to-periodic implication must not be imported as
-classical: it is open. The corpus-local contribution here is the repaired
+2-adic points is classical: Bernstein 1994 proves it as Corollary 1
+(`Φ(Q ∩ Z_2) ⊆ Q ∩ Z_2`), and Lagarias 1985 (page 18) poses it only as one
+inclusion of the Periodicity Conjecture
+([[../library/lagarias_1985_generalizations/_index|the Lagarias 1985
+card]]). The sign argument that the divergent regime yields a negative
+fixed point is the elementary periodic-point computation of (2), filed
+in the corpus as [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]
+T2; no printed source for it is pinned here. **No novelty is claimed for
+(1)–(3).** The reverse rational-to-periodic implication must not be
+imported as classical: it is open. The corpus-local contribution here is the repaired
 dependency statement and exact counterexample to the former disjointness
 claim.
 
@@ -164,13 +169,17 @@ scratch copies; each must exit nonzero at its named check.
 ## Standing on the front
 
 **A note-level record.** TIF\* on the
-eventually-periodic class is classical and holds outright; the record's
-scope clause is carried here verbatim: the record excludes
-eventually periodic words from the TIF\* counterexample class — the
-`1110` witness is eventually periodic and satisfies TIF\* — "It does
-**not** bound anything on the aperiodic class, and it must never be
-cited as progress toward TIF\* itself." Its value is exactly
-the novelty framing the record fixes: any TIF\* fragment on a named
-word class must be beyond eventually-periodic to count — the framing the
-[[research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]
-lead's novelty note already leans on. Tier 0.
+eventually-periodic class follows from classical facts and holds
+outright; the record excludes eventually periodic words from the TIF\*
+counterexample class — the `1110` witness is eventually periodic and
+satisfies TIF\* — and its scope clause (Kill tests, 3) reads: "It does
+**not** exclude them from TIF\* (indeed it proves they satisfy it), does
+not bound anything on the aperiodic class, and must never be cited as
+progress toward TIF\* itself or as an unconditional exact-rational
+classification." Its value is exactly the novelty framing the record
+fixes: any TIF\* fragment on a named word class must be beyond
+eventually-periodic to count. Tier 0. On 2026-10-07 the classical-contact
+attribution was pinned to Bernstein 1994's Corollary 1, the quotation of
+the scope clause was matched to its text, and an unsupported claim that
+the post_tape_entry_theorem lead's novelty note relies on this framing
+was removed.

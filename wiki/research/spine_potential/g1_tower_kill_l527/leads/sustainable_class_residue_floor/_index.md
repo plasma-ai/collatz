@@ -4,7 +4,8 @@ desc: |
   The sustainable-class residue floor: ∃G_V ↑ ∞ bounding below the least
   odd seed realizing a V-sustainable pd-interval of clock length L — any
   growing G_V finitizes (S) with explicit F(B). The fixed-t rung is
-  candidate-proved; no printed antecedent. Obstructions: (a) CLOSED by
+  candidate-proved and extends Rozier's Lemma 6.1 (t = 1); the floor
+  has no printed antecedent. Obstructions: (a) CLOSED by
   the relaxation wall; (b) closes as a question (the pin-floor transfer
   is an identity); the counting face must supply G_V, whose problem now
   sits at the dip-survival frontier; its rateless form is
@@ -14,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T09:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:37:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor
@@ -32,7 +33,9 @@ the bounded legs and exits 0 iff every decisive check is green.
 
 **Status: open (tier 0, author-recorded). The floor statement is a
 conjecture; the fixed-t rung is a candidate proof with an exhaustive
-machine face; nothing is a claim of record.**
+machine face; nothing is a claim of record.** On 2026-10-07 the printed
+shelf was corrected to read Rozier's `I_0(j, q)` as all integers
+`1 ≤ n ≤ 2^j`, not the odd seeds of the definition below.
 
 ## The floor statement (conjecture — the lead)
 
@@ -104,7 +107,10 @@ The literature's only proved seed floors stop at criticality: Rozier
 `r ≤ r_H ≈ 0.609` on distinct-term windows
 ([[../library/rozier_2017_lower_bound_hypothesis/theorem_2_6|Theorem 2.6]]),
 the exact `min I_0(j,q) = 2^{j−2q}` at `r ≤ 1/2`
-([[../library/rozier_2017_lower_bound_hypothesis/lemma_2_4|Lemma 2.4]]),
+([[../library/rozier_2017_lower_bound_hypothesis/lemma_2_4|Lemma 2.4]];
+Rozier's `I_0(j, q)` is every integer `1 ≤ n ≤ 2^j` with `q` odd terms
+among its first `j` iterates, so its minimum may be even, unlike the odd
+seeds of this page's `I_0`),
 and — the one printed floor strictly inside the supercritical regime —
 the one-even-letter closed form
 `min I_0(j, j−1) ≥ 2^{j/(1+log₂3)} − 2`
@@ -114,8 +120,9 @@ inverse powers of 2 mod `3^k`); his Lower Bound Hypothesis
 all ratios, polynomial correction) sits strictly above the whole
 sandwich (LBH ⟹ full Collatz via his
 [[../library/rozier_2017_lower_bound_hypothesis/lemma_3_1|Lemma 3.1]], whose
-selection consumes the tail and the bitlength lawfully). The four
-printed floors and LBH are carded at
+selection consumes the tail and the bitlength lawfully). The printed
+floors (Theorem 2.6's (12) and (14), Lemmas 2.4 and 6.1), LBH and
+Lemma 3.1 are carded at
 [[../library/rozier_2017_lower_bound_hypothesis/_index|Rozier (2017)]] with
 claims checked against the journal print and no proof verified.
 Caution from the card: Theorem 2.6's (12) reaches `r ≤ log₃ 2` under

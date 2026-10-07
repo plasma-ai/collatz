@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:42:08Z
 ---
 
 # research/wall/adelic/deep_agreement_rigidity_l221/doors/wild_places_obstruction
@@ -78,9 +78,10 @@ have a 1-bit of x_d(V) (2-adic expansion) somewhere in the position
 range [100, p' + 27) — window integers are < 2^{100} and rigidity
 seals agreement past p' + 27. Any theorem g(A) bounding the first
 1-bit above position ~100 by g(A) <= p' + 27 suffices, and g(A) =
-A would do with astronomical room. Heuristically the maximal
-zero-run over the ensemble is ~ log2(#admissible) ~ 11280 bits —
-eight orders of magnitude below p' + 27 in log — but any proof must
+A would do (A = p' at the corner, 27 positions inside the bound).
+Heuristically the maximal zero-run over the ensemble is ~
+log2(#admissible) ~ 11280 bits — about sixteen orders of magnitude
+below p' + 27 ~ 3.26e20 — but any proof must
 consume non-halo input (the odd part C(V) modulo Delta, or the
 admissibility dynamics) AND sign(Delta): the halo data alone is
 depth-blind (the walled door on

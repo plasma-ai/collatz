@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T04:52:24Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:45:25Z
 ---
 
 # research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/two_completion_bank_pinch
@@ -47,14 +47,15 @@ against the standing rows (the only effective-and-exhaustive result on
 the bank square, on its declared slice); the twin-blind admission is
 the honest reading of the lens — the sign-site is named and its
 non-consumption recorded as a limit, lawful for a demand-side fragment
-with no H1 input. Independent whole-statement verification of this
-lead remains open.
+with no H1 input. No record of that verification pass is retained with
+this lead (its `evidence/verify/` holds the disjoint orbit crosscheck).
+Independent whole-statement verification of this lead remains open.
 
 **What it is.** L580(a)'s bounded-endpoint hop exclusion is ineffective by
 construction — the claim's own scope clause says so loud: *"Ineffective
 (Subspace lineage): no bound on the finite prefix, no scale-uniform
-cutoff."* This lead replaces the Subspace input on one slice of the bank
-square by a **two-completion pinch** that is effective, and executes it.
+cutoff, ..."* This lead replaces the Subspace input on one slice of the
+bank square by a **two-completion pinch** that is effective, and executes it.
 
 **The pinch.** Carry L580's anchor coordinates verbatim: an anchor is a
 maximal-odd-run start `x` with `x + 1 = 2^d·m`, `d = v_2(x+1) >= 1`, `m`
@@ -92,7 +93,7 @@ Chaining the two, a hop of this shape forces
                     − log2·Ḡ(d,m)  >  0
 
 a sufficient condition for no such hop at depth `d`; and `Margin` is
-eventually nondecreasing (`Margin' = log3 − 13.3/d − (log2·Ḡ)'`, with the
+eventually nondecreasing (`Margin' ≥ log3 − 13.3/d − (log2·Ḡ)'`, with the
 majorant's derivative decreasing while the first two terms increase), so one
 certified positive value is a **depth cutoff** and everything below it is a
 finite exhaustive search. Each `(d,m)` determines exactly one hop, so that

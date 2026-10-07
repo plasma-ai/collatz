@@ -13,7 +13,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-31T06:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:51Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/relation_desert_reformulation
@@ -29,15 +29,23 @@ all eleven carve-out mismatch keys (audit.json).
 ***
 
 **Status: open (as a reformulation coordinate); the universal desert
-form is refuted — witnesses below. Tier 0 (author-recorded).**
+form is refuted — witnesses below. Tier 0 (author-recorded).** On
+2026-10-07 the display of the import's dominant case below was
+corrected: it had carried the power form
+`ord_{M_π}(2^S) > 2^Δ · M_π^{Δ/S}`, which the import page proves
+unsatisfiable at every primitive supercritical pattern; the desert
+threshold `2^Δ/S` with loss `O(log² M)` matches the repaired demand in
+its generic case `M_π < 2^S`.
 
 **The reformulation.** Direction: FOREIGN ⇒ import (a proved desert
 would imply the import's dominant case; the equivalence makes it
-two-sided). The dominant case of the
+two-sided). The dominant case (`r = 0`) of the
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index|periodic_conductor_order_import]]
-— `ord_{M_π}(2^S) > 2^Δ · M_π^{Δ/S}` — is equivalent, by an
-elementary two-sided argument with loss `O(log² M)` (candidate-proof
-rung; the bridge audit is part of any adoption), to: the relation
+— `ord_{M_π}(2^S) > 2^Δ · ⌈M_π/2^S⌉`, which reads
+`ord_{M_π}(2^S) > 2^Δ` in the generic case `M_π < 2^S` — is, in that
+generic case, equivalent by an elementary two-sided argument with loss
+`O(log² M)` (candidate-proof rung; the bridge audit, including the
+rows with `M_π > 2^S`, is part of any adoption) to: the relation
 lattice `Λ_{M_π} = {(a,b) : 2^a 3^b ≡ 1 mod M_π}` contains no point
 of length `≲ 2^Δ/S` off the line `ℝ(S, −Δ)`. This is the exact object
 of Varjú's pointwise all-`Q` repulsion supply (`λ₂ = ω(log Q)`,

@@ -6,15 +6,17 @@ desc: |-
   function g(a), M_RRW(theta) = (1/2)(2^theta + (2/3)^theta),
   costs a length-L window at tilted drift a at e^{-g(a)L} per
   seed, so band strata sustained for L = c log x carry model
-  count x^{1 - c g(a) + o(1)} -- positive exponent throughout
-  the band. Verdict: inhabited in the model; an emptiness
-  proof must consume input the model lacks. Tier-0 context.
+  count x^{1 - c g(a) + o(1)} -- positive exactly when
+  c g(a) < 1, throughout the band for c below about 28.8.
+  Verdict: inhabited in the model at those window constants; an
+  emptiness proof must consume input the model lacks. Tier-0
+  context.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:06:15Z
 ---
 
 # research/wall/wallb/d1/bs4_corridor_bar_l225/leads/rrw_band_pricing
@@ -29,7 +31,10 @@ large-deviations apparatus of the Kontorovich-Lagarias
 stochastic-models paper prices exactly that regime — in the model
 the band is inhabited. Literature is tier-0 context throughout;
 nothing below asserts standing, and the band's face closes only under
-the door's own law, never by this lead existing.
+the door's own law, never by this lead existing. On 2026-10-07 the
+model verdict was corrected to the window constants at which the
+model count's exponent is positive; an earlier text asserted
+positivity at every Theta(log p) window length.
 
 **The observation.**
 [[research/wall/wallb/d1/bs4_corridor_bar_l225/doors/corridor_band/_index|The
@@ -48,16 +53,21 @@ log M_RRW(theta)) with moment generating function M_RRW(theta) =
 prices a length-L window at tilted word-drift a at model cost
 e^{-g(a) L} per seed, so seeds <= x sustaining a band stratum over
 windows of length L = c log x carry model count x^{1 - c g(a) + o(1)}
-— and the exponent stays POSITIVE throughout the band's Theta(log p)
-window lengths. Their Theorem 4.2 (the 3x+1 RRW scaled stopping time
-distribution, two-sided per their eqs. 4.6-4.7: E|{n <= x :
+— and the exponent is POSITIVE exactly when c g(a) < 1. At odd
+density delta the drift is a = log 2 - delta log 3 and g(a) is the
+binary relative entropy log 2 - H(delta) in natural logarithms, about
+0.0115 at delta*_3 and 0.0347 at 1/L3 (display only), so the exponent
+is positive throughout the band for window constants c below about
+28.8; this lead has not fixed the band's Theta(log p) cadence
+constant against that bound. Their Theorem 4.2 (the 3x+1 RRW scaled
+stopping time distribution, two-sided per their eqs. 4.6-4.7: E|{n <= x :
 S_infty(n)/log n >= alpha}| = x^{1 - alpha g(1/alpha) + o(1)} for
 alpha between ((1/2) log(4/3))^{-1} and the extremal constant
 gamma_RRW (their eq. 4.5); attributed there to J. C. Lagarias and A.
 Weiss, "The 3x+1 problem: two stochastic models", Ann. Appl. Probab.
 2 (1992), Theorem 2.2) is the stopping-time instance of
 exactly this pricing — the multifractal bound. Model verdict: the band
-is inhabited, as a model count.
+is inhabited, as a model count, at window constants c < 1/g(a).
 
 **Why that redirects the confrontation.** A model-inhabited band
 cannot be emptied by arguments the model satisfies: any emptiness

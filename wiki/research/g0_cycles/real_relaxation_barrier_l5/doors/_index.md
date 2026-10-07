@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:03:15Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g0_cycles/real_relaxation_barrier_l5/doors
@@ -29,8 +29,8 @@ vanishing sum of {2,3}-monomials and play Evertse-style
 nondegenerate-solution counts against the admissible-position
 count. Walled: the unknown minimum x is neither an S-unit nor a
 fixed coefficient, no elimination yields a pure S-unit equation,
-and counting bounds cannot reach emptiness. Reusable residue: the
-vanishing-subsum structure of the cycle sum is tightly controlled.
+and counting bounds cannot reach emptiness. Reusable residue: every
+solution's cycle sum is nondegenerate, by sign alone (L184).
 
 ***
 

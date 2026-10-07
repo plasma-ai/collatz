@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:29:59Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling
@@ -353,12 +353,11 @@ rode the posed display.
 
 1. HELD — L379 THEOREM U + L577(D) (tiers read live): the hop identity
    and the anchor clock; everything below is stated in its coordinates.
-2. HELD — L579(i),(vi) (tier 1; tier 0 from 2026-09-18T01:58:31Z through
-   2026-09-18T05:42:56Z; as of 2026-09-18T00:26:09Z it read tier 1): type
+2. HELD — L579(i),(vi) (tier 1, read live): type
    rigidity (LTE ladder) and the exact bank telescope; yields the window
    form `Λ_W` and type-recurrence sparsity on any distinct-value orbit.
-3. HELD — L580(a),(b) + the Evertse pass (tier 0; as of 2026-09-18T00:26:09Z it
-   read tier 1; ineffective, divergence consumed at L29(i) only): finitely
+3. HELD — L580(a),(b) + the Evertse pass (L580 tier 0, read live;
+   ineffective, divergence consumed at L29(i) only): finitely
    many low–low hops and low–low pairs per fixed distance; with the
    ESS/E–G count upgrade (import landed:
    [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]], tier read
@@ -396,7 +395,7 @@ rode the posed display.
 
 Sign-site of the path: carry positivity at every link (`Λ_W > 0`; the
 S-unit nondegeneracy; the LTE site). Ghost: dies at links 2, 3, 5. The
-composed warrant today is links 1–5 held (5 at candidate-proof rung,
+composed warrant is links 1–5 held (5 at candidate-proof rung,
 import-conditional; tiers read live) plus 6 author-recorded on this
 route; link 7 — the churn conversion — is the one remaining gap and
 the posed sub-problem of record.
@@ -469,7 +468,7 @@ mathematics. That face is gap g1's, not this route's.
 
 ## The effective slice dichotomy (EGST Theorems 2/3; candidate, unprobed)
 
-The route's effective-ceiling residue now has a printed-precedent
+The route's effective-ceiling residue has a printed-precedent
 candidate. From the fetched EGST primary (Invent. Math. 92 (1988),
 Theorems [[../library/evertse_gyory_stewart_tijdeman_1988_s_unit_equations/theorem_2|2]]
 and [[../library/evertse_gyory_stewart_tijdeman_1988_s_unit_equations/theorem_3|3]],

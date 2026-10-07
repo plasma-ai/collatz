@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T07:59:34Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:13Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/rooted_growth_certificate
@@ -31,7 +31,10 @@ computational evidence.  K-path, K-count, and the guarded-undercount lemma are
 candidate proofs awaiting an independent adversarial pass.  The two closure
 obstructions are elementary candidate proofs with exact finite fixtures.  The
 width identity and the freeze theorem are candidate proofs with exact
-enumerated constants.  No guarded growth theorem is asserted.
+enumerated constants.  No guarded growth theorem is asserted.  On
+2026-10-07 three stale frontier statements were brought to the settled
+range \(V\le27\), and LEMMA B's value at the \(V=27\) witness, the
+shielded-word fraction and the saturation condition were corrected.
 
 ## Setting
 
@@ -275,8 +278,8 @@ poses, and the measurement above is evidence against it.
 So the obstruction is named exactly: **(NH) needs a bound on \(H\)
 strictly better than "the tail's first run can be as deep as the value is
 long".**  In practice the gap is enormous — the \(V=27\) witness has
-\(H=6\) against LEMMA B's \(309\) — because a descending tail has shallow
-early runs.  That is precisely the object the descent-tail potential
+\(H=6\) against LEMMA B's \(351\) at \(x_{127}\) — because a descending
+tail has shallow early runs.  That is precisely the object the descent-tail potential
 \(\Gamma=3\log_2(x+1)-2k\) of
 [[research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|deficit_correlation_closure]]
 is built to control, and it is where a proof of (NH) must come from; a
@@ -722,11 +725,12 @@ in the seed orbit are \(h+u_1\) and \(h+u_2\).  Since \(n<2^h\),
 \(\operatorname{bitlength}(n)\le h\), and both clocks are post-tape.
 \(\square\)
 
-The two exact frontier witnesses are K-path instances with
+The exact frontier witnesses \(n_{24}\), \(n_{25}\) and \(n_{27}\) are
+K-path instances with
 \[
-(h,u_1,u_2)=(56,0,10)\quad\hbox{and}\quad(60,0,11),
+(h,u_1,u_2)=(56,0,10),\quad(60,0,11)\quad\hbox{and}\quad(94,0,11),
 \]
-respectively; their boundary predecessor is even in both cases.
+respectively; their boundary predecessor is even in each case.
 
 ## The two-register guarded undercount
 
@@ -819,8 +823,8 @@ some path has \(o(w)\ge L+1\), so \(3^{o(w)}>a\).  From (4),
 and therefore \(n_w<2^h\).  K-path applies. \(\square\)
 
 For \(n_{24}\), \((h,o,L)=(56,41,40)\); for \(n_{25}\),
-\((h,o,L)=(60,44,43)\).  Each concrete path sits exactly one odd edge past
-the count-to-size boundary.
+\((h,o,L)=(60,44,43)\); for \(n_{27}\), \((h,o,L)=(94,65,64)\).  Each
+concrete path sits exactly one odd edge past the count-to-size boundary.
 
 A lower bound \(c\rho^h\) with fixed \(c>0\), \(\rho>1\), and a stated
 starting depth would eventually imply (5), because its right side is a
@@ -882,11 +886,11 @@ Measured at \(V=27\) (exact integers, no sampling):
 | 39 | \(2^{29.0}\) | \(2^{39.0}\) | \(2^{52.7}\) | \(2^{64.7}\) |
 | 50 | \(2^{29.0}\) | \(2^{39.0}\) | \(2^{53.0}\) | \(2^{72.2}\) |
 
-The saturated entries are the point: with \(r\le\tfrac32\Delta\) the
-count is \(2^{r-1}\) exactly — **every** word is legal
-(\(\Delta=50,r=54\): \(9007199254740992=2^{53}\)).  At the witness's own
-parameters (\(\Delta=39,r=54\)) the count is \(2^{52.7}\), i.e. \(93\%\)
-of all \(2^{53}\) words.  Supply per clock is \(0.90\)–\(0.98\) in the
+The saturated entries are the point: once \(3\Delta-2r>V\) (LEMMA S1
+at every in-window exit) the count is \(2^{r-1}\) exactly — **every**
+word is legal (\(\Delta=50,r=54\): \(9007199254740992=2^{53}\)).  At the
+witness's own parameters (\(\Delta=39,r=54\)) the count is \(2^{52.7}\),
+i.e. \(82\%\) of all \(2^{53}\) words.  Supply per clock is \(0.90\)–\(0.98\) in the
 useful regime, not a small entropy.
 
 ### Supply against demand
@@ -1004,7 +1008,8 @@ classes modulo \(3^k\) counts branches whose next ternary digits may be
 incompatible.
 
 The classical Krasikov--Lagarias difference system handles this digit loss
-by retaining a minimum over the three lifts modulo \(3^{k+1}\): Proposition
+by retaining a minimum over the three lifts modulo \(3^k\) of the class
+modulo \(3^{k-1}\) that survives: Proposition
 2.1, equations (2.3)--(2.6), in
 `library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf`.
 Their Theorem 2.2 turns a feasible linear-program solution into an
@@ -1059,8 +1064,9 @@ can discard a cylinder whose least representative is bad but a higher
 representative is good.  A non-null witness would have been replayed exactly,
 but a dry beam proves no nonexistence.  The dry beams and the frozen exact
 probe are statements about this one root and these pruning rules; the exact
-witness \(n_{26}\) above settles \(V=26\) by construction, so the finite
-frontier is \(V\le26\), with \(V=27\) unresolved.
+witness \(n_{26}\) above settles \(V=26\) by construction, and \(n_{27}\)
+settles \(V=27\), so the finite frontier is \(V\le27\), with \(V=28\)
+unresolved.
 
 The long probes are reproducible from this lead's `evidence/util/`:
 
@@ -1247,12 +1253,15 @@ the count-to-tape inequality and the closure obstruction.
 [`evidence/main.py`](evidence/main.py) is a deterministic, standard-library-only
 checker with no required arguments.  It:
 
-- checks seven exact finite certificates and both rooted paths;
+- checks eight exact finite certificates and their three distinct rooted
+  paths (\(n_{24}\), \(n_{25}\), \(n_{27}\));
 - recomputes every anchor, pd flag, clearance, tape inequality, designed word,
   affine identity, carry, odd-edge count, and root split;
 - checks the \(V=25\) witness's exact \(V=26\) blocker, the \(V=26\)
-  witness's exact \(V=27\)/\(V=28\) blocker, and the all-thresholds sweep
-  (\(n_{26}\) carries every \(1\le V\le26\));
+  witness's exact \(V=27\)/\(V=28\) blocker, the \(V=27\) witness's full
+  compliant prefix and exact \(V=28\) blocker, and the all-thresholds
+  sweeps (\(n_{26}\) carries every \(1\le V\le26\); \(n_{27}\) every
+  \(1\le V\le27\) and none of \(28\le V\le30\));
 - checks the \(29/61\) exit-register fixture;
 - checks seventy-two ternary-digit-loss instances; and
 - checks the four-value saturation fixture.
@@ -1273,8 +1282,9 @@ must each fail.
 1. Every statement is finite and positional.  No divergence statement, H1
    progress, or all-orbits conclusion is made.  The TENDING horn is neither
    used nor weakened, and L527 remains open.
-2. The frontier through \(25\) is existence only.  The named \(V=26\) blocker
-   is a failure of one seed, not a refutation at \(V=26\).
+2. The frontier through \(27\) is existence only.  The named blockers at
+   \(V=26\), \(27\) and \(28\) are failures of single seeds, not
+   refutations at those thresholds.
 3. K-path and K-count are implications.  No lower bound for
    \(|\mathcal A_{V,h}|\) is supplied.
 4. The guarded three-lift system is a proof obligation, not a result.  No
@@ -1291,7 +1301,7 @@ must each fail.
 
 - Extends the exact finite frontier on
   [[research/spine_potential/g1_tower_kill_l527/leads/weld_deficit_certificate/_index|weld_deficit_certificate]]
-  through threshold \(25\).
+  through threshold \(27\).
 - Supplies a rooted soundness wrapper for the conditional-deficit program on
   [[research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|deficit_correlation_closure]].
 - Sharpens the one-link localization on

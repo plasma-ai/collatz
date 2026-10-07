@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-09-07T11:02:20Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes
@@ -201,12 +201,12 @@ witness M=125687199 (E=2); depth statistics concentrate in the u=3
 phase class, so the surviving pose is anti-concentration within
 that class at higher moduli.
 
-[[research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endgame/_index|measure_extraction_endgame/]]: The measure-extraction endgame: the verified AP-ramp construction
+[[research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endgame/_index|measure_extraction_endgame/]]: The measure-extraction endgame: the re-reviewed AP-ramp construction
 upgrades to a finite 2-adic irrationality measure mu ~ 48-49 by the
 standard two-consecutive-forms refinement, yielding the sub-par
 deficit ceiling (1 - 1/mu)K ~ 0.98K on explicit fibers — the
 census route's currency — and the sparse-edit transport ring
-(edit-position ratio kappa > mu(1+L3)+1 ~ 127), the first covered
+(edit-position ratio kappa > mu(1+L3)+1 ~ 127.7), the first covered
 family beyond eventual agreement. Gated on the tschakaloff base
 audit. Lead language throughout.
 
@@ -221,9 +221,9 @@ score-bounded) and the free discharge of TIF* off the first two
 strata -- the score-unbounded corollary of the pd ladder's realizer
 bound plus the -1-ray argument -- so TIF* is equivalent to its
 restriction to score-bounded words, where the pd machinery is
-total. Names the kernel-vs-prose H1 convention seam. Posed
-sub-problem: mint the corollary and trichotomy; add L601's
-vacuity-convention note. Tier 0.
+total. Names the kernel-vs-prose H1 convention seam, whose note
+L601's card carries. Posed sub-problem: mint the corollary and
+trichotomy. Tier 0.
 
 [[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/_index|perron_orbit_theta_stratum/]]: Several-variable Mahler carrier for a genuinely non-quasi-affine
 stratum of the collapse complement: Perron block schedules

@@ -6,13 +6,13 @@ desc: |
   nondegenerate-solution counts against the admissible-position
   count. Walled: the unknown minimum x is neither an S-unit nor a
   fixed coefficient, no elimination yields a pure S-unit equation,
-  and counting bounds cannot reach emptiness. Reusable residue: the
-  vanishing-subsum structure of the cycle sum is tightly controlled.
+  and counting bounds cannot reach emptiness. Reusable residue: every
+  solution's cycle sum is nondegenerate, by sign alone (L184).
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:54:15Z
 ---
 
 # research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast
@@ -62,10 +62,16 @@ this shape cannot close an existence question whose failure mode is
 a single solution.
 
 **Reusable residue (vanishing-subsum control).** The nondegeneracy
-side is genuinely well-behaved here: any vanishing proper subsum of
-the cycle sum either lies inside the positive tail (impossible — all
-terms positive) or mixes the tail with one of the x-terms, and the
-only case needing integrality analysis is a subsum pairing
-(−x)·2^n with tail terms, i.e. x·2^n equal to a tail subsum — a
-strong divisibility statement. Any future route that does obtain a
-usable S-unit-type equation inherits this control for free.
+side is settled here: for a positive cycle (x > 0), (−x)·2^n is the
+only negative term, so a vanishing proper subsum must contain it;
+without x·3^k it would make x·2^n a tail subsum, which is at most the
+whole tail x(2^n − 3^k) < x·2^n, and with x·3^k it would force the
+whole tail, so it is not proper. Every solution is therefore
+nondegenerate — the sign proof of
+[[theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184]]
+part (A), which states it for the odd-map form of the same equation
+and shows in part (B) that the equation's sign structure, not cycle
+shape, buys it. Any future route that does obtain a usable
+S-unit-type equation inherits this control for free. (Corrected
+2026-10-07: the case x·2^n equal to a tail subsum was formerly left
+as a divisibility question; it is excluded by size.)

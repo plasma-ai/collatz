@@ -16,7 +16,7 @@ sources:
 research_state: closed
 review_status: unreviewed
 created: 2026-07-31T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:37:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program
@@ -132,8 +132,9 @@ w* = 1^{D_1} 0 u_1 0   1^{D_2} 0 u_2 0   1^{D_3} 0 u_3 0   ...
 Block \(j\) is the guard run \(1^{D_j}\) followed by the gadget region
 \(0\,u_j\,0\).
 
-> **Guarded-corridor theorem (candidate proof awaiting independent
-> adversarial audit).** \(w^*\) satisfies positional H1 in L577(E)'s tending
+> **Guarded-corridor theorem (candidate proof; the frozen WSTAR package
+> was refutation-failed by an independent pass, a candidate verdict that
+> promotes nothing).** \(w^*\) satisfies positional H1 in L577(E)'s tending
 > form, and every finite binary word occurs in \(w^*\) infinitely often.
 >
 > **Corollary (candidate proof).** With \(Q\) the parity-vector map (L260(T1),

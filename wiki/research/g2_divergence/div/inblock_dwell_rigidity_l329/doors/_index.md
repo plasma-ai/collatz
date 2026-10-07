@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:41:07Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g2_divergence/div/inblock_dwell_rigidity_l329/doors
@@ -30,9 +30,9 @@ single-block word pinning of L329(c) to position-tracked
 multi-block (D-block) words. The original entropy kill (free
 valuation shift = positive entropy) was a one-paragraph judgment
 whose deciding quantity H(D) was never computed; for fixed-D
-two-sided position-tracked windows H(D) < 1 strictly, and a
-certified H_ub(D) table (exact interval-IFS count + Fekete
-subadditivity) is the stated gate.
+two-sided position-tracked windows the reopening record argues
+H(D) < 1 strictly, and a certified H_ub(D) table (exact
+interval-IFS count + Fekete subadditivity) is the stated gate.
 
 [[research/g2_divergence/div/inblock_dwell_rigidity_l329/doors/r2_via_l320_strip_languages/_index|r2_via_l320_strip_languages/]]: Walled door: import sub-L3 strip-language finiteness (the L320
 lane) to bound block dwells. Walled by a normalization audit: L320

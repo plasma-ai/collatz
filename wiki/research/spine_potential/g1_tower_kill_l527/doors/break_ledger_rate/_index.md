@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T16:45:46Z
+updated: 2026-10-07T20:29:40Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate
@@ -36,7 +36,7 @@ block; R-2, divergent-side self-termination, from the refuting-mechanism
 block) — see wiki/theory/g1_tower/L594_exit_regime_r1_r2/.
 
 **Status: open.** Correction (2026-10-07): the fragment ledger's F-1
-inversion now reads L579(v)'s `⌈B/2⌉` display,
+inversion reads L579(v)'s `⌈B/2⌉` display,
 `B >= 2·sqrt(d/(α·G))·(1 + o(1)) − 1`, not a constant-2 bound on `B`, and
 the height column's item 4 names its import as L591's interface C1 and its
 law as L592.
@@ -786,6 +786,8 @@ estimate can restore a cap. Executed witnesses kill the advertised toys:
 `evidence/staircase_counterexample.py` (exact integers; output JSON and
 log beside it).
 
+**The bar's clauses 2–5 (clause 1 and its repair are above).**
+
 2. **Quantifier discipline (mechanical).** Hypothesis exactly H1's reduced
    form — for every `V`, eventually every pd anchor has `Q_r > V` (TENDING;
    index set pd anchors; quantifiers past the first anchor) — and conclusion
@@ -1015,7 +1017,7 @@ error, `c = 5 − 3·L3`, `c_6 = 5 − 3·log2(19/6)`.
 
 ## The exact B-a obstruction, and the two no-gos
 
-**Where the rate law fails today.** Solving the increment ledger for the
+**Where the rate law fails.** Solving the increment ledger for the
 bank change over any pd stretch:
 
     3(M_b − M_a) = S_a − S_b − c·L − (5 − c)·E + 3ε,
@@ -1141,10 +1143,8 @@ cardinality.
 **(b) The routing fact: the named missing object has an open corpus row.**
 The door's named missing object — an explicit monotone prepayment quantity
 with strict consumption at each sustainable pd-anchor event — has an OPEN
-corpus row, [[theory/wall/wallb/connector/L331_prepayment_ledger/_index|L331]],
-previously unconsumed and uncited on this front (this block is the first
-reference to it under L527's shell or the g1 chapter). Three of its parts
-bear directly on this door:
+corpus row, [[theory/wall/wallb/connector/L331_prepayment_ledger/_index|L331]].
+Three of its parts bear directly on this door:
 
 - **LEMMA CP2 (the value ceiling).** For every positive integer `x` and
   every shift `s ≥ 1`: `D3_s(x) ≤ 3·log2(x + s)`, exact integer form
@@ -1189,7 +1189,7 @@ keeps generating.
 **(c) The prepaid-agreement fence and the one-injection outcome.** The
 one-injection obligation (named on
 [[research/g1_tower/shared_break_ledger_l428/leads/one_injection_two_dresses/_index|L428's
-one_injection_two_dresses lead]], which now carries the full statement) is
+one_injection_two_dresses lead]], which carries the full statement) is
 DISCHARGED as a normal form and REFUTED as a supplier:
 `INJ(W, Ψ, C) := min(log2 P_I, log2 Q_I) ≥ Ψ(I) − C` is the common
 statement; both dresses are literal projections; either dress at constant
@@ -1972,9 +1972,9 @@ Theorem 1.1's quantitative part gives
 `|L|_2 >= |eta|_2 exp(-(C_0 + eps)(log H)^{3/2})` — weaker than EVERY
 polynomial bound — while the Väänänen–Wallisser SATZ that already held
 the `h/c > theta*` half gives the polynomial `|L|_2 > Lambda H^{-1-theta-eps}`
-(both conclusion shapes now primary-verified at statement level; both
+(both conclusion shapes primary-verified at statement level; both
 proofs unaudited imports). Consequence: on the low sub-corridor
-`0 < h/c <= theta*` the corpus now holds irrationality of the R1 seeds
+`0 < h/c <= theta*` the corpus holds irrationality of the R1 seeds
 with NO usable linear-independence measure. Any chain that needs a RATE
 on that band — this door's missing object is precisely the
 divergent-side rate law — has a named, quantified gap: supply a
@@ -2107,8 +2107,8 @@ resource bound.
 
 > **The pre-kill's recorded exception (the horizon clause).** The test
 > bars deciding quantities that are functions of the cylinder
-> coordinates alone. One genuine escape of type (i) is already tracked
-> and now exact: on integer orbits, pd-ness itself is decided by an
+> coordinates alone. One genuine escape of type (i) is tracked
+> and exact: on integer orbits, pd-ness itself is decided by an
 > `O(log₂H_i)` look-ahead (the pd decision horizon — kernel clock +
 > `3³ < 2⁵`; see
 > [[research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|deficit_correlation_closure]]'s

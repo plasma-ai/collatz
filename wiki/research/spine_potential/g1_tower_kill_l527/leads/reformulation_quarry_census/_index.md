@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T08:22:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:23Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/reformulation_quarry_census
@@ -38,15 +38,16 @@ reopens only under its stated condition.**
   both ways: the tower kill loses sampling-rigidity slack but gains the
   hop identity (L379 and L577(D) at tier 1), which the Erdős problem lacks.
 - **Conjugacy inventory (Bernstein / Bernstein–Lagarias / Monks–Yazinski
-  / Rozier)**: pinned to hashed primaries at
+  / Rozier)**: pinned to primaries at
   [[research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary]].
   Rozier's Corollary 3 (`Q^{2^k}(x) ≡ x (mod 2^{k+4})`) is the only
   quantitative seed-side rigidity in the inventory; none of it supplies
   a Ψ for the
   [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
   bar.
-- **Furstenberg ×2×3**: VOID on Z₂ by structure — the multiplicative
-  monoid ⟨3⟩ is already open in Z₂^× (no lonely-ranks phenomenon to
+- **Furstenberg ×2×3**: VOID on Z₂ by structure — the closure of the
+  multiplicative monoid ⟨3⟩ is already open in Z₂^× (the index-2 subgroup
+  `1 + 8Z₂ ∪ 3 + 8Z₂`; no lonely-ranks phenomenon to
   transport), and the printed rim through 2026 (the survey trail:
   Hochman–Shmerkin equidistribution-from-fractals, the
   pointwise-normality school, Fourier-coefficient and operator-algebra

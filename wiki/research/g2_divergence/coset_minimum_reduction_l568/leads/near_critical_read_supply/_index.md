@@ -3,7 +3,7 @@ name: research/g2_divergence/coset_minimum_reduction_l568/leads/near_critical_re
 desc: |
   At near-critical rungs — (2^{v+1} - 1)|2^A - 3^K| < 2^A — the local
   supply law fails: a universal boundary ray reads nowhere, so a supply
-  law needs an orbit-global gate, now sieved: R1-R3 are jointly
+  law needs an orbit-global gate, sieved here: R1-R3 are jointly
   satisfiable yet carry zero R4 mass; every natural globalization
   collapses onto divergence; the surviving obligation R4-U is
   capped — lowest-endpoint read density below 2^-13, so
@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T01:52:47Z
-updated: 2026-10-07T19:59:19Z
+updated: 2026-10-07T20:52:21Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/near_critical_read_supply
@@ -42,7 +42,11 @@ both visit quantifiers, and the refutation is a theorem, not a census.  What
 survives is sharper: any positive supply statement must add a genuinely
 orbit-global gate (clause 5).  The lead also records the exact
 lowest-endpoint read classification (clause 1), which names the carry
-coordinate any surviving nonlocal law must act on.
+coordinate any surviving nonlocal law must act on.  On 2026-10-07 clause
+8(e)'s sentence that no census at any computable rung can exhibit a
+lowest-endpoint read along an actual orbit was corrected to what it is, an
+expectation under the uniform-landing model: clause 6(b)'s plus/read pin is a
+first-upcross landing that reads at its lowest endpoint.
 
 **Coordinate.**  That of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/endpoint_height_reach/_index|endpoint_height_reach]],
@@ -402,7 +406,8 @@ unless `J_h >= 2`, i.e. unless `2^(A-h) > 2D - B >= D`; so only the
 the second collecting the `(B-1)` terms over the contributing `h`. []
 
 At `v = 6` the leading term is `2^-13`. Exactly, over **all 67** near-critical
-rungs (`127 D < 2^A`) with `K <= 3000`: every density is `<= 2^-13`, the
+rungs (`127 D < 2^A`, `D >= 3`) with `K <= 3000`, coprime or not (unlike
+clause 4's coprime list; `A` runs to `4701`): every density is `<= 2^-13`, the
 largest being `1.200514e-04 = 0.9834... * 2^-13` at `(1054, 665)` and the
 smallest `3.120040...e-05 = 0.2555... * 2^-13` at `(4048, 2554)`.
 
@@ -439,16 +444,20 @@ predicts `9.14...e-07`, again within `0.6%`. The series **diverges**. If —
 and only if — an orbit's selected landing behaved like a uniform residue, the
 divergent half of Borel–Cantelli would give infinitely many reads, i.e. R4-U.
 That independence is exactly what R4-U asserts, so this is calibration and
-never support. What it does establish, without any heuristic: the first read
-is expected near `A ~ 1.099...e+06`, a height whose landing has `~330,000`
-decimal digits, so **no census at any computable rung can exhibit a
-lowest-endpoint read along an actual orbit** — and every zero-mass census in
-this corpus is exactly what a `2^-13`-density event looks like from close
-range, evidence neither for R4-U nor against it.
+never support. Under the same uniform-landing model, the expected read count
+along one orbit's selected landings first reaches `1` near
+`A ~ 1.099...e+06`, a height whose landing has `~330,000` decimal digits, so a
+census that follows an orbit's landings through computable rungs is expected
+to see none, and every zero-mass census in this corpus is exactly what a
+`2^-13`-density event looks like from close range, evidence neither for R4-U
+nor against it. This is an expectation, not an exclusion: a chosen landing
+can read, as clause 6(b)'s plus/read pin at `(84,53)` does at its lowest
+endpoint `h = 6`.
 
-**(f) What a proof of R4-U must now beat.** Infinitely many hits of an
+**(f) What a proof of R4-U must beat.** Infinitely many hits of an
 adaptively selected sequence into a target of density below `2^-13` that does
-not grow with near-criticality, at heights beyond `10^6`. This closes, with a
+not grow with near-criticality, where under (e)'s model the first expected hit
+lies beyond height `10^6`. This closes, with a
 stated reason, every route that works by counting at one rung, by increasing the
 margin, or by finite evidence; it leaves the equidistribution-flavored imports
 (the non-anchored bodies) as the only families with a target of the right shape,
@@ -497,7 +506,8 @@ rather than the three-rung family.  Cross-link
 only as the posed Zone-II question; refuted L419 is never cited as support.
 Cross-link
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger/_index|confinement_digit_ledger]]
-(L528's ladder, tier 0): its exact criterion (C.4) and the orbit-global
+(a tier-0 lead on L528's ladder; L528 itself is open): its exact
+criterion (C.4) and the orbit-global
 gate crux of clauses 5–7 share one crux shape — global non-stabilization
 of a plus-sign-generated deterministic carry — rendered in two different
 coordinate systems, parity-time `(a_t, kappa_t)` there against

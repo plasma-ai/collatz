@@ -7,13 +7,13 @@ desc: |
   split forced by a gap-weighted census, which fails the 0.66j
   display at j = 10 and every level 16-30; the corridor dip-filter
   excludes nothing at any enumerable level (census-undecidable);
-  leg (i) is GRAVED by theorem-grade horizon/saturation bricks;
+  leg (i) is GRAVED by exact horizon/saturation checks at tested levels;
   (DECAY) is the recorded sufficient target (sufficiency only).
 tags: []
 sources: []
 status: open
 created: 2026-07-31T09:20:00Z
-updated: 2026-10-07T19:58:37Z
+updated: 2026-10-07T20:43:12Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes/st_free_charge_financing
@@ -50,7 +50,7 @@ while on long-gap windows the wedge's own ceiling (gamma < 1 + j^{3+eps}/2,
 admits up to ~j^{3+eps}/2 runs per window, so charging (2L\*-1) x gap gives
 divergent level mass against the j^4-shaped count caps. Consequence, stated
 plainly: on long-gap and up-exit beyond-threshold windows NEITHER charge
-route is currently financed — the ST charge is unstated there (see
+route is financed — the ST charge is unstated there (see
 [[research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_statement_absence/_index|lemma_st_statement_absence]])
 and the ST-free factor is missing mathematics, so "the fallback is already
 financed" overdraws the record.
@@ -61,9 +61,8 @@ display: the far-band gap threshold r(j)+1 ~ j/log2(3) = 0.6309j
 class's boundary Theta_eps(j) = j/1.50658 = 0.6637j (L341(vi), T3a), and
 the charge's own constant g\*(j) ~ j/h_inf = 0.6642j (L341's
 capacity-crossing erratum; L536(i)'s evidence certifies 1/h_inf in
-(0.6641, 0.6642)). The slope gap 1/1.5056439 - 1/1.50658 =
-468050000/1134186493431 ~ 0.00041267 exactly as the displayed fraction (the
-decimal is a truncation, not an exact value), so the band (Theta_eps(j), g\*(j)) — beyond-threshold, non-dipping
+(0.6641, 0.6642)). The slope gap is exactly 1/1.5056439 - 1/1.50658 =
+468050000/1134186493431 ~ 0.00041267 (the decimal is a truncation), so the band (Theta_eps(j), g\*(j)) — beyond-threshold, non-dipping
 eligible, below the capacity crossing — holds ~0.95 integer gap values at
 j = 2311 and grows without bound. On that sliver the chain factor IS
 definitionally financed (runs <= gap <= g\*(j)), so the per-window charge
@@ -75,7 +74,7 @@ and `C_j=floor((66j+100)/100)`. The low class `c(W)<=C_j` is conditionally
 financed by the L343(a) per-run cap and a j^-4 count. The live missing object
 is the high class `c(W)>C_j`: mint
 `sum_W c(W)=O(2^j/j^3)` on that class, or prove a structural theorem that
-empties/confines it. Both candidates named here at filing are now settled
+empties/confines it. Both candidates named here at filing are settled
 below: L341(iii)'s gap-resolved census (leg (i)) is GRAVED by the
 horizon/saturation bricks, and L535's D3 weld does not empty the class (it
 constrains the excess, never the gap); the live replacement is the
@@ -89,7 +88,7 @@ scope debt.
 j^-4 count discharges (2)(ii); together with the source-scoped ST class they
 form an exhaustive conditional charge leg. With the remaining count/routing
 hypotheses at their recorded standing, each class contributes O(j^-2), and
-the sum cashes through L343(c) + L330(a). No current filed row proves the
+the sum cashes through L343(c) + L330(a). No filed row proves the
 high-class cap.
 
 **First probe (cheap, decisive both ways).** Extend the L341-style
@@ -288,9 +287,10 @@ is precisely the missing admissible-word theorem, not a consequence of
 saturation.)
 
 **Consequence for the route.** Leg (i) — "mint the gap-weighted per-level count
-cap by weighted summation of L341(iii)" — is **graved**. The walling brick is a
-theorem, not a prose judgment: L341(i)+(ii)+(iii)+(iv) with L535's D3 weld, plus
-L341's own capacity-crossing errata. Leg (ii) (L535's D3 weld) does not empty
+cap by weighted summation of L341(iii)" — is **graved**. The walling brick is
+exact computation at the levels checked on tier-0 rows, not a prose judgment:
+L341(i)+(ii)+(iii)+(iv) with L535's D3 weld, plus L341's own capacity-crossing
+errata. Leg (ii) (L535's D3 weld) does not empty
 the high-chain class either: D3 constrains the excess, never the gap, and the
 registered `c(W) = 1 + #{level changes}` obeys only `c(W) <= g`. With the exit
 cap pinned at `2`, the exits-per-word factor has nothing further to give;
@@ -329,7 +329,7 @@ pure drift cost dominates). With cost `c` the survival at `Theta_eps(j)` is
 exponentially against a polynomial, so **any proved `c > 0` suffices**. Sampled
 rate measurement, explicitly not an asymptotic and not a proof.
 
-**What the route now owes, as one claim-sized object:** a first-passage /
+**What the route owes, as one claim-sized object:** a first-passage /
 confinement estimate for the Terras walk in a strip of width `Theta(log j)` over
 `Theta(j)` steps against negative drift, with any per-step cost `c > 0`. The
 constant is already certified on the *unconfined* walk (L341(v)); what is owed is
@@ -358,16 +358,19 @@ The probe's non-dipping filter (`dip_floor = 2^(j - ceil(4 log2 j))`, `None`
 when the exponent is negative) is vacuous BY REGISTRATION at the first-probe
 levels (FORMULATION.md discloses it: at j = 10, 12, 14 the exponent is
 negative), and vacuous IN EFFECT at every feasibly enumerable level: the
-extended census (j = 16…30, exhaustive, two agreeing instruments, one
-byte-equal to `probe.py`) measures the per-level global interior minimum at
+extended census (j = 16…30, exhaustive, two agreeing instruments sharing one
+forward-enumeration core, so not independent of each other; a disjoint reverse
+sample in the verification record reproduces j = 16, 18, 20) measures the per-level global interior minimum at
 703 / 1,819 / 4,255 / 14,495 / 26,623 / 69,535 / 77,671 / 159,487 against
 dip floors 1 / 2 / 4 / 16 / 32 / 128 / 256 / 1,024 — the filter excludes
 nothing, at any level run. The
 mechanism is structural: a window interior must climb back above `2^j`, so
 interiors sit on the classic peak-record floor (~`2^(0.55 j)` measured; the
 observed minima are the familiar record holders 703, 4255, 26623), while the
-dip floor grows like `2^j/j^4`; the min-interior/floor ratio halves every two levels
-(830x -> 155x over j = 24 -> 30), crossing near `j ~ 44–46`, beyond any feasible enumeration (display, not a theorem). Two
+dip floor grows like `2^j/j^4`; the min-interior/floor ratio narrows
+832x -> 543x -> 303x -> 156x over j = 24 -> 30 (roughly, not exactly, halving
+every two levels), crossing near `j ~ 44–46`, beyond any feasible enumeration
+(display, not a theorem). Two
 consequences, stated two-sidedly:
 
 1. **The operational corridor class coincides with the unfiltered

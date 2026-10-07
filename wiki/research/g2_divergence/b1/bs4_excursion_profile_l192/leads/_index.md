@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g2_divergence/b1/bs4_excursion_profile_l192/leads
@@ -28,13 +28,14 @@ calibrates the gate on extremal real orbits and gives the
 corridor band its first realizability probe. Tier-0 context.
 
 [[research/g2_divergence/b1/bs4_excursion_profile_l192/leads/rrw_extremal_shapes/_index|rrw_extremal_shapes/]]: Open literature lead: the repeated-random-walk model prints
-theorem-grade described excursion profiles -- the Lagarias-Weiss /
+described excursion profiles -- the Lagarias-Weiss /
 Kontorovich-Lagarias maximum-excursion constant (limsup log
-t(n;omega)/log n = 2 a.s.), the stratum-density law
-x^{alpha(1-o(1))}, and the explicit two-segment extremal
-trajectory shape -- exactly the test inputs L192's kill-only
-demand gate asks for, with Sinai's sqrt(p) CLT scale calibrating
-which strata the p^{5/6} bar can bite. Tier-0 context.
+t(n;omega)/log n = 2 a.s.) and stratum-density law
+x^{alpha(1-o(1))}, both theorems, and the explicit two-segment
+extremal trajectory shape, an unproved prediction -- exactly the
+test inputs L192's kill-only demand gate asks for, with Sinai's
+sqrt(p) CLT scale calibrating which strata the p^{5/6} bar can
+bite. Tier-0 context.
 
 ***
 

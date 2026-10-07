@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T11:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:37Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/sibling_v3_finite_flip_rigidity
@@ -67,6 +67,10 @@ Lopez–Stoll 2009), never method-new.
 
 ## Evidence the pose stands on (machine-checked, exact arithmetic; tier-0
 rung)
+
+Neither the drivers behind the counts below nor the audit's report is
+retained with this page, so both are author-recorded and cannot be
+re-run from the tree.
 
 - Single-swap differential formula: 1,000/1,000 irregular exact contexts.
 - 558,144 branches across six genuine-orbit families: 558,138 nonempty

@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T14:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:23Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_tower
@@ -26,7 +26,8 @@ exactly one mechanism, one wall answer, and one concrete first
 test. Every entry quantifies against the repaired H1 form --
 depths TENDING to infinity along pd times -- per the shell's
 do-not-weaken warning. A push that produces independent value
-graduates to its own claim.
+graduates to its own claim. On 2026-10-07 the forest pincer's stall note
+was brought to the integrality-sole-address lead's scoped wording.
 
 - **Pole-proximality engine: the tower as proximality to -1 in
   Z_2 via minimal idempotents.** Mech: Auslander-Ellis idempotent
@@ -90,15 +91,17 @@ graduates to its own claim.
   tower analog is degenerate). First test: write the reduction
   lemma with exact constants (~free) + a 1-hour measurement
   against the trivial ceiling.
-  Stall explained, not accidental: realized-deep-word counting
-  provably equals positional counting -- every raw-length-L
-  depth word is realized below 2^L
+  Stall explained, not accidental: on the depth-word class stated
+  there, finite-window realized-word counting equals positional
+  counting -- every raw-length-L depth word is realized below 2^L
   ([[research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address/_index|the
-  integrality-sole-address lead]], with
-  [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]]
-  behind it) -- so the integrality-reading ceiling must come from
-  the weighted / depth-marked transfer-operator form, never from
-  realized-word counts.
+  integrality-sole-address lead]], on
+  [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]]'s
+  word) -- so mere realized-word counting cannot supply the
+  integrality-reading ceiling. The weighted / depth-marked
+  transfer-operator form is that lead's proposed repair (prose
+  judgment, not a theorem); a new restriction on the counted words
+  or another input is not excluded.
 - **Bridge-difference S-unit finiteness on bounded-complexity
   strata.** Mech: eliminating x_0 between tower resonances
   yields x_0-free congruences whose terms are {2,3}-S-unit sums

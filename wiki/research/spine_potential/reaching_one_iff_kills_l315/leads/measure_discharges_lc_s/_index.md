@@ -14,7 +14,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-08-05T22:43:26Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:54:50Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/measure_discharges_lc_s
@@ -222,14 +222,15 @@ than assuming it:
   windowed minimum, no sign spend, no shell implication — the
   anchored-engine kill fence has nothing here to bind to.
 - **Unfenced consumption is precedented.**
-  [[theory/g0_cycles/L372_area1_shell/_index|L372]] and
+  [[theory/g0_cycles/L372_area1_shell/_index|L372]] (proved, tier 0),
   [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (proved, tier 1)
   and [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]] (proved, tier 1) are
   rows consuming L328 (each declares the edge); and the same-area precedent
   is exact:
   [[research/spine_potential/g2_prime_top_density_kill_l528/routes/ess_sunit_window_kill/conductor_monotonicity_lemma|L528's
-  conductor-monotonicity lemma]] consumes the identical
-  \(\lvert u(A,K)\rvert>1/(720\,K^{133/10})\) floor on the same
+  conductor-monotonicity lemma]] consumes the same L328 floor, in its
+  normalization \(\lvert u(A,K)\rvert=K\ln2\,\lvert A/K-\alpha\rvert
+  >1/(720\,K^{133/10})\), on the same
   Stern–Brocot spine, threshold-plus-finite-certificate structure and all,
   unfenced, in a live open route.
 - **Against:** the bare-spine lead's "Scope, stated loud" and L694's

@@ -2,10 +2,11 @@
 name: research/wall/sign_datum/sign_datum_fragment_entailment_l159/doors/prop3_below_induction
 desc: |
   Open door: below the induction line the port does not
-  substitute. Conjectured (with a proof sketch): over A0 -- the
-  exponent quantifier available but no exponent-inventory
-  induction -- no finite depth d makes A0 + Blind_F + Port_d(F)
-  entail the universal S_att(M_{3,+1}). The sketch is a
+  substitute. Conjectured (with a proof sketch): over A0 -- L159's
+  per-instance congruence arithmetic on closed numerals, with no
+  exponent quantifier and no exponent-inventory induction -- no
+  finite depth d makes A0 + Blind_F + Port_d(F) entail the
+  universal S_att(M_{3,+1}). The sketch is a
   nonstandard-exponent compactness argument; the named gap is
   verifying that the committed sign-blind class data smuggles no
   exponent induction. The A0 row of the claim's verdict table is
@@ -14,7 +15,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:05:57Z
 ---
 
 # research/wall/sign_datum/sign_datum_fragment_entailment_l159/doors/prop3_below_induction
@@ -23,10 +24,12 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open.**
+**Status: open.** The gloss of A0 below was corrected on 2026-10-07
+to L159's definition, from "universal quantifier available".
 
-**The proposition (conjectured).** Over A0 -- universal quantifier
-available, no exponent-inventory induction -- no finite d makes
+**The proposition (conjectured).** Over A0 -- L159's per-instance
+congruence arithmetic on closed numerals, with no exponent quantifier
+and no exponent-inventory induction -- no finite d makes
 A0 + Blind_F + Port_d(F) entail the universal S_att(M_{3,+1}).
 Inventory fence: "no finite d" ranges over PORT GENERATION depth;
 the nonstandard element of the sketch lives in the EXPONENT
@@ -53,12 +56,12 @@ the exponent inventory. For the committed families' data as filed
 (finite tables plus per-word schemas) it visibly does not, but
 "visibly" is not a proof. The natural discharge is per family,
 against each family's pinned fragment (the port program's fragment
-table: L157, L158 territory). A recorded discharge now exists as
+table: L157, L158 territory). A recorded discharge exists as
 the sibling claim
-[[theory/wall/sign_datum/L415_blind_f_ownership/_index|L415]] (tier 0
-here: carried over from the earlier record's row of record, which was
-independently verified there -- standing this tree records but cannot
-warrant): the model
+[[theory/wall/sign_datum/L415_blind_f_ownership/_index|L415]] (tier 0:
+its clauses (i)-(ii) are author-recorded, their constructions and
+discharge table not held in this tree; only its clause (iii), the
+standard valuation law, is machine-checked here): the model
 construction of this door's sketch, closed at Port_inf strength
 (deviant-exponential models with v2(3^N + 1) cofinal in the
 model's own order), and the smuggling criterion replaced by

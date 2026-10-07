@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:38Z
 ---
 
 # research/g1_tower/tape_infinitude_form_l601/leads/convention_inertness
@@ -39,10 +39,10 @@ class it is about.
 ## What this closes
 
 `pdfree_vacuity_stratum` shows the pd-free class inside `DivStar ∧ WordH1` is
-material: it contains an injective copy of `{0,1}^ℕ`. That raises the obvious
-question the card's convention note answers only in prose — *can the
-implication-form convention move TIF\*'s truth value on that stratum?* The
-answer is no, and it is now a theorem rather than an assurance.
+material: it contains an injective copy of `{0,1}^ℕ`. That raises the question
+the card's convention note addresses — *can the implication-form convention
+move TIF\*'s truth value on that stratum?* The answer is no, as a kernel
+theorem rather than a prose assurance; the convention note cites it.
 
 ## THEOREM (vacuity is harmless)
 
@@ -87,10 +87,11 @@ literal form has finite binary support, hence a realizer, hence recurrent pd
 positions by the theorem above's first step — so it violates the recurrent
 form too. ∎
 
-This is the exact content the `Statement.lean` header asserts in prose ("the
-choice cannot change `TIFStar`'s truth"), now discharged. The do-not-weaken
-warning on L527's shell is untouched: the TENDING horn is preserved on both
-sides of every equivalence, and no unbounded form appears anywhere.
+This is the exact content of the `Statement.lean` header's assurance ("the
+choice cannot change `TIFStar`'s truth"), which the header cites to this
+file. The do-not-weaken warning on L527's shell is untouched: the TENDING
+horn is preserved on both sides of every equivalence, and no unbounded form
+appears anywhere.
 
 ## THEOREM (the anchor rate ceiling)
 
@@ -106,7 +107,7 @@ its demand law:
   `φ(k₂) ≤ φ(k₁)`, i.e. `3d(k₂) + 2k₁ ≤ 3d(k₁) + 2k₂`.
 - **Supply bound.** From a pd anchor `k₁` of depth `D`, any later position
   `k₂` of depth at least `V` satisfies `3V ≤ 3D + 2(k₂ − k₁)`. Reaching depth
-  `V` costs at least `⌈3(V − D)/2⌉ ` steps.
+  `V` costs at least `⌈3(V − D)/2⌉` steps.
 
 Both are unconditional: no divergence, no realization, no H1. Under H1 the
 supply bound is the statement that the anchor stream must spread at least
@@ -117,7 +118,7 @@ already recorded as walled ground on `break_ledger_rate` (its fixed-look-ahead
 ceiling wall record). Nothing here supplies the missing FLOOR, and nothing
 here prices the saturation demand, which the same wall records as
 digit-correlation or Lang-quality shaped and never L328-shaped. The value of
-pinning the ceiling is that the door's demand law can now be stated against a
+pinning the ceiling is that the door's demand law can be stated against a
 kernel-certified ceiling instead of a prose one.
 
 ## THEOREM (the vacuity boundary is rigid)
@@ -137,7 +138,8 @@ minimizer `m₀` satisfies `φ(m) ≤ φ(m₀)` for every `m ≥ m₀`, so `m₀
 The content is that a bounded-above set of integers attains its maximum. The
 consequence is that the `∃ K₀` in `Fidelity.lean`'s boundary `example` adds
 nothing: **the class on which `WordH1` is vacuous is exactly the pd-free
-class**, and it is exactly `{w : φ_w unbounded above}`. That is a clean
+class**, and it is exactly the words whose run depths are all finite and
+whose `φ_w` is unbounded above (a position of depth `⊤` is pd). That is a clean
 characterization of the boundary the whole convention question is about.
 
 ## THEOREM (pd is an anchor-only record, in word coordinates)
@@ -217,5 +219,6 @@ All on `propext`, `Classical.choice`, `Quot.sound`; no `sorry`, no new axiom.
   (`wB_not_realizes`, `not_hasFiniteBinarySupport_of_not_pd`) and about the
   *convention* (`tifStar_iff_recurrent`), neither of which the canonical
   localization gives. Read as enemy-class narrowing, this lead adds nothing;
-  read as whole-statement fidelity, it closes the surface the L601 fidelity
-  audit called defective.
+  read as whole-statement fidelity, it supplies kernel forms of the convention
+  surface that L601's owed non-author fidelity audit must read, and it
+  establishes no fidelity by itself (L601's roadmap).

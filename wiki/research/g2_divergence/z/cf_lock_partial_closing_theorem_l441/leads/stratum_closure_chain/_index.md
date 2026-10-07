@@ -14,7 +14,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:01:57Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/stratum_closure_chain
@@ -33,17 +33,24 @@ pricing this face moved by one chain.
 *Link 1 — zero cost, a door condition not yet met.* The
 [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt/_index|m1_general_pair_debt
 door of L363 prices the composed canonical-core closure as verification debt —
-"what is owed is verified grade on that claim, not a derivation" — and itself
-records that grade as still owed]]: this claim's standing prose carried a
-tier-1 warrant until 2026-09-18, when it was lowered, and reads tier 0 in
-the live ledger (an independent fresh-context refutation attempt re-derived
-Lemma S, Lemma D, and Theorem L in full, exact per-scale sweep included, and
-failed to refute, but left only its harness in the tree and no graded
-report), so the condition the door names is not yet met. The composed
+on the certified ladder, "what the door names is verified grade on that claim,
+not a derivation" — and itself records that grade as still owed]]: this
+claim's standing prose carried a tier-1 warrant until 2026-09-18, when it was
+lowered, and reads tier 0 in the live ledger (an independent fresh-context
+refutation attempt re-derived Lemma S, Lemma D, and Theorem L in full, exact
+per-scale sweep included, and failed to refute, but left only its harness in
+the tree and no graded report), so the condition the door names is not yet
+met; and this claim's card keeps a tier-1 acceptance out of force until the
+L261 supplier of the chained defect floor, tier 0 in the ledger, stands at
+tier 1 or above. The composed
 per-scale canonical-core closure — no integral T-orbit with window values
 <= 2^b0 walks the canonical word's shifted window, every b0, at rungs the
 A = 3 additive availability serves — is mintable with zero new mathematics
-once that grade is on record:
+once that grade is on record, up to one statement extension: this claim
+states its lemmas only at its ten certified convergents, and the door records
+that no filed row states M1 beyond them, though the argument uses only the
+determinant identity and the sign straddle, which hold at every consecutive
+convergent pair:
 [[theory/g2_divergence/z/L363_rotation_constant_budget/_index|L363 supplies the
 constants side, the rotation-constant budget at A = 3 strict]], this claim
 supplies the lemma package ([_proof.md](../../../../../../theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_proof.md)), and
@@ -121,7 +128,8 @@ exceptional denominator]], with the re-pricing correction (a measure serves
 the availability search bound, never the CF-growth lower clause) carried on
 this claim's availability door. What that wall door names as the remaining
 cost of all-scale rigidification — the z-lane residue plus the M1
-verification leg — is exactly what links 1-3 discharge, so the pinch route's
+verification leg — is what links 1-3 discharge at every scale the certified
+rungs serve, so the pinch route's
 surviving width-L3 rigidification residue routes into the z-lane the chain
 closes instead of standing as an unmet external want.
 
@@ -129,7 +137,16 @@ closes instead of standing as an unmet external want.
 [[research/wall/wallb/d1/cf_ladder_l261/doors/g2z_all_scale/_index|The F3 = G2'-Z
 all-scale lock, whose decomposition into (R-a) rung availability plus (R-b)
 uniform-intercept timing is exactly links 2 and 3]] closes at every served
-scale and every intercept; and the bottom shell of the pinch terrain
+scale and every intercept. That door records (R-a) and (R-b) as dissolved,
+not proved, in the values form by
+[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583
+(tier 0, a candidate proof whose independent re-verification returned
+refuted-as-stated on a non-exit-determining evidence leg and on its
+load-bearing tier-0 L346 occurrence step, the mathematical core surviving)]],
+which lengthens this claim's window to h + h' - 2 and absorbs the intercept by
+Sturmian occurrence; links 2 and 3 as recorded serve that door only if L583
+does not stand, and the door keeps the three-distance route to (R-b) only for
+a sharper single-window statement. The bottom shell of the pinch terrain
 rigidifies at [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321, whose
 +1-only pinch face is where the width-L3 stratum lives]]. Landing order is
 the cost order: links 1-2 are free and compute and land regardless; link 3
@@ -145,7 +162,7 @@ budget and its two doors; L362's fence sentence; L381's SEP, L188's ladder
 and floors, L187, L217, and L46 at their recorded standings; L328's measure.
 The dependency direction is safe: the g0/g1 supplies (L46, L187, L188, L217,
 L328, L381) consume nothing from g2/z, so a chain built on them preserves the
-acyclicity this claim's verification recorded, and L363 already consumes L328
+acyclicity this claim's unreported review recorded, and L363 already consumes L328
 as the budget's effectivity companion — no edge flows back.
 
 **What would upgrade it.** Four recorded upgrades, one per link, in the cost

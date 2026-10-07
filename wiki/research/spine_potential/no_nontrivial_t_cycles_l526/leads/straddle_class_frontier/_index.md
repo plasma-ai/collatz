@@ -6,14 +6,14 @@ desc: |
   serves both defect monomials. The one-shift cover closes 96.1% of
   the r = 2 family at j = 7; the 7357-row residual (2514 straddles)
   is closed per-configuration by the repaired L576 bridge's mixed
-  X2 shift, audit pending. The shell's difficulty index is the seam
-  count r (r + 1 collapse monomials), not the metric area.
+  X2 shift, its filed audit ungraded. The shell's difficulty index is
+  the seam count r (r + 1 collapse monomials), not the metric area.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T19:48:53Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:44:01Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/straddle_class_frontier
@@ -52,9 +52,9 @@ author-recorded, no tier.**
    that L372 clause (ii) names" is corrected by that door's derivation plus a
    37,458,880-configuration direct exhaustion at `j = 7`.) The mixed
    magnitude-2 + unit partition of area 3 — whose non-vacuity this lead first
-   exhibited — now has its exact classification on that door (Lemma M21: only
-   cyclically adjacent seams at `22` sites, exactly two sign patterns, two
-   closed-form perturbation families; the door's bar item 6).
+   exhibited — has its exact classification on that door (Lemma M21: only
+   cyclically adjacent seams at the `(2,2)`-letter sites, exactly two sign
+   patterns, two closed-form perturbation families; the door's bar item 6).
 2. **Where the letter-valid content sits, scoped exactly.** At the single seam
    (`r = 1`), every move of magnitude `>= 2` is letter-invalid — one letter of
    `s_j` (letters in `{1, 2}`) drops by `mu >= 2` — so the whole `r = 1` stratum
@@ -102,9 +102,11 @@ defect monomials under the conductor simultaneously. At `j = 7` that is 2 772
 configurations of 186 660, with 2 514 resisting; plus a 7.3% tail of `all_small`.
 The class is explicitly enumerable at every level, it shrinks as a fraction as
 `q_j - q_{j-1}` grows (19.9% at `j=5`, 3.9% at `j=7`), and it is exactly where the
-4-term S-unit wall bites — a claim-sized, spawn-shaped target with a checkable bar
-("close every straddle configuration at every level with a non-empty window; state
-the empty-window levels separately").
+two-defect wall bites (L372 clause (ii)'s "4-term S-unit" frontier, a misnomer
+the L372 card discloses: the collapsed object is three monomials) — a
+claim-sized, spawn-shaped target with a checkable bar ("close every straddle
+configuration at every level with a non-empty window; state the empty-window
+levels separately").
 
 The instrument turned out to be exactly that: straddles need **two independent
 shifts**, one per defect monomial, and the mixed `X2 = (1,0)` shift already in
@@ -112,7 +114,8 @@ L576's three-shift `T2/X2/H2` tree supplies them. The repaired uniform bridge
 (the door's pose 1 product) closes the whole `r = 2` residual per-configuration
 — `4628/4628` at `j = 6`, `7357/7357` at `j = 7` including all `2514` resisting
 straddles; `j = 5` is a finite-scan level (`Cond2` false; `0/3280` direct
-exhaustive hits) — candidate proof, audit pending, status on the
+exhaustive hits) — candidate proof, its one filed independent audit
+(refutation failed) ungraded, status on the
 [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|two_defect_frontier
 door]]. The durable content here (the T/H window law, the class census, the
 `r`-ladder) stands unchanged as the frontier's shape record.
@@ -121,7 +124,7 @@ door]]. The durable content here (the T/H window law, the class census, the
 
 - This census tests the natural **one-shift** generalization, not L576's own
   three-shift predicate; the repaired three-shift bridge does close the whole
-  residual (candidate, audit pending, per the door). What the census
+  residual (candidate, filed audit ungraded, per the door). What the census
   establishes is the residual's **shape and size**, independent of the cover
   used — the record of where any cover must do its real work.
 - `j = 6`'s window is empty because `q_6 - q_5 = 12` is too small relative to

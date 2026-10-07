@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T09:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:53Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/compactified_sag_gauge
@@ -65,10 +65,11 @@ bounded deferral is HELD in log-weakened form (the
 [[research/g1_tower/anchor_clearance_reduction_l577/leads/carry_chain_bound/_index|carry-chain bound]]:
 carry chains reset within `O(log x)` blocks, resets land fresh depth
 `> (V+2)/3`); the compact gauge ceiling is MISSING and provably not
-free — the corpus ceiling `Q ≤ 5d ≤ 3·log₂(x)+3` grows with the value,
-which divergence supplies (L578(f) says loudly that nothing bounds the
-re-anchored start value; the rank-1 door's cost table has exactly one
-open column: height/bank level). The missing hypothesis is the door's
+free — the corpus ceilings `Q_r ≤ 5d ≤ 5·log₂(x_r+1)` at pd anchors
+(L578(a)) and `Q_r ≤ 3·log₂(x_e+1) + 3` (the sag decomposition below)
+grow with the value, which divergence supplies (L578(f) says loudly
+that nothing bounds the re-anchored start value; the rank-1 door's cost
+table has exactly one open column: height/bank level). The missing hypothesis is the door's
 sign-bearing anti-saturation object in foreign dress — the whole problem
 localized to one inequality shape, with two of three mechanism inputs
 already held.
@@ -76,7 +77,8 @@ already held.
 ## The compactified sag conjecture (quarry entry; the posed probe)
 
 Define the saturation gauge `θ_r := Q_r/(3·log₂(x_{e_r}+1) + 3) ∈ [0,1]`
-(lawful by the `Q ≤ 5d` cap through the local 2-adic bound; θ reads the
+(lawful by the sag decomposition below, whose floor
+`(3h_r+3) − Q_r ≥ 6.75` holds at every anchor with `Q_r > 0`; θ reads the
 orbit value, so it is not word-positional alone — its integrality posture
 must still be answered at any mint against the
 [[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitization_splitting/_index|w* wall]]).
@@ -211,7 +213,7 @@ convergent evidence for the pair currency, never a new lane.
 
 ## What would sharpen this
 
-The θ → 1 asymptotic family — now necessarily OFF the theorem-fed
+The θ → 1 asymptotic family — necessarily OFF the theorem-fed
 post-tape family (that lane closed above, with the least-odd lane) and
 off reset-cycle splicing on it; then the pre-registered joint
 measurement; the record-gauge definition that would turn the

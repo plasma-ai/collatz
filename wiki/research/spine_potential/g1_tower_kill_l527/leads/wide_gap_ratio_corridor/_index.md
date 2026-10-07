@@ -14,7 +14,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-31T11:35:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T21:07:06Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/wide_gap_ratio_corridor
@@ -33,7 +33,10 @@ output-report path as argument; exit-determining in the content sense.
 
 **Lead, tier 0 (author-recorded), status dead.** Rung: *Candidate disproof* of
 the advertised geometric blind-spot claim. The obstruction below is a theorem
-about block schedules, not a prose judgment.
+about block schedules, not a prose judgment. On 2026-10-07 the displayed
+definition of `H_i` was corrected to `Σ_{j≤i}E_j`, the convention the table
+and the retained driver use (it had read `1 + Σ_{j≤i}E_j`, which counts
+`E_0 = 1` twice); the asymptotics are unchanged.
 
 ## The advertised claim, and the index error that produced it
 
@@ -54,8 +57,8 @@ the sign of the conclusion.
 ## The obstruction
 
 With `G_i = Σ_{h<i}g_h`, `r_i = A_i + G_i`, `P_i = 3^{A_i}/2^{r_i}`,
-`E_i = P_i^{−1}`, `H_i = 1 + Σ_{j≤i}E_j`, and the block-height quotient
-`Φ_i = 2^{r_i+d_i}/(3^{A_i}H_i) = 2^{d_i}/(P_iH_i)`:
+`E_i = P_i^{−1}`, `H_i = Σ_{j≤i}E_j` (so `H_0 = E_0 = 1`), and the
+block-height quotient `Φ_i = 2^{r_i+d_i}/(3^{A_i}H_i) = 2^{d_i}/(P_iH_i)`:
 
 `log₂P_i/A_i = log₂3 − 1 − G_i/A_i → log₂3 − 1 − β > 0` on the DIV* side
 `β < log₂3 − 1`, so `E_i` decays geometrically, `ΣE_i` converges and
@@ -68,7 +71,8 @@ So `Φ_i → ∞` and block height fires on every such schedule.
 
 The realization layer fires with it. The `+1` deposits of block `h` sum to
 `E_h(1 − (2/3)^{d_h})`, so `S_{r_i} = Σ_{j<r_i, w_j=1} 2^j/3^{O_j+1}` obeys
-`1 + S_{r_i} < 1 + Σ_{h<i}E_h ≤ 2H_i` (using `E_0 = 1`), giving
+`1 + S_{r_i} ≤ 1 + Σ_{h<i}E_h ≤ 1 + H_i ≤ 2H_i` (using `H_i ≥ E_0 = 1`),
+giving
 `x̂_{r_i} = P_i(1+S_{r_i}) ≤ 2P_iH_i` and hence
 
     2^{d_i}/x̂_{r_i} ≥ Φ_i/2 → ∞.
@@ -110,24 +114,26 @@ re-grade (14 blocks, closed-form block advance) and once from the carrying
 card's index directly (12 blocks, the actual word built from the cylinder
 recursion, plus the all-tail integer certificate above) — and the tables
 agree exactly where they overlap (121/120 at block 1 through
-10,560/10,559 at block 11). The two derivations are mutually confirming.
+10,560/10,559 at block 11). The two derivations are mutually confirming;
+only the 12-block driver is retained under `evidence/`.
 
 The surplus instrument dies with the others: with `Q_i = 5d_i − 3A_i`, the
 recurrence along the primary schedule diverges, giving the certified lower
 bound `5(d − Δ) > 141,416` by block 13 — no fixed seed constant satisfies
-the surveyed surplus inequality either.
+the surveyed surplus inequality either. This surplus bound is not
+reproduced by the retained driver, which leaves the surplus instrument
+unadjudicated.
 
 ## What the death buys
 
 The pd-cone calibration inventory extends past gap-1 words with a signed
 verdict: on geometric wide-gap ground the existing instruments (block
 height; virtual LOCK; surplus) are NOT blind — the gap-1 conflation in the
-staircase spec suggested blindness that is not real. The spec correction on
-the consuming route
-([[research/spine_potential/g1_tower_kill_l527/routes/countable_family_exclusion_map/_index|countable_family_exclusion_map]]'s
-calibration inventory and the exit-law kill battery) is still to be made,
-and is recorded here so the enemy family is never re-derived from the
-conflated cone.
+staircase spec suggested blindness that is not real. The consuming route
+([[research/spine_potential/g1_tower_kill_l527/routes/countable_family_exclusion_map/_index|countable_family_exclusion_map]])
+carries no calibration inventory or exit-law kill battery as filed, so the
+correction is recorded here, so that the enemy family is never re-derived
+from the conflated cone.
 
 ## Boundary
 

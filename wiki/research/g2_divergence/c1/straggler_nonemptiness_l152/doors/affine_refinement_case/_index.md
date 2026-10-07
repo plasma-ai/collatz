@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:59:58Z
 ---
 
 # research/g2_divergence/c1/straggler_nonemptiness_l152/doors/affine_refinement_case
@@ -29,7 +29,7 @@ characterization in its full form -- an enrichment axiom expressible
 as any fixed finite phase/class refinement leaves the straggler
 mechanism intact.
 
-**Why L152's construction does not transfer.** The proof here
+**Why L152's construction does not transfer.** L152's proof
 consumes exactly one off-lattice pivot threshold: the pivot is
 separated from every lattice rational (Lemma A) and from the finitely
 many other decision thresholds, and a realization window straddles

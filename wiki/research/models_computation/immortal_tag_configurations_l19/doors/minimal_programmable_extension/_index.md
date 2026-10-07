@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T03:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:08Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/doors/minimal_programmable_extension
@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 (register-machine simulation, Conway 1972; \(\Pi^0_2\)-completeness,
 Kurtz--Simon 2007), while the exact \(3n+1\) instance sits below every known
 construction -- this claim's tag costume (L17/L19) simulates the instance, but
-the instance programs nothing. Pose the boundary itself as the object: what is
+no known construction programs anything through the instance. Pose the boundary itself as the object: what is
 the SMALLEST extension of the exact \(3n+1\)/Syracuse map -- extra affine
 branches, moduli, register couplings, the extension axes enumerated with the
 resource each spends -- that Conway-style constructions CAN program, and what
@@ -53,25 +53,30 @@ published construction, is neither.
 **Status: open.** The lead
 [[research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/_index|minimal_gap_object]]
 carries the first pass at bar (a): the axis card, the itemized bridge, a green
-first probe, and three fences. What it does not do is settle the boundary --
-Kaščák's modulus-396 universal one-state linear operator algorithm (1992) is
-still the standing published record, and nothing filed here beats it. The door
-stays open until either a construction lands strictly inside the open band or a
-decidability fence closes part of it. Inside the lead's fixed step-exact offset discipline the below-side
-obstruction is now exact at tier 0: one branch prime is impossible,
+first probe, and three fences. An independent verifier ruled it refuted as
+originally stated (ruling of 2026-07-30); the lead is a tier-0 candidate
+repair. What it does not do is settle the boundary -- Kaščák's modulus-396
+universal one-state linear operator algorithm (1992) is still the standing
+published record, a partial operator algorithm that the lead compares only
+cross-format with its total-positive GCF class, and nothing filed here beats
+it. The door stays open until either a construction lands strictly inside the
+lead's residual window below 396 or a decidability fence closes part of it.
+Inside the lead's fixed step-exact offset discipline the below-side
+obstruction is exact at tier 0: one branch prime is impossible,
 modulo-\(Q\) state-label compression is precisely bisimulation reduction
-with the former DEC exception closed, and the least modulus is exactly
-\(6\,b(P)\), six times the simulated machine's bisimulation class count.
-The door remains open outside that discipline, and the closure is exactly
-as wide as its grade: at orbit-only correctness the modulus bound is false
-outright (a six-configuration witness at modulus 6 against \(6b(P)=12\)),
-so an exact below-side one grade down must be re-derived from scratch — and orbit-grade single-completion entry, Fence 1's named gap, is settled
-**enterable at toy grade** on the lead (an explicit modulus-3 GCF reproducing
-a designated finite orbit), with the unbounded-universal orbit-grade case
-open. Its other next pushes: nonseparable,
+with the former DEC exception closed, and the least coupled modulus
+\(m=6Q\) is exactly \(6\,b(P)\), six times the simulated machine's
+bisimulation class count. The door remains open outside that discipline, and
+the closure is exactly as wide as its grade: at orbit-only correctness the
+modulus bound is false outright (a six-configuration witness at modulus 6
+against \(6b(P)=12\)), so an exact below-side one grade down must be
+re-derived from scratch — and orbit-grade single-completion entry, Fence 1's
+named gap, is settled **enterable at toy grade** on the lead (an explicit
+modulus-3 GCF reproducing a designated finite orbit), with the
+unbounded-universal orbit-grade case open. Its other next pushes: nonseparable,
 phase-varying, or microcoded encodings; \(\mathrm{GCF}(3)\) reachability;
 and an actual universal construction below modulus 396 — where the explicit
-published route is now decided against: Ivanov's 278-state weakly universal
+published route is decided against: Ivanov's 278-state weakly universal
 two-counter machine quotients to exactly 270 bisimulation classes, so this
 route puts it at \(6\cdot270=1620>396\) (tier 0, conditional on the exact
 floor; comparison-currency qualifier on the lead), and the residual is

@@ -15,7 +15,7 @@ sources:
   - "P. Corvaja, U. Zannier, On the rational approximations to the powers of an algebraic number, Acta Math. 193 (2004), 175-191; Main Theorem"
 status: open
 created: 2026-07-31T02:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:30:09Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors
@@ -163,9 +163,10 @@ data point: `q = M_i ∈ Z`, `u = 3^{b_i}2^{−a_i} ∈ Γ = ⟨2,3⟩`,
 the free INTEGER-multiplier slot prices the mantissa at `|q|^{−1−ε}`
 with no height degradation (the Matveev-lane bounds degrade in
 `ln H(m̃)`; this one does not), with strict positivity discharged by
-the carry's oddness — the same parity discharge whose omission
-falsified the printed [NKR25] Thm 1.3(i) (the correction is
-machine-checked in the source's formalization): external confirmation
+the carry's oddness — the same strict-positivity hypothesis whose
+omission falsified the printed [NKR25] Thm 1.3(i) (the source reports
+the refutation and the corrected form machine-checked in its
+formalization, not inspected here): external confirmation
 that the sign-site is load-bearing in this method family. The Main
 Theorem is carded at
 [[../library/corvaja_zannier_2004_powers_algebraic_number/main_theorem|Corvaja–Zannier (2004), Main Theorem]]

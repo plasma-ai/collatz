@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T22:22:46Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:41:48Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_resonant_comb_extension
@@ -89,7 +89,7 @@ constant fails: geometric rays give escaping exponents 3,5,7,11,16,24,
 36,54; Fibonacci depths fail self-similarly and produce an exact
 two-variable Mahler system H(x,y) = x^{F_4} y^{F_5} + 2 H(y, xy), the
 2-adic Hecke-Mahler genre) and Mersenne unit/support (2^g - 1 is a power
-of 3 iff g in {1,2}; Bang/Zsygmondy primitive divisors kill termwise
+of 3 iff g in {1,2}; Bang/Zsigmondy primitive divisors kill termwise
 identification AND every finite-AP-partition fallback for unbounded
 non-constant gap schedules). Value-level coincidences outside structured
 regrouping are not excluded -- and are useless to the approximant
@@ -100,8 +100,10 @@ machine, which needs the structure.
 The integrality address's inhabited family widens before the family is
 even recorded as a claim: the quasi-linear stratum's missing input is
 named (2-adic linear independence of same-q Tschakaloff values in
-distinct Q^Z-cosets -- the Amou/Matala-aho/Vaananen retrieval, now a
-load-bearing dependency rather than a novelty question), the geometric
+distinct Q^Z-cosets -- a load-bearing dependency rather than a novelty
+question; the ramp lead's retrieval census records the
+Amou/Matala-aho/Vaananen window as negative coverage at the pair (3, 2),
+so that print does not supply it), the geometric
 stratum's missing input is the 2-adic Hecke-Mahler program, and effort
 on making Tschakaloff algebra cross stratum 3 is fenced off with the two
 failure axes exhibited. Ghost/twin:

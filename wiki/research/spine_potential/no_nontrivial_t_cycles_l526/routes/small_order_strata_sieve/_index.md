@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T05:20:35Z
-updated: 2026-10-07T19:58:47Z
+updated: 2026-10-07T20:42:08Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve
@@ -198,10 +198,13 @@ proof from the cell relation by cross-power elimination):
 gcd(Delta, |2^c - 3^e|) = gcd(Delta, H_(|D|)) and
 gcd(Delta, 2^c + 3^e) = gcd(Delta, H_(2|D|)) / gcd(Delta, H_(|D|)),
 with H_d the route's succinct gcd certificate family (the G_d objects
-above; exact-form fidelity is part of the transcription probe below).
-Recorded verification protocol: exhaustive (c, e) boxes at five cells
-including the (7,11) twin — 5,814 instances, zero mismatches, both sign
-forms, plus a corrupted-H control flipping the verdict. Corollary at
+above; the exact form is what the probe below checks). Probe record
+(evidence/bilinear_gcd_strip/, re-run from this location): the
+survey's box bounds were not recorded, so the probe tests the stated
+reconstruction 1 <= c <= min(A, 44), 1 <= e <= min(K, 80), D != 0, at
+the five toy cells plus the (7,11) twin — 5,814 pairs, both sign forms
+(11,628 equalities), zero mismatches — with a planted corrupted-H
+control (H replaced by Delta H) flipping the verdict. Corollary at
 zero new compute from the recorded corner scan (G_d = 1 for all
 d <= 20000): no relation g^D = 1 with 0 < |D| <= 2 x 10^4 (minus form)
 and no g^D = -1 with 0 < |D| <= 10^4 (plus form, which reads H_(2|D|))
@@ -210,7 +213,6 @@ two-term-reducible strata with reduction vector in that determinant
 strip are empty, in the handoff shape sub-problem (a)'s trichotomy
 repair consumes. Reach cap carried honestly: the minimal witness-pair
 determinant at the corner is ~ K ~ 2^67, so the strip covers
-small-determinant strata only. First probe: transcribe the identity and
-its planted-control script (~40 lines, exact arithmetic) into
-`evidence/` beside the succinct-identity scripts and regenerate the
-strip corollary from the recorded scan output.
+small-determinant strata only. The probe regenerates the common strip
+|D| <= 10^4 from the committed d <= 20000 scan output; the identity
+stays a candidate rung, its proof the survey's two-line sketch.

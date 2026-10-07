@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T15:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:18Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/occupancy_capacity_squeeze
@@ -57,8 +57,9 @@ run-mass identity read on L330's (a) leg) ⟹ Psi = ∞, since
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]]'s (c) leg with
 [[theory/g2_divergence/div/L547_logarithmic_corset/_index|L547]]'s (c) leg give
 the converse (finite Psi forces a reciprocal-sum floor; L343's (a) dwell
-cap closes the hover channel at mass 787/98 < 9). Divergent-quantifier
-sharpening: divergence of Σ_j j R_j 2^{−j} forces
+cap with its (b) per-block ledger closes the hover channel at mass
+787/98 < 9). Divergent-quantifier sharpening: divergence of
+Σ_j j R_j 2^{−j} forces
 
     R_j ≥ 2^j / (j² log^{1+ε} j)   for infinitely many j.
 
@@ -90,11 +91,12 @@ Divergent orbits have pairwise-distinct values, so
     R_j ≤ p_x(m(j)) + m(j),
 
 p_x(m) the number of distinct length-m backward exponent windows along
-the orbit (the +m(j) covers entries without a full window; exact
-machine check in salvage: injectivity and start-free pinning verified on
-four convergent seeds, 107 full-window entries, zero failures — re-run
-owed at minting). Composed with the forcing chain, Div ∧ CT forces
-p_x(m) ≥ 3^m/poly(m) infinitely often along m = m(j): the enemy's
+the orbit (the +m(j) covers entries without a full window; an
+author-recorded exact check, not retained in the repository: injectivity
+and start-free pinning verified on four convergent seeds, 107 full-window
+entries, zero failures — re-run owed at minting). Composed with the
+forcing chain, Div ∧ CT forces p_x(m) ≥ 3^m/poly(m) infinitely often
+along m = m(j): the enemy's
 exponent word must realize backward-window carries at essentially FULL
 3-adic capacity, infinitely often. The bar restates as a complexity
 ceiling — H2 ∧ CT capping p_x(m) polynomially below 3^m eventually — the
@@ -151,15 +153,17 @@ and supplies (11/432)·2^{j−1} + O(1) distinct first-return targets —
 capacity order from one fixed word, so local first-return compatibility
 (even discarding all conductor-1 edges) forces no j^{−2} shave. An
 exact census over j ≤ 23 (4.7 million return edges, zero identity
-failures) agrees: the nontrivial-conductor reachable fraction stays at
-capacity order. The surviving shape is GLOBAL by necessity: the repulsion
-must consume correlations along one orbit, the H2/CT tail constraints, or
+failures; author-recorded, not retained in the evidence leg) agrees: the
+nontrivial-conductor reachable fraction stays at capacity order. The
+surviving shape is GLOBAL by necessity: the repulsion must consume
+correlations along one orbit, the H2/CT tail constraints, or
 growing-conductor family structure. An exact instrument for the
-base-rung avoidance pose exists in salvage: for the model coset walk
+base-rung avoidance pose exists: for the model coset walk
 M_n(k) = rep_{3^n}(2^{−1} 8^{−k}), the low values s ≤ X are exactly the
 units s ≡ 4, 5 (mod 9), each realized at exactly ONE k per period, pinned
-by 2^{3k+1} s ≡ 1 (mod 3^n) (2 is a primitive root mod 3^n; verified
-exactly at n = 5, 6, 7) — per-block avoidance of low offsets is an
+by 2^{3k+1} s ≡ 1 (mod 3^n) (2 is a primitive root mod 3^n; L561's (a)
+and (b) legs give the period 2·3^{n−2} and the mod-9 coset {4, 5} at
+every n ≥ 2) — per-block avoidance of low offsets is an
 explicit dlog-indexed congruence-avoidance question; the identification
 of this model walk with the descend-to-base twist-dlog walk on
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s ladder is

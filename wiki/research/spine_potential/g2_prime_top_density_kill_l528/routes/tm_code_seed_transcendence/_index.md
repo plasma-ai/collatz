@@ -5,15 +5,16 @@ desc: |
   irrationality of one Mahler value: n*(W_TM) = -287/115 +
   (4/27)F(128/243) exactly, so F_2(128/243) not in Q forces no
   realizer, hence Phi_j -> infinity on W_TM. Import resolved two ways
-  (Wang 2006 match, primary read owed; in-corpus Liouville-quality
-  collapse). Convention joint PINNED (nu = n* at 2^700); corner
-  F(256/243) FIRES k <= 10; a same-function criterion 2^(2r) > 3^s
-  is candidate-proved. Non-promotable subclass ground.
+  (Wang 2006 Theorem 1 match, statement read, proof audit owed;
+  in-corpus Liouville-quality collapse). Convention joint PINNED
+  (nu = n* at 2^700); corner F(256/243) FIRES k <= 10; a
+  same-function criterion 2^(2r) > 3^s is candidate-proved.
+  Non-promotable subclass ground.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T04:27:20Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T21:04:19Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/tm_code_seed_transcendence
@@ -70,10 +71,14 @@ language throughout; every carrier is named at its live ledger tier.
      functional-equation shape, ρ² > n₀²·max{ρ, m₀} at (ρ, n₀, m₀) =
      (2, 1, 1), |λ|₂ = 2⁻⁷ < min{1, R}, eliminant nonvanishing along
      λ^{2^k}, transcendence of F over C₂(z). CAVEAT, stated hard: the
-     statement was obtained from Bundschuh's signed zbMATH review plus
-     the journal abstract — the paper is held with its provenance line at
-     [[../library/wang_2006_padic_transcendence_mahler_values/_index|the Wang 2006 card]] and the
-     PRIMARY-SOURCE READ IS OWED before this route consumes it. Shelf
+     match was first made from Bundschuh's signed zbMATH review plus
+     the journal abstract; the paper is held, and its Theorem 1
+     (p. 188) is transcribed on
+     [[../library/wang_2006_padic_transcendence_mahler_values/_index|the Wang 2006 card]]
+     (claims checked, author-recorded) with exactly the hypotheses
+     listed here, but its proof is unverified — it rests on Lemma 1.5.4
+     of Nishioka's LNM 1631 (p. 188) and on Molchanov 1983 — and that
+     PROOF AUDIT IS OWED before this route consumes it. Shelf
      verdicts beside it:
      [[../library/nishioka_1996_lnm1631/_index|Nishioka LNM 1631]] FAILS at
      completion (statements over C; its proof skeleton is the engine),
@@ -108,10 +113,11 @@ residue-pairing proof of the collapse law, `evidence/main.py` :=
 `padic_mahler_instance.py` trimmed to (O1)–(O5). Death condition: an
 arithmetic error in the general-k collapse proof (the k ≤ 10
 verification bounds the risk); on that death the SAME gap re-fills by
-the Wang 2006 import, at the price of the primary-source read plus a
-proof audit of one 8-page paper (Molchanov 1983 and Xu–Wang 2004
-behind it). (g2) Adversarially audit the composed chain as ONE
-statement — links from three pens have never been audited together.
+the Wang 2006 import, at the price of a proof audit of one 8-page
+paper (Nishioka's LNM 1631 Lemma 1.5.4 and Molchanov 1983 behind it,
+per its pages 188 and 194). (g2) Adversarially audit the composed
+chain as ONE statement — links from three pens have never been
+audited together.
 The joint once named weakest is now PINNED by exact computation
 (`evidence/seed_convention_probe.py`, 220 blocks, modulus `2^700`):
 the TM driver's `n*`, the confinement ledger's `ν`, an independent
@@ -200,10 +206,17 @@ collapse: a theorem and its worked specialization, never two
 independent proofs, and never citable as independent support.
 
 **No novelty language.** The Wang 2006 record above stands — a
-probable published match at the flagship point with the
-PRIMARY-SOURCE READ OWED. Neither memo files with novelty language,
-and whether the general `2^{2r} > 3^s` criterion is itself covered
-by Wang's hypotheses rides that same owed read. The
+published match at the flagship point whose statement is read and
+whose proof audit is owed. Neither memo files with novelty language.
+Read against Theorem 1 as printed (p. 188), the hypotheses depend on
+the point only through `0 < |α|₂ < 1` and `g(α^{2^k}) ≠ 0`, with
+`g = Q_0 = (1−z)(1−z²)` here; both hold at every `α = 2^r/3^s` with
+`r ≥ 1`, so Theorem 1, if it holds, gives `F₂(α)` transcendental at
+every such point, the general `2^{2r} > 3^s` criterion included.
+On 2026-10-07 this record was brought to the Wang 2006 card and the
+print: the primary-source read of the statement is done, the proof
+audit is what stays owed, and the paper's reference list names
+Molchanov 1983 but no Xu–Wang 2004 paper. The
 series-definition correction recorded above (G vs F) was
 independently confirmed: the two series are affinely related over Q,
 so irrationality at a point transfers between them — the defect was

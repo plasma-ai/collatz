@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:31Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/record_family_timing
@@ -70,14 +70,24 @@ alpha-rotation exhibits to the beta-rotations W_gamma reads. No
 g2/z or wall page outside this claim's lead folder references
 L217: the connection is unwired.
 
-**What it chains toward.** (R-b) is half the exact price of closing
-F3, the all-scale lock on the zero-entropy face: with the sibling
+**What it chains toward.** (R-b) is one half of the recorded
+(R-a) + (R-b) decomposition of F3, the all-scale lock on the
+zero-entropy face: with the sibling
 budget [[theory/g2_divergence/z/L363_rotation_constant_budget/_index|L363,
 whose M2 rotation-constant budget is discharged at A = 3 strict]]
 and this claim's M1 lemma package in hand, a proof of (R-b) at an
-absolute F0 kills every intercept word W_gamma at every scale served
-by availability -- the face closes in full conditional on the
-sibling door's (R-a) alone, per the (R-b) door's own closing clause.
+absolute F0 kills every intercept word W_gamma on any window whose
+defect count meets the chained defect floor, at every scale where
+such a window fits below the successor. Per the (R-b) door's own
+closing clause, that window is at least (F0+1) times the bit length
+(R-a) prices at zero defects, so the sibling door's additive
+availability does not close the face by itself; L363's m3_full_family
+door prices the multiplicative demand. The g2z_all_scale door also
+records (R-a) and (R-b) as dissolved, not proved, in the values form
+by [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
+(tier 0), with the three-distance route to (R-b) serving only a
+sharper single-window statement. (Corrected 2026-10-07: this paragraph
+formerly read the face as closing in full on (R-a) alone.)
 
 **Upgrade.** Mint the uniform-intercept first-entrance timing lemma
 as a standalone claim -- first entrances of {n beta + gamma} into

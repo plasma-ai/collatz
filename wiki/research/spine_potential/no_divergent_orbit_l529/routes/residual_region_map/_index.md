@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T11:20:00Z
-updated: 2026-10-07T20:02:49Z
+updated: 2026-10-07T20:52:47Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes/residual_region_map
@@ -81,8 +81,9 @@ h1_appearance_floor C2 as held.
 3. **GAP (small) — mint the trichotomy/discharge (owner: g1; Lean-shaped,
    kernel machinery staged).** Reduces TIF* to score-bounded words; retires
    eventually-all-ones and the super-5/3 cone.
-4. **GAP (the value-side completion; independent verification chains in
-   flight, owners as recorded).** (a) the ratio corridor — both
+4. **GAP (the value-side completion; four independent verification
+   chains, (a) complete and (b)–(d) open, owners as recorded).** (a) the
+   ratio corridor — both
    independent fresh-context cycles complete, both refutation-failed;
    record and keeper legs at
    [[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]]'s

@@ -14,7 +14,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:31Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/slater_return_times
@@ -85,12 +85,20 @@ quantifier -- is connected to (R-b) nowhere, and Slater 1967 is
 [[../library/slater_1967_pcps/_index|carded unread (no copy held)]].
 
 **What it chains toward.** The same composed closure as the sibling
-(R-b) leads: an absolute-F0 timing lemma kills every W_gamma -- all
-intercepts, hence all orbit tails -- at every scale availability
-serves, per the door's own closing clause, feeding
+(R-b) leads: per the door's own closing clause, an absolute-F0 timing
+lemma kills every W_gamma -- all intercepts, hence all orbit tails --
+at every scale where a window meeting the chained defect floor fits
+below the successor; that window is at least (F0+1) times the bit
+length (R-a) prices, so additive availability alone does not suffice.
+It feeds
 [[research/wall/wallb/d1/cf_ladder_l261/doors/g2z_all_scale/_index|the
 F3 = G2'-Z all-scale lock, whose (R-a) + (R-b) decomposition names
-this timing lemma as its (R-b) half]] on the G2' front.
+this timing lemma as its (R-b) half]] on the G2' front; that door
+records (R-a) and (R-b) as dissolved, not proved, in the values form
+by [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
+(tier 0), the three-distance route serving only a sharper
+single-window statement. (Corrected 2026-10-07: this paragraph
+formerly put the kill at every scale availability serves.)
 
 **Adjacent, distinct.** The sibling
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/record_family_timing/_index|record_family_timing

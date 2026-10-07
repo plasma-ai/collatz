@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T17:00:00Z
-updated: 2026-09-17T09:26:49Z
+updated: 2026-10-07T20:37:05Z
 ---
 
 # research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate
@@ -81,7 +81,9 @@ state, loss at the artificial boundary, and the order of limits. No such
 comparison follows from the entropy calculation alone.
 
 The reopening record on
-[[theory/models_computation/L492_survival_spectral_gap/_index|L492]]
+[[theory/models_computation/L492_survival_spectral_gap/_index|L492]], its
+[[research/models_computation/survival_spectral_gap_l492/doors/reopened_spectral_program/_index|reopened_spectral_program]]
+door,
 retains the warning that discrepancy control does not by itself give
 effective growth estimates for noncommuting products. An application of
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328's effective irrationality bound]]

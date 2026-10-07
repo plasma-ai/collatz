@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T09:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:13Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/rdx_finitization_splitting
@@ -354,10 +354,15 @@ step cannot be closed positionally — any proof must consume
 This changed the assessment of the tape-path map's GAP t2 (the note
 recording that change rides the map). Dependency exposure, named: this
 lead consumes L599, L600, and L601 fragments whose cards' independent
-verification pass returned refuted-as-stated on card-surface/dependency
-defects, with exactly the consumed fragments (L599's plus-lane, L600's
-LEMMA A, L601's core ν/TIF* proposition) reported SURVIVING the pass's
-independent routes — the fragment-level survival must be confirmed
-against the verification reports when the cards are repaired, and this
-lead's standing is conditional on that confirmation in precisely this
-sense.
+verification pass returned refuted-as-stated (L599: the twin-symmetry
+clause, with its imports then below independent verification; L600:
+THEOREM 2's part 3 and the COROLLARY's classification of clearance as
+window data; L601: the L600 edge and a finite-template overclaim). The
+cards are repaired, and each records exactly the consumed fragments
+(L599's plus-lane package, L600's LEMMA A, L601's core ν/TIF*
+proposition) as surviving that pass; the COROLLARY's input classes and
+THEOREM 2's finite-window face are read here in their repaired form,
+with pd flags and clearances outside the conditioning class. The
+repaired cards are author-recorded (tier 0) with their re-verification
+owed, and this lead's standing is conditional on that re-verification
+in precisely this sense.

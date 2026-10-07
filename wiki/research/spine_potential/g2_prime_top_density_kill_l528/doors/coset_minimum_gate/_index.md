@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T19:42:47Z
+updated: 2026-10-07T20:29:39Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate
@@ -39,6 +39,8 @@ kernel program and the funnel together. Openers and discipline riders live on
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|L568's
 center-gate door]].
 
-**Honesty rider.** Extreme-value terrain with no recorded
-precedent of a win, and now load-bearing for multiple faces --
-the ranking's own assessment, carried verbatim.
+**Honesty rider.** Extreme-value terrain with no precedent of a
+win, as the
+[[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|center-gate
+door]] assesses it; an increment here advances multiple faces only
+through the unproved inventory theorem of L567 and L568.

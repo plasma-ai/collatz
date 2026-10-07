@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-08-05T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:12Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement
@@ -30,14 +30,18 @@ adjudicated against the MCLD program's bar survive. The ground held in
 corpus is
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/carry_spectrum_order_gaps/_index|the
 carry-spectrum order-gap route]] (the displacement layer and the
-tier-1 universal-ladder lemma on its evidence page) and
+universal-ladder lemma on its evidence page, refutation-failed under
+independent review and carrying no claim tier) and
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/mcld_program|the
 MCLD program page]] (the bar of record: above r_2 the completion side
 collapses to a 0/1 indicator; the statewise r < r_2 fallback). No
 entry is a claim, no entry asserts a tier; quoted measurements are
 recorded-only data unless a corpus evidence leg is cited. A push on
 any entry that produces independent value graduates to its own
-claim per the anatomy.
+claim per the anatomy. On 2026-10-07 the former "tier 1" glosses on
+the universal-ladder lemma and the relative-phase wall were corrected:
+both are research results reviewed whole with refutation failed, and
+neither carries a claim tier.
 
 **How to read an entry.** *Mech* is the idea with its exact kernel;
 *sign* is where the +1 is spent and what the inhabited 3n-1 twin
@@ -80,9 +84,10 @@ pose.
   [[../library/eliahou_verger_gaugry_2025_cras/_index|Eliahou-Verger-Gaugry (2025)]]
   with the statement checked against the print, proof not verified).
   Conditionality resolved:
-  the ladder-universality rider reads the universal-ladder lemma at
-  tier 1 on the order-gap route's evidence page; the closer leg's
-  algebra never needed it. Sign: the alphabet itself -- the +1
+  the ladder-universality rider reads the universal-ladder lemma on
+  the order-gap route's evidence page (refutation-failed under
+  independent review, no claim tier); the closer leg's algebra never
+  needed it. Sign: the alphabet itself -- the +1
   makes the odd step append digit 1, where the twin needs forbidden
   digit -1: the sharpest twin answer this genus has produced.
 - **FLP support rows (fold into the assembly if the probe goes
@@ -321,9 +326,9 @@ pose.
   entry.
 - **The no-smooth-conductor pose.** Mech: "no corner cycle has all
   conductors 2^62-smooth" -- stronger than the stratified count
-  needs; bridge honestly judged out of reach today (S-unit counting is
+  needs; bridge honestly judged out of reach (S-unit counting is
   |S|-exponential; it needs subspace-strength uniform in |S|, which
-  does not exist). Recorded because it NAMES the missing
+  no known result supplies). Recorded because it NAMES the missing
   uniformity. Sign: the conductor source.
 - **Smooth-support rows (fold candidates).** Three not-probed
   companions: the tL-stratified monomial floor (Mann-with-size plus
@@ -374,7 +379,8 @@ pose.
   p-adic depth wall); nearest-spectrum-element pairing is a
   magnitude instrument
   ([[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/relative_phase_wall|relative
-  phase wall]], tier 1); the defect cocycle D -> 3D/2^a has no
+  phase wall]], refutation-failed under independent review, no claim
+  tier); the defect cocycle D -> 3D/2^a has no
   affine carrier site. Reopen condition: none (fence-level kill).
 
 **What would change this door.** The FLP automaton probe at A <= 18

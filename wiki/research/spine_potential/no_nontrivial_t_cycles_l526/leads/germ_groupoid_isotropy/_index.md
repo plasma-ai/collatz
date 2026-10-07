@@ -7,14 +7,14 @@ desc: |-
   leg demands back. In groupoid language the cycle kill is essential
   principality -- trivial isotropy off the root orbit -- of the +1
   germ groupoid, so D3's implies-the-kill clause becomes a
-  groupoid-local target, with the three -1 relations (Kohl's negative
-  components; L269's twin atoms) as pinned calibration.
+  groupoid-local target, with the three -1 relations (the negative
+  T-cycle components; L269's twin atoms) as pinned calibration.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:08Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/germ_groupoid_isotropy
@@ -37,8 +37,9 @@ signed Schreier geometry lead]] prices as a real bridge obligation
 kill]], two open problems until a mechanism forces a positive periodic
 component to separate) -- and the reopening condition of leg (d) of
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ggt_symbolic_instrument_graves/_index|the
-GGT symbolic instrument graves]] -- "a groupoid construction that
-retains the forward/inverse domain calculus and the +1 sign-site" --
+GGT symbolic instrument graves]] -- a non-Ore localization or
+"groupoid construction that retains the forward/inverse domain
+calculus and the +1 sign-site" --
 both land on clause (d) of
 [[theory/g2_divergence/c1/L153_offset_sum_telescope/_index|L153, the offset
 sum telescope, whose backward-chain calculus is the domain-retaining
@@ -54,10 +55,10 @@ carried in-statement, never normalized away. Three of its clauses do
 the work here. Clause (d) proves that a non-root closed relation in the
 +1 family is EQUIVALENT to a nontrivial cycle of the 3n + 1 odd map --
 an equivalence, deliberately neither side of it. Clause (b), the
-lattice dichotomy, classifies which germ words can close at all:
-on-lattice iff the endpoint is a 3-power multiple of the start, so a
-closed word is a cycle or the word is a 3-power tail, recognizable from
-the endpoint alone. Clause (c) pins the -1 side's explicit non-root
+lattice dichotomy, classifies the on-lattice germ words: on-lattice
+iff the endpoint is a 3-power multiple of the start, so an on-lattice
+word is closed (a cycle) or a 3-power tail, recognizable from the
+endpoint alone. Clause (c) pins the -1 side's explicit non-root
 closed relations -- 5 -> 7 -> 5 at product exactly 9/8 and the 17-cycle
 at product exactly 2187/2048 -- as twin calibration in full integer
 arithmetic.
@@ -79,11 +80,11 @@ transitivity, only obstruct non-root isotropy.
 **The separating dataset.** D3's first clause demands an invariant
 separating the three negative cycle components, and the corpus pins
 that dataset three ways in exact arithmetic: L153(c)'s three -1 closed
-relations (the root 1 -> 1, the {5, 7} relation, the 17-cycle); Kohl's
-negative-cycle components {-1}, {-5, -7, -10}, and the eleven-point
-cycle at -17, the orbit/component correspondence recorded with its
-sources on the signed Schreier lead (tier-0 context); and the three
-factors of
+relations (the root 1 -> 1, the {5, 7} relation, the 17-cycle); the
+negative T-cycle components {-1}, {-5, -7, -10}, and the eleven-point
+cycle at -17, which index G_T-orbits of Kohl's group by the
+orbit/component correspondence recorded on the signed Schreier lead
+(tier-0 context); and the three factors of
 [[theory/g2_divergence/zeta/L269_realized_zeta_atomicity/_index|L269's
 depth-certified twin product zeta_{-1}^real =
 [(1 - uz)(1 - u^2 z^3)(1 - u^7 z^{11})]^{-1} -- the same three atoms in

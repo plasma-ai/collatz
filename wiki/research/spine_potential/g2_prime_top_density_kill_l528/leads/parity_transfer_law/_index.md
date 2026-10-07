@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: reviewed
 created: 2026-07-30T22:00:59Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:34:14Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/parity_transfer_law
@@ -39,8 +39,8 @@ tier is asserted; the lead remains tier 0.
 
 **Tier 0 (author-recorded). Standing: candidate proof; one non-author adversarial pass survived (refutation-failed, see verification_record).** The derivation was re-walked line by line and
 re-implemented on a disjoint code path in a second author-side pass, no
-gap found. Neither pass is a non-author audit, so no tier above 0 is
-asserted.
+gap found. Neither author-side pass is a non-author audit, and the
+non-author pass asserts no tier, so no tier above 0 is asserted.
 
 ## Statement
 

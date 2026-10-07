@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-31T04:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:36:50Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/lift_bit_law_of_record
@@ -174,7 +174,7 @@ three legs beside it, each writing into `evidence/output/`:
 
 ## Provenance
 
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](C)/(E) and
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](D)/(E) and
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]/THEOREM U are
 consumed at ledger tier 1. The transport/digit identities on
 [[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/_index|all_low_endpoint_transport]]

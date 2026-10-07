@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T12:56:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:13Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary
@@ -36,7 +36,11 @@ print.
 **Status: open (tier 0, author-recorded throughout). No tier is asserted.
 Blocks (A), (B), (D) are exact identities or reformulations given the
 stated hypotheses; (C) consumes divergence exactly once, through L683;
-the pd-block chain dictionary carries a verifier-filed, ungraded refuted-as-stated record under evidence/verify/ (clauses (i)-(v) survived; the tally and clause (D) repairs are owed).**
+the pd-block chain dictionary carries a verifier-filed, ungraded refuted-as-stated record under evidence/verify/ (clauses (i)-(v) survived; the tally and clause (D) repairs are owed).** On 2026-10-07 clause (D)'s
+SIGN TRAP paragraph withdrew its claim that `δ_13` is tight at
+`x_{r_t} = 13, J_t = 1`, a tuple that record found impossible on the
+`Q_t > 0` terrain; the `δ_13` bound itself is
+unchanged, and the mutation-tally repair to the evidence remains owed.
 
 ## The statement (tier 0, author-recorded)
 
@@ -112,10 +116,12 @@ later pd point, so the target is external to it.
 
 **SIGN TRAP, recorded loud.** Replacing `δ_13` by `β` in (D) is FALSE:
 `log2Φ(r_t) − log2Φ(z_t) = βJ_t − (b(x_{r_t}) − b(x_{z_t})) < βJ_t`
-because `b` decreases along the climb. `δ_13` is not slack — it is the
-exact extremal value, tight at `x_{r_t} = 13, J_t = 1`, where the
-`b`-correction is exactly `24 log2(40/39)` and
-`δ_13 = β − 24 log2(40/39)` identically.
+because `b` decreases along the climb. `δ_13` is the value of the
+corrected rate at the formal extremal tuple `x_{r_t} = 13, J_t = 1`,
+where the `b`-correction is exactly `24 log2(40/39)` and
+`δ_13 = β − 24 log2(40/39)` identically; that tuple is not attained on
+the `Q_t > 0` terrain (`x_{r_t} = 13` forces `D_t = v_2(14) = 1`, so
+`J_t ≤ 0`), so the bound is not shown to be tight.
 
 **SCOPE, STATED LOUD.** Every clause is a reformulation or an exact
 identity plus one inequality; **nothing here bounds a divergent orbit's

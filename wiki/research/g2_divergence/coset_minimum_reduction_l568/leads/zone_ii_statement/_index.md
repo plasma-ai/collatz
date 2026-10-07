@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: reviewed
 created: 2026-07-30T21:18:17Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:30:02Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement
@@ -42,7 +42,7 @@ was introduced to control.  The surviving question is stated at the end.
 covered the card, the five-probe evidence tree, and the sibling
 dlog-boundary paragraph: the mathematics survived on every component, two
 probe surfaces were refuted-as-stated on evidence gating (exits not bound
-to the printed verdicts) and are repaired in the present tree — the grading
+to the printed verdicts) and are repaired in the retained tree — the grading
 record with per-component verdicts, the quoted exhibit, and both graders is
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/grading_record|evidence/verify/grading_record]]
 (pending acceptance; no tier asserted).

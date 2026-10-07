@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:51:48Z
 ---
 
 # research/g0_cycles/locked_block_exclusion_l368/leads/cut_backchain_identity
@@ -69,11 +69,16 @@ G2''s dwell instruments sharing one certified chain infrastructure.
   ~ 2j/3); the frontier needs the opposite aim, deep in depth at fixed j — same
   stepper, different loop.
 - *Toward the dwell face.* This claim's lock = death census — exact backchain
-  death depths at j = 2..13, frontier locks j = 17-20/23 exact and j = 24
-  interval — is chain data the counting side never consults: a died chain
-  freezes S_m at its death depth, so every locked block's cut-set cardinality
-  sits strictly below m + 1 from that depth onward — sharpening the div side
-  gets free wherever a lock certificate exists.
+  death depths at j = 2..13, frontier locks j = 17-20/23 (exact grade on the
+  cycle half, interval grade on the death half) and j = 24 interval — is
+  chain data the counting side never consults: a chain dead at depth kd
+  freezes S_m at kd + 2 points, so a locked block's cut-set cardinality sits
+  strictly below m + 1 for every m >= kd + 2. The counting law reads S_m only
+  through law depth m <= L*(j) - 1, and no recorded lock drops the count
+  inside that range: at j = 2, kd = 1 gives the first drop at m = 3, past
+  L*(2) - 1 = 2; at j = 3..13, kd = q - 2 >= 45 (L368's recorded lock table)
+  against L*(j) - 1 <= 10; at the frontier kd exceeds 3e5. The census
+  sharpens no count the dwell cap consumes; it is chain data past law depth.
 - *One rung up.* The two multi-block doors extend the same single-block
   machinery from opposite faces:
   [[research/g0_cycles/locked_block_exclusion_l368/doors/multi_block_cycles/_index|multi_block_cycles
@@ -82,8 +87,10 @@ G2''s dwell instruments sharing one certified chain infrastructure.
   [[research/g2_divergence/div/inblock_dwell_rigidity_l329/doors/multiblock_pinning/_index|multiblock_pinning]]
   on [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329, whose block
   and run vocabulary the dwell chain is stated in]] counts position-tracked
-  D-block words against the H(D) < 1 entropy gate — the spray residual, the DIV
-  face's sole remainder. Neither door cites the other; both are the same
+  D-block words against the H(D) < 1 entropy gate — the spray residual, the
+  sole remainder of the run-mass decomposition, which L325 records as an
+  alternative route, the reciprocal-sum floor being supplied by L683. Neither
+  door cites the other; both are the same
   single-block engine asked to survive a second binade.
 
 **What it rests on.** The two proof pages as they stand: this claim's
@@ -104,7 +111,7 @@ other's chain certificates directly; that is what would make this observation a
 route. The first proposed probe after it: re-aim L413's integer walk harness at
 the lock_frontier door's blocks (deep-in-depth discovery at j = 25 under the
 estimated ~4e8 cap, then the j = 21/22 credit runs), and feed this claim's death
-census back into the div side's cut-set bookkeeping.
+census into the div side's cut-set bookkeeping as chain data past law depth.
 
 **Fence.** Navigation and possibility only: nothing here moves standing,
 asserts a tier, or weakens either area's fences. The frontier grades stay

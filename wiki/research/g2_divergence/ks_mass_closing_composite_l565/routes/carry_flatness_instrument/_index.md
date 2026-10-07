@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T18:40:17Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-10-07T21:01:58Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument
@@ -34,8 +34,10 @@ expected fields.
 **Target.** The financing residue (DECAY) on
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/st_free_charge_financing/_index|the ST-free financing route]]:
 `N_j(g, non-dipping, cheap) <= 2^{j-cg}` for some `c > 0` above the capacity
-crossing. Section (D) there graves every (admissible words) x (exits-per-word)
-bound; this route is the non-census replacement. Tier-0 lead language
+crossing. Section (D) there shows the exits-per-word factor saturated at `2`
+on the whole class, so a census of the (admissible words) x (exits-per-word)
+shape must draw any decay from an admissible-word count, which no filed row
+supplies; this route is the non-census replacement. Tier-0 lead language
 throughout; no claim of record is made here.
 
 **Mechanism.** Two steps, both census-free.
@@ -72,9 +74,11 @@ depth-collision flatness within a factor `<= 3.46` of random at every depth
 `k = 2` collision statistic `chi ~ 1.000`. Energy alone finances the strip
 `(Theta_eps j, ~0.675j)`; the full flatness pair finances to `~1.33j`.
 Fourier side: band-conditioned word-tree cancellation anchors at Tao,
-arXiv:1909.03562, Prop. 1.17/eq. (1.28) — superpolynomial decay, insufficient
-as stated; the exponential upgrade must come from band-truncation of the
-alphabet (a named mint obligation); Parseval/L4 alone provably lose.
+arXiv:1909.03562, Prop. 1.17/eq. (1.28) — superpolynomial decay for the
+unconditioned Syracuse residue (no band or digit-block hypothesis there),
+insufficient as stated; the exponential upgrade must come from
+band-truncation of the alphabet (a named mint obligation); Parseval/L4 alone
+provably lose.
 Adversarial side: every constructible kill family dies by exact arithmetic
 (pure-2 cylinders on cheapness excess `0.415n`; ghost-guided strides on
 L341(i) + the climb bound; periodic/motif on the effective two-term bound;
@@ -118,10 +122,10 @@ obstructs ONLY the uniform 2-adic depth-flatness input; it refutes neither
 (ii) *LTE-only two-defect reconstruction: falsified-as-probed.* On the
 exact `(13,21)`/`(14,23)` fibers, two-defect pairs are `15/16851` and
 `139/420114` of the `b = 12` bucket-collision pairs (a `>99.9%` miss), and
-the identity `v_2(3^u - 1) = 2 + v_2(u)` quoted above is false at every odd
-`u` (the correct split: `1` for odd `u`, `2 + v_2(u)` for even `u`). Only
-the LTE-only instantiation dies; the missing multi-defect combinatorics is
-located precisely.
+the identity `v_2(3^u - 1) = 2 + v_2(u)` the reconstruction used is false
+at every odd `u` (the correct split: `1` for odd `u`, `2 + v_2(u)` for even
+`u`). Only the LTE-only instantiation dies; the missing multi-defect
+combinatorics is located precisely.
 
 (iii) *The `±1`-twisted band automaton: falsified-as-probed.* The twist is
 an exact gauge coboundary, `T_j = (-1)^j D A_j D` at every registered
@@ -148,7 +152,7 @@ precise: with `mu_k = K_{d,k}/K` and `nu_k = binom(d-2,k)/2^{d-2}`, the
 all-code collision multiplier equals
 `sum_k (mu_k^2/nu_k)(binom(d-2,k)/F_{d,k})`, so its logarithm is the
 Rényi-2 divergence `D_2(mu||nu)` of the actual weight law from
-`Binomial(n,1/2)` up to `O(log d)`. The live bridge, this route's open
+`Binomial(d-2,1/2)` up to `O(log d)`. The live bridge, this route's open
 obligation: a short-interval completion inequality relative to a
 weight-tilted (Johnson-scheme-like) completion whose main term still
 implies (DECAY). The periodic S-unit grid remains the mandatory red

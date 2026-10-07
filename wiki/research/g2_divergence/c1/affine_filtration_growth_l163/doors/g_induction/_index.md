@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:59:58Z
 ---
 
 # research/g2_divergence/c1/affine_filtration_growth_l163/doors/g_induction
@@ -37,17 +37,18 @@ instance of the needed step.
 **What is missing.** For general g the pivot must be a genuinely
 generation-(g+1) cut (not expressible over Phi_g), and the margin
 analysis must control the full generation-g bit family, whose size
-grows with g. Two candidate routes recorded in the earlier record:
-generalize the adjacent-x construction (find per-g exact-equality
-anatomies like the K-even family), or run the separation machinery
-of [[theory/g2_divergence/c1/L152_straggler_nonemptiness/_index|L152]]
-against the generation-g threshold family (its off-lattice lemma is
-uniform in the cut shape; what is new is separating cuts WITHIN the
-affine family across generations). A refutation would be at least as
-valuable: a truncation found transition-stable refutes the growth
+grows with g. Two candidate routes: generalize the adjacent-x
+construction (find per-g exact-equality anatomies like the K-even
+family), or run the separation machinery of
+[[theory/g2_divergence/c1/L152_straggler_nonemptiness/_index|L152]]
+against the generation-g threshold family (its off-lattice Lemma A
+covers every one-generation threshold shape at every branch exponent
+m; extending it to generation-g cuts, and separating cuts WITHIN the
+affine family across generations, is new). A refutation would be at
+least as valuable: a truncation found transition-stable refutes the growth
 conjecture itself -- a major result, not a failure of the approach.
 
 **Consumers.** The
 [[research/g2_divergence/c1/straggler_nonemptiness_l152/doors/affine_refinement_case/_index|affine_refinement_case]]
-door on L152 reduces the affine half of the coarsening question to exactly this
-induction.
+door on L152 sketches a reduction of the affine half of the coarsening question
+to exactly this induction; nothing beyond the sketch is established there.

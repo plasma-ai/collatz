@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:28:19Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/doors
@@ -35,10 +35,10 @@ increment.
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior_art_positioning/]]: Open scholarship door: pin down the citable prior art for the
 back half of L172's proof (parity-word periodicity => orbit
 periodicity). A prior statement is reported at Lagarias, Acta
-Arith. 56 (1990), Cor. 2.1b + p. 37 dichotomy (periodic-point
-formula essentially Bohm-Sontacchi 1978); verify it against the
-paper, absorb the citation, and keep the post-2015 resolution
-sweep fresh. Correctness of L172 is unaffected either way.
+Arith. 56 (1990), Cor. 2.1b (p. 38) + p. 37 dichotomy
+(periodic-point formula essentially Bohm-Sontacchi 1978), and it
+matches the held scan; absorb the citation, and keep the post-2015
+resolution sweep fresh. Correctness of L172 is unaffected either way.
 
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/sign_detection_channels/_index|sign_detection_channels/]]: Walled door: the generating-function family as a SIGN detector
 -- closed. Carries the conflation theorem (value-compactified

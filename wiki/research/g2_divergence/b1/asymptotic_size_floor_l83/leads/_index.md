@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/leads
@@ -38,19 +38,21 @@ re-anchoring), ceiling (the majorant half); ccchallenge rides as
 tracking. Not probed.
 
 [[research/g2_divergence/b1/asymptotic_size_floor_l83/leads/kl_certificate_nexus/_index|kl_certificate_nexus/]]: Open lead: the certificate nexus -- one exact-rational feasible
-point for the Krasikov-Lagarias LP at k = 3 (27 residue classes)
-settles three debts at once: it discharges part (c)'s provenance
-flag at the certified-variant grade, supplies the certified lower
-bound L175's dormant kl_separation door waits on (modulo L148's
-identity door), and hands that identity a certified anchor. The
-machinery is proven in-tree (L137, L282, L278); k = 11 recovers
-0.84 certified. Not probed.
+point for the Krasikov-Lagarias LP at k = 3 (9 principal
+variables, the classes m = 2 mod 3 modulo 27) settles three debts
+at once: it discharges part (c)'s provenance flag at the
+certified-variant grade, supplies the certified lower bound L175's
+dormant kl_separation door waits on (modulo L148's identity door),
+and hands that identity a certified anchor. The machinery is
+proven in-tree (L137, L282, L278); k = 11 recovers 0.84 certified.
+Not probed.
 
 [[research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index|tree_search_cycle_root/]]: Open lead: both hypothetical routes of the dormant
 cycle_root_effective_branch door exist in print in a held library
-PDF. Applegate-Lagarias 1995 (tree-search) Thm 1.2 is an effective
+PDF. Applegate-Lagarias 1995 (tree-search) Thm 1.2 is a
 general-target floor pi_a(x) >= c_a x^0.65 for all x >= |a| and
-every a != 0 mod 3, no cycle exclusion (route 2); the p. 417 proof
+every a != 0 mod 3, no cycle exclusion, constant c_a unprinted and
+not stated effective (route 2); the p. 417 proof
 of Thm 2.1 executes the off-cycle re-anchoring the door records as
 original (route 3). Cycle roots pass the mod-3 hypothesis by L77's
 corollary. Not probed.

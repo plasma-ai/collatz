@@ -4,7 +4,8 @@ desc: |
   Open route (tier-0 lead material): the center gate reduced to
   per-rung arc repulsion by an exact zero-loss descent equivalence (no
   discrete log), feeding the rung-transfer induction toward (RES) on
-  h2_cap_div. Two mint-ready specs stand: the guarded descent law
+  h2_cap_div (a door retired to insurance post-FLOOR). Two mint-ready
+  specs stand: the guarded descent law
   (boundary-hardened) and the
   monomial-window floor (twelve-rung leg plus two-sign argument).
   The census-level
@@ -14,7 +15,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T04:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:05:41Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer
@@ -36,6 +37,21 @@ classification.
 recorded exact checks, no claim of record. One route, three mechanism
 candidates: they pose the same per-rung object and are recorded together
 so the sharpest survivor absorbs the rest.**
+
+**Consumer status (as of 2026-10-07).** The
+door this route feeds,
+[[research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_div/_index|h2_cap_div]],
+is retired to insurance post-FLOOR: by
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0 per
+the ledger) and
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
+(tier 1 per the ledger) its (RES) antecedent, an escaping, cofinally
+W-tame germ, is empty on divergent orbits. The (RES) contradiction this
+route aims at therefore advances L528 only if L683 is refuted or
+downgraded; the bar's clause 3 (gap (iv) below) is dead as an obligation
+there and must not reappear on the successor face; and the door's live
+successor obligation is
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|PF-H2-minus]].
 
 **The reduction this route rides.** The center gate — windowed
 ⟨2⟩-coset minima at the
@@ -266,7 +282,8 @@ regime between the monomial floor's window and the two-log floor's
 anchor — any unbounded rate suffices. (iii) The independent audit of mechanism B's candidate criterion
 (rank-8 normalization, ten-pair degeneracy table, L328-only
 asymptotics) and the infinite-spine pin it consumes. (iv) The dock's
-two-clock alignment (pd clock vs tame clock) — the door's bar clause 3.
+two-clock alignment (pd clock vs tame clock) — the door's bar clause 3,
+dead as an obligation post-FLOOR per the consumer status above.
 (v) The replacement for the dead D2 dock — the census-level
 sign-sensitive appendages (seam valuation, anchor/e′ sign, reservoir
 sign) are dead as probed per the mechanism-A block, so a surviving dock

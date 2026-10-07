@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T22:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:30:02Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_div
@@ -40,7 +40,7 @@ pd-clock-to-tame-clock coupling debt is DEAD AS AN OBLIGATION — the
 endpoint set is eventually empty; it was dropped, not constructively
 solved, and it must NOT reappear on the successor face under a new name
 (though it returns AIMED THE OTHER WAY as the residual's out (ii):
-forcing cofinal tameness on a divergent orbit would now contradict a
+forcing cofinal tameness on a divergent orbit would contradict a
 tier-0 theorem); (RES)'s "escaping, cofinally W-tame" antecedent is
 empty. The windowed_minimum_bound program record's clause (ii) is
 vacuous and clause (iii) closes ONLY in the instantiated SC_HIRC scope
@@ -68,8 +68,8 @@ of the
 of record]], the G2' kill's own half of the face split. This door is
 the clause-(iii) obligation of the
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
-door's program record, graduated to its own bar now that clause (ii)
-is carried by proof and the mechanism space is charted below.
+door's program record, graduated to its own bar once clause (ii)
+was carried by proof, with the mechanism space charted below.
 
 **The bar (what a candidate must deliver).**
 
@@ -134,13 +134,13 @@ epsilon at scheduled odd stage starts), or a quantitative lower bound
 sending the least positive representatives of the nested parity
 cylinders 3^{O_m} n + c_m == 0 (mod 2^{N_m}) to infinity. Either arm
 meets the bar through L581. The band-narrow instance of the second
-arm is now carried by L583 (dead at every scale and intercept); what
+arm is carried by L583 (dead at every scale and intercept); what
 the implication still owes is exactly its band-wide case — the (RES)
 obligation above.
 
 **Ways in (recorded standing).** (a) The all-scale representative
 estimate for stage-end cylinders — the direct swing at the frontier
-implication, now scoped to the band-wide arm (the band-narrow arm is
+implication, scoped to the band-wide arm (the band-narrow arm is
 L583's, closed). (b) The band-wide contradiction — turn the graded
 altitude budget into a count cap on the thin tame skeleton (F-C: S and
 nu read only O(p^{1/9}) points); the (RES) statement above is its

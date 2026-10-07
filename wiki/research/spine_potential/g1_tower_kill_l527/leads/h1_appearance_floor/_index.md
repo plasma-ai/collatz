@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T07:12:25Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T21:02:53Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/h1_appearance_floor
@@ -197,7 +197,8 @@ decides a verdict). On `W★ = W(D(1,20))`, `W(D(2,21))`, `W(D(1,24))` and the
 and `E_w(h_K) ≥ λK` verified exactly, with `E` carried as the integer pair
 `(a,b)` meaning `a log₂3 − b`. C1's necessary condition at `poly(K)=K` is
 verified to **fail** on the quadratic-complexity members and to hold for
-`W_dB`'s `2^{⌊√K/4⌋}` from `K = 16384` on. C2's `O(K)` bound is verified over
+`W_dB`'s `2^{⌊√K/4⌋}` at the probed `K = 16384, 65536, 262144` (it fails
+at the probed `K = 1024, 4096`). C2's `O(K)` bound is verified over
 `K = 3..199 999` (max ratio `1808.7` at `K = 3`, tending to the asymptote
 `256/λ = 437.63`), and the `poly(K)=K²` impossibility from `K = 442`. Three
 mutation controls fire. **47 checks, 0 failures, exit 0.**

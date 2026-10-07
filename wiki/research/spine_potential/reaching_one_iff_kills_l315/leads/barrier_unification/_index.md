@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T06:50:39Z
-updated: 2026-10-02T19:52:00Z
+updated: 2026-10-07T21:05:31Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification
@@ -372,8 +372,9 @@ limit. No intermediate interface exists on this axis.
 clause, and (Nd) weakened to bounded multiplicity. The third candidate grade —
 backward-tree ancestor structure — is **not open**: the corpus already charts
 it as the backward package BX(ε, K) (L96), where the sparse-ray shape dies
-class-wide (S* fails BX1 at every ghost point, L96; a nonempty backward-closed
-log-thin divergent set is unsatisfiable under Ax1–Ax3 + BX(ε, 2), L98(iv))
+class-wide (S* fails BX1 at every ghost point, L96; a nonempty T-invariant,
+backward-closed log-thin divergent set is unsatisfiable under
+Ax1–Ax3 + BX(ε, 2), L98(iv))
 while the insufficiency itself survives the whole recorded ladder on new
 witnesses: T_minus carries BX(ε, K) at every level with three disjoint
 attractors (L97(iv)), and the two-track member S_W (L49) carries the full

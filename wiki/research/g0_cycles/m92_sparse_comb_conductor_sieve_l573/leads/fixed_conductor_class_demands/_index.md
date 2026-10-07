@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T10:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:38:24Z
 ---
 
 # research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/fixed_conductor_class_demands
@@ -72,8 +72,8 @@ closure algebra: class death is a pure size-and-structure question
 about the admissible completion set against d. Necessary for any
 kill: the class's admissible completion count < d; where the
 admissible completions surject onto Z/d, the demand kills nothing.
-At the corner this fails by at least 4 bits, exhibited: d = p =
-17218217 ~ 2^24.04, while one explicit sub-family of L575-admissible
+At the corner this fails by almost 4 bits (2^28 against 2^24.04),
+exhibited: d = p = 17218217 ~ 2^24.04, while one explicit sub-family of L575-admissible
 completions (corner counts, word-rung 92, every gap inequality,
 strict min-rotation, rational fixed point in (T + 2^58, X*)) has
 2^28 members whose residues cover ALL p classes, exactly 12 hitting

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T01:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:48Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/completion_fiber_escape_bound
@@ -66,12 +66,13 @@ constant in either direction. (ii) The large-modulus regime: converting
 the block bound into a nonprincipal-character kill by triangle summation
 needs floor(s/B_L)/32 >= log(L-1); for L = 2^b - 1 with b >= 18 one has
 B_L > 2b, so the guaranteed exponent falls below s/(64b) against a
-required (b-1)/2 -- solvable only for bit-lengths b with
+required (b-1)/2 -- so the argument fails at every bit-length b with
 32 b(b-1) >= s, i.e. b >= 1,938,807,116 at the corner's full pair
-budget. Realized moving-lcm sizes below that escape the argument only in
-the early-crossing regime (~first 2.77e8 crossings at the measured ~7
-lcm bits per crossing); no hypothesis of the decay lemma caps every
-realized modulus there.
+budget (a sufficient condition for failure; the audit does not show the
+argument succeeds below it). Realized moving-lcm sizes stay below that
+bit-length only in the early-crossing regime (~first 2.77e8 crossings
+at the measured ~7 lcm bits per crossing); no hypothesis of the decay
+lemma caps every realized modulus there.
 
 ## Status and sharpening
 

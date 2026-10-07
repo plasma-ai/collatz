@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T21:33:32Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:30:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition
@@ -42,10 +42,11 @@ verification tier and none is promoted by its author.
 **Dependency disclosure, stated at the standing actually consumed.** The kill
 half of the TRANSFER consumes bridge `digit_forcing_alignment_bridge`'s
 N1(1)(2)(3), N1′ and R2 at their live **tier-0** standing. [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s row is ledger
-tier 0, but the sub-objects used — the storage identity A1
-(`Phi_j = n_min(j) + Gamma_j`) and the nesting mechanisms (a)/(b) — are labeled
-**tier-0 candidate inside that row's own hypotheses bank**, and are consumed at
-that standing, not at the row's. [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]/[[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] are used only for their statements as
+tier 0, but the sub-objects used rest on inputs labeled **tier-0 candidate
+inside that row's own hypotheses bank** — the storage identity A1
+(`Phi_j = n_min(j) + Gamma_j`) and the pinch B1 — and the nesting mechanisms
+(a)/(b), part of the row's claim, ride them ((a) on A1, (b) on B1); all are
+consumed at that candidate standing, not at the row's. [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]/[[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] are used only for their statements as
 pinned in `wiki/lemmas.md`. No clause here implies L528 or the Collatz
 conjecture.
 
@@ -360,8 +361,11 @@ exactly `s_{j0}` depth-two blocks among its first `j0`, which is possible
 because `s_j/j -> beta/lambda < 1` (checked at `j0 = 4000`:
 `s_{j0} ~ 2920 < 4000`); (P3) E splits into a bounded-run steady face and an
 unbounded-run deep face, with universal burst geometry carried by A and D
-restricted to super-critical windows.  Exact stdlib drivers with mutations
-accompany each placement.  No positive realizer, L528 consequence, or
+restricted to super-critical windows.  The filing records exact stdlib drivers
+with mutations for each placement, but none of those drivers is among this
+lead's evidence files (the three drivers of §9 check the TRANSFER and the
+theorems and witnesses of §§3–8 only), so on this page the placements rest on their stated arguments
+alone.  No positive realizer, L528 consequence, or
 verification tier is asserted.
 
 The composition repairs two overstatements from its original filing: the

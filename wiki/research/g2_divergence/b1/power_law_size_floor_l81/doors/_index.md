@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:57:32Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g2_divergence/b1/power_law_size_floor_l81/doors
@@ -18,11 +18,12 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/b1/power_law_size_floor_l81/_index|..]]
 
 [[research/g2_divergence/b1/power_law_size_floor_l81/doors/density_clash/_index|density_clash/]]: Open door: push the uniform floor exponent theta to 1 (positive
-lower density somewhere) to clash with the zero-density inventory
-and conclude B is empty. Fenced twice: counting-grade inputs alone
-cannot force the complementary ceiling (relabeling covariance +
-two-track witness), and the missing invariant is +1-specific --
-the named candidate is excursion control.
+lower density of B somewhere) and pair it with a density ceiling on
+B to conclude B is empty; no zero-density statement about B is
+known, so the ceiling is itself open. Fenced twice: counting-grade
+inputs alone cannot force that ceiling (relabeling covariance +
+two-track witness), and the missing invariant is +1-specific -- the
+named candidate is excursion control.
 
 [[research/g2_divergence/b1/power_law_size_floor_l81/doors/theta_ladder/_index|theta_ladder/]]: Open door: raise the floor exponent by consuming sharper
 root-uniform predecessor floors through the same mod-3 bridge --

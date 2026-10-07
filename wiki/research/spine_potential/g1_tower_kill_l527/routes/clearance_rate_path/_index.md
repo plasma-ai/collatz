@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T15:15:00Z
-updated: 2026-10-07T19:42:45Z
+updated: 2026-10-07T20:34:57Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/clearance_rate_path
@@ -77,7 +77,7 @@ this kill as its first gap in chain order is accurate.
    coordinates, not a second bound; L328's per-hop deficit
    `1/(360·d^{13.3})` sums convergently along geometric depths, so the
    measure does not price the moving mantissa target per hop. The board
-   now carries a supply-side ceiling in the odd-step clock: at every pd
+   also carries a supply-side ceiling in the odd-step clock: at every pd
    anchor of a fixed orbit,
    `Q_r ≤ 5(log₂3 − 1)·O_r + 5·log₂(M+1)` (L578(a) composed with the
    anchor free zone
@@ -114,7 +114,7 @@ this kill as its first gap in chain order is accurate.
    (smooth anchors at density ≤ 1/2 for every bar; infinitely many
    fresh-prime hops), narrowing F-2's surviving complement in the same
    direction. The composed price display
-   over any pd stretch is now exact (the rank-1 door's price displays):
+   over any pd stretch is exact (the rank-1 door's price displays):
    `S_a − S_b − 3(M_b − M_a) = c·A + 5E − 3ε` with `0 < ε < log2(H+1)`
    (`H` the all-anchor hop count — never the pd-interval count),
    sharpening to `> c(p_b − p_a)`; and record descent at rate `c` is FREE
@@ -180,7 +180,7 @@ this kill as its first gap in chain order is accurate.
    entropy, so a candidate rate law that spends nothing on entropy is
    pre-refuted by the pair, and height/envelope-admitting forms are
    closed class-wide as a route to the bar. RESTATED — the operative
-   bar is now the Ψ-form on the door itself (find `Ψ(w,·)` with (i)
+   bar is the Ψ-form on the door itself (find `Ψ(w,·)` with (i)
    every realizer `M ≥ Ψ(w,K)` at every scale, an arithmetic
    obstruction, and (ii) `sup_K Ψ = ∞` provable on the residual cell):
    the entropy axis was the wrong name — the descriptive axis is
@@ -203,7 +203,7 @@ this kill as its first gap in chain order is accurate.
    infinity, through high-bank excursions, in the density-adequate
    `g ≡ 1` regime's coset demand
    `v_2(3^{d_n}·m_n + 1) = d_{n+1} + 1 → ∞` with a churning,
-   consecutively-coprime bank. On the fiber face the instruments are now
+   consecutively-coprime bank. On the fiber face the instruments are
    sorted
    ([[research/g1_tower/u2_collar_l381/leads/witness_stream_eventually_on_fiber/_index|the
    witness-stream lead]]): every late witness pair is ON its ratio's
@@ -219,19 +219,20 @@ this kill as its first gap in chain order is accurate.
    unverified) and the 2-adic per-hop route (this ladder's
    `dlog_linear_forms_trichotomy`, burst-gap residual) — the ONE
    source-carried import row both were gated on is MINTED
-   ([[theory/g1_tower/L591_linear_forms_import_row/_index|L591]], fidelity audit
-   on record). What remains between the strongest staged
-   fragment and the bar is exactly: (i) the import row's mint — DONE
-   (L591); (ii) single-sided low returns; (iii) the localization
-   from pair-max/density-1/2 (or per-block ratchet) to per-window
-   eventually-always — the burst gap; (iv) levels → increments in the
-   bar's currency — SHARPENED BY THEOREM: the door's design-outcome
-   obstruction record proves NO finite-window additive local-currency
-   law exists at all (three walls: the corrected 3-adic dictionary, the
-   cheap-window disproof, extended post-tape universality), so (iv)'s
-   surviving forms are the per-orbit ineffective quantifier or an
-   instrument consuming the infinite tail — and the pinch re-aims at
-   integrality itself: the bank comparison is positional (LEMMA A of
+   ([[theory/g1_tower/L591_linear_forms_import_row/_index|L591]], tier 0:
+   its card describes a fidelity audit but retains no record of it).
+   What remains between the strongest staged fragment and the bar is
+   exactly: (i) the import row's mint — DONE (L591); (ii) single-sided
+   low returns; (iii) the localization from pair-max/density-1/2 (or
+   per-block ratchet) to per-window eventually-always — the burst gap;
+   (iv) levels → increments in the bar's currency — SHARPENED BY
+   THEOREM: the door's design-outcome obstruction record proves NO
+   finite-window additive local-currency law exists at all (three
+   walls: the corrected 3-adic dictionary, the cheap-window disproof,
+   extended post-tape universality), so (iv)'s surviving forms are the
+   per-orbit ineffective quantifier or an instrument consuming the
+   infinite tail — and the pinch re-aims at integrality itself: the
+   bank comparison is positional (LEMMA A of
    [[research/spine_potential/g1_tower_kill_l527/leads/post_tape_universality/_index|post_tape_universality]]),
    divergence is exactly positional, and L527 ⟺ TIF\* (every DIV\*∧H1
    word has non-terminating 2-adic seed —
@@ -245,7 +246,7 @@ this kill as its first gap in chain order is accurate.
    theorem of every positive orbit — so g1's demand law cannot be
    sourced from grammar SHAPE at all, only from the quantifier — and
    on the eventually quasi-affine word class the quantifier's verdict
-   is now a DECIDABLE integer criterion in the slope data (H1 ⟺ the
+   is a DECIDABLE integer criterion in the slope data (H1 ⟺ the
    clearance slope `σ*(s) > 0` at every eventually-pd residue;
    [[theory/g1_tower/L602_quasi_affine_reach_package/derivation/_index|theta_reach_boundary]],
    tier 0, candidate proof), a new executable kill test for door
@@ -256,7 +257,7 @@ this kill as its first gap in chain order is accurate.
    ([[research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]],
    [[research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/_index|whole_history_weld_escape]],
    [[research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]])
-   — the demand load this map shares with the tape map now sits on
+   — the demand load this map shares with the tape map sits on
    that pivot. This is still a
    cross-hop, pd-history-conditional covariance object (what the L34
    ghost lacks and any candidate must consume: carry sign, LOCK
@@ -270,7 +271,7 @@ this kill as its first gap in chain order is accurate.
    vacuous where it matters: every `g = 1` hop is coprime, and both
    closure witness families sit entirely at `g = 1` — the door's
    repaired clause 1); (4) the S-unit bridge (L580) — whose
-   globally-additive-currency face is now dead for the kill (the
+   globally-additive-currency face is dead for the kill (the
    rate-class slack record above); what survives of (4) is its
    equidistribution-gap use (L595's pair-max lane, unchanged) and the
    effective tight-face spin-off (a claim-sized separable sub-problem,
@@ -373,7 +374,7 @@ this map previously carried clearances measured only on realized orbits.
 No entry of this map moves (the rate-law gap is a demand on REALIZED
 divergent orbits; L605's words have no realizer — that is its
 conclusion); the asset is calibration supply for any candidate upper
-law. Checked entry by entry at this pass: no other movement.
+law. Checked entry by entry: no other movement.
 
 ## Composed-warrant honesty
 
@@ -386,6 +387,6 @@ cards describe is retained under their `evidence/verify/`); L428's
 repaired equivalence survived at its row, and the load-bearing fragments
 this map cites — L577(B)/(C)-inclusive/(D)/(E), L578(b)/(c)/(e),
 L579(i)–(iv)/(vi), L580's conditional reduction — are the repaired
-forms now on the ledger. The composed warrant through links 2–4 is
+forms on the ledger. The composed warrant through links 2–4 is
 the minimum over the held links; the held prefix warrants NAVIGATION
 ONLY. Tier is read live at every use; nothing here strengthens a row.

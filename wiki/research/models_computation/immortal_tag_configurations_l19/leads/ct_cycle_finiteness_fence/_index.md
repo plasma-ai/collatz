@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-07T13:45:20Z
+updated: 2026-10-07T20:32:41Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence
@@ -400,10 +400,11 @@ did not reach, so the check is repeated before any write-up.
    [[research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy/_index|L141's
    tame_wild_dichotomy lead]] carries a note deducing that an element of
    infinite order with only finite cycles is wild, so that, on the (1,3,3,4)
-   row of Kohl's held preprint, tameness does not decide (b); what
-   remains is to pin Kohl's 2008 Example 6.7 (recalled, transcription
-   unverified, as a wild element with cycles of every length ≡ 1 mod 3; on
-   the probe's window every one of its orbits closes) from its source, Kohl,
+   row of Kohl's held preprint, tameness does not decide (b); that note
+   rests on the held row and not on Kohl's 2008 Example 6.7 (recalled,
+   transcription unverified, as a wild element with cycles of every length
+   ≡ 1 mod 3; on the probe's window every one of its orbits closes), which
+   remains to be pinned for this lead's probe from its source, Kohl,
    J. Symbolic Comput. 43 (2008), 545–581, not held.
    [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's
    ambient_class_transposition_sandwich]] carries a pointer to this lead and

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:37:50Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T20:49:19Z
 ---
 
 # research/wall/wallb/d2_d3/shallow_chain_kill_l247/doors/margin_events
@@ -294,7 +294,7 @@ k* + 1 <= j <= k* + 1 + d (odd heads; an even head 2^(e0) h' adds
 e0). An in-window l = 1 event with m <= -5 is therefore confined
 to a <= 3-step boundary layer at Q in [t, t+2] past the gate, on a
 pre-gate spine that is m-intrinsic — the two-sided tension ("heavy
-word AND light window") is now a statement about <= 3 steps and
+word AND light window") becomes a statement about <= 3 steps and
 the margin classes whose orbits are spine-legal to their gate. The
 layer is where the (3^(t+3)+5)/16 family lives (m = -1, layer rows
 exactly the gate + post-gate rows (ii) prices); the open question

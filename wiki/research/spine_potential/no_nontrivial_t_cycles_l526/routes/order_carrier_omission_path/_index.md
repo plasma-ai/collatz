@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T13:25:00Z
-updated: 2026-10-07T19:59:17Z
+updated: 2026-10-07T20:49:19Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path
@@ -74,8 +74,8 @@ the conductor of Z[alpha]: at the corner the demand ideal is PRINCIPAL
 with the 2-sparse generator h. No class-group obstruction; the whole
 content moves to units and coefficients. The unit at the sign-site:
 N(alpha - 1) = +-1 -- the +1 of 3x+1 is literally the norm of alpha - 1;
-neighbors interpolate the Mersenne sequence N(alpha^j - 1) = +-(2^j - 1),
-and only j = 1 is a unit.
+neighbors interpolate the Mersenne sequence N(alpha^j - 1) = +-(2^j - 1)
+at j coprime to K, and only j = 1 is a unit.
 
 **The witness is the orbit; the sign law.** h | beta_w has an explicit
 witness gamma = beta/h, computable by a cyclic linear system whose matrix
@@ -116,8 +116,9 @@ homes under this entry's evidence/ when the carrier mints).
   counts (at (17,27): 1042899 = 17*61347 for p = 5, 72420 = 17*4260 for
   p = 71, 391 = 17*23 for p = 14303; at (19,31): 19 = 19*1 at
   p = 2254513; at (14,23): 28 = 14*2 at p = 45641). Exhaustive hit
-  censuses at ten cells up to (29,46) (1,103,068,603,890 words,
-  meet-in-the-middle): ZERO hits; necklace-corrected expectation ~0.89,
+  censuses at ten cells up to (29,46) (meet-in-the-middle; the
+  (29,46) cell alone has 1,103,068,603,890 = C(45, 28) words): ZERO
+  hits; necklace-corrected expectation ~0.89,
   P(zero) ~ 0.41. The word manifold mod Delta is Poisson-clean at the
   necklace level: no statistical or equidistribution lever exists, exactly
   as [[theory/g0_cycles/L5_real_relaxation_barrier/_index|L5]] (tier 0)
@@ -130,7 +131,7 @@ homes under this entry's evidence/ when the carrier mints).
   the units adjacent to 0 while missing 0 at two of three probed plus
   cells (least defect 10 at (19,31)). The attainable "unit-defect
   spectrum" is a sharper object than hit counts; its first structured
-  model is now measured and dead (below).
+  model is measured and dead (below).
 - Norm-size pinch measured and dead (recorded so nobody re-measures it):
   |N(beta_w)| is astronomically LARGER than Delta at every cell (real
   place ~ x Delta, complex places ~ 3^{K-1}-scale, no cancellation); the
@@ -144,8 +145,8 @@ claims a uniform randomized bounded-error word-RAM algorithm deciding
 worst-case {0,1} Subset Sum in O(2^{0.49 n}) word operations on every
 execution, on inputs of polynomial bit length (b <= n^c, with b the largest
 bit length among the target and the n integers), on a word RAM with words of
-about 4(n + b) bits (claims checked, proofs not verified); if the claim holds,
-the 2^{n/2} rate is not a lower bound for randomized subset-sum decision on
+about 4(n + b + log n) bits (claims checked, proofs not verified); if the
+claim holds, the 2^{n/2} rate is not a lower bound for randomized subset-sum decision on
 such inputs. It touches none of these runs, for two reasons that bind. A
 zero-hit census is a certified negative over every word of the cell, which a
 bounded-error procedure cannot supply, its negative answer certifying
@@ -193,7 +194,7 @@ divisibility from the ATTAINED +-1 defects -- unit-distance misses
 exist at two of the three plus cells -- rather than rely on
 low-complexity g-expressions. The witness-carry-pattern leg (a
 coefficient class mod small powers of 2 along the L-shift orbit of
-near-miss witnesses) has now been probed exactly and is DEAD AS
+near-miss witnesses) has been probed exactly and is DEAD AS
 INSTANTIATED: over the (17,27) exhaustion, the 2,073 near-miss
 witnesses within defect bound 1000 (1,304 distinct defects) yield
 1,459 distinct mod-64 orbit-histogram signatures whose defects occupy
@@ -235,8 +236,9 @@ tiers read live; the map asserts navigation, never standing):
    N(3 - 2 alpha^L) = 3^K - 2^A, the demand equivalence, the
    witness/sign law, and corner principality. It delivers the demand as
    an ideal-lattice membership problem with a 2-sparse circulant basis,
-   index Delta, plus K - 1 new Archimedean places (the complex
-   embeddings of Q(2^{1/K})) that the R x Z_2 x Z_3 lens does not see.
+   index Delta, plus the K - 1 further Archimedean embeddings of
+   Q(2^{1/K}) (complex apart from -2^{1/K} at even K, such as the
+   corner's) that the R x Z_2 x Z_3 lens does not see.
    First construction step: the statement page over the recorded
    evidence pack; the risk is statement-surface only.
 5. GAP -- the omission theorem at the full modulus (owner: the

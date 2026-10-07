@@ -41,10 +41,15 @@ coordinates of
 anchor-clearance route]]. **Bridge obligation: none outstanding for the
 reformulation** — the equivalences are proved in place. **Contingency, which is
 not a bridge but must be read as one by any consumer:** clauses (A)–(E) of the
-anchor-clearance route are author-recorded and have had no independent pass, and
-everything here that mentions the clearance rides them. This entry bounds
-nothing, kills nothing, and leaves L528 exactly as open as it found it. Tier 0
-by construction; lead language throughout.
+anchor-clearance route are filed as
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (proved, tier 1),
+and everything here that mentions the clearance rides them at that row's
+standing. This entry bounds nothing, kills nothing, and leaves L528 exactly as
+open as it found it. Tier 0 by construction; lead language throughout.
+Corrections of 2026-10-07: the clearance clauses are cited at L577's tier 1,
+not as unaudited; L566's no-go and design law and L565's DIV-face closure are
+cited as the superseded statements those rows dropped when re-scoped; and the
+FLOOR corollary for the route ranking reads FLOOR as held by L683.
 
 ## Mechanism — why the reformulation could matter
 
@@ -165,10 +170,12 @@ stabilization indices and H2 holds with `V = 1` at every tested block. So (3)'s
 slope runaway and (4)'s cofinal cheap blocks are **jointly satisfiable in the
 `(d, g)` coordinates alone**. The stream is a grammar object: it carries no
 mantissa and satisfies no THEOREM U hop constraint, so it fences a route and
-says nothing about orbits. This sharpens rather than extends L566's recorded
-no-go ("no ledger-only, mean-drift, count-level, pd-anchored, or window
-instrument closes the branch") by giving the explicit witness in the hop
-coordinates.
+says nothing about orbits. It gives the explicit witness, in the hop
+coordinates, for the ledger-only part of the instrument no-go that
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s superseded
+statement asserted; L566 was refuted as stated and re-scoped to a conditional
+branch template that keeps no "all other methods closed" sentence, so the
+ledger-only no-go rests here on this witness, not on L566.
 
 **Nor does any finite-depth mantissa-residue argument (anchor-layer lifting).**
 Adding the mantissa at finite 2-adic precision does not rescue the ledger:
@@ -196,10 +203,12 @@ consistent model at every finite depth and cannot close the face. This is the
 exact CARRY-side twin of L393(c)'s fence on the DIV converse, which names
 Archimedean input as the one escape from the same trap.
 
-**Design law, sharper than the recorded one.** L566 records "a SAT-side kill
-must consume the `v_2(x+1)` toll distributionally". This route locates the H2
-hypothesis specifically: the H2 conjunct must be spent at the **mantissa** layer,
-inside the hop `m' 2^{d'+g} = 3^d m + (2^g - 1)`, and not at the depth/gap
+**Design law, sharper than the superseded one.** L566's superseded statement
+carried the design law that any SAT-side kill must consume the `v_2(x+1)` toll
+distributionally; the re-scoped L566 deletes both of its universal "must
+consume" design laws, so that law is not a filed result. This route locates
+the H2 hypothesis specifically: the H2 conjunct must be spent at the
+**mantissa** layer, inside the hop `m' 2^{d'+g} = 3^d m + (2^g - 1)`, and not at the depth/gap
 ledger layer, where it is provably inert — and it must be spent there at
 **unbounded precision** (value growth, mass, size: Archimedean content), never
 residue-locally, by the lifting fence above.
@@ -285,7 +294,7 @@ and unquarantined; it already kills the low-complexity/high-repetition
 enemies (including the equality grammar this route's fence witness names)
 and its measured density wall empirically pinches the whole `g ≡ 1,
 d ∈ {1,2}` equality corner against the NT horn (conjecture posed, not
-proved; its constant `1/(L3−1)` is the reciprocal lane of L544(c)'s floor —
+proved; its constant `1/(log2 3 − 1)` is the reciprocal lane of L544(c)'s floor —
 per L544's own row, `1.7095` is that constant's four-decimal floor — reached
 without spending L544's rider-(e)-quarantined margins). Injections 3 and 4
 each keep their **named restrictive-sign consumer**: `reset_toll_ceiling`
@@ -295,7 +304,8 @@ produce *growth* against that display, not merely a bound, because a bounded
 contribution is `O(1)` against companions linear in `τ`.
 
 **FLOOR is the landed external injection, and the residual corner moves.**
-The imported theorem on
+The imported theorem
+([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], proved, tier 0) on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import]]
 gives `sum_odd 1/x < infinity` on every divergent positive orbit. Composed
 with the anchor/odd-run comparison, L379's factor bracket, and the exact
@@ -368,8 +378,10 @@ realization**, so their target is exactly `FaceCARRY` — scope matches obligati
 [[theory/g2_divergence/L393_exact_factorization/_index|L393]](a), by contrast,
 classifies *divergent orbits* and sets `kill(DIV)` to the emptiness of the
 (cofinally tame, divergent reciprocal sum) cell, and
-[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]] closes "the DIV face
-on distinct-values (= all divergent) orbits". Neither mentions H2, so their target
+[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]] is the DIV face's
+conditional cashing lemma on distinct-values (all divergent) orbits — its
+superseded unconditional closure of the DIV face was refuted as stated, and the
+re-scoped row asserts no DIV-face closure. Neither mentions H2, so their target
 is `{divergent and cofinally tame}` — **strictly larger than `FaceDIV`**.
 
 The DIV half is therefore bought via FLOOR, at a strictly higher price than L528
@@ -379,17 +391,19 @@ needs, and **the H2 conjunct is entirely unspent there**. So:
 conjunct, without proving FLOOR.** A killer working this target may assume
 cofinally many bounded-depth pd anchors — that is, may consume the clearance
 bound `Q_r <= 5V` of (4) alongside (3)'s cofinal slope dips — and is attacking a
-smaller cell with one more hypothesis in hand. No such argument is posed anywhere
-in this corpus. The contrast in prices is what makes this worth posing: FLOOR's
-converse is fenced by L393(c), and L565 carries its slate of open debts
-(the clause-(2) split's two uncarried count hypotheses, the Lemma-ST
-source scope, threshold pinning, allocation, tail, domination), while an
-H2-restricted DIV argument is subject to neither.
+smaller cell with one more hypothesis in hand. L565's card names one
+H2-restricted alternative, the strict-candidate program on the
+windowed_minimum_bound door of the L568 coset-minimum route; no argument that
+spends H2 on this cell is filed. The contrast in prices is what makes this
+worth posing: FLOOR's converse is fenced by L393(c), and L565 carries its slate
+of open debts (the clause-(2) split's two uncarried count hypotheses, the
+Lemma-ST source scope, threshold pinning, allocation, tail, domination), while
+an H2-restricted DIV argument is subject to neither.
 
-A corollary for the ranking of the L528 routes, not for this entry's: if FLOOR
-does land, then `{divergent and cofinally tame}` is empty by (2), `kill(FaceDIV)`
-comes free, and the whole of L528 rests on the CARRY face. The two frozen faces
-are not two comparable halves.
+A corollary for the ranking of the L528 routes, not for this entry's: with
+FLOOR held by L683 (proved, tier 0), `{divergent and cofinally tame}` is empty
+by (2) at that row's standing, `kill(FaceDIV)` comes free, and the whole of L528
+rests on the CARRY face. The two frozen faces are not two comparable halves.
 
 ## First cheap probe
 

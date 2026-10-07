@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T22:34:59Z
-updated: 2026-10-07T19:58:37Z
+updated: 2026-10-07T20:44:37Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/zero_read_depth_persistence
@@ -242,10 +242,12 @@ every odd `c` with `0 < c < 2^w/(2^(w-v) - 1)`, the conductor
 At `w = 11, v = 6` that is the 33 conductors `D in {4031, 4033, ..., 4095}`,
 each alone covering all 31; a brute-force search finds 1,584 such odd `D`
 below `2 * 10^5`, smallest `4031`.  The only `|2^A - 3^K|` in
-`[4031, 4095]` for `A < 200`, `K < 130` are `4093 = 2^12 - 3`,
-`4087 = 2^12 - 9`, `4069 = 2^12 - 27` — coarse `K <= 3` rungs, not spine
-rungs.  Scanning all S-unit conductors `D = |2^A - 3^K|` with `K <= 1000`,
-`A <= 1600`, `D > 2^6`, the only conductors inside the one-conductor window
+`[4031, 4095]` for `A < 200`, `K < 130` are `4095 = 2^12 - 1`,
+`4093 = 2^12 - 3`, `4087 = 2^12 - 9`, `4069 = 2^12 - 27` — coarse
+`K <= 3` rungs, not spine rungs.  Scanning all S-unit conductors
+`D = |2^A - 3^K|` with `K <= 1000`, `A <= 1600`, `D > 2^7` (at `w = v = 6`
+the window holds vacuously, with no top-only parameter), the only
+conductors inside the one-conductor window
 `c (2^(w-v) - 1) < 2^w` (`c = 2^(w+1) - D`, `w = bitlen(D) - 1`) are the
 coarse family `D = 2^A - 3^K`, `K <= 3` (constant `c = 3^K <= 27`, every
 large `A`), and eleven sporadic cells all at `w <= 8` where the window is

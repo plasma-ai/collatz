@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T15:25:00Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-10-07T20:28:22Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event
@@ -1694,7 +1694,7 @@ GAP B's "infinitely often" form is **false** without the density hypothesis: the
 density hypothesis is exactly what excludes the trivial cycle. Any pose that
 drops or weakens it is dead on arrival.
 
-### Literature coordinates (web sweep, this chain; recorded facts, NOT consumed as steps)
+### Literature coordinates (recorded facts, NOT consumed as steps)
 
 (i) The seed/carry correspondence is Bernstein–Lagarias's conjugacy `Φ` on
 `Z_2` (Canad. J. Math. 48 (1996) 1154–1169), whose per-letter series the

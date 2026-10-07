@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T09:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:31:55Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l417/leads/complexity_transfer_ledger
@@ -81,5 +81,9 @@ still present; a proposed use that never reads that marked object is a
 sign-blind heuristic regardless of the costume's vocabulary.
 
 **Fences.** Compass only: no instrument proposed, nothing consumed;
-the L417 RIDER untouched. No probe has been run; the costume table
-above is placement prose, not an executed probe.
+the L417 RIDER untouched. L417 stands refuted as written (tier 0); the
+RIDER's certified-margin quarantine is quoted from its retained
+statement as a fence, never as a warrant, and the qualified successor
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] is a
+conditional branch template at tier 0. No probe has been run; the
+costume table above is placement prose, not an executed probe.

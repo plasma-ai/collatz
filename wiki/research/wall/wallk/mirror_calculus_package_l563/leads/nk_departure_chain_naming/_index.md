@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T12:55:00Z
-updated: 2026-10-07T20:03:47Z
+updated: 2026-10-07T21:08:15Z
 ---
 
 # research/wall/wallk/mirror_calculus_package_l563/leads/nk_departure_chain_naming
@@ -26,11 +26,12 @@ updated: 2026-10-07T20:03:47Z
 
 **Where it points.** L563 clause (e) proves the exact class law
 `(4/7, 1/7, 1/7, 1/7)` for entries `x == 3 (mod 8)` under 2-adically uniform
-entries, with `P(k >= j) = 4 * 2^(-3j)`. The source names this "the departure
-chain's one-step renewal kernel" — but no accessible material defines the
-departure chain, "a maximal depth-two run", or what the class names `L`, `X`,
-`x`, `S` departure INTO. The clause is filed as the self-contained 2-adic
-lemma it provably is, the class names retained only as labels.
+entries, with `P(k >= j) = 4 * 2^(-3j)` for `j >= 1`. The source package L563
+reconstructs names this "the departure chain's one-step renewal kernel" —
+but no accessible material defines the departure chain, "a maximal depth-two
+run", or what the class names `L`, `X`, `x`, `S` departure INTO. The clause
+is filed as the self-contained 2-adic lemma it provably is, the class names
+retained only as labels.
 
 **What it rests on.** The lemma itself is proved and machine-checked in L563
 (clause (e), proof section (e), evidence `section_nk`); only the chain-level

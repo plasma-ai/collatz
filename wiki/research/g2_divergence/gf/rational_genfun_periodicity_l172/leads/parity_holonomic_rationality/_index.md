@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:31Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/parity_holonomic_rationality
@@ -26,7 +26,8 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.** A literature lead: the holonomic upgrade that one of
 the claim's dormant doors parks behind an open problem is already a
 published theorem for the parity object the other dormant door owns,
-in sources the gf lane names repeatedly but holds nowhere. Literature
+in sources the gf lane names repeatedly but, van der Poorten-Shparlinski
+1996 apart, holds nowhere. Literature
 is tier-0 context throughout; nothing below asserts standing.
 
 **The observation.** The
@@ -59,13 +60,15 @@ concludes eventually periodic where the THEOREM's part (1) concludes
 pure periodic.
 Their proof is precisely the missing leg's shape: a holonomic
 function has finitely many singularities, hence no natural boundary,
-and the finite-coefficient-set dichotomy -- rational, or the unit
-circle is a natural boundary; credited there to Carlson-Polya via
-Polya-Szego Problem 165, Part VIII, the finite-set version being
-Szego's theorem (G. Szego, "Uber Potenzreihen mit endlich vielen
-verschiedenen Koeffizienten", Sitzungsber. Preuss. Akad. Wiss.
+and the dichotomy -- rational, or the unit circle is a natural
+boundary -- forces rationality. The Glasgow proof of Lemma 1 clears
+the finitely many denominators and applies the integer-coefficient
+form, "a theorem of Carlson and Polya" (the comments on Polya-Szego
+Problem 165, Part VIII); it does not cite Szego. The finite-set
+version is Szego's theorem (G. Szego, "Uber Potenzreihen mit endlich
+vielen verschiedenen Koeffizienten", Sitzungsber. Preuss. Akad. Wiss.
 Berlin (1922), 88-91; Bell-Chen describe the argument as "by using
-Szego's theorem") -- forces rationality. J. P. Bell and S. Chen,
+Szego's theorem"). J. P. Bell and S. Chen,
 "Power series with coefficients from a finite set", J. Combin.
 Theory Ser. A 151 (2017), 241-253, Theorem 1.3, generalizes the
 statement to multivariate D-finite series. So the probe door's
@@ -89,8 +92,8 @@ and the claim's Lemma A closes. Rubel's problem remains the gate
 only on the D2 stratum -- radius 1/lambda < 1, exactly where the mt2
 door's own fence concedes no leverage, and exactly the stratum
 [[theory/g2_divergence/gf/L180_pinning_package/_index|L180's pinning
-package walls: Lemma R pins a D2 orbit's F_n at adelic radius
-product 1/lambda < 1, and Family C proves radii-only rationality
+package walls: Lemma R pins a D2 orbit's F_n (k = +-1) at adelic
+radius product 1/lambda < 1, and Family C proves radii-only rationality
 criteria below 1 false]]. Rubel's problem itself stands open in the
 literature, with the strongest partial result on record remaining
 Bell-Burris-Yeats (arXiv:1105.6078), as the mt2 door records -- the

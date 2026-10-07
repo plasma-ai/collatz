@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T12:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:04:28Z
 ---
 
 # research/spine_potential/schema_v2_reduction_l38/doors/firing_wall
@@ -21,7 +21,9 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**The question.** The reduction (_proof.md) converts the conjecture
+**The question.** The reduction
+([[theory/spine_potential/L38_schema_v2_reduction/_proof|L38's _proof.md]])
+converts the conjecture
 into producing one valid certificate, and localizes all unbounded
 arithmetic into (O1): prove that a symbol-reading stopping rule fires
 from every point of every class of the real Syracuse orbit. (O2) and
@@ -43,12 +45,14 @@ stands against each:
   classes, not to parametric families.
 - *Give-back rules on parametric families.* Closed at the capstone:
   [[theory/spine_potential/L62_t_gauge_capstone/_index|L62]]'s case (I.b)
-  disposes of uniform family firing data for
-  memoryless rules including give-back. What survives of the family
-  direction is the capstone's residual gap for history-reading rules
-  against per-member-bounded families -- genuine by the convention
-  settlement (_proof.md Remark 4), and owned by L62's ledger, not
-  this door.
+  disposes of every memoryless global rule, give-back included, over
+  any admitted partition scope including parametric families, and of
+  any global rule whose family-side firing data is uniform in the
+  parameter. What survives of the family direction is the capstone's
+  two residual gaps -- class-adaptive rules over unbounded parametric
+  families, and history-reading rules against per-member-bounded
+  families, the latter genuine by the convention settlement (L38's
+  _proof.md Remark 4) -- owned by L62's ledger, not this door.
 - *Density-floor discharges.* Deriving (O1) from a positive lower
   density of firing points is conditional on L31 and inherits its
   standing; it is an import, not a route this claim can close.

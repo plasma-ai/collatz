@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T10:45:06Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:23Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/guarded_three_lift_system
@@ -252,7 +252,8 @@ calculation cannot create that source.
 
 **Candidate proof awaiting adversarial audit for the algebra; tier 0.
 Computational evidence for the finite ledgers; tier 0.**  The pathwise
-reading consumes B1 on this lead, itself tier 0 and load-bearing.
+reading consumes B1 on this lead (the finite lower operator (7) and its
+candidate undercount statement above), itself tier 0 and load-bearing.
 Nothing below is a divergence theorem or a uniform witness theorem.
 
 ### Exact source interface
@@ -616,11 +617,16 @@ One instrument narrows C1-c without closing it: THEOREM H on
 of check 2 for the two designed anchors by ONE exact integer comparison,
 (HC2), read at the chain's start clock — when it fires.  It supplies
 neither a \(V\)-uniform source (C1-a), nor a representative on which
-(HC2) holds (none is yet exhibited post-tape: the hypothesis set is
-empty below \(4\times10^6\) and the filed frontier witnesses miss it by
-164–280 bits), nor the earlier-history check 3.  C1-c therefore remains
-open; any composition consuming THEOREM H lists representative
-non-emptiness and prior harmlessness as distinct hypotheses.
+(HC2) holds, nor the earlier-history check 3.  One firing instance is
+recorded there, found by search rather than supplied by the certificate:
+\(n=1\,176\,298\,809\) at \(V=1\), post-tape at tape margin exactly
+zero, not a Mersenne seed, its earlier-history guard failing at every
+\(V\ge2\).  No integer \(n\le4\times10^6\) satisfies all of THEOREM H's
+hypotheses with its chain post-tape (start clock at least the seed's
+bitlength), and the filed frontier witnesses miss (HC2) by 164–280
+bits.  C1-c therefore remains open; any composition consuming THEOREM H
+lists representative non-emptiness and prior harmlessness as distinct
+hypotheses.
 
 ### Exact conditional statement
 

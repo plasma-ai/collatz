@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T13:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:26Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/full_class_inventory_no_go
@@ -41,12 +41,13 @@ pose that survives.
 theorem to carry four clauses: (C1) an exhaustive bidirectional map from
 the stated class of residual orbit geometries to signed, indexed,
 anchored windows in the recursive family, (C2) the integer lift carried
-across every rung, (C3) the window anchor carried compatibly with the
-ladder transport law, and (C4) the 2/3-prime identification, with
-sidedness of each anchor a live coordinate.  A concrete design picks
-anchor species (forward / inverse / both), anchor word radius d in the
-S-unit Cayley graph, a lift budget (none / constant / offset-graded),
-and an alphabet (spine-only or defect-enriched).
+across every rung, (C3) the window anchor carried across every rung,
+read here as compatibly with the ladder transport law, and (C4) the
+2/3-prime identification; this route adds the sidedness of each anchor
+as a live coordinate, which L568's clause does not name.  A concrete
+design picks anchor species (forward / inverse / both), anchor word
+radius d in the S-unit Cayley graph, a lift budget (none / constant /
+offset-graded), and an alphabet (spine-only or defect-enriched).
 
 **The kill map — every certified cell fails a named clause.**  Composed
 from the recorded refutation record, never re-derived:

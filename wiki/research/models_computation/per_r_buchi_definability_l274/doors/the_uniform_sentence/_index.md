@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:54:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:56Z
 ---
 
 # research/models_computation/per_r_buchi_definability_l274/doors/the_uniform_sentence
@@ -40,8 +40,9 @@ routes:
   most |A_phi| * (floor(log2 r_0) + 2) states, so the minimized
   per-r sections of any uniform sentence are O(log r). Measured
   minimized sizes: 5/13/46/158/547 at r = 1..5 (the c = -1
-  column; c = +1 differs by at most 2 states at r = 3, 4) — a
-  Theta(3^r) pattern. The route is closed by **GAP A**, the single missing
+  column; c = +1 reads 5/13/45/156/544; the r = 5 automata are
+  built only as prepend-probe targets) — a Theta(3^r) pattern.
+  The route is closed by **GAP A**, the single missing
   lemma: min-DFA(Real_r^c)/log r -> infinity. Sketch of the
   natural ~3^r Myhill-Nerode bound: mid-word prefixes with
   different accumulated level-0 residues mod 3^r are separated by
@@ -62,9 +63,11 @@ routes:
   is stated for that object.
 - **Reading B (the tower modulus as input).** Any sentence
   phi(M, X, rho) whose satisfying set projects in M onto exactly
-  {3^r : r >= 1} (onto at every r rests on the diagonal cell
-  (r, E = r) being realized at every r — one-word, all-ones,
-  machine-checked r <= 4) would make {3^r} 2-recognizable, since
+  {3^r : r >= 1} (onto at every r rests, at c = -1, on the
+  diagonal cell (r, E = r) being realized at every r — one-word,
+  all-ones, machine-checked r <= 4 — and, at c = +1, on the
+  all-twos word, whose backward walk stays at v_j = 1, being
+  realized at every r) would make {3^r} 2-recognizable, since
   projections of definable relations are definable. **FACT B**
   (general automata theory, self-contained): {3^r} is NOT
   2-recognizable. If it were, its canonical binary language would

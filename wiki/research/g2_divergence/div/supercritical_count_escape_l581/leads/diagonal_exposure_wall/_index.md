@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T11:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:41Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581/leads/diagonal_exposure_wall
@@ -125,7 +125,7 @@ this page is repaired to the surviving core. Defects found here:
 
 - the page consumed the diagonal charge without defining it — the
   only durable pointer was a retired supplier design; the operational
-  definition (e_N, Delta+) is now stated in the setting;
+  definition (e_N, Delta+) is stated in the setting;
 - BW-FRESH's bounded-multiplicity consequence does not follow from
   Statement A alone (n = 1: every interval [0, b) is positively
   charged through one set bit) — re-scoped above;
@@ -134,7 +134,7 @@ this page is repaired to the surviving core. Defects found here:
   none) — re-scoped above.
 
 Survives: the exposure identity e_N = bit_N(n) and the popcount(n)
-cap under the now-stated operational definition; BW-EXPOSE's wall;
+cap under the stated operational definition; BW-EXPOSE's wall;
 the deep Z-floor, its tightness, and the shallow counterexamples; and
 the depth->=3 scoped pinch. Both frozen evidence legs reran
 byte-identically for the verifier on a supported interpreter.

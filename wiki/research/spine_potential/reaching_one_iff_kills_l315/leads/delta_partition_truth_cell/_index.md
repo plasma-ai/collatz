@@ -142,8 +142,10 @@ otherwise — the bridge's own partition, evaluated in block coordinates.
    \(\Gamma_j>0\)). \(\square\)
 
 **Scope facts.** The kill is window-local and H1-free: it consumes neither
-H1 nor DIV\* nor the bridge's *conjectured* wedge-wide kill (proved on two
-cells only, per that page's repaired record — not an input here). The only
+H1 nor DIV\* nor the bridge's wedge-wide kill (R2 proves it on two cells;
+its kill side on the open wedge interior is closed at tier-0 composition on
+[[research/spine_potential/g1_tower_kill_l527/leads/wedge_interior_height_kill/_index|wedge_interior_height_kill]],
+with the interior pd inventory open — not an input here). The only
 bridge inputs are N1(1)–(2) and the exact-\(\delta\) partition reading of
 R2 item 4, exactly the cores its verification record leaves standing.
 
@@ -235,8 +237,10 @@ author-recorded, and nothing here promotes it.
   refutation-failed and its THEOREM N1 and THEOREM R2 legs refuted-as-stated
   with the two-channel repair filed on the
   page. Only the repaired two-channel \(\delta\)-vs-\(\hat\delta\) form is
-  consumed here; R2's wedge-wide kill is **conjectured** (two cells
-  proved) and is not consumed.
+  consumed here; R2's wedge-wide kill (two cells proved there, its kill
+  side on the open wedge interior closed at tier-0 composition on
+  wedge_interior_height_kill, the interior pd inventory open) is not
+  consumed.
 - **bridge_nu_integrality** B0/B1/B2: tier 0, one hostile grading cycle;
   A1 is consumed at tier-0 candidate standing, as that card and L647's
   bank fence it. L647's row itself is tier 0, and nothing here rides that

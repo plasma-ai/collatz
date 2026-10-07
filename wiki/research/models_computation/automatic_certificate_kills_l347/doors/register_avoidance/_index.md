@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T21:23:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:49:53Z
 ---
 
 # research/models_computation/automatic_certificate_kills_l347/doors/register_avoidance
@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 Lemma C; the census completion and the emptiness proof are unpushed.
 
 **What Lemma C buys.** Corollaries C.1/C.2 of
-[../../_proof.md](../../../../../theory/models_computation/L347_automatic_certificate_kills/_proof.md) turn "the shared-suffix fooling web
+[L347's proof page](../../../../../theory/models_computation/L347_automatic_certificate_kills/_proof.md) turn "the shared-suffix fooling web
 at split p, threshold N0, scales k, k' <= kmax is empty" into a
 FINITE exact-integer computation: enumerate divisibility events
 q | RHS per scale pair, prune scale pairs whose exact Y-bound (sharp

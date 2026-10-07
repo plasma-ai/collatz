@@ -7,14 +7,15 @@ desc: |
   polynomial positional height and subexponential subword complexity
   has a nonnegative-integer realizer, nor any with slope under
   kappa = 1.7095. Kills L527's polynomial-height zero-entropy supply
-  stratum, W-star and the schedule family included; residual stated,
-  H1-superlinearity open. Candidate proof, tier 0.
+  stratum, W-star and the schedule family included; residual stated.
+  H1 forces no superlinear complexity; slope floor 19/10 on the
+  single-zero class, general H1 floor open. Candidate proof, tier 0.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T20:28:07Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:30:51Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence
@@ -257,7 +258,7 @@ and a polynomially bounded orbit `x_j ≤ cj^D` has
 `τ(N) ≥ ((2^N−1)/c)^{1/D}`, i.e. an **exponential** complexity floor
 `p_w(N) ≥ 2^{N/D}/c^{1/D}`. **This is the branch the filed gradings skip.**
 Corollary A1 grades the floor at the maximal growth rate (`κ`, the published
-slope); Theorem B grades it at `G = limsup log₂(x_j+1)/j ∈ (0,λ]` as
+slope); Theorem B grades it at `G = limsup log₂(x_j+1)/j ∈ [0,λ]` as
 `liminf p_w(N)/N ≥ 1/G` — linear in `N`, and vacuous as `G → 0`. Polynomial
 height is exactly `G = 0`, where the floor is exponential.
 
@@ -384,9 +385,9 @@ Measured: slope `1/√2 = 0.7071` gives `log₂ sup H = 123, 243, 485, 726` at
 bounded maximal runs (measured: `3` at slope `1/√2`, `2` for Fibonacci), while
 `H1` needs pd depths `→ ∞`, hence unbounded runs.
 
-The question this raises — **does `H1` force `p_w(K)/K → ∞`?** — was asked and
-then **answered NO** in the same pass. The answer, and what replaced the
-question, is the next section.
+The question this raises — **does `H1` force `p_w(K)/K → ∞`?** — is
+**answered NO**. The answer, and what replaced the question, is the next
+section.
 
 ## The sub-`κ` stratum of `DIV* ∧ H1`: an H1 slope floor at ≈ 1.914
 

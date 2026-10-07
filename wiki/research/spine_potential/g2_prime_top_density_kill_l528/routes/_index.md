@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-10-07T20:15:08Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes
@@ -58,7 +58,8 @@ throughout.
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/_index|center_gate_descent_transfer/]]: Open route (tier-0 lead material): the center gate reduced to
 per-rung arc repulsion by an exact zero-loss descent equivalence (no
 discrete log), feeding the rung-transfer induction toward (RES) on
-h2_cap_div. Two mint-ready specs stand: the guarded descent law
+h2_cap_div (a door retired to insurance post-FLOOR). Two mint-ready
+specs stand: the guarded descent law
 (boundary-hardened) and the
 monomial-window floor (twelve-rung leg plus two-sign argument).
 The census-level
@@ -304,10 +305,11 @@ lossless and fences coordinate changes. Posed: mint + audit. Tier 0.
 irrationality of one Mahler value: n*(W_TM) = -287/115 +
 (4/27)F(128/243) exactly, so F_2(128/243) not in Q forces no
 realizer, hence Phi_j -> infinity on W_TM. Import resolved two ways
-(Wang 2006 match, primary read owed; in-corpus Liouville-quality
-collapse). Convention joint PINNED (nu = n* at 2^700); corner
-F(256/243) FIRES k <= 10; a same-function criterion 2^(2r) > 3^s
-is candidate-proved. Non-promotable subclass ground.
+(Wang 2006 Theorem 1 match, statement read, proof audit owed;
+in-corpus Liouville-quality collapse). Convention joint PINNED
+(nu = n* at 2^700); corner F(256/243) FIRES k <= 10; a
+same-function criterion 2^(2r) > 3^s is candidate-proved.
+Non-promotable subclass ground.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/transfer_reach_fence/_index|transfer_reach_fence/]]: Open route (lead), re-scoped to the exact finite/profile fence;
 unranked as a theorem route. Certified content is the finite

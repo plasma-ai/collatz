@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:40:06Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors/stabilization_bridge
@@ -24,7 +24,14 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: OPEN. The bar below is fixed before any candidate is
 assessed against it. A candidate's death is recorded on this door
-with its brick, never re-walked.**
+with its brick, never re-walked.** Correction (2026-10-07), to agree
+with band_to_digit_transfer as re-reviewed on 2026-10-02 and with
+all_odd_archimedean_budget: the branch criterion's datum has modulus
+at most 16, not 8; the plus/twin sign is carried by `j_N`, not by the
+lift branch; the greedy branch-violating rule degenerates only when a
+free hop defaults to depth two; the zero-run weld is a candidate
+proof; and the carrier's criticality is no longer read as the cause of
+either half of the fixed-onset forcing verdict.
 
 ## The program
 
@@ -96,8 +103,8 @@ its pinch is excluded before any attempt, per the vetting lens.
   bits); the demand-minus-supply-relative restatement of the pinch
   conjecture is the surviving open form, with c its first mandatory
   test case.
-- The naive signed zero-run weld — brick: a theorem (the lifted
-  long-division identity on
+- The naive signed zero-run weld — brick: a candidate proof (the
+  lifted long-division identity on
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]
   (B)): the digit state for −C/P runs on the +C coset; the −C state
   computes the twin orientation.
@@ -113,10 +120,12 @@ its pinch is excluded before any attempt, per the vetting lens.
 ## Candidate deaths (with bricks)
 
 - **The greedy branch-violating construction** (posed and killed):
-  choosing the next depth to violate branch exactness degenerates —
-  b_N is even at every hop, both choices violate, the rule never
-  binds, and the word drifts into the constant depth-two
-  neighborhood the periodic dichotomy closes.
+  choosing the next depth to violate branch exactness degenerates
+  when a free hop (both choices violating) defaults to depth two —
+  b_N is then even at every hop, the rule never binds, and the word
+  is the constant depth-two word the periodic dichotomy closes; with
+  control bits on the free hops the rule binds at 75 and 70 of 400
+  hops in the recorded controls (band_to_digit_transfer (E″)).
   Brick: the closed form b_N = 3^{D_N} − 1 on that word, plus
   L268(a)/L440(c). Never re-walk without a mechanism controlling the
   parity of b_N.
@@ -127,9 +136,12 @@ its pinch is excluded before any attempt, per the vetting lens.
   b, upper lift, low lift, exact 3^{D} > 2^{H}) — so no forcing
   lemma of length ≤ 450 holds there — but **is extinct at depth
   465**, so a forcing lemma of length 465 does hold there. Brick:
-  both halves are the carrier's exact criticality (mean offspring
-  exactly 1), which makes survival to any fixed horizon possible and
-  survival to all horizons unsustainable. Do not re-walk short local
+  both halves are exhaustive computations at that onset (computational
+  evidence on
+  [[research/spine_potential/g2_prime_top_density_kill_l528/leads/all_odd_archimedean_budget/_index|all_odd_archimedean_budget]]);
+  the carrier's exact criticality (mean offspring exactly 1) is a
+  census of one-hop admission sets and explains neither half — that
+  reading is refuted on the lead. Do not re-walk short local
   forcing lemmas; the length is set by the Archimedean margin budget,
   not by any local rule — at that onset the enemy spends 49 of 51
   margin bits to sustain 450 hops and dies with under +0.0074 of density
@@ -154,7 +166,8 @@ pass bars 1 or 4. The frontier after it:
    never a discharging engine.
 2. **The datum's cheapest known coordinates.** The branch criterion
    makes realization equivalent (up to the pullback clause) to a
-   mod-8 congruence demand on the conductor-canonical representatives
+   congruence demand of modulus at most 16 (8 at a depth-one target,
+   16 at a depth-two target) on the conductor-canonical representatives
    b_N at every large N; measured firing density on live corner words
    0.91–0.94 with b_N mod 8 empirically flat. The shape a proof needs
    is pointwise avoidance-failure at a fixed small modulus on the
@@ -177,7 +190,7 @@ pass bars 1 or 4. The frontier after it:
    on the class. Not necessary, so a failed attempt at modulus 2 does
    not close the door.
 
-   **The target now has a quantitative form with slack** (the
+   **The target has a quantitative form with slack** (the
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/all_odd_archimedean_budget/_index|all_odd_archimedean_budget]]
    lead, tier 0). An all-odd tail and the Archimedean
    supercriticality condition make incompatible demands on the
@@ -192,7 +205,7 @@ pass bars 1 or 4. The frontier after it:
    census — admission sets only, no transition law — does not by
    itself decide whether the carrier can supply the required
    deep-letter bias). The exhaustive measured all-odd ceiling is
-   ~0.50 asymptotically (0.68 at horizon 50, decaying; 112 onsets,
+   ~0.50–0.53 asymptotically (0.68 at horizon 50, decaying; 112 onsets,
    no onset reaching p* at any horizon — computational evidence).
    **The statement to aim for here is no longer a renewal law but the density
    inequality "an all-odd low-lift tail cannot sustain depth-2
@@ -203,7 +216,7 @@ pass bars 1 or 4. The frontier after it:
    account the adversary's steering cost pointwise (the lead records
    the information-critical shape as a heuristic).
 
-   The one-parity-bit instrument is now exact: the
+   The one-parity-bit instrument is exact: the
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/parity_transfer_law/_index|parity_transfer_law]]
    lead (tier 0, candidate-proof rung) makes b_{N+1} mod 2 the top
    bit of the unique correction lifted from 2^e to 2^{e+1},
@@ -215,13 +228,18 @@ pass bars 1 or 4. The frontier after it:
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/_index|shift_coordinate_constant2_kill]]
    (tier 0, candidate-proof rung): no all-odd tail is eventually
    constant depth 2 — density-1 tails are dead, densities in
-   (p*, 1) remain open, and the periodic-pattern bridge to the
-   composite conductors 3^Δ − 2^E is staged there as the next
-   attempt.
-4. **The sign lives in the lift dichotomy** (a sharper bar-3 answer
-   than the carry flip): m_* ∈ Z_{<0} ⟺ eventual high lift;
-   m_* ∈ Z_{>0} ⟺ eventual low lift with branch exactness; the twin
-   form reads the negated coset.
+   (p*, 1) remain open, and the periodic-pattern bridge, posed there
+   at the reduced conductor M_π rather than the composite 3^Δ − 2^S,
+   is filed as the sibling
+   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]]
+   lead.
+4. **The sign lives in the branch identity's j_N, not in the lift
+   dichotomy** (band_to_digit_transfer (E) item 5): once
+   2^{H_N} > |m_*| + S_N an integer seed m_* is low lift on either
+   sign; m_* ∈ Z_{>0} gives j_N = 0 with branch exactness, while
+   m_* ∈ Z_{<0} gives j_N = 2^{g_N + d_{N+1}} − 1 with exactness
+   failing at every such N; eventual high lift occurs on no word with
+   bounded carry, and the twin form reads the negated coset.
 5. **No residual wall follows from the cap calculation.** If one fixed
    word satisfies memberwise lower bounds
    `Phi(n) >= 2^(gamma n)` and `p_w(K) >= 2^(hK)`, then

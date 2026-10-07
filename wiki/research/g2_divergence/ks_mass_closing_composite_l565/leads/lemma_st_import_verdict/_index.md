@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-31T16:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:01:58Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_import_verdict
@@ -28,19 +28,22 @@ Lead language throughout; nothing here moves L565's row — the
 composite already consumes ST only as a named hypothesis, and this
 entry sets out the resolution path of its
 [[research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope/_index|lemma_st_scope]]
-door.
+door. Corrected 2026-10-07: the Consequence paragraph formerly read the
+first probe as demoting the ST-free citable scope to the
+sliver-plus-corridor classes; the financing route's delivered form
+exposes a high-chain weighted residue instead.
 
 **The verdict.** No statement of "Lemma ST" is reachable: not in-repo
 (the complete in-tree trace is a one-sentence charge quote whose own
 fences decline the content), not in git history (the quoting pages
-enter at repo init; no pre-init carrier exists on any branch), not in
-the workspace, and not in the published literature — every distinctive
+enter at repo init; no pre-init carrier exists on any branch), and not
+in the published literature — every distinctive
 string of the corridor vocabulary (the lemma name, "non-dipping",
 the corridor band terms, the constant 1.5056439, the 0.664j dwell
 charge) returns empty. The source-registry rows behind the
 provenance fork (the entrance-band package row and the far-band row)
-are therefore UNVERIFIED-AT-SOURCE and unreachable from this
-environment: the fork cannot be settled by source lookup, and the
+are therefore UNVERIFIED-AT-SOURCE and unreachable from any held
+source: the fork cannot be settled by source lookup, and the
 far-band row's clause-(ii) exit-type/gap quantifiers cannot be
 imported from anywhere. Exact comparison against the nearest published
 statement (Terras 1976, read whole: the admissible-word count, its
@@ -87,12 +90,14 @@ is a useful sharpening; neither touches any tier or asserts anything
 about any orbit.
 
 **Consequence.** The fallback financing is load-bearing
-exactly as the retyped door says, and its own first probe has already
-fired its demotion branch (recorded on the st_free_charge_financing
-route: the j = 10 exit-1029 witness, both proxies violated at j = 14)
-— the ST-free citable scope is the sliver-plus-corridor classes, and
-on long-gap/up-exit beyond-threshold windows neither charge route is
-financed today. Adjacent published shelf, named for the record only:
+exactly as the retyped door says, and its own first probe has fired
+its pre-registered failure branch (recorded on the
+st_free_charge_financing route: the j = 10 exit-1029 witness, both
+proxies violated at j = 14). The delivered citable form does not
+demote the ST-free route to the sliver-plus-corridor classes; it
+exposes a separate high-chain weighted residue (L565 clause (2)(iii)),
+and on long-gap/up-exit beyond-threshold windows neither charge route
+is financed. Adjacent published shelf, named for the record only:
 per-level integer counts, density dips, almost-all excursion control,
 good-set lower bounds — none is a per-window charge.
 

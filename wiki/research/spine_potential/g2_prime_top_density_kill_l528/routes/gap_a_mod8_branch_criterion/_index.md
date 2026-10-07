@@ -15,7 +15,7 @@ sources:
   - https://doi.org/10.4153/CJM-1996-060-x
 status: open
 created: 2026-07-31T00:00:00Z
-updated: 2026-10-07T19:59:00Z
+updated: 2026-10-07T20:43:25Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_a_mod8_branch_criterion
@@ -982,7 +982,7 @@ Three exact consequences: (i) one jump at index `n` forces every positive
 realizer of the word above `2^{K_n} = 2^{3H_n+2n+7}`; (ii) a realizable word's
 last jump index obeys `5J+7 <= K_J <= log2 X*`, so `J <= (log2 X* - 7)/5`;
 (iii) **the conversion to RATE's `n_min^+` is exact** — `log2 m_n` lies in
-`[K_{j(n)}, K_n)` — so a jump-index statement now buys the augmented-minimum
+`[K_{j(n)}, K_n)` — so a jump-index statement buys the augmented-minimum
 bound at a stated rate, and only the jump-index bound itself is missing.
 
 **(SHIFT-ID) What `c_n` is in the corpus's vocabulary.**  `m_{n+1} = m_n +
@@ -2872,7 +2872,7 @@ stand unchanged.
    logarithmically and the subclass `R_K = o(log K)` is dead.  The surviving
    reset band is `12.58 log2 K << R_K = o(K)`, whose lower end is the
    maximal-slope stratum that OCC-DICHOTOMY prices as unreachable by
-   occupancy.  On the `B = 1` subface the whole residual is now one explicit
+   occupancy.  On the `B = 1` subface the whole residual is one explicit
    integer recursion, (E-B1): `t_{i+1} = (3^{2h_i+1} a_i + 1)/4` with
    `v_2(t_i) in 3Z_{>=1}` and `a_i = 5 (mod 8)` at every `i`.
 
@@ -2889,7 +2889,7 @@ quantifier, so this map warrants no claim about L528.
   gap one) is what makes letter 1's transfer `w' = 3w/4` additive-term-free —
   delete it and the branch becomes `w' = (3w-1)/4`, which has no valuation
   law at all.  At any branch failure, clause (E2) supplies the other required
-  strict site, the margin certificate `m_0+S_N>=2^{H_N}`, now with `(E1*)`'s
+  strict site, the margin certificate `m_0+S_N>=2^{H_N}`, with `(E1*)`'s
   explicit onset.
 - **Twin.** Replacing every deposit by `-1` gives `c<0`.  For the
   supercritical one-letter pattern `(2)`, `(a,q,c)=(9,8,-1)` and `y*=1`;
@@ -3218,7 +3218,7 @@ entries (D1)–(D4) above).
 > EVENT-FLOOR door proposal was accepted as banked ground on the door page
 > (with corrected saturation wording) and the `event_stream_reload_floor`
 > question was declined.  Three further proposals staged in this page's
-> PENDING section have not been assessed and are pinned unconsumed:
+> proposal sections have not been assessed and are pinned unconsumed:
 >
 > 1. the `B = 1` event-cylinder jump carrier and its three readouts, proposed
 >    as door banked ground;
@@ -3232,8 +3232,8 @@ entries (D1)–(D4) above).
 > assessed only AFTER the finding recorded on this page — the `F1'` claim
 > refuted as stated by the mod-27 witness — is consumed or repaired, since
 > accepting it unassessed would file a claim this route's own verification
-> has already contradicted (that consumption is now recorded in this page's
-> verification-remainder consumption record, so item 3 can now be assessed).
+> has already contradicted (that consumption is recorded in this page's
+> verification-remainder consumption record, so item 3 can be assessed).
 
 **Proposal (retire the `Z(B)` upper-bound target; promote (COVER-Q)) —
 proposal only.**
@@ -3293,7 +3293,7 @@ prioritization call.
 
 ## Evidence and reproduction
 
-Run from the worktree root after filing:
+Run from the repository root:
 
 ```sh
 python3 wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/\
@@ -3637,7 +3637,7 @@ wording remains in the proposal section above.
 Chain item 4 has the following priority order:
 
 0. The paired-demand valuation question ((RUN2), the sharpest per-return
-   statement of the door's demand now on record): whether the pair
+   statement of the door's demand on record): whether the pair
    `v >= 3` **and** `v = 0 (mod 3)` on the ONE fresh valuation
    `v = v_2(1 + 3^r u)` per return fails infinitely often on every corner
    NT word.  This IS GAP A's corner obligation in the `x+5` coordinate —
@@ -3697,7 +3697,7 @@ Chain item 4 has the following priority order:
    cap already reaches its entire band `c < 200/199`).
    Additions at the event clock: no
    forced-jump leg that reads the run length off the value's size (D1/D2); no
-   mod-`3^k` or third-completion refinement at the event clock (D3, now with a
+   mod-`3^k` or third-completion refinement at the event clock (D3, with a
    proof rather than a scope note); no gate-counting argument on the jump-free
    step's admissibility — its forward gate is 2-adic and its backward gate is
    3-adic and the two are numerically uncorrelated ((BIJ)), so counting them
@@ -3705,7 +3705,7 @@ Chain item 4 has the following priority order:
    periodic families ((PER)) — they are Theorem B's already, and `h <= 2` is the
    subcritical face that violates NT.
 
-   **What the census does NOT close.**  The live obligation is unchanged and now
+   **What the census does NOT close.**  The live obligation is unchanged and is
    stated on an exact object: prove `c_n != 0` infinitely often for every adaptive
    aperiodic NT/convergent-ledger stream in the surviving band — equivalently, by
    (MIN-FLOOR)(iii), bound the last-jump index; equivalently, by (DIGIT), show the

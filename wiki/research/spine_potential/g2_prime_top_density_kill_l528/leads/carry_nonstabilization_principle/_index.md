@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T02:17:08Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-10-07T20:29:18Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle
@@ -293,8 +293,10 @@ section D runs the peel for every `n ≡ 3 (mod 4)`, `n ≤ 10^6` (250,000
 candidates): **all die by depth 3** (histogram: 242,188 at depth 0; 7,690 at
 1; 120 at 2; 2 at 3). With (i), **no pair-balanced code has `ν = n` for any
 `0 ≤ n ≤ 10^6`** — via I.5, no L528 enemy in the entire uncountable
-pair-balanced class has seed `≤ 10^6`. The depth-`k` survival rate measured
-at `1/32` per level matches the two-residue-in-64 forcing exactly.
+pair-balanced class has seed `≤ 10^6`. The measured survival is `1/32` at
+depth 0 (7,812 of 250,000), where (i) already makes `u_0` odd and two of its
+64 odd residues mod 128 pass, and about `1/64` thereafter (122 of 7,812),
+where two of all 128 residues pass.
 
 **Consistency.** (iii) re-proves, by exact 2-adic arithmetic and without
 L260, the restriction to this class of THEOREM G(1)'s "eventually periodic
@@ -509,7 +511,8 @@ may grow like `2^{cd}` for any `c < 6.0752` and the instance still closes.
 
 **Prior art (the criterion's shape, recorded).** The criterion is a
 published shape, not a new one: Theorem 3.1's proof in the held
-Bugeaud–Yao manuscript (`library/diophantine_rational_approximation.md`) runs
+Bugeaud–Yao manuscript
+([[../library/bugeaud_yao_2017_padic_irrationality_exponents/_index|bugeaud_yao_2017_padic_irrationality_exponents]]) runs
 the same mechanism end to end — a Padé remainder whose p-adic value is
 computed exactly by leading-term domination under a nonvanishing
 certificate (their (3.3)–(3.4)), archimedean control by plain integer
@@ -573,7 +576,8 @@ following Bugeaud–Yao Theorem 3.1 "gives transcendence at `rp^w/s`, covering
 `(p,w,r,s) = (2,7,1,243)`" (recorded there for the Thue–Morse value at this
 same argument), and the pincer route records that "the same Remark applies"
 to the paperfolding member. That read has been performed against the held
-manuscript (`library/diophantine_rational_approximation.md`), clause by
+manuscript
+([[../library/bugeaud_yao_2017_padic_irrationality_exponents/_index|bugeaud_yao_2017_padic_irrationality_exponents]]), clause by
 clause, and **the Remark's hypotheses admit the instance**: `r = 1` and
 `s = 243` are coprime with `r ≠ 0`, `s > 0`, and `2 ∤ rs`; `G_{0,2}` has
 integer coefficients and its (4.6) is exactly the paper's (3.1) shape at

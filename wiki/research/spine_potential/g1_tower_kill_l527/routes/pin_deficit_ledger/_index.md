@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:37:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/pin_deficit_ledger
@@ -47,8 +47,10 @@ the weakened-hypothesis break.**
 
 Vocabulary: the pd-block chain dictionary
 ([[research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/_index|undercut_clearance_dictionary]],
-tier 0), L601's cylinder machinery (`2^N x_N = 3^{O_N} n + C_N`,
-`ν(w) = lim R_N`), THEOREM U and the run law on
+tier 0; the dictionary carries a verifier-filed, ungraded
+refuted-as-stated record in which clauses (i)–(v) survived), L601's
+cylinder machinery (`2^N x_N = 3^{O_N} n + C_N`, `ν(w) = lim R_N`),
+THEOREM U and the run law on
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 1).
 
 ## The chain
@@ -61,11 +63,13 @@ tier 0), L601's cylinder machinery (`2^N x_N = 3^{O_N} n + C_N`,
    gaps IS a word and every word is realized by a unique 2-adic seed.
 
 2. **HELD — L601's cylinder identity and the tape-infinitude form
-   ([[research/spine_potential/g1_tower_kill_l527/leads/tape_infinitude_form/_index|tape_infinitude_form]],
-   tier 0, read live).** The horn is equivalent to TIF*: every DIV*∧H1
-   word has non-terminating 2-adic seed — the seed is the one
-   non-positional input, so a construction against the horn lives at
-   word level first and pays in seed.
+   ([[theory/g1_tower/L601_tape_infinitude_form/_index|L601]], tier 0,
+   read live; door lens on
+   [[research/spine_potential/g1_tower_kill_l527/leads/tape_infinitude_form/_index|tape_infinitude_form]]).**
+   The horn is equivalent to TIF*: every DIV*∧H1 word has
+   non-terminating 2-adic seed — the seed is the one non-positional
+   input, so a construction against the horn lives at word level first
+   and pays in seed.
 
 3. **CANDIDATE LEMMA (this route's first new link; machine face green,
    owes a one-page adversarial walk).** **The 3-adic mantissa pin.** At
@@ -225,8 +229,8 @@ tier 0), L601's cylinder machinery (`2^N x_N = 3^{O_N} n + C_N`,
    rank-1 door's one open cost column. Exact jurisdiction: it binds
    while `H ≲ L3·d`; for geometric schedules the boundary is
    `ρ = √(log2 3) ≈ 1.2589` (from `(L3 − ρ)ρ/(ρ − 1) = L3 ⟺ ρ² = L3`),
-   and inside jurisdiction the J-rate floor rises from `c/5 ≈ 0.049` to
-   `(5 − 3√L3)/5 ≈ 0.2444` per unit depth — a factor-5 raise, as a shape
+   and inside jurisdiction the J-rate floor rises from `c/5 ≈ 0.049`
+   (`c = 5 − 3·L3`) to `(5 − 3√L3)/5 ≈ 0.2446` per unit depth — a factor-5 raise, as a shape
    constraint (the J-account stays auto-funded; the closed column is
    respected). Independent exhaustive certificate (evidence:
    `probe_cone.py`, a from-scratch dynamic program): every path of the
@@ -305,18 +309,18 @@ A route of lower promise than the tape-currency lanes: the coset/S-unit
 closure relocated the surviving demand load to the integrality address,
 and this route's currency is clearance-side. Its assets are the
 seed-free 3-adic mantissa pin (link 3), the corridor word bound
-(`m_0 ≥ 2^3438` at 13 hops, link 7's corridor), and the deficit
+(`m_0 ≥ 2^3438` at 13 hops, link 8's corridor), and the deficit
 dictionary `δ_3 = δ_2 + O(1)` (link 4). The two posed sub-problems
-(deficit rigidity, link 5; the √(log2 3)-shell occupation law, link 6)
-and the single-branch exit problem beside them are separable attacks in
-their own right. Consumption condition: compositions with the door's
+(deficit rigidity in its single-branch exit form, link 6; the
+√(log2 3)-shell occupation law, link 7) are separable attacks in their
+own right. Consumption condition: compositions with the door's
 demand law price in clearance currency only — no positional or
 finite-window instrument may consume this route (L600's obstruction
 corollary).
 
 **The single-hop √L3 pin.** The single-hop floor
 `m' ≥ minrep((2^g − 1)·2^{−(g+d')} mod 3^d)` with its `ρ = √(log2 3)`
-shell boundary (link 6) stands as an instrument-shelf entry; its
+shell boundary (link 7) stands as an instrument-shelf entry; its
 consumption follows the condition above.
 
 **The sharpened ladder.** The closed-form lift recurrence (the affine

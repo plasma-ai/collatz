@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T18:05:00Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-10-07T20:35:49Z
 ---
 
 # research/g0_cycles/corner_slice_2e58_l369/doors/full_window
@@ -144,31 +144,32 @@ omitted-cylinder control.
 Even a finite expected count below one does not certify an empty residual.
 A class with modulus greater than the interval width may contain one
 integer, and average description length does not bound every class.
-L719 shows that a full-profile cylinder with ell <= 644 at r = 20
-would satisfy the threshold. Constructing a covering family with that
-uniform bound, counting its finite occupants, and treating its residual
-remain separate obligations. Multiplying a smooth census law by an
+L719 shows, under L620(C)'s provisional Haar law, that a full-profile
+cylinder with ell <= 644 at r = 20 would satisfy the threshold.
+Constructing a covering family with that uniform bound, counting its
+finite occupants, and treating its residual remain separate
+obligations. Multiplying a smooth census law by an
 assumed positive constant survival fraction preserves its exponent;
 that observation alone does not establish the survival fraction or
 runtime of a finite computation.
 
 Route (ii) seeks a mechanism excluding entire bands without per-candidate
 scans, consuming the closure congruence x Delta = S(w) beyond its first
-crossing. Route (ii)'s crossing-language sector is now
-narrowed by theorem at the corner's own constants (the
+crossing. Route (ii)'s crossing-language sector is
+narrowed by candidate proofs at the corner's own constants (the
 corner_window door's
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/moving_cofactor_saturation_wall|moving_cofactor_saturation_wall]]
 and
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/universal_crossing_collision|universal_crossing_collision]]
-pages, tier 0): the moving first-crossing cofactor — the one
-candidate modulus the carry-collapse fence does not pre-kill — is
+pages, tier 0, author-recorded): the moving first-crossing cofactor
+— the one candidate modulus the carry-collapse fence does not pre-kill — is
 formally saturated on every deep first-crossing stratum, every
 finite same-tail collection below the saturation bar is walled
 with it, and the whole rotated vector of moving-cofactor
 congruences collapses to the single divisibility lcm_nu c_nu | D
 of one scalar defect, so no method in this family yields independent
 fibers. The surviving crossing-language obligation is the moving-conductor
-decay program, now stated, with what would close it, on its own page
+decay program, stated, with what would close it, on its own page
 ([[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/mcld_program|mcld_program]],
 open): the completion-side multiplicity clause it used to carry is
 false as posed (an occupied fiber forces C >= L/M, and the repair
@@ -181,9 +182,10 @@ a 0/1 indicator: the whole obligation is one interval-avoidance
 count for the moving-modulus tail target
 t_x(r) = 2^(A-n_r) x - 3^(k_r) x_(n_r) mod L'_r(x), with the
 start-side moment as its main term — and one empty band at r_2
-kills every corner cycle with lambda < K/r_2 = 3.686763... A successor instrument must consume global closure or
-minimum order through that lcm's growth, or in some genuinely
-different way; for this sector the gap is no longer only scale.
+kills every corner cycle with lambda < K/r_2 = 3.686763... A
+successor instrument must consume global closure or minimum order
+through that lcm's growth, or in some genuinely different way; for
+this sector the gap is no longer only scale.
 
 **What would close route (i) — the census program.** Route (i) is
 the mechanism of

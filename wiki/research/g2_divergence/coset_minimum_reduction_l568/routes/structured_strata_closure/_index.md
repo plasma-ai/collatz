@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T01:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:05Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/structured_strata_closure
@@ -99,9 +99,10 @@ enters (CV1-clean).
    is a in A(C) -- the origin on the anchor lattice -- and it is
    load-bearing by witness: at (19,12) every recorded Zone-II head has
    small-exponent presentations from NON-anchor origins (25 = 3589*2 -
-   D with zone distance 21; 47 = 225*2^5 - D; 73 = 3613*2 - D;
-   75 = 1807*4 - D), so exponent control fails at i = 1 the moment the
-   hypothesis is dropped.  The leg's surviving content is therefore
+   D, the origin 3589 at zone distance 21; 47 = 225*2^5 - D;
+   73 = 3613*2 - D; 75 = 1807*4 - D), so exponent control fails at
+   i <= 5, far below rho = 17, the moment the hypothesis is dropped.
+   The leg's surviving content is therefore
    ANCHOR SUPPLY -- which cosets and heads the anchor lattice reaches --
    and the measured answer is adverse on the recorded record: the exact
    symmetric Cayley diameters of J_k on the enriched anchor family are
@@ -129,7 +130,8 @@ enters (CV1-clean).
    attained only without collisions, and four anchor-collision buckets
    exist) -- and two calibration fits die on the exact datum: a
    ladder-stable volume law diam = round(log_g |J_k|) with
-   g in [2.57, 3.18] predicts 7 where the diameter is 5, and the
+   g in [2.57, 3.18] predicts 7 or 8 (log_g 1920 runs from 6.53 to
+   8.01 over that range) where the diameter is 5, and the
    occupancy law "bad heads sit at word distance >= diam - 1" fails
    (distance of [11] is 3 = diam - 2).  The coverage leg is not
    bookkeeping: it is exactly where the recorded obstruction lives.

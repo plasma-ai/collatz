@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:55:42Z
-updated: 2026-09-17T18:00:24Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors
@@ -21,8 +21,8 @@ updated: 2026-09-17T18:00:24Z
 question and the corridor entrance band (filed at recorded standing
 as L535 and L536): the chain-pin weld lemmas D1-D5,
 the tilt-survival theorem closing the entrance band uniformly in
-width, the ceiling theorem killing per-letter Collatz-Wielandt
-certificates, and exact-rational CW brackets h_2..h_6 at n = 1200
+the level j, the ceiling theorem killing per-letter Collatz-Wielandt
+certificates, and exact-rational CW brackets h_2, h_3, h_4, h_6 at n = 1200
 -- residual: the middle-band wedge. Author-recorded; caveats stated.
 
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/face_internal_contradiction/_index|face_internal_contradiction/]]: Dormant program door (R4): derive a contradiction from the DIV

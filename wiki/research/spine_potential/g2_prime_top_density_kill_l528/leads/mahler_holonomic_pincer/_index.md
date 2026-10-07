@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T20:16:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:04:48Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/mahler_holonomic_pincer
@@ -27,9 +27,10 @@ updated: 2026-09-05T00:54:50Z
 **Status: open (statement-work lead; tier-0).**
 
 **The pincer shape.** One jaw is held: a divergent orbit's generating
-function is irrational (the corpus's rigidity row; tier read live in
-`wiki/lemmas.md`). Published rationality/rigidity dichotomies (van der
-Poorten–Shparlinski (bounded-height rationality:
+function is irrational (the corpus's rigidity row,
+[[theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172]]
+Corollary C2, tier 0, read live). Published rationality/rigidity
+dichotomies (van der Poorten–Shparlinski (bounded-height rationality:
 [[../library/vdp_shparlinski_1996_glasgow/lemma_1|Lemma 1]]), Bézivin,
 Schäfke–Singer two-base Mahler) supply the
 other jaw's CLASS: functions satisfying two independent structured
@@ -68,9 +69,10 @@ the fuel computation reads `τ` in the projective-height convention, and
 the convention match against the published normalization must be checked
 before any instance is claimed. Where the corner's integrality demands
 sit relative to height/Liouville and finite-truncation instruments is
-already settled at proof strength on
+recorded as tier-0 candidate fences on
 [[research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index|dual_completion_demand_law]]
-(zero-margin fence; no finite-truncation instrument) — any pincer
+(zero-margin fence; no finite-truncation instrument; one adversarial pass
+reported survived, with no retained review record) — any pincer
 instance must enter through structure, exactly as this lead's 3-side gap
 states, never through size.
 

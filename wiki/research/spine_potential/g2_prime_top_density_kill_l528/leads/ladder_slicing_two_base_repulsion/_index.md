@@ -1,11 +1,12 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion
 desc: |
-  Sketch-map: the coset-minimum reduction casts the bounded-depth
-  residual as two-base digit structure of one rational family at
-  S-unit conductors — the grammar of Shmerkin–Wu–Yu slicing,
-  two-base repulsion free of linear-forms input. Six links: two
-  held, one held-as-source, three gaps with owners. The link-4
+  Sketch-map: the coset-minimum reduction, if its inventory theorem
+  lands, casts the bounded-depth residual as two-base digit structure
+  at S-unit conductors — the grammar of Shmerkin–Wu–Yu slicing,
+  two-base repulsion free of linear-forms input. Six links: one held,
+  one held in part (L568's reduction is conditional), one
+  held-as-source, three gaps with owners. The link-4
   opening instantiation is refuted (no three-rung pump; a rung-8/9
   residue survives); link 6 is specified to Yu's Theorem 1.5
   windowed band-count, gated by the profiles' dimension sum.
@@ -14,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T03:28:07Z
-updated: 2026-10-07T10:40:45Z
+updated: 2026-10-07T20:55:56Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion
@@ -36,11 +37,13 @@ arithmetic, stdlib only.
 persistent-small-representative face, through
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s reduction, aimed
 at the one family of two-base repulsion theorems that does not ride linear
-forms in logarithms. The organizing fact: L568 states the residual geometry as
-2-adic digit ledgers of one rational family (zero-run at offset t of length
-exactly v_2(b_t); the 2-side and 3-side geometries are digit ledgers of ONE
-rational, jointly capped by the ⟨2,3⟩-coset minimum) over a recursive family
-of hover cosets at S-unit conductors D = |2^A − 3^K| — and the Furstenberg
+forms in logarithms. The organizing picture: L568's superseded statement cast
+the residual geometry as 2-adic digit ledgers of one rational family (zero-run
+at offset t of length exactly v_2(b_t); the 2-side and 3-side geometries as
+digit ledgers of ONE rational, jointly capped by the ⟨2,3⟩-coset minimum) over
+a recursive family of hover cosets at S-unit conductors D = |2^A − 3^K|, and
+its re-scoped statement keeps the zero-run dictionary unconditionally and the
+rest only as a conditional reduction (link 2) — and the Furstenberg
 intersection theorem (proved independently by Shmerkin via an inverse theorem
 for L^q norms of convolutions, by Wu via CP-chains, and refined by Yu via a
 direct counting argument) bounds exactly how much a ×2-structured set can
@@ -50,11 +53,16 @@ irrationality-measure immunity by type; the (u, v)-uniformity is where the
 additive datum's descendants (transport units, window offsets) land without
 further argument, so the equivariance obstruction that kills circle-shadow
 imports relocates entirely into the construction of the invariant pair — which
-is the work L568 has already done. The sign discipline is built in: the
-UNWINDOWED form of the minimum statement is false (a principal hover coset
-exists at the (19,12) rung), so any argument ignoring the window offsets
-proves a falsehood — the offsets are the additive datum's footprint, consumed
-as the (u, v) data.
+L568 does not supply: its reduction waits on an inventory theorem the corpus
+lacks (link 2), and the pair itself is link 4's construction. The sign
+discipline is built in: the UNWINDOWED form of the minimum statement is false
+(a principal hover coset exists at the (19,12) rung), so any argument ignoring
+the window offsets proves a falsehood — the offsets are the additive datum's
+footprint, consumed as the (u, v) data. On 2026-10-07 this paragraph and
+link 2 were corrected to L568's re-scoped statement (they had cited its
+refuted reduction and both-primes clause as held), and link 3's dimension
+hypothesis, which read "when the dimensions sum past 1", was corrected to the
+print's.
 
 The path, one link per entry:
 
@@ -65,44 +73,47 @@ The path, one link per entry:
    prosecutes the G2′ shell only and composes at the spine; nothing here
    touches G0/G1.
 
-2. **Held —
+2. **Held in part —
    [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]] (tier 0, read
-   live; its closed forms carry an owed adversarial pass, which caps this
-   whole path's warrant at tier 0 until that pass lands).** What the link
-   gives: the bounded-depth residual is EXACTLY an offset-windowed
-   small-representative event for one recursive ⟨2⟩-coset family at S-unit
-   conductors (hover coset at rung k is ±3^b·(D_{k−1})^{-1}·⟨2⟩), with the
-   zero-run dictionary converting minima to 2-adic digit runs and the
-   both-primes clause making the two residual geometries one rational's
-   ledgers. This is the conversion into slicing grammar; without it the path
-   has no object. A sharpening rides here: at S-unit conductors, 2^A ≡ 3^K
-   (mod D) puts 3^K inside ⟨2⟩ mod D, so the ⟨2⟩-orbit of 1/D on the circle
-   already contains the geometric progression {3^{jK}/D mod 1} — the ×2-orbit
-   is automatically ×3^K-structured, and smallness events in windowed cosets
-   are intrinsically simultaneous two-base events for one rational BEFORE any
+   live; its original statement was refuted as stated by independent
+   fresh-context verification and re-scoped to an unconditional elementary
+   dictionary plus a conditional reduction).** What the link gives
+   unconditionally: the zero-run dictionary converting coset minima to
+   2-adic digit runs, with its twin and sieve clauses. What it gives only
+   conditionally: IF an exhaustive bidirectional inventory theorem lands,
+   carrying the integer lift and window anchor across every rung and the
+   2/3-prime identification, THEN the bounded-depth residual is an
+   offset-windowed small-representative event for one recursive ⟨2⟩-coset
+   family at S-unit conductors (initial anchor ±3^b·D_{k−1}^{−1} mod D_k),
+   and windowed-minimum lower bounds transfer to it. No such inventory exists
+   in the corpus; it is owed on the windowed_minimum_bound door that owns
+   link 4. The superseded statement's both-primes clause, which made the two
+   residual geometries one rational's ledgers, is among the refuted defects
+   (source-only) and is not held. This is the conversion into slicing
+   grammar; without the inventory the path has no object, so its warrant is
+   conditional on that theorem as well as capped at tier 0. A sharpening
+   rides here: at S-unit conductors, 2^A ≡ 3^K (mod D) puts 3^K inside ⟨2⟩
+   mod D, so the ⟨2⟩-orbit of 1/D on the circle already contains the
+   geometric progression {3^{jK}/D mod 1} — the ×2-orbit is automatically
+   ×3^K-structured, and smallness events in windowed cosets are
+   intrinsically simultaneous two-base events for one rational BEFORE any
    limit is taken. Short exponential sums over ⟨2⟩ mod (2^A − 3^K) that
    consume this built-in relation are the one place the sum-product circle
    could beat its generic threshold; nothing S-unit-specific exists in the
    published record.
 
 3. **Held as source, unminted — the slicing/counting theorems** (Shmerkin's
-   L^q inverse-theorem line; Wu's CP-chain proof; Yu's counting refinement,
-   which strengthens the bound to box dimension zero of the intersection when
-   the dimensions sum past 1, uniformly over bounded (u, v)). Flagged
-   correction from the card at
-   [[../library/yu_han_2021_tams_arxiv/_index|Han Yu (2021)]]: "when the
-   dimensions sum past 1" inverts the print's hypothesis; the abstract,
-   Theorem 1.6 and Corollary 1.7 assume dim_H A_2 + dim_H A_3 < 1, and under
-   that hypothesis Corollary 1.7 gives the uniform box-dimension-zero
-   statement the lead describes, so the corrected wording is "when the
-   dimensions sum to less than 1"; for a dimension sum above 1 the paper
-   states no zero-dimension conclusion. An import claim
-   must be minted, with its standing established, before this link carries
-   warrant; as it stands it is a named source, not a row. What it would give:
-   dimension/counting caps on
-   intersections of ×2-structured sets with ALL affine copies of
-   ×3-structured sets — the uniformity absorbing the transport units and
-   offsets without further argument.
+   L^q inverse-theorem line; Wu's CP-chain proof; Yu's counting refinement
+   at [[../library/yu_han_2021_tams_arxiv/_index|Han Yu (2021)]], which, when
+   dim_H A_2 + dim_H A_3 < 1, makes the box-dimension-zero bound for the
+   intersection uniform over |u| ∈ (γ, γ^{−1}) and all v (Corollary 1.7) and
+   adds sparseness (Theorems 1.5 and 1.6); for a dimension sum above 1 the
+   paper states no zero-dimension conclusion). An import claim must be
+   minted, with its standing established, before this link carries warrant;
+   as it stands it is a named source, not a row. What it would give:
+   dimension/counting caps on intersections of ×2-structured sets with ALL
+   affine copies of ×3-structured sets — the uniformity absorbing the
+   transport units and offsets without further argument.
 
 4. **Gap — the positive-dimension pump** (owner:
    [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|L568's
@@ -117,8 +128,9 @@ The path, one link per entry:
    the finite-scale counting form (link 6) must be used instead. The numeric
    regime gate: the covering profiles' dimension sum s decides what link 6
    delivers — s < 1/27 gives the gauge-measure kill, s < 1/2 the effective
-   N^{27s} band-count, and s ≥ 1/2 only the ineffective compactness currency
-   link 5 already names. One concrete instantiation is executed and refuted
+   N^{27s} band-count, and 1/2 ≤ s < 1 only the ineffective compactness
+   currency link 5 already names (the paper's sparseness statements stop at
+   s < 1). One concrete instantiation is executed and refuted
    (`evidence/`): with digit sets read as chain-head values among the first
    2·10^5 powers of 2 (resp. 3-coprime multiples among powers of 3) of the
    b = 0 anchor and 12-level two-prime covering profiles at all sixteen
@@ -169,13 +181,12 @@ The path, one link per entry:
    log₂3 rotation at finite depth — computable through the continued
    fraction of log₂3 at m ~ 140, no linear-forms input, so the constants,
    too, escape the wall's immunity). Below s = 1/27 the paper's gauge-measure
-   kill applies; on 1/2 ≤ s < 1 only an ineffective o(N) (weak-*
-   compactness) survives, and the conclusion weakens to the ineffective
-   family kill — still the currency link 5 names. Caution from the card:
-   that o(N) is Theorem 1.6, whose object is W(l_{u,v}, a), the sparse
-   index of the intersection near its own points, not Theorem 1.5's
-   distance-set index W(|l − l|); "(weak-* compactness)" describes the
-   proof and was not checked.
+   kill applies; on 1/2 ≤ s < 1 only Theorem 1.6's o(N) survives — a bound
+   on W(l_{u,v}, a), the sparse index of the intersection near its own
+   points, not on Theorem 1.5's distance-set index W(|l − l|), uniform in
+   |u| ∈ (γ, γ^{−1}), a and k; the lead reads it as ineffective (a weak-*
+   compactness proof, not checked) — and the conclusion weakens to the
+   ineffective family kill, still the currency link 5 names.
 
 What would sharpen this map: an alternative link-4 aggregation whose
 covering profiles land below s = 1/2 (the executed instantiation and its

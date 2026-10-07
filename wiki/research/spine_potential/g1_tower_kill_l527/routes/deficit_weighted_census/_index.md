@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T17:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:50:15Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/deficit_weighted_census
@@ -42,7 +42,7 @@ loud: the central display is an EQUIVALENCE, never a reduction; as a
 bare instrument it is horn-agnostic (H2-overlap: registers on
 [[theory/g1_tower/L428_shared_break_ledger/_index|L428]]'s side) and an
 L527-specific consumer composes with the terrain fence
-(pin_deficit_ledger link 7) and the TENDING quantifier.**
+(pin_deficit_ledger link 8) and the TENDING quantifier.**
 
 Vocabulary: L601's cylinder machinery (`R_N`, `ν(w) = lim R_N`), the
 word/residue bijection on L30(ii) (tier 1), THEOREM U on
@@ -89,7 +89,8 @@ identity), the deficit `δ_2(w, N) = N − bitlen(R_N)`.
    exit level, so `a_N(J) = 0` eventually, and the uniform tail sends
    `W_N → 0`. The threshold `θ = 1/2` IS the finite-window exchange
    rate: below it the geometric full-tree deficit histogram
-   (`#{δ_2 = k} = 2^{N−k−1}`, exact) dominates and the reading is
+   (`#{δ_2 = k} = 2^{N−k−1}` for `0 ≤ k ≤ N−1`, exact, plus the
+   all-zero word at `k = N`) dominates and the reading is
    positional; above it the weight out-bids the binary branching and
    the aggregate reads integrality tail-coherently. Machine face
    (evidence): renewal complementarity at all 16,383 full-tree nodes to
@@ -165,7 +166,7 @@ identity), the deficit `δ_2(w, N) = N − bitlen(R_N)`.
 
 6. **HELD — the face-to-horn composition boundary (owner: the L527
    program).** This route lives on the gap-1 face; the terrain fence
-   (pin_deficit_ledger link 7) covers the other gap-1 regimes, and the
+   (pin_deficit_ledger link 8) covers the other gap-1 regimes, and the
    `g ≥ 2` / mixed-gap terrain needs the census equivalence re-derived
    per window shape (the weight and the scale-tail are class-agnostic;
    the window/chain structure is not), with the H2-overlap walk carried

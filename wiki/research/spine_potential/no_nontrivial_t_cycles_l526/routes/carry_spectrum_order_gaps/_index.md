@@ -4,15 +4,16 @@ desc: |
   Open route: one-sided order-statistic gaps of the carry spectrum at
   the multiples x·Delta — the p-adic depth wall's sole survivor. At
   toys near-target windows are nowhere A-independent, x-blind, or
-  rank-determined. The universal-prefix lemma (tier 1; lead evidence,
-  no ledger row) resolves the shape layer, leaving the displacement
-  layer against a universal ruler as the live content. Posed: a
-  one-sided near-target gap bound that never evaluates membership.
+  rank-determined. The universal-prefix lemma (lead evidence, no
+  ledger row and no tier; refutation-failed under independent review)
+  resolves the shape layer, leaving the displacement layer against a
+  universal ruler as the live content. Posed: a one-sided near-target
+  gap bound that never evaluates membership.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T16:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:38:24Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/carry_spectrum_order_gaps
@@ -21,8 +22,12 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open.** Tier-0 throughout. The route reads the corner
-containment demand as an order-statistic question about the carry
+**Status: open.** Tier-0 throughout; the universal-prefix lemma below
+carries no tier (lead evidence that survived independent review whole).
+On 2026-10-07 its former gloss "tier 1" was corrected, since the tier
+law grants a tier to a claim page only, and the A <= 11 census was
+restated as the five stored toy cells it covers. The route reads the
+corner containment demand as an order-statistic question about the carry
 spectrum — the sorted multiset C(A,K) = {S(w) : w a K-in-A word} — in
 a neighborhood of the actual multiples x·Delta of the full modulus,
 and asks for a ONE-SIDED gap bound there.
@@ -49,7 +54,8 @@ The scripts and records named in this section live in
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/_index|the L526 evidence directory for this route]]
 (`wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/`); this route directory holds no evidence of its own.
 
-- Exhaustive spectra at all cells with A <= 11 (35–330 elements) pass
+- Exhaustive spectra at the five toy cells (3,7), (4,9), (4,11), (5,8)
+  and the twin (7,11), all with A <= 11 (35–330 elements), pass
   every L371(ii) bottom control exactly: the only values <= 3^K are
   3^K − 2^K and 3^K − 2^(K−1), 3^K itself is absent, and the first
   value above is 3^K + 2^(K−2) (`wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/probe.py`,
@@ -133,22 +139,23 @@ margins (A <= 18 triangle: 120 cells, 3,426 targets, 523,112 words,
 probe and audit both green; positive controls 19/19). The fixed-K
 freeze criterion FAILED: only 4 of 29 fixed-K rows froze by A = 30 —
 so no corner extrapolation is claimed from measurement alone; the
-corner sits ~1e19 octaves past the last measured rung.
+corner sits more than 1e20 octaves past the last measured rung (its
+A − K is about 1.2e20).
 
 What converts the measurement into a decision is the
 universal-prefix lemma (`wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/universal_ladder_lemma.md`, with
 `wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/universal_ladder_adversarial.md` and the exhaustive bounded
-check `wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/universal_ladder_audit.py`): an elementary proof at
-tier 1 — survived independent fresh-context adversarial verification
-whole; the verification record is on the
-evidence page; it carries no ledger row — that as ordered sets the
+check `wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/universal_ladder_audit.py`): an elementary candidate
+proof that survived independent fresh-context adversarial verification
+whole (verdict refutation-failed, recorded on the evidence page; no
+ledger row, so no claim tier) — that as ordered sets the
 normalized spectrum below the first cap B = min(B_H, B_L) is the
 universal ladder U ∩ [0, B), U = {4·Σ (3/2)^j (2^{e_j}−1)},
 independent of (A, K); that at the corner B_H < B_L; and that eight
 explicit universal rungs lie between every live target and the cap,
 so every live target's one-sided window below cap pressure reads the
 universal ladder. The chain having survived verification, the
-shape-layer half of the named risk is DEAD AT THE DEMAND by tier-1
+shape-layer half of the named risk is DEAD AT THE DEMAND by that
 lemma — not
 unfavorable, but decision-empty: the shape layer carries no
 cell-address or completion content at the corner targets, and ALL
@@ -185,8 +192,9 @@ the anchor decomposition names — a mechanism answering the checkpoint
 must produce the (A, |Delta|)-addressed shape layer, not merely the
 displacement layer.
 
-Under the universal-prefix lemma (section above; tier 1, read live
-on its evidence page), the checkpoint's shape half is resolved
+Under the universal-prefix lemma (section above; refutation-failed
+under independent review, no claim tier; read live on its evidence
+page), the checkpoint's shape half is resolved
 structurally
 below cap pressure: the shape layer there IS reproducible
 non-enumeratively because it is universal. The surviving demand

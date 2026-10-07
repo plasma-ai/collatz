@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T17:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:08Z
 ---
 
 # research/models_computation/m3_survival_growth_floor_l497/doors/beat_the_worst_window
@@ -31,8 +31,9 @@ also gives the all-length floor $N_3(k)\ge(193/100)^{k-23}$ at
 author standing. This direct estimate uses a binomial lower bound and
 exact rational comparisons, without enlarging the window calculation.
 The certified floor 19/10 sits visibly below
-the certificate's own data -- B(3, 512)^(1/512) is near 2^(477/512)
-(display ~1.907) and the upper wall of the pair is r3 ~ 1.932 -- so
+the certificate's own data -- B(3, 512)^(1/512) lies between
+2^(476/512) and 2^(477/512) (display ~1.905, as L497's Scope
+paragraph records) and the upper wall of the pair is r3 ~ 1.932 -- so
 there is real room, and two identified relaxations to consume.
 
 **Route 1: longer windows.** Reusing the mechanism at larger L can

@@ -9,7 +9,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T10:38:04Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g0_cycles/conditional_cycle_length_floor_l4/leads
@@ -22,8 +22,9 @@ chunked kernel-decide ladder at H(2^32)/H(2^40)/H(2^48); L271's
 only machine-certified basin bounds at c = +1 are exactly
 V = 2^32 and V = 2^40 (128-bit C sweeps, program reliance); L19's
 kernel census clause needs the same verified-reflection layer.
-One build discharges all three: the floor premise at ladder
-height, L271's V provenance, an L19 census fragment.
+One build serves all three: a kernel floor at ladder height
+(below the 2^71 premise), L271's V provenance, an L19 census
+fragment.
 
 ***
 

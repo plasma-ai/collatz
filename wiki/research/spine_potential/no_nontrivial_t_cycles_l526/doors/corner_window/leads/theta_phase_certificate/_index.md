@@ -14,7 +14,7 @@ sources: []
 research_state: closed
 review_status: needs_update
 created: 2026-07-31T16:02:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:45:03Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate
@@ -194,7 +194,7 @@ sufficient per-shift bound from 1,729 to 3,091. Note also that under the
 census-free \(|S|\le32{,}509\) the sufficient per-shift threshold is **1,729**, not
 1,730: \(92\cdot1730\) exceeds the budget and fails to close.
 
-### The dual expansion, and the parameter squeeze that kills it — rung: proved statement (identities); computational evidence (the measurement)
+### The dual expansion, and the parameter squeeze that kills it — rung: proved statement (identities), except the displayed `Q(t)` phase, refuted as stated; computational evidence (the measurement)
 
 Finite Fourier inversion of the congruence indicator gives, with
 \(T(k)=\prod_{j}\vartheta(ka_j/P)\) and \(\vartheta(\alpha)=\sum_m x^{m^2}e(m\alpha)\),
@@ -204,9 +204,14 @@ Finite Fourier inversion of the congruence indicator gives, with
  Q(t)=\frac{\sum_k T(k)e(-kt/P)\widehat S(k)\overline{\widehat C(k)}}{\sum_k T(k)} .
 \]
 
-Here the \(k=0\) mode is the **density** \(\mu=|S||C|/P=0.1476\), not \(N(t)\); the
-expansion carries \(e(-kt/P)\), so it is phase-sensitive by construction and passes
-the door's sixth amendment; and the source factor has the closed form
+The phase \(e(-kt/P)\) in the display for \(Q(t)\) is the refuted sign recorded
+in the verdict above: under this page's conventions the exact expansion carries
+\(e(+kt/P)\), and the display as written is \(Q(-t)\).
+Here the \(k=0\) mode is the **density** \(\mu=|S||C|/P=0.1476\) (computed with
+the 32,509-triple multiset count, not the 31,939-residue support), not \(N(t)\);
+the expansion carries a translate phase, so it is phase-sensitive by construction
+and passes the relative-phase wall's filter; and the source factor has the closed
+form
 
 \[
  \widehat S(k)=e(-kb_0/P)\cdot\tfrac16\bigl(A_1^3+3A_1A_2+2A_3\bigr),\qquad
@@ -252,3 +257,9 @@ phase \(t=2{,}147{,}977\) — and the inhabited twin control at \((K,A)=(7,11)\)
 modulus 139, coefficient 80, exhaustively over all \(\binom53\binom64=150\) pairs
 (exactly 3 hits), and (vi) verify the normal-form inclusion against the tracked
 \((7,5)\) census with a mutation control. Exit 0 only if all six pass.
+It does not test the dual phase sign, and it does not recompute the tight
+bound \(0.955733\ldots\) or the 1,729/1,730, 3,091/3,092 and 0.4588 thresholds
+(all re-derived in the verification report's preserved leg), the maximum-overlap
+counts, the mean 6.44 or the 4,000-frequency table; the evidence folder's
+description, which says every number on this page is recomputed, overstates
+(verification report, Subject 3).

@@ -8,7 +8,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/wall/wallb/d1/bs4_corridor_bar_l225/leads
@@ -20,9 +20,11 @@ apparatus prices the corridor band. K-L eqs. 4.3-4.4's rate
 function g(a), M_RRW(theta) = (1/2)(2^theta + (2/3)^theta),
 costs a length-L window at tilted drift a at e^{-g(a)L} per
 seed, so band strata sustained for L = c log x carry model
-count x^{1 - c g(a) + o(1)} -- positive exponent throughout
-the band. Verdict: inhabited in the model; an emptiness
-proof must consume input the model lacks. Tier-0 context.
+count x^{1 - c g(a) + o(1)} -- positive exactly when
+c g(a) < 1, throughout the band for c below about 28.8.
+Verdict: inhabited in the model at those window constants; an
+emptiness proof must consume input the model lacks. Tier-0
+context.
 
 ***
 

@@ -2,19 +2,20 @@
 name: research/g2_divergence/b1/bs4_excursion_profile_l192/leads/rrw_extremal_shapes
 desc: |-
   Open literature lead: the repeated-random-walk model prints
-  theorem-grade described excursion profiles -- the Lagarias-Weiss /
+  described excursion profiles -- the Lagarias-Weiss /
   Kontorovich-Lagarias maximum-excursion constant (limsup log
-  t(n;omega)/log n = 2 a.s.), the stratum-density law
-  x^{alpha(1-o(1))}, and the explicit two-segment extremal
-  trajectory shape -- exactly the test inputs L192's kill-only
-  demand gate asks for, with Sinai's sqrt(p) CLT scale calibrating
-  which strata the p^{5/6} bar can bite. Tier-0 context.
+  t(n;omega)/log n = 2 a.s.) and stratum-density law
+  x^{alpha(1-o(1))}, both theorems, and the explicit two-segment
+  extremal trajectory shape, an unproved prediction -- exactly the
+  test inputs L192's kill-only demand gate asks for, with Sinai's
+  sqrt(p) CLT scale calibrating which strata the p^{5/6} bar can
+  bite. Tier-0 context.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T09:45:19Z
+updated: 2026-10-07T20:47:18Z
 ---
 
 # research/g2_divergence/b1/bs4_excursion_profile_l192/leads/rrw_extremal_shapes
@@ -24,19 +25,21 @@ updated: 2026-10-07T09:45:19Z
 ***
 
 **Status: open.** A literature lead: the repeated-random-walk model's
-excursion laws and extremal-shape prediction are theorem-grade described
-profiles for the bar. Everything cited here is tier-0 context — a
-stochastic-model theorem is a statement about the model, never about any
-3x+1 orbit, and the gate it would feed can only kill, never admit.
+excursion laws (theorems) and extremal-shape prediction (unproved in
+both papers) are described profiles for the bar. Everything cited here
+is tier-0 context — a stochastic-model theorem is a statement about the
+model, never about any 3x+1 orbit, and the gate it would feed can only
+kill, never admit.
 
 **The observation.** The parent instrument's open face asks for
 described divergence candidates' excursion profiles to test against the
 necessary bar max_{j<p} R_j > p^{5/6}/((4947/1000) x_0), checkable on
 the candidate's finite description alone. The repeated-random-walk model
 literature prints exactly such described profiles, with theorem-grade
-laws attached. J. C. Lagarias and A. Weiss, "The 3x+1 problem: two
-stochastic models", Annals of Applied Probability 2(1) (1992), 229-261,
-prove (Theorem 2.3, p. 238) the model's maximum-excursion law: limsup_n
+laws attached to all but the shape. J. C. Lagarias and A. Weiss, "The
+3x+1 problem: two stochastic models", Annals of Applied Probability
+2(1) (1992), 229-261, prove (Theorem 2.3, p. 238) the model's
+maximum-excursion law: limsup_n
 log t(n; omega)/log n = 2 almost surely, t(n; omega) the walk's maximum
 value from seed n; their Theorems 2.1-2.2 are the stopping-time laws and
 Theorem 2.4 the stratum-density law. A. V. Kontorovich and J. C.
@@ -44,11 +47,15 @@ Lagarias, "Stochastic models for the 3x+1 and 5x+1 problems",
 arXiv:0910.1944 (in "The Ultimate Challenge: The 3x+1 Problem", AMS,
 2010), restate Theorems 2.1-2.4 as Theorems 4.1-4.4 — Theorem 4.3 the
 excursion constant, Theorem 4.4 the stratum-density law E|{n <= x : log
-t(n; omega)/log n >= 2 - alpha}| = x^{alpha(1 - o(1))} — and print the
-extremal-trajectory SHAPE prediction: scaled trajectories (k/log n, log
+t(n; omega)/log n >= 2 - alpha}| = x^{alpha(1 - o(1))} for fixed
+0 < alpha < 1 — and print (p. 26, as an unproved prediction, not a
+theorem) the extremal-trajectory SHAPE: scaled trajectories (k/log n, log
 T^{(k)}(n)/log n) of near-extremal seeds approximate two line segments,
 ascent at slope (3/4) log 3 - log 2 ~ 0.1308 from (0, 1) to the peak
-(7.645, 2), then descent at slope ~ -0.1453 down to (21.55, 0). Ya. G.
+(7.645, 2), then descent down to (21.55, 0). The descent slope is printed
+as (1/2 log 3/4)^{-1} ~ -0.1453 in both papers, a misprint: the printed
+vertices give -2/13.905 ~ -0.1438 = (1/2) log(3/4), the walk's mean
+drift, and this page reads the descent at -0.1438. Ya. G.
 Sinai, "Statistical (3x+1) problem", Comm. Pure Appl. Math. 56 (2003),
 Theorem 3.1, supplies the typical scale: after drift removal and
 normalization by sqrt(M) the model trajectories have a Wiener limit
@@ -82,8 +89,8 @@ the corridor band, where the realizability-or-emptiness question lives.
 **What it rests on.** The bar is L189's corridor part (2) read as an
 instrument — the parent claim's whole content; the model laws are
 published theorems about the repeated random walk, tier-0 context
-throughout. Twin honesty is built in: the same model laws hold for the
-5x+1 twin, where the heuristics predict divergence — the
+throughout. Twin honesty is built in: the same modeling heuristics, run
+for the 5x+1 twin, predict divergence — the
 negative-control reading the
 [[../library/collatz_stochastic_models|stochastic_models shelf]]
 card records for the held Kontorovich-Lagarias survey
@@ -97,9 +104,9 @@ extremal frontier sits under the growing curve, no more.
 **Upgrade.** Run the parent's demand-curve gate in exact arithmetic
 over the Kontorovich-Lagarias extremal family parametrized by peak
 exponent c in (0, 2] — the two-segment profile with peak n^c at the
-paper's ascent and descent slopes — and file which profile strata die
-at the bar at which p and which land in the corridor band's
-density-depth regime, recording the census on L225's corridor-band
+ascent slope 0.1308 and the vertex-consistent descent slope -0.1438 —
+and file which profile strata die at the bar at which p and which land
+in the corridor band's density-depth regime, recording the census on L225's corridor-band
 door: that turns the open face's profiles-to-test from empty to a
 censused table.
 [[../library/lagarias_weiss_1992_stochastic_models/_index|Lagarias-Weiss

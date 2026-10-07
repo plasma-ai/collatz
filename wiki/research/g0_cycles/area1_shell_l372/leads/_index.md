@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g0_cycles/area1_shell_l372/leads
@@ -30,11 +30,11 @@ elementary; DE(c)/moving-rho gcd: no fit.
 
 [[research/g0_cycles/area1_shell_l372/leads/four_term_window_bridge/_index|four_term_window_bridge/]]: Open lead: the two-defect corner/straddle residue (this claim's
 open frontier) and the windowed coset-minimum center gate (L568)
-are two readings of one 4-term S-unit family on the shared
+are two readings of one S-unit divisibility family on the shared
 conductors |2^A - 3^K| -- the windowed small-representative
 event is the same divisibility shape after the same D_{k-1}
 unit renormalization; fence-posts transport (Theorem S's sign
-wall <-> the twin split, shape uniqueness <-> corner
+wall <-> the twin split, the unwindowed-form failure <-> corner
 confinement). Tier-0 lead material.
 
 [[research/g0_cycles/area1_shell_l372/leads/one_purchase_three_doors/_index|one_purchase_three_doors/]]: Open lead: composition -- four recorded links (the sibling

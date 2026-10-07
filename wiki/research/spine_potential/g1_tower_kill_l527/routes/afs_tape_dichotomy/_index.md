@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T06:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:30:39Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy
@@ -179,10 +179,10 @@ universal inequality).
 **The reopening condition now has a candidate lemma-level
 realization.** The lead
 [[theory/spine_potential/L606_halving_realizer_correctness/derivation/_index|halving_realizer_correctness]]
-records at tier-0 candidate rung that the filed five-state rational
-relation, with both tapes externally restricted to canonical
-`L_{3/2}`, has graph `{(⟨2n⟩, ⟨n⟩) : n ≥ 0}`. The carrier is the exact
-invariant `N′_k = 2N_k + c_k`; its terminal telescope makes every
+(the derivation of L606, proved, tier 0) records at tier-0 candidate rung
+that the filed five-state rational relation, with both tapes externally
+restricted to canonical `L_{3/2}`, has graph `{(⟨2n⟩, ⟨n⟩) : n ≥ 0}`. The
+carrier is the exact invariant `N′_k = 2N_k + c_k`; its terminal telescope makes every
 accepting split satisfy `[input] = 2[output]`, and trimmedness makes
 the `L`-output split unique. (G2) is answered in its strong form: the
 restricted halving function is right-sequential in the strict sense — a
@@ -228,8 +228,9 @@ present lemma.
 mean-band half of the demand is closed.** The wall branch's reopening shape is
 now restated exactly on the one finite machine (the lead
 [[theory/spine_potential/L607_transducer_carry_sustainability/derivation/_index|transducer_carry_sustainability]],
-tier-0 candidate rung throughout): along any positive shortcut
-orbit, `ell(x_t) = ell(x_0) + O_t - sum_i delta_i` with every even-pass offset
+the derivation of L607, proved, tier 0; tier-0 candidate rung throughout):
+along any positive shortcut orbit,
+`ell(x_t) = ell(x_0) + O_t - sum_i delta_i` with every even-pass offset
 `delta_i = len ⟨c_i⟩ in {1,2}` exactly, and the two-sided bound
 `log_r x - log_r 2 <= ell(x) <= log_r x + 1` makes kernel divergence *identical*
 to the terminal-carry deficit tending to infinity. L527 is therefore equivalent
@@ -377,7 +378,10 @@ on this route today.
 
 **(G3) narrowed: the drift arm is empty at candidate rung.** The lead's
 N22–N24.1 package (candidate proof, tier 0, machine-certified with armed
-mutations) closes N19's arm 3 outright: no divergent positive shortcut
+mutations; filed as
+[[theory/spine_potential/L608_occupancy_residue_pincer/_index|L608]] and
+[[theory/spine_potential/L609_lifetime_occupancy_density/_index|L609]], both
+proved, tier 0) closes N19's arm 3 outright: no divergent positive shortcut
 orbit has non-summable `+1` drift — the occupancy–residue pincer counts
 each length class both positionally (Terras–Everett coefficient count ×
 L601 cylinder residues) and integrally (one injective orbit's lifetime

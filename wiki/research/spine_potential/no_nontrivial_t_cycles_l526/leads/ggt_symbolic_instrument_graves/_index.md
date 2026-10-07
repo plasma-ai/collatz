@@ -12,7 +12,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:30:38Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/ggt_symbolic_instrument_graves
@@ -79,8 +79,9 @@ contradicting d(p)<1.  Thus a and bb have no common right multiple and the
 monoid is not right-Ore.  This closes only the Ore group-of-fractions route to
 a word-level amenability fence.  It is intentionally a theorem about the
 abstract monoid: homomorphisms to groups forget the parity domains, while the
-off-admissible-locus collision census on the sandwich card cannot supply an
-integer-orbit conclusion.  Reopening condition: a non-Ore localization or
+off-admissible-locus collision census on
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|the
+sandwich card]] cannot supply an integer-orbit conclusion.  Reopening condition: a non-Ore localization or
 groupoid construction that retains the forward/inverse domain calculus and
 the +1 sign-site.
 

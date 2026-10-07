@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T06:28:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:40:06Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/tape_path_map
@@ -57,11 +57,11 @@ the two meet only at the war statement itself.
    conjunct is redundant on the integer slice (the card's own note:
    H1 implies DIV\* on positive integers), so the demand this map must
    ultimately consume is ONE tail — H1's eventually-always quantifier —
-   never a pair. The kernel now also holds the minimal tape form of
+   never a pair. The kernel also holds the minimal tape form of
    this kill —
    [[theory/spine_potential/L687_tape_form_g1_horn_minimal/_index|L687]]
    (`Collatz.L601.l527_iff_tifStarMinimal`, proved|0, kernel-backed,
-   read live) — the tape-coordinates restatement this link asserts, now
+   read live) — the tape-coordinates restatement this link asserts, as
    a ledger row of its own.
 
 3. **HELD — [[theory/g1_tower/L600_post_tape_universality/_index|L600]],
@@ -143,7 +143,7 @@ the two meet only at the war statement itself.
    supported on one late consecutive pd-anchor block force no bit
    ([[research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]]);
    and the clearance grammar carries zero demand beyond its threshold
-   quantifier (the CG threshold collapse on the door). NEWEST WALL, the
+   quantifier (the CG threshold collapse on the door). FURTHER WALL, the
    collision measurement
    ([[research/spine_potential/g1_tower_kill_l527/leads/collision_firing_boundary/_index|collision_firing_boundary]]):
    the height/complexity collision instrument is measurement-complete
@@ -197,7 +197,7 @@ the two meet only at the war statement itself.
    its rung — either answer sharpens the strata, neither moves L527;
    the single-zero class holds `19/10` exactly (root-deck tier 0,
    informs) and no universal floor above κ is established on the
-   corpus. OPENED — the lift-bit target now has its laws of record
+   corpus. OPENED — the lift-bit target has its laws of record
    ([[research/spine_potential/g1_tower_kill_l527/leads/lift_bit_law_of_record/_index|lift_bit_law_of_record]]:
    the exact digit dictionary `η_N = (α_N + ω_N) mod 2`, the
    grammar-window cosets, the all-zero-hop = THEOREM U face, the
@@ -213,7 +213,7 @@ the two meet only at the war statement itself.
    ([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|ramp lead]],
    conditional on the published import, H1-blind), and both explicit
    cell words' tapes are proved non-terminating. The residual face of
-   t2 now carries its obstruction record
+   t2 carries its obstruction record
    ([[research/spine_potential/g1_tower_kill_l527/leads/clearance_carry_transport_obstruction/_index|clearance_carry_transport_obstruction]]:
    the exact transport (T)/(A), the THEOREM U circularity split, the
    headroom law (H)/(H*), and the 14/41 depth-strip verdict — tier 0,
@@ -231,7 +231,7 @@ the two meet only at the war statement itself.
    GAP t2's remaining object is therefore digit avoidance on the
    supercritical carry face, in a currency that is neither size, nor
    rational approximation, nor the hop identity. MEASURED — the
-   integrality currency's one surviving instrument family now has a
+   integrality currency's one surviving instrument family has a
    measured perimeter: the named theta mechanism reaches exactly the
    eventually quasi-affine schedules, and on them exactly the 1-density
    window `log₃2 < ρ < 1/(log₂3 (1 − Γ(ℓ,0)))` of width `O(1/ℓ)`
@@ -240,10 +240,10 @@ the two meet only at the war statement itself.
    slope data
    ([[theory/g1_tower/L602_quasi_affine_reach_package/derivation/_index|theta_reach_boundary]],
    tier 0, candidate proof, conditional on VW 1989) — so GAP t2's
-   demand now has a stated cost: any general-word instrument must either
+   demand has a stated cost: any general-word instrument must either
    leave the named move grammar (variable modulus / infinite points /
    higher-dimensional Mahler) or strengthen the approximation theorem
-   below Γ(ℓ,0). MEASURED EXACTLY — the threshold lever is now spent:
+   below Γ(ℓ,0). MEASURED EXACTLY — the threshold lever is spent:
    the strongest located print (Rochev 2011 Thm 1.1, p-adic m-point
    cyclotomic-Hankel, statement primary-verified) reaches exactly the
    period-1 (two-point) quasi-affine fibers — whole-corridor, indeed
@@ -273,14 +273,15 @@ asserts navigation, never standing.
 **First inhabitant asset on the gap list (navigational, tier 0):**
 the AP-ramp family
 ([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]],
-candidate proof, with a non-author audit on record) is the first
+candidate proof, with two independent fresh-context refutation
+cycles on record under that lead's evidence/verify/) is the first
 explicit infinite
 DIV\*∧H1 family with `ν(w)` proved-candidate irrational — the first
 object of the exact kind t2's strengthened wall demands (consuming
 `ν(w)`-integrality). It kills a slice, never L527: the transfer gap
 from eventual-AP schedules to arbitrary DIV\*∧H1 words is the whole
 remaining distance and is named on the lead. EXTENDED — the slice is
-now the whole R1 family at every positive parameter (P7 on
+the whole R1 family at every positive parameter (P7 on
 [[research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter]],
 candidate, conditional on Rochev 2011 Thm 1.1 + R1(a)): every R1 word
 satisfying the tape form's H1 hypothesis (exactly `3c > 2h`, P6) has
@@ -326,7 +327,7 @@ demand load concentrates on exactly this map's currency — integrality
 of `ν(w)`), and the first candidate inhabitant family stands on the
 gap list. The weld pass narrowed it once more: the demand is one tail
 (H1's), its finite slices are walled or realizable except at exactly
-one localized link, and two inhabitant assets now stand on the gap
+one localized link, and two inhabitant assets stand on the gap
 list. The collision measurement narrowed it a third time, both ways
 at once: the proved-TIF\* territory expanded from one word to an
 uncountable all-rows family, and the whole envelope/complexity
@@ -339,7 +340,7 @@ wherever it meets the tape form's hypothesis), the corridor frame is
 corrected to the DIV\*-free tape frame, and the uncovered ground is a
 measured low band that fills the corridor as the schedule period
 grows — so the demand load concentrates yet again on the general-word
-transfer, now with the price of each further period stated as a
+transfer, with the price of each further period stated as a
 number. Navigation improved; distance did not. The toll-transfer
 landing narrowed it a fifth time: the ν(w)-integrality demand this map
 carries gained its first sub-critical pointwise instrument (the

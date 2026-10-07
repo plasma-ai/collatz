@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T15:48:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:42:02Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/endpoint_height_reach
@@ -44,7 +44,8 @@ cost at the enumerated rungs is worse than the lift budget's at the rung's
 own dyadic scale.  Two further facts close the loop onto orbits: dyadic-scale
 visits are **mandatory** for every divergent orbit (clause 9), and at those
 visits the read set carries **no freedom at all** -- it is a function of the
-rung residue (clause 10).
+rung residue (clause 10).  On 2026-10-07 the reach lemma's seed size was
+corrected from `~D_k` bits to `~phi(D_k)/I_k` bits (`I_k` the `<2>`-index).
 
 **Coordinate.**  The coordinate is that of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/_index|zone_ii_statement]]:
@@ -91,9 +92,9 @@ anything.
 
 **Lemma (endpoint-height reach).**  A word of height `l` reads at most
 `l+1-v` of the `P_k` offsets of a coset; covering a fraction `f` of the coset
-requires `l >= f P_k - 1`.  Since `P_k` is `D_k` divided by the unit-quotient
-index, covering a constant fraction demands a seed of `~D_k` **bits**, an
-integer of size `2^{Theta(D_k)}`.  []
+requires `l >= f P_k - 1`.  Since `P_k = phi(D_k)/I_k`, with `I_k` the index
+of `<2>` in `(Z/D_k)^*`, covering a constant fraction demands a seed of
+`~phi(D_k)/I_k` **bits**, an integer of size `2^{Theta(P_k)}`.  []
 
 **3. Exact reach at the enumerated rungs.**  At `(19,12)` (`D = 7153`,
 `P = 1705`, 14 closers at `v = 6`, every cataloged endpoint `>= 15 >= v` --
@@ -270,7 +271,7 @@ own scale at every rung above their minimum, because every positive orbit
 does.  Checked exhaustively on whole trajectories, including the recorded
 1445-bit terminating witness of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/orbit_selection_functional/_index|orbit_selection_functional]],
-which visits all 1444 of its dyadic windows.
+which visits all 1445 of its dyadic windows (`l = 0..1444`).
 
 **10. The rung-scale read law: at scale, reading is a residue statement.**
 For a height-`A` point `m = 2^A + R` (`0 <= R < 2^A`) the tape is `R`'s bits
@@ -433,8 +434,9 @@ separately to `D < 200`.  (b)+(c) 177,507 tape-eligible endpoints,
 `A in [7,14]`, odd `D < 200`, every residue; `eps` observed in `{0,1,2}`
 there.  (d) 267,157 tape-eligible endpoints, `A in [7,14]`, odd `D < 300`;
 16,917 `eps = 1` cells for the strip; the `D <= 2^v` sweep at `A in [7,14]`.
-(e) 924 `(A,D,s)` cells against brute force.  The gap table is `A <= 18` at
-the six tabulated conductors.  All zero mismatches.  Nothing in this clause
+(e) 924 `(A,D,s)` cells against brute force.  The gap table is `A <= 18`:
+the evidence tabulates ten `(A,D)` cells, of which the table shows five.  All
+zero mismatches.  Nothing in this clause
 concerns actual orbits or the residual class: as clause 11 records, which
 events an orbit reads is decided by which residues its mandatory visits
 realize, and this clause classifies those residues at every endpoint rather

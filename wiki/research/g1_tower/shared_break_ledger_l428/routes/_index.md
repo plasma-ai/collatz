@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-10-07T20:15:08Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes
@@ -68,23 +68,24 @@ bank churn ~L3·d, or even steps, or certify bank level >= v/15,835 —
 the absorption lemma (candidate) removes the cap's regime side
 condition on the continuation branch, so the certify branch carries
 no log-d factor. Serves gap g1. Posed: the burst gap; the composition
-lemma (bridge item 3) is claim-sized and now fully displayable.
+lemma (bridge item 3) is claim-sized and fully displayable.
 
 [[research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row/_index|linear_forms_import_row/]]: Route page behind L591, the explicit archimedean and 2-adic
 linear-forms import shared by the consecutive-pd exclusion, the
 demanded-valuation route, and the bounded-type hop ceiling.  The
 source statements, constants, degeneracies, and three consumption
-interfaces are pinned; the row is minted as L591 (tier 0) and
-awaits an independent source-fidelity audit.
+interfaces are pinned; the row is minted as L591 (tier 0); an
+independent fidelity audit is described without a retained record.
 
-[[research/g1_tower/shared_break_ledger_l428/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion/]]: Realized as claim L595 (candidate proof, conditional on the L591
-import row): the bounded-bank consecutive-pd-pair exclusion — the
-archimedean three-log bound collides with the exponentially small
-telescope error on every low-low pd pair past an explicit depth
-δ*(M), giving under H1 the pair-max bank law
-max(log2 m_n, log2 m_{n+1}) ≥ φ(Q_n) → ∞ along pd anchors. Sibling
-of dlog_linear_forms_trichotomy (same import gate, archimedean leg,
-no gap hypothesis). Statement and evidence live on L595.
+[[research/g1_tower/shared_break_ledger_l428/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion/]]: Realized as claim L595 (proved, tier 0, conditional on the L591
+import row on its u ≠ 1 face): the bounded-bank consecutive-pd-pair
+exclusion — the archimedean three-log bound collides with the
+exponentially small telescope error on every low-low pd pair past an
+explicit depth δ*(M), giving under H1, qualitatively,
+max(log2 m_n, log2 m_{n+1}) → ∞ along pd anchors (no explicit rate).
+Sibling of dlog_linear_forms_trichotomy (same import gate,
+archimedean leg, no gap hypothesis). Statement and evidence live on
+L595.
 
 [[research/g1_tower/shared_break_ledger_l428/routes/rosetta_reset_is_pd/_index|rosetta_reset_is_pd/]]: Open route (lead): the reset/pd dictionary on L577's anchor
 stream. At positive clearance, L577(C)'s RESET branch attains

@@ -2,19 +2,19 @@
 name: research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass
 desc: |
   Report of facts from the Evertse 1984 primary source: Theorem 1 /
-  Corollary 1 / Theorem 2 transcribed verbatim with byte provenance,
-  the claim's import audited seam by seam — all five seams licensed
-  as printed, the finiteness ineffective, no count bound in the
-  paper. The printed successors (E–G 1988, ESS 2002, Amoroso–Viada)
-  supply coefficient-uniform counts upgrading the bounded-endpoint
-  exclusion to an explicit census bound; two prose repairs owed on
-  the card's side.
+  Corollary 1 / Theorem 2 transcribed from the page images, the
+  claim's import audited seam by seam — all five seams licensed as
+  printed, the finiteness ineffective, no count bound in the paper.
+  The printed successors (E–G 1988, ESS 2002, Amoroso–Viada) supply
+  coefficient-uniform counts upgrading the bounded-endpoint exclusion
+  to an explicit census bound; the seam-4 prose repair on L580's proof
+  is made.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T00:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:31:39Z
 ---
 
 # research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass
@@ -25,10 +25,12 @@ updated: 2026-09-05T00:54:50Z
 
 The ESS 2002 primary pass owed here at import time is discharged on
 [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] (the Annals
-primary is now held on the library shelf and transcribed with page
+primary is held on the library shelf and transcribed with page
 provenance; the carrier reconciles exactly; the GSTE coefficient-class
 and EST rank lower bounds are recorded there with their distinct
-attributions, and Rémond's sharper published constant is named). The
+attributions, and Rémond's published bound is named; as printed on page
+2 of Evertse 2004 it is not sharper than the ESS count, its exponent
+n^{4n^2}(r+1)·log 2 exceeding (6n)^{3n}(r+1) at every n ≥ 3). The
 GSTE coefficient-class remark is the §5 example of
 Evertse–Győry–Stewart–Tijdeman (1988), carded at
 [[../library/evertse_gyory_stewart_tijdeman_1988_s_unit_equations/section_5|§5]]
@@ -63,18 +65,20 @@ citation: the imported theorem is consumed exactly as printed.**
 
 ## The imported statements, verbatim (1984, pp. 226–228)
 
-Definitions (p. 226): "Let S be a finite set of primes on K, enclosing
-S_∞. An S-unit is by definition an element α of K with ‖α‖_v = 1 if
-v ∉ S and an S-integer an element α of K with ‖α‖_v ≤ 1 if v ∉ S. […] A
+Definitions (pp. 226–227): "Let S be a finite set of primes on K, enclosing
+S_∞. An S-unit is by definition and [sic] element α of K with ‖α‖_v = 1 if
+v ∈ S [sic] and an S-integer an element α of K with ‖α‖_v ≤ 1 if v ∈ S
+[sic]. […] A
 projective point X ∈ P^n(K) is called (c, d, S)-admissible if its
 homogeneous coordinates x_0, …, x_n can be chosen such that (i) all x_k
 are S-integers and (ii) ∏_{v∈S} ∏_{k=0}^n ‖x_k‖_v ≤ c·H(X)^d. Clearly,
 the homogeneous coordinates of (1, 0, S)-admissible projective points
 can be chosen to be all S-units." (The printed definition line carries a
 letterpress slip — "v ∈ S" twice where the operative convention is
-v ∉ S — forced by the paper's own internal consistency: the "Clearly"
-sentence, the introduction's lineage sentence, and every later use run
-the standard convention. Recorded so no future verifier is spooked.)
+v ∉ S — forced by the paper's own internal consistency: condition (6),
+the "Clearly" sentence on page 227, the introduction's lineage sentence,
+and every later use run the standard convention. Recorded so no future
+verifier is spooked.)
 
 THEOREM 1: "Let c, d be constants with c > 0, 0 ≤ d < 1, let S be a
 finite set of primes on K enclosing S_∞ and let n be a positive integer.
@@ -87,14 +91,16 @@ COROLLARY 1 (K = Q): finitely many integer tuples with (9) vanishing
 sum, (10) no vanishing proper subsum, (11) gcd 1, (12)
 ∏_k (|x_k| ∏_{p∈S_0} |x_k|_p) ≤ c·‖x‖^d.
 
-THEOREM 2 (the engine; Roth-strength, every ε > 0, ineffective C):
+THEOREM 2 (p. 228, the engine; Roth-strength, every ε > 0, a constant
+C asserted to exist, depending only on ε, S, K, n):
 `(∏_{k}∏_{v∈S} ‖x_k‖_v)·∏_{v∈T} ‖x_0 + … + x_n‖_v ≥
-C·(∏_{v∈T} max_k ‖x_k‖_v)·‖x‖^{−ε}` for S-integer tuples with no
-vanishing subsum. Method chain declared p. 225: Schlickewei's p-adic
-Thue–Siegel–Roth–Schmidt (Theorem 4 = the p-adic Subspace Theorem) —
-the finiteness is INEFFECTIVE, and the paper contains **no bound on the
-number of solutions anywhere** (no quantitative content beyond bare
-finiteness).
+C·(∏_{v∈T} max_k ‖x_k‖_v)·‖x‖^{−ε}` (14) for every non-empty T ⊆ S and
+every x ∈ O_K^{n+1} with no vanishing non-empty subsum (13). Method
+chain declared p. 225: Schlickewei's p-adic Thue–Siegel–Roth–Schmidt
+(Theorem 4, p. 231, the p-adic Subspace Theorem) — the finiteness is
+INEFFECTIVE by that method (the paper prints no effectivity remark), and
+the paper contains **no bound on the number of solutions anywhere** (no
+quantitative content beyond bare finiteness).
 
 ## The seam audit (all five licensed as printed)
 
@@ -116,10 +122,12 @@ finiteness).
    bypasses also licensed: Corollary 1 on gcd-1 tuples (the −1
    coordinate gives gcd 1 and (12) holds with LHS = 1); ratio recovery
    from projective invariants alone.
-4. **Effectivity.** Confirmed ineffective as the card states. One prose
-   repair owed on the card's side: the proof file's clause "only on
-   their number" over-credits this paper — solution-COUNT bounds exist
-   only in the successors (below), not in 1984.
+4. **Effectivity.** Confirmed ineffective as the card states. The
+   card-side prose repair is made: the proof file's former clause "only
+   on their number" over-credited this paper, and L580's proof reads
+   that the 1984 paper bounds neither the solutions nor their number —
+   solution-COUNT bounds exist only in the successors (below), not in
+   1984.
 5. **Place-set variation.** Theorem 1 takes arbitrary finite S over any
    number field; per-pair applications, the S_M = {∞} ∪ {p ≤ M} single
    application, and the admissibility route are all covered.
@@ -153,9 +161,10 @@ finiteness).
   is EGST's §5 example, carded at
   [[../library/evertse_gyory_stewart_tijdeman_1988_s_unit_equations/section_5|§5]],
   built on EST's Theorem 3) blocks only coefficient-CLASS
-  uniformity claims, not this fixed-Γ use. Import requirement: one row
-  carrying E–G 1988 (held above) + ESS 2002 (own primary pass owed);
-  size bounds for the same hops live on
+  uniformity claims, not this fixed-Γ use. The import row is
+  [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]],
+  carrying E–G 1988 and ESS 2002 (both held above; the ESS primary pass
+  is discharged there); size bounds for the same hops live on
   [[research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
   hop-ceiling route]] — counts and sizes compose, neither implies the
   other.
@@ -164,9 +173,10 @@ finiteness).
 
 The paper's recurrence results (Theorem 3, Corollaries 3–4, Lemma 2)
 do not apply to the anchor recursion (hop-varying exponents; Lemma 2's
-closeness hypothesis `0 < |r − s| ≤ β|r|^γ`, γ < 1/4, is never
-satisfiable on same-odd-part anchor pairs, whose indices differ by
-≥ (r+1)/2). No zero-multiplicity counts in the paper.
+closeness hypothesis `0 < |r − s| ≤ β|r|^γ` (32), with
+0 ≤ γ < 1/(m + n + 2) for polynomials of degrees m, n (31), so γ < 1/4,
+is never satisfiable on same-odd-part anchor pairs, whose indices
+differ by ≥ (r+1)/2). No zero-multiplicity counts in the paper.
 
 ## Lens
 

@@ -44,6 +44,10 @@ macro-series transcendence), the deposit-flow stratum frame is walled
 as framed with its brick, and gap 5's surviving levers are (b) RATE and
 (d) SIGN-RIG.**
 
+On 2026-10-07 two statements were corrected: the L647 tier gloss under
+Records reads the ledger's tier 0 (it read tier 1), and the
+paperfolding code's letter-1 density reads `1/2` (it read `2/3`).
+
 ## The object
 
 Fix the anchor-block frame (L577's coordinates; blocks `(d_j, g_j)`,
@@ -104,8 +108,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]](a),
    riding L379's f-bracket and
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]
-   (L379 and L325 tier 1, read live; as of 2026-09-17 L325 read tier 1 and as
-   of 2026-09-18T09:03:29Z tier 0) and L577(C)(D) (tier 1 read live): on
+   (L379 and L325 tier 1, read live) and L577(C)(D) (tier 1 read live): on
    every divergent orbit the forced package holds — finite bank
    `P_inf < infinity`, NT, convergent ledger — and the exact anchor
    factorization `x_{r_j} + 1 = (n+1) 2^{rho_j} P_j`, `P_j` increasing to
@@ -175,7 +178,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    repair channel is the H2-to-all-indices question, not tighter budget
    inequalities (prose judgment).
 
-   Consequence, the **equivalence, now in the anchor coordinate and free of
+   Consequence, the **equivalence, in the anchor coordinate and free of
    lemma (iii)**: for any word, `Phi_j <= B` infinitely often forces one
    positive integer to realize the whole word (A1 plus the nesting of the
    prefix cylinders makes `n_min(j)` a nondecreasing integer ladder bounded
@@ -240,7 +243,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    (b) **Mantissa RATE, in a normalization-safe display.** Its endpoint
    depth factor `2^{d_0 - d_N}` cannot separate the criteria (the anchor
    and mantissa word laws are both equivalent to the kill and hence to
-   each other); what survives is the rate question, now pinned without
+   each other); what survives is the rate question, pinned without
    endpoint-depth ambiguity. For depths `(delta_0, ..., delta_L)`,
    complete-block anchor clock `N_L`, anchor carry `c_L`, and endpoint
    depth `delta_L`, let `s_L` be the least positive member of the
@@ -297,8 +300,8 @@ corner a fortiori (L577(C)/the freeze's transfer).
    Theorem 4.4 via 4.1(i)); the same Remark applies with the same
    `(p, w, r, s)` and the same conditional `mu` bound, and the word is
    an aperiodic bounded dodger in the same separator family. Thue-Morse
-   and paperfolding have genuinely different structure (letter-1 density
-   `1/2` vs `2/3`; overlap-free vs Toeplitz), so the instrument is not
+   and paperfolding have genuinely different structure (both have
+   letter-1 density `1/2`; overlap-free vs Toeplitz), so the instrument is not
    tuned to one combinatorial type: any binary code with a two-term
    Mahler equation of the paper's form (3.1) and the mod-2 Hankel route
    qualifies — `s_2 mod 2`, the `F/G_{alpha,beta}` families
@@ -417,7 +420,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    (`evidence/e1_top_window_same_event/`, five-way equivalence on
    13,632 prefixes, strict tied event on none, rigidity calibration).
    The first posable subface is `d_j <= V` for every `j`, plus the
-   corner hypotheses; its exact arithmetic target is now pinned. With
+   corner hypotheses; its exact arithmetic target is pinned. With
    `n_min^+(j)` the augmented minimum from (U+) and
    `Z_j = G_j 2^{-rho_j}`, (U+) reads
    `2^{d_{j+1}} Z_j = n_min^+(j) + Gamma_j + 2^{-rho_j}`, and on the
@@ -726,7 +729,7 @@ Mint, hold, and intake decisions on this page's audited material
   [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]
   (minted at tier 0 as a candidate proof carrying its own machine gate and
   its verify debt, with the identity audit on this page as its cited audit;
-  tier 1 read live). Candidate B — H2's exact purchase (under the anchor
+  tier 0 read live). Candidate B — H2's exact purchase (under the anchor
   bound every H2_V index is an exact hop) together with the finite-alphabet
   truth of lemma (iii) — is HELD from minting: two heterogeneous
   components without a single crisp statement; re-weigh after the
@@ -755,9 +758,8 @@ Mint, hold, and intake decisions on this page's audited material
   CF-ladder family does not contain the enemy conductors `3^{D_j}`
   (kernel face) or the near-critical S-unit gaps
   `Delta_j = 3^{D_j} - 2^{N_j}` (at calibrated distance `rho_j`).
-  L557(c) (proved, tier 0 read live; as of 2026-09-18T00:26:09Z it read
-  tier 1) establishes only the exact conductor disjointness: among
-  positive powers of three the sole S-unit conductor is `3`, so the
+  L557(c) (proved, tier 0 read live) establishes only the exact
+  conductor disjointness: among positive powers of three the sole S-unit conductor is `3`, so the
   `3^q` faces with `q >= 2` are outside the S-unit family; it
   explicitly supplies no transport theorem, and it forbids an
   identification of the printed conductor families, not every
@@ -875,7 +877,7 @@ Mint, hold, and intake decisions on this page's audited material
 `(xi_N - Gamma(N))/A(N) = n_min(N)` is the same identity family at the
 2-power face: both factorizations exhibit the least coset representative
 as the cylinder minimum plus a bounded carry term — the anchor
-coincidence now has an exact exhibit on BOTH conductor faces. Compose,
+coincidence has an exact exhibit on BOTH conductor faces. Compose,
 never duplicate: a repulsion statement proved for either face's residue
 transfers its content through (MASTER), and the (RES)-family object of
 the retired door program is this object with the CT hypothesis swapped

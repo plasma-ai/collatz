@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T18:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:56Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tif_demand_law_reduction
@@ -57,8 +57,9 @@ word `w = 1^4 0 1^5 0 1^6 0 ⋯` — which satisfies `DIV*` and `H1` — the rev
 inequality is forced against **every** valid envelope at **every** `K ≥ 1`:
 
 - `K ≥ 193`: the word's zero spacings `6,7,8,…` give a two-zero factor family
-  of size `≥ K²/72` (2,576 at `K = 193`; measured true counts are ~18×
-  larger: `p_w(261) ≥ 17152`), and with `q ≤ √(2n)` zeros among the first
+  of size `≥ K²/72` (the certified rectangle has 2,576 members at `K = 193`,
+  against `K²/72 ≈ 517`; measured true counts are ~18× the bound:
+  `p_w(261) ≥ 17152`), and with `q ≤ √(2n)` zeros among the first
   `n = p_w(K)` letters, `log_2P_n > n/2 − 2√(2n) ≥ K²/144 − K/3 > K`, the
   margin being exactly `K(K−192)/144` — the chain fails at `K = 192` and
   holds at every `K ≥ 193`, the certified line; the sharper zero-count

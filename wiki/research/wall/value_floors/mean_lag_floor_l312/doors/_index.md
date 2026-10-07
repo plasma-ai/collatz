@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:19:05Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/wall/value_floors/mean_lag_floor_l312/doors
@@ -24,8 +24,8 @@ caps lower the floor) rides on one committed compare. General
 caps open. Dormant.
 
 [[research/wall/value_floors/mean_lag_floor_l312/doors/integral_upper_wall/_index|integral_upper_wall/]]: What a kill through the surviving reader still needs: a
-committed wall bounding R_J (equivalently the inter-chain lag
-mean) ABOVE on integral orbits, forcing limsup mean-lag < tau
+committed wall bounding R_J (or the inter-chain lag mean)
+ABOVE on integral orbits, e.g. forcing limsup mean-lag < tau
 against the floor. A segment-pricing question -- can an
 integral divergent cap-2 orbit sustain mean lag >= tau? --
 living on the corridor terrain, not a reader-shape question.

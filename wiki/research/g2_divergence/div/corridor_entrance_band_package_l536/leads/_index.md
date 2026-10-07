@@ -10,7 +10,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-18T01:08:28Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g2_divergence/div/corridor_entrance_band_package_l536/leads
@@ -20,7 +20,7 @@ updated: 2026-09-18T01:08:28Z
 [[research/g2_divergence/div/corridor_entrance_band_package_l536/leads/bracket_engine_weld/_index|bracket_engine_weld/]]: Open lead: L536's two named promotion obligations -- recompute the
 n=1200 exact-rational Collatz-Wielandt brackets from an
 independently specified cocycle, and prove the asserted
-"complexity = n+1" factor enumeration -- match machinery standing
+"complexity == n+1" factor enumeration -- match machinery standing
 in-tree at tier 0: the L494/L495 certified exact-rational bracket
 engine and L348(c)'s integer Sturmian proof p_W(m) <= m+1. One
 weld to check: n+1 must count the Sturmian driving skeleton, not

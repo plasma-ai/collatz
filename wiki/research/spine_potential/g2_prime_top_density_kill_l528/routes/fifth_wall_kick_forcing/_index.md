@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T06:45:00Z
-updated: 2026-10-07T20:02:46Z
+updated: 2026-10-07T20:55:18Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/fifth_wall_kick_forcing
@@ -32,7 +32,7 @@ integers/fractions only; every leg exits 0 from this directory.
 ***
 
 One idea in two halves: a pricing wall that collapses the E-steady
-instrument space, and the single corridor presently sighted in what it
+instrument space, and the single corridor the survey sights in what it
 leaves open. Tier-0 lead language throughout; carriers named at live
 ledger tiers.
 
@@ -292,7 +292,7 @@ leave the echo coordinates; the named ground is the switch renewal law
 inlet (i) at switches.
 
 **What landing buys.** The instrument space on the hardest named core
-collapses to ONE presently sighted object; a monovariant with
+collapses to ONE object sighted by the survey; a monovariant with
 per-switch teeth closes the E-steady face, which composes through
 links 1–5 to the L528 kill on this residual.
 
@@ -332,7 +332,7 @@ valuation equivalence exact at every block. W5's foreign-tool list is
 a pricing record — a prose judgment resting on I4 plus the graveyard
 reads, not a theorem that every non-window argument is ruled out — so
 the exclusivity sentence is a survey judgment and reads as re-scoped
-above: the only corridor PRESENTLY SIGHTED. The kick-forcing
+above: the only corridor SIGHTED BY THE SURVEY. The kick-forcing
 monovariant (link 6) remains the missing object.
 
 **Battery.** The route's own twin/ghost battery stands under the

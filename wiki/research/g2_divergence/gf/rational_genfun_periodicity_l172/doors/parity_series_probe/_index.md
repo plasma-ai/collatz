@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T15:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:18Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/parity_series_probe
@@ -28,7 +28,8 @@ of the parity series directly.
 **The object (Probe D, the parity-series divergence probe).**
 Attach to each n the series pi_n(z) = sum_k (a_k mod 2) z^k over
 the orbit's parity word. Its coefficients are {0, 1}, so its
-radius is exactly 1 by construction, and Szego's dichotomy for
+radius is exactly 1 whenever infinitely many a_k are odd (otherwise
+pi_n is a polynomial, hence rational), and Szego's dichotomy for
 {0,1}-series (rational or natural boundary on the unit circle)
 applies on the nose. Composed with this claim's growth-free
 steps, the chain is unconditional and case-split-free: no

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T06:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:26Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/factor_aware_two_clause_repose
@@ -87,8 +87,8 @@ conductor and order factor, re-verified by a dependency-free stdlib
 checker (`evidence/probe_tower.py`, `evidence/tower_certificates.json`,
 `evidence/verify_certificates.py`; fast leg:
 `python3 evidence/verify_certificates.py evidence/tower_certificates.json`).
-No known infinite falsification family: on every family computed so
-far the failure set is finite and windowed — the shape FA-II prices.
+No known infinite falsification family: on every family computed
+the failure set is finite and windowed — the shape FA-II prices.
 What no lattice strengthening can add: the universal relation-desert
 form of the tail is false at exact classes
 ([[research/g2_divergence/coset_minimum_reduction_l568/leads/relation_desert_reformulation/_index|relation_desert_reformulation]]),

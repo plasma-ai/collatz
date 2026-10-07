@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T21:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:05:57Z
 ---
 
 # research/wall/foundations/solenoid_grade_blindness_l211/doors/nonabelian_compactifications
@@ -24,7 +24,8 @@ updated: 2026-09-05T00:54:50Z
 M/Delta(Z[1/6]) -- the abelian-algebraic compactifications carrying both x -> 3x
 and x -> x/2. The argument is categorical there: the additive term c rho_k/2^E
 is a diagonal lattice element, and any abelian recipient of both expansions
-makes the receiving subgroup a Z[1/6]-module that swallows it. A NON-ABELIAN
+makes the receiving subgroup a Z[1/6]-module that swallows it (L66(4)'s
+general-recipient remark, which this claim consumes as context). A NON-ABELIAN
 home -- a noncommutative dynamical system or operator-algebraic object carrying
 both expansions in which the sign term survives as genuine cohomology rather
 than a coboundary -- is not excluded by this claim. This is the same boundary L66

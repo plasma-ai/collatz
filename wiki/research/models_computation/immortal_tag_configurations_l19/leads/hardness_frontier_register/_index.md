@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-05T20:35:00Z
-updated: 2026-10-07T12:29:11Z
+updated: 2026-10-07T20:30:39Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register
@@ -118,9 +118,11 @@ their shells; nothing here kills a word or asserts a tier.
   bottom spectrum appears unpublished — adjacent to Tao 2011's
   Littlewood–Offord reduction, same channel, two ends; the datum
   belongs on L371's page when that page is next touched.
-  Kurtz–Simon's exact branch-form hypotheses are held at secondary
-  grade — pin against the primary source before any corpus row
-  consumes them. The Applegate–Lagarias constant (~6.14) is
+  Kurtz–Simon's exact branch-form hypotheses are pinned to Definition
+  1.2 of the held author's copy
+  ([[../library/kurtz_simon_2007_generalized_collatz_undecidability/_index|Kurtz–Simon
+  (2007)]], claims checked), not to the LNCS print — pin against the
+  print before any corpus row consumes them. The Applegate–Lagarias constant (~6.14) is
   memory-grade — page-pin before consumption; the excursion
   exponent 2 is pinned above (Theorem 2.3, p. 238; Conjecture 3,
   p. 232, on the card).

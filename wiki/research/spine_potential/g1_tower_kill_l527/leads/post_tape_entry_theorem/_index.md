@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: reviewed
 created: 2026-07-30T19:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:34:57Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem
@@ -275,7 +275,7 @@ carries the closure this yields.
   [[research/spine_potential/g1_tower_kill_l527/routes/tape_path_map/_index|tape_path_map]]
   terminal address and the
   [[research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/_index|whole_history_weld_escape]]
-  lead: the escape route's entry is now theorem-fed at every threshold.
+  lead: the escape route's entry is theorem-fed at every threshold.
 - Consumes: L577 (A)/(B)/(F) + next-pd identity, L578 (a)/(b), L600
   dictionary + THEOREM 1, kernel `d3_isGreatest`. All cited, none
   re-proved beyond the fresh elementary ceiling derivation noted at (W1).

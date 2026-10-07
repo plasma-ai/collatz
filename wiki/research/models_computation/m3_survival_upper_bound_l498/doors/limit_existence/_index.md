@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T16:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:58Z
 ---
 
 # research/models_computation/m3_survival_upper_bound_l498/doors/limit_existence
@@ -38,15 +38,22 @@ because the driving word is not shift-invariant: the window
 occurring at level j depends on j.
 
 **The natural route.** The rotation by log_3 2 is uniquely ergodic;
-the cocycle is a fixed pair of nonnegative matrices read off a
-two-cell partition. Kingman/Furstenberg-Kesten machinery yields an
-almost-everywhere Lyapunov exponent, and unique ergodicity plus a
-continuity or uniformity argument would upgrade it to convergence
-along the one orbit that matters here. The known failure point:
-the standard uniform-convergence theorems for subadditive cocycles
-over uniquely ergodic systems require continuity of the cocycle at
-the partition boundary, which fails for discontinuous
-(cell-indicator) cocycles in general; Sturmian-specific arguments
+the cocycle is a fixed pair of nonnegative bidiagonal matrices on the
+unbounded excess coordinate, read off a two-cell partition. Matrix
+norms carry no information here: over a block w of length L, a column
+at excess e >= |w| (the ones-count of w) sums to exactly 2^L
+([[theory/models_computation/L497_m3_survival_growth_floor/_index|L497]]
+(ii)) and no column exceeds 2^L, so the l^1 norm exponent is log 2.
+The quantity to feed Kingman's subadditive machinery is the mass
+started from excess 0 (the column sum colsum_0), which is
+supermultiplicative over concatenated blocks because colsum_e is
+monotone in e (L497 (ii)); that yields an almost-everywhere exponent,
+and unique ergodicity plus a continuity or uniformity argument would
+upgrade it to convergence along the one orbit that matters here. The
+known failure point: the standard uniform-convergence theorems for
+subadditive cocycles over uniquely ergodic systems require continuity
+of the cocycle at the partition boundary, which fails for
+discontinuous (cell-indicator) cocycles in general; Sturmian-specific arguments
 (bounded discrepancy, three-distance) are the plausible patch. No
 part of this is filed; anyone opening this door should also say
 what the limit is being compared to (the periodic approximants of

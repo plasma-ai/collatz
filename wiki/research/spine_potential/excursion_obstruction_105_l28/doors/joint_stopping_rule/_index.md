@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T13:00:00Z
-updated: 2026-10-07T20:03:15Z
+updated: 2026-10-07T21:00:58Z
 ---
 
 # research/spine_potential/excursion_obstruction_105_l28/doors/joint_stopping_rule
@@ -19,7 +19,7 @@ updated: 2026-10-07T20:03:15Z
 ***
 
 **The approach.** L28 kills every certificate whose windows stop at
-returns to t = 1; the straddle computation on its
+the first return to t = 1; the straddle computation on its
 [[theory/spine_potential/L28_excursion_obstruction_105/_proof|proof page]] shows
 why the kill stops there: from 105 the five-block window has
 valuations (2, 1, 1, 1, 3) and lands at 101 < 105 -- one block past
@@ -39,8 +39,8 @@ so a straddling stopping rule must either work per-point or find
 deeper classes on which the give-back block is determined -- the
 bookkeeping lives in the (v, t)-transition structure of
 [[theory/spine_potential/L37_vt_transition_structure/_index|L37]]. Second,
-any rule that degenerates back to "stop at t = 1 returns" on 105 mod
-128 dies by L28 itself; a viable rule must genuinely straddle there.
+any rule that degenerates back to "stop at the first t = 1 return" on
+105 mod 128 dies by L28 itself; a viable rule must genuinely straddle there.
 
 **Machine leg.** L28's `evidence/main.py` (straddle legs) verifies
 the five-block give-back at 105 and the per-point variability of the

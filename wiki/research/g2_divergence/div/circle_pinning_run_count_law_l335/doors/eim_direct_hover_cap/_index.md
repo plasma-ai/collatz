@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T20:03:14Z
+updated: 2026-10-07T21:00:05Z
 ---
 
 # research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/eim_direct_hover_cap
@@ -21,7 +21,11 @@ updated: 2026-10-07T20:03:14Z
 ***
 
 **Status: dormant** (assessed no-lever; fully retriable the moment
-a coupling instrument appears).
+a coupling instrument appears). The hover target it was aimed at is
+closed by the dwell-cap theorem
+[[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]] (proved,
+tier 0), so a reopened door serves only as a sharpening and
+independent-route probe.
 
 **The idea.** An effective irrationality measure (EIM) for log2 3
 is available as a proved instrument
@@ -49,8 +53,8 @@ not a walling theorem; nothing proves the coupling impossible.
 lemma. Sufficient shapes: "arc lengths bounded below at EIM strength force the
 mod-2^E representatives of word classes to miss their arcs at positive rate," or
 any residue-equidistribution-vs-arc statement at depth E ~ (3/2)L (the E_min
-growth rate of the word classes). Any polylog-rate miss theorem then closes
-hover through criterion (f). The EIM instrument itself remains proved and
+growth rate of the word classes). Any polylog-rate miss theorem then gives an
+independent second route to the hover kill through criterion (f). The EIM instrument itself remains proved and
 consumable the moment such a coupling appears; the sibling door
 [[research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/realizability_miss_rate/_index|realizability_miss_rate]]
 states the miss-rate target this coupling would feed.

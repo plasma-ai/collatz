@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-08-05T20:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:58Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_realization
@@ -243,7 +243,9 @@ produces independent value graduates to its own claim.
   ([[../library/salehi_golsefidy_varju_2012_expansion_perfect_groups/theorem_1|Theorem 1's
   source conditions]]; partial extraction, consumer correspondence unassessed)
   dies because `Aff(Z[1/6])`
-  is solvable, not perfect — no expansion machinery attaches, and the
+  is solvable, so the connected component of the Zariski closure of
+  any infinite subgroup is solvable and nontrivial, hence not perfect
+  — no expansion machinery attaches, and the
   surviving question is where a weighted operator beats its group
   quotient; thin-orbit imports are renames; Tauberian imports are
   mis-aimed at this quantifier. (The return-times, ×2×3-wall,

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T13:12:38Z
-updated: 2026-10-07T19:58:34Z
+updated: 2026-10-07T20:44:47Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport
@@ -38,8 +38,9 @@ That independent verification returned **refuted-as-stated** on the
 arbitrary-width candidate proof: it silently retains the three-move
 identities q − B = r + 3 and V ≤ E_r + 2, and exact wider letter-valid
 clusters satisfying every stated hypothesis violate both — at j = 8,
-r = 315, a four-seam cluster with A − V = 484 and Cond+ lands in case
-(10) with 3^{q−B} = 3^{56} > 3^{55} = 3^{r+3}, breaking the delta ≤ 3
+r = 315, a four-seam cluster (c' = 143, V = 499, B = 346) with
+A − V = 1038 and Cond+ lands in case (10) with
+3^{q−B} = 3^{319} > 3^{318} = 3^{r+3}, breaking the delta ≤ 3
 step; at j = 8, r = 317, a nine-seam cluster with budget 401 < 5·665/4
 and Cond+ has first H term 3^{326} > 3^{q'+Q+10} (3^{10} = 59049 >
 15601 = q^+), breaking the width-independent H envelope. The exhibited
@@ -56,10 +57,14 @@ The non-author audit has run (see
 refuted-as-stated on the spliced wider-witness row, the residual
 arbitrary-width transport prose, and the ungraded mixed_rung
 delegation, with the width-three k = 2 computation surviving whole);
-before any tier motion the three recorded repairs remain to be made —
-restore one internally consistent four-seam witness row, restrict every transport claim to k = 2 retaining only
-arbitrary-width coalescence, and inline or independently verify the
-mixed_rung carrier.
+before any tier motion the recorded repairs remain to be completed. On
+2026-10-07 the four-seam witness row above was corrected: it had carried
+the j = 7, r = 52 values A − V = 484 and q − B = 56 at the j = 8, r = 315
+coordinates, and now carries the verification record's direct full-carry
+evaluation there. This page's transport claims are restricted to k = 2, but the
+docstring of `evidence/new_adjacent_cluster.py` still states width-general
+transport, and the mixed_rung carrier is still to be inlined or
+independently verified.
 
 ## The observation
 

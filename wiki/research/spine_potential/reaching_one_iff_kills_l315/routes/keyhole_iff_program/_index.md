@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-06T00:16:05Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:04:28Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program
@@ -30,8 +30,8 @@ pose asserts no conjunct's truth, licenses no kill, and moves no tier; its
 deliverable is the equivalence held at kernel strength, with the conjuncts
 left open by design. Every consumed object is cited at its recorded rung.
 This page is a statement, not a plan of attack: nothing launches from it.
-Its claim of record — the equivalence as one ledger row, open at tier 0,
-the bridge to L315 filed as an open obligation — is
+Its claim of record — the equivalence as one ledger row, open with no
+tier, the bridge to L315 filed as an open obligation — is
 [[theory/spine_potential/L714_keyhole_form_conjecture/_index|L714]].
 
 ## Conventions
@@ -173,9 +173,11 @@ direction's proof obligations contain: a measure or density clause about
 orbits; a windowed coset-minimum lower bound; an L568 inventory hypothesis;
 an effective irrationality input; or an odd-conductor coset read of orbit
 data (refuted as a class function — the five-conductor witnesses on
-`keyhole_shell_rendering`). L568's recorded "orbit-selection functional
-(`Read <=> S = 0`)"
-([[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]) is a distinct
+`keyhole_shell_rendering`). The orbit-selection functional recorded beneath
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
+(`Read <=> S = 0`, on the tier-0
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/orbit_selection_functional/_index|orbit_selection_functional]]
+lead) is a distinct
 object — a completion-reading score — and is not consumed: the integrality
 predicate here is `NatKR`/`EZ`. The CV1-gated discharge of (LC)/(S) on the
 transport spine

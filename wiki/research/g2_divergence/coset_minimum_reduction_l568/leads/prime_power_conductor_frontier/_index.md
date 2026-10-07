@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T04:05:00Z
-updated: 2026-10-07T06:27:32Z
+updated: 2026-10-07T20:38:48Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier
@@ -43,11 +43,11 @@ the first entry since corrected the other way).**
   found (the L528 korobov_repetend_reformulation route's rider). Its
   Theorems 1 and 2 (pages 226–227) are upper bounds on the number of m
   in an interval with a g^m in an interval modulo p^α, built on
-  Korobov's bounds — located on the card, not read for this ladder,
-  and whether they touch the repulsion question below was not
-  examined. The other Shparlinski prime-power items are the 1996 J.
-  Number Theory paper (m = 2^k, complete sums only) and material in the
-  1999 book.
+  Korobov's bounds; the card records that the print states no lower
+  bound on these counts and nothing about the least exponent landing in
+  a window, so they do not touch the repulsion question below. The
+  other Shparlinski prime-power items are the 1996 J. Number Theory
+  paper (m = 2^k, complete sums only) and material in the 1999 book.
 - The 1999 Konyagin–Shparlinski book (Character Sums with Exponential
   Functions and their Applications) carries NO pointwise short-window
   statement at fixed prime-power conductors: its inventory is prime
@@ -65,7 +65,7 @@ the first entry since corrected the other way).**
 
 **The one repulsion species at theorem level.** P-adic linear forms in
 two logarithms at anchored windows: Bugeaud–Laurent (1996), Cor. 1,
-instantiated at (p; α1, α2) = (3; 2, m), gives
+instantiated at (p; α1, α2) = (3; 2, m) with 3 ∤ m, gives
 ν_3(m·2^s ∓ 1) ≤ 49.44·B²·log 3·max{log m, log 3} with
 B = max{log(s/h′(m)) + 0.5, 10.99}, the degenerate m = 2^j line handled
 by lifting-the-exponent; Chim (J. Number Theory 266 (2025), 295–349;
@@ -77,10 +77,13 @@ the copy is held on the card (the publisher's open-access PDF, claims
 checked there for Theorem 2.1, pages 298–299), and the consumers
 disagree on the cap's shape — C(p) log max(A, K) on L219's
 chim_wild_prime_cap lead against C(p) log A log K on
-mixed_exponent_prime_frontier — neither
-checked against the print, whose main statement is Theorem 2.1 (page
-298); the log B claim is what the abstract (page 295) and the
-introduction (page 297) state.) Read on this ladder: uniform over
+mixed_exponent_prime_frontier; the card reads both against the print:
+in Theorem 2.1 the exponents enter only through the single logarithm
+log b′ inside H, the lead's shape, and its one product of two
+logarithms is in the heights of α1 and α2, not the route's
+log A log K. The log B claim is what the abstract (page 295) and the
+introduction (page 297) state, in the abstract's B, of the exponents'
+size.) Read on this ladder: uniform over
 adversarially cut families of anchored windows, it forces least
 representatives of the stage-end cylinder family — the f = 1 stratum of
 L557's factored normal form (L557 tier 0 per the ledger; as of
@@ -91,8 +94,12 @@ composition up the ladder pays one fresh two-term S-unit per rung
 (two-log prices per rung, never n-log per reset). The 2-power-conductor
 mirror of the same species is
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/gap_cost_dlog_law/_index|gap_cost_dlog_law]]'s
-object; the two-log floor supplies the theorem-level rate its fence asks
-for (log2 m ≥ g/(C·log d) − O(1) at p = 2).
+object; the two-log floor gives it a theorem-level rate at p = 2,
+log2 m ≥ g/(C·(log d)²) − O(1) from Bugeaud–Laurent's Theorem 3 and
+log d in place of (log d)² on Chim's sharpening, though that lead's
+executed fit records that the bound does not deliver the offset-uniform
+polylog law its fence asks for, since log m scales with the run's
+offset.
 
 **The boundary of the species (what it cannot see).** Baker-type
 statements repel exponentially small forms only: an order-one gap at

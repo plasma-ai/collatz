@@ -6,13 +6,13 @@ desc: |
   form in published coordinates is a slice of the open half of the
   Periodicity Conjecture, and no published statement reads the binary
   digits of the conjugacy against word structure. Frontier map with
-  hashed primaries, the exact dictionary, and the nearest-miss record.
+  fetched primaries, the exact dictionary, and the nearest-miss record.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T04:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:29:54Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary
@@ -87,7 +87,7 @@ full digit complexity (examples and an open question, no theorem;
 bounded-run word class, disjoint from the growing-run quarry). (2) Every published word→no-integer-seed exclusion
 factors through a finite closed form (cycle equations); DIV\* words
 never close — TIF\* is the first demand for an infinite-word exclusion,
-and its novelty seam survives this pass CLEAN. (3) The word side has
+and its novelty seam survives the search recorded here CLEAN. (3) The word side has
 cheap tape rigidity — inside Bernstein's Theorem 3 it is PROVED that a
 positive integer's word `z` is never tape-finite-or-cofinite; the
 asymmetry is structural (the word is the shift's expanding coordinate,
@@ -131,7 +131,7 @@ q-difference-type equation) is confirmed, not weakened.
 ## What would sharpen it
 
 The tape lead's untranscribed classical citations can be pinned to the
-hashed primaries above at its next revision. Beyond that: any
+primaries above at its next revision. Beyond that: any
 published movement on the open half of the Periodicity Conjecture, or
 any digit-reading statement for solenoidal isometries of Z_2, changes
 this lead's assessment — the standing literature watch names those two

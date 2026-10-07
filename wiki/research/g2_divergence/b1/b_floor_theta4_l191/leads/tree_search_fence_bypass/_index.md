@@ -8,14 +8,14 @@ desc: |-
   enters; its printed depth-30 exponent 0.654717 beats the
   certified 41/64 = 0.640625, and L191's pre-authorized two-line
   Step 4' consumes any re-certified rung with no interface work.
-  Tier-0 printed floats; exact re-derivation to upgrade. Not
-  probed.
+  Printed literature floats, unverified in-tree; exact
+  re-derivation to upgrade. Not probed.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:02:51Z
+updated: 2026-10-07T20:59:58Z
 ---
 
 # research/g2_divergence/b1/b_floor_theta4_l191/leads/tree_search_fence_bypass
@@ -26,8 +26,8 @@ updated: 2026-10-07T20:02:51Z
 
 **Status: open.** Author-recorded navigation, its load-bearing quotes
 read off the live corpus pages and the held source; the literature
-values are tier-0 context -- printed floats, never verification --
-and nothing here asserts standing.
+values are context -- printed floats, never verification, carrying
+no corpus tier -- and nothing here asserts standing.
 
 **Where it points.** The claim's roadmap pins the counting ladder's
 k >= 5 tail at
@@ -62,21 +62,22 @@ a re-certified tree-search rung above 41/64 lifts this claim to a
 fifth B-floor with zero new interface work.
 
 **The gap in the shelf card.**
-[[../library/applegate_lagarias_1995_density_bounds_1/_index|The analytic shelf card's entry for
-this paper records only generic adjacency -- "the same backward-tree
-counting mathematics" with the b1 program as nearest live front, hook
-prospective]]; it does not record that the paper's printed exponent
-strictly beats the corpus's certified frontier through a format the
-rung-five fence never measured. This lead is that missing edge.
+[[../library/applegate_lagarias_1995_density_bounds_1/_index|The analytic shelf card for
+this paper extracts only Theorem 1.2, the signed predecessor bound,
+and links a general-target application lead]]; its reading record
+leaves Theorem 2.1, the tables and the Chernoff section unexamined,
+and it does not record that the paper's printed exponent strictly
+beats the corpus's certified frontier through a format the rung-five
+fence never measured. This lead is that missing edge.
 
-**What it rests on.** The literature side, tier-0 context throughout:
+**What it rests on.** The literature side, context throughout:
 David Applegate and Jeffrey C. Lagarias, "Density bounds for the 3x+1
 problem. I. Tree-search method", Mathematics of Computation 64(209)
 (1995), 411-426 -- Theorem 2.1 for the root-uniform tree-count bound
 (every root a not divisible by 3, one minorizing vector), Table 2.1
 for the depth-30 row (N^-(30) = 2747, g^-(30) = 1.302053, the
-minorizing vector printed in full), Lemma 3.1 and bound (3.9) for the
-Chernoff step, Table 3.1 for the gamma*_k ladder
+minorizing vector's nonzero entries printed in full), Lemma 3.1 and
+bound (3.9) for the Chernoff step, Table 3.1 for the gamma*_k ladder
 ([[../library/applegate_lagarias_1995_density_bounds_1/applegate_lagarias_1995_density_bounds_1.pdf|the
 held source on the analytic shelf]]). Two honesty notes read off the
 same tables against the rung interface: (i) the printed gamma*_k
@@ -93,11 +94,13 @@ discipline is re-derivation work, not a format obstruction.
 
 **Chains toward.** G2' via the certified B-floor ladder: a
 re-certified tree-search rung above 41/64 raises the strongest
-certified B-size floor at exponent grade -- the floor the divergence
-program's density side consumes as ammunition, per
+certified B-size floor at exponent grade. That floor is a
+calibration, not a separator, and no consumer of it toward G2' is
+filed:
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528, the G2'
-kill shell whose body names density facts as what a killer
-consumes]]. Possibility, not standing: no fifth rung exists and no
+kill shell, names one density fact, the O(log N / N) pinch on
+bounded-depth pd times, as ammunition a killer consumes]], not a
+B-floor. Possibility, not standing: no fifth rung exists and no
 composition is filed; the lead asserts only that the fence pinning
 this claim's roadmap does not fence this format.
 

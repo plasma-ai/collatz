@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T09:15:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:30:02Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger
@@ -53,7 +53,7 @@ Author-recorded; the normal form is folklore.
 
 **Status: open.** The machine-register compass for
 the reformulation quarry, author-recorded, its load-bearing citations
-verified against the published record (re-check: the cited papers):
+author-checked against the published record (re-check: the cited papers):
 Conway, "Unpredictable iterations" (1972) / FRACTRAN -- generalized
 Collatz functions simulate arbitrary register machines and the
 generalized halting problem is undecidable (strengthened form

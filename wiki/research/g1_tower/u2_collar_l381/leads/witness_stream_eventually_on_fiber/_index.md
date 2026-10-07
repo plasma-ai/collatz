@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T17:52:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:50:55Z
 ---
 
 # research/g1_tower/u2_collar_l381/leads/witness_stream_eventually_on_fiber
@@ -40,7 +40,7 @@ X_n > 41.2·ℓ_n²,
 ```
 
 with `ℓ_n = δ_n + τ_n` the pair-window length and `X_n` the least anchor
-value in `(p_n, p_{n+1}]`. Hence (the fiber-condition lead, (v) → (iii)):
+value in `(p_n, p_{n+1}]`. Hence (the fiber-condition lead, (iv) → (iii)):
 the pair `(p_n, p_{n+1})` is ON its ratio's exceptional fiber and
 **COROLLARY K5 does not apply to it**, whatever the ratio, whatever the
 height.

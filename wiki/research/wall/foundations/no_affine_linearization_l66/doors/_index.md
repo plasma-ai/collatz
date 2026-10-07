@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:35:15Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/wall/foundations/no_affine_linearization_l66/doors
@@ -19,8 +19,8 @@ updated: 2026-09-07T06:00:46Z
 [[research/wall/foundations/no_affine_linearization_l66/_index|..]]
 
 [[research/wall/foundations/no_affine_linearization_l66/doors/nonabelian_home/_index|nonabelian_home/]]: Dormant door: a non-abelian / operator-algebraic home for both
-expansions with the cocycle retained. The only compactification
-direction L66 does not exclude -- its annihilation argument is
+expansions with the cocycle retained. A compactification direction
+L66 does not exclude -- its annihilation argument is
 abelian-categorical. No leverage is known, only reformulations;
 judged far-fetched, not impossible.
 

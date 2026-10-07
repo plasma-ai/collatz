@@ -1,19 +1,20 @@
 ---
 name: research/g1_tower/shared_break_ledger_l428/routes/pd_pair_three_log_exclusion
 desc: |
-  Realized as claim L595 (candidate proof, conditional on the L591
-  import row): the bounded-bank consecutive-pd-pair exclusion — the
-  archimedean three-log bound collides with the exponentially small
-  telescope error on every low-low pd pair past an explicit depth
-  δ*(M), giving under H1 the pair-max bank law
-  max(log2 m_n, log2 m_{n+1}) ≥ φ(Q_n) → ∞ along pd anchors. Sibling
-  of dlog_linear_forms_trichotomy (same import gate, archimedean leg,
-  no gap hypothesis). Statement and evidence live on L595.
+  Realized as claim L595 (proved, tier 0, conditional on the L591
+  import row on its u ≠ 1 face): the bounded-bank consecutive-pd-pair
+  exclusion — the archimedean three-log bound collides with the
+  exponentially small telescope error on every low-low pd pair past an
+  explicit depth δ*(M), giving under H1, qualitatively,
+  max(log2 m_n, log2 m_{n+1}) → ∞ along pd anchors (no explicit rate).
+  Sibling of dlog_linear_forms_trichotomy (same import gate,
+  archimedean leg, no gap hypothesis). Statement and evidence live on
+  L595.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T17:45:00Z
-updated: 2026-10-07T19:43:21Z
+updated: 2026-10-07T20:39:22Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/pd_pair_three_log_exclusion
@@ -24,16 +25,20 @@ updated: 2026-10-07T19:43:21Z
 
 Minted as L595 — see wiki/theory/g1_tower/L595_pd_pair_three_log_exclusion/.
 
-**Status: open — candidate proof awaiting independent verification,
-conditional on the archimedean linear-forms import for the `u ≠ 1` face
-(the `u = 1` slice runs on [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]],
-tier read live, no import).** The route's engine is author-recorded;
-its import row is now L591 and the exclusion is minted as L595 (tier 0,
-conditional on L591 for the `u ≠ 1` face). What remains is an
-independent re-derivation of the budget chain; the statement of record
-lives on L595 and this page keeps the route narrative.
+**Status: open — the exclusion is filed as L595, proved at tier 0
+(author-recorded), conditional on the archimedean linear-forms import
+row L591 for the `u ≠ 1` face (the `u = 1` slice runs on
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], tier 1,
+no import).** An independent fresh-context adversarial pass recorded on
+L595's card failed to refute the pairwise engine or the qualitative
+corollary and withdrew a former explicit-rate display; L595 books no
+tier on it, and what remains is on L595's roadmap. The statement of
+record lives on L595 and this page keeps the route narrative. On
+2026-10-07 this page's desc and sibling-route note were corrected to
+drop the withdrawn rate φ(Q_n), and its sanity-witness note to match
+what L595's `evidence/main.py` evaluates.
 
-## The statement (mint-ready, verbatim)
+## The statement (route copy; L595 carries the statement of record)
 
 THE BOUNDED-BANK CONSECUTIVE-PD-PAIR EXCLUSION (three-log route;
 conditional). Setting: L577's anchor-clearance vocabulary verbatim;
@@ -127,11 +132,13 @@ Same instrument family and the SAME import gate as
 on per-hop demanded valuations, g-bounded tails, per-block ratchet;
 residual = the burst gap). This route works ARCHIMEDEAN-ly on the
 consecutive-pd pair with the fiber-condition identity, needs no gap
-hypothesis, and lands the bounded-bank pd-pair kill outright — the exact
-corner L580's leg (a) leaves open on the pd substream. The conclusion
-shape (bank ≥ c·δ/polylog(δ)) matches the sibling's third horn —
+hypothesis, and lands the bounded-bank pd-pair kill (conditional on L591
+on the `u ≠ 1` face) — the exact corner L580's leg (a) leaves open on the
+pd substream. The conclusion shape the route first displayed
+(bank ≥ c·δ/polylog(δ), a rate since withdrawn as unproved; L595 states
+the corollary qualitatively) matched the sibling's third horn —
 independent convergence on the same missing object, which strengthens the
-case for the IMPORT ROW (now L591): one source-carried row gates both
+case for the IMPORT ROW (filed as L591): one source-carried row gates both
 routes plus the bounded-type hop ceiling. This route does NOT close the
 burst gap: the pair-max/density-1/2 gap between its corollary and the
 rank-1 door's bar clause 1 is a localization question of the same
@@ -152,9 +159,11 @@ Evaluated in L595's `evidence/main.py`
 `g ≡ 1` escape schedule (72 exact
 blocks, d_n = n + 2) — pair ledger exact, structural clearance
 Q = 3d + 1, bank growth 2,765 → 4,119 bits visible, as the corollary
-demands; the two record-margin separation schedules are silent below
-δ*(M) by construction — they discriminate the budget chain (which the
-probe checks at every scale), not the import constant. Honest note
+demands. The derivation record's two record-margin separation schedules
+are not evaluated there (`main.py` runs the escape schedule only); they
+are silent below δ*(M) by construction and would discriminate the budget
+chain, not the import constant. The budget legs are checked on the
+probe's bounded seed domain, not at every scale. Honest note
 carried verbatim from the derivation record: nothing on convergent orbits
 reaches δ*(M); the import is consumed as published, exactly as L580
 consumes Evertse.

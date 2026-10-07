@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T20:55:23Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:45:03Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/realized_score_dichotomy
@@ -25,8 +25,10 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Lead, tier 0 (author-recorded). The composition has been
-independently re-derived and machine-checked (600,000 fresh exact orbit
-clocks; mutation controls firing) — probe evidence, never a tier.** Held inputs cited at live standing:
+re-derived and machine-checked (600,000 fresh exact orbit clocks;
+mutation controls firing), but no script, output or record of that
+check is retained with this page — unretained probe evidence, never a
+tier.** Held inputs cited at live standing:
 L683 (FLOOR, tier 0), L146(P3)/L147(c) (tier 0), L601/L685 tape frames
 (tier 0, cited as leads). The score/summability CORE of this page is not
 novel on this tree: it already lives in
@@ -51,7 +53,8 @@ identity m_N := x_N 2^N 3^(-O_N) = n + S_N = n Prod_{odd k<N}
 - (ESC) theta_N -> +infinity AND Sigma_{odd k} 2^(-theta_k) < infinity;
   the orbit diverges; forced by L683 (tier 0): the reciprocal-sum floor
   bounds the deposit product, so 2^(theta_N) = x_N/m_N -> infinity and
-  the deficit sum is verbatim S_infinity < infinity.
+  the deficit sum is exactly 3 S_infinity < infinity (each odd term
+  2^k 3^(-O_{k+1}) of S_N is 2^(-theta_k)/3).
 
 Middle-band emptiness: a two-sided-bounded theta forces infinitely many
 odd deposit increments >= 2^(-sup theta)/3, so m_N -> infinity, while
@@ -85,8 +88,9 @@ score discrepancy.
    side law as its x_N = n diagonal; when the conductor outweighs the
    displacement the residue decodes the orbit value. One deposit stream
    read at three completions (seed mod 2^N; displacement mod D_N; growth
-   in R). Machine-verified at 41,737 rung clocks with four mutation
-   controls firing; candidate consumer: the inter-event transfer law
+   in R). Machine-checked at 41,737 rung clocks with four mutation
+   controls firing (no script retained with this page); candidate
+   consumer: the inter-event transfer law
    named missing on
    [[research/spine_potential/no_divergent_orbit_l529/routes/residual_region_map/_index|residual_region_map]]
    (event-free companion: one integer at one conductor per clock).

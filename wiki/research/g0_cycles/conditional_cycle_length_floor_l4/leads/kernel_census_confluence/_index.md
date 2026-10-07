@@ -7,14 +7,15 @@ desc: |-
   only machine-certified basin bounds at c = +1 are exactly
   V = 2^32 and V = 2^40 (128-bit C sweeps, program reliance); L19's
   kernel census clause needs the same verified-reflection layer.
-  One build discharges all three: the floor premise at ladder
-  height, L271's V provenance, an L19 census fragment.
+  One build serves all three: a kernel floor at ladder height
+  (below the 2^71 premise), L271's V provenance, an L19 census
+  fragment.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:06:13Z
 ---
 
 # research/g0_cycles/conditional_cycle_length_floor_l4/leads/kernel_census_confluence
@@ -50,7 +51,7 @@ two of them name the same constants.
   start words each simulated to resolution, "a sweep orders of magnitude
   past the corpus's largest kernel census" —
   [[theory/wall/chains/L213_last_letter_shift/_index|L213, whose census is that
-  largest kernel sweep: 6,195 fixed-length words walked by decide +kernel
+  largest kernel sweep: 6,195 in-cap words walked by decide +kernel
   through a reflection layer]] — "needing a verified-reflection simulation
   layer before whole-statement coverage is realistic."
 
@@ -64,8 +65,8 @@ ranges over all n while L271's V reads odd u under the full-extraction map,
 and odd reaches-1 must be bridged between the conventions — and the pin has
 a recorded precedent: L271 already notes, against
 [[research/g0_cycles/rc0_statement_l367/doors/h_2e74_purchase/_index|RC-0's 2^74 - 1
-verification-floor door, the corpus's one route to larger V
-inputs]], that falls-below-start semantics composing to converges-to-1
+verification-purchase door, the corpus's one recorded procurement line for
+larger V inputs]], that falls-below-start semantics composing to converges-to-1
 below the floor is exactly the reaches-1 reading a certified basin bound
 requires. For L19 the shared object is the machinery, not the theorem: the
 ladder's census checker plus proved soundness chain is precisely a
@@ -90,8 +91,8 @@ replaces program reliance entirely rather than partially.
 the landed H(2^20) chunk pattern as one importable module and build the
 first rung — acceptance exactly the door's bar, a kernel theorem H(2^32) at
 roughly two core-days. (ii) Re-point L271's constants: verify the
-map-convention pin (shortcut-map H versus full-extraction reaches-1 on odd
-values, a one-lemma bridge), then record the kernel theorem as the
+map-convention pin (the ladder's step map versus full-extraction reaches-1
+on odd values, a one-lemma bridge), then record the kernel theorem as the
 higher-grade warrant for V = 2^32, and for V = 2^40 at the next rung
 — the re-pointing lands on L271's side, on its own doors' terms. (iii)
 Instantiate the layer on D: a bounded-start-length census fragment of L19's

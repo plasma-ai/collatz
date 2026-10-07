@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T17:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:57:29Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier
@@ -142,8 +142,9 @@ frontier conclusion STRENGTHENS: deep begins strictly past the last
 published theorem, sooner than the `p_max` display suggested.  What died
 is the `p_max^{1/4}` display as a theorem transfer; the two-boundary
 frontier map survives in per-term primitive-conductor form.  Burgess is
-asymptotic (ineffective constants in the `eps`), so even inside its
-range the boundary is a calibration, never a per-rung certificate.
+asymptotic (its constants depend on `eps` and are not made explicit in
+the statement used), so even inside its range the boundary is a
+calibration, never a per-rung certificate.
 
 **The mixed character is load-bearing -- with both mutation conventions
 recorded.**  Deleting the mixed term's coefficient from the pointwise

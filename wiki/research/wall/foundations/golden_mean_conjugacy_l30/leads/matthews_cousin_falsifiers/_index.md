@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T06:27:32Z
+updated: 2026-10-07T21:05:57Z
 ---
 
 # research/wall/foundations/golden_mean_conjugacy_l30/leads/matthews_cousin_falsifiers
@@ -28,22 +28,25 @@ updated: 2026-10-07T06:27:32Z
 
 **The falsifiers.** In the generalized 3x+1 category,
 almost-everywhere-to-pointwise transfer is FALSE at cousins, and
-provably so. The two assertions now pin to distinct sources, each
+provably so. The two assertions pin to distinct sources, each
 checked against the annotated bibliography on the corpus shelf and
-the publisher's abstract -- tier-0 context, not corpus-grade
-verification: Matthews-Watts supply the a.e. model, Matthews-Leigh
-the falsifier. Any proposed "typical orbit realizes the drift" or
-equidistribution-to-pointwise mechanism must fail on these examples
-or explain why not.
+the publisher's abstract, and both papers are read on their held
+PDFs (Matthews-Leigh claims checked, Matthews-Watts claims checked
+for Theorem 3, proofs unverified) -- tier-0 context, not
+corpus-grade verification: Matthews-Watts supply the a.e. model,
+Matthews-Leigh the falsifier. Any proposed "typical orbit realizes
+the drift" or equidistribution-to-pointwise mechanism must fail on
+these examples or explain why not.
 
 **The pinned citations.** K. R. Matthews and A. M. Watts, "A
 generalization of Hasse's generalization of the Syracuse algorithm",
 Acta Arithmetica 43 (1984), 167-175 (MR 85i:11068): for the maps
 T(x) = (m_i x - r_i)/d on residue branches i mod d, IF a trajectory
 is unbounded AND uniformly distributed mod d THEN m_1 ... m_d > d^d
-and |T^(k)(m)|^{1/k} -> (m_1 ... m_d)^{1/d}/d; and T extends to Z_d,
-where it is strongly mixing, with almost every omega in Z_d
-equidistributed mod d^k for all k -- the a.e. model. K. R. Matthews
+and |T^(k)(m)|^{1/k} -> (m_1 ... m_d)^{1/d}/d (Theorem 1, p. 170);
+and T extends to Z_d, where it is strongly mixing, with almost every
+omega in Z_d equidistributed mod d^k for all k (Theorem 3, p. 174)
+-- the a.e. model. K. R. Matthews
 and G. M. Leigh, "A generalization of the Syracuse algorithm to
 F_q[x]" (the publisher renders the title with "in F_q[x]"), J.
 Number Theory 25 (1987), 274-278 (MR 88f:11116): maps of the same
@@ -58,7 +61,7 @@ three pin against
 shelf's Lagarias annotated bibliography, part I -- entries 123, 122,
 and 114 respectively]].
 
-**What this upgrades.** The corpus's present falsifier for
+**What this upgrades.** The corpus's other falsifier for
 a.e.-transfer instruments is conjectural: the believed-divergent
 5x+1 cousin displays (clause (vi) COUSIN DISPLAYS of
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_index|L31]];
@@ -69,8 +72,8 @@ has no limit is strictly sharper: the falsifier fires as a theorem,
 not a belief. It hardens
 [[theory/wall/foundations/L30_golden_mean_conjugacy/_index|L30]]'s own
 quarantine -- clause (v)'s discipline that no shift-side statistic
-supports a pointwise integer claim, with Z+ null for every relevant
-invariant measure -- with a citable counterexample category. That is
+supports a pointwise integer claim, with Z+ null for its reference
+measure nu -- with a citable counterexample category. That is
 the chain toward G2': measure-channel discipline, fencing every
 a.e.-grade instrument on the divergence kill.
 
@@ -89,15 +92,17 @@ nothing here answers its question.
 **Library state.** The corpus library holds Matthews-Watts
 ergodicity on
 [[../library/matthews_watts_1984_generalized_syracuse/_index|its card]]
-(claims checked for Theorem 3), cataloged as an obstruction
+(claims checked for Theorem 3), cataloged under 2-adic and symbolic
+dynamics with the caution that integers are Haar-null
 ([[../library/collatz|the Collatz catalog]]), the annotated
 bibliography that pins the entries above, and the Matthews-Leigh
 paper on
 [[../library/matthews_leigh_1987_generalized_syracuse_fqx/_index|its
 card]] (publisher's open-archive PDF, claims checked there on pages
-274-278, proofs unverified; the divergent trajectories are its Examples
-1 and 2, pages 275-278); Leigh's Acta
-Arithmetica 46 (1986) paper is not held.
+274-278, proofs unverified; the divergent trajectories are its
+Examples 1 and 2, pages 275-278, divergence proved in the print for
+Example 1 and stated for Example 2 with its argument left as
+similar); Leigh's Acta Arithmetica 46 (1986) paper is not held.
 
 **Upgrade condition.** Verify the two Matthews sources at corpus
 grade -- the pinned citations locate them but do not meet this bar:

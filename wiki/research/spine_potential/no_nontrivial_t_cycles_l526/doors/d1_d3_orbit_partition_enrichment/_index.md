@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T13:40:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-07T20:49:06Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment
@@ -128,8 +128,8 @@ maximal — isomorphic to the problem's own coordinates). The door
 therefore remains open; the owning program's decision on the
 clause-(iii) finding is TAKEN and recorded in the bar block's
 amendment (anti-circularity moved into clause (3), where it is
-derivational and checkable), still pending an independent pass on
-L586; the index-theoretic reading remains
+derivational and checkable), and L586 holds its tier-1 record from the
+whole-statement review of 2026-07-30; the index-theoretic reading remains
 conditional on L586 and is recorded on the
 [[research/wall/foundations/no_affine_linearization_l66/leads/aadic_duality_orbit_transport/_index|a-adic
 duality lead]]; genuinely external non-factoring constructions remain the

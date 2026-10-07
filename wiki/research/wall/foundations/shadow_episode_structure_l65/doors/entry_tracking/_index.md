@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:57:33Z
 ---
 
 # research/wall/foundations/shadow_episode_structure_l65/doors/entry_tracking
@@ -47,13 +47,17 @@ a shapeless "re-entry is hard".
 2^{d-2} (d >= 3), exponentially large in d, while the budget caps the
 number of depth->= d entries by ~(2k/3)/d and a(k) <= (k+1)/2 caps
 the sample count; the missing arithmetic is a non-degenerate-sampling
-statement for the orbit's pair sequence against the germ targets. The
-pre-flight computation (evidence, cousin legs) shows every premise of
-that mechanism AS STATED is cousin-realized: ord_{2^d}(3) =
-ord_{2^d}(5) = 2^{d-2} exactly (ord is cousin-blind), 5x+1 orbits
-obey a same-shape linear budget (only the coefficient differs), and
-the believed-divergent 5x+1 orbit of 7 realizes recurring deep germ
-arrivals with growing depth records under that budget. An
+statement for the orbit's pair sequence against the germ targets.
+Every premise of that mechanism AS STATED is cousin-realized:
+ord_{2^d}(3) = ord_{2^d}(5) = 2^{d-2} exactly for d >= 3 (ord is
+cousin-blind), 5x+1 orbits obey a same-shape linear budget (only the
+coefficient differs), and the believed-divergent 5x+1 orbit of 7
+realizes recurring deep germ arrivals with growing depth records
+under that budget. The ord identity is elementary, the budget is
+L65(ii) read map-generically, and the records (3, 9, 12, 16 at the
+germ -1 within 12000 odd steps) are the cousin contrast of
+[[theory/wall/foundations/L110_deep_arrival_dictionary/_index|L110]]'s
+evidence; no computation of its own is retained with this door. An
 ord-counting argument from those premises alone would prove 5x+1
 no-divergence too -- dead on arrival. The mechanism survives only if
 its counting couples to the 6-specific wedge below.
@@ -99,10 +103,11 @@ mechanism).**
 5. *Track the actual entry sequence.* Within the strict follow
    horizon the two-germ ledger of L94 is the whole obstruction, and
    at the horizon boundary (halvings consumed = entry depth) every
-   (germ, depth) handoff configuration is realized from every germ
-   point whose word has a valuation->= 2 slot (the lock-in row L112;
-   from the fixed point -1 the boundary is unreachable -- its word
-   admits no undershoot exit). No connector-class congruence
+   (germ, depth) handoff configuration is realized from every point
+   of the known negative-cycle germ system whose word has a
+   valuation->= 2 slot (the lock-in row L112, stated for the Syracuse
+   map on that system; from the fixed point -1 the boundary is
+   unreachable -- its word admits no undershoot exit). No connector-class congruence
    obstruction lives at the boundary, so neither depth reads, nor
    class reads, nor any per-configuration test suffices: the
    mechanism must track the orbit's actual entry sequence.

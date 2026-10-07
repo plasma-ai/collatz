@@ -1,10 +1,11 @@
 ---
 name: research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation
 desc: |
-  Open lead: the census minimum of clause (5) equals a pure integer
-  quantity — the least y whose minimal-exponent backward walk
-  survives tau steps — because clause (1)'s walk reads each word's
-  letters in reverse. Consequences: the two stems of clause (3) are
+  Open lead: the off-stem census minimum (L564's min off-stem column,
+  not clause (5)'s odd minimum) equals a pure integer quantity — the
+  least y whose minimal-exponent backward walk survives tau steps —
+  because clause (1)'s walk reads each word's letters in reverse.
+  Consequences: the two stems of clause (3) are
   exactly the basin of the walk's unique fixed point (proved), the
   census table re-derives by an unrelated method (tau <= 32), and
   the chapter's residual pointwise gap becomes one sentence about a
@@ -14,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T13:58:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:42:08Z
 ---
 
 # research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation
@@ -97,9 +98,11 @@ and re-runnable at
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation/evidence/_index|evidence]]
 (`evidence/main.py`, exit 0 = green): the reverse-reading identity
 exhaustively at `tau <= 12`; the census minimum re-derived by integer
-dynamics, agreeing with the committed clause-(5) table at every
-`tau = 2..32` (31 of 31 comparable rows); and no `y <= 2*10^6` surviving
-past 400 steps, deepest `S = 32`. The fixed point and preimage facts are
+dynamics, agreeing with the "min off-stem" column of L564's committed
+census table at every `tau = 2..32` (31 of 31 comparable rows; the
+table's clause-(5) column, the least ODD off-stem representative, is a
+different quantity and first differs at `tau = 2`); and no
+`y <= 2*10^6` surviving past 400 steps, deepest `S = 32`. The fixed point and preimage facts are
 proved outright. The equivalence is proved GIVEN the identity, whose
 exhaustive check stops at `tau = 12`; a proof of the identity for all `tau`
 from clause (1) is owed and is the first thing to write.

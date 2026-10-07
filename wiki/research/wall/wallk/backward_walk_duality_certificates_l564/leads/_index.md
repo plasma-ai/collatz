@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T14:31:14Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/wall/wallk/backward_walk_duality_certificates_l564/leads
@@ -36,7 +36,7 @@ every defect word (all off-stem) and clauses (2)/(4)/(5)
 restate as the coset-segment-minimum floors L548 and L557 fence
 as absent; the pruned census re-aims at fixed conductor 3^{2k_1}
 over offset windows in k_2; re-basing L543 (d)/(e) on tier-1
-L199 sheds the DEEP chain's outside-tree warrant.
+L199 replaces a quoted, author-recorded realizer-supply link.
 
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|walk_prior_art_docket/]]: Open lead: the prior-art record for the census clauses, read at
 theorem level. No published theorem in the Applegate–Lagarias,
@@ -47,10 +47,11 @@ walk system, minima law, class-tree measure, stall trace (Rozier
 §5(ii)). Neighbor checks A–L MC64-I and arXiv:1204.3904 done;
 Wirsching DM148 remains owed.
 
-[[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation/_index|walk_survival_reformulation/]]: Open lead: the census minimum of clause (5) equals a pure integer
-quantity — the least y whose minimal-exponent backward walk
-survives tau steps — because clause (1)'s walk reads each word's
-letters in reverse. Consequences: the two stems of clause (3) are
+[[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation/_index|walk_survival_reformulation/]]: Open lead: the off-stem census minimum (L564's min off-stem column,
+not clause (5)'s odd minimum) equals a pure integer quantity — the
+least y whose minimal-exponent backward walk survives tau steps —
+because clause (1)'s walk reads each word's letters in reverse.
+Consequences: the two stems of clause (3) are
 exactly the basin of the walk's unique fixed point (proved), the
 census table re-derives by an unrelated method (tau <= 32), and
 the chapter's residual pointwise gap becomes one sentence about a

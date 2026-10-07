@@ -14,7 +14,7 @@ research_state: blocked
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-30T10:25:06Z
-updated: 2026-10-02T20:23:37Z
+updated: 2026-10-07T20:29:40Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality
@@ -601,7 +601,7 @@ census of record.**
   [[../library/vaananen_2009_arithmetic_properties_qseries/_index|Väänänen (2009)]],
   page 49, in the letter `Q`, not from an AMV remark; the held AMV
   print has no Remark 3). Primary trails standing (VW 1991, SV 2007 and
-  Rochev's Izvestiya paper now held and claims checked on their cards,
+  Rochev's Izvestiya paper held and claims checked on their cards,
   no proof verified; AK I/II and KSV 2006 unobtained): AK I/II, VW 1991
   full text (held on its card, claims checked there for Theorem 1,
   proof unread), KSV 2006, SV 2007 (held on
@@ -736,7 +736,7 @@ bridge (assessed as new identity work, not citation), and the case-(ii)
 place-count reading (the printed "one place to consider" vs the
 proof's all-of-`M` vanishing hypothesis, `M = {∞, 2}` at this `q`)
 carries a flagged reading debt. Windows remaining on the shelf,
-SV 2007 now opened on its card and the other two not, named with
+SV 2007 opened on its card and the other two not, named with
 their deciding quantities: Sankilampi–Väänänen,
 Results Math. 50 (2007), 141–153 (held on
 [[../library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]],

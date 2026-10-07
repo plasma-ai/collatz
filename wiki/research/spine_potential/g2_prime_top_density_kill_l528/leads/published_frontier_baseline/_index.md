@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T16:05:00Z
-updated: 2026-10-07T19:58:38Z
+updated: 2026-10-07T20:43:00Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline
@@ -32,8 +32,10 @@ touching these objects is read against.
   "the reciprocal sum of a divergent trajectory converges/diverges" is
   unposed and unproved in the published record as a standalone object;
   what exists becomes available only AFTER the Garcia–Tal window bound
-  is applied, and the corollary is unpublished as a statement (its
-  elementary derivability is confirmed in this corpus's probe record).
+  is applied, and the corollary is unpublished as a statement (the corpus
+  holds it as
+  [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], proved,
+  tier 0, an imported composition on Garcia–Tal).
   A lead claiming novelty here is claiming statement-novelty, not
   technique-novelty — assess it accordingly.
 - **(b) Krasikov–Lagarias inequality systems.** The published yield is
@@ -70,8 +72,9 @@ touching these objects is read against.
   or waiting-time structure cite these as the published neighbors.
 - **(f) Ones-ratio constraints on divergent orbits.** Published:
   Lagarias 1985 relation (2.31) (divergent integer orbits have
-  lim inf h/ℓ ≥ log₃2; asserted without printed proof) and Monks–Yazinski DM 275 (2004) Theorem
-  2.7(b) (the same bound on all of Q_odd). UNPUBLISHED (unrefereed):
+  lim inf h/ℓ ≥ log₃2; asserted without printed proof) and Monks–Yazinski
+  DM 275 (2004) Theorem 2.7(b) (the same bound on all of Q_odd).
+  UNPUBLISHED (unrefereed):
   López–Stoll arXiv 2101.12747 Theorem 1 (equality of the lower limit,
   liminf h/ℓ = log₃2, for divergent rational orbits; the print's
   underlined lim is a lower limit, not the existence of a limit —
@@ -85,6 +88,6 @@ touching these objects is read against.
 
 **Scope.** A baseline is a negative-space record: each clause states
 what is absent from the published record at its recording, for the
-assessment of novelty — none asserts the absence is permanent, and a published row
-landing in any clause supersedes that clause on sight (sharpen this
-entry with the citation when one lands).
+assessment of novelty — none asserts the absence is permanent, and a
+published row landing in any clause supersedes that clause on sight
+(sharpen this entry with the citation when one lands).

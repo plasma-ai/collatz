@@ -4,12 +4,13 @@ desc: |
   Open approach: close the consecutive germ face at depth thresholds
   w >= 3 for all mantissas (F_W-FIXED-POINT-FREE). The face reduces
   to a one-variable fixed-point question F_w(m) = m; certified empty
-  for m < 2^31 at w in {3, 4} and m < 2^20 at w = 5, open beyond.
+  for m < 2^31 at w in {3, 4} and m < 2^20 at w = 5 in the earlier
+  record (re-run in this tree for odd m < 2^16), open beyond.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:00Z
 ---
 
 # research/g1_tower/consecutive_germ_empty_l378/doors/v3_all_m_closure
@@ -36,10 +37,13 @@ F_w has no odd fixed point: the named question is
 theorem, giving the reduction a proved base case and a
 zero-shared-code corroboration route.
 
-**Status: open** — certified empty by exhaustive scan for
-m < 2^31 at w in {3, 4} (start values through 2^35) and for m < 2^20
-at w = 5; no consecutive-deep germ return at v >= 5 exists with
-window length s <= 34 for any m. All-m closure at any single w >= 3
+**Status: open** — the earlier record certifies the face empty by
+exhaustive scan for m < 2^31 at w in {3, 4} (start values through
+2^35) and for m < 2^20 at w = 5, and finds no consecutive-deep germ
+return at v >= 5 with window length s <= 34 for any m. This tree
+carries those figures as history, as L378's standing does (the last
+with no evidence here), and re-runs the scan only at the bounds the
+machine leg below states. All-m closure at any single w >= 3
 is the open problem; nothing known obstructs it, but no mechanism of
 the w = 2 proof survives the interior depth-2 points.
 [[theory/g1_tower/L427_recycling_funnel/_index|The recycling funnel tracks
@@ -48,10 +52,12 @@ alternative route through multiplicative-order floors is
 Artin-genre — conditional on order lower bounds outside this corpus'
 evidence discipline — and is not pursued here.
 
-**Machine leg.** `evidence/main.py` re-runs the fixed-point scan at
-bounded ranges (w in {3, 4, 5}) directly from the orbit definition of
-F_w — no closed form consumed — and confirms zero fixed points in
-range.
+**Machine leg.** This door has no evidence folder of its own: check 8
+of [[theory/g1_tower/L378_consecutive_germ_empty/_index|L378]]'s
+`evidence/main.py` re-runs the fixed-point scan for w in {3, 4, 5} and
+odd m < 2^16 (m < 2^12 with `--quick`) directly from the orbit
+definition of F_w — no closed form consumed — and confirms zero fixed
+points in range.
 
 **2026-10-06 (background note).** The Artin-genre order-floor route
 named above was set aside as conditional on multiplicative-order lower

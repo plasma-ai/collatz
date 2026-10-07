@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T09:16:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:05:31Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/anchor_horn_split
@@ -42,8 +42,9 @@ The
 proves \(K_A\wedge K_C\Longleftrightarrow\mathrm{CollatzConjectureC}\)
 at candidate standing and records that its retired \(H2_V\) clause had
 no coverage of the complementary L527 horn, exhibited by the abstract
-word \((d_j,g_j)=(j,1)\).  It treats that gap as an *observed* fact and
-states that "no property of the pd predicate is needed."
+word \((d_j,g_j)=(j,1)\).  Its §5 exhibits that gap as a fact about one
+abstract word, without reading the pd predicate; its §11 fact 3 cites
+this lead for the explanation.
 
 This lead shows the pd predicate is **already present** in the block
 coordinate — the block profile *is* the checkpoint-depth sequence — and
@@ -65,7 +66,8 @@ Vocabulary is the kernel's, read from
 
 A complementary rendering of the shells in the tape/residue-family
 coordinate is
-[[theory/spine_potential/L692_two_rung_decoder/derivation/_index|keyhole_shell_rendering]];
+[[theory/spine_potential/L692_two_rung_decoder/derivation/_index|L692's
+derivation page, the tape predicates in keyhole coordinates]];
 the two coordinates are distinct, and the split here needs no unbounded
 reading tail.
 
@@ -92,8 +94,9 @@ standard in the \(3x+1\) literature (it is the \((x+1)\)-clock reading
 behind Terras-style parity analysis).  What is new here is the
 **identification with the anchor card's \(d_j\)**: that card uses
 \(v_2(x+1)<\infty\) only once (its §3), and only to argue that the
-anchor stream is infinite.  It never says \(d_{j+1}\) *is* the
-checkpoint depth.  Everything below depends on that identification.
+anchor stream is infinite.  Its own sections never use that
+\(d_{j+1}\) *is* the checkpoint depth (its §11 fact 3 cites this lead
+for it).  Everything below depends on that identification.
 
 ## 2. Proposition 2 (D3 and IsPd in block coordinates)
 
@@ -174,7 +177,7 @@ Two consequences:
    \(d_j=4^{j/2}\) for even \(j\) satisfies \(H2_V\) cofinally at
    \(V=1\) (at every even \(j\), \(3d_{j+1}=3\le2g_j+5=7\)), yet it has
    **no pd position at all**: from any fixed position, the term at big
-   block \(2m\) is at least \(3\cdot4^m-2\bigl((4^m-4)/3+3m\bigr)\to
+   block \(2m\) is at least \(3\cdot4^m-2\bigl((4^m-4)/3+3m\bigr)\sim
    (7/3)\cdot4^m\to\infty\), so the \(d3\) terms are unbounded and never
    equal any fixed \(pdVal\).  With no pd times,
    \(PdDepthsTendToInfinity\) holds vacuously (H1 class) and

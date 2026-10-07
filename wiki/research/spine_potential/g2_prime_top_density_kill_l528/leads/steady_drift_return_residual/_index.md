@@ -12,7 +12,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T01:50:00Z
-updated: 2026-09-09T01:52:00Z
+updated: 2026-10-07T20:29:39Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual
@@ -1060,11 +1060,11 @@ would be false, and is not made.
    `z_0 + S_∞` has its `{×9/8, ×27/16}` orbit avoid a
    measure-`2/11` window mod 4 forever.* That is the register of Mahler's Z-numbers,
    Flatto–Lagarias–Pollington's `×(p/q)` orbit-gap bounds, and the
-   `⌊(3/2)^n⌋` literature — a body of technique the shelf currently
-   touches only at
+   `⌊(3/2)^n⌋` literature — a body of technique the shelf touches
+   only at
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]
    (a different application: small least representatives). The heuristic
-   "`(9/11)^J` and hence no infinite germ" is now a precise statement
+   "`(9/11)^J` and hence no infinite germ" becomes a precise statement
    about a real orbit rather than a probabilistic slogan, which is what
    makes the published technique applicable at all.
 

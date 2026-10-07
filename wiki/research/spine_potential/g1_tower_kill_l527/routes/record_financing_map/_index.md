@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T15:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:37:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/record_financing_map
@@ -25,7 +25,10 @@ updated: 2026-09-05T00:54:50Z
 Minted as L593 (entry 3, the first-attainer financing law) — see
 wiki/theory/g1_tower/L593_first_attainer_financing_law/.
 
-**Status: open.**
+**Status: open.** On 2026-10-07 entry 2's warrant was moved from the
+open route page to L577, the tier-1 row that holds the equivalence, and
+the entry-3 verdict's pass record was brought into line with L593's card
+(same-chain passes, an outside pass, tier 0).
 
 **Form: map-lead.** A numbered path from held rows to the L527 kill, gaps
 named with owners. Held tiers are read from [[lemmas|the claim ledger]] at
@@ -41,8 +44,10 @@ is a gap.
    conjunct only.
 
 2. **HELD — the anchor-clearance equivalence** (
-   [[research/spine_potential/g1_tower_kill_l527/routes/anchor_clearance_reduction/_index|anchor_clearance_reduction]],
-   open route, equivalence argued in place): H1 is equivalent to the
+   [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E), tier 1,
+   minted from the
+   [[research/spine_potential/g1_tower_kill_l527/routes/anchor_clearance_reduction/_index|anchor_clearance_reduction]]
+   route): H1 is equivalent to the
    clearance Q tending to infinity along pd anchors, a rate demand written
    in THEOREM U's own anchor coordinates
    ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1, fenced to
@@ -106,14 +111,16 @@ is a gap.
    The blanket "twin-symmetric throughout" reading is FALSE — the
    card carries the exact `3x−1` counterexample (5→7→10→5, telescope
    factor 8/9) from its independent verification pass; the plus-lane components
-   (a)–(h) survived, and this map consumes only those. The (★)
+   (a)–(h) survived, and this map consumes only those; part (c) still
+   carries the provisional standing the card discloses from L578's
+   tier 0. The (★)
    score/bank identity rides by citation to the flat-face lead.
    Consumers cite L599 from here on; interim citations ("entry 6", the
    (★) section) flip at each consumer's next touch.
 
 7. **GAP (the war) — the upper law.** Cap the gate-admissible record-depth
-   mass below entry 5's forced-payment rate per induced hop. Two
-   machine-derived constraints fence EVERY candidate:
+   mass below entry 5's forced-payment rate per induced hop. Four
+   constraints, the first two machine-derived, fence EVERY candidate:
    (i) **state-dependence** — the uniform flat-run law is FALSE: the seed
    908577341 reaches 1 with its first four pd anchors at
    `(ρ, d, U) = (0,1,3), (3,3,3), (9,7,3), (18,13,3)` (three zero record
@@ -198,7 +205,10 @@ Entry 3's first-attainer financing law survived an independent
 fresh-context adversarial pass (a full re-derivation in this shell's anchor
 coordinates, then a second, detached pass that re-walked every step and
 re-ran every check from a clean destination; both non-author with respect to
-the map). Row citations read the repaired rows now on the ledger.
+the map but same-chain, as L593's card records). An outside fresh-context
+pass at the pin of 2026-07-30 refuted no identity; its one finding, the
+evidence's skipped `Q = 0` face, is repaired on the card. L593 stays tier 0,
+its tier assertion open. Row citations read the repaired rows on the ledger.
 
 What holds, exactly: for every anchor `i`, with `M = max_{h>i} B_{ρ_h}`
 (attained — L527's kernel-held `d3_isGreatest` plus L577(A)'s anchor-only
@@ -220,7 +230,7 @@ form is preserved with no infinitely-often weakening.
 **Repair 1 (tie priority).** L577(C)'s carry/reset alternatives are NOT
 exclusive: at seed 27, anchor `r = 18`, both the reset term `3d' − 2g` and
 the carried term `Q_{r+1} − 2(d'+g)` equal `Q_r = 1`. The exact max
-recursion survives (it is the repaired L577(C) now on the ledger); any
+recursion survives (it is the repaired L577(C) on the ledger); any
 case-split gives reset tie priority.
 
 **Repair 2 (`Q > 0` on the unclipped forms).** The terminal-spike identity
@@ -261,9 +271,8 @@ further by the exit-price obstruction record filed on
 (the saturated-flat-family wall: no bar from clearance size alone, no
 counting over finitely many adaptive cosets).
 
-**What would sharpen this map.** The entry-6 package filing (mechanical;
-L599 reserved); an entry-7 candidate that names its non-schedule input,
-survives the executable witness test recorded on
+**What would sharpen this map.** An entry-7 candidate that names its
+non-schedule input, survives the executable witness test recorded on
 [[research/g1_tower/shared_break_ledger_l428/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency]]
 (that battery now includes the quasi-affine H1-failure census — 219
 DIV\*-with-bounded-clearance slope classes with the exact signature
@@ -271,7 +280,7 @@ DIV\*-with-bounded-clearance slope classes with the exact signature
 [[theory/g1_tower/L602_quasi_affine_reach_package/derivation/_index|theta_reach_boundary]]),
 and clears the saturated-flat-family wall
 ([[theory/g1_tower/L597_saturated_flat_family/_index|L597]]) — AND, per the
-design-outcome obstruction record now on
+design-outcome obstruction record on
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]],
 is not a finite-window positional law at all: every entry-7 candidate
 must consume the infinite tail (divergence or H1's eventually-always

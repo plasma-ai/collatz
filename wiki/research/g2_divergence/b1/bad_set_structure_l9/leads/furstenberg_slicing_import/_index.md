@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:59:58Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9/leads/furstenberg_slicing_import
@@ -55,11 +55,13 @@ statement of the required shape, "digit-defined null sets cannot
 contain multiplicatively-alien structure", was actually proved. The
 Collatz translation would be a slicing statement for the never-dip
 class ND -- the closed Pi^0_1 class of never-dipping germs in Z_2,
-box dimension certified by
+its lower and upper box dimensions bounded through
 [[theory/models_computation/L497_m3_survival_growth_floor/_index|L497]]
 and
-[[theory/models_computation/L498_m3_survival_upper_bound/_index|L498]] to
-lie in approximately [0.926, 0.950] -- against the finite-support
+[[theory/models_computation/L498_m3_survival_upper_bound/_index|L498]]
+(log2 of their growth bounds 19/10 and r3 < 1932/1000) to lie in
+approximately [0.926, 0.950], neither claim asserting that the limit
+exists -- against the finite-support
 filtration of Z+. Temperature, stated honestly: a direction, not a
 plan. Both flagship pointwise instances of the technology (Erdos
 ternary, Mahler 3/2) remain open; this is the only field where the
@@ -141,8 +143,11 @@ reciprocal bound over never-dipping roots exceeding 2^{k0-1} falls
 below one only from k0 = 12, and reaches 0.0327 at k0 = 69, the
 [[theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]](b) floor -- so
 no counting bound of this shape pays the toll floor-free at any
-constant, while the certified floor clears the requirement by 44
-dyadic levels. The twin says the same thing from the other side:
+constant. At the annealed route's recorded constants 2.27 and 2.59,
+the constant times the reciprocal bound falls below one from k0 = 23
+and k0 = 25, so the certified floor clears the requirement by at
+least 44 dyadic levels; at constants near 30 it has almost no levels
+to spare. The twin says the same thing from the other side:
 the three T_{3,-1} cycle minima 1, 5, 17 sit far below k0 = 12,
 their predecessor trees partition every censused initial segment
 of Z+ (proportions flat across two decades), and on such a segment
@@ -158,7 +163,8 @@ carry none: the floor carries all of it. What the slicing import
 must deliver is correspondingly narrowed -- not a summable decay,
 which is free above the floor, but the sign-sensitive quenched
 per-root estimate itself, with a uniform constant anywhere below
-about thirty and 44 dyadic levels of floor to work in. The
+about thirty at the certified floor, and at least 44 dyadic levels of
+floor to spare at constants up to 2.59. The
 [[research/g2_divergence/b1/bad_set_structure_l9/routes/annealed_kesten_tree_bound/_index|annealed
 route]] stays dead: its quenched, per-root, and excursion gaps are
 untouched here, and its twin-blindness failure is confirmed, not

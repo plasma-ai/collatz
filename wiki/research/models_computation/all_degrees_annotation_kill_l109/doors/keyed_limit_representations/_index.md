@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T17:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:01:57Z
 ---
 
 # research/models_computation/all_degrees_annotation_kill_l109/doors/keyed_limit_representations
@@ -40,7 +40,10 @@ pump one Parikh component along a compatible period per its
 (iii-b)/(iii-c) to produce same-signature words with unbounded
 distinct denominators d_p, while rho_p grows on a strictly different
 exponential scale, so any keyed-only limit value is forced to
-disagree with N_p infinitely often within one cell. Lemma E
+disagree with N_p infinitely often within one cell. L108's pumping
+holds the residue of d_p mod M fixed, not the whole signature
+(j mod M, a_p mod M, val(p) mod M): keeping the pumped words in one
+signature cell is a step the recipe still owes. Lemma E
 ([_proof.md](../../../../../theory/models_computation/L109_all_degrees_annotation_kill/_proof.md)) supplies the two-scale separation step.
 Such a kill would be tier-chained to L108, unlike L109 itself, which
 consumes nothing.

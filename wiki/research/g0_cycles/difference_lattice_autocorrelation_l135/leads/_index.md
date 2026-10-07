@@ -11,7 +11,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-11T01:51:40Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g0_cycles/difference_lattice_autocorrelation_l135/leads
@@ -24,10 +24,10 @@ each Syracuse valuation word by a SINGLE arithmetic progression,
 printed as Theorems 5.1(iii) and 5.2 of the held
 Kontorovich-Lagarias restatement. Run-start separation is the
 all-ones specialization; identifying the class as -1 mod 2^k is a
-one-line computation. Verified at source grade, Part B demotes to
-a citation without content change.
+one-line computation. The print covers positive run starts prime
+to 3 only; negative and 3-divisible starts need a separate line.
 
-[[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|terras_run_start_source/]]: Open lead: the Terras coding statement is now pinned to Theorem 1.2
+[[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|terras_run_start_source/]]: Open lead: the Terras coding statement is pinned to Theorem 1.2
 and Corollary 1.3. The searched article pages do not supply a located
 printed run-start specialization. L135's Part B provenance rider and
 its separate in-corpus specialization remain open.

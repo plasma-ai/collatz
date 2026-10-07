@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T20:57:15Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:08Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/keyhole_deposit_dictionary
@@ -28,8 +28,10 @@ front.** Exact laws, machine-verified (16,354 oriented-deposit
 instances over all 8,177 words of lengths 2-12 at both signs, with an
 independent realization cross-check; exhaustive integral-cycle criterion
 both directions on the same box; deterministic mutation controls fail
-closed). Held inputs at live standing: L146(P3)/L147(c) (tier 0);
-keyhole fiber laws (tier 0, cited as leads).
+closed). No script behind these counts or the ones below is retained
+beside this page; the figures are author-recorded. Held inputs at live
+standing: L146(P3)/L147(c) (tier 0); keyhole fiber laws (tier 0, cited
+as leads).
 
 ## The dictionary
 

@@ -3,8 +3,8 @@ name: research/g2_divergence/coset_minimum_reduction_l568/leads/window_zone_loca
 desc: |
   Open lead: the board's pinned danger witnesses all sit
   period-deep, far from the anchored windows -- the center gate
-  splits into an anchor-local zone controlled unconditionally by
-  size forcing and transport, and a generic-offset zone where the
+  splits into an anchor-local window controlled unconditionally by
+  size forcing, and a generic-offset zone where the
   missing repulsion actually lives. In the corrected dlog coordinate
   the principal witness is anchor-local and that prediction fails.
   Tier-0 lead material.
@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T19:43:26Z
+updated: 2026-10-07T20:37:05Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/window_zone_localization
@@ -31,13 +31,16 @@ elements of that coset cluster at generic offsets. At deeper rungs
 (author-recorded windowed scans, window 2e5, rungs through (149,94))
 windowed minima sit at the Poisson D/W scale with no planted value in
 any window. **Zone I** (anchor-local offsets, up to ~log2 D): covered
-unconditionally by the anchored floors and transport descent
+unconditionally by the anchored floors
 of
-[[research/g2_divergence/coset_minimum_reduction_l419/routes/transport_window_induction/_index|transport_window_induction]];
+[[research/g2_divergence/coset_minimum_reduction_l419/routes/transport_window_induction/_index|transport_window_induction]],
+whose transport descent is strictly one-step and needs the predecessor
+rung's minimum as input;
 the floors provably cover only a ~log2(D)/ord fraction of offsets.
 **Zone II** (generic offsets): exactly the below-Legendre
 accidental-smooth-remainder question of
-[[research/g2_divergence/coset_minimum_reduction_l419/routes/planted_sunit_avoidance/_index|planted_sunit_avoidance]];
+[[research/g2_divergence/coset_minimum_reduction_l419/routes/planted_sunit_avoidance/_index|planted_sunit_avoidance]]
+(a dead route: its planted-supply premise is refuted);
 every pinned counterexample (the unwindowed FALSE witness, the
 principal hover coset) lives here in the offset-zero coordinate; the
 dlog-boundary resolution below corrects this.
@@ -61,7 +64,10 @@ below D/64 are instead 25@261, 47@1690, 73@779, and 75@973, each beyond
 rho=17.  Thus the earlier prediction that every pinned witness is far from
 every 3-adic anchor is false; the generic zone survives only in the
 corrected dlog coordinate, with the bare floor, the spacing form, and the
-counting form each refuted there.
+counting form each refuted there.  The dlog Zone I contains the anchor
+residues themselves, 1 among them, so the unconditional floors above cover
+only the offset-zero anchored window [0, A], not the dlog Zone I, whose
+radius rho is the definition of the boundary, not a transport theorem.
 
 **Sign-site.** Offsets are positions in the digit stream of -b/D at
 the conductor -- the +1's carry ledger; the lead prices where in that

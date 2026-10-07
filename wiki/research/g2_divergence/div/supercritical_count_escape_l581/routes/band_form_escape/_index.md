@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T20:12:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:51Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581/routes/band_form_escape
@@ -41,7 +41,7 @@ not limsup —
 ```
 nu(N) >= |J ∩ [0, N)| → ∞ ,
 S(N) > nu(N)/3 for all sufficiently late N ∈ B_W (B_W = T_{W+1} \ T_W),
-J = { odd j : A(j) <= 2^W } (infinite by the word-only counting lemma).
+J = { j : w_j = 1, A(j) <= 2^W } (infinite by the word-only counting lemma).
 ```
 
 The sufficiently-late qualifier was pinned by an independent fresh-context

@@ -6,14 +6,14 @@ desc: |
   strata -- the score-unbounded corollary of the pd ladder's realizer
   bound plus the -1-ray argument -- so TIF* is equivalent to its
   restriction to score-bounded words, where the pd machinery is
-  total. Names the kernel-vs-prose H1 convention seam. Posed
-  sub-problem: mint the corollary and trichotomy; add L601's
-  vacuity-convention note. Tier 0.
+  total. Names the kernel-vs-prose H1 convention seam, whose note
+  L601's card carries. Posed sub-problem: mint the corollary and
+  trichotomy. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T05:00:00Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-10-07T21:03:37Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/pd_free_stratum_discharge
@@ -34,11 +34,11 @@ Conventions as on [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]
 (tier 0, read live): `T(x) = (3x+1)/2` at odd `x`, `x/2` at even; for a
 parity word `w`, `v_k` is the run length starting at position `k` (for a
 realized orbit the run law gives `v_k = v_2(x_k+1)`); the positional
-score is `A_k = 3v_k − 2k`. The realizer bound is the pd ladder's
-complexity lemma on
+score is `A_k = 3v_k − 2k`. The realizer bound is LEMMA 1 (bounded
+score; pd times recur) of
 [[research/spine_potential/g1_tower_kill_l527/leads/pd_ladder_and_h1_reach/_index|pd_ladder_and_h1_reach]]
-(tier 0, own-chain): `A_k ≤ 3log₂(M+1) − (5 − 3log₂3)k` for any realizer
-`M ≥ 1`.
+(tier 0, own-chain; its constant `2 − 3log₂(3/2)` equals `5 − 3log₂3`):
+`A_k ≤ 3log₂(M+1) − (5 − 3log₂3)k` for any realizer `M ≥ 1`.
 
 ## The corollary (candidate)
 
@@ -90,18 +90,28 @@ the exhibit: word-level pd set empty (probed with per-position
 later-dominance witnesses), H1 vacuous under the kernel reading, outside
 H1 under the prose reading — and under either reading it is not an
 uncovered enemy, because the corollary discharges it (realizer floors
-grow like `(4/3)^{2^i}`). The owed repair is one paragraph on L601
-stating the vacuity convention, plus the corollary minted as the
+grow like `(4/3)^{d·2^i}`). The repair the route set is one paragraph
+on L601 stating the vacuity convention, plus the corollary minted as the
 discharging claim; the `⊤`-corner semantics of the kernel form already
 carry an exact machine check (the runner's staged ray probe includes the
 kernel-reading record; a Lean artifact proving the `WithTop` corner and
 the all-ones case accompanied the probe run).
 
+The paragraph is on L601's card: its "Convention on pd-free words"
+adopts the implication-form reading deliberately and
+cites the kernel theorem `Collatz.L601.tifStar_iff_recurrent` that the
+two readings define the same TIF\*; and the pd-free discharge is carried,
+by pd recurrence rather than by this corollary, on the
+[[research/g1_tower/tape_infinitude_form_l601/leads/convention_inertness/_index|convention_inertness]]
+lead (tier 0, candidate proof): no eventually-pd-free word is realized.
+(Disclosure, 2026-10-07: this page earlier listed the L601 paragraph as
+owed.)
+
 ## Posed sub-problem
 
 Mint the corollary and the trichotomy as claims (finite counting plus
 one integer inequality — kernel-friendly; the attainment argument for
-stratum 3 is elementary), and add the vacuity-convention paragraph to
+stratum 3 is elementary); the vacuity-convention paragraph is on
 L601's card. What the landing gives: lane 4's live enemy class shrinks to
 the score-bounded stratum, where the pd ladder, the density floor, and
 the clearance demand laws operate with total machinery, and no assembled
@@ -124,6 +134,6 @@ The trichotomy and the score-unbounded corollary discharge TIF\* on the
 first two strata for free, narrowing lane 4's live enemy class to the
 score-bounded stratum where the pd machinery is total; the staged
 probes are exact and exit-determining. The route's Lean-shaped
-statement (the corollary and the trichotomy, with L601's
-vacuity-convention paragraph) is a mint candidate awaiting a claim-id
-allocation.
+statement (the corollary and the trichotomy; L601's
+vacuity-convention paragraph is on its card) is a mint candidate
+awaiting a claim-id allocation.

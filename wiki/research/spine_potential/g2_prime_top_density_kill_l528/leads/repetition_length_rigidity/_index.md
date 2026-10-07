@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T00:07:18Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:30:38Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity
@@ -161,7 +161,7 @@ the `1.7095` slope is the maximal-growth-rate case.
 
 The law's reach over the H2 equality corner — the member family of the
 `aggregate_clearance_is_ledger_visible` lead on this ladder: any d-word over
-`{1,2}` with `g ≡ 1` and 1-density below `2 − 1/(L3−1)` (= 0.29047…) is a
+`{1,2}` with `g ≡ 1` and 1-density below `2 − 1/(L3−1)` (= 0.29048…) is a
 joint NT∧H2 equality model — was measured with an exact occurrence scanner
 (every maximal periodic stretch `(t, L, j)` of the parity word; demand
 `L(j−1)` bits against the certified supply rate; brackets
@@ -195,7 +195,7 @@ for evasions).
   prefix); under the NT window it WALLS — every window up through
   `[0.295, 0.310]` walls at 60k backtracks, `[0.310, 0.340]` finds
   instantly. **Empirically, bounded-demand members start near density ~1/3
-  while NT requires < 0.29047: the two constraints did not overlap at any
+  while NT requires < 0.29049: the two constraints did not overlap at any
   tested parameter.**
 - **The pinch conjecture (heuristic, precisely posed).** Every `{1,2}/g≡1`
   word with 1-density < `2 − 1/(L3−1)` has unbounded parity repetition
@@ -444,13 +444,14 @@ silent on the nonempty `E < ∞` stratum, not that it is silent on Thue–Morse.
 **Evidence.** `evidence/family_and_evasion.py` and `evidence/pinning.py`
 (this page: the member-family and early-square checks, the occurrence scans
 of the dead constructions, and the bounded-demand search in narrow density
-windows against the 0.29047 threshold, which walls every window below 0.31
+windows against the 0.29049 threshold, which walls every window below 0.31
 and finds a low-repetition code at 1-density 0.3317 — printed output is the
 record, no output file is committed; the sharp-supply demand profiles have no
 committed driver and stand as unbacked prose), and the
-sibling lead's `evidence/converge_independent_check.py` §E (the square
-identity for `m = 1…11`; the block data; the divisibility `2^{2L} | Gx + α`
-on honest least realizers of `σσ` at `b = 2, 4, 8`; the excess enclosure; the
+carry_nonstabilization_principle lead's
+`evidence/converge_independent_check.py` §E (the square identity for
+`m = 1…11`; the block data; the divisibility `2^{2L} | Gx + α` on honest
+least realizers of `σσ` at `b = 2, 4, 8`; the excess enclosure; the
 contradiction certificate).
 
 ## Scope, stated loud

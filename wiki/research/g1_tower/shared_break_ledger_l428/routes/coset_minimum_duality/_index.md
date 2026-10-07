@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T20:35:00Z
-updated: 2026-10-07T19:58:29Z
+updated: 2026-10-07T20:38:48Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality
@@ -46,21 +46,27 @@ as of 2026-09-18 it read tier 1) reads `2^e·M_n(k) = 1 + 3^n·t`. These are
 the SAME integer identity with slots renamed,
 `(e, n, M, t) ↔ (d'+1, d, m', m)`: the current mantissa is a
 representative of the address `(−, −d)` mod `2^{d'+1}`, and the next
-mantissa is a representative of `2^{−(d'+1)}` at conductor `3^d` (when
-`m' < 3^d` it IS the least representative — the one-way floor of
+mantissa is a representative of `2^{−(d'+1)}` at conductor `3^d`:
+exactly `m' = r + q·3^d` with `r` the least positive representative and
+`q ≥ 0`, so `m' = r` iff `m' < 3^d` — the floor of
 [[research/g1_tower/shared_break_ledger_l428/leads/least_representative_floors/_index|the
-least-representative lead]], its iff-form false with recorded equality
-cases carried verbatim). Two-sign completeness on the real stream: the
-plus-side event `m ≡ +3^{−d} (mod 2^g)` is exactly the gap, the
-minus-side event `m ≡ −3^{−d} (mod 2^{d'+1})` exactly the `g ≡ 1` depth
-demand — deep demands and deep gaps are the two signs of one address
-family, so the two cells of L579's surviving face are one object.
+least-representative lead]], whose converse is tautologically true in this
+form. Two-sign completeness on the real stream, both next-modulus
+exclusions printed (a bare congruence means valuation at least the
+displayed level): the plus-side event `m ≡ +3^{−d} (mod 2^g)` together
+with `m ≢ +3^{−d} (mod 2^{g+1})` is exactly the gap `g`, and at a gap-1
+hop the minus-side event `m ≡ −3^{−d} (mod 2^{d'+1})` together with
+`m ≢ −3^{−d} (mod 2^{d'+2})` is exactly the `g ≡ 1` depth demand at
+target depth `d'` — deep demands and deep gaps are the two signs of one
+address family, so the two cells of L579's surviving face are one object.
 Shared-realizer exhibit (the weave made an integer):
 `2^13·59 = 3^6·663 + 1` is simultaneously the kernel-side
 proper-segment minimum event `M_6(4) = 59`, the G1-side windowed
 least-representative event `R2(6,1,12) = 663`, and a realized THEOREM U
 hop `(6, 663, 1, 12, 59)`; a second instance at scale is
-`2^28·1768513 = 3^16·11028287 + 1` with `M_16(9) = 1768513`.
+`2^28·1768513 = 3^16·11028287 + 1` with `M_16(9) = 1768513` the minimum
+of `M_16` on the segment `7 ≤ j ≤ 9` only (not over `0 ≤ j ≤ 9`, where
+`M_16(6) = 1497515` is smaller).
 
 ## What does NOT transport (the walls that shape the mint)
 
@@ -279,7 +285,11 @@ is the `+1` leaving every conductor unabsorbed beyond the unit rungs).
 duality identity (THEOREM U at `g = 1` against L561(e), the same
 integer identity under the stated slot renaming), both shared-realizer
 exhibits (`2^13·59 = 3^6·663 + 1`; `2^28·1768513 = 3^16·11028287 + 1`),
-and two-sign completeness were each machine-walked and hold. Clause 3
+and two-sign completeness were each machine-walked and hold. On
+2026-10-07 the duality section was brought to L596's repaired statement:
+the floor form `m' = r + q·3^d` with its genuine iff in place of "its
+iff-form false", both next-modulus exclusions in the two-sign sentences,
+and the segment `7 ≤ j ≤ 9` for the large exhibit. Clause 3
 withholds S-unit-scope novelty language until the primary-source pass
 lands. The duality lemma is minted as L596; the linear-forms import
 row is L591. The mint shrinks g1 to burst-gap + composition and closes

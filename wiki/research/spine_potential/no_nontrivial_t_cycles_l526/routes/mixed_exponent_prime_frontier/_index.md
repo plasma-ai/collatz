@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T23:02:38Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:49:19Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/mixed_exponent_prime_frontier
@@ -52,7 +52,13 @@ missing uniformity from two effective inputs that ARE on the shelf:
    consumes a numbered statement of Chim; its Theorem 2.1 ((2.4)-(2.6),
    page 299) carries H log A_1 log A_2 with the exponents entering only
    through log b' inside H — a single logarithm of the exponents, not
-   the product read here.
+   the product read here. Bugeaud-Laurent's Theorem 3 (page 4) has the
+   square of a single logarithm instead,
+   (max{log b' + log log p + 0.4, 10 log p / D, 10})^2 log A_1 log A_2
+   with log A_1 log A_2 again in the heights of 2 and 3
+   ([[../library/bugeaud_laurent_1996_padic_distance_powers/theorem_3|its
+   result page]]), so neither source prints the product shape; both
+   printed shapes are polylogarithmic in the exponents.
 2. **The uniform size floor.** L328 (tier 1, read live) floors
    log |2^A - 3^K| linearly in A on the near-critical corridor, so
    the total valuation budget sum_p v_p(Delta) * log p grows linearly
@@ -69,10 +75,10 @@ exactly the quantifier shape the table's rows individually miss.
 ## Posed sub-problem (child-sized, self-contained)
 
 **The constants audit.** Extract the explicit constants from the named
-sources (Bugeaud-Laurent 1996, Thm 2-class two-variable p-adic bounds;
-the Chim 2025 refinement), assemble the composition above with L328's
-displayed constants, and settle whether P*(corner A) clears the
-recorded 3.33e8 corner threshold. The recorded working bracket spans
+sources (Bugeaud-Laurent 1996, Theorem 3, the two-variable p-adic
+bound; the Chim 2025 refinement, Theorem 2.1), assemble the composition
+above with L328's displayed constants, and settle whether P*(corner A)
+clears the recorded 3.33e8 corner threshold. The recorded working bracket spans
 2.8e8-2.0e9 — the audit's job is to collapse it to one side. Exact
 rational arithmetic end to end; days-scale; no new mathematics
 consumed. Success feeds the corner's one-more-prime consumer AND the
@@ -134,11 +140,12 @@ At the (j, r) = (7, 5) cell of the non-adjacent area-3 pin census, the
 conductor factors as D_5 = 19 * 29 * 17021 * 44835377399, and the
 SINGLE prime 44,835,377,399 already certifies the stratum's total
 window miss (zero in-window signed-state triples; least positive pin
-2,147,978 against window 203,490) -- the full evidence lives on the
-conductor-discrepancy orbit route. This is an exact one-cell instance
-of the large-prime consumer: a uniform theorem forcing such a divisor
-of later conductors, with its signed orbit sumset avoiding the window,
-is precisely what the shelf does not supply.
+modulo that prime 2,147,978 against window 203,490) -- the full
+evidence lives on the conductor-discrepancy orbit route. This is an
+exact one-cell instance of the large-prime consumer: a uniform theorem
+forcing such a divisor of later conductors, with its signed orbit
+sumset avoiding the window, is precisely what the shelf does not
+supply.
 
 ## What would upgrade this map
 

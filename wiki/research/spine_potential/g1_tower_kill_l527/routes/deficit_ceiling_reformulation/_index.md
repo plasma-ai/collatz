@@ -14,7 +14,7 @@ sources:
   - "O. Rozier, The 3x+1 problem: a lower bound hypothesis, Funct. Approx. Comment. Math. 56 (2017), 7-23 = arXiv:1510.01610; Hypothesis 2.2/2.3, Theorem 2.6, Lemma 6.1, display (36)"
 status: open
 created: 2026-07-31T00:39:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:41:48Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/deficit_ceiling_reformulation
@@ -114,7 +114,7 @@ load-bearing, and any rate `V(N) → ∞` suffices.
 The exchange rate is unchanged: `3/5 = (3/2)/(5/2)` of `B = 3a − 2k`,
 the `3`-per-depth / `2`-per-step tax, is where the `+1` (via the run
 law) prices the count. The prior 25,074-comparison staircase census is
-subsumed: it verified the gap-attainment step — now a three-line
+subsumed: it verified the gap-attainment step — a three-line
 theorem — with its "judged on the first half" convention an unnamed
 form of the pd-termination; the evidence-grade harness for this jaw is
 the `G_V` battery (cross-validated membership implementations, exact
@@ -169,9 +169,10 @@ prove Jaw 2 cannot be counting: the missing law is about WHICH residues
 Rozier's LBH (as printed; source pinned above): the least integer
 realizing any length-`j` prefix with `q` ones is conjectured
 `≥ j^{-C} 2^{(1-H(q/j))j}` — a deficit cap `Δ_j ≤ H(r_j)·j + C log₂ j`
-for every word. LBH implies Q with `ρ = H(0.631) ≈ 0.951` (the DIV\*
-ones-density floor), hence implies TIF\* on ALL `DIV*` words — H1 not
-needed — hence L527. Its proved zone (`r ≤ 0.609`, the packing
+for every word. LBH implies Q with any `ρ > H(log₃ 2) ≈ 0.94996`,
+e.g. `ρ = 0.951` (`H` at the DIV\* ones-density floor
+`log₃ 2 = 0.63093…`; `H(0.631) ≈ 0.94990`), hence implies TIF\* on
+ALL `DIV*` words — H1 not needed — hence L527. Its proved zone (`r ≤ 0.609`, the packing
 mechanism) is DISJOINT from the divergence window (`r ≥ 0.63093`); the
 gap `(0.609, 0.631)` is exactly where packing dies. Rozier's display
 (36) reduces the simplest open stratum to a `2^{-l} mod 3^k` floor —

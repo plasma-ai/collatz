@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T19:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:25Z
 ---
 
 # research/g0_cycles/m92_free_kills_l374/doors/m94_wide_cells
@@ -23,10 +23,11 @@ updated: 2026-09-05T00:54:50Z
 The honest boundary of
 [[theory/g0_cycles/L374_m92_free_kills/_index|L374's free-kill and ladder
 closures]]. At m = 94 the spine-2 window
-X*_2(94) = 9258477707015769427028 is wide (~0.82 T_2), and the
-uniform B0 edges end: K6's branch-free defect persistence stops at
+X*_2(94) = 9258477707015769427028 is wide (~0.82 T_2), and K6's
+uniform B0 edge ends: its branch-free defect persistence stops at
 step 2 (the step-3 defect renormalizes to small values on some
-branches), so no window-wide inequality exists past m = 93. What
+branches), so K6's window-wide inequality does not extend past
+m = 93 (K5's (2,-3) kill does hold full-window at m = 94). What
 remains at k <= 2 after the kills is three cells — (1,+1)@m94
 (~9.1e20 points), (2,-1)@m94 (K6-shrunk to
 442,119,144,905,105,480,540 points), and (2,+3)@m94 (~2.08e20 points

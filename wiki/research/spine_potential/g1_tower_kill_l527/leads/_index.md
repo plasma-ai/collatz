@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-10-07T20:15:08Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -82,8 +82,8 @@ anti-Liouville statement.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/_index|corridor_family_dimension/]]: The enemy class is positive-DIMENSIONAL, pinned on both sides. Proved
 (own chain): a Cantor family inside DIV* cap H1 with
-dim_H = lambda/(2 log2 3) = 0.1845 exactly; the 2-adic seed set L601
-reduces L527 to inherits it by isometry; H1 forces upper
+dim_H = lambda/(2 log2 3) = 0.1845 exactly; the 2-adic seed set of
+L601's equivalence (TIF*) inherits it by isometry; H1 forces upper
 ones-density >= 2/5, sharp, with no liminf floor. Candidate: the
 DIV* density law with dimension ceiling H(log3 2) < 1; THEOREM D's
 wider alphabets. Positional only — an obstruction, not a step;
@@ -138,8 +138,9 @@ the demanded entropy-side integrality law, restricted to one
 schedule, IS the digit-avoidance statement that the family seed set
 avoids the nonnegative integers. The choice-tree embedding is
 isometric; the seed map is the address map of the IFS
-{2x, (2x-1)/3}; the Lopez-Stoll series is the only printed handle
-for exact seeds. A staged test program is proposed.
+{2x, (2x-1)/3}; the Lopez-Stoll series is the printed closed form
+for exact seeds of an aperiodic (Sturmian) family. A staged test
+program is proposed.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor/_index|full_entropy_corridor/]]: The full-entropy balanced corridor w_FE: an explicit positional word
 in DIV* cap H1, non-vacuous, with p_w(K) >= 2^(floor(K/3)) --
@@ -224,7 +225,7 @@ drives demanded match lengths to infinity.
 infinitude, so a PER-ORBIT INEFFECTIVE finiteness statement
 suffices for this shell even where effective rate-law programs
 rightly judge such statements dead; the missing height datum on
-demand events (alpha) is the single gate now guarding the Baker,
+demand events (alpha) is the single gate guarding the Baker,
 subspace, and zero-multiplicity corners, and its discharge would
 give this shell more than a rate law.
 
@@ -311,8 +312,8 @@ A_k = 3v_k - 2k; depth increments pinned and density >= 2/5 under
 polynomial height. The near-critical greedy word fails H1; W-star —
 an explicit greedy word in DIV*+H1 with polynomial height and
 quadratic subword complexity — fires the band-to-digit transfer's
-exclusion law, a proved TIF* instance on L527's own supply class at
-candidate-proof rung; the same greedy rule yields a continuum-sized
+exclusion law, a candidate-proof TIF* instance on L527's own supply
+class; the same greedy rule yields a continuum-sized
 family, residual stated exactly. Tier 0.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary/]]: The 2-adic seed of a parity word is verbatim the published
@@ -320,7 +321,7 @@ shift-conjugacy of the 3x+1 map, term by term; the tape-infinitude
 form in published coordinates is a slice of the open half of the
 Periodicity Conjecture, and no published statement reads the binary
 digits of the conjugacy against word structure. Frontier map with
-hashed primaries, the exact dictionary, and the nearest-miss record.
+fetched primaries, the exact dictionary, and the nearest-miss record.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/_index|positional_height_complexity_fence/]]: The L528 exclusion mechanism's firing test, realizer-free: condition
 (F) is exactly its M-uniform firing class, with a two-sided
@@ -328,8 +329,9 @@ height/window-excess dictionary. Branches: no DIV* word of
 polynomial positional height and subexponential subword complexity
 has a nonnegative-integer realizer, nor any with slope under
 kappa = 1.7095. Kills L527's polynomial-height zero-entropy supply
-stratum, W-star and the schedule family included; residual stated,
-H1-superlinearity open. Candidate proof, tier 0.
+stratum, W-star and the schedule family included; residual stated.
+H1 forces no superlinear complexity; slope floor 19/10 on the
+single-zero class, general H1 floor open. Candidate proof, tier 0.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem/]]: The post-tape entry theorem (candidate proof; tier 0): 2-adic
 steering of the Mersenne exit depth (Lemma S) makes the first
@@ -341,9 +343,10 @@ pivot to one consecutive-pd link past the seed horizon. Nothing
 controls Q_{p_1}; no divergence statement; no H1 progress.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/post_tape_universality/_index|post_tape_universality/]]: Door-facing lead for post-tape universality, minted as L600: every
-finite word of positional anchor-stream data is realized on a
-positive integer orbit strictly after tape exhaustion with access
-payment exactly 0 — no finite-window positional conditioning
+finite odd-start parity word, with the window data it determines,
+is realized on a positive integer orbit strictly after tape
+exhaustion with access payment exactly 0 — no finite-window
+positional conditioning
 forces a new inverse-cylinder bit. Statement, proofs and evidence
 live on the row; the obstruction class stays here as the door
 consumes it.
@@ -367,9 +370,9 @@ per cycle: enemy words with 2-adically irrational realizers, and the
 S3 decision-robustness bar.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/reanchor_realizer_pinch/_index|reanchor_realizer_pinch/]]: The quantitative re-anchor/realizer pinch: what strong H1 costs on
-the integer slice, both constants optimal; candidate proofs, tier 0.
-THEOREM P: a deep pd re-anchor after every zero, height floor mu^L;
-mu sharp, c_* unimprovable. THEOREM T's cascade tower meets strong
+the integer slice, both constants optimal for their routes; candidate
+proofs, tier 0. THEOREM P: a deep pd re-anchor after every zero,
+height floor mu^L; mu sharp, c_* the balance point of its route. THEOREM T's cascade tower meets strong
 H1 and DIV*, lock vacuous, so lock-based exclusion is family-bound
 (LEMMA R) and the successor demand collapses to 2-adic digit
 forcing. Least realizers sit at nearly full cylinder scale: the
@@ -427,12 +430,13 @@ survivors go to L529/TIF*. Universal reopening retired as unmeetable;
 class-local satisfaction costs superpolynomial complexity. Tier 0.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/single_sided_supply_channel/_index|single_sided_supply_channel/]]: Structural narrowing of the rank-1 door's injection (b): L610's bank
-escape kills its two-sided face from divergence alone (bounded-bank
-pairs stop, after an explicit count); the sole surviving channel — a
-low landing from a high source — carries the kappa = 1
-share-of-bit-length floor as its cost. Not a density law; the
-frequency question is the open object — answered negatively for the
-display currency by L614, whose surviving address is the integrality
+escape, conditional on repaired L591, kills its two-sided face from
+divergence alone (bounded-bank pairs stop, after an explicit count);
+the sole surviving channel — a low landing from a high source —
+carries the kappa = 1 share-of-bit-length floor as its cost. Not a
+density law; the frequency question is the open object — answered
+negatively for the display currency by L614's corollaries (under an
+unadjudicated refuted-as-stated verdict), pointing to the integrality
 lead.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/sparse_twist_minimal_fold/_index|sparse_twist_minimal_fold/]]: Lead: the minimal q-Pade vanishing demand of the drift tower's first
@@ -450,7 +454,7 @@ nu(w) to have infinitely many nonzero binary digits -- TIF*'s
 obligation discharged on the sub-kappa stratum, H1 removed
 (carriers: L260(T1) tier 0, L29(i) tier 1). Grammar-side per
 tail_fed_floor_instrument's steer. The rotation join extends the
-kill to two-boundary rotation words at every drift s in (0, 1/2),
+kill to two-boundary rotation words at every drift G in (0, 1/2),
 conditional on the escape-floor's audit debt. Tier 0.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law/]]: The block-height criterion (candidate; tier 0) —
@@ -476,7 +480,8 @@ answer.
 [[research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor/_index|sustainable_class_residue_floor/]]: The sustainable-class residue floor: ∃G_V ↑ ∞ bounding below the least
 odd seed realizing a V-sustainable pd-interval of clock length L — any
 growing G_V finitizes (S) with explicit F(B). The fixed-t rung is
-candidate-proved; no printed antecedent. Obstructions: (a) CLOSED by
+candidate-proved and extends Rozier's Lemma 6.1 (t = 1); the floor
+has no printed antecedent. Obstructions: (a) CLOSED by
 the relaxation wall; (b) closes as a question (the pin-floor transfer
 is an identity); the counting face must supply G_V, whose problem now
 sits at the dip-survival frontier; its rateless form is
@@ -506,8 +511,9 @@ disjoint rung bands are divisibility/odd-state events for a generic
 odd-denominator recurrence. Equivalent dictionary, unconditional,
 proved; no difficulty reduction, infinitude, or minimum bound. The
 structured-numerator weld it once owed is CLOSED in the negative by
-tape_weld_dichotomy: no prefix-determined lift rule can be
-informative.
+tape_weld_dichotomy: an unconstrained prefix-determined lift rule's
+residue carries only what its author put there (height budget H < D
+the reopening condition).
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tape_infinitude_form/_index|tape_infinitude_form/]]: Door-facing lead for the tape-infinitude form, minted as L601
 (L527 ⟺ TIF*: every parity word with DIV* and H1 has a 2-adic seed
@@ -531,10 +537,10 @@ slice.
 published as termination of a mixed binary-ternary rewriting system
 (Yolcu-Aaronson-Heule), a termination certificate is exactly a
 Psi-form supplier with the bar's two clauses fused, and their printed
-exclusion of the matrix-interpretation class is a foreign echo of the
-(ii)-failure ledger; the bridge obligation is presenting the residual
-cell as a rewriting restriction, which is likely not finitely
-presentable.
+exclusion of natural matrix interpretations for Zantema's unary
+system is a foreign echo of the (ii)-failure ledger; the bridge
+obligation is presenting the residual cell as a rewriting
+restriction, which is likely not finitely presentable.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tif_demand_law_reduction/_index|tif_demand_law_reduction/]]: Lead: TIF* on the DIV*-and-H1 class is exactly the dual-completion
 demand law's epsilon=2 instance (numerator -C_N 3^{-O_N}, offset {0},

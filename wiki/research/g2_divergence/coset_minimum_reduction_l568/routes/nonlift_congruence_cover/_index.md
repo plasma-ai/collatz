@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T17:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:05Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover
@@ -51,8 +51,10 @@ CRT-exact (measured: the 3-of-5-class design misses zero 2-windows and
 its per-5-window licensed count is exactly 3 at every one of the 1705
 starts -- no analytic loss).  Queries are `O(1)` (compare `t mod m`);
 design time is `O(sqrt m)` multiplications by BSGS in the
-order-`m` quotient, trivial at `m <= 9` at every recorded rung including
-`(149,94)`.  Sigma is an explicit label atom: at split sheets membership
+order-`m` quotient, trivial at `m <= 9`, which the recorded
+covering-modulus table gives at every recorded rung including `(149,94)`
+(the table is not re-run by this entry's evidence; the first probe below
+verifies it).  Sigma is an explicit label atom: at split sheets membership
 forces it (`-1 notin <2> mod 7153`), at merged sheets (`2^6 = -1 mod
 13`) the `q, beta` atoms distinguish the colliding labels.  No lift and
 no archimedean-size predicate is ever read -- which is exactly why the

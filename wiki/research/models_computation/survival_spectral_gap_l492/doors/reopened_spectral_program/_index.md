@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T17:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:08Z
 ---
 
 # research/models_computation/survival_spectral_gap_l492/doors/reopened_spectral_program
@@ -46,15 +46,21 @@ uniform backward-tree gap, whose two stacked conjectures (uniform
 gap + bridging lemma) remain exactly as unsupported as at closure.
 (2) [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]
 (held in g1_tower) supplies effective
-Diophantine control on the driving Sturmian slope -- two-sided
-CF-denominator bounds for log2(3) with no exceptional
-denominators -- which is precisely the input shape the route's
-three documented failure modes named as missing: the
+Diophantine control on the driving Sturmian slope -- an effective
+irrationality measure for log2(3), two-sided with no exceptional
+denominators, equivalently the CF-denominator control
+q_(k+1) < 360 q_k^(13.3) -- which is precisely the input shape the
+route's three documented failure modes named as missing: the
 periodic-vs-aperiodic comparison (see the exact_rate door of
 [[theory/models_computation/L47_survival_sturmian_cocycle/_index|L47]]),
 the window-monotonicity advisory, and the sup question (both held
 with the fragment family,
 [[theory/models_computation/L115_bounded_excess_fragments/_index|L115]]).
+The sharp-survival argument filed on 2026-09-15 under the exact_rate
+door derives the m = 3 entropy rate without any effective
+irrationality input (author standing), so the rate itself does not
+wait on this route; the periodic-vs-aperiodic comparison stays open
+there as a route to the Perron data of finite truncations.
 
 **The first increment.** Certified enclosures of uniform
 k-step character-sum contraction restricted to conductors
@@ -69,8 +75,9 @@ artifact regardless of whether the bridging lemma ever lands.
 
 **Binding riders.** (1) Twin
 negative control as MUST: the 3n-1 tower must reproduce identical
-enclosures -- conjugacy is a theorem
-([[theory/models_computation/L48_b_blindness_theorem/_index|L48]]);
+enclosures -- conjugacy by n -> -n is exact (its class-level
+form for the survival sets is
+[[theory/models_computation/L48_b_blindness_theorem/_index|L48]] (ii));
 disagreement is a bug, never a discovery. (2) Kill test first, as
 above. (3) Kill-scope precision: a slow-decay profile is a new
 variant, not a fired kill. (4) Value-channel cap on every

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T02:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:34:57Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import
@@ -39,7 +39,11 @@ awaiting adversarial audit, carried with its evidence by the
 lead on L528's ladder; the import itself is an **open obligation** —
 missing mathematics stated as a gap, never a result. Everything on this page is tier 0: candidate proofs
 awaiting adversarial audit, or exact-integer computational evidence
-(re-runnable; committed outputs carry no weight).
+(re-runnable; committed outputs carry no weight). On 2026-10-07 the
+census paragraph below was corrected against a recomputation from its
+definitions: the deficit range 1.7× to 56.3× and the frozen-window law
+`[onset, ~Δ/log₂ 3]` recorded there did not match the failing windows,
+and the period-13 heuristic ratio at `k = 1` is 1.0000, not 1.0007.
 
 **The target.** PP-COS-ESC: no canonical all-odd tail in the gap-one
 depth-{1,2} corner grammar is eventually periodic with any
@@ -107,15 +111,21 @@ reduced-conductor classes of primitive supercritical patterns through
 period 22 — 115 classes — decides the displayed import (the exact
 `min_k` count against `ord_{M_π·3^r}(2^S)`, every `r < r_0`) by exact
 integer arithmetic: **41 classes fail on exact
-`r`-windows**, with count-over-order deficits ranging 1.7× to 56.3×
-(census generator and full table:
+`r`-windows**, the 41st being the degenerate period-1 class `(2)` with
+`M_π = 1` (census generator and full table:
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/factor_aware_two_clause_repose/_index|factor_aware_two_clause_repose]],
-`evidence/census_orders.py`). The failing windows obey a frozen-window
-law — each failing class fails exactly on `[onset, ~Δ/log₂ 3]`, the
-onset controlled by `(1 + σ + a)` — exact on all 41 failing classes.
-So the import as displayed is not an open conjecture to be proved: it
-is refuted at named finite classes, and every viable descendant is a
-re-pose that concedes the failing windows.
+`evidence/census_orders.py`). Recomputed from the census definitions,
+the largest count-over-order ratio on a failing class's window runs
+from 1.07× (572410702499, period 13) to about 2.97×10^4 (432733752511
+and 2163668762555, period 20). Each of the 40 nondegenerate failing
+classes fails on one contiguous `r`-interval, starting at `r = 0` or
+at a positive onset at most `1 + σ + a` (`σ = v_3(S)`,
+`a = v_3(ord_{M_π}(2^S))`); the right ends do not track `Δ/log₂ 3`
+(`r = 1` at 7153, `10` at 46075, `33` at 2163668762555, against
+`Δ/log₂ 3 ≈ 7.6, 6.9, 22.7`). So the import as displayed is not an
+open conjecture to be proved: it is refuted at named finite classes,
+and every viable descendant is a re-pose that concedes the failing
+windows.
 
 **Order-hopeless classes.** At 15 census classes the count side
 satisfies `count_0 ≥ λ(M_π)` (Carmichael function of the reduced
@@ -156,7 +166,7 @@ windowed — exactly the shape the two-clause re-pose addresses.
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]]
 lead's twin bullet once stated the twin's deposit "can change
 `gcd(C_π, F)`" — false for the bare flip, which gives `C^− = −C_π`
-exactly with `gcd(C_π, F)` unchanged. The carrying lead now states the
+exactly with `gcd(C_π, F)` unchanged. The carrying lead states the
 corrected twin fence (same reduced conductor, coset constant flipped
 to `−c`, `−1 ∈ ⟨3⟩` failing at every tracked conductor); any gcd
 change must come from re-anchoring the window, not from the flip.
@@ -398,7 +408,7 @@ each qualifying `n ∈ V_k(q)` corresponding to the unique `m` with
 and it measures the row the fixed-`k` word enumerators exclude:
 `M = 572410702499` (the period-13 residual class) has
 `|V_1| = 69,874,136` and `|V_2| = 8,478` — heuristic ratios
-`|V_k|/(q·2^{-kL})` of 1.0007 and 0.994 — with `k = 2` margin
+`|V_k|/(q·2^{-kL})` of 1.0000 (0.999997) and 0.994 — with `k = 2` margin
 `ord_M(2^S)/|V_2| ≈ 2.1×10^5`.
 
 **At the full conductor the margins are largest.** At `D = q`,
@@ -459,9 +469,10 @@ such a structured window-projection estimate.
   [[../library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf|held copy]]):
   claims checked (author-recorded); source proof not verified.
   For complex `α,β` with `(α+β)^2` and `αβ` nonzero integers and `α/β`
-  not a root of unity, the theorem bounds `P(Φ_n(α,β))` for positive integers
-  `n > C`, with `C > 0` effectively computable in terms of `ω(αβ)` and
-  the discriminant of `Q(α/β)`. No coprimality condition is imposed.
+  not a root of unity, the theorem bounds `P(Φ_n(α,β))` from below by
+  `n·exp(log n/(104 log log n))` for positive integers `n > C`, with
+  `C > 0` effectively computable in terms of `ω(αβ)` and the
+  discriminant of `Q(α/β)`. No coprimality condition is imposed.
   The canonical statement records the bound and notation conventions.
   The parameter hypotheses and effective-threshold range still require checking
   for an application. This supplies one large prime divisor of a cyclotomic

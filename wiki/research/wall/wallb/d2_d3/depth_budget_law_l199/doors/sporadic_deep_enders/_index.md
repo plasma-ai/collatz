@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T03:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:56:55Z
 ---
 
 # research/wall/wallb/d2_d3/depth_budget_law_l199/doors/sporadic_deep_enders
@@ -32,12 +32,13 @@ deep enders forever. Nothing above heuristic strength is filed.
 recession directions at c = 1; it says nothing about sporadic realization. An
 existence proof at unbounded scale — the natural route is backward-tree counting
 in the Krasikov-Lagarias style
-([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
+([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|the
 analytic shelf's held Krasikov-Lagarias card is the route's source —
 reference-only; nothing here consumes its bounds]]), growing preimage trees
 below a deep endpoint — would re-arm the jump directions sporadically against
 the horizon schedule. This is the named attack front on the horizon non-closure
-statement (L301). Re-arming takes more than existence: L167's realization step
+statement (L301, refuted as stated; its successor L558 keeps the same sporadic
+fence). Re-arming takes more than existence: L167's realization step
 consumes affine families (aligned increment profiles o, D_u, gamma classes
 across scales), not lone members, and sporadic deep-enders carry uncontrolled
 mixed words — the second half of the front is assembling any family-like

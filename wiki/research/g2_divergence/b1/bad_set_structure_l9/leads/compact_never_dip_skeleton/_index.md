@@ -11,7 +11,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-26T09:23:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:50:55Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9/leads/compact_never_dip_skeleton
@@ -29,8 +29,8 @@ symbolic limit, and the periodic words of the coefficient-survival
 class are supercritical -- by
 [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] Theorem B(i) their
 3n + 1 rational cores are negative and their 3n - 1 transports are
-the positive twin cycles. That is a genuine skeleton -- of the wrong
-class.
+positive rational twin cores. That is a genuine skeleton -- of the
+wrong class.
 
 [[theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]](d) defines
 S_V = {m > V : sigma_T(m) = infinity}, the actual integer threshold
@@ -43,8 +43,10 @@ independent of the additive constant. The two are not the same
 condition, and the reason is sharp: a nontrivial positive T-cycle
 has core c/(2^p - 3^k) > 0 with c >= 0, hence 2^p > 3^k --
 subcritical -- so its word FAILS coefficient survival at the full
-period while its orbit never dips, the accumulated rho carrying it
-(L48(iii)'s 5 -> 7 -> 10 witness on 3n - 1 is exactly this). Sign
+period while its orbit never dips, the accumulated rho carrying it.
+L48(iii)'s 5 -> 7 -> 10 witness on 3n - 1 is the mirror case: its
+word 110 is supercritical (9 > 8) and survives, a positive cycle
+sharing every survival quantity with 3n + 1. Sign
 therefore enters through the prefix remainder and its descent
 threshold, the layer the compact skeleton omits -- the same split
 [[theory/models_computation/L496_first_dip_automata/_index|L496]] records
@@ -63,6 +65,10 @@ The choice-flavored literal form of the same instinct is separately
 dead -- conservativity, absoluteness, limit-computability, with no
 reopening condition -- at the sibling grave
 [[research/g2_divergence/b1/bad_set_structure_l9/leads/choice_conservativity_grave/_index|choice_conservativity_grave]].
+
+On 2026-10-07 this page's reading of L48(iii)'s 5 -> 7 -> 10 witness
+was corrected: that cycle's word survives (supercritical), so it is
+the mirror of a subcritical positive T-cycle, not an instance of one.
 
 The live ledger dependencies remain exactly the stated obstruction:
 L261 Theorem B(i), L47's coefficient layer, L48's b-blindness and

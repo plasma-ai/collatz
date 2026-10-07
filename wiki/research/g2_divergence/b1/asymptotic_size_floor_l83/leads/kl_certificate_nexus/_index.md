@@ -2,19 +2,20 @@
 name: research/g2_divergence/b1/asymptotic_size_floor_l83/leads/kl_certificate_nexus
 desc: |
   Open lead: the certificate nexus -- one exact-rational feasible
-  point for the Krasikov-Lagarias LP at k = 3 (27 residue classes)
-  settles three debts at once: it discharges part (c)'s provenance
-  flag at the certified-variant grade, supplies the certified lower
-  bound L175's dormant kl_separation door waits on (modulo L148's
-  identity door), and hands that identity a certified anchor. The
-  machinery is proven in-tree (L137, L282, L278); k = 11 recovers
-  0.84 certified. Not probed.
+  point for the Krasikov-Lagarias LP at k = 3 (9 principal
+  variables, the classes m = 2 mod 3 modulo 27) settles three debts
+  at once: it discharges part (c)'s provenance flag at the
+  certified-variant grade, supplies the certified lower bound L175's
+  dormant kl_separation door waits on (modulo L148's identity door),
+  and hands that identity a certified anchor. The machinery is
+  proven in-tree (L137, L282, L278); k = 11 recovers 0.84 certified.
+  Not probed.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:50:55Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/leads/kl_certificate_nexus
@@ -26,6 +27,10 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.** Author-recorded navigation, its load-bearing quotes
 read off the live corpus pages and the held source; the literature
 values are tier-0 context, and nothing here asserts standing.
+On 2026-10-07 this page's k = 3 and k = 11 system sizes, its account
+of the paper's appendix, and its L175 gap and warrant wording were
+corrected against the held preprint, the exact_lp_certification door
+and L175's card.
 
 **Where it points.** Three cards in two areas -- this claim and
 L148 on the b1 ladder, L175 on the wall -- wait on one finite
@@ -37,13 +42,17 @@ finitely many linear inequalities", as
 [[research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index|this
 claim's own exact_lp_certification door]] records -- and one
 exact-rational feasible point for the Krasikov-Lagarias linear
-program at k = 3 (states mod 3^3, 27 residue classes; the paper
-prints the k = 2 system in full in its appendix, from which the
-general construction is mechanical) settles three debts at once:
+program at k = 3 (9 principal variables, one per class mod 3^3 with
+m = 2 mod 3; the general program is printed as (2.7)-(2.14) on
+pages 4-5 with index conflicts that the door requires reconciled
+before a certificate supports the import, and the appendix on
+pages 18-20 prints only the k = 2 difference inequalities and the
+different L_2^EL program) settles three debts at once:
 
 - **This claim's provenance flag, at the certified-variant grade.**
   The door records that a k = 3 certificate would already give (c) a
-  certified variant beating the 27/64 of
+  certified variant -- on (c)'s divergence hypothesis, at an exponent
+  weaker than 0.84 -- beating the 27/64 of
   [[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104, the
   certified in-corpus rung whose exponent is the bar a certified
   k = 3 variant clears]].
@@ -52,10 +61,11 @@ general construction is mechanical) settles three debts at once:
   dormant kl_separation door]] reopens the day a certified lower
   bound on the untruncated level-3 Perron value exceeding 0.6102
   lands anywhere in the tree: the published gamma_3 = 0.6112620 sits
-  exactly 0.0010620 above the certified windowed ceiling of
+  at least 0.0010620 above the certified windowed ceiling (exactly
+  that far above its bracket's upper end 0.6102) of
   [[theory/wall/format/L175_windowed_format_infeasibility/_index|L175,
   whose K-L separation consequence is arithmetic on the quoted
-  constant -- one warrant tier below the theorem it decorates]]. A
+  constant, carrying no warrant of its own]]. A
   certified k = 3 feasible point at rational lambda' with
   log2 lambda' > 0.6102 bounds the published constant's defining
   expression from below -- the 0.0010620 gap is exactly the
@@ -67,8 +77,8 @@ general construction is mechanical) settles three debts at once:
   [[research/g2_divergence/b1/kl_ladder_rung3_l148/doors/untruncated_advance/_index|L148's
   untruncated_advance door]] conjectures "untruncated C-native
   supremum = K-L gamma_k", whose k = 3 data point is that same
-  0.611262 -- equal to all six printed decimals against the
-  untruncated supremum computed on
+  0.611262 -- agreeing to six decimals with the printed 0.6112620,
+  against the untruncated supremum computed on
   [[theory/g2_divergence/b1/L148_kl_ladder_rung3/_index|L148, the certified
   k = 3 rung whose entire effectivity price is the truncation]].
   Both sides of that comparison are floats today; a certified
@@ -92,9 +102,10 @@ three times, in claims that never touched this ladder:
 The literature side is tier-0 context: I. Krasikov and J. C.
 Lagarias, "Bounds for the 3x+1 problem using difference
 inequalities", Acta Arith. 109 (2003) 237-258 (arXiv:math/0205002)
--- Table 2 for the gamma_k ladder and the k = 11 attribution to
-D. Applegate's numeric computation, the appendix for the k = 2
-system printed in full
+-- Table 2 (printed page 16) for the gamma_k ladder and the k = 10, 11
+attribution to D. Applegate's numeric computation, pages 3-5 for the
+program, the appendix (pages 18-20) for the k = 2 difference
+inequalities and the L_2^EL program
 ([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
 held source on the analytic shelf]]).
 
@@ -115,9 +126,10 @@ LP seeds, rational perturbation, exact Fraction verification -- on
 the reconstructed K-L inequality system at k = 3, and commit the
 rational feasible point as an evidence asset under the
 exact_lp_certification door: that executed probe would make this a
-developed route. Then decide k = 9/11: 3^11 = 177147 residue classes at
-k = 11 -- "this is work, not a wall" per the door -- recovers the
-record 0.84 exponent at certified grade.
+developed route. Then decide k = 9/11: 3^10 = 59049 principal
+variables at k = 11 (one per class mod 3^11 with m = 2 mod 3) --
+"this is work, not a wall" per the door -- recovers the record 0.84
+exponent at certified grade.
 
 **Fences.** Navigation only: nothing consumed, no statement touched,
 no probe run; the three-debt reading rests on the quoted door and

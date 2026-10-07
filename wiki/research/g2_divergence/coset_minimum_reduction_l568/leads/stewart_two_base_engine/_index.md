@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:41:54Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine
@@ -26,9 +26,11 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.** Published anchor
 (statement shape verified against the published form, cited as
 literature, not refiled):
-Senge-Straus finiteness and Stewart's effective form -- the sum of
-base-2 and base-3 digit sums of n exceeds
-loglog n / (logloglog n + C) - 1, via Baker plus
+Senge-Straus finiteness and Stewart's effective form -- for n > 25
+the number of nonzero base-2 plus nonzero base-3 digits of n, and so
+the sum of its two digit sums, exceeds
+loglog n / (logloglog n + C) - 1 with C effective in the bases
+(Stewart 1980, Theorem 1, printed p. 64), via Baker plus
 Loxton-van der Poorten. This is repulsion, unconditional and
 effective, in exactly the BOTH PRIMES arithmetic: sparse
 2-representation plus sparse 3-representation forces a few-term
@@ -55,20 +57,24 @@ polylog occupancy targets. **Bridge obligation:** the
 alignment lemma (windowed 2-side sparsity welded to 3-side arrival
 structure). The natural weld rides
 [[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]] -- but
-[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s RIDER
-bars spending that identification until the repaired claims are filed, so
-the bridge may use only the raw 2-side ledger plus 3-adic valuations
-until then.
+L402's canonical tail and typing (its clauses (ii)-(iv)) are
+author-recorded, and
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]], which
+carries no RIDER clause, records them as source-only, relies on none of
+L402's results, and proves by its rider obstruction that the
+L548-to-L568 conductor weld is still needed. So the bridge may use only
+the raw 2-side ledger plus 3-adic valuations until that weld is filed.
 
 **Diverged copy.** This copy diverged from its twin at
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|L419's copy]],
 which holds the transcribed [[../library/stewart_1980_two_bases/theorem_1|Stewart 1980 (card claims
 checked)]] Theorem 1 statement, the named bridge obligations (ST-ALIGN,
 ST-LOCALIZE, ST-SCALE), and the executed Poisson-scale crossover with
-its evidence leg -- consult that copy. In this subtree the twin's L417
-RIDER reference reads as
-[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s RIDER,
-as the transfer sketch above already records.
+its evidence leg -- consult that copy. The twin's L417 RIDER reference
+has no counterpart on
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]], which
+re-scopes L417's four-gap core without a RIDER clause; the bar recorded
+above rests on L566's defect record and rider obstruction instead.
 
 **Upgrade.** Any improvement of loglog to a log-power for the special
 rationals -b/D at S-unit conductors (the general theorem ignores the

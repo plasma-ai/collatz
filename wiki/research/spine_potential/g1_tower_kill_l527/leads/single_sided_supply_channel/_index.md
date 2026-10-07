@@ -2,19 +2,20 @@
 name: research/spine_potential/g1_tower_kill_l527/leads/single_sided_supply_channel
 desc: |
   Structural narrowing of the rank-1 door's injection (b): L610's bank
-  escape kills its two-sided face from divergence alone (bounded-bank
-  pairs stop, after an explicit count); the sole surviving channel — a
-  low landing from a high source — carries the kappa = 1
-  share-of-bit-length floor as its cost. Not a density law; the
-  frequency question is the open object — answered negatively for the
-  display currency by L614, whose surviving address is the integrality
+  escape, conditional on repaired L591, kills its two-sided face from
+  divergence alone (bounded-bank pairs stop, after an explicit count);
+  the sole surviving channel — a low landing from a high source —
+  carries the kappa = 1 share-of-bit-length floor as its cost. Not a
+  density law; the frequency question is the open object — answered
+  negatively for the display currency by L614's corollaries (under an
+  unadjudicated refuted-as-stated verdict), pointing to the integrality
   lead.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T06:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:23Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/single_sided_supply_channel
@@ -26,6 +27,9 @@ updated: 2026-09-05T00:54:50Z
 **Status: open (structural narrowing of the rank-1 door's injection (b);
 tier 0, author-recorded). It consumes
 [[theory/g1_tower/L610_two_run_hop_ceiling/_index|L610]] and nothing else new.**
+On 2026-10-07 §3's floor was restricted to L610 (5.3)'s range
+`d <= 10^100`, and §1 and §5 were brought to L610's explicit L591
+conditional, L613's scope, L597's narrowed wall and L614's filed verdict.
 
 **What it is.** Not a density law. It is the structural narrowing of
 injection (b) that L610 forces, plus the honest measurement of how far the
@@ -56,8 +60,10 @@ stating precisely about this.
   "eventually always, `max(log2 m_n, log2 m_{n+1})` grows" only along **pd
   anchors** and only **under H1**; L595(4) is divergence-only but is still
   restricted to pd anchors carrying `delta_n >= delta*(M)`. The statement above
-  is about **every** consecutive-anchor hop, needs **only** L29(i), and carries
-  an explicit count.
+  is about **every** consecutive-anchor hop, consumes the infinite tail
+  **only** through L29(i), and carries an explicit count. Like L595's
+  engine it rests on the L591 import: L610 states (4.1) as an explicit
+  conditional on repaired L591(A.4)/(C.2)/(C.3).
 - **The count is effective; the onset index is not.** L610 caps how many
   bounded-bank hops there can be; it says nothing about where they sit. That
   asymmetry is the whole reason this is not yet a supply law.
@@ -86,8 +92,8 @@ sit.
 ## 3. What the surviving channel already costs (L610 §5)
 
 Every single-sided low landing is expensive in source bank size. Past the
-explicit threshold `d >= 10^15 (lambda' + 1) log(6ed)`, L610 (5.3) gives, in
-bits,
+explicit threshold `d >= 10^15 (lambda' + 1) log(6ed)` and within (5.3)'s
+range `d <= 10^100`, L610 (5.3) gives, in bits,
 
     log2 m >= d / (1.66e12 * log(6ed)),
 
@@ -99,12 +105,14 @@ So a low landing forces a **non-vanishing mantissa share** of the source
 anchor's bit length: the source cannot be almost-all bank. Certified exactly
 at `(lambda', d)` over `M' in {1, 10^3, 10^12}` and
 `d in {10^20, 10^40, 10^100}`. The threshold form itself — every
-`lambda' >= log 2` and every `d >= 10^15 (lambda' + 1) log(6ed)`, not only
-the grid — reduces to the single true-real inequality
+`lambda' >= log 2` and every `d` from `10^15 (lambda' + 1) log(6ed)` up to
+`10^100`, not only the grid — reduces to the single true-real inequality
 `1/kappa_b - 1/(1.66*10^12) >= 1/(10^15 log 2)`,
 `kappa_b = (1 + eps) K log2/log3`, certified by bracket
 (`3.26*10^{-15} >= 1.45*10^{-15}`, with `d/log(6ed)` increasing carrying it
-past the threshold).
+past the threshold). The bound `eps < 1.4*10^{-8}` inside `kappa_b` is
+L610's certificate for `d <= 10^100` only; `eps(d)` grows with `log d`
+beyond it, so (3.1) is not asserted past `10^100`.
 
 ## 4. Honest assessment — this is a fragment, not the law
 
@@ -142,19 +150,26 @@ Two honest negatives to carry with it:
    coset_minimum_duality route]] kills the counting clause there class-wide.
    Any density mechanism must come from the hop stream itself, not from the
    sampler's low representatives.
-3. **Not** anything in the CGN/coset-cost class
-   ([[theory/g1_tower/L597_saturated_flat_family/_index|L597]]'s wall), and not a
+3. **Not** an exit payment read from clearance size alone over all local
+   hops ([[theory/g1_tower/L597_saturated_flat_family/_index|L597]]'s wall,
+   which its card narrows to that class: its former class-wide coset clause
+   is refuted, so no wider CGN/coset-cost wall is consumed here), and not a
    finite-window positional bar (post-tape universality).
 
 The census currency's answer to item 1 is given on
 [[theory/g1_tower/L613_pair_uniform_census_rate/_index|L613]]: a square-root
-window bank-record rate, provably nothing faster and no onset index from
-any multiplicity bound — the frequency law needs a currency that is not
-a multiplicity bound.
+window bank-record rate (conditional on the repaired L580(b)/L611/L612
+carriers), and no argument whose only input is a pair-multiplicity bound
+forces a faster rate; L613 scopes its onset/rarity no-go to the finite
+extremal word and claims no infinite-sequence version — the frequency law
+needs a currency that is not a multiplicity bound.
 
 The display currency's answer to item 1 is
 [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]], and it is
-negative outright: an explicit word carries DIV\* and H1 — by L601 the
+negative as filed — its COROLLARIES 1 and 2 carry an ungraded independent
+refuted-as-stated verdict on their finite-prefix-to-integer transfer, not
+yet adjudicated, while its clauses (a)-(e) survived: an explicit word
+carries DIV\* and H1 — by L601 the
 complete positional content of the horn — while every realization's bank
 rises at every hop, with realizations above every floor, so no composition
 consuming only positional data plus DIV\*, H1 and the displayed

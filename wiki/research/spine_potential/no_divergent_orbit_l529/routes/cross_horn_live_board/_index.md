@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T00:00:00Z
-updated: 2026-10-07T19:59:11Z
+updated: 2026-10-07T20:43:37Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes/cross_horn_live_board
@@ -94,9 +94,10 @@ statement shells; no tier rides any of them.
    together with [[theory/g1_tower/L378_consecutive_germ_empty/_index|L378]]'s
    freshness and the scoped LOCK clause of
    [[theory/g1_tower/L381_u2_collar/_index|L381]] to show that H1 forces
-   re-anchorings at a rate incompatible with L305/L521's budget.  L378--L381
-   are tier 0 and [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]
-   is tier 1, but their closing conclusions are cycle, mantissa-return, or
+   re-anchorings at a rate incompatible with L305/L521's budget.  L378, L380
+   and L381 are tier 0; L379 is tier 1, and
+   [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] is tier 1,
+   but their closing conclusions are cycle, mantissa-return, or
    conditional statements; L379 says expressly that it proves nothing about
    divergent orbits.  L428 is open and has had no whole-statement adversarial
    pass, so it is not a held link.  First construction: write pd as the
@@ -113,7 +114,7 @@ statement shells; no tier rides any of them.
    shows why the naive identification
    “pd time = canonical L379 anchor” is false while supporting, only on its
    finite domain, the exact record-threading calculation.
-   The transport this gap prices is now charted rather than open: the
+   The transport this gap prices is charted rather than open: the
    [[research/spine_potential/g1_tower_kill_l527/routes/anchor_clearance_reduction/_index|anchor_clearance_reduction
    route]] on L527's own ladder puts \(D_3\), pd and H1 on the anchor stream
    alone, makes the pd predicate positional along that stream, and gives the
@@ -162,13 +163,13 @@ statement shells; no tier rides any of them.
      \sum_j (g^*(j)+1)N^{bT}_j2^{-j}<\infty,
    \]
    after which run mass and the floor follow on that orbit -- a conclusion the
-   held floor L683 (entry 4) now supplies, run mass through L330(a), so this
+   held floor L683 (entry 4) supplies, run mass through L330(a), so this
    link is retained for its own conditional content, not as the face's route.
    The convergence arithmetic is conditional on the named caps; the
    unconditional composite this row once asserted was refuted as stated by
    the batch fresh-context verification recorded at L565's
    `evidence/verify/` (report with its rerunnable countermodel harness), and
-   the row now carries the re-scoped conditional cashing lemma at tier 0;
+   the row carries the re-scoped conditional cashing lemma at tier 0;
    the far-band exact certificate stops at \(j=100000\), and the Lemma-ST
    and window conventions have the page's stated scope debts.  The refuted
    predecessors L416--L419 are not used; this link uses only their live
@@ -196,7 +197,7 @@ statement shells; no tier rides any of them.
    and the two-band cash-out through
    [[research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|L393's
    two_band_residual]] keep whatever independent value they have -- L565 is
-   now a conditional cashing lemma at tier 0, and their sharpest increment
+   a conditional cashing lemma at tier 0, and their sharpest increment
    remains the all-\(j\) up-window tail (extend the exact far-band cap past
    \(10^5\), or prove the claimed \(2^{0.9502j}\)-type analytic tail with
    uniform constants) -- but they are not progress toward this face; the
@@ -228,7 +229,7 @@ statement shells; no tier rides any of them.
    proving anything conditional on them.  Nothing in the retained KS-mass
    program touches CARRY or proves the G2' interface — though its
    [[research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|two_band_residual]]
-   leg now also carries the CARRY side's closed injection-2 residue: the
+   leg also carries the CARRY side's closed injection-2 residue: the
    `kill(FD)` cell is where the even-bank corner lands (see
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]]),
    so its closure through the floor and L393(a) retires that corner on both
@@ -355,7 +356,7 @@ has narrowed from the widest logical seam to a reading-choice-plus-residuals
 gap: the face theorem exists at tier 0 under the global freeze, and completed
 DIV and CARRY programs would constitute L528 once that freeze is taken as the
 face definition -- with the caveat that the DIV lane as it stands buys more
-than FaceDIV needs, at FLOOR's price, a price L683 (tier 0) has now paid.
+than FaceDIV needs, at FLOOR's price, a price L683 (tier 0) has paid.
 
 ## Composed warrant and adjacent-seam audit
 

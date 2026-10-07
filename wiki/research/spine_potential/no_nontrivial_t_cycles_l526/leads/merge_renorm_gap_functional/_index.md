@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-31T20:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:48Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/merge_renorm_gap_functional
@@ -38,9 +38,10 @@ system, the displacement layer left oriented.
 1. **Doubling lemma (candidate, elementary):** prove
    |C(A,K) + C(A,K)| <= c·A·|C(A,K)| by Pascal-type induction on the
    mixed sumsets |C(A,K) + C(A,K')| descending the recursion.
-   Measured support at toys: |C+C|/|C| = 12.4 at (3,9), 26.4 at
-   (3,12), 20.0 at (4,11), 22.2 at (5,11) — linear-in-A scale, far
-   below the generic quadratic.
+   Measured support at toys: |C+C|/|C| = 12.4 at (K,A) = (3,9),
+   26.4 at (3,12), 20.0 at (4,11), 22.2 at (5,11) — far below the
+   generic ratio of about |C|/2 (42, 110, 165, 231 at these cells);
+   four toy points do not fix the growth rate in A.
 2. **Published bridge (currency named — additive structure):** feed
    the doubling into the Balog–Gowers–Szemerédi-type gap-alphabet
    bound to get a non-enumerative O(sqrt(binom(A,K))·A) alphabet — a

@@ -6,15 +6,15 @@ desc: |
   polynomial height. The near-critical greedy word fails H1; W-star —
   an explicit greedy word in DIV*+H1 with polynomial height and
   quadratic subword complexity — fires the band-to-digit transfer's
-  exclusion law, a proved TIF* instance on L527's own supply class at
-  candidate-proof rung; the same greedy rule yields a continuum-sized
+  exclusion law, a candidate-proof TIF* instance on L527's own supply
+  class; the same greedy rule yields a continuum-sized
   family, residual stated exactly. Tier 0.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T18:45:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:44:58Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/pd_ladder_and_h1_reach
@@ -166,7 +166,8 @@ tables identical.)
   `5j ≤ 5D_i − 3D_{i+1} + 6m_i + 2`. (Proof: within a run the score drops by 5
   per step, so a run's maximum is its anchor; anchor scores strictly decrease
   along blocks, `3ΔD ≤ 3 < 2L_i`; a gap `1` never beats the next anchor,
-  deficit `6m_i + 5 − 3D_{i+1} < 0`; so the suffix maximum after any run point
+  deficit at most `6m_i + 3 − 3D_{i+1} < 0` (attained at the first gap `1`);
+  so the suffix maximum after any run point
   is the next anchor's score. Executed in all 473 fully-reported blocks; no
   gap `1` is ever pd.) Hence
   `min pd depth in block i = ⌈(3D_{i+1} − 6m_i − 2)/5⌉`, whose driver is
@@ -242,8 +243,9 @@ among the `2ℓ` points `R_d^{−j}(0), R_d^{−j}(ξ_d)`: at most `2ℓ` cells.
 > `p_{W★}(K) ≤ 11.3K² + 32K + 3` for `K ≥ 23`; in particular
 > `p_{W★}(K) <= 13 K^2` for every `K ≥ 1`.
 
-(Measured on a 250,000-letter prefix: `p(512) = 8005` against the bound's
-`3,405,824` — an upper bound may be loose; the grid check is exact and green.)
+(Measured on a 250,000-letter prefix: `p(512) = 8005` against the driver's
+grid bound `13K² + 130K + 10 = 3,474,442` — an upper bound may be loose; the
+grid check is exact and green.)
 
 ## THE KILL: W★ has no nonnegative-integer realizer
 

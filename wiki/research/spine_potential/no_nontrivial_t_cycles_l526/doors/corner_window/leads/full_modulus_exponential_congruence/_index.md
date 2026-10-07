@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-31T00:38:52Z
-updated: 2026-10-03T02:46:41Z
+updated: 2026-10-07T20:32:54Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence
@@ -78,8 +78,9 @@ least element of its cycle: no such \(w\) exists. With
 \(S=3^K+2^a3^b(2^e-1)-2^{K+e}\) and \(R=2^{a+f}(2^e-1)+3^a(2^f-1)\), the
 exact complement identity \(3^bR-2^fS=\Delta\) holds, closure forces
 \(\Delta\mid R\), the run law gives \(a=v_2(x+1)\le72\) (the largest
-admissible first-block start is \(x+1=3\cdot2^{72}\); \(a=73\) admits no
-odd cofactor in the window) and the least-start lemma gives \(e\le a\),
+admissible first-block valuation is 72, attained only at odd cofactor 3,
+\(x+1=3\cdot2^{72}\); \(a=73\) admits no odd cofactor in the window) and
+the least-start lemma gives \(e\le a\),
 so \(0<R<2^{L+147}\), while
 \(\Delta=3^K/\Theta>3^K/2^{74}>2^{K-74}\ge2^{L+147}\)
 (\(\Theta<2^{74}\); \(K-L=85345081892375224147\ge221\)). Contradiction.
@@ -105,7 +106,11 @@ unconditional_corner_m_floor lead]], which kills every \(m\le91\) at the
 cell with no complement machinery and stops at exactly \(m=92\) for the
 measured reason recorded on the door's fourth amendment. It excludes no live
 window minimum and lowers no finishing cost: a lead-level conditional
-theorem, not a reduction of the door's demand.
+theorem, not a reduction of the door's demand. On 2026-10-07 the
+valuation-cap parenthetical above was restated from largest start to
+largest valuation, the repair shape the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/verification_record|verification
+record]] names (\(X^*+1>3\cdot2^{72}\) is an even start of valuation one).
 
 **Residual identities worth keeping** (bespoke to this decomposition;
 machine-checked): the tail-defect family — \(D(Q)=S(Q)-(3^b-2^b)\ge0\)
@@ -158,7 +163,8 @@ coupled only through \(u^{K}2^{A-K}\equiv1\).
   does not reach it.
 - It is **not** a covering statement, so the interval-closure certificate floor (Lemma
   C+D of
-  [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/block_compression|block_compression]])
+  [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/block_compression|block_compression]],
+  itself conditional on a finite-net transfer by the door's third amendment)
   does not reach it either.
 - It is where the chart's rank-2 door ("genuinely new arithmetic consuming
   \(\Delta=2^A-3^K>0\)") would have to live, and where the classical machinery

@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T12:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:08Z
 ---
 
 # research/spine_potential/entry_sequence_realizer_l93/doors/family_entry_recurrence
@@ -34,26 +34,26 @@ here.
 inline).
 
 - [[theory/g2_divergence/b1/L189_regime1_window_discrepancy/_index|L189]]
-  (divergent orbits have unbounded prefix ratios, with a
+  (divergent positive orbits have unbounded prefix ratios, with a
   quantitative excursion corridor -- composed from this family line's own
   bricks, among them this line's renormalized identities
   [[theory/spine_potential/L92_renormalized_value_identity/_index|L92]](i)/(i')):
-  the crash stratum and the post-exit marginal regime are empty of
-  divergent orbits.
+  the crash stratum and regime II proper (the two-sided band) are
+  empty of divergent positive orbits.
 - Entry-tracking machinery that quantifies along actual deep anchors:
   the score D3(x) = max_k (3 v2(T^k(x)+1) - 2k) reads the orbit's actual
   entry-depth sequence at germ -1 (v2(x+1) IS this line's entry depth
   there);
   [[theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law/_index|L332]]
-  (the anchored depth law: quantified escalation along
-  actual deep anchors at exact rate 5/3, with hop-time caps and headroom
-  contraction) and
+  (the anchored depth law: at every deep anchor the repay saturates
+  within slack 4, depth escalation at rate 2/3 per T-step) and
   [[theory/wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/_index|L334]]
-  (the deep-horn ladder: all-ones repulsion and a
+  (the deep-horn ladder: per-hop depth escalation at rate at least 5/3,
+  hop-time caps and headroom contraction, all-ones repulsion and a
   finite-cascade guard) quantify along those anchors. One caveat rides
-  any citation of L334: its seventh clause holds only under an
+  any citation of L334: its clause DL-7 holds only under an
   attained-supremum hypothesis; the weld below consumes only the
-  finite-cascade guard clause, which is untouched.
+  finite-cascade guard clause (DL-6), which is untouched.
 - The anchored lane is assembled from this family's own bricks (its
   candidate is built from L142 and L112 with a wedge ingredient), so the
   coordinate correspondence between the two rigs is a translation

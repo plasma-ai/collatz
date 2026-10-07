@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:50:24Z
 ---
 
 # research/g0_cycles/locked_block_exclusion_l368/doors/lock_frontier
@@ -21,7 +21,8 @@ updated: 2026-09-05T00:54:50Z
 
 **The approach.** The frontier work is purely computational and cleanly
 staged. (1) j = 21/22: death parameters are recorded (k* = 12,793,477
-and 11,476,598 with their slopes) but the exact-grade re-runs were never
+and 11,476,598; L368's proof records no slope for either) but the
+exact-grade re-runs were never
 credited -- a fresh certified run of the cycle-half certificate at the
 recorded parameters closes them. (2) j = 24: upgrade the interval-grade
 lock (q = 72,788,200) to exact grade by the same divide-and-conquer

@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:01:57Z
 ---
 
 # research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors/sharp_g_collapse
@@ -49,10 +49,11 @@ within-stratum conductor of
 [[theory/g2_divergence/zeta/L439_stratum_anticollision_conductor/_index|L439]]
 gives injectivity of V |-> x_d(V) mod 2^t at level t = A - 1 and
 says nothing at levels j > A, which is where the collapse lives.
-The balanced-representative pin quoted as the external input on
+The adelic-rigidity dichotomy P1 quoted as the external input on
 [[theory/g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]]
-constrains representatives modulo 2^A 3^k -- integrality margins,
-not landing counts at 2-power levels beyond A. And any single-cell
+decides cycle-or-void from a word's residue with a no-near-cycle
+margin -- integrality margins, not landing counts at 2-power levels
+beyond A. And any single-cell
 certified enclosure is subsumed by the elementary ceiling j*
 already proved. Genuinely new equidistribution input is required.
 

@@ -7,12 +7,12 @@ desc: |
   the absorption lemma (candidate) removes the cap's regime side
   condition on the continuation branch, so the certify branch carries
   no log-d factor. Serves gap g1. Posed: the burst gap; the composition
-  lemma (bridge item 3) is claim-sized and now fully displayable.
+  lemma (bridge item 3) is claim-sized and fully displayable.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:31:39Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy
@@ -42,8 +42,9 @@ depth–dlog ruler]], the `g ≡ 1` demand
 form `d·log 3 − log(−1/m)` in two 2-adic logarithms. Published, effective,
 unconditional bounds (Yu's p-adic linear forms,
 [[../library/yu_1989_linear_forms_padic_logarithms/theorem_1|Theorem 1 of Acta Arith. 53 (1989)]]
-as carried by L591 (B.2)–(B.3); the two-log 2-adic form of Bugeaud–Laurent)
-cap it:
+as carried by L591 (B.2)–(B.3), under its printed Kummer and
+coefficient-order hypotheses; the two-log 2-adic form of Bugeaud–Laurent,
+free of them) cap it:
 
 ```
 v_2(3^d·m + (2^g − 1)) <= C·(1 + log m)·(1 + g)·(1 + log d)^κ
@@ -69,7 +70,7 @@ is the integral of past increments, the certificate converts to cost:
   survives merely-unbounded clearance verbatim — it registers on the
   cross-horn side and does NOT open this claim's demand_rate_law door;
   it files as shared credit only, never as door progress.
-- **Target B (per-block ratchet; H2 flag riding, now fully
+- **Target B (per-block ratchet; H2 flag riding, fully
   displayable).** Under the TENDING form the required bank level
   ratchets by `L3` per cheap hop (depth multiplies by `L3` per cheap
   window while level is static), so a cheap stretch entered at depth
@@ -170,7 +171,7 @@ display does not exclude the creature's cell (`v = 27` needs
 `log2 max(m, 1023) >= 27/15,835`; the carry alone supplies ~10 bits),
 the burst floor is inhabited-sharp at its cell
 (`F(17) = ln(2^27/3^17)` exactly), and no sharpening of the burst
-envelope past `(2·5077565)^{1/17} = 2.594…` per step is lawful there.
+envelope past `(2·5077565)^{1/17} = 2.583…` per step is lawful there.
 Twin honesty: the cap itself is |·|-symmetric; the one-sidedness lives
 in the demand's existence and `ε_n > 0` — the certify branch alone is
 sign-light, the trichotomy as composed is sign-consuming.
@@ -192,7 +193,7 @@ with room.
 
 The two-log constants are carried by a claim:
 [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] (C.1)–(C.3) carries
-Bugeaud–Laurent 1996 Thm 3 as a hashed primary (the Pink–Ziegler
+Bugeaud–Laurent 1996 Thm 3 as a held primary (the Pink–Ziegler
 transcription
 ([[../library/pink_ziegler_2018_monatsh/theorem_2|their Theorem 2, a quotation of Bugeaud–Laurent's Corollary 1]])
 — their preprint display ([[../library/pink_ziegler_2018_monatsh/equation_8|(8)]])
@@ -248,7 +249,7 @@ two constants.
 
 The burst regime gains a second, exponential floor: the Ellison bound
 `|2^j − 3^q| > 2.56^q/2` for `q > 12` (Rozier–Terracol arXiv:2502.00948
-v5 Lemma B.1; primary now fetched and transcribed — W. J. Ellison, "On
+v5 Lemma B.1; primary fetched and transcribed — W. J. Ellison, "On
 a Theorem of S. Sivasankaranarayana Pillai", Sém. Théorie des Nombres
 de Bordeaux 1970–71, printed exposé n° 12, Numdam id
 STNB_1970-1971____A10_0; the finite patch
@@ -296,7 +297,7 @@ certified CF of `log2 3` with max partial quotient `a_max` gives
 `F(D) >= ln2/(2·(a_max + 2)·D)` for ALL `D` below the horizon —
 polynomial (`1/D`) across the whole burst window instead of
 exponentially decaying: at `D = 566` the certificate floor
-(`≈ 1.7·10^{−6}` at `a_max <= 700`) sits ~33 orders above both envelope
+(`≈ 8.7·10^{−7}` at `a_max <= 700`) sits ~33 orders above both envelope
 legs, and the exact-recycling depth display upgrades from logarithmic
 to the linear product floor `W·D >= X·ln2/(2·(a_max + 2))`. Posed
 sub-problem: extend the L328 evidence harness (it already certifies 14
@@ -334,14 +335,14 @@ pays visibly (`Δ_n ≈ (L3−1)·n ≈ 0.195·Q_n`), as only integrality kills 
 
 1. **The import row: LANDED.**
    [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] (tier read
-   live) carries all three legs with hashed primary sources — Matveev
+   live) carries all three legs with held primary sources — Matveev
    via DLR (A.1)–(A.4), Yu/de Weger CWI-65 (B.2)–(B.3),
    Bugeaud–Laurent 1996 Thm 3 (C.1)–(C.3) — with the degenerate-case
    ledger and this route's consumption surface named as interface C2
    ((I.3)–(I.4)). The quotation-at-minting law is satisfied at the row;
    the print-discipline seams above ride any consumer.
 1b. **The Ellison import (the burst leg's one new source):** the
-   primary is fetched, hashed, and transcribed (facts above); what
+   primary is fetched and transcribed (facts above); what
    remains for a mint is the row itself carrying the two-Theorem-3
    disambiguation and the load-bearing patch, with the three-schedule
    evidence harness (silent on both record-margin separation schedules,
@@ -379,7 +380,7 @@ composition, no anchor clock, no demand-rate frame).
 
 **Report of facts (tier 0; retrieval, not verification; to be
 reconciled against L591's carriers).** The p-adic cap family this
-route consumes now has direct-source citable statements, located and
+route consumes has direct-source citable statements, located and
 cross-checked: (i) the first consequence of Yu's 2007 Main Theorem
 (page 190;
 [[../library/yu_2007_padic_logarithmic_forms_iii/_index|Forum Math. 19, 187–280; card claims checked for Section 1, Theorems I–II and Lemma 13.1's statement, proofs unread; publisher's PDF held]])
@@ -400,15 +401,23 @@ and the same thesis): constant
 2-adic lifting-the-exponent identities (`v₂(3^s − 1) = 1` or
 `2 + v₂(s)`; `v₂(3^s + 1) = 2` or `1`). Either print meets an
 `o(a)`-cap interface on bounded-cofactor windows with explicit
-constants. Card cautions on (i): the agreement of the two
-transcriptions "exactly where they overlap" is not verified; the
-landed Palojärvi–Seppälä card records its main p-adic bound as unread
-with Lemmas 4.2 and 5.1 claims checked; the "Chim thesis (TU Graz)"
-is not held and is not the JNT paper; the statement itself is read on
-the Yu (2007) card from page 190, an unnumbered display whose deduction
-the print omits (page 194), with `n·C₀(2,1,2) = 1.531517·10^{11}` from
-the printed formula, so the prefactor and cap shape are the print's and
-the "Main Theorem" label was this route's. Card
+constants. Card cautions on (i): the print carries the statement
+itself on page 190, as the first of two consequences of the Main
+Theorem given "for the purpose of illustration", free of the Main
+Theorem's hypotheses (1.5), (1.15) and multiplicative independence (the
+Main Theorem itself does not apply over Q at `p = 2`) and stated
+without proof (its deduction from Theorem 3 is omitted, page 194);
+`n·C₀(2,1,2) = 1.531517·10^{11}` from the printed formula, with `h₁, h₂`
+the modified heights `max(h_0(α_j), 1/(16e²))` and
+`B >= max(|b_1|, |b_2|, 3)` (1.18); `κ = 1` is this route's label for
+the exponent of `log B`, not the print's κ of (1.2); Palojärvi–Seppälä's
+Theorem A.2, read on the Yu (2007) card in that file's text layer only,
+restates the second consequence (the Sharpening II form, `log T` in
+place of `log B`), matching the first only in the prefactor at
+`n = 2, p = 2`, so the agreement "exactly where they overlap" is not
+established, and the landed Palojärvi–Seppälä card records its main
+p-adic bound as unread with Lemmas 4.2 and 5.1 claims checked; the
+"Chim thesis (TU Graz)" is not held and is not the JNT paper. Card
 cautions on (ii): the preprint transcribes only Bugeaud–Laurent's
 Corollary 1, not Corollaries 1/2; `48/(log 2)⁴ = 207.9406… ≈ 207.94`,
 the prefactor of its (10) at `p = 2, f = 1, D = 1`, so the `207.95`

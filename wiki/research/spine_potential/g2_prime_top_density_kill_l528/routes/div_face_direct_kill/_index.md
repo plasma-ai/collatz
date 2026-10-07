@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T13:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:29:39Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill
@@ -25,8 +25,9 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.** The G2' front's map of record for the top-density kill: an
 ordered chain from the corpus as it stands to L528's fall. Lead language
 throughout -- the map asserts navigation, never standing; the composed
-warrant is the contiguous held prefix only (one link, tier 2), and the map
-entry itself is tier 0. Sign-site, stated once for every path below: the +1
+warrant is the contiguous held prefix only (entries 1-3), at the lowest
+tier on it (entry 1 tier 2, entries 2 and 3 tier 0), and the map entry
+itself is tier 0. Sign-site, stated once for every path below: the +1
 enters as the carry -- the centers' side of zero and the funding product's
 side of one (on the twin, P_p < 1 kills the whole CT cell in one line; on +1,
 P_p > 1 is what keeps it alive) -- and any deciding functional must consume
@@ -51,14 +52,14 @@ that datum or it is wall-blind.
    (5) gives L528 iff kill(FaceDIV) and kill(FaceCARRY) as quantifier
    logic; the route's evidence re-runs green (fresh runs of record on this
    front). Contingency, named: the H2-coordinate legs ((4)/(5)'s clearance
-   reading) ride the anchor-clearance reduction, now minted as
+   reading) ride the anchor-clearance reduction, minted as
    [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1, the
-   G1 front's ladder), clauses (A)-(E) -- a cross-front verify dependency
-   with an independent verify cycle in flight on the G1 side; the CT leg
+   G1 front's ladder), clauses (A)-(E) -- a cross-front dependency whose
+   independent verification on the G1 side is complete; the CT leg
    ((1)-(3)) is self-contained at route level. The composed warrant of this map
    remains its contiguous held prefix at the LOWEST tier on the chain --
    entry 1 is tier 2, this entry is tier 0. **Post-FLOOR reading.** The split
-   survives as quantifier logic but is now degenerate: L683 + L325(e) put
+   survives as quantifier logic but is degenerate: L683 + L325(e) put
    every divergent orbit on the NT side, so FaceDIV = empty and
    FaceCARRY = {Div and H2}. The split no longer buys independent
    prosecution -- it buys only the vocabulary in which the closure of one
@@ -99,7 +100,9 @@ that datum or it is wall-blind.
    and the surviving strict supercritical candidate has clause (ii) carried
    by proof at width W+1 --
    [[theory/g2_divergence/div/L581_supercritical_count_escape/_index|L581]]
-   (tier 0, verify leg staged). This gap is thereby REDUCED: what must
+   (tier 0; refuted as stated at its batch verification and repaired in
+   place, its repaired statement not re-verified). This gap is thereby
+   REDUCED: what must
    exist is now clause (iii) alone -- SC_HIRC(V, W+1), the H2 cap on the
    supercritical mass S along the (W+1)-tame times of an escaping germ --
    fenced by the critical mechanical countermodel (a fixed integer realizer
@@ -176,8 +179,8 @@ that datum or it is wall-blind.
    band-to-digit transfer) is BUILT at tier 0 on
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]:
    exact digit extraction, the lift-correct L568 weld, and the transfer
-   identity with its high/low-lift dichotomy. **The map does not
-   shorten**: the anchored engine hypothesis is an equivalent
+   identity with its high/low-lift dichotomy. **The transfer does not
+   shorten the map**: the anchored engine hypothesis is an equivalent
    formulation of the kill on the corner class (the interface identity
    F_N = log_2(rbar_N + S_N)), so no separable arithmetic leg was
    removed; what changed is the datum's coordinates — the branch

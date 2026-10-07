@@ -10,7 +10,7 @@ sources:
   - https://arxiv.org/abs/1909.03562
 status: open
 created: 2026-07-23T22:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:39:22Z
 ---
 
 # research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import
@@ -24,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 (held arXiv:1909.03562v7, printed/file page 12) supplies the exact
 source frequency range, rate and uniformity. The canonical page
 records the full statement and the source-object definitions on
-pages 5–6 and 9, including chronological offsets and iid positive
+pages 4–6 and 9, including chronological offsets and iid positive
 geometric inputs. It also translates the source's negative exponent
 to the positive-sign e_q notation used here. The statement has no
 digit-block hypothesis. Its clauses are author claims checked;

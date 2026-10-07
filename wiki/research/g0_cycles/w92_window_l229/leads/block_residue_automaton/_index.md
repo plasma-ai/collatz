@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:00Z
 ---
 
 # research/g0_cycles/w92_window_l229/leads/block_residue_automaton
@@ -76,8 +76,9 @@ strength:
 **Honesty rider.** L531's all-survive branch is REALIZED at the corner
 prime 17218217 -- million-member translate families at rung 93 on the
 same corner cell, with C0 == C1 == 0 -- so the banked ledger prime
-alone cannot empty the corner: per-prime emptiness can fail branch-wise
-at the only prime the ledger holds. The value here is the reduction
+alone cannot be counted on to empty the corner: per-prime emptiness can
+fail branch-wise at the only prime the ledger holds, as it does one
+rung above m = 92. The value here is the reduction
 shape -- the residue side is mechanical and finite per prime, the hinge
 isolated to class regularity -- never a claim that the finite check
 succeeds. And the residue calculus is sign-indifferent counting

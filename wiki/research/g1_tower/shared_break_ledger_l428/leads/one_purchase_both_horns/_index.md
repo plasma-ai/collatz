@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:51:48Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/one_purchase_both_horns
@@ -28,10 +28,13 @@ updated: 2026-09-05T00:54:50Z
 **The observation.** The corpus records the two horn-specific halves of one
 result, a single windowed coset-minimum increment, separately —
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
-coset-minimum center gate holds the G2' half]], with
-[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567's CONSEQUENCE
-clause pricing it: one windowed coset-minimum increment advances the three
-G2' programs at once]], while this claim's shared ledger and
+coset-minimum center gate holds the G2' half]] (the pricing that one
+windowed coset-minimum increment advances the three G2' programs at once
+was
+[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567's original
+CONSEQUENCE clause, refuted as stated and re-scoped: the live row transfers
+L568 windowed-minimum bounds only under an inventory/transport theorem that
+is not proved]]), while this claim's shared ledger and
 [[research/g1_tower/break_rewrite_dissolved_l379/doors/break_ledger/_index|L379's
 break_ledger door — the coset minima of -1's <2>-coset mod 3^d realized as
 break targets — hold the G1 half]] — and no card asserts the synthesis: five
@@ -72,12 +75,12 @@ dictionary that moves Link 3's floors onto the divergent side.
 [[theory/wall/wallk/L564_backward_walk_duality_certificates/_index|L564's
 backward-walk duality, with least representatives monotone under left
 extension so threshold pruning is a complete census]], is the certified
-enumeration instrument that generates certified windowed-floor tables mod
+enumeration instrument that can generate certified windowed-floor tables mod
 3^n for the full family — extending
 [[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/_index|the
-scan-computed best-window table B(n,L) on L561's coset_is_full_mod9_fiber
-lead, which covers only the 2^{-1}<8> subfamily and is not certified
-enumeration]].
+exact best-window table B(n,L) on L561's coset_is_full_mod9_fiber lead,
+computed on a declared grid (n = 4..13) and covering only the 2^{-1}<8>
+subfamily]].
 
 *Link 4 (the rate law).* Filed as the sibling
 [[research/g1_tower/shared_break_ledger_l428/leads/re_anchoring_nexus/_index|re_anchoring_nexus:
@@ -108,7 +111,7 @@ events it prices.
 Order matters: pin the family (1), generate floors (3), convert them (2),
 then state the rate law with the converted floors as its arithmetic leg
 (4), riding the break-crossing recursion (5). Each link alone moves one
-card; the chain gives this claim its named missing object from three
+card; the chain would give this claim its named missing object from three
 independent directions at once.
 
 **Where it points.** Both horns, one windowed increment. The G1 leg: this claim's
@@ -118,11 +121,14 @@ routing
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|L527's
 break_ledger_rate door: the rate law plus the shared ledger closes H1 on
 the repaired tending form]]. The G2' leg: the same windowed increment is
-the object L528's center gate names as the board's single missing bound,
-reached through the f=1 kernel stratum where L548's identity holds — L567's
-one-increment-pays-three-programs consequence extended across the area
-boundary into G1. The G0 bonus: the same increment lower-bounds the break
-targets against the S-dagger demand inside the (unfenced) E1 band,
+the lower-bound half of what L528's center gate names missing, reached
+through the f=1 kernel stratum where L548's identity holds; the gate's
+other half, the inventory theorem L567 and L568 would need before one
+increment advances several programs, is not proved, and carrying one
+increment across the area boundary into G1 is this lead's proposal, not a
+consequence any live row states. The G0 bonus: the same increment
+lower-bounds the break targets against the S-dagger demand inside the
+(unfenced) E1 band,
 transferring to general-cycle kills through L379's fenced caps — paying
 the cycle face of the shared ledger as it stands.
 
@@ -143,7 +149,9 @@ the F1 identity on L548, the dichotomy and carry duality on L561, the
 census instrument on L564, the window price and rate on L521 and L380, the
 recursion on L351, the routing on the L527/L528 doors. The index-3 factor-4
 mechanism is quoted as what it is on L567's identity_weld door —
-author-recorded candidate, not independently audited. Each cited result
+author-recorded candidate, not independently audited. L567's original
+CONSEQUENCE clause, refuted as stated, is cited above as route motivation
+only, never as a live pricing (corrected 2026-10-07). Each cited result
 keeps the standing its own page records and nothing here moves it; this
 entry asserts navigation and possibility, never standing —
 author-recorded lead material. No link supplies the

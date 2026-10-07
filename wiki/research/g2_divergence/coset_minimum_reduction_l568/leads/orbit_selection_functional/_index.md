@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T15:48:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:52:21Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/orbit_selection_functional
@@ -56,8 +56,10 @@ cylinder with odd multiplier, so the two iterates of `nu` and of its `j`-prefix
 differ by an odd multiple of `floor(nu/2^j)`.  The L568 digit states of `-b/D`
 are `B_0 = b`, `delta_j = B_j mod 2`, `B_{j+1} = (B_j + delta_j D)/2`.  A
 three-field carriage coordinate `(y, r, lambda)` reconstructs
-`u = D_p y - D r - lambda D D_p` (item 1 of `anchor_transport_inventory`, used
-at its recorded tier-0 standing), from which `t = v_2(u)`, `sigma = sign(u)`,
+`u = D_p y - D r - lambda D D_p` (item 1's coordinate bijection of
+`anchor_transport_inventory`, which survived that lead's batch verification
+while item 1's licensed-record iff did not; used at its recorded tier-0
+standing), from which `t = v_2(u)`, `sigma = sign(u)`,
 and the anchor origin `a = [u 2^{-t} D_p^{-1}]_D` are **recovered**, never
 carried.  A **typed occurrence** is such an event with an absolute tape
 endpoint `h` and a digit word `xi`; it is well formed when `xi` is the L568

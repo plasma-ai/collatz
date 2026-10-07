@@ -3,9 +3,10 @@ name: research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pa
 desc: |
   The M1 leg of the composed closure: the general-consecutive-pair
   zero-window, demand, and membership lemmas the canonical-core
-  closure still assumes. Verification debt, not open mathematics --
-  the proofs are filed at sibling claim L441 (the lock's partial
-  closing theorem), author-recorded at tier 0, so the door's
+  closure still assumes. Verification debt, not open mathematics, on
+  the certified ladder -- the proofs are filed at sibling claim L441
+  (the lock's partial closing theorem) for its ten certified
+  convergents, author-recorded at tier 0, so the door's
   verified-grade condition is not yet met; the canonical-core
   composed closure still owes that grade and its statement of record
   before it sheds its last hypothesis.
@@ -13,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T00:35:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T20:43:59Z
 ---
 
 # research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt
@@ -39,9 +40,14 @@ filed: they are Lemma S and Lemma D of the sibling claim
 argument and the chord/tangent bound |2^t - 1| <= |t|),
 machine-pinned at the certified rungs, with an independent second
 implementation already produced by the splice program's
-reproduction legs. What the door names is verified grade on that
-claim, not a derivation: this door's content has contracted to that
-dependency edge.
+reproduction legs. Scope: L441 states and proves both lemmas only at
+consecutive pairs of its ten certified convergents (its ten-term
+ladder cap binds every clause). Its argument uses only the determinant
+identity and the sign straddle, which hold at every consecutive
+convergent pair of L3, but no filed row states M1 beyond the certified
+ladder. On the certified ladder, what the door names is verified grade
+on that claim, not a derivation: there this door's content has
+contracted to that dependency edge.
 
 **Where the grade stands.** The condition this door names is not
 met in-corpus:

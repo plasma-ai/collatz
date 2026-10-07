@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:38:53Z
-updated: 2026-09-18T00:16:18Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g2_divergence/z/rotation_constant_budget_l363/doors
@@ -26,9 +26,10 @@ a genuinely new bridging lemma.
 
 [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt/_index|m1_general_pair_debt/]]: The M1 leg of the composed closure: the general-consecutive-pair
 zero-window, demand, and membership lemmas the canonical-core
-closure still assumes. Verification debt, not open mathematics --
-the proofs are filed at sibling claim L441 (the lock's partial
-closing theorem), author-recorded at tier 0, so the door's
+closure still assumes. Verification debt, not open mathematics, on
+the certified ladder -- the proofs are filed at sibling claim L441
+(the lock's partial closing theorem) for its ten certified
+convergents, author-recorded at tier 0, so the door's
 verified-grade condition is not yet met; the canonical-core
 composed closure still owes that grade and its statement of record
 before it sheds its last hypothesis.

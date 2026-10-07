@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:44:47Z
 ---
 
 # research/wall/foundations/no_affine_linearization_l66/doors/remark2_repair
@@ -39,12 +39,13 @@ countable dense special set -- by L66(5c)/(5d), conclusions about
 closed sets or measure classes terminate at closure erasure or
 density-zero respectively.
 
-Why the constraints bind: (1) + (3) force the object to fiber over the 2-adic
-side with the 3-adic direction slaved (L66(3) -- the fiber over every
-window-class past is a singleton), so (2) has nowhere to act independently in
-any abelian-algebraic home (L66(4)'s general-recipient remark: any compact
-abelian group receiving both expansions trivializes the cocycle). A satisfying
-object must therefore break the category -- see the
+Why the constraints bind: in the two-completion home Z_2 x Z_3, (1) + (3)
+make the object a skew product over the 2-adic side with the 3-adic direction
+slaved (L66(3) -- the fiber over every past with infinitely many odd steps,
+every window-class past among them, is a singleton), and (2) has nowhere to act
+independently in any abelian-algebraic home (L66(4)'s general-recipient remark:
+any compact abelian group receiving both expansions trivializes the cocycle).
+A satisfying object must therefore break the category -- see the
 [[research/wall/foundations/no_affine_linearization_l66/doors/nonabelian_home/_index|nonabelian_home
 door]] for the one direction not yet excluded. Discharging this door means either
 constructing such an object with a working rigidity mechanism (reopening the

@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:30:13Z
 ---
 
 # research/g1_tower/break_rewrite_dissolved_l379/doors/break_ledger
@@ -40,12 +40,12 @@ words.
   sum_breaks 1/x_{i+1}; below any fence, once the tight bin is
   exhausted the fenced caps force
   sum_breaks 1/x_{i+1} > ln2/(57 D) / 2 — some break target must be
-  SMALL relative to its tower. The funding sum is a two-variable
-  p-adic form, and
+  SMALL relative to its tower. Each term v_2(3^{d_i} m_i - 1) of
+  the funding sum is a two-variable 2-adic form, and
   [[../library/bugeaud_laurent_1996_padic_distance_powers/_index|the linear-forms shelf
   holds Bugeaud-Laurent's specialized two-variable p-adic bounds as
-  a prospective instrument for exactly this sum — held, not yet
-  consumed]].
+  a prospective instrument for these terms — held, not consumed by
+  this door]].
 - *Coset minima:* every break target satisfies
   x' ≡ -2^{-v} (mod 3^d) (THEOREM U rearranged), so small break
   targets are small elements of the <2>-coset of -1 mod 3^d.
@@ -63,7 +63,7 @@ exponent that sets the band's ceiling]] narrows the band
 proportionally.
 
 **Boundary facts (proved, on the claim pages).** The m = 1 fiber is
-dead (LTE cap + Mersenne closure); the all-tight stratum is dead
-(S-dagger (a)); the small-word census is clean. The extreme m = 1,
-v large case is the Catalan equation itself — the door should not
-expect elementary closure at that corner.
+dead (LTE cap + Mersenne closure); the deep-top all-tight stratum
+is dead (S-dagger (a)); the small-word census is clean. The extreme
+m = 1, v large case is the Catalan equation itself — the door should
+not expect elementary closure at that corner.

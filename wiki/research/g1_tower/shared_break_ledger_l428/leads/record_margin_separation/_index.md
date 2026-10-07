@@ -3,18 +3,18 @@ name: research/g1_tower/shared_break_ledger_l428/leads/record_margin_separation
 desc: |
   The record margin is not free: a schedule obeying every structural
   law of a shortcut-T depth sequence has anchor depths tending to
-  infinity yet fails H1, so this claim's headline equivalence cannot
-  be read off THEOREM U plus the pd-record pullback -- and a twin
-  schedule fails the FORWARD direction under the all-anchors
-  reading. The exact repair: the anchor-stream condition equivalent
-  to H1 is the clearance tending to infinity along pd anchors, not
-  the depths.
+  infinity yet fails H1, so this claim's original depth-quantified
+  headline could not be read off THEOREM U plus the pd-record
+  pullback -- and a twin schedule fails the FORWARD direction under
+  the all-anchors reading. The exact repair, which L428 now carries:
+  the anchor-stream condition equivalent to H1 is the clearance
+  tending to infinity along pd anchors, not the depths.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T10:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:39Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/record_margin_separation
@@ -32,13 +32,16 @@ computed exactly, with controls that must behave differently.
 **Status: open.**
 
 **Where this points.** [[theory/g1_tower/L428_shared_break_ledger/_index|L428]] (open, no
-tier) states its headline as an equivalence: via THEOREM U
+tier) first stated its headline as an equivalence: via THEOREM U
 ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1, fenced to hop
 identity and cycle-side ledger), `H1` is equivalent to the anchor stream
 `(m_k, d_k)` self-tuning into ever-deeper 2-adic cosets, coset depths tending to
-infinity — and adds that each step is one line from a proved row. This lead
+infinity — and added that each step is one line from a proved row. This lead
 records that the equivalence needs one more ingredient than THEOREM U supplies,
-names it, and points at where the exact repair lives.
+names it, and points at where the exact repair lives. L428's statement has
+since been repaired onto the clearance along pd anchors and carries this
+separation as its index-set and currency warning; the paragraphs below
+describe the depth-quantified form it replaced.
 
 **What it rests on.** Two facts about L527's own definitions. First, the
 **pullback**: if a time `k` is pd with `a_k > 0`, the start `r` of its maximal
@@ -105,9 +108,9 @@ the exhibited obstructions — itself substantial: for the first schedule it mus
 forbid gap lengths growing past `3/2` of the depth — though restoring the
 equivalence as stated would still need an argument beyond the cited rows.
 Alternatively, adopting the repair below and re-stating the equivalence on the
-clearance along pd anchors closes it by correction. Until one of those lands,
-the claim's headline should be read as carrying an obligation of undetermined
-size.
+clearance along pd anchors closes it by correction; L428's statement now
+takes that route, so the original depth-quantified headline is superseded
+rather than carrying an open obligation.
 
 **The repair, which exists and is exact.** The equivalent anchor-stream condition
 is not `d_i → ∞` but `Q_{r_i} → ∞` along pd anchors, where the clearance is the
@@ -116,7 +119,9 @@ still a function of the anchor stream alone, and it obeys an exact one-block
 recursion in the hop data `(d', g)`. Both statements, with their arguments and a
 runnable check, are filed as
 [[research/spine_potential/g1_tower_kill_l527/routes/anchor_clearance_reduction/_index|L527's
-anchor_clearance_reduction route]]; this lead does not restate them. So the
+anchor_clearance_reduction route]], whose full statement, proof and evidence
+live at [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier
+1); this lead does not restate them. So the
 program this claim names survives intact — its equivalence statement needs
 replacing, not abandoning, and the named missing object (the divergent-side
 demand rate law) is untouched either way.

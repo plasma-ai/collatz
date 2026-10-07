@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:17Z
 ---
 
 # research/g2_divergence/div/taut_crash_absorption_l271/doors/corridor_anchoring
@@ -31,11 +31,13 @@ stratum), so a sound occupation-form corridor row exists with no new
 mathematics. Its defect is purely parametric: the demand first beats
 the supply when w^{5/6} > (1649/1000) 2V, i.e. near w ~ 2^40.5 at
 V = 2^32 -- far beyond any exactly-solvable window, with
-exact-integer margins of order 2^151 at the windows actually
-assembled. The door is any anchoring mechanism that brings the
-corridor's bite down to feasible w: a stronger anchor (better than
-the running-minimum bound on x_start), a sharper packing input, or a
-depth-escalation theorem that forbids the ghost's schedule outright.
+exact-integer margins of order 2^131 to 2^151 at the windows actually
+assembled (demands of order 2^45, 2^55 and 2^65 against supply 2^196,
+even at the minimal start x_start = V). The door is any anchoring
+mechanism that brings the corridor's bite down to feasible w: a
+stronger anchor (better than the running-minimum bound on x_start), a
+sharper packing input, or a depth-escalation theorem that forbids the
+ghost's schedule outright.
 
 **Why this door is the live one.** The realization argument that walls the
 [[research/g2_divergence/div/taut_crash_absorption_l271/doors/run_cap_rows/_index|run-cap]]

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:30:00Z
-updated: 2026-10-07T20:02:46Z
+updated: 2026-10-07T20:57:33Z
 ---
 
 # research/wall/wallb/connector/theorem_uc_undercut_ledger_l336/doors/v3_pre_repay_recurrence
@@ -52,13 +52,15 @@ recurrence (both horns killed would be integral-orbit descent) needs
 a uniform positive lower bound on mantissa-headroom growth along
 cascades — control of the fractional parts {d L3} at depths beyond
 the committed certificate range. What IS proved: the burn bracket
-reduces at both ends to the single pin UCc1, and every headroom
-bound on the lane cites exactly the committed certificate set (UCc1,
-UCc3, UCc4, with UCc7 = UCc1 cubed). What is assessed, not proved:
-that no committed family forces a deeper convergent of L3 — the
-ledger calculus transports the pin exactly, and repeated applications
-of it produced no successor pin; the next continued-fraction convergent
-of L3 lives at depths outside every committed certificate grid. This
+reduces at both ends to the single pin UCc1, and every bound of the
+undercut ledger cites exactly its certificate set (UCc1, UCc3, UCc4,
+with UCc7 = UCc1 cubed); the ladder law's committed forms add
+3^3 < 2^5, 3^8 < 2^13 and 2^84 < 3^53 (L334's inventory, 84/53 being
+the convergent after 65/41). What is assessed, not proved: that no
+committed family forces a deeper convergent of L3 — the ledger
+calculus transports the pin exactly, and repeated applications of it
+produced no successor pin; no convergent past 84/53 enters any
+certificate of L332, L334 or the undercut ledger. This
 paragraph claims no reduction to or from any transcendence
 statement; it records why the residual resists the calculus that
 produced it.

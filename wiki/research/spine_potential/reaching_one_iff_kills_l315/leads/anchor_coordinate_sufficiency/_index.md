@@ -569,10 +569,10 @@ the card stays **tier 0**.
 **Facts of record.**
 
 1. **The equivalence stands at candidate standing dependent on its proved
-   inputs, never above it:** L325 (tier 1) and L647's MASTER (tier 0) are
-   load-bearing
-   through Lemmas F and B1.  Kernel routing therefore internalizes L325's
-   inverse-scale identity and L647's MASTER ingredients before kernel use;
+   inputs, never above it:** L325 (tier 1), L683 (tier 0) and L647's
+   MASTER (tier 0) are load-bearing through Lemmas F and B1.  Kernel
+   routing therefore internalizes L325's inverse-scale identity and L647's
+   MASTER ingredients before kernel use;
    their needed pieces have short displayed derivations.
 2. **Lemma G is the load-bearing composition worth naming:** the split
    \(\Phi_j=\nu_j+\Gamma_j\) (\(\nu_j\in\mathbb Z_{\ge1}\), \(\Gamma_j\)

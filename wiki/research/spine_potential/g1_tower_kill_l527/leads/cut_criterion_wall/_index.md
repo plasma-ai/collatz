@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T15:12:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:31:55Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/cut_criterion_wall
@@ -82,7 +82,7 @@ positive-integer exclusion, and not what the horn needs.
 **Scope fence (so the wall is not over-read).** This walls type-(19)
 criteria: one omitted term, one linear form `P_n = b·3^{J_n}(z + S_n)`. It
 does not wall two-form Padé/Siegel-type 2-adic constructions; those meet
-their own fence, now primary-source-corrected
+their own fence, primary-source-corrected
 ([[research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|the
 window correction]]): the previously recorded `B/A < 3/2` ceiling
 transcribes only the β = 0 (Szász 1915) slice of the q-difference
@@ -98,8 +98,9 @@ orbit) and the absent `+1` site (the machinery's arithmetic sites are
 the q-factorial carries `3^i − 2^i`, 2-adic UNITS — never `v_2(x+1)`,
 `2^g − 1`, or a `(3x_j + 1)` window factor; nothing in it distinguishes
 genuine T from the L34 ghost). Both foreign-field lanes are fenced, by
-different arguments. Reopening events R1/R2/R3 and the unretired AMV
-primary debt (D2/D3) are recorded on the correction lead.
+different arguments. Reopening events R1/R2/R3 and the primary debts
+(the AMV primary D2 retired negative, D3 untranscribed) are recorded on
+the correction lead.
 
 **What would unwall it.** A criterion that survives `H_n` BOUNDED — one
 whose archimedean side does not need `3^{J_n}/2^{t_{J_n}} → 0`. Every
@@ -120,10 +121,14 @@ closed form.
 
 **Runnable check.** The walling computations run inside
 [L578's evidence](../../../../../theory/g1_tower/L578_clearance_financing_cap/evidence/main.py)
-(sections S5, S6, S8): both identities in integer form at every cut
-`J <= 30` on every seed in `[1, 500)`, the printed minimum of quantity (ii)
-over real orbits — exactly 1, not o(1) — the block-margin identity and the
-family's linear `H_n` against the logarithmic cap in exact rationals, and
-the mutation control (the eventually periodic word `(10)^∞` leaves the
-second quantity bounded away from zero, so the criterion does not fire on
-realizable words).
+(sections S5, S6, S8 and its mutation battery): both identities in exact
+arithmetic at every cut `J < 40` on every seed in `[1, 400)` (S6) and in
+integer form at every cut `J < 30` on every seed in `[1, 500)` (S8), cuts
+reached before the orbit's last odd step; the printed minimum over real
+orbits of quantity (ii) plus the omitted term `x_0·3^J/2^{t_J}` — that sum
+is the orbit value `x_{t_J}`, so the minimum is exactly 1, and quantity (ii)
+itself is `>= 1 − o(1)` wherever (i) holds, not o(1); the block-margin
+identity and the family's linear `H_n` against the logarithmic cap in exact
+rationals; and the mutation control (the eventually periodic word `(10)^∞`
+leaves the second quantity bounded away from zero, so the criterion does
+not fire on realizable words).

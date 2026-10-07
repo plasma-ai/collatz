@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:01:58Z
 ---
 
 # research/g2_divergence/realization/shunt_ray_realization_l88/doors/rd_enriched_realization
@@ -50,9 +50,10 @@ elimination, filed separately), so it cannot serve as an enrichment axis.
 The hunt narrows to the value/anchor channel: value-pinned anchoring
 below the level floor
 ([[theory/g2_divergence/c2/L57_quantified_anchor_barrier/_index|L57]] proves the
-threshold form), depth-uniform anchor control, and window-resolved size
+barrier down to the floor 3^k - 1; below it the question is open),
+depth-uniform anchor control, and window-resolved size
 data. The k >= 2 witnesses (the steered unfoldings of
 [[theory/g2_divergence/realization/L89_level2_density_barrier/_index|L89]] and
 L113) have not been checked against (viii); the enriched question is open
-at k = 1 and k = 2 alike, and any future stationary-schedule witness must
+at k = 1, 2 and 3 alike, and any future stationary-schedule witness must
 declare which enriched lists it survives.

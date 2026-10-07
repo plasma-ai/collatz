@@ -5,7 +5,7 @@ desc: |
   infinitude, so a PER-ORBIT INEFFECTIVE finiteness statement
   suffices for this shell even where effective rate-law programs
   rightly judge such statements dead; the missing height datum on
-  demand events (alpha) is the single gate now guarding the Baker,
+  demand events (alpha) is the single gate guarding the Baker,
   subspace, and zero-multiplicity corners, and its discharge would
   give this shell more than a rate law.
 tags: []
@@ -13,7 +13,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-07-29T20:16:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:36:25Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/ineffectivity_quantifier_note
@@ -34,13 +34,13 @@ quantifier is weaker, and the two judgments must not be conflated when
 assessing imports (Baker-type, subspace, zero-multiplicity finiteness all
 return ineffective finiteness natively).
 
-**The gate.** All three import corners currently die at one recorded
+**The gate.** All three import corners die at one recorded
 stone — demand events carry no positive valuation/height exponent — whose
 single missing input (a height-datum discharge) therefore guards the whole
 corner. This note records what a future discharge YIELDS at this shell:
 per-orbit ineffective finiteness, i.e. the horn itself, not merely a rate
-fragment. Currently uninhabited; the note changes how consumers weigh
-imports, not the shelf's status.
+fragment. No instrument inhabits the note as recorded; it changes how
+consumers weigh imports, not the shelf's status.
 
 **Lens.** Bookkeeping (no exclusion claimed): the sign enters only through
 whatever instrument inhabits the note; an instrument that cannot name its

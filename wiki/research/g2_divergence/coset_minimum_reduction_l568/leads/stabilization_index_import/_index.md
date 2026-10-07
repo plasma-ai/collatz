@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:44:37Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/stabilization_index_import
@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.** The
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|dlog_avoidance_count
 lead's bridge obligation opens with per-rung certified order/index
-data]] -- its recorded state is "ord ~ D^0.84 and D^0.90, subgroup
+data]] -- its recorded state is "ord ~ D^0.84 and D^0.89, subgroup
 index 4" at computed rungs, with index caps data-starved past the
 factoring wall -- while the corpus's decision machinery for exactly
 this <2>-membership/index arithmetic sits untouched in the wall's
@@ -59,10 +59,13 @@ own named need -- the CRT criterion at composite q, where (Z/q^r)*
 is non-cyclic and both the membership test and the stabilization
 argument need per-prime rework and recombination]] is precisely the
 S-unit-conductor demand: the ladder's conductors are generically
-composite -- prime only at the shallow rungs (5,3), (8,5), (11,7),
-D = 5, 13, 139, where the prime-power machinery already applies
-directly -- their unit groups then non-cyclic, and the index
-[(Z/D)* : <2>] the CRT-recombined object. One composite-q build
+composite -- prime only at the shallow mediant-ladder rungs (5,3),
+(8,5), (11,7), D = 5, 13, 139, where the prime-power machinery
+already applies directly (of this claim's nine certified rungs, which
+omit (11,7), only (5,3) and (8,5) are prime; every rung from (19,12),
+D = 7153 = 23 * 311, through (149,94) is composite) -- their unit
+groups then non-cyclic, and the index [(Z/D)* : <2>] the
+CRT-recombined object. One composite-q build
 pays both walls: it closes the last gap-hunt habitat on the d4_d5
 side and hands the g2 side its per-rung index arithmetic as
 theorems instead of re-derivations.

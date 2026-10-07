@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T05:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:30:02Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/doors/demand_rate_law
@@ -25,10 +25,15 @@ updated: 2026-09-05T00:54:50Z
 identity Sum v_i = W + X > (L3 - 1) D is a theorem
 ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] S-dagger).
 On divergent orbits the same stream (m_k, d_k) faces only a
-recurrence DEMAND — membership in ever-deeper cosets, coset depths
-tending to infinity — and nothing in the area bounds how fast that
-demand can be met. A demand law is any theorem of the shape: over a window of a
-divergent tail, the self-tuning depth gain is at most / at least a
+recurrence DEMAND — membership in ever-deeper cosets, stated on the
+clearance tending to infinity along pd anchors, never on the depths
+([[theory/g1_tower/L428_shared_break_ledger/_index|L428]]'s index-set
+warning) — and nothing in the area bounds how fast
+that demand can be met on its surviving face
+([[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]]'s
+bounded-gap, bounded-bank exclusion is the first fragment, not a
+rate). A demand law is any theorem of the shape: over a window of a
+divergent tail, the self-tuning clearance gain is at most / at least a
 stated function of the window's length, value floor, or ledger
 data. Either direction has consumers: an upper law caps H1's
 manufacturing rate against the tower's needs; a lower law (a forced
@@ -46,7 +51,8 @@ currency.
 - **Funded-window prices.** The lock pinch's [d2]
   ([[theory/g1_tower/L521_lock_pinch_package/_index|L521]]) already bounds
   density-deficient funded windows linearly in the start's
-  log-value — the closest existing rate-shaped statement; what is
+  log-value (the C_s term; an eta~_N term rides beside it) — the
+  closest existing rate-shaped statement; what is
   missing is the transport from density-deficit currency to
   coset-depth currency.
 - **The exact per-stretch meter.** L305's ledger identity

@@ -12,7 +12,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-22T18:42:35Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads
@@ -29,7 +29,7 @@ across-word per-rung nondegeneracy for the rho numerators L120
 parametrizes and L135 differences within a cycle.
 
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b/_index|lagarias_1990_cor21b/]]: Open lead: the prior_art_positioning door's citation task, read
-against the openly served scan of Lagarias, Acta Arith. 56
+against the held journal scan of Lagarias, Acta Arith. 56
 (1990). Cor. 2.1b (top of p. 38) plus the p. 37 dichotomy state
 exactly L172's back half for T = 3x+1 on Q[(2)] -- proved by
 2-adic injectivity of the parity map, not the valuation escape,

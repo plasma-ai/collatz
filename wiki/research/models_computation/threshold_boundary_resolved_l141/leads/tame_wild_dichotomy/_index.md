@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:02:40Z
+updated: 2026-10-07T20:53:56Z
 ---
 
 # research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy
@@ -36,16 +36,19 @@ correspondence and the toolbox it opens.
 
 **The published dichotomy.** A residue-class-wise affine (rcwa)
 mapping of Z is affine on each residue class of some fixed modulus;
-its powers are again rcwa, and the mapping is called tame when the
-moduli of its powers stay bounded, wild when they grow without
-bound. S. Kohl, "Wildness of iteration of certain residue-class-wise
-affine mappings", Advances in Applied Mathematics 39 (2007), no. 3,
-322-328, doi:10.1016/j.aam.2006.08.003, proves wildness -- unbounded
+its powers are again rcwa (presupposed by the paper's Definition 1.3,
+not proved there), and the mapping is called tame when the moduli of
+its powers form a bounded set, wild when they do not. S. Kohl,
+"Wildness of iteration of certain residue-class-wise affine mappings",
+Advances in Applied Mathematics 39 (2007), no. 3, 322-328,
+doi:10.1016/j.aam.2006.08.003, proves wildness -- unbounded
 power-moduli -- for every surjective, non-injective rcwa mapping
-(Theorem 2.9), the Collatz mapping among them, and the
-surrounding RCWA structure theory supplies tameness criteria and a
-structure theory of tame rcwa mappings and groups. Tier-0 context
-throughout: the dichotomy and the wildness theorems are read from
+(Theorem 2.9), the Collatz mapping among them; the paper itself
+supplies no tameness criterion and points to Kohl's 2005 dissertation
+(page 324; not held) for further tame/wild criteria, which with the
+surrounding RCWA theory is where tameness criteria and a structure
+theory of tame rcwa mappings and groups are to be sought. Tier-0
+context throughout: the dichotomy and the wildness theorems are read from
 literature outside this tree, nothing below rests on them as
 verification, and the paper is held on
 [[../library/kohl_2007_wildness_residue_class_wise_affine/_index|the
@@ -73,8 +76,8 @@ represents the certificate annotations s_p, N_p]], and
 fixed-modulus affine family does either]]. In rcwa language the
 retired side is exactly the tame side, and a surviving MS
 certificate boundary in the (GM) regime is a wild object -- so
-Kohl's published tameness criteria and the structure theory of tame
-rcwa mappings are the existing toolbox for the regime
+the tameness criteria of Kohl's dissertation and the structure theory
+of tame rcwa mappings are the existing toolbox for the regime
 [[research/models_computation/threshold_boundary_resolved_l141/doors/seed_at_gm/_index|the
 seed_at_gm frontier door asks for routes into]].
 

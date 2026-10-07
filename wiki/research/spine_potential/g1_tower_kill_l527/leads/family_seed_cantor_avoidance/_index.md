@@ -7,15 +7,16 @@ desc: |
   schedule, IS the digit-avoidance statement that the family seed set
   avoids the nonnegative integers. The choice-tree embedding is
   isometric; the seed map is the address map of the IFS
-  {2x, (2x-1)/3}; the Lopez-Stoll series is the only printed handle
-  for exact seeds. A staged test program is proposed.
+  {2x, (2x-1)/3}; the Lopez-Stoll series is the printed closed form
+  for exact seeds of an aperiodic (Sturmian) family. A staged test
+  program is proposed.
 tags: []
 sources:
   - "J. Lopez, P. Stoll, The 3x+1 conjugacy map over a Sturmian word, INTEGERS 9 (2009), #A13, 141-162; Theorem 1 + Corollary 2 pp. 144-145"
 research_state: ready
 review_status: unreviewed
 created: 2026-07-31T00:39:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:36:25Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/family_seed_cantor_avoidance
@@ -59,15 +60,16 @@ TENDING form throughout.
 
 ## Test program (staged steps; steps 1–2 largely discharged in closed form)
 
-The census-and-series halves of this program are now obtained as law on
+The census-and-series halves of this program are obtained as a
+candidate law (tier 0, pending adversarial audit) on
 [[research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|band_return_seed_floors]]:
 the realizer floors are closed-form —
 `M ≥ F_i = ((2^{D_i}−1)2^{r_i} − T_{r_i})/3^{O_i}` at every block head,
-band-pinned to `log₂F_i ∈ (D_i − γ, D_i]` — and they are ENTROPY-BLIND:
-rigid and rich branches carry identical floors on the same schedule, so
-the floor distribution does NOT depend on choice-set entropy at fixed
-density (the answer to step 1's posed question is a law, not a data
-table; on fast schedules the floors diverge and exclude every branch
+band-pinned to `log₂F_i − D_i ∈ (−γ − o(1), 0]` — and they are
+ENTROPY-BLIND: rigid and rich branches carry identical floors on the
+same schedule, so the floor distribution does NOT depend on choice-set
+entropy at fixed density (the answer to step 1's posed question is a
+candidate law, not a data table; on fast schedules the floors diverge and exclude every branch
 unconditionally). The carry differentials at choice sites are exact
 single monomials: flipping filler slot `j` of a block `(D, m)` changes
 the block carry by `2^{D+1+3j}·3^{m−1−j}` — step 2's deliverable
@@ -84,9 +86,9 @@ without the series.
    as the monomial differentials above.
 3. **Law candidate.** "No branch is eventually integer-compatible" as a
    rigidity statement about the explicit IFS, testable branch-by-branch
-   to finite depth in exact arithmetic — on the fast face this is now
-   the audited form of the band-return floor law; on the lingering face
-   it remains open. Honest price: a slice of the
+   to finite depth in exact arithmetic — on the fast face this is the
+   band-return floor law, a candidate pending adversarial audit; on the
+   lingering face it remains open. Honest price: a slice of the
    open half of the Bernstein–Lagarias periodicity territory (per
    [[research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary]]);
    the value is the minimal terrain, the printed handle, and the new
@@ -95,12 +97,15 @@ without the series.
 ## Assessment
 
 The IFS/address framing is the set-level home for the family-kill
-records now accumulating: the theta-family and block-height
+records: the theta-family and block-height
 kills ([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|ramp lead]],
 [[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]])
-are proved seed-irrationality instances on schedule slices of exactly
-this Cantor set — first entries for the census step of the three-step
-program posed here. The census itself remains to be carried out.
+are candidate-proof (tier 0) seed-irrationality instances on schedule
+slices of exactly this Cantor set — first entries for the census step of
+the three-step program posed here. The census itself remains to be
+carried out. On 2026-10-07 the band-return floor law and the two
+family kills, formerly cited here as law, audited and proved, were
+brought to their recorded candidate, tier-0 standing.
 
 **2026-10-06, method note.**
 [[../library/openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|The

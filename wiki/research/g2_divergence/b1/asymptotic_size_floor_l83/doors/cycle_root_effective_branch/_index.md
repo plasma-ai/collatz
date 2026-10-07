@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T21:12:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:38Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/doors/cycle_root_effective_branch
@@ -57,7 +57,9 @@ theorem closes them):
   of B-elements lie in B, and every value has off-cycle
   predecessors: 2v is a C-predecessor of v and a finite cycle
   cannot contain all doublings). The unresolved obligation is
-  arithmetic: certifying 3 does not divide the chosen off-cycle
-  anchor, which the m''-arithmetic no longer supplies for free. This
+  arithmetic: certifying that the chosen off-cycle anchor is
+  == 2 (mod 3), the residue class of Thm 2.2's printed system (3 not
+  dividing it is not enough, as L83's literature interface records),
+  which the m''-arithmetic no longer supplies for free. This
   route is original to this page rather than a recorded prior
   attempt; it is the one genuinely door-sized task here.

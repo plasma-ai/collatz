@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T07:12:25Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T21:02:53Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/equal_composition_debruijn_class
@@ -42,7 +42,8 @@ DIV*, and H1 are unchanged — both cells have equal length, equal
 ones-count, and endpoint-attained height minima, so the height ledger,
 the β-band, and the pd grammar are pointwise invariant — while the free
 control bits carry
-`2^{⌊√K/4⌋} ≤ p_w(K) ≤ poly(K)·2^{√K+3}` and a five-type local-factor
+`2^{⌊√K/4⌋} ≤ p_w(K) ≤ poly(K)·2^{√K+3}` (lower bound for `K ≥ 1024`,
+`_proof.md` (5.3)) and a five-type local-factor
 classification gives `R_w(K) ≤ (12K+121)·2^{3K+10}` with
 `log₂H*_w(h_K) ≤ (32K+222)/5`. Hence
 
@@ -117,9 +118,10 @@ bounds; no float decides a verdict); each takes an output directory
   suffix-score pd flags vs the analytic criterion (139,815 positions,
   zero mismatches), language stability, two firing mutations
   (`CHECKS=4`). Its language-stability row compares at depth ≈ 23–24,
-  not the theory's `3K+30` cutoff — the §6 classification is instead
-  confirmed by synthetic-depth probes at `d = 3K+30` (verification
-  record).
+  not the theory's `3K+30` cutoff; a confirmation of the §6
+  classification by synthetic-depth probes at `d = 3K+30` is
+  author-recorded only — no retained check or verification record in
+  this folder carries it.
 - `evidence/word_tools.py` — the shared exact-word library.
 
 Run: `python3 evidence/<driver>.py evidence/output/<name>`

@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T02:11:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:30:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/escape_time_complexity_floor
@@ -172,7 +172,9 @@ particular word/envelope has
 initial range; it does not show that range empty. Indeed
 `γ2^{hK}/(K+1)→∞`, so eventually `γ2^{hK}>K+1`, which gives the displayed
 strict inequality after exponentiation. The former claim for every
-`K` is refuted at `γ=1/4,h=1,K=1` by fourth powers `64<256`.
+`K` is refuted at `γ=1/4,h=1,K=1` with `Φ(n) = 2^{1+n/4}` and
+`p_w(K) = 2^K`: `Φ(p_w(1)) = 2^{3/2}` against `2^1+2 = 4`, by fourth
+powers `64<256`.
 Moreover, exponential cardinality of a finite-word family does not imply
 the memberwise complexity premise: the periodic member `(10)(110)^3` has
 positive drift `3^7>2^11` but complexity at most eleven. No categorical
@@ -199,7 +201,8 @@ positive even integers, so the `r`-th smallest is `≥ 2r` and, factorwise,
 bound: `(2m+2)² ≥ (2m+1)(2m+3)` termwise, so `W_E² ≥ (2E+3)/3`. ∎ (Purely
 rational — no transcendental step.)
 
-> **Two-sided exchange.** For every `j`, as exact integers,
+> **Two-sided exchange.** On a distinct-value prefix (Lemma Q's
+> hypothesis), for every `j`, as exact integers,
 > `(U_0·3^{O_j})² ≤ (U_j·2^j)² ≤ (U_0·3^{O_j})²·(2E_j+1)`.
 
 The orbit's height at time `j` is thus determined by the word's odd count
@@ -270,7 +273,7 @@ recorded on the same lead.
   all `1`-runs `≤ A`) and do not bite against a linear floor. That gap is the
   sub-problem this page poses.
 - **No literature novelty.** The words↔residues bijection is folklore
-  (parity-vector), as L260's own honesty clause records, and L544(c) already
+  (parity-vector), as L260's own non-claims record, and L544(c) already
   records the `1.7095` slope from an external source registry. What is new to
   this lead is the candidate in-tree derivation, the constant-free escape-time
   form, and the growth-grading. No priority is claimed.

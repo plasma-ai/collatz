@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: reviewed
 created: 2026-07-31T13:55:25Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:40:19Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/anchor_transport_inventory
@@ -36,7 +36,19 @@ recorded count.
 clause L568 states as missing ("carry the integer lift and window anchor
 across every rung") and records exactly which coordinate carries it.  No
 inventory theorem, exhaustiveness statement, or Collatz implication is
-claimed.  Every result is elementary and author-recorded.
+claimed.  Every result is elementary and author-recorded.  A fresh-context
+pass graded on `evidence/verify/` (components C5-C8) returned
+refutation-failed on the bijection, the collision witness, the decidability
+bound and census, the reading dichotomy and the budget-reach lemma.  A later
+independent batch fresh-context verification, recorded on
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s card, found the lead refuted as stated on two sentences -- item 1's
+licensed-record iff, which fails at the witness `u = 3^5 = 243` between
+`(8,5)` and `(19,12)`, and item 5's unqualified Zone-I sentence, which the
+lead's own `B = 2^128-1` full-reach row contradicts -- while the coordinate
+bijection with its inverse, lift and budget inequalities, the collision
+decidability and six-rung census, the capped canonical-offset counts, and
+the budget-reach lemma survived.  Both sentences were corrected in place on
+2026-10-07; the rest stands at tier 0.
 
 **Convention** (the coordinate of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/_index|zone_ii_statement]],
@@ -70,10 +82,13 @@ matches because `u = D_p y (mod D)`, so `gcd(u, D) = gcd(y, D)`.  []
 Because every `q in Q_k` is odd (a conductor `|2^A - 3^K|`, or 1), the offset
 and sign are **recovered rather than carried**: `t = v_2(u)` and
 `sigma = sign(u)`.  Hence the cross-rung transport is the identity on the
-signed anchors read in two coordinates, and is an **iff-component**: an anchor
-event lies in the rung-`k` record set **iff** its transport lies in the
-rung-`k+1` record set, the two unit conditions `gcd(u, D_k) = gcd(u, D_{k+1})
-= 1` and any lift budget being explicit filters on a fully defined bijection.
+signed anchors read in two coordinates, defined on every unit `u`.  It does
+not carry record-set membership: the licensed label set, the unit condition
+`gcd(u, D_k) = 1` and any lift budget are rung-specific filters on that
+bijection, so an anchor event can lie in one rung's record set and not the
+next's -- `u = 3^5 = 243` passes both unit conditions and every budget filter
+between `(8,5)` and `(19,12)` but is licensed only at the target (the witness
+recorded on L568's card).
 The exact lift law
 
     lambda D D_p = D_p y - D r - u,   |lambda D D_p + u| < D D_p,
@@ -169,8 +184,10 @@ collision sits -- by a full 1705-offset sweep over all 36 licensed labels of the
 plus hover coset with exact lifts: the
 budget reaches `176, 211, 386, 962, 1582, 1705` offsets at
 `B = 0, 1, 255, 2^32-1, 2^64-1, 2^128-1`, against a cyclic Zone I of `957`
-offsets and a forward-only collar of `549`: **a budgeted inventory does not even
-cover Zone I** -- at `B = 0` it covers under a fifth of it.  The four Zone-II
+offsets and a forward-only collar of `549`: **a small-budget inventory does not
+cover Zone I** -- at `B = 0` it reaches under a fifth of Zone I's size, and at
+`B = 255` it reaches `386` offsets -- although `B = 2^128-1` reaches all `1705`
+offsets, Zone I included.  The four Zone-II
 witnesses that lead records there have minimal lift over *every* licensed label of
 `21, 29, 53, 22` bits (`25@261`, `47@1690`, `73@779`, `75@973`); the median over
 all offsets is 28 bits and the maximum 78.  The reach bound is vacuous at that

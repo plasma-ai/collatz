@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T15:43:31Z
+updated: 2026-10-07T20:42:02Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count
@@ -61,9 +61,9 @@ original, p. 60) reads: for any x_0 in F_p^* and any fixed eps > 0,
 |x_0 G ∩ I| = (1 + O(p^{-eps/2})) |G||I|/p + O(R) with
 R = (|I|^{1/2} + |G|^{1/2} + |I|^{1/2} |G|^{3/8} p^{-1/8}) p^eps, I an
 interval {L+1, ..., L+N} mod p of N < p elements and p a large prime --
-the same content in the paper's ≲ notation, so the coset reading
-derived above by multiplying g*G by g^{-1} is what the theorem already
-states (coset x_0 G, interval I), and the caveats above (o(1),
+the same content with a fixed eps in place of o(1), so the coset
+reading derived above by multiplying g*G by g^{-1} is what the theorem
+already states (coset x_0 G, interval I), and the caveats above (o(1),
 p^{o(1)} and the large-p threshold not explicit; prime modulus only)
 are correct. The "publisher source" of the transcription is the
 English Springer version, which is not held: the transcription matches
@@ -106,9 +106,11 @@ the avoidance clause stays the honest residual.
   7153 = 23 * 311 and 5077565 = 5 * 71 * 14303 (exhaustive trial
   division -- certificates, not diagnostics); and every listed later
   prose rung through (149,94) is composite by a checked proper
-  divisor (their full factorizations sit behind the factoring wall
-  and are not claimed). So the prime-field theorem reaches no listed
-  nontrivial L419 coset.
+  divisor (this lead's evidence claims no more; full factorizations
+  through (84,53) are certified in the ladder_step_closure lead's
+  `phase_orders.py`, and the factorization of D(149,94) is recorded
+  on rho_coset_identification). So the prime-field theorem reaches
+  no listed nontrivial L419 coset.
 - **DL-POSITION (anchored avoidance).** Assuming DL-DOMAIN supplies
   |L(Y)| <= E_k small-element dlogs, prove they avoid every
   wall-relevant anchored window, separately per sign and per
@@ -224,10 +226,14 @@ the modular one by this argument, the analytic one by the Fourier fence
 above.
 
 **Bridge data (per-rung).** Certified order/index data at the
-computable rungs: ord ~ D^0.84 at (19,12) and D^0.90 at (27,17),
+computable rungs: ord ~ D^0.84 at (19,12) and D^0.89 at (27,17),
 index 4 at both, by exact division of phi(D) from the certified
 factorizations. Order lower bounds are free; index caps need
 factoring -- data-starved past the factoring wall, stated honestly.
+The sibling certificates move that wall: the <2>-index is 48, 112, 32 at
+(46,29), (65,41), (84,53) and at least 1920 at (149,94) (the non-vacuity
+table of
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/rho_coset_identification/_index|rho_coset_identification]]).
 **Upgrade:** persistent index caps make E explicit. **Kill:** if
 ord/D^theta degrades along rungs, the counts trivialize.
 

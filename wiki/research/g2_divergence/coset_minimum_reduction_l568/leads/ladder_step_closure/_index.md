@@ -15,7 +15,7 @@ research_state: ready
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:32:41Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure
@@ -308,7 +308,8 @@ serves): (1) generic-offset phase repulsion — the whole remaining load,
 q <= 2 — dissolved, false (C1/C2) and unnecessary (BETA-CL); (3)
 beta-index transport — discharged in closed form above; (4) orientation
 attachment — owed, reduced to a parity count plus one anchor-side bit
-(L568's BOTH SIGNS clause); (5) consumer-window weld — untouched, same
+(L568's TWIN DICTIONARY clause (2), cited as its BOTH SIGNS clause in
+earlier records); (5) consumer-window weld — untouched, same
 species as DL-ANCHOR. Implication direction, stated per the reformulation
 law: weaker-but-informative relative to L568's missing generic-offset
 lower bound — exact transport, exact sieve, exact kills; no coset-minimum

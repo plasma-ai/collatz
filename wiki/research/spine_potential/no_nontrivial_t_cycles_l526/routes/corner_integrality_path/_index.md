@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-28T14:00:00Z
-updated: 2026-10-07T15:43:31Z
+updated: 2026-10-07T20:45:28Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/corner_integrality_path
@@ -94,15 +94,15 @@ navigation, never standing.
    [[theory/g0_cycles/L574_corner_unit_interval_certificate/_index|L574]]
    the prime-free generalization and
    [[theory/g0_cycles/L575_corner_deviation_gap_fence/_index|L575]] the
-   design fence, stand as RE-SCOPED tier-0 successors per the repairs
-   their independent verification licensed — that verification
-   returned refuted-as-stated on narrow prose/provenance surfaces on
-   all of L573/L574/L575 and
+   design fence, stand as RE-SCOPED tier-0 successors, author-recorded
+   repairs made after their independent verification — that
+   verification returned refuted-as-stated on narrow prose/provenance
+   surfaces on all of L573/L574/L575 and
    [[theory/g0_cycles/L618_depth_m_collapse_identity/_index|L618]] while
    every math core survived exact reproduction; the rows' roadmaps
-   carry the verdicts and the re-scope provenance, and the residue
-   option is assessed from the re-scoped rows at their provisional
-   standing). Those rows' honesty clauses were never the exposure:
+   carry the verdicts and the re-scope provenance, an independent
+   audit of each restated whole is open, and the residue option is
+   assessed from the re-scoped rows at their provisional standing). Those rows' honesty clauses were never the exposure:
    every pattern-family exclusion subtracts zero of the
    2999134612042387894158 live odd minima. The first instrument that
    DOES bite window integers is filed:

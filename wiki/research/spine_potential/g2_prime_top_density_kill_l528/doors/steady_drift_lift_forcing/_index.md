@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T05:49:09Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:41:48Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors/steady_drift_lift_forcing
@@ -183,7 +183,7 @@ after exact denominator zeros are excluded. This obstruction leaves
 coprime-pair selection and other direct nonvanishing arguments open.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/coprime_sp_separation_obstruction/_index|Theorem CS]]
-now proves that coprimality alone also fails: on the fixed aperiodic
+proves that coprimality alone also fails: on the fixed aperiodic
 Thue–Morse source, coprime pairs meet SP's exact bounds at unbounded
 indices, have nonzero denominator values and 2-adic remainders, but their
 SR2 ratios tend to zero. This is a proved limitation at tier 0, independent

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-10-03T06:29:28Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads
@@ -166,8 +166,8 @@ stated in the domain-retaining germ calculus the GGT grave's Ore
 leg demands back. In groupoid language the cycle kill is essential
 principality -- trivial isotropy off the root orbit -- of the +1
 germ groupoid, so D3's implies-the-kill clause becomes a
-groupoid-local target, with the three -1 relations (Kohl's negative
-components; L269's twin atoms) as pinned calibration.
+groupoid-local target, with the three -1 relations (the negative
+T-cycle components; L269's twin atoms) as pinned calibration.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ggt_symbolic_instrument_graves/_index|ggt_symbolic_instrument_graves/]]: Closed (refuted): four geometric-group-theory kills with reopening conditions:
 BNS/Sigma finite-place blindness; finite-language statistics on a full shift;
@@ -260,10 +260,11 @@ small-order gcd sieve is the recorded legal shape).
 topological full groups of minimal Cantor systems amenable. The
 +1 map on Z_2 x Z_3 is a minimal odometer, and every multiplier-1
 rcwa bijection with {2,3}-smooth moduli acts as piecewise powers
-of it, so the piecewise-translation stratum of the
-class-transposition world is certified amenable -- far above the
-affine shadow. Paradox enters CT_{2,3}(Z) only with nontrivial
-multipliers: sign-seeing instruments must consume expansion data.
+of it (the lead's own embedding argument, its upgrade check), so
+the piecewise-translation stratum of the class-transposition world
+is amenable -- far above the affine shadow. Paradox enters
+CT_{2,3}(Z) only with nontrivial multipliers: sign-seeing
+instruments must consume expansion data.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction/_index|one_object_reduction/]]: Open lead: the one-object reduction of the Banach-Tarski program.
 Its instrument obligations type as four carrier demands -- operator,
@@ -304,7 +305,7 @@ Lead language throughout.
 bounded self-adjoint on l^2(Z), reduced by every G_T-orbit, and
 its asymptotic spectral data (norm, atoms, spectral type, density
 of states) threads both recorded fences: each moment is a fenced
-finite-ball return probability, the limit is an infinite-tail
+finite-ball return count, the limit is an infinite-tail
 invariant. Kesten's criterion makes component amenability a
 candidate separating datum; calibrations: the three negative
 cycle components and the G_5 control M_5.
@@ -364,8 +365,8 @@ opposite sides of the T/H window, where no single unit shift
 serves both defect monomials. The one-shift cover closes 96.1% of
 the r = 2 family at j = 7; the 7357-row residual (2514 straddles)
 is closed per-configuration by the repaired L576 bridge's mixed
-X2 shift, audit pending. The shell's difficulty index is the seam
-count r (r + 1 collapse monomials), not the metric area.
+X2 shift, its filed audit ungraded. The shell's difficulty index is
+the seam count r (r + 1 collapse monomials), not the metric area.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/survivor_qsd_diffusive_repose/_index|survivor_qsd_diffusive_repose/]]: Survivor conditioning IS quasi-stationarity: the tilt centers the
 log-multiplier at exactly zero, the conditioned mod-p walk mixes

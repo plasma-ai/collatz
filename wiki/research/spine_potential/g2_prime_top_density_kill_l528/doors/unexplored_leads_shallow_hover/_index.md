@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T14:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:40:06Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover
@@ -46,7 +46,8 @@ its own claim.
 - **The switching ledger: a positive toll per chart switch.**
   Mech: after the atlas net-loss ledger the only enemy is
   bounded-depth residency with unbounded chart switching; tools:
-  the Fine-Wilf toll (proved, machine-checked)
+  the Fine-Wilf toll (recorded by the sweep as proved and
+  machine-checked, author-recorded; no ledger row carries it)
   plus the cocycle chain rule; the missing theorem is a uniform
   positive cost per primitive switch via the kernel amortization
   layer. Wall: switch costs are valuations of chart-center

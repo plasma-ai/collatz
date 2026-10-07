@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T19:18:24Z
+updated: 2026-10-07T20:29:40Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound
@@ -270,7 +270,8 @@ areas.
 
 **The ESS statement-shape ruling (tier 0, author-recorded).** A
 statement-shape ruling on a question posed by the
-`ess_sunit_window_kill` route (not yet filed in this tree). It settles
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/ess_sunit_window_kill/_index|ess_sunit_window_kill
+route]]. It settles
 the *modulus* question only, and the correction below travels with it —
 never cite the ruling without it.
 **Full-conductor consumption: the mechanism FIRES.** L568's conditional

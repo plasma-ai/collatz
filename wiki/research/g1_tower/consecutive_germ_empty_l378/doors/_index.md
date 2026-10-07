@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:12:25Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g1_tower/consecutive_germ_empty_l378/doors
@@ -24,7 +24,8 @@ face is priced at X^{-1/2}, never forbidden.
 [[research/g1_tower/consecutive_germ_empty_l378/doors/v3_all_m_closure/_index|v3_all_m_closure/]]: Open approach: close the consecutive germ face at depth thresholds
 w >= 3 for all mantissas (F_W-FIXED-POINT-FREE). The face reduces
 to a one-variable fixed-point question F_w(m) = m; certified empty
-for m < 2^31 at w in {3, 4} and m < 2^20 at w = 5, open beyond.
+for m < 2^31 at w in {3, 4} and m < 2^20 at w = 5 in the earlier
+record (re-run in this tree for odd m < 2^16), open beyond.
 
 ***
 

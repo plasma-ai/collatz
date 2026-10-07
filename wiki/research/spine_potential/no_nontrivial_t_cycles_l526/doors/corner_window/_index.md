@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T19:25:34Z
+updated: 2026-10-07T20:29:40Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window
@@ -113,9 +113,9 @@ transfer, and the parity-cylinder floor as not held; the verification
 recorded under `evidence/verify/` (report of 2026-07-31) read the earlier
 text, which called N_occ >= 2^70.02 proved. On 2026-09-17 the standing
 sentence of the relative_phase_wall item above stopped asserting tier 1 on
-the parent countersign and now says the item was reviewed whole under the
-refutation charge with refutation failed, that the grader's record is not
-retained, and that no claim tier applies. On 2026-09-22 the
+the parent countersign and says instead that the item was reviewed whole
+under the refutation charge with refutation failed, that the grader's record
+is not retained, and that no claim tier applies. On 2026-09-22 the
 mixed_exponent_prime_frontier route, which that verification read among
 its Subject 3 comparison inputs, gained a paragraph recording that the
 Shorey (1980) primary is held and that its Corollary (page 22), read on

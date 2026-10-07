@@ -1,10 +1,11 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine
 desc: |
-  Open lead: Stewart's effective two-base digit-sum
-  theorem is the only published unconditional repulsion in exactly
-  this arithmetic (one rational cannot be digit-simple in base 2
-  and base 3 at once, by Baker at the conductor). Bridge assessed:
+  Open lead: Stewart's effective two-base digit-count theorem is
+  the published unconditional repulsion nearest this arithmetic (a
+  large integer cannot be digit-simple in base 2 and base 3 at once,
+  by Baker's method); carrying it to the ledgers of one rational at
+  the conductor is the open bridge. Bridge assessed:
   the executed crossover shows valid swept floors never exceed one
   nonzero digit against 18-bit window demands -- the engine yields
   nothing at computed scales; the asymptotic value sits behind ST-ALIGN,
@@ -14,7 +15,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T15:43:31Z
+updated: 2026-10-07T20:44:37Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine
@@ -102,10 +103,14 @@ requires):**
   alone does not control digits outside the window, so this is not
   contained in Stewart's theorem. The natural 3-side weld rides
   [[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]] -- but
-  [[theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417]]'s
-  RIDER bars spending that identification until the repair re-mints
-  land, so ST-ALIGN may use only the raw 2-side ledger plus 3-adic
-  valuations until then.
+  no weld is filed: the RIDER of
+  [[theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417]]
+  (refuted as written) keeps the funnel weld to L419 as residual
+  naming, and the defect record of
+  [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]]
+  finds L402's canonical tail and typing source-only, so ST-ALIGN may
+  use only the raw 2-side ledger plus 3-adic valuations until a weld
+  is filed as its own claim.
 - **ST-LOCALIZE (global mass to every anchored window).** Prove a
   window-distribution lemma for the nonzero digits ST-ALIGN
   produces: for every J in Omega_k, enough of Stewart's global digit

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:03:15Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g0_cycles/conditional_cycle_length_floor_l4/doors
@@ -29,7 +29,7 @@ claim's premise with a kernel-verified one. A chunked
 kernel-decide pattern (census checker + proved soundness chain +
 strong induction, no mathlib, no native_decide) has been built to
 H(2^20) (recorded, not re-run here); its projected ladder reaches
-a kernel floor near 2^48 — below the unverified 2^71/2^74 sweeps,
+a kernel floor near 2^48 — below the program-reliance 2^71 floor,
 but of strictly higher warrant grade than any floor this claim can
 cite.
 

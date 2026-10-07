@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:19:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/wall/wallb/value_law/spine_growth_skeleton_l264/doors
@@ -22,7 +22,7 @@ structure of the realized residue-class complex mod D_r. The
 increments wobble in {1, 2, 3, 4} with no period at r <= 7;
 the recorded program: rung-side ray/death analysis, deeper
 increment tables by state-deduped DP, the residue-only fence,
-and sign transport.
+and sign transport's limits.
 
 ***
 

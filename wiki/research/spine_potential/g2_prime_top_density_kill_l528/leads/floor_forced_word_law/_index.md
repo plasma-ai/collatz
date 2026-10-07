@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T07:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:32:41Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law
@@ -405,11 +405,12 @@ The telescope therefore reads exactly, up to one additive orbit constant: a
 mantissa-bank spike of size `S` at hop `N` on a divergent orbit certifies
 accumulated depth-deficit at least `S - log_2 m_0 - (sum_n u_n)/ln 2`, with no
 dependence on `N`. The same identity read the other way is this page's
-factorization: `sum_{n<N}(L3 d_n - d_{n+1} - g_n) = rho_N + d_0 - d_N`, so the
-two displays are one identity in two coordinates.
+factorization: `sum_{n<N}((log_2 3) d_n - d_{n+1} - g_n) = rho_N + d_0 - d_N`,
+so the two displays are one identity in two coordinates.
 
-This is a statement about L579's row and belongs with that claim;
-it is recorded here as a consequence of the forced package, not filed there.
+L579(vi) carries the same divergent-orbit certificate, consuming L683's FLOOR
+directly; it is re-derived here from the forced package, and no L579 clause is
+consumed.
 
 ## The witness word at the mantissa layer
 

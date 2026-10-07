@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T15:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:29:54Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling
@@ -89,8 +89,11 @@ seed cardinality is recorded as insufficient on the rank-1 door's dead list
 (counting is not a decreasing budget), post-tape universality bars any
 finite-window positional version, and a bare count is family-covariant,
 so it cannot alone be sign-consuming. **Effectivity:** the Mahler/FLP
-counts are effective with explicit exponents; a transplant would inherit
-effectivity — the genuine advantage over the subspace lineage.
+counts carry explicit exponents; the prints display no threshold or
+implied constant (Mahler's (24) holds for sufficiently large x), and
+their proofs are unread, so effectivity of the constants is expected, not
+checked. A transplant would inherit the explicit exponents — the
+genuine advantage over the subspace lineage.
 
 ## First construction step (what would sharpen this)
 

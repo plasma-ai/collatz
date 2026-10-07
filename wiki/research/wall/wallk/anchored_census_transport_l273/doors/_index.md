@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:54:06Z
-updated: 2026-10-07T20:15:08Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/wall/wallk/anchored_census_transport_l273/doors
@@ -18,10 +18,11 @@ updated: 2026-10-07T20:15:08Z
 [[research/wall/wallk/anchored_census_transport_l273/_index|..]]
 
 [[research/wall/wallk/anchored_census_transport_l273/doors/general_q_transport/_index|general_q_transport/]]: Dormant general-q transport program: for every odd q with -1 in
-the subgroup <2> mod q^r the same half-order shift gives a q-analog
-transport (q = 5, 11, 13 among them; equal pattern counts verified
-at q = 5), while at q with the condition false (q = 7, 15) the
-wall thins -- order-pure data is already sign-variant there. The
+the subgroup <2> mod q^r the same half-order shift is the expected
+q-analog transport, proved at q = 3 only (q = 5, 11, 13 meet the
+condition; equal pattern counts verified at q = 5), while at q
+with the condition false (q = 7, 15) the wall thins -- order-pure
+data is already sign-variant there. The
 per-q dichotomy is stated and exact; the general-q theorem with its
 own exhibits and consumers is unbuilt.
 

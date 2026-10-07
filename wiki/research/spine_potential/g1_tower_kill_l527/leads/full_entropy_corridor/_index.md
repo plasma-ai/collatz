@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-31T10:45:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T20:44:58Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor
@@ -375,9 +375,10 @@ on demand); committed outputs carry no evidentiary weight. The finite tables
 verify the construction's coordinates at exactly their stated ranges; the cap
 consequences are analytic.
 
-- `evidence/main.py` — the construction battery on the plateau-9 prefix
-  (164,124 letters, 1,023 blocks): the word is generated with every inline
-  invariant asserted in exact integer form (greedy maximality of `m_i`, the
+- `evidence/main.py` — the construction battery on complete plateaus 1–9
+  plus one witness block (164,124 letters, 1,023 blocks): the word is
+  generated with every inline invariant asserted in exact integer form
+  (greedy maximality of `m_i`, the
   cell-count band (5)–(6), the boundary band (3)), the direct suffix-maximum
   pd audit equals the closed form (9) at all 66,318 pd positions with 1,022
   anchor D3 checks, and the φ-injection yields exactly `2^q` distinct

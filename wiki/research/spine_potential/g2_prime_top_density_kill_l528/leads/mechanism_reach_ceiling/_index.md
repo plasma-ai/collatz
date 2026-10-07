@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T00:27:53Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:04:48Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/mechanism_reach_ceiling
@@ -34,12 +34,17 @@ bounds only; no non-firing claim, no kill.
 
 **Lead, tier 0 (author-recorded).** Two statements at **candidate-proof**
 strength, both elementary and both exact. They bound the reach of the
-floor/pinch transfer whose corrected cap law is carried by
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision/_index|height_complexity_collision]].
+floor/pinch transfer whose corrected cap law is carried by the demand-law
+flank of
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]
+(folded there from
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision/_index|height_complexity_collision]],
+now a stub).
 Nothing here closes L527, L528, or L529, and no tier motion is proposed.
 
 **Consumption.** Both theorems were re-walked by a second reader (the
-K = 1, 2 propagation failures anchored at 9 < 16; the Morse–Hedlund
+K = 1, 2 propagation failures anchored at 9 < 16 and 81 < 128; the
+Morse–Hedlund
 lower edge and the window crossing at M·h_1 = 2^{K_0} + 1), and the
 evidence leg re-run green (19 legs, exit 0). Consumed as the reach fence
 on the
@@ -68,9 +73,9 @@ realizer's scale.
 
 > For binary parity words and Collatz height envelopes, `h <= 1` and
 > `gamma <= lambda`. Hence `gamma * 2^h <= 2*lambda = log2(9/4) < 2`, so the
-> propagation condition `gamma * 2^{hK} > K + 1` **fails at `K = 1` for every
-> admissible pair**. Consequently `K_0 >= 3` always, and the finite range
-> `1 <= K < K_0` always contains `{1, 2}`.
+> propagation condition `gamma * 2^{hK} > K + 1` **fails at `K = 1` and
+> `K = 2` for every admissible pair**. Consequently `K_0 >= 3` always, and
+> the finite range `1 <= K < K_0` always contains `{1, 2}`.
 
 *Proof.* `h <= 1`: the hypothesis `p_w(K) >= 2^{hK}` and the binary bound
 `p_w(K) <= 2^K` together force `h <= 1`. `gamma <= lambda`: with `O_N` the number
@@ -82,7 +87,9 @@ with `Phi(n) >= 2^{gamma n}` this yields `2^{(gamma - lambda) n} <= C` for all
 and `log2(9/4) < 2` because `9 < 16`. For the sharp form, take the best
 admissible case `gamma = lambda`, `h = 1`: `lambda * 2^K > K + 1` is equivalent,
 after base-2 exponentiation, to `(3/2)^{2^K} > 2^{K+1}`, which is false at
-`K = 1` and `K = 2` and true at `K = 3`. ∎
+`K = 1` (`9 < 16`) and `K = 2` (`81 < 128`) and true at `K = 3`
+(`6561 > 4096`). Since `gamma * 2^{hK}` is nondecreasing in `gamma` and `h`,
+the failures at `K = 1, 2` hold for every admissible pair. ∎
 
 **Consequence (the wall).** The categorical residual fence — "positive entropy
 plus exponential height lies beyond every refinement of this mechanism" — cannot
@@ -132,9 +139,9 @@ reaches only realizers of bounded scale, with the bound explicit in
 and cannot be discharged at all on this mechanism without an **absolute** bound
 on the realizer scale `M`. This is why consuming absolute burst/H2 positions is
 the remaining route rather than one option among several, and it gives that route
-a numerical bar: supply `M < 2^{K_0(gamma,h)} + 1`, or change mechanism. It also
-locates the adaptive-pointwise-nonavoidance gate precisely: `K` must be chosen as
-a function of `M`, inside a window whose width is now known.
+a numerical bar: supply `M < (2^{K_0(gamma,h)} + 1)/h_1`, or change mechanism.
+It also locates the adaptive-pointwise-nonavoidance gate precisely: `K` must be
+chosen as a function of `M`, inside a window whose width is now known.
 
 ## Sign-site
 
@@ -151,4 +158,7 @@ non-firing statement, neither closes the residual, and neither bears on the
 bounded-pd-subsequence face of L528. THEOREM 1's envelope ceiling uses
 boundedness of the `(1 + S_N)` factor, which holds on the `(F)`/convergent-anchor
 regime the residual inhabits and is stated here as a hypothesis rather than
-assumed silently.
+assumed silently. For the filed envelope the hypothesis can be dropped: LEMMA 1
+of `positional_height_complexity_fence` gives `H_w(N) + 1 <= 2 (3/2)^N` for
+every word, so `Phi(n) <= 2M * 2^{lambda n} + 1` and `gamma <= lambda` hold
+unconditionally.

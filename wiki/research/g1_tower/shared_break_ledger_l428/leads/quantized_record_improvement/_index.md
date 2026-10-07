@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T04:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:38:48Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/quantized_record_improvement
@@ -142,5 +142,5 @@ separations must not fire; the `g ≡ 1` escape schedule must; the
 near-critical staircase passes vacuously). The map-lead sketch through
 L577/L579/the moving-threshold spacing law to the kill composition,
 with its first open gap at QRI-1's replacement, is not carried on this
-page (navigation only); its composed warrant today is nothing —
+page (navigation only); its composed warrant is nothing —
 navigation, not standing.

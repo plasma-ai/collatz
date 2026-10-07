@@ -5,12 +5,13 @@ desc: |
   prove whole method families can never exclude a nontrivial
   cycle -- what remains must consume Delta > 0; the named next
   stratum is the two-defect corner/straddle four-term S-unit
-  word family above the closed area-1 shell.
+  word family above the closed area-1 shell, which L576's open
+  row proposes to close at candidate.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:32:54Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/new_arithmetic
@@ -27,10 +28,13 @@ barriers: the real relaxation barrier
 blindness ([[theory/g0_cycles/L118_joint_local_blindness/_index|L118]]),
 and the no-decrease certificate
 ([[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167]])
-prove that any instrument blind to the integrality defect
-Delta = 2^A - 3^K > 0 can never exclude a nontrivial cycle. A
-route in must consume Delta -- genuinely new arithmetic, not a
-recombination of fenced families.
+prove that three instrument families blind to the integrality
+defect Delta = 2^A - 3^K > 0 can never exclude a nontrivial cycle
+uniformly: the cycle identity over the reals with a floor and
+Archimedean size bounds (L5), the local run and parity-cylinder
+conditions without the closure divisibility (L118), and the MARF
+potential class (L167). A route in must consume Delta -- genuinely
+new arithmetic, not a recombination of fenced families.
 
 **Named next stratum.** Above the closed shells -- the
 locked-block exclusion
@@ -38,7 +42,15 @@ locked-block exclusion
 area-1 shell at every convergent level
 ([[theory/g0_cycles/L372_area1_shell/_index|L372]]) -- the next word
 stratum is the two-defect corner/straddle four-term S-unit
-family: genuinely new terrain, nothing prices it yet. The RC-0
+family. Its two-distinct-unit-defect component carries a repaired
+candidate proof at every convergent level j >= 4 on
+[[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]]'s
+open row (no tier; one independent audit filed, ungraded), which
+closes it with the Wronskian ladder and no arithmetic beyond it;
+the stratum stays open here until that row holds a verified tier.
+On 2026-10-07 the earlier sentence that nothing prices this
+stratum was replaced by this one, and the barrier sentence above
+was narrowed to the three families the cited claims prove. The RC-0
 discharge map
 ([[theory/g0_cycles/L367_rc0_statement/_index|L367]]) is the standing
 frame any new stratum must discharge into.

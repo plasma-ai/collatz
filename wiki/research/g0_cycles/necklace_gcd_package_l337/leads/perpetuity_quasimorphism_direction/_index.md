@@ -12,7 +12,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T06:27:32Z
+updated: 2026-10-07T20:31:39Z
 ---
 
 # research/g0_cycles/necklace_gcd_package_l337/leads/perpetuity_quasimorphism_direction
@@ -209,9 +209,10 @@ the conjunction is what is scarce -- not any one of them:
 
 Cone-sensitivity alone is cheap and empty. Because rho(w) > 0 on
 every word, s(w) = sgn rho(w) is +1 on the +1 side and -1 on the
-twin, so it separates the twins with defect identically 1 -- which
-is delta of the constant 1, a bounded coboundary of class zero. At
-the other extreme the honest twin-odd package quantity, the fixed
+twin, so it separates the twins with defect identically 1 on the
++1 side and -1 on the twin -- delta of s itself, constant on each
+side, a bounded coboundary of class zero. At the other extreme the
+honest twin-odd package quantity, the fixed
 point rho/D, is exactly power-invariant, so its homogenization
 vanishes identically while its defect grows without bound along the
 standard words. Between a bounded instrument whose class is zero

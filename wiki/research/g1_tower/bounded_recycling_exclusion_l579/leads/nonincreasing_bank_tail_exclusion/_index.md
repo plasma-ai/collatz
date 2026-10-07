@@ -5,7 +5,8 @@ desc: |
   orbit's bank can stop rising (effective, prefix-free special case
   of L580(a) — elementary + L328); frozen hops land logarithmically
   shallow (2^(10 d') < 1080^10 * d^133, per hop); deep non-increasing
-  runs are bank-length-priced (N <= 2*m_0 + 1 at depths >= 99).
+  runs are bank-length-priced (N <= 2*m_0 + 1 at depths >= 99 below
+  the physical ceiling; candidate proof). Minted as L598.
   Supply-side LENGTH pricing; the FREQUENCY law stays the door's
   named missing object. Bounds nothing about L527.
 tags: []
@@ -13,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T23:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:00Z
 ---
 
 # research/g1_tower/bounded_recycling_exclusion_l579/leads/nonincreasing_bank_tail_exclusion
@@ -22,7 +23,10 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Minted as L598 — see wiki/theory/g1_tower/L598_nonincreasing_bank_trio/.
+Minted as [[theory/g1_tower/L598_nonincreasing_bank_trio/_index|L598]],
+proved, tier 0. Its standing also records a later outside fresh-context
+adversarial pass that refuted none of the three rungs; NBT-Q's rung stays
+candidate-proof there, and the audit accounts below predate that pass.
 
 **Status: open (three objects at three rungs; minted as L598).**
 
@@ -45,7 +49,7 @@ Proof. (1) A non-increasing tail of positive integers is eventually
 constant: `m_n = m` for all `n >= J'`. (2) THEOREM U at a frozen hop gives
 `m·k_n = 2^{g_n} − 1` with `k_n := 2^{A_n} − 3^{d_n}`, `A_n := d_{n+1} +
 g_n`; so `k_n >= 1`, `m | 2^{g_n} − 1`, `2^{g_n} >= m + 1` (the frozen gap
-floor on this claim's card), and `A_n >= g_n + 1`. (3) `k_n < 2^{g_n} =
+floor of L598's proof), and `A_n >= g_n + 1`. (3) `k_n < 2^{g_n} =
 2^{A_n − d_{n+1}}`, so `u := k_n/2^{A_n} < 2^{−d_{n+1}} <= 1/2` and
 `0 < A_n − d_n·L3 = −log2(1 − u) <= 2u/ln 2 < 3·2^{−d_{n+1}}` — the
 linear form is small to a degree governed by the LANDING depth, because
@@ -60,7 +64,8 @@ all integers `p`, all `q >= 1`) at `(p, q) = (A_n, d_n)` gives
 recursion forces `d_{n+1} < d_n` at `d_n >= D0` and traps `d_{n+1} < D0`
 at `d_n < D0`, so depths are eventually `< 99` permanently. (6) Then
 anchor values are bounded by `2^{99}·m`, against divergence (L29(i),
-values → ∞) and anchor recurrence (L577(A)). ∎
+values → ∞) and anchor recurrence (L577's run law: anchors are
+infinite). ∎
 
 Non-author audit on record: one fresh-context pass walked every step and
 found it correct; a second reader re-derived steps (2)–(4) independently

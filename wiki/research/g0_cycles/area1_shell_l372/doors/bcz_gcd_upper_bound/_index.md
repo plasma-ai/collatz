@@ -11,7 +11,8 @@ desc: |
 tags: []
 sources: []
 statement: |
-  Prove a subspace-theorem gcd bound on Bohm–Sontacchi pairs:
+  Prove an effective gcd bound of subspace-theorem shape on
+  Bohm–Sontacchi pairs:
   log gcd(rho(w), D) <= eps * A uniformly off the trivial-necklace
   powers, for some eps small enough that (with the effective
   irrationality measure for log2 3) eps * A beats log D on the
@@ -20,7 +21,7 @@ statement: |
   floor.
 status: open
 created: 2026-07-23T23:01:20Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:35:49Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound
@@ -39,8 +40,11 @@ about necklace conductors, which is this claim's frame (the
 conductor D_j and its certificate primes; the Wronskian rigidity
 package). A bound log gcd <= eps * A off the trivial-necklace
 powers, with eps beating log D via the effective irrationality
-measure of log2 3, gives finiteness for both twins at once, and the
-verified floor closes the finite remainder.
+measure of log2 3, gives finiteness for both twins at once; the
+verified floor closes the finite remainder only if the bound is
+effective, and neither Levin's Theorem 1.1 nor the
+Bugeaud–Corvaja–Zannier theorem prints an effective form (BCZ's
+Remark (5) says their method does not compute the threshold).
 
 **Why this is the subspace theorem's shape.** gcd(2^A - 3^K, rho)
 with rho a 2-3-power sum is the moving-target form of the
@@ -58,9 +62,10 @@ census with refutation intent failed to refute the shape: the only
 full-gcd words found are trivial-necklace powers plus the twin
 17-cycle's rotations, and the sampled maximum of log_D(gcd) decays
 0.70 -> 0.21 over K = 20 -> 60 — the BCZ decay shape. This claim's
-own known-cycle probe (five cycles satisfying x D = c rho, the
-17-cycle at the non-convergent cell (7, 11)) is the same fibration
-read at the realized points.
+retained positive control (the full cell (7, 11), whose exactly seven
+hits are the rotations of the twin 17-cycle word, with the cycle
+elements recomputed from x = c rho / D) is the same fibration read at
+a realized point; the 17-cycle's cell is non-convergent.
 
 **Recorded instrument (from its original derivation, not re-run here): the
 parse-collapse route to the run decomposition.** The gap this door

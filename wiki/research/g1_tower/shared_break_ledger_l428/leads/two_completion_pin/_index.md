@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:39Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/two_completion_pin
@@ -23,7 +23,9 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open.**
+**Status: open.** On 2026-10-07 the routing through L567 was corrected:
+L567 was refuted as stated and re-scoped, so this lead no longer reads a
+one-object identity or a payment to L528's center gate from it.
 
 **The observation.** This claim reduces H1 to 2-adic coset self-tuning —
 the anchor stream must meet m_k = 3^{-d_k}(1 - 2^{v_k}) mod
@@ -65,14 +67,17 @@ self-tuning rate constraint on the divergent side: it pays this door, its
 spine-side routing
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|L527's
 break_ledger_rate door — the demand statement forcing a tower realization
-to pay breaks faster than the ledger allows]] (G1), and — through
-[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567's
-identification of the CARRY-DEEP residual, the kernel pointwise gap, and
-the coset-minimum target as one object]] — the kernel-pointwise program on
+to pay breaks faster than the ledger allows]] (G1), and the f=1
+kernel-pointwise gap that L548's F1 fence leaves open. It reaches
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
-coset-minimum center gate]] (G2') at once: L567's
-one-increment-pays-three-programs consequence extended across the area
-boundary into G1. On the 3-adic side the enumeration instrument for any
+coset-minimum center gate]] (G2') only conditionally:
+[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]], refuted
+as stated and re-scoped in place, gives no one-object identity of the
+CARRY-DEEP residual, the kernel pointwise gap and the coset-minimum target,
+records that L548's f=1 kernel object at conductor 3^{2k_1} is not an L568
+window, and transfers L568 windowed-minimum bounds only under a
+bidirectional inventory or conductor-transport theorem that is not proved.
+On the 3-adic side the enumeration instrument for any
 such floor exists:
 [[theory/wall/wallk/L564_backward_walk_duality_certificates/_index|L564's
 backward-walk duality with least representatives monotone under left
@@ -83,9 +88,10 @@ completions of the power-of-three-ladder object only. L557's clause (c)
 keeps the other weld honest — among positive powers of 3 the only S-unit
 conductor is 3 — so nothing here moves a mod-3^n floor onto
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568's
-S-unit-conductor coset family, the center gate's own domain]]; the G2'
-payment runs through the f=1 kernel stratum where L548's identity holds,
-not through a conductor transport.
+S-unit-conductor coset family, the center gate's own domain]]; a floor
+mod 3^n pays the f=1 kernel stratum where L548's identity holds, and it
+reaches the center gate only through the inventory or transport theorem
+L567's re-scoped transfer clause takes as a hypothesis.
 
 **What it rests on.** Every leg is on a live page: the v_2 rewrite of
 THEOREM U on

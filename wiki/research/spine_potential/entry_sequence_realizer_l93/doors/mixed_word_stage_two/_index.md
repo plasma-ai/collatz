@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T12:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:58Z
 ---
 
 # research/spine_potential/entry_sequence_realizer_l93/doors/mixed_word_stage_two
@@ -42,9 +42,9 @@ from single-shadow recurrence to the full germ inventory: impossibility
 mechanisms could no longer restrict attention to orbits recurring at one germ.
 The recurrence program held by the
 [[research/spine_potential/entry_sequence_realizer_l93/doors/family_entry_recurrence/_index|family_entry_recurrence]]
-door names exactly this multi-germ chaining as one of its two quantified leak
-channels, so stage 2 is where that program's cold-re-entry channel either widens
-or closes.
+door names this claim's Lemma-V chaining (cold re-entries) as one of its two
+leak channels and assigns its multi-germ ingredient to this door, so stage 2 is
+where that program's cold-re-entry channel either widens or closes.
 
 **How to open it.** The natural first move is Lemma V applied to
 U = V_1^{m_1} g_1 V_2^{m_2} g_2 ... with explicit gap words g_i, then an

@@ -3,9 +3,10 @@ name: research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycl
 desc: |-
   Open lead: both hypothetical routes of the dormant
   cycle_root_effective_branch door exist in print in a held library
-  PDF. Applegate-Lagarias 1995 (tree-search) Thm 1.2 is an effective
+  PDF. Applegate-Lagarias 1995 (tree-search) Thm 1.2 is a
   general-target floor pi_a(x) >= c_a x^0.65 for all x >= |a| and
-  every a != 0 mod 3, no cycle exclusion (route 2); the p. 417 proof
+  every a != 0 mod 3, no cycle exclusion, constant c_a unprinted and
+  not stated effective (route 2); the p. 417 proof
   of Thm 2.1 executes the off-cycle re-anchoring the door records as
   original (route 3). Cycle roots pass the mod-3 hypothesis by L77's
   corollary. Not probed.
@@ -14,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:46:27Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root
@@ -75,22 +76,26 @@ the Krasikov-Lagarias 2003 paper this claim consumes.
   specific anchor m'', part (a)'s m'' == 2 (mod 3) already
   suffices).
 
-**What it rests on.** The door and the shelf never meet today: the
-door names route 2 as hypothetical and route 3 as original, while
-[[../library/applegate_lagarias_1995_density_bounds_1/_index|the analytic shelf card holds this
-paper as "hook prospective -- no corpus claim consumes the
-tree-search method itself"]] -- this lead is the missing wire. The
+**What it rests on.** The door names route 2 as hypothetical and
+route 3 as original, and no corpus claim consumes the tree-search
+method;
+[[../library/applegate_lagarias_1995_density_bounds_1/_index|the analytic
+shelf card names this lead as the proposed general-target application,
+still owing the signed-to-positive bridge and the constant]] -- this
+lead is the wire between door and shelf. The
 exponent geography makes the wire worth pulling: 0.65 sits strictly
-above the certified cycle-root-inclusive rungs -- the 9/40 of L81 and
-the 27/64 of
-[[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104, the
-corpus's best certified effective cycle-root-inclusive floor]] -- and
+above the certified cycle-root-inclusive size-floor rungs -- the 9/40
+of L81 and the 27/64 of
+[[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104, a
+certified effective cycle-root-inclusive size floor]] (the
+root-uniform predecessor ladder itself reaches 41/64 = 0.640625 at
+L149, still below 0.65) -- and
 below (c)'s 0.84175, so route 2's substance, "raising such a floor
 toward 0.84", which the door says coincides with
 [[research/g2_divergence/b1/power_law_size_floor_l81/doors/theta_ladder/_index|L81's
 theta_ladder door]], has a 0.65 rung already in print. One grade
 split read off the source: Theorem 2.1's proof induction
-N^-(k)^j <= N*_{jk+l}(a) (0 <= l <= k) is finite and effective as
+N^-(k)^j <= N*_{jk+l}(a) (0 <= l < k) is finite and effective as
 printed, with Table 2.1 supplying the minorant data
 (g^-(30) = 1.302053), but alone it certifies only
 ~log2(1.302053) ~ 0.38; the 0.65 of Theorem 1.2 rides the weighted
@@ -99,8 +104,9 @@ cheap first rung (cycle-root-inclusive ~0.38, between L81 and L104)
 and a full-strength second.
 
 **Chains toward.** G2'. Substituted into Step 5 in the B = B_cyc
-world, either route removes the effective leg's B_div-only
-conditionality: the predecessor-pressure pinch then covers the whole
+world, either route -- route 2 only once the signed-to-positive
+bridge and an effective constant are supplied -- removes the
+effective leg's B_div-only conditionality: the predecessor-pressure pinch then covers the whole
 bad set B = B_div ∪ B_cyc at exponent 0.65-grade (the record 0.84
 kept on the B_div branch), decoupling the divergence-side counting
 program from any G0 assumption. A nonempty-B size floor is density

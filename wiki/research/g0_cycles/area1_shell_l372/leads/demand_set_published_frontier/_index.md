@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T23:02:38Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:44:47Z
 ---
 
 # research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier
@@ -83,9 +83,11 @@ in that direction, which is why the table above closes empty.
 quadratic separation.** Every eventually-periodic continued fraction
 is a quadratic irrational, and effective irrationality measures of
 Fel'dman/Baker class for quadratics — the Cijsouw-Waldschmidt shape
-(Compositio Math. 34 (1977), Thm 1; primary source audited, statement
-shape confirmed, no numerical constants extracted) — separate log_2 3
-from every fixed quadratic effectively. Consequence: the CF of
+(Compositio Math. 34 (1977), Thm 1; recorded as audited at the primary
+source for statement shape only, no numerical constants extracted; neither
+citation ledger under evidence/ carries the row, and the library holds no
+card for it) — separate log_2 3 from every fixed quadratic
+effectively. Consequence: the CF of
 log_2 3 must LEAVE any fixed eventually-periodic pattern within an
 effective depth — a digit-stream input that measure-plus-prefix
 arguments provably cannot supply (the obstruction above), and it
@@ -144,9 +146,9 @@ shelf rows sharpen the picture:
   supplies neither a finite search bound for the relevant primes nor
   coprime determinant selection. Quarantined until independently
   audited.
-- **Unconditional lower bound (Cohen-Sonn line):** infinitely many d
-  carry very large H_d, so the tempting strengthening "H_d = 1
-  eventually" is FALSE. This does not refute CP: CP asks for the
+- **Unconditional lower bound (Adleman-Pomerance-Rumely, as recorded
+  in Cohen-Sonn's introduction):** infinitely many d carry very large
+  H_d, so the tempting strengthening "H_d = 1 eventually" is FALSE. This does not refute CP: CP asks for the
   actual conductor gcd, which can be 1 even when H_d > 1.
 
 ## DE(c) and the moving-rho gcd object: no published fit
@@ -164,8 +166,8 @@ control the exceptional locus, and obtain the quantitative threshold
 the door consumes.`
 
 The confirmed shelf state behind both lines: Bugeaud-Corvaja-Zannier
-proves gcd(2^n - 1, 3^n - 1) <= exp(eps n) for all large n with NO
-computable threshold (ineffective, subspace-theorem provenance); the
+proves gcd(2^n - 1, 3^n - 1) < exp(eps n) for all large n with NO
+threshold its proof computes (ineffective, subspace-theorem provenance); the
 integer Ailon-Rudnick statement (gcd = 1, or bounded, infinitely
 often) remains a conjecture; the function-field analogs do not
 transfer; Vojta/abc-conditional rows carry their hypotheses on their

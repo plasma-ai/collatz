@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:01:57Z
-updated: 2026-09-17T02:24:17Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g1_tower/bounded_bank_sunit_exclusion_l580/leads
@@ -31,10 +31,10 @@ contacts touch none of the claim's exclusions.
 ESS equation of rank at most 2W+1 whose exponent word is
 recoverable from the normalized tuple, so the imported QUALITATIVE
 finiteness is replaceable by ESS Theorem 1.1's coefficient-uniform
-COUNT -- an explicit closed form for the number of bounded-bank
+COUNT -- an explicit closed-form bound on the number of bounded-bank
 anchor pairs on any divergent orbit. Counts, does not locate:
 heights, moving banks, and pd transfer stay open. Tier-0; candidate
-proof awaiting adversarial audit.
+proof that one independent pass failed to refute; minted as L612.
 
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check/]]: Lead: the Erdos-Stewart-Tijdeman many-solutions check and the
 Evertse-1984 fidelity/novelty redo. The EST/EGST lower bounds do
@@ -46,13 +46,13 @@ proof pattern) and a version-drift correction owed upstream. Both
 primaries carded. Tier 0; facts only.
 
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|evertse_primary_pass/]]: Report of facts from the Evertse 1984 primary source: Theorem 1 /
-Corollary 1 / Theorem 2 transcribed verbatim with byte provenance,
-the claim's import audited seam by seam — all five seams licensed
-as printed, the finiteness ineffective, no count bound in the
-paper. The printed successors (E–G 1988, ESS 2002, Amoroso–Viada)
-supply coefficient-uniform counts upgrading the bounded-endpoint
-exclusion to an explicit census bound; two prose repairs owed on
-the card's side.
+Corollary 1 / Theorem 2 transcribed from the page images, the
+claim's import audited seam by seam — all five seams licensed as
+printed, the finiteness ineffective, no count bound in the paper.
+The printed successors (E–G 1988, ESS 2002, Amoroso–Viada) supply
+coefficient-uniform counts upgrading the bounded-endpoint exclusion
+to an explicit census bound; the seam-4 prose repair on L580's proof
+is made.
 
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/smooth_support_exclusion/_index|smooth_support_exclusion/]]: Open lead: the smooth-support hop exclusion -- for every finite
 prime set P, a divergent positive T-orbit has finitely many

@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T17:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:38:48Z
 ---
 
 # research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound
@@ -34,10 +34,14 @@ not identify the polynomial model below as Laurent's literal statement or
 verify the crossing calculation, residual window or application here.
 
 **Why constants cannot do it.** Every bound of the
-polynomial type Lambda > (cK)^{-A} -- the shape of all current
-linear-forms-in-two-logs technology, whatever the constants --
+polynomial type Lambda > (cK)^{-A} -- the shape of the effective
+irrationality measures such as Rhin's, whatever the constants --
 yields z_min < (1/3) c^A K^{A+1} in the crossing and hence
-K < m (log_2 R + (A + 1) log_2 K + const). Improving A improves
+K < m (log_2 R + (A + 1) log_2 K + const). The general two-log
+bounds are weaker still: at the fixed bases 2 and 3, where its b'
+grows linearly in K, Laurent's Corollary 2 has the shape
+log |Lambda| >= -C (log K + O(1))^2, which puts a (log K)^2 term in
+the crossing. Improving A improves
 only the coefficient of the log; the residual window
 (linear-in-m lower edge, m log K upper edge) survives every finite
 A. Closing it from the margin side needs a lower bound that is

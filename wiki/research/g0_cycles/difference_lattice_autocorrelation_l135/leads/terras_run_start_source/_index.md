@@ -1,7 +1,7 @@
 ---
 name: research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source
 desc: |-
-  Open lead: the Terras coding statement is now pinned to Theorem 1.2
+  Open lead: the Terras coding statement is pinned to Theorem 1.2
   and Corollary 1.3. The searched article pages do not supply a located
   printed run-start specialization. L135's Part B provenance rider and
   its separate in-corpus specialization remain open.
@@ -10,7 +10,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:45:25Z
 ---
 
 # research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source
@@ -44,7 +44,7 @@ endpoint mod 2^d), whose anchor class C_n = {x == 2^n - 1 mod 2^n}
 is exactly the all-ones instance]] -- L30 and L199 at tier 1 on their live
 cards. On the literature side,
 [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras Theorem 1.2
-and Corollary 1.3]] now pin the finite-word coding statement to printed
+and Corollary 1.3]] pin the finite-word coding statement to printed
 pp. 242-243 of the
 [[../library/terras_1976_stopping_time_problem/terras_1976_stopping_time_problem.pdf|held
 1976 article]]. The

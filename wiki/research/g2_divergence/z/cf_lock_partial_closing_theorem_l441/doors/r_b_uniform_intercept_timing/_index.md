@@ -4,15 +4,15 @@ desc: |
   The (R-b) residual: the uniform-intercept timing lemma -- for
   every intercept gamma and every certified supercritical rung,
   some rotation of the rung profile tracks W_gamma with defect
-  count <= F0 + the quadratic supply bound, F0 absolute. The
-  three-distance shape, the engineered 12-cell intercept battery
-  (best-rotation defects <= 4, zero ambiguous letters), and what a
-  proof closes. Open.
+  count <= F0 + 2(L+1)^2/(h h'), F0 absolute. The three-distance
+  shape, the engineered 12-cell intercept battery (best-rotation
+  defects <= 4, zero ambiguous letters), and what a proof closes:
+  the full family only with a multiplicative window demand. Open.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T01:05:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T20:30:51Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_b_uniform_intercept_timing
@@ -26,8 +26,11 @@ certified supercritical rung (h, q) with successor (h', q'), SOME
 rotation of the rung profile has defect count <= F0 +
 2(L+1)^2/(h h') on [0, L) against W_gamma(n) = floor((n+1) beta +
 gamma) - floor(n beta + gamma), with an absolute constant F0. This
-is the full-family supply lemma: the claim's Lemma S is its
-gamma = 0, F0 = 2, best-rotation-is-the-aligned-one instance. Since
+is the full-family supply lemma. The claim's Lemma S is its
+gamma = 0 analog with the aligned rotation, but not an instance of the
+displayed bound: Lemma S proves d(L) <= 2(L+1)^2/(h h') + 4(L+1)/h' + 2,
+whose linear term no absolute F0 absorbs for all L, so Lemma S does
+not supply even the gamma = 0 case of the displayed form. Since
 every tail of a slope-beta mechanical word is again one (shifting
 by s sends gamma to {gamma + s beta}), uniformity in gamma subsumes
 all orbit tails.
@@ -64,8 +67,20 @@ closure needs from M3), this one carries the lock-side mathematics (the exact
 lemma shape Theorem L would consume); cross-linked, not duplicated.
 
 **What closing yields.** With (R-b) at an absolute F0, the chained
-defect floor at d <= F0 (the same wall supplier, pinned on the
-claim page) kills EVERY slope-beta mechanical word -- all
-intercepts, hence all orbit tails -- at every scale served by
-availability: the face closes in full conditional on the sibling
-door's (R-a) alone.
+defect floor (the same wall supplier, pinned on the claim page)
+kills a slope-beta mechanical word on any window [0, L) whose defect
+count d satisfies 2^{L-d} > (D 2^{b0} + c_max)^{d+1} -- all
+intercepts, hence all orbit tails, at every scale where such a
+window fits below the successor. Since d may reach
+F0 + 2(L+1)^2/(h h'), such a window is at least (F0+1) times the
+bit length bits(D 2^{b0} + c_max) that (R-a) prices at zero defects,
+so the sibling door's additive availability is not enough by itself:
+the
+[[research/g2_divergence/z/rotation_constant_budget_l363/doors/m3_full_family/_index|m3_full_family]]
+door prices the gap as M3-a's recurring multiplicative growth
+clause, which no effective irrationality measure supplies, or as
+M3-b's defect-free run form, and records the F0-offset quadratic
+supply route as infeasible on the whole certified ladder. (Corrected
+2026-10-07: this paragraph and the gloss on Lemma S above formerly
+read the face as closing in full on (R-a) alone and Lemma S as the
+F0 = 2 instance of the displayed bound.)

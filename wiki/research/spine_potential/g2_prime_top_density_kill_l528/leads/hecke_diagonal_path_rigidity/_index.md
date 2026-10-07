@@ -12,7 +12,7 @@ sources: []
 research_state: closed
 review_status: needs_update
 created: 2026-07-30T19:29:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:04:48Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity
@@ -122,8 +122,8 @@ face would erase the only contentful convention.
   `{k : m^R(g_k) ≥ ε}` is finite for every `ε`, and every weak-* limit
   of the Cesàro empirical measures is the **zero** measure: total escape
   of mass, no probability limit to hand a classification theorem. For each
-  fixed divergent orbit the thick phase is finite. Writing
-  `A(n)=Σ_{x_k odd}1/x_k`, the proved bound is
+  fixed divergent orbit the thick phase (`m^R(g_k) ≥ 1/2`) is finite.
+  Writing `A(n)=Σ_{x_k odd}1/x_k`, the proved bound on a thick time is
   `k ≤ [log₂n+log₂(1+(A(n)/3)e^{A(n)/3})+1]/(1−log₂3/2)`.
   L683 gives pointwise finiteness of `A(n)`, not a uniform bound in `n`, so
   no uniform `O(log n)` estimate is established.

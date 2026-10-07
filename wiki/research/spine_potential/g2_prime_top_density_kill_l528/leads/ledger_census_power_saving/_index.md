@@ -36,6 +36,9 @@ Stdlib only; every verdict printed.
 WINDOW-FLOOR's own row belongs to L683's dossier, and this lead consumes
 the dossier instantiation without minting it. Not a kill: the
 `c = 2` flagship survives and no kill sentence appears anywhere below.**
+On 2026-10-07 the Evidence section's description of the second check was
+corrected to the author-side standing its appendix records, and the
+owed-source paragraph was brought to the held Garcia–Tal print.
 
 ## The statement
 
@@ -125,8 +128,9 @@ Exactly checked (`evidence/exponent_sharpening.py`):
 
 - the tilt is already optimal: `A = ((1+y)/2)^20 / y^{11}` with
   `y = θ/(1−θ) = 11/9`, so no gain is available from re-tilting;
-- the sharp integer `q` with `r ≤ 2^{-1/q}` is **`q = 139`** (`A^{139}·2^{20} ≤
-  (9^9 11^11)^{139}` holds; `q = 138` fails), giving `g(k) ≤ 3k^{138/139}` for
+- the sharp integer `q` with `r ≤ 2^{-1/q}` is **`q = 139`**
+  (`10^{20·139}·2^{20} ≤ (9^9 11^11)^{139}`, i.e. `A^{139}·2^{20} ≤ 1`,
+  holds; `q = 138` fails), giving `g(k) ≤ 3k^{138/139}` for
   `k ≥ 2^29`;
 - a **conservative variant needing only b2's own printed certificates**
   (`r ≤ e^{-1/200}` and `ln 2 < 7/10`, since `200·(7/10) = 140`) gives
@@ -141,10 +145,14 @@ Exactly checked (`evidence/exponent_sharpening.py`):
 **Owed source check, stated as owed.** The improvement is a strict tightening
 of one inequality inside the corpus's instantiation, valid for any derivation
 in which the exception exponent enters monotonically through that conversion —
-the shape b2 prints. The source PDF is not retained in this repository, so if
-the source pins `199/200` in another role the
-transfer needs a source-level re-read. The `139/140` variant is immune to this
-residual. **No edit to L683's dossier is proposed here**; the dossier's constants
+the shape b2 prints. The Garcia–Tal print, held on
+[[../library/garcia_tal_1999_dossier/_index|its library card]], pins no
+numerical exponent: its `δ1, δ2` are the unspecified constants of Heppner's
+Proposition 1 (p. 248), and `(1/20, 199/200)` come from the in-tree
+classical-case re-derivation that replaces that input. Whether `138/139`
+transfers is therefore a question about that derivation's certified
+statement, ruled at the consumer below. The `139/140` variant is immune to
+this residual. **No edit to L683's dossier is proposed here**; the dossier's constants
 are L683's to change, and this lead records the finding beside it.
 
 ## Reach, stated sharply in both directions
@@ -216,8 +224,9 @@ eight real orbits through 78 anchor blocks),
 crossing rows, witness occupancy),
 `evidence/ks_ledger_discharge.py` (the KS-LEDGER bound, below), and
 `evidence/resolve_independent.py` with
-`evidence/resolve_verification_appendix.md` (a second, independent
-verification pass by a separate verifier: the exponent certificates,
+`evidence/resolve_verification_appendix.md` (a second, shared-nothing
+author-side check, which its appendix records as tier 0 and not
+independent non-author verification: the exponent certificates,
 an independent closed-form bound `685045781/2 ≈ 3.4252e8`, two fresh
 crossing-table points at true-integer depth, and the crossover correction
 below). Standard library only.

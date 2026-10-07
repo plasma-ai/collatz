@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T01:40:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T21:01:57Z
 ---
 
 # research/g2_divergence/z/critical_line_residue_routing_l313/doors/f2_corridor_closure
@@ -23,8 +23,8 @@ updated: 2026-09-17T13:24:44Z
 ***
 
 **The exact open statement.** F2's missing statement is the
-corridor chain's own closure, verbatim from the committed rows
-(all wall-side): no divergent tail walks the
+corridor chain's own closure, as appendix B of L313's _proof.md
+records it from the wall-side rows: no divergent tail walks the
 coast/segment corridor forever. After the chain's last committed
 state: coast walks are confined to funded M = 2 segments at
 corridor cells (O >= 17, N >= 27) plus the OPEN M >= 3 ramps
@@ -44,7 +44,7 @@ floor word ([[theory/wall/wallb/d1/L298_floor_word/_index|L298]]), the ramp pric
 (L299, L300), and the
 schedule-cycle bridge
 ([[theory/wall/wallb/d1/L307_schedule_cycle_bridge/_index|L307]], which moved the
-funded floor to
+realized floor to
 (19, 30) and anchored the corridor on the minus cycle). F2 is not
 independently attackable from this lane without duplicating that
 chain; this door records the routed target and the ownership, not

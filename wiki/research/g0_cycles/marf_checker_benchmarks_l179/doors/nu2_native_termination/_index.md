@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T18:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:05:04Z
 ---
 
 # research/g0_cycles/marf_checker_benchmarks_l179/doors/nu2_native_termination
@@ -39,9 +39,10 @@ pass (B7) is the one-variable existence proof: the class-analysis
 route certifies a true nu2-requiring descent end to end when every
 read is determined or free only on the benign side of its beta. The
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167]] kill does not
-block this lane: it is a statement about the Collatz maps'
-climb-entry geometry, not about the certificate language's ability
-to certify descent where descent has pinned 2-adic structure.
+block this lane: it kills the certificate class on T and on the 3n-1
+twin, where the climb-entry jump points the adverse way at every
+template, and says nothing about the language's ability to certify
+descent for other systems whose reads pin or point the benign way.
 
 **What the door needs.** A tuple-mode prover: guard-complete branch
 tables over Z^d with order guards, residue-class analysis in each

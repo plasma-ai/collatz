@@ -16,7 +16,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T00:39:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:36:21Z
 ---
 
 # research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check
@@ -45,18 +45,22 @@ with [[../library/evertse_gyory_stewart_tijdeman_1988_s_unit_equations/section_5
 and Theorems 1–3 transcribed; both claims checked on the page images, no
 proof verified. As printed:
 
-- EST Theorem 4 forces any valid uniform count `Ã(n, r)` to grow at
-  least like `exp(c(r/log r)^{1/2})` at `n = 2` and
-  `exp(c(n)(r/log r)^{(n-1)/n})` in general — a SHAPE constraint on
-  bounds, contacting nothing in L611's import, which evaluates the ESS
-  count at one fixed `(n, r)` and claims no `r`-uniformity. Caution
-  against the print: the general-`n` shape
-  `exp(c(n)(r/log r)^{(n-1)/n})` is ESS 2002's page-3 remark, not a
-  theorem of EST (EST Theorem 5's exponent is
-  `s^{1/l}/(log s)^{(l-1)/l}`); the published multivariate extension
-  appears to be Evertse–Moree–Stewart–Tijdeman, Acta Arith. 107 (2003),
-  103–125 (not held); and the printed constant is `4 − ε` (Theorem 4) or
-  `4 + o(1)` (p. 48) where this bullet writes an absolute `c`.
+- EST Theorem 4 (p. 49): for `s > s_0(ε)` there is a set `S` of `s`
+  primes for which `x + y = z` has at least
+  `exp((4 − ε)(s/log s)^{1/2})` solutions in coprime positive integers
+  composed of primes from `S`. In ESS's notation this forces any valid
+  uniform count to satisfy `Ã(2, 2s) ≥ exp((4 − ε)(s/log s)^{1/2})`,
+  that is `exp((2√2 − ε')(r/log r)^{1/2})` at rank `r = 2s` — a SHAPE
+  constraint on bounds uniform in the rank, contacting nothing in
+  L611's import, which evaluates the ESS count at one fixed `(n, r)`
+  and claims no `r`-uniformity. Caution against the print: the
+  general-`n` shape `exp(c(n)(r/log r)^{(n-1)/n})` is ESS 2002's page-3
+  remark, not a theorem of EST (EST Theorem 5's exponent is
+  `s^{1/l}/(log s)^{(l-1)/l}`, for a Thue–Mahler equation); the
+  published multivariate extension appears to be
+  Evertse–Moree–Stewart–Tijdeman, Acta Arith. 107 (2003), 103–125 (not
+  held); and the printed constant is `4 − ε` (Theorem 4) or `4 + o(1)`
+  (p. 48) where the ESS carrier and L611 write an absolute `c`.
 - EGST §5 shows no bound independent of the group holds for all
   coefficient tuples outside finitely many equivalence classes at
   `n > 2`. The corpus never quantifies over the group: the lattice is
@@ -108,11 +112,12 @@ echoes the counts-not-locates fence.
 
 ## What would sharpen this
 
-Adding the two fetched 1988 primaries (now carded, see above) and the
-re-fetched byte-identical Evertse constellation to the library shelf; the
+The two 1988 primaries are carded (see above), as is
+[[../library/evertse_1984_sums_of_s_units/_index|Evertse (1984)]]. The
 four-term exponential-Diophantine census named on the hop-ceiling
-route's referee list now has a concrete starting corpus (the 2026
-four-term purely-exponential papers, arXiv:2503.00843 and 2508.17601).
+route's referee list has a concrete starting corpus (the four-term
+purely-exponential preprints arXiv:2503.00843 and arXiv:2508.17601,
+both 2025 arXiv identifiers; not held).
 
 ## Assessment
 

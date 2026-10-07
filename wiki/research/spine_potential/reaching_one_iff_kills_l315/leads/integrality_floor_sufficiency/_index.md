@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:30:13Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/integrality_floor_sufficiency
@@ -592,7 +592,7 @@ weakening and not a proved reduction. It identifies a possible truth domain in
 the \(\times2,\times3\) dynamics of torsion points on
 \(\mathbb R/\mathbb Z\), while retaining the canonical cut needed by the
 spread. Exact evidence checks (C) on all 6,409 subcritical nonzero words with
-\(p\le12\). Whether existing circle-dynamics results imply a uniform
+\(3\le p\le12\). Whether existing circle-dynamics results imply a uniform
 coordinate-range floor for these particular finite paths remains open.
 
 No priority is claimed. Fixed-point invariance under repetition is classical
@@ -897,9 +897,10 @@ the particular cyclic-spread/digit-window pair; no priority claim is made.
    spread of all cyclic carry residues; it is more than mere nonintegrality.
 
 4. **Simons--de Weger and the finite \(m\)-cycle frontier.** Simons and de
-   Weger, Acta Arith. 117 (2005), 51--70 (held 2010 update), exclude
-   nontrivial \(m\)-cycles for \(m\le75\) using Archimedean linear forms and
-   computational Diophantine approximation. The strongest published rung
+   Weger, Acta Arith. 117 (2005), 51--70, held as the authors' 2010
+   revision v1.44 (not compared with the published text), whose Theorem
+   3(b) excludes nontrivial \(m\)-cycles for \(m\le75\) using Archimedean
+   linear forms and computational Diophantine approximation. The strongest published rung
    recorded in the library is Hercher's 2023 extension to \(m\le91\).
    KH1, if true, covers every word length and number of local minima at once.
    No anchored Baker/Stewart/Yu/Bugeaud estimate enters its statement,
@@ -1056,10 +1057,10 @@ the card stays **tier 0**.
 **Facts of record.**
 
 1. **Cell grades:** \(K_0\Longleftrightarrow\) L526's cycle kill
-   (iff-component, via L260 T1–T2 at tier 0, kernel-shaped now);
+   (iff-component, via L260 T1–T2 at tier 0, kernel-shaped);
    \(K_1\Longleftrightarrow\) no divergent positive \(T\)-orbit
    (iff-component — forward filed, reverse in §13, self-contained route
-   kernel-shaped now; identifying it with the existing L601 tape
+   kernel-shaped; identifying it with the existing L601 tape
    declaration stays WAIT-blocked but is unnecessary);
    \(K\Longleftrightarrow\) Collatz (full base iff, §13);
    \(K^s\Rightarrow K\Rightarrow\) Collatz (sufficient implication, not an

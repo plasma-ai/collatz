@@ -8,7 +8,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T12:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:04:28Z
 ---
 
 # research/spine_potential/schema_v1_impossibility_l27/doors/unbounded_statistic_gauges
@@ -41,10 +41,10 @@ a window rule that schema v1 cannot express), lexicographic potentials
 beyond discretized size, and non-size-anchored potentials. Nothing here
 contradicts L27; this door is where the positive program resumes.
 
-**Machine leg.** `evidence/main.py` (redirect leg) verifies the
-concrete survivor claim: for sample theta and q with theta > 3/(2q), the
-v = 1 block contraction factor is < q for all sampled n above the exact
-threshold where 1 + 1/(3n) < 2 q theta / 3, in exact rational
-arithmetic. The v >= 2 recharge phenomenon is real (sampled blocks
-landing on large-t targets are exhibited), which is why the door is
-open, not closed.
+**Machine leg.** L27's `evidence/main.py` (leg 9, search redirect)
+verifies the concrete survivor claim: for theta = 2 and q = 9/10, so
+theta > 3/(2q), the v = 1 block contraction factor is < q for all sampled
+n above the exact threshold where 1 + 1/(3n) < 2 q theta / 3, in exact
+rational arithmetic. The v >= 2 recharge phenomenon is real (a v >= 2
+block landing on a target with t >= 4 is exhibited), which is why the
+door is open, not closed.

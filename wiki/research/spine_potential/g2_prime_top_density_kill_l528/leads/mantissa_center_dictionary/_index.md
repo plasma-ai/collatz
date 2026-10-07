@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T13:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:18Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/mantissa_center_dictionary
@@ -33,16 +33,18 @@ green.
 functional -- entry 3 of the
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|div_face_direct_kill
 map]]. What it rests on: one-to-three-line candidate proofs per clause with
-exhaustive exact-integer checks (`evidence/main.py`, 20 legs, exit 0 =
+bounded exact-integer checks (`evidence/main.py`, 20 legs, exit 0 =
 green), standing on
 [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]](i)'s ledger identity,
 [[theory/wall/wallb/d1/L241_prepayment_ledger/_index|L241]]'s pd toolbox,
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]'s NPT (the
-3-adic dual), and [[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L16's
-negation transport read through the divergence chapter]] -- bare-id reads
-where no proof step is consumed. What would upgrade it: minting the
-dictionary clauses as a claim when the door program stands a derivation on
-them.
+3-adic dual), and
+[[theory/g2_divergence/c2/L16_negation_transfer_isomorphism/_index|L16]]'s
+negation transport (in cycle form,
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T2)'s negation
+conjugacy) -- bare-id reads where no proof step is consumed. What would
+upgrade it: minting the dictionary clauses as a claim when the door program
+stands a derivation on them.
 
 **The frame.** For a finite word w (length N, O odd letters, carry c_w), the
 center x*_w = c_w/(2^N - 3^O) is a 2-adic integer, and a positive integer's

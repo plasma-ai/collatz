@@ -4,14 +4,14 @@ desc: |
   Open lead: the board's pinned danger witnesses all sit
   period-deep, far from the anchored windows -- the center gate
   splits into an anchor-local zone controlled unconditionally by
-  size forcing and transport, and a generic-offset zone where the
-  missing repulsion actually lives. Tier-0 lead material.
+  size forcing, and a generic-offset zone where the missing
+  repulsion actually lives. Tier-0 lead material.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T19:59:29Z
+updated: 2026-10-07T20:47:18Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads/window_zone_localization
@@ -29,15 +29,18 @@ elements of that coset cluster at generic offsets. At deeper rungs
 (author-recorded windowed scans, window 2e5, rungs through (149,94))
 windowed minima sit at the Poisson D/W scale with no planted value in
 any window. **Zone I** (anchor-local offsets, up to ~log2 D): covered
-unconditionally, by the anchored floors and transport descent
-of
+unconditionally by the anchored size-forcing floors recorded on
 [[research/g2_divergence/coset_minimum_reduction_l419/routes/transport_window_induction/_index|transport_window_induction]];
-the floors provably cover only a ~log2(D)/ord fraction of offsets.
-**Zone II** (generic offsets): exactly the below-Legendre
-accidental-smooth-remainder question of
-[[research/g2_divergence/coset_minimum_reduction_l419/routes/planted_sunit_avoidance/_index|planted_sunit_avoidance]];
-every pinned counterexample (the unwindowed FALSE witness, the
-principal hover coset) lives here.
+that route's transport descent is strictly one-step and its
+quantitative input is the missing windowed bound itself, so it adds
+no unconditional reach. The floors provably cover only a
+~log2(D)/ord fraction of offsets. **Zone II** (generic offsets): where
+the missing repulsion lives; every pinned counterexample (the
+unwindowed FALSE witness, the principal hover coset) lives here.
+[[research/g2_divergence/coset_minimum_reduction_l419/routes/planted_sunit_avoidance/_index|planted_sunit_avoidance]]
+posed it as the below-Legendre accidental-smooth-remainder question,
+but that route is dead (unplanted coset minima at A,K <= 12), so no
+reduction of Zone II to that question stands.
 
 **Falsifiable prediction.** Every witness the earlier record pinned
 sits at offset far exceeding log2(D * D_prev) from every 3-adic

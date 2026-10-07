@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T05:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:07:06Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/countable_family_exclusion_map
@@ -33,7 +33,8 @@ between the charts. The instruments partition by VALUE STRUCTURE, never
 by family recipe: q-ladder ⟹ Tschakaloff irrationality; rotation-coded ⟹
 complexity collision; block-boundary lacunary ⟹ two-completion tail
 valuation; score-unbounded ⟹ free; structureless ⟹ nothing on the
-record.
+record. On 2026-10-07 link 5 was given the retrieval census's negative
+finding for the Amou–Matala-aho–Väänänen window at `(3, 2)`.
 
 1. **HELD — the address.**
    [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (tier 0 read live,
@@ -83,8 +84,13 @@ record.
    half-coset pairs one square root from the degenerate locus). On
    landing, the entire quasi-linear stratum inherits candidate
    non-integrality through the collapse identities; the anticipated
-   failure mode (a large-|q|-only window) still kills all but finitely
-   many `c`.
+   failure mode (a large-|q|-only window) would still kill all but
+   finitely many `c`. The retrieval census on
+   [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
+   records the Amou–Matala-aho–Väänänen window as negative coverage at
+   the pair `(3, 2)` (its Theorem 5.1 window tops out at `1.0725 < log₂3`
+   at the Tschakaloff parameters), so that print does not supply this
+   input.
 
 6. **GAP — the ratio-corridor lacunarity candidate** (owner: this
    shell's program, behind its posed independent verification). A
@@ -109,7 +115,7 @@ record.
    approximation quality below every classical threshold), and the
    repetend window gap (instrument shape correct, published strength
    short by a super-polynomial factor with a fifty-year wall), plus the
-   J ≥ 2 wall if link 5's window misses. Per-word kills provably cannot
+   J ≥ 2 wall while link 5's input stays unretrieved. Per-word kills provably cannot
    exhaust the continuum cells — the countable inventory is the
    CALIBRATION list, not the enemy — so the terminal open pose of this
    map is the REALIZATION-SIDE principle: no positive integer's parity

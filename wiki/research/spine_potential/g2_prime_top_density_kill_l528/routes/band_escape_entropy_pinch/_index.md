@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:10:00Z
-updated: 2026-10-07T15:41:20Z
+updated: 2026-10-07T20:37:48Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch
@@ -84,8 +84,8 @@ whose near-critical member is witnessed at `c = 2`).
 > divergent positive realization forces it to converge).
 
 The full candidate derivation, with the adversarial checks run against it,
-is inlined below; the executable legs live in `evidence/` and run green
-from this directory.
+is inlined below; the executable legs live in `evidence/` and run from
+this directory (the band-probe failure recorded on 2026-10-02 is below).
 
 ## Chain (I): the band pinch, link by link
 
@@ -274,13 +274,13 @@ first independent verification cycle's verdict of record is at
 factors are NOT c-uniformly
 `O(N)` — so the compositions above carry the repaired per-word forms;
 the enclosure of `c_*` is independently reproduced in the same pass.
-The evidence driver (`evidence/main.py`, exit 0 = green, ~15 s)
-re-certifies every finite leg from this directory.
+The evidence driver (`evidence/main.py`, exit 0 = green, ~15 s) is the
+re-certification of every finite leg from this directory.
 
-**2026-10-02.** The driver currently fails at the band probe: the survey
-fixture that `band_probe.py` recomputes gives anchor counts 213, 654 and
-1623 at 32, 64 and 128 against the recorded 215, 688 and 1832 (the counts
-at 8 and 16 agree). The leg fails until the route's owner resolves the
+**2026-10-02.** The driver failed at the band probe: the survey fixture
+that `band_probe.py` recomputes gave anchor counts 213, 654 and 1623 at
+32, 64 and 128 against the recorded 215, 688 and 1832 (the counts at 8
+and 16 agree). The leg fails until the route's owner resolves the
 discrepancy, which is open; the program is unchanged.
 
 ## Present standing

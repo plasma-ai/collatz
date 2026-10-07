@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T11:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:29:59Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census
@@ -122,7 +122,7 @@ demand must run through the bit-level alignment cost, never through size.
 
 1. One-page fresh-context adversarial walk of the three-line derivation —
    EXECUTED once (status block above; walk survived whole, one repair: the
-   identification note now on this page; riders: `N_0` is the least
+   identification note on this page; riders: `N_0` is the least
    TAIL-ONSET index, tracking non-monotone below it, witness `M = 2^k`;
    `M = 0` corner excluded from the formula).
    Evidence owed at mint: port the walk's checks to `evidence/main.py`
@@ -130,7 +130,7 @@ demand must run through the bit-level alignment cost, never through size.
 2. The Strassmann companion: the exit-law single-block increment (the
    affine scalar channel is machine-confirmed — 8,176 parity/target cases
    for `D = 4..12`, scalar bound sharp, zero failures). The multi-slot
-   reduction now has a CANDIDATE answer: the system scalarizes exactly —
+   reduction has a CANDIDATE answer: the system scalarizes exactly —
    per cell one fibered scalar Strassmann instance controls all
    collaborative zeroing (pivot forced into ONE class mod
    `2^{(L+D−a_1)−3}`, solubility decided by two cell constants,
@@ -303,7 +303,11 @@ the pre-repair bytes carried attack chain 3.17 (two detached
 fresh-context passes plus an attached audit whose record is not
 retained in the repository — a rung confirmation, never a tier); that
 chain did not catch the nested-subcase defect recorded above, so it
-does **not** transfer. The repaired clause and the repaired evidence
+does **not** transfer. The isolated fresh-context pass retained under
+`evidence/verify/`, which read the package as it stood on 2026-08-01,
+filed refuted-as-stated on four evidence and scope surfaces (the nested
+subcase among them) and re-derived the surviving identities; it moved no
+tier. The repaired clause and the repaired evidence
 surface are author-recorded (tier 0) pending a fresh non-author pass.
 
 ## The toll-transfer seed-lift law and its reach
@@ -461,7 +465,7 @@ The general open input is the **saturation demand**: prove
 `ρ_i ≥ g_i+c·d_{i+1}` for a fixed `c>0` at infinitely many blocks of the
 schedule being consumed (the adjacent-gap lemma is the `c=0` case).
 For the saturation-first `(R,β,c)=(6/5,3/10,3/20)` family and every `d₀≥24`,
-[[research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|the pair-rigidity route now records an author proof of this supply and its composed kill]]:
+[[research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|the pair-rigidity route records an author proof of this supply and its composed kill]]:
 no two consecutive blocks are unsaturated from block 0, and saturated indices
 `i≥11` have `δ̂_i≥0` and `ρ_i−δ_i≥(71/1450)d_i−2→∞`, including the carry.
 This restricted result is tier 0; it covers neither fixed-gap `w_R` nor `w*`

@@ -3,7 +3,7 @@ name: research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_
 desc: |
   Open door: the named theorem target the package fences -- a
   Polya-Carlson/Szego analog below radius 1 for integer series
-  with one-step ratio set {1/2} u (3,4]. Five proven constraints
+  with one-step ratio set {1/2} u (3,4]. Four proven constraints
   from the package; two residual routes: (d) an odd-prime
   valuation-growth lemma (sharpened to an existing-theorem crossing
   via classical Borel-Dwork + window faithfulness + L172, with the
@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:43:57Z
 ---
 
 # research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion
@@ -32,7 +32,7 @@ such a criterion applied to a putative D2 orbit's F_n would be a
 D2-exclusion engine. It is missing, and the package proves exact
 constraints any candidate must respect.
 
-**Five proven constraints (from the package's theorems).** A true
+**Four proven constraints (from the package's theorems).** A true
 criterion must: (a) not be radii-only -- family C refutes every
 radii-only shape at every threshold r < 1; (b) not work by raising
 a convergence radius through finite-window Z-linear transforms at
@@ -69,3 +69,6 @@ sense: unexplored for lack of any starting point, not walled.
 routes (d) and (e) are live but unforced. Any progress on (d)'s
 valuation-growth lemma or (e)'s continuation mechanism reopens the
 analytic route to D2-exclusion at a precisely named point.
+Corrected on 2026-10-07: the constraints number four ((a)-(c) and
+the ratio-set discriminant), not the five this page and its
+consumers had counted.

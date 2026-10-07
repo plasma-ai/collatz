@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-31T17:21:44Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:29:18Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge
@@ -109,7 +109,7 @@ locations and lengths and says nothing about whether the packets vanish.
 
 **B.** The following are equivalent: `F_{t,D} = 0`; `R_{t+D} = R_t`;
 `2^D | y_t+1`; the least prefix representative `R_t` already tracks the `D`
-one-steps. (Immediate from (5), (6), (13) and the run law
+one-steps. (Immediate from the definition of `F`, (6) and the run law
 `T(x)+1 = (3/2)(x+1)`.) In particular, if `M ≥ 1` realizes the whole infinite
 word and `t > ⌊log₂M⌋`, then `R_t = M` and **every later all-one window has
 `F = 0`**: a finite seed pays all sufficiently late alignment tolls without a

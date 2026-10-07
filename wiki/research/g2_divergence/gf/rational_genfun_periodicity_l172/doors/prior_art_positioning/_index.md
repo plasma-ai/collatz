@@ -4,15 +4,15 @@ desc: |
   Open scholarship door: pin down the citable prior art for the
   back half of L172's proof (parity-word periodicity => orbit
   periodicity). A prior statement is reported at Lagarias, Acta
-  Arith. 56 (1990), Cor. 2.1b + p. 37 dichotomy (periodic-point
-  formula essentially Bohm-Sontacchi 1978); verify it against the
-  paper, absorb the citation, and keep the post-2015 resolution
-  sweep fresh. Correctness of L172 is unaffected either way.
+  Arith. 56 (1990), Cor. 2.1b (p. 38) + p. 37 dichotomy
+  (periodic-point formula essentially Bohm-Sontacchi 1978), and it
+  matches the held scan; absorb the citation, and keep the post-2015
+  resolution sweep fresh. Correctness of L172 is unaffected either way.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T22:30:00Z
-updated: 2026-10-07T19:43:13Z
+updated: 2026-10-07T20:37:13Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning
@@ -34,8 +34,8 @@ falls, with verified citations.
 
 **State of the check.** A targeted search reported a citable prior
 statement of essentially the Steps-4-6 half: Lagarias, Acta Arith.
-56 (1990), Corollary 2.1b together with the dichotomy stated on
-p. 37 -- with the underlying periodic-point formula going back to
+56 (1990), Corollary 2.1b (p. 38) together with the dichotomy stated
+on p. 37 -- with the underlying periodic-point formula going back to
 [[../library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Bohm-Sontacchi 1978 (card claims checked)]], corroborated by Bernstein-Lagarias 1996,
 pp. 2-3. On that reading the novelty of L172 narrows to the front
 half plus the assembly, exactly the pre-declared fence in
@@ -45,13 +45,19 @@ still call the section-7 problem open.
 
 **Why the door is open, not closed.** Two tasks remain:
 
-1. The Lagarias 1990 citation has not been re-verified against the
-   paper inside this tree. The paper is now held at
-   [[../library/lagarias_1990_rational_cycles/_index|Lagarias 1990]],
-   whose card checks Theorem 2.1 (the periodic-point formula) but
-   records neither Cor. 2.1b nor the p. 37 dichotomy. Read those two,
-   and either absorb the citation into _proof.md's attribution section
-   as verified prior art or correct the positioning.
+1. The Lagarias 1990 citation was read against the held scan of
+   [[../library/lagarias_1990_rational_cycles/_index|Lagarias 1990]]
+   on 2026-10-07, and it matches. Corollary 2.1b (p. 38) reads "Any
+   divergent trajectory must have an aperiodic parity sequence", and
+   p. 37 states, for the 3x+1 function on rationals with odd
+   denominator, that "any trajectory is either eventually periodic or
+   divergent"; together they give the Steps-4-6 implication on that
+   domain, integers included. The corollary's proof cites the
+   injectivity of the parity-sequence map from the paper's reference
+   [10]. The library card checks Theorem 2.1 (the periodic-point
+   formula) but records neither statement. What remains is to absorb
+   the citation into _proof.md's attribution section as verified
+   prior art.
 2. The novelty scan for the Bell-Lagarias sec.-7 resolution is a
    snapshot (negative when swept; five probes recorded in _proof.md).
    Before any external claim of the resolution, refresh the sweep

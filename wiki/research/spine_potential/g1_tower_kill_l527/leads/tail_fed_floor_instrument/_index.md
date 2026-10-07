@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T15:30:05Z
-updated: 2026-10-07T19:43:04Z
+updated: 2026-10-07T20:36:50Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument
@@ -98,7 +98,7 @@ so regrouping L601's `S_N` by its nonzero letters gives the display. **This
 identity is not new here and must not be filed as new.**
 [[research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary]]
 already carries it verbatim and pins it to Bernstein 1994 and
-Bernstein–Lagarias 1996 eq. (1.6) with hashed primaries: the corpus's 2-adic
+Bernstein–Lagarias 1996 eq. (1.6) with the primaries cited: the corpus's 2-adic
 seed IS the published conjugacy `Φ`, term by term.
 
 What this entry adds at that step is only the **Archimedean reading**, which the
@@ -712,7 +712,8 @@ enemy margin, and bounded `k` on the cycle seeds; its two mutations
 (`--flip-identification`, `--claim-enemy-criterion`) must exit nonzero.
 Every load-bearing comparison is exact — integer
 cross-multiplication or `Fraction`; floats appear only in report strings and two
-wide-margin sanity guards in `new_work.py`. Full run under a minute.
+wide-margin sanity guards in `new_work.py`. No runtime ceiling is asserted;
+a full run may take several minutes.
 
 ## What would sharpen this
 

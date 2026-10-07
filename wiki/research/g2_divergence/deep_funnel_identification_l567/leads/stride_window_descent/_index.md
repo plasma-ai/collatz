@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:05Z
 ---
 
 # research/g2_divergence/deep_funnel_identification_l567/leads/stride_window_descent
@@ -53,13 +53,16 @@ or padding hypothesis is needed; the whole cost moves into statement
 grammar.
 
 **Where it points.**
-[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568's pinned
-surviving statement shape is already "offset-windowed, chain-deduped,
-per-prime family, index-carrying"]]. Admitting stride into the window
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568's ruled
+windowed-table reading already has the shape "offset-windowed,
+chain-deduped, per-prime family, index-carrying"]] (L568 itself is refuted
+as stated and re-scoped: its windows enter only its finite-data clause and
+the conditional reduction, whose inventory theorem is unproved). Admitting
+stride into the window
 grammar -- exponent windows e_0 + s{0,...,L-1} of stride s, with s = 1
 the current form -- absorbs the kernel-branch power-of-three family as
-the stride-3 rows of the same family, discharging the index-3 half of
-the weld and isolating the genuinely open residual to conductor
+the stride-3 rows of the same family; filed as a claim, that would
+discharge the index-3 half of the weld, isolating the genuinely open residual to conductor
 transport across
 [[theory/g2_divergence/L557_any_defect_pointwise_identity/_index|L557's clause
 (c) fence: among the positive powers of 3 the only S-unit conductor is
@@ -73,9 +76,10 @@ remaining weld obstruction.
 per the door's instruction that any bridge land as a claim of record.
 **Kill/price check:** whether
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_table_pass/_index|L568's
-author-recorded 18/18 windowed table]] semantics absorb stride windows
-without re-verification; if not, the windowed_table_pass re-run covers
-both at once.
+18/18 windowed table]] (finite data at tier 0, with an independent
+recomputation leg on the claim) semantics absorb stride windows without
+re-verification; if not, a stride-window recomputation beside that leg is
+owed.
 
 **Sign-site.** The stride itself is sign-blind discrete-log
 bookkeeping: 8 = 2^3, so the cube subgroup is the stride-3 sublattice

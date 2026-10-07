@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T14:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:52:47Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/doors/unexplored_leads_cross_gap
@@ -44,7 +44,7 @@ claim.
   floor word, and the second germ are four charts of ONE atlas,
   with a uniform net-loss ledger (every chart earns <= 0.585 per
   depth-unit but prices 1) whose survivor is exactly the
-  aperiodic word-switching face -- now priced. Wall: reads the +1
+  aperiodic word-switching face -- itself priced. Wall: reads the +1
   as the sign and exact digits of the chart constants (negated
   on the twin, verified); meets the periodic-shadow reopening
   condition. First test: a unification audit -- re-derive the
@@ -95,9 +95,10 @@ claim.
   (~1 day). Source note (2026-10-06), recorded non-transfer:
   [[../library/openai_2026_translational_tile_no_fully_periodic_tiling_dimension_three/_index|the release preprint on a three-dimensional tile with no fully periodic tiling]]
   (unrefereed; claims checked, proofs not verified) excludes
-  vertical periods only for arrays obeying a p-adic Sudoku word
-  rule along every integer-slope line (its Proposition 2.4), then
-  encodes that rule into simultaneous tiling equations in
+  vertical periods only for arrays that obey a p-adic Sudoku word
+  rule along every integer-slope line and have every column
+  nonconstant (its Proposition 2.4, page 5), then encodes that
+  rule and the column condition into simultaneous tiling equations in
   Z^2 x (finite cyclic) and lifts the result to Z^3. The Collatz
   spacetime SFT is a nearest-neighbour Wang-tile system with no
   such line rule, and the kill sought here is a statement about

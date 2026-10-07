@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T20:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:59:58Z
 ---
 
 # research/g2_divergence/b2/ghost_ray_divergence_l34/doors/ghost_under_stronger_axioms
@@ -40,12 +40,18 @@ this door records where they landed.
 extension program produced an input-grade ladder with the ghost's fate
 bracketed from both sides. Upward compatibility: S* satisfies the full
 Tao-grade axiom extension -- and the Tao conclusion itself -- verbatim
-(the ghost survives; carried by the Tao-grade boundary claims of the
-axiom-extension cluster). Death point: the ghost SHAPE, "nonempty
-T-invariant, backward-closed, logarithmically thin divergent set", is
-unsatisfiable once backward-tree axioms BX(eps, 2) join Ax1-Ax3 -- S*
-fails the first backward-tree axiom at every ghost (no ghost has
-preimages in the required geometry), and the exclusion is class-wide,
+(the ghost survives; carried by
+[[theory/g2_divergence/b2/L437_tao_grade_boundary/_index|L437]]
+(alpha-1) and (alpha-3), on the Ax4/Ax5 extension of
+[[theory/g2_divergence/b2/L433_tao_grade_axioms/_index|L433]]). Death
+point: the ghost SHAPE, "nonempty T-invariant, backward-closed,
+logarithmically thin divergent set", is unsatisfiable once
+backward-tree axioms BX(eps, 2) join Ax1-Ax3
+([[theory/g2_divergence/bx/L98_bx2_ancestry_structure/_index|L98]](iv))
+-- S* fails the first backward-tree axiom at every ghost (no ghost has
+even preimages;
+[[theory/g2_divergence/bx/L96_backward_package_bx/_index|L96]]), and
+the exclusion is class-wide,
 strictly stronger than the arithmetic-members-only exclusion (2-adic
 integrality via
 [[theory/g2_divergence/b2/L35_periodic_itinerary_rigidity/_index|L35]]) and

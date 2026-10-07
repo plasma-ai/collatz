@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T21:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:46:27Z
 ---
 
 # research/g2_divergence/b1/kl_ladder_rung4_l149/doors/rung_five_and_the_fence
@@ -50,7 +50,8 @@ costs, measured across the built rungs k = 2, 3, 4:
 If both trends persist, the net certified increment turns negative
 around k ~ 6-7: the truncated, K = 1, explicit-constant format
 plausibly has a FINITE SUPREMUM strictly below the untruncated
-gamma_k ladder (which is pinned monotone through k = 11). The
+gamma_k ladder (whose printed values, numerical entries rather than
+certificates, rise monotonically through k = 11). The
 extrapolation rests on the three built rungs only -- the honest
 first move behind this door is to MEASURE the truncated frontier of
 the k = 5 and k = 6 systems in floats (cheap: power iteration, no

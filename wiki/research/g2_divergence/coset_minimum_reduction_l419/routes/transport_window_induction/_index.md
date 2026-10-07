@@ -7,14 +7,14 @@ desc: |
   (anti-telescope), with the scalar (beta-erased) forms dead by
   exact bricks and the consumer attachment owing five separate
   clauses. The drifted-family identification is exact; its
-  missing quantitative input IS L568's (MISSING) windowed coset
-  minimum at the predecessor conductor. Tier-0 lead material
-  only.
+  missing quantitative input IS the windowed coset-minimum bound
+  L568 leaves missing, at the predecessor conductor. Tier-0 lead
+  material only.
 tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:42:02Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/routes/transport_window_induction
@@ -35,7 +35,11 @@ bound.
 
 **Status: open.** The door's first opener (the
 transport-recursion induction, general form) made concrete, with two
-independent derivations converging on the same mechanism.
+independent derivations converging on the same mechanism. On 2026-10-07 the
+citations of L568's (MISSING) and BOTH SIGNS clauses were repointed: L568's
+re-scoped statement carries neither label; the missing bound is its
+windowed_minimum_bound door, and the sign clause is its TWIN DICTIONARY
+clause (2).
 
 **Verification status (candidate; frozen on 2026-07-30T10:16:01Z, verifier
 report of 2026-07-30T14:46:14Z).** The fresh-context pass returned
@@ -295,7 +299,7 @@ and cannot supply the consumer's +1 orientation per step; everything
 is proved GIVEN μ, and μ is exactly what the package does not control.
 
 **The 3-power twist: the drifted window is the SAME low window, and the
-missing input is L568's (MISSING) bound.** The conductor congruence
+missing input is the bound L568 leaves missing.** The conductor congruence
 2^{A_p} ≡ 3^{K_p} (mod D_p) — definitional — removes the discrete
 logarithm from the drift outright: on a straight step
 2^{−Δ} ≡ 3^{−(n+1)K_p}, so s_t = [σ'·3^{−(n+1)K_p}·D_pp^{−1}·2^t]_{D_p}
@@ -321,11 +325,15 @@ statement. With the window in the low range, the package's missing
 quantitative input is exactly a lower bound for
 min_{t<N} [σ'·3^β·D_pp^{−1}·2^{t+shift}]_{D_p} — a windowed ⟨2⟩-coset
 minimum at the predecessor conductor, shift bounded by a ladder
-exponent: [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s
-(MISSING) clause verbatim (*"the bound itself — no row here or in the
-source registry lower-bounds any windowed coset minimum"*). The
+exponent: the bound
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]] leaves
+unasserted (*"NOT asserted: ... that any windowed minimum grows"*) and names as
+its
+[[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
+door, the (MISSING) clause of the refuted predecessor L419 (*"no claim here
+and no recorded premise lower-bounds any windowed coset minimum"*). The
 identification assesses that bound's consumers honestly: closing
-(MISSING) closes this package's Zone-II gap, and does NOT yield TIF*
+that bound closes this package's Zone-II gap, and does NOT yield TIF*
 through the tape bands — the family-uniform band-forcing route is dead
 ([[research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/_index|tape_weld_dichotomy]]'s
 band-run kill): the same bound, two consumers, opposite verdicts.
@@ -549,7 +557,8 @@ The consumer attachment owes five separate clauses, none deletable:
   transported window, per prime ledger and per sign (this is DL-ANCHOR,
   unchanged).
 - **SIDE** — one anchor-side bit selecting which transported orientation
-  is the c = +1 consumer side (L568's BOTH SIGNS clause, tier 0).
+  is the c = +1 consumer side (L568's TWIN DICTIONARY clause (2), cited
+  as its BOTH SIGNS clause in earlier records; tier 0).
 - **GUARD-COVER** — prove 3^beta 2^t < D_k at every minimizer the
   recursion touches, or prove an unguarded theorem controlling the
   integer lift lambda_t. Not implied by ANCHOR-ID.
@@ -585,7 +594,7 @@ spine (`evidence/sigma_itinerary.json`): the transport crosses sides at 4
 of 7 pairs — sign is a state variable of the walk, like beta and phase.
 The oriented content of the attachment obligation is exactly one bit at
 the anchor rung — which side the c = +1 consumer's geometry occupies —
-and that bit is L568's BOTH SIGNS clause (tier 0); everything else is
+and that bit is L568's TWIN DICTIONARY clause (2) (tier 0); everything else is
 proved bookkeeping. At the 21 (PRUNE)-dead pairs no re-entry can swap
 sides, so re-entry events cannot silently re-anchor the orientation along
 those stretches.

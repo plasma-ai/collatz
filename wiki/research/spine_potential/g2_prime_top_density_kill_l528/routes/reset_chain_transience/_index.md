@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T15:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:29:59Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/reset_chain_transience
@@ -32,7 +32,8 @@ and author-recorded derivations, never standing. It serves the live map
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|div_face_direct_kill]]
 at its entry 3 (the Psi bar object): it proposes the CANONICAL COORDINATES
 for that object, and sharpens the gap's statement without shortening the
-chain.
+chain. On 2026-10-07 the response-identity kill's forced-density constant
+was corrected from 0.6257 to 1/log2(124/41) ≈ 0.6263 (L241's delta*_41).
 
 **The reset law (exact; the route's foundation).** For consecutive pd times
 s < s' with gap L = s' − s: every strictly-between point is fd, and D3 steps
@@ -85,8 +86,8 @@ negative drift exists anywhere on the cell: the resource that must force
 the functional up in clause (ii) destroys every down-drift a
 supermartingale pair needs. The best member of the family (the mixed-scale
 functional on L241's legs) has forced-density constant
-1/log2(124/41) ≈ 0.6257, strictly below criticality 1/log2 3 ≈ 0.6309 —
-the window [0.6257, 0.6309) is the family's failure gap, and the increment
+1/log2(124/41) ≈ 0.6263, strictly below criticality 1/log2 3 ≈ 0.6309 —
+the window [0.6263, 0.6309) is the family's failure gap, and the increment
 identity is exact, so no re-weighting closes it.
 
 **Standing obstructions any candidate must survive (recorded bricks).**
@@ -161,7 +162,7 @@ of shallow anchors at bounded value. Mintable as a one-page lemma with a
 ~30-line deterministic evidence leg (re-run owed at minting). Sign-site:
 the −1 pole of the seam identity (the prepayment is the +1 map's).
 (iv) *The criticality guidance (design note, sign-blind — never a
-decider).* The response-identity kill's forced-density constant 0.6257
+decider).* The response-identity kill's forced-density constant 0.6263
 sits strictly inside the critical window below 1/log2 3 ≈ 0.6309; in the
 Lamperti classification of near-critical chains, no affine functional
 decides in that window and the deciding objects are logarithmically

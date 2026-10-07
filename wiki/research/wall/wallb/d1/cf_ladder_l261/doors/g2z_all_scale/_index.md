@@ -5,7 +5,7 @@ desc: |
   integral orbit tail realizes any slope-1/L3 mechanical word) is
   proved at tier 0 by L362; the door's live content was the
   finite-window values form with effective per-rung ceilings, and
-  L583 now carries it at every scale and every intercept -- (R-a)
+  L583 carries it at every scale and every intercept -- (R-a)
   and (R-b) both dissolved, not proved. What remains open here is
   refinement only; the enemy-space frontier moved to the band-wide
   half (h2_cap_div) and the entropic bulk.
@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:36:21Z
 ---
 
 # research/wall/wallb/d1/cf_ladder_l261/doors/g2z_all_scale
@@ -40,9 +40,12 @@ fence sits inside both rows' `statement:` fields, which editorial passes
 do not touch, the rows' fence texts carry it by this cross-reference
 until their next re-verification cycle can absorb the edit.
 
-**The values form is now carried by
+**The values form is carried by
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
-(tier 0, candidate proof)**: at every supercritical
+(tier 0, candidate proof; its independent re-verification returned
+refuted-as-stated on a non-exit-determining evidence leg and on the
+load-bearing tier-0 L346 occurrence step, with the mathematical core
+surviving)**: at every supercritical
 convergent rung (h,q) with successor numerator h' ≥ 8, L261 Theorem A's
 cell fires at every value scale B ≤ B_safe = ⌊log2(q'(2^{h'−2}−2q)−1)⌋
 ≥ h'−2, with the intercept quantifier absorbed at a one-bit price
@@ -57,8 +60,11 @@ cell fires at every value scale B ≤ B_safe = ⌊log2(q'(2^{h'−2}−2q)−1)�
   hypothesis and no certified-ladder extension is needed.
 - **(R-b) UNIFORM-INTERCEPT TIMING — DISSOLVED, not proved.** A bounded
   defect count against W_γ at the window's own start is not needed: by
-  factor-set invariance plus linear recurrence (the occurrence input
-  already imported in-corpus at L346's lemma package) a defect-FREE
+  factor-set invariance plus the Morse–Hedlund recurrence window (the
+  occurrence input already imported in-corpus at L346's lemma package;
+  L583 records that its own phrase "linearly recurrent" overstates
+  that source, the window consumed holding for every irrational
+  angle) a defect-FREE
   sub-window is available a bounded distance in, and Theorem A applies
   there. The three-distance route to (R-b) as recorded serves no
   values-form purpose (it may still serve a sharper single-window
@@ -74,14 +80,17 @@ variation is absorbed by the phase quantifier inside Theorem Z" was
 imprecise: the phase quantifier runs over profile rotations, and
 intercepts outside {sβ mod 1} give words that are not translates of the
 canonical word. What absorbs the intercept is factor-set invariance
-plus linear recurrence, and it is not free — measured price one bit of
-ceiling and a window longer by Λ/N ≈ 3.8–4.9 at the checked rungs.
+plus the Morse–Hedlund recurrence window, and it is not free — measured
+price one bit of ceiling and a window longer by Λ/N ≈ 2.8–3.9 at the
+checked rungs (Λ = 230 / 2105 / 101013 against N = 82 / 567 / 25779 at
+(19,12) / (84,53) / (1054,665); the earlier figure 3.8–4.9 was
+(Λ + N)/N, the window-price display L583's verification refuted).
 
 **The irrationality-measure fence, re-scoped.** The old ban ("a measure
 bound serves availability, not the closing conditions") was scoped to
 (R-a)'s need for recurring LOWER bounds on rung gaps. Availability is
 dissolved, so that need is gone; a published effective measure for
-log2 3 now serves only upper bounds on partial-quotient growth
+log2 3 serves only upper bounds on partial-quotient growth
 (a_{k+2} ≲ h'^{μ−1}-type), which sharpens Λ(k)'s growth in the
 deviation-rate fence but decides nothing alone. Cite a measure only in
 that role.

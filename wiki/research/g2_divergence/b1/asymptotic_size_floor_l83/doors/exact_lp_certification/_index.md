@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:12:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:39:22Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification
@@ -39,22 +39,32 @@ The route: feasibility of a linear program is a finite certificate --
 a single rational feasible point checked against finitely many linear
 inequalities in exact arithmetic. Two variants:
 
-- **Re-certify k = 11.** Reconstruct the paper's inequality system
-  at k = 11 (states mod 3^11; the paper prints the k = 2 system in
-  full in its appendix, from which the general construction is
-  mechanical) and verify a rational perturbation of the published
-  point. Any lambda' slightly below 1.7922310 that admits an exact
+- **Re-certify k = 11.** Reconstruct the paper's program
+  LNT_11(lambda) (the general program is printed as (2.7)-(2.14) on
+  pages 4-5, with the index conflicts the Theorem 2.2 extraction
+  records; the appendix on pages 18-20 prints only the k = 2
+  difference inequalities and the different L_2^EL program) and find
+  and verify a rational feasible point: the paper prints the
+  parameter and the objective value, not the feasible vector.
+  Any lambda' slightly below 1.7922310 that admits an exact
   rational feasible point certifies gamma' = log2 lambda' arbitrarily
   close to 0.84175; the display constant then becomes that point's
   own max c, not necessarily 98.4009647.
 - **Certify a lower rung.** The same certificate at k = 2 or k = 3
   (gamma_2 ~ 0.4366, gamma_3 ~ 0.6113) is far smaller and would
-  already give (c) a certified variant beating L104's 27/64 at k = 3
-  -- at the price of a weaker exponent than 0.84.
+  already give (c) a certified variant whose exponent exceeds L104's
+  27/64 = 0.421875 at k = 2 or k = 3 -- on (c)'s divergence
+  hypothesis, which L104 does not need, and at the price of a weaker
+  exponent than 0.84.
 
 Either variant, if executed, upgrades (c) in place (same statement
 shape, better constant grade) and would be recorded as a statement
 repair on the claim, or as a successor claim if the exponent moves.
 No obstruction is known -- this is work, not a wall: the system size
-at k = 11 (3^11 = 177147 residue classes with per-class inequality
-rows) is the only reason it has not been done in-tree.
+at k = 11 (3^10 = 59049 principal variables, one per class mod 3^11
+with m = 2 mod 3, and, on the page-5 reading of the auxiliary index
+set, 3^9 = 19683 auxiliary variables, with their inequality rows)
+is the only reason it has not been done in-tree.
+On 2026-10-07 this page's system size was corrected from 3^11
+residue classes, and its k = 11 route from a published point and an
+appendix construction that the paper does not supply.

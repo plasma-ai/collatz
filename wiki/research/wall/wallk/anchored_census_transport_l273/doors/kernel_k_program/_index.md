@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T12:20:00Z
-updated: 2026-10-07T20:02:40Z
+updated: 2026-10-07T20:56:55Z
 ---
 
 # research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program
@@ -25,13 +25,13 @@ updated: 2026-10-07T20:02:40Z
 backward-walk minima censuses that this claim's transport theorem
 reads are POINTWISE facts about minimal representatives of 3-adic
 word classes, and the earlier record built a whole (K) kernel lane
-asking what floors those minima obey at every scale. Two cores now
+asking what floors those minima obey at every scale. Two cores
 have fresh in-tree reconstructions: the mirror calculus at
 [[theory/wall/wallk/L563_mirror_calculus_package/_index|L563]] and the
 backward-walk census certificates at
 [[theory/wall/wallk/L564_backward_walk_duality_certificates/_index|L564]],
 both proved at tier 0 without importing any outside standing. The exact
-aggregate and the pointwise strata floors now have the qualified filings
+aggregate and the pointwise strata floors have the qualified filings
 [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]
 (tier 0) and narrow
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]
@@ -69,14 +69,19 @@ end-class injection and excess-pattern repair as (c), LD/LD-X as
 (d) and (g), the conditional numerical kernel as (e), and the
 rational Gibbs certificate as (f). Clause (g) extends the tails to
 general c_0 with the binary/wider-alphabet distinction explicit;
-clause (e) proves the 2-adic class law and its irreducible
+clause (e) proves the 2-adic class law under its load-bearing
 uniformity hypothesis, not the source's undefined departure-chain
-semantics. That irreducibility contradicts the source sentence
-above: the law holds in NO refined stratum -- on x == 11 (mod 32)
-the class is L with probability 1, and on x == 27 (mod 32) the
-k = 1 law is (0, 1/3, 1/3, 1/3) -- so any use of NK pointwise or
-on a definable sub-stratum is dead, and the brick is a theorem,
-not a judgment. The missing chain semantics are named at
+semantics. That hypothesis contradicts the source sentence above
+("in every stratum"): the law fails on the displayed modulo-32
+refinements -- on x == 11 (mod 32) the class is L with probability
+1, and on x == 27 (mod 32) the k = 1 law is (0, 1/3, 1/3, 1/3) --
+while L563(e) asserts no stronger irreducibility (refining by the
+normalized odd part mod 8 preserves the kernel), so a pointwise use
+of NK is dead, a sub-stratum use must check its refinement, and the
+brick is a theorem, not a judgment. An earlier wording of this
+paragraph, corrected on 2026-10-07, read the law as failing on every
+refined stratum, the irreducibility sentence L563 records as
+refuted. The missing chain semantics are named at
 [[research/wall/wallk/mirror_calculus_package_l563/leads/nk_departure_chain_naming/_index|nk_departure_chain_naming]].
 Criterion SBC is deliberately absent from L563: its missing
 definitions and fabrication risk live at
@@ -89,12 +94,12 @@ at tier 0 and consumed only at that tier): THEOREM K-MOM,
 n-point two-sided pseudorandomness of the kernel at every 3-adic
 scale (exact Weyl sup 2^{m-1}), plus the counting-final Archimedean
 law N_tau(Y) <= 2 Y^{log_3 2} (exponent = the repeller dimension,
-strictly sharpening the mirror calculus's LD bounds, L563(d)/(g)); the
+strictly sharpening the mirror calculus's LD bounds, L563(d)); the
 POINTWISE GAP is measured from five directions (Fourier sup decays only
 polynomially; moment barrier; tail truth 2^{-T} against proved
-0.631; extremes one-shot aperiodic) -- the Fourier, moment, and
-completion detours are QUANTITATIVELY CLOSED: the aggregate
-calculus cannot reach pointwise minima. (3) THE POINTWISE STRATA
+0.631; extremes one-shot aperiodic; the completion route) -- the
+Fourier, moment, and completion detours are QUANTITATIVELY CLOSED:
+the aggregate calculus cannot reach pointwise minima. (3) THE POINTWISE STRATA
 FLOORS (re-derived and narrowed as
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] at tier 0):
 Theorems NPT/BTF (periodic-tail and
@@ -133,7 +138,7 @@ here so the deferral is a recorded decision rather than a silent
 drop.
 
 **Why dormant.** The old refiling option is complete for the
-mirror-calculus and census cores: L563 and L564 now carry their
+mirror-calculus and census cores: L563 and L564 carry their
 fresh in-tree reconstructions. The aggregate-vs-pointwise gap is
 not complete. L563 deliberately has no SBC theorem or
 source-chain interpretation, and L564 supplies certified threshold

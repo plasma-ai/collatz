@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g2_divergence/b1/b_floor_theta4_l191/leads
@@ -24,8 +24,8 @@ L149's rung-five fence measures a format this mechanism never
 enters; its printed depth-30 exponent 0.654717 beats the
 certified 41/64 = 0.640625, and L191's pre-authorized two-line
 Step 4' consumes any re-certified rung with no interface work.
-Tier-0 printed floats; exact re-derivation to upgrade. Not
-probed.
+Printed literature floats, unverified in-tree; exact
+re-derivation to upgrade. Not probed.
 
 ***
 

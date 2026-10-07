@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T19:42:35Z
+updated: 2026-10-07T20:29:54Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count
@@ -23,15 +23,19 @@ updated: 2026-10-07T19:42:35Z
 
 ***
 
-**Status: open.** Published counts
-(statement shapes verified against the literature; the print fixes the
-exponents 1/2, 1/2, 3/8, 1/8, as the probed L419 copy records them):
+**Status: open.** Published counts:
 [[../library/garaev_2018_steklov/_index|Garaev]] and Cilleruelo-Garaev subgroup-interval estimates,
 Bourgain-Konyagin-Shparlinski multiplicative translates in residue
 rings, Heath-Brown-Konyagin via Stepanov's method, Shkredov energy
 refinements -- upper bounds on the number of coset elements below y,
 nontrivial once the order of 2 mod D is a power of D (author-recorded
-at computed rungs: ord ~ D^0.84 and D^0.90, subgroup index 4).
+at computed rungs: ord ~ D^0.84 and D^0.89, subgroup index 4). Only
+Garaev's Theorem 1 is checked against the print, on its card (error-term
+exponents 1/2, 1/2, 3/8, 1/8, as the probed L419 copy records them); the
+other counts are named here, not transcribed. Garaev's count is a
+prime-modulus theorem and does not apply with a composite D in place of
+p; both computed rungs are composite (7153 = 23 * 311 and
+5077565 = 5 * 71 * 14303), as the probed copy's DL-DOMAIN records.
 
 **Pre-probe copy.** This copy predates the lead's bridge-cost
 probe: the live probed material — the transcribed anchor, the named

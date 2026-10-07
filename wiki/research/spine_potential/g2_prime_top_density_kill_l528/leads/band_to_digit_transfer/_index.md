@@ -15,7 +15,7 @@ research_state: ready
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-30T18:52:00Z
-updated: 2026-10-07T19:20:48Z
+updated: 2026-10-07T20:29:40Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer
@@ -38,7 +38,10 @@ mathematical rung stated in place — candidate proof unless marked
 otherwise — checked by two independent fresh-context
 re-implementations and an audit re-derivation (four implementations
 total), working hygiene rather than a tier. The cited rows are
-consumed at their live `wiki/lemmas.md` standing.
+consumed at their live `wiki/lemmas.md` standing. Correction
+(2026-10-07): the demand-law flank's attribution of the `1.7095`
+complexity slope to a published Dubickas bound is marked unchecked —
+L544(c) records the slope from quoted pages and names no author.
 
 **Reconciliation note (discharged by the fold).** The independent
 filing formerly at
@@ -46,7 +49,7 @@ filing formerly at
 lives whole in the demand-law flank section below, at its stated
 rungs, its evidence at
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/demand_law_flank/_index|evidence/demand_law_flank/]];
-that entry is now a link-target stub. The flank's CAP comparison is
+that entry is a link-target stub. The flank's CAP comparison is
 the corrected cap law: under memberwise exponential complexity and
 exponential height it excludes a collision only for all sufficiently
 large `K` — eventual finite localization, **not** a categorical
@@ -530,11 +533,12 @@ already filed and is not new here. Setting `Φ(n) = 2^K` for `n < τ(K)`
 recovers
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]]'s
 **Theorem A** (`p_w(K) ≥ τ(K)`); setting `Φ(n) = (x_0+1)2^{αn}` recovers its
-**Corollary A1**, `p_w(K) > κ(K − log₂(x_0+1))`, the published `1.7095`
-slope that
+**Corollary A1**, `p_w(K) > κ(K − log₂(x_0+1))`, the `1.7095` slope that
 [[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]](c)
-records from its source registry (Dubickas' lower bound for
-the complexity of Collatz words encoding divergent trajectories); taking the
+records as its AM-9 complexity floor from quoted pages (attributed here to
+Dubickas' lower bound for the complexity of Collatz words encoding
+divergent trajectories — an attribution neither L544 nor any held library
+source carries, so it is unchecked); taking the
 two equal factors to be consecutive block copies recovers
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity/_index|repetition_length_rigidity]]'s
 law at `K = L(j−1)`. What this flank adds is that **all three are one
@@ -996,9 +1000,10 @@ by the extension.
 
 ### Novelty, stated
 
-The collision mechanism is **published** (Dubickas' complexity lower bound for
-Collatz words encoding divergent trajectories — the `1.7095` slope L544(c)
-records from its source registry, as `escape_time_complexity_floor` notes) and
+The collision mechanism is **reported published** (attributed to Dubickas'
+complexity lower bound for Collatz words encoding divergent trajectories, an
+attribution no held source carries — the `1.7095` slope L544(c) records from
+quoted pages, as `escape_time_complexity_floor` notes) and
 **filed** (that page's Theorem A and Corollary A1). Subexponential subword
 complexity for words of the form `⌈θn + κ'log(n+2)⌉`-increments is very
 likely **published in strictly greater generality**: Konieczny and Müllner,

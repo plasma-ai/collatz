@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T02:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:34:57Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tape_infinitude_form
@@ -34,9 +34,10 @@ Under the two-completion pinch, [[research/spine_potential/g1_tower_kill_l527/do
 has been posing the bank/archimedean staircase as the R side against the
 Z_2 valuation word. Item 2 of L601's positionality inventory says that
 pinch is mis-posed: **the bank is not archimedean data — it is the sign
-of a word-determined integer.** The genuine R side of this door is
-**integrality itself**: the finiteness of the binary expansion of
-`ν(w)`. The sign-site is unchanged and explicit: the `+1` entering
+of a word-determined integer** (the bank direction: `m' ≤ m` iff
+`2^{d'+g} > 3^d`, whenever `m ≥ 2^g − 1`, the item's scope). The
+genuine R side of this door is **integrality itself**: the finiteness
+of the binary expansion of `ν(w)`. The sign-site is unchanged and explicit: the `+1` entering
 `C_{N+1} = 3^{ω_N} C_N + ω_N 2^N`, which compounds through an odd run
 into the Mersenne carry `2^g − 1`.
 

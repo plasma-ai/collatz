@@ -14,7 +14,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-07-30T15:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:50:15Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/valuation_axis_ceiling
@@ -115,7 +115,7 @@ family's reach.
   worth recording: a two-integer Stewart variant along THEOREM U (digit
   complexity of `3^D·m + (2^g − 1)` in base 2 against `m`'s in base 3)
   — nothing published found.
-- **Zsygmondy / Bilu–Hanrot–Voutier**: primes into the carries, not the
+- **Zsigmondy / Bilu–Hanrot–Voutier**: primes into the carries, not the
   banks; the ord-lattice memory channel amounts to bookkeeping; the CGN
   obstruction stands.
 - **Furstenberg ×2×3 rigidity, effective forms

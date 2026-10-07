@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:44:47Z
 ---
 
 # research/wall/wallk/backward_walk_duality_certificates_l564/leads/f1_off_stem_census_floor
@@ -101,14 +101,19 @@ conductor ladder: the pruning lemma re-read as conductor transport on the F1
 family.
 
 **Where it chains.** The G2' center gate.
-[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567 identifies the
-kernel's pointwise gap, the CARRY-DEEP residual, and the coset-minimum target
-as one object]],
-[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568 reduces every residual
-geometry to offset-windowed small-representative events for one coset family
-at S-unit conductors]], and the single missing lower-bound mechanism is
+[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567, refuted as
+stated and re-scoped, keeps the depth-mantissa identity and transfers windowed
+coset-minimum bounds to the inventoried stratum only under an unproved
+inventory/transport theorem — no one-object identity of the kernel's pointwise
+gap and the CARRY-DEEP residual — and records that L548's f = 1 identity stops
+at conductor 3^{2k_1}, not an L568 window]];
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568, likewise
+re-scoped, holds its coset dictionary unconditionally and transfers
+windowed-minimum lower bounds to the residual geometries only under an
+exhaustive bidirectional inventory theorem]]; and
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
-coset-minimum center gate]]. This lead feeds the composition lane L548's
+coset-minimum center gate]] names two missing pieces, the lower-bound
+mechanism for windowed coset minima and that inventory theorem. This lead feeds the composition lane L548's
 roadmap names (L343 → L533 → L534, L547, L548 → L557), with L561 and L562
 beside it:
 [[theory/g2_divergence/L557_any_defect_pointwise_identity/_index|L557 telescopes the

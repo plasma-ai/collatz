@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/routes
@@ -31,9 +31,9 @@ exact drift and asymmetric loss; strictly one-step
 (anti-telescope), with the scalar (beta-erased) forms dead by
 exact bricks and the consumer attachment owing five separate
 clauses. The drifted-family identification is exact; its
-missing quantitative input IS L568's (MISSING) windowed coset
-minimum at the predecessor conductor. Tier-0 lead material
-only.
+missing quantitative input IS the windowed coset-minimum bound
+L568 leaves missing, at the predecessor conductor. Tier-0 lead
+material only.
 
 ***
 

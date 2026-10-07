@@ -5,16 +5,16 @@ desc: |
   ESS equation of rank at most 2W+1 whose exponent word is
   recoverable from the normalized tuple, so the imported QUALITATIVE
   finiteness is replaceable by ESS Theorem 1.1's coefficient-uniform
-  COUNT -- an explicit closed form for the number of bounded-bank
+  COUNT -- an explicit closed-form bound on the number of bounded-bank
   anchor pairs on any divergent orbit. Counts, does not locate:
   heights, moving banks, and pd transfer stay open. Tier-0; candidate
-  proof awaiting adversarial audit.
+  proof that one independent pass failed to refute; minted as L612.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T04:52:24Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:58:00Z
 ---
 
 # research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/ess_uniform_count
@@ -33,9 +33,11 @@ two-mutation scratch-copy audit.
 
 The posed count is minted as
 [[theory/g1_tower/L612_low_low_hop_census/_index|L612]] (the five-step assembly
-refereed, both nondegeneracy pullback directions proved, window-density
+written out, both nondegeneracy pullback directions proved, window-density
 and return-gap displays included), on the import row
-[[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]].
+[[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]]; L612
+stands proved, tier 0, as repaired, stated as an explicit conditional on
+L580(b) and L611, with its post-repair re-verification open.
 
 **Status: open (probed).** Tier 0; **candidate proof that an
 independent fresh-context verification pass failed to refute,
@@ -46,9 +48,10 @@ live ledger row carries. A disjoint checker
 generated real parity-run chains, checked
 bridge/nondegeneracy/recovery, compiled the exponent lattice
 independently, and obtained ranks 3, 5, 7, 9 for W = 1, 2, 3, 4. The
-reproduction leg is preserved byte-exact at `evidence/` (the wrapper
-adds fixed bounds, output read-back, and exit-determining aggregate
-checks). Author-side assessment: the normalization (steps 1–2), the
+reproduction leg is preserved at `evidence/`, the verifier's
+implementation unchanged apart from the name of its pass sentinel (the
+wrapper adds fixed bounds, output read-back, and exit-determining
+aggregate checks). Author-side assessment: the normalization (steps 1–2), the
 nondegeneracy transfer (step 3, riding L580's parity/valuation
 exclusion), and the word recovery (step 4) were walked and hold at
 the stated rung; the counts-not-locates fence and the

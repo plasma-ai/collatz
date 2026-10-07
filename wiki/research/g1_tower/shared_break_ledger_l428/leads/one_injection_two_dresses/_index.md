@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T22:15:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:51:48Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/one_injection_two_dresses
@@ -87,9 +87,10 @@ two banks differ by less than one bit:
 So at any unbounded rate scale, odd-bank and even-bank quantitative laws
 are equivalent up to one additive bit. The dress derivations are complete
 and exact; (CI) is exactly where the `+1` enters (the `x` versus `x + 1`
-shift). Verified on 59,624 exact windows — both product identities and
-the factor bound — with the endpoint-swap mutation control firing on all
-59,624.
+shift). Recorded as verified on 59,624 exact windows — both product
+identities and the factor bound — with the endpoint-swap mutation control
+firing on all 59,624; that run is not retained in `evidence/`, whose probe
+checks the two identities and the bank floor but not (CI).
 
 **H2 specialization: tameness IS the even dress, verbatim.** For a prefix
 `I = [0, k)`, `W`-tameness is exactly `3^{O(k)} ≤ 2^{k+W}`, equivalently
@@ -107,7 +108,7 @@ premise instantiates the schema; H1 TENDING constrains clearance, not
 either bank, and replacing the missing implication clearance → `J` by the
 schema would merely rename the demand-rate-law door. **H1 supplies no
 bank floor** — the hoped-for common supplier is an unstated assumption,
-now exhibited as such. The prepaid-agreement fence sharpens the
+exhibited as such. The prepaid-agreement fence sharpens the
 prohibition: no word-uniform `O(1)` constant is available (the measured
 prepayment constant grows 40 → 58 between four- and eight-hop windows —
 the
@@ -133,8 +134,9 @@ recorded on that door's dead list (not a common supplier — walling brick
 **An obligation record, author-recorded; no claim has been created for
 it.** The common-injection obligation is real and stands as recorded
 above. The remaining scope question is the demand-rate-law door's bar,
-now entropy-side integrality
-([[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]),
-so the common-injection statement still needs to be restated against that
-bar. It has not been independently verified; a claim may be recorded or
-reused provisionally with these gaps explicit.
+which
+[[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
+records as the Ψ-form missing object with the lift-bit tail as its one
+irreducible target, so the common-injection statement still needs to be
+restated against that bar. It has not been independently verified; a
+claim may be recorded or reused provisionally with these gaps explicit.

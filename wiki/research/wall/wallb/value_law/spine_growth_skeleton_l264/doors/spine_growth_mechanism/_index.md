@@ -7,12 +7,12 @@ desc: |
   increments wobble in {1, 2, 3, 4} with no period at r <= 7;
   the recorded program: rung-side ray/death analysis, deeper
   increment tables by state-deduped DP, the residue-only fence,
-  and sign transport.
+  and sign transport's limits.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T00:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:08:15Z
 ---
 
 # research/wall/wallb/value_law/spine_growth_skeleton_l264/doors/spine_growth_mechanism
@@ -80,9 +80,15 @@ with the box only bounding where minima can sit.
   barring anything.
 - **Sign transport.** The anchored-census transport of
   [[theory/wall/wallk/L273_anchored_census_transport/_index|L273]]
-  halves the sign surface: mechanism work done on one sign
-  transports to the other through the census identification, so
-  the program runs one sign deep rather than two signs shallow.
+  carries realized INTO-1 letter-pattern classes and every
+  uncoupled read (order leg and value leg never joined on a rung
+  label) from one sign to the other. It does not carry this door's
+  object: L273's exhibit E2' records the spine tables B_u(r) as
+  coupled reads whose increment profiles differ across signs even
+  with rung labels abstracted, and the frontier law is the join
+  read where transport fails. Mechanism work transports only
+  through its uncoupled parts, so the spine budgets need work at
+  both signs.
 
 The deep-excursion legs of the same program -- the diagonal-break
 terrain at INTO-1 and the post-break ledgers (L314, L324) -- are
@@ -97,3 +103,7 @@ survive the parity-void cell B~_11(1). The width-law lesson of
 stands: both closed-form width extrapolations died at depth 8
 while every fenced value survived -- extrapolation is not a
 route, mechanism is.
+
+On 2026-10-07 the sign-transport item was corrected: it had said
+L273 transports spine mechanism work between the signs, though
+L273 excludes the spine tables as coupled reads.

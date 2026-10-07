@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T15:20:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:32:54Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/return_time_census_path
@@ -28,7 +28,9 @@ shared-prefix class recursion (the r2 plank's design datum).
 
 ***
 
-**Status: open.**
+**Status: open.** On 2026-10-07 link 7's corner-band envelope margin was
+corrected from about 2^72 to about 2^62.9 below the window floor; the
+conclusion it supports is unchanged.
 
 An end-to-end map on the G0 kill, per the map form of `docs/anatomy.md` —
 lead language throughout; the map asserts navigation, never standing. It is
@@ -86,7 +88,7 @@ stack is the pinning stack — and diverge at every gap.
    L588 (open row, candidate dossier) supplies the candidate frame;
    its first independent verification returned a statement-surface
    refutation — the unqualified descent-index sentence, exact witness
-   x = 1, outside the window — now REPAIRED in place with the
+   x = 1, outside the window — REPAIRED in place with the
    explicit x > X_w frame the proof itself derives, satisfied by
    every corner-window element (the window sits entirely above
    1.35 X_w). The keeper harness rides the row's `evidence/verify/`.
@@ -114,10 +116,11 @@ stack is the pinning stack — and diverge at every gap.
    inputs across five bands, zero mismatches; the corner band's
    exhaustive prefix audit — 209,715,200 points — found zero
    word/integer discrepancies, zero return equalities, zero safe-budget
-   boundary equalities, envelope maximum 3256367903/2428309, about 2^72
-   below the window floor, so every descent decision is constant across
-   the window). Block-uniform tiling over the 178,770,943,118,956
-   complete blocks then certifies the corner window's live odd
+   boundary equalities, envelope maximum 3256367903/2428309 (about
+   2^10.39), a factor about 2^62.9 below the window floor t_0, so every
+   descent decision is constant across the window). Block-uniform
+   tiling over the 178,770,943,118,956 complete blocks then certifies
+   the corner window's live odd
    cycle-minimum candidate set down from 2,999,134,612,042,387,894,158
    to 19,954,948,983,792,469,122 — a factor 150.295 — at one-time cost
    ~2.85e5 class operations (candidate computer-assisted standing for
@@ -163,8 +166,9 @@ stack is the pinning stack — and diverge at every gap.
    horizon ~ h = 70, set by the window width 2^72.345 independently of
    the growth rate. Every remainder cost on this ground is stated
    conditionally on survival, never as flat-mean-times-count (the
-   corner_window door's second amendment carries the rule). The route's previously recorded 2^62.3 T-steps sits
-   inside the bracket. Attribution: the rigorous ceiling uses prefix
+   corner_window door's second amendment carries the rule). The route's
+   previously recorded 2^62.3 T-steps sits inside the bracket.
+   Attribution: the rigorous ceiling uses prefix
    amortization of the plain descent census alone (the published
    recursion of V. Angeltveit, arXiv:2602.10466); the budget cut gains
    ~1.9–4.7 bits beyond it. Against the measured whole-window sweep

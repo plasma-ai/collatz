@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:36:21Z
 ---
 
 # research/g0_cycles/rc0_statement_l367/doors/h_2e74_purchase
@@ -34,9 +34,11 @@ the current floor — dies at V = 2^74 - 1 with ratio 4.33, and
 already at V = 2^72 - 1 with ratio 1.08.
 
 **What one floor raise discharges.** A verified floor at 2^74 - 1
-simultaneously (i) retires the k-side singleton {R*}, emptying the
-silent regime below q_23; (ii) meets the m = 92 clearing threshold
-of
+simultaneously (i) retires the k-side singleton {R*}, the sole
+certified-live silent-regime odd count at 2^71 (the shortlist's
+completeness behind that singleton is carried at recorded standing
+on L367's proof, not rebuilt in this tree); (ii) meets the m = 92
+clearing threshold of
 [[theory/g0_cycles/L230_w92_closing_price/_index|L230's corner-cell closing
 map]] (clause (C3) route (a) — the recorded certified threshold lies
 in (2^73 - 1, 2^74 - 1]); and (iii) clears the all-upper subclass
@@ -68,6 +70,10 @@ convergence verification of the class that produced the current
 2^71 floor), not new mathematics. It stays open until such a
 computation exists in published, semantics-pinned form; the claim's
 certificate fixes exactly what the floor raise discharges and at
-what margin. The
-[[../library/barina_2020_convergence_verification/_index|cycles shelf's Barina verification
-card grounds the semantics of the present computational floor]].
+what margin. The present 2^71 floor is the published coverage below
+2^71 recorded on the
+[[../library/barina_2025_improved_verification_limit/_index|Barina (2025)
+card]]; the
+[[../library/barina_2020_convergence_verification/_index|cycles shelf's Barina (2020)
+card]] records the class's descent (falls-below-start) semantics for the
+earlier report below 2^68 and supplies no 2^71 floor.

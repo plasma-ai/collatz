@@ -2,7 +2,7 @@
 name: research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b
 desc: |-
   Open lead: the prior_art_positioning door's citation task, read
-  against the openly served scan of Lagarias, Acta Arith. 56
+  against the held journal scan of Lagarias, Acta Arith. 56
   (1990). Cor. 2.1b (top of p. 38) plus the p. 37 dichotomy state
   exactly L172's back half for T = 3x+1 on Q[(2)] -- proved by
   2-adic injectivity of the parity map, not the valuation escape,
@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T19:58:46Z
+updated: 2026-10-07T20:40:11Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b
@@ -34,13 +34,12 @@ by its own recorded tasks being absorbed, never by this lead existing.
 **The observation.** The
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior_art_positioning
 door's first task asks to verify the reported "Lagarias 1990
-Cor. 2.1b + p. 37 dichotomy" citation against the paper, which it
-records as not yet in the corpus library]]. Read against the openly
-served scan (J. C. Lagarias, "The set of rational cycles for the 3x+1
-problem", Acta Arith. 56 (1990), no. 1, 33-53; scan served openly at
-matwbn.icm.edu.pl/ksiazki/aa/aa56/aa5614.pdf; doi
-10.4064/aa-56-1-33-53), the citation checks out at every declared
-point. Theorem 2.1 (p. 36) states: "Given any 0-1 vector v = (v_0,
+Cor. 2.1b + p. 37 dichotomy" citation against the paper]]. Read
+against the held journal scan
+([[../library/lagarias_1990_rational_cycles/_index|J. C. Lagarias,
+"The set of rational cycles for the 3x+1 problem", Acta Arith. 56
+(1990), no. 1, 33-53]]; doi 10.4064/aa-56-1-33-53), the citation
+checks out at every declared point. Theorem 2.1 (p. 36) states: "Given any 0-1 vector v = (v_0,
 ..., v_{n-1}) there is a unique x in Q[(2)] which is periodic of
 period n under iteration by the 3x+1 function T, and whose parity
 sequence starts with v", with the explicit formula
@@ -88,7 +87,7 @@ diagonal, independent of any citation check]].
 
 **Consistency and the sweep.** Two checks agree.
 [[../library/bell_lagarias_2014_genfun_natural_boundaries/bell_lagarias_2014_genfun_natural_boundaries.pdf|Bell-Lagarias
-2015 cite Lagarias 1990 (their ref. 14) and still state the
+2015 (held arXiv v1) cite Lagarias 1990 (their ref. 14) and still state the
 section-7 forward-orbit rationality problem as open]] -- consistent
 with the prior art stopping short of the front half. And the door's
 second task, the post-2015 novelty sweep for a section-7 resolution,
@@ -110,16 +109,17 @@ two recorded tasks and its fence (no outcome demotes the claim);
 pre-declared novelty line; the claim statement's uniform
 (a, k, sigma) scope; the Bell-Lagarias shelf copy for the consistency
 check. Lagarias 1990 itself is tier-0 literature context -- read
-directly from the openly served scan, cited in full above, held
-nowhere on the shelves, consumed by no proof.
+from the held journal scan on its library card (whose recorded
+claims cover Theorem 2.1, not Cor. 2.1b or the p. 37 dichotomy),
+consumed by no proof.
 
 **What would upgrade it.** Absorb the now-verified citation into
 [_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)'s attribution section as verified prior
-art (the door's first task); library-add the openly served matwbn
-scan to the shelves with a card noting Cor. 2.1b's exact page (38)
-and mechanism (2-adic injectivity, not valuation escape); record the
-refreshed negative section-7 sweep in the same motion -- the three
-edits that let the door close under its own law.
+art (the door's first task); extend the Lagarias 1990 library card
+to record Cor. 2.1b's exact page (38) and mechanism (2-adic
+injectivity, not valuation escape) beside the p. 37 dichotomy;
+record the refreshed negative section-7 sweep in the same motion --
+the three edits that let the door close under its own law.
 
 **Fence.** Navigation and possibility only: literature is tier-0
 context, never verification; nothing here moves standing, asserts a

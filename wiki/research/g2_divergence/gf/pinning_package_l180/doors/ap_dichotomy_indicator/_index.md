@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:45:00Z
-updated: 2026-09-15T01:15:13Z
+updated: 2026-10-07T20:41:54Z
 ---
 
 # research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator
@@ -26,11 +26,15 @@ transfer with an unresolved rational correction.
 
 ***
 
-**The dichotomy (proved; _proof.md Remark I).** For a divergent
-orbit with value set O, the indicator series chi_O has radius
-exactly 1, so Polya-Carlson applies on the nose: chi_O is rational
-(equivalently, O eventually contains a full arithmetic progression)
-or |z| = 1 is a natural boundary of chi_O.
+**The dichotomy (proved; Remark I of
+[[theory/g2_divergence/gf/L180_pinning_package/_index|L180]]'s
+_proof.md, L180 tier 0).** For a divergent orbit with value set O,
+the indicator series chi_O has radius exactly 1, so Polya-Carlson
+applies on the nose: chi_O is rational or |z| = 1 is a natural
+boundary of chi_O. Rational means the indicator of O is eventually
+periodic, which (O infinite) forces O to contain a full arithmetic
+progression from some point on; the converse fails, since a set
+containing an AP need not have a periodic indicator.
 
 **The open branch.** Excluding the AP branch -- showing a divergent
 orbit's value set cannot eventually contain a full AP -- is open.

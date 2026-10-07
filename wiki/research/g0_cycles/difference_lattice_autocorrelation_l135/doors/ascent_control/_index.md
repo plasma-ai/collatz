@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T16:30:00Z
-updated: 2026-10-07T20:03:40Z
+updated: 2026-10-07T21:06:23Z
 ---
 
 # research/g0_cycles/difference_lattice_autocorrelation_l135/doors/ascent_control
@@ -49,5 +49,7 @@ the linear floor K > 1.7095*m still needs floor growth (raising the
 verified lower bound on cycle elements) or an m-aware margin bound
 (a margin lower bound that grows with m) -- the same two escapes that
 [[theory/g0_cycles/L136_q7_ladder_anatomy/_index|L136's Q7-ladder no-go
-proves unavoidable]] for the whole published per-m transfer family.
+proves unavoidable]] for the whole published per-m transfer family at the
+published floor, where the second is named word-aware margin (a margin
+lower bound that sees the parity word, not K alone).
 This door is a necessary input, not a finish line.

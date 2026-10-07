@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T21:25:00Z
-updated: 2026-10-07T19:43:11Z
+updated: 2026-10-07T20:40:19Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/mechanical_pad_z_exposure
@@ -42,12 +42,13 @@ odd-point clock
 cap), which forces it to spend almost all of its clock at near-critical
 density and high altitude — the mechanical/Sturmian regime. That is
 exactly the regime [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]]
-THEOREM Z governs. Concretely: the slow padded fence witness recorded on
-the
+THEOREM Z governs. Concretely: the slow padded fence witness, a slower
+variant of obstruction (iv)'s staged witness on the
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/reset_chain_transience/_index|reset
-route]] (obstruction (iv)'s sharper variant) pads each stage with the
-first L_m = (m+1)^12 letters of the canonical slope-1/L3 mechanical
-word; over the pad the relative multiplier 3^{e(t)}/2^t <= 1, so the
+route]] whose stage data (L_m, d_m, the 27/16 ascent overshoot) are
+carried in this lead's evidence leg 3 rather than on that route, pads
+each stage with the first L_m = (m+1)^12 letters of the canonical
+slope-1/L3 mechanical word; over the pad the relative multiplier 3^{e(t)}/2^t <= 1, so the
 pad's window values never exceed
 (27/16) L_m^2 (3/2)^{d_m} (x_r + K)(1 + 2^{-10}) with K < 16m (the
 funding factor is accounted for, not dropped) — at stage m = 2 the prefactor is
@@ -57,10 +58,10 @@ funding factor is accounted for, not dropped) — at stage m = 2 the prefactor i
 keeps its odd steps inside a multiplicative band of width <= 3 = 2^{L3},
 and by [[theory/wall/strips/L320_pinch_width_classification/_index|L320]](c)
 (tier 0, cited) the width-L3 boundary stratum IS the mechanical
-(Sturmian) family of slope 1/L3, one word per phase — exactly Theorem
-Z's certified adversary, whose intercept variation Theorem Z absorbs by
-its phase quantifier. Exact re-derivation (evidence leg 1): in the band
-(1/3, 1] a `1` is admissible iff a <= 2/3 and a `0` iff a > 2/3, so the
+(Sturmian) family of slope 1/L3, one word per phase (a.e. unique) —
+exactly Theorem Z's certified adversary, whose intercept variation
+Theorem Z absorbs by its phase quantifier. Exact re-derivation
+(evidence leg 1): in the band (1/3, 1] a `1` is admissible iff a <= 2/3 and a `0` iff a > 2/3, so the
 band partitions at 2/3 and exactly one letter is legal at every step. No
 substitute pad dodges Theorem Z while staying L326-compatible; the only
 alternative is a band wider than L3, which gains entropy by L320(d) but
@@ -110,10 +111,12 @@ profile's periodic extension at a phase, cell fire test
    doubles the prefix ceiling.
 4. **The per-rung ceiling law — now a THEOREM with an exact side
    condition** (superseding this item's earlier two-data-point
-   conjecture; the plateau datum L* = p_k + p_{k+1} − 1 is proved at
-   every supercritical rung by
+   conjecture; the fixed-phase plateau L* = p_k + p_{k+1} − 1 is proved
+   at every supercritical rung by
    [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
-   Lemma P, tier 0, candidate proof). The advertised closed form
+   Lemma P, tier 0, candidate proof, while the all-phase endpoint of
+   item 2's min_φ curve is L583's at its seven machine-swept rungs
+   only). The advertised closed form
    floor(L*′ − log2 D_k) is **not an identity**: it fails exactly at
    the two D = 1 rungs (1,1) and (3,2) (exact ceiling 8 vs formula 9
    at (3,2); 3^q − 2^h = 1 has only those solutions — Levi ben Gerson
@@ -187,7 +190,9 @@ refinement closes the face — are recorded on
 [[research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_div/_index|h2_cap_div]].
 
 **Honest limits.** Per-rung, per-window-family computation plus cited
-rows read at their live ledger tiers (L261 tier 0); none of it touches (R-a) itself. The exclusion binds
+rows read at their live ledger tiers (L261 tier 0); none of the
+per-rung computation touches (R-a) itself, whose dissolution is L583
+Theorem C's (tier 0). The exclusion binds
 the slow witness family (pads = prefixes/shifts of the canonical word at
 intercept 0). Nothing here advances SC_HIRC itself; it maps the
 countermodel space.

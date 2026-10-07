@@ -11,7 +11,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T07:10:39Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:50:03Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/weld_deficit_certificate
@@ -285,9 +285,9 @@ walling brick.
 
 ## The universal placement demand
 
-The demand law of the previous section is confined to the all-anchors-pd block
-grammar, which does not characterize the pivot. The following replacement carries
-no grammar hypothesis at all.
+The demand law (4) of the special-subgrammar section is confined to the
+all-anchors-pd block grammar, which does not characterize the pivot. The
+following replacement carries no grammar hypothesis at all.
 
 > **THEOREM DL-U (the universal placement demand; candidate proof).** Let \(n\)
 > be a witness at threshold \(V\), \(\beta = \operatorname{bitlength}(n)\), and
@@ -324,8 +324,8 @@ that family carries extra constraints — but it applies to every witness, and i
 is the form in which "the demand grows linearly in \(V\)" is actually true of the
 pivot. Executed check: every step, and the conclusion, hold on all 5837
 (witness, threshold) pairs among the exhaustively scanned seeds and the least
-witnesses below. Step (iii)'s bound \(D(V)\) is attained, so that step cannot be
-improved; the conclusion is not sharp (least observed slack 1).
+witnesses below. The bound \(a_{p'} \ge D(V)\) is attained, so that step cannot
+be improved; the conclusion is not sharp (least observed slack 1).
 
 ## The measured seed cost of the demand
 
@@ -336,7 +336,7 @@ Least witnesses, each verified by direct exact orbit computation:
 | 1 | 795 | 10 |
 | 2–3 | 889 | 10 |
 | 4–6 | 1915 | 11 |
-| 7–8 | 33019 | 15 |
+| 7–8 | 33019 | 16 |
 | 9 | 213103 | 18 |
 | 10 | 655961 | 20 |
 | 11–12 | 7429887 | 23 |
@@ -351,7 +351,8 @@ its range. The seeds are least over the exhaustive envelope
 every seed in one pass — is exhaustive for *all* thresholds simultaneously, not
 one threshold at a time. The dry envelope for \(V = 22\) covers
 \([1, 6 \cdot 10^{10})\) by this route, and
-\([6 \cdot 10^{10}, 2 \cdot 10^{11})\) by the native sweep above.
+\([6 \cdot 10^{10}, 2 \cdot 10^{11})\) by the native sweep recorded under
+the executed frontier below.
 
 Least squares over the twenty-one thresholds gives
 
@@ -359,7 +360,7 @@ Least squares over the twenty-one thresholds gives
 \operatorname{bitlength} \approx 1.5935\,V + 5.0429 ,
 \]
 
-confirming the \(\approx 1.5\text{–}1.6\) bits of seed per unit \(V\) recorded on
+confirming the \(\approx 1.4\text{–}1.6\) bits of seed per unit \(V\) recorded on
 [[research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/_index|whole_history_weld_escape]] from data reaching only \(V = 12\), and extending it
 to \(V = 21\). (The naive endpoint slope, 1.30, understates it: a single witness
 serves a run of thresholds, so the staircase must be fitted, not differenced.)
@@ -441,7 +442,8 @@ give:
 | 19--21 | 41308974939 | `(36,10,26)`, `(48,10,22)` | `(112,76)` |
 
 The contiguous odd-seed envelopes, completed with zero skips and extended
-to all positive seeds by the even reduction below, are respectively
+to all positive seeds by the even reduction below, are respectively, for
+thresholds 13--15, 16--18 and 19--21,
 \([1,5\cdot10^9)\), \([1,2\cdot10^{10})\), and
 \([1,6\cdot10^{10})\). Monotonicity in the threshold and replay of every
 hit at the lower entry threshold make the displayed seed least throughout
@@ -462,7 +464,7 @@ seed.  The least \(V=22\) witness, if any, therefore exceeds
 \(2\cdot10^{11}\).  This is not a refutation.
 
 Constructed rooted witnesses extend the settled range through threshold
-\(25\) on
+\(27\) on
 [[research/spine_potential/g1_tower_kill_l527/leads/rooted_growth_certificate/_index|rooted_growth_certificate]];
 the table above remains the least-witness frontier over the exhaustive
 envelope.
@@ -486,11 +488,12 @@ not on the non-complete all-anchors-pd subgrammar.
 
 - [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1, read
   live) supplies the anchor vocabulary and the (A)/(B) anchor-record and
-  clearance forms consumed throughout — the page's only ledger-carded
-  premise.
+  clearance forms consumed throughout — the ledger-carded premise of the
+  certificate, demand and frontier sections.
 - [[theory/g1_tower/L600_post_tape_universality/_index|L600]] (tier 0) is
   load-bearing in the Mersenne-tail obstruction above, which imports its
-  realization, THEOREM 1 bound, and Corollary C; the cylinder identity is
+  realization and THEOREM 1 bound (Corollary C, consumed there too, is
+  post_tape_entry_theorem's, below); the cylinder identity is
   re-derived here by its one-line affine induction and does not stand on
   L600.
 - [[research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/_index|whole_history_weld_escape]]
@@ -501,8 +504,11 @@ not on the non-complete all-anchors-pd subgrammar.
   (tier 0, an author-recorded lead with no ledger claim row): THEOREM W's
   placement at \(2q+3\) is imported by the companion
   [[research/spine_potential/g1_tower_kill_l527/leads/rooted_growth_certificate/_index|rooted_growth_certificate]]'s
-  Mersenne-carrier computation; the next-pd identity used by THEOREM DL-U is
-  re-derived inline above, not imported.
+  Mersenne-carrier computation, and its COROLLARY C (the m-block
+  conditional chain) is the construction the Mersenne-tail obstruction
+  above prices; the next-pd identity used by THEOREM DL-U is read off
+  L577(B) (the suffix maximum past \(p\)'s exit is first attained at the
+  next pd anchor), not imported.
 
 ## Evidence and fences
 

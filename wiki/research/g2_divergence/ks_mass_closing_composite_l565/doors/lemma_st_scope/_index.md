@@ -1,10 +1,12 @@
 ---
 name: research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope
 desc: |
-  Open door (gap G3, re-scoped): Lemma ST -- the per-window dwell
-  charge on every beyond-threshold non-dipping window -- has no
-  reachable statement anywhere, but every displayed constant
-  decodes into Terras's admissible-word count, so g*(j) is
+  Open door (gap G3, L565's hypothesis (2)(i) scope, re-scoped):
+  Lemma ST -- the per-window dwell charge, said to be stated for
+  crossing windows and applied by the superseded composite to every
+  beyond-threshold non-dipping window -- has no reachable
+  statement anywhere, but every displayed constant decodes into
+  Terras's admissible-word count, so g*(j) is
   definable in-tree as the L341(iii) census capacity crossing: the
   resolution is a MINT act, not an import. Until the mint lands,
   ST is consumed only as a named hypothesis, and the ST-free
@@ -13,7 +15,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T11:54:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:18Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope
@@ -29,8 +31,8 @@ resolution is a MINT.**
 is complete and negative
 ([[research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_import_verdict/_index|lemma_st_import_verdict]]):
 no reachable ST statement exists in the repo, its git history, or
-the published record (Terras 1976 read whole at source; six
-distinctive-string searches empty, logged) — the fork below settles
+the published record (Terras 1976 read whole at source; every
+distinctive string of the corridor vocabulary searched empty) — the fork below settles
 as "no source statement exists on either side." But the verdict's
 positive half re-scopes the door rather than walling it: every
 displayed constant decodes exactly into Terras's admissible-word
@@ -88,11 +90,21 @@ The constants forensics on
 shows moreover that the charged class strictly contains ST's
 plausible stated class under either reconstruction of "crossing",
 so on long-gap and up-exit beyond-threshold windows NEITHER charge
-route is currently financed; only the sliver class between
-Theta_eps(j) and g*(j) rides L343(a) plus definitions today. The
+route is financed; only the sliver class between
+Theta_eps(j) and g*(j) rides L343(a) plus definitions. The
 fallback's financing is an open item on that route (the
 gap-weighted census cap, or the D3-weld expansion), not a settled
 comfort margin. Resolving this door means landing the statement
 import -- or pinning the composite's citable form to the three-way
 class split the financing route poses, so that no leg consumes an
-unstated lemma.
+unstated lemma. L565's re-scoped statement carries that split as its
+hypothesis (2)(i)--(iii), the ST class consumed as the named
+hypothesis (2)(i) and the high-chain class as a named weighted-count
+hypothesis; the mint above remains this door's residual.
+
+**Consumer.** This door discharges the scope of L565's hypothesis
+(2)(i) only. L565 records that it, with the G2 and G4 doors, financed
+only its ledger conclusion, which
+[[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|L651]]
+targets without them, and that the retirement is not of record until
+L651's conservative restatement survives a fresh audit.

@@ -8,25 +8,27 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:17:13Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/doors
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/_index|..]]
 
-[[research/g2_divergence/ks_mass_closing_composite_l565/doors/composed_write_up/_index|composed_write_up/]]: Open door (gap G1): the composite exists only as a composition --
-the window-to-run-to-mass bookkeeping (visit cap + dwell charge +
-the L330/L343 ledger) has never been written as ONE argument or
-verified as such. L536--L539 now stand separately at tier 0,
-but their re-earned-tier consumption and the whole-composition
-adversarial pass remain open. Closing it needs the same orbit-run-decomposition
-object the earlier record's kernel spine identified.
+[[research/g2_divergence/ks_mass_closing_composite_l565/doors/composed_write_up/_index|composed_write_up/]]: Open door (gap G1, L565's hypothesis (1)): the window-to-run-to-mass
+bookkeeping (visit cap + dwell charge + the L330/L343 ledger) has
+never been written as ONE argument or verified as such. L536--L539
+stand separately at tier 0, and L565's re-scoped statement consumes
+none of them. Closing it needs the same orbit-run-decomposition
+object the earlier record's kernel spine identified, the door's
+retained non-ledger consumer.
 
-[[research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope/_index|lemma_st_scope/]]: Open door (gap G3, re-scoped): Lemma ST -- the per-window dwell
-charge on every beyond-threshold non-dipping window -- has no
-reachable statement anywhere, but every displayed constant
-decodes into Terras's admissible-word count, so g*(j) is
+[[research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope/_index|lemma_st_scope/]]: Open door (gap G3, L565's hypothesis (2)(i) scope, re-scoped):
+Lemma ST -- the per-window dwell charge, said to be stated for
+crossing windows and applied by the superseded composite to every
+beyond-threshold non-dipping window -- has no reachable
+statement anywhere, but every displayed constant decodes into
+Terras's admissible-word count, so g*(j) is
 definable in-tree as the L341(iii) census capacity crossing: the
 resolution is a MINT act, not an import. Until the mint lands,
 ST is consumed only as a named hypothesis, and the ST-free
@@ -39,12 +41,12 @@ and one convention and carry them consistently through every
 leg. Bookkeeping, not mathematics -- but unpinned bookkeeping is
 where compositions rot.
 
-[[research/g2_divergence/ks_mass_closing_composite_l565/doors/up_window_tail/_index|up_window_tail/]]: Open door (gap G2): beyond j = 100000 the beyond-threshold
-UP-exit windows ride only analytic ~2^{0.9502 j} derivations --
-the one segment of the financing not on an exact-integer
-certificate. Extending the exact far-band certificate past
-100000, or proving the analytic law as a theorem, is the
-sharpest single advance left on the DIV face.
+[[research/g2_divergence/ks_mass_closing_composite_l565/doors/up_window_tail/_index|up_window_tail/]]: Open door (gap G2, L565's hypothesis (3)): beyond j = 100000 the
+beyond-threshold UP-exit windows ride only L538's analytic
+~2^{0.9502 j} law at author-recorded standing. Any finite
+extension of the exact range leaves the same gap; discharging it
+needs an all-levels bound -- the analytic law proved as a theorem
+at any exponent c < 1, or one certificate covering every level.
 
 ***
 

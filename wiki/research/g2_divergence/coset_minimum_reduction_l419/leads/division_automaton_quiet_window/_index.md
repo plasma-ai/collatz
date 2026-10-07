@@ -3,8 +3,8 @@ name: research/g2_divergence/coset_minimum_reduction_l419/leads/division_automat
 desc: |
   Open lead: the borrow machine B_D -- odd b emits 1 and
   maps to (b+D)/2, even b emits 0 and maps to b/2 -- IS the claim's
-  digit recurrence, IS the q = 1, s = +D member of the sign
-  separator's own map family, and the windowed coset-minimum bound
+  digit recurrence, IS the sign separator's map formula extended
+  to q = 1, s = +D, and the windowed coset-minimum bound
   is equivalent to a quiet-window visitation statement for it; mod
   D the carry vanishes, so the object is a section statement, not a
   quotient statement. Tier-0 lead material; identifications
@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-26T09:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:57:29Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads/division_automaton_quiet_window
@@ -32,24 +32,30 @@ directions over a nonvacuous family of windows and floors.
 
 ***
 
-**Status: open.** The zero-run equivalence bridge in
-both registers -- a machine reformulation of the missing
-windowed bound.
+**Status: open.** The zero-run equivalence bridge in both registers -- a
+machine reformulation of the missing windowed bound. L419 is refuted as
+written; its qualified successor
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]] (tier 0,
+re-scoped) carries the zero-run law as its unconditional ZERO-RUN DICTIONARY
+clause, and "this claim" and its EXACTNESS clause below name L419's text as
+the artifact this lead was written against.
 
 **The borrow machine.** For odd D >= 3 define B_D on register values b in
 (0, D) with gcd(b, D) = 1: b odd -- emit 1, b <- (b + D)/2 (the CARRY
 transition); b even -- emit 0, b <- b/2. Then (author-recorded, elementary
 bookkeeping, each leg a finite check at any conductor): (i) B_D is exactly
-this claim's digit recurrence -- states are the coset b<2> mod D, the
-output stream is the 2-adic expansion of -b_0/D, and zero-runs are quiet
-stretches (no carry) of length v_2(b_t) per the EXACTNESS clause; (ii) B_D
-is exactly the member T_(1,+D) of the map family of
-[[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 0 per the
-live ledger row) at q = 1, s = +D, restricted to its invariant finite
-section (0, D) -- the "1x+D machine"; (iii) the windowed coset-minimum
-lower bound (this claim's MISSING object) is EQUIVALENT to a quiet-window
-visitation statement: the machine, started at the anchor register value,
-does not visit registers below the window's floor during the window.
+this claim's digit recurrence -- states are the coset b<2> mod D, the output
+stream is the 2-adic expansion of -b_0/D, and zero-runs are quiet stretches
+(no carry) of length v_2(b_t) per the EXACTNESS clause; (ii) B_D is exactly
+the map T_(1,+D) given by the odd step (qx + s)/2 of
+[[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 0 per
+the live ledger row) at q = 1, s = +D, restricted to its invariant finite
+section (0, D) -- the "1x+D machine" (L321 states its family only for odd
+q >= 3 and s = +-1, so this member is an extension of the formula, not a
+case of L321); (iii) the windowed coset-minimum lower bound (this claim's MISSING
+object) is EQUIVALENT to a quiet-window visitation statement: the machine,
+started at the anchor register value, does not visit registers below the
+window's floor during the window.
 
 Implication direction: equivalent. Bridge obligation: **discharged, and
 it costs nothing.** The identifications (i)-(iii) are verified by the entry's

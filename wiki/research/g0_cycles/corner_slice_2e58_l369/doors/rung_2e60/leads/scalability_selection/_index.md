@@ -9,7 +9,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-09-13T04:54:26Z
-updated: 2026-09-13T04:54:26Z
+updated: 2026-10-07T20:55:07Z
 ---
 
 # research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/scalability_selection
@@ -32,7 +32,9 @@ scale. A checked congruence obstruction requires at least **153 fixed-word
 objects**, compared with the delivered 161. The corresponding necessary
 bound for terminal tails is **96**, leaving a concrete representational
 question. These are bounds for two specified certificate grammars, not
-limits on every congruence argument or algorithm.
+limits on every congruence argument or algorithm. Both are attained at
+h = 50: the symbolic-prefix lead's clipped fixed-word optimum has 153
+objects, and L722's terminal-tail family has 96 (see the last section).
 
 The baseline discriminator is precise: **can the same 332 candidates be
 partitioned into at most 152 nonempty terminal-tail DIP/BUDGET objects, with exact
@@ -51,10 +53,11 @@ independent verification tier.
 ## What the retained evidence permits
 
 The baseline
-[[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/_index|symbolic-prefix lead proposes an h = 55 extension after its two complete retained partitions]].
-Their object counts are useful calibration. The h = 50 obstruction now
-shows that improving the producer inside the fixed-word grammar can save
-at most eight of its 161 objects on that slice. A larger fixed-word rung
+[[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/_index|symbolic-prefix lead retains complete fixed-word partitions at h = 50, 54 and 55]].
+Their object counts are useful calibration. The h = 50 obstruction shows
+that improving the producer inside the fixed-word grammar can save at
+most eight of its 161 objects on that slice; the lead's clipped
+fixed-word optimum attains 153. A larger fixed-word rung
 can still answer a separately specified construction or checking question;
 its priority as a test of a better representation is weaker.
 
@@ -164,8 +167,8 @@ The next scale-relevant question is a bound on this refinement cost and
 the occupied unresolved supports across bands 22 and 23. A uniform bound,
 or complete exact accounting for a specified finite family, would justify
 reconsidering scale. A few selected subtree counts without such a bridge
-would not. This is a mathematical obligation for a further commission;
-no subtree production is run here. The retained two-start example already
+would not. That bound is an open mathematical obligation; no subtree
+production is retained here. The retained two-start example already
 prevents one tempting merge. The seven-start example shows that the formal
 all-ones continuation need not be realized in a clipped interval, so a
 claim of canonical optimality needs an extra argument. A small Haar mass
@@ -187,8 +190,8 @@ The separate [[theory/g0_cycles/L722_clipped_terminal_tail_partitions/_index|L72
 with a complete 332-member partition and a matching incompatible basis. Its
 4516 valuation parameters include 4420 exact-prefix letters and 96 terminal
 thresholds. This settles the 152-object comparison in that grammar using
-that product's own retained evidence. The public 20-check/341-start assessment
+that product's own retained evidence. The 19-check, 341-start evidence
 here remains an assessment of necessary graph bounds and endpoint limitations.
-Only the five-file public assessment and the separately checked retained
+Only this lead's derivation and evidence and the separately checked retained
 h50 tail family support this comparison. No other construction is used
 or validated by it.

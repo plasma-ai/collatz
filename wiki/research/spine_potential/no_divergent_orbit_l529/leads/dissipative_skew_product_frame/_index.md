@@ -15,7 +15,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:45:03Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/dissipative_skew_product_frame
@@ -113,12 +113,13 @@ which this frame contributes no leverage; the marked representative
 satisfies the full-limit reading by construction, at zero measured
 content.
 
-**The fences, verified and consolidated.** Atkinson (mean-zero integrable
-cocycles over ergodic probability-preserving automorphisms are a.e.
-recurrent) is verified at source grade and applies to the critical-tilt
+**The fences, cited and consolidated.** Atkinson's theorem (mean-zero
+integrable cocycles over ergodic probability-preserving automorphisms are
+a.e. recurrent), cited from the literature with no copy held in the
+library, applies to the critical-tilt
 cocycle only after passing to the two-sided natural extension of the
 Bernoulli base — at the critical tilt the cocycle mean is exactly zero.
-Aaronson's normalization dichotomy is verified at source grade and does
+Aaronson's normalization dichotomy, likewise cited with no copy held, does
 NOT apply to this frame: its conservativity hypothesis fails (the frame
 is totally dissipative). Consolidated: the frame is measure-preserving
 and totally dissipative, so it carries no Radon–Nikodym cocycle, no ratio

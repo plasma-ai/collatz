@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T21:30:00Z
-updated: 2026-10-07T13:53:54Z
+updated: 2026-10-07T20:57:13Z
 ---
 
 # research/g0_cycles/achievable_set_parametrization_l120/doors/mitm_many_move_hunt
@@ -84,9 +84,10 @@ instance only on two items per site (u_i + 1 = v_i + w_i over two
 copies of each coefficient, repeated integers being allowed), so
 n = 2|T| and the preprint's rate reads 2^{0.98 |T|}, above the
 3^{|T|/2}, about 2^{0.79 |T|}, of the ternary meet-in-the-middle
-used here; the preprint names subset balancing over a fixed
-finite coefficient set, {-1, 0, +1} among them, only as related
-work with no claim of its own. And the bound is asymptotic, for
+used here; the preprint names Subset Balancing over a fixed
+finite coefficient set C (of which {-1, 0, +1} is one case; the
+print names no particular set) only as related work, with no
+claim of its own. And the bound is asymptotic, for
 n >= N_c with constants C_c and N_c the theorem does not give,
 under the hypothesis b <= n^c, while D here runs to ~302,000
 bits at |T| <= 30. MITM's 3^{|T|/2} remains the honest cost of

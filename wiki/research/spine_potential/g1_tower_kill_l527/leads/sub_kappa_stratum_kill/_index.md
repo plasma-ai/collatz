@@ -7,14 +7,14 @@ desc: |
   obligation discharged on the sub-kappa stratum, H1 removed
   (carriers: L260(T1) tier 0, L29(i) tier 1). Grammar-side per
   tail_fed_floor_instrument's steer. The rotation join extends the
-  kill to two-boundary rotation words at every drift s in (0, 1/2),
+  kill to two-boundary rotation words at every drift G in (0, 1/2),
   conditional on the escape-floor's audit debt. Tier 0.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T19:29:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:07:06Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/sub_kappa_stratum_kill
@@ -39,7 +39,11 @@ Exit 0 = green.
 which is not modified here): where L601 states `L527 ⟺ TIF*` whole, this
 page discharges TIF*'s obligation on one stratum. Conventions as on L601:
 `ν(w)` the 2-adic seed, `DIV*(w) :≡ P_N(1+S_N) → ∞`,
-`α = log₂3 − 1`, `κ = 1/α`.
+`α = log₂3 − 1`, `κ = 1/α`. On 2026-10-07 the rotation join's drift was
+renamed `G` (it had shared the letter `s` with the complexity slope), the
+Dubickas attribution below was marked unchecked, the 19/10 fence's rung
+was restated as candidate proof, and the quotation of
+tail_fed_floor_instrument was matched to its text.
 
 ## The stratum kill
 
@@ -92,7 +96,8 @@ Reading the same mechanism upward organizes TIF* by one axis — the
 complexity slope `s = liminf p_w(N)/N`:
 
 - `s < κ`: dead by the lemma above (no grammar hypothesis at all).
-- Two-boundary rotation words at drift `s ∈ (0, 1/2)`: dead by the
+- Two-boundary rotation words (complexity slope 2, so on this axis
+  they sit inside `[κ, ∞)`) at drift `G ∈ (0, 1/2)`: dead by the
   rotation join below, conditional on the floor page's audit debt.
 - `s ∈ [κ, ∞)` general: open. Genuine memberwise exponential lower
   bounds on complexity and height imply only that the transfer cannot
@@ -113,13 +118,13 @@ complexity slope `s = liminf p_w(N)/N`:
 > coefficient 2, intercept 0) yields `p_w(n) = 2n` beyond a finite
 > connectedness index, with no Diophantine hypothesis on `α`. Unique
 > ergodicity gives odd density `c`, and the floor page's exact
-> correction `Q_j ≤ √(2j+1)` gives growth rate `G = c·log₂3 − 1 = s`
-> exactly; Theorem B's floor `liminf p_w(n)/n ≥ 1/G` then demands
-> `2 ≥ 1/s`, impossible for `0 < s < 1/2`. No divergent positive orbit
-> realizes such a word at any drift `s ∈ (0, 1/2)`.
+> correction `Q_j ≤ √(2j+1)` gives growth rate (drift)
+> `G = c·log₂3 − 1` exactly; Theorem B's floor `liminf p_w(n)/n ≥ 1/G`
+> then demands `2 ≥ 1/G`, impossible for `0 < G < 1/2`. No divergent
+> positive orbit realizes such a word at any drift `G ∈ (0, 1/2)`.
 
-Since the supercritical boundary sits at `s₃* = 0.27325…`, this covers
-the whole rotation stratum `[s₃*, 1/2)`; the ENDPOINT `s = 1/2` is not
+Since the supercritical boundary sits at `G₃* = 0.27325…`, this covers
+the whole rotation stratum `[G₃*, 1/2)`; the ENDPOINT `G = 1/2` is not
 covered (the strict-open exclusion is all the composition yields), and
 non-rotation words are untouched. The class identification is exact:
 "Rote" and "quasi-Sturmian" are neighboring literature labels, not
@@ -129,9 +134,10 @@ Exact quadratic-irrational instances at interval lengths
 `n = 256, 512, 1000, 2000`, with the `2n`-discontinuity upper bound
 certifying equality there; dropping `c ∉ Z + αZ` collapses to the
 Sturmian `n+1` class, and tightening `2n` to `2n−1` fails — both
-mutations fired.
+mutations fired. These instance runs are not retained in this page's
+`evidence/`, which covers the stratum kill's infrastructure only.
 
-## Published-floor attribution, and the proved 19/10 fence beside this page
+## Published-floor attribution, and the 19/10 fence beside this page
 
 - **The exponential-height branch of the stratum kill re-derives a
   published theorem at exact strength**: Dubickas 2009 ("Powers of a
@@ -146,28 +152,38 @@ mutations fired.
   W★/greedy/bracket instance; the transfer's cap law does), and the
   growth grading of the ladder. Independent attribution cross-check:
   arXiv:2510.11723 p. 15 states the published floor in the same
-  normalization. Consumers citing this page for the bare floor
-  `liminf p_w(N)/N ≥ κ` on realized divergent words should cite
-  Dubickas 2009 as the source of record; this page's own content is
-  the transfer and the stratum organization.
-- **The vacuity question has since been answered on one shape class,
-  by theorem**:
+  normalization. **This attribution is unchecked**: no library card
+  holds Dubickas 2009 or arXiv:2510.11723, so its title, venue,
+  theorem number and step-for-step match are author-recorded only, and
+  [[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]](c)
+  records the `1.7095` slope from quoted pages without naming an
+  author. Consumers citing this page for the bare floor
+  `liminf p_w(N)/N ≥ κ` on realized divergent words should cite the
+  in-tree candidate derivation (Corollary A1 on
+  escape_time_complexity_floor) and give the published source only once
+  a held copy confirms it; this page's own content is the transfer and
+  the stratum organization.
+- **The vacuity question is answered on one shape class, at
+  candidate-proof rung**:
   [[research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/_index|positional_height_complexity_fence]]
-  (tier 0, read live) proves the slope floor is exactly `19/10` on the
-  single-zero eventually-strictly-increasing shape class 𝒮 (extremal
-  `W_{5/3}` attains it), and as a consequence the sub-`κ` stratum of
-  DIV*∧H1 is EMPTY on 𝒮 (margin ≈ 0.19: `19/10 − κ`). On 𝒮 this
+  (tier 0, read live) proves at candidate-proof rung that the slope
+  floor is exactly `19/10` on the single-zero
+  eventually-strictly-increasing shape class 𝒮 (extremal `W_{5/3}`
+  attains it), and as a consequence the sub-`κ` stratum of DIV*∧H1 is
+  EMPTY on 𝒮 (margin ≈ 0.19: `19/10 − κ`). On 𝒮 this
   page's kill is vacuous — retired by that fence, not by refutation;
   its live ground is exactly the complement of 𝒮 (unbounded-gap and
   irregular shapes), where the fence card itself states no general
-  `κ_H1` claim. Exact-slice search evidence on that complement
+  `κ_H1` claim (it extends the floor to bounded gaps only as a
+  candidate-rung remark). Exact-slice search evidence on that complement
   (one-parameter extremal family `g_i = ⌊μ d_i⌋`,
   `d_{i+1} = ⌊(5d_i + 2g_i)/3⌋`, 25 grid points `μ ∈ [0.02, 0.58]`,
   checkpoints through `K = 1024`, exact integer arithmetic with
   tighten-direction mutation control): every row stayed above `19/10`
   (best sampled ratio `145/64` at `K = 64`, growing to 3.70 at
-  `K = 1024`) — bounded negative evidence only for that slice;
-  irregular gap financing remains unsearched.
+  `K = 1024`) — bounded negative evidence only for that slice, and not
+  retained in this page's `evidence/`; irregular gap financing remains
+  unsearched.
 
 ## Fences, loud
 
@@ -180,15 +196,16 @@ mutations fired.
   sub-`κ` complexity exists. The implication is useful even if the
   class is empty (it removes a stratum an instrument would otherwise
   have to price), but emptiness is a different statement. On the shape
-  class 𝒮, emptiness within DIV*∧H1 is now proved by the 19/10 fence
-  (section above); off 𝒮 the question stays open.
+  class 𝒮, emptiness within DIV*∧H1 follows from the 19/10 fence's
+  candidate proof (section above); off 𝒮 the question stays open.
 - **Grammar-side, per the standing obstruction**:
   [[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument]]
   closes the natural-partial-sum and levelwise-cylinder comparisons at
   their scopes — the general approximation-quality route remains open
-  (the sparse Liouville witness on that lead) — and steers:
-  "any surviving comparison must constrain the word grammar — the
-  run/anchor structure — rather than the magnitudes." This page's
+  (the sparse Liouville witness on that lead) — and records as prose
+  judgment, not a theorem, that "any surviving comparison must
+  constrain the **word grammar** — the run/anchor structure — rather
+  than the magnitudes alone". This page's
   mechanism is exactly grammar-side (factor counting against the escape
   clock); it consumes no Bernstein series, no FLOOR, and no magnitude
   comparison of the two limits.
@@ -213,7 +230,7 @@ false kill.
 (i) The one fresh-context audit covering the terminating-tape
 quantifier step and the Theorem A/A1 chain — the same audit already
 posed on escape_time_complexity_floor, consumed here at the same seams.
-(ii) The endpoint `s = 1/2` and the three-boundary/higher-rank interval
+(ii) The endpoint `G = 1/2` and the three-boundary/higher-rank interval
 codings (eventual slope 3 and above): each extension is one published
 complexity theorem away, by the same join. (iii) Any inhabitation
 witness or emptiness proof for the sub-`κ` DIV* class.

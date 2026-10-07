@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T12:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:29:18Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law
@@ -375,7 +375,7 @@ remaining center gate is **pointwise nonavoidance for that adaptive path**,
 not another coordinate change and not a categorical entropy argument.
 
 **Status of the missing object (cross-reference, tier 0).** The band-to-digit
-transfer named above has since been constructed on L528's ladder
+transfer named above is constructed on L528's ladder
 ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]],
 tier 0), and its interface identity closes the gate rather than opening it:
 with `B = sup_N S_N < ∞` the anchored floor `Q_N a_N / P_N → ∞` is EQUIVALENT
