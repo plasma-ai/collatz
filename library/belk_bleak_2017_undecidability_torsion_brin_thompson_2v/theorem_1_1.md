@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-07T12:47:05Z
+updated: 2026-10-07T12:58:31Z
 ---
 
 # Theorem 1.1: the torsion problem in nV is unsolvable for n ≥ 2
@@ -71,11 +71,12 @@ held preprint: a DTM all of whose configurations are periodic has a uniform
 period, "a periodic DTM is uniformly periodic"; the source here defines and
 uses only uniform periodicity). The corpus's own proof note (author-recorded)
 restricts the open cover of their short proof to zero net head
-displacement, a step that proof leaves implicit: a periodic configuration
-cannot drift, since a symbol changed at a cell that a drifting head never
-revisits gives a configuration whose iterates never return; the set of
-configurations with F^p x = x and zero net head displacement over those p
-steps depends on finitely many cells, so it is clopen; when every
+displacement, a step that proof leaves implicit: under Lemma 1's hypothesis
+that every configuration is periodic, a periodic configuration cannot drift,
+since a symbol changed at a cell that a drifting head never revisits gives a
+configuration whose iterates never return; the set of configurations with
+F^p x = x and zero net head displacement over those p steps depends on
+finitely many cells, so it is clopen; when every
 configuration is periodic these sets cover the compact space, a finite
 subcover gives finitely many periods, and their least common multiple is a
 uniform period. That is why torsion is the right target here and not there.

@@ -44,7 +44,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T12:35:28Z
+updated: 2026-10-07T12:58:31Z
 ---
 
 # theory/g1_tower/L328_rhin87_effective_measure
@@ -125,8 +125,9 @@ exactly the seam the fresh-context pass attacked. Three independent
 published restatements corroborate -- Wu's 2000 Metz doctoral thesis,
 directed by Rhin himself, p. 82 Proposition III-1.1 (the page image
 is held at `evidence/assets/wu2000_p82_prop_III_1_1.png` as a
-committed input), Waldschmidt's IMJ-PRG lecture notes ch. 12, and
-Simons-de Weger's published Lemma 12 proof -- plus two digit-level
+committed input), Waldschmidt's lecture notes (IMSc Report 116, ch. 12),
+and Simons-de Weger's Lemma 12 proof as the authors' later revision prints
+it -- plus two digit-level
 cross-checks (Wu 2003; [[../library/zudilin_2004_arxiv_rhin/_index|Zudilin 2004]]:
 Rhin's six polynomial exponents identical across sources; Zudilin's
 Theorem 3 bounds an irrationality exponent and is not the effective
