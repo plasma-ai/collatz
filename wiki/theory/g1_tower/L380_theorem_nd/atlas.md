@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:10:00Z
-updated: 2026-07-23T22:10:00Z
+updated: 2026-10-07T20:13:54Z
 ---
 
 # theory/g1_tower/L380_theorem_nd/atlas
@@ -47,9 +47,10 @@ certificates re-run and their measure inputs cited to
 3. **THEOREM DL+, the unconfined linear-in-value price** (RECORDED;
    fence certificates re-run). Every plus deep-top TIGHT mantissa
    return with D <= 10^100 satisfies 1/(57 D) < Delta < 4 K/(x+1)
-   with K = 14431, hence D > 10^4 (x+1)/3290268 (~ (x+1)/329;
-   228 * 14431 = 3290268). Its measure floor is the fenced PW
-   measure of [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]]
+   with K = 14431/10^4 = 1.4431, hence D > (x+1)/(228 K)
+   = 10^4 (x+1)/3290268 (~ (x+1)/329; 228 * 14431 = 3290268).
+   Its measure floor is the fenced PW measure of
+   [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]]
    (kappa = 57 below the fence). **Both qualifiers are essential
    and carried everywhere: tight-only, and through the D <= 10^100
    fence.** Corollary fence-death of large sectors: every sector
@@ -119,8 +120,8 @@ E_0 = 0, E_1 = 3, N_2 = 1, A_2 = 8 — exactly LEMMA ND-A's floor
 ceil((5*5 - 2)/3) = 8 — with rate margin 861*8 - 285*15 = 2613.
 The evidence walks this witness step by step and re-verifies its
 full ledger. A violation at this (Dd, A_2) would have needed
-E_1 >= 13 with an eps bill of ~36 bits against a supply < 70/3 —
-the kill visible in vivo.
+E_1 >= 13 with an eps bill above 42 bits (inequality (I) of
+_proof.md sec 6) against a supply < 70/3 — the kill visible in vivo.
 
 ## 5. Erratum and record-of-record history (standing facts)
 

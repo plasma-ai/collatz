@@ -61,7 +61,7 @@ status: proved
 tier: 0
 depends_on: [L185, L186]
 created: 2026-07-23T21:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:15:17Z
 ---
 
 # theory/wall/wallk/L223_ola1_face_identification
@@ -103,10 +103,10 @@ discovered content. The mod-3^r face of the same identity at t = 0
 is the class congruence
 [[theory/wall/wallk/L186_realized_class_congruence/_index|L186]], and the
 attainment frame it reads against is
-[[theory/wall/wallk/L185_blind_bar_attainment/_index|L185]]. The window lemma
-re-proved inline here is, in another formalism, the tower-exactness
-identification recorded at L176 (cited corroboratively; nothing on
-this page depends on it), and the residue-face coordinates it feeds
+[[theory/wall/wallk/L185_blind_bar_attainment/_index|L185]]. The suffix margin
+identity is, in the backward-tree formalism, the tower identity (i)
+of L176 at root 1 (cited corroboratively; nothing on this page
+depends on it), and the residue-face coordinates it feeds
 are the solenoid coordinates of
 [[theory/wall/foundations/L211_solenoid_grade_blindness/_index|L211]].
 
@@ -169,7 +169,7 @@ header. The grade is the author's (tier 0).
 
 **Next:** 1. Exercise the tie branch: construct realized tie steps
 backward from 1 through the constraint
-rho_t == 3^m - c 2^(S_t) mod 2^(S_t + 1) (witnesses will be large),
+c rho_t == 3^m - 2^(S_t) mod 2^(S_t + 1) (witnesses will be large),
 or prove a scarcity theorem for ties on realized chains. 2. Build
 the mechanical-looking analogs the door names: the segment form of
 the margin identity for FROM-1/any-root, and the q-analog of the

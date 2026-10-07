@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-10-07T20:21:11Z
+updated: 2026-10-07T20:29:29Z
 ---
 
 # theory/g0_cycles
@@ -97,8 +97,8 @@ Farkas certificates, 32/32 template cells. Proved; map: honest T.
 level-kappa run-types formalized exactly; idempotency iff
 2^{kappa-2} | o and 2^kappa | e; for kappa >= 4 the all-ones
 anchor is a fixed nonneg-drift idempotent type realized in
-orbit(2^b - 1) at >= b - 2^{kappa-2} + 1 starts (sharp; equality
-at kappa in {6, 8}), so the orbit-uniform strengthening of
+orbit(2^b - 1) at >= b - 2^{kappa-2} + 1 starts (equality
+measured at kappa in {6, 8}), so the orbit-uniform strengthening of
 restated Face-B is FALSE; the single-orbit form is not refuted
 (random orbits null-consistent; twin mirror exact). Proved;
 map: honest T.
@@ -644,20 +644,25 @@ settles which words are admissible), and the product identity
 2^A/3^K = prod (1 + 1/(3 x_j)) over the odd elements pins the
 cycle's exponent ratio into a window shrinking in its minimum
 ([[theory/g0_cycles/L3_cycle_product_identity/_index|L3]]). Composed with
-the computationally verified floor, the algebra already forces any
-nontrivial cycle to be astronomically long
+the computationally verified floor and Hercher's Corollary-29
+computation, the algebra already forces any nontrivial cycle to be
+astronomically long
 ([[theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4]], the
 conditional length floor), while the real-relaxation barrier
 ([[theory/g0_cycles/L5_real_relaxation_barrier/_index|L5]]) proves that no
-argument blind to integrality can close the question: the real
-relaxation of the cycle system is inhabited at every floor. The
+argument built only from the product identity over the reals, a floor,
+and true Archimedean size bounds can exclude cycles uniformly in k: the
+real relaxation of the identity is inhabited at every floor, so a
+uniform exclusion must consume integrality, orbit-realizability, or the
+positional structure of rho. The
 package page ([[theory/g0_cycles/L6_cycle_algebra_package/_index|L6]])
 assembles parity-vector composition, the cycle equation, and the
 counting interfaces the later strata consume.
 
 **Rungs and counting structure.** The margin Lambda is small only
-near the continued-fraction convergents q_j of delta = log2(3) —
-the rungs. Records of the approximation are exactly the rungs, with
+near the continued-fraction convergents q_j of delta = log2(3) and
+their semiconvergents — the rungs. Records of the approximation are
+exactly the above-side rungs, with
 exact threshold propagation between them
 ([[theory/g0_cycles/L46_records_are_rungs/_index|L46]]). The v2'
 staircase family carries an exact unipotent transfer-matrix
@@ -683,9 +688,8 @@ complete p-adic rigidity
 side, per-prime valuations balance exactly over a cycle
 ([[theory/g0_cycles/L77_cycle_valuation_balance/_index|L77]]), the
 coprime-hit lattice packages the interface
-([[theory/g0_cycles/L78_coprime_hit_lattice/_index|L78]], the canonical
-statement of the pair once filed twice — its standing prose records
-the superseded duplicate ids), window hits of a fixed prime
+([[theory/g0_cycles/L78_coprime_hit_lattice/_index|L78]]), window hits of a
+fixed prime
 collinearize onto one primitive ray under a certified threshold
 ([[theory/g0_cycles/L79_per_prime_window_collinearity/_index|L79]]), and
 the ray-primitive part of D(g) = X^g - Y^g is effectively large
@@ -759,17 +763,18 @@ every 92-cycle's minimum into the 2.2-bit window
 second window closed by branch analysis
 ([[theory/g0_cycles/L229_w92_window/_index|L229]]). The machinery closes
 m = 92 outright the moment the verified floor reaches
-X* = 17233559145553948757361 = 2^73.8676, 7.30x the current floor —
+X* = 17233559145553948757361 = 2^73.8676, 7.30x the floor 2^71 —
 a 23-digit integer on which three independent implementations agree
 to the last digit, with a closed-form explanation: it is the
 width-equals-margin equation of the surviving cell
 ([[theory/g0_cycles/L230_w92_closing_price/_index|L230]]). Two composite
-corollaries sharpen the corner unconditionally at the cell: any
-corner cycle's min-to-min blocks carry both signs
-([[theory/g0_cycles/L231_corner_both_signs_duty/_index|L231]]), and the
-harmonic mean of its odd elements is pinned at 2^139.14, forcing a
-maximal element above it while the minimum sits below 2^73.87 — at
-least 65 bits of internal spread
+corollaries sharpen the corner: any corner cycle's min-to-min blocks
+carry both signs, unconditionally given the pinned continued-fraction
+facts ([[theory/g0_cycles/L231_corner_both_signs_duty/_index|L231]]); and,
+over the verified floor alone, the harmonic mean of its odd elements is
+pinned at 2^139.14, forcing a maximal element above it, while under
+L229's window conditions the minimum sits below 2^73.87 — at least 65
+bits of internal spread
 ([[theory/g0_cycles/L232_corner_harmonic_mean_pin/_index|L232]]). Around
 the survivor stands the obstruction map: every analytic channel —
 fractional parts, irrationality measures, interpolation
@@ -788,15 +793,21 @@ stated exactly in both charts — cycle-equation and parity-word —
 with the equivalence proved and its discharge gates mapped
 ([[theory/g0_cycles/L367_rc0_statement/_index|L367]]). No cycle of the odd
 map has all odd points in one dyadic block, uniformly in the block
-index and cycle length — an unconditional, elementary exclusion
+index j >= 1 and cycle length, the fixed point {1} in the block
+[1, 2) being the only single-block cycle — an unconditional,
+elementary exclusion
 ([[theory/g0_cycles/L368_locked_block_exclusion/_index|L368]]). The bottom
-slice of the corner window, a census of 1,042,488,102 candidates
-over (T, T + 2^58], holds zero cycle minima, by pure-integer
-certified accounting ([[theory/g0_cycles/L369_corner_slice_2e58/_index|L369]]).
+slice (T', T' + 2^58] of the corner window, above the cell floor
+T' = (3^K - 2^K)/Delta, holds zero cycle minima, by pure-integer
+certified accounting of every odd integer in it, its 1,042,488,102
+first-order candidates each excluded by an exact-integer certificate
+([[theory/g0_cycles/L369_corner_slice_2e58/_index|L369]]).
 The fused duty atlas is certified through m = 105 and extended to
-m = 112 with its width-survivors integer-empty, and
-descent-emptiness below m = 184 rides a three-way-derived reduced
-ledger ([[theory/g0_cycles/L370_duty_atlas_descent/_index|L370]]). The
+m = 112 with its width-survivors integer-empty, and descent-sector
+emptiness for 1 <= m <= 183 rides only the rotation identity, the
+degeneracy lemma, the rung-multiplication Lemma M, and the m <= 91
+exclusion via L119
+([[theory/g0_cycles/L370_duty_atlas_descent/_index|L370]]). The
 corner identities T = 3^K/Delta and F = T(1 - (2/3)^K) are never
 equal, the strip [F, T] is closed at the integer level three ways,
 and a three-residue certificate kills the corner up to T + 2^29.96
@@ -849,10 +860,11 @@ informal imports — landed in the kernel:
 (tier 0): its declaration passes the universal axiom audit, and no
 independent whole-statement fidelity audit of it is retained. Its
 exclusion terrain has prior art — Knight,
-"Collatz High Cycles Do Not Exist" (HAL hal-04261183; Discrete
-Mathematics 349(3), art. 114812, 2026) proves the positive-cycle
-balanced-necklace exclusion at the eligible abelianization — with
-the deltas L375 adds recorded on its card.
+"Collatz High Cycles Do Not Exist" (HAL preprint hal-04261183, 2023;
+catalogued as Discrete Mathematics 349(3), 2026, an edition not
+inspected here), whose Theorem 5.4 states that no high cycle consists
+of integers; how that statement corresponds to L375's exclusion is
+unresolved, and the deltas L375 adds are recorded on its card.
 
 **What stands.** The algebraic stratum is exact and unconditional
 mathematics; the counting, divisor-lattice, and anatomy strata are
@@ -861,7 +873,9 @@ the nine-candidate census, the eight kills, the window, and the
 closing price form a single conditional chain whose named inputs —
 the verified floor, the ceiling band, the ladder certificate, and
 Theorem 21' — are carried explicitly by every claim that consumes
-them. The two corner corollaries are unconditional at the cell. The
+them. Of the two corner corollaries, L231 is unconditional at the
+cell; L232's pin consumes only the verified floor, and its spread
+clause adds L229's window conditions. The
 exclusion theorems stand on self-contained elementary
 arguments or certified integer computation. Each claim's page
 carries its own standing and the scrutiny it has survived; the
@@ -871,7 +885,7 @@ chapter asserts none beyond that.
 nontrivial cycle, and the area's own barrier theorems (L5, L118,
 L167, the obstruction map) prove that whole families of known
 methods never will. Concretely open: the named residue M92+ — whose statement of record
-is now L573 (the sparse-comb family excluded whole, tier 0, zero
+is L573 (the sparse-comb family excluded whole, tier 0, zero
 integer measure), fenced by L575 and priced against the measured
 sweep bar — and any genuinely new arithmetic consuming Delta > 0; the priced floor
 raise to X*, a computation owned by the operator, not this tree;
@@ -879,7 +893,7 @@ the band-scale verification gaps above m = 92 (odd-index champion
 checks and witness floor-provenance), checkable computations rather
 than conceptual doors; and the wild primes p >= 5, where the word
 map is a p-adic isometry and no handle is known. The kernel phase is
-no longer among the remains: the area's four `lean:` declarations —
+not among the remains: four of the area's `lean:` declarations —
 the cycle bijection and cycle equation
 ([[theory/g0_cycles/L1_cycle_bijection/_index|L1]],
 [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]), the
@@ -892,7 +906,10 @@ L375 are author-recorded (tier 0), L3 with a retained whole-statement
 fidelity examination whose promotion decision lapsed when the Lean
 subtree changed; tier 2 stays open for all four until an independent
 whole-statement fidelity audit of each is retained and, for L3, a fresh
-non-author clean-checkout gate and decision are filed.
+non-author clean-checkout gate and decision are filed. A fifth `lean:`
+declaration, `Collatz.L619.claim`, is carried by
+[[theory/g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619]],
+author-recorded (tier 0).
 
 **Results carried without a claim folder of their own.** Several
 author-recorded results that once framed this area have no claim

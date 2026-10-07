@@ -55,7 +55,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T03:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:19:41Z
 ---
 
 # theory/wall/wallb/d4_d5/L209_word_only_kill
@@ -157,9 +157,9 @@ witness arithmetic (3*227 + 1 = 2*341, 3*341 + 1 = 2^10,
 3*213 + 1 = 2^7*5, 3*5 + 1 = 2^4), re-deriving all four window
 words from the family definitions on its own grids, censusing the
 E = 11 fiber, and checking the LP-closure logic given L167. Neither
-verdict transfers tier. The evaluator conventions are page surface
-here; the door evaluator itself is cross-checked in L206's
-artifact.
+report is retained in this tree, and neither verdict transfers tier.
+The evaluator conventions are page surface here; the door evaluator
+itself is cross-checked in L206's artifact.
 
 ## Roadmap
 

@@ -49,7 +49,7 @@ status: proved
 tier: 1
 depends_on: [L12, L13]
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-18T21:00:00Z
+updated: 2026-10-07T20:16:05Z
 ---
 
 # theory/g2_divergence/c1/L55_ancestry_first_decomposition
@@ -87,7 +87,8 @@ estimate, and no mass is discarded at any step -- in deliberate contrast to
 difference-inequality bookkeeping, which is lossy at every level. The
 depth grading of the unit side is
 [[theory/g2_divergence/c1/L56_anchored_ray_family/_index|L56]], which grades the odd
-ancestors of 1 by backward depth and prices each depth exactly.
+ancestors of 1 by backward depth, with exact depth-1 counts, an exact leaf
+recursion at every depth and an explicit per-depth word bound.
 
 **Conventions.** C is the charter map, named in-statement. Anc(1) is the
 set of positive integers whose C-orbit reaches 1; the backward tree and

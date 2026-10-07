@@ -46,7 +46,7 @@ status: proved
 tier: 0
 depends_on: [L6]
 created: 2026-07-23T17:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:18Z
 ---
 
 # theory/g0_cycles/L86_rung_word_octave_law
@@ -139,7 +139,7 @@ propagation, the conditional certificate) enters, so the sweep
 description "every ladder rung k <= 10^5" is self-contained here. The
 open sharpening is the x_min = x_0 observation above; nothing downstream
 in this cluster consumes it. Author-recorded (tier 0): no independent
-verification record (revision, scope, verdict) is retained under
+verification record (paths, date, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named
 here.
 
@@ -154,7 +154,7 @@ floor test it supports]].
   35 rungs k <= 10^5, strict rational comparisons on the safe side of
   certified enclosures.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths,
+  verification contract, with its report (subject paths and date,
   verdict) and a distinct grader's grade retained under
   `evidence/verify/`.
 - [x] The k = 29 non-claim guarded explicitly: the element multiset is

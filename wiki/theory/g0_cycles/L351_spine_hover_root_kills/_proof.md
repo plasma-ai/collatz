@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:40:00Z
-updated: 2026-07-24T12:40:00Z
+updated: 2026-10-07T20:18:51Z
 ---
 
 # L351: proofs
@@ -164,3 +164,11 @@ cycle equation of the spine collapses it to
 
 the full-cycle corner congruence — the exact-miss bookkeeping and
 the closure constraint are the same identity read at r = q'. QED.
+
+*Open defect (noted 2026-10-07).* Delta is not defined in the
+closure form. With Delta = 2^{p'} - 3^{q'}, (E) for the closed
+y-orbit alone gives S_y(q') = y_0 Delta, hence
+3^{q'} N + S_y(q') = 2^k x_min Delta + 2^{p'} N, which differs from
+the display by 2^{p'} N (trivial cycle, k = 1, N = -1: -2 against
+2). The step awaits adjudication; sections 1 to 4 and the segment
+identity and hover reading do not use it.

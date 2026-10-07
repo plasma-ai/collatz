@@ -2,16 +2,17 @@
 name: theory/wall/wallk
 desc: |
   The wallk family: the skeptic program's engine and census terrain —
-  level-k ancestry-rate engines with their exact Perron brackets and
-  sign-blindness theorems, the repaired nu-equivariant attribution
-  guard, the slack-frontier law with its threshold IFF, the OLA-3
-  termwise identification, the anchored-census transport theorem, the
-  diagonal exact-mu closed form, and the distinct-chain window
-  refinement with its consolidated open set.
+  level-k ancestry-rate engines with their exact-rational Perron
+  brackets and gauge-transport sign-blindness theorem, the refuted
+  frozen attribution guard and its repaired nu-equivariant form, the
+  slack-frontier law with its threshold IFF at depths r <= 7, the
+  OLA-3 termwise identification, the anchored-census transport
+  theorem, the diagonal exact-mu closed form, and the distinct-chain
+  window refinement with its consolidated open set.
 tags: []
 sources: []
 created: 2026-07-23T21:45:00Z
-updated: 2026-10-07T19:42:34Z
+updated: 2026-10-07T20:29:29Z
 ---
 
 # theory/wall/wallk
@@ -122,12 +123,11 @@ irregular. Proved; map: charter M_{3,c}, Syracuse form.
 
 [[theory/wall/wallk/L263_ola3_termwise_identification/_index|L263_ola3_termwise_identification/]]: L263 (OLA-3 closed; identification/bookkeeping genre): the
 faces-only inventory increment IS the channel generation term --
-appending letter e to a depth-i formal word appends
-3^(i-1) 2^(placement) to rho, so the mass factor
-3^theta 2^(-theta e) is the counting shadow of the rho placement
-ladder; kill-smallest = termwise minimum, exact; the critical
-bracket theta* in (407/1024, 408/1024) certified at 2^-160; the
-inventory never reads c. Proved; formal-word algebra, no
+appending letter e at generation i sends rho -> 2^e rho + 3^(i-1),
+so the mass factor 3^theta 2^(-theta e) is the counting shadow of
+the rho placement ladder; kill-smallest = termwise minimum, exact;
+the critical bracket theta* in (407/1024, 408/1024) certified at
+2^-160; the inventory never reads c. Proved; formal-word algebra, no
 realizability claimed.
 
 [[theory/wall/wallk/L273_anchored_census_transport/_index|L273_anchored_census_transport/]]: L273 (anchored-census transport): at q = 3 the anchor-adjacent
@@ -173,9 +173,9 @@ The wallk family prices what level-k counting engines and backward
 censuses can and cannot read of the sign. Its engine stratum proves
 per-sign rate equality at every fixed level and repairs the
 attribution guard into a semantic equivariance class; its census
-stratum replaces staked threshold profiles with the exact
-slack-frontier law, identifies the counting engine's inventory with
-the channel object termwise, transports anchored censuses across
-signs, and closes the diagonal with an exact mu formula — each
-theorem stating precisely where sign enters and where it provably
-cannot.
+stratum replaces staked threshold profiles with the slack-frontier
+law, exact at depths r <= 7, identifies the counting engine's
+inventory with the channel object termwise, transports anchored
+censuses across signs, and closes the diagonal with an exact mu
+formula — each theorem stating precisely where sign enters and
+where it provably cannot.

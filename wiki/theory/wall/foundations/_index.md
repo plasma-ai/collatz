@@ -4,9 +4,10 @@ desc: |
   The 2-adic dynamics foundations: the divergence dichotomy and its
   working objects, the golden-mean conjugacy, the divergent boundary
   conditions, the obstruction stratification with depth-2 re-entry
-  forcing, the deep-arrival/episode structure theorems, and the
-  Mahler/solenoid blindness kills with their exact-data
-  infrastructure.
+  forcing, the deep-arrival/episode structure theorems, the
+  no-affine-linearization theorem, the Mahler/solenoid blindness
+  kills with their exact-data infrastructure, and the pair-form
+  classification of the recorded transport interface.
 tags: []
 sources: []
 created: 2026-07-23T21:05:00Z
@@ -147,6 +148,11 @@ core, degenerate-point criterion), the symbolic conjugacy to the
 golden-mean shift, the boundary conditions any divergent orbit must
 satisfy, the stratification of the obstruction terrain with its
 re-entry forcing, the shadow-episode and entry-chaining structure of
-2-adically deep visits, and the exact Mahler/Fourier data on Z_2
-together with the level-blindness and solenoid-grade blindness kills
-that price what finite-window functionals can never separate.
+2-adically deep visits with the bounded-inventory channel collapse,
+the proof that no chart or conjugacy makes C affine, the exact
+Mahler/Fourier data on Z_2 together with the level-blindness and
+solenoid-grade blindness kills that price what finite-window
+functionals can never separate, and the pair-form classification of
+the recorded transport interface on all of Z, whose only
+twin-asymmetric datum is one global sign bit that separates no two
+components.

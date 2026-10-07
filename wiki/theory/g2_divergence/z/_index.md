@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:42Z
 ---
 
 # theory/g2_divergence/z
@@ -92,4 +92,10 @@ theorem that kills the canonical mechanical word on the certified
 ladder -- and the splice program's honest price list for composing
 them into a closure. Openness is the lane's substance: what stands is
 exactly the certified reductions and partial theorems; what remains
-is named per-face in the claims' doors.
+is named per-face in the claims' doors. L583 carries the all-scale,
+all-intercept values-form kill of the canonical word, author-recorded
+at tier 0; its post-repair independent cycle returned refuted-as-stated
+on an evidence-gate defect and tier-0 dependencies, with no
+counterexample to the core. L584 is the refuted minted form of the
+same statement: its row above repeats that statement and is not a
+live result.

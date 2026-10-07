@@ -49,7 +49,7 @@ status: proved
 tier: 0
 depends_on: [L690]
 created: 2026-08-01T06:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:22:23Z
 ---
 
 # theory/spine_potential/L693_bare_spine_fiber_enumeration
@@ -81,9 +81,9 @@ fixes what the coordinate cannot do: nothing here reads an orbit.
 
 ## Proof
 
-Theorems 1, 2 and 4 of
-[[theory/spine_potential/L693_bare_spine_fiber_enumeration/derivation/_index|bare_spine_composition]]
-(this claim's shared derivation package), proved there in full: finite correctness by rung-wise
+Theorems 1, 2 and 4 of this claim's
+[[theory/spine_potential/L693_bare_spine_fiber_enumeration/derivation/_index|derivation package]],
+proved there in full: finite correctness by rung-wise
 invertibility of the odd `D_j` modulo `M_j` and induction; realizability by
 Koenig's lemma on the finitely branching nonempty tree plus cofinality;
 injective bonding from (LC) (`|delta| <= Q_{J+1} < M_J` forces `delta = 0`);
@@ -116,8 +116,7 @@ python3, outputs under the package's gitignored output homes.
 
 Proved, tier 0 — author-recorded.  Clause content survived one independent
 hostile verification cycle (graded on the shared derivation package's
-verify surface); this card/statement pairing is newly minted and has not
-itself been audited.
+verify surface); this card/statement pairing has not itself been audited.
 
 ## Roadmap
 

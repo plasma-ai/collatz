@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:55:00Z
-updated: 2026-07-30T02:55:00Z
+updated: 2026-10-07T20:21:10Z
 ---
 
 # Proof
@@ -18,8 +18,8 @@ updated: 2026-07-30T02:55:00Z
 ***
 
 Setting: L577's anchor vocabulary; THEOREM U
-([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 0,
-author-recorded, fenced to hop identities): consecutive anchors on a positive
+([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1,
+fenced to hop identities): consecutive anchors on a positive
 `T`-orbit have depths `d, d'`, gap `g = v_2(3^d·m − 1) >= 1`, odd mantissas
 `m, m'`, and
 

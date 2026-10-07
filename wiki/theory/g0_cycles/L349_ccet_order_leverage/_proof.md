@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:20:00Z
-updated: 2026-07-24T12:20:00Z
+updated: 2026-10-07T20:20:32Z
 ---
 
 # L349: proofs
@@ -25,9 +25,10 @@ E(w) = E has
     rho(w) = sum_{i<r} 3^{r-1-i} 2^{E_i},    D(w) = 2^E - 3^r,
 
 E_i the letter prefix sums (E_0 = 0). A cycle whose word sits at cell
-(E, r) satisfies x·|D| = rho(w) at its minimum, so at any divisor
-m | D the word is trapped in the zero fiber: rho(w) == 0 (mod m). At
-r = 2 the word is (a, E - a) with a in the box [1, E-1], and
+(E, r) satisfies D x = rho(w) at its minimum (L375's accumulation
+identity), so at any divisor m | D the word is trapped in the zero
+fiber: rho(w) == 0 (mod m). At r = 2 the word is (a, E - a) with a
+in the box [1, E-1], and
 
     rho = 3 + 2^a,
 
@@ -155,7 +156,7 @@ QED.
     V_rho(r,m) = (1/m) sum_{c mod m} e_m(-c rho')
                  prod_{i=1}^{r-1} T_c(3^{r-1-i}),
 
-where rho' = rho - 3^{r-1} c-shifted appropriately and
+where rho' = rho - 3^{r-1} and
 T_c(u) = sum_{x mod n} e_m(c u 2^x) (the x_i are independent, so the
 sum factors). The c = 0 term is n^{r-1}/m. Group c != 0 by
 S = supp(c): T_c(u) = (n/n_S) A_S(cu mod m_S) by J1(i) (u is a

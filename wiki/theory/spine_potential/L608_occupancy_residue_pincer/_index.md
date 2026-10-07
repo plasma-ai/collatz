@@ -50,7 +50,7 @@ status: proved
 tier: 0
 depends_on: [L577, L607]
 created: 2026-08-01T06:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:22:45Z
 ---
 
 # theory/spine_potential/L608_occupancy_residue_pincer
@@ -69,10 +69,11 @@ entropy-rare (the Terras-Everett coefficient device, N22) and
 residue-thin (L601's cylinder residue), and the two prices cannot
 both be paid on a divergent orbit — so the arm is empty, with
 absolute explicit constants and no H1 input. What survives is
-exactly arm 1 (boundary-hit, walled at the Z-wall question) and
-arm 2 (the pass-gap ladder), and the recorded wall text there is
-untouched: critical slowness is not excluded, and no pass-gap upper
-bound is claimed.
+exactly arm 1 (finitely many boundary hits, finite drift, walled at
+the Z-wall question) and arm 2 (the boundary-hit arm, its pass-gaps
+on `alpha`'s approximation ladder), and the recorded wall text there
+is untouched: critical slowness is not excluded, and no pass-gap
+upper bound is claimed.
 
 ## Where the work lives
 
@@ -86,24 +87,28 @@ the shared package is the derivation home. The route context and fences are on
 ## How to verify
 
 The pincer legs under the shared package's `evidence/util/` (in-repo paths,
-from the repository root; named content predicates, subprocess-isolated
-mutations failing by name):
+from the repository root; named content predicates; each mutation
+rebuilds the certificate in-process from a mutated configuration and
+must fail by name):
 
 ```
 python3 wiki/theory/spine_potential/L607_transducer_carry_sustainability/derivation/evidence/util/occupancy_pincer_check.py --out-dir /tmp/l608-pincer
-python3 wiki/theory/spine_potential/L607_transducer_carry_sustainability/derivation/evidence/util/occupancy_pincer_recheck.py --out-dir /tmp/l608-recheck
-python3 wiki/theory/spine_potential/L607_transducer_carry_sustainability/derivation/evidence/util/occupancy_constants_crosscheck.py --out-dir /tmp/l608-constants
-python3 wiki/theory/spine_potential/L607_transducer_carry_sustainability/derivation/evidence/util/occupancy_uniform_constants.py --out-dir /tmp/l608-uniform
+python3 wiki/theory/spine_potential/L607_transducer_carry_sustainability/derivation/evidence/util/occupancy_pincer_recheck.py
+python3 wiki/theory/spine_potential/L607_transducer_carry_sustainability/derivation/evidence/util/occupancy_constants_crosscheck.py
+python3 wiki/theory/spine_potential/L607_transducer_carry_sustainability/derivation/evidence/util/occupancy_uniform_constants.py
 ```
 
 `occupancy_pincer_check.py` P1-P11 carries five mutations firing by
 name (`P1_ENTROPY_BASE`, `P3_PARITY_FORCE`, `P6_DIP_CAPACITY`,
 `P7_SIGN_SITE_SLACK`, `P8_RESIDUE_CEILING`);
 `occupancy_pincer_recheck.py` R1-R12 is the independently written
-end-to-end recheck (five mutations firing by name);
-`occupancy_mechanism_probe.py` is CROSS-CHECK ONLY (real-orbit
-calibration of the pincer's implications, labeled as such; it
-certifies nothing).
+end-to-end recheck (five mutations firing by name). These two are
+exit-determining. `occupancy_constants_crosscheck.py` (the
+certificate re-derived, no mutation controls) and
+`occupancy_uniform_constants.py` (N23**'s exact head, printed, not
+exit-determining) are cross-check legs; `occupancy_mechanism_probe.py`
+is CROSS-CHECK ONLY (real-orbit calibration of the pincer's
+implications, labeled as such; it certifies nothing).
 
 ## Current standing
 

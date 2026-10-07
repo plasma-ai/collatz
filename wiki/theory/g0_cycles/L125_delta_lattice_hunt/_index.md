@@ -38,7 +38,7 @@ tier: 0
 depends_on:
   - L120
 created: 2026-07-24T12:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:17:34Z
 ---
 
 # theory/g0_cycles/L125_delta_lattice_hunt
@@ -60,12 +60,13 @@ the rung-lattice floor D(k) as its N2 stratum (blind by type: the
 read's input signature has no sign slot), and the signed-term
 stress test
 [[theory/wall/sign_datum/L154_signed_term_stress_test/_index|L154]] cites
-the window-lattice hunt formalism as one of the four independent
-quantifications of the sign datum's smallness. The row itself is a
-calibrated negative: it records that the many-move lattice hunt,
-run to depth at three rungs spanning five orders of magnitude in k,
-found exactly what the information floor predicts and nothing
-below it. The space it searched is not defined here:
+the window-lattice hunt formalism as the fourth of the four
+formalisms through which it puts the signed term, one that cannot
+read the term, so its prediction there is floor-tracking. The row
+itself is a calibrated negative: it records that the many-move
+lattice hunt, run to depth at three rungs spanning more than two
+orders of magnitude in k (971 to 190537), found exactly what the
+information floor predicts and nothing below it. The space it searched is not defined here:
 [[theory/g0_cycles/L120_achievable_set_parametrization/_index|L120
 parametrizes the rung's achievable rho-set]], and the recorded
 hunt's windows, block-moves, and delta margins are that
@@ -83,14 +84,17 @@ hunt's author-recorded verdicts.
 
 **How to verify.** The rung arithmetic is exact:
 `evidence/main.py` computes D(k) for k = 1..16 by direct
-minimization (checking the minimum sits at n = round(k log2 3)
-and at no other n), and for the three named rungs verifies with
-exact big integers that n*(k) is as stated and that
-|2^{n*} - 3^k| has exactly the stated bit-length (1530 bits at
-k = 971; 24712 at k = 15601; 301971 bits at k = 190537, the
-"~3.02e5" of the statement); runtime seconds. The hunt clauses are
-author-recorded; re-running them means porting the hunt harness,
-which is not held here -- the promotion path, not claimed here.
+minimization and checks that a band of exponents around the
+bit-length of 3^k attains the brute-force minimum (it does not
+check that the minimizer is round(k log2 3), which fails at k = 6,
+where n = 9 gives 217 and round(6 log2 3) = 10 gives 295), and for
+the three named rungs verifies with exact big integers that n*(k)
+is as stated and that |2^{n*} - 3^k| has exactly the stated
+bit-length (1530 bits at k = 971; 24712 at k = 15601; 301971
+bits at k = 190537, the "~3.02e5" of the statement); runtime
+seconds. The hunt clauses are author-recorded; re-running them
+means porting the hunt harness, which is not held here -- the
+promotion path, not claimed here.
 
 **Standing.** Rung arithmetic proved in-tree (exact); hunt
 clauses author-recorded, their artifacts not held here. Recorded by

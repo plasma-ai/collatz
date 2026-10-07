@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:50:00Z
-updated: 2026-09-17T16:43:23Z
+updated: 2026-10-07T20:29:29Z
 ---
 
 # theory/wall
@@ -47,16 +47,19 @@ upward transfer gap, pricing the additive budget two-sidedly in
 [[theory/wall/foundations/_index|foundations/]]: The 2-adic dynamics foundations: the divergence dichotomy and its
 working objects, the golden-mean conjugacy, the divergent boundary
 conditions, the obstruction stratification with depth-2 re-entry
-forcing, the deep-arrival/episode structure theorems, and the
-Mahler/solenoid blindness kills with their exact-data
-infrastructure.
+forcing, the deep-arrival/episode structure theorems, the
+no-affine-linearization theorem, the Mahler/solenoid blindness
+kills with their exact-data infrastructure, and the pair-form
+classification of the recorded transport interface.
 
 [[theory/wall/sign_datum/_index|sign_datum/]]: The sign-datum family: what the +1's sign is worth as an additive
 datum — the additive sign datum itself with its named instruments,
 the sign-consumption witnesses, the signed-term stress test, the
-fragment-entailment theorem locating exactly which fragments of the
-datum each named instrument consumes, and the tower identity behind
-the two-adic entailments.
+fragment-entailment theorem locating the arithmetic fragment that
+entails the raw 2-adic datum, the tower identity making the
+affine-cut additive data and the P3 channel one integer object, and
+the Blind_F ownership filing on the fragment theorem's open model
+construction.
 
 [[theory/wall/smooth_flow/_index|smooth_flow/]]: The smooth-flow family: the Chamberland-extension rigidity kill —
 the non-constant connection cocycle with its certified oscillation
@@ -76,22 +79,26 @@ residue is the missing +1 floor.
 rho read from entry data (the 2-adic germ of the starting value)
 and from window/band data, with their sharpness envelopes, the
 sign split at the orientation cap, and the boundary of what
-cone-collapsed reader data can certify.
+cone-collapsed reader data can certify: the mean-lag floors at
+depth caps 2 and 3 and the segment-exchange closure of the hunt.
 
 [[theory/wall/wallb/_index|wallb/]]: The mixed-scale signed-functional door: shapes that read multiple
 2-adic scales with sign-dependent coefficients, run through a
-kill-first admission bar before any theory. Holds the connector
-and anchored-W2 endgame stratum: the s5 bar verdict, the
-pre-payment ledger, the anchored depth-law chain (AW, DL, UC),
-and the adopted AM-3 arrival-mantissa lock (L402).
+kill-first admission bar before any theory. Holds the door-1
+engine, the door-2/3 and door-4/5 strata, the value-law and
+excursion strata, and the connector and anchored-W2 endgame
+stratum: the s5 bar verdict, the pre-payment ledger, the anchored
+depth-law chain (AW, DL, UC), and the AM-3 arrival-mantissa lock
+(L402).
 
 [[theory/wall/wallk/_index|wallk/]]: The wallk family: the skeptic program's engine and census terrain —
-level-k ancestry-rate engines with their exact Perron brackets and
-sign-blindness theorems, the repaired nu-equivariant attribution
-guard, the slack-frontier law with its threshold IFF, the OLA-3
-termwise identification, the anchored-census transport theorem, the
-diagonal exact-mu closed form, and the distinct-chain window
-refinement with its consolidated open set.
+level-k ancestry-rate engines with their exact-rational Perron
+brackets and gauge-transport sign-blindness theorem, the refuted
+frozen attribution guard and its repaired nu-equivariant form, the
+slack-frontier law with its threshold IFF at depths r <= 7, the
+OLA-3 termwise identification, the anchored-census transport
+theorem, the diagonal exact-mu closed form, and the distinct-chain
+window refinement with its consolidated open set.
 
 ***
 
@@ -229,8 +236,9 @@ control two-sided; the format face of the wall. Their program context and the
 corner theorems promoted from it
 ([[theory/wall/chains/L233_congruence_skeleton_corner/_index|L233]],
 [[theory/wall/chains/L234_wall_datum_point/_index|L234]]) locate the blocked corner as
-congruence-skeleton-forced and identify the wall datum as a point of Z_2 — the
-3-adic pole p_{q,c} = -c/q, whose 2-adic distance reads the next letter.
+congruence-skeleton-forced and identify the wall datum as the point
+p_{q,c} = -c/q of Z_2, whose 2-adic distance from x reads the next letter (the
+same rational's 3-adic pole face at q = 3 is not claimed there).
 
 **Solenoid and Mahler gradings.** In every diagonal-annihilated Z[1/6]-recipient
 the orbit class evolves identically for both signs and free words alike
@@ -264,6 +272,11 @@ rigidity sees exactly sign(2^A - 3^m) and nothing more. The generating-function
 side proves the same collapse independently — every GF differential is a
 re-encoding of the same sign — and each instrument proves the other's blind spot
 (smooth flow is blind to divergence; the connection modulus has no GF shadow).
+Of this paragraph the claim rows carry the connection-modulus kill (L171, L177,
+L178); the Koenigs collapse and the embedding criterion 2^p > 3^m appear only as
+context prose on those cards, and the existence-layer statements and the
+generating-function collapse have no claim folder in this tree, so none of
+these carries a tier.
 
 **The Archimedean localization.** 2^A - 3^m is coprime to 6: the
 separator is invisible as a unit-versus-nonunit signal at the places 2
@@ -277,8 +290,10 @@ because, and only because, they are Archimedean probes.
 **The adelic ledger and mu-immunity.** For the S-unit ratio u = 2^N 3^{-K} and
 the relation quantity R = u - 1: the only analytic quantity in the
 place-by-place ledger is Lambda = N ln 2 - K ln 3; the places 2 and 3 are exact
-identities (spent — provably not available to any future route); everything else
-is wild, living in the unknown factorization of 2^{p'} - 3^{q'}. In the residue
+identities (spent — no further per-word refinement at 2 or 3 adds exclusion
+power beyond the window test; ensemble and cross-word statistics there lie
+outside this reading); everything else is wild, living in the unknown
+factorization of Delta = 2^N - 3^K. In the residue
 reformulation (a word carries a cycle iff its canonical residue lands in an
 explicit window) the Archimedean place is consumed exactly once, in a trivial
 term-size bound with no transcendence content: the linear-forms measure exponent

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:35:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:20:18Z
 ---
 
 # theory/wall/wallb/d2_d3/L195_instrument_crosscheck/_proof
@@ -94,8 +94,9 @@ paths remain independent artifacts whose agreement is informative.
 The battery:
 
 - **Random leg.** 400 window draws from MT19937 with seed 20260713
-  (members across scales 8 to 200 bits with the top bit and low bit
-  forced, then optionally bumped even by the binary-float comparison
+  (members at six scales: a random value of 8, 16, 30, 60, 120 or 200
+  bits with the next bit and the low bit set, so bit lengths 9 to
+  201, then optionally bumped even by the binary-float comparison
   `rng.random() < 0.5`; lengths 1..64; m drawn from {0, 2, 4}). Thus
   corpus membership, including the asserted count, is float-selected
   but seed-pinned and reproducible. The guard `1 in orbit(x0,k)`
@@ -109,9 +110,11 @@ The battery:
   section 1 holds with the canonical o.
 - **Family leg.** The four kill families of L167's certificate at
   t in {40, 90, 185}, w in {0, 1, 5, 2^40 + 3}, window lengths
-  {1, 7, t/2, t - 3} — 192 windows, lengths to 182, members to
-  2^230: the windows the door's bar verdicts actually read. All
-  match exactly.
+  {1, 7, floor(t/2), t - 3} — 192 windows, lengths to 182, members
+  to 2^230: the windows the door's bar verdicts actually read. All
+  match exactly. The jump-x member is built at one wt per t,
+  independent of w, so its 12 windows recur at each w: the 192
+  comparisons cover 156 distinct windows.
 
 Both counts (371, 192) and both reach maxima are asserted, so the
 battery cannot silently shrink. Since both evaluators are

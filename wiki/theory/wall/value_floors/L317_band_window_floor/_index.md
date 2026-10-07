@@ -6,9 +6,9 @@ desc: |
   2^B(3^(r-B) - 2^(r-B)) -- above the blind bar by 3^r(2/3)^B - 2^r.
   Sharp at B = 1; one-sided (the 3n-1 diagonal is in-band at rho =
   bar exactly, failing by the full premium at every r >= B+1);
-  per fixed B the in-band population is finite in r (B = 1..5:
-  1, 2, 5, 13, 28 chains). Proved; map: Syracuse form of C and its
-  3n-1 twin.
+  per fixed B the in-band population is finite in r (B = 1..5,
+  r >= B + 1: 1, 2, 5, 13, 28 chains). Proved; map: Syracuse form
+  of C and its 3n-1 twin.
 tags: []
 sources: []
 id: L317
@@ -54,7 +54,7 @@ status: proved
 tier: 0
 depends_on: [L316]
 created: 2026-07-23T22:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:13:38Z
 ---
 
 # theory/wall/value_floors/L317_band_window_floor
@@ -127,13 +127,17 @@ realized versus what is mechanism]].
 identity plus the L316 bar, the floor by composing W2's germ cap
 with L316(i)'s premium and its monotonicity in d, the twin failure
 by the diagonal witness, the finite population by the band-exit
-argument. Machine evidence green in quick and full modes: the floor
-and cap on word-complete in-band enumerations at B = 1..4, the
-complete populations 1, 2, 5, 13, 28 with last populated r = 2, 4,
-7, 9, 12 certified by exhaustion over v_0 + 1 <= 2^B with per-orbit
-band-exit certificates (B = 1..5, r <= 45), the twin diagonal
-violation at every eligible r, the B = 1 sharpness walk, and the
-attainment-dodge arithmetic, all in exact integers.
+argument. Machine evidence green in quick and full modes: W2's cap
+and nonemptiness bound on the 446 word-complete +1 INTO-1 members
+with r <= 5, E <= 22, the complete populations 1, 2, 5, 13, 28 with
+last populated r = 2, 4, 7, 9, 12 certified by exhaustion over
+v_0 + 1 <= 2^B with per-orbit band-exit certificates (B = 1..5,
+r <= 45) and the floor and caps checked on every in-band member, the
+twin diagonal violation at B = 1..4, r = B + 1..12, the B = 1
+sharpness walk, and the attainment-dodge arithmetic, all in exact
+integers. The population counts of (v) are taken over r >= B + 1,
+the floor's range, as the evidence enumerates them: at B = 1 the
+in-band r = 1 chain 1 -> 1 lies outside that range.
 
 ## Roadmap
 

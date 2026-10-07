@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:17:34Z
 ---
 
 # theory/g0_cycles/L168_face_b_idempotent_types/_proof
@@ -154,7 +154,7 @@ for even L, so at L = 2^{kappa-2} the valuation is exactly kappa:
 the anchor is idempotent at level kappa and NOT at level kappa + 1
 — the level hierarchy is strict. For kappa >= 5 the level-(kappa+1)
 statement is read at the type itself (2^{kappa-2} >= kappa + 1
-keeps it in the domain L >= kappa of Lemma 1); at kappa = 4 the
+keeps it in the run-type domain L >= kappa); at kappa = 4 the
 level-5 type sits below the domain floor on the length-4 window,
 and the failure reads off the Lemma 2 clauses directly —
 nu2(e) = 4 < 5 and 8 does not divide o = 4 (raw evaluation agrees:
@@ -218,10 +218,10 @@ evidence re-certifies the all-ones family at both kappa values
 across all five b, the predecessor at kappa = 6 with b in
 {64, 512}, and the twin at kappa = 6 with b in {32, 64, 128}
 (checks 6–7); the remaining cells of the grid — predecessor and
-twin at kappa = 8, twin at b in {256, 512} — are measured equality
-at the same bound, independently reproduced in verification. Beyond the
-engineered climb, these orbits
-contribute zero extra occurrences at kappa >= 6. At kappa = 4 the
+twin at kappa = 8, twin at b in {256, 512} — are author-recorded
+measured equality at the same bound, not re-certified by the
+evidence. Beyond the engineered climb, these orbits contribute zero
+extra occurrences at kappa >= 6. At kappa = 4 the
 same type collects strictly more than the bound (191 > 125 at
 b = 128, 340 > 253 at b = 256): level 4 is too coarse to isolate
 the climb, so the informative regime is kappa >= 6 (check 9).

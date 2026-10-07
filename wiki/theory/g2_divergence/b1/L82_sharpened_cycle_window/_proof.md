@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T06:16:03Z
-updated: 2026-07-24T06:16:03Z
+updated: 2026-10-07T20:17:55Z
 ---
 
 # Proof of L82 (sharpened cycle-pinning window)
@@ -89,11 +89,12 @@ narrower than L10(d)'s, for every V > 0. QED
 
 - The sharpening is free: both edges come from L10's already-filed
   clauses over the L9 floor; no new computation or input enters.
-- The gap X - Y is of order eps/(log6)^2 up to the bracket's value
-  (~0.113): numerically ~2^{-73} at V = 2^68 (certified rational
-  brackets in `evidence/main.py`). The window itself has width
-  ~1/(3V log6 + 1), so the sharpening trims a constant fraction
-  (~22 percent) off L10(d)'s window width.
+- The gap X - Y is eps/log6 times the bracket (~0.113): numerically
+  ~2^{-73.6} at V = 2^68 (certified rational brackets in
+  `evidence/main.py`). The window itself has width
+  (log2/log6)/(3V log6 + 1) ~ 2^{-71.8}, so the sharpening trims a
+  constant fraction (twice the bracket, ~22.6 percent) off L10(d)'s
+  window width eps/(2 log6).
 - Sign specificity: on 3n-1 the cycle identity reads
   2^e = 3^a prod (1 - 1/(3 v_j)) < 3^a, pushing densities strictly
   ABOVE log2/log6 -- and the known 3n-1 cycles realize this

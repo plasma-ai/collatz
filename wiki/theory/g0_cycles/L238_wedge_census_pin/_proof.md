@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T07:19:11Z
-updated: 2026-07-24T07:19:11Z
+updated: 2026-10-07T20:18:58Z
 ---
 
 # L238 — proof
@@ -105,7 +105,7 @@ superseded by it here):
   Wraparound is excluded.
 - **Range completeness.** Both certificates quantify over K <= 2^79
   only; the repaired enumeration asserts every row's Kmax <= 2^79
-  (max census Kmax ~ 1.55e23 < 2^79 ~ 6.04e23).
+  (max census Kmax ~ 1.56e23 < 2^79 ~ 6.04e23).
 
 The repaired script regenerates a census artifact byte-identical to
 the artifact of record (sha256 pinned in the evidence): the repairs
@@ -209,9 +209,13 @@ against these cells are their consumers' business
 
 The counting-door analysis behind the census cites "ESS's own
 A(n,0) >= n!" with the exact check n! > C(ceil(n delta) - 1, n - 1)
-for n >= 4. But the ESS lower-bound example (permutations of the
-vanishing sum of p-th roots of unity, all coefficients 1) proves
-A(n,0) >= n! only at n = p - 1, p prime. At n = 5 (n + 1 = 6
+for n >= 4. Here A(n,0) is the number of nondegenerate solutions of
+x_1 + ... + x_n = 1 in roots of unity, a lower bound for any
+function ESS call admissible in their (1.2) at r = 0 (their
+Ã(n,0); A(n,r) there names the specific bound of their Theorem
+1.1). But the ESS lower-bound example (introduction, preprint page
+3: permutations of -zeta - ... - zeta^{p-1} = 1, all coefficients
+1) proves A(n,0) >= n! only at n = p - 1, p prime. At n = 5 (n + 1 = 6
 composite) the example is silent, and the naive largest-prime
 fallback A(5,0) >= 4! = 24 < 35 = words(5) would not carry the row.
 The floor holds for every n >= 4 by the following elementary

@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T17:30:00Z
-updated: 2026-07-31T17:30:00Z
+updated: 2026-10-07T20:22:45Z
 ---
 
 # The five-state halving realizer, candidate proofs
@@ -474,6 +474,7 @@ with its accept condition, uniqueness of the accepting split after
 external restriction, odd-input exclusion, the exact offset
 `len ⟨c_m⟩`, the 9-state sequential realization with optimal delay 2,
 and the identification of the cap with `max_c len ⟨c⟩`. Subject to
-independent literature audit (no cited text is held in `library/`;
-the bibliographic frontier rides the route page's recorded survey), no
-stronger novelty claim is made.
+independent literature audit (AFS and Eliahou–Verger-Gaugry are held
+in `library/` on the cards cited above; the bibliographic frontier
+rides the route page's recorded survey), no stronger novelty claim is
+made.

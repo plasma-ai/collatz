@@ -30,7 +30,7 @@ tier: 0
 depends_on:
   - L73
 created: 2026-07-23T16:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:58Z
 ---
 
 # theory/g0_cycles/L74_forced_prime_classes
@@ -68,7 +68,7 @@ criterion at S-unit conductors]].
 **Convention.** Pure arithmetic about D(n, k) := 2^n - 3^k; no dynamical
 map enters. The facts reach cycles only through the cycle equation of the
 shortcut map T (L2, the cycle equation admissibility claim): a positive
-T-cycle with n even steps and k odd steps satisfies x_min * D = rho with
+T-cycle of period n with k odd steps satisfies x_min * D = rho with
 rho a positive integer, so D | rho.
 
 **Scope.** The hypothesis n >= 3 covers the entire regime the band must
@@ -120,13 +120,13 @@ witnesses 73 and 65 and the negative-cycle fixtures.
 existential where it must be: the no-forcing claim in (iv) says
 "consistent with all prime factors = 1 (mod 8), witness 73" — it does
 NOT claim k-even cousins never carry small classes. Author-recorded
-(tier 0): no independent verification record (revision, scope, verdict)
+(tier 0): no independent verification record (paths, date, scope, verdict)
 is retained under `evidence/verify/`; the standing rests on the proof
 and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the divisor-lattice wall: the forced residue classes of the
-denominator's prime divisors, the band's first sign-asymmetric input]].
+denominator's prime divisors]].
 
 ## Roadmap
 
@@ -139,6 +139,6 @@ independent verification record.
   argument; machine evidence green on the grid with complete
   factorizations and the witnesses 73 and 65.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths,
+  verification contract, with its report (subject paths, date,
   verdict) and a distinct grader's grade retained under
   `evidence/verify/`.

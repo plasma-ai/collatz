@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:21:03Z
 ---
 
 # theory/wall/format
@@ -37,9 +37,10 @@ published K-L value. Proved; map: shortcut T.
 ***
 
 The format family audits the windowed level-3 counting format: an
-independent exact recomputation confirms the published bracket pins
-in both gauges and prices the C1 = 0 control, and the infeasibility
-theorem proves the control's ceiling by transfer-operator
-certificates, making the additive-budget price unconditional and
-two-sided. Together they fix exactly what the windowed format
-certifies and what it cannot.
+independent exact recomputation confirms L130's bracket pins in both
+gauges and prices the C1 = 0 control, and the infeasibility theorem
+proves the control's ceiling by transfer-operator certificates, making
+the additive-budget price unconditional and two-sided and placing the
+control's ceiling at least 0.001062 below the untruncated level-3
+value 0.6112620 printed by Krasikov and Lagarias. Together they fix
+exactly what the windowed format certifies and what it cannot.

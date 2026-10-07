@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:09:18Z
-updated: 2026-07-23T23:09:18Z
+updated: 2026-10-07T20:15:17Z
 ---
 
 # Proof of L262 (the slack-frontier law)
@@ -57,7 +57,7 @@ arrival v_1 -> 1 with 3 v_1 + c = 2^(g_1):
   not divisible by 3): the rest is a depth-R INTO-u chain of
   budget E - e_u. The entry letters e_u run over the odd letters
   >= 5 at c = -1 and the even letters >= 4 at c = +1 with
-  2^(e_u) = 1 mod 3 resp. -1 mod 3 filtered to non-leaf u --
+  2^(e_u) = -1 mod 3 resp. 1 mod 3 filtered to non-leaf u --
   entry-letter parity is itself a one-bit sign read.
 - v_1 divisible by 3: a LEAF -- it has no odd preimages (a
   preimage would need 2^e u' - c = 0 mod 3 with 3 | u', which

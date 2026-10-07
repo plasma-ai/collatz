@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:10:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:13:54Z
 ---
 
 # theory/g1_tower/L380_theorem_nd/_proof
@@ -60,7 +60,7 @@ t steps from x_s of depth >= t, values grow by at most (20/13) per
 step while v drops by 1 per step, so
 Phi(x_{s+t})/Phi(x_s) = (x_{s+t}/x_s)^24 2^{-15 t}
 <= ((20/13)^24 2^{-15})^t < 1 by certificate C6:
-**20^24 < 2^15 13^24** (exact integer; 24 log2(20/13) = 14.917...).
+**20^24 < 2^15 13^24** (exact integer; 24 log2(20/13) = 14.915...).
 Strict Phi-descent along climbs at the >= 13 floor — the exceptions
 {3, 7, 11} of the source frame are exactly the odd values below 13.
 
@@ -297,7 +297,7 @@ violating twin pair requires 8 (E_0 + N_2) <= 3 Dd, impossible for
 Dd <= 2 with k >= 1, and k = 0 dies as in R3. The surviving corner
 is priced, not killed: the analog of (I)-(II) leaves the sliver
 (24/17)(65 - 41 L3) A_2 < 9 Dd + 3 - 24 k - |SUM eps_-|, whose
-width is the C1 certificate slack 65 - 41 L3 ~ 0.0166. The scope is
+width is the C1 certificate slack 65 - 41 L3 ~ 0.0165. The scope is
 sharp: the recorded witness x_0 = 25104713858611985 (with class
 siblings x_0 + 2^57 and x_0 + 3 2^57) carries a qualifying
 consecutive twin anchor pair (0, 25) with counters

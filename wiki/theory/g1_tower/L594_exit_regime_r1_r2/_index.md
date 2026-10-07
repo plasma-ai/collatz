@@ -50,7 +50,7 @@ status: proved
 tier: 1
 depends_on: [L379, L577, L579, L428]
 created: 2026-07-30T02:55:00Z
-updated: 2026-09-18T08:31:34Z
+updated: 2026-10-07T20:21:10Z
 ---
 
 # theory/g1_tower/L594_exit_regime_r1_r2
@@ -170,11 +170,11 @@ in force in the order L577, L579, then L594, recorded here and on the
 cycle-2 filing page, and this row stands at tier 1 citing `grade.md`. The
 reviewed text is the current text of the statement: the statement field is
 unchanged since 2026-09-17T18:18:48Z (the lowering of 2026-09-17T20:31:07Z
-changed only standing prose and one tier gloss); `_proof.md` differs from
-the reviewed text only in the L379 tier gloss of its Setting line, which the
-lowering of 2026-09-17T20:31:07Z changed to read L379 as author-recorded --
-the gloss records the ledger as it stood at that lowering and is left as
-written, L379 being consumed at the standing on its own card. The reviewer's
+changed only standing prose and one tier gloss); in `_proof.md` only the
+L379 tier gloss of its Setting line has changed since the reviewed text: the
+lowering of 2026-09-17T20:31:07Z changed it to read L379 as author-recorded,
+and on 2026-10-07 it was restored to tier 1, the ledger's tier and the tier
+the reviewed text gave; no step of the proof changed. The reviewer's
 Findings 2-4 (wording repairs) are not applied; any such edit is a new
 revision. Flagged, not changed: `depends_on` lists L428 although the proof
 re-derives the cofactor law it cites from THEOREM U, so the edge is

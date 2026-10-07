@@ -31,7 +31,7 @@ status: proved
 tier: 0
 depends_on: [L73]
 created: 2026-07-23T16:35:30Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:12:46Z
 ---
 
 # theory/g0_cycles/L76_ray_padic_rigidity
@@ -92,7 +92,7 @@ digit-sum term.
 flows to new primes" counting consequences are developed in L79
 (per-prime window collinearity) and L80 (ray primitive-part
 effectivity), not here. Author-recorded (tier 0): no independent
-verification record (revision, scope, verdict) is retained under
+verification record (paths, date, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named
 here.
 
@@ -111,7 +111,7 @@ L80), not here. The open item is the independent verification record.
   recapped inline; machine evidence green on every prime of seven rays,
   both signs.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths,
+  verification contract, with its report (subject paths, date,
   verdict) and a distinct grader's grade retained under
   `evidence/verify/`.
 - [x] The withdrawn summed-lift overclaim is carried in corrected form:

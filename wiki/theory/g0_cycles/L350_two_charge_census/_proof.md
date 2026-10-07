@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:50:00Z
-updated: 2026-07-24T12:50:00Z
+updated: 2026-10-07T20:18:12Z
 ---
 
 # L350: proof
@@ -189,8 +189,9 @@ of both signs (exhibited in the evidence).
 ## 6. The realized census at the corner cell
 
 Over the full ensemble (125970 words), the seven statistic values of
-record, each also realized as a chain census through the bijection
-or the independent window scan of the evidence:
+record; the evidence realizes T(-1), T(3) and T(-13/3) as chain
+censuses through the bijection (the independent window scan runs
+only at the toy cells below):
 
     T(-1)  = 34264    (charges (1,1); all-positive)
     T(1)   = 152482   (charges (1,-1))
@@ -200,9 +201,10 @@ or the independent window scan of the evidence:
     T(9)   = 26952
     T(-13/3 mod p) = 35461   (charges (13,3); all-positive)
 
-with the (1,1) census resolving per denominator as 8 tuples at
-d' = 149 (one cyclic orbit cut at its 8 balanced phases), 32 at
-d' = 991, and 27102 at d' = q. At the toy cells (5,8) and (5,9) the
+with the (1,1) census holding, at three of the twelve divisors of
+q, 8 tuples at d' = 149 (one cyclic orbit cut at its 8 balanced
+phases), 32 at d' = 991, and 27102 at d' = q; the other 7122
+tuples lie at the remaining divisors. At the toy cells (5,8) and (5,9) the
 census equals the bijection image as a set, exhaustively, at all 44
 menu charge pairs; at (5,9) with charges (13,3) the census is 23
 with per-d' breakdown {5: 1, 151: 5, 755: 17}.

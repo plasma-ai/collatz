@@ -3,14 +3,16 @@ name: theory/wall/wallb
 desc: |
   The mixed-scale signed-functional door: shapes that read multiple
   2-adic scales with sign-dependent coefficients, run through a
-  kill-first admission bar before any theory. Holds the connector
-  and anchored-W2 endgame stratum: the s5 bar verdict, the
-  pre-payment ledger, the anchored depth-law chain (AW, DL, UC),
-  and the adopted AM-3 arrival-mantissa lock (L402).
+  kill-first admission bar before any theory. Holds the door-1
+  engine, the door-2/3 and door-4/5 strata, the value-law and
+  excursion strata, and the connector and anchored-W2 endgame
+  stratum: the s5 bar verdict, the pre-payment ledger, the anchored
+  depth-law chain (AW, DL, UC), and the AM-3 arrival-mantissa lock
+  (L402).
 tags: []
 sources: []
 created: 2026-07-23T22:24:20Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:29:29Z
 ---
 
 # theory/wall/wallb
@@ -21,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 order pair through the admission bar (L323), the connector-lane
 pre-payment ledger (L331), and the anchored theorem chain — the
 anchored depth law AW (L332), the deep-horn ladder law DL (L334),
-and the undercut ledger UC (L336) — and the adopted AM-3
+and the undercut ledger UC (L336) — and the AM-3
 arrival-mantissa lock (L402).
 
 [[theory/wall/wallb/d1/_index|d1/]]: The door-1 engine stratum: the theory acts of the mixed-scale
@@ -67,10 +69,14 @@ depth reads at sign-dependent shift sets — that escape the
 increment-vector-constancy kills binding fixed-finite-atom
 certificates, survive a kill-first admission bar (anchor family, jump
 pins, absorption window, kill-only pre-gates, evaluator cross-check),
-and force structure on integral orbits. The connector stratum below
-carries the endgame rows: the second admitted shape and its bar
+and force structure on integral orbits. The d1 stratum holds the
+theory acts on the first candidate R_A1; d2_d3 and d4_d5 hold the
+door-2 to door-5 instrument families with their obituaries; value_law
+holds the ladder/spine value law; and excursion holds the M1-G
+reduction, the excursion ledger and the diagonal break. The connector
+stratum carries the endgame rows: the second admitted shape and its bar
 verdict, the first theory act on it (the pre-payment ledger), the
 anchored-W2 theorem chain — the anchored depth law, the deep-horn
 ladder law, and the undercut ledger — that prices how a divergent
-orbit's deep anchor structure must fund itself, and the adopted AM-3
+orbit's deep anchor structure must fund itself, and the AM-3
 arrival-mantissa lock (L402).

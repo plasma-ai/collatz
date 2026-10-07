@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:12:25Z
 ---
 
 # theory/models_computation/L127_affine_annotation_kill/_proof
@@ -217,19 +217,22 @@ A companion composite statement — that the realized denominators
 d_p along any linear Parikh component of an automatic family with
 infinitely many valid words meet every residue class they touch
 infinitely often, with pairwise-distinct unbounded values,
-simultaneously for every modulus M — is CLOSED by
+simultaneously for every modulus M — is CLOSED for the m = 3 rigs
+(both signs, the denominator being sign-blind) by
 [[theory/models_computation/L108_denominator_realization/_index|L108]] (a
-sibling cluster's claim; its clause (iii-c) pumps a compatible period by
-its residue-period, and clauses (iii-a)/(iii-b) supply the
-admissible-set characterization and the unbounded-ones forcing).
+sibling cluster's claim; its clause (iii-c) pumps a compatible period
+supplied by (iii-a) by its residue-period from (iii-b), clause (ii)
+supplies the admissible-set characterization and clause (iv) the
+unbounded-ones forcing). L108 treats only d = 2^j - 3^a, so for odd
+m >= 5 the composite is not covered by it.
 The composite inherits the standing of L108; nothing on this page
 promotes it. Three binding consumption caveats on any use of L108
 here:
 
-- **(a) Word class.** L108's forcing clause assumes the
-  parity-prefix word class with validity m^{a_p} < 2^{|p|}, verified
-  compatible with this page's class; any generalization of the
-  class re-opens the forcing clause, not the pumping clause.
+- **(a) Word class.** L108's forcing clause (iv-b) assumes the
+  parity-prefix word class with validity 3^{a_p} < 2^{|p|}, verified
+  compatible with this page's class at m = 3; any generalization of
+  the class re-opens the forcing clause, not the pumping clause.
 - **(b) Realized set.** Along ONE component the realized residues
   form the orbit of a cyclic walk — possibly a PROPER subset of the
   admissible set A(M); every quantifier in the composite statement

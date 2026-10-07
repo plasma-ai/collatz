@@ -77,7 +77,7 @@ status: proved
 tier: 1
 depends_on: [L63]
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-18T21:05:00Z
+updated: 2026-10-07T20:18:47Z
 ---
 
 # theory/wall/drift/L259_packing_consumption_cadence
@@ -110,9 +110,9 @@ out. The reciprocal-R ledger (i) converts the cap into a budget on
 time-at-low-R — the currency in which dwell readings are priced. The
 6x identity (ii) locates the path-cap floor exactly six times above
 the demand coefficient: a demand bar forces the running maximum to
-cross its curve once per prefix, while packing forces the whole path
-to exceed the six-fold-higher curve in every long enough window. And
-the overshoot norm (iv) makes the commissioned question — does
+cross its curve once per prefix, while packing forces the path above
+the six-fold-higher curve somewhere in every long enough window. And
+the overshoot norm (iv) makes the cadence question — does
 packing bind tighter at the corrected cadence? — exact: the forced
 overshoot factor g(lambda) decreases in mark spacing, with certified
 brackets g(6) > 3 > g(10), so the factor-6 cadence forces a strictly
@@ -208,8 +208,11 @@ The acceptance applies to the statement field with its Conventions and
 Scope paragraphs, [_proof.md](_proof.md), `evidence/_index.md` and
 `evidence/main.py` as they stood on 2026-09-18, which are the current
 text: since that date this folder has changed only in this card's tier
-line, `updated:` stamp and body (Standing and Roadmap), the `verify/` row
-and `updated:` stamp in `evidence/_index.md`, and the added
+line, `updated:` stamp and body (Significance, Standing and Roadmap;
+on 2026-10-07 the Significance paragraph's window reading of (ii) and
+the first consumer note's A = 23/20 kill point were corrected in
+wording), the `verify/` row and `updated:` stamp in `evidence/_index.md`,
+and the added
 `evidence/verify/` record; when any finding's repair is made (the grade's
 fourth condition names adding p >= 1, extending the two-ahead scan to M =
 60 and replacing < 245 by <= 226), it is an edit to a reviewed byte
@@ -238,9 +241,11 @@ sub-threshold ladder and the threshold 2000/1649 silent to 2 x 10^4, and an
 exponent-seam leg moving the floor to k x 1000/4947 at cap exponent
 1 - 1/k for k = 4, 5, 8) -- left no retained record and conferred no tier.
 Two consumer notes stand: near-threshold path-cap kills fire at p* growing
-like the sixth power of the inverse margin (A = 23/20 already needs
-p* > 10^5) -- explicit and finite exactly as claimed, but not small, so a
-consumer wanting early kills must price its A well below the floor; and the
+like the sixth power of the inverse margin (A = 23/20 at j_0 = 1 first
+fires at p* = 232359 in the certified lower sums, the true first violation
+lying near 6.6 x 10^4) -- explicit and finite exactly as claimed, but not
+small, so a consumer wanting early kills must price its A well below the
+floor; and the
 on-data dwell-count check uses the upper enclosure, weaker than the
 display's exact-e form, the exact form following from the cap, which is
 checked on data in the stronger lower-enclosure shape. Doors judged: none

@@ -38,7 +38,7 @@ tier: 0
 depends_on:
   - L274
 created: 2026-07-24T12:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:22:45Z
 ---
 
 # theory/models_computation/L275_per_r_decider_artifact
@@ -72,8 +72,10 @@ records but cannot warrant. The automata, the fixture tables, and
 the floor certificates stay with the earlier record and are not
 ported; clause (4)'s independence caveat is the source's own and
 is preserved verbatim because it bounds what the certificates
-prove. The |Real_r| ranges in clause (5) reflect the source's
-minimization runs (two runs bracketing 45/46 and 156/158).
+prove. The ranges in clause (5) are the two signs, not two runs:
+the minimized automata have 5, 13, 46 and 158 states at c = -1 and
+5, 13, 45 and 156 at c = +1, as L274's evidence records; |Real_r|
+there counts automaton states, Real_r^c itself being infinite.
 
 **Area frame.** [[theory/models_computation/_index|The models_computation
 chapter frames the definability lane's artifact row: the per-r
@@ -90,13 +92,18 @@ cycles are exactly the three known c = -1 cycles and the trivial
 c = +1 cycle; exact integers throughout (exit 0 = green; ~10 s
 quick, ~2 min full). The automaton's no-length-cap verdict is
 adopted at recorded standing; re-proving it here means porting the
-decider -- the promotion path, not claimed by this filing.
+decider -- the promotion path, not claimed by this filing. L274's
+Lemma CYC-A and its machine leg decide the same cycle face at
+m <= 7 in-tree without a length cap (a finite A-range at c = -1, an
+A-free anchor bound at c = +1), at L274's tier 0; this filing does
+not rest clause (3) on it.
 
 **Standing.** Clause (3) corroborated in-tree on the bounded
 census above; all clauses adopted from the source row of record at
 its recorded standing. Recorded by the filing author (tier 0).
-Consumers: L284's definability-corpus read; L274's artifact
-pointer.
+Consumer: L284's definability-corpus read. On 2026-10-07 the
+statement note on clause (5) was corrected: its ranges are the two
+signs' minimized state counts, not two minimization runs.
 
 ## Roadmap
 

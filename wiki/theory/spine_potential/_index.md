@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-10-07T19:42:34Z
+updated: 2026-10-07T20:22:08Z
 ---
 
 # theory/spine_potential
@@ -336,12 +336,26 @@ lock-in ([[theory/spine_potential/L112_germ_channel_lockin/_index|L112]]), the S
 wedge price ([[theory/spine_potential/L142_syracuse_wedge_price/_index|L142]]), and the
 negation-mirror transfer -- the family line's outer fence
 ([[theory/spine_potential/L143_negation_mirror_transfer/_index|L143]]) -- are proved,
-the wedge price additionally kernel-checked (`Collatz.L142.claim`), all of them
-author-recorded at tier 0. All filed claims carry green machine evidence.
+the identity and the wedge price additionally kernel-checked
+(`Collatz.L92.claim`, `Collatz.L142.claim`); L93 stands at tier 1 on the
+refutation review filed under its `evidence/verify/`, and the other four are
+author-recorded at tier 0. The claims named above carry green machine
+evidence. The later rows -- the halving realizer and the occupancy line
+([[theory/spine_potential/L606_halving_realizer_correctness/_index|L606]]-[[theory/spine_potential/L609_lifetime_occupancy_density/_index|L609]],
+whose evidence lives under the `derivation/evidence/` packages their cards
+name), the Garcia-Tal floor
+([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], kernel triple
+`Collatz.L683.claim`), the tape forms
+([[theory/spine_potential/L684_tape_form_cycle_shell/_index|L684]]-[[theory/spine_potential/L689_tape_form_conjecture/_index|L689]])
+and the keyhole and bare-spine rows
+([[theory/spine_potential/L690_keyhole_ladder_rigidity/_index|L690]]-[[theory/spine_potential/L694_bare_spine_composition/_index|L694]])
+-- are proved and author-recorded at tier 0; the keyhole iff
+([[theory/spine_potential/L714_keyhole_form_conjecture/_index|L714]]) is open.
 
 **What remains.** No claim of the area is unfiled. What remains is
 carried on the claims' own pages: the three kill shells and the
-divergence disjunction (L526-L529), open statements by design;
+divergence shell (L526-L529), open statements by design; the
+keyhole iff (L714), open on its bridge obligation;
 the honest doors out of the closed certificate family --
 adaptive rules over unbounded families reading non-symbol structure,
 positional and mixed-adic potentials, value-reading rules -- and the

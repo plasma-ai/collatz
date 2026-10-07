@@ -25,7 +25,7 @@ tier: 0
 lean:
 depends_on: [L529, L601]
 created: 2026-07-31T03:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:12:25Z
 ---
 
 # theory/spine_potential/L685_tape_form_divergence_shell
@@ -40,11 +40,13 @@ canonical seeds and the all-even/all-ones DIV* boundary words.
 ## Significance
 
 This is the assembled divergence iff-component in unrestricted word
-coordinates: L529 has no orbit quantifier on the tape side.
+coordinates: the tape form of L529 has no orbit quantifier.
 
 ## Proof
 
-The proof is the Lean theorem named in the `lean:` field. If [[theory/spine_potential/L529_no_divergent_orbit/_index|L529]] holds and a
+The proof is the Lean theorem `Collatz.L601.l529_iff_divStarTapeForm` (the
+card's own `lean:` field is empty; see Current standing). If
+[[theory/spine_potential/L529_no_divergent_orbit/_index|L529]] holds and a
 word satisfies DIV* while \(\nu(w)\) has finite binary support, the
 localization theorem realizes the word by a natural number \(n\). DIV* excludes
 \(n=0\) (the all-even word has scale \(2^{-N}\)), hence \(n\ge1\), and the

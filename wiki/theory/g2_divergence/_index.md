@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-10-07T19:42:34Z
+updated: 2026-10-07T20:29:29Z
 ---
 
 # theory/g2_divergence
@@ -50,8 +50,9 @@ conditional branch template.
 
 [[theory/g2_divergence/L418_deep_funnel_identification/_index|L418_deep_funnel_identification/]]: L418 — REFUTED AS WRITTEN: its predicate that no quoted input
 except L402 has a claim card of its own here is false because
-L543--L545 stand at tier 0. The mathematical core is not refuted;
-qualified successor: L567.
+L543--L545 stand at tier 0; its one-object identification was
+also refuted as stated, in L567's verification; L567 carries only
+the re-scoped identity, obstruction and conditional transfer.
 
 [[theory/g2_divergence/L419_coset_minimum_reduction/_index|L419_coset_minimum_reduction/]]: L419 — REFUTED AS WRITTEN: its blanket predicate that no quoted
 input has a claim card of its own here is false for the kernel
@@ -190,13 +191,15 @@ fidelity, tier 2.
 ladder: B's skeleton and floor, the parity-word calculus above it,
 and root-uniform lower bounds on backward-tree growth.
 
-[[theory/g2_divergence/b2/_index|b2/]]: The class-A statistics no-go suite: statistical axioms for orbit
-statistics, the T-minus kill, itinerary rigidity, and the witnesses
-showing statistics alone cannot bound the bad set.
+[[theory/g2_divergence/b2/_index|b2/]]: The class-A statistics no-go suite: the class-A axioms and their
+Tao-grade extension, the T-minus kill, itinerary rigidity, and the
+witnesses showing that axiom-grade statistics exclude neither
+cycles nor divergence and bound no model bad set.
 
-[[theory/g2_divergence/bx/_index|bx/]]: The BX backward-explosion package: the backward tree's phase
-engines and the counting-grade no-go -- what backward growth alone
-can and cannot certify.
+[[theory/g2_divergence/bx/_index|bx/]]: The BX backward-explosion package: the backward package with its
+ancestry floors, the level-2 and level-3 phase engines with their
+format ceilings, the W-SAT engine witness, and the counting-grade
+no-go for the Ax1-Ax3 counting inputs.
 
 [[theory/g2_divergence/c1/_index|c1/]]: The exact backward tree: preimage characterization, the ancestry
 graph, the odd-children rotation and its equidistribution, the
@@ -206,21 +209,23 @@ child-count identity, and the cover program.
 certified growth exponents, and the negation-transfer isomorphism
 with its standing falsifier.
 
-[[theory/g2_divergence/cyc/_index|cyc/]]: The cycle face of B: continued-fraction pins and firing maps for
-minimal cycle counts, the lambda enclosure, and the both-signs
-corner duties -- what excludes nontrivial cycles band by band.
+[[theory/g2_divergence/cyc/_index|cyc/]]: The cycle face of B: the repaired best-approximation pin and its
+firing map over the number m of cycle minima, the both-signs block
+duty and the reductions at the m = 92 corner cell -- word-class
+exclusions and reductions that remove no wedge cell.
 
 [[theory/g2_divergence/div/_index|div/]]: The DIV-close lane: crash tables and basin absorption, the
 reciprocal-sum floor program, and the kernel run-count law -- the
 direct attack on emptying the divergent set.
 
 [[theory/g2_divergence/gf/_index|gf/]]: The orbit generating-function lane: rational generating functions
-force eventual periodicity (the Bell--Lagarias resolution), the
-pinning package, and the analytic-family framework that prices the
-transcendence route to divergence.
+force eventual periodicity (the Bell--Lagarias resolution), and the
+pinning package and Hankel first-order cap, the wall theorems that
+record why the transcendence route to divergence stalls.
 
 [[theory/g2_divergence/kl/_index|kl/]]: The S_W/KL interlock: the full S_W package, the KL-Count
-interlock, Q(KL) routing, and KL-profile transport.
+interlock, Q(KL) routing, KL-profile transport, and the
+positive-density second basin of S_W.
 
 [[theory/g2_divergence/realization/_index|realization/]]: Realization barriers: windowed-subtree, shunt-ray, and level-2/3
 density barriers, and the joint involution tying one negation
@@ -264,8 +269,9 @@ sums and occupancy) or never cofinally tame (CARRY: value escape riding
 supercritical carries). The decomposition is recorded working advice, not
 a theorem: the reciprocal-sum floor is proved sufficient for kill(DIV),
 and the converse direction is an honest, named gap. The DIV face's
-program is the reciprocal-sum floor lane filed among this area's open
-claims, with its board objects filed beside it — the exact factorization
+program is the reciprocal-sum floor lane, whose open items ride doors on
+this area's claims, with its board objects filed beside it — the exact
+factorization
 ([[theory/g2_divergence/L393_exact_factorization/_index|L393]]) and the
 conditional KS-mass cashing lemma
 ([[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]], refuted
@@ -294,8 +300,9 @@ nonempty iff some seed above the machine-verified floor never reaches 1;
 divergent orbits visit injectively and tend to infinity
 ([[theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]]); parity words
 above the verification floor carry no consecutive-odd factor and obey
-exact drift identities, with odd-density window liminf at least log 2 /
-log 6 ([[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]);
+exact drift identities, with odd-density liminf at least log 2 / log 6
+on divergent orbits
+([[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]);
 divergent orbits have aperiodic parity words
 ([[theory/g2_divergence/b1/L11_divergent_aperiodic_parity/_index|L11]]). On
 this base sits the predecessor-pressure ladder: every admissible root
@@ -323,9 +330,11 @@ one route to the closing inequality, and the KL-profile transport wall
 no uniform-theta backward floor at any exponent separates the genuine
 map from class members carrying dense bad sets — the exponent-complete
 wall of the counting method. The faces-only pessimal-exponent inventory
-([[theory/g2_divergence/b1/L150_faces_only_pessimal_exponent/_index|L150]],
-[[theory/g2_divergence/b1/L161_true_pessimal_exponent/_index|L161]]) prices the
-ladder's endgame, with the canonical pessimal fence
+([[theory/g2_divergence/b1/L150_faces_only_pessimal_exponent/_index|L150]];
+the refuted
+[[theory/g2_divergence/b1/L161_true_pessimal_exponent/_index|L161]] keeps only
+its certificate layer) prices the ladder's endgame, with the canonical
+pessimal fence
 ([[theory/g2_divergence/b1/L173_canonical_pessimal_fence/_index|L173]]) pinning
 the safe certified margin, and the odd-step size law
 ([[theory/g2_divergence/b1/L105_odd_step_size_law/_index|L105]]) records both a
@@ -503,12 +512,15 @@ odd-density excess. The reformulations the framework yields are
 zero-compression and conceded as such: the conjecture is equivalent to
 (1 - z^3) F_n being a polynomial for all n, and to an Abel-mean identity
 at 7/3. The attribution ledger is binding on any use of the classical
-literature: F_n is exactly the [[../library/berg_meinardus_1994_functional_equations/_index|Berg--Meinardus series h_n (card
-claims checked)]] and their
-functional equation is the z-transform of the shift recursion; the
-Berg--Meinardus Theorem-4 packaging holds for the SHORTENED map only --
-its charter-norm version is false as classically stated, with witness
-n = 3 -- so every quotation must carry the twist; Opfer's claimed proof
+literature: read at the shortened normalization, F_n is the
+[[../library/berg_meinardus_1994_functional_equations/_index|Berg--Meinardus orbit series g_n (card
+claims checked)]] of the shortened map t -- for the charter map the two
+series differ, the charter orbit inserting an even value after each odd
+one -- and their functional equations (25)-(26) are the z-transform of
+the shift recursion for g_n; Berg--Meinardus state Theorem 4 for the
+shortened map only, and its charter-norm version, which the print does
+not write, is false with witness n = 3 at this chapter's own standing --
+so every quotation must carry the twist; Opfer's claimed proof
 fails at the solution-space step and is cited only as a trap warning;
 and the only PROVED Collatz natural boundaries in the literature are the
 Bell--Lagarias inverse-orbit series, not the forward family. One banked
@@ -548,7 +560,7 @@ corner-reduction theorem with its conditionality named — the
 continued-fraction end of the divergence ledger.
 
 Two recorded instruments of that corner are summarized here — the first
-now minted as a filed row, the second surviving at framing grade because
+minted as a filed row, the second surviving at framing grade because
 no filed claim owns it. The WEDGE CENSUS (the route-4 pin, minted as
 [[theory/g0_cycles/L238_wedge_census_pin/_index|L238]] — an out-of-area row:
 the census is cycle-side duty ledger): modulo the wedge's graded inputs
@@ -563,7 +575,7 @@ removes no cells, and it certifies that per-cell closure of the wedge
 cannot terminate without a size bound capping m — any future
 counting-door proposal must treat this list as its target. The RUNG
 STAIRCASE (the floor-transport cascade): exact death prices X*(m) — the
-least verified floor that closes rung m — minted for m = 93..105 (X*(92)
+least verified floor that closes rung m — computed for m = 93..105 (X*(92)
 reproduces the corner corollary's integer exactly; the corner regime
 93..101 pays a linear tax of ~6.7e21 per rung at binding cell q_43, and
 the price cliffs by ~5 bits at m = 102 when the binding cell moves to
@@ -586,7 +598,8 @@ its rows hold no filed ids, the summary here is legal at framing grade
 only, and any filing that needs a staircase price at proof-chain grade
 must first mint the row as its own claim.
 
-**The open front.** The area's open claims carry the live programs. The
+**The open front.** The area files no open claim; its live programs ride
+open doors on its claims. The
 reciprocal-sum floor lane (DIV-CLOSE) has its equivalence package
 ([[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]])
 anchoring its packing caps and occupancy criterion, its two-sided
@@ -601,8 +614,8 @@ Alongside it run the generating-function leverage question — where one
 recorded hunt was never executed and its banked obstruction, the
 slow-renewal mechanism the natural-boundary lane records above, still
 gates the upper-endpoint window contraction — the observatory's
-concentration program, the level-4 lock, and the zeta splice, each filed
-with honest open status and its doors, including the doors inherited
+concentration program, the level-4 lock, and the zeta splice, each
+carried with honest open status on its doors, including the doors inherited
 from the corpus's recorded research pushes on the DIV and CARRY faces. On
 the G2'-Z lane the proved core is already in place: the fence sentence
 ([[theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]]) closes the
@@ -658,7 +671,9 @@ the entry/crossing run ledger
 ([[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]]),
 these twelve on the refutation reviews filed under their `evidence/verify/`,
 the regular-variation capacity package
-([[theory/g2_divergence/L585_regular_variation_capacity_package/_index|L585]])
+([[theory/g2_divergence/L585_regular_variation_capacity_package/_index|L585]],
+its row marked stale since 2026-10-02, so that its tier 1 no longer
+warrants verified standing until a re-verification)
 on its adopted verification record, whose fresh-context report and grading
 record are retained under its `evidence/verify/`, and the circle-pinning
 run-count law

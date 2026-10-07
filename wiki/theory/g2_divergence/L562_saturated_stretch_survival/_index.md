@@ -63,7 +63,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:17:23Z
 ---
 
 # theory/g2_divergence/L562_saturated_stretch_survival
@@ -124,8 +124,8 @@ density statement, or consequence for Collatz divergence.  The fixed point
 \(1\) is deliberately outside the non-boundary re-entry clause; otherwise
 \(5,1,1,1,\ldots\) destroys the consecutive bound.
 
-**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter records this
-as a local binary-language survival law, not as a divergence mechanism]].
+**Area frame.** Within [[theory/g2_divergence/_index|the g2_divergence chapter]]
+this is a local binary-language survival law, not a divergence mechanism.
 
 **Standing and provenance.** Author-recorded (tier 0): no report or grade of
 an independent verification is retained under `evidence/verify/`; what is
@@ -137,12 +137,12 @@ finite corroboration and have not been substituted for proof.
 
 **The described review.**  This card describes a review whose report and grade
 are retained nowhere in this repository or its history: the commissioning
-manager graded the report of an isolated fresh-context verifier (label
-`verify_l562`) against the whole five-clause row plus its fences, frozen on
-2026-07-27.  The verifier was charged to refute; it read only bytes extracted
-from the tree of that date by `git archive`, was isolated from the author
-throughout, and shared no primitive with the author leg.  Its verdict was
-**refutation-failed**, and the grade recorded the report contract-complete.
+manager graded the report of an isolated fresh-context verifier against the
+whole five-clause row plus its fences, frozen on 2026-07-27.  The verifier was
+charged to refute; it read only bytes extracted from the tree of that date by
+`git archive`, was isolated from the author throughout, and shared no
+primitive with the author leg.  Its verdict was **refutation-failed**, and the
+grade recorded the report contract-complete.
 
 Clause (d) was adjudicated in its proved parse,
 \[
@@ -172,10 +172,11 @@ corroboration leg `independent_nuclei.py`, and the commissioner's disposition
 note (subject pin, verdict, grade outcome).  Both programs are legs, not a
 report; the disposition is the commissioner's paraphrase, not the report or a
 grade document, and its sentence that the filing promotes L562 to tier 1
-describes that filing, not present standing (as of 2026-09-18 the row read
-tier 1); and the verifier's report itself — its subject block, independence
-section and parts (a)–(e) — is retained nowhere in the tree or its history,
-nor is any countersign.  The grading leg's docstring speaks of
+describes that filing, not present standing (the row read tier 1 as of
+2026-09-18 and was lowered to tier 0 for want of a retained record); and the
+verifier's report itself — its subject block, independence section and parts
+(a)–(e) — is retained nowhere in the tree or its history, nor is any
+countersign.  The grading leg's docstring speaks of
 "the SEAM IDENTITY that carries my proof", so by its own words the grader was
 the proof's author, not a grader distinct from author and reviewer as the tier
 law requires.  The text of 2026-07-27 is not in this repository's history; the

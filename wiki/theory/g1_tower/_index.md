@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-10-07T19:29:09Z
+updated: 2026-10-07T20:29:29Z
 ---
 
 # theory/g1_tower
@@ -291,11 +291,12 @@ Map: T.
 [[theory/g1_tower/L603_collapse_no_cancellation/_index|L603_collapse_no_cancellation/]]: L603 (the collapse no-cancellation theorem): for every positive
 eventually quasi-affine block schedule, the aggregated coefficient
 of every q^Z orbit of the Tschakaloff collapse is nonzero — ell IS
-the orbit count, unconditionally. Two elementary steps: valuation
-ordering within a level; a forced split across two levels. Both
-point-count levers shut. The 3-adic half IS satisfiable alone — the
-obstruction is positivity of the depth intercepts. No irrationality
-content. Candidate proof. Map: T.
+the orbit count, unconditionally. Three elementary steps: orbits
+span at most two levels; 2-adic valuation ordering within a level;
+a forced split across two levels. Both point-count levers shut, the
+regrouping one on the ramp lead's R2. The 3-adic half IS satisfiable
+alone — the obstruction is positivity of the depth intercepts. No
+irrationality content. Candidate proof. Map: T.
 
 [[theory/g1_tower/L604_toll_transfer_seed_lift/_index|L604_toll_transfer_seed_lift/]]: L604 (the toll-transfer seed-lift law): a parity prefix containing
 1^d 0^g 1^d' at time t pins H = (T^t(M)+1)/2^d to the least toll
@@ -422,14 +423,15 @@ nothing is claimed: above-fence honesty is a standing obligation of the
 area, not a footnote.
 
 **The return-side collapse.** Below the fences the return side closes
-channel by channel. The u = 1 channel dies at square-root-of-height cost:
+channel by channel. The u = 1 channel is priced at square-root-of-height
+cost:
 the exact PW coverage law O*E > 2^F * ln2/57 at floor 2^F, with kappa = 57
 integer-optimal ([[theory/g1_tower/L376_no_u1_return_pw/_index|L376]]),
 joins THEOREM SQ and THEOREM GU — the u = 1 residual collapse
 ([[theory/g1_tower/L377_u1_residual_collapse/_index|L377]]) — and their
-AM-GM composition prices every u = 1
-return at window length N > c*sqrt(X_f), c in [0.11, 0.22]
-([[theory/g1_tower/L426_sqrt_recycling_cost/_index|L426]]). Each
+AM-GM composition, filed as the open composition claim
+[[theory/g1_tower/L426_sqrt_recycling_cost/_index|L426]], would price every
+u = 1 return at window length N > c*sqrt(X_f), c in [0.11, 0.22]. Each
 fixed ratio u != 1 recurs at most finitely often: off the exceptional set
 K5 the collar kills all events once the tail outgrows its scale, and on the
 at-most-217 exceptional odd counts a fixed ratio forces a fixed positive
@@ -439,8 +441,8 @@ returns are empty outright
 ([[theory/g1_tower/L378_consecutive_germ_empty/_index|L378]]), and long-range
 germ returns are priced at rate X^{-1/2} with the polynomial-quantum
 ceiling saturated — no
-EIM-genre zero law exists for them. The recycling funnel composes these
-into the area's organizing reduction
+EIM-genre zero law exists for them. The recycling funnel, an open
+composition claim, composes these into the area's organizing reduction
 ([[theory/g1_tower/L427_recycling_funnel/_index|L427]]): every bounded-novelty
 return channel below the fences is dead, finite, or rate-priced, so the
 return side reduces to the fiber-threading residual
@@ -451,20 +453,28 @@ item of whether deep-top forces mantissa returns or bounded height
 along a subsequence — and the above-fence boundary.
 
 **The depth side: self-tuning and the shared ledger.** THEOREM U
-([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]])
-identifies what depth production is: H1 is equivalent to the anchor stream
-(m_k, d_k) of the orbit self-tuning into ever-deeper 2-adic cosets, coset
-depths tending to infinity. The tuning stream is forced perpetually
-fresh — no frozen
+([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]), the unified
+hop identity, makes each hop of the anchor stream (m_k, d_k) a 2-adic coset
+demand. The open composition claim
+[[theory/g1_tower/L428_shared_break_ledger/_index|L428]] states, via THEOREM U
+and the anchor-clearance reduction
+([[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]), that H1 is
+equivalent to the stream self-tuning so that the clearance tends to
+infinity along pd anchors — a statement on the clearance, not the depths:
+over the structural hop laws, anchor depths tending to infinity does not
+entail it. The stream's freshness is priced, never free — no frozen
 mantissa across consecutive deep points
-([[theory/g1_tower/L378_consecutive_germ_empty/_index|L378]]), zero carry
-freedom at deep arrivals ([[theory/g1_tower/L381_u2_collar/_index|L381]]) — and
-the resulting break ledger is a shared G0/G1 object
-([[theory/g1_tower/L428_shared_break_ledger/_index|L428]]): closed on cycles by
-the ledger identity, open on divergent orbits
-as a recurrence demand. The named missing object of the depth side is the
-divergent-side window-ledger demand law — no claim of the corpus bounds
-the rate at which a divergent orbit may self-tune.
+([[theory/g1_tower/L378_consecutive_germ_empty/_index|L378]]), while the
+anchor stream can still freeze a mantissa at the cofactor-law price,
+and zero carry freedom at deep arrivals within the lock regime of
+[[theory/g1_tower/L381_u2_collar/_index|L381]] — and the resulting break
+ledger is a shared G0/G1 object (L428): closed on cycles by the ledger
+identity, open on divergent orbits as a recurrence demand. The named
+missing object of the depth side is the divergent-side window-ledger
+demand law — no claim of the corpus bounds the rate at which a divergent
+orbit may self-tune on its surviving face; the first fragment,
+[[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]], excludes
+an anchor tail self-tuning on bounded gaps with a bounded mantissa bank.
 
 **The deep top.** Deep-top pricing
 ([[theory/g1_tower/L380_theorem_nd/_index|L380]]) closes the ND front — the repay

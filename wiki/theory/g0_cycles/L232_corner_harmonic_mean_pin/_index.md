@@ -32,7 +32,7 @@ status: proved
 tier: 0
 depends_on: [L229]
 created: 2026-07-23T17:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:26Z
 ---
 
 # theory/g0_cycles/L232_corner_harmonic_mean_pin
@@ -112,10 +112,12 @@ independent verification record (revision, scope, verdict) is retained
 under `evidence/verify/`; the standing rests on the proof and evidence
 named here.
 
-**Literature.** [[../library/barina_2020_convergence_verification/_index|The cycles shelf's
-Barina card grounds the C2 floor pin the pin clause consumes]] --
-its only non-claim input; every other quantity at the fixed cell is
-an exactly computed number.
+**Literature.** [[../library/barina_2025_improved_verification_limit/_index|The
+Barina 2025 card grounds the C2 floor pin the pin clause consumes]]
+(Section 6 with Table 10, dated 2025-01-15: every positive start below
+2^71 reaches 1; computation not rerun; the 2020 report, coverage below
+2^68, does not supply this floor) -- its only non-claim input; every
+other quantity at the fixed cell is an exactly computed number.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the second corner corollary of the W92* crown: the

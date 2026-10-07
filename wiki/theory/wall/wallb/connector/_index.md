@@ -5,12 +5,12 @@ desc: |
   order pair through the admission bar (L323), the connector-lane
   pre-payment ledger (L331), and the anchored theorem chain — the
   anchored depth law AW (L332), the deep-horn ladder law DL (L334),
-  and the undercut ledger UC (L336) — and the adopted AM-3
+  and the undercut ledger UC (L336) — and the AM-3
   arrival-mantissa lock (L402).
 tags: []
 sources: []
 created: 2026-07-23T22:24:20Z
-updated: 2026-09-17T18:00:24Z
+updated: 2026-10-07T20:21:15Z
 ---
 
 # theory/wall/wallb/connector
@@ -88,9 +88,11 @@ pd-free climb, a tight future, and an escalating repay (the anchored
 depth law, L332); the repay obeys exact headroom bookkeeping that
 expels the all-ones family and forces undercut events on deep-cofinal
 orbits (the deep-horn ladder law, L334); and the undercut itself is
-priced by an exactly linear y-form ledger whose only funding channel
-is deep arrivals (the undercut ledger, L336); and the adopted AM-3
-arrival-mantissa lock (L402) rides the same anchored lane, typing
+priced by a y-form ledger, exactly linear along climbs, whose only
+funding channel is deep arrivals (the undercut ledger, L336); and the
+AM-3 arrival-mantissa lock (L402) rides the same anchored lane, typing
 that lane's residual — every arrival mantissa is word-determined
 and, past an explicit threshold, canonical, so the open recurrence
-question is x2-x3 coset equidistribution, never exotic mantissas.
+question is x2-x3 coset equidistribution, never exotic mantissas
+(word-determination is checked in-tree; the canonicalization and
+the typing are author-recorded).

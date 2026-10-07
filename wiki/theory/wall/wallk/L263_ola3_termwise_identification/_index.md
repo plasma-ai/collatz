@@ -3,12 +3,11 @@ name: theory/wall/wallk/L263_ola3_termwise_identification
 desc: |
   L263 (OLA-3 closed; identification/bookkeeping genre): the
   faces-only inventory increment IS the channel generation term --
-  appending letter e to a depth-i formal word appends
-  3^(i-1) 2^(placement) to rho, so the mass factor
-  3^theta 2^(-theta e) is the counting shadow of the rho placement
-  ladder; kill-smallest = termwise minimum, exact; the critical
-  bracket theta* in (407/1024, 408/1024) certified at 2^-160; the
-  inventory never reads c. Proved; formal-word algebra, no
+  appending letter e at generation i sends rho -> 2^e rho + 3^(i-1),
+  so the mass factor 3^theta 2^(-theta e) is the counting shadow of
+  the rho placement ladder; kill-smallest = termwise minimum, exact;
+  the critical bracket theta* in (407/1024, 408/1024) certified at
+  2^-160; the inventory never reads c. Proved; formal-word algebra, no
   realizability claimed.
 tags: []
 sources: []
@@ -83,7 +82,7 @@ status: proved
 tier: 0
 depends_on: [L223]
 created: 2026-07-23T22:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:19:54Z
 ---
 
 # theory/wall/wallk/L263_ola3_termwise_identification
@@ -190,7 +189,13 @@ bijection counts at depth <= 4 and E <= 40, and the six
 certified bracket comparisons at precision 2^-160 (both endpoints
 for kill-smallest; both alternatives supercritical at the bracket
 top and at 27/64) -- exact integer and rational arithmetic
-throughout. The grade is the author's (tier 0).
+throughout. The grade is the author's (tier 0). Two index slips in
+clause (1) of the statement are recorded for adjudication
+(2026-10-07): under the append recursion the term born at generation
+i is 3^(i-1), carrying 2^(e_(i+1) + ... + e_r) in the finished word,
+not 3^(i-1) 2^(S_(i-1)); and the reversed-word prefix form the proof
+and evidence check is sum_(j=1..r) 3^(r-j) 2^(S'_(j-1)), S' the prefix
+sums of the reversed word.
 
 ## Roadmap
 

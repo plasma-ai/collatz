@@ -62,7 +62,7 @@ tier: 0
 depends_on:
   - L108
 created: 2026-07-23T17:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:12:25Z
 ---
 
 # theory/models_computation/L127_affine_annotation_kill
@@ -161,8 +161,11 @@ sibling claim. The TYPE gate and the composite leg-(iii) status
 [[theory/models_computation/L108_denominator_realization/_index|L108]]
 under three binding caveats — the only content
 behind this page's depends_on) are standing assessments recorded in
-_proof.md secs. 5-6; the lemma itself never uses L108. Machine
-evidence green in quick and full modes. Author-recorded at tier 0.
+_proof.md secs. 5-6; the lemma itself never uses L108. On 2026-10-07
+sec. 6 was corrected to scope the L108-closed composite to the m = 3
+rigs, the only step data L108 treats, and to cite L108's clauses by
+their own labels. Machine evidence green in quick and full modes.
+Author-recorded at tier 0.
 An independent fresh-context verification pass, frozen before any
 author surface was read, is described here as having rebuilt the
 base layer from scratch (its
@@ -177,7 +180,7 @@ beyond the committed grid) across eight rigs including (7, -1) and
 (11, +1); its census reproduced the 64 infeasible mod-4 signature
 cells, replicated the committed-shape honesty exhibit (the third j
 is load-bearing), caught all planted mutations, and confirmed the
-b = -1 degenerate-stratum boundary now recorded in the statement —
+b = -1 degenerate-stratum boundary recorded in the statement —
 its first heavy pools landed all-degenerate strata and correctly
 found no certificate until both g parities were probed, the
 distinct-slopes clause doing real work. The dependency audit

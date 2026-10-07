@@ -40,7 +40,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T16:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:12:46Z
 ---
 
 # theory/g0_cycles/L59_unipotent_transfer_matrix_identity
@@ -101,7 +101,7 @@ commutative ring, and the group-ring transport is formal. The identity's
 value is wholly computational-structural; open questions live
 downstream, in what the residue distributions are used to exclude (L84,
 L85). Author-recorded (tier 0): no independent verification record
-(revision, scope, verdict) is retained under `evidence/verify/`; the
+(paths, date, scope, verdict) is retained under `evidence/verify/`; the
 standing rests on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
@@ -118,7 +118,7 @@ live downstream, in what the residue distributions are used to exclude
 - [x] Proved over any commutative ring; the group-ring transport is
   formal and the O(nkp) census dynamic program is exact.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths,
+  verification contract, with its report (subject paths, date,
   verdict) and a distinct grader's grade retained under
   `evidence/verify/`.
 - [x] Evidence green: DP versus full enumeration on the 45 rung-prime

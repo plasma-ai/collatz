@@ -2,11 +2,12 @@
 name: theory/g2_divergence/kl
 desc: |
   The S_W/KL interlock: the full S_W package, the KL-Count
-  interlock, Q(KL) routing, and KL-profile transport.
+  interlock, Q(KL) routing, KL-profile transport, and the
+  positive-density second basin of S_W.
 tags: []
 sources: []
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-09T05:08:31Z
+updated: 2026-10-07T20:18:42Z
 ---
 
 # theory/g2_divergence/kl
@@ -59,5 +60,8 @@ member S_W.
 
 The kl family is the interlock line between the S_W witness
 families and the KL counting machinery: the full S_W package, the
-KL-Count interlock, the routing of Q(KL), and the transport of KL
-profiles across formalisms.
+KL-Count interlock, the routing of Q(KL), the transport of KL
+profiles across formalisms, and the positive-density second basin
+of S_W (L716), which answers L101's literal routing question in
+that model at every finite K >= 2 and at infinity, conditional on
+L715's counting bound.

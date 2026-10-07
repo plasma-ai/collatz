@@ -55,7 +55,7 @@ status: proved
 tier: 0
 depends_on: [L183]
 created: 2026-07-24T12:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:51Z
 ---
 
 # theory/g0_cycles/L351_spine_hover_root_kills
@@ -112,15 +112,24 @@ pin is one dyadic valuation at the minimum, R3-1(b) is exact
 integer algebra plus that pin, the master identity is the affine
 expansion of both orbits, the twin-flow recursion is a two-line
 telescoping of S_x, and the S-bridge is the segment form of the
-same expansion. `evidence/main.py` re-verifies everything in exact
-integers and rationals (no floats): the ray table, the kill sweep,
-the identity and both defect flows along sampled orbits, and the
-S-bridge readings. ~0.2 s quick, ~1.5 s full.
+same expansion. `evidence/main.py` re-verifies in exact integers
+and rationals (no floats) the ray table, the kill sweep, the
+identity and both defect flows along sampled orbits, and the
+S-bridge segment and hover-root readings; it does not check the
+full-cycle closure form. ~0.2 s quick, ~1.5 s full.
 
 **Standing.** Recorded by its author (tier 0): proofs
 self-contained in [_proof.md](_proof.md) modulo the cited L183 root
 box (consumed only by the uniqueness rider), evidence green in both
-modes, awaiting an independent adversarial pass.
+modes, awaiting an independent adversarial pass. The L183 card,
+proof and evidence (Hercher Theorem 21 repair) define no root box,
+so the uniqueness rider has no located premise (noted 2026-10-07).
+The full-cycle closure form leaves Delta undefined; read with
+Delta = 2^{p'} - 3^{q'} it misses a term, since closing the y-orbit
+alone gives 3^{q'} N + S_y(q') = 2^k x_min Delta + 2^{p'} N (at the
+trivial cycle with k = 1, N = -1 the left side is -2 and
+2^k x_min Delta is 2), and the clause awaits adjudication (noted
+2026-10-07).
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as an RC-0 dependency bundle converted to a claim: the

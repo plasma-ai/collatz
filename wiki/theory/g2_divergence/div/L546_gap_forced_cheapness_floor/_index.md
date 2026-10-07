@@ -85,7 +85,7 @@ tier: 0
 depends_on:
   - L341
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:16:05Z
 ---
 
 # theory/g2_divergence/div/L546_gap_forced_cheapness_floor
@@ -138,10 +138,11 @@ of its life at small values.  Clause (f) turns that into a gap bound strictly
 stronger than clause (a)'s, at the same slope.
 
 **Empirical distance to the antecedent.** The exhaustive census records the
-maximal excess as \(2^D=2^{20}/3^{12}<2\) and the maximal run mass per level
-as falling from \(0.254\) at \(j=3\) to \(0.00037\) at \(j=23\) — a shortfall
-against clause (e)'s \(3\ln 2\) threshold that widens by three orders of
-magnitude across the censused range.  This is recorded as measurement, not as
+maximal excess as \(2^D=2^{20}/3^{12}<2\).  The maximal run mass per level is
+at most \(0.254\) throughout (its value at \(j=3\); \(0.2295\) at \(j=11\)),
+not monotone in \(j\), and falls to \(0.00037\) at \(j=23\): at every censused
+level it is below an eighth of clause (e)'s \(3\ln 2\) threshold, and at
+\(j=23\) below a five-thousandth of it.  This is recorded as measurement, not as
 a theorem: no clause here bounds run mass from above.
 
 **Corridor scope.** The slope quoted for the
@@ -183,16 +184,17 @@ only as a printed decimal, and flags that any m-aware sharpening at L116's
 N1/N2 doors has a j-aware candidate mirror on this floor.
 
 **Standing and provenance.** Recorded by the filing author; tier 0.  The
-proof is freshly derived from L341's map and down-window vocabulary.  The only
-imported mathematical consequence is L341(iv)'s \(E\)-confinement after
-cheapness has been established.  No external source warrant is used.  Clause
+proof is freshly derived from L341's map and down-window vocabulary.  The
+imported L341 content is L341(iv)'s \(E\)-confinement, applied after
+cheapness has been established, and L341(vi)'s quoted entrance slope in
+clause (c)'s corridor comparison.  No external source warrant is used.  Clause
 (d)'s product form of the accumulated \(+1\)-correction is elementary and
 standard for this map outside this corpus; it is re-derived here rather than
 cited, and no priority is claimed for it.
 
 **Independent grading record (report pass; promotion blocked).**  The
-commissioning manager graded the contract-complete report of the isolated
-fresh-context verifier (label `verify_l546`) against the whole row frozen on
+commissioner graded the contract-complete report of an isolated
+fresh-context verifier against the whole row frozen on
 2026-07-27.  The verifier attacked every identity and inequality, all \(D\ge2\)
 conditionals, the no-known-witness disclosure, and the finite-census
 boundary.  Its strongest attack independently recounted all 1,134,923 returned
@@ -208,7 +210,13 @@ definitions, and L341 stands at tier 0 at this grading.  Although the
 \(E\)-confinement content can be recovered in one line from L546(d)'s own
 pin and \(D<2\), that alternative derivation does not erase the displayed
 row's load-bearing L341 citations.  The whole-row report verification is
-complete; only this dependency promotion gate remains open.
+complete; only this dependency promotion gate remains open.  Since
+2026-07-27 the statement field is unchanged; the proof's opening paragraph
+and section 8 were rewritten to disclose L341(vi)'s quoted entrance slope as
+an import beside L341(iv) (the reviewed text named only L341(iv)), and on
+2026-10-07 section 5's last sentence was corrected to name the cheapness
+threshold \(17095(j-1)/10000\) instead of equation (11); the reviewed pages
+are preserved under `evidence/assets/frozen_subject/`.
 
 ## Roadmap
 

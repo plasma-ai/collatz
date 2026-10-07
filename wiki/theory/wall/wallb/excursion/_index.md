@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:22:57Z
 ---
 
 # theory/wall/wallb/excursion
@@ -85,6 +85,7 @@ an exact contracting-ray mechanism (L314); past the break the floor
 law continues broken through l = 28 and the walk diagonal splits from
 the excursion floor by anchor coasting (L324); and the stratum's four
 committed sign reads are tested for genuine consumption of the sign
-datum by a machine-executable swap battery (L333). The surviving sign
-reads are the anchor loop letter and the letter-1 ray fixed point;
-per-length excursion floors break on both signs in range.
+datum by a machine-executable swap battery (L333). Past the minus-side
+break, the surviving sign reads are the anchor loop letter and the
+letter-1 ray fixed point (L324); per-length excursion floors break on
+both signs in range.

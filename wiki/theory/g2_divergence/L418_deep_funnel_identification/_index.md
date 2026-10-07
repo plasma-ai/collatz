@@ -3,8 +3,9 @@ name: theory/g2_divergence/L418_deep_funnel_identification
 desc: |
   L418 — REFUTED AS WRITTEN: its predicate that no quoted input
   except L402 has a claim card of its own here is false because
-  L543--L545 stand at tier 0. The mathematical core is not refuted;
-  qualified successor: L567.
+  L543--L545 stand at tier 0; its one-object identification was
+  also refuted as stated, in L567's verification; L567 carries only
+  the re-scoped identity, obstruction and conditional transfer.
 tags: []
 sources: []
 id: L418
@@ -63,7 +64,7 @@ depends_on:
   - L419
   - L548
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-17T18:00:24Z
+updated: 2026-10-07T20:29:29Z
 ---
 
 # theory/g2_divergence/L418_deep_funnel_identification
@@ -72,7 +73,7 @@ updated: 2026-09-17T18:00:24Z
 
 [[theory/g2_divergence/L418_deep_funnel_identification/_refutation|_refutation]]: Refutation of L418 as written: the proposition's bookkeeping predicate
 (that its composed inputs other than L402 are not filed as claims
-here) is false in the live tree; L567 is the qualified successor.
+here) is false in the live tree; L567 carries the re-scoped successor.
 
 ***
 
@@ -85,18 +86,29 @@ depth-mantissa factorization),
 [[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]] (the
 single inequality), and
 [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]] (the
-kernel aggregate and pricing). The bookkeeping predicate, not the mathematical
-core, is what fails. The corrected whole proposition is
-[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]], author-recorded at tier 0;
-no standing transfers from the quoted inputs. The statement text was reworded
-to remove predecessor identifiers and stale standing glosses; its mathematical
-content is unchanged; there is no verification record to update because the
+kernel aggregate and pricing). That bookkeeping predicate is what the
+refutation page proves false. The mathematical core, the one-object
+identification, was separately refuted as stated by the batch fresh-context
+verification filed under
+[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]] (report
+dated 2026-08-05), which found it contradicted by its own rider, with no
+conductor map or global inventory behind it. L567 is re-scoped in place to the
+depth-mantissa identity, the conductor/subgroup obstruction and a conditional
+transfer, author-recorded at tier 0; it does not carry L418's identification,
+and no standing transfers from the quoted inputs. Correction (2026-10-07):
+this paragraph and the description formerly said the mathematical core was not
+refuted and that L567 carries the corrected whole proposition. The statement
+text was reworded to remove predecessor identifiers and stale standing
+glosses; its mathematical content is unchanged; there is no verification record to update because the
 claim has had no independent verification.
 
 **Artifact record.** The original statement and argument below are retained as
 the artifact of record. Their old standing and roadmap language is historical,
-not a live warrant; the successor carries the qualified proposition and copied
-open work.
+not a live warrant; the successor carries the re-scoped clause set and copied
+open work. The rows the retained text cites as the DEEP branch and the
+coset-minimum target are themselves refuted as written: L417's four-gap core
+was refuted as stated in L566's verification, and L419's qualified successor
+is L568.
 
 [[research/g2_divergence/deep_funnel_identification_l418/doors/_index|doors/]]:
 The funnel's one owed item as a door: the identity weld.  The F1
@@ -120,10 +132,9 @@ witnesses are independent in mechanism (2-adic expulsion, 3-adic
 canonicalization, density pricing), which is what earns the word
 "funnel" rather than "analogy".
 
-**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
-L418 as the funnel identification of its CARRY program: the DEEP
-residual, the 3-adic kernel gap, and the coset-minimum target
-witnessed as one object from three directions]].
+**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter lists L418
+as a refuted row and places the deep-funnel lane of its CARRY
+program under the successor L567]].
 
 **Original recorded standing (retained as artifact).** Recorded by its author; tier 0.
 The identification composes the arrival lock
@@ -203,8 +214,8 @@ here touches the SAT branch or kill(DIV).
 
 ## Roadmap
 
-Closed -- the false bookkeeping predicate is refuted above. The corrected
-proposition and live work are carried by
+Closed -- the false bookkeeping predicate is refuted above, and the
+one-object core in L567's verification. The re-scoped clause set and live work are carried by
 [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]].
 
 ## Research

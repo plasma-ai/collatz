@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:50:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:18:17Z
 ---
 
 # theory/g2_divergence/b1/L161_true_pessimal_exponent/_proof
@@ -70,8 +70,8 @@ locally uniformly (geometric domination), and M_min is continuous,
 strictly decreasing, with at most one crossing of 1. The same
 argument gives strict decrease of M_max (every e >= 4 > alpha).
 
-Certificates, decided by exact rational arithmetic (dyadic brackets
-lo < r^(p/q) < hi for r in {2, 3} proved by exact q-th powering --
+Certificates, decided by exact rational arithmetic (decimal brackets
+lo < r^(p/q) < hi for r in {1/2, 3} proved by exact q-th powering --
 the decimal seed only proposes, powering decides -- then endpoint
 substitution, sound because M is increasing in the z and 3^theta
 placeholders separately):
@@ -88,7 +88,7 @@ placeholders separately):
    f = (z^4 + z^6)/(1 - z^6).
 
 All are re-proved in this claim's evidence harness with 80-digit
-dyadic brackets; the margins printed there are certified bounds,
+decimal brackets; the margins printed there are certified bounds,
 not float displays.
 
 ## 4. Surviving layer: atlas identities, one channel honest

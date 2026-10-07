@@ -1,13 +1,14 @@
 ---
 name: theory/g2_divergence/b2
 desc: |
-  The class-A statistics no-go suite: statistical axioms for orbit
-  statistics, the T-minus kill, itinerary rigidity, and the witnesses
-  showing statistics alone cannot bound the bad set.
+  The class-A statistics no-go suite: the class-A axioms and their
+  Tao-grade extension, the T-minus kill, itinerary rigidity, and the
+  witnesses showing that axiom-grade statistics exclude neither
+  cycles nor divergence and bound no model bad set.
 tags: []
 sources: []
 created: 2026-07-23T20:36:25Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:19:43Z
 ---
 
 # theory/g2_divergence/b2
@@ -102,9 +103,15 @@ model members of class A (shortcut-form; kind-3 bad sets).
 
 ***
 
-The b2 family works the statistical face of divergence and closes
-it: class-A axioms make orbit statistics precise (L32), the T-minus
-cycle-exclusion kill (L33) and periodic-itinerary rigidity (L35) pin
-what those statistics force, and the family's witnesses show the
-statistical channel is sign-blind -- no purely statistical input
-bounds the bad set.
+The b2 family works the statistical face of divergence and fences
+it: the class-A axioms yield Terras- and Korec-type statistics
+(L32); the T-minus kill (L33) shows the statistical channel is
+sign-blind, since the 3n-1 system is a member, so those statistics
+cannot exclude nontrivial cycles; periodic-itinerary rigidity (L35)
+holds in every Level-M member but fails in class A, so its
+separating input is 2-adic affine integrality, not statistics; and
+the witnesses (L34, L49) with the Tao-grade extension (L433-L437)
+show that no consequence of Ax1-Ax5, nor TaoCC itself, excludes
+ghost-ray divergence or bounds the density of the model bad set.
+Strictly finer per-box counting, Tight(h, K) with h = o(log N),
+excludes periodic-itinerary divergence (L437).

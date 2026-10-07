@@ -88,7 +88,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T02:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:16:51Z
 ---
 
 # theory/wall/wallb/d1/L226_blocked_corner_read
@@ -172,15 +172,14 @@ own small-value depths back-propagate through the identity — so the
 claim was repaired before any circulation to the span-structural form
 (back-propagation-only D3, the max(6, D3(bottom) - 2 jend) identity),
 which is what stands. Verification channel (stated so successors can
-price it): this row was never subjected to an adversarial batch
-verification; its promotion rests on a fresh-context re-verification
-that re-derived every formula by hand and re-ran the
-machine leg exactly, finding no defect; a second confirmation exists
-only as a recorded attestation with no separate artifact filed —
-demandable per its own terms — and nothing stronger than that dual
-record is implied. The row leaves no open door: its open ends are the
-lane's fences (Lemma-P, VR1), binding disciplines rather than
-approaches.
+price it): the card is recorded by its author (tier 0), and no
+independent adversarial verification is retained. A fresh-context
+re-verification that re-derived every formula by hand and re-ran the
+machine leg exactly, finding no defect, is described here without a
+retained record (paths, date, verdict), and a second confirmation
+exists only as an attestation with no artifact filed; neither confers
+a tier. The row leaves no open door: its open ends are the lane's
+fences (Lemma-P, VR1), binding disciplines rather than approaches.
 
 ## Roadmap
 
@@ -191,10 +190,10 @@ lane-binding fences, and no door exists.
   replayed t (167 checks full, 92 quick, exit 0 both), with the
   honest D3 repair disclosed and the repaired span-structural form
   standing.
-- [x] Tier 0 with the channel disclosed: fresh-context
+- [x] Tier 0 with the channel disclosed: a fresh-context
   re-verification (every formula re-derived by hand, machine leg
-  re-run, no defect) plus a recorded attestation with no separate
-  artifact; no adversarial batch verification has run.
+  re-run, no defect) and an attestation, neither with a retained
+  record; no independent adversarial verification is retained.
 - [x] The Lemma-P exclusion and the VR1 two-numerator test bind the
   lane's future sigma-variance and residue-floor rows — disciplines,
   not approaches, so they carry no door here.

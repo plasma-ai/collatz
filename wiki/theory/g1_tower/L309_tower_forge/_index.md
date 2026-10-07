@@ -57,7 +57,7 @@ status: proved
 tier: 0
 depends_on: [L305, L308, L521]
 created: 2026-07-23T21:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:15:27Z
 ---
 
 # theory/g1_tower/L309_tower_forge
@@ -148,7 +148,7 @@ tower ledger names]].
   all frozen pins reproduced exactly (seed bits 201/231, interior
   fd-odd 104, post-horizon depths 8/12, descent steps 1,243/1,224).
 - [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
+  paths and date, an independent fresh-context reviewer's report with
   its restatement, attacks and verdict, and a grade by a grader distinct
   from author and reviewer; no such review of this claim is described or
   recorded here.

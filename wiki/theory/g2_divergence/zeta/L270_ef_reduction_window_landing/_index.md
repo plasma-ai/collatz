@@ -56,7 +56,7 @@ depends_on:
   - L440
   - L268
 created: 2026-07-23T23:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:12:25Z
 ---
 
 # theory/g2_divergence/zeta/L270_ef_reduction_window_landing
@@ -95,10 +95,12 @@ error a theorem with elementary explicit constants: window atoms
 persist (and are exactly the realized cycle elements of period
 dividing A), near fixed points die at the proved per-word cutoff
 2^j <= 3 |Delta(V)| 2^L, and far fixed points are confined to the
-near-critical cells of log2 3. In the regime A <= L this is a
-complete truncation-error theorem; what it does NOT give -- a sharp
-collapse rate for G and any F bound when A >> L -- is confined to
-the two named open doors.
+near-critical cells of log2 3. Wherever no near-critical cell is
+active (every A <= 12 at L = 16, for instance) F vanishes and only
+the G transient between L and the cutoff remains; what it does NOT
+give -- a sharp collapse rate for G and any F bound once
+near-critical cells activate (A >> L being the regime that matters)
+-- is confined to the two named open doors.
 
 **The citable interface.** The compressed form of this page, for consumers
 outside the lane: the EF truncation error at (A, L) is the window-landing count

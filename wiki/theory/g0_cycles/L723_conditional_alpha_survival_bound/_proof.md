@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-13T08:08:00Z
-updated: 2026-09-13T13:21:26Z
+updated: 2026-10-07T20:18:51Z
 ---
 
 # theory/g0_cycles/L723_conditional_alpha_survival_bound/_proof
@@ -22,6 +22,9 @@ alpha_nu=sum_(j=0)^(nu-1)2^D_j(2^delta_(j+1)-1)q^E_(j+1).
 Assume precisely the independent geometric law in
 [[theory/g0_cycles/L620_corner_crossing_survival_density/_index|L620(C), at author tier 0]]: each h_i and delta_j is
 positive with mass 2^-k at k. No other clause of L620 is consumed.
+Here h_0 = E_1 = j_1 - r is L620's 1 + g, whose law
+P(g = k) = 2^-(k+1) (k >= 0) is that geometric law; h_i for i >= 1
+are L620's inter-crossing runs.
 
 
 The last term in alpha gives

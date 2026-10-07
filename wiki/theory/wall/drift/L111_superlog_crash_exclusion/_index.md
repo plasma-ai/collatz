@@ -46,7 +46,7 @@ status: proved
 tier: 1
 depends_on: [L63]
 created: 2026-07-23T20:20:00Z
-updated: 2026-09-19T01:35:00Z
+updated: 2026-10-07T20:19:50Z
 ---
 
 # theory/wall/drift/L111_superlog_crash_exclusion
@@ -223,8 +223,8 @@ evidence modes, the reviewer's checks and the five planted controls, graded
 the report **PASS**, and asserted tier 1 for the reviewed text, to be
 recorded on the card only under its condition 1: the fence sentence
 repaired to its bounded-offset form at filing and the difference disclosed
-here. The repair was made at that filing, on 2026-09-18, the day both
-records were filed; the earlier record read the unrepaired text. The
+here. The repair was made at that filing, on 2026-09-18, the day that
+record was filed; the earlier record read the unrepaired text. The
 statement field differs from
 the text reviewed on 2026-09-18T14:25:53Z by exactly the (iv) fence
 sentence, which read "a word with liminf exactly -1/(6 log 6) is NOT
@@ -249,12 +249,12 @@ Grading and claim standing) that record warranted no tier for the repaired
 statement: its tier-1 assertion was recorded on that record page and not
 adopted, and the card stayed author-recorded until the fresh blind review of
 the repaired statement (`refutation_review_2/`, subject as of
-2026-09-18T23:06:10Z), which now supplies the tier. That review's Findings
-2-6 (the (iv) extension vacuous as an enlargement; L29 cited as terrain and
-not consumed, `depends_on: [L63]` accurate; (iii)'s "every word" and the c >
-0 of the -c p example; the data legs not exercising the log p term, which
-the teeth probes do; the `tools` import chain's `typer` requirement) are
-observations recorded on that record page, none applied.
+2026-09-18T23:06:10Z), which supplies the tier. The earlier review's
+Findings 2-6 (the (iv) extension vacuous as an enlargement; L29 cited as
+terrain and not consumed, `depends_on: [L63]` accurate; (iii)'s "every
+word" and the c > 0 of the -c p example; the data legs not exercising the
+log p term, which the teeth probes do; the `tools` import chain's `typer`
+requirement) are observations recorded on that record page, none applied.
 
 ## Roadmap
 

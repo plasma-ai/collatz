@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: [L281, L282]
 created: 2026-07-23T20:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:12Z
 ---
 
 # theory/g0_cycles/L283_degree2_signed_block_verdict
@@ -86,9 +86,9 @@ margin and certified-interval hunts, and the twin plain-catalog
 DEATH decisions. Floats propose; exact reconstruction over Q(L3)
 decides.
 
-**Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this verdict as
-the escape-hatch audit closing the area's degree-2 certificate
-program]].
+**Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter lists this verdict
+in its claim index beside L281's window engine and L282's
+pure-block verdict; its prose names only the engine]].
 
 ## Standing
 
@@ -99,9 +99,9 @@ sixteen signed decisions are re-run and independently re-verified here (the
 source committed four trees and recorded the rest as executed-artifact facts),
 and the guard-inertness reading is made structural (identical pure-only counts
 at both signs) rather than a vertex diagnostic, which is pivot-path dependent.
-Author-recorded (tier 0): no independent verification record (revision, scope,
-verdict) is retained under `evidence/verify/`; the standing rests on the proof
-and evidence named here.
+Author-recorded (tier 0): no independent verification record (subject paths,
+date, scope, verdict) is retained under `evidence/verify/`; the standing rests
+on the proof and evidence named here.
 
 ## Roadmap
 

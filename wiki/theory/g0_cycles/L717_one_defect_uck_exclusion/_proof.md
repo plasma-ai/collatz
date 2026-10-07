@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T12:56:34Z
-updated: 2026-09-07T12:56:34Z
+updated: 2026-10-07T20:12:46Z
 ---
 
 # theory/g0_cycles/L717_one_defect_uck_exclusion/_proof
@@ -109,8 +109,9 @@ above remains necessary for ordinary integrality.
 ## Source standing and evidence
 
 [[../library/hercher_2023_no_mcycles_91/_index|Hercher's retained source card]]
-supplies Theorem 23 (*Journal of Integer Sequences* 26 (2023),
-Article 23.3.5, pp. 15-16), with Definition 5's local-minimum count.
+supplies Theorem 23 (arXiv:2201.00406v3, pp. 15-16, the held copy;
+published in *Journal of Integer Sequences* 26 (2023), Article 23.3.5),
+with Definition 5's local-minimum count.
 It is consumed as published, at claims-checked standing. The
 small-m step inherits the verification floor X_0 of Definition 4
 and the Simons-de Weger bounds used by the published proof.

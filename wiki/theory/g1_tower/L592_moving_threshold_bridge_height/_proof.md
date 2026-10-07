@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:45:00Z
-updated: 2026-07-30T02:45:00Z
+updated: 2026-10-07T20:15:27Z
 ---
 
 # Proof
@@ -171,7 +171,7 @@ the same certified lower surrogate `C = C_M_lower`,
 collision certified at `H = H_0` and its monotonicity margin checked; the
 evidence's search helper fails loudly on cap exhaustion rather than
 returning the cap as a value. It is trivial below
-`Q ≈ 632 C_M ≈ 8*10^{14}`.
+`Q ≈ 632 C_M > 8*10^{14}`.
 
 **Reading (the form L580(b) lacked).** Under H1, at a pd anchor
 `t_i >= L3 delta_i >= (L3/5) Q_i > (19/60) Q_i`, so for every `V`
@@ -189,12 +189,13 @@ collision gives `H > K_1(t_-)` with
 
     K_1(t) = floor( ((2/5) t - (133/10) log2(t+1) - 24) / 100 ),
 
-non-trivial from `t ≈ 900`: the evidence prints `K_1(10^3) = 2`,
-`K_1(10^4) = 37`, `K_1(10^6) = 3997`, `K_1(10^9) = 3999995`, each with its
-collision certified at `H = K_1`. This face carries no Diophantine import
-beyond L328 and no astronomical constant. (It is not new territory: L427(a)
-already voids the `u = 1` diagonal for G1 purposes, and L376 prices it at
-any distance. It is recorded because it is the same composition with its
+non-trivial from `t ≈ 620` (`K_1(619) = 1`): the evidence prints
+`K_1(10^3) = 2`, `K_1(10^4) = 37`, `K_1(10^6) = 3997`,
+`K_1(10^9) = 3999995`, each with its collision certified at `H = K_1`.
+This face carries no Diophantine import beyond L328 and no astronomical
+constant. (It is not new territory: L427(a), an open claim, reads the
+`u = 1` diagonal as void for G1 purposes, and L376 prices it at any
+distance. It is recorded because it is the same composition with its
 constant made small, and it shows the composition is not an artifact of the
 astronomical `C_M`.)
 
@@ -229,7 +230,7 @@ astronomical `C_M`.)
   a rate: the onset index of the eventually-always statement stays
   ineffective, because H1 supplies no rate at which the clearances grow.
 - `K_M` is astronomical in its onset: non-trivial only from
-  `t ≳ 200 C_M ≈ 2.6*10^{14}`. Nothing on any finite battery reaches it,
+  `t ≳ 200 C_M > 2.6*10^{14}`. Nothing on any finite battery reaches it,
   exactly as with [[theory/g1_tower/L595_pd_pair_three_log_exclusion/_index|L595]]'s
   `δ*(M)` and as L580 consumes Evertse.
 - The statement is about consecutive-pd stretches (the pd substream), so it

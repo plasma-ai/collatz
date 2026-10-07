@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:22:08Z
 ---
 
 # theory/wall/adelic
@@ -59,6 +59,7 @@ ledger of R = 2^N 3^{-K} - 1 spends the places 2 and 3 exactly once
 per word, the void and halo theorems rigidify what a candidate
 integer point may look like near agreement, anti-collision at 2 makes
 the ultrametric half exact, and deep agreement forces genuine cycles.
-The consequence is an immunity theorem: irrationality-measure
-improvements and linear forms in logarithms cannot, for wedge
-purposes, buy what the spent places already priced.
+The consequence, recorded on L218's walled mu-improvement door, is
+per-word immunity: irrationality-measure improvements and linear
+forms in logarithms buy no per-word exclusion beyond what the spent
+places already priced, only candidate-list shrinkage.

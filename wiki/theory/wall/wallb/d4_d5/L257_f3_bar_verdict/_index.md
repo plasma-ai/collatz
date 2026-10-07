@@ -110,9 +110,9 @@ statement: |
   the flip [P = 2] is the pole label itself, T1 chart choice; the
   append law's coefficients are c-free: rho' = 3*rho + 2^E exact on
   6588 realized chains r <= 5, the general-q form rho' = q*rho + 2^E
-  cited as tandem-verified execution; the 2-vs-1 E-pacing discharged
-  at leg (iv) as C2'a-genre transport per the parent row's
-  classification, L253); f3-g ladder bracket LAD(c; r, E) =
+  is L253's general append law; the 2-vs-1 E-pacing (L253's E-shifts
+  2 at c = +1, 1 at c = -1) discharged at leg (iv) as C2'a-genre
+  transport); f3-g ladder bracket LAD(c; r, E) =
   [mu_c(r+1, E+1) = 3*mu_c(r, E) + 2^E] — bar-FAIL leg (iii) T3 (the
   ladder LAW is observed-grade on L224 and the bracket is evaluated
   exactly with NO reliance on it; every mu term reconstructs through
@@ -158,7 +158,7 @@ status: proved
 tier: 0
 depends_on: [L252, L255, L256]
 created: 2026-07-24T04:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:06Z
 ---
 
 # theory/wall/wallb/d4_d5/L257_f3_bar_verdict
@@ -214,14 +214,14 @@ theorem of record: all r <= 6, uncapped E, both directions; this row
 is consumption-testing only and never re-proves or re-derives it (the
 window tables in the evidence are evaluator work, cross-checked
 against the pages' published anchors). The open-face statement of
-record is [[theory/wall/chains/L234_wall_datum_point/_index|L234]] sec 7,
-citable at full strength. The append law's
-general-q form rho' = q*rho + 2^E is cited as tandem-verified
-execution on the C2'b lane's own harness (restated here by content;
-the q = 3 instance is machine-checked in this folder's evidence).
-The E-pacing datum inside f3-f is discharged per the parent row's
-classification
-([[theory/wall/wallb/value_law/L253_margin_collatz_comparison/_index|L253]]).
+record is [[theory/wall/chains/L234_wall_datum_point/_index|L234]]'s
+_proof sec 8 ("What is not proved"; L234 is proved, tier 0). The append
+law's general-q form rho' = q*rho + 2^E is the general append law of
+[[theory/wall/wallb/value_law/L253_margin_collatz_comparison/_index|L253]]
+(proved, tier 0; the q = 3 instance is machine-checked in this folder's
+evidence). The E-pacing datum inside f3-f is L253's pair of E-shifts
+(2 at c = +1, 1 at c = -1); its leg-(iv) discharge as C2'a-genre
+transport is this row's classification, not L253's.
 F2-D carries its provenance bracket as on
 L255: the corollary is entailed at theorem grade by the F2-S
 dichotomy with recoveries via the step equation and L252's M0; the
@@ -317,8 +317,9 @@ verified directly, not via the identity. The refutation attempt
 failed on the machine range; the one finding priced the
 beyond-window reach of the theorem-of-record citation against the
 tier of its then-frozen source page and was resolved when that page
-(L224) reached full standing — the verdict then passed at full
-scope. No tier transfers: the machine evidence of this folder
+(L224) reached full standing in the prior corpus — the verdict then
+passed at full scope; on this tree L245 and L224 are proved at tier 0.
+No tier transfers: the machine evidence of this folder
 re-establishes every load-bearing numeric from scratch on this tree,
 with the corrected integrity-flag scope implemented directly. The
 frozen prior claim row was pointer-grade (the audited claim surface
@@ -331,10 +332,15 @@ determinacy — the secondary kill on f3-a and f3-d),
 [[theory/wall/wallb/d4_d5/L256_f1_bar_verdict/_index|L256]] (F1-COH
 coherence, F1-SK skeleton). Cited in prose, outside this cluster:
 L245 and L224 (the C2'b theorem of record), L234 (the open-face
-statement of record), L253 (the E-pacing classification), L206 (the
+statement of record), L253 (the append law and the E-shifts), L206 (the
 door conventions), the BS-3 atlas fence; the program page
 [[theory/wall/wallb/d4_d5/L258_flip_atom_face_obituary/_index|L258]]
-carries the shared preamble.
+carries the shared preamble. On 2026-10-07 the statement's f3-f glosses
+were corrected: the general-q append law is cited as L253's proved law
+(it had been called tandem-verified execution), and the leg-(iv)
+E-pacing discharge, formerly attributed to L253, is this row's own
+classification; the L234 locator, given as sec 7, was corrected the
+same day to _proof sec 8, where the open-face sentence stands.
 
 ## Roadmap
 

@@ -24,7 +24,7 @@ tier: 0
 lean:
 depends_on: [L527, L528, L601]
 created: 2026-07-31T03:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:13:10Z
 ---
 
 # theory/spine_potential/L686_tape_form_g2p_horn
@@ -44,9 +44,11 @@ the realizer condition.
 
 ## Proof
 
-The proof is the Lean theorem named in the `lean:` field. Suppose [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] and let
-\(w\) satisfy DIV* with finitely supported seed. The localization theorem
-realizes \(w\) by a natural \(n\); DIV* excludes \(n=0\), and the cylinder
+The proof is the Lean theorem `Collatz.L601.l528_iff_l528TapeForm` (the
+card's own `lean:` field is empty; see Current standing). Suppose [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] and let
+\(w\) satisfy DIV* with finitely supported seed. L601's finite-support
+criterion (a 2-adic seed with finitely many nonzero bits is a non-negative
+integer) realizes \(w\) by a natural \(n\); DIV* excludes \(n=0\), and the cylinder
 identity makes this a divergent positive orbit. L528 excludes H2 for that
 orbit. The [[theory/spine_potential/L527_g1_tower_kill/_index|kernel horn identity]] `Collatz.L527.h1_iff_not_h2`, transported by
 the word/seed realization, gives \(H1(w)\).

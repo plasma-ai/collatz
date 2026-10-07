@@ -53,7 +53,7 @@ status: proved
 tier: 0
 depends_on: [L73]
 created: 2026-07-23T16:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:12Z
 ---
 
 # theory/g0_cycles/L78_coprime_hit_lattice
@@ -134,7 +134,7 @@ line, but every clause consumes
 lattice structure]], load-bearingly -- the conventions L_p, phi, and H
 are L73's, membership (n, -k) in L_p at a hit is L73's clause (iv), the
 identity |H| = lcm(ord_p 2, ord_p 3) = [Z^2 : L_p] is L73's clause
-(iii), and the power-order formula is L73's clause (v) -- so L73 is
+(iii), and the hit-order equality is L73's clause (v) -- so L73 is
 listed as a dependency; the omission was a row defect, not a
 mathematical one. Second, this page is the unique statement of this
 lemma in this repository; no duplicate claim exists. The scope note is
@@ -145,7 +145,7 @@ hits. The evidence computes the successive minima exactly (dimension-2
 reduction attains them), so the geometry bounds are verified as
 identities on every prime in range, not sampled. No Lean declaration for
 this claim exists in this tree. Author-recorded (tier 0): no independent
-verification record (revision, scope, verdict) is retained under
+verification record (subject paths, date, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named
 here.
 
@@ -164,7 +164,7 @@ open item is the independent verification record.
   made explicit; machine evidence green with exact successive minima
   on every prime in range.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths,
+  verification contract, with its report (subject paths, date,
   verdict) and a distinct grader's grade retained under
   `evidence/verify/`.
 - [x] Dependency reconciliation recorded: L73 listed as the

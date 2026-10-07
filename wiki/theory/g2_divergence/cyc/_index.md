@@ -1,13 +1,14 @@
 ---
 name: theory/g2_divergence/cyc
 desc: |
-  The cycle face of B: continued-fraction pins and firing maps for
-  minimal cycle counts, the lambda enclosure, and the both-signs
-  corner duties -- what excludes nontrivial cycles band by band.
+  The cycle face of B: the repaired best-approximation pin and its
+  firing map over the number m of cycle minima, the both-signs block
+  duty and the reductions at the m = 92 corner cell -- word-class
+  exclusions and reductions that remove no wedge cell.
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:19:43Z
 ---
 
 # theory/g2_divergence/cyc
@@ -62,7 +63,10 @@ transcendence-free. Proved; map: shortcut C.
 ***
 
 The cyc family holds the cycle face of the divergence decomposition
-B = B_div ∪ B_cyc: the repaired best-approximation pin and its
-firing-map machinery, the corner duties at both signs, and the
-lambda-width enclosure that reduces the Diophantine content to a
-single bit.
+B = B_div ∪ B_cyc: the repaired best-approximation pin (L235) and
+its firing map (L237), which exclude only the all-upper word class;
+the duty of blocks of both signs at the m = 92 corner cell (L236);
+the transcendence-free corner reduction (L239); and the one-bit
+window form (L240), which, conditional on C2 + C7 + C8 +
+Theorem 21', reduces the corner's analytic slack to a single bit.
+None of them removes a wedge cell.

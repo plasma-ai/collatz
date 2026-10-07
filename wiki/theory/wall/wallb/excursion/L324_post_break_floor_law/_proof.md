@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:18:06Z
 ---
 
 # theory/wall/wallb/excursion/L324_post_break_floor_law/_proof
@@ -81,9 +81,10 @@ excursion X_+(24) = 45 plus one loop edge gives
 2 * 2 + 45 = 49 < 50 = X_+(26); so B_1^+(25, 26) = 47, 49 sit
 strictly below the excursion floor. At r = 27, 28 the fresh
 excursion is again optimal and the tables re-join (51, 52). L314's
-two routes agreeing cell-by-cell on r <= 24 was this coincidence of
-objects on the equality cells -- the decomposition identity is what
-holds always.
+two routes agree cell-by-cell on r <= 24 because its census route
+reads walk floors through EX0's corollary, which is this identity;
+the walk and excursion tables themselves coincide only on the
+equality cells -- the decomposition identity is what holds always.
 
 ## 5. The mechanism: stem, toll, deaths
 

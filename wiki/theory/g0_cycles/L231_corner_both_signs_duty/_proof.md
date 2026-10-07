@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:17:28Z
 ---
 
 # theory/g0_cycles/L231_corner_both_signs_duty/_proof
@@ -98,8 +98,9 @@ statement any m = 92 attack must kill) without reducing any count:
 all-upper words at the corner were self-contradictory to begin with,
 so no otherwise-realizable word is removed -- the duty is a
 statement-sharpening. The sign anchor (Delta = 2^A - 3^K > 0 for the
-whole cycle) is itself a consequence of this block ledger, not an
-input. On the 3n-1 twin the mirrored duty is realized rather than
-contradicted -- the twin's sign anchor is 2^A < 3^K and its cycles
-exist -- so the mechanism consumes the sign of Delta exactly as the
-twin duty requires.
+whole cycle) enters only through the block ledger, as the certified
+fact Lambda(q') = Sum_b Lambda_b > 0 at the fixed cell, not as an
+assumption about the cycle. On the 3n-1 twin the mirrored duty is
+realized rather than contradicted -- the twin's sign anchor is
+2^A < 3^K and its cycles exist -- so the mechanism consumes the sign
+of Delta exactly as the twin duty requires.

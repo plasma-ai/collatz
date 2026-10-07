@@ -224,7 +224,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-30T11:30:29Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-10-07T20:20:18Z
 ---
 
 # theory/wall/wallb/d2_d3/L645_drift_threshold
@@ -269,7 +269,7 @@ tuple but have different next drift. The equal-drop/pre-event fragment
 survives and remains the fragment consumed downstream.
 
 WHAT THE PAIR LAW BUYS, PRICED. T7-T9 close the coverage hole the
-independent verdict opened: the card now states what happens after a
+independent verdict opened: the card states what happens after a
 margin event instead of fencing the region off, and old T1's
 head-free assertion is recovered in corrected form (T9), which
 matters because this door's arguments are word-side — an argument
@@ -294,11 +294,11 @@ into the door's event-center identity the head satisfies an exact
 2-adic divisibility per (word, beta_j) — a reduction from
 archimedean approximation to exact divisibility. **Case B — gap-rich
 word (zeta_j >= 2)**: the gap tail must carry excess weight,
-sum_k (2/3)^(k+1) 2^(G_k) >= 2, where the gap-free value is below
-1 — a condition on the object
+sum_k 2^(k+G_k)/3^(k+1) >= 2, where the gap-free value
+1 - (2/3)^j is below 1 — a condition on the object
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] /
 [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] price. Case A is a
-genuine reduction; Case B is at present a restatement whose
+genuine reduction; Case B is a restatement whose
 tractability is not established, so the split is a case
 decomposition with only Case A called a reduction. On the
 eta_j < 0 arm the zeta classification rides the T5 open clause (no
@@ -323,11 +323,15 @@ satisfying the steered +1 backstep relation, so it has no eta at
 all. No divergence-only conclusion is drawn: this is a
 chain-existence statement inside L247's F-a fence.
 
-**How to verify.** Run from the repo root (standard library only,
-~5 s and ~12 s):
+**How to verify.** Run from the repo root (standard library only;
+main.py ~5 s, event_pair_main.py ~15 s); the repaired-law driver
+carries the forward-from-event-state sweep and the collision rows,
+and its drop-term mutation (must exit 1) is listed on the evidence
+page:
 
 ```sh
 python3 wiki/theory/wall/wallb/d2_d3/L645_drift_threshold/evidence/main.py
+python3 wiki/theory/wall/wallb/d2_d3/L645_drift_threshold/evidence/event_law_driver.py --output /tmp/event_law_results.json
 python3 wiki/theory/wall/wallb/d2_d3/L645_drift_threshold/evidence/event_pair_main.py
 ```
 
@@ -342,7 +346,7 @@ python3 wiki/theory/wall/wallb/d2_d3/L645_drift_threshold/evidence/event_pair_ma
   T5 exact scope; repaired T6; the event-pair clauses T7-T9 recorded
   with proofs; extended exact machine leg green (535150 transitions,
   963 mismatch rows, 534678 head-free matches).
-- [ ] OPEN, and now reduced to one word-side inequality: prove
+- [ ] OPEN, reduced to one word-side inequality: prove
   T8'(iv)'s hypothesis at run-opening rows — zeta_j < B_j/4 and
   zeta'_j 2^(-e_j) < B_j/4. That gives even run lengths and hence T9
   unconditionally. Inside Case A (zeta_j < 2) it is immediate. The
@@ -367,7 +371,7 @@ python3 wiki/theory/wall/wallb/d2_d3/L645_drift_threshold/evidence/event_pair_ma
    m = -1 class — the spine form ([[theory/wall/wallb/d2_d3/L646_spine_window_family/_index|L646]])
    already settles that class's l = 1 arm.
 2. Price Case B against the L260/L261 terrain: what the gap-tail
-   excess sum_k (2/3)^(k+1) 2^(G_k) >= 2 costs a word that must
+   excess sum_k 2^(k+G_k)/3^(k+1) >= 2 costs a word that must
    also stay supercritical.
 3. The quarter-cut opener inequality (T8'(iv)) as a claim-sized
    pose: word-side only, sharp at 0.9734, automatic inside Case A —

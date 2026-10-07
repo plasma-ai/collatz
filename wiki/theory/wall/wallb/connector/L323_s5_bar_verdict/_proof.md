@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:50:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:14:57Z
 ---
 
 # theory/wall/wallb/connector/L323_s5_bar_verdict/_proof
@@ -103,8 +103,9 @@ v_2(3^{t-2} m + 1) is m-dependent and unbounded over w at fixed t:
 prescribing m == -3^{-(t-2)} mod 2^N (an odd unit residue class)
 forces it >= N for any N. The closed form is shift-7-specific — at
 shift 5 the same factorization fails (x_{t-1} + 5 =
-2 (3^{t-1} m + 2), whose inner factor is odd only sometimes), and
-the +1-perturbed form fails — both executed controls.
+2 (3^{t-1} m + 2), whose inner factor is always odd, so the read
+is pinned at 1), and the +1-perturbed form fails — both executed
+controls.
 
 ## Theorem TQ7 (the two faces and the class exit)
 
@@ -122,9 +123,9 @@ using 3 v_ex >= 2t - 2. A max only grows with its terms, so
 D3_7(x_K) >= 2K + 3 with no control on any other slot — no tail
 hypothesis enters. By the response formula,
 Delta D3_7 = min(D3_7(x_K) - 3, 2K) = 2K exactly. Saturation is
-unconditional on the class, which has measure 2^{-v_ex} among odd
-residues per (t, K): membership is constructive, and nothing here
-claims orbits meet it.
+unconditional on the class, which has 2-adic measure 2^{-v_ex}
+(2^{1-v_ex} among odd m) per (t, K): membership is constructive,
+and nothing here claims orbits meet it.
 
 **(b) The generic face.** For m outside engineered classes the
 exhaustion read is shallow and every certified sup on the

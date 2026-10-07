@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:22:23Z
 ---
 
 # theory/spine_potential/L693_bare_spine_fiber_enumeration/derivation
@@ -31,8 +31,12 @@ with its 3e6 firstness screen.
 
 ***
 
-**Status: open; tier 0.** Author-recorded candidate material awaiting
-adversarial audit. **Nothing here kills a shell, spends the sign, or advances
+**Status: open; tier 0.** Author-recorded material. One independent
+fresh-context adversarial pass is on the record under `evidence/verify/`: the
+reconstruction theorems, the empty census and the composition with its spine
+construction survived on the mathematics, and Theorem 6's unqualified
+consequence was refuted and repaired; the repaired sentence awaits its own
+audit. **Nothing here kills a shell, spends the sign, or advances
 TIF\*/L527 by itself.** It is coordinate mathematics on the rigidity surface:
 an exact re-encoding of the tape shells through the windowed reading family,
 never a simplification of them. The twin transport and the constant-stride
@@ -235,7 +239,8 @@ fiber-constant**, and any exact shell form must quantify over every
 enumerated member — evaluating one representative is a different, and
 false, statement. Neither witness rides the pd-free-word vacuity
 convention of L601's H1 (both fail/satisfy at recurring pd positions), so
-the pending L601 disclosure repair cannot move this witness either way.
+that convention, disclosed on L601's card, cannot move this witness either
+way.
 
 That the member quantifier can never be removed by a better spine is
 `keyhole_ladder_rigidity` Question 3(i) (the universal adjacent collision
@@ -497,8 +502,8 @@ that \(K\) is \(6\)-banded exactly when \(\rho\in(8/7,7/6]\) and
 
 are consecutive on the greedy spine — every intervening \(K\) fails (B) by
 exact test, and the thinning discards nothing because *no two consecutive
-integers are banded* (if \(\rho\in(8/7,7/6]\) then \(A(K+1)-A(K)=1\), since
-\(3\rho/4<1\) is impossible, and \(\rho_{K+1}=3\rho/2>12/7>7/6\)), whence every
+integers are banded* (if \(\rho\in(8/7,7/6]\) then \(A(K+1)-A(K)=1\), since a step of
+\(2\) needs \(3\rho/4\ge1\) while \(3\rho/4\le7/8\), and \(\rho_{K+1}=3\rho/2>12/7>7/6\)), whence every
 band-hit \(A\)-gap is at least \(3\) (as \(3^{K+2}=9\cdot3^K>2^{A+3}\)) — and
 
 \[
@@ -667,8 +672,8 @@ by AST from the rigidity evidence, never retyped.
    addendum survived; the unqualified consequence refuted and repaired
    by the owner).
 2. Kernelization: Theorems 1, 2, 4 and the composition are finite-per-depth,
-   elementary, and iff-shaped — natural kernel targets once claim ids are
-   minted; the composition's kernel form would sit beside L684–L689 as the
+   elementary, and iff-shaped — natural kernel targets against L693 and
+   L694; the composition's kernel form would sit beside L684–L689 as the
    coordinate-side mirror of the tape forms.
 3. All-scale (LC) for the pinned transport spine (open; Baker-type routes
    are fenced ground) — or any transport-relevant spine with proved

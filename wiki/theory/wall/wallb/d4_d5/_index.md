@@ -242,12 +242,12 @@ integer-side quantity is identical across the sign — sigma-blind
 
 | shape | definition | verdict |
 |---|---|---|
-| s1a | decrease valid above n0 off E with natural density d(E) = 0, R in the MARF class | bar-fail: escaping any of the kill's four inequalities forces E to contain an AP-tail of a killer layer, and a density-0 set contains no AP-tail (L204) |
+| s1a | decrease valid above n0 off E with natural density d(E) = 0, R in the MARF class | bar-fail: escaping any of the kill's four inequalities forces E to contain an AP-tail of a killer layer, and a density-0 set contains no AP-tail (L204, refuted as stated: this clause survived attack but carries no standing; L571's clause (v) proves the upper-density-0 kill on its witnessed inventory at q = 3 and its twin) |
 | s1b | positive-budget schedule: for each window length K a certificate valid off explicit heavy-word classes at exact budget eps(K), eps(K) -> 0 | terminal instrument: bar exhibit complete, forcing theorem in budget phrasing; K1 leg passes (exact budget explosion and uniform descend-by-k caps at q in {5, 9}); sigma leg: transports verbatim — sigma-blind proven, not a wall object (L205) |
-| s2 | logarithmic / Banach density variants of s1a | bar-fail: on residue classes logarithmic and Banach densities equal natural density, computed exactly, so no density flavor admits an AP-tail in a 0-density set; positive-budget variants collapse into s1b (L204) |
-| s3 | valuation-growth windows: decrease read through v_p(c_w) along windows, c_w the window coefficient | bar-fail: the last-letter pairing bound forces the exceptional set to density >= 1/2 at every depth, and the decrease is false on the validity domain itself (climb-heavy full residue classes); valuations consume magnitude only — sigma-blind proven (L303) |
-| s4 | value-defined exceptional sets; named reader: the joint statistic (n_i mod 3, nu-parity) | bar-fail: the general affine collapse — every residue label along the orbit is a word-affine function of the initial label; joint censuses identical across all six (q, c); the twin acts as the fixed relabeling r -> -r; the reader's sigma-variance is notational (L249) |
-| s4b | general residue-alphabet readers mod m, m odd, any q | bar-fail, same theorem: the collapse is modulus- and family-uniform; the honest equidistribution target is negation-symmetric, and biased targets map to their mirrors under the fixed relabeling with c-independent inventories (L249) |
+| s2 | logarithmic / Banach density variants of s1a | bar-fail: on residue classes logarithmic and Banach densities equal natural density, computed exactly, so no density flavor admits an AP-tail in a 0-density set; positive-budget variants collapse into s1b (L204, refuted as stated; the open successor shell is L572) |
+| s3 | valuation-growth windows: decrease read through v_p(c_w) along windows, c_w the window coefficient | bar-fail: the last-letter pairing bound forces the exceptional set to density >= 1/2 at every depth, and the decrease is false on the validity domain itself (climb-heavy full residue classes); valuations consume magnitude only — sigma-blind proven (L303, stale) |
+| s4 | value-defined exceptional sets; named reader: the joint statistic (n_i mod 3, nu-parity) | bar-fail: the general affine collapse — every residue label along the orbit is a word-affine function of the initial label; joint censuses identical across all six (q, c); the twin acts as the fixed relabeling r -> -r; the reader's sigma-variance is notational (L571, at q = 3 and its twin, off upper-density-0 sets, on its witnessed inventory; first filed on L249, refuted as stated) |
+| s4b | general residue-alphabet readers mod m, m odd, any q | bar-fail, same theorem: the collapse is modulus- and family-uniform; the honest equidistribution target is negation-symmetric, and biased targets map to their mirrors under the fixed relabeling with c-independent inventories (L249, refuted as stated; the verdict's live carrier is L571's clause (v), in L571's scope) |
 
 ### Obituary synthesis
 
@@ -258,17 +258,19 @@ into three components, each with a committed no-go:
    between the signs by the classical conjugation principle —
    the wall_synthesis transfer grammar (cylinder + v_2 + |n|);
    sigma-blind by transfer. The Tao-2019 exceptional-set
-   definition lives here plus word data (L302: the mechanism is
-   sigma-blind, and its fuel inverts at q = 5).
+   definition lives here plus word data (L302, stale: its fuel
+   inverts at q = 5; its sigma-blindness clause M4 has a named gap
+   and carries no warrant).
 2. **WORD data** (parity words, valuations of word constants,
    budgets) carries sign content NONE: word inventories are
-   (q, c)-independent (L204, L205, L303).
+   (q, c)-independent (L571's clause (iv), with L205; first filed
+   on L204, refuted as stated, and L303, stale).
 3. **RESIDUE-ALPHABET data** (value residues mod m, joint with
    word data) collapses to word data times the initial label by
    the general affine collapse, and the twin acts on every
    residue alphabet by a fixed relabeling of c-independent
-   censuses (L249; the measure-side mirror of L53's
-   relabeling-covariance no-go).
+   censuses (L571; first filed on L249, refuted as stated; the
+   measure-side mirror of L53's relabeling-covariance no-go).
 
 What remains — the only value data the twin conjugation moves
 non-relabelably — is ORDER/POSITIVITY structure: s(x) = -x
@@ -290,10 +292,15 @@ The door-4 program ran under a standing kill-only pre-gate (a corridor-bar rider
 held pending activation constants); the constants never arrived, the gate never
 armed, and its refusal counter closed at zero. Of the five door-4 rows, L205
 stands; L204 and L249 are REFUTED AS STATED in this tree (the compound EVEN3X1
-member price, and its import), and L302 and L303 carry stale-verification
-marks. The door-level verdicts stand on their current warrants: s4/s4b ride the
-proved successor L571; s1a/s2 ride surviving L204 fragments pending the open
-successor shell L572; the two prior adversarial audits are history that does
-not transfer as warrant. Each row page carries its own shape's post-mortem and
-self-contained machine evidence; this synthesis is the door-level reading of
-those verdicts.
+member price, and its import), and L302 and L303 carry stale-verification marks.
+The door-level verdicts stand on their current warrants: s4/s4b ride the proved
+successor L571 (tier 1), at q = 3 and its twin, off sets of upper natural
+density 0, on its witnessed inventory, and L571's clause (v) carries the s1a
+kill in that same scope; s1a and s2 in their full registered scope rest on L204
+clauses that survived attack but carry no standing, pending the open successor
+shell L572; s3 rides L303, stale; the two prior adversarial audits are history
+that does not transfer as warrant. On 2026-10-07 the shape table and the
+obituary synthesis were corrected to cite L571 where they cited the refuted L204
+and L249 as warrants, and to mark L302 and L303 stale where cited. Each row page
+carries its own shape's post-mortem and self-contained machine evidence; this
+synthesis is the door-level reading of those verdicts.

@@ -47,7 +47,7 @@ status: proved
 tier: 0
 depends_on: [L607, L608]
 created: 2026-08-01T06:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:14:08Z
 ---
 
 # theory/spine_potential/L609_lifetime_occupancy_density
@@ -94,7 +94,7 @@ subprocess-isolated mutations failing by name):
 
 ```
 python3 wiki/theory/spine_potential/L607_transducer_carry_sustainability/derivation/evidence/util/occupancy_bootstrap_check.py
-python3 wiki/theory/spine_potential/L607_transducer_carry_sustainability/derivation/evidence/util/occupancy_pincer_recheck.py --out-dir /tmp/l609-recheck
+python3 wiki/theory/spine_potential/L607_transducer_carry_sustainability/derivation/evidence/util/occupancy_pincer_recheck.py
 python3 wiki/theory/spine_potential/L607_transducer_carry_sustainability/derivation/evidence/util/running_max_check.py --out-dir /tmp/l609-runmax
 python3 wiki/theory/spine_potential/L607_transducer_carry_sustainability/derivation/evidence/util/n24_n27_recheck.py --out-dir /tmp/l609-n24rc
 python3 wiki/theory/spine_potential/L607_transducer_carry_sustainability/derivation/evidence/util/lambda_push_check.py
@@ -102,6 +102,9 @@ python3 wiki/theory/spine_potential/L607_transducer_carry_sustainability/derivat
 
 `occupancy_bootstrap_check.py` B0-B5 (mutations `kprime_pad_zero`,
 `tiers_untruncated`, `lambda_nine_tenths` firing by name);
+`occupancy_pincer_recheck.py` R8 and R10-R11 (independently written:
+the exponent pair `(200/199)^80 < 3/2 < (200/199)^81`, the class cover
+and the four-piece closure at exact `n_j, s_j`; it takes no options);
 `running_max_check.py` (10 predicates; mutations `exponent_80`,
 `wrong_reciprocal`, `drop_additive` firing by name);
 `n24_n27_recheck.py` part A (A1-A7, independently written: the
@@ -115,11 +118,13 @@ is OFF-card: cross-check only, certifies nothing.
 ## Current standing
 
 Tier 0, author-recorded: candidate proofs at their stated fences,
-recorded by the authoring chain after its own adversarial audit and
-an in-chain independent re-verification pass (independent
+recorded after the author's own adversarial audit and a
+re-verification pass within the authoring work (independent
 re-implementations of the assembled inequality and both threshold
-searches). Independent verification beyond tier 0 belongs to the
-verify channel; nothing here asserts it.
+searches). No report or grade of that pass is retained, so it
+warrants no tier; tier 1 needs an independent fresh-context
+adversarial verification with a retained record, and nothing here
+asserts it.
 
 ## Roadmap
 
@@ -134,7 +139,7 @@ verify channel; nothing here asserts it.
 
 **Next**
 
-1. Survive the verify channel (tier 1).
+1. Survive an independent fresh-context adversarial verification (tier 1).
 2. The route's surviving obligations are unchanged (arm 2 pass-gap
    upper bound or critical-slowness exclusion); this card narrows
    neither — see the shared derivation package's ghost-verdict section.

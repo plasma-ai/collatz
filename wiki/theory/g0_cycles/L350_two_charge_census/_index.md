@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T12:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:12Z
 ---
 
 # theory/g0_cycles/L350_two_charge_census
@@ -77,14 +77,17 @@ q = 2^21 + 3^13 — at the doubled cell. The conversion is signed
 throughout (charges carry signs, same-sign censuses provably
 all-positive, the chains are +1/-1-side objects at once), and it is
 exact bookkeeping, not a mean-value argument: every census is an
-enumerable set, realized here at all seven multipliers of record.
+enumerable set; the statistic is computed at all seven multipliers
+of record, and three of them (T(-1), T(3), T(-13/3)) are realized
+as censuses through the bijection in the evidence.
 The d' = 149 entry of the (1,1) census — one cyclic orbit counted at
 its 8 balanced cuts — is the census reading of an honest 3x+149
 cycle living inside the corner cell's doubled determinant.
 
-**What the claim carries — and what it does not.** The m = 92
-word-sum floor that sits beside the census identity at this cell is
-not part of this claim. With its equality case it is the two-word
+**What the claim carries — and what it does not.** The word-sum
+floor that sits beside the census identity at this cell (RC-0's
+(U3): rho >= 3^K - 2^K at every rotation) is not part of this
+claim. With its equality case it is the two-word
 spectrum of
 [[theory/g0_cycles/L371_t_equals_f/_index|L371]] (ii), refined per block
 count by L371 (v), and that subsumption is recorded at the (U3)
@@ -126,7 +129,7 @@ closed two-charge chains at the doubled cell]].
 - [x] Evidence green in both modes: all seven T values of record,
   the bijection at three charges, exhaustive scan-vs-image equality
   at the toy cells, the load-bearing balanced cut.
-- [x] The m = 92 word-sum floor is subsumed by L371 (ii)/(v) and
+- [x] The word-sum floor is subsumed by L371 (ii)/(v) and
   recorded at RC-0's (U3) clause — not carried here.
 - [ ] Independent fresh-context adversarial verification (tier
   0 -> 1).

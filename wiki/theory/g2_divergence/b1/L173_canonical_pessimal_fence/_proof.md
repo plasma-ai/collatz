@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:55:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:18:17Z
 ---
 
 # theory/g2_divergence/b1/L173_canonical_pessimal_fence/_proof
@@ -54,8 +54,8 @@ The endpoint certificates
     M(407/1024) > 1.00233473 > 1,
     M(51/128) < 0.99924336 < 1
 
-are decided by exact rational arithmetic: 80-digit dyadic brackets
-lo < r^(p/q) < hi for r in {2, 3}, proved by exact q-th powering,
+are decided by exact rational arithmetic: 80-digit decimal brackets
+lo < r^(p/q) < hi for r in {1/2, 3}, proved by exact q-th powering,
 then endpoint substitution (M is increasing in the z and 3^theta
 placeholders separately). So the floor crossing lies in
 (407/1024, 51/128) -- L150's bracket, independently re-certified

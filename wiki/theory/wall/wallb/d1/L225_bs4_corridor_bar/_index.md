@@ -99,7 +99,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:33:10Z
-updated: 2026-09-18T05:17:27Z
+updated: 2026-10-07T20:14:57Z
 ---
 
 # theory/wall/wallb/d1/L225_bs4_corridor_bar
@@ -198,7 +198,8 @@ it): this row was never subjected to an adversarial batch verification;
 its promotion rests on a fresh-context re-verification
 that re-derived the corridor inequality end-to-end from the cited
 inputs (L92, L29, L63(ii): tier 1 until 2026-09-17, when they were
-lowered to tier 0; L29 reads tier 1 again on its own filed record),
+lowered to tier 0; L29 and L63 read tier 1 again on their own records
+filed 2026-09-18, L92 stays tier 0),
 re-derived the band constants and the truncation-kill mechanism, re-ran
 the machine leg exactly, and failed to refute the row; a second
 confirmation exists only as a recorded attestation with no separate

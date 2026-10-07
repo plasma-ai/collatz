@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:27:09Z
-updated: 2026-07-23T22:27:09Z
+updated: 2026-10-07T20:19:54Z
 ---
 
 # Proof of L263 (OLA-3 termwise identification and certified bracket)
@@ -34,7 +34,7 @@ suffix form: R_i = sum_(j=1..i) 3^(j-1) 2^(e_(j+1) + ... + e_i).
 Base i = 0 is empty; the step multiplies every existing term by
 2^(e_(i+1)) -- extending each suffix sum by the new letter -- and
 appends the new term 3^i 2^0. For the prefix form, substitute
-j' = r - j and read the word reversed: the same sum re-indexes as
+j' = r + 1 - j and read the word reversed: the same sum re-indexes as
 sum_(j=1..r) 3^(r-j) 2^(S'_(j-1)) where S' are the prefix sums of
 the reversed word. Both equalities are the same one-line induction;
 the machine exhibit replays all 6 + 36 + 216 + 1296 = 1554 formal
@@ -87,7 +87,7 @@ The machine leg checks the letter table to n = 66 (menus to letter
 
 **Reduction to integer comparisons.** With A = 3^theta and
 W = 2^theta, multiply M_menu(theta) > 1 through by the positive
-quantity W^E_max (1 - W^(-6)):
+quantity W^k (1 - W^(-6)), with k = 6, 6, 4 for the three lines:
 M_ks > 1 iff A (W^2 + 1) > W^6 - 1;
 M_k4 > 1 iff A (W^4 + 1) > W^6 - 1;
 M_k6 > 1 iff A (W^2 + 1) > W^4 - W^(-2).

@@ -48,7 +48,7 @@ tier: 0
 depends_on:
   - L159
 created: 2026-07-24T12:02:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:12Z
 ---
 
 # theory/wall/sign_datum/L415_blind_f_ownership
@@ -84,20 +84,17 @@ carries their verdict and criteria, not a re-execution.
 (mod 8), v2 = 2) and 3^N == 1 (mod 8) for N even (giving
 3^N + 1 == 2 (mod 8), v2 = 1). `evidence/main.py` re-verifies the
 law by direct exact-integer valuation over N = 1..4000 (`--full`:
-N = 1..40000) and checks the two mod-8 congruences symbolically
-over the same range; exit 0 = green, runtime seconds. Clauses (i)
+N = 1..40000) and checks the two mod-8 congruences at every N of
+the same range; exit 0 = green, runtime seconds. Clauses (i)
 and (ii) are author-recorded; verifying them here means constructing
 the models and executing the discharge table against the committed
 family data -- the promotion path, deliberately not claimed by this
 filing.
 
-**Area frame.** [[theory/wall/_index|The wall chapter names this claim
-as the filed Blind_F ownership leg of the two-legged sign-datum
-doctrine: the adjudication of who owns the sign datum below
-induction, carried at the filing's honest grade — in-tree proof for
-the valuation law, author-recorded standing for the model closure —
-with the walled ideation-kills door enforcing the same ownership
-discipline in the negative]].
+**Area frame.** [[theory/wall/_index|The wall chapter lists this claim
+as the filed Blind_F ownership, its disposition carried on this card:
+in-tree proof for the valuation law, author-recorded standing for the
+model closure and the smuggling discharge]].
 
 **Standing.** Clause (iii) proved (elementary, machine-checked
 in-tree); clauses (i)-(ii) author-recorded, their constructions and
@@ -119,8 +116,8 @@ claim owner reads this filing and rules.
   its own filer.
 - [x] The
   [[research/wall/sign_datum/blind_f_ownership_l415/doors/recorded_ideation_kills_sign/_index|recorded_ideation_kills_sign]]
-  door walled: six graded ideation kills, each with its kill mechanism, grade,
-  and opt-in.
+  door walled: six recorded proposals (five killed, one parked), each with its
+  kill mechanism, scope, and reopening condition.
 - [ ] The promotion path: construct the models and run the 26-row
   discharge table against the committed family data -- deliberately
   not claimed by this filing.

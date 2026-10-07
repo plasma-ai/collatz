@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:13:38Z
 ---
 
 # theory/wall/value_floors/L317_band_window_floor/_proof
@@ -91,8 +91,9 @@ r_0). The band condition 2^{E(r)} <= 2^B 3^r pits 4^r against
 terms -- and since 4/3 > 1 it fails for all r past an explicit
 crossing; each root therefore contributes finitely many in-band
 (B, r) cells, and the per-B population is finite. The complete
-counts, certified by enumeration over all v_0 + 1 <= 2^B with a
-band-exit certificate per root: 1, 2, 5, 13, 28 chains for
+counts over r >= B + 1 (the floor's range), certified by
+enumeration over all v_0 + 1 <= 2^B with a band-exit certificate
+per root: 1, 2, 5, 13, 28 chains for
 B = 1, ..., 5, with last populated r = 2, 4, 7, 9, 12. QED (v).
 
 **Why the floor does not collide with bar attainment.** A +1 cell

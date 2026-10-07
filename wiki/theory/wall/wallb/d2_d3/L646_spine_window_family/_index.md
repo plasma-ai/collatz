@@ -85,7 +85,7 @@ tier: 0
 depends_on:
   - L645
 created: 2026-07-30T11:30:29Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:20:03Z
 ---
 
 # theory/wall/wallb/d2_d3/L646_spine_window_family
@@ -137,7 +137,7 @@ removes the archimedean route entirely — in-window-ness is a word
 condition, not a CF-ladder decision; the CF terrain prices what
 remains of L645's Case B (gap-rich words).
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1):
-not consumed — and now load-bearing in absence: the family shows no
+not consumed — and load-bearing in absence: the family shows no
 irrationality-measure strengthening could have proved the refuted
 avoidance statement.
 [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 0,

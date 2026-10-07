@@ -2,13 +2,13 @@
 name: theory/g2_divergence/gf
 desc: |
   The orbit generating-function lane: rational generating functions
-  force eventual periodicity (the Bell--Lagarias resolution), the
-  pinning package, and the analytic-family framework that prices the
-  transcendence route to divergence.
+  force eventual periodicity (the Bell--Lagarias resolution), and the
+  pinning package and Hankel first-order cap, the wall theorems that
+  record why the transcendence route to divergence stalls.
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:42Z
 ---
 
 # theory/g2_divergence/gf
@@ -46,6 +46,10 @@ radii-only rationality criteria below 1 are false. Proved.
 
 The gf family carries the generating-function attack: divergence
 forces an irrational orbit generating function (Lemma A and its
-biconditional corollaries), the pinning package that would upgrade
-irrationality to transcendence-grade exclusions, and the framework
-fences recording exactly why the analytic route stalls.
+biconditional corollaries). The natural next step, upgrading
+irrationality to transcendence-grade exclusions, is walled: the
+pinning package proves that every p-adic radius of the orbit
+generating function, p not dividing k, is pinned at 1 and that radii-only
+criteria below radius 1 are false, and the Hankel first-order cap
+records why the 2-adic determinant route cannot supply the missing
+criterion.

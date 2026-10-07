@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:55:00Z
-updated: 2026-09-18T22:10:39Z
+updated: 2026-10-07T20:21:03Z
 ---
 
 # theory/wall/drift
@@ -71,10 +71,14 @@ exclusions that follow. The quantified drift floor carries the exact
 window identity, the unconditional packing cap, the density edge at
 every cut, and the crash-stratum squeeze with its sign-direction
 mirror; the super-logarithmic crash exclusion turns the floor into a
-word-exclusion theorem at the -1/(6 log 6) threshold; the zero-state
-carry defect is the calibration datum showing what the floor does not
-supply; and the depth-capacity ledger with the consumption cadence
-prices span transport against packing consumption. Everything here is
-sign-aware in exactly one place — the mirror direction of the floor —
-and that single consumption of the +1 constant is what the wall
-chapter cites from this family.
+word-exclusion theorem for every word whose liminf D_p/log p lies
+strictly below -1/(6 log 6), the threshold itself out of reach; the
+zero-state carry defect is a Terras-side calibration datum, locating
+where the sign-blindness of the (3,+1) and (3,-1) Terras automata
+fails under 2-adic refinement, and no proof chain consumes it; the
+depth-capacity ledger prices end-of-span depth by exact span
+transport, and the consumption cadence prices the packing cap against
+the factor-6 mark schedule. The floor's sign direction — the 3n-1
+mirror cannot dip below 1/n_0 at all, while the +1 system dips by at
+most the logarithmic packing budget — is where the floor consumes the
+sign of the additive constant.

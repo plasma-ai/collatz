@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: [L310]
 created: 2026-07-23T23:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:13:38Z
 ---
 
 # theory/wall/value_floors/L311_cone_nesting_death
@@ -107,8 +107,8 @@ plus positivity of lags, the no-wall family is a two-line D3
 computation. Machine evidence green in quick and full modes: the
 strict-tightening count equals the anchor index at every realized
 coast anchor of the documented battery; the 2^j family's coast
-count is exactly j - 1 at j up to 200 with the boundary values
-D3(2) = 1, D3(1) = 3 pinned.
+count is exactly j - 1 at j in {2, 3, 8, 32, 64, 128, 200} with
+the boundary values D3(2) = 1, D3(1) = 3 pinned.
 
 ## Roadmap
 

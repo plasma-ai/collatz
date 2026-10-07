@@ -35,7 +35,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T12:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:17:55Z
 ---
 
 # theory/models_computation/L50_cousin_rig_state_datum
@@ -87,19 +87,21 @@ exact j = 2 values (8 vs 4); exit 0 = green, instant. Clauses
 its data, neither of which is held here -- the promotion path, not
 claimed here.
 
-**Standing.** Clause (3) proved in-tree (exact arithmetic);
-clauses (1)-(2) author-recorded machine data whose harness is not
-held here. Recorded by the filing author (tier 0). The statement
-text was reworded to remove predecessor identifiers and stale
-standing glosses; its mathematical content is unchanged (the text
+**Standing.** Clause (3) is checked in-tree by exact arithmetic for
+j = 1..24; for j >= 3 it is the standard fact
+ord_{2^j}(3) = ord_{2^j}(5) = 2^{j-2}, which no proof page of this
+card records. Clauses (1)-(2) are author-recorded machine data whose
+harness is not held here. Recorded by the filing author (tier 0).
+The statement text was reworded to remove predecessor identifiers
+and stale standing glosses; its mathematical content is unchanged (the text
 before rewording is the one this path held on 2026-09-17; that
 text is not retained). Consumer: L234's calibration face.
 
 ## Roadmap
 
-- [x] Clause (3) proved in-tree: the saturation caps ord_{2^j}(m) 2^j
-  agree at every j except the exact j = 2 separation (8 vs 4); evidence
-  green.
+- [x] Clause (3) checked in-tree for j = 1..24: the saturation caps
+  ord_{2^j}(m) 2^j agree at every such j except the exact j = 2
+  separation (8 vs 4); evidence green.
 - [x] Clauses (1)-(2) recorded as machine data, with the state harness
   named as their definition source (author-recorded; the harness is
   not held here).

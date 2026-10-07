@@ -49,7 +49,7 @@ status: proved
 tier: 0
 depends_on: [L526, L527, L528, L529, L601, L684, L685, L686, L687, L688, L689, L690, L693]
 created: 2026-08-01T06:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:19:07Z
 ---
 
 # theory/spine_potential/L694_bare_spine_composition
@@ -106,10 +106,12 @@ kernel-pinned iff declarations; the L(6) construction discharges
 cofinality, admissibility, (LC), spread and the first-rung caps by band
 selection and Dirichlet-class arguments only (CV1-clean; no effective
 input).  The content survived the compositions package's
-independent hostile cycle; the reviewer's C3 (e)-ruling — the in-statement
-conditionality is exactly right, not the definitional-material exception —
-is graded on the shared derivation package's verify surface and is carried here
-verbatim.
+independent hostile cycle (C3 refutation-failed on the mathematics); the
+reviewer's C3 (e) dependency check fails at the live tier-0 standing of
+L601, L684-L689 and L690, and the grading record beside the report on the
+shared derivation package's verify surface classifies that failure as
+dependency-tier — the in-statement conditionality is exactly right as
+filed, not the definitional-material exception.
 
 ## Scope and sign-site
 
@@ -133,10 +135,11 @@ with the composed-predicate legs) in place, bare python3.
 ## Current standing
 
 Proved (conditional as stated), tier 0 — author-recorded.  Clause content
-survived one independent hostile verification cycle (C4's overreach in the
-shared derivation was repaired by the author and is
-excluded from this row's statement); this card/statement pairing is newly
-minted and has not itself been audited.
+survived one independent hostile verification cycle on the mathematics,
+with its dependency check failing at the tier-0 rows the condition names
+(C4's overreach in the shared derivation was repaired by the author and is
+excluded from this row's statement); this card/statement pairing has not
+itself been audited.
 
 ## Roadmap
 

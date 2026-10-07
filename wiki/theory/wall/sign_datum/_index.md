@@ -4,13 +4,15 @@ desc: |
   The sign-datum family: what the +1's sign is worth as an additive
   datum — the additive sign datum itself with its named instruments,
   the sign-consumption witnesses, the signed-term stress test, the
-  fragment-entailment theorem locating exactly which fragments of the
-  datum each named instrument consumes, and the tower identity behind
-  the two-adic entailments.
+  fragment-entailment theorem locating the arithmetic fragment that
+  entails the raw 2-adic datum, the tower identity making the
+  affine-cut additive data and the P3 channel one integer object, and
+  the Blind_F ownership filing on the fragment theorem's open model
+  construction.
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-09-17T18:00:24Z
+updated: 2026-10-07T20:21:03Z
 ---
 
 # theory/wall/sign_datum
@@ -82,10 +84,14 @@ exhibit the first schemas that genuinely consume it and separate its
 vanishing metric footprint from its persistent Boolean one. The
 stress test (L154) refutes the universal reading of the signed term
 as the missing certificate input, the fragment-entailment theorem
-(L159) locates the expressibility line — exponent-inventory
-induction — below which the raw 2-adic datum is entailed for free,
-and the tower identity (L176) shows the affine-cut additive data and
-the P3 channel are one integer object. Together they fix what "the
-wall consumes the sign" means and price exactly which reads of the
-+1 an instrument must couple to before sign-consumption claims carry
-any content.
+(L159) locates the expressibility line at exponent-inventory
+induction — every fragment carrying it entails the raw 2-adic datum
+with zero port instances, while bare congruence arithmetic decides
+each fixed-N instance — and the tower identity (L176) shows the
+affine-cut additive data and the P3 channel are one integer object.
+The Blind_F ownership filing (L415) closes the model construction
+L159 leaves open, at Port_inf strength, and discharges its smuggling
+criterion per family, both author-recorded. Together they fix what
+"the wall consumes the sign" means and price exactly which reads of
+the +1 an instrument must couple to before sign-consumption claims
+carry any content.

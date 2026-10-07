@@ -59,7 +59,7 @@ status: proved
 tier: 0
 depends_on: [L119]
 created: 2026-07-24T07:13:07Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:58Z
 ---
 
 # theory/g0_cycles/L238_wedge_census_pin
@@ -103,8 +103,9 @@ business.
 
 The census cells sit at the junction of the cycle wedge and the
 divergence-side economics: the g2_divergence area chapter frames the
-same census content narratively (the hail-mary counting-door
-record); this claim is the minted row that framing points to for any
+same census content narratively (its wedge-census summary,
+which names this list the target of any counting-door proposal);
+this claim is the minted row that framing points to for any
 proof-chain use.
 
 ## How to verify
@@ -164,17 +165,18 @@ inputs: [[../library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms
 shelf's Simons-de Weger card grounds the Lemma-7 bands c_m, r_m and
 the printed ceiling -- consumed as printed formulas evaluated as
 certified intervals]] (this census, unlike the W92* chain, does
-consume Lemma 7); [[../library/barina_2020_convergence_verification/_index|the cycles shelf's
-Barina card grounds the floor's computational provenance]]; and
+consume Lemma 7); [[../library/barina_2025_improved_verification_limit/_index|the Barina (2025)
+card grounds the floor's computational provenance, its Section 6
+coverage of every start below 2^71]]; and
 [[../library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|the s-unit shelf's
 Evertse-Schlickewei-Schmidt card grounds the Lemma-4.5 n!-floor,
 consumed verbatim at n = p - 1 and extended by the elementary
 padding remark]].
 
-**Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
-claim as the duty ledger of the m = 92 endgame -- the exact cell
-list every kill speaks against -- and as the carrier of the route-3
-wedge-arrangement frame recorded in its unexecuted reopenings]].
+**Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter names this
+claim as the carrier of the route-3 wedge-arrangement frame recorded
+in its unexecuted reopenings, against which any reopening must be
+minted afresh]].
 
 ## Roadmap
 

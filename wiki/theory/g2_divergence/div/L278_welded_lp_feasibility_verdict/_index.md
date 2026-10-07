@@ -55,7 +55,7 @@ depends_on:
   - L142
   - L271
 created: 2026-07-24T06:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:22:46Z
 ---
 
 # theory/g2_divergence/div/L278_welded_lp_feasibility_verdict
@@ -130,12 +130,15 @@ registered row set, by pre-registration discipline.
 **How to verify.** The family of record is deterministic:
 `evidence/util/lp5_build.py` rebuilds and re-certifies the cell
 tables (21 internal checks), `evidence/util/lp5_assemble.py`
-serializes the 28 LPs from them, `evidence/util/lp5_twin_control.py`
+serializes from them the 14 c=+1 and 14 c=-1 LPs at V = 2^32,
+`evidence/util/lp5_twin_control.py`
 re-runs the (5, 7) twin gate (9 checks) and stamps the tables hash,
 `evidence/util/lp5_verify.py` re-checks every committed certificate
 point (`evidence/assets/lp5_certs.json`, `_v40.json`) against every
-serialized row with independent evaluation arithmetic plus spot
-re-derivations of the R2/R6/R7 coefficients (6 checks), and
+row -- the V = 2^32 points against the serialized rows with
+independent evaluation arithmetic, the V = 2^40 points against an
+in-memory re-assembly through the assembler's own row check -- plus
+spot re-derivations of the R2/R6/R7 coefficients (6 checks), and
 `evidence/util/lp5_price.py` re-establishes clause (b)'s pricing
 analysis at the ghost (9 checks). `evidence/main.py` orchestrates
 the full chain in that order inside `output/` and fails on any
@@ -165,9 +168,10 @@ Recorded by its author (tier 0); awaiting independent verification.
 - [ ] Tier 0 only: awaiting independent fresh-context verification.
 
 **Next:**
-1. Charge the independent verification pass: the verdict is the
-   citable death of the program, so anything that cites the fence
-   makes it load-bearing and triggers the tier floor.
+1. Independent verification: the verdict is the citable death of
+   the program, so a result that comes to rest on the fence makes
+   it eligible for review; citing it is not by itself a trigger
+   (`docs/anatomy.md` "Tiers").
 2. Direct all successor pressure through L271's doors
    (corridor_anchoring is the one open shape); by pre-registration
    discipline nothing more is run inside this claim's registered

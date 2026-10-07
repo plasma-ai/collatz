@@ -46,7 +46,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:14:08Z
 ---
 
 # theory/models_computation/L109_all_degrees_annotation_kill
@@ -139,7 +139,8 @@ polynomial-complete on both sides of the certificate interface]].
 **How to verify.** `python3 evidence/main.py` (full: about 0.9 s) or
 `python3 evidence/main.py --quick` (about 0.2 s). The evidence
 builds the certificate grid for all three rigs across eleven moduli
-and degrees up to 4 (103 instances in full mode), asserts every
+at degrees 1 to 3, plus degree 4 on the Terras rig at M in
+{2, 3, 4, 8} (103 instances in full mode), asserts every
 engine fact per witness (defining congruence, rho closed form, dip
 positivity, identity (*), t = 0 bound, N_p = s_p by direct
 recomputation, orbit simulation), finds and exactly verifies an
@@ -188,7 +189,7 @@ for this claim in this tree.
 - [x] Proved self-contained (every load-bearing fact on the claim's
   own pages, depends_on empty).
 - [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
-  revision and paths, an independent fresh-context reviewer's report with its
+  by paths and date, an independent fresh-context reviewer's report with its
   restatement, attacks and verdict, and a grade by a grader distinct from author
   and reviewer; the review this card describes (210/210 shapes killed by its own
   certificate family, positive control confirming the kill is not vacuously

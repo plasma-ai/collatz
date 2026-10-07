@@ -32,7 +32,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:17:28Z
 ---
 
 # theory/g0_cycles/L231_corner_both_signs_duty
@@ -74,8 +74,9 @@ door composes with.
 not a count reduction: all-upper words at the corner were
 self-contradictory to begin with, so no otherwise-realizable word is
 removed. Its value is in what any closing argument must now respect --
-and in its sign consumption: the sign anchor Delta = 2^A - 3^K > 0 is
-a consequence of the block ledger, not an input, and the mirrored duty
+and in its sign consumption: the sign anchor Delta = 2^A - 3^K > 0
+enters only as the certified fact Lambda(q') > 0 at the fixed cell,
+not as an assumption about the cycle, and the mirrored duty
 on the 3n-1 twin is realized by the twin's existing cycles rather than
 contradicted. An argument that ignored the sign of Delta could not
 prove this statement.
@@ -98,7 +99,7 @@ restated and certified locally, deliberately narrower than the window
 machinery's dependency set. C2 the corpus pin (the verified floor) is
 NOT consumed here; the label "composite C2" is the historical name of
 this corollary, distinct from that pin. Author-recorded (tier 0): no
-independent verification record (revision, scope, verdict) is retained
+independent verification record (paths, date, scope, verdict) is retained
 under `evidence/verify/`; the standing rests on the proof and evidence
 named here.
 
@@ -116,7 +117,7 @@ item is the independent verification record.
 - [x] Proved from pinned CF facts only (no floor, ceiling, ladder, or
   width input; `depends_on` empty by design).
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths,
+  verification contract, with its report (subject paths, date,
   verdict) and a distinct grader's grade retained under
   `evidence/verify/`.
 - [x] Evidence green at both precisions: exactly the pinned CF facts

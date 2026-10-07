@@ -54,7 +54,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:25Z
 ---
 
 # theory/g0_cycles/L281_degree2_window_engine
@@ -90,8 +90,9 @@ products, not just increments, so the engine must carry exact values
 -- that is what the stepper closed form (T) provides in one mechanical
 derivation, replacing per-family case analysis. Row semantics (R)
 turns "does a quadratic certificate beat the bar on a family's tail"
-into two finite lex disjunctions, making the space of degree-2
-certificates decidable by a finite branch tree per template. The
+into two finite lex disjunctions, making the degree-2 question
+decidable, relative to the pre-registered family basis, by a finite
+branch tree per template. The
 gauge lemma (G) is a reusable certificate-hygiene datum beyond this
 family of questions: any normalization written on a literal
 coefficient is meaningless in the presence of function-level
@@ -179,8 +180,8 @@ is
 [[theory/g0_cycles/L282_degree2_quadratic_alias_verdict/_index|L282]],
 and the signed-block verdict with its gates is
 [[theory/g0_cycles/L283_degree2_signed_block_verdict/_index|L283]].
-Author-recorded (tier 0): no independent verification record (revision,
-scope, verdict) is retained under `evidence/verify/`; the standing rests
+Author-recorded (tier 0): no independent verification record (paths,
+scope, date, verdict) is retained under `evidence/verify/`; the standing rests
 on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this

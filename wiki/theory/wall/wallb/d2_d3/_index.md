@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-10-02T23:11:24Z
+updated: 2026-10-07T20:29:29Z
 ---
 
 # theory/wall/wallb/d2_d3
@@ -154,8 +154,8 @@ m <= -5 is confined to a <= 3-step layer at Q in [t, t+2].
 Candidate proof, tier 0. Map: T, q = 3.
 
 [[theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1/_index|L644_drift_carry_identity_and_p1/]]: L644 (the drift/carry defect identity and the P+ arm): eta_j =
-zeta_j - zeta'_j 2^(-e_j) exactly, so eta_j < zeta_j
-unconditionally (I); every positive-margin event must spend the
+zeta_j - zeta'_j 2^(-e_j) exactly, so eta_j < zeta_j on every
+agreed itinerary (I); every positive-margin event must spend the
 companion's 2l-bit lead first (P1), forcing S_j >= 2l (C1); the
 H2-conditional epoch corridor for in-window l=1 events (K);
 addenda: the offset is the log-ratio of 3^(j+1)/h (L, a division
@@ -196,8 +196,10 @@ on each row's page.
 
 The door asked whether a window length k(x) growing with the
 start can defeat the fixed-template kill (L167). Every registered
-shape carries a kill or vacuity verdict, so the door is closed by
-exhaustion of its registered class; its product is not a
+shape carries a kill, a conditional kill (c = 1, on H_Fa) or a
+vacuity verdict, so the door is closed by exhaustion of its
+registered class, at c = 1 conditionally on H_Fa; its product is
+not a
 candidate but a wall datum — a new kill mechanism (the chain
 ledger) and the exact statement of what any replacement must
 read.
@@ -209,7 +211,7 @@ read.
 | s1, c = 2 (and any k(x) - log2 x -> +infinity) | k(x) = floor(2 log2 x) | BEYOND-HORIZON, parked as vacuous, not killed: the window word exceeds every pinnable budget | [[theory/wall/wallb/d2_d3/L200_beyond_horizon/_index\|L200]], via [[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index\|L199]] |
 | s2 | k(x) = c nu2(x+1) | bar-FAIL, degenerate: window 0 on every even start | [[theory/wall/wallb/d2_d3/L197_entry_blindness/_index\|L197]] |
 | s2a | k(x) = a + c nu2(x+1) | bar-FAIL: entry-blindness — every jump family enters at potential 0, the window is fixed there, and the fixed-window kill fires at every scale | [[theory/wall/wallb/d2_d3/L197_entry_blindness/_index\|L197]] |
-| s3 | potential drop averaged over growing windows, with correction | bar-FAIL: readings A and B dead (slope survival + chain composition at c = 1; fence-free power-of-2 chains at c < 1; the per-window average by slope arithmetic alone); the correction corridor fenced loud | [[theory/wall/wallb/d2_d3/L248_growth_amortization/_index\|L248]] |
+| s3 | potential drop averaged over growing windows, with correction | bar-FAIL: readings A and B dead, reading A at c = 1 conditionally on H_Fa (slope survival + chain composition at c = 1; fence-free power-of-2 chains at c < 1; the per-window average by slope arithmetic alone); the correction corridor fenced loud | [[theory/wall/wallb/d2_d3/L248_growth_amortization/_index\|L248]] |
 
 Supporting structure rows:
 [[theory/wall/wallb/d2_d3/L195_instrument_crosscheck/_index|L195]] (the
@@ -223,7 +225,8 @@ bits beyond the window, the jump families stay class-realizable,
 and the fixed-template Farkas closure reasserts in direction form
 (L196); the wall hit is the fixed-template kill's own cone,
 degraded but sufficient. Growth at the natural scale (c = 1)
-escapes the fixed-template kill and dies at the same moment: the
+escapes the fixed-template kill and is exposed to the chain kill
+at the same moment, dead conditionally on H_Fa: the
 climb gain k(log2 3 - 1) is paid only by zeroing the Archimedean
 atom (alpha = 0 forced on L558's fixed JUMP_X1 class — the
 fixed-template cone provably cannot close through class families
@@ -241,7 +244,8 @@ pay (entry-blindness, L197 — the fixed-window jump kill fires
 verbatim), and amortization across growing windows buys nothing
 (L248: constants and vanishing errors drop out of every slope
 forcing, the weak cones still force alpha = 0 at c = 1 and the
-triple zero at c < 1, and chain composition kills both).
+triple zero at c < 1, and chain composition kills c < 1
+outright and c = 1 conditionally on H_Fa).
 
 **Wall contribution.** Growth pays the climb gain only by pricing
 the Archimedean atom out of the class, and what remains cannot
@@ -262,21 +266,22 @@ residue class and not Archimedean in log2 — beyond-budget orbit
 data, i.e. value-reading, the wall program's hunted object.
 Quantitatively (L248's corridor fence): an amortized escape must
 carry a correction budget growing at least like the realized
-chain length along the shallow-chain families, and the sole
-unclosed band is x-dependent corrections between omega(log log x)
-and o(log x).
+chain length along the shallow-chain families, and no committed
+chain theorem closes the band of x-dependent corrections between
+omega(log log x) and o(log x).
 
-**Obituary fences, loud.** The all-(n0, r) chain-existence claim
-at c = 1 rests on the backward construction with its
-landing-margin fence — every committed instance unconditional and
-forward-verified, margin events never observed (L247's
-margin-events door); the c < 1 power-of-2 chains carry no such
-fence. The constructive twin — both-ends-shallow chains of length
-omega(log bitlen) — is open (L248's corridor door; the sporadic
-deep-ender front on L301's door is its kill-side twin). Kills are
-stated at U = U_PRIMARY, with the finite-U extension an unclaimed
-remark on L247. The c = 2 line is parked as a vacuity, not
-killed.
+**Obituary fences, loud.** The all-(n0, r) chain supply at c = 1
+is the hypothesis H_Fa, not a theorem: the backward construction
+proves its step algebra and landing lemma, and the landing-margin
+obligation F-a stays open — every committed instance
+unconditional and forward-verified, margin events never observed
+(L247's margin-events door); the c < 1 power-of-2 chains carry no
+such fence. The constructive twin — both-ends-shallow chains of
+length omega(log bitlen) — is open (L248's corridor door; the
+sporadic deep-ender front on refuted L301's door is its kill-side
+twin). Kills are stated at U = U_PRIMARY, with the finite-U
+extension an unclaimed remark on L247. The c = 2 line is parked
+as a vacuity, not killed.
 
 ## Door 3 — vanishing and shaped schedules: closed
 
@@ -333,12 +338,15 @@ Both door programs ran under a corridor-bar pre-gate armed as a
 second admission gate; its input constants never arrived, and the
 gate never ran on any row of either door. Because that gate was
 necessary-only — able to kill, never to admit — its dormancy
-cannot have hidden a pass: every verdict on this page is a kill
-or a vacuity on the admission bar itself. Recorded here, and on
-the two doors' terminal kills (L247, L202), so the lane's
-verification surface is priced honestly.
+cannot have hidden a pass: every verdict on this page is a kill,
+a conditional kill or a vacuity on the admission bar itself.
+Recorded here, and on the two doors' terminal kills (L247, L202),
+so the lane's verification surface is priced honestly.
 
 A fence-bounded "not found" is a fence datum: nothing on this
 lane is a non-existence claim beyond the proved classes — the
-fixed-template and horizon MARF classes with the validity notions
-committed on the rows.
+fixed-template MARF class, and the horizon MARF class
+conditionally on H_Fa, with the validity notions committed on the
+rows. On 2026-10-07 the door-2 verdict, post-mortem, fences and
+this paragraph were corrected to state the horizon kill as
+conditional on H_Fa, as L247 and L248 record it.

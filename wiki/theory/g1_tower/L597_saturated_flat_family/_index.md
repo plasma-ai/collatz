@@ -66,7 +66,7 @@ status: proved
 tier: 0
 depends_on: [L379, L428]
 created: 2026-07-30T02:32:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:18Z
 ---
 
 # theory/g1_tower/L597_saturated_flat_family
@@ -104,9 +104,11 @@ obstruction record leans on the narrow wall: CGN's death on
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|the
 break_ledger_rate door]] cites this family as the algebraic core of its
 refutation. The construction consumes
-[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U (tier 1,
-fenced) and the cofactor law machinery of
-[[theory/g1_tower/L428_shared_break_ledger/_index|L428]], plus the certificate
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U (tier 1)
+and the cofactor law machinery of
+[[theory/g1_tower/L428_shared_break_ledger/_index|L428]] (an open row; the one
+fact used, `gcd(m, m') | 2^g - 1`, is a single substitution in THEOREM U,
+so no open premise enters the proof), plus the certificate
 `2^5 > 3^3`; the scope fence is part of the claim — a LOCAL family, no
 global pd, no divergence, no chaining.
 
@@ -137,7 +139,8 @@ bank drop; it refuted the former class-wide wall clause with the
 fixed-coset counterfamily the statement now records as its witness
 (checked through `D = 500`; at `D = 2`, `(t, m, m') = (3, 79, 15)`). The
 wall clause is narrowed accordingly; the construction bullets stand
-verbatim. Tier stays 0.
+verbatim. No report of either pass is retained in this tree, so the
+standing rests on the proof and evidence named here. Tier stays 0.
 
 ## Roadmap
 

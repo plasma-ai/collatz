@@ -48,7 +48,7 @@ status: proved
 tier: 0
 depends_on: [L49, L32]
 created: 2026-07-23T21:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:16:54Z
 ---
 
 # theory/g2_divergence/bx/L71_counting_grade_nogo
@@ -155,8 +155,8 @@ Abel-summation reduction (lower log density from lower natural
 density) re-derived exactly, the no-evidence-by-design structure
 checked against the corpus law with the cited L49 subtree green as
 it stands, and an original attack (an end-to-end RE-IMPLEMENTATION
-of S_W(m) from this page's filed construction prose alone, not
-L49's code, at m = 3, 4 on [1, 40000]: exact track partition and
+of S_W(m) from the filed construction prose alone, not L49's
+evidence code, at m = 3, 4 on [1, 40000]: exact track partition and
 phi inverses, literal Ax-P, planted cycle verified, bad set by
 direct orbit simulation, C2 = 2 discrepancy checked at
 block-unaligned offsets with worst deviation 1.625) -- that failed
@@ -184,6 +184,6 @@ verification record remains:
   report of an independent fresh-context refutation review naming
   its subject revision, paths and verdict, graded by a separate
   grader, with the premises L49 and L32 reading tier at least 1 at
-  filing (both read tier 0 in the live ledger). The review
+  filing (L49 reads tier 0 and L32 tier 1 in the live ledger). The review
   described in Standing has none; the retained reviewer harness
   under `evidence/verify/` is a leg, not a report.

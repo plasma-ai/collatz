@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:22:19Z
-updated: 2026-07-24T22:43:46Z
+updated: 2026-10-07T20:19:41Z
 ---
 
 # Proof -- L209 (word-only wholesale kill + separation)
@@ -85,7 +85,7 @@ constant is affine with zero slopes). The recession inequalities
 with zero coefficients Phi contributes nothing to either side, so
 the inequalities hold exactly as in the observable-free case, and
 the committed LP combination closes verbatim, yielding
-0 <= -L_3 < 0 with L_3 = log_2(3) - 1 > 0 -- a contradiction, so
+0 <= -L_3 < 0 with L_3 = log_2(3) > 1 (L167) -- a contradiction, so
 no word-only observable passes the bar. The subclass dies at the
 pre-test, wholesale: no
 per-candidate work is ever needed. (Conditional on L167's committed

@@ -35,7 +35,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-08-01T00:01:49Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:22:45Z
 ---
 
 # theory/spine_potential/L606_halving_realizer_correctness
@@ -75,9 +75,10 @@ This card is the claim of record for exactly that package.
 
 ## How to verify
 
-Three independent drivers with fifteen armed mutation controls in all,
-under `derivation/evidence/` (in-repo paths, run from the repository
-root; each prints named content predicates and exits nonzero on any
+Four independent drivers with sixteen armed mutation controls in all
+(four, eight, three and one, in the order below), under
+`derivation/evidence/` (in-repo paths, run from the repository root;
+each prints named content predicates and exits nonzero on any
 failure):
 
 ```

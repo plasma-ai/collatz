@@ -44,7 +44,7 @@ depends_on:
   - L433
   - L33
 created: 2026-07-23T22:14:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:13:50Z
 ---
 
 # theory/g2_divergence/b2/L436_forced_phase_procedure
@@ -75,14 +75,15 @@ axiom -- some exotic (theta, beta) might still satisfy it. The
 forced-phase procedure closes that escape: Ax4's two clauses are exactly
 invertible along the backward tree of any cycle, so compliance forces a
 unique rational multiple of beta at every tree point, and one bad
-valuation refutes every candidate phase simultaneously. Run on the two
-simplest mixed j = 2 instances of the Level-M family of
+valuation refutes every candidate phase simultaneously. Run on two
+simple mixed j = 2 offset menus of the shape of the Level-M family of
 [[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index|L33]], the
 procedure kills both -- including (1, 7), where every offset is a unit
-and every offset is 1 mod 3, the most compliant-looking mixed case
-conceivable. Consequence for the layer: single-beta 3-adic structure
+and every offset is 1 mod 3, though that menu fails L33's
+nondegeneracy hypothesis (Nd) and so lies outside Level M (see the
+standing). Consequence for the layer: single-beta 3-adic structure
 (Ax4) is STRICTLY stronger than menu structure (Ax4^M, the relaxation
-proved on the compliance claim) -- the mixed members separate them.
+proved on the compliance claim) -- the member (1, 5) separates them.
 
 **Mechanism (why mixing is fatal).** Write d(n) := q(n) - n on the
 forced tree, the deviation from the canonical identity phase. The tree
@@ -136,7 +137,7 @@ L33 reads tier 1 on the refutation review filed under its
 `evidence/verify/`. Both `evidence/main.py` (author-recorded evidence)
 and the retained reviewer harness below (a reviewer leg) re-run the two
 exact finite certificates; neither is an independent record.
-Described scrutiny, none of it with a retained record (revision,
+Described scrutiny, none of it with a retained record (date,
 scope, verdict, grade): an independent fresh-context refutation
 review checked the filed statement against the declared provenance
 clause by clause (the soundness lemma with its unit denominator and
@@ -162,6 +163,12 @@ finding (no positive control in the filed evidence) is supplied by
 the review's harness, retained verbatim under
 [[theory/g2_divergence/b2/L436_forced_phase_procedure/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg without a report or grade; it confers no tier.
+Correction noted 2026-10-07: the menu (b1, b3) = (1, 7) fails L33's
+(Nd) at j = 2 -- the odd residues 3 and 5 mod 8 both map to 0 mod 4,
+as (Nd) at j = 2 needs b1 == b3 mod 4 -- so it is not a Level-M member,
+and the statement's framing of it as one is left for adjudication.
+Its Ax4 refutation stands as a statement about the map, since Part I
+uses only Ax4's clauses and the map's form; (1, 5) satisfies (Nd).
 
 ## Roadmap
 
@@ -170,7 +177,7 @@ scrutiny are folded into the standing prose. The record still owed,
 then the door:
 
 - [ ] Tier 1: needs a record filed under `evidence/verify/` -- the
-  subject revision and paths, an independent fresh-context reviewer's
+  subject date and paths, an independent fresh-context reviewer's
   report with its restatement, attacks and verdict, and a grade by a
   grader distinct from author and reviewer; the review this card
   recounts as history left only its harness there, a leg, not a

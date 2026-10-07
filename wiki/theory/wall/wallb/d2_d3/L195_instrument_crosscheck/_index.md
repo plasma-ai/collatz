@@ -71,7 +71,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T02:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:20:18Z
 ---
 
 # theory/wall/wallb/d2_d3/L195_instrument_crosscheck
@@ -136,7 +136,10 @@ deterministic total functions of (x_0, k, m); the battery is chosen
 to cover the door's operative windows and a seeded-random spread
 across scales to 2^201 and all three template moduli. The stated
 "members to 2^201, lengths to 64" describes the random leg; the
-family leg reaches lengths to 182 and members to 2^230.
+family leg reaches lengths to 182 and members to 2^230. Its jump-x
+member is built at one wt per t, independent of w, so its 12 windows
+recur at each of the four w-values: the 192 comparisons cover 156
+distinct windows.
 
 **Area frame.** [[theory/wall/_index|The wall chapter's mechanical-gate duty
 discharged at the instrument itself: every bar verdict of door 2 rests
@@ -181,10 +184,9 @@ The independent verification pass on this row returned
 version's literal no-floats clause contradicted the seed-pinned
 MT19937 binary-float comparison that selects the seeded-random
 corpus. The finite evaluator agreement itself — the claim's content —
-**survived disjoint reproduction**. The repair the verdict orders is
-already implemented by the statement as it now stands (the
-repair pass on the wall pages, prior to the grade): the exactness clause is
-scoped to the window-data, schedule, and L3-symbolic calculations,
+**survived disjoint reproduction**. The statement above carries the
+repair the verdict orders, made before the grade: the exactness clause
+is scoped to the window-data, schedule, and L3-symbolic calculations,
 and the float corpus selector is disclosed in-statement as
 deterministic and reproducible. Status stays proved, tier stays 0;
-the row is ready for regrade against the current statement.
+the row is ready for regrade against the repaired statement.

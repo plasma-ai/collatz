@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:45:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:18:12Z
 ---
 
 # theory/g0_cycles/L78_coprime_hit_lattice/_proof
@@ -28,7 +28,8 @@ Z^2 with phi inducing an isomorphism Z^2/L_p ~ H and
 [Z^2 : L_p] = |H| = lcm(ord_p 2, ord_p 3) (L73 clause (iii)); a
 prime p not dividing 6 divides D(n, k) if and only if
 (n, -k) in L_p (L73 clause (iv)); and in a finite cyclic group,
-ord(z^j) = ord(z)/gcd(j, ord z) (L73 clause (v)). "Index" for L_p
+ord(z^j) = ord(z)/gcd(j, ord z) (the standard power-order formula;
+its consequence at a hit is L73 clause (v)). "Index" for L_p
 always means the lattice index [Z^2 : L_p] = |H|, never
 (p - 1)/|H|. The hypotheses of the lemma are p | D(n, k) with
 n, k >= 1 and gcd(n, k) = 1; p does not divide 6 then holds
@@ -65,11 +66,11 @@ QED (ii)
 
 From 2^n == 3^k (mod p), the two elements 2^n and 3^k of F_p^x are
 equal, hence have equal order m. The power-order formula in a
-finite cyclic group (L73 clause (v), applied inside the cyclic
-group F_p^x) gives m = ord_p(2)/gcd(n, ord_p 2) and
-m = ord_p(3)/gcd(k, ord_p 3). Finally the common value w = 2^n mod
-p lies in <2> and (as 3^k) in <3>, so w is in the intersection
-<2> cap <3>. In the cyclic group F_p^x, subgroups are unique per
+finite cyclic group (applied inside the cyclic group F_p^x; L73
+clause (v) records the resulting equality) gives
+m = ord_p(2)/gcd(n, ord_p 2) and m = ord_p(3)/gcd(k, ord_p 3).
+Finally the common value w = 2^n mod p lies in <2> and (as 3^k) in
+<3>, so w is in the intersection <2> cap <3>. In the cyclic group F_p^x, subgroups are unique per
 order (one subgroup for each divisor of the group order), so the
 intersection of the subgroups of orders ord_p 2 and ord_p 3 is the
 unique subgroup of order gcd(ord_p 2, ord_p 3): an element lies in
@@ -152,8 +153,9 @@ lam1 = ||(n, -k)|| and lam2 >= (lam1 * lam2)/lam1 >=
 2. **Classical inputs.** Beyond L73, the proof uses only Hadamard's
    inequality, Minkowski's first theorem (closed-body form, needed
    at the exact equality boundary above) and second theorem in
-   dimension 2, and the uniqueness of subgroups per order in a
-   finite cyclic group -- each in its standard finite form.
+   dimension 2, the power-order formula and the uniqueness of
+   subgroups per order in a finite cyclic group -- each in its
+   standard finite form.
 3. **Sign indifference.** The sign of D(n, k) never enters: a hit
    with 2^n < 3^k passes through p | D(n, k) iff (n, -k) in L_p
    identically. The lemma is structure input only and feeds no

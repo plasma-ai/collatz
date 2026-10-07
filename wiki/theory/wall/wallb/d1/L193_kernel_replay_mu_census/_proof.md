@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:22:16Z
-updated: 2026-07-24T02:22:16Z
+updated: 2026-10-07T20:19:54Z
 ---
 
 # Proof
@@ -137,7 +137,9 @@ C2'a: the two signs impose different residue constraints, and the
 census records where each bites.
 
 **The C2'b fence.** C2'b concerns a paired residue shift of size
-3^(r-1); at r = 4 that shift is 27, and any exponent range in which
+3^(r-1) (the mu-shift identity mu_(-c)(r, E + 3^(r-1)) = mu_c(r, E) on
+realized classes, proved at q = 3 for r <= 6 by L224 and not used
+here); at r = 4 that shift is 27, and any exponent range in which
 it could be tested exits E <= 20. The census therefore checks C2'b
 nowhere, supports it nowhere, refutes it nowhere — the fence is
 stated loud precisely because a table this complete invites

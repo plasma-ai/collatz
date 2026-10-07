@@ -40,7 +40,7 @@ tier: 0
 depends_on:
   - L438
 created: 2026-07-23T22:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:25Z
 ---
 
 # theory/g2_divergence/zeta/L439_stratum_anticollision_conductor
@@ -74,8 +74,9 @@ is the "quantization conductor O(m)" leg -- here it is proved with
 the explicit constant, not fitted to data. The engine is the halo
 law of [[theory/g2_divergence/zeta/L438_blind_main_term/_index|L438]]
 (depends_on: the equality is its specialization at a branch fixed
-point), and the claim is consumed by the deep-range bookkeeping of
-the truncated explicit formula (L440, sibling claim of this theme).
+point), and the truncated explicit formula (L440, sibling claim of
+this theme) records it as the lane's conductor leg without consuming
+it in its proofs.
 
 **Scope honesty (repaired display).** The anti-collision input this
 sharpens is a *same-stratum* statement, and the sharpening A - 2
@@ -136,7 +137,7 @@ with a corruption mutant dying loudly; and mounted an original two-leg attack --
 an independent hash-route (bucket counting, linear not quadratic) pushed to
 A <= 18, six levels past the filed depth, confirming injectivity mod 2^(A-1) and
 collision mod 2^(A-2) in every nondegenerate stratum, plus exhaustive pairwise
-equality at A = 13 middle strata (~5.9M pairs, v2 equal to the first-differ
+equality at A = 13 middle strata (~4.6M pairs, v2 equal to the first-differ
 index everywhere, per-stratum max exactly A - 2) -- that failed to refute the
 claim. The review's band-wide finding (no on-page minting declaration) is folded
 above as the fidelity-and-provenance paragraph, so the reviewed text differs

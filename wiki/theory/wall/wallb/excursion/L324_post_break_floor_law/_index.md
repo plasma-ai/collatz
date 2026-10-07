@@ -111,7 +111,7 @@ status: proved
 tier: 0
 depends_on: [L297, L306, L314]
 created: 2026-07-24T01:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:06Z
 ---
 
 # theory/wall/wallb/excursion/L324_post_break_floor_law
@@ -145,11 +145,12 @@ display of this row quantified the agreement as "on r <= 24"; that
 was false as literally quantified -- the corpus's own X_+(13) = 28
 against B_1^+(13) = 26 contradicts it -- and the statement above
 carries the corrected quantifier.) The
-decomposition lemma is the page's durable tool: it reduces every walk
-floor to loop-coasting against the excursion table, exposes the
-anchor loop letter e_loop(c) = v_2(3 + c) as THE sign datum of the
-family, and turns two-route agreement into an identity rather than a
-coincidence. The honest minus update retires a tempting sign
+decomposition lemma (the walk-floor corollary of L297's EX0, restated
+with its one-line proof at both signs) is the page's durable tool: it
+reduces every walk floor to loop-coasting against the excursion table,
+exposes the anchor loop letter e_loop(c) = v_2(3 + c) as THE sign
+datum of the family, and turns two-route agreement into an identity
+rather than a coincidence. The honest minus update retires a tempting sign
 contrast: both excursion floors break; what survives as sign reads
 are the anchor letter and the ray fixed point.
 

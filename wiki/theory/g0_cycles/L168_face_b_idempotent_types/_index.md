@@ -5,8 +5,8 @@ desc: |
   level-kappa run-types formalized exactly; idempotency iff
   2^{kappa-2} | o and 2^kappa | e; for kappa >= 4 the all-ones
   anchor is a fixed nonneg-drift idempotent type realized in
-  orbit(2^b - 1) at >= b - 2^{kappa-2} + 1 starts (sharp; equality
-  at kappa in {6, 8}), so the orbit-uniform strengthening of
+  orbit(2^b - 1) at >= b - 2^{kappa-2} + 1 starts (equality
+  measured at kappa in {6, 8}), so the orbit-uniform strengthening of
   restated Face-B is FALSE; the single-orbit form is not refuted
   (random orbits null-consistent; twin mirror exact). Proved;
   map: honest T.
@@ -52,7 +52,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T18:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:17:34Z
 ---
 
 # theory/g0_cycles/L168_face_b_idempotent_types
@@ -132,7 +132,7 @@ doors: the surviving
 would move the verdict) and the
 [[research/g0_cycles/face_b_idempotent_types_l168/doors/congruence_skeleton/_index|congruence_skeleton]]
 (walled — sign-blind by the exact twin mirror). Author-recorded (tier 0): no
-independent verification record (revision, scope, verdict) is retained under
+independent verification record (paths, date, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
 
 **Statement provenance and reconciliation.** The registry row and
@@ -154,9 +154,9 @@ by this tree alone, and this page is author-recorded (tier 0): its
 standing rests on its own re-derivation and green evidence.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
-claim beside the MARF fence: the Face-B idempotent run-types supplying
-the fixed nonnegative-drift obstruction behind the L167 kill, with the
-orbit-uniform strengthening refuted]].
+claim beside the MARF fence: the Face-B idempotent run-types, whose
+all-ones anchor is the same geometry as the L167 kill's CLIMB family,
+with the orbit-uniform strengthening refuted]].
 
 ## Roadmap
 
@@ -164,8 +164,8 @@ orbit-uniform strengthening refuted]].
   lemma (kappa >= 4), and the refutation of the orbit-uniform
   strengthening proved; evidence green.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths, verdict) and
-  a distinct grader's grade retained under `evidence/verify/`.
+  verification contract, with its report (subject paths, date, verdict) and a
+  distinct grader's grade retained under `evidence/verify/`.
 - [x]
   [[research/g0_cycles/face_b_idempotent_types_l168/doors/congruence_skeleton/_index|congruence_skeleton]]
   walled — the entire congruence skeleton is sign-blind by the exact twin

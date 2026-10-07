@@ -40,7 +40,7 @@ status: refuted
 tier: 0
 depends_on: [L150, L40]
 created: 2026-07-23T21:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:17Z
 ---
 
 # theory/g2_divergence/b1/L161_true_pessimal_exponent
@@ -91,9 +91,10 @@ What survives, at certificate grade (all re-checked in
 [[theory/g2_divergence/b1/L161_true_pessimal_exponent/evidence/_index|evidence]]):
 the placement-minimum MECHANISM of (i) -- a grouping-agnostic
 termwise per-triple argument which, applied to the realized fence,
-re-derives L150's reading; all six mass certificates of (ii) and
-(iv) as facts about the sub-inventory function f_min; the exact
-rational atlas identities of (iii), of which only the third channel
+re-derives L150's reading; the four mass certificates of (ii) and
+(iv) as facts about the sub-inventory function f_min, beside the two
+re-certified canonical floor endpoints (six certificates in all);
+the exact rational atlas identities of (iii), of which only the third channel
 survives with honest semantics (149/256 minus the faces-only FLOOR
 bracket = (47/256, 189/1024)) -- the labels of channels 1-2 named
 the refuted denotation and do not survive relabeling. The

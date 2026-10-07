@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:21:03Z
 ---
 
 # theory/wall/chains
@@ -114,12 +114,15 @@ on that terrain: Direction A of the mu-shift conjecture C2'b is an
 equality theorem, and the whole sign question compresses into whether
 a blocked +1 chain can undercut mu_- on the high classes. The kills
 price the hierarchy — VR1 down to an anchor pattern, a relabeling,
-and one certified non-vacuous corner; VR2 refuted outright at both
-signs by 3-adic rotation; the corner itself congruence-skeleton-forced
-with an exact cost frontier. Direction-B confinement plus the closure
-theorems settle C2'b uncapped through r <= 6, and the wall-datum point
-theorem presents the pole -c/q as a single 2-adic point whose distance
-law is the next letter. What remains open in this family is exactly
-the uniform-in-r mechanism behind the r <= 6 closures — the r7
-frontier door — and that door is the family's live contribution to
-the wall chapter's map.
+and one certified non-vacuous corner; every VR2 floor with a positive
+value refuted at both signs by 3-adic rotation, the remaining ones
+entailed by the sign-blind bar; the corner itself
+congruence-skeleton-forced with an exact cost frontier. Direction-B
+confinement plus the closure theorems settle C2'b uncapped through
+r <= 6, and the wall-datum point theorem presents the pole -c/q as a
+single 2-adic point whose distance law is the next letter. The
+family's live frontier is the uniform-in-r mechanism behind the r <= 6
+closures — L224's r7 frontier door; narrower doors stay open on the
+cards (the cokernel characterization and minima preservation on L233,
+the forced-sign decomposition on L214, pole-choice consumption on
+L234).

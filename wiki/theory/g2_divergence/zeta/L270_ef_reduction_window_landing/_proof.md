@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:25:00Z
-updated: 2026-07-23T23:25:00Z
+updated: 2026-10-07T20:12:25Z
 ---
 
 # Proof of L270 (EF reduction and truncation error)
@@ -194,6 +194,6 @@ Two bounds are open, and the statement claims neither:
    door
    [[research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors/sharp_g_collapse/_index|sharp_g_collapse]].
 2. Any bound on F_d when near-critical cells activate (A large relative to L).
-   Its support is exactly the convergent cells of log2 3, Diophantine territory
-   -- the door
+   Its support is confined to the near-critical cells of log2 3, Diophantine
+   territory -- the door
    [[research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors/f_bound_deep_regime/_index|f_bound_deep_regime]].

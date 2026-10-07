@@ -82,7 +82,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:19:54Z
 ---
 
 # theory/wall/wallb/d1/L193_kernel_replay_mu_census
@@ -168,7 +168,11 @@ hash that no longer resolves; both legs are restated here BY CONTENT
 — the machine leg lives in this folder's evidence, and the table
 cross-check is re-derived in-folder as an independent second route
 rather than pinned to external bytes. The kernel source row L185 and
-the W1-tight floor identity's home L316 are cited as bare ids.
+the W1-tight floor identity's home L316 are cited as bare ids. The
+statement's "pair-claimed upstream" describes C2'b as this row consumed
+it; at q = 3 C2'b is proved for every r <= 6, in both directions, by
+[[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]] (tier 0), which
+this row neither uses nor checks (noted 2026-10-07).
 
 ## Roadmap
 
@@ -184,18 +188,19 @@ the W1-tight floor identity's home L316 are cited as bare ids.
   certified class-value column cannot amortize the descent-certificate climb
   debt; see
   [[research/wall/wallb/d1/kernel_replay_mu_census_l193/doors/theta_probe_battery/_index|theta_probe_battery]].
-- [ ] C2'b stays fenced — pair-claimed upstream, checked nowhere at r >= 4
-  because its residue shift 27 exits every enumerable exponent range of this
-  census; see
+- [ ] C2'b stays fenced in this census — proved at q = 3 for r <= 6 by L224,
+  but checked nowhere here at r >= 4 because its residue shift 27 exits every
+  enumerable exponent range of this census; see
   [[research/wall/wallb/d1/kernel_replay_mu_census_l193/doors/c2b_fence/_index|c2b_fence]].
 
 **Next:**
-1. Prove C2'b from the margin identity and the kernel structure,
-   turning it into consumable bookkeeping like C2'a — the door's
-   cleanest close.
+1. Consume L224's C2'b theorem (q = 3, r <= 6) as bookkeeping like
+   C2'a — the door's cleanest close; C2'b at r >= 7 stays open on
+   L224.
 2. Push the r = 4 census into exponent ranges that realize the
-   27-shift pairing (a large but mechanical computation); a single
-   well-chosen class pair could also refute C2'b outright.
+   27-shift pairing (a large but mechanical computation) — a census
+   check of L224's identity at r = 4, which no class pair there can
+   refute.
 
 ## Research
 

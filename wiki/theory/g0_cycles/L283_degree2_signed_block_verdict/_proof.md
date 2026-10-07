@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:40:00Z
-updated: 2026-07-23T20:40:00Z
+updated: 2026-10-07T20:18:12Z
 ---
 
 # Proof (Lemma D2-3 signed block, decided by gates)
@@ -51,10 +51,11 @@ committed sub-family row (CLIMB_IN1, JUMP_X1_IN1, R1_WINDOW, the
 DESC_IN1 rows at t = K + 2 and K + 3, and — at c = +1 only — the
 AP_WRONG guard row) is verified against actual orbit runs: realized
 members reproduce the row's affine forms in the parameters (t, s)
-exactly, chain-column entries carry the eta budget 2^(4-s) + 2^-20,
-and each realized window passes the per-window coboundary check
-dE = -K. The rows the LP consumes are therefore facts about realized
-orbits, not modeling assumptions.
+exactly (chain, guard and valuation-atom entries as integers; the
+a_L entries by certified containment within the eta budget
+2^(4-s) + 2^-20), and each realized window passes the per-window
+coboundary check dE = -K. The rows the LP consumes are therefore
+facts about realized orbits, not modeling assumptions.
 
 **Leg C — the sixteen signed decisions.** The decision tree runs at
 every (K, sign, column-mode, guard-mode) in {2, 4} x {+1, -1} x
@@ -120,7 +121,8 @@ plain-row re-adjunction closes the c = -1 side unconditionally.
 **Verdict.** LP-life exists and is one hundred percent
 gate-rejected: every feasible leaf is coboundary-supported
 (equivalence-gated by leg D), sign-blind under ablation, or killed
-outright by plain-row re-adjunction (leg E). There is no
+outright by plain-row re-adjunction (leg E at c = -1; L282's
+plain-catalog grid at c = +1). There is no
 checker-hunt-clean, twin-sound, ablation-surviving life. The DEATH
 half — no pure or gamma-cross degree-2 certificate beats the Farkas
 bar, at any instance of

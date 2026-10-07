@@ -28,7 +28,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:05Z
 ---
 
 # theory/g2_divergence/zeta/L438_blind_main_term
@@ -132,14 +132,15 @@ count = 2^(A-j) everywhere, with the j = A + 1 boundary varying in
 y exactly as the sharp fence predicts -- that failed to refute the
 claim. The review's band-wide finding (no on-page minting
 declaration) is folded above as the fidelity-and-provenance
-paragraph, so the reviewed text differs from the current page and
-no record fixes the revision it read; its harness is preserved
+paragraph, so the reviewed text differs from the page as it stands and
+no record fixes the date and text it read; its harness is preserved
 verbatim under
 [[theory/g2_divergence/zeta/L438_blind_main_term/evidence/verify/_index|evidence/verify/]]
-as a reviewer leg, without a report, grade or subject revision, so
+as a reviewer leg, without a report, grade or subject date, so
 it confers no tier: no verification record of an independent
-review of this claim is retained in this repository. As of
-2026-09-17 the card read tier 1 on that description alone.
+review of this claim is retained in this repository. Until a
+correction dated 2026-09-17 the card read tier 1 on that description
+alone.
 
 ## Roadmap
 

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:45:00Z
-updated: 2026-07-23T21:45:00Z
+updated: 2026-10-07T20:19:07Z
 ---
 
 # Proof of L233 (the blocked corner is congruence-skeleton-forced)
@@ -67,7 +67,7 @@ The class pin: the partner's undercutters live in the y_0 residue
 class mod 2^{2t}, and y_0 == v_0 (mod 2^{2t}) iff the first letter
 is >= 2t — the coordinate identity of L234 read at the source (the
 first letter is the 2-adic distance from y_0 to the pole, and v_0's
-own first letter is 2t + something). So the restriction pins
+own first letter is exactly 2t). So the restriction pins
 e_0 >= 2t ONLY; write e_0 = 2t + d, d >= 0. (Pinning e_0 = 2t
 exactly would be false; the d > 0 remainder is closed by the cascade
 below, which strengthens the theorem.)
@@ -93,12 +93,13 @@ the class below R*, at every t simultaneously.
 
 **Frontier.** At the frontier slice d = 0 (terminal demand: e_0
 EVEN), enumerate all 561 tails (e_1, e_2, e_3) with sum 35 in exact
-cost order (by 2^{e_1+e_2} + 3 2^{e_1} + 9). The head of the order
-dies as follows: (1,1,33) — e_3 odd where the root demands even;
-(1,2,32) — 32 == 14 (mod 18) puts v_3 == 7 (mod 9), then v_2 =
-(4 v_3 - 1)/3 == 0 (mod 3), leaf; (1,4,30) and every e_3 == 0
-(mod 6) — v_3 == 0 (mod 3), leaf; (2,2,31) — e_3 odd; (1,6,28) —
-28 == 4 (mod 6) forces e_2 odd, but 6 is even. The first survivor
+cost order (by 2^{e_1+e_2} + 3 2^{e_1} + 9). The 27 tails ahead of
+the survivor all die; representative deaths: (1,1,33) — e_3 odd
+where the root demands even; (1,2,32) — 32 == 14 (mod 18) puts
+v_3 == 7 (mod 9), then v_2 = (4 v_3 - 1)/3 == 0 (mod 3), leaf;
+(1,4,30) and every e_3 == 0 (mod 6) — v_3 == 0 (mod 3), leaf;
+(2,2,31) — e_3 odd; (1,6,28) — 28 == 4 (mod 6) forces e_2 odd, but
+6 is even. The first survivor
 is exactly (1, 8, 26): e_3 = 26 even passes the root; 26 == 8
 (mod 18) gives v_3 == 4 (mod 9), so e_2 even is demanded and 8
 passes; 2^26 == 40 (mod 81) gives v_3 == 13 (mod 27), hence v_2 ==

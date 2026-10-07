@@ -51,7 +51,7 @@ tier: 0
 depends_on:
   - L169
 created: 2026-07-24T01:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:13:50Z
 ---
 
 # theory/g2_divergence/div/L170_size_forced_concentration
@@ -100,31 +100,34 @@ door).
 **Measured witnesses (quoted as recorded; not consumed by the
 claim).** Demo scale: the 41-odd-step Syracuse orbit of 27 at
 j = 12 has confinement mass 1 (peak odd value 3077,
-3 * 3077 + 1 = 9232 < 3^12) and TV >= 1 - 42/3^11 -- reproduced
-fresh in [evidence/](evidence/). At scale, the recorded Z_5 wedge
-grid: 256 5x+1 orbits x 2048 odd steps (21 entered cycles -- basins
-of {1,3}, {13,33,83}, {17,43,27} -- kept and labeled), all depths
-j <= 40, exact per-cell confinement masses saturating at 1.00 above
-the certified line theta* = sigma/log2 5 = 1 - log_5 4 (display
-0.138647; the source certificate carries exact rational enclosure
-ends), with measured per-orbit drift enclosures sigma-hat in
-[0.2725, 0.3765] bracketing log2 5 - 2 (~0.321928). Below the line
-the confinement mass is 0.00 while the record support spreads
-toward the accessible coset (support fraction 4/5 of the depth-2
-atoms -- the excluded-atom remark on L169's _proof.md). The small-j
+3 * 3077 + 1 = 9232 < 3^12) and TV >= 1 - 42/3^11 (support at most
+the 42 sampled points; (b) at B = 3077 gives 1 - 3078/3^11) --
+reproduced fresh in [evidence/](evidence/). At scale, the recorded
+Z_5 wedge grid: 256 5x+1 orbits x 2048 odd steps (21 entered cycles
+-- basins of {1,3}, {13,33,83}, {17,43,27} -- kept and labeled), all
+depths j <= 40, exact per-cell confinement masses saturating at 1.00
+above the certified line theta* = sigma/log2 5 = 1 - log_5 4 (display
+0.138647; the source certificate, not retained in this repository,
+carries exact rational enclosure ends), with measured per-orbit drift
+enclosures sigma-hat in [0.2725, 0.3765] bracketing log2 5 - 2
+(~0.321928). Below the line the confinement mass is 0.00 while the
+record support spreads toward the accessible coset (support
+fraction 4/5 of the depth-2 atoms -- the excluded-atom remark on
+L169's _proof.md). The small-j
 wedge cells retain the seed-size offset log_p(q n_0 + d), which
 washes out as k grows; the asymptotic line is theta*.
 
-**Recorded bench constant (with its consumption riders).** The
-earlier record certifies the "near-climb band" edge for confinement
-depth vs letter entropy: with h_max(s) = s log2 s -
+**Recorded bench constant (with its consumption riders).** An
+earlier record, not retained in this repository, certifies the
+"near-climb band" edge for confinement depth vs letter entropy:
+with h_max(s) = s log2 s -
 (s-1) log2(s-1) (the maximal letter entropy of a mean-s law on
 {1, 2, ...}) and needed(s) = log2 3 - s (the equidistribution
 demand at this lemma's confinement-depth slope for the 3-frame,
 theta*(s) log2 3 with theta*(s) = (log2 3 - s)/log2 3), the unique
 crossing of h_max with needed is certified at s* in
 [1476851457/1342177280, 73842573/67108864] ~
-[1.1003400811, 1.1003400834] (bracket width < 2.3e-9; uniqueness
+[1.1003400810, 1.1003400833] (bracket width < 2.3e-9; uniqueness
 by monotonicity of the difference). Drifts s in (1, s*) cannot
 meet the demand even at maximal letter entropy. Two riders travel
 with ANY consumption of this constant, per the source's recorded

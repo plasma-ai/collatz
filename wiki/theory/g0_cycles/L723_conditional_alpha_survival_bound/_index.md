@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: [L620]
 created: 2026-09-13T08:08:00Z
-updated: 2026-09-13T13:21:26Z
+updated: 2026-10-07T20:18:51Z
 ---
 
 # theory/g0_cycles/L723_conditional_alpha_survival_bound
@@ -42,7 +42,7 @@ individual phase. The declared L620 dependency records only the phase-law
 premise for applying this moment argument to crossing profiles. The bound
 is an implication from the independence hypothesis stated above; it does
 not establish that hypothesis. The [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/phase_scope|phase-scope argument]]
-explains the finite-coverage gap. The repaired-statement examination is
+explains the finite-coverage gap. L620's repaired-statement examination is
 separate evidence with its own exact subject and verdict; this theorem
 does not change that standing.
 

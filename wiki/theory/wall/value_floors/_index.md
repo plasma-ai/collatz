@@ -5,11 +5,12 @@ desc: |
   rho read from entry data (the 2-adic germ of the starting value)
   and from window/band data, with their sharpness envelopes, the
   sign split at the orientation cap, and the boundary of what
-  cone-collapsed reader data can certify.
+  cone-collapsed reader data can certify: the mean-lag floors at
+  depth caps 2 and 3 and the segment-exchange closure of the hunt.
 tags: []
 sources: []
 created: 2026-07-23T22:32:13Z
-updated: 2026-10-07T20:00:15Z
+updated: 2026-10-07T20:29:29Z
 ---
 
 # theory/wall/value_floors
@@ -59,9 +60,9 @@ the band 2^E <= 2^B 3^r (r >= B+1 >= 2) has rho >= bar_3(r) +
 2^B(3^(r-B) - 2^(r-B)) -- above the blind bar by 3^r(2/3)^B - 2^r.
 Sharp at B = 1; one-sided (the 3n-1 diagonal is in-band at rho =
 bar exactly, failing by the full premium at every r >= B+1);
-per fixed B the in-band population is finite in r (B = 1..5:
-1, 2, 5, 13, 28 chains). Proved; map: Syracuse form of C and its
-3n-1 twin.
+per fixed B the in-band population is finite in r (B = 1..5,
+r >= B + 1: 1, 2, 5, 13, 28 chains). Proved; map: Syracuse form
+of C and its 3n-1 twin.
 
 [[theory/wall/value_floors/L471_segment_exchange_ledger_collapse/_index|L471_segment_exchange_ledger_collapse/]]: L471 (segment exchange + ledger collapse): the committed cap-2
 wall system is CLOSED UNDER SEGMENT EXCHANGE -- every
@@ -96,10 +97,15 @@ rides the blind bar in-band at every length, so no band-read floor
 can be strengthened to a sign-symmetric statement. Value read from
 entry or band data therefore bounds rho exactly but never
 separates the two signs by more than the orientation cap already
-grants. The cone triple prices the reader side of the same wall:
+grants. The cone rows price the reader side of the same wall:
 coast-cone geometry collapses to the lag sequence (L310, with the
 blind reader classes named exactly), the first candidate reader is
-a proved dead end (L311), and what survives is a mean floor — the
-running mean of inter-chain lags is forced above tau = 3c/(2c-3)
-with every re-certification tolling exactly c bits (L312) — so the
-honest hunt space above the ledger is the anchor stream.
+a proved dead end (L311), and what survives is a mean floor — at
+depth cap 2 the inter-chain lag mean is at least tau = 3c/(2c-3)
+in the limsup, with every re-certification tolling exactly c bits
+(L312), and at cap 3 the floor tau_3 = 6c/(3c-4) is lower (L472).
+Segment exchange then closes the hunt at the cap-2 floor (L471):
+order readers die, every forced anchor-stream functional factors
+through the lag multiset, whose forced inventory is the anchor
+count and the growth of R_J, so a reader-lane kill there needs an
+integral upper wall on R_J.

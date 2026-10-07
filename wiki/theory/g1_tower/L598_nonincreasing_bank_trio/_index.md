@@ -68,7 +68,7 @@ status: proved
 tier: 0
 depends_on: [L328, L379, L29, L577]
 created: 2026-07-30T02:32:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:29:29Z
 ---
 
 # theory/g1_tower/L598_nonincreasing_bank_trio
@@ -79,7 +79,8 @@ updated: 2026-09-05T00:54:50Z
 tail, the frozen-hop law with the frozen gap floor, the linear form
 small to a degree governed by the landing depth, L328 at (A_n, d_n),
 the D0 = 99 crossover with persistence certificate, and bounded
-values against divergence (L29(i)) plus anchor recurrence (L577(A)).
+values against divergence (L29(i)) plus anchor infinitude (L577's
+run law).
 
 [[theory/g1_tower/L598_nonincreasing_bank_trio/evidence/_index|evidence/]]: Machine controls for the non-increasing-bank lead: the tail
 exclusion's control (frozen-solution enumeration, the D0 = 99
@@ -157,11 +158,12 @@ exact iterates). Consumed rows:
 measure at `(A_n, d_n)`),
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U (tier 1,
 fenced), [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) (tier read live — divergence dichotomy), and
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](A)(D) (tier 1,
-repaired). No gap hypothesis anywhere; no L580 consumption (the
-positioning above is comparative only). `evidence/main.py` composes the
-two controls — the tail exclusion's control and the quantitative form's
-control — in exact integers with both essential-hypothesis mutations.
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]'s run law
+(anchors are infinite) with (D) (tier 1, repaired). No gap hypothesis
+anywhere; no L580 consumption (the positioning above is comparative
+only). `evidence/main.py` composes the two controls — the tail
+exclusion's control and the quantitative form's control — in exact
+integers with both essential-hypothesis mutations.
 
 ## Current standing
 
@@ -176,9 +178,9 @@ re-derived all three rungs on structurally disjoint routes
 for `E`; abstract strict/frozen ledgers for the run combinatorics) and
 refuted none of them — including the strict `E⁴(99)` ceiling boundary and
 the N1/N2 fence ruling; its two findings were evidence-coverage defects,
-repaired here: the census stream walk now fails loudly when the step cap
+repaired here: the census stream walk fails loudly when the step cap
 truncates any anchor stream (previously a truncated census was silently
-certified), and the exact iterate clause `E⁴(99) = 6,627,434,399` is now
+certified), and the exact iterate clause `E⁴(99) = 6,627,434,399` is
 gated, not just printed (previously a wrong iterate left the control
 green). NBT-Q's rung stays candidate-proof as the statement labels it.
 Tier stays 0 throughout on this row's own gates (NBT-Q's candidate-proof

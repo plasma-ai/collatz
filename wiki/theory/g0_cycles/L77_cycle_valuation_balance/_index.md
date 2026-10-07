@@ -34,7 +34,7 @@ status: proved
 tier: 0
 depends_on: [L3]
 created: 2026-07-23T16:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:15:27Z
 ---
 
 # theory/g0_cycles/L77_cycle_valuation_balance
@@ -86,9 +86,9 @@ flag, ~0.7 s): it recomputes the four known T-cycles on Z \ {0} by direct
 iteration and checks (i)-(iii) over their complete prime supports
 (deterministic factorization), verifies the p = 3 corollary, checks
 (i) exactly over the rational fixed-point traversal of every parity
-word up to length 8 (quick) or 12 (full) including every word
-doubled (non-minimal traversals with multiplicity), and confirms
-mutated balances fail.
+word with at least one odd step up to length 8 (quick) or 12 (full),
+including every word doubled (non-minimal traversals with
+multiplicity), and confirms mutated balances fail.
 
 **Standing.** Proved. The statement reconciles the proof page and registry row
 of its source corpus without discrepancy; the one correction recorded there is
@@ -102,9 +102,9 @@ a candidate indifferent to the sign of y is dead on sight. No positivity,
 minimality, density, or finite-check upgrade enters anywhere: (i)-(iii) are
 exact identities over all T-cycles on Z \ {0}, hypothetical positive ones
 included. No Lean declaration for this claim exists in this tree.
-Author-recorded (tier 0): no independent verification record (revision, scope,
-verdict) is retained under `evidence/verify/`; the standing rests on the proof
-and evidence named here.
+Author-recorded (tier 0): no independent verification record (subject paths,
+date, scope, verdict) is retained under `evidence/verify/`; the standing rests
+on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the divisor-lattice wall's cycle side: exact per-prime
@@ -117,7 +117,7 @@ inherits]].
   on Z \ {0}, verified on the negative cousin cycles through -1, -5,
   -17 over complete prime supports.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths, verdict) and
+  verification contract, with its report (subject paths, date, verdict) and
   a distinct grader's grade retained under `evidence/verify/`.
 - [ ]
   [[research/g0_cycles/cycle_valuation_balance_l77/doors/imbalance_input/_index|imbalance_input]]

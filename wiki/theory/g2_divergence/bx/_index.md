@@ -1,13 +1,14 @@
 ---
 name: theory/g2_divergence/bx
 desc: |
-  The BX backward-explosion package: the backward tree's phase
-  engines and the counting-grade no-go -- what backward growth alone
-  can and cannot certify.
+  The BX backward-explosion package: the backward package with its
+  ancestry floors, the level-2 and level-3 phase engines with their
+  format ceilings, the W-SAT engine witness, and the counting-grade
+  no-go for the Ax1-Ax3 counting inputs.
 tags: []
 sources: []
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:19:43Z
 ---
 
 # theory/g2_divergence/bx
@@ -89,6 +90,10 @@ Ax1-Ax3, dies under BX. Proved; map: class-A shortcut systems.
 ***
 
 The bx family packages the backward-explosion line: the backward
-tree's phase engines at each level, the windowed engine, the
-backward package and dichotomy, and the counting-grade no-go that
-fences what backward growth alone certifies.
+package BX (L96) with its tree floor and ancestry dichotomy (L97,
+L98), the phase-average engines at levels 2 and 3 with their format
+ceilings (L95, L103), the windowed engine that clears the one-step
+level-3 ceiling (L130), and the W-SAT witness fencing what the engine
+hypotheses entail (L156); beside them, the counting-grade no-go
+(L71) shows that the Ax1-Ax3 counting inputs cannot make the model
+bad set null.

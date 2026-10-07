@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-13T08:08:00Z
-updated: 2026-09-13T13:21:26Z
+updated: 2026-10-07T20:17:28Z
 ---
 
 # theory/g0_cycles/L722_clipped_terminal_tail_partitions/_proof
@@ -100,7 +100,8 @@ where direct expansion gives
 
 R_n is independent of e, and both left sides increase with e at positive
 x. Thus the test at e implies the original DIP or BUDGET test at each
-member's actual last letter. The proper-prefix and remaining-tail guards defined above still apply. BUDGET is weakest at x_max; a possible DIP inequality
+member's actual last letter. The depth guards defined above (1<=n<=3000 with n<K for DIP,
+n<=K-172 for BUDGET) still apply. BUDGET is weakest at x_max; a possible DIP inequality
 has positive coefficient and is weakest at x_min. This derives a sound
 finite certificate without a Haar premise or an assumed later continuation.
 

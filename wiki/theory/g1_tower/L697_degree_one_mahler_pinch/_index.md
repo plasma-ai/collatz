@@ -47,7 +47,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-31T23:25:09Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:17:23Z
 ---
 
 # theory/g1_tower/L697_degree_one_mahler_pinch
@@ -91,8 +91,13 @@ the digit-forcing door's own chain. No novelty or priority claim is made.
 Prior-art relations for the whole W/P1/K/NT package are recorded in
 [[theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]'s prior-art
 section; this lemma's Pade-plus-two-completion scheme is standard at
-instrument level (nearest: Bugeaud-Yao 2017 and the p-adic q-series
-literature), with no exact statement match located.
+instrument level (nearest: Bugeaud-Yao 2017, whose Remark after Theorem 3.1
+reaches `q=2^D/3^D`, and the p-adic q-series literature), with no exact match
+located for the order-5 pair and its certificate. The irrationality of
+`H_g(q)` itself is, on L699's reading (claims checked, proofs not verified), a
+weak special case of the Wang-Xu (2006) p-adic transcendence theorem, which
+with the Mahler rational/transcendental dichotomy covers the value at `q` of
+every nonrational member of THEOREM NT's genre, `H_g` among them.
 
 ## Roadmap
 

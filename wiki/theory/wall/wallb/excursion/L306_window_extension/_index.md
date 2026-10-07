@@ -70,7 +70,7 @@ status: proved
 tier: 0
 depends_on: [L297]
 created: 2026-07-24T00:52:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:19:41Z
 ---
 
 # theory/wall/wallb/excursion/L306_window_extension
@@ -132,10 +132,11 @@ L297's census is continuity, not independence: its primitives compute
 the same objects as the ledger suite; the numbers were independently
 reproduced by three disjoint routes (forward deep-end sweep,
 state-deduped level DP, trial-division predecessors) before the claim
-was relied on. Certification in range is superseded one cell up and
-then refuted from r = 22 by
+was relied on.
 [[theory/wall/wallb/excursion/L314_diagonal_break/_index|L314]], which
-consumes this page's census machinery and margin watch.
+consumes this page's census machinery and margin watch, extends the
+certification one cell to r <= 21 and refutes B_1^+(r) = 2r from
+r = 22; the finite cells certified here are unaffected.
 
 ## Roadmap
 
@@ -148,8 +149,8 @@ consumes this page's census machinery and margin watch.
 - [x] The margin watch (~1.79 at l = 18, 20) is resolved by L314:
   certification extends exactly one cell to r <= 21 and the floor
   law fails from r = 22; this page's finite claims are unaffected.
-- [ ] Tier 0: author-recorded; verification is due before any other
-  line of work consumes this row.
+- [ ] Tier 0: author-recorded; no independent verification record is
+  retained.
 
 **Next:**
 

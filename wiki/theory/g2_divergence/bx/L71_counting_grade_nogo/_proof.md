@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:45:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:16:54Z
 ---
 
 # theory/g2_divergence/bx/L71_counting_grade_nogo/_proof
@@ -50,11 +50,11 @@ that family delivers it.
 **Natural density.** Let Q be any statement derivable from Ax1-Ax3
 (+ Ax-P), and suppose Q entailed "the lower natural density of B_S
 is at most 1 - delta" for some fixed delta > 0, uniformly over
-members. Pick m > 1/delta. Then S_W(m) is a member of A_P (hence
-of A), so Q holds in S_W(m); but its bad set has lower density
->= 1 - 1/m > 1 - delta. Contradiction. "B_S is null in natural
-density" is the boundary instance (every delta < 1 works), so it
-too is underivable.
+members. Pick an integer m >= 3 with m > 1/delta. Then S_W(m) is
+a member of A_P (hence of A), so Q holds in S_W(m); but its bad set
+has lower density >= 1 - 1/m > 1 - delta. Contradiction. "B_S is
+null in natural density" is the boundary instance (every delta < 1
+works), so it too is underivable.
 
 **Logarithmic density.** The same witnesses settle the logarithmic
 clause, because lower logarithmic density dominates lower natural
@@ -102,7 +102,8 @@ to 1, and cannot yield d(B_S) = 0 in any density notion. QED (iii).
   L100).
 - **Relabeling-covariance context (inform, not support).** The
   witnesses arise from the genuine map by order isomorphisms, so
-  uniform counting floors transfer into them verbatim
+  uniform counting floors transfer into them with the same exponent
+  and the constant multiplied by (2 lambda)^(-theta)
   (relabeling covariance, claim id L53); this is independent
   evidence that any input emptying the bad set must consume
   additive/2-adic label structure rather than counting, but it

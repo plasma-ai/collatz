@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:17:55Z
 ---
 
 # theory/wall/chains/L215_vr2_rotation_kill/_proof
@@ -61,7 +61,7 @@ AP E == r + delta_3(r) descends from it under Phi^{-1}, same
 proof), and levels i >= 1 are the conditions of the all-ones
 suffix words, each itself a bar word of lower r whose level-0
 congruence holds on the same AP (the machine leg certifies every
-member used by tower plus full replay). Two AP steps multiply 2^E
+member used by tower plus full replay). Each AP step multiplies 2^E
 by g_r, so
 v_0bar(t) - v_0bar(s) = 2^{E_0} (g_r^t - g_r^s)/3^r has
 v_3 = v_3(t - s) + r - r = v_3(t - s) < j for t != s (mod 3^j):

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:14:27Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:13:50Z
 ---
 
 # theory/g2_divergence/b2/L436_forced_phase_procedure/_proof
@@ -84,7 +84,10 @@ Certificate arithmetic (every division exact):
 - The genuine odd edge 7 -> 13: 2 q(13) - 1 = 25, and
   v3(25) = 0 <= 0. By I(c), no (theta, beta) satisfies Ax4. QED.
 
-**(ii) (b1, b3) = (1, 7): both offsets == 1 mod 3.** Certificate:
+**(ii) (b1, b3) = (1, 7): both offsets == 1 mod 3.** This menu fails
+L33's (Nd) at j = 2 (b1 and b3 differ mod 4, so the odd residues 3 and
+5 mod 8 both map to 0 mod 4), so it is not a Level-M member; the
+certificate uses only the map and Ax4's clauses. Certificate:
 
 - Forward orbit: 25 -> 38 -> 19 -> 32 -> 16 -> 8 -> 4 -> 2 -> 1.
   (T(25) = (75 + 1)/2 = 38 via b1, 25 == 1 mod 4; T(19) =
@@ -107,10 +110,10 @@ Certificate arithmetic (every division exact):
   forced nodes for (1, 5), 742 among 3603 for (1, 7), the first in
   BFS order being the certificate edges y = 7 and y = 25) are
   corroborating observations only.
-- Instance (ii) shows the failure is driven by mixing itself, not by
-  a bad residue class: all offsets are units, all are 1 mod 3, and
-  the kill still fires -- through the deviation dynamics described on
-  the claim page.
+- Instance (ii) shows, for its map, the failure is driven by mixing
+  itself, not by a bad residue class: all offsets are units, all are
+  1 mod 3, and the kill still fires -- through the deviation
+  dynamics described on the claim page.
 - What a general classification would additionally need is stated
   exactly in the [GAP-J2a'] door: an escape argument on the infinite
   tree (every nonzero-deviation component eventually offers a

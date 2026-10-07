@@ -67,7 +67,7 @@ status: proved
 tier: 0
 depends_on: [L157]
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:13:35Z
 ---
 
 # theory/wall/wallk/L158_two_adic_datum_entailed
@@ -101,9 +101,11 @@ the strongest per-family characterization on this page -- for pure
 word-statistics methods the wall at this datum is not that a proof
 is missing but that the sentence cannot be written. Read beside
 [[theory/wall/wallk/L157_consumption_necessity_cells/_index|L157]], the datum
-also explains WHERE that page's witness cells come from: the
-Catalan face's 2:1 cell asymmetry roots in the cap, so the mod-4/8
-dichotomy decides where sign-blind refutations can exist at all.
+also explains WHERE that page's Catalan witness cells come from: the
+Catalan face's 2:1 cell asymmetry roots in the cap, so on the
+|D| = 1 cells the mod-4/8 dichotomy decides where sign-blind
+refutations can exist (L157's witness cell (7, 11), D = -139, and
+the lap multiples lie off this face).
 
 **Conventions.** Charter family M_{q,c} at q = 3: n odd maps to
 3n + c, n even to n/2; c = +1 is the Collatz map, c = -1 the 3n-1
@@ -145,8 +147,9 @@ constants, but no such transport is claimed here.
 LTE cap is a candidate beyond-port wall input" -- any argument may use the datum
 freely; it was always available, and the wall was never about lacking it. LEFT:
 the datum as the sharpest anchor-pinpointer on the board -- it says in two lines
-why the port's positivity face has the 2-adic shape it has (witness cells exist
-on the minus side because -1 lies outside the closure), and the F1
+why the port's positivity face has the 2-adic shape it has (the Catalan face
+has one cell on the plus side and two on the minus side because -1 lies outside
+the closure), and the F1
 inexpressibility row as a genuinely per-family wall clause. The kill routes are
 the doors: a committed F1-grade derivation of the dichotomy (would break the F1
 row) at
@@ -169,7 +172,10 @@ closure equality at every level k in range, the exclusion of -1, the
 cap and ruler with their exact parity laws over an exponent sweep,
 the Catalan-face cell inventory, and the no-port-axioms marker (the
 evidence consumes no chain, cycle, or orbit data anywhere). Both
-doors are open; neither kill route has been exhibited.
+doors are open; neither kill route has been exhibited. On 2026-10-07
+the Catalan-face reading here and on [_proof.md](_proof.md) was scoped
+to the |D| = 1 cells: L157's witness cell (7, 11) and the lap
+multiples lie off that face, so the cap does not decide them.
 
 ## Roadmap
 
@@ -194,8 +200,8 @@ doors are open; neither kill route has been exhibited.
   recorded in-tree:
   [[theory/models_computation/L69_terras_coding_nonregular/_index|L69
   (tier 0) records the exact order ord_{2^j}(3) = 2^{j-2} for
-  j >= 3 (LTE lift-sweep, re-derived exhaustively to j = 64 in its
-  verification), so 3^N mod 2^k is purely periodic in N, with
+  j >= 3 (LTE lift-sweep, re-derived exhaustively to j = 64 by the
+  fresh-context pass its card describes, which retains no record), so 3^N mod 2^k is purely periodic in N, with
   period 2^{k-2} for k >= 3 (periods 1 and 2 at k = 1, 2)]]; the
   cell stays self-hedged until that cite is folded into the table.
 

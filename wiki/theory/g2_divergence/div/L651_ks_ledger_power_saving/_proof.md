@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T01:59:00Z
-updated: 2026-08-01T01:59:00Z
+updated: 2026-10-07T20:16:54Z
 ---
 
 # theory/g2_divergence/div/L651_ks_ledger_power_saving/_proof
@@ -52,8 +52,9 @@ needing only the source's printed certificates (the ruling of record;
 the lead's sharp `138/139` reading is not consumed).
 
 **(3) Head.** `B_j` contains exactly `2^{j-1}` odd integers, and
-distinct runs are disjoint nonempty sets of odd points in `B_j`, so
-`R_j <= 2^{j-1}` unconditionally. For `2 <= j <= 28` this gives
+distinct runs are disjoint nonempty sets of odd points in `B_j`, whose
+values are pairwise distinct by (1), so `R_j <= 2^{j-1}` without the
+census. For `2 <= j <= 28` this gives
 `j R_j 2^{-j} <= j/2`, so the head contributes at most
 `sum_{j=2}^{28} j/2 = 405/2`.
 

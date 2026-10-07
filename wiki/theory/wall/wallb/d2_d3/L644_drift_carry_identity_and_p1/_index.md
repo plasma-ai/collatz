@@ -2,8 +2,8 @@
 name: theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1
 desc: |
   L644 (the drift/carry defect identity and the P+ arm): eta_j =
-  zeta_j - zeta'_j 2^(-e_j) exactly, so eta_j < zeta_j
-  unconditionally (I); every positive-margin event must spend the
+  zeta_j - zeta'_j 2^(-e_j) exactly, so eta_j < zeta_j on every
+  agreed itinerary (I); every positive-margin event must spend the
   companion's 2l-bit lead first (P1), forcing S_j >= 2l (C1); the
   H2-conditional epoch corridor for in-window l=1 events (K);
   addenda: the offset is the log-ratio of 3^(j+1)/h (L, a division
@@ -125,7 +125,7 @@ depends_on:
   - L645
   - L646
 created: 2026-07-30T11:30:29Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-10-07T20:20:03Z
 ---
 
 # theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1
@@ -185,12 +185,13 @@ outright, and T8'(iv) is refuted-as-stated in part on exactly this
 citation (its stated proof also covers only the agreed prefix while
 the clause quantifies every run-opening row). Nothing in that pass
 audits or refutes (I) itself; this row stays tier 0 with its fresh
-whole-row verification owed, now with a named downstream consumer
+whole-row verification owed, with a named downstream consumer
 gated on it.
 
 SCOPE EXTENSION OF (I) (author-recorded). (I) is filed for every
-j >= 1 along an agreed itinerary. The exceptional set is in fact
-exactly one epoch per mismatch pair. Writing sigma_j for L645(T0)'s
+j >= 1 along an agreed itinerary. On the machine record below the
+exceptional set is exactly one epoch per mismatch pair; that it is
+so in general is the Roadmap's open item. Writing sigma_j for L645(T0)'s
 drop mismatch: (I) holds at every epoch j >= 1 except those
 immediately following a pair-opening mismatch row — the epochs at
 which eta_j alone carries the head (L645 T7/T9), while zeta_j and

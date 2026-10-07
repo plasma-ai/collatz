@@ -48,7 +48,7 @@ status: open
 depends_on:
   - L1
 created: 2026-07-24T12:25:00Z
-updated: 2026-10-03T00:56:27Z
+updated: 2026-10-07T20:18:26Z
 ---
 
 # theory/g0_cycles/L411_theorem_tp_christoffel_exclusion
@@ -66,9 +66,11 @@ review as of 2026-09-18.
 
 **Significance.** The cycle side of the corpus prices periodic
 words: the cycle equation of
-[[theory/g0_cycles/L1_cycle_bijection/_index|L1]] and
-[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] makes a
-word an integer cycle word iff D(w) | rho_c(w), and the
+[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] (stated
+there for the 3x + 1 shortcut map as a necessary condition, with
+[[theory/g0_cycles/L1_cycle_bijection/_index|L1]] transferring cycles
+to the charter map) gives a periodic word its value rho_c(w)/D(w), and
+L411's statement calls w an integer cycle word iff D(w) | rho_c(w); the
 divergence-side kill of
 [[theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]] closes the
 Sturmian stratum for divergent orbits. TP is the CYCLES analog one
@@ -117,7 +119,7 @@ extending TP beyond the pair family is open work outside this
 claim's scope. Declared repair: the statement field differs from
 the text reviewed on 2026-09-18 by exactly one edit, the removal of
 the refuted clause "-- the known cycles escape exactly through the
-|D| = 1 Catalan fence," from the "Hence" sentence, which now reads
+|D| = 1 Catalan fence," from the "Hence" sentence, which reads
 "Hence no rotation of any u^m v^n is an integer cycle word, and the
 exclusion is floor-free (no value bound enters)." Every other
 sentence of the field -- the label THEOREM, the ENGINE sentence with
@@ -194,8 +196,8 @@ integral) and ruled: "The report meets the full contract, its
 independence is intact (one exposure, ruled immaterial above), and
 its verdict is warranted by what I checked". Tier asserted: "No tier
 asserted. The verdict is refuted-as-stated, so this PASS is not a
-tier-1 acceptance." The grade's condition 1 is applied at this
-landing: the `status` field moved from `proved` to `open`, the
+tier-1 acceptance." The grade's condition 1 was applied at the
+filing on 2026-09-18: the `status` field moved from `proved` to `open`, the
 `tier` line is absent as the claim law requires while a claim is
 open, this card is author-recorded with no tier, the grid is
 described as base-case coverage, and the refuted clause is removed
@@ -214,9 +216,9 @@ the report could only have come from them; neither the direction of
 any attack nor the strength of the charge followed them). The
 premise L1 (declared, consumed by no clause: the statement is
 self-contained on T_c) read proved, tier 1, no stale mark, as of
-2026-09-18 and in the live ledger at this landing. No claim declares
+2026-09-18, in the frozen and the live ledger alike. No claim declares
 L411 in `depends_on`; the chapter index row (generated from this
-card's `desc`, changed at this landing), `theory/wall/_index.md`
+card's `desc`, changed at that filing), `theory/wall/_index.md`
 and the Halbeisen-Hungerbuhler 1997, Knight 2026 and Rhin 1987
 library cards mention TP and consume nothing from it (the grade's
 condition 4 on their wording was met on 2026-09-18, the day this

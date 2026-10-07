@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:12:20Z
-updated: 2026-10-07T20:00:15Z
+updated: 2026-10-07T20:22:08Z
 ---
 
 # theory/models_computation
@@ -552,7 +552,7 @@ and
 whose window component at N = 4 is SAT-established with pinned
 artifacts and a re-verification door.
 
-**What remains.** The doors carry it exactly: 27 open, 34 dormant, the rest
+**What remains.** The doors carry it exactly: 29 open, 33 dormant, the rest
 walled with their bricks named. The principal open directions, thematically: the
 A1' converse — live Nerode classes exactly the carry atoms — stands as a
 machine-corroborated conjecture that survived a sixteen-cell refutation attack

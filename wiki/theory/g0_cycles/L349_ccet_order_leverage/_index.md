@@ -50,7 +50,7 @@ status: proved
 tier: 0
 depends_on: [L375]
 created: 2026-07-24T12:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:20:32Z
 ---
 
 # theory/g0_cycles/L349_ccet_order_leverage
@@ -77,7 +77,7 @@ equalities, and the r = 2 failure of the bound.
 **Significance.** In the word notation of
 [[theory/g0_cycles/L375_c1_kernel/_index|L375's C1 kernel]] — letters, the
 carry sum rho(w), and D(w) = 2^{E(w)} - 3^{|w|} — at shape r the cycle
-equation x·|D| = rho(w) reads,
+equation D(w) x = rho(w) reads,
 at any divisor m | D, as rho(w) == 0 (mod m): a cell dies at m as
 soon as its zero fiber is empty. This claim is the arithmetic of that
 kill at r = 2 and the analytic form of it at r >= 3. S2 closes the
@@ -90,11 +90,11 @@ XOR classification turns the r = 2 twist-prime kill into a complete
 two-bit criterion. At r >= 3 pointwise forcing provably cannot
 extend, and Theorem J supplies the correct replacement: a
 subset-lattice Gauss-sum bound on the deviation of every fiber count
-from its density, with J2 the populated-fiber criterion the
-conductor bookkeeping of
-[[theory/g0_cycles/L367_rc0_statement/_index|RC-0]]'s (U5) and (U7) clauses
-consumes — S2 kills the r = 2 conductor family, J certifies which
-complete fibers at r >= 3 are provably populated (no false kills).
+from its density, with J2 the populated-fiber criterion that
+[[theory/g0_cycles/L367_rc0_statement/_index|RC-0]]'s (U7) clause
+consumes, as its (U5) clause consumes S2 — S2 kills the r = 2
+conductor family, J certifies which complete fibers at r >= 3 are
+provably populated (no false kills).
 
 **Riders, all binding.** S2''s "no size argument" reading is
 oversold as a slogan: the archimedean input is relocated into
@@ -138,7 +138,8 @@ recorded in the prose above. The one open item is the standing itself:
 
 **Next:**
 
-1. Independent fresh-context adversarial verification — J2 is the
-   populated-fiber criterion consumed by
+1. Independent fresh-context adversarial verification — S2 and J2
+   are consumed by
    [[theory/g0_cycles/L367_rc0_statement/_index|RC-0]]'s (U5) and (U7)
-   clauses, so the tier-1 pass is due before that chain leans on it.
+   clauses respectively, so the tier-1 pass is due before that chain
+   leans on them.

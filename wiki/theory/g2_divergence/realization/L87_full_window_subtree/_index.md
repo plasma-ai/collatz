@@ -34,7 +34,7 @@ status: proved
 tier: 0
 depends_on: [L12, L13, L14, L36, L55, L56]
 created: 2026-07-23T22:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:05Z
 ---
 
 # theory/g2_divergence/realization/L87_full_window_subtree
@@ -155,7 +155,7 @@ as a reviewer leg, without a report or grade, so it confers no tier.
   — certified brackets theta(W_h) for h >= 2; does theta(W_h) stay boundedly
   below 1 as the window deepens?
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths, verdict) and
+  verification contract, with its report (subject paths, date, verdict) and
   a distinct grader's grade retained under `evidence/verify/`; the reviewer
   harness retained there is a leg, not a report.
 

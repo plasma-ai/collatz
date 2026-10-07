@@ -5,11 +5,12 @@ desc: |
   tail, the frozen-hop law with the frozen gap floor, the linear form
   small to a degree governed by the landing depth, L328 at (A_n, d_n),
   the D0 = 99 crossover with persistence certificate, and bounded
-  values against divergence (L29(i)) plus anchor recurrence (L577(A)).
+  values against divergence (L29(i)) plus anchor infinitude (L577's
+  run law).
 tags: []
 sources: []
 created: 2026-07-30T02:32:00Z
-updated: 2026-07-30T02:32:00Z
+updated: 2026-10-07T20:21:10Z
 ---
 
 # theory/g1_tower/L598_nonincreasing_bank_trio/_proof
@@ -43,7 +44,8 @@ integers `p`, all `q >= 1`) at `(p, q) = (A_n, d_n)` gives
 recursion forces `d_{n+1} < d_n` at `d_n >= D0` and traps `d_{n+1} < D0`
 at `d_n < D0`, so depths are eventually `< 99` permanently. (6) Then
 anchor values are bounded by `2^{99}·m`, against divergence (L29(i),
-values → ∞) and anchor recurrence (L577(A)). ∎
+values → ∞) and anchor infinitude (L577's run law: anchors are
+infinite). ∎
 
 NBT-F is steps (2)–(4) read per-hop (no divergence, no tail); NBT-Q's
 items (1)–(4) carry their arguments in the statement itself — bank units,

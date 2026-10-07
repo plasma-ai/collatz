@@ -21,9 +21,9 @@ statement: |
   parenthetical, the member set {2z : 3z + 1 = 2^(t+1) w, w odd} is
   priced at member scale, one residue class mod 2^(t+3) per depth
   with union density 2^-(t_min+2) over t >= t_min (the corrected
-  sub-ledger proved self-contained by L560) — and every other
-  displayed clause of L204 carried unchanged: the exact exclusion
-  ledger (i), the density-0 robustness theorem (ii), the
+  sub-ledger proved self-contained in clause (ii) of L571) — and
+  every other displayed clause of L204 carried unchanged: the exact
+  exclusion ledger (i), the density-0 robustness theorem (ii), the
   three-notion corollary (iii), the positive-budget frontier (iv),
   and the two-leg verdict structure. A proof filing under this id
   first restates the row self-contained — no clause consumed by
@@ -32,7 +32,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-07-28T04:10:12Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:20:32Z
 ---
 
 # theory/wall/wallb/d4_d5/L572_exclusion_ledger_corrected
@@ -62,7 +62,15 @@ corrected compound sub-ledger's proof and regression live on
 statement consumes L204's display by explicit amendment — lawful for
 a shell against an immutable refuted id, and the statement's own
 closing clause obliges any proof filing to restate the row
-self-contained first.
+self-contained first. The review that refuted L204 also filed a
+secondary statement-level finding against its clause (ii), which this
+row carries unchanged: the "no MARF R" quantifier lacks the anchor-set
+fence (L167's kill on its primary and scale-independent anchor sets)
+that L204 states only in its Conventions prose, so the self-contained
+restatement must carry that fence; L571's clause (v) already confines
+its verdict to the witnessed inventory. On 2026-10-07 the statement's
+gloss on the corrected sub-ledger was corrected to cite L571 (proved,
+tier 1), not the refuted-as-stated L560.
 
 **Area frame.** [[theory/wall/_index|The wall chapter's exceptional-set
 pricing, corrected at its one refuted display: the compound family's
@@ -78,7 +86,8 @@ positive-budget frontier carried unchanged from the refuted row]].
   tier rides a statement shell.
 - [ ] Restate the row self-contained: port the surviving L204
   clauses into this statement in full, so no clause is consumed by
-  reference to the refuted card.
+  reference to the refuted card, with clause (ii)'s anchor-set fence
+  written into the statement.
 - [ ] Evidence leg: extend
   [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]]'s
   z-versus-member regression to the full 36-row ledger at member

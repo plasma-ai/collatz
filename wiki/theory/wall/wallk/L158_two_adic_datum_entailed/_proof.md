@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:13:35Z
 ---
 
 # theory/wall/wallk/L158_two_adic_datum_entailed/_proof
@@ -74,8 +74,10 @@ theorem (Catalan's conjecture) plus the classical small cases,
 these are all -- and the root of the 2:1 asymmetry is the cap: 3^m + 1
 = 2^A forces m = 1 because v_2(3^m + 1) <= 2. These are the
 witness-versus-witness-free cell data of
-[[theory/wall/wallk/L157_consumption_necessity_cells/_index|L157]]: the
-dichotomy decides where sign-blind refutations can exist.
+[[theory/wall/wallk/L157_consumption_necessity_cells/_index|L157]] on the
+|D| = 1 cells: there the dichotomy decides where sign-blind
+refutations can exist (L157's witness cell (7, 11), D = -139, and
+the lap multiples lie off this face).
 *Halo face.* The residual 2-adic integrality statistics of the two
 systems differ only through their realized cycles' word halos --
 which integers get shadowed is which cycles exist, the positivity

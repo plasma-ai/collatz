@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:05:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:15:17Z
 ---
 
 # theory/wall/wallk/L223_ola1_face_identification/_proof
@@ -47,7 +47,8 @@ factor 2^{e_t}, so rho_t = 3^{m-1} + 2^{e_t} rho_{t+1}. Using
 QED. (Equivalently: the margin identity of
 [[theory/wall/wallk/L186_realized_class_congruence/_index|L186]] applied to the
 suffix chain v_t -> ... -> v_r = 1; its mod-3^r face at t = 0 is
-exactly L186's congruence.)
+exactly L186's congruence. In the backward-tree formalism it is the
+tower identity (i) of L176 at root N = 1, cited corroboratively.)
 
 **Lemma 2 (annotation formula).** At every step t, rho_t is odd,
 D_t is even, and v_2(v_t + 1) = v_2(2^(S_t) + D_t).
@@ -101,9 +102,9 @@ sum over that window of 3^((m-1-i) mod 2^(k-2)) 2^(F_{i-1})
 because every letter is >= 1 the prefix sums strictly increase, so
 the surviving indices form an initial window of length at most k.
 On the survivors, reduce the coefficient 3^{m-1-i} mod 2^k through
-Lemma 3. QED. (In the channel formalism this identification -- with
-no error term -- is the tower-exactness lemma recorded at L176; it
-is re-proved inline here and nothing below depends on the citation.)
+Lemma 3. QED. (The lemma is word-level and proved here in full; it
+has no counterpart at L176, and nothing below depends on a
+citation.)
 
 **Theorem (face identification via the transfer table).** Fix
 k >= 3 and let T_k(a, u) = v_2((3^a - u) mod 2^k) for a in

@@ -65,7 +65,7 @@ tier: 0
 depends_on:
   - L167
 created: 2026-07-23T18:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:17:34Z
 ---
 
 # theory/g0_cycles/L179_marf_checker_benchmarks
@@ -145,8 +145,8 @@ whose outputs are re-verified exactly and is never claim-bearing -- it
 is accordingly not rebuilt here. Doors: single positive-use lane
 (tuple-mode termination certification beyond GCD) open; basin
 certification walled by the transported L167 kill. Author-recorded (tier
-0): no independent verification record (revision, scope, verdict) is
-retained under `evidence/verify/`; the standing rests on the proof and
+0): no independent verification record (paths, date, scope, verdict)
+is retained under `evidence/verify/`; the standing rests on the proof and
 evidence named here.
 
 **Statement provenance and reconciliation.** The registry row and
@@ -182,7 +182,7 @@ benchmark verdicts]].
   re-derived by exact arithmetic (no floats on any verdict path);
   evidence green.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths,
+  verification contract, with its report (subject paths, date,
   verdict) and a distinct grader's grade retained under
   `evidence/verify/`.
 - [x]

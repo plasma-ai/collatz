@@ -42,7 +42,7 @@ depends_on:
   - L148
   - L102
 created: 2026-07-23T21:41:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:22:46Z
 ---
 
 # theory/g2_divergence/b1/L190_b_floor_theta3
@@ -149,8 +149,9 @@ theta_3 bad-set floor]].
 
 **Standing.** Proved by the composition in [_proof.md](_proof.md): the
 bridge is consumed verbatim from L81, the counting rung from L148 at
-its stated interface, and the join is the same two-line Step 4' that
-L104's Remark 1 pre-authorizes for every new rung. The claim is
+its stated interface, and the join is L104's two-line Step 4', which
+L81's _proof.md Remark 1 (the floor-agnostic bridge) authorizes for
+any root-uniform floor with these quantifiers. The claim is
 recorded by its author (tier 0). This card describes a fresh-context
 refutation review that matched the filed statement to the registry
 row clause-for-clause (c_3 digit-exact, the L102 Corollary-2 wall
@@ -172,19 +173,21 @@ under
 [[theory/g2_divergence/b1/L190_b_floor_theta3/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, certifies that threshold two-sided. That harness
 carries no report or grade; no record of the review (subject
-revision, paths read, verdict, grade) is retained, so it confers no
+paths and date, verdict, grade) is retained, so it confers no
 tier. The L105 Cap-2 non-impact of record is carried in
-[_proof.md](_proof.md) Remark 3.
+[_proof.md](_proof.md) Remark 3. On 2026-10-07 the authorization of the
+Step 4' substitution was re-cited from L104's Remark 1 to L81's
+_proof.md Remark 1, where the floor-agnostic bridge is stated.
 
 ## Roadmap
 
 Nothing mathematical is open: the two-line Step 4' composition is
 complete at its rung with the described scrutiny and the L102 wall
-rider folded into the standing prose, and L104's Remark 1
-pre-authorizes the same move for any future rung. Open:
+rider folded into the standing prose, and L81's _proof.md Remark 1
+authorizes the same move for any future rung. Open:
 
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a
   report of an independent fresh-context refutation review naming its
-  subject revision, paths and verdict, graded by a separate grader.
+  subject paths, date and verdict, graded by a separate grader.
   The review described in Standing has none; its retained harness is
   a leg, not a report.

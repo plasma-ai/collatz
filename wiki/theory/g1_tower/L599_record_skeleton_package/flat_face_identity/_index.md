@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T20:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:16:05Z
 ---
 
 # theory/g1_tower/L599_record_skeleton_package/flat_face_identity
@@ -31,7 +31,10 @@ integers, four mutation controls.
 
 Row citations here read the repaired rows; the consumed fragments —
 L577(C)'s inclusive recursion and L577(D), L579(vi)'s exact telescope —
-survived the batch verify pass.
+sit on rows that read tier 1 in the ledger as of 2026-10-07, each on its
+own filed record. On 2026-10-07 the drop rail's line below was corrected:
+the Archimedean cap gives the score drop a linear floor at rate `c`, not
+`ΣD_i ≈ 2ρ`.
 
 ## The identity (tier 0, elementary; two standing rows composed)
 
@@ -87,7 +90,8 @@ saturating [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](a)).
 two ways:
 
 - the **drop rail** (`D_i` large): **free** — the Archimedean cap forces
-  `ΣD_i ≈ 2ρ` on every divergent orbit anyway
+  the summed drop over anchors `a < b` above `c·(ρ_b − ρ_a) − 3·log₂ m_a`,
+  a linear rate, on every divergent orbit anyway
   ([[research/spine_potential/g1_tower_kill_l527/leads/record_drop_is_free/_index|record_drop_is_free]],
   whose wall is a theorem), and the per-hop closure on
   [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|the

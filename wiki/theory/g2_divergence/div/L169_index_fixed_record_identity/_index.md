@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:13:50Z
 ---
 
 # theory/g2_divergence/div/L169_index_fixed_record_identity
@@ -104,9 +104,9 @@ words (~3 per million). Deep-scan columns (words of 10^4 to
 2.5 x 10^4 letters on all three drivers, depths to 40) confirm, and
 measure the depth-length frontier: absolute degeneracy readings are
 meter-valid only for N >> M_j^2, M_j = ord(2 mod p^j) =
-(p-1) p^{j-1}. All of this is recorded measurement with
-exact-rational certificates in the earlier record's evidence; none of
-it is claim content.
+(p-1) p^{j-1}. All of this is recorded measurement whose
+exact-rational certificates are not retained in this repository; none
+of it is claim content.
 
 **Statement notes (fidelity).** The statement is the source page's
 exact form, re-derived; no repairs. One precision point the source
@@ -160,7 +160,7 @@ as a reviewer leg, without a report or grade, so it confers no tier.
 ## Roadmap
 
 - [ ] Tier 1 needs a retained record under `evidence/verify/` of an
-  independent fresh-context refutation review (subject revision, paths,
+  independent fresh-context refutation review (subject date, paths,
   verdict) graded by a separate grader; the retained reviewer harness under
   `evidence/verify/` is a leg, not a report.
 - [ ]

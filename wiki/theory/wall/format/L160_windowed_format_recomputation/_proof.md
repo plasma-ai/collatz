@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:42:08Z
-updated: 2026-07-23T22:42:08Z
+updated: 2026-10-07T20:19:07Z
 ---
 
 # L160 -- proof
@@ -100,8 +100,8 @@ the SAME integer inequality:
 
 and 3^64 > 2^101 holds. So G = -37 books the true contraction soundly
 from above, and the grid coarsening costs at most
-27/64 - log2(4/3) = (37 + 64 log2(2/3))/64 <= 0.44/64 < 0.007 of
-exponent.
+27/64 - log2(4/3) = -37/64 - log2(2/3) = (64 log2 3 - 101)/64
+<= 0.44/64 < 0.007 of exponent.
 
 Fresh certificates in both gauges: FEASIBLE at 50331/50000 =
 100662/10^5 (positive integer vectors), and POINT INFEASIBLE at
@@ -168,9 +168,13 @@ inequality.
 
 Placement against the literature value: the certified control
 interval [0.6092, 0.6102] (given L175) sits strictly below the
-published level-3 value gamma_3 = 0.6112620 (literature data, quoted
-not re-derived): the additive budget accounts for most but provably
-not all of the format-to-published gap at level 3.
+published level-3 value gamma_3 = 0.6112620, printed in the k = 3 row
+of
+[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|Krasikov-Lagarias's
+Table 2]] (preprint p. 16; numerical lower-bound data the paper takes
+from Applegate-Lagarias, quoted not re-derived): by arithmetic on that
+printed constant, the additive budget accounts for most but not all of
+the format-to-published gap at level 3.
 
 ## 7. The window-violation witness family (c = -1)
 

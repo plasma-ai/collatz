@@ -181,7 +181,7 @@ status: proved
 tier: 0
 depends_on: [L591, L328, L379, L577, L578, L579, L580, L381, L29]
 created: 2026-07-30T02:45:00Z
-updated: 2026-09-18T05:17:27Z
+updated: 2026-10-07T20:15:27Z
 ---
 
 # theory/g1_tower/L592_moving_threshold_bridge_height
@@ -276,8 +276,9 @@ L580 read tier 0 for want of a retained record of their own (as of
 2026-09-18T00:26:09Z they read tier 1), and this row's own tier gate — the
 roadmap's tier-assertion item: the consumed-row leg plus the L591 interface —
 is not adjudicated for this card, and the `u ≠ 1` face stays
-import-conditional (L591's interface C1). No novelty assertion of any kind
-(L580's external-novelty flag remains blocking).
+import-conditional (L591's interface C1). No novelty assertion of any kind is
+made here; L580's novelty flag is discharged, and L580 claims corpus-internal
+novelty of its assembly only, against three named contacts.
 
 ## Roadmap
 
@@ -294,6 +295,7 @@ import-conditional (L591's interface C1). No novelty assertion of any kind
 
 **Next:**
 
-1. The batch dependency-ordered verify pass over the consumed spine rows.
+1. Retained tier-1 records for the consumed rows still at tier 0 (L578,
+   L580), then adjudication of this row's own tier gate.
 2. Consumers compose at the door's height column only with the
    conditionality carried inline.

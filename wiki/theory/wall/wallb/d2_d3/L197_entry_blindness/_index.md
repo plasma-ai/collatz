@@ -59,7 +59,7 @@ status: proved
 tier: 0
 depends_on: [L195]
 created: 2026-07-24T03:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:20:18Z
 ---
 
 # theory/wall/wallb/d2_d3/L197_entry_blindness
@@ -135,7 +135,7 @@ verification independently verified the kill at all nine cells, and
 the evidence here commits the full grid, strictly wider than the
 four-cell history), and the grid-size sentence (an earlier "members
 beyond 2^180" was false for the chain2 grids, whose committed
-members are smaller — the statement now carries the measured
+members are smaller — the statement carries the measured
 per-leg sizes; the kill's arithmetic is exact at every member
 regardless of size). The verification of record is the same
 batch fresh-context verification report as L195/L196, which

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T17:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:22:45Z
 ---
 
 # theory/spine_potential/L606_halving_realizer_correctness/derivation
@@ -159,11 +159,9 @@ edit characterization of division by two on `L_{3/2}`; Frougny–Klouda
 systems, and the capped-withholding determinization technique is
 standard transducer theory (AFS print the odometer's sequentiality — as
 a prose construction in §3.2.3 with Figure 3, not a numbered statement).
-Subject to independent literature audit (no cited text is held in
-`library/` — a clause now stale for AFS, whose print is on the
-card above; Frougny–Klouda remains unheld), the new package here is the
-inverse terminal
-relation, uniqueness of the accepting split, odd-input exclusion after
-external restriction, the exact offset `len ⟨c_m⟩`, and the
-delay-optimal 9-state strict right-sequential realization. No stronger
-novelty claim is made.
+Subject to independent literature audit (AFS is held on the card
+above; Frougny–Klouda is not held in `library/`), the new package
+here is the inverse terminal relation, uniqueness of the accepting
+split, odd-input exclusion after external restriction, the exact
+offset `len ⟨c_m⟩`, and the delay-optimal 9-state strict
+right-sequential realization. No stronger novelty claim is made.

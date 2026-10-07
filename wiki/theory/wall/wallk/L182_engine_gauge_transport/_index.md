@@ -41,7 +41,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T21:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:15:17Z
 ---
 
 # theory/wall/wallk/L182_engine_gauge_transport
@@ -73,9 +73,10 @@ derived and certified independently, k = 2..5) are this theorem's
 computational confirmation that the equality survives independent
 implementation. The theorem is also the engine of everything downstream
 in the stratum: the repaired attribution guard of
-[[theory/wall/wallk/L166_repaired_attribution_guard/_index|L166]] is exactly
-the class of engines whose feasibility rules respect this gauge, and
-its counterexamples are engines that break it. This claim carries the
+[[theory/wall/wallk/L166_repaired_attribution_guard/_index|L166]] is the
+class of value-free engines whose feasibility rules respect this gauge
+(with sign-independent weights), and its sharpness exhibits outside
+the class are engines that break it. This claim carries the
 two legs precisely because they are consumed separately from any class
 quantification: the class-level guard that once accompanied them is a
 different claim with a different fate

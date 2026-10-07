@@ -34,7 +34,7 @@ depends_on:
   - L9
   - L10
 created: 2026-07-24T06:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:17:55Z
 ---
 
 # theory/g2_divergence/b1/L82_sharpened_cycle_window
@@ -78,7 +78,8 @@ X - Y = (eps/log6) (1/2 - log2/(log6 + eps)),
 an exact algebraic identity, and the bracket is positive iff
 log6 + eps > 2 log2 = log4, which holds already without eps because
 4 < 6. So X > Y always, for every V > 0, and the sharpening is
-strict but small: the gap is of order eps = 1/(3V) ~ 2^{-69.6}.
+strict but small: the gap is eps/log6 times a bracket of about
+0.113, with eps = 1/(3V) ~ 2^{-69.6}, so X - Y ~ 2^{-73.6}.
 
 **Scope honesty.** Like L10(d), this window excludes no cycle by
 itself -- it constrains what any nontrivial cycle must look like
@@ -100,8 +101,8 @@ it is short and self-contained given those inputs.
 `evidence/main.py` machine-checks the exact algebra: the crossing
 identity as a polynomial identity in formal symbols (log2, log6,
 eps), the positivity certificate reduced to integers, certified
-rational brackets on both edges (series with explicit tail bounds;
-X > Y confirmed numerically to ~21 decimal digits of gap), and the
+rational brackets on both edges (series with explicit tail bounds,
+bracket widths below 2^{-100}; X - Y > 2^{-74} certified), and the
 sign-specificity controls (the exact cycle identity and the
 density-above-edge certificates 6^a > 2^p on the known 3n-1 cycles;
 the trivial 3n+1 cycle sits below the window, consistent with the

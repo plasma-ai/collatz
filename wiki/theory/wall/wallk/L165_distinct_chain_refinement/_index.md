@@ -70,7 +70,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:12Z
 ---
 
 # theory/wall/wallk/L165_distinct_chain_refinement
@@ -132,12 +132,12 @@ Chains are written ROOT-FIRST (v_0, ..., v_r): the root v_0 is the
 shallow end where partial extraction is permitted, and depth grows
 toward v_r; under the odd-root reading the tuple reversed is a
 plain forward S-orbit segment v_r -> ... -> v_0. The budget E
-counts every extracted factor of 2 along the chain. This is the
-orbit-order convention of
-[[theory/wall/wallk/L284_diagonal_exact_mu/_index|L284]] restricted to
-c = -1, with the anchor constraint dropped: chains here end at any
-root, not INTO 1. The shared tools package fixes the map
-definitions.
+counts every extracted factor of 2 along the chain. This indexing
+reverses the orbit order of
+[[theory/wall/wallk/L284_diagonal_exact_mu/_index|L284]] (there v_0
+starts the orbit at q = 3 and v_r = 1 ends it; here v_0 is the end),
+and no anchor is imposed: chains here end at any root, not INTO 1.
+The shared tools package fixes the map definitions.
 
 **Scope.** Clauses (1), (2), (4), (5) are theorems with proofs on
 [[theory/wall/wallk/L165_distinct_chain_refinement/_proof|_proof]], each

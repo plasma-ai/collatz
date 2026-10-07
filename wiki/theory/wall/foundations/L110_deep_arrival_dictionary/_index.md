@@ -88,7 +88,7 @@ status: proved
 tier: 0
 depends_on: [L65, L94]
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:13:10Z
 ---
 
 # theory/wall/foundations/L110_deep_arrival_dictionary
@@ -139,11 +139,12 @@ needed here: (ii) and (iii) hold along ANY C-path, golden-mean or
 not, which is what makes the ceilings unconditional. The
 stratification row
 [[theory/wall/foundations/L44_obstruction_stratification/_index|L44]]
-supplies the germ inventory this page is applied to; the
+supplies the germ inventory this page is applied to. The
 drift-family rows
 [[theory/wall/drift/L63_quantified_drift_floor/_index|L63]] and
-[[theory/wall/drift/L64_zero_state_carry_defect/_index|L64]] consume its
-(i)(b) floor in the opposite direction.
+[[theory/wall/drift/L64_zero_state_carry_defect/_index|L64]] do not rest
+on this page: L63's exact floor bounds prefix drift from below through
+n_p >= 1 alone, and L64 is T-side state counting.
 
 **The saturation hypothesis is load-bearing.** The increment form
 (iii)(c) carries its saturation hypothesis explicitly because the
@@ -197,7 +198,7 @@ segment battery beyond the committed set), an original rational-germ sweep of
 (iii)(b) off the integer germs), and a mutation battery plus a blind recompute
 of the cousin records (record values 3, 9, 12, 16 and the richer-inventory
 6-record sweep reproduce exactly). The review also realized the supersession
-family behind (iv): words BP^k BM^k whose germ points satisfy
+family behind (iv): words (100)^k (10)^k whose germ points satisfy
 v_2(x_k - 1) = 2k + 1 -> infinity, confirming that the deferral of the
 sequence-level clause to
 [[theory/wall/foundations/L155_bounded_inventory_collapse/_index|L155]] is forced, not

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-07-26T12:23:40Z
+updated: 2026-10-07T20:16:05Z
 ---
 
 # theory/g2_divergence/div/L546_gap_forced_cheapness_floor/_proof
@@ -194,7 +194,7 @@ cross-multiplication shows that the threshold floor divided by this quoted
 slope is greater than \(2.57\).  Consequently any returned-window family at or
 below that asymptotic entrance scale is eventually inside the forced-cheap
 band.  This comparison says nothing about arbitrary beyond-\(\Theta\) gaps:
-those may exceed the threshold in (11).
+those may exceed the threshold \(17095(j-1)/10000\).
 
 ## 6. The excess identity
 

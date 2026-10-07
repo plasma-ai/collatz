@@ -72,7 +72,7 @@ status: proved
 tier: 0
 depends_on: [L16, L106]
 created: 2026-07-23T21:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:25Z
 ---
 
 # theory/g2_divergence/realization/L131_joint_involution_statement
@@ -154,7 +154,7 @@ iteration over all 2^l classes both signs, a formalism-free route none of the
 three filed formalisms take — reproducing the full l <= 22, j <= 8 table by
 brute force and pushing m = 5 beyond the evidence range to l = 12 (flip,
 silence, and the general-m support law all hold) — that failed to refute the
-claim. The review's one hardening finding is applied (the level sweep now
+claim. The review's one hardening finding is applied (the level sweep
 asserts shift integrality, matching solve_state), and its orbit-iteration
 harness is retained verbatim under
 [[theory/g2_divergence/realization/L131_joint_involution_statement/evidence/verify/_index|evidence/verify/]]
@@ -181,7 +181,7 @@ as a reviewer leg, without a report or grade, so it confers no tier.
   — derived deviation-cell tables at general odd m, matched across formalisms,
   beyond the m = 5 first-column facts.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths, verdict) and
+  verification contract, with its report (subject paths, date, verdict) and
   a distinct grader's grade retained under `evidence/verify/`; the reviewer
   harness retained there is a leg, not a report.
 

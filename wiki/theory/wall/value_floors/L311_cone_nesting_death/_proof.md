@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:19:05Z
-updated: 2026-07-23T23:19:05Z
+updated: 2026-10-07T20:13:38Z
 ---
 
 # L311 -- proof
@@ -43,10 +43,10 @@ coast nests strictly inside every earlier coast, always.
 The anchor count at stage J is J + 1; it diverges along a tail if
 and only if the coast times are cofinal. Cofinal coasts are the
 defining hypothesis of the flat-return divergence case the reader
-hunt targets (the case split of the committed corridor frame,
-L294). A functional whose "separation of divergence" is literally
-the case hypothesis restated confronts nothing: any argument it
-could anchor is circular at the first step.
+hunt targets (case (III) of the committed funnel split, L294's
+Theorem CP4). A functional whose "separation of divergence" is
+literally the case hypothesis restated confronts nothing: any
+argument it could anchor is circular at the first step.
 
 ## No true wall bounds it
 

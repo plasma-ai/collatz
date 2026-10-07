@@ -71,7 +71,7 @@ status: proved
 tier: 0
 depends_on: [L212, L213, L214]
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:17:55Z
 ---
 
 # theory/wall/chains/L215_vr2_rotation_kill
@@ -149,9 +149,9 @@ floor carries sign content above the bar at either sign]].
 author at tier 0. No doors: the kill is total at its own grade, and
 the residual object it exposes (the mu table's sign-variance) is
 owned by [[theory/wall/chains/L216_direction_b_confinement/_index|L216]]. Machine
-evidence green in quick and full modes (full adds the j = 3 rotation
-grid and the enumeration transport faces; quick certifies the core
-kill).
+evidence green in quick and full modes (quick runs the LTE, r = 1
+kill and every-r rotation legs at j <= 3; full adds the enumeration
+transport faces at j <= 2).
 
 ## Roadmap
 

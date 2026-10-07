@@ -58,7 +58,7 @@ status: proved
 tier: 0
 depends_on: [L577, L578, L305, L527, L428]
 created: 2026-07-30T02:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:19:54Z
 ---
 
 # theory/g1_tower/L593_first_attainer_financing_law
@@ -128,13 +128,16 @@ non-maximal sub-stretches, the L305 convention — refuting no identity; its
 one finding was the evidence's coverage sentence (the first-attainer
 cross-check skipped the `Q = 0` face; witness seed 259, anchor time 0:
 true first attainer at time 7 with score −5 against the immediate anchor's
-−7), and the harness now checks the raw first attainer on every role
+−7), and the harness checks the raw first attainer on every role
 including that face, with its own firing mutation control. Tier stays 0:
 the row consumes L577 at its live tier 1 (the batch dependency-ordered
 verify pass ran and booked it; this row's own tier assertion is a separate
 act). Row citations read live tiers: L577 tier 1, L578 tier 0 (as of
 2026-09-18 it read tier 1), L305 tier 0 (author-recorded), L428 open
-(machinery citation).
+(machinery citation), L527 open (only its kernel-held `d3_isGreatest`
+consumed, for attainment). No report or grade of these passes is
+retained under this card, so the tree warrants tier 0 only, and a tier
+assertion needs such a retained record first (noted 2026-10-07).
 
 ## Roadmap
 
@@ -147,10 +150,13 @@ act). Row citations read live tiers: L577 tier 1, L578 tier 0 (as of
   control).
 - [ ] Tier assertion: its gate — the batch dependency-ordered verify
   pass over the consumed spine rows (L577) — has cleared (L577 holds
-  tier 1, read live); the assertion itself is the open act.
+  tier 1, read live); the assertion still needs a retained, graded
+  record of an independent fresh-context review under this card.
 
 **Next:**
 
-1. The batch dependency-ordered verify pass over the consumed spine rows.
+1. A retained, graded record of an independent fresh-context review of
+   this row, for the tier assertion (the batch verify pass over L577 has
+   cleared).
 2. Consumers: the map's entry-5 forced-payment statement work and entry-7
    upper-law slot read this row's currency.

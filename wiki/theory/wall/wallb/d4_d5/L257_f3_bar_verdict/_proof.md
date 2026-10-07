@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T04:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:18:06Z
 ---
 
 # theory/wall/wallb/d4_d5/L257_f3_bar_verdict/_proof
@@ -164,8 +164,8 @@ never consumed.
   The append law rho' = 3 rho + 2^E (appending the c-side loop
   letter preserves realization into 1) has c-free coefficients — its
   only c-content is WHICH letter self-loops (v_2(3 + c), pole
-  geometry) and the 2-vs-1 E-pacing, discharged at leg (iv) as
-  C2'a-genre transport per the parent row's classification (L253).
+  geometry) and the 2-vs-1 E-pacing (L253's E-shifts 2 and 1),
+  discharged at leg (iv) as C2'a-genre transport.
 - **f3-g LAD (ladder bracket).** The bracket
   [mu_c(r+1, E+1) = 3 mu_c(r, E) + 2^E] is evaluated exactly at
   fixed labels; the underlying ladder law is observed-grade on L224

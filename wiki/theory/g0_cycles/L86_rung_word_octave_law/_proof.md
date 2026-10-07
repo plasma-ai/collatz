@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:40:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:18:18Z
 ---
 
 # theory/g0_cycles/L86_rung_word_octave_law/_proof
@@ -73,8 +73,10 @@ Base i = 0: sigma_0 = 0, R_0 = 0. Step: y_{i+1} = (3 y_i + D) /
 2^{c_i} and sigma_{i+1} = sigma_i + c_i give
 y_{i+1} 2^{sigma_{i+1}} = 3 (y_i 2^{sigma_i}) + D 2^{sigma_i} =
 3^{i+1} y_0 + D (3 R_i + 2^{sigma_i}) = 3^{i+1} y_0 + D R_{i+1}.
-Positivity and oddness of every y_i, and closure y_k = y_0, are the
-cited L6 realization facts; the evidence re-asserts both stepwise.
+Positivity and oddness of every y_i, and closure y_k = y_0, follow
+from the cited L6 realization (x_0 = rho(s) / D > 0 with D odd, and
+the T-orbit of x_0 has parity vector exactly s and closes); the
+evidence re-asserts both stepwise.
 The i = k instance combined with closure and S1 reads
 y_0 2^n = 3^k y_0 + D R_k, i.e. R_k = y_0 = rho(s). QED S3.
 

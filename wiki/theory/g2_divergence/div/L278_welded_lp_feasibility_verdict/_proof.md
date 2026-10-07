@@ -8,7 +8,7 @@ desc: |
   pricing clauses are exact margin computations at the ghost. The
   heavy steps are machine-checked; this page fixes the logic.
 created: 2026-07-24T06:23:58Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T20:22:46Z
 ---
 
 # theory/g2_divergence/div/L278_welded_lp_feasibility_verdict/_proof
@@ -29,12 +29,15 @@ D <= 42 and explicit aggregate tails, per-cell existence floors,
 edge/transition data, and the R2/R5/R6 coefficient inputs) are
 rebuilt deterministically by `lp5_build.py`, which certifies its
 own construction with 21 internal checks (including the exact
-certification of every enclosure its float hunter proposes). The 28
-c=+1 systems and the 8 c=-1 type-P control systems are then
-serialized by `lp5_assemble.py` as explicit row lists over the
-occupation variables -- grid: V in {2^32, 2^40} x variants {A, B} x
-types {P, D} x (open windows {16, 64, 256} + closed stratum) at
-c=+1. Rows R1-R7 are as registered: renewal conservation, the
+certification of every enclosure its float hunter proposes). The
+c=+1 grid per V is variants {A, B} x (types {P, D} x open windows
+{16, 64, 256} + the type-P closed stratum), 2 x 7 = 14 systems, so
+the 28 c=+1 systems are the two copies at V in {2^32, 2^40}.
+`lp5_assemble.py` serializes the V = 2^32 copy, together with the
+14 c=-1 systems whose 8 type-P members are the controls, as
+explicit row lists over the occupation variables; `lp5_verify.py`
+re-assembles the V = 2^40 copy in memory with the same assembler.
+Rows R1-R7 are as registered: renewal conservation, the
 [[theory/spine_potential/L92_renormalized_value_identity/_index|L92]]
 identity row, slack floors
 ([[theory/g2_divergence/div/L271_taut_crash_absorption/_index|L271]]
@@ -64,11 +67,13 @@ exact-rational point (`evidence/assets/lp5_certs.json` for
 V = 2^32, `lp5_certs_v40.json` for V = 2^40; the two files hold the
 same 14 points, so one point set is checked feasible against both
 row families). `lp5_verify.py`
-re-checks every point against every row of its serialized LP with
-its own evaluation path (JSON -> Fraction -> row-by-row), never
-calling the solver or the LP class, and spot re-derives the R2/R6
-coefficients of the spiral cell and the R7 row bound from the
-theorem statements. A feasible point checked against every row IS
+re-checks every V = 2^32 point against every row of its serialized
+LP with its own evaluation path (JSON -> Fraction -> row-by-row),
+never calling the solver or the LP class; the V = 2^40 points are
+checked by the assembler's own row check on the in-memory
+re-assembly (a declared shared-assembly scope). It also spot
+re-derives the R2/R6 coefficients of the spiral cell and the R7 row
+bound from the theorem statements. A feasible point checked against every row IS
 the feasibility proof; the float LP solver that originally hunted
 the points carries no evidentiary weight.
 

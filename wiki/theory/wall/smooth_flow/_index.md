@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:21:15Z
 ---
 
 # theory/wall/smooth_flow
@@ -59,6 +59,6 @@ route and is recorded here: O1–O8, the global-flow obstruction
 table — eight walls killing global smooth/holomorphic flow
 constructions for both signs, each with a two-integer death
 certificate, used to reject flow proposals by lookup. The table
-itself was never refiled; the family's claims above carry the
+itself is not filed in the corpus; the family's claims above carry the
 rigidity kills that survive, and any revived flow proposal is
 priced against them, not against the table.

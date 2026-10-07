@@ -80,7 +80,7 @@ depends_on:
   - L645
   - L646
 created: 2026-07-30T11:30:29Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:16:51Z
 ---
 
 # theory/wall/wallb/d2_d3/L643_margin_gate_theorem
@@ -132,8 +132,7 @@ author-recorded, kernel declaration retained) /
 [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (tier 0,
 author-recorded, kernel declaration retained): G2 confines the
 pre-gate word to the margin's orbit word — the CF-ladder terrain
-prices only the post-gate layer now; no archimedean input is
-consumed.
+prices only the post-gate layer; no archimedean input is consumed.
 [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 0,
 author-recorded): the sign is consumed at G3 through the orbit-sign
 preservation AND the +1 carry recursion (C_{k+1} = 3 C_k + 2^(Q_k)

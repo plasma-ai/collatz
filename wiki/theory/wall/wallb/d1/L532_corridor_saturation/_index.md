@@ -91,7 +91,7 @@ depends_on:
   - L299
   - L300
 created: 2026-07-24T17:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:47Z
 ---
 
 # theory/wall/wallb/d1/L532_corridor_saturation
@@ -127,15 +127,15 @@ ramp-tight at both depths, and the cone-equality argument (no
 length-5 run fits below offset 12) makes the floor eternal at
 every M >= 4. The M = 3 floor (9, 14) filed on L300 is therefore
 the LAST floor that moves. The saturation sharpens the program's
-standing expectation ("a bounded deficit cannot close it") into an
-exact statement: no deficit of any size closes the corridor at
-M >= 4, because the corridor never moves again -- the growing
-per-depth deficit prices deep-N density, never the floor. The
-supercriticality of this floor is structural: 3^7 = 2187 >
-2048 = 2^11 -- the floor cell, the whole witness family
-O = ceil(7N/11) (density 7/11 > 1/log2(3)), and every alive ladder
-cell sit on the supercritical side, unlike M = 2's subcritical
-witness line 17/27 < 1/log2(3).
+standing expectation (L300: "a bounded per-segment deficit narrows but
+cannot close the depth-cap-3 regime") into an exact statement: no
+deficit of any size closes the corridor at M >= 4, because the
+corridor never moves again -- the growing per-depth deficit prices
+deep-N density, never the floor. The supercriticality of this floor
+is structural: 3^7 = 2187 > 2048 = 2^11 -- the floor cell, the whole
+witness family O = ceil(7N/11) (density 7/11 > 1/log2(3)), and every
+alive ladder cell sit on the supercritical side, unlike M = 2's
+subcritical witness line 17/27 < 1/log2(3).
 
 **Conventions.** T-steps throughout; segment machinery and lemma
 labels as on [[theory/wall/wallb/d1/L299_m3_ramp/_index|L299]]'s page:

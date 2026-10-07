@@ -59,7 +59,7 @@ status: proved
 tier: 0
 depends_on: [L172]
 created: 2026-07-24T07:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:18:05Z
 ---
 
 # theory/g2_divergence/gf/L174_hankel_first_order_cap
@@ -122,10 +122,10 @@ the single m = 19 spike on the 27-transient crossing its weak local
 gate at exactly one m, with zero persistence — is recorded by the
 evidence.
 
-**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
-L174 as a mechanism death certificate of its generating-function lane:
-the first-order 2-adic route to divergence certificates capped below
-the quadratic gate]].
+**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter lists
+L174 among the surviving instruments of its generating-function lane:
+the record that the first-order 2-adic route to divergence certificates
+is capped below the quadratic gate]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)): the gate by the
 permutation expansion (correcting a lax column-Hadamard constant to
