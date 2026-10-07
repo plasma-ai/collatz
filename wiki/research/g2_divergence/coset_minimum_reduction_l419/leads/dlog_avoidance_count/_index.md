@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T06:27:32Z
+updated: 2026-10-07T15:43:31Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count
@@ -232,7 +232,10 @@ factoring -- data-starved past the factoring wall, stated honestly.
 ord/D^theta degrades along rungs, the counts trivialize.
 
 Check: `evidence/main.py` (deterministic, stdlib-only; parses the
-rung list from L419's live evidence rather than hand-copying it;
+rung list from the evidence retained under L419 rather than
+hand-copying it -- L419 is refuted as written on its bookkeeping
+predicate, and the nine-rung table it reads stays recorded data,
+carried as such by the successor L568's FINITE DATA ONLY clause;
 certifies the applicability seam, verifies (LOC) exhaustively over a
 stated box, re-derives the ladder and off-ladder censuses with
 graded primality labels -- a Miller-Rabin composite verdict is a

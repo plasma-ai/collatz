@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T15:41:20Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch
@@ -234,7 +234,7 @@ from this directory.
   not divergent. Known plus- and minus-side periodic cores fail chain
   (I) link 2's distinctness hypothesis outright, so nothing here falsely
   excludes them; the [[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]]
-  (tier 0) ghost does not inherit the cylinder bijection (it has no
+  (tier 1) ghost does not inherit the cylinder bijection (it has no
   mantissa stream — L29(i)-distinctness at 2-adic granularity is exactly
   the input the ghost lacks); and the `+1` enters at the anchor
   completion `x+1 = 2^dm` and the positive carry `+1` in

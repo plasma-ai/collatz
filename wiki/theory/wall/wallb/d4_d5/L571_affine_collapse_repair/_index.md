@@ -20,7 +20,7 @@ statement: |
   orbit n_0, n_1, ... of odd terms write a_i for the i-th valuation
   and A_k = a_0 + ... + a_(k-1) (A_0 = 0). MARF and the killer
   families CLIMB, DESC, JUMP_X1, JUMP_X with their inequality system
-  (C1)-(C4) are those of L167 (cited at tier 1); templates are
+  (C1)-(C4) are those of L167 (cited at tier 0); templates are
   (K, m) with K in {1, ..., 12}, m in {0, 2, 4}, t_min = K + m + 6.
   Density unqualified is natural density.
 
@@ -102,7 +102,7 @@ statement: |
   extension) supports a decrease: the reader's residue coordinate is
   word data plus one non-eating initial label by (i) and (iii), its
   word-side eating is priced by (ii), the prices are sign- and
-  family-blind by (iv), and L167's Farkas closure -- cited at tier 1,
+  family-blind by (iv), and L167's Farkas closure -- cited at tier 0,
   including its K = 1 compound closure through the fifth family, for
   which L167 states only the parameter congruence z == -inv(3) mod
   2^(t+1) and no density -- reasserts on the realizations that
@@ -113,7 +113,7 @@ tier: 1
 depends_on:
   - L167
 created: 2026-07-27T14:10:38Z
-updated: 2026-09-17T20:07:56Z
+updated: 2026-10-07T15:57:38Z
 ---
 
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair
@@ -208,9 +208,9 @@ statement (iv) called the six word<->class bijections identical — the one clau
 this row narrows; every other clause of L560 survived its independent
 verification, and the adopted refutation harness beside L560's evidence re-runs
 against this row's subject matter unchanged. The surviving fragments of both are
-restated here with proof rather than cited. The statement's two glosses "cited
-at tier 1" on L167 record the standing as of 2026-09-17T18:18:48Z; L167 reads
-tier 0 in the live ledger since it was lowered on 2026-09-17T20:31:07Z.
+restated here with proof rather than cited. The statement's two glosses on L167
+read the live ledger; they were brought to tier 0 on 2026-10-07, after the
+retained verification record examined the statement with them at tier 1.
 
 **Tier 1.** The whole statement survived the independent batch
 fresh-context adversarial verification (its L571 section of the report of

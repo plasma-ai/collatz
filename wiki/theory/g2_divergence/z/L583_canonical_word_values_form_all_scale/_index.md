@@ -63,14 +63,14 @@ statement: |
   (THEOREM C, the rung-uniform cell fire.) Let h' >= 8, put
   M = q'(2^{h'-2} - 2q) and B_safe = floor(log2(M - 1)). Then M > 1
   and, for every integer 0 <= B <= B_safe, D 2^B + c_max < 2^N; so
-  by L261 THEOREM A at d = 0 (tier 2, cited) no positive integral
+  by L261 THEOREM A at d = 0 (tier 0, cited) no positive integral
   T-orbit window whose entering value is <= 2^B realizes
   W(1), ..., W(h + h' - 2). Moreover B_safe >= h' - 2. Since
   supercritical successor numerators are unbounded, EVERY fixed
   value scale is served by some rung: no positive integral T-orbit
   tail realizes the intercept-zero canonical word or its one-letter
   shift, at any value scale. The proof consumes L363's
-  all-rotation budget c_max < q 3^q < q 2^{h+1} (tier 1, cited) and
+  all-rotation budget c_max < q 3^q < q 2^{h+1} (tier 0, cited) and
   no hypothesis on partial-quotient growth. CONSEQUENCE FOR THE
   RECORDED RESIDUAL: (R-a) as recorded on L261's g2z_all_scale door
   and in L441's residual -- rung availability, with its sufficient
@@ -142,7 +142,7 @@ statement: |
   band-narrow interval lengths on random orbits: median 5, mean
   5.4, max 23), so no excursion-count composition follows from the
   band geometry alone.
-  SCOPE, LOUD. The tail-level SENTENCE is not new: L362 (tier 1)
+  SCOPE, LOUD. The tail-level SENTENCE is not new: L362 (tier 0)
   already proves that no integral T-orbit tail realizes any
   slope-1/L3 mechanical word, sign-blind. What is added here is
   exactly what L362 disclaims -- finite windows, values form,
@@ -195,7 +195,7 @@ depends_on:
   - L320
   - L346
 created: 2026-07-30T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T15:57:38Z
 ---
 
 # theory/g2_divergence/z/L583_canonical_word_values_form_all_scale
@@ -237,13 +237,13 @@ premise; the published initial-powers theorem is cited as prior art
 for the word side; the all-phase endpoint exactness is scoped to the
 machine-swept rungs, and novelty is claimed ONLY for the swept-rung
 phase/defect endpoints and the +1-sensitive composition with
-L261/L363/L346's occurrence input). The statement's glosses "L261
-THEOREM A ... (tier 2, cited)", "L363's all-rotation budget ... (tier 1,
-cited)" and "L362 (tier 1)" record the standing those rows held as of
-2026-09-17; L261, L362 and L363 read tier 0 in the live ledger (L261
-lowered for want of a retained whole-statement fidelity audit beside its
-kernel proof, L362 and L363 for want of a retained record of their own)
-and are consumed at the standing on their own cards. The retained
+L261/L363/L346's occurrence input). The statement's tier glosses on L261,
+L362 and L363 read the live ledger (all three tier 0: L261 lowered for want
+of a retained whole-statement fidelity audit beside its kernel proof, L362
+and L363 for want of a retained record of their own); they were brought to
+the ledger's tiers on 2026-10-07, after the retained report below examined
+the statement with its earlier glosses, and the three rows are consumed at
+the standing on their own cards. The retained
 report's dependency clause (e) read L261 at tier 2 and L362, L363 and
 L441 at tier 1 in the ledger it names; the report is kept as filed, and
 all four rows read tier 0 in the live ledger. On 2026-09-09 the source

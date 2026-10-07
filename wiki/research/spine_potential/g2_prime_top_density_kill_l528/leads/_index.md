@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-10-02T21:07:05Z
+updated: 2026-10-07T15:55:53Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -182,7 +182,8 @@ window-uniform bound GT(6), and exact dyadic summation. Survived a
 sealed independent six-rung verification (refutation-failed) and
 the commissioning grading. With L325(e) (tier 1) it empties the
 cofinally-tame side, no L393 clause consumed; through L393(a)
-(tier-1 fragment warrant, tier-0 row) it yields kill(FD).
+(tier 0; its card records the (a)+(b) fragment warrant) it yields
+kill(FD).
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion/]]: Lead: the orbit-cardinality counting mechanism replacing the -1
 involution. Conditional on the sibling shift-coordinate lead's

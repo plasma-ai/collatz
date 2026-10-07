@@ -14,7 +14,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-08-05T20:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T15:41:20Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/chi_finiteness_reformulation
@@ -46,7 +46,7 @@ The bridges named at grading:
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0, read
 live) plus the extraction side through
 [[theory/wall/sign_datum/L147_sign_consumption_witnesses/_index|L147]](c)
-(tier 1, read live). The row exhibits neither direction's derivation —
+(tier 0, read live). The row exhibits neither direction's derivation —
 the bridge is flagged reconstruction-owing at filing: it cannot be
 carried as warrant, only reconstructed.
 

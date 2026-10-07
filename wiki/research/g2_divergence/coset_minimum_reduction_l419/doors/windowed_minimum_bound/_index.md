@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T15:58:11Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/doors/windowed_minimum_bound
@@ -28,11 +28,18 @@ settled: the statement shape is pinned (offset-windowed,
 chain-deduped, per-prime family, index-carrying, least chain
 heads only), the domain is recursive (the ladder transport law),
 and the consumers are wired -- the hover wall, the
-kernel-pointwise gap, the CARRY-DEEP residual via
+kernel-pointwise gap, the CARRY-DEEP residual through the
+conditional transfer sentence of
+[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]]
+(the qualified successor of
 [[theory/g2_divergence/L418_deep_funnel_identification/_index|L418]],
-and [[theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417]]'s
-coset-coherence gap. What is missing is a repulsion mechanism:
-any theorem forcing windowed minima to grow.
+refuted as written; the wiring waits on the inventory theorem
+that sentence assumes), and
+[[theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417]]'s
+coset-coherence gap (L417 is refuted as written on its bookkeeping
+assertion, not on this gap, which its qualified successor L566 carries as
+the deep residual). What is missing is a repulsion mechanism: any theorem
+forcing windowed minima to grow.
 
 **Ways in (the earlier record's openers, at recorded standing).**
 The transport-recursion induction (bound m_k against m_{k-1}

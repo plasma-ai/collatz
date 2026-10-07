@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-28T14:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T15:43:31Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/corner_integrality_path
@@ -306,10 +306,12 @@ navigation, never standing.
    exact integer predicates after its commissioned audit's exact
    refutation; status on the
    [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|two_defect_frontier
-   door]]), and the single-seam ray is closed at EVERY magnitude by
+   door]]), and the single-seam ray holds a candidate proof at EVERY
+   magnitude,
    [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
-   (candidate proof, tier-0 inputs only) and shown cycle-vacuous
-   above magnitude 1. The straddle residual this gap named is
+   (open on the ledger, audit pending; inputs L328 and L372 at their
+   ledger standing), and is shown cycle-vacuous above magnitude 1.
+   The straddle residual this gap named is
    closed per-configuration by the repaired bridge (7357/7357 at
    j = 7, all 2514 resisting straddles included; the instrument is
    the mixed X2 shift already in the cover), pending the same audit.

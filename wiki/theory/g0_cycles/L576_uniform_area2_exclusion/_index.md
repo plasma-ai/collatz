@@ -40,7 +40,7 @@ statement: |
 status: open
 depends_on: [L328, L372]
 created: 2026-07-29T16:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T15:43:31Z
 ---
 
 # theory/g0_cycles/L576_uniform_area2_exclusion
@@ -189,8 +189,9 @@ record); the L328-dependent tail; whole-statement fidelity at j = 3.
 - [x] The magnitude-2 single-defect component of the metric area-2
   shell: landed at every magnitude as
   [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
-  (candidate proof awaiting its own audit; tier-1 inputs only;
-  letter-invalid above magnitude 1, so cycle-vacuous there).
+  (open on the ledger: candidate proof awaiting its own audit; inputs
+  L328 and L372 at their ledger standing; letter-invalid above
+  magnitude 1, so cycle-vacuous there).
 
 ## Research
 

@@ -58,7 +58,7 @@ depends_on:
   - L330
   - L343
 created: 2026-07-27T12:52:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T15:54:13Z
 ---
 
 # theory/g2_divergence/L565_ks_mass_closing_composite
@@ -200,14 +200,20 @@ statement, each with the audit's witness or missing-warrant citation:
 
 **Ranking note.**
 [[theory/g2_divergence/L585_regular_variation_capacity_package/_index|L585]], the
-regular-variation capacity package, stands at tier 1 on the live ledger and
-ranks into this lane as FENCE plus prosecution target: its floor and resolvent
-clauses fence the weight-design space (no positive regularly varying weight is
-both summable and uniformly strictly sub-duplicating, so every witness of bare
-sub-duplication is irregular at some scale), and its Theorem R converts
-level-uniform content feasibility into finite-antichain packing -- prosecutable
-on the pinned beyond-Theta tube family, exactly the window family this row's
-hypotheses charge. Its tier-1 standing is read live from the ledger.
+regular-variation capacity package, stands at tier 1, stale, on the live
+ledger and ranks into this lane as FENCE plus prosecution target: its floor
+and resolvent clauses fence the weight-design space (no positive regularly
+varying weight is both summable and uniformly strictly sub-duplicating, so
+every witness of bare sub-duplication is irregular at some scale), and its
+Theorem R converts level-uniform content feasibility into finite-antichain
+packing -- prosecutable on the pinned beyond-Theta tube family, exactly the
+window family this row's hypotheses charge. Its tier-1 standing is read live
+from the ledger with its stale mark: the mark covers the step from the
+real-variable theorems to the integer weight and the lower direction of
+Bingham-Goldie-Teugels Theorem 1.5.6(i) that clause 2a uses (a consequence
+of the printed two-sided bound, not a printed clause), so the fence is
+provisional use until the step is stated on L585's page and the whole is
+independently re-verified.
 
 **What this claim does NOT assert (G5).** FLOOR additionally needs
 kill(FD) -- delivered only through

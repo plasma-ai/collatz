@@ -23,7 +23,7 @@ statement: |
   separately named leg with its own collapse, not a sub-case.
 status: open
 created: 2026-07-23T18:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T15:57:38Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/two_defect_frontier
@@ -39,9 +39,9 @@ imports at the exact integer predicates 49 q_{j+1} / 16 q_{j+1}
 (the >= 3.474/2.474 margins met with derivation, every constant
 carrying its integer witness); the L587 transplants were weighed and
 not consumed (no inherited audit exposure); the repaired whole
-stands at candidate proof awaiting adversarial audit, tier 0. The
-commissioned audit's refutation of the OLD bridge stands as the
-correction record on the dossier
+stands open on the ledger, a candidate proof awaiting adversarial
+audit. The commissioned audit's refutation of the OLD bridge
+stands as the correction record on the dossier
 (exact witness 40^300 · 2^55 > 3^1041, a 0.003433 deficit; the old
 machine alpha threshold 15 q_{j+1} was additionally unsound,
 log3 15 = 2.46497 < 2.474). Margin note for any audit: the binding
@@ -51,11 +51,12 @@ log3) — not the audited H2a line (0.069); an audit of the margins
 must check (K1). The magnitude-2 single-defect leg is landed at
 every magnitude as
 [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
-(candidate proof awaiting audit, tier-0 inputs only, cycle-vacuous
-above magnitude 1). The recorded reopen condition — "only if the
-audit of L576's dossier refutes a load-bearing leg" — was MET by the
-old dossier's refutation; the superseded poses reopened where the
-repair needed them, and the repair consumed none of them.**
+(open on the ledger: candidate proof awaiting audit, inputs L328 and
+L372 at their ledger standing, cycle-vacuous above magnitude 1). The
+recorded reopen condition — "only if the audit of L576's dossier
+refutes a load-bearing leg" — was MET by the old dossier's
+refutation; the superseded poses reopened where the repair needed
+them, and the repair consumed none of them.**
 
 **The object, exactly.** The area-1 proof kills each defect's reduced
 integer by size or by a single valuation pin. With two distinct unit
@@ -90,14 +91,14 @@ old framing's correction: the balance was never the obstruction at
 the enumerable levels — the choice of normalization was, and the
 search for it is a finite case tree there; whether that case tree
 closes uniformly is exactly the SZ repair. The single-seam component
-is closed whole at every magnitude by
+has a candidate proof whole at every magnitude,
 [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
-(candidate proof awaiting audit, tier-0 inputs only), whose census
-also establishes that every single-seam word above magnitude 1 is
-letter-invalid — the r = 1 ray of the shell is cycle-vacuous above
-the unit case, and the shell's difficulty index is the seam count r
-(r moved seams give exactly r + 1 collapse monomials), not the
-metric area.
+(open on the ledger, awaiting audit; inputs L328 and L372 at their
+ledger standing), whose census also establishes that every
+single-seam word above magnitude 1 is letter-invalid — the r = 1 ray
+of the shell is cycle-vacuous above the unit case, and the shell's
+difficulty index is the seam count r (r moved seams give exactly
+r + 1 collapse monomials), not the metric area.
 
 **The bar (fixed; stated before any attack).** The door
 passes when all four hold mechanically:
@@ -127,7 +128,7 @@ passes when all four hold mechanically:
    EXECUTED: Lemma SZ re-derived at the exact integer predicates
    49 q_{j+1} / 16 q_{j+1}, every constant with its integer witness,
    the whole dossier spliced and its evidence green — candidate
-   proof awaiting adversarial audit, tier 0. The
+   proof awaiting adversarial audit, open on the ledger. The
    [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
    transplant candidates were weighed and not consumed (the repair
    re-derives from L372's own facts; no inherited audit exposure).

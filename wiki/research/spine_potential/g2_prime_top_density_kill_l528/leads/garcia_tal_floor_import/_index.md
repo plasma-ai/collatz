@@ -8,13 +8,14 @@ desc: |
   sealed independent six-rung verification (refutation-failed) and
   the commissioning grading. With L325(e) (tier 1) it empties the
   cofinally-tame side, no L393 clause consumed; through L393(a)
-  (tier-1 fragment warrant, tier-0 row) it yields kill(FD).
+  (tier 0; its card records the (a)+(b) fragment warrant) it yields
+  kill(FD).
 tags: []
 sources: []
 research_state: ready
 review_status: reviewed
 created: 2026-07-30T05:41:20Z
-updated: 2026-10-07T09:45:35Z
+updated: 2026-10-07T15:41:20Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import

@@ -13,7 +13,7 @@ sources: []
 id: L596
 statement: |
   THE COSET-MINIMUM DUALITY LEMMA. THEOREM U at gap 1 reads
-  `m'·2^{d'+1} = 3^d·m + 1` (L379, tier 1); L561(e) (tier 1) reads
+  `m'·2^{d'+1} = 3^d·m + 1` (L379, tier 1); L561(e) (tier 0) reads
   `2^e·M_n(k) = 1 + 3^n·t`. These are the SAME integer identity with slots
   renamed, `(e, n, M, t) ↔ (d'+1, d, m', m)`: the current mantissa is a
   representative of the address `(−, −d)` mod `2^{d'+1}`, and the next
@@ -41,7 +41,7 @@ statement: |
   segment ending at `j = 9`: it is NOT the minimum over `0 ≤ j ≤ 9`,
   where `M_16(6) = 1497515` is smaller).
   WHAT DOES NOT TRANSPORT (the fence): the family crossing is walled by
-  L557(c) (tier 1) — the two-prime coset minimum operates within ONE
+  L557(c) (tier 0) — the two-prime coset minimum operates within ONE
   conductor, never across families; the raw converse dies on disjoint
   quantifier domains; the surviving object ranges over the conductor
   CLASS with three faces never transported across them (`2^K` with
@@ -51,7 +51,7 @@ status: proved
 tier: 0
 depends_on: [L379, L561, L557, L568, L579]
 created: 2026-07-30T02:32:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T15:57:38Z
 ---
 
 # theory/g1_tower/L596_coset_minimum_duality_lemma
@@ -167,15 +167,12 @@ asserted on independent verification, never by the author; the validity
 premises read live (L379 THEOREM U at tier 1 on its own filed record,
 L561(e) and L557(c) author-recorded at tier 0); L568 and L579 are
 terminology/identification-target citations only, not validity premises.
-The statement's glosses "L379, tier 1", "L561(e) (tier 1)" and "L557(c)
-(tier 1)" record the standing those rows held until they were lowered:
-L379 was lowered on 2026-09-17, and L561 and L557 read
-tier 1 through 2026-09-18. L379 has since returned to tier 1 on the record
-filed under its `evidence/verify/refutation_review/`; L561 and
-L557 read tier 0 in the live ledger for want of a retained record of
-their own. Adoption history: adopted onto L428's ladder after a challenge
-pass of record (the identity machine-walked, both exhibits verified,
-two-sign completeness held), same-chain.
+The statement's tier glosses on L379, L561(e) and L557(c) read the live
+ledger; the glosses on L561(e) and L557(c) were brought to tier 0 on
+2026-10-07, after the retained records below examined the statement with
+them at tier 1. Adoption history: adopted onto L428's ladder after a
+challenge pass of record (the identity machine-walked, both exhibits
+verified, two-sign completeness held), same-chain.
 
 ## Roadmap
 

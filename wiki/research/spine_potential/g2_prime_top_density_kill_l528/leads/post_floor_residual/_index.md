@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T11:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T15:41:20Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual
@@ -34,10 +34,8 @@ Alignment/separation only; proves nothing about divergent orbits.
 
 **Lead, tier 0 (author-recorded page).** The equivalence below is
 elementary logic over two rows read live — L683 at tier 0 and L325,
-which reads tier 0 in the live ledger (lowered for want of a retained
-record of its own; as of 2026-09-17 it read tier 1); the statement
-itself is an OPEN obligation, not a result. This page is the DIV-face
-residual of record
+which reads tier 1 in the live ledger; the statement itself is an OPEN
+obligation, not a result. This page is the DIV-face residual of record
 for the map
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|div_face_direct_kill]]
 (entry 4, post-FLOOR reading).
@@ -63,9 +61,8 @@ so it implies PF-H2-minus. (⇒) Conversely
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0, read live) gives
 Div ⟹ (F), and
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-(tier 0 read live; lowered for want of a retained record of its own; as of
-2026-09-17 it read tier 1), whose hypothesis is exactly L683's statement,
-gives Div ⟹ NT; so any counterexample to L528 already satisfies the two
+(tier 1 read live), whose hypothesis is exactly L683's statement, gives
+Div ⟹ NT; so any counterexample to L528 already satisfies the two
 extra conjuncts. The (⇐) direction consumes no row; the (⇒) direction
 rests on L683 and L325(e) at their live tiers.
 
@@ -164,7 +161,7 @@ gives x_{k_1}/x_{k_0} = AP exactly, P ≥ 1). On a divergent orbit
 P ≤ P_∞ < ∞
 ([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] tier 0 through
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](c),
-tier 0 read live), so AT ONE FIXED bounded-depth anchor k_0, with k_1 ranging,
+tier 1 read live), so AT ONE FIXED bounded-depth anchor k_0, with k_1 ranging,
 bounded mantissa ratios against k_0 and the clock agree up to the
 fixed factor 2^{V+1}P_∞: "infinitely many bounded-depth times with
 bounded mantissa ratio against a fixed anchor" and "infinitely many

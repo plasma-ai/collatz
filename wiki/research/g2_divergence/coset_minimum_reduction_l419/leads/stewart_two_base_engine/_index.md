@@ -14,7 +14,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T15:43:31Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine
@@ -80,10 +80,13 @@ an explicit quantified input -- the needed statement lower-bounds
 
 for every J in Omega_k, with a threshold carrying the subgroup
 index, the sign, and the prime-side ledger separately (one joint
-<2,3> minimum is not a substitute -- the pinned shape). By L419's
-EXACTNESS clause a violation at offset t is exactly a long zero-run
-in the digit stream of -b/D_k, so the needed statement and Stewart's
-functional read the same ledgers -- but locally versus globally.
+<2,3> minimum is not a substitute -- the pinned shape). By the
+zero-run dictionary (L568's clause (1), unconditional; the same
+law was L419's EXACTNESS clause, and L419 is refuted as written
+on its bookkeeping predicate, not on this clause) a violation at
+offset t is exactly a long zero-run in the digit stream of
+-b/D_k, so the needed statement and Stewart's functional read the
+same ledgers -- but locally versus globally.
 
 **Implication direction: weaker-but-informative.** Strength delivered
 is doubly-logarithmic in the value scale -- real but far below the

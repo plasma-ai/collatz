@@ -64,7 +64,7 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-07-23T18:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T15:43:31Z
 ---
 
 # theory/g0_cycles/L372_area1_shell
@@ -242,10 +242,10 @@ S-unit family]].
   expanded, a moving quotient as an equality; the exact object is on the
   door and in L576's dossier. The statement's clause (ii) retains the
   historical name; the mathematics it points at is unchanged.
-- [ ] Extend the exclusion to area 2 -- the two-unit-defect component is
-  closed at every convergent level by
-  [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]] (tier 0, candidate
-  proof; independent audit = the door's pass condition), and the
+- [ ] Extend the exclusion to area 2 -- the two-unit-defect component
+  holds a candidate proof at every convergent level,
+  [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]] (open on the
+  ledger; its independent audit = the door's pass condition), and the
   magnitude-2 single-defect component remains the open attack pose:
   [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|two_defect_frontier]].
 - [ ] The subspace-theorem gcd upper bound on

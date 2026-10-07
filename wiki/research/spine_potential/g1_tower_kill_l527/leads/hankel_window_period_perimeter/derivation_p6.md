@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T15:10:00Z
-updated: 2026-07-31T15:19:10Z
+updated: 2026-10-07T15:43:31Z
 ---
 
 # The P6 derivation of the R1 family H1 boundary
@@ -144,8 +144,8 @@ For EVERY positive `(d0, g0, c, h)`:
 
 Hence TIF*_min (`Collatz.L601.TIFStarMinimal`), restricted to the R1
 two-parameter-block family, holds — the family contains NO counterexample
-candidate to L527 (through the kernel-backed `l527_iff_tifStarMinimal`,
-tier 0 row L687).
+candidate to L527 (which stays open on the ledger; the bridge is the
+kernel-backed `l527_iff_tifStarMinimal` of row L687, tier 0).
 
 *Proof.* If `3c ≤ 2h`: WordH1 fails (Theorem 4) and the implication is
 vacuous. If `3c > 2h`: by the whole-quadrant closure (the route's

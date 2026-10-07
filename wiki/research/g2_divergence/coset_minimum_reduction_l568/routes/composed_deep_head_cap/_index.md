@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T21:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T15:41:20Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/composed_deep_head_cap
@@ -171,7 +171,7 @@ consumer, never by any all-coset count of this family.
 **The map -- where this sits on an end-to-end path.**
 
 1. [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]]
-   (tier 0 at its ledger row): Collatz iff G0, G1, G2'; the face at
+   (tier 2 at its ledger row): Collatz iff G0, G1, G2'; the face at
    stake is L528.
 2. [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
    (tier 0 at its ledger row): the unconditional dictionary; IF an
