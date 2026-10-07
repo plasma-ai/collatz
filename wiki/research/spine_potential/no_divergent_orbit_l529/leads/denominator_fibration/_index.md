@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_divergent_orbit_l529/leads/denominator_fibration
 desc: |
-  Reformulation lead (equivalent-and-wider target): T on Z_2 ∩ Q
+  Reformulation lead (stronger, wider target): T on Z_2 ∩ Q
   preserves denominators, and the denominator-q fiber is exactly the
   3n+q family — the covariance family is one map's fibration. L529-Q
   (no rational divergence) is the covariance-saturated target; the
@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T20:16:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:16Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/denominator_fibration

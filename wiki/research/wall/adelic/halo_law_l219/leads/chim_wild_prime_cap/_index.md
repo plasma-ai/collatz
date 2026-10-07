@@ -15,7 +15,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:43Z
 ---
 
 # research/wall/adelic/halo_law_l219/leads/chim_wild_prime_cap
@@ -85,9 +85,9 @@ the publisher's open-access PDF, claims checked for Theorem 2.1, pages
 298–299]]; its
 abstract (page 295) and introduction (page 297) state the log B
 dependence in place of the (log B)^2 of Bugeaud-Laurent, and its main
-statement is Theorem 2.1 (page 298), located there and not read for
-this lead, so the cap shape above stays this lead's reading of the
-abstract. Tier-0 context: a published cap calibrates and prices these
+statement is Theorem 2.1 (pages 298-299), whose check on the card
+supports the one-logarithm shape above; the (2, 3)-specialized
+constants C(p) remain unextracted. Tier-0 context: a published cap calibrates and prices these
 windows, it verifies nothing.
 
 **What a cap is not.** The O2 door's refutations are untouched by

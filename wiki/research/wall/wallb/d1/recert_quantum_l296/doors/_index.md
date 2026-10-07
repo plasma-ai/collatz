@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:39Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/wall/wallb/d1/recert_quantum_l296/doors
@@ -20,7 +20,8 @@ claim's exact arithmetic — 124^17 >= 41^17 2^27 with the ramp
 tight at 51 = 51 — and the survivor ladder above it is sparse.
 Whether a funded integral realizer inhabits the floor is not
 settled by the pair (funded form, ramp); the kill needs more
-than this claim's two constraints.
+than this claim's two constraints; L307's integrality pinch
+kills the cell.
 
 [[research/wall/wallb/d1/recert_quantum_l296/doors/m3_ramps/_index|m3_ramps/]]: Open door: the re-certification ramps at M >= 3. The cone gives
 the first depth-M entry 3M <= 2k generally, but the exact

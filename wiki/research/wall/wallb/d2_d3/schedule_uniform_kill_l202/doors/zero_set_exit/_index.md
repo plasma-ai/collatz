@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T03:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:08:03Z
 ---
 
 # research/wall/wallb/d2_d3/schedule_uniform_kill_l202/doors/zero_set_exit
@@ -28,8 +28,8 @@ Z above n0 (in the registered variants, at or below a potential
 level), demanding strict decrease only off Z. The requirement is
 then OFF on part of the range — region-restricted validity, the
 region door's object by definition (its rows are cited bare:
-L204, L205, L249, L302, L303, with the refuted rows' successors
-L571/L572).
+L204, L205, L249, L302 and L303 (both stale), with the refuted rows'
+successors L571/L572).
 
 **The state of the exit.** D3-UK's four steps each consume a strict
 inequality at specific family members; a zero of delta at the wrong

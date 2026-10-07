@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T01:52:47Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:59:19Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/near_critical_read_supply
@@ -224,7 +224,7 @@ coprime near-critical cells; near-criticality persists under
 deviations; the enumeration is the exact record).
 
 **5. The L582 boundary and the surviving statement shape.**  L582
-(`proved | 2`) realizes every finite nonzero parity word by a positive
+(`proved | 0`) realizes every finite nonzero parity word by a positive
 integer orbit that reaches `1`, so no fixed finite parity/residue proxy can
 imply divergent residual membership.  The class theorem evades L582's
 finite-word scope — near-criticality is a property of the external rung
@@ -309,7 +309,7 @@ shortcut orbits, with `F` = convergence of the full actual-orbit reciprocal sum,
 `U_inf` = cofinal existence of upcrosses, `P_inf` = cofinal last-exit upcrosses:
 
 ```
-    F(n)      <=>  x_t -> infinity        (<= is L683, proved | 2; => elementary)
+    F(n)      <=>  x_t -> infinity        (<= is L683, proved | 0; => elementary)
     U_inf(n)  <=>  sup_t x_t = infinity   (elementary)
     P_inf(n)  <=>  x_t -> infinity        (elementary)
 ```

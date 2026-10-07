@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:04:21Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/doors/seam_gap
@@ -34,5 +34,7 @@ four gaps -- the first substantive move is to give G2/SEAM an
 owner statement (what exactly is asserted, on which orbit class,
 in which gauge), which is judgment work on the source chain's
 recorded material, not new mathematics. Only after that statement
-exists can routes toward it be assessed; the SAT design law (consume the
-v_2(x+1) toll distributionally) applies to any eventual kill.
+exists can routes toward it be assessed. L566 as re-scoped keeps
+(SAT-G2/SEAM) only as a named hypothesis of its conditional template
+and asserts no design law; consuming the v_2(x+1) toll distributionally
+is a heuristic, not a requirement.

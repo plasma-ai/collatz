@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/doors
@@ -17,13 +17,13 @@ updated: 2026-09-07T06:00:46Z
 
 [[research/g2_divergence/carry_four_gap_reduction_l566/doors/cesaro_positive_density/_index|cesaro_positive_density/]]: Open door (gap G1): the SAT branch's saturation is
 Kummer-gauge Cesaro only -- upgrading Cesaro saturation to
-positive density is the branch's first named gap, and the
-design law binds any route: it must consume the v_2(x+1) toll
-distributionally.
+positive density is a named obligation inside L566's SAT
+hypothesis; reading the v_2(x+1) toll distributionally is a
+heuristic filter, not a proved design law.
 
 [[research/g2_divergence/carry_four_gap_reduction_l566/doors/coset_coherence_inequality/_index|coset_coherence_inequality/]]: Open door (the DEEP residual): one coset-coherence inequality
--- the same object as the windowed coset-minimum bound, the
-center gate of the funnel programs. Work belongs on L568's door;
+-- tied to the windowed coset-minimum bound only through L567's
+conditional transfer, not by a one-object identity. Work belongs on L568's door;
 this door records what a DEEP-side kill must additionally read
 (the x2-x3 coset datum).
 

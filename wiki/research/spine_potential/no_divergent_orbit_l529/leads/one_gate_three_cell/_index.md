@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T18:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:04:52Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/one_gate_three_cell
@@ -36,8 +36,8 @@ arithmetic of the tower demand and the deep-cell gate) with the
 [[research/spine_potential/no_divergent_orbit_l529/routes/three_cell_partition/_index|three-cell partition]]'s
 coordinates: ONE object — a divergence-conditioned certified
 windowed coset floor at power-of-three conductors, built from
-[[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] (t1),
-[[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561]](e) (t1), and L564's
+[[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] (t0),
+[[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561]](e) (t0), and L564's
 certified census (t0), posed under the walled forced-window route's design
 rule (orbit residue strictly interior; word-condition cut; never S-unit
 conductors, per L557(c)) — would pay the tower cell through the financing

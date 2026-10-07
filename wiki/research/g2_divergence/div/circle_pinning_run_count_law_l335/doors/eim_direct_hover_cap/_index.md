@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T00:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:14Z
 ---
 
 # research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/eim_direct_hover_cap
@@ -24,8 +24,9 @@ updated: 2026-09-05T00:54:50Z
 a coupling instrument appears).
 
 **The idea.** An effective irrationality measure (EIM) for log2 3
-is available as a proved instrument (source-registry row L328,
-plain text -- not filed in this corpus' g2 area). The circle lemma
+is available as a proved instrument
+([[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], proved,
+tier 1, filed in the g1_tower area). The circle lemma
 makes the in-block letter sequence the coding of a rotation-like
 map whose cut structure is governed by log2 3, so arc lengths at
 level m obey three-distance-type control at EIM strength. The hope:

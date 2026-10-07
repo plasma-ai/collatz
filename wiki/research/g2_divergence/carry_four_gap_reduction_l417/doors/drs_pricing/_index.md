@@ -4,13 +4,13 @@ desc: |
   Open door (price(DRS)): the deep-run spray stratum is the
   occupancy split's unreached case -- the one unconditional
   CARRY-side rate input still unpriced. The named pincer prices
-  DRS against the deep-horn ledgers; if it lands, the reduction
-  is three-gap.
+  DRS against the deep-horn ledgers; L417's four-gap reduction
+  is refuted, so a landing closes one hypothesis, not a gap count.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:09Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l417/doors/drs_pricing
@@ -20,6 +20,14 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open.**
+
+**Standing.** The reduction this door serves,
+[[theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417]], is refuted
+as written; its successor
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] had its
+four-gap exhaustiveness refuted in verification and is re-scoped to a
+conditional branch template (tier 0). The gap below is that template's
+(SAT-DRS) hypothesis, not one gap of a proved four-gap reduction.
 
 **The gap.** The SAT branch's occupancy theorem (filed as
 [[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]] at
@@ -37,6 +45,6 @@ from above -- the deep side's expulsion and canonicalization
 structure (quoted in
 [[theory/g2_divergence/L418_deep_funnel_identification/_index|L418]])
 constrains how often deep runs can recur at scale, which is
-exactly the supply DRS spends. If the pincer lands, the
-reduction is three-gap. Cheap and unowned in the earlier record;
+exactly the supply DRS spends. If the pincer lands, it
+discharges the template's (SAT-DRS) hypothesis. Cheap and unowned in the earlier record;
 still unowned here.

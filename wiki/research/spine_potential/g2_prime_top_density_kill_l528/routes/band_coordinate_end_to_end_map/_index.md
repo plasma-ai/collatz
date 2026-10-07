@@ -2,7 +2,7 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/band_coordinate_end_to_end_map
 desc: |
   Open end-to-end map: L528 in the band coordinate. Held prefix at
-  tier 1; the anchor-height dictionary partitions residual orbits
+  tier 0; the anchor-height dictionary partitions residual orbits
   into five cells of anchor words. Cell A dies on FLOOR; cell B on
   the entropy pinch (one audit gap), the (1, 139/138) census slice
   closed on B and band-locked D; C sits behind the
@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T19:29:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:43:26Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/band_coordinate_end_to_end_map
@@ -55,8 +55,7 @@ residual there and this map's gap g2 is one instrument menu for it.
 2. **HELD —
    [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0) +
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-   (tier 1 in the live ledger; it read tier 1 until 2026-09-18T00:26:09Z, when
-   it was lowered, and tier 0 as of 2026-09-18T09:03:29Z), normalized as
+   (tier 1), normalized as
    PF-H2-minus on
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]].**
    L528 is equivalent to: no `n ≥ 1`, `V ≥ 0` with `Div(n)`, `H2_V(n)`,
@@ -64,7 +63,8 @@ residual there and this map's gap g2 is one instrument menu for it.
    carrying NT and (F) as free ammunition. Scope carried: the (PACKAGE)
    filing rule on that page — the forced package stays OUT of the residual's
    statement; a link consuming it yields L528 modulo tier-0 composition and
-   says so. The composed warrant of the held prefix ends here at tier 1.
+   says so. The composed warrant of the held prefix ends here at tier 0
+   (L683's tier).
 
 3. **HELD at card-recorded state — the anchor chart and the post-FLOOR
    height dictionary (tier-0 compositions; carriers:
@@ -444,9 +444,7 @@ residual there and this map's gap g2 is one instrument menu for it.
     cell E must say which side of that face they address.
 
 **Composed warrant.** Held prefix: links 1–2, tier 0 (minimum over L315
-tier 2, L683 tier 0, and L325(e) tier 1 in the live ledger; the prefix read
-tier 1 until 2026-09-18T00:26:09Z, when L325 was lowered, and tier 0 as of
-2026-09-18T09:03:29Z). Links 3–6 are tier-0 compositions at their
+tier 2, L683 tier 0, and L325(e) tier 1). Links 3–6 are tier-0 compositions at their
 card-recorded states; link 6 additionally conditional on gap g1. The
 ordered gap list g1 < g2 < g3 < g4 is the posed sub-problem set; g1 is
 the posed sub-problem of record — the cheapest link to move, gating two

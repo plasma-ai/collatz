@@ -11,7 +11,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:12Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/modulus_averaged_repulsion
@@ -26,10 +26,10 @@ crude version:
 
 - **Linnik dispersion / large sieve / Bombieri-Vinogradov analogs**
   average over MANY moduli; the family has one conductor per rung, so
-  the average at best re-derives the pooled/deduped null -- which the
-  claim's SHAPE UNIQUENESS clause already records as the only
-  surviving statistical form. Nothing pointwise survives the
-  averaging.
+  the average at best re-derives the pooled/deduped null -- the
+  statistical form the superseded statement's SHAPE UNIQUENESS clause
+  named as the only survivor (a clause L568's defect record does not
+  warrant). Nothing pointwise survives the averaging.
 - **Graham-Ringrose-type Omega-constructions** produce cosets with
   large least elements by CHOOSING the modulus; the conductors here
   are fixed by the ladder. The residual value is the obstruction

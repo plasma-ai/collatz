@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:05:59Z
 ---
 
 # research/g2_divergence/deep_funnel_identification_l418/doors/identity_weld
@@ -35,7 +35,11 @@ for \(k_1\ge1\), \(3^{2k_1}\) is never of the form
 \(|2^A-3^K|\), and that \(\langle8\rangle\) has index 3 in
 \(\langle2\rangle\). Thus a transport-free inference from F1 to L419's
 S-unit-conductor family is unavailable: the funnel weld remains citable only
-as residual NAMING. This theorem obstructs the direct route, not every bridge,
+as residual NAMING. (L419 is refuted as written, on its blanket
+no-card predicate; its family of \(\langle2\rangle\)-cosets at S-unit
+conductors is named here as an object, not spent as a warrant; the qualified
+successor is
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]].) This theorem obstructs the direct route, not every bridge,
 so the door remains open.
 
 **Ways in.** A discharge requires a conductor-transport step from

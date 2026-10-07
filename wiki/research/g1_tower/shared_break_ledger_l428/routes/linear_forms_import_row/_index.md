@@ -1,17 +1,17 @@
 ---
 name: research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row
 desc: |
-  Card-ready, id-free draft of the explicit archimedean and 2-adic
+  Route page behind L591, the explicit archimedean and 2-adic
   linear-forms import shared by the consecutive-pd exclusion, the
   demanded-valuation route, and the bounded-type hop ceiling.  The
   source statements, constants, degeneracies, and three consumption
-  interfaces are pinned; the row awaits a coordinated claim id
-  and independent source-fidelity audit.
+  interfaces are pinned; the row is minted as L591 (tier 0) and
+  awaits an independent source-fidelity audit.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T19:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:58:37Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row
@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 Minted as L591 — see wiki/theory/g1_tower/L591_linear_forms_import_row/.
 
-**Standing: card-ready tier-0 draft; no claim id has been minted.**  The
+**Standing: minted as L591, proved at tier 0.**  The
 three imported theorems below are consumed as published.  The
 specializations and consumer interfaces are candidate derivations awaiting
 an independent source-fidelity audit.  No novelty assertion is made.
@@ -369,11 +369,10 @@ and (C.1) are not “verified” by the finite evidence: they are consumed
 as published.  The evidence checks transcription pins, specialization
 algebra, exact finite witnesses, and negative controls only.
 
-## What remains before mint
+## What remains before review
 
 An independent reviewer must compare every quantifier and displayed factor
 against the three frozen PDFs, in particular the carrier's
 “positive integers” seam, de Weger's Kummer-degree condition, and the
-squared-log dependence in Bugeaud–Laurent.  The parent must allocate
-the immutable claim id.  Until both happen, this page remains an
-id-free tier-0 draft.
+squared-log dependence in Bugeaud–Laurent.  Until that audit is filed,
+L591 stays at tier 0.

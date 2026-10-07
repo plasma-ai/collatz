@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:02Z
 ---
 
 # research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement
@@ -139,7 +139,8 @@ the object-by-object consumption map of the almost-all-orbits paper's
 almost-bounded-values mechanism against L433's axioms]] (with L433's axioms
 and the L435/L437 grade rows), plus
 [[theory/wall/wallb/d4_d5/L302_tao_mechanism/_index|L302, which reconstructs the
-same paper's decrease as the M1-M5 mechanism and classifies it]] — all a
+same paper's decrease as the M1-M5 mechanism and classifies it]] (its row is
+marked stale) — all a
 different paper and a different mechanism (Fourier-analytic transport of
 Syracuse phase laws, not an entropy ledger), and none of it cites the
 decrement. On the shelves, [[../library/tao_2019_almost_all_orbits/_index|the collatz

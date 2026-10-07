@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:52Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/burned_seed_word_oracle
@@ -31,7 +31,7 @@ map of record]].**
 Setting: consecutive-anchor hops of a positive shortcut-T orbit, THEOREM U
 per hop ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1;
 coordinates per [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]],
-tier 0 read live). Write `D_N = Σ_{k<N} d_k`,
+tier 1). Write `D_N = Σ_{k<N} d_k`,
 `A_N = Σ_{k<N}(d_{k+1} + g_k)`, and the carry sum
 `C_{N+1} = 3^{d_N}·C_N + 2^{A_N}·(2^{g_N} − 1)`, `C_0 = 0`. Four legs:
 

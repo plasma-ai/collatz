@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:05:09Z
 ---
 
 # research/g0_cycles/conditional_cycle_length_floor_l4/doors/next_m_increment
@@ -20,7 +20,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: walled** (by a theorem-grade computation:
+**Status: walled** (by a proved computation, tier 0:
 [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119, the Hercher ladder
 stall]] — a certified exact-arithmetic re-run).
 
@@ -40,9 +40,9 @@ frontier m ≤ 91 is the mechanism's exact stall boundary, one
 continued-fraction cell of log_2 3 short at m = 92.
 
 **What reopening requires.** The stall analysis quantifies the rescue: the
-floor must grow at verification-record scale (the required X_0 for
-m = 93 by this mechanism is on the order of 2^75, i.e. a verification
-sweep of record-setting scale), or the m-exclusion must come from an
+floor must grow at verification-record scale (the ladder clears m = 92,
+giving m >= 93, only at a floor X_0 in (2^73 - 1, 2^74 - 1], i.e. a
+verification sweep of record-setting scale), or the m-exclusion must come from an
 input the per-m family does not contain — the same missing
 inequality named by the uniform-in-m analyses. Within the published
 mechanism at current floors, this door cannot work.

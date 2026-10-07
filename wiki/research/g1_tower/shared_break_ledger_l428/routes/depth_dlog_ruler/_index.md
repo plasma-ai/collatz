@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:52Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/depth_dlog_ruler
@@ -33,7 +33,7 @@ not the mantissa by the depths.**
 At a THEOREM U hop `(d, m) → (g, d', m')`
 ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1;
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] coordinates, tier
-0 read live), put `K = d' + g`. For `K >= 3`:
+1), put `K = d' + g`. For `K >= 3`:
 
 - **(R1, gate)** `u := (1 − 2^g)·m^{−1} mod 2^K` lies in the cyclic
   subgroup `<3> <= (Z/2^K)^×` — equivalently `u ≡ 1, 3 (mod 8)`, an

@@ -6,13 +6,13 @@ desc: |
   INTO-u spines B_u(r) over the beater anchor sets, both signs.
   The executed increments wobble irregularly (c = -1: 3,2,2,2,2,1;
   c = +1: 4,1,1,2,3,2, no period visible), a constructive floor
-  B_u(r+1) >= B_u(r) + 1 holds, and widening-vs-collapse is the
-  sign of (spine growth - s). No growth law, no mechanism.
+  B_u(r+1) >= B_u(r) + 1 holds on doubly-defined cells, and
+  widening-vs-collapse is the sign of (spine growth - s). No growth law, no mechanism.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T23:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:08:01Z
 ---
 
 # research/wall/wallk/slack_frontier_law_l262/doors/spine_growth_residual
@@ -42,9 +42,9 @@ at c = -1 (over values 7, 10, 12, 14, 16, 18, 19) and
 constant rate, no visible period through r = 7, and per-anchor
 increments dB_u(r) wobble through {1, 2, 3, 4}. Two structural
 facts constrain the answer: the constructive monotone floor
-B_u(r + 1) >= B_u(r) + 1 (each deeper cheapest chain extends a
-depth-r chain by at least one letter), so each sign's spine minimum
-grows at least one per rung; and the achiever sets stabilize
+B_u(r + 1) >= B_u(r) + 1 on doubly-defined cells (each deeper
+cheapest chain extends a depth-r chain by at least one letter), so
+each sign's spine minimum grows at least one per rung; and the achiever sets stabilize
 in-window (u = 11 dominant late at c = -1, u = 5 from r = 2 at
 c = +1) while remaining non-unique in general -- the r = 4, c = -1
 frontier is an exact entry tie, so any growth law must be stated on

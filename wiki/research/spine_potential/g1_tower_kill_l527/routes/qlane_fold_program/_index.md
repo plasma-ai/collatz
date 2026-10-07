@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T06:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/qlane_fold_program
@@ -57,7 +57,7 @@ the golden-window multiplier caps the printed lane at `φ/L3 = 1.0209`
 only because `L3 < φ`, and its whole clause-(ii) budget is 2.09% of
 quality.
 
-## The two increments
+## The increments
 
 - **The Amou–Katsurada retrieval (answered).** The printed literature
   on Mahler's method for generalized Tschakaloff series under

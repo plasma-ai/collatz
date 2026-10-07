@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-10-02T19:31:11Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes
@@ -28,7 +28,7 @@ the envelope, so the route stands or falls on the clock-coupling/
 summability residual alone.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_coordinate_end_to_end_map/_index|band_coordinate_end_to_end_map/]]: Open end-to-end map: L528 in the band coordinate. Held prefix at
-tier 1; the anchor-height dictionary partitions residual orbits
+tier 0; the anchor-height dictionary partitions residual orbits
 into five cells of anchor words. Cell A dies on FLOOR; cell B on
 the entropy pinch (one audit gap), the (1, 139/138) census slice
 closed on B and band-locked D; C sits behind the

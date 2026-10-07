@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T21:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:04:01Z
 ---
 
 # research/g2_divergence/bx/wsat_engine_witness_l156/doors/unfenced_form
@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 **The idea.** State the witness with no restriction on the root:
 W-SAT(eps; C1, S0) at EVERY even genuine root u0 with 3 not dividing
 u0 -- periodic roots included -- satisfies the engine hypothesis
-set. This was how part (i) was originally pinned.
+set.
 
 **Why it cannot work.** Properness and label injectivity both fail
 at periodic roots, and the failure is machine-witnessed, not
@@ -49,6 +49,5 @@ per-edge); only the injectivity/finiteness reading needs the root
 non-periodic. Fencing the root repairs everything: under
 non-periodicity a repeated label forces the root periodic (two
 distinct return times compose to a period), a contradiction. The
-fenced form -- the claim of the parent page -- was minted directly
-at the corrected scope; the unfenced form never entered the record
-of proved claims.
+fenced form is the claim of the parent page; the unfenced form is
+not a proved claim.

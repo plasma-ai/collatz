@@ -4,7 +4,7 @@ desc: |-
   Open lead: three links give the chapter's floor raise to 2^74 - 1
   hardened provenance and consequences on two sides. Link 1: the
   refereed Barina 2025 print of the 2^71 floor closes the provenance
-  gap on L235, the W92 C2 pins, clause (C1), and the shelf card.
+  gap on L235, clause (C1), and the 2021-only Barina card.
   Link 2: the floor raise serves two areas -- G0's kills and L271's
   V-parametric rows -- recorded on doors, not on the claim cards.
   Link 3: L4's kernel-decide ladder hardens the warrant root at
@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:05:43Z
 ---
 
 # research/g0_cycles/rc0_statement_l367/leads/double_billed_purchase
@@ -48,28 +48,30 @@ composition, never a duplicate.
   account of the 2^71 verification exists: David Barina,
   J. Supercomput. 81:810 (2025), DOI
   10.1007/s11227-025-07337-0, open access (tier-0 context, cited as
-  literature; no shelf copy under the library) puts the 2^71 limit in
+  literature, held as
+  [[../library/barina_2025_improved_verification_limit/_index|the Barina
+  2025 card]]) puts the 2^71 limit in
   print, where the held 2021 paper (J. Supercomput. 77 (2021) 2681-2688)
-  proves only 2^68. Three carriers of the premise already cite the print:
+  proves only 2^68. Five carriers of the premise already cite the print:
   [[theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4 pins the 2025
   DOI in its sources and states the printed account in prose]],
   [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119 consumes the floor at
   X_0 = 2^71 - 1 with the 2025 print and its section pin named]], and
   [[theory/g0_cycles/L46_records_are_rungs/_index|L46 names Barina 2025 on the
-  H(V) floor its T7 consumes]]. The remaining consumers of the same
+  H(V) floor its T7 consumes]], and
+  [[theory/g0_cycles/L229_w92_window/_index|L229's corner-window chain]] and
+  [[theory/g0_cycles/L230_w92_closing_price/_index|L230, whose closing price
+  X* = 2^73.8676 = 7.30x the floor]] both ground their C2 floor provenance
+  on the Barina 2025 card. The remaining consumers of the same
   verified-floor premise still carry the 2021-print-plus-project-record
   lineage:
   [[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_index|L235, whose
   headline kill fires at (92, 2^71 - 1) on a C2-floor pin citing the
-  Barina lineage through the 2021 print]];
-  [[theory/g0_cycles/L229_w92_window/_index|L229's corner-window chain]] and
-  [[theory/g0_cycles/L230_w92_closing_price/_index|L230, whose closing price
-  X* = 2^73.8676 = 7.30x the floor grounds its C2 provenance on the shelf
-  card]]; this claim's own clause (C1)
+  Barina lineage through the 2021 print]]; this claim's own clause (C1)
   ([_proof.md](../../../../../theory/g0_cycles/L367_rc0_statement/_proof.md), group C: "Barina-class computation", no
   print pin); and
-  [[../library/barina_2020_convergence_verification/_index|the cycles shelf's Barina card, which
-  holds only the 2021 paper]].
+  [[../library/barina_2020_convergence_verification/_index|the cycles shelf's
+  2020 Barina card, which holds only the 2021 paper]].
   ([[theory/g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239 carries
   the same 2021-only citation, scope-qualified: its floor appears only in
   an optional remark, deliberately not consumed]].) A cost rider: the
@@ -139,9 +141,8 @@ recorded links compose, never standing -- each endpoint's standing lives
 on its own page.
 
 **What would upgrade it.** In order. (i) Statement work: re-point
-the open provenance lines -- L235's C2-floor pin, the W92 chain's C2 pin
-on L229/L230, this claim's clause (C1) rider, and the shelf's Barina
-card -- to the printed 2025 source, carrying the map-semantics pin
+the open provenance lines -- L235's C2-floor pin and this claim's
+clause (C1) rider -- to the printed 2025 source, carrying the map-semantics pin
 (falls-below-start composing to converges-to-1 below the floor) each
 consumer already states. (ii) Lift the door's rider paragraph to the
 claim card: add L271's V-parametric rows and L374's spine duty to this

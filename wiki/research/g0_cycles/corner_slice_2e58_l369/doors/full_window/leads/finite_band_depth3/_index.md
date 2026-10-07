@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-09-13T04:20:00Z
-updated: 2026-09-13T04:24:28Z
+updated: 2026-10-07T19:59:15Z
 ---
 
 # research/g0_cycles/corner_slice_2e58_l369/doors/full_window/leads/finite_band_depth3
@@ -283,7 +283,7 @@ the residual.
 
 ## Held links, provisional premises and remaining scope
 
-- **Held (tier 0).** L2 supplies the necessary cycle equation for the actual
+- **Held (tier 1).** L2 supplies the necessary cycle equation for the actual
   forced word, used in the contradiction.
 - **Held (tier 0).** L369 supplies the fixed cell, tie-audited band edges,
   first-order class and nonnegative crossing expansion. Its larger-slice

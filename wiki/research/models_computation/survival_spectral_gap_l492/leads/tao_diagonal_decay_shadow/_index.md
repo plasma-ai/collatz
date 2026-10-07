@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:52Z
 ---
 
 # research/models_computation/survival_spectral_gap_l492/leads/tao_diagonal_decay_shadow
@@ -67,8 +67,8 @@ criterion: the citable artifact it names -- a certified counting
 exponent beyond the literature record -- is measured against the
 x^0.84 density lower bound of Krasikov-Lagarias
 ([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
-held source, whose shelf card records it as the strongest
-unconditional bound of its kind]]), the record
+held source, whose shelf card records the x^0.84 predecessor bound as
+its Theorem 6.1]]), the literature exponent
 [[theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83 imports
 statement-grade as the divergence-side size floor]]. That is the
 G2' chain: the door's value channel, capped by its own riders at a

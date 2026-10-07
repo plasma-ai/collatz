@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:06:41Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/wall/wallb/d1/floor_word_l298/doors
@@ -20,11 +20,10 @@ structure of the non-tight words the census counts but does
 not characterize (slack-1 counts 12/13/14/15 arithmetic in O;
 the first slack-2 cell jumps to 117).
 
-[[research/wall/wallb/d1/floor_word_l298/doors/floor_realization/_index|floor_realization/]]: Open door: does any integral orbit realize a funded floor
-segment? Everything in L298 is certificate-level word/profile
-arithmetic; no examined orbit battery contains a funded
-M_seg <= 2 segment, and the fence datum is not a
-non-existence datum.
+[[research/wall/wallb/d1/floor_word_l298/doors/floor_realization/_index|floor_realization/]]: Open door: can a divergent tail walk funded floor segments? L298
+is certificate-level word/profile arithmetic; five engineered
+integers (L295's addendum) realize a funded floor segment at the
+tight cell (19, 30), while natural batteries contain none.
 
 ***
 

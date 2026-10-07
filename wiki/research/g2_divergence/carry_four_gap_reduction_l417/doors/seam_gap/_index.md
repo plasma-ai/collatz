@@ -4,12 +4,12 @@ desc: |
   Open door (gap G2/SEAM): the saturation chain's second stated
   gap plus the seam bookkeeping between its two gauges -- carried
   exactly as the source chain states them, with no owner row even
-  in the source registry. The least-structured of the four gaps.
+  in the source registry. The least-structured of the four named gaps.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:09Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l417/doors/seam_gap
@@ -19,6 +19,14 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open.**
+
+**Standing.** The reduction this door serves,
+[[theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417]], is refuted
+as written; its successor
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] had its
+four-gap exhaustiveness refuted in verification and is re-scoped to a
+conditional branch template (tier 0). The gap below is that template's
+(SAT-G2/SEAM) hypothesis, not one gap of a proved four-gap reduction.
 
 **The gap.** The earlier record's saturation chain states two
 gaps with exact quantifiers; G1 (the Cesaro upgrade) has its own

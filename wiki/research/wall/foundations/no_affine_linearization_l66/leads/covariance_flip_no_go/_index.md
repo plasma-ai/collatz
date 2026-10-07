@@ -14,7 +14,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:42:52Z
 ---
 
 # research/wall/foundations/no_affine_linearization_l66/leads/covariance_flip_no_go
@@ -71,9 +71,10 @@ W: delta_n -> delta_{-n} normalizes the algebra and carries V_+ to
 V_-, but P_+ (the indicator of Z_{>0}) lies in the l^infinity diagonal
 and NOT in the C*-diagonal -- it is not continuous on the profinite
 completion. So the sign first exists in the reducing-subspace lattice
-of the concrete representation, which by Mori's Lemma 4.2.2 IS the
-orbit partition: for 3n - 1 that lattice provably contains at least
-three orthogonal reducing subspaces (the cycle classes of 1; 5, 7, 10;
+of the concrete representation, whose orbit-class spans are reducing
+subspaces by Mori's Lemma 4.2.2 (that the lattice is exactly the orbit
+partition is the corpus's reading, not printed): for 3n - 1 that lattice
+contains at least three orthogonal reducing subspaces (the cycle classes of 1; 5, 7, 10;
 17, 25, ...); for 3n + 1, deciding it is the conjecture. Lemma 4.2.2 is
 transcribed at
 [[../library/mori_2025_collatz_operators/lemma_4_2_2|the card's Lemma 4.2.2 page]]:

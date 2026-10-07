@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T12:56:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:04:42Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/anchor_chain_drop_forcing
@@ -128,7 +128,7 @@ form, the FLOOR bridge as a strict rational inequality, and §1's
 non-dropping step law were each verified to hold.
 
 Residual quantitative shape (computational evidence only): non-dropping
-steps are rare, 162 of 30,638 ≈ 0.5...%. No density bound is proved.
+steps are rare, 162 of 30,638 ≈ 0.53%. No density bound is proved.
 
 ## 2b. The globally additive depth-drop demand (N5)
 

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T17:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:59:15Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/selection_independent_floors
@@ -66,7 +66,7 @@ length `W` in `Z/P`, then it contains at least `P/W` anchors; if
 moreover the licensed exponents satisfy `t <= T`, then
 `(T+1)|Lambda| >= P/W`, i.e. `T >= P/(W|Lambda|) - 1`, so the family
 contains anchor integers of height `>= 2^{P/(W|Lambda|)-1}`.  No lift,
-budget, or height is read in the hypothesis.  Exact ceilings at the
+budget, or height is read in the hypothesis.  Exact floors at the
 recorded rungs (`W = rho_k`, all-coset label counts -- an over-count,
 hence a weaker, still valid floor): `T >= 3,303,690` bits at `(46,29)`
 and `T >= 20,173,760,239,158,637` bits at `(84,53)`.  For a

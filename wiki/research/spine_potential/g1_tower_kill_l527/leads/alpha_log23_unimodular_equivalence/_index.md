@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-08-05T22:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:47Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/alpha_log23_unimodular_equivalence
@@ -198,11 +198,11 @@ evidence leg reproduces exactly those ten by the same comparison kind.
 ## Rungs consumed (tier honesty)
 
 Every object composed here but L328 (tier 1, read live) is tier 0,
-L261 included (as of 2026-09-17 it read tier 2; background cross-check
-only): N20/N20.1/N20.2/N20.3 are candidate proofs on the derivation
-page (conditional where labeled); L608 is tier 0 with its tier-1 gate
-open; the reuse law is a tier-0 lemma proved in place on the
-resonance-runs lead; the keyhole (S) note and the digit-factory row are
+L261 included (background cross-check only): N20/N20.1/N20.2/N20.3
+are candidate proofs on the derivation page (conditional where
+labeled); L608 is tier 0 with its tier-1 gate open; the reuse law is
+a tier-0 lemma proved in place on the resonance-runs lead; the
+keyhole (S) note and the digit-factory row are
 tier-0 lead and door prose (the latter an unprobed pose); `p*` is
 tier 0 as recorded above. The identity, splice, ladder, and continuant
 checks on this page are machine-verified exact arithmetic (`evidence/`,

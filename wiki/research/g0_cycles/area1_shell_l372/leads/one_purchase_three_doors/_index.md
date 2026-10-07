@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:05:09Z
 ---
 
 # research/g0_cycles/area1_shell_l372/leads/one_purchase_three_doors
@@ -89,7 +89,7 @@ the shortcut map has (K, K+L) = (q', p') and x_min in one
 certified window (proved, tier 0)]], reduced by
 [[theory/g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239's
 corner reduction theorem to a finite word-realization statement at
-the corner cell, 6.52 bits of slack (proved, tier 1)]] -- is a
+the corner cell, 6.52 bits of slack (proved, tier 0)]] -- is a
 windowed small-representative avoidance event at the rung-43
 conductor Delta = 2^{p'} - 3^{q'}: (q', p') = (q_43, p_43) is a
 convergent pair of the very conductor family D_j = 2^{p_j} -

@@ -3,8 +3,8 @@ name: research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_
 desc: |
   Open end-to-end map: the S-unit ascent to the G0 kill -- from the
   exact cycle equation through the Christoffel kernel and the
-  closed defect shells (area 1 held; area 2 landed at tier 0
-  pending audit) to a global moving-target gcd upper bound
+  closed defect shells (area 1 held; area 2 candidate, rows
+  open with no tier) to a global moving-target gcd upper bound
   composed with a certified finite remainder. Genuinely distinct
   from corner_integrality_path: no m = 92 pinning, no corner
   window, no per-m ladder. Lead language throughout.
@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T16:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:43:17Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path
@@ -99,7 +99,7 @@ Bohm-Sontacchi divisibility toward a global moving-target gcd bound.
    cover); the straddle-class census stands on
    [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/straddle_class_frontier/_index|the
    lead]]. Both halves of this link now hold candidate uniform
-   proofs at tier 0. The link flips to held when the repaired L576
+   proofs on open rows with no tier. The link flips to held when the repaired L576
    and L587 both hold verified tiers. Verification state: the
    independent report is ADJUDICATED — L576's repaired dossier survived
    its refutation pass whole (keeper harness preserved at its

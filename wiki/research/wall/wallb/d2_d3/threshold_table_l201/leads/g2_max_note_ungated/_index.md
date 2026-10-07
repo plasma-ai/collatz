@@ -6,13 +6,13 @@ desc: |
   evidence gate. A one-line max assertion in the G2 leg would make it
   checked rather than merely true; deliberately out of scope for the
   note-only correction because it changes evidence behavior on a
-  tier-1 card.
+  claim card.
 tags: []
 sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-27T12:21:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:05:00Z
 ---
 
 # research/wall/wallb/d2_d3/threshold_table_l201/leads/g2_max_note_ungated
@@ -35,14 +35,14 @@ run in both modes).
 
 **Why it is not done here.** The note correction that introduced the
 endpoint is bounded to note/description prose. Adding a gate changes
-evidence behavior on a tier-1 card, which is a separate, explicitly scoped
-decision — tier custody stays honest by keeping the two changes apart.
+evidence behavior on the claim card (L201, tier 0), which is a
+separate, explicitly scoped decision — tier custody stays honest by keeping the two changes apart.
 
 **What it rests on.** The endpoint value is derived in the corrected prose
 sites from the evidence module's own constructor over the full grid; see
 [[theory/wall/wallb/d2_d3/L201_threshold_table/evidence/_index|evidence/]] (the
 evidence contract this gate would extend).
 
-**What would upgrade it.** A reviewed change to the tier-1 card's
+**What would upgrade it.** A reviewed change to the claim card's
 evidence: add the assertion to the G2 leg, re-run quick and full, and record
 that the change is additive (a strictly stronger gate, no check weakened).

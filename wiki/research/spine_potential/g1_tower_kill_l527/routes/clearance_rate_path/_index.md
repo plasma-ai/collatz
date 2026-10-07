@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T15:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:42:45Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/clearance_rate_path
@@ -377,17 +377,12 @@ law. Checked entry by entry at this pass: no other movement.
 
 ## Composed-warrant honesty
 
-The independent verification passes have landed and the repaired rows are
-on the ledger:
 L577 holds at tier 1 (whole repaired statement, refutation-failed at
 an isolated blind pass); L579 holds at tier 1 (whole statement,
-refutation-failed at a blind re-review as of 2026-09-18T03:50:30Z whose
-report, grade and attack scripts are retained under its
-`evidence/verify/refutation_review/`; as of 2026-09-18T05:42:56Z it read
-tier 0 for want of a retained record, and as of 2026-09-18T00:26:09Z tier
-1); L578 and L580 read tier 0 (as of 2026-09-18T00:26:09Z they read tier
-1 on the isolated blind passes their cards describe, but no report or
-grade of those passes is retained under their `evidence/verify/`); L428's
+refutation-failed at a blind re-review whose report, grade and attack
+scripts are retained under its `evidence/verify/refutation_review/`);
+L578 and L580 read tier 0 (no report or grade of the blind passes their
+cards describe is retained under their `evidence/verify/`); L428's
 repaired equivalence survived at its row, and the load-bearing fragments
 this map cites — L577(B)/(C)-inclusive/(D)/(E), L578(b)/(c)/(e),
 L579(i)–(iv)/(vi), L580's conditional reduction — are the repaired

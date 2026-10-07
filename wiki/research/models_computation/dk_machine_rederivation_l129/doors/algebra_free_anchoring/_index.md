@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T17:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:37Z
 ---
 
 # research/models_computation/dk_machine_rederivation_l129/doors/algebra_free_anchoring
@@ -31,7 +31,8 @@ isomorphic exactly where the algebra-free route reaches: k <= 6 for
 the m = 3 rigs and k <= 5 for (5, +1) — CERTIFIED at those levels
 and no further (the subset-construction blowup documented at L67
 stops the composition; the growth of the relation layer is a
-measured x3 per level at m = 3, x4.6 at m = 5). At k beyond the
+measured ratio approaching x3 per level at m = 3, climbing from
+x4.27 to x4.70 at m = 5). At k beyond the
 wall, the automata of this claim rest on the algebra plus the
 exhaustive characterization identities, the dual-construction
 equivalence, and the adversarial samples — strong, but all inside

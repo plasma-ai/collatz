@@ -8,7 +8,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T12:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:28Z
 ---
 
 # research/spine_potential/schema_v1_reduction_l26/doors/psi_zero_stall
@@ -33,10 +33,12 @@ N** = max(max_c N_c, floor(gmax/gmin) + 1): the second term closes the
 wedge exactly. Above N**, Phi(n) >= n * gmin > gmax forces Psi(n) >= 1
 (the guaranteed-positivity step of the proof), so no stall point survives.
 The brick here is not a separate theorem but the claim's own condition
-(C5); the door stays permanently shut only because the statement carries
-the guard. A variant of the claim whose base cases stop at max_c N_c is
-genuinely vulnerable to this attack -- any restatement must keep the
-gmax/gmin term.
+(C5); within the descent argument the guard is what shuts the door, and
+a variant whose base cases stop at max_c N_c loses that step. The variant
+is not refuted by it, though: the card's review (Finding 1) shows that
+(C1) and (C2) alone already admit no certificate, so any such variant
+still holds vacuously; the guard is load-bearing for the proof's route,
+not for the truth of the implication.
 
 **Machine leg.** `evidence/main.py` (stall-guard leg) verifies positivity
 above N** on adversarial gauge grids with extreme spreads, and -- as the

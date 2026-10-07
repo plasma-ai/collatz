@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T20:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:58:29Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality
@@ -27,8 +27,8 @@ on the incidence subtest (four contract slots missing on the route).
 
 ***
 
-The duality lemma is minted as L596 — see
-wiki/theory/g1_tower/L596_coset_minimum_duality_lemma/.
+The duality lemma is minted as
+[[theory/g1_tower/L596_coset_minimum_duality_lemma/_index|L596]] (tier 0).
 
 **Status: open route (tier-0 throughout; a reformulation entry — every
 implication direction below is stated with what its bridge requires,

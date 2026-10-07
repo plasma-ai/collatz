@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:43:13Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning
@@ -46,10 +46,12 @@ still call the section-7 problem open.
 **Why the door is open, not closed.** Two tasks remain:
 
 1. The Lagarias 1990 citation has not been re-verified against the
-   paper inside this tree (the paper is not yet in the corpus
-   library). Fetch it, read Cor. 2.1b and the p. 37 dichotomy, and
-   either absorb the citation into _proof.md's attribution section as
-   verified prior art or correct the positioning.
+   paper inside this tree. The paper is now held at
+   [[../library/lagarias_1990_rational_cycles/_index|Lagarias 1990]],
+   whose card checks Theorem 2.1 (the periodic-point formula) but
+   records neither Cor. 2.1b nor the p. 37 dichotomy. Read those two,
+   and either absorb the citation into _proof.md's attribution section
+   as verified prior art or correct the positioning.
 2. The novelty scan for the Bell-Lagarias sec.-7 resolution is a
    snapshot (negative when swept; five probes recorded in _proof.md).
    Before any external claim of the resolution, refresh the sweep

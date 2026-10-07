@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-09-21T18:23:12Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes
@@ -21,7 +21,7 @@ updated: 2026-09-21T18:23:12Z
 template -- size bound, 3-adic pin, 2-adic pin, CRT join, head-fold --
 measured hit-free on the two-defect stratum, with the posed lift onto
 the straddle residual the two-defect frontier names. The area-2
-closure itself is owned elsewhere and open-in-repair; this route
+closure itself is owned elsewhere and open; this route
 carries the architecture, never the closure. Lead language throughout.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/area3_staircase_package/_index|area3_staircase_package/]]: Open route: the area-3 stratum's partition dossier plan — the
@@ -133,8 +133,8 @@ walls every horizon h <= 72). Lead language throughout.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|s_unit_ascent_path/]]: Open end-to-end map: the S-unit ascent to the G0 kill -- from the
 exact cycle equation through the Christoffel kernel and the
-closed defect shells (area 1 held; area 2 landed at tier 0
-pending audit) to a global moving-target gcd upper bound
+closed defect shells (area 1 held; area 2 candidate, rows
+open with no tier) to a global moving-target gcd upper bound
 composed with a certified finite remainder. Genuinely distinct
 from corner_integrality_path: no m = 92 pinning, no corner
 window, no per-m ladder. Lead language throughout.

@@ -1,16 +1,15 @@
 ---
 name: research/wall/wallb/d1/floor_word_l298/doors/floor_realization
 desc: |
-  Open door: does any integral orbit realize a funded floor
-  segment? Everything in L298 is certificate-level word/profile
-  arithmetic; no examined orbit battery contains a funded
-  M_seg <= 2 segment, and the fence datum is not a
-  non-existence datum.
+  Open door: can a divergent tail walk funded floor segments? L298
+  is certificate-level word/profile arithmetic; five engineered
+  integers (L295's addendum) realize a funded floor segment at the
+  tight cell (19, 30), while natural batteries contain none.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T02:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:45Z
 ---
 
 # research/wall/wallb/d1/floor_word_l298/doors/floor_realization
@@ -19,20 +18,22 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-The theorem package pins WHAT a funded depth-cap-2 escape must look
-like at ramp-tight cells -- one periodic word -- without exhibiting or
-excluding an orbit that looks like that. The fence is inherited from
-the segment-ledger terrain (L295, prose cite): no funded M_seg <= 2
-segment exists in any examined orbit battery, so every in-vivo leg of
-this claim's evidence runs on unfunded realized segments, and the
+The theorem package pins WHAT a funded depth-cap-2 segment must look
+like at ramp-tight cells -- one periodic word -- and its
 uniqueness/threading content is word arithmetic, never an orbit
-exhibit.
+exhibit. Single segments are realized: L295's realized-witness
+addendum (prose cite) records five engineered integers (least
+x_0 = 6,442,450,916) that realize a funded floor segment at the tight
+cell (19, 30), each on W*(19) as WD1 requires. Natural orbit batteries
+still contain no funded M_seg <= 2 segment, so the regime is
+engineered-only at accessible scales, and the open question is
+whether a divergent tail can walk the funded M = 2 corridor.
 
-**What would move it.** Either direction is decisive: an integral
-orbit realizing a funded ramp-tight segment would have to walk W*(O)
-exactly (WD1 leaves nothing else) and would hand the corridor its
-first realized escape exhibit; an exclusion argument would close the
-M = 2 corridor outright. The 2-adic entry price of realizing a tight
-cell -- and the kill it yields at the corridor floor cell (17, 27) --
-is the schedule-cycle bridge L307's terrain, which moves this door's
-frontier to the supercritical part of the ladder without closing it.
+**What would move it.** Either direction is decisive: a divergent tail
+whose funded ramp-tight segments each walk W*(O) (WD1 leaves nothing
+else) would realize the corridor as an escape; an argument excluding
+such tails would close the M = 2 corridor outright. The 2-adic entry
+price of realizing a tight cell -- and the kill it yields at the
+corridor floor cell (17, 27) -- is the schedule-cycle bridge L307's
+terrain, which moves the realized floor to the supercritical cell
+(19, 30) without closing this door.

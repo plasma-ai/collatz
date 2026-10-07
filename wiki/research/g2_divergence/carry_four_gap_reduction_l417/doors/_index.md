@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l417/doors
@@ -38,13 +38,13 @@ this door records what a DEEP-side kill must additionally read
 [[research/g2_divergence/carry_four_gap_reduction_l417/doors/drs_pricing/_index|drs_pricing/]]: Open door (price(DRS)): the deep-run spray stratum is the
 occupancy split's unreached case -- the one unconditional
 CARRY-side rate input still unpriced. The named pincer prices
-DRS against the deep-horn ledgers; if it lands, the reduction
-is three-gap.
+DRS against the deep-horn ledgers; L417's four-gap reduction
+is refuted, so a landing closes one hypothesis, not a gap count.
 
 [[research/g2_divergence/carry_four_gap_reduction_l417/doors/seam_gap/_index|seam_gap/]]: Open door (gap G2/SEAM): the saturation chain's second stated
 gap plus the seam bookkeeping between its two gauges -- carried
 exactly as the source chain states them, with no owner row even
-in the source registry. The least-structured of the four gaps.
+in the source registry. The least-structured of the four named gaps.
 
 ***
 

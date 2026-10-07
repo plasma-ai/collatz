@@ -4,7 +4,7 @@ desc: |
   Dormant door: characterize the growth of the minimal D_k state
   counts. The nine even-k data points grow about x1.8 per two
   levels — exponential but far below the 2^k trie bound — and odd-k
-  minimal sizes are not claimed anywhere. Open program: minimal
+  minimal sizes are not claimed (a reviewer harness computes them). Open program: minimal
   sizes at odd k, counts beyond k = 18, and a structural account
   (which classes share comparators, how the Beatty dip levels of
   L21 shape the state count) turning the observed rate into a
@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T16:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:37Z
 ---
 
 # research/models_computation/dk_exactly_regular_l20/doors/state_complexity_growth
@@ -27,8 +27,10 @@ updated: 2026-09-05T00:54:50Z
 **The program.** The claim records exact minimal counts at nine even levels and
 two observations filed as data, not claims: growth about x1.8 per two levels,
 and every effective threshold M_c in {0, 1}. Three natural extensions. (i) Odd
-k: the construction works verbatim at odd k, but no minimal count is asserted —
-compute and file them, and explain the even/odd shape if one appears. (ii)
+k: the construction works verbatim at odd k, but no minimal count is asserted;
+the claim's retained reviewer harness computes an odd-k table k = 1..17 whose
+non-Beatty levels repeat the k-1 size — file the counts as a claim and explain
+the shape. (ii)
 Beyond k = 18: the constructed automaton has 2^k trie states before
 minimization, so pushing past 18 wants either a smarter direct construction
 (build the minimal machine without materializing the trie) or a streaming

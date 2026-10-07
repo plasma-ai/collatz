@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes
@@ -70,12 +70,12 @@ condition on the continuation branch, so the certify branch carries
 no log-d factor. Serves gap g1. Posed: the burst gap; the composition
 lemma (bridge item 3) is claim-sized and now fully displayable.
 
-[[research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row/_index|linear_forms_import_row/]]: Card-ready, id-free draft of the explicit archimedean and 2-adic
+[[research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row/_index|linear_forms_import_row/]]: Route page behind L591, the explicit archimedean and 2-adic
 linear-forms import shared by the consecutive-pd exclusion, the
 demanded-valuation route, and the bounded-type hop ceiling.  The
 source statements, constants, degeneracies, and three consumption
-interfaces are pinned; the row awaits a coordinated claim id
-and independent source-fidelity audit.
+interfaces are pinned; the row is minted as L591 (tier 0) and
+awaits an independent source-fidelity audit.
 
 [[research/g1_tower/shared_break_ledger_l428/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion/]]: Realized as claim L595 (candidate proof, conditional on the L591
 import row): the bounded-bank consecutive-pd-pair exclusion — the

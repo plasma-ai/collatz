@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T20:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:04:48Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/ess_sunit_window_kill
@@ -298,7 +298,7 @@ the route the same way, per the anchor barrier.
    windowed minima → ∞ in the door's exact statement shape
    (full-conductor form; audit item 4 decides the shape, and the
    anchor barrier bars translated-anchor shapes).
-4. [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] +
+4. [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0) +
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
    (tier 1) — the consumption path from the door object to the
    face kill, already wired on the reduction's pages; the H2-to-window

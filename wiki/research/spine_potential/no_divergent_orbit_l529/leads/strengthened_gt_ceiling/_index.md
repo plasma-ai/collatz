@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T01:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:24Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/strengthened_gt_ceiling
@@ -61,8 +61,7 @@ sieve-free density arguments, second-moment methods on return counts,
 the induced-map bootstrap -- can be aimed at a one-sentence statement
 with no corpus vocabulary; any partial rung (O(X^epsilon), or O(log^K
 X)) transports back through the occupancy dictionary (L327, L343 and
-L547 tier 0, read live; as of 2026-09-18 L343 and L547 read tier 1)
-as a named stratum kill in the band.
+L547, tier 0) as a named stratum kill in the band.
 
 ## Lens
 

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T17:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:43:21Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/pd_pair_three_log_exclusion
@@ -25,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 Minted as L595 — see wiki/theory/g1_tower/L595_pd_pair_three_log_exclusion/.
 
 **Status: open — candidate proof awaiting independent verification,
-Conditional on the archimedean linear-forms import for the `u ≠ 1` face
+conditional on the archimedean linear-forms import for the `u ≠ 1` face
 (the `u = 1` slice runs on [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]],
 tier read live, no import).** The route's engine is author-recorded;
 its import row is now L591 and the exclusion is minted as L595 (tier 0,
@@ -42,8 +42,8 @@ pd anchors p_n, depths δ_n, mantissas m_n, exits x_{e_n} = 3^{δ_n}m_n − 1,
 canonical witness lengths τ_n = O_n + E_n, clearance Q_n; pair-window
 coordinates (L381): O^w_n = δ_n + O_n, ν_n = τ_n + δ_{n+1},
 u_n = m_{n+1}/m_n = b/a lowest terms, H_n hops, X_n least anchor value in
-(p_n, p_{n+1}]. IMPORT (gated; the same source-carried row the
-dlog_linear_forms_trichotomy route names; archimedean leg: Matveev n = 3,
+(p_n, p_{n+1}]. IMPORT (L591, the source-carried row the
+dlog_linear_forms_trichotomy route also names; archimedean leg: Matveev n = 3,
 D = 1): |b_1 ln3 − b_2 ln2 − ln(b/a)| >
 exp(−C·ln3·ln2·max(ln max(a,b), 0.16)·ln(e·max(b_1, b_2))) when nonzero,
 C absolute and explicit. Write C_M := C·ln3·ln2·max(ln M, 0.16).
@@ -131,7 +131,7 @@ hypothesis, and lands the bounded-bank pd-pair kill outright — the exact
 corner L580's leg (a) leaves open on the pd substream. The conclusion
 shape (bank ≥ c·δ/polylog(δ)) matches the sibling's third horn —
 independent convergence on the same missing object, which strengthens the
-case for minting the IMPORT ROW first: one source-carried row gates both
+case for the IMPORT ROW (now L591): one source-carried row gates both
 routes plus the bounded-type hop ceiling. This route does NOT close the
 burst gap: the pair-max/density-1/2 gap between its corollary and the
 rank-1 door's bar clause 1 is a localization question of the same
@@ -139,7 +139,7 @@ species.
 
 ## What stands between this route and the bar (named exactly)
 
-(i) The import row's mint (the only conditionality of the `u ≠ 1` face);
+(i) The import row L591 (the only conditionality of the `u ≠ 1` face);
 (ii) single-sided low pd returns (m_n ≤ M, m_{n+1} > M — untouched by
 every standing instrument); (iii) localization from pair-max/density-1/2
 to per-window eventually-always (the burst gap's species); (iv) bank

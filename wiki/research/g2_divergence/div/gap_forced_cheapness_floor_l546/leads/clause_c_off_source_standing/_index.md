@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:05:59Z
 ---
 
 # research/g2_divergence/div/gap_forced_cheapness_floor_l546/leads/clause_c_off_source_standing
@@ -32,7 +32,7 @@ whose limiting gap slope is 1/1.50658".  Both sentences assert
 conclusions of another row inside this row's statement span.  L341's
 own statement partitions its clauses: (i)-(iv) are the census core,
 proved in-tree, while (v)-(viii) -- Corollary T3a among them -- are
-"ANALYTIC CLAUSES (recorded at the earlier record's standing, not re-derived
+"ANALYTIC CLAUSES (recorded at source standing, not re-derived
 in-tree)".  Whatever tier L341's row later earns, an in-tree pass
 cannot warrant a clause its own statement declines to re-derive; the
 entrance-scale sentence therefore keeps this row off tier 1 by

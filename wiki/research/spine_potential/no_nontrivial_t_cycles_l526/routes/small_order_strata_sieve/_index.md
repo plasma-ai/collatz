@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T05:20:35Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:58:47Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve
@@ -203,8 +203,9 @@ Recorded verification protocol: exhaustive (c, e) boxes at five cells
 including the (7,11) twin — 5,814 instances, zero mismatches, both sign
 forms, plus a corrupted-H control flipping the verdict. Corollary at
 zero new compute from the recorded corner scan (G_d = 1 for all
-d <= 20000): no relation g^D = +-1 with 0 < |D| <= 10^4 (minus form;
-2 x 10^4 plus form) holds mod any divisor > 1 of the corner Delta — the
+d <= 20000): no relation g^D = 1 with 0 < |D| <= 2 x 10^4 (minus form)
+and no g^D = -1 with 0 < |D| <= 10^4 (plus form, which reads H_(2|D|))
+holds mod any divisor > 1 of the corner Delta — the
 two-term-reducible strata with reduction vector in that determinant
 strip are empty, in the handoff shape sub-problem (a)'s trichotomy
 repair consumes. Reach cap carried honestly: the minimal witness-pair

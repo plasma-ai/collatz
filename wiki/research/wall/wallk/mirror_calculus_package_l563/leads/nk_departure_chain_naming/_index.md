@@ -5,16 +5,15 @@ desc: |
   chain's one-step renewal kernel", but nothing accessible defines
   the chain, a maximal depth-two run, or the class names L/X/x/S;
   the clause is filed as a self-contained 2-adic lemma with the
-  names as labels. Bonus theorem: the uniformity hypothesis is
-  irreducible — the law fails on every refinement of the entry
-  stratum — so pointwise or sub-stratum use of NK is walled by a
-  theorem.
+  names as labels. The uniformity hypothesis is load-bearing: the
+  law fails on the displayed mod-32 refinements, though some proper
+  2-adic refinements preserve it.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T12:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:47Z
 ---
 
 # research/wall/wallk/mirror_calculus_package_l563/leads/nk_departure_chain_naming
@@ -37,12 +36,14 @@ lemma it provably is, the class names retained only as labels.
 (clause (e), proof section (e), evidence `section_nk`); only the chain-level
 interpretation is missing.
 
-**Irreducibility, the sharp edge.** The uniformity hypothesis cannot be
-weakened by refining the stratum: on `x == 11 (mod 32)` the class is `L` with
-probability 1, on `x == 27 (mod 32)` the `k = 1` law is `(0, 1/3, 1/3, 1/3)`,
-and `x == 3, 19 (mod 32)` admit no `k >= 1` entries at all. Any approach
-hoping to use NK pointwise or on a definable sub-stratum is dead, and the
-brick is a theorem (L563 evidence, mod-32 refinement checks), not a judgment.
+**The uniformity hypothesis, the sharp edge.** The law does not survive the
+displayed mod-32 refinements of the stratum: on `x == 11 (mod 32)` the class
+is `L` with probability 1, on `x == 27 (mod 32)` the `k = 1` law is `(0, 1/3, 1/3, 1/3)`,
+and `x == 3, 19 (mod 32)` admit no `k >= 1` entries at all. Pointwise use of
+NK, or use on those sub-strata, is therefore barred. No stronger
+irreducibility holds: L563 records proper 2-adic refinements that preserve
+the kernel (refining by the normalized odd part mod 8 halves every
+`(k, class)` cylinder), so a sub-stratum use must check its refinement.
 
 **What would upgrade it.** A definition of the departure chain — recovered
 from outside this tree, or designed fresh and said to be fresh: the state

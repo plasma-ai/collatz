@@ -11,7 +11,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-29T13:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:04:18Z
 ---
 
 # research/g2_divergence/div/logarithmic_corset_l547/leads/location_threshold_1_over_log3
@@ -45,5 +45,5 @@ route]]'s evidence (the D8 legs of `evidence/util/verify_indep.py` there).
 
 **What would upgrade it.** Minting as a claim (a strengthening row citing
 L348(d) + L343(a)) when a consumer stands a derivation on the sharper
-constant; the proof is the composition above and the evidence leg already
-runs green.
+constant; the proof is the composition above, and the count's evidence leg
+is the one named above.

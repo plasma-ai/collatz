@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T09:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:59:26Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_statement_absence
@@ -31,8 +31,8 @@ primary charge route — contains no statement, no proof, and no definition
 of g\*: (i)
 [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]]
 clause (vi) is a single sentence quoting the charge value back out of
-L565, and L536's FENCES expressly decline the content ("delta, gamma\*,
-W_F, g\*, and the O(1) term ... are not reconstructed by this filing");
+L565, and L536's FENCES expressly decline the content (the named
+quantities' "omitted definitions ... are not reconstructed by this card");
 (ii) L536's own how-to-verify concedes that the source door never names
 Lemma ST; (iii) the two G3 door generations FORK the provenance — L416's
 door attributes ST to the far-band cap
@@ -59,7 +59,7 @@ crossing class.
 the honest reading of the G3 door; and the scope table of the composite's
 inherited estimates, whose remaining rows stand independently: L343(a)/(c)
 and L330(a) carry every use the composite makes of them at their recorded
-tier-1 standing;
+standing (L343 tier 0, L330 tier 1);
 [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]] is
 down-window and corridor-only by its own fence (so "the wedge kill
 everywhere" overstates on two axes); L538's clause (ii) states no

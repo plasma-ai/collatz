@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:08:17Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/area3_staircase_package
@@ -136,12 +136,11 @@ statement takes on this ground.
 attributed: the `j = 6` box (2,490 configurations) sits in the
 THREE-UNITS partition (`evidence/j6_box_partition/`), so the pin
 question there is the `r = 3` face's, not this leg's; the `j = 5` box
-(2,560) must be partition-checked first. (2) The
+(2,560) sits there too (`evidence/j5_box_partition/`). (2) The
 magnitude-3-times-unit dossier -- the area-1 case tree with bumped
-constants, written against the existing scans. First cheap probe: the
-`j = 5` partition re-attribution (the `j = 6` mislabel was caught by
-exactly this check), then the pin on whichever partition the boxes
-actually inhabit.
+constants, written against the existing scans; formal-shell content
+only, since that partition is retired as a cycle obligation. First
+cheap probe: the pin on the three-units boxes at `j = 5` and `j = 6`.
 
 ## Lens
 

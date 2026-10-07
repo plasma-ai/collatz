@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T18:38:25Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:03Z
 ---
 
 # research/g2_divergence/exact_factorization_l393/leads/family_n_band_unrealizable
@@ -45,8 +45,8 @@ divergent ledger series ONLY on the `G_n ≡ 0`, `Δ_0 ≥ 7` band
 sub-family; on the two-letter family it asserts no all-`n` statement,
 and no exclusion is claimed there. The conditional standing is
 inherited: the fence's series divergence is a tier-0 candidate proof,
-and this lead's conclusion stands conditional on it (the FLOOR leg is
-tier 1).
+and this lead's conclusion stands conditional on it (the FLOOR leg,
+L683, is tier 0).
 
 **Scope.** This lead consumes NO clause of
 [[theory/g2_divergence/L393_exact_factorization/_index|L393]] — the warrant

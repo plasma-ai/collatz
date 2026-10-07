@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:04:56Z
 ---
 
 # research/wall/wallb/d2_d3/four_family_farkas_l196/leads/rebasing_proviso_bridge
@@ -42,7 +42,8 @@ L167's Blocks note verbatim, as a hypothesis — and
 [[theory/wall/wallb/d2_d3/L203_s3_confrontation/_index|L203 takes general finite U
 under the same proviso, inherited exactly as on L202]]. The d2_d3
 schedule-kill claims are therefore certificate-grounded only at U_PRIMARY: in
-L202's own words, "only the U_PRIMARY class is certificate-grounded."
+L202's own words, "the killed class at U_PRIMARY is certificate-grounded,"
+while general finite U rides the proviso as a hypothesis.
 
 **What it rests on.** Every endpoint is committed surface. The
 counter-instantiation and the j >= 2 re-basing probe are green in

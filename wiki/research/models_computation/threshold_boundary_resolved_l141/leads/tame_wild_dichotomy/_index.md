@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T10:39:42Z
+updated: 2026-10-07T20:02:40Z
 ---
 
 # research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy
@@ -99,9 +99,9 @@ language above is read off the live pages.
 corpus material and verify the exact statements of Kohl 2007's
 wildness theorem (Theorem 2.9, page 326) and its table of examples
 (Table 1, page 327; six classifications stated without proof) against
-the held copy -- done on the card at claims-checked grade; then test whether tameness criteria decide any of
-L140's undecided boundary shapes -- uncapped v_2 keys, unbounded
-secondaries. The cheap kill is a mismatch of object classes: an
+the held copy -- done on the card at claims-checked grade; then test
+whether tameness criteria decide any of L140's undecided boundary
+shapes -- uncapped v_2 keys, unbounded secondaries. The cheap kill is a mismatch of object classes: an
 rcwa mapping is a self-map of Z whose modulus grows in the ITERATE,
 while an MS boundary is a trajectory function phi whose modulus
 grows in the KEYING -- if the divide does not transport across that

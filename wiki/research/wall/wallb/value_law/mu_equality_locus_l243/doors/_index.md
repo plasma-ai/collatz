@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:15:58Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/wall/wallb/value_law/mu_equality_locus_l243/doors
@@ -20,10 +20,10 @@ self-loops to period-k anchor cycles, with the (5, +1) 2-cycle
 worked instance. Dormant: named extension, no attempt recorded.
 
 [[research/wall/wallb/value_law/mu_equality_locus_l243/doors/slack_threshold_law/_index|slack_threshold_law/]]: The exact equality criterion as a slack law: EQ(r, E) iff the
-cell's slack is below the strip width w_c(r), with the measured
-widths r + 5 (c = -1, widening linearly) against 6, 3, 2, 1, 1
-(c = +1, collapsing to 1 by r = 4). Open: the criterion is a
-recorded target, not a theorem.
+cell's slack is below a frontier slack. L262 proves this as an
+exact IFF at r <= 7, both signs, and refutes the staked width
+profiles (r + 5 at c = -1; collapse to 1 at c = +1) as window
+shadows. Open: the asymptotic fate of the frontier slack.
 
 ***
 

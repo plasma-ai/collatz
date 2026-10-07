@@ -11,7 +11,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T13:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:56Z
 ---
 
 # research/wall/wallb/d2_d3/coupled_perk_sweep_l198/leads/refuted_premise_in_survival_clause
@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 **Observation (tier 0; awaiting a filing and standing decision).** L198's
 statement, in its `c = 1` clause, reads: "SURVIVAL holds along the coupled
-sequence inside the forced `alpha = 0` cone **(L301)**: the survival side is an
+sequence inside the forced alpha = 0 cone (L301): the survival side is an
 EXISTENCE (satisfiability) claim, not a validity theorem". The pointed-at row
 L301 is `refuted`. The sibling kill row
 [[theory/wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]], whose

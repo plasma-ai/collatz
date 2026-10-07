@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T06:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:08:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/separator_program
@@ -34,7 +34,7 @@ cylinder dictionary and TIF*), [[theory/g1_tower/L577_anchor_clearance_reduction
 (tier 1 — the grammar's vocabulary),
 [[theory/g1_tower/L600_post_tape_universality/_index|L600]] (proved, tier 0),
 [[theory/models_computation/L114_carry_language_nonregular/_index|L114]] and
-[[theory/models_computation/L69_terras_coding_nonregular/_index|L69]] (tier read live),
+[[theory/models_computation/L69_terras_coding_nonregular/_index|L69]] (proved, tier 0),
 [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]] (tier 1),
 the walls of
 [[research/spine_potential/g1_tower_kill_l527/leads/descriptive_axis_wall/_index|descriptive_axis_wall]].

@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-05T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:02Z
 ---
 
 # research/spine_potential/garcia_tal_floor_l683/leads/superlinear_growth_corollary
@@ -41,7 +41,7 @@ mathematics, only assembly:
 
 - **full-orbit reciprocal summability** — the "in fact the full
   actual-orbit reciprocal sum converges" clause of the L683 row (tier
-  2, read live), compiled in
+  0, read live), compiled in
   `lean/Collatz/SpinePotential/L683_GarciaTalFloor/QualitativeTarget.lean`;
 - **orbit injectivity on divergent orbits** — the compiled
   `orbit_injective_of_tendsto_atTop_plain` (same module), which makes
@@ -59,8 +59,8 @@ terms.
 
 The corollary is genuinely a **counting-function** statement, not
 pointwise growth. Nothing here gives `x_k >= f(k)` along the orbit
-clock for any super-linear `f`: a divergent orbit revisits low scales
-along its dips, and the pointwise form is not a consequence of
+clock for any super-linear `f`: a divergent orbit dips below its
+earlier values along the clock, and the pointwise form is not a consequence of
 summability plus injectivity. **A plan assuming the pointwise form
 will misprice** — any consumer must spend the corollary through the
 sorted-value/counting coordinate, never the orbit clock.

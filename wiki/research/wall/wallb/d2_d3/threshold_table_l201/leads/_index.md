@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T12:21:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/wall/wallb/d2_d3/threshold_table_l201/leads
@@ -18,7 +18,7 @@ updated: 2026-09-05T00:54:50Z
 evidence gate. A one-line max assertion in the G2 leg would make it
 checked rather than merely true; deliberately out of scope for the
 note-only correction because it changes evidence behavior on a
-tier-1 card.
+claim card.
 
 ***
 

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T09:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:58:37Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes/st_free_charge_financing
@@ -35,7 +35,7 @@ corrected scopes, and the `j = 100000` crossing cell). Every verdict there is
 refuted-as-stated, and the record moves no tier.
 
 **The defect this route repairs.** The composite's ST-free charge route
-(hypothesis (2)(ii): O(j^2) per window) charges each window the tier-1
+(hypothesis (2)(ii): O(j^2) per window) charges each window the tier-0
 per-run cap 2L\*(j)-1
 ([[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](a)) times a
 "chain factor ~0.66j" — and that factor is UNSOURCED: it occurs only inside
@@ -415,5 +415,5 @@ unconditional DIV closure.
 
 **Fences.** The recorded dead terrain beside the kill shell
 (forced_window_reduction) is not consumed or contradicted here; the
-L585 regular-variation fence stands as the prosecution check on any
+L585 (stale) regular-variation fence stands as the prosecution check on any
 weight-design shortcut attempted in place of the mint.

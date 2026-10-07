@@ -11,7 +11,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:59:29Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads/window_zone_localization
@@ -81,7 +81,8 @@ the high-valuation registers with the registers below D/2^v; for every window,
     m(W) < D/2^v  <=>  V_(W-v) >= v.
 
 Equivalently, a dyadic window floor is exactly a valuation/zero-run cap on the
-shifted window.  The bridge to the missing L419 object is therefore lossless;
+shifted window.  The bridge to the missing object of L419 (refuted as
+written; its core carried by the qualified successor L568) is lossless;
 the open problem is the valuation cap itself at generic offsets.
 
 **Limits and falsifier.** A later halving run can fall below the bottom of the

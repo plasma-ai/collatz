@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:05:00Z
 ---
 
 # research/wall/wallb/d4_d5/exclusion_ledger_l204/doors/minimal_budget
@@ -28,7 +28,9 @@ decrease certificates -- R in the MARF class, delta > 0, threshold
 n0, validity demanded off an exceptional set E -- what is the minimal
 density of E?
 
-**The bracket.** From below, this claim's frontier clause: every
+**The bracket.** From below, this claim's frontier clause
+(L204 is refuted as stated for clause (i)'s compound EVEN3X1
+parenthetical; the frontier clause is carried here as a premise): every
 escaping E has positive lower density, and direction-only escapes
 from depth T0 cost at least 2 * 2^-(K+T0) -- but the infimum over
 strategies is 0 (deep-tail schedules), never attained, so the ledger

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-05T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:05:27Z
 ---
 
 # research/g0_cycles/corner_prefix_budget_exclusion_l619/leads/minimality_free_mod_four_residue
@@ -63,12 +63,9 @@ window floor `t_0` is astronomically larger than the window width `D`.
 
 Only L619's landed clause (i) (the `B_k < (D+1)/t_0` cap at `k = 2`,
 which binds every odd closing window element with no minimality) and
-the exact corner constants. A scratch kernel probe confirmed the
-statement typechecks and closes against `Collatz.L619.claim`
-(declaration name `conv_corner_window_three_mod_four`, derived from the
-packaged partB at `k = 2` exactly as above); the probe bytes are NOT in
-the tree — this record and the cheap re-derivation are the standing
-warrant, and no kernel warrant is asserted.
+the exact corner constants. No Lean derivation is in the tree: this
+record and the cheap re-derivation are the standing warrant, and no
+kernel warrant is asserted.
 
 ## What it would establish
 

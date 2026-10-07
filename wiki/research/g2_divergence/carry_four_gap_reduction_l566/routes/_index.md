@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes
@@ -24,6 +24,8 @@ Q3U (rung and constants fixed BEFORE the orbit), owing a
 common-rung incidence lemma. The depth-to-rung weld is typed as
 the interface predicate R(O;k,s), so the Q2F/Q3U surcharges are
 well-formed conditionals. RIDER-fenced. Tier-0 lead material.
+Written against the pre-re-scope L566/L567/L568 clauses; all
+three are now conditional templates (see the standing note).
 
 ***
 

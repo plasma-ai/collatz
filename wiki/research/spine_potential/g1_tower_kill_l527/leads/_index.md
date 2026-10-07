@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-10-02T20:48:14Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -35,7 +35,7 @@ deeper, seed 308443 audited). N5's drop demand self-audited down
 to an accounting display; two dead routes
 certified; the pose re-aimed at the J > 0 coset event.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/anchor_free_zone/_index|anchor_free_zone/]]: The anchor free zone (tier 0; both inputs tier-0): every anchor of a
+[[research/spine_potential/g1_tower_kill_l527/leads/anchor_free_zone/_index|anchor_free_zone/]]: The anchor free zone (tier 0; inputs at tiers 0 and 1): every anchor of a
 positive realized orbit obeys 2^{d_r+O_r} <= 3^{O_r}(M+1), so the
 14/41 depth strip, the conductor-floor region, and every
 effective-irrationality face for log2 3 are EMPTY late, each in an

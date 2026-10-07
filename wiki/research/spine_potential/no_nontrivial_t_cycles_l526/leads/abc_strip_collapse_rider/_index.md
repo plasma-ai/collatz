@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T03:28:07Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:10Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider
@@ -65,7 +65,7 @@ fences overstates it:
   only ever shrink windows; per-cell exclusion must consume
   [[theory/wall/sign_datum/L147_sign_consumption_witnesses/_index|L147]](c)'s
   orientation sign(2^E − 3^r) = c. The lemma consumes only L371, L147, and
-  the cycle equation (all tier 1+, read live at filing).
+  the cycle equation (L371 and L147 are tier 0, author-recorded).
 - **The published anchor is a genre anchor, not a warrant.** The one
   refereed abc-to-Collatz conditional (Rozier, Experimental Mathematics
   2025; arXiv:2306.15284) proves a non-effective bound for the

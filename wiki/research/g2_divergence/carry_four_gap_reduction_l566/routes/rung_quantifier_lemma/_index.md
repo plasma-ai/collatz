@@ -9,11 +9,13 @@ desc: |
   common-rung incidence lemma. The depth-to-rung weld is typed as
   the interface predicate R(O;k,s), so the Q2F/Q3U surcharges are
   well-formed conditionals. RIDER-fenced. Tier-0 lead material.
+  Written against the pre-re-scope L566/L567/L568 clauses; all
+  three are now conditional templates (see the standing note).
 tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:04:21Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/rung_quantifier_lemma
@@ -30,6 +32,19 @@ of the reduced exchange datum. Exact integers and Fractions;
 fourteen mutation controls; exit 0 = green.
 
 ***
+
+**Standing note.** L566, L567 and L568 were each refuted as stated
+and re-scoped in place to conditional templates (proved, tier 0, at
+the re-scoped strength). The clauses this route reads -- L566
+(DEEP), (REDUCTION), (RIDER), (DESIGN LAW); L567 (CONSEQUENCE),
+(RIDER); L568 (MISSING), (SHAPE UNIQUENESS), (RECURSIVE DOMAIN),
+(BOTH SIGNS) -- are not clauses of the current cards. L568's
+surviving content is an unconditional coset dictionary (its twin
+clause keeps the -1 in <2> test) plus a conditional transfer that
+assumes an inventory theorem; the ladder family C_{k,s} below is that
+conditional's hypothesis, not a proved domain. Read every clause
+citation below as a citation of recorded pre-re-scope wording,
+carried as a premise.
 
 **Status: open.** Before any bound attempt on
 the DEEP residual, fix WHAT must be bounded. Clause readings

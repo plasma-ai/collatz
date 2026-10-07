@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-03T05:46:17Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads
@@ -72,7 +72,7 @@ the scalar two-block transfer frame FAILED its pre-registered
 falsifier, re-based to an explicit Ostrowski substitution operator
 (phase, drift, precision lift). Tier 0.
 
-[[research/spine_potential/no_divergent_orbit_l529/leads/denominator_fibration/_index|denominator_fibration/]]: Reformulation lead (equivalent-and-wider target): T on Z_2 ∩ Q
+[[research/spine_potential/no_divergent_orbit_l529/leads/denominator_fibration/_index|denominator_fibration/]]: Reformulation lead (stronger, wider target): T on Z_2 ∩ Q
 preserves denominators, and the denominator-q fiber is exactly the
 3n+q family — the covariance family is one map's fibration. L529-Q
 (no rational divergence) is the covariance-saturated target; the

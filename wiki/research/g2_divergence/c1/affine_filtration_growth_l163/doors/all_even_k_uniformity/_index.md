@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:04:01Z
 ---
 
 # research/g2_divergence/c1/affine_filtration_growth_l163/doors/all_even_k_uniformity
@@ -46,7 +46,7 @@ threshold by L152's off-lattice lemma applied at the pivot family --
 the open work is quantitative (margin >= 27 at every tail branch),
 not qualitative.
 
-**Attack angle recorded in the earlier record (unexecuted there).**
+**Attack angle (unexecuted).**
 Test the family against the steering-rigidity frame of the c2
 barrier program: the pair's phase point is FIXED (17/10) while the
 threshold family varies with m -- a steering argument that the

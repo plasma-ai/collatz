@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-02T19:31:11Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors
@@ -29,10 +29,10 @@ inside those hypotheses (three on the bounded branch, the
 fourth the DEEP windowed minimum), exhausting neither branch.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|coset_minimum_gate/]]: Open door (rank 3, the center gate): the windowed
-coset-minimum bound -- the CARRY-DEEP residual, the kernel
-pointwise gap, and the funnel are one object, so one repulsion
-increment advances three programs at once. The hardest and the
-highest-leverage single step on the front.
+coset-minimum bound. L568 and L567 were refuted as stated and
+re-scoped: they transfer such a bound to the CARRY-DEEP residual
+and kernel strata only under a bidirectional inventory theorem
+that is not proved. The hardest single step on the front.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/div_ks_mass/_index|div_ks_mass/]]: Dormant door (DIV face): superseded by the recorded tame-face
 exclusion from L683 (tier 0) with L325(e) (tier 1). L565's

@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:04:09Z
 ---
 
 # research/g2_divergence/c2/level4_barrier_bracket_l164/doors/tighten_the_ceiling
@@ -47,8 +47,7 @@ schedule space than the level-4 winner's basin.
 **Why it matters.** The ceiling is the search-best endpoint of the
 bracket, named as such in the claim. Every improvement propagates
 directly: a smaller lam sharpens the barrier consequence (d) of the
-claim, and narrows the gap toward the floor 321/500 that the
-missing-ingredient analysis (L151, this theme) prices against.
+claim, and narrows the gap to the bracket's floor gamma*_4 >= 321/500.
 
 **Status.** Open: singles and pairs exhausted; richer move classes
 untried by any engine.

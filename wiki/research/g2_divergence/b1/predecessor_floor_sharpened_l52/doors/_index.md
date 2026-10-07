@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:37:38Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/g2_divergence/b1/predecessor_floor_sharpened_l52/doors
@@ -31,7 +31,8 @@ child's mod-9 class needs w mod 27 -- the k = 3 system (18 fertile
 classes mod 27) and k = 4 (54 classes mod 81) graduated to the
 rung claims L148 and L149. k >= 5 systems are unbuilt: class count
 triples per level while the certified increment decays ~0.37x per
-rung, and the untruncated ladder converges to ~0.65-2/3.
+rung, so the certified ladder plausibly flattens below the
+untruncated Krasikov-Lagarias ladder (gamma_11 ~ 0.842).
 
 ***
 

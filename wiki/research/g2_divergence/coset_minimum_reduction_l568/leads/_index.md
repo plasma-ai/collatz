@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-10-02T20:48:14Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads
@@ -375,7 +375,9 @@ material.
 period-deep, far from the anchored windows -- the center gate
 splits into an anchor-local zone controlled unconditionally by
 size forcing and transport, and a generic-offset zone where the
-missing repulsion actually lives. Tier-0 lead material.
+missing repulsion actually lives. In the corrected dlog coordinate
+the principal witness is anchor-local and that prediction fails.
+Tier-0 lead material.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/zero_read_depth_persistence/_index|zero_read_depth_persistence/]]: Designated rung-scale reads do not accumulate with depth, by a
 size inequality: at conductors with (2^{v+1} - 1) D >= 2^A no

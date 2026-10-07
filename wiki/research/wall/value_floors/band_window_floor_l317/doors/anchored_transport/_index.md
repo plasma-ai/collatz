@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:42Z
 ---
 
 # research/wall/value_floors/band_window_floor_l317/doors/anchored_transport
@@ -29,7 +29,7 @@ against divergence needs a transport. Entry scale being exhausted
 [[theory/wall/value_floors/L316_entry_germ_margin_law/_index|L316]]), the
 residual channel is arrival-depth SEQUENCES: along an orbit with a
 cofinal sequence of anchors, each inter-anchor window is an
-any-root chain that L316 prices at premium 2^{d_i} bar_3(r_i - d_i)
+any-root chain that L316 floors at premium 2^{d_i} bar_3(r_i - d_i)
 when d_i <= r_i - 1 and zero when d_i >= r_i. The candidate
 functional reads the accumulated premium
 sum_i log2(rho_i / bar_3(r_i)) against the orbit's ledger, and the

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T23:05:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T20:06:07Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors/face_internal_contradiction
@@ -58,15 +58,17 @@ through this door empties the tame face but does NOT by itself prove
 the reciprocal-sum floor. Whoever attacks through this door must decide
 which target they are attacking before spending here.
 
-**Recorded sharpening of the rider (registry standing, not refiled
-in this corpus).** The direction gap is now factored exactly in the
-source registry (id L393): FLOOR is equivalent to the conjunction of
-the face kill with a disjoint second factor (no divergent orbit with
-divergent record-sums also has divergent reciprocal sum), the literal
-fake-DIV cell is empty, and the converse is fenced disjunctively:
-no word-level, 2-adically-stable, or finite-depth 3-adic argument
-reaches it, so the missing coupling input is Archimedean in kind. The
-same row proves tameness-consuming sweeper routes
+**Recorded sharpening of the rider.** The direction gap is factored
+exactly by
+[[theory/g2_divergence/L393_exact_factorization/_index|L393]] (proved,
+tier 0, its reduction clause (d) conditional on a recorded weld): FLOOR
+is equivalent to the conjunction of the face kill with a disjoint
+second factor (no divergent orbit with R_p -> infinity has divergent
+reciprocal sum), the fake-DIV cell is empty, and the converse is
+fenced disjunctively: no word-level, 2-adically-stable, or
+finite-depth 3-adic argument reaches it, so the missing coupling input
+is Archimedean in kind. The same card records tameness-consuming
+sweeper routes
 VACUOUS on that second factor's cell: a sweeper success through this
 door would close the face kill floor-free and still leave the
 factorization's second factor untouched. The rider is therefore not

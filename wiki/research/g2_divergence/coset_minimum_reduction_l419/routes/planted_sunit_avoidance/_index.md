@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dead
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:59:29Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/routes/planted_sunit_avoidance
@@ -100,9 +100,10 @@ planted-value window avoidance: no small 3^v (2^a - 3^b) satisfies
 3^v (2^a - 3^b) ≡ ±3^c D_prev^{-1} 2^t (mod |2^A - 3^K|) with t in the
 wall-relevant window. (B) is pure conductor arithmetic in 2-3
 exponents: lower-bounding its least solution is a three-term S-unit /
-linear-forms-in-two-logs problem -- the licensed Baker carve-out of
-[[theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417]]'s fence
-(ride-termination stays fenced). A residual 3-cycle-level lower-tail
+linear-forms-in-two-logs problem -- the Baker carve-out of the fence of
+[[theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417]] (refuted
+as written; the carve-out is used as a premise, not a warrant;
+ride-termination stays fenced). A residual 3-cycle-level lower-tail
 deficit (pooled p ≈ 0.04, N = 170 cycles) survives full dedup --
 weak, but the only repulsion-shaped statistical residue on record; a
 candidate mechanism is a gap principle: two planted values cannot both

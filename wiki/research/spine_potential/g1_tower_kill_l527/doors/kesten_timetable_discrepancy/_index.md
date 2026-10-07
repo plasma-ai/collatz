@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-24T14:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:59:10Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy
@@ -43,8 +43,8 @@ visit RATES with budgets that grow (measured ~0.4-1.1 per
 log2 N); the forced count never exceeds the permitted count at
 any band, at any time. The one rescue (anchor value-window
 pinning) is independently blocked by the mantissa-escape
-reading. The killing derivation is short and quotes verified
-rows -- the tower hypothesis's literal shape (the (G1) clause of
+reading. The killing derivation is short and quotes proved
+rows (tier 0) -- the tower hypothesis's literal shape (the (G1) clause of
 [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] and
 this shell's statement), the anchored depth
 law

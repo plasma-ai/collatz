@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:27Z
 ---
 
 # research/models_computation/congruence_covering_partition_l68/doors/refute_the_partition
@@ -59,7 +59,7 @@ N3(19)/N3(21)/N3(22) as NEW values, when the recorded k <= 40
 survivor table (the data of
 [[theory/models_computation/L21_fixed_level_obstruction/_index|L21]])
 already contained them. Nothing
-downstream consumed the novelty clause. This page's statement
+downstream consumed the novelty clause. L68's statement
 carries the repair -- the values are stated as enumeration-grade and
 automaton-grade CONFIRMATIONS.
 

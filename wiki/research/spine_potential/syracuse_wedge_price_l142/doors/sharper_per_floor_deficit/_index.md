@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T13:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:27Z
 ---
 
 # research/spine_potential/syracuse_wedge_price_l142/doors/sharper_per_floor_deficit
@@ -33,7 +33,7 @@ effective constant is log2(3 + 1/m), tightening toward log2 3 as the
 floor rises. The per-floor machinery in the claim's evidence certifies
 any refinement by a single integer comparison per draw: the smallest
 q/s with (3m + 1)^s < m^s 2^q gives a certified rate q/s at floor m
-(e.g. 40/23 at floor 3, below 8/5 at floor 81, always strictly above
+(e.g. 40/23 at floor 3, 8/5 at floor 81, always strictly above
 log2 3).
 
 **What opening it would take.** A consumer with a concrete demand: a

@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:58:46Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b
@@ -99,8 +99,8 @@ theorem grade -- dated evidence of novelty, never of correctness, per
 the attribution section's own framing.
 
 **What it chains toward.** G1/G2' through the generating-function
-lane's entry claim: this reading closes out the claim's only open
-door, hardening the Bell-Lagarias-resolution novelty line -- the
+lane's entry claim: this reading supplies what the claim's only open
+door needs before it can close, hardening the Bell-Lagarias-resolution novelty line -- the
 door's own second task requires exactly this refreshed sweep before
 any external claim of the resolution.
 

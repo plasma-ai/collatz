@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T05:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:43:04Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tape_bit_dictionary
@@ -163,7 +163,7 @@ A divergent orbit is distinct (a repeat would make it periodic and
 bounded), hence `G ≥ 0`. The correction sum is the logarithm of the
 odd-step dividend bounded more sharply by
 [[theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]] (tier
-read live), whose global cap carries the mod-3 sieve constant — the
+0), whose global cap carries the mod-3 sieve constant — the
 harmonic line above is a self-contained weaker check, and no consumer
 should replace L326 by it.
 

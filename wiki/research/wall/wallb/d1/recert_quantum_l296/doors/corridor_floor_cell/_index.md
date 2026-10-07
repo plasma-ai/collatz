@@ -6,12 +6,13 @@ desc: |
   tight at 51 = 51 — and the survivor ladder above it is sparse.
   Whether a funded integral realizer inhabits the floor is not
   settled by the pair (funded form, ramp); the kill needs more
-  than this claim's two constraints.
+  than this claim's two constraints; L307's integrality pinch
+  kills the cell.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T02:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:43Z
 ---
 
 # research/wall/wallb/d1/recert_quantum_l296/doors/corridor_floor_cell
@@ -34,10 +35,12 @@ is word-level: it prices the segment's parity word against the
 starting cone and the funded ledger, and (17, 27) passes both. Any
 further narrowing must read something the word does not carry — the
 integrality of the orbit through the word, or the interaction of
-consecutive segments. The (17, 27) floor cell is killed by the
-subcritical pinch of L307; the realized-corridor work lives on L307
-and the re-entry toll L322, and this door records the face as it
-stands at this claim's own arithmetic: open at (17, 27), no
-realization claim either way. Engineered realizers are known one rung
+consecutive segments. This door records the face as it stands at
+this claim's own arithmetic: open at (17, 27), no realization claim
+either way. Integrality settles it elsewhere: the subcritical pinch of
+[[theory/wall/wallb/d1/L307_schedule_cycle_bridge/_index|L307]]
+(proved, tier 0) kills the (17, 27) floor cell; the realized-corridor
+work lives on L307 and the re-entry toll
+[[theory/wall/wallb/d1/L322_reentry_toll/_index|L322]]. Engineered realizers are known one rung
 up, at (19, 30) (the realized-witness record of
 [[theory/wall/wallb/d1/L295_flat_return_ledger/_index|L295]]).

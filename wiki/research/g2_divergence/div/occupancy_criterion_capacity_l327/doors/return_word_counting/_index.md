@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T23:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:02Z
 ---
 
 # research/g2_divergence/div/occupancy_criterion_capacity_l327/doors/return_word_counting
@@ -29,7 +29,7 @@ residue class whose modulus grows with g (the return-gap pin
 2^{E+1} > 3^g -- the entry pair agrees mod 2^E with
 E >= floor(g log2 3)). Counting the possible gap-g return words and
 summing over g looked like a route to a sub-capacity occupancy bound:
-each extra gap step halves (better) the class count.
+each extra gap step shrinks the class count by a factor 2^c.
 
 **The wall, in two independent layers.** (1) THE COMPUTATION: per-gap
 pins give on the order of 2^{j-cg} admissible classes at gap g

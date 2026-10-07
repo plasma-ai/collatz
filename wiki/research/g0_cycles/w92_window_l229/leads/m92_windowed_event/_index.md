@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:05:24Z
 ---
 
 # research/g0_cycles/w92_window_l229/leads/m92_windowed_event
@@ -105,7 +105,7 @@ endgame instance -- the m = 92 target itself is in the class.
 **Fences.** Four, each load-bearing. First, standing: L568 is a
 tier-0 composition (adversarial pass owed, windowed table
 author-recorded only), L337 stands at its author's tier 0, L239's
-reduction reads tier 0 as well (its reviewer harness is retained
+reduction reads tier 0 as well (its review material is retained
 without a report or grade), and the m92_residue door is a target,
 never citable as a result -- this lead asserts navigation, never
 standing. Second, scope: L568's certified rungs stop at

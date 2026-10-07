@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:56Z
 ---
 
 # research/wall/wallb/d2_d3/four_family_farkas_l196/leads/one_pass_estate_discharge
@@ -26,13 +26,13 @@ updated: 2026-09-05T00:54:50Z
 **Where it points.** One lemma, together with one re-reading of L199's
 window bijection, discharges four obligations across the d2_d3
 schedule-kill claims — four links, each already recorded at its own site;
-this entry records their composition through the hinge they share. This
-claim and
+this entry records their composition through the hinge they share.
+[[theory/wall/wallb/d2_d3/L196_four_family_farkas/_index|L196]] and
 [[theory/wall/wallb/d2_d3/L200_beyond_horizon/_index|L200, the beyond-horizon
 vacuity verdict]] both stand at tier 0 (author-recorded), and every
 schedule-kill lift above
 [[theory/wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559, the
-chain-ledger repair]] (tier 0, author-recorded; as of 2026-09-17 it read tier 1)
+chain-ledger repair]] (tier 0, author-recorded)
 consumes the pair —
 [[theory/wall/wallb/d2_d3/L198_coupled_perk_sweep/_index|L198's coupled sweep]],
 [[theory/wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247's shallow-chain
@@ -129,7 +129,7 @@ supply chain. (4) Run the sporadic-census adaptation in the order the
 kl_ladder_transfer lead states, closing or retiring the schedule-kill
 claims' last open flank.
 
-**What it does not say.** Nothing here moves standing. This claim and L200
+**What it does not say.** Nothing here moves standing. L196 and L200
 stand at tier 0 as recorded; the door stays open; the proviso stays a
 hypothesis on L202 and L203 exactly as written; L543's warrant stays outside
 the tree until the re-basing is actually recorded; the sporadic face stays

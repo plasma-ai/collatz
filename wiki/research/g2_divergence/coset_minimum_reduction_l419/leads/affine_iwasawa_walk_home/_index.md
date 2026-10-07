@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T09:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:04:21Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads/affine_iwasawa_walk_home
@@ -62,5 +62,5 @@ increment.
 
 **Fences.** Non-abelian by construction (no characters, no Fourier
 object -- the L545 pricing is not approached); walls cited, none
-re-derived; nothing rides the L417 RIDER. No probe has been run; the
+re-derived; nothing rides L417, which is refuted. No probe has been run; the
 two checks under Upgrade are the first.

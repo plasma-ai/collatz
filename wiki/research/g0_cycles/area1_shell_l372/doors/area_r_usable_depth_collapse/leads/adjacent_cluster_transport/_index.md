@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T13:12:38Z
-updated: 2026-10-03T02:46:41Z
+updated: 2026-10-07T19:58:34Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport
@@ -72,8 +72,9 @@ k+1 increments share a common 2-power and a common 3-power, so
     B = q_j - r - k - 1,   c an explicit integer in the cluster's
                            sign pattern and local letters.
 
-The T/H transport of the mixed rung then applies **verbatim**: the coefficient 13
-is used in exactly two places — the budget c|D_{j-1}| < 3^{q_{j-1}} and the two
+At width three (k = 2) the T/H transport of the mixed rung then applies
+**verbatim**; wider k breaks its constants (see the Standing block). The
+coefficient 13 is used in exactly two places — the budget c|D_{j-1}| < 3^{q_{j-1}} and the two
 nonvanishing witnesses (c odd, 3 nmid c, both automatic after stripping 2s and
 3s from c).
 
@@ -127,7 +128,8 @@ component (the reduction of record's "exactly two items").
 Evidence: `evidence/new_adjacent_cluster.py` (table + literal identity +
 per-site certificate; per-site legs run at j = 3..8 — j >= 9 per-site is
 open, envelope-only) and `evidence/new_cluster_envelope.py` (per-level
-envelope closure at j = 7..13). Logs beside them under `evidence/`.
+envelope closure at j = 7..13); both print their transcripts and no log is
+retained.
 
 ## What this does NOT do
 
@@ -141,5 +143,6 @@ it does not touch L526.
 It converts the mixed rung from a one-family result into a **reusable transport
 lemma with an explicit coefficient budget**, and it says something the door does
 not currently record: at area 3 the difficulty is not the number of defects but
-whether their support is connected. Every fully-adjacent cluster of width w dies
-as soon as 2^{2w+1} < (5/4) q_j — at j >= 7 that already covers w <= 3.
+whether their support is connected. At width three (k = 2) the adjacent
+cluster dies by the budget alone at every j >= 7; any wider width needs the
+missing width-dependent lemma named in the Standing block.

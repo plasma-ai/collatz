@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T00:07:18Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:02:50Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/aggregate_clearance_is_ledger_visible
@@ -168,7 +168,7 @@ and already filed as a mechanism at tier 0 (L11(3), L35) — and that input
 refutes *this page's own grammar* as an infinite object, kills every family
 member with unbounded early squares, and empirically pinches the WHOLE family:
 bounded-repetition-demand members were found only at 1-density ≥ ~1/3, outside
-NT's `< 0.29047` window (the rigidity lead's density wall, computational
+NT's `< 0.29049` window (the rigidity lead's density wall, computational
 evidence; whether the pinch is a theorem is posed there). The enemy status is
 therefore: the formal family stands as the walling brick at the ledger,
 ordered-field and finite-cylinder levels — those three bricks are N1-immune by

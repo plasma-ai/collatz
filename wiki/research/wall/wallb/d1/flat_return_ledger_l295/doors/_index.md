@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:57:24Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/wall/wallb/d1/flat_return_ledger_l295/doors
@@ -16,8 +16,9 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/wall/wallb/d1/flat_return_ledger_l295/doors/m2_corridor/_index|m2_corridor/]]: Open door: the funded corridor at M >= 2. FR3 kills M = 1 by the
 integer certificate 124 < 164; at M = 2 the corridor is alive by
-15376 > 13448, and its floor cell is realized by engineered
-witnesses at (19, 30) while natural batteries stay funded-empty.
+15376 > 13448, and engineered witnesses realize funded segments
+at its realized floor cell (19, 30) while natural batteries stay
+funded-empty.
 Whether a divergent tail can walk the corridor is open.
 
 [[research/wall/wallb/d1/flat_return_ledger_l295/doors/nested_quiet_cone/_index|nested_quiet_cone/]]: Open door: the wall statement's residual — a pure-(III)

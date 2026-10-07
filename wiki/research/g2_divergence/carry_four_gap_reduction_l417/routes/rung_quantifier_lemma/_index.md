@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:09Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l417/routes/rung_quantifier_lemma
@@ -21,7 +21,9 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.** Before any bound attempt on
 the DEEP residual, fix WHAT must be bounded. Clause readings
-(cited, never re-proved):
+(cited, never re-proved; L417, L418 and L419 are all refuted as
+written, with tier-0 successors L566, L567 and L568, and the clauses
+below are read as text, not as live warrants):
 
 - [[theory/g2_divergence/L419_coset_minimum_reduction/_index|L419]]
   (MISSING) sets an existential bar for the first increment: any

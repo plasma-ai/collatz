@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T13:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:46Z
 ---
 
 # research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/conductor_cyclotomic_barrenness
@@ -30,13 +30,12 @@ structure, filed as the fence any residue-shaped instrument must read
 before hunting structure in Delta. Tier-0 throughout. Filed on
 [[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573]] because
 the sieve's mechanism (the primitive root z = 2 * 3^{-1}) is the
-machinery this fence prices; L573's row currently carries a
-refuted-as-stated verification verdict (statement/proof-fidelity
-defects; the fixed-cell theorem, interval enclosure, threshold
-arithmetic, and candidate-scope arithmetic survived the attack per the
-verifier's own report) -- this lead is about the corner conductor's
-arithmetic, not L573's statement surface, and consumes nothing from the
-contested clauses.
+machinery this fence prices; L573 stands proved at tier 0 as an
+author-recorded repair of a statement an independent audit refuted as
+stated (its predecessor counterexample is kept on the card's
+refutation page) -- this lead is about the corner conductor's
+arithmetic, not L573's statement surface, and consumes nothing from
+its statement.
 
 Setting: corner cell (K, A) = (205632218873398596256,
 325919355854421968365), Delta = 2^A - 3^K > 0. New corner constants

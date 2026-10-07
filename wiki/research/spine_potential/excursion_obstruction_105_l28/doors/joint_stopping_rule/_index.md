@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T13:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:15Z
 ---
 
 # research/spine_potential/excursion_obstruction_105_l28/doors/joint_stopping_rule
@@ -42,7 +42,7 @@ bookkeeping lives in the (v, t)-transition structure of
 any rule that degenerates back to "stop at t = 1 returns" on 105 mod
 128 dies by L28 itself; a viable rule must genuinely straddle there.
 
-**Machine leg.** `evidence/main.py` (straddle legs) verifies the
-five-block give-back at 105 and the per-point variability of the
+**Machine leg.** L28's `evidence/main.py` (straddle legs) verifies
+the five-block give-back at 105 and the per-point variability of the
 fifth valuation across lifts -- the two facts any joint design must
 navigate.

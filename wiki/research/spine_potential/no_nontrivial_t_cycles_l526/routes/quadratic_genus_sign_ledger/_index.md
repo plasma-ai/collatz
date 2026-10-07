@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:24Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/quadratic_genus_sign_ledger
@@ -54,16 +54,16 @@ the first line rather than an argued exclusion.
 
 ## Reconciliation against the sparse-comb mechanism
 
-The repaired core of
-[[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573]] (read
-live: refuted as stated; its sparse-comb nonintegrality core SURVIVES --
-the conductor-prime mechanism at `p = 17218217` via primitive roots --
-while its interval clause dies) works one PRIME of the conductor at a
+The repaired sieve
+[[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573]] (tier 0:
+its sparse-comb nonintegrality theorem -- the conductor-prime mechanism
+at `p = 17218217` via primitive roots -- stands, while its interval
+enclosure is stated only for the exceptional progressions) works one PRIME of the conductor at a
 time through multiplicative order. This route's congruence lives in the
 quadratic order above the WHOLE conductor at once, and its sign
 constraint (odd-multiplicity split primes) is invisible to any one-prime
-mechanism -- different modulus family, no overlap with the refuted
-clause. The recorded anticorrelation fence on the corner ground (residue
+mechanism -- different modulus family, no overlap with the narrowed
+interval clause. The recorded anticorrelation fence on the corner ground (residue
 coverage cost grows as the words excluded shrink) bears on the
 consumption experiment below: any per-residue certificate this route
 yields must have its cost checked against that fence before it claims

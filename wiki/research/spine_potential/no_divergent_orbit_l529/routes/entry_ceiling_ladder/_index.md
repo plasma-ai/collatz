@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T01:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:28Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes/entry_ceiling_ladder
@@ -35,8 +35,8 @@ The band-D form of seedlessness reads on one rational series at two
 completions: for every n >= 1 and strictly increasing (k_p) with the
 named profile, n + Sigma_p 2^{k_p} 3^{-p} != 0 in Z_2 while the series
 converges in R. The R-side term profile is the grade. The occupancy
-dictionary (read live: L327, L343 and L547 tier 0; L343 and L547 read
-tier 1 as of 2026-09-18): L327 (occupancy criterion and capacity),
+dictionary (read live: L327, L343 and L547 tier 0):
+L327 (occupancy criterion and capacity),
 L343 (dwell cap), L547 (logarithmic corset) convert the band's profile
 into cumulative dyadic occupancy Sigma_{j<=y} V_j of the blocks
 B_j = [2^j, 2^{j+1}): a band realizer at profile f(p) = p^beta forces

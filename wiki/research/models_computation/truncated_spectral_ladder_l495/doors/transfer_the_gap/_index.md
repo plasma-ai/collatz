@@ -4,15 +4,15 @@ desc: |
   Dormant door: transfer the per-rung m = 3 vs m = 5 gap from the
   periodic truncated family to the true aperiodic words. L495
   certifies rate separation at every shared rung, and the placement
-  rows show each periodic interval sitting strictly inside the
-  true-word bracket -- but no periodic-vs-aperiodic inequality is
+  rows show each m = 3 periodic interval at a shared rung sitting
+  strictly inside the m = 3 true-word bracket -- but no periodic-vs-aperiodic inequality is
   claimed. The missing mechanism is the same one L494's
   pin_the_aperiodic_rate door names.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T17:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:45Z
 ---
 
 # research/models_computation/truncated_spectral_ladder_l495/doors/transfer_the_gap

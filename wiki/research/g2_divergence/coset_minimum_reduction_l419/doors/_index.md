@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/doors
@@ -29,7 +29,7 @@ the deep horn, the kernel-pointwise program, and the funnel at
 once. Extreme-value terrain with no precedent of a win; what is
 missing is repulsion, not more structure.
 
-[[research/g2_divergence/coset_minimum_reduction_l419/doors/windowed_table_pass/_index|windowed_table_pass/]]: Open door (cheapest promotion): the 18/18 windowed rung/sign
+[[research/g2_divergence/coset_minimum_reduction_l419/doors/windowed_table_pass/_index|windowed_table_pass/]]: Open door (cheapest check): the 18/18 windowed rung/sign
 table is author-recorded only -- one independent adversarial
 verification pass is owed before any consumer leans on the
 windowed constants; the table is the form the missing bound

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:05:27Z
 ---
 
 # research/g0_cycles/deficit_ledger_trichotomy_l531/leads/translate_family_band_kill
@@ -28,15 +28,16 @@ point by point, and the classifier between them already proved.
 
 **The observation.**
 [[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/_index|L369's
-full_window door names what closing the corner cell's habitable window
-needs: "either the class-tree DP at scale with certified frontier
-accounting, or a new bottom-slice mechanism that kills whole bands
-without enumeration"]] — the completed record beneath it
+full_window door: closing the corner cell's habitable window needs a
+band-killing amplification consuming the first-order candidates'
+structural laws, or a class-tree DP excluding whole classes]] — the
+completed record beneath it
 ([[theory/g0_cycles/L369_corner_slice_2e58/_index|L369, the certified 2^58
 bottom slice: 1,042,488,102 first-order candidates, each excluded by an
 exact-integer DIP or BUDGET certificate]]) kills candidates one at a
-time, and the door puts enumeration to the window top out of reach by
-a factor of about 10^11. This claim's Lemma T is a per-family kill law
+time, and the door records the first-order census through X* as
+between 5*10^11 and 6*10^11 times L369's population (a population
+ratio, not a runtime). This claim's Lemma T is a per-family kill law
 awaiting exactly that population: any classification of bottom-slice
 words into two-block translate directions applies the survivor law
 as-is — every family's survivor set mod a ledger prime p not in {2, 3}
@@ -61,8 +62,8 @@ whole habitable window closes m = 92 outright — the single window
 minimum to, at the one surviving corner cell]], equivalently
 [[theory/g0_cycles/L230_w92_closing_price/_index|the floor raise to X*,
 L230's closing price]] — and a family-level kill mechanism
-is the named alternative to the 10^11-scale enumeration gap recorded
-on the full_window door.
+is the named alternative to the population scale gap recorded on the
+full_window door.
 
 **What it rests on.** Three recorded results, each read at its recorded
 standing: Lemma T and the survivor trichotomy on this claim

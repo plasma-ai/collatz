@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T15:58:11Z
+updated: 2026-10-07T19:58:37Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/doors/windowed_minimum_bound
@@ -36,10 +36,11 @@ conditional transfer sentence of
 refuted as written; the wiring waits on the inventory theorem
 that sentence assumes), and
 [[theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417]]'s
-coset-coherence gap (L417 is refuted as written on its bookkeeping
-assertion, not on this gap, which its qualified successor L566 carries as
-the deep residual). What is missing is a repulsion mechanism: any theorem
-forcing windowed minima to grow.
+coset-coherence gap (L417 is refuted as written, its four-gap core
+included; its re-scoped successor L566 is only a conditional template
+whose DEEP branch assumes a consumer-strength windowed bound). What is
+missing is a repulsion mechanism: any theorem forcing windowed minima to
+grow.
 
 **Ways in (the earlier record's openers, at recorded standing).**
 The transport-recursion induction (bound m_k against m_{k-1}

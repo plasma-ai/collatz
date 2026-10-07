@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T20:12:00Z
-updated: 2026-10-07T08:48:48Z
+updated: 2026-10-07T19:58:34Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation
@@ -48,7 +48,8 @@ corresponding bit-block in the binary repetend of a/D. The bridge
 consumes the literal binary expansion of the orbit datum, so the
 L34-ghost duty is automatic (the ghost has no expansion to consume);
 the equivalence transports cleanly under the 3-twist (consumer (c)
-of the center gate: the L419-side transport package).
+of the center gate: the coset-minimum transport package, refuted as
+written at L419 and carried by its qualified successor L568, tier 0).
 
 ## The two-sided published frontier (explicit for the first time)
 

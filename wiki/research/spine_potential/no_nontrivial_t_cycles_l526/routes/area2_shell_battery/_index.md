@@ -5,13 +5,13 @@ desc: |
   template -- size bound, 3-adic pin, 2-adic pin, CRT join, head-fold --
   measured hit-free on the two-defect stratum, with the posed lift onto
   the straddle residual the two-defect frontier names. The area-2
-  closure itself is owned elsewhere and open-in-repair; this route
+  closure itself is owned elsewhere and open; this route
   carries the architecture, never the closure. Lead language throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:24Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/area2_shell_battery
@@ -24,11 +24,11 @@ updated: 2026-09-05T00:54:50Z
 
 The exclusion-battery architecture on the two-defect stratum, filed as a
 TEMPLATE route: the uniform-in-level closure of the area-2 stratum itself
-exists as [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]] (read
-live: refuted as stated by its commissioned audit -- its Lemma SZ carries
-no derivation and misses by an exact 0.003433 margin -- proposition open
-and hit-free through `j = 8`, repair specification on the owning door),
-and this route never re-proposes it, never cites it as closed. What the
+exists as [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]] (open:
+its earlier dossier was refuted as stated, Lemma SZ underived; the
+repaired dossier is a candidate proof with one audit filed and
+ungraded), and this route never re-proposes it, never cites it as
+closed. What the
 route carries is the battery that measured clean and the lift it poses.
 Tier-0 throughout; tiers read live from `wiki/lemmas.md`.
 
@@ -51,11 +51,11 @@ scans at failure levels.
 
 Any word family built on this template runs the deviation-gap pre-check
 before depth is spent: the caps of
-[[theory/g0_cycles/L575_corner_deviation_gap_fence/_index|L575]] (read live:
-refuted as stated; its orbit laws and corner caps SURVIVE under the
-omitted hypothesis `v_2(n+1) < A`, which is satisfied at the corner cell
-where `n + 1 < 2^74 << 2^A`) -- cited through that repair language, never
-through the original unconditional form. A family whose first block
+[[theory/g0_cycles/L575_corner_deviation_gap_fence/_index|L575]] (tier 0, the
+repaired fence: its orbit laws are unconditional, and its cell
+translation carries the hypothesis `v_2(n+1) < A`, which the corner
+window satisfies since `n + 1 < 2^74 < 2^A`) -- cited with that
+hypothesis, never in an unconditional form. A family whose first block
 position violates the surviving caps is dead at design time.
 
 ## Honest fences (what the template does not establish)

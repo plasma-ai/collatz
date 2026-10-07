@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/anchor_free_zone
 desc: |
-  The anchor free zone (tier 0; both inputs tier-0): every anchor of a
+  The anchor free zone (tier 0; inputs at tiers 0 and 1): every anchor of a
   positive realized orbit obeys 2^{d_r+O_r} <= 3^{O_r}(M+1), so the
   14/41 depth strip, the conductor-floor region, and every
   effective-irrationality face for log2 3 are EMPTY late, each in an
@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T09:02:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:58:38Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/anchor_free_zone
@@ -102,7 +102,7 @@ the named firing control `c_window_cap_3000` and must exit nonzero.
 > residual H1 class — the region `P` is inhabited only at anchors with
 > `O_r <= window(P, M)`. Any exclusion whose entire content is "P is
 > impossible late" is therefore **subsumed**: it excludes nothing the two
-> tier-0 rows above had not already excluded, and it needs no exception
+> ledger rows above had not already excluded, and it needs no exception
 > clause.
 
 Executed windows (`evidence/output/free_zone_test.json`, exact integers):
@@ -111,7 +111,7 @@ Executed windows (`evidence/output/free_zone_test.json`, exact integers):
 |---|---|---|---|---|---|
 | `3^{41 O} < 2^{55 d}` (the 14/41 strip) | `O < 1.6763·log2(M+1)` | 16 | 33 | 66 | 166 |
 | `2^d > 3^O` (the conductor floor) | `O < log2(M+1)` | 9 | 19 | 39 | 99 |
-| `d/O > L3 - 1/10` | `O < 10.3·log2(M+1)` | 10 | 21 | 43 | 110 |
+| `d/O > L3 - 1/10` | `O < (10/9)·log2(M+1)` | 10 | 21 | 43 | 110 |
 | `d/O > L3 - 1/2` | `O < 2.0·log2(M+1)` | 19 | 38 | 79 | 199 |
 | `d/O > L3 - 9/10` | `O < 10·log2(M+1)` | 96 | 197 | 397 | 997 |
 
@@ -172,11 +172,12 @@ requiring super-linear clearance growth in `O_r` is refuted before it is assesse
    never a floor: H1 asks for `d_r -> infinity`, which the free zone permits
    (it only forbids `d_r` from outrunning `(L3-1)O_r`). Its whole use is as a
    gate on candidate exclusions.
-3. **No new mathematics is claimed.** Both inputs are tier-0 rows; the
-   composition is three lines. `surplus_demand_law`'s self-audit already
-   records the general principle ("the law's demand follows from the LOCK
-   alone … adds no purchase on realized divergent orbits"); this lead makes
-   that principle executable and quantitative.
+3. **No new mathematics is claimed.** Its inputs are L308 (tier 0) and
+   L521 (tier 1); the composition is three lines.
+   `surplus_demand_law`'s self-audit already records the general principle
+   ("the law's demand follows from the LOCK alone … adds no purchase on
+   realized divergent orbits"); this lead makes that principle
+   executable and quantitative.
 4. The `y = x+1` coordinate used in the lemma is the same sign-site the
    ladder's other leads use (`+1` enters as the `ω_N 2^N` carry injection);
    the ceiling is exactly the statement that the `+1` cannot help the value

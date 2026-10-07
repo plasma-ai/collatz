@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T22:34:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:58:37Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/zero_read_depth_persistence
@@ -332,8 +332,9 @@ of the `524,287` nonzero residues read somewhere (`14,591` of them on the
 keyhole cosets — the `7,955 + 6,636` reading points of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/endpoint_height_reach/_index|endpoint_height_reach]]
 clause 10's census — the rest on other-coset or non-unit bases), and none of
-the `524,287` at its lowest set bit.  The converse in clause 2 is
-computational evidence on six rungs.  No claim that the completion-reading
+the `524,287` at its lowest set bit.  The measured cover facts in clause 2 are
+computational evidence on six rungs; the converse itself is clauses 2a/2b.
+No claim that the completion-reading
 relation is L568's residual-orbit reading — that identification fails for the
 local relation, as
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/orbit_selection_functional/_index|orbit_selection_functional]]

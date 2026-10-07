@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:55:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:38Z
 ---
 
 # research/models_computation/first_dip_automata_l496/doors/refute_the_certification
@@ -21,32 +21,35 @@ updated: 2026-09-05T00:54:50Z
 
 **Attack surface.** Four layers could hide an error. (1) The
 sweep: a single wrong ray threshold or piece bound corrupts one
-class at one level; the evidence's mutation leg shows the
-two-route isomorphism catches a nulled fresh class, and the
-independent event route never shares fold data with route 1.
+class at one level; the two C9 routes share the sweep, the level
+builder and the minimizer, so their isomorphism cross-checks the
+fold algebra, not the whole pipeline (the card's review, F7), and a
+live single-class error at the top levels is caught only by the
+size table (F1).
 (2) Minimization: a minimizer that merges inequivalent states
 changes languages while keeping sizes plausible -- an actual
 defect of this shape was caught during authoring by the two-route
-cross-check on (5,+1) at level 5, which is the strongest
-single reason to rely on C9's design. (3) The encoding bridge:
+cross-check on (5,+1) at level 5; a minimizer shared by both
+routes is outside what C9 can catch. (3) The encoding bridge:
 acceptance of a padded or empty word, or of n = 1, would break the
 arithmetic transfer; canonicity rejections are checked explicitly.
 (4) The identity layer: C13 ties the g vector to the independently
 published survivor tables, so drift-layer corruption must falsify
-a table match; the mutation leg confirms one perturbed entry
-breaks it.
+a table match (the N3/N5 values are evidence literals, recomputed
+and confirmed by the review, F2; of the three mutation legs the
+review counts one real sensitivity check, F6).
 
 **What a fresh verifier should do.** Re-derive the per-class
 affine data from the map definition (not from the sweep), rebuild
 minimal automata with a different minimizer (Brzozowski or
-Hopcroft against this page's Moore), decide emptiness and
+Hopcroft against the evidence's Moore), decide emptiness and
 disjointness with own products, re-simulate every recorded
 witness, and recompute the staircase from integer powers. All of
 that is a few hundred lines against a fixed statement; the family
 is small enough that full independence is cheap. Spot risks worth
 attention: the C10c disjointness product checks cover spot pairs
-only (the full claim rests on the set-algebra argument in the
-_proof.md), and the recorded shortest witnesses are data with
-non-unique tie-breaks (check bit lengths, not integers). Status:
+only, (i, K) for i in {1, ..., 10, K - 1} (the full claim rests on
+the set-algebra argument in the _proof.md), and the recorded
+shortest witnesses are data with non-unique tie-breaks (check bit lengths, not integers). Status:
 open attack surface documented; no refutation attempt has
 succeeded against any layer.

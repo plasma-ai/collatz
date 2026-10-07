@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:02Z
 ---
 
 # research/g2_divergence/div/run_count_law_kernel_l348/leads/one_calculus_three_consumers
@@ -141,8 +141,8 @@ concrete.
 **Fence.** Navigation and possibility only: nothing here moves standing,
 asserts a tier, or weakens any cited fence. L536's warrant stays outside the
 tree until its recomputation is run and audited; the L494/L495 standings
-(tier 0; as of 2026-09-18 they read tier 1) cover those claims' own
-statements, never L536's corridor cocycle; multiblock_pinning's H_ub(D) gate
+(tier 0) cover those claims' own statements, never L536's corridor
+cocycle; multiblock_pinning's H_ub(D) gate
 and normalization guard bind any transported count as written; L328's
 provenance grade travels with any consumption of L413's cap at j >= 4500,
 where the claim rides L328's leg alone; the exact integer chain walk plus the

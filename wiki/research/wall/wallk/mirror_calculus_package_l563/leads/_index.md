@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T12:54:01Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/wall/wallk/mirror_calculus_package_l563/leads
@@ -21,10 +21,9 @@ updated: 2026-09-05T00:54:50Z
 chain's one-step renewal kernel", but nothing accessible defines
 the chain, a maximal depth-two run, or the class names L/X/x/S;
 the clause is filed as a self-contained 2-adic lemma with the
-names as labels. Bonus theorem: the uniformity hypothesis is
-irreducible — the law fails on every refinement of the entry
-stratum — so pointwise or sub-stratum use of NK is walled by a
-theorem.
+names as labels. The uniformity hypothesis is load-bearing: the
+law fails on the displayed mod-32 refinements, though some proper
+2-adic refinements preserve it.
 
 [[research/wall/wallk/mirror_calculus_package_l563/leads/sbc_criterion_reconstruction/_index|sbc_criterion_reconstruction/]]: Open lead: the source's SBC refutation ("round-2 Criterion SBC is
 unsatisfiable on the ledger-compliant family G^k1 F G^k2") cannot

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:28:46Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/models_computation/dk_exactly_regular_l20/doors
@@ -38,7 +38,7 @@ Walled by the exactness of the threshold decomposition
 [[research/models_computation/dk_exactly_regular_l20/doors/state_complexity_growth/_index|state_complexity_growth/]]: Dormant door: characterize the growth of the minimal D_k state
 counts. The nine even-k data points grow about x1.8 per two
 levels — exponential but far below the 2^k trie bound — and odd-k
-minimal sizes are not claimed anywhere. Open program: minimal
+minimal sizes are not claimed (a reviewer harness computes them). Open program: minimal
 sizes at odd k, counts beyond k = 18, and a structural account
 (which classes share comparators, how the Beatty dip levels of
 L21 shape the state count) turning the observed rate into a

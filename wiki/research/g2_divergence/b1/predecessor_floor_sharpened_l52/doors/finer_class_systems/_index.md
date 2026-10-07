@@ -7,12 +7,13 @@ desc: |
   classes mod 27) and k = 4 (54 classes mod 81) graduated to the
   rung claims L148 and L149. k >= 5 systems are unbuilt: class count
   triples per level while the certified increment decays ~0.37x per
-  rung, and the untruncated ladder converges to ~0.65-2/3.
+  rung, so the certified ladder plausibly flattens below the
+  untruncated Krasikov-Lagarias ladder (gamma_11 ~ 0.842).
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T20:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:57Z
 ---
 
 # research/g2_divergence/b1/predecessor_floor_sharpened_l52/doors/finer_class_systems
@@ -53,5 +54,5 @@ negative around k = 6-7 — the certified route flattens well below
 the untruncated ladder's own limit. This door therefore offers
 diminishing returns for the FLOOR EXPONENT program; it stays dormant
 rather than walled because each further rung is still a finite,
-mechanical build with positive (if shrinking) certified gain at
-k = 5.
+mechanical build whose certified gain at k = 5 is extrapolated to
+stay positive, if shrinking.

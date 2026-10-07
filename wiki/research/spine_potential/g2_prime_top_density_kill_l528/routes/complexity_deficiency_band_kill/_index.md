@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T13:17:36Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:51Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/complexity_deficiency_band_kill
@@ -259,7 +259,8 @@ parity word; the escape-demand comparison (`p(32)` more than 700x below
 aligned six-cell factors and `p(36) = 991` against the periodic
 member's `p = 11`). Every check is exit-determining and
 mutation-audited. The leg measures complexity; it does not prove the
-subexponential ceiling — that is the owed leg, named above.
+subexponential ceiling — that proof is the candidate theorem at
+`evidence/e3_band_ceiling/`.
 
 ## Lens
 

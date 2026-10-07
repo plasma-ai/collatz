@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T21:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:43:11Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/mechanical_pad_z_exposure
@@ -187,8 +187,7 @@ refinement closes the face — are recorded on
 [[research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_div/_index|h2_cap_div]].
 
 **Honest limits.** Per-rung, per-window-family computation plus cited
-rows read at their live ledger tiers (L261 tier 0; as of 2026-09-17 it
-read tier 2); none of it touches (R-a) itself. The exclusion binds the
-slow witness family (pads = prefixes/shifts of the canonical word at
+rows read at their live ledger tiers (L261 tier 0); none of it touches (R-a) itself. The exclusion binds
+the slow witness family (pads = prefixes/shifts of the canonical word at
 intercept 0). Nothing here advances SC_HIRC itself; it maps the
 countermodel space.

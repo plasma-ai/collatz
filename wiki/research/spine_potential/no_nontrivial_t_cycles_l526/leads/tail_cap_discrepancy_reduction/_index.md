@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T08:14:18Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:04:49Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction
@@ -72,7 +72,7 @@ it on every word and every split of five cells.
 
 - *Floor.* `S(P) >= 3^f - 2^f`: the cell-`(f,n)` spectrum minimum, attained
   at `q_i = i` and summing geometrically. This is carried by L2(c)'s left
-  inequality (tier 0 — read live) at the prefix cell, and equally by
+  inequality (tier 1 — read live) at the prefix cell, and equally by
   L371(ii)'s spectrum bottom (tier 0); it holds for every prefix word,
   whether or not `q_0 = 0`.
 - *Band.* `S(w) = xΔ <= (767/500) 3^K` for every live corner target — the

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T11:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:02:49Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes/residual_region_map
@@ -188,12 +188,13 @@ above.
 reading: the G1 leg — links 1–5 as they bear on L527; the G2' bookkeeping
 (link 6) belongs to the other horn. Three riders:
 
-1. **Link 2's standing, read live:** L601 is proved tier 0 AND carries a
-   fidelity-defect return of record (disclosure seam; math core
-   survived). The panel's transport-is-verbatim claim rides L601's card;
-   until the seam repairs and a verify pass moves the row, the chart's
-   link 2 INFORMS navigation and supports nothing — consistent with the
-   panel's own tier honesty, made explicit here.
+1. **Link 2's standing:** L601 is proved tier 0; an independent pass
+   adjudicated its pre-repair card refuted-as-stated on two defects, both
+   since repaired (core proposition survived), and the repaired card's
+   re-verification and its kernel fidelity audit are owed. The panel's
+   transport-is-verbatim claim rides L601's card; until a verify pass
+   moves the row, the chart's link 2 INFORMS navigation and supports
+   nothing — consistent with the panel's own tier honesty.
 2. **Link 3's mint (owner: the L527 program) is acknowledged as this
    program's debt** — the trichotomy/discharge mint remains to be made; it
    rides this program's roadmap, not silently.

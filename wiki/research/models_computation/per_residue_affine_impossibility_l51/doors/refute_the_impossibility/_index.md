@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:42Z
 ---
 
 # research/models_computation/per_residue_affine_impossibility_l51/doors/refute_the_impossibility
@@ -78,3 +78,8 @@ AP-image gcd bookkeeping and the group fact -1 in <2> mod 3^B --
 are exactly right and are re-checked by `evidence/main.py` on every
 run. Reopening this door means exhibiting a SAT instance inside the
 covered class, and the proof says there is none.
+
+No record of the sweeps above is retained in this repository; the
+retained machine leg is the claim's `evidence/main.py` grid (moduli
+{1, 2, 3, 4, 6, 8, 12}, N0 in {1, 65}, both D and D'), and the
+instances are corroboration only -- the proof stands without them.

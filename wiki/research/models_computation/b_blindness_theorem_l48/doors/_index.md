@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:43:53Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/models_computation/b_blindness_theorem_l48/doors
@@ -17,7 +17,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/models_computation/b_blindness_theorem_l48/_index|..]]
 
 [[research/models_computation/b_blindness_theorem_l48/doors/mirror_scope/_index|mirror_scope/]]: Dormant door: the exact scope boundary between the two
-b-blindness results in the corpus -- this page's blindness of the
+b-blindness results in the corpus -- L48's blindness of the
 survival COUNTING structure versus the spine-side kill of b-blind
 descent CERTIFICATES -- and the program of mapping which other
 coefficient-layer constructions the same negation-mirror

@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:45Z
 ---
 
 # research/wall/wallb/d2_d3/four_family_farkas_l196/doors/unrestricted_u_rebasing
@@ -25,8 +25,8 @@ templates. The committed counter-instantiation shows the scope is
 real: over U' = U_PRIMARY + {x+2} the j = 1 jump-x1 family has
 D_{x+2} = -(t+1) growing with t, and the Farkas system no longer
 closes (the first combination leaves alpha(L3 - 1) <= beta_{x+2},
-free-positive). This is the family-tuned-observable genre recorded on
-L167 as its erratum F-D1-BN1.
+free-positive). This is the family-tuned-observable genre that L167
+records as its window-length-tuned (scale-tuned) form exclusion.
 
 **The route.** Re-base the jump families: at j >= 2 the x + 2 read of
 the jump-x1 family is constant again (machine-checked on the

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T09:15:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:06:17Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l416/routes/plus_side_linear_cone_occupancy
@@ -50,10 +50,9 @@ box-scoped maxima, not global champions -- the evidence leg also certifies
 a 142-step STRIP(3) ride from x_0 = 4143031 -- and the leg exhausts the
 stated boxes and checks the ledger and cone at every witness prefix.
 
-**The implication.** Via the earlier record's dyadic-block occupancy clause
-(registry row L325(c), quoted at its recorded standing -- re-cite the live
-ledger row before consuming), an in-strip-forever plus ride is forced into
-positive-fraction occupancy of dyadic blocks. The forcing is a windowed
+**The implication.** Via the dyadic-block occupancy clause L325(c) (proved,
+tier 1), an in-strip-forever plus ride is forced into positive-fraction
+occupancy of dyadic blocks. The forcing is a windowed
 capacity pigeonhole on the cone itself. Write L3 = log2 3,
 lam = 2^(-2B)/(3 L3), mu = 2^(2B)/(3 L3), so that the displayed cone reads
 

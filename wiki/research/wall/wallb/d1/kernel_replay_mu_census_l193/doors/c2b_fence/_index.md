@@ -1,17 +1,17 @@
 ---
 name: research/wall/wallb/d1/kernel_replay_mu_census_l193/doors/c2b_fence
 desc: |
-  Open door: C2'b — pair-claimed upstream, checked nowhere at
-  r >= 4. Its residue shift 3^(r-1) = 27 exits every exponent
-  range this census can enumerate, so the complete-in-range table
-  can neither support nor refute it. Any consumer of C2'b must
-  bring its own verification; this row's completeness is exactly
-  E <= 20.
+  Open door: C2'b — beyond this census's reach at r >= 4 (proved
+  separately for r <= 6 in L224). Its residue shift 3^(r-1) = 27
+  exits every exponent range this census can enumerate, so the
+  complete-in-range table can neither support nor refute it. Any
+  consumer of C2'b must bring its own verification; this row's
+  completeness is exactly E <= 20.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T02:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:50Z
 ---
 
 # research/wall/wallb/d1/kernel_replay_mu_census_l193/doors/c2b_fence
@@ -27,7 +27,11 @@ modulo 3^r. C2'b is a different animal: it is pair-claimed (a
 statement about paired classes under a residue shift of 3^(r-1)), and
 at r = 4 the shift is 27, so any exponent window in which the pairing
 could be observed lies beyond E = 20 — outside everything this row
-enumerates. The fence is stated loud because the census is complete
+enumerates. C2'b has since been proved for every r <= 6 at q = 3, both
+directions
+([[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]], proved,
+tier 0); that proof is separate work, not verification inherited from
+this census, and r >= 7 stays open. The fence is stated loud because the census is complete
 in range and completeness invites over-reading: a reader who sees
 every cell verified may assume every adjacent claim inherited the
 verification. It did not.

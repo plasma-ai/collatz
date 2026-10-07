@@ -5,13 +5,15 @@ desc: |
   period-deep, far from the anchored windows -- the center gate
   splits into an anchor-local zone controlled unconditionally by
   size forcing and transport, and a generic-offset zone where the
-  missing repulsion actually lives. Tier-0 lead material.
+  missing repulsion actually lives. In the corrected dlog coordinate
+  the principal witness is anchor-local and that prediction fails.
+  Tier-0 lead material.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:43:26Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/window_zone_localization
@@ -37,7 +39,8 @@ the floors provably cover only a ~log2(D)/ord fraction of offsets.
 accidental-smooth-remainder question of
 [[research/g2_divergence/coset_minimum_reduction_l419/routes/planted_sunit_avoidance/_index|planted_sunit_avoidance]];
 every pinned counterexample (the unwindowed FALSE witness, the
-principal hover coset) lives here.
+principal hover coset) lives here in the offset-zero coordinate; the
+dlog-boundary resolution below corrects this.
 
 **Falsifiable prediction.** Every witness the earlier record pinned
 sits at offset far exceeding log2(D * D_prev) from every 3-adic

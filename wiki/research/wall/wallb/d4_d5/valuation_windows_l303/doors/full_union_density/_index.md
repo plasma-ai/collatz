@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T03:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:05:00Z
 ---
 
 # research/wall/wallb/d4_d5/valuation_windows_l303/doors/full_union_density
@@ -30,8 +30,9 @@ O_theta = union over M of O_{theta,M}, where the onset layer
 O_{theta,M} demands v_p(c_w(word_m(x))) >= theta m for ALL m >= M.
 What is the natural density of O_theta?
 
-**What is proved.** Each layer sits inside V_theta(m) for every
-m >= M, so by the pairing bound upper density(O_{theta,M}) <= 1/2
+**What is proved.** (L303 is proved, tier 0, stale: its verification
+is marked stale through refuted L204.) Each layer sits inside V_theta(m) for
+every m >= M, so by the pairing bound upper density(O_{theta,M}) <= 1/2
 uniformly in M; and the exact census pins layer shares at computed
 depths (for theta >= 1/22, every layer with M <= 44 has upper
 density <= 703693093818/2^44 at (p, j) = (5, 2), q = 3 -- the exact

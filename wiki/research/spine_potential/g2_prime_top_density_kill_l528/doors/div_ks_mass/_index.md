@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:49Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors/div_ks_mass
@@ -22,8 +22,7 @@ updated: 2026-09-05T00:54:50Z
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683's reciprocal-sum floor]]
 (tier 0) with
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325(e)'s forward tame-face exclusion]]
-(tier 1 in the live ledger; the row read tier 1 until 2026-09-18T00:26:09Z,
-when it was lowered, and tier 0 as of 2026-09-18T09:03:29Z) rules out
+(tier 1) rules out
 divergent orbits with cofinally tame bounded-depth anchors.
 The composition is recorded on the author-recorded
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]

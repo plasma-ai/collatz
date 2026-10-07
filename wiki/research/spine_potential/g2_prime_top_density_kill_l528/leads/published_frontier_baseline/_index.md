@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T16:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:58:38Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline
@@ -71,13 +71,13 @@ touching these objects is read against.
 - **(f) Ones-ratio constraints on divergent orbits.** Published:
   Lagarias 1985 relation (2.31) (divergent integer orbits have
   lim inf h/ℓ ≥ log₃2; asserted without printed proof) and Monks–Yazinski DM 275 (2004) Theorem
-  2.7(b) (the same bound on all of Q_odd). UNPUBLISHED and unaudited:
-  López–Stoll arXiv 2101.12747 Theorem 1 (equality: lim h/ℓ exists
-  and = log₃2 for divergent rational orbits; caution: the print asserts
-  a lower limit (underlined lim), liminf h/ℓ = log₃2, not the existence
-  of a limit — statement checked against the arXiv print on
+  2.7(b) (the same bound on all of Q_odd). UNPUBLISHED (unrefereed):
+  López–Stoll arXiv 2101.12747 Theorem 1 (equality of the lower limit,
+  liminf h/ℓ = log₃2, for divergent rational orbits; the print's
+  underlined lim is a lower limit, not the existence of a limit —
+  statement checked against the arXiv print on
   [[../library/lopez_stoll_2021_divergent_rational_orbits/theorem_1|the card's Theorem 1 page]],
-  proof not verified) — carried at manuscript
+  whose proof is audited and disputed in the corpus) — carried at manuscript
   standing on
   [[research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|lopez_stoll_criticality_import]],
   whose audit obligation governs any use. No published row exceeds

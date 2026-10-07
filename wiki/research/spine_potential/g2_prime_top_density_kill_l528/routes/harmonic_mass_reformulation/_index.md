@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T10:25:06Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:08:14Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/harmonic_mass_reformulation
@@ -50,7 +50,7 @@ import-lane program, ranked below the map of record.
    cofinally-tame antecedent: a divergent orbit **with infinitely many
    W-tame times** has divergent reciprocal sum. The link is correct
    only FaceDIV-scoped (the face's own CT conjunct discharges the
-   antecedent) and must carry it. The corrected sentence is the quoted one.
+   antecedent) and must carry it, as chain entry 1 below now states.
 2. **The destination is already held.** The route's target — FaceDIV
    empty for every window — is HELD BY CITATION on the map of record
    (L683 + L325(e), the entry-3 closure of
@@ -89,8 +89,9 @@ foreign counting tools fire on the shell).
 
 1. HELD —
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-   (proved, tier 1 read live): on every divergent orbit the selected odd
-   tail points are pairwise distinct with divergent reciprocal sum. This
+   (proved, tier 1 read live): a divergent orbit with infinitely many
+   W-tame times (the FaceDIV CT conjunct) has pairwise distinct selected
+   odd tail points with divergent reciprocal sum. This
    is the input carrying real content in the bridge; the evidence's
    all-odd mutation control convicts any attempt to drop it (growth and
    eventual `S_B`-membership alone do not imply it — the mutated

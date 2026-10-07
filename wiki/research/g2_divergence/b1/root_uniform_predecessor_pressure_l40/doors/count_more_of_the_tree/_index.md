@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T20:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:05:35Z
 ---
 
 # research/g2_divergence/b1/root_uniform_predecessor_pressure_l40/doors/count_more_of_the_tree
@@ -45,10 +45,12 @@ tree in three ways, and each is an explicit refinement direction:
 area:
 [[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52]] (k = 2,
 theta = 27/64, the class-system realization of this door's direction
-1) and its higher rungs L148 (k = 3, theta = 149/256) and L149
-(k = 4, theta = 41/64) -- each a claim with its own exact-rational
-Perron certificate. (Remaining rung links are woven as the rungs
-land in this area.)
+1) and its higher rungs
+[[theory/g2_divergence/b1/L148_kl_ladder_rung3/_index|L148]] (k = 3,
+theta = 149/256) and
+[[theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149]] (k = 4,
+theta = 41/64) -- each a claim with its own exact-rational Perron
+certificate.
 
 **What remains.** Directions 2 and 3 are cheap multiplicative-constant
 gains at fixed theta (they cannot move the exponent past the class

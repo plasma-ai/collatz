@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-09-11T23:16:00Z
-updated: 2026-09-11T23:41:47Z
+updated: 2026-10-07T20:02:47Z
 ---
 
 # research/g0_cycles/corner_slice_2e58_l369/doors/full_window/leads/finite_band_depth2
@@ -286,7 +286,7 @@ follows from this result.
 
 ## Held links, provisional premises, gaps
 
-- **Held (tier 0).** L2's cycle equation, consumed at the last step of the
+- **Held (tier 1).** L2's cycle equation, consumed at the last step of the
   proof.
 - **Held (tier 0).** L369: the first-order class `x == -1 mod 2^{r+1}` of band
   `r`, the crossing expansion with nonnegative terms, and the tie-audited

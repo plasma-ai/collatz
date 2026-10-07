@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T07:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:42:36Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction
@@ -141,7 +141,7 @@ nothing on the other three.
   sign the bit is constant across components, so it supplies no
   component-separating coordinate beyond the itinerary data; across
   the twin swap it is sharp and cannot be deleted. The classification
-  leaves the cell open: L586 has not survived an independent pass; two
+  alone leaves the cell open; two
   shortcut derivations of the walling are dead on the record (the
   [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/routes/finite_resolution_blindness_walling/_index|finite-resolution
   blindness route]] on the door's own shelf, and "classify harder,"

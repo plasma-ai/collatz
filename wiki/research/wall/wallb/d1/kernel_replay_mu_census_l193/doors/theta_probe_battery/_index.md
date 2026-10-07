@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-24T15:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:50Z
 ---
 
 # research/wall/wallb/d1/kernel_replay_mu_census_l193/doors/theta_probe_battery
@@ -56,7 +56,7 @@ column absorbs ~93 percent of the critical violation at length 3;
 (iii) the twin lane's thetas differ by an order of magnitude on
 the same grid geometry, and depth REVERSES the trend between
 signs; (iv) the reindex substitution
-mu_-(r, E) = mu_+(r, E + 3^(r-1)) reproduces the entire twin
+mu_-(r, E + 3^(r-1)) = mu_+(r, E) reproduces the entire twin
 battery EXACTLY (an identity consumed from L224's terrain, not a
 fit); (v) full-period cycle rows are one-row dual certificates
 (occupation atoms) pinning the twin LP's violation strictly

@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:06:09Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/doors/scope_fence_overlap
@@ -20,6 +20,13 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open.**
+
+**Standing.** The reduction this door serves,
+[[theory/g2_divergence/L419_coset_minimum_reduction/_index|L419]], is refuted
+as written; its successor
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]] was in turn
+refuted as stated in verification and stands at tier 0. The seams below are
+read from L419's text, not from a standing reduction.
 
 **The gap.** Two seams in the reduction's scope, carried verbatim
 from the record. First, the hover wall's locked-block conductors

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T22:46:36Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:59:06Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/transfer_gap_complement_atlas
@@ -31,8 +31,8 @@ pd-guard violation mutation.
 ***
 
 **Status: open. Tier 0 throughout; consumed at live tiers: L577
-(tier 1), L578, L596, L600, L601, L610–L614 (tier 0), L379 (tier 1,
-fenced to the hop identity). The machine face is
+(tier 1), L578, L596, L600, L601, L610, L612–L614 (tier 0), L611 (tier 1),
+L379 (tier 1, fenced to the hop identity). The machine face is
 [evidence/probe_complement.py](evidence/probe_complement.py) — 25 finite
 checks, exact integers, stdlib only, exit 0 = green, including the
 direct saturation-word collapse identity with a firing mutation

@@ -11,7 +11,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:05:51Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads/ladder_step_closure
@@ -54,9 +54,8 @@ Hence q divides gcd(K,I), so gcd(K,I)=1 forces 3 in H.  The antecedent fires at
 (84,53), where I=32.  It fails at (149,94), where I=1920 and gcd(94,I)=2;
 there q=2 exactly.  Indeed 343 divides D, ord_343(2)=147, and
 3^147=-1 mod 343, proving 3 not in H, while 9 is a checked power of 2 modulo
-D.  The previous prose that every computed 3-index collapses to an anchor
-translation is therefore false at (149,94) and is replaced by this
-conductor-by-conductor statement.
+D.  So not every computed 3-index collapses to an anchor translation: the
+statement holds conductor by conductor and fails at (149,94).
 
 **Upgrade.** The closure criterion has been checked at every currently
 computable step.  The open piece is a general proof that the transported twist

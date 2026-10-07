@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T15:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:08Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/polynomial_value_divisibility_at_two
@@ -31,7 +31,7 @@ stated here.
 
 Set f(x) = x^A - (x+1)^K and, for a positive word w with odd-step
 positions q_j, F_w(x) = sum_{j=1}^{K} (x+1)^{K-j} x^{q_j}. Then via L2
-(tier 0, read live from `wiki/lemmas.md`) the corner closure demand is
+(tier 1, proved) the corner closure demand is
 EXACTLY: f(2) | F_w(2) for some admissible w. Implication direction:
 equivalent. Bridge obligation: zero — the identity is the cycle
 equation itself evaluated at x = 2, with 3 = 2 + 1 carrying the +1 as

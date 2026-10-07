@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:05:06Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:15:08Z
 ---
 
 # research/wall/wallk/slack_frontier_law_l262/doors
@@ -20,8 +20,8 @@ sigma_fail(r) reduces exactly to the growth of the cheapest
 INTO-u spines B_u(r) over the beater anchor sets, both signs.
 The executed increments wobble irregularly (c = -1: 3,2,2,2,2,1;
 c = +1: 4,1,1,2,3,2, no period visible), a constructive floor
-B_u(r+1) >= B_u(r) + 1 holds, and widening-vs-collapse is the
-sign of (spine growth - s). No growth law, no mechanism.
+B_u(r+1) >= B_u(r) + 1 holds on doubly-defined cells, and
+widening-vs-collapse is the sign of (spine growth - s). No growth law, no mechanism.
 
 ***
 

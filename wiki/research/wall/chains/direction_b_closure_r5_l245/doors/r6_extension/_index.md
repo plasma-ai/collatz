@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T20:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:07:27Z
 ---
 
 # research/wall/chains/direction_b_closure_r5_l245/doors/r6_extension
@@ -23,9 +23,9 @@ updated: 2026-09-05T00:54:50Z
 **Status: walled** (by theorem: the r = 6 question this door named is
 closed by [[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]]).
 
-**The approach.** At the moment this claim landed, C2'b was open
-exactly at r >= 6, and the claim's own Lemma R + Theorem V had
-transformed the question at each fixed r into a finite procedure:
+**The approach.** L245 leaves C2'b open exactly at r >= 6, and the
+claim's own Lemma R + Theorem V transform the question at each fixed
+r into a finite procedure:
 build the exact V-table at period 2 3^{r-1} with a prefix cap
 justified against V_max; census the strip E <= log2 V_max(r); close
 each very-high non-bar class by the sharpened floor, the 2 3^r lattice
@@ -41,8 +41,7 @@ at E <= 15, censuses the strip, and closes all five very-high non-bar
 windows — 11 lattice candidates, every one peel-certified a non-word;
 the cascade branch is never reached. C2'b is thereby a theorem at
 q = 3 for all r <= 6, both directions, uncapped. There is nothing left
-of this door's question at r = 6, and neither answer was presumed on
-the way in: the procedure was run as an honest dichotomy.
+of this door's question at r = 6.
 
 **What survives the wall.** The residual moved, it did not vanish:
 C2'b at r >= 7 is open exactly, and what is missing is a uniform-in-r

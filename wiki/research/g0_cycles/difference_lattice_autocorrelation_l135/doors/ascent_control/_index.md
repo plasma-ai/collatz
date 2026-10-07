@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T16:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:03:40Z
 ---
 
 # research/g0_cycles/difference_lattice_autocorrelation_l135/doors/ascent_control
@@ -28,8 +28,7 @@ log_2 A <= f(m, K) on the all-element spread A = x_max/x_min of a
 nontrivial positive T-cycle, with f sublinear in K/m. Any such bound
 collapses the exponential ceiling family K < c(m)*m*delta^m (the
 Simons--de Weger/Hercher ladder shape, delta = log_2 3) to
-K = O(m*(log K + f(m, K))) -- already through the minima-spread
-ceiling of
+K = O(m*(log K + f(m, K))) -- already through
 [[theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116's minima-spread
 ceiling]] (since the minima spread R satisfies R <= A), or
 equivalently through

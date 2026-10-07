@@ -15,7 +15,7 @@ sources: []
 research_state: ready
 review_status: reviewed
 created: 2026-07-30T05:41:20Z
-updated: 2026-10-07T15:41:20Z
+updated: 2026-10-07T19:43:04Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import
@@ -109,8 +109,7 @@ ledger records that tier.
 - **Cofinally-tame side, no L393 clause consumed:**
   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0) with
   [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-  (tier 1 in the live ledger; it read tier 1 until 2026-09-18T00:26:09Z, when
-  it was lowered, and tier 0 as of 2026-09-18T09:03:29Z) gives that no
+  (tier 1) gives that no
   divergent positive orbit is cofinally tame, so the whole cofinally-tame side
   of the divergent-orbit partition is empty on those two rows alone — the DIV
   face of [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]

@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:02:51Z
 ---
 
 # research/g2_divergence/b1/b_floor_theta4_l191/leads/tree_search_fence_bypass
@@ -54,8 +54,8 @@ successor must deliver: C-native predecessor counting, root-uniform
 explicit rational constants, K = 1, even roots covered]]. And the
 consumption side is already in place: the join is the two-line
 Step 4' that
-[[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104's Remark 1
-pre-authorizes for every new rung]], with
+[[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104's
+template re-runs at every new rung]], with
 [[theory/g2_divergence/b1/L81_power_law_size_floor/_index|L81's
 floor-agnostic mod-3 bridge]] consumed verbatim as at every rung --
 a re-certified tree-search rung above 41/64 lifts this claim to a
@@ -111,8 +111,7 @@ the tree enumeration and weight ledger are integer combinatorics,
 and the Chernoff step needs only a certified evaluation at one
 rational cutoff alpha -- filed as a new counting-rung claim at the
 L149 interface; that executed probe would make this a developed route.
-Then this claim's Step 4' fires exactly as its standing prose
-pre-authorizes.
+Then this claim's Step 4' re-runs at that rung as it did at L149's.
 
 **Fences.** Navigation and possibility only: nothing consumed, no
 statement touched, no probe run; the rung-five fence stands untouched

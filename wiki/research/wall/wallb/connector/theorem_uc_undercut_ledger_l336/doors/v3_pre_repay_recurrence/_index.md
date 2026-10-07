@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:02:46Z
 ---
 
 # research/wall/wallb/connector/theorem_uc_undercut_ledger_l336/doors/v3_pre_repay_recurrence
@@ -63,10 +63,8 @@ paragraph claims no reduction to or from any transcendence
 statement; it records why the residual resists the calculus that
 produced it.
 
-**Recorded frontier (the earlier record's standing; consult before fresh
-work here).** The earlier record's work across the faces of this
-residual moved it substantially; its typing theorem is now filed as the
-sibling claim
+**Recorded frontier (consult before fresh work here).** The typing
+theorem for this residual is filed as the sibling claim
 [[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]] (AM-3:
 past an explicit threshold every arrival mantissa is the CANONICAL
 representative of its word-determined 3-adic class -- the residual
@@ -83,7 +81,7 @@ structural" demand encodes); the same demand ledger's exit horizon
 (X-5: Lambda -> infinity along any infinite anchor chain on
 distinct-value orbits) and Baker-dark-anchor lemma (deep anchor
 chains eventually invisible to every Baker-genre floor) type which
-surfaces remain visible. (2) The ROUND-4 CONSTRAINT SET (filed as
+surfaces remain visible. (2) The CONSTRAINT SET (filed as
 [[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]](b)--(d)
 at tier 0): the residual restated against proved
 constraints (R1)-(R5) with exact margins; the AM-9 COMPLEXITY

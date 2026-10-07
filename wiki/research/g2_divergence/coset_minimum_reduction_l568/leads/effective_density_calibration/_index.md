@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:04:23Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/effective_density_calibration
@@ -24,9 +24,9 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open.** Published anchor (statement shapes verified
-against the published form, cited as literature -- tier-0 context,
+against the held author typescript, cited as literature -- tier-0 context,
 not refiled): J. Bourgain, E. Lindenstrauss, P. Michel, A.
-Venkatesh, "Some effective results for x a x b", Ergodic Theory
+Venkatesh, "Some effective results for xa-xb", Ergodic Theory
 and Dynamical Systems 29 (2009), 1705-1722, held on
 [[../library/bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb/_index|the rigidity shelf, whose card
 names L528's coset-minimum gate as this paper's prospective

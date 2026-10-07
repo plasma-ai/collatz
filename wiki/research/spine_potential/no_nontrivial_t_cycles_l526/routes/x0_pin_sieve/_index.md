@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T06:39:32Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:04:55Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/x0_pin_sieve
@@ -114,7 +114,7 @@ frame certificates.
 was run on the CONNECTED area-3 sharpening -- every fixed-cut interior
 three-consecutive-unit configuration plus both mixed 2+1 families --
 which is a finite sharpening, not the full non-adjacent stratum (the
-open leg below). Results: at D_4 = 7153 the window
+open leg below). Results: at |D_4| = 7153 the window
 1 <= x_0 <= q_j q_{j+1} is WIDER than the modulus, and all 1,449 j = 8
 rows and all 69,765 j = 10 rows land with multiple in-window
 candidates (zero misses) -- the conductor-depth condition

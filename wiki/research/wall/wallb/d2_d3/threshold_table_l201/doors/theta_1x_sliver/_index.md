@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-24T03:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:08:16Z
 ---
 
 # research/wall/wallb/d2_d3/threshold_table_l201/doors/theta_1x_sliver
@@ -24,9 +24,10 @@ Walled by
 inside the MARF format, a theorem; what remains of it lives outside
 the format, and its requirements are stated here rather than pursued.
 
-**The approach.** Theorem (ii) exhibits a genuine survival: at the
-cone boundary (E_C = 0, alpha < 0) the schedule
-delta_C(x) = |alpha|*y_C/(1 + y_C), living at the correction scale
+**The approach.** Theorem (ii) of
+[[theory/wall/wallb/d2_d3/L201_threshold_table/_index|L201]] exhibits
+a genuine survival: at the cone boundary (E_C = 0, alpha < 0) the
+schedule delta_C(x) = |alpha|*y_C/(1 + y_C), living at the correction scale
 Theta(1/x), is consistent with the ENTIRE anchor family. The
 vanishing-schedule door's residual hope was that this sliver could
 be widened into a valid certificate at some sub-polynomial rate.

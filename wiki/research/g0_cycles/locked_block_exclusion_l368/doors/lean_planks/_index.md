@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T20:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:05:17Z
 ---
 
 # research/g0_cycles/locked_block_exclusion_l368/doors/lean_planks
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 **The approach.** The integer exclusion (sections 2-6 of
 [_proof.md](../../../../../theory/g0_cycles/L368_locked_block_exclusion/_proof.md)) is Nat arithmetic plus finite combinatorics
 -- the only quantifier alternation is over the finite orbit -- and it
-decomposes into five kernel-sized planks, each independently
+decomposes into six kernel-sized planks, each independently
 formalizable: the rank-rotation counting lemma (S3: order-separated
 branch images force the rotation action and gcd(t, q) = 1), the
 rotation-transport identity (S7(a), two lines of algebra once stated),

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T13:25:00Z
-updated: 2026-10-07T13:53:54Z
+updated: 2026-10-07T19:59:17Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path
@@ -163,8 +163,8 @@ Risk is statement-surface, not mathematics. (ii) **Attack g1's
 structural-omission sub-problem in carrier coordinates**: prove the
 positive-2-power-coefficient manifold, cut by the candidate fences of
 [[theory/g0_cycles/L575_corner_deviation_gap_fence/_index|L575]] (tier 0,
-refuted-as-stated verdict pending parent adjudication; its mathematical
-content survived the attack per the verifier's own report), misses the
+the repaired fence: the valuation translation holds only when
+v_2(n+1) < A, which the corner window's size fence n+1 < 2^74 meets), misses the
 ideal (h). Membership in (h) is a K-step carry recursion that closes only
 at full period, so omission is a whole-word carry-propagation statement
 -- past the prefix wall of

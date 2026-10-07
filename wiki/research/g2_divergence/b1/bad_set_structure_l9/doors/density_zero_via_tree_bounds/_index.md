@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:43:11Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds
@@ -48,7 +48,8 @@ root-dependent upper bounds required by this door. L9(0) identifies the
 positive convergent starts for ordinary C and shortcut T; this use makes
 no conversion of Mazur's ordinary-step time bound. The native
 [[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]
-records the source theorem as an author-recorded adaptation, tier 0.
+records the source theorem as an adaptation with a kernel proof and
+independently graded whole-statement fidelity, tier 2.
 
 **The exact missing inequality.** By L9(d),
 B = union over m in S_V of PredTree(m) with S_V of natural density 0.

@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:04:13Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/doors/drs_pricing
@@ -23,9 +23,9 @@ updated: 2026-09-05T00:54:50Z
 
 **The gap.** The SAT branch's occupancy theorem (filed as
 [[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]] at
-tier 0) kills bounded-depth divergence
-outright by (B+1)-bonacci thinning with exact finite run mass,
-and extends to window-shallow orbits -- but it names its own
+tier 0) bounds a bounded-depth orbit's occupancy by
+(B+1)-bonacci thinning, with reciprocal odd-point mass below
+2^{B+3}-6, and kills depth-one divergence outright -- but it names its own
 unreached stratum: DRS, the deep-run spray, the one unconditional
 CARRY-side rate input the earlier record identified as exactly
 the missing rate shape of the DIV face's counting law. Nothing

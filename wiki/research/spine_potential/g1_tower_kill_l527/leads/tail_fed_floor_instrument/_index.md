@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T15:30:05Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T19:43:04Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument
@@ -139,8 +139,7 @@ something sharper than "two limits of one series":
 > identity; it does not route through
 > [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]'s
 > L325(c) composition, and so carries fewer tier-0 links than that route (the
-> composition is itself tier 0, and L325 reads tier 1; as of 2026-09-17 it
-> read tier 1 and as of 2026-09-18 tier 0).
+> composition is itself tier 0, and L325 reads tier 1).
 
 **Sign site.** The `+1` enters at exactly one place, the imported FLOOR itself.
 Everything downstream is sign-covariant: for the `3n−1` twin the cylinder carry
