@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-07T09:29:36Z
+updated: 2026-10-07T13:19:57Z
 ---
 
 # Flatto–Lagarias–Pollington (1995): the range of {ξ(p/q)^n}
@@ -50,9 +50,8 @@ pages; header "ACTA ARITHMETICA LXX.2 (1995)" and journal pagination
 30 November 2006, not a page scan). Held as
 [flatto_lagarias_pollington_1995_fractional_parts.pdf](flatto_lagarias_pollington_1995_fractional_parts.pdf):
 271,356 bytes; this is the corpus's only copy. The copy carries no printed usage
-notice. At the card's first filing no redistribution grant had been verified;
-IMPAN's article page, read on 2026-10-02, offers the PDF "Free download under
-CC-BY license", no version named
+notice. IMPAN's listing page for the volume, read on 2026-10-02, offers the PDF
+"Free download under CC-BY license", no version named
 (https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/70),
 and that page grant decides the term.
 

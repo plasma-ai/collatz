@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T13:12:29Z
 ---
 
 # Laurent (2008): Linear forms in two logarithms and interpolation determinants II
@@ -46,12 +46,11 @@ review did not independently verify them.
 [Publisher article record](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/133/4/82485/linear-forms-in-two-logarithms-and-interpolation-determinants-ii)
 and [DOI 10.4064/aa133-4-3](https://doi.org/10.4064/aa133-4-3).
 The acquisition record quotes the publisher's [download link](https://www.impan.pl/shop/en/publication/transaction/download/product/82485)
-as labeled "Free download under CC-BY license". At the card's first filing that
-label, which names no license version, was not read as a redistribution grant;
-the publisher's article page, read on 2026-10-02, grants the same "Free download
-under CC-BY license", no version named, and the page grant decides over the
-printed copyright line. This is a research holding under the library's source
-policy. The source bytes are unchanged.
+as labeled "Free download under CC-BY license", a label that names no license
+version; the publisher's article page, read on 2026-10-02, grants the same "Free
+download under CC-BY license", no version named, and the page grant decides
+over the printed copyright line. This is a research holding under the
+library's source policy. The source bytes are unchanged.
 
 ## Digest and reading status
 

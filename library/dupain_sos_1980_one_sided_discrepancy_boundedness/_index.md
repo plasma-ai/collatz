@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-22T06:37:18Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:12:29Z
 ---
 
 # Dupain–Sós (1980): one-sided boundedness of the discrepancy function of {nα}
@@ -43,8 +43,7 @@ alone, PDF pages 2–6 carry pages 364–373 two to a page, and PDF page 7
 carries page 374 beside page 375, the first page of the following
 article, so the article is complete. The scan is image-only: no page has
 a text layer, so everything must be read on the page images; no page prints a
-copyright, usage or license notice, and at the card's first filing no
-redistribution grant had been verified. Held as
+copyright, usage or license notice. Held as
 [dupain_sos_1980_one_sided_discrepancy_boundedness.pdf](dupain_sos_1980_one_sided_discrepancy_boundedness.pdf):
 403,007 bytes. IMPAN's article page, read on 2026-10-02, offers the PDF "Free
 download under CC-BY license", no version named

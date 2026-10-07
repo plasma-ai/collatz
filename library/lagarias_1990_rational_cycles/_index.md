@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T13:12:29Z
 ---
 
 # Lagarias (1990): rational cycles
@@ -33,7 +33,6 @@ For integer-cycle research, the useful boundary is between constructing a ration
 The exact [primary PDF](https://matwbn.icm.edu.pl/ksiazki/aa/aa56/aa5614.pdf) is
 the journal scan, 11 PDF pages. Held as
 [lagarias_1990_rational_cycles.pdf](lagarias_1990_rational_cycles.pdf):
-2,559,375 bytes. At the card's first filing no redistribution grant had been
-verified; IMPAN's article page, read on 2026-10-02, offers the PDF "Free
+2,559,375 bytes. IMPAN's article page, read on 2026-10-02, offers the PDF "Free
 download under CC-BY license", no version named
 (https://doi.org/10.4064/aa-56-1-33-53), and that page grant decides the term.

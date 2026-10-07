@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-07T11:44:41Z
+updated: 2026-10-07T13:19:57Z
 ---
 
 # López–Stoll (2009): the conjugacy map over a Sturmian word
@@ -44,9 +44,8 @@ The inspected copy is the journal's own file
 contents page; 22 pages; running head "INTEGERS: 9 (2009)" with the journal
 pagination 141–162; PDF dated 30 April 2009). Held as
 [lopez_stoll_2009_sturmian_conjugacy.pdf](lopez_stoll_2009_sturmian_conjugacy.pdf):
-610,903 bytes. The copy carries no printed usage notice. At the card's first
-filing no redistribution grant had been verified; the journal's policy page,
-read on 2026-10-02, states "An author's Work is licensed under a Creative
+610,903 bytes. The copy carries no printed usage notice. The journal's policy
+page, read on 2026-10-02, states "An author's Work is licensed under a Creative
 Commons Attribution 4.0 International License" for every article
 (https://math.colgate.edu/~integers/policies.html), and that journal-wide
 grant decides the term. The same authors' later items — Integers 12 (2012)
@@ -116,7 +115,7 @@ computed without a proof of the complexity they suggest, the
 aperiodic-word-to-irrational-seed question left open — with
 [[lagarias_2006_annotated_bibliography_2/_index|Lagarias's annotated bibliography II]],
 entry 67, as the record that the question is open; that card lists this
-paper as unread at primary, which this card now supplies. On the research
+paper as unread at primary, which this card supplies. On the research
 side,
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/family_seed_cantor_avoidance/_index|the family_seed_cantor_avoidance lead]]
 cites Theorem 1 and Corollary 2 (pages 144–145) as the only printed
