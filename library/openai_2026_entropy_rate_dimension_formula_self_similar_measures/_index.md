@@ -124,7 +124,9 @@ from the listing.
 Section 1 (displays (1.1)–(1.4)), Lemma 2.3, Lemma 2.4, Definition 3.1,
 Lemma 3.2, Proposition 4.2, Lemma 6.1 and Corollaries 6.2–6.5, read clause
 by clause on the page images of the held PDF (no converter reading copy was
-available at the time of reading); the abstract, the introduction's
+available at the time of reading; the copy beside the PDF now is a later seed
+from the TeX source, not checked against the statements); the abstract, the
+introduction's
 background and strategy (pages 1–4), the closing non-claims paragraph
 (page 20) and the references (pages 21–22) were read. The proofs of
 Sections 2–5 were followed for architecture only and are not verified; the

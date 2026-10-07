@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T00:04:33.971796Z",
-  "run": "2026-10-06T23:57:59.524614Z",
+  "timestamp": "2026-10-07T03:19:18.596400Z",
+  "run": "2026-10-07T03:19:17.917349Z",
   "mdconvert": "0.0.0",
-  "seed": "marker",
-  "seed_sha256": "c1816b3834ad3a70edab5fb3e39c4ea4ff4b154763a8a0218d0ba6b915fc3677",
+  "seed": "pandoc-tex",
+  "seed_sha256": "e76f566bb7556771b8d788067b9f45f08868565f89959ca6f6e08b794178ad19",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -13,14 +13,14 @@
   "source": {
     "name": "openai_2026_entropy_rate_dimension_formula_self_similar_measures.pdf",
     "size": 416553,
-    "mtime_ns": 1791325737821079486,
+    "mtime_ns": 1791343151667849177,
     "pages": 22,
     "sha256": "a09f48f43c41539211024d8e079580fe0712dc3dfd8035a16f7057d9b8b5d198",
     "invalidated": false
   },
   "sidecar": {
     "tex": {
-      "stamp": "2f1e1170affeae6d44b7690db52c9056ed6a11b751285ba20805caa9b748b5db",
+      "stamp": "829917e1ad26c86270cf224087f5bd16e4d9d88227b5d114885860227e840595",
       "sha256": "1391280dc55d1675a7fa7d24d105c12a10cdf3ac387efccafa4f6a45cf105b6c"
     }
   },
@@ -35,8 +35,8 @@
       "chars": 49641,
       "sha256": "747c75841eadd484de73590fa3c4bb450c798e9ae2691adb64c484ace7600ba4",
       "notes": null,
-      "similarity": 0.7003697887645003,
-      "tokens": 9547
+      "similarity": null,
+      "tokens": null
     },
     "marker": {
       "timestamp": "2026-10-07T00:04:12.944603Z",
@@ -47,8 +47,8 @@
       "chars": 59218,
       "sha256": "c1816b3834ad3a70edab5fb3e39c4ea4ff4b154763a8a0218d0ba6b915fc3677",
       "notes": null,
-      "similarity": 1.0,
-      "tokens": 10008
+      "similarity": null,
+      "tokens": null
     },
     "markitdown": {
       "timestamp": "2026-10-07T00:04:25.771944Z",
@@ -59,8 +59,8 @@
       "chars": 66162,
       "sha256": "45c223d494a3d544b5ddd4994010bea86b74c68389ff96ced10b06d7b3693275",
       "notes": null,
-      "similarity": 0.4129020378099681,
-      "tokens": 13449
+      "similarity": null,
+      "tokens": null
     },
     "opendataloader": {
       "timestamp": "2026-10-07T00:04:28.073326Z",
@@ -71,22 +71,23 @@
       "chars": 44792,
       "sha256": "cd048a0efd894b0df7265f5f5b1d1af6b4735b330c8f36aae37afcdc04749308",
       "notes": null,
-      "similarity": 0.7006846918886501,
-      "tokens": 9688
-    },
-    "pandoc-tex": {
-      "timestamp": "2026-10-06T23:54:33.992941Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
-      "status": "error",
-      "seconds": 0.192,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
-      "notes": [
-        "RuntimeError: pandoc rendered without an include: '[WARNING] Could not load include file glyphtounicode.tex at main.tex line 4 column 23\\n[WARNING] Could not load include file glyphtounicode-cmex.tex at main.tex line 5 column 28'"
-      ],
       "similarity": null,
       "tokens": null
+    },
+    "pandoc-tex": {
+      "timestamp": "2026-10-07T03:19:18.584050Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "status": "ok",
+      "seconds": 0.63,
+      "pages": null,
+      "chars": 57371,
+      "sha256": "e76f566bb7556771b8d788067b9f45f08868565f89959ca6f6e08b794178ad19",
+      "notes": [
+        "preamble include glyphtounicode.tex not loaded (main.tex line 4)",
+        "preamble include glyphtounicode-cmex.tex not loaded (main.tex line 5)"
+      ],
+      "similarity": 1.0,
+      "tokens": 8495
     },
     "pymupdf": {
       "timestamp": "2026-10-07T00:04:33.971796Z",
@@ -97,8 +98,8 @@
       "chars": 53861,
       "sha256": "76acb2e3e4062d6c8da728b64ddc87e9021dd36d657cf759f9b4323a797fc681",
       "notes": null,
-      "similarity": 0.5691846740512075,
-      "tokens": 11967
+      "similarity": null,
+      "tokens": null
     }
   },
   "executions": {}

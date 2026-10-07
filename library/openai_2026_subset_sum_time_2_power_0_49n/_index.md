@@ -49,9 +49,12 @@ from the release at that revision.
 
 The held copy has 33 letter-size pages, 530,957 bytes. The statements
 recorded here were read in the PDF's text layer, Theorem 1.1 was confirmed on
-the page image of page 2, and the converter's reading copy was checked
-against them on 2026-10-07 (Theorem 1.1, the word-RAM model, Proposition 2.4
-and the success bound).
+the page image of page 2, and the converter's reading copy of that day, a
+rendering of the page images, was checked against them on 2026-10-07
+(Theorem 1.1, the word-RAM model, Proposition 2.4 and the success bound); the
+copy beside the PDF was then reseeded from the TeX source (its record notes
+two preamble includes the renderer could not load) and is not re-checked, the
+PDF being canonical.
 
 Problem and model (Section 1.1, pages 1-2). An instance is n >= 2 positive
 integers a_1, ..., a_n and a nonnegative target t, repeated integers and the

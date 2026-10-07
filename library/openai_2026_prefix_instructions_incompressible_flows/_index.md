@@ -51,8 +51,11 @@ the PDF prints no license notice; the PDF and the TeX bundle were copied on
 A release preprint, not refereed; the release's README warns that some
 unformalized results could have issues. The statements below were read on
 the page images of the held PDF (53 pages); page numbers are the print's;
-the converter's reading copy was checked against Theorem 1.1 and Lemmas 2.1
-to 2.3 on 2026-10-07.
+the converter's reading copy of that day, a rendering of the page images,
+was checked against Theorem 1.1 and Lemmas 2.1 to 2.3 on 2026-10-07; the
+copy beside the PDF was then reseeded from the TeX source (its record notes
+one preamble include the renderer could not load) and is not re-checked, the
+PDF being canonical.
 
 **Objects (Section 1, pages 1–2).** A stack is an infinite word whose first
 letter is its accessible end. A prefix instruction (s; v, w) ↦ (s′; v′, w′),
