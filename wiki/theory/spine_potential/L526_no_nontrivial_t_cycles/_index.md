@@ -38,7 +38,9 @@ cycle statements do NOT transfer across maps step-for-step -- only
 reaching-1 transfers (see
 [[theory/spine_potential/L25_reaching_one_equivalence/_index|L25]]) -- but a
 T-cycle and its C-image determine each other, so the T-form is the
-sanctioned representative.
+sanctioned representative. The problem itself is tracked at
+[[problems/collatz/no_nontrivial_cycles/_index|the no-nontrivial-cycles
+problem page, with the literature's exclusion ladder as its claims to come]].
 
 **Non-vacuity.** The statement's `{1, 2}` is genuinely a cycle: the
 sanity theorem `Collatz.L526.collatzT_trivial_cycle`

@@ -92,6 +92,9 @@ Collatz applications and tiers receive no verdict.
 
 ## Corpus use and limits
 
+The problem Mahler poses is tracked at
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|its problem
+page]].
 The [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|sparse-decoupling lead's Mahler comparison]]
 uses a counting calibration and an integer-part map through later
 sources. The canonical extraction supplies primary statement references

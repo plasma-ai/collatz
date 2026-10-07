@@ -22,6 +22,7 @@ from typing import Optional
 import tools.core.display_extinction
 import tools.core.files
 import tools.core.ledger
+import tools.core.problem_claims
 import tools.core.reflint
 from tools.constants import MATH_DIR, WIKI_ROOTS
 
@@ -66,17 +67,20 @@ def run_gate(
     lean_if_changed: bool = False,
     precommit: bool = True,
     strict: bool = False,
+    settled: bool = False,
 ) -> list[LegResult]:
     """Run the repository battery at ``root`` and return per-leg outcomes.
 
     ``lean`` runs the Lean leg unconditionally and refreshes its validated-tree
     receipt; ``lean_if_changed`` runs it only when the prospective ``lean/``
     tree differs from the receipt's; ``strict`` fails a leg whose required tool
-    is unavailable instead of skipping it.
+    is unavailable instead of skipping it; ``settled`` makes a problem whose
+    provisional standing rests on no claim page a failure of the problem
+    claims leg instead of counted transition debt.
     """
     # check generated corpus structure
     root = root.resolve()
-    legs = [_ledger_leg(root)]
+    legs = [_ledger_leg(root), _problem_claims_leg(root, settled=settled)]
 
     # check navigation and lint for each wiki root
     for wiki_root in WIKI_ROOTS:
@@ -127,6 +131,24 @@ def _ledger_leg(root: pathlib.Path) -> LegResult:
             'ledger --check', 'FAIL', f'stale: {names} (run `collatz ledger`)'
         )
     return LegResult('ledger --check', 'PASS')
+
+
+def _problem_claims_leg(root: pathlib.Path, *, settled: bool) -> LegResult:
+    """Check the problem and claim pages against the claims schema."""
+    # require the mathematics root
+    if not (root / MATH_DIR).is_dir():
+        return LegResult('problem claims', 'FAIL', f'missing required {MATH_DIR}/ root')
+    try:
+        findings, notes = tools.core.problem_claims.lint_problem_claims(
+            root, settled=settled
+        )
+    except (OSError, ValueError) as error:
+        return LegResult('problem claims', 'FAIL', str(error))
+    return LegResult(
+        'problem claims',
+        'FAIL' if findings else 'PASS',
+        '; '.join([*findings, *notes]),
+    )
 
 
 def _reflint_leg(root: pathlib.Path) -> LegResult:

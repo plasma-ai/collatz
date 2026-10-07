@@ -49,7 +49,11 @@ realizing the top-density horn
 ([[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]). The
 Lean statement is literally the iff between `CollatzConjectureC` and the
 conjunction of the three sibling statement shells, so proving the three
-kills -- or refuting one -- moves the target itself.
+kills -- or refuting one -- moves the target itself. The problem the
+reduction splits is tracked at
+[[problems/collatz/collatz_conjecture/_index|the Collatz conjecture's problem
+page, which names the two weak forms as problems of their own and records
+the results claimed about it from outside the project]].
 
 **Route to a proof.** The forward direction is elementary: if every
 C-orbit reaches 1, the

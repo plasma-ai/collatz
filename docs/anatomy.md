@@ -458,6 +458,54 @@ claims-checked result discloses that limitation where it uses it. A result page
 can refine the source digest's coverage; it must not imply more coverage of its
 source than the record establishes.
 
+## Problems and claims
+
+A problem is a folder under the mathematics wiki's `problems/` tree whose
+`_index.md` is the problem page; the results claimed about it from outside the
+project are claim pages in a `claims/` folder beside that page, one page per
+claimant's result, named `<YYYY_MM_DD>_<claimant>.md` by the claim's date and
+its claimant. The project's own theorems are claim cards (`L<n>`) and keep their
+form. When one of them settles a problem, the problem derives its standing like
+any other: a claim page names the project as claimant, under the name it uses
+for itself, links the card under **Depends on.** and lists only the evidence
+that exists, `formalized` when a landed Lean proof checks the statement and
+`reviewed` only for an outside reviewer; without either it stays `claimed`.
+
+A problem page carries `status`, `claim` and `tags`. `status` is derived from
+the claim pages: `accepted` when an accepted claim of scope `full` settles the
+problem, `claimed` when a pending full claim would settle it, else `open`.
+`claim` names what the settling or pending full claims assert: `none`, `proved`,
+`disproved`, `solved`, `not_provable`, `not_disprovable`, `independent`, or
+`contested` when pending full claims disagree. `tags` lists the problem's tag
+strings exactly as its catalog states them; the repository-specific section
+names the catalog or the closed vocabulary. The problem page never carries a
+hand-set standing: a problem without a claim page keeps a provisional standing,
+which the schema check counts as transition debt and, in its settled mode,
+fails.
+
+A claim page carries `status` (`claimed`, `accepted`, `rejected` or
+`withdrawn`), `claim` (the problem values without `none`, plus `decidable`, a
+reduction to a finite check, which is always partial), `scope` (`full`,
+`partial` or `conditional`), `evidence` and `links`. `evidence` lists the kinds
+of acceptance evidence in the fixed order `reviewed`, `refereed`, `formalized`;
+an accepted claim lists at least one, and its prose names who reviewed. `links`
+lists every posting of the claimant's result as `{url, kind, date?}`, `url`
+first, `kind` one of `paper`, `preprint`, `formalization`, `code`, `record` or
+`discussion`, pinned to a commit where one exists. The body says what a partial
+claim settles under **Covers.**, what the claim rests on under **Depends on.**
+(wikilinks to wiki pages only; an accepted claim depends on no unaccepted page),
+and states unproven hypotheses in prose. That a problem is falsifiable or
+verifiable is a body note on an open problem, not a claim.
+
+Acceptance lives on the claim page: a claim moves from `claimed` to `accepted`
+only with the evidence it lists, and the problem's `status` and `claim` follow
+by derivation. The `problem claims` gate leg checks the keys and their
+vocabularies, the claim names, the evidence order, the shape of `links`, the
+**Covers.** and **Depends on.** paragraphs, the dependency rule and the
+derivation; the `problem-claims` command runs the same check and, with
+`--write`, sets the derived values, both over the problems `--problem` selects
+when it is given.
+
 ## Naming
 
 Use underscores, never dashes. Authored file and folder names carry no commit or
@@ -492,3 +540,39 @@ together; a record dated before then names such paths under the root's name of
 its day, `math`, which resolve today under `theory/<area>/` or
 `research/<area>/`, and this sentence stands as the record of that move for
 every page that names such a path.
+
+### Problem pages
+
+- **A problem is named in words.** This corpus follows no problem site, so a
+  problem is the folder `wiki/problems/<area>/<slug>/`, its slug a short name in
+  words (`collatz_conjecture`, `kourovka_21_74_ct_decidability`), whose
+  `_index.md` is the problem page and whose `claims/` holds its claim pages as
+  the shared section Problems and claims states. The areas are `collatz` (the
+  conjecture, its two weak forms and Collatz's 1932 permutation),
+  `class_transposition_groups` (Kohl's groups and the Kourovka Notebook problems
+  posed on them) and `diophantine` (Mahler's 3/2 problem); a problem taken from
+  a catalog keeps the catalog's label in its title. The owner approves the list,
+  and a problem is added by a landing that creates its folder.
+- **Tags are the library's shelves.** `tags` draws from the closed vocabulary
+  `PROBLEM_TAGS` in `tools/constants.py`, the subject shelves of the library
+  (`collatz_cycles`, `dynamics_padic`, ...), so a problem's tags name the
+  shelves whose sources bear on it; the schema check rejects any other word.
+- **The project's own claims stay claim cards.** A problem page names the claim
+  cards and leads that bear on it as labeled edges in prose (the Lean-proved
+  reduction L315 for the conjecture, the kill shells L526 and L529 for its two
+  weak forms). When a card settles a problem, the shared section states how the
+  problem derives its standing: a claim page names the corpus as claimant, the
+  name this repository uses for itself, with the card under **Depends on.**;
+  none of the problems here is settled by a card.
+
+#### Page layout
+
+Begin the authored body, below the generated rows and the `***`, with
+**Statement.** (the problem in the corpus's words, with the map or group it
+concerns fixed) and **Standing.** (the derived values in prose, with the claim
+pages that derive them or the note that none is recorded), then the sections
+`## Project claims and leads` (labeled edges to the claim cards, research pages
+and registers that bear on the problem) and `## Sources` (labeled edges to the
+library cards and result pages). Problem pages carry LaTeX and are formatted by
+hand, wrapped at 80 columns; the problems index and the area indexes stay
+formatter-owned.

@@ -14,6 +14,7 @@ import tools.core.evidence
 import tools.core.gate
 import tools.core.hooks
 import tools.core.ledger
+import tools.core.problem_claims
 import tools.core.reflint
 import tools.core.screen
 from tools.constants import LEDGER_FILE, MATH_DIR, STANDING_FILE
@@ -29,6 +30,7 @@ __all__ = [
     'evidence',
     'lead_audit',
     'license_audit',
+    'problem_claims',
     'screen',
     'install_hooks',
 ]
@@ -241,6 +243,12 @@ def gate(app: typer.Typer) -> typer.Typer:
         ' instead of skipping it.'
     )
     strict = typer.Option(False, '--strict', help=strict_help)
+    # settled flag
+    settled_help = (
+        'Fail the problem claims leg on a problem whose provisional standing'
+        ' rests on no claim page, instead of counting it as transition debt.'
+    )
+    settled = typer.Option(False, '--settled', help=settled_help)
 
     @command(app, 'gate')
     def _gate(
@@ -249,6 +257,7 @@ def gate(app: typer.Typer) -> typer.Typer:
         lean_if_changed: bool = lean_if_changed,
         precommit: bool = precommit,
         strict: bool = strict,
+        settled: bool = settled,
     ) -> None:
         """Run the repository's non-mathematical gate battery.
 
@@ -258,7 +267,9 @@ def gate(app: typer.Typer) -> typer.Typer:
         skips it while the receipt names the prospective lean/ tree and runs it
         otherwise. The receipt is a gate convenience, never an acceptance
         record. With ``--strict``, a leg whose required tool (wiki, pre-commit)
-        is unavailable fails instead of skipping.
+        is unavailable fails instead of skipping. With ``--settled``, the
+        problem claims leg fails on a problem whose provisional standing rests
+        on no claim page; without it such problems are counted and reported.
 
         Scripts should branch on the exit code rather than parse the findings
         (0 all requested legs passed, 1 failed legs, 2 command or usage error).
@@ -277,6 +288,7 @@ def gate(app: typer.Typer) -> typer.Typer:
             lean_if_changed=lean_if_changed,
             precommit=precommit,
             strict=strict,
+            settled=settled,
         )
         # report findings and gate the exit code
         failed = [leg for leg in legs if leg.failed]
@@ -558,6 +570,76 @@ def license_audit(app: typer.Typer) -> typer.Typer:
         if findings:
             raise SystemExit(1)
         typer.echo('License audit passed.')
+
+    return app
+
+
+def problem_claims(app: typer.Typer) -> typer.Typer:
+    """Register the ``problem-claims`` command."""
+    # repository root option
+    path_help = 'Repository root (default: the cwd).'
+    path = typer.Option(None, '--path', help=path_help)
+    # settled flag
+    settled_help = (
+        'Fail on a problem whose provisional standing rests on no claim page,'
+        ' instead of counting it as transition debt.'
+    )
+    settled = typer.Option(False, '--settled', help=settled_help)
+    # write flag
+    write_help = "Set each problem's status and claim to the values its claims derive."
+    write = typer.Option(False, '--write', help=write_help)
+    # problem option
+    problem_help = 'Write and check only this problem folder (repeat for more).'
+    problem = typer.Option([], '--problem', metavar='<slug>', help=problem_help)
+
+    @command(app, 'problem-claims')
+    def _problem_claims(
+        path: Optional[str] = path,
+        settled: bool = settled,
+        write: bool = write,
+        problem: list[str] = problem,
+    ) -> None:
+        """Check the problem folders and their claim pages against the claims schema.
+
+        Reads every problem page (an index page under the problems tree
+        carrying a status) and the claim pages of its ``claims/`` folder, and
+        prints one line per defect: a key outside its vocabulary, a claim page
+        name that is not ``<YYYY_MM_DD>_<claimant>.md``, evidence missing on an
+        accepted claim or out of its fixed order, a link without ``url`` first
+        or with a kind outside the vocabulary, a partial claim without its
+        ``Covers.`` paragraph, a ``Depends on.`` link that is not a wiki page,
+        an accepted claim resting on an unaccepted page, or a recorded status
+        and claim that the claim pages do not derive. A problem with no claim
+        page keeps its provisional standing and is counted as transition debt;
+        with ``--settled`` it is a finding. With ``--write``, each problem with
+        claim pages gets the derived status and claim written into its two
+        frontmatter lines before the check. With ``--problem <slug>``
+        (repeatable) only the named problem folders are written and checked,
+        a batch's scoped check.
+
+        The same check is the ``problem claims`` gate leg. Scripts should
+        branch on the exit code (0 no findings, 1 findings, 2 a command or
+        usage error).
+        """
+        # resolve the repository root
+        root = resolve_root(path)
+        # write the derived standing first, naming each page changed
+        if write:
+            for page in tools.core.problem_claims.write_derived(
+                root, select=tuple(problem)
+            ):
+                typer.echo(f'wrote {page}', err=True)
+        findings, notes = tools.core.problem_claims.lint_problem_claims(
+            root, settled=settled, select=tuple(problem)
+        )
+        # report the findings, then the notes as disclosures, and gate the exit code
+        for finding in findings:
+            typer.echo(finding)
+        for note in notes:
+            typer.echo(note, err=True)
+        if findings:
+            raise SystemExit(1)
+        typer.echo('Problem claims check passed.')
 
     return app
 

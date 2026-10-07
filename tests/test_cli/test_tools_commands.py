@@ -168,6 +168,7 @@ def test_gate_forwards_the_receipt_and_strict_flags(
         'lean_if_changed': True,
         'precommit': True,
         'strict': True,
+        'settled': False,
     }
 
 

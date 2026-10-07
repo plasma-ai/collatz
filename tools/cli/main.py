@@ -26,6 +26,7 @@ def cli(**kwargs: Any) -> None:
     cmd.evidence(app)
     cmd.lead_audit(app)
     cmd.license_audit(app)
+    cmd.problem_claims(app)
     cmd.screen(app)
     # repository commands
     cmd.install_hooks(app)

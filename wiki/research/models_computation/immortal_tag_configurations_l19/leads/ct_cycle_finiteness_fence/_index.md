@@ -77,7 +77,10 @@ factorization of α, below, is {2,3}-smooth); and that no algorithm decides
 landing as planned in CT_{2,3,7}(Z). Problem (a) has no
 route here. Logical shape, this page's own analysis under the finite-partition
 reading: (a) is Σ^0_1, (b) is Π^0_2 (every n lies on a finite cycle), (c) is
-Π^0_1 (no n and k ≥ 1 with g^k(n) = n).
+Π^0_1 (no n and k ≥ 1 with g^k(n) = n). The problem is tracked at
+[[problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|its
+problem page, whose standing is derived from the claim pages recorded about
+it]].
 
 Kohl's own computations, tabulated in
 [[../library/kohl_2011_cycle_structure_products_two_class_transpositions/_index|his

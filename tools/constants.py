@@ -30,6 +30,30 @@ LIBRARY_CARD_DEPTH = 1
 WIKI_ROOTS = (MATH_DIR, LIBRARY_DIR, DOCS_DIR, 'campaign/guides')
 #: lean corpus manifest path, relative to the repository root
 LEAN_MANIFEST = 'lean/Manifest.json'
+#: the tag vocabulary problem pages draw from: the library's subject shelves
+#: (``library/<shelf>.md``), since this corpus follows no problem site
+PROBLEM_TAGS: tuple[str, ...] | None = (
+    'collatz',
+    'collatz_analytic',
+    'collatz_computation',
+    'collatz_cycles',
+    'collatz_real_dynamics',
+    'collatz_stochastic_models',
+    'collatz_surveys',
+    'diophantine',
+    'diophantine_linear_forms',
+    'diophantine_rational_approximation',
+    'diophantine_s_unit',
+    'dynamics',
+    'dynamics_iteration_theory',
+    'dynamics_matrix_cocycles',
+    'dynamics_padic',
+    'dynamics_rigidity',
+    'dynamics_symbolic',
+    'number_theory',
+    'number_theory_exponential_sums',
+    'probability',
+)
 
 #: the lead page's required target fields (none here: a Collatz lead names no
 #: problem number, so the route it records is its only target)

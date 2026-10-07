@@ -8,12 +8,13 @@ parent directories), also check the parent directory for `AGENTS.md`.
 
 Guidance for agents working on the Collatz research corpus. `wiki/` is the
 mathematics wiki: `wiki/theory/` holds precise claims, proofs, refutations, and
-evidence, and `wiki/research/frontiers.md` maps research directions and
-obstructions; `library/`, a second wiki beside it, holds source documents,
-digests, and extracted results, and the two wikis link each other through the
-wiki tool's external links. `docs/` extends these instructions with repository
-conventions and context, and `tools/` holds the shared package and its
-maintained commands.
+evidence, `wiki/research/frontiers.md` maps research directions and
+obstructions, and `wiki/problems/` holds one folder per problem the corpus
+tracks, its page and its claim pages; `library/`, a second wiki beside it, holds
+source documents, digests, and extracted results, and the two wikis link each
+other through the wiki tool's external links. `docs/` extends these instructions
+with repository conventions and context, and `tools/` holds the shared package
+and its maintained commands.
 
 ### Read first
 
@@ -242,3 +243,13 @@ LFS's stub (re-run `collatz install-hooks` if that happens).
 The display gate is a leg of this repository's battery: `collatz display-gate`
 must pass before a commit, with the shared legs. `docs/tools.md` "Display gate
 contract" states the contract.
+
+### Problem pages
+
+A problem is the folder `wiki/problems/<area>/<slug>/`, its page carrying
+`status`, `claim` and `tags`, the first two derived from the claim pages under
+its `claims/` folder as `docs/anatomy.md` "Problems and claims" states and its
+tags drawn from the library's shelves; the `problem claims` gate leg checks
+them, and `collatz problem-claims` runs the same check alone. The project's own
+claims stay claim cards, named on the problem pages in prose. `docs/anatomy.md`
+"Problem pages" states the names, areas and layout.

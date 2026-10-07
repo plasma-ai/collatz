@@ -505,13 +505,14 @@ dot-directory part, such as the converter's record files under `.convert/`.
 
 ### Gate battery command
 
-`collatz gate [--path <repo root>] [--lean | --lean-if-changed] [--strict] [--precommit/--no-precommit]`
+`collatz gate [--path <repo root>] [--lean | --lean-if-changed] [--strict] [--settled] [--precommit/--no-precommit]`
 runs the whole binding convention-6 battery as one command, printing and exiting
-under the gate output contract above: both generated views current,
-`wiki update --check` + `wiki lint` clean per wiki root, the reference linter
-clean, the display gate clean, the root Python test suite green, and pre-commit
-clean on every working file the configuration covers. The gate reads the
-top-level `files` and `exclude` patterns of `.pre-commit-config.yaml` and
+under the gate output contract above: both generated views current, the problem
+and claim pages consistent with the claims schema (the `problem claims` leg,
+below), `wiki update --check` + `wiki lint` clean per wiki root, the reference
+linter clean, the display gate clean, the root Python test suite green, and
+pre-commit clean on every working file the configuration covers. The gate reads
+the top-level `files` and `exclude` patterns of `.pre-commit-config.yaml` and
 applies them as pre-commit does, so the two agree without a hand-kept mirror:
 the hooks stay off the deployed node seeds, the converter's sidecars and
 canonical conversions, the evidence records (an `evidence/` folder's `assets/`,
@@ -531,6 +532,28 @@ The four wiki roots validate page names by the same rules, `ascii` and
 and library roots allow `.` in a name, because the wiki tool validates a
 non-Markdown page (a held PDF, an evidence program) by its full file name,
 extension included.
+
+### Problem claims contract
+
+The required `problem claims` gate leg reads every problem page (an `_index.md`
+under `wiki/problems/` carrying a `status`) and the claim pages of its `claims/`
+folder, and checks them against the claims schema in [[anatomy]] "Problems and
+claims": the keys and their vocabularies (`tags` against `PROBLEM_TAGS` in
+`tools/constants.py`), the claim page name `<YYYY_MM_DD>_<claimant>.md`, the
+evidence list's fixed order and its presence on an accepted claim, each link's
+`url`-first shape and kind, the **Covers.** paragraph of a partial claim, the
+**Depends on.** wikilinks (wiki pages only, each resolving, none unaccepted
+under an accepted claim), and the derivation of the problem's `status` and
+`claim` from its claims. A problem with no claim page keeps its provisional
+standing: the leg counts such problems in its detail and passes; with
+`--settled` each is a finding, the mode a release gate uses once the claim pages
+are written. `collatz problem-claims` runs the same check standalone,
+`collatz problem-claims --write` sets the derived values on every problem that
+has claim pages before checking, and repeatable `--problem <slug>` selections
+scope the write and the check alike. The leg reads frontmatter and the two
+labeled paragraphs only; it assesses no mathematics and awards no standing. The
+shared module `tools.core.problem_claims` is the sibling repositories' common
+code and knows no problem numbering, area list or site.
 
 ### Merge screen contract
 

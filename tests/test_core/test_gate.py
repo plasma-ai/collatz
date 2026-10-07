@@ -98,6 +98,19 @@ def _repository(root: pathlib.Path) -> None:
     """Create the required surfaces for a synthetic gate repository."""
     write_claim(root / 'wiki', 'wall', 1, 'first')
     write_views(root / 'wiki')
+    write_page(
+        root / 'wiki' / 'problems' / 'area' / 'question' / '_index.md',
+        '---',
+        'desc: A synthetic problem.',
+        'tags: [collatz]',
+        'status: open',
+        'claim: none',
+        '---',
+        '',
+        '***',
+        '',
+        '**Statement.** A synthetic question.',
+    )
     write_page(root / 'docs' / '_index.md', '# docs')
     write_page(root / 'campaign' / 'guides' / '_index.md', '# guides')
     write_page(root / 'library' / '_index.md', '# library')
@@ -201,6 +214,8 @@ def test_gate_passes_a_healthy_tree_with_visible_skips(
     legs = run_gate(tmp_path)
     by_name = {leg.name: leg for leg in legs}
     assert by_name['ledger --check'].state == 'PASS'
+    assert by_name['problem claims'].state == 'PASS'
+    assert '1 problem(s); 0 claim page(s)' in by_name['problem claims'].detail
     assert by_name['wiki wiki'].state == 'PASS'
     assert by_name['wiki library'].state == 'PASS'
     assert by_name['wiki docs'].state == 'PASS'

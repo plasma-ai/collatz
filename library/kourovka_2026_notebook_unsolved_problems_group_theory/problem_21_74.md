@@ -72,7 +72,10 @@ the input convention (an element given as a word in class transpositions) and
 the remark that every element of CT(Z) fixes N_0 setwise are the corpus's own
 observations, not the source's, which says only "a given element g ∈ CT(Z)".
 
-Role in the corpus: the target of
+Role in the corpus: tracked at
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|its
+problem page, whose standing is derived from the claim pages recorded about
+it]], and the target of
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the
 ct_cycle_finiteness_fence lead, which aims to show (b) undecidable already
 inside CT_{2,3}(Z) by reducing from reversible counter-machine periodicity

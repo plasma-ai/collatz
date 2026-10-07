@@ -152,8 +152,10 @@ and carries none of its reduction, and consumes the statements on α: the
 introduction's sentence that its cycle structure is unknown (page 2),
 Keller's finiteness of the cycles of each given length and Wirsching's
 open cycle of 8 (Section 5, page 6), and the factorization with its
-{2,3}-smooth moduli, which puts α in CT_{2,3}(Z) (page 7). No theory
-claim cites the paper.
+{2,3}-smooth moduli, which puts α in CT_{2,3}(Z) (page 7). The cycle
+question for α is tracked at
+[[../wiki/problems/collatz/collatz_1932_permutation/_index|its problem page]].
+No theory claim cites the paper.
 
 **Read status: claims checked.** Definition 1.1, Theorems 1.2–1.3 (pages
 1–2), Theorem 2.3 (page 3), Lemma 3.3, Theorem 3.4, Definition 3.6,

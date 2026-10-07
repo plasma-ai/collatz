@@ -66,11 +66,11 @@ repos:
     rev: 1.0.0
     hooks:
       - id: mdformat
-        # the library, research and theory pages carry LaTeX that mdformat
-        # escapes into nonsense; the generated claim views repeat the theory
-        # statements verbatim and must regenerate to an empty diff; station
-        # prompts and literal recipe tables are deployment inputs
-        exclude: ^(wiki/(research/|theory/|lemmas\.md|standing\.md)|library/|campaign/stations/)
+        # the library, research, theory and problem pages carry LaTeX that
+        # mdformat escapes into nonsense; the generated claim views repeat the
+        # theory statements verbatim and must regenerate to an empty diff;
+        # station prompts and literal recipe tables are deployment inputs
+        exclude: ^(wiki/(problems/[^/]+/[^/]+/|research/|theory/|lemmas\.md|standing\.md)|library/|campaign/stations/)
         additional_dependencies:
           - mdformat-gfm
           - mdformat-gfm-alerts

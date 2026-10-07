@@ -34,7 +34,9 @@ because the horns partition divergence (H1 is literally not-H2,
 kernel-proved as `Collatz.L527.h1_iff_not_h2`). The
 [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] decomposition
 uses the two-horn form; this claim is the assembled target the horns
-factor.
+factor. The problem itself is tracked at
+[[problems/collatz/no_divergent_orbit/_index|the no-divergent-orbit problem
+page]].
 
 **Shared vocabulary.** The Lean divergence notion
 (`Collatz.L529.DivergentOrbit`, the orbit tending to `Filter.atTop`)

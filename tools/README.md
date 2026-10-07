@@ -138,6 +138,25 @@ stem in its `library/<folder>/`, the paper's own words in full and never edited
 to satisfy a check. The scan also skips any path with a dot-directory part, such
 as the converter's record files under `.convert/`.
 
+Check the problem folders and their claim pages against the claims schema:
+
+```shell
+uv run --no-sync collatz problem-claims --path .
+uv run --no-sync collatz problem-claims --path . --settled   # a provisional standing fails
+uv run --no-sync collatz problem-claims --path . --write     # set the derived values first
+```
+
+The check reads every problem page under `wiki/problems/` and the claim pages of
+its `claims/` folder and prints one line per schema defect (keys and
+vocabularies, claim page names, the evidence order, the shape of `links`, the
+**Covers.** and **Depends on.** paragraphs, the dependency rule and the
+derivation of each problem's `status` and `claim`); a problem with no claim page
+keeps its provisional standing and is counted as transition debt unless
+`--settled` makes it a finding, and repeatable `--problem <slug>` options scope
+the write and the check alike to the named folders. The same check is the
+`problem claims` leg of `collatz gate`, which accepts `--settled` too. Exit 0
+means no findings, 1 findings, 2 a command or usage error.
+
 Install the repo-local git hooks (the pre-push backstop):
 
 ```shell

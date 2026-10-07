@@ -1,0 +1,379 @@
+"""Test the ``tools.core.problem_claims`` module."""
+
+from __future__ import annotations
+
+import pathlib
+
+import pytest
+
+import tools.core.problem_claims
+from tools.core.problem_claims import derive, lint_problem_claims, write_derived
+
+from .._helpers import write_page
+
+__all__ = [
+    'test_a_problem_with_consistent_claims_passes',
+    'test_each_schema_defect_is_one_finding',
+    'test_the_standing_is_derived_from_the_full_claims',
+    'test_a_provisional_standing_without_claims_is_debt_until_settled',
+    'test_an_accepted_claim_rests_only_on_accepted_pages',
+    'test_write_derived_sets_the_two_standing_lines_only',
+    'test_a_selection_scopes_the_check_and_the_write_to_named_folders',
+    'test_only_index_pages_with_a_status_are_problems',
+]
+
+_CLAIM = (
+    'title: A claimed proof',
+    'desc: A synthetic claim.',
+    'status: accepted',
+    'claim: proved',
+    'scope: full',
+    'evidence:',
+    '- refereed',
+    'links:',
+    '- url: https://example.org/paper',
+    '  kind: paper',
+    '  date: 2026-01-02',
+)
+_BODY = (
+    '***',
+    '',
+    'The claimant proves the statement; reviewed by the project on 2026-02-03.',
+    '',
+    '**Depends on.** Nothing beyond the cited paper.',
+)
+
+
+@pytest.fixture(autouse=True)
+def open_tag_vocabulary(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Run the shared schema tests with the tag vocabulary open.
+
+    The fixtures below carry the sibling repositories' synthetic tags; a
+    repository that closes the vocabulary to its own list (PROBLEM_TAGS)
+    covers that in a test of its own.
+    """
+    monkeypatch.setattr(tools.core.problem_claims, 'PROBLEM_TAGS', None)
+
+
+def _problem(
+    root: pathlib.Path,
+    folder: str = 'alpha/p1',
+    status: str = 'accepted',
+    claim: str = 'proved',
+    tags: str = '[alpha, beta]',
+) -> pathlib.Path:
+    """Write a problem index page under the fixture's problems tree."""
+    return write_page(
+        root / 'wiki/problems' / folder / '_index.md',
+        '---',
+        f'name: problems/{folder}',
+        'title: A synthetic problem',
+        'desc: A synthetic question.',
+        f'status: {status}',
+        f'claim: {claim}',
+        f'tags: {tags}',
+        '---',
+        '',
+        '***',
+        '',
+        '**Statement.** A synthetic question.',
+    )
+
+
+def _claim(
+    root: pathlib.Path,
+    name: str = '2026_01_02_claimant.md',
+    folder: str = 'alpha/p1',
+    *,
+    frontmatter: tuple[str, ...] = _CLAIM,
+    body: tuple[str, ...] = _BODY,
+) -> pathlib.Path:
+    """Write a claim page beside the fixture problem."""
+    return write_page(
+        root / 'wiki/problems' / folder / 'claims' / name,
+        '---',
+        *frontmatter,
+        '---',
+        '',
+        *body,
+    )
+
+
+def _without(lines: tuple[str, ...], *prefixes: str) -> tuple[str, ...]:
+    """Return ``lines`` without the lines starting with any of ``prefixes``."""
+    return tuple(line for line in lines if not line.startswith(prefixes))
+
+
+def _replace(lines: tuple[str, ...], prefix: str, *new: str) -> tuple[str, ...]:
+    """Return ``lines`` with the line starting with ``prefix`` replaced by ``new``."""
+    result = []
+    for line in lines:
+        if line.startswith(prefix):
+            result.extend(new)
+        else:
+            result.append(line)
+    return tuple(result)
+
+
+def test_a_problem_with_consistent_claims_passes(tmp_path: pathlib.Path) -> None:
+    """An accepted full claim with evidence and links derives the recorded standing."""
+    _problem(tmp_path)
+    _claim(tmp_path)
+    write_page(
+        tmp_path / 'wiki/problems/alpha/_index.md', '---', 'desc: An area.', '---'
+    )
+    findings, notes = lint_problem_claims(tmp_path)
+    assert findings == []
+    assert (
+        notes[0]
+        == '1 problem(s); 1 claim page(s); 0 provisional standing(s) without a claim page'
+    )
+
+
+@pytest.mark.parametrize(
+    ('frontmatter', 'body', 'name', 'message'),
+    [
+        (
+            _replace(_CLAIM, 'status:', 'status: believed'),
+            _BODY,
+            None,
+            "status 'believed' is not one of",
+        ),
+        (
+            _replace(_CLAIM, 'claim:', 'claim: decidable'),
+            _BODY,
+            None,
+            'scope must be partial',
+        ),
+        (
+            _replace(_CLAIM, 'scope:', 'scope: partial'),
+            _BODY,
+            None,
+            'carries a **Covers.** paragraph',
+        ),
+        (
+            (*_CLAIM[:6], '- formalized', '- refereed', *_CLAIM[7:]),
+            _BODY,
+            None,
+            'in the order reviewed, refereed, formalized',
+        ),
+        (_without(_CLAIM, 'evidence:', '- refereed'), _BODY, None, 'missing evidence'),
+        (
+            _replace(
+                _CLAIM, '- url:', '- kind: paper', '  url: https://example.org/paper'
+            ),
+            _BODY,
+            None,
+            'must name url first',
+        ),
+        (
+            _replace(_CLAIM, '  kind:', '  kind: blog'),
+            _BODY,
+            None,
+            'kind must be one of',
+        ),
+        (
+            _replace(_CLAIM, '  date:', '  date: 2026-01-02T00:00:00Z'),
+            _BODY,
+            None,
+            'date must be a calendar date',
+        ),
+        (
+            _CLAIM,
+            _replace(
+                _BODY,
+                '**Depends on.**',
+                '**Depends on.** [[research/missing|a missing page]].',
+            ),
+            None,
+            'is not a wiki page',
+        ),
+        (_CLAIM, _BODY, 'claimant.md', 'claim page name must be'),
+        (_CLAIM, _BODY, '2026_13_02_claimant.md', 'is not a calendar date'),
+    ],
+)
+def test_each_schema_defect_is_one_finding(
+    tmp_path: pathlib.Path,
+    frontmatter: tuple[str, ...],
+    body: tuple[str, ...],
+    name: str | None,
+    message: str,
+) -> None:
+    """Every defect of a claim page is one finding naming the page."""
+    _problem(tmp_path)
+    page = _claim(
+        tmp_path, name or '2026_01_02_claimant.md', frontmatter=frontmatter, body=body
+    )
+    findings, _ = lint_problem_claims(tmp_path)
+    prefix = f'{page.relative_to(tmp_path).as_posix()}: '
+    own = [finding for finding in findings if finding.startswith(prefix)]
+    assert len(own) == 1, findings
+    assert message in own[0]
+
+
+@pytest.mark.parametrize(
+    ('claims', 'expected', 'disagreement'),
+    [
+        ([('accepted', 'proved', 'full')], ('accepted', 'proved'), None),
+        (
+            [('accepted', 'proved', 'full'), ('accepted', 'disproved', 'full')],
+            ('accepted', 'disproved'),
+            'disagree',
+        ),
+        (
+            [('claimed', 'proved', 'full'), ('rejected', 'disproved', 'full')],
+            ('claimed', 'proved'),
+            None,
+        ),
+        (
+            [('claimed', 'proved', 'full'), ('claimed', 'disproved', 'full')],
+            ('claimed', 'contested'),
+            None,
+        ),
+        (
+            [('accepted', 'decidable', 'partial'), ('withdrawn', 'proved', 'full')],
+            ('open', 'none'),
+            None,
+        ),
+        ([('claimed', 'proved', 'conditional')], ('open', 'none'), None),
+    ],
+)
+def test_the_standing_is_derived_from_the_full_claims(
+    tmp_path: pathlib.Path,
+    claims: list[tuple[str, str, str]],
+    expected: tuple[str, str],
+    disagreement: str | None,
+) -> None:
+    """Accepted full claims settle, pending full claims claim, the rest derive nothing."""
+    pages = [
+        {'status': status, 'claim': claim, 'scope': scope}
+        for status, claim, scope in claims
+    ]
+    derived, reason = derive(pages)
+    assert derived == expected
+    assert (reason is None) == (disagreement is None)
+    # the recorded standing must match the derivation
+    _problem(tmp_path, status='open', claim='none')
+    for index, (status, claim, scope) in enumerate(claims):
+        frontmatter = _replace(_CLAIM, 'status:', f'status: {status}')
+        frontmatter = _replace(frontmatter, 'claim:', f'claim: {claim}')
+        frontmatter = _replace(frontmatter, 'scope:', f'scope: {scope}')
+        body = (
+            _BODY
+            if scope != 'partial'
+            else (*_BODY, '', '**Covers.** The finite check.')
+        )
+        _claim(
+            tmp_path,
+            f'2026_01_0{index + 1}_claimant_{index}.md',
+            frontmatter=frontmatter,
+            body=body,
+        )
+    findings, _ = lint_problem_claims(tmp_path)
+    mismatches = [finding for finding in findings if 'but the claims derive' in finding]
+    assert len(mismatches) == (2 if expected != ('open', 'none') else 0), findings
+
+
+def test_a_provisional_standing_without_claims_is_debt_until_settled(
+    tmp_path: pathlib.Path,
+) -> None:
+    """A claimless problem keeps its provisional values, counted as debt; settled mode fails it."""
+    _problem(tmp_path, 'alpha/p1', status='accepted', claim='proved')
+    _problem(tmp_path, 'alpha/p2', status='open', claim='none')
+    findings, notes = lint_problem_claims(tmp_path)
+    assert findings == []
+    assert '1 provisional standing(s) without a claim page' in notes[0]
+    findings, _ = lint_problem_claims(tmp_path, settled=True)
+    assert findings == [
+        "wiki/problems/alpha/p1/_index.md: provisional 'accepted'/'proved' with no claim page"
+    ]
+
+
+def test_an_accepted_claim_rests_only_on_accepted_pages(tmp_path: pathlib.Path) -> None:
+    """An accepted claim may depend on accepted claims and proved cards, not on pending ones."""
+    _problem(tmp_path, 'alpha/p1', status='accepted', claim='proved')
+    _problem(tmp_path, 'alpha/p2', status='claimed', claim='proved')
+    _claim(
+        tmp_path,
+        '2026_01_01_other.md',
+        'alpha/p2',
+        frontmatter=_without(
+            _replace(_CLAIM, 'status:', 'status: claimed'), 'evidence:', '- refereed'
+        ),
+        body=_replace(_BODY, '**Depends on.**', '**Depends on.** Nothing.'),
+    )
+    write_page(
+        tmp_path / 'wiki/theory/alpha/L1_card/_index.md',
+        '---',
+        'id: L1',
+        'status: proved',
+        '---',
+    )
+    write_page(tmp_path / 'wiki/research/note.md', '---', 'desc: A note.', '---')
+    body = _replace(
+        _BODY,
+        '**Depends on.**',
+        '**Depends on.** [[theory/alpha/L1_card/_index|L1]], [[research/note|a note]] and',
+        '[[problems/alpha/p2/claims/2026_01_01_other|the pending claim]].',
+    )
+    _claim(tmp_path, body=body)
+    findings, _ = lint_problem_claims(tmp_path)
+    assert findings == [
+        'wiki/problems/alpha/p1/claims/2026_01_02_claimant.md: an accepted claim depends on '
+        "'problems/alpha/p2/claims/2026_01_01_other', whose status is 'claimed'"
+    ]
+
+
+def test_write_derived_sets_the_two_standing_lines_only(tmp_path: pathlib.Path) -> None:
+    """Writing the derivation changes the status and claim lines and nothing else."""
+    page = _problem(tmp_path, status='open', claim='none')
+    _claim(tmp_path)
+    before = page.read_text(encoding='utf-8')
+    assert write_derived(tmp_path) == ['wiki/problems/alpha/p1/_index.md']
+    after = page.read_text(encoding='utf-8')
+    assert after == before.replace('status: open', 'status: accepted').replace(
+        'claim: none', 'claim: proved'
+    )
+    assert write_derived(tmp_path) == []
+    assert lint_problem_claims(tmp_path)[0] == []
+
+
+def test_a_selection_scopes_the_check_and_the_write_to_named_folders(
+    tmp_path: pathlib.Path,
+) -> None:
+    """Selected folders alone are written and checked; an unknown name is a finding."""
+    _problem(tmp_path, 'alpha/p1', status='open', claim='none')
+    _problem(tmp_path, 'alpha/p2', status='open', claim='none')
+    _claim(tmp_path, folder='alpha/p1')
+    _claim(tmp_path, folder='alpha/p2')
+    assert write_derived(tmp_path, select=('p2',)) == [
+        'wiki/problems/alpha/p2/_index.md'
+    ]
+    findings, notes = lint_problem_claims(tmp_path, select=('p2', 'p9'))
+    assert findings == ['p9: no problem folder of that name']
+    assert notes[0].startswith('1 problem(s); 1 claim page(s); 0 provisional')
+    assert write_derived(tmp_path) == ['wiki/problems/alpha/p1/_index.md']
+
+
+def test_only_index_pages_with_a_status_are_problems(tmp_path: pathlib.Path) -> None:
+    """Area indexes, claims indexes and leaf pages are not problems; a missing tree is an error."""
+    with pytest.raises(NotADirectoryError):
+        lint_problem_claims(tmp_path)
+    _problem(tmp_path, 'alpha/p1')
+    _claim(tmp_path)
+    write_page(tmp_path / 'wiki/problems/_index.md', '---', 'desc: Problems.', '---')
+    write_page(
+        tmp_path / 'wiki/problems/alpha/_index.md', '---', 'desc: An area.', '---'
+    )
+    write_page(
+        tmp_path / 'wiki/problems/alpha/p1/claims/_index.md',
+        '---',
+        'desc: Claims.',
+        '---',
+    )
+    write_page(
+        tmp_path / 'wiki/problems/alpha/p1/notes.md', '---', 'status: open', '---'
+    )
+    findings, notes = lint_problem_claims(tmp_path)
+    assert findings == []
+    assert notes[0].startswith('1 problem(s); 1 claim page(s)')
