@@ -7,12 +7,13 @@ desc: |
   quantitative density form at p*). One parity bit per hop refutes
   realization; the banked ground is PT, the exact criticality and
   budget theorems, the constant-2 kill, and the periodic-pattern
-  kill through period 14. The bar is fixed in advance.
+  census (least period exactly 15 a gated theorem, periods 2-14 and
+  16-32 author-recorded computation). The bar is fixed in advance.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T02:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:56:12Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors/mod2_parity_program
@@ -24,6 +25,12 @@ updated: 2026-09-05T00:54:50Z
 **Status: OPEN. The bar below is fixed before any candidate is
 assessed against it. A candidate's death is recorded on this door
 with its brick, never re-walked.**
+
+On 2026-10-07 the periodic-pattern ground was restated to the
+general_orbit_cardinality_criterion lead's own record: its gated theorem
+is least period exactly 15, periods 2–14 are author-recorded computation
+reports with zero survivors, no universal period-1–14 theorem is
+claimed, and all of it is conditional on the corrected periodic bridge.
 
 ## The program
 
@@ -178,11 +185,13 @@ corner-confined x > 1 must sustain the all-odd valuation invariant
 
 **Partial credit is recorded, never bar-passing**: a kill of a named
 enemy subclass files on this door as ground gained — the
-eventually-periodic class through period 14 is already banked
-([[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]],
-with
+eventually-periodic class is censused through period 32
+([[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]]:
+least period exactly 15 a gated theorem, periods 2–14 and 16–32
+author-recorded computation, all conditional on the corrected periodic
+bridge; with
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/_index|shift_coordinate_constant2_kill]]
-its constant-pattern ancestor) — but the bar is the class-level
+its constant-pattern ancestor, period 1) — but the bar is the class-level
 parity event, and only that closes the door.
 
 ## Banked ground and standing bricks
@@ -190,7 +199,10 @@ parity event, and only that closes the door.
 Banked (tier-0 candidate rungs unless the ledger says otherwise, read
 live): PT's 160-row carrier; (M1) exact criticality + exact depth
 symmetry; (M2) the p* density floor; R3 (no all-odd tail is
-eventually constant depth 2); the period ≤ 14 periodic-pattern kill;
+eventually constant depth 2); the periodic-pattern census (least period
+exactly 15 a gated theorem; periods 2–14 and 16–32 author-recorded
+computation reports with zero survivors; conditional on the corrected
+periodic bridge);
 the 465-extinction of the exhaustive margin tree; the two-rail
 capital decision boundary — the all-odd game is DECIDED by
 (d, D′ mod 2, v₂(b+1), v₂(b−1)) everywhere except the depth-2

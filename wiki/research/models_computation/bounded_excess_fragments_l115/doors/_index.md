@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:33:29Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/models_computation/bounded_excess_fragments_l115/doors
@@ -33,16 +33,19 @@ superset behind the (ii) certificates, exactness of the crossing
 J1, threshold extremality, and witness re-realization by
 independent bit-lifting. Every prong terminated in a
 re-derivation; the one delta found is the recorded j = 1
-ledger-base convention, not a defect.
+ledger-base convention, not a defect. The program missed the
+clause (ii) defect over num/den > 2 that a later independent
+review found, since repaired.
 
 [[research/models_computation/bounded_excess_fragments_l115/doors/sup_e_uniform_anti_coverage/_index|sup_e_uniform_anti_coverage/]]: Open door: sup_E of the certified fragment rates versus the full
 family's rate, and the uniform-in-E anti-coverage form blocked at
 the E0 = 12 crossing. A stronger certified full-family lower
 constant would reopen the mechanism; effective Diophantine
 control on the driving Sturmian slope (L328) is the input shape
-the failure analysis names as missing. A verification-round
-probe at L = 1024 blocks the window mechanism below 19/10 for
-every E >= 8, leaving E = 7 the only genuinely undecided value.
+the failure analysis names as missing. A probe at L = 1024 by a
+verification pass with no retained record blocks the window
+mechanism below 19/10 for every E >= 8, leaving E = 7 the only
+genuinely undecided value; it carries no standing.
 
 ***
 

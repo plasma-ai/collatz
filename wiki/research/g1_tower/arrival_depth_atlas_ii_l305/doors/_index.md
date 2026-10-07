@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:59:41Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g1_tower/arrival_depth_atlas_ii_l305/doors
@@ -16,8 +16,9 @@ updated: 2026-09-07T06:00:46Z
 [[research/g1_tower/arrival_depth_atlas_ii_l305/_index|..]]
 
 [[research/g1_tower/arrival_depth_atlas_ii_l305/doors/killshapes_reopen/_index|killshapes_reopen/]]: The reopened G1 kill-shapes route (status open): the atlas's two
-unexecuted kill shapes -- the (v, m) moving-window pinch and the
-ch-1 price-gap push -- made viable by three later results: L328's
+unexecuted kill shapes (deep-top banking, moving-window recurrence),
+with legs the (v, m) moving-window pinch and the ch-1 price-gap
+push, made viable by three later results: L328's
 certified u = 1 kill line (threshold collapse 2^11803 -> 2^295),
 the DL mantissa ledger with DL-5 all-ones repulsion, and the
 landing of the run-ledger family (L265/L266). Reopened with

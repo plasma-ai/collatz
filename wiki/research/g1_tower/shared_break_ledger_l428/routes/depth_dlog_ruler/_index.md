@@ -3,7 +3,7 @@ name: research/g1_tower/shared_break_ledger_l428/routes/depth_dlog_ruler
 desc: |
   The depth–dlog ruler: depth is pinned in one class mod 2^{K−2} by
   the mantissa-carry phase, equal at deep arrivals to its truncated
-  base-3 dlog. The phase-transport recursion is now derived and
+  base-3 dlog. The phase-transport recursion is derived and
   verified at scale: the demand stream is the valuation ruler
   sampled along a one-variable dlog walk with poles at the two unit
   rungs, a half-Fermat ladder converging to log_2adic(−3)/4, and one
@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-10-07T20:03:52Z
+updated: 2026-10-07T20:48:06Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/depth_dlog_ruler
@@ -157,9 +157,10 @@ identifications; the pole ladder `p_d = −1 − 2^d·3^{−d} → −1`).
 
 Structure constants, all exact: renormalized step
 `−m' = u_ν·(w/2^ν) mod 2^{ν+2}` at scale `ν = v_2(w)` with the
-half-Fermat ladder `u_ν = (3^{2^ν} − 1)/2^{ν+2} = Π_{k<ν}(3^{2^k}+1)/2 →
-Λ_3 = log_2adic(−3)/4` (`v_2(u_ν − Λ_3) = ν + 1` exactly; the ladder is
-realized as the first anchors of the Mersenne skeletons `2^{2^ν} − 1`);
+half-Fermat ladder `u_ν = (3^{2^ν} − 1)/2^{ν+2} =
+Π_{0<k<ν}(3^{2^k}+1)/2 → Λ_3 = log_2adic(−3)/4` (`v_2(u_ν − Λ_3) = ν + 1`
+exactly; the ladder is realized as the first anchors of the Mersenne
+skeletons `2^{2^ν} − 1`);
 constant-scale blocks freeze the step to "AP mod 2^ν" ONLY (the step is
 mantissa-dependent above `ν + 2` bits — never import the S-unit family's
 full-precision AP wording); and per scale EXACTLY ONE steering class
@@ -169,7 +170,7 @@ as a theorem-shaped finite-table fact. Block law on rung-center
 distances: per-hop distance drop exactly `d + g`, block length
 `⌈v_0/(d+g)⌉ − 1` with the tail rule (`v_f > g` keeps the breaking hop).
 
-The missing theorem is now the **cross-block half alone**: the carry is
+The missing theorem is the **cross-block half alone**: the carry is
 the only channel that refreshes distance-to-pole bits after a break, and
 the needed statement — no positive orbit's address stream recites the
 `b*`-chain at pd times eventually always — must consume magnitude

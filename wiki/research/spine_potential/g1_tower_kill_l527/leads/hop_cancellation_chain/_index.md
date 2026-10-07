@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T10:25:06Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/hop_cancellation_chain
@@ -104,8 +104,9 @@ itself.
 
 The `g = 1` rail: bare `+1` deposits with pure 3-power blocks — the
 known free-funding rail (compare
-[[theory/g1_tower/L599_record_skeleton_package/flat_face_identity/_index|flat_face_bank_price]])
-reappearing as the degenerate-Mersenne corner. Any prosecution of this
+[[theory/g1_tower/L599_record_skeleton_package/flat_face_identity/_index|flat_face_identity]]'s
+bank price) reappearing as the degenerate-Mersenne corner. Any
+prosecution of this
 lead handles the all-`g=1` stream first; a mechanism that only handles
 `g >= 2` deposits has not engaged the enemy.
 

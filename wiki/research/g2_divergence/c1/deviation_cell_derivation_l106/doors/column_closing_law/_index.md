@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:46:11Z
 ---
 
 # research/g2_divergence/c1/deviation_cell_derivation_l106/doors/column_closing_law
@@ -32,10 +32,11 @@ is the proved general law -- for every j, the exact largest l with
 Delta(l, j) != 0 -- turning the finite table into a theorem for all
 (l, j).
 
-**The identified mechanism.** By Lemma A the cell dies exactly when
-(1,1) enters pi_j(S): some state with multiplier == 1 (mod 2^j) and
-value == 1 (mod 2^j) becomes reachable. Through the dictionary
-(clause (b)) this is a window-covering question: does the constant
+**The identified mechanism.** By Lemma A (the boundary law (A)) a +1
+cell is one where (1,0) lies in pi_j(S) and (1,1) does not, so it dies
+when (1,1) enters pi_j(S) while (1,0) stays: some state with multiplier
+== 1 (mod 2^j) and value == 1 (mod 2^j) becomes reachable. Through the
+dictionary (clause (b)) this is a window-covering question: does the constant
 set C_3(l, a) (a a multiple of ord_{2^j}(3)) meet the residue class
 2^l u (mod 3^a) inside the window 2^l (u - 3^a) < c <= 2^l u for
 some u == 1 (mod 2^j)? The odd-children rotation acts on constants

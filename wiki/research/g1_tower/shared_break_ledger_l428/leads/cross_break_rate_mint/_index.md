@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:22Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/cross_break_rate_mint
@@ -27,10 +27,10 @@ updated: 2026-09-05T00:54:50Z
 
 **The observation.**
 [[theory/spine_potential/L527_g1_tower_kill/_index|L527's tower-kill shell
-names two needs: the break-ledger rate law — pd depths tending to
-infinity force re-anchorings at a rate the shared ledger cannot
-finance, its rank-1 move — and the g1_tower tower-descent corpus as
-the mathematics the shell targets]]. Two candidates already on this
+names two needs: the break-ledger rate law — a lower bound on the
+financing cost of clearance along pd anchors, stated on the clearance
+and never the depths, its rank-1 door — and the g1_tower
+tower-descent corpus as the mathematics the shell targets]]. Two candidates already on this
 claim's ladder compose so both needs land as ONE filing: the rate law
 minted once, carrying both its instruments and its break-crossing
 engine.
@@ -104,8 +104,8 @@ rate law as the last of its three open composition claims — the
 area's named missing object]], and
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|L527's
 break_ledger_rate door routes to this claim's demand_rate_law door as
-the spine-side leg: a proof of the rate law plus the shared ledger
-closes H1 on the repaired tending form directly]]. One filing
+the spine-side leg: a proof of the rate law composed with the
+standing budget closes H1 on the repaired tending form directly]]. One filing
 discharges this claim's named gap and hardens L304's H1 horn
 simultaneously — L527's two needs met by one object.
 

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads
@@ -73,8 +73,8 @@ falsifier, re-based to an explicit Ostrowski substitution operator
 (phase, drift, precision lift). Tier 0.
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/denominator_fibration/_index|denominator_fibration/]]: Reformulation lead (stronger, wider target): T on Z_2 ∩ Q
-preserves denominators, and the denominator-q fiber is exactly the
-3n+q family — the covariance family is one map's fibration. L529-Q
+preserves denominators prime to 3, and the denominator-q fiber is
+exactly the 3n+q family — the covariance family is one map's fibration. L529-Q
 (no rational divergence) is the covariance-saturated target; the
 bounded-storage coasting creature is realized as a genuine cycle in
 fiber q = 5077565, forcing cell-(a) legs to consume the
@@ -109,12 +109,13 @@ progress. The remaining anchored-floor demand equals the original
 corner kill, not yet an instrument. Tier 0.
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/eff_family/_index|eff_family/]]: Reformulation lead (stronger direction): the effective family
-L529-eff(f) — for all n, max_k T^k(n) <= f(n) — has a Pi01
+L529-eff(f) — for all n, max_k T^k(n) <= f(n) — is Pi01 with a
 decidable matrix (pigeonhole within f(n)+1 steps), and PA-provable
 L529 yields a provably-total excursion bound. Axiom-level proofs of
 any L529-eff(f) are impossible by the ghost family; any bound's
-proof must consume carry data. The converse bridge is
-conjecture-shaped; a shelf lead, not itself an attack target.
+proof must consume carry data. L529 implies the instance for the
+orbit-maximum f, so the price lies in an f given with a mechanism
+or proved total; a shelf lead, not itself an attack target.
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/expanding_word_master_reformulation/_index|expanding_word_master_reformulation/]]: Reformulation lead, two layers. M2, the expanding-word master:
 every non-eventually-periodic anchor word with rho_N -> infinity
@@ -191,7 +192,7 @@ the two weld shapes, the CARRY normal form, and finite-window
 realized-word counting. Constrained-prefix and tail-fed approaches
 remain open; the band-to-digit transfer supplies one tail-complexity
 mechanism. Tier 0, with L614's disputed routing corollaries carried
-at their recorded unreviewed standing.
+with their recorded ungraded adverse verdict.
 
 ***
 

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:21Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/least_representative_floors
@@ -48,6 +48,8 @@ non-initial anchor). Exact-integer regression: 40/40 constructive word
 lifts and 12/12 exhaustive spacing checks (class spacing exactly
 `2^{A_k+1}`), 5,416 slaving congruences, mutation controls (wrong-parity
 word realized by zero seeds; short modulus splits detection) all fire.
+These counts, like the 2,774 floor checks below, are author-recorded;
+no script or log is retained with this lead.
 
 **The corollary with teeth.** Any instrument whose hypothesis AND
 conclusion are bounded-window, bounded-modulus measurable is dead by this

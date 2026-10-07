@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T22:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:35Z
 ---
 
 # research/g2_divergence/c2/level4_steered_witness_l432/doors/plus_native_modelhood
@@ -43,7 +43,7 @@ modelhood only.
 
 **Why dormant rather than open.** Every stated consequence of the
 witness already reaches eps = +1 through the L16 transport with
-identical constants (consumed in
+identical certificate data, the same lam (consumed in
 [[theory/g2_divergence/c2/L164_level4_barrier_bracket/_index|L164]]'s barrier
 clause), and the
 mirrored +1 certificate is machine-verified as corroboration; a
@@ -53,4 +53,8 @@ the deficit exactly (e.g. certifying over the shifted variable
 2s - 1 or pricing the deficit into the Perron vector) is untried at
 any level -- so the door stays dormant, not walled: reopen it only
 if some future consumer genuinely needs +1-native structure rather
-than transported consequences.
+than transported consequences. The level-3
+[[research/g2_divergence/realization/level3_density_barrier_l113/doors/plus1_native_modelhood/_index|+1-native-modelhood
+door]] records one such deficit-tracking route, unexecuted: group the
+deficits by odd runs and raise the root size from C0/(1 - lam)^2 to
+C0/(1 - lam)^2 + C0/(2(1 - lam)); its lemma is not proved there.

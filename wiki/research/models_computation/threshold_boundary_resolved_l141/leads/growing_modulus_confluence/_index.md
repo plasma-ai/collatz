@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:34Z
 ---
 
 # research/models_computation/threshold_boundary_resolved_l141/leads/growing_modulus_confluence
@@ -45,7 +45,8 @@ fixed-modulus table -- at every template, uniformly in the
 threshold]], and its survivor door
 [[research/g0_cycles/marf_no_decrease_certificate_l167/doors/richer_observables/_index|demands
 atoms reading unboundedly many 2-adic digits with cancellation,
-priced at a +K(L3-1) log-gain entry fee on all-ones windows]].
+priced at a +K(L3-1) log-gain entry fee on all-ones windows (a
+floating-point exploration figure with no claim weight)]].
 Schema v1:
 [[theory/spine_potential/L27_schema_v1_impossibility/_index|L27 kills every
 bounded-depth gauge n^alpha gamma(n mod 2^tau) -- every finite
@@ -55,10 +56,12 @@ front
 exactly the gauges pricing unbounded statistics (theta^{t(n)}) and
 the parametric obligation families past them]]. Schema v2:
 [[theory/spine_potential/L62_t_gauge_capstone/_index|L62 kills
-symbol-reading stopping rules -- global or class-adaptive -- over
-every finite residue partition of any moduli, and its residual gaps,
-stated on-page, are class-adaptive rules over UNBOUNDED parametric
-families and history-reading rules with per-member firing bounds]].
+symbol-reading stopping rules -- global or class-adaptive -- for the
+t-gauge family n^alpha g(t(n)) over every finite residue partition
+of any moduli, and its residual gaps, stated on-page, are
+class-adaptive rules over UNBOUNDED parametric families and
+history-reading rules over parametric families with per-member
+firing bounds]].
 Four formalisms, one verdict: a surviving descent certificate must
 read 2-adic data at unboundedly growing modulus or depth.
 

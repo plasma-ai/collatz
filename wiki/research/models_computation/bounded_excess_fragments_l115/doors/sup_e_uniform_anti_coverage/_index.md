@@ -6,14 +6,15 @@ desc: |
   the E0 = 12 crossing. A stronger certified full-family lower
   constant would reopen the mechanism; effective Diophantine
   control on the driving Sturmian slope (L328) is the input shape
-  the failure analysis names as missing. A verification-round
-  probe at L = 1024 blocks the window mechanism below 19/10 for
-  every E >= 8, leaving E = 7 the only genuinely undecided value.
+  the failure analysis names as missing. A probe at L = 1024 by a
+  verification pass with no retained record blocks the window
+  mechanism below 19/10 for every E >= 8, leaving E = 7 the only
+  genuinely undecided value; it carries no standing.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T19:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:51:20Z
 ---
 
 # research/models_computation/bounded_excess_fragments_l115/doors/sup_e_uniform_anti_coverage
@@ -42,7 +43,11 @@ concrete reopenings:
   certificate passes the 19/10 frontier, so by the certified-set
   nesting the window mechanism can never place any E >= 8 below
   19/10; E = 7 is the only genuinely undecided value (its exact
-  bracket still straddles 19/10 at L = 1024). Larger L may decide
+  bracket still straddles 19/10 at L = 1024). This probe is the
+  claim card's description of an independent verification pass
+  whose report, grade and record are not retained in this
+  repository, so it carries no standing; at the shipped L = 512
+  the undecided zone is E in {7, ..., 11}. Larger L may decide
   E = 7 — the computation is mechanical but the window products
   grow with L.
 - **Diophantine input.** The failure analysis for pushing the
@@ -50,12 +55,13 @@ concrete reopenings:
   advisory) names a missing input shape: effective control on the
   continued-fraction growth of the driving Sturmian slope.
   [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]
-  supplies exactly such control (an effective bound of the form
-  q_{k+1} < 360 q_k^{13.3} on convergent denominators), which
-  could make window-length choices effective instead of
-  exploratory. Whether it closes any of the open forms here is
-  unassessed — the note records the input's existence, not a
-  route.
+  supplies such control for log2 3 (an effective bound
+  q_{k+1} < 360 q_k^{13.3} on its convergent denominators); the
+  m = 3 driving slope is its reciprocal, an elementary transfer,
+  and the m = 5 slope is not covered. It could make window-length
+  choices effective instead of exploratory. Whether it closes any
+  of the open forms here is unassessed — the note records the
+  input's existence, not a route.
 
 **What would NOT count.** The all-dip uniform statement is FALSE
 outright (balanced-ray witness, part (iv)); no reopening can

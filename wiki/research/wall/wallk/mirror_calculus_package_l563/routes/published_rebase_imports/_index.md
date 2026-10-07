@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T09:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:04Z
 ---
 
 # research/wall/wallk/mirror_calculus_package_l563/routes/published_rebase_imports
@@ -24,7 +24,11 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.** Recorded by its author; tier 0. Lead language throughout;
 this is citation infrastructure and a novelty-protection route, not an
-instrument — nothing here claims a kill.
+instrument — nothing here claims a kill. Disclosure (2026-10-07): the
+L563(a) entry formerly cited Bernstein–Lagarias Cor. A.3 for the uniqueness
+of Phi; the uniqueness proof is the one on page 2, and Cor. A.3 is the
+equivalence of solenoidal bijection, solenoidal homeomorphism and 2-adic
+isometry.
 
 **What the theorem-level reading found.** Grades per clause, each named
 by its published home:
@@ -32,8 +36,8 @@ by its published home:
 - **L563(a), the follower-class closed form** — ONE STEP from Bernstein,
   "A non-iterative 2-adic statement of the 3N+1 conjecture" (Proc. AMS
   121, 1994), display (2) (equivalently Bernstein–Lagarias, "The 3x+1
-  conjugacy map", Canad. J. Math. 48 (1996), (1.6) with Cor. A.3 for
-  uniqueness): with A_0 = 0, the congruence
+  conjugacy map", Canad. J. Math. 48 (1996), (1.6), with Phi's uniqueness
+  proved on page 2 from (1.3) and (1.4)): with A_0 = 0, the congruence
   r_w == −Σ_{i=0..tau} 3^{−(i+1)} 2^{A_i} (mod 2^{A+1}) is the
   word-boundary truncation of Bernstein's completed expansion (tail terms
   carry exponents >= A+1; the two forms differ by 4·3^{−(tau+1)}2^A ==
@@ -58,10 +62,11 @@ by its published home:
   Wirsching's convolution split e_l = p_l * g_l, whose coin capacities
   2·3^(l−1) are the excess quantum).
 - **L564(1), duality** — ONE-STEP composite: local rule STATED
-  (Krasikov 1989, display (2.1), page 792; Wirsching DCDS (1.3)), class-function property STATED
-  (DCDS (1.2)), aggregated count STATED (DCDS (1.4)); the
-  deterministic-walk bijection as packaged is stated nowhere reached —
-  it follows by one short induction from the stated pieces.
+  (Krasikov 1989, display (2.1), page 792; Wirsching DCDS (1.3)),
+  class-function property STATED (DCDS (1.2)), aggregated count STATED
+  (DCDS (1.4)); the deterministic-walk bijection as packaged is stated
+  nowhere reached — it follows by one short induction from the stated
+  pieces.
 - **L564(2), monotone-pruning completeness** — NEITHER: no published
   statement of least-representative monotonicity along backward words
   or threshold-pruned-enumeration exhaustiveness was found in the six
@@ -88,10 +93,10 @@ antecedents).
 **What landing buys.** Published provenance replaces derivation on the
 package's critical path; tower-limit arguments over nested words gain the
 completed 2-adic object (the follower classes cohere into the published
-isometry, and Bernstein's application (iii) supplies the cycle-doubling
-tower); the wider-alphabet roadmap item on the duality claim reduces to
-notation cost; and the chapter's novelty claim stands on one clause,
-checked, instead of four, unchecked.
+isometry, and Bernstein's third application, on page 3, supplies the
+cycle-doubling tower); the wider-alphabet roadmap item on the duality
+claim reduces to notation cost; and the chapter's novelty claim stands on
+one clause, checked, instead of four, unchecked.
 
 **Sign-site, tagged plainly.** SIGN-BLIND by construction: the
 Bernstein/B–L formalism is published for the whole family (the +1 enters

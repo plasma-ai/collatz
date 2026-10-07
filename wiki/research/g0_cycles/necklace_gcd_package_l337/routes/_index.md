@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g0_cycles/necklace_gcd_package_l337/routes
@@ -18,8 +18,9 @@ updated: 2026-09-05T00:54:50Z
 [[research/g0_cycles/necklace_gcd_package_l337/routes/critical_hecke_mahler_cocycle/_index|critical_hecke_mahler_cocycle/]]: Dead route: the standard-word rho ladder is an exact
 phase-corrected finite boundary sum with a proved critical-boundary
 asymptotic, but the corpus already holds the deviation-block
-machinery this rests on, and the CF route's open legs ask for rung
-availability and intercept timing, not coefficient size.
+machinery this rests on, and the CF route's legs asked for rung
+availability and intercept timing, not coefficient size (L583
+dissolves both with no sharper coefficient estimate).
 
 ***
 

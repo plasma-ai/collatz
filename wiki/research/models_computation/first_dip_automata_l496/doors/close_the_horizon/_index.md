@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T17:55:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:09:51Z
 ---
 
 # research/models_computation/first_dip_automata_l496/doors/close_the_horizon
@@ -41,8 +41,15 @@ second input track) with the staircase as a first-order
 consequence; (2) the
 [[theory/models_computation/L21_fixed_level_obstruction/_index|L21]]
 mechanism upgraded from per-level
-citation to an all-j emptiness theorem, which would settle C11
-beyond the horizon without new machinery; (3) growth laws for
+citation to an all-j emptiness theorem for C11. L21 (ii) already
+holds for all j, but it locates only first class-level dips, and
+only at (3, +1); integer-level emptiness off the staircase also needs
+that no member of an earlier-dipped class first dips there (its
+level-j ray threshold can lie below the parent's folded threshold)
+and, at (3, -1), that the fresh pieces there are memberless — both
+machine decisions per level, not consequences of L21 (the card's
+review, F3). An all-j theorem needs an argument for those, and an
+m = 5 analogue; (3) growth laws for
 |F_j|min along Beatty levels (the recorded sizes suggest roughly
 geometric growth), which would turn the size table into a checked
 prediction. Status: dormant; nothing in range contradicts any of

@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T05:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:46Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/doors/above_fence_boundary
@@ -39,8 +39,9 @@ extension propagates through the funnel with no change to its
 logic.
 
 **What a fence-free funnel needs.** At least one leg replaced by an unfenced
-mechanism: on the u = 1 side that means beating the exponent-2 Dirichlet quality
-(walled — see L377's
+mechanism: on the u = 1 side that means a uniform mechanism against large-O
+drift beyond the measure envelopes, since beating the fenced measure's
+exponent-2 Dirichlet quality is walled (L377's
 [[research/g1_tower/u1_residual_collapse_l377/doors/s3_giant_o/_index|s3_giant_o]] door:
 the mechanism direction is open, the constant direction is not); on the u != 1
 side, an unfenced analog of PW-2 (the inhomogeneous form of the L328 genre —
@@ -48,8 +49,10 @@ nothing of the kind is in the corpus, though
 [[../library/mignotte_voutier_2022_three_logs_kit/_index|the linear-forms shelf holds the
 Mignotte-Voutier three-logs kit for exactly this inhomogeneous shape, a
 prospective instrument no proof path consumes yet]]); on the germ side, a
-non-Diophantine reading of the long-range ledger (walled as a genre — L378's
-[[research/g1_tower/consecutive_germ_empty_l378/doors/long_range_zero_law/_index|long_range_zero_law]]).
+non-Diophantine reading of the long-range ledger (the Diophantine genre is
+walled there, and such a reading is what L378's
+[[research/g1_tower/consecutive_germ_empty_l378/doors/long_range_zero_law/_index|long_range_zero_law]]
+door names as reopening it).
 The honest summary: above the fences the funnel is a conjecture shaped like its
 fenced self, warranted only at GU's fixed leg.
 

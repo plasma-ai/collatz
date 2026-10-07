@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T06:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:46Z
 ---
 
 # research/g1_tower/anchor_clearance_reduction_l577/leads/carry_chain_bound
@@ -84,11 +84,13 @@ and `8 − 3L3` per even step, so every carry chain must reset within
 
 ## Honesty block (rides verbatim)
 
-Proof-backed, **census-silent**: the census never approaches the bound
-— the longest observed chain over all odd seeds `≤ 100,000` is **5
-blocks** (witness seed 9,079), against a bound in the hundreds, and the
-halved-slack mutation control of the grading pass fired **0 times** and
-is booked as **non-discriminating**. The run confirms nothing beyond
+Proof-backed, **census-silent**: the census cannot discriminate the
+bound — the longest observed chain over all odd seeds `≤ 100,000` is
+**5 blocks** (witness seed 9,079), against a per-chain bound that stays
+below 27.4 blocks in that range (every orbit value there is below
+`2^29.6`, and `3 · 29.6/(8 − 3L3) < 27.4`), and the halved-slack
+mutation control of the grading pass fired **0 times** and is booked as
+**non-discriminating**. The run confirms nothing beyond
 consistency; this lead rests on its proof alone, and a genuine evidence
 pass would need a family engineered to run long carry chains. The
 machine face is the independent audit
@@ -96,7 +98,10 @@ machine face is the independent audit
 L577(C) recursion cross-checks with 0 fails, 1,149,405 exact CP2 checks
 with 0 fails, 90,777 maximal carried chains with the repaired display
 and both final bounds at 0 violations, and the reset-only and
-CP2-constant-2 controls firing 78,374 and 4,558 times.
+CP2-constant-2 controls firing 78,374 and 4,558 times. On 2026-10-07
+the earlier description of the bound as "in the hundreds" over this
+census was corrected to its ceiling of 27.4 blocks; the 5-block
+maximum and the census's non-discriminating standing are unchanged.
 
 **The bound KILLS NOTHING.** H1 needs only `Q → ∞` along pd anchors,
 and resets with large local demand `3d' − 2g` remain fully available —

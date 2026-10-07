@@ -14,7 +14,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-31T19:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:15:51Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/pushforward_dilation_ladder
@@ -196,8 +196,8 @@ algebra still cannot separate either one.
 The affine \(+1\) enters through the literal carry monomials, but the walled
 class discards that content: its identities depend only on
 \(2^A\equiv3^K\pmod{|\Delta|}\), never on \(\Delta>0\) or the L371 window, so
-they persist verbatim at the inhabited twins \((2,3)\) and \((7,11)\), where the
-same exact demand has 3 and 11 zero-phase hits. **The \(+1\) is not consumed at
+they persist verbatim at the inhabited \(3n-1\) twins \((K,A)=(2,3)\) and
+\((7,11)\), where the same exact demand has 3 and 11 zero-phase hits. **The \(+1\) is not consumed at
 the sign-site — that is the wall.** No corner exclusion is claimed here.
 
 The only property of \(w_\eta\) an arbitrary weight lacks is **character

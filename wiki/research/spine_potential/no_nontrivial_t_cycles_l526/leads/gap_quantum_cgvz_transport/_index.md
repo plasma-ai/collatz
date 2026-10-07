@@ -13,7 +13,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-31T20:42:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:52Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/gap_quantum_cgvz_transport
@@ -28,7 +28,9 @@ obligation stated. The published companion result to the
 box-Kronecker gap literature (Cobeli–Groza–Vâjâitu–Zaharescu,
 "Generalization of a theorem of Steinhaus" genre) proves difference
 sets of box-Kronecker sequences are sums of at most 2^k gap quanta —
-the strongest known "gap quantum" law on a structured spectrum.
+the strongest known "gap quantum" law on a structured spectrum. The
+paper is not held in the library, and this attribution has not been
+checked against it.
 
 ## The test, stated
 
@@ -64,5 +66,7 @@ Sign-site: gaps are differences of carry sums, so the +1 sits in
 every quantum candidate 3^a·2^b through the carry monomials; a
 bounded law's decision-relevant use would still have to consume the
 displacement (the route's fence). Twin: both signs run; the (7,11)
-zero gaps are degenerate quanta and the recorded control.
+twin's recorded control is the route's 11 zero upper gaps at its
+closure ranks, which are target-to-spectrum gaps: consecutive spectrum
+gaps never vanish, since S is injective on a cell.
 L5/L118/L167 (tier 0, read live) unengaged by a measurement.

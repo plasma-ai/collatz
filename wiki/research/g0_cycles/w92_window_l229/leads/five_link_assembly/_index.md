@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:01:30Z
 ---
 
 # research/g0_cycles/w92_window_l229/leads/five_link_assembly
@@ -74,8 +74,9 @@ entry adds their composition, never a duplicate of any one of them.
   parametrizes the corner's full word population as the displacement
   ball of the mechanical rung word with rho as its evaluator]], and
   [[theory/g0_cycles/L370_duty_atlas_descent/_index|L370, which identifies
-  the descent atlas's rung-184 sector with the corner window W92*
-  itself]]: together the block-granularity normal form for the
+  the descent atlas's rung-184 sector as the doubled corner cell's
+  shadow of the corner window W92*, in bijection with its surviving
+  m = 92 population]]: together the block-granularity normal form for the
   corner word ball -- the exact object whose regularity the door's
   hinge asks about.
 - **Link 3 -- assembly discipline: per-prime emptiness is a finite
@@ -95,11 +96,15 @@ entry adds their composition, never a duplicate of any one of them.
   at what geometric rate]].
 - **Link 4 -- the amplifier.** [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369's
   certified corner-slice census -- 1,042,488,102 candidates, zero
-  survivors, and a recorded 10^11-scale gap between the completed
-  record and the window that closes m = 92 outright]] factors into
-  L120's translate directions, where L531's survivor law kills whole
-  bands at once (empty / everything / one class mod ord_p(2/3))
-  instead of word by word: the named alternative to enumeration
+  survivors]], with
+  [[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/_index|the
+  full_window door's recorded population ratio of 5-6 x 10^11]]
+  between it and the first-order census through X*
+  (the window whose clearance closes m = 92 under L230's hypotheses),
+  factors into L120's translate directions, where L531's survivor law
+  sieves whole bands at once (empty / everything / one class mod
+  ord_p(2/3); only the empty branch kills a band outright) instead of
+  word by word: the named alternative to enumeration
   across the gap, and exactly the consumer feed L531 says it waits
   on -- classification of bottom-slice words into two-block
   translate directions.
@@ -114,7 +119,7 @@ entry adds their composition, never a duplicate of any one of them.
   multiples, and
   [[theory/g0_cycles/L6_cycle_algebra_package/_index|L6 supplies the
   in-tree rational side: every parity vector is realized by a
-  rational T_d-cycle, integral iff D | rho]] -- so any candidate
+  rational T_d-cycle at d = +-1, integral iff D | rho]] -- so any candidate
   residue statement not consuming d = 1 integrality (D | rho at
   d = 1) is false in the 3x+d member realizing the corner word
   class, falsely so by an exhibitable witness. A falsifier strictly
@@ -122,8 +127,9 @@ entry adds their composition, never a duplicate of any one of them.
   exactly what makes
   [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|the G0 kill
   shell -- no nontrivial T-cycles -- a d = 1 statement]], with
-  [[theory/g0_cycles/L350_two_charge_census/_index|L350's per-d' corner
-  censuses the already-enumerated witness data]].
+  [[theory/g0_cycles/L350_two_charge_census/_index|L350's per-d' censuses
+  at its small doubled cell (26, 42)]] a worked example of the gate,
+  not witness data at the m = 92 corner cell.
 
 **Why the chain beats its links.** Links 1 and 2 together supply
 what the hinge needs and neither supplies alone: the product
@@ -139,8 +145,8 @@ before any candidate is spent on the one cell that matters.
 
 **Honesty rider.** Carried from L531 and binding on the whole
 assembly: the all-survive branch is REALIZED at the banked corner
-prime 17218217 -- million-member translate families on the corner
-cell with C0 == C1 == 0 -- so the one ledger prime alone cannot empty
+prime 17218217 -- million-member translate families at rung 93 on
+the corner cell with C0 == C1 == 0 -- so the one ledger prime alone cannot empty
 the corner, and the multi-prime product is the object, never a
 single-prime hope. The component fences persist: L59, L85, L120, and
 L363 are sign-indifferent counting and word arithmetic, so the
@@ -159,7 +165,8 @@ p = 17218217 product-automaton first test with the twin and d-family
 gates attached, and price the multi-prime schedule against L531's
 deficit ledger -- what any residue-side kill must undercut is
 [[theory/g0_cycles/L230_w92_closing_price/_index|L230's closing price, the
-floor raise to X* = 2^73.8676 that closes m = 92 outright]]. A route
+floor raise to X* = 2^73.8676 that closes m = 92 outright under its
+stated hypotheses]]. A route
 files when both hinge components exist as filed lemmas and the first
 test has run either way. The lead dies when either hinge component
 dies -- the corner word-class decided non-regular at block

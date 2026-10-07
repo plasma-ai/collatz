@@ -4,16 +4,17 @@ desc: |
   Door (walled): MARF-class certification of basin descent --
   "every orbit above n0 descends into the known cycle basin" -- for
   the 3n-1 twin or for T. Walled by L167: the expressiveness kill
-  transports to the twin (B3: at n0 = 136 basin descent is TRUE yet
-  all 148 templates die by family witnesses above the basin), so
-  the class cannot state the true theorem; and a language strong
-  enough to certify twin basin descent would be deciding a
-  statement of the open conjecture's own strength.
+  transports to the twin (B3: at n0 = 136, with every x in [1, 136]
+  audited into the three twin cycles, all 148 zoo rows die by family
+  witnesses above the basin), so the class cannot express basin
+  descent; and a language strong enough to certify twin basin
+  descent would be deciding a statement of the open conjecture's own
+  strength.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T18:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:01:41Z
 ---
 
 # research/g0_cycles/marf_checker_benchmarks_l179/doors/basin_certificates
@@ -25,17 +26,18 @@ updated: 2026-09-05T00:54:50Z
 **Status: walled.**
 
 **The idea.** Use the certificate machinery positively on the twin:
-below 136 every orbit provably reaches one of the three cycles (the
-exact orbit audit), so "descent to the basin" is a TRUE statement
-with a finite verification -- surely some MARF certificate at the
-basin threshold captures it?
+every x in [1, 136] provably reaches one of the three cycles (the
+exact orbit audit), so the basin is fully audited below the
+threshold -- surely some MARF certificate at the basin threshold
+captures descent into it? (Descent of every orbit above 136 is itself
+open, observed computationally, as L167 records.)
 
 **The wall.** Two bricks. The theorem brick is
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167]] transported to
-the twin (B3): at n0 = 136 every one of the 148 zoo templates is
+the twin (B3): at n0 = 136 every one of the 148 zoo rows is
 refused by a family witness strictly above the basin -- the twin's
 climb-entry jump (x = 1 mod 2^j against the potential nu2(x-1))
-kills the class exactly as on T, and truth of the underlying
+kills the class exactly as on T, and the status of the underlying
 descent statement is irrelevant because the class cannot EXPRESS
 it: the refutation windows sit in the climb geometry the format
 must price and cannot. The judgment brick: any certificate language

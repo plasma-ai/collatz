@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:14Z
 ---
 
 # research/g2_divergence/bx/wsat_engine_witness_l156/doors/counting_compatible_surgery
@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.**
 
-**The target.** The parent page proves the ENGINE SUBSET entails
+**The target.** The claim L156 proves the ENGINE SUBSET entails
 neither SL(i)'s upper face nor its additive constant. The stronger
 statement -- that full class-A membership (Ax1-Ax3 + BX) does not
 entail the face -- is untouched: W-SAT cannot witness it, because

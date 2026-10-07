@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:56:21Z
 ---
 
 # research/wall/foundations/solenoid_grade_blindness_l211/leads/twin_odd_quasimorphism_watch
@@ -58,9 +58,10 @@ class question: the ladder transport restricted to the bare ray is
 algebraically a coboundary (g_rho itself is not a scalar coboundary
 on the full word monoid), yet on any compact carrier holding the
 rung periodic points the coboundary equation forces any real-valued
-primitive to equal rho_j/D_j there, which is unbounded --
-"algebraically trivial with no bounded primitive" is exactly
-nonvanishing regular/relative bounded cohomology, the
+primitive to equal rho_j/D_j there, which is unbounded (a
+conditional survival result on that lead, not a constructed
+carrier) -- "algebraically trivial with no bounded primitive" is
+exactly nonvanishing regular/relative bounded cohomology, the
 H^1_reg = Z^1_reg/delta(C^0_reg) reading that lead's bridge
 obligation names.
 

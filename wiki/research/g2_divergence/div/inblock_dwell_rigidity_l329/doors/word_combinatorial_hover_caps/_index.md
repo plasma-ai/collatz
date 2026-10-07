@@ -4,16 +4,16 @@ desc: |
   Walled door: cap an individual hover run's dwell by in-block word
   combinatorics alone. Walled by L329(f), a theorem: for every j,
   arbitrarily long forced words have nonempty real-interval realizer
-  sets (greedy corridor coding of rotation by log2(3)-1), so no
-  absolute dwell cap exists at word level. The live edge is exactly
-  OUTSIDE the wall: integer realizability of the word classes, which
-  L329(c) prices -- the route the earlier record's later dwell-cap
-  theorem in fact took.
+  sets (greedy corridor coding of rotation by log2(3)-1, up to o(1)
+  corrections), so no absolute dwell cap exists at word level. The
+  live edge is exactly OUTSIDE the wall: integer realizability of the
+  word classes, which L329(c) prices -- the route the dwell-cap
+  theorem L343 took.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T23:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:46:09Z
 ---
 
 # research/g2_divergence/div/inblock_dwell_rigidity_l329/doors/word_combinatorial_hover_caps
@@ -36,13 +36,13 @@ cap from combinatorics alone.
 there is an admissible in-block word of length M with a NONEMPTY
 real-interval realizer set: the greedy region-forced induction of
 [_proof.md](../../../../../../theory/g2_divergence/div/L329_inblock_dwell_rigidity/_proof.md) (f) never terminates, because the letter
-dynamics is the width-1 log2-corridor coding of the irrational
-rotation by log2(3) - 1. So no finite word-combinatorial obstruction
-exists, at any j. The exhaustive small-scale census is a fence
-datum pointing the same way: real integers fill the sub-modulus
-corridor budget almost exactly (per-block max dwell 8, 8, 9, 10, 11
-against L*(j) = 10, 11, 11, 12, 13 at j = 12..16) -- the language is
-not thin enough, ever.
+dynamics is, up to o(1) corrections, the width-1 log2-corridor
+coding of the irrational rotation by log2(3) - 1. So no finite
+word-combinatorial obstruction exists, at any j. The exhaustive
+small-scale census is a fence datum pointing the same way: real
+integers track the sub-modulus corridor budget from just below
+(per-block max dwell 8, 8, 9, 10, 11 against L*(j) = 10, 11, 11,
+12, 13 at j = 12..16) -- the language is not thin enough, ever.
 
 **The boundary of the wall (what remains alive).** The wall stops
 word-only arguments; it says nothing against pricing INTEGER

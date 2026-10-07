@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:33:31Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g0_cycles/duty_atlas_descent_l370/doors
@@ -36,12 +36,13 @@ up the even rungs chasing the live census; L = 3 shadows first
 enter at 276.
 
 [[research/g0_cycles/duty_atlas_descent_l370/doors/hover_branch/_index|hover_branch/]]: Door (open): close the hover branch of the general-cell dichotomy.
-Descent is settled by this claim; a nonvanishing checkpoint sum
-(hover) has an unconditional norm floor at every gcd >= 2 cell,
-but the floor sits ~66 bits below what a kill needs at the corner.
+Descent is emptied below rung 184 by this claim; a nonvanishing
+checkpoint sum (hover) has an unconditional norm floor at every
+gcd >= 2 cell, but the floor sits ~66 bits below what a kill needs
+at the corner.
 Hover content thins fast: the first hover-vacuous live cell is
 rung 94 spine-3, and content persists only on small-eps even-d
-cells (each CF generation's doubled corner, where T = F).
+cells (each CF generation's doubled corner).
 
 ***
 

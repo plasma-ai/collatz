@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:32:37Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/models_computation/tie_forcing_theorem_l139/doors
@@ -20,19 +20,21 @@ updated: 2026-09-07T06:00:46Z
 [[research/models_computation/tie_forcing_theorem_l139/doors/collapse_all_rates/_index|collapse_all_rates/]]: Walled strengthening: "weak T-monotonicity forces all per-residue
 rates to zero" is FALSE — A(n) = n [3 | n] is weakly T-monotone,
 eventually per-residue polynomial, and grows linearly on the
-3-divisible classes. Positive growth survives exactly where the
-halving cycles do not reach; tie location (the theorem as stated)
-is the strongest conclusion at this hypothesis level. Walled by
-the machine-checked example on the claim's evidence.
+3-divisible classes. Positive growth can survive only on classes
+the flood from the -1 self-loop does not reach; tie location (the
+theorem as stated) is the strongest conclusion at this hypothesis
+level. Walled by the example, argued by hand and machine-checked
+on the claim's evidence.
 
 [[research/models_computation/tie_forcing_theorem_l139/doors/refute_tie_forcing/_index|refute_tie_forcing/]]: Attack program against L139 and its Corollary S: re-verification
 of the proof's objects at moduli off the author grid, and a
 complete disjunct-enumeration LP search for a strictly T-monotone
 per-residue-affine survivor at P = 4 and P = 8 with honest
-eventually-semantics. Both designs executed by the independent
-fresh-context verification: every probe agrees (the evidence folds
-them in); the LP search is empty at P = 4 and P = 8. Walled;
-reopens on a SAT pattern or an off-grid probe failure.
+eventually-semantics. The off-grid moduli are folded into the
+claim's evidence, where every probe agrees; the LP search is
+described as empty at P = 4 and P = 8 by an independent review
+that left no record. Walled; reopens on a SAT pattern or an
+off-grid probe failure.
 
 ***
 

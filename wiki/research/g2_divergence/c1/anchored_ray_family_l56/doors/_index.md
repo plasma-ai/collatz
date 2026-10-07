@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:13:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/c1/anchored_ray_family_l56/doors
@@ -25,10 +25,10 @@ counting statistics) and the quantitative fence posts standing on
 the barrier side.
 
 [[research/g2_divergence/c1/anchored_ray_family_l56/doors/sharp_per_depth_asymptotics/_index|sharp_per_depth_asymptotics/]]: Dormant door: sharpen the deliberately crude per-depth word bound
-(base (L + d)/2 + 4, exponent d) to true per-depth asymptotics for
-#(A_d cap [1, x]). The machinery is the word encoding of clause
-(d); no consumer needs sharpness, and no claim asserts
-the crude base is best.
+(base floor((d + log_2 x)/2) + 4, exponent d) to true per-depth
+asymptotics for #(A_d cap [1, x]). The machinery is the word
+encoding of clause (d); no consumer needs sharpness, and no claim
+asserts the crude base is best.
 
 ***
 

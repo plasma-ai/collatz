@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/exact_factorization_l393/leads
@@ -18,18 +18,18 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/exact_factorization_l393/_index|..]]
 
 [[research/g2_divergence/exact_factorization_l393/leads/family_n_band_unrealizable/_index|family_n_band_unrealizable/]]: Lead: every Family-N word of the band sub-family (G_n identically
-0, Delta_0 >= 7) — the members for which the sparse-selection
-fence proves a divergent ledger series for every n — is
-orbit-unrealizable by a divergent positive orbit. Warrant chain:
-the FLOOR import plus the floor_forced_word_law sieve; the
-sub-family scoping is load-bearing. Consumes no L393 clause.
-Tier 0.
+0, Delta_0 >= 7, each L_n the band lemma's choice) — the words for
+which the sparse-selection fence proves a divergent ledger series
+for every n — is orbit-unrealizable by a divergent positive orbit.
+Warrant chain: the FLOOR forced package (L683 with L379's bracket)
+plus the floor_forced_word_law sieve; the sub-family scoping is
+load-bearing. Consumes no L393 clause. Tier 0.
 
 [[research/g2_divergence/exact_factorization_l393/leads/short_b_derivation/_index|short_b_derivation/]]: Worth-a-note lead: clause (b) (the fake-DIV cell is empty) follows
 in two lines from L325's own transfer identity 2^{e_p} x_p = 3^p x_0
-P_p together with L325(c), with no dip-cost quantification. Same
-argument runs in the dual (x+1)-clock off an even-step bank. Grants
-no tier; may cheapen (b)'s verification or kernel lift.
+P_p together with L325(c), with no dip-cost quantification -- the
+route L393's recorded proof of (b) already takes. Same argument
+runs in the dual (x+1)-clock off an even-step bank. Grants no tier.
 
 [[research/g2_divergence/exact_factorization_l393/leads/wave_minima_sunit_count/_index|wave_minima_sunit_count/]]: Tier-0 lead: bounded-depth present-dominated checkpoints admit a
 conditional ESS finite-prime exclusion when infinitely many

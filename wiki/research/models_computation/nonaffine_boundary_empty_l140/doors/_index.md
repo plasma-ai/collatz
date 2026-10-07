@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:32:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/models_computation/nonaffine_boundary_empty_l140/doors
@@ -20,13 +20,13 @@ updated: 2026-09-05T00:54:50Z
 [[research/models_computation/nonaffine_boundary_empty_l140/_index|..]]
 
 [[research/models_computation/nonaffine_boundary_empty_l140/doors/beyond_the_seeded_shapes/_index|beyond_the_seeded_shapes/]]: Open reopening surface: the shapes L140 decides do not exhaust MS
-boundaries. Still undecided: uncapped v_2 keying (infinitely many
-banks, not eventually periodic), non-polynomial primaries
-(fractional powers, super-polynomial, mixed forms), secondaries
-consuming unbounded non-periodic data, and genuinely
-ordinal-valued primaries that do not factor through Q_{>=0}. Each
-escape route is cataloged with the exact hypothesis of the kill
-machinery it evades.
+boundaries. Still undecided: affine coefficients keyed on uncapped
+v_2 (infinitely many banks, not eventually periodic), non-polynomial
+primaries (fractional powers, super-polynomial, mixed forms),
+secondaries consuming data outside the decided forms (n itself),
+and genuinely ordinal-valued primaries that do not factor through
+Q_{>=0}. Each escape route is cataloged with the exact hypothesis of
+the kill machinery it evades.
 
 [[research/models_computation/nonaffine_boundary_empty_l140/doors/boundary_cone_corroboration/_index|boundary_cone_corroboration/]]: Open machine-corroboration program: per-cutoff boundary-only cone
 systems for shape (b) — variables (lambda_k, c_k), constraints

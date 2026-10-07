@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T05:19:25Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:12Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/ifs_finiteness_reformulation
@@ -70,7 +70,7 @@ membership with `z ∈ Z_{≥1}` is exactly "all block depths of `z − 1` stay 
   terms differ by `2^{N_j+2}3^{−D_j−3}`; all later terms have
   `v_2 ≥ N_j + 5`). So `ε ↦ ν` is bi-Lipschitz Cantor → `Z_2`; `V` is a
   perfect compact set of Hausdorff dimension `s*` solving
-  `8^{−s*} + 16^{−s*} = 1` (`s* ≈ 0.2877`).
+  `8^{−s*} + 16^{−s*} = 1` (`s* ≈ 0.2878`).
 - **The real attractor is strictly negative:** `Φ_0` fixes `−4`
   ([[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]'s `(110)^∞` realizer
   `ν = −5`), `Φ_1` fixes `−8/11`, and `[−4, −8/11]` is invariant under both
@@ -115,7 +115,7 @@ attributions are frame-setting from recorded searches; none is load-bearing
 and none is consumed.) Advantages this instance holds over the printed one,
 each exact:
 
-- **(i) Thinness:** `dim V = s* ≈ 0.2877` versus `log2/log3 ≈ 0.6309`; the
+- **(i) Thinness:** `dim V = s* ≈ 0.2878` versus `log2/log3 ≈ 0.6309`; the
   per-level census is `3/16` per block against their `2/3` per digit — the
   demand outruns the supply by ≈ 2.4 bits per block here versus ≈ 0.58 bits
   per digit there.
@@ -151,7 +151,7 @@ finite deposit sum, never from the constructor's formulas — checked all
 leaves, 6,014,099 forward hops, the lattice-disjointness of every leaf, and
 the exact tiling. Deepening: 878,597 leaves through `2^65` (also audited);
 the exact price crosses `10^6` at `2^66` (1,072,243 leaves); the observed
-log-count slope is close to `s* ≈ 0.2877` (computational observation, not a
+log-count slope is close to `s* ≈ 0.2878` (computational observation, not a
 complexity law). The corpus real-interval `N_occ/2` cover-pricing floor does
 not price these leaves — that lemma concerns real intervals against a
 fixed-spaced lattice, whereas these are 2-adic residue cylinders of varying

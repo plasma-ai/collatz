@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T12:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:51Z
 ---
 
 # research/spine_potential/entry_sequence_realizer_l93/doors/refute_stage_one_exactness
@@ -43,16 +43,19 @@ including the cousin maps) confirms one class per word with no
 exception. (2) fails because the entry and exit depths are instances of
 the exact divergence formula (V3), an ultrametric identity with no error
 term; the demo constructions reproduce the formulas exactly, and at the
-sigma-divisible edge the statement's conditional phrasing already
-covers the one case where exactness could silently fail -- the final
-entry is claimed exact only when the post-schedule letter differs from
-v_1, and the >= floor holds regardless (the edge-case leg pins this).
+sigma-divisible edge the conditional phrasing already covers the one
+case where exactness could silently fail -- the proof's (ENTRY) clause
+claims the final entry exact only when the post-schedule letter differs
+from v_1, the statement field certifies only the bound m_N sigma + 1
+there, and that >= floor holds regardless (the edge-case leg pins this).
 (3) fails because the claim page fences the boundary in so many words:
 n_infty is NOT claimed to be a positive integer, and nonexistence is
 claimed to prove nothing -- there is no integer conclusion to attack.
-The mutation legs of `evidence/main.py` confirm the harness detects a
-false divergence formula and a broken connector, so its silence is
-meaningful.
+The mutation leg of `evidence/main.py` that breaks the connector
+confirms the realizer checker can fail, so its silence is meaningful;
+the leg against the false divergence formula e + max(A, B) cannot fail
+once the exact formula is asserted, a decoration the claim's
+`refutation_review_3/` record notes as its Finding 7.
 
 **What would reopen it.** Nothing at this statement: a counterexample to (V1) or
 (V3) would contradict one-block 2-adic algebra. The live questions adjacent to

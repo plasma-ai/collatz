@@ -8,13 +8,13 @@ desc: |
   Diophantine object serves three fronts: arm 1's alpha ladder, the
   cycles front's log2(3) continuant chapter with its covering fence
   (transported verbatim), and the keyhole's dormant (S) site;
-  p* + alpha = 1 prices a fourth constant. No measure is asserted.
+  p* + alpha = 1 prices a fourth constant. No new measure is asserted.
 tags: []
 sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-08-05T22:40:00Z
-updated: 2026-10-07T20:06:47Z
+updated: 2026-10-07T21:10:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/alpha_log23_unimodular_equivalence
@@ -34,12 +34,15 @@ decomposition; p* + alpha = 1. Seven named exit-determining checks.
 
 **Status: open; tier 0, author-recorded.** This page composes tier-0
 objects, L328 (tier 1, read live) excepted, and says so; every
-consumed object is cited below at its recorded rung. No effective
-irrationality measure for `alpha` or for `log2(3)` is asserted or
-consumed anywhere on this page — the transducer arm's rider and the
-cycles front's out-of-reach fence are both carried verbatim. What
-this lead does is merge demand sites and transport infrastructure
-and fences: one rotation, three fronts.
+consumed object is cited below at its recorded rung. The only
+effective irrationality measure on this page is L328's for `log2(3)`,
+transported to `alpha` at the same exponent; no measure strong enough
+to pay arm 1's rate demand is asserted — the transducer arm's rider
+and the cycles front's out-of-reach fence are both carried verbatim.
+What this lead does is merge demand sites and transport
+infrastructure and fences: one rotation, three fronts. (Corrected
+2026-10-07: this paragraph and the rungs paragraph previously said
+no measure appears anywhere here, against the L328 transport below.)
 
 ## The identity and the splice
 
@@ -115,8 +118,10 @@ conclusion effective: `sum_l ||M_l alpha|| < 6033` on every divergent
 boundary-hit orbit — a sum indexed by the boundary hits `M_l`, not by
 the ladder; the ladder is what the `M_l` are pushed up against. By the
 identity above, that entire demand family is a `log2(3)` demand: the
-rate input arm 1 is missing is inter-derivable, with explicit
-constants, with an effective irrationality measure for `log2(3)`.
+rate input the derivation records as missing is inter-derivable, with
+explicit constants, with an effective irrationality measure for
+`log2(3)`; L328 is one, at exponent `14.3`, and whether that exponent
+pays N26.2's residual bounds is the open pricing question above.
 
 ## Front 2 (live payer): the cycles front's chapter and fence transport
 
@@ -156,7 +161,10 @@ construction above needs neither side" and "no irrationality measure
 is invoked anywhere in this section" — so the keyhole side is a
 recorded dormant demand site, not a live need: it would consume the
 shared object only for the convergent-ladder instantiation of its
-spread rungs. The merge is still real: the dormant site and arm 1's
+spread rungs. L328 is an effective measure of the kind that page
+names; whether its CF-denominator control
+`q_(k+1) < 360 q_k^(13.3)` supplies (S) is not checked here. The
+merge is still real: the dormant site and arm 1's
 live rate demand name one Diophantine hole, not two.
 
 ## The rider: one rotation prices a fourth constant
@@ -206,9 +214,10 @@ keyhole (S) note and the digit-factory row are
 tier-0 lead and door prose (the latter an unprobed pose); `p*` is
 tier 0 as recorded above. The identity, splice, ladder, and continuant
 checks on this page are machine-verified exact arithmetic (`evidence/`,
-exit 0) and author-recorded — tier 0 until independently audited. An
-effective irrationality measure for `alpha`/`log2(3)` remains missing
-mathematics: named here as such, supplied nowhere.
+exit 0) and author-recorded — tier 0 until independently audited. A
+measure for `alpha`/`log2(3)` good enough to pay arm 1's rate demand
+remains unpriced: L328's exponent `14.3` transports, and whether it
+suffices is open.
 
 ## Evidence
 

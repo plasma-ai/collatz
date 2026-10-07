@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:49:06Z
 ---
 
 # research/g2_divergence/gf/pinning_package_l180/leads/ap_branch_mod3_pinning
@@ -62,9 +62,11 @@ the orbit's value set under halving.
    pairwise distinct odd values, a hypothesis L325's clause (a)
    supplies for every divergent orbit -- prices the all-odd case
    (a odd, d even): the AP puts 2^j/d + O(1) odd values in each
-   block, so eventual containment forces 1/d <= 1/3, i.e. d >= 3, an
-   independent second pricing of the branch. With (1), 6 | d in the
-   all-odd case.
+   block, so eventual containment forces 1/d <= 1/3, i.e. d >= 3, a
+   second pricing of the branch. It is not independent of (1): L327's
+   capacity counts odd integers prime to 3, the same mod-3 fact, and
+   it removes only d = 2, which (1) already excludes. With (1), 6 | d
+   in the all-odd case, by (1) and the even difference alone.
 
 **What it does not do.** The branch is narrowed, not closed: APs with
 3 | d and offset prime to 3 (6 | d in the all-odd case) survive both

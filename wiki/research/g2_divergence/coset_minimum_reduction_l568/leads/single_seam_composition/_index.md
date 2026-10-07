@@ -6,15 +6,16 @@ desc: |-
   opener (L337 N1/N5), per-rung twin-split verdicts (the four-name
   fence + Hasse, CRT at composite conductors), the d4_d5
   order/index ledger, a certified 3-power floor family
-  (L564/L548/L561), and the weld's bounded descent half -- isolating
-  the composition's residual to one seam: conductor transport
-  across L557(c)'s fence. Tier-0 lead material.
+  (L564/L548/L561), and the weld's bounded descent half -- and
+  proposes one seam, conductor transport across L557(c)'s fence, as
+  the composition's residual beside the recorded lift, anchor and
+  inventory obligations. Tier-0 lead material.
 tags: []
 sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:07:31Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/single_seam_composition
@@ -29,10 +30,15 @@ door names its terrain: the transport-recursion opener, the boxed
 quadratic-form leg, the occupancy conjecture, the prime-power analog
 at 3^tau, and the discipline riders, sign economy included]]. Five
 recorded candidates, each supplying one piece, together arm most of
-that terrain, and composed they isolate the whole composition's
-residual to a single named seam. Everything below is navigation over
+that terrain, and composed they propose a single named seam for the
+residual they leave. Everything below is navigation over
 recorded ground; no piece supplies the repulsion bound itself, and
-nothing here moves standing.
+nothing here moves standing. Corrected 2026-10-07: the transport form
+was cited as a law of L568, which was refuted as stated and re-scoped
+and states none; the opener's recorded probe outcome, the window-anchor
+limit on twin verdicts, and the L528 door ranking are now stated, and
+the single seam is a proposal beside those obligations, not the whole
+residual.
 
 **Piece one: the opener (transport recursion).** The door's stated
 opening move is the transport-recursion induction in its general form,
@@ -45,17 +51,25 @@ door's own opener paragraph scopes it. Those two laws are what would
 convert the
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/_index|ladder_step_closure
 lead's author-observed step recurrence e_k = 2^a e_{k-1} +
-3^{K_{k-1}} e']] and this claim's hover-coset transport law
-+-3^b (D_{k-1})^{-1}<2> from checked step data into word-general
-family closure -- law across every step change, the (149,94)
-structural break included -- with the shared-rung read recorded on the
+3^{K_{k-1}} e']] and the hover-coset transport form
++-3^b (D_{k-1})^{-1}<2> that the door carries from the earlier record
+(the re-scoped L568 states no transport law) from checked step data
+into word-general family closure -- law across every step change, the
+(149,94) structural break included -- with the shared-rung read
+recorded on the
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/rho_coset_identification/_index|rho_coset_identification
 lead, where N5 makes the hover coset the <2>-coset of the rung word's
-cycle numerator]].
+cycle numerator]]. The door records this opener's probe family as
+exhausted: the
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/_index|rung_transfer_break
+lead]] shows that a fixed-window k -> k+1 transfer loses the integer
+lift of the transported carry and the window anchor, and that the
+natural repairs restate the target. This piece supplies the
+arithmetic, not the induction.
 
-**Piece two: the twin verdicts (BOTH SIGNS decided per rung).** The
+**Piece two: the twin verdicts (the twin split decided per rung).** The
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/twin_split_fence_classification/_index|twin_split_fence_classification
-lead's four-name census]] shows the BOTH SIGNS design's split
+lead's four-name census]] shows that L568's twin-dictionary split
 criterion (-1 in <2> mod D) is one predicate the corpus already reads
 three ways:
 [[theory/wall/wallb/d4_d5/L207_q7_sign_variance/_index|L207(iii)'s ord-parity
@@ -77,8 +91,10 @@ prose with its matching form recorded on
 [[research/wall/wallk/anchored_census_transport_l273/leads/hasse_even_order_density/_index|L273's
 hasse_even_order_density lead]]. Together: each of the nine certified
 rungs gets a split/merge verdict -- the door's sign-economy rider
-evaluated and the twin rows' independence decided -- before any repulsion
-mechanism is attempted.
+evaluated and the full twin cosets' independence decided -- before any
+repulsion mechanism is attempted. The verdict covers full cosets only:
+the door records that windowed twin rows also need the anchor
+transported.
 
 **Piece three: the index ledger.** The
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/stabilization_index_import/_index|stabilization_index_import
@@ -128,8 +144,8 @@ absorbed as stride-3 rows of this claim's window grammar.
 holds transport recursion, per-rung twin verdicts, an index ledger, a
 certified 3-power floor family, and the weld's bounded descent half.
 NOT armed: the door's boxed quadratic-form leg and its occupancy
-conjecture. The composition's entire residual then isolates to
-conductor transport across
+conjecture. The residual this composition proposes is conductor
+transport across
 [[theory/g2_divergence/L557_any_defect_pointwise_identity/_index|L557's
 clause-(c) fence -- among the positive powers of 3 only 3 itself is an
 S-unit conductor, so every conductor 3^q with q >= 2 is disjoint from
@@ -137,16 +153,20 @@ the S-unit family]] -- the seam the identity_weld door already names
 as its live obstruction. The proposal of this entry is that it is the
 single seam of the whole composition: one conductor-transport claim,
 and the armed pieces meet the S-unit family where the missing bound
-lives.
+lives. The proposal does not absorb the integer lift and window anchor
+that the rung_transfer_break lead records as lost, nor the inventory
+theorem L568's conditional reduction assumes; those stay open beside
+the seam.
 
 **Chains toward.** The G2' horn:
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528, the
 top-density kill]], reached through this claim's windowed-minimum door
 -- the program's center gate.
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
-own door list places the coset-minimum gate third, behind the
-KS-mass composite and the CARRY four-gap doors]] -- the composition
-arms the gate; it does not change that order.
+own door list ranks the coset-minimum gate third; the CARRY four-gap
+door ranks first, and the KS-mass door once ranked ahead of it is
+dormant, superseded on the DIV face]] -- the composition arms the
+gate; it does not change that order.
 
 **Upgrade.** File the pieces as claims, cheapest first: the
 transport-recursion identification (L337's N5 arithmetic checked
@@ -154,6 +174,7 @@ against the eight certified consecutive rung pairs), the
 stride-descent corollary, and the tower-monotonicity census lemma;
 then run the CRT twin-split verdict down the nine certified rungs
 (through D ~ 6.7e42) -- each is exact arithmetic on data already
-committed. Together they leave conductor transport as the sole open
-item on the door; a conductor-transport claim closing that seam
-upgrades this entry to a route on the door itself.
+committed. Together they leave conductor transport as the one open
+item this composition names, beside the lift, anchor and inventory
+obligations the door keeps; a conductor-transport claim closing that
+seam upgrades this entry to a route on the door itself.

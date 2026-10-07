@@ -8,12 +8,14 @@ desc: |
   J1, threshold extremality, and witness re-realization by
   independent bit-lifting. Every prong terminated in a
   re-derivation; the one delta found is the recorded j = 1
-  ledger-base convention, not a defect.
+  ledger-base convention, not a defect. The program missed the
+  clause (ii) defect over num/den > 2 that a later independent
+  review found, since repaired.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T19:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:08:44Z
 ---
 
 # research/models_computation/bounded_excess_fragments_l115/doors/refute_the_fragments
@@ -68,15 +70,30 @@ run against them:
   (matching at k = 40), and the all-ones escape levels recomputed
   from nu alone.
 
-**Judgment.** The mechanism has no soft spots left at the shipped
+**Judgment.** The program found no soft spot at the shipped
 horizons: the counting layer is verified three ways (matrix DP,
 word enumeration, raw orbits), the window certificates survived an
 attack on their quantification set, and the anti-coverage chain is
 a finite sequence of exact integer inequalities each re-verified
-independently. A refutation would now need an error in
+independently. A refutation would need an error in the proof's
+own steps, in
 [[theory/models_computation/L497_m3_survival_growth_floor/_index|the L497
 floor]] or
 [[theory/models_computation/L498_m3_survival_upper_bound/_index|the L498
-decay bound]] themselves (walled on those pages) or a failure
-beyond the verified horizons, which the all-k proofs close by
-induction, not sampling.
+decay bound]] themselves (each tier 1 on its own graded
+refutation-charge review) or a failure beyond the verified
+horizons, which the all-k proofs close by induction, not sampling.
+
+**What the program missed.** As of 2026-09-18 an independent
+fresh-context refutation-charge review refuted clause (ii) as it
+then stood, on its upper implication over num/den > 2 (witness
+m = 3, L = 512, E = 2, num/den = 3, k = 1: the hypothesis holds,
+while S_2(1) = 1 > 3 (2/3)^512); the prongs above tested only the
+recorded cells, all at num/den <= 2. The clause now quantifies the upper implication over
+1 < num/den <= 2, which every certified cell satisfies. No record
+of this program is retained in this repository: it is research
+narrative and warrants no tier. As of 2026-10-07 L115 reads tier 0:
+the governing grade of its fourth refutation-charge review,
+[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_4/_index|evidence/verify/refutation_review_4/]],
+found one clause of the repaired statement refuted as stated and
+asserted no tier.

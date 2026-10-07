@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T16:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:10:00Z
 ---
 
 # research/models_computation/fixed_level_obstruction_l21/doors/refute_beatty_dip_law
@@ -29,11 +29,12 @@ is no boundary regime for a search to exploit).
 (i) in three prongs. (i) Hunt a first dip at a non-Beatty level, or
 a dip created by appending parity 1 to a survivor — pushed through
 every survivor state at every level to k = 40 by DP, and
-independently by explicit enumeration of the survivor tree (about
-13.9 million nodes to level 30, exact (a, rho, residue) state
-carried at each). (ii) Attack the count table by full independent
-re-derivation: any transition slip anywhere desynchronizes the
-tables somewhere in 40 levels; the trailing zeros of
+independently by explicit enumeration of the survivor tree (the
+about 13.9 million survivor nodes at levels 0..29 each extended to
+level 30, exact (a, rho, residue) state carried at each). (ii)
+Attack the count table by full independent re-derivation: any
+transition slip anywhere desynchronizes the tables somewhere in 40
+levels; the trailing zeros of
 N3(40) = 6,402,835,000 are a specific target (they are genuine).
 (iii) Attack the boundary case: the equality 2^{j-1} = 3^a at
 (a, j) = (0, 1) is the one place a strict-inequality version of the

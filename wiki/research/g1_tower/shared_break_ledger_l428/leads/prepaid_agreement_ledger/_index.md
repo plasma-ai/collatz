@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T22:15:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:21Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/prepaid_agreement_ledger
@@ -40,8 +40,9 @@ moves by the affine law `m ↦ (3^D m + C)/2^A` with center
   nonnegative fixed point to settle toward;
 - the map contracts 2-adically toward its center by exactly the window's
   halvings: `v2(f(m) − m*) = v2(m − m*) − A`;
-- one digit is spent per clock step, and a fixed word's prepayment is
-  bounded by `ceil(log2((3^D − 2^A) + C))`.
+- one digit is spent per clock step, and for a fixed supercritical word
+  the prepayment `v2(m − m*)` exceeds `floor(log2 m)` by at most
+  `ceil(log2((3^D − 2^A) + C))`.
 
 **The flagship, an exact sign exhibit.** The `(2,1)` window (depth 2, gap
 1) at residues `m ≡ 15 (mod 16)`: ride law `m' + 1 = (9/8)(m + 1)`,

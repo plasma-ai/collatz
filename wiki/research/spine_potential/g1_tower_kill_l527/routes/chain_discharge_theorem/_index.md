@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T11:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:06Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/chain_discharge_theorem
@@ -57,6 +57,10 @@ which remains valid as the weaker exponent via `3^3 < 2^5`).
    `(2^d − 1)/xhat` LOCK quotient also diverges.
 
 ## Evidence (machine-checked, exact rational arithmetic)
+
+No script for these checks, nor for the rate-law launches below, and no
+record of the fresh-context verification is retained beside this page;
+the figures are author-recorded.
 
 - Guarded adversarial schedules tuned against the constant (run ratio just
   under 2.057; returns far from pd anchors; a mixed cascade with up to three

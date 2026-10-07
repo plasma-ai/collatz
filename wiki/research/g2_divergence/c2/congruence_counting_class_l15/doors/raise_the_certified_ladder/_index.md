@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:06Z
 ---
 
 # research/g2_divergence/c2/congruence_counting_class_l15/doors/raise_the_certified_ladder
@@ -29,11 +29,12 @@ weight vectors, or moving to higher levels k raises the certified
 rungs; the level state space is 3^k, so the direct game stays
 computable well past k = 4. Two proven structural facts frame the
 climb. Downward pressure: realization barriers (siblings L88, L89,
-L113, filed separately) cap the level optima -- gamma*_2 <
+L113, filed separately) cap the level optima -- gamma*_2 <=
 log2(191/125) < 0.6118 and gamma*_3 < 0.7875 -- so no amount of search
 at k = 2 or 3 passes those lines. Upward pressure: the certified floor
 provably rises somewhere between k = 2 and k = 9, since the windowed
-k = 9 rung 6887/10000 (L58) exceeds the k = 2 cap.
+k = 9 rung 6887/10000 (L58) exceeds the k = 2 cap (the k = 4 floor of
+L164 already does).
 
 **The decisive question.** Does sup_k gamma*_k = 1? Either answer is
 structural: yes means congruence counting alone certifies trees of
@@ -52,5 +53,5 @@ are out of reach at k = 4, per L432).
 
 **Why this door stays on this claim.** gamma*_k is this claim's
 object; every rung raised here mechanically strengthens the barrier
-theorems downstream (L16's gamma-hat, L57's quantified thresholds)
-with no new argument.
+theorems downstream (the certified exponent gamma-hat of L16's
+falsifier and of L57's threshold theorem) with no new argument.

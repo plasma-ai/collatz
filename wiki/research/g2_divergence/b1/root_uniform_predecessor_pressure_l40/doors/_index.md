@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:12:28Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/b1/root_uniform_predecessor_pressure_l40/doors
@@ -29,8 +29,8 @@ Krasikov-Lagarias 2003 (map T, every target a with 3 nmid a,
 pi_a(x) >= x^0.84 for x >= x_0(a)) through Pred_T subset Pred_C.
 Gives a far higher exponent but an ineffective threshold and, at
 the effective internal level (Thm 2.2), a T-cycle target
-exclusion; not taken because L40's value is explicit constants
-with K = 1 and no cycle exclusion.
+exclusion and only the classes == 2 (mod 3); not taken because
+L40's value is explicit constants with K = 1 and no cycle exclusion.
 
 ***
 

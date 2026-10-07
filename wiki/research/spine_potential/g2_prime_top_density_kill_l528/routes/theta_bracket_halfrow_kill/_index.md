@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T00:44:42Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T21:15:54Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/theta_bracket_halfrow_kill
@@ -86,7 +86,8 @@ strength — the complexity-coordinate twin of the door's anchored-engine
 brick. Whether the door records this brick is decided on the door page. The supplier's
 delivered lever is exactly the door frontier's named item —
 p_w(q) = O(q^γ), γ < 1/θ, at γ = max(2, 1/(1−θ)) for every θ < 1/2 —
-delivered at its intrinsic ceiling (1/(1−θ) < 1/θ iff θ < 1/2).
+delivered at its intrinsic ceiling (γ = 2 since 1/(1−θ) < 2 there, and
+2 < 1/θ iff θ < 1/2).
 
 ## Novelty standing
 

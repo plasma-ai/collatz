@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:10:07Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/b2/class_a_statistics_l32/doors
@@ -20,17 +20,19 @@ updated: 2026-09-05T00:54:50Z
 allocates Ax3's full C2 N^(1/2) slack to every heavy itinerary
 word, inflating the heavy mass past the claimed density. Walled by
 the proof's own counting: at fixed depth the slack totals o(N),
-and at growing depth Ax3's k <= (1/2) log2 N restriction caps the
-word count, so the slack mass is O(N^0.85) -- the depth
-restriction is load-bearing and no member of A can beat the bound.
+and part (ii) counts at depth k* = ceil((7/20) log2 N), inside
+Ax3's k <= (1/2) log2 N range, where at most 2 N^(7/20) words
+carry slack, so the slack mass is O(N^0.85) -- no member of A can
+beat the bound.
 
 [[research/g2_divergence/b2/class_a_statistics_l32/doors/sharper_constants/_index|sharper_constants/]]: Dormant door: sharpen the shipped constants -- push the stopping
 rate exp(-k/200) toward the true binomial rate D(11/20 || 1/2) ~
-0.0050084, take gamma closer to 1/2 to drive the dip exponent
-theta = 0.97 toward the Korec exponent log 3 / log 4 ~ 0.7924, and
-quantify the axiom constants' entry into the thresholds. Nothing
-blocks it; no consumer needs it -- the claim's content is axiomatic
-sufficiency, not constants.
+0.0050084, take gamma closer to 1/2 to lower the dip exponent
+theta = 0.97 (toward ~0.896 under Ax3's depth cap, short of the
+Korec exponent log 3 / log 4 ~ 0.7924), and quantify the axiom
+constants' entry into the thresholds. Nothing blocks it; no
+consumer needs it -- the claim's content is axiomatic sufficiency,
+not constants.
 
 ***
 

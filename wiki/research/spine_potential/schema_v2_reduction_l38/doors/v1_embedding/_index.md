@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T12:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:57:06Z
 ---
 
 # research/spine_potential/schema_v2_reduction_l38/doors/v1_embedding
@@ -23,9 +23,11 @@ updated: 2026-09-05T00:54:50Z
 **The approach.** Exhibit the v1 schema (residue-gauged potentials
 n * gamma(n mod 2^tau) with fixed per-class window lengths L_c; see
 [[theory/spine_potential/L26_schema_v1_reduction/_index|L26]]) as a special
-case of schema v2. The prize: v1's emptiness theorems
-([[theory/spine_potential/L27_schema_v1_impossibility/_index|L27]],
-[[theory/spine_potential/L28_excursion_obstruction_105/_index|L28]]) would
+case of schema v2. The prize: v1's emptiness theorem
+([[theory/spine_potential/L27_schema_v1_impossibility/_index|L27]]), and the
+excursion obstruction proved on v1's block algebra
+([[theory/spine_potential/L28_excursion_obstruction_105/_index|L28]], a kill of
+first-return windows for t-gauges, not an emptiness theorem), would
 transfer to the corresponding v2 fragment
 with no new work, and the v2 schema could be described as "v1 plus
 stopping rules" -- one schema, one hierarchy.

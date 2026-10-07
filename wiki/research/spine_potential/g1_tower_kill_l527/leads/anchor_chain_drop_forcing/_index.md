@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T12:56:59Z
-updated: 2026-10-07T20:04:42Z
+updated: 2026-10-07T20:55:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/anchor_chain_drop_forcing
@@ -246,12 +246,12 @@ bound.
 
 **The successor re-aim (conjecture-with-reduction-target).** The
 arithmetic injection site is the `J > 0` event: an over-deep landing is
-a 2-adic coset event (THEOREM U's coset reading, L428) whose score cost
-is free but whose COSET cost is unpriced; the pd-block chain telescope
-(the dictionary's clause (v)) guarantees the event stream — rate
-`(c/5)ΣD`, sizes `→ ∞` — against one fixed 2-adic seed. Price the coset
-cost of forced over-depth — through the C2–C6 admission filter — or
-wall it.
+a 2-adic coset event (THEOREM U's coset reading, L428, an open row)
+whose score cost is free but whose COSET cost is unpriced; the pd-block
+chain telescope (the dictionary's clause (v)) guarantees the event
+stream — rate `(c/5)ΣD`, sizes `→ ∞` — against one fixed 2-adic seed.
+Price the coset cost of forced over-depth — through the C2–C6 admission
+filter — or wall it.
 
 **The successor pose is answered — walled.** The `J > 0` coset cost is
 priced on the
@@ -291,8 +291,9 @@ running interpreter and exits 0 only if each prints its PASS line.
 
 **Control honesty, carried into this filing.** Two of four planted
 mutations fire (tightening DL-1's `5h−2` to `5h+1`; reversing the FLOOR
-bridge's direction). Two do NOT: deleting DL-4's `+31` allowance still
-holds on every battery instance, because that allowance is never
-consumed on realized battery terrain. Those two controls are therefore
+bridge's direction). Two do NOT: deleting the `+31` allowance, from DL-4
+and from the non-dropping step law, still holds on every battery
+instance, because that allowance is never consumed on realized battery
+terrain. Those two controls are therefore
 **uninformative on this battery, not failed falsifiers** — the script
 says so in its own output rather than asserting a firing it cannot get.

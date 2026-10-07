@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:51:07Z
 ---
 
 # research/models_computation/ms_localization_theorem_l138/doors/refute_localization
@@ -63,5 +63,7 @@ uses no property of the table beyond what the legs re-verify. The
 mutation probes keep the wall honest — swapping in the
 D'-incremented stepper or a non-decreasing boundary map is caught
 immediately, so the legs would see a genuine defect. Reopening this
-door requires a defect in the 2-tag rule's own arithmetic — none is
-conceivable within exact string rewriting.
+door requires a defect in the sub-row table beyond the ranges the
+legs re-verify, or a gap in the proof's use of it; the wall is the
+author's proof, and L138 stands author-recorded at tier 0 (the
+fresh-context review its card describes left no record).

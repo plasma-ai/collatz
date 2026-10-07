@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T01:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:51:23Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/extreme_deep_finite_alphabet
@@ -35,16 +35,20 @@ coset-transport bridge.  main.py pins both recorded verdicts.
 O(1) odd integers and every counting statement is a finite-alphabet
 statement about which integers those are.
 
-**The mechanism.**  In the deep regime the candidates below D_k/P_k number
-at most index/2 odd integers (index = [(Z/D_k)^* : <2>]; computed 2, 18,
-1120 along the certified rungs), and the recorded census law is: after
+**The mechanism.**  In the deep regime the candidates below D_k/P_k are
+about index/2 odd units (index = [(Z/D_k)^* : <2>]; exactly index/2 at
+every recorded rung from (19,12) on -- the index is 4, 32, 1920 at
+(19,12), (84,53), (149,94), where the odd integers below D_k/P_k number
+2, 18, 1120), and the recorded census law is: after
 division inside the observed value set by the least anchor 3^s lying in
 the diagonal subgroup, each sign carries AT MOST ONE nonanchor root.
 Verified exactly, with certified factorizations and recomputed local and
 global orders, on the eight nondegenerate spine rungs and three
-continuation cells: the nonanchor roots are 463 (prime) at (149,94),
-4571 = 7*653 at (233,147), 17787 = 3*7^2*11^2 at (317,200), and none at
-(401,253) -- through 393-bit conductors.  Pairwise dlog separation > v
+continuation cells: the nonanchor roots are 65 = 5*13 (twin) at
+(65,41), 463 (prime, plus) at (149,94), 4571 = 7*653 (plus) and 1663
+(twin) at (233,147), 17787 = 3*7^2*11^2 (plus) and 7451 (twin) at
+(317,200), and none at the other cells, (401,253) among them --
+through 393-bit conductors.  Pairwise dlog separation > v
 between distinct v-bad heads is free by the gap lemma on the
 zone_ii_statement record (valuation exchange: a gap g <= v gives
 x(t') = 2^g x(t) with no reduction, hence even), so the law's whole
@@ -66,14 +70,17 @@ theorem on this route must carry both hypotheses.
   coprime S-unit conductors.  The ladder's near-critical structure is
   load-bearing.  And the law FAILS at imprimitive near-critical cells:
   at (130,82) = 2*(65,41) the plus census below D/2^v is exactly the
-  anchor chain {3^0..3^5} together with TWO nonanchor roots 21903 and
+  3^2-anchor chain {1, 9, ..., 59049} = {9^0..9^5} together with TWO
+  nonanchor roots 21903 and
   91171 (twin empty; exhaustive 47,532-value scan), and at
   (110,66) = 22*(5,3) the plus census carries roots {180999, 294849}
   beside the trivial chain (exhaustive 1,023,613-value scan) -- so
   primitivity gcd(A,K) = 1 must enter the hypothesis explicitly or the
   law downgrades to finite data.  The generalized-CRT compatibility leg
-  is mutation-verified load-bearing at the doubled cell: dropping it
-  admits 2,476 of the first 2,500 scanned values.  The restriction of
+  is mutation-verified load-bearing at the doubled cell: block
+  memberships without the cross-block compatibility admit 17 of the
+  47,532 domain values against the 8 true members (the sibling route's
+  evidence runs the mutation).  The restriction of
   the failure to the imprimitive shell is consistent with every
   recorded primitive cell (the certified doubled and gA <= 200
   batteries recorded on the census run); both refutation witnesses are

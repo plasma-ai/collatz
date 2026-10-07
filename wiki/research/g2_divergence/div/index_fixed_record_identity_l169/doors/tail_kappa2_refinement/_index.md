@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T01:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:06:34Z
 ---
 
 # research/g2_divergence/div/index_fixed_record_identity_l169/doors/tail_kappa2_refinement
@@ -30,11 +30,15 @@ concentration number 48 of 16,300,388 (~3 per million), so there is
 no coboundary-signature mass -- but a matched-collision conditional
 gap remains (weighted TV ~0.30 between orbit and iid window-sum
 laws at equal letter-collision bins, decaying to ~0.066 where the
-populations genuinely overlap). The length composition inside a bin
-works AGAINST the observed direction, so it does not manufacture
-the shift; the remaining candidate mechanism is block-length >= 2
-letter correlations -- structure the length-1 collision proxy
-cannot match -- which is an entropy/complexity channel, not coset
+populations genuinely overlap). These are author-recorded
+measurements of the sweep whose landscape
+[[theory/g2_divergence/div/L169_index_fixed_record_identity/_index|L169]]
+quotes as context; their certificates are not retained in this
+repository. The length composition inside a bin works AGAINST the
+observed direction, so it does not manufacture the shift; the
+remaining candidate mechanism is block-length >= 2 letter
+correlations -- structure the length-1 collision proxy cannot
+match -- which is an entropy/complexity channel, not coset
 confinement.
 
 **The refinement.** Add a tail (pair-collision x window-sum) matrix

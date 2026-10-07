@@ -11,7 +11,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-05T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:59:13Z
 ---
 
 # research/g0_cycles/hercher_ladder_stall_l119/leads/tower_confinement
@@ -42,15 +42,19 @@ two denominators.
 
 It rests on the same per-m machinery L119 and
 [[theory/g0_cycles/L136_q7_ladder_anatomy/_index|L136]] certify (the
-fixpoint at q' = q_43, the CF/denominator quantization of the rung
-values); the confinement statement itself is author-recorded and
-unminted. Adjacent corpus data to reconcile at mint time:
-[[theory/g0_cycles/L238_wedge_census_pin/_index|L238]]'s m = 92 census
-lists K values of the form q_43 plus one-sided best approximants
-(q_37, q_39, q_40, q_41), so the mint must pin exactly which
-object "the live tower" quantifies over (ladder rung floors per
-band vs census cells) and the coefficient domain of (a, b) before
-the two-line proof is written. Upgrade: the mint itself -- state
-the confinement with the band range and conventions explicit,
-prove it from the ladder recursion, and file it beside L119's
-by-product rows.
+fixpoint at q' = q_43 from L119, the CF/denominator quantization of
+the rung values); the confinement statement itself is
+author-recorded and unminted. Adjacent corpus data to reconcile at
+mint time: [[theory/g0_cycles/L238_wedge_census_pin/_index|L238]]'s
+m = 92 census lists seven K values, q_43 plus small sums of the
+denominators q_37, q_39, q_40, q_41 (for example q_43 + q_39 + q_37),
+and apart from q_43 itself none has the form a * q_43 + b * q_42
+with nonnegative integers a, b (all seven lie in [q_43, 2 * q_43),
+where that form gives only q_43, 2 * q_42, q_43 + q_42 and
+3 * q_42, with q_42 = 127940101513462006853). So the mint must pin
+exactly which object "the live tower" quantifies over (ladder rung
+floors per band vs census cells) and the coefficient domain of
+(a, b) before the two-line proof is written. Upgrade: the mint
+itself -- state the confinement with the band range and conventions
+explicit, prove it from the ladder recursion, and file it beside
+L119's by-product rows.

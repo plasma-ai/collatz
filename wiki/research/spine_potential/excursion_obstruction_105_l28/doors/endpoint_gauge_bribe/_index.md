@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T13:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:51Z
 ---
 
 # research/spine_potential/excursion_obstruction_105_l28/doors/endpoint_gauge_bribe
@@ -35,7 +35,9 @@ lives behind
 [[research/spine_potential/excursion_obstruction_105_l28/doors/joint_stopping_rule/_index|the
 joint-design door]].
 
-**Machine leg.** `evidence/main.py` (cancellation leg) verifies the
-ratio identity by cross-multiplied integer powers at five rational
-alphas with g(1) bribed from 10^-9 to 10^9 -- the comparison is
-exactly the size comparison at every bribe.
+**Machine leg.** `evidence/main.py` (cancellation leg) checks that both
+endpoints have t = 1 and that Phi increases, by cross-multiplied integer
+powers at five rational alphas with g(1) bribed at 10^-9, 1 and 10^9 on
+four lifts -- the bribe enters both sides as the same factor, so the
+leg exercises the identity rather than testing it, and the comparison
+is exactly the size comparison at every bribe.

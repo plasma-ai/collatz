@@ -6,13 +6,13 @@ desc: |
   semantics with the cross-sign determinism lemma, the Corollary-1
   permutation argument) and the six-leg independent re-computation
   of every machine fact. All attacks run to ground: the joints are
-  now proved in full on the _proof.md page and every machine leg is
+  proved in full on the _proof.md page and every machine leg is
   re-realized in the claim's evidence with mutation controls.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T13:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:14:20Z
 ---
 
 # research/spine_potential/negation_mirror_transfer_l143/doors/refute_mirror_transfer
@@ -27,11 +27,14 @@ are the written-out lemmas on
 re-realized machine legs in the claim's evidence. Where the brick is
 a theorem it is cited; the checklist items are honest prose
 judgments recorded here so a future attacker starts where the last
-one stopped.
+one stopped. The bricks carry
+[[theory/spine_potential/L143_negation_mirror_transfer/_index|L143]]'s
+standing: proved and author-recorded at tier 0, with no independent
+review record retained.
 
 **Attack 1 (the assembly joint).** The claim compresses "valid C
-implies every T_{a,b}-orbit reaches 1" into one clause, generic in
-(a, b), while the concrete assemblies of
+implies every T_{a,b}-orbit reaches 1" into one clause over odd step
+data (scoped to a >= 3, b >= -1), while the concrete assemblies of
 [[theory/spine_potential/L26_schema_v1_reduction/_index|L26]] and
 [[theory/spine_potential/L38_schema_v2_reduction/_index|L38]] are stated
 for (3, 1) and narrower schema shapes. If any step
@@ -39,7 +42,7 @@ of the assembly read the sign of b, the transfer would collapse.
 Run to ground: the assembly lemma is written out on the _proof.md
 page at arbitrary odd (a, b) with a >= 3, b >= -1 -- domain
 preservation, finite m(n) from the in-check firing sentences, the
-amortized fold, and the L >= 1 argument all (a, b)-uniform. Brick:
+amortized fold, and the m(n) >= 1 argument all (a, b)-uniform. Brick:
 the assembly lemma via
 [[theory/spine_potential/L24_windowed_descent_schema/_index|L24]], which is
 abstract and reads no arithmetic.
@@ -60,7 +63,8 @@ legs B (both-sign representatives, every cell to k = 12), E, and F.
 
 **Attack 3 (the Corollary-1 permutation).** The b-blind kill needs
 mu to fix -- not merely permute into a different-but-equivalid set --
-the check set of a word-only certificate, and the agreement could be
+the check set of a word-only certificate (reading its word to fixed
+finite depth), and the agreement could be
 vacuous (all cells passing, or empty mirrored cells). Run to ground:
 the permutation argument is written out in the Example on the
 _proof.md page (same predicate text, mirrored cell's realized word equals the
@@ -74,7 +78,8 @@ step data; pointwise and cell-exhaustive word correspondence;
 cross-sign cell determinism; falsifier orbit plus T'(1) = 1; b-blind
 transport tables with non-vacuity; mu involution/bijection sanity.
 All re-authored standalone in the claim's evidence (legs A-F), with
-the mutation controls (leg G) guarding against vacuous passes.
+the mutation controls (leg G) guarding against vacuous passes; these
+are the author's evidence legs, not an independent review record.
 
 **Checklist sweep (prose judgments, no brick).** The proof uses
 [[theory/spine_potential/L24_windowed_descent_schema/_index|L24]] only in

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:56:21Z
 ---
 
 # research/wall/foundations/obstruction_stratification_l44/doors/regime_ii_kill
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open** (the family's sharpest named target; live, with
-successor terrain under work elsewhere in the corpus).
+successor terrain elsewhere in the corpus).
 
 **The target.** Clause (v)(D): prove that no divergent positive
 C-orbit has window discrepancy bounded above. By the regime

@@ -6,15 +6,15 @@ desc: |-
   the shared rotation engine (three doors, one missing extension), the
   L93/L329/L335 integer-grade design fence, the cut-backchain chain
   infrastructure (L413/L343), and the L536 bracket-engine weld
-  (L494/L495 plus L348(c)) financing L565. Built once, it squeezes
-  the spray residual, widens G0's multi-block front, and unblocks
-  the KS-mass composite's financing.
+  (L494/L495 plus L348(c)), one financing leg L565 lists. Built once,
+  it squeezes the spray residual, widens G0's multi-block front, and
+  discharges L536's factor-enumeration obligation.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:06:02Z
+updated: 2026-10-07T21:07:53Z
 ---
 
 # research/g2_divergence/div/run_count_law_kernel_l348/leads/one_calculus_three_consumers
@@ -26,7 +26,10 @@ updated: 2026-10-07T20:06:02Z
 **Status: open.** A composition ledger: four legs, each recorded on its own
 page, compose so that one buildable object -- the two-binade exit/entry letter
 calculus this claim's cross_block_complexity door asks for -- pays three
-mathematical consumers through one construction.
+mathematical consumers through one construction. On 2026-10-07 leg 3 was
+corrected to name the chain L413 walks as the twin map's, and leg 4 and the
+payoffs to cite L565 at its re-scoped standing, a conditional cashing lemma
+that does not consume L536 and that L528 no longer needs.
 
 **The observation.** Four legs compose.
 
@@ -66,10 +69,11 @@ readable -- never word combinatorics alone.
 cut-backchain identity lead identifies L368's gamma-backchain and the div
 side's cut-set chain as one object]] --
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343's counting-law cut
-set, built in the same map at the same cut]], walked in certified
-exact-integer form by
+set, built in the same map at the same cut]]; its sign mirror, the backward
+chain of the 3n-1 twin's cut, is walked in certified exact-integer form by
 [[theory/g2_divergence/div/L413_twin_dwell_cap/_index|L413's chain-avoidance
-evidence with its j-uniform Diophantine table]]. So the calculus's counting
+evidence with its j-uniform Diophantine table]], the same stepping machine
+a walk of the plus chain would use. So the calculus's counting
 output transports to G0's exclusion frontier over chain infrastructure the
 corpus has already certified, and the cycle-face composition of legs 1-3 is
 recorded from L368's side by
@@ -82,32 +86,39 @@ the same prerequisites this ledger names]].
 bracket-engine weld lead matches L536's two named promotion obligations to
 in-tree instruments]]:
 [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536's
-independent-cocycle recomputation and its asserted "complexity = n+1" factor
-enumeration]] are the instrument class of
+independent-cocycle recomputation and its asserted ("complexity == n+1")
+factor enumeration]] are the instrument class of
 [[theory/models_computation/L494_cf_spectral_family/_index|L494's certified
 exact-rational spectral engine]] run up
 [[theory/models_computation/L495_truncated_spectral_ladder/_index|L495's strict rung
 ladder]], plus this claim's part (c) left-special-uniqueness machinery
-(p_W(m) <= m + 1, in integers only, window-uniformly). And L536 finances
-[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565's primary charge
-route -- Lemma ST's g*(j)+1 per-window dwell charge in the KS-mass closing
-composite]].
+(p_W(m) <= m + 1, in integers only, window-uniformly). L536 is one of the
+financing legs listed by
+[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565, the
+conditional KS-mass cashing lemma (refuted as stated, re-scoped in place),
+whose statement names Lemma ST's g*(j)+1 per-window dwell charge]]; the
+re-scoped statement takes its financing as named hypotheses and does not
+consume L536.
 
 Composed: build the calculus once under the leg-2 fence, and its landing pays
 three consumers simultaneously -- the corridor-closure counting currency
 against the spray residual, the multi-block cycle residual beyond L368's
-one-block exclusion, and the factor-enumeration half of L536's caveat, whose
-discharge unblocks L565's financing.
+one-block exclusion, and L536's factor-enumeration obligation, whose
+discharge firms one financing leg L565 lists without discharging any of its
+hypotheses.
 
 **Where it points.** Three consumers of one construction. For G2',
 a global corridor-complexity bound would serve the corridor-closure
 approach by squeezing the spray residual --
 the DIV face's sole remainder under L343's single-residual reduction, carried
 on [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325, the
-reciprocal-sum floor program both extension doors feed]]. On the same front
-one level up, a discharged L536 caveat feeds directly into
+reciprocal-sum floor program both extension doors feed]]; that program is an
+alternative route, since the floor itself is held by L683 (tier 0). A
+discharged L536 caveat does not reach
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528, the G2'
-top-density target served by the KS-mass closing composite]].
+top-density target, whose roadmap closes the DIV face on the L683 + L325(e)
+composition (its claim card still owed) and needs the KS-mass composite no
+longer]]; it serves L536's own promotion.
 On the cycle face, cycles meeting two or more binades are the entire residual
 class beyond the one-block exclusion -- L368's own scope fence -- and the
 calculus's counting lemma reaches that front over leg 3's chain
@@ -139,7 +150,8 @@ this ledger to a route; both together make the three-consumer payout
 concrete.
 
 **Fence.** Navigation and possibility only: nothing here moves standing,
-asserts a tier, or weakens any cited fence. L536's warrant stays outside the
+asserts a tier, or weakens any cited fence. L565 is cited at its re-scoped,
+conditional standing only. L536's warrant stays outside the
 tree until its recomputation is run and audited; the L494/L495 standings
 (tier 0) cover those claims' own statements, never L536's corridor
 cocycle; multiblock_pinning's H_ub(D) gate

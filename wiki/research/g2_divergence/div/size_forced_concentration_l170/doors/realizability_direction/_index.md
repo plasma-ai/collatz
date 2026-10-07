@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T01:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:06:06Z
 ---
 
 # research/g2_divergence/div/size_forced_concentration_l170/doors/realizability_direction
@@ -46,10 +46,13 @@ non-degenerate letter statistics coexist with proved size-forced
 record confinement (L170 on the wedge j > theta* k) in one integer
 family -- any claimed implication "non-degeneracy => record
 equidistribution at linear depth" that transports verbatim to Z_5
-is dead on arrival. (3) The near-climb bench constant (claim
-index, standing prose) prices the entropy side: drifts
-s in (1, s*], s* ~ 1.10034, cannot meet the confinement-depth
-equidistribution demand even at maximal letter entropy.
+is dead on arrival. (3) The near-climb bench constant (recorded
+on the L170 card, 3x+1 frame) prices the entropy side: drifts
+s in (1, s*), s* ~ 1.10034, cannot meet the confinement-depth
+equidistribution demand even at maximal letter entropy (at s* the
+two sides are equal). Any consumption carries the card's two
+riders: a divergence-conditional drift interval is quoted as the
+closed [1, log2 3], and one seed is one word.
 
 **What working the door means.** A realizability result for a
 specific driver: a proved constraint on which words integer orbits

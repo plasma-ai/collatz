@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:31:07Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/models_computation/m3_survival_upper_bound_l498/doors
@@ -24,12 +24,12 @@ root; the natural route is unique ergodicity of the irrational
 rotation plus subadditive/multiplicative ergodic machinery, with
 the failure points recorded here.
 
-[[research/models_computation/m3_survival_upper_bound_l498/doors/tighten_the_relaxation/_index|tighten_the_relaxation/]]: Dormant door: push the certified upper rate below r3. The
-endpoint relaxation saturates at the binary entropy of log_3 2
-along deeper convergents, so any strict improvement must
-re-consume prefix constraints of the survival condition -- the
-cocycle layer itself. Candidate mechanisms and the honesty
-constraint each must satisfy are recorded here.
+[[research/models_computation/m3_survival_upper_bound_l498/doors/tighten_the_relaxation/_index|tighten_the_relaxation/]]: Dormant door: push the certified upper rate below r3. Deeper
+convergents lower the endpoint-relaxation bound only to the floor
+2^{H(log_3 2)}, H the binary entropy, so any bound below that
+floor must re-consume prefix constraints of the survival
+condition -- the cocycle layer itself. Candidate mechanisms and
+the honesty constraint each must satisfy are recorded here.
 
 ***
 

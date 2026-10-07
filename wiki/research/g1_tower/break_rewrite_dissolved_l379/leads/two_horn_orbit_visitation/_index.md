@@ -6,15 +6,17 @@ desc: |
   object -- the 2-orbit mod 3^n (2 a primitive root, so -1's
   <2>-coset IS the orbit; L561's M_n(k) reads its index-3 <8>
   sub-orbit) -- so one visitation law pays L527's break-ledger rate
-  and L528's coset-minimum gate at once, with L567's priced index-3
-  descent the only seam; L561's full-period no-go transports -- both
-  horns' floors must be windowed. Tier-0, not probed.
+  and the power-of-three face of L528's coset-minimum gate at once,
+  with L567's priced index-3 descent the only seam between them (the
+  gate's S-unit conductors still need transport); L561's full-period
+  no-go transports -- both horns' floors must be windowed. Tier-0,
+  not probed.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:22Z
 ---
 
 # research/g1_tower/break_rewrite_dissolved_l379/leads/two_horn_orbit_visitation
@@ -52,24 +54,28 @@ identity and not an analogy, at exactly this conductor family,
 2-orbit mod 3^n would pay both horns of
 [[theory/spine_potential/L529_no_divergent_orbit/_index|L529's two-horn
 divergence partition]] at once. On the G1 side it is the break
-ledger: [[theory/g1_tower/L428_shared_break_ledger/_index|L428 reads the
-same coset object as the shared G0/G1 ledger on the divergent
-side]], its named missing object is
+ledger: [[theory/g1_tower/L428_shared_break_ledger/_index|L428 files the
+break ledger as a shared G0/G1 object, open on the divergent side
+in its 2-adic coset form, with coset-minimum increments paying both
+faces]], its named missing object is
 [[research/g1_tower/shared_break_ledger_l428/doors/demand_rate_law/_index|the
 demand-rate-law door]], and the spine prices it into
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|L527's
 break_ledger_rate door]]. On the G2 side it is the kernel-pointwise
-gap, priced into
+gap at F1's power-of-three conductors, the face of the windowed
+coset-minimum genre whose S-unit-conductor form is
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
-coset_minimum_gate]]. The corpus currently prices these horn-by-horn;
-this lead records that at power-of-three conductors one visitation
-law serves both. The same law pays past the horns: the claim's
-break-ledger routing transfers coset-minimum progress to
+coset_minimum_gate]]; reaching the gate itself also needs the
+conductor transport that the identity_weld door records as the live
+obstruction. The corpus prices these horn-by-horn; this lead records
+that at power-of-three conductors one visitation law serves both.
+The same law pays past the horns: the claim's break-ledger routing
+transfers coset-minimum progress to
 general-cycle kills through the fenced caps -- a G0 bonus riding
 whatever the visitation law delivers.
 
 **The transported no-go.** The identification carries a scope law
-back across it, currently recorded on neither horn:
+back across it, recorded on neither horn:
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561's clause (d)
 proves the full-period minimum of the cube-coset family is the
 constant 4 at every conductor 3^n with n >= 2 -- no conductor-growing
@@ -80,7 +86,7 @@ ledger's sought repulsion must be a windowed statement -- a floor
 over the depth-word-realizable (d, v) positions inside the E1 band,
 never over the free coset -- the same lesson
 [[research/g1_tower/break_rewrite_dissolved_l379/doors/break_ledger/_index|the
-break_ledger door]] records as "counting cannot close it", now with
+break_ledger door]] records as "counting cannot close it", here with
 its exact mirror fenced on the g2 horn by L561. A candidate
 visitation law that prices complete periods prices nothing on
 either side.

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T18:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:07:09Z
 ---
 
 # research/models_computation/affine_measure_unsat_l43/doors/non_affine_certificates
@@ -25,10 +25,10 @@ updated: 2026-09-05T00:54:50Z
 **Dormant** (open direction; nothing here contradicts the
 claim — this is where a certificate search must move next).
 
-**What the kill leaves open.** The claim decides the affine world
-with finite-modulus residue keying, and
+**What the kill leaves open.** The claim decides the plain and
+mod-2-refined affine classes, and
 [[theory/models_computation/L51_per_residue_affine_impossibility/_index|L51]]
-closes the whole mod-M ladder above it. Two escape routes survive
+closes the whole mod-M ladder above them. Two escape routes survive
 the weld argument and are honestly open. (a) Keying on a quantity
 INVARIANT along the c-phase — e.g. i + 3 (remaining j) — defuses the
 parity alternation, but any affine-expressible such quantity is a
@@ -51,13 +51,13 @@ weld chain uses strictness along T6, so whether WEAK decrease rows
 unweld the banks for non-affine value shapes is an open question —
 relevant to segment-boundary certificate families, where in-segment
 constraints relax and the harness cone systems change shape.
-Candidate shapes named there: lexicographic pairs affine in the
+Candidate shapes for such families: lexicographic pairs affine in the
 value with 2-adic side data, piecewise-affine forms with growing
 modulus, and threshold-consuming forms; none is formulated to
 decision-ready shape on this page.
 
 **What would open it.** A concrete class definition closed under
-the canonicity normalization of this page (or an explicit account
+the claim's canonicity normalization (or an explicit account
 of why it needs none), an exact encoding of its decrease conditions
 over the table of
 [[theory/models_computation/L18_regular_over_approximation/_index|L18]],

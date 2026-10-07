@@ -14,7 +14,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-08-05T20:30:00Z
-updated: 2026-10-07T20:07:05Z
+updated: 2026-10-07T21:15:28Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/chi_finiteness_reformulation
@@ -38,7 +38,8 @@ first-passage frame — the vocabulary
 [[theory/models_computation/L21_fixed_level_obstruction/_index|L21]] and
 [[theory/models_computation/L22_sigma_chi_agreement/_index|L22]] carry (the
 least `j >= 1` with `3^{a_j} < 2^j`, `a_j` the number of odd steps
-among the first `j`; both rows proved, tier 1).
+among the first `j`; both rows proved, tier 1, in the ledger on
+2026-10-07).
 
 ## The bridge (owed, reconstruction-owing)
 

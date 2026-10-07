@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:27Z
 ---
 
 # research/g2_divergence/c2/negation_transfer_isomorphism_l16/doors/positive_density_for_cousin_trees
@@ -35,12 +35,13 @@ some explicit rho_0 > 0 (any of the three basins works; 5 and 17 are
 the useful ones). Then the pullback argument of Theorem F verbatim
 bars every level-k derivation of "density of the tree of 1
 >= 1 - rho_0 + epsilon" -- the density version of the barrier, at no
-new model-theoretic cost. Density lower bounds of this strength are
-exactly what the forward-orbit methods on the 3n+1 side deliver for
-counting the tree of 1 (positive-proportion results), so a plausible
-route is to transport such a method to T_{-1} and base it at 5;
-nothing sign-seeing obstructs it, since the goal is a true statement
-about T_{-1}, not a derivation inside the class.
+new model-theoretic cost. No density lower bound of this strength
+is proved for the tree of 1 on the 3n+1 side either: the proved
+counts there are x^gamma with gamma < 1, and the positive-proportion
+forward-orbit results concern stopping times, not which tree an
+integer joins. So the route is to find such a method and run it for
+T_{-1} based at 5; nothing sign-seeing obstructs it, since the goal
+is a true statement about T_{-1}, not a derivation inside the class.
 
 **Alternative route, already graduated.** Synthetic separation models
 -- explicitly constructed level-k models whose total count is provably

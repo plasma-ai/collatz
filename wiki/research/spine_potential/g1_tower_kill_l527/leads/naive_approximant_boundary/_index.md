@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T07:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:10:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/naive_approximant_boundary
@@ -63,7 +63,7 @@ The naive approximant of order `i ≥ 1` is the partial sum
 
 with `M_i` odd and prime to 3 — **the denominator is exactly
 `3^{D_{i−1}}` in lowest terms**. The archimedean size is uniformly
-bounded (`|P_i| ≤ C(d₀)`; `C(1) = 2.7930…`), so the height is
+bounded (`|P_i| ≤ C(d₀)`; `C(1) = 2.7929…`), so the height is
 `Θ(3^{D_{i−1}})`. The error valuations are ultrametrically exact
 (`v₂(X_j) = D_j + j` strictly increasing):
 

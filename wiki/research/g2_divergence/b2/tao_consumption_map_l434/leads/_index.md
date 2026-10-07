@@ -10,7 +10,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-11T03:47:21Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/b2/tao_consumption_map_l434/leads
@@ -22,14 +22,14 @@ pin primitive-frequency decay and fine-scale mixing. Source clauses
 are author claims checked; class adoption, restart and inhomogeneous
 offset-word use remain separate obligations.
 
-[[research/g2_divergence/b2/tao_consumption_map_l434/leads/wegner_offset_transfer/_index|wegner_offset_transfer/]]: Open lead (literature): a printed constant-offset discharge of
-the [IMPORT-CS] beta != 1 transfer rider -- Wegner
-(arXiv:2101.08060) relates the Syracuse-iterate distributions of
-3x+k across all k coprime to 6 and shows the oscillation quantity
-Tao's mechanism consumes is k-independent, so the decay piece of
-the proof holds for all such 3x+k: the rider's content at integer
-beta. Constant offsets only; for [GAP-J2b]'s offset words the
-targeted search found nothing in print. Tier-0 context.
+[[research/g2_divergence/b2/tao_consumption_map_l434/leads/wegner_offset_transfer/_index|wegner_offset_transfer/]]: Open lead (literature): a printed constant-offset counterpart of
+the [IMPORT-CS] beta != 1 transfer -- Wegner (arXiv:2101.08060,
+not held) is reported to relate the Syracuse-iterate distributions
+of 3x+k across all k coprime to 6 and to show the oscillation
+quantity Tao's mechanism consumes is k-independent, so the decay
+piece of the proof holds for all such 3x+k: the transfer at
+integer beta. Constant offsets only; for [GAP-J2b]'s offset words
+the targeted search found nothing in print. Tier-0 context.
 
 ***
 

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T16:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:10:00Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/doors/refute_the_witnesses
@@ -27,7 +27,7 @@ computations, so the attack surface is the harness, not the
 mathematics: every attack below either re-derives a computation
 independently or tries to catch the census lying. One attack
 SUCCEEDED against a prose justification and is recorded honestly;
-the statement now carries the repaired criterion.
+the statement carries the repaired criterion.
 
 **Attack 1 (fake periodicity).** Recompute both traces from scratch
 with an independent stepper: step^4(u) = u and step^40(v) = v, with
@@ -35,10 +35,9 @@ minimality checked as the absence of the start word strictly inside
 the trace and, for the 40-cycle, all iterates pairwise distinct --
 a period claimed as 40 that is really 8 or 20 would survive a bare
 fixed-point check but not distinctness. Run to ground: exact
-equality, exact minimality; the perturbed-word controls (every
-single-letter substitution of u fails step^4-return; a sample of
-substitutions of v fails step^40-return) show the check cannot pass
-a wrong word.
+equality, exact minimality; the perturbed-word controls (all 20
+single-letter substitutions of u fail step^4-return; all 28 of v
+fail step^40-return) show the check cannot pass a wrong word.
 
 **Attack 2 (a third cycle, or a silent cap).** The census claim
 "exactly two cycles, zero unresolved" dies if any in-path repeat
@@ -47,7 +46,11 @@ truncates a run. Re-run the census with tripwires that RAISE on
 both events rather than tallying them, and triangulate the immortal
 counts per start length (0 below 9; 486 / 3,888 / 10,692 at
 9 / 10 / 11). Run to ground: zero tripwire hits, counts exact, every
-immortal orbit lands in the two known cycles.
+immortal orbit lands in the two known cycles. The census covers
+START words of length <= 11 only: a third cycle (period 120,
+on-cycle lengths 15..32), found by an independent verification's
+pump-family search, first draws start words at length 13, beyond
+this census (the claim card's scope remark).
 
 **Attack 3 (the R-avoidance prose).** The original justification --
 "each loop word has an a-block strictly between b/c letters" -- was
@@ -76,12 +79,13 @@ and correctly stated.
 
 **Attack 5 (census harness vacuity).** Constants that reproduce
 themselves are not a check. Two controls keep the census honest: the
-third-cycle tripwire is proven ARMED by re-running the scan over all
-words of length <= 8 with an EMPTY known-cycle set -- every word
-there is mortal, so the wire must complete without firing, meaning a
-real repeat could not have been absorbed silently -- and the
-periodicity harness is proven sharp by the mutant sweeps (every
-single-letter substitution of u and of v fails its period-return;
-mirrored, weakened, and lazy production mutations each break the
-period-4 cycle). A harness that passed any of these would be
+scan re-run over all 9,840 words of length <= 8 with an EMPTY
+known-cycle set completes with zero immortals and no tripwire hit,
+so the mortal verdicts do not lean on the known-cycle list (no word
+in that range reaches a cycle, so this control shows the third-cycle
+wire raises no false alarm; it never makes the wire fire on a real
+repeat) -- and the periodicity harness is proven sharp by the
+mutant sweeps (every single-letter substitution of u and of v fails
+its period-return; mirrored, weakened, and lazy production mutations
+each break the period-4 cycle). A harness that passed any of these would be
 quoting, not computing.

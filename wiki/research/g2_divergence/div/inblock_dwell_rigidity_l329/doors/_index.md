@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:41:07Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/div/inblock_dwell_rigidity_l329/doors
@@ -23,7 +23,7 @@ dwell-1 entry-slot set has density EXACTLY 4/9 of block odds
 (complete mod-24 x band-cell derivation), pinning exponent
 log2(9/4) CONSTANT in j; slot sets are unions of residue classes
 at bounded modulus and can never have density o(1/j^2), while
-closing the spray residual needs ~(2+eps) log2 j bits per entry.
+closing the spray residual needs more than 2 log2 j bits per entry.
 
 [[research/g2_divergence/div/inblock_dwell_rigidity_l329/doors/multiblock_pinning/_index|multiblock_pinning/]]: Open door (reopened from a scope-bounded kill): extend the
 single-block word pinning of L329(c) to position-tracked
@@ -46,11 +46,11 @@ itself.
 [[research/g2_divergence/div/inblock_dwell_rigidity_l329/doors/word_combinatorial_hover_caps/_index|word_combinatorial_hover_caps/]]: Walled door: cap an individual hover run's dwell by in-block word
 combinatorics alone. Walled by L329(f), a theorem: for every j,
 arbitrarily long forced words have nonempty real-interval realizer
-sets (greedy corridor coding of rotation by log2(3)-1), so no
-absolute dwell cap exists at word level. The live edge is exactly
-OUTSIDE the wall: integer realizability of the word classes, which
-L329(c) prices -- the route the earlier record's later dwell-cap
-theorem in fact took.
+sets (greedy corridor coding of rotation by log2(3)-1, up to o(1)
+corrections), so no absolute dwell cap exists at word level. The
+live edge is exactly OUTSIDE the wall: integer realizability of the
+word classes, which L329(c) prices -- the route the dwell-cap
+theorem L343 took.
 
 ***
 

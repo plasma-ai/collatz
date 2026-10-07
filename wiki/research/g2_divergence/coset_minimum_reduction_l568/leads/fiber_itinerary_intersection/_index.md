@@ -5,8 +5,8 @@ desc: |
   fiber count |V_k(q)| equals the count of residues rho in (0,q)
   whose inverse-doubling parity itinerary vanishes at the k*L
   forced positions, and |V_2| = |W meet 2^S W| = |W meet 3^Delta W|
-  on the M_pi-part.  Verified by four independent implementations;
-  j = Delta is generic at the four small rows, so the reduced ask
+  on the M_pi-part.  Verified three ways at four rows, a fourth at
+  one; j = Delta is generic at the four small rows, so the reduced ask
   is a genericity statement under the folding fence.  Serves
   fiber_lattice_repulsion_svp's zero-anchor successor.
 tags: []
@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T01:00:00Z
-updated: 2026-09-17T10:05:17Z
+updated: 2026-10-07T20:48:59Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection
@@ -81,10 +81,11 @@ Furstenberg-transversality reading, with the signature twist that the
 two actions are welded by the conductor rather than independent.
 
 **The verified record (exact; evidence below and on the cited pages).**
-Four independent implementations (parity itinerary, halving recurrence,
-forced-bit membership, direct `A_2` enumeration) agree at every
-enumerable decided row: `(V_1, V_2) = (52,0), (719,10), (327,1),
-(2301,16)` at `q = 7153, 46075, 84095, 588665`; the intersection and
+Three independent implementations (parity itinerary, halving recurrence,
+forced-bit membership) agree at every enumerable decided row, and a
+fourth (direct `A_2` enumeration) agrees at `46075`:
+`(V_1, V_2) = (52,0), (719,10), (327,1), (2301,16)` at
+`q = 7153, 46075, 84095, 588665`; the intersection and
 genesis identities hold row-wise (at 46075: `2^S == 3^Delta == 38922`,
 `|W meet 2^S W| = 10`).  Beyond this page's evidence, the same chain
 has a complete-enumeration record across the family: a carry-split
@@ -103,7 +104,8 @@ enumerable-row core.
 `j in [1, ord_q(3))` puts `j = Delta` inside the generic bulk at every
 row -- counts 0, 10, 1, 16 against medians 0, 12, 1, 8 (the largest
 ratio 2.0, standardized displacement 2.83, under a conjunctive
-outlier threshold of ratio >= 2 AND >= 5*sqrt(median)) -- so nothing
+outlier threshold of ratio >= 2 AND displacement
+(count - median)/sqrt(median) >= 5) -- so nothing
 in the measured record distinguishes the welded shift from a random
 one, and the reduced ask below is a GENERICITY statement, not a
 special-shift statement.
@@ -133,8 +135,8 @@ operator of the carry ledger.
 
 1. HELD -- L568 clause (1), the zero-run dictionary (ledger row, tier
    0, proof on the claim page) implies the parity-itinerary identity
-   above.  Elementary candidate proof, machine-verified four ways at
-   the enumerable rows; the audit of the two-line argument is the
+   above.  Elementary candidate proof, machine-verified three ways at
+   the four enumerable rows and a fourth way at 46075; the audit of the two-line argument is the
    link's only obligation.
 2. HELD -- the genesis relation `2^S == 3^Delta (mod M_pi)`
    (elementary; load-bearing on periodic_conductor_order_import, tier
@@ -148,8 +150,9 @@ operator of the carry ledger.
    exhibits.  All-length exclusion open; the fence enters any general
    statement as a hypothesis, supplied row-wise by order data.
 4. GAP (the breakthrough link) -- the decorrelation mint:
-   `|W meet 3^Delta W| <= C|W|^2/q` under the fence, now known to need
-   only its GENERIC shape (j = Delta generic, measured above).  Home:
+   `|W meet 3^Delta W| <= C|W|^2/q` under the fence, measured to need
+   only its GENERIC shape (j = Delta generic at the four enumerable
+   rows, above).  Home:
    this ladder (the mint is this lead's posed sub-problem); donors as
    named above, each with its bridge cost stated; first increment the
    single-gap-comb toy theorem at prime q.

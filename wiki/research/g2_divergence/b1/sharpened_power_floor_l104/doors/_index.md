@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:57:32Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/b1/sharpened_power_floor_l104/doors
@@ -19,8 +19,9 @@ updated: 2026-09-05T00:54:50Z
 Within the k = 2 class-system architecture that certified 27/64,
 measured (float-grade) frontiers leave only ~0.013-0.015 of
 exponent -- a rung like 55/128 = 0.4296875 is plausibly certifiable
-at deeper truncation of the same system; a MATERIAL lift needs a
-k = 3 architecture.
+at deeper truncation of the same system; the MATERIAL lift needs a
+k = 3 architecture, and is filed through k = 3 and k = 4 rungs as
+L190 and L191.
 
 ***
 

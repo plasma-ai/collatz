@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T12:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:14:20Z
 ---
 
 # research/spine_potential/germ_channel_lockin_l112/doors/refute_lockin_ultrametrics
@@ -20,8 +20,9 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Walled by the claim's own proof -- the brick is a theorem; the hunts
-are re-armed in the claim's evidence.
+Walled by the claim's own proof -- the brick is a theorem,
+[[theory/spine_potential/L112_germ_channel_lockin/_index|L112]], proved and
+author-recorded at tier 0; the hunts are re-armed in the claim's evidence.
 
 **The approach.** Attack (i)-(iii) with independent implementations,
 relying on nothing from the claim's own machinery. Four hunts. (1) Height

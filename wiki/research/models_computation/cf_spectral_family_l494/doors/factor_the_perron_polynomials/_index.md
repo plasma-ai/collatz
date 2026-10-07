@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T17:20:00Z
-updated: 2026-10-07T20:04:28Z
+updated: 2026-10-07T20:51:07Z
 ---
 
 # research/models_computation/cf_spectral_family_l494/doors/factor_the_perron_polynomials
@@ -28,7 +28,9 @@ interval isolates it, which is exactly what dependent claims
 consume. The minimal polynomial -- the unique irreducible factor of
 chi with a root in the isolating interval -- is not computed, so
 the exact algebraic degree of r_E is open data. One structural fact
-is machine-settled by independent verification:
+is machine-checked by the fresh-context checker retained under
+[[theory/models_computation/L494_cf_spectral_family/evidence/verify/_index|L494's
+evidence/verify]] (a leg without a report or grade, so no tier):
 chi is squarefree (gcd(chi, chi') = 1, exact arithmetic) at every
 statement cell, so all roots are simple and the minimal polynomial
 of r_E is a genuine irreducible factor with multiplicity one --

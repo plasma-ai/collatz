@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T00:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:31Z
 ---
 
 # research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/realizability_miss_rate
@@ -25,11 +25,12 @@ updated: 2026-09-05T00:54:50Z
 sharpening and independent-verification value only).
 
 **The probe.** The fences on this claim are loud: arcs bound
-integer realizers from ABOVE, and nothing proves any word is
-integer-realized. The attack surface that leaves open: for a word
-class w at level m ~ L*(j), Lemma T pins all realizers to one
-residue class mod 2^{E_w}; that class has a unique representative
-x_w in B_j once E_w >= j + 1. Question: does x_w land in arc(w)?
+integer realizers from ABOVE, and nothing in this claim proves any
+word is integer-realized inside the block. The attack surface that
+leaves open: for a word class w at level m ~ L*(j), Lemma T pins all
+realizers to one residue class mod 2^{E_w}; that class has at most
+one representative x_w in B_j once E_w >= j + 1. Question: when x_w
+exists, does it land in arc(w)?
 Every miss kills a hover candidate outright. A positive-rate miss
 theorem gives an effective dwell cap D_j strictly below capacity,
 and by criterion (f) ANY polylog rate (D_j <= 2^j/j^{2+eps})

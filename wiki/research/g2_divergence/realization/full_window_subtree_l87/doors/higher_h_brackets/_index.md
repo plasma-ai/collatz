@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:08:37Z
 ---
 
 # research/g2_divergence/realization/full_window_subtree_l87/doors/higher_h_brackets
@@ -40,7 +40,7 @@ window depths; a sequence approaching 1 would locate exactly how
 much density the zero-boundary discipline forgoes. Either outcome
 sharpens the boundary-consumption frame. The h = 1 evidence
 infrastructure (type tables, entry-bound certification) is directly
-reusable; the work is in the growing type census (the offset data
-at level h has 3^(h-1) states per class pattern) and in choosing
-weight vectors, plausibly by exact Perron iteration as in the
-level-2 barrier's certificate machinery.
+reusable; the work is in the growing type census (2 * 3^(h-1)
+fertile branches per node, each with its own size index and child
+type) and in choosing weight vectors, plausibly by exact Perron
+iteration as in the level-2 barrier's certificate machinery.

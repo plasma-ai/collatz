@@ -15,7 +15,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-30T21:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:59:08Z
 ---
 
 # Walled: consecutive semiconvergent refinement shrinks no demand
@@ -72,7 +72,8 @@ P'-3S-21&=-P-2P_--21<0.
 \]
 
 Both negative budgets follow from \(P_-<P\) alone — the symbolic form,
-verified numerically at every \(r\le117\).
+spot-checked in `demand_set_check.py` on every integer pair
+\(1\le P_-<P<100\).
 Thus a refined ladder creates no active depth anywhere inside a
 \(\{1,2\}\)-run.  On the beta all-\(2\) tail it leaves only finitely many
 prefix activations, and all their (W) intervals still expire.  The

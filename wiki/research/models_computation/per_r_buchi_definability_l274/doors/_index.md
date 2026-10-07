@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:54:11Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/models_computation/per_r_buchi_definability_l274/doors
@@ -50,8 +50,8 @@ uniform-in-r wall. (a) r-as-input parameterized or regular-cost
 automata — narrowed by Reading A's section bound: any reopening
 needs a mechanism that evades it, not more instances. (b)
 base-3-side or mixed-base logics for the tower — genuinely open
-and outside this claim's scope (the tower moduli are 3-powers,
-invisible to base-2 logics by FACT B).
+and outside this claim's scope (the set {3^r} of tower moduli is
+not 2-recognizable, by FACT B).
 
 ***
 

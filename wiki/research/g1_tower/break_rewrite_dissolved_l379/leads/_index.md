@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T10:21:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g1_tower/break_rewrite_dissolved_l379/leads
@@ -22,9 +22,11 @@ object are windowed positional-visitation events for ONE cyclic
 object -- the 2-orbit mod 3^n (2 a primitive root, so -1's
 <2>-coset IS the orbit; L561's M_n(k) reads its index-3 <8>
 sub-orbit) -- so one visitation law pays L527's break-ledger rate
-and L528's coset-minimum gate at once, with L567's priced index-3
-descent the only seam; L561's full-period no-go transports -- both
-horns' floors must be windowed. Tier-0, not probed.
+and the power-of-three face of L528's coset-minimum gate at once,
+with L567's priced index-3 descent the only seam between them (the
+gate's S-unit conductors still need transport); L561's full-period
+no-go transports -- both horns' floors must be windowed. Tier-0,
+not probed.
 
 ***
 

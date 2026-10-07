@@ -12,7 +12,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads
@@ -20,9 +20,10 @@ updated: 2026-10-07T21:17:13Z
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/_index|..]]
 
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21a/_index|lagarias_1990_cor21a/]]: Open lead: directly above the sibling reading's p. 37 dichotomy,
-the same scan carries Cor. 2.1a (p. 37, proof credited to
-Coppersmith): for fixed k the integers sum_{i=0}^k 2^{a_i} 3^i
-with a_0 > ... > a_k >= 0 are pairwise distinct -- failing
+the same scan carries Cor. 2.1a (p. 37, proved from Thm 2.1, with
+a direct proof due to Coppersmith): for fixed k the integers
+sum_{i=0}^k 2^{a_i} 3^i with a_0 > ... > a_k >= 0 are pairwise
+distinct -- failing
 across k (2^4 + 3 = 2^2 + 2*3 + 3^2 = 19). Published prior art
 for the rho-peeling core of L212's determination, and
 across-word per-rung nondegeneracy for the rho numerators L120

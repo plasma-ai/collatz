@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:56:42Z
 ---
 
 # research/wall/smooth_flow/stage2_annihilation_test_l178/doors/continuity_lemma_strengthening
@@ -28,7 +28,7 @@ deformation class with certified preconditions (f_h' > 0 on
 profile with f_C + h_target sin^2(pi x) = f_flow, whose modulus is
 exactly 0, and the Chebyshev truncations f_hJ of h_target have
 float moduli decaying geometrically in the degree J (about 7.5e-8
-at J = 2 down to about 2.4e-24 at J = 32) -- every positive
+at J = 2 down to order 1e-24 at J = 32) -- every positive
 threshold falls in float. What is missing is a proof that
 osc(E[.]) is continuous on the family in a topology in which
 h_J -> h_target, which together with osc(E[f_flow]) = 0 would give

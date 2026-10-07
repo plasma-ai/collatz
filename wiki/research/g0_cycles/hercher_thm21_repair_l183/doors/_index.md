@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:37:37Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g0_cycles/hercher_thm21_repair_l183/doors
@@ -18,8 +18,9 @@ updated: 2026-09-05T00:54:50Z
 [[research/g0_cycles/hercher_thm21_repair_l183/doors/printed_statement_truth/_index|printed_statement_truth/]]: Door: is the printed Theorem 21 STATEMENT true, its broken proof
 notwithstanding? Theorem 21' proves an incomparable width (tighter
 at large m2, looser at m2 = 2), so the repair neither proves nor
-refutes the printed formula. Dormant: no consumer needs it -- every
-published consumer is covered by Theorem 21' at its own parameters.
+refutes the printed formula. Dormant: every consumer in Hercher's
+paper is covered by Theorem 21' at its own parameters; L119's
+by-product rows still rest on the printed statement.
 
 ***
 

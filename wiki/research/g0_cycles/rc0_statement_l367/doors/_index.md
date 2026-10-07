@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:33:51Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g0_cycles/rc0_statement_l367/doors
@@ -26,10 +26,10 @@ m = 98 (L237) -- at roughly half the compute of the recorded
 
 [[research/g0_cycles/rc0_statement_l367/doors/residual_middle/_index|residual_middle/]]: Open door: close the unbalanced middle -- the residual word class
 RC-0 leaves standing between the dead Hercher end (all
-generalized circuits, m <= 91) and the dead Christoffel end (all
-1-balanced necklaces, every slope). The claim maps this war and
-fixes each front's closing condition; no uniform all-m mechanism
-is known.
+generalized circuits, m <= 91, under the 2^71 floor) and the dead
+Christoffel end (all 1-balanced necklaces, every slope). The claim
+maps this war and fixes each front's closing condition; no uniform
+all-m mechanism is known.
 
 ***
 

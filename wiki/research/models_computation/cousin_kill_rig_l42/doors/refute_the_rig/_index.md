@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:09:24Z
 ---
 
 # research/models_computation/cousin_kill_rig_l42/doors/refute_the_rig
@@ -54,5 +54,9 @@ word-for-word inventory comparison to k = 400, composition on 632
 starts, both cycles, the 10^6 bridge sweep, the D-side contrast —
 plus mutation probes proving the comparison would catch a false rig
 (the inventory check fails on D's a -> bc, and no period other than
-20 is accepted for E(5)). Reopening this door requires a genuinely
-new failure mode outside the inventories — none is known.
+20 is accepted for E(5)). Those legs run on the claim's own tag
+code (evidence/util/cousin_rig.py), not on the independent
+re-implementation the design calls for; the program's own code and
+outputs are not retained, so this page is not a verification record
+and warrants no tier. Reopening this door requires a genuinely new
+failure mode outside the inventories — none is known.

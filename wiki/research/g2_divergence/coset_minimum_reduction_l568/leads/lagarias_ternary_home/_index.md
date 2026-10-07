@@ -7,14 +7,15 @@ desc: |-
   with their 3^tau analog -- powers of 2 entering shallow 3-adic
   neighborhoods of small integers -- framed 3-adically like the
   coset families, where the Stewart entry is framed by digit sums.
-  No shelf card, absent from the lead sheet; L9's Erdos-ternary
-  lead records a different connection. Tier-0 lead material.
+  No shelf card, cited by no other lead on the sheet; L9's
+  Erdos-ternary lead records a different connection. Tier-0 lead
+  material.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:06:02Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/lagarias_ternary_home
@@ -71,8 +72,9 @@ the S-unit end of the family rather than covering one object.
 **What the record lacks.** The
 [[../library/diophantine|diophantine shelves -- linear forms,
 rational approximation, S-unit -- hold no ternary-expansion card]];
-this claim's published-engine lead sheet (Stewart two-base,
-subgroup-interval counts, number walls) does not include the paper;
+the other published-engine entries on this claim's lead sheet
+(Stewart two-base, subgroup-interval counts, number walls, BLMV
+effective x2x3) do not cite the paper;
 and the corpus's Erdos-ternary presences record different
 connections, none citing Lagarias:
 [[research/g2_divergence/b1/bad_set_structure_l9/leads/erdos_ternary_pretest/_index|the
@@ -88,8 +90,9 @@ open flagship pointwise instance of the slicing technology]].
 consumers of any power-of-three-conductor repulsion: the
 windowed_minimum_bound door's 3^tau opener, routed on the spine by
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
-coset-minimum center gate, where one repulsion increment pays three
-programs at once]], and L379's break-ledger door, whose
+coset-minimum center gate, where one repulsion increment would pay
+three programs at once only together with the unproved inventory
+theorem L568's re-scope requires]], and L379's break-ledger door, whose
 divergent-side face is
 [[research/g1_tower/shared_break_ledger_l428/doors/demand_rate_law/_index|L428's
 demand-rate-law door -- the divergent-side rate statement that

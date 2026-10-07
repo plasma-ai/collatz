@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T20:06:09Z
+updated: 2026-10-07T21:04:46Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l417/routes/rung_quantifier_lemma
@@ -22,8 +22,10 @@ updated: 2026-10-07T20:06:09Z
 **Status: open.** Before any bound attempt on
 the DEEP residual, fix WHAT must be bounded. Clause readings
 (cited, never re-proved; L417, L418 and L419 are all refuted as
-written, with tier-0 successors L566, L567 and L568, and the clauses
-below are read as text, not as live warrants):
+written; their tier-0 successors L566, L567 and L568 were in turn refuted
+as stated and re-scoped to conditional statements that do not carry these
+clauses as worded, so the clauses below are read as text, not as live
+warrants):
 
 - [[theory/g2_divergence/L419_coset_minimum_reduction/_index|L419]]
   (MISSING) sets an existential bar for the first increment: any
@@ -41,7 +43,8 @@ below are read as text, not as live warrants):
   kill every deep orbit -- but the constants of that identification
   ride the refuted-as-worded repair rows, and the RIDER exists
   precisely so no consumer spends them.
-- The coset quantifier needs NO weakening: by the transport law the
+- The coset quantifier needs NO weakening: by the transport law
+  (recorded at the eight consecutive rung pairs only, finite data) the
   wall-relevant class per rung and sign is the single transported
   coset -- pooled-over-cosets forms are calibration instruments,
   never consumer feeds.

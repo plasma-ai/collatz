@@ -5,13 +5,13 @@ desc: |
   the C1 lemma to further cells -- translate cells, the
   doubled-corner descent sector, future slice boundaries. Each new
   cell costs one small-prime sweep plus three modular
-  exponentiations; a found prime closes that cell's strip and slice
-  endpoint margin-free.
+  exponentiations; a found prime whose candidate residues are
+  nonzero closes that cell's strip and slice endpoint margin-free.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T17:54:42Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:01:30Z
 ---
 
 # research/g0_cycles/t_equals_f_l371/doors/ledger_extension
@@ -24,11 +24,15 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g0_cycles/L371_t_equals_f/_index|L371's determinant-prime
 certificate lemma]] ([_proof.md](../../../../../theory/g0_cycles/L371_t_equals_f/_proof.md) section 7) makes
 strip and slice-endpoint kills portable: for any prime
-p | Delta at any cell, each candidate numerator dies by one modular
-exponentiation, and one prime certifies the cell's whole spine tower
-(p | Delta_j for every j). The claim instantiates this at the corner
-(17218217), its spine to j = 8, and the q45 cell (9343, found by an
-exhaustive sweep below 2 * 10^7 in under a minute of compute).
+p | Delta at any cell, each candidate numerator with nonzero residue
+mod p dies by one modular exponentiation (for the strip candidates
+the lemma's order form reads p | S iff ord_p(2) | A - K + g, so a
+prime can fail a candidate), and
+one prime serves the cell's whole spine tower (p | Delta_j for every
+j), each further j costing its own residue checks. The claim
+instantiates this at the corner (17218217), its spine to j = 8, and
+the q45 cell (9343, the only determinant prime below 2 * 10^7, found
+by an exhaustive sweep).
 
 **What is open.** The same one-sweep-per-cell move applies to every other
 cell of interest: translate cells adjacent to the corner,

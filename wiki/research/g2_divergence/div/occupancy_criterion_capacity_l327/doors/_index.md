@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:14:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/div/occupancy_criterion_capacity_l327/doors
@@ -25,8 +25,8 @@ coupling -- caps that decay in j.
 [[research/g2_divergence/div/occupancy_criterion_capacity_l327/doors/return_word_counting/_index|return_word_counting/]]: Walled door: cap block occupancy by counting same-block returns
 per gap-g word class and summing over g. Per-gap residue pins
 give 2^{j-cg} classes, but the g-sum returns O(2^j) -- capacity
-order with a worse constant; short gaps dominate. And it is a
-counting argument, so L327(c)'s ceiling applies independently.
+order with a worse constant; short gaps dominate. A count of
+constant density hits L327(c)'s ceiling: it never sums.
 Retriable outside: non-counting consumption of the same pins
 (contraction across chained returns).
 

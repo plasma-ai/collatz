@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:29:10Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/b1/kl_ladder_rung4_l149/doors
@@ -22,7 +22,7 @@ updated: 2026-09-07T06:00:46Z
 [[research/g2_divergence/b1/kl_ladder_rung4_l149/doors/deep_shift_control/_index|deep_shift_control/]]: Open door: design an empirical control of Lemma F's recursion
 that exercises deep-shift activations (s > 21 of smax = 54). The
 direct route -- exact box-closure counts at heights y > 54 --
-is infeasible (counts grow like box^theta ~ 2^{0.64 * 54}). The
+is infeasible (counts grow at least like box^theta ~ 2^{0.64 * 54}). The
 proof does not need it (Lemma F is shift-uniform and fully
 proved); the control's coverage asymmetry is the k = 4 rung's one
 stated verification limitation, and closing it cheaply is a real,

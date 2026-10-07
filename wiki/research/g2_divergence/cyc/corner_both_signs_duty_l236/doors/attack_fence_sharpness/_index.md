@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T22:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:06:25Z
 ---
 
 # research/g2_divergence/cyc/corner_both_signs_duty_l236/doors/attack_fence_sharpness
@@ -31,8 +31,9 @@ only strengthens the claim over cycle words -- every cycle-word
 decomposition (l_b >= 1) is in particular an l_b >= 0 composition, so
 the duty transfers a fortiori.
 
-**Status: dormant.** Both prongs are closed in _proof.md sec 4 and
-exercised by `evidence/main.py` (the m = 1 exhibit, the twin walk at
-the mirror cells, and the exhaustive toy-cell battery whose
-enumeration uses exactly the l_b >= 0 domain). The angle is recorded
+**Status: dormant.** Prong (i) is closed in _proof.md sec 4 and prong
+(ii) by the a-fortiori argument above (the statement is posed on the
+l_b >= 0 domain); both are exercised by `evidence/main.py` (the m = 1
+exhibit, the twin walk at the mirror cells, and the exhaustive
+toy-cell battery whose enumeration uses exactly the l_b >= 0 domain). The angle is recorded
 because fence placement is where a hostile read of L236 should push.

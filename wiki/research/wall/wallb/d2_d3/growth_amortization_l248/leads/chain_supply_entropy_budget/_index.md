@@ -8,14 +8,14 @@ desc: |
   both-ends-shallow chains at every shrink schedule — corrections
   in the corridor grow faster.
   Heuristic barrier, NOT a kill: the independence assumption is
-  unproved. Also exposes ~11x constructor headroom that does not
+  unproved. Also exposes ~10x constructor headroom that does not
   close the corridor.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T16:35:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:03Z
 ---
 
 # research/wall/wallb/d2_d3/growth_amortization_l248/leads/chain_supply_entropy_budget
@@ -37,8 +37,9 @@ length to dominate the target correction on the chain's actual start size.
 Since every correction in its named band is `omega(log bitlen(x_1))`, even
 closing one such target needs both-ends-shallow chains longer than that scale;
 closing the whole band requires correspondingly stronger, target-uniform
-control. L247's `margin_events` door records that nothing of this kind is
-committed. This lead commits something: a
+control. L248's A'' fence records that nothing of this kind is committed:
+the c = 1 inventory is finite (r <= 16), and H_Fa gives no proved relation
+between r and the required start size. This lead commits something: a
 supply budget that says such chains should **not** exist, at any shrink
 schedule. It is a heuristic barrier, not a kill — but it is a quantified one, and it
 redirects the door toward the atom half.
@@ -99,17 +100,19 @@ backward exhibits have start bitlens `85, 131, 199, 445, 1372, 6193, 28836` at
 every displayed interval lies in `(7/5, 8/5)`, as L248's E6 check asserts).
 These seven points establish no constructor asymptotic. In the heuristic model
 they correspond to `lambda = 0.649..0.687`, far inside `lambda* = 0.9654`, and
-the predicted ceiling permits about **`r = 166`** at bitlen 28836 where the
-fixture delivers 16 — roughly an **11x model headroom**.
+the predicted ceiling permits about **`r = 166`** at bitlen 28836, chaining
+down to the r = 1 exhibit's 85 bits (`log(28836/85) / log(1/lambda*) = 165.4`
+hops), where the fixture delivers 16 — roughly a **10x model headroom**.
 
-**Why the 11x does not close the corridor, and why that is the point.** The
+**Why the 10x does not close the corridor, and why that is the point.** The
 corridor band is `C(x) = omega(log log x) AND o(log x)`, and
-the model predicts `r = Theta(log bitlen x) = Theta(log log x)`. An 11x better constant multiplies
-`r` by 11 and leaves it `Theta(log log x)`, which still loses to any
+the model predicts `r = Theta(log bitlen x) = Theta(log log x)`. A 10x better constant multiplies
+`r` by 10 and leaves it `Theta(log log x)`, which still loses to any
 `C(x) = omega(log log x)`. So the honest reading is:
 
 - **the chain half is not merely unachieved, the count runs against it** — the
-  supply budget forbids the growth rate the corridor needs, at every schedule;
+  heuristic supply budget forbids the growth rate the corridor needs, at every
+  schedule;
 - **the constant is nonetheless badly suboptimal**, which is a separate, cheaper
   win if anyone wants stronger finite exhibits (longer `r` at the same bitlen
   strengthens every quantitative `delta <= osc(gamma)/r` ceiling on L247/L248
@@ -126,6 +129,7 @@ count does not see. **Nothing in this lead is a proof, and it must not be cited
 as one; it is a quantified obstruction that tells the door where not to direct
 effort.**
 Turning it into a theorem would need a genuine large-deviation statement for
-hop-word densities along horizon orbits, which is at least as hard as the
-equidistribution statement L247's `margin_events` door already asks for — worth
-recording as the same obstruction wearing a second face.
+hop-word densities along horizon orbits; no such statement is filed. L247's
+`margin_events` door meets a related limit on its own brick: there, word-density
+counts alone cannot exclude the open margin classes, and the needed input is
+value-side.

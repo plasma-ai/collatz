@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g0_cycles/w92_window_l229/leads
@@ -47,13 +47,14 @@ enumeration; link 5 (the Belaga-Mignotte 3x+d gate) falsifies
 candidates blind to d = 1 integrality. Tier-0 lead.
 
 [[research/g0_cycles/w92_window_l229/leads/m92_windowed_event/_index|m92_windowed_event/]]: Open lead: G0's (M92)/(M92+) residue target and G2''s windowed
-coset-minimum center gate are instances of ONE object class --
+coset-minimum center gate are instances of ONE statement shape --
 L239's form (d) makes the corner a pure windowed
-small-representative test on the word family V_92, L568 pins the
-same offset-windowed event class at S-unit conductors, the corner
-Delta = 2^{p'} - 3^{q'} is the level-43 convergent conductor, and
-the twin duty is the BOTH SIGNS split. One repulsion mechanism
-advances both. Tier-0 lead material.
+small-representative test on the word family V_92, L568's
+re-scoped coset dictionary reads the same zero-run geometry at
+S-unit conductors (its windowed reduction now conditional), the
+corner Delta = 2^{p'} - 3^{q'} is the level-43 convergent
+conductor, and the twin duty is L568's twin-dictionary sign split.
+One repulsion mechanism advances both. Tier-0 lead material.
 
 [[research/g0_cycles/w92_window_l229/leads/zero_bin_census_layers/_index|zero_bin_census_layers/]]: Open lead: the automaton and census layers the zero_bin_automaton
 door lacked now exist. L59's group-ring DP is the door's per-prime

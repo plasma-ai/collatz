@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T18:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:54:52Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/mersenne_shadow_d2
@@ -48,7 +48,7 @@ exactly: pure stretching is self-liquidating (an all-climbing orbit forces
 nonlocal archimedean input named as the recorded reopening condition on
 the saturation-defect ground. The shadow target −5 is L45(iv)'s witness
 and is an integer precisely because its cell denominator is the Catalan
-unit `2^3 − 3^2 = 1`; the structure degrades at depth 3 (denominator −11)
+unit `2^3 − 3^2 = −1`; the structure degrades at depth 3 (denominator −11)
 and beyond.
 
 **The open question (the bridge), with its enemy.** The recharge demand —
@@ -69,7 +69,7 @@ bounded depth shrinks the collar rather than entering it.
 **What the dictionary is for meanwhile.** It is the universal test bench
 for the bounded-depth cell at depth 2: any instrument claiming that cell
 must in particular decide this one rational shadow point, and the demand is
-quantitative (0.7095 vs 1/6, a factor 4.2 above natural at every scale —
+quantitative (0.7095 vs 1/6, a factor about 4.26 above natural at every scale —
 outside every almost-sure regime).
 
 **Sign-site.** R (0.17 bits/block growth) against Z_2 (3 bits/block shadow

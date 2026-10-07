@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T06:00:00Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-10-07T20:48:31Z
 ---
 
 # research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/w_tm_witness_kill
@@ -55,8 +55,9 @@ eventual period), and its 2-adic seed is, exactly,
 `F_TM(128/243)` transcendental in `Q_2`, hence `nu(W_TM)` irrational,
 hence of infinite binary support: no positive integer realizes `W_TM`,
 `n_min(m) -> infinity`, and with the plus-lane storage identity
-`Phi_m -> infinity`.  The recorded irrationality-exponent display is
-`2.3044...`.  This is the first aperiodic member of the immune family
+`Phi_m -> infinity`.  The Remark's irrationality-exponent upper bound
+at this instance (`rho = 1`, `d = 2`) evaluates to `2.3044...`; no
+rate is claimed.  This is the first aperiodic member of the immune family
 of
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/_index|band_deficit_partition]]
 (tier 0, read live) on which the non-archimedean obligation is decided.

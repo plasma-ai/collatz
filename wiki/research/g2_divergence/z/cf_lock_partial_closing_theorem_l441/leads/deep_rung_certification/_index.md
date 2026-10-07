@@ -7,14 +7,14 @@ desc: |
   the exact certified 202-term CF ladder of log2 3 with its eta
   sign pattern, convergents to q ~ 1e95. The sufficient form is
   per-rung arithmetic on convergent quadruples, so re-running
-  Theorem L there extends the canonical kill far past b0 = 23683.
-  Tier-0 lead material, not probed.
+  Theorem L there would extend the canonical kill far past
+  b0 = 23683. Tier-0 lead material, not probed.
 tags: []
 sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:51:43Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/deep_rung_certification
@@ -67,11 +67,12 @@ companion -- the unconditional upper CF-growth bound q_{k+1} <
 360 q_k^{133/10}, chained through
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|the effective
 irrationality measure EIM(14.3, 360, 1)]] -- keeps the log2(3q)
-correction in the availability arithmetic additively small, so the
-certified-rung search is computably bounded at every scale. Riders
-travel: the growth bound is an unminted waypoint folded on L363 (a
-load-bearing citation mints it a row first), and L328's provenance
-caveat travels with any consumption.
+correction in the availability arithmetic additively small at every
+sufficiently large rung, so the certified-rung search is computably
+bounded. Riders travel: the denominator bound is L328's own
+CF-denominator control form, stated in its statement (L363 records only
+its partial-quotient corollary, as the budget's effectivity companion),
+and L328's provenance caveat travels with any consumption.
 
 **What this does not assert.** Navigation and possibility only.
 Committed outputs carry zero evidentiary weight: L188's 202-term ladder

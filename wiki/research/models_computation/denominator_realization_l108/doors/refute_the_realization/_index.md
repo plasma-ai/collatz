@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:40:00Z
-updated: 2026-10-07T20:06:35Z
+updated: 2026-10-07T21:09:24Z
 ---
 
 # research/models_computation/denominator_realization_l108/doors/refute_the_realization
@@ -55,7 +55,7 @@ counterexamples on each surface:
   (a, j) = (0, 2), period (1, 2), M = 3: class 0 is met exactly
   once, at the single below-floor point — refuting an unrestricted
   "every class the family meets" reading and forcing the past-floor
-  restriction the statement now carries. Against the restricted
+  restriction the statement carries. Against the restricted
   statement the probe has no target: every past-floor hit pumps.
 
 **The wall.** Every surface of the claim is a finite exact
@@ -65,11 +65,14 @@ rigidity is CRT plus the definition of order, the lattice legs are
 exact rational power comparisons, and the coverage law is an
 induction any implementation reproduces. Every claim-scoped check
 of the program passed; its one mathematical finding was the (iii-c)
-scope repair now absorbed into the statement. The claim's own
-evidence keeps the strip and scope witnesses live (legs 4a/4b),
-with the admissible-set check on every M <= 48, so the wall is
-re-checked on every run. Reopening this door means
-finding a NEW surface — a modulus family where the formula set and
-the enumeration diverge past every tested window, or a lattice
-whose past-floor hits fail to pump — and each such surface is a
-finite computation away from adjudication.
+scope repair absorbed into the statement. The program's own code
+and outputs are not retained, so this page is not a verification
+record and warrants no tier; the claim's own evidence keeps the
+strip and scope witnesses live (legs 4a/4b), with the
+admissible-set check on every M <= 48 (not the program's M <= 64
+and spot moduli to 256), so those legs are re-checked on every
+evidence run. Reopening this door means finding a NEW surface — a
+modulus family where the formula set and the enumeration diverge
+past every tested window, or a lattice whose past-floor hits fail
+to pump — and each such surface is a finite computation away from
+adjudication.

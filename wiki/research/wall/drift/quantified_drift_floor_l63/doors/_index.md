@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:15:02Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/wall/drift/quantified_drift_floor_l63/doors
@@ -23,7 +23,8 @@ super-logarithmic prefix-discrepancy decay profiles, not only
 the linear ones the statement names; that strengthening
 graduated to its own claim, L111, with the exact liminf
 threshold -1/(6 log 6). What remains behind the door is the
-threshold itself: words at or above it are untouched by this
+threshold itself: words within a bounded offset of the
+threshold line, and words above it, are untouched by this
 mechanism.
 
 [[research/wall/drift/quantified_drift_floor_l63/doors/value_floor_cap/_index|value_floor_cap/]]: Dormant door: sharpen the packing cap (ii) by feeding it a value

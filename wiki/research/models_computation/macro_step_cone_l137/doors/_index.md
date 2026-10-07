@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:01:26Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/models_computation/macro_step_cone_l137/doors
@@ -37,12 +37,14 @@ fresh verdict.
 
 [[research/models_computation/macro_step_cone_l137/doors/refute_the_cone/_index|refute_the_cone/]]: Walled attack brief against L137: table re-derivation, sub-cone
 split probe, independent dual verification, independent
-re-decision, and normalization presses. The program was run by an
-independent fresh-context verifier with zero breaches; its
-encoder/simplex and j%16 duals are preserved verbatim under
-evidence/verify/ as the frozen verify leg, re-run whenever this
-claim's verification is reassessed. The wall reopens on a failing
-dual, a SAT cell, or a demonstrated missing D-side table row.
+re-decision, and normalization presses. The fresh-context review
+described on the claim card ran the program with zero breaches;
+no record of it is retained, so the claim stays author-recorded
+(tier 0). Its encoder/simplex and j%16 duals are preserved
+verbatim under evidence/verify/ as the frozen verify leg, re-run
+whenever this claim's verification is reassessed. The wall
+reopens on a failing dual, a SAT cell, or a demonstrated missing
+D-side table row.
 
 ***
 

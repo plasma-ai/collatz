@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:56:42Z
 ---
 
 # research/wall/sign_datum/additive_sign_datum_l146/doors/port_depth_separation
@@ -64,8 +64,9 @@ generates its own port) is open per family; a positive answer
 collapses the (A_F, d*) pair further and moves the wall content
 entirely into the fragment column. The per-family fragment
 inventory -- which base arithmetic each committed grammar's language
-actually carries -- is the successor program's terrain (the
-machine-run consumption battery, L333).
+actually carries -- is not settled by the machine-run consumption
+battery L333, which tests whether committed instances' conclusions
+flip under the c-swap and assigns no fragment or port-depth grade.
 
 **What closing it takes.** Either a countermodel for placement 1
 (opens the door into a theorem and hardens the grade language), or

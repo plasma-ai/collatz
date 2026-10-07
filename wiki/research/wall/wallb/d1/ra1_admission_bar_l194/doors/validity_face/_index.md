@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T01:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:56:36Z
 ---
 
 # research/wall/wallb/d1/ra1_admission_bar_l194/doors/validity_face
@@ -38,4 +38,4 @@ dichotomy of
 [[theory/wall/wallb/d1/L242_cascade_or_descend/_index|L242]]; the recession
 theorem on this row is the door's boundary fact — every fixed w is
 eventually tail-quiet, so tail-loud approach is a transient the ledger
-can price, never a stable regime of the anchor family.
+must price, never a stable regime of the anchor family.

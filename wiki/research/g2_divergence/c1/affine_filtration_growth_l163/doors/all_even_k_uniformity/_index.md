@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T20:04:01Z
+updated: 2026-10-07T20:47:55Z
 ---
 
 # research/g2_divergence/c1/affine_filtration_growth_l163/doors/all_even_k_uniformity
@@ -41,10 +41,12 @@ edges, and the margin of the pair's phase point
 band-accumulation machinery of
 [[theory/g2_divergence/c1/L152_straggler_nonemptiness/_index|L152]]'s
 separation section (explicit finite list plus tail bands around the
-band limits). Note 17/10 is off-lattice and off every u = 5
-threshold by L152's off-lattice lemma applied at the pivot family --
-the open work is quantitative (margin >= 27 at every tail branch),
-not qualitative.
+band limits). Note 17/10 is off-lattice (its reduced form carries
+the primes 5 and 17) and equals none of the u = 5 sigma_1 thresholds;
+L152's off-lattice lemma (Lemma A) says only that those thresholds
+are not lattice points, not how far they sit from 17/10 -- the open
+work is quantitative (margin >= 27 at every tail branch), not
+qualitative.
 
 **Attack angle (unexecuted).**
 Test the family against the steering-rigidity frame of the c2

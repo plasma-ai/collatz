@@ -4,13 +4,14 @@ desc: |
   Door: is the printed Theorem 21 STATEMENT true, its broken proof
   notwithstanding? Theorem 21' proves an incomparable width (tighter
   at large m2, looser at m2 = 2), so the repair neither proves nor
-  refutes the printed formula. Dormant: no consumer needs it -- every
-  published consumer is covered by Theorem 21' at its own parameters.
+  refutes the printed formula. Dormant: every consumer in Hercher's
+  paper is covered by Theorem 21' at its own parameters; L119's
+  by-product rows still rest on the printed statement.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T17:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:59:13Z
 ---
 
 # research/g0_cycles/hercher_thm21_repair_l183/doors/printed_statement_truth
@@ -37,8 +38,14 @@ counter-configuration shows the deduction fails from {Lemma 8,
 Lemma 20, floor, max-sum window} alone; any proof must use more of
 the cycle structure).
 
-Dormant because nothing consumes the answer: every published
-Theorem-21 consumer is covered by Theorem 21' at its own parameters
-(the parent's consumer map), and the corpus quotes only the repaired
-width. The door would matter only to a consumer needing the printed
-formula at small m2 with tight margins, and none exists.
+Dormant because no consumer in Hercher's paper needs the answer:
+every Theorem-21 consumer there is covered by Theorem 21' at its own
+parameters (the parent's consumer map; Corollary 24 row 3 at its
+certified 4.6403e18, not the JIS print's 4.68e18). In the corpus, the
+by-product rows of
+[[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119, the Hercher
+ladder stall]] (m <= 100, 124, 186, 669) are not among the covered
+consumers and rest on the printed statement; a Theorem 21' re-run of
+those rows would retire that dependence without deciding this door.
+The door would matter on its own only to a consumer needing the
+printed formula at small m2 with tight margins.

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:54:23Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/c2/missing_ingredient_characterization_l151/doors
@@ -30,10 +30,10 @@ half of the conjecture; the leg is not closable below resolution
 grade. The in-box census + equivalence is the terminal standing.
 
 [[research/g2_divergence/c2/missing_ingredient_characterization_l151/doors/decide_the_affine_refinement_case/_index|decide_the_affine_refinement_case/]]: Door on L151: the affine-refinement case of MI-b's necessity --
-does adding finitely many affine cuts at a fixed depth still fail
-one-generation determination (as pure-lattice data provably does,
-L152), or can a finite affine refinement close it? Open both
-sides.
+does adding a node-independent finite family of affine cuts at a
+fixed depth still fail one-generation determination (as
+pure-lattice data provably does, L152), or can such a refinement
+close it? Open both sides.
 
 [[research/g2_divergence/c2/missing_ingredient_characterization_l151/doors/prove_mi1_in_the_pinned_grammar/_index|prove_mi1_in_the_pinned_grammar/]]: Door on L151: prove MI-1 -- for every k, sign, and enrichment X in
 the pinned grammar G_k, adding G3 pin atoms never destroys the

@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:06:02Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/number_wall_certificates
@@ -61,7 +61,14 @@ the bound at its rung outright). **Bridge obligation:** the
 substitution law itself -- if the mediant recursion induces no local
 rule on the determinant lattice, the lead dies; the model gap
 (characteristic p versus Z, carries versus no carries) is the honest
-main risk.
+main risk. The per-rung implication is itself owed: Hankel
+nonvanishing controls linear complexity and Pade approximation, not a
+small residue at a prescribed offset, and the local frame identities
+are field identities that a carry-sensitive ring must be shown to
+keep -- the
+[[research/g2_divergence/coset_minimum_reduction_l419/leads/number_wall_certificates/_index|L419
+copy of this lead names the three obligations NW-CARRY-FRAME,
+NW-RUNG-SUB and NW-TO-WCM]].
 
 **First test (cheap).** Compute the 2-adic number wall of -b/D at the
 first certified rungs and inspect for a rung-to-rung local rule.

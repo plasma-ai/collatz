@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T22:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:54Z
 ---
 
 # research/g2_divergence/c2/missing_ingredient_characterization_l151/doors/close_the_falsifier_outright
@@ -46,5 +46,5 @@ terminal form itself: the leg names exactly which resolution-grade
 input a completed MI theorem must consume.
 
 **Status.** Walled by the cycles-half equivalence; the box census
-(evidence, check C4) and the equivalence are the leg's permanent
+(evidence/main.py, check 4) and the equivalence are the leg's terminal
 standing.

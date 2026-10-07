@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T06:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:08:53Z
 ---
 
 # research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/lemma_ep_class_kill
@@ -54,8 +54,8 @@ with explicit profile constants: writing the tail seed
 `A_0 = a 2^{N_m} + d c_m` and `B_0 = d 3^{D_m}` (pre-period totals
 `(D_m, N_m, c_m)`), and `C_1 = 1/B_0`, `C_2 = A_0/B_0` — i.e.
 `n_min(j) >= (2^{N_j} - A_0)/B_0`, tight infinitely often (for
-`m = 0`: `n_min(j) >= (2^{N_j} - a)/d`, attained with equality on rung
-`(3,2)`).  The floor is three lines: the pre-period map sends the full
+`m = 0`: `n_min(j) >= (2^{N_j} - a)/d`, L260's T3 defect floor,
+attained with equality on rung `(3,2)`).  The floor is three lines: the pre-period map sends the full
 seed to the tail seed, `(3^{D_m} x + c_m)/2^{N_m} = -a/d`, so
 `x = -A_0/B_0`; then `n_min(j)` lies in the full seed's cylinder,
 `B_0 n_min(j) + A_0 ≡ 0 (mod 2^{N_j})` with `B_0 n_min(j) + A_0 > 0`,
@@ -64,7 +64,7 @@ part of the statement:** an eventually periodic block word is corner
 at some `V` IFF its tail period is supercritical
 (`3^{D_P} > 2^{N_P}`, an integer comparison; equality impossible); the
 minimal such `V` is the minimum over the period's junctions of
-`ceil((3d' - 2g)/5)` — H2_V cofinality reduces to ONE junction of the
+`ceil((3d' - 2g)/5)`, or `0` when that minimum is negative — H2_V cofinality reduces to ONE junction of the
 period, so one clearing junction suffices and the other junctions
 impose nothing.  **Non-emptiness at
 every `V`:** at `V = 1`, `(2,1)^inf` (ledger `(8/9)^j` exactly; seed
@@ -97,7 +97,10 @@ periodic-case proposition on
 band_deficit_partition, and the ruling parenthesis those pages carry.
 What no surface holds is the characterization (corner IFF supercritical
 tail) + every-V non-emptiness + the explicit `Theta(2^{N_j})` constants
-in one statement — that assembly is the mint this entry poses.
+in one statement — that assembly is the mint this entry poses.  L260
+itself states the qualitative kill (T2: no positive integer realizes a
+supercritical periodic schedule, "even eventually") and, as T3, the
+`m = 0` floor; the general-`m` constants are the new quantitative piece.
 
 **Evidence record.**  The 15-check exact battery runs from the
 evidence folder and exits 0: corner certificates, residue/A1/storage
@@ -157,8 +160,8 @@ author-side review, not an independent fresh-context verification).
    right-hand end.  The single error is a spurious `2^{N_m}` factor
    (pre-period length counted twice) plus dropped `d`-factors invisible
    at `d = 1`.  The corrected constants displayed above hold at every
-   cell and are attained infinitely often (`j = 2, 4, 6` on that
-   profile).  The filed battery stayed green because its two profiles
+   cell and are attained infinitely often (`j = 2, 4, 6` tail periods
+   on that profile, `N_j = 9, 15, 21`).  The filed battery stayed green because its two profiles
    sit exactly where the two forms coincide (`m = 0`, or `d = 1`).
 3. **Repaired at review — the junction formula.**  The originally
    filed "maximum over the period's junctions" contradicted the same

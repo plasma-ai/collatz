@@ -14,7 +14,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-08-05T20:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:15:28Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/cell_a_import_stones
@@ -49,11 +49,12 @@ statement below before it is pursued.
   [[research/spine_potential/no_divergent_orbit_l529/leads/mersenne_shadow_d2/_index|mersenne_shadow_d2]]),
   the `(110)`-ghost, and the `5x+1` creature each realize the read's
   hypotheses without its conclusion.
-- **Set-level Cobham import: dead at its recorded gravestone** — no
-  derived set is recognizable in either base, and the `−b/D` ledgers
-  are rational hence vacuous
-  (the dead-import record on
-  [[research/spine_potential/g1_tower_kill_l527/leads/reformulation_quarry_census/_index|reformulation_quarry_census]]).
+- **Set-level Cobham import: dead** — no derived set is recognizable
+  in either base, and the `−b/D` ledgers are rational hence vacuous
+  (this page's reading; the Cobham-family entry on
+  [[research/spine_potential/g1_tower_kill_l527/leads/reformulation_quarry_census/_index|reformulation_quarry_census]]
+  records the neighbouring tape-form absence on other grounds, a type
+  mismatch between a number's digit tape and a word class).
 - **The kill list with sites:** pressure/variational imports,
   wholesale renormalized imports, ×2×3 Furstenberg imports, and
   counting/tower-density imports each die at the sites the named

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T02:23:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/leads/periodic_gap_family_reach
@@ -126,7 +126,9 @@ Let `q = (2/3)^D` and let
 
 so that `−ν(W_{D,g}) − 1 = q^{−2} H_g(q)` by exact block telescoping of
 L601's seed (at constant gaps this reproduces L696's displayed
-`ν = −2^{−g} − (1−2^{−g}) H_g(q)/q²` exactly). Then:
+`ν = −2^{−g} − (1−2^{−g}) H_g(q)/q²` exactly, where L696's own series,
+written `H_g^{L696}`, is a different normalization:
+`H_g = (1 − 2^{−g})(H_g^{L696}(x) − x²)`). Then:
 
 1. `H_g` admits a finite integer Mahler grammar `H = P + c H(x^s)` of L699's
    stated form **iff** `g` is eventually periodic; at the quadratic base
@@ -154,9 +156,11 @@ with `p | 2t`; then `A_{i+2t}/A_i = 2^{Σ g}` is one fixed power of two, and
 
     P(x) = (2^a − 1) x³ + 2^a (2^b − 1) x⁴,   c = 2^{a+b},
 
-which at `a = b = g` reproduces L696's own equation. Nonrationality: the
-support leaves arbitrarily long zero blocks before later nonzero
-coefficients, which a fixed-order eventual recurrence cannot do without
+which at `a = b = g` is L696's own equation
+`H_g^{L696} = x² + 2^g x³ + 4^g H_g^{L696}(x²)` rewritten through the
+normalization above. Nonrationality: the support leaves arbitrarily long
+zero blocks before later nonzero coefficients, which a fixed-order
+eventual recurrence cannot do without
 killing the whole tail. `P(0) = 0` because the least exponent is `3`, and
 `P ≠ 0` because `c H(x^{2^t})` cannot supply the least nonzero exponent `3`
 of `H` (`3/2^t` is not an integer).

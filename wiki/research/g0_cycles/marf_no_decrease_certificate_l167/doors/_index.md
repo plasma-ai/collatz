@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g0_cycles/marf_no_decrease_certificate_l167/doors
@@ -28,10 +28,10 @@ schedule axis.
 [[research/g0_cycles/marf_no_decrease_certificate_l167/doors/richer_observables/_index|richer_observables/]]: Door (open): descent formats whose atoms read unboundedly many
 2-adic digits with cancellation -- signed digit functionals,
 scale-mixing potentials -- or non-linear-form observables with
-unbounded orbit nu2 but no entry jump. The climb-entry jump is
-finite in any FIXED linear form, so such atoms leave the killed
-class; the margin data fixes the entry requirement: a survivor must
-absorb a +K(L3-1) log-gain on all-ones windows.
+unbounded orbit nu2 but no entry jump. No fixed-linear-form atom
+can discount the climb-entry jump, so such atoms leave the killed
+class; the floating-point margin exploration prices the entry: a
+survivor must absorb a +K(L3-1) log-gain on all-ones windows.
 
 [[research/g0_cycles/marf_no_decrease_certificate_l167/doors/state_gated_jsr/_index|state_gated_jsr/]]: Door (walled): the state-gated JSR / adelic Barabanov program -- in
 the pole coordinate u = x + c/3 the Syracuse step is exactly linear,

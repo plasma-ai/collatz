@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T06:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:22Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/routes/diagonal_return_ceiling
@@ -48,7 +48,7 @@ integers `p`, all `q >= 1`, no exceptional `q`, applied at
   equivalently `D_0 > (x_min·ln2/(360·W))^{10/133}`: every exact
   mantissa return at altitude pays depth budget polynomial in altitude.
   The force region is REACHABLE — the ceiling bites once
-  `x_min > 360·W^{14.3}/ln2` (at `W = 1`: `x_min > 520`; `W = 2`:
+  `x_min > 360·W^{14.3}/ln2` (at `W = 1`: `x_min >= 520`; `W = 2`:
   `> 1.05·10^7`) — the fence-free effective cell of the standing
   matrix that L376 covers only below its fence and L580(b) only
   ineffectively: the m-cycle frontier crossed with L328 alone, no
@@ -69,8 +69,10 @@ The 10th-power certificate form consumes L328's statement exactly:
 the floor, and `(7·x_min)^{10} < (10·W·360)^{10}·D_0^{133}` (with
 `ln2 < 7/10`) the ceiling. Zero violations on 150 equal-face windows
 of a 2,844-window exact sweep (26,439 anchors, `W <= 62`); the
-equal-face `D_0` spectrum reached `{2, 3, 5, …, 162}`. The four
-mantissa-return witnesses of the cycle-side dagger record (test inputs
+equal-face `D_0` spectrum reached `{2, 3, 5, …, 162}`. The sweep's
+program and output are not retained in this tree, so these counts are
+author-recorded; the witness arithmetic below re-derives by hand. The
+four mantissa-return witnesses of the cycle-side dagger record (test inputs
 only; the daggers' fence stands): `x_0 = 3, 23, 39, 5631` — telescope,
 positivity, bracket, floor all exact; the pinned integers are
 `2, 2, 3, 17` respectively (e.g. `x_0 = 5631`: `W = 8`, `A_W = 46`,
@@ -81,7 +83,7 @@ the planted `3x+q` creature's periodic window (`q = 5077565`, word
 `(1023, 17, 10)`) is HELD by the carry-honest form, not excluded —
 the carry enters this instrument at exactly one site, the bracket
 numerator's magnitude, so the q-scaled bracket rides any mint.
-The reachable bite cells probed to date (`D_0 <= 2` at
+The reachable bite cells probed (`D_0 <= 2` at
 `x_min > 5.2·10^6`) are empty exactly as the algebra forces.
 
 ## Posed sub-problem
@@ -91,8 +93,8 @@ The reachable bite cells probed to date (`D_0 <= 2` at
    the certificate forms above as its evidence harness, with the
    window display's wording repairs carried (nonvanishing = carry
    NONvanishing with positivity picking the side; the force region
-   printed). No import gate — mintable before the L591 fidelity audit
-   lands.
+   printed). No import gate — mintable whatever L591's standing (tier
+   0; its described fidelity audit left no retained record).
 2. **The falsifier extension:** hunt an equal-face window at altitude
    `x_min > 10^6` with `D_0 <= 3` — the algebra says the reachable
    bite cells are empty; a single inhabitant breaks the route.

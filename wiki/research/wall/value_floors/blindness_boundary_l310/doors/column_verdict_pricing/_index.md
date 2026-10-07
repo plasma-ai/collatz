@@ -5,15 +5,15 @@ desc: |
   verdicts scoping L310's class-C kill: (1) coast rows are
   column-invisible in the committed table shape; (2) the
   committed small-r column covers exactly zero of the climb debt,
-  sign-blind. Both stated in full, mechanically corroborated,
-  never independently re-derived. Open -- the re-derivation has not
-  been attempted, not failed; discharge and refutation conditions
-  recorded.
+  sign-blind. Both stated in full; their reported mechanical
+  corroboration has no retained record; never independently
+  re-derived. Open -- the re-derivation has not been attempted, not
+  failed; discharge and refutation conditions recorded.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T23:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:56:42Z
 ---
 
 # research/wall/value_floors/blindness_boundary_l310/doors/column_verdict_pricing
@@ -40,14 +40,17 @@ column apparatus, cited and never re-derived here:
    covered fraction is 0, sign-blind, across the full committed
    cell inventory.
 
-Both verdicts are stated in full in their source records and are
-mechanically corroborated (the underlying exact ledger has been
-independently inspected, with the dual-table equalities and sign
-pairs clean), but neither was ever checked by a fresh, independent
-re-derivation: the verification that closed L310's original
-record excluded those surfaces by the shape of its manifest, not
-by mathematical failure. The independent re-derivation has therefore
-not been attempted; it has not failed.
+Both verdicts are stated in full above. Their source records and a
+reported mechanical corroboration (an independent inspection of the
+underlying exact ledger, with the dual-table equalities and sign
+pairs clean) are not retained in the corpus, and L310's evidence
+does not reproduce either verdict, so that corroboration is
+described, not checkable here. Neither verdict was ever checked by
+a fresh, independent re-derivation: a review described for L310's
+original record, of which no record is retained, excluded those
+surfaces by the shape of its manifest, not by mathematical failure.
+The independent re-derivation has therefore not been attempted; it
+has not failed.
 
 **What an independent re-derivation decides.** The decisive question is whether
 L310's class-C definition needs the SHAPE-GENERAL reading (per
@@ -61,9 +64,10 @@ even as value ledgers.
 **On discharge** (both verdicts re-derived green): the scope
 clause on L310's statement dissolves; nothing else changes.
 **On refutation** (either verdict fails): class C re-enters
-L310's hunt space, and the two downstream verdict rows
+L310's hunt space, and the three downstream verdict rows
 ([[theory/wall/value_floors/L311_cone_nesting_death/_index|L311]],
-[[theory/wall/value_floors/L312_mean_lag_floor/_index|L312]]) must be
-re-audited, since their gate classifications cite this boundary.
-The expected outcome is discharge -- every corroborating read of
-the underlying ledger has come back clean.
+[[theory/wall/value_floors/L312_mean_lag_floor/_index|L312]],
+[[theory/wall/value_floors/L471_segment_exchange_ledger_collapse/_index|L471]])
+must be re-audited, since their gate classifications cite this
+boundary. The expected outcome is discharge -- every reported
+corroborating read of the underlying ledger came back clean.

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/models_computation/survival_spectral_gap_l492/leads
@@ -19,13 +19,15 @@ updated: 2026-09-05T00:54:50Z
 [[research/models_computation/survival_spectral_gap_l492/_index|..]]
 
 [[research/models_computation/survival_spectral_gap_l492/leads/tao_diagonal_decay_shadow/_index|tao_diagonal_decay_shadow/]]: Open lead (literature): the reopened_spectral_program door's
-live-tree sub-Markov operator is exactly the recursion of Lemma
-1.12 of Tao (arXiv:1909.03562), and Proposition 1.17 proves
-superpolynomial characteristic-function decay for its n-step law
-in the diagonal regime conductor = steps -- a published partial
-shadow for the door's gap(j) kill test: a certified collapse
-localizes against the diagonal decay, a certified hold extends a
-published regime. Tier-0 context.
+live-tree sub-Markov operator iterates the move of the recursion
+in Lemma 1.12 of Tao (arXiv:1909.03562), restricted to the live
+tree, and Proposition 1.17 proves superpolynomial
+characteristic-function decay at frequencies prime to 3 for the
+n-step law in the diagonal regime conductor = steps -- a published
+partial shadow for the door's gap(j) kill test: a certified
+collapse localizes against the diagonal decay, a certified hold
+extends a published regime. Tier-0 context; the operator
+identification is an unfiled bridge note.
 
 ***
 

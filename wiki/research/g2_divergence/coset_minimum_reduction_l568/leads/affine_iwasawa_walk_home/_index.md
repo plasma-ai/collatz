@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T09:15:00Z
-updated: 2026-10-07T20:04:21Z
+updated: 2026-10-07T20:49:09Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/affine_iwasawa_walk_home
@@ -33,9 +33,10 @@ coordinates). Exactly: height log2 a_k = delta_k -- the strip coordinate
 of [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] is the walk's
 height; the horocycle coordinate b_k/a_k = s Lambda_k -- the lambda
 ledger IS the horocycle coordinate, with per-odd-step horocyclic kick
-s (1/3) 2^(-delta_j) (the lens's transfer identity carried natively);
-and the finite boundary fixed point b_k/(1 - a_k) = s c_k/(2^k - 3^(O_k))
-is the periodic-core realizer of the walls
+s (1/q) 2^(-delta_j) (the lens's transfer identity carried natively;
+delta taken with log2 q as on L321); and the finite boundary fixed point
+b_k/(1 - a_k) = s c_k/(2^k - q^(O_k)) is, at q = 3, the periodic-core
+realizer of the walls
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]/
 [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (L260 tier 0, L261 tier 0;
 cited) -- the

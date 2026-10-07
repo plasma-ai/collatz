@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T22:15:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:14:04Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/rozier_terracol_import
@@ -29,22 +29,28 @@ and the bracket-constant control (1/(3h) ↦ 1/(4h) fails on all 593).
 
 **Status: open.**
 
-**The import.** Rozier–Terracol (Discrete Mathematics 2026,
-arXiv:2502.00948) study windows of the shortcut orbit that exceed their
-start despite a subcritical odd-step proportion — "paradoxical" windows,
-exactly the carry-financed species: the excess is paid by the +1 carry
-term `E`, undefined on the ghost, reversed on the twin. At a hypothetical
-divergent tail minimum `n` with window data `(j, q)` (steps, odd steps),
-the exact bracket
+**The import.**
+[[../library/rozier_terracol_2026_paradoxical_behavior/_index|Rozier–Terracol]]
+(Discrete Mathematics 2026, arXiv:2502.00948v5) study windows of the
+shortcut orbit that end at or above their start despite a subcritical
+odd-step proportion — "paradoxical" windows (their Definition 1.1:
+`3^q/2^j < 1` and `T^j(n) ≥ n`), exactly the carry-financed species: the
+excess is paid by the +1 carry term `E`, undefined on the ghost, reversed
+on the twin. Their Theorem 4.2 brackets `E/n` between `1 − 3^q/2^j` and
+`((3 + 1/h)^q − 3^q)/2^j`, `h` the harmonic mean of the window's odd
+terms. At a hypothetical divergent tail minimum `n` with window data
+`(j, q)` (steps, odd steps), `h ≥ n`, and the bracket specializes to the
+exact bound
 
 ```
 max(0, j·log 2 − q·log 3)  ≤  q·log(1 + 1/(3n))  ≤  q/(3n)
 ```
 
-holds with no asymptotic input. The definition-level enumeration from the
+which holds with no asymptotic input. The definition-level enumeration from the
 paper's own window notion reproduces exactly 593 window pairs over starts
 `3 ≤ n ≤ 4614` (550 distinct starts) and the paper's seven `(j, q)`
-counts — the import is faithful, not paraphrase.
+counts (its Theorem 1.3 and Table 1) — the import is faithful, not
+paraphrase.
 
 **Endpoint depth structure (new data).** 559/593 window starts and
 559/593 window ends have `v2(x+1) ≤ 3`: the paradoxical species is

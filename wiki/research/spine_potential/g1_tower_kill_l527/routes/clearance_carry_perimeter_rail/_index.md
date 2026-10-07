@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T08:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:06Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/clearance_carry_perimeter_rail
@@ -27,8 +27,9 @@ trailing-ones/floor-height ratios on the L614 deep ray.
 
 ***
 
-**Naming.** Distinct from the same-named obstruction record,
-[[research/spine_potential/g1_tower_kill_l527/leads/clearance_carry_transport_obstruction/_index|leads/clearance_carry_transport_obstruction]]:
+**Naming.** Distinct from the obstruction record
+[[research/spine_potential/g1_tower_kill_l527/leads/clearance_carry_transport_obstruction/_index|leads/clearance_carry_transport_obstruction]],
+whose name this route was first filed under:
 that page is the settled record of the exact lift-aware transport —
 THEOREM U on the enemy class, no new exclusion — which this route
 consumes and must never re-derive; this page is the attack route on
@@ -67,9 +68,9 @@ re-substitutes into L577's recursion restates the target.
 ## The posed sub-problem (the route's rung)
 
 > **WBCZ on the g = 1 rail.** No positive integer sustains the
-> schedule `g_j = 1`, `d_{j+1} = ⌈3d_j/2⌉` (the canonical
-> [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]]
-> saturation ray) past its own bitlength: on integer seeds the
+> schedule `g_j = 1`, `d_{j+1} = ⌈3d_j/2⌉` (the deep-ray variant of
+> [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]]'s
+> saturation word, `d_0 ≥ 18`) past its own bitlength: on integer seeds the
 > pd-anchor depth `v_2(3^{d_j} m_j + 2^{g_j} − 1) − g_j` returns below
 > a fixed level infinitely often.
 
@@ -203,8 +204,8 @@ Consumption conditions, both binding: any exclusion this route
 proposes must exhibit an infinite free-zone window before it is
 assessed (the standing fence-shape law on
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]),
-and it must not re-derive the settled transport of the same-named
-obstruction record
+and it must not re-derive the settled transport of the obstruction
+record
 ([[research/spine_potential/g1_tower_kill_l527/leads/clearance_carry_transport_obstruction/_index|leads/clearance_carry_transport_obstruction]])
 — on the enemy class the anchor-to-anchor transport IS THEOREM U and
 carries no new exclusion.

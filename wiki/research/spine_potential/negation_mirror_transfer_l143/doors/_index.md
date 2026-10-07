@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T13:27:56Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/spine_potential/negation_mirror_transfer_l143/doors
@@ -36,7 +36,7 @@ three prose joints (generic assembly, validity-transfer
 semantics with the cross-sign determinism lemma, the Corollary-1
 permutation argument) and the six-leg independent re-computation
 of every machine fact. All attacks run to ground: the joints are
-now proved in full on the _proof.md page and every machine leg is
+proved in full on the _proof.md page and every machine leg is
 re-realized in the claim's evidence with mutation controls.
 
 ***

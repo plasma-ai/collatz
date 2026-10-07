@@ -3,17 +3,19 @@ name: research/models_computation/macro_step_cone_l137/doors/refute_the_cone
 desc: |
   Walled attack brief against L137: table re-derivation, sub-cone
   split probe, independent dual verification, independent
-  re-decision, and normalization presses. The program was run by an
-  independent fresh-context verifier with zero breaches; its
-  encoder/simplex and j%16 duals are preserved verbatim under
-  evidence/verify/ as the frozen verify leg, re-run whenever this
-  claim's verification is reassessed. The wall reopens on a failing
-  dual, a SAT cell, or a demonstrated missing D-side table row.
+  re-decision, and normalization presses. The fresh-context review
+  described on the claim card ran the program with zero breaches;
+  no record of it is retained, so the claim stays author-recorded
+  (tier 0). Its encoder/simplex and j%16 duals are preserved
+  verbatim under evidence/verify/ as the frozen verify leg, re-run
+  whenever this claim's verification is reassessed. The wall
+  reopens on a failing dual, a SAT cell, or a demonstrated missing
+  D-side table row.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:59:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:10:42Z
 ---
 
 # research/models_computation/macro_step_cone_l137/doors/refute_the_cone
@@ -25,8 +27,10 @@ updated: 2026-09-05T00:54:50Z
 **Walled record.** The five attack surfaces below, in decreasing
 order of leverage, stand as the door's reopening program — that
 program remains the door's value. Each surface carries what the
-independent fresh-context verifier did when it ran the program
-with zero breaches.
+fresh-context review described on the claim card did when it ran
+the program with zero breaches ("the verifier" below); no record
+of that review is retained, so it warrants no tier and the claim
+is author-recorded (tier 0).
 
 1. **The tables.** Everything rests on the row tables being exactly
    the step relation on the invariant language. Attack: re-derive
@@ -56,9 +60,11 @@ with zero breaches.
    confirmed all thirty on-disk duals under the independent checker.
 4. **The decision claim itself.** Re-run the LP per cell with an
    independent encoder and simplex; a SAT anywhere in the grid
-   refutes the claim outright (and on the D side would be
-   lemma-grade news — the falsifier gates in the original search
-   harness were built for exactly that event and never fired). The
+   refutes the claim outright (and on the D side would also
+   contradict L138's localization with L139 Corollary S, which
+   already empty every MS-Aff class — the falsifier gates in the
+   original search harness were built for exactly that event and
+   never fired). The
    verifier re-decided all 32 cells UNSAT with self-verified duals,
    including both j%16 systems, plus an 18-cell off-grid extension;
    the engine and its duals are frozen in-tree.

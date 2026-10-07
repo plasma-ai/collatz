@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:56:02Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/cyc/exact_firing_map_l237/doors
@@ -24,11 +24,11 @@ Dormant.
 
 [[research/g2_divergence/cyc/exact_firing_map_l237/doors/sharper_per_m_ceiling/_index|sharper_per_m_ceiling/]]: Re-price the firing map against a per-m band ceiling instead of
 the printed constant 1.4784 (its m = 91 band-edge value): the
-literature's per-m form decreases in m between champion
-denominators, so every X_fire(m) would drop (weakly), firing rows
-at lower floors. The current map is exact for the band form the
-corpus pins and conservative for the truth. Dormant -- a
-refinement, not a repair.
+literature's per-m form decreases in m except where it jumps at a
+new champion partial quotient, so every X_fire(m) would drop
+(weakly), firing rows at lower floors. The filed map is exact for
+the band form the corpus pins and conservative for the truth.
+Dormant -- a refinement, not a repair.
 
 ***
 

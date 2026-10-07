@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T16:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:46Z
 ---
 
 # research/g0_cycles/rotation_identity_catalog_l117/doors/norm_form_reading
@@ -21,8 +21,9 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: walled** (prose judgment -- the brick is structural, not a
-theorem of this corpus).
+**Status: walled** (prose judgment -- the brick is the structural
+remark closing L117's statement and proof, argued in prose, not a
+separate theorem of this corpus).
 
 **The approach.** Treat the K odd elements of a T-cycle as the
 conjugate roots of P(X) = prod_j (X - y_j) and read the cycle
@@ -35,9 +36,9 @@ of one another -- images under the circuit map y -> (3y + 1)/2^g --
 not conjugates under any field automorphism: there is no number
 field whose Galois action permutes them, because the circuit map is
 affine with word-dependent denominators, not a field embedding. P
-generically factors over Q according to nothing (its roots are
-rationals for word solutions: P splits completely), so P carries no
-norm-form structure at all, and any resultant formed over the orbit
+splits completely over Q (its roots are rationals for word
+solutions, integer cycles included), so P carries no norm-form
+structure at all, and any resultant formed over the orbit
 collapses, by the telescoping of the circuit map, to the product
 identity (R2)/(R3) -- content the catalog already holds. The
 adjacent S-unit recast dies independently: eliminating the unknown

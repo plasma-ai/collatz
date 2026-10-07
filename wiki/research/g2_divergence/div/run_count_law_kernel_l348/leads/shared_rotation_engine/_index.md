@@ -7,14 +7,14 @@ desc: |
   gap reading the +1 of 3x+1 -- and their open doors ask for the same
   extension under two names: cross_block_complexity here,
   multi_block_cycles there, with L329's multiblock_pinning a third
-  face. Outside the lead folders, neither cluster cites the other.
-  Tier-0 observation on corpus structure.
+  face. Outside the leads, neither cluster cites the other. An
+  observation on corpus structure; it asserts no tier.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:46:09Z
 ---
 
 # research/g2_divergence/div/run_count_law_kernel_l348/leads/shared_rotation_engine
@@ -43,10 +43,11 @@ mechanism, whose Christoffel-coded real form is L368(ii). One engine, two
 payoffs: Sturmian complexity of the forward in-window language, Christoffel
 rigidity of the in-window periodic sets.
 
-Neither claim's index, proof, or doors cites the other: outside these lead
-folders, no reference to L368 appears under this claim's directory, and none
-to L348, L335, or L329 under L368's -- a fact any reader can re-check from
-the two trees alone.
+Neither claim's index, proof, or doors cites the other: outside the leads and
+the research-collection indexes that summarize them, no reference to L368
+appears under this claim's card or research folders, and none to L348, L335,
+or L329 under L368's -- a fact any reader can re-check from the two trees
+alone.
 
 **Where it points.** The two cards' open doors ask for the same missing
 mathematics under two names. The
@@ -72,8 +73,8 @@ residual, the sole remaining residual of the DIV face under
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343, whose part (c)
 reduces the reciprocal-sum floor program to that one residual]], displayed in
 enemy form by
-[[theory/g2_divergence/div/L534_corset_pivot_enemy_form/_index|L534, the
-contrapositive of that single-residual reduction]].
+[[theory/g2_divergence/div/L534_corset_pivot_enemy_form/_index|L534, whose
+part (b) is the contrapositive of that single-residual reduction]].
 
 **What it rests on.** The displayed statements and proofs of the two cards
 alone. The load-bearing part of the observation is the identification of the

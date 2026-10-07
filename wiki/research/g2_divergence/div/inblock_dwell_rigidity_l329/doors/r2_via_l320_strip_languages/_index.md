@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T23:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:46:09Z
 ---
 
 # research/g2_divergence/div/inblock_dwell_rigidity_l329/doors/r2_via_l320_strip_languages
@@ -24,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: walled.**
 
-**The approach.** The L320 lane (now filed thin at tier 0 as
+**The approach.** The L320 lane (filed at tier 0 as
 [[theory/wall/strips/L320_pinch_width_classification/_index|L320]])
 classifies log2-width-B strip languages of T-orbits and
 proves finiteness for sub-L3 widths. The hope: a dyadic block IS a

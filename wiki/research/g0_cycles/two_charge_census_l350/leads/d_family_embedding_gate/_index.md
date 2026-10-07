@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:13Z
 ---
 
 # research/g0_cycles/two_charge_census_l350/leads/d_family_embedding_gate
@@ -29,11 +29,13 @@ cited nowhere on the tree. In-tree:
 [[theory/g0_cycles/L6_cycle_algebra_package/_index|L6 supplies the
 rational side -- every parity vector is realized by a rational
 T_d-cycle at d = +-1, and that cycle is integral iff D | rho]],
-and this claim realizes corner-cell pair statistics as censuses
-of closed two-charge (3x+d)-type chains riding the divisors of
-q = 2^21 + 3^13, the cofactor of the doubled-cell determinant
-Delta2 = p q. Published (tier-0 context, cited as literature, not
-refiled; no shelf copy yet): E. G. Belaga and M. Mignotte,
+and this claim realizes pair statistics at its cell
+(K, A) = (13, 21) (L350's corner cell, a small cell, not the m = 92
+corner cell) as censuses of closed two-charge (3x+d)-type chains
+riding the divisors of q = 2^21 + 3^13, the cofactor of the
+doubled-cell determinant Delta2 = p q. Published (tier-0 context,
+cited as literature, not refiled; no shelf copy yet): E. G. Belaga
+and M. Mignotte,
 "Embedding the 3x+1 Conjecture in a 3x+d Context", Experimental
 Mathematics 7:2 (1998), 145-151, prove -- Prop. 3.11 with Remark
 3.13, via the Prop. 3.6 integrality criterion -- that every
@@ -68,7 +70,9 @@ nothing that exists excluded)]]. The twin gate tests one member,
 d = -1; the embedding gate tests a member per admissible word
 class, and this claim's per-d' censuses at the divisors of q --
 the honest 3x+149 cycle among them -- are already-enumerated
-witnesses at the doubled corner cell.
+witnesses at its doubled cell (26, 42), a worked example of the
+gate rather than witness data at the m = 92 corner cell where
+(M92)/(M92+) live.
 
 **Where it chains.** [[theory/g0_cycles/_index|The chapter's ranked
 residue M92+ -- the one-bit-slack integrality statement at the
@@ -81,8 +85,9 @@ before any candidate is spent on the one cell that matters.
 printed paper -- a library shelf acquisition; the citation above
 is carried in prose only until the PDF sits under the shelf --
 then wire a d-family control leg into every M92+ residue
-candidate before it is spent: this claim's corner censuses supply
-the witness data, and a candidate that empties a nonempty
+candidate before it is spent: this claim's censuses at (13, 21)
+show the witness shape, the m = 92 corner cell needs its own
+realizing members, and a candidate that empties a nonempty
 d-family member is refuted by witness before it says anything
 about d = 1. **Kill:** if the printed criterion does not deliver
 the realization at the corner word class as stated -- e.g. the

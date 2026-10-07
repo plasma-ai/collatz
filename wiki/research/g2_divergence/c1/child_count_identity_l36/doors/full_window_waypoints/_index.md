@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:06Z
 ---
 
 # research/g2_divergence/c1/child_count_identity_l36/doors/full_window_waypoints
@@ -31,12 +31,14 @@ than replacing B by 0 or 1 the way difference-inequality systems must.
 developed downstream of this identity (L87 in the ledger): it is an exact
 stationary subsystem -- full window at every node, exact type counts,
 strict expansion, an exact counting recursion -- but with a certified
-exponent bracket placing fixed-window exactness strictly below density,
-and with the pairing obstruction intact: level-j window maps still need
-u mod 3^{j+1}, so full windows kill the boundary indicator B but not the
-tower. The door therefore does not close with a fixed window size; the
-live question is whether a growing-window or mixed schedule can keep
-equality grade while escaping the sub-density cap.
+exponent bracket theta(W_1) in [3/20, 2/5] placing fixed-window
+exactness strictly below density at h = 1 (no bracket is certified for
+h >= 2), and with the pairing obstruction intact: level-j window maps
+still need u mod 3^{j+1}, so full windows kill the boundary indicator B
+but not the tower. The door therefore does not close with the h = 1
+fixed window; the live question is whether a deeper fixed window, a
+growing-window or a mixed schedule can keep equality grade while
+escaping the sub-density cap.
 
 **What would close it.** A full-window (or boundary-explicit) recursion
 of positive density (opens the exact-cover endgame), or a theorem that

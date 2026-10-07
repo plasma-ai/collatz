@@ -6,15 +6,16 @@ desc: |-
   identity_weld door's factor-4 window comparison, the index-3
   descent the sibling leads stage as a claim, and the door's
   divisibility transport -- compose into the first non-vacuous
-  windowed floor at actual members of L568's S-unit conductor
-  family: min rep_D(2^e) > (5e9+5)/(4*3^{2k_2+1}) at D = 2^A - 1
-  with 2*3^{2k_1-1} | A. Tier-0 lead material.
+  windowed floor at actual S-unit conductors in L568's sense:
+  min rep_D(2^e) > (5e9+5)/(4*3^{2k+1}), k the window's largest F1
+  offset, at D = 2^A - 1 with 2*3^{2k_1-1} | A; no such D is shown
+  to be a rung of L568's family. Tier-0 lead material.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:07:34Z
 ---
 
 # research/g2_divergence/deep_funnel_identification_l567/leads/composed_sunit_floor
@@ -26,14 +27,19 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.** Recorded by its author; tier 0. No single recorded
 candidate produces a floor at any S-unit conductor. Four links, each
 already in the record, compose into one: a windowed coset-minimum
-floor at actual members of
-[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568's S-unit
-conductor family D = |2^A - 3^K|, the family whose windowed minima
-are the reduction's single missing object]]. Everything here is
+floor at actual
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|S-unit
+conductors D = |2^A - 3^K| in L568's sense, the conductors at which
+L568's conditional reduction places the recursively specified family
+whose windowed minima are its missing object]]. Everything here is
 navigation and possibility: the chain reads proved rows at their own
 tier together with the identity_weld door's author-recorded
 elementary mechanisms, and the claim-of-record steps are named under
-Upgrade.
+Upgrade. On 2026-10-07 the floor's conductors were restated as S-unit
+conductors not shown to be rungs of L568's family, the bridge
+sentence under Where it points was qualified to L567's re-scoped
+transfer, and the Upgrade's exponent was restated as the window's
+largest offset.
 
 **Link 1 (census transfer).**
 [[theory/wall/wallk/L564_backward_walk_duality_certificates/_index|L564's
@@ -71,7 +77,7 @@ same conductor 3^{2k_1}. For every interior segment (offsets k_2 in
 point, at offset k_2 = c - 1, so Link 1 floors the whole padded set
 at the price of one index of slack: k_1 >= 28 - c.
 
-**Link 3 (index-3 descent, landed as its own claim).** The door
+**Link 3 (index-3 descent, to be landed as its own claim).** The door
 demands the descent from <8> to <2> land as a claim of record, and
 its proof legs are statement work, not new arithmetic:
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561's clause
@@ -98,7 +104,7 @@ window form.
 transport lemma -- for M | D the windowed minimum obeys min rep_D >=
 min(M, min rep_M), and its exact-reach arithmetic: the members of
 L568's family divisible by 3^{2k_1} are exactly the D = 2^A - 1 with
-2*3^{2k_1-1} | A]] lands the Link 2 floor on genuine family members.
+2*3^{2k_1-1} | A]] lands the Link 2 floor on genuine S-unit conductors.
 The floor sits far below the modulus (it is under 1.25*10^9, while
 3^{2k_1} >= 3^38 here), so the bound transfers verbatim. The door's
 own obligation clause prices exactly this composition: supply the
@@ -132,21 +138,29 @@ clause (c) fence: among the positive powers of 3 the only S-unit
 conductor is 3]] and the door's coprime-branch CRT argument. And the
 covered events are aligned principal-coset windows; nothing here
 asserts that the recursive family's own offset-windowed events are
-the floored ones. What the composition buys is proof of life:
+the floored ones, nor that any covered conductor D = 2^A - 1 is one
+of the rungs D_k of that family. What the composition buys is proof
+of life:
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|the
 windowed_minimum_bound door calls its terrain extreme-value ground
-with no precedent of a win]], and one certified non-vacuous instance
+with no precedent of a win]], and one recorded non-vacuous instance
 pins the statement design -- which quantifiers, what alignment,
 where the constants enter -- that any real repulsion mechanism must
 strengthen.
 
 **Where it points.** The G2' center gate:
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
-coset-minimum center gate, where one repulsion increment advances
-the deep horn, the kernel program, and the funnel at once]]. Landed
-as claims per the Upgrade, the chain converts the parent claim's
-weld from residual NAMING into a discharged bridge on the 2^A - 1
-branch, and gives the center gate's door a positive control.
+coset-minimum center gate, where a windowed coset-minimum bound
+transfers to the deep and kernel strata only under the unproved
+bidirectional inventory theorem of the re-scoped L567 and L568]].
+Landed as claims per the Upgrade, the chain would give a
+one-directional floor transfer to the 2^A - 1 conductors and a
+positive control for the center gate's door. It would not discharge
+the parent claim's weld:
+[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567's
+conditional transfer asks for an admissible L568 rung and anchored
+window and a bidirectional transport identifying the event's
+representative with that window]].
 
 **Upgrade.** In dependency order. (i) The census transfer consumes
 L564, so the composition lands only once L564's independent
@@ -159,9 +173,10 @@ floors with explicit quantifiers. (iv) Upgrade the door's factor-4
 and divisibility-transport paragraphs from author-recorded prose to
 a claim with evidence, then chain (i)-(iv) into one composed
 corollary of record: min over the aligned window of rep_D(2^e) >
-(5*10^9 + 5)/(4*3^{2k_2+1}) at D = 2^A - 1, 2*3^{2k_1-1} | A. Every
-raise of the census threshold (L564's first open roadmap item) lifts
-every floor.
+(5*10^9 + 5)/(4*3^{2(c+L-1)+1}) at D = 2^A - 1, 2*3^{2k_1-1} | A,
+under the composed floor's hypotheses. Every raise of the census
+threshold (the higher threshold L564's roadmap item on extending its
+odd-minima table past tau = 53 needs) lifts every floor.
 
 **Sign-site.** Every comparison and transport leg is sign-blind
 unit-group arithmetic. The +1 enters twice upstream: as L564's

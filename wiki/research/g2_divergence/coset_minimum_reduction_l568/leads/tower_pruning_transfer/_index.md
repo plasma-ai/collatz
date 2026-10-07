@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:51:23Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/tower_pruning_transfer
@@ -49,12 +49,13 @@ discards no class with representative at or below Y: the pruned
 enumeration is exhaustive"]] is what makes that claim's finite census
 a theorem rather than a sample (its clause (4): tau >= 55 forces
 minpos > 5*10^9 off the two stems, with 55 optimal). L568's own sieve
-theorem -- nontrivial coset minima have no divisor in <2>, so the
-family is attackable on least chain heads only -- is the same pruning
-philosophy at the S-unit end of the family; the tower end holds only
-the F1-restricted slice recorded on L564's f1 off-stem census-floor
-lead -- the family-wide census generator, every conductor level and
-every exponent position, has never been built.
+lemma -- a nonprincipal coset minimum has no nontrivial divisor lying
+in <2> -- is the same pruning philosophy at the S-unit end of the
+family, though L568's defect record finds that the lemma does not
+prove that a search may be restricted to least chain heads only; the
+tower end holds only the F1-restricted slice recorded on L564's f1
+off-stem census-floor lead -- the family-wide census generator, every
+conductor level and every exponent position, has never been built.
 
 **The transfer, stated.** The same monotonicity holds verbatim for
 L561's family: reduction modulo 3^n is a homomorphism on units, so
@@ -124,11 +125,14 @@ Collatz divergence.
 conductors is a first inhabitant of the windowed coset-minimum genre
 whose missing lower bound is
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
-coset-minimum center gate, where one repulsion increment pays three
-programs at once]], and the same increment is
+coset-minimum center gate, where one repulsion increment would advance
+three programs together only through an inventory theorem that is not
+proved]], and the same genre bears on
 [[research/g2_divergence/carry_four_gap_reduction_l566/doors/coset_coherence_inequality/_index|L566's
-coset-coherence gap on the CARRY carrier]] -- navigation only, with
-the S-unit transport gap fenced above.
+coset-coherence gap on the CARRY carrier, tied to the windowed bound
+only through L567's conditional transfer, not by a one-object
+identity]] -- navigation only, with the S-unit transport gap fenced
+above.
 
 **Sign-site.** Both endpoints are plus-map objects with the +1
 carried exactly: L564's gamma_w is the odd step's affine carry read

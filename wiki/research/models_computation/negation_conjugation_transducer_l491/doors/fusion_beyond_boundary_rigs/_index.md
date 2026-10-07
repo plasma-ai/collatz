@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T18:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:52:31Z
 ---
 
 # research/models_computation/negation_conjugation_transducer_l491/doors/fusion_beyond_boundary_rigs
@@ -39,10 +39,13 @@ gives a genuine one-sided count bound that no exact law matches;
 or prove that for every class-functional refinement of the
 extension states two-sided right-uniqueness is automatic (which
 would retire the principle honestly). The live two-sided instance
-(evidence check 5) and the deviation cells of L70 bracket the
+(check 5 of
+[[theory/models_computation/L491_negation_conjugation_transducer/evidence/_index|L491's
+evidence]], l <= 12) and the deviation cells of L70 bracket the
 question from both ends: at full precision fusion holds two-sided;
 at mod-2^j precision the nonzero cells are exactly where any
-projected pairing must fail one-sided.
+projected pairing must fail on at least one side (a two-sided
+pairing would force equal counts).
 
 **A published automatic-class boundary.** For the automatic-class
 candidate the exact boundary is already on the shelves:
@@ -52,8 +55,9 @@ Anashin's automata-finiteness criterion, characterizing when a
 purely by its van der Put coefficients]] -- a machine-independent
 state notion on precisely the LSB-first 1-Lipschitz transducer
 terrain this claim owns, for which no fixed-point boundary
-analysis like L70's exists. Tier-0 literature context: an
-instrument candidate for this program, consumed nowhere.
+analysis like L70's exists. Prospective literature context, which
+carries no tier: an instrument candidate for this program, consumed
+nowhere.
 
 **Dead end recorded.** Reading the deviation cells as distributed
 carry noise (one unfused pair per cell) -- the boundary law kills

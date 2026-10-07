@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:21Z
 ---
 
 # research/g1_tower/rhin87_effective_measure_l328/leads/holonomy_icm_installment
@@ -30,8 +30,8 @@ updated: 2026-09-05T00:54:50Z
 L328 source ledger's holonomy row]] excludes the
 Calegari-Dimitrov-Tang program with the exact reason "no named
 (mu, kappa, q0) for the (ln 2, ln 3) plane" and leaves its re-check
-open -- the standing charge "re-check when the full development
-lands" carried on the two Calegari-Dimitrov-Tang cards of
+open -- the re-check charge (reading the full development for a
+named measure) carried on the two Calegari-Dimitrov-Tang cards of
 the rational-approximation shelf, which holds both installments of the program: [[../library/calegari_dimitrov_tang_2024_holonomy_bounds/_index|the 2024 development]] and [[../library/calegari_dimitrov_tang_2025_holonomy_bounds/_index|the 2025 survey]]. That open re-check is a reading task against text
 already in hand: the held full development (arXiv:2408.15403),
 read for a named (mu, kappa, q0) in the (ln 2, ln 3) plane. The
@@ -52,11 +52,15 @@ ledger's re-check charge]], trailing
 [[../library/calegari_dimitrov_tang_2024_holonomy_bounds/calegari_dimitrov_tang_2024_holonomy_bounds.pdf|the
 held full development (arXiv:2408.15403), the other card under the
 same charge]]. Its announced effective measures -- tier-0 context,
-read from the published text, verified nowhere in this tree --
-are |L(2, chi_-3) - p/q| > q^(-24781) for every rational p/q
-outside a finite, effectively computable list (Theorem 5.1),
-effective irrationality measures for r-th roots of quality
-mu_eff << sqrt(r (log r)^3), and mu(pi) <= 15.086. These confirm
+read in the held survey text (arXiv:2510.04156v1, whose pages print
+the "Copyright (c) 2026 by SIAM" line; the proceedings volume itself
+is not held, so its volume and doi are unchecked here), verified
+nowhere in this tree -- are |L(2, chi_-3) - p/q| > q^(-24781) for
+every rational p/q except possibly a finite and computable list
+(Theorem 5.1, Section 5.1, PDF page 15), effective irrationality
+measures mu_eff(2^(1/r)) << sqrt(r (log r)^3), applying as well to
+any binomial root (a/b)^(1/r) (Section 3.2, PDF page 11), and the
+explicit mu(pi) <= 15.086 (Section 3.3, PDF page 13). These confirm
 that the holonomy machinery yields polynomial-shape effective
 measures with printed exponents -- exactly the 1/(kappa q^mu)
 shape the ledger's one published input must have -- but the
@@ -64,20 +68,25 @@ installment names no (mu, kappa, q0) for the (ln 2, ln 3) plane,
 so the ledger's exclusion stands at this installment: the program
 remains a sharpening source, not a source.
 
-**What it buys toward G1.** Any effective mu < 14.3 for
-L3 = log2(3) extracted from this program propagates through
+**What it buys toward G1.** An effective measure (mu, kappa, q0)
+for L3 = log2(3) extracted from this program would sharpen
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328, the anchored
 depth law whose named constants set the u = 1 kill threshold at
-X_f >= 2^295]] -- the ledger's sharpening bench prices the payoff
-exactly: at mu around 8.62 the u = 1 kill threshold drops from
-2^295 to roughly 2^173 -- and the lowered threshold feeds the
-residual collapse chain built on it:
+X_f >= 2^295]] only where it improves on (14.3, 360, 1) in L328's
+depth-reduction formula; mu < 14.3 alone does not decide this, since
+kappa and q0 enter the threshold too. The ledger's sharpening bench
+prices the payoff: at mu around 8.62 the u = 1 kill threshold drops
+from 2^295 to roughly 2^173. The lowered threshold would reach the
+claims that read the depth law beyond the fences:
 [[theory/g1_tower/L376_no_u1_return_pw/_index|L376's far clause, which
-consumes the depth law at (14.3, 360, 1)]],
-[[theory/g1_tower/L377_u1_residual_collapse/_index|L377's censuses, which
-carve the residual population the u = 1 kill leaves]], and
+consumes the depth law at (14.3, 360, 1) for every O, while its fenced
+clause kills at 2^47 below Q_57 with no transcendence input]], and
 [[theory/g1_tower/L381_u2_collar/_index|L381's collar, which extends the
-kill to u != 1 mantissa ratios]].
+kill to u != 1 mantissa ratios and cites L328 only for the unfenced
+comparison beyond q_217]].
+[[theory/g1_tower/L377_u1_residual_collapse/_index|L377's censuses]]
+are pure integer and rest on L376, not on the depth law's constants,
+so they do not move.
 
 **Release-manuscript note (2026-10-06).** An unrefereed OpenAI release
 preprint,

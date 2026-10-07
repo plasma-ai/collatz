@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T16:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:34Z
 ---
 
 # research/models_computation/transducer_dk_rederivation_l67/doors/refute_route_a
@@ -65,7 +65,13 @@ exactly four ways, and each names its attack:
 
 **Why walled and not open.** Every named attack has been run to
 completion at least once against the recorded artifacts and failed;
-the evidence re-runs the load-bearing ones (1)-(4) deterministically.
-No theorem excludes a future refutation -- the wall is the judgment
-that this attack surface is exhausted for the stated finite claim,
-whose whole content is machine-checkable on demand.
+no record of those runs is retained in this repository. The evidence
+re-runs deterministically the closure mutation and exhaustive oracle
+of (1), the independently built B_k of (2), the |R_j| table, growth
+ratios and (3,+1)/(3,-1) identity of (3), and the exhaustive oracle
+of (4); the separate second checker of (2), the wall locations of
+(3) (prose on the claim page) and the randomized large-integer
+oracle of (4) are not in the evidence. No theorem excludes a future
+refutation -- the wall is the judgment that this attack surface is
+exhausted for the stated finite claim, whose whole content is
+machine-checkable on demand.

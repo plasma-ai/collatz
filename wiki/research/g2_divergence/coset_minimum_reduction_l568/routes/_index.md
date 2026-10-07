@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes
@@ -27,10 +27,10 @@ its gaps owned.
 threshold (2^v at least the fiber length) has backward fiber at
 most one through the keyhole reading, so L568's inventory
 integer-lift clause is theorem-shaped on the deep stratum, while
-the shallow stratum is generically 7-ambiguous and forces the
-master-ladder reading.  Exhaustive finite probe record with exact
-sharpness controls; the general-rung statement is the posed
-sub-problem.  Lead language throughout.
+the shallow stratum is depth-2-ambiguous on every probed local
+fiber and forces the master-ladder reading.  Exhaustive finite
+probe record with exact sharpness controls; the general-rung
+statement is the posed sub-problem.  Lead language throughout.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/descend_to_base_sampling/_index|descend_to_base_sampling/]]: Open route on the missing windowed bound: the transport descent
 preserves normalized minima while translating window anchors by

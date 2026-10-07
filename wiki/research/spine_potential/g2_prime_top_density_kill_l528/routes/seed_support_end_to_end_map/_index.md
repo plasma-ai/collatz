@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T05:19:25Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:56:07Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/seed_support_end_to_end_map
@@ -258,9 +258,11 @@ no importable engine below the kill's strength).
    the named instance `T_{pf}(128/243) ∉ −(27/2)·(269/115 + Z_{≥0})` is
    CLOSED at the prior-art rung (the card's §7.3: the Bugeaud–Yao Remark
    read clause-by-clause, author-recorded, its transcendence clause read
-   against the held Wang–Xu [WX06] p. 464 Theorem and, independently, the
-   held Wang 2006 Theorem 1 at `n_0 = 1`), and the successor door does not
-   reopen.
+   against the held Wang–Xu [WX06] p. 464 Theorem, with the held Wang 2006
+   Theorem 1 at `n_0 = 1` proposed as a second cover; the card records a
+   scoped FAIL on each source's transcription and keeps both applications,
+   and the second cover's independence, as unverified author reasoning),
+   and the successor door does not reopen.
    Standing pre-filters, all
    binding: the principle must consume NT (digit geometry alone leaves a
    rich self-aligned class in Z_2); must couple unbounded rungs along ONE
@@ -461,7 +463,8 @@ reopening condition is the stated obstruction failing, never a re-walk.
   carries a conditional 2-adic irrationality measure
   `μ(T(128/243)) ≤ 14/(14 − log₂ 243) = 2.3044…` with per-member
   analogs, its transcendence clause read against the held Wang–Xu [WX06]
-  Theorem and the held Wang 2006 Theorem 1 — an effectivity upgrade beyond
+  Theorem and the held Wang 2006 Theorem 1 (both applications unverified
+  author reasoning, as link 7 records) — an effectivity upgrade beyond
   what the kill needs. The balanced-scale tower framing
   `z_{k,w} = 2^{3k+w}/3^{2k+w}` (macro-alphabet collapse at every scale
   pair) is subsumed by THEOREM U's letter-scaled diagonal on the filed

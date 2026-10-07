@@ -7,13 +7,13 @@ desc: |
   Ψ-shaped sufficient kill with an exact escape rate, machine-checked
   exactly. The openness is one tail condition — the dodge budget,
   restructured into defect-granularity/inflation laws (theta_0 =
-  4.0644 per defect, non-realized dodger class) with one decisive
+  4.0643 per defect, non-realized dodger class) with one decisive
   question: pd-time recurrence in [N, theta N] windows.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T16:05:00Z
-updated: 2026-09-18T11:45:00Z
+updated: 2026-10-07T21:15:11Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/psi_shift_escape_display
@@ -113,8 +113,8 @@ fractions all `1.000000000`); the three mutation teeth (drop the
 are rejected at every inhabited prefix (`psi2_probe.py`'s verdict, which
 `evidence/main.py` regenerates).
 (ii) *Adversarial search: a named finite enemy profile, correctly
-scoped.* A pre-registered beam adversary over a 30-block alphabet at
-`d ≤ 16` exhibits a finite exact witness with 27 H2 indices, ZERO
+scoped.* A pre-registered beam adversary over a 30-block horizon with letters
+`d ≤ 16`, `g ≤ 4` exhibits a finite exact witness with 27 H2 indices, ZERO
 nonzero shifts on H2 and three non-H2 nonzero shifts
 (`evidence/beam_verdict.json`, independently replayed) — so the 100%
 finite H2-intersection statistic is a bounded-alphabet artifact, and the
@@ -124,7 +124,7 @@ not a Ψ2 counterexample: `log2 Z` on its own H2 indices already runs
 the infinite ledger/dodge budget. (iii) The theorem target this route
 isolates for the L528 program — the unbounded-depth dodge-profile budget
 inequality (H2-indexed depth/gap growth against the ledger) — is stated
-and priced above, not claimed, and is now the WHOLE open leg. Its
+and priced above, not claimed, and is the WHOLE open leg. Its
 finite-witness calibration: at the beam witness's three non-H2 shift
 sites the inequality `g_j ≥ (3/2)·log2 Φ_j − C·V` needs least uniform
 integer constant `C = 92` at `V = 2`, certified by exact rational
@@ -159,7 +159,7 @@ hypothesis) bounds inter-site ρ-drops by a constant `C_V`, so each
 bill forces geometric clock inflation
 `ΔN ≥ θ_0·N_{i(j)} − O(1)`, with
 
-    θ_0 = 3·log2 3 / (2·(log2 3 − 1)) = 4.0644…
+    θ_0 = 3·log2 3 / (2·(log2 3 − 1)) = 4.0643…
 
 per defect: the dodger is an `O(log N)`-defect tower. The bill's
 repayment is thereby re-coordinatized as a self-containment law of

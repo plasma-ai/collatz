@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T04:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:06:06Z
 ---
 
 # research/g2_divergence/div/two_sided_cylinder_calculus_l338/doors/corridor_injectivity_plank
@@ -24,13 +24,15 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open** (twice independently vetted as sound in the
 earlier record's adversarial checking layer; never executed to a
-proof; no theorem record exists anywhere for it).
+proof; no theorem record exists in this repository for it).
 
 **The idea (Lemma U).** For odd points of B_j carrying the same
-internal word with letter sum E >= j, the residue pinning of this
-claim's calculus (the class mod 2^{E+1} of the in-run return-gap
-pin) meets the block width 2^j: one residue class of modulus
-above the block width contains at most one block point, so
+internal word with letter sum E >= j, the exact-word residue
+pinning of this claim's calculus (same-word odd points share one
+class mod 2^{E+1}, the class of L338's Lemma R; the Lemma T
+congruence of L329(c) gives mod 2^E) meets the block width 2^j:
+one residue class of modulus above the block width contains at
+most one block point, so
 same-word points COINCIDE. Consequence: the per-gap window count
 A_j(g) — same-block first-return windows of gap g — EQUALS the
 number of realized corridor words, converting corridor occupancy

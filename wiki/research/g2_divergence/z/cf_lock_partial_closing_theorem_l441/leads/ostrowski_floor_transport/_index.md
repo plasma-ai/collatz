@@ -3,7 +3,7 @@ name: research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/ostrow
 desc: |
   Open lead: the (R-b) absolute-F0 need is named twice in the z
   lane -- this claim's r_b door and the offset-supply half of
-  L363's m3_full_family M3-a branch, verbatim one clause -- and
+  L363's m3_full_family M3-a branch, the same clause -- and
   the machinery it asks for stands certified in g0/g1 on the same
   rotation: L187's exactly-additive margin telescope, L188's
   anchor/even-site floors with sharp bars on the 202-term ladder,
@@ -15,7 +15,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:51:43Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/ostrowski_floor_transport
@@ -41,8 +41,9 @@ against the engineered 12-cell intercept battery."
 [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m3_full_family/_index|L363's
 m3_full_family door prices the identical missing input from the
 composition side: the offset-supply half of its M3-a branch is
-verbatim the same absolute-F0 clause (its growth clause is the
-availability side, this claim's (R-a) ground), and its M3-b run form
+the same absolute-F0 clause, stated there for certified-type pairs
+(its growth clause is the availability side, this claim's (R-a)
+ground), and its M3-b run form
 carries a named, still-unrun longest-run probe whose success would
 make M3-b a live conjecture of the same three-distance genre as the
 budget's own Lemma B (the recorded battery is silent on M3-b)]]. The
@@ -65,8 +66,11 @@ certified 202-term CF ladder]]. And
 geography slice supplies the three-distance rotation geography with
 anchor shadowing: every first entrance into an offset's gap is a
 one-sided record q_k* + t* q_{k*+1}, forced by minimality]]. All
-three are theorems of the rotation by theta = log2 3, and the
-elementary mirror -- a convergent h/q of L3 is the convergent q/h of
+three read the rotation by theta = log2 3 (L187 and L188 as proved
+theorems, tier 0; L217's slice as evidence-checked geography outside
+its claim's statement, its headline fact forced by three-distance
+theory), and the elementary mirror -- a convergent h/q of L3 is the
+convergent q/h of
 beta = 1/L3, so the two slopes share one CF ladder with convergents
 reciprocated -- carries the floors to the beta-rotations W_gamma
 reads. In the transported coordinates, a defect of W_gamma against a
@@ -85,7 +89,8 @@ this lead names the exact-additivity floor arithmetic that would
 make the count's constant absolute.
 
 **What it chains toward.** The z-lane composed closure: with this
-claim's M1 lemma package in hand and the sibling budget
+claim's M1 lemma package in hand (proved at tier 0; the composed
+closure still owes it a graded verification) and the sibling budget
 [[theory/g2_divergence/z/L363_rotation_constant_budget/_index|L363, whose
 M2 rotation-constant budget is discharged at A = 3 strict]], an
 (R-b) at absolute F0 kills every intercept word W_gamma -- all

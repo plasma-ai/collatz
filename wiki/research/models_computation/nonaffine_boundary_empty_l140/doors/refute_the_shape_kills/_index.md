@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T18:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:10:46Z
 ---
 
 # research/models_computation/nonaffine_boundary_empty_l140/doors/refute_the_shape_kills
@@ -25,7 +25,10 @@ updated: 2026-09-05T00:54:50Z
 **Open.** This door records the standing refutation
 program against L140. No prior verification outcome warrants
 anything here; the door stays open until a fresh-context verifier
-runs the program against this tree's artifacts.
+runs the program against this tree's artifacts. L140's card
+describes an independent refutation review that pressed surfaces
+2-4 below and ran an adversarial (Q, K, M) sweep; no record of it
+is retained, so it warrants nothing here.
 
 **Attack surfaces, in order of leverage.**
 
@@ -67,7 +70,8 @@ runs the program against this tree's artifacts.
    forms that still consumes only v_2 data: e.g. f applied to
    v_2(n + c) for shifts c != 1, or keys on v_2 of affine images.
    Any survivor is not a refutation of L140 as stated but marks
-   the sharpness frontier — file it on the reopening door.
+   the sharpness frontier — file it on the reopening door,
+   [[research/models_computation/nonaffine_boundary_empty_l140/doors/beyond_the_seeded_shapes/_index|beyond_the_seeded_shapes]].
 
 **What would count.** A realized flat-tie instance failing its
 claimed 2-adic data, a key-table collision, or a break in the

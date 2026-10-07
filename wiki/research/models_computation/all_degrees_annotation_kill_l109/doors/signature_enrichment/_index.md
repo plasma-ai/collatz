@@ -5,14 +5,14 @@ desc: |
   reads s_p mod M, or whose forms read richer inputs (bit
   positions, q itself, 2-adic digit functionals, s_p as an input).
   The s_p-mod-M variant plausibly falls to the same grid (s mod M
-  is D-periodic along it, so a co-cell refinement should survive),
+  looks D-periodic along it, so a co-cell refinement should survive),
   but no proof is on record; richer inputs are genuinely outside
   the killed class — the identity (*) is itself such a form.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T17:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:08:28Z
 ---
 
 # research/models_computation/all_degrees_annotation_kill_l109/doors/signature_enrichment
@@ -27,10 +27,12 @@ they behave differently.
 **s_p mod M in the signature.** The statement's signatures read
 (j, a_p, val(p)) mod M only. Admitting s_p mod M as a fourth key
 coordinate is NOT claimed. Along the certificate grid s = 2^{q-1}
-U(g) is plausibly D-periodic mod M (the exponentials are, and U(g)
-depends on g mod ord-data dividing D), so the grid would refine to
-co-cells of the enriched signature and the argument should go
-through — but the constancy claim needs a proof, and none is
+U(g) is plausibly D-periodic mod M (by (*), m s is a fixed
+combination of 2^{j-1} and 2^{q-1} on the stratum, and those
+exponentials are periodic mod M along the grid; dividing by m is the
+step that needs care when m and M share a factor), so the grid would
+refine to co-cells of the enriched signature and the argument should
+go through — but the constancy claim needs a proof, and none is
 offered. Whoever opens this door proves the D-periodicity of
 s mod M along the grid and re-runs Steps 1-5 on the refined cell.
 

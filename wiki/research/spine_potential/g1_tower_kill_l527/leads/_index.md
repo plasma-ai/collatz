@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -24,7 +24,7 @@ alpha[3+k] = lam[5+k], certified for 100 terms. One
 Diophantine object serves three fronts: arm 1's alpha ladder, the
 cycles front's log2(3) continuant chapter with its covering fence
 (transported verbatim), and the keyhole's dormant (S) site;
-p* + alpha = 1 prices a fourth constant. No measure is asserted.
+p* + alpha = 1 prices a fourth constant. No new measure is asserted.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/anchor_chain_drop_forcing/_index|anchor_chain_drop_forcing/]]: The anchor-chain non-dropping run bound (candidate proof): DL-6's
 mechanism run on the Φ-anchor chain through the dictionary's empty
@@ -164,9 +164,9 @@ below the kappa complexity slope -- unbounded zero-gaps beside H1's
 unbounded one-runs force p_w(K) >= 2K exactly (two-sided boundary
 factors), so the would-be sub-kappa witness class of long-gap
 constructions is empty and the unbounded-gap face of the multi-zero floor
-question resolves at floor 2, above the 19/10 single-zero floor. Reopens
-only for bounded-gap multi-zero shapes, which are a different idea. Tier
-0.
+question has floor at least 2, above the 19/10 single-zero floor. Reopens
+only for shapes without two-sided long boundaries (bounded gaps, or long
+gaps beside only short runs), which are a different idea. Tier 0.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/growing_depth_offset_window/_index|growing_depth_offset_window/]]: The G2-prime steady-drift conserved-offset machinery (that lead's
 Lemmas S/T/T-prime, Theorem W) extends, as a proposed derivation, to

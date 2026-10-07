@@ -14,7 +14,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:06:02Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/antipode_dlog_forcing
@@ -45,9 +45,11 @@ N_0(2,E,m) = #{a in [1, E-1]: a == E(n+1)/2 (mod n)}, decided before
 any distributional input. The same claim carries the complete r = 2
 twist-prime XOR classification and, at r >= 3 where it proves
 pointwise forcing cannot extend, the J1/J/J2 subset-lattice
-Gauss-sum bound as the aggregate replacement -- the fence and its
+Gauss-sum bound (odd squarefree m coprime to 3, both hypotheses
+load-bearing) as the aggregate replacement -- the fence and its
 sanctioned substitute travel in one package. On the g2 end the
-consumers are this claim's ladder cosets +-3^b (D_{k-1})^{-1}<2> at
+consumers are the ladder cosets +-3^b (D_{k-1})^{-1}<2> of the
+recorded transport law (not part of this claim's re-scoped statement) at
 S-unit conductors D = |2^A - 3^K|, whose K = 2 rows share S2's
 conductor shape 2^E - 9, S2's load-bearing odd-E hypothesis biting
 row by row (since 2^A == 9 (mod D), the row D = |2^A - 9| meets it
@@ -85,4 +87,4 @@ mechanism -- order parity plus box arithmetic -- transports from the
 zero-fiber target -3 to offset-windowed targets. L349's own tier-1
 pass, already owed before
 [[theory/g0_cycles/L367_rc0_statement/_index|RC-0's (U5) and (U7) clauses
-lean on its J2 criterion]], is the entry fee.
+lean on its S2 law and J2 criterion respectively]], is the entry fee.

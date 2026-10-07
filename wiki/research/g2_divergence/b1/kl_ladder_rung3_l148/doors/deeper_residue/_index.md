@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:08Z
 ---
 
 # research/g2_divergence/b1/kl_ladder_rung3_l148/doors/deeper_residue
@@ -43,11 +43,14 @@ at k = 4, projecting ~0.021 at k = 5), the class count triples per level
 (54 -> 162 fertile classes at k = 5, with min-over-lifts tables at mod 729), and
 the certified constant collapses (~3.1e-5 at k = 3, ~1.1e-12 at k = 4). Summing
 the geometric tail caps the certified route near 0.67 -- short of the
-untruncated ceiling ~0.68 conjecturally reachable at k -> inf via the gamma_k
-ladder -- and the constant degradation makes a rung's net certified value
-plausibly negative around k = 6-7: past there a rung's floor is weaker in every
-finite range that matters than its predecessor's. Reopen only with a format that
-stops paying the truncation tax per level (see
+untruncated gamma_k ladder, whose printed entries in
+[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|Krasikov-Lagarias Table 2]]
+already reach 0.6891080 at k = 4 and rise to 0.8417560 at k = 11 (numerical
+entries, not certificates) -- and the constant degradation makes a rung's net
+certified value plausibly negative around k = 6-7: past there a rung's floor is
+weaker in every finite range that matters than its predecessor's. Reopen only
+with a format that stops paying the truncation tax per level (see
 [[research/g2_divergence/b1/kl_ladder_rung3_l148/doors/untruncated_advance/_index|untruncated_advance]]
--- the two doors compound: an untruncated format at fixed k beats several
-certified levels).
+-- the two doors compound: an untruncated format at k = 4, with float supremum
+~0.689109 (L149), would already clear the certified route's projected cap near
+0.67).

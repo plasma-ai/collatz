@@ -14,7 +14,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:24Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9/leads/choice_conservativity_grave
@@ -85,11 +85,12 @@ of choice, no forcing extension, and no diagonalization scheme can
 produce a divergent integer that ZF arithmetic does not already
 provide, and the mean-flavored variant produces only
 information-free corona states. No reopening condition exists for
-the literal form. What the grave still owes is citation grade: the
-absoluteness facts (Shoenfield; Godel-L conservativity; the
-0'-decidability of the threshold set via L9(d)/L29) stand at
-textbook-recall grade, and one confirming textbook pass is the
-entire remaining cost. The living transmutation of the
+the literal form. The absoluteness facts (Shoenfield; Godel-L
+conservativity; the 0'-decidability of the threshold set via
+L9(d)/L29) were first recorded at textbook-recall grade; the
+textbook confirmation below supplies their locators, from books the
+library does not hold, so the locators are unchecked against a held
+copy. The living transmutation of the
 diagonalization instinct is compactness, not choice: the sibling
 grave
 [[research/g2_divergence/b1/bad_set_structure_l9/leads/compact_never_dip_skeleton/_index|compact_never_dip_skeleton]]
@@ -121,6 +122,6 @@ not" is the compact form of this record.
    that decision procedure gives the least member when one exists.
    The resulting least-member procedure is 0'-computable and hence
    has a Delta^0_2, equivalently limit-computable, approximation.
-   Applied to S_V, the computable predicate is T^k(m) >= m for every
-   k, with L9(d) identifying that set and L29 supplying the per-point
-   divergence reading.
+   Applied to S_V, the computable matrix is T^k(m) >= m, quantified
+   over every k >= 1, with L9(d) identifying that set and L29
+   supplying the per-point divergence reading.

@@ -14,7 +14,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-31T05:20:35Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:14:59Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/no_conjugation_wall
@@ -35,8 +35,9 @@ weight bounds, field-descent tricks — each consumes conjugation at a
 load-bearing step: conjugating a relation, taking a norm down a
 tower, summing a character over a Galois orbit, or descending to a
 fixed field. Z/Delta at unknown factorization has no usable Galois
-action (its automorphisms permute unknown CRT factors), no norm form,
-and no conjugate of a residue: each transported argument loses
+action (the ring has no automorphism but the identity, and its unit
+group splits along unknown CRT factors), no norm form, and no
+conjugate of a residue: each transported argument loses
 exactly its engine. This wall is the recorded reason the pose hunts
 for what DOES transport rather than re-deriving what does not.
 

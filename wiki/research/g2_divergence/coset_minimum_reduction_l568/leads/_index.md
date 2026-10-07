@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads
@@ -114,8 +114,8 @@ carried at every endpoint, dlog-free.  Tier-0 author-recorded.
 fiber count |V_k(q)| equals the count of residues rho in (0,q)
 whose inverse-doubling parity itinerary vanishes at the k*L
 forced positions, and |V_2| = |W meet 2^S W| = |W meet 3^Delta W|
-on the M_pi-part.  Verified by four independent implementations;
-j = Delta is generic at the four small rows, so the reduced ask
+on the M_pi-part.  Verified three ways at four rows, a fourth at
+one; j = Delta is generic at the four small rows, so the reduced ask
 is a genericity statement under the folding fence.  Serves
 fiber_lattice_repulsion_svp's zero-anchor successor.
 
@@ -153,8 +153,9 @@ minimand, L379's break targets, and this claim's windowed minima
 with their 3^tau analog -- powers of 2 entering shallow 3-adic
 neighborhoods of small integers -- framed 3-adically like the
 coset families, where the Stewart entry is framed by digit sums.
-No shelf card, absent from the lead sheet; L9's Erdos-ternary
-lead records a different connection. Tier-0 lead material.
+No shelf card, cited by no other lead on the sheet; L9's
+Erdos-ternary lead records a different connection. Tier-0 lead
+material.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction/_index|mandatory_visit_supply_obstruction/]]: The finite-local mandatory-read supply lower bound is ZERO,
 exactly: in the exhaustive 2048-thread descending family, 100
@@ -271,14 +272,15 @@ circular, and the measured binding structure
 anchor-perfect pairs). Kills the cocycle-repulsion opener; the
 windowed-minimum door itself stays open. Tier-0 lead material.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/s_unit_visibility_split/_index|s_unit_visibility_split/]]: Open lead: the three-way split -- pure-plant / planted-family /
-DARK (2-3-free after both expansions, the m = 35 at D = 18659
-class) -- of the planted probe's 1126 retained coset minima at
-A,K <= 12. The dark fraction is by construction a permanent
-visibility ceiling for every term-count-bounded S-unit method at
-the gate. Named probe: run the classifier; a persistent or
-growing dark fraction proves term-count-bounded machinery partial
-at the gate.
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/s_unit_visibility_split/_index|s_unit_visibility_split/]]: Open lead: a three-way split -- pure-plant / planted-family /
+DARK (attained by neither expansion) -- of the planted probe's
+1126 retained coset minima at A,K <= 12. No dark minimum is
+exhibited: the first unplanted witness, m = 35 at D = 18659, is
+the signed two-term value 2^5 + 3. The dark fraction is a
+visibility ceiling for the two tested expansions. Named probe:
+run the classifier; a persistent or growing dark fraction is
+finite evidence that bounded-term machinery is partial at the
+gate.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/selection_independent_floors/_index|selection_independent_floors/]]: Two selection-independent floors beside the budget-reach lemma of
 anchor_transport_inventory: the per-slab supply cap (at most
@@ -294,9 +296,10 @@ windowed-minimum door's named terrain -- the transport-recursion
 opener (L337 N1/N5), per-rung twin-split verdicts (the four-name
 fence + Hasse, CRT at composite conductors), the d4_d5
 order/index ledger, a certified 3-power floor family
-(L564/L548/L561), and the weld's bounded descent half -- isolating
-the composition's residual to one seam: conductor transport
-across L557(c)'s fence. Tier-0 lead material.
+(L564/L548/L561), and the weld's bounded descent half -- and
+proposes one seam, conductor transport across L557(c)'s fence, as
+the composition's residual beside the recorded lift, anchor and
+inventory obligations. Tier-0 lead material.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/split_scale_repose/_index|split_scale_repose/]]: Split-scale re-pose of the k=2 fair-share obligation (candidate,
 tier 0): the exact factorization
@@ -367,9 +370,9 @@ mod D), L273's transport fence, L207's ord-parity law at
 non-Wieferich prime powers, L147's 2-power fiber inside the
 symmetric side -- with most pairings unwired. Deciding it at
 composite D is the CRT move L251's habitat door names; the
-per-rung verdict decides whether the table's twin rows are
-independent data before any repulsion attempt. Tier-0 lead
-material.
+per-rung verdict decides whether the full twin cosets are
+independent data before any repulsion attempt (windowed twin
+rows also need the anchor transported). Tier-0 lead material.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/window_zone_localization/_index|window_zone_localization/]]: Open lead: the board's pinned danger witnesses all sit
 period-deep, far from the anchored windows -- the center gate

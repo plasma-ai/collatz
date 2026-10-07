@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T18:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:15:51Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/maxplus_bellman_form
@@ -54,9 +54,10 @@ max-plus Martin / weak-KAM literature (Akian–Gaubert–Walsh) classifies all
 of them at once: divergence certificates become boundary rays, per-ray
 word-level objects the corpus's instruments are built to kill. It is a
 pointwise/topological instrument — it does not factor through the measure
-algebra, meeting the recorded singular-lane exemption on this shelf's
-[[research/spine_potential/no_divergent_orbit_l529/leads/dissipative_skew_product_frame/_index|dead measure frame]]
-by name.
+algebra, so it stays outside the quarantine of this shelf's
+[[research/spine_potential/no_divergent_orbit_l529/leads/dissipative_skew_product_frame/_index|dead measure frame]];
+that frame's reopening condition also demands a result its orbit-algebra
+rows do not already carry, which the reformulation alone does not supply.
 
 **The obstruction, stated so it is not rediscovered.** The natural
 homogeneous kernel (stop state `†`, reward 0 on `n -> T(n)`, reward `log n`

@@ -2,9 +2,10 @@
 name: research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21a
 desc: |-
   Open lead: directly above the sibling reading's p. 37 dichotomy,
-  the same scan carries Cor. 2.1a (p. 37, proof credited to
-  Coppersmith): for fixed k the integers sum_{i=0}^k 2^{a_i} 3^i
-  with a_0 > ... > a_k >= 0 are pairwise distinct -- failing
+  the same scan carries Cor. 2.1a (p. 37, proved from Thm 2.1, with
+  a direct proof due to Coppersmith): for fixed k the integers
+  sum_{i=0}^k 2^{a_i} 3^i with a_0 > ... > a_k >= 0 are pairwise
+  distinct -- failing
   across k (2^4 + 3 = 2^2 + 2*3 + 3^2 = 19). Published prior art
   for the rho-peeling core of L212's determination, and
   across-word per-rung nondegeneracy for the rho numerators L120
@@ -14,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:04:50Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21a
@@ -26,9 +27,9 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.** A literature lead: the scan the sibling reading takes
 to the claim's citation door carries, one page earlier, a published
 injectivity theorem whose statement is the normal form of the corpus's
-cycle and chain numerators and whose printed proof is the corpus's own
-peeling inverse. Literature is tier-0 context throughout; nothing
-below asserts standing.
+cycle and chain numerators and whose second, direct printed proof
+(Coppersmith's) is the corpus's own peeling inverse. Literature is
+tier-0 context throughout; nothing below asserts standing.
 
 **The observation.** In the same openly served scan the
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b/_index|sibling
@@ -39,10 +40,12 @@ matwbn.icm.edu.pl/ksiazki/aa/aa56/aa5614.pdf; doi
 10.4064/aa-56-1-33-53)]], Corollary 2.1a sits on p. 37, directly
 above the trajectory dichotomy the sibling records: for fixed k, the
 integers sum_{i=0}^{k} 2^{a_i} 3^i with a_0 > a_1 > ... > a_k >= 0
-are pairwise distinct. The printed proof is credited to Coppersmith
-and is a 2-adic peeling -- the exponents are recovered from the sum
-by reading 2-adic valuations, least term first. The paper notes
-explicitly that the assertion fails across different k:
+are pairwise distinct. The paper proves it from Theorem 2.1 (two
+equal sums would give one rational periodic point two parity
+vectors), then records "a simple direct proof due to Don
+Coppersmith": a 2-adic peeling -- the exponents are recovered from
+the sum by reading 2-adic valuations, smallest exponent first. The
+paper notes explicitly that the assertion fails across different k:
 2^4 + 3 = 2^2 + 2*3 + 3^2 = 19.
 
 **Where it lands.** Three recorded objects carry exactly this normal
@@ -52,8 +55,9 @@ rho(V) = sum_i 3^{r-1-i} 2^{E_{i-1}} over the strictly increasing
 partial sums E_{-1} = 0 < E_0 < ..., and its part (D) proves the
 determination -- fixed-r injectivity of chain -> (r, E, rho) with an
 explicit 2-adic peeling inverse]]; reindexed by the 3-exponent this
-is Lagarias's form with a_{r-1} = 0 pinned, so Cor. 2.1a is published
-prior art, Coppersmith credited, for the rho-peeling core of the
+is Lagarias's form with a_{r-1} = 0 pinned, so Cor. 2.1a, with
+Coppersmith's direct proof, is published prior art for the rho-peeling
+core of the
 determination the corpus proves in-corpus at its recorded tier-0
 standing -- an attribution no chain page records.
 [[theory/g0_cycles/L120_achievable_set_parametrization/_index|L120's
@@ -89,7 +93,7 @@ the same valuation-reads-the-word mechanism run across words instead
 of along prefixes.
 
 **What it chains toward.** G0 through the rung and chain machinery's
-ground truth: a published, verified injectivity theorem under the
+ground truth: a published injectivity theorem under the
 numerator calculus the ladder consumes -- prior-art positioning for
 L212's determination and nondegeneracy context for L120's windows and
 L135's difference bookkeeping -- plus, for this claim's own open door,
@@ -102,16 +106,19 @@ statement part (D) at its recorded standing; L120's statement parts
 (1)-(2) with the s[0] = 1 normalization; L135's Part A prefix
 isometry at its recorded standing; the delta-lattice door's walled
 record; the sibling lead's bibliographic record of the same scan.
-Lagarias 1990 itself is tier-0 literature context -- read directly
-from the openly served scan, cited in full above, held nowhere on the
-shelves, consumed by no proof.
+Lagarias 1990 itself is tier-0 literature context, consumed by no
+proof; the scan is held on the shelves at
+[[../library/lagarias_1990_rational_cycles/_index|its library card]],
+whose claims-checked read covers Theorem 2.1 and not Cor. 2.1a. On
+2026-10-07 the proof attribution was corrected (the paper's own proof
+runs through Theorem 2.1; Coppersmith's is the second, direct proof)
+and the holding record brought to the shelf copy.
 
-**What would upgrade it.** Extend the acquisition the sibling lead
-already names -- the openly served scan shelved under the cycles shelf
-as lagarias_1990_rational_cycles with a card -- so the card pins
-Cor. 2.1a alongside Cor. 2.1b: page (37), statement, Coppersmith
-credit, and the cross-k counterexample 19. Wire the citation as
-prior-art context onto the pages that own the objects -- L212's
+**What would upgrade it.** Extend the shelf card
+lagarias_1990_rational_cycles so it pins Cor. 2.1a alongside
+Cor. 2.1b: page (37), statement, the proof through Theorem 2.1 and
+Coppersmith's direct proof, and the cross-k counterexample 19. Wire
+the citation as prior-art context onto the pages that own the objects -- L212's
 determination and L120's evaluator -- by those pages' own law,
 deliberate edits never made from here. And if the across-word fixed-k
 injectivity ever becomes load-bearing rather than context, mint it as

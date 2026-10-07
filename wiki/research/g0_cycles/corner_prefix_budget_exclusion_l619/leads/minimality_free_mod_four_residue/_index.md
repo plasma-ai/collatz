@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-05T00:00:00Z
-updated: 2026-10-07T20:05:27Z
+updated: 2026-10-07T20:58:49Z
 ---
 
 # research/g0_cycles/corner_prefix_budget_exclusion_l619/leads/minimality_free_mod_four_residue
@@ -57,7 +57,8 @@ first two steps are odd, odd, with `B_2 = 0`). ∎
 
 The arithmetic fact doing the work is that a single even step at time 1
 already overruns the corner cap — the cap is that small because the
-window floor `t_0` is astronomically larger than the window width `D`.
+window width `D` is under two thirds of the window floor `t_0`
+(`(D + 1)/t_0 ~ 0.534`).
 
 ## What it rests on
 

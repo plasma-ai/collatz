@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:01:20Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:13Z
 ---
 
 # research/g0_cycles/ostrowski_anchor_dichotomy_l188/doors/christoffel_cone
@@ -27,7 +27,8 @@ known cycles of both twins; that check is not retained in this
 repository). Minimality plus a verified floor F force the minimum
 element's halving word into the one-sided Christoffel cone, so the
 floor becomes an approximation demand delta = A - m alpha < ~ m 2e-22
-— against the naive m ~ 118 the cone is the whole game. An earlier
+(alpha = log2 3; the constant is 1/(3 F ln 2) at F = 2^71) — against
+the naive m ~ 118 the cone is the whole game. An earlier
 sweep, not retained or re-run here, found no +1-cycle with <= 10^6
 odd steps from cone + floor alone; the residual rung ladder
 is the above-side semiconvergents, whose first certified member is

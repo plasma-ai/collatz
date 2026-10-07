@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:54:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:19Z
 ---
 
 # research/models_computation/per_r_buchi_definability_l274/doors/refute_the_definability
@@ -29,8 +29,8 @@ preserved as attack designs.**
 The refutation program against
 [[theory/models_computation/L274_per_r_buchi_definability/_index|L274]]
 has two documented near-misses, both statement-fidelity attacks
-rather than proof-step attacks, and both now carried as mutation
-legs in `evidence/main.py`:
+rather than proof-step attacks, and both carried as mutation legs
+in `evidence/main.py`:
 
 - **The register-equality omission.** The displayed formula once
   lacked the conjunct rho = sum_i 3^(r-1-i) x_i tying the free
@@ -55,16 +55,18 @@ legs in `evidence/main.py`:
   minus sign and invisible to plus-sign-only testing. Attack design
   preserved: convention pins (sign conventions, properness
   clauses, anchor choices) must be tested by mutation, not
-  assumed; the evidence asserts the wrong convention zeroes the
-  minus-sign realized set while the committed one matches
-  simulation.
+  assumed; the evidence asserts the wrong convention misclassifies
+  exactly the 217 realized minus-sign rows (since
+  c (X - c rho) = -(X + rho) < 0 at c = -1, it rejects every minus
+  chain) while the committed one matches simulation.
 
 Also probed and closed: a third reading phi(2^r, X, rho) of the uniform
 sentence, designed to escape both kill routes of
 [[research/models_computation/per_r_buchi_definability_l274/doors/the_uniform_sentence/_index|the_uniform_sentence]]
-— it fails against that door's subexponential-encoding scope note: an encoding
-of r of length ~2^r is still o(3^r), so the ~3^r form of Gap A prices this
-reading exactly like the binary one.
+— it falls under that door's subexponential-encoding scope note: the track
+word of 2^r has length r + 1, still o(3^r), so the ~3^r form of Gap A prices
+this reading like the binary one. Like that door, this closure is a judgment
+modulo the unminted Gap A, not a theorem.
 
 **The wall.** Lemma REG's two directions are short and
 self-contained (telescoping identity + unit-clearing + backward
@@ -72,6 +74,7 @@ positivity, _proof.md secs. 1-2); the encoding-vs-simulation sweep
 (12390 pairs, 0 mismatches) plus the two mutation legs make the
 remaining attack surface the domain convention itself, which is
 pinned in the statement (v = 1 mid-chain allowed; positivity
-form). A refutation would need either a sweep mismatch (none
-exists) or a demonstration that the committed domain convention
-differs from the one the statement pins — both machine-checkable.
+form). A refutation would need either a word on which the encoding
+and backward simulation disagree (none on the sweep, and Lemma
+REG excludes one at every r) or a demonstration that the committed
+domain convention differs from the one the statement pins.

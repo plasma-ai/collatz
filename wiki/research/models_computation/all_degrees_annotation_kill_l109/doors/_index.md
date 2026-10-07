@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:42:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/models_computation/all_degrees_annotation_kill_l109/doors
@@ -40,7 +40,7 @@ certificates: y^T A = 0 and y^T s != 0 are integer identities.
 reads s_p mod M, or whose forms read richer inputs (bit
 positions, q itself, 2-adic digit functionals, s_p as an input).
 The s_p-mod-M variant plausibly falls to the same grid (s mod M
-is D-periodic along it, so a co-cell refinement should survive),
+looks D-periodic along it, so a co-cell refinement should survive),
 but no proof is on record; richer inputs are genuinely outside
 the killed class — the identity (*) is itself such a form.
 

@@ -16,7 +16,7 @@ research_state: ready
 review_status: reviewed
 last_reviewed: 2026-10-03
 created: 2026-08-05T20:35:00Z
-updated: 2026-10-03T05:47:38Z
+updated: 2026-10-07T20:54:52Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/ghost_model_strength_ladder
@@ -43,7 +43,8 @@ no argument valid in every model of the shadow proves L529
 (L34 (c)); an argument that also uses the integer structure of the
 genuine map is not of that kind and is not excluded. Run the
 method on each carrier — Ax1–Ax3, the L32 statistics, the pd-depth
-laws (L577), the L568 zero-run dictionary, L371's T = F — with its
+laws (L577), the L568 zero-run dictionary, L371's T = F (the claim's
+filed name; its clause (i) proves T − F = 2^K/Delta > 0) — with its
 shadow written down. The carriers are not a chain: the L32
 statistics are theorems of Ax1–Ax3 and hold in S* (L34 (c)), so
 their rung adds no strength, and the last three are stated in

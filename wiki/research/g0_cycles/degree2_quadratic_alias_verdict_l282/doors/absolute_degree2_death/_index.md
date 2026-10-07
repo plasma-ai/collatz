@@ -7,12 +7,14 @@ desc: |
   (every bar-beating degree-2 candidate violates some registered
   family) or by exhibiting a candidate that beats the bar on all
   registered rows yet fails on a realized window, which would name the
-  missing row family.
+  missing row family. At L282's sixteen decided instances both routes
+  need restating, since L282 excludes any candidate beating the bar on
+  every registered row there.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T20:55:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T21:02:01Z
 ---
 
 # research/g0_cycles/degree2_quadratic_alias_verdict_l282/doors/absolute_degree2_death
@@ -40,14 +42,26 @@ some realized window family refutes it — that would both witness the
 gap and name the row family the basis is missing (the registration
 discipline then adjoins it and re-decides).
 
+Both routes need restating before they are worked at L282's sixteen
+decided instances. There L282 proves that no candidate beats the bar
+on every registered family, so a separating candidate in the second
+sense cannot exist and the completeness implication of the first
+holds vacuously. With the rows necessary, as L282's scope fence
+asserts, the relative verdict already excludes every certificate the
+full program could admit. What the absolute question adds beyond
+that is not stated exactly on this page or on L282's fence, and an
+attack should first state it.
+
 ## Why dormant
 
 The dual-support read of the sixteen kills concentrates certificate
 weight on the committed recession/crash vocabulary and points at no
 missing family, and the signed-block analysis
 ([[theory/g0_cycles/L283_degree2_signed_block_verdict/_index|L283]]) shows
-the only LP escape directions are coboundary columns whose validity
-is the conjecture itself. Nothing downstream consumes an absolute
+that, at K in {2, 4} and m = 0, every LP life from the adjoined chain and guard
+columns is gate-rejected: its support is coboundary chain columns or
+gap x a_L, and the canonical exhibit's validity is Collatz-equivalent
+to the conjecture at c = +1. Nothing downstream consumes an absolute
 verdict — the endgame consumes the relative one with its fence
 stated. The door waits for either a completeness argument for the
 recession basis or a consumer that genuinely needs absolute death.

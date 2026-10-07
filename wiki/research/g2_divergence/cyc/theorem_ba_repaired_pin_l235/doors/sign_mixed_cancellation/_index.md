@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T22:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:07:34Z
 ---
 
 # research/g2_divergence/cyc/theorem_ba_repaired_pin_l235/doors/sign_mixed_cancellation
@@ -44,5 +44,6 @@ a different door on a different claim.
 **Sharpness exhibit.** The 3n-1 twin's 17-cycle has blocks
 (k, l) = (4, 1), (3, 3) with signs (-, +): sign-mixed words are
 REALIZED by an actual cycle in the mirrored system
-(`evidence/main.py` walks it exactly). The all-upper fence is not a
+([[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_index|L235]]'s
+`evidence/main.py` walks it exactly). The all-upper fence is not a
 technicality.

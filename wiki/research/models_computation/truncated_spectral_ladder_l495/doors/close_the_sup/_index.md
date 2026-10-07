@@ -1,17 +1,18 @@
 ---
 name: research/models_computation/truncated_spectral_ladder_l495/doors/close_the_sup
 desc: |
-  Dormant door: identify sup_E r_E. Along every ladder the rung
-  roots increase strictly and stay below the rational envelope
-  R(p,q), so the sup exists; L495 deliberately claims no limit or
-  sup identity. Routes: prove sup_E r_E equals the untruncated
+  Dormant door: identify sup_E r_E. The rung roots are
+  nondecreasing in E and bounded by the rational envelope R(p,q)
+  at every height (L494), strictly so at the listed rungs (L495),
+  so the sup exists; L495 deliberately claims no limit or sup
+  identity. Routes: prove sup_E r_E equals the untruncated
   periodic Perron value of the slope-p/q system, or exhibit a
   certified gap between the sup and R(p,q).
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T17:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:02Z
 ---
 
 # research/models_computation/truncated_spectral_ladder_l495/doors/close_the_sup
@@ -21,15 +22,21 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Dormant.** The ladder data are one-sided in the strongest
-finite sense: r_E < r_{E'} strictly at every consecutive pair and
-r_E < R(p,q) strictly at every rung, so sup_E r_E exists and lies in
-(r_20, R(p,q)] for each listed convergent. What the claim
-deliberately does not say is what the sup IS. The natural candidate
-is the Perron value of the untruncated slope-p/q periodic system
-(the infinite excess ladder driven by the same Beatty block), with
-the compression domination of
-[[theory/models_computation/L494_cf_spectral_family/_index|L494]] giving
-r_E <= that value <= R(p,q) at every rung; but identifying the sup
+finite sense: r_E < r_{E'} strictly at every consecutive pair of
+listed rungs and r_E < R(p,q) strictly at every listed rung. With
+L494's compression domination and envelope (its Lemmas B and C,
+which hold at every height: r_E <= r_{E'} <= R(p,q) for E <= E'),
+sup_E r_E over all heights exists and lies in [r_20, R(p,q)] for
+each listed convergent (20 is the top rung of every listed ladder;
+no rung above 20 is certified, so r_20 < sup is not claimed). What
+the claim deliberately does not say is what the sup IS. The
+natural candidate is the Perron value of the untruncated slope-p/q
+periodic system (the infinite excess ladder driven by the same
+Beatty block). The same two arguments of
+[[theory/models_computation/L494_cf_spectral_family/_index|L494]],
+stated there for finite truncations only, are expected to carry
+over to give r_E <= that value <= R(p,q) at every rung -- an
+extension not on the record; and identifying the sup
 with it needs a convergence argument for truncated Perron roots of
 an infinite nonnegative operator, and no such argument is on the
 record here.

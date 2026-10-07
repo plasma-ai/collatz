@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T17:54:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:10:46Z
 ---
 
 # research/models_computation/per_r_buchi_definability_l274/doors/prepend_at_general_r
@@ -51,7 +51,11 @@ claimed) grow without bound.
 Companion instance data on this row: the trailing-one ladder
 shadow tau(X, rho) = (2X, 3 rho + X) has
 tau(Real_r^-) SUBSET Real_{r+1}^- at r = 1..4 by complete
-emptiness; tau maps every fixture mu-witness (43 classes, r <= 3)
+emptiness (the inclusion also has a one-line proof: appending the
+tail letter 1 at c = -1 sends (X, rho) to (2X, 3 rho + X)). The
+fixture figures that follow are data recorded from claims owned
+elsewhere, not carried by L274's evidence:
+tau maps every fixture mu-witness (43 classes, r <= 3)
 to a realized partner-class pair; minima equality holds on exactly
 the 14 of 41 in-cap partners whose class minimum is inherited —
 the image value 3 mu + 2^E is always realized in the partner

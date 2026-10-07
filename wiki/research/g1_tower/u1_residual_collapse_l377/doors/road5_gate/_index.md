@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:07Z
 ---
 
 # research/g1_tower/u1_residual_collapse_l377/doors/road5_gate
@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 **The record.** The u = 1 polynomial collapse was first assessed
 against an effective irrationality measure that did not yet exist;
-when the depth law landed (L328's genre), the route was reopened
+when the depth law landed (L328), the route was reopened
 from the dead-route record with the finding that no obstruction had
 ever been recorded — the route had been abandoned unfinished, not
 killed by a mathematical judgment: the earlier work had obtained and

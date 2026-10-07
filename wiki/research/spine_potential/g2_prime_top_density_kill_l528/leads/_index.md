@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -120,7 +120,7 @@ the corrected cap law as eventual finite localization only.
 closes the recursive family qualitatively IF the consumer seam
 resolves anchored (bounded (m,s)); the five-term rank-two expansion
 is exact. Obligations: the seam, injectivity, and the vanishing
-subsum classification -- now probed: plus/pure-plant split and twin
+subsum classification -- probed: plus/pure-plant split and twin
 emptiness survive exhaustively; the crude rule "degeneracy implies
 planted" is false with witness; open refinement = monomial-equality
 stratification.
@@ -223,8 +223,8 @@ leaves); the missing input is a uniform cross-rung finiteness
 statement. Tier 0.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/kill_w_welded_bar/_index|kill_w_welded_bar/]]: The exact block-capacity currency behind KILL-W, probed green:
-distinct odd points in one dyadic block fund strictly less than
-1/6 bit — decided by exact sixth-power integer comparisons on
+distinct odd points in one dyadic block j >= 1 fund strictly less
+than 1/6 bit — decided by exact sixth-power integer comparisons on
 every occupied block of four orbits, including the reconstructed
 302-bit geometric-tower realizer; capacities complete through
 j = 16; the duplicate-values control breaks the cap. KILL-W itself

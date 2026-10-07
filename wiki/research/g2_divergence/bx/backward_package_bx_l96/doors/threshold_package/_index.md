@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T20:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:42Z
 ---
 
 # research/g2_divergence/bx/backward_package_bx_l96/doors/threshold_package
@@ -29,8 +29,9 @@ Two named extensions sit one definition away:
 - **The threshold package.** Define BX_R0(eps, K) by weakening BX3 to:
   for x with s(x) >= R0, the odd preimage exists iff
   lambda_1(x) = 2 eps (mod 3), and is unique; below R0 no constraint.
-  Theorem M+(c) already proves every j = 1 member with 3 not dividing
-  b satisfies BX_R0 with R0 = (b + 3)/2, and M+(e)'s converse proves
+  Theorem M+(a)-(c) already proves every j = 1 member with 3 not
+  dividing b satisfies BX_R0 with R0 = (b + 3)/2 (vacuous for
+  b = +-1), and M+(e)'s converse proves
   the same for j >= 2 members whose offsets are all congruent to one
   eps mod 3^K (R0 = max over offsets of (b(r) + 3)/2). Undeveloped:
   which of the package's consequences survive the threshold -- the

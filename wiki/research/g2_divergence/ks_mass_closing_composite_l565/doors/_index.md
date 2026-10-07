@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/doors
@@ -34,12 +34,12 @@ resolution is a MINT act, not an import. Until the mint lands,
 ST is consumed only as a named hypothesis, and the ST-free
 fallback's financing stays open on st_free_charge_financing.
 
-[[research/g2_divergence/ks_mass_closing_composite_l565/doors/threshold_pinning/_index|threshold_pinning/]]: Open door (gap G4): the financing quotes one wedge-kill threshold
-from a family of bookkeeping variants (2169/2209/2311) and one
-window convention; the composed write-up must pin one variant
-and one convention and carry them consistently through every
-leg. Bookkeeping, not mathematics -- but unpinned bookkeeping is
-where compositions rot.
+[[research/g2_divergence/ks_mass_closing_composite_l565/doors/threshold_pinning/_index|threshold_pinning/]]: Open door (gap G4; L565's hypothesis (4)): the financing quotes one
+wedge-kill threshold from a family of bookkeeping variants
+(2169/2209/2311) and one window convention, and the exact threshold
+functions are unpinned; the composed write-up must pin one variant,
+the exact functions and one convention and carry them consistently
+through every leg.
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/doors/up_window_tail/_index|up_window_tail/]]: Open door (gap G2, L565's hypothesis (3)): beyond j = 100000 the
 beyond-threshold UP-exit windows ride only L538's analytic

@@ -12,7 +12,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-27T12:21:19Z
-updated: 2026-10-07T20:05:00Z
+updated: 2026-10-07T20:58:03Z
 ---
 
 # research/wall/wallb/d2_d3/threshold_table_l201/leads/g2_max_note_ungated
@@ -21,8 +21,8 @@ updated: 2026-10-07T20:05:00Z
 
 ***
 
-**Where it points.** The prose sites of this claim's proof, evidence page,
-and evidence module state the exact largest G2 grid member,
+**Where it points.** The prose sites of this claim's proof and evidence
+module (and the card's roadmap) state the exact largest G2 grid member,
 `2^247 + 2^186 - 1` (bit-length 248, below `2^248`). Nothing in
 `evidence/main.py` checks that value: the G2 gate verifies word, ladder,
 endpoint identity, and read-vector constancy per cell, but never the grid

@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-24T14:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:14:20Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/doors/recorded_ideation_kills_divergence
@@ -26,8 +26,9 @@ divergence-facing proposals whose kills left behind
 general-purpose fixtures -- cheap first tests any new
 divergence-facing proposal must pass.
 
-**Pole repulsion.** Divergence provably accumulates 2-adically
-at the pole on the corridor's explicit schedule; the proposal
+**Pole repulsion.** The proposal took as its premise that
+divergence accumulates 2-adically at the pole on the corridor's
+explicit schedule (no claim page is cited for it here) and
 built a spacing/recovery calculus -- two deep approaches within a
 bounded gap force drift quantization into a certified
 no-near-cycle void, with a drift-inventory inequality pricing

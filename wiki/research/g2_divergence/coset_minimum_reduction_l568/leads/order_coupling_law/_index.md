@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T13:10:00Z
-updated: 2026-09-17T16:43:23Z
+updated: 2026-10-07T20:48:59Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/order_coupling_law
@@ -43,7 +43,8 @@ canceling g and using gcd(p', r') = 1 gives p' | A.  Symmetrically
 
 **The composition — a rectangle constraint on the relation lattice.**
 For any (a, b) with 2^a 3^b = 1 (mod m): raising to R gives P | aR
-hence p' | a, and raising to P gives r' | b.  So the law says exactly
+hence p' | a, and raising to P gives r' | b.  So the law, which is the
+case (a, b) = (A, -K), extends to the whole relation lattice:
 
     Lambda_m subset p'Z x r'Z
 
@@ -83,7 +84,7 @@ gcd(D, 2^36 - 1) exposes 37 with exact 2-order 36, and the residual
 1035-bit cofactor has NO prime factor of 2-order <= 10^7: hence
 ord_D(2) > 10^7 at that rung, double-certified (induction sweep plus
 an independent 100-block product verifier; the independent leg re-runs
-from this folder).  This moved the provable deep-onset at the frontier
+from this folder).  This raises the provable deep-onset at the frontier
 rung; scope honest — one conductor, cofactor unfactored, no
 ladder-uniform floor.
 

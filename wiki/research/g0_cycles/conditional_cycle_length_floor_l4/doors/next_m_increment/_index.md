@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:05:00Z
-updated: 2026-10-07T20:05:09Z
+updated: 2026-10-07T20:58:49Z
 ---
 
 # research/g0_cycles/conditional_cycle_length_floor_l4/doors/next_m_increment
@@ -31,7 +31,8 @@ iterate at m ≤ 91 reached K > 7.94·10^21, an order of magnitude above
 the m = 92 target ceiling ≈ 3.43·10^20.
 
 **The wall.** The re-run of the Theorem-23 machinery (Theorem 21 +
-Corollary-19-grade bounds + Lemma-22 continued-fraction steps) in
+Lemma-22 continued-fraction steps; Corollary 19, computed alongside,
+never beats the Theorem-21 width) in
 certified exact arithmetic at X_0 = 2^71 − 1 stalls at m = 92: the
 iteration fixpoints at K ≈ 2.056·10^20, a factor ≈ 1.7 below the
 Simons–de Weger ceiling 1.4784·92·δ^92 ≈ 3.43·10^20 it would need to

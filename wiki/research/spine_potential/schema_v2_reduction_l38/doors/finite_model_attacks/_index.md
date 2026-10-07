@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T12:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:57:06Z
 ---
 
 # research/spine_potential/schema_v2_reduction_l38/doors/finite_model_attacks
@@ -73,6 +73,11 @@ straddling the sup-achieving class). The wall is honest judgment
 about search exhaustion within its finite scope -- zero hits over the
 enumerated certificate space -- backed by the theorem for the two
 repaired corners; it is not a claim that no infinite-scope attack
-exists. `evidence/main.py` keeps the checker-level fragments
-falsifiable (mutation legs: corrupted windows, sub-bound margins,
-gauge gaps, overlaps).
+exists. The search harness and its pass counts are not retained in
+this repository: L38's card describes the independent review that ran
+the finite-model search, with no report, grade or verification record
+filed, so the zero-pass outcome above is described, not recorded, and
+warrants no tier. Only the checker-level fragments are executable:
+[[theory/spine_potential/L38_schema_v2_reduction/evidence/_index|L38's
+evidence/main.py]] keeps them falsifiable (mutation legs: corrupted
+windows, sub-bound margins, gauge gaps, overlaps).

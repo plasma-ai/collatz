@@ -7,15 +7,15 @@ desc: |-
   non-Wieferich prime powers, L147's 2-power fiber inside the
   symmetric side -- with most pairings unwired. Deciding it at
   composite D is the CRT move L251's habitat door names; the
-  per-rung verdict decides whether the table's twin rows are
-  independent data before any repulsion attempt. Tier-0 lead
-  material.
+  per-rung verdict decides whether the full twin cosets are
+  independent data before any repulsion attempt (windowed twin
+  rows also need the anchor transported). Tier-0 lead material.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:51:23Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/twin_split_fence_classification
@@ -25,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open.** One sign-split predicate stands in the corpus under
-four names. This claim's BOTH SIGNS clause states it at S-unit
+four names. This claim's TWIN DICTIONARY clause states it at S-unit
 conductors: the 3n-1 twin's geometry is the negated coset -b<2>, and
 twin and plus data split iff -1 is not in <2> mod D.
 [[theory/wall/wallk/L273_anchored_census_transport/_index|L273 states it as
@@ -86,7 +86,12 @@ which rungs the 3n-1 twin rows of the windowed table -- half of the
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_table_pass/_index|windowed_table_pass
 door records]] -- are independent ammunition (the constraint family
 doubles) versus a relabeling of the plus rows, before any repulsion
-mechanism is attempted.
+mechanism is attempted. The verdict decides this for full cosets
+only: the windowed-minimum door records that at a sign-blind
+conductor the fixed anchored windows of the two signs see disjoint
+stretches (minima 10214057 and 19344295 at D = 1738366812781), so a
+twin row is a relabeling of a plus row only after the anchor is
+transported.
 
 **Upgrade.** Land the CRT fence criterion at composite D -- the open
 item of L251's door -- and run it down the nine certified ladder rungs

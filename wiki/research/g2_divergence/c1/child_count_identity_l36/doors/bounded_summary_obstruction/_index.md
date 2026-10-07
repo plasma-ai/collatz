@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:46:11Z
 ---
 
 # research/g2_divergence/c1/child_count_identity_l36/doors/bounded_summary_obstruction
@@ -38,19 +38,23 @@ target, not a hope.
 
 **Recorded progress and recipes (plain-text ledger references;
 developed downstream of this identity).** The transition-system line made
-the conjecture theorem-backed on two axes: every pure-lattice coarsening
-fails at every lattice depth (L152), and the one-generation-exact affine
-state is not two-generation determining (L163) -- so any working summary
-must grow (one 3-power and one additive term per generation), which is
-the substitution-presentation recipe recorded on
-[[research/g2_divergence/c1/odd_children_rotation_l14/doors/_index|L14's door]]. The
+the conjecture theorem-backed on two axes: the pure-lattice coarsened key
+(u mod 27, T, kappa, B_b) fails to be one-generation determining at every
+lattice depth b (L152), and the one-generation-exact affine state is not
+two-generation determining (L163) -- so a working summary cannot stop at
+the first affine stage; the affine filtration grows by one 3-power and one
+additive term per generation (L163(a)), which is the
+substitution-presentation recipe recorded on
+[[research/g2_divergence/c1/odd_children_rotation_l14/doors/_index|L14's door]],
+and whether any fixed truncation of it is transition-stable is open. The
 affine-refinement case and the census-constancy question (measured
 straggler sets constant in every tested range) remain open -- the latter
 is the sharpest single kill-or-confirm numerical target this line leaves.
 The companion missing-ingredient framing: what no bounded-depth level
 data can carry is depth-uniform, value-pinned (+1-specific) anchor
-control -- which is exactly the global root-reachability input the
-sign-blindness clause (V) says any exact cover must consume separately.
+control -- which is exactly the global root-reachability input that,
+by the sign-blindness of clause (V), any exact cover built on this
+identity must consume separately.
 
 **What would close it.** Either proof or counterexample above; walling
 requires the proof (the two-witness form here is evidence of direction,

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:07:33Z
 ---
 
 # research/g2_divergence/kl/kl_profile_transport_l102/doors/covariance_breaking_inputs
@@ -36,18 +36,23 @@ families and the one loophole inside the corollary's own scope clause.
 1. **2-adic affine integrality / rho-positivity.** The witness tracks
    are order-isomorphic copies, but the isomorphisms are affine only
    piecewise and do not respect the 2-adic affine structure the genuine
-   map's forward branches carry. Inputs of this kind are exactly what
-   blocks the two-track construction from being iterated inside one
-   congruence class -- the periodic-itinerary rigidity of
+   map's forward branches carry. Inputs of this kind are what blocks
+   the two-track construction in a Level-M system, whose branches act
+   affinely on the actual integers, so a track such as 5Z+ is not
+   invariant (L49); they block that construction only, and no Level-M
+   exclusion of positive-density bad sets is known. The
+   periodic-itinerary rigidity of
    [[theory/g2_divergence/b2/L35_periodic_itinerary_rigidity/_index|L35]] is
    the area's sharpest instance of an integrality input doing
    non-covariant work.
 2. **Class-naming anchoring.** Floors whose root set is NAMED by the
    ambient arithmetic (e.g. "at the class of 1", value-pinned anchors)
-   rather than structurally: conjugation moves the name. The
-   quantified anchor barrier of
+   rather than structurally: conjugation moves the name. In a
+   different lane, the quantified anchor barrier of
    [[theory/g2_divergence/c2/L57_quantified_anchor_barrier/_index|L57]] maps
-   how far value-pinned anchoring holds up and where it goes open.
+   how far value-pinned anchoring fails to break L16's co-completeness
+   barrier (down to the threshold 3^k - 1) and where the question goes
+   open (below it).
 3. **Positional structure.** Inputs reading the POSITION of points
    (residue progressions, block positions, gap statistics) rather than
    counting mass: order isomorphisms preserve order and counting but
@@ -59,8 +64,9 @@ degrades by (2m)^(-theta) resp. 3^(-theta). A mechanism consuming a
 specific constant VALUE (e.g. "the floor holds with c > 1/2") is
 outside the wall as proved. No mechanism in the atlas is
 constant-sensitive that way; anyone proposing one must first survive
-the degradation being made arbitrarily mild (m fixed at 3 gives factor
-6^(-theta) on the G-track -- not small).
+the mildest degradation the theorem gives: at m = 3 the factors are
+6^(-theta) on the G-track and 3^(-theta) on the F-track, at least 1/6
+and 1/3, and larger m only degrades the G-track constant further.
 
 **What closing this door means.** A theorem "input family X separates"
 (with a proof consuming X and excluding the witness family) would turn

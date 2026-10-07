@@ -6,12 +6,12 @@ desc: |
   formalisms. The transport lemma and boundary law hold verbatim
   for every odd m, and L106's dictionary and trichotomy are already
   general-m theorems; what is missing is the derived cell tables
-  themselves beyond the m = 5 first-column facts.
+  themselves beyond the two m = 5 column-opening facts.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T21:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:08:37Z
 ---
 
 # research/g2_divergence/realization/joint_involution_statement_l131/doors/general_m_instance_tables
@@ -35,10 +35,11 @@ the instance table: the derived deviation-cell tables for m = 5, 7,
 derivations in the forward state-machine formalism.
 
 **What exists.** This claim's evidence already runs the m = 5 chain
-recursion far enough to confirm the two predicted first-column
-facts (the (1, 1) cell with Delta = -1 and the silent (1, 2)); the
-recursion is multiplier-generic, so deeper and wider m = 5 sweeps —
-and other multipliers — are a parameter change, not new machinery.
+recursion far enough to confirm the two predicted column-opening
+facts at l = 1 (the (1, 1) cell with Delta = -1 and the silent
+(1, 2)); the recursion is multiplier-generic, so deeper and wider
+m = 5 sweeps — and other multipliers — are a parameter change, not
+new machinery.
 
 **The value.** A matched general-m table would upgrade the joint
 statement from "three formalisms derive one instance table at

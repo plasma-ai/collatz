@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T15:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:14:34Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/franklin_involution_closure_fibers
@@ -84,8 +84,9 @@ twin fibers must come from a named structural asymmetry that the
 forward corner lacks — the twin-fiber failure duty, which the
 necklace-local version answered for the wrong reason (odd cardinality,
 shared by both signs) and the reflection version answered for two
-generic ones. The toy exhaustions do not prove forward fibers empty
-beyond their stated bounds (A <= 21 necklace-local, A <= 18
+generic ones. The toy exhaustions say nothing about forward fibers
+outside the cells they enumerate (the three forward cells (5,8),
+(8,13), (13,21) necklace-local; every cell with A <= 18
 cross-necklace).
 
 ## Lens, twin, fences

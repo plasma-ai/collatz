@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T21:30:42Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:26Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/g_deviation_jump_filtration
@@ -142,7 +142,7 @@ Unconditional: no size chain, no factorization of `N`, no certified bound.
    so `(C1)` fails and no such admissible word exists. □
 
 **Size of the stratum.** `|{w : J(w) <= 1}| = A` exactly. At the corner that is
-`325919355854421968365` words against `C(A,K) ~ 2^(0.9489 A)` — a negligible
+`325919355854421968365` words against `C(A,K) ~ 2^(0.94996 A)` — a negligible
 fraction. This rung is structural, not a cost reduction.
 
 ## Rung 6 — the whole two-level stratum, graded by run count (candidate proof)

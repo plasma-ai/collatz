@@ -11,7 +11,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-29T13:50:00Z
-updated: 2026-10-07T20:04:18Z
+updated: 2026-10-07T20:46:09Z
 ---
 
 # research/g2_divergence/div/logarithmic_corset_l547/leads/location_threshold_1_over_log3
@@ -34,9 +34,10 @@ endpoint-residue count (at dyadic blocks,
 N_j(L) <= L(floor(2^{j+1}/3^{L-1}) + 1)) and
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](a)'s dwell cap
 d <= 2L*(j) - 1 = O(j) gives block-j tail mass O(N^2 3^{-N}) + O(j^2 2^{-j});
-at N = ceil(c log2 j) the first term is O(j^{-c log2 3}), summable exactly
-when c log2 3 > 1. The threshold is L348(d)'s own exponent
-(L3(j) ~ 0.6309 j in that row's display); attribution is to the
+at N = ceil(c log2 j) the first term is O((log2 j)^2 j^{-c log2 3}), summable
+exactly when c log2 3 > 1. The threshold is the constant 1/log2 3 of
+L348(d)'s suppression ratio 3 (the same constant as in its dyadic threshold
+L3(j) ~ 0.6309 j); attribution is to the
 composition, not to any new count. A factor-two sharpening of the count
 itself (N_j(L) <= L(floor((2^j - 1)/3^{L-1}) + 1), same exponent) is
 recorded with its machine check on the

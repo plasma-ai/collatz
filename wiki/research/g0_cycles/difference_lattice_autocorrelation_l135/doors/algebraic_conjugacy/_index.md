@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T16:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:01Z
 ---
 
 # research/g0_cycles/difference_lattice_autocorrelation_l135/doors/algebraic_conjugacy
@@ -47,7 +47,7 @@ Inside any 1-run of length >= 3, consecutive differences of cycle
 elements have ratio exactly 3/2 (the odd step multiplies same-gap
 differences by 3/2^g), so d_i | d_{i+1} already fails there --
 machine witnesses on the orbit 7 -> 11 -> 17 and on the -17 cycle's
--17 -> -25 -> -37 in `evidence/main.py`. Consistency check: the
+-17 -> -25 -> -37 in L135's `evidence/main.py`. Consistency check: the
 K = 2 cousin cycle (-5, -7) has interpolant c(X) = -X - 12 in Z[X],
 exactly what the theorem permits at K = 2. Named obstruction: the
 odd step 2-adically contracts the difference lattice wherever gaps

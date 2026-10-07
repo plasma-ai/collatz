@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:51:43Z
 ---
 
 # research/g2_divergence/realization/level3_density_barrier_l113/doors/strict_rise_2_to_3
@@ -23,8 +23,10 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.**
 
-**The question.** Remark S establishes that the level-1 to level-2 rise
-is genuine (gamma-model_1 = 0 < 283/1000 <= gamma-model_2, by
+**The question.** Remark S of
+[[theory/g2_divergence/realization/L113_level3_density_barrier/_index|L113]]
+establishes that the level-1 to level-2 rise is genuine
+(gamma-model_1 = 0 < 283/1000 <= gamma-model_2, by
 [[theory/g2_divergence/c2/L15_congruence_counting_class/_index|L15]]'s
 certified floor) and that the CERTIFIED CAP sequence rises at level 3
 (0.7875 > 0.6118). What it does not establish is a genuine rise
@@ -35,8 +37,9 @@ minima of certified UPPER bounds on rho over stationary schedules; no
 per-schedule lower bounds exist, so the true level-3 optimum could sit
 at or below the level-2 one. Second, the certified level-3 floor
 (3881/10000, L15's row) is below the level-2 cap log2(191/125), so the
-floors do not separate the levels either. Lemma P (_proof.md section 6)
-gives gamma-model_2 <= gamma-model_3 -- non-strict only.
+floors do not separate the levels either. Lemma P with its Corollary P1
+(L113's _proof.md section 6) gives gamma-model_2 <= gamma-model_3 --
+non-strict only.
 
 **Routes in.** (1) Raise the level-3 floor past log2(191/125): a
 stronger level-3 certificate row would separate the levels

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T19:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:12:34Z
 ---
 
 # research/models_computation/threshold_boundary_resolved_l141/doors/refute_the_resolution
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Open.** L141's kill is a short theorem chain over two
-ingredients this page adds (the certificate identity and the
+ingredients L141 adds (the certificate identity and the
 absorption lemma) and two it consumes (L138 localization, L139
 Corollary S). A refutation hits one of four surfaces:
 
@@ -35,7 +35,7 @@ Corollary S). A refutation hits one of four surfaces:
    members per class; an attacker should push j and the member
    count, and hunt for classes where s_p >= 1 and N_p > s_p (the
    converse direction is only testable there — a systematic gap in
-   instance coverage would weaken leg 1). A hit breaks the datum
+   instance coverage would weaken leg 2). A hit breaks the datum
    itself and everything downstream.
 2. **The absorption lemma's generality.** The lemma claims every
    finite threshold form — any key map determined above N_m by
@@ -61,10 +61,13 @@ Corollary S). A refutation hits one of four surfaces:
 4. **The DC1 layer.** Three exact-arithmetic claims: rho'_p <= 0
    for every word on the 3n-1 recurrence (attack: push past
    j = 10; a positive rho' would make D' thresholds non-vacuous
-   and the sign story wrong), the (5 7 10) cycle's prefixes all
-   invalid (attack: push past j = 60 — a valid prefix would give
-   the D' cycle a descent certificate, contradicting the coverage
-   reading), and the vacuousness inference N'_p = 1 itself.
+   and the sign story wrong), every parity prefix read from the
+   minimum 5 of the (5 7 10) cycle invalid (attack: push past
+   j = 60 — a valid prefix would give the cycle minimum a descent
+   certificate, contradicting the coverage reading; the phases 7
+   and 10 dip and are matched by short valid certificates, so the
+   claim is about the minimum only), and the vacuousness inference
+   N'_p = 1 itself.
 
 Independent-implementation discipline applies throughout: an
 attacker should build their own recurrence, their own stepper, and

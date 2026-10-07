@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:26Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/doors/two_horn_factoring
@@ -33,7 +33,12 @@ live on their doors.
 
 **What would change this door.** A genuinely horn-blind
 instrument -- one bounding divergence without reading pd depth
-behavior -- would be a new route and a new door. None is filed
-or proposed anywhere in this tree; the door records that
-absence as a fact about the corpus, not a theorem about the
-problem.
+behavior -- would be a new route and a new door. None is live
+in this tree: the divergence-facing proposals on record (pole
+repulsion, two-pole horoball geometry) were killed and stand
+behind the walled
+[[research/spine_potential/no_divergent_orbit_l529/doors/recorded_ideation_kills_divergence/_index|recorded_ideation_kills_divergence]]
+door, and the
+[[research/spine_potential/no_divergent_orbit_l529/doors/derandomization_transfer/_index|derandomization_transfer]]
+compiler is dormant and unbuilt. The door records that absence as
+a fact about the corpus, not a theorem about the problem.

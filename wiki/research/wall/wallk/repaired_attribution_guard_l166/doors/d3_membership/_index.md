@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:59:08Z
 ---
 
 # research/wall/wallk/repaired_attribution_guard_l166/doors/d3_membership
@@ -22,8 +22,9 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **The question.** Is the windowed level-3 engine -- the object whose
-exact recomputation and infeasibility ceiling are
-[[theory/wall/format/L160_windowed_format_recomputation/_index|L160]] and
+exact recomputation and bracket are
+[[theory/wall/format/L160_windowed_format_recomputation/_index|L160]],
+with the infeasibility ceiling of its C1 = 0 control variant on
 [[theory/wall/format/L175_windowed_format_infeasibility/_index|L175]] -- a
 member of D'_3? More generally: which concrete engines of program
 interest satisfy the semantic nu-equivariance clause?

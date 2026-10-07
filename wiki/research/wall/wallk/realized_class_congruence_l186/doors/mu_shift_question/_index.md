@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:59:08Z
 ---
 
 # research/wall/wallk/realized_class_congruence_l186/doors/mu_shift_question
@@ -26,12 +26,14 @@ successor rows -- see below).
 
 **The question.** Does the sign flip act on per-class minima as a
 pure relabeling of the exponent total:
-mu_c(r, E) = mu_{-c}(r, E + 3^(r-1)) wherever either side is
-defined? The claim's congruence makes the question well-posed:
-because 2^(3^(r-1)) == -1 (mod 3^r), the residue class permitted to
-sign c at exponent total E is exactly the class permitted to sign -c
-at E + 3^(r-1), so the bookkeeping constraint is shift-symmetric and
-cannot itself refute the relabeling.
+mu_c(r, E) = mu_{-c}(r, E + 3^(r-1)) whenever the class (r, E, c) is
+realized? (Only that direction can hold: (1, 1, -1) is realized by
+1 -> 1 while (1, 0, +1) is not.) The claim's congruence makes the
+question well-posed: because 2^(3^(r-1)) == -1 (mod 3^r), the
+residue class permitted to sign c at exponent total E is exactly the
+class permitted to sign -c at E + 3^(r-1), so the bookkeeping
+constraint is shift-symmetric and cannot itself refute the
+relabeling.
 
 **The evidence and its fence.** The census table agrees on every
 in-range pair: 60/60 pairs mu_c(r, E) = mu_{-c}(r, E + 3^(r-1))

@@ -13,7 +13,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-26T09:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:08:30Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/leads/ks_mass_duplication_tail
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: closed (superseded by the sharpened copy under L416).** The G2 door's tail (beyond-census
-j > 100000, currently riding the analytic per-level estimate at recorded
+j > 100000, riding the analytic per-level estimate at its recorded
 standing) re-read in the volume register. A level-j window class is a
 residue tube of Haar measure 2^(-j)
 (the words-to-residues bijection of
@@ -49,8 +49,11 @@ consume the sharpened copy, never this one.
 targeting: per-level beyond-Theta window count <= 2^(0.96 j) for all
 j >= 100000, unconditionally. If the recorded analytic cap is real this
 is known-technology; if the run fails, the tail is softer than recorded
--- informative either way. No probe has been run; the bounded run
-above would be the first.
+-- informative either way. No probe has been run. The sharpened copy
+replaces this probe: the published engine bounds height-cutoff preimage
+counts, not level-j tube counts, so its density exponent does not
+transfer without a density-to-window transfer lemma, and the run above is
+not a well-posed bounded probe until that lemma is proved.
 
 **Registers.** Volume/duplication register native. State-machine form:
 the backward-tree automaton whose (2x-1)/3 branch is the +1 site.

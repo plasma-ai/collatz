@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T20:15:08Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors
@@ -45,7 +45,8 @@ one-parity-bit event b_N even infinitely often (GAP B, with its
 quantitative density form at p*). One parity bit per hop refutes
 realization; the banked ground is PT, the exact criticality and
 budget theorems, the constant-2 kill, and the periodic-pattern
-kill through period 14. The bar is fixed in advance.
+census (least period exactly 15 a gated theorem, periods 2-14 and
+16-32 author-recorded computation). The bar is fixed in advance.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/stabilization_bridge/_index|stabilization_bridge/]]: Open door, out (ii) of the PF-H2-minus residual: contradict NT (a
 theorem on divergent orbits from L683, tier 0, and L325(e), tier 1)
@@ -83,10 +84,11 @@ dwell bounds -- ideation-sweep one-liners judged meritorious,
 never pushed past their first tests.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/zeta_splice/_index|zeta_splice/]]: Open door (rank 4, the G2'-Z lane): the generating-function
-splice's composed closure has three named remaining obligations
--- verification debt on the fence sentence, the rotation-constant
-budget, and the open full-family leg -- with the balanced-word
-kill proved beneath it.
+splice's composed closure named three lemmas -- M1, verification
+debt on the general-pair lemmas filed at L441; M2, the
+rotation-constant budget, discharged by L363; and M3, the open
+full-family leg -- with the balanced-word kill proved beneath it
+and the fence sentence carried separately.
 
 ***
 

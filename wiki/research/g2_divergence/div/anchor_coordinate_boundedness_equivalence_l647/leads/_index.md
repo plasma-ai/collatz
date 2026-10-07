@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T05:41:52Z
-updated: 2026-09-17T20:07:56Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads
@@ -23,10 +23,10 @@ convergent ledger, Phi_j bounded along a subsequence IFF the
 2-adic seed nu(w') has finitely many nonzero binary digits — with
 the carry weld, the odd residue identification, and
 nu = lim n_min in-statement.  Composes from three filed tier-0
-carriers plus the A1 identity; THEOREM D discharges A1+B1 on
-unit-gap depth >= 2 words.  Battery green on 7,380 short block
-words; the rep-clock census and deadline anchors ride the same
-tree.
+carriers plus the A1 identity; THEOREM D discharges L647's A1
+and pinch B1 on unit-gap depth >= 2 words.  Battery green on
+7,380 short block words; the rep-clock census and deadline
+anchors ride the same tree.
 
 [[research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/lemma_ep_class_kill/_index|lemma_ep_class_kill/]]: The assembled EP kill (candidate, tier 0): eventually periodic
 corner words have no positive-integer realizer — L260's T2 sign

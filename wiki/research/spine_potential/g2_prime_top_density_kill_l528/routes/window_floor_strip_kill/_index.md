@@ -8,7 +8,8 @@ desc: |
   realized height law through MASTER it empties every growth
   exponent in (1, 139/138) and every eventual envelope (little-o) —
   a census instrument, not a kill; it
-  discharges L565's conclusion (ledger_census_power_saving).
+  discharges L565's conclusion (filed as L651, tier 0, at the
+  conservative exponent 139/140).
 tags: []
 sources: []
 status: open
@@ -26,7 +27,9 @@ updated: 2026-10-07T20:55:39Z
 map (tier 0 throughout, author-recorded). The L528 program consumes it; the
 mint of WINDOW-FLOOR as its own claim row is a separate decision — this entry
 poses, it does not mint. Not an end-to-end map: L528's map shelf remains
-empty.**
+empty.** On 2026-10-07 the blocks at which the per-window bound first beats
+the trivial count (Honest limits) were corrected from the floored-exponent
+values 2801/1808 to the exact-exponent values 2901/1935.
 
 ## WINDOW-FLOOR (the unminted theorem inside L683)
 
@@ -63,7 +66,13 @@ printed certificates. Full derivation, downstream-consumer closure, and the
 owed source-level re-read (named, not assumed away) are on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving/_index|ledger_census_power_saving]].
 No edit to L683's dossier is proposed here — its constants belong to that
-claim's own record.
+claim's own record. The ruling of record from independent verification on
+ledger_census_power_saving is CONSERVATIVE at the consumer: no frozen
+source statement carries `138/139`, so
+[[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|L651]]
+(tier 0) consumes the census only at `139/140`; the `138/139` figures on
+this page are candidate material at that rung, and at `139/140` the strip
+is `(1, 140/139)`.
 
 ## The strip kill (the composition this route poses)
 
@@ -118,8 +127,10 @@ calibration: the ghost satisfies FLOOR and WINDOW-FLOOR — floor-only kill
 readings are dead, and the tower is mass-cheap (the reciprocal tail GT-TAIL
 Σ_{x_p ≥ 2^J} 1/x_p ≤ 3200(J+400)(399/400)^J is a CEILING, no pinch —
 obstruction named, not hidden). Two scope facts: the
-per-window bound first beats the trivial N_J ≤ 2^J at J = 2801 (recorded
-exponent) / J = 1808 (sharp exponent) — the crossing probes need large J
+per-window bound first beats the trivial N_J ≤ 2^J at J = 2901 (recorded
+exponent) / J = 1935 (sharp exponent), by exact integer comparison of
+8(J+1)·2^{δ2·J} with 2^J (the floored-exponent variant 2^{⌊δ2·J⌋} crosses
+at 2801 / 1808) — the crossing probes need large J
 by design, at no cost to the census (the head is paid with an absolute
 constant); and window-splitting is a DEAD END (covering a block by windows
 of length 2^{αJ} gives exponent 1 − α(1−δ2), minimized at α = 1 — the
@@ -129,17 +140,19 @@ re-derived).
 ## L565 and the financing program (re-adjudicated)
 
 L683 supersedes L565 only as a route to FLOOR on divergent orbits — and the
-census now discharges L565's conclusion itself (`Σ_j j R_j 2^{-j} < ∞`,
-absolutely and orbit-uniformly: runs inject into block values by
+census discharges L565's conclusion itself (`Σ_j j R_j 2^{-j} < ∞`,
+filed as L651, tier 0, at the conservative exponent; absolutely and
+orbit-uniformly: runs inject into block values by
 maximality; see ledger_census_power_saving), retiring the five-clause
 financing schema as a route to its own target. L565's clause apparatus (the
-window classes and the weighted HIGH/DECAY interface) remains unproved as
-written and no longer has the ledger as its payoff; any future consumer
+window classes and the weighted HIGH/DECAY interface) remains a set of
+unfinanced hypotheses (L565 is proved, tier 0, only as a conditional
+schema) and no longer has the ledger as its payoff; any future consumer
 must name another. Why the broad as-written supersession stays rejected:
-L565 concludes `Σ_j jR_j2^{-j} < ∞`, from which "L343(c) and L330(a) imply
-finite run mass and the reciprocal-sum floor" — FLOOR is a strict
-consequence of L565's conclusion, so superseding FLOOR cannot supersede
-L565.
+L565 concludes, under its five hypotheses, `Σ_j jR_j2^{-j} < ∞`, from
+which "L343(c) and L330(a) imply finite run mass and the reciprocal-sum
+floor" — FLOOR is a strict consequence of L565's conclusion, so
+superseding FLOOR cannot supersede L565.
 
 ## Byproducts (durable either way)
 

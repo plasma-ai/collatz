@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes
@@ -108,8 +108,10 @@ deposit stream's rigid digits to produce cofinal deep agreements
 (L528TapeForm read as an event floor), in the event dictionary
 shared with the cap face. The conductor-phase stream is not a
 third frontend: reload phases pull back to congruences on the pin
-DEFICIT, above the cylinder window. Any floor must respect the
-run-cluster overlap and quotient-reset dichotomy.
+DEFICIT, above the cylinder window. The cap face is dead by
+SUPPLY-ZERO, which also zeroes this face's deficit digits past an
+explicit clock on every positive seed: a floor must charge the
+word-determined pin, not supply digits.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/f1_endclass_two_log_floor/_index|f1_endclass_two_log_floor/]]: Re-scoped to a quoted-source base-rung candidate, unranked: L548's
 F1 weld composed with the quoted p-adic two-log lower bound
@@ -189,13 +191,13 @@ windows. Bridge obligation: window-alignment bookkeeping. First
 probe: floor-vs-ceiling first-hit tracking on certified rungs.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/least_realizer_stewart_floor/_index|least_realizer_stewart_floor/]]: Open route (lead): SC_HIRC in least-realizer normal form — the cap
-is equivalent to divergence (any rate) of the least integer
-realizing an enemy prefix with given supercritical count. The
-displayed anchor-pair elimination form is FALSIFIED as probed: it
-collapses identically to 2^ℓ(x_{s'} − x_s), a word-level length
-tautology, and the normalized floor is empirically false; the
-normal form stands, and the open content is a re-posed
-value-bearing dock.
+is posed as equivalent (proof owed) to divergence (any rate) of the
+least integer realizing an enemy prefix with given supercritical
+count. The displayed anchor-pair elimination form is FALSIFIED as
+probed: it collapses identically to 2^ℓ(x_{s'} − x_s), a word-level
+length tautology, and the normalized floor is empirically false; the
+normal form is untouched (untested), and the open content is a
+re-posed value-bearing dock.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|lopez_stoll_criticality_import/]]: Dead route (GRAVED): audit-then-import on an unpublished claim —
 Lopez-Stoll Theorem 1 (divergent trajectories have ones-ratio
@@ -245,7 +247,7 @@ log2 Z_j ≥ (N_j − 5V)/3, while realizers cap Z_j ≤ (n+1)P_∞/2 — a
 Ψ-shaped sufficient kill with an exact escape rate, machine-checked
 exactly. The openness is one tail condition — the dodge budget,
 restructured into defect-granularity/inflation laws (theta_0 =
-4.0644 per defect, non-realized dodger class) with one decisive
+4.0643 per defect, non-realized dodger class) with one decisive
 question: pd-time recurrence in [N, theta N] windows.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/reprice_by_s_discriminator/_index|reprice_by_s_discriminator/]]: Open route (lead): the corrected Chebotarev pricing of breaking
@@ -326,7 +328,8 @@ sharp in-tree exponent delta2 = 138/139. Composed with the
 realized height law through MASTER it empties every growth
 exponent in (1, 139/138) and every eventual envelope (little-o) —
 a census instrument, not a kill; it
-discharges L565's conclusion (ledger_census_power_saving).
+discharges L565's conclusion (filed as L651, tier 0, at the
+conservative exponent 139/140).
 
 ***
 

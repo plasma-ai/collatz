@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T20:05:00Z
-updated: 2026-10-07T20:05:35Z
+updated: 2026-10-07T21:02:08Z
 ---
 
 # research/g2_divergence/b1/root_uniform_predecessor_pressure_l40/doors/count_more_of_the_tree
@@ -21,7 +21,7 @@ updated: 2026-10-07T20:05:35Z
 ***
 
 **Status: dormant** (its main branch graduated to claims; the residue
-is real but nobody is pushing it).
+is real but unworked).
 
 **The approach.** The 9/40 proof deliberately undercounts the backward
 tree in three ways, and each is an explicit refinement direction:

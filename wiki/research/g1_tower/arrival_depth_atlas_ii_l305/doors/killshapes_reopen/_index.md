@@ -2,8 +2,9 @@
 name: research/g1_tower/arrival_depth_atlas_ii_l305/doors/killshapes_reopen
 desc: |
   The reopened G1 kill-shapes route (status open): the atlas's two
-  unexecuted kill shapes -- the (v, m) moving-window pinch and the
-  ch-1 price-gap push -- made viable by three later results: L328's
+  unexecuted kill shapes (deep-top banking, moving-window recurrence),
+  with legs the (v, m) moving-window pinch and the ch-1 price-gap
+  push, made viable by three later results: L328's
   certified u = 1 kill line (threshold collapse 2^11803 -> 2^295),
   the DL mantissa ledger with DL-5 all-ones repulsion, and the
   landing of the run-ledger family (L265/L266). Reopened with
@@ -13,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:46Z
 ---
 
 # research/g1_tower/arrival_depth_atlas_ii_l305/doors/killshapes_reopen
@@ -39,7 +40,11 @@ route worth executing, and none is consumed by its premises:
    log2(3), two-sided, effective, no exceptional q. It collapses
    the u = 1 kill threshold from the pre-effective 2^11803 to
    2^295: at N = O = 10^6 the threshold lies in (294.03, 294.05),
-   so X_f >= 2^295 kills. The moving-window pinch can be re-run in
+   so X_f >= 2^295 kills -- under the u = 1 depth-reduction formula,
+   whose provenance rides with the reduction, not with L328; the
+   formula is the far clause (b) of
+   [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]] (proved, tier
+   1), which consumes L328. The moving-window pinch can be re-run in
    (v, m) coordinates with this certified kill line as a third
    constraint beside the chain-ledger exchange rate and the joint
    budget line.
@@ -55,7 +60,9 @@ route worth executing, and none is consumed by its premises:
    swung from.
 
 **The concrete legs.** (i) Re-derive the u = 1 reduction chain
-in-corpus (consumed from L328's card where possible). (ii) The
+in-corpus (consumed from L328's card where possible; L376's far
+clause (b) already states the reduction formula with L328 consumed).
+(ii) The
 (v, m) moving-window kill shape: compose the certified kill line,
 the chain-ledger exchange rate alpha*(eps), the joint budget line,
 and the mantissa-headroom ledger against the re-anchored funded
@@ -81,8 +88,8 @@ face and sharpen the funnel onto the positional-manufacture face --
 a fence-push and a lane-kill, which is exactly what this route sets
 out to do.
 
-**A later fourth constraint (carried as recorded).** A subsequent
-pass added: consecutive deep points (v >= 2) never form a germ
+**A later fourth constraint (carried as recorded).** Consecutive
+deep points (v >= 2) never form a germ
 return (L378, unconditional), read jointly with the frozen bank and
 DL-5 as a pincer -- the germ face is polynomially thin and never
 consecutive above the certified threshold; consecutive-scale events

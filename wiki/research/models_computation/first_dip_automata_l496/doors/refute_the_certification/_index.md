@@ -1,7 +1,7 @@
 ---
 name: research/models_computation/first_dip_automata_l496/doors/refute_the_certification
 desc: |
-  Attack door: where a refutation of L496 would have to land --
+  Walled attack door: where a refutation of L496 would have to land --
   the sweep (one wrong threshold), the automaton layer (wrong
   minimization), the bridge (non-canonical acceptance), or the
   identity layer (g vs the survivor tables); what the evidence
@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:55:59Z
-updated: 2026-10-07T20:06:38Z
+updated: 2026-10-07T21:09:51Z
 ---
 
 # research/models_computation/first_dip_automata_l496/doors/refute_the_certification
@@ -27,17 +27,16 @@ fold algebra, not the whole pipeline (the card's review, F7), and a
 live single-class error at the top levels is caught only by the
 size table (F1).
 (2) Minimization: a minimizer that merges inequivalent states
-changes languages while keeping sizes plausible -- an actual
-defect of this shape was caught during authoring by the two-route
-cross-check on (5,+1) at level 5; a minimizer shared by both
-routes is outside what C9 can catch. (3) The encoding bridge:
+changes languages while keeping sizes plausible; the two C9 routes
+share one minimizer, so such a defect is outside what C9 can
+catch. (3) The encoding bridge:
 acceptance of a padded or empty word, or of n = 1, would break the
 arithmetic transfer; canonicity rejections are checked explicitly.
-(4) The identity layer: C13 ties the g vector to the independently
-published survivor tables, so drift-layer corruption must falsify
-a table match (the N3/N5 values are evidence literals, recomputed
-and confirmed by the review, F2; of the three mutation legs the
-review counts one real sensitivity check, F6).
+(4) The identity layer: C13 ties the g vector to the never-dipped
+survivor tables N3/N5 (L497/L498's N_m), so drift-layer corruption
+must falsify a table match (the N3/N5 values are evidence literals,
+recomputed and confirmed by the review, F2; of the three mutation
+legs the review counts one real sensitivity check, F6).
 
 **What a fresh verifier should do.** Re-derive the per-class
 affine data from the map definition (not from the sweep), rebuild
@@ -50,6 +49,10 @@ is small enough that full independence is cheap. Spot risks worth
 attention: the C10c disjointness product checks cover spot pairs
 only, (i, K) for i in {1, ..., 10, K - 1} (the full claim rests on
 the set-algebra argument in the _proof.md), and the recorded
-shortest witnesses are data with non-unique tie-breaks (check bit lengths, not integers). Status:
-open attack surface documented; no refutation attempt has
-succeeded against any layer.
+shortest witnesses are data with non-unique tie-breaks (check bit
+lengths, not integers). Status: walled. The refutation-charge review
+of 2026-09-18 behind the card's tier 1 ran eleven attacks across these
+layers, among them a rebuild of all 48 minimal automata by a
+structurally different route with Hopcroft minimization, and its
+verdict was refutation-failed; no refutation attempt has succeeded
+against any layer.

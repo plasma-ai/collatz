@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T17:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:06Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/complexity_amplification_floor
@@ -33,9 +33,10 @@ digit stream of the negated deposit sum satisfies
 
 p_{bits(nu(w))}(n) ≥ n + 1 for all n.
 
-BRIDGE OBLIGATION (stated, elementary): by Morse–Hedlund
-([[../library/morse_hedlund_1938_symbolic_dynamics/theorem_7_4|Theorem 7.3–7.4 of the 1938 paper]],
-in their one-sided, eventually-periodic form), complexity
+BRIDGE OBLIGATION (stated, elementary): by the one-sided,
+eventually-periodic form of Morse–Hedlund
+([[../library/morse_hedlund_1938_symbolic_dynamics/theorem_7_4|Theorems 7.3–7.4 of the 1938 paper]];
+that form is not printed there, see the caution below), complexity
 < n+1 at any n forces the stream eventually periodic, hence nu(w)
 rational — so the floor implies the tracked-integrality frontier's
 minimal form (TIF*_min) and MORE: it also kills rational seeds, which
@@ -59,7 +60,9 @@ while bits(nu(w*)) has MAXIMAL 2-kernel F2-rank at every tested level
 the Thue–Morse control discriminates (its kernel rank collapses), and
 the C → C + 2^17 mutation flips exactly bit 17. Minimal input
 complexity, maximal output complexity: the deposit-sum digit map is a
-maximal complexity amplifier on the enemy's own ground.
+maximal complexity amplifier on the enemy's own ground. No script for
+these measurements is retained beside this page; they are
+author-recorded.
 
 ## Polarity inversion (why the floor, not identification)
 
@@ -83,7 +86,7 @@ divergence-side, honest.
 
 The first falsifiable sub-question, scoped to ONE word: prove
 p(n) ≥ n + 1 for bits(nu(w*)) alone — quasi-Sturmian input, all
-identities exact, harness ready. A proof mechanism that works there
+identities exact. A proof mechanism that works there
 names the general engine; a failure names the obstruction exactly.
 First cheap probe: extend the kernel-rank measurement past level 63 and
 test p(n) = 2^n through n = 12.

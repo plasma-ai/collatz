@@ -14,7 +14,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-07-30T15:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:14Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/j_coset_clock_wall
@@ -136,7 +136,8 @@ occupation on an H1 tail — then this injection composes with L683 into
 the kill with all constants displayed.
 
 **Clearance budget (injection (1)) — walled: the horn at Cesàro level.**
-Summing the dictionary over any positive-demand stretch:
+Summing the dictionary over any positive-demand stretch (`L3 = log2 3`,
+the dictionary's symbol, not a claim id):
 `ΣQ_n = 3L3·ΣD_n − c·ΣO_n − 5ΣE_n − 3(H_N − H_0) + 3Σκ_n` — an exact
 rearrangement of free or capped-not-forced accounts. An upper bound on
 `ΣQ` against H1 passes through bounding `ΣD` along pd anchors, i.e.

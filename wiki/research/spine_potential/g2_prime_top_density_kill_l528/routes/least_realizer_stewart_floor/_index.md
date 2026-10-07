@@ -2,18 +2,18 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/least_realizer_stewart_floor
 desc: |
   Open route (lead): SC_HIRC in least-realizer normal form — the cap
-  is equivalent to divergence (any rate) of the least integer
-  realizing an enemy prefix with given supercritical count. The
-  displayed anchor-pair elimination form is FALSIFIED as probed: it
-  collapses identically to 2^ℓ(x_{s'} − x_s), a word-level length
-  tautology, and the normalized floor is empirically false; the
-  normal form stands, and the open content is a re-posed
-  value-bearing dock.
+  is posed as equivalent (proof owed) to divergence (any rate) of the
+  least integer realizing an enemy prefix with given supercritical
+  count. The displayed anchor-pair elimination form is FALSIFIED as
+  probed: it collapses identically to 2^ℓ(x_{s'} − x_s), a word-level
+  length tautology, and the normalized floor is empirically false; the
+  normal form is untouched (untested), and the open content is a
+  re-posed value-bearing dock.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T19:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:16:34Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/least_realizer_stewart_floor
@@ -34,7 +34,8 @@ record; nothing here asserts a tier beyond its cited ledger rows.
 
 **The normal form.** SC_HIRC(V, W+1) — the
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
-door's remaining obligation — is equivalent to: f_{V,W+1}(m) → ∞, where
+door's remaining obligation — is posed as equivalent (the proof page is
+owed) to: f_{V,W+1}(m) → ∞, where
 f_{V,W+1}(m) is the least positive integer realizing an enemy prefix (a
 word prefix satisfying the H2-at-V and (W+1)-tame constraints) whose
 supercritical count reaches m. ANY divergence rate suffices. One

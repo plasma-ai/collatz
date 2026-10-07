@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-08-05T22:34:17Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:10:40Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/shallow_run_supercritical_annex
@@ -174,9 +174,11 @@ survivors — certifying that boundary exactly is itself the deliverable.
    ([[research/spine_potential/g1_tower_kill_l527/routes/sturmian_corridor_annex/_index|sturmian_corridor_annex]],
    `d_i = ⌊αi⌋ + b`, gaps eventually affine — that route's own words: deep
    sub-critical, where the archimedean surplus-vs-rent channel is provably
-   empty). Its silence reason is different in kind: linearly growing gaps put
-   it outside `U`'s unit-gap grammar entirely, where `E'` is undefined — the
-   join's unfilled non-unit-gap complement flag, not a bounded-`E'` cell.
+   empty). Its silence is double: its depths grow linearly, so it carries at
+   most finitely many depth-2 runs and `E'` stays bounded on any unit-gap
+   member; and wherever its affine gaps grow it lies outside `U`'s unit-gap
+   grammar entirely, where `E'` is undefined — the join's unfilled
+   non-unit-gap complement flag, not a bounded-`E'` cell.
    (The route's drifted critical class proper — placements
    `a_i = ⌊iλ⌋ − δ_i` — has bounded depths, is not H1, and is not a survivor
    of this fence; the two objects are distinct and must not be conflated.)
@@ -195,9 +197,9 @@ inputs, at their exact recorded rungs:
 - **The fence** — COROLLARY N1′ / THEOREM R2's exact-δ two-channel partition
   defining the sub-critical region — is tier-0 **candidate**, post one
   independent repair cycle; only the repaired two-channel form is consumed
-  here, and R2's wedge-wide kill is **conjectured** on its own page and is
-  not consumed at all.
-- **High-tier inputs**: L260 (tier 0; T3's defect floor) and L577 (tier 1;
+  here, and R2's wedge-wide statement is not proved on its own page (its
+  pd-inventory obligation (i) stays open) and is not consumed at all.
+- **Ledger-row inputs**: L260 (tier 0; T3's defect floor) and L577 (tier 1;
   the family's pd/H1 reading). Every other object composed is tier 0.
 - The "only L528-side instrument aimed at L527-shaped ground" reading is the
   join page's own record (carry_nonstabilization_principle supplies no L527

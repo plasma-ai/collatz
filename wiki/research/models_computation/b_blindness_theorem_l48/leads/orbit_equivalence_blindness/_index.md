@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:08:28Z
 ---
 
 # research/models_computation/b_blindness_theorem_l48/leads/orbit_equivalence_blindness
@@ -58,9 +58,9 @@ transformations. I", Amer. J. Math. 81 (1959), 119-159). The
 measured orbit-equivalence class of the natural extension is
 therefore the unique hyperfinite class -- the class of an
 irrational rotation, of a Bernoulli shift, of every ergodic pmp
-transformation -- and carries zero invariant information. Both citations are tier-0
-context: published mathematics cited for navigation, never
-verification of any corpus row.
+transformation -- and carries zero invariant information. Both
+citations are published mathematics cited for navigation: they carry
+no corpus tier and verify no corpus row.
 
 **Level 4, stated.** Every instrument factoring through measured
 orbit equivalence -- a family the brick's three levels do not

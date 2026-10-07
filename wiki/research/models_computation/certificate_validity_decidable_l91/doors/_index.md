@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:14:29Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/models_computation/certificate_validity_decidable_l91/doors
@@ -37,10 +37,10 @@ needs to push this door.
 
 [[research/models_computation/certificate_validity_decidable_l91/doors/refute_validity_decision/_index|refute_validity_decision/]]: Walled door: the refutation program against the cycle-reduction
 theorem and its procedure — dual independent deciders on seeded
-fuzz, from-scratch witness re-verification, exhaustive
-exact-length sweeps behind every VALID verdict, and adversarial
+fuzz, from-scratch witness re-verification, exact-length sweeps
+to length 20 behind every VALID verdict, and adversarial
 families at each edge of the case analysis (near-critical
-convergent cycles, the 95-length pump, the q - 1 boundary,
+cycles by log2(3), the 95-length pump, the q - 1 boundary,
 pure-cycle and empty-word acceptors). Walled by the complete
 minimal-word case analysis; every attack agrees with the
 theorem.

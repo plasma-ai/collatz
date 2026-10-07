@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:04:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/wall/wallb/d4_d5/anchor_product_law_l250/doors
@@ -28,8 +28,8 @@ bookkeeping, the invariant is the product s.
 vs s = -1 empty at (3511^2, 2), a point-fixed cross-map truth
 flip) satisfies the sign-consuming schema. The claim records the
 structural observation and stakes neither side; the adjudication
-rests with the margin-comparison rows L253/L254 and the open-face
-statement of record L234.
+is L234's (PROD) clause (sigma-variant, not sign-consuming
+alone), with the margin-comparison rows L253/L254 as context.
 
 ***
 

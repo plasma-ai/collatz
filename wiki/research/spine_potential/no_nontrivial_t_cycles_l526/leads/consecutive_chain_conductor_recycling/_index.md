@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T01:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:26Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/consecutive_chain_conductor_recycling
@@ -67,12 +67,12 @@ hitting-time second moment. Two exact finite controls: conductor
 vectors (5, 5) and (25, 25) share the same radical hit chain at p = 5
 yet have reciprocal lcms 1/5 and 1/25 -- prime-POWER maxima are not
 prime-level data; populations {(5,1), (1,7)} and {(35,1), (1,1)} have
-identical per-prime first-hit marginals and zero recycling yet
-reciprocal-lcm means 6/35 and 18/35 -- cross-prime coupling is
-independent data. A moment bridge therefore owes: chains at every prime
-power, first-hit laws, and joint-prime divisor-sum assembly under
-survivor conditioning. The within-prime nonconsecutive-repeat layer is
-what the reduction genuinely closes.
+identical per-prime hit probabilities (1/2 at each of p = 5, 7) and
+zero recycling yet reciprocal-lcm means 6/35 and 18/35 -- cross-prime
+coupling is independent data. A moment bridge therefore owes: chains
+at every prime power, first-hit laws, and joint-prime divisor-sum
+assembly under survivor conditioning. The within-prime
+nonconsecutive-repeat layer is what the reduction genuinely closes.
 
 ## Provenance and what would sharpen it
 
@@ -83,7 +83,8 @@ Y_i = 2^i (x_i + 1) / 3^{f_i} -- each step type transports one
 functional and injects into the other, and the head-free composite is
 the filed identity b_A - S = Delta. Sign-site: the +1 is the conductor
 source (x + 1 = 2^s u), and N(U) is the image of -1 under the block
-map. Sharpening: (i) the prime-power chain law; (ii) the joint-prime
-assembly under the conditioned band law; (iii) first-hit laws for the
-affine 2-3 walk mod p -- the surface where sum-product and
-multiplicative-energy tools would enter.
+map read on the carrier: 2^n (x_n + 1) = 3^f (x_0 + 1) + N(U), so
+x_0 = -1 gives 2^n (x_n + 1) = N(U). Sharpening: (i) the prime-power
+chain law; (ii) the joint-prime assembly under the conditioned band
+law; (iii) first-hit laws for the affine 2-3 walk mod p -- the surface
+where sum-product and multiplicative-energy tools would enter.

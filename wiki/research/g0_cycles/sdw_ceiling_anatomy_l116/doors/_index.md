@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:12:37Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g0_cycles/sdw_ceiling_anatomy_l116/doors
@@ -22,8 +22,8 @@ updated: 2026-09-07T06:00:46Z
 factor -- prove K > C m log_2 K with C >= 14.3 uniformly in m.
 With the flat-case ceiling this closes the residual window even
 without an m-aware margin bound. All known m-growing floors are
-linear (L >= m plus the run condition); every stronger printed
-floor is an m-free constant from verified computation.
+linear (L >= m through SdW's Lemma 8 ratio bound); every stronger
+printed floor is an m-free constant from verified computation.
 
 [[research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index|m_aware_margin_bound/]]: Door (open, route N2): replace the two-log margin bound by
 one whose strength grows with m. Any polynomial-type bound

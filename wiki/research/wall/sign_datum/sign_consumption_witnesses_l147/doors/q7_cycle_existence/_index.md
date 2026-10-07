@@ -8,12 +8,13 @@ desc: |
   the anchor at all lengths (the open question is anchor-free
   cycles), and if M_{7,-1} is cycle-free then S_cyc is vacuously
   true and swap-invariant at q = 7. S_cyc's certified consumption
-  set stays {3, 5} until a witness or an emptiness proof lands.
+  set stays {3, 5} unless a witness lands; emptiness would make
+  q = 7 vacuous.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T20:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:56:42Z
 ---
 
 # research/wall/sign_datum/sign_consumption_witnesses_l147/doors/q7_cycle_existence
@@ -57,8 +58,8 @@ uniform because its failure chain exists at every q.
 
 **What closing it takes.** Either a cycle of M_{7,-1} (a search
 witness: any r >= 2 solution of x_0 (2^E - 7^r) = -rho with rho
-the word-determined channel value -- the tower identity of L176 is
-the natural search frame), or a cycle-emptiness proof for M_{7,-1}
+the word-determined channel value -- a q = 7 analogue of L176's
+q = 3 tower identity is the natural search frame), or a cycle-emptiness proof for M_{7,-1}
 (which would be a strong result: 7n - 1 cycle-emptiness is open in
 the classical literature). Either outcome is progress: a cycle
 extends S_cyc's certified set past {3, 5}; emptiness makes the

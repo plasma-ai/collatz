@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g0_cycles/area1_shell_l372/leads
@@ -42,7 +42,7 @@ four-term window bridge, L568's rho-coset identification,
 L184's proper-subsum sign floor against the two-defect fence,
 the L229/L239 M92 corner instance) make G0's first two ranked
 doors and the G2' center gate one shared target: one
-repulsion instrument on the joint 4-term S-unit family, L337's
+repulsion instrument on the joint conductor family, L337's
 N1/N5/N5-general the transport law, L184 the sign leg, tested
 on three doors at once. Tier-0 lead material.
 

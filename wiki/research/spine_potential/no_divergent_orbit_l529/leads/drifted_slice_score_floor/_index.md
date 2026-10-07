@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-05T22:39:01Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:15:51Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/drifted_slice_score_floor
@@ -153,10 +153,11 @@ coordinates covering the annex's drifted class — ground the corner
 grammar does not reach — and it improves the constant
 `200/199 -> gamma > 81/80`. The precedent's
 chronological-vs-running-record countermodel (staged resets with
-sparse, arbitrarily late valleys defeat any chronological floor) is
-the reason this floor too is stated on the running maximum, never
-chronologically; nothing here supplies time-localized re-descent
-counts.
+sparse, arbitrarily late valleys defeat any occupancy derivation of a
+chronological floor; the chronological statement itself is recorded
+there as undetermined) is the reason this floor too is stated on the
+running maximum, never chronologically; nothing here supplies
+time-localized re-descent counts.
 
 ## Standing
 
@@ -181,8 +182,8 @@ the filed profile) forbids any finite exhibition. The result is a
 divergence-conditioned structure statement — divergence is derived
 from the word in step 4, and no measure, density transfer, or
 averaging currency enters. The floor holds for the running maximum
-only; the chronological form is refuted by the precedent's
-countermodel.
+only; the precedent's countermodel refutes deriving the chronological
+form from occupancy, and leaves that form itself undetermined.
 
 ## What would sharpen this
 

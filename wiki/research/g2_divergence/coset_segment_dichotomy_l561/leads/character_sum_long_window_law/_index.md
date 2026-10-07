@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:51:23Z
 ---
 
 # research/g2_divergence/coset_segment_dichotomy_l561/leads/character_sum_long_window_law
@@ -62,19 +62,28 @@ shrinking the genuinely open ground to short windows.  That complements
 monotone least representatives and census certificates are floors from below
 at bounded depth, with a cap from above at long windows.  The consumer is
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
-coset-minimum center gate]], where one repulsion increment pays three
-programs at once — navigation only: the gate's conductors are the S-units
+coset-minimum center gate]], where one repulsion increment would advance
+three programs together only through an inventory theorem that is not
+proved — navigation only: the gate's conductors are the S-units
 \(|2^A-3^K|\), this lead's are the 3-powers, and no weld of the two families
 is asserted, matching L548's own fence.
 
-**What it rests on.** L561 clauses (a)-(b) — the full order of \(2\) modulo
-every 3-power and the mod-9 localization — on the corpus side; the tract,
-cited above in full, on the literature side.  The tract is not on the shelf:
-the nearest held material,
-[[../library/number_theory_exponential_sums|the exponential-sums shelf]],
-runs modulo \(p\) prime (the Bourgain-Konyagin-Shparlinski coset estimates,
-Kowalski's account of BGK), and the tract's prime-power chapters are exactly
-the piece those cards do not cover.
+**What it rests on.** L561 clauses (a)-(b) — the order of \(8\), and with it
+the full order of \(2\), modulo every 3-power, and the mod-9 localization —
+on the corpus side; the tract, cited above in full, on the literature side.
+The tract is not on the shelf, but prime-power estimates of this kind are:
+[[../library/number_theory_exponential_sums|the exponential-sums shelf]]
+holds
+[[../library/shparlinski_2014_exponential_functions_prime_power/_index|Shparlinski
+(2014)]], which restates (page 225) Korobov's 1972 bounds, carded at
+[[../library/korobov_1972_sbornik/_index|Korobov (1972)]], at
+\(q=p^\alpha\) for fixed \(p\) and \(g\): for \(M\le\tau\) and \(N<q\) the
+number of \(m\) in a length-\(M\) exponent window with \(ag^m\) in a
+length-\(N\) residue window is \(MN/q+O(q^{1/2+o(1)})\) (display (2)),
+nontrivial once \(\min\{M,N\}>q^{1/2+\varepsilon}\), and display (3) reaches
+\(M\le\tau^{2/3}\) with a weaker saving.  The shelf's other cards (the
+Bourgain-Konyagin-Shparlinski coset estimates, Kowalski's account of BGK) run
+modulo \(p\) prime.
 
 **Fence.**
 [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]'s
@@ -88,7 +97,10 @@ it.  Nothing here proves or implies anything about Collatz divergence, and
 the literature carries no standing in this tree.
 
 **What would upgrade it.** Recompute the tract's exponents at \(q=3^n\) —
-prime-power reduction at maximal order — and state the crossover window
+prime-power reduction at maximal order, starting from the held display (2)
+at \(p=3\), \(g=8\), \(a=2^{-1}\), which already gives a windowed count
+for this orbit past window length \(q^{1/2+\varepsilon}\) with constants not
+made explicit — and state the crossover window
 length explicitly against the wall-relevant window scale, the scope-fence
 seam window-zone localization names as its load-bearing unknown.  Crossover
 below that scale: this promotes to a route, the long-window half of the

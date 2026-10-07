@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:24Z
 ---
 
 # research/g2_divergence/b2/tao_grade_boundary_l437/doors/tight_class_remainder
@@ -53,8 +53,8 @@ O(1)-tight member (settling the class boundary negatively for the
 kill) or proving the tight class has an empty divergent set --
 which, by the claim's (beta-3), would be a genuinely finer input than
 anything Tao's argument consumes, and by
-[[theory/g2_divergence/b2/L49_two_track_witness/_index|L49]] (c) would have
-to coexist with O(1)-tight members whose model bad set has positive
-density (badness and divergence are different predicates: S_W is
-O(1)-tight with a dense bad set, and its divergent set mirrors the
-genuine map's -- conjecturally empty, unknown).
+[[theory/g2_divergence/b2/L49_two_track_witness/_index|L49]] (a) and (c)
+would have to coexist with O(1)-tight members whose model bad set has
+positive density (badness and divergence are different predicates: S_W
+is O(1)-tight with a bad set of lower density >= 1/5, and its divergent
+set mirrors the genuine map's -- conjecturally empty, unknown).

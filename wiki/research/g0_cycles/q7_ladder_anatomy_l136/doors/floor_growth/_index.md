@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T16:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:46Z
 ---
 
 # research/g0_cycles/q7_ladder_anatomy_l136/doors/floor_growth
@@ -39,8 +39,8 @@ X_0(m) > (73/(162 ln 2))
 (T_flip(m)/C^14.3)^(1/176.89), i.e. delta^(m/176.89 (1+o(1))) with
 effective constants -- already exponential in m from the Rhin
 exponent chain alone. The exact stall runs of Part F show the
-certified exponent is generous: the mechanism's true reach scales
-like X_0 itself against a flip threshold of delta^m-scale, so the
+certified exponent understates the need: the mechanism's true reach
+scales like X_0 itself against a flip threshold of delta^m-scale, so the
 honest cost of frontier is verification work ~ delta^m = 2^(0.66 m)
 per unit m -- matching the actual published record (m = 91 at
 X_0 ~ 2^69.4). Every known verification-floor technology pays that
@@ -48,8 +48,9 @@ cost in computation.
 
 **Why dormant, not walled.** No theorem forbids floor growth; the
 door carries a cost law, not a wall. It remains the correct account of
-what finite computation yields (each floor raise moves the stall boundary a
-few cells of the continued fraction of delta) and would become live
+what finite computation yields (a floor raise moves the stall boundary
+by continued-fraction cells of delta; at the published floor it sits
+one cell from the wall) and would become live
 if the per-unit cost dropped below exponential -- which no method in
 the family offers. As a route to all m it is a non-starter by the
 cost law; as a route to any FIXED further frontier it works and is

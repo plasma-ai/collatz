@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:35:13Z
-updated: 2026-09-18T01:08:28Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/models_computation/congruence_covering_partition_l68/doors
@@ -30,7 +30,9 @@ felled only a novelty clause; the second (fresh-context) confirmed
 the P1-P4 mathematics under its own legs while refuting two
 statement wordings -- the lo quantification and the layer-1
 identity -- both repaired at source, the two refuting legs now
-permanent evidence legs. The attack surface is cataloged here.
+permanent evidence legs. Neither caught the piece-clause gloss a
+graded review of 2026-09-18 refuted. The attack surface is
+cataloged here.
 
 ***
 

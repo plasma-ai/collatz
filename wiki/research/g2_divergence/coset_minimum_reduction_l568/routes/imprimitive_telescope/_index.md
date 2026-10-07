@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:51:23Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/imprimitive_telescope
@@ -90,19 +90,25 @@ theorem controlling the compatibility fiber on the doubled/multiples
 family controls the band event's arithmetic by the same mechanism; the
 door itself is owned elsewhere and nothing here edits it.
 
-**The pairing-gcd lemma -- coprimality is a theorem, not a check.**
+**The pairing-gcd lemma -- which primes two cells can share.**
 For any two cells (A,K), (A',K') on the map's frame and any odd prime
 p dividing both D = |2^A - 3^K| and D' = |2^{A'} - 3^{K'}|: reducing
 both relations mod p gives 2^A === 3^K and 2^{A'} === 3^{K'}, so
 ord_p(2) divides |AK' - A'K| whenever the 3-sides are eliminated
 against each other -- five lines of order bookkeeping pin exactly
 which primes CAN be shared between two cells a priori, from
-(A,K), (A',K') alone.  Consequences carried here: (i) the block
-decompositions this route works over are coprime by LAW ladder-wide,
-not by per-cell inspection -- in particular every across-rung
-composite D_k * D_j on the certified spine is a lawful coprime
-fiber-product modulus, upgrading the boundary assertion below from an
-evidence check to a theorem; (ii) the lemma lawfully predicts the
+(A,K), (A',K') alone: the divisors of 2^Delta - 1, Delta =
+|AK' - A'K|.  Consequences carried here: (i) where Delta = 1 no prime
+can be shared, so the lemma proves D and D' coprime -- this holds for
+every adjacent pair of cells on the spine from (3,2) through (401,253),
+so the two-block composite D_k * D_{k-1} of the Q-8 boundary
+identity above is a coprime fiber-product modulus by theorem; where
+Delta > 1 the lemma leaves a finite list of candidate primes to check,
+and a non-adjacent composite need not be coprime: D = 5 at (5,3)
+divides D at (27,17) = 5*71*14303 (Delta = 4, ord_5(2) = 4) and D at
+(233,147) (Delta = 36); the doubled cell's blocks D_1 and C are coprime
+by the separate fact that gcd(2^65 - 3^41, 2^65 + 3^41) divides 2;
+(ii) the lemma lawfully predicts the
 recorded shared-structure phenomena (7^3 dividing D at (149,94)
 against 7 | D_7) and forbids others (no common factor of D_8 and
 7153).  It is +1-blind order bookkeeping, declared, in the same genre
@@ -116,7 +122,8 @@ earlier rungs is decided negatively on the whole recorded record, by
 two complementary exact results:
 
 - *Freshness.*  Every informative prime factor (> 31) of every
-  recorded rough root -- 463, 653, 149, 173, 181 -- is tower-fresh
+  recorded plus-sign rough root -- 463, 653, 149, 173, 181 -- is
+  tower-fresh
   over the entire recorded direction inventory: it divides no recorded
   conductor, no complement block 2^{A_i} + 3^{K_i}, and no tower layer
   <= 42 over any recorded direction strictly below its cell (exact
@@ -124,11 +131,15 @@ two complementary exact results:
   (65 = D_1 * D_2; the defect-letter presentations of 17787 and
   180999) are carried entirely by primes <= 31, whose lattices have
   index <= 30 in Z^2 and hit some recorded cell with near-certain
-  null probability -- no informative bornness anywhere.
+  null probability -- no informative bornness among them.  The twin
+  roots 1663 at (233,147) and 7451 at (317,200), both prime and
+  recorded on the finite-alphabet route's census, are not in the
+  scanned list, and their freshness is not recorded.
 - *Membership.*  The last live across-rung mechanism -- rough roots as
   compatible members of <2> at predecessor conductors, +-y*3^a in <2>
   at D_j, the fiber-product identity read at the across-rung composite
-  D_k * D_j (coprime by the lemma above) -- is refuted at recorded
+  D_k * D_j (coprime at each of the battery's nine pairs) -- is
+  refuted at recorded
   scope: the pre-registered 3x3 battery (463 at (149,94) against its
   three predecessors; 4571 at (233,147); 17787 at (317,200); both
   signs, all a below the predecessor's anchor exponent, exact
@@ -197,8 +208,9 @@ effective engine.
 are exact finite data at two cells; the embedded prime factors are
 product- and order-checked, not re-certified by a primality proof; the
 fiber-product identity is stated at coprime block decompositions
-(coprimality now carried by the pairing-gcd lemma ladder-wide) and
-nothing is claimed at non-coprime splits; the genesis refutation is a
+(the pairing-gcd lemma proves coprimality only where Delta = 1, as at
+adjacent rungs; elsewhere it is checked per split) and nothing is
+claimed at non-coprime splits; the genesis refutation is a
 recorded-scope statement -- nine cells, five witnesses, the stated
 scan bounds -- never an all-rung theorem, and the freshness scan
 covers a <= 400, b <= 252; no windowed minimum, inventory theorem,

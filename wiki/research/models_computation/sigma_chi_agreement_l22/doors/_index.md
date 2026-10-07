@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:49:26Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/models_computation/sigma_chi_agreement_l22/doors
@@ -22,7 +22,7 @@ continuations — raising the bound K (pure compute, about x2.5
 classes per dip level, the audit re-runs at any K) and the full
 coefficient stopping conjecture (open; per-class audits cannot
 reach it — infinitely many classes — and it would imply no
-nontrivial positive cycles while still not implying convergence).
+nontrivial positive cycles but is not known to imply convergence).
 
 [[research/models_computation/sigma_chi_agreement_l22/doors/refute_class_audit/_index|refute_class_audit/]]: Walled door: the four-prong refutation program against the audit
 — re-enumerate everything from scratch and pin the total to the

@@ -12,7 +12,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:06Z
 ---
 
 # research/g1_tower/tape_infinitude_form_l601/leads/pdfree_vacuity_stratum
@@ -29,8 +29,8 @@ that must fail.
 
 **Candidate proof awaiting adversarial audit, tier 0 (author-recorded).** The
 quantified construction and proof below have not had a non-author pass. The executable
-checks are computational evidence over their stated finite range. No tier is
-asserted, and nothing here proves L527.
+checks are computational evidence over their stated finite range. No tier
+above 0 is asserted, and nothing here proves L527.
 
 ## The pd-free DIV* family
 

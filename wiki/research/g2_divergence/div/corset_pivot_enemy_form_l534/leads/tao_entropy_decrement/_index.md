@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:06:02Z
+updated: 2026-10-07T21:08:53Z
 ---
 
 # research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement
@@ -152,16 +152,19 @@ exponential sums only — has no home for it either]].
 `R_j = O(2^j / (j (log2 j)^{2+eps}))` pays
 [[theory/g2_divergence/div/L547_logarithmic_corset/_index|L547(e), the sharpened
 closing cap, whose fence names `R_j` as the sole open residual]] and
-delivers the reciprocal-sum floor. That closes the spray residual (S) — the
-last open leg of
+delivers the reciprocal-sum floor on that orbit directly. The floor itself is
+already supplied on every divergent orbit by
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (proved, tier 0,
+kernel-checked), so such a bound would give it a second route, not its last
+open leg. The spray residual (S) is framed by
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565, kill(S)'s
-closing composite, which cashes the floor through the dwell cap and the
-run-mass ledger to close the DIV face on all divergent orbits]] — routed on
-the spine by
+closing shape -- refuted as stated and re-scoped in place to a conditional
+cashing lemma under five named financing hypotheses, with no DIV-face
+closure asserted]]; on the spine,
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528, the G2'
-top-density kill, whose rank-1 DIV-face door is exactly the KS-mass closing
-composite]]. Navigation only; every cited row enters at the standing its own
-page carries.
+top-density kill (open), marks its KS-mass DIV-face door superseded, the DIV
+face closing instead on L683 composed with L325(e)]]. Navigation only; every
+cited row enters at the standing its own page carries.
 
 **What would upgrade it.** Three steps, in order. (i) Acquire the paper
 (and the Duke refinement) onto the shelf with a card read against this

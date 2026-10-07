@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T18:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:08:28Z
 ---
 
 # research/models_computation/affine_measure_unsat_l43/doors/refute_the_unsat
@@ -53,11 +53,11 @@ and T7 has i = u + 1, so u even means i ODD there, while T6 has
 i = u). The core as FIRST printed translated the T1/T7 labels as "i
 even" — and that set of seven constraints is jointly SATISFIABLE,
 so the printed core was refutable as stated: a demotion-grade
-defect, caught by detached audit before any pointer went out and
-repaired to the corrected core of the statement. The claim's
+defect, caught by audit and repaired to the corrected core of the
+statement. The claim's
 evidence keeps the catch permanently falsifiable: it produces an
 exact SAT witness for the mistranslated set and verifies the
-corrected set UNSAT side by side. Sub-rows on this page's pages are
+corrected set UNSAT side by side. Sub-rows on the claim's pages are
 labeled by a-count parity directly, so the translation step that
 caused the slip no longer exists in the committed encoding.
 

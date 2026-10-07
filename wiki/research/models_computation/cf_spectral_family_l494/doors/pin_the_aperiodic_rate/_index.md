@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:51:07Z
 ---
 
 # research/models_computation/cf_spectral_family_l494/doors/pin_the_aperiodic_rate
@@ -40,8 +40,9 @@ supply the comparison mechanism itself.
 of the aperiodic rate by exactly algebraic periodic data at
 arbitrary CF depth -- replacing the window's fixed rational
 endpoints with a convergent family of algebraic brackets, and
-turning the spectral family from a failure-mode writeup into the
-computing arm of the survival growth-rate bounds.
+turning the spectral family from exact periodic data with no proved
+link to the aperiodic rate into the computing arm of the survival
+growth-rate bounds.
 
 **Routes left standing.**
 
@@ -61,6 +62,8 @@ computing arm of the survival growth-rate bounds.
   of [[theory/models_computation/L497_m3_survival_growth_floor/_index|L497]]
   at window length q: the periodic block w(p/q) is one of the L497
   interval blocks' near neighbors, and the column-sum floor over
-  all windows already brackets the aperiodic count. Sharpening that
-  bracket toward the periodic Perron data per window would tie the
-  two layers together without a limit theorem.
+  all windows already bounds the aperiodic count from below (the
+  upper half of the window is L498's endpoint relaxation, not a
+  window bound). Sharpening that floor toward the periodic Perron
+  data per window would tie the two layers together without a limit
+  theorem.

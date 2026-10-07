@@ -3,15 +3,15 @@ name: research/g2_divergence/exact_factorization_l393/leads/short_b_derivation
 desc: |
   Worth-a-note lead: clause (b) (the fake-DIV cell is empty) follows
   in two lines from L325's own transfer identity 2^{e_p} x_p = 3^p x_0
-  P_p together with L325(c), with no dip-cost quantification. Same
-  argument runs in the dual (x+1)-clock off an even-step bank. Grants
-  no tier; may cheapen (b)'s verification or kernel lift.
+  P_p together with L325(c), with no dip-cost quantification -- the
+  route L393's recorded proof of (b) already takes. Same argument
+  runs in the dual (x+1)-clock off an even-step bank. Grants no tier.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T12:20:00Z
-updated: 2026-10-07T20:06:03Z
+updated: 2026-10-07T21:04:50Z
 ---
 
 # research/g2_divergence/exact_factorization_l393/leads/short_b_derivation
@@ -21,8 +21,11 @@ updated: 2026-10-07T20:06:03Z
 ***
 
 **Status: open. Tier 0, author-recorded, no independent pass. This lead grants
-clause (b) no tier and changes no claim's standing** — it records a shorter
-route to a statement already on file.
+clause (b) no tier and changes no claim's standing** — it restates the
+qualitative core of the recorded proof of (b) and adds its dual `(x+1)`-clock
+form. On 2026-10-07 this page was corrected: the two-line route is the
+tame-value bound L393's proof already runs for (b), not a shorter route, and
+(b) carries a tier-1 fragment warrant on the L393 card, not tier 0.
 
 **What it says.** Clause (b) — no divergent orbit is cofinally tame with
 convergent reciprocal sum — follows from two facts this claim already cites, in
@@ -36,13 +39,17 @@ two lines:
    `x_p <= 2^W x_0 P_inf`, a constant, infinitely often — contradicting
    `x_p -> infinity`. Hence the reciprocal sum diverges. QED.
 
-**Relation to the recorded proof.** This claim carries (b) with a quantified dip
-cost ("a `W`-tame time `p` with `x_p >= 2^d` has banked reciprocal mass
-`sum_{j<p} 1/x_j >= 3 ln 2 (d - W - log2 x_0)`"). That bound is the quantitative
-refinement of the same mechanism; the derivation above is its qualitative
-skeleton and needs no constants. Nothing here contradicts the recorded proof —
-the two agree, which is the point: (b) is corroborated by a route that spends
-only the identity and L325(c).
+**Relation to the recorded proof.**
+[[theory/g2_divergence/L393_exact_factorization/_proof|L393's proof]] empties
+the fake-DIV cell by exactly this tame-value bound, `x_p = x_0 P_p R_p <=
+x_0 P_p 2^W` with `P_inf < infinity` from L325(c) (L325(e) carries the same
+bound), closing on pairwise distinct values where step 3 closes on
+`x_p -> infinity`. The quantified dip cost of (b)'s statement ("a `W`-tame
+time `p` with `x_p >= 2^d` has banked reciprocal mass
+`sum_{j<p} 1/x_j >= 3 ln 2 (d - W - log2 x_0)`") is a separate quantitative
+clause, derived after the emptiness from L325(c)'s lower constant, not a step
+of the emptiness proof. So the derivation above is the recorded route, not a
+shorter one, and nothing here contradicts the recorded proof.
 
 **The dual form, for the record.** The same argument runs on the `(x+1)` clock
 with the bank on the even steps rather than the odd ones: with
@@ -56,10 +63,12 @@ The two clocks are dual presentations of the oriented `+1`: it banks on the odd
 steps in the `x` clock and on the even steps in the `(x+1)` clock.
 
 **Why it might be worth acting on.** (b) is load-bearing wherever the DIV face
-is cashed out, and it currently sits at tier 0. A two-line derivation off one
-row (L325, tier 1) plus one identity is a cheaper verification target than the
-dip-cost bound, and a plausible kernel-lift candidate. This lead records the
-shorter route; its independent verification remains open.
+is cashed out. The L393 row is tier 0, but on its card clauses (a)+(b) carry a
+tier-1 fragment warrant from two independent fresh-context cycles and landed
+kernel content with no `lean:` pin; the emptiness argument there is already the
+two-line one off L325 (tier 1), so this lead offers no cheaper verification
+target for (b). What it adds is the dual `(x+1)`-clock form, which no
+independent pass has examined.
 
 **Sign-site.** Both forms are `+1`-exclusive: erase the `+1` and `P == 1` and
 `Q == 1`, the banks vanish, and the contradiction with divergence evaporates.
@@ -71,9 +80,10 @@ change, and does not touch this claim's doors. It runs no literature survey: the
 `x+1` coordinates and `v2(T(x)+1) = v2(x+1) - 1` are elementary and already
 recorded as such in this corpus, and no novelty is claimed for the dual form.
 
-**Check.** `evidence/main.py` of the sibling route
+**Check.** `evidence/main.py` of the route
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/evidence/main.py|face_freeze_anchor_form/evidence/main.py]]
 verifies the `(x+1)`-clock identity (2254 exact identities), the value-bound
 equivalence (9016), and the finite-prefix bank-forcing step (7334 tame times, 83
-forcing `Q_k > 1`), each with a mutation control. No separate probe is added
+forcing `Q_k > 1`), the first two each with a mutation control and the third
+with a non-vacuity assertion. No separate probe is added
 here; the asymptotic step is proof-only in either clock.

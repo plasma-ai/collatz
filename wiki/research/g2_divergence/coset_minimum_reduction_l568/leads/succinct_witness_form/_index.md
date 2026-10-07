@@ -14,7 +14,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-30T03:48:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T20:48:59Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/succinct_witness_form
@@ -83,8 +83,9 @@ construction of \(2^A,3^K\) polynomial in input length.  A sound core encoding
 must include \(D\) and section data explicitly and pad the exponents (for
 example unary \(A,K\)); that repairs the S-unit and anchor checks.  It does not
 repair the live-fragment bridge: L568's scope-fence door says the
-full-period-to-windowed passage is unwritten, and the MISSING clause names no
-fixed floor function.  “Recursively generated” does not itself supply a
+full-period-to-windowed passage is unwritten, and L568 leaves the windowed bound
+its missing object (it does not assert that any windowed minimum grows), naming
+no fixed floor function.  “Recursively generated” does not itself supply a
 polynomial-time recognizable promise.  Quantifying over arbitrary S-unit
 windows/floors would be a stronger and generally false substitute.
 

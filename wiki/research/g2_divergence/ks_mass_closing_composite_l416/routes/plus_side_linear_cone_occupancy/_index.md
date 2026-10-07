@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T09:15:00Z
-updated: 2026-10-07T20:06:17Z
+updated: 2026-10-07T21:08:14Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l416/routes/plus_side_linear_cone_occupancy
@@ -42,7 +42,8 @@ with per-odd-step increment (1/3) 2^(-delta_j): increments lie in
 
     2^(-B) (x_0 + (k-B) 2^(-B)/(3 L3)) <= x_k <= 2^B (x_0 + (k+B) 2^B/(3 L3)).
 
-An in-strip ride lives in an exact LINEAR value cone x_k = Theta_B(k). The exact cone holds at every prefix of two box-scoped witnesses. In the
+An in-strip ride lives in an exact LINEAR value cone x_k = Theta_B(k).
+The exact cone holds at every prefix of two box-scoped witnesses. In the
 box of positive odd seeds below 2^14, the longest STRIP(2) ride is 52
 steps, attained only at x_0 = 11691; in the box below 2^17, the longest
 STRIP(3) ride is 106 steps, attained only at x_0 = 84201. These are
@@ -50,10 +51,10 @@ box-scoped maxima, not global champions -- the evidence leg also certifies
 a 142-step STRIP(3) ride from x_0 = 4143031 -- and the leg exhausts the
 stated boxes and checks the ledger and cone at every witness prefix.
 
-**The implication.** Via the dyadic-block occupancy clause L325(c) (proved,
-tier 1), an in-strip-forever plus ride is forced into positive-fraction
-occupancy of dyadic blocks. The forcing is a windowed
-capacity pigeonhole on the cone itself. Write L3 = log2 3,
+**The implication.** An in-strip-forever plus ride is forced into
+positive-fraction occupancy of dyadic blocks, in the occupancy counts V_j of
+L325(c) (proved, tier 1), whose equivalence then consumes it. The forcing is
+a windowed capacity pigeonhole on the cone itself. Write L3 = log2 3,
 lam = 2^(-2B)/(3 L3), mu = 2^(2B)/(3 L3), so that the displayed cone reads
 
     L(k) = 2^(-B) x_0 + lam (k - B) <= x_k <= 2^B x_0 + mu (k + B) = U(k).
@@ -134,13 +135,13 @@ difficulty -- informative for the DIV-face program either way.
 
 **Difficulty note on the posed sub-problem.** The cited inputs are per-block
 constant-fraction statements: L330(b) caps up-entries into B_j at
-2^(j-1)/3 + 4 (about 1/6 of block odds), L330(c)'s crossing calculus caps
-entries-from-above by the down-crossings of 2^(j+1), themselves at most
-U_(j+1) + 1 (about 1/3), L330(d) halves the admissible (landing residue,
-drop parity) pairs, and L343(b) caps per-run dwell at O(j) with per-block
-hover mass O(j^2) -- all at their recorded standings. Composed per block
-these bound V_j only at (entry count) x O(j), never below a constant
-fraction of capacity, while the pigeonhole fraction to contradict is
+2^(j-1)/3 + 4 (about 2^j/6, a sixth of the block's 2^j integers), L330(c)'s
+crossing calculus caps entries-from-above by the down-crossings of 2^(j+1),
+themselves at most U_(j+1) + 1 (about 2^j/3), L330(d) halves the admissible
+(landing residue, drop parity) pairs, and L343(b) caps per-run dwell at O(j)
+with per-block hover mass O(j^2) -- all at their recorded standings.
+Composed per block these bound V_j only at (entry count) x O(j), never below
+a constant fraction of capacity, while the pigeonhole fraction to contradict is
 3/(4 4^B) -- already 3/64 at B = 2, far below every cited constant -- and
 L327(c)'s structural localization says fixed-modulus per-block arguments cap
 density at constants and cannot reach arbitrarily small fractions. So the

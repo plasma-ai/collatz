@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-24T14:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:52:31Z
 ---
 
 # research/models_computation/negation_conjugation_transducer_l491/doors/sign_instrument_nulls
@@ -27,12 +27,14 @@ recorded computation or derivation, capped loud at Tier 0 --
 none is a verified theorem). This door is the corpus's map of
 where not to look on the sign-machine terrain: probe classes
 run against the sign structure this claim's conjugation
-transports, each killed within a stated fence. Each entry records
-four fields: killing instrument, scope, grade class (SCOPE-BOUNDED
-= a recorded derivation covering its stated class; FENCE-BOUNDED =
-exhaustive within stated ranges, retriable beyond; CENSUS-KILLED =
-sampled, mechanism-explained), and the condition that would reopen
-it.
+transports, each killed within a stated fence. Each graded entry
+records four fields: killing instrument, scope, grade class
+(SCOPE-BOUNDED = a recorded derivation covering its stated class;
+FENCE-BOUNDED = exhaustive within stated ranges, retriable beyond;
+CENSUS-KILLED = sampled, mechanism-explained), and the condition
+that would reopen it. The certified transport catalog and the
+valuation-statistics verdict carry no grade or reopening condition
+of their own.
 
 **The pure-map dlog closure (Theorem C, the stratum-closing
 theorem).** For
@@ -151,7 +153,8 @@ at the tested range, mechanism-explained; SCOPE-BOUNDED as a
 general-M statement. Reopening condition: a coupling statistic
 provably not a function of the marginals, stated before running.
 
-**Reopens if** any listed reopening condition is met. Each entry names its
-own; nothing here bars the conjugacy-transported machines
+**Reopens if** any listed reopening condition is met. Each graded entry
+names its own (the Mahler-Newton entry's is a regularization of the
+boundary divergence); nothing here bars the conjugacy-transported machines
 themselves, which are this claim's proved content and remain the
 correct tool.

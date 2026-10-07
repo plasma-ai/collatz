@@ -6,13 +6,13 @@ desc: |
   realized-word counting. Constrained-prefix and tail-fed approaches
   remain open; the band-to-digit transfer supplies one tail-complexity
   mechanism. Tier 0, with L614's disputed routing corollaries carried
-  at their recorded unreviewed standing.
+  with their recorded ungraded adverse verdict.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T19:29:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:15:51Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/three_shell_no_go_convergence
@@ -26,7 +26,7 @@ obstructions and one candidate mechanism relevant to L529. The sources do
 not establish a common no-go law for every prefix, finite-window, or
 coordinate approach. In particular, the weld source has refuted its former
 exhaustive dichotomy, and L614's broader routing inference carries an
-unreviewed adverse verdict. The comparison inherits those qualifications.
+ungraded adverse verdict. The comparison inherits those qualifications.
 
 ## The three legs and their scopes
 
@@ -58,7 +58,7 @@ unreviewed adverse verdict. The comparison inherits those qualifications.
    mere finite-prefix realizability does not reduce the positional word
    count in its stated class. Its broader routing conclusion depends on
    L614's corollaries, scoped to the enumerated displays and carrying an
-   independently filed, unreviewed refuted-as-stated verdict. A
+   independently filed, ungraded refuted-as-stated verdict. A
    tail-coherent integrality theorem is a proposed continuation; the
    comparison does not adjudicate the disputed corollaries or exclude
    new inputs.

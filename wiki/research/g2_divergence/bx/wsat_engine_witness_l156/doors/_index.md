@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:23:21Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/bx/wsat_engine_witness_l156/doors
@@ -37,7 +37,7 @@ windowed engine consuming the (2/3)s~ + C1 odd-step bound only
 above a size threshold T C1, float-scouted rungs ~0.495 (T = 6) to
 ~0.598 (T = 96), limit ~0.6055. Design complete, unbuilt: needs
 size-threshold boundary machinery and SL2 LOWER faces as explicit
-hypotheses, NOT entailed in-class -- so any rung is
+hypotheses, reported NOT entailed in-class -- so any rung is
 conditional-in-class or needs the witness-vs-hypothesis split
 stated.
 

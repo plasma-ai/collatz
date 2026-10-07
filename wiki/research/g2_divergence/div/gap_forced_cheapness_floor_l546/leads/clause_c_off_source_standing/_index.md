@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T20:05:59Z
+updated: 2026-10-07T21:06:47Z
 ---
 
 # research/g2_divergence/div/gap_forced_cheapness_floor_l546/leads/clause_c_off_source_standing
@@ -24,11 +24,12 @@ updated: 2026-10-07T20:05:59Z
 
 ***
 
-**Where it points.**  Clause (c) says that below the cheapness
-threshold `D < 2`, "so L341(iv)'s E-confinement applies
-automatically", and that the forced-cheap band "asymptotically
-contains the Theta_epsilon(j)-scale entrance quoted in L341(vi),
-whose limiting gap slope is 1/1.50658".  Both sentences assert
+**Where it points.**  Clause (c) says that a returned window with
+`10000g <= 17095(j-1)` has `D < 2`, "so L341(iv)'s E-confinement
+applies automatically", and that this forced-cheap band
+"asymptotically contains the Theta_epsilon(j)-scale entrance quoted
+in L341(vi), whose limiting gap slope is 1/1.50658 (and 1/1.50563
+under that clause's errata rider)".  Both sentences assert
 conclusions of another row inside this row's statement span.  L341's
 own statement partitions its clauses: (i)-(iv) are the census core,
 proved in-tree, while (v)-(viii) -- Corollary T3a among them -- are
@@ -41,9 +42,14 @@ itself.
 **What it rests on.**  The frozen statement spans of this row and of
 L341, read side by side, and the report contract's dependency rule
 that a load-bearing tier-0 citation fails a row's audit outright.
-The independent verification of this whole row succeeded -- the
-verdict is refutation-failed and the report passed -- so the
-obstruction is standing, not correctness.  The verifier also showed
+The independent fresh-context verification of this whole row, frozen
+on 2026-07-27, found no counterexample or proof gap -- the verdict is
+refutation-failed and the commissioner graded the report pass -- so
+the obstruction this lead names is standing, not correctness.  That
+pass's report is not retained (the row's `evidence/verify/` holds the
+adopted harness and the disposition), so a tier-1 promotion also
+needs a retained review record; this lead concerns only the
+dependency gate.  The verifier also showed
 the confinement half is recoverable in one line from this row's own
 clause (d) together with `D < 2`; that derivation is not what the
 displayed clause says.

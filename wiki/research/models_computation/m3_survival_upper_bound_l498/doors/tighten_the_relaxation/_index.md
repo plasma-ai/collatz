@@ -1,17 +1,17 @@
 ---
 name: research/models_computation/m3_survival_upper_bound_l498/doors/tighten_the_relaxation
 desc: |
-  Dormant door: push the certified upper rate below r3. The
-  endpoint relaxation saturates at the binary entropy of log_3 2
-  along deeper convergents, so any strict improvement must
-  re-consume prefix constraints of the survival condition -- the
-  cocycle layer itself. Candidate mechanisms and the honesty
-  constraint each must satisfy are recorded here.
+  Dormant door: push the certified upper rate below r3. Deeper
+  convergents lower the endpoint-relaxation bound only to the floor
+  2^{H(log_3 2)}, H the binary entropy, so any bound below that
+  floor must re-consume prefix constraints of the survival
+  condition -- the cocycle layer itself. Candidate mechanisms and
+  the honesty constraint each must satisfy are recorded here.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T16:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:10:00Z
 ---
 
 # research/models_computation/m3_survival_upper_bound_l498/doors/tighten_the_relaxation
@@ -21,14 +21,15 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Dormant.** Nothing is wrong with the claim; this door is
-the program for a strictly better certified upper rate.
+the program for a certified upper rate below the entropy floor
+2^{H(log_3 2)} that deeper convergents alone cannot pass.
 
 **Where the mechanism saturates.** Steps 1-3 use one convergent
 41/65 of log_3 2. Running the same route at a deeper convergent p/q
 (with 3^p < 2^q) yields the envelope R(p, q)^(1/q) with
-R(p, q) = q^q / (p^p (q - p)^(q - p)), i.e. exactly 2^{H(p/q)} for
-the binary entropy H. As p/q -> log_3 2 the bound decreases to
-2^{H(log_3 2)} and no further: the endpoint relaxation genuinely
+R(p, q) = q^q / (p^p (q - p)^(q - p)); the envelope is exactly
+2^{H(p/q)} for the binary entropy H. As p/q -> log_3 2 the bound
+decreases to 2^{H(log_3 2)} and no further: the endpoint relaxation genuinely
 counts all words with the endpoint ones-count, and their number is
 entropy-many. The gap between r3 and 2^{H(log_3 2)} is convergent
 bookkeeping; the gap between the entropy floor and the true rate is

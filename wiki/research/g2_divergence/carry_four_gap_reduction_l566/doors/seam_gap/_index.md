@@ -2,14 +2,14 @@
 name: research/g2_divergence/carry_four_gap_reduction_l566/doors/seam_gap
 desc: |
   Open door (gap G2/SEAM): the saturation chain's second stated
-  gap plus the seam bookkeeping between its two gauges -- carried
-  exactly as the source chain states them, with no owner row even
-  in the source registry. The least-structured of the four gaps.
+  gap plus the seam bookkeeping between its two gauges -- named
+  as the source chain names them, with no owner statement even in
+  the source registry. The least-structured of the four gaps.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T20:04:21Z
+updated: 2026-10-07T20:47:00Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/doors/seam_gap

@@ -3,14 +3,14 @@ name: research/g2_divergence/carry_four_gap_reduction_l417/doors/drs_pricing
 desc: |
   Open door (price(DRS)): the deep-run spray stratum is the
   occupancy split's unreached case -- the one unconditional
-  CARRY-side rate input still unpriced. The named pincer prices
+  CARRY-side rate input still unpriced. The named pincer would price
   DRS against the deep-horn ledgers; L417's four-gap reduction
   is refuted, so a landing closes one hypothesis, not a gap count.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T20:06:09Z
+updated: 2026-10-07T21:03:27Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l417/doors/drs_pricing
@@ -31,13 +31,16 @@ conditional branch template (tier 0). The gap below is that template's
 
 **The gap.** The SAT branch's occupancy theorem (filed as
 [[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]] at
-tier 0) kills bounded-depth divergence
-outright by (B+1)-bonacci thinning with exact finite run mass,
-and extends to window-shallow orbits -- but it names its own
+tier 0, quoted at author-recorded standing with no proof of the universal
+occupancy cap filed) bounds a distinct-values bounded-depth orbit's occupancy
+by (B+1)-bonacci thinning, with reciprocal odd-point mass below
+2^{B+3}-6, and kills depth-one divergence outright -- but it names its own
 unreached stratum: DRS, the deep-run spray, the one unconditional
 CARRY-side rate input the earlier record identified as exactly
-the missing rate shape of the DIV face's counting law. Nothing
-prices DRS; price(DRS) is the reduction's third named gap.
+the missing rate shape of the DIV face's counting law. L566's batch
+verification found that L540--L542 do not warrant the DRS dichotomy, so
+L542's split clause (d) has no live warrant. Nothing prices DRS;
+price(DRS) is the refuted map's third named gap.
 
 **Ways in.** The named move is the pricing pincer: squeeze DRS
 between the occupancy cap from below and the deep-horn ledgers
@@ -45,6 +48,9 @@ from above -- the deep side's expulsion and canonicalization
 structure (quoted in
 [[theory/g2_divergence/L418_deep_funnel_identification/_index|L418]])
 constrains how often deep runs can recur at scale, which is
-exactly the supply DRS spends. If the pincer lands, it
-discharges the template's (SAT-DRS) hypothesis. Cheap and unowned in the earlier record;
-still unowned here.
+exactly the supply DRS spends. That structure is route motivation, not a
+warrant: L418 is refuted as written, and its successor
+[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]] keeps the
+expulsion/canonicalization analogy as motivation only. If the pincer lands, it
+discharges the template's (SAT-DRS) hypothesis. Cheap and unowned in
+the earlier record; still unowned here.

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T17:40:00Z
-updated: 2026-10-07T20:06:37Z
+updated: 2026-10-07T21:09:51Z
 ---
 
 # research/models_computation/dk_machine_rederivation_l129/doors/algebra_free_anchoring
@@ -35,8 +35,10 @@ measured ratio approaching x3 per level at m = 3, climbing from
 x4.27 to x4.70 at m = 5). At k beyond the
 wall, the automata of this claim rest on the algebra plus the
 exhaustive characterization identities, the dual-construction
-equivalence, and the adversarial samples — strong, but all inside
-the algebra worldview.
+equivalence (checked to k = 14 at (3, +1) and k = 12 for the
+cousins, so absent at k = 15..18), and the adversarial samples
+(k = 17, 18 at (3, +1)) — strong, but all inside the algebra
+worldview.
 
 **What would open it.** Any of: a composition strategy that pushes
 the algebra-free route past the wall (smarter intermediate

@@ -5,15 +5,15 @@ desc: |-
   are the exact template of the perpetuity lead's named attack --
   non-counting quasimorphisms from bounded odd weights on syllable
   exponents, defect bounded locally at the concatenation seam and
-  modular in the weights, nonzero bounded classes. The word
-  language's syllable coding is L37's (v, t) alphabet; the open
+  modular in the weights, nonzero bounded classes. L37's (v, t)
+  alphabet reads the word language's runs of the letter 1; the open
   work is rho/cone-dependent weights. Tier-0 context.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:46Z
 ---
 
 # research/g0_cycles/necklace_gcd_package_l337/leads/rolli_syllable_weights
@@ -71,8 +71,10 @@ coding -- and the corpus's cognate recoding is
 alphabet, whose trailing-ones coordinate reads the runs of the
 letter 1 exactly: t >= 2 forces v = 1 with t dropping by one,
 branching only at t = 1]], while letters v >= 2 remain singleton
-symbols. The exponents Rolli's family weights are data the corpus
-already tracks per step.
+symbols. The exponents of the 1-syllables, which Rolli's family
+weights, are data the corpus already tracks per step; runs of a
+repeated letter v >= 2 are not coded by t and are read off the word
+itself.
 
 (c) The host lead prices the weight choice, and only the weight
 choice, as the open work. Bare run lengths are letter-sequence data,

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T22:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:17Z
 ---
 
 # research/wall/adelic/anti_collision_place_two_l220/doors/counting_from_pairwise_data
@@ -57,14 +57,15 @@ walled door]]).
 **The measured instance (exhaustive census at (24, 15)).** Over the
 stratum (A, k) = (24, 15) — Delta = 2,428,309, all C(24,15) =
 1,307,504 words — against the window [1, 4095], the distance
-functional ell_max(V) follows the geometric null N 2^{-(t+1)} at
-every depth t = ell_max - 12 (t = 1: 327,708 observed vs null
-326,876; t = 12: 173 vs 160; records extend to t = 21), and the
-bijection cross-check "number of words whose full-period residue
-mod 2^24 lies in the window = number of window integers whose
-24-letter word has 15 ones" returns 330 = 330 — the circularity of
-halo-depth exclusion exhibited numerically: at full depth the count
-IS the set being decided. Stratified by the number m of one-runs
+functional ell_max(V) tracks the geometric null N 2^{-(t+1)} in the
+depth t = ell_max - 12 at the depths L220's evidence checks (t = 1:
+327,708 observed vs null 326,876; t = 12: 173 vs 160; records
+extend to t = 21), and the bijection cross-check "number of words
+whose full-period residue mod 2^24 lies in the window = number of
+window integers whose 24-letter word has 15 ones" returns 330 = 330
+— the circularity of halo-depth exclusion exhibited numerically:
+at full depth the count IS the set being decided. Stratified by
+the number m of one-runs
 (the wedge-relevant word statistic), the deep-approach probability
 P(ell_max >= 13 | m) sits at the 0.5 null throughout the bulk —
 within [0.4889, 0.5055] for every stratum 4 <= m <= 9 — and the
@@ -72,7 +73,7 @@ extreme strata deviate on BOTH sides: m <= 3 low (0.0000 at m = 1,
 0.3556 at m = 2, 0.4595 at m = 3) and the maximal stratum m = 10
 high (0.5594). Exact strata counts (words per m: 10, 630, 10,920,
 76,440, 252,252, 420,420, 360,360, 154,440, 30,030, 2,002) are
-reproduced by the evidence leg. The m-structure gives no leverage
+reproduced by L220's evidence leg. The m-structure gives no leverage
 on the distance functional; the small-m dip is the cycle-word halo
 geometry of the near-constant words, not an exploitable bias.
 

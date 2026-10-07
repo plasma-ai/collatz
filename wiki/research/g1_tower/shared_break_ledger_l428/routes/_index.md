@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes
@@ -55,7 +55,7 @@ row, then the exact bad-set go/no-go.
 
 [[research/g1_tower/shared_break_ledger_l428/routes/depth_dlog_ruler/_index|depth_dlog_ruler/]]: The depth–dlog ruler: depth is pinned in one class mod 2^{K−2} by
 the mantissa-carry phase, equal at deep arrivals to its truncated
-base-3 dlog. The phase-transport recursion is now derived and
+base-3 dlog. The phase-transport recursion is derived and
 verified at scale: the demand stream is the valuation ruler
 sampled along a one-variable dlog walk with poles at the two unit
 rungs, a half-Fermat ladder converging to log_2adic(−3)/4, and one
@@ -101,8 +101,9 @@ fixed-place relation with all interior carries 1 — the exit hop is
 the block's unique arithmetic-injection site, forcing any exit
 price into the injection currencies. First exact quanta: the
 ord-divisibility persistence law and the 3-adic write/erase
-dictionary at exit gaps. Posed: the block-level census pricing
-the record-increment law's currencies before imports.
+dictionary at exit gaps. Posed: the block-level census; the
+record-increment law it was to price is dead on the rank-1 door's
+three walls.
 
 [[research/g1_tower/shared_break_ledger_l428/routes/sunit_lattice_bank_exclusion/_index|sunit_lattice_bank_exclusion/]]: The S-unit-lattice bank exclusion: moving the endpoint mantissas
 from the coefficient to the S-unit variable role extends the

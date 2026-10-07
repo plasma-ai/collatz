@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:35Z
 ---
 
 # research/g2_divergence/b2/periodic_itinerary_rigidity_l35/doors/q1_level_m_divergent_orbit
@@ -31,7 +31,8 @@ points, cycle algebra) is unavailable to any construction by design.
 **Why either answer is valuable.** A YES is a
 statistics-compatible arithmetic divergence model: an honest
 integer system carrying every class-A statistic (Lemma M membership,
-L33) with a certified divergent orbit -- the strongest possible witness
+L33, which needs nondegeneracy (Nd) when j >= 2) with a certified
+divergent orbit -- the strongest possible witness
 that statistics plus arithmetic form-factors of Level-M grade still do
 not exclude divergence, and a scouting model for what genuine-map
 divergence would have to look like. A provable NO for some offset
@@ -41,10 +42,13 @@ integrality or more -- and its proof would be a candidate template
 against the genuine map.
 
 **Known constraints on a construction.** The orbit must be aperiodic
-in itinerary (this claim); the ambient system carries tight Ax3
-word-count discipline at every depth (Lemma M), so a divergent orbit
-inflates no fixed-level word count beyond O(log N) -- the pigeonhole
-room a planted ray needs is available, but the 2-adic rigidity removes
-every eventually-periodic route. The class-level shadow of this
-question (aperiodic divergence inside the O(1)-discrepancy subclass of
-class A) lives as a door on L49 (two-track witness).
+in itinerary (this claim). With (Nd), the ambient system also carries
+Ax3 at O(1) discrepancy, |count(w, N) - N 2^(-k)| <= 2^j + 1 at every
+depth (Lemma M); a periodic ray needs Theta(log N) word-count room, so
+that counting discipline rules out eventually-periodic divergence on
+its own (L437 (beta-1)), as L35's 2-adic rigidity does for every
+Level-M system. An aperiodic divergent orbit spreads its points across
+the 2^k words at each depth, where the O(1) per-word budget is not
+known to bind. The class-level shadow of this question
+(aperiodic divergence inside the O(1)-discrepancy subclass of class A)
+lives as a door on L49 (two-track witness).

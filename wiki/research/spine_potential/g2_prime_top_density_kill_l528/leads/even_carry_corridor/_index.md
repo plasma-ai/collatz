@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T10:25:06Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:13:44Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/even_carry_corridor
@@ -28,13 +28,20 @@ with Q=1); main.py propagates (exit 0 = green).
 
 ***
 
-**Status: open lead (tier 0 throughout).**
+**Status: open lead (tier 0 throughout).** L683 (tier 0) with L325(e)
+(tier 1) leaves no divergent orbit cofinally tame (the composition is
+recorded on
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]),
+so on that chain the Div-and-CT configuration squeezed below is empty;
+the corridor stands as a description of the even-carry residual on CT
+germs and finite CT words, not as a live DIV-face obligation.
 
 ## The corridor
 
 Work in the U-clock, `U = x + 1` along the shortcut orbit. Odd steps are
-carry-free there; every even step multiplies `U` by `(1 + 1/x)`-type
-carry factors, and collecting them gives the exact identity
+carry-free there (`U' = (3/2) U`); every even step gives
+`U' = (U/2)(1 + 1/U)`, and collecting the carry factors `1 + 1/U` gives
+the exact identity
 
     U_N * 2^N = U_0 * 3^{O_N} * Q_N ,
 
@@ -64,7 +71,7 @@ mechanical CT word to `N = 4096`, with `log2 Q` rising 0.0997 to 4.2829
 across dyadic checkpoints, and 927/927 endpoint identity/cap checks on
 real orbits. The crude surrogate "`log Q` is comparable to the sum of
 `1/U` over band landings" is FALSE — the probe measures mismatch ratios
-from 10.9 up to 5.5e5 — and is recorded here so nobody re-walks it: the
+from 18.4 up to 5.5e5 — and is recorded here so nobody re-walks it: the
 growth sits at dips, not at band landings.
 
 ## The H2 slot and the third lane

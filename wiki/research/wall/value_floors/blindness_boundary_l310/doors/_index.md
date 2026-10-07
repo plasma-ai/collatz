@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:19:05Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/wall/value_floors/blindness_boundary_l310/doors
@@ -30,10 +30,10 @@ integral upper wall. Walled.
 verdicts scoping L310's class-C kill: (1) coast rows are
 column-invisible in the committed table shape; (2) the
 committed small-r column covers exactly zero of the climb debt,
-sign-blind. Both stated in full, mechanically corroborated,
-never independently re-derived. Open -- the re-derivation has not
-been attempted, not failed; discharge and refutation conditions
-recorded.
+sign-blind. Both stated in full; their reported mechanical
+corroboration has no retained record; never independently
+re-derived. Open -- the re-derivation has not been attempted, not
+failed; discharge and refutation conditions recorded.
 
 ***
 

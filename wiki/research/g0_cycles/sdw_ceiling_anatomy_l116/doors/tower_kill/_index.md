@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T17:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:56Z
 ---
 
 # research/g0_cycles/sdw_ceiling_anatomy_l116/doors/tower_kill
@@ -43,8 +43,8 @@ this door, not a better Lemma 7.
 **What is already closed.** The kill cannot come from the joint
 local layer: [[theory/g0_cycles/L118_joint_local_blindness/_index|L118]]
 proves that the conjunction of all m run conditions, gap
-coordinates, and descent exactness is exactly one congruence class
-mod 2^{n(w)}, and that every circuit pattern -- ascending towers
+coordinates, and interior descent exactness (trailing run >= e_m) is
+exactly one congruence class mod 2^{n(w)}, and that every circuit pattern -- ascending towers
 included -- is realized by integer orbit segments at every scale,
 with no spread bound even m-dependently. The Archimedean layer is
 equally blind (L5), and the identity layer holds word-universally

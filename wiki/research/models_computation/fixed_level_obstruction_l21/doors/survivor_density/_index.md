@@ -4,14 +4,15 @@ desc: |
   Dormant door: an in-corpus, quantified account of survivor
   density — the fraction N3(k)/2^k of never-dipped classes tends to
   0 (classical, Terras 1976, cited on the claim page as context and
-  deliberately not re-derived). Opening it means a self-contained
-  proof with an explicit rate, for which the exact counts to k = 40
-  are the calibration data.
+  deliberately not re-derived). L498 proves it in-corpus at an
+  explicit geometric rate, N3(k)/2^k < (966/1000)^k; opening the
+  door means only a self-contained ballot-refinement proof, for
+  which the exact counts to k = 40 are the calibration data.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T16:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:10:00Z
 ---
 
 # research/models_computation/fixed_level_obstruction_l21/doors/survivor_density
@@ -29,10 +30,10 @@ are nonempty at every level and counts them exactly to k = 40; the
 complementary fact — that their fraction N3(k)/2^k tends to 0, so
 almost every class dips eventually — is classical (Terras 1976)
 and is cited on the claim page as context only. An in-corpus proof
-would upgrade the fixed-level obstruction picture from "nonempty at
-every level" to a quantified thinning statement: never-dipped
-classes persist forever but occupy a vanishing fraction, with an
-explicit rate.
+(L498 supplies one, below) upgrades the fixed-level obstruction
+picture from "nonempty at every level" to a quantified thinning
+statement: never-dipped classes persist forever but occupy a
+vanishing fraction, with an explicit rate.
 
 **Shape of an opening.** The survivor condition 3^{a_j} > 2^j for
 all j <= k confines the ones-count a_k to a_k > k log3 2, so
@@ -46,7 +47,7 @@ k = 20 down to 0.00582334 at k = 40, and a proposed bound
 in range is far slower than any fixed exponential with large c —
 fitting c is part of the door's work, not this page's claim).
 
-**What a sibling cluster now pins.** The quantified thinning this
+**What a sibling cluster pins.** The quantified thinning this
 door wants exists in-corpus at the growth level:
 [[theory/models_computation/L498_m3_survival_upper_bound/_index|L498's
 all-k bound N3(k)^65 <= R^k states the density decay outright --

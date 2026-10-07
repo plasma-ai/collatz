@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:03Z
 ---
 
 # research/wall/wallb/d2_d3/depth_budget_law_l199/leads/kl_ladder_transfer
@@ -53,16 +53,19 @@ sporadic member per scale. Whether the member exists is a
 least-representative event for the (word, endpoint-depth) class, and
 the census's 2^(n-1-d) heuristic is precisely one-member-per-class
 equidistribution over those classes. The rung floors count members of
-a root's preimage tree inside dyadic blocks; run with a deep endpoint
-as the root, they count exactly the population the sporadic question
-asks about — the two counts meet at the class-forced-versus-sporadic
-boundary that is the claim's own fence.
+a root's preimage tree below x; run with a deep endpoint as the root,
+they count predecessors at every depth, a population that contains
+the one the sporadic question asks about (starts reaching the endpoint
+in exactly k0 shortcut steps) — the two counts meet at the
+class-forced-versus-sporadic boundary that is the claim's own fence.
 
 **The gaps, stated.** The rungs are fixed-root: the floor
 c_k (x/m)^theta_k gains strength with x/m, so at a root comparable to
 the block — the endpoint within a bounded ratio of the members that
-must reach it, x/m = O(1) — it degenerates to a constant, and the
-sporadic question lives exactly there.
+must reach it, x/m = O(1) — it degenerates to a constant. That the
+sporadic question lives there is this lead's working assumption, not a
+derived fact: a horizon window with d odd steps ends near 3^d, so at a
+typical odd-step count d ~ k0/2 the ratio x/m grows with the scale.
 [[theory/g2_divergence/bx/L130_windowed_level3_engine/_index|L130's windowed
 ray-block booking — the ancestry floor c_w (x/s~)^gamma_w with
 gamma_w > 7/16, window P = 40, on hypotheses identical to the
@@ -74,25 +77,27 @@ dictionary explicitly.
 
 **Literature.** Ilia Krasikov and Jeffrey C. Lagarias, *Bounds for
 the 3x+1 Problem using Difference Inequalities*, Acta Arithmetica 109
-(2003) 237-258 (arXiv:math/0205002), is the printed source of the
-style, held as
+(2003) 237-258, is the source of the style; the journal edition is
+not held, and the 2002 preprint arXiv:math/0205002v1 is held as
 [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
 analytic shelf's Krasikov-Lagarias card — reference-only here: this
 entry uses the corpus rungs, not the paper's printed bounds]].
 Context only; it verifies nothing.
 
 **Chains toward.** The sporadic face is the one open flank of the
-c = 1 horizon kill: the parent corollary makes
+c = 1 horizon question: the parent corollary makes
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167's
-JUMP_X1/JUMP_X recession directions — the climb-entry jump that kills
-every MARF template]] class-unrealizable at the horizon schedule, and
+JUMP_X1/JUMP_X recession directions — the jump directions of the
+climb-entry-jump kill of every MARF template]] class-unrealizable at
+the horizon schedule, and
 [[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558, the
 horizon non-closure repair, holds the standing statement
 that the registered class-family closure does not transport to
-c = 1]]. Deciding the sporadic face either re-arms the jump
-directions sporadically against c = 1 or retires them at the horizon
-for good — either verdict closes the flank. Navigation only; nothing
-here moves standing.
+c = 1]]. A non-existence proof retires the jump directions at the
+horizon for good; an existence proof is the first half of a sporadic
+re-arm against c = 1, since the door records that L167's realization
+step consumes affine families, not lone members. Navigation only;
+nothing here moves standing.
 
 **Upgrade.** In order: (1) adapt the rung certificates to the
 root-comparable regime — the fixed-root form is vacuous at

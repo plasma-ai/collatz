@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T13:17:36Z
-updated: 2026-10-07T20:06:51Z
+updated: 2026-10-07T21:16:34Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/complexity_deficiency_band_kill
@@ -33,18 +33,23 @@ check mutation-audited.
 
 **Status: open route (tier 0 throughout; the stated kill LANDED at
 candidate-proof rung — the kill sentence at mechanism item 5 — with the
-once-owed ceiling leg now a candidate theorem,
+ceiling leg a candidate theorem,
 `evidence/e3_band_ceiling/`, and the route's green leg
 `evidence/main.py`). It kills witnesses, not the corner: the
 ledger-level fence stands — the corner's `(d,g)` projection remains
-satisfiable — and what dies is the designed-schedule habit (now
-widened: every polylog band and power bands below `theta ≈ 0.3028`,
+satisfiable — and what dies is the designed-schedule habit (widened
+by e5: every polylog band and power bands below `theta ≈ 0.3028`,
 `evidence/e5_general_band/`).
 The imported legs (value pin, Theorem A on L260(T1)/L29(i)) keep their
 live standing — the ceiling does not re-prove them; the kill is of the
 designed band families as ORBIT words, not the corner and not L528.
 The route stays `open` toward the corner via the widened fence and
 future tier promotion.**
+
+On 2026-10-07 the bounded-depth-core margin in mechanism item 5 was
+corrected from `c >= 1/log2 lambda_A` to `c < 1/log2 lambda_A`: a
+larger `c` lowers the escape demand, so the counting kill holds below
+the threshold, not above it.
 
 ## The mechanism
 
@@ -83,11 +88,12 @@ divergent orbit realizing a word whose anchor profile obeys
    realizes any member of the greedy band family** — nor any corner
    word of subexponential factor complexity with an eventually
    log-bounded `rho` profile. The corner's enemy space is fenced to
-   entropy-rich words. Bounded-depth-core margin: any
-   `c >= 1/log2 lambda_A` is killed at bounded depth (`1.1375` at
-   `A = 2`).
+   entropy-rich words. Bounded-depth-core margin: since words with all
+   `1`-runs `<= A` number `O(lambda_A^N)` at length `N`, any
+   `c < 1/log2 lambda_A` is killed at bounded depth by that count alone
+   (`1.1375` at `A = 2`, `lambda_2` the tribonacci constant).
 
-**The cubic ceiling is now a candidate theorem** (the once-owed leg,
+**The cubic ceiling is a candidate theorem** (the route's owed leg,
 closed; proof at `evidence/e3_band_ceiling/band_complexity_proof.md`).
 Fix `c > 0`, put `lambda = log2(3/2)`, `beta = 1 - lambda`, and let
 `s_j` count the depth-two choices before `j`. The gap-one greedy rule
@@ -161,10 +167,10 @@ carries a tier-0 candidate proof of the same shape (its greedy member
 has `p(N) = O_c(N^{kappa+2})` at every target — rotation normal form,
 Matveev finite type, labeled boundary-order lemma). It INFORMS this
 route and is not load-bearing here: the ceiling leg above is
-self-contained and sharper (`O(N^3)`), so the route no longer waits on
-the kin's batch audit for any leg of its own.
+self-contained and sharper (`O(N^3)`), so the route does not wait on
+the kin's audit for any leg of its own.
 
-**The saturating-sawtooth composition is now unblocked**: the cadence
+**The saturating-sawtooth schedule is recovered**: the cadence
 description alone supports no composition (probe outcome: two payloads
 with identical one-per-35 metadata measured `p(14) = 16` and
 `15,842`), but the actual (RES) sawtooth schedule is recovered and
@@ -273,7 +279,7 @@ battery states.
 ## What would sharpen this
 
 (1) DELIVERED — the ceiling is a candidate theorem
-(`evidence/e3_band_ceiling/`); what would sharpen it now is the tier
+(`evidence/e3_band_ceiling/`); what would sharpen it further is the tier
 promotion of the chain (an isolated fresh-context verification of the
 ceiling proof and the composed kill). (2) DELIVERED as a wall — the
 recovered-schedule composition is dead by the profile-mismatch theorem

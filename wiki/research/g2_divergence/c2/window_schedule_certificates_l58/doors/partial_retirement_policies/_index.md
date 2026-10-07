@@ -4,16 +4,16 @@ desc: |
   Open door: the per-class partial-retirement policy family.
   Definition G1 allows each window cell to retire any nonnegative
   integer amount per class; every certificate in the recorded
-  searches uses
-  binary per-cell retirement (all or nothing). The gap to the
-  Krasikov-Lagarias 0.84 reference is plausibly policy richness:
-  a per-class or LP-style schedule search is the recorded extension
-  if the binary ladder stalls. Status: open.
+  searches uses binary per-cell retirement (all or nothing). The gap
+  to the Krasikov-Lagarias 0.84 reference is plausibly partly policy
+  richness (partly search caps): a per-class or LP-style schedule
+  search is the recorded extension if the binary ladder stalls.
+  Status: open.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:46:58Z
 ---
 
 # research/g2_divergence/c2/window_schedule_certificates_l58/doors/partial_retirement_policies
@@ -24,13 +24,15 @@ updated: 2026-09-05T00:54:50Z
 
 Definition G1 deliberately admits per-class partial retirement -- rho(e,o)_d any
 nonnegative integer up to the arriving flow, chosen per class d -- because that
-is the faithful generality of
-[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|Krasikov-Lagarias
-2003]]: their nonlinear program tunes a real-valued weight system, not an
-all-or-nothing stop rule. Every certificate computed under this claim, by
-contrast, comes from the binary per-cell family (retire the whole vector at a
-window cell, or none of it), typically in threshold form (retire at every window
-cell of depth at least d0). The soundness theorem never uses binariness, so the
+is the generality the claim reads in the difference-inequality iteration of
+[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|Krasikov-Lagarias
+2003]] (a mechanism-level correspondence, not an exact reproduction of their
+system): their linear programs carry real-valued weights c_k^m for each
+parameter lambda, the search for the largest feasible lambda being a nonlinear
+programming problem (printed pages 2 and 4), not an all-or-nothing stop rule.
+Every certificate computed under this claim, by contrast, comes from the binary
+per-cell family (retire the whole vector at a window cell, or none of it),
+typically in threshold form (retire at every window cell of depth at least d0). The soundness theorem never uses binariness, so the
 richer family is certified sound already; it is simply unexplored.
 
 Why it plausibly pays: at a merge-heavy cell the odd-merge term amplifies total

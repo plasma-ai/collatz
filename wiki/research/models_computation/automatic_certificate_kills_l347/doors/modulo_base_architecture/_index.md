@@ -5,14 +5,15 @@ desc: |
   with B = D u D^2 u ... u D^r an exact regular base (seed holds by
   construction) and U a small searched tail. Sound both ways: any P1
   certificate contains B, so modulo-B UNSAT at size N also kills the
-  plain N-state class. Recorded: N = 3 and N = 4 tails UNSAT at
-  threshold 2^16 with r = 1; the live search is N = 6..16, r = 2..4 —
-  a surviving candidate would be a G0 proof.
+  plain N-state class. Recorded (no run record retained): N = 3 and
+  N = 4 tails UNSAT at threshold 2^16 with r = 1; the open search is
+  N = 6..16, r = 2..4 — a candidate passing the exact checks would be
+  a G0 proof.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T21:23:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:51:20Z
 ---
 
 # research/models_computation/automatic_certificate_kills_l347/doors/modulo_base_architecture
@@ -49,9 +50,11 @@ r = 1: tail size N = 3 UNSAT in a single solver call (about 8 s; the base
 discharges 322 of 2421 POS obligations), N = 4 UNSAT (about 115 s). N = 5 sat
 unresolved in the hard-SAT regime — consistent with the
 [[research/models_computation/automatic_certificate_kills_l347/doors/n5_window/_index|n5_window]]
-wall.
+wall. No record of these runs is retained in this repository and the claim's
+evidence does not re-run them, so they are author-recorded observations that
+warrant nothing; they are not part of L347's statement.
 
-**The live search.** N = 6..16 tails with r = 2..4, at thresholds 2^16 and 2^64.
+**The open search.** N = 6..16 tails with r = 2..4, at thresholds 2^16 and 2^64.
 Rationale for the tail-size range: the searched tail must swallow the single-step
 seed D itself with ARBITRARY tops (the 16-state family machine fails exactly
 there — see
@@ -59,7 +62,8 @@ there — see
 plus the deep-shell obligation words; the family shell alone is 16-state cheap,
 so the interesting range starts where the tail can also afford top-pattern
 generality. Any FAMILY-SAT survivor must be run through the exact automaton
-checks of (a), (b), (c); a candidate passing those IS a proof that T has no
-nontrivial cycle, and must be treated with maximal suspicion under the
-independent re-verification protocol: fresh implementation, brute-force pair
+checks of (a), (b), (c); a candidate passing those, with the finite check of
+_proof.md Lemma 0.1 that every n below the threshold reaches {1, 2}, IS a proof
+that T has no nontrivial cycle, and must be treated with maximal suspicion under
+the independent re-verification protocol: fresh implementation, brute-force pair
 sampling at scale, orbit-walk cross-checks.

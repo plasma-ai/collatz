@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:06:02Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads/number_wall_certificates
@@ -62,7 +62,10 @@ non-vanishing of a lattice of 2-adic Hankel determinants attached to
 full-period nonvanishing pattern is not enough: the certificate must
 imply the offset-windowed, least-chain-head form at every wall
 anchor, separately for both signs and both prime-side ledgers, and
-retain ord_D(2) and the subgroup index -- L419's surviving shape.
+retain ord_D(2) and the subgroup index -- the shape L419's SHAPE
+UNIQUENESS clause records as surviving (unique only among tested
+forms; L419 is refuted as written, and its successor L568 asserts no
+uniqueness).
 
 **Implication direction: stronger per rung** (a certificate proves
 the bound at its rung outright). **Bridge obligations (named,

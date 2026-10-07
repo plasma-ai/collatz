@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T01:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:07:31Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/split_scale_repose
@@ -65,7 +65,9 @@ pigeonhole, unit-arbitrary.  Measured: bottom mean 9.0556 against
 **Lemma T1 (the transfer half; stated, two finite obligations).**  The
 full-modulus mass `lambda_pi` is computed by a position-dependent
 transfer-matrix product along the corner grammar (the same instrument as
-the restricted-digit shelf's Lemma 10.2, in the subshift generality the
+the Markov moment bound, Lemma 10.2 on printed page 34 of
+[[../library/maynard_2016_primes_restricted_digits/_index|Maynard's
+*Primes with restricted digits*]], in the subshift generality the
 grammar needs); the two finite spectral obligations are (O1) primitivity
 of the block product and (O2) a Birkhoff contraction bound with an
 absolute constant, both checkable per pattern family.  T1 is
@@ -83,7 +85,9 @@ DLOG-PROFILE LAW pins the gate exactly: from `G q = 3^{Delta+r} -
 
 -- verified exactly at every one of the fourteen decided rows, with the
 low residue NONZERO at every row (the hypothesis is never vacuous
-there; 2-adic valuations 0..5).  The units `u = +-1` sit at `s = 0`;
+there; 2-adic valuations 0..5); this fourteen-row check is
+author-recorded, and the retained evidence checks the 46075 row
+only.  The units `u = +-1` sit at `s = 0`;
 any admissible `c(s)` shape must blow up as `s -> 0` and be small at
 `s ~ Delta + r` -- a shape without `s`-dependence is excluded by the
 supercritical witness arithmetic (at the same `A_2` the untwisted unit
@@ -101,7 +105,8 @@ the 3-power enters the top factor ONLY through the carry word of
 `3^Delta h` across the `2^S` boundary -- the exact seam where this
 frame hands off to the carry-ledger genre.
 
-**The anchored-sweep decider (measured).**
+**The anchored-sweep decider (measured; author-recorded, outside the
+retained evidence).**
 Exhaustive residue sweeps of the full `A_2` multiset at both enumerable
 rows (4,194,304 and 16,777,216 words, every circular window of widths
 `q` and `2q`): max/mean occupancy 2.31 and 2.00 at 46075, 16.03 and
@@ -109,7 +114,7 @@ rows (4,194,304 and 16,777,216 words, every circular window of widths
 or below-mean.  Anchor-uniformity is measured TRUE at both rows, so the
 anchored/spatial-side alternative adds nothing beyond bookkeeping at
 this family; the frequency-side frame above retains the open estimate.
-No row-uniform anchored estimate exists in print (a frontier fact);
+No row-uniform anchored estimate is known to this corpus in print;
 Esseen's inequality is the mechanical bridge from this frame's measured
 quantity to the sup-over-anchors form, `+1`-blind and declared so.
 

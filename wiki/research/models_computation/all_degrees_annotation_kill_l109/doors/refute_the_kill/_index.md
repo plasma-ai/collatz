@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:08:28Z
 ---
 
 # research/models_computation/all_degrees_annotation_kill_l109/doors/refute_the_kill
@@ -63,9 +63,10 @@ One attack in this program drew blood historically: the Lemma E
 induction originally discarded identically-zero coefficients only
 implicitly, and the induction hypothesis could be invoked on a
 parameter count that no longer matched — repaired by the explicit
-pruning line now in [_proof.md](../../../../../theory/models_computation/L109_all_degrees_annotation_kill/_proof.md) (the lemma itself was
-independently re-proved true; Corollary E' and the application were
-unaffected). The door is walled: every certificate is a finite
-integer identity, the engine assertions are exact per witness, and
-the existence search's feasible cells are exactly the one-parameter
-scope carve-outs the statement already names.
+pruning line in [_proof.md](../../../../../theory/models_computation/L109_all_degrees_annotation_kill/_proof.md) (an independent re-proof,
+of which no record is retained, found the lemma itself true;
+Corollary E' and the application were unaffected). The door is
+walled: every certificate is a finite integer identity, the engine
+assertions are exact per witness, and the existence search's
+feasible cells are exactly the one-parameter scope carve-outs the
+statement already names.

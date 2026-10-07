@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T13:32:36Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:21Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/carry_prime_handoff_law
@@ -24,10 +24,14 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open (tier-0 vocabulary candidate; bounds nothing by
 itself).** Exact verification suite:
-`../finite_modulus_closure_wall/evidence/` (sections A/E/F/G of the
-congruence-forcing check script and its log — gcd equality, mod-3
-handoff, self-quenching on all 125,000 residues below 10^6, the p = 7
-no-quench witness, and the creature replay).
+`../finite_modulus_closure_wall/evidence/` (sections E/F/G/H of the
+congruence-forcing check script — gcd equality and the novelty menu,
+mod-3 handoff, self-quenching on genuine orbits and the empty two-hop
+both-pay prescription over all 125,000 mantissas m ≡ 7 (mod 8) below
+10^6, and the creature replay). The p = 7 no-quench witness (seed 87:
+hops `(3, 11) → (1, 19) → (3, 1)`, gap 3 both times, 7 dividing
+neither 11 nor 19) is stored in that folder's witness file and is not
+replayed by the script; no run log is retained there.
 
 **The law (candidate; THEOREM U mod p).** At every anchor hop
 `m'·2^{d'+g} = 3^d m + (2^g − 1)`

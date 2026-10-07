@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T16:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:13:52Z
 ---
 
 # research/models_computation/tag_system_equivalence_l17/doors/refute_the_simulation
@@ -51,8 +51,9 @@ off the reachable language would also surface. Run to ground: the
 steppers agree everywhere; the conventions block of the claim pins
 the one place the orderings could differ (words of length < 2,
 declared halted). The mirrored-production mutation control (P(a) =
-cb) shows the harness catches exactly this family of convention
-errors.
+cb), one of four mutated systems the harness must and does catch,
+shows it detects a production-orientation error of this kind; no
+mutation control perturbs the step order itself.
 
 **Attack 3 (composition and halt location).** Clause (iii) is where
 a simulation claim usually leaks: a halt strictly inside a segment,

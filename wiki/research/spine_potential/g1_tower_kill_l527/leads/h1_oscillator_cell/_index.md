@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-05T20:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/h1_oscillator_cell
@@ -36,7 +36,8 @@ and the inhabitant is a standing counterexample mine.** The witness
 construction is machine-verified by the committed probe
 ([evidence/main.py](evidence/main.py)); the depth-profile and
 H1-reading clauses rest on an unpreserved scratch check and are
-reconstruction-owing (below).
+reconstruction-owing (below), so the `H_K` half of the inhabitation
+rests on them at that standing.
 
 ## The witness (the H1 oscillator)
 
@@ -49,8 +50,11 @@ in `[1, 2)`. This gives `z_i ~ 0.585·a_i` (the last block has
 exact rational orbit that returns to `[1, 2)` after every block —
 forever, by the tuning rule. The run depths `a_i` double, so the depth
 ramp tends to infinity while the orbit value oscillates in a bounded
-band at every block boundary; the bare multiplier `3^{O_N} 2^{-N}` sits
-below 2 at every return, so the word is not DIV*.
+band at every block boundary. The block-end value is exactly
+`P_N(1 + S_N)` (L601's cylinder identity read at seed 1), so
+`P_N(1 + S_N) ∈ [1, 2)` cofinally and the word is not DIV*; the bare
+multiplier `3^{O_N} 2^{-N}`, at most that value, sits below 2 at every
+return.
 
 Clauses **reconstruction-owing** (the scratch check that recorded them
 is not preserved; no committed leg re-derives them — the obligation is
@@ -82,7 +86,9 @@ on the oscillator witness's first nine blocks).
 
 Any word-level lemma of the shape **"H1 ⟹ archimedean growth beyond
 limsup" is FALSE, witnessed** — the oscillator satisfies the depth-ramp
-hypothesis and returns to `[1, 2)` cofinally. Word-level strengthenings
+hypothesis and returns to `[1, 2)` cofinally; its H1 clause is
+reconstruction-owing (above), and the refutation rests on it at that
+standing. Word-level strengthenings
 of the recorded instruments must be tested against this witness before
 they are pursued.
 
@@ -98,9 +104,10 @@ fact for this cell.
 `python3 evidence/main.py` (exit 0 = green, runtime seconds)
 reconstructs the word exactly and checks: twelve blocks with
 `a_i = 4·2^i`; total length 25,971; every block-end value in `[1, 2)`
-by exact `Fraction` comparison; every gap return-tuned minimal (the
-value before the final halving is `>= 2`); the bare multiplier
-`3^{O_N} 2^{-N} < 2` at every block end (the not-DIV* reading); and a
+by exact `Fraction` comparison (the value `P_N(1 + S_N)`, so this is
+the not-DIV* witness); every gap return-tuned minimal (the value before
+the final halving is `>= 2`); the bare multiplier `3^{O_N} 2^{-N} < 2`
+at every block end (the script's "not-DIV* reading"); and a
 gap-widening mutation control that must fire. Ratios are printed as
 report lines only — no float decides a check.
 

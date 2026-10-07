@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:55Z
 ---
 
 # research/g2_divergence/c1/affine_filtration_growth_l163/doors/census_constancy
@@ -29,7 +29,12 @@ the same shape. Constancy is conjectured, not proved; L163
 guarantees nonemptiness of the growth, and its thinness remark
 explains why sweeps see few collisions (deciding bands of phase
 width about 2^(-m')/v) -- but nothing bounds the census from above
-or pins its membership.
+or pins its membership. The census figures are measured, not
+asserted: the `evidence/main.py` of
+[[theory/g2_divergence/c1/L163_affine_filtration_growth/_index|L163]]
+sweeps one box (x = 100003, full mode) and prints its count of
+colliding sigma_1 states as unasserted information, and the other
+swept boxes are not recorded on this page or on L163.
 
 **Why it is the sharpest target.** A proved constancy (or a proved
 census formula) would be the first UNIFORM statement about how the

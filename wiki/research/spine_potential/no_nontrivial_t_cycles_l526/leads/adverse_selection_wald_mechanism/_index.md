@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T13:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:26Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/adverse_selection_wald_mechanism
@@ -39,7 +39,9 @@ return-time census path]], filed as a LEAD beside that route --
 deliberately not a route of its own: its chain to the kill is the census
 path's chain, and what is distinct here is the cost mechanism, not a
 mechanism of exclusion. An instrument for the census route.
-Tier-0 throughout.
+Tier-0 throughout. Corrected 2026-10-07: the word-descent cut was
+attributed to L619, which supplies only the budget predicate and
+excludes the descent branch from its statement.
 
 The bar this serves, as the routes shelf states it: the whole-window
 kill is a finite computation with a rigorous cost bracket of
@@ -55,17 +57,19 @@ whole-window computation currently leans on sampling.
 
 Model: depth-h census classes are parity words of length h
 ([[theory/g0_cycles/L118_joint_local_blindness/_index|L118]](A) dictionary,
-tier 0); class measure fair iid bits; kills the EXACT pair of
-[[theory/g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619]] (tier 0):
-word-descent 2^k > 3^{f_k}, and the budget inequality with its exact
-integer recursion and threshold (D+1)/t_0 = 0.533916916026502614...
+tier 0); class measure fair iid bits; kills the EXACT pair of the
+census sieve: word-descent 2^k > 3^{f_k} (the implemented descent cut,
+which L619 expressly does not cover), and the budget inequality of
+[[theory/g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619]] (tier 0)
+with its exact integer recursion and threshold
+(D+1)/t_0 = 0.533916916026502614...
 
 - **Survivors tilt to the cycle density.** Conditioned on surviving both
   cuts to depth h, the empirical odd-share of the prefix descends
   0.752 / 0.720 / 0.691 at h = 25/40/70 toward the Cramer tilt
-  p* = 1/log2(3) = 0.6309 -- exactly the corner cell's own odd density
-  K/A. Survivors are walks Doob-conditioned to look locally like cycle
-  words.
+  p* = 1/log2(3) = 0.6309 -- the corner cell's own odd density K/A to
+  within 2.5 x 10^-43. Survivors are walks Doob-conditioned to look
+  locally like cycle words.
 - **Survivor height is a budget-reweighted meander.** E[v_h | survive]
   (bits) measured 4.79 / 5.68 / 6.68 at h = 25/40/70 against the free
   Brownian-meander law sigma* sqrt(pi h / 2) = 4.79 / 6.06 / 8.02 with
@@ -227,13 +231,13 @@ f = 1249) has 2000-th root > 19/10. So the certified finite local
 ratios UNDER-estimate the eventual rate and are still climbing at
 h = 120 -- the old re-estimation direction ("upward") was right and
 terminates at mu. The stretched-exponential finite-size shape
-N_h ~ C mu^h 2^{-c sqrt(h)} is refuted: at c = 0.87 it predicts
-one-step ratios 1.8617 at h = 60 and 1.8803 at h = 120, both strictly
-below the certified lower endpoints 1.8745 and 1.9003, and the proved
-lower bound forces a polynomial, not stretched-exponential,
-prefactor. (The prefactor's exact order is open; nothing here is a
-monotonicity claim about per-level ratios, which are not monotone:
-M_1 = 2 exceeds mu.)
+N_h ~ C mu^h 2^{-c sqrt(h)} is refuted: at c = 0.87 its one-step
+ratios are certified to be at most 1.8617 at h = 60 and 1.8803 at
+h = 120, both strictly below the certified lower endpoints 1.8745
+and 1.9003, and the proved lower bound forces a polynomial, not
+stretched-exponential, prefactor. (The prefactor's exact order is
+open; nothing here is a monotonicity claim about per-level ratios,
+which are not monotone: M_1 = 2 exceeds mu.)
 
 **The entropy-cone sentence is withdrawn.** The exponent 0.8477509
 cannot cap total N_h: H_2(p*) > 0.9499555 (certified), and the

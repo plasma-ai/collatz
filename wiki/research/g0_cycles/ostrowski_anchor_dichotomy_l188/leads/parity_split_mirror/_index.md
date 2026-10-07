@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:46Z
 ---
 
 # research/g0_cycles/ostrowski_anchor_dichotomy_l188/leads/parity_split_mirror
@@ -39,12 +39,14 @@ kills stack against the corner]], and so chains toward G0
 shell whose cycle mathematics lives in this area's chapter]]); the
 residue terrain under those cells is the target
 [[theory/g0_cycles/_index|the g0_cycles chapter names M92+ -- the
-one-bit-slack integrality statement at the corner cell]]. A first
+named residue at the m = 92 corner cell whose proof would close
+m = 92 below the brute-force price]]. A first
 concrete consumer is already named on the claim:
 [[research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors/f_bound_deep_regime/_index|L270's
 f_bound_deep_regime door demands convergent-gap control on the
 near-critical cells of log2 3, and those cells are two-sided]] --
-whoever takes that route needs the mirror first.
+whoever prices those cells with this claim's sharp floors needs the
+mirror first.
 
 **What it rests on.** Three recorded pieces, each read at its own
 page's strength:
@@ -59,16 +61,19 @@ page's strength:
   pre-sorted onto opposite parity classes of one record ladder.
 - [[theory/g1_tower/L217_ostrowski_battery_negative/_index|L217's twin table
   resolves all 49 sign-twin pairs with first-diff/k1 in [1, 17/8],
-  both ends realized]]: the two sides' first-entrance depths are
-  locked pair by pair inside a factor-~2 band -- a quantitative
+  both ends realized]]: the Ostrowski digit expansions of the two
+  sides' offsets first differ, pair by pair, at an index between k1
+  and (17/8) k1 -- the ~2 k1 magnitude-split band, a quantitative
   handle the mirror theory must reproduce, already computed.
 - [[theory/g0_cycles/L188_ostrowski_anchor_dichotomy/evidence/_index|This
   claim's own two-sided rung-15601 census already exhibits both rays:
-  15 left (below-side) hits on the q_8-reflection ray with the
-  reflection identity verified per hit, 10 right (above-side) hits at
+  besides the rung, 15 left hits 15601 - 665 j on the
+  q_8-reflection ray (offsets by the below-side denominator q_8 = 665)
+  with the reflection identity verified per hit, and 10 right hits at
   offsets 306 + 665 t on the q_7 + t q_8 ray with additive margins]]:
-  the below-side data is recorded in this claim's evidence, waiting
-  for its floor theory.
+  every hit has a small above-side margin, but the left hits' offsets
+  are below-side data, recorded in this claim's evidence and waiting
+  for their floor theory.
 
 **One dichotomy, two areas.** The parity split IS this claim's
 above/below-side dichotomy. Here the above-side margin
@@ -85,8 +90,8 @@ entries are exactly the objects the mirror theory owes -- even-index
 convergent combinations attaining below-side floors. The census's
 two rays say the same thing at rung scale: the right hits sit on the
 q_7 + t q_8 ray the support theorem predicts, and the left hits sit
-on the reflection ray, already the shape the mirrored support
-theorem would have to predict.
+on the reflection ray, whose offsets 665 j are the shape the
+mirrored support theorem would have to predict.
 
 **Fences.** Three, each load-bearing. First, navigation only: L217's
 geography is bookkeeping -- its own page says the headline facts are
@@ -111,11 +116,12 @@ even-anchor dichotomy, floors indexed by the even ladder, exactly
 attained by even-index convergent-difference witnesses -- and verify
 it against the two recorded data sets: L217's 49-pair twin table
 (the mirrored floors must reproduce the [1, 17/8] first-diff/k1 band
-pair by pair) and this claim's rung-15601 census (the 15 left hits
-must be exactly the mirrored support theorem's hit set, margins
-exactly additive). A route files when the mirrored statement stands
-written with its witness identities; the lead dies if the even-stack
-argument provably fails to close symmetrically -- say the wrap
+pair by pair) and this claim's rung-15601 census (the offsets of
+the 15 left hits must be exactly the mirrored support theorem's hit
+set at the matching bar, margins exactly additive). A route files
+when the mirrored statement stands written with its witness
+identities; the lead dies if the even-stack argument provably
+fails to close symmetrically -- say the wrap
 branch of the window lemma survives on the below side -- and that
 failure would itself belong on the door as the sharpened
 obstruction.

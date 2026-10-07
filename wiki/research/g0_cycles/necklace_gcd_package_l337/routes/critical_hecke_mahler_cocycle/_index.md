@@ -4,13 +4,14 @@ desc: |
   Dead route: the standard-word rho ladder is an exact
   phase-corrected finite boundary sum with a proved critical-boundary
   asymptotic, but the corpus already holds the deviation-block
-  machinery this rests on, and the CF route's open legs ask for rung
-  availability and intercept timing, not coefficient size.
+  machinery this rests on, and the CF route's legs asked for rung
+  availability and intercept timing, not coefficient size (L583
+  dissolves both with no sharper coefficient estimate).
 tags: []
 sources: []
 status: dead
 created: 2026-07-26T09:23:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:13Z
 ---
 
 # research/g0_cycles/necklace_gcd_package_l337/routes/critical_hecke_mahler_cocycle
@@ -93,10 +94,21 @@ theorem brackets do not pin the constant (they give a window of
 width about 2.5), but its deviation-block closed form makes the
 limit a short corollary of machinery the corpus already holds at
 tier 0 (L363 read tier 1 until 2026-09-18, when it was lowered).
-Second, and decisively, L261's open leg G2'-Z asks for (R-a) rung
-availability past the certified ladder and (R-b) uniform-intercept
-timing; neither is a statement about the size of one coefficient, and
-no rewrite of rho_j supplies supply or timing data. Two tempting
+Second, and decisively, L261's statement names the open leg G2'-Z,
+refined into (R-a) rung availability past the certified ladder and
+(R-b) uniform-intercept timing; neither is a statement about the size
+of one coefficient, and no rewrite of rho_j supplies supply or timing
+data. The leg has since been re-scoped (see
+[[research/wall/wallb/d1/cf_ladder_l261/doors/g2z_all_scale/_index|g2z_all_scale]]):
+the tail-level sentence is proved by
+[[theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]] (tier 0),
+and the values form is carried at every scale and intercept by
+[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
+(tier 0), where (R-a) and (R-b) are dissolved, not proved; the
+coefficient bound its Theorem C consumes is L363's crude
+all-rotation budget c_max < q 3^q, so no sharper coefficient estimate
+is asked for, what remains there is refinement only, and the reason
+stands. Two tempting
 sharpenings die on the ladder itself: the unphased comparison
 e(n) = max{j : 3^j <= 2^n} and a single autonomous substitution
 both fail first at j = 3, where the partial quotient becomes 2

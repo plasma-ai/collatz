@@ -5,14 +5,15 @@ desc: |
   allocates Ax3's full C2 N^(1/2) slack to every heavy itinerary
   word, inflating the heavy mass past the claimed density. Walled by
   the proof's own counting: at fixed depth the slack totals o(N),
-  and at growing depth Ax3's k <= (1/2) log2 N restriction caps the
-  word count, so the slack mass is O(N^0.85) -- the depth
-  restriction is load-bearing and no member of A can beat the bound.
+  and part (ii) counts at depth k* = ceil((7/20) log2 N), inside
+  Ax3's k <= (1/2) log2 N range, where at most 2 N^(7/20) words
+  carry slack, so the slack mass is O(N^0.85) -- no member of A can
+  beat the bound.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:35Z
 ---
 
 # research/g2_divergence/b2/class_a_statistics_l32/doors/c2_slack_allocation
@@ -35,19 +36,22 @@ cap and, with it, both parts of the theorem.
 **The wall.** The attack dies twice, once per part. In part (i) the
 depth k is FIXED as N -> infinity, so the slack term is
 O_k(N^(1/2)) = o(N) and the density cap exp(-k/200) survives any
-allocation. In part (ii) the depth grows (k* ~ 0.35 log2 N), and there
-the allocation runs into Ax3's own depth restriction
-k <= (1/2) log2 N: it forces 2^{k*} <= 2 N^(7/20), so the slack mass is
-at most 2 C2 N^(7/20 + 1/2) = 2 C2 N^(0.85) = o(N). The restriction is
-therefore load-bearing, and it is carried through both parts (part (i)
-counts only at N >= 4^k; part (ii) checks k* <= (1/2) log2 N for
-N >= 2^7). No member of class A can realize the inflated mass.
+allocation. In part (ii) the depth grows: the proof counts at
+k* = ceil((7/20) log2 N), so at most 2^{k*} <= 2 N^(7/20) words carry
+slack and the slack mass is at most
+2 C2 N^(7/20 + 1/2) = 2 C2 N^(0.85) = o(N).
+That cap comes from the proof's choice of depth (with the factor
+exp(-k*/200) <= 1 dropped), not from Ax3's depth restriction
+k <= (1/2) log2 N, which the proof only has to stay inside: part (i)
+counts only at N >= 4^k, and part (ii) checks k* <= (1/2) log2 N for
+N >= 2^7. No member of class A can realize the inflated mass.
 
 **What survives the wall.** The attack calibrates the axioms: the
 N^(1/2) slack is exactly big enough to admit the area's sparse-witness
 constructions (a planted ray contributes O(log N) word-count mass --
 inside the budget) and exactly too small to fake bulk statistics. The
 door's design also shows where a REAL boundary lies: a class defined
-with Ax3 slack o(N^(1/2)) replaced by O(1) is strictly smaller, and its
-divergence question is open -- that question lives as a door on L49
-(two-track witness), whose family quantifies the slack.
+with Ax3's N^(1/2) slack replaced by O(1) is strictly smaller, and its
+divergence question is open in one case, an aperiodic-itinerary
+divergent member -- that question lives as a door on L49 (two-track
+witness), whose family quantifies the slack.

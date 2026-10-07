@@ -1,19 +1,20 @@
 ---
 name: research/models_computation/polynomial_trajectory_impossibility_l90/doors/escape_the_trajectory_class
 desc: |
-  Dormant door: the exact residual gap outside the killed class —
-  non-integer growth exponents, super-polynomial forms, polynomial
-  pieces keyed on unbounded 2-adic data (not a finite-modulus
-  form), lexicographic/ordinal-valued targets, and measures whose
-  trajectories do not factor through Q>=0. Surviving per-step or MS
-  boundary shapes must consume unbounded 2-adic data or genuine
-  non-polynomial growth; no candidate is formulated to
-  decision-ready shape.
+  Dormant door: the residual gap outside the exactly bounded killed
+  class — non-integer growth exponents, super-polynomial forms,
+  polynomial pieces keyed on unbounded 2-adic data (not a
+  finite-modulus form), lexicographic/ordinal-valued targets, and
+  measures whose trajectories do not factor through Q>=0. Surviving
+  per-step or MS boundary shapes must consume data no fixed modulus
+  captures (unbounded 2-adic keying, for one), genuine
+  non-polynomial growth, or values that do not factor through Q>=0;
+  no candidate is formulated to decision-ready shape.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T18:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:07Z
 ---
 
 # research/models_computation/polynomial_trajectory_impossibility_l90/doors/escape_the_trajectory_class
@@ -27,7 +28,7 @@ updated: 2026-09-05T00:54:50Z
 **What survives the kill.** The claim's boundary is exact: one
 fixed modulus, finitely many residue classes, polynomial pieces of
 bounded degree, values factoring through Q_{>=0}. Everything
-outside remains live:
+outside remains live; the known shapes are:
 
 - Non-integer growth exponents (t(n) ~ n^alpha, alpha not in N)
   and exponential or otherwise super-polynomial forms.
@@ -48,9 +49,9 @@ outside remains live:
 
 **Why the door matters.** Through K3' the same boundary shapes the
 macro-step search: MS boundary trajectories must be
-non-POLYNOMIAL, so the candidate shapes for a surviving
-certificate are exactly the list above, restricted to boundary
-values. A push on this door means formulating one of these shapes
-to decision-ready form (a finite parameterization with a soundness
-argument) and running the corresponding harness; none
-exists at that standard.
+non-POLYNOMIAL, so a surviving certificate's boundary trajectory
+lies outside the killed class: one of the shapes above, or another
+form no fixed modulus captures. A push on this door means
+formulating one of these shapes to decision-ready form (a finite
+parameterization with a soundness argument) and running the
+corresponding harness; none exists at that standard.

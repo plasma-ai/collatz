@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T22:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:57:06Z
 ---
 
 # research/wall/adelic/adelic_dichotomy_void_l218/doors/two_three_adic_leverage
@@ -46,10 +46,13 @@ or the archimedean window through the residue reformulation.
 **Bounds versus identities (the calibration).** The quantitative
 gap between the best p-adic transcendence bounds and the identities
 they would replace, at the corner exponent q' (the m = 92 wedge
-pair's odd-step count): a published rational two-term p-adic bound
+pair's odd-step count, q' = 205632218873398596256 on
+[[theory/wall/adelic/L221_deep_agreement_rigidity/_index|L221]], with
+v2(q') = 5): a published rational two-term p-adic bound
 of Yu type, instantiated at p = 2 on v2(3^{q'} - 1), allows a
-valuation as large as ~1.87e13 (literature figure, quoted as
-tabulated in the secondary source, not re-derived); the exact value
+valuation as large as ~1.87e13 (a literature figure from a secondary
+source this page does not identify; not re-derived and not checked
+here); the exact value
 by the LTE ruler is v2(q') + 2 = 7. Overshoot factor ~2.7e12 on a
 two-term form — and on the K-term expanded cycle form the Yu-type
 prefactor alone is (16e)^{2(K+1)} ~ 2^{2.24e21}, vacuous, while the

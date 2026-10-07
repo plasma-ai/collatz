@@ -14,7 +14,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-29T18:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:15:28Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/banach_tarski_mean_channel
@@ -43,10 +43,13 @@ zero bits about divergence. The existence facts are classical functional
 analysis — no novelty is claimed for them; the obstruction framing against
 this shelf is the record.
 
-**The residue.** The only mean-form statement equivalent to no-divergence
-is basin-anchored ("some such mean gives the basin of 1 mass 0"), and the
-basin is not an arithmetically named set — the criterion is a rename of
-the conjecture through the set it would prove things about. This extends
+**The residue.** The only mean-form criterion for divergence is
+basin-anchored (a divergent orbit exists iff some such mean gives the
+eventually periodic integers, the union of the cycle basins, mass 0;
+with the basin of 1 alone the same criterion detects a nontrivial cycle
+as well, so it negates the whole conjecture, not L529), and that set is
+not an arithmetically named set — the criterion is a rename of the
+conjecture through the set it would prove things about. This extends
 the recorded measure-class gravestone (Haar-co-null certificates on the
 wrong side) to the finitely-additive channel on `Z_{>=1}` itself.
 

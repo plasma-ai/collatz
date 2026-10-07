@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:07Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/leads/composed_floor_program
@@ -27,6 +27,8 @@ updated: 2026-09-05T00:54:50Z
 that each stand on their own card; the load-bearing quotes are read
 off the live corpus pages and the held sources, the literature
 values are tier-0 context, and nothing here asserts standing.
+Corrected 2026-10-07: link 2's rung depth and L104 locator, link
+3's Theorem 1.2 caveats, and link 4's premise wording.
 
 **Where it points.** Four links raise the certified bad-set floor
 past the in-house fence AND extend the effective floor's coverage
@@ -62,16 +64,18 @@ the exponent and the scope:
   [[research/g2_divergence/b1/b_floor_theta4_l191/leads/tree_search_fence_bypass/_index|The
   fence-bypass lead on L191]]: the Applegate-Lagarias tree-search
   format carries no advanced-term truncation toll, so an in-tree
-  exact re-derivation of a depth ~25-30 minorant rung (printed
-  gamma*_30 = 0.654717 in the held part I) beats the best certified
-  counting rung --
+  exact re-derivation of a depth 28-30 minorant rung (Table 3.1 of
+  the held part I, printed p. 423, prints gamma*_28 = 0.643504
+  through gamma*_30 = 0.654717; gamma*_27 = 0.636608 falls short)
+  beats the best certified counting rung --
   [[theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149's 41/64 =
   0.640625]], whose k >= 5 tail is fenced at
   [[research/g2_divergence/b1/kl_ladder_rung4_l149/doors/rung_five_and_the_fence/_index|the
   rung_five_and_the_fence door]] in the truncated congruence-cover
   format only -- and joins through the same two-line Step 4' that
-  [[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104's Remark
-  1 pre-authorizes for every new rung]], with
+  [[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104
+  runs at 27/64, whose card holds every future rung to the same
+  even-root interface check]], with
   [[theory/g2_divergence/b1/L191_b_floor_theta4/_index|L191's roadmap
   stating any rung above 41/64 lifts by the same pre-authorized
   Step 4']] and
@@ -84,10 +88,15 @@ the exponent and the scope:
   [[research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index|The
   tree-search cycle-root sibling]]: Theorem 1.2 (pi_a(x) >= c_a
   x^{0.65} for all x >= |a| and every a != 0 mod 3, no cycle
-  condition) plus the p. 417 off-cycle re-anchoring step -- both in
-  the held part I -- remove the B_div-only conditionality of this
-  claim's effective leg at the 0.65 exponent grade: cycle roots
-  pass the mod-3 hypothesis by
+  condition; pi_a counts signed integers n with |n| <= x, and c_a
+  is asserted positive with no value or effectivity qualifier)
+  plus the p. 417 off-cycle re-anchoring step in the proof of
+  Theorem 2.1's lower bound (2.15) -- both in the held part I --
+  would remove the B_div-only conditionality of this claim's
+  effective leg at the 0.65 exponent grade, once the
+  signed-to-positive counting bridge and an effective constant are
+  supplied, which the library's Theorem 1.2 extraction records as
+  owed: cycle roots pass the mod-3 hypothesis by
   [[theory/g0_cycles/L77_cycle_valuation_balance/_index|L77's p = 3
   corollary (no element of any T-cycle is divisible by 3)]], and
   the pinch then covers B = B_div ∪ B_cyc. This instantiates from
@@ -98,12 +107,15 @@ the exponent and the scope:
   [[research/g2_divergence/b1/bad_set_structure_l9/leads/alien_tree_majorant/_index|The
   alien-tree majorant lead on L9]]: the majorant half of the same
   paper bounds alien trees from ABOVE at level-count grade (Theorem
-  2.1's upper inequality; Table 2.2's g^+(30) = 1.358386, so level
-  counts below (1.359)^k for all sufficiently large k and every
-  root a != 0 mod 3), supplying a candidate for piece (1) of
+  2.1's upper inequality; Table 2.2's g^+(30) = 1.358386, so, as
+  Theorem 1.1 states, level counts are at most (1.358386)^k for
+  all sufficiently large k and every root a != 0 mod 3), supplying
+  a candidate for piece (1) of
   [[research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|L9's
-  re-aimed density-zero door]] and correcting its premise sentence
-  ("nothing bounds alien trees from ABOVE").
+  re-aimed density-zero door]] and contradicting its former premise
+  sentence ("nothing bounds alien trees from ABOVE"), which the door
+  has since narrowed to the summable counting-function bound it
+  needs.
 
 One rider, tracking only:
 [[research/g2_divergence/b1/asymptotic_size_floor_l83/leads/ccchallenge_pipeline/_index|the
@@ -118,13 +130,13 @@ density_clash door, the terminal target the size-floor family
 exists to serve]], feeding the G2' front through
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528, the
 G2' kill shell whose body names density facts as what a killer
-consumes as ammunition]] -- gets a certified floor family at
+consumes as ammunition]] -- would get a certified floor family at
 0.6547-grade exponent covering the whole bad set, with the harness,
 the format, and the coverage each named in a different candidate.
 Hardening rides with it: the same k = 3 certificate upgrades the
 K-L separation consequence of
 [[theory/wall/format/L175_windowed_format_infeasibility/_index|L175, the
-tier-0 wall row whose separation consequence today is arithmetic on
+tier-0 wall row whose separation consequence is arithmetic on
 a quoted literature constant]] from arithmetic-on-a-quote toward
 certificate-vs-certificate.
 
@@ -132,8 +144,8 @@ certificate-vs-certificate.
 carrying its own endpoint quotes and honesty notes, and the two
 held sources, tier-0 context throughout: I. Krasikov and J. C.
 Lagarias, "Bounds for the 3x+1 problem using difference
-inequalities", Acta Arith. 109 (2003) 237-258 (arXiv:math/0205002)
---
+inequalities", Acta Arith. 109 (2003) 237-258, held as the
+arXiv:math/0205002v1 preprint of 2002 --
 [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
 held source on the analytic shelf]] -- and David Applegate and
 Jeffrey C. Lagarias, "Density bounds for the 3x+1 problem. I.
@@ -156,8 +168,8 @@ the reconstructed K-L k = 3 system first (cheapest, and three
 consumers wait on it); then port A-L I's minorant vector and Lemma
 3.1 optimization at one depth with certified exponent above 41/64
 into exact rationals and fire L191's pre-authorized Step 4'; then
-file the B_cyc extension and the L9 premise correction citing the
-held PDF. Any one executed link is that link's own promotion to
+file the B_cyc extension and the L9 door's citation of the
+majorant half, citing the held PDF. Any one executed link is that link's own promotion to
 route; the composition sharpens as each lands.
 
 **Fences.** Navigation and possibility only: nothing consumed, no

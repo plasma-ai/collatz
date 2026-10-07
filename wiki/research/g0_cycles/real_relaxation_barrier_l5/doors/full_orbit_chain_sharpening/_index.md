@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T17:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:37Z
 ---
 
 # research/g0_cycles/real_relaxation_barrier_l5/doors/full_orbit_chain_sharpening
@@ -23,8 +23,9 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.**
 
-**The question.** The barrier proved here retains only the product
-identity, the floor, and true size bounds. The stronger barrier with
+**The question.** The barrier of
+[[theory/g0_cycles/L5_real_relaxation_barrier/_index|L5]] retains only the
+product identity, the floor, and true size bounds. The stronger barrier with
 the full real *orbit chain* retained — a prescribed parity word v,
 with all n rotations of the forced real solution
 x(σ^i v) = rho(σ^i v)/(2^n − 3^k) required ≥ B — is not proved.
@@ -33,8 +34,9 @@ all rotations comparable, the barrier extends to proofs using the
 full real chain structure; if some rotation always dips below every
 floor for large k, *that* dip is itself a new exclusion mechanism.
 
-**Proved state.** At record rungs (the upper-convergent pairs where
-near-misses concentrate) the dip branch is closed by the proved
+**Proved state.** At record rungs (L46's above-side
+convergent/semiconvergent ladder, where near-misses concentrate) the
+dip branch is closed by the proved
 tier-0 [[theory/g0_cycles/L86_rung_word_octave_law/_index|L86]], the
 rung-word octave law: its clauses (ii)-(vi) pin the whole rotation
 orbit of the rung word's rational cycle to the octave

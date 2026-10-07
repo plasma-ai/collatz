@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:49:09Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/leads/amazing_matrix_carry_null
@@ -36,11 +36,12 @@ American Mathematical Monthly 116 (2009), 788-803, identify that matrix with
 the descent process of repeated riffle shuffles and make the convergence
 rates explicit.  The Syracuse odd step is one such addition per step: the
 two-summand sum \(2x_i+(x_i+1)=3x_i+1\), whose carry count \(c_i\) is the
-statistic [[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]] pins
-in the exact per-step ledger \(s_2(x_{i+1})=2s_2(x_i)+1-t_i-c_i\) and bounds
-in the Kummer gauge at bounded depth
+statistic [[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]] (tier 0)
+pins in the exact per-step ledger \(s_2(x_{i+1})=2s_2(x_i)+1-t_i-c_i\) and,
+in its clause (b), bounds in the Kummer gauge at bounded depth
 (\(\limsup_n n^{-1}\sum_{i<n}(s_2(x_i)-c_i)\le B-0.415\) when
-\(t_i\le B\)).  At the instance the ledger consumes -- base 2, two summands
+\(t_i\le B\)); that Cesaro bound is quoted on L541 at author-recorded
+standing, with no proof filed in this repository.  At the instance the ledger consumes -- base 2, two summands
 -- the null chain lives on \(\{0,1\}\) with stationary law \((1/2,1/2)\) and
 spectral gap \(1/2\): under the iid-digit null, carry columns come at
 density one half with geometric decorrelation.  Cited as literature: tier-0

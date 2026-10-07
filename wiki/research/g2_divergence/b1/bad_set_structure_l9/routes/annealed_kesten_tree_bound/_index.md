@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dead
 created: 2026-07-26T09:23:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:24Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9/routes/annealed_kesten_tree_bound
@@ -40,10 +40,13 @@ this is ((0, 1/2), (1, 1/2)) with characteristic polynomial
 predicting a killed within-window count of order x/m. (The family
 has a second unit root at kappa = 2, whose quadratic scaling cannot
 give the door's linear-in-x inequality.) Exact rational evaluation
-of the surrogate's killed population confirms the linear scale, with
-constants near 2.27 x/m at root 5 and 2.59 x/m at root 17, flat
-across two decades of x (evidence/main.py; exit 0 = the model
-computation reproduces and the obstruction tests below hold).
+of the surrogate's killed population, truncated at 800 generations
+with the remaining generation mass reported, gives the linear scale,
+with constants near 2.27 x/m at root 5 and 2.59 x/m at root 17, flat
+across two decades of x (evidence/main.py; exit 0 asserts the gate
+rates, the matrix algebra and a classification with no unresolved
+trajectory, while these constants and the excursion share below are
+reported in its output, not asserted).
 
 **Why it cannot close the door.**
 [[research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|The

@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T03:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:03Z
 ---
 
 # research/wall/wallb/d2_d3/beyond_horizon_l200/doors/intermediate_growth
@@ -25,11 +25,15 @@ in log2 x (so c = 1 in rate, with an unbounded additive excess).
 **Status: dormant.** No such schedule is registered at this door,
 and no result — verdict or vacuity — is filed for the band. The row
 fixes the entry duty rather than an open problem: by the budget law
-(L199) the excess h(x) steps lie beyond what any residue class can
-pin, so a registration must first locate itself against the budget —
-say which of its claims survive on the pinnable prefix and which
-ride the unpinnable excess. Any schedule with
-k(x) - log2 x -> +infinity inherits L200's vacuity verdict on the
-excess steps outright; slower unbounded excess must argue its own
-access. The band wakes only if a registration arrives carrying that
-analysis.
+(L199) the excess h(x) steps lie beyond what any residue class with
+guaranteed population at the scale can pin, so a registration must
+first locate itself against the budget — say which of its claims
+survive on the pinnable prefix and which ride the unpinnable excess.
+L200's inheritance clause transfers only that budget law: any
+schedule with k(x) - log2 x -> +infinity outruns every fixed class's
+pinned budget on its excess steps. L200's vacuity verdict itself is
+proved at c = 2 only, and it excludes neither sporadic families nor
+symbolic responses along them. An excess that is unbounded without
+tending to infinity stays bounded along some scales and must argue
+its own access there. The band wakes only if a registration arrives
+carrying that analysis.

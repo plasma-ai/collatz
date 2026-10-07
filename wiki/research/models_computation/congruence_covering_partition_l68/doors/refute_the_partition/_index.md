@@ -8,12 +8,14 @@ desc: |
   the P1-P4 mathematics under its own legs while refuting two
   statement wordings -- the lo quantification and the layer-1
   identity -- both repaired at source, the two refuting legs now
-  permanent evidence legs. The attack surface is cataloged here.
+  permanent evidence legs. Neither caught the piece-clause gloss a
+  graded review of 2026-09-18 refuted. The attack surface is
+  cataloged here.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:30:00Z
-updated: 2026-10-07T20:06:27Z
+updated: 2026-10-07T21:09:46Z
 ---
 
 # research/models_computation/congruence_covering_partition_l68/doors/refute_the_partition
@@ -49,16 +51,19 @@ a fresh attacker should re-probe:
   from-scratch drift test on all 2^k residue words, m = 3, k <= 12
   -- exact language equality.
 - **Layer-2 recount**: the b = +1 folded threshold maximum (exactly
-  1) regenerated; the 1,755-piece inventory independently recounted;
-  the first witness verified semantically.
+  1) regenerated; the 1,755 count then stated as the (3, -1) piece
+  inventory independently recounted (it counts the pairs with
+  U >= 1; only 48 of them are pieces, as the graded review of
+  2026-09-18 found); the first witness verified semantically.
 - **Staircase re-derivation** from 2^(j-1) <= m^a < 2^j, both rigs.
 
 **What fell (first attack).** The one defect found was
 statement-level, not mathematical: an ancillary clause claiming
-N3(19)/N3(21)/N3(22) as NEW values, when the recorded k <= 40
-survivor table (the data of
-[[theory/models_computation/L21_fixed_level_obstruction/_index|L21]])
-already contained them. Nothing
+N3(19)/N3(21)/N3(22) as NEW values, when the survivor DP of
+[[theory/models_computation/L21_fixed_level_obstruction/_index|L21]]
+already computes N3(k) for every k <= 40 (L21's card pins only
+N3(20) and N3(40); the grade of the `refutation_review_2/` record
+observes that no card pins N3(21) or N3(22)). Nothing
 downstream consumed the novelty clause. L68's statement
 carries the repair -- the values are stated as enumeration-grade and
 automaton-grade CONFIRMATIONS.
@@ -96,8 +101,15 @@ minimization k <= 22, sign extension to k = 16):
   permanent evidence leg.
 
 Neither wording defect was consumed downstream (the significance
-moral was restated at the counts level). A fresh attacker's best
-remaining entry points are the encoding boundary (fixed-length
-residue words versus canonical encodings -- exactly the confusion
-the conventions block rules out) and the |ND_k|min growth question,
-which is finite data with no growth argument behind it.
+moral was restated at the counts level). Neither attack caught
+that the piece count never asked whether the interval [1, U] meets
+the class: the graded refutation-charge review of 2026-09-18,
+retained under L68's `evidence/verify/refutation_review/`, refuted
+the (3, -1) piece-inventory clause as stated (1,755 counted the
+pairs with U >= 1; 48 have a dipping member), and the clause
+repaired after it is the text the `refutation_review_2/` record
+accepted. A fresh attacker's best remaining entry points are the
+encoding boundary (fixed-length residue words versus canonical
+encodings -- exactly the confusion the conventions block rules out)
+and the |ND_k|min growth question, which is finite data with no
+growth argument behind it.

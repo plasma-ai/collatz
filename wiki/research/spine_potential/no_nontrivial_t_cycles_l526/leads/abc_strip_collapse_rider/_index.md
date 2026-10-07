@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T03:28:07Z
-updated: 2026-10-07T20:07:10Z
+updated: 2026-10-07T21:16:24Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider
@@ -51,9 +51,9 @@ fences overstates it:
   2^71 floor excludes K ≤ 406; at c_η = 10^{-100} the excluded range is
   empty. Only an EFFECTIVE abc surrogate (an explicit constant at one fixed
   η) yields a numerical range.
-- **Dominated asymptotically by held arithmetic.**
-  [[theory/wall/foundations/_index|The wall's]] consumed Rhin measure (L328, tier 1
-  read live) already gives the unconditional polynomial-loss bound
+- **Dominated asymptotically by held arithmetic.** The consumed Rhin
+  measure ([[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]],
+  tier 1 read live) already gives the unconditional polynomial-loss bound
   T < 540 · K^{13.3}; every fixed-η abc bound is exponential in K and loses
   to it from some K on (K = 829 at the illustrative constants). The rider
   never strengthens the held carrier asymptotically; its only potential
@@ -69,10 +69,11 @@ fences overstates it:
 - **The published anchor is a genre anchor, not a warrant.** The one
   refereed abc-to-Collatz conditional (Rozier, Experimental Mathematics
   2025; arXiv:2306.15284) proves a non-effective bound for the
-  all-but-one-odd finite-sequence stratum only; a 542-line audit of its
-  primary source (evidence/literature_note.md) confirms it does not state
-  the all-cell (A, K, Δ, T) inequality. The all-cell form above is filed on
-  its own derivation; its novelty is checked against that one paper only.
+  all-but-one-odd finite-sequence stratum only; a scope audit of its
+  primary TeX source, arXiv v2 (evidence/literature_note.md), confirms
+  it does not state the all-cell (A, K, Δ, T) inequality. The all-cell
+  form above is filed on its own derivation; its novelty is checked
+  against that one paper only.
 
 What would sharpen it: an explicit abc constant at one fixed η compared
 against the Rhin bound on a nonempty unexcluded range — until then the rider

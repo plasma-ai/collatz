@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T05:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:22Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/doors/leg_b_glue
@@ -20,10 +20,11 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**The gap, exactly.** Legs (a) and (c) cite finished theorems whole.
-Leg (b) is two-case, and its second case is this row's own argument:
-on each of a fixed ratio's <= 217 exceptional O values (THEOREM
-PW-2, [[theory/g1_tower/L381_u2_collar/_index|L381]]), the window form
+**The gap, exactly.** Leg (c) cites a finished theorem whole; leg (a)
+cites L377 whole but rides L426, an open composition row, as posed,
+not as proved. Leg (b) is two-case, and its second case is this
+row's own argument: on each of a fixed ratio's <= 217 exceptional O
+values (THEOREM PW-2, [[theory/g1_tower/L381_u2_collar/_index|L381]]), the window form
 Lambda = ln(2^nu 3^{-O} u) ranges over a discrete set — one value
 per integer nu — whose positive part is bounded below by a constant
 of (u, O) alone, while the Archimedean budget Lambda <= E/(X_f + 1)

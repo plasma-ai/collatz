@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:56:42Z
 ---
 
 # research/wall/sign_datum/sign_consumption_witnesses_l147/doors/odd_root_refinement
@@ -28,7 +28,7 @@ updated: 2026-09-05T00:54:50Z
 maximally cheap chains -- cycle-riding pairs and partial-extraction
 roots. The refinement asks the same question on honest chains: can
 an odd-root, distinct-valued backward M_{q,-1}-chain violate
-2^E v_0 > q^r? The answer is yes exactly where the family witness
+2^E v_0 > q^r? The answer is yes wherever the family witness
 (oddpart(q-1), 1) is distinct-valued -- every q with q - 1 not a
 2-power, e.g. (3, 1) at q = 7 -- and open on the complementary
 fiber {q : q - 1 a 2-power} = {3, 5, 9, 17, 33, ...}, where the
@@ -53,7 +53,8 @@ committed schema form carries no distinctness hypothesis, so the
 claim's certified flip stands regardless.
 
 **What closing it takes.** Per fiber member: either a distinct-chain violation
-found by a deeper search (the recorded searches are shallow boxes; a by-tops
+found by a deeper search (L147's recorded searches are shallow boxes, and
+L165's q = 3 leg is exhaustive only over odd seeds <= 2*10^5; a by-tops
 enumeration with a distinctness pruning lemma is the natural next tool), or a
 2-adic rigidity argument that odd-root distinct chains on q = 2^k + 1 satisfy
 the window -- plausibly via the tower identity's channel arithmetic (L176's

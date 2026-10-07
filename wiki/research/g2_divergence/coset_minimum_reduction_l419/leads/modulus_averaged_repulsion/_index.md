@@ -11,7 +11,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:06:02Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads/modulus_averaged_repulsion
@@ -28,14 +28,15 @@ crude version:
   average over MANY moduli; the family has one conductor per rung, so
   the average at best re-derives the pooled/deduped null -- which the
   claim's SHAPE UNIQUENESS clause already records as the only
-  surviving statistical form. Nothing pointwise survives the
-  averaging.
+  surviving statistical form (a recorded clause of a statement
+  refuted as written; the successor L568 asserts no uniqueness).
+  Nothing pointwise survives the averaging.
 - **Graham-Ringrose-type Omega-constructions** produce cosets with
   large least elements by CHOOSING the modulus; the conductors here
   are fixed by the ladder. The residual value is the obstruction
   template -- a character trivial on <2> and on all small primes but
   not on the coset forces a large minimum -- but its computable part
-  at these conductors is the <2,3>-datum, pinned trivial at all four
+  at these conductors is the <2,3>-datum, recorded trivial at all four
   demonstration conductors; the dlogs of small primes mod large D are
   unknowable terrain.
 - **Effective x2x3 density (Bourgain-Lindenstrauss-Michel-Venkatesh

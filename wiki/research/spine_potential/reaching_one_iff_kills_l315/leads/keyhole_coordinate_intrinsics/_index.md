@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T07:55:46Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:57:06Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/keyhole_coordinate_intrinsics
@@ -34,8 +34,11 @@ tables, with a planted-mutation audit that must fail closed.
 adversarial audit. Nothing here kills a shell, spends the sign, or advances
 TIF\*/L527; it is coordinate mathematics on the rigidity surface.
 
-This lead answers three questions the `keyhole_shell_rendering` and
-`keyhole_ladder_rigidity` leads leave open, in the vocabulary those leads fix:
+This lead answers three questions the keyhole shell rendering and keyhole
+ladder rigidity leads leave open, in the vocabulary those leads fix; both are
+filed as derivation packages, of
+[[theory/spine_potential/L692_two_rung_decoder/derivation/_index|L692]] and
+[[theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/_index|L690]]:
 rungs \((A_j,K_j)\) with \(A_1<A_2<\cdots\) and \(D_j=\lvert
 2^{A_j}-3^{K_j}\rvert\), \(1<D_j<2^{A_j}\); \(R_j=\nu\bmod 2^{A_j}\);
 \(\widehat X_j=[D_jR_j]_{2^{A_j}}\); \(r_j=\widehat X_j\bmod D_j\);
@@ -57,8 +60,8 @@ r_{A,0}(R)=
 \]
 
 Its fibers at height \(A\) are therefore exactly the singletons together with
-the universal pair \(\{0,1\}\), which Proposition (i) of
-`keyhole_ladder_rigidity` shows no admissible rung can separate.
+the universal pair \(\{0,1\}\), which Proposition (i) of the L690
+derivation shows no admissible rung can separate.
 
 *Proof.* \(\widehat X_{A,0}(R)=[(2^A-1)R]_{2^A}=[-R]_{2^A}\), which is \(0\)
 at \(R=0\) and \(2^A-R\) for \(1\le R<2^A\). Reducing modulo \(D=2^A-1\):
@@ -75,16 +78,15 @@ outside the admissible class of record.
 **Consequence, stated as a dichotomy.** Either the Question-3 optimum is
 attained by one rung per height — so \(L^{*}\) and any two-rung anchor
 construction are non-minimal and should say so — or the intended rung definition
-requires \(K_j\ge1\), in which case the definition at `keyhole_ladder_rigidity`
-(which constrains only \(1<D_j<2^{A_j}\)) and the executed test `admissible(a,k)
-= 1 < conductor(a,k) < 2**a` in
+requires \(K_j\ge1\), in which case the rung definition and every executed
+admissibility test must carry that constraint, since the window constraints
+\(1<D_j<2^{A_j}\) alone admit \(K=0\). The ruling of record takes the second
+horn: the rung definition carries \(K_j\ge1\) — the L690 derivation's Setting
+and both executed admissibility tests (`admissible` in
 `wiki/theory/spine_potential/L692_two_rung_decoder/derivation/evidence/main.py`
-both need that constraint added. The ruling of record takes the second horn: the
-rung definition carries \(K_j\ge1\) — the `keyhole_ladder_rigidity` Setting and
-both executed admissibility tests (`main.py` and `spread_ladders_exist.py`
-beside it) now state it — because \(K=0\) carries no 2-versus-3 content (the
-scope note below); the \((A,0)\) family stays on this page as the bookkeeping
-exhibit.
+and in `spread_ladders_exist.py` beside it) state it — because \(K=0\) carries
+no 2-versus-3 content (the scope note below); the \((A,0)\) family stays on
+this page as the bookkeeping exhibit.
 
 **Scope.** \(K=0\) carries no 2-versus-3 content: \(r_{A,0}\) is the seed
 residue negated and read in \(\mathbb Z/(2^A-1)\). The proposition therefore
@@ -122,7 +124,9 @@ and only if
 (\(\Leftarrow\)) Assume (a) and (b). Reduction modulo \(2^{A_i}\) maps
 \(F_{A_{i+1}}\) into \(F_{A_i}\): if \(F_{A_{i+1}}\) is a singleton this is
 (b); if \(F_{A_{i+1}}=\{0,1\}\) then \(\delta_{A_{i+1}}=0\) and (b) gives
-\(0\in F_{A_i}\), and since \(\kappa_{A_i}(0)=\kappa_{A_i}(1)\) the fiber
+\(0\in F_{A_i}\), and since the two-rung reading
+\(\kappa_{A_i}=(r_{4,3},r_{A_i,1})\) of L692 has
+\(\kappa_{A_i}(0)=\kappa_{A_i}(1)\) the fiber
 \(F_{A_i}\) contains \(1\) as well, so \(F_{A_i}=\{0,1\}\) and both elements
 reduce into it. Thus \((F_{A_i})\) with these maps is an inverse system of
 nonempty finite sets over a countable chain, and its inverse limit is
@@ -162,8 +166,8 @@ never a reduction in difficulty.
 \(z\in\mathbb Z/2^A\) with \(r_{A,K}(z+1)=r_{A,K}(z)\) is exactly
 \(S=2^A-D_{A,K}\).
 
-*Proof.* By the single-rung translate criterion of
-`keyhole_ladder_rigidity`, \(r(z+1)=r(z)\) iff \(\widehat X(z)<2^A-D=S\), and
+*Proof.* By the single-rung translate criterion (iii) of the L690
+derivation, \(r(z+1)=r(z)\) iff \(\widehat X(z)<2^A-D=S\), and
 \(\widehat X\) is a bijection of \(\mathbb Z/2^A\). \(\square\)
 
 Every rung used by any decoder construction on this surface is tight,
@@ -174,8 +178,10 @@ spine is the opposite extreme:
 |------|------|------|------|------|------|------|------|------|
 | \(Q\) | 6 | 19 | 73 | 26 | 40 | 87 | 478 | 107 |
 
-(consistent with the lift counts \(7,20,74,88,479,108\) already filed on
-`keyhole_ladder_rigidity`, which are \(Q+1\) at the six rungs listed there).
+(consistent with the lift-count bounds
+\(\lceil2^A/D\rceil=Q+1\) of the L690 derivation, \(7,20,74,\ldots\) along
+the spine; at \((5,3),(8,5),(19,12),(65,41),(84,53),(149,94)\) they are
+\(7,20,74,88,479,108\)).
 
 **The reading this forces.** An exact coordinate rendering of a tape
 predicate is available on the tight subsequence *because* the tight
@@ -183,7 +189,7 @@ subsequence is the near-lossless regime. The windowed coset-minimum geometry
 lives where \(Q\gg1\), and there no rung-local reconstruction exists. Any
 route from a tight-subsequence rendering to that geometry must either prove
 faithfulness on a lossy subsequence — which is the cross-rung Lemma-1/(LC)
-chaining of `keyhole_ladder_rigidity`'s Theorem 2, not a rung-local
+chaining of the L690 derivation's Theorem 2, not a rung-local
 argument — or supply the missing signed integer lift and orbit/window anchor.
 
 ## How to verify
@@ -193,7 +199,8 @@ python3 evidence/main.py
 python3 evidence/mutation_audit.py
 ```
 
-Ten exit-determining rows, exact integer arithmetic, standard library only.
+Eleven exit-determining rows, exact integer arithmetic, standard library
+only.
 The mutation audit plants six content mutations — the (A,0) closed form and
 expected doubleton, the \(\rho_A<3\) lift branch, the junction membership,
 and the spine/tight lift tables — and requires each mutated run to exit

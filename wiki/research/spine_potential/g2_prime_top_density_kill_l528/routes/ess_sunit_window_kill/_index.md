@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T20:10:00Z
-updated: 2026-10-07T20:04:48Z
+updated: 2026-10-07T20:55:52Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/ess_sunit_window_kill
@@ -249,7 +249,11 @@ this bridge.
    [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|the door page]]
    (read: full-conductor consumption fires; "per-prime" names only the
    ⟨2⟩-side-vs-⟨3⟩-side convention), so the per-prime kill condition
-   does not fire; the anchor question above is the door read that
+   does not fire. The ruling settles the modulus, not the object: the
+   door records that a full-conductor, O(log D)-offset elementwise lower
+   bound — what this route's bounded-coefficient cutoff delivers — is
+   not yet a bound on its pinned-window minimum and reaches only the
+   guarded fragment. The anchor question above is the door read that
    remains decisive for this route.
 5. Effectivity audit WALLED: L683 + L325(e) prove finite fixed-width
    tame sets on a fixed divergent positive orbit, but no cited row maps
@@ -264,7 +268,7 @@ this bridge.
 
 **The anchor read (ruling of record).** L568's
 reduction pins no anchor: its conditional clause is anchor-generic —
-the supposed inventory theorem must itself "carry the integer lift and
+the supposed inventory theorem itself "carries the integer lift and
 window anchor across every rung" — and the only pinned window data on
 the claim (the 18-cell anchored table: b = 0, doubling, [0, 200000))
 sits at the initial anchor. No door-side reading pins the family at a

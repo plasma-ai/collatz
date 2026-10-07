@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:10:42Z
 ---
 
 # research/models_computation/ms_localization_theorem_l138/doors/margin_without_common_denominator
@@ -25,12 +25,14 @@ updated: 2026-09-05T00:54:50Z
 
 **The gap.** The margin/Q corollary is an equivalence only over
 boundary images with a common denominator: margin-1 maps produce
-Q_{>=0}-valued certificates, and Q_{>=0}-valued certificates whose
-boundary image lies in (1/N) Z_{>=0} rescale back to margin 1. A
-certificate whose boundary values have unbounded denominators is
-still forced into strict descent by the theorem's (1)-implies-(2)
-direction, but no rescaling recovers a uniform margin, so such a
-boundary sits outside the cone-normalized classes that
+Q_{>=0}-valued certificates (well-founded when phi's image has a
+common denominator, as the proof records), and Q_{>=0}-valued
+certificates whose boundary image lies in (1/N) Z_{>=0} rescale
+back to margin 1. A certificate whose boundary values have
+unbounded denominators is still forced into strict descent by the
+theorem's (1)-implies-(2) direction, but the rescaling does not
+apply and a uniform margin need not exist, so such a boundary sits
+outside the cone-normalized classes that
 [[theory/models_computation/L137_macro_step_cone/_index|L137]]
 decides. The affine cone classes always carry a common denominator
 (their coefficients are finitely many rationals), which is why the

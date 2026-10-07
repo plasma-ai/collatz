@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T01:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:12Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/phi_aff_critical_affine_charge
@@ -63,7 +63,7 @@ crosses the fixed-realizer fence exactly once, at the xi-coset landings
 
 **The band-narrow stratum is decided (probed; the decision favors
 band-adaptive comparators).** The band-narrow (≤ L3) enemy stratum is
-mechanical — one Sturmian word per phase
+mechanical — one Sturmian word per phase, unique for almost every phase
 ([[theory/wall/strips/L320_pinch_width_classification/_index|L320]](c)) —
 so its same-type return carries and dispersion ledger are exact finite
 word computations. Machine evidence (this lead's `evidence/`, exit 0 =

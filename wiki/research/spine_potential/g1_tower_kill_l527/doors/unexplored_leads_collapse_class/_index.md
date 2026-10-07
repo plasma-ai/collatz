@@ -7,12 +7,12 @@ desc: |
   floor, the three-rung drift-tower grading of the word-indexed
   Mahler hole, and the two-part certificate format any
   non-membership claim owes, with the divergence-face flag on
-  the slope-log_3(2) Sturmian parity word.
+  the drifted slices of the slope-log_3(2) Sturmian parity word.
 tags: []
 sources: []
 status: dormant
 created: 2026-08-05T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:10:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_collapse_class
@@ -73,7 +73,7 @@ theorem wide with an exact test object; a vanishing theory at rung k
 prices strictly more complement than rung k−1:
 
 1. **Sparse insertions.** The twist identity (2/3)^{D(i)} is exact
-   algebra today (machine-checked to modulus 2^300 at the time of the
+   algebra (machine-checked to modulus 2^300 at the time of the
    survey); the rung is missing only a VW-type vanishing statement
    robust to one geometric tail twist — the minimal well-posed
    q-Padé demand, and the hole's cheapest rung.
@@ -96,11 +96,14 @@ entry's.
   Failure-mode map: irrational slope, super-polynomial growth, and
   parameter drift are catastrophic axes with distinct foreign homes;
   sparse insertion is graceful (an exact identity). The divergence
-  face, flagged: the Sturmian parity word at slope log_3 2 *is* the
-  canonical critical-density DIV* word —
+  face, flagged: the critical density log_3 2 is
   [[theory/spine_potential/L529_no_divergent_orbit/_index|L529]]'s
-  slowest-divergence inhabitant, so any format ruling here prices
-  that front's critical stratum too.
+  slowest-divergence stratum, so any format ruling here prices that
+  front's critical stratum too. Its live inhabitants are the drifted
+  slices of the balanced Sturmian word at slope log_3 2, never that
+  word itself: per the annex's drifted-class correction the pure
+  balanced placements keep theta_i in [0, 1), so their deficit sum
+  diverges and they lie outside the summable-escape class E.
 
 **What would change this door.** Any entry pushed past its first test
 either dies (record the kill on this door or as its own walled door)

@@ -3,15 +3,16 @@ name: research/g2_divergence/coset_minimum_reduction_l419/leads/ladder_step_clos
 desc: |
   Open lead: the exact conductor step identity
   e_k = 2^a e_{k-1} + 3^{K_{k-1}} e' explains the ladder's observed
-  recurrences as step data and gives family closure across step
-  changes, including the first irregular step -- deprecating the
-  13-recurrence in favor of the law. Tier-0 lead material.
+  recurrences as step data and checks signed family closure (up to
+  the twin sign) at every computed step, including the first
+  irregular step -- deprecating the 13-recurrence in favor of the
+  law. Tier-0 lead material.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T20:05:51Z
+updated: 2026-10-07T21:05:29Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads/ladder_step_closure
@@ -25,7 +26,9 @@ eight consecutive certified rung pairs: with
 (a, c) = (A_k - A_{k-1}, K_k - K_{k-1}) and e' := 2^a - 3^c, the
 signed errors satisfy **e_k = 2^a e_{k-1} + 3^{K_{k-1}} e'**, with
 gcd(D_k, D_{k-1}) = 1, gcd(D_k, 6) = 1, gcd(e', D_{k-1}) = 1
-throughout. The e' sequence along the ladder is +1, -1, -139, +13,
+throughout. The identity itself is algebraic (both sides expand to
+2^{A_k} - 3^{K_k}), so it holds at every step; the gcd conditions are
+the checked data. The e' sequence along the ladder is +1, -1, -139, +13,
 -7153, -7153, -7153, e_6: the skip step uses the omitted
 semiconvergent's error (-139 = e(11,7)); three consecutive steps share
 e' = -7153 -- so any minima recurrence with those constants (the

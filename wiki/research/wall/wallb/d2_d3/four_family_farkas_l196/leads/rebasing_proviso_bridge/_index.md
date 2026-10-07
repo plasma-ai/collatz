@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:04:56Z
+updated: 2026-10-07T20:58:03Z
 ---
 
 # research/wall/wallb/d2_d3/four_family_farkas_l196/leads/rebasing_proviso_bridge
@@ -29,16 +29,18 @@ cards. This claim's only open face,
 unrestricted-U re-basing door]], needs exactly the re-basing lemma — j >= 2
 restores a constant D_{x+2} read and any finite U spoils only finitely many j
 (machine-probed, unproved) — after the committed D_{x+2}
-counter-instantiation, which this claim's own scope prose identifies as
-byte-for-byte the family-tuned-observable failure mode of the erratum genre
-recorded on L167 (F-D1-BN1). The statement of
+counter-instantiation, which this claim's own scope prose identifies as the
+family-tuned-observable failure mode whose correction L167's standing records
+(window-length-tuned forms u = c(x + 2^K)). The statement of
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167, which already
-carries the fixed-K form of the cure]] reads: window-length-tuned forms
-u = c(x + 2^K) need a per-form family augmentation, which restores the kill.
+carries the fixed-K form of the cure]] reads: "window-length-tuned forms
+(u = c(x + 2^K)) need a per-form family augmentation, which restores the
+kill."
 And the cost of the lemma's absence is booked twice downstream:
 [[theory/wall/wallb/d2_d3/L202_schedule_uniform_kill/_index|L202's fence F4 states
 the inheritance]] — general finite U inherits the genericity proviso of
-L167's Blocks note verbatim, as a hypothesis — and
+L167's proof section "General finite U: genericity, correctly scoped"
+verbatim, as a hypothesis — and
 [[theory/wall/wallb/d2_d3/L203_s3_confrontation/_index|L203 takes general finite U
 under the same proviso, inherited exactly as on L202]]. The d2_d3
 schedule-kill claims are therefore certificate-grounded only at U_PRIMARY: in
@@ -53,7 +55,7 @@ j = 2]]; the exclusion of scale-tuned forms at fixed K is mechanized in
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/evidence/_index|L167's
 evidence, which carries the scale-tuned-form exclusion among its checks]].
 Nothing here is a new mechanism — only the observation that the door on this
-card, the Blocks-note cure on L167, and the F4 proviso on L202/L203 are one
+card, the genericity-scoping cure on L167, and the F4 proviso on L202/L203 are one
 statement wearing three names, and that its two halves already sit in two
 green harnesses waiting for the bridge.
 

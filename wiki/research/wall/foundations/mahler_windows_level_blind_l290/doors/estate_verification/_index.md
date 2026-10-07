@@ -1,17 +1,17 @@
 ---
 name: research/wall/foundations/mahler_windows_level_blind_l290/doors/estate_verification
 desc: |
-  Open door: independent adversarial verification of this claim
+  Open door: independent adversarial verification of L290, posed
   together with its data supplier L289. Discharged by a
   fresh-context refutation attempt that re-derives every clause of
-  both statements from scratch and re-runs and attacks both
-  evidence legs. L289 stands at tier 1 by its own review; the
-  demand stands for L290, still at tier 0 (author-recorded).
+  L290 from scratch and re-runs and attacks its evidence. L289
+  stands at tier 1 by its own review (2026-09-18); the demand
+  stands for L290, at tier 0 (author-recorded).
 tags: []
 sources: []
 status: open
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T20:04:55Z
+updated: 2026-10-07T20:54:24Z
 ---
 
 # research/wall/foundations/mahler_windows_level_blind_l290/doors/estate_verification
@@ -24,23 +24,27 @@ updated: 2026-10-07T20:04:55Z
 no error is known or suspected; L290 simply has not yet survived
 scrutiny independent of its author).
 
-**The demand.** This claim and
-[[theory/wall/foundations/L289_exact_mahler_data/_index|L289]] form one
-unit: L290's clauses (1)-(3) consume L289's exact data, and the
-downstream kills (the no-linearization terrain of L66 cites the
-finite-level blindness here) lean on both. L289 now stands at tier 1
-by its own refutation review, which discharged this demand for L289
+**The demand.** L290 and
+[[theory/wall/foundations/L289_exact_mahler_data/_index|L289]] were posed
+as one unit: L290 lists L289 among its dependencies and reads finite
+Mahler windows against L289's coefficient bookkeeping, though its
+proof of clauses (1)-(5) cites only L29, L30 and L31; the downstream
+kills (the no-linearization terrain of L66 cites the finite-level
+blindness here) lean on L290. L289 stands at tier 1 by its own
+refutation review (2026-09-18), which discharged this demand for L289
 alone; L290 stands at tier 0 and remains the subject. What would
 discharge this door: an independent, fresh-context adversarial
-verification charged to REFUTE -- re-deriving the closed forms, the
-dictionary, the pair construction with its dilution arithmetic, and
-the -7 witness from scratch; re-running both `evidence/main.py` legs
-and attacking them (mutation probes, boundary cases, the exact
-certificates); and hunting for any consumer of the two pages that
-needs more than the stated lower bounds. Surviving that scrutiny
-warrants tier 1 for L290; finding a defect either repairs at source or refutes.
+verification of L290 charged to REFUTE -- re-deriving the dictionary,
+the Fourier and Mahler-window clauses, the pair construction with its
+dilution arithmetic, and the -7 witness from scratch; re-running
+L290's `evidence/main.py` and attacking it (mutation probes, boundary
+cases, the exact certificates); hunting for any consumer that needs
+more than the statement proves; and checking the card's paraphrase of
+L289's slope dictionary, which L289's review flagged for this one.
+Surviving that scrutiny warrants tier 1 for L290; finding a defect
+either repairs at source or refutes.
 
 **Why it sits on this page.** L290 is the consumer and the kill --
-the page whose truth downstream arguments cite -- so verifying it
-forces an audit of L289's data with it; a verification of L289
-alone would leave the pair's load-bearing clause untouched.
+the page whose truth downstream arguments cite. L289's review covered
+the data supplier alone and left this page, the pair's load-bearing
+member, unexamined.

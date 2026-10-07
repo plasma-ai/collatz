@@ -4,16 +4,16 @@ desc: |
   Open lead: L343 is the dependency hub of the div corset chain. Three
   displayed rows -- L533, L547, and (directly and again through L533) L534 --
   consume L343's clauses (a), (b), and (c) inside their own discharge
-  arguments, so each is gated by L343's standing rather than by its own
-  reasoning. One verification of L343 lifts the gate on all three;
-  no amount of work on the three lifts it. Tier-0 observation about the
-  corpus's own citation structure.
+  arguments, so each is gated by L343's standing as well as by its own
+  record. One retained verification of L343 lifts that gate on all three
+  (each still needs its own); no amount of work on the three lifts it.
+  Author-recorded observation about the corpus's own citation structure.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T14:17:39Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:06:47Z
 ---
 
 # research/g2_divergence/div/dwell_cap_theorem_l343/leads/corset_chain_dependency_hub
@@ -25,15 +25,17 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.** A structural observation about which row the corset chain's
 verification actually rests on.
 
-**The observation.** Three displayed rows in the `div` chapter consume this row
-as a load-bearing premise, each inside the argument that discharges its own
+**The observation.** Three displayed rows of the `div` corset chain consume this
+row as a load-bearing premise, each inside the argument that discharges its own
 hardest hypothesis:
 
 - **L533** consumes L343 at three points in clause (c)'s discharge complex: the
   dwell cap `2L*(j) − 1` on the quantified class, the exact ledger constant
   `1385/98`, and the single-residual reduction the row declares itself
-  equivalent to. Every L343 citation on L533's card sits inside that
-  clause-(c) complex; clauses (a) and (b) do **not** cite L343.
+  equivalent to. Every L343 citation in L533's displayed statement sits inside
+  that clause-(c) complex; the proof of clause (a) also consumes the universal
+  run-count law in the form re-proved on L343 (the law first appears in
+  L335(c)).
 - **L547** consumes L343(a)'s cap and L343(b)'s per-block hover ledger to close
   the hover channel outright in clause (c), and hence in (d) and (e), which
   build on it. Clauses (a) and (b) do not cite L343.
@@ -41,13 +43,18 @@ hardest hypothesis:
   mid-band mass closure inside its own (a) — so it sits behind L343 twice over,
   once directly and once through L533.
 
-**Where it points.** The chain's verification cost is not distributed across the
-three rows; it is concentrated in this one. Because a load-bearing citation can
-be no stronger than the row it cites, each of the three is capped by L343's
-standing however thoroughly its own reasoning is attacked — and conversely, a
-single independent pass on L343 lifts the cap on all three at once. For anyone
-pricing verification work in this chapter, L343 is the highest-leverage single
-row: one pass, three unblocked consumers.
+**Where it points.** The chain's shared verification cost is not distributed
+across the three rows; it is concentrated in this one. Because a load-bearing
+citation can be no stronger than the row it cites, each of the three is capped
+by L343's standing however thoroughly its own reasoning is attacked — and
+conversely, a single retained independent pass on L343 lifts that cap on all
+three at once. It does not promote them: as of 2026-10-07 L343, L533, L534 and
+L547 all read tier 0, each for want of a retained review record of its own, so
+each consumer still needs its own retained review, and L534 also waits on L533.
+Beyond the chain, L343's card names six further proved consumers (L341, L393,
+L413, L535, L540, L565). For anyone pricing verification work in this chapter,
+L343 is the highest-leverage single row: one pass removes a shared gate from
+every consumer.
 
 **What it rests on.** The citation structure above, read off the three consuming
 rows' own displayed statements and proofs — a fact any reader can re-check from

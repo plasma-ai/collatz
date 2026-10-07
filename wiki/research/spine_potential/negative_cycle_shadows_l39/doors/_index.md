@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:54:06Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/spine_potential/negative_cycle_shadows_l39/doors
@@ -18,7 +18,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/negative_cycle_shadows_l39/doors/density_discharge/_index|density_discharge/]]: Door (walled, conditionally): discharge the give-back firing
 obligation from prefix-density data. The wall is the density
-envelope L31 -- no per-window density floor exists, and both
+envelope L31 -- it supplies no per-window density floor, and both
 cycles' block densities lie inside the divergence-compatible window
 -- so the door stands or falls with L31's standing, not with a
 theorem of this claim.

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:57:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:10:42Z
 ---
 
 # research/models_computation/macro_step_cone_l137/doors/grid_count_honesty
@@ -24,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 **The incident.** During the original development of this claim, a version of
 the write-up asserted all 32 grid cells decided with certificates while the true
 state was 30: one heavy mode pair had completed UNSAT but its two certificates
-were not tracked on disk, and the j%16 pair had not run at all — a forced
+were not committed, and the j%16 pair had not run at all — a forced
 checkpoint had cut the search short. The gap was discovered exactly the way it
 should be: the standalone certificate checker counted 30 certificates where the
 prose said 32. The count was corrected, the recovered pair was re-verified and
@@ -34,7 +34,7 @@ door). Per-cell claims for decided modes were never affected — each cell carri
 its own dual and checker pass.
 
 **The wall.** Procedural, not mathematical: the statement of record
-now asserts exactly 30 LP-decided cells plus 2 by-theorem cells,
+asserts exactly 30 LP-decided cells plus 2 by-theorem cells,
 and `evidence/main.py` enforces the inventory — exactly one
 certificate per LP-decided cell, the j%16 pair absent by design —
 on every run, in quick and full modes alike. A count-versus-disk

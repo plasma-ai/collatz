@@ -12,21 +12,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-10-02T20:48:14Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9/leads
 
 [[research/g2_divergence/b1/bad_set_structure_l9/_index|..]]
 
-[[research/g2_divergence/b1/bad_set_structure_l9/leads/alien_tree_majorant/_index|alien_tree_majorant/]]: Open lead: the density-zero door's premise that nothing bounds
-alien predecessor trees from above is contradicted at leaf-count
-grade by the held Applegate-Lagarias 1995 tree-search paper:
-Theorem 2.1's majorant half bounds every pruned backward tree
-from above, root-uniformly and effectively, and the
-majorant-Chernoff bounds on heavy-weight leaves count exactly
-the small-value descendants the door's within-window re-aim
-piece asks to bound. The S3 excursion wall is untouched.
+[[research/g2_divergence/b1/bad_set_structure_l9/leads/alien_tree_majorant/_index|alien_tree_majorant/]]: Open lead: the density-zero door's former premise that nothing
+bounds alien predecessor trees from above was contradicted at
+leaf-count grade by the held Applegate-Lagarias 1995 tree-search
+paper: Theorem 2.1's majorant half bounds every pruned backward
+tree from above, root-uniformly and effectively, and the
+majorant-Chernoff bounds on heavy-weight leaves count the
+small-value descendants the door's within-window re-aim piece
+asks to bound. The S3 excursion wall is untouched.
 
 [[research/g2_divergence/b1/bad_set_structure_l9/leads/choice_conservativity_grave/_index|choice_conservativity_grave/]]: Closed (refuted): no reopening condition for the literal form;
 choice/forcing/diagonalization cannot construct a divergent

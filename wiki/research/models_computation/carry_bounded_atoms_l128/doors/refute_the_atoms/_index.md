@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T18:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:08:44Z
 ---
 
 # research/models_computation/carry_bounded_atoms_l128/doors/refute_the_atoms
@@ -72,4 +72,8 @@ are exhausted against the current statement, and it reopens the moment a
 sandwich cell shows strict inequality (see the
 [[research/models_computation/carry_bounded_atoms_l128/doors/a1_prime_converse/_index|a1_prime_converse]]
 door) or a fresh walk finds a failing pair. The claim's own evidence re-runs the
-load-bearing parts of prongs 4-7 on every invocation.
+load-bearing parts of prongs 4-7 in full mode (all nine (rig, C) cells); quick
+mode runs prongs 5 and 7 and reduced forms of prongs 4 and 6 (word-level
+b-blind membership, and the (3, +1) C = 1 cell only). No record of this program
+is retained in this repository: it is research narrative and warrants no tier,
+and L128 stands author-recorded at tier 0.

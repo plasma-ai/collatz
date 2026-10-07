@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:55:42Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors
@@ -31,7 +31,9 @@ reciprocal sum + a sweeper demand -- by coupling the ninth-power
 peak law and the (2/5)ln banking rate along one scale ladder.
 Blocked on an instrument: it needs a proved sweeper pin ("cofinal
 W-tame returns force near-exhaustive harmonic sweeping below the
-running peak"), which no verified claim supplies.
+running peak"), which no verified claim supplies. The face itself
+is excluded by L683's floor composed with L325(e), so this door is
+a second route only.
 
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning/]]: The live program door: cap the block-run entry counts R_j at the
 summable log-weighted shape (R_j = O(2^j/(j^2 (log j)^(1+eps)))

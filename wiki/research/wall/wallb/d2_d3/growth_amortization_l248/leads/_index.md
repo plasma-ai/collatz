@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T16:35:11Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/wall/wallb/d2_d3/growth_amortization_l248/leads
@@ -20,7 +20,7 @@ densities heuristically predicts a Theta(log bitlen) cap for
 both-ends-shallow chains at every shrink schedule — corrections
 in the corridor grow faster.
 Heuristic barrier, NOT a kill: the independence assumption is
-unproved. Also exposes ~11x constructor headroom that does not
+unproved. Also exposes ~10x constructor headroom that does not
 close the corridor.
 
 [[research/wall/wallb/d2_d3/growth_amortization_l248/leads/plain_bar_subsumption/_index|plain_bar_subsumption/]]: A single-hop plain-bar certificate telescopes, along any chain whose

@@ -5,13 +5,14 @@ desc: |
   Within the k = 2 class-system architecture that certified 27/64,
   measured (float-grade) frontiers leave only ~0.013-0.015 of
   exponent -- a rung like 55/128 = 0.4296875 is plausibly certifiable
-  at deeper truncation of the same system; a MATERIAL lift needs a
-  k = 3 architecture.
+  at deeper truncation of the same system; the MATERIAL lift needs a
+  k = 3 architecture, and is filed through k = 3 and k = 4 rungs as
+  L190 and L191.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T20:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:35Z
 ---
 
 # research/g2_divergence/b1/sharpened_power_floor_l104/doors/next_rung
@@ -38,14 +39,24 @@ measured near its ceiling -- truncation frontiers ~0.4261 (J = 2)
 and ~0.4350 (J = 3), untruncated k = 2 ceiling ~0.4366. So within
 k = 2 only ~0.013-0.015 of exponent remains; a rung like
 55/128 = 0.4296875 is plausibly certifiable at deeper truncation of the
-SAME six-class system, while any MATERIAL lift (e.g. toward the
-~0.4394 calibration measured for windowed level-3 engines) needs a
-k = 3 architecture -- a finer class system, not more of the same
-truncation.
+SAME six-class system, while any MATERIAL lift needs a k = 3
+architecture -- a finer class system, not more of the same truncation.
+That lift is filed: the ladder rungs
+[[theory/g2_divergence/b1/L148_kl_ladder_rung3/_index|L148]] (k = 3,
+theta = 149/256) and
+[[theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149]] (k = 4,
+theta = 41/64) carry the same root-uniform interface (every root not
+divisible by 3, even roots included, every real x >= root, absolute
+constants), and
+[[theory/g2_divergence/b1/L190_b_floor_theta3/_index|L190]] and
+[[theory/g2_divergence/b1/L191_b_floor_theta4/_index|L191]] consume them
+through this bridge (all four proved, tier 0).
 
-The door is dormant, not walled: nothing is wrong with the route; it is simply
-unworked. Whoever reopens it should note the fences on the terminal target
-recorded at L81's
+The door is dormant, not walled: nothing is wrong with the route, and its
+material lift is worked (L190, L191). What stays unworked is the within-k = 2
+rung, which would lift L104's own exponent but not the family's best certified
+exponent, 41/64. Whoever reopens it should note the fences on the terminal
+target recorded at L81's
 [[research/g2_divergence/b1/power_law_size_floor_l81/doors/density_clash/_index|density_clash
 door]]: no rung with theta < 1 closes the distance to the density inventory, so
 the ladder's value is structural pressure, not a finish line.

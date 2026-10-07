@@ -12,7 +12,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-29T15:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:21Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/schedule_level_insufficiency
@@ -46,6 +46,8 @@ funded-window prices, depth-rate ceilings, stretch meters).
    deep anchor pd with `Q = 3d → ∞` and terminal single-hop spikes
    `3d' − 2g = 6k + 7 → ∞`. Every schedule-expressible constraint of the
    held price rows is simultaneously satisfiable with the demand's violation.
+   The 4000-block check is author-recorded; its script is not retained,
+   and evidence/ carries only the realizability leg of obstruction 3.
 2. **Financing words are dense.** The cascade extension makes
    schedule-level financing words a dense family: schedule-level
    certificates (potential hunts included) are empty.
@@ -54,7 +56,9 @@ funded-window prices, depth-rate ceilings, stretch meters).
    staircase (exact scores rising 13 to 127 over 20 events in the executed
    run), every landing a record, every hop congruence exact — and the
    parity-cylinder affine law completes every such finite staircase by a
-   power-of-two tail to an orbit reaching 1 (evidence/). So the rate law is
+   power-of-two tail to an orbit reaching 1 (evidence/: the probe executes
+   the finite realization; the completion is the argument of its
+   completion note, not an executed check). So the rate law is
    not a finite-cylinder statement: it must consume GLOBAL
    divergence-discriminating input.
 

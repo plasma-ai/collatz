@@ -5,7 +5,7 @@ desc: |
   closes the recursive family qualitatively IF the consumer seam
   resolves anchored (bounded (m,s)); the five-term rank-two expansion
   is exact. Obligations: the seam, injectivity, and the vanishing
-  subsum classification -- now probed: plus/pure-plant split and twin
+  subsum classification -- probed: plus/pure-plant split and twin
   emptiness survive exhaustively; the crude rule "degeneracy implies
   planted" is false with witness; open refinement = monomial-equality
   stratification.
@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T18:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:12Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/ess_rider
@@ -32,11 +32,11 @@ and mutation controls; main.py propagates (exit 0 = green).
 **Status: open (conditional).** Tier 0 throughout.
 
 **The rider.** Evertse–Schlickewei–Schmidt finiteness for S-unit equations
-is COEFFICIENT-UNIFORM — the bound depends only on the term count and the
-rank, never on the coefficients — the unique property in the S-unit world
-that dodges the moving-target objection. If the consumer seam resolves
-anchored (bounded (m, s)), the rider closes the recursive family
-qualitatively.
+is COEFFICIENT-UNIFORM — the bound on nondegenerate solutions depends only
+on the term count and the rank, never on the coefficients — the property in
+the S-unit world that dodges the moving-target objection. If the consumer
+seam resolves anchored (bounded (m, s)), the rider closes the recursive
+family qualitatively.
 
 **Exact evidence.** The five-term rank-two S-unit expansion underlying the
 rider is exact as audited; the audit also confirms that bounded `m` alone
@@ -49,7 +49,7 @@ transfer verbatim to any consumer.
 
 ## The vanishing-subsum classification: probed state
 
-The third obligation now carries exact bounded evidence
+The third obligation carries exact bounded evidence
 (`evidence/main.py`, exit 0 = green, a few minutes):
 
 - **What survives, exhaustively in the box.** Among 854,558 four-term

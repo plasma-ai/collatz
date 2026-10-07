@@ -7,14 +7,14 @@ desc: |-
   his g_l obey an exact one-generation substitution whose additive
   term is the inverse map's -1, e_l = p_l * g_l, and DCDS 2003
   Thm 1 needs one liminf bound sampled along the corpus's
-  1/L3-critical line. His Conjectures 1-3 are the door's
+  1/log2(3)-critical line. His Conjectures 1-3 are the door's
   self-propagation question; both sources held nowhere.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:47:27Z
 ---
 
 # research/g2_divergence/c1/odd_children_rotation_l14/leads/wirsching_predecessor_density
@@ -25,8 +25,9 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.** A literature lead: the one concrete recipe recorded on
 the claim's only open door has a worked, published instance --
-Wirsching's predecessor-density program -- named on the shelf catalog at
-blocker grade but connected to the door nowhere, and held nowhere.
+Wirsching's predecessor-density program -- connected to the door
+nowhere, its two sources held nowhere (the analytic shelf holds only his
+earlier 1996 paper).
 Literature is tier-0 context throughout; nothing below asserts standing.
 
 **The observation.** The
@@ -70,9 +71,9 @@ the class A_delta of sequences with |k_l - l| <= delta sqrt(l) -- the
 sqrt-collar of the diagonal k = l, where the 3-adic average e-bar_l
 has its binomial bulk -- which his estimating series samples along
 k_l(y) = floor((log_2 3 - 1) l + y), the scale-neutral line
-3^l = 2^{k+l} that is the corpus's 1/L3 criticality
+3^l = 2^{k+l} that is the corpus's 1/log2(3) criticality
 ([[theory/g2_divergence/z/L313_critical_line_residue_routing/_index|the
-critical-line density 1/L3 at which L313 routes the wall's F1
+critical-line density 1/log2(3) at which L313 routes the wall's F1
 residue]]), drawing its mass from the sqrt(l)-window where that line
 crosses the collar. The three unbridged gaps are isolated as his
 Conjectures 1-3 (conditions (*2), (*4), (*5)): exactly the
@@ -80,14 +81,19 @@ self-propagation question the door poses, and a published test object
 for the bounded-summary kill-or-confirm -- his route carries the phase
 exactly, evidence for the confirm side, never a decision.
 
-**The shelf's blocker stays true.** [[../library/collatz|The
-collatz shelf catalog cites Wirsching unheld and records the interface
-caveat: his machinery reads backward density, blocked from any forward
-statement by the same conclusion-type gap as the difference
-inequalities]]. Nothing here contests that row: what this lead imports
-is design, not conclusions -- the door's recipe already lives on the
-backward side, and a substitution presentation is a backward-tree
-object.
+**The shelf's caveat stays true.** [[../library/collatz|The collatz
+shelf catalog names neither Wirsching source; its inverse-tree interface
+records that backward lower counts such as the difference inequalities
+constrain a prescribed start only through an extra uniformity or
+covering statement]], and his backward densities sit under the same
+caveat. [[../library/wirsching_1996_predecessor_sets_combinatorial_structure/_index|The
+analytic shelf holds Wirsching's 1996 Discrete Math. 148 paper, whose
+page 279 states the class-function property for the small-sequence
+counts g_a(k, mu) as a consequence of its Corollary 1.7]] -- the
+antecedent of the e_l descent read here, not the program itself.
+Nothing here contests that caveat: what this lead imports is design,
+not conclusions -- the door's recipe already lives on the backward
+side, and a substitution presentation is a backward-tree object.
 
 **What it chains toward.** G2' via the c1 backward-tree exact-cover
 lane: a proved substitution presentation opens the alien-tree density
@@ -95,8 +101,9 @@ endgame --
 [[research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|L9's
 density-zero door, whose missing inequality is a uniform upper bound
 on alien predecessor trees]] -- that the bounded-depth divergence kill
-consumes. Honest gap, stated loud: Wirsching bounds the tree of 1 from
-below, and that door's recorded need is alien trees from above; the
+consumes. Honest gap, stated loud: Wirsching's program bounds
+predecessor sets from below (Theorem 1 conditionally on its liminf
+bound), and that door's recorded need is alien trees from above; the
 import is the exact substitution structure, the one shape both needs
 share.
 
@@ -108,7 +115,7 @@ the inverse map's -1 visible as the additive term]] and
 [[theory/g2_divergence/c1/L163_affine_filtration_growth/_index|L163's proved
 substitution identity, sending each child cut to a parent cut with one
 new additive term and one 3-power per generation]] as the corpus's
-first derived rung of the same tower; the shelf catalog's interface
+first derived rung of the same tower; the shelf catalog's inverse-tree
 caveat read for scope. Wirsching's two sources are tier-0 literature
 context -- cited in full above, held nowhere on the shelves, consumed
 by no proof.

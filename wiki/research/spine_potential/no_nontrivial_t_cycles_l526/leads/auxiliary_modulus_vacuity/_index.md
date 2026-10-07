@@ -13,7 +13,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-31T05:20:35Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:16:24Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity
@@ -23,7 +23,9 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: dead** (an obstruction entry: durable negative space,
-tier-0 recorded).
+tier-0 recorded). The Scope paragraph's former statement that no small
+prime is known to divide Delta was corrected on 2026-10-07: at the
+corner cell the determinant prime 17218217 divides Delta.
 
 **The obstruction, one line.** The closure demand on a word w is
 Delta | Sigma(w). For any auxiliary modulus M with gcd(M, Delta) = 1,
@@ -38,10 +40,13 @@ word.
 
 **Scope.** Every argument whose deciding step reads the closure
 demand modulo an M chosen coprime to Delta (in particular every
-fixed smooth M, since Delta's factorization is unknown and no small
-prime is known to divide it: the recorded corner sieve is clean to
-1e11). Arguments reading the demand AT Delta itself, or at a genuine
-divisor (which would be banked progress), are out of scope.
+fixed smooth M built from no known prime of Delta: Delta's full
+factorization is unknown, and at the corner cell a small prime
+factor is recorded: the determinant prime 17218217 of
+[[theory/g0_cycles/L371_t_equals_f/_index|L371]](iv), tier 0).
+Arguments reading the demand AT Delta itself, or at a genuine divisor
+(which is banked progress -- L371(iv)'s modexp kill at 17218217 is
+one), are out of scope.
 
 **Reopen if** an instrument's modulus provably shares a prime with
 Delta without naming it — the factorization-free gcd mechanism of the

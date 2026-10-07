@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T20:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:27Z
 ---
 
 # research/g2_divergence/c2/quantified_anchor_barrier_l57/doors/rescaling_rescue
@@ -20,7 +20,8 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 The attack: the floor (Lemma 3) pins the smallest class-1 element
-of a pullback at 3^k - 1, but the axioms are counting statements --
+of a pullback at size >= 3^k - 1 (attained by the Theorem 2
+witness), but the axioms are counting statements --
 so dilate the data, u_a(x) = f_a(lambda x), and the anchor appears
 at threshold m_1/lambda, seemingly as small as desired (the posed
 form: rescaled to size exactly 1, matching the true tree's

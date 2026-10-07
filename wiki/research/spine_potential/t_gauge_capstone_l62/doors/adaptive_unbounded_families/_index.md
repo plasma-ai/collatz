@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T13:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:57:06Z
 ---
 
 # research/spine_potential/t_gauge_capstone_l62/doors/adaptive_unbounded_families
@@ -37,10 +37,15 @@ theorem as stated: shadow iterates freeze the symbols, so deep
 members' phase iterates land in the member class the frozen symbols
 determine, and constancy returns. The genuine gap is families that
 read unboundedly much non-symbol structure (e.g. the 2-adic distance
-data of the route-1' family shape, indexed without bound). The
-firing direction is also already partition-free: case ii kills over
-ANY (K) whatsoever, so this door concerns only the never-firing
-prong.
+data of the route-1' family shape, indexed without bound). L62's
+partition-free firing kill (case ii with no partition hypothesis) is
+stated for a single global rule (scope I); with per-member rules S_k
+the realized violating window must be the stopped window of its own
+class's rule, which is again per-phase class constancy (L62's
+_proof.md, "The gaps, closed by name" item (b)), and L62 states gap
+(1) without restricting it to either prong. Correction (2026-10-07):
+this paragraph formerly said case ii kills over any (K) and that the
+door concerns only the never-firing prong.
 
 **What survives.** Any resolution must either (a) find a pigeonhole
 substitute -- some finiteness the shadows impose on which family

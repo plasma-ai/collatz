@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T20:06:49Z
+updated: 2026-10-07T21:13:44Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors/div_ks_mass
@@ -41,9 +41,11 @@ The four gaps remain recorded; the composed write-up must supply exhaustive
 allocation, and the up-window tail is the original route's sharpest step.
 The intended two-band closure through
 [[theory/g2_divergence/L393_exact_factorization/_index|L393's exact factorization]]
-also targets kill(FD), but that consequence remains dependency-held at
-L393(a)'s tier 0, without independent verification, as the L683 card and
-L528 roadmap specify. The tame-face exclusion does not upgrade it.
+also targets kill(FD), through clause (d), which has no independent
+verification. kill(FD) read from L683 through L393(a) is dependency-held at
+L393(a) and has no claim card, as the L683 card and L528 roadmap specify:
+the L393 row is tier 0, and clauses (a)+(b) carry a tier-1 fragment
+warrant. The tame-face exclusion does not change that standing.
 
 **Standing caution.** L565 retains its tier-0 conditional schema after
 the earlier unconditional composite was refuted as stated. Its five

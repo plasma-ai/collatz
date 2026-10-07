@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T12:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:15:54Z
 ---
 
 # research/spine_potential/germ_channel_lockin_l112/doors/connector_class_obstruction
@@ -20,7 +20,9 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Walled by clauses (ii)-(iii) of the claim -- the brick is a theorem.
+Walled by clauses (ii)-(iii) of the claim
+([[theory/spine_potential/L112_germ_channel_lockin/_index|L112]], proved,
+tier 0) -- the brick is a theorem.
 
 **The approach.** Bar above-height cross-germ arrivals by congruence
 arithmetic: within a depth-d follow horizon, the connector block that
@@ -38,12 +40,15 @@ mechanism does not survive the boundary. Strictly in-horizon
 the whole horizon through the divergence block, so there is nothing to
 be incompatible -- the emptiness of the region is clause (ii)'s
 ultrametric dichotomy, and the tie biconditional (above-height <=> tie,
-with depth >= H + 1 at ties) is confirmed as stated. At and past the
+with depth >= H + 1 at ties) is confirmed as stated. At the
 boundary consumed = d, clause (iii) realizes EVERY target depth at
-EVERY germ pair and exit phase through explicit nonempty classes of
+EVERY ordered germ pair (same cycle allowed) and every exit phase whose
+next channel valuation is at least 2 -- every point of both nontrivial
+cycles has one; from the fixed point -1 exits always overshoot and the
+boundary is unreachable -- through explicit nonempty classes of
 [[theory/spine_potential/L93_entry_sequence_realizer/_index|Lemma V --
 the realizer's one-word-one-class nonemptiness (V1)]]: no class
-incompatibility exists for any configuration. The
+incompatibility exists for any boundary configuration. The
 true obstruction is the exact halvings ledger consumed = d + (A - B)^+
 >= d -- accounting, not congruence arithmetic. Any revival of this door
 must therefore read something classes do not fix: value growth,

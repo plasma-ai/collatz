@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:04:23Z
+updated: 2026-10-07T20:48:59Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/effective_density_calibration
@@ -40,12 +40,13 @@ the corpus:
 inverse-cube orbit M_n(k) = rep_{3^n}(2^{-1}8^{-k}) -- the
 <8>-coset, index 3 in <2>, at power-of-three conductors]]. The
 weld between the two families is fenced: the conductors 3^{2k_1}
-are never of S-unit form, and the funnel identification stays
-citable only as residual naming under
-[[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548,
-whose F1 fence records both facts]] -- the rider carried by
-[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567's
-funnel identification]]. Within that fence, the positional
+are never of S-unit form and <8> has index 3 in <2>, as
+[[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548's
+F1 fence records, asserting no weld to an S-unit family]], so the
+funnel weld stays residual naming -- the rider of
+[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567,
+whose one-object funnel identification is refuted as stated and
+re-scoped]]. Within that fence, the positional
 visitation statement for the 3-power orbit is the named open item
 of
 [[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/_index|L561's
@@ -60,9 +61,10 @@ on exactly this orbit family. The headline Theorem
 {2^k 3^l (m/N)} of rationals -- carries the hypothesis
 (N, ab) = 1 and so excludes N = 3^n verbatim; that exclusion is
 closed at the published frontier by Gayfulin-Moshchevitin
-(arXiv:2301.08212), which removes the coprimality
-hypothesis, covers Q = 3^n with explicit exponent 1/8 - eps, and
-at a = 1 gives (log Q)^{-0.243+eps} density for the principal
+(arXiv:2301.08212; not held in the library, so the statements
+attributed to it here are unchecked against a copy), which removes
+the coprimality hypothesis, covers Q = 3^n with explicit exponent
+1/8 - eps, and at a = 1 gives (log Q)^{-0.243+eps} density for the principal
 orbit -- enemy-direction (fill-in) throughout, so it extends the
 calibration technology below, never a floor. The
 tower-conductor-native part is BLMV's prime-power machinery:
@@ -104,13 +106,13 @@ windowed-minimum-bound door, THE object]] and for the repulsion
 increment
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
 coset-minimum gate names as one increment advancing three
-programs]], on the terrain
+programs once an inventory theorem lands]], on the terrain
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/window_zone_localization/_index|the
 zone-localization lead splits into an anchor-local zone and a
 generic-offset zone where the repulsion actually lives]].
 
-**Upgrade.** Extract the explicit exponents at q = 3^n -- now
-supplied directly by Gayfulin-Moshchevitin's 1/8 - eps and
+**Upgrade.** Extract the explicit exponents at q = 3^n -- supplied
+directly by Gayfulin-Moshchevitin's 1/8 - eps and
 (log Q)^{-0.243+eps} statements, where BLMV's headline excluded
 the conductor -- and check consistency against this claim's
 windowed table (18/18 rung/sign points at recorded standing,

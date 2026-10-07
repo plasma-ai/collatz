@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T01:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:15:28Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/cs_r_renormalization
@@ -24,7 +24,9 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open.** Tier-0 throughout; a reformulation lead in contract
-form. The critical-density stratum is the score-critical boundary of
+form. The computations reported below (D5, the fired falsifier, the
+drifted word) are author-recorded; no evidence is retained beside this
+page. The critical-density stratum is the score-critical boundary of
 E -- placements at density 1/log2 3 with vanishing-relative drift --
 where neither the linear strata's instruments nor the sub-linear
 band's ladder reach.
@@ -182,9 +184,9 @@ sum is +17, tape all-zeros above bit 4). The o(i) restriction is the
 exact fence separating the sign-symmetric-safe stratum from the
 E-interior where the twin's periodic realizers live; any extension
 beyond o(i) must re-spend the sign. Ghost: CS-R quantifies over words
-and consumes realization through B-a -- seed integrality, the input
-L34 (tier 1, read live) names as what genuine T has and the ray lacks
--- and B-b additionally consumes L683's reciprocals of actual orbit
+and consumes realization through B-a -- seed integrality, an input of the
+kind L34 (tier 1, read live) shows any no-divergence proof must
+consume, which genuine T has and the ghost ray lacks -- and B-b additionally consumes L683's reciprocals of actual orbit
 integers; the constant-itinerary ghost has no seed series and
 satisfies no clause. Creature/covariance: not a single-conductor
 residue statement (the constants are the whole CF fan); the creature

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/models_computation/negation_pairing_law_l70/doors
@@ -18,7 +18,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/models_computation/negation_pairing_law_l70/_index|..]]
 
 [[research/models_computation/negation_pairing_law_l70/doors/joint_negation_statement/_index|joint_negation_statement/]]: Open door: the same negation conjugation appears in four recorded
-presentations -- extension-state rig (this page), prefix-relation
+presentations -- extension-state rig (L70), prefix-relation
 involution with its 2-state transducer (L491), tag-system rig
 (L42's pivot-pair reversal), and the certificate-level spine
 mirror (L143) -- with a backward residue-system twin outside this
@@ -29,9 +29,10 @@ exists; the door holds that program and its payoff.
 is the one place an independent attack ever drew blood in this
 claim family -- a prose clause asserting s = 0 as the UNIQUE fixed
 class of neg_l fell (neg_l fixes {0, 2^(l-1)} at every level); the
-repair survived a full fresh attack program. The cataloged
-surface: clause-level readings, one-point facts, bracket collapse,
-circularity, independent re-implementation.
+repair is described as having survived a full fresh attack program
+whose record is not retained. The cataloged surface: clause-level
+readings, one-point facts, bracket collapse, circularity,
+independent re-implementation.
 
 ***
 

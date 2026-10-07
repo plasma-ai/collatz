@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-24T14:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:04:50Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/sign_detection_channels
@@ -39,13 +39,15 @@ either half. Reopening condition: none within value-compactified
 designs; the successor design is the two-probe split below.
 
 **The cycle channel, closed as separator re-encoding.** On the
-rational stratum: pole set contained in the cube roots of unity
-iff Abel mean 7/3 iff no nontrivial cycle, via the mean lemma (a
-p-cycle of distinct positive integers with mean 7/3 forces
-p <= 3) plus enumeration. The minus-side calibration is exact:
-pole sets are exactly the 2nd, 5th, and 18th roots of unity, so
-the twin conjecture is equivalent to (1 - z^90) F^- having
-integer coefficients; the missing direction (no unknown minus
+rational stratum (unshortened map C): pole set contained in the
+cube roots of unity iff Abel mean 7/3 iff no nontrivial cycle,
+via the mean lemma (a p-cycle of distinct positive integers with
+mean 7/3 forces p <= 3) plus enumeration. The minus-side
+calibration is exact: pole sets are exactly the 2nd, 5th, and
+18th roots of unity, so the twin conjecture is equivalent to
+(1 - z^90) F^- being a polynomial for every positive seed (its
+coefficients are integers for every seed, so integrality alone
+says nothing); the missing direction (no unknown minus
 cycle of length dividing 90) was closed by a verifier -- a new
 cycle forces a two-log margin below 89/(3*10^6) against a
 computed minimum of 0.002088, the constant reproduced in-tree.

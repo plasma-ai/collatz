@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:31:23Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/bx/bx2_ancestry_structure_l98/doors
@@ -19,10 +19,10 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/bx/bx2_ancestry_structure_l98/doors/ghost_forest_repair/_index|ghost_forest_repair/]]: Open door: can an S*-style divergent witness be repaired to
 satisfy BX(eps, infinity)? Any such repair must attach a full
 backward forest to the planted ray, with growth floored at
-x^(1/4) (this claim) and ceilinged near x^(1/2) by the Ax1 mass
-budget; BX2 label rigidity pins the whole forest to one 3-adic
-root label. A worst-phase Perron lower bound > 1/2 at any level
-closes the question negatively.
+x^(1/4) (this claim; above x^(7/16) by L130) and ceilinged near
+x^(1/2) by the Ax1 mass budget; BX2 label rigidity pins the whole
+forest to one 3-adic root label. A worst-phase Perron lower bound
+> 1/2 at any level closes the question negatively.
 
 ***
 

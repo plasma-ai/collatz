@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:46:11Z
 ---
 
 # research/g2_divergence/c1/anchored_ray_family_l56/doors/depth_uniform_anchor_control
@@ -42,13 +42,16 @@ completeness (the falsifier theorem of the barrier cluster, L16).
 Coefficient-only mechanisms are sign-blind and refuted by the 3n-1
 cycles (the b-blindness theorem
 [[theory/models_computation/L48_b_blindness_theorem/_index|L48]], the
-exact carrier of that constraint). Counting statistics at
-the classical input grade provably force no density bound at all (the
-class-A barrier line, b2 family).
+exact carrier of that constraint). Counting statistics at the classical
+input grade provably force no nontrivial density bound on the bad set
+(the class-A barrier line, b2 family: the two-track witnesses L49 and
+the Tao-grade boundary L437), although they do yield Terras-type
+density-1 finite stopping time (L32).
 Jointly: the gap is characterized from two sides -- this backward-tree
 side (the forcing of (e)) and the barrier side, whose certified
-level-exponent brackets (threshold floor L57; brackets L89, L113, L58)
-rise with the level but stay below 1 at every measured level --
+level-exponent brackets (threshold floor L57; level-2 and level-3
+brackets L89, L113, with windowed lower bounds from L58) have ceilings
+that rise with the level but stay below 1 at every measured level --
 consistent with, never proof of, the depth-uniform framing.
 
 **First increments an opener could take.** A depth-window relaxation: control

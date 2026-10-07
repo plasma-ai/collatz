@@ -15,7 +15,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:07Z
 ---
 
 # research/g2_divergence/any_defect_pointwise_identity_l557/leads/off_stem_census_floors
@@ -51,7 +51,7 @@ L564's certificates read onto it verbatim:
   exactly the "lower bounds for the finite coset-segment minima" this claim's
   roadmap names as its open Next item.
 - **Clause (5), the exact terrain.** Exact odd off-stem minima with word
-  witnesses at every `tau <= 53`, including a drift-subcritical stratum at
+  witnesses at every `2 <= tau <= 53`, including a drift-subcritical stratum at
   `c_0 = 2` — the same prefix hypothesis class as L548's Corollary DIV and its
   sharper `{1,2}`-word constant. These are exact certified values, not bounds,
   on the odd-representative stratum (the defect family's `m(w) = 3^e U_w - 5`

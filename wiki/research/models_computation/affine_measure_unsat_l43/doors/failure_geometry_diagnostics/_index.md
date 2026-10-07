@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T18:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:07:09Z
 ---
 
 # research/models_computation/affine_measure_unsat_l43/doors/failure_geometry_diagnostics
@@ -41,8 +41,10 @@ cores are order-dependent and minimal rather than minimum, so
 location claims must be stated up to that slack (the claim's own
 full-mode legs re-derive cores with a fixed deterministic order for
 exactly this reason). Candidate program: sweep certificate classes
-against the general-(m, b) rig family (the L42 side names the
-family; the transducer-side conjugation is claim
+against the general-(m, b) rig family (L42 supplies the one
+tag-system cousin, D' for 3n-1, so further rigs need their own
+harness tables; the transducer-side conjugation between (m, b) and
+(m, -b) is claim
 [[theory/models_computation/L491_negation_conjugation_transducer/_index|L491]])
 and tabulate
 core locations — a class whose core stays put under the sign flip is

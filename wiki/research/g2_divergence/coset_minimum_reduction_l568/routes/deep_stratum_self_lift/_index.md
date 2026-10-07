@@ -5,15 +5,15 @@ desc: |
   threshold (2^v at least the fiber length) has backward fiber at
   most one through the keyhole reading, so L568's inventory
   integer-lift clause is theorem-shaped on the deep stratum, while
-  the shallow stratum is generically 7-ambiguous and forces the
-  master-ladder reading.  Exhaustive finite probe record with exact
-  sharpness controls; the general-rung statement is the posed
-  sub-problem.  Lead language throughout.
+  the shallow stratum is depth-2-ambiguous on every probed local
+  fiber and forces the master-ladder reading.  Exhaustive finite
+  probe record with exact sharpness controls; the general-rung
+  statement is the posed sub-problem.  Lead language throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T13:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:06:25Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/deep_stratum_self_lift
@@ -61,16 +61,17 @@ histogram/transition implementation reproduces every serialized field.
 
 **The two-stratum reading.**  The enemy events of
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] sit at
-bounded depth V.  For V <= 2 the spine reading is generically
-7-ambiguous — all 7,153 local fibers at (19,12) are depth-2-ambiguous —
-so the shallow stratum FORCES the tight-interleave/master-ladder
-reading by the enemy's own event class, where the lift is
-unconditional up to a {0,1} ambiguity.  Deep stratum self-lifts;
+bounded depth V.  For V <= 2 the spine reading is ambiguous: every
+one of the 7,153 local fibers at (19,12) holds at least two depth-2
+states, and the joint prefix reading (fibers of at most 7 states)
+still leaves 36,788 depth-2-ambiguous fibers — so the shallow stratum
+FORCES the tight-interleave/master-ladder reading by the enemy's own
+event class, where the lift is unconditional up to a {0,1} ambiguity.  Deep stratum self-lifts;
 shallow stratum forces the master ladder: the inventory question
 splits into two strata with different, named mechanisms.
 
-**Consumer uniqueness.**  At current filed standing exactly one
-consumer of subsequence-faithfulness exists: L568's
+**Consumer uniqueness.**  On the filed record exactly one consumer
+of subsequence-faithfulness exists: L568's
 conditional-inventory integer-lift leg (with the windowed demand's
 dominance interface).  With the self-lift the deep-stratum consumer is
 already fed; no new consumer statement is needed, and none is posed.
@@ -91,6 +92,6 @@ sign decision is taken there beyond the recorded ambiguity data.
 
 **What is not claimed.**  Finite evidence plus an elementary candidate
 argument, not an all-rung audit of the imported fiber stack; nothing
-about the shallow stratum beyond the recorded 7-ambiguity census; no
-inventory theorem, no windowed-minimum bound, no claim on L528's
-statement itself.
+about the shallow stratum beyond the recorded depth-2 ambiguity
+census; no inventory theorem, no windowed-minimum bound, no claim on
+L528's statement itself.

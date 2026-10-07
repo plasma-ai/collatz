@@ -2,15 +2,15 @@
 name: research/g2_divergence/c1/anchored_ray_family_l56/doors/sharp_per_depth_asymptotics
 desc: |
   Dormant door: sharpen the deliberately crude per-depth word bound
-  (base (L + d)/2 + 4, exponent d) to true per-depth asymptotics for
-  #(A_d cap [1, x]). The machinery is the word encoding of clause
-  (d); no consumer needs sharpness, and no claim asserts
-  the crude base is best.
+  (base floor((d + log_2 x)/2) + 4, exponent d) to true per-depth
+  asymptotics for #(A_d cap [1, x]). The machinery is the word
+  encoding of clause (d); no consumer needs sharpness, and no claim
+  asserts the crude base is best.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:46:11Z
 ---
 
 # research/g2_divergence/c1/anchored_ray_family_l56/doors/sharp_per_depth_asymptotics

@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:35Z
 ---
 
 # research/g2_divergence/c2/level4_steered_witness_l432/doors/non_synthetic_witness
@@ -30,7 +30,8 @@ would show the TRUE system beats every class-certifiable bound on a
 genuine orbit basin, making the class-versus-truth gap non-synthetic.
 
 **Why it is distinct.** Every other route to the level-4 bracket
-runs through constructed schedules and Perron certificates --
+runs through constructed schedules and their certificates (Perron
+certificates for the ceiling, window certificates for the floor) --
 objects of the method class. This route runs through the true tree
 only: no schedule, no model, no certificate family. It trades the
 search problem for a hard analytic one (unconditional density lower
@@ -42,4 +43,8 @@ supply.
 
 **Status.** Open: recorded as a named successor move next to the
 bracket; no attempt, partial result, or obstruction is recorded
-against it.
+against it. The same target -- a positive-density lower bound for
+tree_{-1}(5) -- is L16's
+[[research/g2_divergence/c2/negation_transfer_isomorphism_l16/doors/positive_density_for_cousin_trees/_index|positive-density
+door]], where it would upgrade the co-completeness barrier to a
+density barrier.

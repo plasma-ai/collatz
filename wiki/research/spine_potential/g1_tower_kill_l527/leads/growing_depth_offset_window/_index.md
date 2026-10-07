@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-08-05T22:32:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/growing_depth_offset_window
@@ -230,8 +230,10 @@ admissible with `v₂(z_j) = d_j` at every block; the G1 weld holds
 letter for letter, `x_{N_j} = z_j − 1`, LOCK valuations exact); the
 offset form, the tail recursion on both endpoints of an exact `S_∞`
 bracket (tail ratio `≤ 8/9`), the window bounds
-`0 < Σ^{(j)} ≤ 9(2/3)^{d_j} < 2^{d_j}` and `z_j = Θ_j − Σ^{(j)}` all
-hold exactly; the margins `Σ^{(j)}/2^{d_j}` decrease strictly to below
+`0 < Σ^{(j)} ≤ 9(2/3)^{d_j}` and `Σ^{(j)} < 2^{d_j}` (the bound
+`9(2/3)^{d_j}` equals `2^{d_j}` at depth 2, so the two are checked
+separately) and `z_j = Θ_j − Σ^{(j)}` all hold exactly; the margins
+`Σ^{(j)}/2^{d_j}` decrease strictly to below
 `2^{−12000}` at block 20. Two mutation controls must fail: minus-lane
 deposits break the offset form, and an off-by-one depth breaks
 admissibility. Finite scope: the driver proves nothing about any

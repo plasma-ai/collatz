@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:14:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:35Z
 ---
 
 # research/g2_divergence/b2/forced_phase_procedure_l436/doors/mixed_offset_classification
@@ -19,15 +19,17 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**The question ([GAP-J2a']).** The claim decides two j = 2 instances;
-the general classification -- which mixed-offset Level-M systems
-(j >= 2, offsets not all equal) admit any Ax4 pair (theta, beta) --
-remains open. Conjecture: none do. The deviation-dynamics mechanism on
-the claim page supports this: offset mixing decouples phase
-feasibility (a congruence in the forced deviation d(z)) from
-arithmetic feasibility (a congruence in z), so the forced tree only
-needs to offer one genuine odd edge at a node with 3 not dividing
-2 d(z) + (b - 1) to kill the instance.
+**The question ([GAP-J2a']).** The claim decides two j = 2 mixed-offset
+menus, (1, 5) and (1, 7), and neither admits an Ax4 phase; only (1, 5)
+is a Level-M member, since (1, 7) fails L33's nondegeneracy (Nd) (claim
+standing, 2026-10-07). The general classification -- which mixed-offset
+Level-M systems (j >= 2, offsets not all equal) admit any Ax4 pair
+(theta, beta) -- remains open. Conjecture: none do. The
+deviation-dynamics mechanism on the claim page supports this: offset
+mixing decouples phase feasibility (a congruence in the forced deviation
+d(z)) from arithmetic feasibility (a congruence in z), so the forced
+tree only needs to offer one genuine odd edge at a node with 3 not
+dividing 2 d(z) + (b - 1) to kill the instance.
 
 **What a theorem needs (exactly three pieces).**
 
@@ -51,4 +53,5 @@ needs to offer one genuine odd edge at a node with 3 not dividing
 would make Ax4 a clean dichotomy across the Level-M family (j = 1
 with unit offset: theorem; everything else: impossible), sharpening
 the compliance table's boundary and making the Ax4 -> Ax4^M
-separation a family-wide fact rather than a two-instance one.
+separation a family-wide fact rather than one resting on the single
+Level-M member (1, 5).

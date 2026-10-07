@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-08-05T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:59:08Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/unexplored_leads_shell_ascent
@@ -70,8 +70,8 @@ value graduates to its own claim per the anatomy.
   room grows with |D_r| exactly as excess does -- the frame rule is
   the optimum of the two-column ledger the addendum's M-formula
   records. Consistent with the addendum's F-cap: at r = 2,
-  F <= b_2 = 9 bits, so ~38 of the 46 unit-depth excess bits at the
-  (14,11) level need genuine CANCELLATION -- which the flat-form row
+  F <= b_2 = 9 bits, so at least 37 of the 46 unit-depth excess bits
+  at the (14,11) level need genuine CANCELLATION -- which the flat-form row
   below quantifies as a three-distance quantized supply, two independent
   derivations agreeing.
 - **The deformed-Ostrowski carry lemma (the posed sub-problem of
@@ -170,7 +170,8 @@ value graduates to its own claim per the anatomy.
 - **The bounded-depth endpoint hint (design constraint for the
   area_r bar items 3-4).** Hunt the fixed-coefficient bound at
   BOUNDED depth only: at m = 3, L618(iv)'s closed form is a
-  TWO-monomial object whose normalized rows could admit a fixed
+  TWO-term object (3^{q_{j-2}+q_{j-3}} H_j H_{j-1} plus one power of
+  2) whose normalized rows could admit a fixed
   comparison of the (R)-style; any bound must survive large-a
   levels (the (14,11) near-miss is a depth-3 site with a_14 = 55).
   Consistent with the recorded depth-3 both-legs data.
@@ -183,7 +184,13 @@ value graduates to its own claim per the anatomy.
 - **The four-term bridge aim flag.** The
   four_term_window_bridge lead's object was flagged as needing an
   aim correction before it is pursued; the correction itself is
-  reconstruction-owing (not carried). The flag survives so the
+  reconstruction-owing (not carried). The
+  [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|two_defect_frontier]]
+  door records two of the lead's premises as unsupported: the
+  collapsed two-defect object is not a fixed-coefficient 4-term
+  S-unit equation under any normalization found, and the
+  92.8/76.0-percent closure pair (hence the lead's 7.2/24.0-percent
+  open strata) has no runnable derivation. The flag survives so the
   lead is re-audited before any push rather than pursued as filed.
 
 **What would change this door.** Any entry pushed past its first

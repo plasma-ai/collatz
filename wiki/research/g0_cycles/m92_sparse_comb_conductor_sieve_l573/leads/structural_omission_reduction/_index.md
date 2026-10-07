@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T15:16:56Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:01:41Z
 ---
 
 # research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/structural_omission_reduction
@@ -167,7 +167,8 @@ fixed-conductor instrument at any depth, with any completion accounting, can be
 strictly weaker than the kill. The route's entire residual power is word-level
 counting, which is exactly what the lead's brick rules out. The lead's reading
 — "the x-freeness is a soundness PASS for the instrument and a power ceiling for
-the route" — is now a theorem on the point side, not only a cost verdict.
+the route" — has a candidate theorem (N1) on the point side, not only a cost
+verdict.
 
 ### 2.3 The narrow-window sharpening (candidate; a by-product worth its own row)
 
@@ -208,9 +209,9 @@ demanded residue; one witness is mask `0x5280d7`, shifting blocks
 
 The family: 91 nonfinal deviation levels `s_1 = 30`,
 `s_{m+1} = floor(84 s_m/53) + 70 - m`, with `a_30 = 5`, `a_{s_m} = 2` for
-`2 <= m <= 91`, `a_K = L - 93 = 120287136981023372016`, all other letters 1,
-and the `2^28` shifts `s_m -> s_m + eta_{m-20}` for `20 <= m <= 47`. Its carry
-has the closed form
+`2 <= m <= 91`, `a_K = L - 93 = 120287136981023372016` (`L = A - K`), all
+other letters 1, and the `2^28` shifts `s_m -> s_m + eta_{m-20}` for
+`20 <= m <= 47`. Its carry has the closed form
 
     S/3^K = 1 + (2^4-1) q^30 + sum_{m=2}^{91} 2^{m+2} q^{s_m+eta_m} - 2^94 q^K,
     q = 2/3,
@@ -304,7 +305,7 @@ the second and third `p`-adic digits of the integrality condition —
 `24.04 + 4.27`. **Neither is reachable, and the reason is not residue-theoretic:**
 the `k >= 2` conditions pin `x` against its own word, so they are pair
 conditions rather than word (class) predicates — the walled lead already fences
-this, "a demand mod p^2 reintroduces x mod p, it stops being a class predicate"
+this, "a demand mod p^2 reintroduces x mod p — it stops being a class predicate"
 — and evaluating them for an individual candidate requires `b_A`, i.e. the whole
 length-`A` word, `A = 325919355854421968365` shortcut steps. No candidate's full
 word is computable; the sieve's handles stop at prefix depth `k <= 122`, and

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T12:11:54Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:49:06Z
 ---
 
 # research/g2_divergence/exact_factorization_l393/leads/wave_minima_sunit_count
@@ -40,8 +40,8 @@ door, wall, or tier move is made here.
 The intake arrived as a claimed journal article, but its venue failed the
 integrity check.  The authentic *Uniform Distribution Theory* is published by
 the Mathematical Institute of the Slovak Academy of Sciences, carries ISSN
-1336-913X / eISSN 2309-5377 and DOI prefix `10.2478/udt`, and lists volume 20
-(2025) as its latest volume.  The intake identifier instead resolved to an unrelated engineering
+1336-913X / eISSN 2309-5377 and DOI prefix `10.2478/udt`, and listed volume
+20 (2025) as its latest volume when the intake was checked.  The intake identifier instead resolved to an unrelated engineering
 publisher whose surface exposed no ISSN or editorial board; its issue chronology
 and pagination were internally inconsistent and included an off-scope article.
 The manuscript itself was not retrievable.  The intake venue and identifier are

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:09:51Z
 ---
 
 # research/models_computation/dk_machine_rederivation_l129/doors/refute_the_rederivation
@@ -55,11 +55,17 @@ the corpus-internal tables. The designed prongs:
 
 **Why it is walled.** Every prong terminates in a re-derivation.
 The trichotomy re-derivation is Step 1 of [_proof.md](../../../../../theory/models_computation/L129_dk_machine_rederivation/_proof.md)
-verbatim; the inventory recount, the adversarial certificate probes
-(deterministic straddle-and-lift samples), the independent
-minimality/stability scans, and the corruption probes are all
-re-authored as permanent legs of `evidence/main.py`, green in both
-modes. The wall is the re-run, not any recorded verdict: a future
-attacker should rerun the evidence and extend prong 3 with deeper
-lifts, which the comparator case analysis (_proof.md Step 3) predicts
-harmless at every depth.
+verbatim; the inventory recount, Moore minimization over reachable
+states with the stability levels checked as language equivalences,
+and prongs 3 and 5 in part are permanent legs of `evidence/main.py`,
+green in both modes. Prong 3 is covered by a deterministic sample,
+not every class: every 511th class at k = 17 and 18 for (3, +1), full
+mode only, at its threshold-straddling high parts, high parts 1 and 2,
+and a lift by 2^63. Prong 5 is covered by three mutation legs: a
+bumped ray threshold, a flipped accept bit, and a widened witness
+piece bound; the transition reroute, size lie and non-minimal padding
+are not legs. The wall is the re-run, not any recorded verdict: a
+future attacker should rerun the evidence, widen prong 3 to every
+class with deeper lifts, which the comparator case analysis
+(_proof.md Step 3) predicts harmless at every depth, and add the
+missing corruptions of prong 5.

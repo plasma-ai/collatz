@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-05T22:32:36Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:06Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/wedge_interior_height_kill
@@ -140,7 +140,7 @@ composition, but no page displays it, and COROLLARY N1′'s two-channel
 repair turns on it; it is therefore filed as its own display.
 
 **Calibration against N1′'s own exhibit.** On the strict past
-`0^{t−8}1^70` with maximal window `1^2`, `O_t = 7` and
+`0^{t−8}1^7 0` with maximal window `1^2`, `O_t = 7` and
 `C_t = 2059·2^{t−8}`, so `log₂(1+S_t) = t − 8 + log₂(2059/2187 + 2^{8−t})`
 and the bracket yields `δ − δ̂ = t − 8` — exactly the opposite-sign
 exhibit's unbounded gap (`δ = 1`, `δ̂ = 9 − t`; driver leg C reproduces

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:33:47Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/realization/joint_involution_statement_l131/doors
@@ -21,7 +21,7 @@ multipliers m and match full instance tables across the three
 formalisms. The transport lemma and boundary law hold verbatim
 for every odd m, and L106's dictionary and trichotomy are already
 general-m theorems; what is missing is the derived cell tables
-themselves beyond the m = 5 first-column facts.
+themselves beyond the two m = 5 column-opening facts.
 
 ***
 

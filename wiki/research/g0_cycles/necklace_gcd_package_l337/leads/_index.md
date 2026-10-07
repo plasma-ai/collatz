@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g0_cycles/necklace_gcd_package_l337/leads
@@ -24,7 +24,7 @@ functions a symbol can realize, and reconstruct the symbol from
 its reciprocity. That is the machinery for the (2,3)-deformed,
 valuation-weighted reciprocity the perpetuity/quasimorphism lead
 names at the ladder Wronskian; Manin's non-commutative symbols
-are the published escape from that lead's ax+b funnel
+are a published candidate escape from that lead's ax+b funnel
 obstruction. Tier-0 context.
 
 [[research/g0_cycles/necklace_gcd_package_l337/leads/perpetuity_quasimorphism_direction/_index|perpetuity_quasimorphism_direction/]]: Open lead: the fair shortcut recursion is a Kesten perpetuity at
@@ -38,8 +38,8 @@ twin-odd, bounded defect, nonzero class. Tier-0 lead material.
 are the exact template of the perpetuity lead's named attack --
 non-counting quasimorphisms from bounded odd weights on syllable
 exponents, defect bounded locally at the concatenation seam and
-modular in the weights, nonzero bounded classes. The word
-language's syllable coding is L37's (v, t) alphabet; the open
+modular in the weights, nonzero bounded classes. L37's (v, t)
+alphabet reads the word language's runs of the letter 1; the open
 work is rho/cone-dependent weights. Tier-0 context.
 
 ***

@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-08-05T22:31:05Z
-updated: 2026-09-18T11:45:00Z
+updated: 2026-10-07T21:10:40Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/uss_j0_subcritical_boundary
@@ -58,8 +58,9 @@ independent six-leg cycle (frozen on 2026-08-01,
 the THEOREM A, COROLLARY B, THEOREM N2 and package-head legs
 `refutation-failed`, the THEOREM N1 + COROLLARY N1′ and THEOREM R2 legs
 `refuted-as-stated` with the two-channel repair filed on the
-bridge page — "zero failures" describes only the keeper-leg reruns, and this
-entry consumes the repaired two-channel frame only. USS-J0 is tier 0
+bridge page — the "zero failures" on the bridge's evidence card describes
+only its author-side drivers, never a verification verdict, and this entry
+consumes the repaired two-channel frame only. USS-J0 is tier 0
 author-recorded (126,469 exit-determining checks), with the I.5-L527
 direction candidate and TAIL TRANSPORT unwritten. **The composed statement is
 tier 0** and is not promoted by its author.

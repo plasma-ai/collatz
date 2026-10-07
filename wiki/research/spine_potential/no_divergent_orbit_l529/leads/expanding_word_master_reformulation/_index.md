@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T15:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:54:52Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/expanding_word_master_reformulation
@@ -91,7 +91,7 @@ digit rigidity) address the functional directly in these coordinates.
 
 ## Layer 2 — MI, the master instrument (instrument layer)
 
-No single non-tautological **held theorem** of the common schema currently
+No single non-tautological **held theorem** of the common schema
 serves all three kill shells. The tier-0 `dual_completion_demand_law` records a
 candidate regime split at content level: one normal form, different proposed
 filters, one self-contained class-uniform counterexample, and two conditional
@@ -101,21 +101,24 @@ impossible. What one statement could serve is the
 
 > **MI.** A windowed lower bound for least representatives of the named
 > `⟨2⟩`-coset family at S-unit conductors `D = |2^A − 3^K|`:
-> `m(coset) ≥ ε(D)`, window quantified — precisely the bound L568's own
-> statement block names as MISSING.
+> `m(coset) ≥ ε(D)`, window quantified — the windowed-minimum lower bound
+> L568's card records as the missing object (its statement asserts that no
+> windowed minimum grows).
 
 The three shells consume three window regimes — three instances of one
 bound, not one theorem: **L526** needs the window-0 / one-cell form at
 the single pinned `m = 92` conductor (finite; the corner door's own bar
 sets its cost); **L528's corner** needs polylog(`D`)-window escape
-infinitely often along log-band ladders (the band pins
-`Δ_N/2^{H_N} = Θ(N²)`, so tape termination at offset `t` needs
-`m(coset_N) ≤ N²·2^t` forever). The filed tier-0 band-to-digit page records
+infinitely often along log-band ladders (the band's tier-0 conditional
+fragment pins `Δ_N/2^{H_N} = Θ(N²)`, so tape termination at offset `t` needs
+`m(coset_N) ≤ N²·2^t` forever). The filed tier-0
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band-to-digit page]]
+records
 candidate exact digit and lift coordinates but leaves this adaptive pointwise
 nonavoidance gate open; those coordinates are not a proof edge here. Corrected
 CAP gives only finite localization and no categorical residual fence.
 **L527** needs the same ladder statement on
-quadratic-drift schedules. Calibration honesty, carried verbatim: the
+quadratic-drift schedules. Calibration honesty: the
 polylog middle band is Borel–Cantelli-critical — the random model
 predicts the kill with convergent margin, zero slack, the same `c = 1`
 boundary as the ledger sieve — so no counting or measure argument closes
@@ -139,13 +142,14 @@ terminates", false unless `c | M`, so the statement reads the lane
 constant rather than transporting blindly. Twin: M2 transports to the
 twin as a conjecture about twin divergence (unfalsified; twin cycles are
 periodic, outside M2's class), and MI's carry cosets negate exactly
-(L568's both-signs clause: twin geometry is the negated coset).
+(L568's twin-dictionary clause (2): the twin's geometry is the negated
+coset).
 
 ## What would upgrade this
 
 The bridge mint (the named obligation), then the M2 mint as a claim of
 record; independently, any proved MI instance in any of the three window
-regimes — the window-0 cell instance is finite and within reach now, the
+regimes — the window-0 cell instance is finite and within reach, the
 quadratic-drift instance may already have a proved-candidate cousin in
 the corpus's q-difference lane (a downstream check owed at consumption,
 not asserted here), and the polylog middle band is the war.

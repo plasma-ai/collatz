@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:07:31Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/sub_period_convergence
@@ -33,7 +33,11 @@ g0 side the ambient group is H = <2,3> <= F_p^*; on the g2 side
 it is the unit group at S-unit and 3-power conductors; in both,
 the full-period/full-box calculus is closed exactly and the one
 open question is a short-segment statement about the same cyclic
-walk.
+walk. Corrected 2026-10-07: the g2 localization was stated as an exact
+reduction and L567 as paying three programs at once; both claims were
+refuted as stated and re-scoped to conditional transfers, the windowed
+table's door is met at recorded standing, and the page now reads them
+so.
 
 **The g0 localization.**
 [[theory/g0_cycles/L85_two_shift_normal_form/_index|L85 (proved, tier 0)
@@ -48,22 +52,25 @@ doubling-orbit sums P_L(c) with L << sqrt(p), below every
 completion-type threshold]]. Everything else on that side is exact
 combinatorics; the wall is the lone residual.
 
-**The g2 localization.** This claim is the same move one area
-over: the board's center gate (per
+**The g2 localization.** This claim poses the same move one area
+over, at conditional strength: the board's center gate (per
 [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567's
-funnel identification, which makes one windowed coset-minimum
-increment pay the deep-horn, kernel-pointwise, and funnel programs
-at once]] and
+conditional funnel transfer, under which a lower bound for L568's
+windowed minima pays a stated DEEP/kernel stratum only given a new
+rung, anchor and transport theorem]] and
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
 coset_minimum_gate door, which ranks this claim's missing bound as
-the front's center gate]]) reduces the residual to offset-windowed
+the front's center gate]]) asks for lower bounds on offset-windowed
 small-representative events for one recursive family of <2>-cosets
-at S-unit conductors;
+at S-unit conductors, and L568's re-scoped reduction transfers such
+bounds to the residual geometries only under an inventory theorem
+that is not proved;
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/window_zone_localization/_index|the
-zone-localization lead places that residual exactly: observed
-windowed minima at the Poisson D/W scale, the missing repulsion
-at generic offsets]]. The kernel-pointwise leg of the same funnel
-is the <8>-coset object at 3-power conductors that
+zone-localization lead places that residual: observed windowed
+minima at the Poisson D/W scale, the missing repulsion at generic
+offsets, read in its corrected dlog coordinate]]. The
+kernel-pointwise leg of the same funnel is the <8>-coset object at
+3-power conductors that
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561 (proved,
 tier 0) pins: the full-period layer is toothless -- full-period
 coset minimum the constant 4, unique minimizer -- and each
@@ -138,15 +145,20 @@ concrete transport test in either direction: an F_p analog of
 L561's carry duality on L85's box S_k(p) (does the corner regime
 carry an exact dyadic dual?), or L85's coset-itinerary
 conditioning applied to this claim's windowed table (18/18
-rung/sign points, author-recorded only -- the
+rung/sign points; the
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_table_pass/_index|windowed_table_pass
-door]] is owed before any constants are leaned on). **Kill:** if
+door]] is met at recorded standing by an independent exact
+recomputation, and constants are leaned on through that leg, not the
+table as first recorded). **Kill:** if
 both tests come back structureless -- no F_p dual, and itinerary
 conditioning moves nothing on the windowed minima -- the
 convergence is taxonomy, not transport, and the lead dies as a
 navigation note.
 
-**Executed itinerary test (one rung, exact).**  At (84,53),
+**Executed itinerary test (one rung, exact; author-recorded, with no
+evidence script retained in this entry -- the factorization, the
+membership of 3 in <2> at each ray prime, and the index 4 recompute
+exactly; the position counts have no retained check).**  At (84,53),
 D = 3^53 - 2^84 with ray primes {11, 467, 11979433, 657030219467},
 computed exactly with certified local orders, full Pohlig-Hellman
 local dlogs, and generalized-CRT reconstruction of every global

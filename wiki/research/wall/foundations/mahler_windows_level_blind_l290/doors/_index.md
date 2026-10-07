@@ -10,19 +10,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:21:17Z
-updated: 2026-10-07T20:15:08Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/wall/foundations/mahler_windows_level_blind_l290/doors
 
 [[research/wall/foundations/mahler_windows_level_blind_l290/_index|..]]
 
-[[research/wall/foundations/mahler_windows_level_blind_l290/doors/estate_verification/_index|estate_verification/]]: Open door: independent adversarial verification of this claim
+[[research/wall/foundations/mahler_windows_level_blind_l290/doors/estate_verification/_index|estate_verification/]]: Open door: independent adversarial verification of L290, posed
 together with its data supplier L289. Discharged by a
 fresh-context refutation attempt that re-derives every clause of
-both statements from scratch and re-runs and attacks both
-evidence legs. L289 stands at tier 1 by its own review; the
-demand stands for L290, still at tier 0 (author-recorded).
+L290 from scratch and re-runs and attacks its evidence. L289
+stands at tier 1 by its own review (2026-09-18); the demand
+stands for L290, at tier 0 (author-recorded).
 
 [[research/wall/foundations/mahler_windows_level_blind_l290/doors/tail_functional_survivors/_index|tail_functional_survivors/]]: Open door: the named survivors of the finite-window kill --
 coefficient decay slopes (= residue levels via the L289

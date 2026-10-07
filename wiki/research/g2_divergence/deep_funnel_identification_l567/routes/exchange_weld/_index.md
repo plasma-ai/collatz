@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:08:53Z
 ---
 
 # research/g2_divergence/deep_funnel_identification_l567/routes/exchange_weld
@@ -49,7 +49,8 @@ as of 2026-09-18 it read tier 1) carries the degenerate-fiber factorization.
 
 **Degeneracy classified.** d_P = 1 iff the pivot's fixed point c_P/D_P is
 an integer iff P is a realized-cycle word of either sign (census through
-length 7: (1), (2), (1,2), (2,1), and the seven rotations of the 17-family;
+length 7 over the alphabet {1,2,3,4}: (1), (2), (1,2), (2,1), and the
+seven rotations of the 17-family;
 |D_P| = 1 only at (1), (2), (1,2)-rotations, by Catalan). Two standing
 obstructions follow, recorded so the ground is not re-walked: a conductor
 transport carrying the F1 object *from* 3^{2k_1} *to* |2^A − 3^K| is
@@ -63,13 +64,15 @@ consuming direction with the cost relocated into the bound's conductor
 scope (the 3^tau analog, a strengthening of the demanded theorem, not a
 bridge).
 
-**Scope fence, machine-certified.** The general-pivot label-closure clause
+**Scope fence, exactly certified.** The general-pivot label-closure clause
 — that −c'_P mod d_P always lands in the recursive family
 ±3^b(D_{k−1})^{−1}⟨2⟩ — is FALSE on the cyclic-factor reading: at the
 (19,12) rung, the cyclic pivot (2,2,1,2,1,2,2,1,2) has c_P = 81725,
 d_P = 2617 prime, normalized target 2109, and 2109^1308 ≡ −1 (mod 2617)
 while (−1), 2, 3 are all 1308th-power residues — the target lies outside
-⟨−1, 2, 3⟩ entirely (Euler criterion; exact certificate in evidence/). The
+⟨−1, 2, 3⟩ entirely (Euler criterion; the figures were recomputed exactly
+on 2026-10-07; evidence/ holds no leg for this certificate, its rung leg
+reading the (8,5) rung). The
 weld claim therefore files WITHOUT that clause: either the label family
 widens, or the admissible pivot class restricts (at convergent-rung words
 the label equals the Böhm–Sontacchi numerator and the closure rides
@@ -80,7 +83,10 @@ pass owed).
 non-degenerate stratum: L566's DEEP residual, the kernel-pointwise gap, and
 L568's family become one object with an exact multiplier — a single
 windowed coset lower bound at the center gate transfers to the kernel
-program through the identity. L544(e)'s margin
+program through the identity. L566 and L568 were both refuted as stated
+and re-scoped in place to conditional templates; the objects named here
+are the ones their conditionals name, and the inventory theorem L568's
+reduction needs is not proved. L544(e)'s margin
 quarantine is untouched and stands.
 
 **Posed sub-problem.** Mint the suffix-tail exchange claim (five clauses,

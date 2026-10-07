@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T21:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:42Z
 ---
 
 # research/g2_divergence/bx/level3_phase_engine_l103/doors/lemma_s_saturating_witness
@@ -51,9 +51,11 @@ properness (Ax1's sublevel sets are finite) -- so no member exists
 there either.
 
 **What survives.** The saturation target was the wrong witness shape;
-the live residual is the Ax2-WINDOW-saturating member (odd steps at
-s(O) = (2/3)(s + C1) with C1 large), which prices the SL(eps) upper
-face's additive constant rather than the 2-Lipschitz booking. That
-program is fenced and carried at the W-SAT witness claim
+the live residual is the Ax2-WINDOW-saturating witness (odd steps at
+s(O) = (2/3)(s + C1)), which prices the additive constant of SL(i)'s
+upper face rather than the 2-Lipschitz booking. That program is
+carried at the W-SAT witness claim
 [[theory/g2_divergence/bx/L156_wsat_engine_witness/_index|L156]] (this
-theme).
+theme), fenced to non-periodic roots and proved for the engines'
+hypothesis set only: W-SAT is a size-surgered structure, not a
+class-A member, and the full-class non-entailment is open there.

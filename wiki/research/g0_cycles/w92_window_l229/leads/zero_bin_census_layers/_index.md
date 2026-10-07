@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:46Z
 ---
 
 # research/g0_cycles/w92_window_l229/leads/zero_bin_census_layers
@@ -77,8 +77,11 @@ page's strength:
   gap-independent -- every candidate vanishing sum forced through the
   prescribed coset sequence, so any future cancellation argument can
   condition on it for free]]: a deterministic, position-indexed coset
-  constraint is precisely a product-automaton factor; the door's
-  intersection acquires it at zero cost.
+  label is precisely a product-automaton factor; the door's
+  intersection acquires it at zero cost. Every word carries the
+  itinerary (it is gap-independent), so the factor removes no word:
+  it organizes the per-prime state space by coset, and is
+  nontrivial only at primes with d = [H : <2>] > 1.
 - [[theory/models_computation/L91_certificate_validity_decidable/_index|L91
   decides validity of NFA-presented certificate families in
   polynomial time by exact integer arithmetic, with a verified
@@ -99,9 +102,10 @@ page's strength:
 **Available mathematical inputs.** Every automaton and census layer
 required for the proposed finite-state construction is a
 proved, evidence-green card: the per-prime census machine (L59), a
-free block-granularity constraint to intersect (L85, with L231 the
-block-level pin the door already cites), the discipline for deciding
-NFA-presented families exactly with re-verifiable witnesses (L91),
+free position-indexed coset factor that organizes rather than prunes
+(L85), with L231 the block-level pin the door already cites, the
+discipline for deciding NFA-presented families exactly with
+re-verifiable witnesses (L91),
 and the exact resolution law for the one coupling known to resist
 regularity (L69). The door's concrete first test at p = 17218217 --
 Delta's known prime divisor, both facts one-line

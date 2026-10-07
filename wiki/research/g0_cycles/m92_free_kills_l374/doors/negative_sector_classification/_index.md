@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T19:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:59:13Z
 ---
 
 # research/g0_cycles/m92_free_kills_l374/doors/negative_sector_classification
@@ -34,3 +34,10 @@ residual family would turn the finite NS sweep into a theorem for
 every k and remove the enumeration ceiling on the negative side;
 nothing blocks the attempt (the states are explicit), it
 simply has not been done.
+
+Support and limits. The NS closures are engine runs documented in
+L374's proof (section 5), not re-certified by its evidence. The
+step-2 classification itself, its coordinates s and u, and the
+residual's extent are author-recorded on this door and in L374's
+standing paragraph only; the proof page does not write them out, so
+a first step of any attempt is to state the classification there.

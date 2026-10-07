@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:18:13Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/div/run_count_law_kernel_l348/doors
@@ -24,7 +24,7 @@ coupling-deficit calibration. The pinning-census observable
 family is statistically exhausted at ~2 sigma (position channel
 uniform at KS 0.083, existence +1.5 sigma, deep tail ~1.6-1.7
 sigma; densifying to j = 4096 added zero events), and the hover
-channel it calibrated was closed in the earlier record. Dormant
+channel it calibrated is closed by the dwell-cap theorem L343. Dormant
 until someone needs the coupling channel measured past 2 sigma.
 
 [[research/g2_divergence/div/run_count_law_kernel_l348/doors/cross_block_complexity/_index|cross_block_complexity/]]: Open door: extend the discrete Sturmian argument CROSS-BLOCK --
@@ -48,8 +48,8 @@ run_count / Sturmian / Lemma T theorem stack, dwell bridged to
 the honest T-orbit) into the repository lean tree and its audit
 gate, registering the supersedes-by-improvement relation against
 the L335(c)/(d)/(e) constants. Until the port lands, L348's kernel
-standing is provenance prose and its tier rests on _proof.md and
-the evidence suite.
+standing is provenance prose and its standing (tier 0) rests on
+_proof.md and the evidence suite.
 
 ***
 

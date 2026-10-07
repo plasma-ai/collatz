@@ -6,13 +6,13 @@ desc: |
   family is statistically exhausted at ~2 sigma (position channel
   uniform at KS 0.083, existence +1.5 sigma, deep tail ~1.6-1.7
   sigma; densifying to j = 4096 added zero events), and the hover
-  channel it calibrated was closed in the earlier record. Dormant
+  channel it calibrated is closed by the dwell-cap theorem L343. Dormant
   until someone needs the coupling channel measured past 2 sigma.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-24T01:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:07:53Z
 ---
 
 # research/g2_divergence/div/run_count_law_kernel_l348/doors/coupling_calibration_census
@@ -39,10 +39,11 @@ second-representative census (a new observable family drawing
 independent samples per word, rather than densifying the exhausted
 one). No design exists.
 
-Dormant, twice over: the observable family is exhausted (more
-compute on the same family is provably wasted), and the hover
-channel the calibration served was closed by the dwell-cap theorem
-[[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]].
+Dormant, twice over: the observable family is exhausted (by the
+recorded tail mass, more compute on the same family finds nothing),
+and the hover channel the calibration served was closed on
+distinct-values orbits by the dwell-cap theorem
+[[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]] (tier 0).
 Reopen only if a consumer needs
 the coupling channel quantified beyond two sigma -- e.g. a
 sharpened heuristic audit on the spray residual of the program

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:15:38Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/models_computation/terras_coding_nonregular_l69/doors
@@ -19,10 +19,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/models_computation/terras_coding_nonregular_l69/doors/bounded_carry_route/_index|bounded_carry_route/]]: Dormant door (reopening elsewhere): with R non-automatic, any
 automatic certificate family must route around the full coding
-relation. The live route is bounded-carry sub-relations — regular
-by construction — and the exact question is which coverage
-fragments survive the bound; that program is owned by the
-carry-language pages (L114, L115), with this theorem as its wall.
+relation. The live route is bounded-carry sub-relations — automatic
+slice by slice, but by L114 not regular at any fixed carry budget —
+and the exact question is which coverage fragments survive budgets
+growing with depth; that program is owned by the carry-language
+pages (L114, L115), with this theorem as its wall.
 
 [[research/models_computation/terras_coding_nonregular_l69/doors/per_length_saturation/_index|per_length_saturation/]]: Dormant door: prove per-length saturation — that the states of
 live prefixes of each single length l (large enough in terms of

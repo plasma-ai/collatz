@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T23:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:12Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/corner_complexity_slope_kill
@@ -33,7 +33,8 @@ the decisive markers; exit 0 is the pass.
 **Status: open.** Lead language throughout — author-recorded candidate
 serving the live map
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|div_face_direct_kill]]
-at its entry 4 (the post-FLOOR face), on the corner grammar of
+at its entry 4 (the CARRY face, post-FLOOR the whole remaining
+obligation), on the corner grammar of
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_a_mod8_branch_criterion/_index|gap_a_mod8_branch_criterion]]
 (Theorem H — the seed series read in both completions — is the
 carrying frame; this page never edits that route).
@@ -135,15 +136,15 @@ and the corner height law, the displayed algebra is coherent (the
 firing supplies 2^K below the envelope, the absolute return clock
 supplies the factor 1/3, and rearrangement yields the slope 3/α), and
 the exclusion is seed-uniform exactly when the complexity deficit tends
-to −∞. What was and wasn't checked, exactly: the gate was re-run three
-times (`evidence/main.py` exit 0, marker
+to −∞. What was and wasn't checked, exactly: the evidence driver passes
+(`evidence/main.py` exit 0, marker
 `corner_complexity_slope_kill evidence: all decisive markers present`;
 the driver reproduces the envelope fixtures and the exclusion indices
-21/39/74/145 at budgets 2^16/2^32/2^64/2^128) and the same re-reading
+21/39/74/145 at budgets 2^16/2^32/2^64/2^128) and a re-reading
 checked the chain's internal consistency and lens; the firing-condition
 card (link 1, the shared-risk link) was NOT independently audited or
 proof-walked — this standing rests on that unwalked card and is filed saying
-so. The battery above stands under that scoping run: the tail-law kill reads
+so. The battery above stands under that scoping: the tail-law kill reads
 value data the ghost lacks and carries the registered +1 mutation tooth
 (not twin-transportable as written); the creature's non-integer
 rational center is outside the integer-realizer conclusions; and finite

@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:14:23Z
 ---
 
 # research/models_computation/terras_coding_nonregular_l69/doors/per_length_saturation
@@ -37,7 +37,8 @@ length exactly 22 already attain every cap, and that the per-length
 counts are monotone in the observed range, is a recorded observation
 that neither retained codepath re-checks. L69's card describes the
 fresh-context verification pass as having re-verified attainment for
-j <= 6 by its own lookahead-graded BFS and as having confirmed
+j <= 6 by its own lookahead-graded BFS, and refers to this door for
+that pass's single-length bonus check, described as having confirmed
 SINGLE-length saturation at those same lengths; of that pass, the
 lookahead-graded attainment check is what the RS-graded leg retains
 (cumulative counts), the single-length confirmation is described, not

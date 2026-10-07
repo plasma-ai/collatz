@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T20:56:35Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:14Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/keyhole_depth_gauge
@@ -23,16 +23,20 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Instrument lead, tier 0 (author-recorded).** Exact laws, machine
-verified (4,650 deep-point checks at seven rungs both orientations;
-exhaustive fiber censuses to 2^19; 323 exact-depth gauge samples;
-mutation controls fail closed). This page is a dictionary, not a kill;
-its consumption path belongs to the digit-forcing program (below).
+**Instrument lead, tier 0 (author-recorded).** Exact laws, each a short
+congruence computation in L691's vocabulary. The author's machine checks
+(4,650 deep-point checks at seven rungs both orientations; exhaustive
+fiber censuses to 2^19; 323 exact-depth gauge samples; mutation controls
+fail closed) are recorded counts only: no checker is retained with this
+page. This page is a dictionary, not a kill; its consumption path
+belongs to the digit-forcing program (below).
 
 ## The laws
 
-Rung (A,K), conductor D = |2^A - 3^K| odd, 2^A = QD + S, tight iff
-Q = 1; the keyhole congruence 2^A === 3^K (mod D).
+Rung (A,K), conductor D = |2^A - 3^K| odd, admissible iff 1 < D < 2^A,
+2^A = QD + S, tight iff Q = 1; the keyhole congruence 2^A === 3^K
+(mod D). The reading (L691's) is Xhat(x) = [D (x mod 2^A)]_{2^A} with
+keyhole residue r(x) = Xhat(x) mod D.
 
 - **B1 (forced residue).** At every admissible rung with A <= Lambda, a
   depth-Lambda point (x === -1 mod 2^Lambda) has bridge numerator

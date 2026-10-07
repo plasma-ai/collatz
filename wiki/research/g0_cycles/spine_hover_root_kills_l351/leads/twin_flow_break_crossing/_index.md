@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:56Z
 ---
 
 # research/g0_cycles/spine_hover_root_kills_l351/leads/twin_flow_break_crossing
@@ -49,15 +49,16 @@ no special status in it.
 **Where it points.** At the divergent side of the g1 area's
 doors, where the named missing object lives.
 [[theory/g1_tower/L428_shared_break_ledger/_index|L428 reads H1, via THEOREM
-U, as the anchor stream self-tuning into ever-deeper 2-adic cosets —
-the shared G0/G1 break ledger, closed on cycles by the ledger
-identity, open on divergent orbits, with the rate law as its named
-missing object]];
+U and L577's reduction, as the anchor stream self-tuning so that the
+clearance tends to infinity along pd anchors (per hop a 2-adic coset
+demand) — the shared G0/G1 break ledger, closed on cycles by the ledger
+identity, open on divergent orbits, with the divergent-side demand rate
+law as its named missing object]];
 [[research/g1_tower/shared_break_ledger_l428/doors/demand_rate_law/_index|its
 demand_rate_law door states that gap in-area]], and
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|L527's
-break_ledger_rate door is the spine-side consumer — pd depths tending
-to infinity force re-anchorings at a rate the shared ledger cannot
+break_ledger_rate door is the spine-side consumer — late pd anchors
+whose clearance tends to infinity force costs the orbit cannot
 finance]]. A break-crossing mantissa recursion is the object those
 doors are missing: a defect flow that survives breaks turns the
 ledger's per-hop Mersenne carries into one transported affine flow —

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/doors
@@ -30,10 +30,10 @@ the kernel-pointwise program, and the funnel at once.
 Extreme-value terrain with no precedent of a win.
 
 [[research/g2_divergence/coset_minimum_reduction_l419/doors/windowed_table_pass/_index|windowed_table_pass/]]: Open door (cheapest check): the 18/18 windowed rung/sign
-table is author-recorded only -- one independent adversarial
-verification pass is owed before any consumer leans on the
-windowed constants; the table is the form the missing bound
-quantifies over.
+table was author-recorded only under L419; the independent
+recomputation this door asked for has since been filed on the
+successor L568, whose own door records the ask met at recorded
+standing. The table is the form the missing bound quantifies over.
 
 ***
 

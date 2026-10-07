@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T16:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:46Z
 ---
 
 # research/g0_cycles/rotation_identity_catalog_l117/doors/joint_local_profile_constraint
@@ -30,9 +30,10 @@ brick).
 multiplicative orbit of (R1), the gap coordinates, and the 2-adic
 run conditions, taken simultaneously but without the closure
 divisibility -- force spread bounds R <= f(m) on realizable minima
-profiles? Any such bound would feed the flat-ceiling corollary of
-[[theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116]] and convert the
-ceiling family from exponential in m to m log m.
+profiles? Such a bound would feed the flat-case ceiling of
+[[theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116]], and a polynomial
+one (R <= m^c) would convert the ceiling family from exponential in m to
+m log m.
 
 **The wall.** L118 answers no, exactly: the joint local system is
 precisely the parity-word cylinder -- one congruence class mod 2^n

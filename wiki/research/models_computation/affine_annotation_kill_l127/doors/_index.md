@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:34:44Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/models_computation/affine_annotation_kill_l127/doors
@@ -19,28 +19,29 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/models_computation/affine_annotation_kill_l127/doors/all_degrees_defeat/_index|all_degrees_defeat/]]: OPEN: extend the fixed-modulus AFFINE defeat to EVERY
 finite-modulus-keyed limit representation of p -> N_p, consuming
-the denominator-realization engine (L108) under L127's three
-binding caveats: pump same-class unbounded d_p along a forced
-component and show floor(rho_p/d_p) + 1 cannot be keyed on
-p mod M because rho_p grows on a strictly different exponential
-scale.
+the denominator-realization engine (L108, which treats only the
+m = 3 rigs) under L127's three binding caveats: pump same-class
+unbounded d_p along a forced component and show the threshold
+cannot be keyed on p mod M because rho_p grows on a strictly
+different exponential scale.
 
 [[research/models_computation/affine_annotation_kill_l127/doors/boolean_threshold_representability/_index|boolean_threshold_representability/]]: OPEN: with the class s granted as an input, is the BOOLEAN
 t = [N > s] representable per residue class of the word data?
 L127 kills affine forms for the VALUES s and N; the one-bit
 rebound indicator is not covered either way. Both values occur
-on structured infinite families (the class-1 spine rebounds at
-every level; the t = 0 bound gives non-rebound cofinally).
+on structured infinite families (at rig (3, +1) the class-1 spine
+rebounds at every level j >= 4; the t = 0 bound gives non-rebound
+cofinally).
 
 [[research/models_computation/affine_annotation_kill_l127/doors/pillai_conditional/_index|pillai_conditional/]]: Superseded: an earlier draft of the composite leg-(iii)
 assessment had the general case conditional on Pillai's theorem
 (finitely many (j, a) with 2^j - m^a = c per fixed c; external,
 ineffective). The unconditional closure via the denominator
-realization engine (L108) displaced it; Pillai remains relevant
-only to the global level-set form, where L328's measure
-discharges the ineffective input on the log2-3 rigs (m = 3, 9;
-non-elementary); the elementary form and the other odd-m rigs
-stay open.
+realization engine (L108) displaced it on the m = 3 rigs, the
+only ones L108 treats. Pillai remains relevant to the global
+level-set form, where L328's measure discharges the ineffective
+input on the log2-3 rigs (m = 3, 9; non-elementary); the
+elementary form and the other odd-m rigs stay open.
 
 [[research/models_computation/affine_annotation_kill_l127/doors/refute_the_affine_kill/_index|refute_the_affine_kill/]]: Walled refutation program against L127: rebuild the six-word
 certificates independently from the proof text, verify every

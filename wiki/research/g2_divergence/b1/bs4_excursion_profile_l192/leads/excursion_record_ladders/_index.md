@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:07Z
 ---
 
 # research/g2_divergence/b1/bs4_excursion_profile_l192/leads/excursion_record_ladders
@@ -43,7 +43,12 @@ ladder well past the 1999 frontier. Feeding the triples through the
 x_0-normalized demand T(p) = (1000/4947) p^{5/6} reads the gate against
 the most excursion-hungry orbits actually known — the observed margin
 between the empirical record cadence and the demand every divergent
-orbit must beat forever.
+orbit must beat forever. The bar's coordinates are Syracuse block
+indices p and the exact ratios R_j = 3^j/2^{e_j}, not the tables'
+peaks and step counts, so each record-holder's orbit is recomputed
+from its x_0 before it is fed through: a triple only locates the
+orbit, and since x_j >= R_j x_0 its peak bounds max_j R_j from
+above, never from below.
 
 **Where it points.** Two instruments downstream of the bar. First, the
 named open face of [[theory/wall/wallb/d1/L225_bs4_corridor_bar/_index|L225]],

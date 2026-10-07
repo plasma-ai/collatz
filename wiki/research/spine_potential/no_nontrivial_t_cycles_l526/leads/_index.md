@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads
@@ -129,10 +129,10 @@ independent, by exact controls. Tier 0.
 near-target gap — Gap+(x·|Delta|) = min(min_p 2^p·D_p, FA) — with
 the decoder tautology quarantined in the single FA term and the
 deviation obligations D_p living at explicit orbit functionals OFF
-the multiple lattice. Verified 608/608 on the exhaustive A <= 11
-battery. A crude depth-2 closure forecast is falsified; the refined
-pose is a barrier argument on the bounded-depth obligation family
-that needs no closure.
+the multiple lattice. Recorded 608/608 on the exhaustive A <= 11
+battery (aggregate retained, probe not). A crude depth-2 closure
+forecast is falsified; the refined pose is a barrier argument on
+the bounded-depth obligation family that needs no closure.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/franklin_involution_closure_fibers/_index|franklin_involution_closure_fibers/]]: Open lead (wild-card lane): a Franklin-style sign-reversing
 involution on enriched closure fibers targeting N_0 = 0 by the
@@ -224,7 +224,7 @@ license of the anchor decomposition.
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/mod_delta_relation_lattice/_index|mod_delta_relation_lattice/]]: Open lead (reformulation, weaker-but-informative): the relation
 lattice {(a,b): 2^a 3^b == 1 mod Delta} meets the exact size box
 2^|a| 3^|b| < |Delta| only at (0,0) at every probed cell — a
-"mod-Delta Mann with size" injectivity lemma, verified at five
+"mod-Delta Mann with size" injectivity lemma, checked at five
 cells AND the negative twin (7,11). The lemma is sign-neutral: a
 feeder whose consumer must spend the sign; the once-proposed
 sign-asymmetry mechanism is falsified by the twin. Upgrade: a
@@ -378,7 +378,7 @@ uniform outside an unconditionally Mertens-thin set, plus the
 centered-multiplier block-Doeblin lemma — a named bridge obligation,
 never a citation. Tier 0.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/_index|tail_cap_discrepancy_reduction/]]: The moving-tail cap bridge (TC) — the localization the tier-1
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/_index|tail_cap_discrepancy_reduction/]]: The moving-tail cap bridge (TC) — the localization the reviewed
 universal-prefix lemma needs on an MCLD residual cell — reduces via
 the exact split identity to a one-sided discrepancy bound inside
 the band-forced strip. Band and strip are quantitatively

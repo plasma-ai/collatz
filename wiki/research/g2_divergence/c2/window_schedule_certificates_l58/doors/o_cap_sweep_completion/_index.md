@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:46:58Z
 ---
 
 # research/g2_divergence/c2/window_schedule_certificates_l58/doors/o_cap_sweep_completion
@@ -22,13 +22,15 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 Every windowed exponent in the claim's ladder is a lower bound at
-stated caps, and the caps demonstrably bind. The recorded completion
-program, in priority order:
+stated caps, and at k = 6..9 the winners sit on grid edges, the
+signal that the caps bind. The recorded completion program, in
+priority order:
 
 **The odd-cap edge.** The winning window tops sit at the searched
 o-cap at k = 6 and k = 7 (top scale 2^30/3^12, o-cap 12) and at
-k = 8 (top (14, 9), o-cap 9); at k = 9 the winner (13, 8) sits at
-BOTH the low-e edge and the o-cap of its grid. A winner on a grid
+k = 8 (top cell (e, o) = (14, 9), scale 2^23/3^9, o-cap 9); at
+k = 9 the winner (13, 8), scale 2^21/3^8, sits at BOTH the low-e
+edge and the o-cap of its grid. A winner on a grid
 edge is the standard signal that the grid, not the schema, set the
 value: sweeping wider odd ranges (and lower e at k = 9) is the
 highest-expected-gain completion. The historical pattern supports

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors
@@ -53,7 +53,7 @@ class, the rational-base numeration frame and its open-problem
 floor, the three-rung drift-tower grading of the word-indexed
 Mahler hole, and the two-part certificate format any
 non-membership claim owes, with the divergence-face flag on
-the slope-log_3(2) Sturmian parity word.
+the drifted slices of the slope-log_3(2) Sturmian parity word.
 
 [[research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_realization/_index|unexplored_leads_realization/]]: Dormant door: the realization-layer shelf -- worth-a-note leads
 never pushed past their first tests, census and no-go records on

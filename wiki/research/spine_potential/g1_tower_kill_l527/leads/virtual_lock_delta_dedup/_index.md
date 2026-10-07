@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-05T22:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:10:40Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/virtual_lock_delta_dedup
@@ -38,8 +38,10 @@ of record of a partially-refuting adversarial pass, its adjudicated repairs live
 in its scripts — still tier 0, author-side); THEOREM N1, COROLLARY N1′ and
 THEOREM R2 on
 [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/_index|digit_forcing_alignment_bridge]]
-are candidate proofs, tier 0 (the package carries a filed six-claim batch
-verification report of record under its evidence — still tier 0); LEMMA R and
+are candidate proofs, tier 0 (the package's filed six-claim batch
+verification report under its evidence found N1 + N1′ and R2
+refuted-as-stated; their repaired two-channel forms, the ones consumed here,
+are still tier 0); LEMMA R and
 THEOREM T (`w*`, the T5 margins) on
 [[research/spine_potential/g1_tower_kill_l527/leads/reanchor_realizer_pinch/_index|reanchor_realizer_pinch]]
 are candidate proofs, tier 0. The composed identity itself is a two-line algebra
@@ -66,9 +68,9 @@ ratio `x̂_t = Λ_t/2^t` evaluated at the block start. Hence, exactly,
 with `δ(t,L) = ⌊log₂Λ_t⌋ − t − L`, THEOREM N1's carry-aware scalar. The two
 firing predicates are one predicate: `log₂(2^{d_J}/x̂_J)` and `−δ(r_J,d_J)`
 differ by the fractional part of `log₂Λ_{r_J} ∈ [0,1)`, and the limsup of
-`−δ` over all all-one windows equals its limsup over maximal runs (`Λ_t` is
-nondecreasing in `t`, so every sub-window of a run is dominated by the run's
-own window — machine-checked over 18,645 windows). Therefore
+`−δ` over all all-one windows equals its limsup over maximal runs (along a
+run `Λ_{s+1} = 3Λ_s + 2^s ≥ 2Λ_s`, so every sub-window of a run is dominated
+by the run's own window — machine-checked over 18,645 windows). Therefore
 
 > `sup_J 2^{d_J}/x̂_J = ∞  ⟺  limsup −δ(t_i,L_i) = +∞` (R2's super-critical
 > predicate),

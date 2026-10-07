@@ -3,15 +3,15 @@ name: research/g0_cycles/rc0_statement_l367/doors/residual_middle
 desc: |
   Open door: close the unbalanced middle -- the residual word class
   RC-0 leaves standing between the dead Hercher end (all
-  generalized circuits, m <= 91) and the dead Christoffel end (all
-  1-balanced necklaces, every slope). The claim maps this war and
-  fixes each front's closing condition; no uniform all-m mechanism
-  is known.
+  generalized circuits, m <= 91, under the 2^71 floor) and the dead
+  Christoffel end (all 1-balanced necklaces, every slope). The claim
+  maps this war and fixes each front's closing condition; no uniform
+  all-m mechanism is known.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T21:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:46Z
 ---
 
 # research/g0_cycles/rc0_statement_l367/doors/residual_middle
@@ -26,7 +26,8 @@ cycle's word]] between two
 extremes that are both dead: circuits and near-circuits (m <= 91)
 fall to
 [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119's Hercher fence]]
-(clause (C2)), and 1-balanced necklaces fall at every slope to
+(clause (C2), conditional on the 2^71 floor (C1) and the L183
+Theorem-21' repair), and 1-balanced necklaces fall at every slope to
 RC-0's Theorem X ([_proof.md](../../../../../theory/g0_cycles/L367_rc0_statement/_proof.md)
 section 3). What survives is the unbalanced middle: primitive
 words on at least 92 maximal odd blocks that are neither
@@ -35,8 +36,9 @@ face.
 
 **What is open.** No uniform mechanism covers all m at once. The
 recorded fronts, each with its closing condition fixed by a clause
-of the statement: the m = 92 corner cell is
-[[theory/g0_cycles/L229_w92_window/_index|L229's 0.617-bit window]] ((C3))
+of the statement: the m = 92 corner cell is the 0.617-bit window of
+(C3) -- [[theory/g0_cycles/L229_w92_window/_index|L229's 2.2-bit
+window]] with its lower end raised to the (U3) word-sum floor --
 that dies by a floor raise to
 [[theory/g0_cycles/L230_w92_closing_price/_index|L230's exact closing
 price]], by the recorded minimal missing
@@ -56,8 +58,9 @@ renormalization]] and
 population law]], constrains every future
 residue attack: where the population criterion holds, no
 per-conductor kill exists — a closing mechanism must be
-archimedean, or exploit non-squarefree or r < 3 conductors, or
-leave the sieve family entirely.
+archimedean, or exploit non-squarefree conductors, shapes r < 3 or
+conductors where the criterion fails, or leave the sieve family
+entirely.
 
 **Why this door is not walled.** Nothing here is
 impossible-in-principle: the middle is a word class with finite recorded

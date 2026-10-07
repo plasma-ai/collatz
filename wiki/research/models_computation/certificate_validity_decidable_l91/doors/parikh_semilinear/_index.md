@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:09:46Z
 ---
 
 # research/models_computation/certificate_validity_decidable_l91/doors/parikh_semilinear
@@ -43,8 +43,9 @@ polynomial procedure, the explicit witness of the pumped form
 e c^t x, and the exact-arithmetic implementation the evidence runs.
 A completed Parikh route would still owe the witness extraction
 (semilinear membership gives a pair, not an accepted word) and the
-complexity analysis (semilinear descriptions of NFAs can be
-exponentially large). The door stays on the page because the ray
+complexity analysis (the textbook construction of the semilinear
+description is not polynomial in the automaton's size, so a
+polynomial bound needs a separate argument). The door stays on the page because the ray
 picture is the right INTUITION for part (ii) — cycles are the
 period vectors, and expanding cycles are the rays along which the
 inequality eventually flips — but as a proof strategy it is

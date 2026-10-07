@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T23:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:06:47Z
 ---
 
 # research/g2_divergence/div/entry_crossing_run_ledger_l330/doors/drift_dwell_cap
@@ -29,7 +29,8 @@ conditional on a per-run dwell cap 2^{beta j} with beta < 18/25.
 The drift mechanism was the first nontrivial cap candidate: each
 in-block odd step multiplies the value by (3/2^v)(1 + 1/(3x)), and
 the +1/(3x) corrections are strictly ONE-directional -- a dwell-D
-run accumulates at least D 2^{-(j+1)}/3 of log2-drift that its
+run's D - 1 in-block steps accumulate more than (D-1) 2^{-(j+1)}/3
+of log2-drift that its
 letter word must absorb inside the corridor's width-1 window
 (L329(f)'s coding). Once the accumulated drift exceeds the window,
 the run must end.

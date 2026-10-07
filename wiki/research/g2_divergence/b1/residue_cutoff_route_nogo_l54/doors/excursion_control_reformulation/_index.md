@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:14Z
 ---
 
 # research/g2_divergence/b1/residue_cutoff_route_nogo_l54/doors/excursion_control_reformulation
@@ -35,19 +35,21 @@ What is known about the invariant's required shape:
 - **It must be +1-specific.** Channel (d) refutes sign-blind
   smallness certificates at measured scales: the 3n - 1 mirror's
   real alien trees carry order-one membership, so any invariant
-  provable by sign-blind means is too weak.
-- **It must be relabeling-aware.** The S3 escape constant itself is
-  class-covariant: order isomorphisms preserve within-cutoff trees
-  bijectively per track, so the ~0.40 constant transports verbatim
-  into relabeled fake systems
-  ([[theory/g2_divergence/b1/L53_relabeling_covariance/_index|L53]] is the
-  covariance lemma; the two-track constructions of
-  [[theory/g2_divergence/b2/L49_two_track_witness/_index|L49]] realize the
-  statistic exactly). A candidate mechanism must consume the
-  labels' additive/2-adic structure, not merely counting/order
-  structure. Conjugate witnesses cannot move the constant
-  (conjugacy rigidity); whether any NON-conjugate fake tunes it is
-  an open separation question.
+  provable by sign-blind means is too weak unless its threshold lies
+  past every measured scale (10^6).
+- **It must be relabeling-aware.** The S3 escape constant is
+  plausibly class-covariant: an order isomorphism preserves
+  within-cutoff trees bijectively per track, so a constant measured
+  flat in x should transport into relabeled fake systems such as the
+  two-track constructions of
+  [[theory/g2_divergence/b2/L49_two_track_witness/_index|L49]] (an
+  unproved observation with no retained check;
+  [[theory/g2_divergence/b1/L53_relabeling_covariance/_index|L53]] is the
+  proved covariance lemma for counting floors, not for this constant).
+  A candidate mechanism must consume the labels' additive/2-adic
+  structure, not merely counting/order structure. On this reading,
+  witnesses built by conjugation cannot move the constant; whether
+  any NON-conjugate fake tunes it is an open separation question.
 - **The natural language is drift.** An excursion IS a
   positive-drift segment above scale, and the drift identity of
   [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]

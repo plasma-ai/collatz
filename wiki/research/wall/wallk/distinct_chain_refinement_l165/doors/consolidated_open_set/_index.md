@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:04Z
 ---
 
 # research/wall/wallk/distinct_chain_refinement_l165/doors/consolidated_open_set
@@ -59,9 +59,9 @@ early repeats, which is also the regime where the product in the
 bound has the most room to decay.
 
 **What a resolution needs.** Either direction has a concrete
-target. For a refutation: a distinct-valued segment at some
-q = 2^m + 1 whose accumulated budget E stays below r log2(q) --
-the bound says its values must be spent near the floor, so a
+target. For a refutation: a distinct-valued odd-root segment at
+some q = 2^m + 1 with 2^E v_0 < q^r, i.e. E + log2(v_0) < r log2(q)
+-- the bound says its values must be spent near the floor, so a
 search shaped by the bound (small odd values first, exact rational
 bookkeeping of the running product) is the natural instrument, and
 q = 5 with its unresolved deep segments is the natural first

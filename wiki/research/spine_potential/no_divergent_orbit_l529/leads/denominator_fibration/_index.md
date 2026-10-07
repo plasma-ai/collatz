@@ -2,8 +2,8 @@
 name: research/spine_potential/no_divergent_orbit_l529/leads/denominator_fibration
 desc: |
   Reformulation lead (stronger, wider target): T on Z_2 ∩ Q
-  preserves denominators, and the denominator-q fiber is exactly the
-  3n+q family — the covariance family is one map's fibration. L529-Q
+  preserves denominators prime to 3, and the denominator-q fiber is
+  exactly the 3n+q family — the covariance family is one map's fibration. L529-Q
   (no rational divergence) is the covariance-saturated target; the
   bounded-storage coasting creature is realized as a genuine cycle in
   fiber q = 5077565, forcing cell-(a) legs to consume the
@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T20:16:00Z
-updated: 2026-10-07T20:07:16Z
+updated: 2026-10-07T21:15:28Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/denominator_fibration
@@ -25,8 +25,9 @@ updated: 2026-10-07T20:07:16Z
 **Status: open (reformulation lead; tier-0).**
 
 **The fibration.** T extends to `Z_2 ∩ Q` and preserves reduced
-denominators; on the fiber of denominator `q` (odd, coprime to the orbit)
-the dynamics is exactly the `3n + q` family's — the affine covariance
+denominators prime to 3 (at `3 | q` the denominator can drop: T(1/3) =
+1); on the fiber of denominator `q` (odd, prime to 3; numerators prime
+to `q`) the dynamics is exactly the `3n + q` family's — the affine covariance
 family is ONE map's fibration, not an analogy. `L529-Q` (no divergent
 rational orbit) is therefore the covariance-saturated form of the target:
 implication direction — stronger than L529 (the q = 1 fiber), with each
@@ -38,8 +39,11 @@ hypothetical: it is realized as a genuine cycle in fiber `q = 5077565` —
 DATA, not a thought experiment — so any cell-(a) kill leg must consume the
 conductor/height datum that separates fibers, or it proves too much.
 
-**Lens.** Sign-site: the +1 IS the fiber label (the fiber datum `c = q` of
-[[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]]'s family, interpreted); the coupling transports fiber-wise.
+**Lens.** Sign-site: the +1 IS the fiber label (the additive constant `q`
+of the fiber widens the datum `c = ±1` of
+[[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]]'s family,
+which holds the additive constant at ±1); the coupling transports
+fiber-wise.
 Ghost: the fibration is exact rational arithmetic the ghost lacks.
 
 **Open comparison with L568.** The height/denominator pinch here concerns

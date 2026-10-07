@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T12:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:56:40Z
 ---
 
 # research/spine_potential/germ_channel_lockin_l112/doors/window_budget_cap
@@ -37,12 +37,14 @@ above n_0, and the product identity of
 [[theory/spine_potential/L92_renormalized_value_identity/_index|L92]] anchors
 the window's halvings to x_s, not to n_0. The sound window statement --
 2^{e(K)} <= 4^p x_s with the window start in place of n_0 -- follows by
-the same one-line derivation and is carried in the claim's standing
-prose; the n_0-anchored cap holds exactly on prefixes, where x_s = n_0.
+the same one-line derivation and is carried in the claim's statement
+(clause (iv)); the n_0-anchored cap holds exactly on prefixes, where
+x_s = n_0.
 
-**What survives the wall.** Both sound forms, checked exhaustively in
-the claim's evidence: the prefix cap over every prefix of every tested
-orbit (a violation search expecting zero hits), the window-start form
-over every mid-orbit window tested, and the counterexample itself
+**What survives the wall.** Both sound forms, checked in the claim's
+evidence: the prefix cap over every prefix of every tested orbit (a
+violation search expecting zero hits), the window-start form over every
+window starting at a sampled block of each tested orbit (every third
+block; every seventh in quick mode), and the counterexample itself
 re-verified as an exhibit (the evidence FAILS if the exhibit stops
 violating the unsound form -- the wall is load-bearing, not decorative).

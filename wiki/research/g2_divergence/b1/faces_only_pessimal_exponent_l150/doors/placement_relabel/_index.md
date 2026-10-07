@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T21:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:07Z
 ---
 
 # research/g2_divergence/b1/faces_only_pessimal_exponent_l150/doors/placement_relabel
@@ -35,7 +35,7 @@ with a rebracketing run at the ~0.28-0.29 crossing this f_min scouts to
 **Why this cannot work.** Three independent bricks, each a theorem or an
 exact certificate:
 
-1. **No map realization.** Lemma 1 of [../../_proof.md](../../../../../../theory/g2_divergence/b1/L150_faces_only_pessimal_exponent/_proof.md):
+1. **No map realization.** Lemma 1 of [L150's _proof.md](../../../../../../theory/g2_divergence/b1/L150_faces_only_pessimal_exponent/_proof.md):
    every fertile odd value has least admissible shift 1 or 2 (the parity
    of the shift is forced by the value mod 3, since 2^k == (-1)^k mod
    3). A triple structure starting at shift 4 describes no backward

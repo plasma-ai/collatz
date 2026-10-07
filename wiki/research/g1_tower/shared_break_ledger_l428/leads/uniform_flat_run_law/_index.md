@@ -12,7 +12,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-29T15:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:06Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/uniform_flat_run_law
@@ -29,7 +29,7 @@ convergent orbits.
 
 **Status: dead.**
 
-**The killed statement.** With record decrements `δ_i = U_i − U_{i*}` on
+**The killed statement.** With record decrements `δ_i = U_i − U_{i+1}` on
 consecutive pd anchors (`U_ρ = 3 v2(T^ρ(n)+1) − 2ρ`, suffix maxima global):
 "no positive orbit has three consecutive flat record decrements" — and with
 it every law asserting a UNIFORM finite bound on flat-run length.
@@ -55,7 +55,9 @@ integrality with the tail. It does not touch a decrement law that reads the
 out, and the value-side floor `Σδ ≥ (5 − 3L3)·clock − 3·log2 y_0` stands
 unconditionally. The surviving target lives on
 [[research/spine_potential/g1_tower_kill_l527/routes/record_financing_map/_index|record_financing_map]]
-entry 7, under both of that entry's recorded constraints.
+entry 7, under all of that entry's recorded constraints.
 
-**Reopen condition.** None for the uniform form — the kill is constructive
-and airtight. Any successor must be state-dependent.
+**Reopen condition.** None for the uniform form — the kill is constructive:
+an exact replayable witness for three flat decrements, and an elementary
+construction (tier 0, author-recorded) for every finite run length. Any
+successor must be state-dependent.

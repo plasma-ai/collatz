@@ -12,7 +12,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-31T16:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:14Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/w_r_rent_witness
@@ -45,7 +45,11 @@ Probe record (fresh implementation, 40 blocks, exact arithmetic):
 5 rising to 5,931 with non-extrapolative tail certificates
 (5 m_i >= 3 d_i - 2); 17,778 zeros all THEOREM-E-witnessed; the rent
 constant is exactly 8 (c = 7 fails at positions 0 and 11); the
-schedule-perturbation mutation control fired.
+schedule-perturbation mutation control fired. No checker is retained
+with this page: the counts are a recorded probe, not re-runnable
+evidence. The zero count is the gap total over the first 39 blocks
+(Σ_{i≤39} g_i = 17,778); the ones-density 0.769 is the 40-block figure
+(Σ d_i = 71,059 against Σ g_i = 21,337).
 
 ## What the death buys
 

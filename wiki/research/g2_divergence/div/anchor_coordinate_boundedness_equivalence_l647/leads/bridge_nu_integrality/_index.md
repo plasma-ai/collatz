@@ -6,16 +6,16 @@ desc: |
   2-adic seed nu(w') has finitely many nonzero binary digits — with
   the carry weld, the odd residue identification, and
   nu = lim n_min in-statement.  Composes from three filed tier-0
-  carriers plus the A1 identity; THEOREM D discharges A1+B1 on
-  unit-gap depth >= 2 words.  Battery green on 7,380 short block
-  words; the rep-clock census and deadline anchors ride the same
-  tree.
+  carriers plus the A1 identity; THEOREM D discharges L647's A1
+  and pinch B1 on unit-gap depth >= 2 words.  Battery green on
+  7,380 short block words; the rep-clock census and deadline
+  anchors ride the same tree.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T06:00:00Z
-updated: 2026-09-18T11:45:00Z
+updated: 2026-10-07T20:48:31Z
 ---
 
 # research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/bridge_nu_integrality
@@ -39,7 +39,9 @@ ladder (row read live at tier 0): the one-page bridge that welds L647's
 anchor coordinate to the tape-infinitude coordinate of
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (tier 0, read live).
 Everything below is candidate structure with exact finite evidence;
-nothing has a non-author audit.
+the bridge and its composed chain have no non-author audit.  On
+2026-10-07 the record of A1's review (What is not claimed) and the
+reading of THEOREM D's B1 as L647's pinch (Grounds) were corrected.
 
 **The bridge (candidate statement).**  On every block word `w` with
 convergent ledger (`sum_j 2^{-rho_j} < infinity`), writing `w'` for its
@@ -78,9 +80,10 @@ exactly four inputs: the TRANSFER on
 (tier 0) for B1/B2; and the A1 storage identity, carried at
 tier-0-candidate standing inside L647's hypothesis bank.  THEOREM D of
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger/_index|confinement_digit_ledger]]
-discharges A1+B1 on unit-gap depth >= 2 words — strengthened ground,
-with that page's own scope line quoted: it names L647's general-word
-case as not consumed.  A1 for general words is discharged
+discharges L647's A1 and L647's pinch B1 (not this bridge's B1) on
+unit-gap depth >= 2 words — strengthened ground; that page's own scope
+line lists L647 as not consumed, since THEOREM D discharges both on
+its family directly.  A1 for general words is discharged
 unconditionally at tier-0 candidate standing by the
 nonpositive-half-line argument the pincer page carries (no gap, depth,
 or ledger hypothesis — the ledger hypothesis is irrelevant to A1, a
@@ -107,8 +110,9 @@ phase-tower recurrence with finite 3-adic memory.  Measured record
 the bounded-run family has raw minimum `39,000,094,439` at code
 `11010011100111` (`log2(m)/N = 0.6899` at `j = 14`), and the exact twin
 floor is 5 at every depth.  CAUTION, part of this entry: normalized
-minima fluctuate in `0.61`–`0.81` across depths — no "exponent tends to
-1" reading is warranted by this data, and none is recorded.
+minima fluctuate in `0.61`–`0.80` across depths 2 through 14 (`0.53` at
+depth 1) — no "exponent tends to 1" reading is warranted by this data,
+and none is recorded.
 
 **The strict-deadline cargo (repaired form, preserved here).**  The
 rung-shadow jump-pricing idea survives only in repaired form: the
@@ -149,9 +153,12 @@ corner words to visit shadows — an immune family avoids them provably).
 
 **What is not claimed.**  No proof of either universal quantifier of
 the equivalence (the battery is finite); A1's general discharge stands
-at tier-0 candidate standing (the pincer page's argument, reviewed only
-by the work's own reviewer, no non-author audit); no
-exponent-growth law from the census (the 0.61–0.81 fluctuation forbids
+at tier-0 candidate standing (the pincer page's argument; L647's
+retained fresh-context refutation review, as of 2026-09-17, proved A1
+unconditionally by a negative-seed route and returned
+refutation-failed, but its graded acceptance is out of force and L647
+stands at tier 0); no
+exponent-growth law from the census (the 0.61–0.80 fluctuation forbids
 it); no shell is closed and no Collatz implication is asserted; plus
 lane only, as L647's row fences it.
 

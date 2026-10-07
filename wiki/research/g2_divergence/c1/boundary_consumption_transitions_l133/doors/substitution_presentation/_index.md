@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:06Z
 ---
 
 # research/g2_divergence/c1/boundary_consumption_transitions_l133/doors/substitution_presentation
@@ -21,12 +21,14 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open** (the claim's named open item on the filtration's
-presentation; nothing on the claim page depends on it).
+**Status: open** (the claim's roadmap item on the filtration's
+presentation, beside its named open item, the no-stable-truncation
+conjecture; nothing on the claim page depends on it).
 
 **The target.** The filtration-growth computation of _proof.md pulls
 one generation back through v = (2^m u - 1)/3 and sends the cut
-p 2^i u <= 3^b N + c 2^j to p 2^(i+m) u <= 3^(b+1) N + 3c 2^j + p 2^i.
+p 2^i v <= 3^b N + c 2^j at the child to the parent cut
+p 2^(i+m) u <= 3^(b+1) N + 3c 2^j + p 2^i.
 Read as an operation on cut data this is a single affine substitution
 
     S : p 2^i -> p 2^(i+m),  3^b -> 3^(b+1),  c 2^j -> 3 c 2^j,
@@ -65,8 +67,10 @@ affine offsets to endpoint value ratios -- a separate claim's
 subject, referred to here generically).
 
 **Standing rungs.** Generation 1 is the claim's own cut family,
-one-generation exact by clause (b). The explicit generation-2 family
-and the g = 1 -> 2 growth step were later established as their own
-claim (L163, affine filtration growth), which also derives this
-door's candidate substitution; that claim extends this page and is
-not part of it.
+one-generation exact by clause (b). The g = 1 -> 2 growth step
+(sigma_1 is not two-generation determining, with explicit adjacent-x
+witness pairs separated by a two-additive-term cut) was later
+established as its own claim (L163, affine filtration growth), which
+also proves this door's candidate substitution as a general
+identity; the exact generation-2 cut family is not established
+there. That claim extends this page and is not part of it.

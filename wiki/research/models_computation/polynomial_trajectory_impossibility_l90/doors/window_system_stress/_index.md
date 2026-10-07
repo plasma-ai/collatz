@@ -7,13 +7,13 @@ desc: |
   for small moduli at d = 2 and beyond, with Farkas duals verified
   by an independent checker), the cone/LP corroboration the claim
   page does not ship. The design exists and has been executed
-  adversarially; a claim-local re-authoring on the shared harness
-  is the open task.
+  adversarially, with no record retained; a claim-local
+  re-authoring on the shared harness is the open task.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T18:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:07Z
 ---
 
 # research/models_computation/polynomial_trajectory_impossibility_l90/doors/window_system_stress
@@ -43,16 +43,19 @@ at that (M, d).
 (28 window systems over a modulus grid at d = 2, all UNSAT,
 dec-only duals independently re-verified, SAT-branch capability
 demonstrated on relaxed systems) — corroborate-not-prove, since
-windows are necessary conditions only. The
+windows are necessary conditions only. No record of that execution
+is retained in this repository, so it corroborates nothing here
+until it is filed. The
 [[theory/models_computation/L51_per_residue_affine_impossibility/_index|L51]]
-evidence already ships the d = 1 grid on the shared harness,
-including the mirror systems; its util/lp machinery lifts to
+evidence already ships the d = 1 grid, including the mirror
+systems, on the shared tools harness with its Farkas machinery
+claim-local in util/lp.py; that machinery lifts to
 d = 2 by widening the coefficient vector per residue from
 (lambda_r, c_r) to (a_r, b_r, c_r).
 
 **A push on this door** files the d = 2 (and small-d) grid as an
 additional evidence leg on this claim — or as a shared harness
-extension both this page and the affine page consume — with the
+extension both this claim and the affine claim consume — with the
 same certificate discipline: every UNSAT ships a dual verified by
 an independent checker against independently rebuilt rows; a
 solver bug surfaces as a failed certificate, never a silent wrong

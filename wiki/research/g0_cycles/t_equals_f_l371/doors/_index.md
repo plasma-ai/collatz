@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:54:42Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g0_cycles/t_equals_f_l371/doors
@@ -25,8 +25,8 @@ certificate that can be jointly infeasible with the rung.
 the C1 lemma to further cells -- translate cells, the
 doubled-corner descent sector, future slice boundaries. Each new
 cell costs one small-prime sweep plus three modular
-exponentiations; a found prime closes that cell's strip and slice
-endpoint margin-free.
+exponentiations; a found prime whose candidate residues are
+nonzero closes that cell's strip and slice endpoint margin-free.
 
 ***
 

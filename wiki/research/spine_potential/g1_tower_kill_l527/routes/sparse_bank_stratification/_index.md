@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T04:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:56:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/sparse_bank_stratification
@@ -40,6 +40,12 @@ is structural) is reopened here exactly because TIF\* makes the enemy
 configuration itself the tape-finite — base-2-finite — seed; the
 grave's reasons remain the bar any result here must clear.**
 
+Corrected on 2026-10-07: the forced binary tail of `3^d·m` (it is
+`0 1^{d'} 0^{g−1} 1`, not an all-ones block, once `g ≥ 2`), the odd case
+of the LTE face (`v_3 = 0`), the scale of the sparse-bank `v_3` records,
+the strictness of Stewart's bound, and which form of Evertse's theorem the
+stratification needs.
+
 Lens: R (DIV\* growth `P_N(1+S_N) → ∞`) vs Z_2 (the binary tape of
 `ν(w)`); transfer identity the cylinder identity `x_N = P_N(n + S_N)`
 (the tape lead); sign-site the carry recursion
@@ -61,7 +67,9 @@ gives `B := 3^d·m + (2^g − 1) = 2^{d'+g}·m'`, and on the separated face
 the source bank's ternary digit count simultaneously** (probe:
 108,227 separated-face hops over odd seeds < 20000, zero failures —
 `evidence/probe.py`). The deep demand `v_2(B) = d' + g` says the binary
-tail of `3^d·m` is the forced block `0111…1` of length `d' + g`; dually,
+tail of `3^d·m` is forced: `3^d·m ≡ 2^{d'+g} − 2^g + 1 (mod 2^{d'+g+1})`,
+read from the top a 0, then `d'` ones, `g − 1` zeros and a final one
+(for `g = 1`, a 0 above `d' + 1` ones); dually,
 `v_3(2^{d'+g}·m' − (2^g − 1)) = d + v_3(m) ≥ d`: the 3-part of an
 integer assembled from the landing bank's binary digits is at least the
 source depth.
@@ -78,14 +86,20 @@ statistic is the demand stream's own digit mass. Per stratum, split
 honestly:
 
 - the `(k=1, g=1)` face is EXACT and elementary by lifting-the-exponent:
-  `v_3(2^{d'+1} − 1) = 1 + v_3((d'+1)/2)` for `d'+1` even, `≤ 1`
+  `v_3(2^{d'+1} − 1) = 1 + v_3((d'+1)/2)` for `d'+1` even, `0`
   otherwise — a Mersenne landing can never absorb a deep source;
 - SHORT banks (`log m'` small against `A/(log A)²`, any digit pattern)
   close effectively via the dual v_3-side two-log cap below;
 - TALL sparse banks (few bits, spread out) are the stratum's honest
   ineffective corner: Evertse's S-unit finiteness (the import already
   carried for L580, cited as printed — ineffective, no count of
-  solutions in the 1984 paper; the coefficient-uniform count upgrade
+  solutions in the 1984 paper; the term `3^d·m` is no S-unit, so the
+  stratum consumes
+  [[../library/evertse_1984_sums_of_s_units/theorem_1|Theorem 1]]
+  (page 227) in its (c, d, S)-admissible form, which admits that term
+  only while the 3-free part of `m` stays below a fixed power of the
+  height — the S-unit case L580 states does not reach it; the
+  coefficient-uniform count upgrade
   is the ESS import already posed on L580's shelf) gives global
   finiteness per stratum without onsets; the covering-congruence sieve
   genre (Dimitrov–Howe, arXiv:2105.06440: powers of 3 that are sums of
@@ -95,7 +109,8 @@ honestly:
 
 Probe (exact, `evidence/probe.py`): records of
 `v_3(m'·2^A − (2^g − 1))` over `1 ≤ g ≤ 12`, `A ≤ 1500`, sparse banks
-`m' ∈ {1, 3, 5, 9, 17, 257, 65537}` are 8–9, tracking `≈ 2·ln A`,
+`m' ∈ {1, 3, 5, 9, 17, 257, 65537}` are 8–9, below `2·ln A` (≈ 14.6
+at `A = 1500`) and near `log_3` of the ≈ 18,000 `(g, A)` pairs tried,
 against the demand's needed `d ≈ 0.63·A` (hundreds) — the daylight the
 strata live in. Scope: these are SHORT sparse banks; the tall-sparse
 corner needs its own sweep.
@@ -123,10 +138,12 @@ bounded-bank exclusions (bounded height `m ≤ M`) to unbounded sparse
 families (a k-sparse bank can be astronomically tall): the door's
 surviving "low returns" complement narrows to low HEIGHT — low digit
 mass is excluded. Published per-instance calibration at the same site:
-the two-base digit-count floor genre (Stewart's effective
-`s_2(N) + s_3(N) ≥ loglog N/(logloglog N + C) − 1`; through the digit
-split it moves `s_2(m') + s_3(m)` at rate `≈ log d/loglog d` along deep
-hops — doubly-log slow, and window-financeable, so calibration not kill;
+the two-base digit-count floor genre
+([[../library/stewart_1980_two_bases/theorem_1|Stewart's]] effective
+`s_2(N) + s_3(N) > loglog N/(logloglog N + C) − 1` for `N > 25`;
+through the digit split it moves `s_2(m') + s_3(m)` at rate
+`≈ log d/loglog d` along deep hops — doubly-log slow, and
+window-financeable, so calibration not kill;
 the growing-k technique of Bugeaud–Kaneko, arXiv 1704.00432, is the one
 published method whose sparsity parameter may grow, the import candidate
 for the k-diagonal). The onsets are per-k ineffective (or

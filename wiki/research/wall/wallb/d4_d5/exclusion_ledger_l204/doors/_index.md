@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:26Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/wall/wallb/d4_d5/exclusion_ledger_l204/doors
@@ -18,9 +18,9 @@ updated: 2026-09-07T06:00:46Z
 [[research/wall/wallb/d4_d5/exclusion_ledger_l204/doors/minimal_budget/_index|minimal_budget/]]: Open door: the minimal budget of a VALID relaxed MARF decrease
 certificate at fixed window K. The ledger floor quantifies what an
 escaping exceptional set must contain (positive, no uniform
-floor); the Terras family realizes validity at eps_3(K). The
-true minimum lies somewhere in (0, eps_3(K)] and is not claimed
-anywhere in the corpus.
+floor); the Terras family realizes validity at eps_3(K). A
+minimum, if attained, lies in (0, eps_3(K)]; the infimum may be
+0. Neither is claimed anywhere in the corpus.
 
 ***
 

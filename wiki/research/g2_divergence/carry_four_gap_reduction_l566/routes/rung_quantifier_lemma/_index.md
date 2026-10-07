@@ -15,7 +15,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T20:04:21Z
+updated: 2026-10-07T20:49:09Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/rung_quantifier_lemma
@@ -59,7 +59,8 @@ the DEEP residual, fix WHAT must be bounded. Clause readings
   clauses but do not supply that missing consumer quantifier.
 - [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]]'s
   per-depth deficit (hit density 1/(a+1) against available mass
-  3/(5a^3), margin already an order of magnitude at small depth) is
+  3/(5a^3); the ratio 5a^3/(3(a+1)) is 40/9 at a = 2 and exceeds ten
+  from a = 3) is
   orbit-uniform per depth as quoted; a DEEP orbit presents hits at
   every large depth, so on the face-value arithmetic a contradiction
   at ONE sufficiently deep rung with orbit-uniform constants would

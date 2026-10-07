@@ -6,13 +6,13 @@ desc: |
   automata — narrowed by Reading A's section bound: any reopening
   needs a mechanism that evades it, not more instances. (b)
   base-3-side or mixed-base logics for the tower — genuinely open
-  and outside this claim's scope (the tower moduli are 3-powers,
-  invisible to base-2 logics by FACT B).
+  and outside this claim's scope (the set {3^r} of tower moduli is
+  not 2-recognizable, by FACT B).
 tags: []
 sources: []
 status: open
 created: 2026-07-23T17:54:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:19Z
 ---
 
 # research/models_computation/per_r_buchi_definability_l274/doors/untaken_roads
@@ -33,11 +33,12 @@ killed as posed (see
   model whose size or cost is allowed to depend on the parameter
   (parameterized automata, regular cost functions, or families
   indexed by advice). NARROWED by Reading A's section bound: a
-  fixed finite-state object with r on a track still has O(log r)
-  sections, so any positive result in such a model must come from
-  a mechanism the section bound does not see (cost semantics,
-  advice growth, or non-finite-state parameter handling). More
-  per-r instances can never decide this road either way.
+  fixed finite-state object with r in binary on a track still has
+  per-r sections of O(log r) states, so any positive result in
+  such a model must come from a mechanism the section bound does
+  not see (cost semantics, advice growth, or non-finite-state
+  parameter handling). More per-r instances can never decide this
+  road either way.
 - **Base-3-side or mixed-base logics.** The tower moduli are
   3-powers: {3^r} is not 2-recognizable (FACT B) but trivially
   3-recognizable, so a base-3 or mixed-base logic

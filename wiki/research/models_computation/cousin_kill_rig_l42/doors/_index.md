@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:10:51Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/models_computation/cousin_kill_rig_l42/doors
@@ -27,9 +27,9 @@ would give the certificate-class harness a gate per step datum.
 [[research/models_computation/cousin_kill_rig_l42/doors/mirrored_regular_invariant/_index|mirrored_regular_invariant/]]: Dormant door: D' admits the mirrored regular over-approximation
 R' = a*(cb)* U b(cb)*a* U (cb)*a* with a 3-shape parameter table
 (the mirror of D's invariant, claim L18); not needed by the claim
-— the immortal orbit already lives in a* — and left unformalized
-until a use case appears. Structural contrast worth keeping: D's
-known cycles avoid its invariant, D' cycles inside a*.
+— the immortal orbit already starts at an encoding in a* — and left
+unformalized until a use case appears. Structural contrast worth
+keeping: D's known cycles avoid its invariant, D' cycles through a*.
 
 [[research/models_computation/cousin_kill_rig_l42/doors/refute_the_rig/_index|refute_the_rig/]]: Walled door: the adversarial re-verification program against the
 rig — re-derive both segment inventories from the statement alone

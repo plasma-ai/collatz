@@ -13,7 +13,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:16:24Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/bieri_groves_sigma_closure
@@ -58,7 +58,9 @@ generate the expansions over the contracting character monoid, and
 1/2 = 3/2 - 1 generates the contraction over the expanding one, so
 the module is finitely generated over both archimedean half-monoids.
 Both citations are literature context at tier-0; nothing here moves
-standing.
+standing. Neither paper is linked to a library card: the citations, and
+whether the Z[1/6] computation is printed there or only follows from
+their theorems, have not been checked against the papers.
 
 **The weld to the mean-blindness brick.**
 [[research/models_computation/b_blindness_theorem_l48/leads/mean_blindness_brick/_index|L48's
@@ -75,9 +77,10 @@ and the brick's Level 2 clause are one wall seen from two toolboxes.
 
 **What it yields.** Two consequences, navigation and assessment only.
 First, leg (a)'s kill is upgradeable from author-recorded to citation
-grade: the published computation is the entry's own named probe, run
-in the literature. Second, the reopening condition is characterized: within
-the valuation framework Bieri-Groves proves Sigma^c is exhausted by
+grade: the published theory answers the entry's own named probe,
+pending the in-tree computation the upgrade condition names. Second,
+the reopening condition is characterized: within the valuation
+framework Bieri-Groves proves Sigma^c is exhausted by
 the finite places here, so any archimedean- or sign-consuming
 "Sigma-type" invariant must leave that framework entirely -- the
 reopening condition is not a gap in the record but an impossibility

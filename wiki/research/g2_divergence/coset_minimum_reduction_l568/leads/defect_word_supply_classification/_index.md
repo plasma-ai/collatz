@@ -14,7 +14,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-29T20:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:49:09Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/defect_word_supply_classification
@@ -38,8 +38,10 @@ condition does not rebuild this instrument. Do not re-walk it; sharpen it only i
 stop a rename.
 
 **What the instrument was.** Read the g0 staircase/W2S collapse
-(L576's dossier: every n-defect word of a rung necklace collapses, mod the
-conductor, to an explicit (n+1)-monomial integer) at the coset object
+(L576's dossier, a candidate proof of an open claim, collapses every
+two-defect word of a rung necklace, mod the conductor, to an explicit
+three-monomial integer; its steps send an n-defect word to an
+(n+1)-monomial integer) at the coset object
 instead of the cycle equation: the bounded-defect-word **supply** — all
 residues `±2^x 3^y ρ(w′)` for `w′` a ≤n-defect word of the cell's
 mechanical word — is strictly richer than the planted two-term family
@@ -110,12 +112,14 @@ run) would be a new lead against this entry's counts, not a re-walk.
    `m = 43` and formal twin misses `m = 97`, both at `D = 530417` — but
    each lane occupies 620 of 640 ⟨2⟩-cosets there (pooled 640/640):
    the split is the tail of a 96.9%-surjective lane at the grid's
-   largest-index conductor, not a fact about the +1 channel.
+   second-largest-index conductor (the largest is D = 527345, I = 1728),
+   not a fact about the +1 channel.
 
 **What survives from the same iteration.** The transport leg stands alone
 and is filed where it belongs: the
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/rho_coset_identification/_index|rho_coset_identification
-lead's delivered Upgrade]] — (UW)/(UT), proved (tier 0), the hover coset
+lead's delivered Upgrade]] — (UW)/(UT), author-recorded as proved
+(tier-0 lead material; an independent pass is owed), the hover coset
 identified and signed at every unimodular step, with the S_a boundary
 closing multi-step transport permanently. Supply obligations posed on the
 coverage result (B-EXH, B-DOMAIN, B-FLOOR, B-SIGN as first posed) concern a

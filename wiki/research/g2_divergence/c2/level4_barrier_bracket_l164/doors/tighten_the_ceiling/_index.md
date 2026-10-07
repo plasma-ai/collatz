@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:05:00Z
-updated: 2026-10-07T20:04:09Z
+updated: 2026-10-07T20:47:40Z
 ---
 
 # research/g2_divergence/c2/level4_barrier_bracket_l164/doors/tighten_the_ceiling
@@ -22,9 +22,10 @@ updated: 2026-10-07T20:04:09Z
 
 **Target.** A steering schedule on the 27 available classes mod 81
 whose Perron ratio beats 44769/50000, lowering the certified ceiling
-1 + log2(lam) below 0.8406 -- or evidence that the current schedule
-is optimal among schedules, which would harden the ceiling into a
-candidate value for gamma*_4 itself.
+1 + log2(lam) below 1 + log2(44769/50000) = 0.84057... (< 0.8406) --
+or evidence that the current schedule is optimal among schedules,
+which would harden the ceiling into a candidate value for gamma*_4
+itself.
 
 **What the search has already ruled out.** The certified schedule is
 the winner of the P2 steering search (3000 restarts, live coordinates

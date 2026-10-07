@@ -7,13 +7,13 @@ desc: |
   chain verification, exact-rational trajectory-window UNSAT
   systems with independently re-verified Farkas duals, the D'
   mirror-chain falsifier, and an independent segment-fact census.
-  Walled by the re-derived proof and the evidence legs; the sharpest
+  Walled by the filed proof and the evidence legs; the sharpest
   probes are recorded here so a future attacker starts warm.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T18:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:11:07Z
 ---
 
 # research/models_computation/polynomial_trajectory_impossibility_l90/doors/refute_the_impossibility
@@ -41,9 +41,10 @@ design of this shape has been run at scale (28 window systems over
 a modulus grid at d = 2, all UNSAT with decrement-only Farkas
 duals re-verified by an independent checker against independently
 rebuilt rows; SAT-branch capability demonstrated on relaxed
-systems) — an honest corroborate-not-prove residual, since windows
-are necessary conditions only. Any SAT hit on a sound window
-system refutes the claim outright.
+systems), but no record of that run is retained in this repository,
+and a retained run would corroborate, not prove, since windows are
+necessary conditions only. Any SAT hit on a sound window system
+refutes the claim outright.
 
 **Independent re-derivation.** The proof decomposes into
 checkable steps with no hidden appeals: re-derive Steps -1 through
@@ -73,8 +74,10 @@ puts the refinement first (Step 1).
 demands the steps derive nothing FALSE there (D' has immortal
 encodings, so the mirrored statement is vacuous-compatible): the
 chain families move to the +1 AP and the flood closes mutatis
-mutandis. Evidence fact 4 pins the datum — the +1 chain propagates
-under T' and breaks under T at the first step, and vice versa. A
+mutandis. The evidence pins the datum: fact 4 propagates the +1
+chain under T' and breaks the -1 chain under T' at the first step;
+fact 1 propagates the -1 chain under T, and mutation control 5(a)
+breaks the +1 chain under T at the first step. A
 proof variant whose steps go through on D' WITHOUT the AP swap is
 sign-blind and therefore wrong somewhere.
 
@@ -86,4 +89,5 @@ facts (a^n -> a^(T(n)) in the inventoried step counts,
 first-pure-a re-entry, pre-step lengths >= 2) over a large range
 of n, plus Step-0 halving runs, checks the consumed interface
 rather than assuming it. A census of this shape has been run to
-n = 3000 and k <= 12 independently of the author harness.
+n = 3000 and k <= 12 independently of the author harness; no
+record of it is retained in this repository.

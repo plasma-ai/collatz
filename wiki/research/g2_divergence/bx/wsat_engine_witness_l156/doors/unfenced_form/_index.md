@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T21:50:00Z
-updated: 2026-10-07T20:04:01Z
+updated: 2026-10-07T20:47:55Z
 ---
 
 # research/g2_divergence/bx/wsat_engine_witness_l156/doors/unfenced_form
@@ -28,26 +28,27 @@ W-SAT(eps; C1, S0) at EVERY even genuine root u0 with 3 not dividing
 u0 -- periodic roots included -- satisfies the engine hypothesis
 set.
 
-**Why it cannot work.** Properness and label injectivity both fail
-at periodic roots, and the failure is machine-witnessed, not
-hypothetical. At eps = -1 the admissible root 10 lies on the forward
-3-cycle 10 -> 5 -> 7 -> 10; one backward lap (edges O, O, E) returns
-label 10 with size mapped by the affine lap map
-s -> (8/9) s + (20/9) C1, slope 8/9 < 1, so the label-10 nodes'
-sizes converge to 20 C1 and some sublevel set is infinite. The
-11-cycle through 34 (four even, seven odd members) does the same at
-lap slope 2^4 (2/3)^7 = 2048/2187 < 1 for the roots 34, 68, 82, 136.
-At eps = +1 the periodic root u0 = 2 (cycle {1, 2}) breaks the
-injectivity step of the Ratio-Floor Lemma directly: the backward
-tree revisits labels, so "labels are distinct positive integers" is
-false as written. The walling is the counterexample family itself --
-`evidence/main.py` verifies each root's periodicity and both lap
-slopes exactly.
+**Why it cannot work.** Label injectivity fails at periodic roots, and
+properness fails at the five eps = -1 roots below; the failure is
+machine-witnessed, not hypothetical. At eps = -1 the admissible root 10
+lies on the forward 3-cycle 10 -> 5 -> 7 -> 10; one backward lap (edges
+O, O, E) returns label 10 with size mapped by the affine lap map
+s -> (8/9) s + (20/9) C1, slope 8/9 < 1, so the label-10 nodes' sizes
+converge to 20 C1 and some sublevel set is infinite. The 11-cycle
+through 34 (four even, seven odd members) does the same at lap slope
+2^4 (2/3)^7 = 2048/2187 < 1 for the roots 34, 68, 82, 136. At eps = +1 the
+periodic root u0 = 2 (cycle {1, 2}) breaks the injectivity step of the
+Ratio-Floor Lemma directly: the backward tree revisits labels, so
+"labels on the tree are distinct positive integers" is false as written.
+The walling is the counterexample family itself -- the
+`evidence/main.py` of
+[[theory/g2_divergence/bx/L156_wsat_engine_witness/_index|L156]]
+verifies each root's periodicity and both lap slopes exactly.
 
 **What survived.** The ratio-floor COMPUTATION is unaffected (it is
 per-edge); only the injectivity/finiteness reading needs the root
 non-periodic. Fencing the root repairs everything: under
 non-periodicity a repeated label forces the root periodic (two
 distinct return times compose to a period), a contradiction. The
-fenced form is the claim of the parent page; the unfenced form is
-not a proved claim.
+fenced form is the claim of L156; the unfenced form is not a proved
+claim.

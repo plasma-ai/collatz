@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T23:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:06:25Z
 ---
 
 # research/g2_divergence/cyc/corner_reduction_theorem_l239/doors/attack_general_m_fence
@@ -23,8 +23,8 @@ updated: 2026-09-05T00:54:50Z
 **The angle.** Remark 2 of
 [[theory/g2_divergence/cyc/L239_corner_reduction_theorem/_proof|_proof.md]]
 generalizes the reduction to the m-run word class at the same cell:
-threshold p' + ceil(log2 m) for forms (a)/(b)/(d) and Part II at any
-m <= 127. But form (c) -- the pure bit-pattern reading -- carries its
+threshold at most p' + ceil(log2 m), hence at most p' + 7 for forms
+(a)/(b)/(d) and Part II at any m <= 127. But form (c) -- the pure bit-pattern reading -- carries its
 own fence: it phrases "x_+(V) mod 2^{p'+7} in (0, x_c(m))" as "bits 80
 and up vanish", which requires x_c(m) = m/Lambda < 2^80. That holds
 exactly for m <= 107 (certified bracket 107 < 2^80 Lambda < 108;

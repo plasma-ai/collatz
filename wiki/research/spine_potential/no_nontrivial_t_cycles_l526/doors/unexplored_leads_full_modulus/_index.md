@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-08-05T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:16:05Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_full_modulus
@@ -96,8 +96,8 @@ kill-or-continue experiment, unrun unless marked.
   [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/mixed_exponent_prime_frontier/_index|mixed-exponent
   frontier route]]'s map. Not probed. First test: state the
   conversion at one toy cell.
-- **Zsygmondy imprimitive strata.** Mech: ray stratification --
-  Zsygmondy-style primitive-divisor arguments on the imprimitive
+- **Zsigmondy imprimitive strata.** Mech: ray stratification --
+  Zsigmondy-style primitive-divisor arguments on the imprimitive
   strata, naming the subfamilies where two-exponent machinery
   becomes available. Not probed.
 - **Form-class prime location.** Mech: form-class prime location at
@@ -213,7 +213,8 @@ kill-or-continue experiment, unrun unless marked.
   this digest is what survives, and per-method detail is
   reconstruction-owing.
 - **The two-base digit inventory.** Per-method digest at full
-  magnitude: Senge-Straus / Stewart effective digit-sum bounds
+  magnitude: the Senge-Straus digit-sum theorem and Stewart's
+  effective digit-sum bounds
   (position-consuming -- partially outside L5's fence; the exact
   assessment is reconstruction-owing); the Erdos ternary-digits line
   and its effective fragments; the double-base minimal-term-count
@@ -221,10 +222,13 @@ kill-or-continue experiment, unrun unless marked.
   carry theorems; the four-part corner-as-digit-object dictionary
   as the ground layer.
 - **The Eliahou floor confirmation.** Literature datum: the
-  Eliahou-genre lower bound on nontrivial cycle length stands at
-  minimum cycle length >= 17,087,915 at the published verification
-  floor; the lattice-decomposition part of that literature is
-  training-grade only. Companion datum: Simons-de Weger's m-cycle
+  Eliahou-genre lower bound on nontrivial cycle length, minimum
+  cycle length >= 17,087,915, holds at the verification floor of its
+  1993 publication and is superseded at the current published floors
+  ([[theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4]]
+  records the unconditional K > 7.20*10^10 odd elements); the
+  lattice-decomposition part of that literature is training-grade
+  only. Companion datum: Simons-de Weger's m-cycle
   exclusion frontier is m <= 68 in the journal version and m <= 75
   in web version v1.44 (the border analysis lives on
   [[theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116]]; the corpus

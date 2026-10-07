@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:56Z
 ---
 
 # research/g0_cycles/shift_twisted_symmetrization_identities_l84/leads/lagarias_ensemble_equidistribution
@@ -33,13 +33,15 @@ Sigma_n = {N(v) = sum_j v_j 2^j 3^{v_{j+1} + ... + v_{n-1}} :
 v in {0,1}^n} -- the Bohm-Sontacchi numerators, the rho ensemble
 with all odd-step counts mixed -- and F(n,M) the maximum
 multiplicity of Sigma_n in any residue class mod M: Theorem 4.1
-gives, for (M,3) = 1, F(n,M) <= n + 1 for M > 3^n and
-F(n,M) <= 2n 2^n / M^phi for 1 <= M <= 3^n
-(phi = (log_2 3)^{-1} ~ 0.63093); Theorem 4.2 sharpens, for
-(M,6) = 1, to F(n,M) <= 2 n^4 2^n / M for M = 2^{alpha n},
-alpha <= alpha_c = (1 - H(phi))/(2 - H(phi)) ~ 0.0476598 (derived on
-p. 50); and the Equidistribution Conjecture (4.2a)/(4.2b) on p. 47
-posits F(n,M) <= n^c 2^n / M for all (M,6) = 1, M <= 2^n. These
+gives, for (M,3) = 1 and M = 2^{alpha n}, F(n,M) <= n + 1 for
+M > 3^n and F(n,M) <= 2n 2^n / M^phi for 0 < alpha <= log_2 3, i.e.
+1 < M <= 3^n (phi = (log_2 3)^{-1} ~ 0.63093; p. 47); Theorem 4.2
+(p. 48) sharpens, for (M,6) = 1, to F(n,M) <= 2 n^4 2^n / M for
+alpha <= alpha_c = (1 - H(phi))/(2 - H(phi)) ~ 0.04766 (the proof's
+closing display on p. 50 reads 4n^4 and prints alpha_c ~ 0.0476598;
+recomputed, alpha_c = 0.0476594); and the Equidistribution
+Conjecture on p. 47 posits, for (M,6) = 1, F(n,M) <= n^c for
+M > 2^n (4.2a) and F(n,M) <= n^c 2^n / M for M <= 2^n (4.2b). These
 theorems are the printed analytic antecedent for this ensemble mod
 M -- the only published nontrivial equidistribution bounds on rho
 residue multiplicities located. Tier-0 context; nothing here
@@ -77,13 +79,17 @@ question, never a slice-grade bound.
 group-ring dynamic program computes the full residue distribution of
 rho mod p, exact and cheap, in O(nkp) integer additions]] -- the
 corpus side already holds the slice-grade census the paper's
-ensemble bounds envelope. On the literature side the paper, cited
-above in full, is not on the shelf: no library holding, and
+ensemble bounds envelope. On the literature side the paper is
+shelf-held as
+[[../library/lagarias_1990_rational_cycles/_index|Lagarias 1990, whose
+card is claims checked for Theorem 2.1 only; Section 4 lies outside its
+read record]]; the Section 4 statements above were read against the
+held scan's page images (pp. 47-50) on 2026-10-07, without the proofs.
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|L172's
-prior-art door, waiting on the same paper's Cor. 2.1b, records it
-absent from the corpus library]].
+prior-art door waits on the same paper's Cor. 2.1b and p. 37
+dichotomy]].
 
-**What would upgrade it.** Library-add the paper and check whether
+**What would upgrade it.** Check against the held paper whether
 Theorem 4.1's word-splitting recursion (p. 47ff) localizes to the
 fixed-(n,k) slices Sigma_{n,l} mod p at moduli below the ensemble
 scale -- a positive answer promotes this entry to a route on the

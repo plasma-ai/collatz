@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T23:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:06:34Z
 ---
 
 # research/g2_divergence/div/occupancy_criterion_capacity_l327/doors/packing_as_closer
@@ -56,4 +56,7 @@ pinning) -- is outside this wall's scope; the live attack of that shape is the
 chain-pinning program door on
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]. A
 sieve-shaped proposal claiming closure must arrive with the cross-scale
-mechanism that makes density decay; packing alone mathematically cannot.
+mechanism that makes density decay; packing alone mathematically cannot. The
+floor itself holds through the Garcia-Tal import
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0); this
+wall concerns only the internal floor program's own route.

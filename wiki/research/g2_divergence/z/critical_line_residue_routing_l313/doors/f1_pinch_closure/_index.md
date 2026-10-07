@@ -3,16 +3,17 @@ name: research/g2_divergence/z/critical_line_residue_routing_l313/doors/f1_pinch
 desc: |
   F1's own central wall: prove that no divergent orbit's tail word
   satisfies the H2 pinch (eventually subcritical windows with
-  logarithmic defect). Joint with the committed H1 branch this
-  closes divergence outright per the anchored dichotomy. The pinch
-  class is word-realizable, so any closure needs orbit/value input;
-  the live committed pressure is corridor-cell narrowing on the
-  routed coast component. Open.
+  logarithmic defect). Joint with a kill of the H1 branch and the
+  F2/F3 closures this closes divergence per the anchored
+  dichotomy. H2's shape is word-realizable (BL4, supercritical
+  side), so value-free kills of H2 as a whole are blocked; the live
+  committed pressure is corridor-cell narrowing on the routed coast
+  component. Open.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T01:40:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T21:08:44Z
 ---
 
 # research/g2_divergence/z/critical_line_residue_routing_l313/doors/f1_pinch_closure
@@ -28,18 +29,24 @@ id [[theory/wall/wallb/d1/L304_end_to_end_map/_index|L304]]): the tail word on
 pinch -- i.e. it is not the case that its windows are eventually
 subcritical with ones-count defect m/L3 - ones(m) = O(log m) (the
 exact pinch constants are committed on the dichotomy row L304,
-cited not restated). Any proof of this statement, joint with the
-committed H1 branch (the linear tower), closes divergence outright
-per the anchored dichotomy.
+cited not restated). Any proof of this statement, joint with a kill
+of the H1 branch (the cascade/tower; L304's gap G1, open) and the
+closures of the F2 and F3 pieces L313 routes away, closes divergence
+per the anchored dichotomy. On 2026-10-07 this sentence was corrected:
+it had read the statement joint with the H1 branch alone as closing
+divergence outright, but H1 is not killed and the routed F2/F3 pieces
+stay open.
 
 **Why it is the central wall.** The reduction
 ([[theory/g2_divergence/z/L313_critical_line_residue_routing/_index|L313]])
 delivers F1's residue to exactly this statement's terrain: the
 (S-ii) pinch band is the class this statement kills, and the
 (S-i) corner and (X) excursions are routed to F3 and F2, whose own
-closures feed back here. The pinch class is WORD-REALIZABLE (the
-BL4 wall, L304) -- value-free combinatorial kills are blocked, so
-the missing statement genuinely needs orbit/value input.
+closures feed back here. H2's shape is WORD-REALIZABLE (the BL4
+wall, L304: the germ-quiet (1,1,0)^R family at odd density 2/3, on
+the supercritical side) -- value-free combinatorial kills of H2 as a
+whole are blocked. BL4 is supercritical, so it does not show the same
+for the subcritical band this statement kills.
 
 **Live pressure and ownership.** The committed attack surface is
 corridor-cell narrowing on the coast component: the critical line

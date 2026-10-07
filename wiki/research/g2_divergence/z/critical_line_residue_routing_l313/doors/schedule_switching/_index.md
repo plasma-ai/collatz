@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T01:40:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T20:51:43Z
 ---
 
 # research/g2_divergence/z/critical_line_residue_routing_l313/doors/schedule_switching
@@ -25,7 +25,8 @@ updated: 2026-09-17T13:24:44Z
 **What is proved (_proof.md appendix B of
 [[theory/g2_divergence/z/L313_critical_line_residue_routing/_index|L313]]).**
 The floor word W*(17) = 0 1 (011)^8 at the (17, 27) cell -- the
-unique tight word of the whole funded ladder (registry id
+unique tight word of that cell, and the escape shape of the whole funded
+tight ladder (registry id
 [[theory/wall/wallb/d1/L298_floor_word/_index|L298]]) --
 is dead as an eternal schedule for any escaping orbit: no rotation
 of the 27-letter period has an integral realizer (2^27 - 3^17 =
@@ -49,9 +50,12 @@ schedule, with the census as the supply ledger.
   corridor-side terrain (see the
   [[research/g2_divergence/z/critical_line_residue_routing_l313/doors/f2_corridor_closure/_index|f2_corridor_closure]]
   door for ownership).
-- **The (19, 30) transport (in-lane, unexecuted).** The funded
+- **The (19, 30) transport (in-lane, unexecuted).** The realized
   floor moved to (19, 30) (registry id
-  [[theory/wall/wallb/d1/L307_schedule_cycle_bridge/_index|L307]]), where the FULL
+  [[theory/wall/wallb/d1/L307_schedule_cycle_bridge/_index|L307]], whose
+  subcritical pinch kills the (17, 27) cell outright for funded segments,
+  and with it every subcritical census cell within the fence N <= 45, all
+  12 words at (22, 35) among them), where the FULL
   period
   is supercritical (3^19 > 2^30) and the sign law bites the
   schedule reading -- the minus-sign realizer classification

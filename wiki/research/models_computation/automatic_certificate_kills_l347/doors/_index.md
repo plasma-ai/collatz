@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:23:11Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/models_computation/automatic_certificate_kills_l347/doors
@@ -23,9 +23,10 @@ updated: 2026-10-07T21:17:13Z
 with B = D u D^2 u ... u D^r an exact regular base (seed holds by
 construction) and U a small searched tail. Sound both ways: any P1
 certificate contains B, so modulo-B UNSAT at size N also kills the
-plain N-state class. Recorded: N = 3 and N = 4 tails UNSAT at
-threshold 2^16 with r = 1; the live search is N = 6..16, r = 2..4 —
-a surviving candidate would be a G0 proof.
+plain N-state class. Recorded (no run record retained): N = 3 and
+N = 4 tails UNSAT at threshold 2^16 with r = 1; the open search is
+N = 6..16, r = 2..4 — a candidate passing the exact checks would be
+a G0 proof.
 
 [[research/models_computation/automatic_certificate_kills_l347/doors/n4_window_reverification/_index|n4_window_reverification/]]: Dormant. Re-establish the twelve N = 4 window verdicts (m in
 [39, 51), full family, all UNSAT) by re-runnable means: this tree's

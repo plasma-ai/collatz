@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:42Z
 ---
 
 # research/g2_divergence/c1/affine_filtration_growth_l163/doors/substitution_presentation
@@ -29,12 +29,14 @@ operator whose iterates generate the whole carrier.
 **The candidate.** L163(a) supplies it: S sends p 2^i to p 2^(i+m),
 3^b to 3^(b+1), c 2^j to 3c 2^j, and adjoins the new additive term
 p 2^i. The rungs already standing: g = 1 is the one-generation cut
-family (exact by the boundary-consumption theorem, L133); g = 2 is
-L163(a)'s derived family.
+family (exact by the boundary-consumption theorem, L133); at g = 2,
+L163(a) derives the S-images of the child-level cuts, and L163(b)
+shows one of them is genuinely new (not a coordinate of sigma_1).
 
 **Obligation per rung.** Prove cuts(g+1) = S(cuts(g)) EXACTLY -- no
-cut missing, none extra. The g = 2 case is derived on the claim
-page; the equality-of-families statement at general g is the build.
+cut missing, none extra. The claim page proves the substitution
+identity cut by cut, not the equality of families, so the build is
+the equality-of-families statement at g = 2 and at general g.
 
 **Kill test per rung (run first).** Transition-stability of the finite
 truncations at generation g+1 -- the adjacent-x witness machinery of L163(b)

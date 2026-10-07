@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:06Z
 ---
 
 # research/g2_divergence/c1/word_bound_transport_l107/doors/r1_internal_tightness
@@ -34,8 +34,9 @@ claim number L132), so the class-internal base improves to roughly
 d + floor(log2 x)/2 -- only terminal E-runs are unconstrained. A
 cheaper mechanism already shaves the (a)-ceiling's 2d constant for
 eps = +1 class-wide: the size codomain alone forces O-applicability
-only at s >= 2, so every R1 member satisfies E(w) <= d + lg x
-without invoking the parity entailment at all.
+only at s >= 2, so every R1 member satisfies
+E(w) <= d + floor(log2 x) without invoking the parity entailment at
+all.
 Lower side: a free-word device (every O available; not an R1 model,
 since the O-domain law forbids O immediately after an E-step from
 an available class) attains the word-combinatorial count within a
@@ -43,7 +44,8 @@ constant factor per fixed d, which certifies the combinatorics but
 not R1-internal attainment.
 
 **The open gap.** Between the entailed-parity base and the true
-backward tree's base lies an O(d) additive slot-budget term per O.
+backward tree's base lies an O(d) additive base term from the per-O
+slot budget.
 Kill-or-confirm shape: construct an R1 element model whose skeleton
 counts attain the parity-improved base (confirming that base is
 tight), or prove a further class entailment that shrinks the

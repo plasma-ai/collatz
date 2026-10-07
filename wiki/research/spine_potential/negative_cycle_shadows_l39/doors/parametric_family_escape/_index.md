@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T13:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:26Z
 ---
 
 # research/spine_potential/negative_cycle_shadows_l39/doors/parametric_family_escape
@@ -25,7 +25,8 @@ statement is drawn around it.
 
 **The approach.** Evade the pigeonhole by partitioning the odd
 integers into a parametric FAMILY of residue classes rather than
-finitely many. Explicit witness (verified in the reconstruction): for
+finitely many. Explicit witness (elementary; L62's evidence realizes
+member_6 of x = -5, the class 59 mod 128): for
 a recharge-cycle element x, the distance-to-shadow family
 member_k = {odd n : v2(n - x) = k} -- one class mod 2^{k+1} for each
 k, partitioning the positive odds since x < 0 -- gives every member
@@ -50,6 +51,6 @@ memoryless rule dead on the word is dead at phase 0), and for all
 global rules over finite residue partitions of any moduli.
 History-reading global rules against per-member-bounded families
 remain open on L62's ledger, as do class-adaptive rules against
-unbounded families -- gaps that are genuine by L38's family-firing
+unbounded families; the history-reading gap is genuine by L38's family-firing
 convention (per-member finiteness, uniform-argument discharge, no
-uniform bound), not definitional artifacts.
+uniform bound), not a definitional artifact.

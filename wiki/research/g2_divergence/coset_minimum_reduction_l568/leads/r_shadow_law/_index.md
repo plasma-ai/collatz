@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T17:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:59Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/r_shadow_law
@@ -37,7 +37,11 @@ coordinate of
 (item 1's bijection, cited at its filed standing, never re-derived) on
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s ladder --
 three one-line laws and one coherence identity, each verified
-exhaustively at the base rung pair.
+exhaustively at the base rung pair.  The bijection is the part of item 1
+that survived the inventory lead's independent audit, as
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568's consumption
+fence]] records; item 1's licensed-record iff was refuted as stated there,
+and nothing here uses it.
 
 **The shadow law.**  In the transport identity `D_prev y - u = s D`
 write `r = s mod D_prev` (the shadow).  Then

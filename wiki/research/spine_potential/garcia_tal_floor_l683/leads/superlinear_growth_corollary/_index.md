@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-05T00:00:00Z
-updated: 2026-10-07T20:07:02Z
+updated: 2026-10-07T21:15:54Z
 ---
 
 # research/spine_potential/garcia_tal_floor_l683/leads/superlinear_growth_corollary
@@ -44,9 +44,11 @@ mathematics, only assembly:
   0, read live), compiled in
   `lean/Collatz/SpinePotential/L683_GarciaTalFloor/QualitativeTarget.lean`;
 - **orbit injectivity on divergent orbits** — the compiled
-  `orbit_injective_of_tendsto_atTop_plain` (same module), which makes
+  `orbit_injective_of_tendsto_atTop_plain` (defined in
+  `lean/Collatz/G2Divergence/OddPointExtraction.lean` and applied in
+  the same module), which makes
   the sorted-value sequence well-defined with `n` distinct positive
-  integers below `y_n`.
+  integers at most `y_n`.
 
 From convergent `sum_n 1/y_n` over increasing positive integers, any
 linear recurrence `y_n <= C n` at infinitely many `n` puts a block of

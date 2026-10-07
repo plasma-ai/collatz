@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T15:39:10Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-10-07T21:15:44Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/split_support_three_frame_rung
@@ -40,7 +40,9 @@ area-r depth-collapse door's bar on
 own ladder is maintained on the door itself; the door-resident sibling covering
 CONNECTED support is
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/_index|adjacent_cluster_transport]]
-(tier 0). That lead's honest boundary — no coalescence for
+(tier 0; re-scoped after independent adversarial verification to the
+three-consecutive-unit width, with recorded repairs pending). That lead's
+honest boundary — no coalescence for
 non-adjacent support — is exactly where this entry begins.
 
 ## The stratum and the two-monomial form
@@ -59,9 +61,11 @@ v_2(c_raw) <= 2; singleton: V = E_t or E_t - 1, B = q - t - 1). After
 stripping 2s and 3s the coefficients lie in {1, 5, 7} — measured over
 the full enumeration; there is no coefficient growth on this stratum.
 The form was verified literally against direct perturbed-word rho on
-every enumerated configuration (zero mismatches), with the sibling
-lead's coalescence identity re-run as a control on all 1,960 of its
-adjacent triples (zero mismatches).
+every enumerated configuration at j = 7, 8 (at j = 5, 6 against the
+changed-summand computation from the moved heights), zero mismatches;
+the sibling lead's coalescence-identity tables for all 1,960 of its
+adjacent triples (zero identity failures) are retained as printed, not
+re-run by a script here.
 
 ## The three frames and the proved nonzero legs
 
@@ -88,7 +92,7 @@ Wronskian bound affords).
 Fixed-cut interior convention, exact arbitrary-precision arithmetic,
 zero divisibility hits anywhere:
 
-| j | letter-valid rows | closed by the three frames | closed by the dominance budget alone |
+| j | letter-valid rows | closed by the three frames | inside the dominance budget and frame-closed |
 | ---: | ---: | ---: | ---: |
 | 5 | 2,475 | 2,475 | 1,614 |
 | 6 | 4,495 | 674 | 428 |
@@ -97,9 +101,11 @@ zero divisibility hits anywhere:
 
 j = 6 is the known Cond+-failing finite-base level (it fences a false
 all-level claim; the intended transport scope is j >= 7). The
-pre-registered dominance budget |c_dom D_{j-1}| < 3^{q_{j-1}} closes
-630,072 of the 979,308 rows at j = 7, 8; the comparable remainder
-closes by the same three frames. A deterministic horizon sample closes
+pre-registered dominance budget (dominant monomial at least twice the
+other, |c_dom D_{j-1}| < 3^{q_{j-1}}) holds on 630,072 of the 979,308
+rows at j = 7, 8, every one of them frame-closed (at j = 6, 2,912 rows
+are inside the budget and 428 close); the comparable remainder closes
+by the same three frames. A deterministic horizon sample closes
 3,031/3,031 rows at j = 9..11, then fails SHARPLY at the a_j = 1
 levels: 80/406 sampled failures at j = 12 and 37/216 at j = 13, and
 widening the shift search to {-2..2}^2 closes 0/80 of the j = 12
@@ -135,10 +141,10 @@ the CF prefix certified by an exact rational atanh-series interval)
 shows Cond+ holding at every level and the corridor failing exactly at
 j in {12, 13, 15, 18, 19} — the a_j = 1 levels, equivalently the
 negative raw-margin levels in this range: the finite data's boundary,
-now characterized through j = 20. The recorded horizon-sample failures
+characterized through j = 20. The recorded horizon-sample failures
 reproduce exactly under their original provenance (j = 12: 80/406 at
-200 pairs; j = 13: 37/216 at 150 pairs; wider 500-pair adversarial
-reruns give 313/1,013 and 141/857) — no sample bears on the algebraic
+200 pairs; j = 13: 37/216 at 156 pairs, the fixed quantile grid
+exceeding the 150 requested; wider 500-pair adversarial reruns give 313/1,013 and 141/857) — no sample bears on the algebraic
 coverage; samples only probe the boundary where the corridor is false.
 
 ## Rotation transport and the wrap normal form

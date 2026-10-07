@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T21:30:42Z
-updated: 2026-10-07T13:45:15Z
+updated: 2026-10-07T20:54:52Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/carry_spectrum_gap_instrument
@@ -42,7 +42,8 @@ Definitions agree with the route page
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/carry_spectrum_order_gaps/_index|routes/carry_spectrum_order_gaps]]:
 that page's `S(w)` is this page's `rho(w)`, its spectrum `C(A,K)` is this
 page's `V(A,K)`, and the one-sided upper-gap convention is the same `g^+`. Its
-recorded literals — first-target gaps `1/11` at `431` and `3/5` at `1967`, and
+recorded literals — first-target gaps `1` and `11` at `431` and `3` and `5` at
+`1967`, and
 the eleven `(7,11)` twin closure ranks — were re-derived independently here and
 agree exactly.
 

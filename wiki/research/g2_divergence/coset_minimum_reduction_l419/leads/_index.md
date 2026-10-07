@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads
@@ -45,9 +45,10 @@ lead material.
 
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/ladder_step_closure/_index|ladder_step_closure/]]: Open lead: the exact conductor step identity
 e_k = 2^a e_{k-1} + 3^{K_{k-1}} e' explains the ladder's observed
-recurrences as step data and gives family closure across step
-changes, including the first irregular step -- deprecating the
-13-recurrence in favor of the law. Tier-0 lead material.
+recurrences as step data and checks signed family closure (up to
+the twin sign) at every computed step, including the first
+irregular step -- deprecating the 13-recurrence in favor of the
+law. Tier-0 lead material.
 
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/modulus_averaged_repulsion/_index|modulus_averaged_repulsion/]]: Closed (refuted): repulsion from modulus-averaged or modulus-constructed
 mechanisms -- Linnik dispersion and large-sieve averages,

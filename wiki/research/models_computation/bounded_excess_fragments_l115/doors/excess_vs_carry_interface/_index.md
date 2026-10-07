@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T19:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:08:44Z
 ---
 
 # research/models_computation/bounded_excess_fragments_l115/doors/excess_vs_carry_interface
@@ -39,11 +39,13 @@ some subfamily?
 **What is known.** The phenomena run parallel: both hierarchies
 are nested and exhaustive in the limit, both fail to cover the
 survivor spine at any fixed level (the all-ones word exits every
-fragment here; its carries exit every fixed C there), and both
-carry a coverage-collapse statement (share collapse along the
-dyadic subsequence here; the finite coverage-decay data there).
-But the coordinates measure different things: E ignores the
-additive constant entirely, while C is defined through it; and
+fragment here; its carries exit every fixed C there). Only the
+fragment side has a proved coverage-collapse statement (share
+collapse along the dyadic subsequence for the certified set
+E in {2, 4, 5, 6}); the carry side has finite per-level coverage
+data and no proved collapse. But the coordinates measure
+different things: E ignores the additive constant entirely, while
+C is defined through it; and
 the fragment family is a counting/DP object while W^(C) is a
 language whose non-regularity is a theorem. No inequality in
 either direction is on record.
@@ -51,7 +53,8 @@ either direction is on record.
 **Why it matters.** A proved translation would let the two walls
 reinforce: non-regularity at every fixed C
 ([[theory/models_computation/L114_carry_language_nonregular/_index|L114]])
-and rate separation below the crossing (this claim) would become
+and rate separation for the certified set E in {2, 4, 5, 6}
+(this claim; E in {7,...,11} is undecided) would become
 two faces of one obstruction, and any exact-tools program (the
 beyond-regular door on L114) would inherit the fragment family's
 certified rate data as test material.

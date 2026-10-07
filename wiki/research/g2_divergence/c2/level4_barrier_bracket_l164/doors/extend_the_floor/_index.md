@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:03:35Z
 ---
 
 # research/g2_divergence/c2/level4_barrier_bracket_l164/doors/extend_the_floor
@@ -48,8 +48,12 @@ the search stopped at its compute limit.
 
 **Why it matters.** The floor is the strict-rise endpoint: every gain
 here widens the certified k = 2 to k = 4 rise and tightens the
-bracket that the missing-ingredient analysis (L151, this theme)
-is measured against.
+level-4 bracket, the k = 4 counterpart of the level-2 and level-3
+barriers that the missing-ingredient analysis (L151, this theme)
+cites.
 
-**Status.** Open: the growth data is recorded, the deeper ladder and
-the partial-retirement family are untried at level 4.
+**Status.** Open: the deeper ladder and the partial-retirement family
+are untried at level 4. The growth figures above are recorded on this
+page only; the pinned floor certificates in L164's evidence carry the
+staged search's caps (o up to 18 in the last stage), not its per-stage
+values, so the figures are not re-checkable from the tree.

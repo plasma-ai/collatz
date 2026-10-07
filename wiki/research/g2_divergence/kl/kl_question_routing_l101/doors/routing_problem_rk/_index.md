@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:07:33Z
 ---
 
 # research/g2_divergence/kl/kl_question_routing_l101/doors/routing_problem_rk
@@ -33,10 +33,11 @@ Q(KL) at level K; R(infinity) is the frozen wording.
 **What is already fenced.** The shape of Anc(P2) is axiom-forced (BX1
 everywhere, BX3 exactly at enabled labels -- no thinning); labels carry
 exactly one free trit per off-cycle odd backward step (Lemma F), none at
-K = infinity; every unit-label E-ray runs its O-children live-live-dead
-with only the phase free (Ray-Pattern Lemma); and the all-live theta = 1
-profile is unreachable at K >= 2, so any candidate forest is strictly
-sparser ray-by-ray than the exponent-1 idealization.
+K = infinity; at every K >= 2, every unit-label E-ray runs its
+O-children live-live-dead with only the phase free (Ray-Pattern Lemma);
+and the all-live theta = 1 profile is unreachable at K >= 2, so any
+candidate forest is strictly sparser ray-by-ray than the exponent-1
+idealization.
 
 **The supplied density input.** L49's S_W model already meets the
 word-balance and class-A obligations, and L99 supplies full BX with the

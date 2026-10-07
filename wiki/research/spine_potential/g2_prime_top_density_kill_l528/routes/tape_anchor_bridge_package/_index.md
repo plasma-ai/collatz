@@ -124,10 +124,12 @@ minting; the mint decision is not made on this page. **First cheap
 probe:** `evidence/main.py` re-certifies the whole
 finite record from this directory (affine bridge on all 340
 boundary-compatible periodic words of period ≤ 4, including the twin
-constant word `(m, ν) = (−1, −5)`; both ladder congruences and nesting on
-64 structured prefixes; the periodization audit above; the `−1 → +1`
-bridge-constant and `2^H−3^D → 2^H+3^D` denominator mutations both
-firing).
+constant word `(m, ν) = (−1, −5)`; both ladder congruences and dyadic
+nesting on 64 structured prefixes, which are all prefixes of the one
+constant word `(d_j, g_j) = (2, 1)` with a single closure rational — a
+weak control, as the verify record notes; the periodization audit above;
+the `−1 → +1` bridge-constant and `2^H−3^D → 2^H+3^D` denominator
+mutations both firing).
 
 ## Standing note
 
@@ -137,3 +139,16 @@ instrument; nothing here is consumed as standing. The posed
 mint-plus-audit remains open. Its load-bearing consumption (the
 demand-law lead) sits on L529's ladder — any strengthening of that
 lead changes this package's standing from there.
+
+An independent fresh-context verification of the route as frozen on
+2026-07-30 returned refuted-as-stated (record under `evidence/verify/`).
+Two of its three findings are repaired on this page: nesting is restricted
+to the dyadic cylinders, and the L568 consequence is stated conditional on
+that row's inventory hypothesis. The third is not repaired: the
+load-bearing demand-law consumption, with further premises consumed below
+the tier the verification charter requires of load-bearing inputs, stays
+as it was, so the package remains tier 0 until the consumed chain is
+minted and independently verified or the page keeps only the
+independently checked identities. The affine bridge, both pointwise
+congruences, dyadic nesting, the return-index biconditional and the twin
+cycle survived that pass.

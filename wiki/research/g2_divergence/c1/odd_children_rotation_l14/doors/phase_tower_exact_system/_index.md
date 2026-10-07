@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:46:11Z
 ---
 
 # research/g2_divergence/c1/odd_children_rotation_l14/doors/phase_tower_exact_system
@@ -45,12 +45,17 @@ substitution applied to generation-g data (the candidate S rescales the
 2-power, deepens the 3-power, and adjoins one new additive term per
 generation). If such a presentation lands, the phase tower becomes a
 substitution-dynamical exactness statement -- the shape an exact-cover
-endgame wants. Kill test first: transition-stability of the finite
-truncations at the next generation; a counterexample to the substitution
-equality kills the presentation, not the tower. Sign discipline at every
-rung: these cuts are deciders, and the additive term is exactly the
-inverse map's -1 -- any schema-grade claim built from them must state in
-one sentence where that -1 is consumed, or it dies on the 3n-1 falsifier.
+endgame wants. The cut-level substitution identity is proved in general
+(L163(a): one new additive term and one 3-power per generation), so what
+remains is the self-similar presentation of the whole filtration. Kill
+test: transition-stability of the finite truncations at the next
+generation. Its first stage is decided negatively (L163(b): the
+one-generation-exact state sigma_1 is not two-generation determining);
+whether any fixed truncation is transition-stable is open. Sign
+discipline at every rung: these cuts are deciders, and the additive term
+is exactly the inverse map's -1 -- any schema-grade claim built from
+them must state in one sentence where that -1 is consumed, or it dies on
+the 3n-1 falsifier.
 
 **What would close it.** Either the substitution presentation proved
 rung-by-rung (the tower made self-similar), or a proof that no finitely
@@ -59,4 +64,4 @@ sharpen the obstruction into a theorem about the whole method class).
 Neither exists; nothing is wrong with the door -- it is open, and the
 heavy lifting (the g -> g+1 induction) has only its first rung derived
 elsewhere (the boundary-consumption transition-system line, L133/L163 in
-the ledger).
+the ledger), beside the general substitution identity of L163(a).

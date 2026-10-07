@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T23:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:58:04Z
 ---
 
 # research/wall/wallb/value_law/margin_collatz_comparison_l253/doors/separation_model
@@ -30,7 +30,8 @@ machineries govern, chains where the last-letter 3-adic verdict
 changes while the source-class 2-adic pin is held fixed, and
 conversely. The natural candidate terrain is the blocked-corner
 family itself, where e_0 varies over 2t + d (d <= 4) at fixed tail
-and e_last varies over its mod-2 3^{r-1} class at fixed prefix.
+and e_last varies across its residue classes mod 2 3^{r-1} at fixed
+prefix (within one class the 3-adic verdict is invariant).
 
 A separation theorem would sharpen the program consequence of (iii)
 -- the order-coupled-pair candidate form for the wall's missing

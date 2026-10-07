@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:14Z
 ---
 
 # research/g2_divergence/bx/backward_tree_floor_l97/doors/level2_phase_average
@@ -33,12 +33,13 @@ rational rho with M u >= rho u componentwise, verified in exact
 rational arithmetic -- lifts the floor exponent to log2(rho)-type
 rates strictly above 1/4, from exactly the same axiom subset
 (Ax2 + BX0/BX1/BX2 at levels 1-2 + BX3). Deeper levels (labels mod
-27, 81, ...) refine the phase space and push further.
+27, 81, ...) refine the phase space and push further, consuming the
+backward package at those levels (BX(eps, 3) for level 3).
 
 **Where it stands.** The program's first rungs are realized: the
-level-2 phase average lifts the floor exponent to 0.32 (L95) and the
-level-3 certificate to 0.3867 (L103), with a windowed-format variant
-certifying above 7/16. What remains open on this door: the deep-level
+level-2 phase average lifts the floor exponent above 0.32 (L95) and the
+level-3 certificate above 0.3867 (L103), with a windowed-format variant
+certifying above 7/16 (L130). What remains open on this door: the deep-level
 limit of the certified exponent within class generality (the
 classical arithmetic-map optimization reaches 0.84; how much of that
 is available class-wide, with C1-windows, is unquantified), and

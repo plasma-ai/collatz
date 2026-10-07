@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-10-07T20:03:52Z
+updated: 2026-10-07T20:48:06Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/burned_seed_word_oracle
@@ -40,7 +40,7 @@ tier 1). Write `D_N = Σ_{k<N} d_k`,
    `m_N ≡ 2^{−A_N}·C_N (mod 3^{D_N})` — the seed vanishes at full
    odd-step precision. Define `R_N` as the representative of
    `2^{−A_N}C_N` in `[0, 3^{D_N})` (the residue can be 0 before the
-   collapse horizon, so the closed interval convention is the correct
+   collapse horizon, so the convention closed at 0 is the correct
    one; past the horizon `R_N = m_N > 0`).
 2. **(S) The size collapse.** By the bank telescope
    ([[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]](vi)) with

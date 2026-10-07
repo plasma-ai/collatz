@@ -10,17 +10,18 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:29:36Z
-updated: 2026-10-07T20:15:08Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/models_computation/truncated_spectral_ladder_l495/doors
 
 [[research/models_computation/truncated_spectral_ladder_l495/_index|..]]
 
-[[research/models_computation/truncated_spectral_ladder_l495/doors/close_the_sup/_index|close_the_sup/]]: Dormant door: identify sup_E r_E. Along every ladder the rung
-roots increase strictly and stay below the rational envelope
-R(p,q), so the sup exists; L495 deliberately claims no limit or
-sup identity. Routes: prove sup_E r_E equals the untruncated
+[[research/models_computation/truncated_spectral_ladder_l495/doors/close_the_sup/_index|close_the_sup/]]: Dormant door: identify sup_E r_E. The rung roots are
+nondecreasing in E and bounded by the rational envelope R(p,q)
+at every height (L494), strictly so at the listed rungs (L495),
+so the sup exists; L495 deliberately claims no limit or sup
+identity. Routes: prove sup_E r_E equals the untruncated
 periodic Perron value of the slope-p/q system, or exhibit a
 certified gap between the sup and R(p,q).
 

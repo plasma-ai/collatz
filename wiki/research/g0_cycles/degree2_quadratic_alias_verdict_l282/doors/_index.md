@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:36:25Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g0_cycles/degree2_quadratic_alias_verdict_l282/doors
@@ -21,7 +21,9 @@ theorem, by proving a completeness theorem for the registered rows
 (every bar-beating degree-2 candidate violates some registered
 family) or by exhibiting a candidate that beats the bar on all
 registered rows yet fails on a realized window, which would name the
-missing row family.
+missing row family. At L282's sixteen decided instances both routes
+need restating, since L282 excludes any candidate beating the bar on
+every registered row there.
 
 ***
 

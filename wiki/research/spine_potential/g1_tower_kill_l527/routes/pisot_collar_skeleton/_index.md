@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T01:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:55:06Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/pisot_collar_skeleton
@@ -52,8 +52,8 @@ collar by arithmetic, not measure. Below the collar the word still
 forces the bottom theta R/(1-theta) fraction of each mantissa's digits
 -- a graded freedom dial hitting zero at R = sqrt(L3).
 
-Numeric receipts (exact integer arithmetic; the freedom exponent is
-(s-d) - (d'+g)): the exponent goes negative and diverges on the
+Numeric receipts (exact integer arithmetic, author-recorded; no script
+is retained beside this page; the freedom exponent is (s-d) - (d'+g)): the exponent goes negative and diverges on the
 plastic, supergolden, 3/2, and 5/3 rays; it stays positive and diverges
 on the squares ray (theta = 0, free) -- the threshold sits where
 computed.
@@ -78,8 +78,8 @@ EXACTLY for large i (the conjugates decay), with no floor corrections.
 The Pisot numbers below L3 form a FINITE explicit list (the Pisot set's
 smallest accumulation point is phi ~ 1.618 > L3): plastic 1.32472
 (x^3 = x + 1), 1.38028 (x^4 = x^3 + 1), 1.44327, supergolden 1.46557
-(x^3 = x^2 + 1), 1.50160, 1.53372, 1.54521, ... -- roughly a dozen
-recursion families. The Fibonacci rays (root phi > L3) already fall to
+(x^3 = x^2 + 1), 1.50159, 1.53416, 1.54522, 1.56175, 1.57015, 1.57368
+-- ten recursion families in all. The Fibonacci rays (root phi > L3) already fall to
 the elementary wall; the sub-L3 Pisot rays are the survivors that need
 machinery. Every listed root exceeds sqrt(L3), so the ENTIRE Pisot
 sub-stratum sits inside the forced collar: two independent lanes aim at
@@ -140,9 +140,11 @@ addressed elsewhere.
    lemma / block-height + LOCK / surplus-demand / exclusion-map link).
    The identification is one reconciliation sentence across the four
    records when any is next audited.
-3. HELD-candidate -- the super-5/3 cone discharge and the (L3, 5/3)
-   corridor, as filed on
-   [[research/spine_potential/g1_tower_kill_l527/routes/pd_free_stratum_discharge/_index|pd_free_stratum_discharge]].
+3. HELD-candidate -- the super-5/3 cone discharge, as filed on
+   [[research/spine_potential/g1_tower_kill_l527/routes/pd_free_stratum_discharge/_index|pd_free_stratum_discharge]],
+   and the bounded-gap (L3, 5/3) corridor, killed by the block-height
+   criterion on
+   [[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]].
 4. GAP -- the polynomial slice's value theorem.
    The degree-m cell d_i = i^2 + 1, g = 1 has every anchor eventually
    pd with rising clearances (exact positional check via L577(B)/(E),

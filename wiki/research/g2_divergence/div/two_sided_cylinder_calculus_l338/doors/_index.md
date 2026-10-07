@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:44:26Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/div/two_sided_cylinder_calculus_l338/doors
@@ -39,7 +39,7 @@ channel through L335's hover-kill criterion.
 repository lean tree (one-rewrite bridge to the frozen Terras
 map, plus audit-gate registration). Execution belongs to the
 lean lane; until the port lands, L338's kernel-checked standing
-is provenance prose only and tiers here rest on _proof.md.
+is provenance prose only and its tier 0 rests on _proof.md.
 
 ***
 

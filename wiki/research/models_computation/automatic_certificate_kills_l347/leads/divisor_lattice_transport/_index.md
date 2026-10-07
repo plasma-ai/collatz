@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:08:28Z
 ---
 
 # research/models_computation/automatic_certificate_kills_l347/leads/divisor_lattice_transport
@@ -41,14 +41,15 @@ states the integrality criterion: the rational cycle on parity
 vector s is integral iff (2^n - 3^k) | rho(s)]]. So the zero-margin
 divisibility event q | RHS at scale pair (K, A) IS L6(iv)'s
 criterion at the composed word, Y is L6(ii)'s rational fixed point
-x_0(ww', d) turned integer, and the exact return identity
+x_0(ww', +1) turned integer, and the exact return identity
 T^K(Y) = Y that Lemma C delivers is the cycle. L347's own page reads
 the identification in the mirror: for the 3n-1 analog the margin
 equation has zero-margin solutions at every scale -- the lifted
 cycles. The g0_cycles divisor chapter -- everything the band proves
-about primes of D = 2^n - 3^k -- therefore transports verbatim to
-L347's depth-unbounded enemy census: which q admit events, at which
-scale pairs, on what geometry.
+about primes of D = 2^n - 3^k -- therefore transports verbatim,
+within each part's hypotheses, to L347's depth-unbounded enemy
+census: which q admit events, at which scale pairs, on what
+geometry.
 
 **What it rests on.** On the census side, the bijection itself:
 [[theory/models_computation/L347_automatic_certificate_kills/_index|Lemma C
@@ -79,11 +80,13 @@ doors:
 [[research/models_computation/automatic_certificate_kills_l347/doors/register_avoidance/_index|the
 register_avoidance door holds the high-threshold fooling census (28
 scale pairs outstanding, exact-arithmetic reuse discipline stated)
-and the live sign/range/domain emptiness target, currently posed
-over blind per-q enumeration]], and
+and the live sign/range/domain emptiness target, posed over blind
+per-q enumeration]], and
 [[research/models_computation/automatic_certificate_kills_l347/doors/third_obligation_class/_index|the
-third_obligation_class door prices the fooling web as one of the two
-enemy populations any uniform impossibility proof must control]].
+third_obligation_class door names the fooling web as one of the two
+known enemy populations, both collapsing at high thresholds, past
+which any uniform impossibility proof must find a third obligation
+class]].
 One dormant door gains its first out-of-area consumer:
 [[research/g0_cycles/divisor_lattice_structure_l73/doors/mod_p2_lifting/_index|L73's
 mod_p2_lifting door records the mod-p^2 lattice refinement as
@@ -91,19 +94,21 @@ dormant precisely because no band consumer needs global p^2-density]]
 -- v_q >= 2 divisibility events in the census are exactly such a
 consumer.
 
-**What it buys.** An arithmetic skeleton where the census now has
+**What it buys.** An arithmetic skeleton where the census has
 blind enumeration, chaining toward G0 through L347's own doors. The
 register-avoidance program's live target -- register residues
 systematically missing the divisibility windows mod q -- inherits
-L73's subgroup arithmetic per q (orders, lattice slice, forced
-classes) instead of treating each q as an opaque modulus; the
+L73's subgroup arithmetic per prime of q (orders, lattice slice) and
+L74's forced classes instead of treating each q as an opaque
+modulus; the
 [[research/models_computation/automatic_certificate_kills_l347/doors/n5_window/_index|n5_window
-frontier]] and the third-obligation-class hunt read the same
-structured population; and
+frontier]] and the third-obligation-class hunt would read the same
+structured population wherever fooling obligations enter their
+instances; and
 [[research/models_computation/automatic_certificate_kills_l347/doors/modulo_base_architecture/_index|the
 modulo_base_architecture search -- where a surviving candidate would
-be a G0 proof -- prices its searched tail against a census with a
-skeleton rather than an enumerated one]]. Navigation only: nothing
+be a G0 proof -- would price its searched tail against a census with
+a skeleton rather than an enumerated one]]. Navigation only: nothing
 here moves standing on either endpoint.
 
 **Upgrade condition.** Two steps, either sufficient for promotion to
@@ -111,9 +116,10 @@ route. (1) File the zero-margin identification as a checked
 observation: an exact-arithmetic probe under this entry's
 `evidence/` verifying, over a grid of composed words ww', that Lemma
 C's events at dalpha = dbeta = 0 reproduce L6(iv)'s D | rho
-criterion -- same q, same RHS, same solution Y = x_0(ww', d) -- on
-both signs of d. (2) Run one ray-structured event census over a
-scale-pair window with L73/L79 as instruments (per-prime lattice
+criterion -- same q, same RHS, same solution Y = x_0(ww', +1) -- on
+both signs of 2^K - 3^A (negative Y included, the d = -1 side by
+L6's negation symmetry). (2) Run one ray-structured event census
+over a scale-pair window with L73/L79 as instruments (per-prime lattice
 slice throughout, primitive-ray enumeration only where an L79-style
 cone and index condition is re-derived for the scale-pair window,
 exact big-integer residues, a planted large-q positive control per

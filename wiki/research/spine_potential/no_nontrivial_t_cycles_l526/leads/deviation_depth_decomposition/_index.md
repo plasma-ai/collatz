@@ -5,16 +5,16 @@ desc: |
   near-target gap — Gap+(x·|Delta|) = min(min_p 2^p·D_p, FA) — with
   the decoder tautology quarantined in the single FA term and the
   deviation obligations D_p living at explicit orbit functionals OFF
-  the multiple lattice. Verified 608/608 on the exhaustive A <= 11
-  battery. A crude depth-2 closure forecast is falsified; the refined
-  pose is a barrier argument on the bounded-depth obligation family
-  that needs no closure.
+  the multiple lattice. Recorded 608/608 on the exhaustive A <= 11
+  battery (aggregate retained, probe not). A crude depth-2 closure
+  forecast is falsified; the refined pose is a barrier argument on
+  the bounded-depth obligation family that needs no closure.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T20:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:14:34Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/deviation_depth_decomposition
@@ -58,7 +58,7 @@ C(A−p−1, K'), and FA is the full-agreement term: when the peel
 completes with residual u_d <= 0 the agreeing word contributes
 −u_d·2^d, zero exactly at closure.
 
-## What is verified (evidence/)
+## What is recorded (evidence/)
 
 The decomposition reproduces the enumerated gap on every target of
 the exhaustive A <= 11 battery: 608/608 (585 non-hits plus all 23
@@ -68,7 +68,9 @@ else — the recorded aggregates are in
 geometric-shaped (depth 0: 293, 1: 147, 2: 70, 3: 25, 4: 17, tail
 through 11), and only 77 of the 585 non-hit targets resolve by
 immediate bottom-ladder saturation — there is no free closed form;
-the rest recurse self-similarly.
+the rest recurse self-similarly. The JSON is an author-recorded
+aggregate: the generating probe is not retained, so the match is not
+re-runnable from this tree.
 
 ## Why it matters, stated exactly
 
@@ -97,13 +99,14 @@ A pre-registered forecast that >= 95% of argmin obligations resolve
 within depth 2 (which would have given an O(A)-term closed form for
 the toy tables) was measured FALSE: 18.0–19.3% under both
 pre-registered depth conventions, with 6,234 deviated-child values
-cross-checked against exhaustive spectra (recorded measurement;
-tier 0). The identity [D] itself is untouched by that death — 608/608
-stands. The surviving material is the recorded finite obligation
-family (measured at ~4,510 states on the probed range); the refined
-pose is a BARRIER argument on the bounded-depth obligation family —
-prove D_p >= G/2^p over the family directly, without any depth-2
-closure or closed form. What would upgrade this lead: a non-trivial
+cross-checked against exhaustive spectra (author-recorded
+measurement, tier 0; neither the measurement nor its data is retained
+in evidence/). The identity [D] itself is untouched by that death —
+608/608 stands. The surviving material is the finite obligation
+family (measured at ~4,510 states on the probed range, likewise not
+retained); the refined pose is a BARRIER argument on the
+bounded-depth obligation family — prove D_p >= G/2^p over the family
+directly, without any depth-2 closure or closed form. What would upgrade this lead: a non-trivial
 uniform lower bound on any single obligation stratum at fixed p,
 proved from the orbit-functional form of u_p rather than from
 enumeration.

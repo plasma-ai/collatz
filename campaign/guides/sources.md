@@ -312,13 +312,10 @@ of `marker`.
 
 ## Install the tools on a fresh machine
 
-The tools are on the campaign machine's PATH. A fresh machine installs them
-with:
-
-```sh
-uv tool install --python 3.13 'plasma-mdconvert @ git+https://github.com/plasma-ai/mdconvert.git@main'
-uv tool install --python 3.13 'plasma-arxiv @ git+https://github.com/plasma-ai/arxiv.git@main'
-```
+The tools are on the campaign machine's PATH. A fresh machine needs the two
+Python tools `plasma-mdconvert` (the converter, command `mdconvert`) and
+`plasma-arxiv` (the arXiv fetcher, command `arxiv`), which the maintainers
+install.
 
 Python 3.11 to 3.13 is the range both accept. The maintainers upgrade every
 `arxiv` install together, with no `arxiv` run active (`pgrep -fl plasma-arxiv`

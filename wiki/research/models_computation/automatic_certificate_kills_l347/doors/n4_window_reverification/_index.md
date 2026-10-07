@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T21:28:02Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:51:20Z
 ---
 
 # research/models_computation/automatic_certificate_kills_l347/doors/n4_window_reverification
@@ -33,9 +33,10 @@ pins the original run records (verdicts plus assumption cores of
 about 90 obligations per exponent), `evidence/main.py` checks only
 their consistency against the re-derived family, and the claim page
 carries the scope note. Everything else in K4's warrant chain
-(block form, Theorem P, monotonicity, encoding necessity) is
-re-derived and machine-checked here; the twelve UNSAT verdicts are
-the one recorded-not-re-run link.
+(block form, Theorem P, monotonicity, encoding necessity) is proved
+in _proof.md, the block form and the pumping mechanics also
+machine-checked by the evidence; the twelve UNSAT verdicts are the
+one recorded-not-re-run link.
 
 **Acceptance bar.** Any re-establishment must show: for every
 m in [39, 51), NO complete 4-state DFA satisfies the family

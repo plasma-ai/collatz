@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-08-05T22:32:15Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:14:04Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/occupancy_vacuity_currency
@@ -53,11 +53,14 @@ grammar `U`, its free facts (`ρ_j ≥ j·log₂(9/8)`, the convergent ledger) a
 its free dictionary at tier-0 — the dictionary itself riding
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger/_index|confinement_digit_ledger]]'s
 THEOREM D transfer clause at that lead's own candidate standing. L647's
-storage identity A1 and block coordinates are consumed at their **tier-0
-candidate standing inside that row's own hypotheses bank**, never at the
-row's ledger tier. L527/L528 are used only for their statements as pinned in
-`wiki/lemmas.md`. No clause here implies L528, L527, or the Collatz
-conjecture.
+block coordinates and MASTER identity (Terras vocabulary, consumed there from
+L10(a')/L115(i), tier 1) are consumed as that row restates them, and the
+`Γ_j` of its storage identity A1 at its **tier-0 candidate standing inside
+that row's own hypotheses bank**, never through the row's equivalence claim
+(L647 reads proved, tier 0). L527/L528 are used only for their statements as
+pinned in `wiki/lemmas.md`. The §3 proof's block composition was relabelled
+from A1 to L647's MASTER identity on 2026-10-07; the identity is unchanged.
+No clause here implies L528, L527, or the Collatz conjecture.
 
 **Fence.** Every statement is about words of `U` (unit gaps, depths `≥ 2`),
 their block coordinates, or hypothetical realizers: no member of any family
@@ -171,10 +174,10 @@ charts, not heights).** Let `W ∈ U` with hypothetical realizer `n`, and let
 equivalently `Δ(N_j) = ρ_j·log_{3/2}2 + O_n(1)` with `ρ_j` unbounded.
 
 *Proof.* N21.1 gives `Δ(t) = ell(x_t) − ell(x_0)` exactly. The block
-composition `2^{N_j} x_{N_j} = 3^{D_j}(n + Γ_j)` (L647's A1 coordinates; the
-TRANSFER pins the boundary match `O_t = D_j`, `C_t = c_j`) gives
-`log₂ x_{N_j} = ρ_j + log₂(n + Γ_j)`, and `Γ_j ↑ Γ_∞ < ∞` on `U` (convergent
-ledger, free). L607's two-sided scale bound
+composition `2^{N_j} x_{N_j} = 3^{D_j}(n + Γ_j)` (L647's MASTER identity,
+with `Γ_j = c_j/3^{D_j}` as in its A1; the TRANSFER pins the boundary match
+`O_t = D_j`, `C_t = c_j`) gives `log₂ x_{N_j} = ρ_j + log₂(n + Γ_j)`, and
+`Γ_j ↑ Γ_∞ < ∞` on `U` (convergent ledger, free). L607's two-sided scale bound
 `log_r x − log_r 2 ≤ ell(x) ≤ log_r x + 1` (`r = 3/2`) converts `log₂` to
 `ell` within absolute constants, and `log_r x = log₂x · log_{3/2}2`. ∎
 
@@ -187,9 +190,9 @@ deficit on the AFS side; on `U` they are the same scalar. In particular
 hypothetical realizer: the enemy pays the AFS deficit at the maximal rate,
 which is exactly why the budgets of §2 never bind — `Δ → ∞` *is* divergence
 (L607), and the calculus caps only the occupancy cost of divergence, which
-fast orbits pay with room to spare. The identity composes two exact tier-0
-laws and nothing else, so a driver refuting it on a concrete prefix would
-break one of the two (§5).
+fast orbits pay with room to spare. The identity composes two exact laws
+(N21.1 at tier 0, L647's MASTER identity) and nothing else, so a driver
+refuting it on a concrete prefix would break one of the two (§5).
 
 ## 4. The localization: one channel, two named walls
 
@@ -244,7 +247,7 @@ Shape and estimate: a finite exact-arithmetic prefix run, stdlib
 integers/fractions, minutes at the 1246-letter horizon; the driver files
 under this entry's `evidence/` with the standard contract when run. Either
 outcome is informative: failure on the prefix would break one of the two
-exact tier-0 laws §3 composes (N21.1 or the A1 block composition); success
+exact laws §3 composes (N21.1 or the MASTER block composition); success
 lands the currency identity's driver.
 
 ## What would upgrade this lead
@@ -261,7 +264,7 @@ lands the currency identity's driver.
 ## Lens
 
 - **Sign-site:** the `+1` is spent on both sides of the currency identity —
-  as the carry deposits accumulated in `Γ_j` (delete them and A1's
+  as the carry deposits accumulated in `Γ_j` (delete them and MASTER's
   composition changes integer by integer) and as the odd step's forced write
   counted by `O(t) = D_j` in L607's ledger. Deleting it breaks both units of
   the currency at once.

@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T05:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:46Z
 ---
 
 # research/g1_tower/sqrt_recycling_cost_l426/doors/c_pin_and_join
@@ -25,12 +25,13 @@ what is unproved is this row's own glue, and only that. Two items:
 1. **The c pin.** The PW leg's coverage law carries two forms whose
    induced window constant differs by ~2x: the E-form
    O E > 2^F ln2/57 gives N > 2 sqrt(O E) > 2 sqrt(ln2/57) 2^{F/2}
-   with 2 sqrt(ln2/57) > 0.2205, while the N+2-form
-   O (N + 2) < 2^{F - 53/100}/57 prices through N + 2 and lands at
-   ~0.11. Neither is wrong; a consumer must take c from ONE named
-   form, and the statement carries the bracket [0.11, 0.22] until
-   that naming is ruled. The pin is a ruling plus one line of
-   arithmetic from L376's certified constants — no new mathematics.
+   with 2 sqrt(ln2/57) > 0.2205, while the N+2-form, which rules
+   out O (N + 2) < 2^{F - 53/100}/57 (L376: the E-form is strictly
+   wider), prices through N + 2 and lands at ~0.11. Neither is
+   wrong; a consumer must take c from ONE named form, and the
+   statement carries the bracket [0.11, 0.22] until that naming is
+   ruled. The pin is a ruling plus one line of arithmetic from
+   L376's certified constants — no new mathematics.
 2. **The join.** The complementarity of the SQ and PW kill regions
    in E at fixed O, and the AM-GM step N = O + E >= 2 sqrt(O E)
    against the product bound, exist here as prose; the composition

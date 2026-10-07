@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T16:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:00:46Z
 ---
 
 # research/g0_cycles/q7_ladder_anatomy_l136/doors/word_aware_margin
@@ -44,11 +44,14 @@ same (n, K). Making a margin bound see the word means either a
 linear-forms statement with word-indexed algebraic inputs (no such
 statement exists in the literature's toolkit) or a genuinely new
 mechanism coupling run structure to Diophantine approximation
-quality. The same profile-blindness is stated globally by
+quality. A cognate blindness on the 2-adic local layer is
 [[theory/g0_cycles/L118_joint_local_blindness/_index|L118's joint-local
-blindness theorem]], and its (N1)/(N2) pairing with floor growth is
-pinned as the pair of named routes on
-[[theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116's ceiling anatomy]].
+blindness theorem]]: the joint local data of a circuit pattern,
+without cyclic closure, bound no minima spread. The (N1)/(N2)
+pairing has an analog on
+[[theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116's ceiling anatomy]],
+whose residual gap names (N1) growth of a cycle-length floor
+K > ~14.3 m log_2 K and (N2) an m-aware margin lower bound.
 
 **What entering here buys.**
 [[theory/g0_cycles/L136_q7_ladder_anatomy/_index|L136 Part D]] shows every

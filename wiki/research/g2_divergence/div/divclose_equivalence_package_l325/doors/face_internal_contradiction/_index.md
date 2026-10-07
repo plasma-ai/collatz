@@ -7,12 +7,14 @@ desc: |
   peak law and the (2/5)ln banking rate along one scale ladder.
   Blocked on an instrument: it needs a proved sweeper pin ("cofinal
   W-tame returns force near-exhaustive harmonic sweeping below the
-  running peak"), which no verified claim supplies.
+  running peak"), which no verified claim supplies. The face itself
+  is excluded by L683's floor composed with L325(e), so this door is
+  a second route only.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T23:05:00Z
-updated: 2026-10-07T20:06:07Z
+updated: 2026-10-07T21:08:53Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors/face_internal_contradiction
@@ -51,6 +53,17 @@ W-tame times has divergent reciprocal sum and non-summable dyadic
 occupancy. The door stays blocked on the sweeper pin exactly as above;
 what changes is that a future sweeper instrument now meets a certified
 partner rather than a prose one.
+
+**The face is closed by another route.** The target's face no longer waits
+on this door:
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (proved, tier 0,
+kernel-checked) supplies the reciprocal-sum floor on every divergent orbit,
+and its forward composition with L325(e) (tier 1) leaves no divergent orbit
+cofinally W-tame -- the composition recorded on
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]],
+which has no claim card of its own, and read on the L325 and L393 cards. A
+sweeper-pin contradiction here would be a second route to an exclusion that
+already holds at L683's tier-0 standing.
 
 **Honesty rider.** The face kill and the bare floor are not proved
 interchangeable (the direction gap named on the claim index): winning

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/z/critical_line_residue_routing_l313/doors
@@ -20,11 +20,12 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g2_divergence/z/critical_line_residue_routing_l313/doors/f1_pinch_closure/_index|f1_pinch_closure/]]: F1's own central wall: prove that no divergent orbit's tail word
 satisfies the H2 pinch (eventually subcritical windows with
-logarithmic defect). Joint with the committed H1 branch this
-closes divergence outright per the anchored dichotomy. The pinch
-class is word-realizable, so any closure needs orbit/value input;
-the live committed pressure is corridor-cell narrowing on the
-routed coast component. Open.
+logarithmic defect). Joint with a kill of the H1 branch and the
+F2/F3 closures this closes divergence per the anchored
+dichotomy. H2's shape is word-realizable (BL4, supercritical
+side), so value-free kills of H2 as a whole are blocked; the live
+committed pressure is corridor-cell narrowing on the routed coast
+component. Open.
 
 [[research/g2_divergence/z/critical_line_residue_routing_l313/doors/f2_corridor_closure/_index|f2_corridor_closure/]]: F2's residual, wall-owned: close the coast walk -- no divergent
 tail walks the corridor forever. Concretely: coast walks are

@@ -10,7 +10,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T10:49:10Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/c1/odd_children_rotation_l14/leads
@@ -23,7 +23,7 @@ descends to N_0 x Z_3 (the 3-adic phase an honest coordinate),
 his g_l obey an exact one-generation substitution whose additive
 term is the inverse map's -1, e_l = p_l * g_l, and DCDS 2003
 Thm 1 needs one liminf bound sampled along the corpus's
-1/L3-critical line. His Conjectures 1-3 are the door's
+1/log2(3)-critical line. His Conjectures 1-3 are the door's
 self-propagation question; both sources held nowhere.
 
 ***

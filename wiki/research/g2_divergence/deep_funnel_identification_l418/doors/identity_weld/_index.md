@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T20:05:59Z
+updated: 2026-10-07T21:07:34Z
 ---
 
 # research/g2_divergence/deep_funnel_identification_l418/doors/identity_weld
@@ -19,7 +19,10 @@ updated: 2026-10-07T20:05:59Z
 
 ***
 
-**Status: open.**
+**Status: open.** On 2026-10-07 the transport paragraphs below were
+restated: the conductors divisible by \(3^{2k_1}\) are S-unit conductors
+\(2^A-1\), not shown to be conductors of L419's recursively generated
+family, and the transport is about events of that family's kind.
 
 **The certified scope.** The pointwise strata floors, refuted as worded,
 stand in repaired form as
@@ -138,20 +141,22 @@ Indeed, put \(s=\operatorname{rep}_D(b2^i)\); since \(M\mid D\),
 to the conductor. Reduction mod \(M\) carries the coset
 \(b\langle2\rangle\bmod D\) onto \((b\bmod M)\langle2\bmod M\rangle\) and
 carries an index window to the same window, so this is a statement about
-exactly the offset-windowed events
-[[theory/g2_divergence/L419_coset_minimum_reduction/_index|L419]] reduces to.
+offset-windowed events of the kind
+[[theory/g2_divergence/L419_coset_minimum_reduction/_index|L419]] reduces to,
+at any conductor \(D\) divisible by \(M\).
 
 *Exact reach.* For \(K\ge1\), \(3\nmid|2^A-3^K|\), because
 \(|2^A-3^K|\equiv\pm2^A\not\equiv0\pmod3\). For \(K=0\),
 \(v_3(2^A-1)=0\) when \(A\) is odd and \(1+v_3(A/2)\) when \(A\) is even,
-by lifting the exponent at \(3\mid4-1\). Hence the members of L419's family
-divisible by \(3^{2k_1}\) are exactly the \(D=2^A-1\) with
+by lifting the exponent at \(3\mid4-1\). Hence the S-unit conductors
+\(|2^A-3^K|\) divisible by \(3^{2k_1}\) are exactly the \(D=2^A-1\) with
 \(2\cdot3^{2k_1-1}\mid A\) — the reaching exponent being
 \(\operatorname{ord}_{3^{2k_1}}(2)\) — so the least reachable conductor is
 \(2^{2\cdot3^{2k_1-1}}-1\), exponentially deep in \(k_1\). Taking \(A\)
-minimal recovers L548's N3 without its mod-8 branch: the least family
-member divisible by \(3^{2k_1}\) already exceeds \(3^{2k_1}\), so none
-equals it.
+minimal recovers L548's N3 without its mod-8 branch: the least S-unit
+conductor divisible by \(3^{2k_1}\) already exceeds \(3^{2k_1}\), so none
+equals it. Nothing here shows that any of these conductors carries a coset
+of L419's recursively generated family.
 
 *Limits.* Nothing descends: at \(M=9\), \(D=63\), \(b=1\) and window
 \(\{3,4\}\) the conductor minimum is \(8\) while the modulus minimum is
@@ -174,9 +179,10 @@ using that recursion is not barred here.
 *What is still owed.* This prices the debt; it does not discharge it.
 Nothing here supplies a lower bound for any coset minimum, and L419 needs
 the whole recursively generated family, whereas the transport above reaches
-an exponentially sparse sub-family of it. The obligation is therefore
-sharp: either supply the lower bound at \(3^{2k_1}\), after which transport
-hands over the \(3\)-divisible \(D=2^A-1\) sub-family for free, or find a
+only an exponentially sparse set of S-unit conductors, none shown to be a
+conductor of that family. The obligation is therefore sharp: either supply
+the lower bound at \(3^{2k_1}\), after which transport hands over the
+\(3\)-divisible conductors \(D=2^A-1\) for free, or find a
 non-comparison bridge to the \(K\ge1\) conductors. The weld remains citable
 only as residual NAMING and this door remains open.
 

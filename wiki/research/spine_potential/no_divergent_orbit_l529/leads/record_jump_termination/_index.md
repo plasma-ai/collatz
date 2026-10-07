@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T18:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:15:51Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/record_jump_termination
@@ -49,7 +49,8 @@ candidate pieces at their live tiers.
 **The tag-system sharpening.** The
 [[theory/models_computation/L17_tag_system_equivalence/_index|tag bridge]] can state only
 the full conjecture (an infinite run conflates a cycle with divergence); by
-its own clause (iii) the pure-`a` words visited are exactly `a^{n_j}`, so
+its segment inventories (clauses (i)–(ii), which its clause (iii) assembles
+for halting runs) the pure-`a` words visited are exactly `a^{n_j}`, so
 "the run from `a^n` has bounded configuration length" iff `n` is
 non-divergent: the divergence fragment is the tag system's
 SPACE-boundedness, the full conjecture its termination, the delta exactly
@@ -67,7 +68,8 @@ run before any interpretation search is attempted; size-only covering
 families die on the constant-stride ghost outright (its record pairs are
 all consecutive sizes). The tropical limitedness toolbox does not import:
 value-function recognizability over a regular language fails at the
-integer-realizable carry language's non-regularity (L114/L69, tier 0).
+non-regularity of the carry-bounded parity languages (L114, tier 0) and of
+the Terras coding relation (L69, tier 0).
 
 **Sign-site.** Records exist only through the odd step's +1 carry;
 `W_depth` is the depth-descent identity verbatim (erase the +1 and the

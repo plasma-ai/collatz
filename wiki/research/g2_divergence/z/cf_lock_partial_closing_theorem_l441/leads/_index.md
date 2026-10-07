@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T10:21:52Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads
@@ -26,12 +26,12 @@ grade -- and L188's evidence already carries exactly that object:
 the exact certified 202-term CF ladder of log2 3 with its eta
 sign pattern, convergents to q ~ 1e95. The sufficient form is
 per-rung arithmetic on convergent quadruples, so re-running
-Theorem L there extends the canonical kill far past b0 = 23683.
-Tier-0 lead material, not probed.
+Theorem L there would extend the canonical kill far past
+b0 = 23683. Tier-0 lead material, not probed.
 
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/ostrowski_floor_transport/_index|ostrowski_floor_transport/]]: Open lead: the (R-b) absolute-F0 need is named twice in the z
 lane -- this claim's r_b door and the offset-supply half of
-L363's m3_full_family M3-a branch, verbatim one clause -- and
+L363's m3_full_family M3-a branch, the same clause -- and
 the machinery it asks for stands certified in g0/g1 on the same
 rotation: L187's exactly-additive margin telescope, L188's
 anchor/even-site floors with sharp bars on the 202-term ladder,

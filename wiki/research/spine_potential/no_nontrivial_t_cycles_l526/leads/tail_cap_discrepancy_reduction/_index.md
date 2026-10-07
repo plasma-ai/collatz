@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction
 desc: |
-  The moving-tail cap bridge (TC) — the localization the tier-1
+  The moving-tail cap bridge (TC) — the localization the reviewed
   universal-prefix lemma needs on an MCLD residual cell — reduces via
   the exact split identity to a one-sided discrepancy bound inside
   the band-forced strip. Band and strip are quantitatively
@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T08:14:18Z
-updated: 2026-10-07T20:04:49Z
+updated: 2026-10-07T20:58:36Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction
@@ -36,7 +36,12 @@ control exits 1.
 not a theorem about L526: nothing here excludes a cycle or touches a
 ledger row. The reduction converts one filed proof obligation into
 another; the adjudication below decides which forms of the converted
-obligation are available at all.
+obligation are available at all. Corrected 2026-10-07: the Statement's
+threshold `δ_r > -2.2270` is the corner limit of the exact support
+threshold `R_{f_r,k_r}` and is sufficient for (TC) only as `f_r, k_r`
+grow, so the Statement now carries `R_{f_r,k_r}`; and the
+universal-prefix lemma is glossed as what it is, a candidate proof with
+a refutation-failed independent review and no claim tier, not tier 1.
 
 ## What (TC) is
 
@@ -45,7 +50,8 @@ The corner_window door's MCLD program collapses the completion count to a
 tail carry `S(V)` in the residual cell `(k_r, a_r) = (K - f_r, A - n_r)`.
 To read that tail with the universal-prefix lemma
 (`wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/universal_ladder_lemma.md`,
-tier 1 — read live) one must first know the tail sits below the residual
+a candidate proof with no claim tier whose independent review returned
+refutation-failed) one must first know the tail sits below the residual
 cell's own first cap:
 
     (TC)   S(V) - (3^{k_r} - 2^{k_r})
@@ -76,7 +82,7 @@ it on every word and every split of five cells.
   L371(ii)'s spectrum bottom (tier 0); it holds for every prefix word,
   whether or not `q_0 = 0`.
 - *Band.* `S(w) = xΔ <= (767/500) 3^K` for every live corner target — the
-  same held window input the tier-1 corner corollary itself consumes
+  same held window input the lemma's corner corollary itself consumes
   (`x <= X*` with `X*/t_0 < 767/500`, checked there by exact cross
   multiplication).
 
@@ -106,13 +112,16 @@ whose corner limit is `ρ < (5/2)/(267/500) = 1250/267 = 4.6816…`.
 **Statement.** With `δ_r := n_r - f_r log₂3` (so `ρ_r = 2^{-δ_r}`):
 
 > (TC) holds at the corner whenever `f_r >= 2`, `k_r >= 3`, and
-> `δ_r > -log₂(1250/267) = -2.2270`.
+> `ρ_r < R_{f_r,k_r}` (the exact threshold below), that is
+> `δ_r > -log₂ R_{f_r,k_r}`. As `f_r` and `k_r` grow the threshold
+> tends to `δ_r > -log₂(1250/267) = -2.2270`, which alone does not
+> suffice at small `f_r` or `k_r` (at `k_r = 3`, `R_{f_r,3} < 3.572`).
 
 The companion bound is not an extra hypothesis: from
 `2^{n}(3^k - 2^k) <= 2^n S(V) <= S(w) <= (767/500)3^K` the band already
-forces `δ_r <= log₂(767/500) = 0.6173`. (TC) is thus a one-sided
-discrepancy bound inside a two-sided strip of width **2.8443 bits** about
-the line of slope log₂3. The exact finite-cell form of the support
+forces `δ_r <= log₂(767/500) = 0.6173` in the corner limit. In that
+limit (TC) is thus a one-sided discrepancy bound inside a two-sided strip
+of width **2.8443 bits** about the line of slope log₂3. The exact finite-cell form of the support
 threshold is
 
     R_{f,k} = (5/2 - 2(2/3)^k) / (267/500 + (2/3)^f)  <  1250/267,
@@ -130,7 +139,7 @@ lower edge for `λ > 1.71`. **They do not — and the failure is total.**
 - **The variable-cell family.** With macros `E = (4,1)^4 (3,1)^2`
   (22 ones, 28 steps) and `R = (1,2)`, the words `W = E^N R^M` along
   upper continued-fraction convergents `M/N` of
-  `α = log(2^28/3^22)/log(8/3)` (irrational by unique factorization)
+  `α = log(3^22/2^28)/log(8/3)` (irrational by unique factorization)
   give infinitely many positive cells whose words satisfy the **full
   carry band** — the normalized carry tends to
   `u + v = 41470607017/31112624153 + 1/5`, below `767/500` by the exact
@@ -367,7 +376,9 @@ dead, on the do-not-reopen list.
 - **Automatic regime.** Every crossing block contributes at least one
   halving, so `n_r >= f_r + r` and `δ_r >= r - 0.5849625 f_r`. Hence (TC)
   is automatic whenever `f_r < 1.7095 r + 3.8071`, i.e. whenever the
-  per-crossing odd-step rate `λ = f_r/r` is at most ≈1.71 — but band
+  per-crossing odd-step rate `λ = f_r/r` is at most ≈1.71 (at the
+  corner-limit threshold; at small `k_r` the exact threshold
+  `R_{f_r,k_r}` is lower and the rate bound tightens) — but band
   words with such prefixes at collapse crossings are constrained by the
   count bound above: the automatic regime and the band coexist on at
   most 16 crossings per word.

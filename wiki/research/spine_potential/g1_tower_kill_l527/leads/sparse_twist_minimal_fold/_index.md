@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T01:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:14Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/sparse_twist_minimal_fold
@@ -62,9 +62,10 @@ in the multiplier.
   explicit; recording or provisional reuse does not itself trigger
   review or confer a higher tier.
 - **1b -- the minimal fold (the genuine new-theorem target).** For
-  liminf s_{K+1}/s_K <= 8.8 -- canonical test object S = {2^k}, ratio 2
-  -- the pairing is structurally out of reach of the whole printed
-  lane: the dyadic set needs measure exponent mu < r^2/L3 = 4/L3 ~ 2.52
+  liminf s_{K+1}/s_K <= sqrt(mu L3) ~ 8.806 -- canonical test object
+  S = {2^k}, ratio 2 -- the pairing is structurally out of reach of the
+  whole printed lane: the dyadic set needs measure exponent
+  mu < r^2/L3 = 4/L3 ~ 2.52
   at ratio r = 2, against the structural cap ~ 48.9 of the printed
   construction (the corridor-top variant misses by about 7 percent in
   ratio). The demand becomes: a q-Pade/Hankel construction of quality
@@ -74,7 +75,7 @@ in the multiplier.
   (coefficient-tolerance of the Andrews-Krattenthaler-type q-algebra
   with place/q flexibility of the Rochev-type construction) is
   UNCLAIMED IN PRINT at this coefficient class -- the searched shelf
-  came back empty -- and is two polynomial orders below the general
+  came back empty -- and is one polynomial order below the general
   fold demand (o(n) against o(n^2)).
 
 ## Reformulation-entry contract

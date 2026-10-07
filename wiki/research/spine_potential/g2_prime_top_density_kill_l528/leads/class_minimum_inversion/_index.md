@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T22:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:56:12Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/class_minimum_inversion
@@ -24,12 +24,19 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open.** Lead language throughout; nothing here asserts a tier
-beyond its cited ledger rows.
+beyond its cited ledger rows. On 2026-10-07 the Terras attribution was
+narrowed to what the print states (a Beatty-type condition on stopping-time
+values; the continued-fraction reading is this lead's), Theorem E's
+conclusion was restated as printed, and the twin's empty CT cell was
+relocated to the door that records it.
 
-**The design law.** Lagarias 1985 Theorem E — the one published
-carry-cap-at-tame-times composition — caps every element of an admissible
-congruence class of length k ≥ an effectively computable k_0 (no value
-printed; proof sketched) EXCEPT possibly its minimum; and a fixed
+**The design law.**
+[[../library/lagarias_1985_generalizations/_index|Lagarias 1985]]
+Theorem E (page 11) — the one published carry-cap-at-tame-times
+composition — gives every element of the class S(v) of an admissible
+parity vector v of length k ≥ an effectively computable k_0 (no value
+printed; proof sketched) stopping time exactly k, read here as a cap,
+EXCEPT possibly its least element n_0(v); and a fixed
 integer germ is
 eventually the minimal representative of every one of its own prefix
 classes (once 2^N > x_r, the least n ≡ x_r mod 2^N is x_r itself). So
@@ -39,13 +46,18 @@ escaping germs, and an SC_HIRC(V, W+1) proof — the
 door's remaining obligation — must extract its contradiction from data
 the class comparison never sees. The unconsumed per-germ resource is
 H2's cofinal Θ(1)-bit depth certificates at pd resets, read against the
-Ostrowski clock of the (W+1)-tame returns (Terras's characterization of
-crossing times by the continued-fraction ladder of log₂3 is the
-published half of that clock). Sign-site: the depth bits are bits of
-x+1 — the +1 map's seam datum; the twin has no such seam and the CT cell
-is empty at c = −1
+Ostrowski clock of the (W+1)-tame returns (the published half of that
+clock is
+[[../library/terras_1976_stopping_time_problem/_index|Terras 1976]]
+Theorem 2.1, page 247: k is a value of the coefficient stopping time iff
+[(k−1)γ, kγ) contains an integer, γ = ln 2/ln 3 — a Beatty-type
+condition in log₂3; the print states no continued-fraction ladder, which
+is this lead's reading). Sign-site: the depth bits are bits of
+x+1 — the +1 map's seam datum; the twin has no such seam
 ([[theory/g2_divergence/div/L581_supercritical_count_escape/_index|L581]]'s
-scope note).
+scope note: the +1 carry changes sign on T₋), and the CT cell is empty
+at c = −1 (P_p < 1, the twin one-liner of the windowed_minimum_bound
+door's bar).
 
 **One operationalization probed, exactly.** Windows cut at one-lower
 convergent scale (return N at active scale q_k ≤ N < q_{k+1}, radius

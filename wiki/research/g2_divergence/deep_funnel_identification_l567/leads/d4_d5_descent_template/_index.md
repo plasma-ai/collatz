@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:48:31Z
 ---
 
 # research/g2_divergence/deep_funnel_identification_l567/leads/d4_d5_descent_template
@@ -63,10 +63,14 @@ identification, the membership decision, and the ladder
 stabilization are proved wall rows, not observations.
 
 **Where it points.** The board's center gate (G2'). The parent
-claim's CONSEQUENCE clause says one windowed coset-minimum increment
+claim, refuted as stated and re-scoped in place, carries only a
+conditional transfer: L568 windowed-minimum lower bounds pass to a
+stated kernel stratum IF a new theorem supplies an admissible window,
+a conductor transport or valid index-3 descent, and preservation of
+the consumer inequality; its superseded clause that one increment
 advances the deep-horn program, the kernel-pointwise program, and the
-funnel simultaneously, and the descent claim is one of the two named
-ways in to the weld that gates spending F1 against
+funnel together is not carried. The descent claim is one of the two
+named ways in to the weld that gates spending F1 against
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568's windowed
 coset-minimum family -- the single missing bound]], the object
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's

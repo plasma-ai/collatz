@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-05T22:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:10:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/g1_function_field_fence
@@ -100,9 +100,9 @@ open is projectively-scaled threading: `F_2(T)^*`-scaling — the
 transcription of the projective classes' rational scaling — permits
 shifted doubling `j'_r = 2 j_r - c` inside ONE word's alignment set,
 which suits self-similar run structures; `w^*` itself has the doubling
-shape (block spans 32, 62, 152, 335, 709, 1466 with `L = 32 * 2^i`), so
-the tower word is the natural carrier. No claim is made which way the
-run lands.
+shape (block spans 32, 62, 152, 335, 709, 1466 with `L = 32 * 2^(i-1)`
+at block `i`), so the tower word is the natural carrier. No claim is
+made which way the run lands.
 
 **What either verdict establishes.** A genuine one-word falsifier proves that
 any proof of G1 valid verbatim over `F_2[T]` is dead: a G1 proof must
@@ -119,16 +119,17 @@ word's alignment set, transcribed ND, the explicit nonvanishing clause,
 the fixed coefficient — block every Frobenius family shows G1 strictly
 weaker than generic growing-`n` function-field S-unit finiteness, so an
 elementary or ineffective route is NOT fence-excluded. Either verdict
-changes the assessment of the bridge route (viable as posed, not yet
-pursued); the bridge core's verification is a separate obligation, not
+changes the assessment of the bridge route (posed, not yet taken up
+as an attack); the bridge core's verification is a separate obligation, not
 settled on this page.
 
 **Honest rung.** The fence is tier 0, route-local, with machine-verified
 exact GF(2)[T] evidence that re-runs; the bridge is tier 0,
 author-recorded throughout — THEOREM ND discharged route-locally, the
-route viable as posed — consuming L146(P3) (tier 0) and L611 (tier 1),
-read live. The transport is a proposed filter run with no claim which
-way it lands: it composes objects at tiers 0 and 1 and says so.
+route posed and not yet taken up as an attack — consuming L146(P3)
+(tier 0) and L611 (tier 1), read live. The transport is a proposed
+filter run with no claim which way it lands: it composes objects at
+tiers 0 and 1 and says so.
 
 **Lens.** A negative-space instrument — no measure currency, no
 exclusion claimed. The sign-site is the explicit nonvanishing clause:

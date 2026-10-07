@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T18:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:02:01Z
 ---
 
 # research/g0_cycles/duty_atlas_descent_l370/doors/atlas_beyond_112
@@ -37,12 +37,13 @@ v-scan window is complete only through m = 106 — the certified
 dynamic box reaches v = 537 at m = 112 and keeps growing, so any
 extension must derive its box per rung. Factor-table shortcuts on
 sector tagging first produce a material difference at m = 111 (a
-d = 74 cell tagged mod-[H], not unconditional). Precision must be
-at least 256 fractional bits — 224 provably straddles the 23-digit
-closing price. And from m = 107 real-window survivor counts strictly
-overcount integer-live windows (160 certified integer-empty
-survivors through 112), so extensions should record both counts or
-the census silently inflates.
+d = 74 cell tagged mod-[H], not unconditional). Precision must
+exceed 224 fractional bits — 224 provably straddles the 23-digit
+closing price, and 256 suffice in range. And from m = 107
+real-window survivor counts strictly overcount integer-live
+windows (160 certified integer-empty survivors through 112), so
+extensions should record both counts or the census silently
+inflates.
 
 **Prior independent computation on this road (recorded, not re-run).** A
 separate general-m duty-curve computation reproduced the m = 92 census

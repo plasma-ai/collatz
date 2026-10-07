@@ -6,13 +6,13 @@ desc: |
   the honest T-orbit) into the repository lean tree and its audit
   gate, registering the supersedes-by-improvement relation against
   the L335(c)/(d)/(e) constants. Until the port lands, L348's kernel
-  standing is provenance prose and its tier rests on _proof.md and
-  the evidence suite.
+  standing is provenance prose and its standing (tier 0) rests on
+  _proof.md and the evidence suite.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T01:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:07:53Z
 ---
 
 # research/g2_divergence/div/run_count_law_kernel_l348/doors/kernel_port
@@ -41,11 +41,13 @@ supersedes-by-improvement relation against the L335(c)/(d)/(e)
 constants (minimum-citation below the balanced threshold). This
 page records the target; the port itself is Lean formalization work.
 Until it lands, the claim's kernel history is provenance prose on
-the index and every tier earned here is earned by _proof.md and the
-evidence suite alone. The same door exists on
+the index, and its standing (tier 0, author-recorded) rests on
+_proof.md and the evidence suite, never on the artifact. The same door
+exists on
 [[theory/g2_divergence/div/L338_two_sided_cylinder_calculus/_index|L338]]
-(its Theorem F artifact, same workspace provenance class); a single
-port would clear both.
+for its Theorem F artifact: a separate standalone project of the same
+provenance class (axioms exactly [propext, Quot.sound]); porting the
+two artifacts together would clear both doors.
 
 The port's payoff is larger than this claim alone: a downstream
 kernel stack (recorded standing, same provenance class, no card
@@ -61,6 +63,6 @@ per-block ledgers into orbit hover mass -- is exactly the run/ledger
 bookkeeping of
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]] and
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]]
-(bookkeeping, not new mathematics). Landing the port therefore
-clears this claim, L338's twin door, and the recorded dwell-cap
-stack above it in one step.
+(bookkeeping, not new mathematics). Landing the port is therefore
+the first step for this claim, for L338's twin door when its artifact
+is ported alongside, and for the recorded dwell-cap stack above it.

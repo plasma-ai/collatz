@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:00:37Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/c2/window_schedule_certificates_l58/doors
@@ -28,11 +28,11 @@ Status: open.
 [[research/g2_divergence/c2/window_schedule_certificates_l58/doors/partial_retirement_policies/_index|partial_retirement_policies/]]: Open door: the per-class partial-retirement policy family.
 Definition G1 allows each window cell to retire any nonnegative
 integer amount per class; every certificate in the recorded
-searches uses
-binary per-cell retirement (all or nothing). The gap to the
-Krasikov-Lagarias 0.84 reference is plausibly policy richness:
-a per-class or LP-style schedule search is the recorded extension
-if the binary ladder stalls. Status: open.
+searches uses binary per-cell retirement (all or nothing). The gap
+to the Krasikov-Lagarias 0.84 reference is plausibly partly policy
+richness (partly search caps): a per-class or LP-style schedule
+search is the recorded extension if the binary ladder stalls.
+Status: open.
 
 ***
 

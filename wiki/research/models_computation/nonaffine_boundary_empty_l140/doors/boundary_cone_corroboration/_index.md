@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T18:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:10:46Z
 ---
 
 # research/models_computation/nonaffine_boundary_empty_l140/doors/boundary_cone_corroboration
@@ -26,8 +26,8 @@ affinity plus
 [[theory/models_computation/L139_tie_forcing_theorem/_index|L139]]
 Corollary S through
 [[theory/models_computation/L138_ms_localization_theorem/_index|L138]]);
-no LP corroborates it the way the on-disk Farkas duals corroborate
-the interior grid of
+no LP corroborates it, in the way on-disk Farkas duals decide 30
+of the 32 cells of the interior grid of
 [[theory/models_computation/L137_macro_step_cone/_index|L137]].
 
 **The program.** For each cutoff K (and optional mod-M

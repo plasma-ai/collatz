@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T18:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:13:44Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/g2p_rep_routing
@@ -33,7 +33,9 @@ the deep horn's obligation is not a separate object.
 **Exact evidence.** The affine/class identity behind the routing holds
 with zero failures on 159,920 exact checks; the negated-class mutation
 fired 157,930 times; trivial-orbit pole controls confirm that smallness
-alone is universal (carries no discrimination). The discriminatory content
+alone is universal (carries no discrimination). These counts are as
+recorded; no evidence script for them is retained with this lead. The
+discriminatory content
 — near-critical density plus the cofinal bounded-depth weld — is the
 untested half and the lead's open question.
 

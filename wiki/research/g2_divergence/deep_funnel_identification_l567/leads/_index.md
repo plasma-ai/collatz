@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/deep_funnel_identification_l567/leads
@@ -25,9 +25,10 @@ through L548's F1 identity (padded F1 segment floors), the
 identity_weld door's factor-4 window comparison, the index-3
 descent the sibling leads stage as a claim, and the door's
 divisibility transport -- compose into the first non-vacuous
-windowed floor at actual members of L568's S-unit conductor
-family: min rep_D(2^e) > (5e9+5)/(4*3^{2k_2+1}) at D = 2^A - 1
-with 2*3^{2k_1-1} | A. Tier-0 lead material.
+windowed floor at actual S-unit conductors in L568's sense:
+min rep_D(2^e) > (5e9+5)/(4*3^{2k+1}), k the window's largest F1
+offset, at D = 2^A - 1 with 2*3^{2k_1-1} | A; no such D is shown
+to be a rung of L568's family. Tier-0 lead material.
 
 [[research/g2_divergence/deep_funnel_identification_l567/leads/d4_d5_descent_template/_index|d4_d5_descent_template/]]: Open lead: the identity_weld door's index-3 descent from <8> to
 <2> has its worked template in the wall's d4_d5 chapter,

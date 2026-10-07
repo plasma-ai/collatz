@@ -4,14 +4,14 @@ desc: |
   Open door: the minimal budget of a VALID relaxed MARF decrease
   certificate at fixed window K. The ledger floor quantifies what an
   escaping exceptional set must contain (positive, no uniform
-  floor); the Terras family realizes validity at eps_3(K). The
-  true minimum lies somewhere in (0, eps_3(K)] and is not claimed
-  anywhere in the corpus.
+  floor); the Terras family realizes validity at eps_3(K). A
+  minimum, if attained, lies in (0, eps_3(K)]; the infimum may be
+  0. Neither is claimed anywhere in the corpus.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T02:30:00Z
-updated: 2026-10-07T20:05:00Z
+updated: 2026-10-07T20:55:18Z
 ---
 
 # research/wall/wallb/d4_d5/exclusion_ledger_l204/doors/minimal_budget
@@ -38,8 +38,10 @@ supplies no uniform positive floor; the floor for VALID certificates
 could a priori sit anywhere above 0. From above, the Terras
 certificate family
 ([[theory/wall/wallb/d4_d5/L205_terras_instrument/_index|L205]]) is valid at
-budget eps_3(K) exactly. The minimum is therefore in (0, eps_3(K)],
-and nothing in the corpus decides where.
+budget eps_3(K) exactly. Every valid budget is therefore positive,
+and eps_3(K) is one that is realized: a minimum, if attained, lies in
+(0, eps_3(K)], while the infimum lies in [0, eps_3(K)] and could be 0
+without attainment. Nothing in the corpus decides where either sits.
 
 **What opening it would take.** Either a construction: a valid
 certificate at budget strictly below eps_3(K) at some K (candidate

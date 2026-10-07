@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:08:44Z
 ---
 
 # research/models_computation/carry_language_nonregular_l114/doors/refute_nonregularity
@@ -54,12 +54,14 @@ exhaustive including lo = 1/2; the sign-frame lemma extends the
 theorem to (5, -1) rather than weakening it. Prongs (ii) and (iii)
 reproduce and extend the certificates — larger families separate
 cleanly, exactly as the orbit induction demands. Prong (iv)'s
-small short-suffix count is not adverse but predicted: the
+small short-suffix count is not adverse but expected: the
 indistinguishability depth bound
 ([[theory/models_computation/L128_carry_bounded_atoms/_index|L128]],
-Lemma C)
-forces separators of adjacent fooling classes to be long,
-so shallow enumeration must see few classes. Reopening this door
+Lemma C, two-sided-margin form, tier 0) forces a separator of two
+close carries to be long wherever its two-sided margin hypothesis
+holds, so shallow enumeration sees few classes. Reopening this door
 requires a defect in the Myhill-Nerode assembly itself; the
 assembly is three inequalities from (*) and the gap choice, and
-all three have been re-derived independently.
+all three have been re-derived independently. No record of this
+program is retained in this repository: it is research narrative
+and warrants no tier, and L114 stands author-recorded at tier 0.

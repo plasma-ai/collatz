@@ -13,7 +13,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-31T04:29:40Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:10:40Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/signed_presentation_inequality
@@ -31,7 +31,7 @@ evidence.
 
 ***
 
-**Lead, tier 0 (author-recorded). `status: dead`.**
+**Lead, tier 0 (author-recorded). `research_state: closed` — a dead lead.**
 
 The **Signed Presentation Inequality (SPI)** proposed charging factor complexity
 to signed 2-adic lift-state storage: with L601's coordinates, `p_w(K)` the factor
@@ -150,11 +150,11 @@ gadget from it:
 
 Every row is a verified instance: full `K`-language, `H* ≤ 2L_K^6`, horizon past
 the plateau, and `r⁺` at the horizon **computed** from L601's carry recursion and
-equal to `2^{2q}+1` with popcount exactly 2. `R_w(K)/p_w(K) ≈ 1.3·K(K+4)`, so at
-these `K` the witness satisfies `R_w(K) = p_w(K)·O(K²)` — far inside
-`R_w(K) ≤ p_w(K)^{1+o(1)}`. **So restricting SPI to efficiently-presented words
-does not rescue it, and the `log R` price is absorbed into `K^{A+1}`, at every
-tested `K`.**
+equal to `2^{2q}+1` with popcount exactly 2. `R_w(K)/p_w(K) ≤ 1.3·K(K+4)` on every
+row (`≈ 1.28·K(K+4)` at `K = 7, 8`), so at these `K` the witness satisfies
+`R_w(K) = p_w(K)·O(K²)` — far inside `R_w(K) ≤ p_w(K)^{1+o(1)}`. **So
+restricting SPI to efficiently-presented words does not rescue it, and the
+`log R` price is absorbed into `K^{A+1}`, at every tested `K`.**
 
 Extending "tested `K`" to "all `K`" needs exactly:
 

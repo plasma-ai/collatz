@@ -5,15 +5,16 @@ desc: |
   of the proof's objects at moduli off the author grid, and a
   complete disjunct-enumeration LP search for a strictly T-monotone
   per-residue-affine survivor at P = 4 and P = 8 with honest
-  eventually-semantics. Both designs executed by the independent
-  fresh-context verification: every probe agrees (the evidence folds
-  them in); the LP search is empty at P = 4 and P = 8. Walled;
-  reopens on a SAT pattern or an off-grid probe failure.
+  eventually-semantics. The off-grid moduli are folded into the
+  claim's evidence, where every probe agrees; the LP search is
+  described as empty at P = 4 and P = 8 by an independent review
+  that left no record. Walled; reopens on a SAT pattern or an
+  off-grid probe failure.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T20:53:02Z
 ---
 
 # research/models_computation/tie_forcing_theorem_l139/doors/refute_tie_forcing
@@ -47,8 +48,11 @@ disjunction [slope >= 1 (scaled)] OR [slope = 0 AND const >= 1].
 Enumerate all disjunct patterns; solve each as an exact LP over Q.
 Completeness: any real candidate scales to satisfy some pattern
 (multiply A by a large integer), so all-patterns-UNSAT at P
-corroborates Corollary S at (P, degree <= 1); a single SAT converts
-to an explicit counterexample and refutes it. Run at P = 4 and
+corroborates Corollary S at (P, degree <= 1); a single SAT pattern
+gives an eventually strict survivor, which a finite below-threshold
+completion (values on n < N0 strictly decreasing along T, an
+argument the search does not supply) would turn into an explicit
+counterexample. Run at P = 4 and
 P = 8 (P = 8 subsumes the cutoff-K = 2 keying of
 [[theory/models_computation/L140_nonaffine_boundary_empty/_index|L140]]'s
 shape (b)).
@@ -56,13 +60,16 @@ A weak variant runs the same machinery with weak margins plus a
 demanded strict eventual drop on one forced halving-cycle edge —
 the theorem predicts UNSAT on every such edge.
 
-**Standing.** Walled: both designs were executed by the independent
-fresh-context verification recorded in the claim's Standing —
-Design 1's moduli are folded into the committed 20-modulus
-evidence grid with every probe agreeing, and Design 2 ran
-exhaustively with all disjunct patterns UNSAT at P = 4 and
-P = 8. The wall reopens on a SAT pattern (which converts to an
-explicit counterexample to Corollary S) or on a structural probe
+**Standing.** Walled: Design 1's moduli are folded into the
+claim's re-runnable 20-modulus evidence grid with every probe
+agreeing. Design 2 is described on the claim's Standing as run by
+an independent fresh-context review, exhaustively, with all
+disjunct patterns UNSAT at P = 4 and P = 8; no report, script or
+record of that run is retained in this repository, so the LP
+result is a described corroboration, not re-runnable evidence. The
+wall reopens on a SAT pattern (an eventual survivor, a
+counterexample to Corollary S once completed below its threshold)
+or on a structural probe
 failing at an off-grid modulus; higher P or degree >= 2
 machinery are the natural widenings. The theorem's proof does
 not depend on either design succeeding or failing — this door

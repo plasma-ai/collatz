@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:44:43Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T21:23:57Z
 ---
 
 # research/g2_divergence/cyc/one_bit_window_form_l240/doors
@@ -21,8 +21,9 @@ constant and does not re-derive wsum(q'). If the window theorem's
 X* ever moves by even one digit, the Lambda * X* product
 certification (_proof.md section 3) must be rerun -- a one-line
 change in evidence/main.py, which takes X* as a named constant at
-the top. Dormant: X* is pinned by a two-codebase 23-digit
-agreement; no move is expected.
+the top, plus restating the record brackets pinned beside it.
+Dormant: X* is pinned by a two-codebase 23-digit agreement; no
+move is expected.
 
 ***
 
