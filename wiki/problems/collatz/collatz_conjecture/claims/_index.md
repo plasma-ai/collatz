@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T05:20:48Z
-updated: 2026-10-07T05:20:50Z
+updated: 2026-10-07T05:30:02Z
 ---
 
 # Claims on the Collatz conjecture
@@ -24,7 +24,7 @@ to zero: almost every start has an iterate below itself. Refereed; partial.
 shortcut-map iterate below themselves have natural density one, on the
 finite parity-vector bijection of Theorem 1. Refereed; partial.
 
-[[problems/collatz/collatz_conjecture/claims/1989_01_01_krasikov|1989_01_01_krasikov]]: Krasikov's 1989 Theorem 1 (Internat. J. Math. Math. Sci.) that the number
+[[problems/collatz/collatz_conjecture/claims/1988_12_12_krasikov|1988_12_12_krasikov]]: Krasikov's 1989 Theorem 1 (Internat. J. Math. Math. Sci.) that the number
 of starts up to x whose shortcut-map trajectory reaches 1 exceeds c x^{3/7},
 by difference inequalities on residue classes modulo 9. Refereed; partial.
 

@@ -41,7 +41,7 @@ every k and tends to zero, so almost every start has an iterate below
 itself]];
 [[problems/collatz/collatz_conjecture/claims/1977_07_01_everett|Everett 1977,
 the starts with an iterate below themselves have natural density one]];
-[[problems/collatz/collatz_conjecture/claims/1989_01_01_krasikov|Krasikov
+[[problems/collatz/collatz_conjecture/claims/1988_12_12_krasikov|Krasikov
 1989, at least c x^{3/7} starts up to x reach 1]];
 [[problems/collatz/collatz_conjecture/claims/1995_01_01_applegate_lagarias|Applegate–Lagarias
 1995, at least c_a x^{0.81} signed starts of size at most x reach each target

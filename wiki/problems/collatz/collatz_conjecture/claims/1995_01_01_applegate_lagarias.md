@@ -16,7 +16,7 @@ links:
 - url: https://doi.org/10.1090/S0025-5718-1995-1270612-0
   kind: paper
 created: 2026-10-07T05:06:38Z
-updated: 2026-10-07T05:16:28Z
+updated: 2026-10-07T05:30:00Z
 ---
 
 ***
@@ -50,7 +50,7 @@ and threshold]].
 x^{0.81} on the number of signed starts of size at most x whose shortcut-map
 orbit reaches a; for a = 1, the signed starts reaching 1, with an exponent
 above the 3/7 of
-[[problems/collatz/collatz_conjecture/claims/1989_01_01_krasikov|Krasikov's
+[[problems/collatz/collatz_conjecture/claims/1988_12_12_krasikov|Krasikov's
 claim page, whose difference inequalities the method generalizes]] for
 positive starts and above the 0.65 of part I. The bound is sublinear, so it
 is not a density statement about
