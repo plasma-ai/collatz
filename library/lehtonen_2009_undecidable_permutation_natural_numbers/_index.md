@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-07T00:00:00Z
-updated: 2026-10-07T02:04:51Z
+updated: 2026-10-07T12:40:50Z
 ---
 
 # Lehtonen (2009): an undecidable permutation of the natural numbers
@@ -41,8 +41,9 @@ a PDF assembled on 2026-10-07, without recompression, from four screen
 captures of the publisher's online chapter made on the same day; PDF page 1
 shows the chapter's pages 120–121, page 2 shows 122–123, page 3 shows
 124–125 and page 4 shows page 126, and every page cited below is the
-chapter's printed page. The publisher's PDF is not held, and no reading copy
-is kept beside the file. Terms: the chapter's first page prints
+chapter's printed page. The publisher's PDF is not held, no reading copy is
+kept beside the file, and the chapter's URL and DOI were not recorded when
+the captures were made. Terms: the chapter's first page prints
 "© Springer-Verlag Berlin Heidelberg 2009", so the term is `reserved`.
 Beyond that term, the captures are held under a condition of their
 provision: they stay in this repository and are not copied into any sibling
@@ -63,34 +64,33 @@ that is, whether n lies on a finite cycle (Remark 1 calls this a reachability
 problem). The paper asks for such an f with as few affine pieces as possible
 for which Problem 2 is undecidable.
 [[lehtonen_2009_undecidable_permutation_natural_numbers/theorem_1|Theorem 1
-(page 121): there are recursive sets A_1, ..., A_5 partitioning N such that
-the map sending n to (1/2)n − 1/2 on A_1, (1/2)n on A_2, (1/2)n + 1/2 on
-A_3, 2n on A_4 and 2n + 1 on A_5 is a permutation of N for which Problem 2
-is undecidable]].
+(page 121): five recursive sets A_1, ..., A_5 partition N, and the pieces
+(1/2)n − 1/2, (1/2)n, (1/2)n + 1/2, 2n and 2n + 1 on them define a
+permutation f of N; for this f, Problem 2 is undecidable]].
 
 Section 2 (page 122) defines a prefix-free binary coding of Turing machine
 descriptions, instantaneous descriptions and computations; the code of a word
 is read as a natural number through its binary representation, and the codes
-biject with N. Section 3 (pages 122–123) defines the computing part of f on
+biject with N. Section 3 (pages 122–124) defines the computing part of f on
 the set S of codes: on the code of an unfinished computation (the set S_A of
 ascending computations) f appends the next bit, so f(n) is 2n or 2n + 1; on
 the mirror set S_D of descending computations, numbers whose binary form is a
-code followed by 1 or by 10, f removes a bit by one of the three halving
-pieces, chosen so that iterating f^{-1} from the code of a start description
-runs the same computation downward; on the code of a halted computation (the
-set S_H) f steps into S_D. Section 4 (pages 124–125): Lemma 1 on prefixes in
-S, Lemma 2 that f is a bijection of S whose orbit through the code of a start
-description is finite exactly when the upward and downward computations meet
-at a halting code, and Algorithm 1 with Lemmas 3–5, which extend f to the
-complement of S by the same pieces 2m + 1 and m/2 on blocks indexed by their
-smallest element, so that f becomes a permutation of N. Section 5 (page 126)
-assembles the proof: f is a recursive permutation of the stated five-piece
-form, and for the code n of a machine with its initial description, the orbit
-of n returns to n iff the machine halts on that description, so Problem 2 for
-this f decides the halting problem. Section 6 asks how few affine pieces
-still allow an undecidable general cycle-structure problem and expects such
-an analysis to bear on the decidability of iterative permutation problems
-like Collatz's original one.
+code whose next bit is 0, with that bit flipped to 1, or whose next two bits
+are 01 and do not complete the code of a start description, with them swapped
+to 10, f removes a bit by one of the three halving pieces, chosen so that
+iterating f^{-1} from the code of a start description runs the same computation
+downward; on the code of a halted computation (the set S_H) f steps into S_D;
+the section ends with Lemma 1 on prefixes in S and Lemma 2 (f is a bijection of
+S; its proof traces the orbit from a start code). Section 4 (pages 124–125):
+Algorithm 1 with Lemmas 3–5, which extend f to the complement of S by the same
+pieces 2m + 1 and m/2 on blocks indexed by their smallest element, so that f
+becomes a permutation of N. Section 5 (page 126) assembles the proof: f is a
+recursive permutation of the stated five-piece form, and for the code n of a
+machine with its initial description, the orbit of n returns to n iff the
+machine halts on that description, so Problem 2 for this f decides the halting
+problem. Section 6 asks how few affine pieces still allow an undecidable
+general cycle-structure problem and expects such an analysis to bear on the
+decidability of iterative permutation problems like Collatz's original one.
 
 **Read status: claims checked; proof not verified.** Problems 1 and 2,
 Theorem 1, the coding (Definition 1), the sets S_A, S_D, S_H and Algorithm 1

@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T06:54:28Z
+updated: 2026-10-07T12:33:20Z
 ---
 
 # OpenAI (2026): Finite Instructions and Solenoidal Shear Flows
@@ -71,13 +71,13 @@ replaying the distinguished computation.
 **Theorem 1.1 (page 2; line 27).** Fix a positive computable viscosity ν on the
 unit torus T^3. There is an algorithm taking a deterministic one-tape machine M
 with head moves in {−1, 0, 1} and a finite input word w to an effective
-smooth force f_{M,w} with: (1) the force is divergence free with zero
+smooth force f_{M,w} with: (i) the force is divergence free with zero
 spatial mean, and the equation has the global smooth solution
 (u, p) = (U, 0), unique in the classical class on every finite time
-interval; (2) all mixed derivatives of U and f_{M,w} are globally bounded,
+interval; (ii) all mixed derivatives of U and f_{M,w} are globally bounded,
 the kinetic energy is uniformly bounded, both fields have period one for
 t ≥ 1 and vanish on a neighborhood of every integer time, and the
-period-one mechanism after initialization depends on M alone; (3) with the
+period-one mechanism after initialization depends on M alone; (iii) with the
 fixed label a_* = (1/8, 3/8, 1/2) and the fixed open strip
 O = {(x, y, z) : 1/2 < x < 1}, the trajectory enters O at a finite time if
 and only if M halts on w, an initially halted machine included. For an

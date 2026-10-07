@@ -2,13 +2,13 @@
 name: research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market
 desc: |
   Tier-0 conditional-routes market: irrationality-measure, Archimedean
-  Baker, abc-size and effective x2x3 repulsion channels are killed at
-  their exact interfaces, and so, for L568's every-rung target, is the
-  Artin reservoir (thin, claimed unconditionally by an unrefereed release
-  preprint, claims checked, proofs not verified), barred by L73 (vi) from
-  the ladder's E-odd, k-even rungs; abc-radical, p-adic two-log and
-  effective S-unit counting stay live with named bridges. Never a Collatz
-  reduction.
+  Baker, abc-size and x2x3 repulsion channels are killed at their
+  interfaces; so, for L568's every-rung target, is the Artin reservoir
+  (claimed unconditionally only as a thin supply by an unrefereed
+  preprint, claims checked, proofs not verified; density only under
+  GRH), barred by L73 (vi) from E-odd, k-even rungs; abc-radical,
+  p-adic two-log and effective S-unit counting stay live, bridges named.
+  Never a Collatz reduction.
 tags: []
 sources:
   - https://doi.org/10.1006/jnth.1996.0152
@@ -16,7 +16,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-07T01:54:52Z
+updated: 2026-10-07T12:35:28Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market
@@ -131,22 +131,32 @@ note only (`market_table.md`, below its table).
 there.**  The row's target is L568's `dlog_avoidance_count` lead, and
 L568's conditional reduction carries its inventory across every rung of
 the ladder.  The nine certified rungs of that ladder (the
-`rho_coset_identification` evidence) include \((3,2)\), \((19,12)\) and
-\((149,94)\), all with \(E\) odd and \(k\) even, and \((19,12)\) is the
-dlog lead's own worked case; by L73 (vi) no prime divisor of those rungs
-lies in \(\mathcal A_2\) (at \((19,12)\), \(7153=23\cdot311\) with
-\(\operatorname{ord}_{23}(2)=11\) and \(\operatorname{ord}_{311}(2)=155\),
-index 2 at each).  So THIN-ARTIN cannot be met on rungs the target needs,
-and the three bridges cannot discharge the target even if all were
-proved: the \(\mathcal A_2\) route is WORTHLESS-WITH-PROOF for L568's
-every-rung target, the proof being (vi) on those rungs.  The preprint's
+`rho_coset_identification` evidence) include \((19,12)\) and
+\((149,94)\), both with \(E\) odd and \(k\) even, and \((19,12)\) is the
+dlog lead's own worked case; such rungs recur without end along the
+ladder of convergents and upper intermediates (the recurrence step in
+`bridge_obligations.md`, on which the verdict is conditional); by
+L73 (vi) no prime divisor of those rungs lies in \(\mathcal A_2\) (at
+\((19,12)\), \(7153=23\cdot311\) with \(\operatorname{ord}_{23}(2)=11\)
+and \(\operatorname{ord}_{311}(2)=155\), index 2 at each).  So
+THIN-ARTIN cannot be met on rungs the target needs, and the three
+bridges cannot discharge the target even if all were proved: the
+\(\mathcal A_2\) route is WORTHLESS-WITH-PROOF for L568's every-rung
+target, the proof being (vi) on those rungs.  The preprint's base-2
 supply cannot help there: every prime with primitive root 2 has
 \((2|p)=-1\), and its base-2 construction runs through
 \(p\equiv5\pmod 8\).  The remaining open route is a different hypothesis
 and not a row of this market: a bounded-index reservoir serving those
 rungs (index-2 primes, \(\operatorname{ord}_p(2)=(p-1)/2\), as at 23 and
-311), whose positive density is available only under GRH by Hooley's
-method (the index-2 case has no held source) and for which no
-unconditional supply is held; it would still owe CRT-ORDER and
-DL-POSITION.  `market_table.md` row 5 and `bridge_obligations.md`
-GRH-ARTIN carry the verdict and the proof.
+311).  The same preprint's construction for \(a=-2\) (Theorem 1.1 with
+Lemma 2.4's class \(7\pmod 8\), the table on page 7; the class read in
+a proof not verified) gives at least \(c\,x/(\log x)^2\) primes
+\(p\equiv7\pmod 8\) with primitive root \(-2\) per large dyadic
+interval, which in that class means \(\operatorname{ord}_p(2)=(p-1)/2\)
+(the corpus's own step; the paper claims nothing about index-2 primes);
+GRH is needed only for a positive density, which no bridge uses.  The
+route owes three bridges: an index-2 THIN bridge on the \(E\)-odd,
+\(k\)-even rungs, CRT-ORDER and DL-POSITION; it is not a row, since the
+market consumes its sources at statement level and this supply rests on
+the proof's class.  `market_table.md` row 5 and `bridge_obligations.md`
+GRH-ARTIN carry the verdict, the proof and the route.

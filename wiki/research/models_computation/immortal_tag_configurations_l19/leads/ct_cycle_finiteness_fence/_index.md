@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-07T00:41:10Z
+updated: 2026-10-07T12:47:05Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence
@@ -44,13 +44,13 @@ halting construction of gap G2, which as planned lands in CT_{2,3,7}(Z).
 Everything here is author-recorded: the
 doubling lemma and the encoding are provisional premises checked on finite
 windows and not proved, the source theorem is held and claims checked but its
-proof is not verified, and nothing moves the standing of any claim. The lead
-was blocked until 2026-10-07 on two prerequisites that are now met: the exact
-statement of the Kari-Ollinger counter-machine periodicity theorem is held
-and pinned on its card (G1 below), and the prior-art check that must precede
-any write-up has been made (first step 1) and found nothing that settles
-21.74 (b) or (c). It is a candidate, not ready: its next investigations,
-proving P1 and P2, have their inputs, but neither premise is proved.
+proof is not verified, and nothing moves the standing of any claim. Its two
+prerequisites are met: the exact statement of the Kari-Ollinger counter-machine
+periodicity theorem is held and pinned on its card (G1 below), and the
+prior-art check that must precede any write-up (first step 1, 2026-10-07)
+found nothing that settles 21.74 (b) or (c). It is a candidate, not ready:
+its next investigations, proving P1 and P2, have their inputs, but neither
+premise is proved.
 
 ## Target
 
@@ -146,9 +146,11 @@ undecidable]] (arXiv v1 held; claims checked, proof not verified) is the
 compact model of the route: a complete reversible Turing machine is
 conjugated to an element of 2V, and uniform periodicity of the machine becomes
 finite order of the element. On the compact configuration space pointwise
-periodicity of every configuration is uniform (the corpus's own observation,
-author-recorded and sketched on the theorem page, not the source's, which
-defines only uniform periodicity: a periodic configuration cannot drift, the
+periodicity of every configuration is uniform (Kari-Ollinger's Lemma 1, page
+7 of the held preprint: "a periodic DTM is uniformly periodic"; Belk-Bleak
+define only uniform periodicity; the drift and clopen sketch on the theorem
+page is the corpus's own proof, author-recorded, restricting the open cover
+to zero net head displacement: a periodic configuration cannot drift, the
 sets of configurations with a given period and zero net head displacement are
 clopen, and compactness gives a common period), so torsion is the right
 analogue there; on Z it is not, and 21.74 (b) is the non-compact, pointwise
@@ -260,40 +262,46 @@ reachable or well-formed configurations. (ii) Two counters; an instruction
 reads the zero pattern of all counters and changes one counter by at most
 one, within P2's format; the instances the proof constructs are complete;
 completeness and determinism of a table and of its reverse are finite checks
-over S × {0, +}^k, so the exclusion in the composition is a syntactic check
-and a complete machine with complete reverse is a bijection of S × N^2.
-(iii) The paper states undecidability only; as its proofs read (the corpus's
-own reading, author-recorded on the card), the periodic instances are exactly
-the halting ones of a two-counter machine, so periodicity of complete 2-RCM
-is Σ^0_1-hard and no Π^0_2-hardness is given. The decidability of uniform
-periodicity (Theorem 4) is also why torsion of the compiled elements is not
-the target: it is the decidable question there.
+over S × {0, +}^k; a 2-RCM is injective, its reverse being deterministic,
+and whether a complete one is surjective, that is a bijection of S × N^2, is
+a finite check over S × {0, 1, ≥2}^k, since whether a configuration has a
+predecessor depends only on its state and on whether each counter is 0, 1 or
+at least 2 (equivalently, the reverse is complete and every increment
+(s, u, i, +, t) has its partner (s, u′, i, +, t), u′ differing from u only at
+i; a complete reverse alone does not give surjectivity, as the card records),
+so the exclusion in the composition is a syntactic check. (iii) The paper states
+undecidability only; as its proofs read (the corpus's own reading,
+author-recorded on the card), the periodic instances are exactly the halting
+ones of a two-counter machine, so periodicity of complete 2-RCM is Σ^0_1-hard
+and no Π^0_2-hardness is given. The decidability of uniform periodicity
+(Theorem 4) is also why torsion of the compiled elements is not the target: it
+is the decidable question there.
 
 **Gap G2 (problem (c)).** This needs Σ^0_1-hardness of "has a periodic
 configuration" for complete bijective reversible counter machines.
 [[../library/kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_6|Kari-Ollinger's
 Theorem 6 (pages 5–6 of the held preprint; claims checked, proof not
-verified)]] supplies it for complete reversible three-counter machines, a
-periodic configuration existing iff one marked state reaches another, by a
-simulation that runs a two-counter machine forwards and backwards, switches
-direction at halting configurations and counts the switches on the third
-counter; but, as the sketch reads, the machine it constructs is not
-surjective, so it is not yet the bijection P2 needs, and their Conjecture 1
-leaves the complete two-counter case open. Their Theorem 5, cited to
-Blondel-Cassaigne-Nichitiu (TCS 289, 2002, not held), covers complete
-deterministic two-counter machines without reversibility. Construction to
-write, with Theorem 6's proof as its model: simulate a reversible universal
-machine from a checked start configuration with a monotone clock counter,
-rewind to the start on halting and repeat, route every other dead end,
-including the predecessor-less configurations of a Theorem 6 machine, into
-cycle-free streams, so that the only possible cycle passes through the
-genuine start and exists iff the machine halts; three counters (primes 2, 3,
-7). The burden is
-that every configuration not on the genuine round trip, including
-mid-subroutine configurations with arbitrary counters, must lie on an infinite
-orbit, and the equality test against the start must be a loop-free reversible
-subroutine. Then T has no finite cycle iff the machine never halts, and (c)
-would be Π^0_1-complete.
+verified)]] states undecidability for complete reversible three-counter
+machines; as its proof reads (the corpus's reading, author-recorded on the
+card), a periodic configuration exists iff one marked state reaches another,
+which gives Σ^0_1-hardness, by a simulation that runs a two-counter machine
+forwards and backwards, switches direction at halting configurations and
+counts the switches on the third counter; but, as the sketch reads, the
+machine it constructs is not surjective, so it is not yet the bijection P2
+needs, and their Conjecture 1 leaves the complete two-counter case open.
+Their Theorem 5, cited to Blondel-Cassaigne-Nichitiu (TCS 289, 2002, not
+held), covers complete deterministic two-counter machines without
+reversibility. Construction to write, with Theorem 6's proof as its model:
+simulate a reversible universal machine from a checked start configuration
+with a monotone clock counter, rewind to the start on halting and repeat,
+route every other dead end, including the predecessor-less configurations of
+a Theorem 6 machine, into cycle-free streams, so that the only possible cycle
+passes through the genuine start and exists iff the machine halts; three
+counters (primes 2, 3, 7). The burden is that every configuration not on the
+genuine round trip, including mid-subroutine configurations with arbitrary
+counters, must lie on an infinite orbit, and the equality test against the
+start must be a loop-free reversible subroutine. Then T has no finite cycle
+iff the machine never halts, and (c) would be Π^0_1-complete.
 
 **Gap G3 (problem (a)).** No route. (a) is Σ^0_1 under the finite reading and
 independent of (b) and (c) by P1. A reduction would need halting to create a
@@ -313,10 +321,14 @@ problem page records the caveat).
    consistent with the source, which defines periodicity for complete
    machines: a machine failing the check is not periodic, so sending it to a
    fixed no-instance keeps the reduction correct on every input. The check
-   itself (completeness and determinism of the table and of its reverse) and
-   the proof that it is one must still be written out.
-3. Problem (c) has a published Σ^0_1-hard source only up to bijectivity
-   (Theorem 6) and rests on the G2 construction for the rest.
+   itself (completeness and determinism of the table and of its reverse,
+   then the predecessor check over S × {0, 1, ≥2}^k, equivalently a
+   complete reverse with every increment (s, u, i, +, t) paired with
+   (s, u′, i, +, t), u′ differing from u only at i) and the proof that it is
+   one must still be written out.
+3. Problem (c) has a published undecidability source, Σ^0_1-hard as its
+   proof reads, only up to bijectivity (Theorem 6) and rests on the G2
+   construction for the rest.
 4. Nothing here touches 18.47 or any fixed small word length: b_G has
    thousands of class transpositions (5184 for the toy machine; 5185 letters
    with ν).
@@ -329,13 +341,12 @@ did not reach, so the check is repeated before any write-up.
 
 ## First steps
 
-1. Prior-art check, made 2026-10-07 in this order; nothing found settles
-   (b) or (c).
+1. Prior-art check (2026-10-07); nothing found settles (b) or (c).
    [[../library/lehtonen_2008_two_undecidable_variants_collatz_problems/theorem_8|Lehtonen
    2008, Theorem 8 (TCS 407, held, claims checked): a fixed recursive
-   bijection of N for which "is n on a finite cycle" is undecidable]], read
-   first: the input is the point, not the permutation, and the bijection is
-   defined through a coding of computations, not residue-class-wise affine,
+   bijection of N for which "is n on a finite cycle" is undecidable]]: the
+   input is the point, not the permutation, and the bijection is defined
+   through a coding of computations, not residue-class-wise affine,
    so P1 does not apply to it and it says nothing about elements of CT(Z);
    its Theorem 6 is a Conway-type fence with recursive branch sets.
    [[../library/lehtonen_2009_undecidable_permutation_natural_numbers/theorem_1|Lehtonen
@@ -347,7 +358,7 @@ did not reach, so the check is repeated before any write-up.
    21.74 entry is unchanged and carries no comment or solution.
    [[../library/kohl_2011_cycle_structure_products_two_class_transpositions/_index|Kohl's
    preprint on the cycle structure of products of two class transpositions
-   (2009, revised 2011), now held]], which pins the two rows above and poses
+   (2009, revised 2011), held]], which pins the two rows above and poses
    no decidability question. The RCWA manual, chapters 2 and 3: the
    membership problem for rcwa groups is unsolvable in general (Kohl 2010,
    Corollary 4.5); nothing on cycle finiteness. arXiv: Boege, "On
@@ -384,7 +395,7 @@ did not reach, so the check is repeated before any write-up.
    [[research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy/_index|L141's
    tame_wild_dichotomy lead]] carries a note deducing that an element of
    infinite order with only finite cycles is wild, so that, on the (1,3,3,4)
-   row of Kohl's now held preprint, tameness does not decide (b); what
+   row of Kohl's held preprint, tameness does not decide (b); what
    remains is to pin Kohl's 2008 Example 6.7 (recalled as a wild element with
    cycles of every length ≡ 1 mod 3; on the probe's window every one of its
    orbits closes) from its source, Kohl, J. Symbolic Comput. 43 (2008),

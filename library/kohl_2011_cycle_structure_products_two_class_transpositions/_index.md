@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-10-07T00:00:00Z
-updated: 2026-10-07T01:54:50Z
+updated: 2026-10-07T12:33:20Z
 ---
 
 # Kohl (2011): on the cycle structure of products of two class transpositions
@@ -44,9 +44,10 @@ product in either order has the same cycle type.
 ## Digest and reading status
 
 Section 1 (page 1) fixes the definitions (Definition 1.1: r(m) = r + mZ; the
-class transposition of two disjoint residue classes interchanges r_1 + km_1
-with r_2 + km_2 for every k and fixes the rest; CT(Z) is the simple group
-they generate, citing
+class transposition of two disjoint residue classes r_1(m_1), r_2(m_2), with
+0 ≤ r_i < m_i, interchanges r_1 + km_1 with r_2 + km_2 for every k and fixes
+the rest, so every class transposition fixes N_0 setwise; CT(Z) is the simple
+group they generate, citing
 [[kohl_2010_residue_class_simple_group/_index|Kohl 2010]]) and states the
 plan: the behaviour of a product of two class transpositions depends on how
 its four residue classes intersect, there are 18 essentially different
@@ -81,7 +82,9 @@ definitions, the reduction to 18 types and the two table rows named above
 were read clause by clause on the page images on 2026-10-07; the table is the
 author's RCWA computation and is not reproduced here, except that the lead
 below checks both example rows on finite windows, which proves nothing about
-the infinite cycle structure.
+the infinite cycle structure. The converter's reading copy omits page 2's
+figure of the 18 types and misaligns thirteen table rows, five of them losing
+their example; the PDF governs the table.
 
 **Bears on.**
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The

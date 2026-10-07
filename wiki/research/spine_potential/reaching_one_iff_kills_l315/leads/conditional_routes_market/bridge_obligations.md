@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:25:41Z
-updated: 2026-07-30T05:25:41Z
+updated: 2026-10-07T12:35:28Z
 ---
 
 # Priced bridge obligations for the live market rows
@@ -185,31 +185,64 @@ conditional reduction carries its inventory (lift, anchor and the
 2/3-prime identification) across every rung, the `dlog_avoidance_count`
 lead's worked case is the pinned \((19,12)\) rung, and the nine certified
 rungs of the ladder (the `rho_coset_identification` evidence) include
-\((3,2)\), \((19,12)\) and \((149,94)\), all with \(E\) odd and \(k\) even.
+\((19,12)\) and \((149,94)\), both with \(E\) odd and \(k\) even.  Those
+certified rungs are finite data, and THIN-ARTIN is asymptotic, so the
+kill also needs such rungs to recur along the whole ladder.  They do on
+the ladder of all convergents of \(\log_2 3\) together with its upper
+intermediate fractions, the ladder that reproduces the nine certified
+rungs: after each upper convergent \(p_n/q_n\) the ladder holds the next
+convergent \(p_{n+1}/q_{n+1}\) and the mediant
+\((p_n+p_{n+1})/(q_n+q_{n+1})\), an upper intermediate or the convergent
+\(p_{n+2}/q_{n+2}\); consecutive convergents are unimodular, so modulo 2
+these three rungs are the three nonzero classes of coprime pairs, one of
+them \(E\) odd, \(k\) even; and upper convergents recur without end.
+Convergents alone would not show this.  The verdict is conditional on
+that recurrence: a ladder pinned to another form would need its own.
 By (vi) no prime divisor of those rungs lies in \(\mathcal A_2\), so
 THIN-ARTIN cannot be met there, and the three bridges cannot discharge
 the target even if all were proved.  The \(\mathcal A_2\) route is
 therefore WORTHLESS-WITH-PROOF for L568's every-rung target; the proof is
 (vi) on those rungs, and it kills the route whatever the preprint's
-standing.  The preprint's supply cannot serve those rungs: every prime
-with primitive root 2 has \((2|p)=-1\), and its base-2 construction runs
-through \(p\equiv5\pmod 8\).  Rungs with \(E\) and \(k\) both even are
-not coprime, so they are not ladder rungs and the front excludes them.
-The remaining open route is a different hypothesis and not a row of this
-market: a bounded-index reservoir serving the \(E\)-odd, \(k\)-even
-rungs (index-2 primes, \(\operatorname{ord}_p(2)=(p-1)/2\), as at 23 and
-311), whose positive density is available only under GRH by Hooley's
-method (the index-2 case has no held source) and for which no
-unconditional supply is held; it would still owe CRT-ORDER and
-DL-POSITION.
+standing.  The preprint's base-2 supply cannot serve those rungs: every
+prime with primitive root 2 has \((2|p)=-1\), and its base-2
+construction runs through \(p\equiv5\pmod 8\).  Rungs with \(E\) and
+\(k\) both even are not coprime, so they are not ladder rungs and the
+front excludes them.  The remaining open route is a different hypothesis
+and not a row of this market: a bounded-index reservoir serving the
+\(E\)-odd, \(k\)-even rungs (index-2 primes,
+\(\operatorname{ord}_p(2)=(p-1)/2\), as at 23 and 311).  The same
+preprint's construction supplies one thin class of them: Theorem 1.1
+covers every admissible base, so it covers \(a=-2\), and its proof
+(page 7; read, not verified) draws the primes from Lemma 2.4's class
+\(u\equiv7\pmod 8\) with \(p-1=2rQ\) (the table on page 7), so it gives
+at least \(c\,x/(\log x)^2\) primes \(p\equiv7\pmod 8\) with primitive
+root \(-2\) in every large dyadic interval; for \(p\equiv7\pmod 8\),
+\((p-1)/2\) is odd and 2 is a quadratic residue, so
+\(\operatorname{ord}_p(2)\) is odd while \(-1\) has order 2, hence
+\(\operatorname{ord}_p(-2)=2\operatorname{ord}_p(2)\) and \(-2\) is a
+primitive root exactly when \(\operatorname{ord}_p(2)=(p-1)/2\) (the
+corpus's own step; the paper states nothing about index-2 primes).  The
+supply covers the class \(7\pmod 8\) only, not index-2 primes
+\(\equiv1\pmod 8\) such as 17, and GRH, by Hooley's method (the index-2
+case has no held source), is needed only for a positive density, which
+no bridge uses.  The route owes three bridges: an index-2 THIN bridge on
+the \(E\)-odd, \(k\)-even rungs the target needs (Bridge 1's sentence
+holds here too: neither a dyadic count nor a density makes a rung's
+divisor a reservoir prime), CRT-ORDER and DL-POSITION.  It is not a row
+because the market consumes its sources at statement level
+(`source_notes.md`), and this supply rests on the proof's class, not on
+a statement of the paper.
 
 **Direction.**  Killed for L568's every-rung target: the three bridges
 cannot discharge it even if proved, since (vi) bars \(\mathcal A_2\) from
 the ladder's \(E\)-odd, \(k\)-even rungs.  The \(\mathcal A_2\) route
 would serve only a target that needs no such rung, and no page names one;
-the bounded-index variant above is a GRH-conditional hypothesis with two
-bridges still owed.  Neither is a Collatz reduction.  The reservoir's
-source is unrefereed, and a consumer of it discloses that standing.
+the bounded-index variant above has a thin supply in the same preprint's
+\(a=-2\) construction (the theorem's claims checked, the class read in a
+proof not verified, the last step the corpus's own), needs GRH only for
+density, and owes three bridges.  Neither is a Collatz reduction.  The
+reservoir's source is unrefereed, and a consumer of it discloses that
+standing.
 
 ## ESS-EFFECTIVE — target: L580's bounded-bank ladder
 

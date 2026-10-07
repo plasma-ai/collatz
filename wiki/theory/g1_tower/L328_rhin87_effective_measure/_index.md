@@ -44,7 +44,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-18T04:15:00Z
+updated: 2026-10-07T12:35:28Z
 ---
 
 # theory/g1_tower/L328_rhin87_effective_measure
@@ -233,9 +233,19 @@ to read Matveev's Corollary 2.3 (display (2.6), p. 1219) as a
 polynomial measure excluded by constants, not shape; and on 2026-10-06
 the same page's "Candidate families examined and excluded" list gained
 a non-source entry for the release manuscript on the irrationality
-exponent of pi, outside the statement, the proof and
-`evidence/main.py`, so the record stays in force. Promotion to
-tier 2 would run only through the kernel.
+exponent of pi; and on 2026-10-07 that examined text changed in three
+places: the Rhin proposition page's read status records that
+the chapter prints no proof of (7), only the computation it rests on
+(the best simultaneous approximations of ln 2 and ln 3 for
+q <= 7.32 * 10^12, p. 160) -- the Proposition's statement and this
+claim's derivation are unchanged, and the tier never certified Rhin's
+proof; the Simons-de Weger corroboration in
+`sources_and_sharpening.md` cites p. 11 (the proof of Lemma 12) and
+the authors' later revision, which was not compared with the published
+text; and its Waldschmidt citation names IMSc Report 116. All of these
+changes are outside the statement, the proof and `evidence/main.py`,
+so the record stays in force. Promotion to tier 2 would run only
+through the kernel.
 The known sharpening (an asymptotic exponent 7.6155 with no printed
 validity threshold, expected kill gain to roughly 2^173 if a
 threshold were ever computed) is a bench note, not a defect:

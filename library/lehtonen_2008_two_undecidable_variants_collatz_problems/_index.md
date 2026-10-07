@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-07T00:00:00Z
-updated: 2026-10-07T01:54:50Z
+updated: 2026-10-07T12:33:20Z
 ---
 
 # Lehtonen (2008): two undecidable variants of Collatz's problems
@@ -44,10 +44,11 @@ revised 5 August 2008, accepted 25 August 2008; doi
 10.1016/j.tcs.2008.08.029). Held as
 [lehtonen_2008_two_undecidable_variants_collatz_problems.pdf](lehtonen_2008_two_undecidable_variants_collatz_problems.pdf),
 the publisher's PDF of the journal article, five pages numbered 596–600,
-retrieved from the publisher's site on 2026-10-07; page numbers below are the
-journal's. Terms: the first page prints "© 2008 Elsevier B.V. All rights
-reserved." under the abstract and in its front-matter line, so the term is
-`reserved`. The held Lagarias bibliography
+retrieved from the publisher's site on 2026-10-07 (the fetch URL was not
+recorded; the DOI link is https://doi.org/10.1016/j.tcs.2008.08.029); page
+numbers below are the journal's. Terms: the first page prints "© 2008
+Elsevier B.V. All rights reserved." under the abstract and in its front-matter
+line, so the term is `reserved`. The held Lagarias bibliography
 ([[lagarias_2006_annotated_bibliography_2/_index|part 2, item 57]]) prints
 the title as "Two undecidable versions of Collatz's problems"; the article's
 own title reads "variants", which this card follows. The author's 2009

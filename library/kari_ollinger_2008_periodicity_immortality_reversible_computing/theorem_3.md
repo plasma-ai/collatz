@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T00:00:00Z
-updated: 2026-10-07T00:00:00Z
+updated: 2026-10-07T12:34:06Z
 ---
 
 # Theorem 3: periodicity of reversible two-counter machines is undecidable
@@ -67,10 +67,20 @@ configuration, so periodicity of complete 2-RCMs is Σ^0_1-hard under
 many-one reduction from the halting problem; no Π^0_2-hardness is shown, and
 the property itself is Π^0_2. A periodic machine is a bijection of its
 configuration space, and whether a given complete 2-RCM is a bijection is a
-finite check on its table (every state and zero pattern has an instruction
-in the table and in the reversed table), so periodicity stays undecidable
-when restricted to complete bijective 2-RCMs: a machine failing the check is
-not periodic, and the rest are the restricted instances.
+finite check on its table: it is injective, its reverse being deterministic,
+and it is surjective iff the images of its instructions cover S × N^2, which
+is decided over S × {0, 1, ≥2}^2, since whether a configuration has a
+predecessor depends only on its state and on whether each counter is 0, 1 or
+at least 2 (an increment from pattern 0 lands on 1, an increment from + on at
+least 2, a decrement from + on every value, a zero change keeps the pattern);
+equivalently, its reverse is complete and every increment (s, u, i, +, t) has
+its partner (s, u′, i, +, t), u′ differing from u only at i. Completeness of
+the reverse alone is not enough: the reverse of an increment is the decrement
+(t, u′, i, −, s) with u′(i) = + (page 4), which applies at every positive
+value of counter i, while the increment from pattern 0 lands only on 1. So
+periodicity stays undecidable when restricted to complete bijective 2-RCMs: a
+machine failing the check is not periodic, and the rest are the restricted
+instances.
 
 Role in the corpus: the source theorem of
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the

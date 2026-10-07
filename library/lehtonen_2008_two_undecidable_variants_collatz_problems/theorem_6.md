@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T00:00:00Z
-updated: 2026-10-07T00:00:00Z
+updated: 2026-10-07T12:33:20Z
 ---
 
 # Theorem 6: reaching 1 is undecidable for 3n + t on recursive odd sets
@@ -44,18 +44,19 @@ proof were read on pages 598–599 of the held PDF on 2026-10-07. The proof
 defines f on the odd numbers case by case. On an odd n of the form (3) that
 codes an unfinished computation, f(n) is the number one ternary digit longer
 whose digits extend the code by the next digit of the computation, so
-f(n) = 3n or 3n + 2 (the digits 0 and 2 occur, 1 marks the start of a
-codeword). On any other odd n > 9, f(n) = 3n + t with the smallest t from
-Lemma 5, so that f(n) is divisible by four but not by eight and the
-descent f(n)/2, f(n)/4 lands below n on a number that codes no computation;
-for odd n ≤ 9 the values are fixed small numbers reaching 1. For n of the
-form C(M # w_0 #): if M does not halt on w_0 the iterates grow without bound;
-if it halts, the iterate that codes the complete computation is followed by
-two halvings to a smaller number, and the same argument repeats from every
-later odd value above 9, so the orbit reaches 1. Hence some iterate of n is 1
-iff M halts on its initial description, and the halting problem is
-undecidable. The sets A_t are recursive because the form (3) and the
-computation step are decidable. Nothing was verified here.
+f(n) = 3n or 3n + 2 (after the leading 1 every digit is 0 or 2, and each
+codeword begins with 2). On any other odd n > 9, f(n) = 3n + t with the
+smallest t from Lemma 5, so that f(n) is divisible by four but not by eight
+and the descent f(n)/2, f(n)/4 lands below n on a number that codes no
+computation; for odd n ≤ 9 the values are fixed small numbers reaching 1. For
+n of the form C(M # w_0 #): if M does not halt on w_0 the iterates grow
+without bound; if it halts, the iterate that codes the complete computation
+is followed by a step 3n + t, which is ≡ 4 (mod 8), and two halvings to a
+smaller number, and the same argument repeats from every later odd value
+above 9, so the orbit reaches 1. Hence some iterate of n is 1 iff M halts on
+its initial description, and the halting problem is undecidable. The sets
+A_t are recursive because the form (3) and the computation step are
+decidable. Nothing was verified here.
 
 Role in the corpus: a hardness fence on a Collatz-like family whose branch
 sets are recursive rather than residue classes, recorded on

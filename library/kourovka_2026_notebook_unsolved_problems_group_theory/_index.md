@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-07T01:54:50Z
+updated: 2026-10-07T12:29:11Z
 ---
 
 # Kourovka Notebook (2026): unsolved problems in group theory, 21st issue
@@ -60,7 +60,8 @@ posed by a named contributor, sometimes with a short comment, and a solved
 problem carries a star and a footnote naming the solution. This card reads
 ten entries, all contributed by S. Kohl, from three issues; the
 ct_cycle_finiteness_fence lead consumes 21.74 with the definitions of 17.57
-and 17.59 and names 18.47, 18.48 and 21.75, and no page consumes the rest.
+and 17.59 and names 18.47 and 18.48 (the latter only through the
+Bardakov–Iskra and Pan preprints), and no page consumes the rest.
 
 **17th issue (2010), page 118.** 17.57 defines, for integers 0 ≤ r < m, the
 residue class r(m) = {r + km : k ∈ Z}, and for disjoint classes r1(m1) and
@@ -127,11 +128,13 @@ entry carries no proof, so no proof grade applies.
 **Bears on.**
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The
 ct_cycle_finiteness_fence lead takes 21.74 (b) and (c) as its target and reads
-the definitions of 17.57 and 17.59; it is blocked on an unread source
-theorem, not on this card]]. The same lead names 18.47 as the three-generator
-cousin of the two-involution question its route would decide, and 18.48 and
-21.75 as the solved entries whose solutions were posted on the notebook's
-site, where its prior-art check looks for a comment on 21.74.
+the definitions of 17.57 and 17.59; it is a candidate: its source theorem,
+Kari–Ollinger's Theorem 3, is held and pinned on its card, and its prior-art
+check (2026-10-07) read the notebook's arXiv version 48 for a comment on 21.74
+and found the entry unchanged]]. The same lead names 18.47 as the
+three-generator cousin of the two-involution question its route would decide,
+and 18.48 only through the Bardakov–Iskra and Pan preprints that its prior-art
+check lists.
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|The
 hardness_frontier_register]] carries, since 2026-10-06, a prospective
 bijective-fence row, its row (iv), that records 21.74 through that lead and

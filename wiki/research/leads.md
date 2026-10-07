@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-22T04:07:51Z
-updated: 2026-09-22T04:43:35Z
+updated: 2026-10-07T12:29:11Z
 ---
 
 # research/leads
@@ -2339,7 +2339,7 @@ its shelf folder is
 [[research/models_computation/immortal_tag_configurations_l19/leads/_index|leads/]].
 
 - [[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|ct_cycle_finiteness_fence]]:
-  Open lead (blocked): Kourovka 21.74 (b) and (c), whether an element of
+  Open lead (candidate): Kourovka 21.74 (b) and (c), whether an element of
   Kohl's class-transposition group CT(Z) has only finite cycles or none, as the
   bijective analogue of the Conway and Kurtz-Simon fences.
 - [[research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|hardness_frontier_register]]:

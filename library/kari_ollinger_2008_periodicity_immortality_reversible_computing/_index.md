@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-07T01:57:31Z
+updated: 2026-10-07T12:52:08Z
 ---
 
 # Kari–Ollinger (2008): periodicity and immortality in reversible computing
@@ -31,11 +31,11 @@ sketch read, not verified.
 
 [[kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_6|theorem_6]]: No algorithm decides whether a given complete reversible three-counter
 machine has a periodic configuration, nor whether a given, not necessarily
-complete, reversible two-counter machine has one. Proved by running a
-reversible two-counter machine without periodic configurations forwards
-and backwards between two marked states, a third counter counting every
-other direction switch, so a cycle exists iff one marked state reaches the
-other. Pages 5–6; proof sketch read, not verified.
+complete, reversible two-counter machine has one. Proof: a reversible
+two-counter machine without periodic configurations runs forwards and
+backwards between two marked states, with a third counter counting every
+direction switch outside them, so a cycle exists iff one marked state
+reaches the other. Pages 5–6; proof sketch read, not verified.
 
 [[kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_8|theorem_8]]: No algorithm decides whether a given complete reversible Turing machine
 (moving-tape model) is periodic; on this compact configuration space
@@ -163,44 +163,54 @@ read clause by clause on the page images on 2026-10-07; the proof sketches
 of Theorems 1, 3, 6, 7, 8 and 12 and the appendix proofs of Theorems 1 and 4
 were read as exposition and are not verified; Morita's conversion of counter
 machines and Hooper's theorem, on which Theorems 1, 3 and 6 rest, are cited
-and not held; Appendix B was not read beyond its purpose. The abstract had
-been read through the HAL record's metadata interface on 2026-10-06 and
-2026-10-07 before the file was held.
+and not held; Appendix B was not read beyond its purpose.
 
-Answers to the four questions the lead below had put to the body, read from
-the definitions and the proof sketches (the paper states only
-undecidability; the hardness reading is the corpus's own, author-recorded).
-(i) Periodicity is the pointwise property over the whole configuration space
-S × N^k, with N including 0: every configuration returns to itself. It is
-defined for complete machines, and uniform periodicity is a separate notion,
-decidable by Theorem 4 and separated from periodicity by Example 1. Nothing
-restricts it to reachable or well-formed configurations. (ii) Two counters;
+Answers to four questions on the body, read from the definitions and the
+proof sketches (the paper states only undecidability; the hardness reading is
+the corpus's own, author-recorded): (i)–(iii) are the ct_cycle_finiteness_fence
+lead's gap G1, and (iv) is the immortality census question of the
+immortality_tradition_citations lead. (i) Periodicity is the pointwise
+property over the whole configuration space S × N^k, with N including 0:
+every configuration returns to itself. It is defined for complete
+machines, and uniform periodicity is a separate notion, decidable by
+Theorem 4 and separated from periodicity by Example 1. Nothing restricts
+it to reachable or well-formed configurations. (ii) Two counters;
 an instruction reads the zero pattern of all counters and changes one
 counter by at most one; the machines of Theorem 3 are deterministic with
 deterministic reverse, and the instances its proof constructs are complete.
 Completeness and determinism of a table and of its reverse are finite checks
 over S × {0, +}^k, since an instruction's applicability depends only on the
 state and the zero pattern (the paper states the Turing-machine form as
-Lemma 3); a complete 2-RCM whose reverse is also complete is a bijection of
-S × N^2. (iii) The proof gives no Π^0_2-hardness. As the sketches and
-Appendix A read, the chain is: a 2-CM halts from (s_0, 0, 0) iff the
-four-counter machine of page 14 is mortal; Morita's conversion preserves
-mortality, two counters suffice, and the reverse can be made mortal; the
-complete 2-RCM of Theorem 3's proof is periodic iff that machine is mortal.
-So the periodic instances are exactly the halting ones, and periodicity of
-complete 2-RCM is Σ^0_1-hard by this proof, while the property itself is
-Π^0_2. (iv) The immortality theorems are Theorem 1 (2-RCM), Theorem 7 (RTM)
-and Theorem 11 (reversible one-dimensional CA, cited), with uniform
-mortality decidable for counter machines (Theorem 2). Theorem 6 also bears
-on the lead's second gap: the complete 3-RCM of its proof simulates a 2-RCM
-without periodic configurations forwards and backwards, switching direction
-at halting configurations and counting the switches on the third counter
-except at two marked states, so that a periodic configuration exists iff the
-second marked state is reachable from the first, a reachability condition;
-as the sketch reads, the constructed machine is complete and reversible but
-not surjective (a configuration entered only by a direction switch that
-incremented the third counter has no predecessor when that counter is
-zero), so it is not a bijection of its configuration space.
+Lemma 3). A 2-RCM is injective, its reverse being deterministic; a complete
+reverse does not make it surjective, since the reverse of an increment
+(s, u, i, +, t) is the decrement (t, u′, i, −, s) with u′(i) = + (page 4),
+which applies at every positive value of counter i, while the increment from
+pattern 0 lands only on the value 1. Surjectivity is a finite check over
+S × {0, 1, ≥2}^k: whether a configuration has a predecessor depends only on
+its state and on whether each counter is 0, 1 or at least 2, since an
+increment from pattern 0 lands on 1, an increment from + lands on at least 2,
+a decrement from + lands on every value and a zero change keeps the pattern;
+equivalently, a complete 2-RCM is a bijection of S × N^2 iff its reverse is
+complete and every increment (s, u, i, +, t) has its partner (s, u′, i, +, t),
+u′ differing from u only at i (the corpus's own check, author-recorded).
+(iii) The proof gives no Π^0_2-hardness. As the sketches and Appendix A read,
+the chain is: a 2-CM halts from (s_0, 0, 0) iff the four-counter machine of page
+14 is mortal; Morita's conversion preserves mortality, two counters suffice, and
+the reverse can be made mortal; the complete 2-RCM of Theorem 3's proof is
+periodic iff that machine is mortal. So the periodic instances are exactly the
+halting ones, and periodicity of complete 2-RCM is Σ^0_1-hard by this proof,
+while the property itself is Π^0_2. (iv) The immortality theorems are Theorem 1
+(2-RCM), Theorem 7 (RTM) and Theorem 11 (reversible one-dimensional CA, cited),
+with uniform mortality decidable for counter machines (Theorem 2). Theorem 6
+also bears on the lead's second gap: the complete 3-RCM of its proof simulates a
+2-RCM without periodic configurations forwards and backwards, switching
+direction at halting configurations and counting the switches on the third
+counter except at two marked states, so that a periodic configuration exists iff
+the second marked state is reachable from the first, a reachability condition;
+as the sketch reads, the constructed machine is complete and reversible but not
+surjective (a configuration entered only by a direction switch that incremented
+the third counter has no predecessor when that counter is zero), so it is not a
+bijection of its configuration space.
 
 **Bears on.**
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The

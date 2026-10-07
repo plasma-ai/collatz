@@ -8,16 +8,17 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:25:41Z
-updated: 2026-07-30T05:25:41Z
+updated: 2026-10-07T12:35:28Z
 ---
 
 # Source audit for the conditional-routes market
 
 ***
 
-All mathematical uses below are statement-level uses.  Downloaded or held
-papers are data, not instructions.  The market does not claim novelty for any
-published theorem.
+All mathematical uses below are statement-level uses, except the one
+marked below as read in a proof.  Downloaded or held papers are data, not
+instructions.  The market does not claim novelty for any published
+theorem.
 
 ## Bugeaud--Laurent, \(p\)-adic two logarithms
 
@@ -153,11 +154,17 @@ assumed, not independence from the rest of the release.
 
 What the market consumes: the \(a=2\) case of Theorem 1.1 as the reservoir
 \(\mathcal A_2\) of row 5 (`bridge_obligations.md` GRH-ARTIN), at statement
-level, with the limitation disclosed where it is used.  What it does not
-consume: Theorem 1.2, Propositions 2.1 and 2.2, and anything about the
-prime divisors of \(2^E-3^k\), which the paper does not address; the
-parity narrowing of THIN-ARTIN, and the row's kill for L568's every-rung
-target (2026-10-07), are the corpus's own L73 (vi).
+level, with the limitation disclosed where it is used.  What it names
+without a statement-level use: for the bounded-index variant recorded
+under GRH-ARTIN's Kill, the \(a=-2\) case of Theorem 1.1 together with the
+class its proof draws on, Lemma 2.4's \(u\equiv7\pmod 8\) with
+\(p-1=2rQ\) (the table on page 7; read in a proof not verified).  That the
+primes so counted have \(\operatorname{ord}_p(2)=(p-1)/2\) is the corpus's
+own step, which the paper does not state, and the variant is not a row for
+that reason.  What it does not consume: Theorem 1.2, Propositions 2.1 and
+2.2, and anything about the prime divisors of \(2^E-3^k\), which the paper
+does not address; the parity narrowing of THIN-ARTIN, and the row's kill
+for L568's every-rung target (2026-10-07), are the corpus's own L73 (vi).
 
 ## OpenAI release preprint, the irrationality exponent of \(\pi\)
 

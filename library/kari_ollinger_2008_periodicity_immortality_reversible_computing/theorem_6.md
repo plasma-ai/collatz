@@ -4,15 +4,15 @@ title: "Theorem 6: a periodic configuration is undecidable for complete reversib
 desc: |
   No algorithm decides whether a given complete reversible three-counter
   machine has a periodic configuration, nor whether a given, not necessarily
-  complete, reversible two-counter machine has one. Proved by running a
-  reversible two-counter machine without periodic configurations forwards
-  and backwards between two marked states, a third counter counting every
-  other direction switch, so a cycle exists iff one marked state reaches the
-  other. Pages 5–6; proof sketch read, not verified.
+  complete, reversible two-counter machine has one. Proof: a reversible
+  two-counter machine without periodic configurations runs forwards and
+  backwards between two marked states, with a third counter counting every
+  direction switch outside them, so a cycle exists iff one marked state
+  reaches the other. Pages 5–6; proof sketch read, not verified.
 tags: []
 sources: []
 created: 2026-10-07T00:00:00Z
-updated: 2026-10-07T00:00:00Z
+updated: 2026-10-07T12:52:08Z
 ---
 
 # Theorem 6: a periodic configuration is undecidable for complete reversible three-counter machines

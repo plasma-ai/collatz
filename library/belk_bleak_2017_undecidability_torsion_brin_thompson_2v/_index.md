@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-07T05:43:04Z
+updated: 2026-10-07T12:34:06Z
 ---
 
 # Belk–Bleak (2017): undecidability for asynchronous transducers and the Brin–Thompson group 2V
@@ -143,12 +143,12 @@ uniform periodicity on that compact space by its Lemma 1; claims checked]].
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The
 ct_cycle_finiteness_fence lead takes Theorem 1.1 as the compact model of its
 route to Kourovka 21.74 (b): on the compact configuration space pointwise
-periodicity is uniform (the corpus's own observation, sketched on the theorem
-page) and torsion is the right target, while on Z the lead's
-target is the pointwise notion, and it records the Section 6 completion as the
-construction its route does not use]]; that lead's own source theorem is
-Kari–Ollinger's counter-machine Theorem 3, held and pinned on its card, not
-anything here.
+periodicity is uniform (Kari–Ollinger's Lemma 1, page 7, with the corpus's
+own proof note sketched on the theorem page) and torsion is the right target,
+while on Z the lead's target is the pointwise notion, and it records the
+Section 6 completion as the construction its route does not use]]; that
+lead's own source theorem is Kari–Ollinger's counter-machine Theorem 3, held
+and pinned on its card, not anything here.
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/immortality_tradition_citations/_index|The
 immortality_tradition_citations lead names Kari–Ollinger 2008 as the modern
 edge of the mortality tradition; this card is the held consumer of that
