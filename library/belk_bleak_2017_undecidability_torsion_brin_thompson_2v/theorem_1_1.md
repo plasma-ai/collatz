@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-06T00:00:00Z
+updated: 2026-10-07T05:43:04Z
 ---
 
 # Theorem 1.1: the torsion problem in nV is unsolvable for n ≥ 2
@@ -42,13 +42,13 @@ introduction records the torsion problem as solvable.
 ## Proof and role
 
 **Read status: claims checked; proof not verified.** The statement was read
-on page 1 of the held arXiv v1 and its proof on pages 7–8 (Section 4) with
+on page 1 of the held arXiv v1 and its proof on pages 6–8 (Section 4) with
 the source theorem on page 4. The proof reduces to n = 2 through the
 embeddings mV ≤ nV. For a complete reversible machine it encodes
 configurations into C² by a bijection Φ that carries the state and the left
 half-tape in the first coordinate and the right half-tape in the second,
 shows that f_T = Φ ∘ F ∘ Φ^{-1} lies in 2V by exhibiting a dyadic subdivision
-with one rectangle per state and read symbol on which f_T is a prefix
+with one rectangle per state and tape symbol on which f_T is a prefix
 replacement (Theorem 4.2), makes the construction and a word for f_T effective
 (Proposition 4.3), and observes that (f_T)^p = Φ ∘ F^p ∘ Φ^{-1}, so f_T has
 finite order iff the machine is uniformly periodic (Proposition 4.4). The

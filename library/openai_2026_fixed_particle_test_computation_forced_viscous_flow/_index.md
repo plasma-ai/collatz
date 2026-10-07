@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T00:41:07Z
+updated: 2026-10-07T05:52:15Z
 ---
 
 # OpenAI (2026): A Fixed Particle Test for Computation in a Forced Viscous Flow
@@ -54,20 +54,20 @@ statements were read, the proofs were not verified here, and the paper
 mentions neither Collatz nor Conway's generalized maps (checked by a text
 search of the canonical).
 
-**Setting (Section 2, canonical lines 31–39).** Incompressible
-Navier–Stokes on the unit flat torus T^3 = (R/Z)^3 at a fixed positive
-computable viscosity ν, with periodic mean-zero pressure and zero initial
-velocity. The particle event for a label a_* and an open set O is that the
-material trajectory of a_* lies in O at some finite time (line 35). An
-effective force prescription is a finite program evaluating the force and
-any requested mixed derivative to any rational error at computably supplied
-arguments, with derivative bounds on compact sets; it prescribes every
-instruction branch and never computes and replays the distinguished run
-(line 37). A classical competitor has continuous velocity, spatial
-derivatives through order two, time derivative, pressure and pressure
-gradient on every closed cylinder [0, T] × T^3 (line 39).
+**Setting (Section 2, pages 2–3).** Incompressible Navier–Stokes on the
+unit flat torus T^3 = (R/Z)^3 at a fixed positive computable viscosity ν,
+with periodic mean-zero pressure and zero initial velocity. The particle
+event for a label a_* and an open set O is that the material trajectory of
+a_* lies in O at some finite time (page 2). An effective force prescription
+is a finite program evaluating the force and any requested mixed derivative
+to any rational error at computably supplied arguments, with derivative
+bounds on compact sets; it prescribes every instruction branch and never
+computes and replays the distinguished run (page 2). A classical competitor
+has continuous velocity, spatial derivatives through order two, time
+derivative, pressure and pressure gradient on every closed cylinder
+[0, T] × T^3 (pages 2–3).
 
-**Theorem 1 (line 41).** There is an algorithm taking a deterministic
+**Theorem 1 (page 3).** There is an algorithm taking a deterministic
 single-tape machine M and a finite word w to an effective smooth mean-zero
 force f_{M,w} such that (1) the equation has a global smooth solution
 u_{M,w}, unique among classical solutions on every finite time interval;
@@ -79,40 +79,41 @@ O = {(x, y, z) : 1/2 < x < 1} at a finite time if and only if M halts on w.
 The force may also be chosen divergence free with the same velocity and
 event; the constants may depend on M, w, ν and the derivative orders; after
 a loading interval the velocity mechanism depends on M but not on w
-(line 51). **Corollary 1 (line 205):** no algorithm decides the fixed
+(page 3). **Corollary 1 (page 10):** no algorithm decides the fixed
 particle event for every force description produced by this construction;
 the proof composes a hypothetical decider with the compiler of Theorem 1
-and invokes Turing's symbol-printing theorem (line 207).
+and invokes Turing's symbol-printing theorem (page 10).
 
-**Mechanism (Sections 3–5, lines 69–203).** The tape halves are coded by
+**Mechanism (Sections 3–5, pages 4–10).** The tape halves are coded by
 Moore's generalized-shift expansion in base B = 2m + 1 with odd digits
-(line 75); each instruction branch, a state with the letter under the head
+(page 4); each instruction branch, a state with the letter under the head
 and the letter to its left, owns a closed source rectangle R_j and an
 affine planar map F_j with linear part diag(λ_j, 1/λ_j), λ_j ∈ {1/B, B, 1},
-and the images of different branches may overlap (line 90). Overlaps are
+and the images of different branches may overlap (pages 4–5). Overlaps are
 resolved by history, not by assuming the machine reversible: the third
 coordinate stores z_n = Σ_{i<n} j_i Λ^{−i−1}, Λ = J + 1, the continuous
-counterpart of Bennett's instruction record (lines 53–59), and a periodic
-gate reads the newest digit to select the planar motion (line 116). Stage n
-lasts 2 S_n with S_n = 2^{n^2}, which pays for the factor Λ^{nk} that
-differentiating the gates k times costs and yields the square-integrable
-norms (lines 119 and 151–160). The force is the residual
-f = ∂_t U + (U·∇)U − ν ΔU (line 160); uniqueness is Leray's
-difference-energy comparison (line 167); Lemma 1 (line 175) is an effective
-periodic Helmholtz–Leray projection that gives the solenoidal variant with
-the same velocity and event; Lemma 2 (line 195) supplies effective
-evaluation of the smooth profiles without deciding equality of reals;
-Lemma 3 (line 224) is the comparison theorem on T^3, R^3 and R^2 × T with
-explicit Sobolev and pressure classes. The paper's stated limits (line 27):
-exact material trajectories, no uniform perturbation tolerance for long
-runs, no simulation-time bound, and no regularity theorem for general data.
+counterpart of Bennett's instruction record (display (2), page 3), and a
+periodic gate reads the newest digit to select the planar motion (pages 3
+and 6). Stage n lasts 2 S_n with S_n = 2^{n^2} (page 6), which pays for the
+factor Λ^{nk} that differentiating the gates k times costs and yields the
+square-integrable norms (Section 5.1, page 7). The force is the residual
+f = ∂_t U + (U·∇)U − ν ΔU (display (8), page 7); uniqueness is Leray's
+difference-energy comparison (Section 5.2, page 8); Lemma 1 (page 8) is an
+effective periodic Helmholtz–Leray projection that gives the solenoidal
+variant with the same velocity and event; Lemma 2 (page 9) supplies
+effective evaluation of the smooth profiles without deciding equality of
+reals; Lemma 3 (Appendix A.1, page 11) is the comparison theorem on T^3,
+R^3 and R^2 × T with explicit Sobolev and pressure classes. The paper's
+stated limits (page 2): exact material trajectories, no uniform
+perturbation tolerance for long runs, no simulation-time bound, and no
+regularity theorem for general data.
 
-**Read status: claims checked.** The whole canonical (271 lines) was read;
-Theorem 1 (lines 41–51), Corollary 1 (line 205), Lemma 1 (line 175),
-Lemma 2 (line 195) and Lemma 3 (lines 224–228) were read clause by clause.
-The proofs (Sections 3–5 and Appendix 6) were read as exposition and not
-verified. The page images of the held PDF were not consulted; locations are
-canonical line numbers.
+**Read status: claims checked.** The whole paper was read in the
+converter's reading copy; Theorem 1 (page 3), Corollary 1 (page 10),
+Lemma 1 (page 8), Lemma 2 (page 9) and Lemma 3 (page 11) were read clause
+by clause on the page images of the held PDF, with the Section 2 setting
+(pages 2–3). The proofs (Sections 3–5 and Appendix A, pages 4–12) were read
+as exposition and not verified. Locations are the print's page numbers.
 
 **Bears on.** Background on the undecidability registers only; no verdict
 changes. The register

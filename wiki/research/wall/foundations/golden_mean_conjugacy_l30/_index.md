@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T06:34:00Z
 ---
 
 # research/wall/foundations/golden_mean_conjugacy_l30
@@ -21,8 +21,8 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/wall/foundations/golden_mean_conjugacy_l30/leads/_index|leads/]]: Leads of L30: the Matthews cousin falsifiers -- pinned citations
 for the Matthews-Watts a.e. model and the Matthews-Leigh provably
-divergent F_q[x] trajectories with provably non-generic
-distribution, upgrading the conjectural 5x+1 display to a
+divergent F_q[x] trajectories whose residue frequencies provably
+have no limit, upgrading the conjectural 5x+1 display to a
 theorem-grade fence against a.e.-to-pointwise transfer.
 
 ***

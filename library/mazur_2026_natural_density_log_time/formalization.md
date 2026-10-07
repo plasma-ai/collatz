@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T23:13:06Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:53:17Z
 ---
 
 # Formalization: the ProofAtlas Lean package
@@ -82,9 +82,10 @@ file. The manifest `proofatlas-source-manifest.json` lists the other 604 files
 with byte counts and SHA-256 digests, and all agree with the retained files.
 
 The manifest records `externalDependenciesIncluded: false`: no lakefile,
-`lean-toolchain` or `lake-manifest.json` is shipped, so the tree does not
-build standalone, and the Mathlib commit the paper names cannot be checked
-from it; the evidence records give only
+`lean-toolchain` or `lake-manifest.json` is shipped (the paper's page 27
+says the distributed source includes its committed `lake-manifest.json`),
+so the tree does not build standalone, and the Mathlib commit the paper
+names cannot be checked from it; the evidence records give only
 `leanToolchain: leanprover/lean4:v4.30.0-rc2` and a dependency-lock digest.
 The file `Tao/AlmostBounded.lean` and the name
 `taoAlmostBoundedColMin_checked` that Section 8 gives for the Tao precursor
@@ -352,16 +353,17 @@ after checking `(5 / 143 : ℝ) - 6993 / 200000 = 1 / 28600000` by `norm_num`;
 the package's proof cites that specialization. The paper itself separates the
 two surfaces: the abstract (page 1) says "the exact specialization
 d = 6993/200000 is retained from transport through natural counting", Theorem
-1.2 says "in particular one may take d_0", Section 8 lists "the parametric
+1.2 says "In particular one may take" d_0, Section 8 lists "the parametric
 all-d rate and fixed-target declarations, their exact rational
-specialization" as distinct items, and Appendix F entries (19) and (20) name
-both `ndRhinLogTimeRate_sameD` and its specialization. The all-d theorems are
-not among the two declarations covered by the publisher's evidence records,
-whose build, axiom and no-sorry results are stated for the package and the
-bracket only. Whether the recorded package statement is a faithful rendering
-of Theorem 1.2 as printed is therefore a fidelity question for an independent
-review: as a Lean statement it renders the specialization (5), and the
-general interval is a separate, unrecorded theorem in the same tree.
+specialization" as distinct items, Appendix F entry (19) names both
+`ndRhinLogTimeRate_sameD` and its specialization, and entry (20) names the
+all-d fixed-target bound `ndRhinND31LogTimeBounds_sameD`. The all-d theorems
+are not among the two declarations covered by the publisher's evidence
+records, whose build, axiom and no-sorry results are stated for the package
+and the bracket only. Whether the recorded package statement is a faithful
+rendering of Theorem 1.2 as printed is therefore a fidelity question for an
+independent review: as a Lean statement it renders the specialization (5),
+and the general interval is a separate, unrecorded theorem in the same tree.
 
 **Theorem 3.1 and `NDM2Bounds (1 / 32000 : ℝ) d`.** The two source branches,
 the odd block, the two laws, the totalized pass location and the full ℓ^1

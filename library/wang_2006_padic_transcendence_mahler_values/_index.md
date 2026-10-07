@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:18:25Z
 ---
 
 # wang_2006_padic_transcendence_mahler_values
@@ -41,18 +41,19 @@ Tian Qin Wang, *p-adic Transcendence and p-adic Transcendence Measures for
 the Values of Mahler Type Functions*, Acta Math. Sin. (Engl. Ser.) 22
 (2006), no. 1, 187-194 (publisher PDF; Zbl 1110.11022, MR2200775, DOI
 10.1007/s10114-005-0534-4). Sole author; a DISTINCT paper from the Wang-Xu
-[WX06] above — two papers, two debts, never conflated. Setting (pp.
-187-188): `p` a fixed prime, `C_p` the completion of the algebraic closure
-of `Q_p`, `K ⊆ C_p` an algebraic number field, `f` holomorphic near 0 and
-transcendental over `C_p(z)` with coefficients in `K` and radius of
-convergence `R`. Theorem 1 (p. 188): if `f` satisfies
-`Q_0(z, f(z))·f(z^ρ)^{n_0} + Q_1(z, f(z))·f(z^ρ)^{n_0 - 1} + … +
-Q_{n_0}(z, f(z)) = 0` with `Q_i ∈ K[z, u]` relatively prime, `Q_0 ≢ 0`,
-`n_0 ≥ 1`, integer `ρ ≥ 2`, `m_0 = max deg_u Q_i`, `M_0 = max{ρ, m_0}`, and
-`M_0 · n_0^2 < ρ^2`, then for every algebraic `α` with `0 < |α|_p <
-min{1, R}` and `g(α^{ρ^k}) ≠ 0` for all `k ≥ 0` (where `g ∈ K[z]`, `g ≢ 0`,
-lies in the ideal the `Q_i` generate), `f(α)` is transcendental. Theorem 2
-(p. 188) gives transcendence measures for the first-order rational case
+paper that the Bugeaud-Yao card linked below cites as [WX06] — two papers,
+two debts, never conflated. Setting (pp. 187-188): `p` a fixed prime,
+`C_p` the completion of the algebraic closure of `Q_p`, `K ⊆ C_p` an
+algebraic number field, `f` holomorphic near 0 and transcendental over
+`C_p(z)` with coefficients in `K` and radius of convergence `R`.
+Theorem 1 (p. 188): if `f` satisfies `Q_0(z, f(z))·f(z^ρ)^{n_0} +
+Q_1(z, f(z))·f(z^ρ)^{n_0 - 1} + … + Q_{n_0}(z, f(z)) = 0` with
+`Q_i ∈ K[z, u]` relatively prime, `Q_0 ≢ 0`, `n_0 ≥ 1`, integer `ρ ≥ 2`,
+`m_0 = max deg_u Q_i`, `M_0 = max{ρ, m_0}`, and `M_0 · n_0^2 < ρ^2`, then
+for every algebraic `α` with `0 < |α|_p < min{1, R}` and `g(α^{ρ^k}) ≠ 0`
+for all `k ≥ 0` (where `g ∈ K[z]`, `g ≢ 0`, lies in the ideal the `Q_i`
+generate), `f(α)` is transcendental. Theorem 2 (p. 188) gives transcendence
+measures for the first-order rational case
 `f(z^ρ) = Q_1(z, f(z)) / Q_2(z, f(z))`. Consumed by [[bugeaud_yao_2017_padic_irrationality_exponents/_index|the Bugeaud–Yao card]] as the discharge of its Remark's transcendence clause: the step
 `f(z) = A/B + (C/D)·f(z^d)` at `b = p^w` (or `r p^w / s`) is the `n_0 = 1`,
 `ρ = d` case of Theorem 1 — `Q_0 = B·C`, `Q_1 = A·D − B·D·u`, `m_0 = 1`,

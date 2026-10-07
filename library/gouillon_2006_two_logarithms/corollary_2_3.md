@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:23:06Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:53:02Z
 ---
 
 # Corollary 2.3: the two-logarithm lower bound for real positive pairs
@@ -50,8 +50,9 @@ with
 
 The remarks on page 128: the constant 1000 in h is arbitrary and the
 other constants depend on that choice; the multiplicative constant
-decreases in b and tends to about 6800; compared with Corollary 2 of
-Laurent–Mignotte–Nesterenko [5], the bound is more efficient only if
+decreases in b and tends to about 6800; compared with Corollaries 1
+and 2 of Laurent–Mignotte–Nesterenko [5], against which the print sets
+Corollaries 2.2 and 2.3 together, the bound is more efficient only if
 approximately log b ≥ 3000 log(eD).
 
 Sign convention for b, disclosed. Section 2 (page 126) sets

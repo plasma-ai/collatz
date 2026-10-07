@@ -54,7 +54,7 @@ tier: 0
 depends_on:
   - L219
 created: 2026-07-23T23:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T06:27:32Z
 ---
 
 # theory/wall/adelic/L221_deep_agreement_rigidity
@@ -131,8 +131,9 @@ of the cell (A, k); Lambda > 0 says 2^A > 3^k, i.e. Delta > 0.
 denominator/numerator pair of log2 3 with p'/q' - log2 3 certified inside
 [6.2446e-43, 6.2447e-43]), the window floor X_0 = 2^71 - 1, and the ceiling
 x_max(92) = 5.1825e7 * 92^2 * (log2 3)^92 are STATED HYPOTHESES imported from
-the wedge geometry (the m = 92 row of the Simons-de Weger window table —
-[[../library/simons_de_weger_2010_mcycles_bounds/_index|the Simons–de Weger card, whose m = 92 window row (Theorem 3(d) ceiling) supplies the imported x_max(92) hypothesis at the card's claims-checked standing]], is the literature source of the imported window row; the wedge-cell pricing at these same corner constants q',
+the wedge geometry (the 91 <= m <= 515619 row of Simons-de Weger's Theorem
+3(d), the ceiling x_min < 5.1825e7 m^2 (log2 3)^m, instantiated at m = 92 —
+[[../library/simons_de_weger_2010_mcycles_bounds/_index|the Simons–de Weger card, whose Theorem 3(d) ceiling x_min < 5.1825e7 m^2 (log2 3)^m for 91 <= m <= 515619, instantiated at m = 92, supplies the imported x_max(92) hypothesis at the card's claims-checked standing]], is the literature source of the imported ceiling; the wedge-cell pricing at these same corner constants q',
 X_0 is the g0_cycles w92 lane's terrain,
 [[theory/g0_cycles/L227_w92_cor5_population/_index|L227's exact Cor-5 population at
 m = 92]]). This page certifies the arithmetic AT those constants — the enclosure

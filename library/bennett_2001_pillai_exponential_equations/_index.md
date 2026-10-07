@@ -2,13 +2,13 @@
 name: bennett_2001_pillai_exponential_equations
 desc: |
   Bennett (2001): Pillai's equation a^x - b^y = c has at most two solutions
-  for fixed a, b, c -- the sharpest published constants on the |2^a - 3^b|
-  gap.
+  in positive integers x, y for fixed a, b >= 2 and nonzero c, with explicit
+  one-solution ranges for large c, small c and prime a.
 tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:16:12Z
 ---
 
 # bennett_2001_pillai_exponential_equations
@@ -31,21 +31,30 @@ is stated.
 ## Digest and reading status
 
 Michael A. Bennett, *On Some Exponential Equations of S. S. Pillai*,
-Canad. J. Math. 53 (2001) 897-922 (author copy from Bennett's UBC
-page; 26 pp.). Sharp results on Pillai's equation a^x - b^y = c: at
-most two solutions in positive integers x, y for fixed a, b >= 2 and
-nonzero c, via lower bounds for linear forms in two logarithms
-combined with continued-fraction gap arguments — the sharpest
-published constants on the |2^a - 3^b| gap. No page consumes Bennett:
-the corpus's dagger thresholds 80/662 are self-derived from the
-in-tree measures (L376/L328), not from this paper. The honest hooks
-are prospective:
+Canad. J. Math. 53 (2001) 897-922 (the journal typesetting, 26 pp.;
+printed pages 897-922 are file pages 1-26). Results on Pillai's
+equation a^x - b^y = c for fixed a, b >= 2: at most two solutions in
+positive integers x, y for nonzero c (Theorem 1.1, page 898), at most
+one when c >= b^{2a^2 log a}, or c >= b^a for a prime (Theorem 1.3,
+page 899), at most one for 1 <= c <= 100 outside ten listed triples
+(Theorem 1.5, page 899), and at most one for positive c, a prime and
+b == +-1 (mod a) outside three triples (Theorem 1.6, page 900), via
+lower bounds for linear forms in two logarithms, an elementary gap
+principle between consecutive solutions and continued-fraction
+computations. The paper states no bound on the size of |2^a - 3^b|. No
+page consumes Bennett: the corpus's dagger thresholds 80/662 are
+self-derived from the in-tree measures (L376/L328), not from this
+paper. The honest hooks are prospective:
 [[../wiki/research/g1_tower/break_rewrite_dissolved_l379/doors/break_ledger/_index|the
 break-ledger door's extreme m = 1 corner IS the Catalan equation,
-where the door expects no elementary closure -- exactly this paper's
-subject]], and
+where the door expects no elementary closure; this paper cites Catalan
+(c = 1 in four unknowns) as essentially solved by Tijdeman and treats
+only fixed a, b, c, with c = 1 inside Theorem 1.5]], and
 [[../wiki/theory/g2_divergence/L568_coset_minimum_reduction/_index|L568's S-unit
-conductor ladder D = |2^A - 3^K|, whose rung sizes are the Pillai
-gaps this paper bounds]].
+conductor ladder D = |2^A - 3^K|, whose rungs are values of the Pillai
+expression at (a, b) = (2, 3); this paper counts the solutions of
+2^x - 3^y = c for fixed c and bounds no gap]].
 
-Read status: claims checked — the one statement the corpus touches, Theorem 1.1 (with 1.3): a^x - b^y = c has at most two solutions in positive integers for fixed a, b >= 2 and nonzero c, sharp (the known two-solution triples listed), with the explicit-Pillai uniqueness clause c >= b^{2a^2 log a} — transcribed from the author PDF pp. 1-6 by L579's pillai_source_pass lead (a tier-0 report of facts, every transcription sourced). No proof path consumes it: L427's bounded_type_hop_ceiling route cites the at-most-two ceiling only as a consistency check on its in-vivo type census (max two distinct occurrences), L591's import row and L428's route name it as "the sharper Pillai-equation cross-check, not an input to (I.8)", L393's wave_minima_sunit_count lead records that it supplies no theorem for a correlated chain, and the corpus's dagger thresholds are self-derived from L376/L328. Proof not verified.
+Read status: claims checked — the one statement the corpus touches, Theorem 1.1 (with 1.3): a^x - b^y = c has at most two solutions in positive integers for fixed a, b >= 2 and nonzero c, essentially sharp in the print's words (the eleven known two-solution equations listed as (1.2), page 898), with the explicit-Pillai uniqueness clause of Theorem 1.3 (page 899): for positive a, b, c with a, b >= 2, at most one solution when c >= b^{2a^2 log a}, or when a is prime and c >= b^a — transcribed from the held PDF, printed pages 897-902 (file pages 1-6), by L579's pillai_source_pass lead (a tier-0 report of facts, every transcription sourced). No proof path consumes it: L427's bounded_type_hop_ceiling route cites the at-most-two ceiling only as a consistency check on its in-vivo type census (max two distinct occurrences), L591's import row and L428's route name it as "the sharper Pillai-equation cross-check, not an input to (I.8)", L393's wave_minima_sunit_count lead records that it supplies no theorem for a correlated chain, and the corpus's dagger thresholds are self-derived from L376/L328. Proof not verified.
+
+Disclosure: on 2026-10-07 the desc, digest and hooks were corrected; they formerly credited this paper with the sharpest constants on the |2^a - 3^b| gap, which it does not state, and the uniqueness clause now carries Theorem 1.3's positivity hypothesis and prime-base alternative; the at-most-two ceiling is unchanged.

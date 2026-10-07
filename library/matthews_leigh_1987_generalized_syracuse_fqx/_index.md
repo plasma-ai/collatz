@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T11:41:29Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:33:58Z
 ---
 
 # Matthews–Leigh (1987): a generalization of the Syracuse algorithm in F_q[x]
@@ -171,8 +171,9 @@ to be uniform. Read against the print: the two maps are instances of
 (1.1) over F_2 with d = x, so the lead's "maps of the same shape" is
 right, and the print's F_q[x] frame is realised only at q = 2; "provably
 divergent" matches pages 276–277, where divergence is proved for the
-trajectories of 1 and of 1 + x + x³ and for no others (Remark 2's "most
-trajectories" is an observation, not a theorem); the lead's quoted
+trajectory of 1 and asserted for that of 1 + x + x³ with the proof left
+as similar, and for no others (Remark 2's "most trajectories" is an
+observation, not a theorem); the lead's quoted
 "regular behavior" is the bibliography's phrase, where the abstract
 credits the trajectories with "an unexpected regularity" (page 274) and
 Remark 2 speaks of the regularity of (2.7); the lead's "does not obey
@@ -192,22 +193,22 @@ draws from these, is not stated in this note, so the a.e. model rests on
 [[matthews_watts_1984_generalized_syracuse/theorem_3|Matthews–Watts
 Theorem 3]] and this note contributes the pointwise counterexample; the
 note proves nothing about the residue distribution of a generic
-trajectory, so the phrase "provably non-generic distribution" in
+trajectory; the phrase "provably non-generic distribution", which
 [[../wiki/research/wall/foundations/golden_mean_conjugacy_l30/_index|the L30
 collection]] and its
 [[../wiki/research/wall/foundations/golden_mean_conjugacy_l30/leads/_index|leads
-index]] combines this note's non-existent frequency with
-Matthews–Watts's almost-everywhere equidistribution. The lead's page
+index]] formerly used, combined this note's non-existent frequency with
+Matthews–Watts's almost-everywhere equidistribution, and both now say
+the residue frequencies provably have no limit. The lead's page
 range "Examples 1 and 2, pages 275-278" agrees with the print (Example 1
-on 275–277, Example 2 on 277–278). Its parenthetical, repeated in the leads index (the research leads
-register carries the lead's description without it), the Lagarias card's
-read-status sentence and the p-adic shelf's row carry this card's read
-status. The lead's
-upgrade condition asks for the divergent-trajectory constructions to be
-read at corpus grade; their statements are now claims checked below,
-their proofs are not verified, and whether that meets the condition is
-the lead's decision. The lead's secondary bridge offers these
-trajectories to
+on 275–277, Example 2 on 277–278). Its parenthetical, repeated in the
+leads index (the research leads register carries the lead's description
+without it), the Lagarias card's read-status sentence and the p-adic
+shelf's row carry this card's read status. The lead's upgrade condition
+asks for the divergent-trajectory constructions to be read at corpus
+grade; their statements are now claims checked below, their proofs are
+not verified, and whether that meets the condition is the lead's
+decision. The lead's secondary bridge offers these trajectories to
 [[../wiki/research/wall/foundations/divergence_dichotomy_l29/doors/lambda_meets_z_plus/_index|L29's
 lambda_meets_z_plus door]] as navigation only; nothing about that door
 was checked. No claim card consumes any statement of this paper. On the

@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:44:20Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:53:02Z
 ---
 
 # Garaev (2018): subgroup elements in arithmetic progressions mod p
@@ -80,8 +80,9 @@ is, for every ε > 0 there is a constant c = c(ε) with |A| < c |B| p^ε.
 x_0 in F_p^* and any fixed constant ε > 0,
 |x_0 G ∩ I| = (1 + O(p^{-ε/2})) |G||I|/p + O(R), where
 R = (|I|^{1/2} + |G|^{1/2} + |I|^{1/2}|G|^{3/8} p^{-1/8}) p^ε. The
-abstract (page 59) states the result for "an arithmetic progression
-I ⊂ F_p" in the form |G ∩ I| = (1 + o(1)) |G||I|/p + R with
+abstract (page 59) states the result for an arithmetic progression
+I ⊂ F_p (its phrase, in this card's translation from the Russian) in
+the form |G ∩ I| = (1 + o(1)) |G||I|/p + R with
 |R| < (|I|^{1/2} + |G|^{1/2} + |I|^{1/2}|G|^{3/8} p^{-1/8}) p^{o(1)}.
 Theorem 2 (page 60): for d in N and an integer λ coprime to p, with
 T_p(d, λ, I) the number of solutions of x^d ≡ λ (mod p), x in I, if

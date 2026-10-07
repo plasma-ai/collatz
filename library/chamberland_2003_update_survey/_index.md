@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:17:50Z
 ---
 
 # chamberland_2003_update_survey
@@ -32,12 +32,20 @@ different edition); the term is unstated.
 
 Marc Chamberland, *An Update on the 3x+1 Problem*, 2003 (author's
 English version of the survey published in Butll. Soc. Catalana Mat. 18
-(2003) 19-45; 32 pp.). Panoramic survey organized by attack surface:
-numerical investigations and stopping times, ergodic/probabilistic
-models, cycles, functional equations, real and complex extensions,
-generalizations, and undecidability. The corpus's fastest map from any
-approach idea to its prior literature. Hook prospective by nature —
-a navigation instrument for whoever opens a new approach or runs a
-literature pass, consumed as a dependency by no claim.
+(2003) 19-45; 32 pp.). Panoramic survey organized by attack surface,
+following its contents page (page 1): numerical investigations and
+stopping times (with the probabilistic models of stopping-time
+behaviour, pages 6–7), representations of iterates of a 3x+1 map,
+reduction to residue classes and other sufficient sets, cycles,
+extensions of T to larger spaces (the integers, rationals with odd
+denominators, the 2-adic integers, the Gaussian integers, the real line
+and the complex plane), generalizations of 3x+1 dynamics, and a
+miscellany (a logical encoding of the problem and a global orbit
+statistic). The survey states on page 3 that it complements Lagarias
+and Wirsching rather than replacing them and leaves out functional
+equations, cellular automata and the origin of the problem. The
+corpus's fastest map from any approach idea to its prior literature.
+Hook prospective by nature — a navigation instrument for whoever opens a new
+approach or runs a literature pass, consumed as a dependency by no claim.
 
 Read status: unread — no consumer; held as a navigation instrument only, and no statement of the survey is read against its text by any corpus page (the corpus's Chamberland dependencies, L171/L177/L178's extension f_C, ride the 1996 real_dynamics paper, not this survey).

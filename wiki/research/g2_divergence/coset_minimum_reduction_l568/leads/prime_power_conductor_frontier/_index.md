@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T04:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T06:27:32Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier
@@ -36,8 +36,8 @@ the first entry since corrected the other way).**
   exponential functions modulo a prime power", J. Number Theory 143
   (2014) 224–231, held on
   [[../library/shparlinski_2014_exponential_functions_prime_power/_index|its card]]
-  (publisher's open-archive PDF, claims checked there for Theorems 1–4
-  and Corollary 5); when this inventory was
+  (publisher's PDF, claims checked there for Theorems 1–4 and
+  Corollary 5); when this inventory was
   made, the 2013–2015 arXiv output (51 items) and the author's own
   publication list showed no such paper, and no preprint of it was
   found (the L528 korobov_repetend_reformulation route's rider). Its

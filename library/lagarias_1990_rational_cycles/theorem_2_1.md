@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:53:17Z
 ---
 
 # Theorem 2.1: periodic parity words and rational points
@@ -19,7 +19,7 @@ updated: 2026-10-05T06:03:24Z
 
 Let R be the rationals expressible with odd denominator. Their parity is the parity of the numerator, and the shortcut map is `T(x)=x/2` for even x and `T(x)=(3x+1)/2` for odd x.
 
-For every integer n >= 1 and word `v=(v_0,...,v_(n-1))` with entries in {0,1}, there is exactly one x in R satisfying `T^n(x)=x` and whose first n iterate parities are v. Write `s = v_0 + ... + v_(n-1)`. The source's formula (2.1) is
+For every integer n >= 1 and word `v=(v_0,...,v_(n-1))` with entries in {0,1}, there is exactly one x in R satisfying `T^n(x)=x` whose parity sequence starts with v, that is, x, T(x), ..., T^(n-1)(x) have the parities v_0, ..., v_(n-1). Write `s = v_0 + ... + v_(n-1)`. The source's formula (2.1) is
 
     x(v) = [sum from j=0 to n-1 of v_j 2^j 3^(v_(j+1)+...+v_(n-1))]
            / (2^n - 3^s).

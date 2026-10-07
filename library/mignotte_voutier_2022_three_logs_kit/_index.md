@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:52:15Z
 ---
 
 # mignotte_voutier_2022_three_logs_kit
@@ -85,16 +85,18 @@ by extracting the source statement. The other named hooks have not been
 re-examined.
 
 The account preserves unresolved conventions: `h` has no explicit definition
-or height normalization in the selected regions; `D` is identified with the
-number-field degree only in the conditional wording of footnote 1, without
-a separate definition or spelled-out field/degree convention; and
-multiplicative/linear independence and roots of unity are named without
-formal definitions. The source specifies logarithm determinations and the
-meaning of complex powers but does not separately define the logarithm or
-state its base there. The theorem gives the inequalities for `a_i` and the
-ranges in the cardinality sets without separate domain sentences for `a_i`
-or the unindexed `r,s,t`. The account retains that wording and distinguishes
-it from the explicit integer domains for indexed notation in section 2.2.
+or height normalization in the selected regions; the theorem prints a
+calligraphic `𝒟` in (2.8) and the `a_i` inequalities, and a degree is named
+only in the conditional wording of footnote 1, which writes `D`, without a
+separate definition, an identification of the two symbols, or a spelled-out
+field/degree convention; and multiplicative/linear independence and roots
+of unity are named without formal definitions. The source specifies
+logarithm determinations and the meaning of complex powers but does not
+separately define the logarithm or state its base there. The theorem gives
+the inequalities for `a_i` and the ranges in the cardinality sets without
+separate domain sentences for `a_i` or the unindexed `r,s,t`. The account
+retains that wording and distinguishes it from the explicit integer domains
+for indexed notation in section 2.2.
 The process terms “degenerate” and “non-degenerate” are not formally defined
 in the selected process paragraphs. Other standard symbols are transcribed
 without adding a formal glossary; the complete convention map identifies

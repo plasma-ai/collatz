@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T16:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T06:27:32Z
 ---
 
 # research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder
@@ -80,10 +80,12 @@ meets a cone of width O(1/B), so each prime covers few ladder points
 and the ladder must keep recruiting new primes — quasi-primitivity by
 counting, not by algebra; developed as L79, the per-prime window
 collinearity claim. Smoothness: cap v_p(2^n 3^(-k) - 1) by effective
-p-adic linear-forms bounds (Bugeaud-Laurent's 24 p/(log p)^2 quadratic
-bound, Yu's C(p) log B linear bound — both effective with constants at
-the pair (2, 3), where the p-adic-logarithm bridge condition fails for
-every p >= 5 and the power-product form must be consumed directly —
+p-adic linear-forms bounds (Bugeaud-Laurent's Theorem 3 bound, with
+prefactor 24 p g/((p - 1)(log p)^4) and a squared logarithmic max
+term, quadratic in log b'; Yu's C(p) log B linear bound — both
+effective with constants at the pair (2, 3), where the
+p-adic-logarithm bridge condition fails for every p >= 5 and the
+power-product form must be consumed directly —
 the linear-forms shelf holds [[../library/bugeaud_laurent_1996_padic_distance_powers/_index|Bugeaud-Laurent 1996]] and [[../library/diophantine_linear_forms|the modern Yu-line tool]], unconsumed);
 summing over p <= y against |D| ~ 3^k would force P(D) to grow
 window-wide, g = 1 included. Neither exit restores a primitive-divisor

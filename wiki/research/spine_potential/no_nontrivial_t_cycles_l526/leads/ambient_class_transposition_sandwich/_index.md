@@ -18,7 +18,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T06:27:32Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich
@@ -67,11 +67,13 @@ non-amenable. Two cautions from the cards: the "different source" is
 not required -- Kohl 2010, Theorem 4.1 / 1.3(2), embeds F_2 in CT(Z)
 with generators of moduli 2 and 4, so citing Bleak-Salazar-Diaz is
 fine but the necessity claim is inaccurate; and "prove F_2 embeds in
-V" over-credits that paper, whose
+V" needs a nuance: that paper's
 [[../library/bleak_salazar_diaz_2013_free_products_thompson_v/theorem_1_1|Theorem 1.1]]
 (arXiv version; statement checked, proof not verified, version of
-record unread) gives F_2 = Z * Z at K_1 = K_2 = Z as a fact it records
-as previously observed, while CT_2(Z) = V is Kohl's identification,
+record unread) gives F_2 = Z * Z at K_1 = K_2 = Z, and its arXiv
+abstract counts the countable non-abelian free groups among what it
+shows embed in V, but its introduction files them as a previously
+observed, obvious fact, while CT_2(Z) = V is Kohl's identification,
 not this paper's. V-like groups ARE clopen Banach-Tarski: the Cantor set is
 homeomorphic to two disjoint clopen copies of itself, no choice
 needed. And unlike CT_2, the two-prime group CT_{2,3}(Z) has no

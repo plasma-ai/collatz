@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:29:19Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:17:20Z
 ---
 
 # Zudilin (2005): elementary irrationality of Tschakaloff series
@@ -66,7 +66,7 @@ irrationality alone (Satz I and Satz II, page 63), as the
 records. The note gives an elementary proof of Tschakaloff's theorem and
 of its quantitative form in Bundschuh's [3, Satz 2]. The
 [[zudilin_2005_tschakaloff_irrationality/theorem|Theorem]]
-(page 1): for nonzero rationals q = q_1/q_2 and z with |q| > 1 and
+(pages 1–2): for nonzero rationals q = q_1/q_2 and z with |q| > 1 and
 q_1, q_2 ∈ Z, if γ = log|q_2|/log|q_1| < γ_0 = (3 − √5)/2 then T_q(z) is
 irrational, and for every ε > 0 there is b_0(ε) with
 |T_q(z) − a/b| > |b|^{−1 − (√5−1)/(2(γ_0−γ)) − ε} for all integers a, b
@@ -88,10 +88,10 @@ hypothesis γ < γ_0 = 0.381966… is expected to be removable but open,
 that Szász's method "requires the condition γ < 1/3 (which is worse,
 since 1/3 < γ_0) corresponding to the simpler choice β = 0", that
 β = (√5 − 1)/2 is optimal for this construction, the transcendence of
-T_q(q^k) for algebraic q via Nesterenko's theorem, the functional
-equation T_q(z) = 1 + z T_q(z/q) as an instance of Mahler's general
-problem outside the reach of Mahler's method, and the closed form
-C_k(q) = (−1)^k [n choose k]_q q^{k(k+1)/2}.
+T_q(q^k) for algebraic q with |q| > 1 and integer k via Nesterenko's
+theorem, the functional equation T_q(z) = 1 + z T_q(z/q) as an instance
+of Mahler's general problem outside the reach of Mahler's method, and the
+closed form C_k(q) = (−1)^k [n choose k]_q q^{k(k+1)/2}.
 
 The corpus consumes the construction as algebra and the theorem as a
 window, never the theorem as a 2-adic statement:

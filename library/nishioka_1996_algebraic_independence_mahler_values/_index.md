@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-22T06:37:01Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:52:15Z
 ---
 
 # Nishioka (1996): algebraic independence of Mahler functions and their values
@@ -30,7 +30,7 @@ updated: 2026-10-05T06:03:24Z
 Kumiko Nishioka, *Algebraic independence of Mahler functions and their
 values*, Tôhoku Mathematical Journal **48** (1996), no. 1, 51–70. DOI
 [10.2748/tmj/1178225412](https://doi.org/10.2748/tmj/1178225412). The
-first page prints the running head "Tôhoku Math. J. 48 (1996), 51-70",
+first page prints the running head "Tôhoku Math. J. 48 (1996), 51–70",
 the dates "Received September 21, 1994, revised March 9, 1995" and the
 abstract; the last page gives the author's address at Keio University,
 Yokohama. The held file is the publisher's PDF on Project Euclid, fetched

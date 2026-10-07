@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:42:03Z
 ---
 
 # Theorem 1.1: finiteness with few descents
@@ -23,7 +23,7 @@ There are only finitely many such cycles satisfying
 
     delta(Gamma) < 2 log |Gamma|.
 
-Here log is the natural logarithm. The source domain is odd integers, including negative ones; “descending” is the defined exponent condition, not an added real-order inequality. Cycles are counted as cyclic orbits. The number `|Gamma|` counts odd terms, whereas the corresponding shortcut-map period is the sum of the k(x).
+Here log is the natural logarithm: page 181 does not say so, but the proof's constant `gamma = 1 - 2 log theta = 0.0788...` with `theta = log_2 3` (page 185) holds only for the natural logarithm, and the print writes `log_2` where it means base two. The source domain is odd integers, including negative ones; “descending” is the defined exponent condition, not an added real-order inequality. Cycles are counted as cyclic orbits. The number `|Gamma|` counts odd terms, whereas the corresponding shortcut-map period is the sum of the k(x).
 
 ## Proof and use
 

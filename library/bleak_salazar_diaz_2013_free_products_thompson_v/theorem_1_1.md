@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:53:02Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:42:03Z
 ---
 
 # Theorem 1.1: free products of groups in the class A embed in V
@@ -58,10 +58,12 @@ In the corpus,
 ambient_class_transposition_sandwich lead]] consumes the instance
 K_1 = K_2 = Z: F_2 = Z * Z embeds in V, hence in CT_{2,3}(Z) through
 Kohl's identification CT_2(Z) = V, so the ambient class-transposition
-group is non-amenable. Cautions: the paper itself files the free
-subgroups of V as an obvious, previously observed fact rather than as
-its contribution, so a consumer citing it for F_2 in V cites Theorem 1.1
-at that instance and not a result the paper claims; the identification
-of CT_2(Z) with V is Kohl's; and Theorem 1.2 warns that free products
-in V cannot be chosen indiscriminately (Z^2 * Z does not embed). No
-claim consumes the theorem.
+group is non-amenable. Cautions: the introduction (page 1) files the
+free subgroups of V as an obvious, previously observed fact rather than
+as the paper's contribution, although the arXiv abstract counts the
+countable non-abelian free groups among the free products it shows
+embed in V, so a consumer citing it for F_2 in V cites Theorem 1.1 at
+that instance; the identification of CT_2(Z) with V is Kohl's; and
+Theorem 1.2 warns that free products in V cannot be chosen
+indiscriminately (Z^2 * Z does not embed). No claim consumes the
+theorem.

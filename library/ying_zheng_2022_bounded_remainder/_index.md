@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T18:13:31Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:07:46Z
 ---
 
 # Ying–Zheng (2022): one-sided boundedness of the local discrepancy
@@ -79,7 +79,7 @@ disconnected. § 2 (pages 3–5) describes the path: Lemma 2.1 (one point
 (the case k | q_n: D_{q_n} = 0 and D_{lq_n + j} = D_j), Proposition 2.3
 (the case k ∤ q_n, n even) and Corollary 2.4; § 3 (pages 6–8) proves
 the convergent criterion (1) ⟺ (2); § 4 (pages 8–12) the partial
-quotient criterion through type-k tuples; § 5 (pages 12–14) the
+quotient criterion through type-k tuples; § 5 (pages 12–15) the
 topology. Nothing past Theorem 1.2 is consumed.
 
 The corpus consumes Theorem 1.2 once, on a research route at tier 0.

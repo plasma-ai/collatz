@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:53:02Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:42:03Z
 ---
 
 # Bleak–Salazar-Díaz (2013): free products in Thompson's group V
@@ -75,7 +75,7 @@ isomorphism, passing to subgroups, and taking the direct product of any
 finite member with any member.
 [[bleak_salazar_diaz_2013_free_products_thompson_v/theorem_1_1|Theorem
 1.1]] (page 1): if K_1, K_2 in A are non-trivial groups, then K_1 * K_2
-is in FPV. The paper then lists "some previously observed consequences":
+is in FPV. The paper then lists "previously observed consequences":
 V contains embedded copies of all the countable non-abelian free groups,
 "an obvious fact", and of PSL(2, Z) = Z_2 * Z_3 through T. Theorem 1.2
 (page 2): Z^2 * Z does not embed in FPV, that is, not in V, although V
@@ -107,9 +107,11 @@ Salazar-Diaz", and the
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|gt_tarski_side
 lead]] restates the containment without naming the paper. The attribution to
 carry: F_2 = Z * Z is Theorem 1.1 at K_1 = K_2 = Z, since Z is in A, but the
-paper presents the free subgroups of V as a previously observed, obvious
-consequence rather than as its result, and the published abstract lists the free
-group on two generators among the demonstrative subgroups directly; the
+introduction (page 1) presents the free subgroups of V as a previously
+observed, obvious consequence rather than as the paper's result, even though
+the arXiv abstract counts the countable non-abelian free groups among the free
+products it shows embed in V, and the published abstract lists the free group
+on two generators among the demonstrative subgroups directly; the
 identification CT_2(Z) = V is Kohl's and is not in this paper.
 
 **Read status: claims checked, in the arXiv version only.** The
@@ -121,6 +123,12 @@ demonstrative groups (page 9) were read in the text layer. No proof is
 verified, and the version of record, with its differently phrased
 abstract, is unread. The sandwich's paraphrase is supported by Theorem
 1.1 at K_1 = K_2 = Z, with the attribution nuance recorded above.
+
+Disclosure: on 2026-10-07 the attribution note was corrected to record that the
+arXiv abstract counts the countable non-abelian free groups among the free
+products the paper shows embed in V, so a consumer that reads the paper as
+filing F_2 in V only as a previously observed fact, not as its result, may
+revisit that reading.
 
 ## Extracted result
 

@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T06:27:32Z
 ---
 
 # research/g2_divergence/zeta/truncated_explicit_formula_l440/doors/middle_range_decay
@@ -70,7 +70,7 @@ convolutions]] (a criterion characterizing singular against absolutely
 continuous for every unbiased Bernoulli convolution, by one-sided
 approximation from finite sets of algebraic units, not a decision
 procedure; singularity at the reciprocals of quartic Salem numbers and of
-a degree-31 non-Pisot unit).
+the non-Pisot real root of an explicit degree-31 polynomial).
 Both are claims checked at most, proofs not verified. Neither touches the
 gap: this door needs power savings on the equidistribution of the class
 representatives x_d(V) mod 2^j over the 2^A branch words in the regime

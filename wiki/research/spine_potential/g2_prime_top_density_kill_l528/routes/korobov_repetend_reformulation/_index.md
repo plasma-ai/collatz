@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T20:12:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T06:27:32Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation
@@ -198,8 +198,8 @@ Theory 143 (2014) 224–231 (DOI 10.1016/j.jnt.2014.04.010) — full text
 closed when this rider was written, after a genuine multi-channel
 sweep (no preprint exists), and since filed on
 [[../library/shparlinski_2014_exponential_functions_prime_power/_index|its
-card]] (publisher's open-archive PDF, claims checked there for Theorems
-1–4 and Corollary 5; its Theorems 1 and 2 are on pages 226–227), against
+card]] (publisher's PDF, claims checked there for Theorems 1–4 and
+Corollary 5; its Theorems 1 and 2 are on pages 226–227), against
 which the reconstruction that follows was not redone; reconstructed at quantifier level with every clause
 marked reconstructed-vs-sourced: the sourced statement is the
 anchor-uniform

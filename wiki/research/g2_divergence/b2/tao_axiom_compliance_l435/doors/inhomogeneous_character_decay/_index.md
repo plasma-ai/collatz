@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T06:27:32Z
 ---
 
 # research/g2_divergence/b2/tao_axiom_compliance_l435/doors/inhomogeneous_character_decay
@@ -67,7 +67,7 @@ arithmetic classification and non-Pisot singularity of Bernoulli
 convolutions]] (a criterion characterizing singular against absolutely
 continuous for every unbiased Bernoulli convolution, not a decision
 procedure; singularity at the reciprocals of quartic Salem numbers and of
-a degree-31 non-Pisot unit).
+the non-Pisot real root of an explicit degree-31 polynomial).
 Both are claims checked at most, proofs not verified. Neither proves a
 character-sum or Fourier-decay estimate at 3-adically complex frequencies:
 the dimension paper asserts dimension "without an assertion of absolute

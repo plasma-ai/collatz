@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T06:27:32Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count
@@ -54,9 +54,10 @@ prime-field coset; it does NOT apply with a composite integer
 substituted for p.
 
 **Card reading (form and locator cautions).** The display above is the
-abstract's form (|G ∩ I|, (1 + o(1)), |R| < (...) p^{o(1)}, "arithmetic
-progression I ⊂ F_p"); the printed Theorem 1 (Russian original, p. 60)
-reads: for any x_0 in F_p^* and any fixed eps > 0,
+abstract's form (|G ∩ I|, (1 + o(1)), |R| < (...) p^{o(1)}, an
+arithmetic progression I ⊂ F_p -- the abstract's phrase in the card's
+translation from the Russian); the printed Theorem 1 (Russian
+original, p. 60) reads: for any x_0 in F_p^* and any fixed eps > 0,
 |x_0 G ∩ I| = (1 + O(p^{-eps/2})) |G||I|/p + O(R) with
 R = (|I|^{1/2} + |G|^{1/2} + |I|^{1/2} |G|^{3/8} p^{-1/8}) p^eps, I an
 interval {L+1, ..., L+N} mod p of N < p elements and p a large prime --

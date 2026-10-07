@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T06:27:32Z
 ---
 
 # research/wall/foundations/golden_mean_conjugacy_l30/leads/matthews_cousin_falsifiers
@@ -64,8 +64,8 @@ a.e.-transfer instruments is conjectural: the believed-divergent
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_index|L31]];
 the cousin contrast on
 [[theory/wall/foundations/L155_bounded_inventory_collapse/_index|L155]]).
-A proved divergent cousin trajectory with provably non-generic
-distribution is strictly sharper: the falsifier fires as a theorem,
+A proved divergent cousin trajectory whose residue frequency provably
+has no limit is strictly sharper: the falsifier fires as a theorem,
 not a belief. It hardens
 [[theory/wall/foundations/L30_golden_mean_conjugacy/_index|L30]]'s own
 quarantine -- clause (v)'s discipline that no shift-side statistic
@@ -80,8 +80,8 @@ the "no" side of
 [[research/wall/foundations/divergence_dichotomy_l29/doors/lambda_meets_z_plus/_index|L29's
 dormant lambda_meets_z_plus door, whose no-instance wants a
 consistent model of a divergent orbit whose odd terms escape every
-fixed residue tower]] -- a provably divergent trajectory with
-provably non-uniform residue behavior is exactly the kind of model
+fixed residue tower]] -- a provably divergent trajectory whose
+residue frequency provably has no limit is exactly the kind of model
 that freedom needs, transplanted from F_q[x]. Navigation only: the
 setting differs, the door stays dormant under its own law, and
 nothing here answers its question.
@@ -105,6 +105,5 @@ both PDFs are held on their cards; read the divergent-trajectory
 constructions (Matthews-Leigh, Examples 1 and 2, pages 275-278).
 Then file with a falsifier table -- each in-corpus a.e.-grade
 instrument against whether it distinguishes the cousins. Kill
-condition: if the cousins' non-generic
-distribution depends on features the charter map provably lacks,
-record that instead.
+condition: if the cousins' non-convergent residue frequency depends
+on features the charter map provably lacks, record that instead.

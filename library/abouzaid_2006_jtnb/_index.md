@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:43:05Z
 ---
 
 # Abouzaid (2006): Lucas and Lehmer numbers without primitive divisor
@@ -160,9 +160,9 @@ card records the same absence, and Theorem 1.4 for n > 30, the pair is
 n-defective for no n ≥ 2, as the remark states. The
 [[../wiki/research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder/_index|bhv_primitive_ladder
 door]] names "Bilu-Hanrot-Voutier 2001 (with Abouzaid 2006's
-corrections)" as the strongest classical primitive-divisor machinery
-and walls its transport to the coprime directions; it consumes no
-statement of this paper.
+corrections to the small-index tables)" as the strongest classical
+primitive-divisor machinery and walls its transport to the coprime
+directions; it consumes no statement of this paper.
 
 **Read status: claims checked.** The definitions and the program of
 pages 299–301, the coordinates and restrictions (3.1)–(3.3) of pages

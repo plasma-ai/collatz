@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:27:32Z
 ---
 
 # dynamics_rigidity
@@ -51,7 +51,7 @@ arithmetic classification]] claims a singular-versus-absolutely-continuous
 criterion for every unbiased Bernoulli convolution by one-sided
 approximation from finite sets of height-one algebraic units, and
 singularity at the reciprocals of every quartic Salem number in (1, 2) and
-of one degree-31 non-Pisot unit.
+of the non-Pisot real root of one explicit degree-31 polynomial.
 
 The transfer gap is the same for both. The results are archimedean: they
 concern real measures and the Hausdorff dimension or Lebesgue type of a

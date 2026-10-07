@@ -6,14 +6,14 @@ desc: |
   convolution is singular exactly when λ is approximated from above (by
   targets r with λ < r ≤ λ + 4^(-n)) by retained real algebraic units of
   height one (Theorem 2.1); singularity at the reciprocal of every quartic
-  Salem number in (1, 2) (Theorem 5.1) and at the reciprocal of a degree-31
-  non-Pisot unit (Theorem 6.1). Unrefereed release preprint; claims checked,
-  proofs unverified. Real measures, measure type only, no decay rate.
+  Salem number in (1, 2) (Theorem 5.1) and at the reciprocal of the non-Pisot
+  real root of an explicit degree-31 polynomial (Theorem 6.1). Unrefereed
+  release preprint; claims checked, proofs unverified.
 tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T00:41:07Z
+updated: 2026-10-07T05:52:15Z
 ---
 
 # OpenAI (2026): Arithmetic classification and non-Pisot singularity for Bernoulli convolutions
@@ -65,28 +65,31 @@ each contain at least j(2r)^n vectors of W_n(r; d) (display (2.2)). All of
 these are finite objects defined by polynomial arithmetic and exact
 algebraic comparison alone. Logarithms are natural unless a base is named,
 and every decimal constant in the paper's estimates denotes an exact
-rational (page 3).
+rational (pages 2–3).
 
 Results. Theorem 2.1 (Arithmetic criterion, page 3): with
 C = (0, 1/2) ∪ [(1/2, 1) ∩ ⋃_{d≥2} ⋂_{j≥1} limsup_{n→∞}
 ⋃_{r∈R_*(n,d,j)} [r − 4^{−n}, r)] (display (2.3)), ν_λ is singular if and
 only if λ ∈ C and absolutely continuous if and only if λ ∉ C, for every
 λ ∈ (0, 1), and liminf in place of limsup defines the same set. The paper
-stresses (page 3) that this is an infinite one-sided approximation
-condition and "does not supply a finite decision procedure for arbitrary
-real inputs". Section 4 (pages 10–11) recovers the classical classes through
-the criterion: Garsia's absolutely continuous parameters, 1/β ∉ C when
-β ∈ (1, 2) is an algebraic integer of absolute norm 2 all of whose
-conjugates have modulus greater than 1 (Proposition 4.1), and Erdős's
-singular reciprocal Pisot parameters, 1/β ∈ C for every Pisot β ∈ (1, 2)
-(Proposition 4.2). Theorem 5.1 (page 12): for every Salem number β ∈ (1, 2)
+stresses (pages 1 and 3) that this is an infinite one-sided approximation
+condition, not a membership algorithm, and that the theorem "does not
+supply a finite decision procedure for arbitrary real inputs". Section 4
+(pages 10–11) recovers the classical classes through the criterion:
+Garsia's absolutely continuous parameters, 1/β ∉ C when β ∈ (1, 2) is an
+algebraic integer of absolute norm 2 all of whose conjugates have modulus
+greater than 1 (Proposition 4.1, page 10), and Erdős's singular reciprocal
+Pisot parameters, 1/β ∈ C for every Pisot β ∈ (1, 2) (Proposition 4.2,
+page 11). Theorem 5.1 (page 12): for every Salem number β ∈ (1, 2)
 of degree four, ν_{1/β} is singular with respect to Lebesgue measure,
 although by Salem's theorem its Fourier transform tends to zero;
 Corollary 5.4 (page 17) names two such parameters, the real roots
 β_1, β_2 > 1 of x^4 − x^3 − x^2 − x + 1 and x^4 − 2x^3 + x^2 − 2x + 1.
 Theorem 6.1 (page 18): the polynomial
-p(t) = t^31 − 2t^30 + Σ_{j=0}^{9} (t^{3j+1} − t^{3j}) has a unique real root
-β ∈ (1.8392, 1.8393), β is not a Pisot number, and ν_{1/β} is singular;
+p(t) = t^31 − 2t^30 + Σ_{j=0}^{9} (t^{3j+1} − t^{3j}) (display (6.1),
+page 17) has a unique real root β ∈ (1.8392, 1.8393), β is not a Pisot
+number, and ν_{1/β} is singular; the paper states the polynomial's degree,
+not the root's, and makes no irreducibility claim;
 Proposition 6.2 (page 18) locates the other roots outside the unit circle
 as one conjugate pair α, ᾱ with 1.0002089 < |α|^2 < 1.0002094, all
 fourteen remaining pairs having modulus below 0.994.
@@ -108,7 +111,7 @@ Theorem 6.1 counts word vectors in a lattice whose expanding volume grows
 slightly faster than β^N and beats that excess with a positive
 trigonometric product that has bounded integral but grows exponentially on
 typical words; a finite-state description of nearly cancelling frequencies
-controls the integral, and Appendix A (pages 25–34) gives a rational
+controls the integral, and Appendix A (pages 25–35) gives a rational
 certificate for the root enclosures and the moment inequalities, stated so
 that it does not depend on the accompanying script.
 What the paper does not claim: any dimension statement, any Fourier-decay
@@ -122,11 +125,15 @@ Section 2 (displays (2.1)–(2.3)), Lemma 2.2, Propositions 4.1 and 4.2,
 Theorem 5.1, Corollary 5.4, Theorem 6.1 and Proposition 6.2, read clause by
 clause in the converter's reading copy and confirmed on the page images of
 the held PDF for Section 2 through Theorem 2.1 and Lemma 2.2 (pages 3–4),
-Theorem 5.1 (page 12), Corollary 5.4 (page 17) and Theorem 6.1 with
-Proposition 6.2 (page 18); the abstract and introduction (pages 1–3) were
-read in the reading copy, and the statements of Propositions 3.2 and 3.5
-and the quantifier matching that closes Section 3 were read there as
-architecture.
+Propositions 4.1 and 4.2 (pages 10–11), Theorem 5.1 (page 12),
+Corollary 5.4 (page 17) and Theorem 6.1 with Proposition 6.2 (page 18); the
+abstract and introduction (pages 1–3) were read in the reading copy, and
+the statements of Propositions 3.2 and 3.5 and the quantifier matching that
+closes Section 3 were read there as architecture.
+Correction of 2026-10-07: the description of Theorem 6.1's parameter as a
+degree-31 non-Pisot unit was replaced by the print's wording, the non-Pisot
+real root of an explicit degree-31 polynomial, since the paper states the
+polynomial's degree and not the root's.
 The proofs of Sections 2–6 and the appendix certificate are not verified,
 and the accompanying script was not run. The reading copy numbers results
 consecutively (Theorem 1, Theorem 11, Corollary 14, Theorem 15) where the

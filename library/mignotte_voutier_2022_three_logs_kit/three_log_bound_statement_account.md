@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-13T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:52:15Z
 ---
 
 # mignotte_voutier_2022_three_logs_kit/three_log_bound_statement_account
@@ -225,20 +225,20 @@ Let $\rho\ge2$ be a real number. Suppose that
 
 $$
 \left(\frac{KL}{2}+\frac{L}{2}-0.37K-2\right)\log\rho
-\ge (D+1)\log N+gL(a_1R+a_2S+a_3T)
-   +\frac{2D(K-1)\log b}{3}.
+\ge (\mathcal D+1)\log N+gL(a_1R+a_2S+a_3T)
+   +\frac{2\mathcal D(K-1)\log b}{3}.
 \tag{2.8}
 $$
 
 where
 
 $$
-a_i\ge\rho|\log\alpha_i|-\log|\alpha_i|+2D\mathrm h(\alpha_i)
+a_i\ge\rho|\log\alpha_i|-\log|\alpha_i|+2\mathcal D\mathrm h(\alpha_i)
 \qquad\text{for }i=1,\ 2,\ 3.
 $$
 
 Put $\mathcal V=\sqrt{(R_1+1)(S_1+1)(T_1+1)}$.
-If, for some positive real $\chi$,
+If, for some positive real number $\chi$,
 
 $$
 (R_1+1)(S_1+1)(T_1+1)
@@ -331,10 +331,10 @@ regions of this edition, not to the rest of the paper or the literature.
 | $g,G_i,d_i,b_i',b_i'',\beta_i,\lambda_i,\eta_0,\zeta_0,b$ | Direct definitions and relations in (2.2)–(2.5), page 4. | Calling (2.5) “lowercase $b$” identifies its typography; it does not identify it with a corpus coefficient or compute it. |
 | $\Delta,r_j,s_j,t_j,M_1,M_2,M_3$ | (2.6) and its continuation, pages 4–5, specify the determinant, index domains and sums. | These are ancillary notation transcriptions, not a determinant argument. The calligraphic $\mathcal M$ of (2.15) is separately defined there. |
 | $w$ | Theorem 2.1 defines it as the maximal order of a root of unity in $\mathbb Q(\alpha_1,\alpha_2,\alpha_3)$. | No maximal order is calculated here. |
-| $D$ and the field convention | The theorem uses $D$. Footnote 1 says “If $D$ is the degree of this number field”; the referenced field is written $\mathbb Q(\alpha_1,\alpha_2,\alpha_3)$. | There is no separate definition of $D$ in sections 2.1–2.2 or in the theorem body. The selected regions do not spell out the field construction or a degree normalization. Preserve the footnote's conditional wording; do not silently insert a different or normalized degree. |
+| $\mathcal D$, $D$ and the field convention | The theorem prints a calligraphic $\mathcal D$ in (2.8) and in the $a_i$ inequalities. Footnote 1 says “If $D$ is the degree of this number field” in an italic $D$; the referenced field is written $\mathbb Q(\alpha_1,\alpha_2,\alpha_3)$. | There is no separate definition of $\mathcal D$ or $D$ in sections 2.1–2.2 or in the theorem body, and the selected regions do not identify the two symbols with each other. They do not spell out the field construction or a degree normalization. Preserve the footnote's conditional wording; do not silently insert a different or normalized degree. |
 | $\mathrm h(\alpha_i)$ | It occurs in the displayed lower requirement on $a_i$, page 5. | No definition of $\mathrm h$, height convention or height normalization is explicit in the selected regions. This is a necessary unresolved convention; no remembered height formula is supplied. |
 | $a_i$ | The theorem prints its three inequalities for $i=1,2,3$. | It gives no separate domain or quantifier sentence for $a_i$ there. The account retains the inequalities rather than adding such a sentence as source text. |
-| $R_i,S_i,T_i,\rho,\chi,\mathcal V,\Lambda',\mathcal M,u_i$ | Theorem 2.1 gives the nine positive rational integer parameters, real $\rho\ge2$, existential positive real $\chi$, displayed definitions, and existential integer $u_i$ with the relation, gcd and bounds. | Their order and logical connectors are retained; no parameter is selected and neither exceptional alternative is excluded. |
+| $R_i,S_i,T_i,\rho,\chi,\mathcal V,\Lambda',\mathcal M,u_i$ | Theorem 2.1 gives the nine positive rational integer parameters, real $\rho\ge2$, existential positive real number $\chi$, displayed definitions, and existential integer $u_i$ with the relation, gcd and bounds. | Their order and logical connectors are retained; no parameter is selected and neither exceptional alternative is excluded. |
 | $\operatorname{Card}$ and unindexed $r,s,t$ in (2.10)–(2.11) | The displays use $\operatorname{Card}$ and the printed inequality ranges. Section 2.2 separately gives integer domains for the indexed $r_j,s_j,t_j$. | “Cardinality conditions” is an explanatory label. The theorem displays do not separately state a domain for unindexed $r,s,t$; no silent domain insertion is made. |
 | Other standard notation | The source uses $\mathbb Q,\mathbb Z,\gcd,\det$, binomial/factorial notation, absolute values, real/imaginary parts, $\exp$ and $\pi$ without a full glossary. Footnote 1 explicitly names $\varphi$ as the Euler totient function. | This page transcribes that notation and does not manufacture a formal foundational glossary. |
 | Source-stated relations | Section 2.1's logarithm-independence and rearrangement assertions, section 2.2's counts and displayed relations, and footnote 1's consequences are recorded above. | Reading their wording does not independently establish them. |

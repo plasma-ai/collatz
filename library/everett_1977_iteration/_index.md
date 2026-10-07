@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:33:58Z
 ---
 
 # Iteration of the number-theoretic function
@@ -202,8 +202,9 @@ records; no consumer was changed.
 3. L9's hook to this card said its Theorem 2 was "located and unread"; that
    was the card's state when L9 was woven. The read status above supersedes
    it, and the hook now reads "its Theorem 2 claims checked at page 45".
-4. L582 prints the title without the hyphen of "Number-Theoretic"; the print
-   hyphenates it in the title and the running heads.
+4. L582 cited the title without the hyphen of "Number-Theoretic"; the print
+   hyphenates it in the title and the running heads, and L582 now carries
+   the hyphen.
 
 **Unread.** The proof of Theorem 1 (pages 43–44) and the proof of Theorem 2
 (pages 44–45) are not verified; the four pages contain nothing else, and the

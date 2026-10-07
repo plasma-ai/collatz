@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:59:59Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:07:46Z
 ---
 
 # Theorem 3.10: no natural matrix interpretations for the unary system
@@ -52,9 +52,9 @@ Footnote 8 (page 16): the theorem holds for Z^rev with
 J = {◇#h11 → ◇#s11, ◇#1h → ◇#11t} in place of I. The direct form is
 Theorem 3.8 (page 15): for Σ = {1, ◇, h, s, t}, no collection of natural
 matrix interpretations of any dimension satisfying the requirements for
-an extended monotone Σ-algebra decreases strictly on one rule of Z and
-weakly on the remaining rules. Neither statement appears in the CADE
-version, whose numbered results are Theorems 1–7.
+an extended monotone Σ-algebra decreases strictly on at least one rule
+of Z and weakly on the remaining rules. Neither statement appears in the
+CADE version, whose numbered results are Theorems 1–7.
 
 ## Proof and use
 
@@ -65,13 +65,15 @@ page 15. The proof (page 16) represents an integer k by the string
 ◇#h1^k◇, extracts an N-rational sequence g(k) = uᵀD_1^k w from the linear
 interpretations of Theorem 3.7, uses the derivation
 ◇#h1^{8n+1}◇ →* ◇#h1^{9n+2}◇ (both rules of I applied at the left end) to
-force g(8n + 1) > g(9n + 2) for all n, and contradicts Corollary 3.6
-(Berstel's theorem on N-rational sequences); it was located, not checked.
+force g(8n + 1) > g(9n + 2) for all n, and contradicts Corollary 3.6 (a
+consequence of Berstel's theorem on N-rational sequences); it was
+located, not checked.
 
 Scope, as printed. The exclusion concerns natural matrix interpretations
 (not arctic ones) and the unary systems Z and Z^rev; page 17 states that
-the argument "appears not to apply" to the mixed-base system T because no
-single matrix carries the sequence of representations, and the
+the arguments proving Theorems 3.8 and 3.10 "also appear not to apply to
+the alternative system", the mixed-base system T, because no single
+matrix carries the sequence of representations, and the
 conference version's future-work section (CADE copy page 15) lists the
 nonexistence of matrix or arctic interpretations for T as open. In the
 corpus,

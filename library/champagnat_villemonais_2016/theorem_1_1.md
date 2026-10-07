@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:41:54Z
 ---
 
 # Theorem 1.1: Assumption (A) and the explicit uniform exponential bound
@@ -67,10 +67,14 @@ sections" (page 3): the detailed version is
 
 **Read status: claims checked; proof not read.** The setting,
 Assumption (A) and the theorem were read on the page image of arXiv v2
-page 2 and compared with v1 page 2, where they read identically apart
-from the added clause on exponential uniform convergence after (1.1).
-The proof is that of Theorem 2.1 in Sections 5.1–5.2 (v2 pages 29–38),
-not read. The published PTRF version was not inspected.
+page 2 and compared with v1 page 2. Assumption (A) and the theorem read
+identically; the setting differs in three places: v2 adds the clause on
+exponential uniform convergence after (1.1), writes "unique" where v1
+writes "universal" before "quasi-limiting distribution", and states the
+almost-sure absorption as τ_∂ < ∞ P_x-a.s. for all x ∈ E where v1
+writes τ_∂ < ∞ a.s. without the quantifier over x. The proof is that of
+Theorem 2.1 in Sections 5.1–5.2 (v2 pages 29–38), not read. The
+published PTRF version was not inspected.
 
 Use. This is the statement the research pages call "the
 Champagnat–Villemonais (A1)/(A2) import":
@@ -78,7 +82,7 @@ Champagnat–Villemonais (A1)/(A2) import":
 intends to apply it to a conditioned walk modulo p once a
 "block-Doeblin lemma" supplies (A1) and (A2), reading the bound (1.2)
 as uniform convergence to the quasi-stationary distribution at a horizon
-of order (log p)^2; that lemma is posed there as an obligation, not
+of order log p; that lemma is posed there as an obligation, not
 established.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|deficit_correlation_closure]]
 names (A1) as a minorization and (A2) as survival-comparability. Both

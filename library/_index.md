@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T01:58:43Z
+updated: 2026-10-07T06:37:38Z
 ---
 
 # library
@@ -154,8 +154,8 @@ natural boundary at the unit circle) for dynamical zeta functions of compact
 group automorphisms.
 
 [[bennett_2001_pillai_exponential_equations/_index|bennett_2001_pillai_exponential_equations/]]: Bennett (2001): Pillai's equation a^x - b^y = c has at most two solutions
-for fixed a, b, c -- the sharpest published constants on the |2^a - 3^b|
-gap.
+in positive integers x, y for fixed a, b >= 2 and nonzero c, with explicit
+one-solution ranges for large c, small c and prime a.
 
 [[beresnevich_leong_2017_inhomogeneous_shifted/_index|beresnevich_leong_2017_inhomogeneous_shifted/]]: Beresnevich–Leong (2017, arXiv preprint): explicit upper bounds for
 the sums of 1/{n alpha - gamma} and 1/||n alpha - gamma|| over
@@ -937,9 +937,9 @@ over very small subgroups (the BGK original is reference-only).
 convolution is singular exactly when λ is approximated from above (by
 targets r with λ < r ≤ λ + 4^(-n)) by retained real algebraic units of
 height one (Theorem 2.1); singularity at the reciprocal of every quartic
-Salem number in (1, 2) (Theorem 5.1) and at the reciprocal of a degree-31
-non-Pisot unit (Theorem 6.1). Unrefereed release preprint; claims checked,
-proofs unverified. Real measures, measure type only, no decay rate.
+Salem number in (1, 2) (Theorem 5.1) and at the reciprocal of the non-Pisot
+real root of an explicit degree-31 polynomial (Theorem 6.1). Unrefereed
+release preprint; claims checked, proofs unverified.
 
 [[openai_2026_deterministic_quasipolynomial_mean_payoff_games/_index|openai_2026_deterministic_quasipolynomial_mean_payoff_games/]]: A deterministic algorithm computing the zero-threshold winning set of a
 finite mean-payoff game with signed binary weights in 2^(O((log(L+2))^2))
@@ -1183,8 +1183,8 @@ Corollary 5 claims checked; proofs unread.
 [[simons_2005_no_two_cycles/_index|simons_2005_no_two_cycles/]]: Historical two-cycle exclusion preceding the general m-cycle literature.
 
 [[simons_de_weger_2010_mcycles_bounds/_index|simons_de_weger_2010_mcycles_bounds/]]: Simons-de Weger (2010, v1.44): bounds for m-cycles of the 3n+1 problem --
-the refereed application whose Lemma 12 proof consumes Rhin's proposition
-with the height-over-(u1, u2) convention.
+the authors' revision of a refereed paper whose Lemma 12 proof consumes
+Rhin's proposition with the height-over-(u1, u2) convention.
 
 [[slater_1967_pcps/_index|slater_1967_pcps/]]: Slater (1967), Gaps and steps for the sequence n theta mod 1, Proc.
 Cambridge Philos. Soc. 63, 1115-1123: no copy held, nothing read
@@ -1296,9 +1296,9 @@ on the unit interval (Section 3, Theorem 3.5); the Wirsching DM148
 check L564's walk_prior_art_docket lead owes. Publisher's open-archive
 PDF held; claims checked.
 
-[[wu_2000_linear_independence_thesis/_index|wu_2000_linear_independence_thesis/]]: Wu (2000): doctoral thesis (dir. Rhin) with the complete formal statement of
-Rhin's proposition (p. 82, Prop. III-1.1) -- the primary printed source for
-the |Lambda| >= H^(-13.3) measure.
+[[wu_2000_linear_independence_thesis/_index|wu_2000_linear_independence_thesis/]]: Wu (2000): doctoral thesis (dir. Rhin) restating Rhin's proposition in full
+(p. 82, Prop. III-1.1) -- a printed corroboration of the
+|Lambda| >= H^(-13.3) measure beside the held primary, Rhin (1987).
 
 [[wu_2003_linear_independence_logs/_index|wu_2003_linear_independence_logs/]]: Wu (2003): explicit linear independence measures for 1, log 2, log 3, log 5
 -- usable numeric exponents for lower-bounding |a log 2 - b log 3|.

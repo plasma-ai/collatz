@@ -40,7 +40,7 @@ lean: Collatz.L582.claim
 depends_on:
   - L260
 created: 2026-07-29T21:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T06:27:32Z
 ---
 
 # theory/g2_divergence/div/L582_finite_word_convergent_completion
@@ -147,8 +147,8 @@ warrants no tier 1 either. The card asserts no tier of its own.
   non-author fidelity audit (fidelity-confirmed;
   `evidence/verify/fidelity_report.md`) are retained.
 - [ ] **Survey debt:** the parity-vector completion literature
-  (Terras 1976, Everett 1977 — "Iteration of the number theoretic
-  function f(2n) = n, f(2n+1) = 3n+2", Adv. Math. 25 (1977) 42–45 —
+  (Terras 1976, Everett 1977 — *Iteration of the number-theoretic
+  function f(2n)=n, f(2n+1)=3n+2*, Adv. Math. 25 (1977) 42–45 —
   and Lagarias's surveys) read before any novelty language is added
   here or at any consumer.
 

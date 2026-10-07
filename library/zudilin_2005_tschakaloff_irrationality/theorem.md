@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:29:19Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:17:20Z
 ---
 
 # Theorem: irrationality and measure for Tschakaloff values
@@ -23,9 +23,10 @@ updated: 2026-10-05T06:03:24Z
 T_q(z) = Σ_{n≥0} z^n q^{−n(n−1)/2}, display (1) on page 1, convergent in
 the whole complex plane when |q| > 1.
 
-**Theorem** (page 1, the note's only theorem, unnumbered). Let
-q = q_1/q_2 and z be non-zero rational numbers, where |q| > 1 and
-q_1, q_2 ∈ Z. Suppose that the non-negative number
+**Theorem** (pages 1–2, the note's only theorem, unnumbered; its last
+clause, the range of a and b, opens page 2). Let q = q_1/q_2 and z be
+non-zero rational numbers, where |q| > 1 and q_1, q_2 ∈ Z. Suppose that
+the non-negative number
 
     γ = log |q_2| / log |q_1|
 
@@ -74,5 +75,5 @@ and
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/cut_criterion_wall/_index|cut_criterion_wall]]
 call the golden window, with Szász's γ < 1/3 as the β = 0 slice.
 Cautions: the theorem is stated at the Archimedean place for rational
-q and z only; the measure is ineffective in b_0(ε); and the exponent
+q and z only; the print gives no explicit b_0(ε); and the exponent
 degrades without bound as γ → γ_0.

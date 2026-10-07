@@ -15,7 +15,7 @@ license:
   yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf: CC-BY-4.0
   yolcu_aaronson_heule_2021_automated_collatz_cade.pdf: CC-BY-4.0
 created: 2026-09-09T17:59:59Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:07:46Z
 ---
 
 # Yolcu–Aaronson–Heule (2021/2023): an automated approach to Collatz
@@ -88,7 +88,7 @@ notice.
   Locators read "arXiv page n" and use the arXiv v3 numbering.
 
 The versions number their statements differently (CADE Theorems 1–7;
-arXiv v3 Theorems 2.6–4.10), and the long version contains results the
+arXiv v3 Theorems 2.6–4.10 and C.2), and the long version contains results the
 conference version does not (the nonexistence theorems of its §3.1.1).
 Every statement below names the version it was read in.
 
@@ -108,10 +108,11 @@ rules over {1, ◇, h, s, t} (arXiv Example 3.1, page 13), with Theorem
 terminating if and only if the Collatz conjecture holds. Section 3.1.1
 (long version only) proves that natural matrix interpretations cannot
 remove a rule of Z: Definition 3.4 (N-rational sequences), Theorem 3.5
-(Berstel), Corollary 3.6 (no N-rational sequence has x_{8n+1} > x_{9n+2}
-for all n), Theorem 3.7 ([EWZ08, Theorem 6], affine to linear), Theorem
-3.8 (page 15, extended monotone algebras, rules of Z), and, after the
-dependency-pair transformation, Lemma 3.9 and
+(a consequence of Berstel's theorem), Corollary 3.6 (no N-rational
+sequence has x_{8n+1} > x_{9n+2} for all n), Theorem 3.7 ([EWZ08,
+Theorem 6], affine to linear), Theorem 3.8 (page 15, extended monotone
+algebras, rules of Z), and, after the dependency-pair transformation,
+Lemma 3.9 and
 [[yolcu_aaronson_heule_2021_automated_collatz/theorem_3_10|Theorem 3.10]]
 (page 16, weakly monotone algebras, the two rules of
 I = {◇#s → ◇#h, ◇#t → ◇#h}); page 17 explains why the argument does not
@@ -126,18 +127,20 @@ and only if T is convergent, that is, the Collatz conjecture holds.
 Theorem 3.19 does the same for a second system L. Section 4 reports the
 automated proofs: Theorem 4.1, SN(W′) (CADE Theorem 4); Theorem 4.2
 (arXiv page 26; CADE Theorem 5, CADE copy page 10): every trajectory of
-the Farkas variant F reaches 1, proved by induction and again by
-SAT-found arctic matrix interpretations; subsystems of T and of the
-Syracuse system S (two 11-rule subsystems of S unresolved after
-thousands of CPU hours, CADE copy page 13); and the residue-class
-results Theorem 4.9 (every class mod 4) and
+F, the paper's form of Farkas' variant, reaches 1, proved by induction
+and again by SAT-found arctic matrix interpretations; subsystems of T
+and of the system S simulating the function S on odd integers of §4.4,
+an acceleration of the Collatz function that the print distinguishes
+from the Syracuse function Syr (two 11-rule subsystems of S unresolved
+after thousands of CPU hours, arXiv page 31, CADE copy page 13); and
+the residue-class results Theorem 4.9 (every class mod 4) and
 [[yolcu_aaronson_heule_2021_automated_collatz/theorem_4_10|Theorem 4.10]]
 (arXiv page 34; CADE Theorem 6, CADE copy page 13): a nonconvergent
 Collatz trajectory cannot avoid the residue classes 2, 3, 4, 6 modulo 8,
 with the classes 0, 1, 5, 7 left open; the arXiv text poses Conjectures
 4.11–4.14 (classes 1, 5, 7, and 5 or 7; case 0 is omitted as following
 from case 5 by Figure 1, footnote 12) under a $500 reward. Appendix C of
-the long version (arXiv page 47; CADE §5, CADE copy pages 13–14) lists
+the long version (arXiv pages 47–49; CADE §5, CADE copy pages 13–14) lists
 further problems (Mahler's 3/2 problem; arXiv Theorem C.2 = CADE Theorem
 7 on Z-numbers), the related-work section (arXiv §5; CADE §6) credits
 Zantema, Scollo, [[de_mol_2008_tag_systems_collatz/_index|De Mol's 2-tag system]],

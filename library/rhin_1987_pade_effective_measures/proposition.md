@@ -12,7 +12,7 @@ sources:
   de Théorie des Nombres, Paris 1985-86, Progress in Mathematics 71 (1987), 155-164,
   Proposition, p. 160.
 created: 2026-09-05T00:36:37Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:52:15Z
 ---
 
 # Proposition: an effective lower bound for a linear form in logarithms
@@ -41,10 +41,15 @@ corpus does not substitute this companion for the all-`H >= 2` bound.
 
 **Read status: claims checked; proof not verified.** The original label
 is the unnumbered **Proposition** on page 160, with the `13.3` bound in
-display (7) and the asymptotic companion in display (8). The published
-proof is in the
-[[rhin_1987_pade_effective_measures/rhin_1987_pade_effective_measures.pdf|held source]];
-its Padé-approximant construction is not re-proved here.
+display (7) and the asymptotic companion in display (8). The
+[[rhin_1987_pade_effective_measures/rhin_1987_pade_effective_measures.pdf|held source]]
+prints no proof of (7): page 160 says only that its proof uses the best
+simultaneous approximations `q ln 2 - p_1` and `q ln 3 - p_2` for
+`q <= 7.32 * 10^12`, a computer-algebra computation the page credits to
+two collaborators, and that Baker's method gives `2^50` in place of
+`13.3`; for (8), item 2 of the Appendix (page 162) names the two
+integrals and the polynomial `H_n` studied. Neither argument is checked
+here.
 
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 source ledger]] records the primary read and corroborating restatements,

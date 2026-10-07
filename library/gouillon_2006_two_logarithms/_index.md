@@ -11,7 +11,7 @@ license:
   gouillon_2006_two_logarithms_cedram.pdf: reserved
   gouillon_2006_two_logarithms_numdam.pdf: reserved
 created: 2026-09-09T15:23:06Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:17:50Z
 ---
 
 # Gouillon (2006): explicit lower bounds in two logarithms
@@ -77,11 +77,12 @@ absolute logarithmic height, (1/d)(log|a| + Σ log max(1, |α^{(i)}|)) for
 the minimal polynomial a ∏(X − α^{(i)}) over Z, and
 D = [Q(α_1, α_2) : Q]/[R(α_1, α_2) : R]. The main result, Theorem 2.1
 (pages 126–127), is a parametric statement: for integers K, L ≥ 1,
-T_i, R_i, S_i ≥ 0 and a real E ≥ e, under the cardinality conditions (1)
-and the numerical condition (2) on the parameters, |Λ'| ≥ e^{−V}, where
-Λ' is Λ times an explicit factor and V is explicit in the parameters.
-Three corollaries for multiplicatively independent α_1, α_2 (pages
-127–128) put b = b_1/(D log A_2) + b_2/(D log A_1) with
+T_i, R_i, S_i ≥ 0 and a real E ≥ e, under the conditions (1) (T_1 ≥ K
+and five cardinality bounds), the numerical condition (2) and the
+stated lower bounds on the auxiliary reals g, ω, ω_0, a_1, a_2,
+|Λ'| ≥ e^{−V}, where Λ' is Λ times an explicit factor and V is explicit
+in the parameters. Three corollaries for multiplicatively independent α_1,
+α_2 (pages 127–128) put b = b_1/(D log A_2) + b_2/(D log A_1) with
 log A_i ≥ max{h(α_i), |log α_i|/D, 1/D} (the b_i are signed on page 126
 and the preamble prints no sign convention for b, so the log b below is
 defined only for b > 0; see the corollary page): Corollary 2.2 gives

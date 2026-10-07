@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:54:16Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:43:05Z
 ---
 
 # Theorem 3.112: cyclicity of max-plus matrix powers
@@ -31,7 +31,9 @@ and |x|_e-convergence means |exp(x_n) − exp(x)| -> 0. An m.s.c.s. is a
 maximal strongly connected subgraph (Definition 2.2, page 37); a graph
 is connected if any two nodes are joined by a chain and strongly
 connected if any two nodes are joined by a path (pages 36–37); A is
-irreducible if G(A) is strongly connected (Definition 2.13, page 44).
+irreducible if no renumbering of its nodes gives it an upper triangular
+block structure (Definition 2.13, page 44), which holds if and only if
+G(A) is strongly connected (Theorem 2.14, page 45).
 
 Theorem 3.23 (Section 3.2.4, page 111). If A is irreducible, or
 equivalently if G(A) is strongly connected, there exists one and only
@@ -82,11 +84,11 @@ depending only on m mod rho.
 **Read status: claims checked; proofs not verified.** Theorems 3.109 and
 3.112 with Definitions 3.94 and 3.111 were read on the page images of
 pages 143 and 148–150 of the web edition (identified on the
-source digest); Theorem 3.23 and the graph
-definitions were read in the text layer. The proof of Theorem 3.109
-(page 149) is a variant of that of Theorem 3.108, using that in a
-strongly connected G(A) every long maximum-weight path crosses the
-critical graph; the proof of Theorem 3.112 (pages 150–151) applies
+source digest); Theorem 3.23 and the graph definitions were read in the
+text layer, and Theorem 2.14 (page 45) on the page image. The proof of
+Theorem 3.109 (page 149) is a variant of that of Theorem 3.108, using
+that in a strongly connected G(A) every long maximum-weight path crosses
+the critical graph; the proof of Theorem 3.112 (pages 150–151) applies
 Theorems 3.108 and 3.109 to B = A^rho, whose critical graph has a loop
 at every node, and shows d >= rho by a circuit-length argument. Neither
 proof was read past its first lines.

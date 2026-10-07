@@ -11,7 +11,7 @@ sources:
 - Y. Bugeaud and M. Laurent, Minoration effective de la distance p-adique entre
   puissances de nombres algébriques, J. Number Theory 61 (1996), 311-342, Theorem 3.
 created: 2026-09-05T00:36:37Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:42:03Z
 ---
 
 # Theorem 3: a two-logarithm p-adic valuation bound
@@ -35,7 +35,7 @@ Let `f` be the residue degree of `K_v`, and define
 
 Let `g` be the least positive integer for which both `alpha_i^g`
 are principal units; thus `g` divides `p^f - 1`. With `h` the
-logarithmic height, choose parameters satisfying
+absolute logarithmic height, choose parameters satisfying
 
     log A_i >= max{h(alpha_i), log p / D},
     b' = b_1 / (D log A_2) + b_2 / (D log A_1).
@@ -48,8 +48,9 @@ Then
 
 ## Proof and read status
 
-**Read status: claims checked; proof not verified.** The published proof
-of Theorem 3 is in the
+**Read status: claims checked; proof not verified.** The statement was
+read on page 4 of the held copy, with its setting on pages 2–4. The
+published proof of Theorem 3 is in the
 [[bugeaud_laurent_1996_padic_distance_powers/bugeaud_laurent_1996_padic_distance_powers.pdf|held primary author copy]].
 [[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591, section
 C]] records its source pin, hypothesis-by-hypothesis transcription, and

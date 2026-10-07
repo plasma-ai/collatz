@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:59:59Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:07:46Z
 ---
 
 # Theorem 3.17: termination of the mixed-base system T is Collatz
@@ -29,8 +29,9 @@ In the functional view (arXiv display (8); CADE display (1))
     f(x) = 2x,  t(x) = 2x + 1,  0(x) = 3x,  1(x) = 3x + 1,  2(x) = 3x + 2,
     ◁(x) = 1,   ▷(x) = x,
 
-and a string ◁ s ▷ has the value Val obtained by composing these functions
-from left to right, so that 19 = Val(◁0f1▷) = Val(◁00t▷) (Example 3.13).
+and a string ◁ s ▷ has the value Val obtained by applying these functions
+in order from the leftmost symbol, so that
+19 = Val(◁0f1▷) = ▷(1(f(0(◁(x))))) = Val(◁00t▷) (Example 3.13).
 The simulated map is T(n) = n/2 for even n and (3n + 1)/2 for odd n. The
 SRS T has 11 rules, split into dynamic and auxiliary rules:
 

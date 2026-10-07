@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:54:16Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:43:05Z
 ---
 
 # Baccelli–Cohen–Olsder–Quadrat (1992): the max-plus cyclicity theorem
@@ -72,10 +72,12 @@ maximal strongly connected subgraph written m.s.c.s. (Definition 2.2,
 page 37), the cycle mean of a circuit its weight divided by its length
 (Definition 2.18, page 46), a graph connected when any two nodes are joined by a
 chain and strongly connected when any two nodes are joined by a path
-(pages 36–37), and A irreducible when G(A) is strongly connected
-(Definition 2.13, page 44). Theorem 3.23 (Section 3.2.4, page 111): if A
-is irreducible, or equivalently G(A) is strongly connected, there exists
-one and only one eigenvalue (but possibly several eigenvectors), equal to
+(pages 36–37), and A irreducible when no renumbering of its nodes gives
+it an upper triangular block structure (Definition 2.13, page 44), which
+holds if and only if G(A) is strongly connected (Theorem 2.14, page 45).
+Theorem 3.23 (Section 3.2.4, page 111): if A is irreducible, or
+equivalently G(A) is strongly connected, there exists one and only one
+eigenvalue (but possibly several eigenvectors), equal to
 the maximum cycle mean lambda = max over circuits zeta of G(A) of
 |zeta|_w / |zeta|_l; Remark 3.24 (page 112) adds that for a general
 matrix every eigenvalue is a cycle mean. Section 3.7 (page 143) assumes
@@ -154,8 +156,9 @@ first lines (pages 148–149), Definition 3.111 and Theorem 3.112 with
 the opening of its proof (page 150) were read clause by clause on the
 page images of the web edition; Theorem 3.23 and Remark 3.24 (pages
 111–112), Definitions 2.2, 2.13 and 2.18 and the connectedness
-definitions (pages 36–44) were read in the text layer for their
-statements. No proof is verified, the rest of the book is unread, and
+definitions (pages 36–46) were read in the text layer for their
+statements, and Theorem 2.14 (page 45) on the page image. No proof is
+verified, the rest of the book is unread, and
 the 1992 print was not inspected.
 
 ## Extracted result

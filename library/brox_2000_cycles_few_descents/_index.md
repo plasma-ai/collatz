@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:42:03Z
 ---
 
 # Brox (2000): cycles with few descents
@@ -20,7 +20,7 @@ updated: 2026-10-05T06:03:24Z
 
 ***
 
-T. Brox, *Collatz cycles with few descents*, Acta Arithmetica **92**(2) (2000), 181–188. DOI: [10.4064/aa-92-2-181-188](https://doi.org/10.4064/aa-92-2-181-188). Received February 12, 1999; the source gives publication year 2000, without an inspected day of publication or later revision.
+T. Brox, *Collatz cycles with few descents*, Acta Arithmetica **92**(2) (2000), 181–188. DOI: [10.4064/aa-92-2-181-188](https://doi.org/10.4064/aa-92-2-181-188). Received February 12, 1999 and in revised form September 15, 1999 (page 188); the source gives publication year 2000 without a day of publication.
 
 **Read status: claims checked** for Section 1's map and cycle conventions, Theorem 1.1, and Corollary 1.2. The proof is not independently verified. The first theorem was checked in the journal page image as well as the extracted text.
 

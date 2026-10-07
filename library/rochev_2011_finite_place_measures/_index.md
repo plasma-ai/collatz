@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T18:09:37Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:52:15Z
 ---
 
 # Rochev (2011, arXiv:1102.2014): measures for generalized q-series
@@ -55,7 +55,7 @@ The note is not that paper: it has 11 pages against 45; its reference
 consequence of results of [2]". Its reference [3] is the 2010 note
 arXiv:1006.5413v1, carded at
 [[rochev_2010_q_hypergeometric_measures/_index|rochev_2010_q_hypergeometric_measures]],
-whose case the note excludes from its proof (page 4: "since the case
+whose case the note excludes from its proof (page 4: "Since the case
 deg_x P(x, y) = deg Q(x) = 0 was considered in [3], in what follows we
 assume that deg_x P(x, y) + deg Q(x) > 0"). Three papers, three cards:
 the Izvestiya paper (its
@@ -96,14 +96,14 @@ independent over K, and with effective C_0 = C_0(P, Q, q) and
 H_0 = H_0(P, Q, q, m, d_0, α_j, s_{j,k}), every
 A⃗ = (A_0, A_{j,k,σ}) ∈ K^{1+Σ s_{j,k}} \ {0} satisfies
 |A_0 + Σ A_{j,k,σ} f^{(σ)}(α_j q^k)|_w ≥ |A⃗|_w exp(−C_0 m^{2/3}(log H)^{4/3})
-with H = max{H(A⃗), H_0}. Page 3 places the result: Bézivin proved the
-qualitative part for K = Q, the Archimedean place and Q(x) = 1; the
-Izvestiya paper [2] proved a weak version with the estimate
-exp(−C_0 m (log H)²); the 2010 note [3] gives a polynomial measure under
-weaker conditions on q when P and Q do not depend on x; and the
-functional equation (1.2) turns Theorem 1 into a description of all
-K-linear dependences among values of f and its derivatives at points of
-K. § 2 (pages 4–7) summarizes the tools quoted from [2] — the
+with H = max{H(A⃗), H_0}. Page 3 places the result: Bézivin essentially
+proved the qualitative part for K = Q, the Archimedean place and
+Q(x) = 1; the Izvestiya paper [2] proved a weak version with the
+estimate exp(−C_0 m (log H)²); the 2010 note [3] gives a polynomial
+measure under weaker conditions on q when P and Q do not depend on x;
+and the functional equation (1.2) turns Theorem 1 into a description of
+all K-linear dependences among values of f and its derivatives at points
+of K. § 2 (pages 4–7) summarizes the tools quoted from [2] — the
 polynomials u_n, v_n, the difference operators A_{k,j} = I − α_j q^k B,
 the iterates v_{l,n}, Lemma 1 (size at annihilating vectors, "See [2,
 Lemma 3.2]"), Lemma 2 (order estimate, "See [2, Lemma 3.3]") and
@@ -152,8 +152,8 @@ Izvestiya and 2010 cards name it as the Rochev paper they are not.
 **Read status: claims checked.** Theorem 1 with its setting and the
 placing remarks (pages 1–3), the definitions of H(A) and H_w(A) with
 Proposition 1 (pages 7–8) and the product-formula display of § 4
-(page 10) were read clause by clause on the page images of pages 2, 3
-and 10; pages 1, 4–9 and 11 were read in the text layer for structure.
+(page 10) were read clause by clause on the page images of those pages;
+pages 4–6, 9 and 11 were read on the page images for structure.
 No proof is verified: Lemmas 1–3 are quoted from the Izvestiya paper
 without proof, and Proposition 1's two cases were not checked. The two
 consumers' readings of the hypothesis on q and of the product-formula

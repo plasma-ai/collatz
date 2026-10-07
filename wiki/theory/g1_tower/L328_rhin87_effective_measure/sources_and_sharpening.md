@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-07-23T20:10:00Z
+updated: 2026-10-07T06:27:32Z
 ---
 
 # theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening
@@ -65,10 +65,13 @@ Three independent restatements corroborate the statement:
 3. **Simons-de Weger**, "Theoretical and computational bounds for m-cycles of
    the 3n+1 problem", Acta Arith. 117 (2005) 51-70 (held in-tree at
    [[../library/simons_de_weger_2010_mcycles_bounds/simons_de_weger_2010_mcycles_bounds.pdf|simons_de_weger_2010_mcycles_bounds.pdf]],
-   the v1.44 2010 revision), p. 10, proof of Lemma 12: "We apply the Proposition
-   on p. 160 of [Rh] with u0 = 0, H = u1 = K + L, and u2 = -K" -- page number,
-   free u0, and the height-over-(u1, u2) convention confirmed in a refereed
-   published application. (Their Lemma 12 itself is NOT a general EIM -- it
+   the authors' v1.44 revision of August 31, 2010, whose first-page footnote
+   records that version 1.3 is the published text), p. 11, proof of Lemma 12
+   (statement p. 10): "We apply the Proposition on p. 160 of [Rh] with u0 = 0,
+   H = u1 = K + L, and u2 = -K" -- page number, free u0, and the
+   height-over-(u1, u2) convention confirmed in an application in a refereed
+   paper, read here in the authors' later revision, which was not compared
+   with the published text. (Their Lemma 12 itself is NOT a general EIM -- it
    consumes their cycle-specific Lemma 8; only the underlying Proposition is
    general.)
 

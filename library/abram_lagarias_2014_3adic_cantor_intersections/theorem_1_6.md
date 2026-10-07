@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:43:05Z
 ---
 
 # abram_lagarias_2014_3adic_cantor_intersections/theorem_1_6
@@ -47,4 +47,7 @@ can grow with the multipliers and gives no uniform infinite-family conclusion.
 
 ## Proof location
 
-The labeled proof of Theorem 1.6 is on preprint page 16 of arXiv:1308.3133v1; it refers to Theorems 3.1 and 3.3. Proof not verified.
+The labeled proof of Theorem 1.6 is on preprint page 16 of
+arXiv:1308.3133v1: clause (1) follows from Theorems 3.1 and 3.3, with the
+presentation built by combining Algorithms A and B, and clause (2) from
+Theorem 3.4. Proof not verified.

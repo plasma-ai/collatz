@@ -15,7 +15,7 @@ license:
   champagnat_villemonais_2016_arxiv_v1.pdf: reserved
   champagnat_villemonais_2016_arxiv_v2.pdf: reserved
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T05:41:54Z
 ---
 
 # Champagnat–Villemonais (2016): exponential QSD convergence
@@ -118,24 +118,26 @@ the text layer.
 
 Version differences at the consumed statements. v1's Theorem 2.1 ends
 "if either Assumption (A) or Assumption (A′) is satisfied, then (iv)
-holds with the explicit bound (2.3)"; v2 keeps only (A′). v1's (1.1) is
-introduced as a "universal quasi-limiting distribution" without the
-clause on exponential uniform convergence that v2 adds. v1 numbers the
-c_2(α) formula (2.4) where v2 has (2.4) for the two-sided bound on
-sup_ρ P_ρ(t < τ_∂) and (2.5) for c_2(α). Assumption (A), (A1), (A2),
-Theorem 1.1 and conditions (i)–(vi) read identically in both versions.
-The published version's text was not compared.
+holds with the explicit bound" followed by the display (2.3); v2 keeps
+only (A′). v1's (1.1) is introduced as a "universal quasi-limiting
+distribution" without the clause on exponential uniform convergence
+that v2 adds. v1 numbers the c_2(α) formula (2.4) where v2 has (2.4)
+for the two-sided bound on sup_ρ P_ρ(t < τ_∂) and (2.5) for c_2(α).
+Assumption (A), (A1), (A2), Theorem 1.1 and conditions (i)–(vi) read
+identically in both versions. The published version's text was not
+compared.
 
 **Hooks.** Both consumers are research pages and both name the
 conditions by their labels.
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/survivor_qsd_diffusive_repose/_index|survivor_qsd_diffusive_repose]]
 poses as its bridge obligation "the centered-multiplier block-Doeblin
-lemma powering the Champagnat-Villemonais (A1)/(A2) import — uniform
-QSD convergence at horizon C (log p)^2", an intended application of
-Theorem 2.1 whose hypotheses it has not established, and records the
-citation as "verified at statement level" for "PTRF 164 (2016) and EJP
-28 (2023)" (the second is a different paper of the same authors, not
-carded);
+lemma powering the Champagnat-Villemonais (A1)/(A2) import", read there
+as "uniform QSD convergence at horizon C log p" for all primes p
+outside a thin set, an intended application of Theorem 2.1 whose
+hypotheses it has not established, and records the citation as
+"verified at statement level against the held arXiv v1 and v2" for
+PTRF 164 (2016), listing the EJP 28 (2023) paper of the same authors
+as not held and not verified (it is not carded);
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|deficit_correlation_closure]]
 describes the route as reducing "conditioned ergodicity to a
 minorization (A1) and survival-comparability (A2), both finite checks

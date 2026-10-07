@@ -12,7 +12,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T06:27:32Z
 ---
 
 # research/g0_cycles/necklace_gcd_package_l337/leads/perpetuity_quasimorphism_direction
@@ -181,11 +181,12 @@ F_2 inside CT_{2,3}(Z), via
 [[../library/bleak_salazar_diaz_2013_free_products_thompson_v/theorem_1_1|Bleak and Salazar-Diaz]]
 -- without posing the gap's question. That citation is carded
 (claims checked in the arXiv version only; proof not verified):
-F_2 = Z * Z is Theorem 1.1 at K_1 = K_2 = Z, which the paper
-records as a previously observed fact rather than as its result,
-and CT_2(Z) = V is Kohl's identification, not the paper's. The two
-entries hunt one gap under one amenability kill and one
-twin-blindness fence.
+F_2 = Z * Z is Theorem 1.1 at K_1 = K_2 = Z, an instance the
+paper's introduction files as a previously observed, obvious fact
+although its arXiv abstract counts the countable non-abelian free
+groups among what it shows embed in V, and CT_2(Z) = V is Kohl's
+identification, not the paper's. The two entries hunt one gap
+under one amenability kill and one twin-blindness fence.
 
 The analytic depth of that amenability kill is recorded on
 [[research/models_computation/b_blindness_theorem_l48/leads/mean_blindness_brick/_index|L48's

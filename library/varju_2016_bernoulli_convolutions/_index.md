@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:17:14Z
 ---
 
 # varju_2016_bernoulli_convolutions
@@ -32,7 +32,8 @@ license (arXiv:1608.04210), every other right reserved.
 ## Digest and reading status
 
 Peter P. Varju, *Recent progress on Bernoulli convolutions*, arXiv:1608.04210v1
-(2016; survey for the 7th European Congress of Mathematics; 21 pp.). Surveys the
+(2016; 21 pp.; written for a proceedings volume: its TeX source uses the EMS
+proceedings article class, and the print names no venue). Surveys the
 regularity theory of Bernoulli convolutions -- the self-similar measures given
 by random power series with fair-coin signs -- through the
 Hochman-Shmerkin-Breuillard-Varju entropy-growth and Fourier-decay methods that
@@ -61,11 +62,12 @@ singular against absolutely continuous for every unbiased Bernoulli
 convolution, by one-sided approximation from finite sets of algebraic
 units (not a decision procedure), and
 singularity at the reciprocals of every quartic Salem number in (1, 2) and
-of one degree-31 non-Pisot unit. Both are claims checked at most, proofs
-not verified. Neither changes this card's read status or the prospective
-L440 and L435 hooks above: both preprints are archimedean statements about
-real measures with no effective scale bound and no decay rate, and the
-doors need 2-adic or 3-adic Fourier decay with explicit constants.
+of the non-Pisot real root of an explicit degree-31 polynomial. Both are
+claims checked at most, proofs not verified. Neither changes this card's
+read status or the prospective L440 and L435 hooks above: both preprints
+are archimedean statements about real measures with no effective scale
+bound and no decay rate, and the doors need 2-adic or 3-adic Fourier decay
+with explicit constants.
 
 Read status: unread — no theory claim or research note consumes a
 statement of this survey. The L440 and L435 hooks above are prospective;

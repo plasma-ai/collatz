@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:59:59Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T06:07:46Z
 ---
 
 # Theorem 4.10: nonconvergent trajectories cannot avoid 2, 3, 4, 6 mod 8
@@ -20,17 +20,20 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-Setting (arXiv §4.5, pages 32–34; CADE §4.5, CADE copy page 13). The
-Collatz function is C(n) = n/2 for even n and 3n + 1 for odd n (arXiv
-§1); a trajectory is nonconvergent when it never reaches 1. For m a power
-of 2 and k ∈ {0, …, m − 1} the question is whether all nonconvergent
-Collatz trajectories contain some n ≡ k (mod m); Figure 1 draws the
-transition graphs of the iterates mod 8 for C, T and the Syracuse map S.
-Each case is formulated as termination of a rewriting system: for m = 8,
-C^{Even/8} = D_C^{Even/8} ∪ X simulates C and T^{Odd/8} = D_T^{Odd/8} ∪ X
-simulates T, and termination of the eight subsystems obtained from them
-is each equivalent to the question for the corresponding residue class
-(arXiv page 34). Theorem 4.9 (page 34) settles every class modulo 4.
+Setting (arXiv §4.5, pages 32–35, the statements on page 34; CADE §4.5,
+CADE copy page 13). The Collatz function is C(n) = n/2 for even n and
+3n + 1 for odd n (arXiv §1); a trajectory is nonconvergent when it never
+reaches 1. For m a power of 2 and k ∈ {0, …, m − 1} the question is
+whether all nonconvergent Collatz trajectories contain some n ≡ k
+(mod m); Figure 1 draws the transition graphs of the iterates mod 8 for
+C, T and the function S on odd integers of §4.4, an acceleration of the
+Collatz function that the print distinguishes from the Syracuse function
+Syr. Each case is formulated as termination of a rewriting system: for
+m = 8, C^{Even/8} = D_C^{Even/8} ∪ X simulates C and
+T^{Odd/8} = D_T^{Odd/8} ∪ X simulates T, and termination of the eight
+subsystems obtained from them is each equivalent to the question for the
+corresponding residue class (arXiv page 34). Theorem 4.9 (page 34)
+settles every class modulo 4.
 
 **Theorem 4.10** (arXiv page 34). If there exists a nonconvergent Collatz
 trajectory, it cannot avoid the residue classes of 2, 3, 4, 6 modulo 8.
