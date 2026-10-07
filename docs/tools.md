@@ -561,24 +561,27 @@ under `wiki/problems/` carrying a `status`) and the claim pages of its `claims/`
 folder, and checks them against the claims schema in [[anatomy]] "Problems and
 claims": the keys and their vocabularies (`tags` against `PROBLEM_TAGS` in
 `tools/constants.py`), the claim page name `<YYYY_MM_DD>_<claimant>.md`, the
-evidence list's fixed order and its presence on an accepted claim, each link's
-`url`-first shape and kind, the **Covers.** paragraph of a partial claim, the
-**Depends on.** wikilinks (wiki pages, each resolving, none unaccepted under an
-accepted claim; or library result pages, each resolving, reported as a note with
-the page's read status and never counted toward the standing, a card in place of
-a result page being a finding), the optional `parts` list (distinct short
-labels) and each partial claim's `settles` labels (only on partial claims, only
-labels the problem lists), and the derivation of the problem's `status` and
-`claim` from its claims, part by part where parts are listed. A problem with no
-claim page keeps its provisional standing: the leg counts such problems in its
-detail and passes; with `--settled` each is a finding, the mode a release gate
-uses once the claim pages are written. `collatz problem-claims` runs the same
-check standalone, `collatz problem-claims --write` sets the derived values on
-every problem that has claim pages before checking, and repeatable
-`--problem <slug>` selections scope the write and the check alike. The leg reads
-frontmatter and the two labeled paragraphs only; it assesses no mathematics and
-awards no standing. The shared module `tools.core.problem_claims` is the sibling
-repositories' common code and knows no problem numbering, area list or site.
+`authors` list (distinct nonempty names after `desc` and before `status`; a
+claim page without it is counted in the leg's detail and is a finding with
+`--settled`), the evidence list's fixed order and its presence on an accepted
+claim, each link's `url`-first shape and kind, the **Covers.** paragraph of a
+partial claim, the **Depends on.** wikilinks (wiki pages, each resolving, none
+unaccepted under an accepted claim; or library result pages, each resolving,
+reported as a note with the page's read status and never counted toward the
+standing, a card in place of a result page being a finding), the optional
+`parts` list (distinct short labels) and each partial claim's `settles` labels
+(only on partial claims, only labels the problem lists), and the derivation of
+the problem's `status` and `claim` from its claims, part by part where parts are
+listed. A problem with no claim page keeps its provisional standing: the leg
+counts such problems in its detail and passes; with `--settled` each is a
+finding, the mode a release gate uses once the claim pages are written.
+`collatz problem-claims` runs the same check standalone,
+`collatz problem-claims --write` sets the derived values on every problem that
+has claim pages before checking, and repeatable `--problem <slug>` selections
+scope the write and the check alike. The leg reads frontmatter and the two
+labeled paragraphs only; it assesses no mathematics and awards no standing. The
+shared module `tools.core.problem_claims` is the sibling repositories' common
+code and knows no problem numbering, area list or site.
 
 ### Merge screen contract
 

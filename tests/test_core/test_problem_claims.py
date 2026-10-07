@@ -19,6 +19,7 @@ __all__ = [
     'test_accepted_claims_differing_on_one_part_disagree',
     'test_parts_and_settles_are_checked',
     'test_a_provisional_standing_without_claims_is_debt_until_settled',
+    'test_a_claim_page_without_authors_is_debt_until_settled',
     'test_an_accepted_claim_rests_only_on_accepted_pages',
     'test_a_dependence_on_a_library_result_page_is_noted_with_its_read_status',
     'test_write_derived_sets_the_two_standing_lines_only',
@@ -26,9 +27,11 @@ __all__ = [
     'test_only_index_pages_with_a_status_are_problems',
 ]
 
+_AUTHORS = ('authors:', '- A. Claimant', '- B. Coauthor')
 _CLAIM = (
     'title: A claimed proof',
     'desc: A synthetic claim.',
+    *_AUTHORS,
     'status: accepted',
     'claim: proved',
     'scope: full',
@@ -122,7 +125,7 @@ def _replace(lines: tuple[str, ...], prefix: str, *new: str) -> tuple[str, ...]:
 
 
 def test_a_problem_with_consistent_claims_passes(tmp_path: pathlib.Path) -> None:
-    """An accepted full claim with evidence and links derives the recorded standing."""
+    """An accepted full claim with authors, evidence and links derives the recorded standing."""
     _problem(tmp_path)
     _claim(tmp_path)
     write_page(
@@ -130,15 +133,43 @@ def test_a_problem_with_consistent_claims_passes(tmp_path: pathlib.Path) -> None
     )
     findings, notes = lint_problem_claims(tmp_path)
     assert findings == []
-    assert (
-        notes[0]
-        == '1 problem(s); 1 claim page(s); 0 provisional standing(s) without a claim page'
+    assert notes[0] == (
+        '1 problem(s); 1 claim page(s); 0 provisional standing(s) without a claim'
+        ' page; 0 claim page(s) without authors'
     )
 
 
 @pytest.mark.parametrize(
     ('frontmatter', 'body', 'name', 'message'),
     [
+        (
+            _replace(
+                _without(_CLAIM, *_AUTHORS[1:]), 'authors:', 'authors: A. Claimant'
+            ),
+            _BODY,
+            None,
+            'authors must be a nonempty list of distinct nonempty strings',
+        ),
+        (
+            _replace(_without(_CLAIM, *_AUTHORS[1:]), 'authors:', 'authors: []'),
+            _BODY,
+            None,
+            'authors must be a nonempty list of distinct nonempty strings',
+        ),
+        (
+            _replace(_CLAIM, '- B. Coauthor', '- A. Claimant'),
+            _BODY,
+            None,
+            'authors must be a nonempty list of distinct nonempty strings',
+        ),
+        (
+            _replace(
+                _without(_CLAIM, *_AUTHORS), 'status:', 'status: accepted', *_AUTHORS
+            ),
+            _BODY,
+            None,
+            'authors must come after desc and before status',
+        ),
         (
             _replace(_CLAIM, 'status:', 'status: believed'),
             _BODY,
@@ -158,7 +189,7 @@ def test_a_problem_with_consistent_claims_passes(tmp_path: pathlib.Path) -> None
             'carries a **Covers.** paragraph',
         ),
         (
-            (*_CLAIM[:6], '- formalized', '- refereed', *_CLAIM[7:]),
+            (*_CLAIM[:9], '- formalized', '- refereed', *_CLAIM[10:]),
             _BODY,
             None,
             'in the order reviewed, refereed, formalized',
@@ -480,6 +511,31 @@ def test_a_provisional_standing_without_claims_is_debt_until_settled(
     assert findings == [
         "wiki/problems/alpha/p1/_index.md: provisional 'accepted'/'proved' with no claim page"
     ]
+
+
+def test_a_claim_page_without_authors_is_debt_until_settled(
+    tmp_path: pathlib.Path,
+) -> None:
+    """A claim page without authors is counted as debt; settled mode fails it."""
+    _problem(tmp_path)
+    _claim(tmp_path, frontmatter=_without(_CLAIM, *_AUTHORS))
+    findings, notes = lint_problem_claims(tmp_path)
+    assert findings == []
+    assert notes[0].endswith('; 1 claim page(s) without authors')
+    findings, _ = lint_problem_claims(tmp_path, settled=True)
+    assert findings == [
+        'wiki/problems/alpha/p1/claims/2026_01_02_claimant.md: missing authors'
+        " (a list of the publication's authors as printed)"
+    ]
+
+
+def test_a_claim_of_the_corpus_lists_no_authors(tmp_path: pathlib.Path) -> None:
+    """The corpus's own claim has no publication, so it is no debt even when settled."""
+    _problem(tmp_path)
+    _claim(tmp_path, '2026_01_02_corpus.md', frontmatter=_without(_CLAIM, *_AUTHORS))
+    findings, notes = lint_problem_claims(tmp_path, settled=True)
+    assert findings == []
+    assert notes[0].endswith('; 0 claim page(s) without authors')
 
 
 def test_an_accepted_claim_rests_only_on_accepted_pages(tmp_path: pathlib.Path) -> None:

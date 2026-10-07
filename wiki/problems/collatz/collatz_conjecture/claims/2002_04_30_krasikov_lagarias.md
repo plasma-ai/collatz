@@ -5,6 +5,9 @@ desc: |
   Krasikov–Lagarias's Theorem 6.1 (Acta Arith. 2003; arXiv 2002) that every
   positive target not divisible by 3 has at least x^0.84 shortcut-map
   predecessors up to x for all large x. Refereed; partial; preprint held.
+authors:
+- Ilia Krasikov
+- Jeffrey C. Lagarias
 status: accepted
 claim: proved
 scope: partial

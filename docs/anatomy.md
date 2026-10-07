@@ -490,27 +490,36 @@ hand-set standing: a problem without a claim page keeps a provisional standing,
 which the schema check counts as transition debt and, in its settled mode,
 fails.
 
-A claim page carries `status` (`claimed`, `accepted`, `rejected` or
+A claim page carries `authors`, `status` (`claimed`, `accepted`, `rejected` or
 `withdrawn`), `claim` (the problem values without `none`, plus `decidable`, a
 reduction to a finite check, which is always partial), `scope` (`full`,
 `partial` or `conditional`), `evidence`, `links` and, on a partial claim of a
-problem that lists its parts, `settles`. `evidence` lists the kinds of
-acceptance evidence in the fixed order `reviewed`, `refereed`, `formalized`; an
-accepted claim lists at least one, and its prose names who reviewed. `links`
-lists every posting of the claimant's result as `{url, kind, date?}`, `url`
-first, `kind` one of `paper`, `preprint`, `formalization`, `code`, `record` or
-`discussion`, pinned to a commit where one exists. The body says what a partial
-claim settles under **Covers.**, what the claim rests on under **Depends on.**
-(wikilinks to wiki pages, or to library result pages, which the check reports
-with their read status and never counts toward the standing; an accepted claim
-depends on no unaccepted wiki page), and states unproven hypotheses in prose.
-Claims are scoped and valued against the statement the problem page shows, the
-corrected or precise Statement where there is one: a theorem of the whole
-statement is `full`, one on a narrower range is `partial`, and the claim value
-follows the statement's polarity. A result that answers only the site's literal
-wording keeps its claim page with `status` `rejected` and the reason "answers
-the site's wording, not the corrected statement". That a problem is falsifiable
-or verifiable is a body note on an open problem, not a claim.
+problem that lists its parts, `settles`. `authors`, after `desc` and before
+`status`, lists the authors of the claim's publication in the order printed,
+each name as the paper, preprint, book, post or file prints it. An organization
+or an AI system that the publication prints as an author is listed as printed,
+as are the formal authors a Lean file's header names; an AI system credited only
+with assistance is named in the body. A file that prints no author lists the
+person its repository names as owner. A claim of this corpus's own (a `corpus`
+page) has no publication and lists none. The schema check counts any other claim
+page without `authors` as transition debt and, in its settled mode, fails it.
+`evidence` lists the kinds of acceptance evidence in the fixed order `reviewed`,
+`refereed`, `formalized`; an accepted claim lists at least one, and its prose
+names who reviewed. `links` lists every posting of the claimant's result as
+`{url, kind, date?}`, `url` first, `kind` one of `paper`, `preprint`,
+`formalization`, `code`, `record` or `discussion`, pinned to a commit where one
+exists. The body says what a partial claim settles under **Covers.**, what the
+claim rests on under **Depends on.** (wikilinks to wiki pages, or to library
+result pages, which the check reports with their read status and never counts
+toward the standing; an accepted claim depends on no unaccepted wiki page), and
+states unproven hypotheses in prose. Claims are scoped and valued against the
+statement the problem page shows, the corrected or precise Statement where there
+is one: a theorem of the whole statement is `full`, one on a narrower range is
+`partial`, and the claim value follows the statement's polarity. A result that
+answers only the site's literal wording keeps its claim page with `status`
+`rejected` and the reason "answers the site's wording, not the corrected
+statement". That a problem is falsifiable or verifiable is a body note on an
+open problem, not a claim.
 
 Acceptance lives on the claim page: a claim moves from `claimed` to `accepted`
 only with the evidence it lists, and the problem's `status` and `claim` follow

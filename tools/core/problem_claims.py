@@ -93,12 +93,14 @@ def lint_problem_claims(
     Read only the problem pages and their claim pages. A problem without a
     claim page keeps its provisional ``status`` and ``claim`` and is counted
     as transition debt unless they are ``open`` and ``none``; with ``settled``
-    that debt is a finding. ``select`` narrows the check to the problem folders
-    named (by folder name), a scoped check for a batch; a name matching no
-    folder is a finding. A dependence on a library result page is a note
-    naming the page's read status; it never enters the derivation. Nothing
-    here assesses the mathematics or awards standing: the derivation reads
-    the claim pages' own words.
+    that debt is a finding. A claim page without ``authors`` is counted as
+    debt in the same way and is a finding with ``settled``; a claim of this
+    corpus's own (a ``*_corpus`` page) has no publication and lists none. ``select``
+    narrows the check to the problem folders named (by folder name), a scoped
+    check for a batch; a name matching no folder is a finding. A dependence
+    on a library result page is a note naming the page's read status; it
+    never enters the derivation. Nothing here assesses the mathematics or
+    awards standing: the derivation reads the claim pages' own words.
     """
     root = root.expanduser().resolve()
     problems = _problems(root)
@@ -112,6 +114,7 @@ def lint_problem_claims(
         )
         problems = [page for page in problems if page.parent.name in select]
     debt = 0
+    authorless = 0
     claim_count = 0
     dependencies: list[str] = []
     for problem in problems:
@@ -145,6 +148,15 @@ def lint_problem_claims(
                 findings.append(f'{page_relative}: {error}')
                 continue
             findings.extend(f'{page_relative}: {issue}' for issue in issues)
+            # a claim page without its authors is transition debt until settled;
+            # a claim of this corpus's own has no publication and lists none
+            if 'authors' not in claim and not page.stem.endswith('_corpus'):
+                authorless += 1
+                if settled:
+                    findings.append(
+                        f'{page_relative}: missing authors'
+                        " (a list of the publication's authors as printed)"
+                    )
             dependencies.extend(
                 f'{page_relative}: {note}'
                 for note in _library_dependency_notes(root, body)
@@ -172,7 +184,8 @@ def lint_problem_claims(
     notes = [
         *dependencies,
         f'{len(problems)} problem(s); {claim_count} claim page(s); '
-        f'{debt} provisional standing(s) without a claim page',
+        f'{debt} provisional standing(s) without a claim page; '
+        f'{authorless} claim page(s) without authors',
         'Schema checks read the claims as recorded and award no standing.',
     ]
     return findings, notes
@@ -412,6 +425,25 @@ def _claim_issues(
     may name.
     """
     issues = []
+    # the publication's authors as printed, a list between desc and status
+    if 'authors' in metadata:
+        authors = metadata['authors']
+        if (
+            not isinstance(authors, list)
+            or not authors
+            or not all(
+                isinstance(name, str) and name.strip() == name and name
+                for name in authors
+            )
+            or len(set(authors)) != len(authors)
+        ):
+            issues.append(
+                'authors must be a nonempty list of distinct nonempty strings'
+            )
+        keys = list(metadata)
+        position = keys.index('authors')
+        if 'desc' in keys[position:] or 'status' in keys[:position]:
+            issues.append('authors must come after desc and before status')
     vocabularies = (
         ('status', CLAIM_STATUSES),
         ('claim', CLAIM_VALUES),

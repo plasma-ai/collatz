@@ -5,6 +5,9 @@ desc: |
   Applegate–Lagarias's 1995 Theorem 1.1 (Math. Comp., part II) that for each
   target a not divisible by 3 the signed starts of size at most x whose
   shortcut-map orbit reaches a number at least c_a x^0.81. Refereed; partial.
+authors:
+- David Applegate
+- Jeffrey C. Lagarias
 status: accepted
 claim: proved
 scope: partial

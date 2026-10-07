@@ -5,6 +5,9 @@ desc: |
   Simons and de Weger's Theorem 3: no nontrivial m-cycle of the shortcut map
   for m ≤ 67 in the refereed edition (Acta Arith. 2005) as reported, m ≤ 75 in
   the held 2010 revision, with bounds on K, L and the least element beyond.
+authors:
+- John Simons
+- Benne de Weger
 status: accepted
 claim: proved
 scope: partial
