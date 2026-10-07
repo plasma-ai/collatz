@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T06:56:10Z
+updated: 2026-10-07T13:56:29Z
 ---
 
 # OpenAI (2026): Primitive roots for every admissible integer base
@@ -167,10 +167,10 @@ its
 [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/bridge_obligations|bridge obligations]]
 state the reservoir as a thin supply the preprint claims unconditionally
 (claims checked, proof not verified) and keep the GRH clause only for
-positive density; on 2026-10-07 the market killed that row for L568's
-every-rung target by L73 (vi), since the rungs that target needs have no
-prime divisor with primitive root 2, so the three bridges THIN-ARTIN,
-CRT-ORDER and DL-POSITION no longer serve it. The row's target,
+positive density; the market's row is killed for L568's every-rung target
+by L73 (vi), since the rungs that target needs have no prime divisor with
+primitive root 2, so the three bridges THIN-ARTIN, CRT-ORDER and DL-POSITION
+no longer serve it. The row's target,
 [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|L568's dlog-avoidance lead, which needs primes of large base-2 order dividing specific conductors 2^E - 3^k]],
 is a prospective hook: a count of primes in dyadic intervals says nothing
 about the prime divisors of a prescribed thin sequence. The corpus's own

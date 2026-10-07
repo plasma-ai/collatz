@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T13:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T13:53:54Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path
@@ -146,10 +146,12 @@ execution, on inputs of polynomial bit length (b <= n^c, with b the largest
 bit length among the target and the n integers), on a word RAM with words of
 about 4(n + b) bits (claims checked, proofs not verified); if the claim holds,
 the 2^{n/2} rate is not a lower bound for randomized subset-sum decision on
-such inputs. A Monte Carlo decision
-procedure substitutes for neither an exhaustion nor a spectrum, returns no
-witness, and says nothing about the signed and ternary forms the lane's
-demands take; every count, verdict and wall recorded on this page is
+such inputs. It touches none of these runs, for two reasons that bind. A
+zero-hit census is a certified negative over every word of the cell, which a
+bounded-error procedure cannot supply, its negative answer certifying
+nothing; and a defect spectrum lists the attained values of |S mod Delta|,
+its least defect an optimum, which an exact-target yes/no decision neither
+lists nor locates. Every count, verdict and wall recorded on this page is
 unaffected.
 
 ## The posed sub-problem

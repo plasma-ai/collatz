@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T21:30:42Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T13:45:15Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/carry_spectrum_gap_instrument
@@ -106,11 +106,14 @@ inputs of polynomial bit length (`b <= n^c`, with `b` the largest bit length
 among the target and the `n` integers), on a word RAM with words of about
 `4(n + b)` bits (claims checked, proofs not verified). If the claim holds, the
 `2^(n/2)` meet-in-the-middle rate is not a lower bound for randomized
-subset-sum decision on such inputs. It changes nothing on this
-rung: R5 needs exact oriented successor and predecessor queries at arbitrary
-targets with certified exhaustion, and a Monte Carlo yes/no procedure with no
-witness output supplies neither; the rate `A/2` remains the price of the
-certified instrument class, and the honesty line stands.
+subset-sum decision on such inputs. It changes nothing on this rung, for two
+reasons that bind. R5 returns the exact successor and predecessor of a target
+in each half list, a search over targets that an exact-target yes/no decision
+does not perform; and R4 consumes the gaps as a certificate, `g^+(x) > 0` at
+every integer `x` of the window, which a bounded-error procedure cannot
+supply, its negative answer at a target certifying nothing. The rate `A/2`
+remains the price of the certified instrument class, and the honesty line
+stands.
 
 **R6 (F4) — the quotient-blind kernel-phase wall.** Let `H` be one half list
 and let a *quotient-blind kernel-phase query* be any deterministic

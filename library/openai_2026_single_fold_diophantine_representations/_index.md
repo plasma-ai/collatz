@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T09:09:43Z
+updated: 2026-10-07T13:41:39Z
 ---
 
 # OpenAI (2026): Single-fold Diophantine representations
@@ -67,7 +67,7 @@ recursively enumerable S ⊆ N^n there are an integer m ≥ 1 and a polynomial
 P ∈ Z[A_1, ..., A_n, W_1, ..., W_m] such that for every a ∈ N^n the number
 of w ∈ N^m with P(a, w) = 0 is 1 when a ∈ S and 0 when a ∉ S. The paper
 presents this as the proof of Matiyasevich's single-fold conjecture over N
-and, consequently, of the finite-fold conjecture (pages 1–2; lines 7 and 19).
+and, consequently, of the finite-fold conjecture (pages 1–2; lines 7 and 18).
 The arithmetic constants are fixed once for all S and all inputs but are
 existential: the theorem "gives existence of an integer polynomial without
 displaying its coefficients or a procedure for numerically choosing those
@@ -95,9 +95,9 @@ point for each index, takes the integer height W_j of a fixed multiple, and
 uses the Néron–Tate height to get log W_j = a_E j^2 + O(1) with a bounded
 error, a difference identity that singles out the index r = k^2, and a
 uniquely represented function g with δ (log u)^2 < log g(u) < u log u for
-large u (page 3; lines 33–41). Section 5 recovers exponentiation with unique
+large u (page 3; lines 34–39). Section 5 recovers exponentiation with unique
 Pell witnesses from these two bounds and Section 6 tests binary digit
-containment through Lucas's congruence (page 4; line 43). Section 7 encodes
+containment through Lucas's congruence (page 4; line 41). Section 7 encodes
 the run of a deterministic counter machine with INC and TESTDEC
 instructions: Lemma 7.1 (page 16; line 350) builds, for each recursively
 enumerable S ⊆ N^n, a counter machine that halts from the input counters

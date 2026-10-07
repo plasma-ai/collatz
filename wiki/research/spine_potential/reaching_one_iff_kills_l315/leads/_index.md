@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-07T12:50:18Z
+updated: 2026-10-07T13:57:14Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads
@@ -82,11 +82,11 @@ universal floor and both strengthened prongs remain open.
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/kc_corner_window_weld/_index|kc_corner_window_weld/]]: Cross-front weld of two predicates: K_C, the sufficiency ladder's shared cycle
 clause (= K_0), restricted to a cell (p,k) IS the corner_window
 door's no-integral-closure demand there — x_w = c_w/Delta is the
-composed shortcut fixed point, verified exactly through p <= 12. So
-G0's mechanism walls filter every universal K_C pose (the survivor
-spec transfers verbatim), and partial K_C theorems land beyond
-Hercher's m <= 91, where uniform-in-m exclusions with K unbounded
-are one shape. Identification, not warrant.
+composed shortcut fixed point, exact through p <= 12. So G0's
+mechanism walls filter every universal K_C pose (the survivor spec
+transfers), and partial K_C theorems land beyond Hercher's m <= 91,
+where uniform-in-m exclusions with K unbounded are one shape.
+Identification, not warrant.
 
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/keyhole_coordinate_intrinsics/_index|keyhole_coordinate_intrinsics/]]: Tier-0 lead: what the tight keyhole coordinate is, intrinsically.
 Valid tight coordinate sequences are cut out of the raw product of

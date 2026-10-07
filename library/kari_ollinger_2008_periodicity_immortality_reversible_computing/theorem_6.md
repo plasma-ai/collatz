@@ -11,7 +11,7 @@ desc: |
   reaches the other. Pages 5–6; proof sketch read, not verified.
 tags: []
 sources: []
-created: 2026-10-07T00:00:00Z
+created: 2026-10-07T02:02:46Z
 updated: 2026-10-07T12:52:08Z
 ---
 

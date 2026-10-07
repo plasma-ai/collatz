@@ -10,8 +10,8 @@ desc: |
   sketch read, not verified.
 tags: []
 sources: []
-created: 2026-10-07T00:00:00Z
-updated: 2026-10-07T12:34:06Z
+created: 2026-10-07T02:02:46Z
+updated: 2026-10-07T13:56:29Z
 ---
 
 # Theorem 3: periodicity of reversible two-counter machines is undecidable
@@ -57,8 +57,9 @@ undecidable by Theorem 1, whose appendix proof (page 14) builds from a
 two-counter machine and an initial state a four-counter machine that is
 mortal iff the machine halts from (s_0, 0, 0), then makes it reversible and
 two-counter by Morita's techniques, which preserve mortality. Morita's
-conversion and Hooper's theorem are cited and not held; nothing was verified
-here.
+conversion is cited and not held, and Hooper's theorem only by the main-text
+sketch, the appendix proof resting on Minsky's halting result instead;
+nothing was verified here.
 
 What the proof gives beyond its statement, the corpus's own reading
 (author-recorded): the constructed instances are complete 2-RCMs, periodic

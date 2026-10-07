@@ -16,7 +16,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-07T12:35:28Z
+updated: 2026-10-07T13:39:38Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market
@@ -67,7 +67,7 @@ bridge.
   unconditionally by an unrefereed release preprint, claims checked,
   proofs not verified; Hooley's GRH only for positive density), which
   L73 (vi) bars from the ladder's \(E\)-odd, \(k\)-even rungs (the
-  2026-10-07 note below).
+  Artin kill below).
 - `LIVE CARRIER`: abc's radical consequence at L568's divisor/order lane;
   the Bugeaud--Laurent per-prefix cap at L568's exact zero-run site; and
   ESS's explicit solution count at L580's endpoint-only bridge
@@ -102,38 +102,37 @@ positive Mersenne carry \(2^g-1\) in L580.  The raw abc-radical and Artin
 inputs are twin-blind; their DL-POSITION bridges must consume the anchored
 carry before either can bear on a kill.
 
-**2026-10-06: the Artin row's premise is rescoped.**  The GRH-ARTIN row
-(row 5 of `market_table.md`) assumed Hooley's theorem under the Riemann
-hypothesis for the Kummer fields' Dedekind zeta functions only to obtain a
-reservoir \(\mathcal A_2\) of primes with \(\operatorname{ord}_p(2)=p-1\).
-The release preprint
+**The Artin row's premise.**  The GRH-ARTIN row (row 5 of
+`market_table.md`) keeps its name for continuity; its hypothesis is not
+GRH.  Hooley's theorem under the Riemann hypothesis for the Kummer fields'
+Dedekind zeta functions enters only for the positive relative density of
+the reservoir \(\mathcal A_2\) of primes with
+\(\operatorname{ord}_p(2)=p-1\), which none of the bridges uses.  The
+reservoir itself is a thin supply the release preprint
 [[../library/openai_2026_primitive_roots_every_admissible_integer_base/_index|OpenAI (2026), primitive roots for every admissible integer base]]
-claims that reservoir unconditionally:
+claims unconditionally:
 [[../library/openai_2026_primitive_roots_every_admissible_integer_base/theorem_1_1|its Theorem 1.1]]
 gives, for every admissible base and in particular for 2, at least
 \(c\,x/(\log x)^2\) primes with primitive root 2 in every open dyadic
 interval \((x,2x)\) with \(x\) large, with constants the paper calls
 absolute for base 2 but does not display.  It is an unrefereed manuscript:
 claims checked here, proofs not verified, and its prime construction takes
-an input from a companion release preprint.  What changes: the row's
-hypothesis is no longer GRH; the reservoir is a thin supply the preprint
-claims unconditionally, and GRH is needed only for the positive relative
-density that none of the bridges used.  What does not change: nothing
-here bears on L315's standing, and the three bridges THIN-ARTIN, CRT-ORDER
-and DL-POSITION are not advanced.  One narrowing is the corpus's own: by
+an input from a companion release preprint.  Nothing here bears on L315's
+standing, and the preprint advances none of the three bridges THIN-ARTIN,
+CRT-ORDER and DL-POSITION.  One narrowing is the corpus's own: by
 [[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73 (vi)]], every
 prime divisor of a rung \(2^E-3^k\) with \(E\) odd and \(k\) even has 2 as
 a quadratic residue, so THIN-ARTIN can be met only on rungs outside that
-quadrant (on coprime rungs, only odd-\(k\) rungs).  Row 1 gains a method
-note only (`market_table.md`, below its table).
+quadrant (on coprime rungs, only odd-\(k\) rungs).  Row 1 carries a method
+note only, on the release's \(\mu(\pi)=2\) preprint (`market_table.md`,
+below its table).
 
-**2026-10-07: the Artin row is re-judged against its target and killed
-there.**  The row's target is L568's `dlog_avoidance_count` lead, and
-L568's conditional reduction carries its inventory across every rung of
-the ladder.  The nine certified rungs of that ladder (the
-`rho_coset_identification` evidence) include \((19,12)\) and
-\((149,94)\), both with \(E\) odd and \(k\) even, and \((19,12)\) is the
-dlog lead's own worked case; such rungs recur without end along the
+**The Artin row is killed for its target.**  The row's target is L568's
+`dlog_avoidance_count` lead, and L568's conditional reduction carries its
+inventory across every rung of the ladder.  The nine certified rungs of
+that ladder (the `rho_coset_identification` evidence) include \((19,12)\)
+and \((149,94)\), both with \(E\) odd and \(k\) even, and \((19,12)\) is
+the dlog lead's own worked case; such rungs recur without end along the
 ladder of convergents and upper intermediates (the recurrence step in
 `bridge_obligations.md`, on which the verdict is conditional); by
 L73 (vi) no prime divisor of those rungs lies in \(\mathcal A_2\) (at

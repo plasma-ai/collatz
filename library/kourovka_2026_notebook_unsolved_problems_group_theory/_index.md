@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-07T12:29:11Z
+updated: 2026-10-07T13:56:29Z
 ---
 
 # Kourovka Notebook (2026): unsolved problems in group theory, 21st issue
@@ -46,7 +46,10 @@ https://arxiv.org/pdf/1401.0300v47 with its arXiv record, TeX source
 1,476,249 bytes, 317 pages whose printed page numbers equal the file pages.
 No canonical reading copy is held: the converter's TeX pass does not accept
 the notebook's class file, and the entries below were read on the page images
-and in the TeX source. The preface (page 4) describes the issue as the 21st,
+and in the TeX source. The notebook's later arXiv version
+[arXiv:1401.0300v48](https://arxiv.org/abs/1401.0300v48), dated 6 October
+2026, is not held; its TeX source was read on 2026-10-07 for entry 21.74 only,
+which is unchanged there. The preface (page 4) describes the issue as the 21st,
 with 150 new problems, comments on problems from earlier issues solved since
 the 2022 edition, and an archive of solved problems. The arXiv record
 (https://arxiv.org/abs/1401.0300v47, read 2026-10-06) names arXiv's
@@ -136,7 +139,7 @@ three-generator cousin of the two-involution question its route would decide,
 and 18.48 only through the Bardakov–Iskra and Pan preprints that its prior-art
 check lists.
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|The
-hardness_frontier_register]] carries, since 2026-10-06, a prospective
+hardness_frontier_register]] carries a prospective
 bijective-fence row, its row (iv), that records 21.74 through that lead and
 consumes nothing from this card; it has no row for 21.73 or 18.47. A
 prospective hook, consumed by no page yet:

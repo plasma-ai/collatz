@@ -9,7 +9,7 @@ desc: |
   Posed after Collatz's 1932 permutation. Page 599; proof read, not verified.
 tags: []
 sources: []
-created: 2026-10-07T00:00:00Z
+created: 2026-10-07T02:02:46Z
 updated: 2026-10-07T12:33:20Z
 ---
 

@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T13:41:39Z
 ---
 
 # Hercher (2023): There are no Collatz m-cycles with m <= 91
@@ -70,4 +70,4 @@ published at this card's claims-checked standing by
 family exclusion]], for its actual-hit branch at m <= 91 only; the m >= 92
 branch there uses none of this source.
 
-Read status: claims checked — Theorem 21 read at proof level against both the arXiv v3 and the JIS version of record (its printed proof found broken at the window-minima step and repaired as Theorem 21' on L183, whose evidence re-runs the seven printed calibration rounds exactly), its inventory [H] Lemma 8, Lemma 20, Remark 7, Theorem 14, Theorem 16 and Lemma 22 each re-read at proof level there (Lemma 22 re-implemented in L183's evidence), and Definition 4, Corollary 19, Theorem 23, Corollary 24 Table 1, Corollary 29 and Remark 31 read against both texts on L4's proof page with the load-bearing constants cross-checked by two independent extractions; the computational corollaries (19, 24, 29) are consumed as printed statements with their computer proofs unverified (C++ programs for Corollaries 19 and 29, a Sagemath worksheet resting on Theorem 21, Corollary 19 and the cited m-independent bound for Corollary 24; the Corollary 29 program is recorded defective as a certifier), so the card stops short of proof verified.
+Read status: claims checked — Theorem 21 read at proof level against both the arXiv v3 and the JIS version of record (its printed proof found broken at the window-minima step and repaired as Theorem 21' on L183, whose evidence re-runs the seven printed calibration rounds exactly), its inventory [H] Lemma 8, Lemma 20, Remark 7, Theorem 14, Theorem 16 and Lemma 22 each re-read at proof level there (Lemma 22 re-implemented in L183's evidence), and Definition 4, Corollary 19, Theorem 23, Corollary 24 Table 1, Corollary 29 and Remark 31 read against both texts on L4's proof page with the load-bearing constants cross-checked by two independent extractions; the computational corollaries (19, 24, 29) are consumed as printed statements with their computer proofs unverified (C++ programs for Corollaries 19 and 29, a Sagemath worksheet resting on Theorem 21, Corollary 19 and the cited m-independent bound for Corollary 24; the Corollary 29 program is recorded defective as a certifier), so the card stops short of proof verified. The converter's reading copy prints Simons-de Weger's bound on page 2 as m > 68 where the print reads m >= 68; the PDF governs the sentence.

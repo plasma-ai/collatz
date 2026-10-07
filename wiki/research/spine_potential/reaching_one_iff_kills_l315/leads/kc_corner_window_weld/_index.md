@@ -4,18 +4,18 @@ desc: |
   Cross-front weld of two predicates: K_C, the sufficiency ladder's shared cycle
   clause (= K_0), restricted to a cell (p,k) IS the corner_window
   door's no-integral-closure demand there — x_w = c_w/Delta is the
-  composed shortcut fixed point, verified exactly through p <= 12. So
-  G0's mechanism walls filter every universal K_C pose (the survivor
-  spec transfers verbatim), and partial K_C theorems land beyond
-  Hercher's m <= 91, where uniform-in-m exclusions with K unbounded
-  are one shape. Identification, not warrant.
+  composed shortcut fixed point, exact through p <= 12. So G0's
+  mechanism walls filter every universal K_C pose (the survivor spec
+  transfers), and partial K_C theorems land beyond Hercher's m <= 91,
+  where uniform-in-m exclusions with K unbounded are one shape.
+  Identification, not warrant.
 tags: []
 sources: []
 research_state: ready
 review_status: reviewed
 last_reviewed: 2026-10-03
 created: 2026-08-05T22:36:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T13:42:28Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/kc_corner_window_weld

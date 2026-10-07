@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-07T12:58:31Z
+updated: 2026-10-07T13:53:54Z
 ---
 
 # Theorem 1.1: the torsion problem in nV is unsolvable for n ≥ 2
@@ -36,8 +36,8 @@ configuration, so that its transition relation is a bijection F of S × A^Z
 is the identity for some n.
 
 Theorem 1.1 (page 1): for every n ≥ 2 the torsion problem for nV is
-unsolvable. No decidability statement is made for V itself, where the
-introduction records the torsion problem as solvable.
+unsolvable. It says nothing about V itself, whose torsion problem the
+introduction records as solvable, citing Belk–Matucci.
 
 ## Proof and role
 

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-03T05:46:17Z
-updated: 2026-10-03T05:59:15Z
+updated: 2026-10-07T13:57:14Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/kc_corner_window_weld/evidence/verify
@@ -23,16 +23,13 @@ identification survives off the trivial cells (2r, r); the
 function-field fence does not transfer to K_C; the one-defect route is
 mis-attributed. No tier is asserted.
 
-[[research/spine_potential/reaching_one_iff_kills_l315/leads/kc_corner_window_weld/evidence/verify/review_grade|review_grade]]: Grade, by a distinct grader in a fresh context, of the blind
-refutation-charge review of the kc_corner_window_weld lead frozen on
-2026-10-03. The report passes. Every verdict is re-derived: twenty-three
-agree, one is sharpened (the "precisely the shape" novelty sentence is
-refuted-as-stated as a characterization, by L573's fixed-cell exclusion)
-and one is relabeled (the posed act (ii) is a proposal whose open outcome
-is refuted, not a defective proof). Required corrections R1 to R5 are
-accepted, R1 and R3 with amended text; the suggested corrections stay
-suggested. Outcome: reviewed once the corrections land, research state
-ready, no bearing on a tier-1 or tier-2 claim. No tier is asserted.
+[[research/spine_potential/reaching_one_iff_kills_l315/leads/kc_corner_window_weld/evidence/verify/review_grade|review_grade]]: Grade, by a distinct grader, of the blind refutation-charge review of the
+kc_corner_window_weld lead. The report passes: every verdict is re-derived,
+twenty-three agree, one is sharpened (the "precisely the shape" sentence is
+refuted as a characterization) and one relabeled (the posed act (ii) is a
+proposal whose open outcome is refuted, not a defective proof). Corrections R1
+to R5 are accepted, R1 and R3 with amended text. Outcome: reviewed, research
+state ready; no tier is asserted.
 
 ***
 

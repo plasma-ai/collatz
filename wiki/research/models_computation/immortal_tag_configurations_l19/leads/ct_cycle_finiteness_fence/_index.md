@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-07T12:58:31Z
+updated: 2026-10-07T13:45:20Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence
@@ -211,7 +211,7 @@ orbits of M. Moduli: every class modulus in the doubling word for g_M is
 {2,3}-smooth, the domain pieces have modulus dividing 1296s, but the image
 classes carry the slope factors (16, 81/16, 16/81, 1/16 on the toy machine),
 so they do not all divide 1296s; the probe checks them against 2m times these
-slopes. Extra counters cost
+slopes and 1. Extra counters cost
 extra primes p ≠ 5 (every such p has p^4 ≡ 1 mod 5) and land in
 CT_{2,3,p,...}(Z). Checked on a toy machine whose orbit structure is known by
 construction; the general compilation proof is to be written, reusing the
@@ -315,9 +315,12 @@ problem page records the caveat).
 
 1. The source chain. G1 is pinned, and the model and the pointwise notion
    fit the composition; what the pinning did not remove is that Theorem 3's
-   proof rests on Morita's conversion of counter machines and on Hooper's
-   theorem, which Kari-Ollinger cite and the corpus does not hold, and that
-   the proofs are read, not verified.
+   proof rests on Morita's conversion of counter machines, which
+   Kari-Ollinger cite and the corpus does not hold (the main-text sketch of
+   Theorem 1, page 4, also rests on Hooper's theorem, not held, which the
+   appendix proof, page 14, replaces by a direct four-counter argument from
+   Minsky's halting result, based on an idea from Blondel-Cassaigne-Nichitiu,
+   not held), and that the proofs are read, not verified.
 2. The syntactic exclusion of incomplete or non-surjective machines is
    consistent with the source, which defines periodicity for complete
    machines: a machine failing the check is not periodic, so sending it to a
@@ -398,10 +401,10 @@ did not reach, so the check is repeated before any write-up.
    tame_wild_dichotomy lead]] carries a note deducing that an element of
    infinite order with only finite cycles is wild, so that, on the (1,3,3,4)
    row of Kohl's held preprint, tameness does not decide (b); what
-   remains is to pin Kohl's 2008 Example 6.7 (recalled as a wild element with
-   cycles of every length ≡ 1 mod 3; on the probe's window every one of its
-   orbits closes) from its source, Kohl, J. Symbolic Comput. 43 (2008),
-   545–581, not held.
+   remains is to pin Kohl's 2008 Example 6.7 (recalled, transcription
+   unverified, as a wild element with cycles of every length ≡ 1 mod 3; on
+   the probe's window every one of its orbits closes) from its source, Kohl,
+   J. Symbolic Comput. 43 (2008), 545–581, not held.
    [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's
    ambient_class_transposition_sandwich]] carries a pointer to this lead and
    the remark that an undecidability route for 21.74 needs an encoding of

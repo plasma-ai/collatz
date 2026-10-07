@@ -21,9 +21,12 @@ shadow fails. Checks, in order:
    configurations (A, x, y) with x + y <= 8 lie on cycles of length 2(x+y)+2,
    and the doubling word for g
    (one class transposition per class modulo 5184, plus nu) agrees with the
-   formula side at one point of every residue class modulo 2 * 5184 = 10368,
-   so that every one of its 5184 factors moves a tested point (nu(n) lies in
-   the support of exactly one factor), partitions the even integers, has
+   formula side at one point of every residue class modulo 2 * 5184 = 10368
+   (nu(n) lies in the support of exactly one factor; and since nu maps that
+   window onto itself and the domain classes of the factors are the odd
+   classes modulo 10368, every one of the 5184 factors is exercised through
+   its domain class, a property of the window that the coverage check
+   records rather than tests on its own), partitions the even integers, has
    every modulus {2,3}-smooth, with the image moduli carrying the slope
    factors the lead page records, and, iterated as the word itself from the
    doubled pour configurations 2n and 2n+1, closes with the pour cycle
@@ -254,7 +257,7 @@ def check_toy_machine(checker: Checker, half: int, word_half: int) -> None:
     if word_half >= toy_machine.MODULUS:
         exercised = {hits[0] for hits in moved if len(hits) == 1}
         checker.check(
-            "every one of the 5184 factors of b_g moves some point of the word window",
+            "every factor of b_g is exercised through its domain class (a property of the nu-invariant window)",
             exercised == set(range(1, len(word))),
             f"{len(exercised)} of {len(word) - 1} factors exercised",
         )

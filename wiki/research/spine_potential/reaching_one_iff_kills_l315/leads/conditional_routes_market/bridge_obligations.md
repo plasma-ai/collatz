@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:25:41Z
-updated: 2026-10-07T12:35:28Z
+updated: 2026-10-07T13:39:38Z
 ---
 
 # Priced bridge obligations for the live market rows
@@ -119,8 +119,8 @@ front transfer remains before L315.
 ## GRH-ARTIN — target: L568 `dlog_avoidance_count`
 
 **Label.**  The row keeps its original name for continuity with
-`market_table.md` and the lead page; since 2026-10-06 the hypothesis the
-name recalls is confined to the density clause below.
+`market_table.md` and the lead page; the hypothesis the name recalls is
+confined to the density clause below.
 
 **Input actually supplied.**  Let \(\mathcal A_2\) be the set of primes
 \(p\) with \(\operatorname{ord}_p(2)=p-1\).  Unconditionally, by
@@ -131,7 +131,7 @@ release preprint), there are constants \(c>0\) and \(x_0\) such that every
 open dyadic interval \((x,2x)\) with \(x\ge x_0\) contains at least
 \(c\,x/(\log x)^2\) primes of \(\mathcal A_2\); the paper states that the
 constants for base 2 are absolute but displays no value.  Dedekind-zeta
-GRH in Hooley's family is now needed only for the stronger statement that
+GRH in Hooley's family is needed only for the stronger statement that
 \(\mathcal A_2\) has positive relative density among the primes (Artin's
 asymptotic).  None of the three bridges consumes density, so the row's
 premise is the thin supply the preprint claims unconditionally (claims
@@ -143,7 +143,7 @@ wall-relevant conductor, or at least a specified infinite subsequence
 sufficient for the front's transfer, has a prime divisor in
 \(\mathcal A_2\).  A count of primes in dyadic intervals, like a positive
 density among all primes, gives no such result for a prescribed thin
-sequence.  *Parity narrowing (2026-10-06), from the corpus's own
+sequence.  *Parity narrowing, from the corpus's own
 [[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73 (vi)]]
 (tier 0):* for every prime \(p\mid 2^E-3^k\), \((2|p)^E=(3|p)^k\); on a
 rung with \(E\) odd and \(k\) even this forces \((2|p)=1\), so
@@ -178,13 +178,13 @@ than an empirical factorization list; an increment only toward a target
 that needs no \(E\)-odd, \(k\)-even rung, which the Kill below shows
 L568's every-rung target is not.
 
-**Kill (met for the every-rung target, 2026-10-07).**  The parity
-narrowing is a narrowing, not a kill, only for a target that needs no
-\(E\)-odd, \(k\)-even rung.  This row's target needs them: L568's
-conditional reduction carries its inventory (lift, anchor and the
-2/3-prime identification) across every rung, the `dlog_avoidance_count`
-lead's worked case is the pinned \((19,12)\) rung, and the nine certified
-rungs of the ladder (the `rho_coset_identification` evidence) include
+**Kill (met for the every-rung target).**  The parity narrowing is a
+narrowing, not a kill, only for a target that needs no \(E\)-odd,
+\(k\)-even rung.  This row's target needs them: L568's conditional
+reduction carries its inventory (lift, anchor and the 2/3-prime
+identification) across every rung, the `dlog_avoidance_count` lead's
+worked case is the pinned \((19,12)\) rung, and the nine certified rungs
+of the ladder (the `rho_coset_identification` evidence) include
 \((19,12)\) and \((149,94)\), both with \(E\) odd and \(k\) even.  Those
 certified rungs are finite data, and THIN-ARTIN is asymptotic, so the
 kill also needs such rungs to recur along the whole ladder.  They do on

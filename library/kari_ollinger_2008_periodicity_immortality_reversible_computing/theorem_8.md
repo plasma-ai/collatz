@@ -10,7 +10,7 @@ desc: |
   forwards and backwards. Page 9, full proof page 19; read, not verified.
 tags: []
 sources: []
-created: 2026-10-07T00:00:00Z
+created: 2026-10-07T02:02:46Z
 updated: 2026-10-07T00:00:00Z
 ---
 

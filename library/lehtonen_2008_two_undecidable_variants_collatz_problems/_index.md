@@ -12,8 +12,8 @@ desc: |
 tags: []
 sources: []
 license: reserved
-created: 2026-10-07T00:00:00Z
-updated: 2026-10-07T12:33:20Z
+created: 2026-10-07T02:02:46Z
+updated: 2026-10-07T13:41:39Z
 ---
 
 # Lehtonen (2008): two undecidable variants of Collatz's problems
@@ -100,7 +100,11 @@ halts on w_0.
 Problems 1 and 7, Conjectures 2 and 3, Definition 4, Lemma 5 and Theorems 6
 and 8 were read clause by clause on the page images on 2026-10-07; the two
 proofs (pages 598–600) were read as exposition, and the injectivity and
-surjectivity case analysis of Theorem 8's f was not checked.
+surjectivity case analysis of Theorem 8's f was not checked. The converter's
+reading copy prints both bracket codes of Definition 4 as C′([ ]) where page
+597 reads C′([) = 20 and C′(]) = 200, runs the first page's front matter
+together, drops its footer and doi line, and spells Erdös as Erdős; the PDF
+governs Definition 4.
 
 **Bears on.**
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The

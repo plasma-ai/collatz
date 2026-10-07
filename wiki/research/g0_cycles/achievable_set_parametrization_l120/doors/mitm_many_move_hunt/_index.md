@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T21:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T13:53:54Z
 ---
 
 # research/g0_cycles/achievable_set_parametrization_l120/doors/mitm_many_move_hunt
@@ -74,12 +74,20 @@ operations on every execution, on inputs of polynomial bit length
 n integers), on a word RAM with words of about 4(n + b) bits
 (claims checked, proofs not verified). If the claim holds, the
 2^{n/2} meet-in-the-middle rate is not a lower bound for randomized
-subset-sum decision on such inputs. It does not touch
-this door: the hunt is an exact window optimization over the
-ternary box {-1, 0, +1}^T with certified optima and calibrated
-distributions, whereas the preprint decides a {0,1} yes/no
-question with no optimum, witness or exactness guarantee on a
-single run, and names the ternary subset-balancing family only as
-related work with no claim of its own. MITM's 3^{|T|/2} remains the
-honest cost of the certified search class, and the wall's verdict
-is unchanged.
+subset-sum decision on such inputs. It does not touch this door,
+for three reasons that bind. The hunt is an optimization: it
+returns the certified window optimum of |rho mod D|/D, which an
+exact-target yes/no decision neither locates nor certifies, a
+bounded-error negative answer certifying nothing. The box is
+ternary: a window value over u in {-1, 0, +1}^T is a {0,1}
+instance only on two items per site (u_i + 1 = v_i + w_i over two
+copies of each coefficient, repeated integers being allowed), so
+n = 2|T| and the preprint's rate reads 2^{0.98 |T|}, above the
+3^{|T|/2}, about 2^{0.79 |T|}, of the ternary meet-in-the-middle
+used here; the preprint names subset balancing over a fixed
+finite coefficient set, {-1, 0, +1} among them, only as related
+work with no claim of its own. And the bound is asymptotic, for
+n >= N_c with constants C_c and N_c the theorem does not give,
+under the hypothesis b <= n^c, while D here runs to ~302,000
+bits at |T| <= 30. MITM's 3^{|T|/2} remains the honest cost of
+the certified search class, and the wall's verdict is unchanged.

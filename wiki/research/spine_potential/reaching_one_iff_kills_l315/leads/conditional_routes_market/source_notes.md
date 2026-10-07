@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:25:41Z
-updated: 2026-10-07T12:35:28Z
+updated: 2026-10-07T13:39:38Z
 ---
 
 # Source audit for the conditional-routes market
@@ -121,10 +121,10 @@ positive-density reservoir of primes \(p\) with
 sequence of integers, or a prime factor of every member of such a sequence,
 meets that reservoir.
 
-Since 2026-10-06 the market cites Hooley only for the positive-density
-clause.  The existence of infinitely many such primes, with a dyadic lower
-bound, is taken from the release preprint recorded next, with its standing
-disclosed there.
+The market cites Hooley only for the positive-density clause.  The
+existence of infinitely many such primes, with a dyadic lower bound, is
+taken from the release preprint recorded next, with its standing disclosed
+there.
 
 ## OpenAI release preprint, primitive roots for every admissible base
 
@@ -163,8 +163,8 @@ primes so counted have \(\operatorname{ord}_p(2)=(p-1)/2\) is the corpus's
 own step, which the paper does not state, and the variant is not a row for
 that reason.  What it does not consume: Theorem 1.2, Propositions 2.1 and
 2.2, and anything about the prime divisors of \(2^E-3^k\), which the paper
-does not address; the parity narrowing of THIN-ARTIN, and the row's kill
-for L568's every-rung target (2026-10-07), are the corpus's own L73 (vi).
+does not address; the parity narrowing of THIN-ARTIN and the row's kill
+for L568's every-rung target are the corpus's own L73 (vi).
 
 ## OpenAI release preprint, the irrationality exponent of \(\pi\)
 
@@ -181,7 +181,7 @@ Theorem 1.1 says that for every real \(\nu>2\) there is an integer
 \(Q(\nu)\) effectively.  Nothing in the market consumes it: the row 1
 method note in `market_table.md` records only that the result concerns
 \(\pi\), not \(\log_2 3\), and is ineffective, so it is not the effective
-bound row 1's deliverable names and leaves the row's verdict unchanged.
+bound row 1's deliverable names and does not bear on the row's verdict.
 
 ## Bourgain--Lindenstrauss--Michel--Venkatesh, effective
 \(\times a,\times b\)

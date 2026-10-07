@@ -2,20 +2,17 @@
 name: research/spine_potential/reaching_one_iff_kills_l315/leads/kc_corner_window_weld/evidence/verify/review_grade
 title: Grade of the independent review of the kc_corner_window_weld lead
 desc: |
-  Grade, by a distinct grader in a fresh context, of the blind
-  refutation-charge review of the kc_corner_window_weld lead frozen on
-  2026-10-03. The report passes. Every verdict is re-derived: twenty-three
-  agree, one is sharpened (the "precisely the shape" novelty sentence is
-  refuted-as-stated as a characterization, by L573's fixed-cell exclusion)
-  and one is relabeled (the posed act (ii) is a proposal whose open outcome
-  is refuted, not a defective proof). Required corrections R1 to R5 are
-  accepted, R1 and R3 with amended text; the suggested corrections stay
-  suggested. Outcome: reviewed once the corrections land, research state
-  ready, no bearing on a tier-1 or tier-2 claim. No tier is asserted.
+  Grade, by a distinct grader, of the blind refutation-charge review of the
+  kc_corner_window_weld lead. The report passes: every verdict is re-derived,
+  twenty-three agree, one is sharpened (the "precisely the shape" sentence is
+  refuted as a characterization) and one relabeled (the posed act (ii) is a
+  proposal whose open outcome is refuted, not a defective proof). Corrections R1
+  to R5 are accepted, R1 and R3 with amended text. Outcome: reviewed, research
+  state ready; no tier is asserted.
 tags: []
 sources: []
 created: 2026-10-03T05:51:37Z
-updated: 2026-10-03T05:51:37Z
+updated: 2026-10-07T13:42:28Z
 ---
 
 # Grade of the independent review of the kc_corner_window_weld lead
