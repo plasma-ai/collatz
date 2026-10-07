@@ -19,8 +19,9 @@ What this checks
 3. Threshold: eps* > 2.44e-9 certified, and the exact stack identity
    eps* = 15 beta_19 + 10 beta_21 + beta_22, so every admissible pair
    (c_19 <= 15, c_21 <= 9) has beta-sum strictly below eps*.
-4. Wrap exclusion: max E = beta_1 - beta_22 < 1/2 as an exact form
-   comparison (the corrected justification of the E in (-eps*, 0)
+4. Wrap exclusion: max E = beta_1 - beta_21 < beta_1 - beta_22 < 1/2,
+   the last bound as an exact form comparison (beta_21 > beta_22 by
+   check 2; the corrected justification of the E in (-eps*, 0)
    step; "|E| < 1" alone would not exclude the wrap branch).
 5. Pair table: all 159 admissible pairs (c_19, c_21) != (0, 0) have
    b = c_19 q_19 + c_21 q_21 < q_22 and the exact integer ceil
@@ -340,7 +341,7 @@ def main():
 
     # ---- 4. wrap exclusion
     max_e = sub(beta[1], beta[22])
-    checker.check('max E = beta_1 - beta_22 < 1/2',
+    checker.check('max E = beta_1 - beta_21 < beta_1 - beta_22 < 1/2',
                   theta.interval(max_e)[1] < Fraction(1, 2))
 
     # ---- 5. pair table: exact additive margins

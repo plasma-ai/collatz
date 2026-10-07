@@ -78,10 +78,10 @@ if __name__ == "__main__":
     print("\n-- corner extrapolation (the MCLD requirement is 5.52 bits per crossing)",
           flush=True)
     for log2r in (30, 50, 60, 64, 65.9, 67):
-        cbar = 73.4 - 2.0                       # floor minus a mean run length of 2
+        cbar = log2(T0) - 2.0                   # floor minus a mean run length of 2
         print(f"   log2 r={log2r:5.1f}  heuristic yield={cbar - log2r:6.2f} bits/crossing"
               f"  {'BEATS' if cbar - log2r > 5.52 else 'FAILS'} the 46-fold growth",
           flush=True)
-    print(f"   crossover at log2 r = {73.4 - 2.0 - 5.52:.2f}, i.e. r = "
-          f"{2 ** (73.4 - 2.0 - 5.52):.3E}; the corner's crossing count is at most "
+    print(f"   crossover at log2 r = {log2(T0) - 2.0 - 5.52:.2f}, i.e. r = "
+          f"{2 ** (log2(T0) - 2.0 - 5.52):.3E}; the corner's crossing count is at most "
           f"K/2 = {K_CORNER / 2:.3E}", flush=True)

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-24T14:30:00Z
-updated: 2026-10-07T21:12:00Z
+updated: 2026-10-07T22:37:52Z
 ---
 
 # research/wall/sign_datum/blind_f_ownership_l415/doors/recorded_ideation_kills_sign
@@ -28,8 +28,8 @@ closure ruling the entries cite are not linked from this page, nor
 is any report or grade of the skeptic review each proposal is
 described as having received, so the judgments stay
 author-recorded). Six proposals: five whose claimed sign mechanism
-died against the certified record, and one parked as an
-already-closed shape. They are the negative counterpart of the
+died against the certified record or a misquoted premise, and one
+parked as an already-closed shape. They are the negative counterpart of the
 claim's discipline: what the committed sign-blind class data owns,
 and what a proposal must read beyond it to consume the sign.
 
@@ -115,6 +115,10 @@ relabeling's reach.
 **Reopens if** an entry's own reopening condition is met. The general lesson
 this door adds to the claim it sits on: proposals die here not
 because sign reading is impossible but because each claimed
-consumption point was, on inspection, relabel-equivariant --
-what the committed sign-blind class data owns is what the claim
-above adjudicates.
+consumption point, on inspection, read nothing that differs between
+the signs -- a relabel- or c-equivariant datum (the mu compiler,
+the membership kernel, sign-split invariant objects), a quantity
+pinned at weight 0 at both signs (the amortizer), or a premise
+misquoted from the corpus (proof-rule escalation); the parked entry
+is anti-equivariant but an already-closed shape. The claim above
+rules on what the committed sign-blind class data owns.

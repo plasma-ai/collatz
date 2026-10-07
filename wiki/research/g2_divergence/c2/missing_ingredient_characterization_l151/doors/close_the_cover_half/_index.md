@@ -2,15 +2,16 @@
 name: research/g2_divergence/c2/missing_ingredient_characterization_l151/doors/close_the_cover_half
 desc: |
   Door on L151: sufficiency's cover half -- upgrade the h = 1
-  bookkeeping theorem (exact self-propagation, zero discarded mass,
-  L133) to exact COVER (residual emptiness). No h = 1 statement can
-  decide it; it is exactly the depth-uniformity gap named on L56.
-  Open.
+  bookkeeping half (L133, +1 side only: the affine state sigma_1
+  determines one generation exactly on a growing affine filtration,
+  no pin consumed) to exact COVER (residual emptiness). No h = 1
+  statement can decide it; it is exactly the depth-uniformity gap
+  named on L56. Open.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T22:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:31:45Z
 ---
 
 # research/g2_divergence/c2/missing_ingredient_characterization_l151/doors/close_the_cover_half
@@ -22,14 +23,17 @@ updated: 2026-09-05T00:54:50Z
 **Target.** The half of Hypothesis MI's sufficiency that the proved
 package does not touch: show that pin + unbounded-depth cuts +
 congruence base yield exact COVER -- the residual set empty -- not
-merely exact self-propagation.
+merely the exact one-generation determination of the bookkeeping half.
 
 **Why h = 1 cannot decide it.** The bookkeeping half
 ([[theory/g2_divergence/c1/L133_boundary_consumption_transitions/_index|L133]])
-closes one generation exactly: zero discarded mass, generation by
-generation, pro-finitely. But residual emptiness needs the seeded
-induction -- the pin as base case -- to close at UNBOUNDED depth,
-and any horizon-1 statement is silent about depth uniformity. The
+closes one generation exactly on the +1 side: the affine state sigma_1
+determines the child multiset with zero discarded mass, its pullbacks
+determine generation g on an affine filtration growing by one 3-power
+and one additive term per generation, and no pin is consumed. But
+residual emptiness needs the seeded induction -- the pin as base
+case -- to close at UNBOUNDED depth, and any horizon-1 statement is
+silent about depth uniformity. The
 gap is precisely the residual obstruction of
 [[theory/g2_divergence/c1/L56_anchored_ray_family/_index|L56]]: positive
 density forces depth >= c log x / log log x, so a cover argument

@@ -6,13 +6,14 @@ desc: |
   -> 0.7875) but caps are upper bounds; the certified level-3 floor
   3881/10000 sits below the level-2 cap, and Lemma P gives only
   non-strict monotonicity. Routes: a level-3 floor above
-  log2(191/125), or per-schedule LOWER bounds on rho at k = 3.
+  log2(191/125), or per-schedule LOWER bounds on rho at k = 3 (a
+  rise only as certified by stationary witnesses).
   Bears on the sup question sup_k gamma*_k = 1.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T22:00:00Z
-updated: 2026-10-07T20:51:43Z
+updated: 2026-10-07T22:33:19Z
 ---
 
 # research/g2_divergence/realization/level3_density_barrier_l113/doors/strict_rise_2_to_3

@@ -49,7 +49,7 @@ status: proved
 tier: 0
 depends_on: [L56, L88]
 created: 2026-07-23T21:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:39:57Z
 ---
 
 # theory/g2_divergence/c1/L107_word_bound_transport
@@ -112,10 +112,13 @@ number L132), which self-improves the base of (b) to roughly
 d + floor(log2 x)/2 inside the class; parts (a)-(c) are unaffected
 (their proofs never used E-run freedom), and (b) stays correct as
 stated, non-tight by about 2^d. Second, the true-tree comparison:
-the true backward tree satisfies a base close to HALF of (b)'s (each
-true odd step's exponent has fixed parity, determined by the
-parent's class mod 3), so the residual true-versus-class gap is an
-O(d) slot-budget term, not a parity channel -- the
+the true backward tree satisfies the base
+floor((d + floor(log2 x))/2) + 4 of L56 (d)(ii) -- half of (b)'s
+log2(x)-coefficient and a quarter of its d-coefficient (each true
+odd step's exponent has fixed parity, determined by the parent's
+class mod 3) -- so against the parity-improved class base the
+residual true-versus-class gap is an O(d) slot-budget term, not a
+parity channel; the
 missing-ingredient hunt this transport feeds accordingly narrows to
 the value/anchor channel (the offset calculus of
 [[theory/g2_divergence/c1/L153_offset_sum_telescope/_index|L153]] is that

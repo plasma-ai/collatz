@@ -5,11 +5,11 @@ desc: |
   full N^(1/2) budget on heavy words -- dies against the proof's
   counting at fixed depth and at its depth k* ~ 0.35 log2 N) and the
   dormant sharper-constants program (rate toward D(11/20 || 1/2), dip
-  exponent toward log 3 / log 4).
+  exponent toward ~0.896 under Ax3's depth cap, short of log 3 / log 4).
 tags: []
 sources: []
 created: 2026-07-23T20:10:07Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:30:44Z
 ---
 
 # research/g2_divergence/b2/class_a_statistics_l32/doors

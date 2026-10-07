@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:30:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T22:43:26Z
 ---
 
 # theory/spine_potential/L38_schema_v2_reduction/_proof
@@ -167,8 +167,9 @@ symbol-reading rule fires from every point of every class of the real orbit.
 Known kills narrow the openings: congruence-based give-back discharges fail
 within the finite-residue fragment of (K)
 ([[theory/spine_potential/L39_negative_cycle_shadows/_index|L39]]), and the parametric
-give-back case is closed at the capstone (L62, case (I.b)); a density-floor
-discharge is conditional on L31. The surviving routes are collected on the
+give-back case is closed at the capstone (L62, case (I.b)); L39 also excludes a
+density-floor discharge, conditionally on L31. The surviving routes are
+collected on the
 [[research/spine_potential/schema_v2_reduction_l38/doors/firing_wall/_index|firing wall
 door]], which is this claim's open frontier, not a defect of the theorem: the
 reduction is proved as stated, with (O1) as certificate data.

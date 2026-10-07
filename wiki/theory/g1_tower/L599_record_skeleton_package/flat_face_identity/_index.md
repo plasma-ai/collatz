@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T20:45:00Z
-updated: 2026-10-07T20:16:05Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g1_tower/L599_record_skeleton_package/flat_face_identity
@@ -21,9 +21,9 @@ updated: 2026-10-07T20:16:05Z
 
 [[theory/g1_tower/L599_record_skeleton_package/flat_face_identity/evidence/_index|evidence/]]: Machine evidence for the flat-face bank price: the score/bank
 identity, the per-hop 15th-power price, the Mersenne flat-hop
-exclusion corollary, and the per-run telescope bound — 347,947
-anchor hops over 20,000 odd seeds plus eight fixed extras, exact
-integers, four mutation controls.
+exclusion corollary, and a run-summed form of the per-hop price —
+347,947 anchor hops over 20,000 odd seeds plus eight fixed extras,
+exact integers, four mutation controls.
 
 ***
 

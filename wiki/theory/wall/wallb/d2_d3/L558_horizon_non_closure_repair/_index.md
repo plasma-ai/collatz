@@ -109,7 +109,7 @@ status: proved
 tier: 0
 depends_on: [L198, L199]
 created: 2026-07-27T13:05:08Z
-updated: 2026-10-07T22:21:06Z
+updated: 2026-10-07T22:44:06Z
 ---
 
 # theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair
@@ -173,9 +173,10 @@ whether L167's jump recession directions are class-realizable at the horizon
 is recorded there as open. So the class-unrealizability that part (iii)
 cites from L199 is an open clause there, and part (iii) rests on that open clause as well as
 on tier-0 L198; it fails the verification contract's dependency reading. The exact response and cone parts are re-derived
-here. The graded
+here. The unreviewed
 [[research/wall/wallb/d2_d3/horizon_non_closure_l301/leads/jumpx1_read_vector_classes/_index|JUMP_X1
-read-vector lead]] motivated the full fiber classification; its formulas are
+read-vector lead]] (no grading record is filed with it) motivated the full
+fiber classification; its formulas are
 re-derived rather than imported.
 
 **Scope and the separate validity row.** Part (iii) retains all surviving

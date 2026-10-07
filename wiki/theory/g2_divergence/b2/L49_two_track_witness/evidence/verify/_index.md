@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:39:57Z
 ---
 
 # theory/g2_divergence/b2/L49_two_track_witness/evidence/verify
@@ -33,12 +33,17 @@ harness.
 
 **What it closes.** The sweep computes the exact discrepancy
 suprema over EVERY N <= 30000 at k <= 13 for S_W, S_W', and S_W(m)
-with m in {3, 4, 13} (m = 13 machine-tested nowhere else) -- the
-observed suprema 4095/2048, 16379/8192, 16381/8192 land just under
-the proof's strict-two-deltas ceiling, certifying the bound sharp
-AND holding. The analytic recount reproduces interval counts from
-Lemma-T residue classes with no orbit simulation, matching direct
-simulation at all k <= 10 over awkward N values.
+with m in {3, 4, 13} (m = 13 machine-tested nowhere else). It checks
+S_W and S_W(m) against the bound 2 of the proof's two-deltas count and
+S_W' against its stated bound 8, which comes from the S_W' sandwich,
+not that count (the primary evidence observes a maximum deviation of 3
+for S_W'). The review recorded the suprema 4095/2048, 16379/8192 and
+16381/8192, each just under 2, without assigning them to the five
+sweeps; no sweep found a deviation above its bound, so both bounds
+hold over the swept range and the recorded values show the bound 2
+nearly attained there. The analytic recount reproduces interval
+counts from Lemma-T residue classes with no orbit simulation,
+matching direct simulation at all k <= 10 over awkward N values.
 
 **Running it.** `python3 main.py` (~9 s; the `--quick` flag is
 accepted and ignored -- the sweep is the content; exit 0 = green).

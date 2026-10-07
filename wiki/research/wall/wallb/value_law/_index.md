@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall/wallb/value_law
@@ -26,7 +26,8 @@ period-1 case. The missing lemma is residue-pattern stability of the
 rho-minimizing word past the strip, since P1 shifts single realized
 words while EQ compares census minima; the recorded routes are a
 growth law for cheapest INTO-u budgets (L264's question) and a
-direct r = 1 pattern argument.
+residue-pattern enumeration toward a hands-on r = 2 tail proof,
+the r = 1 tail being proved for every E on L243.
 
 [[research/wall/wallb/value_law/margin_collatz_comparison_l253/_index|margin_collatz_comparison_l253/]]: Approaches to sharpening L253's ends-complementarity verdict, that
 the target-anchored 3-adic last-letter read and the source-anchored

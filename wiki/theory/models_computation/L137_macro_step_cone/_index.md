@@ -55,7 +55,7 @@ status: proved
 tier: 0
 depends_on: [L17, L18, L138, L139]
 created: 2026-07-23T17:52:00Z
-updated: 2026-10-07T19:49:02Z
+updated: 2026-10-07T22:42:05Z
 ---
 
 # theory/models_computation/L137_macro_step_cone
@@ -190,7 +190,8 @@ L139 Corollary S via L138's localization (D) and L138's D' corollary
 need neither. A grid-completeness incident in this claim's history (a 32-of-32 count once claimed while the true certificate count
 was 30) is preserved honestly at the
 [[research/models_computation/macro_step_cone_l137/doors/grid_count_honesty/_index|grid_count_honesty]]
-door; the open want of direct LP duals for the j%16 pair is the
+door; the open statement-level recount of the grid as 32 certificate-backed
+cells (the direct LP duals for the j%16 pair being retained) is the
 [[research/models_computation/macro_step_cone_l137/doors/jmod16_direct_duals/_index|jmod16_direct_duals]]
 door; the refutation surface (independent encoder, independent simplex,
 independent table re-derivation) is recorded at the

@@ -63,7 +63,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T03:10:00Z
-updated: 2026-10-07T19:50:04Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/wall/wallb/d4_d5/L250_anchor_product_law
@@ -84,7 +84,7 @@ census under BOTH conventions (pair 27/11/10/6, unpruned
 34/11/14/6); the anchored identity and floor on all four (c, a)
 cells; the s-law and criterion by full-period scans; the 3511/1093
 order structure; the (3511^2, 2) four-cell table with the
-certificate-only witness check. Runtime ~0.1 s quick and full.
+certificate-only witness check. Runtime ~1 s quick, ~2 s full.
 
 ***
 
@@ -213,9 +213,10 @@ this cluster, cited bare.
 1. Independent fresh-context verification to re-earn the tier; the
    recorded attack surface is the s-law itself — hunt an equal-s cell
    pair with differing verdicts in an independent enumeration.
-2. Any push on the sign-consumption question starts by consuming
-   L253/L254 and L234's open-face statement, per the dormant door —
-   not this page.
+2. Any push on the sign-consumption question starts from L234's
+   (PROD) clause, which adjudicates this law (sigma-variant, not
+   sign-consuming alone), and the open face its proof leaves, with
+   L253/L254 as context, per the dormant door — not this page.
 
 ## Research
 

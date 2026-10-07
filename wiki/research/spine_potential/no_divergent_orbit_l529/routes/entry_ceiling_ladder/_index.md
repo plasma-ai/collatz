@@ -6,14 +6,15 @@ desc: |
   (L327, L343 and L547 tier 0) rung A kills every profile
   beta < 1/(A+2), and the full ceiling ("O(log X) odd points below
   X") is equivalent modulo the score dichotomy to "the band is
-  seedless" — a strengthened Garcia-Tal with no published partial.
+  seedless" — a strengthening of Garcia-Tal's power-saving count
+  (their window bound (6)); no o(X^epsilon) count was found in print.
   Fixed-modulus sieves cannot close it (L327 fence): the closer must
   couple occupancy across scales. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T01:00:00Z
-updated: 2026-10-07T20:03:28Z
+updated: 2026-10-07T22:36:13Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes/entry_ceiling_ladder
@@ -28,6 +29,11 @@ sub-linear score band: E-words (theta -> +infinity, summable deficit)
 whose odd-point count below the p-th odd time grows like p^beta,
 beta < 1 -- the residual enemy ground after the score dichotomy
 narrows E and the linear strata fall to their own instruments.
+Corrected 2026-10-07: the desc had called the full ceiling a
+strengthened Garcia-Tal "with no published partial"; the held paper's
+window bound (6) and Corollary 1 (p. 249) already give a power-saving
+count of a divergent orbit's points below X, so what print lacks is
+an o(X^epsilon) count.
 
 ## The coordinate (band = occupancy)
 

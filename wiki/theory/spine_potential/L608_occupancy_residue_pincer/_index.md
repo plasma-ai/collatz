@@ -38,10 +38,13 @@ statement: |
   word of every divergent orbit is a bounded-remainder sequence with
   an absolute bound, and N20.2 becomes effective:
   `sum_l ||M_l alpha|| < 6033` on every divergent boundary-hit
-  orbit; (N23.1) every divergent H1-TENDING orbit lies in N19 arm 1
-  or arm 2, the finite-drift hypothesis of N20.2 is automatic on
-  every divergent boundary-hit orbit, and on the finite-hit tail the
-  perturbation `s_i = sum_(j>=i) d_j` is defined and tends to zero.
+  orbit (`alpha = 2 - log_(3/2) 2`, N5's rotation number, and `M_l`
+  the pass-gap from each excursion exit to the next hit, N20.2);
+  (N23.1) every divergent H1-TENDING orbit (H1 the tower horn in
+  L577(E)'s TENDING form) lies in N19 arm 1 or arm 2, the
+  finite-drift hypothesis of N20.2 is automatic on every divergent
+  boundary-hit orbit, and on the finite-hit tail the perturbation
+  `s_i = sum_(j>=i) d_j` is defined and tends to zero.
   H1 is consumed nowhere (N23/N23*/N23** hold for every divergent
   positive shortcut orbit); critical slowness is NOT excluded — a
   critically slow divergent orbit could still live in arm 2, and the
@@ -50,7 +53,7 @@ status: proved
 tier: 0
 depends_on: [L577, L607]
 created: 2026-08-01T06:40:00Z
-updated: 2026-10-07T20:22:45Z
+updated: 2026-10-07T22:51:30Z
 ---
 
 # theory/spine_potential/L608_occupancy_residue_pincer
@@ -116,7 +119,13 @@ Tier 0, author-recorded: candidate proofs at their stated fences,
 recorded by the authoring chain after its own adversarial audit and
 an in-chain independent re-verification pass. Independent
 verification beyond tier 0 belongs to the verify channel; nothing
-here asserts it.
+here asserts it. On 2026-10-07 the statement's (N23**) and (N23.1)
+clauses were corrected from the bare symbols `alpha`, `M_l` and H1
+to symbols with their conventions named (`alpha = 2 - log_(3/2) 2`,
+N5's rotation number; `M_l` the exit-to-hit pass-gap of N20.2; H1
+the tower horn in L577(E)'s TENDING form), as the shared derivation
+(N5, N20, N20.2) and L577's clause (E) define them; the claim's
+meaning is unchanged.
 
 ## Roadmap
 

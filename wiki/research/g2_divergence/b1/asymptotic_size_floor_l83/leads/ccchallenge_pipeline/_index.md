@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:50:55Z
+updated: 2026-10-07T22:29:16Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/leads/ccchallenge_pipeline
@@ -112,6 +112,8 @@ asserts only where mechanized external inputs will first exist.
 formal artifact for import as a kernel-grade external object under
 the corpus evidence contract -- re-run under the corpus toolchain,
 never rely on the self-report; a K-L artifact that re-runs in-tree
+and checks an LP feasible point (formalizing the paper's theorems
+alone leaves the numerically computed k = 11 point uncertified)
 promotes this lead to a route under the exact_lp_certification door,
 and a vetted cycle-exclusion artifact does the same on L119's side.
 Until then the lead is navigation for where mechanized external

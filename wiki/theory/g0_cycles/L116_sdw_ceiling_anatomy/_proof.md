@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:10:00Z
-updated: 2026-10-07T20:29:10Z
+updated: 2026-10-07T22:38:36Z
 ---
 
 # theory/g0_cycles/L116_sdw_ceiling_anatomy/_proof
@@ -227,9 +227,12 @@ of exactly two inequality shapes:
   Corollary 11).
 - (N2) an m-aware margin lower bound: a replacement for (C5) whose
   strength grows with m. Any polynomial-type bound Lambda >
-  (cK)^{-A} -- the shape of all current linear-forms-in-logarithms
-  technology -- reproduces the A log_2 K term in the crossing with
-  only the constant changed; closing the window this way needs
+  (cK)^{-A} -- the shape of effective irrationality measures such
+  as Rhin's estimate (C5) -- reproduces the A log_2 K term in the
+  crossing with only the constant changed; the general two-log
+  bounds have the weaker shape ln Lambda >= -C (ln K)^2 at fixed
+  bases 2 and 3, which gives a (log_2 K)^2 term, so the conclusion
+  holds a fortiori. Closing the window this way needs
   Lambda > eta^{-K/m}-type awareness, i.e. a bound that knows the
   margin cannot be small when K/m is small. A better Baker-grade
   constant cannot close the gap; the log is structural.

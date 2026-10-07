@@ -1,18 +1,18 @@
 ---
 name: theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/extended_levels
 desc: |
-  Extended-level census package (j = 16-30, exhaustive, exact
-  integers, two agreeing instruments): the registered non-dipping
-  filter excludes nothing at any enumerated level, the 0.66j+1
-  chained-run display fails at every level 16-30 (violation share
-  25-40%, both proxies agreeing), and neither hypothesized count
-  shape shows onset of decay through j = 30. Computational
-  evidence at the enumerated levels; the crossover display
-  (j ~ 44-46) is a display, not a theorem.
+  Extended-level census package (even j = 16-30, exhaustive, exact
+  integer enumeration, two agreeing instruments sharing one forward
+  core): the registered non-dipping filter excludes nothing at any
+  enumerated level, the 0.66j+1 chained-run display fails at every
+  enumerated level (violation share 25-40%, both proxies agreeing),
+  and neither hypothesized count shape shows onset of decay
+  through j = 30. Computational evidence at the enumerated levels;
+  the crossover display (j ~ 44-46) is a display, not a theorem.
 tags: []
 sources: []
 created: 2026-07-31T15:45:00Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-10-07T22:39:51Z
 ---
 
 # theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/extended_levels
@@ -56,7 +56,13 @@ updated: 2026-09-17T00:52:45Z
 ***
 
 Tier 0, author-recorded; computational evidence at the enumerated
-levels. Exact integers throughout; two instruments; no tier moves.
+levels. Exact integer enumeration (the normalized count shapes in the
+class-aggregate outputs are stored as three-decimal floats); two
+instruments sharing one forward-enumeration core; no tier moves. The
+halving, independence and feasibility sentences below are corrected to
+the findings of the verification report's subject (d)
+(`../verify/report.md`), which refuted them as stated while the
+numerical core survived its disjoint sampled recount.
 
 ## What this package establishes
 
@@ -65,18 +71,21 @@ levels. Exact integers throughout; two instruments; no tier moves.
    per-level global minimum interior (703, 1819, 4255, 14495, 26623,
    69535, 77671, 159487) always exceeds the registered dip floor
    (1, 2, 4, 16, 32, 128, 256, 1024); the min-interior/floor ratio
-   narrows 830x to 155x over j = 24 to 30, halving every two levels.
+   narrows from about 832 to about 156 over j = 24 to 30 (832, 543,
+   303, 156: falling by a factor between 1.5 and 1.95 every two
+   levels, not halving exactly).
    Structural reason: a window interior must climb back above 2^j, so
    interiors are bounded below by the peak-record floor (~2^(0.55 j)
    measured; the observed minima are the familiar record holders),
    while the dip floor grows like 2^j/j^4; the measured growth puts
-   the first possible exclusion near j ~ 44-46, beyond feasible
-   enumeration (display, not a theorem). Hence the operational
-   corridor class COINCIDES with the unfiltered beyond-threshold
-   class at every feasible level: the corridor restriction is
-   untestable by census, and the finite falsification data honestly
-   covers the operational class.
-2. **The 0.66j+1 chained-run display fails at every level 16-30**,
+   the first possible exclusion near j ~ 44-46, beyond the enumerated
+   levels (display, not a theorem). Hence the operational corridor
+   class COINCIDES with the unfiltered beyond-threshold class at every
+   enumerated level: the census has not engaged the corridor
+   restriction (no theorem shows that no feasible census could), and
+   the finite falsification data covers the operational class.
+2. **The 0.66j+1 chained-run display fails at every enumerated
+   level** (even j = 16-30),
    with violation share 25-40% of the qualifying class and maximum
    chains 29-92 against display bounds 11.6-20.8 (both registered
    proxies agree on every violation count). The j = 12 zero of the
@@ -102,10 +111,15 @@ levels. Exact integers throughout; two instruments; no tier moves.
   `DISPLAY-FAILS-AT-j`. The baseline `--levels 10 12 14` run reproduced
   every recorded number of the first-probe evidence
   (`rs_10_12_14.json` holds the independent baseline agreement).
-- `rs_census.py`: an independent implementation of FORMULATION.md's
-  registered convention (streaming, no row storage; tracks the
-  per-level global interior minimum and the unfiltered-class
-  aggregates). Exact agreement with the probe on every shared
+- `rs_census.py`: a second implementation of FORMULATION.md's
+  registered convention, written from that text rather than from the
+  probe (streaming, no row storage; tracks the per-level global
+  interior minimum and the unfiltered-class aggregates). It is not
+  independent of the probe: both walk each odd exit forward with the
+  same Syracuse step, valuation, gap and chain predicates, so their
+  agreement does not guard against a bug in that shared core; the
+  verification's reverse-enumeration sample is the disjoint check.
+  Exact agreement with the probe on every shared
   statistic at every co-run level, both proxies; carried alone to
   j = 26, 28, 30 (`rs_<j>.json`). Re-run: `python3 rs_census.py
   --levels <j> --output-json out.json`; each level runs to completion,

@@ -6,13 +6,13 @@ desc: |
   exponent_sharpening.py (the optimal Chernoff tilt and the sharp
   s > 138/139 reach), ks_ledger_discharge.py (the L565 CONCLUSION
   discharge chain), reach_separation.py (the calibrated dyadic-block
-  probe), and two independent verifiers (converge_independent.py,
-  resolve_independent.py) re-deriving the rules shared-nothing.
-  Stdlib only; every verdict printed.
+  probe), and two shared-nothing author-side checks, tier 0
+  (converge_independent.py, resolve_independent.py), re-deriving the
+  rules. Stdlib only; every verdict printed.
 tags: []
 sources: []
 created: 2026-07-31T22:32:12Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:36:43Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving/evidence
@@ -41,8 +41,9 @@ exits 0.
 
 ***
 
-The census chain is paired with independent re-derivations at every
+The census chain is paired with shared-nothing re-derivations at every
 step: the chain drivers, the sharpened exponent, the L565 discharge,
-the calibrated reach probe, and two shared-nothing verifiers whose
-protocol the appendix records. Committed logs carry zero evidentiary
+the calibrated reach probe, and two shared-nothing author-side checks
+whose protocol the appendix records as tier 0, not independent
+non-author verification. Committed logs carry zero evidentiary
 weight; re-run each driver (stdlib only) and require exit 0.

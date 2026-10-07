@@ -47,7 +47,7 @@ status: proved
 tier: 0
 depends_on: [L376]
 created: 2026-07-23T20:48:00Z
-updated: 2026-10-07T19:34:24Z
+updated: 2026-10-07T22:39:36Z
 ---
 
 # theory/g1_tower/L377_u1_residual_collapse
@@ -95,7 +95,8 @@ is 2^22.13, against 2^46.89 for the O^2 envelope and 2^47 for the
 windowed benchmark — the uniform clauses pay ~25 bits for covering
 every O with one constant). What survives is stated exactly by the
 successor charge: the doors of this claim (free resonances,
-depth-taxed rows, giant O) plus the u >= 2 face and (t1) on
+depth-taxed rows, giant O) plus the u != 1 face (every mantissa ratio
+other than 1, including u < 1) and (t1) on
 [[theory/g1_tower/L381_u2_collar/_index|L381]].
 
 **Pages.** [_proof.md](_proof.md) carries the three lemmas with

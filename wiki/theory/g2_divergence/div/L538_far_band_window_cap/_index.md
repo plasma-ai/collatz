@@ -46,7 +46,7 @@ depends_on:
   - L341
   - L536
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T21:53:38Z
+updated: 2026-10-07T22:41:14Z
 ---
 
 # theory/g2_divergence/div/L538_far_band_window_cap
@@ -139,5 +139,9 @@ the asymptotic multiplier hidden by \(\sim\).
 **Next:**
 
 1. Pin the quoted window convention and \(r(j)\) exactly.
-2. Extend the finite certificate past \(j=100000\), or supply a
-   complete analytic estimate with its multiplicative constant.
+2. Supply an estimate or certificate valid at every level \(j>100000\),
+   such as a complete analytic estimate with its multiplicative constant.
+   No finite extension of the certificate closes L565's G2 gap: the
+   countermodel in L565's defect record, zero counts up to the last
+   certified level and \(\lfloor 2^j/j\rfloor\) after it, adapts to any
+   finite range.

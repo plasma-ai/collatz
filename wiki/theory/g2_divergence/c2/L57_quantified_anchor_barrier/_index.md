@@ -21,8 +21,9 @@ statement: |
   data contains an element of the residue class of 1 mod 3^k with
   size at most A. Then: (a) threshold theorem: for every
   A >= 3^k - 1, every exponent gamma-hat certified for the -1 system
-  (this corpus certifies 1093/2500), every delta < gamma-hat and every constant
-  C, the co-x^delta completeness statement ("sum_a f_a(x) >=
+  (this corpus certifies 1093/2500 at fixed composition (L15) and
+  6887/10000 windowed (L58)), every delta < gamma-hat and every
+  constant C, the co-x^delta completeness statement ("sum_a f_a(x) >=
   x - C x^delta for all large x") is not derivable from the +1
   axioms (i)-(vii) plus (vii''_{k,A}); the witness is the negation
   pullback based at 3^k - 1, attaining the floor, and the base-1
@@ -51,7 +52,7 @@ status: proved
 tier: 0
 depends_on: [L15, L16, L88]
 created: 2026-07-23T20:35:00Z
-updated: 2026-10-07T20:11:29Z
+updated: 2026-10-07T22:49:57Z
 ---
 
 # theory/g2_divergence/c2/L57_quantified_anchor_barrier
@@ -193,7 +194,11 @@ corrected from "A in [2, 8) at k = 1 is unwitnessed" to "has no
 polylog-count witness", since the k = 1 floor is 3 - 1 = 2 and
 Theorem 2 ([_proof.md](_proof.md) sec 3) witnesses every A >= 2;
 the same correction is made in the scope repair above and in
-[_proof.md](_proof.md) sec 7.
+[_proof.md](_proof.md) sec 7. On 2026-10-07 the statement's figure for
+gamma-hat was corrected from "this corpus certifies 1093/2500" to 1093/2500
+at fixed composition (L15) and 6887/10000 windowed (L58), matching L16's
+statement and L58's (6887/10000 at k = 9, sign-uniform for every base
+prime to 3, so for the -1 trees of 1, 5 and 17).
 
 ## Roadmap
 
@@ -211,8 +216,9 @@ the same correction is made in the scope repair above and in
    toward derivability boundary.
 2. Front 2: decide the dilation band A in [2, 3^k - 1) -- a growth
    bound that closes it or a dilated witness that survives it.
-3. Front 3: the k = 1 band A in [2, 8) at polylog-count grade,
-   unwitnessed on either side.
+3. Front 3: the k = 1 band A in [2, 8) at polylog-count grade --
+   Theorem 2's pullbacks witness it, but neither a polylog-count
+   witness nor an obstruction to one is known.
 
 ## Research
 

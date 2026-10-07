@@ -10,7 +10,7 @@ x^(p') for c = p'/q'):
 1. Enclosure: 2^84 < 3^53 and 3^306 < 2^485, so 84/53 < L3 < 485/306
    (L3 = log2 3) and in particular L3 > 1.
 2. Family response profiles at c = 1/2 and c = 2/3, asserted against
-   the derived closed forms on grids with members 2^160-2^207,
+   the derived closed forms on grids with members 2^160-2^216,
    affineness certified along explicit floor-period subsequences of t
    (second differences vanish); all non-{x, x+1} U_PRIMARY reads
    pinned constant per family, gamma differences 0 or constant:

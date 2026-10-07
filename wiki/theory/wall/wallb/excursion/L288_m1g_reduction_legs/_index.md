@@ -82,7 +82,8 @@ statement: |
 
   FENCES: nothing beyond r <= 10 is claimed by this row's own
   finite legs; RX2 and RX3 are stated at c = +1 ONLY (the c = -1
-  mirrors would live at +1 mod 3^L -- untested, unclaimed); RX3
+  mirrors would live at +1 mod 3^L -- unclaimed; the RX2 mirror
+  run is probe data only, L <= 8 on L297's evidence); RX3
   kills exactly the DEFINED format class (fixed-level 3-adic
   congruence relaxations), no other format; the port
   reformulation is an equivalence, not progress on truth. [map:
@@ -92,7 +93,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T20:39:50Z
+updated: 2026-10-07T22:43:59Z
 ---
 
 # theory/wall/wallb/excursion/L288_m1g_reduction_legs
@@ -175,7 +176,10 @@ was corrected from "any proof must consume magnitude data" to "any all-r
 proof would have had to consume magnitude data (moot: the all-r reading
 is refuted from r = 22, L314)", since
 [[theory/wall/wallb/excursion/L314_diagonal_break/_index|L314]] (THEOREM
-(the break)) refutes the all-r reading the clause presupposed open.
+(the break)) refutes the all-r reading the clause presupposed open. On 2026-10-07 the
+FENCES gloss "untested, unclaimed" for the c = -1 mirrors was corrected to
+"unclaimed", the RX2 mirror run being probe data only (L <= 8, on the
+evidence suite of L297).
 
 ## Roadmap
 

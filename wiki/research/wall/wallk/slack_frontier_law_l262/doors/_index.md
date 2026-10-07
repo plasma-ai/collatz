@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:05:06Z
-updated: 2026-10-07T21:38:22Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall/wallk/slack_frontier_law_l262/doors
@@ -17,12 +17,14 @@ updated: 2026-10-07T21:38:22Z
 [[research/wall/wallk/slack_frontier_law_l262/_index|..]]
 
 [[research/wall/wallk/slack_frontier_law_l262/doors/spine_growth_residual/_index|spine_growth_residual/]]: Open door of L262: the asymptotic fate of the failure frontier
-sigma_fail(r) reduces exactly to the growth of the cheapest
-INTO-u spines B_u(r) over the beater anchor sets, both signs.
-The executed increments wobble irregularly (c = -1: 3,2,2,2,2,1;
-c = +1: 4,1,1,2,3,2, no period visible), a constructive floor
+sigma_fail(r) turns on the growth of the cheapest INTO-u spines
+B_u(r) over the beater anchor sets, both signs, exactly so as far
+as the frontier law holds (proved for r <= 7 only). The executed
+increments wobble irregularly (c = -1: 3,2,2,2,2,1; c = +1:
+4,1,1,2,3,2, no period visible), a constructive floor
 B_u(r+1) >= B_u(r) + 1 holds on doubly-defined cells, and
-widening-vs-collapse is the sign of (spine growth - s). No growth law, no mechanism.
+widening-vs-collapse is read off min_u[e_u + B_u(r)] - s r. No
+growth law, no mechanism.
 
 ***
 

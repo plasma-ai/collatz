@@ -40,7 +40,7 @@ status: refuted
 tier: 0
 depends_on: [L150, L40]
 created: 2026-07-23T21:50:00Z
-updated: 2026-10-07T20:18:17Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g2_divergence/b1/L161_true_pessimal_exponent
@@ -60,8 +60,9 @@ witness at 13 -> 17, extracted per the corpus's refutation-file law.
 
 [[theory/g2_divergence/b1/L161_true_pessimal_exponent/evidence/_index|evidence/]]: Machine evidence for L161: the fence-failure witness (13 -> 17
 shift-2) and never-start-4 menu census to 10^6, the gap identity,
-the canonical floor endpoint re-certification, the six surviving
-mass certificates by exact rational brackets (q-th-power verified),
+the six surviving mass certificates by exact rational brackets
+(q-th-power verified: the two canonical floor endpoints and the four
+f_min certificates),
 the placement-minimum mechanism over both groupings, the atlas
 identities, and the killed friendliest-placement consequence.
 

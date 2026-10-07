@@ -2,14 +2,15 @@
 name: research/g2_divergence/ks_mass_closing_composite_l565/routes/within_budget_transfer
 desc: >-
   Route: the within-budget confined-walk bound — Terras partition exactness up
-  to the digit budget plus a supermartingale tilt gives an unconditional class
-  bound closing the exit-side census pose at its stated j^-4 target; g-constant,
-  so the weighted leg stays open.
+  to the digit budget plus a supermartingale tilt proposes an unconditional
+  class bound for the exit-side census pose at its stated j^-4 target,
+  author-recorded and not yet stated with constants or checked by a harness;
+  g-constant, so the weighted leg stays open.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T18:40:17Z
-updated: 2026-10-07T21:16:46Z
+updated: 2026-10-07T22:32:44Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes/within_budget_transfer

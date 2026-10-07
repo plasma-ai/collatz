@@ -3,16 +3,16 @@ name: research/wall/wallk/consumption_necessity_cells_l157/doors/b_only_refutati
 desc: |
   Open kill door: exhibit a sign-blind (B-only) refutation of c = +1
   positive integrality inside a minus-witness cell -- this would
-  contradict Theorem 1 (part (II)). Expected failure mode of any
-  candidate: a smuggled oriented-atom read, either fiber-pinning
-  ("x is a value of an M_{3,+1} orbit") or a mu-invariant predicate
-  that reads c sign(x); audit the candidate's atoms against the
-  mirror lemma's classification first.
+  contradict clause (II) (the proof page's Theorem 1). Expected
+  failure mode of any candidate: a smuggled oriented-atom read,
+  either fiber-pinning ("x is a value of an M_{3,+1} orbit") or a
+  mu-invariant predicate that reads c sign(x); audit the candidate's
+  atoms against the mirror lemma's classification first.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T20:40:00Z
-updated: 2026-10-07T21:16:46Z
+updated: 2026-10-07T22:38:28Z
 ---
 
 # research/wall/wallk/consumption_necessity_cells_l157/doors/b_only_refutation
@@ -29,8 +29,8 @@ refutation of "positive integral solutions of the cycle equation at
 c = +1" inside one of the minus-witness cells (1, 1), (2, 3),
 (7, 11), built entirely from sign-blind atoms -- word data, |x|,
 integrality, divisibility facts about (D, rho(V)). One such
-certificate in one witness cell kills Theorem 1 and with it the
-page's necessity reading.
+certificate in one witness cell kills clause (II) (the proof page's
+Theorem 1) and with it the page's necessity reading.
 
 **Why the door stays open and what would fool a candidate.** By the
 fiber B-isomorphism, any genuinely B-only refutation evaluated on

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:37:02Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:38:49Z
 ---
 
 # theory/g0_cycles/L575_corner_deviation_gap_fence/evidence
@@ -45,8 +45,10 @@ Exit 0 means all three legs passed:
 
 - `util/gap_bound.py` brute-forces the letter/run laws, sweeps the repaired
   cell translation, checks the predecessor witness outside its fence, and
-  checks the caps s_2 <= 114 / 190, the s_1 >= 49 band, the h <= 138 comb
-  cap, and the L573/L574 vacuity verdicts (15 checks).
+  checks the caps s_2 <= 114 / 190 (190 is the superseded all-levels cap,
+  still true; the cap of record, s_2 <= 186, is the first-deviation leg's),
+  the s_1 >= 49 band, the h <= 138 comb cap, and the L573/L574 vacuity
+  verdicts (15 checks).
 - `util/independent_caps.py` re-derives every cap in pure integer arithmetic
   with no shared code and checks the witness that the superseded iterated
   bound is not an element upper bound (13 checks).

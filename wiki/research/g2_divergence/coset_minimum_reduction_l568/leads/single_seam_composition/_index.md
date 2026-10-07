@@ -15,7 +15,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:07:31Z
+updated: 2026-10-07T22:33:21Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/single_seam_composition
@@ -36,7 +36,7 @@ recorded ground; no piece supplies the repulsion bound itself, and
 nothing here moves standing. Corrected 2026-10-07: the transport form
 was cited as a law of L568, which was refuted as stated and re-scoped
 and states none; the opener's recorded probe outcome, the window-anchor
-limit on twin verdicts, and the L528 door ranking are now stated, and
+limit on twin verdicts, and the L528 door ranking are stated, and
 the single seam is a proposal beside those obligations, not the whole
 residual.
 

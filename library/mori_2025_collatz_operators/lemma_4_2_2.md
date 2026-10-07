@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:34:51Z
-updated: 2026-10-07T07:52:41Z
+updated: 2026-10-07T22:28:32Z
 ---
 
 # Lemma 4.2.2: the cyclic subspace of e_n is the span of its orbit class
@@ -59,17 +59,19 @@ spans, that is, that the commutant consists of the diagonal operators
 constant on classes; the paper characterizes the commutant only under the
 conjecture (Theorem 4.2.6, with the unconditional Lemma 4.2.5 as its
 input). The corpus pages
-[[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/covariance_flip_no_go/_index|covariance_flip_no_go]],
-[[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/aadic_duality_orbit_transport/_index|aadic_duality_orbit_transport]],
-[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction/_index|one_object_reduction]],
-[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/_index|d1_d3_orbit_partition_enrichment]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction/_index|one_object_reduction]]
 and
-[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/banach_tarski_gating_protocol/_index|banach_tarski_gating_protocol]]
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/_index|d1_d3_orbit_partition_enrichment]]
 cite the lemma as "the reducing-subspace lattice of the concrete
 representation is the orbit partition"; that identity is their reading and
-needs an argument the paper does not print, while
+needs an argument the paper does not print, and each carries a
+transcription note saying so, while
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/covariance_flip_no_go/_index|covariance_flip_no_go]],
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/leads/aadic_duality_orbit_transport/_index|aadic_duality_orbit_transport]],
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/schreier_spectral_measure/_index|schreier_spectral_measure]]
-states the lemma at its printed scope and marks the lattice identity as
+and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/banach_tarski_gating_protocol/_index|banach_tarski_gating_protocol]]
+state the lemma at its printed scope and mark the lattice identity as
 the corpus's reading. The covariance-flip lead also
 applies it to the 3n − 1 map, for which the printed source would be the
 general Lemma 5.1.7, not Lemma 4.2.2, which is stated for the Collatz map.

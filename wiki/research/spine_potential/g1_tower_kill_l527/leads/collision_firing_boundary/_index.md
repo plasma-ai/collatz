@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T22:30:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:35:35Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/collision_firing_boundary
@@ -33,11 +33,15 @@ checks) the carrier weld, family_kill.py re-run as source audit.
 
 **Status: open; tier 0 throughout — author-recorded. Rungs:
 candidate proofs awaiting adversarial audit; every exclusion statement is
-CONDITIONAL on the filed exclusion law's own tier-0 rung
-([[research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision/_index|height_complexity_collision]]
-— the carrier of the exclusion law is that page, NOT the
-band_to_digit_transfer lead, whose transfer identity is a different
-instrument).** [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]
+CONDITIONAL on the filed exclusion law's own tier-0 rung (its carrier
+is the demand-law flank of
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]],
+into which the
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision/_index|height_complexity_collision]]
+filing was folded — not that lead's transfer identity, a different
+instrument; the flank's firing condition and exclusion law are
+refutation-failed on that lead's independent re-review of 2026-10-02,
+which assigns no tier).** [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]
 (tier 1) and [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
 (tier 0) are cited at their live rows and not re-proved.
 
@@ -200,8 +204,8 @@ door's missing object inherits that bar.
 **The strata of record for `𝒞 = {w : DIV*(w) ∧ H1(w)}`, with
 `F_w(K) = H*_w(p_w(K))/2^K` (the fence's firing functional). Labels: tier 0
 throughout; every cell's warrant carries its conditionality inline.** The
-exclusion-law carrier (`height_complexity_collision`, consuming L260(T1),
-tier 0) and the fence's THEOREM 1/Corollaries INFORM — no cell asserts their
+exclusion-law carrier (`band_to_digit_transfer`'s demand-law flank,
+consuming L260(T1), tier 0) and the fence's THEOREM 1/Corollaries INFORM — no cell asserts their
 content at a tier.
 
 > **(B1) The exact partition (unconditional, a dichotomy of the
@@ -311,7 +315,7 @@ own shadow lives on the strip route (`strip_complexity_quadratic.py`,
   discharge the pivot** (no terminating integer, no second post-tape
   compliant link).
 - **Conditional.** Every exclusion inherits the filed exclusion law's
-  tier-0 candidate rung; if that page falls, (T) falls with it — (P), (H),
+  tier-0 candidate rung; if that law falls, (T) falls with it — (P), (H),
   (a)–(c), T1/T2 survive, being statements about the words alone.
 - **Novelty unresolved.** Elementary combinatorics on words + the fenced
   classical contact (parity-vector bijection; Morse–Hedlund/rotation-word

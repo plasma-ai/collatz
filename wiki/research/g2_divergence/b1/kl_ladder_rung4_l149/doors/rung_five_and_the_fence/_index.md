@@ -4,15 +4,16 @@ desc: |
   Dormant door: the k = 5 system (classes mod 243, min-over-lifts
   at mod 729, 162 classes, smax = 162) is mechanical from the k = 4
   template but deliberately unbuilt. The increment analysis that
-  fences it: the certified-vs-untruncated gap grows ~x1.7 per level
-  while the untruncated ladder's own increments shrink; if both
-  trends persist, the net certified increment turns negative around
-  k ~ 6-7 -- measure before building.
+  fences it: the certified-vs-gamma_k gap grew 0.0147 -> 0.0292 ->
+  0.0485 (x2.0, then x1.7) while the untruncated ladder's own
+  increments shrink; if both trends persist, the net certified
+  increment turns negative around k ~ 6-7 -- measure before
+  building.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T21:50:00Z
-updated: 2026-10-07T20:46:27Z
+updated: 2026-10-07T22:30:26Z
 ---
 
 # research/g2_divergence/b1/kl_ladder_rung4_l149/doors/rung_five_and_the_fence
@@ -36,14 +37,18 @@ power-iteration-plus-bisection.
 **The fence (why it is dormant, not open).** Three compounding
 costs, measured across the built rungs k = 2, 3, 4:
 
-- The certified increment decays x0.366 per rung (0.16016 ->
-  0.05859); a k = 5 rung would add roughly +0.02 of exponent.
+- The certified increment fell x0.366 from the k = 3 rung to the
+  k = 4 rung (0.16016 -> 0.05859); a k = 5 rung would add roughly
+  +0.02 of exponent.
 - The constant collapses with the base interval:
   Delta = lambda^{-smax}/c_max at smax = 162 puts c_5 near 1e-33
   (the k = 4 value is already ~1e-12).
-- The certified-vs-untruncated gap (the advanced-term truncation
-  cost, the format's fixed toll) GREW 0.0147 -> 0.0292 -> 0.0485
-  per level, while the untruncated ladder's own increments shrink
+- The certified-vs-gamma_k gap (gamma_k minus 27/64, 149/256,
+  41/64: the advanced-term truncation cost plus rationalization,
+  delta lag and window tail) GREW 0.0147 -> 0.0292 -> 0.0485 per
+  level (x2.0, then x1.7); the truncation cost alone, the format's
+  fixed toll, grew ~0.0016 -> ~0.0268 -> ~0.0444 (L148, L149
+  cards). Meanwhile the untruncated ladder's own increments shrink
   (0.1747 -> 0.0778 -> 0.0445 -> 0.0272 toward k = 6, from the
   Krasikov-Lagarias Table 2 values pinned on the claim index).
 

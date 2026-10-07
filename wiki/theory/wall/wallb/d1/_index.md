@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T19:29:09Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/wall/wallb/d1
@@ -68,7 +68,7 @@ comparison) or a ledger-funded window (8 O log2(10/3) +
 5 Delta v >= 8N with 3 Delta v <= 2N). Persistent funded escape
 is forced into a linear checkpoint-depth tower fed through
 exactly two channels (tail-loud climbs, ladder-mode arrivals) —
-the residual object of the named gap e2_8(iii), with exact
+the residual object of the named gap L65(iii), with exact
 constants. Proved; map: T, q = 3 only.
 
 [[theory/wall/wallb/d1/L244_first_letter_dichotomy/_index|L244_first_letter_dichotomy/]]: L244 (first-letter dichotomy, kernel-checked): for odd v and odd

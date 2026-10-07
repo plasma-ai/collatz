@@ -28,7 +28,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T19:28:30Z
+updated: 2026-10-07T22:39:44Z
 ---
 
 # theory/g1_tower/L378_consecutive_germ_empty
@@ -151,7 +151,7 @@ where they occurred.
   law exhausted below 2^24 on this tree, the fenced-quantum
   constants re-derived.
 - [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
-  revision and paths, an independent fresh-context reviewer's report with its
+  paths and date, an independent fresh-context reviewer's report with its
   restatement, attacks and verdict, and a grade by a grader distinct from author
   and reviewer; the adversarial pass this card describes left none.
 - [x] The long-range face is priced, never forbidden: the rate law

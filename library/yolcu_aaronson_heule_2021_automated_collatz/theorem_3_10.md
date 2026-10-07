@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:59:59Z
-updated: 2026-10-07T06:07:46Z
+updated: 2026-10-07T22:28:35Z
 ---
 
 # Theorem 3.10: no natural matrix interpretations for the unary system
@@ -81,6 +81,5 @@ corpus,
 names this as "their unary-negative theorem", the creature test in print,
 and
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/termination_certificate_reading/_index|L527's termination_certificate_reading lead]]
-reads it as the published exclusion of a certificate class; the print's
-scope is the unary system, which that lead's phrase "for the Collatz
-system" does not carry.
+reads it as the published exclusion of natural matrix interpretations
+for Z and its reversal, with nonexistence for T left open, as printed.

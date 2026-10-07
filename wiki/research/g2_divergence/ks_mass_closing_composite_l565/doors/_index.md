@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T22:21:06Z
+updated: 2026-10-07T22:33:06Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/doors
@@ -59,8 +59,14 @@ import is dead as posed and the door closes only by minting ST --
 stating and proving the per-window dwell charge on the census class
 (the
 [[research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_import_verdict/_index|lemma_st_import_verdict]]
-lead). G2 and G3 are the legs that need new mathematics (G2, or new
-certificates covering every level).
+lead). G2 and G3 are the legs that need new mathematics: G2 an
+all-levels bound (the analytic law as a theorem, or one certificate
+covering every level), G3 the mint. L565 records that G2--G4 financed
+only its ledger conclusion, which
+[[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|L651]]
+targets without them, and that this retirement is not of record until
+L651's conservative restatement survives a fresh audit; G1 is retained
+for its non-ledger consumer.
 
 Two further scope-audit gaps -- the domination-residue hypothesis
 wording and the exit-band strip -- were named as candidates for door

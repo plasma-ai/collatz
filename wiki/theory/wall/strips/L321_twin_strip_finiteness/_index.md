@@ -79,7 +79,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T03:20:00Z
-updated: 2026-10-07T20:22:45Z
+updated: 2026-10-07T22:43:31Z
 ---
 
 # theory/wall/strips/L321_twin_strip_finiteness
@@ -243,8 +243,11 @@ door carries the face's open problem.
    and
    [[theory/g2_divergence/z/L363_rotation_constant_budget/_index|L363]];
    the door re-prices what the fired measure buys (availability
-   arithmetic, never the CF-growth lower-bound clause) and routes
-   the residue to the z-lane doors.
+   arithmetic, never the CF-growth lower-bound clause) and records
+   the all-scale values form as carried at tier 0 by
+   [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]],
+   so what the all-scale rigidification still costs is a verified
+   grade for L583.
 
 ## Research
 

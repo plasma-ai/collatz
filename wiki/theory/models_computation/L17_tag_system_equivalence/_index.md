@@ -44,7 +44,7 @@ tier: 0
 lean: Collatz.L17.claim
 depends_on: []
 created: 2026-07-23T16:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:41:48Z
 ---
 
 # theory/models_computation/L17_tag_system_equivalence
@@ -174,7 +174,7 @@ n = 7 (11 shortcut iterates vs 16 charter iterates to 1).
   [_proof.md](_proof.md) (De Mol's simulation re-derived in full for
   the exact inventory, conventions, and counts).
 - [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
+  paths and the UTC date of the examination, an independent fresh-context reviewer's report with
   its restatement, attacks and verdict, and a grade by a grader distinct
   from author and reviewer; the review this card describes (its own raw
   simulator, matched at all three declared joints, interleaving checked

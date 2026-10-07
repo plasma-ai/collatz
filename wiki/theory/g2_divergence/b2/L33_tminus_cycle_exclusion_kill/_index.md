@@ -43,7 +43,7 @@ tier: 1
 depends_on:
   - L32
 created: 2026-07-23T20:40:00Z
-updated: 2026-10-07T19:19:49Z
+updated: 2026-10-07T22:39:57Z
 ---
 
 # theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill
@@ -116,8 +116,9 @@ exact orbit arithmetic and part (c) by one-line entailment logic.
 `evidence/main.py` checks the word-count claim exhaustively for T
 (b = +1), T_minus (b = -1), and genuinely mixed j = 2 and j = 3 systems
 satisfying (Nd), for all depths k <= 9; runs a DEGENERATE j = 2 control
-(offsets colliding mod 4) and confirms the uniform count breaks -- so
-(Nd) is not removable; verifies the three cycles, their disjointness,
+(b(1) = 1, b(3) = 3, whose (Nd) images collide mod 4 though the offsets
+do not) and confirms the uniform count breaks -- so (Nd) is not
+removable; verifies the three cycles, their disjointness,
 the {5 2^m} family, and the direct-count form of Ax3 on integer ranges.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
@@ -175,9 +176,12 @@ those two edits, this card's `tier:` line, `updated:` stamp, Standing
 and Roadmap, the 2026-10-07 correction of this card's separating-datum
 paragraph (unreviewed card body: the N^(1/2) slack is consumed by L34's
 ghost ray, not by L49's members, and L35's rigidity proof uses (WD) and
-integrality, not the tight Ax3), the `updated:` stamp and a separator
-line of `_proof.md`, the `verify/` row and `updated:` stamp in
-`evidence/_index.md`, and the added `evidence/verify/` record. The
+integrality, not the tight Ax3), the 2026-10-07 correction of its How to
+verify gloss of the degenerate control (unreviewed card body: the (Nd)
+images collide mod 4, not the offsets 1 and 3; the same wording in
+`evidence/main.py` is a reviewed byte and stands), the `updated:` stamp
+and a separator line of `_proof.md`, the `verify/` row and `updated:`
+stamp in `evidence/_index.md`, and the added `evidence/verify/` record. The
 grade's PASS is the tier-1 acceptance: this card cites the grade
 (`grade.md`) and the report (`report.md`) and asserts no tier of its
 own. It applies to the statement field with its scope paragraph,

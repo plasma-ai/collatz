@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:19:14Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:39:15Z
 ---
 
 # theory/g2_divergence/b1/L192_bs4_excursion_profile/evidence/verify
@@ -24,9 +24,8 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** `main.py` was written by the fresh-context verifier
-of the synmint-zeta band during L192's adversarial verification
-round, delivered as a complete self-contained script and committed
-here verbatim.
+during L192's adversarial verification round, delivered as a
+complete self-contained script and committed here verbatim.
 
 **What it closes.** The primary evidence certifies the demand
 inequality's enclosure cells; the instrument's DISPLAY columns (the

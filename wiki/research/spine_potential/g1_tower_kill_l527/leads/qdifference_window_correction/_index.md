@@ -4,17 +4,17 @@ desc: |
   Primary-source transcription behind the q-difference fence: the
   recorded ceiling B/A < 3/2 is only the Szász 1915 (beta = 0) slice
   of Zudilin — the construction's optimized window is golden, and its
-  2-adic transposition puts (3,2) inside it (L3 < 144/89 < φ). The
-  AMV primary is retired NEGATIVE (window tops at 1.0725 < L3); the
-  published p-adic windows covering L3 are the Väänänen–Wallisser
-  pair (1989 imported on the ramp lead; 1991 measure strength) — the
-  fence's force is entirely off-ray.
+  2-adic transposition puts (3,2) inside it (log2 3 < 144/89 < φ).
+  The AMV primary is retired NEGATIVE (window tops at 1.0725 <
+  log2 3); the published p-adic windows covering log2 3 are the
+  Väänänen–Wallisser pair (1989 imported on the ramp lead; 1991
+  measure strength) — the fence's force is entirely off-ray.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T17:20:00Z
-updated: 2026-10-07T20:29:54Z
+updated: 2026-10-07T22:37:02Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction
@@ -35,7 +35,7 @@ lead, not applied there).**
 For `q = q1/q2`, `|q| > 1`, the school's parameter is
 `γ = log|q2|/log|q1|`; the height/contraction ratio is
 `ω = 1/(1 − γ)`. At a 2-adic place, `q = M/2^e` gives `ω_2 = log2(M)/e`;
-the Collatz pair `q = 3/2` has `ω_2 = L3 = 1.58496`. The fence's
+the Collatz pair `q = 3/2` has `ω_2 = log₂3 = 1.58496`. The fence's
 certificate `2^3 < 3^2` says exactly: (3,2) fails an `ω < 3/2` window.
 
 ## The transcriptions
@@ -67,17 +67,17 @@ certificate `2^3 < 3^2` says exactly: (3,2) fails an `ω < 3/2` window.
 ## The arithmetic that decides
 
 `1/3 < log_3(3/2) < (3 − √5)/2`, equivalently
-`3/2 < L3 < 8/5 <= 144/89 < φ`, integer certificates `2^3 < 3^2`
+`3/2 < log₂3 < 8/5 <= 144/89 < φ`, integer certificates `2^3 < 3^2`
 (the fence's — certifying only the β = 0 slice), `3^5 < 2^8`, and
 `3^89 < 2^144` (the window comparison at the golden convergent
 `β = 3/5`, where the 2-adic criterion reads
 `ω_2 < F(β) = (1+β)(3+β)/(β² + 2β + 2)`, `F(0) = 3/2`,
-`max F = φ`, `F(3/5) = 144/89 > L3`). The verbatim 2-adic transposition
+`max F = φ`, `F(3/5) = 144/89 > log₂3`). The verbatim 2-adic transposition
 of Zudilin's integer forms was checked in exact integers: the predicted
 valuation `v_2(Ĩ_n) = e(n² + nm) + e(n+m)(n+m+1)/2` exact in 30/30
-cases; margins negative at β = 0 (trending to `(3/2 − L3)·n²` bits — the
+cases; margins negative at β = 0 (trending to `(3/2 − log₂3)·n²` bits — the
 fence's certificate, empirically) and positive at β = 3/5 and 55/89
-(trending to `(72/25 − (89/50)·L3)·n²`); the out-of-window pair (7,2)
+(trending to `(72/25 − (89/50)·log₂3)·n²`); the out-of-window pair (7,2)
 fails hugely; the below-3/2 pair (5,4) passes at β = 0; dropping the
 `q1^{m(m−1)/2}` clearing factor leaves denominator exactly `3^36` at
 `(n, m) = (16, 9)` — the clearing is sharp. (The transposition is a
@@ -96,10 +96,10 @@ q-factorial carries `3^i − 2^i` (2-adic UNITS), never `v_2(x+1)`,
 `2^g − 1`, or a `(3x_j + 1)` window factor; nothing in it distinguishes
 genuine T from the L34 ghost. Reopening events, restated for the wall
 lead: R1 (citation — D2/D3 contain a p-adic window covering
-`ω_2 = L3`); R2 (fresh independent verification of the 2-adic transposition);
+`ω_2 = log₂3`); R2 (fresh independent verification of the 2-adic transposition);
 R3 (use — a NON-STATIONARY construction, Hecke–Mahler shape
-`Σ x^j·2^{⌊L3·j⌋}` attacked by Loxton–van der Poorten-style chains at
-the 2-adic place with window above L3: the only event that makes the
+`Σ x^j·2^{⌊j·log₂3⌋}` attacked by Loxton–van der Poorten-style chains at
+the 2-adic place with window above log₂3: the only event that makes the
 lane an instrument).
 
 ## Debt and reopening-event status (retrieval update; offered to the wall lead, not applied there)
@@ -113,16 +113,16 @@ parameter:
 `(m, s) = (1, 1)` (a maximum over a grid in δ, which the card
 reproduces from the printed formulas), shrinking in `m` along
 `m = 1, 2, 3, 4` at `s = 1` — no computed window comes near
-`ω₂ = L3 = 1.58496`; the decrease past `m = 4` is extrapolated, not
+`ω₂ = log₂3 = 1.58496`; the decrease past `m = 4` is extrapolated, not
 proved. Settled twice independently in the same sweep. R1's letter
-("D2/D3 contain a p-adic window covering `ω₂ = L3`") is therefore DEAD
+("D2/D3 contain a p-adic window covering `ω₂ = log₂3`") is therefore DEAD
 on the D2 half; D3
 (Matala-aho, PRSE A 132 (2002)) remains window-untranscribed with the
 same expected loss profile (AMV cites its (3.22)–(3.28) as the engine
 and states its own H-dependence is worse than the explicit-Padé line).
 
 **R1's spirit fires through a different print pair.** The published
-p-adic windows covering `ω₂ = L3` on the exact theta ladder are the
+p-adic windows covering `ω₂ = log₂3` on the exact theta ladder are the
 Väänänen–Wallisser pair: Manuscripta Math. 65 (1989) — already
 imported and consumed on
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the

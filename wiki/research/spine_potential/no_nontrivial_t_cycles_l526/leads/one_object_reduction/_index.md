@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T07:30:00Z
-updated: 2026-10-07T20:30:13Z
+updated: 2026-10-07T22:37:25Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction
@@ -148,9 +148,11 @@ nothing on the other three.
   exhausted by the classification itself being maximal); the
   [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/leads/bar_clause_iii_unadjudicable/_index|clause-(iii)
   lead]] records that the door bar's word "non-tautologically" is not
-  adjudicable as an extensional condition, so the residual judgment
-  there is left to the cycle front; and genuinely external
-  non-factoring class constructions lie outside L586's scope.
+  adjudicable as an extensional condition, and the door's bar block
+  records the owning program's decision on it as taken (Amendment A:
+  the anti-circularity demand binds in the bar's clause-complete
+  translation clause); and genuinely external non-factoring class
+  constructions lie outside L586's scope.
 - *Schreier to boundary (D3 -> D2).* Each of Kohl's three class
   transpositions acts on its interchanged classes by a partial affine
   map, and the three forward germs are exactly the affine alphabet

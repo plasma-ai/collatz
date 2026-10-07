@@ -6,7 +6,8 @@ desc: |
   a conditional kill of the horizon class s1 at c = 1: alpha != 0 dies by
   L558's qualified slope rows (JUMP_X1 on t == 3 mod 4), while alpha = 0
   dies if the F-a chain-supply hypothesis holds. The seven finite
-  exhibits are unconditional; F-a itself remains open. Map: T, q = 3.
+  exhibits are unconditional at their L559 validity-point thresholds,
+  all below 2^85; F-a itself remains open. Map: T, q = 3.
 tags: []
 sources: []
 id: L247
@@ -86,7 +87,7 @@ status: proved
 tier: 0
 depends_on: [L196, L200, L558, L559]
 created: 2026-07-24T02:40:00Z
-updated: 2026-10-07T21:34:09Z
+updated: 2026-10-07T22:44:06Z
 ---
 
 # theory/wall/wallb/d2_d3/L247_shallow_chain_kill
@@ -158,9 +159,12 @@ they provably fail under the charter map C — replays must use T.
   X4 shifts), which covers l in {0, 1, 2} EXCEPT when the l-bumped
   paths' deep/shallow itineraries diverge — possible only within
   O(2^-bitlen) of a dichotomy boundary ("margin events"; none
-  observed; every committed instance is UNCONDITIONAL, verified
-  forward end to end). The normalized mantissa recursion proves the
-  no-3-deep lemma even with interleaved steering doublings. What
+  observed on the constructor's own runs, though in-window l = 2
+  events exist at every scale on the raw unit-head state space;
+  every committed instance is UNCONDITIONAL at its L559
+  validity-point threshold, verified forward end to end). The
+  normalized mantissa recursion proves the no-3-deep lemma even with
+  interleaved steering doublings. What
   remains is not that lemma but the unproved assertion that one of
   the bumped itineraries, or some rung of the z-ladder, lands. The
   all-(n0, r) supply is therefore a hypothesis, not a theorem.
@@ -217,6 +221,11 @@ L200 statement's CLAIM (c = 2), VERDICT and NOT-claimed clauses. On
 three-in-a-row step, which it had asserted with its reason only: missing
 the bumped levels 0, -2 and -4 forces deep backsteps out of levels 1, -1
 and -3, three in a row on the l = 2 path, which the no-3-deep lemma forbids.
+On 2026-10-07 fence F-a's "none observed" was qualified to the
+constructor's own runs, since the `margin_events` door records in-window
+l = 2 events at every scale on the raw unit-head state space, and the
+desc's unconditional exhibits were limited to their L559 validity-point
+thresholds.
 
 **Verification-surface pricing.** A necessary-only numeric pre-gate armed
 for this door never received its input constants and never ran; because it

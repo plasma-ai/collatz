@@ -63,7 +63,7 @@ statement: |
 status: open
 depends_on: [L315, L526, L527, L528, L529, L601]
 created: 2026-09-04T07:07:45Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:43:01Z
 ---
 
 # theory/spine_potential/L714_keyhole_form_conjecture
@@ -315,9 +315,12 @@ of any conjunct must spend the sign at its own transfer identity. The
 odd-conductor coset read of orbit data is refuted as a class function
 (the five-conductor witnesses on the rendering lead); the only density
 input anywhere is Kronecker density of `{K log2 3}`, confined to ladder
-existence, outside the iff. The recorded orbit-selection functional of
-[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]] is a distinct
-object -- a completion-reading score -- and is not consumed; the
+existence, outside the iff. The orbit-selection functional recorded on
+the
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/orbit_selection_functional/_index|orbit_selection_functional]]
+lead beneath
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]] is a
+distinct object -- a completion-reading score -- and is not consumed; the
 integrality predicate here is `NatKR`/`EZ_Lambda`. The discharge by an
 effective irrationality measure of (LC) -- `Q_j + Q_{j+1} < 2^{A_j}` at
 every consecutive pair, the stage-2 master-ladder condition -- on the

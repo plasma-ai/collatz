@@ -31,7 +31,7 @@ status: proved
 tier: 0
 depends_on: [L24, L25, L26, L27, L28, L37]
 created: 2026-07-23T12:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:43:26Z
 ---
 
 # theory/spine_potential/L38_schema_v2_reduction
@@ -108,7 +108,8 @@ symbol alphabet and its determinacy); the context claims
 [[theory/spine_potential/L26_schema_v1_reduction/_index|L26]],
 [[theory/spine_potential/L27_schema_v1_impossibility/_index|L27]], and
 [[theory/spine_potential/L28_excursion_obstruction_105/_index|L28]] (schema
-v1 and its emptiness theorems) delimit the scope of the
+v1, its impossibility theorem, and the first-return-window obstruction for
+t-gauges) delimit the scope of the
 special-case conjunct. The claim is author-recorded at tier 0. An
 independent fresh-context refutation review -- re-derivation of
 Steps 1-4 and all three doors with hand-verified embedding witnesses; a
@@ -168,9 +169,9 @@ kill of the stratum lands its weight]].
    arithmetic reading neither congruences nor density (the congruence
    discharge is killed within the finite-residue fragment by
    [[theory/spine_potential/L39_negative_cycle_shadows/_index|L39]], the
-   parametric give-back case is owned by L62's ledger, and the density
-   route is conditional on L31) -- any candidate must fire through the
-   recharge transitions
+   parametric give-back case is owned by L62's ledger, and L39 excludes
+   a density discharge conditionally on L31) -- any candidate must fire
+   through the recharge transitions
    [[theory/spine_potential/L37_vt_transition_structure/_index|L37]] shows are
    realized on full residue classes.
 2. Retire the two evidence-scope observations: file an acceptance

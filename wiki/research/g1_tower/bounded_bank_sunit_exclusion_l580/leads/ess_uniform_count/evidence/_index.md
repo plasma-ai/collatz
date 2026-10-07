@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:27:09Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-10-07T22:28:34Z
 ---
 
 # research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/ess_uniform_count/evidence
@@ -41,4 +41,5 @@ python3 mutation_audit.py  # both planted mutants must die at their checks
 
 Nothing here moves a tier: the lead's verdict remains conditional on
 L580, read live at its row, and this directory is the reproduction leg
-that verification pass named, preserved unchanged.
+that verification pass named, preserved unchanged apart from the name of its
+pass sentinel.

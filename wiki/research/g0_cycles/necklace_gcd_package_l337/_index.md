@@ -15,7 +15,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g0_cycles/necklace_gcd_package_l337
@@ -34,8 +34,9 @@ Fukuhara symbol reconstruction and Rolli syllable weights.
 
 [[research/g0_cycles/necklace_gcd_package_l337/routes/_index|routes/]]: Routes of L337: the dead critical Hecke-Mahler cocycle route --
 the standard-word rho ladder as a phase-corrected boundary sum
-with a proved critical-boundary asymptotic, killed at the
-coefficient interface by L363's budget and L261's scope fence.
+with a proved critical-boundary asymptotic, killed because L363
+already holds its structure and L261's leg G2'-Z asked for rung
+availability and intercept timing, which L583 dissolves.
 
 ***
 

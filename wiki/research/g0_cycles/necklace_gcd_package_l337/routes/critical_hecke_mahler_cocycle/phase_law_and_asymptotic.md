@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-10-07T21:22:09Z
+updated: 2026-10-07T22:28:50Z
 ---
 
 # The standard-word phase law and the critical-boundary asymptotic
@@ -193,4 +193,7 @@ evidence/main.py. The surviving system is non-autonomous and
 evaluated at block multipliers 2^{p_j}/3^{q_j} -> 1; a phase-uniform
 critical-boundary estimate describes this one coefficient, and the
 route obstruction on the entry card records why that interface
-cannot serve L261's open legs.
+cannot serve L261's leg G2'-Z: its (R-a) rung availability and (R-b)
+intercept timing were never coefficient-size questions, and
+[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
+dissolves both in the values form with L363's crude budget.

@@ -1,9 +1,9 @@
 ---
 name: research/g2_divergence/coset_segment_dichotomy_l561/leads/character_sum_long_window_law
 desc: |
-  Open lead (literature): the Konyagin--Shparlinski tract's
-  character-sum bounds for exponential functions at prime-power
-  moduli -- q = 3^n with 2 a primitive root the strongest case --
+  Open lead (literature): Korobov's (1972) bounds for exponential
+  functions at prime-power moduli q = p^alpha, restated by
+  Shparlinski (2014) -- here q = 3^n with 2 a primitive root --
   force equidistribution of windowed segments of L561's
   inverse-cube orbit once the window length passes an explicit
   power of the order, so the windowed minimum goes small above
@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:12:08Z
+updated: 2026-10-07T22:34:17Z
 ---
 
 # research/g2_divergence/coset_segment_dichotomy_l561/leads/character_sum_long_window_law
@@ -23,21 +23,29 @@ updated: 2026-10-07T22:12:08Z
 
 ***
 
-**Status: open.**
+**Status: open.** On 2026-10-07 the prime-power bounds this lead cites
+were reattributed from the Konyagin–Shparlinski tract, which is not held
+and whose corpus inventory shows no fixed prime-power statement, to
+Korobov (1972).
 
 **The observation.** S. V. Konyagin and I. E. Shparlinski, *Character Sums
 with Exponential Functions and their Applications*, Cambridge Tracts in
-Mathematics 136, Cambridge University Press, 1999, is the standard source for
-bounds on character and exponential sums \(\sum_{k\in W}\chi(a g^k)\),
-\(\sum_{k\in W}e_q(a g^k)\) over windows \(W\) of consecutive exponents, and
-its coverage includes prime-power moduli.  This claim's modulus family is the
-strongest case for that machinery: \(q=3^n\) with \(g=2\) a primitive root, so
+Mathematics 136, Cambridge University Press, 1999 (not held), is the standard
+source for bounds on character and exponential sums
+\(\sum_{k\in W}\chi(a g^k)\), \(\sum_{k\in W}e_q(a g^k)\) over windows \(W\)
+of consecutive exponents, but its core chapters work at prime moduli, and
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|L568's
+prime-power conductor frontier]] records no statement in it at a fixed
+prime-power modulus.  The regime this lead needs — \(p\) fixed, the exponent
+\(\alpha\) growing — is Korobov's (1972), held on the shelf as recorded under
+"What it rests on".  This claim's modulus family sits in that regime:
+\(q=3^n\) with \(g=2\) a primitive root, so
 the exponential function \(2^k\) has the maximal order \(2\cdot3^{n-1}\), and
 L561's orbit rides it directly — in discrete-log-base-2 coordinates
 \(M_n(k)=\operatorname{rep}_{3^n}(2^{-(3k+1)})\), so a window of \(L\)
 consecutive \(k\) is a length-\(L\), stride-3 arithmetic progression of
-exponents.  The tract's bounds go nontrivial once the window length passes an
-explicit power of the order, and a nontrivial windowed bound forces
+exponents.  Korobov's bounds go nontrivial once the window length passes an
+explicit power of the modulus, and a nontrivial windowed bound forces
 equidistribution of the value multiset \(\{M_n(k):k\in W\}\) across the
 available residues — which
 [[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/_index|the
@@ -47,7 +55,7 @@ Equidistribution above the crossover length forces the windowed minimum down
 to the discrepancy scale — small, not floor-supporting — so no
 conductor-growing floor can live on a window longer than the crossover.  That
 is a positional visitation law for the long-window side, cited as literature:
-tier-0 context, and nothing here re-proves or grades the tract.
+tier-0 context, and nothing here re-proves or grades Korobov's bounds.
 
 **Where it points.** On the kernel branch — where the F1 weld of
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] makes
@@ -70,8 +78,8 @@ is asserted, matching L548's own fence.
 
 **What it rests on.** L561 clauses (a)-(b) — the order of \(8\), and with it
 the full order of \(2\), modulo every 3-power, and the mod-9 localization —
-on the corpus side; the tract, cited above in full, on the literature side.
-The tract is not on the shelf, but prime-power estimates of this kind are:
+on the corpus side; Korobov's prime-power bounds on the literature side.
+The tract is not on the shelf, but those bounds are:
 [[../library/number_theory_exponential_sums|the exponential-sums shelf]]
 holds
 [[../library/shparlinski_2014_exponential_functions_prime_power/_index|Shparlinski
@@ -97,7 +105,7 @@ fence rendered quantitative at power-of-three conductors, not an evasion of
 it.  Nothing here proves or implies anything about Collatz divergence, and
 the literature carries no standing in this tree.
 
-**What would upgrade it.** Recompute the tract's exponents at \(q=3^n\) —
+**What would upgrade it.** Recompute Korobov's exponents at \(q=3^n\) —
 prime-power reduction at maximal order, starting from the held display (2)
 at \(p=3\), \(g=8\), \(a=2^{-1}\), which already gives a windowed count
 for this orbit past window length \(q^{1/2+\varepsilon}\) with constants not

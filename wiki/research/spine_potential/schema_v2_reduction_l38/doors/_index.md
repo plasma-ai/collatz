@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:29:42Z
-updated: 2026-10-07T21:30:47Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/spine_potential/schema_v2_reduction_l38/doors
@@ -29,7 +29,8 @@ concrete symbol-reading rule and partition -- the localized
 arithmetic wall of the schema-v2 reduction. Congruence-based
 give-back discharges are killed within the finite-residue fragment
 (L39) and the parametric give-back case is closed at the capstone
-(L62); a density-floor route is conditional on L31; genuinely new
+(L62); L39 also kills prefix-density discharges for the give-back
+rule in that fragment, conditionally on L31; genuinely new
 arithmetic remains open.
 
 [[research/spine_potential/schema_v2_reduction_l38/doors/v1_embedding/_index|v1_embedding/]]: Door (walled): read schema v1 as a special case of schema v2, so

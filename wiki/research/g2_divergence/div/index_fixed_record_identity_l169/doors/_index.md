@@ -2,14 +2,14 @@
 name: research/g2_divergence/div/index_fixed_record_identity_l169/doors
 desc: |
   Doors of L169: the open Lean port (mechanical ZMod induction,
-  one scaffolding covers L170 too) and two dormant instrument
+  whose scaffolding L170 can reuse) and two dormant instrument
   extensions -- mass-scale record columns for the 3n-1/5x+1
   drivers, and the pair-collision refinement of the long-orbit
   tail decomposition.
 tags: []
 sources: []
 created: 2026-07-24T01:37:38Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:32:50Z
 ---
 
 # research/g2_divergence/div/index_fixed_record_identity_l169/doors
@@ -39,7 +39,7 @@ source as the natural refinement; never queued.
 
 ***
 
-The Lean port is open and assessed cheap (one ZMod scaffolding
-covers L170 too); the two instrument extensions are dormant --
-reopen only with a consumer that needs mass-scale driver columns
-or the tail residual's mechanism.
+The Lean port is open and assessed cheap (L170 can reuse its ZMod
+scaffolding, though its own content needs its own formal proof); the
+two instrument extensions are dormant -- reopen only with a consumer
+that needs mass-scale driver columns or the tail residual's mechanism.

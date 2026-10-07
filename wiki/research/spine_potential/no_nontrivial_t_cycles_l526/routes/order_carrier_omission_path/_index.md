@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T13:25:00Z
-updated: 2026-10-07T20:49:19Z
+updated: 2026-10-07T22:36:59Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path
@@ -337,9 +337,12 @@ integrality demand D | rho reads as the vanishing mod D of an r-term
 NON-anchored upper bound N(E, r, D) on the number of monotone-exponent
 words with rho === 0 (mod D), asymptotically below the realized word
 count of the cell, through additive energy of <2> mod D --
-small-subgroup exponential-sum territory (Bourgain-Konyagin-Shparlinski
-2012; Kowalski 2024; library-held), replacing anchored Baker-genre
-counting entirely. The deposit-size window
+small-subgroup exponential-sum territory, replacing anchored Baker-genre
+counting entirely. The nearest held shelf material works modulo a prime
+only: Bourgain-Konyagin-Shparlinski 2012 counts small-height elements of
+cosets of small subgroups mod p and treats neither composite moduli nor
+additive energy, and Kowalski 2024 treats exponential sums over small
+subgroups of prime fields; neither covers a composite D. The deposit-size window
 (3^r - 2^r)/x_min <= D <= 3^r 2^{E-r}/x_min (both edges elementary from
 the held identity pair, the floor from verification as context) pins
 the classical cycle regime deep-lossy down the CF fan of log2(3), which

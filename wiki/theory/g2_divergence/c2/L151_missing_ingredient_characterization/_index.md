@@ -71,7 +71,9 @@ statement: |
   generation g on an affine filtration growing per generation;
   no pin is consumed). The COVER half
   (residual emptiness) and the affine-refinement case of (MI-b)
-  necessity are OPEN and asserted by nothing here. (III) MI-1
+  necessity (a finite family of affine cuts fixed independently of
+  the node; node-dependent families are decided on the +1 side by
+  L133(b)'s sigma_1) are OPEN and asserted by nothing here. (III) MI-1
   (named open target, NOT asserted): with enrichments pinned to the
   grammar G_k -- (G1) benchmark-free difference atoms, (G2) local
   window caps, (G3) the value-pin at a named class with threshold
@@ -86,7 +88,7 @@ status: proved
 tier: 0
 depends_on: [L15, L16, L57, L88, L132, L133, L152, L153, L162]
 created: 2026-07-23T22:55:00Z
-updated: 2026-10-07T20:11:29Z
+updated: 2026-10-07T22:50:03Z
 ---
 
 # theory/g2_divergence/c2/L151_missing_ingredient_characterization
@@ -210,7 +212,12 @@ self-propagation with zero discarded mass" to the +1-side
 one-generation determination by the affine state sigma_1 on a
 growing affine filtration, with no pin consumed (L133 statement
 (b) and its +1-side scope note); the sufficiency bookkeeping flank
-is weakened to the +1 side.
+is weakened to the +1 side. On 2026-10-07 the statement's (II)(c)
+open affine-refinement case was corrected from the unqualified
+"affine-refinement case of (MI-b) necessity" to a finite family of
+affine cuts fixed independently of the node, since node-dependent
+families are decided on the +1 side by sigma_1 (L133 statement (b);
+the affine-refinement door's target).
 
 Recorded by its author (tier 0). This card describes a fresh-context
 refutation review -- fidelity checked against the old proof page's full
@@ -246,7 +253,9 @@ under `evidence/verify/`, so it confers no tier.
   three-part residual is exact.
 - [ ]
   [[research/g2_divergence/c2/missing_ingredient_characterization_l151/doors/decide_the_affine_refinement_case/_index|decide_the_affine_refinement_case]]
-  -- MI-b's necessity beyond the pure-lattice case, open both sides.
+  -- MI-b's necessity beyond the pure-lattice case for a node-independent
+  finite family of affine cuts, open both sides (cuts whose number grows
+  with the node already decide one generation: L133(b)'s sigma_1).
 - [ ]
   [[research/g2_divergence/c2/missing_ingredient_characterization_l151/doors/close_the_cover_half/_index|close_the_cover_half]]
   -- sufficiency's residual-emptiness half, exactly L56's depth-uniformity gap.
@@ -259,9 +268,11 @@ under `evidence/verify/`, so it confers no tier.
 1. Attack MI-1's exact three-part residual (<=-constant G1 atoms, G2
    occupancy caps under grafting, the sub-floor band) -- the G3 factor
    already stands conditionally via L162.
-2. Decide the affine-refinement case: does a finite affine refinement
-   at fixed depth evade the straggler obstruction that kills
-   pure-lattice data (L152)?
+2. Decide the affine-refinement case: does a finite family of affine
+   cuts at fixed depth, fixed independently of the node, evade the
+   straggler obstruction that kills pure-lattice data (L152)? Cuts
+   whose number grows with the node already do: L133(b)'s sigma_1
+   carries three affine bits per window slot at depth <= 2.
 3. Push the cover half only through the depth-uniformity gap it
    reduces to -- any h = 1 statement is provably silent there.
 

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:25:32Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall/adelic/halo_law_l219/doors
@@ -30,11 +30,12 @@ re-poses the original problem.
 
 [[research/wall/adelic/halo_law_l219/doors/o2_wild_prime_analog/_index|o2_wild_prime_analog/]]: Open door: is there any wild-prime analog of the halo law — a
 rule computing v_p of the cycle-equation quantities from word
-statistics at a prime p >= 5? No run/block-statistic rule exists:
-killed at p = 5 by an explicit same-cell pair with identical run
-multisets and different v_5, and machine-verified to fail for
-every wild prime p <= 59. Open beyond 59; the isometry mechanism
-explains the expectation but proves nothing there.
+statistics at a prime p >= 5? No rule reading only the run
+multiset exists for p <= 59: killed at p = 5 by an explicit
+same-cell pair with identical run multisets and different v_5,
+and machine-verified to fail for every wild prime p <= 59. Open
+beyond 59 and for statistics finer than the run multiset; the
+isometry mechanism explains the expectation but proves nothing.
 
 ***
 

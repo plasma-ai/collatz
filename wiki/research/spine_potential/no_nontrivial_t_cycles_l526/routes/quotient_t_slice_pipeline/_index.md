@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-10-07T21:03:48Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/quotient_t_slice_pipeline
@@ -18,7 +18,9 @@ updated: 2026-10-07T21:03:48Z
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/_index|..]]
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/quotient_t_slice_pipeline/evidence/_index|evidence/]]: Evidence for the quotient/t-slice route: the independent exact
-re-derivation of the quotient-zero table.
+re-derivation of the quotient-zero table, the witness kills of the
+j = 5 and j = 6 area-3 candidate slices, and the exact kill of the
+j = 8 area-3 branch.
 
 ***
 

@@ -11,8 +11,10 @@ imports pin them) against the committed certificate points under
 1. `lp5_build.py` -- rebuild the occupation-cell tables
    deterministically; 21 internal checks (exact certification of
    every hunted enclosure).
-2. `lp5_assemble.py` -- serialize the 28 registered c=+1 LPs and
-   the 8 c=-1 type-P control LPs from the tables.
+2. `lp5_assemble.py` -- serialize the V = 2^32 copy of the
+   registered grid from the tables: 14 c=+1 LPs and 14 c=-1 LPs
+   (28 in its banner), the 8 c=-1 type-P ones being the controls;
+   the V = 2^40 c=+1 copy is re-assembled in memory by step 4.
 3. `lp5_twin_control.py` -- the (5, 7) twin gate: the real c=-1
    basin-avoiding witness satisfies every row of all 8 control
    LPs; 9 checks; stamps the tables hash.

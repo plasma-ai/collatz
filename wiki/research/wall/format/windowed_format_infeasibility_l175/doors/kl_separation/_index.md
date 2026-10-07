@@ -6,13 +6,14 @@ desc: |
   C1 = 0 ceiling from the published Krasikov-Lagarias level-3 value
   by >= 0.001062, but only as arithmetic on a quoted literature
   constant. Upgrading it to a certificate needs a certified LOWER
-  bound on the untruncated level-3 Perron value -- the open identity
-  lemma of the untruncated-ceiling terrain, outside this area.
+  bound above 0.6102 on the level-3 value, which an exact feasible
+  point of the K-L level-3 LP supplies; the open identity lemma is
+  needed only to read that bound as the untruncated Perron value.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T23:20:00Z
-updated: 2026-10-07T20:54:50Z
+updated: 2026-10-07T22:38:15Z
 ---
 
 # research/wall/format/windowed_format_infeasibility_l175/doors/kl_separation
@@ -33,13 +34,17 @@ The statement is therefore arithmetic about a quoted number; it carries
 no warrant of its own, and the theorem it decorates is itself
 author-recorded (tier 0).
 
-**What upgrading it needs.** A certified LOWER bound on the
-untruncated level-3 Perron value exceeding 0.6102 -- the open
-identity lemma connecting the untruncated operator's spectral radius
-to the published constant's defining expression. That lemma is the
-untruncated-ceiling terrain's problem, not the windowed format's:
-nothing in L175's potential or corner machinery reads the
-untruncated operator.
+**What upgrading it needs.** A certified LOWER bound exceeding
+0.6102 on the level-3 value. An exact-rational feasible point of the
+Krasikov-Lagarias level-3 linear program supplies one, bounding the
+published constant's defining expression from below
+([[research/wall/format/windowed_format_infeasibility_l175/leads/level3_perron_certificate/_index|the
+level3_perron_certificate lead]]). The open identity lemma connecting
+the untruncated operator's spectral radius to that expression is
+needed only to read the bound as the untruncated Perron value. Both
+are the untruncated-ceiling terrain's problems, not the windowed
+format's: nothing in L175's potential or corner machinery reads the
+untruncated operator or the Krasikov-Lagarias program.
 
 **Why dormant rather than open.** No route within this claim's
 objects leads to the missing bound; the door waits on terrain owned

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T20:35:00Z
-updated: 2026-10-07T20:48:14Z
+updated: 2026-10-07T22:31:13Z
 ---
 
 # research/g2_divergence/b1/predecessor_floor_sharpened_l52/doors/finer_class_systems
@@ -38,8 +38,8 @@ exact-rational certificate.
 
 **What graduated.** The k = 3 system (18 fertile classes mod 27,
 min over the 3 mod-27 lifts) is filed as L148 (theta_3 = 149/256 =
-0.58203125); the k = 4 system (54 classes mod 81, min-over-lifts at
-mod 243) is filed as L149 (theta_4 = 41/64 = 0.640625). Each carries
+0.58203125); the k = 4 system (54 classes mod 81, min over the 3
+mod-81 lifts) is filed as L149 (theta_4 = 41/64 = 0.640625). Each carries
 its own certificate and standing prose; rung links are woven on those
 pages.
 

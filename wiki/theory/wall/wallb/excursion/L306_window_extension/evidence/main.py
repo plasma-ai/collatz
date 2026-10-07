@@ -32,7 +32,7 @@ What this checks
     same two decimals but is a distinct fraction);
     the l = 18 minimum-deep member's walk word is
     (4,5,1,1,3,4,2,2,4,1,1,1,1,2,1,1,1,1) in WALK order, anchor-first.
-    Display note: floor-to-two-decimals gives 3.28/3.38/3.28/1.79/
+    Display note: floor-to-two-decimals gives 3.28/3.38/3.29/1.79/
     3.20/1.79; conventional rounding gives 3.29/3.39/3.29/1.79/3.21/
     1.79.  Both are displays of the same exact fractions, which are
     what the checks compare.

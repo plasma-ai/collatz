@@ -4,14 +4,15 @@ desc: |
   Open door: lift gamma above 1/4 from the SAME axiom subset by
   replacing the worst-case steering path with the level-2 phase
   average over the mod-9 doubling 6-cycle (integer transfer matrix,
-  Perron-root certificate in exact rational arithmetic), refining to
-  deeper levels mod 27, 81, ... Its first realized rungs are the
-  level-2 and level-3 phase engines (L95 and L103).
+  Perron-root certificate in exact rational arithmetic), then refining
+  to deeper levels mod 27, 81, ..., which consume the backward package
+  at those levels (BX(eps, 3) for level 3). Its first realized rungs
+  are the level-2 and level-3 phase engines (L95 and L103).
 tags: []
 sources: []
 status: open
 created: 2026-07-23T21:05:00Z
-updated: 2026-10-07T20:48:14Z
+updated: 2026-10-07T22:31:39Z
 ---
 
 # research/g2_divergence/bx/backward_tree_floor_l97/doors/level2_phase_average

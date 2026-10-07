@@ -57,7 +57,7 @@ tier: 0
 lean: Collatz.L601.claim
 depends_on: [L527, L529, L577, L379]
 created: 2026-07-30T05:50:00Z
-updated: 2026-10-07T20:20:37Z
+updated: 2026-10-07T22:39:55Z
 ---
 
 # theory/g1_tower/L601_tape_infinitude_form
@@ -417,6 +417,16 @@ kernel-checked alongside it as
   ([[research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary]],
   linked in the classical-contact prose above) — the ν = Φ
   identification.
+- [[theory/spine_potential/L688_tape_form_horn_partition/_index|L688]] and
+  [[theory/spine_potential/L689_tape_form_conjecture/_index|L689]] — they
+  consume tape predicates and theorems of this row's kernel namespace that
+  this card does not define or state: `DivStarTapeForm`, `L528TapeForm`,
+  `L526TapeForm` and `TIFStarMinimal` (the H1-alone form above), with
+  `Collatz.L601.divStarTapeForm_iff_horns`,
+  `Collatz.L601.collatzConjectureC_iff_tape_forms` and its `_split`
+  variant, all in
+  `lean/Collatz/G1Tower/L601_TapeInfinitudeForm/Minimal.lean`; those
+  declarations are read there, not on this card.
 
 ## Roadmap
 

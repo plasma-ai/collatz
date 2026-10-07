@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads
@@ -170,7 +170,7 @@ proxy implies divergent residual membership.  Tier 0.
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure/]]: Open lead: the L326-compatible countermodel family for the
 windowed_minimum_bound door's clause (iii) is wall-visible --
 thin funding forces the mechanical band (L320(c) rigidity), which
-is L261 Theorem-Z terrain: the per-rung ceiling law is now L583's
+is L261 Theorem-Z terrain: the per-rung ceiling law is L583's
 theorem (exact side condition; four exact data points), the slow
 padded witness is dead at every base value, and the thin-funding
 dichotomy's surviving enemy space is the band-wide half alone.
@@ -321,10 +321,11 @@ Wieferich order stall. L251's own named need, the composite-q
 CRT criterion, IS the S-unit-conductor demand: one build pays
 both areas. Tier-0 lead material.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine/_index|stewart_two_base_engine/]]: Open lead: Stewart's effective two-base digit-sum
-theorem is the only published unconditional repulsion in exactly
-this arithmetic (one rational cannot be digit-simple in base 2
-and base 3 at once, by Baker at the conductor). Bridge assessed:
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine/_index|stewart_two_base_engine/]]: Open lead: Stewart's effective two-base digit-count theorem is
+the published unconditional repulsion nearest this arithmetic (a
+large integer cannot be digit-simple in base 2 and base 3 at once,
+by Baker's method); carrying it to the ledgers of one rational at
+the conductor is the open bridge. Bridge assessed:
 the executed crossover shows valid swept floors never exceed one
 nonzero digit against 18-bit window demands -- no gain at
 computed scales; the asymptotic value sits behind ST-ALIGN,

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g0_cycles/w92_window_l229/leads
@@ -57,7 +57,7 @@ conductor, and the twin duty is L568's twin-dictionary sign split.
 One repulsion mechanism advances both. Tier-0 lead material.
 
 [[research/g0_cycles/w92_window_l229/leads/zero_bin_census_layers/_index|zero_bin_census_layers/]]: Open lead: the automaton and census layers the zero_bin_automaton
-door lacked now exist. L59's group-ring DP is the door's per-prime
+door lacked exist. L59's group-ring DP is the door's per-prime
 zero-bin machine, L85's coset itinerary a free product-automaton
 factor, L91 the decider discipline for NFA-presented families, L69
 the exact rate at which the full Terras coding relation resists

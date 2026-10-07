@@ -53,7 +53,7 @@ tier: 0
 depends_on:
   - L235
 created: 2026-07-23T23:20:00Z
-updated: 2026-10-07T20:10:01Z
+updated: 2026-10-07T22:41:42Z
 ---
 
 # theory/g2_divergence/cyc/L239_corner_reduction_theorem
@@ -190,8 +190,8 @@ walker with the exhaustive 3n-1 minima sweep -- that failed to refute the
 claim, with zero precision findings. The review's harness is retained verbatim
 under
 [[theory/g2_divergence/cyc/L239_corner_reduction_theorem/evidence/verify/_index|evidence/verify/]]
-as a reviewer leg, without a report or grade (no subject revision, verdict or
-grader is retained), so it confers no tier. Its one dependency,
+as a reviewer leg, without a report or grade (no examined paths, date, verdict
+or grader are retained), so it confers no tier. Its one dependency,
 [[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_index|L235]], reads
 tier 0 on the same ground. On 2026-10-07 the proof's section 7 gained the
 short argument for the mirrored ceiling x_min < m/|Lambda'|, which it had
@@ -206,7 +206,7 @@ bound.
   (dormant): the form-(c) bit-80 fence is sharp at m = 107 -- any general-m
   consumer or per-m family must respect the boundary.
 - [ ] Tier 1 needs a retained report under `evidence/verify/` of an
-  independent fresh-context refutation review (subject revision, paths,
+  independent fresh-context refutation review (paths examined, UTC date,
   verdict) with a grade by a separate grader, reading L235 under part (e) of
   the contract; the retained reviewer harness under `evidence/verify/` is a
   leg, not a report.

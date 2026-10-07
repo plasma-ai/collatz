@@ -5,13 +5,14 @@ desc: |
   on tail-loud anchor windows (S3 >= 3t; members committed at
   x_0 ~ 2^181) and on short-window approach segments the response
   is positive, because approaching a dominant future deep entry
-  raises D3 at rate 2/3 per step. Amortizing that approach is the
+  raises D3 by 2 per step (its depth at rate 2/3). Amortizing that
+  approach is the
   prepayment-ledger theory, not this row's claim.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T01:20:00Z
-updated: 2026-10-07T20:56:36Z
+updated: 2026-10-07T22:38:08Z
 ---
 
 # research/wall/wallb/d1/ra1_admission_bar_l194/doors/validity_face

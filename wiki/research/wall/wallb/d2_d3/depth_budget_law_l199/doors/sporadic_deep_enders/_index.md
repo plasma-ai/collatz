@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T03:20:00Z
-updated: 2026-10-07T22:15:53Z
+updated: 2026-10-07T22:37:55Z
 ---
 
 # research/wall/wallb/d2_d3/depth_budget_law_l199/doors/sporadic_deep_enders
@@ -42,8 +42,8 @@ count in the Krasikov-Lagarias style
 analytic shelf's held Krasikov-Lagarias card is that count's source —
 reference-only; nothing here consumes its bounds]]) that this door named as
 its attack. This is the named attack front on the horizon non-closure
-statement (L301, refuted as stated; its successor L558 keeps the same sporadic
-fence). Re-arming takes more than existence: L167's realization step
+statement, whose live row is L558 (the repair of L301, refuted as stated); L558
+says nothing either way about sporadic deep-ending windows. Re-arming takes more than existence: L167's realization step
 consumes affine families (aligned increment profiles o, D_u, gamma classes
 across scales), not lone members, and sporadic deep-enders carry uncontrolled
 mixed words — the second half of the front is assembling any family-like

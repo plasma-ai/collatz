@@ -35,9 +35,11 @@ statement: |
   effective irrationality measure proves at once. (ii) The per-prime
   obstruction previously attached to this stratum ("exclusion needs
   one prime of D_j avoiding all sweep points") is retired; the
-  mechanism's true boundary is the two-defect corner/straddle 4-term
-  S-unit family. (iii) Overshoot bank: Theorem U (two distinct
-  area-1 hits at a corridor cell force |D| < 81 * 3^{k/2});
+  mechanism's true boundary is the two-defect corner/straddle
+  family (a three-monomial integer, five signed 2-3-monomials with
+  the unit conductor expanded). (iii) Overshoot bank: Theorem U
+  (two distinct area-1 hits at a corridor cell force
+  |D| < 81 * 3^{k/2});
   Theorem K (at every level with q_j even and j odd, quadratic
   reciprocity kills the raise side: 491 certified levels to CF depth
   2997, first kills j = 7, 15, 21, 23, 31, 33, 37, 43); Theorem S
@@ -64,7 +66,7 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-07-23T18:20:00Z
-updated: 2026-10-07T21:09:14Z
+updated: 2026-10-07T22:50:25Z
 ---
 
 # theory/g0_cycles/L372_area1_shell
@@ -180,7 +182,7 @@ rounds the true value 76.791 down; the corrected constant leaves the
 final closure inequality intact with margin ~28,000 at the q_12
 threshold, and the evidence here checks the corrected chain. The
 two-defect corner/straddle family past the shell (the statement's clause
-(ii) names it "4-term S-unit" -- a historical misnomer: the collapsed
+(ii) named it "4-term S-unit" -- a historical misnomer: the collapsed
 object is three monomials, five with the unit conductor expanded; the
 exact object and the repair record are on
 [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|the
@@ -210,6 +212,11 @@ the proof's section 1 Wronskian recursion was corrected from
 W_j = -2^{p_{j-1} + p_{j-2}} W_{j-1} to W_j = -2^{p_j - p_{j-2}} W_{j-1}
 (= -2^{a_j p_{j-1}} W_{j-1}), the recursion the closed form (4) requires
 (W_1 = -2, W_2 = 8, W_3 = -512); (4) and every later step are unchanged.
+On 2026-10-07 the statement's clause (ii) was corrected from "the
+two-defect corner/straddle 4-term S-unit family" to "the two-defect
+corner/straddle family (a three-monomial integer, five signed
+2-3-monomials with the unit conductor expanded)", the object the
+proof's section 6 and L576's Lemma C1 derive.
 
 **Literature.** The proof path consumes no shelf source (the one
 external input is L328's in-tree measure). Prospective, and labeled
@@ -222,7 +229,7 @@ grounding of anything proved here.
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the exclusion front: the shell theorem that retired the
 per-prime obstruction and renamed the frontier as the two-defect
-S-unit family]].
+corner/straddle family]].
 
 ## Roadmap
 
@@ -252,8 +259,9 @@ S-unit family]].
   frontier (statement clause (ii) and body prose) is a misnomer -- the
   collapsed object is three monomials, five with the unit conductor
   expanded, a moving quotient as an equality; the exact object is on the
-  door and in L576's dossier. The statement's clause (ii) retains the
-  historical name; the mathematics it points at is unchanged.
+  door and in L576's dossier. The statement's clause (ii) was corrected
+  on 2026-10-07 to name that object; the mathematics it points at is
+  unchanged.
 - [ ] Extend the exclusion to area 2 -- the two-unit-defect component
   holds a candidate proof at every convergent level j >= 4 (letter-valid
   words at j = 3),

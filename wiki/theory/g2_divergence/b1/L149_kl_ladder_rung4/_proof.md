@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:50:00Z
-updated: 2026-10-07T20:25:31Z
+updated: 2026-10-07T22:40:14Z
 ---
 
 # theory/g2_divergence/b1/L149_kl_ladder_rung4/_proof
@@ -796,7 +796,8 @@ empirical control of Lemma F's inequality on these tables -- exact
 box-closure counts by backward search, real quarter-integer
 heights y -- crosses activation thresholds only for shifts
 s <= 21 of smax = 54; deeper thresholds need closure counts in
-boxes ~2^{22..54} w, infeasible (the count grows like box^theta).
+boxes ~2^{22..54} w, infeasible (the count grows with the box;
+theta_4 is a certified lower exponent for that growth, not its rate).
 Unlike at k = 3, where y = 20 > smax = 18 exercised the full
 six-term sum, the k = 4 full-sum case y > 54 has never been
 empirically exercised. The deep-shift rows are covered instead by

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T04:13:00Z
-updated: 2026-10-03T02:24:04Z
+updated: 2026-10-07T22:39:51Z
 ---
 
 # theory/g2_divergence/b1/L10_parity_words_above_floor/evidence/verify/refutation_review
@@ -72,7 +72,7 @@ margin sign and the 2^{-70} pin -- with the author evidence rerun green and nine
 planted one-line controls on it, six caught by the harness, one caught by a
 crash, and two deliberate controls it cannot see (leg 5's Cap 2 product check, a
 redundant neighbor line in leg 3). Five findings, none a defect: L9 read tier 0
-at the subject revision (Finding 1, standing rather than mathematics); clause
+as of the subject date (Finding 1, standing rather than mathematics); clause
 (d) takes its domain from the page conventions (2); `main.py`'s docstring item 3
 overstates leg 3 (3); `_proof.md` cites "L9(0)(i)" where L9(0) has no sub-item
 (4); two harness lines have no failing input (5). The grader (separately spawned
@@ -102,7 +102,7 @@ B-specific sentences of (c) and (d); (a), (a'), (b), the finite-k display of
 (c) and the conditional parts of (d) consume no premise -- the Terras bijection
 is a literature input the reviewer re-proved, and the L9(0) interleaving fact
 is elementary from the definitions of C and T. At this filing the live ledger
-reads L9 at tier 1 on its own record of the same subject revision,
+reads L9 at tier 1 on its own record of L9 as of the same date,
 `wiki/theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review/`
 (verdict refutation-failed, grade PASS), promoted first at the landing that
 filed both records; L10's tier 1 takes effect second, as the grade directs.
@@ -113,10 +113,13 @@ L9 is lowered or marked stale. The `statement:` field, `_proof.md` and
 `evidence/main.py` are the reviewed text, byte-identical to their text of
 2026-09-18 (no diff against it at filing, and still none on 2026-10-03); the
 card and `evidence/_index.md` differ from that text only in the prose, fields
-and generated rows that record this filing. The grade's non-blocking author
-repairs (its fourth condition) are unmade: the proof still cites "L9(0)(i)",
-`main.py`'s docstring item 3 still reads "nothing else", and clause (d) still
-takes its domain from the page conventions; the card's Roadmap lists them.
+and generated rows that record this filing. On 2026-10-07 `_proof.md` took two
+mechanical corrections that change no step, as the card's Standing records:
+the citation "L9(0)(i)" reads "L9(0)", the grade's citation-label repair, and
+Remark 2's integer inequality reads "105 > 102". The grade's other
+non-blocking author repairs (its fourth condition) are unmade: `main.py`'s
+docstring item 3 still reads "nothing else", and clause (d) still takes its
+domain from the page conventions; the card's Roadmap lists them.
 
 **Leg.** `attacks.py` is the reviewer's independent implementation: standard
 library only, no import from the repository's `tools` package, exact integer

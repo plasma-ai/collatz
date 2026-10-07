@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:28:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:39:00Z
 ---
 
 # theory/g1_tower/L217_ostrowski_battery_negative/evidence
@@ -29,6 +29,6 @@ recomputed from scratch; only the pre-registered target-extraction
 lists are hand-placed inputs under assets/: `sa_targets.csv`,
 `sb_targets.csv`, and `sc_targets.csv` -- the target extraction
 lists (base tuples per family), the pre-registered output of the
-upstream straggler census, provenance the origin commit. `main.py`
-recomputes every offset from (u, m, m', eps) from scratch, and
-nothing else is read from disk.
+upstream straggler census, provenance the upstream census sweep's
+extraction output. `main.py` recomputes every offset from
+(u, m, m', eps) from scratch, and nothing else is read from disk.

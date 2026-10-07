@@ -7,15 +7,16 @@ desc: |
   while L217's geography pins three-distance necessity of first
   entrances on the record family and L188's rung-15601 census
   realizes the same rays in vivo. First-entrance timing on record
-  families is the rotation-tracking clause (R-b) asks for; no
-  g2/z or wall page outside this claim's lead folder references
-  L217.
+  families is the rotation-tracking clause (R-b) asks for, a
+  defect-count form L583 bypasses (it records (R-b) dissolved in
+  the values form); no g2/z or wall page outside this claim's lead
+  folder references L217.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:53:31Z
+updated: 2026-10-07T22:34:36Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/record_family_timing

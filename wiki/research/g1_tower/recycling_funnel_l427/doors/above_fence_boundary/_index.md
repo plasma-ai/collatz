@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T05:30:00Z
-updated: 2026-10-07T20:48:46Z
+updated: 2026-10-07T22:29:17Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/doors/above_fence_boundary
@@ -47,8 +47,11 @@ the mechanism direction is open, the constant direction is not); on the u != 1
 side, an unfenced analog of PW-2 (the inhomogeneous form of the L328 genre —
 nothing of the kind is in the corpus, though
 [[../library/mignotte_voutier_2022_three_logs_kit/_index|the linear-forms shelf holds the
-Mignotte-Voutier three-logs kit for exactly this inhomogeneous shape, a
-prospective instrument no proof path consumes yet]]); on the germ side, a
+Mignotte-Voutier three-logs kit, a prospective instrument for this
+inhomogeneous shape that no proof path consumes yet]]; its Theorem 2.1 assumes
+the real or imaginary case, with multiplicative independence and conditions on
+the alpha_i, and concludes a disjunction, none of it checked against this
+shape); on the germ side, a
 non-Diophantine reading of the long-range ledger (the Diophantine genre is
 walled there, and such a reading is what L378's
 [[research/g1_tower/consecutive_germ_empty_l378/doors/long_range_zero_law/_index|long_range_zero_law]]

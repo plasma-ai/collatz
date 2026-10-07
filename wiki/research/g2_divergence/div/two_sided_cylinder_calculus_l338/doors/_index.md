@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:44:26Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/div/two_sided_cylinder_calculus_l338/doors
@@ -37,9 +37,9 @@ channel through L335's hover-kill criterion.
 
 [[research/g2_divergence/div/two_sided_cylinder_calculus_l338/doors/kernel_port/_index|kernel_port/]]: Open door: port the recorded Theorem F Lean artifact into the
 repository lean tree (one-rewrite bridge to the frozen Terras
-map, plus audit-gate registration). Execution belongs to the
-lean lane; until the port lands, L338's kernel-checked standing
-is provenance prose only and its tier 0 rests on _proof.md.
+map, plus audit-gate registration), which is Lean-tree work;
+until the port lands, L338's kernel-checked standing is
+provenance prose only and its tier 0 rests on _proof.md.
 
 ***
 

@@ -29,9 +29,11 @@ path; q = 3, T(x) = (3x+1)/2 for odd x, x/2 for even x):
        1, where the x-1 read would hit nu2(0); skipped windows are
        excluded, never asserted), members to 2^201, window lengths
        to 64, m in {0, 2, 4}; and
-   (b) 192 kill-family windows (3 t-values x 4 w-values x 4 families
-       x 4 lengths), reaching window lengths to 182 and members to
-       2^230.
+   (b) 192 kill-family comparisons (3 t-values x 4 w-values x 4
+       families x 4 lengths) over 156 distinct windows -- the jump-x
+       member is built at one wt per t, independent of w, so its 12
+       windows recur at each w-value -- reaching window lengths to 182
+       and members to 2^230.
    The counts 371 and 192 and the reach maxima are asserted exactly.
 5. Structural distinctness spot-check: the fresh evaluator derives o
    from the parity word and carries the exact remainder cp; the
@@ -211,7 +213,8 @@ def main():
     evidence_parser(
         'Verify L195 (door-2 instrument): fresh exact evaluator '
         'match-exact vs the canonical (L167) evaluator on 371 '
-        'seeded-random + 192 kill-family windows, endpoint identity '
+        'seeded-random windows + 192 kill-family comparisons (156 '
+        'distinct windows), endpoint identity '
         'per random window, enclosure and schedule exactness.'
     ).parse_args()
     checker = Checker()
@@ -303,10 +306,11 @@ def main():
                     fams += 1
                     fam_max_bits = max(fam_max_bits, x0.bit_length())
                     fam_max_len = max(fam_max_len, k)
-    checker.check('family leg: every window MATCH-EXACT on '
+    checker.check('family leg: every comparison MATCH-EXACT on '
                   '(o, D, h0, h1)', all_match)
-    checker.check('family leg count: 192 = 3 t-values x 4 w-values x '
-                  '4 families x 4 lengths', fams == 192)
+    checker.check('family leg count: 192 comparisons = 3 t-values x '
+                  '4 w-values x 4 families x 4 lengths (156 distinct '
+                  'windows)', fams == 192)
     checker.check('family leg reach: lengths to 182, members to 2^230',
                   fam_max_len == 182 and fam_max_bits == 230)
 

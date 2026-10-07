@@ -54,12 +54,13 @@ statement: |
   (at window 1 the jump-x direction couples to e_{3x+1}; the same
   five-family compound pattern that closes L167's K = 1 case closes
   it — prose note only); nothing about adaptive/lookahead schedules
-  beyond routing them to L167's alias wall [map: T, q = 3]
+  beyond routing them to L167's adaptive-window wall (Proposition
+  2, bounded adaptive windows) [map: T, q = 3]
 status: proved
 tier: 0
 depends_on: [L195]
 created: 2026-07-24T03:05:00Z
-updated: 2026-10-07T20:20:18Z
+updated: 2026-10-07T22:43:23Z
 ---
 
 # theory/wall/wallb/d2_d3/L197_entry_blindness
@@ -112,9 +113,10 @@ remark, and the same five-family compound pattern closes it — that
 closure is recorded as prose, not as a committed certificate (the
 door below). Nothing is claimed about schedules that read the
 window's own data (path potential ahead); those are adaptive/
-lookahead shapes, walled for fixed atoms at L167, and any such
-registration must confront the alias-wall statement first — that
-routing is this page's product, not a new theorem.
+lookahead shapes, walled for fixed atoms at L167 (its prose-level
+Proposition 2, adaptive window length, for windows k(x) <= K_max),
+and any such registration must confront that proposition first —
+that routing is this page's product, not a new theorem.
 
 **Area frame.** [[theory/wall/_index|The wall chapter's post-mortem discipline:
 the bar verdict arrives with its mechanism named — the self-referential
@@ -140,8 +142,11 @@ per-leg sizes; the kill's arithmetic is exact at every member
 regardless of size). The verification of record is the same
 batch fresh-context verification report as L195/L196, which
 re-derived the five legs by hand and re-verified the chain2 family
-member-by-member. Tier 0 as filed: authored here; verification
-ceremonies belong to the area manager.
+member-by-member. Tier 0 as filed: authored here. On 2026-10-07 the
+statement's routing gloss was corrected from "L167's alias wall" to
+L167's adaptive-window wall (Proposition 2): L167's card and proof
+carry no alias theorem (L167's proof section "Proposition 2
+(adaptive window length)").
 
 ## Roadmap
 
@@ -151,17 +156,18 @@ ceremonies belong to the area manager.
   window is fixed = a exactly where growth had to pay.
 - [x] Evidence green: 39 checks across the full nine-cell grid, entry
   potentials asserted where the mechanism lives; quick = full, < 5 s.
-- [x] Adaptive/lookahead repairs routed to L167's alias wall
+- [x] Adaptive/lookahead repairs routed to L167's adaptive-window wall
+  (Proposition 2)
   ([[research/wall/wallb/d2_d3/entry_blindness_l197/doors/adaptive_lookahead/_index|adaptive_lookahead]],
-  walled): any registration must confront that statement first.
+  walled): any registration must confront that proposition first.
 - [x] Survived the batch independent fresh-context adversarial
   verification (five legs re-derived by hand, chain2
   member-by-member); tier 0 as filed — authored here.
 - [ ] [[research/wall/wallb/d2_d3/entry_blindness_l197/doors/a1_window/_index|a1_window]]
   — mechanize the a = 1 cell: the K = 1 compound pattern closes it in
   prose, but no committed certificate exists.
-- [ ] Area-manager verification ceremony against the batch report of
-  record; tier stands 0 as filed until then.
+- [ ] Regrade against the batch report of record; tier stands 0 as
+  filed until then.
 
 **Next:**
 

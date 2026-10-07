@@ -5,11 +5,11 @@ desc: |
   admitted pair s5. Corridor entries are pre-paid at slope
   2 beta_7 along the whole approach (the ramp), pre-payments are
   value-funded (the ceiling), and residency depth is invisible to
-  every fixed integer shift (constancy at the residency ladder):
-  s5 taxes entries, not residency. The residency reader is the
-  cell core's own rational shift, a countdown; 27/17 is the
-  canonical pivot separating L3 from c. Open program result;
-  map: T.
+  every fixed integer shift at the (19, 30) residency ladder (the
+  one ladder machine-run): s5 taxes entries, not residency. The
+  residency reader is the cell core's own rational shift, a
+  countdown; 27/17 is the canonical pivot separating L3 from c.
+  Open program result; map: T.
 tags: []
 sources: []
 id: L331
@@ -150,7 +150,7 @@ statement: |
 status: open
 depends_on: [L323]
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T21:12:43Z
+updated: 2026-10-07T22:43:22Z
 ---
 
 # theory/wall/wallb/connector/L331_prepayment_ledger

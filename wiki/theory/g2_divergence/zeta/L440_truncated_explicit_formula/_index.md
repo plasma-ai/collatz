@@ -50,7 +50,7 @@ depends_on:
   - L438
   - L268
 created: 2026-07-23T23:05:00Z
-updated: 2026-10-07T19:26:40Z
+updated: 2026-10-07T22:41:35Z
 ---
 
 # theory/g2_divergence/zeta/L440_truncated_explicit_formula
@@ -123,8 +123,10 @@ phenomenon.
 **Middle-range honesty.** Between the blind range (j <= L) and the deep range
 (j >= j*), the survivor counts are MEASURED DATA ONLY: they track the blind
 extrapolation 2^{A+L-j} for a few letters past L, then collapse to the atom
-count roughly 8-12 letters past L (measured at L = 16, A <= 12, both signs;
-re-measured in `evidence/main.py`, full mode). No decay theorem for this
+count roughly 8-12 letters past L (measured at L = 16, A <= 12, both signs).
+`evidence/main.py`, full mode, re-measures four points of that transient as
+data: d = -1, A = 11 gives 1022 at j = 17 and 12 at j = 28; d = +1, A = 12
+gives 2034 at j = 17 and 2 at j = 28. No decay theorem for this
 transient is claimed; that gap is the open door
 [[research/g2_divergence/zeta/truncated_explicit_formula_l440/doors/middle_range_decay/_index|middle_range_decay]]
 (the door records why the gap is the load-bearing one).

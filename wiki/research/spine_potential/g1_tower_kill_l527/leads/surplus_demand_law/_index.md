@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T04:30:00Z
-updated: 2026-10-07T22:13:08Z
+updated: 2026-10-07T22:36:10Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law
@@ -259,7 +259,9 @@ not a clean strengthening. Any reading must say so.
 than the block-height criterion, weaker conclusion).** With
 `x̂_J := P_{r_J}(1+S_{r_J})` computable from the word alone,
 `sup_J 2^{d_J}/x̂_J = ∞ ⟹ ν(v) ∉ Z_{≥0}` — because `ν(v)=M≥1` forces
-`x_{r_J} = P_{r_J}(M+S_{r_J}) ≤ M x̂_J` and `2^{d_J} | x_{r_J}+1`.
+`x_{r_J} = P_{r_J}(M+S_{r_J}) ≤ M x̂_J` and `2^{d_J} | x_{r_J}+1`, while
+`ν(v) = 0` is excluded outright: the parity word of `0` is `0^∞`, and a
+block word has `d_j ≥ 1` for every `j ≥ 1`, so it carries infinitely many 1s.
 Non-integrality, not irrationality — which is exactly what TIF\* needs
 ([[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]). On the four named
 words the two quotients agree to within 1 bit of `log₂`, so **the

@@ -50,7 +50,7 @@ depends_on:
   - L17
   - L51
 created: 2026-07-23T17:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:42:10Z
 ---
 
 # theory/models_computation/L41_trajectory_forcing_kill
@@ -189,8 +189,8 @@ acyclic at lemma granularity.
 - [x] Proved on [_proof.md](_proof.md): the forcing clauses (I)/(II)
   from the L17 segment inventories, the (C1)-(C3) kills by forced
   monotonicity, and the (C4)/(C5) kills by Lemma N composed with L51.
-- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject's
+  paths and the review date, an independent fresh-context reviewer's report with
   its restatement, attacks and verdict, and a grade by a grader distinct
   from author and reviewer; the review this card describes left none.
 - [x] The single-rate route refuted (reducible dim-3 witness) and walled by
@@ -199,7 +199,10 @@ acyclic at lemma granularity.
 - [ ] The boundary of the five kills:
   [[research/models_computation/trajectory_forcing_kill_l41/doors/beyond_the_five_classes/_index|beyond_the_five_classes]]
   -- matrix shapes without the standard-form convention, targets not factoring
-  through Q_{>=0}, and non-per-step schemes.
+  through Q_{>=0} (less the lexicographic pairs with a v_2(n+1)-keyed
+  secondary, which
+  [[theory/models_computation/L140_nonaffine_boundary_empty/_index|L140]]
+  empties through L138's localization), and non-per-step schemes.
 - [ ] Kernel: no Lean declaration exists for this claim, and the
   blocker is content — the statement quantifies over measures into
   arbitrary well-founded orders, the (C4)/(C5) legs rest on Lemma N,
@@ -214,9 +217,10 @@ acyclic at lemma granularity.
 
 **Next:**
 1. Work the beyond_the_five_classes boundary: the three still-live
-   families, each constrained by the residual gap (trajectory
-   non-monotone, non-periodic, strictly decreasing along every
-   segment chain).
+   families (the non-Q_{>=0} targets less the v_2(n+1)-keyed
+   lexicographic pairs L140 empties), each constrained by the
+   residual gap (trajectory non-monotone, non-periodic, strictly
+   decreasing along every segment chain).
 2. For non-standard matrix shapes specifically, start from the
    door's observation that permutation blocks realize exactly the
    mod-p refinements -- the family adjacent to the L51 ladder.

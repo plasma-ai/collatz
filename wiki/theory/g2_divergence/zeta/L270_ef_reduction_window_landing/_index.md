@@ -56,7 +56,7 @@ depends_on:
   - L440
   - L268
 created: 2026-07-23T23:25:00Z
-updated: 2026-10-07T20:12:25Z
+updated: 2026-10-07T22:41:35Z
 ---
 
 # theory/g2_divergence/zeta/L270_ef_reduction_window_landing
@@ -100,15 +100,22 @@ active (every A <= 12 at L = 16, for instance) F vanishes and only
 the G transient between L and the cutoff remains; what it does NOT
 give -- a sharp collapse rate for G and any F bound once
 near-critical cells activate (A >> L being the regime that matters)
--- is confined to the two named open doors.
+-- is confined to the two named open doors. The cell condition is
+continued-fraction convergent territory only when A - L - 1 is
+negative enough to bind (L well above A); once A - L - 1 >= 0 it
+admits every k with 3^k(1 + 2^{A-L-1}) > 2^A, so in the A >> L
+regime the far support carries no Diophantine restriction.
 
 **The citable interface.** The compressed form of this page, for consumers
 outside the lane: the EF truncation error at (A, L) is the window-landing count
 of the branch fixed points; beyond the proved near cutoff its support is
-confined to the near-critical cells |2^A - 3^k| < 3^k 2^{A-L-1}. Any Diophantine
-result bounding the near-critical cell inventory converts directly into
-truncation control for the realization zeta through this interface, with no
-operator machinery needed to consume it (see the door
+confined to the near-critical cells |2^A - 3^k| < 3^k 2^{A-L-1}. Where that
+condition binds (A - L - 1 negative enough, the convergent territory of
+log2 3), a Diophantine result bounding the near-critical cell inventory converts
+directly into truncation control for the realization zeta through this
+interface, with no operator machinery needed to consume it; in the A >> L
+regime the condition admits nearly every k and the F bound needs input beyond
+the cell inventory (see the door
 [[research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors/f_bound_deep_regime/_index|f_bound_deep_regime]]).
 
 **Dependencies.** The proof engine is
@@ -151,7 +158,9 @@ j ~ L + A log2 3. The gap between them is the open door
 is an exact change of bookkeeping, and the T-EF split localizes --
 it does not shrink -- the unproved content. In the scaling regime
 an analytic continuation program would need (A >> L), the two open
-bounds are exactly the Diophantine content of the lane; the machine
+bounds are exactly the unproved content of the lane, and the F bound
+there is not a Diophantine cell-inventory question, since the cell
+condition is binding only when A - L - 1 is negative enough; the machine
 legs are calibration at their stated depths.
 
 **How to verify.** [_proof.md](_proof.md): the reduction is a
@@ -221,15 +230,18 @@ independent review of this claim is retained in this repository. As of
   an equidistribution theorem with power savings.
 - [ ]
   [[research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors/f_bound_deep_regime/_index|f_bound_deep_regime]]
-  -- any F bound in the A >> L regime, via a Diophantine convergent-gap bound
-  consumed through this page's interface.
+  -- any F bound in the A >> L regime; a Diophantine convergent-gap bound
+  consumed through this page's interface controls the cell inventory only
+  where the cell condition binds (A - L - 1 negative enough).
 
 **Next:**
 
 1. [[research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors/f_bound_deep_regime/_index|f_bound_deep_regime]]
    -- source a convergent-gap bound on the near-critical cell inventory and
-   consume it through the citable interface (no operator machinery needed;
-   proving one in-lane would be linear-forms creep). The door names the
+   consume it through the citable interface where the cell condition binds
+   (A - L - 1 negative enough; no operator machinery needed; proving one
+   in-lane would be linear-forms creep); in the A >> L regime the condition
+   admits nearly every k, and the F bound there needs another input. The door names the
    in-corpus sources holding the demanded forms:
    [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328's effective measure
    with its CF-denominator control]], sharpened within ladder range by

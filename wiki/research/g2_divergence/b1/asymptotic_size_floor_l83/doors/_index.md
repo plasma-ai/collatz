@@ -9,19 +9,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:18:13Z
-updated: 2026-10-07T21:23:05Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/doors
 
 [[research/g2_divergence/b1/asymptotic_size_floor_l83/_index|..]]
 
-[[research/g2_divergence/b1/asymptotic_size_floor_l83/doors/cycle_root_effective_branch/_index|cycle_root_effective_branch/]]: Dormant door: extend the effective leg (c) to the B = B_cyc-only
+[[research/g2_divergence/b1/asymptotic_size_floor_l83/doors/cycle_root_effective_branch/_index|cycle_root_effective_branch/]]: Open door: extend the effective leg (c) to the B = B_cyc-only
 world, where the S_V witness may be a nontrivial T-cycle minimum
-and Thm 2.2's infimum excludes exactly that target. Known routes:
-a no-cycles theorem above V (kills the branch), an effective
-general-target literature bound without cycle exclusion, or an
-off-cycle re-anchoring of the bridge.
+and Thm 2.2's infimum excludes exactly that target. Routes: a
+no-cycles theorem above V, an effective general-target bound
+without cycle exclusion, or off-cycle re-anchoring at 4^j m'',
+argued here (author-recorded, unfiled, numeric-LP grade).
 
 [[research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index|exact_lp_certification/]]: Open door: discharge part (c)'s provenance flag by certifying the
 k = 11 feasible point of the Krasikov-Lagarias linear program in

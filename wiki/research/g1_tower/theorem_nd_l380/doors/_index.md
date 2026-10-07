@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:09:55Z
-updated: 2026-10-07T21:22:49Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g1_tower/theorem_nd_l380/doors
@@ -24,9 +24,9 @@ top routes through it.
 [[research/g1_tower/theorem_nd_l380/doors/twin_dd3_corner/_index|twin_dd3_corner/]]: The twin per-pair naked rate beyond Dd <= 2: the surviving corner
 8 (E_0 + N_2) <= 3 Dd, priced at the 65 - 41 log2 3 certificate
 slack and realized at Dd = 3 by the recorded witness
-x_0 = 25104713858611985 (walked in the claim's evidence) —
-likely a true wall, since a sign-blind closure would sharpen past
-the 17-cycle's margin.
+x_0 = 25104713858611985 (walked in the claim's evidence), so the
+per-pair rate fails there — a true wall at Dd = 3; a per-pair rate
+holds, if anywhere, only on a part of the corner that excludes it.
 
 ***
 

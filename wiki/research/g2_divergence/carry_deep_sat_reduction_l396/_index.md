@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/carry_deep_sat_reduction_l396
@@ -22,7 +22,7 @@ updated: 2026-10-07T21:32:31Z
 [[research/g2_divergence/carry_deep_sat_reduction_l396/doors/_index|doors/]]: The carrier's two owed items as doors: the fresh pass on the
 forced-structure legs (F1)/(F2) -- (F1) argued on the card, (F2)
 with no argument in the tree -- and the survivor-class gate with
-its two fundable slots.
+its two named items, the gate lemma and the census statement.
 
 ***
 

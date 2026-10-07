@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:08:23Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall/foundations/divergence_dichotomy_l29/doors
@@ -19,7 +19,8 @@ updated: 2026-10-07T21:17:13Z
 [[research/wall/foundations/divergence_dichotomy_l29/doors/lambda_meets_z_plus/_index|lambda_meets_z_plus/]]: Dormant door: must the omega-limit core Lambda of a divergent
 positive orbit meet Z+ at all? The closure K meets Z+ unboundedly
 (it contains the orbit), but every accumulation point could a
-priori lie outside Z+ (a non-integer 2-adic point, or 0). A yes
+priori lie outside Z+ (a negative integer such as -1, a
+non-integer 2-adic point, or 0). A yes
 would hand divergence a recurrent positive integer to work
 against; a no-instance would need a divergent orbit whose integer
 terms are 2-adically spread. Nothing downstream assumes either

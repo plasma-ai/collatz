@@ -5,13 +5,15 @@ desc: |
   convergents lower the endpoint-relaxation bound only to the floor
   2^{H(log_3 2)}, H the binary entropy, so any bound below that
   floor must re-consume prefix constraints of the survival
-  condition -- the cocycle layer itself. Candidate mechanisms and
-  the honesty constraint each must satisfy are recorded here.
+  condition -- the cocycle layer itself. An author argument at L47's
+  sharp_survival door puts the true rate at that floor, so no
+  exponential rate below it exists if that argument stands.
+  Candidate mechanisms and the honesty constraint are recorded here.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T16:40:00Z
-updated: 2026-10-07T21:10:00Z
+updated: 2026-10-07T22:34:08Z
 ---
 
 # research/models_computation/m3_survival_upper_bound_l498/doors/tighten_the_relaxation
@@ -22,7 +24,14 @@ updated: 2026-10-07T21:10:00Z
 
 **Dormant.** Nothing is wrong with the claim; this door is
 the program for a certified upper rate below the entropy floor
-2^{H(log_3 2)} that deeper convergents alone cannot pass.
+2^{H(log_3 2)} that deeper convergents alone cannot pass. The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival author argument]]
+proves N3(k) = Theta(k^(-3/2) 2^{H(log_3 2) k}) at author standing,
+so the true rate equals the floor and the below-floor program is
+impossible if that argument stands; what remains is a certified
+polynomial saving k^(-3/2) under the floor, which that argument's
+effective bounds already give. Corrected on 2026-10-07: this page
+treated the gap between the floor and the true rate as open.
 
 **Where the mechanism saturates.** Steps 1-3 use one convergent
 41/65 of log_3 2. Running the same route at a deeper convergent p/q
@@ -32,8 +41,9 @@ R(p, q) = q^q / (p^p (q - p)^(q - p)); the envelope is exactly
 decreases to 2^{H(log_3 2)} and no further: the endpoint relaxation genuinely
 counts all words with the endpoint ones-count, and their number is
 entropy-many. The gap between r3 and 2^{H(log_3 2)} is convergent
-bookkeeping; the gap between the entropy floor and the true rate is
-the discarded prefix structure.
+bookkeeping; the discarded prefix structure costs only the
+polynomial factor k^(-3/2) under the author argument, not an
+exponential gap.
 
 **What an improvement must consume.** Any bound strictly below the
 entropy floor must reject words that meet the endpoint constraint

@@ -1,20 +1,21 @@
 ---
 name: research/g0_cycles/difference_lattice_autocorrelation_l135/leads/sinai_structure_source
 desc: |-
-  Open lead: a printed source for L135's Part B run-start separation
-  exists in the ergodic line -- Sinai's Structure Theorem realizes
+  Open lead: a candidate printed source for L135's Part B run-start
+  separation in the ergodic line -- Sinai's Structure Theorem realizes
   each Syracuse valuation word by a SINGLE arithmetic progression,
   printed as Theorems 5.1(iii) and 5.2 of the held
-  Kontorovich-Lagarias restatement. Run-start separation is the
-  all-ones specialization; identifying the class as -1 mod 2^k is a
-  one-line computation. The print covers positive run starts prime
-  to 3 only; negative and 3-divisible starts need a separate line.
+  Kontorovich-Lagarias restatement. Run-start separation would be the
+  all-ones specialization; that specialization and the Pi-domain
+  reconciliation are not yet checked at source grade. The print covers
+  positive run starts prime to 3 only; negative and 3-divisible starts
+  need a separate line.
 tags: []
 sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:58:01Z
+updated: 2026-10-07T22:29:47Z
 ---
 
 # research/g0_cycles/difference_lattice_autocorrelation_l135/leads/sinai_structure_source
@@ -33,8 +34,9 @@ only, so this lead alone does not demote all of Part B to a citation
 Part B provenance rider -- the run-start separation (starts of runs
 of length >= k share the single class -1 mod 2^k) has no located
 printed source in the Simons--de Weger or Hercher line; if one is
-found, Part B demotes to a citation without content change -- is
-dischargeable from the ergodic line. Sinai's Structure Theorem
+found, Part B demotes to a citation without content change -- may be
+dischargeable from the ergodic line for positive run starts prime to
+3, once the upgrade condition below is met. Sinai's Structure Theorem
 proves that the set of x in Pi^(eps) realizing a given Syracuse
 valuation word (k_1, ..., k_m) is a SINGLE arithmetic progression
 {6(2^(k_1+...+k_m) p + q_m) + eps_m}, with image
@@ -44,9 +46,10 @@ restate it, crediting Sinai and Kontorovich--Sinai: their Theorem
 Sigma^(eps)(o_1, ..., o_k) = {6 * 2^s * m + n_0}, and their Theorem
 5.2 (Iterated Structure Theorem) prints the image AP
 U^(k)(6 * 2^s * m + n_0) = 6(3^k * m + r_k) + delta_k at the same
-m. Run-start separation is the all-drops-equal-1 specialization:
+m. Run-start separation would be the all-drops-equal-1 specialization:
 the single-class realizer per word is the whole content, and
-identifying that class as -1 mod 2^k is a one-line computation.
+identifying that class as -1 mod 2^k is a one-line computation not
+yet checked against the printed n_0 data.
 
 **What it rests on.** The full citations, tier-0 context: Ya. G.
 Sinai, "Statistical (3x+1) problem", Comm. Pure Appl. Math. 56
@@ -74,7 +77,8 @@ the ergodic/conjugacy line rather than the cycle-bound
 literature]], and it is the ergodic-line counterpart of
 [[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|the
 terras_run_start_source sibling, which hunts the same rider through
-the Terras 1976 primary text]] -- either closing closes the rider.
+the Terras 1976 primary text]] -- this lead's closing covers the
+positive starts prime to 3 only.
 Convention caution: Sinai and Kontorovich--Lagarias work with the
 accelerated map U (corpus Syr) on Pi = {n : gcd(n, 6) = 1}, while
 Part B is stated for T; a T-run of length >= k is the all-ones
@@ -87,14 +91,16 @@ prime to 3 only; negative starts (the -17 cousin cycle, Part B's
 sharpness witness, is negative) and starts divisible by 3 keep the
 corpus's own one-line computation.
 
-**What it buys toward G0.** Settling the rider demotes Part B to a
-citation without content change, per the rider's own discharge
-condition -- closing the open Part B roadmap obligation on the
-separation card and hardening the separation-route (spread A)
-derivation of the m-log window ceiling, Part C, behind the ceiling
-triangulation the ascent-control door prices. It also records that
-Part B's separation and L93's realizer clause are two corpus
-instances of one printed theorem in the ergodic line.
+**What it buys toward G0.** Settling the rider for positive starts
+prime to 3 demotes that part of Part B to a citation without content
+change, per the rider's own discharge condition; the remaining starts
+stay on the corpus's computation. Together they would close the open
+Part B roadmap obligation on the separation card and harden the
+separation-route (spread A) derivation of the m-log window ceiling,
+Part C, behind the ceiling triangulation the ascent-control door
+prices. It also records that Part B's separation and L93's realizer
+clause are two corpus instances of one printed theorem in the ergodic
+line.
 
 **Upgrade condition.** Verify at source grade that the realizer
 class at the all-ones word is -1 mod 2^k: the one-line 2-adic

@@ -2,9 +2,10 @@
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/consecutive_chain_conductor_recycling/evidence
 desc: |
   chain_probe.py: exhaustive cell battery (--cells 5:8,7:12,12:20
-  --max-a 20) verifying the collision law, composition, the
-  consecutive-chain generation, the v_3(L) formula, and the signed
-  twin control.
+  --max-a 20 --json-out <path>, the JSON report written to the
+  required output path) verifying the collision law, composition,
+  the consecutive-chain generation, the v_3(L) formula, and the
+  signed twin control.
   moment_bridge_audit.py: the exact prime-power and cross-prime
   controls bounding the reduction's scope. moment_bridge_audit.md:
   the audit prose. Integer-only; both scripts exit 0 from this
@@ -12,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T01:47:30Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:37:25Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/consecutive_chain_conductor_recycling/evidence

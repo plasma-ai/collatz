@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:50:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T22:39:10Z
 ---
 
 # theory/g0_cycles/L227_w92_cor5_population/_proof
@@ -154,7 +154,9 @@ enclosure separation; a straddle raises rather than guesses). QED
 Rows 1-7 are the classical seven-candidate population at this cell;
 rows 8 and 9 are the two integers that older enumerations discarded
 via SdW Lemma 7's U-branch. This mint keeps them in the population --
-Lemma 7 is consumed nowhere in the W92* package -- and they die
+no step of the W92* package invokes Lemma 7 directly (the printed
+ceiling C7, a stated hypothesis, is proved in the source through
+Lemma 7) -- and they die
 downstream under the Theorem-21' width test at certified margins
 32.15x and 56.06x ([[theory/g0_cycles/L228_w92_width_kill/_index|L228]]). Rows
 carry only their (m, n)

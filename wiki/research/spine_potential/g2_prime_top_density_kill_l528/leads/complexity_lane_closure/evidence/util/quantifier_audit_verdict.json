@@ -20,8 +20,8 @@
     "permanent_lane_closure_is_route_judgment_not_logical_corollary": true
   },
   "imports": {
-    "L260_T1": "proved tier 2; length-K parity words biject with residues mod 2^K",
+    "L260_T1": "proved tier 0; length-K parity words biject with residues mod 2^K",
     "L29_i": "proved tier 1; divergent charter orbit has pairwise distinct values, transferred to shortcut subsequence"
   },
-  "memo": "P5_f1_verdict.md"
+  "memo": "quantifier_audit.md"
 }

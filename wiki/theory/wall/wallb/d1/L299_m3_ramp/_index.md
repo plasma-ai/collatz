@@ -73,7 +73,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:33:10Z
-updated: 2026-10-07T19:52:54Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/wall/wallb/d1/L299_m3_ramp
@@ -93,7 +93,7 @@ O_max(N) = floor((3N - 6)/4) with the exceptional cell at
 N = 3, the full-mode head ledger (58,611 words at m <= 17), the extremal
 word at every truncation, falsifier controls, and a fresh
 in-vivo battery (10 segments, 4 at the exceptional N = 3).
-Exact integers in every verdict path. Quick 0.13 s, full 0.9 s,
+Exact integers in every verdict path. Quick ~0.2 s, full ~1 s,
 exit 0 = green.
 
 ***

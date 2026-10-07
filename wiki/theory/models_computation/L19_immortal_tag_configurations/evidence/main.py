@@ -25,9 +25,11 @@ What this checks
    raises. Immortal counts must be exactly {9: 486} (quick) /
    {9: 486, 10: 3888, 11: 10692} (full); word totals 29,523 /
    265,719; max first-hit k = 29 attained (full).
-7. Tripwire armed: the census run over length <= 8 with an EMPTY
-   cycle set completes with zero immortals -- mortal words never trip
-   the third-cycle wire, so a real third cycle could not hide.
+7. Empty-cycle-set control: the census run over length <= 8 with an
+   EMPTY cycle set completes with zero immortals and no raise. No
+   word of length <= 8 reaches a cycle, so the third-cycle wire never
+   fires in this run: the control shows only that mortal words raise
+   no false alarm, not that the wire catches a real cycle.
 8. Mutation falsifiability: every single-letter substitution of u
    (20) fails step^4-return; every single-letter substitution of v
    (28) fails step^40-return; mirrored P(a) = cb, weakened
@@ -174,8 +176,8 @@ def main():
                   and (quick or max_k == 29) and max_k <= 29)
 
     armed_immortals, armed_total, _ = run_census(8, set())
-    checker.check('tripwire armed: census length <= 8 with an empty cycle '
-                  'set completes with zero immortals',
+    checker.check('empty-cycle-set control: census length <= 8 with an '
+                  'empty cycle set completes with zero immortals',
                   armed_immortals == {} and armed_total == 9840)
 
     u_mutants = [U[:index] + letter + U[index + 1:]

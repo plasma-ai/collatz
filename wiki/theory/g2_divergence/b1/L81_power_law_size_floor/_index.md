@@ -37,7 +37,7 @@ depends_on:
   - L9
   - L40
 created: 2026-07-23T20:55:00Z
-updated: 2026-10-07T20:33:39Z
+updated: 2026-10-07T22:39:40Z
 ---
 
 # theory/g2_divergence/b1/L81_power_law_size_floor
@@ -59,12 +59,13 @@ not-machine-checkable conditional B-side split.
 
 ***
 
-**Significance.** The classical frontier constrains the bad set B from
-above (density-zero statements in several notions) or bounds the tree
-of 1 from below; this claim is the first statement of the opposite
-shape held by this corpus: a LOWER structural floor forced on B itself
-by mere nonemptiness. If B is nonempty at all, it is infinite with
-counting function bounded below by a fixed positive power of x. The
+**Significance.** The classical frontier bounds stopping times and
+orbit minima almost everywhere or bounds the tree of 1 from below; no
+upper density bound on the bad set B itself is known. This claim is
+the first statement of another shape held by this corpus: a LOWER
+structural floor forced on B itself by mere nonemptiness. If B is
+nonempty at all, it is infinite with counting function bounded below by
+a fixed positive power of x. The
 proof converts the root-uniform predecessor pressure of
 [[theory/g2_divergence/b1/L40_root_uniform_predecessor_pressure/_index|L40]]
 (the counting engine consumed at the shifted root 3m + 1) into
@@ -92,12 +93,16 @@ the witness parameter m enters only through the explicit
 (x/(3m+1))^(9/40) scaling. No finite-instance input appears anywhere
 in the chain.
 
-**Honesty: no clash with the density inventory -- and exactly why.** Power
-growth x^theta with theta = 9/40 < 1 is fully compatible with every known
-zero-density statement about B (natural or logarithmic, upper or lower): those
-kill density, not power-law size. The exact residual gap to a contradiction ("B
-nonempty => impossible") is the exponent: a clash needs the uniform theta pushed
-to 1 (positive lower density somewhere). Two fences bound the routes:
+**Honesty: no clash with any density statement -- and exactly why.** No
+zero-density statement about B is known: the classical almost-everywhere results
+(finite stopping time, orbits dipping below n^theta, Tao's almost-bounded values
+in logarithmic density) bound stopping times and orbit minima, not B. Power
+growth x^theta with theta = 9/40 < 1 would in any case be compatible with a
+zero-density statement, which kills density, not power-law size. The residual
+gap to a contradiction ("B nonempty => impossible") is therefore two things: the
+exponent (a clash needs the uniform theta pushed to 1, positive lower density
+somewhere) and a density ceiling on B, which is itself open. Two fences bound
+the routes:
 counting-grade inputs alone cannot force the complementary density ceiling (the
 two-track witness behind [[theory/g2_divergence/b2/L49_two_track_witness/_index|L49]],
 consumed through the covariance lens of
@@ -154,7 +159,9 @@ closed by the review's harness, retained verbatim under
 [[theory/g2_divergence/b1/L81_power_law_size_floor/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report or grade, so it confers no tier. No
 record of that review (subject paths, date, scope, verdict, grade) is
-retained.
+retained. On 2026-10-07 the Significance, the density honesty paragraph and
+the roadmap were corrected: they had spoken of known zero-density statements
+about B, and none is known.
 
 ## Roadmap
 
@@ -172,7 +179,8 @@ standing prose. The verification record and the doors:
 - [ ] Raise the floor exponent through the floor-agnostic bridge --
   [[research/g2_divergence/b1/power_law_size_floor_l81/doors/theta_ladder/_index|theta_ladder]]
   (first rung materialized as L104 at 27/64).
-- [ ] Push theta to 1 for the terminal clash with the zero-density inventory --
+- [ ] Push theta to 1 for the terminal clash with a density ceiling on B
+  (itself open) --
   [[research/g2_divergence/b1/power_law_size_floor_l81/doors/density_clash/_index|density_clash]]
   (fenced twice: covariance and the two-track witness).
 

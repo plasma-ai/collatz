@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T02:58:33Z
-updated: 2026-10-07T21:14:14Z
+updated: 2026-10-07T22:38:22Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/keyhole_information_ledger
@@ -29,12 +29,16 @@ driver (diagonal TIF*-class words in every cylinder, exhaustive at
 
 ***
 
-**Status: open; tier 0.** This entry is a candidate correction awaiting
-adversarial audit. It refutes the posed faithful-granularity and universal
-twin clauses, retains the exact counting and coherence laws in their
-warranted forms, and closes the finite-reading no-go at every rung and
-against TIF\*'s own hypothesis class (the cylinder-inhabitation witness of
-section 4). It is a coordinate ledger, not a kill.
+**Status: open; tier 0.** This entry is a candidate correction. Its
+candidate-theorem sections, as they stood on 2026-07-31, survived the
+independent verification of the L690 derivation (C1 and C8
+refutation-failed; see "What would upgrade it"); the card pairing and the
+rest of the entry await adversarial audit. It refutes the posed
+faithful-granularity and universal twin clauses, retains the exact counting
+and coherence laws in their warranted forms, and closes the finite-reading
+no-go at every rung and against TIF\*'s own hypothesis class (the
+cylinder-inhabitation witness of section 4). It is a coordinate ledger, not
+a kill.
 
 ## Setting and sign-site
 

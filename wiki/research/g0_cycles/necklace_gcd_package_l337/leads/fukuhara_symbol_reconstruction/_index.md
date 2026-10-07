@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:01:41Z
+updated: 2026-10-07T22:29:34Z
 ---
 
 # research/g0_cycles/necklace_gcd_package_l337/leads/fukuhara_symbol_reconstruction
@@ -67,8 +67,8 @@ citation only — none of it in the library:
   non-commutative target groups via iterated period integrals: a
   published candidate escape from the structural obstruction the
   lead records, that twin-odd, genuinely rho-dependent instruments
-  funnel back through the ax+b structure group, where the only
-  character is alpha.
+  funnel back through the ax+b structure group, whose characters
+  are the combinations of |w| and E(w).
 - J. Barge, E. Ghys, "Cocycles d'Euler et de Maslov", Math. Ann.
   294 (1992), 235-265 — the full citation for the lead's prose
   reference.

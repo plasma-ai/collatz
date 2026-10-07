@@ -15,7 +15,7 @@ license:
   yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf: CC-BY-4.0
   yolcu_aaronson_heule_2021_automated_collatz_cade.pdf: CC-BY-4.0
 created: 2026-09-09T17:59:59Z
-updated: 2026-10-07T19:45:55Z
+updated: 2026-10-07T22:28:35Z
 ---
 
 # Yolcu–Aaronson–Heule (2021/2023): an automated approach to Collatz
@@ -166,13 +166,11 @@ tag encoding that
 kills quantify over, and points to this card for the transcribed
 statements.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/termination_certificate_reading/_index|L527's termination_certificate_reading lead]]
-reads the equivalence as stronger than L527 and reads "their exclusion of
-the matrix-interpretation class of certificates for the Collatz system"
-as a foreign echo of its (ii)-failure ledger; as printed, the exclusion
-(Theorems 3.8 and 3.10) is for Zantema's unary system Z and its reversal,
-for natural matrix interpretations only, and the authors state that
-nonexistence for their own system T is open. That lead's title for the
-paper is not the printed title of either version.
+cites the paper by its printed title, reads the equivalence as stronger
+than L527, and reads the exclusion of natural matrix interpretations for
+Zantema's unary system Z (Theorems 3.8 and 3.10, for Z and its reversal
+only, with nonexistence for the authors' own system T left open) as a
+foreign echo of its (ii)-failure ledger.
 [[../wiki/research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger/certificate_class_strictness|L566's certificate_class_strictness note]]
 places its obstruction record against the program through the L41 lead
 and keeps the transport to the mixed-base encoding open.

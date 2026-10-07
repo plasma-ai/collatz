@@ -6,7 +6,8 @@ desc: |
   (stratum size)/T_ell, so a level-uniform route needs primes of
   D_j with 2-3 rank T_ell on the order of q_j, a Stewart-grade
   input; at the deepest known prime (17218217 | D_43, full rank) the
-  available rank ~1.6e13 sits seven orders below the needed ~2.4e20.
+  available pair rank ~1.6e13 sits seven orders below the needed
+  ~2.4e20 (its own rank ell - 1 ~ 1.7e7 is some thirteen orders short).
 tags: []
 sources: []
 statement: |
@@ -17,7 +18,7 @@ statement: |
   j, i.e. with T_ell on the order of q_j.
 status: dormant
 created: 2026-07-23T18:20:00Z
-updated: 2026-10-07T20:57:13Z
+updated: 2026-10-07T22:29:55Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/level_uniform_certificates

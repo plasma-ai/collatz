@@ -8,13 +8,14 @@ desc: |
   target bank is a 3-power multiple of the source, the pinch is
   EFFECTIVE: explicit depth cutoffs, exhaustive solution sets, count
   zero on any divergent orbit for the sixteen cells with banks
-  <= 15. Tier-0; candidate proof awaiting adversarial audit.
+  <= 15. Tier-0; candidate proof that one independent pass failed
+  to refute (no record retained).
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T04:52:24Z
-updated: 2026-10-07T20:45:25Z
+updated: 2026-10-07T22:28:49Z
 ---
 
 # research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/two_completion_bank_pinch

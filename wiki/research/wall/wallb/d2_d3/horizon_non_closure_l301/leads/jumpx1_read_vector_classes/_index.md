@@ -3,7 +3,7 @@ name: research/wall/wallb/d2_d3/horizon_non_closure_l301/leads/jumpx1_read_vecto
 desc: |
   Lead for L301's successor repair: the exact closed form of the
   JUMP_X1 read vector at every t, its maximal constancy classes
-  C(eps, v) partitioning Z, why the t == 3 (mod 4) qualifier is
+  C(eps, v) partitioning Z \ {0, 1}, why the t == 3 (mod 4) qualifier is
   necessary, and two latent scope defects in L301's tracked evidence
   gate. Runnable probe under evidence/.
 tags: []
@@ -11,7 +11,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T12:21:19Z
-updated: 2026-10-07T20:56:55Z
+updated: 2026-10-07T22:38:32Z
 ---
 
 # research/wall/wallb/d2_d3/horizon_non_closure_l301/leads/jumpx1_read_vector_classes

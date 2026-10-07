@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T21:25:03Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/models_computation/b_blindness_theorem_l48/leads
@@ -26,8 +26,9 @@ for EVERY invariant mean, the additive seam is
 character-invisible commutator material, and the twisted spectra
 are twin-identical. The law: sign is cone/positivity data (never
 "order data": L273's term). The exemption: fatal for G0-facing
-instruments, irrelevant for G2'; the toolbox re-points at L261's
-(R-b). Probe: the two-sign Krasikov-Lagarias LP.
+instruments, irrelevant for G2'; the toolbox's every-point endgame
+is the three-distance timing lemma, L261's former (R-b), which L583
+dissolves. Probe: the two-sign Krasikov-Lagarias LP.
 
 [[research/models_computation/b_blindness_theorem_l48/leads/orbit_equivalence_blindness/_index|orbit_equivalence_blindness/]]: Open lead: a fourth blindness level for the mean-blindness brick
 at citation grade -- L30's golden-mean shift with its Markov

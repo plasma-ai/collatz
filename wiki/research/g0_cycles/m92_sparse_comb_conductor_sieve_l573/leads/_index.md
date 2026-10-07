@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T10:05:00Z
-updated: 2026-10-07T21:19:36Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads
@@ -35,8 +35,9 @@ closure gives S == b_A == 0 (mod d) for every d | Delta -- its whole
 power is counting against the admissible completion set, which fails
 at every depth: p = 17218217 is the only prime factor of Delta below
 2e8, an exhibited L575-admissible 2^28 family surjects onto Z/p, the
-counting/sweep crossover at k ~ 48.3. Surviving shape: a structural
-omission proof.
+counting/sweep crossover at k ~ 48.3. Its surviving shape, a
+structural omission proof, is closed in both frames by the sibling
+lead structural_omission_reduction.
 
 [[research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/structural_omission_reduction/_index|structural_omission_reduction/]]: Lead (obstruction): the structural omission lemma posed as reopening
 condition 1 is closed in both frames. Word frame: refuted by witness

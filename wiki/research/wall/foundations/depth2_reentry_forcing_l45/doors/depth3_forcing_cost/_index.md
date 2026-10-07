@@ -3,8 +3,8 @@ name: research/wall/foundations/depth2_reentry_forcing_l45/doors/depth3_forcing_
 desc: |
   Walled door: what would a depth >= 3 forcing have to consume? The
   claim's own clause (iv) is the brick — the inhabited witness
-  (10100)^inf (itinerary of -5, positive shadows through n = 27)
-  satisfies golden-mean admissibility, the density window, and the
+  (10100)^inf (itinerary of -5, every finite prefix realized by
+  positive integers; n = 27 follows a full period) satisfies golden-mean admissibility, the density window, and the
   depth-2 bound with depth-3 share zero, so no density-shaped
   hypothesis set can force depth 3. Any successor must consume
   integrality, positivity, or growth.
@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T22:00:00Z
-updated: 2026-10-07T21:12:20Z
+updated: 2026-10-07T22:38:15Z
 ---
 
 # research/wall/foundations/depth2_reentry_forcing_l45/doors/depth3_forcing_cost

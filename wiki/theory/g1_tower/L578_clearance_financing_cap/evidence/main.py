@@ -474,7 +474,7 @@ def s6(seed_hi: int = 400) -> dict:
                     P *= Fraction(3 * xs[k] + 1, 3 * xs[k])
             ok_floor &= Fraction(2**tJ) <= Fraction(n) * 3**J * P
             ok_id &= Fraction(xs[tJ]) == Fraction(n * 3**J, 2**tJ) * P
-            # what (19) asks to vanish, on a real orbit
+            # the orbit value x_{t_J}: (19)'s quantity plus x_0 3^J / 2^{t_J}
             val = lhs + Fraction(n * 3**J, 2**tJ)
             ok_ge_one &= val >= 1
             if worst is None or val < worst[0]:
@@ -865,7 +865,8 @@ def main() -> int:
         f"A3={out['S2_route_and_targets']['A3_windows']}",
         f"S4 C1 cases={out['S4_frontier_C1']['cases']} "
         f"mutation_caught={out['S4_frontier_C1']['mutation_depth_at_least_only']}",
-        f"S6 min of (19)'s vanishing quantity over real orbits = "
+        f"S6 min of the orbit value x_(t_J) ((19)'s quantity plus "
+        f"x_0 3^J/2^(t_J)) over real orbits = "
         f"{out['S6_deficit_identity']['min_value_seen'][0]}",
     ):
         print(line)

@@ -1,10 +1,11 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine
 desc: |
-  Open lead: Stewart's effective two-base digit-sum
-  theorem is the only published unconditional repulsion in exactly
-  this arithmetic (one rational cannot be digit-simple in base 2
-  and base 3 at once, by Baker at the conductor). Bridge assessed:
+  Open lead: Stewart's effective two-base digit-count theorem is
+  the published unconditional repulsion nearest this arithmetic (a
+  large integer cannot be digit-simple in base 2 and base 3 at once,
+  by Baker's method); carrying it to the ledgers of one rational at
+  the conductor is the open bridge. Bridge assessed:
   the executed crossover shows valid swept floors never exceed one
   nonzero digit against 18-bit window demands -- no gain at
   computed scales; the asymptotic value sits behind ST-ALIGN,
@@ -14,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T20:41:54Z
+updated: 2026-10-07T22:31:55Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine
@@ -32,7 +33,7 @@ the sum of its two digit sums, exceeds
 loglog n / (logloglog n + C) - 1 with C effective in the bases
 (Stewart 1980, Theorem 1, printed p. 64), via Baker plus
 Loxton-van der Poorten. This is repulsion, unconditional and
-effective, in exactly the BOTH PRIMES arithmetic: sparse
+effective, in exactly the base-2/base-3 arithmetic: sparse
 2-representation plus sparse 3-representation forces a few-term
 S-unit equation, which two-log linear forms contradict.
 

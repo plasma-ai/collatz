@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T20:28:07Z
-updated: 2026-10-07T20:30:51Z
+updated: 2026-10-07T22:36:03Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence
@@ -268,9 +268,12 @@ height is exactly `G = 0`, where the floor is exponential.
 *Proof.* Lemma 1 gives `H*_w(n) ≤ 2^{λn+1}` for every word with no hypothesis;
 along a subsequence `λp_w(K)+1−K → −∞`. ∎
 
-Corollary 4 is not new mathematics — it is Corollary A1, i.e. the published
-Dubickas floor this corpus already records at slope `1.7095`. What Lemma 1 adds
-is that the threshold needs no realizer and no per-orbit constant.
+Corollary 4 is not new mathematics — it is Corollary A1, the
+slope-`1.7095` floor this corpus already records, attributed to Dubickas (2009, Thm 5) on
+[[research/spine_potential/g1_tower_kill_l527/leads/novelty_pass_mn_family/_index|novelty_pass_mn_family]];
+no library card holds that paper, so the attribution is unchecked against a
+held source. What Lemma 1 adds is that the threshold needs no realizer and no
+per-orbit constant.
 
 > **COROLLARY 5 (intermediate heights).** If `H*_w(N) ≤ c·2^{N^θ}` with
 > `θ ∈ (0,1)` and `p_w(K) = o(K^{1/θ})`, then (F) holds.
@@ -442,7 +445,7 @@ do **no work** on this part of L527's supply class.
 > refuted by its own measurement**, and is recorded so nobody
 > retries it: the tempting claim is that every length-`K` window inside the
 > initial segment covering all blocks with `d_i ≤ K` is a distinct factor, giving
-> `p(K) ≥ L(K) ≈ (c/(c−1))K`, whence sub-`κ` would need `c > κ/(κ−1) = 2.40944`
+> `p(K) ≥ L(K) ≈ (c/(c−1))K`, whence sub-`κ` would need `c > κ/(κ−1) = 2.40942`
 > against `c < 5/3`. The arithmetic is sound; **the premise is false** — those
 > windows are not pairwise distinct, and `p(K) < L(K)` is measured at
 > `(c,K) = (3/2, 128)`: `L = 309`, `p = 289`; also `(3/2, 256)`: `696` vs `587`,
@@ -580,15 +583,17 @@ leg mutation-controlled; 22 checks, 5 mutations fired, 0 failures, exit 0.
 
 The **mechanism is entirely filed and is not new here** — Theorem A / the
 firing condition, resting on L260(T1) (tier 0). Corollary 4 is the filed
-Corollary A1, i.e. the published Dubickas slope. What this page adds:
+Corollary A1, the slope attributed to Dubickas (2009; attribution unchecked
+against a held source, as above). What this page adds:
 (α) the `G = 0` branch of the growth grading, where the floor is exponential
 rather than linear; (β) Lemma 1 and the `M`-uniform positional form (F), with
 Proposition 2's exactness; (γ) Corollary 6, the class-level statement.
 
 **Prior art is OWED, not discharged.** Corollary 3 is a two-line consequence
 of the same pigeonhole and may be folklore or published. A targeted
-web sweep was run (three queries): it confirms Dubickas' linear slope as the
-published frontier on Collatz-word complexity and surfaced no statement of the
+web sweep was run (three queries): it found Dubickas' linear slope (as
+attributed above) as the published frontier on Collatz-word complexity and
+surfaced no statement of the
 polynomial-height exponential floor, nor of any H1-conditional slope floor.
 Folklore risk remains until a full literature pass, so novelty assessment
 stays owed. The

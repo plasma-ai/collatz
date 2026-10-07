@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:54:23Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/c2/missing_ingredient_characterization_l151/doors
@@ -18,10 +18,11 @@ updated: 2026-10-07T21:23:57Z
 [[research/g2_divergence/c2/missing_ingredient_characterization_l151/_index|..]]
 
 [[research/g2_divergence/c2/missing_ingredient_characterization_l151/doors/close_the_cover_half/_index|close_the_cover_half/]]: Door on L151: sufficiency's cover half -- upgrade the h = 1
-bookkeeping theorem (exact self-propagation, zero discarded mass,
-L133) to exact COVER (residual emptiness). No h = 1 statement can
-decide it; it is exactly the depth-uniformity gap named on L56.
-Open.
+bookkeeping half (L133, +1 side only: the affine state sigma_1
+determines one generation exactly on a growing affine filtration,
+no pin consumed) to exact COVER (residual emptiness). No h = 1
+statement can decide it; it is exactly the depth-uniformity gap
+named on L56. Open.
 
 [[research/g2_divergence/c2/missing_ingredient_characterization_l151/doors/close_the_falsifier_outright/_index|close_the_falsifier_outright/]]: Door on L151: close the falsifier leg outright -- prove the +1 cut
 family has no non-root closed relation. Walled: by the witness

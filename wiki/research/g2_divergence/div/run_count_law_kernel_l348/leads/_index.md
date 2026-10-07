@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:32:50Z
 ---
 
 # research/g2_divergence/div/run_count_law_kernel_l348/leads
@@ -46,7 +46,8 @@ top of that identification: four recorded legs (the shared engine, the
 L93/L329/L335 integer-grade design fence, the cut-backchain chain
 infrastructure, the L536 bracket-engine weld) compose so the two-binade
 exit/entry letter calculus, built once, pays the corridor-closure counting
-currency, G0's multi-block exclusion front, and L536's caveat discharge
-financing L565. Both leads are navigation observations only -- each names
-its composition and what would upgrade it, and asserts nothing about any
-row's standing.
+currency, G0's multi-block exclusion front, and L536's factor-enumeration
+obligation (L536 is one financing leg L565 lists; L565's re-scoped statement
+takes its financing as named hypotheses and does not consume L536). Both
+leads are navigation observations only -- each names its composition and
+what would upgrade it, and asserts nothing about any row's standing.

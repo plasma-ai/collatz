@@ -46,7 +46,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-23T23:40:00Z
-updated: 2026-10-07T21:08:59Z
+updated: 2026-10-07T22:41:51Z
 ---
 
 # theory/g2_divergence/div/L327_occupancy_criterion_capacity
@@ -80,10 +80,13 @@ prices the enemy's room: capacity is a third of the block plus a constant.
 Clause (c) is the theorem the whole lane navigates by -- it localizes the
 obstruction. Because a sieve at ANY fixed modulus still leaves a constant
 fraction of every block admissible, no packing argument alone can reach summable
-density: the two dead-end doors below
-([[research/g2_divergence/div/occupancy_criterion_capacity_l327/doors/packing_as_closer/_index|packing_as_closer]],
-[[research/g2_divergence/div/occupancy_criterion_capacity_l327/doors/return_word_counting/_index|return_word_counting]])
-record the route classes this walls, and the sieved packing cap
+density: the dead-end door
+[[research/g2_divergence/div/occupancy_criterion_capacity_l327/doors/packing_as_closer/_index|packing_as_closer]]
+records the route class this walls directly, while
+[[research/g2_divergence/div/occupancy_criterion_capacity_l327/doors/return_word_counting/_index|return_word_counting]]
+is walled by its own computed count, which has constant density and so meets
+this ceiling (return pins read gap words, not a fixed-modulus value multiset);
+the sieved packing cap
 [[theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]] is the
 constants-side instrument that remains fully alive (prices, never closure). What
 survives the localization is exactly the program's live frontier: mechanisms

@@ -1,20 +1,21 @@
 ---
 name: research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence
 desc: |
-  Open lead (candidate): Kourovka 21.74 (b) and (c), whether an element of
-  Kohl's class-transposition group CT(Z) has only finite cycles or none, as
-  the bijective analogue of the Conway and Kurtz-Simon fences. Route for
-  (b): reversible two-counter machine periodicity (Kari-Ollinger 2008,
-  Theorem 3, held and pinned) through a base-point residue encoding and a
-  doubling lemma into CT_{2,3}(Z), the group holding G_T and Collatz's 1932
-  permutation; (c) only through an unbuilt construction in CT_{2,3,7}(Z).
-  Prior art checked; two premises unproved; no progress on 3n+1 itself.
+  Open lead (candidate): Kourovka 21.74 (b) and (c), whether it is decidable
+  if an element of Kohl's class-transposition group CT(Z) has only finite
+  cycles or none, as the bijective analogue of the Conway and Kurtz-Simon
+  fences. Route for (b): reversible two-counter machine periodicity
+  (Kari-Ollinger 2008, Theorem 3, held and pinned) through a base-point
+  residue encoding and a doubling lemma into CT_{2,3}(Z), the group holding
+  G_T and Collatz's 1932 permutation; (c) only through an unbuilt
+  construction in CT_{2,3,7}(Z). Prior art checked; two premises unproved;
+  no progress on 3n+1 itself.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-07T20:32:41Z
+updated: 2026-10-07T22:34:27Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence

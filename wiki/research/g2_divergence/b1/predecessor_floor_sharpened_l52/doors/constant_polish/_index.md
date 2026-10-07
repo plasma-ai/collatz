@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:35:00Z
-updated: 2026-10-07T21:02:08Z
+updated: 2026-10-07T22:31:04Z
 ---
 
 # research/g2_divergence/b1/predecessor_floor_sharpened_l52/doors/constant_polish
@@ -34,7 +34,9 @@ that are each individually removable:
    evidence certifies that 273/640 = 0.4265625 is already infeasible for
    the filed class vector while 27/64 passes with ~1e-2 margins.
    Extending the tables to J = 3 (nine branch nodes, six terms) lifts
-   the frontier to ~0.4350. The cost is only larger tables and a
+   the frontier to ~0.4350. Both frontiers are float estimates with no
+   retained computation; L52's evidence certifies only that this class
+   vector fails at 273/640 and 28/64. The cost is only larger tables and a
    fresh vector search; Lemmas F, G, H hold verbatim for any J (smax
    grows to k0 + 2(3J - 1), so the induction base lengthens with it).
 2. **The delta-truncation.** The advanced s = 1 term (argument
@@ -64,9 +66,11 @@ independent of 1-3.
 — numerically ~0.4365884 in floats, against the shortcut-map gamma_2 = 0.4365880
 printed in
 [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|Krasikov-Lagarias 2003 Table 2]]
-(attributed there to Applegate-Lagarias): agreement to six decimal places of
-the seven printed, a consistency comparison rather than an identity (see the
-ladder rungs' pages for the identity conjecture). Movement past that needs
+(held arXiv:math/0205002v1, page 16; the print takes its k <= 9 values from
+Applegate-Lagarias): agreement to six decimal places of the seven printed, a
+consistency comparison rather than an identity (see the ladder rungs' pages for
+the identity conjecture). The float supremum is an estimate with no retained
+computation. Movement past that needs
 deeper class systems: the
 [[research/g2_divergence/b1/predecessor_floor_sharpened_l52/doors/finer_class_systems/_index|finer_class_systems]]
 door, graduated as L148/L149.

@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: CC-BY-NC-ND-4.0
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T22:28:32Z
 ---
 
 # Rozier–Terracol (2026): paradoxical behavior
@@ -24,7 +24,7 @@ updated: 2026-10-05T06:03:24Z
 
 Olivier Rozier and Claude Terracol, *Paradoxical behavior in Collatz sequences*, [arXiv:2502.00948v5](https://arxiv.org/abs/2502.00948v5), May 17, 2026; first deposited February 2, 2025. The record supplies journal DOI [10.1016/j.disc.2026.115167](https://doi.org/10.1016/j.disc.2026.115167). Result numbering here is pinned to arXiv v5, not an uninspected publisher edition or an earlier revision.
 
-**Read status: claims checked** for Definitions 1.1–1.2, Theorem 3.2, and Corollary 3.3. Their hypotheses and statements were read in the full text. The proofs, finite enumerations, and later heuristic analysis have not been independently verified or rerun.
+**Read status: claims checked** for Definitions 1.1–1.2, Theorem 3.2, and Corollary 3.3. Their hypotheses and statements were read in the full text. The proofs, finite enumerations, and later heuristic analysis have not been independently verified or rerun. Theorem 1.3 (exactly 593 paradoxical sequences start at or below 4614, with Table 1 and Theorem 5.3 behind the count) and Theorem 4.2 (the two-sided bracket on E/n for a paradoxical segment) are cited by corpus research pages but are not claims checked on this card; those citations rest on an unchecked reading.
 
 A finite shortcut-map segment is paradoxical when its parity-derived multiplicative coefficient is below one but its final value is at least its start. The additive remainder explains why these conditions can coexist. Thus coefficient stopping time and actual first descent must be distinguished; a segment taken beyond first descent need not follow a coefficient-only prediction.
 

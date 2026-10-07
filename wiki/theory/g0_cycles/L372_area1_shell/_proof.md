@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:20:00Z
-updated: 2026-10-07T21:09:14Z
+updated: 2026-10-07T22:40:25Z
 ---
 
 # theory/g0_cycles/L372_area1_shell/_proof
@@ -22,8 +22,11 @@ updated: 2026-10-07T21:09:14Z
 Word w = (e_0, ..., e_{k-1}), letters e_i >= 1; heights E_0 = 0,
 E_i = e_0 + ... + e_{i-1}, E = E_k; rho(w) = SUM_{i<k} 3^{k-1-i}
 2^{E_i} (odd: the i = 0 term 3^{k-1} is the only odd term);
-D(w) = 2^E - 3^k (odd, prime to 3, nonzero). Bohm-Sontacchi
-(necessary direction only): an integer periodic orbit of
+D(w) = 2^E - 3^k (odd, prime to 3, nonzero). Cycle identity, in
+the necessary direction of
+[[../library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Bohm-Sontacchi
+Proposition 5]] (printed for the 3x + 1 map only; the c = -1 case is
+the same computation): an integer periodic orbit of
 x -> (3x + c)/2^e, c = +-1, on either sign of integers, with parity
 word w satisfies 2^E x_0 = 3^k x_0 + c rho(w), i.e.
 x_0 D(w) = c rho(w), hence D(w) | rho(w).

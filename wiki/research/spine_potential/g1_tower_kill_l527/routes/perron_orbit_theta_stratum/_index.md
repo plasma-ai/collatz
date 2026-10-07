@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T15:40:00Z
-updated: 2026-10-07T21:03:37Z
+updated: 2026-10-07T22:34:53Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum
@@ -114,10 +114,11 @@ p-adic Masser print is not needed (Masser's role is subsumed).
 Cautions from the card: "an explicit 2-adic instance runs on p. 78" is
 overstated — page 78 carries a parenthetical remark under the
 Corollary of Theorem 1 naming the 2-adic absolute value as admissible,
-not an instance of Theorem 3; on Masser, the print (p. 77) says its
-results are "in a way less general than Masser's (for instance we
-require algebraic coefficients ...)" and more general in allowing
-unstructured S-unit sequences, and whether AF's use subsumes Masser is
+not an instance of Theorem 3; on Masser, the print (p. 77) says of its
+results "In a way they are less general than Masser's (for instance we
+require algebraic coefficients for the series in question)" and calls
+them more general in allowing S-unit sequences with no special
+structure, and whether AF's use subsumes Masser is
 this route's reading of arXiv:1809.04823, not checked; AF's paper is
 not carded, so what they derive from Theorem 3 is not checked either;
 and Proposition 3, cited below, is not read or checked on the card.

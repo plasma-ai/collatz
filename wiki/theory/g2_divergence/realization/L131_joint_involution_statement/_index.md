@@ -72,7 +72,7 @@ status: proved
 tier: 0
 depends_on: [L16, L106]
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T20:18:25Z
+updated: 2026-10-07T22:41:59Z
 ---
 
 # theory/g2_divergence/realization/L131_joint_involution_statement
@@ -170,16 +170,19 @@ as a reviewer leg, without a report or grade, so it confers no tier.
   (to l = 24 and l = 18) are cross-area results credited to their
   own pages; this page's evidence re-derives the table only in the
   chain formalism, congruence-natively.
-- The m = 5 content is exactly two facts (first cell (1,1) with
-  Delta = -1; no (1,2) cell), predicted by the trichotomy and
-  machine-corroborated here; no fuller m = 5 table is claimed.
+- The m = 5 content is exactly two facts, the l = 1 openings of
+  columns j = 1 and j = 2 (first cell (1,1) with Delta = -1; no
+  (1,2) cell), predicted by the trichotomy and machine-corroborated
+  here; no fuller m = 5 table is claimed here (L106's evidence
+  records one on l <= 12, j <= 5).
 
 ## Roadmap
 
 - [ ]
   [[research/g2_divergence/realization/joint_involution_statement_l131/doors/general_m_instance_tables/_index|general_m_instance_tables]]
   — derived deviation-cell tables at general odd m, matched across formalisms,
-  beyond the m = 5 first-column facts.
+  beyond the m = 5 l = 1 openings of columns j = 1 and j = 2 (L106's
+  evidence already records an m = 5 table on l <= 12, j <= 5).
 - [ ] Tier 1: an independent fresh-context refutation review under the
   verification contract, with its report (subject paths, date, verdict) and
   a distinct grader's grade retained under `evidence/verify/`; the reviewer

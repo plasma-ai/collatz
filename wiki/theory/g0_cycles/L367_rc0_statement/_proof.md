@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:30:00Z
-updated: 2026-10-07T19:38:05Z
+updated: 2026-10-07T22:39:12Z
 ---
 
 # theory/g0_cycles/L367_rc0_statement/_proof
@@ -189,9 +189,12 @@ source claim at recorded standing with riders named.
 ### Group C — conditional (premise stack in-statement)
 
 - **(C1) External floor.** x_min > 2^71 - 1. [External premise: the
-  published verification of convergence below 2^71 (Barina-class
-  computation), with the semantics pin — the machine certificate is
-  falls-below-start, composing to converges-to-1 below the floor.
+  published verification of convergence below 2^71
+  ([[../library/barina_2025_improved_verification_limit/_index|Barina,
+  J. Supercomput. 81 (2025), article 810, Section 6 and Table 10]],
+  attained January 15, 2025), with the semantics pin — the machine
+  certificate is falls-below-start, composing to converges-to-1
+  below the floor.
   Every consumer says this class out loud.]
 - **(C2) Hercher fence.** m >= 92. [L119: the ladder at floor 2^71
   stalls at m = 92 (m* = 91 an honest negative); conditional on
@@ -245,7 +248,9 @@ weakened.
   y_1 <= (3 x_min - 1)/4 < x_min — no pinch, no floor, no
   transcendence. [theorem of
   [[theory/g0_cycles/L351_spine_hover_root_kills/_index|L351]];
-  root-box uniqueness conditional as worded there. The twin mirror
+  its root-box uniqueness rider is conditional on a root box no
+  corpus page defines, as recorded there, and (R1) consumes only the
+  unconditional kill. The twin mirror
   transports only for x_min > 1, failing exactly at the trivial
   twin cycle.]
 - **(R2) Window-kill ledger (quoted at ledger grade, no row).** Six
@@ -332,7 +337,8 @@ the S2 and J conductor families of (U5) and (U7) ride
 order-parity, squarefree, and r >= 3 riders travel); and the
 root-ray theorem of (R1) rides
 [[theory/g0_cycles/L351_spine_hover_root_kills/_index|L351]] (tier 0;
-root-box uniqueness conditional as worded there).
+the kill only — its root-box uniqueness rider rests on a root box no
+corpus page defines and is not consumed).
 *Carried at recorded standing:* the census split of
 (C4) and the silent-regime
 shortlist completeness behind the R* certificate of sec 4 (the R*

@@ -7,14 +7,15 @@ desc: |
   character-invisible commutator material, and the twisted spectra
   are twin-identical. The law: sign is cone/positivity data (never
   "order data": L273's term). The exemption: fatal for G0-facing
-  instruments, irrelevant for G2'; the toolbox re-points at L261's
-  (R-b). Probe: the two-sign Krasikov-Lagarias LP.
+  instruments, irrelevant for G2'; the toolbox's every-point endgame
+  is the three-distance timing lemma, L261's former (R-b), which L583
+  dissolves. Probe: the two-sign Krasikov-Lagarias LP.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:34:37Z
 ---
 
 # research/models_computation/b_blindness_theorem_l48/leads/mean_blindness_brick
@@ -98,10 +99,16 @@ corner, where the driving object is rotation by 1/log2 3 --
 uniquely ergodic and effectivizable by discrepancy
 (Ostrowski/three-distance) with
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]'s two-sided
-CF control. That is L261's open leg (R-b), re-derived from the
-amenable face: the uniform-intercept three-distance timing lemma is
-the canonical amenable-face endgame, the only place this toolbox
-can lawfully touch every integer point.
+CF control. That is the uniform-intercept three-distance timing
+lemma L261 once named as its leg (R-b), re-derived from the amenable
+face: the canonical amenable-face endgame, the only place this
+toolbox can lawfully touch every integer point. It is no longer an
+open leg: L261's card records (R-a) and (R-b) as dissolved, not
+proved, with the values form of G2'-Z carried at every scale and
+intercept by
+[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
+(proved, tier 0); the three-distance route serves only a sharper
+single-window statement.
 
 **Falsifier probe.** Run the Krasikov-Lagarias
 difference-inequality LP at k = 2, 3 for BOTH signs. Blindness
@@ -130,7 +137,8 @@ piece structure separating the poles]].
 perpetuity-quasimorphism lead holds the wall's sharpest recorded
 crack: the word semigroup sits freely inside the amenable structure
 group, so a bounded-defect instrument on words need not extend to
-the group whose only character is the drift Level 2 isolates]]. The
+the group whose characters Level 2 shows factor through the slope
+data (a, e), the drift among them]]. The
 BNS/Sigma register of the same toolbox is recorded dead at
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ggt_symbolic_instrument_graves/_index|leg
 (a) of L526's GGT graves -- Sigma invariants on the relevant
@@ -146,4 +154,5 @@ these edges.
 (Levels 1 and 2) and the machine legs run fresh -- the exact 6^{-n}
 Folner computation and the twisted-matrix conjugacy at several
 p^k -- then run the two-sign Krasikov-Lagarias LP as the audit leg,
-cross-linking L154, L110, L63, and L261's (R-b) in the filing.
+cross-linking L154, L110, L63, and L261's three-distance timing
+route (the former (R-b)) in the filing.

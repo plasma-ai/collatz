@@ -1,14 +1,14 @@
 ---
 name: research/wall/sign_datum/blind_f_ownership_l415/doors
 desc: |
-  One walled record: the recorded kills of proposals
-  claiming sign consumption on the mu-table / V-table terrain --
-  negative knowledge enforcing the ownership discipline the
-  claim above adjudicates.
+  One walled record: author-recorded kills of proposals claiming
+  sign consumption on the mu-table / V-table terrain, over records
+  not linked here -- five kills and one parking, each with its
+  reopening condition.
 tags: []
 sources: []
 created: 2026-07-24T14:15:11Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T22:37:52Z
 ---
 
 # research/wall/sign_datum/blind_f_ownership_l415/doors

@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T19:29:52Z
+updated: 2026-10-07T22:30:01Z
 ---
 
 # Hercher (2023): There are no Collatz m-cycles with m <= 91
@@ -48,8 +48,9 @@ times in the proof of Theorem 23 (page 15) pushes K past Simons-de
 Weger's upper bound K < 1.4784 m delta^m < 2.2 * 10^20 (page 16),
 excluding every m-cycle with at most 91 local minima; the print says
 these computations ran in a Sagemath worksheet in a few minutes (pages
-3-4), the five-week C++ computation belonging to Corollary 29 (page
-21). The most-consumed source of the
+3-4), the five-week C++ computation belonging to Corollary 29 (stated
+on page 20, its proof and computing time on page 21). The most-consumed
+source of the
 g0 area -- [[../wiki/theory/g0_cycles/L183_hercher_thm21_repair/_index|L183's
 in-tree Theorem 21 repair]],
 [[../wiki/theory/g0_cycles/L119_hercher_ladder_stall/_index|L119's stall

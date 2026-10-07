@@ -9,19 +9,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T06:27:32Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall/foundations/golden_mean_conjugacy_l30/leads
 
 [[research/wall/foundations/golden_mean_conjugacy_l30/_index|..]]
 
-[[research/wall/foundations/golden_mean_conjugacy_l30/leads/matthews_cousin_falsifiers/_index|matthews_cousin_falsifiers/]]: Open lead: the cousin falsifiers pin to verified citations --
-Matthews-Watts 1984 (Acta Arith. 43: the a.e. model, strong
-mixing on Z_d, conditional growth under uniform distribution
-mod d) and Matthews-Leigh 1987 (J. Number Theory 25: provably
-divergent F_q[x] trajectories whose regular behavior violates
-the expected uniformity) -- a theorem-grade falsifier of
+[[research/wall/foundations/golden_mean_conjugacy_l30/leads/matthews_cousin_falsifiers/_index|matthews_cousin_falsifiers/]]: Open lead: the cousin falsifiers pin to citations checked against
+the bibliography and the held PDFs (tier-0 context, not corpus-grade
+verification) -- Matthews-Watts 1984 (Acta Arith. 43: the a.e.
+model, strong mixing on Z_d, conditional growth under uniform
+distribution mod d) and Matthews-Leigh 1987 (J. Number Theory 25:
+divergent F_q[x] trajectories, proved for Example 1 and left as
+similar for Example 2, whose regular behavior violates the
+expected uniformity) -- a theorem-grade falsifier of
 a.e.-to-pointwise transfer, sharper than the conjectural 5x+1
 display. Both papers are held on their cards (both claims
 checked).

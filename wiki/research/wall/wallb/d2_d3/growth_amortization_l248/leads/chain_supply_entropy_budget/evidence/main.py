@@ -4,9 +4,10 @@ even possible?
 
 L248's correction corridor (`C(x) = omega(log log x) AND o(log x)`) is open
 because the committed chain families realize only `r = Theta(log bitlen(x_1))`.
-Both L247's door and L248's door say closing it needs "both-ends-shallow chains
-of length omega(log bitlen)" — and both record "nothing is committed either
-way".  This script prices that supply question.
+L248's correction_corridor door says that beating even one correction in the
+named band needs both-ends-shallow chains of length omega(log bitlen), and that
+nothing is proved either way; L247 holds the all-(n0, r) chain supply only as
+its open hypothesis H_Fa.  This script prices that supply question.
 
 The arithmetic that drives it.  A hop from `x` runs `k = bitlen(x) - 1` shortcut
 steps.  If `d` of them are odd steps, then

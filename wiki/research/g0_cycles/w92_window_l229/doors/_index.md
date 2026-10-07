@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:20:09Z
-updated: 2026-10-07T21:51:47Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g0_cycles/w92_window_l229/doors
@@ -18,7 +18,8 @@ updated: 2026-10-07T21:51:47Z
 [[research/g0_cycles/w92_window_l229/_index|..]]
 
 [[research/g0_cycles/w92_window_l229/doors/m92_residue/_index|m92_residue/]]: Door (open): the named residue target (M92)/(M92+) -- the one
-statement whose truth closes m = 92 below the brute-force floor.
+statement whose truth closes m = 92 without the brute-force floor
+raise to X*.
 The target statement at the corner cell, its sharpenings (both-signs
 duty, harmonic-mean pin, the one-bit word-realization form), the
 twin duty any closing argument must satisfy, the shape of the target

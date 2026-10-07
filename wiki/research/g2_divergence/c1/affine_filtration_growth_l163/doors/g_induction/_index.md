@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T20:59:58Z
+updated: 2026-10-07T22:32:18Z
 ---
 
 # research/g2_divergence/c1/affine_filtration_growth_l163/doors/g_induction
@@ -51,4 +51,8 @@ conjecture itself -- a major result, not a failure of the approach.
 **Consumers.** The
 [[research/g2_divergence/c1/straggler_nonemptiness_l152/doors/affine_refinement_case/_index|affine_refinement_case]]
 door on L152 sketches a reduction of the affine half of the coarsening question
-to exactly this induction; nothing beyond the sketch is established there.
+to a separation statement between filtration generations, which it identifies
+with this induction. Only the sketch is recorded there, and the link is looser
+than an identity: that door's pivot cut must still carry one-generation data,
+while this induction asks only that Phi_g fail to be (g+1)-generation
+determining.

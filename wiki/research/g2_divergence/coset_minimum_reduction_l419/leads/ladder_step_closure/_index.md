@@ -12,7 +12,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T21:05:29Z
+updated: 2026-10-07T22:32:31Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads/ladder_step_closure
@@ -60,8 +60,8 @@ there q=2 exactly.  Indeed 343 divides D, ord_343(2)=147, and
 D.  So not every computed 3-index collapses to an anchor translation: the
 statement holds conductor by conductor and fails at (149,94).
 
-**Upgrade.** The closure criterion has been checked at every currently
-computable step.  The open piece is a general proof that the transported twist
+**Upgrade.** The closure criterion has been checked at every computable
+step.  The open piece is a general proof that the transported twist
 lies in +/-H at every deeper step.  The (84,53) certificate suggests a precise
 target: strict closure is detected by quadratic characters of the previous
 conductor's prime factors, while signed closure asks that their pattern be

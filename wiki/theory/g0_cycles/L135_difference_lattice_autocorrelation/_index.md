@@ -41,7 +41,7 @@ status: proved
 tier: 0
 depends_on: [L3, L5, L116, L118]
 created: 2026-07-23T16:30:00Z
-updated: 2026-10-07T19:53:05Z
+updated: 2026-10-07T22:38:30Z
 ---
 
 # theory/g0_cycles/L135_difference_lattice_autocorrelation
@@ -93,8 +93,9 @@ in place of the minima spread R. The triangulation is the content: two
 mechanisms saturate at the same missing input, ascent control. The doors record
 where the dictionary cannot be pushed further:
 [[research/g0_cycles/difference_lattice_autocorrelation_l135/doors/algebraic_conjugacy/_index|algebraic_conjugacy]]
-(walled: no conjugacy or functional-equation reframing with m-independent
-heights exists) and
+(walled: none of its three examined implementations yields a conjugacy or
+functional-equation reframing with m-independent heights; other algebraic
+constructions are not excluded) and
 [[research/g0_cycles/difference_lattice_autocorrelation_l135/doors/ascent_control/_index|ascent_control]]
 (open: the exact missing inequality).
 
@@ -203,13 +204,17 @@ folded into Standing. Two live obligations remain:
    an m-aware margin bound.
 2. Settle the Part B provenance rider: work the two filed leads --
    [[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|the
-   Terras run-start source, a primary-text read on the held Terras
-   1976 scan]] and
+   Terras run-start source, whose read of the held Terras 1976 article
+   pins the coding theorem (Theorem 1.2, Corollary 1.3) but locates no
+   printed run-start specialization, leaving the in-corpus
+   specialization to file]] and
    [[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/sinai_structure_source/_index|the
    Sinai structure source, the single-AP realizer print in the held
-   Kontorovich--Lagarias restatement]] -- with L219's
-   Bernstein--Lagarias attribution line standing as the independent
-   second path; either lead's endpoint closes the rider.
+   Kontorovich--Lagarias restatement, which covers positive run starts
+   prime to 3 only]] -- with L219's Bernstein--Lagarias attribution
+   line standing as the independent second path. The Sinai lead alone
+   cannot demote all of the sign-uniform Part B; negative and
+   3-divisible starts stay on the corpus's own computation.
 
 ## Research
 

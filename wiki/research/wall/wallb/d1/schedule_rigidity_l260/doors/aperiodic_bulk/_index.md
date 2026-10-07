@@ -2,7 +2,8 @@
 name: research/wall/wallb/d1/schedule_rigidity_l260/doors/aperiodic_bulk
 desc: |
   The residue of G2' after schedule rigidity: T3 caps agreement
-  with each fixed periodic profile at logarithmic length, and T2
+  with each fixed supercritical periodic profile at logarithmic
+  length, and T2
   puts every supercritical periodic core on the minus sign — so a
   G2' killer must read the aperiodic bulk of the entropy class
   (near-supercritical words minus all periodic cores), including
@@ -11,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T01:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:38:08Z
 ---
 
 # research/wall/wallb/d1/schedule_rigidity_l260/doors/aperiodic_bulk
@@ -22,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 The honesty clause of [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]
 names this door: the defect floor forces Omega(1) defects per window
-against each FIXED periodic profile, while the H2 pinch tolerates
+against each FIXED supercritical periodic profile, while the H2 pinch tolerates
 O(log N) defect density, so nothing in L260 contradicts word-level
 realizability of near-supercritical words. What survives of G2' is
 exactly the APERIODIC BULK — the entropy class of near-supercritical

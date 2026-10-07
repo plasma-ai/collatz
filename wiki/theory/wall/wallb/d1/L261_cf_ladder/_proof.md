@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:00:00Z
-updated: 2026-10-07T21:33:22Z
+updated: 2026-10-07T22:50:10Z
 ---
 
 # theory/wall/wallb/d1/L261_cf_ladder/_proof
@@ -227,9 +227,10 @@ member is x_0 = 242; one block later x_8 = (3^5 * 242 + 842)/2^8 =
 the density-gap rate (3^k/2^p)^R per block (exactly, up to the
 bounded c_w/x correction), not largeness. The floor's applicability
 is literally the sign of 3^k - 2^p: supercritical cores are
-negative (floor), subcritical cores non-negative (descent). Since
-the wall's pinch approaches critical density from below, the word
-class it tolerates lives on the subcritical side — the side the
+negative (floor), subcritical cores non-negative (descent). The
+wall's pinch bounds the density deficit only from above (L304 (ii)),
+so the word class it tolerates includes supercritical words (BL4's
+(110)^R, L304 (iii)), and its subcritical part lives on the side the
 floor cannot read. That asymmetry, not any limitation of the
 certificates, is why faces F1 and F2 stay open; and F3 (G2'-Z) is
 the price of extending the per-scale kills to all scales.

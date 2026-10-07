@@ -37,7 +37,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:43:26Z
 ---
 
 # theory/models_computation/L69_terras_coding_nonregular
@@ -73,8 +73,9 @@ certified prefix") cannot be phrased in Buchi/automatic arithmetic through
 synchronized encodings of R at all. The wall is the relation itself, not the
 certificate format. Theorem 2 quantifies it exactly: deciding depth-j behavior
 of R requires 2^{2j-2}-fold state resolution, geometric in the congruence depth.
-The live route around the wall is the bounded-carry sub-relations (automatic by
-construction; owned by the carry-language pages —
+The live route around the wall is the bounded-carry sub-relations (automatic
+slice by slice at each fixed depth, but not at any fixed carry budget over all
+depths; owned by the carry-language pages —
 [[theory/models_computation/L114_carry_language_nonregular/_index|L114, which shows the
 geometric-carry-budget fragments W^(C) are themselves non-regular at every C]]
 and [[theory/models_computation/L115_bounded_excess_fragments/_index|L115, which builds

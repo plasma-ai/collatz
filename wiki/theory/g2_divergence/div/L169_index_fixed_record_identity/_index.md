@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:45:00Z
-updated: 2026-10-07T20:13:50Z
+updated: 2026-10-07T22:41:42Z
 ---
 
 # theory/g2_divergence/div/L169_index_fixed_record_identity
@@ -165,7 +165,8 @@ as a reviewer leg, without a report or grade, so it confers no tier.
   `evidence/verify/` is a leg, not a report.
 - [ ]
   [[research/g2_divergence/div/index_fixed_record_identity_l169/doors/lean_port/_index|lean_port]]
-  (open): mechanical ZMod (p^j) induction; one scaffolding covers L170 too.
+  (open): mechanical ZMod (p^j) induction; L170's port can reuse the
+  scaffolding, though its support count and TV bound need their own proofs.
 - [ ]
   [[research/g2_divergence/div/index_fixed_record_identity_l169/doors/tail_kappa2_refinement/_index|tail_kappa2_refinement]]
   (dormant) and
@@ -175,8 +176,9 @@ as a reviewer leg, without a report or grade, so it confers no tier.
 **Next:**
 1. Walk
    [[research/g2_divergence/div/index_fixed_record_identity_l169/doors/lean_port/_index|lean_port]]:
-   assessed straightforwardly mechanical, and the same scaffolding buys L170's
-   kernel leg -- the cheapest kernel step the card names; a tier follows only
+   assessed straightforwardly mechanical, and L170's port can reuse the same
+   scaffolding (its support count and TV bound still need their own formal
+   proofs) -- the cheapest kernel step the card names; a tier follows only
    with the independent whole-statement fidelity audit.
 2. [[research/g2_divergence/div/index_fixed_record_identity_l169/doors/tail_kappa2_refinement/_index|tail_kappa2_refinement]]:
    the (pair-collision x window-sum) matrix that would test the

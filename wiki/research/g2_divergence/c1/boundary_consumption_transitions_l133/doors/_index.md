@@ -12,21 +12,22 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:52:12Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/c1/boundary_consumption_transitions_l133/doors
 
 [[research/g2_divergence/c1/boundary_consumption_transitions_l133/_index|..]]
 
-[[research/g2_divergence/c1/boundary_consumption_transitions_l133/doors/census_constancy/_index|census_constancy/]]: Open door: the 10-straggler census. Two targets: (i) prove the
-straggler set is nonempty for EVERY fixed pure-lattice depth b
-(measured constant at b <= 5); (ii) census constancy -- the 10
-states of the one joint census over three x ranges, conjectured
-to recur at new ranges. The sharpest kill-or-confirm numerical
-target the transition system leaves: a range where the census
-changes kills the constancy reading; a proved realization argument
-confirms (i).
+[[research/g2_divergence/c1/boundary_consumption_transitions_l133/doors/census_constancy/_index|census_constancy/]]: Open door: the 10-straggler census. Two targets: (i) the straggler
+set is nonempty at EVERY fixed pure-lattice depth b (measured at
+b <= 5) -- established as L152 (proved, tier 0) by a u0 = 5
+witness pair at each depth, a shape this door did not propose;
+(ii) census constancy, the open target -- the 10 states of the one
+joint census over three x ranges, conjectured to recur at new
+ranges. The sharpest kill-or-confirm numerical target the
+transition system leaves: a range where the census changes kills
+the constancy reading.
 
 [[research/g2_divergence/c1/boundary_consumption_transitions_l133/doors/higher_window_levels/_index|higher_window_levels/]]: Dormant door: the h >= 2 transition system -- windows graded mod
 3^h, states built from u mod 3^(h+2) with 3^h-refined affine cuts.

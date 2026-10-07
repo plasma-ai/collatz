@@ -61,7 +61,7 @@ status: proved
 tier: 0
 depends_on: [L206, L207]
 created: 2026-07-24T03:10:00Z
-updated: 2026-10-07T20:38:14Z
+updated: 2026-10-07T22:44:36Z
 ---
 
 # theory/wall/wallb/d4_d5/L208_point_fixed_truth_flip
@@ -178,9 +178,12 @@ FORCED-ORBIT CONSEQUENCE: the flip (i)-(ii) plus the orbit consequence (iii) on
 integral orbits. Whether the row takes the sign-consuming label is the
 countersign call of the formalism's owner (the coordinate mint and its
 four-formalism identification are upstream property; this row consumes the
-coordinate only) -- the
+coordinate only). That owner,
+[[theory/wall/chains/L234_wall_datum_point/_index|L234]] (proved, tier 0),
+files this shell flip in section 6 of its proof page as sigma-variant
+confirmed, sign-consuming NOT ESTABLISHED (the selector is blind); the
 [[research/wall/wallb/d4_d5/point_fixed_truth_flip_l208/doors/sign_consuming_label/_index|sign_consuming_label]]
-door records the adjudication. What is NOT claimed: no kill of the door; the
+door holds what would still move the label. What is NOT claimed: no kill of the door; the
 associated raw scalar observable (the point coordinate consumed as a bare
 potential, s4) FAILED the bar by reduction -- v_2(x -+ 1/q) = nu_2(qx -+ 1) are
 nu_2 of affine forms, standard potentials of the killed class (the machine
@@ -254,8 +257,9 @@ unchanged.
   scrutiny transfers as tier.
 - [ ]
   [[research/wall/wallb/d4_d5/point_fixed_truth_flip_l208/doors/sign_consuming_label/_index|sign_consuming_label]]
-  -- dormant: whether the flip takes the sign-consuming label is the coordinate
-  formalism owner's countersign call, priced by the flip-atom program.
+  -- dormant: the coordinate formalism's owner L234 (proof section 6) files
+  this flip sigma-variant confirmed, sign-consuming NOT ESTABLISHED; only the
+  flip-atom program could move that label.
 - [ ] Tier re-grade: filed tier 0.
 
 **Next:**

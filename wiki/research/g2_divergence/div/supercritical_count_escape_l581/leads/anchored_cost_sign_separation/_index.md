@@ -7,14 +7,15 @@ desc: |
   depth >= 3: -1 is not in <3>), while the mirror's Z- = 0 iff
   3^{O_a} = +1 (the group identity, generic). The Z-FLOOR is
   plus-only by a proved group fact; the diagonal exposure statement
-  is sign-blind — it walls routes but cannot supply the sign
-  distinction a kill consuming L321's plus-only obstruction needs.
+  is sign-blind — it walls routes but cannot by itself supply the
+  sign distinction a kill consuming L321's plus-only obstruction
+  needs.
 tags: []
 sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T11:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:32:23Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581/leads/anchored_cost_sign_separation

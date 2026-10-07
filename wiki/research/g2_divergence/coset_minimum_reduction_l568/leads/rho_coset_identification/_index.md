@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:42:02Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/rho_coset_identification
@@ -27,7 +27,8 @@ integer arithmetic, stdlib only, deterministic, exit 0 iff every
 asserted identity holds. Covers (L3)+(UW)+(UT) on every unimodular
 pair with A, K <= 26, the eight L568 rung pairs, the smoothness
 control, the S_a single-step boundary, the N5 crosscheck, and the
-<2>-index non-vacuity table at all nine rungs.
+<2>-index non-vacuity table over the nine rungs (an index at eight;
+rung (3,2) has D = 1).
 
 ***
 

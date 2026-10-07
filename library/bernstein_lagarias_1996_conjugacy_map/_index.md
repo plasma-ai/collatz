@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-07T22:28:38Z
 ---
 
 # Bernstein–Lagarias (1996): The 3x+1 conjugacy map
@@ -39,9 +39,10 @@ shift, T the shortcut map), studied through its induced permutations
 Phi_n on Z/2^n: cycle structure of order 2^{n-4} for n >= 6, 1-cycle
 counts, and the generalization to ax+b maps. Consumed at attribution
 grade by [[../wiki/theory/wall/adelic/L219_halo_law/_index|L219's halo law, which
-credits the underlying isometry -- parity agreement equals 2-adic
-proximity, T conjugate to the shift -- to Bernstein and Lagarias as
-folklore and packages it as the law itself]];
+attributes the underlying isometry -- parity agreement equals 2-adic
+proximity, T conjugate to the shift -- to this paper's account (Phi
+constructed several times, apparently first in Lagarias 1985, page 2;
+the isometry from Corollary A.3) and packages it as the law itself]];
 [[../wiki/theory/wall/adelic/L218_adelic_dichotomy_void/_index|L218's proof consumes
 the isometry by name as its 2-adic pinning step]], and L220/L221
 consume it mediated through L219's packaged form. The spine's

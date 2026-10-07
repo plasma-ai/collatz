@@ -49,7 +49,7 @@ depends_on:
   - L18
   - L41
 created: 2026-07-23T17:30:00Z
-updated: 2026-10-07T19:34:53Z
+updated: 2026-10-07T22:43:04Z
 ---
 
 # theory/models_computation/L51_per_residue_affine_impossibility
@@ -231,8 +231,10 @@ all-degrees lift]].
    first through the D' mirror filter (any shape that would apply
    verbatim to D' is refuted before it starts).
 2. For non-per-step schemes, probe whether weak interior rows admit a
-   certificate for some non-affine boundary trajectory -- the door names
-   this as the genuinely open sub-question.
+   certificate for some non-polynomial boundary trajectory -- L90's
+   (K3') already closes every eventually per-residue-polynomial
+   boundary trajectory in the macro-step class MS, and the door names
+   the non-polynomial case as the genuinely open sub-question.
 
 ## Research
 

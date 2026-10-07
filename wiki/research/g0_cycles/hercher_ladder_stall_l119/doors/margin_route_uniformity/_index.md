@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:40:00Z
-updated: 2026-10-07T20:54:15Z
+updated: 2026-10-07T22:28:52Z
 ---
 
 # research/g0_cycles/hercher_ladder_stall_l119/doors/margin_route_uniformity
@@ -35,8 +35,10 @@ m = 159 one, q_69 ~ 1.344e34, sits at 0.89996 of the ceiling, so the
 witnessed band was restated (2026-10-07) from below 0.90 to below
 0.8999 of the ceiling.
 
-**The route.** The ladder's stall leaves the K-window
-(entry(m), ceiling(m)) open for every m >= 92 at any fixed floor.
+**The route.** At the verified floor 2^71 - 1 the ladder's stall
+leaves the K-window (entry(m), ceiling(m)) open for every m >= 92,
+and any fixed floor leaves every large m open (m = 92 itself clears
+at X_0 = 2^74 - 1, L119's floor pricing).
 The margin route asks for a uniform-in-m lower bound on the margin
 Lambda = (K+L) ln 2 - K ln 3 -- some f with f(K) <= Lambda for all
 cycle-shaped (K, L) and all m -- strong enough to contradict the
@@ -73,7 +75,7 @@ floor (clearing threshold (2^73 - 1, 2^74 - 1]). The surviving inputs are floor
 growth (shown to be brute force in the parent's part E) and non-margin input at
 the witnessed convergents --
 [[research/g0_cycles/hercher_ladder_stall_l119/doors/integrality_at_witnessed_convergents/_index|the
-open Form-C door]]. The m-aware margin shape (an f growing with m) is a
+open integrality door]]. The m-aware margin shape (an f growing with m) is a
 different ask -- that is
 [[research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index|L116's N2
 door]], judged there to be beyond current linear-forms technology; this door walls

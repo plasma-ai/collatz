@@ -94,7 +94,7 @@ tier: 0
 depends_on:
   - L265
 created: 2026-07-23T22:25:58Z
-updated: 2026-10-07T19:18:43Z
+updated: 2026-10-07T22:43:33Z
 ---
 
 # theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law
@@ -248,11 +248,12 @@ door.
 1. A quantitative shallow-premium lemma: a positive rate per shallow
    window, uniform enough to integrate along a divergent orbit read
    at its free anchors, surviving the lane's admission discipline.
-2. Build engineered deep-anchor populations by the Terras
-   parity-word lift (d = 4..40, full per-K predicate filtering):
-   any law failure on realized terrain refutes the theorem;
-   all-pass yields the sharpness map and the undercut lane's test
-   bench.
+2. Build engineered deep-anchor populations at depths d in
+   [4, 64] with full per-K predicate filtering; the Terras
+   parity-word lift is the candidate route, its reported reach of
+   d = 4..40 an unretained probe report: any law failure on
+   realized terrain refutes the theorem; all-pass yields the
+   sharpness map and the undercut lane's test bench.
 
 ## Research
 

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:12:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall/sign_datum/additive_sign_datum_l146/doors
@@ -32,7 +32,9 @@ construction exists); that W is PORT-UNBOUNDED for
 inventory-induction-free fragments; and that with
 generation-inventory induction the verdict is PORT-UNBOUNDED at
 the enlarged fragment. The needed tool is a model construction,
-the same open shape as L159's below-induction proposition.
+the shape of L159's below-induction proposition, whose
+construction L415 (open) records closed at Port_inf strength,
+author-recorded and not held in this tree.
 
 ***
 

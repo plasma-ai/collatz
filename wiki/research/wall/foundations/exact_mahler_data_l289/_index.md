@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:24Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall/foundations/exact_mahler_data_l289
@@ -22,8 +22,10 @@ updated: 2026-10-07T21:32:24Z
 [[research/wall/foundations/_index|..]]
 
 [[research/wall/foundations/exact_mahler_data_l289/doors/_index|doors/]]: Doors of L289: the dormant transfer-operator variant -- the
-predecessor-sum operator admits the same exact Mahler treatment
-via the (4d) transforms, undeveloped for lack of a consumer.
+predecessor-sum operator admits the same exact Mahler treatment,
+the even branch via (4d)'s binom(2y, m) transform and the odd
+branch via an inverse-branch analog not yet worked out,
+undeveloped for lack of a consumer.
 The sharpness of the level-m slope is deliberately not a door:
 the proved lower bound is the only load-bearing content.
 

@@ -3,10 +3,12 @@ name: research/models_computation/automatic_certificate_kills_l347/leads/divisor
 desc: |-
   Open lead: same object under two names -- Lemma C's divisibility
   events q | RHS, q = |2^K - 3^A|, at zero margins are exactly L6's
-  integrality criterion at concatenated parity words, so the
-  g0_cycles divisor chapter -- L73's rank-2 lattice, L74's forced
-  prime classes, L79's conditional window-ray structure --
-  transports to the depth-unbounded fooling census: an arithmetic
+  integrality criterion at concatenated parity words (cycles, which
+  Corollary C.1's nonzero-margin check excludes from the fooling
+  census); since q does not depend on the margins, the g0_cycles
+  divisor chapter -- L73's rank-2 lattice, L74's forced prime
+  classes, L79's conditional window-ray structure -- transports to
+  the q side of the depth-unbounded fooling census: an arithmetic
   skeleton for the register-avoidance and modulo-base doors, and
   L73's dormant mod-p^2 door's first out-of-area consumer.
 tags: []
@@ -14,7 +16,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:08:28Z
+updated: 2026-10-07T22:34:06Z
 ---
 
 # research/models_computation/automatic_certificate_kills_l347/leads/divisor_lattice_transport
@@ -45,11 +47,16 @@ x_0(ww', +1) turned integer, and the exact return identity
 T^K(Y) = Y that Lemma C delivers is the cycle. L347's own page reads
 the identification in the mirror: for the 3n-1 analog the margin
 equation has zero-margin solutions at every scale -- the lifted
-cycles. The g0_cycles divisor chapter -- everything the band proves
-about primes of D = 2^n - 3^k -- therefore transports verbatim,
-within each part's hypotheses, to L347's depth-unbounded enemy
-census: which q admit events, at which scale pairs, on what
-geometry.
+cycles. The zero-margin events themselves are not fooling
+configurations: Corollary C.1's domain check (dalpha, dbeta) != (0, 0)
+excludes them from the census. What carries over is the modulus:
+q = |2^K - 3^A| is the same D = 2^n - 3^k at every margin. The
+g0_cycles divisor chapter -- everything the band proves about primes
+of D = 2^n - 3^k -- therefore transports verbatim, within each part's
+hypotheses, to the q side of L347's depth-unbounded enemy census:
+which primes divide q at which scale pairs, on what geometry; which
+nonzero-margin RHS values those primes divide is the census's own
+question.
 
 **What it rests on.** On the census side, the bijection itself:
 [[theory/models_computation/L347_automatic_certificate_kills/_index|Lemma C

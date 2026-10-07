@@ -94,8 +94,9 @@ statement: |
   WHAT IS NOT CLAIMED: (1) R_A1 is NOT delta-valid as-is — on
   tail-loud anchor windows (members committed at x_0 ~ 2^181) and
   on short-window approach segments the response is positive;
-  approaching a dominant future deep entry raises D3 at rate 2/3
-  per step; bar-PASS is an exhibit-grade pre-test only. (2) The
+  approaching a dominant future deep entry raises D3 at rate 2 per
+  step (its depth at rate 2/3); bar-PASS is an exhibit-grade
+  pre-test only. (2) The
   amortization of that face — bounding how much tail-loud approach
   an orbit can sustain — is the prepayment-ledger theory (L241's
   terrain), not claimed here. (3) The candidate's data are
@@ -107,7 +108,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:20:00Z
-updated: 2026-10-07T20:38:16Z
+updated: 2026-10-07T22:49:45Z
 ---
 
 # theory/wall/wallb/d1/L194_ra1_admission_bar
@@ -219,6 +220,11 @@ checker is L167's terrain, not run by this claim's evidence. On the
 same date [_proof.md](_proof.md) section 1's even-step clause was
 corrected from "halves x + 1 minus 1/2" to "maps x + 1 to
 (x + 1)/2 + 1/2 <= (3/2)(x + 1)"; the bound it supports is unchanged.
+On 2026-10-07 the statement's not-claimed clause (1) was corrected from
+"raises D3 at rate 2/3 per step" to "raises D3 at rate 2 per step (its
+depth at rate 2/3)": a dominant future term 3 v_2(T^k(x) + 1) - 2k gains
++2 as k drops by one, as the W1 tail-loud case (Delta D3 = +2K over K
+steps) and [_proof.md](_proof.md) section 3 record.
 
 ## Roadmap
 

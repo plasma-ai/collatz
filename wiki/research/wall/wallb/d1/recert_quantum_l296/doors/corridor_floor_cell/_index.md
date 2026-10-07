@@ -1,7 +1,7 @@
 ---
 name: research/wall/wallb/d1/recert_quantum_l296/doors/corridor_floor_cell
 desc: |
-  Open door: the corridor floor cell (17, 27). It survives this
+  Closed door: the corridor floor cell (17, 27). It survives this
   claim's exact arithmetic — 124^17 >= 41^17 2^27 with the ramp
   tight at 51 = 51 — and the survivor ladder above it is sparse.
   Whether a funded integral realizer inhabits the floor is not
@@ -10,9 +10,9 @@ desc: |
   kills the cell.
 tags: []
 sources: []
-status: open
+status: closed
 created: 2026-07-24T02:20:00Z
-updated: 2026-10-07T20:07:43Z
+updated: 2026-10-07T22:38:08Z
 ---
 
 # research/wall/wallb/d1/recert_quantum_l296/doors/corridor_floor_cell
@@ -44,3 +44,5 @@ work lives on L307 and the re-entry toll
 [[theory/wall/wallb/d1/L322_reentry_toll/_index|L322]]. Engineered realizers are known one rung
 up, at (19, 30) (the realized-witness record of
 [[theory/wall/wallb/d1/L295_flat_return_ledger/_index|L295]]).
+The door is closed: L307's BR-K leaves the floor cell no funded
+integral realizer, so nothing remains open at (17, 27).

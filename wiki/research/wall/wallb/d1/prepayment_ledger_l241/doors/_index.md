@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:19:53Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall/wallb/d1/prepayment_ledger_l241/doors
@@ -19,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 ledger-funded escape whose checkpoint depths grow linearly.
 The ledger does not kill it (the C-step budget holds with
 definite slack on the engineered tail-loud prefix); it lives in
-the named gap e2_8(iii), arrival-depth tracking at the
+the named gap L65(iii), arrival-depth tracking at the
 expanding germ, with this claim's exact constants (delta*_B,
 the 5/3 escalation, the 2/3 checkpoint budget) as the reading
 any closure must beat.

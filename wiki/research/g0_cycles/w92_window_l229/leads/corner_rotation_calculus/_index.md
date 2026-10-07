@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:29:11Z
 ---
 
 # research/g0_cycles/w92_window_l229/leads/corner_rotation_calculus
@@ -30,8 +30,8 @@ updated: 2026-09-05T00:54:50Z
 door's sharp unasked question -- is the residual word-class regular at
 block granularity?]] -- and through it the
 [[research/g0_cycles/w92_window_l229/doors/m92_residue/_index|(M92)/(M92+)
-residue target, the one statement whose truth closes m = 92 below the
-brute-force floor]]. The observation: the corpus already holds an exact
+residue target, the one statement whose truth closes m = 92 without
+the brute-force floor raise to X*]]. The observation: the corpus already holds an exact
 block-granularity regularity calculus for precisely the word family
 that inhabits the corner cell. It lives in another area, proved about
 another program's schedule words, and it transports because it is
@@ -41,9 +41,10 @@ word-level exact arithmetic with no dynamical content.
 page's strength:
 
 - [[theory/g0_cycles/L370_duty_atlas_descent/_index|L370 identifies the
-  descent atlas's rung-184 sector with the corner window W92* itself,
-  and its evidence certifies the corner cell (A, K) as a CF convergent
-  pair of log2 3]]: the corner rung is a rung of the CF ladder of
+  descent atlas's rung-184 sector as the doubled corner cell's shadow
+  of the corner window W92*, in bijection with the surviving m = 92
+  corner population, and its evidence certifies the corner cell (A, K)
+  as a CF convergent pair of log2 3]]: the corner rung is a rung of the CF ladder of
   log2 3 -- the upper-convergent side, since Delta = 2^A - 3^K > 0 --
   and everything descent-side funnels to this one window.
 - [[theory/g0_cycles/L120_achievable_set_parametrization/_index|L120

@@ -37,7 +37,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-27T12:52:50Z
-updated: 2026-10-07T22:11:43Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g2_divergence/L566_carry_four_gap_reduction
@@ -47,8 +47,10 @@ updated: 2026-10-07T22:11:43Z
 [[theory/g2_divergence/L566_carry_four_gap_reduction/evidence/_index|evidence/]]: The reduction's own arithmetic displays verified exactly: the
 pin-ceiling crossover deficit's sign (9 > 8) and its displayed
 7-place truncation of log2 3 - 3/2, by integer power
-certificates; the quoted registry constants are named
-hypotheses, not re-derived. Exit 0 = green (~2 s).
+certificates, plus a metadata check that the cited cards
+L540--L545 exist with their ids and map tags; the quoted
+registry constants are named hypotheses, not re-derived. Exit 0
+= green (~2 s).
 
 ***
 

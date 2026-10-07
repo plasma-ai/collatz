@@ -14,18 +14,19 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T13:32:36Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/finite_modulus_closure_wall
 
 [[research/g1_tower/shared_break_ledger_l428/leads/_index|..]]
 
-[[research/g1_tower/shared_break_ledger_l428/leads/finite_modulus_closure_wall/evidence/_index|evidence/]]: The exact-verification suite behind the wall's three engines and the
-forcing menu: mixed-moduli joint-inhabitation constructions, odd-side
-determinism, the two-hop both-pay emptiness on all 125,000 residues
-below 10^6, the mod-p handoff checks with the p = 7 no-quench
-witness, and the counterfamily and creature replays; script + log.
+[[research/g1_tower/shared_break_ledger_l428/leads/finite_modulus_closure_wall/evidence/_index|evidence/]]: The exact-verification script behind the wall's first two engines and
+the forcing menu: mixed-moduli joint-inhabitation constructions,
+odd-side determinism and the mod-3 handoff, the two-hop both-pay
+emptiness on all 125,000 residues m = 7 (mod 8) below 10^6, and the
+counterfamily and creature replays; plus a witness file holding the
+p = 7 no-quench witness, which the script does not replay.
 
 ***
 
@@ -39,8 +40,8 @@ finitely many congruences on anchor mantissas at mixed moduli
 anti-correlation (or any correlation not already encoded in the word)
 between the demand stream (landing-depth/coset events, the 2-power side)
 and any occupancy or payment datum, along a divergent tail. Three
-engines, each verified exactly at its own scale (evidence beside this
-page):
+engines, the first two checked with exact integers at their own scale
+(evidence beside this page) and the third an argument:
 
 1. **Joint inhabitation, zero slack.** Every joint prescription (demand
    data × odd-carrier classes) is ONE inhabited arithmetic progression

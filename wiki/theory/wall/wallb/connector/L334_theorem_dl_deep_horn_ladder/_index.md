@@ -112,7 +112,7 @@ tier: 0
 depends_on:
   - L332
 created: 2026-07-23T23:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:43:47Z
 ---
 
 # theory/wall/wallb/connector/L334_theorem_dl_deep_horn_ladder
@@ -222,7 +222,9 @@ hypothesis excludes exactly these members — their beyond-climb
 supremum is attained at the break, off the tower word. Nothing else
 on this claim consumes DL-7, and the undercut ledger
 [[theory/wall/wallb/connector/L336_theorem_uc_undercut_ledger/_index|L336]] consumes
-only DL-0 through DL-5.
+only DL-0 through DL-6 (its UC proofs use DL-1, DL-3, DL-4 and DL-5;
+DL-6 names its cascade hop and supplies the undercut events it
+prices), never DL-7.
 
 **DL-7's former "equivalently" parenthetical.** The hypothesis was
 originally filed with the gloss "(equivalently, the tower word
@@ -298,7 +300,7 @@ are reconciled there.
 - [x] DL-6's undercut event is priced downstream by the undercut
   ledger
   [[theory/wall/wallb/connector/L336_theorem_uc_undercut_ledger/_index|L336]],
-  which consumes only DL-0 through DL-5.
+  which consumes only DL-0 through DL-6, never DL-7.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a
   report of an independent fresh-context refutation review of the
   statement as repaired, naming its subject revision, paths and

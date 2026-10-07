@@ -4,14 +4,14 @@ desc: |
   Open door: the funded corridor at M >= 2. FR3 kills M = 1 by the
   integer certificate 124 < 164; at M = 2 the corridor is alive by
   15376 > 13448, and engineered witnesses realize funded segments
-  at its realized floor cell (19, 30) while natural batteries stay
-  funded-empty.
+  at its realized floor cell (19, 30) while natural batteries realize
+  no funded M_seg <= 2 segment.
   Whether a divergent tail can walk the corridor is open.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T02:05:00Z
-updated: 2026-10-07T21:11:41Z
+updated: 2026-10-07T22:37:49Z
 ---
 
 # research/wall/wallb/d1/flat_return_ledger_l295/doors/m2_corridor

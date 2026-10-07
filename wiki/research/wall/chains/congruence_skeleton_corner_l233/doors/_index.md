@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:31:12Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T22:36:08Z
 ---
 
 # research/wall/chains/congruence_skeleton_corner_l233/doors
@@ -39,5 +39,6 @@ for general t is known.
 Three doors, all open: the full cokernel characterization (extend
 the cascade closure beyond the corner family), minima preservation
 on the trailing-loop ladder (the append injection proves <=;
-equality is open with the 21/41 vs 9/34 split as first data), and
-source-side minimality beyond the t <= 3 enumeration fence.
+equality fails at some pairs, and its locus, characterized by L243,
+is open beyond r = 1, with the 21/41 vs 9/34 split as first data),
+and source-side minimality beyond the t <= 3 enumeration fence.

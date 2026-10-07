@@ -1,14 +1,13 @@
 ---
 name: theory/g2_divergence/z/L584_canonical_word_values_form_all_scale
 desc: |
-  L584 (canonical-word values-form kill, all scales and all
-  intercepts): the CF agreement plateau has length h + h' - 1 at
-  EVERY supercritical convergent rung (not only certified pairs),
-  which raises L441's shifted window from h' - 2 to h + h' - 2 and
-  makes L261 Theorem A's cell fire at every value scale with no
-  CF-growth hypothesis; the intercept quantifier is absorbed by
-  classical Sturmian occurrence at one bit of ceiling. (R-a) and
-  (R-b) both dissolve in the values form. Map: T, q = 3.
+  L584, REFUTED as stated (the minted canonical-word values-form
+  kill, all scales and all intercepts: CF agreement plateau of
+  length h + h' - 1 at every supercritical rung, L261 Theorem A's
+  cell firing at every value scale, the intercept quantifier absorbed
+  by Sturmian occurrence). Independent verification returned
+  refuted-as-stated on three named defects; the surviving core is
+  carried by L583, which is the row to cite. Map: T, q = 3.
 tags: []
 sources: []
 id: L584
@@ -178,7 +177,7 @@ depends_on:
   - L441
   - L362
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-07T19:33:41Z
+updated: 2026-10-07T22:41:35Z
 ---
 
 # theory/g2_divergence/z/L584_canonical_word_values_form_all_scale

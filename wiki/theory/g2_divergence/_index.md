@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-10-07T22:21:06Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g2_divergence
@@ -60,8 +60,10 @@ the re-scoped identity, obstruction and conditional transfer.
 [[theory/g2_divergence/L419_coset_minimum_reduction/_index|L419_coset_minimum_reduction/]]: L419 — REFUTED AS WRITTEN: its blanket predicate that no quoted
 input has a claim card of its own here is false for the kernel
 aggregate, filed as L545, an open row; its other quoted inputs
-remain author-recorded premises without cards. The mathematical
-core is not refuted; qualified successor: L568.
+remain author-recorded premises without cards. Its exact
+bidirectional reduction was also refuted as stated, in L568's
+verification; L568 carries only the elementary coset dictionary and
+a conditional reduction.
 
 [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539_chain_suffix_visit_cap/]]: L539 (the chain-suffix visit cap): on its exact L330/L341(vi)
 import cone, the recorded chain probe caps the short-gap spray
@@ -296,8 +298,10 @@ proved SAT package kills every bounded-depth alternative and a proved DEEP
 inventory/weld plus a consumer-strength windowed bound kills every
 unbounded-depth orbit, THEN the face is empty — sufficiency only, with no
 four-gap exhaustiveness, no closure of other instrument classes, and no
-universal design law), with the deep-funnel identification
-([[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]]) and the
+universal design law), with the conditional deep-funnel transfer
+([[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]], refuted
+as stated and re-scoped in place; no one-object identification is asserted)
+and the
 coset-minimum reduction
 ([[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]], the board's
 center gate) behind them — and the faces' named gaps live as doors on the
@@ -485,9 +489,10 @@ rotation identity
 ([[theory/g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]]) and
 realized-zeta atomicity extending the cycle-half-to-zeta identity
 ([[theory/g2_divergence/zeta/L269_realized_zeta_atomicity/_index|L269]]), with
-the truncated explicit formula as the lane's analytic instrument
+the truncated explicit formula with its deep-range atom collapse as the
+lane's analytic instrument
 ([[theory/g2_divergence/zeta/L440_truncated_explicit_formula/_index|L440]]),
-the blind main term with its deep-range atom collapse
+the blind main term
 ([[theory/g2_divergence/zeta/L438_blind_main_term/_index|L438]]), and the
 within-stratum anti-collision law with its exact conductor
 ([[theory/g2_divergence/zeta/L439_stratum_anticollision_conductor/_index|L439]]).
@@ -578,7 +583,8 @@ m-cycle with minimum above the floor is exactly enumerated for m =
 92..105 — 20,665 cells in total, growing at ratio -> 1.585 per rung (the
 delta^m explosion, enumeration-certified), with the m = 92 row exactly
 SEVEN cells, every K equal to q_43 plus a small combination of
-upper-side best-approximant denominators. The census is a data pin: it
+best-approximant denominators (the upper-side q_37, q_39, q_41 and,
+in one cell, the lower-side q_40). The census is a data pin: it
 removes no cells, and it certifies that per-cell closure of the wedge
 cannot terminate without a size bound capping m — any future
 counting-door proposal must treat this list as its target. The RUNG

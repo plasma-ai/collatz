@@ -42,10 +42,12 @@ Z_CELLS = [((84, 53), 600, 60),
 
 
 def slow_marks(stages):
-    """SLOW_PADDED_MODEL.md's stage data from the model's own displayed bounds.
+    """The slow padded witness's stage data from the model's own bounds.
 
-    Per stage m: L_m = (m+1)^12 and d_m = max(1, floor(log2(m+1)) - 4) are
-    explicit (6).  The high ascent stops at the first multiplier H_m >= L_m^2
+    The model is the slow padded fence witness of the lead page
+    (`../_index.md`), whose stage data are carried here.  Per stage m:
+    L_m = (m+1)^12 and d_m = max(1, floor(log2(m+1)) - 4) are explicit in
+    the model.  The high ascent stops at the first multiplier H_m >= L_m^2
     and overshoots by at most 27/16, so L_m^2 <= H_m <= (27/16) L_m^2; the deep
     run then multiplies by (3/2)^{d_m}.  Both directions of the bracket are the
     model's own, so nothing here is simulated (the exact H_m would need

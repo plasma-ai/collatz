@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T21:27:21Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/doors
@@ -24,11 +24,11 @@ wall-relevant form is offset-windowed. Closing the seam is
 statement work the bound will eventually require.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|windowed_minimum_bound/]]: Open door (THE object): a lower-bound mechanism for windowed
-coset minima at S-unit conductors -- the single missing object
-of the reduction; one increment advances the deep horn, the
-kernel-pointwise program, and the funnel at once. Extreme-value
-terrain with no precedent of a win; what is missing is a
-repulsion mechanism, not more structure.
+coset minima at S-unit conductors -- the missing bound of L568's
+conditional reduction, which reaches the deep horn, the
+kernel-pointwise program, or the funnel only through an
+inventory theorem no row supplies. Extreme-value terrain with no
+precedent of a win; what is missing is a repulsion mechanism.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_table_pass/_index|windowed_table_pass/]]: Door met at recorded standing: the 18/18 windowed rung/sign
 table now carries an independent adversarial recomputation as an

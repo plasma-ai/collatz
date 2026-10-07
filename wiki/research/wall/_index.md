@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall
@@ -104,7 +104,8 @@ order-reading functionals over future 2-adic depth reads at
 sign-dependent shift sets, built to escape the kills binding
 fixed-finite-atom certificates. Its strata record the candidates
 admitted through the kill-first bar and their verdicts (d1, the engine
-on R_A1 = log2 x + (5/24) D3(x); d2_d3 and d4_d5, closed) and, in
+on R_A1 = log2 x + (5/24) D3(x); d2_d3 and d4_d5, closed, door 2's
+horizon kill conditionally on H_Fa and its c = 2 line parked) and, in
 connector, excursion, and value_law, the anchored theorem chain and
 INTO-1 census laws.
 

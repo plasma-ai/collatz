@@ -61,7 +61,7 @@ status: proved
 tier: 1
 depends_on: [L21, L497, L498]
 created: 2026-07-23T17:55:59Z
-updated: 2026-09-18T21:05:00Z
+updated: 2026-10-07T22:42:31Z
 ---
 
 # theory/models_computation/L496_first_dip_automata
@@ -268,8 +268,12 @@ precedent). No Lean formalization is planned for this claim.
 **Next:**
 
 1. Upgrade the L21 mechanism from per-level citation to an all-j
-   emptiness theorem -- settles C11 beyond the horizon without new
-   machinery (the door's second route).
+   emptiness theorem for C11 (the door's second route) -- L21 (ii)
+   locates only first class-level dips and only at (3, +1), so
+   integer-level emptiness beyond the horizon also needs arguments
+   that no member of an earlier-dipped class first dips off the
+   staircase and that the (3, -1) fresh pieces there are memberless
+   (the review's F3), plus an m = 5 analogue.
 2. Hunt a growth law for |F_j|min along Beatty levels (the recorded
    sizes suggest roughly geometric growth) -- turns the size table into
    a checked prediction.

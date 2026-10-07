@@ -1,19 +1,19 @@
 ---
 name: research/wall/adelic/anti_collision_place_two_l220/doors/counting_from_pairwise_data
 desc: |
-  Walled door: use the anti-collision law to COUNT — an
-  L2/exponential-sum proof that no admissible word's residue lands
-  in the integrality window. The wall is Parseval: injectivity pins
-  the residue distribution's second moment at the random-injection
-  value, so pairwise 2-adic data determines the L2 mass and nothing
-  finer — a plus-or-minus-one count difference needs per-frequency
-  phase information no 2-adic law supplies; the measured (24, 15)
-  census sits on the geometric null.
+  Walled door: use the anti-collision law to COUNT — a
+  second-moment/exponential-sum proof that no admissible word's
+  residue lands in the integrality window. The wall is Parseval:
+  injectivity pins the residue distribution's second moment at the
+  random-injection value, so pairwise 2-adic data determines that
+  second moment and nothing finer — a plus-or-minus-one count
+  difference needs per-frequency phase information no 2-adic law
+  supplies; the measured (24, 15) census sits on the geometric null.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T22:50:00Z
-updated: 2026-10-07T20:55:17Z
+updated: 2026-10-07T22:36:15Z
 ---
 
 # research/wall/adelic/anti_collision_place_two_l220/doors/counting_from_pairwise_data

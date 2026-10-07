@@ -3,13 +3,13 @@ name: research/wall/wallk/blind_bar_attainment_l185/doors
 desc: |
   Doors of L185: the open general-q terrain (bar attainment reduces
   to power-residue conditions on 2 at q-power moduli; where they
-  fail a genuine gap could survive), and the dormant pointer to the
+  fail the bar is unattained), and the dormant pointer to the
   class-shift question C2'b, which is recorded at L186's door and
   resolved at r <= 6 by successor work.
 tags: []
 sources: []
 created: 2026-07-23T20:56:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T22:38:28Z
 ---
 
 # research/wall/wallk/blind_bar_attainment_l185/doors

@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:55:00Z
-updated: 2026-10-07T20:44:37Z
+updated: 2026-10-07T22:31:12Z
 ---
 
 # research/g2_divergence/b2/tao_axiom_compliance_l435/doors/inhomogeneous_character_decay
@@ -29,14 +29,16 @@ functional of the gap tuple and the offset word (b_0, ..., b_(m-1))
 jointly. Tao's mechanism consumes decay of the Fourier coefficients
 of the residue law at 3-adically complex frequencies. The import
 [IMPORT-CS] (a door of the consumption-map claim) covers the
-constant-offset case only: Tao 2022 proves decay for the genuine
-Syracuse variables (offset +1), and exact beta-scaling transports
-that to any single unit beta (modulo the pin mandate). No cited
-result covers frequencies against the inhomogeneous family -- the
-offset word is selected by the orbit's 2-adic co-itinerary, so the
-law of the phase is a MIXTURE over offset words of rotated
-functionals, and nothing proved or cited controls its character
-sums.
+constant-offset case only: Tao's Proposition 1.17 (held arXiv v7, an
+author claim checked, its proof unverified) states decay for the
+genuine Syracuse variables (offset +1), and L434's exact beta-scaling
+identity would carry that to any single unit beta once F_m^1(G) is
+identified with Tao's Syracuse variable, an identification still open
+at that door. No cited result covers frequencies against the
+inhomogeneous family -- the offset word is selected by the orbit's
+2-adic co-itinerary, so the law of the phase is a MIXTURE over offset
+words of rotated functionals, and nothing proved or cited controls its
+character sums.
 
 **Why the door matters.** [GAP-J2b] is the exact missing piece for
 running the Tao mechanism on mixed-offset Level-M systems that
@@ -48,12 +50,12 @@ results, which consume only single-offset members and the witnesses.
 **Shape of an attack.** Two natural routes. (i) Conditioning: fix
 the offset word (condition on the co-itinerary residues), apply the
 constant-offset import wordwise, and control the mixture -- needs
-the import's quantifiers uniform in the rotation, which is part of
-the [IMPORT-CS] pin mandate. (ii) Direct: redo Tao's character-sum
-estimate with the offset as a bounded multiplicative cocycle --
-genuinely new work, since the recursion structure of the Syracuse
-random variable's Fourier coefficients uses offset constancy in its
-self-similarity step.
+the import's quantifiers uniform in the rotation, which waits on the
+class identification and beta transfer still open at [IMPORT-CS].
+(ii) Direct: redo Tao's character-sum estimate with the offset as a
+bounded multiplicative cocycle -- genuinely new work, since the
+recursion structure of the Syracuse random variable's Fourier
+coefficients uses offset constancy in its self-similarity step.
 
 **2026-10-06.** Two unrefereed 2026 release preprints joined
 [[../library/dynamics_rigidity|the rigidity shelf]] as prospective sources

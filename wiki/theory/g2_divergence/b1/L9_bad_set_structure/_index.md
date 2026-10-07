@@ -53,7 +53,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:05:00Z
-updated: 2026-10-07T21:08:04Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g2_divergence/b1/L9_bad_set_structure
@@ -69,8 +69,9 @@ with the S_V equivalence and the predecessor-tree decomposition.
 [[theory/g2_divergence/b1/L9_bad_set_structure/evidence/_index|evidence/]]: Machine evidence for L9: exact C/T orbit interleaving (the bridge
 in its strongest form), the Syr bridge on odds, orbit-minimum
 agreement, forward-closure invariance, trivial-cycle exhibits,
-small-scale floor consistency, and the full (a)/(c)/(d) structure
-theory exercised on the inhabited 3n-1 cousin.
+small-scale floor consistency, and the cyclic face of the
+(a)/(c)/(d) structure theory exercised on the inhabited 3n-1
+cousin.
 
 ***
 

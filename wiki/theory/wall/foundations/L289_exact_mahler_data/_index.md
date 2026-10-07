@@ -8,8 +8,8 @@ desc: |
   the one-step composition operator U on Mahler coefficients,
   row-finite with band 3k+1 (no U-stable window with K >= 1); the
   slope dictionary making residue level a
-  coefficient-TAIL invariant. Proved infrastructure consumed by
-  L290. Map: C on Z_2.
+  coefficient-TAIL invariant. Proved infrastructure beside L290,
+  whose proof cites none of it. Map: C on Z_2.
 tags: []
 sources: []
 id: L289
@@ -62,7 +62,7 @@ status: proved
 tier: 1
 depends_on: [L30]
 created: 2026-07-23T21:30:00Z
-updated: 2026-10-07T20:05:55Z
+updated: 2026-10-07T22:44:07Z
 ---
 
 # theory/wall/foundations/L289_exact_mahler_data
@@ -90,11 +90,12 @@ two-branch binomial transforms, and the window-growth formula.
 lens on the charter map: what one C-step does to binomial
 coefficients, exactly. The three closed forms (1)-(3) and the
 operator (4) turn "analyze C through coefficient expansions" from a
-hope into bookkeeping -- and the bookkeeping is what
-[[theory/wall/foundations/L290_mahler_windows_level_blind/_index|L290]]
-consumes to prove that every finite Mahler/Fourier window is level-
-and size-blind. Two structural facts carry all the downstream
-weight. First, the slope dictionary of (3): residue level m
+hope into bookkeeping -- the coefficient-side companion of
+[[theory/wall/foundations/L290_mahler_windows_level_blind/_index|L290]],
+which proves that every finite Mahler/Fourier window is level- and
+size-blind by residue, itinerary and character arguments and cites no
+step of this page. Two structural facts carry the coefficient-side
+picture. First, the slope dictionary of (3): residue level m
 forces tail-decay slope at least 1/2^(m-1) in Mahler data (attained
 for m <= 4 by machine check), so the level of a locally constant
 observable is TAIL data -- no functional of finitely many
@@ -137,9 +138,9 @@ orbit visits -- that boundary is the subject of L290.
 
 **Area frame.** [[theory/wall/_index|The wall chapter carries this claim
 inside its Mahler-grading wall as the exact-data infrastructure
-behind the brick: the slope dictionary and the row-finite band are
-what the level-blindness kill consumes, proved bookkeeping rather
-than an impossibility of its own]].
+beside the brick: the slope dictionary and the row-finite band are
+the coefficient-side reading of the level-blindness kill, proved
+bookkeeping rather than an impossibility of its own]].
 
 **Standing.** Proved at tier 1 by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full
@@ -261,7 +262,8 @@ it. No Lean declaration exists for this claim in this tree.
   grader distinct from author and reviewer, under five conditions met
   at filing and disclosed in Standing. This discharges, for L289
   alone, the demand for independent adversarial verification of the
-  pair (this page together with its consumer L290) recorded on L290's
+  pair (this page together with L290, which lists it in depends_on)
+  recorded on L290's
   [[research/wall/foundations/mahler_windows_level_blind_l290/doors/estate_verification/_index|estate_verification]]
   door; L290 remains its own subject.
 - [ ] The review's wording repairs, each an edit to a reviewed byte

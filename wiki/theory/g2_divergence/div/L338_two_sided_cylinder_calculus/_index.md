@@ -60,7 +60,7 @@ depends_on:
   - L329
   - L335
 created: 2026-07-24T00:44:26Z
-updated: 2026-10-07T20:02:46Z
+updated: 2026-10-07T22:41:51Z
 ---
 
 # theory/g2_divergence/div/L338_two_sided_cylinder_calculus
@@ -252,8 +252,9 @@ named here and on that leg.
 **Next:**
 1. Land
    [[research/g2_divergence/div/two_sided_cylinder_calculus_l338/doors/kernel_port/_index|kernel_port]]:
-   a one-rewrite bridge plus audit-gate registration converts the recorded
-   kernel check into tree-warranted standing.
+   a one-rewrite bridge plus audit-gate registration brings the recorded
+   kernel check of part (a) into this repository's lean tree; it covers (a)
+   only, so it would not by itself fill the lean field or change the tier.
 2. Prove out
    [[research/g2_divergence/div/two_sided_cylinder_calculus_l338/doors/corridor_injectivity_plank/_index|corridor_injectivity_plank]]:
    with any certified occupancy exponent below 1 it drops the corridor channel

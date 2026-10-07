@@ -5,10 +5,11 @@ desc: |
   wall system is CLOSED UNDER SEGMENT EXCHANGE -- every
   reordering of a legal segment-block multiset stays legal with
   coast set == seams (Theorem X1), so order readers die: P1/P2/P3
-  realize multiple values across legal streams at one pair. Corollary LC: committed-forced anchor-stream
-  functionals factor through the lag multiset, whose forced
-  inventory is the anchor count plus R_J; the reader hunt closes
-  above the ledger. Proved; map: T.
+  realize multiple values across legal streams at one pair.
+  Corollary LC: committed-forced anchor-stream functionals factor
+  through the lag multiset, whose forced inventory is the anchor
+  count plus R_J; the reader hunt closes above the ledger. Proved;
+  map: T.
 tags: []
 sources: []
 id: L471
@@ -94,7 +95,7 @@ status: proved
 tier: 0
 depends_on: [L293, L294, L295, L296, L310, L311, L312]
 created: 2026-07-23T23:55:00Z
-updated: 2026-10-07T20:43:14Z
+updated: 2026-10-07T22:42:59Z
 ---
 
 # theory/wall/value_floors/L471_segment_exchange_ledger_collapse

@@ -69,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L591, L328, L379, L381, L577, L578, L579]
 created: 2026-07-30T02:32:00Z
-updated: 2026-10-07T20:37:28Z
+updated: 2026-10-07T22:39:12Z
 ---
 
 # theory/g1_tower/L595_pd_pair_three_log_exclusion
@@ -126,7 +126,8 @@ repaired), [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](a)–(d)
 (read live), and
 [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]](vi) (read live).
 `evidence/main.py` checks every budget leg the claim composes in exact
-integers, plus the three bar-clause-5 sanity schedules, with mutation
+integers, plus one escape schedule (d_n = n + 2, g = 1, 72 blocks: pair
+ledger, structural clearance, visible bank growth), with mutation
 controls; the imported bound itself is NOT probed — that is the import
 discipline, and nothing on convergent orbits reaches δ*(M).
 

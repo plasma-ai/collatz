@@ -15,7 +15,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T22:12:08Z
+updated: 2026-10-07T22:33:06Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope
@@ -93,7 +93,11 @@ plausible stated class under either reconstruction of "crossing",
 so on long-gap and up-exit beyond-threshold windows NEITHER charge
 route is financed; only the sliver class between
 Theta_eps(j) and g*(j) rides L343(a) plus definitions. The
-fallback's financing is an open item on that route (the
+three-way split delivered on that route adds one more definitional
+charge: windows outside the ST class with c(W) <= C_j carry
+(2L*(j)-1)c(W) = O(j^2) from L343(a) and the class definition, their
+j^-4 count a named hypothesis, while the high-chain class stays
+unfinanced. The fallback's financing is an open item on that route (the
 gap-weighted census cap, or the D3-weld expansion), not a settled
 comfort margin. Resolving this door means landing the statement
 import -- or pinning the composite's citable form to the three-way

@@ -7,20 +7,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:27:04Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/c2/pin_graft_calculus_l162/doors
 
 [[research/g2_divergence/c2/pin_graft_calculus_l162/_index|..]]
 
-[[research/g2_divergence/c2/pin_graft_calculus_l162/doors/close_the_subfloor_band/_index|close_the_subfloor_band/]]: Door on L162: close the band A in [8, K), K the certified
-witness's cap constant (about 896.4 on the retained record; the
-stated floor 894 awaits adjudication) -- exhibit a
-certified-exponent R1 model with a class-1 element of size below
-the cap constant, or prove the pin must cost exponent there.
-Either outcome sharpens the missing-ingredient characterization.
-Open.
+[[research/g2_divergence/c2/pin_graft_calculus_l162/doors/close_the_subfloor_band/_index|close_the_subfloor_band/]]: Door on L162: close the band A in [1, ~894) below the corollary's
+floor (894 rests on the sharper Perron certificate in L162's proof,
+cap constant 888.03...; L89's retained vector gives about 896.4) --
+exhibit a certified-exponent R1 model with a class-1 element of size
+below the floor, or prove the pin must cost exponent there. Either
+outcome sharpens the missing-ingredient characterization. Open.
 
 ***
 

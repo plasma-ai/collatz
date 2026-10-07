@@ -67,7 +67,7 @@ tier: 0
 lean: Collatz.L347.claim
 depends_on: []
 created: 2026-07-23T21:23:11Z
-updated: 2026-10-07T20:03:06Z
+updated: 2026-10-07T22:42:10Z
 ---
 
 # theory/models_computation/L347_automatic_certificate_kills
@@ -270,8 +270,10 @@ author-recorded until a record is filed under `evidence/verify/`.
    collapse as wall material at high thresholds
    (third_obligation_class).
 4. Push the modulo-base tail search at N = 6..16, r = 2..4: UNSAT
-   extends the kills modulo the base; a surviving candidate would be
-   a G0 proof (modulo_base_architecture).
+   extends the kills modulo the base; a surviving candidate that also
+   passes the exact automaton checks of (a)-(c), with Lemma 0.1's
+   finite check below the threshold, would be a G0 proof
+   (modulo_base_architecture).
 
 ## Research
 

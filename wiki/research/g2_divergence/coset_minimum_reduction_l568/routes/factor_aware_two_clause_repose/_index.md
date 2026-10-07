@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T06:20:00Z
-updated: 2026-10-07T20:58:26Z
+updated: 2026-10-07T22:32:57Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/factor_aware_two_clause_repose
@@ -33,16 +33,21 @@ surviving shape of the
 after the displayed inequality was refuted at exact census classes: no
 pure per-factor order statement recovering the display at all
 `r < r_0` exists, so the import survives only split into an arithmetic
-tail plus a certified finite window.
+tail plus a certified finite window. On 2026-10-07 the census figures
+in obstruction 1 were corrected to the recomputation recorded on that
+lead: the earlier deficit range 1.7× to 56.3× and frozen-window law
+`[onset, ~Δ/log₂ 3]` did not match the failing windows.
 
 **Why no pure order statement survives.** The obstruction is
 four-part, each part exact:
 
 1. The display is false at calibration classes on exact windows —
    41 of the 115 reduced-conductor classes through period 22 fail,
-   with count-over-order deficits 1.7× to 56.3× (census:
-   `evidence/census_orders.py`; the failing windows obey the frozen
-   onset law `[onset, ~Δ/log₂ 3]`, onset controlled by `(1+σ+a)`).
+   the largest count-over-order ratio on a failing class's window
+   running from 1.07× to about 2.97×10^4 (census:
+   `evidence/census_orders.py`; each nondegenerate failing class
+   fails on one contiguous `r`-interval whose onset is `0` or at most
+   `1+σ+a`, while the right ends do not track `Δ/log₂ 3`).
 2. The count side cannot descend to factor moduli (the ceiling
    count at `M_π` is not a product of per-factor counts — the
    three-step descent argument fails at the recombination step).

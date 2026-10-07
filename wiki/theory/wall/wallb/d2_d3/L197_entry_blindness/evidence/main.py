@@ -43,8 +43,9 @@ T(x) = (3x+1)/2 for odd x, x/2 for even x):
      not size (the pinned second climb of depth r + 2 rides on free
      high bits). Exact row per unit s: c alpha(L3 - 1) - B1 <= 0,
      so with B1 <= 0, alpha <= 0 — contradiction with legs C + D.
-     Measured member sizes per cell are asserted (chain2 grids are
-     SMALLER than the jump grids: 104-166 bits depending on (a, c)).
+     Member sizes per cell are reported and asserted below 180 bits
+     (chain2 grids are SMALLER than the jump grids: 104-166 bits
+     depending on (a, c)).
 4. The mechanism (entry-blindness) is asserted where it lives: every
    B/C/D family member has start potential nu2(x_0 + 1) = 0, so the
    self-referential window equals a exactly where growth had to pay.

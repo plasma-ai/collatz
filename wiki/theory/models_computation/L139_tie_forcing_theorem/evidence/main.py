@@ -4,17 +4,17 @@ The theorem is prose over all n and needs no computation; this
 evidence exercises every structural fact its proof stands on, on
 exact finite instances (integers only, no floats):
 
-1. STEP 3 (-1 self-loop realized): for every modulus M on the grid,
+1. STEP 1 (-1 self-loop realized): for every modulus M on the grid,
    with P = lcm(4, M): every n = -1 mod 2P is odd and
    T(n) = 3Pk - 1 = -1 mod P exactly.
-2. STEP 5 (the CRT walk): with P = 2^v P' (P' odd, v >= 2),
+2. STEP 3 (the CRT walk): with P = 2^v P' (P' odd, v >= 2),
    h = 3^(-v) mod 2^v, u = u0 + 2^v P' m for
    u0 = CRT[0 mod P', h mod 2^v]: each n(u) = 2^v u - 1 is
    = -1 mod P with v_2(n+1) = v exactly; its first v T-steps are
    odd and follow n_j = 3^j u 2^(v-j) - 1; each n_j sits in a class
    rho_j mod P independent of m; the landing class rho_v is
    = 0 mod W = 2^v.
-3. STEP 6 (halving cycles): from b0 = rho_v / W mod P', the orbit
+3. STEP 4 (halving cycles): from b0 = rho_v / W mod P', the orbit
    of b0 under multiplication by 2^(-1) mod P' closes into a pure
    cycle; every edge W b_i -> W b_(i+1) is realized by the AP
    n = 2W b_(i+1) mod 2P, whose members satisfy class(n) = W b_i,
@@ -31,7 +31,7 @@ exact finite instances (integers only, no floats):
 6. KEY PERIODICITY (consumed by L140 shape (b)): for K <= 6,
    min(v_2(n+1), K) is a function of n mod 2^(K+1) (table built
    from the first period, verified for n <= NMAX).
-7. MUTATION PROBE (walk): running the Step-5 walk from the wrong
+7. MUTATION PROBE (walk): running the Step-3 walk from the wrong
    odd CRT residue h + 2 in place of h = 3^(-v) mod 2^v is caught —
    the landing class is never = 0 mod W.
 8. MUTATION PROBE (sign): under the 3n-1 shortcut
@@ -109,7 +109,7 @@ def check_selfloop(n_instances, t_map=t_shortcut):
 
 
 def walk_landing(modulus, n_instances, h_shift=0):
-    """Run the Step-5 walk for one modulus; return the fixed class
+    """Run the Step-3 walk for one modulus; return the fixed class
     sequence rho_0..rho_v mod P, or None on any failure. h_shift=2
     is the mutation probe (wrong odd CRT residue)."""
     big_p, v, w, p_odd = split_p(modulus)

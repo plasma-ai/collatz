@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-22T05:58:28Z
-updated: 2026-10-07T19:21:58Z
+updated: 2026-10-07T22:28:38Z
 ---
 
 # Amou–Matala-aho–Väänänen (2007): Siegel–Shidlovskii theory for q-difference equations
@@ -300,8 +300,9 @@ lists the paper as item T5 and debt D2 and places Theorem 5.1 on
 pages 319–320, at any place v of the number field with ‖q‖_v < 1,
 finite or infinite, with Section 5 opening on page 318 and the page-320
 examples including the infinite place and 𝕂 = ℚ, v = p: each of these
-is as printed. The lead leaves hypotheses and window unchecked; both
-are recorded above.
+is as printed. For the hypotheses and window (5.4) the lead cites the
+re-evaluation above, and it records D2 retired negative with the
+correction lead below.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|L527's qdifference_window_correction lead]]
 retires debt D2 as negative on the strength of sup_δ B(ϱ₀)/A(ϱ₀)
 = 1.0725 at (m, s) = (1, 1), shrinking in m: the formulas are

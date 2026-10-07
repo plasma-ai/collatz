@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/models_computation
@@ -282,11 +282,12 @@ leg is the claim's own evidence grid.
 [[research/models_computation/polynomial_trajectory_impossibility_l90/_index|polynomial_trajectory_impossibility_l90/]]: Around the polynomial trajectory kill: the residual gap outside the
 killed class (non-integer or super-polynomial growth, unbounded
 2-adic keying, lexicographic or ordinal targets, non-factoring
-measures), where any surviving shape must live; an executed but
-unfiled d = 2 trajectory-window grid (28 systems, all UNSAT, Farkas
-duals independently re-verified); and the walled adversarial program
-(existence attack, re-derivation, definition-order probe, D'
-falsifier, segment census).
+measures), where any surviving shape must live; a d = 2
+trajectory-window grid reported as run (28 systems, all UNSAT,
+Farkas duals independently re-verified) with no record retained;
+and the walled adversarial program (existence attack,
+re-derivation, definition-order probe, D' falsifier, segment
+census).
 
 [[research/models_computation/regular_over_approximation_l18/_index|regular_over_approximation_l18/]]: One walled refutation program against the invariant language R:
 membership triangulated by three independent deciders, the (gamma)

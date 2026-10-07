@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T22:41:48Z
 ---
 
 # theory/models_computation/L139_tie_forcing_theorem/_proof
@@ -182,8 +182,11 @@ their tie sets must contain full halving-cycle families with trivial 2-adic data
 families, as predicted. The example also walls the naive strengthening "weak
 monotonicity forces all rates to zero" (see the
 [[research/models_computation/tie_forcing_theorem_l139/doors/collapse_all_rates/_index|collapse_all_rates]]
-door): positive growth survives exactly where the halving cycles do not reach,
-which is what Steps 2-5 make precise.
+door): positive growth survives only in classes the forward flood from the -1
+self-loop does not reach (Steps 1 and 2). That is a necessary condition, not a
+description of where growth lives: here the class 0 mod 12 carries its own
+halving self-loop and grows (A(n) = n there), while the forced tie cycle is the
+pair of classes 4, 8 mod 12.
 
 **Sharpness of the flat-v_2 placement.** On odd steps,
 v_2(T(n) + 1) = v_2(n + 1) - 1 exactly (T(n) + 1 = 3(n+1)/2), so

@@ -3,14 +3,14 @@ name: research/g1_tower/u1_residual_collapse_l377/doors/s2_depth_taxed
 desc: |
   Open approach: kill the depth-taxed census rows (307 at the 2^71
   floor) — each realizable only from a start anchor of forced depth
-  d_A > tax, i.e. x_0 >= 2^{1+tax} with taxes up to ~O bits — by
+  d_A > tax, i.e. x_0 >= 2^{1+tax} - 1 with taxes up to ~O bits — by
   showing such deep anchors are unreachable, or by any orbit-value
   ceiling 2^{71+tax}.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T21:00:00Z
-updated: 2026-10-07T20:47:24Z
+updated: 2026-10-07T22:30:45Z
 ---
 
 # research/g1_tower/u1_residual_collapse_l377/doors/s2_depth_taxed
@@ -21,7 +21,7 @@ updated: 2026-10-07T20:47:24Z
 
 **The question.** A depth-taxed row (E_min > E_nat) forces any
 realization to start at an anchor congruent to -1 mod 2^{tax+1} with
-tax = E_min - E_nat (start depth d_A > tax and x_0 >= 2^{1+tax})
+tax = E_min - E_nat (start depth d_A > tax and x_0 >= 2^{1+tax} - 1)
 — for the worked row O = 85,231,069,331 the tax is 10,960,349,601
 bits, a ~10-billion-bit start anchor. These rows die against any
 orbit-value ceiling 2^{71+tax}; unconditionally they stand until such

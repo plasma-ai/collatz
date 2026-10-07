@@ -2,13 +2,14 @@
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/two_base_exact_evaluation/evidence
 desc: |
   The exact evaluation-law probe: channelized q-Lucas congruence law
-  survives; scalar and visible-affine instantiations fail 47/100
-  block tests with both exact controls passing — the 3^l suffix-count
-  channel is load-bearing. Exit 0 = green.
+  survives; the scalar instantiation fails 47/100 block tests with
+  both exact controls passing — the 3^l suffix-count channel is
+  load-bearing — and the visible-affine instantiation dies on finding
+  no nonidentity affine stabilizer. Exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-31T15:11:55Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-10-07T22:36:15Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/two_base_exact_evaluation/evidence

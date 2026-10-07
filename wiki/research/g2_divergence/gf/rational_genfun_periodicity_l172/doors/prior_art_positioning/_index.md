@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:30:00Z
-updated: 2026-10-07T20:37:13Z
+updated: 2026-10-07T22:33:36Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning
@@ -55,7 +55,8 @@ still call the section-7 problem open.
    domain, integers included. The corollary's proof cites the
    injectivity of the parity-sequence map from the paper's reference
    [10]. The library card checks Theorem 2.1 (the periodic-point
-   formula) but records neither statement. What remains is to absorb
+   formula) and records both statements as claims checked. What
+   remains is to absorb
    the citation into _proof.md's attribution section as verified
    prior art.
 2. The novelty scan for the Bell-Lagarias sec.-7 resolution is a

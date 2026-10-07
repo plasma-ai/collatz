@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T17:40:00Z
-updated: 2026-10-07T20:58:24Z
+updated: 2026-10-07T22:28:52Z
 ---
 
 # research/g0_cycles/hercher_ladder_stall_l119/doors/integrality_at_witnessed_convergents
@@ -60,7 +60,7 @@ equation's single-positive-term sign structure, so the sign duty
 reappears at the degeneracy level rather than being evaded there.
 
 **Scale of the ask.** Witness sets grow ~linearly in m (10 at m = 92 to ~93 at
-m = 500) with q_n up to ceiling scale (already ~1e102 at m = 500). A
+m = 500) with q_n up to ceiling scale (already ~4.1e102 at m = 500). A
 uniform-in-m input must handle all of them; a per-m input at small m is already
 valuable (the m = 92 witness set has 10 members and no certified non-witness
 below the ceiling), and the kernel-formalization door

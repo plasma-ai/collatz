@@ -7,12 +7,12 @@ desc: |
   N = 3, the full-mode head ledger (58,611 words at m <= 17), the extremal
   word at every truncation, falsifier controls, and a fresh
   in-vivo battery (10 segments, 4 at the exceptional N = 3).
-  Exact integers in every verdict path. Quick 0.13 s, full 0.9 s,
+  Exact integers in every verdict path. Quick ~0.2 s, full ~1 s,
   exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-24T01:33:10Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:44:27Z
 ---
 
 # theory/wall/wallb/d1/L299_m3_ramp/evidence
@@ -33,5 +33,5 @@ mechanisms are verified on every legal word to the enumeration
 cap (58,611 words at m <= 17 in full mode); the extremal word
 0 1 0 1 1 0 (1110)^omega truncated to m = N - 1 is legal and
 attains the maximum at every N; falsifier controls and the
-pinned in-vivo battery close the loop. Runtimes: quick 0.17 s,
-full 1.3 s.
+pinned in-vivo battery close the loop. Runtimes: quick ~0.2 s,
+full ~1 s.

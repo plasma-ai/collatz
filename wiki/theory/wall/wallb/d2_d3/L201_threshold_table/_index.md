@@ -3,7 +3,8 @@ name: theory/wall/wallb/d2_d3/L201_threshold_table
 desc: |
   L201 (door-3 anchor-family threshold table): every
   polynomial-in-log rate delta(x) = c/t(x)^p still contradicts MARF
-  schedule-validity on the anchor (CLIMB) family alone; the exact
+  schedule-validity on the anchor (CLIMB) family alone, for every MARF
+  on the kill-cone side E_C >= 0; the exact
   survival boundary of the anchor face is the correction scale
   Theta(1/x) — a necessary ceiling with an achievable witness, not a
   sufficient class. Map: T, q = 3.
@@ -20,7 +21,8 @@ statement: |
   gamma_{x mod 2^m}, with U = U_PRIMARY = {x, x+1, x-1, x+3, 3x+1}
   committed (general finite U over the block aggregates
   B1 = sum of beta_u over u = c(x+1), B0 = sum over u = cx, under
-  the genericity proviso of L167's Blocks note). SCHEDULE
+  the genericity proviso of L167's proof section "General finite U:
+  genericity, correctly scoped"). SCHEDULE
   VALIDITY: delta is ANY function {n >= n0} -> (0, infinity) — no
   decay rate, no monotonicity, no shape or vanishing assumption;
   R is delta(.)-valid above n0 iff R(T^K(x)) - R(x) <= -delta(x)
@@ -86,7 +88,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T03:20:00Z
-updated: 2026-10-07T20:43:14Z
+updated: 2026-10-07T22:44:17Z
 ---
 
 # theory/wall/wallb/d2_d3/L201_threshold_table
@@ -255,7 +257,10 @@ case E_C = 0, alpha < 0): "square both sides of 2^{t/(2p)} >= t" became
 "raise both sides to the p-th power at p >= 1, p = 0 trivial", and
 "t(x_0) = t at the canonical member" became "t(x_0) = t - 1 at the
 canonical member 2^t - 1 (the evidence's `climb_member(t, 0)`), so the
-comparison holds a fortiori"; the conclusion is unchanged.
+comparison holds a fortiori"; the conclusion is unchanged. On
+2026-10-07 the statement's locator "L167's Blocks note", which no L167
+page carries, was corrected to L167's proof section "General finite U:
+genericity, correctly scoped"; the mathematics is unchanged.
 
 **Later-refutation trigger.** If L201 is later refuted, re-audit every other
 pass by the same second verifier.  That batch verification supplied no

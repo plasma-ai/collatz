@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:01:57Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g1_tower/bounded_bank_sunit_exclusion_l580/leads
@@ -71,7 +71,8 @@ Bugeaud-Laurent) bounds the Mersenne gap from ABOVE. Where the
 target bank is a 3-power multiple of the source, the pinch is
 EFFECTIVE: explicit depth cutoffs, exhaustive solution sets, count
 zero on any divergent orbit for the sixteen cells with banks
-<= 15. Tier-0; candidate proof awaiting adversarial audit.
+<= 15. Tier-0; candidate proof that one independent pass failed
+to refute (no record retained).
 
 ***
 

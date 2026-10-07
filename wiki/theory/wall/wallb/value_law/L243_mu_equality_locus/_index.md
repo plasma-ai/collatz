@@ -94,7 +94,7 @@ status: proved
 tier: 0
 depends_on: [L253]
 created: 2026-07-23T23:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:43:59Z
 ---
 
 # theory/wall/wallb/value_law/L243_mu_equality_locus
@@ -131,7 +131,10 @@ anchor-entry letter. The equality locus is where the wall's census tables are
 rigid under rank shifts; its opposite count trends at the two signs are the
 visible shadow of the slack-width law recorded on the
 [[research/wall/wallb/value_law/mu_equality_locus_l243/doors/slack_threshold_law/_index|slack_threshold_law]]
-door, and its exact criterion is that door's target.
+door. The exact criterion in-window is proved on
+[[theory/wall/wallk/L262_slack_frontier_law/_index|L262]] (equality iff
+sigma < sigma_fail(r) on ladder-defined cells, r <= 7, both signs); the
+door's open residual is the fate of sigma_fail(r) past r = 7.
 
 **Conventions.** All census objects are rho-minima, never value
 minima -- the cell (6, 8) at c = -1 has mu = 1931 while its value
@@ -147,8 +150,8 @@ q = 3 within the stated fence; the general-q legs verify the
 existence dichotomy and the injection, not the partition identity.
 The asymptotic fate of the two opposite count trends, any exact
 per-cell criterion, and everything at r >= 7 are open here (the
-named criterion target lives on the slack door; rank r >= 7 is
-checked nowhere on this page). The wr2-lane census tables this
+in-window criterion is L262's IFF at r <= 7, recorded on the slack
+door; rank r >= 7 is checked nowhere on this page). The wr2-lane census tables this
 page's cells calibrate against are the terrain of
 [[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]] and
 [[theory/wall/chains/L245_direction_b_closure_r5/_index|L245]]; the
@@ -223,7 +226,9 @@ tier 1).
   loci exact to E <= 60, and the general-q legs.
 - [ ]
   [[research/wall/wallb/value_law/mu_equality_locus_l243/doors/slack_threshold_law/_index|slack_threshold_law]]
-  (open): the exact per-cell criterion EQ(r, E) iff slack(r, E) < w_c(r).
+  (open): the per-cell criterion is proved in-window by L262 (EQ iff
+  sigma < sigma_fail(r), r <= 7, both signs); open is the fate of
+  sigma_fail(r) past r = 7.
 - [ ]
   [[research/wall/wallb/value_law/mu_equality_locus_l243/doors/anchor_cycle_generalization/_index|anchor_cycle_generalization]]
   (dormant): the period-k dichotomy, cycle-census recursion, and period-k
@@ -232,12 +237,13 @@ tier 1).
   q = 3 only; the count trends have no asymptotic verdict; rank
   r >= 7 is checked nowhere on this page.
 
-**Next:** 1. Push the slack door via EQ-CHAR's reduction to
-anchored-census comparisons read at the modulus D_{r+1} -- eventual
-V-table periodicity makes the criterion a finite check per rank; the
-c = +1 width collapse is the cheaper face to stake first. 2. Extend
-the fence past r = 7 to test the measured width laws (r + 5 widening
-vs collapse to 1) outside the current window. 3. Wake the
+**Next:** 1. Push the slack door's residual via EQ-CHAR's reduction
+to anchored-census comparisons read at the modulus D_{r+1} --
+eventual V-table periodicity makes the criterion a finite check per
+rank; L262 reduces the fate of sigma_fail(r) to the growth of the
+cheapest INTO-u spines. 2. Extend the fence past r = 7 to read
+sigma_fail(r) there; both staked width laws (r + 5 widening, collapse
+to 1) are already refuted at r = 6, 7 by L262. 3. Wake the
 anchor-cycle door on the worked (5, +1) instance: the missing piece
 is whether the cycle branch is bijective with a rank-shifted chain
 set without the loop-letter uniqueness the k = 1 proof uses.

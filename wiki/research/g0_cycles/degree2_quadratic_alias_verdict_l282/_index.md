@@ -1,29 +1,27 @@
 ---
 name: research/g0_cycles/degree2_quadratic_alias_verdict_l282
 desc: |
-  The one open direction past L282's verdict: its death of degree-2
-  certificates is stated as relative to the pre-registered recession
-  family basis, and the door seeks absolute death. Of its two named
-  routes, a separating candidate (beating the linear Farkas bar on all
-  registered rows yet failing on a realized window) cannot exist once
-  L282 holds, and a completeness theorem for the registered rows has a
-  role only once the gap is located: L282's proof calls those rows
-  necessary rows of the true program. The gap needs restating before
-  either route applies. Dormant until a consumer needs absolute death.
+  The one open direction past L282's verdict. L282's registered
+  families are necessary rows, so its death holds for the true degree-2
+  program at each of its sixteen instances; a separating candidate
+  (beating the linear Farkas bar on all registered rows yet failing on
+  a realized window) cannot exist there. The door seeks degree-2 death
+  beyond L282's grid and L281's atom set. Dormant until a consumer
+  needs it.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:20:05Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g0_cycles/degree2_quadratic_alias_verdict_l282
 
 [[research/g0_cycles/_index|..]]
 
-[[research/g0_cycles/degree2_quadratic_alias_verdict_l282/doors/_index|doors/]]: Doors of L282: one dormant door -- upgrading the relative verdict
-(death against the pre-registered family basis) to absolute
-degree-2 death, via a completeness theorem for the registered rows
-or a separating candidate that names the missing family.
+[[research/g0_cycles/degree2_quadratic_alias_verdict_l282/doors/_index|doors/]]: Doors of L282: one dormant door -- extending degree-2 death beyond
+L282's grid and L281's atom set. At the sixteen decided instances
+the registered rows are necessary, so death there is already death
+of the true program and no separating candidate exists.
 
 ***
 

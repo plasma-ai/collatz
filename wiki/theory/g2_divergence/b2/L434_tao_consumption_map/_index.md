@@ -54,17 +54,18 @@ statement: |
   exact -- with the single exception of the first-passage/restart
   implication, which is open ([GAP-FP]). TaoCC itself is NOT
   asserted and NOT derived from Ax1-Ax5: the gap between this page
-  and TaoCC is exactly [GAP-FP] plus the unpinned quantifiers of
-  [IMPORT-CS]. [map: abstract class-A systems in shortcut
-  normalization per L32; nothing here asserts anything about the
-  charter map C]
+  and TaoCC is exactly [GAP-FP] plus the class identification and
+  beta transfer of [IMPORT-CS] (its source quantifiers pinned at
+  Tao's Proposition 1.17, held arXiv:1909.03562v7, p. 12). [map:
+  abstract class-A systems in shortcut normalization per L32;
+  nothing here asserts anything about the charter map C]
 status: proved
 tier: 0
 depends_on:
   - L433
   - L32
 created: 2026-07-23T22:45:00Z
-updated: 2026-10-07T19:32:51Z
+updated: 2026-10-07T22:49:58Z
 ---
 
 # theory/g2_divergence/b2/L434_tao_consumption_map
@@ -175,9 +176,15 @@ consumption map naming the two gaps between the axioms and TaoCC]].
 proved is T1-T4 as stated -- existence and matching of the mechanism's
 objects. TaoCC is not claimed: the two named gaps are recorded as
 open doors ([GAP-FP] in first_passage_restart/, [IMPORT-CS] in
-character_sum_import/), each stated exactly, and any future attack on
-[GAP-FP] should re-pin [IMPORT-CS]'s quantifiers from the paper
-first. Nothing on this page asserts anything about the genuine bad
+character_sum_import/), each stated exactly. The source quantifiers of
+[IMPORT-CS] are pinned at Proposition 1.17 of the held v7 (see
+Significance), so what remains of that import is the identification of
+the class Syracuse variable with the source law and the beta transfer.
+On 2026-10-07 the statement's gap clause was corrected from "the
+unpinned quantifiers of [IMPORT-CS]" to the class identification and
+beta transfer of [IMPORT-CS], its source quantifiers pinned at Tao's
+Proposition 1.17 (held arXiv:1909.03562v7, printed/file page 12). Any future attack
+on [GAP-FP] should settle that import first. Nothing on this page asserts anything about the genuine bad
 set; class and model statements only. Author-recorded (tier 0): no
 report, grade or verification record of an independent review of
 this claim is retained in this repository, so no tier is warranted;
@@ -225,15 +232,15 @@ a door:
   report.
 - [ ] Prove the first-passage/restart implication at class level ([GAP-FP]) --
   [[research/g2_divergence/b2/tao_consumption_map_l434/doors/first_passage_restart/_index|first_passage_restart]].
-- [ ] Pin the character-sum decay import's quantifiers from Tao 2022 and settle
-  the beta != 1 transfer rider ([IMPORT-CS]) --
+- [ ] Identify the class Syracuse variable with the source law of the pinned
+  Proposition 1.17 and settle the beta transfer ([IMPORT-CS]) --
   [[research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index|character_sum_import]].
 
 **Next:**
 
-1. Pin [IMPORT-CS]'s quantifiers from arXiv 1909.03562 first -- the
-   claim page itself directs any [GAP-FP] attack to do so before
-   load-bearing use.
+1. Settle [IMPORT-CS]'s class identification and beta transfer against
+   the pinned Proposition 1.17 first -- the Standing directs any
+   [GAP-FP] attack to do so before load-bearing use.
 2. Then attack [GAP-FP]: the stopping-time law matching consuming
    Ax5 at m' >= 1 plus Ax2 drift above the floor; with both doors
    closed the epoch iteration runs at class level and TaoCC follows

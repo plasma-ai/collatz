@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T02:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:34:31Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/descriptive_axis_wall
@@ -165,13 +165,16 @@ mint from this page.
   `K ≥ 2d_i + 3`, not `K ≥ 2d_i + 2`; with that fence each block with
   `2d_i + 3 ≤ K` contributes `d_i+1` starts whose factors contain two 0s at a
   spacing that determines the block and the offset, so those factors are
-  pairwise distinct and number `T(K) = Σ_{d=4}^{⌊(K−3)/2⌋}(d+1)` — which alone
-  is `K²/8 − O(K)`. There are, however, `K+1` further pairwise-distinct
+  pairwise distinct and number `T(K) = Σ_{d=d_0}^{⌊(K−3)/2⌋}(d+1)` — which
+  alone is `K²/8 − O(K)`. There are, however, `K+1` further pairwise-distinct
   factors with at most one zero (`1^K`, `01^{K−1}`, `1^a01^{K−1−a}`), disjoint
-  from the two-zero family. For `K = 2q`, `T(K) = q(q−1)/2 − 10`, and the
-  total exceeds `K²/8` by `3q/2 − 9 > 0` for `K ≥ 14`; for `K = 2q+1`,
-  `T(K) = q(q+1)/2 − 10`, and the excess is `2q − 65/8 > 0` for `K ≥ 13`.
-  Hence `p_{w*}(K) > K²/8` for every `K ≥ 13`.
+  from the two-zero family. At `d_0 = 4`: for `K = 2q`,
+  `T(K) = q(q−1)/2 − 10`, and the total exceeds `K²/8` by `3q/2 − 9 > 0` for
+  `K ≥ 14`; for `K = 2q+1`, `T(K) = q(q+1)/2 − 10`, and the excess is
+  `2q − 65/8 > 0` for `K ≥ 13`. Hence `p_{w*}(K) > K²/8` for every `K ≥ 13`.
+  For `d_0 > 4` the sum loses the constant `Σ_{d=4}^{d_0−1}(d+1)`, so the
+  excess still grows linearly in `K` and `p_{w*}(K) > K²/8` for every
+  `K ≥ K_0(d_0)`; the residual placement below reads past `K_0(d_0)`.
 - *Residual placement.* `H*` is nondecreasing, so
   `log₂F_{w*}(K) > 0.3·K²/8 − K > K²/26.7 − K → +∞` — the second relation is
   a strict inequality (`0.3/8 = 3/80 > 10/267 = 1/26.7`), never an equality.

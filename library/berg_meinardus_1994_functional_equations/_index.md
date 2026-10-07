@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T14:08:18Z
-updated: 2026-10-07T19:21:00Z
+updated: 2026-10-07T22:28:38Z
 ---
 
 # Berg–Meinardus (1994): functional equations for Collatz
@@ -188,15 +188,17 @@ genre, and the print's own name for its operator is the Hecke operator of page
 h of (32), as L699 says, and no p-adic statement appears on the twelve pages.
 
 [[../wiki/research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/neklyudov_index_twin_audit/_index|L269's
-Neklyudov index-twin audit lead]], its desc mirrored on the L269 research
-collection and its leads shelf and in the research leads register, and relayed
-by the L66 atom_count_reference lead, names Berg–Meinardus (1994/95) beside
-Neklyudov as associating a composition or transfer operator to the map on the
-Hardy space H²(D) and asserting that the Fredholm index of Id − T bounds the
-number of cycles. The 1994 print contains none of that: no Hardy space, no
-composition or transfer operator, no Fredholm index and no bound on the number
-of cycles; its only operator is the cube-root mean H_3, and its only
-statements about cycles are the fixed points, the three cycles and the
+Neklyudov index-twin audit lead]] records that the 1994 half of a
+co-attribution to Berg–Meinardus (1994/95) of Neklyudov's Hardy-space operator
+and index bound on the number of cycles fails, and that Neklyudov credits the
+paper with the adjoint F = T^* of his Definition 4.1, not with the bound; its
+desc, mirrored on the L269 research collection and its leads shelf and in the
+research leads register, calls Neklyudov's bound "built on a Berg-Meinardus
+operator", and the L66 atom_count_reference lead names the audit the
+"Berg-Meinardus/Neklyudov audit". The 1994 print agrees with the lead: no Hardy
+space, no composition or transfer operator, no Fredholm index and no bound on
+the number of cycles; its only operator is the cube-root mean H_3, and its
+only statements about cycles are the fixed points, the three cycles and the
 generalized conjecture of page 2 and Lemma 3. The 1995 Rostock paper is not
 held, so the second half of "1994/95" is unchecked here. The
 [[../wiki/research/g2_divergence/zeta/realized_zeta_atomicity_l269/doors/operator_fredholm_promotion/_index|operator_fredholm_promotion

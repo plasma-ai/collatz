@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T01:10:00Z
-updated: 2026-10-07T21:00:05Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/structured_strata_closure
@@ -27,7 +27,9 @@ epsilon lemma's finite record with a mechanism-independent
 Stern-Brocot audit; beside them, standalone regenerate-on-demand
 batteries -- the (19,12) anchor/lemma/no-smooth spot checks and
 the coverage-diameter and head-attribution probe pair.  The
-threshold derivation lives under assets/.
+threshold derivation and its audit sit in
+rung_local_epsilon_PROOF_AUDIT.md; the threshold comparisons run
+in util/height_threshold_check.py.
 
 ***
 

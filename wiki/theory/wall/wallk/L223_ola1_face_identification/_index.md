@@ -61,7 +61,7 @@ status: proved
 tier: 0
 depends_on: [L185, L186]
 created: 2026-07-23T21:05:00Z
-updated: 2026-10-07T21:01:36Z
+updated: 2026-10-07T22:45:16Z
 ---
 
 # theory/wall/wallk/L223_ola1_face_identification
@@ -171,20 +171,17 @@ Lemmas 1 and 2).
   sign-at-the-index counts.
 - [ ]
   [[research/wall/wallk/ola1_face_identification_l223/doors/tie_case_and_analogs/_index|tie_case_and_analogs]]
-  (open): the tie case is proved but unexercised (zero in-caps occurrences);
-  FROM-1/any-root and other-q analogs are unbuilt; the >= 2-branch consumer
-  obligation stands.
+  (open): the tie case is vacuous on realized chains (see Scope), so its
+  zero in-caps occurrences are forced; FROM-1/any-root and other-q analogs
+  are unbuilt; the >= 2-branch consumer obligation stands.
 
-**Next:** 1. Exercise the tie branch: construct realized tie steps
-backward from 1 through the constraint
-c rho_t == 3^m - 2^(S_t) mod 2^(S_t + 1) (witnesses will be large),
-or prove a scarcity theorem for ties on realized chains. 2. Build
-the mechanical-looking analogs the door names: the segment form of
-the margin identity for FROM-1/any-root, and the q-analog of the
-order lemma for other q. 3. Chase the caveat's real target: the
-value distribution of the >= 2 branch -- which sign receives the
-deep valuation, and how deep -- the one place genuine sign content
-could live on this face.
+**Next:** 1. Build the mechanical-looking analogs the door names:
+the segment form of the margin identity for FROM-1/any-root, and
+the q-analog of the order lemma for other q. 2. Chase the caveat's
+real target: the value distribution of the >= 2 branch -- which
+sign receives the deep valuation, and how deep -- the one place
+genuine sign content could live on this face. (No realized tie
+steps exist to construct: the Scope's size bound rules them out.)
 
 ## Research
 

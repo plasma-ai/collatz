@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:44:20Z
-updated: 2026-10-07T05:53:02Z
+updated: 2026-10-07T22:29:15Z
 ---
 
 # Garaev (2018): subgroup elements in arithmetic progressions mod p
@@ -119,9 +119,10 @@ script evaluates "the displayed core of Garaev's prime-field bound" at
 prime conductors and labels the numeric column the displayed shape,
 never a certified bound. The
 [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|L568
-copy of the lead]] still lists "Garaev and Cilleruelo-Garaev
-subgroup-interval estimates" with "exponents to be recomputed before
-leaning", and
+copy of the lead]] names "Garaev and Cilleruelo-Garaev subgroup-interval
+estimates", records Theorem 1 as the only count checked against the print,
+with its error-term exponents 1/2, 1/2, 3/8, 1/8, and fences it as a
+prime-modulus theorem that does not apply at its composite conductors, and
 [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/effective_density_calibration/_index|effective_density_calibration]]
 names the lead's counts as mod-p and residue-ring native, not
 prime-power x2,x3 results. No claim consumes the paper. Against the

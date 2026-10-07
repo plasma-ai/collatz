@@ -14,17 +14,18 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T20:30:00Z
-updated: 2026-10-07T21:14:34Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/deviation_depth_decomposition
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/_index|..]]
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/deviation_depth_decomposition/evidence/_index|evidence/]]: Verification record for the deviation-depth decomposition [D]:
-breadth_results.json carries the exhaustive A <= 11 battery
-aggregates — 608/608 targets matched (23 twin hits, 585 non-hits),
-the argmin-depth histogram, and the immediate-saturation count.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/deviation_depth_decomposition/evidence/_index|evidence/]]: Author-recorded check of the deviation-depth decomposition [D]
+(probe not preserved): breadth_results.json carries the exhaustive
+A <= 11 battery aggregates — 608/608 targets matched (23 twin
+hits, 585 non-hits), the argmin-depth histogram, and the
+immediate-saturation count.
 
 ***
 

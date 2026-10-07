@@ -2,8 +2,8 @@
 name: research/wall/sign_datum/tower_identity_l176/doors/face_identifications
 desc: |
   Dormant door: the two unasserted faces of the tower. Candidate
-  identifications of the v2(n + 1) valuation ladder (L157 context)
-  and the placement-increment structure (L148/L149 context) with
+  identifications of the v2(n + 1) valuation ladder and the
+  placement-increment structure (L148/L149 context) with
   2-adic and incremental faces of the integer channel c R(w),
   linked through the tower identity 2^E N - c R = 3^r v. The
   candidates are named precisely; constructing the proofs belongs
@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T20:50:00Z
-updated: 2026-10-07T21:11:36Z
+updated: 2026-10-07T22:37:32Z
 ---
 
 # research/wall/sign_datum/tower_identity_l176/doors/face_identifications
@@ -28,9 +28,9 @@ four-language test: the affine-cut families and the P3 channel are
 one integer object. Legs (iii) and (iv) are stated as candidate
 identifications only:
 
-- **(iii) valuation ladder.** The v2(n + 1) ladder (cited as L157
-  context in L176's statement; L157's card, proof and evidence page
-  do not themselves name such a ladder) should be a 2-adic FACE
+- **(iii) valuation ladder.** The v2(n + 1) ladder (L176's statement
+  gives it no locator; L157's card, proof and evidence page do not
+  name such a ladder) should be a 2-adic FACE
   datum of the same tower: v2 of the node value against the residue
   of R, linked through the identity since 2^E N - c R = 3^r v -- the
   valuation of the left side decomposes against the 2-adic

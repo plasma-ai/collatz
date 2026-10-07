@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:03:06Z
-updated: 2026-10-07T21:25:25Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/realization/level3_density_barrier_l113/doors
@@ -24,15 +24,17 @@ refuted -- deficits double under even steps, exact counterexample
 paths on the emitted witness -- and the corrected run-grouped
 deficit lemma demands root size >= 10748, above the emitted
 10059. The theorem does not need this door (the +1 barrier rides
-L16 transport); success would upgrade corroboration to a second
-independent modelhood proof.
+L16 transport, and no +1 model is constructed); success would give
+the first +1 modelhood proof and a second, transport-free proof of
+the +1 barrier.
 
 [[research/g2_divergence/realization/level3_density_barrier_l113/doors/strict_rise_2_to_3/_index|strict_rise_2_to_3/]]: Open door: does the barrier strictly rise from level 2 to level 3
 (gamma-model_2 < gamma-model_3)? The certified caps rise (0.6118
 -> 0.7875) but caps are upper bounds; the certified level-3 floor
 3881/10000 sits below the level-2 cap, and Lemma P gives only
 non-strict monotonicity. Routes: a level-3 floor above
-log2(191/125), or per-schedule LOWER bounds on rho at k = 3.
+log2(191/125), or per-schedule LOWER bounds on rho at k = 3 (a
+rise only as certified by stationary witnesses).
 Bears on the sup question sup_k gamma*_k = 1.
 
 ***

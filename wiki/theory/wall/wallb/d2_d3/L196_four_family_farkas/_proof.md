@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:32:33Z
-updated: 2026-10-07T20:10:20Z
+updated: 2026-10-07T22:43:23Z
 ---
 
 # Proof of L196
@@ -127,8 +127,9 @@ only alpha(L3 - 1) <= beta_{x+2}, which a certificate can satisfy
 with beta_{x+2} > 0 free — the four rows no longer close. This is
 precisely the family-tuned-observable failure whose correction L167's
 standing records (window-length-tuned forms u = c(x + 2^K)).
-Re-basing the jump family at j >= 2 restores a constant D_{x+2}
-read (machine-checked), and any finite U spoils only finitely many
+Re-basing the jump family at j = 2 restores a constant
+D_{x+2} = -1 read (machine-checked at c = 1/2, t = 162..174); if
+every j >= 2 does so, any finite U spoils only finitely many
 j, so the unrestricted-U form is plausibly recoverable by family
 re-basing — but that recovery is not proved here, and the claim
 does not assert it.

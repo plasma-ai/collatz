@@ -42,7 +42,7 @@ status: proved
 tier: 1
 depends_on: [L47, L48]
 created: 2026-07-23T16:40:00Z
-updated: 2026-10-07T20:24:35Z
+updated: 2026-10-07T22:42:46Z
 ---
 
 # theory/models_computation/L498_m3_survival_upper_bound
@@ -224,9 +224,13 @@ confers nothing; the review of record is the one filed above.
   [[research/models_computation/m3_survival_upper_bound_l498/doors/tighten_the_relaxation/_index|tighten_the_relaxation]]
   (dormant; the endpoint mechanism saturates at the entropy floor 2^{H(log_3
   2)}).
-- [ ] Existence of lim N3(k)^(1/k) --
+- [ ] Existence of lim N3(k)^(1/k) by the ergodic route --
   [[research/models_computation/m3_survival_upper_bound_l498/doors/limit_existence/_index|limit_existence]]
-  (dormant); the [[../library/damanik_lenz_2004_uniform_ergodic_theorem/_index|matrix-cocycles shelf
+  (dormant); the
+  [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival author argument]]
+  already proves the limit exists and equals 2^{H(log_3 2)}, at author
+  standing by generating identities, unconsumed here; the
+  [[../library/damanik_lenz_2004_uniform_ergodic_theorem/_index|matrix-cocycles shelf
   holds the Damanik-Lenz uniform ergodic theorem, for locally constant
   SL(2,R) cocycles over minimal subshifts with Boshernitzan's condition,
   as that door's prospective motivation; its identification with the

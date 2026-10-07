@@ -59,7 +59,7 @@ status: proved
 tier: 0
 depends_on: [L332, L376, L379]
 created: 2026-07-23T22:10:00Z
-updated: 2026-10-07T22:12:43Z
+updated: 2026-10-07T22:40:08Z
 ---
 
 # theory/g1_tower/L380_theorem_nd
@@ -211,7 +211,7 @@ word-determination, is proved (tier 0); clauses (ii)--(iv) are open.
   discharged consumed-as-stated by L332; evidence green with negative
   controls.
 - [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
-  revision and paths, an independent fresh-context reviewer's report with its
+  paths and date, an independent fresh-context reviewer's report with its
   restatement, attacks and verdict, and a grade by a grader distinct from author
   and reviewer; the earlier passes this card recounts as history left none.
 - [x] Twin all-tight rigidity closed outright: the 5-cycle unique on
@@ -232,9 +232,11 @@ word-determination, is proved (tier 0); clauses (ii)--(iv) are open.
 1. Attack the integrality residual: general-cycle closure on the
    deep top routes through it, and ND's rate bound plus DL+'s linear
    price are the standing instruments.
-2. Treat the twin corner as a probable true wall: a sign-blind
-   closure would sharpen past the 17-cycle's margin, so any honest
-   closure must consume the twin sign.
+2. Treat the twin corner as a true wall at Dd = 3: the recorded
+   witness already violates the per-pair naked rate there, so a
+   per-pair rate can hold only on a part of the corner that excludes
+   it; a sign-blind closure would sharpen past the 17-cycle's margin,
+   so any honest closure must consume the twin sign.
 
 ## Research
 

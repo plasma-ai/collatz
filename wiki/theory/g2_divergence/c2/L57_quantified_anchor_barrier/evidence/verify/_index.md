@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T04:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:41:16Z
 ---
 
 # theory/g2_divergence/c2/L57_quantified_anchor_barrier/evidence/verify
@@ -23,17 +23,17 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Provenance.** `main.py` was written by the fresh-context verifier of the z/c2
-stragglers band during L57's adversarial verification round,
-delivered as a complete self-contained script and committed here
-verbatim (the verifier-worktree path shim dropped, the only edit;
-no flags parsed -- `--quick` is accepted and ignored).
+**Provenance.** `main.py` was written by an independent fresh-context
+verifier during L57's adversarial verification round, delivered as a
+complete self-contained script and committed here verbatim (a local
+path shim dropped, the only edit; no flags parsed -- `--quick` is
+accepted and ignored).
 
-**What it adds.** the primary's censuses stop at x = 64; leg A1 pushes the
-counter-model mass audit 780x further and shows the Theorem-2
-inequality's margin is thin and real (16459 <= 16477 at
+**What it adds.** The primary evidence's censuses stop at x = 64; leg
+A1 pushes the counter-model mass audit 780x further and shows the
+Theorem-2 inequality's margin is thin and real (16459 <= 16477 at
 x = 50000). Leg A3 pins the true class-1 minimum 53 (the figure the
-_proof.md's sharpness paragraph now names). Leg A2 exercises Lemma 8's
+_proof.md's sharpness paragraph names). Leg A2 exercises Lemma 8's
 mechanism on bases no record ever tested.
 
 **Runtime.** ~1 s; no quick/full split.

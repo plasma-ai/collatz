@@ -14,17 +14,17 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:39Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall/sign_datum/blind_f_ownership_l415
 
 [[research/wall/sign_datum/_index|..]]
 
-[[research/wall/sign_datum/blind_f_ownership_l415/doors/_index|doors/]]: One walled record: the recorded kills of proposals
-claiming sign consumption on the mu-table / V-table terrain --
-negative knowledge enforcing the ownership discipline the
-claim above adjudicates.
+[[research/wall/sign_datum/blind_f_ownership_l415/doors/_index|doors/]]: One walled record: author-recorded kills of proposals claiming
+sign consumption on the mu-table / V-table terrain, over records
+not linked here -- five kills and one parking, each with its
+reopening condition.
 
 ***
 

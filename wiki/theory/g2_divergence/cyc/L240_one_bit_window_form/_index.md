@@ -21,7 +21,7 @@ statement: |
   L239 (corner reduction theorem). External window input, quoted
   (Theorem W92*, conditional): at the floor X_0 = 2^71 - 1, under the
   stack C2 (verified floor x_min > 2^71 - 1) + C7 (Simons-de Weger
-  2005 Thm 3(d) printed band ceiling; Rhin-based) + C8 (Theorem-21'
+  v1.44 (2010) Thm 3(d) printed band ceiling; Rhin-based) + C8 (Theorem-21'
   ladder K >= q') + Theorem 21' (repaired Hercher width theorem, old
   registry row L183), every m = 92 cycle of C has (K, K+L) =
   (q', p') and minimum in the half-open window W* = (X_0*, X*], with
@@ -56,7 +56,7 @@ tier: 0
 depends_on:
   - L239
 created: 2026-07-23T23:40:00Z
-updated: 2026-10-07T20:02:46Z
+updated: 2026-10-07T22:41:42Z
 ---
 
 # theory/g2_divergence/cyc/L240_one_bit_window_form
@@ -135,7 +135,9 @@ own derivations (the one-bit reduction and the trichotomy) consume
 only L239's word engine plus the section-3 certification.
 `evidence/main.py` re-certifies every constant fresh -- see the
 evidence index above; the price integer X* is a named constant at the
-top of the script so the re-certification door is a one-line rerun.
+top of the script, so re-certification on an X* move is a rerun with the
+new constant, restating the script's pinned record brackets (product,
+log2, width) wherever the move shifts them.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L240 as the conditional sharp end of its cycle corner: the wedge-hybrid
@@ -168,10 +170,15 @@ statement), and the twin gate re-walked independently -- that failed to
 refute the claim, with zero precision findings. The review's harness is
 retained verbatim under
 [[theory/g2_divergence/cyc/L240_one_bit_window_form/evidence/verify/_index|evidence/verify/]]
-as a reviewer leg, without a report or grade (no subject revision,
-verdict or grader is retained), so it confers no tier.
+as a reviewer leg, without a report or grade (no examined paths, date,
+verdict or grader are retained), so it confers no tier.
 [[theory/g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239]],
-its one dependency, reads tier 0 on the same ground.
+its one dependency, reads tier 0 on the same ground. On 2026-10-07
+the statement's C7 gloss was corrected from the 2005 printing to
+Simons-de Weger v1.44 (2010), whose Theorem 3(d) prints the consumed
+band 91 <= m <= 515619 and constant 1.4784, and _proof.md section 2
+gained the 2025 Barina paper that publishes the 2^71 floor; the
+statement's mathematics is unchanged.
 
 ## Roadmap
 
@@ -179,7 +186,8 @@ its one dependency, reads tier 0 on the same ground.
   [[research/g2_divergence/cyc/one_bit_window_form_l240/doors/recertify_on_x_star_move/_index|recertify_on_x_star_move]]
   (dormant): if the window theorem's price integer X* ever moves by a digit, the
   Lambda * X* product certification must be rerun (one named constant in
-  `evidence/main.py`).
+  `evidence/main.py`, plus its pinned product, log2 and width brackets
+  wherever the move shifts them).
 - [ ] The wedge-hybrid window theorem (Theorem W92*) is consumed by
   name and not filed in this corpus tree; Theorem 21' (the repaired
   Hercher width theorem) is filed as
@@ -187,7 +195,7 @@ its one dependency, reads tier 0 on the same ground.
   wired as a dependency of this card. The conditionality stack rests
   on both.
 - [ ] Tier 1 needs a retained report under `evidence/verify/` of an
-  independent fresh-context refutation review (subject revision, paths,
+  independent fresh-context refutation review (paths examined, UTC date,
   verdict) with a grade by a separate grader, reading L239 and the
   conditionality stack of the item above under part (e) of the contract;
   the retained reviewer harness under `evidence/verify/` is a leg, not a

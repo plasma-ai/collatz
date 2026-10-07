@@ -45,7 +45,7 @@ status: proved
 tier: 0
 depends_on: [L58, L89, L432]
 created: 2026-07-23T22:05:00Z
-updated: 2026-10-07T20:02:51Z
+updated: 2026-10-07T22:40:55Z
 ---
 
 # theory/g2_divergence/c2/L164_level4_barrier_bracket
@@ -199,8 +199,9 @@ confers no tier.
 
 **Next:**
 1. Push the odd-depth window ladder past o = 18 with the same
-   retire-policy family (compute, not ideas; ~+0.004 per step at the
-   edge) -- raising the floor widens the strict-rise margin.
+   retire-policy family (compute, not ideas; the extend-the-floor
+   door's growth figures are not carried by the pinned certificates)
+   -- raising the floor widens the strict-rise margin.
 2. Try the partial-retirement certificate family at level 4 --
    unexplored by any level-4 engine (policy direction on L58's
    partial-retirement door).

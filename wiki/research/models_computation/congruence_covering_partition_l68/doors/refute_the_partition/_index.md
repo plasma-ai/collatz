@@ -15,7 +15,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:30:00Z
-updated: 2026-10-07T21:09:46Z
+updated: 2026-10-07T22:33:47Z
 ---
 
 # research/models_computation/congruence_covering_partition_l68/doors/refute_the_partition
@@ -27,7 +27,9 @@ updated: 2026-10-07T21:09:46Z
 **Walled (honest-judgment brick, not a theorem).** The
 strongest independent scrutiny this claim family received before
 its graded reviews ran the full refutation program and failed to
-break the mathematics. Both attacks are described here as research
+break the mathematics it probed, though it missed the false (3, -1)
+piece-inventory clause that the graded review of 2026-09-18 refuted
+as stated (below). Both attacks are described here as research
 narrative, not as verification records: no report, grade or subject
 revision of either pass is retained, and
 [[theory/models_computation/L68_congruence_covering_partition/_index|L68]]

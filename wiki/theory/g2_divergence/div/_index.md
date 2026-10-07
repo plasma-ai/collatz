@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-10-07T22:08:35Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g2_divergence/div
@@ -172,8 +172,8 @@ points.
 [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536_corridor_entrance_band_package/]]: L536 (the corridor entrance-band package): tilt survival, the
 per-letter ceiling, n=1200 cocycle brackets, uniform confinement,
 entrance-band closure, and Lemma ST's dwell charge.
-Open; quoted from its door page and L565, with no proof in this
-tree. Map: T / Syracuse odd points.
+Open; quoted from its door page (clause (vi) only names L565's
+charge), with no proof in this tree. Map: T / Syracuse odd points.
 
 [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537_corridor_middle_band_wedge_kill/]]: L537 (the corridor middle-band wedge kill): lifetime corridor
 down-window counts are at most 2^j/j^4 from j=2311 onward, with

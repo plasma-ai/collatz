@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:00:00Z
-updated: 2026-10-07T21:23:20Z
+updated: 2026-10-07T22:29:18Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/routes/moving_threshold_bridge_height/height_recursion_law
@@ -137,7 +137,8 @@ and `2 log2 H <= 1.5 H`, `log2 102 < 6.68`, `log2(2e) < 2.45` reduce the
 right side to `0.53 + C_M [2.45 + 8.18 H + log2(t_- + 1)]`; substituting
 `9 C_M H <= (2/5) t_- - C_M (log2(t_- + 1) + 5)` from `H <= K_M(t_-)` leaves
 `(2/5) t_- - 2.55 C_M + 0.53`, which is `<= (2/5) t_- - 1` because
-`C_M > 1.3*10^{12}`. The right side is increasing in `H`, so it suffices
+`C_M >= 0.16 C_A log 3 log 2 > 4*10^{11}` for every `M` (the step needs
+only `C_M >= 0.6`). The right side is increasing in `H`, so it suffices
 to check `H = K_M(t_-)`. ∎
 
 `K_M(t) → ∞` effectively — linearly, slope `1/(22.5 C_M)` — and it is

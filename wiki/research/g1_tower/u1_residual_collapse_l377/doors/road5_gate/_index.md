@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T21:00:00Z
-updated: 2026-10-07T21:03:07Z
+updated: 2026-10-07T22:30:30Z
 ---
 
 # research/g1_tower/u1_residual_collapse_l377/doors/road5_gate
@@ -35,7 +35,7 @@ on-page and the measure consumed only from the depth law; (2)
 restate the collapsed reduction machine with fresh certified N*
 values; (3) a no-floats harness with negative controls; (4) pre-type
 the kill as value-reading before any verifier sees it; (5) the
-capped residue — the u >= 2 face and (t1). The discipline barred
+capped residue — the u != 1 face and (t1). The discipline barred
 quoting anything from the correctness-killed prior estimates, even
 as baselines.
 

@@ -85,8 +85,9 @@ statement: |
   r <= 5, E <= 16, letters <= 16): the <= direction mu_-(r+1,
   E+1) <= 3 mu_-(r, E) + 2^E (and mu_+ with E-shift 2) is PROVED
   on every pair by the append injection; equality (minima
-  preservation) is OPEN, with the two-sided census c = -1: 21 of
-  41 pairs exact, c = +1: 9 of 34 exact as its first data.
+  preservation) FAILS at every inexact census pair and its locus
+  is OPEN (cf. L243's EQ-CHAR), with the two-sided census c = -1:
+  21 of 41 pairs exact, c = +1: 9 of 34 exact as its first data.
   FENCES: both theorems quantify over this corner family only --
   the full cokernel characterization (all blocked classes) is
   open; source-side per-residue minimality is known only at
@@ -97,7 +98,7 @@ status: proved
 tier: 0
 depends_on: [L234]
 created: 2026-07-23T21:45:00Z
-updated: 2026-10-07T20:43:41Z
+updated: 2026-10-07T22:50:27Z
 ---
 
 # theory/wall/chains/L233_congruence_skeleton_corner
@@ -205,8 +206,11 @@ pairing-law reading rests on this claim's own algebra and machine
 check; the pole/point framing it reads in is
 [[theory/wall/chains/L234_wall_datum_point/_index|L234]]'s (depends_on). Three
 doors: the full cokernel characterization (open), minima preservation
-on the ladder (open, with the 21/41 vs 9/34 split as first two-sided
-data), and source-side minimality beyond t <= 3 (open, not consumed).
+on the ladder (equality fails at the census pairs that are not exact --
+20 of 41 at c = -1, 25 of 34 at c = +1 -- so what is open is its locus,
+which L243's EQ-CHAR characterizes, the subfamily/frontier question
+staying open), and source-side minimality beyond t <= 3 (open, not
+consumed).
 On 2026-10-07 the statement's general append law was corrected from
 v_0' = v_0 for any trailing letter to v_0' = v_0 for the self-loop
 letter v_2(q + c) at a loop-admitting (q, c), the rho transform alone
@@ -214,6 +218,13 @@ holding for any letter (a weakening to what the proof's section 5
 argues; [[theory/wall/wallb/value_law/L253_margin_collatz_comparison/_index|L253]]
 statement (i) records the witness: at (3, +1) the word (2) appended
 with e = 8 starts from v_0' = 113).
+On 2026-10-07 the statement's ladder clause was corrected from
+"equality (minima preservation) is OPEN" to "equality FAILS at every
+inexact census pair and its locus is OPEN (cf. L243's EQ-CHAR)": the
+ladder census of [evidence/main.py](evidence/main.py) (check 9)
+computes exact minima and finds strict inequality at 20 of 41 pairs
+(c = -1) and 25 of 34 (c = +1), so equality as a ladder law is false
+and only its locus is open.
 
 ## Roadmap
 

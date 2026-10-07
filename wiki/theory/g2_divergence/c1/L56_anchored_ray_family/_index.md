@@ -77,7 +77,7 @@ status: proved
 tier: 0
 depends_on: [L13, L14, L55]
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T19:48:49Z
+updated: 2026-10-07T22:39:57Z
 ---
 
 # theory/g2_divergence/c1/L56_anchored_ray_family
@@ -136,8 +136,9 @@ sentence -- the missing ingredient is depth-uniform, value-pinned anchor control
 -- is frame-grade interpretation riding on (d) and on obstruction results proved
 elsewhere, and is marked as such in-statement. It states the gap exactly; it is
 not a result crossing it, and nothing on this page claims a route across. The
-word bound (d)(ii) is deliberately crude (base (L + d)/2 + 4): its role is the
-explicit d-dependence, not sharpness -- the
+word bound (d)(ii) is deliberately crude (base
+floor((d + floor(log_2 x))/2) + 4): its role is the explicit d-dependence, not
+sharpness -- the
 [[research/g2_divergence/c1/anchored_ray_family_l56/doors/sharp_per_depth_asymptotics/_index|sharp_per_depth_asymptotics]]
 door holds the refinement program. No density statement is made anywhere:
 density-1 of Anc(1) is open.

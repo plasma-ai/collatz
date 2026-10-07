@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:58:03Z
+updated: 2026-10-07T22:38:11Z
 ---
 
 # research/wall/wallb/d2_d3/four_family_farkas_l196/leads/rebasing_proviso_bridge
@@ -28,7 +28,7 @@ cards. This claim's only open face,
 [[research/wall/wallb/d2_d3/four_family_farkas_l196/doors/unrestricted_u_rebasing/_index|the
 unrestricted-U re-basing door]], needs exactly the re-basing lemma — j >= 2
 restores a constant D_{x+2} read and any finite U spoils only finitely many j
-(machine-probed, unproved) — after the committed D_{x+2}
+(machine-probed at j = 2 only, unproved) — after the committed D_{x+2}
 counter-instantiation, which this claim's own scope prose identifies as the
 family-tuned-observable failure mode whose correction L167's standing records
 (window-length-tuned forms u = c(x + 2^K)). The statement of
@@ -48,7 +48,7 @@ L202's own words, "the killed class at U_PRIMARY is certificate-grounded,"
 while general finite U rides the proviso as a hypothesis.
 
 **What it rests on.** Every endpoint is committed surface. The
-counter-instantiation and the j >= 2 re-basing probe are green in
+counter-instantiation and the j = 2 re-basing probe are green in
 [[theory/wall/wallb/d2_d3/L196_four_family_farkas/evidence/_index|this claim's
 evidence, whose scope fence asserts D_{x+2} growth at j = 1 and constancy at
 j = 2]]; the exclusion of scale-tuned forms at fixed K is mechanized in

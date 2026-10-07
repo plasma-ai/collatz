@@ -1,23 +1,27 @@
 """The adjacent-cluster transport lemma.
 
-Observation the verified mixed rung makes visible: the mixed 2+1 rung's
-decisive step -- adjacent defect terms coalesce into ONE carry monomial before
-the Wronskian is applied -- is not special to the 2+1 pair.  Any defect cluster
-supported on CONSECUTIVE heights E_r..E_{r+k} coalesces, because the k+1
-increments share a common 2-power and a common 3-power:
+Observation the candidate mixed rung (Theorem M21-X) makes visible: the
+mixed 2+1 rung's decisive step -- adjacent defect terms coalesce into ONE
+carry monomial before the Wronskian is applied -- is not special to the 2+1
+pair.  Any defect cluster supported on CONSECUTIVE heights E_r..E_{r+k}
+coalesces, because the k+1 increments share a common 2-power and a common
+3-power:
 
     rho(w') - rho(s_j) = eta * c * 2^V 3^B,
     c an explicit integer determined by the sign pattern and the local letters,
     V = min 2-exponent, B = q - r - k - 1 = min 3-exponent.
 
-The T/H transport of Theorem M21-X then closes the site verbatim provided
+At width three (k = 2) the T/H transport of Theorem M21-X then closes the
+site verbatim provided
     (i)  c is stripped of 2s and 3s (c odd, 3 nmid c) -- always possible if c!=0,
     (ii) |c| * |D_{j-1}| < 3^{q_{j-1}}   (the proof's (3) with 13 -> |c|),
 and the A-V >= 1 / (V) / frame legs hold exactly as before.
 
 Since |D_{j-1}| < (4/5) 3^{q_{j-1}}/q_j by L372(S), (ii) is implied by
-|c| < (5/4) q_j -- i.e. every cluster of width w closes as soon as
-2^{2w+1} < (5/4) q_j, which at j >= 7 (q >= 306) covers width <= 3 outright.
+|c| < (5/4) q_j.  Wider clusters (k >= 3) break the transport's constants
+(q - B = r + 3 and V <= E_r + 2 fail on exact letter-valid witnesses), so
+no closure is claimed beyond k = 2; arbitrary width is unproved, not
+refuted.
 
 This script proves the coalescence and the budget for the area-3
 three-consecutive-unit stratum -- the door's remaining three-distinct-unit

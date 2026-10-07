@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T17:20:00Z
-updated: 2026-10-07T20:36:21Z
+updated: 2026-10-07T22:28:59Z
 ---
 
 # research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass
@@ -104,7 +104,8 @@ ladder]].**
   [[research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/census_domain_adapters/_index|finite domain adapters]]
   check row hypotheses and reconstruction on declared synthetic inputs;
   they verify no source theorem, published census, or Collatz bridge. Engines
-  with all constants: Matveev (verbatim in arXiv 1707.07229 §2, carded at
+  with all constants: Matveev (restated in arXiv 1707.07229 §2 as a weakened
+  multiplicative form of the real case of his Corollary 2.3, carded at
   [[../library/ddamulira_luca_rakotomalala_2017_matveev_carrier/theorem_2|Ddamulira–Luca–Rakotomalala (2017), Theorem 2]];
   the carrier's restatement is claims checked against the carrier only;
   Matveev's primary is claims checked on its card, printed page 1219),

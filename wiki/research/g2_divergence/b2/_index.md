@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/b2
@@ -24,7 +24,8 @@ system from Ax1-Ax3 alone. The walled door spent Ax3's full C2 N^(1/2)
 slack on heavy itinerary words; the proof's own counting kills it
 (o(N) at fixed depth, O(N^0.85) at the proof's depth k* ~ 0.35 log2 N,
 inside Ax3's depth cap k <= (1/2) log2 N). The dormant door would
-sharpen constants toward the binomial rate D(11/20 || 1/2) and the
+sharpen the rate toward the binomial rate D(11/20 || 1/2) and lower
+the dip exponent toward ~0.896 under Ax3's depth cap, short of the
 Korec exponent log 3 / log 4; no consumer needs it.
 
 [[research/g2_divergence/b2/forced_phase_procedure_l436/_index|forced_phase_procedure_l436/]]: L436's forced-phase procedure leaves open which mixed-offset Level-M

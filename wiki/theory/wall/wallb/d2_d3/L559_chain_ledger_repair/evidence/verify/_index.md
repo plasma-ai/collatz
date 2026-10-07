@@ -4,12 +4,13 @@ desc: |
   Adopted independent keeper legs from the fresh-context whole-row
   verification of L559: raw-chain forward re-verification with an
   affine-fold hop engine, exact threshold/minimum recomputation, and
-  a separate algebra plus non-fixture DFS attack. The clean report
-  verdict is refutation-failed and warrants tier 1.
+  a separate algebra plus non-fixture DFS attack. The described
+  verdict is refutation-failed; no report or separate grade is
+  retained, so the legs are custody only and warrant no tier.
 tags: []
 sources: []
 created: 2026-07-27T19:29:21Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:44:06Z
 ---
 
 # theory/wall/wallb/d2_d3/L559_chain_ledger_repair/evidence/verify
@@ -41,9 +42,12 @@ are preserved as plain files under `../assets/frozen_subject/`:
 `leads_fixed_threshold_r_extension__index.md.txt`, each mapped to its original
 path in `provenance.json` there.
 
-**Disposition.** The whole-statement verdict is **refutation-failed** and the
-report contract was graded complete. `depends_on` is empty, so clause (e)
-passes. The filing promotes L559 to tier 1.
+**Disposition.** The whole-statement verdict is described as
+**refutation-failed**, with the report contract graded complete and clause (e)
+passing because `depends_on` is empty. Neither the reviewer's report nor a
+grade by a grader separate from the commissioning chain is retained, so this
+filing promotes nothing: L559 stands at tier 0 (its card's "Standing and
+provenance").
 
 **Why this is a second route.** The author evidence constructs chains
 backwards with mod-9 steering and X4 bumps and then checks them by direct

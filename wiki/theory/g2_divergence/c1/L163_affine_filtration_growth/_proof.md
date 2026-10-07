@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T19:48:19Z
+updated: 2026-10-07T22:41:31Z
 ---
 
 # theory/g2_divergence/c1/L163_affine_filtration_growth/_proof
@@ -127,12 +127,16 @@ N2 = N1 - 3 the right side is smaller by 9, so the cut fails. The pair is
 therefore a (b)-witness at scale K exactly when the remaining sigma_1 bits agree
 at (x1, x2) -- a finite margin check per K, which passes at K = 24 and K = 30
 (machine-verified; these are the two witness pairs of section 2). The all-even-K
-statement -- that the margins never obstruct -- is OPEN: the first branches have
-margins of order 2^(K - O(m)), far above the right-side differences (9, 18 or
-27 per bit), but the window-tail branches (m near K) need the accumulation
-analysis of
+statement -- that the margins never obstruct -- is OPEN as stated. The margins
+do not appear to need the accumulation analysis of
 [[theory/g2_divergence/c1/L152_straggler_nonemptiness/_index|L152]]'s separation
-section, which this page does not carry out. See the
+section: at N1 every selector bit has margin 11 2^(K-1) + 2^(K+2-m) > 0, so
+K(v_t) = K - m + 2 for every windowed child, and the 9N and 6N pullback bits
+then have margins 2^(K+4-m) - 7 2^(K-1) and 3 2^(K+2-m) - 18 2^(K-1); each
+margin has absolute value at least 3 2^(K-1) (the K = 24 minimum 3 2^23 of
+section 2) and each positive one is at least 9 2^(K-1), above every right-side
+difference at every even K >= 4. This computation is a remark, not part of
+the proof of (c) as scoped. See the
 [[research/g2_divergence/c1/affine_filtration_growth_l163/doors/all_even_k_uniformity/_index|all_even_k_uniformity]]
 door. QED (c), as scoped.
 

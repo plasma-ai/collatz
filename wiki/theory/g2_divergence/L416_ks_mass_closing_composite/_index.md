@@ -54,7 +54,7 @@ depends_on:
   - L330
   - L343
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T22:11:43Z
+updated: 2026-10-07T22:39:47Z
 ---
 
 # theory/g2_divergence/L416_ks_mass_closing_composite
@@ -119,14 +119,15 @@ forms), the analytic tail's geometric domination via integer certificates, and
 the below-threshold constant. Exit 0 = green.
 
 [[research/g2_divergence/ks_mass_closing_composite_l416/leads/_index|leads/]]: The claim's
-lead folder: durable graded observations on the KS-mass composite and its
+lead folder: durable recorded observations on the KS-mass composite and its
 up-window tail -- the volume-register duplication reading of the G2 door. Tier-0
 by construction; one directory per idea.
 
 [[research/g2_divergence/ks_mass_closing_composite_l416/routes/_index|routes/]]: The claim's
-route folder: researched, actionable approaches to the composite's open doors --
-currently the strip-face occupancy reformulation purchased from the lambda ledger's
-linear cone. Tier-0 by construction; one directory per idea.
+route folder: researched, actionable approaches filed under the composite --
+currently the strip-face occupancy reformulation derived from the lambda ledger's
+linear cone, which works on the strip face rather than on a door G1--G4. Tier-0
+by construction; one directory per idea.
 
 ***
 

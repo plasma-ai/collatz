@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T20:00:00Z
-updated: 2026-10-07T20:58:39Z
+updated: 2026-10-07T22:29:00Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/routes/moving_threshold_bridge_height
@@ -95,7 +95,7 @@ Equivalently,
 
     B_w > (1/e) (10000 X / (14427 H))^{1/C_M}.                    (1.4)
 
-If `u = 1`, the id-free import is not consumed.  L328 gives
+If `u = 1`, the L591 import (C1) is not consumed.  L328 gives
 
     epsilon = |O log2 3 - nu| > 1/(360 O^{133/10}),
 

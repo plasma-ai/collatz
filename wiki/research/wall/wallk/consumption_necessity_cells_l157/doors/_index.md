@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:31:37Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall/wallk/consumption_necessity_cells_l157/doors
@@ -17,11 +17,11 @@ updated: 2026-10-07T21:32:31Z
 
 [[research/wall/wallk/consumption_necessity_cells_l157/doors/b_only_refutation/_index|b_only_refutation/]]: Open kill door: exhibit a sign-blind (B-only) refutation of c = +1
 positive integrality inside a minus-witness cell -- this would
-contradict Theorem 1 (part (II)). Expected failure mode of any
-candidate: a smuggled oriented-atom read, either fiber-pinning
-("x is a value of an M_{3,+1} orbit") or a mu-invariant predicate
-that reads c sign(x); audit the candidate's atoms against the
-mirror lemma's classification first.
+contradict clause (II) (the proof page's Theorem 1). Expected
+failure mode of any candidate: a smuggled oriented-atom read,
+either fiber-pinning ("x is a value of an M_{3,+1} orbit") or a
+mu-invariant predicate that reads c sign(x); audit the candidate's
+atoms against the mirror lemma's classification first.
 
 ***
 

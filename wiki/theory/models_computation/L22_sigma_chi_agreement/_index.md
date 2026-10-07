@@ -36,7 +36,7 @@ status: proved
 tier: 1
 depends_on: [L20, L21]
 created: 2026-07-23T17:00:00Z
-updated: 2026-10-07T20:41:57Z
+updated: 2026-10-07T22:41:48Z
 ---
 
 # theory/models_computation/L22_sigma_chi_agreement
@@ -251,7 +251,8 @@ door. No Lean declaration exists for this claim in this tree.
 
 **Next:**
 1. Raise the bound K past 30 when a consumer needs it (pure compute,
-   ~x2.5 classes per dip level; K = 40 is minutes) — beyond_level_30,
+   ~x2.5 classes per dip level; K = 40 means 1,228,671,536 first-dip
+   classes, about a thousand times the K = 30 audit) — beyond_level_30,
    continuation 1.
 2. Any attack on the full coefficient stopping conjecture needs an
    idea beyond per-class audits (infinitely many classes; margin

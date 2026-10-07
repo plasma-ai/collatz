@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T22:12:08Z
+updated: 2026-10-07T22:33:06Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/doors/up_window_tail
@@ -25,11 +25,10 @@ updated: 2026-10-07T22:12:08Z
 **The gap.** The far-band cap
 [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]] (open,
 with no proof in this tree) records an exact-integer certificate range
-j in [994, 100000]; the
-wedge kill
+j in [994, 100000]; the wedge kill
 [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]]
-(open, with no proof in this tree) records corridor down-windows at all large j on exact-integer
-closure. Both are quoted statements: no proof, enumeration or
+(open, with no proof in this tree) records corridor down-windows at
+all large j on exact-integer closure. Both are quoted statements: no proof, enumeration or
 definition of the threshold r(j) is filed in this repository. What
 remains is the beyond-threshold UP-exit windows past j = 100000,
 financed only by the analytic per-level law ~2^{0.9502 j}, carried at

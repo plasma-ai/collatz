@@ -124,8 +124,11 @@ statement: |
   NOT CLAIMED (load-bearing): (1) NO existence claim at any
   supercritical cell -- the entry prices are necessary-condition
   floors (cylinder + funding arithmetic only; coast conditions
-  not imposed), and whether any integral orbit realizes a funded
-  supercritical cell is OPEN (L295's fence). (2) BR-K's corollary
+  not imposed); L295's realized-witness addendum exhibits five
+  engineered integers realizing a funded floor segment at the
+  tight cell (19, 30), natural batteries realize none, and
+  whether a divergent tail can walk the funded M = 2 corridor is
+  OPEN (L295's fence). (2) BR-K's corollary
   inherits the N <= 45 fence: subcritical funded cells beyond it
   are killed only where the per-word pinch is actually run; the
   TIGHT ladder is killed at its every subcritical cell -- exactly
@@ -139,7 +142,7 @@ tier: 0
 depends_on:
   - L298
 created: 2026-07-24T02:10:00Z
-updated: 2026-10-07T20:10:15Z
+updated: 2026-10-07T22:43:23Z
 ---
 
 # theory/wall/wallb/d1/L307_schedule_cycle_bridge
@@ -244,7 +247,14 @@ walker of W*(17) at x_0 <= c_u/D, which lies in (447, 448) -- far below
 the cylinder floor 2^28 - 28", since funded walkers fill the integers
 up to 447 and the kill is the floor exceeding that cap (BR-P's funding
 inequality, _proof.md "BR-P" and "BR-K"); the same sentence in
-_proof.md "BR-K" was amended to match.
+_proof.md "BR-K" was amended to match. On 2026-10-07 the statement's
+not-claimed item (1) was corrected from "whether any integral orbit
+realizes a funded supercritical cell is OPEN" to L295's five engineered
+integers realizing a funded floor segment at (19, 30), natural
+batteries realizing none, and only whether a divergent tail can walk
+the funded M = 2 corridor OPEN (L295, "Realized witnesses" addendum and
+not-claimed item (1)); each of the five lies in BR0's class
+-28 mod 2^31.
 
 ## Roadmap
 
@@ -265,8 +275,10 @@ _proof.md "BR-K" was amended to match.
   unenumerated and unkilled; the supercritical-only verdict is fenced on its
   non-tight branch.
 - [ ] No existence claim stands at any supercritical cell: the entry
-  prices are necessary-condition floors, and realization is open
-  (L295's fence).
+  prices are necessary-condition floors; L295's realized-witness
+  addendum exhibits five engineered integers realizing a funded floor
+  segment at (19, 30), and whether a divergent tail can walk the funded
+  M = 2 corridor is open (L295's fence).
 
 **Next:**
 

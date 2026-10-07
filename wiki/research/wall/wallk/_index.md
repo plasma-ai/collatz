@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall/wallk
@@ -94,12 +94,12 @@ L564(2)'s pruning completeness the one clause found unpublished.
 
 [[research/wall/wallk/ola1_face_identification_l223/_index|ola1_face_identification_l223/]]: Residual questions on L223's identification of the per-step
 annotation v_2(v_t + 1) with a 2-adic read of c rho_t against 3^m:
-the tie case S_t = d is proved but has zero occurrences under the
-census caps, so exhibiting realized tie steps or proving their
-scarcity is unbuilt; the FROM-1, any-root, and other-q analogs are
-unbuilt; and any consumer of the face must read the value
-distribution of the >= 2 branch, where genuine sign content could
-live, rather than the forced one-bit skeleton.
+the tie case S_t = d is vacuous on realized chains (a size bound
+from the margin identity rules it out at every step with m >= 1,
+so the census's zero ties are forced); the FROM-1, any-root, and
+other-q analogs are unbuilt; and any consumer of the face must
+read the value distribution of the >= 2 branch, where genuine sign
+content could live, rather than the forced one-bit skeleton.
 
 [[research/wall/wallk/realized_class_congruence_l186/_index|realized_class_congruence_l186/]]: The class-shift question that L186's congruence makes well-posed:
 does the sign flip act on per-class census minima as the pure
@@ -121,13 +121,13 @@ applicability there.
 
 [[research/wall/wallk/slack_frontier_law_l262/_index|slack_frontier_law_l262/]]: L262's open residual: the asymptotic fate of the failure frontier
 sigma_fail(r), hence the signs' widening-vs-collapse dichotomy,
-reduces exactly to the growth of the cheapest INTO-u spines B_u(r)
-over the beater anchor sets (frontier achievers within the computed
-window r <= 7: u = 11, 43 at c = -1; u = 85 at r = 1, then u = 5, at
-c = +1; beyond it open). The beater-entry minimum's per-rung
-increments are irregular; only the floor B_u(r + 1) >= B_u(r) + 1 on
-doubly-defined cells is proved, and no growth law or mechanism is
-known.
+turns on the growth of the cheapest INTO-u spines B_u(r) over the
+beater anchor sets, exactly so as far as the frontier law holds
+(proved for r <= 7 only; frontier achievers in that window: u = 11,
+43 at c = -1; u = 85 at r = 1, then u = 5, at c = +1). The
+beater-entry minimum's per-rung increments are irregular; only the
+floor B_u(r + 1) >= B_u(r) + 1 on doubly-defined cells is proved,
+and no growth law or mechanism is known.
 
 [[research/wall/wallk/two_adic_datum_entailed_l158/_index|two_adic_datum_entailed_l158/]]: Two kill routes against L158's verdicts on the pair's 2-adic datum.
 One would derive the mod-4/8 dichotomy in a pure word-statistics

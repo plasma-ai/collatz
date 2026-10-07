@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:22:19Z
-updated: 2026-10-07T21:32:39Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall/chains/wall_datum_point_l234/doors
@@ -18,8 +18,9 @@ updated: 2026-10-07T21:32:39Z
 mechanism must anchor on one of the two poles p_{q,+-1} and draw
 an integral-orbit conclusion that changes under the anchor swap
 WITHOUT regenerating the letter field. Nothing has passed this
-bar; the two known exhibits (shell flip, anchor-product law) are
-faithful readers of the point's location, adjudicated blind.
+bar; both known exhibits are sigma-variant and adjudicated blind
+-- the shell flip a faithful reader of the point's location, the
+anchor-product law reading only the product s = c a.
 
 ***
 

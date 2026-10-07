@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T22:38:42Z
 ---
 
 # theory/g0_cycles/L179_marf_checker_benchmarks/_proof
@@ -152,7 +152,9 @@ and plays no role. This is the
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167]] expressiveness
 kill transported to the twin: the class cannot express basin
 descent for 3n-1 (climb-entry on x = 1 mod 2^j against the
-potential nu2(x-1)), even where basin descent is a true statement.
+potential nu2(x-1)), though basin descent is verified true on the
+audited range [1, 136]; above 136 it is the open 3n-1 basin
+conjecture that L167 records.
 The refusals are a property of the certificate language, not of the
 dynamics and not of the instrument; a class expressive enough to
 certify twin basin descent would be settling a statement of the

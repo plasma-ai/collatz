@@ -46,7 +46,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:45:00Z
-updated: 2026-10-07T20:39:10Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/models_computation/L109_all_degrees_annotation_kill
@@ -62,7 +62,8 @@ collapse, then the two-row slope comparison forces alpha = beta,
 impossible on the chosen stratum. Self-contained.
 
 [[theory/models_computation/L109_all_degrees_annotation_kill/evidence/_index|evidence/]]: Machine evidence for L109: 103 exact Fredholm infeasibility
-certificates (3 rigs x 11 moduli x degrees to 4) with every
+certificates (3 rigs x 11 moduli x degrees 1-3, plus degree 4
+on the Terras rig at four moduli) with every
 engine fact asserted per witness, the closed form vs an
 independent bit-lifting bijection on all two-ones words to
 length 40, a prose-bound grid instance, verbatim-uniformity
@@ -214,8 +215,11 @@ for this claim in this tree.
 1. Execute the recorded recipe at
    [[research/models_computation/all_degrees_annotation_kill_l109/doors/keyed_limit_representations/_index|keyed_limit_representations]]:
    pump one Parikh component along a compatible period (L108 (iii-b)/(iii-c))
-   for same-class unbounded d_p against rho on a strictly different exponential
-   scale, with Lemma E supplying the scale step.
+   for unbounded d_p in one residue class mod M against rho on a strictly
+   different exponential scale, with Lemma E supplying the scale step. L108's
+   pumping fixes only d_p mod M, so keeping the pumped words in one signature
+   cell (j mod M, a_p mod M, val(p) mod M) is a step the recipe still owes, and
+   the (5, 1) rig needs an analog of L108 for 2^j - 5^a.
 2. Open
    [[research/models_computation/all_degrees_annotation_kill_l109/doors/signature_enrichment/_index|signature_enrichment]]
    on its cheaper half: prove the D-periodicity of s mod M along the grid and

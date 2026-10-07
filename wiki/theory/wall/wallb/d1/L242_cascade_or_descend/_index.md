@@ -7,7 +7,7 @@ desc: |
   5 Delta v >= 8N with 3 Delta v <= 2N). Persistent funded escape
   is forced into a linear checkpoint-depth tower fed through
   exactly two channels (tail-loud climbs, ladder-mode arrivals) —
-  the residual object of the named gap e2_8(iii), with exact
+  the residual object of the named gap L65(iii), with exact
   constants. Proved; map: T, q = 3 only.
 tags: []
 sources: []
@@ -60,7 +60,7 @@ statement: |
   Delta v >= +1 hops: strictly-pd starts funding one-deeper
   arrivals; realized, e.g. 121 -> 182 -> 91). Both channels are
   germ(-1) arrival-depth modes: the tower is an object living
-  exactly in the named gap e2_8(iii) (arrival-depth tracking at
+  exactly in the named gap L65(iii) (arrival-depth tracking at
   the expanding germ), forced here with exact constants
   (delta*_B, the 2/3 cap, 5/3 on ch-1).
   THE CONDITIONAL SCOPE IS PART OF THE STATEMENT: descent is
@@ -70,14 +70,14 @@ statement: |
   and horn (3)'s "persistently" inherits that carrier. The
   theorem FORCES the shape of any escape from R_A1-descent; it
   does NOT prove the tower unrealizable — that is the named gap
-  e2_8(iii), open. Every quantitative leg is machine-checked in
+  L65(iii), open. Every quantitative leg is machine-checked in
   exact integer arithmetic by this claim's evidence
   [map: T, q = 3]
 status: proved
 tier: 0
 depends_on: [L241]
 created: 2026-07-24T00:45:00Z
-updated: 2026-10-07T20:09:06Z
+updated: 2026-10-07T22:44:27Z
 ---
 
 # theory/wall/wallb/d1/L242_cascade_or_descend
@@ -114,8 +114,10 @@ its exact constants (delta*_B, the 2/3 checkpoint cap, the 5/3
 escalation). The value of the theorem is the localization: nothing
 about divergence is decided, but any escape must run arbitrarily deep
 into germ(-1) congruence classes at linear frequency, which is
-precisely the object the named gap e2_8(iii) (arrival-depth tracking
-at the expanding germ) was reserved for.
+precisely the object the named gap L65(iii) (arrival-depth tracking
+at the expanding germ, the entry-tracking gap of
+[[theory/wall/foundations/L65_shadow_episode_structure/_index|L65]]) was
+reserved for.
 
 **Conventions.** T-steps throughout; checkpoints are pd times;
 Delta v across a window is the change in v_2(x+1) between its pd
@@ -177,6 +179,10 @@ On 2026-10-07 the proof's horn (3) channel split was repaired: the OL7 sort now
 names OL7's all-points hypothesis, and the step from a funded window to a
 positive hop now excludes zero-response hops, which force an eventually
 periodic orbit and so cannot occur on the tower.
+On 2026-10-07 the statement's locator for the tower's named gap was
+corrected from e2_8(iii), a label no page of this tree defines, to
+L65(iii), the entry-tracking gap of L65 (unboundedly deep arrivals at an
+expanding germ, here x_w = -1), as L241's statement was corrected.
 
 ## Roadmap
 
@@ -194,7 +200,7 @@ periodic orbit and so cannot occur on the tower.
 - [ ] Tower realizability —
   [[research/wall/wallb/d1/cascade_or_descend_l242/doors/tower_realizability/_index|tower_realizability]]
   — the theorem forces the shape but neither builds nor excludes it; the
-  e2_8(iii) gap, shared with L241's tower door.
+  L65(iii) gap, shared with L241's tower door.
 
 **Next:**
 1. Attack the surviving carriers directly: moving/re-anchored funded

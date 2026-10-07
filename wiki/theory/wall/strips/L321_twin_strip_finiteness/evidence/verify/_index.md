@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T07:19:39Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:42:43Z
 ---
 
 # theory/wall/strips/L321_twin_strip_finiteness/evidence/verify
@@ -40,8 +40,9 @@ identity on 150 random 40-bit orbits; UNCAPPED exhaustive twin
 scans (maxima exactly (15, 1223) at B = 1, (119, 67) at B = 2) and
 window scans at (3,2)/(5,2)/(9,3) (maxima (119,67)/(29,5557)/
 (31,13129)), zero violations; plus windows at cap 10000; the C5
-word, the 67-ride word-exit at k = 119, the 17-cycle drift margin;
-the (1, 5) plus vacuity witness. `leg_b_rational_test_hardwiring.py`
+word, the 67-ride (in the strip through k = 119, upper-side
+word-exit at k = 120; the script reports the survival time 119),
+the 17-cycle drift margin; the (1, 5) plus vacuity witness. `leg_b_rational_test_hardwiring.py`
 -- the as-written base-3 test agrees with the integer-B test at
 q = 3 but disagrees at q = 5 everywhere it matters; rational-width
 monotonicity and the ceil transport under the corrected test; two

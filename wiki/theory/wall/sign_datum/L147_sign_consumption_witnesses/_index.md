@@ -85,7 +85,7 @@ tier: 0
 depends_on:
   - L146
 created: 2026-07-23T20:30:00Z
-updated: 2026-10-07T20:26:12Z
+updated: 2026-10-07T22:43:31Z
 ---
 
 # theory/wall/sign_datum/L147_sign_consumption_witnesses
@@ -203,9 +203,10 @@ criterion itself is
 The certified in-format instance is the engine-format delta of
 [[theory/wall/sign_datum/L154_signed_term_stress_test/_index|L154]]'s calibration,
 bracketed exactly in (0.0506, 0.0507); the circulated larger figure
-(~0.17) measures a different baseline -- the gap between the C1-free
-one-step grade and the windowed grade, certified [0.1597, 0.1708]
-(L175's leg, with the windowed engine at L130) -- and L154 records
+(~0.17) measures a different baseline -- the gap between the C1 = 0
+windowed control grade (L160) and the windowed grade, certified
+[0.1597, 0.1708] (L175's leg, with the windowed engine at L130) --
+and L154 records
 the reconciliation: both baselines certified, no discrepancy.
 Nothing on this page builds on either number.
 

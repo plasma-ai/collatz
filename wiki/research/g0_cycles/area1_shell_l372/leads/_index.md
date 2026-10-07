@@ -5,8 +5,10 @@ desc: |
   proved shell -- the published frontier against the demand-set
   clauses and tail-gcd legs; the four-term window bridge, reading
   the two-defect corner/straddle residue and the g2_divergence
-  windowed coset-minimum center gate as one 4-term S-unit family
-  on the shared conductors |2^A - 3^K|; the one-instrument
+  windowed coset-minimum center gate as one S-unit divisibility
+  family on the shared conductors |2^A - 3^K| (the two-defect
+  object is a three-monomial integer, not a fixed-coefficient
+  4-term S-unit equation); the one-instrument
   composition making G0's first two ranked doors and the G2'
   center gate one shared target on that family; and the
   eliminability of L372's Regime W. Author-recorded, no tier;
@@ -14,7 +16,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:29:55Z
 ---
 
 # research/g0_cycles/area1_shell_l372/leads
@@ -63,9 +65,12 @@ tail-gcd legs: nothing in print supplies the HR horn, and an effective
 irrationality measure plus any finite prefix provably cannot. The
 four-term window bridge (open) reads the two-defect corner/straddle
 residue past the proved shell and the g2_divergence coset-minimum
-center gate as one 4-term S-unit family on the shared conductors, with
-the fence-posts transported both ways (the sign wall against the twin
-split, shape uniqueness against corner confinement) and the recorded
+center gate as one S-unit divisibility family on the shared conductors
+(the two-defect frontier door records the fixed-coefficient 4-term
+S-unit premise as unsupported: the collapsed object is a three-monomial
+integer with a moving quotient), with the fence-posts transported both
+ways (the sign wall against the twin split, the unwindowed-form failure
+against corner confinement) and the recorded
 upgrade an exact dictionary at j = 7/8 checked against the windowed
 table. The one-instrument composition (open) consumes the bridge as
 one of four recorded links -- with L337's transport law, L184's

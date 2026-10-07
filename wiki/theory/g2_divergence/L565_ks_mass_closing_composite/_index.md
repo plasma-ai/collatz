@@ -58,7 +58,7 @@ depends_on:
   - L330
   - L343
 created: 2026-07-27T12:52:50Z
-updated: 2026-10-07T22:11:43Z
+updated: 2026-10-07T22:39:59Z
 ---
 
 # theory/g2_divergence/L565_ks_mass_closing_composite
@@ -169,9 +169,10 @@ non-dipping filter excludes nothing at any enumerated level (the operational
 corridor class coincides with the unfiltered class there, proven by
 exhaustive enumeration at the even levels j = 16-30, where the display fails
 at every enumerated level with 25-40% violation share), while the asymptotic
-corridor restriction itself is untestable by any feasible census — the census
-decides the display question on the operational class and cannot engage the
-corridor hypothesis beyond it.
+corridor restriction itself is not engaged by the enumerated levels (the
+first possible exclusion is projected near j ~ 44-46, a display, and no
+theorem shows that no feasible census could reach it) — the census decides
+the display question on the operational class only.
 
 This high-chain residue is distinct from the narrow **threshold sliver**
 `Theta_eps(j)<gap<g*(j)` recorded on the route: that threshold sliver has a

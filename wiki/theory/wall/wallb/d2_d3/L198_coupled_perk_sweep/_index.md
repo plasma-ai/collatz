@@ -66,7 +66,7 @@ status: proved
 tier: 0
 depends_on: [L196, L200, L195]
 created: 2026-07-24T03:40:00Z
-updated: 2026-10-07T20:39:11Z
+updated: 2026-10-07T22:44:57Z
 ---
 
 # theory/wall/wallb/d2_d3/L198_coupled_perk_sweep
@@ -168,8 +168,7 @@ and its audit files the c = 1/2 consumption of L196 (tier 0) as the
 edge on which the row's (e) audit does not pass at the current
 ledger, and files the "(L301)" citation as a second such edge under
 the stricter reading. No promotion ceremony was executed for
-this row; tier is 0 as filed: authored here; verification
-ceremonies belong to the area manager. On 2026-10-07 the
+this row; tier is 0 as filed: authored here. On 2026-10-07 the
 statement's "(L301)" gloss was marked refuted as stated and pointed
 to its successor L558's part (ii), and its F-D2-1 provenance gloss
 was corrected to say the ruling's text is not held; the mathematics

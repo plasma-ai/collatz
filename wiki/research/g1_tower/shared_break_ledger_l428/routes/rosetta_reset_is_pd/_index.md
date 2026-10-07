@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T20:10:00Z
-updated: 2026-10-07T21:17:26Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/rosetta_reset_is_pd
@@ -24,7 +24,9 @@ updated: 2026-10-07T21:17:26Z
 (probe.py), the L305/L241 index-conversion join (join_probe.py), the
 spacing law and exchange bracket (spacing_probe.py), the written
 two-line proof and join derivation (proof_and_join_audit.md), and
-the bounded runner (RERUN.sh; a fresh run ends PASS).
+the bounded runner for the biconditional and join (RERUN.sh; a fresh
+run ends PASS); spacing_probe.py is not in the runner, and its
+command line (--seed-max, --step-cap, --V-max) is not recorded.
 
 ***
 

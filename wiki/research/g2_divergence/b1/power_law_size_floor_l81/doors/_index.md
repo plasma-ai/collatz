@@ -4,13 +4,14 @@ desc: |
   Doors of L81: the open theta_ladder (raise the floor exponent by
   consuming sharper root-uniform floors through the floor-agnostic
   mod-3 bridge; first rung materialized as L104) and the open
-  density_clash (the theta -> 1 terminal target, with its two
-  fences -- covariance and the two-track witness -- and the named
+  density_clash (the theta -> 1 terminal target, which also needs a
+  density ceiling on B that is itself open, with its two fences --
+  covariance and the two-track witness -- and the named
   excursion-control invariant candidate).
 tags: []
 sources: []
 created: 2026-07-23T20:57:32Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T22:30:47Z
 ---
 
 # research/g2_divergence/b1/power_law_size_floor_l81/doors
@@ -35,6 +36,7 @@ L104 at theta = 27/64.
 
 Two open doors: the theta_ladder (raise the exponent through the
 floor-agnostic bridge -- its first rung already graduated to L104)
-and the density_clash (the theta -> 1 terminal target, carrying the
-two fences that tell an entrant which input grades are known
-insufficient).
+and the density_clash (the theta -> 1 terminal target, which closes
+only when paired with a density ceiling on B that is itself open,
+carrying the two fences that tell an entrant which input grades are
+known insufficient).

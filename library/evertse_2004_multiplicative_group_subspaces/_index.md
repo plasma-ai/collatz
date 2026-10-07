@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:15:07Z
-updated: 2026-10-07T19:29:42Z
+updated: 2026-10-07T22:29:00Z
 ---
 
 # Evertse (2004): group solutions in a small number of subspaces
@@ -91,9 +91,9 @@ ESS count, reconciles the formula with the Annals primary, discloses the (1.3)
 index-set seam (the carrier prints {1, ..., r} where ESS and the row require
 {1, ..., n}), takes its nondegeneracy convention from the primary alone,
 records the Győry–Stewart–Tijdeman–Evertse lower bound as its second novelty
-fence, and names Rémond's bound without importing it (L611 calls it
-sharper; the print does not, and the bound is weaker than the ESS count at
-every n ≥ 3, as the carried-count-bounds page shows);
+fence, and names Rémond's bound without importing it, placing it on page 2
+and noting that it is weaker than the ESS count at every n ≥ 3, as the
+carried-count-bounds page also shows;
 [[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/_index|L611's
 evidence]] and
 [[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/_index|its
@@ -119,10 +119,9 @@ Against the print, all four carried passages match the arXiv copy. Display
 L611 discloses is real; the ESS exponent (6n)^{3n}(r+1), Rémond's exponent
 n^{4n^2}(r+1), and the lower bound e^{2r^{1/2}(log r)^{-1/2}} for a rank-r
 subgroup of (Q*)^n read as L611 states them; the field convention is "a
-field of characteristic 0", as L611's remark says. One page detail: L611
-places Rémond's bound "on the same page" as the lower bound within pages
-2–3; Rémond's sentence is on page 2 and the lower bound on page 3. Whether
-the journal version corrects (1.3) is not known.
+field of characteristic 0", as L611's remark says. Rémond's sentence is on
+page 2, where L611 places it, and the lower bound on page 3. Whether the
+journal version corrects (1.3) is not known.
 
 **Read status: claims checked.** Pages 1–3 were read clause by clause on the
 page images and text layer of the arXiv v1 copy: the definition of rank,

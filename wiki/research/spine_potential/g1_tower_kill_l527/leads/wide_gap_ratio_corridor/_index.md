@@ -14,7 +14,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-31T11:35:00Z
-updated: 2026-10-07T21:07:06Z
+updated: 2026-10-07T22:34:53Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/wide_gap_ratio_corridor
@@ -36,7 +36,9 @@ the advertised geometric blind-spot claim. The obstruction below is a theorem
 about block schedules, not a prose judgment. On 2026-10-07 the displayed
 definition of `H_i` was corrected to `Σ_{j≤i}E_j`, the convention the table
 and the retained driver use (it had read `1 + Σ_{j≤i}E_j`, which counts
-`E_0 = 1` twice); the asymptotics are unchanged.
+`E_0 = 1` twice); the asymptotics are unchanged. On the same date the
+Boundary was corrected: it had listed geometric depth growth beyond `5/3`
+as a required ingredient, but the sign analysis never uses `R > 5/3`.
 
 ## The advertised claim, and the index error that produced it
 
@@ -137,8 +139,13 @@ from the conflated cone.
 
 ## Boundary
 
-A successor enemy must abandon at least one ingredient used above: geometric
-depth growth beyond `5/3`, nonnegative asymptotic gap ratio, DIV* (which bounds
-`H_i`), or the prior-sum carrying index. Irregular schedules for which `d_i/A_i`
-has no positive lower limit are **not** covered. Reopening condition: exhibit a
-schedule violating one of those four.
+A successor enemy must abandon at least one ingredient used above: attained
+geometric limits `d_{i+1}/d_i → R > 1` and `g_i/d_i → β`, the face
+`R + β > log₂3`, DIV* (`β < log₂3 − 1`, which bounds `H_i`), or the prior-sum
+carrying index. The bound `R > 5/3` is the survey's parametrization, not an
+ingredient: the sign `R + β − log₂3` fires on `R < 5/3` cells of that region
+too, as
+[[research/spine_potential/g1_tower_kill_l527/leads/wedge_interior_height_kill/_index|wedge_interior_height_kill]]
+records. Irregular schedules for which `d_i/A_i` has no positive lower limit
+are **not** covered. Reopening condition: exhibit a schedule violating one of
+those four.

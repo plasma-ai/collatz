@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: [L17, L18, L138]
 created: 2026-07-23T17:30:00Z
-updated: 2026-10-07T19:37:53Z
+updated: 2026-10-07T22:42:29Z
 ---
 
 # theory/models_computation/L139_tie_forcing_theorem
@@ -94,9 +94,10 @@ runs the kill
 through its absorption lemma to empty the finite-bank threshold
 shapes, and
 [[theory/models_computation/L137_macro_step_cone/_index|L137]]'s
-j%16 grid pair is decided by Corollary S through
+j%16 grid cell on D is decided by Corollary S through
 [[theory/models_computation/L138_ms_localization_theorem/_index|L138]]
-where the direct LP route was out of reach.
+where its committed certificates carry no direct LP dual (the D' cell
+by L138's D' corollary).
 
 **Conventions.** The map convention is the shortcut map T
 throughout. "Weakly/strictly T-monotone" and "eventually
@@ -152,7 +153,7 @@ and the recorded dependence is the context that makes Corollary MS meaningful
 through [[theory/models_computation/L138_ms_localization_theorem/_index|L138]]). This
 filing carries the tightened scoping: depends_on lists L17, L18, and L138, with
 only Corollary MS load-bearing on any of them. The sign of the additive constant
-enters the mechanism exactly once (the -1 self-loop, Step 3 of the proof); for
+enters the mechanism exactly once (the -1 self-loop, Step 1 of the proof); for
 the 3n-1 rig's shortcut the self-loop sits at +1 and the identical argument runs
 with +1 in place of -1 — the evidence's sign probe pins this. Author-recorded
 at tier 0. An independent fresh-context refutation review is described here as

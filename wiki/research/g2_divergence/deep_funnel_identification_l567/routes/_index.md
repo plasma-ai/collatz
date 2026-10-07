@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/deep_funnel_identification_l567/routes
@@ -19,8 +19,8 @@ offset-windowed <2>-coset events at reduced S-unit conductors
 d_P = |2^{A_P} - 3^{|P|}|/gcd — discharges the funnel weld's
 naming debt on every non-degenerate stratum; the degenerate
 fibers d_P = 1 are exactly the realized-cycle words of both
-signs, which is why conductor transport from 3^{2k_1} was
-structurally empty. Lead language throughout.
+signs, which is why conductor transport from 3^{2k_1} reaches
+no K >= 1 conductor. Lead language throughout.
 
 ***
 

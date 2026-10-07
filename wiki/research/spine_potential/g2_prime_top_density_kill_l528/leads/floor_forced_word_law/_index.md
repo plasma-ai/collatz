@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T07:00:00Z
-updated: 2026-10-07T20:32:41Z
+updated: 2026-10-07T22:35:47Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law
@@ -203,10 +203,12 @@ In particular, the target-`1/2` adaptive word on `even_bank_ledger_cap` is
 orbit-unrealizable by a divergent positive orbit. Conditional on the tier-0
 candidate proof of
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/near_critical_sparse_selection_fence/_index|near_critical_sparse_selection_fence]],
-every Family-N word of its band sub-family (`G_n ≡ 0`, `Δ_0 ≥ 7`) — the
-members for which that page proves a divergent ledger series for every `n` —
-is likewise orbit-unrealizable. On the two-letter family the page asserts no
-all-`n` statement, so no exclusion is claimed there. Both grammars remain
+every Family-N word of its band construction (`G_n ≡ 0`, `Δ_0 ≥ 7`, and each
+`L_n` the band lemma's choice) — the words for which that page proves a
+divergent ledger series — is likewise orbit-unrealizable. Other `L_n` choices
+on `G_n ≡ 0` are not covered (constant `L_n = 1` gives a convergent series),
+and on the two-letter family the page asserts no all-`n` statement, so no
+exclusion is claimed there. Both grammars remain
 valid ledger countermodels.
 
 ## The moved corner has an all-step grammar witness

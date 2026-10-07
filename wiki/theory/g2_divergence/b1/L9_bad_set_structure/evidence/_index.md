@@ -4,12 +4,13 @@ desc: |
   Machine evidence for L9: exact C/T orbit interleaving (the bridge
   in its strongest form), the Syr bridge on odds, orbit-minimum
   agreement, forward-closure invariance, trivial-cycle exhibits,
-  small-scale floor consistency, and the full (a)/(c)/(d) structure
-  theory exercised on the inhabited 3n-1 cousin.
+  small-scale floor consistency, and the cyclic face of the
+  (a)/(c)/(d) structure theory exercised on the inhabited 3n-1
+  cousin.
 tags: []
 sources: []
 created: 2026-07-23T20:08:59Z
-updated: 2026-10-07T20:42:24Z
+updated: 2026-10-07T22:40:37Z
 ---
 
 # theory/g2_divergence/b1/L9_bad_set_structure/evidence
@@ -37,10 +38,11 @@ contains-1 agreement, and orbit-minimum agreement all follow); the Syr
 bridge on odds (Syr-orbit = odd T-orbit values, in order); the trivial
 cycles 1 -> 4 -> 2 -> 1 (C) and 1 -> 2 -> 1 (T); small-scale floor
 consistency (every n <= N reaches 1 under C -- consistency with the
-cited verification, never a re-run of it); and the (a)/(c)/(d)
-structure theory on the 3n-1 cousin, where the bad-set analog is
-genuinely inhabited: every orbit resolves, bad elements exist (5, 17
-and their trees), the reaches-1 flag is orbit-invariant with both flag
-values present, and every bad element is eventually periodic with a
-cycle avoiding 1 that stays bad, attains its orbit minimum m, and
-never dips below m from m onward.
+cited verification, never a re-run of it); and the cyclic face of the
+(a)/(c)/(d) structure theory on the 3n-1 cousin, where the bad-set
+analog is genuinely inhabited: every orbit resolves, bad elements exist
+(5, 17 and their trees), the reaches-1 flag is orbit-invariant with
+both flag values present, and every bad element is eventually periodic
+with a cycle avoiding 1 that stays bad, attains its orbit minimum m,
+and never dips below m from m onward. No divergent element, no S_V set
+and no predecessor-tree union identity is checked there.

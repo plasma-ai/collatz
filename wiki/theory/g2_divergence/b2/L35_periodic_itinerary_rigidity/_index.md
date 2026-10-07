@@ -44,7 +44,7 @@ depends_on:
   - L33
   - L34
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:39:57Z
 ---
 
 # theory/g2_divergence/b2/L35_periodic_itinerary_rigidity
@@ -133,8 +133,9 @@ ghost]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md). The two open
-doors (Q1, Q5) are the claim's live frontier, both sign-sensitive by
-design. The claim is recorded by its author (tier 0). This card
+doors (Q1, Q5) are the claim's live frontier: Q5 is sign-sensitive by
+design, and a no on Q1 must consume 2-adic affine integrality or more,
+by (iii). The claim is recorded by its author (tier 0). This card
 describes a fresh-context refutation review -- the filed (i)/(ii)/(iii)
 audited as a faithful expansion of the row of record (the satisfiability
 phrasing MORE careful than the row's compression; the historic

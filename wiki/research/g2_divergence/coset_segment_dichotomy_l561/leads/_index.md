@@ -13,16 +13,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T21:27:21Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/coset_segment_dichotomy_l561/leads
 
 [[research/g2_divergence/coset_segment_dichotomy_l561/_index|..]]
 
-[[research/g2_divergence/coset_segment_dichotomy_l561/leads/character_sum_long_window_law/_index|character_sum_long_window_law/]]: Open lead (literature): the Konyagin--Shparlinski tract's
-character-sum bounds for exponential functions at prime-power
-moduli -- q = 3^n with 2 a primitive root the strongest case --
+[[research/g2_divergence/coset_segment_dichotomy_l561/leads/character_sum_long_window_law/_index|character_sum_long_window_law/]]: Open lead (literature): Korobov's (1972) bounds for exponential
+functions at prime-power moduli q = p^alpha, restated by
+Shparlinski (2014) -- here q = 3^n with 2 a primitive root --
 force equidistribution of windowed segments of L561's
 inverse-cube orbit once the window length passes an explicit
 power of the order, so the windowed minimum goes small above

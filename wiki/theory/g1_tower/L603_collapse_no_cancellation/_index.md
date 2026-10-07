@@ -101,7 +101,7 @@ status: proved
 tier: 0
 depends_on: [L601]
 created: 2026-07-31T15:10:00Z
-updated: 2026-10-07T20:21:10Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g1_tower/L603_collapse_no_cancellation
@@ -109,12 +109,14 @@ updated: 2026-10-07T20:21:10Z
 [[theory/g1_tower/_index|..]]
 
 [[theory/g1_tower/L603_collapse_no_cancellation/evidence/_index|evidence/]]: The no-cancellation structural sweep, run from its home in the
-source lead's evidence: the theorem's two structural steps and the
-aggregated-orbit nonvanishing swept exhaustively over K <= 3,
-slopes 0..3, intercepts 1..3 — 2,958,876 schedules, 0 orbit-span
-violations, 0 repeated 3-adic valuations inside a level, 0
-vanishing aggregated orbits. main.py runs the sweep and asserts
-its all-green closing line.
+source lead's evidence: the orbit-span step, pairwise distinct
+per-residue 3-adic valuations inside a level (a step of the refuted
+v_3 proof) and the aggregated-orbit nonvanishing swept exhaustively
+over K <= 3, slopes 0..3, intercepts 1..3 — 2,958,876 schedules, 0
+orbit-span violations, 0 repeated 3-adic valuations inside a level,
+0 vanishing aggregated orbits; it does not check the replacement
+proof's 2-adic face order or two-level extrema. main.py runs the
+sweep and asserts its all-green closing line.
 
 ***
 

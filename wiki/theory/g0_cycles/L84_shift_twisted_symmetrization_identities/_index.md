@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:05:00Z
-updated: 2026-10-07T20:08:11Z
+updated: 2026-10-07T22:39:10Z
 ---
 
 # theory/g0_cycles/L84_shift_twisted_symmetrization_identities
@@ -129,8 +129,8 @@ commutative ring through the group-ring reading. Open work lives
 downstream: short-window bounds for P_L(c) (the localized analytic gap
 above), and the two-shift refinement in
 [[theory/g0_cycles/L85_two_shift_normal_form/_index|L85]].
-Author-recorded (tier 0): no independent verification record (revision,
-scope, verdict) is retained under `evidence/verify/`; the standing rests
+Author-recorded (tier 0): no independent verification record (subject
+paths, date, scope, verdict) is retained under `evidence/verify/`; the standing rests
 on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
@@ -144,7 +144,7 @@ excluding nothing itself]].
   inclusion-exclusion, valid over any commutative ring; machine
   evidence green with both avoider branches witnessed.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths,
+  verification contract, with its report (subject paths, date, scope,
   verdict) and a distinct grader's grade retained under
   `evidence/verify/`.
 - [ ] The localized analytic gap: nontrivial bounds for P_L(c) with

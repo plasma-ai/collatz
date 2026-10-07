@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Exact arithmetic evidence for L539's finite-checkable displays.
 
-Registry row L390 supplies, at recorded standing, the actual chain-suffix
-visit cap ``2^(0.9501 j + o(j))`` and the classification of window classes.
+L539's statement quotes, at author-recorded standing, the chain-suffix visit
+cap ``2^(0.9501 j + o(j))`` and the classification of window classes.
 This script does NOT reconstruct either assertion.  It checks the arithmetic
 that the filed card uses once that cap is named:
 
@@ -19,7 +19,7 @@ that the filed card uses once that cap is named:
 
 Every verdict path uses integers or ``Fraction``.  Deterministic; expected
 runtime below one second.  Exit 0 means the arithmetic checks passed, not that
-the externally warranted L390 estimate was independently verified.
+the quoted visit cap was proved or independently verified.
 """
 
 from fractions import Fraction

@@ -60,7 +60,7 @@ tier: 0
 depends_on:
   - L9
 created: 2026-07-23T21:12:00Z
-updated: 2026-10-07T19:32:51Z
+updated: 2026-10-07T22:40:16Z
 ---
 
 # theory/g2_divergence/b1/L83_asymptotic_size_floor
@@ -85,9 +85,11 @@ Thm 6.1 threshold, numeric-LP feasible point, conditional B-side).
 
 **Significance.** This is the strongest exponent on record in this corpus for
 the "nonempty B is large" shape: 0.84, against the fully in-corpus,
-exact-certified 9/40 of [[theory/g2_divergence/b1/L81_power_law_size_floor/_index|L81]]
-and 27/64 of [[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104]]. The
-two families are complementary, not competing: L81/L104 buy certified constants,
+exact-certified 9/40 of [[theory/g2_divergence/b1/L81_power_law_size_floor/_index|L81]],
+27/64 of [[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104]], 149/256
+of [[theory/g2_divergence/b1/L190_b_floor_theta3/_index|L190]] and 41/64 of
+[[theory/g2_divergence/b1/L191_b_floor_theta4/_index|L191]]. The two families are
+complementary, not competing: the in-corpus rungs buy certified constants,
 C-native counting, cycle-root inclusiveness, and all-real-x effectivity at a
 modest exponent; L83 buys the record literature exponent at the honest price
 named in the statement -- T-count bridging, an ineffective threshold in general,
@@ -205,10 +207,10 @@ inequalities on the +1 tree). So the claim inherits its
 covariant counting, the literature bound rides on genuine +1
 structure.
 
-**Stakes.** The gap between the in-corpus certified 27/64 of
-[[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104]] and the literature
+**Stakes.** The gap between the in-corpus certified 41/64 of
+[[theory/g2_divergence/b1/L191_b_floor_theta4/_index|L191]] and the literature
 0.84 here is the concrete measure of what exact certification forgoes; the
-exponent-raising route (K-L's own k-ladder: gamma_3 ~ 0.61 already at k = 3) is
+exponent-raising route (K-L's own k-ladder: gamma_4 ~ 0.689 at k = 4) is
 recorded on
 [[research/g2_divergence/b1/power_law_size_floor_l81/doors/theta_ladder/_index|L81's
 theta_ladder door]], which this claim's ladder table makes concrete.
@@ -269,7 +271,10 @@ numeric-computation attribution supporting the provenance flag -- that
 failed to refute the claim. No harness keeper was flagged: the audit is
 process, and the filed evidence already covers the arithmetic side
 exhaustively. No record of that review (paths, date, scope, verdict, grade)
-is retained under `evidence/verify/`, so it confers no tier.
+is retained under `evidence/verify/`, so it confers no tier. On 2026-10-07
+the Significance, Stakes and Next items were corrected: they had measured the
+certified in-corpus floor at L104's 27/64 (it is L191's 41/64) and had named a
+published k = 11 feasible point that the paper does not print.
 
 ## Roadmap
 
@@ -291,12 +296,15 @@ into the standing prose. The verification record and the doors:
 
 **Next:**
 
-1. Certify a low LP rung first (k = 2 or 3): far smaller than k = 11
-   and a k = 3 certificate already gives (c) a certified variant
-   beating L104's 27/64 (exact_lp_certification).
-2. Re-certify k = 11 via a rational perturbation of the published
-   point, keeping the exponent arbitrarily close to 0.84175
-   (exact_lp_certification).
+1. Certify a low LP rung first: k = 2 or 3 is far smaller than
+   k = 11 but its exponent (gamma_3 ~ 0.6113) falls below L191's
+   certified 41/64, which needs no divergence hypothesis, so it
+   tests the method only; the least rung beating 41/64 is k = 4
+   (gamma_4 ~ 0.6891) (exact_lp_certification).
+2. Re-certify k = 11 by finding and verifying an exact rational
+   feasible point at a lambda' slightly below 1.7922310 (the paper
+   prints no feasible vector), keeping the exponent arbitrarily
+   close to 0.84175 (exact_lp_certification).
 3. If an effective cycle-root-inclusive floor is raised toward 0.84
    on L81's theta_ladder, substitute it into Step 5 to close the
    B_cyc branch (cycle_root_effective_branch).

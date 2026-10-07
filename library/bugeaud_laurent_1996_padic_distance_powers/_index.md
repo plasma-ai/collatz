@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:25:16Z
+updated: 2026-10-07T22:28:38Z
 ---
 
 # Bugeaud–Laurent (1996): Minoration effective de la distance p-adique entre puissances de nombres algébriques
@@ -72,4 +72,4 @@ names no supplier.
 
 Read status: claims checked — Theorem 3 (with Corollary 1) transcribed hypothesis by hypothesis by L591's import row, section C: v(p) = 1, alpha_1, alpha_2 algebraic p-adic units, b_1, b_2 positive integers, log A_i >= max{h(alpha_i), log p / D}, b' = b_1/(D log A_2) + b_2/(D log A_1), g the least exponent making both alpha_i^g principal units, multiplicative independence — specialized source-literally at (p, alpha_1, alpha_2, b_1, b_2) = (2, 3, 1/m, d, 1) to the display (C.2), the dependent face m = 3^r closed exactly by LTE (C.3); the held copy is the source L591 read. Consumed as published, proof not verified (L591: Theorem (C.1) is "not 'verified' by the finite evidence"; the evidence checks the transcription, specialization algebra, and negative controls only). Further consumers ride L591's interface: L580's two_completion_bank_pinch lead (the specialization audited by its fresh-context verifier), L568's gap_cost_dlog_law lead, and L528's f1_endclass_two_log_floor route (Corollary 1).
 
-Disclosure: on 2026-10-07 the digest's description of Theorem 3's bound was corrected from "24 p/(log p)^2 quadratic" to the print's prefactor 24 p g / ((p - 1)(log p)^4) with a squared logarithmic max term (page 4); Theorem 3's statement on the result page was unchanged, and the one consumer repeating the former shape, L75's bhv_primitive_ladder door, was corrected the same day.
+Disclosure: on 2026-10-07 the digest's description of Theorem 3's bound was corrected from "24 p/(log p)^2 quadratic" to the print's prefactor 24 p g / ((p - 1)(log p)^4) with a squared logarithmic max term (page 4); Theorem 3's statement on the result page was unchanged, and the two consumers that had repeated the former shape, L75's bhv_primitive_ladder door and L219's chim_wild_prime_cap lead, were corrected the same day and state the print's shape.

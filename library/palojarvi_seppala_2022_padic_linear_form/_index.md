@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:39:04Z
+updated: 2026-10-07T22:28:32Z
 ---
 
 # Palojärvi–Seppälä (2022): A p-adic lower bound for a linear form in logarithms
@@ -65,8 +65,8 @@ Read status: the main p-adic lower bound remains **unread**. The existing
 source-use record identifies it as unconsumed: L75's bhv-primitive-ladder door
 names Bugeaud–Laurent's and Yu's bounds, L591's import row lists this paper as
 a bench without substituting it for its inputs, and L219's chim_wild_prime_cap
-lead names it as a benchmark for the Bugeaud–Laurent constants the lead
-proposes to extract. The
+lead names it as a benchmark for the constants C(p) the lead proposes to
+extract from Chim's Theorem 2.1. The
 [[../wiki/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy route]]
 cites its Theorem A.2 at tier 0 as one of two transcriptions of Yu's 2007
 bound, reading the statement itself on the Yu (2007) card; no claim

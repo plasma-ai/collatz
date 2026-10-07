@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T19:38:08Z
+updated: 2026-10-07T22:28:32Z
 ---
 
 # Morse–Hedlund (1940): Sturmian trajectories
@@ -257,8 +257,8 @@ window n + q_{m+1} + q_m − 1 for every word of the same angle (Theorem
 [[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_proof|L346's proof]]
 cites the classification (a balanced word is ultimately periodic or
 Sturmian; skew words are ultimately periodic) to "Morse–Hedlund /
-Coven–Hedlund" with Lothaire as its "e.g." carrier — here the
-trichotomy of § 3 with Theorems 3.1–3.3 and, for one-sided words,
+Coven–Hedlund", with Lothaire's Theorem 2.1.5 as the textbook form —
+here the trichotomy of § 3 with Theorems 3.1–3.3 and, for one-sided words,
 Theorems 6.2–6.4, "skew" being this paper's own term (page 8);
 [[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]] flags the
 same import as a literature import.

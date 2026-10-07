@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T06:10:00Z
-updated: 2026-10-07T21:18:08Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/separator_program
@@ -22,8 +22,9 @@ updated: 2026-10-07T21:18:08Z
 [[research/spine_potential/g1_tower_kill_l527/routes/_index|..]]
 
 [[research/spine_potential/g1_tower_kill_l527/routes/separator_program/evidence/_index|evidence/]]: Exact-integer probe of the window-local normal form: NF1/NF2 and
-the L577(E) consistency checks over certified shortcut orbits
-(disjoint seed ranges), zero exceptions; stdlib only, exit 0 = green.
+the L577(E) consistency checks over the certified shortcut orbits of
+seeds 3001-6000 (2,000 steps each), plus the exhaustive connector
+gadget check, zero exceptions; stdlib only, exit 0 = green.
 
 ***
 

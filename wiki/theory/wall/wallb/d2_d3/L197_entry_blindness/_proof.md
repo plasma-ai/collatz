@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:05:00Z
-updated: 2026-07-24T03:05:00Z
+updated: 2026-10-07T22:43:23Z
 ---
 
 # Proof of L197
@@ -143,7 +143,9 @@ scale — a schedule constant on that fiber cannot escape a kill
 that lives inside it. A repaired self-referential schedule must
 read the WINDOW'S data — the path potential ahead of the start,
 not the potential at it — which is adaptive/lookahead scheduling,
-the shape walled at L167 for fixed atoms: any such registration
-must confront the alias-wall statement before it can be admitted.
+the shape walled at L167 for fixed atoms (its prose-level
+Proposition 2, adaptive window length, for windows k(x) <= K_max):
+any such registration must confront that proposition before it can
+be admitted.
 That routing, not a new schedule, is the constructive content of
 this post-mortem.

@@ -8,14 +8,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:39Z
-updated: 2026-10-07T21:34:58Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall/wallb/d1/recert_quantum_l296/doors
 
 [[research/wall/wallb/d1/recert_quantum_l296/_index|..]]
 
-[[research/wall/wallb/d1/recert_quantum_l296/doors/corridor_floor_cell/_index|corridor_floor_cell/]]: Open door: the corridor floor cell (17, 27). It survives this
+[[research/wall/wallb/d1/recert_quantum_l296/doors/corridor_floor_cell/_index|corridor_floor_cell/]]: Closed door: the corridor floor cell (17, 27). It survives this
 claim's exact arithmetic — 124^17 >= 41^17 2^27 with the ramp
 tight at 51 = 51 — and the survivor ladder above it is sparse.
 Whether a funded integral realizer inhabits the floor is not

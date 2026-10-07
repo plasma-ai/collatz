@@ -6,13 +6,14 @@ desc: |
   arithmetic wall of the schema-v2 reduction. Congruence-based
   give-back discharges are killed within the finite-residue fragment
   (L39) and the parametric give-back case is closed at the capstone
-  (L62); a density-floor route is conditional on L31; genuinely new
+  (L62); L39 also kills prefix-density discharges for the give-back
+  rule in that fragment, conditionally on L31; genuinely new
   arithmetic remains open.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T12:30:00Z
-updated: 2026-10-07T21:04:28Z
+updated: 2026-10-07T22:36:03Z
 ---
 
 # research/spine_potential/schema_v2_reduction_l38/doors/firing_wall
@@ -53,9 +54,12 @@ stands against each:
   families, and history-reading rules against per-member-bounded
   families, the latter genuine by the convention settlement (L38's
   _proof.md Remark 4) -- owned by L62's ledger, not this door.
-- *Density-floor discharges.* Deriving (O1) from a positive lower
-  density of firing points is conditional on L31 and inherits its
-  standing; it is an import, not a route this claim can close.
+- *Density-floor discharges.* For the give-back rule within the
+  finite-residue fragment, L39 also kills discharges by prefix-density
+  input, but that half of its kill is conditional on L31 and inherits
+  its standing: both shadow cycles' block densities lie inside L31's
+  divergence window, so no density floor excludes the shadow prefixes.
+  The density envelope is an import, not a route this claim can close.
 - *New arithmetic.* A discharge that reads neither congruences nor
   density -- for instance, exact-covering systems over symbol space,
   or transcendence-flavored input on the orbit's 2-adic expansion --

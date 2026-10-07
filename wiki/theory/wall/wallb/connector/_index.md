@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:24:20Z
-updated: 2026-10-07T22:12:43Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/wall/wallb/connector
@@ -30,11 +30,11 @@ result; map: T.
 admitted pair s5. Corridor entries are pre-paid at slope
 2 beta_7 along the whole approach (the ramp), pre-payments are
 value-funded (the ceiling), and residency depth is invisible to
-every fixed integer shift (constancy at the residency ladder):
-s5 taxes entries, not residency. The residency reader is the
-cell core's own rational shift, a countdown; 27/17 is the
-canonical pivot separating L3 from c. Open program result;
-map: T.
+every fixed integer shift at the (19, 30) residency ladder (the
+one ladder machine-run): s5 taxes entries, not residency. The
+residency reader is the cell core's own rational shift, a
+countdown; 27/17 is the canonical pivot separating L3 from c.
+Open program result; map: T.
 
 [[theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law/_index|L332_theorem_aw_anchored_depth_law/]]: L332 (THEOREM AW, the anchored depth law): at every K-local
 Phi-anchor of depth d >= 2 (x_p >= 13, K >= p + d - 1) the climb

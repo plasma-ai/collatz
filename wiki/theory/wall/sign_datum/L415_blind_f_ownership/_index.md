@@ -13,8 +13,8 @@ sources: []
 id: L415
 statement: |
   Setting as in L159: the sign-datum fragment language; A0 =
-  L159's A0 extended by the exponent quantifier, as L159's
-  prop3_below_induction door reads it, with no exponent-inventory
+  L159's A0 (per-instance congruence arithmetic on closed
+  numerals), with no exponent quantifier and no exponent-inventory
   induction; Blind_F = the committed sign-blind class data of the
   rowed families; Port_d(F) = the port package at generation depth
   d, Port_inf(F) = all depths; S_att(M_{3,+1}) the universal
@@ -48,7 +48,7 @@ status: open
 depends_on:
   - L159
 created: 2026-07-24T12:02:00Z
-updated: 2026-10-07T21:49:33Z
+updated: 2026-10-07T22:50:01Z
 ---
 
 # theory/wall/sign_datum/L415_blind_f_ownership
@@ -116,14 +116,19 @@ On 2026-10-07 the
 statement's A0 gloss was corrected from the exponent quantifier
 attributed to L159 to L159's A0 extended by the exponent quantifier
 as the prop3_below_induction door reads it (L159's statement,
-REFERENCE FRAGMENTS, has no quantifier over exponents; the door's
-proposition paragraph supplies the quantifier), and its map was
+REFERENCE FRAGMENTS, has no quantifier over exponents), and its map was
 corrected from families and port packages per L159's statement to
 the families as pinned in
 [[theory/wall/wallk/L158_two_adic_datum_entailed/_index|L158]] (V3)
 and Blind_F and port packages per
 [[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]]
-clause (III).
+clause (III). On 2026-10-07 the statement's A0 gloss was corrected
+again, from L159's A0 extended by the exponent quantifier as the
+prop3_below_induction door reads it to L159's A0 itself, with no
+exponent quantifier and no exponent-inventory induction, as L159's
+statement (REFERENCE FRAGMENTS) and the door's desc and proposition
+paragraph state it; clause (i) so read is no stronger than before,
+since a model of the extended A0 is a model of L159's A0.
 
 ## Roadmap
 

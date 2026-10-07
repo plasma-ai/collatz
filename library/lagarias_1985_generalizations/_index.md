@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T19:33:06Z
+updated: 2026-10-07T22:30:46Z
 ---
 
 # The 3x+1 Problem and Its Generalizations
@@ -110,9 +110,10 @@ cites Theorem E as the one published per-class cap that spares the class
 minimum, and pairs it with the observation that a fixed integer is the
 least element of its own prefix class once the modulus exceeds it. The
 print agrees on both points (the exception is exactly n_0(v), the least
-element of S(v) in [0, 2^k)); the lead's paraphrase leaves the k ≥ k_0
-threshold and the sketch-level proof implicit, and it reads the stopping
-time conclusion as a cap, which is the lead's own gloss.
+element of S(v) in [0, 2^k)); the lead carries the k ≥ k_0 threshold
+(no value printed) and the sketch-level proof, states the stopping-time
+conclusion as printed, and marks its reading of it as a cap as its own
+gloss.
 
 **Relation (2.31) (pages 15–16).** Section 2.7 states the Divergent
 Trajectories Conjecture for T on all of Z: no integer n_0 has
@@ -194,15 +195,16 @@ consequence for integer trajectories, as the print does.
 [[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|The L172 prior_art_positioning door]]
 names the conjecture as context.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/_index|The L527 eventually_periodic_tif lead's classical-contact embargo]]
-cites the survey, with Bernstein (1994) and Bernstein–Lagarias (1996), as
-classical ground for the implication from eventually periodic parity
-vectors to rational 2-adic points and for a sign argument that the
-divergent regime yields a negative fixed point. The 1985 print states the
-first only as one inclusion of the conjecture it poses, not as a proved
-statement, and the integer statement behind it on page 18 (a divergent
-integer has no eventually periodic parity sequence) is asserted without
-proof; the pages read carry no negative-fixed-point sign argument. Whether
-the two later sources carry those steps is not checked by this card. The
+pins the implication from eventually periodic parity vectors to rational
+2-adic points to Bernstein 1994's Corollary 1 and cites this survey (page
+18) only as posing it as one inclusion of the Periodicity Conjecture,
+which matches the print: the 1985 survey states it only as one inclusion
+of the conjecture it poses, not as a proved statement, and the integer
+statement behind it on page 18 (a divergent integer has no eventually
+periodic parity sequence) is asserted without proof. The lead files the
+sign argument that the divergent regime yields a negative fixed point as
+the corpus's own L260 T2, with no printed source; the pages read here
+carry no such argument. The
 same page-18 assertion is the integer case of the statement the L172 lead
 finds proved as Corollary 2.1b of the 1990 paper, there for T on the
 odd-denominator rationals; the survey states the integer case earlier,

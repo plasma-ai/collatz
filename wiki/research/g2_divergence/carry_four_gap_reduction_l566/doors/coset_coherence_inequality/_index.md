@@ -1,17 +1,17 @@
 ---
 name: research/g2_divergence/carry_four_gap_reduction_l566/doors/coset_coherence_inequality
 desc: |
-  Open door (the DEEP residual): one coset-coherence inequality,
-  a named obligation inside L566's DEEP hypothesis -- tied to the
-  windowed coset-minimum bound only through L567's conditional
-  transfer, not by a one-object identity. Work belongs on L568's
-  door; reading the x2-x3 coset datum is a heuristic filter, not a
-  proved design law.
+  Open door (DEEP side): the coset-coherence inequality, one named
+  obligation inside L566's DEEP hypothesis beside the inventory map
+  and the L548-to-L568 weld -- tied to the windowed coset-minimum
+  bound only through L567's conditional transfer, not by a
+  one-object identity. Work belongs on L568's door; reading the
+  x2-x3 coset datum is a heuristic filter, not a proved design law.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T20:47:18Z
+updated: 2026-10-07T22:33:10Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/doors/coset_coherence_inequality

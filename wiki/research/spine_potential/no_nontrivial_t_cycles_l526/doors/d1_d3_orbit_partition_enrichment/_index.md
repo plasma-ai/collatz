@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T13:40:00Z
-updated: 2026-10-07T20:49:06Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment
@@ -23,7 +23,7 @@ updated: 2026-10-07T20:49:06Z
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/leads/_index|leads/]]: Leads of the D1-D3 door: durable observations about the door's own
 bar and its adjudicability. One entry: the bar's clause (1)(iii)
 is not adjudicable as an extensional condition, with two proposed
-amendments for the owning program.
+amendments; the door's bar records Amendment A as taken.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/routes/_index|routes/]]: Routes of the D1-D3 door: approach-specific derivations of the
 cell's close or kill. One entry, dead: walling the cell from the

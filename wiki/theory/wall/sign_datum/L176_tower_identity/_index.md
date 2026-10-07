@@ -96,7 +96,7 @@ lean: Collatz.L176.claim
 depends_on:
   - L159
 created: 2026-07-23T20:50:00Z
-updated: 2026-10-07T20:39:10Z
+updated: 2026-10-07T22:43:31Z
 ---
 
 # theory/wall/sign_datum/L176_tower_identity
@@ -150,8 +150,9 @@ trees and proves via the shared recursion. The pure depth-r scale cut is 2^{i0}
 v_r \<= 3^{b0} N; the child-scale cut ladder of a node v records max{i : 2^i v
 \<= 3^b N} per budget b. The affine-cut families named in the verdicts are other
 areas' rows, cited in prose: the per-generation transition machinery is L133,
-the valuation-ladder language is L157's, the increment structure is L148/L149
-context.
+the increment structure is L148/L149 context; the valuation-ladder language has
+no corpus locator (L157's card, proof and evidence page name no v2(n + 1)
+ladder).
 
 **The identity.** Both clauses are one induction: the fenced generation step 3
 v_{j+1} = 2^{s_{j+1}} v_j - c drives 3^r v_r = 2^{E} N - c R(w) with the
@@ -198,7 +199,8 @@ scale-saturation boundary demonstrations); legs (iii) and (iv) are candidate
 identifications only, filed as this page's
 [[research/wall/sign_datum/tower_identity_l176/doors/face_identifications/_index|face_identifications]]
 door -- naming the candidate objects crosses no boundary, constructing the
-proofs belongs to the families' own languages (L157; L148/L149). The operational
+proofs belongs to the families' own languages (the valuation ladder, which has
+no corpus locator; L148/L149). The operational
 successor of the consumption criterion -- the machine-run battery -- is L333
 territory. What would refute this page: an arithmetic failure of the identity
 anywhere on the tree (machine-swept, both signs, and the identity is a two-line

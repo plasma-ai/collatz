@@ -5,14 +5,15 @@ desc: |
   exact linear value cone. A windowed capacity pigeonhole then forces
   positive-fraction occupancy of dyadic blocks on syndetic scales (gap at most
   4B+2). Thus plus-side in-strip finiteness follows from
-  NO-PERSISTENT-DENSITY, or the weaker NO-SYNDETIC-DENSITY. Cone and witness
-  boxes are machine-certified; both occupancy statements remain open. Tier-0
-  route material.
+  NO-PERSISTENT-DENSITY, or the weaker NO-SYNDETIC-DENSITY. The cone's
+  derivation is author-recorded; the evidence certifies the witness boxes and
+  checks the cone at every witness prefix. Both occupancy statements remain
+  open. Tier-0 route material.
 tags: []
 sources: []
 status: open
 created: 2026-07-26T09:15:00Z
-updated: 2026-10-07T21:08:14Z
+updated: 2026-10-07T22:33:06Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l416/routes/plus_side_linear_cone_occupancy

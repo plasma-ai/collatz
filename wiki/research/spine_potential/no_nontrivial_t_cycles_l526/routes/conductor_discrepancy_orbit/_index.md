@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T23:02:38Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:36:35Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/conductor_discrepancy_orbit
@@ -108,11 +108,11 @@ row 3 <= j <= 12 (each state set confirmed to be an interval, not merely of
 the right cardinality), reproduces the r = 0 kill (count 1 against the false
 prediction 2), and re-runs the full adversarial family — all 1,024 directive
 tails (a_2, ..., a_6) in {1, 2, 3, 4}^5 crossed with every available r >= 1
-row, 4,096 exact checks — with zero failures. The law's prediction
-q_r + a_{r+2} is additionally confirmed at every j = r+2 cell reached by the
-cross-cell scan recorded on the
+row, 4,096 exact checks — with zero failures. Among the ladder rows recorded
+in `evidence/orbit_probe/state_ladder.tsv`, the law's prediction
+q_r + a_{r+2} reads (5, 3) → 8, (6, 4) → 13, (7, 5) → 46, (8, 6) → 55; the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/certificate_admission_price/_index|certificate
-admission price]] lead: (5, 3) → 8, (6, 4) → 13, (7, 5) → 46, (8, 6) → 55.
+admission price]] lead records no separate scan of these cells.
 
 ## The measured compression at (j, r) = (7, 5)
 

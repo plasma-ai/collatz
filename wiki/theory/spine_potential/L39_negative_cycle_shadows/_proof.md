@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T13:00:00Z
-updated: 2026-10-07T20:37:53Z
+updated: 2026-10-07T22:42:32Z
 ---
 
 # theory/spine_potential/L39_negative_cycle_shadows/_proof
@@ -126,8 +126,9 @@ sense:
   Certifying it from congruence data is impossible (part (i): shadows are
   realized at EVERY depth, so no residue refinement excludes them -- odd-modulus
   refinements included, by the CRT half of the pigeonhole). Certifying it from
-  prefix-density data fails CONDITIONALLY on L31 (see the note below): no
-  per-window density floor exists, and both cycles' block densities -- 2/5 and
+  prefix-density data fails CONDITIONALLY on L31 (see the note below): L31's
+  envelope supplies no per-window density floor (its caveat (v)(a): it bounds
+  prefix densities only), and both cycles' block densities -- 2/5 and
   7/18 -- lie inside the divergence-compatible window [log2/log6, 1/2], so
   shadow prefixes are density-legal at every length. An (O1) proof would need a
   NEW pointwise exit bound from the shadows -- exactly the open
@@ -141,8 +142,9 @@ sense:
 7/18 values are exact (density = p/(p + sigma) per cycle, from the
 profiles that evidence leg 1 re-checks), and their window membership
 is the exact comparison 6^2 = 36 > 32 = 2^5 resp.
-6^7 = 279936 > 262144 = 2^18, but the envelope -- that no per-window
-density floor constrains divergent orbits -- is an import with L31's
+6^7 = 279936 > 262144 = 2^18, but the envelope -- the window
+[log2/log6, 1/2] on prefix densities, which by L31's caveat (v)(a)
+supplies no per-window density floor -- is an import with L31's
 standing, not this page's theorem. The claim of record carries the
 congruence half unconditionally and the density half as
 L31-conditional; every "or density input" phrasing on this page

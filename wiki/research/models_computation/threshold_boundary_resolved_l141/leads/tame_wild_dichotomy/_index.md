@@ -2,20 +2,22 @@
 name: research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy
 desc: |
   Open literature lead: the (GM) fence -- boundaries not eventually
-  per-residue polynomial for any fixed modulus -- matches Kohl's
-  published tame/wild dichotomy for residue-class-wise affine
+  per-residue polynomial for any fixed modulus -- proposed as matching
+  Kohl's published tame/wild dichotomy for residue-class-wise affine
   mappings: tame iff the power-moduli stay bounded, and Kohl 2007
   proves every surjective, non-injective rcwa mapping wild, the
-  Collatz mapping among them. A surviving MS boundary is a wild
-  object in rcwa language, so published tameness criteria are the
-  existing toolbox for the regime the corpus's fixed-modulus kills
-  leave open. Tier-0 context.
+  Collatz mapping among them. If the divide transports from moduli
+  growing under iteration to moduli growing in a boundary's keying
+  (untested, the lead's cheap kill), a surviving MS boundary is a
+  wild object, and the tameness criteria of Kohl's dissertation and
+  the RCWA theory (the 2007 paper gives none) are candidate tools for
+  the regime the fixed-modulus kills leave open. Tier-0 context.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:53:56Z
+updated: 2026-10-07T22:34:59Z
 ---
 
 # research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy
@@ -24,15 +26,18 @@ updated: 2026-10-07T20:53:56Z
 
 ***
 
-**Status: open.**
+**Status: open.** On 2026-10-07 the desc and the correspondence
+paragraph were restated as a proposed match, conditional on the
+object-class transport the upgrade condition tests.
 
 The host claim's necessity statement fences where every surviving MS
 boundary lives: (GM) -- phi not eventually per-residue polynomial
 for ANY fixed modulus -- and its (c-infinite) fence records the
 exact obstruction as BLOCKED, deliberately not a theorem. Published
-mathematics has formalized exactly this bounded-vs-growing-modulus
-divide for a closely matching object class. This entry records the
-correspondence and the toolbox it opens.
+mathematics has formalized a bounded-vs-growing-modulus
+divide for an analogous object class, whose moduli grow under
+iteration rather than in a boundary's keying. This entry records the
+proposed correspondence and the toolbox it would open.
 
 **The published dichotomy.** A residue-class-wise affine (rcwa)
 mapping of Z is affine on each residue class of some fixed modulus;
@@ -73,11 +78,13 @@ ordinal-valued primaries undecided]]. Annotation side:
 fixed-modulus per-residue polynomial family of any degrees
 represents the certificate annotations s_p, N_p]], and
 [[theory/models_computation/L127_affine_annotation_kill/_index|no
-fixed-modulus affine family does either]]. In rcwa language the
-retired side is exactly the tame side, and a surviving MS
-certificate boundary in the (GM) regime is a wild object -- so
-the tameness criteria of Kohl's dissertation and the structure theory
-of tame rcwa mappings are the existing toolbox for the regime
+fixed-modulus affine family does either]]. Read in rcwa language,
+the retired side corresponds to the tame side and a surviving MS
+certificate boundary in the (GM) regime to a wild object, provided
+the divide transports across the object-class difference the upgrade
+condition tests; if it does, the tameness criteria of Kohl's
+dissertation and the structure theory of tame rcwa mappings are
+candidate tools for the regime
 [[research/models_computation/threshold_boundary_resolved_l141/doors/seed_at_gm/_index|the
 seed_at_gm frontier door asks for routes into]].
 
@@ -104,9 +111,9 @@ wildness theorem (Theorem 2.9, page 326) and its table of examples
 (Table 1, page 327; six classifications stated without proof) against
 the held copy -- done on the card at claims-checked grade; then test
 whether tameness criteria decide any of L140's undecided boundary
-shapes -- uncapped v_2 keys, unbounded secondaries. The cheap kill is a mismatch of object classes: an
-rcwa mapping is a self-map of Z whose modulus grows in the ITERATE,
-while an MS boundary is a trajectory function phi whose modulus
+shapes -- uncapped v_2 keys, unbounded secondaries. The cheap kill
+is a mismatch of object classes: an rcwa mapping is a self-map of Z
+whose modulus grows in the ITERATE, while an MS boundary is a trajectory function phi whose modulus
 grows in the KEYING -- if the divide does not transport across that
 difference, the lead dies at the definitions and this entry says
 so.

@@ -56,7 +56,7 @@ status: proved
 tier: 0
 depends_on: [L195]
 created: 2026-07-24T02:35:00Z
-updated: 2026-10-07T20:10:20Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/wall/wallb/d2_d3/L196_four_family_farkas
@@ -69,10 +69,10 @@ uniformity in n0, the exact U_PRIMARY scope with the D_{x+2}
 counter-instantiation, and the which-wall reading.
 
 [[theory/wall/wallb/d2_d3/L196_four_family_farkas/evidence/_index|evidence/]]: Machine evidence for L196: vendored evaluator slice re-deriving the
-four family responses on grids to 2^196-2^207, the anchor equality
+four family responses on grids to 2^196-2^216, the anchor equality
 refutation, descent cp = 0 exact, the Farkas closure over symbolic
 L3-pairs at five rationals in (0, 1), and the D_{x+2}
-counter-instantiation with j >= 2 re-basing. Exact arithmetic;
+counter-instantiation with j = 2 re-basing. Exact arithmetic;
 quick = full, < 5 s.
 
 ***
@@ -113,9 +113,11 @@ positive — the family-tuned-observable failure mode whose correction
 L167's standing records (window-length-tuned forms
 u = c(x + 2^K)). Whether the
 unrestricted-U form is recoverable is the open face of this claim
-(see the door below): re-basing the jump families at j >= 2 restores
-a constant D_{x+2} read (machine-checked), and any finite U excludes
-only finitely many j, but no proof is filed. Nothing is claimed
+(see the door below): re-basing the jump-x1 family at j = 2 restores
+a constant D_{x+2} = -1 read (machine-checked at c = 1/2 on four
+members, t = 162..174), and the door's conjecture is that every
+j >= 2 does so and any finite U excludes only finitely many j, but no
+proof is filed. Nothing is claimed
 about c = 1 (the horizon schedule, whose fate is the L558/L559
 story with L247 — L301, the original horizon row, is refuted) or
 c > 1 (L200's vacuity).
@@ -132,7 +134,7 @@ evidence re-derives all four responses on grids reaching 2^196-2^216,
 asserts the anchor equality-refutation bound decreasing, the descent
 remainder cp = 0 exact, and the Farkas closure over symbolic L3-pairs
 at five rationals spanning (0, 1), plus the D_{x+2}
-counter-instantiation and its j >= 2 re-basing (< 5 s, quick and full
+counter-instantiation and its j = 2 re-basing (< 5 s, quick and full
 identical). The U_PRIMARY scoping of the statement is itself a recorded
 correction: an earlier form quantified over any
 (m, U >= {x, x+1}), broader than the committed argument, and the
@@ -150,7 +152,10 @@ checks, and the L167 erratum locator to L167's standing. On
 2^196-2^207 to 2^196-2^216 (`evidence/main.py`, the family loops at
 c = 1/2 and c = 2/3), and the proof's JUMP_X net log2-size change
 from -(k0 - 2) + L3 - 1 to -(k0 - 1) + L3 - 1 = L3 - k0 (the window
-has k0 - 1 halvings; row (4) is unchanged).
+has k0 - 1 halvings; row (4) is unchanged). On 2026-10-07 the
+re-basing fence on this page and in the proof was narrowed from
+"j >= 2" to the j = 2 instance `evidence/main.py` checks (c = 1/2,
+t = 162..174).
 
 ## Roadmap
 
@@ -160,7 +165,7 @@ has k0 - 1 halvings; row (4) is unchanged).
   load-bearing, with the D_{x+2} counter-instantiation committed.
 - [x] Evidence green: all four responses re-derived on grids to
   2^196-2^216, the closure at five rationals spanning (0, 1), the
-  j >= 2 re-basing probe; quick = full, < 5 s.
+  j = 2 re-basing probe; quick = full, < 5 s.
 - [x] Survived the batch independent fresh-context adversarial
   verification (responses and closure re-derived by hand); tier 0 as
   filed — authored here.

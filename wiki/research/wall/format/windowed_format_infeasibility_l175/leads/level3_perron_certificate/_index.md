@@ -15,7 +15,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:12:20Z
+updated: 2026-10-07T22:38:15Z
 ---
 
 # research/wall/format/windowed_format_infeasibility_l175/leads/level3_perron_certificate
@@ -40,7 +40,7 @@ anywhere in the tree" (this claim's roadmap): a feasible point at
 rational lambda' with log2 lambda' > 0.6102 bounds the published
 constant's defining expression from below, so the two-sided
 separation of consequence (iii) stands between two certificates
-instead of a certificate and a quoted six-decimal constant -- with
+instead of a certificate and a quoted seven-decimal constant -- with
 the reading of that expression as the untruncated operator's
 spectral radius riding the identity door below.
 [[research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index|L83's

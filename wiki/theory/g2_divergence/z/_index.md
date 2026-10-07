@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T20:18:42Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g2_divergence/z
@@ -72,14 +72,13 @@ CF-growth hypothesis; the intercept quantifier is absorbed by
 classical Sturmian occurrence at one bit of ceiling. (R-a) and
 (R-b) both dissolve in the values form. Map: T, q = 3.
 
-[[theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584_canonical_word_values_form_all_scale/]]: L584 (canonical-word values-form kill, all scales and all
-intercepts): the CF agreement plateau has length h + h' - 1 at
-EVERY supercritical convergent rung (not only certified pairs),
-which raises L441's shifted window from h' - 2 to h + h' - 2 and
-makes L261 Theorem A's cell fire at every value scale with no
-CF-growth hypothesis; the intercept quantifier is absorbed by
-classical Sturmian occurrence at one bit of ceiling. (R-a) and
-(R-b) both dissolve in the values form. Map: T, q = 3.
+[[theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584_canonical_word_values_form_all_scale/]]: L584, REFUTED as stated (the minted canonical-word values-form
+kill, all scales and all intercepts: CF agreement plateau of
+length h + h' - 1 at every supercritical rung, L261 Theorem A's
+cell firing at every value scale, the intercept quantifier absorbed
+by Sturmian occurrence). Independent verification returned
+refuted-as-stated on three named defects; the surviving core is
+carried by L583, which is the row to cite. Map: T, q = 3.
 
 ***
 

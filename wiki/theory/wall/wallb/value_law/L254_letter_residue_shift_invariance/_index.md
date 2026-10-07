@@ -97,7 +97,7 @@ status: proved
 tier: 0
 depends_on: [L253, L243]
 created: 2026-07-23T23:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:43:59Z
 ---
 
 # theory/wall/wallb/value_law/L254_letter_residue_shift_invariance
@@ -213,9 +213,11 @@ integer arithmetic. Recorded by its author.
   [[theory/wall/wallb/value_law/L264_spine_growth_skeleton/_index|L264]]'s
   question); rank r >= 7 is checked nowhere.
 
-**Next:** 1. The door's pattern route at r = 1: single letter,
-patterns = residues -- a hands-on proof there would be the first
-unconditional tail theorem past the window. 2. The door's value
+**Next:** 1. The door's pattern route at r = 2: the r = 1 tail is
+already proved for every E on L243 (EQ(1, .) eventually constant
+FALSE); a hands-on proof at r = 2 (two letters, patterns mod
+D_3 = 18) would be the first unconditional tail theorem past the
+window at a rank above 1. 2. The door's value
 route: a growth law for cheapest INTO-u budgets (L264 terrain)
 bounding how far a migrating minimizer can wander. 3. Settle the
 general-r collapse via the INTO-5 vs INTO-1 census comparison at

@@ -7,12 +7,12 @@ desc: |
   Furstenberg slicing import (the proved instance of the required
   statement shape), the Erdos-ternary pre-test (the banked table's
   consumer), and the open alien-tree majorant (the density-zero
-  door's no-upper-bound premise contradicted by the held
+  door's former no-upper-bound premise contradicted by the held
   Applegate-Lagarias majorant half; S3 wall untouched).
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9/leads
@@ -22,8 +22,9 @@ updated: 2026-10-07T21:23:57Z
 [[research/g2_divergence/b1/bad_set_structure_l9/leads/alien_tree_majorant/_index|alien_tree_majorant/]]: Open lead: the density-zero door's former premise that nothing
 bounds alien predecessor trees from above was contradicted at
 leaf-count grade by the held Applegate-Lagarias 1995 tree-search
-paper: Theorem 2.1's majorant half bounds every pruned backward
-tree from above, root-uniformly and effectively, and the
+paper: the upper inequality in Theorem 2.1's proof bounds the
+level counts of every pruned backward tree from above,
+root-uniformly and effectively, and the
 majorant-Chernoff bounds on heavy-weight leaves count the
 small-value descendants the door's within-window re-aim piece
 asks to bound. The S3 excursion wall is untouched.
@@ -76,10 +77,10 @@ non-realization instrument needs, with the invariance transport as
 its bridge obligation; the Erdos-ternary pre-test names the cheapest
 flagship of the same statement class and gives the banked
 calibration table its consumer. The alien-tree majorant records that
-the density-zero door's premise that nothing bounds alien trees from
-above is contradicted at leaf-count grade by the held
+the density-zero door's former premise that nothing bounds alien trees
+from above was contradicted at leaf-count grade by the held
 Applegate-Lagarias 1995 Theorem 2.1 majorant half -- root-uniform,
 and effective through the explicit level-count bound in its proof,
 with the majorant-Chernoff heavy-leaf counts
-supplying the within-window re-aim piece's missing machinery --
+offered as candidate machinery for the within-window re-aim piece --
 while the door's S3 excursion wall stays untouched.

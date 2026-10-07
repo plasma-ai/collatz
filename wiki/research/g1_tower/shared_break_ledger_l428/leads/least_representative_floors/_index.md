@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T17:20:00Z
-updated: 2026-10-07T20:48:21Z
+updated: 2026-10-07T22:30:38Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/least_representative_floors
@@ -72,9 +72,13 @@ m' >= R3(d, g, d') := least positive rep of (2^g − 1)·2^{−(d'+g)} mod 3^d
 ```
 
 with EQUALITY `m' = R3` whenever `m' < 3^d` (one-way; the iff-form with
-strict inequality is FALSE — equality also occurs at `m' = 3^d`-scale
-representatives, 257 cases observed in 2,774 exact checks — so consumers
-cite the one-way implication only). Deep in a tail whose bank grows
+strict inequality is FALSE at general gap — when `3^d | 2^g − 1` the
+least positive representative is `R3 = 3^d`, and `m' = R3 = 3^d` occurs,
+257 cases observed in 2,774 exact checks — so consumers cite the one-way
+implication, or the iff `m' = R3 ⟺ m' <= 3^d`. At gap 1, where
+`R3 < 3^d` always, the strict iff holds:
+[[theory/g1_tower/L596_coset_minimum_duality_lemma/_index|L596]]'s
+`m' = r + q·3^d` form). Deep in a tail whose bank grows
 slower than depth, the mantissa stream IS a sequence of least coset
 representatives at conductors `3^{d_n}`. Empirically the single-hop
 gap-1 bank demand grows like `3^d/poly(d)` (`log2 b_1(d) ≈ L3·d −

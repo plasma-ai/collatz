@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:03:07Z
+updated: 2026-10-07T22:29:16Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/leads/composed_floor_program
@@ -27,8 +27,9 @@ updated: 2026-10-07T21:03:07Z
 that each stand on their own card; the load-bearing quotes are read
 off the live corpus pages and the held sources, the literature
 values are tier-0 context, and nothing here asserts standing.
-Corrected 2026-10-07: link 2's rung depth and L104 locator, link
-3's Theorem 1.2 caveats, and link 4's premise wording.
+Corrected 2026-10-07: link 1's bar (L191's 41/64, not L104's
+27/64), link 2's rung depth and L104 locator, link 3's Theorem 1.2
+caveats, and link 4's premise wording.
 
 **Where it points.** Four links raise the certified bad-set floor
 past the in-house fence AND extend the effective floor's coverage
@@ -47,11 +48,12 @@ the exponent and the scope:
   simplex-free]],
   [[theory/g0_cycles/L282_degree2_quadratic_alias_verdict/_index|L282's
   float-LP-proposes / exact-decides verdict pattern]] --
-  simultaneously discharges this claim's numeric-LP provenance flag
-  at the certified-variant grade beating
-  [[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104's 27/64,
-  the bar the exact_lp_certification door says a certified k = 3
-  variant clears]], hands
+  simultaneously tests the harness that would discharge this claim's
+  numeric-LP provenance flag -- at k = 3 its exponent (gamma_3 ~
+  0.6113) stays below
+  [[theory/g2_divergence/b1/L191_b_floor_theta4/_index|L191's certified
+  41/64]], so the exact_lp_certification door needs k >= 4 for a
+  certified variant that raises the floor -- hands
   [[research/wall/format/windowed_format_infeasibility_l175/doors/kl_separation/_index|L175's
   dormant kl_separation door]] the "certified lower bound on the
   untruncated level-3 Perron value" exceeding 0.6102 it reopens on
@@ -100,9 +102,10 @@ the exponent and the scope:
   [[theory/g0_cycles/L77_cycle_valuation_balance/_index|L77's p = 3
   corollary (no element of any T-cycle is divisible by 3)]], and
   the pinch then covers B = B_div ∪ B_cyc. This instantiates from
-  held literature the two routes the
-  [[research/g2_divergence/b1/asymptotic_size_floor_l83/doors/cycle_root_effective_branch/_index|dormant
-  cycle_root_effective_branch door]] records as hypothetical.
+  held literature two routes of the
+  [[research/g2_divergence/b1/asymptotic_size_floor_l83/doors/cycle_root_effective_branch/_index|cycle_root_effective_branch
+  door]], which also argues the off-cycle re-anchoring directly at
+  K-L grade (anchor 4^j m'', author-recorded and unfiled).
 - **Link 4, the ceiling.**
   [[research/g2_divergence/b1/bad_set_structure_l9/leads/alien_tree_majorant/_index|The
   alien-tree majorant lead on L9]]: the majorant half of the same

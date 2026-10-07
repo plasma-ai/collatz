@@ -7,13 +7,14 @@ desc: |
   S(N) > nu(N)/3 for all sufficiently late band times, at the same
   single value consumption (L326(iii)
   once). One case, no case analysis; the width increment's role is
-  the unjumpable one-halving landing band. Posed sub-problem: one
-  independent fresh-context refutation pass, then the mint.
+  the unjumpable one-halving landing band. An independent
+  fresh-context pass found no refuting defect; posed sub-problem: the
+  mint, checked against the current statement.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T20:12:00Z
-updated: 2026-10-07T20:47:51Z
+updated: 2026-10-07T22:32:42Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581/routes/band_form_escape
@@ -29,8 +30,10 @@ the exact checks.
 ***
 
 **Status: open (lead; tier-0 — a candidate strengthening, not a result of
-record; needs an independent fresh-context whole-statement pass before any
-consumer treats it above tier 0).**
+record). An independent fresh-context pass on the exact statement
+(`evidence/verify/README.md`) found no refuting defect beyond the
+sufficiently-late qualifier stated below; it mints nothing, so no consumer
+treats the route above tier 0 until it is minted as a claim.**
 
 **Statement (candidate).** With the tail-window frame of
 [[theory/g2_divergence/div/L581_supercritical_count_escape/_index|L581]] (A(N), T_W, nu, S; tier read live): on every positive shortcut-T
@@ -71,11 +74,13 @@ divergent orbit carries both the forced band renewal (values, depths, and
 mantissas poly/log-capped at band times) and the bounded-clearance pd cone
 — an incompatibility to be found at integer realizability.
 
-**Posed sub-problem.** Independent fresh-context refutation pass on the
-four-step derivation (`evidence/proof_audit.md`, re-derived adversarially
-in `evidence/adversarial_audit.md` — no gap found by either pass; both are
-author-side), then mint as a claim beside L581 with the two probe legs as
-evidence.
+**Posed sub-problem.** Mint as a claim beside L581 with the two probe legs
+as evidence. The four-step derivation (`evidence/proof_audit.md`, re-derived
+adversarially in `evidence/adversarial_audit.md`, both author-side) was
+audited by the independent fresh-context pass in `evidence/verify/`, which
+found no refuting defect; its harness `verify_band_form.py` read the route
+as it then stood and is declared historical, so the mint checks the current
+statement, with its sufficiently-late qualifier, against that audit.
 
 **Evidence (exact integers; runner `evidence/RERUN.sh`).** Exhaustive over
 all length-14 parity words: zero failures of the subset, nu-bound,

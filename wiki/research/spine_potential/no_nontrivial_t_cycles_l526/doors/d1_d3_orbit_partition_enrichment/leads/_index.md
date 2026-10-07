@@ -4,11 +4,11 @@ desc: |
   Leads of the D1-D3 door: durable observations about the door's own
   bar and its adjudicability. One entry: the bar's clause (1)(iii)
   is not adjudicable as an extensional condition, with two proposed
-  amendments for the owning program.
+  amendments; the door's bar records Amendment A as taken.
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T22:35:57Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/leads

@@ -4,11 +4,12 @@ desc: |
   Doors of L104: the dormant next_rung door -- a further exponent
   lift through the same bridge; within the k = 2 class-system
   architecture only ~0.013-0.015 of exponent remains (measured,
-  float-grade), and a material lift needs a k = 3 architecture.
+  float-grade); the material lift needs a k = 3 architecture and is
+  worked at k = 3 and k = 4 by L190 and L191 (proved, tier 0).
 tags: []
 sources: []
 created: 2026-07-23T20:57:32Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:30:19Z
 ---
 
 # research/g2_divergence/b1/sharpened_power_floor_l104/doors
@@ -27,5 +28,6 @@ L190 and L191.
 
 One dormant door: next_rung, the further exponent lift through the
 same bridge -- headroom within k = 2 is measured at ~0.013-0.015 of
-exponent (float-grade calibration), and a material lift needs a
-k = 3 class architecture.
+exponent (float-grade calibration). The material lift needs a k = 3
+class architecture and is worked at k = 3 and k = 4 by L190 and L191
+(proved, tier 0); the within-k = 2 rung stays unworked.

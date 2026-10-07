@@ -6,8 +6,11 @@ Proposed tracked home:
     leads/theta_phase_certificate/evidence/main.py
 
 Self-contained: no imports outside the standard library, no repository imports,
-no committed inputs.  Every number the lead page states is recomputed here from
-its definition and printed.  Exits 0 only if all six parts pass.
+no committed inputs.  The six certificate parts below are recomputed here from
+their definitions and printed; the dual phase sign, the tight bound 0.955733...,
+the 1,729/1,730, 3,091/3,092 and 0.4588 thresholds, the maximum-overlap counts,
+the mean 6.44 and the 4,000-frequency table are not.  Exits 0 only if all six
+parts pass.
 
   (i)   rebuild the 57-state alphabet from BOTH presentations and check all 356
         site occurrences agree;

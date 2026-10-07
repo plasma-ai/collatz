@@ -18,7 +18,8 @@ statement: |
   after n_i, K = sum k_i odd members, L even members, all elements
   > X0 > 765, delta = log2 3, S(j) = (delta^j - 1)/(delta - 1).
   (A) GAP: in the printed proof of Theorem 21 of Hercher
-  (arXiv:2201.00406v3 = JIS 26 (2023) art. 23.3.5), the step
+  (arXiv:2201.00406v3; its Theorem 21 and proof read identically in
+  JIS 26 (2023) art. 23.3.5), the step
   concluding T(n_{m-m2+1+l}) < 3/(2^v - 1)^delta from
   n_{m-m2+1+l} < n_{m-m2+1}^{delta^l} <= n_{m-m2+1}^delta is
   unjustified twice over (the middle inequality is false for l >= 2;
@@ -45,7 +46,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-10-07T21:08:29Z
+updated: 2026-10-07T22:50:03Z
 ---
 
 # theory/g0_cycles/L183_hercher_thm21_repair
@@ -81,10 +82,13 @@ that every downstream consumer can rest on instead.
 
 ## Significance
 
-Every Theorem-21-based certificate in the corpus re-rests on Theorem
-21'. The W92* endgame (L227-L232), the ladder-stall analysis (L119,
-the Hercher ladder stall) and the q7 ladder anatomy (L136) all
-consume window-width bounds of this shape; the crown's width-kill
+Theorem-21-based certificates in the corpus re-rest on Theorem 21'
+where their coverage is machine-checked. The W92* endgame
+(L227-L232), the ladder-stall analysis (L119, the Hercher ladder
+stall) and the q7 ladder anatomy (L136) all consume window-width
+bounds of this shape; L119's by-product rows (m <= 100/124/186/669)
+are not among the covered consumers and rest on the printed Theorem
+21 statement; the crown's width-kill
 arithmetic quotes W_rep's window sum directly. Because the repair is
 strictly tighter at every calibration point and lands in the same
 Lemma-22 cells, Hercher's printed integer ladder -- and with it
@@ -158,7 +162,13 @@ on the proof and evidence named here. On 2026-10-07 the statement's part (A)
 clause on the counter-configuration's later window terms was corrected from "at
 the generic 3/X0 rate" to "T = 1/(X0+1), at the generic order-1/X0 rate", the
 value the configuration gives (_proof.md section A, "Not derivable from the
-cited toolkit"; evidence/main.py check 3(b)).
+cited toolkit"; evidence/main.py check 3(b)). On 2026-10-07 the
+statement's citation gloss "(arXiv:2201.00406v3 = JIS 26 (2023) art.
+23.3.5)" was narrowed to say that Theorem 21 and its proof read
+identically in the two texts (_proof.md section A, "Where the printed
+proof breaks"), since L4's proof page records that the two texts
+differ elsewhere in load-bearing constants (its Definition 4 floor
+X_0 and Corollary 19).
 
 **Literature.** [[../library/hercher_2023_no_mcycles_91/_index|The cycles shelf's
 Hercher 2023 card holds this claim's object text]]: part A is a
@@ -196,7 +206,10 @@ certificate re-rests on]].
 1. Prove (or refute) ladder-outcome monotonicity in X0 -- it would
    upgrade the transition-pair reading here and on L119.
 2. The printed-statement question stays dormant until a consumer
-   needs the printed width at small m2.
+   needs the printed width at small m2; L119's by-product rows
+   (m <= 100/124/186/669) rest on the printed Theorem 21 statement
+   and are the corpus's standing case, unless a per-row recheck under
+   Theorem 21' covers them.
 
 ## Research
 

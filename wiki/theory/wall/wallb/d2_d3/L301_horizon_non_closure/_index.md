@@ -80,7 +80,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-07-24T02:30:00Z
-updated: 2026-10-07T22:12:09Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/wall/wallb/d2_d3/L301_horizon_non_closure
@@ -97,8 +97,8 @@ ray carries the deep jump reads at c = 1.
 
 [[theory/wall/wallb/d2_d3/L301_horizon_non_closure/evidence/_index|evidence/]]: Machine evidence for L301: the L3 enclosure, LTE closed forms,
 the four family grids at the horizon (members beyond 2^190 in
-full mode), the LTE ladder reads, the conditional cone with
-interior point and the B1-domination demonstration, the
+full mode), the LTE ladder reads, the conditional cone with an
+exhibited point and the B1-domination demonstration, the
 depth-budget bijection instances, and the exhaustive
 deep-ender censuses at bitlen 16/18/20. Quick ~0.2 s, full
 ~1 s, exact integer arithmetic only.
@@ -167,7 +167,9 @@ and is fenced as this claim's door. Nothing here re-arms the
 fixed-template kill at c = 1, and nothing here validates any concrete
 certificate — the validity half resolved conditionally negative on H_Fa
 ([[theory/wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]]; the committed
-r <= 16 exhibits unconditional), by a NEW mechanism (the chain ledger,
+r <= 16 exhibits unconditional only for n0 at most the minimum of each
+exhibit's validity points, all below 2^85, per L559), by a NEW mechanism
+(the chain ledger,
 [[theory/wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559]]), not by
 L167's.
 
@@ -209,7 +211,11 @@ part (ii), has B1 = 0 and lies on the cone's face B1 = 0 (L558 part (ii)
 exhibits a relative-interior point, with B1 = 1). On 2026-10-07 the
 proof's part (iii) was corrected to define the jump-family members
 "with w >= 1" as x_0 = 2(2^t(2w + 1) - 1), the parameter of L196's
-family constructors, of which the JUMP_X1 family is w = 0.
+family constructors, of which the JUMP_X1 family is w = 0. On 2026-10-07
+the Scope paragraph's "committed r <= 16 exhibits unconditional" was limited
+to n0 at most each exhibit's validity-point minimum (L559 statement,
+COMMITTED FINITE EXHIBITS), and the evidence page's "interior point" was
+corrected to an exhibited point on the face B1 = 0.
 
 **Archive reading notes.** An earlier record of this claim listed its
 dependencies forward, at the chain rows L246-L248 that CONSUME it — an

@@ -56,7 +56,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T18:30:00Z
-updated: 2026-10-07T20:03:06Z
+updated: 2026-10-07T22:41:53Z
 ---
 
 # theory/models_computation/L128_carry_bounded_atoms
@@ -202,8 +202,8 @@ this claim in this tree.
 
 - [x] Bundle proved (A1 one-directional, A2, B, two-sided C, D, E)
   with the honesty ledger explicit — the refuted one-sided Lemma C
-  recorded, the A/B sandwich honestly skipped at its two infeasible
-  cells.
+  recorded, the A/B sandwich honestly skipped at its four infeasible
+  cells (the m = 3 cells at C = 2, 4, both signs).
 - [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject's
   paths and the review date, an independent fresh-context reviewer's report
   with its restatement, attacks and verdict, and a grade by a grader distinct

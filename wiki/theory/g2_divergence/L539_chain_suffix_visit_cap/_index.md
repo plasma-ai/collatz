@@ -34,7 +34,7 @@ depends_on:
   - L330
   - L341
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T22:11:43Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g2_divergence/L539_chain_suffix_visit_cap
@@ -43,7 +43,7 @@ updated: 2026-10-07T22:11:43Z
 
 [[theory/g2_divergence/L539_chain_suffix_visit_cap/evidence/_index|evidence/]]: Exact checks for L539's displayed exponent gap and the
 geometrically dominated O(j)-charged dyadic series conditional
-on the relocated cap. Exit 0 means these arithmetic checks
+on the quoted cap. Exit 0 means these arithmetic checks
 passed; it does not re-prove the cap L539 states at recorded
 standing.
 

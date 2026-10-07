@@ -1,12 +1,13 @@
 """Evidence entry point for L693 (bare-spine fiber enumeration).
 
 The claim's machine checks are the bare-spine lead's reconstruction
-certificates; this dispatcher runs them in place, with real exit codes:
+certificates, in this claim's derivation/evidence/ folder; this
+dispatcher runs them in place, with real exit codes:
 
-  bare_spine_composition/evidence/main.py               the 26-check
+  derivation/evidence/main.py                the 26-check
       bare-spine certificate: lift-filter exactness, validity,
       stabilization and fibers, exhaustive through 2^19;
-  bare_spine_composition/evidence/independent_check.py  the
+  derivation/evidence/independent_check.py   the
       shared-nothing group check (108157 groups, zero mismatches).
 
 Exits 0 iff both exit 0.  Stdlib only; exact integers.
@@ -33,7 +34,7 @@ def main() -> int:
     env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
     failed = []
     for name in ("main.py", "independent_check.py"):
-        print(f"== running bare_spine_composition/evidence/{name} ==",
+        print(f"== running derivation/evidence/{name} ==",
               flush=True)
         rc = subprocess.run([sys.executable, os.path.join(lead, name)],
                             cwd=lead, env=env).returncode

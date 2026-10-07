@@ -70,7 +70,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T21:10:00Z
-updated: 2026-10-07T20:33:45Z
+updated: 2026-10-07T22:39:17Z
 ---
 
 # theory/g1_tower/L305_arrival_depth_atlas_ii
@@ -208,14 +208,17 @@ that the tower ledger and forge consume]].
   116/159/138).
 - [ ]
   [[research/g1_tower/arrival_depth_atlas_ii_l305/doors/killshapes_reopen/_index|killshapes_reopen]]
-  (open): the refunded, never-executed kill shapes -- the (v, m) moving-window
-  pinch and the ch-1 price-gap push.
+  (open): the reopened, never-executed kill shapes (deep-top banking and
+  moving-window recurrence), with legs the (v, m) moving-window pinch and the
+  ch-1 price-gap push.
 
 **Next:**
 
 1. Execute the door's legs in order: re-derive the u = 1 reduction
-   chain in-corpus (from L328's subtree where possible), then compose
-   the certified 2^295 kill line with the chain-ledger exchange rate,
+   chain in-corpus (from L328's subtree where possible; L376's far
+   clause (b) already states the reduction formula with L328
+   consumed), then compose the 2^295 kill line (certified under the
+   u = 1 depth-reduction formula) with the chain-ledger exchange rate,
    the joint budget line, and the mantissa-headroom ledger against
    the re-anchored funded tower.
 2. The ch-1 price-gap push: extend the loudness-price scan from

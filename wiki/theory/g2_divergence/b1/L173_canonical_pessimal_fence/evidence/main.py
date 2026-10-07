@@ -12,9 +12,9 @@ duplicated here.
    rationals, and the floor series sums to (z^4+z^6)/(1-z^6).
 2. Leg (2): M(407/1024) > 1.00233473 > 1 > 0.99924336 > M(51/128)
    for the canonical floor f = (z^4+z^6)/(1-z^6) (exact rational
-   brackets, 80-digit dyadic seeds decided by exact q-th powering,
-   endpoint substitution sound by separate monotonicity in z and
-   3^theta).
+   brackets with denominator 10^80 from 80-digit decimal seeds,
+   decided by exact q-th powering, endpoint substitution sound by
+   separate monotonicity in z and 3^theta).
 3. Leg (3): the two exact channel identities
    149/256 - 51/128 = 47/256 and 149/256 - 407/1024 = 189/1024.
 4. Leg (4): the sub-inventory crossing endpoints for

@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:50:55Z
+updated: 2026-10-07T22:29:16Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/leads/kl_certificate_nexus
@@ -30,7 +30,8 @@ values are tier-0 context, and nothing here asserts standing.
 On 2026-10-07 this page's k = 3 and k = 11 system sizes, its account
 of the paper's appendix, and its L175 gap and warrant wording were
 corrected against the held preprint, the exact_lp_certification door
-and L175's card.
+and L175's card, and its certified bar was corrected from L104's 27/64
+to L191's 41/64.
 
 **Where it points.** Three cards in two areas -- this claim and
 L148 on the b1 ladder, L175 on the wall -- wait on one finite
@@ -50,12 +51,14 @@ pages 18-20 prints only the k = 2 difference inequalities and the
 different L_2^EL program) settles three debts at once:
 
 - **This claim's provenance flag, at the certified-variant grade.**
-  The door records that a k = 3 certificate would already give (c) a
-  certified variant -- on (c)'s divergence hypothesis, at an exponent
-  weaker than 0.84 -- beating the 27/64 of
-  [[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104, the
-  certified in-corpus rung whose exponent is the bar a certified
-  k = 3 variant clears]].
+  A k = 3 certificate would give (c) a certified variant -- on (c)'s
+  divergence hypothesis, at an exponent at most gamma_3 ~ 0.6113 --
+  that stays below the 41/64 = 0.640625 of
+  [[theory/g2_divergence/b1/L191_b_floor_theta4/_index|L191, the
+  certified in-corpus bad-set floor, which needs no divergence
+  hypothesis]]; the door records k = 4 (printed gamma_4 ~ 0.6891) as
+  the least rung whose certificate would raise that floor, so k = 3
+  is the cheap test of the harness rather than a new floor.
 - **L175's missing bound, modulo one identity.**
   [[research/wall/format/windowed_format_infeasibility_l175/doors/kl_separation/_index|L175's
   dormant kl_separation door]] reopens the day a certified lower
@@ -80,10 +83,12 @@ different L_2^EL program) settles three debts at once:
   0.611262 -- agreeing to six decimals with the printed 0.6112620,
   against the untruncated supremum computed on
   [[theory/g2_divergence/b1/L148_kl_ladder_rung3/_index|L148, the certified
-  k = 3 rung whose entire effectivity price is the truncation]].
+  k = 3 rung whose float decomposition puts most of its ~0.029 gap
+  below that supremum (~0.0268) in the advanced-term truncation]].
   Both sides of that comparison are floats today; a certified
-  K-L-side point makes one side of the conjectured identity
-  corpus-grade data.
+  K-L-side point at rational lambda' gives a certified lower bound
+  log2 lambda' on the K-L side (the supremum gamma_3 itself), not its
+  value, so the identity's K-L side stays a float above that bound.
 
 **What it rests on.** The certification machinery is proven in-tree,
 three times, in claims that never touched this ladder:

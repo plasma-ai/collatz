@@ -50,7 +50,7 @@ depends_on:
   - L17
   - L18
 created: 2026-07-23T18:25:00Z
-updated: 2026-10-07T19:56:18Z
+updated: 2026-10-07T22:43:26Z
 ---
 
 # theory/models_computation/L90_polynomial_trajectory_impossibility
@@ -168,7 +168,8 @@ classes at the endgame).
 - [ ] File the window-system stress grid claim-local (the d = 2 UNSAT systems
   with independently verified Farkas duals) —
   [[research/models_computation/polynomial_trajectory_impossibility_l90/doors/window_system_stress/_index|window_system_stress]]
-  (dormant; the design exists and has been executed adversarially).
+  (dormant; the design exists and is described as executed adversarially,
+  with no record of that execution retained).
 - [ ] The residual gap outside the killed class —
   [[research/models_computation/polynomial_trajectory_impossibility_l90/doors/escape_the_trajectory_class/_index|escape_the_trajectory_class]]
   (dormant; no candidate is formulated to decision-ready shape).

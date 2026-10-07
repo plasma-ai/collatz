@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:40:11Z
+updated: 2026-10-07T22:33:30Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b
@@ -109,17 +109,18 @@ two recorded tasks and its fence (no outcome demotes the claim);
 pre-declared novelty line; the claim statement's uniform
 (a, k, sigma) scope; the Bell-Lagarias shelf copy for the consistency
 check. Lagarias 1990 itself is tier-0 literature context -- read
-from the held journal scan on its library card (whose recorded
-claims cover Theorem 2.1, not Cor. 2.1b or the p. 37 dichotomy),
-consumed by no proof.
+from the held journal scan on its library card, whose claims-checked
+read covers Theorem 2.1, the p. 37 dichotomy and Cor. 2.1b with its
+proof read but not verified; consumed by no proof. The reading here
+is author-recorded.
 
-**What would upgrade it.** Absorb the now-verified citation into
-[_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)'s attribution section as verified prior
-art (the door's first task); extend the Lagarias 1990 library card
-to record Cor. 2.1b's exact page (38) and mechanism (2-adic
-injectivity, not valuation escape) beside the p. 37 dichotomy;
-record the refreshed negative section-7 sweep in the same motion --
-the three edits that let the door close under its own law.
+**What would upgrade it.** Absorb the citation as read here into
+[_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)'s attribution section as prior art,
+citing the Lagarias 1990 library card, which records Cor. 2.1b's
+page (38) and mechanism (2-adic injectivity with Theorem 2.1)
+beside the p. 37 dichotomy (the door's first task); record the
+refreshed negative section-7 sweep in the same motion -- the edits
+that let the door close under its own law.
 
 **Fence.** Navigation and possibility only: literature is tier-0
 context, never verification; nothing here moves standing, asserts a

@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T19:31:42Z
+updated: 2026-10-07T22:30:32Z
 ---
 
 # Lagarias (2009): Ternary expansions of powers of 2
@@ -62,10 +62,23 @@ a fixed-orbit conclusion. Nor can a zero-density exceptional set exclude a
 specified positive integer. The source therefore supports quantitative tests
 for a carry model, rather than a Collatz termination theorem.
 
+For the truncated real system x_n(λ) = ⌊λ2^n⌋, Theorem 1.2 (preprint page 3)
+constructs an infinite exponent sequence S = {n_k} with n_1 = 2 and
+2^{(n_{k−1}+2k−7)/14} ≤ n_k ≤ 2^{27(n_{k−1}+2k+6)} (1.4) such that the set
+Σ(S) of λ > 0 for which every x_n(λ), n ∈ S, omits the digit 2 in ternary is
+uncountable; the paper notes that S is very thin, with at least log_*(X) − 4
+members up to X (1.5). The
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|L527
+pair_rigidity_saturation route]] cites this tower-sparse construction as a
+caution that thin exponent sequences can be uniformly bad, so that a proof
+must use the geometric density of its designed depths; it consumes no
+statement beyond that, and the reading matches the print.
+
 **Read status: claims checked.** Section 1.3 definitions and Theorem 1.4,
 preprint page 4, read clause by clause; the adjacent at-least-k-hit
-definition (1.11) and Theorem 1.5(1) distinguish the sets. Proofs not
-verified. Correction of 2026-10-07: the result page states the counted range
+definition (1.11) and Theorem 1.5(1) distinguish the sets. Theorem 1.2
+with displays (1.4)–(1.5), preprint page 3, read on the page image for the
+route's caution. Proofs not verified. Correction of 2026-10-07: the result page states the counted range
 as printed, n ≤ X in display (1.9) and 1 ≤ n ≤ X in the proof's (3.2), in
 place of a gloss n ≥ 0 taken from equation (1.2).
 

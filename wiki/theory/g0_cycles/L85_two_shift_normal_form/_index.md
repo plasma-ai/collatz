@@ -40,7 +40,7 @@ status: proved
 tier: 0
 depends_on: [L84]
 created: 2026-07-23T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:39:10Z
 ---
 
 # theory/g0_cycles/L85_two_shift_normal_form
@@ -141,7 +141,7 @@ the reference rung-prime pairs of
 on top of L84's gap decomposition. The named open question downstream is
 the rung coupling above; the analytic wall is the corner-vs-box regime,
 recorded here and on L84. Author-recorded (tier 0): no independent
-verification record (revision, scope, verdict) is retained under
+verification record (subject paths, date, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named
 here.
 
@@ -157,7 +157,7 @@ takes its cleanest shape]].
   p = 73, the sporadic odd-M witness p = 2,177,087,039, the dichotomy
   against direct search below 1000).
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths,
+  verification contract, with its report (subject paths, date, scope,
   verdict) and a distinct grader's grade retained under
   `evidence/verify/`.
 - [x] The k = 2 avoider question fully collapsed: one congruence, then

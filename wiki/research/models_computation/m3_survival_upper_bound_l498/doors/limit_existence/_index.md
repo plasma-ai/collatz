@@ -6,12 +6,13 @@ desc: |
   word, so the growth is a Lyapunov-type quantity, not a Perron
   root; the natural route is unique ergodicity of the irrational
   rotation plus subadditive/multiplicative ergodic machinery, with
-  the failure points recorded here.
+  the failure points recorded here. An author argument at L47's
+  sharp_survival door already proves the limit equals 2^{H(log_3 2)}.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T16:40:00Z
-updated: 2026-10-07T21:00:58Z
+updated: 2026-10-07T22:34:08Z
 ---
 
 # research/models_computation/m3_survival_upper_bound_l498/doors/limit_existence
@@ -24,8 +25,14 @@ updated: 2026-10-07T21:00:58Z
 only; with
 [[theory/models_computation/L497_m3_survival_growth_floor/_index|L497]] (the
 m3 survival growth floor) the rate is pinned
-to [19/10, r3], but no statement that
-lim N3(k)^(1/k) exists is filed anywhere in this cluster.
+to [19/10, r3], but no claim that
+lim N3(k)^(1/k) exists is filed anywhere in this cluster. The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival author argument]]
+proves N3(k) = Theta(k^(-3/2) 2^{H(log_3 2) k}), H the binary entropy
+in bits, so the limit exists and equals 2^{H(log_3 2)}, at author
+standing by generating identities rather than the ergodic route
+below, which this door keeps. Corrected on 2026-10-07: this page
+presented existence of the limit as open without naming that argument.
 
 **Why existence is not free.** N3(k) is the total mass of
 [[theory/models_computation/L47_survival_sturmian_cocycle/_index|the L47

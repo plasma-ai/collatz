@@ -78,7 +78,7 @@ status: proved
 tier: 1
 depends_on: [L527]
 created: 2026-07-29T14:35:00Z
-updated: 2026-10-07T20:20:37Z
+updated: 2026-10-07T22:39:38Z
 ---
 
 # theory/g1_tower/L577_anchor_clearance_reduction
@@ -195,9 +195,13 @@ Further independent whole-statement verification remains an open obligation.
 component run law is classical (Syracuse in x+1 coordinates; recorded as such
 on L379's page); the novelty question concerns the assembled reduction — the
 positional pd criterion, the clearance recursion, and the H1 iff — checked
-against the parity-vector / 2-adic conjugacy / stopping-time classics and the
-two flagged preprints (arXiv 2603.25753, arXiv 2605.13886) awaiting the
-primary-source literature pass.
+against the parity-vector / 2-adic conjugacy / stopping-time classics. The two
+flagged preprints (arXiv 2603.25753, arXiv 2605.13886, the latter withdrawn)
+were read whole in a tier-0 report of facts, the
+[[research/g1_tower/anchor_clearance_reduction_l577/leads/novelty_pass_2603_2605/_index|novelty_pass_2603_2605]]
+lead, which finds both orthogonal to the reduction; the flag stays live, its
+remaining exposure being Chang's companion arXiv 2603.11066 and
+Rozier–Terracol arXiv 2502.00948 v5, neither yet read whole.
 
 ## Roadmap
 

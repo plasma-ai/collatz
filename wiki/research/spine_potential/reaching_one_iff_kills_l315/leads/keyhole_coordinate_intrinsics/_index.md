@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T07:55:46Z
-updated: 2026-10-07T20:57:06Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/keyhole_coordinate_intrinsics
@@ -25,8 +25,9 @@ updated: 2026-10-07T20:57:06Z
 optimum exhaustively with its closed form, the O(1) two-rung fiber formula
 against brute force including unrealized readings, soundness and exact
 completeness of the intrinsic (a)+(b) test, the adjacent-collision count
-2^A - D at every admissible rung in range, and the tight/lossy lift-count
-tables, with a planted-mutation audit that must fail closed.
+2^A - D at every rung in range with 1 < D < 2^A, and the tight and lossy
+Q = floor(2^A/D) checks, with a planted-mutation audit that must fail
+closed.
 
 ***
 

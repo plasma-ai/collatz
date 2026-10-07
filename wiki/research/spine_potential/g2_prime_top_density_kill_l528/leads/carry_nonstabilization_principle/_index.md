@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T02:17:08Z
-updated: 2026-10-07T20:29:18Z
+updated: 2026-10-07T22:35:10Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle
@@ -37,9 +37,11 @@ TM-square counter-finding). All exit 0.
 author-recorded. The finite batteries are **computational evidence** at finite
 horizons only. Nothing here proves L528. The class of THEOREM 3 is reachable by
 an already-filed mechanism (§5) — for that class the contribution is the
-instrument and the statement, not new ground; the ground that is genuinely
-beyond the filed mechanism is §7's witness class, where the principle stays
-open with an exact named bar.
+instrument and the statement, not new ground. §7's witness class is beyond
+the filed repetition-demand mechanism, but its named code lies on the
+collision face of `collision_face_ceiling` (§7.4), and its named instance is
+closed at the prior-art rung through the Bugeaud–Yao Remark (§7.3); the NSP
+itself stays open.
 
 ## 0. Setting
 
@@ -714,8 +716,12 @@ height-beating auxiliary pair.
   (Berstel–Séébold, *Discrete Appl. Math.* **46** (1993) 275–281) — used in
   §5's aperiodicity bookkeeping; NOT used by THEOREM W, whose square bound is
   proved self-contained above.
-- **External, recorded as stronger prior art and NOT consumed:** Bugeaud–Yao
-  (2017), §3.
+- **External, consumed in §7.3 at the prior-art rung:** Bugeaud–Yao (2017),
+  the Remark following Theorem 3.1, at `(p,w,r,s) = (2,7,1,243)` for
+  `G_{0,2}`, closing the open instance through the affine transfer; its
+  transcendence leg rides Wang–Xu [WX06, p. 464], author-recorded and
+  unverified. For THEOREM 2 (§3) the same source is stronger prior art and
+  NOT consumed: that proof is self-contained.
 - **External, recorded as classical kin and NOT consumed:** the bounded-square
   binary avoidance line (Entringer–Jackson–Schatz 1974; Fraenkel–Simpson
   1995; Rampersad–Shallit–Wang 2005) — the neighborhood of LEMMA M's

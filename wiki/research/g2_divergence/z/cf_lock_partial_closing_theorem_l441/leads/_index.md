@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T10:21:52Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads
@@ -45,9 +45,10 @@ decomposition, L497's certified Sturmian frequency weights --
 while L217's geography pins three-distance necessity of first
 entrances on the record family and L188's rung-15601 census
 realizes the same rays in vivo. First-entrance timing on record
-families is the rotation-tracking clause (R-b) asks for; no
-g2/z or wall page outside this claim's lead folder references
-L217.
+families is the rotation-tracking clause (R-b) asks for, a
+defect-count form L583 bypasses (it records (R-b) dissolved in
+the values form); no g2/z or wall page outside this claim's lead
+folder references L217.
 
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/sep_intercept_supply/_index|sep_intercept_supply/]]: Open lead: the (R-b) door fences its timing machinery as literature
 "NOT consumed in-tree" -- but the tree holds it at tier 0: L381's

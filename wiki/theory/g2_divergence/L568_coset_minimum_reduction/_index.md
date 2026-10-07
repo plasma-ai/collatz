@@ -49,7 +49,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-27T12:52:50Z
-updated: 2026-10-07T22:11:43Z
+updated: 2026-10-07T22:40:23Z
 ---
 
 # theory/g2_divergence/L568_coset_minimum_reduction
@@ -362,8 +362,10 @@ context, not consumption.
    canonical-offset counts, and the budget-reach lemma survived
    refutation, recorded at tier 0 (no promotion). The consumption fence
    STANDS, sharpened: no consumer cites item 1's licensed-record iff or
-   item 5's Zone-I sentence; the surviving arithmetic stays
-   adoption-recorded at tier 0 until the lead's statement repair lands.
+   item 5's Zone-I sentence in its refuted form; both are corrected in
+   place on the lead, and the corrected text awaits a fresh check, so the
+   surviving arithmetic stays adoption-recorded at tier 0 until that
+   check passes.
 
 ## Research
 

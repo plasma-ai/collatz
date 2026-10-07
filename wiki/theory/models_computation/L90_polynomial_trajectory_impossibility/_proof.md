@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:25:00Z
-updated: 2026-10-07T19:56:18Z
+updated: 2026-10-07T22:43:26Z
 ---
 
 # theory/models_computation/L90_polynomial_trajectory_impossibility/_proof
@@ -247,8 +247,10 @@ there at all); running the steps on D' derives nothing false — the
 chain families for T' use n = +1 (mod 2^j) classes and the flood
 goes through mutatis mutandis. Sign enters through WHICH arithmetic
 progression carries the chains (-1 for D, +1 for D'), the
-sign-gate-visible datum. (Evidence fact 4 exhibits both APs and the
-first-step break of each chain under the other map.)
+sign-gate-visible datum. (Evidence fact 1 carries the -1 chains under
+T and fact 4 the +1 chains under T', with the first-step break of the
+-1 chain under T'; mutation control 5(a) shows the first-step break
+of the +1 chain under T.)
 
 ## Scope and honesty notes
 

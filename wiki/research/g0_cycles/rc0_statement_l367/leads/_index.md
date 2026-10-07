@@ -10,7 +10,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g0_cycles/rc0_statement_l367/leads
@@ -20,9 +20,10 @@ updated: 2026-10-07T21:23:57Z
 [[research/g0_cycles/rc0_statement_l367/leads/double_billed_purchase/_index|double_billed_purchase/]]: Open lead: three links give the chapter's floor raise to 2^74 - 1
 hardened provenance and consequences on two sides. Link 1: the
 refereed Barina 2025 print of the 2^71 floor closes the provenance
-gap on clause (C1) and the floor-raise door's 2020-card pin.
+gap on clause (C1) and the floor-raise door's 2020-card semantics pin.
 Link 2: the floor raise serves two areas -- G0's kills and L271's
-V-parametric rows -- recorded on doors, not on RC-0's claim card.
+V-parametric rows -- recorded on the door and L271's card, not on
+RC-0's claim card.
 Link 3: L4's kernel-decide ladder hardens the warrant root at
 L271's certified constants. Tier-0 lead.
 

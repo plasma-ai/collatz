@@ -37,10 +37,12 @@ floats anywhere):
    rotation); and the strict up/down alternation of gap-cycle and
    genuine-cycle points around the circle.
 8. (full) Frontier corroboration at the recorded exact-grade lock
-   parameters j = 17, 18, 19, 20, 23 (q up to 3,894,297): D > 0 and
-   slope minimality exactly, rho built by divide-and-conquer,
-   gcd(rho, D) = 1, x_0 = rho/D in-block, and sixteen seeded random
-   rotations in-block with the correct region letter. The per-step
+   parameters j = 17, 18, 19, 20, 23 (q up to 3,894,297): gcd(p, q) = 1
+   (the slope in lowest terms) and D > 0 exactly, rho built by
+   divide-and-conquer with letter sum q + p, x_0 = rho/D in-block, and
+   sixteen seeded random rotations in-block with the correct region
+   letter. gcd(rho, D) = 1 at these scales is theorem content (S7, all
+   slopes and rotations) and is not re-run here. The per-step
    exact orbit certificates at these scales are the record's
    compiled-arithmetic runs; a step-by-step pure-Python re-run is
    infeasible (~30 ms per step at j = 18) and is not attempted. The

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall/wallk/ola1_face_identification_l223/doors
@@ -16,9 +16,9 @@ updated: 2026-09-05T00:54:50Z
 [[research/wall/wallk/ola1_face_identification_l223/_index|..]]
 
 [[research/wall/wallk/ola1_face_identification_l223/doors/tie_case_and_analogs/_index|tie_case_and_analogs/]]: Open residuals of the face identification: the tie case S_t = d is
-proved but unexercised under the census caps (zero occurrences --
-exhibiting realized tie steps, or proving their scarcity, is
-unbuilt); FROM-1 and any-root analogs and other-q analogs of the
+vacuous on realized chains (a size bound from the margin identity
+rules it out at every step with m >= 1, so the census's zero ties
+are forced); FROM-1 and any-root analogs and other-q analogs of the
 identification are unbuilt; and the consumer obligation stands --
 any builder consuming this face must read the >= 2 branch's value
 distribution, not the forced one-bit skeleton.

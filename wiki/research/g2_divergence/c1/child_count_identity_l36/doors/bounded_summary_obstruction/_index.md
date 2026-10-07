@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:00:00Z
-updated: 2026-10-07T20:46:11Z
+updated: 2026-10-07T22:31:22Z
 ---
 
 # research/g2_divergence/c1/child_count_identity_l36/doors/bounded_summary_obstruction
@@ -40,13 +40,16 @@ target, not a hope.
 developed downstream of this identity).** The transition-system line made
 the conjecture theorem-backed on two axes: the pure-lattice coarsened key
 (u mod 27, T, kappa, B_b) fails to be one-generation determining at every
-lattice depth b (L152), and the one-generation-exact affine state is not
+lattice depth b (L152: one colliding key value per b, not every
+pure-lattice coarsening), and the one-generation-exact affine state is not
 two-generation determining (L163) -- so a working summary cannot stop at
 the first affine stage; the affine filtration grows by one 3-power and one
 additive term per generation (L163(a)), which is the
 substitution-presentation recipe recorded on
-[[research/g2_divergence/c1/odd_children_rotation_l14/doors/_index|L14's door]],
-and whether any fixed truncation of it is transition-stable is open. The
+[[research/g2_divergence/c1/odd_children_rotation_l14/doors/_index|L14's door]]
+and pursued on L133's
+[[research/g2_divergence/c1/boundary_consumption_transitions_l133/doors/substitution_presentation/_index|substitution_presentation]]
+door, and whether any fixed truncation of it is transition-stable is open. The
 affine-refinement case and the census-constancy question (measured
 straggler sets constant in every tested range) remain open -- the latter
 is the sharpest single kill-or-confirm numerical target this line leaves.

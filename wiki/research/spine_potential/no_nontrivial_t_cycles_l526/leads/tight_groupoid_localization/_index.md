@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:36:03Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization
@@ -39,7 +39,8 @@ Exel's tight groupoid) and the amenability layer
 (Ceccherini-Silberstein--Grigorchuk--de la Harpe's pseudogroup
 Folner/Tarski theory) both exist at monograph grade, so the word-level
 amenability fence the grave wanted from an Ore group of fractions is
-well-posed for the Collatz pseudogroup itself -- and its C*-face lands
+well-posed for the pseudogroup the Collatz germs generate -- and its
+C*-face lands
 on the operator home already recorded on
 [[research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|L66's
 Mori reducing-subspaces lead]].
@@ -84,11 +85,13 @@ carded at
 [[../library/ceccherini_grigorchuk_delaharpe_1999_amenability/_index|Ceccherini-Silberstein--Grigorchuk--de la Harpe (1999)]]
 with the statements checked against the arXiv post, proofs not
 verified. Hypothesis placement, from the card: both theorems are for
-pseudogroups per Definition 1 (closed under restriction and finite
-gluing); the "Collatz pseudogroup" below is the inverse monoid of
-germs, and the pass to the generated pseudogroup is unstated. So
-"amenable or paradoxical" is well-posed for the Collatz pseudogroup as
-it stands, domains intact: the question the sibling
+pseudogroups per Definition 1 (pages 2-3: closed under restriction to
+any subset of a domain and under finite gluing), and the inverse monoid
+of germs is not closed under either, so the theorems apply only after
+passing to the pseudogroup the germs generate, a step this lead does
+not carry out. So "amenable or paradoxical" is well-posed for that
+generated pseudogroup, its residue-class domains intact, not for the
+inverse monoid as it stands: the question the sibling
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|Tarski-side
 lead poses for Kohl's three-involution group G_T]], asked one grade
 lower -- and at pseudogroup grade the twin fence comes
@@ -141,9 +144,9 @@ case, so by
 and
 [[../library/ceccherini_grigorchuk_delaharpe_1999_amenability/theorem_7|Theorem 7]]
 it is one shape a verdict in step (iii) of the upgrade condition could
-take for the Collatz pseudogroup: a fixed finite set R of germs and an
-ε > 0 with |∂_R F| ≥ ε|F| for every finite non-empty F ⊂ Z, with no free
-subgroup and no ping-pong. The manuscript's transport input -- F moves
+take for the pseudogroup the Collatz germs generate: a fixed finite set
+R of germs and an ε > 0 with |∂_R F| ≥ ε|F| for every finite non-empty
+F ⊂ Z, with no free subgroup and no ping-pong. The manuscript's transport input -- F moves
 any separated pair of internal basic dyadic intervals affinely onto any
 other such pair -- has no stated analogue for the Collatz germs, whose
 domains are residue classes and whose compositions parity constrains, so
@@ -171,8 +174,8 @@ groupoid isomorphism carries the 3n + 1 marked pair to the 3n - 1
 marked pair -- the sign content is the non-existence of a
 marking-preserving isomorphism, since a bare isomorphism that
 ignores the marking always exists by the flip above.
-(iii) Decide the CGH mean/paradox dichotomy for the Collatz
-pseudogroup -- the verdict is sign-blind by the flip and feeds the
+(iii) Decide the CGH mean/paradox dichotomy for the pseudogroup the
+Collatz germs generate -- the verdict is sign-blind by the flip and feeds the
 leg (d) fence only. A construction passing (i) alone already meets
 the grave's stated reopening condition, which asks only for a
 localization retaining the domain calculus and the +1 sign-site;

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T15:39:10Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-10-07T22:37:25Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/split_support_three_frame_rung/evidence
@@ -36,10 +36,12 @@ All arithmetic exact (Python arbitrary-precision integers); no float
 decides anything.
 
 - `probe.py` — the engine: F1/F2 enumeration (fixed-cut interior
-  convention), the exact two-/three-monomial defect forms verified
-  literally against direct perturbed-word rho, the three-frame closure
-  test, the dominance-budget classification, the adjacent-triple
-  coalescence control, and the per-site divisibility checks.
+  convention), the exact two-/three-monomial defect forms (each F1 form
+  checked against the changed-summand computation from the moved
+  heights, and the first 64 rows of each family per level against
+  direct perturbed-word rho), the three-frame closure test, the
+  dominance-budget classification, and the per-configuration
+  divisibility checks.
 - `horizon_sample.py` — the deterministic j = 9..13 horizon sample
   (fixed quantile grid plus seeded pairs).
 - `j12_extended_shifts.py` — the {-2..2}^2 extended-shift retest of the
@@ -71,6 +73,10 @@ decides anything.
 - `assets/breadth/`, `assets/deepening_j6/`, `assets/deepening_j7/`,
   `assets/deepening_j8_F1/` — per-level F1/F2 census tables (the j = 7
   and j = 8 closures 168,555/168,555 and 810,753/810,753 live here).
+- `assets/coalescence_coefficients.json` — the sibling lead's
+  adjacent-triple coalescence-identity tables (1,960 triples, zero
+  identity failures) and its 32 signed coefficient cases, retained as
+  printed; no script here generates or re-runs them.
 - `assets/horizon_j12/`, `assets/horizon_j13/` — the a_j = 1 failure
   band records, including the extended-shift outputs.
 - `assets/shift_patterns_j7/`, `assets/shift_patterns_j8/` — which of

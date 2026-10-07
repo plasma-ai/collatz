@@ -1,9 +1,10 @@
 ---
 name: research/wall/wallb/d2_d3/shallow_chain_kill_l247/doors/margin_events
 desc: |
-  F-a fence: the all-(n0, r) chain-existence clause rests on the
-  landing analysis except at margin events. Every event needs drift
-  |eta| > 1; in-window-ness is the word condition d <= 2l;
+  F-a fence: L247's open supply hypothesis H_Fa (all-(n0, r) chain
+  existence) follows from the landing analysis except at margin
+  events. Every event needs drift |eta| > 1; in-window-ness is the
+  word condition d <= 2l;
   (3^(t+3)+5)/16 gives in-window l = 2 events at every scale —
   floor-guarded avoidance is dead; no m = -1 event is l=1-in-window;
   every negative-margin event fires within d steps of its 2-adic
@@ -13,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:37:50Z
-updated: 2026-10-07T20:49:19Z
+updated: 2026-10-07T22:38:32Z
 ---
 
 # research/wall/wallb/d2_d3/shallow_chain_kill_l247/doors/margin_events
@@ -29,8 +30,10 @@ non-existence datum.
 isolated-miss + no-3-consecutive-deep + X4-shift analysis, which
 covers bump levels l in {0, 1, 2} provided the 4^l-bumped heads
 share their deep/shallow itinerary. The all-(n0, r) existence clause
-is therefore proved modulo margin events blocking every l on every
-rung of the z-ladder.
+is L247's supply hypothesis H_Fa, not a proved clause: the landing
+analysis would give it unless margin events block every l on every
+rung of the z-ladder, and termination of the z-ladder is H_Fa's open
+obligation.
 
 **The window, exactly.** For a base state x with b = bitlen(x), put
 M(x) = |x - 3*2^(b-2)| and mu(x) = x/2^(b-1) in [1, 2); for a

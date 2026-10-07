@@ -122,7 +122,7 @@ status: proved
 tier: 0
 depends_on: [L601, L577]
 created: 2026-07-31T15:10:00Z
-updated: 2026-10-07T21:49:43Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g1_tower/L602_quasi_affine_reach_package
@@ -139,12 +139,14 @@ conditional on Vaananen-Wallisser 1989. Records chain link 4's exact
 currency.
 
 [[theory/g1_tower/L602_quasi_affine_reach_package/evidence/_index|evidence/]]: Four of the derivation package's drivers, run from their one home:
-Lemmas A-C and Theorem R checked exactly at every anchor of 407
-schedules with R.2 against the raw H1 definition; the exact VW
-threshold chart with integer certificates; the independent census
-implementation producing (3246, 219, 3027, 1464) with the lex-tie
-closure and the doubling probe; and the K=4 brute-force audit.
-main.py runs all four and asserts each all-green closing line.
+407 schedules with Lemma A checked exactly at every anchor and
+Lemmas B-C and Theorem R only at the late anchors of each
+long-enough window (short-window schedules skipped), R.2 against the
+raw H1 definition; the exact VW threshold chart with integer
+certificates; the independent census implementation producing
+(3246, 219, 3027, 1464) with the lex-tie closure and the doubling
+probe; and the K=4 brute-force audit. main.py runs all four and
+asserts each all-green closing line.
 
 ***
 

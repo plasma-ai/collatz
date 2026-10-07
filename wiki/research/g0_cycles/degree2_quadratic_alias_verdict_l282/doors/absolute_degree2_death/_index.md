@@ -1,20 +1,19 @@
 ---
 name: research/g0_cycles/degree2_quadratic_alias_verdict_l282/doors/absolute_degree2_death
 desc: |
-  Door (dormant): upgrade the relative verdict -- death against the
-  pre-registered family basis -- to an absolute degree-2 impossibility
-  theorem, by proving a completeness theorem for the registered rows
-  (every bar-beating degree-2 candidate violates some registered
-  family) or by exhibiting a candidate that beats the bar on all
-  registered rows yet fails on a realized window, which would name the
-  missing row family. At L282's sixteen decided instances both routes
-  need restating, since L282 excludes any candidate beating the bar on
-  every registered row there.
+  Door (dormant): extend L282's degree-2 death beyond its grid and
+  L281's atom set. L282's corrected scope fence makes the registered
+  families necessary rows, so death holds for the true degree-2
+  program at its sixteen instances; there a separating candidate
+  (beating the bar on every registered row) cannot exist and a
+  completeness theorem for the rows is vacuous. What remains open is
+  death at instances off the grid and for candidates over a larger
+  atom set.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T20:55:00Z
-updated: 2026-10-07T21:02:01Z
+updated: 2026-10-07T22:29:21Z
 ---
 
 # research/g0_cycles/degree2_quadratic_alias_verdict_l282/doors/absolute_degree2_death
@@ -25,15 +24,15 @@ updated: 2026-10-07T21:02:01Z
 
 ## What this door is
 
-The claim's verdict is death RELATIVE to the pre-registered family
-basis: the registered families are necessary rows (any genuine
-degree-2 certificate must beat the bar on each), so their death kills
-everything the true program admits *that the rows see*. The absolute
-question — is there no degree-2 certificate at all, against the full
-realized-window program? — is strictly stronger and is not decided
-here.
+The claim's verdict is stated as death relative to the pre-registered
+family basis. The registered families are necessary rows (any genuine
+degree-2 certificate must beat the bar on each, and each is a class of
+realized windows), so, as L282's corrected scope fence states, their
+death is death of the true degree-2 program at each of the sixteen
+grid instances. What L282 does not decide is degree-2 death beyond
+this grid and beyond L281's atom set; that is the open question here.
 
-Two routes would close the gap. A *completeness theorem* for the
+Two routes were first named for the gap. A *completeness theorem* for the
 basis: prove that any gauge-fixed degree-2 candidate beating the bar
 on every registered family also beats it on every realized window
 family — then relative death becomes absolute. Or a *separating
@@ -42,15 +41,13 @@ some realized window family refutes it — that would both witness the
 gap and name the row family the basis is missing (the registration
 discipline then adjoins it and re-decides).
 
-Both routes need restating before they are worked at L282's sixteen
-decided instances. There L282 proves that no candidate beats the bar
-on every registered family, so a separating candidate in the second
-sense cannot exist and the completeness implication of the first
-holds vacuously. With the rows necessary, as L282's scope fence
-asserts, the relative verdict already excludes every certificate the
-full program could admit. What the absolute question adds beyond
-that is not stated exactly on this page or on L282's fence, and an
-attack should first state it.
+Neither route has content at L282's sixteen decided instances. There
+L282 proves that no candidate beats the bar on every registered
+family, so a separating candidate in the second sense cannot exist and
+the completeness implication of the first holds vacuously. An attack
+works off the grid or over a larger atom set: register the basis at a
+new instance (or for the new atoms), decide it, and only there ask
+whether a registered-row survivor fails on a realized window.
 
 ## Why dormant
 

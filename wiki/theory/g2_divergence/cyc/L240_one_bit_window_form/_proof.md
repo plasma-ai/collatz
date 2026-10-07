@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:40:00Z
-updated: 2026-10-07T20:02:46Z
+updated: 2026-10-07T22:41:42Z
 ---
 
 # Proof of L240 (one-bit window form)
@@ -81,10 +81,13 @@ beyond L239's inputs. The chain:
 
 - **C2 (floor):** x_min > X_0 = 2^71 - 1 -- the verified convergence
   floor (Barina lineage: D. Barina, J. Supercomputing 77 (2021)
-  2681-2688 published 2^68; 2^71 is the verified extent consumed
-  here). A computational input.
-- **C7 (printed ceiling):** the Simons-de Weger band ceiling, Acta
-  Arith. 117.1 (2005), Theorem 3(d), band 91 <= m <= 515619:
+  2681-2688 published 2^68; the consumed 2^71 extent is published in
+  D. Barina, J. Supercomputing 81 (2025), art. 810, Section 6 and
+  Table 10: every positive integer below 2^71 converges). A
+  computational input.
+- **C7 (printed ceiling):** the Simons-de Weger band ceiling,
+  version 1.44 (2010) of the Acta Arith. 117.1 (2005) paper,
+  Theorem 3(d), band 91 <= m <= 515619:
   K < K_ceil(m) = 1.4784 m delta^m -- a PRINTED literature input whose
   derivation is Rhin-based. Transcendence enters HERE and only here;
   this claim is therefore NOT transcendence-free -- that distinction
@@ -293,8 +296,10 @@ with its provenance fence.
   did NOT re-derive wsum(q') -- that reproduction is the window
   theorem's own verification obligation, not this claim's. If the
   window theorem's X* ever moves by even one digit, section 3's
-  product must be re-certified -- a one-line rerun; `evidence/main.py`
-  takes X* as a named constant (door: recertify_on_x_star_move).
+  product must be re-certified: `evidence/main.py` takes X* as a named
+  constant, and its pinned record brackets (product, log2, width) are
+  restated wherever the move shifts them (door:
+  recertify_on_x_star_move).
 - The wedge-hybrid window theorem itself (W92*, its Theorem-21'
   lineage, and the census of Cor-5 candidates behind it) is
   cycles-area material entangled with the filed

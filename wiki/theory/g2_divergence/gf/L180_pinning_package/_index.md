@@ -55,7 +55,7 @@ status: proved
 tier: 0
 depends_on: [L172]
 created: 2026-07-23T22:45:00Z
-updated: 2026-10-07T19:32:55Z
+updated: 2026-10-07T22:41:14Z
 ---
 
 # theory/g2_divergence/gf/L180_pinning_package
@@ -106,7 +106,7 @@ family C's remark pins down. The open program that would use these walls -- a
 Polya-Carlson/Szego analog below radius 1, and the two residual routes it
 leaves -- is recorded on the doors, not claimed:
 [[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|mt1_below_radius_one_criterion]]
-(the named theorem target, five proven constraints, and the sharpened odd-prime
+(the named theorem target, four proven constraints, and the sharpened odd-prime
 valuation-growth crossing shape) and
 [[research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/_index|ap_dichotomy_indicator]]
 (the one place Polya-Carlson genuinely applies at radius 1 to a forward-orbit
@@ -202,7 +202,7 @@ review of this claim is retained in this repository. As of
   and reviewer; the retained reviewer harness there is a leg, not a report.
 - [ ]
   [[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|mt1_below_radius_one_criterion]]
-  -- the named theorem target the package fences, with its five proven
+  -- the named theorem target the package fences, with its four proven
   constraints and two residual routes.
 - [ ]
   [[research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/_index|ap_dichotomy_indicator]]

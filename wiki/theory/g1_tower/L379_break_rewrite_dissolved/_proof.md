@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:10:00Z
-updated: 2026-10-07T20:21:06Z
+updated: 2026-10-07T22:39:59Z
 ---
 
 # theory/g1_tower/L379_break_rewrite_dissolved/_proof
@@ -400,6 +400,7 @@ QED
 - Every kill on this page is a cycle or mantissa-return statement.
   Nothing here claims divergent-orbit consequences, and nothing
   claims the all-deep cycle stratum (delta >= 2) is dead: the
-  unconditional full-stratum death is all-tight cycles only
-  (S-dagger (a)); the residual band of E1 is where the break ledger
-  lives.
+  unconditional full-stratum death is deep-top all-tight cycles only
+  (S-dagger (a); all-tight cycles with a depth-1 hop, the trivial
+  cycle among them, are not excluded); the residual band of E1 is
+  where the break ledger lives.

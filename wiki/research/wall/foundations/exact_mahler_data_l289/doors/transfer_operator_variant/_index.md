@@ -3,15 +3,17 @@ name: research/wall/foundations/exact_mahler_data_l289/doors/transfer_operator_v
 desc: |
   Dormant door: the predecessor-sum (transfer) operator
   (Lf)(y) = f(2y) + 1_{2Z_2}(y) f((y-1)/3) admits the same exact
-  Mahler treatment via the two-branch binomial transforms of (4d)
-  -- backward orbit data in place of forward composition.
+  Mahler treatment, the even branch through (4d)'s binom(2y, m)
+  transform and the odd branch through an inverse-branch analog not
+  yet worked out -- backward orbit data in place of forward
+  composition.
   Undeveloped: nothing downstream needs it, and the finite-window
   kill of L290 applies to its windows identically.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T21:30:00Z
-updated: 2026-10-07T21:04:40Z
+updated: 2026-10-07T22:38:15Z
 ---
 
 # research/wall/foundations/exact_mahler_data_l289/doors/transfer_operator_variant
@@ -31,12 +33,15 @@ f o C. The dual bookkeeping object is the predecessor-sum operator
 summing f over the C-preimages of y (every y has the even
 predecessor 2y; y has an odd predecessor (y - 1)/3 exactly when
 y - 1 in 3 (1 + 2Z_2), i.e. on a clopen set -- the indicator
-placement follows the branch structure of C). The identical machinery
-applies: expand each summand through the binomial transforms of the
-claim's (4d) (the substitution y -> 2y through the binom(2y, m)
-transform; the substitution y -> (y-1)/3 through the inverse-branch
-analog), producing an explicit integer-matrix action on Mahler
-coefficients with its own band and column structure.
+placement follows the branch structure of C). The same machinery
+applies: expand the substitution y -> 2y through the claim's (4d)
+binom(2y, m) transform, and the substitution y -> (y-1)/3 through an
+inverse-branch analog of (4d)'s binom(3y+1, m) transform, which (4d)
+does not supply, producing an explicit matrix action on Mahler
+coefficients with its own band and column structure. Its
+entries are 2-adic integers, not all rational integers: on the odd
+branch binom((y - 1)/3, m) has Mahler coefficients in Z[1/3] (already
+-1/3 at m = 1, y = 0).
 
 **Why dormant.** No downstream consumer exists: the level-blindness
 kill of

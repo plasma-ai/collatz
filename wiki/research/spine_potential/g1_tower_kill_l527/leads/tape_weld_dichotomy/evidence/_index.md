@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:27:09Z
-updated: 2026-10-03T02:46:41Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/evidence
@@ -31,8 +31,9 @@ updated: 2026-10-03T02:46:41Z
 [[research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/evidence/repair_checks.py|repair_checks.py]]: ...
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/evidence/verify/_index|verify/]]: Preserved disjoint verifier legs and candidate records for two pinned
-surfaces: refuted-as-stated on the original frozen package, and
-refutation-failed on the repaired package as of 2026-07-31.
+surfaces: refuted-as-stated on the package frozen on 2026-07-31 (the
+lead's second verification), and refutation-failed on the repaired
+package as of 2026-07-31.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/evidence/weld_dichotomy.py|weld_dichotomy.py]]: ...
 

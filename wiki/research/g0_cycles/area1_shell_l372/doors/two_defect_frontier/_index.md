@@ -6,9 +6,10 @@ desc: |
   CANDIDATE-REPAIRED (Lemma SZ re-derived at exact integer
   predicates), one independent audit of the repair filed (refutation
   failed) and ungraded; the magnitude-2 single-defect leg is LANDED as
-  L587. Live frontier: grading the filed audit; the r >= 3 family is re-classified by the area_r_usable_depth_collapse
-  door. The 4-term S-unit premise and 92.8/76.0 split are repaired as
-  unsupported.
+  L587 (open on the ledger: candidate proof awaiting audit). Live
+  frontier: grading the filed audit; the r >= 3 family is
+  re-classified by the area_r_usable_depth_collapse door. The 4-term
+  S-unit premise and 92.8/76.0 split are repaired as unsupported.
 tags: []
 sources: []
 statement: |
@@ -23,7 +24,7 @@ statement: |
   separately named leg with its own collapse, not a sub-case.
 status: open
 created: 2026-07-23T18:20:00Z
-updated: 2026-10-07T20:30:13Z
+updated: 2026-10-07T22:29:55Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/two_defect_frontier

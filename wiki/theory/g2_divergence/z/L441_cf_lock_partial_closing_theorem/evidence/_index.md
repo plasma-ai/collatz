@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:08:20Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/evidence
@@ -28,7 +28,8 @@ composition (bits 90/1063), the demand at all 9 pairs, the
 L(23683)/L(23684) boundary re-derived; the quadratic-bound grid
 with the d(26000) = 12983 pin and the anti-aligned control; and a
 direct orbit hunt: all 8192 odd starts below 2^14, the kill window
-appears nowhere. Exit 0 = all attacks survived.
+starting at none of the first 200 positions of any parity word.
+Exit 0 = all attacks survived.
 
 ***
 

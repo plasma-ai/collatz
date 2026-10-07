@@ -50,7 +50,8 @@ What this checks
    (k=7 -> 13, k=9 -> 7; 63 raw). The minimal witness (k=3, A=5,
    S={0,2}, b_2=4, n=5, three completions) is confirmed, and the
    twin family at the realized 17-cycle's (n, A, k) = (17, 11, 7)
-   with index 4 freed and final exponent 7 -> 9 is present.
+   (cycle exponents (0,1,2,3,5,6,7)) with index 4 freed, b_5 6 -> 5
+   and b_6 7 -> 9 is present.
 4. Full-equation solutions in the same boxes (S = {0..k-1}: the
    cycle equation n D = Sigma): exactly 8 for 3n+1 and 27 for the
    twin, each verified NONDEGENERATE by direct enumeration of all
@@ -438,8 +439,8 @@ def main():
                      if f[:2] == (7, 11) and f[4] == 17), None)
     checker.check('twin family at the 17-cycle frame (n=17, A=11, '
                   'k=7): S = {0,1,2,3,5,6}, exponents '
-                  '(0,1,2,3,5,9) -- index 4 freed, last exponent '
-                  '7 -> 9', adjacent is not None
+                  '(0,1,2,3,5,9) -- index 4 freed, b_5 6 -> 5, '
+                  'b_6 7 -> 9', adjacent is not None
                   and adjacent[2] == (0, 1, 2, 3, 5, 6)
                   and adjacent[3] == (0, 1, 2, 3, 5, 9))
 

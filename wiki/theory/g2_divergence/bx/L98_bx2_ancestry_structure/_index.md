@@ -54,7 +54,7 @@ status: proved
 tier: 0
 depends_on: [L96, L97, L34, L32]
 created: 2026-07-23T21:30:00Z
-updated: 2026-10-07T20:02:12Z
+updated: 2026-10-07T22:42:01Z
 ---
 
 # theory/g2_divergence/bx/L98_bx2_ancestry_structure
@@ -209,8 +209,10 @@ standing prose. The verification record and the door:
    phase-average engines are its first rungs, and clearing 1/2 closes
    the repair question negatively.
 2. Or attempt the positive construction: a divergent ray with a
-   label-compatible backward forest of growth exponent in [1/4, 1/2],
-   verified as a class-A member.
+   label-compatible backward forest of growth exponent in (7/16, 1/2]
+   (at least 1/4 by this claim alone; above 7/16 under BX(eps, 3) by
+   [[theory/g2_divergence/bx/L130_windowed_level3_engine/_index|L130]],
+   proved, tier 0), verified as a class-A member.
 
 ## Research
 

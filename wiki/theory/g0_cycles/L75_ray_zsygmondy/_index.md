@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: [L3, L73]
 created: 2026-07-23T16:50:00Z
-updated: 2026-10-07T19:28:04Z
+updated: 2026-10-07T22:39:10Z
 ---
 
 # theory/g0_cycles/L75_ray_zsygmondy
@@ -151,9 +151,9 @@ divisor-lattice ray program and its coprime-direction boundary]].
 **Standing.** Proved by the argument in [_proof.md](_proof.md) on the classical
 external input [Z]; machine evidence green. The g = 1 gap is stated as THE gap,
 not papered over: the lemma covers exactly the imprimitive part of the window.
-Author-recorded (tier 0): no independent verification record (revision, scope,
-verdict) is retained under `evidence/verify/`; the standing rests on the proof
-and evidence named here.
+Author-recorded (tier 0): no independent verification record (subject paths,
+date, scope, verdict) is retained under `evidence/verify/`; the standing rests
+on the proof and evidence named here.
 
 ## Roadmap
 

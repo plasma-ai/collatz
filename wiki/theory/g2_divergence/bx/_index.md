@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:40:00Z
-updated: 2026-10-07T20:19:43Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g2_divergence/bx
@@ -65,9 +65,10 @@ an axiom package on class-A systems -- unique even preimage,
 3-adic label transport losing one level per odd backward step,
 the odd-preimage law with per-point branch counts, eps-gauge,
 and the difference-inequality system with C1-windows.
-Genuine T and T_minus comply at every level; 3|b members refute
-every labeling, so BX is strictly beyond Ax1-Ax3; the ghost-ray
-member S* fails BX1. Proved; map: class-A shortcut systems.
+Genuine T and T_minus comply at every level; j = 1 members with
+3|b refute every labeling, so BX is strictly beyond Ax1-Ax3; the
+ghost-ray member S* fails BX1. Proved; map: class-A shortcut
+systems.
 
 [[theory/g2_divergence/bx/L97_backward_tree_floor/_index|L97_backward_tree_floor/]]: L97 (backward tree floor): the backward-counting engine -- in any
 class-A member with the level-2 package BX(eps, 2), the backward

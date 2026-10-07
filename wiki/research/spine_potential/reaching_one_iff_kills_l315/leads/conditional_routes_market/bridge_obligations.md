@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:25:41Z
-updated: 2026-10-07T21:33:00Z
+updated: 2026-10-07T22:36:42Z
 ---
 
 # Priced bridge obligations for the live market rows
@@ -205,10 +205,12 @@ therefore WORTHLESS-WITH-PROOF for L568's every-rung target; the proof is
 (vi) on those rungs, and it kills the route whatever the preprint's
 standing.  The preprint's base-2 supply cannot serve those rungs: every
 prime with primitive root 2 has \((2|p)=-1\), and its base-2
-construction runs through \(p\equiv5\pmod 8\).  Rungs with \(E\) and
-\(k\) both even are not coprime, so they are not ladder rungs and the
-front excludes them.  The remaining open route is a different hypothesis
-and not a row of this market: a bounded-index reservoir serving the
+construction takes Lemma 2.4's class \(p\equiv3\pmod 8\) (the table on
+page 7) or the class \(p\equiv5\pmod 8\) that the remark on page 8
+allows.  Rungs with \(E\) and \(k\) both even are not coprime, so they
+are not ladder rungs and the front excludes them.  The remaining open
+route is a different hypothesis and not a row of this market: a
+bounded-index reservoir serving the
 \(E\)-odd, \(k\)-even rungs (index-2 primes,
 \(\operatorname{ord}_p(2)=(p-1)/2\), as at 23 and 311).  The same
 preprint's construction supplies one thin class of them: Theorem 1.1

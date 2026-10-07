@@ -45,7 +45,7 @@ What this checks
    ratios of height <= 33 has exactly 226 members; every census
    ratio in the mode's battery carries a certified positive floor
    D_u(O) >= floor_j for every decade j <= 104 (coverage through
-   O <= 10^105); worst-decade kappa_eff lands in the recorded range
+   O <= 10^104); worst-decade kappa_eff lands in the recorded range
    (>= 1000, <= 2e6); the BD floor is consistent with a direct
    exact-bracket scan at M = 3900 for the small ratios; the
    3-smooth negative controls u = 3 and u = 9 report zero usable
@@ -497,7 +497,7 @@ kmin = min(kappa_worst)
 kmax = max(kappa_worst)
 checker.check(f'BD coverage: all {len(bd_ratios)} battery ratios carry '
               'certified positive floors at every decade j <= 104 '
-              '(O <= 10^105)', coverage_ok)
+              '(O <= 10^104)', coverage_ok)
 checker.check(f'BD quality: worst-decade kappa_eff in [1000, 2e6] across '
               f'the battery (min {float(kmin):.0f}, max {float(kmax):.3g})',
               kmin >= 1000 and kmax <= Fraction(2 * 10**6))

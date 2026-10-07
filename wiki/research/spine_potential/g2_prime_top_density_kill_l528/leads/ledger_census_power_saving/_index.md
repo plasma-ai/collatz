@@ -14,7 +14,7 @@ sources: []
 research_state: blocked
 review_status: needs_update
 created: 2026-07-31T22:19:49Z
-updated: 2026-10-07T20:54:52Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving
@@ -26,9 +26,9 @@ ledger_census.py (the proved-rows-only replacement chain),
 exponent_sharpening.py (the optimal Chernoff tilt and the sharp
 s > 138/139 reach), ks_ledger_discharge.py (the L565 CONCLUSION
 discharge chain), reach_separation.py (the calibrated dyadic-block
-probe), and two independent verifiers (converge_independent.py,
-resolve_independent.py) re-deriving the rules shared-nothing.
-Stdlib only; every verdict printed.
+probe), and two shared-nothing author-side checks, tier 0
+(converge_independent.py, resolve_independent.py), re-deriving the
+rules. Stdlib only; every verdict printed.
 
 ***
 
@@ -139,8 +139,9 @@ Exactly checked (`evidence/exponent_sharpening.py`):
   collapse), `4/5 ≤ 138/139` (the small-`n` exception term),
   `138/139 < 1` (dyadic summability), and b1's geometric certificate
   transfers as `2·277^139 ≥ 278^139`;
-- side effect: the block at which the per-window bound first beats the trivial
-  `N_J ≤ 2^J` moves from `J = 2801` to `J = 1808`.
+- side effect: the block at which the per-window bound `8(J+1)2^{δ2·J}` first
+  beats the trivial `N_J ≤ 2^J` moves from `J = 2901` to `J = 1935` (exact real
+  exponent; flooring `δ2·J` gives `2801` and `1808`).
 
 **Owed source check, stated as owed.** The improvement is a strict tightening
 of one inequality inside the corpus's instantiation, valid for any derivation

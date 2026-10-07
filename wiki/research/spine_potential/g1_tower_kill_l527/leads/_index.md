@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-10-07T22:21:06Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -355,11 +355,11 @@ consumes it.
 [[research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|qdifference_window_correction/]]: Primary-source transcription behind the q-difference fence: the
 recorded ceiling B/A < 3/2 is only the Szász 1915 (beta = 0) slice
 of Zudilin — the construction's optimized window is golden, and its
-2-adic transposition puts (3,2) inside it (L3 < 144/89 < φ). The
-AMV primary is retired NEGATIVE (window tops at 1.0725 < L3); the
-published p-adic windows covering L3 are the Väänänen–Wallisser
-pair (1989 imported on the ramp lead; 1991 measure strength) — the
-fence's force is entirely off-ray.
+2-adic transposition puts (3,2) inside it (log2 3 < 144/89 < φ).
+The AMV primary is retired NEGATIVE (window tops at 1.0725 <
+log2 3); the published p-adic windows covering log2 3 are the
+Väänänen–Wallisser pair (1989 imported on the ramp lead; 1991
+measure strength) — the fence's force is entirely off-ray.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitization_splitting/_index|rdx_finitization_splitting/]]: The SUST finitization step named exactly: (S) ⟺ (S_tail) ∧ RDX
 (candidate proof), and word-level RDX is FALSE by the burst–cooldown
@@ -564,10 +564,11 @@ throughout.
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality/]]: H1 depth ramps make the tape an exact q-power ladder: the AP-ramp seed
 collapses to a single Tschakaloff value, and a self-contained candidate
 proof gives irrationality for the even-AP family and eventual-tail
-shifts -- the first explicit DIV*-and-H1 family carrying TIF*'s
-conclusion; parity-free algebra extends coverage to every integer
-increment, including the canonical L614 witness word. Tier 0; novelty
-unresolved.
+shifts -- in this corpus the first explicit DIV*-and-H1 family
+carrying TIF*'s conclusion; parity-free algebra extends coverage to
+every integer increment, including the canonical L614 witness word.
+Tier 0; no novelty: the 2-adic lemma is a special case of
+Vaananen-Wallisser.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_resonant_comb_extension/_index|tschakaloff_resonant_comb_extension/]]: The specialized 2-adic Tschakaloff lemma of
 tschakaloff_ramp_seed_irrationality applies verbatim to a strictly

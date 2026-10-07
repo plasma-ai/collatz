@@ -37,7 +37,7 @@ statement: |
 status: open
 depends_on: [L167, L205]
 created: 2026-07-28T04:10:12Z
-updated: 2026-10-07T22:12:09Z
+updated: 2026-10-07T22:44:36Z
 ---
 
 # theory/wall/wallb/d4_d5/L572_exclusion_ledger_corrected
@@ -51,7 +51,8 @@ updated: 2026-10-07T22:12:09Z
 ledger is refuted as stated on a single displayed price — the
 compound `K = 1` EVEN3X1 parenthetical, costed at the z-parameter's
 modulus instead of the member set's — while every other clause
-survived attack. This shell holds the corrected row under a live id
+survived the refutation attempt (a secondary finding against clause
+(ii)'s quantifier is recorded below). This shell holds the corrected row under a live id
 so the ledger's frontier has somewhere to route: the minimal_budget
 question and the positive-budget frontier continue here, and the
 narrow corrected sub-ledger already stands proved self-contained at

@@ -77,8 +77,9 @@ statement: |
   orbit-FIRST letter through the source residue class mod 2^{2t}
   -- a SOURCE-anchored 2-adic read. Neither read derives the
   other: the formal supports are disjoint (opposite word ends,
-  opposite completions), and no derivation exists in either
-  direction short of a separation model. Realization on the
+  opposite completions), and no derivation in either direction is
+  exhibited (a separation model would make the non-derivability a
+  theorem). Realization on the
   shared family is the two reads COMPOSED through word order:
   the candidate form for the wall's missing object sharpens to an
   ORDER-COUPLED PAIR of anchored reads -- source-side 2-adic
@@ -89,7 +90,7 @@ status: proved
 tier: 0
 depends_on: [L214, L233, L245]
 created: 2026-07-23T23:05:00Z
-updated: 2026-10-07T20:09:41Z
+updated: 2026-10-07T22:49:45Z
 ---
 
 # theory/wall/wallb/value_law/L253_margin_collatz_comparison
@@ -205,7 +206,14 @@ c (2^a - q) 2^E for every appended letter a by assuming v_0' = v_0,
 which holds only at a = s (at (3, +1), word (2), a = 8 it gives 1015
 against the true 7); it now derives rho' = q rho + 2^E for every
 realized extension from the closed form of rho and keeps the
-subtraction for a = s alone.
+subtraction for a = s alone. On 2026-10-07 the statement's clause
+(iii) was corrected from "no derivation exists in either direction
+short of a separation model" to "no derivation in either direction is
+exhibited (a separation model would make the non-derivability a
+theorem)": [_proof.md](_proof.md) section (iii) shows only disjoint
+supports and records the separation model as the open
+[[research/wall/wallb/value_law/margin_collatz_comparison_l253/doors/separation_model/_index|separation_model]]
+door.
 
 ## Roadmap
 

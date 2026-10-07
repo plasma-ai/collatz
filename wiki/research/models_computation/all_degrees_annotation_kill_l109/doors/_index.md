@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:42:57Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/models_computation/all_degrees_annotation_kill_l109/doors
@@ -23,9 +23,10 @@ p -> N_p — functions of the signature alone plus limit structure,
 with no polynomial reading of (j, a, val). Incomparable to the
 class killed by L109; not discharged here. Recipe on record: pump
 one Parikh component along a compatible period (L108
-(iii-b)/(iii-c)) to get same-class unbounded d_p while rho grows
-on a strictly different exponential scale; Lemma E supplies the
-scale step.
+(iii-b)/(iii-c), which treats only the m = 3 rigs) to get
+unbounded d_p in one residue class mod M while rho grows on a
+strictly different exponential scale; Lemma E supplies the scale
+step, and keeping the words in one signature cell is still owed.
 
 [[research/models_computation/all_degrees_annotation_kill_l109/doors/refute_the_kill/_index|refute_the_kill/]]: Walled door: the adversarial re-verification program against L109
 — independent re-verification of every certificate against

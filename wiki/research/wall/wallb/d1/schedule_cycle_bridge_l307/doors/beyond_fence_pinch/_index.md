@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:10:00Z
-updated: 2026-10-07T21:14:38Z
+updated: 2026-10-07T22:38:08Z
 ---
 
 # research/wall/wallb/d1/schedule_cycle_bridge_l307/doors/beyond_fence_pinch
@@ -27,10 +27,10 @@ and subcritical exist as arithmetic cells (their slopes N/O lie
 between log2 3 and log2(124/41), a band holding lattice points at
 every large O, for instance (32, 51) at ramp slack 3); whether they
 are ramp-admissible is unexamined, and they are neither enumerated
-nor killed. The tight branch needs no such work: the funded ladder
-starts at O = 17 and has exactly one subcritical cell over all odd O,
-(17, 27), by the monotone compare 9^O > 8^(O+1) iff O >= 18, and BR-K
-kills it.
+nor killed. The tight branch needs no such work: tight cells at odd
+O <= 15 are subcritical but unfunded, the funded tight ladder starts
+at O = 17, and its one subcritical cell over all odd O is (17, 27), by
+the monotone compare 9^O > 8^(O+1) iff O >= 18; BR-K kills it.
 
 Two routes in. Computational: extend the census and run the pinch
 per word -- mechanical, with the enumeration cost growing at the

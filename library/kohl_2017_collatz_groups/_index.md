@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T18:08:05Z
-updated: 2026-10-07T07:08:38Z
+updated: 2026-10-07T22:30:46Z
 ---
 
 # Kohl (2017): the Collatz conjecture in a group theoretic context
@@ -99,7 +99,10 @@ out by John P. McDermott); for |P| > 1 the group CT_P(Z) "has no
 underlying tree structure", but for finite P it is still finitely
 generated (Theorem 3.2). Section 2 proves Proposition 1.2: Proposition
 2.1 (page 2) treats G_C by a table of the actions on the classes 1, 2,
-4, 5 mod 6, and
+4, 5 mod 6 (G_C is the difficult case named in Kourovka 18.47, recorded
+on
+[[kourovka_2026_notebook_unsolved_problems_group_theory/_index|the
+Kourovka card]]), and
 [[kohl_2017_collatz_groups/proposition_2_2|Proposition 2.2]]
 (pages 2–3) treats G_T with the shortcut map T (n/2 on 0(2), (3n + 1)/2
 on 1(2)), the maps f (the words ac, c, b, aba according to n mod 4), r

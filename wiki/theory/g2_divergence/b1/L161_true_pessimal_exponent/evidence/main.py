@@ -17,16 +17,19 @@ What this checks
    canonical floor bracket), and the canonical floor endpoints are
    re-certified: M(407/1024) > 1.0023 > 1 > 0.9993 > M(51/128) for
    f = (z^4+z^6)/(1-z^6).
-4. The surviving six mass certificates (exact rational brackets,
-   80-digit dyadic seeds decided by exact q-th powering, endpoint
-   substitution sound by separate monotonicity in z and 3^theta):
+4. The four surviving mass certificates about f_min, the other two
+   of the six being leg 3's canonical floor endpoints (exact rational
+   brackets with denominator 10^80 from 80-digit decimal seeds, decided
+   by exact q-th powering, endpoint substitution sound by separate
+   monotonicity in z and 3^theta):
    M_min(293/1024) > 1.0014 > 1 > 0.9962 > M_min(147/512);
    M_min(27/64) < 0.518; M_min(21/32) < 0.202.
 5. The placement-minimum mechanism (Lemma S1), both groupings:
    termwise minimality/maximality per triple checked exhaustively
-   over all 3^8 placements of the first 8 triples at every
-   certificate rational, for the start-4 grouping (claim (i)) AND
-   the canonical grouping (which re-derives the L150 reading).
+   over all 3^8 placements of the first 8 triples at the exact
+   sample values z = 1/2, 7/10, 9/10, for the start-4 grouping
+   (claim (i)) AND the canonical grouping (which re-derives the L150
+   reading).
 6. Atlas identities (surviving arithmetic): all six exact rational
    endpoint identities; plus the killed consequence control -- the
    realized friendliest placement (z^2+z^4)/(1-z^6) is certified
@@ -144,7 +147,7 @@ def check_gap_and_floor(checker):
 # --------------------------------------------------------- survivors
 
 def check_mass_certificates(checker):
-    """Leg 4: the six surviving certificates about f_min."""
+    """Leg 4: the four surviving certificates about f_min."""
     lo, _ = mass_bracket(CLAIMED_FMIN, *CLAIMED_BRACKET[0])
     checker.check('survivor (ii): M_min(293/1024) > 1.0014 > 1',
                   lo > Fraction(10014, 10000))
@@ -161,7 +164,7 @@ def check_mass_certificates(checker):
 
 def check_placement_minimum(checker):
     """Leg 5: Lemma S1 exhaustively over all 3^8 placements of the
-    first 8 triples, both groupings, at every certificate rational."""
+    first 8 triples, both groupings, at exact sample values of z."""
     for label, start in (('start-4 grouping (claim (i))', 4),
                          ('canonical grouping (L150 reading)', 2)):
         triples = [(start + 6 * j, start + 6 * j + 2, start + 6 * j + 4)
@@ -203,9 +206,9 @@ def check_atlas(checker):
 def main():
     arguments = evidence_parser(
         'Verify L161 (refuted as stated): the fence-failure witness and '
-        'census, the gap identity, the canonical floor endpoints, the six '
-        'surviving mass certificates, the placement-minimum mechanism, '
-        'and the atlas identities.'
+        'census, the gap identity, the canonical floor endpoints, the four '
+        'surviving f_min mass certificates, the placement-minimum '
+        'mechanism, and the atlas identities.'
     ).parse_args()
     checker = Checker()
     n_max = 10 ** 4 if arguments.quick else 10 ** 6

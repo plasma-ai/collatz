@@ -65,7 +65,7 @@ depends_on:
   - L419
   - L548
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T22:11:43Z
+updated: 2026-10-07T22:39:47Z
 ---
 
 # theory/g2_divergence/L418_deep_funnel_identification
@@ -108,8 +108,9 @@ the artifact of record. Their old standing and roadmap language is historical,
 not a live warrant; the successor carries the re-scoped clause set and copied
 open work. The rows the retained text cites as the DEEP branch and the
 coset-minimum target are themselves refuted as written: L417's four-gap core
-was refuted as stated in L566's verification, and L419's qualified successor
-is L568.
+was refuted as stated in L566's verification, and L419's successor L568 was
+itself refuted as stated and re-scoped to a coset dictionary and a conditional
+reduction.
 
 [[research/g2_divergence/deep_funnel_identification_l418/doors/_index|doors/]]:
 The funnel's one owed item as a door: the identity weld.  The F1

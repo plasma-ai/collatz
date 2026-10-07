@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:19:14Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:39:15Z
 ---
 
 # theory/g2_divergence/b1/L191_b_floor_theta4/evidence/verify
@@ -23,8 +23,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** `main.py` was written by the fresh-context verifier
-of the synmint-zeta band during L191's adversarial verification
-round and delivered as a self-contained script (a code family shared
+during L191's adversarial verification round and delivered as a self-contained script (a code family shared
 with L190's second route — the floor pair was verified together).
 One committer addition, declared: a `--quick` gate that verifies the
 crossover brackets by endpoint sign-flip instead of full bisection

@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T08:52:22Z
-updated: 2026-10-07T21:35:31Z
+updated: 2026-10-07T22:34:44Z
 ---
 
 # The degree-two carry-form decision
@@ -86,8 +86,9 @@ unit; division by the monic
 \(\deg r\le2\). Every \(\xi'\in R^{m-1}\) extends to a hyperplane
 point (set \(\xi_m=-u_m^{-1}\sum_{i<m}u_i\xi_i\)), so \(r\) vanishes
 identically on \(R^{m-1}\); evaluation at \(0,\pm e_i,e_i+e_j\) (with
-\(2\) a unit mod odd \(N\)) kills every coefficient. \(m=1\):
-\(q=q_{11}X_1^2=L\cdot(u_1^{-1}q_{11}X_1)\). ∎
+\(2\) a unit mod odd \(N\)) kills every coefficient. \(m=1\): the
+hyperplane is \(\{0\}\), so the constant term \(q(0)\) vanishes and
+\(q=q_{11}X_1^2+q_1X_1=L\cdot u_1^{-1}(q_{11}X_1+q_1)\). ∎
 
 Notes. (i) The statement covers inhomogeneous \(q\) (total degree
 \(\le2\)), so mixed S-degrees \(2,1,0\) cannot escape. (ii) The only

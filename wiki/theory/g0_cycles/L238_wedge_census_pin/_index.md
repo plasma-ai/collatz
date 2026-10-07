@@ -60,7 +60,7 @@ status: proved
 tier: 0
 depends_on: [L119]
 created: 2026-07-24T07:13:07Z
-updated: 2026-10-07T20:40:54Z
+updated: 2026-10-07T22:39:44Z
 ---
 
 # theory/g0_cycles/L238_wedge_census_pin
@@ -93,8 +93,9 @@ exact list of exponent-pair cells the wedge leaves open above the
 verified floor, m = 92..105. Everything that prices or kills cells
 speaks against this list —
 [[theory/g0_cycles/L374_m92_free_kills/_index|L374]] states its six
-free kills and its ladder closures against these cells and consumes
-the census as its duty ledger. The pin certifies two facts at once:
+free kills and its ladder closures against the root-state cells
+(k, N) at the spine exponent pairs (j q', j p') of this census, and
+consumes the census as its duty ledger. The pin certifies two facts at once:
 the exact content of each cross-section (down to the seven exact
 (K, A) pairs at m = 92 and the corner-cell constants), and the
 delta^m cell explosion — the survivor list is infinite in total, so
@@ -162,7 +163,8 @@ is honestly scoped: verbatim from ESS only at n = p-1, extended to
 all n >= 4 by the elementary padding remark in `_proof.md`.
 
 Consumers: [[theory/g0_cycles/L374_m92_free_kills/_index|L374]] (the kills
-and ladder closures are stated against these cells). The
+and ladder closures are stated against root-state cells (k, N) at the
+spine exponent pairs of this census). The
 g2_divergence chapter's counting-door narrative frames this same
 content; the framing informs, this row supports.
 
@@ -203,4 +205,5 @@ minted afresh]].
 
 1. Independent fresh-context adversarial verification of the
    enumeration — the census is load-bearing (L374 states its kills and
-   ladder closures against these cells), so the tier-1 pass is due.
+   ladder closures against root-state cells at its spine exponent
+   pairs), so the tier-1 pass is due.

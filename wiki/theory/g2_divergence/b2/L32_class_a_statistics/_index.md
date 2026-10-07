@@ -37,7 +37,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T20:24:49Z
+updated: 2026-10-07T22:40:54Z
 ---
 
 # theory/g2_divergence/b2/L32_class_a_statistics
@@ -131,7 +131,7 @@ axioms every witness in the b2 lane poisons]].
 [_proof.md](_proof.md). The strongest recorded attack -- allocating Ax3's
 full C2 N^(1/2) slack to every heavy word to inflate the heavy-itinerary
 mass -- fails structurally and is preserved as a walled door with the
-proof's depth-restriction analysis as the brick. The whole statement
+proof's depth choice k* = ceil((7/20) log2 N) as the brick. The whole statement
 survived an independent fresh-context refutation-charge review as of
 2026-09-18 (reviewer: fresh-context session, Claude Fable 5.1; verdict
 **refutation-failed**), graded **PASS** by a separately spawned
@@ -196,7 +196,8 @@ are folded into the standing prose.
 Dormant:
 
 - [ ] Sharpen the shipped constants (rate toward D(11/20 || 1/2), dip exponent
-  toward log 3 / log 4, tighter thresholds) --
+  toward ~0.896 under Ax3's depth cap, short of log 3 / log 4, tighter
+  thresholds) --
   [[research/g2_divergence/b2/class_a_statistics_l32/doors/sharper_constants/_index|sharper_constants]]
   (dormant; no consumer needs it).
 
@@ -204,8 +205,9 @@ Dormant:
 
 1. If a consumer ever needs sharper class-A constants, work the
    sharper_constants program: optimize the exponential-moment
-   parameter t, map the gamma tradeoff curve toward the Korec
-   exponent, and tighten the N1/N2 thresholds.
+   parameter t, map the gamma tradeoff curve toward the ~0.896 that
+   Ax3's depth cap allows (short of the Korec exponent), and tighten
+   the N1/N2 thresholds.
 
 ## Research
 

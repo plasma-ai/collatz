@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/b1/bs4_excursion_profile_l192
@@ -23,9 +23,9 @@ updated: 2026-09-07T06:00:46Z
 published excursion record ladders (Oliveira e Silva, extended by
 Roosendaal) as calibration inputs for the kill-only bar and a first
 empirical probe of the corridor band; and the repeated-random-walk
-extremal-shape laws (Lagarias-Weiss, Kontorovich-Lagarias, Sinai) as
-theorem-grade described profiles for the demand gate. Author-recorded;
-one directory per idea.
+excursion laws (Lagarias-Weiss, Kontorovich-Lagarias, Sinai; model
+theorems) and unproved extremal-shape prediction as described profiles
+for the demand gate. Author-recorded; one directory per idea.
 
 ***
 

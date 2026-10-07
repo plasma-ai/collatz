@@ -15,7 +15,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T09:15:00Z
-updated: 2026-10-07T20:44:38Z
+updated: 2026-10-07T22:33:06Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l416/leads/ks_mass_duplication_tail
@@ -142,8 +142,8 @@ of infinity, and the passage to the integer weight w(x) = x^{-rho} L(x)
 (by interpolation, or by the book's sequence theory of Section 1.9, not
 held) is not stated here; and the corpus's DOI is the 2013 online
 edition while the held preview is the 1989 paperback's 2001 digital
-printing, the two theorem numbers agreeing between them as far as these
-two theorems go.
+printing; the online edition was not inspected, so that the two theorem
+numbers agree between the two printings is assumed, not checked.
 
 **The boundary's second-order sign, fenced.** If L is eventually C^1 with
 delta(x) = -x L'(x)/L(x) > 0, delta -> 0, and additionally

@@ -5,7 +5,7 @@ desc: |
   ledger-funded escape whose checkpoint depths grow linearly.
   The ledger does not kill it (the C-step budget holds with
   definite slack on the engineered tail-loud prefix); it lives in
-  the named gap e2_8(iii), arrival-depth tracking at the
+  the named gap L65(iii), arrival-depth tracking at the
   expanding germ, with this claim's exact constants (delta*_B,
   the 5/3 escalation, the 2/3 checkpoint budget) as the reading
   any closure must beat.
@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T20:56:55Z
+updated: 2026-10-07T22:38:08Z
 ---
 
 # research/wall/wallb/d1/prepayment_ledger_l241/doors/checkpoint_depth_tower
@@ -41,8 +41,9 @@ form can kill the tower. The binding budget is OL1's own 2/3 checkpoint
 cap, under which L242 horn (2) pins the tower's forced growth rate
 between (8/5)(1 - delta log2(10/3)) and 2/3 per step.
 
-**Where a closure must live.** The gap has a name in the e2 drift
-family: e2_8(iii), arrival-depth tracking at the expanding germ. Any
+**Where a closure must live.** The gap has a name: clause (iii) of
+[[theory/wall/foundations/L65_shadow_episode_structure/_index|L65]],
+arrival-depth tracking at the expanding germ (here x_w = -1). Any
 closure must read the germ(-1) arrival-depth sequence itself —
 value-reading at the sign-indexed germ — and must beat the exact
 constants this claim certifies: descent is certified below delta*_B on

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:40:00Z
-updated: 2026-10-07T20:12:25Z
+updated: 2026-10-07T22:41:46Z
 ---
 
 # theory/models_computation/L127_affine_annotation_kill/_proof
@@ -251,7 +251,9 @@ clause, derivable without L108.
 **Pillai, demoted.** Pillai's theorem (finitely many (j, a) with
 2^j - m^a = c per fixed c; classical, ineffective — effective forms
 via Baker; external citation) is not needed anywhere in the
-composite statement: it remains relevant ONLY to the GLOBAL
+composite statement for the m = 3 rigs, the case L108 closes (for
+odd m >= 5, which L108 does not cover, nothing is claimed here): it
+remains relevant ONLY to the GLOBAL
 level-set form (a single value c recurring with unbounded a), which
 stays external-conditional with an elementary in-tree replacement
 open (see the doors).

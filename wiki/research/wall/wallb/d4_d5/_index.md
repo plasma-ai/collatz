@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall/wallb/d4_d5
@@ -149,7 +149,8 @@ census shares ~p^-j at computed depths), but per-layer bounds below 1
 do not transfer to an increasing union and no lower bound is known, so
 it is undecided in both directions. A proof that d(O_theta) = 0 would
 make the liminf recast a literal duty-1 fail too; the shape stays dead
-either way.
+either way. L303 carries a stale-verification mark (a fragment-survival
+dependent of refuted L204).
 
 [[research/wall/wallb/d4_d5/wieferich_collapse_l210/_index|wieferich_collapse_l210/]]: The confined gap terrain above the cells decided by the Wieferich
 collapse and the W4 level-2 sweep: q = p^k (p Wieferich) at r >= 3

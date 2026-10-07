@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:35:39Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify
@@ -66,7 +66,9 @@ FLOOR-to-band implication re-derived in the pass), the external premise
 rows are L260(T1) (tier 2), L29(i) (tier 1), and L683 (tier 1) — clause
 (e) passes; on a literal wholesale-citation reading of the two consumed
 tier-0 leads, the frozen card fails clause (e) outright. The
-classification belongs to the commissioning chain.
+classification belongs to the commissioning chain. Those tiers are as
+read when the verdict was filed and are stale: the ledger rows give
+L260 and L683 tier 0 (L29 tier 1).
 
 **Fences.** The verdict neither closes nor adjudicates L528, and asserts
 no tier move; the route card's chain-(I) flag carries this report. Repair

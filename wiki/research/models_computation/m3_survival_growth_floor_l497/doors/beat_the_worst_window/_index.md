@@ -4,15 +4,15 @@ desc: |
   Finite-certificate refinements beyond the lower rate 19/10. The
   floor pays twice for uniformity -- it charges every position the
   WORST window and starts every window at the worst admissible
-  excess -- so the two named routes are frequency-weighting the
-  blocks (Sturmian visit frequencies) and carrying the boundary
+  excess -- so beside longer windows the routes are frequency-weighting
+  the blocks (Sturmian visit frequencies) and carrying the boundary
   excess distribution through the chain; the honesty constraints
   each must satisfy are recorded here.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T17:05:00Z
-updated: 2026-10-07T20:47:08Z
+updated: 2026-10-07T22:34:08Z
 ---
 
 # research/models_computation/m3_survival_growth_floor_l497/doors/beat_the_worst_window

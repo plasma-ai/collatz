@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes
@@ -38,7 +38,7 @@ excludes nothing at any enumerable level (census-undecidable);
 leg (i) is GRAVED by exact horizon/saturation checks at tested levels;
 (DECAY) is the recorded sufficient target (sufficiency only).
 
-[[research/g2_divergence/ks_mass_closing_composite_l565/routes/within_budget_transfer/_index|within_budget_transfer/]]: Route: the within-budget confined-walk bound — Terras partition exactness up to the digit budget plus a supermartingale tilt gives an unconditional class bound closing the exit-side census pose at its stated j^-4 target; g-constant, so the weighted leg stays open.
+[[research/g2_divergence/ks_mass_closing_composite_l565/routes/within_budget_transfer/_index|within_budget_transfer/]]: Route: the within-budget confined-walk bound — Terras partition exactness up to the digit budget plus a supermartingale tilt proposes an unconditional class bound for the exit-side census pose at its stated j^-4 target, author-recorded and not yet stated with constants or checked by a harness; g-constant, so the weighted leg stays open.
 
 ***
 

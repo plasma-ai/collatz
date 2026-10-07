@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T09:02:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:34:57Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/anchor_free_zone/evidence
@@ -23,9 +23,10 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-The single leg re-derives the free zone from its two tier-0 inputs and
-exercises the subsumption test end to end in exact integer arithmetic:
-every displayed count, window, bracket, census figure, and attainability
-result is asserted against the checker's expected vector, so a drift in
-any of them turns the run red. Named firing controls, one per result
-family, must each exit nonzero for the evidence to count as green.
+The single leg re-derives the free zone from its two inputs (L308 at
+tier 0, L521's LOCK at tier 1) and exercises the subsumption test end to
+end in exact integer arithmetic: every displayed count, window, bracket,
+census figure, and attainability result is asserted against the
+checker's expected vector, so a drift in any of them turns the run red.
+Named firing controls, one per result family, must each exit nonzero for
+the evidence to count as green.

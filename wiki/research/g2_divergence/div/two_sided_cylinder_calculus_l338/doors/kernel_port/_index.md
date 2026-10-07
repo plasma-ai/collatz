@@ -3,14 +3,14 @@ name: research/g2_divergence/div/two_sided_cylinder_calculus_l338/doors/kernel_p
 desc: |
   Open door: port the recorded Theorem F Lean artifact into the
   repository lean tree (one-rewrite bridge to the frozen Terras
-  map, plus audit-gate registration). Execution belongs to the
-  lean lane; until the port lands, L338's kernel-checked standing
-  is provenance prose only and its tier 0 rests on _proof.md.
+  map, plus audit-gate registration), which is Lean-tree work;
+  until the port lands, L338's kernel-checked standing is
+  provenance prose only and its tier 0 rests on _proof.md.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T00:44:26Z
-updated: 2026-10-07T21:06:06Z
+updated: 2026-10-07T22:33:36Z
 ---
 
 # research/g2_divergence/div/two_sided_cylinder_calculus_l338/doors/kernel_port
@@ -29,7 +29,7 @@ never ported into this repository's lean/ tree or its audit gate.
 
 The door is the port itself: mechanical (the bridge lemma is
 written; the work is relocation, toolchain re-pin, and audit-gate
-registration), and owned by the lean lane -- this area only records
+registration), and it is Lean-tree work -- this area only records
 the target. Until it lands, the claim's kernel history is
 provenance prose on the index and the claim's standing (proved,
 tier 0, author-recorded) rests on _proof.md and the evidence suite

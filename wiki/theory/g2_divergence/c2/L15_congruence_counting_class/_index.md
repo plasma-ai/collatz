@@ -33,7 +33,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T20:15:00Z
-updated: 2026-10-07T20:35:16Z
+updated: 2026-10-07T22:40:27Z
 ---
 
 # theory/g2_divergence/c2/L15_congruence_counting_class
@@ -115,8 +115,9 @@ those exponents -- unconditional, exact-arithmetic theorems. It says
 nothing about density or completeness; in the other direction, level
 optima are capped above by realization barriers (siblings L88, L89,
 L113: gamma*_2 < 0.6118, gamma*_3 < 0.7875), so the fixed-game ladder
-provably cannot reach 1 at fixed small k. The Krasikov--Lagarias window
-schema, formalized inside this class as L58, extends the ladder
+provably cannot reach 1 at fixed small k. The window schema of L58 (this
+corpus's reading of the Krasikov--Lagarias difference inequalities as size
+windows, formalized inside this class) extends the ladder
 (windowed k = 2 reaches 917/2500 and the windowed rungs reach
 6887/10000 at k = 9) without leaving the axiom family -- so every
 barrier proved over (i)-(vii) covers it.

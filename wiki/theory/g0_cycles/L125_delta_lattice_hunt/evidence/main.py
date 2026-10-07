@@ -3,11 +3,13 @@
 
 Checks, with exact big integers:
 
-  C1  D(k) = min_n |2^n - 3^k| for k = 1..16: the minimum over all
-      n (scanned exhaustively over the only candidates, the two
-      integers around k log2 3, plus a guard band) is attained at
-      n = round(k log2 3) and the value matches direct
-      minimization.
+  C1  D(k) = min_n |2^n - 3^k| for k = 1..16: the minimum over the
+      band of n within 4 of the bit length of 3^k (the two integers
+      around k log2 3 plus a guard band), the search the rungs of C2
+      use, equals the direct minimization over all n up to twice
+      that bit length plus one. The minimizer is not always the nearest
+      integer round(k log2 3): at k = 6 it is n = 9, not 10, and at
+      k = 1 the values at n = 1 and n = 2 tie; C1 does not test it.
   C2  the three named rungs: n*(971) = 1539 with |2^n* - 3^k| of
       bit-length 1530; n*(15601) = 24727, bit-length 24712;
       n*(190537) = 301994, bit-length 301971.

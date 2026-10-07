@@ -8,12 +8,14 @@ desc: |
   inventory-induction-free fragments; and that with
   generation-inventory induction the verdict is PORT-UNBOUNDED at
   the enlarged fragment. The needed tool is a model construction,
-  the same open shape as L159's below-induction proposition.
+  the shape of L159's below-induction proposition, whose
+  construction L415 (open) records closed at Port_inf strength,
+  author-recorded and not held in this tree.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T20:15:00Z
-updated: 2026-10-07T20:56:42Z
+updated: 2026-10-07T22:37:31Z
 ---
 
 # research/wall/sign_datum/additive_sign_datum_l146/doors/port_depth_separation
@@ -38,10 +40,15 @@ Three linked placements are conjectured, none derived:
    what is needed is a model of A_F + Blind_F + Port_d in which some
    longer realized chain violates the window -- a nonstandard-model
    or omitting-types argument over the realized-inventory language.
-   This is the same open shape as the below-induction proposition of
+   This is the same shape as the below-induction proposition of
    [[theory/wall/sign_datum/L159_sign_datum_fragment_entailment/_index|L159]] (its
-   open door), and a construction for either would likely settle
-   both.
+   door), whose model construction
+   [[theory/wall/sign_datum/L415_blind_f_ownership/_index|L415]], an
+   open claim, records closed at Port_inf strength by
+   deviant-exponential models -- author-recorded, the constructions
+   not held in this tree. Whether that construction adapts to W's
+   chain instances is not recorded; a held construction for either
+   would likely settle both.
 2. **W-full is PORT-UNBOUNDED for induction-free fragments.** Given
    1, the universal W would need unboundedly deep instances whenever
    A_F lacks the induction to organize them -- but Port_inf

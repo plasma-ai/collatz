@@ -2,7 +2,7 @@
 name: research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lane_hardening_pass
 desc: |-
   Open lead: four recorded links compose so one absorption pass
-  hardens the whole gf lane. The verified Lagarias-1990 reading
+  hardens the whole gf lane. The checked Lagarias-1990 reading
   plus L260's tier-0 anchor reduce the entry claim's only open
   door to its sweep-refresh task; the vdP-Shparlinski/Szego
   reading upgrades the divergence signature to non-holonomic,
@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:02:18Z
+updated: 2026-10-07T22:33:30Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lane_hardening_pass
@@ -35,9 +35,9 @@ upgrades is claimed done.
 composition -- one pass, three lane-level effects -- is what none of
 them states.
 
-1. *The verified prior art.*
+1. *The prior art, as read.*
    [[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b/_index|The
-   sibling reading verifies the reported citation against the held
+   sibling reading checks the reported citation against the held
    journal scan of J. C. Lagarias, "The set of rational cycles for
    the 3x+1 problem", Acta Arith. 56 (1990), no. 1, 33-53]]:
    Corollary 2.1b (top of p. 38, "Any divergent trajectory must have
@@ -138,10 +138,10 @@ Bell-Lagarias shelf copy]] serves as the prior-art reading's
 consistency check.
 
 **What would upgrade it.** The three absorptions the component leads
-already record, executed as one pass: the verified attribution
-absorbed into [_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)'s attribution section
-with the Lagarias 1990 card extended to record Cor. 2.1b and the
-p. 37 dichotomy and the refreshed sweep recorded,
+already record, executed as one pass: the author-recorded attribution
+absorbed into [_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)'s attribution section,
+citing the Lagarias 1990 card, which records Cor. 2.1b and the
+p. 37 dichotomy, and the refreshed sweep recorded,
 letting the door close under its own law; the parity-series
 iff-chain row minted with the holonomic leg, citing Szego 1922 and
 van der Poorten-Shparlinski 1996, with Carlson's radius-1 discharge

@@ -7,14 +7,14 @@ desc: |-
   rational (van der Poorten-Shparlinski 1996, quoted as Thm 1.2 in
   Bell-Chen 2017); pi_n has {0,1} coefficients, so the probe
   door's iff chain gains a holonomic leg with no new gate, radius
-  exactly 1, no D2 split. Carlson 1921 scopes mt2's Rubel gate to
+  1 unless pi_n is a polynomial, no D2 split. Carlson 1921 scopes mt2's Rubel gate to
   the D2 stratum. Only van der Poorten-Shparlinski 1996 is held.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:53:31Z
+updated: 2026-10-07T22:33:30Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/parity_holonomic_rationality
@@ -75,7 +75,8 @@ statement to multivariate D-finite series. So the probe door's
 mintable chain strengthens, with no new gate, to "no divergent
 orbits <=> every pi_n rational <=> every pi_n holonomic <=> no pi_n
 natural boundary" -- still with no radius stratification and no D2
-split, since pi_n has radius exactly 1 by construction, and with
+split, since pi_n has radius exactly 1 whenever infinitely many a_k
+are odd and is otherwise a polynomial, hence rational, and with
 [[theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|the
 claim's growth-free steps carrying the orbit-facing legs, exactly as
 the probe door's recorded chain consumes them]].

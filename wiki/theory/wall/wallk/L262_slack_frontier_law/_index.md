@@ -4,11 +4,12 @@ desc: |
   L262 (slack-frontier law): at q = 3, both signs, INTO-1 odd
   domain, the first ladder-equality failure at depth r is
   E_fail(r) = min_u[e_u + B_u(r)] over non-leaf anchor preimages u
-  (entry 2^(e_u) = 3u + c) on ladder-defined cells; equality iff
-  sigma < sigma_fail(r) is an exact IFF, r <= 7. Both staked
-  monotone profiles refuted as window shadows; sign enters only
-  via s = v_2(3 + c) and the beater B-spines; spine growth
-  irregular. Proved; map: charter M_{3,c}, Syracuse form.
+  (entry 2^(e_u) = 3u + c), restricted to entries landing on
+  ladder-defined cells; equality iff sigma < sigma_fail(r) is an
+  exact IFF, r <= 7. Both staked monotone profiles refuted as
+  window shadows; sign enters only via s = v_2(3 + c) and the
+  beater B-spines; spine growth irregular. Proved; map: charter
+  M_{3,c}, Syracuse form.
 tags: []
 sources: []
 id: L262
@@ -82,7 +83,7 @@ status: proved
 tier: 0
 depends_on: [L212]
 created: 2026-07-23T23:20:00Z
-updated: 2026-10-07T20:44:17Z
+updated: 2026-10-07T22:45:16Z
 ---
 
 # theory/wall/wallk/L262_slack_frontier_law
@@ -124,8 +125,10 @@ signs, at every depth in the window. The law also localizes the sign of the
 whole phenomenon: the form is sign-blind, and the two signs differ only through
 the rung price s = v_2(3 + c) and through which anchor preimages exist with
 which cheapest-spine tables. Whether the -1 frontier keeps widening and the +1
-floor stays bounded is not decided by the law -- it is exactly the growth
-question for the cheapest INTO-u spines, the open residual behind
+floor stays bounded is not decided by the law. Beyond r = 7 the spine entry
+bounds the frontier from below at both signs, and is the frontier exactly
+wherever the beater's strict undercut persists (certified only in-window); the
+cheapest INTO-u spines' growth is the open residual behind
 [[research/wall/wallk/slack_frontier_law_l262/doors/spine_growth_residual/_index|the
 spine-growth door]].
 
@@ -171,8 +174,11 @@ and slacks (including the r = 4 tie, decided on branch value
 383 < 869) together with a constructive monotone floor
 B_u(r + 1) >= B_u(r) + 1. The asymptotic fate of sigma_fail -- and
 with it the widening-vs-collapse dichotomy between the signs -- is
-open and reduces exactly to the spine-growth question recorded on
-the door. On 2026-10-07 the proof's c = +1 strictness step was
+open. Beyond r = 7 the spine entry min_u[e_u + B_u(r)] on defined
+landings is a lower bound for E_fail at both signs, exact wherever
+the strict undercut persists, which is certified only in-window
+(proof, Section 4); the statement's "reduces exactly" is read in
+that scope. On 2026-10-07 the proof's c = +1 strictness step was
 corrected from a one-line bound rho < 2^(E') on every chain to the
 cell-by-cell in-window verification used at c = -1, since an INTO-u
 chain gives only rho_u < 2^(E') u (proof, Section 4).
@@ -192,8 +198,8 @@ chain gives only rho_u < 2^(E') u (proof, Section 4).
   the constructive monotone floor B_u(r + 1) >= B_u(r) + 1.
 - [x] Machine evidence green; the grade is the author's (tier 0).
 - [ ] The asymptotic fate of sigma_fail -- the widening-vs-collapse dichotomy
-  between the signs -- is open and reduces exactly to the growth of the cheapest
-  INTO-u spines:
+  between the signs -- is open; the growth of the cheapest INTO-u spines bounds
+  it below, and decides it wherever the strict undercut persists:
   [[research/wall/wallk/slack_frontier_law_l262/doors/spine_growth_residual/_index|spine_growth_residual]].
 
 **Next:**

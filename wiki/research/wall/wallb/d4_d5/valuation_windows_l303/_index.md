@@ -8,11 +8,12 @@ desc: |
   do not transfer to an increasing union and no lower bound is known, so
   it is undecided in both directions. A proof that d(O_theta) = 0 would
   make the liminf recast a literal duty-1 fail too; the shape stays dead
-  either way.
+  either way. L303 carries a stale-verification mark (a fragment-survival
+  dependent of refuted L204).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:38:14Z
 ---
 
 # research/wall/wallb/d4_d5/valuation_windows_l303

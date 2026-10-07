@@ -3,7 +3,8 @@ name: research/g2_divergence/bx/backward_package_bx_l96/doors/threshold_package
 desc: |
   Dormant door: the threshold-form package BX_R0(eps, K) -- BX3's
   existence-iff imposed only above a size threshold R0 -- which is
-  what j = 1 members with b >= 5 and unmixed j >= 2 members actually
+  what j = 1 members with b >= 5, 3 not dividing b, and j >= 2
+  members whose offsets are all congruent to one eps mod 3^K
   satisfy (R0 = (b+3)/2, resp. max over offsets), together with the
   open other half of the mixing question: whether any exotic
   labeling rescues offset-class-mixed j >= 2 members at level 1.
@@ -11,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T20:55:00Z
-updated: 2026-10-07T21:02:42Z
+updated: 2026-10-07T22:31:27Z
 ---
 
 # research/g2_divergence/bx/backward_package_bx_l96/doors/threshold_package

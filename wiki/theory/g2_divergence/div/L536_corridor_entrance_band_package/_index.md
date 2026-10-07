@@ -4,8 +4,8 @@ desc: |
   L536 (the corridor entrance-band package): tilt survival, the
   per-letter ceiling, n=1200 cocycle brackets, uniform confinement,
   entrance-band closure, and Lemma ST's dwell charge.
-  Open; quoted from its door page and L565, with no proof in this
-  tree. Map: T / Syracuse odd points.
+  Open; quoted from its door page (clause (vi) only names L565's
+  charge), with no proof in this tree. Map: T / Syracuse odd points.
 tags: []
 sources: []
 id: L536
@@ -68,7 +68,7 @@ depends_on:
   - L325
   - L341
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T21:53:26Z
+updated: 2026-10-07T22:41:51Z
 ---
 
 # theory/g2_divergence/div/L536_corridor_entrance_band_package
@@ -154,8 +154,8 @@ re-scoped statement does not consume, and records the source-level
 statement and scope of Lemma ST as an explicit dependency debt. L565's
 statement names \(g^*(j)+1\) as Lemma ST's per-window dwell charge but
 gives it no value: the approximation \(\sim0.664j+1\) that clause (vi)
-carried before 2026-10-07 is in neither source page (it matches \(j/h_\infty\) of clause (i), L341's
-capacity-crossing erratum 0.6642j).
+carried before 2026-10-07 is in neither source page (it matches
+\(j/h_\infty\) of clause (i), L341's capacity-crossing erratum 0.6642j).
 
 ## Roadmap
 

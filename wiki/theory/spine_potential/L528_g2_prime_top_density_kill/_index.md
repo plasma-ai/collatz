@@ -18,7 +18,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-10-07T21:10:00Z
+updated: 2026-10-07T22:42:41Z
 ---
 
 # theory/spine_potential/L528_g2_prime_top_density_kill
@@ -125,8 +125,11 @@ corpus it names]].
 - [ ]
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|coset_minimum_gate]]
   (rank 3, the center gate): a lower bound on windowed coset minima at S-unit
-  conductors; the CARRY-DEEP residual, the kernel pointwise gap, and the deep
-  funnel are one object, so one repulsion increment advances all three.
+  conductors; such a bound would advance the CARRY-DEEP residual, the kernel
+  pointwise gap, and the deep funnel only through a transfer that
+  [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]] (refuted
+  as stated, re-scoped in place) makes conditional on an unproved
+  inventory/transport theorem; no one-object identity is on record.
 - [ ]
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/zeta_splice/_index|zeta_splice]]
   (rank 4, the G2'-Z lane): composing the continued-fraction lock's per-face

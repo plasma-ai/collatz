@@ -42,7 +42,7 @@ depends_on:
   - L81
   - L52
 created: 2026-07-23T20:55:00Z
-updated: 2026-10-07T19:28:42Z
+updated: 2026-10-07T22:39:51Z
 ---
 
 # theory/g2_divergence/b1/L104_sharpened_power_floor
@@ -118,9 +118,17 @@ the fences on that route are recorded on L81's
 door]] and are not repeated here. Within the k = 2 class-system method that
 certified 27/64, measured (float-grade, uncertified) frontiers put the
 truncation ceiling near ~0.4261-0.4350 and the untruncated k = 2 ceiling near
-~0.4366, so only ~0.013-0.015 of exponent remains in that architecture; the
+~0.4366, so only ~0.013-0.015 of exponent remains in that architecture. The
+material lift needs a finer class system and is filed: the k = 3 and k = 4
+ladder rungs
+[[theory/g2_divergence/b1/L148_kl_ladder_rung3/_index|L148]] (149/256) and
+[[theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149]] (41/64) are
+consumed through this bridge as
+[[theory/g2_divergence/b1/L190_b_floor_theta3/_index|L190]] and
+[[theory/g2_divergence/b1/L191_b_floor_theta4/_index|L191]] (all four proved,
+tier 0); the
 [[research/g2_divergence/b1/sharpened_power_floor_l104/doors/next_rung/_index|next_rung
-door]] records what a further lift needs.
+door]] records the unworked within-k = 2 rung.
 
 **Witness bookkeeping.** As in L81: any m in S_V works, no minimality
 used; by
@@ -188,15 +196,14 @@ the door:
 - [ ]
   [[research/g2_divergence/b1/sharpened_power_floor_l104/doors/next_rung/_index|next_rung]]
   (dormant) -- a further exponent lift through the same bridge; only
-  ~0.013-0.015 of exponent remains in the k = 2 architecture.
+  ~0.013-0.015 of exponent remains in the k = 2 architecture, and the
+  material k = 3 and k = 4 lifts are filed as L190 and L191.
 
 **Next:**
 
 1. Certify a deeper truncation of the same k = 2 class system (a
    rung like 55/128 = 0.4296875 is plausibly certifiable) and consume
    it through the bridge -- the interface check is already written.
-2. A material lift needs a k = 3 architecture; the door records what
-   that takes.
 
 ## Research
 

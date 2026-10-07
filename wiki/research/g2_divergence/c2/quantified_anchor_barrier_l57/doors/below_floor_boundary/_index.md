@@ -5,13 +5,14 @@ desc: |
   union-of-pullbacks countermodel exists for anchors below
   3^k - 1, so the derivability question there is genuinely open,
   on three fronts: synthetic below-floor models at k >= 2, the
-  dilation band A in [2, 3^k - 1), and the k = 1 band A in [2, 8).
+  dilation band A in [2, 3^k - 1), and k = 1, where pullbacks
+  witness every A >= 2 but polylog-count witnesses stop at A = 8.
   Status: open.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T20:35:00Z
-updated: 2026-10-07T20:46:58Z
+updated: 2026-10-07T22:31:16Z
 ---
 
 # research/g2_divergence/c2/quantified_anchor_barrier_l57/doors/below_floor_boundary
@@ -25,7 +26,8 @@ machinery provably stops: Lemma 3 applies to each part of any
 union, so no pullback or union-of-pullbacks countermodel exists.
 Whether co-completeness becomes derivable there -- or whether a
 DIFFERENT countermodel family blocks it -- is open, on three
-distinct fronts.
+distinct fronts (the third also asks for polylog-count witnesses on
+the k = 1 band A in [2, 8), which lies above the k = 1 floor 2).
 
 **Front 1: synthetic below-floor models at k >= 2.** The k = 1
 synthetic shunt-ray model (L88, sibling claim) shows that
@@ -46,7 +48,7 @@ that is unavailable unconditionally. Deciding the band either way
 -- a growth bound that closes it, or a dilated witness that
 survives it -- moves the boundary.
 
-**Front 3: k = 1, the band A in [2, 8).** At level 1 the floor is
+**Front 3: k = 1, polylog-count witnesses below 8.** At level 1 the floor is
 2 (pullbacks witness the barrier at every A >= 2), and the
 shunt-ray model witnesses polylog value-pinning at every A >= 8
 (its spine root has class 1 and size 8) -- so value-pinning at

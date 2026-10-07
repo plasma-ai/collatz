@@ -9,7 +9,7 @@ desc: |
   BK-1 with its residue table -- every lemma with exact constants
   and a machine leg.
 created: 2026-07-24T06:31:19Z
-updated: 2026-10-07T20:30:23Z
+updated: 2026-10-07T22:41:41Z
 ---
 
 # theory/g2_divergence/z/L346_balanced_word_kill/lemma_package
@@ -296,7 +296,8 @@ scales.
 ## 6. Jaw 3 (large quotients at any phase)
 
 **Occurrence input (classical).** Sturmian words of angle alpha are
-linearly recurrent: every factor of length n with q_m <= n < q_{m+1}
+uniformly recurrent with an exact recurrence function: every factor of
+length n with q_m <= n < q_{m+1}
 occurs in every window of length n + q_{m+1} + q_m - 1 of every word
 with the same angle (Morse-Hedlund recurrence function:
 [[../library/morse_hedlund_1940_sturmian_trajectories/theorem_10_1|Theorem 10.1 with display (11.2)]],
@@ -307,12 +308,14 @@ F = s_m^{a_{m+1}} (length a_{m+1} q_m = q_{m+1} - q_{m-1}): every
 Sturmian word w of angle alpha has an occurrence of F starting at
 some n_0 <= q_{m+1} + q_m + q_{m-1} - 1 < q_{m+1} + 2 q_m.
 
-Caution recorded on the Morse-Hedlund card: "linearly recurrent" overstates
-the print. The paper proves R(n, alpha) = D_{nu+1} + D_nu + n - 1 with (11.3)
+Caution recorded on the Morse-Hedlund card: Sturmian words are not linearly
+recurrent in general. The paper proves
+R(n, alpha) = D_{nu+1} + D_nu + n - 1 with (11.3)
 2 + D_nu/(D_{nu+1} - 1) <= R(n, alpha)/n <= 2 + (D_{nu+1} - 1)/D_nu, so
 R(n)/n is bounded only for bounded partial quotients, and its Corollary 11.1
 makes lim sup R(n, alpha)/(n log n) infinite for almost all alpha. The exact
-window used here is correct for every irrational alpha; the phrase is not.
+window used here is correct for every irrational alpha; linear recurrence
+holds only when the partial quotients are bounded.
 
 **Theorem J3.** Let a divergent orbit have a Sturmian word of angle
 alpha (slope alpha, s = alpha L3 - 1 in (0, L3 - 1)). Then the

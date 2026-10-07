@@ -5,7 +5,8 @@ desc: |
   increment data, the s1/s2/s2a schedules, symbolic a + b log2(3)
   arithmetic) agrees MATCH-EXACT on (o, D, h0, h1) with the canonical
   evaluator (L167's, imported at run time, never copied) on 371
-  seeded-random + 192 kill-family windows; the endpoint identity
+  seeded-random windows + 192 kill-family comparisons (156 distinct
+  windows); the endpoint identity
   2^k x_k = 3^o x_0 + cp is asserted per random window. Seeded-random
   membership is reproducible via one MT19937 binary-float comparison.
   Proved; map: T, q = 3.
@@ -72,7 +73,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T02:35:00Z
-updated: 2026-10-07T21:01:36Z
+updated: 2026-10-07T22:43:23Z
 ---
 
 # theory/wall/wallb/d2_d3/L195_instrument_crosscheck
@@ -156,7 +157,7 @@ the canonical evaluator from L167's evidence home at run time. Its
 window calculus is exact and its MT19937 corpus selector and
 conservative skip guard are disclosed above. Tier 0 as filed:
 authored here; independent verification of this narrowed whole
-statement belongs to the area manager. On 2026-10-07 the statement's
+statement remains to be done. On 2026-10-07 the statement's
 family-leg count was corrected from 192 kill-family windows to 192
 kill-family comparisons over 156 distinct windows (the jump-x member
 is built at one wt per t, independent of w), per the family-leg loop
@@ -170,7 +171,8 @@ undercount leaves cp positive).
 
 - [x] Proved: the fresh evaluator agrees match-exact with the
   canonical evaluator (imported at run time, never copied) on
-  371 seeded-random + 192 kill-family windows, with the endpoint
+  371 seeded-random windows + 192 kill-family comparisons (156
+  distinct windows), with the endpoint
   identity asserted per random window; door 2's bar verdicts consume
   the compared data as provenance.
 - [x] Evidence green: the full battery re-run with the seed-pinned
@@ -184,7 +186,7 @@ undercount leaves cp positive).
 **Next:**
 
 1. Re-run a fresh-context whole-statement verification against the
-   narrowed scope and let the area manager grade the result.
+   narrowed scope and grade the row against its result.
 
 ## Verification record (grade of record)
 

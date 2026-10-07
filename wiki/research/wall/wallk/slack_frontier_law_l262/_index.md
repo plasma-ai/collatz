@@ -3,17 +3,17 @@ name: research/wall/wallk/slack_frontier_law_l262
 desc: |
   L262's open residual: the asymptotic fate of the failure frontier
   sigma_fail(r), hence the signs' widening-vs-collapse dichotomy,
-  reduces exactly to the growth of the cheapest INTO-u spines B_u(r)
-  over the beater anchor sets (frontier achievers within the computed
-  window r <= 7: u = 11, 43 at c = -1; u = 85 at r = 1, then u = 5, at
-  c = +1; beyond it open). The beater-entry minimum's per-rung
-  increments are irregular; only the floor B_u(r + 1) >= B_u(r) + 1 on
-  doubly-defined cells is proved, and no growth law or mechanism is
-  known.
+  turns on the growth of the cheapest INTO-u spines B_u(r) over the
+  beater anchor sets, exactly so as far as the frontier law holds
+  (proved for r <= 7 only; frontier achievers in that window: u = 11,
+  43 at c = -1; u = 85 at r = 1, then u = 5, at c = +1). The
+  beater-entry minimum's per-rung increments are irregular; only the
+  floor B_u(r + 1) >= B_u(r) + 1 on doubly-defined cells is proved,
+  and no growth law or mechanism is known.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-07T22:38:36Z
 ---
 
 # research/wall/wallk/slack_frontier_law_l262

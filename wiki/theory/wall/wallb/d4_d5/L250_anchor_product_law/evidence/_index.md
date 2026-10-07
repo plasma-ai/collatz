@@ -7,11 +7,11 @@ desc: |
   34/11/14/6); the anchored identity and floor on all four (c, a)
   cells; the s-law and criterion by full-period scans; the 3511/1093
   order structure; the (3511^2, 2) four-cell table with the
-  certificate-only witness check. Runtime ~0.1 s quick and full.
+  certificate-only witness check. Runtime ~1 s quick, ~2 s full.
 tags: []
 sources: []
 created: 2026-07-24T03:04:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:44:36Z
 ---
 
 # theory/wall/wallb/d4_d5/L250_anchor_product_law/evidence
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Layout.** One entry point, `main.py` (`--quick` trims the
-conjugation grids; both modes run in ~0.1 s, exit 0 = green). Exact
+conjugation grids; ~1 s quick, ~2 s full, exit 0 = green). Exact
 integer arithmetic throughout; the ~19-gigabit s = +1 witness is
 checked by its congruence certificate with three-argument modular
 exponentiation and never materialized. The mu-bijection census runs

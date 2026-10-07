@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:10:00Z
-updated: 2026-10-07T20:13:54Z
+updated: 2026-10-07T22:39:02Z
 ---
 
 # theory/g1_tower/L380_theorem_nd/atlas
@@ -92,9 +92,10 @@ Every mechanism leaves the same face alive: the eps-funded,
 aperiodic arrival-mantissa integrality residual — realizations
 whose arrival mantissas thread the one eligible residue class at
 every depth rung while paying the eps premium. It is priced from
-seven directions (the atlas), bounded in rate (THEOREM ND), and
-priced linearly in value (DL+ below the fence), but not killed.
-General-cycle closure on the deep top routes through it — the
+seven directions (the atlas), bounded in rate (THEOREM ND), and,
+on tight returns, priced linearly in value (DL+ below the fence),
+but not killed. General-cycle closure on the deep top routes
+through it — the
 [doors/integrality_residual](../../../research/g1_tower/theorem_nd_l380/doors/integrality_residual/_index.md)
 door.
 

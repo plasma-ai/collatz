@@ -2,12 +2,13 @@
 name: research/spine_potential/g1_tower_kill_l527/routes/separator_program/evidence
 desc: |
   Exact-integer probe of the window-local normal form: NF1/NF2 and
-  the L577(E) consistency checks over certified shortcut orbits
-  (disjoint seed ranges), zero exceptions; stdlib only, exit 0 = green.
+  the L577(E) consistency checks over the certified shortcut orbits of
+  seeds 3001-6000 (2,000 steps each), plus the exhaustive connector
+  gadget check, zero exceptions; stdlib only, exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-31T15:26:17Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:34:53Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/separator_program/evidence
@@ -20,6 +21,9 @@ updated: 2026-09-05T00:54:50Z
 
 Single-driver directory for the route's window-local normal form.
 `window_normal_form_probe.py` runs the NF1/NF2 checks and the L577(E)
-consistency comparison over certified shortcut orbits on disjoint seed
-ranges, asserting zero exceptions. Standard library only; every verdict
-is an assert, so exit 0 is green.
+consistency comparison over the certified shortcut orbits of the odd and
+even seeds 3001–6000 (2,000 shortcut steps each, every orbit asserted to
+reach 1 or 2), then checks the connector gadget exhaustively on every
+tuple of length at most 5 with entries 0–5, asserting zero exceptions.
+It writes its counts to `counts.tsv` beside itself. Standard library
+only; every verdict is an assert, so exit 0 is green.

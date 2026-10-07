@@ -105,7 +105,7 @@ depends_on:
   - L497
   - L498
 created: 2026-07-23T19:40:00Z
-updated: 2026-10-07T21:09:23Z
+updated: 2026-10-07T22:41:37Z
 ---
 
 # theory/models_computation/L115_bounded_excess_fragments
@@ -447,11 +447,13 @@ declaration is planned for this claim; kernel status: none.
 - [x] Refutation program walled at
   [[research/models_computation/bounded_excess_fragments_l115/doors/refute_the_fragments/_index|refute_the_fragments]]
   (every prong a re-derivation; the one delta is the recorded j = 1 ledger-base
-  convention).
+  convention; the program missed the clause (ii) defect over num/den > 2
+  refuted on 2026-09-18, since repaired).
 - [ ] sup_E of the fragment rates versus the full-family rate, and the
   uniform-in-E anti-coverage form blocked at the crossing:
   [[research/models_computation/bounded_excess_fragments_l115/doors/sup_e_uniform_anti_coverage/_index|sup_e_uniform_anti_coverage]]
-  (review probe at L = 1024 leaves E = 7 the only genuinely undecided value).
+  (an unretained probe at L = 1024, carrying no standing, leaves E = 7 the only
+  genuinely undecided value).
 - [ ] The excess-vs-carry correspondence (ceiling E versus carry bound C of
   W^(C)) — distinct layers, no identification claimed:
   [[research/models_computation/bounded_excess_fragments_l115/doors/excess_vs_carry_interface/_index|excess_vs_carry_interface]].
@@ -471,7 +473,8 @@ declaration is planned for this claim; kernel status: none.
 
 1. Push
    [[research/models_computation/bounded_excess_fragments_l115/doors/sup_e_uniform_anti_coverage/_index|sup_e_uniform_anti_coverage]]:
-   decide E = 7 (its exact bracket still straddles 19/10 at L = 1024), and
+   decide E = 7 (its exact bracket still straddles 19/10 at L = 1024 in the
+   unretained probe, which carries no standing), and
    pursue the reopening input the door names — a stronger certified full-family
    lower constant.
 2. Work the interface question at

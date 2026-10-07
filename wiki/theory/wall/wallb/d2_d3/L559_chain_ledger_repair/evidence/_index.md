@@ -9,7 +9,7 @@ desc: |
   (~1.1 s) checks all exhibits through r = 16. Exit 0 means every
   named finite check passes.
 created: 2026-07-27T12:57:21Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/wall/wallb/d2_d3/L559_chain_ledger_repair/evidence
@@ -21,8 +21,9 @@ updated: 2026-09-05T00:54:50Z
 [[theory/wall/wallb/d2_d3/L559_chain_ledger_repair/evidence/verify/_index|verify/]]: Adopted independent keeper legs from the fresh-context whole-row
 verification of L559: raw-chain forward re-verification with an
 affine-fold hop engine, exact threshold/minimum recomputation, and
-a separate algebra plus non-fixture DFS attack. The clean report
-verdict is refutation-failed and warrants tier 1.
+a separate algebra plus non-fixture DFS attack. The described
+verdict is refutation-failed; no report or separate grade is
+retained, so the legs are custody only and warrant no tier.
 
 ***
 
@@ -52,5 +53,6 @@ All claim-bearing arithmetic is exact. Randomness is confined to fixed-seed
 fixture generation and does not change the asserted finite inventory. The
 script proves no constructor totality beyond the seven listed lengths and no
 all-threshold statement. The `verify/` directory preserves the independent keeper
-legs whose whole-row report was graded refutation-failed with a clean
-dependency clause.
+legs of a whole-row review whose verdict is described as refutation-failed
+with a clean dependency clause; neither the report nor a separate grade is
+retained, so the legs are custody only and warrant no tier.

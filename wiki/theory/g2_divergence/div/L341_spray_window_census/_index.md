@@ -69,7 +69,7 @@ depends_on:
   - L533
   - L534
 created: 2026-07-24T11:55:00Z
-updated: 2026-10-07T21:09:41Z
+updated: 2026-10-07T22:41:51Z
 ---
 
 # theory/g2_divergence/div/L341_spray_window_census
@@ -183,8 +183,8 @@ names (the constants leg L8 of
 [evidence/verify/main.py](evidence/verify/main.py)).
 
 **Independent grading record (report pass; promotion blocked).**
-The commissioning manager graded the contract-complete report of
-the isolated fresh-context verifier against
+The commissioner graded the contract-complete report of an
+isolated fresh-context verifier against
 the whole displayed row frozen on 2026-07-27.  The census core came
 through a structurally disjoint recount: a backward 3-adic preimage
 census reproduced the forward census exactly on j in [8, 14] over

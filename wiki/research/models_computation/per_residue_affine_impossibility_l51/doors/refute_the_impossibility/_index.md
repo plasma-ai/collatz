@@ -4,8 +4,9 @@ desc: |
   Walled door: the two-prong existence attack on L51 -- cone
   systems for the (K1) instances at moduli 1..8 plus joint parity
   on both D and the L42 mirror, and a trajectory-level LP directly
-  on the lemma's object -- every instance UNSAT with independently
-  verified Farkas duals; plus a hostile re-derivation of the
+  on the lemma's object -- every instance reported UNSAT with
+  independently verified Farkas duals (no record of the sweeps is
+  retained); plus a hostile re-derivation of the
   proof's three weakest steps and explicit M = 2 and M = 3
   end-to-end walks. All prongs failed; the wall is the proof
   itself.
@@ -13,7 +14,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:30:00Z
-updated: 2026-10-07T20:06:42Z
+updated: 2026-10-07T22:34:40Z
 ---
 
 # research/models_computation/per_residue_affine_impossibility_l51/doors/refute_the_impossibility

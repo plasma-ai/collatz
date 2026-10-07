@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T16:50:00Z
-updated: 2026-10-07T21:00:46Z
+updated: 2026-10-07T22:29:09Z
 ---
 
 # research/g0_cycles/q7_ladder_anatomy_l136/doors/floor_growth
@@ -27,7 +27,11 @@ updated: 2026-10-07T21:00:46Z
 [[theory/g0_cycles/L136_q7_ladder_anatomy/_index|L136 Part E's fixed-floor
 no-go]]: raise the verification floor X_0 as a function of m. The
 witness theorem is
-anchored at the published floor; a floor growing fast enough in m
+anchored at the published floor, X_0 = 695 * 2^60 as L136's
+Conventions read it: that value is
+[[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]]'s
+attribution to the journal version, while the held arXiv v3 of
+Hercher's paper prints 704 * 2^60. A floor growing fast enough in m
 evicts the witnesses (their Lambda no longer fits under the shrunken
 Cor-5 and B1 thresholds), and the per-m family F regains traction at
 that m.

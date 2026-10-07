@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T20:22:57Z
+updated: 2026-10-07T22:43:59Z
 ---
 
 # theory/wall/wallb/excursion
@@ -73,9 +73,10 @@ directions; cleaning shifts b(q,c) = c/(q-2). Proved.
 ***
 
 The excursion stratum prices INTO-1 chains by factoring them at the
-anchor: every backward chain from 1 splits uniquely as an off-anchor
-excursion followed by a pure anchor ride, so the diagonal question
-B_1^+(r) = 2r reduces to per-length excursion floors X_+(l) >= 2l.
+anchor: every INTO-1 chain splits uniquely, in orbit order, as an
+off-anchor excursion followed by a pure anchor ride (L297), so the
+diagonal question B_1^+(r) = 2r reduces to per-length excursion
+floors X_+(l) >= 2l.
 The stratum runs that reduction end to end: the port identity makes
 the reduction exact and exposes why congruence data cannot decide it
 (L288); the ledger converts it to one finite window certificate per

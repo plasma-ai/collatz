@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-07T19:42:05Z
+updated: 2026-10-07T22:28:32Z
 ---
 
 # Stewart (2013): On divisors of Lucas and Lehmer numbers
@@ -84,6 +84,14 @@ Its Stewart paragraph is the inspected consumer use. Recording Theorem 1's
 hypotheses does not check them for the lead's proposed parameters or audit its
 argument about orders. The source-to-consumer specialization and threshold
 obligations remain separate from this source reading.
+
+[[../wiki/theory/g0_cycles/L80_primitive_part_effectivity/_index|L80]]
+cites Lemma 1 (manuscript p. 5, proved there as Lemma 6 of the paper's
+reference [38]) as provenance for its intrinsic-prime clause, not as an
+input: its proof is self-contained. Lemma 1 is located on the page image
+of p. 5 but not claims checked here; it sits under § 2's standing
+assumptions ((α + β)^2 and αβ non-zero integers, α/β not a root of unity),
+and the print's "P(n/(3n))" is read by L80 as P(n/(3, n)).
 
 The existing digest also records a proposed threshold use at
 [[../wiki/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index|L80's coprime-base-points door]],

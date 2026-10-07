@@ -55,7 +55,7 @@ status: proved
 tier: 0
 depends_on: [L15, L16, L57, L88, L89]
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T20:15:44Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g2_divergence/c2/L162_pin_graft_calculus
@@ -69,11 +69,12 @@ pin-graft theorem, and the k = 2 corollary that the value-pin
 costs nothing above the cap constant.
 
 [[theory/g2_divergence/c2/L162_pin_graft_calculus/evidence/_index|evidence/]]: Machine evidence for L162: fresh Perron certificate for the
-steered schedule, cap-composition arithmetic at roots 907/1814,
-forest-box R1 law and count-additivity checks, anchor and pin,
-G1 stability instances with the <=-constant inflation exhibit,
-and the G2 integrality dichotomy data. Exact arithmetic;
-~0.1 s quick, ~1 s full.
+transpose of L89's steered-schedule matrix (corroborates the
+Perron bound, not a cap constant), cap-composition arithmetic at
+roots 907/1814, forest-box R1 law and count-additivity checks,
+anchor and pin, G1 stability instances with the <=-constant
+inflation exhibit, and the G2 integrality dichotomy data. Exact
+arithmetic; ~0.1 s quick, ~1 s full.
 
 ***
 
@@ -189,7 +190,7 @@ record of that review (revision, scope, verdict, grade) is retained
 under `evidence/verify/`, so it confers no tier.
 
 On 2026-10-07 a review of this card against L89 found that the corollary's
-894 floor has no retained certificate. L89's proof puts its committed
+894 floor had no retained certificate. L89's proof puts its committed
 vector's cap constant at about 896.4 (recomputed: 896.42), not 893.9...,
 so re-seeding M* at root size A is certified only for A at or above that
 constant. The fresh-Perron leg power-iterates (T v)_a = (1/2) v_{2a} +
@@ -197,9 +198,11 @@ constant. The fresh-Perron leg power-iterates (T v)_a = (1/2) v_{2a} +
 parents); its vector fails L89's entrywise inequality at classes 0, 2
 and 4, and for the transposed certificate the cap form needs
 C0 = v_root/min(v), not sum(v)/v_root, so its "K <= 894" check certifies
-nothing about M*. The statement's 894 floor is left for adjudication; the
-A >= 907 corollary is unaffected, since L89's evidence checks K <= 907
-exactly. On 2026-10-07 the statement's floor clause was corrected from
+nothing about M* (it does corroborate the Perron bound, since a matrix and
+its transpose share their spectral radius). The A >= 907 corollary is
+unaffected, since L89's evidence checks K <= 907 exactly; the 894 floor
+rests on the sharper certificate below, whose nine inequalities are
+displayed in _proof.md but checked by no machine evidence. On 2026-10-07 the statement's floor clause was corrected from
 "root-size uniformity of the certificate" to "root-size uniformity of the
 cap form, under a sharper certificate of the same Perron bound", the proof
 displaying a vector v with T v <= (191/250) v entrywise under L89's T and

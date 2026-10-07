@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:12:00Z
-updated: 2026-10-07T20:39:22Z
+updated: 2026-10-07T22:29:16Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification
@@ -51,11 +51,13 @@ inequalities in exact arithmetic. Two variants:
   close to 0.84175; the display constant then becomes that point's
   own max c, not necessarily 98.4009647.
 - **Certify a lower rung.** The same certificate at k = 2 or k = 3
-  (gamma_2 ~ 0.4366, gamma_3 ~ 0.6113) is far smaller and would
-  already give (c) a certified variant whose exponent exceeds L104's
-  27/64 = 0.421875 at k = 2 or k = 3 -- on (c)'s divergence
-  hypothesis, which L104 does not need, and at the price of a weaker
-  exponent than 0.84.
+  (gamma_2 ~ 0.4366, gamma_3 ~ 0.6113) is far smaller, but its
+  exponent falls below the in-corpus certified floor 41/64 = 0.640625
+  of [[theory/g2_divergence/b1/L191_b_floor_theta4/_index|L191]], which
+  needs no divergence hypothesis; such a certificate would test the
+  method, not raise the floor. The least rung whose printed exponent
+  exceeds 41/64 is k = 4 (gamma_4 ~ 0.6891 in Table 2), still on (c)'s
+  divergence hypothesis and below 0.84.
 
 Either variant, if executed, upgrades (c) in place (same statement
 shape, better constant grade) and would be recorded as a statement
@@ -67,4 +69,5 @@ set, 3^9 = 19683 auxiliary variables, with their inequality rows)
 is the only reason it has not been done in-tree.
 On 2026-10-07 this page's system size was corrected from 3^11
 residue classes, and its k = 11 route from a published point and an
-appendix construction that the paper does not supply.
+appendix construction that the paper does not supply, and its
+lower-rung variant from a bar at L104's 27/64 to L191's 41/64.

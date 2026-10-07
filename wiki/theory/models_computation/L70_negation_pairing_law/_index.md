@@ -51,7 +51,7 @@ status: proved
 tier: 0
 depends_on: [L491, L69]
 created: 2026-07-23T18:05:00Z
-updated: 2026-10-07T19:48:36Z
+updated: 2026-10-07T22:43:26Z
 ---
 
 # theory/models_computation/L70_negation_pairing_law
@@ -211,7 +211,8 @@ unchanged.
 
 1. Draft the joint statement carrying the affine prefix identity
    explicitly -- the recorded dead end shows the relation involution
-   alone loses the multiplier component.
+   alone loses the orbit-value component u = T^l(s) (a word fixes the
+   multiplier A, not u).
 2. Make the joint statement explain the exceptional-point asymmetry
    (the transducer form has no exceptional point; the tag form offsets
    it into the unit shift) -- the door names this as its first

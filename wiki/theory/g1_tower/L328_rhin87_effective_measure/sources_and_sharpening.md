@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T20:21:14Z
+updated: 2026-10-07T22:39:30Z
 ---
 
 # theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening
@@ -69,7 +69,8 @@ Three independent restatements corroborate the statement:
    the authors' v1.44 revision of August 31, 2010, whose first-page footnote
    records that version 1.3 is the published text), p. 11, proof of Lemma 12
    (statement p. 10): "We apply the Proposition on p. 160 of [Rh] with u0 = 0,
-   H = u1 = K + L, and u2 = -K" -- page number, free u0, and the
+   H = u1 = K + L, and u2 = -K" -- the page number, the Proposition's
+   constant term u0 (set to 0 in this application), and the
    height-over-(u1, u2) convention confirmed in an application in a refereed
    paper, read here in the authors' later revision, which was not compared
    with the published text. (Their Lemma 12 itself is NOT a general EIM -- it

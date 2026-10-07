@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g0_cycles
@@ -90,15 +90,13 @@ advance it is a worked family kill on one certified census band; no
 kill fraction is assumed; the all-survive branch is realized at the
 banked primes.
 
-[[research/g0_cycles/degree2_quadratic_alias_verdict_l282/_index|degree2_quadratic_alias_verdict_l282/]]: The one open direction past L282's verdict: its death of degree-2
-certificates is stated as relative to the pre-registered recession
-family basis, and the door seeks absolute death. Of its two named
-routes, a separating candidate (beating the linear Farkas bar on all
-registered rows yet failing on a realized window) cannot exist once
-L282 holds, and a completeness theorem for the registered rows has a
-role only once the gap is located: L282's proof calls those rows
-necessary rows of the true program. The gap needs restating before
-either route applies. Dormant until a consumer needs absolute death.
+[[research/g0_cycles/degree2_quadratic_alias_verdict_l282/_index|degree2_quadratic_alias_verdict_l282/]]: The one open direction past L282's verdict. L282's registered
+families are necessary rows, so its death holds for the true degree-2
+program at each of its sixteen instances; a separating candidate
+(beating the linear Farkas bar on all registered rows yet failing on
+a realized window) cannot exist there. The door seeks degree-2 death
+beyond L282's grid and L281's atom set. Dormant until a consumer
+needs it.
 
 [[research/g0_cycles/difference_lattice_autocorrelation_l135/_index|difference_lattice_autocorrelation_l135/]]: Where L135's dictionary stops. Ascent control is the open door: a
 bound log_2 A <= f(m, K), f sublinear in K/m, would collapse the
@@ -196,7 +194,8 @@ open question is a guard-complete tuple-mode prover for the
 shift-and-add family under the same exactness contract. Negative:
 certifying basin descent for the 3n-1 twin or for T is walled by
 L167 transported to the twin -- the class cannot express basin
-descent even where it is true.
+descent, its refusals independent of whether descent holds above
+the audited range [1, 136].
 
 [[research/g0_cycles/marf_no_decrease_certificate_l167/_index|marf_no_decrease_certificate_l167/]]: Escapes from L167's kill of the MARF class: change the atoms or
 change the descent demand. Richer observables read unboundedly many

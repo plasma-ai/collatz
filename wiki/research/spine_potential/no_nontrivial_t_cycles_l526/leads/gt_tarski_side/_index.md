@@ -5,8 +5,9 @@ desc: |
   affine shadow, F_2 inside CT_{2,3}(Z) -- but not where G_T =
   <a, b, c> itself sits on the Tarski line, and the design law's
   bite on the D3 Schreier demand turns on exactly that. Piecewise
-  translations of a Cantor set are the habitat of Juschenko-Monod
-  extensive amenability, so "amenable or paradoxical, for the
+  translations of a Cantor set are the habitat of the Juschenko-Monod
+  amenability method, named extensive amenability by Juschenko, Matte
+  Bon, Monod and de la Salle, so "amenable or paradoxical, for the
   three-involution group itself" is a well-posed first probe with
   named machinery on both sides.
 tags: []
@@ -14,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:37:25Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side

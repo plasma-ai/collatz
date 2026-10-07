@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g0_cycles/area1_shell_l372
@@ -34,8 +34,10 @@ approaches to the depth-ladder / trade-calculus ground (dormant).
 proved shell -- the published frontier against the demand-set
 clauses and tail-gcd legs; the four-term window bridge, reading
 the two-defect corner/straddle residue and the g2_divergence
-windowed coset-minimum center gate as one 4-term S-unit family
-on the shared conductors |2^A - 3^K|; the one-instrument
+windowed coset-minimum center gate as one S-unit divisibility
+family on the shared conductors |2^A - 3^K| (the two-defect
+object is a three-monomial integer, not a fixed-coefficient
+4-term S-unit equation); the one-instrument
 composition making G0's first two ranked doors and the G2'
 center gate one shared target on that family; and the
 eliminability of L372's Regime W. Author-recorded, no tier;

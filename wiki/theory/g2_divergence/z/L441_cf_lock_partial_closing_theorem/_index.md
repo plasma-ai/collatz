@@ -83,7 +83,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:05:00Z
-updated: 2026-10-07T21:08:39Z
+updated: 2026-10-07T22:42:53Z
 ---
 
 # theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem
@@ -124,8 +124,14 @@ two-line mechanism: zero window + defect floor at zero defects. What
 it does NOT close is named exactly, as two residual statements:
 (R-a) rung availability beyond the certified ladder (a genuine
 CF-growth condition on L3) and (R-b) the uniform-intercept timing
-lemma (the full mechanical family, all intercepts). The lock's live
-frontier on this face is exactly the two doors of this claim.
+lemma (the full mechanical family, all intercepts). These were the
+lock's two open doors on this face; the values form at every scale and
+every intercept is carried by
+[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
+(proved, tier 0), which dissolves both rather than proving them, as
+L261's
+[[research/wall/wallb/d1/cf_ladder_l261/doors/g2z_all_scale/_index|g2z_all_scale]]
+door records.
 
 **Provenance (census).** This claim was minted from the lock's face
 audit: its content stood as an inline verdict on the audit page --
@@ -205,7 +211,10 @@ composed-closure program prices this claim as its M1 leg: the sibling budget
 claim [[theory/g2_divergence/z/L363_rotation_constant_budget/_index|L363]]
 (rotation-constant budget, A = 3 strict) supplies the constants side, and with
 both in hand the canonical-core composed closure is conditional on
-registry-grade verification of exactly this claim's lemma package -- see
+registry-grade verification of this claim's lemma package on the certified
+ladder -- M1 is the general-consecutive-pair package, and this claim proves
+Lemma S and Lemma D only at the ten certified convergent pairs, so beyond
+the ladder M1 rests on L583 (tier 0) instead -- see
 [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt/_index|L363's
 m1_general_pair_debt door]] for the consumption shape. The verified grade that
 door names is not on record: this page is author-recorded (tier 0), and the
@@ -217,8 +226,11 @@ The
 door carries the availability residual (including the earlier
 irrationality-measure overclaim and its correction), and the
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_b_uniform_intercept_timing/_index|r_b_uniform_intercept_timing]]
-door carries the timing residual with its engineered intercept battery; together
-they are the exact price of closing the face in full. On 2026-10-07 the
+door carries the timing residual with its engineered intercept battery. The
+two residuals do not simply add up to the full face: the window a positive
+(R-b) count needs is at least (F0+1) times the bit length (R-a) prices at zero
+defects, so (R-a)'s additive availability does not serve (R-b) by itself. On
+2026-10-07 the
 statement's (R-b) consequence was corrected from "the same mechanism at
 d <= F0 kills every W_gamma ... at every scale served by availability" to the
 pin at d = floor(F0 + 2(L+1)^2/(h h')) killing W_gamma at each scale b0 for
@@ -290,7 +302,8 @@ stand at tier 1 or above.
 1. [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_b_uniform_intercept_timing/_index|r_b_uniform_intercept_timing]]
    -- push the three-distance shape against the engineered 12-cell intercept
    battery (best-rotation defects <= 4, zero ambiguous letters); a proof at
-   absolute F0 kills every W_gamma at every served scale.
+   absolute F0 kills every W_gamma at each scale b0 where some window length
+   L satisfies 2^{L-d} > (D 2^{b0} + c_max)^{d+1}, d the (R-b) count.
 2. [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_a_canonical_availability/_index|r_a_canonical_availability]]
    -- the CF-growth condition: chase the sufficient form h' >= 2h - q + 6 at
    uncertified rungs, where the sibling A = 3 budget has already collapsed the

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T05:07:58Z
-updated: 2026-10-07T19:47:48Z
+updated: 2026-10-07T22:42:26Z
 ---
 
 # theory/spine_potential/L692_two_rung_decoder/derivation
@@ -40,7 +40,7 @@ is proved or used.
 ## Setting
 
 The rung vocabulary is the `keyhole_ladder_rigidity` lead's: rungs
-\((A_j,K_j)\) with \(A_1<A_2<\cdots\),
+\((A_j,K_j)\), \(K_j\ge1\), with \(A_1<A_2<\cdots\),
 \(D_j=\lvert2^{A_j}-3^{K_j}\rvert\) with \(1<D_j<2^{A_j}\) (so \(D_j\) odd),
 and for a 2-adic seed \(\nu\)
 

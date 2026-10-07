@@ -23,8 +23,9 @@ L195's claim, and the bijection engine is L199's):
 4. THE COMMITTED EXHIBIT: the three members r + i*2^30, i in
    {1, 3, 5}, of one class mod 2^30 (r = 2^30 + 12345) have windows
    k0 in [62, 65], all > 30; their window words agree at positions
-   0..30 (the 30 pinned letters plus ONE coincidental step) and
-   first diverge at position 31 exactly — >= 30 is all the theory
+   0..30 (the 30 pinned letters plus ONE step forced by their common
+   class mod 2^31: i*2^30 == 2^30 mod 2^31 for odd i) and first
+   diverge at position 31 exactly — >= 30 is all the theory
    needs, 31 is the committed measured value.
 5. RANDOM-CLASS PROBE mod 2^40 (seeded, deterministic): for 5 random
    classes, 4 random lifts each, all 40 pinned letters agree.
@@ -143,7 +144,8 @@ def main():
         ok and shared)
     checker.check(
         'exhibit: the words agree at positions 0..30 (30 pinned plus '
-        'one coincidental step) and first diverge at position 31 '
+        'one step forced by the common class mod 2^31) and first '
+        'diverge at position 31 '
         'exactly (>= 30 is all the theory needs)',
         div == 31
         and words[0][30] == words[1][30] == words[2][30])

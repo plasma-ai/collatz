@@ -15,7 +15,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:04:40Z
+updated: 2026-10-07T22:36:48Z
 ---
 
 # research/wall/adelic/halo_law_l219/leads/chim_wild_prime_cap
@@ -30,10 +30,10 @@ name its object.
 **Where it points.** This claim's open wild-prime door wants a
 wild-prime analog of the halo law and holds none of any shape:
 [[research/wall/adelic/halo_law_l219/doors/o2_wild_prime_analog/_index|the
-o2_wild_prime_analog door records that no run/block-statistic
-rule computes v_p of the word sums -- killed at p = 5 by an exact
-same-cell pair, machine-refuted for every wild p <= 59, open
-beyond]]. On the family's exclusion frontier,
+o2_wild_prime_analog door records that no rule reading only the
+run multiset computes v_p of the word sums -- killed at p = 5 by an
+exact same-cell pair, machine-refuted for every wild p <= 59, open
+beyond and for finer statistics]]. On the family's exclusion frontier,
 [[research/wall/adelic/deep_agreement_rigidity_l221/doors/wild_places_obstruction/_index|L221's
 wild-places obstruction door wants exclusion input at the odd
 primes of Delta, with the per-word Form C(i) blocked by a

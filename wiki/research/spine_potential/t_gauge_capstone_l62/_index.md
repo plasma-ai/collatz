@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/spine_potential/t_gauge_capstone_l62
@@ -22,7 +22,8 @@ updated: 2026-09-05T00:54:50Z
 over unbounded families and history-reading rules over
 per-member-bounded families, both open, the second genuine under
 L38's settled (O1) convention) and the refutation probes (walled;
-the adversarial battery preserved as evidence legs).
+representative designs of the adversarial battery preserved as
+evidence legs).
 
 ***
 

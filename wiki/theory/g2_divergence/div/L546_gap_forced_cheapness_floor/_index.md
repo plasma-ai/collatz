@@ -85,7 +85,7 @@ tier: 0
 depends_on:
   - L341
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T20:16:05Z
+updated: 2026-10-07T22:41:14Z
 ---
 
 # theory/g2_divergence/div/L546_gap_forced_cheapness_floor
@@ -209,8 +209,12 @@ The claim remains at tier 0: clause (c) explicitly invokes L341(iv)'s
 definitions, and L341 stands at tier 0 at this grading.  Although the
 \(E\)-confinement content can be recovered in one line from L546(d)'s own
 pin and \(D<2\), that alternative derivation does not erase the displayed
-row's load-bearing L341 citations.  The whole-row report verification is
-complete; only this dependency promotion gate remains open.  Since
+row's load-bearing L341 citations.  What is retained of that pass is the
+disposition note and the adopted harness; the reviewer's report itself is not
+retained, and the grader is named only by the commissioning role while the
+reviewed card reads "Recorded by the filing author", so no grade distinct
+from the author is shown.  A tier-1 promotion therefore needs a retained
+review record as well as the dependency gate.  Since
 2026-07-27 the statement field is unchanged; the proof's opening paragraph
 and section 8 were rewritten to disclose L341(vi)'s quoted entrance slope as
 an import beside L341(iv) (the reviewed text named only L341(iv)), and on
@@ -225,8 +229,11 @@ are preserved under `evidence/assets/frozen_subject/`.
   fresh finite evidence.
 - [x] The gap floor of clause (a) is proved; it carries no finite evidence,
   its antecedent being unwitnessed through level 23.
-- [x] Independent fresh-context adversarial verification is complete: the
-  whole row survived the review recorded above.
+- [x] An independent fresh-context adversarial verification ran on the
+  whole row, which survived it; `evidence/verify/` holds its disposition
+  note and adopted harness, not its report or a distinct grade.
+- [ ] Tier 1 needs a retained independent refutation review with its report
+  and a distinct grader's grade under `evidence/verify/`.
 - [ ] Promotion waits on clause (c)'s consumed L341(iv) and L341(vi).
   L341(vi) is one of L341's analytic clauses, carried at recorded standing
   rather than re-derived in-tree, so promoting L341's row alone would not

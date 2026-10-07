@@ -6,15 +6,15 @@ desc: |
   g*'s definition, the source door never names ST, and the two G3
   door generations attribute the lemma to two different filed
   packages (L536 vs L538). The G3 scope question is therefore a
-  missing-statement gap: resolving it is an import/filing act
-  (bring the source statement in with its window-class quantifier
-  and settle the provenance fork), not a reading act.
+  missing-statement gap, not a reading act; the import verdict lead
+  finds no source statement to import, so its resolution is a mint
+  (state and prove ST on the census class, quantifier explicit).
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T09:20:00Z
-updated: 2026-10-07T20:53:31Z
+updated: 2026-10-07T22:32:44Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_statement_absence
@@ -51,12 +51,18 @@ defect record G3: the superseded statement applied ST, said to be stated
 for crossing windows, to every beyond-threshold non-dipping window; the
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/st_free_charge_financing/_index|st_free_charge_financing]]
 route records that on long-gap and up-exit beyond-threshold windows the
-ST charge is unstated), but its
-resolution is an IMPORT: file ST's source statement with its window-class
-quantifier explicit, settling the L536/L538 fork by reading both cards,
-and only then grade the extension. Until that import lands, the
-composite's citable text can consume ST only as a named hypothesis on the
-crossing class.
+ST charge is unstated). This observation first read the resolution as an
+import: file ST's source statement with its window-class quantifier
+explicit, settle the L536/L538 fork by reading both cards, and only then
+grade the extension. The
+[[research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_import_verdict/_index|lemma_st_import_verdict]]
+lead records that import as dead as posed (no source statement is
+reachable in the repo, its history or the published record), and the
+[[research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope/_index|lemma_st_scope]]
+door is re-scoped accordingly: the resolution is a MINT, stating and
+proving the per-window dwell charge on the census class with its
+quantifier explicit. Until the mint lands, the composite's citable text
+can consume ST only as a named hypothesis on the crossing class.
 
 **What rests on it.** The primary charge route (hypothesis (2)(i));
 the honest reading of the G3 door; and the scope table of the composite's
@@ -66,15 +72,16 @@ standing (L343 tier 0, L330 tier 1);
 [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]] is
 down-window and corridor-only by its own fence (so "the wedge kill
 everywhere" overstates on two axes); L538's clause (ii) states no
-exit-type or gap quantifier (a one-line quantifier to import,
-load-bearing for any up-exit use below the exact-certificate end); and
+exit-type or gap quantifier (a one-line quantifier, load-bearing for
+any up-exit use below the exact-certificate end, with no reachable
+source to import it from); and
 [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]](c)'s "every
 other window class" quantifies over a partition that exists only in the
 source registry.
 
-**What would sharpen it.** The source-statement import with the
-provenance fork settled (one reading of the two candidate
-packages); failing that, the composite's citable form pinned so
+**What would sharpen it.** The ST mint on the census class (the
+source-statement import having no reachable source); failing that,
+the composite's citable form pinned so
 that no leg consumes an unstated lemma — the three-way split the
 financing route poses. Door re-typing and any new door minted from this
 observation belong to the program that owns the claim's doors.

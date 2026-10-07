@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g2_divergence/zeta/L270_ef_reduction_window_landing/evidence
@@ -20,7 +20,7 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g2_divergence/zeta/L270_ef_reduction_window_landing/evidence/main.py|main.py]]: ...
 
 [[theory/g2_divergence/zeta/L270_ef_reduction_window_landing/evidence/verify/_index|verify/]]: Second-route check for L270 from the fresh-context adversarial
-round: a deep-corner sweep in the A > L regime with ACTIVATED
+review: a deep-corner sweep in the A > L regime with ACTIVATED
 near-critical cells -- 14 (d, L, A) triples with genuine far
 words, 13 slots with real far landings -- on which the full
 statement (reduction, trichotomy, far-cell confinement,

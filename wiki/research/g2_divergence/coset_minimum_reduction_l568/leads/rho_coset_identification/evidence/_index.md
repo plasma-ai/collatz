@@ -6,11 +6,12 @@ desc: |
   asserted identity holds. Covers (L3)+(UW)+(UT) on every unimodular
   pair with A, K <= 26, the eight L568 rung pairs, the smoothness
   control, the S_a single-step boundary, the N5 crosscheck, and the
-  <2>-index non-vacuity table at all nine rungs.
+  <2>-index non-vacuity table over the nine rungs (an index at eight;
+  rung (3,2) has D = 1).
 tags: []
 sources: []
 created: 2026-07-29T20:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:33:21Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/rho_coset_identification/evidence
@@ -42,7 +43,8 @@ updated: 2026-09-05T00:54:50Z
    while `W(w(19,12), w(8,5)) = +2^7 3^{11}` on the mechanical words, and
    `w(19,12)` is asserted a proper rotation of `s_4` — (UW) and N5 are
    different identities of one shape.
-6. **Non-vacuity at the rungs**: `util/rung_index.py` re-derives
+6. **Non-vacuity at the rungs**: `util/rung_index.py` lists the nine
+   rungs, skips (3,2) as degenerate (`D = 1`) and re-derives
    `I = φ(D)/ord_D(2)` at the seven factorable rungs (fresh Brent–Pollard
    factorizations, each verified by remultiplication and deterministic
    Miller–Rabin, `ord` certified minimal); the (149,94) closure runs from

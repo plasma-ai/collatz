@@ -4,17 +4,18 @@ desc: |
   H1 depth ramps make the tape an exact q-power ladder: the AP-ramp seed
   collapses to a single Tschakaloff value, and a self-contained candidate
   proof gives irrationality for the even-AP family and eventual-tail
-  shifts -- the first explicit DIV*-and-H1 family carrying TIF*'s
-  conclusion; parity-free algebra extends coverage to every integer
-  increment, including the canonical L614 witness word. Tier 0; novelty
-  unresolved.
+  shifts -- in this corpus the first explicit DIV*-and-H1 family
+  carrying TIF*'s conclusion; parity-free algebra extends coverage to
+  every integer increment, including the canonical L614 witness word.
+  Tier 0; no novelty: the 2-adic lemma is a special case of
+  Vaananen-Wallisser.
 tags: []
 sources: []
 research_state: blocked
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-30T10:25:06Z
-updated: 2026-10-07T22:14:08Z
+updated: 2026-10-07T22:36:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality
@@ -224,12 +225,15 @@ infinitude legally, uniformly in the multiplier.
 
 The named next attack is the transfer gap (link 4): non-AP H1
 schedules whose regrouping still collapses to one Tschakaloff-type
-value. Novelty is unresolved
+value. No novelty attaches to the 2-adic lemma
 ([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/literature|literature]]):
-the located p-adic Tschakaloff primaries were not hypothesis-checked
-here (the 1991 print is held on its card, claims checked there for
-Theorem 1; the 2006 primary is not held), and the argument is written self-contained so that
-validity does not rest on novelty.
+it is a special case of Väänänen–Wallisser 1991 Theorem 1 at `D = 1`
+(claims checked on its card) and of the 1989 SATZ at `ℓ = 1` (the
+proof-route section below); no proof of either print was verified here,
+and the 2006 primary is not held. The argument is written self-contained
+so that validity does not rest on those imports. This paragraph and the
+desc read "novelty unresolved" until 2026-10-07, when they were
+corrected to the literature page's standing.
 
 ## Assessment
 
@@ -412,7 +416,7 @@ block INDEX set and demands collapse into values of one
 `T_{(3/2)^{2s}}`; R1 instead splits each Mersenne WEIGHT into its two
 terms — legal as a ladder move exactly when the gap schedule is
 arithmetic — and lands at a genuinely different modulus `3^c/2^{c+h}`.
-Leg B's "(iii) impossible" verdict (Bang–Zsygmondy axis, unbounded
+Leg B's "(iii) impossible" verdict (Bang–Zsigmondy axis, unbounded
 non-constant gaps) is therefore about its own structured-collapse notion
 and is NOT contradicted; but its practical fence ("crossing stratum 3
 is fenced off") is too wide, and the corridor below is the

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:42:09Z
 ---
 
 # theory/models_computation/L137_macro_step_cone/evidence/verify
@@ -42,7 +42,8 @@ are the verifier's Farkas duals for the two j%16 cells:
 212-row / 144-variable systems, UNSAT with self-verified duals.
 
 **What it re-establishes.** The two grid cells the committed pipeline decides by
-theorem (L139 Corollary S through L138's localization; see the statement and the
+theorem (the D cell by L139 Corollary S through L138's localization, the D' cell
+by L138's D' corollary; see the statement and the
 [[research/models_computation/macro_step_cone_l137/doors/jmod16_direct_duals/_index|jmod16_direct_duals]]
 door) also carry direct LP infeasibility certificates in this tree, produced and
 verified by machinery independent of the author encoder: `run.py` regenerates

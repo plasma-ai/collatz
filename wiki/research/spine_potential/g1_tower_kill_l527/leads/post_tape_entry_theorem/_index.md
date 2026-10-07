@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: reviewed
 created: 2026-07-30T19:00:00Z
-updated: 2026-10-07T20:34:57Z
+updated: 2026-10-07T22:36:36Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem
@@ -89,7 +89,8 @@ UNCONDITIONALLY (no hypothesis on the orbit's fate):
 - **(W1)** the first pd anchor is p_0 = 0, of depth 2q. *Proof:* odd steps
   send x+1 to exactly (3/2)(x+1); even steps to (x+2)/2 ≤ (2/3)(x+1) for
   x ≥ 2; so for ρ = O + E ≥ 1,
-  B_ρ ≤ 3·log2(x_0+1) + O(3L3 − 5) + E(1 − 3L3) < 3·log2(x_0+1) = 6q = B_0
+  B_ρ ≤ 3·log2(x_0+1) + O(3·log2 3 − 5) + E(1 − 3·log2 3)
+      < 3·log2(x_0+1) = 6q = B_0
   (both coefficients negative; certificate 3^3 = 27 < 32 = 2^5). This is
   [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](b)'s financing
   geometry in elementary form, derived fresh here.
@@ -279,6 +280,10 @@ carries the closure this yields.
 - Consumes: L577 (A)/(B)/(F) + next-pd identity, L578 (a)/(b), L600
   dictionary + THEOREM 1, kernel `d3_isGreatest`. All cited, none
   re-proved beyond the fresh elementary ceiling derivation noted at (W1).
+  L577 is proved, tier 1; L578 and L600 are both proved, tier 0
+  (author-recorded), so the dependency debt covers both rows: L600 through
+  the setting and COROLLARY C, L578(b) through COROLLARY C's no-hijack
+  ceiling and the localization.
 - Door:
   [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
   — the entry theorem plus the localization delimit the door's forcing

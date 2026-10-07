@@ -2,9 +2,10 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/evidence
 desc: |
   Exact grounding suite for the criticality-import route:
-  ground_checks.py (six exact-integer legs: the steering family, the
-  criticality inequality, the Terras bijection, the band-criticality
-  identity, the Rozier Lemma 2.4 replication), plus the Lemma-24
+  ground_checks.py (six exact-integer legs: the zero-run law against
+  literal iteration, the steering family, the criticality inequality,
+  the Terras bijection, the band-criticality identity, the Rozier
+  Lemma 2.4 replication), plus the Lemma-24
   adjudication legs — diagonal_unit_gap.py (the brick's five-witness
   2-adic unit gap), prescribed_accumulation.py (distinct bounded
   suffix values) and lemma24_statement_refutation.py (the
@@ -12,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T07:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:35:39Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/evidence

@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T21:05:16Z
+updated: 2026-10-07T22:32:31Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/doors/windowed_table_pass
@@ -28,7 +28,7 @@ as written; its successor
 refuted as stated in verification and stands at tier 0. The table below is
 read from L419's text, not from a standing reduction. Corrected on
 2026-10-07: this page had said that no independent pass ever ran; one has
-since been filed on L568, as the gap paragraph now records.
+since been filed on L568, as the gap paragraph records.
 
 **The gap.** The reduction's full-period minima (nine rungs) were
 recorded in the earlier record (L419's evidence keeps them at
@@ -55,6 +55,6 @@ per-prime, least chain heads), and file the result as an evidence leg on the
 reduction's card. This is the cheapest check on the whole road and it is prerequisite
 work for any serious attempt on
 [[research/g2_divergence/coset_minimum_reduction_l419/doors/windowed_minimum_bound/_index|windowed_minimum_bound]].
-That leg now exists on L568's card (above); the scope it leaves, as the
+That leg exists on L568's card (above); the scope it leaves, as the
 successor's door records, is the b != 0 index transport and the <3>-side
 family, which lie outside every verified row.

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-10-07T20:31:39Z
+updated: 2026-10-07T22:29:03Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy
@@ -384,11 +384,11 @@ route consumes has direct-source citable statements, located and
 cross-checked: (i) the first consequence of Yu's 2007 Main Theorem
 (page 190;
 [[../library/yu_2007_padic_logarithmic_forms_iii/_index|Forum Math. 19, 187–280; card claims checked for Section 1, Theorems I–II and Lemma 13.1's statement, proofs unread; publisher's PDF held]])
-in rational form via two independently published
-transcriptions that agree exactly where they overlap —
+in rational form, with two carriers named for it —
 Palojärvi–Seppälä, Int. J. Number Theory 19 (2023), 261–291
-(arXiv:2107.00971), Theorem A.2, and the Chim thesis (TU Graz)
-Theorem 1.15 — joint prefactor `1.5315·10^{11}` at
+(arXiv:2107.00971), Theorem A.2, which in fact restates the second
+consequence (see the card cautions below), and the Chim thesis (TU
+Graz) Theorem 1.15 — prefactor `1.5315·10^{11}` at
 `(n, d, p) = (2, 1, 2)`, no Kummer condition, `p = 2` admissible,
 cap shape `n·C₀(n,d,p)·h₁h₂·log B` (`κ = 1`); (ii) Bugeaud–Laurent,
 J. Number Theory 61 (1996), 311–342, Corollaries 1/2 (via the
@@ -413,10 +413,12 @@ the modified heights `max(h_0(α_j), 1/(16e²))` and
 the exponent of `log B`, not the print's κ of (1.2); Palojärvi–Seppälä's
 Theorem A.2, read on the Yu (2007) card in that file's text layer only,
 restates the second consequence (the Sharpening II form, `log T` in
-place of `log B`), matching the first only in the prefactor at
-`n = 2, p = 2`, so the agreement "exactly where they overlap" is not
-established, and the landed Palojärvi–Seppälä card records its main
-p-adic bound as unread with Lemmas 4.2 and 5.1 claims checked; the
+place of `log B`, with a `δB/B_m` branch and prefactor
+`(16e)^{2(m+1)} m^{3/2} (log 2m)²·p/(log p)²` on page 30), matching
+the first only in the prefactor at `n = 2, p = 2`, so no agreement of
+two transcriptions of the first consequence is established, and the
+landed Palojärvi–Seppälä card records its main p-adic bound as unread
+with Lemmas 4.2 and 5.1 claims checked; the
 "Chim thesis (TU Graz)" is not held and is not the JNT paper. Card
 cautions on (ii): the preprint transcribes only Bugeaud–Laurent's
 Corollary 1, not Corollaries 1/2; `48/(log 2)⁴ = 207.9406… ≈ 207.94`,

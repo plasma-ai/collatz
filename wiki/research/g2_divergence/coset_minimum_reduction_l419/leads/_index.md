@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:32:31Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads
@@ -86,7 +86,8 @@ repulsion actually lives. Tier-0 lead material.
 Eight leads stand on this claim, seven open and one dead. Two
 localize the missing object: the zone-localization entry splits
 the center gate into an anchor-local zone covered unconditionally
-by floors and transport and a generic-offset zone where the
+by the size-forcing floors (transport adds no unconditional reach)
+and a generic-offset zone where the
 repulsion actually lives, and the step-closure entry replaces the
 observed 13-recurrence with the exact conductor step identity and
 its family closure (signed closure checked at every computable step;

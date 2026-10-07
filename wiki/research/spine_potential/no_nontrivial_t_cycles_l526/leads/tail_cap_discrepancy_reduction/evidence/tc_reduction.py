@@ -7,7 +7,8 @@ ATTACK's second blocker is the unproved tail-cap bridge
   (TC)   S(V) - (3^{k_r} - 2^{k_r})  <  min( 2^{a_r} - 2^{k_r-1},
                                              (3^{k_r+1} - 2^{k_r+1})/2 )
 
-which must hold before the tier-1 universal-prefix lemma can be invoked on the
+which must hold before the universal-prefix lemma (a candidate proof with a
+refutation-failed independent review and no claim tier) can be invoked on the
 moving tail.  adjudication.md sec.5 item 1 files it as an unowned obligation
 whose "first construction step" is to prove it at the corner outright.
 

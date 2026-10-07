@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:13:31Z
-updated: 2026-10-07T11:56:30Z
+updated: 2026-10-07T22:28:32Z
 ---
 
 # Theorem 1.2: the one-sided boundedness criterion
@@ -64,10 +64,12 @@ Use.
 [[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
 names the criterion as (1) ⟺ (2), "one-sided boundedness of the local
 discrepancy iff a CF-divisibility k | q_{m+2n} holds on a
-parity-anchored tail", and records that it fails at the dyadic windows
-of log₂ 3, whose certified continued-fraction ladder has odd q_k at both
-parities, so that the route's cheap-window counting function is
-unbounded in both directions — a wall against bar designs assuming
+parity-anchored tail", and records that the criterion is an eventual
+condition no finite ladder decides at the dyadic windows of log₂ 3:
+the certified continued-fraction ladder has odd q_k at both parities, so
+no tail starting inside the certified range qualifies, and two-sided
+unboundedness of the route's cheap-window counting function is the
+expected reading, not a certified one — so no bar design may assume
 one-sided-bounded cheap-depth counts. Cautions: the theorem concerns
 the one-sided interval [0, c) for {jα} with starting point 0, α > 0,
 and c = h/k in lowest terms; the route's symmetric window ‖jα‖ ≤ t is

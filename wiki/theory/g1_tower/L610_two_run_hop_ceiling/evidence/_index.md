@@ -2,14 +2,16 @@
 name: theory/g1_tower/L610_two_run_hop_ceiling/evidence
 desc: |
   Runnable exact-arithmetic checks for the two-run hop ceiling: the
-  certificate driver (envelope steps, fixpoint side conditions, linear
-  form + slope, kappa = 1 endpoint bridge, negative controls, realized-hop
-  control), the door-battery falsifier sweep with two mutation controls,
-  and the third-implementation recheck (36 certificates).
+  certificate driver (envelope steps, fixpoint side conditions, the
+  linear point comparison at 9.5e13, the kappa = 1 eps bound at
+  d = 10^100, negative controls, realized-hop control), the
+  door-battery falsifier sweep with two mutation controls, and the
+  third-implementation recheck (36 certificates, among them the
+  9.4e13 point and slope steps and the kappa = 1 endpoint bridge).
 tags: []
 sources: []
 created: 2026-07-30T06:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:40:29Z
 ---
 
 # theory/g1_tower/L610_two_run_hop_ceiling/evidence
@@ -45,24 +47,33 @@ python3 resolve_recheck.py   # third-implementation recheck, 36 certificates; ex
 ```
 
 `main.py` certifies the claim's displayed constants (the envelope steps
-behind (3.1) and the fixpoint threshold inequalities, the linear
-certificate behind (3.2) with its slope step, the `eps` endpoint bridge
-behind (5.3), the (C.2) constant-branch threshold) and fires the negative
-controls (the `7.5e13` line fails, a `K/1000` mutation fails, every
-realized bounded-bank battery hop respects the ceiling). Certification
-scope, stated exactly: its `c_M >= e^11` and `v >= 21` legs evaluate the
-UPPER enclosure `c_hi_at_1`, so they certify only that the enclosure
-crosses those thresholds, not that the exact displayed `c_M` does; the
-displayed side conditions are certified with lower enclosures by
-`verify/main.py` (Leg A).  `two_run_sweep.py` regenerates the rank-1 door's
-exact seed battery and checks the two-run displays, the bit identity (0.3),
-the run bound, the gcd/carry reduction, and the three degenerate faces on
-all 695,100 hops with `m' <= 31`, with carry-sign and planted-third-run
-mutation controls.  `resolve_recheck.py` re-certifies the constants with
-independent logarithm brackets and adds the §3(b) slope, §5 endpoint-bridge,
-and share-floor universal-threshold certificates, plus the C→T lemma's
-brute-force indexing leg; its `fixpoint_v_at_least_21` leg shares the
-upper-enclosure direction (`c1_hi`) and the same narrowed scope.
+behind (3.1) and the fixpoint threshold inequalities, the linear point
+comparison at `9.5e13` for all `M <= 10^100` — it computes the least
+coefficient on a `5e11` grid, `9.4e13`, without gating it, and has no
+slope step — and the `eps < 2e-8` bound at `d = 10^100` behind (5.3)) and
+fires the negative controls (the `7.5e13` line fails, a `K/1000` mutation
+fails, every realized bounded-bank battery hop respects the ceiling).
+Certification scope, stated exactly: its `c_M >= e^11` and `v >= 21` legs
+evaluate the UPPER enclosure `c_hi_at_1`, so they certify only that the
+enclosure crosses those thresholds, not that the exact displayed `c_M`
+does; the displayed side conditions are certified with lower enclosures by
+`verify/main.py` (Leg A). Its (C.2) constant-branch leg compares
+`ln(cand)` against `10 - DELTA_LO`, the upper enclosure of `10 - delta`,
+so it does not certify the threshold. `two_run_sweep.py` regenerates the
+rank-1 door's exact seed battery and checks the two-run displays, the bit
+identity (0.3), the run bound, the gcd/carry reduction, and the three
+degenerate faces on all 695,100 hops with `m' <= 31`, with carry-sign and
+planted-third-run mutation controls. `resolve_recheck.py` re-certifies the
+constants with independent logarithm brackets and adds the `9.4e13` point
+and §3(b) slope certificates behind (3.2), the §5 endpoint bridge
+(`eps <= 1.4e-8` at both endpoints of `1 <= d <= 10^100`), the correctly directed
+`theta_at_least_21301` (C.2) leg, and the share-floor threshold
+certificate, plus the C→T lemma's brute-force indexing leg. The
+share-floor certificate holds only on `d <= 10^100`, although the script's
+docstring calls it universal: it uses `eps <= 1.4e-8`, which is certified
+only there, and `eps(d)` grows without bound in `log d`. Its
+`fixpoint_v_at_least_21` leg shares the upper-enclosure direction
+(`c1_hi`) and the same narrowed scope.
 
 Outputs land in `output/` beside each driver (zero evidentiary weight;
 regenerated on every run).

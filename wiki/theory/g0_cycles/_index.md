@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-10-07T21:51:47Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g0_cycles
@@ -223,8 +223,9 @@ inertness. Proved; map: 2-branch T_c.
 (K, m) in {1,2,3,4,6,8,10,12} x {0,2}, no degree <= 2 certificate
 beats the linear Farkas bar B = K(L3 - 1) on every pre-registered
 family — ALL SIXTEEN DEATH, each with an exact Motzkin certificate
-over Q(L3). Scope fence: death relative to the pre-registered
-family basis (a necessary-row relaxation), not absolute.
+over Q(L3). Scope fence: the registered families are necessary
+rows, so death holds for the full degree-2 program at these sixteen
+instances, not beyond this grid and L281's atom set.
 
 [[theory/g0_cycles/L283_degree2_signed_block_verdict/_index|L283_degree2_signed_block_verdict/]]: Signed-block verdict (Lemma D2-3): adjoining r-uniform order-coupled
 chain and guard columns to the pure degree-2 block (K in {2,4}, both
@@ -725,8 +726,9 @@ close the stall ([[theory/g0_cycles/L136_q7_ladder_anatomy/_index|L136]]).
 The MARF certificate class admits no valid delta-decrease
 certificate for the honest 2-branch map at any template, uniformly
 in the threshold ([[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167]]);
-Face-B idempotent run-types give the fixed nonnegative-drift
-obstruction behind the kill
+the Face-B idempotent run-types, whose all-ones anchor shares the
+geometry of the kill's climb family, refute the orbit-uniform
+strengthening of Face B
 ([[theory/g0_cycles/L168_face_b_idempotent_types/_index|L168]]); and the
 checker that adjudicated the class — exact-rational prover,
 constructive refuters, BV hunter — carries its benchmark verdicts

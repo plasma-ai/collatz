@@ -15,21 +15,22 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g0_cycles/difference_lattice_autocorrelation_l135/leads
 
 [[research/g0_cycles/difference_lattice_autocorrelation_l135/_index|..]]
 
-[[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/sinai_structure_source/_index|sinai_structure_source/]]: Open lead: a printed source for L135's Part B run-start separation
-exists in the ergodic line -- Sinai's Structure Theorem realizes
+[[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/sinai_structure_source/_index|sinai_structure_source/]]: Open lead: a candidate printed source for L135's Part B run-start
+separation in the ergodic line -- Sinai's Structure Theorem realizes
 each Syracuse valuation word by a SINGLE arithmetic progression,
 printed as Theorems 5.1(iii) and 5.2 of the held
-Kontorovich-Lagarias restatement. Run-start separation is the
-all-ones specialization; identifying the class as -1 mod 2^k is a
-one-line computation. The print covers positive run starts prime
-to 3 only; negative and 3-divisible starts need a separate line.
+Kontorovich-Lagarias restatement. Run-start separation would be the
+all-ones specialization; that specialization and the Pi-domain
+reconciliation are not yet checked at source grade. The print covers
+positive run starts prime to 3 only; negative and 3-divisible starts
+need a separate line.
 
 [[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|terras_run_start_source/]]: Open lead: the Terras coding statement is pinned to Theorem 1.2
 and Corollary 1.3. The searched article pages do not supply a located

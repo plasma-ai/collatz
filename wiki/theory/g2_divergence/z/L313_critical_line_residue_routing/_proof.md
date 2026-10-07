@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:34:38Z
-updated: 2026-10-07T20:39:11Z
+updated: 2026-10-07T22:42:20Z
 ---
 
 # Proof of L313 (the critical-line residue routing)
@@ -464,7 +464,10 @@ tight word of the cell, L298; rebuilt and matched in evidence).
   SWITCH words/cells cofinally. The census multiplicity data (L298:
   branching first opens at the non-tight cell (22, 35), 12 words)
   is therefore load-bearing for the corridor endgame: the walk's
-  schedule diversity is exactly what the census counts. Carried
+  schedule diversity is exactly what the census counts. Within the
+  census fence N <= 45, L307 kills every subcritical census cell for
+  funded segments (all 12 (22, 35) words among them), so the
+  switching that matters runs over supercritical cells. Carried
   onward by the schedule_switching door.
 - **The (19, 30) record.** The corridor floor stands at
   (19, 30) (L307); the schedule-side statement is unaffected (it

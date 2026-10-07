@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-10-07T20:19:05Z
+updated: 2026-10-07T22:39:09Z
 ---
 
 # theory/g0_cycles/L183_hercher_thm21_repair/_proof
@@ -284,7 +284,10 @@ Prior corpus consumers L135 (difference lattice autocorrelation),
 L136 (q7 ladder anatomy) and L119 (Hercher ladder stall) consumed
 printed Theorem 21 statement-level; their empirics (stalls,
 fixpoints, floor laws) match repaired-mode re-runs exactly wherever
-re-run, so their conclusions inherit the repair through this claim.
+re-run, so their conclusions inherit the repair through this claim,
+except L119's by-product rows (m <= 100/124/186/669): they are not
+among the covered consumers above and rest on the printed Theorem 21
+statement, as L119 records.
 
 ## Machine check
 

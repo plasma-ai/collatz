@@ -86,7 +86,7 @@ statement: |
   3^r 2^k; K2's gap at depth k = 2t is exactly one step. The
   offset SIGN is the free content: within the enumeration caps
   exactly 3 cells are negative (the K2 hits at t = 1, 2, 3); all
-  other doubly-realized cells sit at >= +1 step. FENCES:
+  other doubly-realized cells sit at >= 0 steps. FENCES:
   enumeration primary caps r <= 4, E <= 20, residue depths k <= 6;
   extended sweep caps r = 2: E <= 40, r = 3: E <= 40, r = 4:
   E <= 45; proofs uncapped. Per-residue MINIMALITY (nu) of the K2
@@ -98,7 +98,7 @@ status: proved
 tier: 0
 depends_on: [L212, L213]
 created: 2026-07-23T20:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:50:27Z
 ---
 
 # theory/wall/chains/L214_vr1_kill
@@ -179,6 +179,12 @@ up by [[theory/wall/chains/L216_direction_b_confinement/_index|L216]]. Machine
 evidence green in quick and full modes (the extended hunt and the
 lattice census run in full mode; quick covers the primary caps and
 the uncapped family certificates).
+On 2026-10-07 the statement's Lemma Q census clause was corrected from
+"all other doubly-realized cells sit at >= +1 step" to "... at >= 0
+steps" (a weakening): the census leg of
+[evidence/main.py](evidence/main.py) (check 9) asserts the lattice and
+counts only negative offsets, and the proof's Lemma Q gives the lattice
+alone, so no retained check excludes a zero offset.
 
 ## Roadmap
 

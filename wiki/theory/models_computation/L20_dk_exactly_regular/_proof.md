@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:28:46Z
-updated: 2026-10-07T20:31:13Z
+updated: 2026-10-07T22:41:48Z
 ---
 
 # Proof of L20 (D_k exactly regular)
@@ -153,10 +153,12 @@ exact table:
 The "constructed" column counts the trie plus comparator states
 before minimization and is implementation-shaped data, not part of
 the claim; the minimal column is canonical (the
-minimal complete DFA is unique up to isomorphism). Two observed
-facts recorded as data, not claims: minimal sizes grow exponentially
-but at a rate far below 2^k (about x1.8 per two levels across this
-range), and every effective threshold M_c is 0 or 1 — descent
-thresholds only bite within one period of the class base, in line
-with the margins on
+minimal complete DFA is unique up to isomorphism). One observed
+fact is recorded as data, not a claim: minimal sizes grow
+exponentially but at a rate far below 2^k (about x1.8 per two levels
+across this range). The census clause of the statement is claimed
+and checked by the evidence's census leg: every effective threshold
+M_c of a class with a dip level is 0 or 1 at every even k <= 18 —
+descent thresholds only bite within one period of the class base, in
+line with the margins on
 [[theory/models_computation/L22_sigma_chi_agreement/_index|L22]].

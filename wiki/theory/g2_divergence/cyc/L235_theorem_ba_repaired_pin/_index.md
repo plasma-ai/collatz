@@ -39,13 +39,14 @@ statement: |
   93 q_37 ~ 4.3155e20 < K_ceil(93) ~ 5.4959e20 (ratio 0.7852).
   Word-class exclusion only: no wedge cell (m, K, x_min) is
   removed. External inputs (literature, named in _proof.md): the
-  verified floor X_0 (Barina lineage), SdW 2005 Lemma 4 +
-  Corollary 5, SdW 2005 Theorem 3(d) band ceiling. [map: shortcut C]
+  verified floor X_0 (Barina lineage), SdW v1.44 (2010) Lemma 4 +
+  Corollary 5, SdW v1.44 (2010) Theorem 3(d) band ceiling.
+  [map: shortcut C]
 status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-10-07T19:47:56Z
+updated: 2026-10-07T22:41:42Z
 ---
 
 # theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin
@@ -101,10 +102,10 @@ reduction.
 best-approximation inequality in the STRONG range (all q < q_{n+1}), while the
 classical pin it cited covers only the weak range (q <= q_n) -- for k_b strictly
 between q_n and q_{n+1} the weak form says nothing, and the argument genuinely
-needs the strong form there. _proof.md section 2 states and proves the strong
-best-approximation theorem (Theorem BA) self-contained, so no unpinned external
-dependency remains; the recorded starting point for any future audit of that
-repair is the
+needs the strong form there. _proof.md section 2 states the repair and section 3
+proves the strong best-approximation theorem (Theorem BA) self-contained, so no
+unpinned external dependency remains; the recorded starting point for any
+future audit of that repair is the
 [[research/g2_divergence/cyc/theorem_ba_repaired_pin_l235/doors/attack_theorem_ba_repair/_index|attack_theorem_ba_repair]]
 door, dormant. Second, delta's continued-fraction head is degenerate
 (q_0 = q_1 = 1), so "the n with q_n <= k_b < q_{n+1}" is ill-posed at the head;
@@ -208,12 +209,14 @@ consumed band figures are the v1.44 (2010) text's) is folded on this
 page and in [_proof.md](_proof.md) as they stand. The review's
 harness is retained verbatim under
 [[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/evidence/verify/_index|evidence/verify/]]
-as a reviewer leg, without a report or grade (no subject revision,
-verdict or grader is retained), so it confers no tier. On 2026-10-07
+as a reviewer leg, without a report or grade (no examined paths, date,
+verdict or grader are retained), so it confers no tier. On 2026-10-07
 the 2^71 floor's citation was corrected from the 2020 Barina paper,
 which reports only below 2^68, to the 2025 paper that publishes it, in
-the External inputs paragraph and in [_proof.md](_proof.md) section 4;
-the statement field is unchanged.
+the External inputs paragraph and in [_proof.md](_proof.md) section 4,
+and the statement field's SdW glosses were corrected from the 2005
+printing to v1.44 (2010), whose text prints the consumed band and
+constant; the statement's mathematics is unchanged.
 
 ## Roadmap
 
@@ -224,7 +227,7 @@ live on their own claims (the per-m firing prices are
 Open:
 
 - [ ] Tier 1 needs a retained report under `evidence/verify/` of an
-  independent fresh-context refutation review (subject revision, paths,
+  independent fresh-context refutation review (paths examined, UTC date,
   verdict) with a grade by a separate grader; the retained reviewer
   harness under `evidence/verify/` is a leg, not a report.
 

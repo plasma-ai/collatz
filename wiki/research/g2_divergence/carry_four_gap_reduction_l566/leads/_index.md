@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-10-07T21:27:39Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/leads
@@ -41,11 +41,12 @@ probe is run.
 [[research/g2_divergence/carry_four_gap_reduction_l566/leads/efw_archimedean_seat_fence/_index|efw_archimedean_seat_fence/]]: Open lead: the geometric half of the machine-design law whose
 undecidability half the complexity-transfer compass carries. By
 Eskin-Fisher-Whyte, DL(m,n) with m != n is not quasi-isometric
-to any finitely generated group, so a vertex-transitive, purely
-2-3-symbolic Collatz machine -- a group-like model of DL(2,3) --
-cannot exist: every good machine must carry the archimedean
-seat. One citation pre-kills the cheapest machine shape. Tier-0,
-citation to verify.
+to any finitely generated group, so a purely 2-3-symbolic Collatz
+machine that is a group-like (Cayley-graph) model of DL(2,3)
+cannot exist; vertex-transitivity alone does not exclude one,
+since DL(2,3) is itself vertex-transitive. A good machine cannot
+take that shape and must carry the archimedean seat. One citation
+pre-kills the cheapest machine shape. Tier-0, citation to verify.
 
 ***
 

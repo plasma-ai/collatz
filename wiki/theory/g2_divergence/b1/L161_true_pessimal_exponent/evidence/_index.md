@@ -3,14 +3,15 @@ name: theory/g2_divergence/b1/L161_true_pessimal_exponent/evidence
 desc: |
   Machine evidence for L161: the fence-failure witness (13 -> 17
   shift-2) and never-start-4 menu census to 10^6, the gap identity,
-  the canonical floor endpoint re-certification, the six surviving
-  mass certificates by exact rational brackets (q-th-power verified),
+  the six surviving mass certificates by exact rational brackets
+  (q-th-power verified: the two canonical floor endpoints and the four
+  f_min certificates),
   the placement-minimum mechanism over both groupings, the atlas
   identities, and the killed friendliest-placement consequence.
 tags: []
 sources: []
 created: 2026-07-23T21:57:36Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:40:37Z
 ---
 
 # theory/g2_divergence/b1/L161_true_pessimal_exponent/evidence

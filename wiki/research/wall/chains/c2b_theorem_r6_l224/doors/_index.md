@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:48:22Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall/chains/c2b_theorem_r6_l224/doors
@@ -19,11 +19,11 @@ updated: 2026-09-05T00:54:50Z
 [[research/wall/chains/c2b_theorem_r6_l224/doors/r7_frontier/_index|r7_frontier/]]: Open door, the area's live frontier: C2'b at r >= 7 -- open
 EXACTLY, the missing piece being a uniform-in-r mechanism, not
 any single further instance (the per-r procedure stays cheap).
-First data: the trailing-one ladder mu_-(r+1, E+1) =
-3 mu_-(r, E) + 2^E, an injection proved at every r whose
-minima-preservation is unproved; the census grows by new top
-classes only, counts 2/4/5, boundedness unproved. Both outcomes
-of any run are wins.
+First data: the trailing-one injection rho' = 3 rho + 2^E,
+proved at every r; its minima preservation mu_-(r+1, E+1) =
+3 mu_-(r, E) + 2^E is observed at r = 4..6 only, unproved; the
+census grows by new top classes only, counts 2/4/5, boundedness
+unproved. Both outcomes of any run are wins.
 
 ***
 

@@ -5,11 +5,12 @@ desc: |
   over unbounded families and history-reading rules over
   per-member-bounded families, both open, the second genuine under
   L38's settled (O1) convention) and the refutation probes (walled;
-  the adversarial battery preserved as evidence legs).
+  representative designs of the adversarial battery preserved as
+  evidence legs).
 tags: []
 sources: []
 created: 2026-07-23T13:20:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T22:36:20Z
 ---
 
 # research/spine_potential/t_gauge_capstone_l62/doors
@@ -41,4 +42,4 @@ fact is that the naive tiling bound without the dip factor is false.
 Two doors are the theorem's own honest boundary -- the residual gaps
 its statement names rather than claims. The third is the record of
 the adversarial battery against the dichotomy's edges, walled, with
-every design preserved as a machine leg.
+representative designs preserved as machine legs.

@@ -16,7 +16,7 @@ Three legs, every verdict exact integer arithmetic, no third-party imports:
   B. THE THREE NAMED WITNESSES, verified directly from their full orbits:
      seed 1853211 (13 post-tape compliant pd anchors at V = 1), seed
      655961 (k = 2 at V = 10), seed 7429887 (k = 2 at V = 12 — the witness
-     the measured ~1.5-1.6 bits/V cost law predicted near 2^22; it is at
+     the measured ~1.4-1.6 bits/V cost law predicted near 2^22; it is at
      2^22.8).
 
   C. PROPOSITION Delta (the exact deficit law).  Over ALL 2^{N-1} parity

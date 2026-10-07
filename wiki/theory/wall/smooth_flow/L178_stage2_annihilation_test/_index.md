@@ -7,8 +7,9 @@ desc: |
   modulus osc(E_h*) <= 0.000249547, strictly below L171's certified
   floor for the undeformed map, in both unit conventions. The
   modulus is ANNIHILABLE -- interpolation decoration, not
-  integer-data content: smooth-level rigidity sees exactly
-  sign(2^A - 3^m) and nothing more. Proved; map: shortcut T via f_C.
+  integer-data content; that smooth-level rigidity sees exactly
+  sign(2^A - 3^m) and nothing more is interpretation, not
+  certified. Proved; map: shortcut T via f_C.
 tags: []
 sources: []
 id: L178
@@ -69,7 +70,7 @@ depends_on:
   - L171
   - L177
 created: 2026-07-23T22:50:00Z
-updated: 2026-10-07T20:39:11Z
+updated: 2026-10-07T22:43:31Z
 ---
 
 # theory/wall/smooth_flow/L178_stage2_annihilation_test
@@ -112,13 +113,16 @@ deformation can push below the floor is not pinned by the integer
 data; the modulus is annihilable, and the only
 interpolation-independent smooth data at the integer fixed points
 remains the multiplier family, i.e. the exponent data 2^A vs 3^m
-itself. That closes the smooth-rigidity family: local data
-collapses to multipliers (Koenigs), multipliers transport the sign
-of 2^A - 3^m verbatim, and the one produced semi-global invariant
-is now certified deformable below its own floor -- nothing is left
-for a residue-refinement or Baker-bridge branch to consume.
-Archimedean smooth rigidity of slope-faithful extensions sees
-exactly sign(2^A - 3^m) and nothing more.
+itself. That closes the smooth-rigidity family as framed here: local
+data collapses to multipliers (Koenigs), multipliers transport the
+sign of 2^A - 3^m verbatim, and the one produced semi-global
+invariant is certified deformable below its own floor -- nothing is
+left for a residue-refinement or Baker-bridge branch to consume from
+the connection modulus. The reading that Archimedean smooth rigidity
+of slope-faithful extensions sees exactly sign(2^A - 3^m) and nothing
+more is interpretation, not certified: it rests on the connection
+modulus being the only semi-global candidate, which _proof.md
+section (c) argues but does not prove.
 
 **Conventions.** Clocks, cocycle, oscillation, and the anchored
 form E_A as on the
@@ -169,8 +173,9 @@ working precision and tighter stop radii.
 
 **Area frame.** [[theory/wall/_index|The wall chapter frames the
 annihilation test as the smooth-flow family's closing brick: the
-connection modulus deforms below its own floor, so smooth rigidity
-of slope-faithful extensions reads exactly sign(2^A - 3^m)]].
+connection modulus deforms below its own floor, read (as
+interpretation, not certified) as smooth rigidity of slope-faithful
+extensions seeing exactly sign(2^A - 3^m)]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); the proof is the
 certificate, plus the exact algebra of (0) and the framing of (c).

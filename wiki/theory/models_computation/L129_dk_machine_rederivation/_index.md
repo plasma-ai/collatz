@@ -48,7 +48,7 @@ tier: 0
 depends_on:
   - L20
 created: 2026-07-23T17:40:00Z
-updated: 2026-10-07T20:11:58Z
+updated: 2026-10-07T22:41:58Z
 ---
 
 # theory/models_computation/L129_dk_machine_rederivation
@@ -208,7 +208,9 @@ for this claim in this tree.
   backward-only.
 - [x] Refutation program walled at
   [[research/models_computation/dk_machine_rederivation_l129/doors/refute_the_rederivation/_index|refute_the_rederivation]]
-  (every prong a re-derivation; the wall is the re-run).
+  (every prong a re-derivation; the wall is the re-run; the evidence covers
+  prong 3 by a 1-in-511 class sample and prong 5 by three of its corruptions
+  only).
 - [ ] Algebra-free anchoring beyond small k — the transducer route certifies
   isomorphism only at k <= 6/6/5, so larger k rests on the algebra worldview
   alone:

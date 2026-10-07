@@ -8,11 +8,12 @@ desc: |
   shift-and-add family under the same exactness contract. Negative:
   certifying basin descent for the 3n-1 twin or for T is walled by
   L167 transported to the twin -- the class cannot express basin
-  descent even where it is true.
+  descent, its refusals independent of whether descent holds above
+  the audited range [1, 136].
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T22:28:55Z
 ---
 
 # research/g0_cycles/marf_checker_benchmarks_l179

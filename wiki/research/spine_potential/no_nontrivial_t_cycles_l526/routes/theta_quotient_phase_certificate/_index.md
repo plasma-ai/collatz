@@ -13,17 +13,19 @@ tags: []
 sources: []
 status: dead
 created: 2026-07-31T15:05:00Z
-updated: 2026-10-07T21:18:48Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/theta_quotient_phase_certificate
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/_index|..]]
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/theta_quotient_phase_certificate/evidence/_index|evidence/]]: Theta-quotient probes at the literal phase: the exact 46-dim (7,5)
-exemplar certificate (probe.py, eighty-digit directed rounding),
-the deepening reduction to the per-translate overlap lemma
-(deep_probe.py, scaling_reduction.py), and the unit-shift profile.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/theta_quotient_phase_certificate/evidence/_index|evidence/]]: Theta-quotient probes at the literal phase: the interval probe of the
+N = 101, 431, 1967 wall models and the c = -1 twin (probe.py), the
+exact 46-dim (7,5) exemplar certificate (certificate_probe.py,
+ninety-digit directed rounding), the deepening reduction to the
+per-translate overlap lemma (deep_probe.py, scaling_reduction.py),
+and the unit-shift profile.
 Re-run from this location; exit 0 = green.
 
 ***

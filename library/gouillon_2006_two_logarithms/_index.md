@@ -11,7 +11,7 @@ license:
   gouillon_2006_two_logarithms_cedram.pdf: reserved
   gouillon_2006_two_logarithms_numdam.pdf: reserved
 created: 2026-09-09T15:23:06Z
-updated: 2026-10-07T06:17:50Z
+updated: 2026-10-07T22:29:38Z
 ---
 
 # Gouillon (2006): explicit lower bounds in two logarithms
@@ -115,14 +115,14 @@ supplies; the
 and
 [[../wiki/research/g2_divergence/div/twin_dwell_cap_l413/leads/board_supply_hardening/_index|board_supply_hardening]]
 leads cite the same reading. All three record the bound as tier-0
-literature context, consumed by nothing and, when they were written,
-held nowhere; their recorded upgrade is a certified (2, 3) specialization
+literature context, consumed by nothing, and cite this card as its
+holding; their recorded upgrade is a certified (2, 3) specialization
 with a computed crossover, filed as its own claim. That specialization
 does not exist yet, so the hook to L413 is prospective. On the
 linear-forms shelf, [[diophantine_linear_forms|the shelf guide]]
 places the two-logarithm genre beside
 [[yamada_2025_argument_algebraic_power/_index|Yamada 2025]],
-which the leads named as the nearest held text before this card.
+which the two-log lead names among the other nearest held texts.
 
 **Read status: claims checked.** The setup of Section 2 (Λ, h, D), the
 corollaries' common preamble (b, A_i) and Corollaries 2.2 and 2.3 were

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T06:20:00Z
-updated: 2026-10-07T20:47:17Z
+updated: 2026-10-07T22:33:25Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates
@@ -36,8 +36,9 @@ kill-direction, pointwise, fence-legal mechanism found at the exact
 statement shape of this claim's windowed-minimum door bar:
 Yolcu–Aaronson–Heule exact-string rewriting termination certificates
 (SAT-searched natural/arctic matrix interpretations; their Theorem 6
-is a machine-certified "every nonconvergent trajectory hits
-{2,3,4,6} mod 8", i.o.-free by tail-invariance; their unary-negative
+machine-certifies that every nonconvergent trajectory meets each of
+the classes 2, 3, 4 and 6 mod 8, class by class, i.o.-free by
+tail-invariance; their unary-negative
 theorem is the creature test in print). Door-facing conclusions are
 drawn on the door page itself; this route holds the dock at claim level.
 The paper is carded at

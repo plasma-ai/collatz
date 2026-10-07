@@ -31,7 +31,7 @@ status: proved
 tier: 0
 depends_on: [L26, L28, L31, L37, L38]
 created: 2026-07-23T13:00:00Z
-updated: 2026-10-07T20:37:53Z
+updated: 2026-10-07T22:42:32Z
 ---
 
 # theory/spine_potential/L39_negative_cycle_shadows
@@ -74,9 +74,10 @@ prong (b) excludes congruence data unconditionally. The density half -- that
 prefix-density input cannot discharge (O1) either -- rests on
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_index|the density-envelope
 claim L31, whose odd-density trichotomy supplies the divergence-compatible
-window]] (no per-window density floor; both cycles' block densities 2/5 and 7/18
-lie inside that window) and is exactly as strong as L31's standing; the
-arithmetic sub-facts are exact (the densities p/(p + sigma) follow from the
+window]] (a bound on prefix densities that, by L31's caveat (v)(a), gives no
+per-window density floor; both cycles' block densities 2/5 and 7/18 lie inside
+that window) and is exactly as strong as L31's standing; the arithmetic
+sub-facts are exact (the densities p/(p + sigma) follow from the
 cycle profiles that evidence leg 1 re-checks), but the envelope is an import
 (the
 [[research/spine_potential/negative_cycle_shadows_l39/doors/density_discharge/_index|density

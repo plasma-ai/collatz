@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:39:47Z
 ---
 
 # theory/g2_divergence/L543_depth_mantissa_factorization/evidence
@@ -38,5 +38,5 @@ Expected runtime is seconds.  Exit 0 means the stated finite checks pass.  A
 negative control records that “fills one class modulo \(2^E\)” is false for
 the word \((1)\); the script verifies the precise equality modulo
 \(2^{E+1}\) and the quoted containment modulo \(2^E\).  The executable, not
-saved output, is the evidence, and no finite run warrants the registry's
-additional schedule bookkeeping.
+saved output, is the evidence, and no finite run warrants the recorded
+germ-schedule bookkeeping beyond the card's clauses.

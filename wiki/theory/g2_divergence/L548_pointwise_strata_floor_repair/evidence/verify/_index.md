@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T15:17:25Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:39:47Z
 ---
 
 # theory/g2_divergence/L548_pointwise_strata_floor_repair/evidence/verify
@@ -25,9 +25,11 @@ files under `../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
 `evidence__index.md.txt` and `evidence_main.py.txt`, each mapped to its original
 path in `provenance.json` there.
 
-**Disposition.** The verifier verdict is refutation-failed, the report passed
-with no consumed premises, and the commissioning filing promotes L548 to
-tier 1.
+**Disposition.** The verifier verdict is refutation-failed and the report found
+no consumed premises.  The commissioning filing described a promotion of L548
+to tier 1, but neither the verifier's report nor a grade by a separate grader
+is retained in this tree, so the promotion is not retained and the row stands
+at tier 0.
 
 **Running it.** From this directory run `python main.py --quick`,
 `python main.py`, and the mutation demonstration `python main.py --falsify`.

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:07:18Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/wall/sign_datum/tower_identity_l176/doors
@@ -17,8 +17,8 @@ updated: 2026-09-05T00:54:50Z
 [[research/wall/sign_datum/tower_identity_l176/_index|..]]
 
 [[research/wall/sign_datum/tower_identity_l176/doors/face_identifications/_index|face_identifications/]]: Dormant door: the two unasserted faces of the tower. Candidate
-identifications of the v2(n + 1) valuation ladder (L157 context)
-and the placement-increment structure (L148/L149 context) with
+identifications of the v2(n + 1) valuation ladder and the
+placement-increment structure (L148/L149 context) with
 2-adic and incremental faces of the integer channel c R(w),
 linked through the tower identity 2^E N - c R = 3^r v. The
 candidates are named precisely; constructing the proofs belongs

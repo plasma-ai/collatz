@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T06:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:29:36Z
 ---
 
 # research/g1_tower/anchor_clearance_reduction_l577/leads/carry_chain_bound/evidence
@@ -44,7 +44,7 @@ in any verdict). Executed counts, pinned:
 
 Prints `"result": "PASS"` and exits 0 iff every check passes and both
 controls fire. Scope: every enumerated orbit reaches 1, and the census
-never approaches the bound (longest chain 5 blocks against a bound in
-the hundreds) — the run confirms consistency only, and the parent
+never approaches the bound (longest chain 5 blocks against a per-chain
+bound below 27.4 blocks) — the run confirms consistency only, and the parent
 page's honesty block books it as non-discriminating; the claim rests on
 its proof.

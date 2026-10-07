@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:33:47Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/realization/joint_involution_statement_l131/doors
@@ -21,8 +21,10 @@ updated: 2026-10-07T21:23:57Z
 multipliers m and match full instance tables across the three
 formalisms. The transport lemma and boundary law hold verbatim
 for every odd m, and L106's dictionary and trichotomy are already
-general-m theorems; what is missing is the derived cell tables
-themselves beyond the two m = 5 column-opening facts.
+general-m theorems, with an m = 5 table (l <= 12, j <= 5) already
+derived in L106's backward-dictionary formalism; what is missing is
+the chain-formalism tables beyond L131's two m = 5 l = 1 cells,
+matched across formalisms, and other multipliers.
 
 ***
 

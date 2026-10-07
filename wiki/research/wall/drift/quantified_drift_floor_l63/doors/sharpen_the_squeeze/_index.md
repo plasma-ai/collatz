@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T20:55:17Z
+updated: 2026-10-07T22:36:24Z
 ---
 
 # research/wall/drift/quantified_drift_floor_l63/doors/sharpen_the_squeeze
@@ -28,8 +28,7 @@ the residual -- words within a bounded offset of the threshold line
 or above it -- needs input this floor does not have). Correction
 (2026-10-07): this page formerly said that a word with liminf
 D_p(w)/log p exactly -1/(6 log 6) is not excluded; L111's fence
-spares only words within a bounded offset of the threshold line, and
-the page now says so.
+spares only words within a bounded offset of the threshold line.
 
 **The approach.** Clause (iv) states its exclusion for linear
 prefix-discrepancy decay, but the proof is a floor, not a

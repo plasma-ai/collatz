@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T15:17:25Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:41:10Z
 ---
 
 # theory/g2_divergence/L557_any_defect_pointwise_identity/evidence/verify
@@ -27,7 +27,10 @@ path in `provenance.json` there.
 
 **Disposition.** The verifier verdict is refutation-failed; after L548 is
 promoted first, the report passes clause (e) and the commissioning filing
-promotes L557 to tier 1.
+promotes L557 to tier 1.  That promotion is not in force: the reviewer's
+report and a separate grader's record are not retained, and L548 itself
+reads tier 0, so L557 reads tier 0 in the live ledger (see the claim card's
+standing paragraph).
 
 **Running it.** From this directory run `python main.py --quick`,
 `python main.py`, and `python main.py --quick --selftest`.  The script uses

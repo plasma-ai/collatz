@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:30:00Z
-updated: 2026-10-07T20:55:18Z
+updated: 2026-10-07T22:38:14Z
 ---
 
 # research/wall/wallb/d4_d5/exclusion_ledger_l204/doors/minimal_budget
@@ -35,7 +35,7 @@ escaping E has positive lower density, and direction-only escapes
 from depth T0 cost at least 2 * 2^-(K+T0) -- but the infimum over
 strategies is 0 (deep-tail schedules), never attained, so the ledger
 supplies no uniform positive floor; the floor for VALID certificates
-could a priori sit anywhere above 0. From above, the Terras
+could a priori sit anywhere from 0 upward. From above, the Terras
 certificate family
 ([[theory/wall/wallb/d4_d5/L205_terras_instrument/_index|L205]]) is valid at
 budget eps_3(K) exactly. Every valid budget is therefore positive,

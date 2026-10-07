@@ -104,7 +104,7 @@ statement: |
   coarse, and its capped regime is not claimed finite on divergent
   tails; (5) the
   in-vivo battery is convergent prefixes plus engineered members (no
-  divergent orbit exists to sample); the machine legs verify the
+  divergent orbit is known to sample); the machine legs verify the
   proof-form guarantees and the free face datum-wise under the
   penalty ordering realized drop <= window dip <= true tail Delta —
   the proof-form is the strongest check. Every quantitative leg
@@ -114,7 +114,7 @@ status: proved
 tier: 0
 depends_on: [L265, L266]
 created: 2026-07-24T02:00:00Z
-updated: 2026-10-07T20:11:38Z
+updated: 2026-10-07T22:44:27Z
 ---
 
 # theory/wall/wallb/d1/L291_dip_ledger
@@ -241,7 +241,9 @@ kills (alpha, D)-upper-capped words below the wall, a pd-depth cap gives only
 a run cap, and L304 (ii)-(iii) leave the bounded-depth H2 horn open, with
 BL4's (1,1,0)^R family at pd depths <= 2 and density 2/3. On 2026-10-07 the
 proof's "Consistency with RL3a" paragraph was repaired to match, dropping
-that inference.
+that inference. On 2026-10-07 the statement's WHAT IS NOT CLAIMED (5) was
+corrected from "no divergent orbit exists to sample" to "no divergent orbit is
+known to sample": whether a divergent T-orbit exists is open.
 
 ## Roadmap
 
@@ -263,7 +265,9 @@ that inference.
 
 **Next:**
 1. Bound the dip profile on any divergent tail (any B) — that
-   closes the frequency question through DL2c's chain; or exhibit
+   gives DL2's event recurrence at every (S, alpha), and a frequency
+   floor through DL2c's chain on stretches where pd depths stay
+   <= C (whether a divergent tail keeps such a cap is open); or exhibit
    unbounded dips, forcing the mass-or-depth machinery (DL3c) to
    unbounded scale.
 2. Work the split pointwise through L292's clean-or-dipped

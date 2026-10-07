@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exhaustive toy probe of [07-CORE]+[07-b]'s conductor-chain reduction.
+"""Exhaustive toy probe of the consecutive-chain conductor reduction.
 
 For each (K,A), exhaust all odd residues 1 <= x < 2^A whose first A
 shortcut letters contain K ones.  This is the standard finite 2-adic
@@ -238,7 +238,7 @@ def main() -> None:
         "twin_values": twin_vals,
     }
     args.json_out.write_text(json.dumps(output, indent=2) + "\n")
-    print("[07-CORE]+[07-b] exhaustive signature/chain probe")
+    print("exhaustive signature/chain probe")
     print(f"bounds: cells={cells}, max_a={args.max_a}, residue x<2^A")
     for row in results:
         print("CELL", {k: v for k, v in row.items() if k != "moments_by_crossing_count"})

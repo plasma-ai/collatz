@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T13:12:38Z
-updated: 2026-10-07T20:44:47Z
+updated: 2026-10-07T22:28:35Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport
@@ -61,10 +61,9 @@ before any tier motion the recorded repairs remain to be completed. On
 2026-10-07 the four-seam witness row above was corrected: it had carried
 the j = 7, r = 52 values A − V = 484 and q − B = 56 at the j = 8, r = 315
 coordinates, and now carries the verification record's direct full-carry
-evaluation there. This page's transport claims are restricted to k = 2, but the
-docstring of `evidence/new_adjacent_cluster.py` still states width-general
-transport, and the mixed_rung carrier is still to be inlined or
-independently verified.
+evaluation there. This page's transport claims, and the docstring of
+`evidence/new_adjacent_cluster.py`, are restricted to k = 2; the
+mixed_rung carrier is still to be inlined or independently verified.
 
 ## The observation
 

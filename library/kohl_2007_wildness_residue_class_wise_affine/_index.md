@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T11:41:29Z
-updated: 2026-10-07T19:33:04Z
+updated: 2026-10-07T22:30:24Z
 ---
 
 # Kohl (2007): wildness of iteration of certain residue-class-wise affine mappings
@@ -153,28 +153,23 @@ two consumers. The lead reads it as tier-0 context from outside the tree
 and transcribes the object (affine on each residue class of some fixed
 modulus), the dichotomy (tame when the power moduli stay bounded, wild
 otherwise) and the locations Theorem 2.9, page 326, and Table 1, page
-327; all three agree with the print. Three points of the lead's reading
-are recorded here as facts about two records. (1) The lead says the
-paper proves wildness for every surjective, non-injective rcwa mapping,
-the Collatz mapping among them; Theorem 2.9's hypothesis is
-surjectivity plus non-injectivity alone, the phrase "similar to T" being
-the introduction's motivation (page 323) and no part of the theorem, so
-the print covers every such mapping whether or not it resembles T. (2)
-The lead's upgrade condition names the wildness theorem (Theorem 2.9,
-page 326) and the table of examples (Table 1, page 327); the print has
-one theorem, and Table 1 is a table of examples whose classifications it
-states without proof. (3) The
-lead states that powers of an rcwa mapping are again rcwa; the print
-presupposes this in Definition 1.3 and neither states nor proves it. One
-clarification: the tameness criteria the lead attributes to the
-surrounding RCWA theory are not in this paper, which supplies none and
-defers to the dissertation [6] (page 324). The lead's phrase "grow
-without bound" for wild is the abstract's "the set of moduli of its
-powers is not bounded" (page 322) read loosely, no monotone growth being
-asserted. The lead's release intake note cites the card a second time,
-for a wildness remark it derives from a characterization of tameness of a
-bijection (a finite partition of Z into residue classes that it permutes)
-which, as the note says, this card does not pin: the paper states no such
+327; all three agree with the print. The rest of the lead's reading
+agrees with the print on the points this card checks. It states Theorem
+2.9's hypothesis as surjectivity plus non-injectivity alone, so the
+theorem covers every such mapping whether or not it resembles T, the
+phrase "similar to T" being the introduction's motivation (page 323)
+and no part of the theorem. Its upgrade condition names the one theorem
+and Table 1 as a table of examples whose six classifications are stated
+without proof. It records that a power of an rcwa mapping is again rcwa
+as presupposed by Definition 1.3 and not proved there. It gives wildness
+as unbounded power moduli, the abstract's "the set of moduli of its
+powers is not bounded" (page 322), no monotone growth being asserted.
+And it places tameness criteria in the dissertation [6] and the
+surrounding RCWA theory, this paper supplying none (page 324). The
+lead's release intake note cites the card a second time, for a wildness
+remark it derives from a characterization of tameness of a bijection (a
+finite partition of Z into residue classes that it permutes) which, as
+the note says, this card does not pin: the paper states no such
 characterization. The shelf line restates Definition 1.3, Theorem 2.9 and
 Table 1 in agreement with the print. The lead and the shelf line carry
 this card's read status. The

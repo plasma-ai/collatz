@@ -4,17 +4,17 @@ desc: |
   The reopened G1 kill-shapes route (status open): the atlas's two
   unexecuted kill shapes (deep-top banking, moving-window recurrence),
   with legs the (v, m) moving-window pinch and the ch-1 price-gap
-  push, made viable by three later results: L328's
-  certified u = 1 kill line (threshold collapse 2^11803 -> 2^295),
-  the DL mantissa ledger with DL-5 all-ones repulsion, and the
-  landing of the run-ledger family (L265/L266). Reopened with
-  binding caveats; every fenced conclusion of the atlas stands as a
-  consumable input, never relitigated.
+  push, made viable by three later results: L328's u = 1 kill
+  line (threshold collapse 2^11803 -> 2^295; its depth-reduction
+  formula is L376's far clause (b)), the DL mantissa ledger with
+  DL-5 all-ones repulsion, and the landing of the run-ledger family
+  (L265/L266). Reopened with binding caveats; every fenced conclusion
+  of the atlas stands as a consumable input, never relitigated.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T21:10:00Z
-updated: 2026-10-07T20:48:46Z
+updated: 2026-10-07T22:30:25Z
 ---
 
 # research/g1_tower/arrival_depth_atlas_ii_l305/doors/killshapes_reopen
@@ -45,7 +45,7 @@ route worth executing, and none is consumed by its premises:
    formula is the far clause (b) of
    [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]] (proved, tier
    1), which consumes L328. The moving-window pinch can be re-run in
-   (v, m) coordinates with this certified kill line as a third
+   (v, m) coordinates with this kill line (L376 (b)) as a third
    constraint beside the chain-ledger exchange rate and the joint
    budget line.
 2. **The mantissa ledger** (THEOREM AW + THEOREM DL, wall-owned)

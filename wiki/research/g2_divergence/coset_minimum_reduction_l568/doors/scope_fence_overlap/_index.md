@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T20:52:21Z
+updated: 2026-10-07T22:32:36Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/doors/scope_fence_overlap
@@ -29,10 +29,12 @@ shown to share a domain with the ladder conductors of the recursively specified
 family the conditional reduction names -- the reduction transfers bounds only
 to the class an inventory theorem names, and the family's recursion does not
 yet reach every conductor a consumer will ask about. Second, the transport
-law is proved in full-period form while the wall-relevant (and
-bound-relevant) form is offset-windowed, and the passage
-from full-period to windowed minima has never been written as a statement. It
-is a measured seam, not bookkeeping: the
+law is a full-period statement -- the closed-form transport shift of the
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/_index|ladder_step_closure]]
+lead, an author proof at tier-0 lead standing; L568 itself states no transport
+law -- while the wall-relevant (and bound-relevant) form is offset-windowed,
+and the passage from full-period to windowed minima has never been written as
+a statement. It is a measured seam, not bookkeeping: the
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/_index|rung_transfer_break]]
 lead shows the full-period transfer loses exactly the integer lift of the
 transported carry, with the pinned-window membership interface 0-hit at two

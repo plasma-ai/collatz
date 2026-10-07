@@ -17,12 +17,14 @@ statement: |
   stated hypotheses: C2 (the verified floor X0 = 2^71 - 1;
   computational provenance), C7 (the SdW printed ceiling band), C8
   (the 21'-certified ladder stall K >= q' -- L119), and Theorem 21'
-  (L183); no input from SdW Lemma 7. Raising the verified no-cycle
-  floor to X* = ceil(1/(Lambda(q') - wsum(q', 91))) =
-  17233559145553948757361 = 2^73.8676 = 7.30x the floor 2^71 closes
-  m = 92 outright: for an integer floor X, the width test excludes
-  the corner cell (q', p') exactly when 1/X + wsum(q', 91) <=
-  Lambda(q'), and X* is the least such integer. The ceil-enclosure is
+  (L183); no direct input from SdW Lemma 7 (C7 itself is proved in
+  SdW v1.44 through Lemma 16, p. 13, whose proof uses Lemma 7).
+  Raising the verified no-cycle floor to
+  X* = ceil(1/(Lambda(q') - wsum(q', 91))) = 17233559145553948757361
+  = 2^73.8676 = 7.30x the floor 2^71 closes m = 92 outright: for an
+  integer floor X, the width test excludes the corner cell (q', p')
+  exactly when 1/X + wsum(q', 91) <= Lambda(q'), and X* is the least
+  such integer. The ceil-enclosure is
   EXACT (both endpoints of the certified enclosure of
   1/(Lambda(q') - wsum(q', 91)) = 1/5.80263190e-23 give the same
   ceiling), the m2 = 91 premise is certified at floor X* itself, and
@@ -33,7 +35,7 @@ status: proved
 tier: 0
 depends_on: [L228, L229, L119, L183]
 created: 2026-07-23T17:25:00Z
-updated: 2026-10-07T16:45:05Z
+updated: 2026-10-07T22:39:10Z
 ---
 
 # theory/g0_cycles/L230_w92_closing_price
@@ -82,8 +84,10 @@ of 1/X against the survivor's exactly-computed margin width.
 
 **Conditionality.** C2/C7/C8 and Theorem 21' (L183) enter through
 L229 (which carries L227 and L228) and through the direct invocation
-of the width test at the raised floor; L119 carries C8. No input from
-SdW Lemma 7 anywhere in the chain. The corollary asserts closure
+of the width test at the raised floor; L119 carries C8. No step of the
+chain invokes SdW Lemma 7 directly; the printed ceiling C7, consumed as
+a stated hypothesis, is itself proved in the source through Lemma 7
+(Lemma 16, p. 13). The corollary asserts closure
 conditional on the raise being performed and verified; it does not
 perform the raise, and it does not assert any cycle exists below X*.
 
@@ -125,8 +129,11 @@ statement. The residue -- what remains of m = 92 if the raise is never
 procured -- is the target recorded on L229's
 [[research/g0_cycles/w92_window_l229/doors/m92_residue/_index|m92_residue]]
 door. Author-recorded (tier 0): no independent verification record
-(revision, scope, verdict) is retained under `evidence/verify/`; the
-standing rests on the proof and evidence named here.
+(paths, date, scope, verdict) is retained under `evidence/verify/`; the
+standing rests on the proof and evidence named here. Disclosure
+(2026-10-07): the statement's gloss "no input from SdW Lemma 7" was
+corrected to "no direct input from SdW Lemma 7", with C7 named as proved
+through Lemma 16 (SdW v1.44, p. 13), whose proof uses Lemma 7.
 
 ## Roadmap
 

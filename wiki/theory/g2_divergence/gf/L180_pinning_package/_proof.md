@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:45:00Z
-updated: 2026-10-07T19:32:55Z
+updated: 2026-10-07T22:41:41Z
 ---
 
 # theory/g2_divergence/gf/L180_pinning_package/_proof
@@ -285,7 +285,8 @@ Let O be the value set of a divergent orbit and chi_O(z) = sum over v in O,
 v >= 1, of z^v (0/1 coefficients; radius exactly 1 since O is infinite).
 Polya-Carlson applies AT radius 1: chi_O is rational or has |z| = 1 as a natural
 boundary. Rational here means the indicator of O is eventually periodic, which
-(O infinite) means O contains a full arithmetic progression from some point on.
+(O infinite) implies that O contains a full arithmetic progression from some
+point on (the converse fails).
 So: **every divergent orbit either contains an entire arithmetic progression in
 its value set, or its indicator series has the unit circle as a natural
 boundary.** Neither branch is claimed resolvable here; the open branch and what

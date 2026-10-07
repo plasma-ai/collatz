@@ -1,19 +1,20 @@
 ---
 name: research/g2_divergence/c1/boundary_consumption_transitions_l133/doors/census_constancy
 desc: |
-  Open door: the 10-straggler census. Two targets: (i) prove the
-  straggler set is nonempty for EVERY fixed pure-lattice depth b
-  (measured constant at b <= 5); (ii) census constancy -- the 10
-  states of the one joint census over three x ranges, conjectured
-  to recur at new ranges. The sharpest kill-or-confirm numerical
-  target the transition system leaves: a range where the census
-  changes kills the constancy reading; a proved realization argument
-  confirms (i).
+  Open door: the 10-straggler census. Two targets: (i) the straggler
+  set is nonempty at EVERY fixed pure-lattice depth b (measured at
+  b <= 5) -- established as L152 (proved, tier 0) by a u0 = 5
+  witness pair at each depth, a shape this door did not propose;
+  (ii) census constancy, the open target -- the 10 states of the one
+  joint census over three x ranges, conjectured to recur at new
+  ranges. The sharpest kill-or-confirm numerical target the
+  transition system leaves: a range where the census changes kills
+  the constancy reading.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T20:40:00Z
-updated: 2026-10-07T21:02:42Z
+updated: 2026-10-07T22:31:03Z
 ---
 
 # research/g2_divergence/c1/boundary_consumption_transitions_l133/doors/census_constancy

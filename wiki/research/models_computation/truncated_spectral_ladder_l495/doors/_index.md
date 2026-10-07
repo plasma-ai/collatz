@@ -2,15 +2,16 @@
 name: research/models_computation/truncated_spectral_ladder_l495/doors
 desc: |
   Doors of L495: the dormant close_the_sup program (identify
-  sup_E r_E -- monotone strictly along every ladder and strictly
-  below the rational envelope R(p,q), with no limit or sup identity
-  claimed) and the dormant transfer_the_gap program (carry the
-  certified per-rung m = 3 vs m = 5 rate separation from the
-  periodic truncated family to the true aperiodic words).
+  sup_E r_E, which lies in [r_20, R(p,q)] -- the listed rung roots
+  are certified strictly increasing and strictly below the rational
+  envelope R(p,q), with no limit or sup identity claimed) and the
+  dormant transfer_the_gap program (carry the certified per-rung
+  m = 3 vs m = 5 rate separation from the periodic truncated family
+  to the true aperiodic words).
 tags: []
 sources: []
 created: 2026-07-23T17:29:36Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:34:39Z
 ---
 
 # research/models_computation/truncated_spectral_ladder_l495/doors

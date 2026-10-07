@@ -5,13 +5,14 @@ desc: |
   survivor count S_d(j) reaches the atom count N_d^{win} already by
   j ~ A + L, while the proved per-word cutoff only kills G by
   j ~ L + A log2 3. Closing the gap is an equidistribution theorem
-  with power savings for the fixed-point family {x_d(V) mod 2^j},
-  A < j <= A log2 3; no recorded input of the lane reaches it.
+  with power savings for the fixed-point family {x_d(V) mod 2^j} at the
+  middle-range levels L < j < j*(A, L), where the collapse point A + L
+  lies; no recorded input of the lane reaches it.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T23:25:00Z
-updated: 2026-10-07T21:01:57Z
+updated: 2026-10-07T22:34:07Z
 ---
 
 # research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors/sharp_g_collapse
@@ -41,8 +42,11 @@ point -- including the straggler, since an expected count
 2^{A+L-j} < 1 permits an occasional survivor a couple of letters
 past A + L -- and making it a theorem is a
 discrepancy/equidistribution statement for the fixed-point family
-{ x_d(V) mod 2^j : V in {0,1}^A } with power savings at levels
-A < j <= A log2 3.
+{ x_d(V) mod 2^j : V in {0,1}^A } with power savings at the
+middle-range levels L < j < j*(A, L) of
+[[theory/g2_divergence/zeta/L440_truncated_explicit_formula/_index|L440]]
+(j*(A, L) ~ L + 1 + A log2 3), which contain the measured collapse
+point j ~ A + L.
 
 **Why the lane's recorded inputs cannot reach it.** The
 within-stratum conductor of

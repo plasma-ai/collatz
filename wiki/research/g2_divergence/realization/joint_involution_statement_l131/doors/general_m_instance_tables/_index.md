@@ -5,13 +5,15 @@ desc: |
   multipliers m and match full instance tables across the three
   formalisms. The transport lemma and boundary law hold verbatim
   for every odd m, and L106's dictionary and trichotomy are already
-  general-m theorems; what is missing is the derived cell tables
-  themselves beyond the two m = 5 column-opening facts.
+  general-m theorems, with an m = 5 table (l <= 12, j <= 5) already
+  derived in L106's backward-dictionary formalism; what is missing is
+  the chain-formalism tables beyond L131's two m = 5 l = 1 cells,
+  matched across formalisms, and other multipliers.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T21:08:37Z
+updated: 2026-10-07T22:33:10Z
 ---
 
 # research/g2_divergence/realization/joint_involution_statement_l131/doors/general_m_instance_tables
@@ -35,11 +37,15 @@ the instance table: the derived deviation-cell tables for m = 5, 7,
 derivations in the forward state-machine formalism.
 
 **What exists.** This claim's evidence already runs the m = 5 chain
-recursion far enough to confirm the two predicted column-opening
-facts at l = 1 (the (1, 1) cell with Delta = -1 and the silent
-(1, 2)); the recursion is multiplier-generic, so deeper and wider
-m = 5 sweeps — and other multipliers — are a parameter change, not
-new machinery.
+recursion far enough to confirm the two predicted facts at l = 1
+(the (1, 1) cell with Delta = -1 and the silent (1, 2)); the
+recursion is multiplier-generic, so deeper and wider m = 5 chain
+sweeps — and other multipliers — are a parameter change, not new
+machinery. In L106's backward-dictionary formalism an m = 5 table
+already exists: L106's evidence derives it on l <= 12, j <= 5 (the
+(1, 1) flip and nine +1 cells) and checks the boundary law behind it
+against direct two-rig simulation, so that table is the reference a
+chain-side m = 5 sweep is matched against.
 
 **The value.** A matched general-m table would upgrade the joint
 statement from "three formalisms derive one instance table at

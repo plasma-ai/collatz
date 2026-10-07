@@ -28,7 +28,7 @@ status: proved
 tier: 0
 depends_on: [L40]
 created: 2026-07-23T20:35:00Z
-updated: 2026-10-07T20:31:56Z
+updated: 2026-10-07T22:39:23Z
 ---
 
 # theory/g2_divergence/b1/L52_predecessor_floor_sharpened
@@ -193,7 +193,7 @@ folded into the standing prose. The verification record and the doors:
   diminishing returns.
 - [ ]
   [[research/g2_divergence/b1/predecessor_floor_sharpened_l52/doors/constant_polish/_index|constant_polish]]
-  open: J = 3 window tables (frontier ~0.4350), a larger delta lag, and
+  open: J = 3 window tables (frontier ~0.4350), a smaller delta lag, and
   rationalization margin, all inside the proved architecture; ceiling ~0.4366.
 
 **Next:**

@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:45:00Z
-updated: 2026-10-07T20:47:18Z
+updated: 2026-10-07T22:31:29Z
 ---
 
 # research/g2_divergence/b2/tao_consumption_map_l434/doors/first_passage_restart
@@ -49,7 +49,8 @@ verdicts -- is complete without it.
 check [IMPORT-CS]'s quantifiers against the scales it needs: the
 source quantifiers are pinned at Proposition 1.17 of the held
 arXiv:1909.03562v7 (see the character_sum_import door), while their
-adoption for the class variables stays open. The first-passage
-analysis consumes the character-sum decay at specific frequency
-scales, and an attack that discovers mid-proof that the import's
-quantifiers do not cover those scales has wasted its effort.
+adoption for the class variables -- the identification of F_m^1(G)
+with the source law and the beta transfer -- stays open. The
+first-passage analysis consumes the character-sum decay at specific
+frequency scales, and an attack that discovers mid-proof that the
+import's quantifiers do not cover those scales has wasted its effort.

@@ -119,9 +119,9 @@ statement: |
   bounds is claimed or consumed. Slope exactness matters: intercept
   variation is not absorbed by the phase quantifier (the kill cells
   are for the intercept-zero word; L583 absorbs intercepts by
-  factor-set invariance plus linear recurrence, at one bit of
-  ceiling), and words at slope != 1/L3 with the same zero-entropy
-  structure are a different (easier, density-gap) case.
+  factor-set invariance plus the Morse-Hedlund recurrence window,
+  at one bit of ceiling), and words at slope != 1/L3 with the same
+  zero-entropy structure are a different (easier, density-gap) case.
   SIGN ASYMMETRY. Theorem B reads sign(3^k - 2^p) = -sign(core): the
   positivity floor exists EXACTLY on the supercritical side.
   Subcritical rungs — (8,5) with D' = 2^8 - 3^5 = 13, (65,41),
@@ -129,8 +129,11 @@ statement: |
   at (8,5); no positivity obstruction), and their sustaining cost is
   instead value-DESCENT at the density-gap rate (3^k/2^p)^R per
   block (witness x_0 = 242 -> x_8 = 233 across one (8,5) block).
-  The H2 pinch approaches 1/L3 FROM BELOW — the subcritical side —
-  so that word class lives exactly where the floor is one-sided.
+  The H2 pinch bounds the density deficit only from above
+  (delta_N >= 1/L3 - O(log N/N), L304 (ii)), so H2 words may sit
+  above 1/L3 (BL4's (1,1,0)^R at density 2/3, L304 (iii)); its
+  subcritical part, approaching 1/L3 from below, is where the floor
+  is one-sided.
   SURVIVING FACES, NAMED: (F1) near-critical SUBCRITICAL
   near-periodic words (the sign-asymmetry face: the floor cannot
   read them; their cost is slow descent); (F2) the positive-entropy
@@ -157,7 +160,7 @@ tier: 0
 depends_on:
   - L260
 created: 2026-07-24T02:00:00Z
-updated: 2026-10-07T21:33:22Z
+updated: 2026-10-07T22:50:10Z
 ---
 
 # theory/wall/wallb/d1/L261_cf_ladder
@@ -203,8 +206,8 @@ zero-entropy adversary, and the kill lives exactly at the near-critical rungs:
 it genuinely consumes the CF structure, not just supercriticality. The
 sign-asymmetry finding is the door-thesis datum sharpened: sign(2^p - 3^k) is
 the exact coordinate the floor reads, and the face it cannot see — the
-subcritical side, where the H2 pinch lives — is where the surviving work sits
-(doors below).
+subcritical side, where the H2 pinch's subcritical part lives — is where the
+surviving work sits (doors below).
 
 **Conventions.** T-steps throughout; the parity word records the parity BEFORE
 each step; supercritical means 3^k > 2^p as an integer comparison (equality is
@@ -308,13 +311,14 @@ from "is the named open leg G2'-Z, refined into (R-a) ... plus (R-b) ..." to
 every scale and intercept (the leg G2'-Z) is carried by L583 (bare id), where
 (R-a) ... and (R-b) ... dissolve", and its aside from "intercept variation is
 absorbed by the phase quantifier" to "is not absorbed by the phase quantifier"
-(L583 absorbs intercepts by factor-set invariance plus linear recurrence, at
-one bit of ceiling), per the g2z_all_scale door's scope repair and prose
-correction and the L362 and L583 statements (L362 THEOREM; L583 THEOREM U);
-_proof.md's Theorem Z closing sentence was corrected to match on the same
-date. Also on 2026-10-07 the statement's machine cap for the floor witnesses
-was corrected from "p <= 6" to "2 <= p <= 6", the range of the 114 cases the
-evidence counts (all 39 supercritical words with p <= 6 would give 117).
+(L583 absorbs intercepts by factor-set invariance plus the Morse-Hedlund
+recurrence window, at one bit of ceiling), per the g2z_all_scale door's scope
+repair and prose correction and the L362 and L583 statements (L362 THEOREM;
+L583 THEOREM U); _proof.md's Theorem Z closing sentence was corrected to match
+on the same date. Also on 2026-10-07 the statement's machine cap for the floor
+witnesses was corrected from "p <= 6" to "2 <= p <= 6", the range of the 114
+cases the evidence counts (all 39 supercritical words with p <= 6 would give
+117).
 Also on 2026-10-07 the statement's Theorem A, Lemma QC and Theorem Z were
 restricted from "integral" T-orbits to "positive integral" ones (Theorem A also
 with X >= 1), as Theorem B(ii)'s proof needs and `Statement.lean` states
@@ -329,7 +333,19 @@ R = 1" (for p >= 2 the all-ones D does not divide 2^p - D, so the divisor test
 fails there; _proof.md Theorem B "Tightness"), and Theorem A's rate gloss from
 "at rate >= 1/log2(D X)" to "at asymptotic rate >= 1/(log2(D X + c_max) + 1)",
 the rate its certificate d + 1 >= (L - d)/log2(D X + c_max) gives; _proof.md's
-gloss was corrected to match.
+gloss was corrected to match. Also on 2026-10-07 the intercept aside's
+"factor-set invariance plus linear recurrence" was corrected to "factor-set
+invariance plus the Morse-Hedlund recurrence window": L583 THEOREM U consumes
+the exact recurrence window (Morse-Hedlund 1940, (11.2)), which is linear only
+under bounded partial quotients, not known for L3. Also on 2026-10-07 the
+statement's SIGN ASYMMETRY sentence was corrected from "The H2 pinch approaches
+1/L3 FROM BELOW — the subcritical side — so that word class lives exactly where
+the floor is one-sided" to "The H2 pinch bounds the density deficit only from
+above ... its subcritical part, approaching 1/L3 from below, is where the floor
+is one-sided": L304 (ii) bounds eps_N = 1/L3 - delta_N <= O(log N/N) from above
+only, and L304 (iii)'s BL4 word realizes H2's shape at density 2/3 > 1/L3;
+_proof.md's sign-asymmetry sentence, the Significance and Next item 2 were
+corrected to match.
 
 ## Roadmap
 
@@ -369,7 +385,7 @@ gloss was corrected to match.
    sharper single-window statement, not the values form, and is pursued only
    with that goal named. An irrationality measure for L3 serves only upper
    bounds on partial-quotient growth — the door records the re-scoped fence.
-2. Attack F1 where the H2 pinch actually lives: price slow subcritical descent
+2. Attack F1 where the H2 pinch's subcritical part lives: price slow descent
    against the ledger a divergent orbit must balance, or read the critical line
    directly — this claim's floor contributes constants, not the mechanism.
 3. F2 needs profile-free word statistics (bulk counting over the entropy class)

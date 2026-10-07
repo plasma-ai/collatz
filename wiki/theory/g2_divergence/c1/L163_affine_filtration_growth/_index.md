@@ -67,7 +67,7 @@ status: proved
 tier: 0
 depends_on: [L133, L152, L14, L36, L55]
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T19:48:19Z
+updated: 2026-10-07T22:41:31Z
 ---
 
 # theory/g2_divergence/c1/L163_affine_filtration_growth
@@ -131,10 +131,14 @@ sigma_1 bit and every D2 coordinate of both pairs from raw integers -- but
 nothing here quantifies how OFTEN sigma_1 fails (sweep censuses find the failure
 thin: the deciding bands have phase width about 2^(-m')/v, so box sweeps barely
 see them). Second, (c) is verified at two scales, K = 24 and K = 30, and its
-all-even-K form is explicitly OPEN -- the first roughly K/2 branches have
-margins far above the right-side differences (9, 18 or 27 per bit), but the
-window-tail branches (m near K) need the accumulation analysis of L152's
-separation machinery, which this page does not carry out; see the
+all-even-K form is explicitly OPEN. The margins do not appear to need L152's
+accumulation machinery: at N1 = 17 2^(K-1) every selector bit holds with margin
+11 2^(K-1) + 2^(K+2-m), so every windowed child has K(v_t) = K - m + 2, and the
+two pullback bits then have margins 2^(K+4-m) - 7 2^(K-1) and
+3 2^(K+2-m) - 18 2^(K-1) -- every margin is at least 3 2^(K-1) in absolute
+value and every positive one at least 9 2^(K-1), above the right-side
+differences (9, 18 or 27 per bit) at every even K >= 4. This elementary
+computation is not part of the claim and carries no standing; see the
 [[research/g2_divergence/c1/affine_filtration_growth_l163/doors/all_even_k_uniformity/_index|all_even_k_uniformity]]
 door. Third, what remains open above this claim: the g -> g+1 induction for
 every g (this page is the g = 1 -> 2 case; see the
@@ -211,9 +215,9 @@ under `evidence/verify/`, so it confers no tier.
 2. Run the substitution_presentation kill test first (adjacent-x
    transition-stability at generation g+1), then attempt the
    equality-of-families build.
-3. Close all_even_k_uniformity via L152's band-accumulation machinery
-   (margin >= 27 at every tail branch; the fixed phase point 17/10
-   steering angle).
+3. Close all_even_k_uniformity: check the elementary margin
+   computation under Honesty (every margin at least 3 2^(K-1) in
+   absolute value) and, if it stands, settle the all-even-K form of (c).
 4. Attack g_induction's general-g witness step with the part (b)
    machinery (exact-equality pivot cut plus margin control).
 

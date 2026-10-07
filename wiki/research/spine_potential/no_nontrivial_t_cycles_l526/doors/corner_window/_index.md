@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-07T22:37:33Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window
@@ -110,9 +110,11 @@ sensitive to the measured additive constant. Tier 0, elementary.
 **Status: open.** On 2026-09-05 the third amendment was rewritten: Lemma
 D's depth-91 absorbing-tail error bound is recorded as refuted-as-stated,
 the N_occ >= 2^70.02 and >= 2^68.09 figures as conditional on a finite-net
-transfer, and the parity-cylinder floor as not held; the verification
-recorded under `evidence/verify/` (report of 2026-07-31) read the earlier
-text, which called N_occ >= 2^70.02 proved. On 2026-09-17 the standing
+transfer, and the parity-cylinder floor as not held. The independent
+verification that refuted that error bound has no report retained in this
+repository: the five-subject report under `evidence/verify/` (2026-07-31)
+does not read block_compression and reads this page only as a Subject-5
+fence input (corrected 2026-10-07). On 2026-09-17 the standing
 sentence of the relative_phase_wall item above stopped asserting tier 1 on
 the parent countersign and says instead that the item was reviewed whole
 under the refutation charge with refutation failed, that the grader's record
@@ -122,7 +124,11 @@ its Subject 3 comparison inputs, gained a paragraph recording that the
 Shorey (1980) primary is held and that its Corollary (page 22), read on
 the page image, gives the sqrt((log m) log log m) bound, while the row's
 log m power is Bugeaud's 1998 improvement, recorded from that note's
-abstract and not held.
+abstract and not held. On 2026-10-07 the seventh amendment and the
+three-threshold pattern were re-scoped to padic_depth_wall's Theorems 6
+and 7 (the 3-adic leg is closed only at depths m <= A/6, invertible moduli
+only up to the slack bound), and the eighth amendment's dual phase was
+corrected to `e(+kt/Delta)`.
 
 **The way in.** The corner window is where the cycle front's
 next exclusions have a measured computational cost rather than
@@ -300,9 +306,10 @@ is the exponential-congruence reformulation (the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/_index|full_modulus
 lead]]). Rungs: Lemma C and Lemma D's attractor statement are
 candidate proofs; the exact-rational attractor covering survived the
-source page's recorded independent verification, which refuted the
-finite-family error bound. The analog-cell saturation and corner
-separation data are computational evidence, corroboration only.
+independent verification recorded on the source page (no report of it is
+retained), which refuted the finite-family error bound. The analog-cell
+saturation and corner separation data are computational evidence,
+corroboration only.
 
 FOURTH AMENDMENT (the counting route above m = 92 measured out at the
 corner; recorded with its warrant, the blocks above stay the record).
@@ -333,18 +340,19 @@ unconditional_corner_m_floor lead]] (candidate proof + measurement,
 tier 0, green engine). Rungs: the floor leg and the per-m exclusions
 candidate proofs; the saturation table computational evidence.
 
-SEVENTH AMENDMENT (the p-adic depth family closed at the cell;
-recorded with its warrant, the blocks above stay the record). The
+SEVENTH AMENDMENT (the p-adic depth family closed at the cell below its
+thresholds; recorded with its warrant, the blocks above stay the record). The
 local instrument family is the dynamics: reading the pivot carry
 mod 2^h is the forward orbit (the classical Terras-Everett
 parity-vector bijection in carry coordinates, with the exact
 support/multiplicity law at every depth), with a certified
 union-bound deficit >= 9.8155e19 bits at every one-block depth;
 mod 3^m is the branching backward orbit, saturated by theorem
-below depth A/6 (zero exclusion at every feasible depth); and
-every modulus coprime to 6 below the slack min(K, A-K)+1 ~ 1.2e20
-is fully covered by theorem -- no invertible local congruence
-carries any information at the cell. The endpoints are already on
+at every depth m <= A/6 (zero exclusion there; depths
+A/6 < m <= K are not closed); and every modulus coprime to 6 below
+the slack min(K, A-K)+1 ~ 1.2e20 is fully covered by theorem -- no
+invertible local congruence below that bound carries any
+information at the cell. The endpoints are already on
 the chart (h = A across all blocks IS the floor raise). What
 survives for g1's residue half is the global oriented comparison
 at the full modulus (no absolute values, no p-adic decode). The
@@ -389,8 +397,12 @@ can be below 1 at all:
   is off the critical path.
 - **Dual** (finite Fourier inversion of the congruence indicator): with
   `T(k) = prod_j theta(k a_j/Delta)`, the `k = 0` mode is the density
-  `|S||C|/Delta`, not `N(t)`, and the expansion carries `e(-kt/Delta)`, so
-  it is phase-sensitive and passes the relative-phase wall's filter. This is
+  `|S||C|/Delta`, not `N(t)`, and the expansion carries `e(+kt/Delta)`
+  (with `hat S(k) = sum_x e(-kx/Delta)`; the sign `e(-kt/Delta)` gives
+  `A(-t)` and is refuted as stated in Subject 3 of
+  [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|the
+  four-claim verification report]]), so it is phase-sensitive and passes
+  the relative-phase wall's filter. This is
   the family's only non-circular shape. It dies on a parameter squeeze:
   truncating the `k`-sum requires `T(k)` small for most `k`, while validity
   requires the non-diagonal mass below 1, and the two regimes are disjoint.
@@ -437,7 +449,8 @@ derivations, on three different grounds, produce the same object: a
 computable threshold below which no read distinguishes a closure from a
 nonclosure, the separating information living only at the full modulus.
 (1) The 3-adic leg at the corner: depth saturation and covering by
-theorem below A/6 -- zero exclusion at every feasible depth (the
+theorem at every depth m <= A/6 -- zero exclusion there, depths
+A/6 < m <= K not closed (the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|padic_depth_wall
 page]], tier 0). (2) The parity-cylinder leg: joint-local blindness
 ([[theory/g0_cycles/L118_joint_local_blindness/_index|L118]], tier 0). (3) The

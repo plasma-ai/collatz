@@ -88,7 +88,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-07-24T02:30:00Z
-updated: 2026-10-07T22:12:09Z
+updated: 2026-10-07T22:49:45Z
 ---
 
 # theory/wall/wallb/d4_d5/L204_exclusion_ledger
@@ -151,7 +151,10 @@ annotations marked "display".
 **Scope and what is NOT claimed.** No uniform positive budget floor over escape
 strategies is claimed: the infimum of escaping densities is 0 (deep-tail
 schedules approach it; clause (iv) shows it is never attained). The minimal
-valid budget at fixed K is open in (0, eps_3(K)] -- the
+valid budget at fixed K is open: every valid budget is positive, so a minimum,
+if attained, lies in (0, eps_3(K)], while the infimum lies in [0, eps_3(K)]
+(clause (iv)'s "open quantity in (0, eps_3(K)]" omits that attainment caveat)
+-- the
 [[research/wall/wallb/d4_d5/exclusion_ledger_l204/doors/minimal_budget/_index|minimal_budget]]
 door holds that question. The two dead shapes this row buries are door-shapes
 only: s1a died because the anchor family (and every killer layer) is an AP whose
@@ -229,7 +232,13 @@ the anchor-set fence (L167's kill on its primary and scale-independent
 anchor sets) that only the Conventions paragraph above states. On
 2026-10-07 this paragraph was corrected to name L571, not the refuted
 L560, as the live carrier of the corrected sub-ledger, and to record
-that secondary finding.
+that secondary finding. On 2026-10-07 a further defect in the retained
+statement was noted: clause (iv) calls the minimal budget "an open
+quantity in (0, eps_3(K)]", but positivity holds only for an attained
+minimum -- every valid budget is positive, yet nothing excludes an
+infimum of 0, so a minimum, if attained, lies in (0, eps_3(K)] and the
+infimum in [0, eps_3(K)] ([_proof.md](_proof.md) section (iv) and the
+minimal_budget door).
 
 The claim descends from a row of the prior corpus that survived two
 independent adversarial audits, both charged to refute it and both
@@ -266,7 +275,9 @@ shape toward exceptional-set structure rather than budget arithmetic.
   stated at the pin frozen for the review of 2026-07-27 by
   the grade of the commissioning grader on an isolated
   fresh-context verifier's report (locus = the compound EVEN3X1
-  parenthetical; every other displayed clause survived attack; the
+  parenthetical; every other displayed clause survived the refutation
+  attempt, with the secondary statement-level finding against clause
+  (ii) recorded under Standing; the
   adopted keeper legs and graded report live under
   `evidence/verify/`). That pin is not in this repository's history;
   the pages it froze are preserved as plain files under
@@ -289,8 +300,8 @@ shape toward exceptional-set structure rather than budget arithmetic.
   in) -- history that does not transfer as tier.
 - [ ]
   [[research/wall/wallb/d4_d5/exclusion_ledger_l204/doors/minimal_budget/_index|minimal_budget]]
-  -- the true minimal budget of a VALID relaxed certificate at fixed K, open in
-  (0, eps_3(K)].
+  -- the true minimal budget of a VALID relaxed certificate at fixed K, open:
+  a minimum, if attained, in (0, eps_3(K)]; the infimum in [0, eps_3(K)].
 - [x] No repair is carried under this immutable claim id; any
   replacement theorem needs a new id and its own evidence. The
   corrected compound row is proved without this row in clause (ii)

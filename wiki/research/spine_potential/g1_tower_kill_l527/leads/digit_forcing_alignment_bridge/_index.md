@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-31T17:21:44Z
-updated: 2026-10-07T20:29:18Z
+updated: 2026-10-07T22:34:55Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge
@@ -143,7 +143,7 @@ amortization obstruction records that the alignment congruences alone are too
 weak; it does **not** wall the digit-forcing route, and must not be read as
 doing so.
 
-## THEOREM N1 (the archimedean deficit is one scalar, and it decides)
+## THEOREM N1 (the archimedean deficit, in two scalars — see COROLLARY N1′)
 
 For a word `w` and an all-one window `[t,t+L)`, put `Λ_t = 3^{O_t}+C_t` (so the
 height ratio of LEMMA R is `x̂_t = Λ_t/2^t`),
@@ -198,9 +198,10 @@ residue's arithmetic (Corollary B's `2^L ∤ y_t+1`), from THEOREM N2's toll
 congruence, or from a genuinely 2-adic finiteness principle.
 
 **Resistance, named so a schedule can be tested.** A window resists the
-archimedean channel exactly when its growth surplus `⌊O_t log₂3⌋ − t` covers its
-depth rent `L`. This is checkable on a schedule without computing the packet,
-which the zero-lift criterion of Corollary B is not.
+δ̂-channel exactly when its growth surplus `⌊O_t log₂3⌋ − t` covers its depth
+rent `L` (the δ-channel's surplus is `⌊log₂Λ_t⌋ − t`; COROLLARY N1′). This is
+checkable on a schedule without computing the packet, which the zero-lift
+criterion of Corollary B is not.
 
 ## THEOREM N2 (the run coordinate: the toll is explicit)
 
@@ -331,7 +332,7 @@ N1's critical surface in the limsup reading.
    cofinally, `w*` and every rent-compatible schedule among them.
 5. **Calibration on `w_R` (computational evidence, blocks 1–44).** The literal
    rent schedule's deficit is `≤ 0` through block 9 and positive, strictly
-   increasing, from block 10 on, with `δ̂_i/d_i → 5log₂3 − 15/2 ≈ 0.42482`
+   increasing, from block 10 on, with `δ̂_i/d_i → 5log₂3 − 15/2 ≈ 0.42481`
    (measured 0.42258 at block 44). So `w_R`'s first nine anchors are
    (partially) archimedean-accounted, and its nonzero packets from block 10
    on are **not** — they measure whatever genuinely 2-adic forcing is at
@@ -359,10 +360,13 @@ with `w_n` infinitely often — is open, and after N1′ the demand is sharper: 
 third input must be non-archimedean.** After THEOREM R2 the geography is sharper
 still: the super-critical part of `H1 ∧ DIV*` is dead ground (this page's channel
 kills it), so the digit-forcing branch of the L527 kill is open on **exactly the
-sub-critical region** — words whose growth surplus `⌊O_t log₂3⌋ − t` covers their
-depth rent cofinally — with `w*` and every rent-compatible schedule inside it,
-and with every archimedean instrument (lock, block height, lacunary gap, N1(2))
-provably empty there at once. The two live shapes are a finiteness/rationality
+sub-critical region** — words whose growth surplus `⌊log₂Λ_t⌋ − t` covers their
+depth rent cofinally (THEOREM R2(4)'s exact-δ partition) — with `w*` and every
+rent-compatible schedule inside it. There the δ-channel N1(2) supplies only a
+bounded top-bit floor, and the δ̂-channel instruments are vacuous only where
+`δ̂ ≥ 1` (N1(3)); the two channels agree to `O(1)` on `w*`'s single-zero
+geometry but separate unboundedly in general (COROLLARY N1′), so no class-wide
+"every archimedean instrument is empty" ruling is claimed. The two live shapes are a finiteness/rationality
 principle applied to the explicit lacunary series for `ν(w*)`, and nonvanishing
 forced from the arithmetic of the toll congruence. Neither is attempted here.
 

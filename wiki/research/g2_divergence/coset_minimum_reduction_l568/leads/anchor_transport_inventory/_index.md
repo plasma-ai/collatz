@@ -13,9 +13,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: reviewed
+review_status: needs_update
 created: 2026-07-31T13:55:25Z
-updated: 2026-10-07T20:40:19Z
+updated: 2026-10-07T22:33:40Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/anchor_transport_inventory
@@ -48,7 +48,9 @@ lead's own `B = 2^128-1` full-reach row contradicts -- while the coordinate
 bijection with its inverse, lift and budget inequalities, the collision
 decidability and six-rung census, the capped canonical-offset counts, and
 the budget-reach lemma survived.  Both sentences were corrected in place on
-2026-10-07; the rest stands at tier 0.
+2026-10-07; the rest stands at tier 0.  The review status reads
+needs_update: the reviewed text has changed since the pass on
+`evidence/verify/`, and the corrected sentences await a fresh check.
 
 **Convention** (the coordinate of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/_index|zone_ii_statement]],
@@ -209,7 +211,7 @@ named rather than dismissed: a target-indexed budget `B(m)` (legitimate, but by
 the exact conversion it is the collar parameterization rewritten, so it gains no
 offsets); a richer anchor lattice (reach is linear in `|Lambda|`, so it must
 grow to the size of the coset -- the same degeneration); a statement serving
-Zone I only (sound, but that zone is already covered unconditionally); and a
+Zone I only (sound, but Zone I is not where the missing repulsion lives); and a
 **non-lift selection functional** deciding which anchors are licensed, which
 this lemma does not touch and which is the concrete place a route-B successor
 should look.  Read beside

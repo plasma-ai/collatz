@@ -58,7 +58,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T22:02:21Z
+updated: 2026-10-07T22:43:37Z
 ---
 
 # theory/wall/drift/L63_quantified_drift_floor
@@ -282,8 +282,9 @@ paragraph.
   landed as [[theory/wall/drift/L111_superlog_crash_exclusion/_index|L111]].
 - [ ]
   [[research/wall/drift/quantified_drift_floor_l63/doors/sharpen_the_squeeze/_index|sharpen_the_squeeze]]
-  (open): the threshold residual -- words at or beyond -1/(6 log 6) need input
-  this floor does not have.
+  (open): the threshold residual -- words within a bounded offset of the
+  threshold line, D_p(w) >= -(1/(6 log 6)) log p - K (L111's fence), and
+  words above it need input this floor does not have.
 - [ ]
   [[research/wall/drift/quantified_drift_floor_l63/doors/value_floor_cap/_index|value_floor_cap]]
   (dormant): the conditional sharpening E_p <= (1/3) log(1 + k_p/V), waiting for

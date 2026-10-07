@@ -27,7 +27,7 @@ statement: |
   exactly, and no current result bounds the normalized collapse.
 status: open
 created: 2026-07-29T21:45:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T22:28:35Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse
@@ -285,7 +285,10 @@ Theorem M21-X — the adjacent carries coalesce to one binomial defect
 before the Wronskian is applied, then a two-frame T/H normalization
 closes every letter-valid site uniformly at j >= 7, exact tables at
 j = 3..6, per-site certificate at all 146,008 letter-valid sites
-through j = 13; bar 7's non-author audit outstanding), and its
+through j = 13; the filed re-verification, corner_rescope_report
+Subject 6, reproduced the mathematics and returned refuted-as-stated
+on the exit contract alone, which is repaired; bar 7's non-author
+audit of the repaired text outstanding), and its
 coalescence mechanism generalizes to any CONSECUTIVE-support defect
 cluster (the adjacent_cluster_transport lead) — the three-unit
 component's genuinely open part is its NON-adjacent support.

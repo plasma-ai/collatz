@@ -7,14 +7,15 @@ desc: |
   power is counting against the admissible completion set, which fails
   at every depth: p = 17218217 is the only prime factor of Delta below
   2e8, an exhibited L575-admissible 2^28 family surjects onto Z/p, the
-  counting/sweep crossover at k ~ 48.3. Surviving shape: a structural
-  omission proof.
+  counting/sweep crossover at k ~ 48.3. Its surviving shape, a
+  structural omission proof, is closed in both frames by the sibling
+  lead structural_omission_reduction.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T10:05:00Z
-updated: 2026-10-07T20:38:24Z
+updated: 2026-10-07T22:28:39Z
 ---
 
 # research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/fixed_conductor_class_demands
@@ -90,7 +91,9 @@ reintroduces x mod p — it stops being a class predicate. And the
 conductor cannot be enlarged: p is the ONLY prime factor of Delta
 below 2e8 (exhaustive two-modexp sieve; the statement is "no prime
 below the limit", never "no other prime" — the limit is a cheap,
-unbounded parameter). The counting necessity in general is
+unbounded parameter; the sibling lead
+[[research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/structural_omission_reduction/_index|structural_omission_reduction]]
+extends the limit to 1e11). The counting necessity in general is
 folklore-shaped and carries an open primary-source check; rigorous
 here as "surjectivity kills the demand", which is what is exhibited.
 
@@ -126,6 +129,9 @@ for the instrument and a power ceiling for the route — both, exactly.
    below d. The claim-sized first target: a STRUCTURAL OMISSION
    lemma — a proof, not an enumeration, that the candidate-realizable
    reach of some shallow all-odd class misses the demanded residue.
+   The sibling lead structural_omission_reduction closes this lemma in
+   both frames: refuted by witness in the word frame, and equivalent to
+   the corner kill itself in the point frame.
 2. **A larger conductor** — every further prime factor of Delta
    multiplies d; same program as (1) from the opposite end.
 3. **A demand keeping the x-dependence** — anything modulo Delta

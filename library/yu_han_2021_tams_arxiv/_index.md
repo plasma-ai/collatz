@@ -14,7 +14,7 @@ license:
   yu_han_2021_tams_arxiv_v1.pdf: reserved
   yu_han_2021_tams_arxiv_v3.pdf: reserved
 created: 2026-09-09T20:40:36Z
-updated: 2026-10-07T19:44:41Z
+updated: 2026-10-07T22:28:35Z
 ---
 
 # Han Yu (2021): an improvement on Furstenberg's intersection problem
@@ -132,16 +132,16 @@ Theorem 1.5 (arXiv:1811.11073, Trans. AMS 2021) in its windowed band-count
 form" for an import that is "not yet minted"; its transcription matches
 the print, and a parenthetical adds the print's l = A_2 ∩ (uA_3 + v) with
 u ≠ 0 and its uniformity in k only. The lead also reads the s < 1/27
-gauge-measure consequence and states that on 1/2 ≤ s < 1 "only an ineffective o(N) (weak-*
-compactness) survives": that o(N) is Theorem 1.6, whose object is the
-sparse index W(l_{u,v}, a) of the intersection near its own points rather
-than Theorem 1.5's distance-set index W(|l − l|), and the parenthetical
-names a proof method not checked here; the lead's constant extraction
-"through the continued fraction of log₂3" is its own program. The
-lead's link 3 describes the paper's uniform box-dimension-zero statement
-as holding "when the dimensions sum past 1", and carries a flagged
-correction: the abstract (page 1), Theorem 1.6 and Corollary 1.7 (page 3)
-assume dim_H A_2 + dim_H A_3 < 1.
+gauge-measure consequence and, on 1/2 ≤ s < 1, names Theorem 1.6's o(N)
+as a bound on the sparse index W(l_{u,v}, a) of the intersection near its
+own points rather than on Theorem 1.5's distance-set index W(|l − l|),
+with the print's uniformity in |u| ∈ (γ, γ^{−1}), a and k; its reading of
+that bound as ineffective (a weak-* compactness proof) is not checked
+here, and its constant extraction "through the continued fraction of
+log₂3" is its own program. The lead's link 3 states the paper's uniform
+box-dimension-zero statement (Corollary 1.7) and sparseness (Theorems 1.5
+and 1.6) under the printed hypothesis dim_H A_2 + dim_H A_3 < 1 (the
+abstract, page 1; Theorem 1.6 and Corollary 1.7, page 3).
 [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection/_index|L568's
 fiber_itinerary_intersection lead]] names "direct counting in the Han Yu
 style" as a donor genre without a statement. No theory page consumes the

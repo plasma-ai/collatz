@@ -1,17 +1,17 @@
 ---
 name: research/g2_divergence/b1/asymptotic_size_floor_l83/doors/cycle_root_effective_branch
 desc: |
-  Dormant door: extend the effective leg (c) to the B = B_cyc-only
+  Open door: extend the effective leg (c) to the B = B_cyc-only
   world, where the S_V witness may be a nontrivial T-cycle minimum
-  and Thm 2.2's infimum excludes exactly that target. Known routes:
-  a no-cycles theorem above V (kills the branch), an effective
-  general-target literature bound without cycle exclusion, or an
-  off-cycle re-anchoring of the bridge.
+  and Thm 2.2's infimum excludes exactly that target. Routes: a
+  no-cycles theorem above V, an effective general-target bound
+  without cycle exclusion, or off-cycle re-anchoring at 4^j m'',
+  argued here (author-recorded, unfiled, numeric-LP grade).
 tags: []
 sources: []
-status: dormant
+status: open
 created: 2026-07-23T21:12:00Z
-updated: 2026-10-07T20:58:38Z
+updated: 2026-10-07T22:29:16Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/doors/cycle_root_effective_branch
@@ -30,8 +30,8 @@ the ineffective leg (b) -- Thm 6.1 carries no cycle condition. The
 caveat is live: the verified cycle-exclusion state does not exclude
 nontrivial cycles above V.
 
-Routes recorded, all unworked (hence dormant, not walled -- no
-theorem closes them):
+Routes recorded; the first two are unworked, and the third carries an
+argument below, which is why the door is open rather than dormant:
 
 - **No-cycles theorem above V.** Any proof that no nontrivial
   C-cycle exists above the verification floor collapses B into
@@ -56,10 +56,21 @@ theorem closes them):
   hypothesis IF such a vertex exists in B -- it does (predecessors
   of B-elements lie in B, and every value has off-cycle
   predecessors: 2v is a C-predecessor of v and a finite cycle
-  cannot contain all doublings). The unresolved obligation is
-  arithmetic: certifying that the chosen off-cycle anchor is
-  == 2 (mod 3), the residue class of Thm 2.2's printed system (3 not
-  dividing it is not enough, as L83's literature interface records),
-  which the m''-arithmetic no longer supplies for free. This
-  route is original to this page rather than a recorded prior
-  attempt; it is the one genuinely door-sized task here.
+  cannot contain all doublings). The residue obligation is
+  discharged by doubling twice at a time: m'' == 2 (mod 3) by
+  L83(a), which holds for every odd m in S_V, and 4 == 1 (mod 3),
+  so a = 4^j m'' == 2 (mod 3), the residue class of Thm 2.2's
+  printed system (3 not dividing it would not be enough, as L83's
+  literature interface records). Choose j with 4^j m'' above the
+  largest element of the T-cycle through m''. Then T^{2j}(a) = m'',
+  so every n whose T-orbit visits a visits m'' and lies in B by
+  L83(a); and a lies in no T-cycle, since a cycle through a would be
+  the cycle through m'', all of whose elements are below a. Thm 2.2
+  in its contextual phi/LP reading then gives, for all real x >= a,
+  N_B(x) >= pi*_a(x) >= (1/(4 C_max)) (x/a)^{gamma_11}. This is an
+  author-recorded argument, not a filed claim: the floor is scaled at
+  the cycle-dependent anchor a rather than m'', and it inherits (c)'s
+  numeric-LP grade and the unresolved printed index conflicts of
+  Thm 2.2. Filing it as a claim, with those qualifications in its
+  statement, is the remaining door-sized task; the route is original
+  to this page rather than a recorded prior attempt.

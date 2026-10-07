@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:30:59Z
+updated: 2026-10-07T22:30:46Z
 ---
 
 # Kontorovich–Lagarias (2009): Stochastic Models for the 3x + 1 and 5x + 1 Problems
@@ -68,10 +68,11 @@ as source prediction/discussion; its Figure 4.4 reference and empirical
 comparison were not validated, and its slopes, recomputed against its vertices
 on 2026-10-07, show a misprint: the printed second slope
 $(\frac12\log\frac34)^{-1}\approx-0.1453$ disagrees with the vertices'
-$\frac12\log\frac34\approx-0.1438$; L192's rrw_extremal_shapes lead quotes
-the printed $-0.1453$. The account records the unresolved
-underlying walk, stopping-time and $\sigma_\infty$ definitions and the absence
-of a deterministic-transfer or consumer-application check. No source proof or
+$\frac12\log\frac34\approx-0.1438$; L192's rrw_extremal_shapes lead records
+the misprint and reads the descent at $-0.1438$. The account records the
+unresolved underlying walk, stopping-time and $\sigma_\infty$ definitions and
+the absence of a deterministic-transfer or consumer-application check. No
+source proof or
 original cited work was checked. This bounded author account adds exact
 locations and restatements without extending the earlier record below to
 whole-source, independent-fidelity, proof, or application coverage.
@@ -90,7 +91,7 @@ rrw_band_pricing lead reads eqs. 4.3-4.4's RRW rate function and Theorem 4.2
 against the corridor band]],
 [[../wiki/research/g2_divergence/b1/bs4_excursion_profile_l192/leads/rrw_extremal_shapes/_index|L192's
 rrw_extremal_shapes lead runs Theorems 4.1-4.4's excursion laws and the
-two-segment extremal shape at the p^{5/6} bar]], and
+two-segment extremal shape, an unproved prediction, at the p^{5/6} bar]], and
 [[../wiki/research/g0_cycles/difference_lattice_autocorrelation_l135/leads/sinai_structure_source/_index|L135's
 sinai_structure_source lead reads sec. 5.1's Structure Theorem restatement
 (Theorems 5.1-5.2) at the run-start rider]]. Beyond those it is held as the
@@ -114,4 +115,4 @@ m94_wide_cells door asks for return-time mathematics on the residual's orbit
 statistics]] -- prospective use of this paper's toolbox by that approach. Map-convention
 caution (T vs C vs Syr) applies to every quoted constant.
 
-Read status: claims checked, at lead grade only — eqs. 4.3-4.7 and Theorem 4.2 (RRW rate function and scaled stopping-time distribution, alpha range included) read from the held copy at L225's rrw_band_pricing lead; Theorems 5.1(iii) and 5.2 (the Structure Theorem restatement, sec. 5.1, pp. 28-29) read at L135's sinai_structure_source lead; Theorems 4.1-4.4 and the two-segment extremal shape quoted with the printed constants at L192's rrw_extremal_shapes lead, without page pins. All three are open leads whose upgrade computations have not run; proofs not verified (the paper attributes them to Lagarias-Weiss, held and claims checked on its card, and Kontorovich-Sinai, not held); the pervasive 5x+1 falsifier discipline consumes the paper's heuristic divergence prediction as attribution only, no theorem; nothing is consumed at warranted grade.
+Read status: claims checked, at lead grade only — eqs. 4.3-4.7 and Theorem 4.2 (RRW rate function and scaled stopping-time distribution, alpha range included) read from the held copy at L225's rrw_band_pricing lead; Theorems 5.1(iii) and 5.2 (the Structure Theorem restatement, sec. 5.1, pp. 28-29) read at L135's sinai_structure_source lead; Theorems 4.1-4.4 and the two-segment extremal shape (an unproved prediction, p. 26, its printed descent slope a misprint the lead corrects to -0.1438) quoted at L192's rrw_extremal_shapes lead, the theorems without page pins. All three are open leads whose upgrade computations have not run; proofs not verified (the paper attributes them to Lagarias-Weiss, held and claims checked on its card, and Kontorovich-Sinai, not held); the pervasive 5x+1 falsifier discipline consumes the paper's heuristic divergence prediction as attribution only, no theorem; nothing is consumed at warranted grade.

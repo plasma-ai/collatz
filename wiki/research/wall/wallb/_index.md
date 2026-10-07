@@ -6,13 +6,14 @@ desc: |
   sign-dependent shift sets, built to escape the kills binding
   fixed-finite-atom certificates. Its strata record the candidates
   admitted through the kill-first bar and their verdicts (d1, the engine
-  on R_A1 = log2 x + (5/24) D3(x); d2_d3 and d4_d5, closed) and, in
+  on R_A1 = log2 x + (5/24) D3(x); d2_d3 and d4_d5, closed, door 2's
+  horizon kill conditionally on H_Fa and its c = 2 line parked) and, in
   connector, excursion, and value_law, the anchored theorem chain and
   INTO-1 census laws.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-07T22:38:01Z
 ---
 
 # research/wall/wallb
@@ -81,4 +82,8 @@ The wallb family is the mixed-scale signed-functional program: order-reading
 functionals over future 2-adic depth reads, built to escape the kills that bind
 fixed-finite-atom certificates. Its strata record the candidates admitted
 through the kill-first bar and their verdicts; the live engine is d1, on R_A1 =
-log2 x + (5/24) D3(x), while d2_d3 and d4_d5 are closed.
+log2 x + (5/24) D3(x), while d2_d3 and d4_d5 are closed -- door 2's
+horizon (c = 1) kill conditionally on the chain-supply hypothesis H_Fa
+([[theory/wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]]), its c = 2
+line parked as vacuous rather than killed
+([[theory/wall/wallb/d2_d3/L200_beyond_horizon/_index|L200]]).

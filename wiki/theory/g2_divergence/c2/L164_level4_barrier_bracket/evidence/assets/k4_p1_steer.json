@@ -213,5 +213,5 @@
   "scope": "SEARCH, not sweep: 3^27 schedules per sign is infeasible; best FOUND under P2; the schedule-optimal rho at k = 4 is UNKNOWN; no optimality claim"
  },
  "corroboration_only": true,
- "provenance": "negation mirror of k4_m1_steer.json winner; +1 modelhood NOT claimed (L113_level3_density_barrier F-it5-1); +1 barrier via Tier-1 L16 transport"
+ "provenance": "negation mirror of k4_m1_steer.json winner; +1 modelhood NOT claimed (L113_level3_density_barrier F-it5-1); +1 barrier via L16 transport"
 }

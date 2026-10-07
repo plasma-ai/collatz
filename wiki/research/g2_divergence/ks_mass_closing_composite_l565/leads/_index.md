@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-10-07T21:25:45Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/leads
@@ -39,9 +39,9 @@ L536(vi) is a one-sentence charge quote whose own fences decline
 g*'s definition, the source door never names ST, and the two G3
 door generations attribute the lemma to two different filed
 packages (L536 vs L538). The G3 scope question is therefore a
-missing-statement gap: resolving it is an import/filing act
-(bring the source statement in with its window-class quantifier
-and settle the provenance fork), not a reading act.
+missing-statement gap, not a reading act; the import verdict lead
+finds no source statement to import, so its resolution is a mint
+(state and prove ST on the census class, quantifier explicit).
 
 ***
 

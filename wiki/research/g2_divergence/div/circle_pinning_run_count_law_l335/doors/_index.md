@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:17:02Z
-updated: 2026-10-07T21:26:59Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/div/circle_pinning_run_count_law_l335/doors
@@ -38,7 +38,8 @@ split, golden-mean positional rigidity, and unconditional
 (B+1)-bonacci occupancy caps whose conditional forms land
 exactly in criterion (f)'s shape (per-run dwell cap 2^{beta j},
 beta = log2 phi < 1). Two named gaps (Cesaro-to-density; the
-seam-collapse pinch) and two proved no-gos fence the route.
+seam-collapse pinch) and two author-recorded no-gos fence the
+route.
 
 ***
 

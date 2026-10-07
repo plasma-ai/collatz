@@ -555,8 +555,8 @@ def main():
                   f'letter v_2(3 + c) preserves realization with '
                   f'rho\' = 3*rho + 2^E exactly — coefficients '
                   f'c-FREE (the general-q form rho\' = q*rho + 2^E '
-                  f'is cited as tandem-verified execution, never '
-                  f're-proved)',
+                  f'is cited as L253\'s proved general append law, '
+                  f'never re-proved)',
                   app_ok and app_n == 6588)
 
     # -- 11. f3-g ladder bracket ---------------------------------------------------

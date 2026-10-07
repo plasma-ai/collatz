@@ -99,7 +99,7 @@ status: proved
 tier: 0
 depends_on: [L254, L243]
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T21:12:43Z
+updated: 2026-10-07T22:43:59Z
 ---
 
 # theory/wall/wallb/value_law/L264_spine_growth_skeleton
@@ -239,12 +239,14 @@ every r; window stability is now a consistency check.
 to expose or kill medium-period structure in the dB tables.
 2. The door's rung-side ray analysis: classify cheap-ray deaths at
 the frontier rungs and test whether the dB wobble aligns with death
-events. 3. Halve the sign surface through the anchored-census
+events. 3. Run the spine budgets at both signs: the anchored-census
 transport of
-[[theory/wall/wallk/L273_anchored_census_transport/_index|L273]] and run
-one sign deep. Any candidate law clears the door's fence discipline
-first: the 14 E_fail values, the tie on values, the parity-void
-cell.
+[[theory/wall/wallk/L273_anchored_census_transport/_index|L273]] does
+not halve this surface, since its exhibit E2' records the spine tables
+B_u(r) as coupled reads that differ across signs; only uncoupled
+parts of mechanism work transport. Any candidate law clears the
+door's fence discipline first: the 14 E_fail values, the tie on
+values, the parity-void cell.
 
 ## Research
 

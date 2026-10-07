@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-10-07T20:29:59Z
+updated: 2026-10-07T22:28:45Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling
@@ -432,11 +432,13 @@ first-ness.
 
 1. The linear-forms import row (shared with
    [[research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|the
-   trichotomy route]]): Matveev (verbatim with constants, arXiv
-   1707.07229 §2, carded at
+   trichotomy route]]): Matveev's bound as restated with constants in
+   arXiv 1707.07229 §2 (carded at
    [[../library/ddamulira_luca_rakotomalala_2017_matveev_carrier/theorem_2|Ddamulira–Luca–Rakotomalala (2017), Theorem 2]],
-   checked against the carrier only; Matveev's card is claims checked,
-   printed page 1219) and/or Tijdeman via de Weger; Yu
+   checked against the carrier only — a weakened multiplicative
+   restatement of the real case of Matveev's Corollary 2.3, not
+   Matveev verbatim; Matveev's card is claims checked, printed page
+   1219) and/or Tijdeman via de Weger; Yu
    (2-adic side) if the demand-mirror form is wanted.
 2. Referee the one-line application against THEOREM U conventions — the
    gcd-reduction and smoothness bookkeeping are the only leak points

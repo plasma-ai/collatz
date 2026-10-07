@@ -7,12 +7,13 @@ desc: |
   (B+1)-bonacci occupancy caps whose conditional forms land
   exactly in criterion (f)'s shape (per-run dwell cap 2^{beta j},
   beta = log2 phi < 1). Two named gaps (Cesaro-to-density; the
-  seam-collapse pinch) and two proved no-gos fence the route.
+  seam-collapse pinch) and two author-recorded no-gos fence the
+  route.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T04:20:00Z
-updated: 2026-10-07T22:12:08Z
+updated: 2026-10-07T22:33:43Z
 ---
 
 # research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/saturation_occupancy_route

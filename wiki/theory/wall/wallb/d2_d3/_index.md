@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-10-07T22:21:06Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/wall/wallb/d2_d3
@@ -21,7 +21,8 @@ updated: 2026-10-07T22:21:06Z
 increment data, the s1/s2/s2a schedules, symbolic a + b log2(3)
 arithmetic) agrees MATCH-EXACT on (o, D, h0, h1) with the canonical
 evaluator (L167's, imported at run time, never copied) on 371
-seeded-random + 192 kill-family windows; the endpoint identity
+seeded-random windows + 192 kill-family comparisons (156 distinct
+windows); the endpoint identity
 2^k x_k = 3^o x_0 + cp is asserted per random window. Seeded-random
 membership is reproducible via one MT19937 binary-float comparison.
 Proved; map: T, q = 3.
@@ -70,7 +71,8 @@ excess-step budget law. Proved; map: T, q = 3.
 
 [[theory/wall/wallb/d2_d3/L201_threshold_table/_index|L201_threshold_table/]]: L201 (door-3 anchor-family threshold table): every
 polynomial-in-log rate delta(x) = c/t(x)^p still contradicts MARF
-schedule-validity on the anchor (CLIMB) family alone; the exact
+schedule-validity on the anchor (CLIMB) family alone, for every MARF
+on the kill-cone side E_C >= 0; the exact
 survival boundary of the anchor face is the correction scale
 Theta(1/x) — a necessary ceiling with an achievable witness, not a
 sufficient class. Map: T, q = 3.
@@ -107,7 +109,8 @@ attack and the obsolete stale marker is removed at tier 0. L247 gives
 a conditional kill of the horizon class s1 at c = 1: alpha != 0 dies by
 L558's qualified slope rows (JUMP_X1 on t == 3 mod 4), while alpha = 0
 dies if the F-a chain-supply hypothesis holds. The seven finite
-exhibits are unconditional; F-a itself remains open. Map: T, q = 3.
+exhibits are unconditional at their L559 validity-point thresholds,
+all below 2^85; F-a itself remains open. Map: T, q = 3.
 
 [[theory/wall/wallb/d2_d3/L248_growth_amortization/_index|L248_growth_amortization/]]: GATE B RESOLVED — after L247 was verified first in the same batch, the
 whole displayed row survived fresh-context attack and the obsolete

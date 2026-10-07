@@ -1,8 +1,8 @@
 ---
 name: research/g2_divergence/div/corset_pivot_enemy_form_l534/leads
 desc: |
-  Leads on the corset-pivot enemy form: currently the
-  entropy-decrement lead, matching the capacity-honesty leg's demand
+  Leads on the corset-pivot enemy form: the entropy-decrement
+  lead, matching the capacity-honesty leg's demand
   for a non-counting cross-scale sparsity mechanism to Tao's
   published entropy decrement argument, with the return-gap pin as
   the candidate per-entry information cost. Author-recorded
@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T10:50:23Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:33:43Z
 ---
 
 # research/g2_divergence/div/corset_pivot_enemy_form_l534/leads

@@ -37,7 +37,7 @@ status: proved
 tier: 0
 depends_on: [L227, L228, L119, L183]
 created: 2026-07-23T17:05:00Z
-updated: 2026-10-07T22:08:35Z
+updated: 2026-10-07T22:39:10Z
 ---
 
 # theory/g0_cycles/L229_w92_window
@@ -173,7 +173,7 @@ remain, one open, one dormant:
 
 - [ ] [[research/g0_cycles/w92_window_l229/doors/m92_residue/_index|m92_residue]]
   (open): the named residue target (M92)/(M92+) -- the one statement
-  whose truth closes m = 92 below the brute-force floor.
+  whose truth closes m = 92 without the brute-force floor raise to X*.
 - [ ]
   [[research/g0_cycles/w92_window_l229/doors/zero_bin_automaton/_index|zero_bin_automaton]]
   (dormant): (M92) as product-automaton emptiness at the corner, hinging on

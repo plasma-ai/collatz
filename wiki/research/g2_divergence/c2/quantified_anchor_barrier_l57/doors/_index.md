@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:37:10Z
-updated: 2026-10-07T21:25:16Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/c2/quantified_anchor_barrier_l57/doors
@@ -20,7 +20,8 @@ updated: 2026-10-07T21:25:16Z
 union-of-pullbacks countermodel exists for anchors below
 3^k - 1, so the derivability question there is genuinely open,
 on three fronts: synthetic below-floor models at k >= 2, the
-dilation band A in [2, 3^k - 1), and the k = 1 band A in [2, 8).
+dilation band A in [2, 3^k - 1), and k = 1, where pullbacks
+witness every A >= 2 but polylog-count witnesses stop at A = 8.
 Status: open.
 
 [[research/g2_divergence/c2/quantified_anchor_barrier_l57/doors/rescaling_rescue/_index|rescaling_rescue/]]: Walled door: rescale (dilate) a pullback model to cheat the

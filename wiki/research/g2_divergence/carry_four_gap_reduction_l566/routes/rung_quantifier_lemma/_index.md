@@ -10,12 +10,13 @@ desc: |
   the interface predicate R(O;k,s), so the Q2F/Q3U surcharges are
   well-formed conditionals. RIDER-fenced. Tier-0 lead material.
   Written against the pre-re-scope L566/L567/L568 clauses; all
-  three are now conditional templates (see the standing note).
+  three were re-scoped to conditional templates (see the standing
+  note).
 tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T22:12:08Z
+updated: 2026-10-07T22:32:31Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/rung_quantifier_lemma

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T10:25:06Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/harmonic_mass_reformulation
@@ -22,8 +22,9 @@ updated: 2026-10-07T21:49:57Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/harmonic_mass_reformulation/derivation|derivation]]: The four-line proof that a divergent tail with distinct selected odd
 points of divergent reciprocal sum places those points, past a finite
 prefix, in S_B for every B, so every S_B has divergent reciprocal sum
--- no estimate of B, no uniform stopping time, no H2 input -- plus the
-synthetic lower-mechanical model of the three bookkeeping hypotheses.
+-- no estimate of B, no uniform stopping time, no H2 input -- plus a
+synthetic lower-mechanical model of hypotheses 1 and 3 (dip
+distinctness, hypothesis 2, not argued).
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/harmonic_mass_reformulation/evidence/_index|evidence/]]: Exit-determining leg for the bridge: 2267 exact dip checks on
 three templates, S_B suffix bookkeeping at B=30/60/100, real-orbit
@@ -137,9 +138,10 @@ harness: 2267 dip checks on three exact templates, `S_B` suffix
 bookkeeping at `B = 30/60/100`, real-orbit controls (zero `S_B`
 members among convergent orbits), and the all-odd mutation control that
 must convict omission of the reciprocal-divergence input. The
-derivation's synthetic lower-mechanical model shows the three
-bookkeeping hypotheses are internally consistent without claiming an
-integer orbit realizes them.
+derivation's synthetic lower-mechanical model realizes hypothesis 1 and
+a divergent reciprocal sum over dip occurrences without claiming an
+integer orbit realizes them; pairwise distinctness of the dips
+(hypothesis 2) is not argued.
 
 ## Lens
 

@@ -14,7 +14,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:43:57Z
+updated: 2026-10-07T22:33:36Z
 ---
 
 # research/g2_divergence/div/twin_dwell_cap_l413/leads/two_log_second_measure
@@ -30,8 +30,10 @@ alone -- and its provenance chain is disjoint from Rhin's. Literature
 is tier-0 context throughout; nothing below asserts standing.
 Corrected on 2026-10-07: Gouillon 2006 is held on its library card
 (this page had recorded it as held nowhere), its constant floor is
-c0 ~ 4.05e7 out to about q = e^996 with the print's b, and L566 is
-no longer listed among the declarers of L343's cap.
+c0 ~ 4.05e7 out to about q = e^996 with the print's b, L566 is no
+longer listed among the declarers of L343's cap, and Yamada 2025 is
+described as bounding a unit-circle form rather than sharpening
+Laurent's bound.
 
 **The observation.** The chain-avoidance lemma prices a window hit at
 depth k as the Diophantine event
@@ -85,10 +87,11 @@ Rhin 1987 / Wu 2000 chain. Gouillon 2006 is held on
 which reads Corollary 2.3 on the page images of page 128]]; LMN 1995
 is not held. The other nearest held texts sit on
 [[../library/diophantine_linear_forms|the
-linear-forms shelf -- Yamada 2025 sharpens Laurent's two-log bound
-in the argument case, the Mignotte-Voutier three-log kit carries
-the genre's sharpest worked three-log constants, and the Laurent
-2008 card is reference-only]].
+linear-forms shelf -- Yamada 2025 deduces from Laurent's two-log
+bound a bound for the unit-circle form b2 log alpha - b1 pi i / 2,
+not the real form at (2, 3), the Mignotte-Voutier three-log kit
+carries the genre's sharpest worked three-log constants, and the
+Laurent 2008 card holds the PDF with Corollary 2 claims checked]].
 
 **The floor, read at the pair.** Gouillon's Corollary 2.3 (alpha1,
 alpha2 multiplicatively independent positive reals) specializes at
@@ -143,7 +146,7 @@ DIV instrument that consumes a dwell cap consumes the twin's price
 with it -- the standing weight is concrete:
 [[theory/g2_divergence/L393_exact_factorization/_index|L393]] and
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|the
-kill(S)/KS-mass closing composite L565]] both declare L343's cap,
+conditional KS-mass cashing lemma L565]] both declare L343's cap,
 so the twin gate rides into each of their certificates -- the
 claim's significance names DIV consumers as the leaning weight, and its Next list puts
 adversarial verification first. A second measure removes the

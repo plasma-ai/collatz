@@ -31,12 +31,14 @@ statement: |
   by the unimodular convergent basis (q_43, p_43), (q_42, p_42)
   (certified Cramer bounds |m| <= 8.833 < 9, |n| <= 11.60 < 12) plus
   an exhaustive certified box scan over |m| <= 10, |n| <= 14. No
-  statement consumes SdW Lemma 7. [map: shortcut C]
+  statement directly invokes SdW Lemma 7 (C7 itself is proved in SdW
+  v1.44 through Lemma 16, p. 13, whose proof uses Lemma 7). [map:
+  shortcut C]
 status: proved
 tier: 0
 depends_on: [L119]
 created: 2026-07-23T16:50:00Z
-updated: 2026-10-07T19:28:04Z
+updated: 2026-10-07T22:39:10Z
 ---
 
 # theory/g0_cycles/L227_w92_cor5_population
@@ -69,7 +71,9 @@ remaining kill. The theorem is deliberately Lemma-7-free: the original
 enumeration at this cell discarded two of the nine candidates by SdW's
 Lemma 7 U-branch; here rows 8 and 9 stay in the population and die
 later under the width test at certified margins, so no claim in this
-package consumes Lemma 7. The sign anchor Lambda > 0 is likewise not
+package invokes Lemma 7 directly (the printed ceiling C7, consumed as a
+stated hypothesis, is itself proved in the source through Lemma 7). The
+sign anchor Lambda > 0 is likewise not
 an input: it is a consequence of the block ledger (Lemma 1 in
 [_proof.md](_proof.md)), so the population needs only the three named
 pins.
@@ -106,17 +110,22 @@ ladder stall) as its only claim-shaped input; C2 and C7 are non-claim
 corpus pins named in the statement. The width kill on rows 2-9 is
 [[theory/g0_cycles/L228_w92_width_kill/_index|L228]]'s business, not
 this page's: L227 asserts the population and nothing about survival.
-Author-recorded (tier 0): no independent verification record (revision,
-scope, verdict) is retained under `evidence/verify/`; the standing rests
-on the proof and evidence named here.
+Author-recorded (tier 0): no independent verification record (paths,
+date, scope, verdict) is retained under `evidence/verify/`; the standing
+rests on the proof and evidence named here. Disclosure (2026-10-07): the
+statement's gloss "No statement consumes SdW Lemma 7" was corrected to
+"No statement directly invokes SdW Lemma 7", with C7 named as proved
+through Lemma 16 (SdW v1.44, p. 13), whose proof uses Lemma 7; the C2
+literature link was moved from the 2020 Barina card, which reaches only
+2^68, to the 2025 Barina source, whose Section 6 reports coverage below
+2^71.
 
 **Literature.** The two non-claim pins are shelf-grounded:
-[[../library/barina_2020_convergence_verification/_index|the cycles shelf's Barina card
-grounds C2's computational provenance]] (the held 2020 paper documents
-the verification method and reports verification below 2^68; the 2^71
-floor is the project's later figure, Barina, J. Supercomputing 81:810
-(2025), as L119 records it, not in the held paper and consumed as a
-stated hypothesis), and
+[[../library/barina_2025_improved_verification_limit/section_6|Barina's 2025
+coverage below 2^71 grounds C2's computational provenance]] (Section 6
+with Table 10: every positive start below 2^71 reaches 1; computation
+not rerun; the 2020 Barina card covers only the range below 2^68 and
+does not supply this floor), and
 [[../library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
 Simons-de Weger card grounds C7, the printed ceiling band capping
 the scan range]].
@@ -134,7 +143,7 @@ open item is the independent verification record.
 
 - [x] Proved at the stated conditionality (C2/C7/C8).
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths,
+  verification contract, with its report (subject paths, date,
   verdict) and a distinct grader's grade retained under
   `evidence/verify/`.
 - [x] Evidence green at both precisions; every constant of record

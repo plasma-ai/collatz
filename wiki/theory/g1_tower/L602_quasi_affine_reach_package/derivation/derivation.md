@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T12:05:00Z
-updated: 2026-10-07T20:13:12Z
+updated: 2026-10-07T22:40:35Z
 ---
 
 # The q-ladder reach boundary, candidate proofs
@@ -28,7 +28,9 @@ audited), imported verbatim and never re-proved. The coverage notes
 of the machine checks below were narrowed on 2026-10-07 to what the
 drivers compute (Lemma A at every anchor of each 400-block window but
 the last; Lemmas B-C at late anchors only), and Lemma C carries a note
-on the clearance's floor at 0.
+on the clearance's floor at 0. Section 3's 3-adic proofs of Result 1
+and the no-cancellation theorem are marked refuted in place; the
+theorem stands on the 2-adic proof carried by L603.
 
 ## Setting and notation
 
@@ -379,12 +381,24 @@ So the orbit's aggregated coefficient is
 `-X_s 2^{e_s}` (upper points) — all `(2,3)`-units. An orbit is deleted
 exactly when this vanishes.
 
-> **Result 1 (proved).** No cancellation can occur at a single
-> `q`-level.
+**The 3-adic proofs below are refuted.** Result 1's proof and Step 2 of
+the theorem's proof rest on a coinciding face pair (`c_s = 0`) combining
+to `X_s (1 - 2^{e_s})` with the same `v_3 = -W_s`; that is false at
+`e_s = 2`, where `v_3(1 - 4) = v_3(-3) = 1`, and Step 3 consumes Step 2's
+valuation. Both proofs are kept below as the refuted record. Result 1
+and the theorem stand, at candidate-proof rung, on the 2-adic
+three-step proof carried by
+[[theory/g1_tower/L603_collapse_no_cancellation/_index|L603]]: in face
+order the coefficients' 2-adic valuations are strictly increasing, a
+coinciding pair's factor `1 - 2^{e_s}` is odd, and across two levels the
+two partial sums have unequal 2-adic valuations.
 
-*Proof.* The terms landing on one point have coefficients
-`+- 2^{u_s} 3^{-W_s}`, and `W_s = sum_{r<=s} b_r` is **strictly
-increasing in `s`** (every `b_r >= 1`), so the 3-adic valuations `-W_s`
+> **Result 1 (candidate proof, on L603's 2-adic step 2).** No
+> cancellation can occur at a single `q`-level.
+
+*Refuted proof (the 3-adic argument).* The terms landing on one point
+have coefficients `+- 2^{u_s} 3^{-W_s}`, and `W_s = sum_{r<=s} b_r` is
+**strictly increasing in `s`** (every `b_r >= 1`), so the 3-adic valuations `-W_s`
 are pairwise distinct across residues. The only way two terms share a
 valuation is when both members of one residue's own pair land on the same
 point, i.e. `c_s = 0`; they then combine to `X_s (1 - 2^{e_s})`, which is
@@ -398,7 +412,8 @@ is nonzero. ∎
 > the naive orbit count, unconditionally, and the mechanism's reach
 > cannot be widened by coefficient cancellation at all.
 
-*Proof.* Signs first: `z_s` and `q` are positive rationals, so transport
+*Refuted proof (the 3-adic argument; Step 2 fails as stated above).*
+Signs first: `z_s` and `q` are positive rationals, so transport
 preserves sign; lower points carry `+X_s` and upper points
 `-X_s 2^{e_s}`, so two same-type terms can never cancel each other.
 

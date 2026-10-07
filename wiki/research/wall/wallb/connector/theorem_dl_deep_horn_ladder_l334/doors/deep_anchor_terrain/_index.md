@@ -4,8 +4,9 @@ desc: |
   Open door: engineered deep-anchor populations for the ladder laws.
   Realized anchor batteries carry depths d in {2, 3} only, so the
   deep-d regime of THEOREM DL rides the analytic proof alone. The
-  Terras parity-word lift realizes d = 4..40 K-local anchors
-  cheaply; the DL-facing program probes the DL-1 escalation bound
+  Terras parity-word lift is reported to reach d = 4..40 K-local
+  anchors (an unretained probe report); the DL-facing program
+  probes the DL-1 escalation bound
   and the DL-5 headroom floor at realized members and chains
   cascades d -> ceil((5d - 2)/3) to build the multi-hop test bench
   the undercut gap asks for.
@@ -13,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:05:00Z
-updated: 2026-10-07T21:11:56Z
+updated: 2026-10-07T22:37:26Z
 ---
 
 # research/wall/wallb/connector/theorem_dl_deep_horn_ladder_l334/doors/deep_anchor_terrain
@@ -29,15 +30,21 @@ iterates, the DL-5 headroom floor turns positive (d >= 17) and rises linearly,
 and cascades could chain — is supported by the analytic proof alone. Natural
 convergent-prefix terrain cannot supply it (the joint event of a deep entry and
 Phi-suffix-minimality over a window has density roughly 2^{-8d/3}); the Terras
-parity-word lift (template 1^d 0 1^{d'} 0, keep-all residue discipline)
-manufactures d = 4..40 K-local anchors cheaply, at and beyond the theorem's own
-hypothesis floor K >= p + d - 1. This is the same engineered-terrain program as
+parity-word lift (template 1^d 0 1^{d'} 0, keep-all residue discipline) is
+reported to manufacture d = 4..40 K-local anchors cheaply, at and beyond the
+theorem's own hypothesis floor K >= p + d - 1. No page of the corpus retains
+those populations or their evidence (the realized anchors in the evidence of
+L332 and L334 have d in {2, 3}, and L334's all-ones sweep over d in [4, 40]
+realizes none), so the lift's reach is a probe report, not a filed result.
+This is the same engineered-terrain program as
 the
 [[research/wall/wallb/connector/theorem_aw_anchored_depth_law_l332/doors/deep_anchor_terrain/_index|deep_anchor_terrain]]
 door of L332, read at this claim's laws.
 
 **The DL-facing probes.** (1) Boundary sharpness: DL-1 is attained at
-its bound on realized terrain — populations at d in [4, 64] map where
+its bound on realized terrain (slack 0 occurs among the realized deep
+anchors, d in {2, 3}, in L334's second-route check, leg B of its
+evidence) — populations at d in [4, 64] would map where
 v(x_{k*}) = ceil((5d - 2)/3) exactly versus where slack opens, the
 sharpness map of the repay inequality's slack-4 sandwich. (2) The
 headroom floor: realized deep members carry mantissa headroom near

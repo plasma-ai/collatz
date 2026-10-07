@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:43:26Z
 ---
 
 # theory/models_computation/L91_certificate_validity_decidable
@@ -118,12 +118,14 @@ re-proves part (i)'s exact inputs (tie impossibility, the t(a)
 inequalities, the exact Bernoulli form, the Nerode witness pairs),
 runs the decision procedure against a fixed battery including the
 m = 3 vs m = 5 verdict flip on one automaton, valid-by-construction
-tries (6423 words at length <= 12), near-critical cycles at the
-log2(3) convergents, the case-(a) length boundary, and the
+tries (6423 words at length <= 12), the near-critical cycles
+(12, 19) at the log2(3) convergent 19/12 and (19, 30), the case-(a)
+length boundary, and the
 0^5 (110)* pump whose shortest violation has length exactly 95;
 fuzzes the procedure against an independent simple-cycle decider on
 seeded random NFAs with witness re-verification and exact-length
-language sweeps behind every VALID verdict; and runs mutation legs
+language sweeps (to length 14 quick, 20 full) behind every VALID
+verdict; and runs mutation legs
 (corrupted witnesses rejected, a depth-capped search caught). Exact
 integer arithmetic throughout.
 
@@ -147,8 +149,8 @@ confirmed depends_on [] against the proof text; no report, grade or
 verification record of that pass is retained in this repository, so it
 warrants no tier, and the claim stands as author-recorded until a record is
 filed under `evidence/verify/`. The refutation program against
-the procedure — dual independent deciders, witness re-verification, exhaustive
-language sweeps behind VALID verdicts, adversarial families at every edge the
+the procedure — dual independent deciders, witness re-verification, bounded
+exact-length language sweeps behind VALID verdicts, adversarial families at every edge the
 case analysis turns on — is recorded walled at the
 [[research/models_computation/certificate_validity_decidable_l91/doors/refute_validity_decision/_index|refute_validity_decision]]
 door; the impossible closure shortcut and the superseded Parikh/semilinear route

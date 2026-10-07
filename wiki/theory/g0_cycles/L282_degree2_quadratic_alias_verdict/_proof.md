@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:03:50Z
-updated: 2026-10-07T20:09:14Z
+updated: 2026-10-07T22:38:40Z
 ---
 
 # Proof (Lemma D2-1, decided by exact certificate)
@@ -69,10 +69,12 @@ program's registered relaxation has the same value as the linear one.
 **Scope fence.** The registered families are finitely many necessary
 rows of the true degree-2 program: any genuine degree-2 certificate
 must beat the bar on each of them. Death against the registered
-basis therefore kills every candidate the full program could admit,
-relative to that basis; it is not an absolute impossibility theorem
-for degree 2, and revivals must be measured against the same
-pre-registered rows to inherit the verdict's meaning.
+basis therefore kills every candidate the full program could admit
+at each of these sixteen instances. What it does not give is an
+impossibility theorem for degree 2 beyond this grid and L281's atom
+set, nor that the full program's value equals the bar; revivals must
+be measured against the same pre-registered rows to inherit the
+verdict's meaning.
 
 **Fidelity pin.** The branch tree's shape is objective given the
 basis and the branch semantics, so the per-instance dead-leaf counts

@@ -33,9 +33,10 @@ statement: |
   lands in 3 Z, and offset functionals with 3 | beta collapse into
   3 Z/3^m (L433 (L1c)). (d) j >= 2 mixed-offset Level-M systems fail
   Ax4 as stated: no single beta works through theta = id, and the
-  two j = 2 instances with offset menus (1, 5) and (1, 7) admit NO
-  (theta, beta) whatsoever, exotic phases included (L436, finite
-  certificates); the relaxation Ax4^M -- odd-branch rule
+  j = 2 instance with offset menu (1, 5), and the map of the same
+  form with menu (1, 7), which fails L33's (Nd) and so lies outside
+  Level M, admit NO (theta, beta) whatsoever, exotic phases included
+  (L436, finite certificates); the relaxation Ax4^M -- odd-branch rule
   theta(Tx) = (3 theta(x) + beta(x))/2 with beta(x) = b(x mod 2^j)
   read from a finite menu of UNIT offsets -- is a THEOREM
   (theta = id) for every Level-M system whose offsets are all prime
@@ -70,7 +71,7 @@ depends_on:
   - L34
   - L49
 created: 2026-07-23T22:55:00Z
-updated: 2026-10-07T20:12:43Z
+updated: 2026-10-07T22:49:58Z
 ---
 
 # theory/g2_divergence/b2/L435_tao_axiom_compliance
@@ -239,7 +240,13 @@ corrected from placing each ghost with index i >= m in the box
 (1^k, -1 mod 3^m) only at depth pairs with k <= i to placing it there
 at every depth k, since ghost itineraries are all-ones ((e3)); that is
 what the stated floor (17/10) log2 N - 6 - m needs when k > m, and the
-statement is unchanged.
+statement is unchanged. On 2026-10-07 the proof's (d) was corrected to
+name the (1, 7) menu as a map of Level-M form that fails L33's (Nd),
+per L436, and so lies outside Level M. On 2026-10-07 the statement's
+verdict (d) was corrected from counting the (1, 7) menu among the
+j = 2 Level-M instances to naming it a map of the same form that fails
+L33's (Nd) and so lies outside Level M (source: L33's (Nd) clause;
+L436 Part II); its no-phase verdict is unchanged.
 
 ## Roadmap
 

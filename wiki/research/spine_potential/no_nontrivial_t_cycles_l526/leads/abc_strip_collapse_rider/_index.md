@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T03:28:07Z
-updated: 2026-10-07T21:16:24Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider
@@ -27,8 +27,8 @@ strip comparisons for the eta-reparameterized bound; the twin
 fixture (minus-orientation cell (2,3) with |Delta| = 1, T = 9,
 minimum 5 — inhabited, not violated); illustrative-constant floor
 compositions showing the excluded range collapses without an
-explicit constant; and the 542-line primary-source scope audit of
-the one refereed abc-to-Collatz conditional.
+explicit constant; and the primary-source scope audit of the one
+refereed abc-to-Collatz conditional.
 
 ***
 

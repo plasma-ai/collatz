@@ -5,8 +5,9 @@ desc: |
   (K, m) in {1,2,3,4,6,8,10,12} x {0,2}, no degree <= 2 certificate
   beats the linear Farkas bar B = K(L3 - 1) on every pre-registered
   family — ALL SIXTEEN DEATH, each with an exact Motzkin certificate
-  over Q(L3). Scope fence: death relative to the pre-registered
-  family basis (a necessary-row relaxation), not absolute.
+  over Q(L3). Scope fence: the registered families are necessary
+  rows, so death holds for the full degree-2 program at these sixteen
+  instances, not beyond this grid and L281's atom set.
 id: L282
 statement: |
   On the T map with c = +1, gauge-fixed alpha >= 1: at every grid
@@ -27,7 +28,7 @@ tier: 0
 depends_on:
   - L281
 created: 2026-07-23T19:03:50Z
-updated: 2026-10-07T20:39:50Z
+updated: 2026-10-07T22:40:03Z
 ---
 
 # theory/g0_cycles/L282_degree2_quadratic_alias_verdict
@@ -116,8 +117,8 @@ Provenance: the source decision decided all sixteen instances with exact
 certificates and recorded the verdict table this evidence pins against;
 one CUT generator at (1, 2) sits beyond the enumerated coverage of the
 original audit and is re-registered here from its full specification.
-Author-recorded (tier 0): no independent verification record (revision,
-scope, verdict) is retained under `evidence/verify/`; the standing rests
+Author-recorded (tier 0): no independent verification record (paths,
+date, scope, verdict) is retained under `evidence/verify/`; the standing rests
 on the proof and evidence named here. Disclosure (2026-10-07): the proof
 page's family counts were reattributed (12 to 18 is the whole basis: ten
 depth-recession families plus the CRASH_X1 class families) and its alias
@@ -145,23 +146,27 @@ the registered family basis]].
   certificates over Q(L3), re-decided green here with dead-leaf counts
   pinned to the recorded verdict table.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths,
+  verification contract, with its report (subject paths, date,
   verdict) and a distinct grader's grade retained under
   `evidence/verify/`.
-- [x] The scope fence is stated as part of the theorem: death relative
-  to the pre-registered family basis, not an absolute degree-2
-  impossibility.
+- [x] The scope fence is stated as part of the theorem: death of the
+  full degree-2 program at the sixteen instances, through the
+  pre-registered necessary rows; no degree-2 impossibility beyond this
+  grid and L281's atom set.
 - [ ]
   [[research/g0_cycles/degree2_quadratic_alias_verdict_l282/doors/absolute_degree2_death/_index|absolute_degree2_death]]
-  (dormant): upgrade the relative verdict to absolute degree-2 death.
+  (dormant): extend the degree-2 death beyond this grid and L281's
+  atom set.
 
 **Next:**
 
-1. Work the door when a consumer genuinely needs absolute death:
-   either a completeness theorem for the registered recession basis
-   (relative death becomes absolute) or a separating candidate that
-   beats the bar on all registered rows yet fails on a realized
-   window, naming the missing family.
+1. Work the door when a consumer genuinely needs death beyond the
+   grid: register the basis at a new instance or over a larger atom
+   set, decide it, and only there ask whether a candidate beating the
+   bar on every registered row fails on a realized window. At the
+   sixteen decided instances no such candidate exists, so neither a
+   separating candidate nor a completeness theorem for the rows has
+   content there.
 
 ## Research
 

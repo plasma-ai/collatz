@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:55:00Z
-updated: 2026-10-07T20:12:43Z
+updated: 2026-10-07T22:39:57Z
 ---
 
 # theory/g2_divergence/b2/L435_tao_axiom_compliance/_proof
@@ -95,9 +95,12 @@ b(n mod 2^j))/2 on odd steps: the additive constant varies with the
 point, so no single beta satisfies Ax4 through theta = id. This
 alone leaves exotic phases open; the decision procedure of
 [[theory/g2_divergence/b2/L436_forced_phase_procedure/_index|L436]] closes
-the question for the two j = 2 instances with menus (1, 5) and
-(1, 7): NO pair (theta, beta) whatsoever satisfies Ax4 there --
-unconditional finite certificates, machine-checked on that page.
+the question for the j = 2 Level-M instance with menu (1, 5) and for
+the j = 2 map of the same form with menu (1, 7), which fails L33's
+(Nd) (its odd residues 3 and 5 mod 8 both map to 0 mod 4) and so lies
+outside Level M: NO pair (theta, beta) whatsoever satisfies Ax4 for
+either -- unconditional finite certificates, machine-checked on that
+page.
 The general classification (conjecturally: no mixed instance
 complies) is open as [GAP-J2a'], a door of L436.
 

@@ -2,16 +2,17 @@
 name: research/g0_cycles/sdw_ceiling_anatomy_l116/doors/floor_growth
 desc: |
   Door (open, route N1): beat the linear cycle-length floor by a log
-  factor -- prove K > C m log_2 K with C >= 14.3 uniformly in m.
-  With the flat-case ceiling this closes the residual window even
-  without an m-aware margin bound. All known m-growing floors are
+  factor -- prove K > C m log_2 K with C > 14.3 uniformly in m.
+  With the flat-case ceiling this closes the residual window, once
+  (C - 14.3) log_2 K exceeds log_2 R + c*, even without an m-aware
+  margin bound. All known m-growing floors are
   linear (L >= m through SdW's Lemma 8 ratio bound); every stronger
   printed floor is an m-free constant from verified computation.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T17:10:00Z
-updated: 2026-10-07T21:00:56Z
+updated: 2026-10-07T22:29:36Z
 ---
 
 # research/g0_cycles/sdw_ceiling_anatomy_l116/doors/floor_growth
@@ -29,9 +30,10 @@ L >= m (each circuit has at least one even step) combined with
 Lemma 8's ratio bound K > 0.999999 L/(delta - 1) (last line of
 Corollary 11, p. 10), and it yields K > 1.7095 m and nothing
 faster. Route N1 asks for a superlinear floor -- K >
-C m log_2 K with C >= 14.3, uniformly in m -- which against the
+C m log_2 K with C > 14.3, uniformly in m -- which against the
 flat-case ceiling closes the residual window with no new margin
-technology at all.
+technology at all, once (C - 14.3) log_2 K exceeds log_2 R + c*
+(C = 14.3 itself does not close it, since log_2 R + c* > 0).
 
 **What the printed record offers.** The strong printed floors are
 m-free constants of verified computation (1.1173e17, 7.5311e11,

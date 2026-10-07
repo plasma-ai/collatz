@@ -1,7 +1,7 @@
 ---
 name: research/wall/wallb/excursion/post_break_floor_law_l324/doors/frontier_rung_dp
 desc: |
-  Seed this page's state-deduped level DP at each of the eleven
+  Seed L324's state-deduped level DP at each of the eleven
   frontier rungs, both signs, r <= 26, and read their increment
   tables the way this stratum read the anchor's. Gate 0: reproduce
   the committed r <= 7 rung tables exactly before relying on any
@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T01:20:00Z
-updated: 2026-10-07T20:58:04Z
+updated: 2026-10-07T22:38:12Z
 ---
 
 # research/wall/wallb/excursion/post_break_floor_law_l324/doors/frontier_rung_dp

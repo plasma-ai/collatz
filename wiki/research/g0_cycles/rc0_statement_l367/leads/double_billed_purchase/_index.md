@@ -4,9 +4,10 @@ desc: |-
   Open lead: three links give the chapter's floor raise to 2^74 - 1
   hardened provenance and consequences on two sides. Link 1: the
   refereed Barina 2025 print of the 2^71 floor closes the provenance
-  gap on clause (C1) and the floor-raise door's 2020-card pin.
+  gap on clause (C1) and the floor-raise door's 2020-card semantics pin.
   Link 2: the floor raise serves two areas -- G0's kills and L271's
-  V-parametric rows -- recorded on doors, not on RC-0's claim card.
+  V-parametric rows -- recorded on the door and L271's card, not on
+  RC-0's claim card.
   Link 3: L4's kernel-decide ladder hardens the warrant root at
   L271's certified constants. Tier-0 lead.
 tags: []
@@ -14,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:00:17Z
+updated: 2026-10-07T22:29:04Z
 ---
 
 # research/g0_cycles/rc0_statement_l367/leads/double_billed_purchase
@@ -71,11 +72,12 @@ composition, never a duplicate.
   provenance lines for the same verified-floor premise still lack the
   print: this claim's own clause (C1)
   ([_proof.md](../../../../../theory/g0_cycles/L367_rc0_statement/_proof.md), group C: "Barina-class computation", no
-  print pin); and the floor-raise door's closing sentence, which grounds
-  the present floor's semantics on
+  print pin); and the floor-raise door's semantics pin -- its closing
+  sentence names the 2025 card for the 2^71 floor itself but takes the
+  descent (falls-below-start) semantics from
   [[../library/barina_2020_convergence_verification/_index|the cycles shelf's
-  2020 Barina card, which holds only the 2021 paper and supplies no
-  2^71 floor]].
+  2020 Barina card, which holds only the 2021 paper's report below 2^68
+  and supplies no 2^71 floor]].
   ([[theory/g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239 carries
   the same 2021-only citation, scope-qualified: its floor appears only in
   an optional remark, deliberately not consumed]].) A cost rider: the
@@ -105,8 +107,8 @@ composition, never a duplicate.
   attribute the floor raise to the G0 triple alone, so this claim's card
   never sees the second side's consequences, though L271's card records
   the purchase it rides and L374's roadmap names it. One floor raise,
-  two kills' consequences; the joint record lives on the doors, one
-  level below RC-0's card.
+  two kills' consequences; the joint record lives on the door and on
+  L271's card, never on RC-0's card.
 
 - **Link 3 -- the kernel warrant root.** The ground is owned by
   [[research/g0_cycles/conditional_cycle_length_floor_l4/leads/kernel_census_confluence/_index|the
@@ -151,10 +153,11 @@ the open provenance lines -- this claim's clause (C1) rider and the
 floor-raise door's semantics pin -- to the printed 2025 source,
 carrying the map-semantics pin (falls-below-start composing to
 converges-to-1 below the floor) each consumer already states.
-(ii) Lift the door's rider paragraph to the claim card: add L271's V-parametric rows and L374's spine duty to this
-claim's record of what the floor raise discharges. (iii) Build the
-kernel ladder through its H(2^32) rung and re-point L271's V
-constants on its own doors' terms -- the sibling lead's recorded path.
+(ii) Lift the door's rider paragraph to the claim card: add L271's
+V-parametric rows and L374's spine duty to this claim's record of
+what the floor raise discharges. (iii) Build the kernel ladder
+through its H(2^32) rung and re-point L271's V constants on its own
+doors' terms -- the sibling lead's recorded path.
 The lead dies when the floor-raise door closes either way (the
 computation published, semantics-pinned, and consumed, or the door
 walled), or when a

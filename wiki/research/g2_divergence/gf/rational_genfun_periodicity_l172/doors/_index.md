@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:28:19Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/doors
@@ -28,9 +28,8 @@ touches the D2 exclusion hole. Parked until the literature moves.
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/parity_series_probe/_index|parity_series_probe/]]: Dormant door: Probe D -- the parity-series divergence probe
 pi_n(z) = sum (a_k mod 2) z^k, with the unconditional iff chain
 "no divergent orbits <=> every pi_n rational <=> no pi_n natural
-boundary" (Szego plus this claim's growth-free steps);
-case-split-free by construction and never opened by any
-increment.
+boundary" (Szego plus L172's Steps 1-6 and dichotomy of fates);
+case-split-free by construction and never attacked.
 
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior_art_positioning/]]: Open scholarship door: pin down the citable prior art for the
 back half of L172's proof (parity-word periodicity => orbit

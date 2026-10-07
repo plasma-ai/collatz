@@ -17,7 +17,7 @@ Checks, in order:
   5. threshold K_M(t) >= 1 forces the (1.3)-vs-(2.2) collision, certified
   6. threshold K_1(t) on the import-free u = 1 face, certified
   7. the max-height countermodel family is capped by (H-REC)
-  8. four planted mutations, each of which must fire
+  8. five planted mutations, each of which must fire
 
 Run:  python3 main.py   (writes disposable output/results.json beside this file)
 """
@@ -382,7 +382,7 @@ def main() -> int:
             [r["H0_M"] for r in q_rows]
             == sorted(r["H0_M"] for r in q_rows)
             and q_rows[-1]["H0_M"] > q_rows[0]["H0_M"]),
-        "all_four_mutations_fire": all(v > 0 for v in controls.values()),
+        "all_five_mutations_fire": all(v > 0 for v in controls.values()),
     }
     all_pass = all(checks.values())
     payload = {"all_pass": all_pass,

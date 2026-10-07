@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Exact arithmetic checks for the proposed L544 filing.
+"""Exact arithmetic checks for L544.
 
-L544 is principally a quotation of source registry row L400.  A machine leg
-cannot define or verify the registry-only objects p_w, y*, lambda, or the
-unlisted constraints (R1)--(R5).  This program checks only arithmetic asserted
-in the filing's own voice:
+L544's open part quotes the superseded statements of L566 and L567 and the v3
+pre-repay recurrence page.  A machine leg cannot define or verify the
+quotation-only objects p_w, y*, lambda, or the unlisted constraints
+(R1)--(R5).  This program checks only arithmetic asserted in the card's own
+voice:
 
 1. the source label 1.7095 for 1/(log_2(3)-1) is a four-decimal floor, not a
    literal equality:
@@ -24,7 +25,7 @@ in the filing's own voice:
 
 All verdict paths use integers and ``Fraction`` only.  Runtime is below one
 second.  Exit 0 means these arithmetic checks pass; it adds no warrant to the
-quoted source-registry constraints or closures.
+quoted constraints or closures.
 """
 
 from __future__ import annotations
@@ -74,7 +75,7 @@ def main() -> None:
     checker.check("+1 arrival tax gap: 123 = 3*41", 123 == 3 * 41)
 
     elapsed = time.monotonic() - started
-    print("Quoted registry objects (R1)--(R5), p_w, y*, lambda: not machine-checked.")
+    print("Quoted objects (R1)--(R5), p_w, y*, lambda: not machine-checked.")
     print(f"L544 arithmetic checks completed in {elapsed:.3f}s")
     sys.exit(checker.finish())
 

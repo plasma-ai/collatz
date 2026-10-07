@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: [L310]
 created: 2026-07-23T23:20:00Z
-updated: 2026-10-07T20:13:38Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/wall/value_floors/L311_cone_nesting_death
@@ -59,9 +59,9 @@ the candidate reads.
 [[theory/wall/value_floors/L311_cone_nesting_death/evidence/_index|evidence/]]: Machine evidence for L311: strict-tightening count equals the
 anchor index at every realized coast anchor, the quantum reads
 depth off the coast stratum (teeth), and the 2^j family
-realizes exactly j - 1 coasts up to j = 200 with the boundary
-values D3(2) = 1, D3(1) = 3 pinned. Quick ~0.5 s, full ~1 s;
-exit 0 = green.
+realizes exactly j - 1 coasts at j in {2, 3, 8, 32, 64, 128,
+200} with the boundary values D3(2) = 1, D3(1) = 3 pinned.
+Quick ~0.5 s, full ~1 s; exit 0 = green.
 
 ***
 

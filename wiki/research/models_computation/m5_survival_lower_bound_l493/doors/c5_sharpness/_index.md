@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T17:00:00Z
-updated: 2026-10-07T21:10:42Z
+updated: 2026-10-07T22:34:08Z
 ---
 
 # research/models_computation/m5_survival_lower_bound_l493/doors/c5_sharpness
@@ -44,15 +44,15 @@ at the limit itself; note that f(600) ~ 0.17603 already bounds the
 limit above by monotonicity, so the gap between c5 (~0.17319) and
 the limit is under 0.3 percent of mass -- the mechanism is close to
 the truth at the base point, and nearly all remaining error is the
-census slack in D. The fresh-context review described on the claim
-card (no record of it is retained; the claim is author-recorded,
-tier 0) placed the limit with its own machinery: f(600) =
-0.1760302... computed exactly from a from-scratch g-recursion,
-deep-k estimates putting the limit near 0.176026, and c5 =
-0.173192... -- so the constant is conservative by about 1.6 percent
-in relative terms, and since f(600) exceeds the estimated limit by
-only about 4e-6, nearly all of the slack is the excess of the tail
-bound D over the true tail f(600) - lim_k f(k).
+slack in the tail bound D, the census its largest part. The
+fresh-context review described on the claim card (no record of it is
+retained; the claim is author-recorded, tier 0) placed the limit
+with its own machinery: f(600) = 0.1760302... computed exactly from
+a from-scratch g-recursion, deep-k estimates putting the limit near
+0.176026, and c5 = 0.173192... -- so the constant is conservative by
+about 1.6 percent in relative terms, and since f(600) exceeds the
+estimated limit by only about 4e-6, nearly all of the slack is the
+excess of the tail bound D over the true tail f(600) - lim_k f(k).
 
 **Effort honesty.** Any sharpening spends exact-arithmetic compute
 on a constant no theorem consumes. Open this door only with a named

@@ -1,17 +1,20 @@
 ---
 name: research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors/f_bound_deep_regime
 desc: |
-  Open door on L270: any bound on the far term F_d in the A >> L
-  regime, where near-critical cells |2^A - 3^k| < 3^k 2^{A-L-1}
-  activate. The support is exactly the convergent cells of log2 3,
-  so the honest route is to consume a Diophantine convergent-gap
-  bound on the cell inventory through L270's interface; proving one
-  inside this lane would be linear-forms-in-logarithms creep.
+  Open door on L270: any bound on the far term F_d once near-critical
+  cells |2^A - 3^k| < 3^k 2^{A-L-1} activate (A large relative to L).
+  Where that condition binds (A - L - 1 negative enough) the cells are
+  convergent territory of log2 3, and the route is to consume a
+  Diophantine convergent-gap bound on the cell inventory through L270's
+  interface (proving one inside this lane would be
+  linear-forms-in-logarithms creep); for A >= L + 1, the A >> L regime
+  included, the condition admits every k with 3^k (1 + 2^{A-L-1}) > 2^A,
+  and a convergent-gap bound no longer selects the cells.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T23:25:00Z
-updated: 2026-10-07T20:44:31Z
+updated: 2026-10-07T22:34:07Z
 ---
 
 # research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors/f_bound_deep_regime
@@ -24,9 +27,10 @@ updated: 2026-10-07T20:44:31Z
 on near-critical cells |2^A - 3^k| < 3^k 2^{A-L-1} -- and that it
 vanishes identically whenever no cell qualifies (verified for all
 A <= 12 at L = 16). It proves NO bound on F_d once cells activate,
-which happens exactly in the scaling regime A >> L that any
-analytic program over the realization zeta (continuation, zero-free
-regions, growth of the truncated determinant) would need.
+which happens once A is large relative to L and throughout the
+scaling regime A >> L that any analytic program over the realization
+zeta (continuation, zero-free regions, growth of the truncated
+determinant) would need.
 
 **The interface this door guards.** The citable form: the EF
 truncation error at (A, L) is the window-landing count of the
@@ -39,7 +43,12 @@ log2 3 -- converts DIRECTLY into truncation control for the zeta of
 [[theory/g2_divergence/zeta/L269_realized_zeta_atomicity/_index|L269]]
 through L270 (a): no operator machinery is needed to consume it.
 L270 (b)(iii) states exactly which cells qualify, so the demand on
-the Diophantine side is precise.
+the Diophantine side is precise. The convergent reading holds only
+where the cell condition binds, with A - L - 1 negative enough (L270
+_proof.md (iii)): for A >= L + 1 the condition admits every k with
+3^k (1 + 2^{A-L-1}) > 2^A, so in the A >> L regime the active cells
+are all k from a threshold up to A, not convergent cells, and a
+convergent-gap bound does not by itself control F_d there.
 
 **The named risk.** The convergents of log2 3 are linear-forms-in-logarithms
 territory. Proving the cell-inventory bound from within this lane would smuggle
@@ -77,8 +86,9 @@ exactly this way -- the non-branching of its twin cut chain is
 bought by lower bounds on the distance of q log2 3 from the
 nearest integer, via L328 for all j >= 95, its provenance grade
 traveling]]. None of this is itself a bound on F_d: converting
-the measure into a cell-inventory count uniform in A is this
-door's open work.
+the measure into a cell-inventory count, where the cell condition
+binds, is this door's open work, and a bound for A >= L + 1 needs
+input beyond the cell inventory.
 
 **Program context.** This bound is the second named revival condition of the
 dormant operator/Fredholm door

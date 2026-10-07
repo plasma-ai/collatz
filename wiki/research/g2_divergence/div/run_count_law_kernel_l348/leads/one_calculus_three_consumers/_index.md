@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:07:53Z
+updated: 2026-10-07T22:31:59Z
 ---
 
 # research/g2_divergence/div/run_count_law_kernel_l348/leads/one_calculus_three_consumers
@@ -143,10 +143,10 @@ claim's ask) or the two-binade rank-rotation counting lemma (L368's ask),
 checked against leg 2's integer-grade fence -- the output must read
 position/value coupling across the seam, or it is already ruled out.
 (2) The financing half: the corridor cocycle matrices specified in-tree, the
-h_2..h_6 brackets re-run on the L494/L495 engine with its full guard suite,
-and an L348-style left-special-uniqueness proof that the factor enumeration
-is complete, discharging L536's stated caveat. Either deliverable promotes
-this ledger to a route; both together make the three-consumer payout
+h_2, h_3, h_4 and h_6 brackets re-run on the L494/L495 engine with its full
+guard suite, and an L348-style left-special-uniqueness proof that the factor
+enumeration is complete, discharging L536's stated caveat. Either deliverable
+promotes this ledger to a route; both together make the three-consumer payout
 concrete.
 
 **Fence.** Navigation and possibility only: nothing here moves standing,

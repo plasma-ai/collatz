@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:51:23Z
+updated: 2026-10-07T22:32:21Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/twin_split_fence_classification
@@ -25,9 +25,10 @@ updated: 2026-10-07T20:51:23Z
 ***
 
 **Status: open.** One sign-split predicate stands in the corpus under
-four names. This claim's TWIN DICTIONARY clause states it at S-unit
-conductors: the 3n-1 twin's geometry is the negated coset -b<2>, and
-twin and plus data split iff -1 is not in <2> mod D.
+four names. This claim's TWIN DICTIONARY clause states it for every
+odd D, the S-unit conductors included: the 3n-1 twin's geometry is the
+negated coset -b<2>, and twin and plus data split iff -1 is not in <2>
+mod D.
 [[theory/wall/wallk/L273_anchored_census_transport/_index|L273 states it as
 the exact fence of its anchored-census transport -- the tau-leg needs
 -1 in the subgroup <2> mod q^r, true at q = 3, 5, 11, 13, false at

@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T00:35:00Z
-updated: 2026-10-07T20:43:59Z
+updated: 2026-10-07T22:34:36Z
 ---
 
 # research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt
@@ -33,8 +33,9 @@ updated: 2026-10-07T20:43:59Z
   ones whose rotations are the phase class the defect-floor demand
   prices.
 
-**Why it is debt, not mathematics.** The proofs are written and
-filed: they are Lemma S and Lemma D of the sibling claim
+**Why it is debt, not mathematics.** On the certified ladder the
+proofs are written and filed: they are Lemma S and Lemma D of the
+sibling claim
 [[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441]]
 (the lock's partial closing theorem: the general mismatch-criterion
 argument and the chord/tangent bound |2^t - 1| <= |t|),
@@ -44,8 +45,16 @@ reproduction legs. Scope: L441 states and proves both lemmas only at
 consecutive pairs of its ten certified convergents (its ten-term
 ladder cap binds every clause). Its argument uses only the determinant
 identity and the sign straddle, which hold at every consecutive
-convergent pair of L3, but no filed row states M1 beyond the certified
-ladder. On the certified ladder, what the door names is verified grade
+convergent pair of L3. Beyond the certified ladder,
+[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583
+(tier 0) states M1-a and M1-b at every supercritical rung: its Lemma P
+extends Lemma S's agreement interval to [1, h + h' - 2] and its Lemma D+
+extends Lemma D's D q' < 2^h, both from certified pairs to every rung]];
+M1-c is the definition of the aligned profile, which L583 carries as
+L363's w_mid(h, q). (Corrected 2026-10-07: this paragraph formerly read
+the M1 proofs as L441's without its ladder scope, and recorded no filed
+row stating M1 beyond the certified ladder.) On the certified ladder,
+what the door names is verified grade
 on that claim, not a derivation: there this door's content has
 contracted to that dependency edge.
 

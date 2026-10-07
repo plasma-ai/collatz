@@ -15,7 +15,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:51:43Z
+updated: 2026-10-07T22:34:36Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/ostrowski_floor_transport
@@ -89,18 +89,27 @@ this lead names the exact-additivity floor arithmetic that would
 make the count's constant absolute.
 
 **What it chains toward.** The z-lane composed closure: with this
-claim's M1 lemma package in hand (proved at tier 0; the composed
-closure still owes it a graded verification) and the sibling budget
+claim's M1 lemma package in hand (proved at tier 0 on its ten
+certified convergents; the composed closure still owes it a graded
+verification) and the sibling budget
 [[theory/g2_divergence/z/L363_rotation_constant_budget/_index|L363, whose
 M2 rotation-constant budget is discharged at A = 3 strict]], an
-(R-b) at absolute F0 kills every intercept word W_gamma -- all
-orbit tails -- at every scale served by availability, per the (R-b)
-door's own closing clause. The face that falls is the zero-entropy
-corner
+(R-b) at absolute F0 kills W_gamma -- all intercepts, hence all
+orbit tails -- at each scale b0 where a window with
+2^{L-d} > (D 2^{b0} + c_max)^{d+1} fits below the successor, per the
+(R-b) door's corrected closing clause. Such a window is at least
+(F0+1) times the bit length the sibling (R-a) door prices, so the
+additive availability of that door is not enough: the full family
+also needs M3-a's multiplicative growth clause or M3-b's run form.
+The face that falls is the zero-entropy corner
 [[theory/g2_divergence/z/L313_critical_line_residue_routing/_index|L313
 routes into F3 from the critical-line residue of the wall's F1
-face]] -- the G2' front's critical-line kill, conditional on the
-sibling (R-a) door alone.
+face]] -- the G2' front's critical-line kill. In the values form,
+[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583
+(tier 0) records (R-a) and (R-b) as dissolved, not proved]], so this
+lead's F0 serves the defect-count form, not the values-form kill.
+(Corrected 2026-10-07: this paragraph formerly made the kill
+conditional on the sibling (R-a) door alone.)
 
 **Upgrade.** Derive a candidate absolute F0 from L188's
 anchor/even-site floors (or a return-time three-gap argument) at the

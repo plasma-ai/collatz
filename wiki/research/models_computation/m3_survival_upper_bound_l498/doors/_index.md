@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:31:07Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/models_computation/m3_survival_upper_bound_l498/doors
@@ -23,14 +23,17 @@ iterates of a two-matrix cocycle driven by an aperiodic Sturmian
 word, so the growth is a Lyapunov-type quantity, not a Perron
 root; the natural route is unique ergodicity of the irrational
 rotation plus subadditive/multiplicative ergodic machinery, with
-the failure points recorded here.
+the failure points recorded here. An author argument at L47's
+sharp_survival door already proves the limit equals 2^{H(log_3 2)}.
 
 [[research/models_computation/m3_survival_upper_bound_l498/doors/tighten_the_relaxation/_index|tighten_the_relaxation/]]: Dormant door: push the certified upper rate below r3. Deeper
 convergents lower the endpoint-relaxation bound only to the floor
 2^{H(log_3 2)}, H the binary entropy, so any bound below that
 floor must re-consume prefix constraints of the survival
-condition -- the cocycle layer itself. Candidate mechanisms and
-the honesty constraint each must satisfy are recorded here.
+condition -- the cocycle layer itself. An author argument at L47's
+sharp_survival door puts the true rate at that floor, so no
+exponential rate below it exists if that argument stands.
+Candidate mechanisms and the honesty constraint are recorded here.
 
 ***
 

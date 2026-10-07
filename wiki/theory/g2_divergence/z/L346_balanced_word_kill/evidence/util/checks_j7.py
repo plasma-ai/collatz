@@ -4,7 +4,7 @@ complexity 2n: codings of irrational rotations by an interval [1-c, 1)
 with c not in Z + alpha*Z).
 
 J7A: threshold algebra: g(s) = beta + s(1+2*beta) in the u1 = beta
-     regime; root s_3* of g = 1; regime validity (s_3* < 0.32943).
+     regime; root s_3* of g = 1; regime validity (s_3* < 0.32910).
 J7B: GS' structure: S_m = two singleton visit streams (A near 1-c,
      B near 1), each with two-value return gaps {q_{m+1}, q_{m+1}+q_m};
      no pair structure (generic c).

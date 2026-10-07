@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T22:12:08Z
+updated: 2026-10-07T22:33:40Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/doors/drs_pricing
@@ -28,8 +28,9 @@ reads as making the reduction three-gap.
 at author-recorded standing with no proof of the universal
 occupancy cap filed) bounds a distinct-values bounded-depth orbit's occupancy
 by (B+1)-bonacci thinning, with reciprocal odd-point mass below
-2^{B+3}-6, and kills depth-one divergence outright -- but it names its own
-unreached stratum: DRS, the deep-run spray, the one unconditional
+2^{B+3}-6 (a mass bound that does not by itself exclude divergence; L542's
+proved clause (c) kills only depth-one divergence outright) -- but it names
+its own unreached stratum: DRS, the deep-run spray, the one unconditional
 CARRY-side rate input the earlier record identified as exactly
 the missing rate shape of the DIV face's counting law. L566's batch
 verification found that L540--L542 do not warrant the DRS dichotomy, so

@@ -1,15 +1,16 @@
 ---
 name: research/g1_tower/shared_break_ledger_l428/leads/finite_modulus_closure_wall/evidence
 desc: |
-  The exact-verification suite behind the wall's three engines and the
-  forcing menu: mixed-moduli joint-inhabitation constructions, odd-side
-  determinism, the two-hop both-pay emptiness on all 125,000 residues
-  below 10^6, the mod-p handoff checks with the p = 7 no-quench
-  witness, and the counterfamily and creature replays; script + log.
+  The exact-verification script behind the wall's first two engines and
+  the forcing menu: mixed-moduli joint-inhabitation constructions,
+  odd-side determinism and the mod-3 handoff, the two-hop both-pay
+  emptiness on all 125,000 residues m = 7 (mod 8) below 10^6, and the
+  counterfamily and creature replays; plus a witness file holding the
+  p = 7 no-quench witness, which the script does not replay.
 tags: []
 sources: []
 created: 2026-07-30T13:37:07Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:29:56Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/finite_modulus_closure_wall/evidence
@@ -20,8 +21,12 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-One script and its log: 03_congruence_forcing_checks.py replays every
-machine-checkable display behind the wall's three engines and its
-forcing menu with exact integers, and the log records the run's
-all-sections PASS. A fresh rerun of the script, not the committed
-log, is what carries evidentiary weight.
+One script and one witness file; no run log is kept.
+03_congruence_forcing_checks.py replays the machine-checkable displays
+behind the wall's first two engines and its forcing menu with exact
+integers (sections A–H) and ends by printing RESULT GREEN when every
+check passes. assets/congruence_witnesses.json stores the census counts
+and explicit witnesses, among them the p = 7 consecutive-payment
+(no-quench) witness from seed 87, which the script does not recompute.
+A fresh rerun of the script, not a stored value, is what carries
+evidentiary weight.

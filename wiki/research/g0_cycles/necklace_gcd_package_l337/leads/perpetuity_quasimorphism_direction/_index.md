@@ -12,7 +12,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T20:31:39Z
+updated: 2026-10-07T22:29:34Z
 ---
 
 # research/g0_cycles/necklace_gcd_package_l337/leads/perpetuity_quasimorphism_direction
@@ -130,13 +130,15 @@ M(uv) = M(v) M(u); equivalently w -> F_w^+ lands in the ax+b group,
 with slope lambda(w) = 3^{|w|} / 2^{E(w)} = 2^(-alpha(w)). That
 structure group is solvable, hence amenable, so it carries no
 bounded-cohomology class at all, and its characters factor through
-the abelianization: up to scale the only one is log lambda, that
-is, alpha itself. The Rademacher precedent draws its power from
+the abelianization: the slopes form a rank-two lattice and the
+translations lie in the commutator subgroup, so its real characters
+pull back to the span of |w| and E(w), with log lambda (that is,
+alpha) one of them. The Rademacher precedent draws its power from
 PSL(2, Z) having infinite-dimensional second bounded cohomology;
 this package's structure group has none. So any package-built
 instrument that *extends to that structure group* homogenizes to a
-multiple of alpha -- rho-blind, twin-fixed, class zero -- and the
-death of the D-sign candidate above is the visible shadow of that
+combination x|w| + y E(w) -- rho-blind, twin-fixed, class zero --
+and the death of the D-sign candidate above is the visible shadow of that
 fact rather than an unlucky choice.
 
 The escape is that the word semigroup sits inside that group
@@ -160,8 +162,8 @@ disjoint in precisely the wrong way. Instruments with nonzero class
 are the counting ones, and those read only the letter sequence --
 which the twin flip leaves untouched -- so they are twin-blind.
 Instruments that are twin-odd must depend genuinely on rho, and
-those funnel back through the ax+b structure group, where the only
-character is alpha. The gap between the two is where a surviving
+those funnel back through the ax+b structure group, whose
+characters are the combinations of |w| and E(w). The gap between the two is where a surviving
 candidate has to live.
 
 The same split in group coordinates is the design law of
@@ -234,7 +236,8 @@ through the battery before it is believed.
 [[research/g0_cycles/necklace_gcd_package_l337/routes/critical_hecke_mahler_cocycle/_index|critical_hecke_mahler_cocycle]]
 grave killed the CF-lane consumer: coefficient-size rewrites of
 rho_j supply neither the (R-a) rung-availability nor the (R-b)
-timing data L261's open leg asks for, and the deviation-block
+timing data into which L261's leg G2'-Z was refined, and the
+deviation-block
 structure is held by
 [[theory/g2_divergence/z/L363_rotation_constant_budget/_index|L363]]. Its
 recorded obstruction and reopening condition do not price the
@@ -243,7 +246,11 @@ beside the grave, not as a reopening, and the instrument category
 it names -- quasimorphisms on the word monoid -- is not the
 consumer the grave buried. Nothing recorded here supplies (R-a) or
 (R-b), and the settled D-sign result above is not a reopening of
-that route.
+that route. L261's leg G2'-Z is carried at every scale and
+intercept by
+[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
+(proved, tier 0), where (R-a) and (R-b) are dissolved, not proved;
+L261 records that correction (2026-10-07).
 
 **Upgrade condition.** The Kesten-Goldie applicability pin and the
 direct Rademacher transfer are both discharged above; the entry no

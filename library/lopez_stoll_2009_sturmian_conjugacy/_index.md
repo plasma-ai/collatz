@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-07T19:35:41Z
+updated: 2026-10-07T22:28:32Z
 ---
 
 # López–Stoll (2009): the conjugacy map over a Sturmian word
@@ -118,8 +118,8 @@ entry 67, as the record that the question is open; that card checks
 only the annotation and leaves the paper's reading to this card. On
 the research side,
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/family_seed_cantor_avoidance/_index|the family_seed_cantor_avoidance lead]]
-cites Theorem 1 and Corollary 2 (pages 144–145) as the only printed
-handle for exact 2-adic seeds of aperiodic words, its own
+cites Theorem 1 and Corollary 2 (pages 144–145) as the printed closed
+form for exact 2-adic seeds of an aperiodic (Sturmian) family, its own
 "López–Stoll-type" series for other word families being the lead's
 extension, not the paper's;
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary]]

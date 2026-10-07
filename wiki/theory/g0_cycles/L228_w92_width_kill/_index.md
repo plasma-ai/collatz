@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: [L227, L119, L183]
 created: 2026-07-23T16:55:00Z
-updated: 2026-10-07T20:09:14Z
+updated: 2026-10-07T22:39:10Z
 ---
 
 # theory/g0_cycles/L228_w92_width_kill
@@ -71,12 +71,13 @@ m = 92 problem a one-cell problem -- the window theorem (L229) and
 the closing price (L230) are statements about that single cell. The
 kill is deliberately Lemma-7-free: candidates 8 and 9, which older
 enumerations discarded through SdW Lemma 7's U-branch, die here by
-direct width certification at margins 32.15x and 56.06x, so Lemma 7
-is consumed nowhere in the package. The survivor's B1-only headroom
-(certified 4.758x) is the same quantity, by the same formula, as the
-ladder stall certificate's printed margin ("4.75x" at three digits)
--- the two computations meet at the same number from independent
-implementations.
+direct width certification at margins 32.15x and 56.06x, so no step
+of the package invokes Lemma 7 directly (the printed ceiling C7, a
+stated hypothesis, is itself proved in the source through Lemma 7).
+The survivor's B1-only headroom (certified 4.758x) is the same
+quantity, by the same formula, as the ladder stall certificate's
+printed margin ("4.75x" at three digits) -- the two computations meet
+at the same number from independent implementations.
 
 **Conditionality.** C2, C7, C8 enter through L227's population (the
 list being tested);
@@ -119,8 +120,8 @@ certificate]] for C8 via the population's anchoring, and L183's Theorem
 statement. What survives -- the corner cell at 5.11x headroom -- is
 exactly the gap that L230 prices: the floor at which the same test would
 kill candidate 1 is the closing price X* = 17233559145553948757361.
-Author-recorded (tier 0): no independent verification record (revision,
-scope, verdict) is retained under `evidence/verify/`; the standing rests
+Author-recorded (tier 0): no independent verification record (paths,
+date, scope, verdict) is retained under `evidence/verify/`; the standing rests
 on the proof and evidence named here. Disclosure (2026-10-07): the C2
 literature link was moved from the 2020 Barina card, which reaches only 2^68,
 to the 2025 Barina source, whose Section 6 reports coverage below 2^71.

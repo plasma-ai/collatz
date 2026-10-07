@@ -54,7 +54,7 @@ status: proved
 tier: 0
 depends_on: [L115, L494]
 created: 2026-07-23T17:40:00Z
-updated: 2026-10-07T20:49:42Z
+updated: 2026-10-07T22:42:22Z
 ---
 
 # theory/models_computation/L495_truncated_spectral_ladder
@@ -127,9 +127,9 @@ bounded-excess fragment family claim
 [[theory/models_computation/L115_bounded_excess_fragments/_index|L115]],
 carried here as statement data) against the periodic intervals -- and
 assert nothing about
-the true aperiodic rate versus the periodic rate. sup_E r_E is
-monotone along each ladder and bounded by R(p,q), but no limit or
-sup identity is claimed. The old statement of this material asserted
+the true aperiodic rate versus the periodic rate. r_E is
+monotone along each ladder and sup_E r_E is bounded by R(p,q), but no
+limit or sup identity is claimed. The old statement of this material asserted
 primitivity only where an exponent was recorded; the certified runs
 produce an exponent at every listed rung, so the statement here
 asserts primitivity at every rung outright.
@@ -232,8 +232,8 @@ claim in this tree.
 - [x] Evidence green in quick and full modes; second route preserved
   runnable under evidence/verify.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
-  of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader, with the
+  of an independent fresh-context refutation review naming its subject's
+  paths, the review date and its verdict, graded by a separate grader, with the
   premises L115 and L494 reading tier at least 1 at filing (both read
   tier 0 in the live ledger). The review described in
   Standing left only its checker and engine there.

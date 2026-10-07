@@ -12,7 +12,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T04:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:35:47Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/near_critical_sparse_selection_fence
@@ -266,15 +266,17 @@ one letter that carries both at once.
 
 ## FLOOR status: the grammar survives as a fence, not as an orbit candidate
 
-The band lemma above proves `sum_i 2^{-R_i} = infinity` for every `n` on the
-sub-family `G_n ≡ 0`, `Δ_0 ≥ 7`. The imported reciprocal-sum theorem, composed
+The band lemma above proves `sum_i 2^{-R_i} = infinity` for the band
+construction: `G_n ≡ 0`, `Δ_0 ≥ 7`, and each `L_n` the lemma's choice (other
+`L_n` choices are not covered; constant `L_n = 1` gives a convergent series).
+The imported reciprocal-sum theorem, composed
 with the exact anchor factorization and L379's factor bracket on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]],
 forces `sum_i 2^{-R_i} < infinity` on every divergent positive orbit.
-Therefore, conditional on that sub-family's tier-0 candidate proof, no
-divergent positive orbit realizes an infinite word of that sub-family. The
-two-letter family carries no all-`n` series statement, so it is not excluded
-here.
+Therefore, conditional on that construction's tier-0 candidate proof, no
+divergent positive orbit realizes an infinite word of the band construction.
+The rest of `G_n ≡ 0` and the two-letter family carry no all-`n` series
+statement, so they are not excluded here.
 
 This does not weaken the result above. Family N was constructed as a max-plus
 countermodel to **ledger-only derivations**, and the new exclusion uses the
@@ -322,7 +324,7 @@ No member is asserted to satisfy THEOREM U, to be an infinite positive orbit, or
 to disprove L528, L527, or the conjecture. Finite depth/gap prefixes have the
 ordinary parity-cylinder realizations already recorded on the face-freeze route;
 finite realizability supplies no infinite orbit. The band lemma is proved for
-every `n` on the sub-family `G_n ≡ 0` with `Δ_0 ≥ 7`, which carries all four
-conclusions; on the two-letter family the band is verified finitely only, and
+every `n` on the sub-family `G_n ≡ 0` with `Δ_0 ≥ 7` and each `L_n` the
+lemma's choice, which carries all four conclusions; on the two-letter family the band is verified finitely only, and
 no statement over all `n` is asserted there. Both are replayed by the drivers. This page fences
 the near-critical corner at the L577 max-plus ledger level and no higher.

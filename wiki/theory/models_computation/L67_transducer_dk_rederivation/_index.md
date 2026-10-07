@@ -53,7 +53,7 @@ status: proved
 tier: 0
 depends_on: [L129]
 created: 2026-07-23T16:40:00Z
-updated: 2026-10-07T20:08:03Z
+updated: 2026-10-07T22:43:14Z
 ---
 
 # theory/models_computation/L67_transducer_dk_rederivation
@@ -100,8 +100,9 @@ algebra-free semantics; above the reached horizon the anchor for the
 algebra route remains direct orbit simulation (the exhaustive and
 adversarial-sample oracles of L129). The wall and growth data are the
 quantitative content: the RELATION layer pays the m-adic carry price
-(|R_j| growing like m^j), while the projected per-level sets and
-their unions stay at the small certificate sizes -- evidence that
+(|R_j| growing by ratios near x3 per level at m = 3 and climbing from
+x4.27 to x4.70 at m = 5, finite data), while the projected per-level
+sets and their unions stay at the small certificate sizes -- evidence that
 preimage-relation machinery, not the dipped sets themselves, is where
 this route becomes expensive.
 
@@ -183,8 +184,8 @@ door. No Lean declaration exists for this claim in this tree.
 - [x] Proved at the certified horizons (k <= 6/6/5): the algebra-free
   D_k^A is isomorphic to B_k per reached k, with the exact |R_j| tables
   and the documented 400k compose wall.
-- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject's
+  paths and the review date, an independent fresh-context reviewer's report with
   its restatement, attacks and verdict, and a grade by a grader distinct
   from author and reviewer; the review this card describes left none.
 - [x] The refutation surface (encoding bridge, shared error, data rows, oracle

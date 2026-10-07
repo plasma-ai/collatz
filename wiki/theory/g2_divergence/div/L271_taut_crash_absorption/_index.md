@@ -43,7 +43,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-10-07T20:08:40Z
+updated: 2026-10-07T22:41:42Z
 ---
 
 # theory/g2_divergence/div/L271_taut_crash_absorption
@@ -162,7 +162,8 @@ row-by-row on every c = -1 type-P LP before any c = +1 verdict was read, and no
 wall violation occurred. The verdict record is
 [[theory/g2_divergence/div/L278_welded_lp_feasibility_verdict/_index|L278]]. What
 survives for successors is recorded as doors: the named next-row families, each
-with its exact margin and its honest limitation -- two walled by the realization
+with its honest limitation and, where one was computed, its exact margin (the
+BS-4 cadence door has none) -- two walled by the realization
 argument
 ([[research/g2_divergence/div/taut_crash_absorption_l271/doors/run_cap_rows/_index|run_cap_rows]]
 and

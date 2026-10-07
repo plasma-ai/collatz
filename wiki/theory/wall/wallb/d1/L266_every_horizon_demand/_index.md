@@ -100,7 +100,7 @@ statement: |
   SIZE growth from one anchor, never event COUNT per step; (2) no
   unrealizability claim — this row is necessary-condition demands
   on divergent words; (3) the in-vivo battery is convergent
-  prefixes plus engineered members (no divergent orbit exists to
+  prefixes plus engineered members (no divergent orbit is known to
   sample); the divergence hypotheses are exercised via the settled
   horizons that exist, the word-side crossing exhibit, and the
   shape controls; (4) the pay-quantum line and funded fraction are
@@ -110,7 +110,7 @@ status: proved
 tier: 0
 depends_on: [L29, L241, L265, L304]
 created: 2026-07-24T01:40:00Z
-updated: 2026-10-07T20:09:20Z
+updated: 2026-10-07T22:44:27Z
 ---
 
 # theory/wall/wallb/d1/L266_every_horizon_demand
@@ -220,7 +220,10 @@ give L3 - 1 + err, even steps -1); the next display already used
 the corrected form, so the chain is unchanged. The machine leg is
 self-contained in this folder. The open face is a door: the dip
 ledger itself (frequency via anchor-density control), the named
-residual this round defines and does not claim.
+residual this round defines and does not claim. On 2026-10-07 the
+statement's WHAT IS NOT CLAIMED (3) was corrected from "no divergent
+orbit exists to sample" to "no divergent orbit is known to sample":
+whether a divergent T-orbit exists is open.
 
 ## Roadmap
 

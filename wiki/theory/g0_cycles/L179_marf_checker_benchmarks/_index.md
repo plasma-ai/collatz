@@ -65,7 +65,7 @@ tier: 0
 depends_on:
   - L167
 created: 2026-07-23T18:20:00Z
-updated: 2026-10-07T20:17:34Z
+updated: 2026-10-07T22:38:42Z
 ---
 
 # theory/g0_cycles/L179_marf_checker_benchmarks
@@ -188,7 +188,8 @@ benchmark verdicts]].
 - [x]
   [[research/g0_cycles/marf_checker_benchmarks_l179/doors/basin_certificates/_index|basin_certificates]]
   walled -- the L167 kill transported to the twin: the class cannot express
-  basin descent even where descent is true.
+  basin descent, though descent holds on the audited range [1, 136] (above
+  136 it is the open 3n-1 basin conjecture).
 - [ ]
   [[research/g0_cycles/marf_checker_benchmarks_l179/doors/nu2_native_termination/_index|nu2_native_termination]]
   -- a guard-complete tuple-mode class prover for the shift-and-add family,

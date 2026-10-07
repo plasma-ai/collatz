@@ -41,7 +41,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T16:30:00Z
-updated: 2026-10-07T22:04:24Z
+updated: 2026-10-07T22:41:48Z
 ---
 
 # theory/models_computation/L20_dk_exactly_regular
@@ -182,7 +182,11 @@ misses a class member whose word is shorter than j letters (witness: j = 3,
 p = "010", s_p = 2, member 2 with word "01"), the conclusion standing (F1);
 and the Construction's "because two independent implementations of it agree"
 has no support inside the frozen evidence (F2). Each, made exactly as the
-grade words it and disclosed here, leaves the acceptance in force. The
+grade words it and disclosed here, leaves the acceptance in force. After
+the freeze, the proof's Verification paragraph was corrected to stop
+listing the M_c in {0, 1} census among facts "recorded as data, not
+claims", since the statement asserts it; the wording repair changes no
+mathematics and leaves the acceptance in force. The
 earlier record,
 [[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 is the refutation-charge review of the statement as of 2026-09-18 (reviewer:

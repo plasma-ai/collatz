@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:45:00Z
-updated: 2026-10-07T20:21:15Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/wall/smooth_flow
@@ -40,8 +40,9 @@ dyadic Chebyshev coefficients n_k/2^40) has certified connection
 modulus osc(E_h*) <= 0.000249547, strictly below L171's certified
 floor for the undeformed map, in both unit conventions. The
 modulus is ANNIHILABLE -- interpolation decoration, not
-integer-data content: smooth-level rigidity sees exactly
-sign(2^A - 3^m) and nothing more. Proved; map: shortcut T via f_C.
+integer-data content; that smooth-level rigidity sees exactly
+sign(2^A - 3^m) and nothing more is interpretation, not
+certified. Proved; map: shortcut T via f_C.
 
 ***
 

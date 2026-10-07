@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:17:27Z
+updated: 2026-10-07T22:38:11Z
 ---
 
 # research/wall/wallb/d2_d3/four_family_farkas_l196/leads/one_pass_estate_discharge
@@ -132,7 +132,7 @@ tasks.
 **What would upgrade it.** In order: (1) prove the
 re-basing/per-form-augmentation lemma once, stated uniformly in the window
 schedule — fixed K and s1: k(x) = floor(c log2 x) together; this claim's
-committed j >= 2 machine probe and L167's mechanized scale-tuned-form
+committed j = 2 machine probe and L167's mechanized scale-tuned-form
 exclusion are the two green harnesses the proof must bridge. (2) File the
 (K, m) completeness corollary on L203's door, written against that door's
 digraph definition with its own evidence, citing L199 at (k, d) = (K, m).

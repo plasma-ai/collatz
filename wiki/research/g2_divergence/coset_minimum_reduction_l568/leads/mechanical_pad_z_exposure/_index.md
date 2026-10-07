@@ -4,7 +4,7 @@ desc: |
   Open lead: the L326-compatible countermodel family for the
   windowed_minimum_bound door's clause (iii) is wall-visible --
   thin funding forces the mechanical band (L320(c) rigidity), which
-  is L261 Theorem-Z terrain: the per-rung ceiling law is now L583's
+  is L261 Theorem-Z terrain: the per-rung ceiling law is L583's
   theorem (exact side condition; four exact data points), the slow
   padded witness is dead at every base value, and the thin-funding
   dichotomy's surviving enemy space is the band-wide half alone.
@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T21:25:00Z
-updated: 2026-10-07T20:40:19Z
+updated: 2026-10-07T22:33:21Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/mechanical_pad_z_exposure
@@ -109,7 +109,7 @@ profile's periodic extension at a phase, cell fire test
    value <= 2^24739. This is a NEW Theorem-A instance (not a committed
    Z-cell); it dodges the plateau's position-0 defect and nearly
    doubles the prefix ceiling.
-4. **The per-rung ceiling law — now a THEOREM with an exact side
+4. **The per-rung ceiling law — a THEOREM with an exact side
    condition** (superseding this item's earlier two-data-point
    conjecture; the fixed-phase plateau L* = p_k + p_{k+1} − 1 is proved
    at every supercritical rung by

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:17:21Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/c2/negation_transfer_isomorphism_l16/doors
@@ -23,8 +23,8 @@ the classes (0 mod 2^j) x (unit mod 3^k). Candidate: anchor odd
 
 [[research/g2_divergence/c2/negation_transfer_isomorphism_l16/doors/positive_density_for_cousin_trees/_index|positive_density_for_cousin_trees/]]: Open door: upgrade the co-completeness barrier to a density
 barrier by proving a positive-density lower bound for tree_{-1}(5)
-(or tree_{-1}(17)). The census says ~1/3 empirically; nothing
-proven exceeds exponent 6887/10000 (the windowed k = 9 rung, L58).
+(or tree_{-1}(17)). The census says ~1/3 empirically; the corpus's
+best certified exponent is 6887/10000 (the windowed k = 9 rung, L58).
 The synthetic-model route to density barriers graduated to the
 realization claims L88, L89, L113.
 

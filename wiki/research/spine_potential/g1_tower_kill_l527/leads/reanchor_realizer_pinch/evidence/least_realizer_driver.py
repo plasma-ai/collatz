@@ -97,13 +97,15 @@ def main() -> None:
         assert parity_word(m0, N) == word, L
         # the combinatorial floor from (2): 2^L (2/3)^q, and mu^L
         comb_floor = Fraction(2) ** L * Fraction(2, 3) ** q
-        # log2 of each, as exact floor values
+        # log2 of each: an exact floor for m_0 + 1; for the bound, the
+        # bit-length difference of numerator and denominator, which is the
+        # floor or the floor plus one (the ceiling on every tabled row)
         lg_m0 = floor_log2_int(m0 + 1)
         lg_floor = comb_floor.numerator.bit_length() - comb_floor.denominator.bit_length()
         rows.append({
             "L": L, "N_word_length": N, "t": t, "s": t - n, "q": q,
             "floor_log2_least_realizer_m0_plus_1": lg_m0,
-            "floor_log2_combinatorial_bound_2^L(2/3)^q": lg_floor,
+            "bitlen_diff_combinatorial_bound_2^L(2/3)^q": lg_floor,
             "ratio_lg_m0_over_lg_floor": str(Fraction(lg_m0, max(lg_floor, 1))),
             "lg_m0_over_L": str(Fraction(lg_m0, L)),
             "lg_m0_over_N": str(Fraction(lg_m0, N)),
@@ -144,7 +146,7 @@ def main() -> None:
     for r in rows:
         print(f"{r['L']:>6} {r['N_word_length']:>6} {r['q']:>7} "
               f"{r['floor_log2_least_realizer_m0_plus_1']:>10} "
-              f"{r['floor_log2_combinatorial_bound_2^L(2/3)^q']:>16} "
+              f"{r['bitlen_diff_combinatorial_bound_2^L(2/3)^q']:>16} "
               f"{r['integrality_slack_bits']:>7} "
               f"{r['lg_m0_over_L']:>10} {r['lg_m0_over_N']:>9}")
 

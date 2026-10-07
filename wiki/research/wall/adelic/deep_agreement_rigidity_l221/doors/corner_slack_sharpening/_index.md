@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T23:00:00Z
-updated: 2026-10-07T21:11:59Z
+updated: 2026-10-07T22:36:15Z
 ---
 
 # research/wall/adelic/deep_agreement_rigidity_l221/doors/corner_slack_sharpening
@@ -23,8 +23,9 @@ updated: 2026-10-07T21:11:59Z
 ***
 
 **Status: dormant.** The certified corner threshold is one period
-plus 27 letters, from 2^26 < Lambda(q') x_max(92) < 2^27 at the
-m = 92 window row. The literature holds a sharper ceiling at this
+plus 27 letters, from 2^26 < Lambda(q') x_max(92) < 2^27 at
+Simons-de Weger's Theorem 3(d) ceiling for 91 <= m <= 515619,
+instantiated at m = 92. The literature holds a sharper ceiling at this
 cell (Simons-de Weger, Corollary 5, 0 < Lambda < m/x_min, v1.44
 p. 7, read at m = 92 as x_min < 92/Lambda(q'); attributed here, not
 re-derived): with it the product drops to exactly 92 and the

@@ -103,7 +103,7 @@ status: proved
 tier: 0
 depends_on: [L196, L200, L247, L558, L559]
 created: 2026-07-24T03:00:00Z
-updated: 2026-10-07T19:56:39Z
+updated: 2026-10-07T22:44:06Z
 ---
 
 # theory/wall/wallb/d2_d3/L248_growth_amortization
@@ -179,9 +179,10 @@ the JUMP_X1 `x+1` read is +1 while its full vector is class-dependent),
 and alpha = 0 is forced on a fixed class, so no alpha
 sign is available. The amortized class therefore needed fresh
 mechanisms and got two — the chain ledger and the slope-survival
-degradation analysis — and died in its own coordinates; the
-shifted-potential alias theorem is untouched (nothing here shifts
-potentials).
+degradation analysis — and died in its own coordinates; L167's
+shifted-potential alias reading (a prose remark in its K = 1 proof
+section that shifted potentials are linear-form observables in disguise,
+not a stated theorem) is untouched (nothing here shifts potentials).
 
 **Boundary remark (no new registration).** The fixed-window shape s2
 dies amortized trivially: on even x its window is k(x) = 0, hop =
@@ -256,7 +257,9 @@ and reads tier 0 on its live card (lowered for want of a retained record of
 its own; as of 2026-09-18 it read tier 1), and L247 passes in-batch. The old
 L301/L246 invalidation has been replaced by live L558/L559 and the in-batch
 L247 edge. The commissioning grade removes the obsolete `standing: stale`
-marker and retains tier 0.
+marker and retains tier 0. On 2026-10-07 the alias-wall paragraph's
+"shifted-potential alias theorem" was corrected to L167's prose reading in
+its K = 1 proof section, which L167 does not state as a theorem.
 
 ## Roadmap
 

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T00:36:14Z
-updated: 2026-10-03T01:41:48Z
+updated: 2026-10-07T22:39:57Z
 ---
 
 # theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review
@@ -176,18 +176,21 @@ to identify (D)'s hop identity as THEOREM U; the report re-derives the hop
 directly in part (c) and records L379 as identification, adding that its live
 row then read proved, tier 1 "even if that identification is classified as
 premise consumption". L378, L381 and L428 occur only in the no-freshness and
-cofactor scope note; L528 and L529 are targets. In the live ledger today L527
-and L428 are open and L378, L379 and L381 read tier 0 (L379 lowered for want
-of a retained record of its own; at the pin it read tier 1). Under the
-report's classification, which the countersign accepted, no load-bearing
-premise reads tier 0; under the alternative reading the report also priced --
-the L379 citation as consumption -- that row would now fail (e). The card's
+cofactor scope note; L528 and L529 are targets. In the ledger as of
+2026-10-07 L527 and L428 are open, L378 and L381 read tier 0, and L379 reads
+proved, tier 1, as at the pin, on its own retained record (it had been lowered
+to tier 0 for want of one). Under the report's classification, which the
+countersign accepted, no load-bearing premise reads tier 0; under the
+alternative reading the report also priced -- the L379 citation as
+consumption -- that premise reads tier 1 and (e) holds as well. The card's
 Standing records both.
 
 **Reviewed bytes.** The `statement:` field is byte-identical to the pin.
 `_proof.md` differs from the reviewed text only in three `theory/` path
 prefixes -- the page name and two wiki links, which gained the prefix when
-the corpus moved from `math/` to `wiki/theory/`; no mathematical text
+the corpus moved from `math/` to `wiki/theory/` -- and, from 2026-10-07, in
+its opening paragraph's locator for `exists_isPd_iterate_ge`, corrected from
+L527's statement module to its auxiliary proof file; no mathematical text
 changed. `evidence/main.py`, `evidence/pd_anchor_recurrence.py` and
 `evidence/verify/main.py` are byte-identical to the pin; the `_index.md` and
 `README.md` pages beside them carry later prose and path maintenance. The

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:12:08Z
+updated: 2026-10-07T22:33:21Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/effective_density_calibration
@@ -29,8 +29,9 @@ not refiled): J. Bourgain, E. Lindenstrauss, P. Michel, A.
 Venkatesh, "Some effective results for xa-xb", Ergodic Theory
 and Dynamical Systems 29 (2009), 1705-1722, held on
 [[../library/bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb/_index|the rigidity shelf, whose card
-names L528's coset-minimum gate as this paper's prospective
-repulsion hook]].
+holds the paper as background only for L528's coset-minimum gate,
+since its density theorems bound covering radii from above, the
+opposite of repulsion]].
 
 **The object match.** The windowed coset-minimum object is the
 visitation structure of the <2>-orbits {b 2^i mod D} at S-unit

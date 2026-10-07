@@ -7,13 +7,13 @@ desc: |
   d_P = |2^{A_P} - 3^{|P|}|/gcd — discharges the funnel weld's
   naming debt on every non-degenerate stratum; the degenerate
   fibers d_P = 1 are exactly the realized-cycle words of both
-  signs, which is why conductor transport from 3^{2k_1} was
-  structurally empty. Lead language throughout.
+  signs, which is why conductor transport from 3^{2k_1} reaches
+  no K >= 1 conductor. Lead language throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T12:10:00Z
-updated: 2026-10-07T21:08:53Z
+updated: 2026-10-07T22:33:43Z
 ---
 
 # research/g2_divergence/deep_funnel_identification_l567/routes/exchange_weld
@@ -54,9 +54,13 @@ seven rotations of the 17-family;
 |D_P| = 1 only at (1), (2), (1,2)-rotations, by Catalan). Two standing
 obstructions follow, recorded so the ground is not re-walked: a conductor
 transport carrying the F1 object *from* 3^{2k_1} *to* |2^A − 3^K| is
-structurally empty — the families are coprime off K = 0 (3 ∤ |2^A − 3^K|
-for K >= 1), every conductor-functorial mechanism moves along divisibility,
-and the F1 stratum is the Catalan-collapsed cusp over the realized cycles;
+structurally empty on the K >= 1 branch — the families are coprime off
+K = 0 (3 ∤ |2^A − 3^K| for K >= 1), every conductor-functorial mechanism
+moves along divisibility, and the F1 stratum is the Catalan-collapsed cusp
+over the realized cycles; divisibility transport reaches only the K = 0
+conductors D = 2^A − 1 with 2·3^{2k_1−1} | A (the
+[[research/g2_divergence/deep_funnel_identification_l567/doors/identity_weld/_index|identity-weld door]]
+prices that reach);
 and the index-3 descent from <8> to <2> is priced closed — exact and free
 at full cosets (where both sides are conductor-free small), sharp factor 4
 plus one padding index in the exporting direction, free-as-subset in the

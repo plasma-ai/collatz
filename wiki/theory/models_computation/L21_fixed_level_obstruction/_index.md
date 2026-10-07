@@ -44,7 +44,7 @@ status: proved
 tier: 1
 depends_on: [L20]
 created: 2026-07-23T16:45:00Z
-updated: 2026-10-07T20:22:45Z
+updated: 2026-10-07T22:41:48Z
 ---
 
 # theory/models_computation/L21_fixed_level_obstruction
@@ -100,8 +100,8 @@ bit_length(3^a), the integer form of floor(a log2 3) + 1).
 conjecture itself. The statement asserts exact counts to k = 40 as counts to
 k = 40 — no asymptotic claim is made. Survival depends only on the multiplier m,
 never on the additive constant b, so the (3, +1) and (3, -1) survivor counts
-coincide by construction; the multiplier-5 cousin counts N5(k) are recorded as
-contrast data in the evidence output, and the asymptotic claim attaches in a
+coincide by construction; the multiplier-5 cousin anchors N5(20) and N5(40) are
+checked as contrast data by the evidence, and the asymptotic claim attaches in a
 sibling cluster — L493's all-k floor N5(k)/2^k >= c5 > 0 and L492's assembled
 3-vs-5 contrast (see the
 [[research/models_computation/fixed_level_obstruction_l21/doors/cousin_survivor_contrast/_index|cousin_survivor_contrast]]
@@ -184,8 +184,11 @@ grade re-derived; the statement field, the Conventions and Scope paragraphs,
 `evidence/main.py` are the reviewed bytes
 (since that date this folder has changed only in that addition and the
 `updated:` stamp of `_proof.md`, this card's tier line, `updated:` stamp and
-body, the `verify/` row and `updated:` stamp of `evidence/_index.md`, and the
-added `verify/` pages and record). The wording repair the review recommends for
+body, the `verify/` row and `updated:` stamp of `evidence/_index.md`, the
+added `verify/` pages and record, and one wording repair in the Scope
+paragraph: it said the counts N5(k) are recorded as contrast data in the
+evidence output, where the evidence checks only the anchors N5(20) and N5(40);
+the repair names those anchors and leaves the acceptance in force). The wording repair the review recommends for
 F1 ("for every 1 <= j <= k" in the statement field and at the proof's opening
 definition) and the F6 description are not made here; each is an edit to a
 reviewed byte to be disclosed on this line when made. Dependency reading:

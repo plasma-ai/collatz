@@ -4,7 +4,7 @@ desc: |
   L472 (mean-lag floor at cap 3): L312's Theorem ML extended to
   depth cap 3. Divergence with cofinal coasts under an eventual
   depth cap of 3 forces the exact ledger R3_J = (3c-4)L' - 6cJ' -
-  4C + (4c-12)E to +infinity, so the inter-chain lag mean exceeds
+  4C + (4c-12)E to +infinity, so the ramped lag mean is at least
   tau_3 = 6c/(3c-4) in the limsup; tau_3 < 14 is the cap-3
   floor-cell compare re-read; the exceptional l = 3 cell carries
   its own reader term (folding it into the ramp is unsound by
@@ -72,7 +72,7 @@ status: proved
 tier: 0
 depends_on: [L299, L300, L312]
 created: 2026-07-23T23:55:00Z
-updated: 2026-10-07T20:38:15Z
+updated: 2026-10-07T22:43:14Z
 ---
 
 # theory/wall/value_floors/L472_mean_lag_floor_cap3

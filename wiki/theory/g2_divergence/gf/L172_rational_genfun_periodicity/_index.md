@@ -34,7 +34,8 @@ statement: |
   periodicity) has irrational F_n.
   Corollary C3 (Bell-Lagarias sec.-7 resolution): for the
   shortened map T_k (a = 3, k = +-1) and any seed n >= 1, the
-  Berg-Meinardus forward-orbit generating function
+  forward-orbit generating function of Bell-Lagarias (7.2)
+  (introduced by Berg-Meinardus at k = 1)
   h_{k,n}(w) = sum_{m>=0} T_k^m(n) w^m is rational if and only if
   the orbit of n is eventually periodic; in particular a divergent
   trajectory has non-rational h_{k,n} -- justifying the
@@ -46,14 +47,14 @@ tier: 0
 lean: Collatz.L172.claim
 depends_on: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g2_divergence/gf/L172_rational_genfun_periodicity
 
 [[theory/g2_divergence/gf/_index|..]]
 
-[[theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof|_proof]]: Proof of L172 (Lemma A + C1-C3): Fatou's lemma gives an integer
+[[theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof|_proof]]: Proof of L172 (Lemma A + C1-C3): Fatou's normalization gives an integer
 linear recurrence, mod-2 pigeonhole makes the parity word
 eventually periodic, the period-composite affine return map has
 e >= 1 halvings, and the 2-adic valuation escape pins the
@@ -107,8 +108,8 @@ pole at 1, and a non-eventually-periodic coefficient sequence; no
 contradiction, since (m) is not a U-orbit).
 
 **How to verify.** [_proof.md](_proof.md) is the complete argument,
-self-contained modulo two published citations: Fatou's 1906 lemma
-(Step 1) and, for the alternate spine only, the classical
+self-contained modulo two published citations: Fatou's 1906
+normalization of the denominator (Step 1) and, for the alternate spine only, the classical
 Skolem-Mahler-Lech theorem. The attack surface is Step 3 (eventual
 versus pure periodicity of the parity word), Step 4 (e >= 1;
 integrality of c), Step 5 (valuation bookkeeping), Step 6
@@ -184,7 +185,10 @@ harness is preserved verbatim under
 as a reviewer leg, without a report, grade or subject revision, so it confers
 no tier: no verification record of an independent review of this claim is
 retained in this repository. As of 2026-09-17 the card read tier 1 on that
-description alone.
+description alone. On 2026-10-07 C3's gloss "the Berg-Meinardus forward-orbit
+generating function" was corrected to name Bell-Lagarias (7.2), since Berg and
+Meinardus introduced it only at k = 1; the statement's mathematics is
+unchanged.
 
 **Kernel surface.** The Lean triple `Collatz.L172.statement` /
 `Collatz.L172.claim` (module
@@ -223,9 +227,9 @@ evidence and lifts no tier, so the row stays author-recorded.
   retained reviewer harness under `evidence/verify/` is a leg, not a report.
 - [ ]
   [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior_art_positioning]]
-  -- verify the reported Lagarias 1990 Cor. 2.1b citation for the proof's back
-  half and keep the post-2015 resolution sweep fresh (correctness unaffected
-  either way).
+  -- keep the post-2015 resolution sweep fresh (correctness unaffected
+  either way); the Lagarias 1990 Cor. 2.1b (p. 38) citation for the proof's
+  back half matches the held scan and is recorded in _proof.md.
 - [ ] Dormant channels, parked:
   [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/parity_series_probe/_index|parity_series_probe]],
   [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/v_bridge_variation_family/_index|v_bridge_variation_family]],

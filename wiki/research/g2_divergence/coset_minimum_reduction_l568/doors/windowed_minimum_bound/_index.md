@@ -2,16 +2,16 @@
 name: research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound
 desc: |
   Open door (THE object): a lower-bound mechanism for windowed
-  coset minima at S-unit conductors -- the single missing object
-  of the reduction; one increment advances the deep horn, the
-  kernel-pointwise program, and the funnel at once. Extreme-value
-  terrain with no precedent of a win; what is missing is a
-  repulsion mechanism, not more structure.
+  coset minima at S-unit conductors -- the missing bound of L568's
+  conditional reduction, which reaches the deep horn, the
+  kernel-pointwise program, or the funnel only through an
+  inventory theorem no row supplies. Extreme-value terrain with no
+  precedent of a win; what is missing is a repulsion mechanism.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T20:29:40Z
+updated: 2026-10-07T22:33:04Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound
@@ -25,16 +25,22 @@ page — full-conductor consumption FIRES, with the guarded-fragment
 correction that travels with it (the ruling paragraphs at the foot).
 
 **The gap.** No row here or in the source registry lower-bounds
-any windowed coset minimum. Everything else about the object is
-settled: the statement shape is pinned (offset-windowed,
-chain-deduped, per-prime family, index-carrying, least chain
-heads only), the domain is recursive (the ladder transport law),
-and the consumers are wired -- the hover wall, the
-kernel-pointwise gap, the CARRY-DEEP residual via
+any windowed coset minimum. Nor is the rest of the object settled.
+The working statement shape (offset-windowed, chain-deduped,
+per-prime family, index-carrying, least chain heads) is the one the
+18-cell table pins, but the defect record of
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
+finds its uniqueness, the least-chain-head restriction and the
+recursive domain unproved (eight transitions and nine rungs are
+finite data), and L568's reduction is conditional on an inventory
+theorem no row supplies. The intended consumers -- the hover wall,
+the kernel-pointwise gap, the CARRY-DEEP residual via
 [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]],
 and [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s
-coset-coherence gap. What is missing is a repulsion mechanism:
-any theorem forcing windowed minima to grow.
+coset-coherence gap -- attach only through that inventory: L567 and
+L566 are conditional transfers. What is missing is a repulsion
+mechanism, any theorem forcing windowed minima to grow, and the
+inventory that carries it to the consumers.
 
 **Frontier: the family specification is fenced from three sides.** Any
 window family carrying the bound must be non-finitary and divergence-only —
@@ -75,11 +81,12 @@ death is recorded on this door with its brick, never re-walked.
 port is the sign/integrality bit of Δ = 2^A − 3^K at the wild places; this
 door's coordinate of it is the center gate itself — windowed ⟨2⟩-coset
 minima at S-unit conductors D = |2^A − 3^K|, where one lower-bound
-increment advances the deep funnel
+increment would reach the deep funnel
 ([[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]]), the
 kernel-pointwise program, and the CARRY residual
 ([[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]])
-simultaneously. The priority object under this coordinate is the
+only through the inventory theorem their conditional transfers assume;
+L567 asserts no all-three-program consequence without it. The priority object under this coordinate is the
 rung-transfer induction (the transport-recursion way-in below): an
 effective lower bound on the windowed minimum at conductor D_k derived
 from the bound at rung k−1 through the general ±3^b (D_{k−1})^{−1}⟨2⟩

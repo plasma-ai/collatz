@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T23:10:00Z
-updated: 2026-10-07T20:37:05Z
+updated: 2026-10-07T22:34:07Z
 ---
 
 # research/g2_divergence/zeta/realized_zeta_atomicity_l269/doors/operator_fredholm_promotion
@@ -39,12 +39,17 @@ Nothing analytic is lost in that reduction, so an operator
 build adds no information: whatever the determinant machinery would
 need is already visible as one arithmetic quantity, and its control
 beyond the proved elementary cutoff is (i) an equidistribution
-statement about the fixed-point family at 2-power levels
-A < j <= A log2 3, and (ii) in the scaling regime A >> L, a bound on
-landings from the near-critical cells |2^A - 3^k| < 3^k 2^{A-L-1} --
-the continued-fraction convergents of log2 3, i.e. Diophantine
-(linear-forms/convergent-gap) territory that this lane deliberately
-does not import per-word. A build would either stall at (i) or
+statement about the fixed-point family at the middle-range 2-power
+levels L < j < j*(A, L) (L440's cutoff, j*(A, L) ~ L + 1 + A log2 3),
+which contain the measured collapse point j ~ A + L, and (ii) once
+A is large relative to L, a bound on landings from the near-critical
+cells |2^A - 3^k| < 3^k 2^{A-L-1} -- where that condition binds
+(A - L - 1 negative enough) these are continued-fraction convergent
+cells of log2 3, i.e. Diophantine (linear-forms/convergent-gap)
+territory that this lane deliberately does not import per-word; for
+A >= L + 1, the scaling regime A >> L included, the condition admits
+every k with 3^k (1 + 2^{A-L-1}) > 2^A and no longer selects
+convergent cells. A build would either stall at (i) or
 smuggle (ii); both paths are judged dead. The door is dormant
 rather than walled because the assessment leaves specific, checkable
 revival conditions below -- the program is parked behind them, not
@@ -59,13 +64,15 @@ condition.
 
 1. A proved discrepancy/equidistribution theorem with power savings
    for the family {x_d(V) mod 2^j : V in {0, 1}^A} at levels
-   A < j <= A log2 3 -- this converts the *measured* sharp collapse
+   L < j < j*(A, L) -- this converts the *measured* sharp collapse
    of window landings at j ~ A + L into a theorem and licenses the
    determinant's truncation control directly.
 2. Convergent-gap bounds strong enough to bound the near-critical
-   cell inventory uniformly in A (the far-support cardinality); the
-   EF-reduction claim's support bound states exactly which cells
-   qualify.
+   cell inventory where the cell condition binds (the far-support
+   cardinality); the EF-reduction claim's support bound states
+   exactly which cells qualify, and for A >= L + 1 it admits every
+   k with 3^k (1 + 2^{A-L-1}) > 2^A, so there the far term needs a
+   bound beyond the cell inventory.
 3. A below-radius-one rigidity theorem for integer power series with
    ratio set {1/2} union (3, 4] -- a boundary statement that belongs
    to the generating-function lane (see

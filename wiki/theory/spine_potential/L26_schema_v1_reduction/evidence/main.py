@@ -14,7 +14,8 @@ What this checks
    exact Fractions, windows recomputed from (B1)): accepts a partial
    good class (1 mod 8, window [2], q = 4/5, threshold 5); rejects
    the all-ones class (coefficient negative); rejects an incomplete
-   partition; rejects q outside (0,1) and non-positive gauges.
+   partition; rejects q >= 1 (probed at q = 1 and 3/2) and a
+   non-positive gauge.
 4. Threshold exactness, both directions: on a deterministic grid of
    class/gauge/margin combinations that pass (C4), the obligation
    holds at sampled class members at and above N_c and fails at

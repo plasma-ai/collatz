@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:15:30Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/b2/tminus_cycle_exclusion_kill_l33/doors
@@ -17,10 +17,10 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g2_divergence/b2/tminus_cycle_exclusion_kill_l33/doors/untested_level_break/_index|untested_level_break/]]: Walled door: refute Lemma M by hunting a word-count break at
 depths or levels beyond the machine-checked range -- large k,
-j >= 2 with exotic offset tables, or offsets colliding mod 2^j.
+j >= 2 with exotic offset tables, or (Nd) images colliding mod 2^j.
 Walled by the proof's structure: the 2^j count is an induction
 uniform in k and j whose only hypothesis is (Nd), and the
-degenerate control (offsets colliding mod 4) confirms the break
+degenerate control ((Nd) images colliding mod 4) confirms the break
 happens exactly where (Nd) fails -- the hypothesis is sharp, not
 slack.
 

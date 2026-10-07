@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T11:48:33Z
-updated: 2026-10-02T20:48:14Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581/leads
@@ -22,8 +22,9 @@ targets — Z+ = 0 iff 3^{O_a} = -1 mod 2^{d_a} (impossible at
 depth >= 3: -1 is not in <3>), while the mirror's Z- = 0 iff
 3^{O_a} = +1 (the group identity, generic). The Z-FLOOR is
 plus-only by a proved group fact; the diagonal exposure statement
-is sign-blind — it walls routes but cannot supply the sign
-distinction a kill consuming L321's plus-only obstruction needs.
+is sign-blind — it walls routes but cannot by itself supply the
+sign distinction a kill consuming L321's plus-only obstruction
+needs.
 
 [[research/g2_divergence/div/supercritical_count_escape_l581/leads/christoffel_cell_extremals/_index|christoffel_cell_extremals/]]: Closed (refuted): crude formulation; Cell(V,W,N) was UNDEFINED as posed --
 three defensible finite models disagree on the extremum in 144 cells over

@@ -4,8 +4,9 @@
 Written fresh as an independent implementation: it shares no code with the
 derivation's driver `evidence/main.py` and imports nothing from the route's
 probe utility. Every table is rebuilt from the *stated arithmetic law* and
-compared against the *printed* tables in the derivation page `../../_index.md`
-(A2's matrix, T's terminal words).
+compared against the *printed* tables of the derivation page
+`../../derivation.md` (A2's matrix, T's terminal words), transcribed below as
+the constants PRINTED_A2 and PRINTED_T; the page itself is not read.
 
 Exit 0 means every named predicate V1--V7 passed and every mutation control
 flipped the predicate it was designed to flip.  All arithmetic is exact.

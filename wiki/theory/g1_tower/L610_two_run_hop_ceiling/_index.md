@@ -306,7 +306,7 @@ status: proved
 tier: 0
 depends_on: [L29, L328, L379, L591]
 created: 2026-07-30T06:40:00Z
-updated: 2026-10-07T20:10:20Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g1_tower/L610_two_run_hop_ceiling
@@ -314,10 +314,12 @@ updated: 2026-10-07T20:10:20Z
 [[theory/g1_tower/_index|..]]
 
 [[theory/g1_tower/L610_two_run_hop_ceiling/evidence/_index|evidence/]]: Runnable exact-arithmetic checks for the two-run hop ceiling: the
-certificate driver (envelope steps, fixpoint side conditions, linear
-form + slope, kappa = 1 endpoint bridge, negative controls, realized-hop
-control), the door-battery falsifier sweep with two mutation controls,
-and the third-implementation recheck (36 certificates).
+certificate driver (envelope steps, fixpoint side conditions, the
+linear point comparison at 9.5e13, the kappa = 1 eps bound at
+d = 10^100, negative controls, realized-hop control), the
+door-battery falsifier sweep with two mutation controls, and the
+third-implementation recheck (36 certificates, among them the
+9.4e13 point and slope steps and the kappa = 1 endpoint bridge).
 
 ***
 
@@ -389,9 +391,12 @@ controls firing 695,100/695,100 and 334,644/334,644
 A second runnable, `evidence/resolve_recheck.py` (the third
 implementation: independent log brackets, exact rationals), re-certifies
 the constants and adds the three closing certificates — the §3(b) slope
-step, the §5 endpoint bridge, and the supply-channel lead's universal
-threshold — 36/36, exit 0. Its two negative controls fire: the `7.5*10^13`
-line is directly refuted at `M = 3` (envelope's lower bracket exceeds
+step, the §5 endpoint bridge, and the supply-channel lead's share-floor
+threshold — 36/36, exit 0. The script calls the last universal, but it
+uses `eps <= 1.4e-8`, which is certified only for `d <= 10^100` (and
+`eps(d)` grows without bound in `log d`), so it holds on that range,
+the range (5.3) itself carries. Its two negative controls fire: the
+`7.5*10^13` line is directly refuted at `M = 3` (envelope's lower bracket exceeds
 `t log 3` just above the line), and `gamma = 5*10^11` fails the point
 comparison. Its `fixpoint_v_at_least_21` leg shares `main.py`'s
 upper-enclosure direction (`c1_hi`) and carries the same narrowed
@@ -422,14 +427,19 @@ certification note is narrowed to what the committed scripts certify
 under `evidence/verify/`, whose Leg A proves `log c_M >= 11` and shows
 the theorem itself still holds), and every L591-consuming display is
 restated as an explicit conditional on repaired L591(A.4)/(C.2)/(C.3),
-read live at that row. The row stays proved, tier 0, as repaired; no
-post-repair re-verification of this row is recorded on this card, and
-the batch pass over L610–L613 with L591's repaired clauses remains an
-open obligation. Statement-fidelity pass run: every quantifier,
-hypothesis, and constant in the repaired statement traced to its proof
-or evidence line; no orphan claims. The statement's glosses "tier 1 —
-read live" on L328 in §2 and "L328, tier 1, read live" in §6 match the
-live ledger again: L328 read tier 0 from 2026-09-17, when it was lowered,
+read live at that row. The row stays proved, tier 0, as repaired. The
+batch post-repair pass over L591 and L610–L613 ran on the cards pinned
+on 2026-07-30T23:11:06Z (L611's card records it); the report filed
+under L611's `evidence/verify/refutation_review/report.md` keeps only
+its verdict words on this row, refuted-as-stated, with the findings
+reduced away, and no record of that verdict is retained on this card or
+under `evidence/`, so it confers nothing here, its defect is not known
+on this card, and a post-repair re-verification of this row remains
+open (sentence corrected 2026-10-07). Statement-fidelity pass run:
+every quantifier, hypothesis, and constant in the repaired statement
+traced to its proof or evidence line; no orphan claims. The statement's
+glosses "tier 1 — read live" on L328 in §2 and "L328, tier 1, read
+live" in §6 match the live ledger again: L328 read tier 0 from 2026-09-17, when it was lowered,
 until the record filed on 2026-09-18 under
 `evidence/verify/refutation_review/` on its own card returned it to tier 1.
 On 2026-10-07 the statement's §3(b) closing clause was corrected from
@@ -464,18 +474,21 @@ certificate. No novelty assertion is made.
   certify; every L591-consuming display an explicit conditional on
   repaired L591(A.4)/(C.2)/(C.3); the pass's keeper harness adopted
   under evidence/verify/.
-- [ ] The batch post-repair re-verification of the repaired row (tier
-  gate; the pre-repair card's pass returned refuted-as-stated on the
-  certification note and the L591 dependency edge — the mathematics
-  survived it conditional on L591's repaired clauses).
+- [ ] A post-repair re-verification of the repaired row with a retained
+  record (tier gate; the pre-repair card's pass returned
+  refuted-as-stated on the certification note and the L591 dependency
+  edge — the mathematics survived it conditional on L591's repaired
+  clauses; the batch post-repair pass's verdict on this row,
+  refuted-as-stated, survives only as verdict words in L611's filed
+  report).
 - [ ] Position on L427's `bounded_type_hop_ceiling` route once the
   sharpened route text lands.
 - [ ] The open half: WHEN low landings occur. Nothing here touches it.
 
 **Next:**
 
-1. The re-verification pass on the repaired row (batched with the
-   batch's repaired rows: L611, L612, L613, and L591's repaired
-   clauses).
+1. A post-repair re-verification of this row with a retained record
+   (L611 passed its own post-repair review and is tier 1; the batch's
+   other repaired rows are L612, L613, and L591's repaired clauses).
 2. The recurrence question, which is the door's injection (b) and is not
    advanced by this card.

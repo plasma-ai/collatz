@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:10:00Z
-updated: 2026-10-07T20:37:48Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch
@@ -27,8 +27,9 @@ control, T-word complexities), the h_0/c_* rational enclosure,
 and the block parser (exhaustive, firing 3-letter mutation) —
 exact arithmetic; and the greedy floor normal form and
 rotation-language stabilization, a finite high-precision
-diagnostic (firing wrong-slope mutation). main.py runs all four;
-exit 0; ~15 s.
+diagnostic (firing wrong-slope mutation). main.py runs all four
+(~15 s) and requires exit 0, which it does not reach while the band
+probe's recomputed anchor counts at 32/64/128 differ from the record.
 
 ***
 

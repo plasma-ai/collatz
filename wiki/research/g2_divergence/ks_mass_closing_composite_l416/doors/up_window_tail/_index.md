@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T21:08:05Z
+updated: 2026-10-07T22:33:06Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l416/doors/up_window_tail
@@ -28,9 +28,10 @@ and called the closing a bounded extension, while L565's defect record
 **The gap.** The far-band cap's exact-integer certificate range is
 j in [994, 100000]
 ([[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]](i),
-author-recorded, no proof filed here); the wedge kill
+an open row quoted at author-recorded standing, no proof filed here); the
+wedge kill
 ([[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]],
-author-recorded) covers corridor down-windows at all j >= 2311 on
+likewise open) records corridor down-windows at all j >= 2311 on
 exact-integer closure. What remains is the beyond-threshold UP-exit
 windows past j = 100000, financed only by the analytic per-level law
 ~2^{0.9502 j} (recorded as derived four ways in the source record, but

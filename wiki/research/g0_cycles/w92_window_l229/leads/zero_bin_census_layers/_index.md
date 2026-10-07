@@ -2,7 +2,7 @@
 name: research/g0_cycles/w92_window_l229/leads/zero_bin_census_layers
 desc: |-
   Open lead: the automaton and census layers the zero_bin_automaton
-  door lacked now exist. L59's group-ring DP is the door's per-prime
+  door lacked exist. L59's group-ring DP is the door's per-prime
   zero-bin machine, L85's coset itinerary a free product-automaton
   factor, L91 the decider discipline for NFA-presented families, L69
   the exact rate at which the full Terras coding relation resists
@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:51:47Z
+updated: 2026-10-07T22:28:54Z
 ---
 
 # research/g0_cycles/w92_window_l229/leads/zero_bin_census_layers
@@ -33,7 +33,7 @@ built]] -- and through it the
 [[research/g0_cycles/w92_window_l229/doors/m92_residue/_index|(M92)/(M92+)
 residue target, whose integrality condition lives purely at the wild
 primes p >= 5 of Delta]]. The observation: the layers the door was
-shelved for missing now exist in the corpus -- in this area's own
+shelved for missing exist in the corpus -- in this area's own
 counting stratum and in models_computation -- and none of L59,
 L85, L91, L69 is cited on the claim's own pages or doors; outside
 the leads pen the door and the machines it needs are mutually

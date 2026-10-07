@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:48:04Z
-updated: 2026-10-07T21:23:29Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g1_tower/u1_residual_collapse_l377/doors
@@ -32,7 +32,7 @@ target, with a forced climb toll on the segment maximum.
 
 [[research/g1_tower/u1_residual_collapse_l377/doors/s2_depth_taxed/_index|s2_depth_taxed/]]: Open approach: kill the depth-taxed census rows (307 at the 2^71
 floor) — each realizable only from a start anchor of forced depth
-d_A > tax, i.e. x_0 >= 2^{1+tax} with taxes up to ~O bits — by
+d_A > tax, i.e. x_0 >= 2^{1+tax} - 1 with taxes up to ~O bits — by
 showing such deep anchors are unreachable, or by any orbit-value
 ceiling 2^{71+tax}.
 

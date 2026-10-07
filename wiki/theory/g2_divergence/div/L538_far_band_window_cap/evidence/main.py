@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact constant shadows for source-registry row L383.
+"""Exact constant shadows for claim L538 (the far-band window cap).
 
 This program proves with exact rational arithmetic and dyadic-block inductions:
 

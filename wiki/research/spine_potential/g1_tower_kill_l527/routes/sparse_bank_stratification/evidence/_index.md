@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T04:35:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-07T22:34:53Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/sparse_bank_stratification/evidence
@@ -31,9 +31,11 @@ exits 0 and prints the report):
   published conjugacy's.
 - **PROBE 2 — v_3-records on sparse banks.** Records of
   `v_3(m'·2^A − (2^g − 1))` over `1 ≤ g ≤ 12`, `A ≤ 1500`,
-  `m' ∈ {1, 3, 5, 9, 17, 257, 65537}`: maxima 8–9 (tracking `≈ 2·ln A`)
-  against the demand's needed `d ≈ 0.63·A` (hundreds) — the daylight
-  the strata live in. Short-sparse banks only; the tall-sparse corner
+  `m' ∈ {1, 3, 5, 9, 17, 257, 65537}`: maxima 8–9, about `log_3` of the
+  17,922 `(g, A)` pairs tried per `m'` and below `2·ln 1500 ≈ 14.6`
+  (`probe.py` prints `4·ln A` at the record as a loose `O(log A)`
+  comparator), against the demand's needed `d ≈ 0.63·A` (hundreds) —
+  the daylight the strata live in. Short-sparse banks only; the tall-sparse corner
   is the route's named ineffective residue.
 - **PROBE 3 — the digit split.** On the separated face
   `2^g − 1 < 3^d`: `s_2(B) = s_2(m')` and

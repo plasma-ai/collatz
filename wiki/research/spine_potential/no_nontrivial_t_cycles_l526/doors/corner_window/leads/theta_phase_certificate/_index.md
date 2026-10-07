@@ -14,7 +14,7 @@ sources: []
 research_state: closed
 review_status: needs_update
 created: 2026-07-31T16:02:27Z
-updated: 2026-10-07T20:45:03Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate
@@ -22,12 +22,14 @@ updated: 2026-10-07T20:45:03Z
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/_index|..]]
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/evidence/_index|evidence/]]: Self-contained stdlib evidence for the theta_phase_certificate lead:
-main.py recomputes every number the page states — the 57-state
-alphabet from both presentations, the certified least cyclic gap,
-the 1,653 pair-prefix queries with zero candidates, the exact
-rational aggregate closed at s = 1/2 and s = 9/20 by the trivial
-support bound alone, and the normal-form inclusion — with
-planted-hit and inhabited-twin controls. Exits 0 only if all six
+main.py recomputes the certificate numbers — the 57-state alphabet
+from both presentations, the certified least cyclic gap, the 1,653
+pair-prefix queries with zero candidates, the exact rational
+aggregate closed at s = 1/2 and s = 9/20 by the trivial support
+bound alone, and the normal-form inclusion — with planted-hit and
+inhabited-twin controls. It does not test the dual phase sign or
+recompute the tight bound, the thresholds, the overlap maxima, the
+6.44 mean or the 4,000-frequency table. Exits 0 only if all six
 parts pass.
 
 ***
@@ -42,9 +44,12 @@ REFUTED-AS-STATED at the dual-expansion identity.** Under
 this page's own conventions the exact expansion forces `e(+kt/P)`; the filed
 RHS with `e(−kt/P)` is `Q(−t)`, witnessed at `t = 2147977` (one triple in
 `t+{1..W}`, none in `−t+{1..W}`, so `Q(t) ≥ 1` while the filed RHS is
-`≤ 0.9558… < 1` by the page's own majorant). Also: `h_3` counts triples with
-multiplicity (32,509) vs 31,998 distinct residues — the set-vs-multiset
-convention must be stated. The independent verification report is retained at
+`≤ 0.9558… < 1` by the page's own majorant). Also: `h_3` counts the
+unrestricted relaxation's triples with multiplicity (32,509) vs its 31,998
+distinct residues — the set-vs-multiset convention must be stated. (The
+admissible support is a smaller set: 32,444 configurations with 31,939
+distinct residues, the count used below.) The independent verification report
+is retained at
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|the verification report of record]],
 and the witness is re-derivable there from that pass's preserved leg
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/theta_phase_certificate/verify_theta_phase_certificate.py|verify_theta_phase_certificate.py]]
@@ -260,6 +265,7 @@ modulus 139, coefficient 80, exhaustively over all \(\binom53\binom64=150\) pair
 It does not test the dual phase sign, and it does not recompute the tight
 bound \(0.955733\ldots\) or the 1,729/1,730, 3,091/3,092 and 0.4588 thresholds
 (all re-derived in the verification report's preserved leg), the maximum-overlap
-counts, the mean 6.44 or the 4,000-frequency table; the evidence folder's
-description, which says every number on this page is recomputed, overstates
-(verification report, Subject 3).
+counts, the mean 6.44 or the 4,000-frequency table. The evidence folder's
+description and `main.py`'s docstring said every number on this page is
+recomputed, an overstatement (verification report, Subject 3); both were
+corrected on 2026-10-07 to list these exclusions.

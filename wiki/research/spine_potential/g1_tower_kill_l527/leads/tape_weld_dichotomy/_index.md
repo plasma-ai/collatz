@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T13:27:09Z
-updated: 2026-10-07T20:43:57Z
+updated: 2026-10-07T22:36:10Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy
@@ -33,14 +33,19 @@ a seven-mutation scratch-copy audit.
 
 **Status: open; tier 0 throughout.** Nothing on this page asserts a tier
 the tree can warrant beyond author-recorded standing. It records an
-obstruction with its kill tests, not a promotion.
+obstruction with its kill tests, not a promotion. On 2026-10-07 clause (f)
+and the band-vacuity section were corrected from calling the FLOOR branch
+dead to its scoped obstruction record, which leaves that branch open, and
+the first ruling's paragraph was corrected to attribute the preserved
+`evidence/verify/` legs to the second verification.
 
 ## Independent verification record
 
 **Candidate verdict: refuted-as-stated on the frozen surface as of
 2026-07-30T13:55:32Z.** The fresh-context ruling is recorded in the
-report of 2026-07-30T17:16:25Z; the verifier's leg and its candidate
-record are preserved at `evidence/verify/`. The verifier worked in
+report of 2026-07-30T17:16:25Z; the legs and candidate records preserved
+at `evidence/verify/` belong to the second verification and its repair
+verdict below, not to this ruling. The verifier worked in
 isolation from the author, with no shared channel, and read committed
 bytes only.
 
@@ -57,8 +62,8 @@ Terras--Everett--Lagarias prefix-residue bijection; L600 is context, not a
 premise. Clause (g) is conditional on L601's named positionality inventory
 and does not treat that tier-0 row as independently warranted.
 
-Two post-report corrections are disclosed. The FLOOR obituary
-cross-reference inside clause (f) postdates the assessed surface as of
+Two post-report corrections are disclosed. The FLOOR cross-reference
+inside clause (f) postdates the assessed surface as of
 2026-07-30T13:55:32Z (the report never saw that sentence); its narrowed
 restatement below is author judgment, not report authority. And the
 report retained the band-run obstruction within its stated fence, but a
@@ -166,9 +171,10 @@ prefix, and membership in `{1}` is exactly the nonconstant predicate
 
 **(f) Honest surviving scope.** Tail-fed rules remain a licensed
 non-finite-window route, but (a)--(d) do not force every informative rule to
-read the tail. The growth/analytic tail-fed branch (L683's FLOOR) is dead
-with its obstruction recorded at
-[[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument]]:
+read the tail. The growth/analytic tail-fed branch (L683's FLOOR) carries
+a scoped obstruction record at
+[[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument]],
+which does not close that branch:
 the FLOOR-narrowed class still realizes every prefix (washout), the
 residual statement is equivalent to L527 itself, and the
 natural-partial-sum and levelwise-cylinder comparisons are sterile at
@@ -408,10 +414,11 @@ TIF\*(w) outright. So establishing it on the `DIV* ∧ H1` class would
 prove L527, and failing to establish it costs nothing — the band route
 is a **restatement of L527 in coset language, not a reduction of L527 to
 L568's `(MISSING)` bound**. That is the same disease the growth/analytic
-branch died of on the sibling obituary
+branch's residual statement carries on the sibling obstruction record
 [[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument]]
 ("the residual statement is equivalent to L527 itself"): two independent
-branches of clause (f), one verdict. Three consequences:
+branches of clause (f), one verdict on their residual statements, with
+that record's approximation-quality route still open. Three consequences:
 
 - **No bound valid outside a null set can supply the hypothesis.**
   Candidates form a countable — hence Haar-null and zero-density — set

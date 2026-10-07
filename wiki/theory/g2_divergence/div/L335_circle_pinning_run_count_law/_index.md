@@ -129,7 +129,7 @@ depends_on:
   - L329
   - L330
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T22:04:21Z
+updated: 2026-10-07T22:41:51Z
 ---
 
 # theory/g2_divergence/div/L335_circle_pinning_run_count_law
@@ -209,7 +209,8 @@ own page. And the kernel form of the run-count law
 (the all-windows rebuild of this law, superseding-by-improvement
 the (c)/(d)/(e) constants from L ~ 0.6309 j on while eliminating
 the W-machinery of (b) from the law's proof; below that threshold
-(c) here remains the smaller bound -- consumers cite the minimum)
+(c) here is not the smaller bound at every j -- at j = 122, L = 78 it
+gives 206 against L348's cover of 156 -- so consumers cite the minimum)
 is filed. Neither claim is consumed by this one.
 L348's sweep-instrument conditionality on (b) is recorded
 on its own page (law vs instrument).

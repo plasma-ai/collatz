@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T19:20:22Z
+updated: 2026-10-07T22:28:38Z
 ---
 
 # Barina (2020): Convergence verification of the Collatz problem
@@ -119,16 +119,20 @@ historical extraction.
 
 [[../wiki/theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4's literature paragraph]]
 links the historical result page and keeps its $2^{71}$ hypothesis on the later
-publication. Three W92* cards link this card for the provenance of their
-hypothesis C2, the floor $X_0=2^{71}-1$:
-[[../wiki/theory/g0_cycles/L227_w92_cor5_population/_index|L227]],
+publication. Of the W92* cards whose hypothesis C2 is the floor
+$X_0=2^{71}-1$,
+[[../wiki/theory/g0_cycles/L227_w92_cor5_population/_index|L227]] links this
+card for C2's computational provenance and places the $2^{71}$ figure on the
+2025 publication, while
 [[../wiki/theory/g0_cycles/L229_w92_window/_index|L229]] and
-[[../wiki/theory/g0_cycles/L230_w92_closing_price/_index|L230]]. This paper
-supplies no such floor; the $2^{71}$ figure is the 2025 card's.
+[[../wiki/theory/g0_cycles/L230_w92_closing_price/_index|L230]] link only the
+2025 card. This paper supplies no such floor; the $2^{71}$ figure is the 2025
+card's.
 [[../wiki/theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]] states its
-floor as every $n\le 2^{68}$ reaching 1 under $C$, attributed to this paper,
-which is stronger than the strict range below $2^{68}$ (L9's standing records
-the gap), and
+floor as every $n\le 2^{68}$ reaching 1 under $C$: it attributes to this paper
+only the strict-range descent report of pages 6-7 and states itself the two
+bridging steps to the inclusive endpoint (strong induction below $2^{68}$, and
+68 halvings at $2^{68}$), and
 [[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83]]
 consumes that floor through L9. These consumer claims and
 their proof chains are not covered by this reading, and none acquires a

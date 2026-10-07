@@ -64,7 +64,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T20:40:00Z
-updated: 2026-10-07T20:01:14Z
+updated: 2026-10-07T22:43:59Z
 ---
 
 # theory/wall/wallk/L157_consumption_necessity_cells
@@ -105,7 +105,9 @@ computable sign-blindly is which side of the fiber pair the witness
 inhabits. Downstream,
 [[theory/wall/wallk/L158_two_adic_datum_entailed/_index|L158]] reads this
 frame at the 2-adic datum (its Catalan face is the integrality face
-of exactly these cells), and the engine-blindness rows
+of the |D| = 1 cells, among the witness cells only (1, 1) and
+(2, 3); the witness cell (7, 11) and the lap multiples lie off it),
+and the engine-blindness rows
 ([[theory/wall/wallk/L144_ancestry_rate_recomputation/_index|L144]],
 [[theory/wall/wallk/L145_engine_sign_blindness/_index|L145]] (refuted as
 stated; its true legs stand as L182),

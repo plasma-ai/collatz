@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:09:18Z
-updated: 2026-10-07T20:44:17Z
+updated: 2026-10-07T22:45:16Z
 ---
 
 # Proof of L262 (the slack-frontier law)
@@ -144,8 +144,12 @@ inherits the irregular growth of the beater-entry minimum
 5, 9, 10, 11, 13, 16, 18), minus the rung price s per rung; no
 monotone profile fits the executed increments. This is a theorem
 against extrapolation: the frontier is governed by cheapest-spine
-growth, which is irregular in-window, and its asymptotic fate is
-exactly the open spine-growth question recorded on the door.
+growth, which is irregular in-window. Beyond the window the spine
+entry is a lower bound for E_fail at both signs (Section 4's no-holes
+direction needs only the absence of a beater), and the frontier
+equals it wherever the strict undercut persists, which Section 4
+certifies only in-window; the asymptotic fate is the open
+spine-growth question recorded on the door, in that scope.
 
 ## 7. Sign face and corroboration
 

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T20:29:54Z
+updated: 2026-10-07T22:33:21Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count
@@ -26,7 +26,10 @@ updated: 2026-10-07T20:29:54Z
 **Status: open.** Published counts:
 [[../library/garaev_2018_steklov/_index|Garaev]] and Cilleruelo-Garaev subgroup-interval estimates,
 Bourgain-Konyagin-Shparlinski multiplicative translates in residue
-rings, Heath-Brown-Konyagin via Stepanov's method, Shkredov energy
+rings (their 2008 IMRN paper, Art. ID rnn 090, which no library card
+holds; not the held 2012 mod-p
+[[../library/bourgain_konyagin_shparlinski_2012_cosets_small_subgroups/_index|cosets paper]]),
+Heath-Brown-Konyagin via Stepanov's method, Shkredov energy
 refinements -- upper bounds on the number of coset elements below y,
 nontrivial once the order of 2 mod D is a power of D (author-recorded
 at computed rungs: ord ~ D^0.84 and D^0.89, subgroup index 4). Only

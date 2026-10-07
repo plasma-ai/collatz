@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof
 desc: |
-  Proof of L172 (Lemma A + C1-C3): Fatou's lemma gives an integer
+  Proof of L172 (Lemma A + C1-C3): Fatou's normalization gives an integer
   linear recurrence, mod-2 pigeonhole makes the parity word
   eventually periodic, the period-composite affine return map has
   e >= 1 halvings, and the 2-adic valuation escape pins the
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-07T22:41:14Z
 ---
 
 # theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof
@@ -42,11 +42,15 @@ with Q != 0); for a series of positive radius the readings coincide.
 
 **Step 1 (Fatou 1906).** A power series with integer coefficients
 that is a rational function equals P(z)/Q(z) with P, Q in Z[z]
-coprime and Q(0) = 1. [Published theorem: P. Fatou, Series
-trigonometriques et series de Taylor, Acta Math. 30 (1906); modern
-references: Everest-van der Poorten-Shparlinski-Ward, Recurrence
-Sequences, AMS 2003, or van der Poorten 1989. Cited, not
-re-derived.]
+coprime and Q(0) = 1. [Published result:
+[[../library/fatou_1906_series_trigonometriques/integer_coefficients_lemma|P. Fatou,
+Series trigonometriques et series de Taylor, Acta Math. 30 (1906),
+pp. 369-370]], where the normalization is an unnumbered step of the
+determination of the rational series with integer coefficients and
+radius one; its congruence argument does not use the radius, and the
+general form is a reading of that argument. Modern references state it
+generally: Everest-van der Poorten-Shparlinski-Ward, Recurrence
+Sequences, AMS 2003, or van der Poorten 1989. Cited, not re-derived.]
 
 **Step 2 (integer linear recurrence, leading coefficient 1).** Write
 Q(z) = 1 + q_1 z + ... + q_d z^d (q_i in Z, d >= 0) and N = deg P.
@@ -214,15 +218,16 @@ Bell-Lagarias, "3x+1 inverse orbit generating functions almost always have
 natural boundaries", Acta Arithmetica 170 (2015), no. 2, 101-120
 (arXiv:1408.6884; library copy:
 [[../library/bell_lagarias_2014_genfun_natural_boundaries/bell_lagarias_2014_genfun_natural_boundaries.pdf|Bell-Lagarias
-2015]]), Section 7 "Concluding remarks", discussing the Berg-Meinardus forward
-orbit generating functions h_{k,n}(w) = sum_{m>=0} T_k^m(n) w^m (their (7.2);
-T-norm; k = +-1 mod 6):
+2015]]), Section 7 "Concluding remarks", discussing the forward orbit
+generating functions h_{k,n}(w) = sum_{m>=0} T_k^m(n) w^m (their (7.2), which
+Berg and Meinardus introduced for k = 1; T-norm; the open problem is posed for
+given T_k, k = +-1 mod 6):
 
 > "These power series have integer coefficients, but their radii of
 > convergence are not known in general. For given T_k and starting
 > value n >= 1, if the forward orbit of n is eventually periodic
 > then the power series for h_{k,n}(w) will converge on {|w| < 1}
-> and h_{k,m}(w) will be a rational function of w. In particular if
+> and h_{k,m}(w) [sic] will be a rational function of w. In particular if
 > the 3x+1 Conjecture is true, then all h_{1,n}(w) will be rational
 > functions. In the remaining case that the forward orbit O_k^+(n)
 > is a divergent trajectory, Berg and Meinardus only assert that the
@@ -265,14 +270,15 @@ Fatou).
 
 ## Attribution and prior art
 
-- The object F_n / h_{k,n} is **Berg-Meinardus's**: [[../library/berg_meinardus_1994_functional_equations/_index|L. Berg and G.
+- The object F_n / h_{k,n} is **Berg-Meinardus's** at k = 1: [[../library/berg_meinardus_1994_functional_equations/_index|L. Berg and G.
   Meinardus, "Functional equations connected with the Collatz
   problem", Results in Mathematics 25 (1994), 1-12 (card claims checked)]],
   introduced the
   forward orbit generating functions (T-norm), the m-th-iterate
   generating functions, the bivariate F(z, w), and the functional
   equations; see also Berg-Meinardus, Rostock. Math. Kolloq. 48
-  (1995), 11-18. This claim adds no new object; it is a new
+  (1995), 11-18. Bell-Lagarias write h_{k,n} for every T_k with
+  k = +-1 (mod 6). This claim adds no new object; it is a new
   statement ABOUT their object. The radius >= 2/3 assertion for
   divergent T-norm series quoted in the Bell-Lagarias passage is
   Berg-Meinardus's.
@@ -283,15 +289,24 @@ Fatou).
   return map and the 2-adic escape) is close in spirit to known arguments in the
   2-adic 3x+1 literature around Lagarias's periodicity conjecture (cf. Lagarias
   1985; Lagarias, Acta Arith. 56 (1990); Bernstein-Lagarias 1996; Wirsching, LNM
-  1681). A citable prior statement of essentially the Steps-4-6 half is reported
-  at Lagarias, Acta Arith. 56 (1990), Cor. 2.1b together with the dichotomy
-  stated on p. 37 (the periodic-point formula going back to
+  1681). A citable prior statement of essentially the Steps-4-6 half, for the
+  3x+1 function T (a = 3, k = 1, sigma = 1) on the rationals with odd
+  denominator and so on the integers, is
+  [[../library/lagarias_1990_rational_cycles/_index|Lagarias, Acta Arith. 56
+  (1990) (card claims checked)]], Cor. 2.1b (p. 38), "Any divergent trajectory
+  must have an aperiodic parity sequence", together with the p. 37 statement
+  that "any trajectory is either eventually periodic or divergent" (the
+  periodic-point formula, Theorem 2.1 there, going back to
   [[../library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Bohm-Sontacchi 1978 (card claims checked)]];
-  corroborated by Bernstein-Lagarias 1996, pp. 2-3); this tree has not yet
-  re-verified that citation against the paper -- the open door
+  corroborated by Bernstein-Lagarias 1996, pp. 2-3); both statements were read
+  against the held scan on 2026-10-07, and the corollary's proof, which rests
+  on the injectivity of the parity-sequence map proved in that paper's
+  reference [10], was not verified. The (a, k, sigma)-uniform form of Steps 4-6
+  is not stated there. The open door
   [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior_art_positioning]]
-  tracks it. The content claimed as new is therefore the FRONT half --
-  rationality of F_n => the parity word is eventually periodic (Steps 1-3) --
+  keeps the post-2015 resolution sweep. The content claimed as new is
+  therefore the FRONT half -- rationality of F_n => the parity word is
+  eventually periodic (Steps 1-3) --
   plus the assembly; this is consistent with Bell-Lagarias citing Lagarias 1990
   and still calling the sec.-7 problem open in 2015. The lemma and its
   Bell-Lagarias consequence are unaffected by where the novelty line falls.

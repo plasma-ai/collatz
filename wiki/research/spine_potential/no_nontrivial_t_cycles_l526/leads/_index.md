@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads
@@ -180,8 +180,9 @@ Tier-0 ladder material.
 affine shadow, F_2 inside CT_{2,3}(Z) -- but not where G_T =
 <a, b, c> itself sits on the Tarski line, and the design law's
 bite on the D3 Schreier demand turns on exactly that. Piecewise
-translations of a Cantor set are the habitat of Juschenko-Monod
-extensive amenability, so "amenable or paradoxical, for the
+translations of a Cantor set are the habitat of the Juschenko-Monod
+amenability method, named extensive amenability by Juschenko, Matte
+Bon, Monod and de la Salle, so "amenable or paradoxical, for the
 three-involution group itself" is a well-posed first probe with
 named machinery on both sides.
 
@@ -239,13 +240,15 @@ future positive argument may choose one AP to its liking. No
 corpus consumer yet; twin-transports verbatim (consumes nothing).
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/no_bounded_term_reduction/_index|no_bounded_term_reduction/]]: Closed (refuted): no bounded-term reduction of the m-block closure equation
-exists. Content-freeness blocks rescaling, wrap quantization blocks
-recentering, multiplicative independence of 2 and 3 conserves the
-monomial count, and x is word-determined — so "absorb the rest into
-x" and every fixed-term-count normal form fails structurally.
-Fences proposals feeding the m-block demand to fixed-arity
-machinery. Reopen only with an explicit term-count-reducing
-identity checked at a toy cell.
+by rescaling, recentering or absorption into x. Content-freeness
+blocks rescaling, wrap quantization blocks recentering, and x is
+word-determined, so "absorb the rest into x" fails; multiplicative
+independence of 2 and 3 keeps distinct block monomials distinct but
+does not prevent additive merging (3^k + 2*3^k = 3^(k+1)), so normal
+forms that merge terms by carries are not excluded. Fences
+proposals feeding the m-block demand to fixed-arity machinery.
+Reopen only with an explicit term-count-reducing identity checked
+at a toy cell.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/no_conjugation_wall/_index|no_conjugation_wall/]]: Closed (refuted): the classical vanishing-sum shelf does not transport to
 (Z/Delta)^x at unknown factorization. Every classical closer of
@@ -458,9 +461,11 @@ condition -- reading the cycle kill as
 trivial non-root isotropy of the +1 germ groupoid, with the three
 -1 relations as the pinned separating dataset. The Tarski-side
 literature lead is open: it poses where G_T itself sits on the
-Tarski line, with Juschenko-Monod extensive amenability as the
-named machinery. The odometer full-group boundary literature lead
-is open: Juschenko-Monod certifies the multiplier-1
+Tarski line, with the Juschenko-Monod amenability method (named
+extensive amenability by Juschenko, Matte Bon, Monod and de la Salle)
+as the named machinery. The odometer full-group boundary literature
+lead is open: Juschenko-Monod's Theorem A, through the lead's own
+odometer embedding, makes the multiplier-1
 piecewise-translation stratum amenable, so paradox enters
 CT_{2,3}(Z) only with nontrivial multipliers. The one-object
 reduction is open: it types the recorded

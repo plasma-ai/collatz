@@ -20,7 +20,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T00:39:57Z
-updated: 2026-10-07T20:44:58Z
+updated: 2026-10-07T22:35:38Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/novelty_pass_mn_family
@@ -126,9 +126,9 @@ unread in bulk; ensemble genre, low risk); the Lopez–Stoll follow-ups
 (fixed-point/pseudoperiodicity, low risk); non-indexed venues and
 non-English literature. A forward-citation sweep of Dubickas 2009
 (six citing works) surfaced no above-`κ` exclusion; the one
-above-`κ` complexity movement in print is Stephan 2026 — a PROOF of superlinear
-complexity for a boundary word (wall side, not exclusion), via the
-Subspace Theorem. The paper is carded at
+above-`κ` complexity movement located is Stephan 2026, an unrefereed arXiv
+preprint that claims a proof of superlinear complexity for a boundary word
+(wall side, not exclusion), via the Subspace Theorem. The paper is carded at
 [[../library/stephan_2026_steering_word_complexity/_index|Stephan (2026)]]
 (arXiv v2, unrefereed) with
 [[../library/stephan_2026_steering_word_complexity/theorem_1_1|Theorem 1.1]]
@@ -151,5 +151,6 @@ inside the supply class remains conditional on the filed exclusion law.
 The remaining source exposures could revise the novelty verdicts for that
 reach, the address-local firing geometry, or the entropy-indexed dichotomy.
 Dubickas 2009 is the published mechanism contact; bare uncountability is
-not claimed as novel. Provisional research and claim recording retain these
+not claimed as novel. No library card holds Dubickas 2009, so its statements
+and locators above are as this lead read them, unchecked against a held copy. Provisional research and claim recording retain these
 qualifications.

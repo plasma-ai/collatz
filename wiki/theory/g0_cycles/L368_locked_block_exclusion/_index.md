@@ -45,7 +45,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T20:20:00Z
-updated: 2026-10-07T20:08:47Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # theory/g0_cycles/L368_locked_block_exclusion
@@ -66,7 +66,7 @@ word combinatorics with all-rotation coprimality and the twin
 loophole exactly located, the Catalan endgame, direct in-block
 inventories, the circle-map lemma stack, the lock census at the
 death blocks j = 2..13, and frontier corroboration at the
-recorded exact-grade lock parameters (quick ~ 0.4 s; full ~ 2
+recorded exact-grade lock parameters (quick ~ 5 s; full ~ 2-6
 min).
 
 ***
@@ -140,7 +140,10 @@ locks j = 18, 20, 23 to j = 17, 18, 19, 20, 23, adding j = 17 (q = 314,323) and
 j = 19 (q = 739,597) per [_proof.md](_proof.md) sec 12 and the evidence's
 FRONTIER table. On 2026-10-07 the proof's sec 4(d) was corrected to read that
 l divides 3^{q-2} 2^{E_0 + 1} = 2 * 3^{q-2} (step (c) at k = 0) in place of
-3^{q-2} 2^{E_1 + 1}; the conclusion l in {2, 3} is unchanged.
+3^{q-2} 2^{E_1 + 1}; the conclusion l in {2, 3} is unchanged. The death
+depth kd of item (iv) and the recorded frontier index k* of
+[_proof.md](_proof.md) sec 12 differ by one: k* = kd + 1, so the period is
+q = kd + 2 = k* + 1 (the convention of the evidence's lock table).
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the exclusion front: the unconditional,

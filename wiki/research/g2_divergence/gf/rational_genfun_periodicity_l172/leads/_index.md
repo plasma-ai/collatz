@@ -12,7 +12,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads
@@ -39,7 +39,7 @@ uniform (a, k, sigma) back half exceeds the prior art in scope.
 Sec.-7 sweep re-run: negative.
 
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lane_hardening_pass/_index|lane_hardening_pass/]]: Open lead: four recorded links compose so one absorption pass
-hardens the whole gf lane. The verified Lagarias-1990 reading
+hardens the whole gf lane. The checked Lagarias-1990 reading
 plus L260's tier-0 anchor reduce the entry claim's only open
 door to its sweep-refresh task; the vdP-Shparlinski/Szego
 reading upgrades the divergence signature to non-holonomic,
@@ -53,7 +53,7 @@ D-finite power series with coefficients from a finite set is
 rational (van der Poorten-Shparlinski 1996, quoted as Thm 1.2 in
 Bell-Chen 2017); pi_n has {0,1} coefficients, so the probe
 door's iff chain gains a holonomic leg with no new gate, radius
-exactly 1, no D2 split. Carlson 1921 scopes mt2's Rubel gate to
+1 unless pi_n is a polynomial, no D2 split. Carlson 1921 scopes mt2's Rubel gate to
 the D2 stratum. Only van der Poorten-Shparlinski 1996 is held.
 
 ***

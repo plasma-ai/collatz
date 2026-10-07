@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:55:00Z
-updated: 2026-10-07T19:52:19Z
+updated: 2026-10-07T22:39:57Z
 ---
 
 # theory/g2_divergence/c2/L132_rd_entailment_elimination/_proof
@@ -135,8 +135,8 @@ element count is at most the tuple count (floor(B/2) + 1)^d. QED
 ## 4. What the class now provably remembers, and what R-d becomes
 
 With the corollary, the R1-internal per-depth base is
-d + floor(log2 x)/2 + 1 against the true tree's
-(d + floor(log2 x))/2 + 4
+d + floor(floor(log2 x)/2) + 1 against the true tree's
+floor((d + floor(log2 x))/2) + 4
 ([[theory/g2_divergence/c1/L56_anchored_ray_family/_index|L56]], the
 per-depth word bound this ceiling is compared to): the
 log2(x)-coefficients now AGREE (1/2 on both sides); the residual

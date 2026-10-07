@@ -6,9 +6,10 @@ desc: |
   3-adic label transport losing one level per odd backward step,
   the odd-preimage law with per-point branch counts, eps-gauge,
   and the difference-inequality system with C1-windows.
-  Genuine T and T_minus comply at every level; 3|b members refute
-  every labeling, so BX is strictly beyond Ax1-Ax3; the ghost-ray
-  member S* fails BX1. Proved; map: class-A shortcut systems.
+  Genuine T and T_minus comply at every level; j = 1 members with
+  3|b refute every labeling, so BX is strictly beyond Ax1-Ax3; the
+  ghost-ray member S* fails BX1. Proved; map: class-A shortcut
+  systems.
 tags: []
 sources:
   - https://arxiv.org/pdf/math/0309224
@@ -60,7 +61,7 @@ status: proved
 tier: 0
 depends_on: [L32, L33, L34]
 created: 2026-07-23T20:55:00Z
-updated: 2026-10-07T20:29:06Z
+updated: 2026-10-07T22:39:57Z
 ---
 
 # theory/g2_divergence/bx/L96_backward_package_bx

@@ -1,6 +1,15 @@
 #!/usr/bin/env python3
-"""Machine check of the two structural steps behind the
-NO-CANCELLATION THEOREM (which upgrades the wide sweep from evidence to proof).
+"""Machine check of the two structural steps of the original 3-adic proof of
+the NO-CANCELLATION THEOREM, and of aggregated-orbit nonvanishing.
+
+That 3-adic proof is REFUTED at its STEP 2: a residue with c_s = 0 combines
+to X_s (1 - 2^{e_s}), whose 3-adic valuation is -W_s + v_3(1 - 2^{e_s}), not
+-W_s (v_3(1 - 4) = v_3(-3) = 1 at e_s = 2), and the two-level step consumes
+that valuation.  The theorem stands, at candidate-proof rung, on the 2-adic
+three-step proof carried by the L603 card,
+which this driver does not test: its STEP 2 check below compares only the
+per-residue valuations -W_s, never the combined term's.  The sweep is finite
+evidence, never the proof.  The original text of the two steps follows.
 
   STEP 1.  Every q^Z orbit of the collapse spans at most TWO consecutive
            levels.  The level of a point of residue s is fixed by its 3-adic

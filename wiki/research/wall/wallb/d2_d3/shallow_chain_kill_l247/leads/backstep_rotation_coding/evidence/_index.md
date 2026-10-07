@@ -2,8 +2,8 @@
 name: research/wall/wallb/d2_d3/shallow_chain_kill_l247/leads/backstep_rotation_coding/evidence
 desc: |
   Probe for the rotation coding: the exact branch identity and both
-  exact normalized maps on every legal odd backstep below 40000
-  (13332 instances), the rational shadow facts, the
+  exact normalized maps on every legal odd backstep with
+  5 <= v < 40000 (13332 instances), the rational shadow facts, the
   realized-versus-pure-rotation 20-symbol word agreement under mod-9
   unit-child steering at the 2^200 scale (267 agree, 0 disagree, 133
   skipped where no steering exists), and max deep run 2 realized and
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T18:41:15Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T22:38:32Z
 ---
 
 # research/wall/wallb/d2_d3/shallow_chain_kill_l247/leads/backstep_rotation_coding/evidence

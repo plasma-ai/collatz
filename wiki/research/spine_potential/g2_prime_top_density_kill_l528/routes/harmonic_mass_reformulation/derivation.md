@@ -5,12 +5,13 @@ desc: |
   The four-line proof that a divergent tail with distinct selected odd
   points of divergent reciprocal sum places those points, past a finite
   prefix, in S_B for every B, so every S_B has divergent reciprocal sum
-  -- no estimate of B, no uniform stopping time, no H2 input -- plus the
-  synthetic lower-mechanical model of the three bookkeeping hypotheses.
+  -- no estimate of B, no uniform stopping time, no H2 input -- plus a
+  synthetic lower-mechanical model of hypotheses 1 and 3 (dip
+  distinctness, hypothesis 2, not argued).
 tags: []
 sources: []
 created: 2026-07-30T10:25:06Z
-updated: 2026-10-07T21:28:44Z
+updated: 2026-10-07T22:35:39Z
 ---
 
 # The bridge derivation tested by the harness
@@ -61,6 +62,8 @@ completed zero block ending at dip \(v\), the block's pre-step values are
 \(q_{\rm block}-1\le 2/v\) exactly on every completed block of its
 templates.  Therefore
 \(\log Q\to\infty\) forces divergence of the reciprocal sum over these dips,
-which are selected one-letters.  This supplies an internally consistent
-synthetic model of all three bookkeeping hypotheses without claiming that it
-is an integer orbit.
+which are selected one-letters.  This supplies a synthetic model of
+hypothesis 1 and of a divergent reciprocal sum over dip occurrences, without
+claiming that it is an integer orbit.  Pairwise distinctness of the dips
+(hypothesis 2), which would make that sum hypothesis 3, is not argued here
+and the harness does not check it.

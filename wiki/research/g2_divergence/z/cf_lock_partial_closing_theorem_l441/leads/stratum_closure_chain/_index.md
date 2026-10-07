@@ -14,7 +14,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:01:57Z
+updated: 2026-10-07T22:34:36Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/stratum_closure_chain
@@ -47,10 +47,10 @@ per-scale canonical-core closure — no integral T-orbit with window values
 <= 2^b0 walks the canonical word's shifted window, every b0, at rungs the
 A = 3 additive availability serves — is mintable with zero new mathematics
 once that grade is on record, up to one statement extension: this claim
-states its lemmas only at its ten certified convergents, and the door records
-that no filed row states M1 beyond them, though the argument uses only the
-determinant identity and the sign straddle, which hold at every consecutive
-convergent pair:
+states its lemmas only at its ten certified convergents, and beyond them the
+door reads M1-a and M1-b from L583's Lemma P and Lemma D+, stated at every
+supercritical rung at tier 0 (the argument uses only the determinant identity
+and the sign straddle, which hold at every consecutive convergent pair):
 [[theory/g2_divergence/z/L363_rotation_constant_budget/_index|L363 supplies the
 constants side, the rotation-constant budget at A = 3 strict]], this claim
 supplies the lemma package ([_proof.md](../../../../../../theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_proof.md)), and
@@ -114,8 +114,12 @@ the return-time shape]];
 the floor arithmetic]];
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/record_family_timing/_index|record_family_timing,
 the geography]] — and this link is their composition into one step: the step
-that converts links 1-2 from per-canonical-word to all intercepts at every
-served scale.
+that carries links 1-2 from the canonical word to all intercepts. It does not
+do so at every scale link 2 serves: per the (R-b) door's corrected closing
+clause, a window carrying the (R-b) defect count is at least (F0+1) times the
+bit length (R-a) prices at zero defects, so the full family also needs M3-a's
+multiplicative growth clause or M3-b's defect-free run form, as the
+m3_full_family door records.
 
 *Link 4 — cash-out on the wall's separator inventory.*
 [[research/wall/strips/twin_strip_finiteness_l321/doors/pinch_pipeline/_index|L321's
@@ -136,8 +140,9 @@ closes instead of standing as an unmet external want.
 **Where it points.** Both wall doors pricing this face.
 [[research/wall/wallb/d1/cf_ladder_l261/doors/g2z_all_scale/_index|The F3 = G2'-Z
 all-scale lock, whose decomposition into (R-a) rung availability plus (R-b)
-uniform-intercept timing is exactly links 2 and 3]] closes at every served
-scale and every intercept. That door records (R-a) and (R-b) as dissolved,
+uniform-intercept timing is exactly links 2 and 3]] closes at every intercept
+on the scales where links 2-3 meet the multiplicative window demand above,
+not on every scale link 2 serves. That door records (R-a) and (R-b) as dissolved,
 not proved, in the values form by
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583
 (tier 0, a candidate proof whose independent re-verification returned
@@ -151,8 +156,11 @@ rigidifies at [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321, whose
 +1-only pinch face is where the width-L3 stratum lives]]. Landing order is
 the cost order: links 1-2 are free and compute and land regardless; link 3
 alone is new mathematics, and it alone converts the closure from the
-canonical word to all intercepts; link 4 cashes the whole result on the
-wall's separator inventory.
+canonical word to all intercepts, and then only with the multiplicative
+window demand met; link 4 cashes the whole result on the wall's separator
+inventory. (Corrected 2026-10-07: link 3 and this paragraph formerly read
+the F3 lock as closing at every served scale and every intercept, ignoring
+the window demand of the (R-b) door's corrected closing clause.)
 
 **What it rests on.** The endpoint pages as they stand: the two door
 conditions read verbatim (m1_general_pair_debt's "verified grade",

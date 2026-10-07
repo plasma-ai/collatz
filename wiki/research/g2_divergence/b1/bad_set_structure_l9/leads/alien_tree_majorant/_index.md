@@ -4,8 +4,9 @@ desc: |-
   Open lead: the density-zero door's former premise that nothing
   bounds alien predecessor trees from above was contradicted at
   leaf-count grade by the held Applegate-Lagarias 1995 tree-search
-  paper: Theorem 2.1's majorant half bounds every pruned backward
-  tree from above, root-uniformly and effectively, and the
+  paper: the upper inequality in Theorem 2.1's proof bounds the
+  level counts of every pruned backward tree from above,
+  root-uniformly and effectively, and the
   majorant-Chernoff bounds on heavy-weight leaves count the
   small-value descendants the door's within-window re-aim piece
   asks to bound. The S3 excursion wall is untouched.
@@ -14,7 +15,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:47:24Z
+updated: 2026-10-07T22:30:56Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9/leads/alien_tree_majorant
@@ -41,7 +42,7 @@ not the door's summable counting-function form. David
 Applegate and Jeffrey C. Lagarias, *Density bounds for the 3x+1
 problem. I. Tree-search method*, Mathematics of Computation 64
 (209) (1995), 411-426, works both halves of its tree statistics:
-the minorant half is the familiar pi_a(x) >= x^0.65 lower bound,
+the minorant half is the familiar pi_a(x) >= c_a x^0.65 lower bound,
 and the majorant half -- the upper inequality
 N*_{jk+l}(a) <= N^+(k)^{j+1} (0 <= l < k) in the proof of
 Theorem 2.1 (printed p. 416), which gives the theorem's

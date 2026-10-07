@@ -342,8 +342,9 @@ statement: |
     pages and the full constant table.
   - Bugeaud–Laurent leg: load-bearing primary author copy held.
   - Mignotte–Voutier (2022/23) is the three-log sharpening bench;
-    Palojärvi–Seppälä is the modern Yu-line bench.  Neither is silently
-    substituted for the statements above.
+    Palojärvi–Seppälä is a modern p-adic bench (Padé-approximation
+    bounds, compared with Yu's in its Appendix A.2).  Neither is
+    silently substituted for the statements above.
 
   This is a single-source import on each leg.  Theorems (A.1), (B.2),
   and (C.1) are not “verified” by the finite evidence: they are consumed
@@ -354,7 +355,7 @@ status: proved
 tier: 0
 depends_on: [L381, L328]
 created: 2026-07-30T02:40:00Z
-updated: 2026-10-07T21:09:09Z
+updated: 2026-10-07T22:49:57Z
 ---
 
 # theory/g1_tower/L591_linear_forms_import_row
@@ -448,7 +449,11 @@ carries in the same statement. On 2026-10-07 the statement's closing sentence
 was corrected from "the positive odd Mersenne carry `c'`" to "the positive odd
 carry `c'` (the Mersenne number `2^g - 1` on a single hop, L579's type)", since
 L381's carry ledger (`_proof.md`, Lemma D2(iv)) makes `c'` a sum of
-3-power-times-2-power terms that is Mersenne only on a single hop.
+3-power-times-2-power terms that is Mersenne only on a single hop. On
+2026-10-07 the statement's provenance list was corrected from calling
+Palojärvi–Seppälä "the modern Yu-line bench" to a p-adic bench by Padé
+approximation compared with Yu's bounds, as the paper's abstract and
+Appendix A.2 (page 30) state and its library card records.
 
 ## Roadmap
 

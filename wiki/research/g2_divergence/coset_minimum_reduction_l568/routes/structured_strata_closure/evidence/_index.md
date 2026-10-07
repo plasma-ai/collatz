@@ -8,11 +8,13 @@ desc: |
   Stern-Brocot audit; beside them, standalone regenerate-on-demand
   batteries -- the (19,12) anchor/lemma/no-smooth spot checks and
   the coverage-diameter and head-attribution probe pair.  The
-  threshold derivation lives under assets/.
+  threshold derivation and its audit sit in
+  rung_local_epsilon_PROOF_AUDIT.md; the threshold comparisons run
+  in util/height_threshold_check.py.
 tags: []
 sources: []
 created: 2026-07-31T01:10:00Z
-updated: 2026-09-17T16:43:23Z
+updated: 2026-10-07T22:33:07Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/structured_strata_closure/evidence

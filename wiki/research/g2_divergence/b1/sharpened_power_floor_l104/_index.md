@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:23:41Z
+updated: 2026-10-07T22:47:23Z
 ---
 
 # research/g2_divergence/b1/sharpened_power_floor_l104
@@ -21,7 +21,8 @@ updated: 2026-10-07T21:23:41Z
 [[research/g2_divergence/b1/sharpened_power_floor_l104/doors/_index|doors/]]: Doors of L104: the dormant next_rung door -- a further exponent
 lift through the same bridge; within the k = 2 class-system
 architecture only ~0.013-0.015 of exponent remains (measured,
-float-grade), and a material lift needs a k = 3 architecture.
+float-grade); the material lift needs a k = 3 architecture and is
+worked at k = 3 and k = 4 by L190 and L191 (proved, tier 0).
 
 ***
 
